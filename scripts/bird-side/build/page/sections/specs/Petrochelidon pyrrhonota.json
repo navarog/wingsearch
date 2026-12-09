@@ -1,0 +1,836 @@
+{
+ "bird": "Petrochelidon pyrrhonota",
+ "slug": "american-cliff-swallow",
+ "name": "American Cliff Swallow",
+ "sources": {
+  "wikipedia": "Cliff_swallow",
+  "wikidata": "Q1591775"
+ },
+ "why": [
+  "The lead is the colony of mud nests: Wikipedia’s opening has the nests of mud packed under bridges and on cliffs, in colonies of more than two thousand, and the 1903 book’s one line on the bird’s ways is about its “curious” nests of mud.",
+  "The article gives few figures (a length, the nests of a colony, a clutch, the young of a brood); each is shown, and the wingspan is Wikidata’s, in metres, so that only the length stands on a ruler. The article has no part on conservation: the status is Wikidata’s, and the lines under it are the dangers to a colony that the article tells under Reproduction. The map is the book’s whole continent, with the breeding lands and the winter lands from two sentences of the article. The page opens with the 1903 book’s own cut of the bird (Fig. 211, p. 355), which was set by eye in the second pass: the tool that looks for a figure finds only a band without text, and this cut stands beside the lines."
+ ],
+ "hero": {
+  "figure": "coues1903-1-leaf411",
+  "alt": "An old black-and-white drawing of the head of a small bird, seen from the side and facing left: a short pointed bill, a pale forehead, a dark crown and a dark patch on the throat.",
+  "credit": "From Coues, 1903, vol. 1, p. 355. The caption says “Ad. nat. del. E. C.”: drawn from nature by E. C. These letters match the initials of the book’s writer, Elliott Coues; the caption does not give a name."
+ },
+ "parts": [
+  {
+   "part": "lead",
+   "title": "The mud-nest colony",
+   "tiles": [
+    {
+     "line": {
+      "id": "lead1",
+      "say": "Its nest is built of mud and shaped like a gourd, with a small hole to go in by.",
+      "on": [
+       "wp:lead/p3/s1"
+      ]
+     },
+     "big": true,
+     "more": {
+      "id": "lead1b",
+      "say": "A 1903 book speaks of its “curious retort-shaped or bottle-nosed nests of mud”.",
+      "on": [
+       "nest1"
+      ]
+     }
+    },
+    {
+     "figs": [
+      {
+       "kicker": "Nests a large colony can reach",
+       "stat": {
+        "id": "nests",
+        "fig": "2,000",
+        "unit": "nests",
+        "as": "over 2,000 nests",
+        "on": [
+         "wp:lead/p2/s1"
+        ],
+        "q": "over"
+       }
+      }
+     ]
+    },
+    {
+     "line": {
+      "id": "lead2",
+      "say": "Nest sits tight against nest, some on top of others, under a bridge or on a mountain cliff.",
+      "on": [
+       "wp:lead/p3/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "lead3",
+      "say": "It is an extremely social songbird. In the breeding season a great many pairs share one nesting place.",
+      "on": [
+       "wp:lead/p2/s1",
+       "wp:Behaviour/p1/s1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "size",
+   "title": "Size and look",
+   "tiles": [
+    {
+     "figs": [
+      {
+       "kicker": "How long, on average",
+       "stat": {
+        "id": "len",
+        "fig": "13",
+        "unit": "cm",
+        "as": "13 cm",
+        "on": [
+         "wp:Description/p1/s1"
+        ],
+        "others": [
+         {
+          "id": "len-book",
+          "quote": "size1",
+          "from": "Length 5.00–5.50",
+          "to": "Length 5.00–5.50"
+         }
+        ]
+       }
+      },
+      {
+       "kicker": "Wings spread",
+       "stat": {
+        "id": "span",
+        "wd": "P2050"
+       },
+       "whose": "Wikidata’s figure."
+      }
+     ]
+    },
+    {
+     "ruler": {
+      "rows": [
+       {
+        "of": "len",
+        "label": "Its length"
+       }
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "look1",
+      "say": "A grown bird is dark brownish on back and wings and white below, with a white forehead, rich red cheeks, a dark throat and a buff rump. In good light its crown and mantle feathers shimmer.",
+      "on": [
+       "wp:Description/p1/s2",
+       "wp:Description/p1/s3"
+      ]
+     },
+     "more": {
+      "id": "look2",
+      "say": "A 1903 book has the back, the top of the head and a spot on the throat “deep lustrous steel-blue”, with a greyish collar between crown and back.",
+      "on": [
+       "look1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "tail1",
+      "say": "Its tail is square. The barn swallow, a relative coloured much like it, shows a forked tail in flight.",
+      "on": [
+       "wp:Description/p2/s4",
+       "wp:Description/p2/s5"
+      ]
+     },
+     "more": {
+      "id": "sex1",
+      "say": "Male and female wear the same plumage.",
+      "on": [
+       "wp:Description/p2/s1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "habitat",
+   "tiles": [
+    {
+     "line": {
+      "id": "hab1",
+      "say": "True to its name, it has through history nested mainly along mountain cliffs, above all near the west coast of North America.",
+      "on": [
+       "wp:Habitat_and_distribution/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "hab2",
+      "say": "Highways, buildings and concrete bridges now give this adaptable bird new places for its mud nests, and it is spreading further east.",
+      "on": [
+       "wp:Habitat_and_distribution/p1/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "hab3",
+      "say": "Most colonies lie near fields, ponds or other places rich in flying insects, which feed the birds through the breeding season.",
+      "on": [
+       "wp:Habitat_and_distribution/p1/s4"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "food",
+   "tiles": [
+    {
+     "tiles": [
+      {
+       "icon": "delapouite/flying-beetle",
+       "word": {
+        "id": "eat1",
+        "wpw": "wp:Diet/p1/s1",
+        "from": "insects"
+       }
+      },
+      {
+       "icon": "delapouite/fly",
+       "word": {
+        "id": "eat2",
+        "wpw": "wp:Diet/p1/s1",
+        "from": "flies"
+       }
+      },
+      {
+       "icon": "delapouite/cricket",
+       "word": {
+        "id": "eat3",
+        "wpw": "wp:Diet/p1/s1",
+        "from": "grasshoppers"
+       }
+      }
+     ],
+     "tiles_note": "A scarab beetle stands for “insects”."
+    },
+    {
+     "line": {
+      "id": "food1",
+      "say": "It feeds on flying insects, above all those that swarm: moths and butterflies, bees, mayflies, lacewings and damselflies among them.",
+      "on": [
+       "wp:Diet/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "food2",
+      "say": "It hunts high above fields or marshes, usually at 50 m or more. In bad weather with strong winds it tends to rely on water, such as ponds.",
+      "on": [
+       "wp:Diet/p1/s2"
+      ]
+     },
+     "more": {
+      "id": "food2b",
+      "say": "It hunts by day and returns to the nests at dusk. In cold or rain, when prey is scarce, it is not very active.",
+      "on": [
+       "wp:Diet/p1/s3"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "nesting",
+   "tiles": [
+    {
+     "figs": [
+      {
+       "kicker": "Eggs in a clutch, most often",
+       "stat": {
+        "id": "clutch",
+        "wpw": "wp:Reproduction/p3/s1",
+        "from": "4"
+       }
+      },
+      {
+       "kicker": "Young in a brood",
+       "stat": {
+        "id": "young",
+        "fig": "3–4",
+        "unit": "young",
+        "as": "about 3–4 nestlings",
+        "on": [
+         "wp:Reproduction/p3/s1"
+        ],
+        "q": "about"
+       }
+      }
+     ]
+    },
+    {
+     "line": {
+      "id": "nest1",
+      "say": "On arriving at the nesting place, the swallows choose: repair a nest left from the season before, or build a new one.",
+      "on": [
+       "wp:Reproduction/p2/s1"
+      ]
+     },
+     "more": {
+      "id": "nest1b",
+      "say": "Fewer parasites may be the gain of a new nest, but building it costs much time and energy.",
+      "on": [
+       "wp:Reproduction/p2/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "mud1",
+      "say": "Birds of one colony fetch mud together: they are seen gathering at small spots and carrying lumps of it home in their bills.",
+      "on": [
+       "wp:Reproduction/p2/s5"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "eggs1",
+      "say": "A female may lay eggs in a neighbour’s nest, or carry eggs of her own into it.",
+      "on": [
+       "wp:Reproduction/p3/s2"
+      ]
+     }
+    },
+    {
+     "card": {
+      "id": "card-nest",
+      "card": "nest"
+     },
+     "label": "On the game card, the nest is:"
+    }
+   ]
+  },
+  {
+   "part": "behaviour",
+   "title": "Behaviour and voice",
+   "tiles": [
+    {
+     "line": {
+      "id": "beh1",
+      "say": "Life in a crowd cuts both ways: the birds can learn from each other where food is, but parasites and diseases spread much more easily.",
+      "on": [
+       "wp:Behaviour/p1/s2"
+      ]
+     },
+     "more": {
+      "id": "beh1b",
+      "say": "It has an unusually large community of parasites, swallow bugs, fleas and ticks among them, and they have been shown to harm the growth and development of its young.",
+      "on": [
+       "wp:Behaviour/p1/s3",
+       "wp:Behaviour/p1/s4"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "beh2",
+      "say": "Some pairs come back to one site every year. But swallows have also been seen to wait one to five years before they breed in a place again, to avoid its parasites.",
+      "on": [
+       "wp:Reproduction/p1/s3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "voice1",
+      "say": "Five calls have been made out, used by young birds and adults alike. They are described as alarm, begging, squeak and recognition calls, each with some variations.",
+      "on": [
+       "wp:Vocalisations/p1/s2",
+       "wp:Vocalisations/p1/s3"
+      ]
+     },
+     "more": {
+      "id": "voice1b",
+      "say": "By about 15 days old a chick is said to have a call all its own, so its parents can tell it from the others in the colony.",
+      "on": [
+       "wp:Vocalisations/p1/s4"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "alarm1",
+      "say": "An alarm call signals danger near the nests. When the others hear it, birds flee out of their nests and away in a mass.",
+      "on": [
+       "wp:Vocalisations/p3/s1",
+       "wp:Vocalisations/p3/s2"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "range",
+   "map": {
+    "fills": [
+     {
+      "area": "con-north-america",
+      "kind": "lives",
+      "word": {
+       "id": "map1",
+       "word": "nest1",
+       "from": "N. Am. at large",
+       "to": "N. Am. at large"
+      }
+     }
+    ],
+    "not_drawn": [
+     {
+      "word": {
+       "id": "nd1",
+       "word": "range2",
+       "from": "N. to the limit of trees in Brit. Am., S. to Cent. and S. Am.",
+       "to": "N. to the limit of trees in Brit. Am., S. to Cent. and S. Am."
+      },
+      "why": "limits (“N. to”, “S. to”): the book says how far north and how far south the bird has been traced, not that it lives all through those lands; the northern limit is told by where the trees end"
+     }
+    ]
+   },
+   "which": {
+    "id": "which",
+    "say": "The book’s “N. Am. at large” is drawn as the whole continent of North America. The book’s two limits, north to the limit of trees and south to Central and South America, are not drawn.",
+    "on": [
+     "nest1",
+     "range2"
+    ]
+   },
+   "map_wikipedia": [
+    {
+     "area": [
+      "CAN",
+      "su-USB"
+     ],
+     "kind": "breeds",
+     "rule": "part",
+     "word": {
+      "id": "mapw1",
+      "wpw": "wp:Habitat_and_distribution/p1/s3",
+      "from": "Canada and the United States"
+     }
+    },
+    {
+     "area": "BRA",
+     "kind": "winters",
+     "rule": "part",
+     "word": {
+      "id": "mapw2",
+      "wpw": "wp:Habitat_and_distribution/p2/s1",
+      "from": "Southern Brazil"
+     }
+    },
+    {
+     "area": "URY",
+     "kind": "winters",
+     "rule": "named",
+     "word": {
+      "id": "mapw3",
+      "wpw": "wp:Habitat_and_distribution/p2/s1",
+      "from": "Uruguay"
+     }
+    },
+    {
+     "area": "ARG",
+     "kind": "winters",
+     "rule": "part",
+     "word": {
+      "id": "mapw4",
+      "wpw": "wp:Habitat_and_distribution/p2/s1",
+      "from": "parts of Argentina"
+     }
+    }
+   ],
+   "map_note": {
+    "text": "North America is filled for a 1903 book’s “N. Am. at large”. For sentences of Wikipedia’s, the United States (without Alaska and Hawaii) and Canada are marked as breeding lands, and Brazil, Uruguay and Argentina as winter lands: each whole, though the sentences name only large areas of the first two, the south of Brazil and parts of Argentina. Florida, Mexico and Central America, named in the last line below, lie inside the filled continent.",
+    "of": [
+     "map1",
+     "mapw1",
+     "mapw2",
+     "mapw3",
+     "mapw4",
+     "rng1",
+     "rng2",
+     "rng3"
+    ]
+   },
+   "tiles": [
+    {
+     "line": {
+      "id": "rng1",
+      "say": "It breeds across large parts of the United States and of Canada, though not in some of their northern and southern areas.",
+      "on": [
+       "wp:Habitat_and_distribution/p1/s3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "rng2",
+      "say": "Its winter grounds have been recorded in South America, in countries such as Uruguay, the south of Brazil and parts of Argentina.",
+      "on": [
+       "wp:Habitat_and_distribution/p2/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "rng3",
+      "say": "It migrates far, by day, and generally follows the coasts of North America. Eastern birds go by way of Florida; western birds by way of Mexico and Central America.",
+      "on": [
+       "wp:Habitat_and_distribution/p2/s3",
+       "wp:Habitat_and_distribution/p2/s4"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "conservation",
+   "tiles": [
+    {
+     "status": {
+      "id": "status",
+      "wd": "P141"
+     }
+    },
+    {
+     "line": {
+      "id": "con1",
+      "say": "House sparrows, which nest in holes too, can prey on its colonies: searching the swallows’ nests for one to nest in, they destroy many eggs.",
+      "on": [
+       "wp:Reproduction/p4/s1",
+       "wp:Reproduction/p4/s2"
+      ]
+     },
+     "more": {
+      "id": "con1b",
+      "say": "Once sparrows have stuffed a nest with grass and other things, the swallows cannot win it back. Colonies with sparrows do less well overall.",
+      "on": [
+       "wp:Reproduction/p5/s1",
+       "wp:Reproduction/p5/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "con2",
+      "say": "Snakes are a danger to the nests too, above all to those at the edge of a colony.",
+      "on": [
+       "wp:Reproduction/p4/s3"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "fun",
+   "facts": [
+    {
+     "head": {
+      "id": "ff1",
+      "say": "A swallow that comes upon a good feeding place away from the colony gives a special “squeak” call. Hearing it, its neighbours from the colony arrive in large groups.",
+      "on": [
+       "wp:Vocalisations/p2/s1",
+       "wp:Vocalisations/p2/s2"
+      ]
+     },
+     "more": {
+      "id": "ff1b",
+      "say": "Few animals with backbones are known to call others to food like this, to their own disadvantage.",
+      "on": [
+       "wp:Vocalisations/p2/s4"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff2",
+      "say": "It is famous for coming back, year after year, to San Juan Capistrano in California. There it nests at the mission church, and people celebrate its return.",
+      "on": [
+       "wp:Swallows_of_Capistrano/p1/s1",
+       "wp:Swallows_of_Capistrano/p1/s2"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff3",
+      "say": "Coming home at dusk, the swallows often fly overhead as one tight flock, so well in step that the flock may look like a single large creature.",
+      "on": [
+       "wp:Diet/p1/s5"
+      ]
+     },
+     "more": {
+      "id": "ff3b",
+      "say": "A large group flying in such a formation has a name: a creche.",
+      "on": [
+       "wp:Diet/p1/s6"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "names",
+   "tiles": [
+    {
+     "line": {
+      "id": "nam1",
+      "say": "Petrochelidon is made from Ancient Greek words for “stone” and “swallow”. The second part of its name, pyrrhonota, joins words for “flame-coloured” and “-backed”.",
+      "on": [
+       "wp:lead/p1/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam2",
+      "say": "A 1903 book lists it as P. lunifrons, from the Latin for the moon, or a crescent, and for the forehead. Besides Cliff Swallow, it calls it Eaves Swallow, Crescent Swallow and Mud Swallow.",
+      "on": [
+       "H:s"
+      ]
+     },
+     "more": {
+      "id": "nam2b",
+      "say": "The book adds that, according to Sharpe in 1885, its proper name is P. pyrrhonota, a name of 1817. That is its name today.",
+      "on": [
+       "name1",
+       "wp:lead/p1/s1"
+      ]
+     }
+    }
+   ]
+  }
+ ],
+ "status_read": [],
+ "candidates": [
+  {
+   "say": "Just after arriving, the birds will feed as much as 10 miles away from their colony, to put on fat for days of cold and wind and for laying eggs.",
+   "on": [
+    "wp:Diet/p1/s4"
+   ],
+   "why": "the article gives the distance in miles alone, and Food was full"
+  },
+  {
+   "say": "While she sits, a female loses feathers low on her breast, which makes a warm patch for the eggs.",
+   "on": [
+    "wp:Description/p2/s3"
+   ],
+   "why": "true of many birds; Nesting was full"
+  },
+  {
+   "say": "Older birds are usually in smaller colonies and nest earlier, ahead of the parasites of the hot midsummer.",
+   "on": [
+    "wp:Reproduction/p1/s5"
+   ],
+   "why": "the page ran long; the line on the skipped years tells how the birds dodge parasites"
+  },
+  {
+   "say": "Young pairs seem to do better in a big colony, where there is more to learn from the others.",
+   "on": [
+    "wp:Reproduction/p1/s4"
+   ],
+   "why": "a “seem” about breeding success; the line on life in a crowd says what is shared"
+  },
+  {
+   "say": "Beside the barn swallow, noted as timid, it has been called aggressive and fearless.",
+   "on": [
+    "wp:Behaviour/p2/s3"
+   ],
+   "why": "the article quotes the words without saying whose they are; the page ran long"
+  },
+  {
+   "say": "Nests in the middle of a colony are more wanted, hold larger clutches and are the first to be used again.",
+   "on": [
+    "wp:Reproduction/p4/s4"
+   ],
+   "why": "the page ran long; the line on snakes says that the edge is the risky place"
+  },
+  {
+   "say": "Leon René wrote a song about the swallows’ return to Capistrano in 1940.",
+   "on": [
+    "wp:Swallows_of_Capistrano/p1/s3"
+   ],
+   "why": "the song’s title is seven words of the article’s and could not stand in a line of the page’s own; the fun fact tells the return itself"
+  },
+  {
+   "say": "A young bird is paler, without the shimmer, and its forehead and throat look speckled with white. These marks differ much between chicks that are not related; it has been suggested that parents may know their chicks by them.",
+   "on": [
+    "wp:Description/p3/s1",
+    "wp:Description/p3/s2",
+    "wp:Description/p3/s3",
+    "wp:Description/p3/s5"
+   ],
+   "why": "a suggestion; the chick’s own call already tells how parents find their young"
+  },
+  {
+   "say": "One pair looks after each nest, yet the young of a nest often have other parents too: males mate with more than one female, and females lay in other nests.",
+   "on": [
+    "wp:Behaviour/p2/s1",
+    "wp:Behaviour/p2/s2",
+    "wp:Reproduction/p3/s5"
+   ],
+   "why": "not for a child of ten; the eggs laid in a neighbour’s nest are told under Nesting"
+  },
+  {
+   "say": "Females that lay in others’ nests tend to raise more young than those whose nests were used, who must feed chicks that are not their own.",
+   "on": [
+    "wp:Reproduction/p3/s3",
+    "wp:Reproduction/p3/s4"
+   ],
+   "why": "the page ran long"
+  },
+  {
+   "say": "The northern birds are slightly larger than those of Mexico, whose foreheads carry a patch of chocolate brown.",
+   "on": [
+    "wp:Description/p1/s4"
+   ],
+   "why": "a detail of one population; the look has its lines"
+  },
+  {
+   "say": "Colonies far from any marsh can be just as large as those beside one.",
+   "on": [
+    "wp:Diet/p2/s2"
+   ],
+   "why": "it answers a guess that the page does not tell"
+  },
+  {
+   "say": "The squeak call is used a great deal in bad weather.",
+   "on": [
+    "wp:Vocalisations/p2/s3"
+   ],
+   "why": "a detail after the fun fact on the call"
+  },
+  {
+   "say": "It is often seen overhead in large flocks on migration, feeding over fields, or sitting packed on a wire and preening in the sun.",
+   "on": [
+    "wp:lead/p2/s2"
+   ],
+   "why": "the lead keeps to the nests; flocks are told under Range and among the fun facts"
+  },
+  {
+   "say": "Big flocks have been recorded on migration; whether a flock stays together or scatters is not known. How the birds live on the winter grounds has not been studied much.",
+   "on": [
+    "wp:Habitat_and_distribution/p2/s2",
+    "wp:Habitat_and_distribution/p2/s5"
+   ],
+   "why": "two things that are not known; Range has three lines and the map"
+  },
+  {
+   "say": "In North America its closest living relative is the cave swallow, told by a pale throat and a dark cap.",
+   "on": [
+    "wp:Taxonomy/p2/s4",
+    "wp:Taxonomy/p2/s5"
+   ],
+   "why": "the page ran long; Its names keeps to this bird’s own names"
+  },
+  {
+   "say": "It belongs to the family of the swallows and martins, which has about 90 species with short flat bills, small feet and long wings.",
+   "on": [
+    "wp:lead/p1/s1",
+    "wp:Taxonomy/p1/s4",
+    "wp:Taxonomy/p1/s5"
+   ],
+   "why": "said of the family, not of this bird"
+  },
+  {
+   "say": "A 1903 book gives its “extent” as 12.00 or more, its wing as 4.25–4.50 and its tail as 2.25, nearly square.",
+   "on": [
+    "size1"
+   ],
+   "why": "the book names no unit there; the wingspan on the face is Wikidata’s, and the square tail is told from the article"
+  },
+  {
+   "say": "The 1903 book says that the two older names it cites were both based on the South American species.",
+   "on": [
+    "name1"
+   ],
+   "why": "a point of naming that needs more than a line to explain"
+  },
+  {
+   "say": "Wikidata gives its diel cycle as diurnality.",
+   "on": [
+    "wd:P9566"
+   ],
+   "why": "the line on hunting by day says the same from the article; the item names the source only by a number"
+  },
+  {
+   "say": "A nest made of sticky clay can last for years, and stacking the nests in tiers props them up further.",
+   "on": [
+    "wp:Reproduction/p2/s4"
+   ],
+   "why": "the page ran long; the line on the choice between an old nest and a new one stays"
+  },
+  {
+   "say": "Building anew takes extra time, and breeding later could harm the chicks’ chances.",
+   "on": [
+    "wp:Reproduction/p2/s3"
+   ],
+   "why": "the page ran long; the small line under the nest keeps the cost in time and energy"
+  },
+  {
+   "say": "Five subspecies are told apart, by the colour of the plumage, by body size and by where they live.",
+   "on": [
+    "wp:Taxonomy/p2/s1"
+   ],
+   "why": "needs “subspecies” explained; the page ran long"
+  },
+  {
+   "say": "A 1903 book had it traced north to the limit of trees in British America, and south to Central and South America.",
+   "on": [
+    "range2"
+   ],
+   "why": "the line under the map’s legend tells the book’s two limits already"
+  },
+  {
+   "say": "A 1903 book has it breed in colonies wherever suitable sites can be found.",
+   "on": [
+    "nest1"
+   ],
+   "why": "the lead tells the colonies from the article; the book’s words on the nests stand there"
+  }
+ ],
+ "not_found": [
+  {
+   "id": "nf-weight",
+   "what": "weight",
+   "none": "how much it weighs. Wikipedia gives it only in a table of measurements, which this page does not cite.",
+   "looked": "Wikipedia, “Cliff swallow”, the revision of 21 October 2026: a table under the heading “Description” has a row for the weight; no sentence gives one, and this page cites sentences alone, so the figure is not shown. Coues, 1903, vol. 1, pp. 354–355: none. Wikidata, item Q1591775, as it stood on 3 December 2026: no mass.",
+   "stands": true
+  }
+ ],
+ "doubts": [
+  "The look: the article has the back and wings dark brownish overall, with crown and mantle shimmering in good light; the 1903 book calls the back, the top of the head and a throat spot “deep lustrous steel-blue”. Both stand, each as its source’s.",
+  "The length: the article’s sentence gives an average of 13 cm (its table of measurements, which the page does not cite, has 13–15 cm). The 1903 book has “Length 5.00–5.50” and names no unit; read as inches that is 12.7 to 14.0 cm. The article’s figure stands on the face with “on average” in its name, the book’s words behind the “i”.",
+  "The wingspan: no sentence of the article gives one (its table has 28–33 cm). Wikidata’s 0.282 metre, from a paper on the flight of birds, stands on the face and is named as Wikidata’s. The book’s “extent 12.00 or more” (30.5 cm or more, if inches) and the card’s 31 cm are not shown.",
+  "The weight stands only in the article’s table; a note in the sources says so. A sentence of the article has the word “mass” for birds fleeing in a mass, not for a weight.",
+  "The clutch: one sentence gives the nestlings of a brood (about 3–4) and the most common clutch (4). Both are shown. The 4 stands as Wikipedia’s own word under “Eggs in a clutch, most often”, because the sentence does not write “eggs” beside it and a figure of the generator’s must name its unit. The kept passages of the 1903 book give no clutch.",
+  "The calls: the article counts five vocalisations and then names four kinds, “all with some variations”. The line says both, as the article does.",
+  "The map, the book: “N. Am. at large” names the continent whole, so the continent of the map’s set is filled (Greenland to Panama, the Caribbean islands, Bermuda), as the rule of names says for a continent that a book names. The rulings of 7 Dec draw “Eastern N. Am.” and “Temperate N. Am.” as the United States with Canada; those words name a part of the continent, these the whole, so the row was not applied (the row for “Throughout Europe” fills Europe). The legend’s word is “Lives”, not “Breeds”: the book says the bird breeds in colonies wherever suitable sites are found, but its next sentence gives Central America only as a limit of where it has been traced, and “Breeds” over the whole continent would say more than either source.",
+  "The map, the line under the legend: it first said that the filled continent runs from Greenland to Panama, with the islands of the Caribbean. A second reader doubted that, because the grounds given with the line do not say what the continent of the map’s set holds. The line now says “the whole continent of North America”. What the set’s continent holds is said here only: Greenland, Canada, the United States with Alaska, Mexico, Central America down to Panama, the Caribbean islands and Bermuda. The book itself names Central America apart from “N. Am.”, as a limit; the map fills it with the continent.",
+  "The map, the sentences: Canada and the main part of the United States are marked “Breeds” for the article’s sentence on the breeding range (clause “part”: it speaks of large areas and leaves out some northern and southern ones). Alaska and Hawaii are not marked: the sentence does not name them; Alaska keeps the “Lives” of the continent. Brazil (clause “part”, the south), Uruguay (“named”) and Argentina (“part”) are marked “Winters”; the sentence says the winter grounds have been recorded there, which the page takes as a plain statement and not as a hedge. Florida, Mexico and Central America, which the birds travel through, lie inside the filled continent; California, where the article has the birds nest at Capistrano, lies inside the land marked “Breeds”.",
+  "The book’s two limits (north to the limit of trees in British America, south to Central and South America) are not drawn; the line under the map’s legend tells them.",
+  "The status: Wikidata’s Least Concern is of the Red List’s edition 2021.3. No sentence of the article speaks of a status; its box has the same status.",
+  "Capistrano: the article says the bird is famous for it. The lead keeps to the nests, which both sources open with; Capistrano is a fun fact.",
+  "The name: the 1903 book treats the bird as P. lunifrons and says, after Sharpe, that P. pyrrhonota is the proper name; the article and the card use that name today. The book’s other English names stand as the book’s.",
+  "Eggs laid in other nests: the article’s sentence stands as the line on the eggs under Nesting. The game card’s own line of text says much the same and is not cited: only the card’s nest type is shown."
+ ]
+}

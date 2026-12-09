@@ -1,0 +1,50 @@
+{
+ "schema": "bird-side/1",
+ "scientific": "Cephalopterus penduliger",
+ "common": "Long-Wattled Umbrellabird",
+ "card": {
+  "id": 647,
+  "common": "Long-Wattled Umbrellabird",
+  "set": "americas",
+  "points": 6.0,
+  "wingspan_cm": 68,
+  "egg_limit": 1.0,
+  "nest": "bowl",
+  "habitats": [
+   "forest",
+   "grassland"
+  ],
+  "food": {
+   "invertebrate": 1,
+   "fruit": 1,
+   "rodent": 1
+  },
+  "food_or": false,
+  "food_alt": false,
+  "continents": [
+   "South America"
+  ],
+  "fact_line": "A male’s feather-covered wattle may be up to 35 centimeters long, but he can retract it to aid flying.",
+  "power": "Lay 1 [egg] on each bird with a [bowl] nest.",
+  "color": "yellow",
+  "predator": false,
+  "from": "the site’s repository (github.com/navarog/wingsearch), src/assets/data/master.json at commit a9ccdc7 of its master branch (4 Dec 2026, 18:32 UTC)"
+ },
+ "names": [],
+ "headings": [],
+ "items": [],
+ "book": "none",
+ "look": {
+  "file": "look/Cephalopterus penduliger.json",
+  "result": "a line set as a heading carries the name: read the leaf",
+  "volumes_searched": 27,
+  "volumes_not_searched": 0,
+  "headings_found": 3,
+  "lines_to_read": 7,
+  "read_by_a_person": "Read on the text layer, 7 Dec 2026, the leaves the look names. Two entries are this bird’s, and both are catalogue entries: “2. Cephalopterus penduliger.” in the British Museum’s Catalogue, vol. 14, leaf 424 (the older names with where each was printed, the plumage with its measures, where it is found, the museum’s specimens), and the entry in Hellmayr’s Catalogue of Birds of the Americas, 1929, leaf 246 (the older names with their places, and the range). The genus headings open the other umbrellabirds’ entries. By the plan’s rule a catalogue’s entry is no account: the bird is written without a book."
+ },
+ "page": {},
+ "left_out": [],
+ "dropped": [],
+ "uses": []
+}

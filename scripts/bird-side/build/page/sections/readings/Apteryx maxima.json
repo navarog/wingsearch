@@ -1,0 +1,899 @@
+{
+ "about": "A second reader’s verdict on every line, note, title and name of a page in sections. Each reading is held to the very words read: “key_sha256” is the SHA-256 of the line, then “ ⟵ ”, then the words it rests on joined by “ ¦ ” (sections.reading_key); the generator makes those words anew from the pinned sources and looks the hash up. “rests_on” names where those words stand. The grounds themselves are not kept (they may be sentences of Wikipedia’s); a reader’s note is kept with any row of five words or more of such a sentence cut short. Written by tools/sections_readings.py.",
+ "readings": [
+  {
+   "bird": "Apteryx maxima",
+   "fact": "lead1",
+   "kind": "say",
+   "round": "3191",
+   "verdict": "true",
+   "line": "Of all the kiwi, this one is the largest. It is a ratite, and like every ratite it cannot fly.",
+   "key_sha256": "d4222da6da56400b5bce7e98cc7fa5df84fcd0d38947dab897357124c0c9fb1e",
+   "note": "Grounds: \"It is the […]\" and \"All ratites are flightless\".",
+   "rests_on": [
+    "wp:lead/p1/s3",
+    "wp:lead/p1/s2",
+    "wp:Taxonomy_and_etymology/p2/s2"
+   ]
+  },
+  {
+   "bird": "Apteryx maxima",
+   "fact": "wm",
+   "kind": "fig",
+   "round": "3191",
+   "verdict": "true",
+   "line": "A male’s weight: 1.2–2.6 kg",
+   "key_sha256": "4c5fba3510fb7170be69eb6d01a00a40c37176f5c1bab93a86b6de5fb3a1afe8",
+   "note": "Grounds: \"weight ranges between […] … for males\". Number, unit, span and sex all match.",
+   "rests_on": [
+    "wp:Description/p1/s2"
+   ]
+  },
+  {
+   "bird": "Apteryx maxima",
+   "fact": "wf",
+   "kind": "fig",
+   "round": "3191",
+   "verdict": "true",
+   "line": "A female’s weight: 1.5–3.3 kg",
+   "key_sha256": "7111397cdb57f502fd61646cf7474548b5072853e9eaa24e15a347299742feb2",
+   "note": "Grounds: \"1.5 and 3.3 kg … for females\". Number, unit, span and sex all match.",
+   "rests_on": [
+    "wp:Description/p1/s2"
+   ]
+  },
+  {
+   "bird": "Apteryx maxima",
+   "fact": "lead2",
+   "kind": "say",
+   "round": "3191",
+   "verdict": "true",
+   "line": "The second word of its scientific name, maxima, goes back to maximus, Latin for “largest” or “greatest”.",
+   "key_sha256": "b611172a4a154436f9c2d59e273c715ee0c31ff182d95f0bd312c72ef0b14c92",
+   "note": "Grounds: \"maxima is derived […]\\\"\", and the binomial is Apteryx maxima.",
+   "rests_on": [
+    "wp:Taxonomy_and_etymology/p4/s3",
+    "wp:lead/p1/s1"
+   ]
+  },
+  {
+   "bird": "Apteryx maxima",
+   "fact": "hm",
+   "kind": "fig",
+   "round": "3191",
+   "verdict": "true",
+   "line": "A male’s height: 45 cm",
+   "key_sha256": "3320789cec18221d96df71bbfe55c32ac40a196d4b9227300e1228f14b920b2a",
+   "note": "Grounds: \"the male is […]\". The figure is a height and is said of the male.",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Apteryx maxima",
+   "fact": "hf",
+   "kind": "fig",
+   "round": "3191",
+   "verdict": "true",
+   "line": "A female’s height: 50 cm",
+   "key_sha256": "6efc4816d56cd97c0c2fbcec8c85b7e4b403d08bf2f25c4affbe73e6056cdd11",
+   "note": "Grounds: \"the female is […]\". The figure is a height and is said of the female.",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Apteryx maxima",
+   "fact": "bill",
+   "kind": "fig",
+   "round": "3191",
+   "verdict": "true",
+   "line": "The bill’s length: 9–12 cm",
+   "key_sha256": "b2da285cfe8ef15d64c92d51b4dbe18ca49e3e6b3e87f09d4668e1cd9497cff5",
+   "note": "Grounds: \"Bill length ranges […]\". Number, unit and span all match.",
+   "rests_on": [
+    "wp:Description/p1/s2"
+   ]
+  },
+  {
+   "bird": "Apteryx maxima",
+   "fact": "look1",
+   "kind": "say",
+   "round": "3191",
+   "verdict": "true",
+   "line": "Its body is shaped like a pear, with a small head and neck and a long, slim bill the colour of ivory. The feathers are soft and hair-like; their colour can be anything between light brown and charcoal grey.",
+   "key_sha256": "b149a54928f0e494dd57fc658f36297359e8832a5e0be74ce36a08e87b9c8a14",
+   "note": "Grounds: \"pear-shaped\", \"head and neck […]\", \"soft, hair-like feathers\" and \"can range from […]\".",
+   "rests_on": [
+    "wp:Description/p1/s3",
+    "wp:Description/p1/s7",
+    "wp:Description/p1/s8"
+   ]
+  },
+  {
+   "bird": "Apteryx maxima",
+   "fact": "look2",
+   "kind": "say",
+   "round": "3191",
+   "verdict": "true",
+   "line": "Its nostrils sit at the very end of its bill; among birds, only kiwi have them there. Its small eyes do not see well, and it goes mostly by smell.",
+   "key_sha256": "6fa9cd20d536db2320e00516e6e82ddf198750d18c068a4dea44296519d4f08e",
+   "note": "Grounds: \"along with the […]\" carries \"only kiwi\"; \"eyes are small […]\" keeps the hedge \"mostly\".",
+   "rests_on": [
+    "wp:Description/p1/s4",
+    "wp:Description/p1/s5"
+   ]
+  },
+  {
+   "bird": "Apteryx maxima",
+   "fact": "lookb1",
+   "kind": "say",
+   "round": "3191",
+   "verdict": "true",
+   "line": "An 1888 book says it resembles another species, Apteryx oweni, in its general look, but is much larger, with darker plumage that has a strong tinge of chestnut, and sturdier, darker legs and feet.",
+   "key_sha256": "a0a30b9b867807e9f03beb398c1e3f0f7943e488631a9861226f976d01570565",
+   "note": "Grounds: Buller's History of the Birds of New Zealand, 2nd ed., 1888, a book, says \"resembles Apteryx oweni in general appearance… much larger size… darker plumage, which has a strong tinge of chestnut… more robust form and darker colour of the legs and feet\". The line leaves out the size comparison with A. australis, which is allowed.",
+   "rests_on": [
+    "size3"
+   ]
+  },
+  {
+   "bird": "Apteryx maxima",
+   "fact": "lenb",
+   "kind": "say",
+   "round": "3191",
+   "verdict": "true",
+   "line": "The 1888 book gives the total length in inches, and the bill along its ridge:",
+   "key_sha256": "3ee0c589fe266184d2d0ea09640714876c5a365824f56fda795c36015cf81507",
+   "note": "The grounds read \"Total length 25·5 inches; bill, along the ridge 4·75\" and are cited as Buller's book of 1888, so an 1888 book giving these in inches is right.",
+   "rests_on": [
+    "size2"
+   ]
+  },
+  {
+   "bird": "Apteryx maxima",
+   "fact": "hab1",
+   "kind": "say",
+   "round": "3191",
+   "verdict": "true",
+   "line": "Forest, scrubland, pasture and tussock grassland can all be its home.",
+   "key_sha256": "4310fe7a5dfbdaa79a8bfb0dd13edb34c7979346be6d6fe9da1cb20d33c589df",
+   "note": "The grounds read \"will live in […]\", and the line lists the same four.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p2/s6"
+   ]
+  },
+  {
+   "bird": "Apteryx maxima",
+   "fact": "top",
+   "kind": "fig",
+   "round": "3191",
+   "verdict": "true",
+   "line": "Habitat’s upper limit: 1,500 m",
+   "key_sha256": "53c229248e22a9e44f7b7e084bbaf8fd4726a9b06b82e7270c0ccd8206046fe5",
+   "note": "The grounds read \"ranges in elevation […]\", so 1,500 m is the upper limit of its habitat.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p2/s5"
+   ]
+  },
+  {
+   "bird": "Apteryx maxima",
+   "fact": "most",
+   "kind": "fig",
+   "round": "3191",
+   "verdict": "true",
+   "line": "Where most live: 700–1,100 m",
+   "key_sha256": "bd35122c8930ecd46a2f8ba3f9e8f6c388544f90d4a1024ffa8b2063ac9c160d",
+   "note": "The grounds read \"the majority are […]\", which \"most live\" renders fairly.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p2/s5"
+   ]
+  },
+  {
+   "bird": "Apteryx maxima",
+   "fact": "hab2",
+   "kind": "say",
+   "round": "3191",
+   "verdict": "true",
+   "line": "Part of its habitat is high alpine country, rugged and with a harsh climate. That makes it a hard place for a number of introduced mammal predators, among them stoats, cats, ferrets and dogs.",
+   "key_sha256": "927248adedc6a4f434c3672b1f382914b327bda614411b62bce354409a9260d2",
+   "note": "The grounds read \"rugged topography and […]\"; the line keeps \"a number of\" and the part-of-habitat sense.",
+   "rests_on": [
+    "wp:lead/p1/s4"
+   ]
+  },
+  {
+   "bird": "Apteryx maxima",
+   "fact": "hab3",
+   "kind": "say",
+   "round": "3191",
+   "verdict": "true",
+   "line": "It lives in burrows that it builds itself, tangled like a maze. A single bird’s territory can hold up to fifty of them, and the bird often stays in a different one each day.",
+   "key_sha256": "8d98d53c50beb26da6e12d3d71f210e81ae0d130e569e5c200e5b7534097bb4d",
+   "note": "The grounds read \"complex, maze-like […]\" and \"often move around […]\"; the hedges \"up to\" and \"often\" are kept.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p2/s1",
+    "wp:Distribution_and_habitat/p2/s2",
+    "wp:Distribution_and_habitat/p2/s3"
+   ]
+  },
+  {
+   "bird": "Apteryx maxima",
+   "fact": "food1",
+   "kind": "say",
+   "round": "3191",
+   "verdict": "true",
+   "line": "Earthworms and grubs it digs out of the ground. On the surface it searches for snails, slugs, spiders, moths, crickets and beetles, among others.",
+   "key_sha256": "e8b54216e81932395a0758261683df7d326d5a9658adc07238575272dc555e93",
+   "note": "The grounds read \"In the ground […] list snails, slugs, spiders, moths, crickets and beetles among prey found on the ground; \"among others\" covers the rest of the list.",
+   "rests_on": [
+    "wp:Feeding/p1/s1"
+   ]
+  },
+  {
+   "bird": "Apteryx maxima",
+   "fact": "food2",
+   "kind": "say",
+   "round": "3191",
+   "verdict": "true",
+   "line": "Berries and seeds are on its menu as well.",
+   "key_sha256": "4144fc90c825a52edc82bce7bc5a3ce7dcb9c262291706c6ba2dbe79c6161a80",
+   "note": "The grounds read \"They will also […].\"",
+   "rests_on": [
+    "wp:Feeding/p1/s2"
+   ]
+  },
+  {
+   "bird": "Apteryx maxima",
+   "fact": "food2b",
+   "kind": "say",
+   "round": "3191",
+   "verdict": "true",
+   "line": "It tracks prey down by scent, or by feeling the vibrations the prey makes as it moves.",
+   "key_sha256": "5ce478fb80bbf24bc57ab4a702daa8c8ff3120f0331e27f66a615e151ddeec56",
+   "note": "The grounds read \"use their scenting […]\".",
+   "rests_on": [
+    "wp:Feeding/p1/s3"
+   ]
+  },
+  {
+   "bird": "Apteryx maxima",
+   "fact": "food3",
+   "kind": "say",
+   "round": "3191",
+   "verdict": "true",
+   "line": "It does not come out to hunt until half an hour after sunset.",
+   "key_sha256": "79d11dd8de423cc2132ed906ea293e2a0bba703e5c003e088f669e3d63c89377",
+   "note": "The grounds read \"do not emerge […]\"; half an hour is the same span.",
+   "rests_on": [
+    "wp:Feeding/p1/s5"
+   ]
+  },
+  {
+   "bird": "Apteryx maxima",
+   "fact": "clutch",
+   "kind": "fig",
+   "round": "3191",
+   "verdict": "doubt",
+   "line": "Eggs in a clutch: 1 egg",
+   "key_sha256": "b9f9782e9539cc6297f364aa2f606dd34d0798cc453dd3ccc607088bf6398645",
+   "note": "The ground says they \"can only […]\". That is a yearly count, not a clutch size, so the name \"Eggs in a clutch\" is not quite what the sentence gives the figure as.",
+   "rests_on": [
+    "wp:Breeding_and_nesting/p2/s11"
+   ]
+  },
+  {
+   "bird": "Apteryx maxima",
+   "fact": "hatch",
+   "kind": "fig",
+   "round": "3191",
+   "verdict": "true",
+   "line": "Days until the egg hatches: 75–85 days",
+   "key_sha256": "9cc03e52952f6e0eaae883b1267e3cef1f835bc4b48ce424fe6099d173c96949",
+   "note": "The ground says \"It takes 75 […]\", which matches the span and unit.",
+   "rests_on": [
+    "wp:Breeding_and_nesting/p2/s3"
+   ]
+  },
+  {
+   "bird": "Apteryx maxima",
+   "fact": "egglen",
+   "kind": "fig",
+   "round": "3191",
+   "verdict": "true",
+   "line": "An egg’s length: 12–13 cm",
+   "key_sha256": "3f517be3c7f3f64a1c2a334e90ae63c946d208cfa8fcf71f31b2f98c1347e32d",
+   "note": "The ground says \"measuring 12–13 cm ... in length\", which matches the length figure.",
+   "rests_on": [
+    "wp:Breeding_and_nesting/p1/s10"
+   ]
+  },
+  {
+   "bird": "Apteryx maxima",
+   "fact": "eggs1",
+   "kind": "say",
+   "round": "3191",
+   "verdict": "true",
+   "line": "The egg grows inside the female for about a month. She does not eat in that time: an egg takes up a quarter of the body mass of a kiwi.",
+   "key_sha256": "222430b48d49fd1f07a4984b9e80766b14fcd8ea3758dc59a8df129e2736caa0",
+   "note": "The ground says \"gestation period is […]\" and \"Females do not […]\". The hedge \"about\" is kept and a quarter equals a fourth.",
+   "rests_on": [
+    "wp:Breeding_and_nesting/p1/s8",
+    "wp:Breeding_and_nesting/p1/s9"
+   ]
+  },
+  {
+   "bird": "Apteryx maxima",
+   "fact": "nest1",
+   "kind": "say",
+   "round": "3191",
+   "verdict": "true",
+   "line": "The nest is in a burrow. Once the egg is laid the male sits on it, while his mate stands guard over the nest.",
+   "key_sha256": "71fdfd6a1b022c1ef409ed9fe740221b55c269370c005a1d169e22c4d59ea5e3",
+   "note": "The ground says \"Nests are made […]\" and \"the male incubates […]\".",
+   "rests_on": [
+    "wp:Breeding_and_nesting/p1/s2",
+    "wp:Breeding_and_nesting/p2/s1"
+   ]
+  },
+  {
+   "bird": "Apteryx maxima",
+   "fact": "nest1b",
+   "kind": "say",
+   "round": "3191",
+   "verdict": "true",
+   "line": "He goes off to hunt for a few hours and no more; she takes over meanwhile.",
+   "key_sha256": "d999252b4ede9a2f056f8112bc73497f585c4c55bde5463247a15d0fe7c15c33",
+   "note": "The ground says \"Males only leave […]\". \"And no more\" renders \"only\".",
+   "rests_on": [
+    "wp:Breeding_and_nesting/p2/s2"
+   ]
+  },
+  {
+   "bird": "Apteryx maxima",
+   "fact": "beh1",
+   "kind": "say",
+   "round": "3191",
+   "verdict": "true",
+   "line": "It is a bird of the night: by day it sleeps in a burrow.",
+   "key_sha256": "d1e884ce4b08d50f9f1545272d48b05ac02bd05e802fd56e31e7afc7599d47ee",
+   "note": "The ground says \"nocturnal, and will […]\".",
+   "rests_on": [
+    "wp:lead/p2/s2"
+   ]
+  },
+  {
+   "bird": "Apteryx maxima",
+   "fact": "beh1b",
+   "kind": "say",
+   "round": "3191",
+   "verdict": "true",
+   "line": "Where no predators live, it will come out in daylight too.",
+   "key_sha256": "922acf848d86aba9955ba347651a82203ac9c198be088a58501cd7b46f93b991",
+   "note": "The ground says \"If the kiwis […]\".",
+   "rests_on": [
+    "wp:Behaviour/p1/s2"
+   ]
+  },
+  {
+   "bird": "Apteryx maxima",
+   "fact": "beh2",
+   "kind": "say",
+   "round": "3191",
+   "verdict": "true",
+   "line": "Males defend their territory fiercely. Intruders are called at, chased or fought until they are out.",
+   "key_sha256": "22057a8a004553342b2e07e78a10061f9540138300045b8c1175e9c710b456e4",
+   "note": "The ground says \"Males are fiercely territorial\" and \"They will call […]\".",
+   "rests_on": [
+    "wp:Behaviour/p1/s5",
+    "wp:Behaviour/p1/s9"
+   ]
+  },
+  {
+   "bird": "Apteryx maxima",
+   "fact": "terr",
+   "kind": "fig",
+   "round": "3191",
+   "verdict": "true",
+   "line": "Territory one pair can hold: 25 ha",
+   "key_sha256": "ef35bfc58f9160ba8b06c9d098a8024c99c736984bee105a538299a741e58a33",
+   "note": "The ground says \"One pair's territory […]\". The line keeps the \"can\".",
+   "rests_on": [
+    "wp:Behaviour/p1/s7"
+   ]
+  },
+  {
+   "bird": "Apteryx maxima",
+   "fact": "dens",
+   "kind": "fig",
+   "round": "3191",
+   "verdict": "true",
+   "line": "At most, per square kilometre: 4–5 birds",
+   "key_sha256": "84f58946ef63c0838e594497e00a5991c877688cd904e1eb00e10f5f7a1e9341",
+   "note": "The ground says \"At most, four […]\"; the line keeps the hedge, the span and the unit.",
+   "rests_on": [
+    "wp:Behaviour/p1/s6"
+   ]
+  },
+  {
+   "bird": "Apteryx maxima",
+   "fact": "voice1",
+   "kind": "say",
+   "round": "3191",
+   "verdict": "true",
+   "line": "The male’s call is like a warbling whistle. The female’s warbles too, but sounds harsh and raspy. Other sounds it makes: hissing, growling and snapping its bill.",
+   "key_sha256": "8c2866d068cee6a155079ca822eff30c604dfd13ab7dda27ff9cbaddc8ee6c7a",
+   "note": "The ground says males have \"a […]\" and the female call […]\", and it lists \"growls, hisses, and […]\".",
+   "rests_on": [
+    "wp:Behaviour/p1/s11",
+    "wp:Behaviour/p1/s10"
+   ]
+  },
+  {
+   "bird": "Apteryx maxima",
+   "fact": "which",
+   "kind": "say",
+   "round": "3191",
+   "verdict": "true",
+   "line": "The 1888 book speaks of the west coast of the South Island, and the map fills the area called West Coast whole. The rest of the South Island is left plain. The high ranges above Okarita, which the book names there, are not drawn by themselves.",
+   "key_sha256": "916f2dc2e13b839ed2fec3d68ffca85fcf5a57bf5d3af4e595cc0900f0053ab4",
+   "note": "The legend maps the book's words \"the west coast of the South Island\" to West Coast, the map fills only West Coast, and it lists \"the high ranges above Okarita\" as \"Named in the book, not drawn\". The 1888 date matches the source line.",
+   "rests_on": [
+    "range1"
+   ]
+  },
+  {
+   "bird": "Apteryx maxima",
+   "fact": "rng1",
+   "kind": "say",
+   "round": "3191",
+   "verdict": "true",
+   "line": "It lives nowhere but New Zealand, and there only in the South Island.",
+   "key_sha256": "3d080e82b4def162dcbe26ca997357351caabc4660141bef6797ac97091304aa",
+   "note": "Wikipedia says \"endemic to the […]\"; Wikidata says \"endemic to: New Zealand\".",
+   "rests_on": [
+    "wd:P183",
+    "wp:lead/p1/s1"
+   ]
+  },
+  {
+   "bird": "Apteryx maxima",
+   "fact": "rng1b",
+   "kind": "say",
+   "round": "3191",
+   "verdict": "true",
+   "line": "Once it lived in many parts of the island. Because invasive species prey on it, it is now left in only three areas.",
+   "key_sha256": "fca425638c336d95c0e7c4fa5d5f4c01c4c8416755dd476ed3d935a068a2e012",
+   "note": "The ground says \"once lived in […]\".",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s1"
+   ]
+  },
+  {
+   "bird": "Apteryx maxima",
+   "fact": "rng2",
+   "kind": "say",
+   "round": "3191",
+   "verdict": "true",
+   "line": "Almost all live in mountain country: in the north-west of Nelson, on the north-west coast and in the Southern Alps. A smaller share live on islands kept as reserves.",
+   "key_sha256": "af9f384c627f258ee8212971dac9b8e82225395013dd70ff36f9ea5dae1cc039",
+   "note": "The ground says \"almost all in […]\" and \"A minority live […]\".",
+   "rests_on": [
+    "wp:lead/p1/s8",
+    "wp:lead/p1/s9"
+   ]
+  },
+  {
+   "bird": "Apteryx maxima",
+   "fact": "rngb",
+   "kind": "say",
+   "round": "3191",
+   "verdict": "true",
+   "line": "An 1888 book speaks of the high ranges above Okarita, on the west coast of the South Island: there, according to the native people living in the place, this kiwi was tolerably common.",
+   "key_sha256": "1a659714aa203b7a495402b6afc022990c710a46334b22dd4228203fbed85260",
+   "note": "Buller 1888 says \"on the high ranges above Okarita, on the west coast of the South Island, where, according to the resident natives, this large Grey Kiwi is tolerably common\". The book and year are given right.",
+   "rests_on": [
+    "range1"
+   ]
+  },
+  {
+   "bird": "Apteryx maxima",
+   "fact": "status-wp",
+   "kind": "say",
+   "round": "3191",
+   "verdict": "true",
+   "line": "Its listing of 1988 was Least Concern. Today the IUCN classes it as vulnerable.",
+   "key_sha256": "8bed11f4048e064a0cdd3dc12dc6728652f8dbd8209dd05acdabea8da9ee8378",
+   "note": "The ground says \"In 1988, the […]\" and \"currently classified by […]\".",
+   "rests_on": [
+    "wp:Status/p2/s2",
+    "wp:Status/p2/s3"
+   ]
+  },
+  {
+   "bird": "Apteryx maxima",
+   "fact": "c5",
+   "kind": "fig",
+   "round": "3191",
+   "verdict": "true",
+   "line": "Chicks that survive: 5%",
+   "key_sha256": "cdef4b15aa5cb817c66bbaa820d891cc0ace4095ec88a074bd6e5dfaf348ac62",
+   "note": "The ground says \"leading to a […]\"; the figure and its name match.",
+   "rests_on": [
+    "wp:Status/p1/s3"
+   ]
+  },
+  {
+   "bird": "Apteryx maxima",
+   "fact": "c60",
+   "kind": "fig",
+   "round": "3191",
+   "verdict": "true",
+   "line": "With pest control: about 60%",
+   "key_sha256": "ede4c55f3749008c91a8d9947625eaa69e5dd64f326f01c9cd7430da2e6a2ab0",
+   "note": "The ground says \"raised to about […]\"; the line keeps the \"about\".",
+   "rests_on": [
+    "wp:Status/p2/s9"
+   ]
+  },
+  {
+   "bird": "Apteryx maxima",
+   "fact": "con0",
+   "kind": "say",
+   "round": "3191",
+   "verdict": "true",
+   "line": "Fewer than 16,000 of these kiwi are left. Since 1900 their numbers have dropped by 90%, and by 43% in the last 45 years alone.",
+   "key_sha256": "8da9531c8096557652cd2ea7d1c0569390cea5e4388ccceeed2b32aabcc4f69d",
+   "note": "The grounds say 'Fewer than 16,000 […]' and give 'a decrease in […]'; the line matches both.",
+   "rests_on": [
+    "wp:Status/p2/s7",
+    "wp:Status/p1/s5"
+   ]
+  },
+  {
+   "bird": "Apteryx maxima",
+   "fact": "con1",
+   "kind": "say",
+   "round": "3191",
+   "verdict": "true",
+   "line": "Invasive stoats, ferrets, dogs and pigs often prey on it.",
+   "key_sha256": "6b554dff431e07af2ef08697c82397446547b4610f7d4aec3d3f86646dcd7347",
+   "note": "The grounds say 'often preyed upon […]'. The line keeps 'often' and names the same four animals.",
+   "rests_on": [
+    "wp:Status/p1/s3"
+   ]
+  },
+  {
+   "bird": "Apteryx maxima",
+   "fact": "con1b",
+   "kind": "say",
+   "round": "3191",
+   "verdict": "true",
+   "line": "A grown bird is large and powerful enough to fend off most of its attackers, but a dog can kill even an adult.",
+   "key_sha256": "b302e9239195bc8c8d932b74546f00eb76242a036f45fc542ed569265494767b",
+   "note": "The grounds say 'adult great spotted […]' and 'dogs are able […]'; the line keeps 'most'.",
+   "rests_on": [
+    "wp:Survival/p1/s1",
+    "wp:Survival/p1/s2"
+   ]
+  },
+  {
+   "bird": "Apteryx maxima",
+   "fact": "ff1",
+   "kind": "say",
+   "round": "3191",
+   "verdict": "true",
+   "line": "The egg is so large that the female finds carrying it uncomfortable. To ease the pain she dips her belly into puddles when she comes out of the burrow.",
+   "key_sha256": "146870d147492218e559e9c5aadc268502e5a655d8cf4e2c396285025c7f0886",
+   "note": "The grounds say 'Because of the […]; the line matches.",
+   "rests_on": [
+    "wp:Breeding_and_nesting/p1/s13",
+    "wp:Breeding_and_nesting/p1/s14"
+   ]
+  },
+  {
+   "bird": "Apteryx maxima",
+   "fact": "ff2",
+   "kind": "say",
+   "round": "3191",
+   "verdict": "true",
+   "line": "Just getting out of the egg takes a chick two to three days. Once it has hatched its parents abandon it, and after ten days it ventures from the burrow to hunt.",
+   "key_sha256": "dbe67224ffbc209caf8c4997708a74c22f36698b0ea73868d4e15de540c37869",
+   "note": "The grounds say 'takes 2 to […]' and 'After ten days […]'; the line matches all three.",
+   "rests_on": [
+    "wp:Breeding_and_nesting/p2/s4",
+    "wp:Breeding_and_nesting/p2/s5",
+    "wp:Breeding_and_nesting/p2/s6"
+   ]
+  },
+  {
+   "bird": "Apteryx maxima",
+   "fact": "ff3",
+   "kind": "say",
+   "round": "3191",
+   "verdict": "true",
+   "line": "A pair can stay together for a long time: sometimes twenty years.",
+   "key_sha256": "62935afcab26519caf9a6ea3df7b2857b1da1962765d660d8c85b0afc54d0a88",
+   "note": "The grounds say 'pairings sometimes lasting […]'; the line keeps 'sometimes'.",
+   "rests_on": [
+    "wp:Breeding_and_nesting/p1/s1"
+   ]
+  },
+  {
+   "bird": "Apteryx maxima",
+   "fact": "ff3b",
+   "kind": "say",
+   "round": "3191",
+   "verdict": "true",
+   "line": "On average, one of these kiwi lives 30 to 40 years.",
+   "key_sha256": "d79693bc001ac9bde2dd4f6997b8686466a1e6e01f9bb56c89d20346e9c85c34",
+   "note": "The grounds say 'Average lifespan is […]'; the line keeps the average and the span.",
+   "rests_on": [
+    "wp:Description/p2/s6"
+   ]
+  },
+  {
+   "bird": "Apteryx maxima",
+   "fact": "nam1",
+   "kind": "say",
+   "round": "3191",
+   "verdict": "true",
+   "line": "Two more names for it are roroa and great grey kiwi. “Spotted” is for the black spots that mark its feathers.",
+   "key_sha256": "421763f6c1d0419f790de21be56a0878ce70c253ab28c5b16f3765df9bcd058a",
+   "note": "The grounds give 'Great grey kiwi […]' as other names, and say 'The common name […]'; the line matches.",
+   "rests_on": [
+    "wp:lead/p1/s1",
+    "wp:Description/p2/s2"
+   ]
+  },
+  {
+   "bird": "Apteryx maxima",
+   "fact": "nam1b",
+   "kind": "say",
+   "round": "3191",
+   "verdict": "true",
+   "line": "An 1888 book heads its account “Large Grey Kiwi”.",
+   "key_sha256": "385063c72fa3842f968842d4a1dbdb535e0b8b335464899d53d66edca70391e8",
+   "note": "Buller's 1888 History of the Birds of New Zealand heads the account 'APTERYX HAASTI. (LARGE GREY KIWI.)'. The book and year are right, and the heading does carry 'Large Grey Kiwi'.",
+   "rests_on": [
+    "H:s"
+   ]
+  },
+  {
+   "bird": "Apteryx maxima",
+   "fact": "nam4",
+   "kind": "say",
+   "round": "3191",
+   "verdict": "true",
+   "line": "An 1888 book tells what the Maori living there said on seeing the first examples that were brought in: that this was the young of the Roaroa, a kiwi said to be considerably bigger than the Tokoeka.",
+   "key_sha256": "b19c1e1a3b777b96f356d845d51772d287c6d732719816feb4bed083cab7f305",
+   "note": "Buller 1888 p. 331 says 'The resident Maoris, on seeing the first examples that were brought in, said that this was the young of the Roaroa, a Kiwi said to exceed considerably in size the Tokoeka'; the line matches and keeps 'said to'.",
+   "rests_on": [
+    "range3"
+   ]
+  },
+  {
+   "bird": "Apteryx maxima",
+   "fact": "nam4b",
+   "kind": "say",
+   "round": "3191",
+   "verdict": "true",
+   "line": "Before science knew this bird, several stories went round about a big kiwi known as the Maori roaroa.",
+   "key_sha256": "ac1abb85dd8b02f25a6dfdff747183bdd111ba309d45f36ce30e3517c0e539aa",
+   "note": "The source says \"several stories circulated […]\" before it \"was known to science\". The line restates this plainly.",
+   "rests_on": [
+    "wp:Taxonomy_and_etymology/p3/s1"
+   ]
+  },
+  {
+   "bird": "Apteryx maxima",
+   "fact": "note-1",
+   "kind": "note",
+   "round": "3191",
+   "verdict": "true",
+   "line": "The habitat begins at sea level.",
+   "key_sha256": "715ad680600c2a493770b86be11dad5f0320e4b6a6f0117d1e087a815ef94dcb",
+   "note": "The source says the habitat \"ranges in […]\", so it does begin at sea level.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p2/s5",
+    "wp:Distribution_and_habitat/p2/s5"
+   ]
+  },
+  {
+   "bird": "Apteryx maxima",
+   "fact": "note-2",
+   "kind": "note",
+   "round": "3191",
+   "verdict": "true",
+   "line": "The egg is about a quarter as long as the female is tall.",
+   "key_sha256": "f0f99055c8e6decac29a27e7c9ad9be2ebe5a4f1605f8ccb15150f229e60b89c",
+   "note": "The egg is \"12–13 cm\" long and \"the female is […] tall\". That is a quarter (12.5 cm) within the span, and the line keeps the hedge \"about\".",
+   "rests_on": [
+    "wp:Breeding_and_nesting/p1/s10",
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Apteryx maxima",
+   "fact": "note-3",
+   "kind": "note",
+   "round": "3191",
+   "verdict": "true",
+   "line": "The book names “the high ranges above Okarita”, and the map does not draw it: ranges of mountains above one place, and no area of the map’s set has the name Okarita; the coast the book sets them on is drawn.",
+   "key_sha256": "7aef9e90eb3787ff8ee4f33a9287fcfde9aef9c3c875c7287373ddb93ab7f921",
+   "note": "The book places the birds \"on the high ranges above Okarita, on the west coast of the South Island\". Ranges above one place are no area to fill, and the map (shown under note-4) draws West Coast.",
+   "rests_on": [
+    "range1"
+   ]
+  },
+  {
+   "bird": "Apteryx maxima",
+   "fact": "note-4",
+   "kind": "note",
+   "round": "3191",
+   "verdict": "true",
+   "line": "The map is filled from a book of 1888 and shows the area West Coast alone: the South Island, which the first line below names, is filled in this one part only. The places of the second line (north-west Nelson, the north-west coast, the Southern Alps) are no areas of the map’s set, and none is drawn by itself.",
+   "key_sha256": "de0ad445b9cf456eab692b75c5208a5c9e255358519dbe825fb29566630112d5",
+   "note": "The map is \"Lives: West Coast\" only, from Buller's 1888 book, and the first line names the South Island. The map lists \"north-west Nelson\", \"the north-west coast\" and \"the […]\" as nothing drawn; the set's own names are not given here, so that part is judged by what the map shows.",
+   "rests_on": [
+    "range1",
+    "wd:P183",
+    "wp:lead/p1/s1",
+    "wp:lead/p1/s8",
+    "wp:lead/p1/s9",
+    "range1"
+   ]
+  },
+  {
+   "bird": "Apteryx maxima",
+   "fact": "note-5",
+   "kind": "note",
+   "round": "3191",
+   "verdict": "true",
+   "line": "Intensive trapping and poisoning of pests raised the rate.",
+   "key_sha256": "d7ff4833e1fd4ec319760194ece19bd3cad22201b8a89e00afa3c9440aee7ce3",
+   "note": "The source says \"Thanks to intensive […]%\".",
+   "rests_on": [
+    "wp:Status/p1/s3",
+    "wp:Status/p2/s9"
+   ]
+  },
+  {
+   "bird": "Apteryx maxima",
+   "fact": "map-1",
+   "kind": "map",
+   "round": "3191",
+   "verdict": "true",
+   "line": "On the map the area “West Coast” (a state of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “the west coast of the South Island”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "3fe453fbb740afe5c64164c4428877fd0f5c5a08d2a968f888e8567617848ce5",
+   "note": "The book's words \"on the west coast of the South Island, where ... this large Grey Kiwi is tolerably common\" say the bird is found there, which carries \"Lives\". The book means only the ranges above Okarita, a part of the area; under the rule that is no fault.",
+   "rests_on": [
+    "range1"
+   ]
+  },
+  {
+   "bird": "Apteryx maxima",
+   "fact": "status-read-1",
+   "kind": "status",
+   "round": "3191",
+   "verdict": "true",
+   "line": "Wikidata gives this bird the Red List status “vulnerable” (from the Red List’s edition of 2021). The sentence of Wikipedia’s given as the ground states no other Red List status of the bird, and no newer year for its Red List status: the page need not show it beside Wikidata’s.",
+   "key_sha256": "656e01a3460b594783b6597d9d0b8611f2ef3a556678980fe2a7f658c0bbacee",
+   "note": "The sentence \"This has led […]\" states only vulnerable and gives no year.",
+   "rests_on": [
+    "wp:lead/p1/s7"
+   ]
+  },
+  {
+   "bird": "Apteryx maxima",
+   "fact": "label-1",
+   "kind": "label",
+   "round": "3191",
+   "verdict": "true",
+   "line": "The biggest kiwi",
+   "key_sha256": "e2f02b8dd3acd732976cf06b2bbae9a250580fb8cef69d756309aab3bc5a55f5",
+   "note": "The article says \"It is the […].\" That carries the title over the size, the flightlessness and the name maxima (\"largest\").",
+   "rests_on": [
+    "wp:lead/p1/s3",
+    "wp:lead/p1/s2",
+    "wp:Taxonomy_and_etymology/p2/s2",
+    "wp:Description/p1/s2",
+    "wp:Description/p1/s2",
+    "wp:Taxonomy_and_etymology/p4/s3",
+    "wp:lead/p1/s1"
+   ]
+  },
+  {
+   "bird": "Apteryx maxima",
+   "fact": "label-2",
+   "kind": "label",
+   "round": "3191",
+   "verdict": "true",
+   "line": "Size and look",
+   "key_sha256": "5850b931da0239209670a4554178b8f747376028e93463e8ff8d2d535f8810b0",
+   "note": "What stands under the title gives heights, bill length, body shape, plumage, nostrils and eyes, and Buller's description and measurements. All of these are size and look.",
+   "rests_on": [
+    "wp:Description/p1/s1",
+    "wp:Description/p1/s1",
+    "wp:Description/p1/s2",
+    "wp:Description/p1/s3",
+    "wp:Description/p1/s7",
+    "wp:Description/p1/s8",
+    "wp:Description/p1/s4",
+    "wp:Description/p1/s5",
+    "size3",
+    "size2",
+    "size2"
+   ]
+  },
+  {
+   "bird": "Apteryx maxima",
+   "fact": "label-3",
+   "kind": "label",
+   "round": "3191",
+   "verdict": "true",
+   "line": "A female’s height",
+   "key_sha256": "c2f2340b3f0d9c38c138786d533be1ea2932c75a4d846cc0140ffdde6df3dd6e",
+   "note": "The sentence says 'the female is […]', so 'A female's height' matches the 50 cm beneath it.",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Apteryx maxima",
+   "fact": "label-4",
+   "kind": "label",
+   "round": "3191",
+   "verdict": "true",
+   "line": "On the game card, the nest is:",
+   "key_sha256": "248b79cfcb03da0417a0a9ea502bf026f058f41350eb4da703d7f8016e7621a5",
+   "note": "The game card prints 'nest: wild', and the label only introduces what the card prints.",
+   "rests_on": [
+    "card:nest"
+   ]
+  },
+  {
+   "bird": "Apteryx maxima",
+   "fact": "label-5",
+   "kind": "label",
+   "round": "3191",
+   "verdict": "true",
+   "line": "Behaviour and voice",
+   "key_sha256": "813cd23e95c6617c6425705ce038f86335b1100331fe8e71684be60fdb71e705",
+   "note": "What stands under the title covers nocturnal habits, territoriality and density ('nocturnal', 'fiercely territorial', 'call, chase, or fight') and calls ('warbling whistle', 'growls, hisses, and […]'). The title claims nothing beyond these. The hedges 'can be' 25 ha and 'At most' 4–5 belong to those figures, not to the title.",
+   "rests_on": [
+    "wp:lead/p2/s2",
+    "wp:Behaviour/p1/s2",
+    "wp:Behaviour/p1/s5",
+    "wp:Behaviour/p1/s9",
+    "wp:Behaviour/p1/s7",
+    "wp:Behaviour/p1/s6",
+    "wp:Behaviour/p1/s11",
+    "wp:Behaviour/p1/s10"
+   ]
+  },
+  {
+   "bird": "Apteryx maxima",
+   "fact": "eggs-year",
+   "kind": "fig",
+   "round": "3192",
+   "verdict": "true",
+   "line": "Eggs in a year, at most: 1 egg",
+   "key_sha256": "6921f5f44cb5e663f1cc98a78895e1d0797c5e8a03b90cc6e60752ecaa6823e2",
+   "note": "The sentence says the bird 'can only produce […]'. 'At most 1 egg' in a year says no more than that.",
+   "rests_on": [
+    "wp:Breeding_and_nesting/p2/s11"
+   ]
+  },
+  {
+   "bird": "Apteryx maxima",
+   "fact": "nf-clutch",
+   "kind": "none",
+   "round": "3192",
+   "verdict": "true",
+   "line": "Not shown: the eggs of one clutch. Wikipedia counts this bird’s eggs by the year and not by the clutch; that figure stands under Nesting. Read for it: Wikipedia, “Great spotted kiwi”, the revision of 25 November 2026: the word “clutch” stands in no sentence, list, table, caption or box; one sentence of the section Breeding and nesting (paragraph 2, sentence 11) says how many eggs the bird can produce in a year, and the page shows that figure. Wikidata, item Q730091, as it stood on 2 November 2026: no clutch size. Buller, 1888, vol. 2, pp. 330–331, the passages of the bird’s account: nothing on eggs.",
+   "key_sha256": "d292faf760c5a2cc5eb77f11b62d5be9d60719f5110dad83fb560c9f12c11bc3",
+   "note": "'Clutch' stands nowhere in the article, and the year figure is in Breeding_and_nesting/p2/s11 ('only produce one […] the line says. Wikidata has no P7725 litter size, and the Buller passages say nothing of eggs."
+  }
+ ]
+}

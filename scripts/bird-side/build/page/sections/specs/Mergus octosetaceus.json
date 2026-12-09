@@ -1,0 +1,695 @@
+{
+ "bird": "Mergus octosetaceus",
+ "slug": "brazilian-merganser",
+ "name": "Brazilian Merganser",
+ "sources": {
+  "wikipedia": "Brazilian_merganser",
+  "wikidata": "Q907237"
+ },
+ "why": [
+  "The article opens with how threatened this duck is and how few are left. So the lead is that: the count the article gives for the whole bird, its two counts for single places, and the few kept by people.",
+  "The bird has no book and no picture: the page rests on the article, the item’s status and the card’s nest. Its map is filled only for two states of Brazil that one sentence names, each with its river; the one block of Wikipedia’s words holds two calls written out, and the usual clutch stands on one ruler beside the seven eggs that one female laid at the zoo."
+ ],
+ "parts": [
+  {
+   "part": "lead",
+   "title": "The threatened diving duck",
+   "tiles": [
+    {
+     "line": {
+      "id": "lead1",
+      "say": "Few waterfowl in the world are as threatened as this diving duck from South America.",
+      "on": [
+       "wp:lead/p1/s1",
+       "wp:lead/p1/s2"
+      ]
+     },
+     "big": true
+    },
+    {
+     "figs": [
+      {
+       "kicker": "How many there are believed to be",
+       "stat": {
+        "id": "pop",
+        "fig": "250",
+        "unit": "birds",
+        "as": "less than 250 birds",
+        "on": [
+         "wp:Population/p1/s1"
+        ],
+        "q": "under"
+       }
+      }
+     ]
+    },
+    {
+     "line": {
+      "id": "cnt1",
+      "say": "As of 2006 the region of the Serra da Canastra had 47 of them: 19 were young and 28 were adults.",
+      "on": [
+       "wp:Population/p1/s5"
+      ]
+     },
+     "more": {
+      "id": "cnt1b",
+      "say": "On the Novo river, in the Jalapão region, 13 were estimated in 2009/2010: four pairs and some adults living alone.",
+      "on": [
+       "wp:Population/p1/s8"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "lead2",
+      "say": "In Brazil and in Czechia, people keep a small number of them in captivity.",
+      "on": [
+       "wp:lead/p1/s2"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "size",
+   "title": "Size and look",
+   "tiles": [
+    {
+     "figs": [
+      {
+       "kicker": "A grown bird’s size",
+       "stat": {
+        "id": "len",
+        "fig": "49–56",
+        "unit": "cm",
+        "as": "49 to 56 centimetres",
+        "on": [
+         "wp:Description/p1/s5"
+        ]
+       }
+      }
+     ]
+    },
+    {
+     "line": {
+      "id": "look1",
+      "say": "Slim and dark, this duck wears a glossy hood of dark green, with a long crest.",
+      "on": [
+       "wp:Description/p1/s1"
+      ]
+     },
+     "more": {
+      "id": "look1b",
+      "say": "Above it is dark grey; the breast is a lighter grey, the belly whitish. A white patch called the speculum shows well in flight.",
+      "on": [
+       "wp:Description/p1/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "bill1",
+      "say": "Its bill is black, long and thin, with sharp, jagged edges that look like a great many teeth.",
+      "on": [
+       "wp:lead/p1/s3",
+       "wp:Description/p1/s3"
+      ]
+     },
+     "more": {
+      "id": "bill1b",
+      "say": "Legs and feet are red.",
+      "on": [
+       "wp:Description/p1/s3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "sex1",
+      "say": "Male and female have the same colours, but she is smaller and her bill is shorter. Her crest is usually shorter too, and looks more worn.",
+      "on": [
+       "wp:Description/p1/s4",
+       "wp:Description/p1/s1"
+      ]
+     },
+     "more": {
+      "id": "young1",
+      "say": "A young bird is mainly black; its throat and breast are white.",
+      "on": [
+       "wp:Description/p1/s6"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "habitat",
+   "tiles": [
+    {
+     "line": {
+      "id": "hab1",
+      "say": "It lives on clean rivers and streams that have rapids, with plants growing along the banks.",
+      "on": [
+       "wp:Habitat/p1/s1"
+      ]
+     },
+     "more": {
+      "id": "hab1b",
+      "say": "These waters lie in remote, mountainous regions, and the ducks are thinly spread there.",
+      "on": [
+       "wp:Habitat/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "terr",
+      "say": "A pair holds a stretch of river 8 to 14 km long, and keeps it for good.",
+      "on": [
+       "wp:Description/p3/s1"
+      ]
+     },
+     "more": {
+      "id": "hab2",
+      "say": "How long it is depends on how many fit places to nest and to feed the river offers.",
+      "on": [
+       "wp:Description/p3/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "hab2b",
+      "say": "These ducks need a great deal of room, yet their habitat is dwindling fast.",
+      "on": [
+       "wp:Habitat/p1/s5"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "food",
+   "tiles": [
+    {
+     "line": {
+      "id": "food1",
+      "say": "Fish is its main food. It eats molluscs, insects and the larvae of insects too.",
+      "on": [
+       "wp:Description/p4/s1"
+      ]
+     }
+    },
+    {
+     "tiles": [
+      {
+       "icon": "delapouite/flying-beetle",
+       "word": {
+        "id": "eat1",
+        "wpw": "wp:Description/p4/s1",
+        "from": "insects"
+       }
+      },
+      {
+       "icon": "lorc/maggot",
+       "word": {
+        "id": "eat2",
+        "wpw": "wp:Description/p4/s1",
+        "from": "larvae"
+       }
+      }
+     ],
+     "tiles_note": "It eats these besides fish. A beetle stands for “insects”; the larvae are those of insects."
+    },
+    {
+     "line": {
+      "id": "food2",
+      "say": "It catches fish by diving, both in the rapids of a river and in its backwater.",
+      "on": [
+       "wp:Description/p4/s2"
+      ]
+     },
+     "more": {
+      "id": "food2b",
+      "say": "The birds usually do this in pairs.",
+      "on": [
+       "wp:Description/p4/s2"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "nesting",
+   "tiles": [
+    {
+     "figs": [
+      {
+       "kicker": "Eggs in a clutch",
+       "stat": {
+        "id": "clutch",
+        "fig": "3–6",
+        "unit": "eggs",
+        "as": "usually lays three to six eggs",
+        "on": [
+         "wp:Description/p3/s4"
+        ],
+        "q": "usually"
+       }
+      }
+     ]
+    },
+    {
+     "line": {
+      "id": "nest1",
+      "say": "The best places for its nest are holes: a hollow in a tree, a crack in the rocks, or an old burrow that is no longer used.",
+      "on": [
+       "wp:Description/p3/s2"
+      ]
+     },
+     "more": {
+      "id": "sit1",
+      "say": "Only the female sits on the eggs.",
+      "on": [
+       "wp:Description/p3/s6"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "eggs1",
+      "say": "June and July are the usual months for the eggs; the chicks hatch in the July and August that follow.",
+      "on": [
+       "wp:Description/p3/s4"
+      ]
+     },
+     "more": {
+      "id": "eggs1b",
+      "say": "The young can fly once September or October has come.",
+      "on": [
+       "wp:Description/p3/s5"
+      ]
+     }
+    },
+    {
+     "card": {
+      "id": "card-nest",
+      "card": "nest"
+     },
+     "label": "On the game card, the nest is:"
+    }
+   ]
+  },
+  {
+   "part": "behaviour",
+   "tiles": [
+    {
+     "line": {
+      "id": "voice1",
+      "say": "Mostly it is a silent bird, but in some situations it may give barking calls. Four calls are on record.",
+      "on": [
+       "wp:Description/p2/s1",
+       "wp:Description/p2/s2"
+      ]
+     },
+     "more": {
+      "id": "voice2",
+      "say": "The male’s call sounds like a dog barking. The alarm call, given in flight, is a harsh krack-krack.",
+      "on": [
+       "wp:Description/p2/s4",
+       "wp:Description/p2/s3"
+      ]
+     }
+    },
+    {
+     "wp": {
+      "id": "call",
+      "wpq": "wp:Description/p2/s4",
+      "from": "females make a harsh rrr-rrrr",
+      "to": "rak-rak-rak"
+     },
+     "lead_in": "Two more calls, in Wikipedia’s words"
+    },
+    {
+     "line": {
+      "id": "duck1",
+      "say": "A duckling’s call is ik-ik-ik, high in pitch.",
+      "on": [
+       "wp:Description/p2/s5"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "terr1",
+      "say": "These ducks guard their ground hard: the land beside the fast water as well as long stretches of the river itself.",
+      "on": [
+       "wp:Habitat/p1/s2"
+      ]
+     },
+     "more": {
+      "id": "stay1",
+      "say": "It is known as a bird that stays put on the waters where it has its territory. Even after its habitat has gone, it does not move away.",
+      "on": [
+       "wp:Habitat/p1/s3",
+       "wp:Habitat/p1/s4"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "range",
+   "map_wikipedia": [
+    {
+     "area": "BR-GO",
+     "kind": "lives",
+     "rule": "part",
+     "word": {
+      "id": "mapw2",
+      "wpw": "wp:Threat/p3/s2",
+      "from": "Goiás (rio Paranã)"
+     }
+    },
+    {
+     "area": "BR-TO",
+     "kind": "lives",
+     "rule": "part",
+     "word": {
+      "id": "mapw3",
+      "wpw": "wp:Threat/p3/s2",
+      "from": "Tocantins (rio Novo)"
+     }
+    }
+   ],
+   "which": {
+    "id": "which",
+    "say": "Goiás and Tocantins are filled whole, though the sentence places the bird on one river in each: the Paranã and the Novo.",
+    "on": [
+     "wp:Threat/p3/s2"
+    ]
+   },
+   "map_note": {
+    "text": "Filled only for one sentence of Wikipedia’s, which names states of Brazil: Brazil is filled in Goiás and Tocantins alone, not whole. Paraná, which that sentence names too, with its river Tibagi, is left plain. The Serra da Canastra, in the lines below, has no area of its own on this map and is not drawn. Argentina is left plain: the lines place the bird there on one stream in Misiones. Paraguay is left plain too: its last report is of 1984, and the lines say only that a few may still live there.",
+    "of": [
+     "mapw2",
+     "mapw3",
+     "rng1",
+     "rng1p",
+     "rng2",
+     "rng2b",
+     "rng3",
+     "rng3b"
+    ]
+   },
+   "tiles": [
+    {
+     "line": {
+      "id": "rng1",
+      "say": "Once it lived in the central south of Brazil and in the neighbouring parts of Paraguay and Argentina.",
+      "on": [
+       "wp:Population/p1/s2"
+      ]
+     },
+     "more": {
+      "id": "rng1p",
+      "say": "From Paraguay the last report is of 1984, and hardly any habitat is left there. Some local reports have it that a few may still live there.",
+      "on": [
+       "wp:Population/p2/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "rng2",
+      "say": "Today every confirmed population is in Brazil, but for a newer one in Argentina. Of most of them very little is known.",
+      "on": [
+       "wp:Population/p1/s3"
+      ]
+     },
+     "more": {
+      "id": "rng2b",
+      "say": "The best-known population, and the most important, lives in the region of the Serra da Canastra. The populations lie hundreds of kilometres apart.",
+      "on": [
+       "wp:Population/p1/s4"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "rng3",
+      "say": "In 2002 it turned up in Argentina, on a stream in Misiones named Arroyo Uruzu: the country’s first record for ten years.",
+      "on": [
+       "wp:Population/p2/s1",
+       "wp:Threat/p4/s4"
+      ]
+     },
+     "more": {
+      "id": "rng3b",
+      "say": "When the Urugua-i reservoir was filled, between 1989 and 1991, Argentina’s birds were hit hard. Since that dam was built they have been seen only on the Uruzu, a stream that flows into the Urugua-i.",
+      "on": [
+       "wp:Threat/p4/s2",
+       "wp:Threat/p4/s4"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "conservation",
+   "tiles": [
+    {
+     "status": {
+      "id": "status",
+      "wd": "P141"
+     }
+    },
+    {
+     "line": {
+      "id": "threat1",
+      "say": "It is very sensitive to the harm or loss of its habitat, which people mostly cause. A major threat is silt building up in rivers, caused by spreading farms, mining, soil erosion and the felling of forests.",
+      "on": [
+       "wp:Threat/p1/s1",
+       "wp:Threat/p1/s2"
+      ]
+     },
+     "more": {
+      "id": "threat1b",
+      "say": "Hydropower plants are planned on rivers where it has been found. They change creeks, streams and rivers into murky lakes.",
+      "on": [
+       "wp:Threat/p3/s2",
+       "wp:Threat/p3/s3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "zoo1",
+      "say": "A zoo in Brazil, Itatiba Zooparque, leads the programme that breeds the bird in captivity. The first eggs collected hatched there in 2011.",
+      "on": [
+       "wp:Conservation/p1/s1",
+       "wp:Conservation/p1/s2"
+      ]
+     },
+     "more": {
+      "id": "zoo2",
+      "say": "At that zoo, seven fertilised eggs from one female have all hatched: a first.",
+      "on": [
+       "wp:Conservation/p1/s2",
+       "wp:Conservation/p1/s3",
+       "wp:Conservation/p1/s4"
+      ]
+     }
+    },
+    {
+     "ruler": {
+      "rows": [
+       {
+        "label": "A usual clutch",
+        "of": "clutch"
+       },
+       {
+        "label": "One female’s fertilised eggs, all hatched",
+        "other": true,
+        "stat": {
+         "id": "seven",
+         "fig": "7",
+         "unit": "eggs",
+         "as": "seven fertilized eggs",
+         "on": [
+          "wp:Conservation/p1/s4"
+         ]
+        }
+       }
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "fun",
+   "facts": [
+    {
+     "head": {
+      "id": "ff1",
+      "say": "Father and mother both look after the ducklings, and even bring food straight to them. Among ducks that is very unusual.",
+      "on": [
+       "wp:Description/p3/s6",
+       "wp:Description/p3/s7"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff2",
+      "say": "The old burrows it likes for a nest were mostly dug by armadillos.",
+      "on": [
+       "wp:Description/p3/s2"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff3",
+      "say": "As of 2025 the Prague Zoo was the only place outside Brazil to keep this duck. The first five ducklings there hatched in the spring of that year.",
+      "on": [
+       "wp:Conservation/p1/s5",
+       "wp:Conservation/p1/s6"
+      ]
+     }
+    }
+   ]
+  }
+ ],
+ "candidates": [
+  {
+   "say": "Near the park’s headquarters, on the São Francisco river, people have seen 70 of the birds.",
+   "on": [
+    "wp:Population/p1/s7"
+   ],
+   "why": "the sentence names no year, and its 70 sits ill beside the 47 that another sentence gives for the whole region as of 2006"
+  },
+  {
+   "say": "The national park of the Serra da Canastra holds most of the mergansers.",
+   "on": [
+    "wp:Population/p1/s6"
+   ],
+   "why": "the sentence does not tell whether it means most of the region’s birds or most of all; the line on the region stands without it"
+  },
+  {
+   "say": "Grown birds are believed to stay on one territory the whole year, though so little is known of how they move that this is a guess.",
+   "on": [
+    "wp:Description/p3/s8"
+   ],
+   "why": "Behaviour tells the firmer statement of the article’s part on habitat (a bird that stays put); the two are set side by side in the doubts"
+  },
+  {
+   "say": "It is thought to breed in the southern winter, when rain is scarce and the rivers run low; this may differ from place to place.",
+   "on": [
+    "wp:Description/p3/s3"
+   ],
+   "why": "left out for length: the months of laying and hatching are told, and the sentence is itself a guess that may not hold everywhere"
+  },
+  {
+   "say": "Tourism is a threat too: rafting and canoeing disturb the fast rivers the ducks thrive on, and break into their breeding.",
+   "on": [
+    "wp:Threat/p5/s1",
+    "wp:Threat/p5/s5"
+   ],
+   "why": "Conservation has its four tiles: the status, the silt with the power plants, the zoo, and the ruler of eggs; the dam in Argentina is told under Range"
+  },
+  {
+   "say": "People hunted the bird for food and collected it as a specimen to show, which added to its decline.",
+   "on": [
+    "wp:Threat/p6/s3"
+   ],
+   "why": "left out for length, like tourism; the threats shown are the two the article calls major"
+  },
+  {
+   "say": "Inbreeding, pesticides and predation are further threats.",
+   "on": [
+    "wp:Threat/p6/s1"
+   ],
+   "why": "a bare list of three words, with nothing a child could picture; left out for length"
+  },
+  {
+   "say": "Very few birds live through all these threats, and the bird may soon be gone for good.",
+   "on": [
+    "wp:Threat/p6/s2"
+   ],
+   "why": "a forecast; how the bird fares is told by the status tile and by the counts in the lead"
+  },
+  {
+   "say": "In 2017 the zoo announced a first generation bred in captivity; in 2020 it announced 15 new ducklings, some of a second generation for the first time.",
+   "on": [
+    "wp:Conservation/p1/s2",
+    "wp:Conservation/p1/s3"
+   ],
+   "why": "left out for length; the line on the zoo gives the first hatching, and the line under it the seven eggs"
+  },
+  {
+   "say": "In autumn 2023 the Prague Zoo was sent a first group for breeding by the zoo in Brazil; visitors could see the birds from 2024.",
+   "on": [
+    "wp:Conservation/p1/s5"
+   ],
+   "why": "left out for length; the fun fact on Prague tells that it alone kept the bird outside Brazil, and when ducklings hatched"
+  },
+  {
+   "say": "Farmers in the region burn forest for fields that are moved from place to place, which harms plants, soil and the animals that live there.",
+   "on": [
+    "wp:Threat/p2/s2",
+    "wp:Threat/p2/s3"
+   ],
+   "why": "sentences on farming in general, with no word on the duck itself; the line on silt names the farms"
+  },
+  {
+   "say": "More than 150 waterfalls draw tourists to the Serra da Canastra.",
+   "on": [
+    "wp:Threat/p5/s3"
+   ],
+   "why": "a fact about the park and not about the bird"
+  },
+  {
+   "say": "Dams flood good habitat, above all in Brazil and Paraguay.",
+   "on": [
+    "wp:Threat/p4/s5"
+   ],
+   "why": "the power plants and the dam in Argentina already tell what a dam does to the bird’s rivers"
+  }
+ ],
+ "not_found": [
+  {
+   "id": "nf-wingspan",
+   "what": "wingspan",
+   "none": "a wingspan.",
+   "looked": "Wikipedia’s article as it stood on 14 October 2026, with its lists and its box, and Wikidata’s item Q907237."
+  },
+  {
+   "id": "nf-weight",
+   "what": "weight",
+   "none": "a weight that this page may show.",
+   "looked": "Wikipedia’s article as it stood on 14 October 2026 gives none. Wikidata’s item Q907237 gives one, but rests it on a work this site links and never copies, so it is not shown."
+  }
+ ],
+ "doubts": [
+  "How many there are: the article’s opening says possibly fewer than 250 in the wild, its part on the population says the bird is believed to number under 250. The figure in the lead is the second, with “believed” in its name. Beside it stand 47 for the region of the Serra da Canastra as of 2006 and an estimate of 13 for the Novo river in 2009/2010; a third count, 70 by the headquarters of the park, has no year and is not shown.",
+  "Spelling: the article writes Serra da Canastra in three sentences and Serra de Canastra in two (the count of 2006 is one of these). The page writes Serra da Canastra throughout.",
+  "Does it stay put: the article’s part on habitat says the bird is recognised as a resident that does not leave its waters, also when its habitat has gone; the description says that adults are believed to stay all year and calls what is known of their movements a guess. Behaviour tells the first, with “is known as”; the second is among the candidates.",
+  "Wikidata’s weight (650 g), its days on the eggs (33) and its “litter size” (7) all cite the Handbook of the Birds of the World, a work this site links and never copies: none is shown. The clutch is the article’s (usually three to six). The card prints a wingspan of 90 cm; a page shows only the card’s nest.",
+  "The ruler of eggs: the checker wants a bar on a page that shows figures, and the article gives two figures of one unit only for eggs (the usual clutch; the seven eggs of one female) and for birds (under 250; the 70 without a year). The ruler sets the usual clutch beside the seven. The sentence with the seven does not itself name the place; it stands in the article’s paragraph on the zoo, after the zoo’s announcements. So the row is named for the female and her eggs alone, and the line right above the ruler, which rests on the sentences before it too, says that it was at the zoo.",
+  "The stretch of river a pair holds (8 to 14 km) stands in a line and not as a figure: the article writes the unit in a form the build does not know as a unit word (a request is written).",
+  "The white patch: the article’s word is speculum, without saying where on the bird it sits; the page says “a white patch called the speculum” and adds no place.",
+  "Arroyo Uruzu is told as a stream because another sentence of the article calls it the Uruzu stream; both sentences are cited under that line.",
+  "The reservoir: the article says its filling struck the birds in Argentina and does not say in which land the reservoir lies; the page says “Argentina’s birds” and no more.",
+  "The status is of the Red List’s edition 2021.3, as Wikidata holds it. The article names no Red List category anywhere and no year of a listing. The generator asked for no sentence in status_read; the opening’s sentence on how threatened the bird is stands there all the same, since the guide counts the word “threatened”.",
+  "The map rests on one sentence, the one on the planned power plants, which names three states of Brazil with a river each as places where the bird has been found. Goiás and Tocantins are filled whole (lives, clause part, since the sentence gives one river in each). Paraná was drawn the same way at first: in round 601 a second reader passed the other two and would not pass Paraná (the words tell where the bird was found, not that it lives there now, and may name the place in passing). The doubt is not argued with: Paraná is left plain and the line under the map names it, though the same words carry the two fills that stand. By the ruling of 6 Dec 2026 on parts and whole lands Brazil is filled in these parts only, although two sentences name Brazil alone.",
+  "Not filled: Argentina (one sentence names the land for a newer population, another places the bird on a single stream in Misiones, a province the map’s set does not have; by the answer of 7 Dec 2026 a small part may be left unfilled, and Argentina whole would paint a land of thousands of kilometres for one stream); Paraguay (last reported in 1984, and only a “may” for today); the Serra da Canastra and the Jalapão region (no area of the set; the article names no state for either); Czechia and the state of São Paulo (birds kept in captivity, not a place of the wild bird). The best-known population is therefore not on the map: the line under the map says so.",
+  "The food pictures: the build holds no picture of a fish, the bird’s main food, and none of a mollusc; both are said in the first line of Food. A beetle stands for the insects (a pair a reader has already held as a stand-in) and a maggot for the larvae (a new pair, which a reader of pictures has yet to hold against its word)."
+ ],
+ "status_read": [
+  {
+   "on": "wp:lead/p1/s2",
+   "why": "says how threatened the bird is among waterfowl, and how few are left; it names no Red List category and no year"
+  }
+ ]
+}

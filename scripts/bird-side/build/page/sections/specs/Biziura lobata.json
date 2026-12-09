@@ -1,0 +1,777 @@
+{
+ "bird": "Biziura lobata",
+ "slug": "musk-duck",
+ "name": "Musk Duck",
+ "sources": {
+  "wikipedia": "Musk_duck",
+  "wikidata": "Q917356"
+ },
+ "why": [
+  "The lead is the smell that gave the bird its name, with the male’s lobe beside it: the article and the 1865 book both tell of the odour of musk in the breeding season, and the book adds that it reaches an observer before the bird is in sight. The page has no picture: the leaves of the book’s account hold no figure.",
+  "Where the sources give numbers they are drawn: male against female on one ruler of length and one of weight, the depth of a dive, the eggs. The male’s loud show of sound is the page’s one block of Wikipedia’s own words, because the article writes the sounds out. The map is the 1865 book’s alone."
+ ],
+ "parts": [
+  {
+   "part": "lead",
+   "title": "A musky smell and a leathery lobe",
+   "tiles": [
+    {
+     "line": {
+      "id": "lead1",
+      "say": "This duck is named for its smell. In the breeding season it gives off a musky odour.",
+      "on": [
+       "wp:lead/p2/s1",
+       "wp:Reproduction/p1/s3"
+      ]
+     },
+     "big": true
+    },
+    {
+     "line": {
+      "id": "lead2",
+      "say": "An 1865 book calls the odour strong, and says it can often be noticed long before the bird itself is seen.",
+      "on": [
+       "nest2"
+      ]
+     },
+     "more": {
+      "id": "lead2b",
+      "say": "Skins of birds killed in that season kept the smell for years afterwards, the same book says.",
+      "on": [
+       "nest2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "lobe1",
+      "say": "A grown male carries a big, leathery lobe beneath his bill. In the breeding season it swells.",
+      "on": [
+       "wp:Description/p1/s1",
+       "wp:Reproduction/p1/s6"
+      ]
+     },
+     "more": {
+      "id": "lobe1b",
+      "say": "It is not joined to his vocal cavities; it appears to be there purely to be looked at.",
+      "on": [
+       "wp:Reproduction/p1/s6"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "size",
+   "title": "Size and look",
+   "tiles": [
+    {
+     "ruler": {
+      "rows": [
+       {
+        "label": "Length of an adult male",
+        "stat": {
+         "id": "len-m",
+         "fig": "60–70",
+         "unit": "cm",
+         "as": "60 to 70 cm",
+         "on": [
+          "wp:Description/p1/s1"
+         ]
+        }
+       },
+       {
+        "label": "Length of a female",
+        "other": true,
+        "stat": {
+         "id": "len-f",
+         "fig": "47–55",
+         "unit": "cm",
+         "as": "47 to 55 cm",
+         "on": [
+          "wp:Description/p1/s1"
+         ]
+        }
+       }
+      ]
+     }
+    },
+    {
+     "ruler": {
+      "rows": [
+       {
+        "label": "A male’s weight, on average",
+        "stat": {
+         "id": "w-m",
+         "fig": "2,398",
+         "unit": "g",
+         "as": "2,398 g",
+         "on": [
+          "wp:Description/p1/s3"
+         ]
+        }
+       },
+       {
+        "label": "A female’s weight, on average",
+        "other": true,
+        "stat": {
+         "id": "w-f",
+         "fig": "1,551",
+         "unit": "g",
+         "as": "1,551 g",
+         "on": [
+          "wp:Description/p1/s3"
+         ]
+        }
+       },
+       {
+        "label": "The largest males weigh",
+        "stat": {
+         "id": "w-mmax",
+         "fig": "3,170",
+         "unit": "g",
+         "as": "up to 3,170 g",
+         "on": [
+          "wp:Description/p1/s3"
+         ],
+         "q": "up to"
+        }
+       },
+       {
+        "label": "The smallest females weigh",
+        "other": true,
+        "stat": {
+         "id": "w-fmin",
+         "fig": "993",
+         "unit": "g",
+         "as": "993 g",
+         "on": [
+          "wp:Description/p1/s3"
+         ]
+        }
+       }
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "heavy1",
+      "say": "By average weight it is the world’s second-heaviest diving duck: only the common eider comes before it. Male musk ducks are even slightly heavier than male eiders; among the females, the eiders are rather the larger.",
+      "on": [
+       "wp:Description/p1/s4"
+      ]
+     },
+     "more": {
+      "id": "heavy1b",
+      "say": "An 1865 book found the female’s bulk and measurements not more than half the male’s. Only he has the wattle under the throat; the writer could not find out its use.",
+      "on": [
+       "size3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "look1",
+      "say": "Male and female wear the same plumage: drab, dark grey-brown and slightly pin-striped, so that it draws little notice.",
+      "on": [
+       "wp:Description/p1/s2"
+      ]
+     },
+     "more": {
+      "id": "look1b",
+      "say": "On the water it floats very low, almost as a cormorant does. Its large webbed feet sit far back on its body.",
+      "on": [
+       "wp:Description/p1/s5"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "habitat",
+   "tiles": [
+    {
+     "line": {
+      "id": "hab1",
+      "say": "The waters it likes best are lakes and wetlands that are deep and still, with open water as well as reed beds. An 1865 book also has it on deep bays and inlets of the sea, the upper part of rivers, and secluded pools.",
+      "on": [
+       "wp:Ecology_and_status/p1/s1",
+       "habitat1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "hab2",
+      "say": "It seldom leaves the water, and on dry land it is awkward. At night, too, it stays afloat: it sleeps far out from the shore, with its head tucked under a wing or into its body.",
+      "on": [
+       "wp:Ecology_and_status/p1/s2",
+       "wp:Ecology_and_status/p2/s3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "hab3",
+      "say": "When they are not breeding, adults generally live alone. An 1865 book often found a single bird settled on some favourite pool, living there in complete seclusion.",
+      "on": [
+       "wp:Ecology_and_status/p4/s1",
+       "food1"
+      ]
+     },
+     "more": {
+      "id": "hab3b",
+      "say": "Adult males hold territories and defend them: they keep other males out and, quite often, the females too. Younger birds, juveniles and adults with no mate, gather in flocks on larger waters at some times of the year.",
+      "on": [
+       "wp:Ecology_and_status/p4/s2",
+       "wp:Ecology_and_status/p4/s3"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "food",
+   "tiles": [
+    {
+     "tiles": [
+      {
+       "icon": "delapouite/flying-beetle",
+       "word": {
+        "id": "eat1",
+        "wpw": "wp:Ecology_and_status/p3/s4",
+        "from": "beetles"
+       }
+      }
+     ],
+     "tiles_note": "A scarab beetle stands for “beetles”, a word of Wikipedia’s sentence, which names water beetles."
+    },
+    {
+     "line": {
+      "id": "food1",
+      "say": "Its main foods are yabbies, freshwater snails, shellfish, water beetles and the like. To these it adds a few fish and a variety of plants that grow in water.",
+      "on": [
+       "wp:Ecology_and_status/p3/s4"
+      ]
+     }
+    },
+    {
+     "figs": [
+      {
+       "kicker": "How deep it can dive, at least",
+       "stat": {
+        "id": "depth",
+        "fig": "6",
+        "unit": "m",
+        "as": "at least 6 m",
+        "on": [
+         "wp:Ecology_and_status/p3/s3"
+        ]
+       }
+      }
+     ]
+    },
+    {
+     "line": {
+      "id": "dive1",
+      "say": "Under water it is very much at home. It slips under head first with hardly a ripple and stays down for up to a minute. Often it is back up for just a few moments before the next dive.",
+      "on": [
+       "wp:Ecology_and_status/p3/s1"
+      ]
+     },
+     "more": {
+      "id": "dive1b",
+      "say": "It dives to look for food, typically where the water is fairly deep, and to escape from predators or from company it does not want. An 1865 book says of a solitary bird on its favourite pool that it depends on its diving, rather than its flying, both for food and for safety from danger.",
+      "on": [
+       "wp:Ecology_and_status/p3/s2",
+       "food1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "nesting",
+   "tiles": [
+    {
+     "figs": [
+      {
+       "kicker": "Eggs in a clutch, considered more likely",
+       "stat": {
+        "id": "clutch",
+        "fig": "3–4",
+        "unit": "eggs",
+        "as": "three or four eggs",
+        "on": [
+         "wp:Reproduction/p4/s1"
+        ]
+       }
+      },
+      {
+       "kicker": "Eggs counted in one nest",
+       "stat": {
+        "id": "max10",
+        "fig": "10",
+        "unit": "eggs",
+        "as": "as many as 10 eggs",
+        "on": [
+         "wp:Reproduction/p4/s1"
+        ],
+        "q": "up to"
+       }
+      }
+     ]
+    },
+    {
+     "line": {
+      "id": "eggs1",
+      "say": "How many eggs make a clutch is not known. As many as 10 have been counted in one nest, but so high a count seems likely to come from dump nesting.",
+      "on": [
+       "wp:Reproduction/p4/s1"
+      ]
+     },
+     "more": {
+      "id": "eggs1b",
+      "say": "When it breeds changes with the rain and the level of the water. Typically it is between July and January, and September or October, the southern spring, sees the most clutches laid. An 1865 book gives September and October as the pairing and breeding season.",
+      "on": [
+       "wp:Reproduction/p1/s1",
+       "nest2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nest1",
+      "say": "The nest is a plain platform of plants trampled down, slightly cupped. Its lining is fine plant matter, and plenty of down is added once the eggs are laid.",
+      "on": [
+       "wp:Reproduction/p3/s2"
+      ]
+     },
+     "more": {
+      "id": "nest1b",
+      "say": "The female seems not to be able to carry material for the nest, so she must make do with what is within reach. When the nest is finished she draws the reeds overhead down to form a canopy that hides it.",
+      "on": [
+       "wp:Reproduction/p3/s3",
+       "wp:Reproduction/p3/s4"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "site1",
+      "say": "The male takes no part in making the nest or in raising the young. The female picks a secluded place, usually in tall reeds a good way from land, where deep water protects it, or under overhanging shrubbery.",
+      "on": [
+       "wp:Reproduction/p2/s2",
+       "wp:Reproduction/p3/s1"
+      ]
+     },
+     "more": {
+      "id": "young1",
+      "say": "In most cases a single duckling survives; sometimes two do. The young keep close to their mother for at least several months, and until they are nearly full-grown she goes on providing most of what they eat.",
+      "on": [
+       "wp:Reproduction/p4/s2",
+       "wp:Reproduction/p4/s4",
+       "wp:Reproduction/p4/s5"
+      ]
+     }
+    },
+    {
+     "card": {
+      "id": "card-nest",
+      "card": "nest"
+     },
+     "label": "On the game card, the nest is:"
+    }
+   ]
+  },
+  {
+   "part": "behaviour",
+   "title": "Behaviour and voice",
+   "tiles": [
+    {
+     "line": {
+      "id": "voice1",
+      "say": "In the breeding season the male advertises himself loudly, with the same sequence of sounds over and over.",
+      "on": [
+       "wp:Reproduction/p1/s3",
+       "wp:Reproduction/p1/s4"
+      ]
+     },
+     "more": {
+      "id": "voice1b",
+      "say": "He may start at any hour of the day or night, with a visual display or without one, and repeat the sequence once in 4 or 5 seconds. He may keep on for up to half an hour.",
+      "on": [
+       "wp:Reproduction/p1/s5"
+      ]
+     }
+    },
+    {
+     "wp": {
+      "id": "call",
+      "wpq": "wp:Reproduction/p1/s4",
+      "from": "first, a ker-plonk splash",
+      "to": "a deep grunt"
+     }
+    },
+    {
+     "line": {
+      "id": "note1",
+      "say": "An 1865 book calls its note extremely singular: like the sound of a large drop of water falling into a deep well. The book adds that suddenly opening the lips imitates it.",
+      "on": [
+       "voice2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "fly1",
+      "say": "It rarely flies. Taking off is difficult for it, and it lands clumsily at a low angle, making no attempt to put its feet down. Yet at need it flies fast and far, with shallow, rapid beats of its wings.",
+      "on": [
+       "wp:Ecology_and_status/p1/s3",
+       "wp:Ecology_and_status/p1/s4"
+      ]
+     },
+     "more": {
+      "id": "fly1b",
+      "say": "An 1865 book’s writer came upon the bird suddenly many times, yet could never force it to take wing: it dived at once and stayed under for a great length of time, rising only at long intervals to breathe.",
+      "on": [
+       "nest1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "range",
+   "map": {
+    "fills": [
+     {
+      "area": "su-AUS",
+      "kind": "lives",
+      "word": {
+       "id": "map1",
+       "word": "voice1",
+       "from": "widely and very generally distributed over the whole of the southern countries of Australia",
+       "to": "widely and very generally distributed over the whole of the southern countries of Australia"
+      }
+     },
+     {
+      "area": "AU-TAS",
+      "kind": "lives",
+      "word": {
+       "id": "map2",
+       "word": "voice1",
+       "from": "including Tasmania",
+       "to": "including Tasmania"
+      }
+     }
+    ],
+    "not_drawn": [
+     {
+      "word": {
+       "id": "nd1",
+       "word": "voice1",
+       "from": "the smaller islands in Bass’s Straits",
+       "to": "the smaller islands in Bass’s Straits"
+      },
+      "why": "islands named only by the strait they lie in; no area of the map’s set has that name"
+     },
+     {
+      "word": {
+       "id": "nd2",
+       "word": "range2",
+       "from": "the extreme western, southern and eastern portions of the continent",
+       "to": "the extreme western, southern and eastern portions of the continent"
+      },
+      "why": "portions of the continent told only by a direction; no area of the map’s set has such a name"
+     }
+    ]
+   },
+   "which": {
+    "id": "which",
+    "say": "The mainland of Australia is filled whole, though the book speaks of its southern countries. Tasmania is filled for the book’s own word. The smaller islands in Bass’s Straits, which the book also names, are not drawn.",
+    "on": [
+     "voice1"
+    ]
+   },
+   "map_note": {
+    "text": "The mainland of Australia and Tasmania are filled from a book of 1865. The mainland is filled whole, its north too, though the book speaks of the southern countries and the first line below places the bird in the south.",
+    "of": [
+     "map1",
+     "map2",
+     "rng1"
+    ]
+   },
+   "tiles": [
+    {
+     "line": {
+      "id": "rng1",
+      "say": "Its home is southern Australia. It is moderately common across the basins of the Murray-Darling and of Cooper Creek, and in fertile, wetter country in the continent’s south: Victoria, Tasmania and the south-west corner of Western Australia.",
+      "on": [
+       "wp:lead/p1/s1",
+       "wp:lead/p2/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "rng2",
+      "say": "Two subspecies are recognised. The eastern musk duck is found from South Australia, across most of Victoria and New South Wales, up into Queensland’s southern reaches and down to Tasmania. The western musk duck lives in Western Australia, in its south-west.",
+      "on": [
+       "wp:Subspecies/p1/s1",
+       "wp:Subspecies/p1/s2",
+       "wp:Subspecies/p1/s3",
+       "wp:Subspecies/p1/s4"
+      ]
+     },
+     "more": {
+      "id": "rng2b",
+      "say": "The writer of an 1865 book had specimens from the far west, south and east of the continent. He found no differences marked enough to make a second species of them.",
+      "on": [
+       "range2"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "conservation",
+   "title": "Conservation and long life",
+   "tiles": [
+    {
+     "status": {
+      "id": "status",
+      "wd": "P141"
+     }
+    },
+    {
+     "line": {
+      "id": "con1",
+      "say": "Wetlands have been cleared and drained wholesale, and the salt in Australia’s waters has risen widely; both have affected its numbers. Even so, the species is not at present thought to be in danger.",
+      "on": [
+       "wp:Conservation_status/p1/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "con2",
+      "say": "Hunters sometimes shoot it, but they prize it little: it is not thought to be good eating.",
+      "on": [
+       "wp:Conservation_status/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "con3",
+      "say": "It is a long-lived bird: at the age of 20 years, or more, it can still breed.",
+      "on": [
+       "wp:Ecology_and_status/p4/s5"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "fun",
+   "facts": [
+    {
+     "head": {
+      "id": "ff1",
+      "say": "In 1987 a musk duck called Ripper was taped at Tidbinbilla Nature Reserve (Australian Capital Territory). No duck before Ripper, it seems, had been recorded copying human speech.",
+      "on": [
+       "wp:1987_speech_mimicry_tape_rediscovered/p1/s1"
+      ]
+     },
+     "more": {
+      "id": "ff1b",
+      "say": "The tape was rediscovered, and reports about it went round in September 2021. By those reports, it has the duck saying a short phrase, possibly a catchphrase repeated from one of the reserve’s caretakers. No other species of duck is reported to be able to do this.",
+      "on": [
+       "wp:1987_speech_mimicry_tape_rediscovered/p1/s1",
+       "wp:1987_speech_mimicry_tape_rediscovered/p1/s2",
+       "wp:1987_speech_mimicry_tape_rediscovered/p1/s3"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff2",
+      "say": "When young birds are chased on the water, an 1865 book says, they climb onto their parent’s back, and the parent dives with them at once to a place of safety, just as grebes do. Wikipedia’s article, too, has the young sometimes riding on their mother’s back at first.",
+      "on": [
+       "habits1",
+       "wp:Reproduction/p4/s4"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff3",
+      "say": "Sometimes the nest is somewhere inventive: in a hollow log, for example, on a stump, or even under a boat turned upside down.",
+      "on": [
+       "wp:Reproduction/p3/s1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "names",
+   "tiles": [
+    {
+     "line": {
+      "id": "nam1",
+      "say": "An 1865 book already heads its account Biziura lobata, the scientific name still in use, and calls the bird the Musk-Duck.",
+      "on": [
+       "H:s",
+       "wp:lead/p1/s1"
+      ]
+     },
+     "more": {
+      "id": "nam2",
+      "say": "An 1865 book gives Go-da-ra as its name among the Aborigines of Western Australia.",
+      "on": [
+       "range1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam3",
+      "say": "Its genus, Biziura, has no other living member.",
+      "on": [
+       "wp:lead/p1/s2"
+      ]
+     },
+     "more": {
+      "id": "nam3b",
+      "say": "It had a relative in New Zealand, now extinct: de Lautour’s duck, or New Zealand musk duck. That bird is known only from prehistoric subfossil bones. In length it beat the living species by about 8%, and its head was particularly large.",
+      "on": [
+       "wp:lead/p1/s3",
+       "wp:lead/p1/s4"
+      ]
+     }
+    }
+   ]
+  }
+ ],
+ "candidates": [
+  {
+   "say": "The ducklings wear down of a dark brown.",
+   "on": [
+    "wp:Description/p1/s6"
+   ],
+   "why": "the page ran long; Size and look keeps to the grown birds"
+  },
+  {
+   "say": "Its fanned tail tells it from the freckled duck, a bird much like it in size, colour and habits.",
+   "on": [
+    "wp:Description/p2/s1"
+   ],
+   "why": "a comparison with a bird this page does not show"
+  },
+  {
+   "say": "The blue-billed duck has a tail of the same shape. Its females, and its males out of breeding plumage, are hard to tell from the musk duck’s females when seen from afar.",
+   "on": [
+    "wp:Description/p2/s2",
+    "wp:Description/p2/s3"
+   ],
+   "why": "a comparison with a bird this page does not show"
+  },
+  {
+   "say": "On the surface it twists and turns with an agility that costs it no effort, using both feet and its tail.",
+   "on": [
+    "wp:Ecology_and_status/p2/s1"
+   ],
+   "why": "the page ran long"
+  },
+  {
+   "say": "All day long it generally keeps to the water, loafing and feeding hard by turns; now and then it comes out to sit a while on dry land or a log.",
+   "on": [
+    "wp:Ecology_and_status/p2/s2"
+   ],
+   "why": "the line that it seldom leaves the water says as much"
+  },
+  {
+   "say": "The age at which wild birds first breed is not known; several years may pass.",
+   "on": [
+    "wp:Ecology_and_status/p4/s4"
+   ],
+   "why": "the page ran long; the line on its long life stands"
+  },
+  {
+   "say": "Its breeding is little known, though it has been studied in more general ways.",
+   "on": [
+    "wp:Reproduction/p1/s2"
+   ],
+   "why": "the line on the clutch already says what is not known"
+  },
+  {
+   "say": "Its mating may well follow a lek system; the article calls this uncertain.",
+   "on": [
+    "wp:Reproduction/p2/s1"
+   ],
+   "why": "needs “lek” explained, which no source in hand does; and the article itself hedges it twice"
+  },
+  {
+   "say": "When she goes off the nest to feed, the female slides into the water without a sound, dives, and comes up only at a good distance.",
+   "on": [
+    "wp:Reproduction/p3/s5"
+   ],
+   "why": "Nesting has four tiles; a good line for a longer page"
+  },
+  {
+   "say": "After a few days the young can swim and dive, and probably they then leave the nest.",
+   "on": [
+    "wp:Reproduction/p4/s3"
+   ],
+   "why": "the page ran long"
+  },
+  {
+   "say": "Where it belongs among the ducks is unclear: by tradition it stands with the stiff-tailed ducks, yet its tie to the genus Oxyura appears to be a distant one, and it may be close to the pink-eared ducks.",
+   "on": [
+    "wp:Systematics/p1/s1",
+    "wp:Systematics/p1/s2",
+    "wp:Systematics/p1/s3"
+   ],
+   "why": "family trees are hard for a child of ten, and the sentences hedge at every step"
+  },
+  {
+   "say": "A male in the breeding season is usually not to be mistaken, thanks to his big bill lobe.",
+   "on": [
+    "wp:Description/p2/s4"
+   ],
+   "why": "the lead already shows the lobe"
+  }
+ ],
+ "not_found": [
+  {
+   "id": "nf-span",
+   "what": "wingspan",
+   "none": "a wingspan in the article or in the 1865 book.",
+   "looked": "Wikipedia, “Musk duck”, the revision of 25 October 2026: no sentence, list, table or caption gives one. Gould, 1865, vol. 2, pp. 381–383: none. Wikidata, item Q917356, as it stood on 14 November 2026: none."
+  }
+ ],
+ "doubts": [
+  "The weights: the article’s means (2,398 g for males, 1,551 g for females) stand on the ruler, with its largest male and smallest female. Wikidata gives the same two means, 2.398 kg for an adult male and 1.551 kg for an adult female (its source: a paper on avian body sizes); they are not shown a second time. Wikidata’s 128 gram is marked as a weight at birth and is not shown.",
+  "Male against female: the 1865 book puts the female’s bulk and measurements at not more than half the male’s. By the article’s figures she has about two thirds of his mean weight and about four fifths of his length. Both are shown, each with its source.",
+  "What the lobe is for: the 1865 book’s writer could not detect its use; the article says it appears to be for show only. Both are shown.",
+  "When it breeds: the article has July to January as typical, and most clutches fall in two of those months, September or October; the 1865 book names the same two. They agree; both stand in one small line.",
+  "The clutch: the article calls its size unknown and holds three or four eggs to be the more likely count; the name over the figure carries that hedge. Wikidata’s “litter size” is 2.4: a number with a fraction, by its look a mean, which a page may not show as a count.",
+  "“Dump nesting” is the article’s term; no source in hand explains it, so the page does not either.",
+  "“Yabbies” is the article’s word for one of the main foods; it is not explained there, and the page keeps the word.",
+  "Days on the eggs: the article gives none. Wikidata’s 24 days names as its source a printed handbook that this site links and never copies; it may not be shown.",
+  "Where the smell comes from: neither the article nor the 1865 book says. The game card’s own line names a gland; a page shows of the card only the nest.",
+  "The voice: the article describes the male’s sequence of a splash, two calls, a whistle and a grunt; the 1865 book describes one note, like a drop falling into a well. Each is shown as its source’s; the page does not say that they are the same sound.",
+  "Flight: the article has it flying rarely, but fast and far at need; the 1865 book’s writer could never make one fly. Both are shown.",
+  "The map, the book’s fills: the book’s words for the southern countries hold the name Australia and fill the mainland whole (the area “Australia (main part)”, since the book names Tasmania by itself); Tasmania is filled for the book’s own word. Not drawn, each with its reason in “About this map”: the smaller islands in Bass’s Straits, and the western, southern and eastern portions of the continent that the writer had specimens from. “Go-da-ra, Aborigines of Western Australia” is a name, not a statement of range; Western Australia lies inside the filled mainland.",
+  "The map, the north: the mainland is filled whole, the tropical north too, where neither source places the bird; the line under the map says so. I was not sure whether the states that the article names (all but the Northern Territory) would make the truer map; the guide’s rule of names for a book was followed, as on the Black Swan’s and the Wedge-tailed Eagle’s pages.",
+  "The map, Wikipedia’s sentences: no place rests on a sentence. The states the article names for the bird (Western Australia, Victoria, Tasmania, South Australia, Queensland, New South Wales) all lie inside the book’s fills, with the same kind. The Australian Capital Territory is named only for the reserve where one bird was taped; New Zealand only for an extinct relative.",
+  "The status: Wikidata’s Least Concern is of the Red List’s edition 2021.3. No sentence of the article names a Red List category; one says that the species is not held to be in danger at present, which the page tells in a line.",
+  "Wikidata’s “endemic to: Australia” names no source and is not shown. Its range map image is a file of someone else’s; a page reads nothing from a map it did not draw.",
+  "What Ripper said: the article quotes the phrase, three words, one of them a mild swear word. The page is read by children of ten, so it does not show the words; it says only that it was a short phrase, with the article’s “reportedly” and “possibly” kept. The article’s sentences name no other sound that the bird copied, and do not give its sex; a first wording with “him” was doubted, so the two lines name the duck.",
+  "“Aborigines” in the small line of Its names is the 1865 book’s word and is kept as the book’s.",
+  "The wingspan: no source in hand gives one; the game card prints 87 cm, and a page shows of the card only the nest.",
+  "The food picture: the article’s words are “water beetles”. A first build set both words under the beetle, a pair no reader of pictures had held; its note was doubted, because the picture was unread. The page now sets the one word “beetles” under it, a pair already read as a stand-in, and the note says that the sentence names water beetles. The build holds no picture for yabbies, snails, shellfish, water plants or fish, so they stand in a line."
+ ]
+}

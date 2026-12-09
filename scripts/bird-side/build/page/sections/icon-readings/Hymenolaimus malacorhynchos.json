@@ -1,0 +1,14 @@
+{
+ "bird": "Hymenolaimus malacorhynchos",
+ "readings": [
+  {
+   "icon": "lorc/maggot",
+   "word": "larvae",
+   "where": "a picture under a food word",
+   "seen_before_the_word": "at a closer look a fat grub (insect larva) curled into a C, seen from the side: bumpy ringed back along the top and left, a row of little legs on the inner side, an oval head at the right (could also be: a head of broccoli or cauliflower, a bushy tree, or a curly-haired sheep or hedgehog; the grub is likelier on a close look, but at a glance it reads as a bumpy cloud-like plant shape)",
+   "verdict": "stand-in",
+   "note": "On a close look it is a curled grub, which is a larva, so the kind of thing is right, but it is hard to read and at a glance I took it for broccoli, so I withhold a plain fits on grounds of legibility rather than of kind.",
+   "round": "icons-06b"
+  }
+ ]
+}

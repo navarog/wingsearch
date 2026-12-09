@@ -1,0 +1,166 @@
+{
+ "bird": "Mareca penelope",
+ "fills": [
+  {
+   "area": "con-europe",
+   "kind": "lives",
+   "words": "On passage it visits the rest of Europe",
+   "fact": "map1"
+  },
+  {
+   "area": "su-NOR",
+   "kind": "lives",
+   "words": "It is very abundant in Scandinavia and Finland",
+   "fact": "map2",
+   "why": "the book’s word is “Scandinavia”; a ruling of the map’s owner (7 Dec 2026): for a book’s “Scandinavia” the main part of Norway and Sweden are filled, each whole; Finland is filled for its own name",
+   "why_fact": "map2w"
+  },
+  {
+   "area": "SWE",
+   "kind": "lives",
+   "words": "It is very abundant in Scandinavia and Finland",
+   "fact": "map2",
+   "why": "the book’s word is “Scandinavia”; a ruling of the map’s owner (7 Dec 2026): for a book’s “Scandinavia” the main part of Norway and Sweden are filled, each whole; Finland is filled for its own name",
+   "why_fact": "map2w"
+  },
+  {
+   "area": "FIN",
+   "kind": "lives",
+   "words": "It is very abundant in Scandinavia and Finland",
+   "fact": "map2",
+   "why": "the book’s word is “Scandinavia”; a ruling of the map’s owner (7 Dec 2026): for a book’s “Scandinavia” the main part of Norway and Sweden are filled, each whole; Finland is filled for its own name",
+   "why_fact": "map2w"
+  },
+  {
+   "area": "su-RUA",
+   "kind": "lives",
+   "words": "From Siberia we trace this species",
+   "fact": "map3",
+   "why": "the book’s word is “Siberia”; a ruling of the map’s owner (7 Dec 2026): for a book’s “Siberia” Russia in Asia is filled whole",
+   "why_fact": "map3w"
+  },
+  {
+   "area": "US-CA",
+   "kind": "lives",
+   "words": "it is not infrequent on the coast of California",
+   "fact": "map5"
+  },
+  {
+   "area": "su-SCT",
+   "kind": "breeds",
+   "words": "In Scotland the Wigeon has long been known as a partially resident species, breeding in some numbers",
+   "fact": "map6"
+  },
+  {
+   "area": "FRO",
+   "kind": "breeds",
+   "words": "This Duck is a summer-visitor to the Færoes and Iceland",
+   "fact": "map7",
+   "why": "the book’s word is “summer-visitor”; a ruling of the map’s owner (7 Dec 2026): a land that a book gives the bird as a visitor of a season is filled, with that season as the legend’s word; for summer this page takes “Breeds”",
+   "why_fact": "map7w"
+  },
+  {
+   "area": "ISL",
+   "kind": "breeds",
+   "words": "This Duck is a summer-visitor to the Færoes and Iceland",
+   "fact": "map7",
+   "why": "the book’s word is “summer-visitor”; a ruling of the map’s owner (7 Dec 2026): a land that a book gives the bird as a visitor of a season is filled, with that season as the legend’s word; for summer this page takes “Breeds”",
+   "why_fact": "map7w"
+  },
+  {
+   "area": "su-RUE",
+   "kind": "breeds",
+   "words": "it breeds in Russia as far south as Ekaterinburg; and sparingly in Denmark, Holland, and Northern Germany",
+   "fact": "map8",
+   "why": "the book names Russia, Denmark and Holland among lands of Europe; a ruling of the map’s owner (7 Dec 2026): a land of Europe is drawn as its main part where the source speaks of the bird in Europe",
+   "why_fact": "map8w"
+  },
+  {
+   "area": "su-DNK",
+   "kind": "breeds",
+   "words": "it breeds in Russia as far south as Ekaterinburg; and sparingly in Denmark, Holland, and Northern Germany",
+   "fact": "map8",
+   "why": "the book names Russia, Denmark and Holland among lands of Europe; a ruling of the map’s owner (7 Dec 2026): a land of Europe is drawn as its main part where the source speaks of the bird in Europe",
+   "why_fact": "map8w"
+  },
+  {
+   "area": "su-NLD",
+   "kind": "breeds",
+   "words": "it breeds in Russia as far south as Ekaterinburg; and sparingly in Denmark, Holland, and Northern Germany",
+   "fact": "map8",
+   "why": "the book names Russia, Denmark and Holland among lands of Europe; a ruling of the map’s owner (7 Dec 2026): a land of Europe is drawn as its main part where the source speaks of the bird in Europe",
+   "why_fact": "map8w"
+  },
+  {
+   "area": "DEU",
+   "kind": "breeds",
+   "words": "it breeds in Russia as far south as Ekaterinburg; and sparingly in Denmark, Holland, and Northern Germany",
+   "fact": "map8",
+   "why": "the book names Russia, Denmark and Holland among lands of Europe; a ruling of the map’s owner (7 Dec 2026): a land of Europe is drawn as its main part where the source speaks of the bird in Europe",
+   "why_fact": "map8w"
+  },
+  {
+   "area": "IRL",
+   "kind": "winters",
+   "words": "In Ireland it is common during the colder part of the year",
+   "fact": "map9"
+  },
+  {
+   "area": "su-USB",
+   "kind": "winters",
+   "words": "in the east portion of the United States it occurs almost every winter",
+   "fact": "map10"
+  },
+  {
+   "area": "su-ENG",
+   "kind": "winters",
+   "words": "Great Britain",
+   "fact": "mapw1",
+   "source": "wikipedia"
+  },
+  {
+   "area": "su-WLS",
+   "kind": "winters",
+   "words": "Great Britain",
+   "fact": "mapw1",
+   "source": "wikipedia"
+  }
+ ],
+ "not_drawn": [
+  {
+   "words": "In 1897 a nest was found near Scarborough, and there is presumptive evidence that the bird has bred exceptionally in the very south of England",
+   "why": "one nest, and a presumption that the bird has bred exceptionally: too little to fill England as a breeding land, and no area of the map’s set is named Scarborough",
+   "fact": "nd1"
+  },
+  {
+   "words": "it seems possible that a few pairs may nest in cos. Fermanagh and Tyrone",
+   "why": "only a possibility, and of two counties that no area of the map’s set names",
+   "fact": "nd6"
+  },
+  {
+   "words": "occasionally wandering to Greenland",
+   "why": "the book has it only wandering there now and then",
+   "fact": "nd2"
+  },
+  {
+   "words": "Kolguev and Waigats (70° N.) are about its limits",
+   "why": "limits of the range, and no area of the map’s set has either name",
+   "fact": "nd3"
+  },
+  {
+   "words": "going as far west as the Azores; and in Africa it is found down to Abyssinia",
+   "why": "this page’s rule fills no limit: the Azores are named with “as far west as”, Abyssinia with “down to”; and Africa, which the book names only with that limit, is not filled either",
+   "fact": "nd4"
+  },
+  {
+   "words": "In Asia its range extends from about 71° N. to Mongolia in summer, and in winter over the rest of that continent and its islands down to Borneo; a specimen has even been obtained in the Marshall group, Polynesia",
+   "why": "Asia is named only with limits (a line of latitude, Mongolia, Borneo), and by a ruling of the map’s owner (7 Dec 2026) a continent named so is not filled: the line under the map says it; the Marshall group is named for a single specimen",
+   "fact": "nd5"
+  },
+  {
+   "words": "across Bering Sea, by way of the Aleutian Islands, to Alaska",
+   "why": "the words can be read as the end of a way, and not plainly as a place where the bird is found; an area is filled only where the book plainly has the bird there",
+   "fact": "nd7"
+  }
+ ]
+}

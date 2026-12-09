@@ -1,0 +1,41 @@
+{
+ "bird": "Myiarchus cinerascens",
+ "fills": [
+  {
+   "area": "su-USB",
+   "kind": "breeds",
+   "words": "Western U. S.",
+   "fact": "map1",
+   "why": "“ordinarily comes over our border early in March, passes on in that month and April, and lays in May and June”",
+   "why_fact": "map1w"
+  },
+  {
+   "area": "MEX",
+   "kind": "lives",
+   "words": "through Mexico",
+   "fact": "map2"
+  }
+ ],
+ "not_drawn": [
+  {
+   "words": "N. to Oregon, Wyoming, Colorado, Utah, and Nevada",
+   "why": "a limit (“N. to”): the book says how far north the range goes; the five states lie inside the United States, which is filled already",
+   "fact": "nd1"
+  },
+  {
+   "words": "to Guatemala",
+   "why": "a limit (“S. … to”): the book says how far south the range runs, and a name after such words is an end of the range, not a place of its own",
+   "fact": "nd2"
+  },
+  {
+   "words": "W. from western Texas through New Mexico, Arizona, Southern and Lower California to the Pacific",
+   "why": "a direction with its limits (“W. from … to”): the book says how the range runs westward to the ocean; Texas, New Mexico, Arizona and California lie inside the United States, which is filled already, and Lower California, an old name for the peninsula of Baja California, inside Mexico, which is filled too",
+   "fact": "nd3"
+  },
+  {
+   "words": "said to winter in the Lower Colorado valley, U. S.",
+   "why": "a hedge (“said to”) and a river valley: the book only passes the report on, and no area of the map’s set has that name",
+   "fact": "nd4"
+  }
+ ]
+}

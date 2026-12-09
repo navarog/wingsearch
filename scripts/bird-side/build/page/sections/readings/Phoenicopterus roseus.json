@@ -1,0 +1,2018 @@
+{
+ "about": "A second reader’s verdict on every line, note, title and name of a page in sections. Each reading is held to the very words read: “key_sha256” is the SHA-256 of the line, then “ ⟵ ”, then the words it rests on joined by “ ¦ ” (sections.reading_key); the generator makes those words anew from the pinned sources and looks the hash up. “rests_on” names where those words stand. The grounds themselves are not kept (they may be sentences of Wikipedia’s); a reader’s note is kept with any row of five words or more of such a sentence cut short. Written by tools/sections_readings.py.",
+ "readings": [
+  {
+   "bird": "Phoenicopterus roseus",
+   "fact": "lead1",
+   "kind": "say",
+   "round": "611",
+   "verdict": "true",
+   "line": "No kind of flamingo alive today is larger than this one, and none is more widespread.",
+   "key_sha256": "c084584f56554229e366683feb103ed505c165fcfbfc19789070dcefb1b00b9c",
+   "note": "Grounds say \"the largest and […]\" and \"the largest living […]\", which is what the line restates.",
+   "rests_on": [
+    "wp:lead/p1/s1",
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Phoenicopterus roseus",
+   "fact": "tall",
+   "kind": "fig",
+   "round": "611",
+   "verdict": "true",
+   "line": "How tall, on average: 110–150 cm",
+   "key_sha256": "27470bea83f07cae243c8102ade596a99106112324ef0afed4f0140aaeb1cb45",
+   "note": "The sentence says \"averaging 110–150 […]\". The number, unit and span match, and the hedge \"on average\" is kept.",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Phoenicopterus roseus",
+   "fact": "heavy",
+   "kind": "fig",
+   "round": "611",
+   "verdict": "true",
+   "line": "How heavy: 2–4 kg",
+   "key_sha256": "0c7db163a5abc466913983e624f8d2b0adc7cf3c8dde87b619c929977d41c678",
+   "note": "The sentence says \"weighing 2–4 […])\", stated as a plain range, and the line gives that range in the same unit.",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Phoenicopterus roseus",
+   "fact": "lead2",
+   "kind": "say",
+   "round": "611",
+   "verdict": "true",
+   "line": "Its colour comes from pigments called carotenoids, which are in the living things of its feeding grounds.",
+   "key_sha256": "277d0c2a866a1a5244afb4c1b236e2f9123344f32832134dea96aa4025270aa6",
+   "note": "The sentence says \"The coloration comes […]\", and the line restates this plainly.",
+   "rests_on": [
+    "wp:Description/p3/s4"
+   ]
+  },
+  {
+   "bird": "Phoenicopterus roseus",
+   "fact": "look1",
+   "kind": "say",
+   "round": "611",
+   "verdict": "true",
+   "line": "Most of its feathers are pinkish-white. Some feathers of the wing, the coverts, are red, and its flight feathers, primaries and secondaries, are black. The legs are pink all over, and the pink bill has a black tip.",
+   "key_sha256": "06e708f1833a0d816ffd9eae05efee6c38ba7e27044c584049b3a6a9c8378e16",
+   "note": "Grounds say \"Most of the […]\", \"wing coverts […]\", \"primary and secondary […] \"legs are entirely pink\". Dropping \"restricted\" is an omission and adds nothing.",
+   "rests_on": [
+    "wp:Description/p2/s1",
+    "wp:Description/p2/s2"
+   ]
+  },
+  {
+   "bird": "Phoenicopterus roseus",
+   "fact": "look2",
+   "kind": "say",
+   "round": "611",
+   "verdict": "true",
+   "line": "An 1899 book gives the grown bird a general plumage of rosy-white, with scarlet wing-coverts and black quills. The iris of its eye, the book says, is yellow, and so is the bare skin next to the eye.",
+   "key_sha256": "c5280a577cbfad20e2069285ef809565fb4b0b7bda9c309ee7ac62b9865f7ab6",
+   "note": "Saunders' Illustrated Manual of British Birds (1899) says: \"The adult has the general plumage rosy-white, with scarlet wing-coverts and black quills; irides and bare skin next the eye yellow\". The kind of source and the year are right.",
+   "rests_on": [
+    "size2"
+   ]
+  },
+  {
+   "bird": "Phoenicopterus roseus",
+   "fact": "look3",
+   "kind": "say",
+   "round": "611",
+   "verdict": "true",
+   "line": "A chick is covered in fluffy grey down. Birds not yet fully adult have dark legs and are paler. Adults that are feeding chicks turn paler too, but their legs stay bright pink.",
+   "key_sha256": "8ec6f241e06f1c08a2c56cf01807d7d992945e2c74dddbfbc3d406b1da4cd3ad",
+   "note": "Grounds say \"Chicks are covered […]\" and \"Adults feeding chicks […]\".",
+   "rests_on": [
+    "wp:Description/p3/s1",
+    "wp:Description/p3/s2",
+    "wp:Description/p3/s3"
+   ]
+  },
+  {
+   "bird": "Phoenicopterus roseus",
+   "fact": "food1",
+   "kind": "say",
+   "round": "611",
+   "verdict": "true",
+   "line": "It stirs the mud up with its feet. After that it sucks water in through its bill and strains its food out.",
+   "key_sha256": "f980cc1b9f4d96e74b32c60bc2548e6d66d1c609098aabecf4df2b4ed49fb937",
+   "note": "The sentence says \"Using its feet […] ...\", and the line follows it.",
+   "rests_on": [
+    "wp:Diet_and_feeding/p1/s2"
+   ]
+  },
+  {
+   "bird": "Phoenicopterus roseus",
+   "fact": "food1b",
+   "kind": "say",
+   "round": "611",
+   "verdict": "true",
+   "line": "What it strains out: seeds such as rice, shrimp and other crustaceans, algae, tiny living things such as diatoms, water insects and their larvae, molluscs and small fish, among other things.",
+   "key_sha256": "77f6d6e47459ba53fb497dc0c109273aca0c08524f368c7a0414dbb7ee213228",
+   "note": "The sentence lists \"small shrimp, brine […]\". \"Among other things\" covers the items the line leaves out.",
+   "rests_on": [
+    "wp:Diet_and_feeding/p1/s2"
+   ]
+  },
+  {
+   "bird": "Phoenicopterus roseus",
+   "fact": "food2",
+   "kind": "say",
+   "round": "611",
+   "verdict": "true",
+   "line": "While feeding it holds its head down. The upper jaw can move and is not fixed stiffly to the skull.",
+   "key_sha256": "ba5054973b7e74cd931044322251a582009702ff2de012973ff24e45894b91ee",
+   "note": "The sentence says it \"feeds with its […]\", and the line restates this.",
+   "rests_on": [
+    "wp:Diet_and_feeding/p1/s3"
+   ]
+  },
+  {
+   "bird": "Phoenicopterus roseus",
+   "fact": "clutch",
+   "kind": "fig",
+   "round": "611",
+   "verdict": "true",
+   "line": "Eggs in a clutch: 1 egg",
+   "key_sha256": "c9d4ba3a68a5c2ce0d702c4e073cc77a14a73e047cd81208ec2f96df4c1ed1cf",
+   "note": "\"Only one egg […]\" carries a clutch of 1 egg. The replacement egg laid after a loss is a second laying, not part of the clutch.",
+   "rests_on": [
+    "wp:Reproduction/p2/s3"
+   ]
+  },
+  {
+   "bird": "Phoenicopterus roseus",
+   "fact": "nest1",
+   "kind": "say",
+   "round": "611",
+   "verdict": "true",
+   "line": "Like every flamingo, it lays its egg on a mound of mud. An 1899 book says that flamingoes breed in colonies, and that a nest of mud may be raised anywhere from a few inches to about two feet high, according to how likely the ground is to be flooded.",
+   "key_sha256": "90020b23d21dd3f02894a693b6ce644b70fac0160b33e8e0dd163922a5bc210e",
+   "note": "\"Like all flamingos […]\" carries the first sentence. The 1899 Saunders manual says \"Flamingoes bred in colonies\" with nests of mud \"raised to heights varying from a few inches to about two feet, according to the liability of the soil to inundation\"; the line keeps the \"about\" and the reason.",
+   "rests_on": [
+    "wp:Ecology/p1/s1",
+    "size1"
+   ]
+  },
+  {
+   "bird": "Phoenicopterus roseus",
+   "fact": "eggs1",
+   "kind": "say",
+   "round": "611",
+   "verdict": "true",
+   "line": "The egg is chalky-white. An 1899 book adds that under the very chalky surface the shell is greenish-blue, and gives the eggs’ measurements as 3·6 by 2·25 in.",
+   "key_sha256": "f73baa182915e5a0565e97340f44c7c52e6501dfb1c620aaf47fccdfbe9eea8d",
+   "note": "\"chalky-white egg\" comes from Wikipedia. The 1899 book says \"very chalky-white surface, beneath which the shell is greenish-blue: measurements 3·6 by 2·25 in.\" The line leaves out the book's \"2 in number\", which is an omission and not a claim.",
+   "rests_on": [
+    "wp:Ecology/p1/s1",
+    "nest1"
+   ]
+  },
+  {
+   "bird": "Phoenicopterus roseus",
+   "fact": "eggs2",
+   "kind": "say",
+   "round": "611",
+   "verdict": "true",
+   "line": "An egg takes 26 to 32 days to hatch. If it is lost, another can be laid.",
+   "key_sha256": "46d76a73ce16ec9b33a7f45d203884e9461f5b40122ee55638d927480fe5fb6a",
+   "note": "\"Eggs take 26 […]\" and \"in the event […]\" carry both sentences, and \"can\" is kept.",
+   "rests_on": [
+    "wp:Reproduction/p2/s4",
+    "wp:Reproduction/p2/s3"
+   ]
+  },
+  {
+   "bird": "Phoenicopterus roseus",
+   "fact": "care1",
+   "kind": "say",
+   "round": "611",
+   "verdict": "true",
+   "line": "Male and female both care for their young. Observations of captive birds indicate that males do more of it than females, in sitting on the egg and guarding the nest, for example.",
+   "key_sha256": "8c83225b97af767e59f39a8bc3e564f52bedb2eb497efc7509a56a65269868a0",
+   "note": "\"both sexes are […].\" The line keeps \"captive\" and \"indicate\".",
+   "rests_on": [
+    "wp:Reproduction/p2/s1"
+   ]
+  },
+  {
+   "bird": "Phoenicopterus roseus",
+   "fact": "beh1",
+   "kind": "say",
+   "round": "611",
+   "verdict": "true",
+   "line": "It is well known for its courtship displays, which males and females perform together in large groups.",
+   "key_sha256": "6219c664dfa95769618c89a0648a6663e3cecf762b1f7db0dc1bd6d01c3e5575",
+   "note": "\"well known for […]\": the line's \"males and females ... together in large groups\" is a plain rendering of \"mixed-sexed\".",
+   "rests_on": [
+    "wp:Reproduction/p1/s4"
+   ]
+  },
+  {
+   "bird": "Phoenicopterus roseus",
+   "fact": "beh1b",
+   "kind": "say",
+   "round": "611",
+   "verdict": "true",
+   "line": "How complex a bird’s display is may show its age and its fitness. Displays grow more complex until a bird is around 20 years old, and less complex after that.",
+   "key_sha256": "4f2efffb7803012046a7ce56164caacd3fb9da7693baa3e84395ca330c46f1ff",
+   "note": "\"may indicate that […].\" The hedges \"may\" and \"around\" are kept.",
+   "rests_on": [
+    "wp:Reproduction/p1/s5"
+   ]
+  },
+  {
+   "bird": "Phoenicopterus roseus",
+   "fact": "beh2",
+   "kind": "say",
+   "round": "611",
+   "verdict": "true",
+   "line": "A pair does not stay together from one breeding season to the next. In this it is unlike many other long-lived birds.",
+   "key_sha256": "2c4c8bdb86e73c0e8d0b74f84620bc2b4f2a6238ac162914524066ec74f639c5",
+   "note": "\"Unlike many other […].\" The line keeps \"many\".",
+   "rests_on": [
+    "wp:Reproduction/p1/s1"
+   ]
+  },
+  {
+   "bird": "Phoenicopterus roseus",
+   "fact": "voice1",
+   "kind": "say",
+   "round": "611",
+   "verdict": "true",
+   "line": "Its call is a honking, like that of a goose.",
+   "key_sha256": "0f558c5a27bf4598c58a9cd07fe46a88ea6e190df74f89535ac96bef0c4519ef",
+   "note": "\"The call is […].\"",
+   "rests_on": [
+    "wp:Description/p2/s3"
+   ]
+  },
+  {
+   "bird": "Phoenicopterus roseus",
+   "fact": "grow1",
+   "kind": "say",
+   "round": "611",
+   "verdict": "true",
+   "line": "Most birds do not get their adult plumage until they are 4 years old; less commonly it can come as early as 30 months. A bird is able to breed by the age of 3, yet most females do not breed until they are 5 or 6.",
+   "key_sha256": "2c7570ff1aab2fbc3b9564e7dc0ca163ce6cd27c29aab4119d579372a8d2e9fc",
+   "note": "\"not acquired by […]\" and \"sexual maturity is […].\" The hedges are kept.",
+   "rests_on": [
+    "wp:Reproduction/p3/s1",
+    "wp:Reproduction/p3/s2"
+   ]
+  },
+  {
+   "bird": "Phoenicopterus roseus",
+   "fact": "map2w",
+   "kind": "say",
+   "round": "611",
+   "verdict": "doubt",
+   "line": "the book’s words name the whole continent; the islands that the map’s set counts with Africa, the Canary Islands and Madeira among them, are filled with it by the rule, which fills an area whole also where a book means less; Cape Verde, which the book names apart, has a fill of its own under “Breeds”",
+   "key_sha256": "2f54b0e02a645ba4551f16615647495cc87492f5dde7d7915d1e4fc2c1c662e2",
+   "note": "The book says only \"ranges over the whole of Africa\" and \"also breeds in the Cape Verde Islands\". Nothing in the grounds shows that the map's set counts the Canary Islands and Madeira with Africa, or that they are filled, and it is unclear that the book's \"Africa\" covers those islands.",
+   "rests_on": [
+    "habitat2"
+   ]
+  },
+  {
+   "bird": "Phoenicopterus roseus",
+   "fact": "which",
+   "kind": "say",
+   "round": "611",
+   "verdict": "true",
+   "line": "Spain is drawn as its main part and filled whole, though the book names only the mouth of a river in its south. Africa is filled whole for the book’s “the whole of Africa”. The Rhone delta and the book’s Asia are not drawn; Tunis and North Africa have no fill of their own inside the filled Africa.",
+   "key_sha256": "25982a8d6502157c343413945987a5f38ebcaf8b275ec628f3f0f8e19bab67a3",
+   "note": "The legend fills Spain (main part) for \"the mouth of the Guadalquivir in the south of Spain\" and Africa for \"the whole of Africa\". The map lists the Rhone delta, Tunis/North Africa and \"Asia from the Caspian to Lake Baikal\" as named in the book but not drawn, as the line says.",
+   "rests_on": [
+    "habits2",
+    "habitat2"
+   ]
+  },
+  {
+   "bird": "Phoenicopterus roseus",
+   "fact": "rng1",
+   "kind": "say",
+   "round": "611",
+   "verdict": "true",
+   "line": "It is a common bird of the Old World. It lives in southern Europe, in the south and the west of Asia, and in parts of Africa, both north and south of the Sahara. Its home is mudflats and shallow lagoons of salt water by the coast.",
+   "key_sha256": "ff5274da3f62d5bcb2d9215fa70cf979763034db8e610f0117527134d4afffbf",
+   "note": "The grounds give \"Common in the […]\", \"parts of Northern Africa… portions of Sub […]\", Southern Asia, Western Asia and Southern Europe, and \"mudflats and shallow […]\". The line leaves some areas out, which is allowed.",
+   "rests_on": [
+    "wp:lead/p1/s2",
+    "wp:Distribution/p1/s1",
+    "wp:Diet_and_feeding/p1/s1"
+   ]
+  },
+  {
+   "bird": "Phoenicopterus roseus",
+   "fact": "rng2",
+   "kind": "say",
+   "round": "611",
+   "verdict": "true",
+   "line": "The breeding birds farthest north are in central Kazakhstan, by Lake Tengiz, at around 50 degrees north. Several thousand pairs breed there.",
+   "key_sha256": "b99136494e7e208e9b226595739855844a8bd49e4c9f269b94654808719fc1b9",
+   "note": "The grounds say \"most northern breeding populations… by Lake Tengiz […]… several thousand pairs breed\". The line matches, keeping the hedge \"around\".",
+   "rests_on": [
+    "wp:Distribution/p1/s2"
+   ]
+  },
+  {
+   "bird": "Phoenicopterus roseus",
+   "fact": "rng3",
+   "kind": "say",
+   "round": "611",
+   "verdict": "true",
+   "line": "An 1899 book says that flocks still came to the lagoons of the Rhone delta, and bred on the étang de Valcarès in years with plenty of water. Still larger communities, it says, were found at the mouth of the Guadalquivir in the south of Spain, and at Tunis and other suitable places in North Africa.",
+   "key_sha256": "985f62d704add765e1fac547033eea65def67f78b6bb53456046bbf6d3cb1e5c",
+   "note": "Saunders, An Illustrated Manual of British Birds, 1899: \"Flocks still resort to the lagoons of the Rhone delta… breed on the étang de Valcarès… still larger communities… Guadalquivir… Tunis and other suitable places in North Africa\". The line is faithful, and the source kind and year are right.",
+   "rests_on": [
+    "habits2"
+   ]
+  },
+  {
+   "bird": "Phoenicopterus roseus",
+   "fact": "rng3b",
+   "kind": "say",
+   "round": "611",
+   "verdict": "true",
+   "line": "The same book has it breed in the Cape Verde Islands too, range over the whole of Africa, and live in Asia from the Caspian to Lake Baikal.",
+   "key_sha256": "df6d4dfa215fe58b2e676e93090552f5166b338f98936371708598c7bbdefeb6",
+   "note": "The same 1899 book says \"also breeds in the Cape Verde Islands; ranges over the whole of Africa; and inhabits Asia from the Caspian to Lake Baikal\".",
+   "rests_on": [
+    "habitat2"
+   ]
+  },
+  {
+   "bird": "Phoenicopterus roseus",
+   "fact": "con1",
+   "kind": "say",
+   "round": "611",
+   "verdict": "true",
+   "line": "The main threats to flamingos are pollution, toxins and bacteria in water supplies, usually run-off from factories, and intrusion into the places where they live.",
+   "key_sha256": "da317140db7c529b79795218bdb658765b5427f33e8f5fd6887992dff353b300",
+   "note": "The grounds give \"primary threats… bacteria, toxins, and […]\". The hedge \"usually\" is kept.",
+   "rests_on": [
+    "wp:Conservation/p1/s1"
+   ]
+  },
+  {
+   "bird": "Phoenicopterus roseus",
+   "fact": "con2",
+   "kind": "say",
+   "round": "611",
+   "verdict": "true",
+   "line": "Grown birds have few natural enemies. Their eggs and chicks, though, may be eaten by gulls, crows, raptors and the marabou stork.",
+   "key_sha256": "c3ae18a8eea06478cf3f9ce2d2732036c70a35c591fa80cf52cad92c680b1f7f",
+   "note": "The grounds say \"Adult greater flamingos […]\" and \"Eggs and chicks […]\". The hedge \"may\" is kept.",
+   "rests_on": [
+    "wp:Ecology/p2/s1",
+    "wp:Ecology/p2/s2"
+   ]
+  },
+  {
+   "bird": "Phoenicopterus roseus",
+   "fact": "life-wild",
+   "kind": "fig",
+   "round": "611",
+   "verdict": "true",
+   "line": "Average, in the wild: 30–40 years",
+   "key_sha256": "5dbc63528b7119be0aec57d042bdcf685b5fd9cbfc144a3035b2f7796fcd9801",
+   "note": "The grounds say \"In the wild […].\"",
+   "rests_on": [
+    "wp:Lifespan/p1/s2"
+   ]
+  },
+  {
+   "bird": "Phoenicopterus roseus",
+   "fact": "life-zoo",
+   "kind": "fig",
+   "round": "611",
+   "verdict": "true",
+   "line": "Typical in captivity, says Basel Zoo: over 60 years",
+   "key_sha256": "ca06dfe98b7ff2d8dd73e685180098c6f9c240ecafd2f76654d5160ebb71e5f6",
+   "note": "The grounds say \"The typical lifespan […].\"",
+   "rests_on": [
+    "wp:Lifespan/p1/s1"
+   ]
+  },
+  {
+   "bird": "Phoenicopterus roseus",
+   "fact": "life-old",
+   "kind": "fig",
+   "round": "611",
+   "verdict": "true",
+   "line": "Oldest known bird, at least: 83 years",
+   "key_sha256": "d04f4251c2e370f22441dc74bde8527f3f189a4c007a471c69c0064f25be6166",
+   "note": "The grounds say the oldest known […]'. The figure, its unit and the hedge 'at least' are all kept.",
+   "rests_on": [
+    "wp:Lifespan/p1/s3"
+   ]
+  },
+  {
+   "bird": "Phoenicopterus roseus",
+   "fact": "ff1",
+   "kind": "say",
+   "round": "611",
+   "verdict": "true",
+   "line": "In the breeding season a flamingo touches up its colour. A gland, the uropygial gland, gives off secretions that hold carotenoids too; the bird then spreads them over its feathers more often, and so strengthens the colour. People have called this putting on “make-up”.",
+   "key_sha256": "f42295939bea56d6059990d65b5060f7d67a91e1a3c44980d9f9d0c20fd30bd0",
+   "note": "This follows 'Secretions of the […]' and 'has been described […]\"'. Nothing is added.",
+   "rests_on": [
+    "wp:Description/p3/s5",
+    "wp:Description/p3/s6",
+    "wp:Description/p3/s7"
+   ]
+  },
+  {
+   "bird": "Phoenicopterus roseus",
+   "fact": "ff2",
+   "kind": "say",
+   "round": "611",
+   "verdict": "true",
+   "line": "People commonly supposed, and pictures wrongly showed, that a flamingo stands astride its nest. An 1899 book says a Mr. Abel Chapman was the first to prove, from what he saw himself, that the birds sit with their long legs doubled under their bodies.",
+   "key_sha256": "65f1bcb4d4bbda3bd2a308ecf36aeb7db76bb693dac7c47dbd8ce0ed511b5153",
+   "note": "The source is Saunders 1899, p. 396: 'Mr. Abel Chapman was the first to prove, from personal observation… that the birds sit with their long legs doubled under their bodies, and do not stand astride of their nests, as popularly supposed and erroneously pictured'. The kind of source and the year are right.",
+   "rests_on": [
+    "size1"
+   ]
+  },
+  {
+   "bird": "Phoenicopterus roseus",
+   "fact": "ff3",
+   "kind": "say",
+   "round": "611",
+   "verdict": "true",
+   "line": "In western Germany, at a place called Zwillbrocker Venn, a small population lives wild. It is presumed to come from birds that escaped from zoos, and it breeds beside Chilean flamingos that escaped too.",
+   "key_sha256": "b8f3da47ad5f0135973a5e39e5a165d19bfd3366c6873aae263e9d725302d93e",
+   "note": "The grounds read 'A small feral […]'. 'Lives wild' fairly renders 'feral', and the hedge 'presumed' is kept.",
+   "rests_on": [
+    "wp:Distribution/p3/s1"
+   ]
+  },
+  {
+   "bird": "Phoenicopterus roseus",
+   "fact": "nam1",
+   "kind": "say",
+   "round": "611",
+   "verdict": "true",
+   "line": "Peter Simon Pallas described the bird in 1811. An 1899 book, which calls it simply “The Flamingo”, sets the name Pallas after its scientific name.",
+   "key_sha256": "b91278851d5c828c4be0486162c5ee7823b321e3fc1175cf99cac61ef1e1ba92",
+   "note": "The grounds read 'described by Peter […]' and 'THE FLAMINGO. Phœnicópterus róseus, Pallas.' from Saunders 1899. The line matches both.",
+   "rests_on": [
+    "wp:Taxonomy/p1/s1",
+    "H:s"
+   ]
+  },
+  {
+   "bird": "Phoenicopterus roseus",
+   "fact": "nam2",
+   "kind": "say",
+   "round": "611",
+   "verdict": "true",
+   "line": "It was once thought to be one species with the American flamingo. Because bill, head, neck and body are coloured differently, the two now count as separate species.",
+   "key_sha256": "2a261b127a9d886ef3f66659d5517744bfadb5137c3f332bb80df319b340cebc",
+   "note": "The grounds read 'previously thought to […]… now considered separate species'. The line says the same.",
+   "rests_on": [
+    "wp:Taxonomy/p1/s2"
+   ]
+  },
+  {
+   "bird": "Phoenicopterus roseus",
+   "fact": "nf-span",
+   "kind": "none",
+   "round": "611",
+   "verdict": "true",
+   "line": "Looked for, and not found: a wingspan. Read for it: Wikipedia, “Greater flamingo”, the revision of 7 December 2026: no sentence, list, table or caption gives one. Wikidata, item Q179863, revision 2576416269: its one figure for it names as its source a work that this site may link but never copies, so the figure is not shown. Saunders, 1899, pp. 395–396, the passages held for this bird: one wing only (“wing 16–17 in.”), not the spread of the two.",
+   "key_sha256": "2b8640b4e613e24667de40f4ae7bb7beca1885df48f32d05d1d852c0cbc96abf",
+   "note": "No sentence, list, caption or box row of the article gives a wingspan. Wikidata's P2050 cites Birds of the World, and Saunders gives only 'wing 16–17 in.', which is one wing and not the spread."
+  },
+  {
+   "bird": "Phoenicopterus roseus",
+   "fact": "note-1",
+   "kind": "note",
+   "round": "611",
+   "verdict": "true",
+   "line": "A shrimp stands for “minute crustaceans”, which are an 1899 book’s words.",
+   "key_sha256": "5b29abdfa30f7f3f0e6bce2f0db03bebfa6ee7455b3e676caed6424d654a3f3f",
+   "note": "The book's words are 'minute crustaceans (Artemia salina)', and the picture is marked as a stand-in. The note claims no more than that.",
+   "rests_on": [
+    "food1"
+   ]
+  },
+  {
+   "bird": "Phoenicopterus roseus",
+   "fact": "note-2",
+   "kind": "note",
+   "round": "611",
+   "verdict": "true",
+   "line": "The book names “the lagoons of the Rhone delta, and in years when there is plenty of water they breed on the étang de Valcarès”, and the map does not draw it: the delta of a river and a lagoon: no area of the map’s set has either name, and the book does not name the land they lie in.",
+   "key_sha256": "7bd704a40735d79b1724c0dad0c89b0b47b51e9ff04e809f9c64427f57a661f5",
+   "note": "The book names 'the lagoons of the Rhone delta' and 'the étang de Valcarès', which are a delta and a lagoon. It does not name France or any other land in that passage, so nothing is filled.",
+   "rests_on": [
+    "habits2"
+   ]
+  },
+  {
+   "bird": "Phoenicopterus roseus",
+   "fact": "note-3",
+   "kind": "note",
+   "round": "611",
+   "verdict": "true",
+   "line": "The book names “at Tunis and other suitable places in North Africa”, and the map does not draw it: the book’s words do not settle whether “Tunis” is the town or the land of that name, so no land is filled for it alone; North Africa is a part of a continent told by a direction.",
+   "key_sha256": "0a801cfd35bd2929707caee851db05d06bf1b25e7c02f543dd0a038147dcc6dd",
+   "note": "In 'at Tunis and other suitable places in North Africa', 'Tunis' may be the town or the land, and the words do not settle which. 'North Africa' is a region told by a direction, so leaving both unfilled is right.",
+   "rests_on": [
+    "habits2"
+   ]
+  },
+  {
+   "bird": "Phoenicopterus roseus",
+   "fact": "note-4",
+   "kind": "note",
+   "round": "611",
+   "verdict": "true",
+   "line": "The book names “inhabits Asia from the Caspian to Lake Baikal”, and the map does not draw it: the book means a part of Asia, told by two limits (“from … to …”), a sea and a lake, and names no land of it; that such words are not drawn and stay as a line under the map is the map’s own rule (a ruling of its owner, 7 Dec 2026), not something the book says.",
+   "key_sha256": "0c33cb399da99c733fd075fedc98a564ee9902d71e27c4cbaa855b70458b6d16",
+   "note": "The book says \"inhabits Asia from the Caspian to Lake Baikal\": a part of Asia given by two limits, a sea and a lake, naming no land in it. The map's listing shows it under \"Named in the book, not drawn\". The grounds cannot show the owner's ruling of 7 Dec 2026, but the line does not credit that rule to the book.",
+   "rests_on": [
+    "habitat2"
+   ]
+  },
+  {
+   "bird": "Phoenicopterus roseus",
+   "fact": "note-5",
+   "kind": "note",
+   "round": "611",
+   "verdict": "true",
+   "line": "The map is filled from a book of 1899 and from sentences of Wikipedia’s. Africa is the book’s, filled whole for its “the whole of Africa”; Wikipedia’s sentence names only parts of the continent. The map’s Africa takes in islands off its coasts, so the Canary Islands and Madeira are filled with it, though no source here names them. Spain is the book’s too, drawn as its main part and filled whole, though the book names only a river’s mouth in its south. Cape Verde is marked as a breeding land for the book’s words. The book’s Rhone delta and its Asia from the Caspian to Lake Baikal are not drawn. Every other land is filled for Wikipedia’s words. France, Italy and Portugal are drawn as their main parts. France is filled though the sentence names only the Camargue there; Corsica, which it names too, is filled as an island of its own. Bangladesh is filled whole though the sentence says “coastal”, a word that may be meant of the three lands listed after it as well: Pakistan, India and Sri Lanka. Kazakhstan is filled whole though the sentence speaks of its centre, and the United Arab Emirates whole though the sentence names three places in one emirate. Southern Europe and the south and the west of Asia are not filled whole: only the lands that a sentence names there. Of Central Asia only Kazakhstan is filled. The Palestine region, which the long sentence lists too, is not drawn. Germany, where a small population that is presumed to come from escaped birds lives wild, is not filled.",
+   "key_sha256": "ee36a777cd9447dadc07d0111531fb4f662f24dc83ff7a37d78c3bfadc2b0bb0",
+   "note": "Each claim matches the map's listing and the sources. Africa is filled for \"the whole of Africa\" and Cape Verde under Breeds; Spain is filled for the Guadalquivir words; Corsica is drawn apart from France (main part). Kazakhstan (\"central Kazakhstan\") and the UAE (\"three different locations […]\") are filled whole, while the Palestine region, the Rhone delta, Caspian–Baikal Asia and Germany (\"presumed to be […]\") are not drawn.",
+   "rests_on": [
+    "habits2",
+    "habitat2",
+    "habitat2",
+    "habitat2",
+    "habits2",
+    "habits2",
+    "habitat2",
+    "wp:Distribution/p1/s1",
+    "wp:Distribution/p1/s1",
+    "wp:Distribution/p1/s1",
+    "wp:Distribution/p1/s1",
+    "wp:Distribution/p1/s1",
+    "wp:Distribution/p1/s1",
+    "wp:Distribution/p1/s1",
+    "wp:Distribution/p1/s1",
+    "wp:Distribution/p1/s1",
+    "wp:Distribution/p1/s1",
+    "wp:Distribution/p1/s2",
+    "wp:Distribution/p2/s1",
+    "wp:lead/p1/s2",
+    "wp:Distribution/p1/s1",
+    "wp:Diet_and_feeding/p1/s1",
+    "wp:Distribution/p1/s2",
+    "habits2",
+    "habitat2",
+    "wp:Distribution/p3/s1"
+   ]
+  },
+  {
+   "bird": "Phoenicopterus roseus",
+   "fact": "note-6",
+   "kind": "note",
+   "round": "611",
+   "verdict": "true",
+   "line": "The record is held by a zoo bird, one at Adelaide Zoo.",
+   "key_sha256": "b79d3a9c4ca0fe416b488de2119519fde05f65b131b45025481e231cd9964c35",
+   "note": "The grounds say \"The oldest known […]\"; the line says no more than that.",
+   "rests_on": [
+    "wp:Lifespan/p1/s2",
+    "wp:Lifespan/p1/s1",
+    "wp:Lifespan/p1/s3"
+   ]
+  },
+  {
+   "bird": "Phoenicopterus roseus",
+   "fact": "map-1",
+   "kind": "map",
+   "round": "611",
+   "verdict": "true",
+   "line": "On the map the area “Spain (main part)” (a subunit of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “still larger communities are found at the mouth of the Guadalquivir in the south of Spain”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "db37e71899ce82f7612d1f305396364efd99f585a49bf9f137b6de6bcb6293a7",
+   "note": "The book says \"still larger communities are found at the mouth of the Guadalquivir in the south of Spain\", which names Spain and says the bird is found there. It means only a part of Spain, which is no fault under the rule.",
+   "rests_on": [
+    "habits2"
+   ]
+  },
+  {
+   "bird": "Phoenicopterus roseus",
+   "fact": "map-2",
+   "kind": "map",
+   "round": "611",
+   "verdict": "doubt",
+   "line": "On the map the area “Africa” (a continent of the map’s set; it holds: Angola, Ilemi Triangle, Burundi, Benin, Burkina Faso, Botswana, Central African Republic, Ivory Coast, Cameroon, Democratic Republic of the Congo, Republic of the Congo, Comoros, Cape Verde, Djibouti, Algeria, Egypt, Eritrea, Canary Islands, Ethiopia, Mayotte, Gabon, Ghana, Guinea, The Gambia, Guinea-Bissau, Equatorial Guinea, Kenya, Liberia, Libya, Lesotho, Morocco, Madagascar, Mali, Mozambique, Mauritania, Malawi, Namibia, Niger, Nigeria, Madeira, Rwanda, Western Sahara, Sudan, South Sudan, Senegal, Sierra Leone, Somalia, São Tomé and Príncipe, Eswatini, Chad, Togo, Tunisia, Tanzania, Uganda, South Africa (main part), Zambia, Zimbabwe) is filled whole and listed under “Lives”, for these words of the book: “ranges over the whole of Africa”. The legend’s word rests on: the book’s words name the whole continent; the islands that the map’s set counts with Africa, the Canary Islands and Madeira among them, are filled with it by the rule, which fills an area whole also where a book means less; Cape Verde, which the book names apart, has a fill of its own under “Breeds”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "23630a0a4efdcfbe99de1a04258bd0184351da1d375fc38efd659bc949282cb1",
+   "note": "\"ranges over the whole of Africa\" names the continent, but the area as given also holds the Atlantic islands of Madeira and the Canary Islands. It is unclear whether the book's \"Africa\" covers them, and no source names them. Cape Verde alone is set apart by the book (\"also breeds in the Cape Verde Islands\").",
+   "rests_on": [
+    "habitat2"
+   ]
+  },
+  {
+   "bird": "Phoenicopterus roseus",
+   "fact": "map-3",
+   "kind": "map",
+   "round": "611",
+   "verdict": "true",
+   "line": "On the map the area “Cape Verde” (a country of the map’s set) is filled whole and listed under “Breeds”, for these words of the book: “also breeds in the Cape Verde Islands”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "4225f44837b484ae1789136c56b8e804816ab7f7da0bfe1d852cc832eb44f0b7",
+   "note": "The book says \"The Flamingo also breeds in the Cape Verde Islands\", which names the land and states breeding, matching \"Breeds\".",
+   "rests_on": [
+    "habitat2"
+   ]
+  },
+  {
+   "bird": "Phoenicopterus roseus",
+   "fact": "map-4",
+   "kind": "map",
+   "round": "611",
+   "verdict": "true",
+   "line": "On the map the areas “Albania”, “Bulgaria” and “Croatia” are filled and listed under “Lives”, for these words of Wikipedia’s: “Albania, Bulgaria, Croatia”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "9ac545831ce0e28fcabd365a48d06473e38d3875f6a9de81add387ed52bf32d8",
+   "note": "The sentence says \"It is found in ... Southern Europe (including […] ...)\", naming each land as a place where the bird is found, with no hedge.",
+   "rests_on": [
+    "wp:Distribution/p1/s1"
+   ]
+  },
+  {
+   "bird": "Phoenicopterus roseus",
+   "fact": "map-5",
+   "kind": "map",
+   "round": "611",
+   "verdict": "true",
+   "line": "On the map the area “France (main part)” is filled and listed under “Lives”, for these words of Wikipedia’s: “France”. The page fills it by this clause of its rule: the sentence names a part of the land; a part fills the land whole, as a book’s part does.",
+   "key_sha256": "61660849fbed961fa6e0bb658959008fa8403a85e2e5a4491290069aacf6bcad",
+   "note": "The sentence says \"France in the Camargue\", naming a part of mainland France where the bird is found. Under the page's clause a part fills the land.",
+   "rests_on": [
+    "wp:Distribution/p1/s1"
+   ]
+  },
+  {
+   "bird": "Phoenicopterus roseus",
+   "fact": "map-6",
+   "kind": "map",
+   "round": "611",
+   "verdict": "true",
+   "line": "On the map the area “Corsica” is filled and listed under “Lives”, for these words of Wikipedia’s: “Corsica”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "f2e4d157fb8a9903b922a72a989ce1234abad05c7e5bbba06bc1f760e7990a94",
+   "note": "The sentence names \"France in the […]\" among the places where the bird is found, so Corsica is named as a place of the bird.",
+   "rests_on": [
+    "wp:Distribution/p1/s1"
+   ]
+  },
+  {
+   "bird": "Phoenicopterus roseus",
+   "fact": "map-7",
+   "kind": "map",
+   "round": "611",
+   "verdict": "true",
+   "line": "On the map the areas “Greece”, “Italy (main part)”, “Malta”, “Slovenia”, “Montenegro”, “Monaco”, “Portugal (main part)” and “North Macedonia” are filled and listed under “Lives”, for these words of Wikipedia’s: “Greece, Italy, Slovenia, Malta, Monaco, Montenegro, North Macedonia, Portugal”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "b5cfd21277b75167d0a9f084e2bf85d9903e15bbca9cc158cb381366da5e3c0f",
+   "note": "The sentence lists \"Greece, Italy, Slovenia […]\" under \"It is found in ... Southern Europe (including ...)\", with no hedge on these lands.",
+   "rests_on": [
+    "wp:Distribution/p1/s1"
+   ]
+  },
+  {
+   "bird": "Phoenicopterus roseus",
+   "fact": "map-8",
+   "kind": "map",
+   "round": "611",
+   "verdict": "true",
+   "line": "On the map the areas “Balearic Islands” and “Turkey” are filled and listed under “Lives”, for these words of Wikipedia’s: “Balearic Islands, and Turkey”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "b544fe0c80201f302b2078173148897c69530fc17130f0991662555e43647410",
+   "note": "The sentence lists the bird as found in \"Southern Europe (including … Spain and the […])\" with no hedge on these lands.",
+   "rests_on": [
+    "wp:Distribution/p1/s1"
+   ]
+  },
+  {
+   "bird": "Phoenicopterus roseus",
+   "fact": "map-9",
+   "kind": "map",
+   "round": "611",
+   "verdict": "true",
+   "line": "On the map the area “Bangladesh” is filled and listed under “Lives”, for these words of Wikipedia’s: “Bangladesh”. The page fills it by this clause of its rule: the sentence names a part of the land; a part fills the land whole, as a book’s part does.",
+   "key_sha256": "a9158044be90ab1a7ee8cec696e53264dd30e33babc6f191c218d7b245c9f12e",
+   "note": "\"Southern Asia (coastal Bangladesh …)\" says the bird is found in a part of Bangladesh. Under the page's clause that part fills the whole land.",
+   "rests_on": [
+    "wp:Distribution/p1/s1"
+   ]
+  },
+  {
+   "bird": "Phoenicopterus roseus",
+   "fact": "map-10",
+   "kind": "map",
+   "round": "611",
+   "verdict": "true",
+   "line": "On the map the areas “India” and “Pakistan” are filled and listed under “Lives”, for these words of Wikipedia’s: “India, Pakistan”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "a1c358aa53e1ff20e5acb51303d04efc6bcaf782dcf0df85fb0df5d2926b9b4f",
+   "note": "\"Southern Asia (coastal […])\" names both lands as places where the bird is found. Even if \"coastal\" reaches them too, they are still places where it lives.",
+   "rests_on": [
+    "wp:Distribution/p1/s1"
+   ]
+  },
+  {
+   "bird": "Phoenicopterus roseus",
+   "fact": "map-11",
+   "kind": "map",
+   "round": "611",
+   "verdict": "true",
+   "line": "On the map the area “Sri Lanka” is filled and listed under “Lives”, for these words of Wikipedia’s: “Sri Lanka”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "1aa2f9aa30c4f4052ea3eb17a3190bd0fb93b6913784ac711f4d352733c2831a",
+   "note": "\"Southern Asia (… and Sri Lanka)\" in \"It is found in\" names Sri Lanka as a place of the bird.",
+   "rests_on": [
+    "wp:Distribution/p1/s1"
+   ]
+  },
+  {
+   "bird": "Phoenicopterus roseus",
+   "fact": "map-12",
+   "kind": "map",
+   "round": "611",
+   "verdict": "true",
+   "line": "On the map the area “Cyprus” is filled and listed under “Lives”, for these words of Wikipedia’s: “Cyprus”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "37ec5d010f92161256ae827251d42760ee89c3b89b61de1f5c38b171aa92c885",
+   "note": "\"the Western Asia (Cyprus, …)\" in \"It is found in\" names Cyprus as a place of the bird, with no hedge.",
+   "rests_on": [
+    "wp:Distribution/p1/s1"
+   ]
+  },
+  {
+   "bird": "Phoenicopterus roseus",
+   "fact": "map-13",
+   "kind": "map",
+   "round": "611",
+   "verdict": "true",
+   "line": "On the map the area “Oman” is filled and listed under “Lives”, for these words of Wikipedia’s: “Oman”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "56c02b9cffb4ed4a8dbf9f2a911bada3e8859e73092a1dc1ddba49c5b89a1539",
+   "note": "\"the Western Asia (… Oman)\" in \"It is found in\" names Oman as a place of the bird, with no hedge.",
+   "rests_on": [
+    "wp:Distribution/p1/s1"
+   ]
+  },
+  {
+   "bird": "Phoenicopterus roseus",
+   "fact": "map-14",
+   "kind": "map",
+   "round": "611",
+   "verdict": "true",
+   "line": "On the map the area “Kazakhstan” is filled and listed under “Breeds”, for these words of Wikipedia’s: “Kazakhstan”. The page fills it by this clause of its rule: the sentence names a part of the land; a part fills the land whole, as a book’s part does.",
+   "key_sha256": "05e5d7a7a6464768be90ce3c05495c773f984ba38614a6f0b5926f5e8e67322f",
+   "note": "\"breeding populations are […]\" says it breeds there. Only a part of the land is meant, which the page's clause allows.",
+   "rests_on": [
+    "wp:Distribution/p1/s2"
+   ]
+  },
+  {
+   "bird": "Phoenicopterus roseus",
+   "fact": "map-15",
+   "kind": "map",
+   "round": "611",
+   "verdict": "true",
+   "line": "On the map the area “United Arab Emirates” is filled and listed under “Breeds”, for these words of Wikipedia’s: “United Arab Emirates”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "21f922d04806e5f0e098427c14eeb90757e039735cd5ca9a75c209ce9b3540a6",
+   "note": "\"They have been […]\" states breeding in the land.",
+   "rests_on": [
+    "wp:Distribution/p2/s1"
+   ]
+  },
+  {
+   "bird": "Phoenicopterus roseus",
+   "fact": "label-1",
+   "kind": "label",
+   "round": "611",
+   "verdict": "true",
+   "line": "An 1899 book, its length to the tail’s tip:",
+   "key_sha256": "8725577ac1c932d757e1cb0b61c9fe5f16dcacc005c53d422901475e9f508548",
+   "note": "The ground is Saunders, An Illustrated Manual of British Birds, 1899: \"The length to the tip of the tail varies … from 50–60 in.\" The label names the right kind of source, year and measure.",
+   "rests_on": [
+    "size3"
+   ]
+  },
+  {
+   "bird": "Phoenicopterus roseus",
+   "fact": "label-2",
+   "kind": "label",
+   "round": "611",
+   "verdict": "true",
+   "line": "The largest living flamingo",
+   "key_sha256": "4bf7c03335d415a88474a4be6363b5eb63cdc951881591faebccb6180236f519",
+   "note": "\"The greater flamingo […]\" carries the title exactly.",
+   "rests_on": [
+    "wp:lead/p1/s1",
+    "wp:Description/p1/s1",
+    "wp:Description/p1/s1",
+    "size3",
+    "wp:Description/p1/s1",
+    "wp:Description/p3/s4"
+   ]
+  },
+  {
+   "bird": "Phoenicopterus roseus",
+   "fact": "label-3",
+   "kind": "label",
+   "round": "611",
+   "verdict": "true",
+   "line": "Its colours",
+   "key_sha256": "30f04323b7fa4f157bb2455a4c715f3176f338f0d665b533a091d3c22ba22f7b",
+   "note": "The title stands over the plumage (pinkish-white, red coverts, black flight feathers), the pink legs and black-tipped bill, the 1899 book's colours, and the colours of chicks, subadults and adults feeding chicks. All of these are colours of the bird, and the title claims nothing more.",
+   "rests_on": [
+    "wp:Description/p2/s1",
+    "wp:Description/p2/s2",
+    "size2",
+    "wp:Description/p3/s1",
+    "wp:Description/p3/s2",
+    "wp:Description/p3/s3"
+   ]
+  },
+  {
+   "bird": "Phoenicopterus roseus",
+   "fact": "label-4",
+   "kind": "label",
+   "round": "611",
+   "verdict": "true",
+   "line": "An 1899 book says:",
+   "key_sha256": "143eef1f983ad5c84652d0be315ecff00c0e7792ef2deec0b7df3b3c5a579619",
+   "note": "The words \"2 in number\" come from Howard Saunders, An Illustrated Manual of British Birds, 1899, p. 396. That is a book of 1899, so the lead-in is right.",
+   "rests_on": [
+    "nest1"
+   ]
+  },
+  {
+   "bird": "Phoenicopterus roseus",
+   "fact": "label-5",
+   "kind": "label",
+   "round": "611",
+   "verdict": "true",
+   "line": "On the game card, the nest is:",
+   "key_sha256": "19f3a8ba3a7a2b020a456259400214430df6aa798abd50db80fc9d96e3c66471",
+   "note": "The game card prints \"nest: ground\", and the page shows \"ground\" under this lead-in.",
+   "rests_on": [
+    "card:nest"
+   ]
+  },
+  {
+   "bird": "Phoenicopterus roseus",
+   "fact": "label-6",
+   "kind": "label",
+   "round": "611",
+   "verdict": "true",
+   "line": "Where it lives",
+   "key_sha256": "85d706f96e76f7bb71d01706f46ebe32e79ac704b7c236f5f0230485cc9360aa",
+   "note": "The title stands over the range sentences (\"It is found in…\", \"Common in the […]…\"), the habitat sentence, the breeding places (Kazakhstan, UAE, Cape Verde), the 1899 book's places and the map. All are places where the bird is found, so the general title claims nothing beyond them.",
+   "rests_on": [
+    "habits2",
+    "habitat2",
+    "habitat2",
+    "wp:Distribution/p1/s1",
+    "wp:Distribution/p1/s1",
+    "wp:Distribution/p1/s1",
+    "wp:Distribution/p1/s1",
+    "wp:Distribution/p1/s1",
+    "wp:Distribution/p1/s1",
+    "wp:Distribution/p1/s1",
+    "wp:Distribution/p1/s1",
+    "wp:Distribution/p1/s1",
+    "wp:Distribution/p1/s1",
+    "habitat2",
+    "wp:Distribution/p1/s2",
+    "wp:Distribution/p2/s1",
+    "habits2",
+    "habits2",
+    "habitat2",
+    "habits2",
+    "habitat2",
+    "wp:lead/p1/s2",
+    "wp:Distribution/p1/s1",
+    "wp:Diet_and_feeding/p1/s1",
+    "wp:Distribution/p1/s2",
+    "habits2",
+    "habitat2"
+   ]
+  },
+  {
+   "bird": "Phoenicopterus roseus",
+   "fact": "label-7",
+   "kind": "label",
+   "round": "611",
+   "verdict": "true",
+   "line": "Conservation and life span",
+   "key_sha256": "4fa29efbc7d9b9f770312a20116aa335c09d838020751f17fff5a64f0b8cabdd",
+   "note": "The title stands over the Least Concern status from Wikidata, the threats (pollution, toxins, encroachment), the predators of eggs and chicks, and the lifespans (30–40 years in the wild, over 60 in captivity, at least 83 years for the oldest). This is conservation matter and life span, as the title says.",
+   "rests_on": [
+    "wd:P141",
+    "wp:Conservation/p1/s1",
+    "wp:Ecology/p2/s1",
+    "wp:Ecology/p2/s2",
+    "wp:Lifespan/p1/s2",
+    "wp:Lifespan/p1/s1",
+    "wp:Lifespan/p1/s3"
+   ]
+  },
+  {
+   "bird": "Phoenicopterus roseus",
+   "fact": "map2w",
+   "kind": "say",
+   "round": "612",
+   "verdict": "true",
+   "line": "the book’s words name the continent itself, and say that the bird ranges over the whole of it",
+   "key_sha256": "e29473176a5de0b8310a5850fe1135ffe2583727c5763b2753bbba03604dcb36",
+   "note": "The book says the bird \"ranges over the whole of Africa\", which names the continent and says the bird is found over all of it.",
+   "rests_on": [
+    "habitat2"
+   ]
+  },
+  {
+   "bird": "Phoenicopterus roseus",
+   "fact": "map-2",
+   "kind": "map",
+   "round": "612",
+   "verdict": "doubt",
+   "line": "On the map the area “Africa” (a continent of the map’s set; it holds: Angola, Ilemi Triangle, Burundi, Benin, Burkina Faso, Botswana, Central African Republic, Ivory Coast, Cameroon, Democratic Republic of the Congo, Republic of the Congo, Comoros, Cape Verde, Djibouti, Algeria, Egypt, Eritrea, Canary Islands, Ethiopia, Mayotte, Gabon, Ghana, Guinea, The Gambia, Guinea-Bissau, Equatorial Guinea, Kenya, Liberia, Libya, Lesotho, Morocco, Madagascar, Mali, Mozambique, Mauritania, Malawi, Namibia, Niger, Nigeria, Madeira, Rwanda, Western Sahara, Sudan, South Sudan, Senegal, Sierra Leone, Somalia, São Tomé and Príncipe, Eswatini, Chad, Togo, Tunisia, Tanzania, Uganda, South Africa (main part), Zambia, Zimbabwe) is filled whole and listed under “Lives”, for these words of the book: “ranges over the whole of Africa”. The legend’s word rests on: the book’s words name the continent itself, and say that the bird ranges over the whole of it. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "f8735baa3eb2616204bb34eafb76fc42099f1c0586dc1e6c1a9f8681696e86c8",
+   "note": "\"ranges over the whole of Africa\" carries a Lives fill for the continent, but the area as given also holds the Canary Islands and Madeira. It is unclear that the book's \"Africa\" covers these offshore islands, and it does not name them.",
+   "rests_on": [
+    "habitat2"
+   ]
+  },
+  {
+   "bird": "Phoenicopterus roseus",
+   "fact": "note-5",
+   "kind": "note",
+   "round": "612",
+   "verdict": "true",
+   "line": "The map is filled from a book of 1899 and from sentences of Wikipedia’s. Africa is the book’s, filled whole for its “the whole of Africa”; Wikipedia’s sentence names only parts of the continent. The map’s Africa takes in islands off its coasts, so the Canary Islands and Madeira are filled with it, though no source here names them. Spain is the book’s too, drawn as its main part and filled whole, though the book names only a river’s mouth in its south. Cape Verde is marked as a breeding land for the book’s words. The book’s Rhone delta and its Asia from the Caspian to Lake Baikal are not drawn. Every other land is filled for Wikipedia’s words. France, Italy and Portugal are drawn as their main parts. France is filled though the sentence names only the Camargue there; Corsica, which it names too, is filled as an island of its own. Bangladesh is filled whole though the sentence says “coastal”, a word that may be meant of the three lands listed after it as well: Pakistan, India and Sri Lanka. Kazakhstan is filled whole though the sentence speaks of its centre, and the United Arab Emirates whole though the sentence names three places in one emirate. Southern Europe and the south and the west of Asia are not filled whole: only the lands that a sentence names there. Of Central Asia only Kazakhstan is filled. The Palestine region, which the long sentence lists too, is not drawn. Germany, where a small population that is presumed to come from escaped birds lives wild, is not filled.",
+   "key_sha256": "8f8b0823687c1d02e54638aab4e5df2c6df9f8ec38cc5dce151f6f759380f719",
+   "note": "Each claim matches the grounds and the map's legend. The book gives Africa (\"the whole of Africa\"), Spain (\"mouth of the Guadalquivir\") and Cape Verde (\"breeds\"); the Rhone delta and Asia are not drawn; Wikipedia gives the rest, with France \"in the Camargue\", \"coastal Bangladesh\", \"central Kazakhstan\" and \"three different locations […]\"; Palestine is not drawn; the German population is \"feral\" and \"presumed to be […]\".",
+   "rests_on": [
+    "habits2",
+    "habitat2",
+    "habitat2",
+    "habitat2",
+    "habits2",
+    "habits2",
+    "habitat2",
+    "wp:Distribution/p1/s1",
+    "wp:Distribution/p1/s1",
+    "wp:Distribution/p1/s1",
+    "wp:Distribution/p1/s1",
+    "wp:Distribution/p1/s1",
+    "wp:Distribution/p1/s1",
+    "wp:Distribution/p1/s1",
+    "wp:Distribution/p1/s1",
+    "wp:Distribution/p1/s1",
+    "wp:Distribution/p1/s1",
+    "wp:Distribution/p1/s2",
+    "wp:Distribution/p2/s1",
+    "wp:lead/p1/s2",
+    "wp:Distribution/p1/s1",
+    "wp:Diet_and_feeding/p1/s1",
+    "wp:Distribution/p1/s2",
+    "habits2",
+    "habitat2",
+    "wp:Distribution/p3/s1"
+   ]
+  },
+  {
+   "bird": "Phoenicopterus roseus",
+   "fact": "label-6",
+   "kind": "label",
+   "round": "612",
+   "verdict": "true",
+   "line": "Where it lives",
+   "key_sha256": "1b406f845f433416d03c4aaeefe2170c915ad28eca81e91dbcd5138c9fe19d4f",
+   "note": "The title stands over statements of where the bird is found, breeds and lives (Wikipedia's range sentences, the 1899 book, the German feral population), and claims nothing beyond them.",
+   "rests_on": [
+    "habits2",
+    "habitat2",
+    "habitat2",
+    "wp:Distribution/p1/s1",
+    "wp:Distribution/p1/s1",
+    "wp:Distribution/p1/s1",
+    "wp:Distribution/p1/s1",
+    "wp:Distribution/p1/s1",
+    "wp:Distribution/p1/s1",
+    "wp:Distribution/p1/s1",
+    "wp:Distribution/p1/s1",
+    "wp:Distribution/p1/s1",
+    "wp:Distribution/p1/s1",
+    "habitat2",
+    "wp:Distribution/p1/s2",
+    "wp:Distribution/p2/s1",
+    "habits2",
+    "habits2",
+    "habitat2",
+    "habits2",
+    "habitat2",
+    "wp:lead/p1/s2",
+    "wp:Distribution/p1/s1",
+    "wp:Diet_and_feeding/p1/s1",
+    "wp:Distribution/p1/s2",
+    "habits2",
+    "habitat2"
+   ]
+  },
+  {
+   "bird": "Phoenicopterus roseus",
+   "fact": "which",
+   "kind": "say",
+   "round": "613",
+   "verdict": "true",
+   "line": "Spain is drawn as its main part and filled whole, though the book names only the mouth of a river in its south. Africa is filled whole for the book’s “the whole of Africa”. The Rhone delta and the book’s Asia are not drawn; Tunis and North Africa have no fill of their own inside the filled Africa.",
+   "key_sha256": "9cd4ea9aaa5436bf22339beb6efcb7e44f52e83ca0013dab918bc8a40f51a23c",
+   "note": "The legend fills Spain (main part) for \"the mouth of the Guadalquivir in the south of Spain\" and every African land for \"ranges over the whole of Africa\". The Rhone delta, Tunis and North Africa, and Asia from the Caspian to Lake Baikal all stand under \"Named in the book, not drawn\", so the line matches the map.",
+   "rests_on": [
+    "habits2",
+    "habitat2"
+   ]
+  },
+  {
+   "bird": "Phoenicopterus roseus",
+   "fact": "note-5",
+   "kind": "note",
+   "round": "613",
+   "verdict": "doubt",
+   "line": "The map is filled from a book of 1899 and from sentences of Wikipedia’s. Africa is the book’s, filled land by land for its “the whole of Africa”; Wikipedia’s sentence names only parts of the continent. Three island groups that the map counts with Africa are left plain: the Canary Islands, Madeira and Mayotte are far parts of Spain, Portugal and France, and no source here names them. Spain is the book’s too, drawn as its main part and filled whole, though the book names only a river’s mouth in its south. Cape Verde is marked as a breeding land for the book’s words. The book’s Rhone delta and its Asia from the Caspian to Lake Baikal are not drawn. Every other land is filled for Wikipedia’s words. France, Italy and Portugal are drawn as their main parts. France is filled though the sentence names only the Camargue there; Corsica, which it names too, is filled as an island of its own. Bangladesh is filled whole though the sentence says “coastal”, a word that may be meant of the three lands listed after it as well: Pakistan, India and Sri Lanka. Kazakhstan is filled whole though the sentence speaks of its centre, and the United Arab Emirates whole though the sentence names three places in one emirate. Southern Europe and the south and the west of Asia are not filled whole: only the lands that a sentence names there. Of Central Asia only Kazakhstan is filled. The Palestine region, which the long sentence lists too, is not drawn. Germany, where a small population that is presumed to come from escaped birds lives wild, is not filled.",
+   "key_sha256": "5720cad3ae17ed4d241e8f958695fe8aa5a5903fb50e05b632a058b78d74e908",
+   "note": "Most of the note matches the map and the sentences: Camargue and Corsica, \"coastal Bangladesh\", central Kazakhstan, three places in the Abu […], the Palestine region not drawn, and Germany's feral birds not filled. But nothing in the grounds says the map counts the Canary Islands, Madeira and Mayotte with Africa, or that they are far parts of Spain, Portugal and France.",
+   "rests_on": [
+    "habits2",
+    "habitat2",
+    "habitat2",
+    "habitat2",
+    "habits2",
+    "habits2",
+    "habitat2",
+    "wp:Distribution/p1/s1",
+    "wp:Distribution/p1/s1",
+    "wp:Distribution/p1/s1",
+    "wp:Distribution/p1/s1",
+    "wp:Distribution/p1/s1",
+    "wp:Distribution/p1/s1",
+    "wp:Distribution/p1/s1",
+    "wp:Distribution/p1/s1",
+    "wp:Distribution/p1/s1",
+    "wp:Distribution/p1/s1",
+    "wp:Distribution/p1/s2",
+    "wp:Distribution/p2/s1",
+    "wp:lead/p1/s2",
+    "wp:Distribution/p1/s1",
+    "wp:Diet_and_feeding/p1/s1",
+    "wp:Distribution/p1/s2",
+    "habits2",
+    "habitat2",
+    "wp:Distribution/p3/s1"
+   ]
+  },
+  {
+   "bird": "Phoenicopterus roseus",
+   "fact": "map-2",
+   "kind": "map",
+   "round": "613",
+   "verdict": "true",
+   "line": "On the map the area “Angola” (a country of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “ranges over the whole of Africa”. The legend’s word rests on: the book’s words name the continent itself, and say that the bird ranges over the whole of it. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "497b29416b2dbc78fc522c614234c018e1643e8782d11066507e5205bdbee14b",
+   "note": "\"ranges over the whole of Africa\" names the continent and says the bird is found across all of it, so Angola as a part of Africa is filled under Lives.",
+   "rests_on": [
+    "habitat2"
+   ]
+  },
+  {
+   "bird": "Phoenicopterus roseus",
+   "fact": "map-3",
+   "kind": "map",
+   "round": "613",
+   "verdict": "true",
+   "line": "On the map the area “Ilemi Triangle” (a country of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “ranges over the whole of Africa”. The legend’s word rests on: the book’s words name the continent itself, and say that the bird ranges over the whole of it. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "d63de45bc9fb2c2763082d6a26906bdcfc472c433d4e8d1c16dd42a7efc18cc6",
+   "note": "\"ranges over the whole of Africa\" covers the whole continent, so the Ilemi Triangle as a part of Africa is filled under Lives.",
+   "rests_on": [
+    "habitat2"
+   ]
+  },
+  {
+   "bird": "Phoenicopterus roseus",
+   "fact": "map-4",
+   "kind": "map",
+   "round": "613",
+   "verdict": "true",
+   "line": "On the map the area “Burundi” (a country of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “ranges over the whole of Africa”. The legend’s word rests on: the book’s words name the continent itself, and say that the bird ranges over the whole of it. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "23616a519b1b7739ed2bf90394ef76bd751bff5b8cc7c44c395209da7e91ebde",
+   "note": "\"ranges over the whole of Africa\" covers Burundi as a part of the continent, under Lives.",
+   "rests_on": [
+    "habitat2"
+   ]
+  },
+  {
+   "bird": "Phoenicopterus roseus",
+   "fact": "map-5",
+   "kind": "map",
+   "round": "613",
+   "verdict": "true",
+   "line": "On the map the area “Benin” (a country of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “ranges over the whole of Africa”. The legend’s word rests on: the book’s words name the continent itself, and say that the bird ranges over the whole of it. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "633a6cb5ce9418d9efeadc72114486e8edad5fe30441a7932f40442644abf49b",
+   "note": "\"ranges over the whole of Africa\" covers Benin as a part of the continent, under Lives.",
+   "rests_on": [
+    "habitat2"
+   ]
+  },
+  {
+   "bird": "Phoenicopterus roseus",
+   "fact": "map-6",
+   "kind": "map",
+   "round": "613",
+   "verdict": "true",
+   "line": "On the map the area “Burkina Faso” (a country of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “ranges over the whole of Africa”. The legend’s word rests on: the book’s words name the continent itself, and say that the bird ranges over the whole of it. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "c2d2a9c50592778ef0463649a26eef78d792cf280140d9db1f6afb246d4641a7",
+   "note": "\"ranges over the whole of Africa\" covers Burkina Faso as a part of the continent, under Lives.",
+   "rests_on": [
+    "habitat2"
+   ]
+  },
+  {
+   "bird": "Phoenicopterus roseus",
+   "fact": "map-7",
+   "kind": "map",
+   "round": "613",
+   "verdict": "true",
+   "line": "On the map the area “Botswana” (a country of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “ranges over the whole of Africa”. The legend’s word rests on: the book’s words name the continent itself, and say that the bird ranges over the whole of it. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "8f49d0040dbb5f273837f1b235148b60c2d328ce5966a4c063aa2674435a7283",
+   "note": "\"ranges over the whole of Africa\" covers Botswana as a part of the continent, under Lives.",
+   "rests_on": [
+    "habitat2"
+   ]
+  },
+  {
+   "bird": "Phoenicopterus roseus",
+   "fact": "map-8",
+   "kind": "map",
+   "round": "613",
+   "verdict": "true",
+   "line": "On the map the area “Central African Republic” (a country of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “ranges over the whole of Africa”. The legend’s word rests on: the book’s words name the continent itself, and say that the bird ranges over the whole of it. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "3460cb2d8b8a4a7628566138c60c692a158a70dc6719d8291576227fa612a906",
+   "note": "\"ranges over the whole of Africa\" covers the Central African Republic as a part of the continent, under Lives.",
+   "rests_on": [
+    "habitat2"
+   ]
+  },
+  {
+   "bird": "Phoenicopterus roseus",
+   "fact": "map-9",
+   "kind": "map",
+   "round": "613",
+   "verdict": "true",
+   "line": "On the map the area “Ivory Coast” (a country of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “ranges over the whole of Africa”. The legend’s word rests on: the book’s words name the continent itself, and say that the bird ranges over the whole of it. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "dcd4b4700ca023d2a47c968d32303fc533c42a87ac835a0586b06f57407ef49c",
+   "note": "\"ranges over the whole of Africa\" covers Ivory Coast as a part of the continent, under Lives.",
+   "rests_on": [
+    "habitat2"
+   ]
+  },
+  {
+   "bird": "Phoenicopterus roseus",
+   "fact": "map-10",
+   "kind": "map",
+   "round": "613",
+   "verdict": "false",
+   "line": "On the map the area “Cameroon” (a country of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “ranges over the whole of Africa”. The legend’s word rests on: the book’s words name the continent itself, and say that the bird ranges over the whole of it. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "d69e48c14abf460c56f8a4be4b3c5ee2d77b8d36f4f90249b0f3edf3c3aa11e5",
+   "note": "The book's words are “ranges over the whole of Africa”. They name the continent, not Cameroon by its name or by an older or shorter name of the same land, so they do not carry a fill of this area.",
+   "rests_on": [
+    "habitat2"
+   ]
+  },
+  {
+   "bird": "Phoenicopterus roseus",
+   "fact": "map-11",
+   "kind": "map",
+   "round": "613",
+   "verdict": "false",
+   "line": "On the map the area “Democratic Republic of the Congo” (a country of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “ranges over the whole of Africa”. The legend’s word rests on: the book’s words name the continent itself, and say that the bird ranges over the whole of it. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "7045357dc07a0b0ac95269d41d3ddbf39eef82110ccd2dcfc5fb5539f049b10e",
+   "note": "“ranges over the whole of Africa” names the continent, not the Democratic Republic of the Congo or another name for that land, so the area is not named by the book.",
+   "rests_on": [
+    "habitat2"
+   ]
+  },
+  {
+   "bird": "Phoenicopterus roseus",
+   "fact": "map-12",
+   "kind": "map",
+   "round": "613",
+   "verdict": "false",
+   "line": "On the map the area “Republic of the Congo” (a country of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “ranges over the whole of Africa”. The legend’s word rests on: the book’s words name the continent itself, and say that the bird ranges over the whole of it. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "6072e2bfa1c4bf224b089b8e9036088eec00f873ca0cc0d3461301c12d100b18",
+   "note": "“ranges over the whole of Africa” names the continent, not the Republic of the Congo or another name for that land, so the area is not named by the book.",
+   "rests_on": [
+    "habitat2"
+   ]
+  },
+  {
+   "bird": "Phoenicopterus roseus",
+   "fact": "map-13",
+   "kind": "map",
+   "round": "613",
+   "verdict": "false",
+   "line": "On the map the area “Comoros” (a country of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “ranges over the whole of Africa”. The legend’s word rests on: the book’s words name the continent itself, and say that the bird ranges over the whole of it. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "3e403d38ef80917991940e46434f35b42af27b0bd0ca5159324ae81b2d34dd97",
+   "note": "“ranges over the whole of Africa” names the continent, not the Comoros. These are islands, and the book's words do not plainly cover them either.",
+   "rests_on": [
+    "habitat2"
+   ]
+  },
+  {
+   "bird": "Phoenicopterus roseus",
+   "fact": "map-14",
+   "kind": "map",
+   "round": "613",
+   "verdict": "false",
+   "line": "On the map the area “Djibouti” (a country of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “ranges over the whole of Africa”. The legend’s word rests on: the book’s words name the continent itself, and say that the bird ranges over the whole of it. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "5d833c7521e3e51b0b392359c16b86c9dbe795e78e78c0bdda104330021c9dfd",
+   "note": "“ranges over the whole of Africa” names the continent, not Djibouti or another name for that land, so the area is not named by the book.",
+   "rests_on": [
+    "habitat2"
+   ]
+  },
+  {
+   "bird": "Phoenicopterus roseus",
+   "fact": "map-15",
+   "kind": "map",
+   "round": "613",
+   "verdict": "false",
+   "line": "On the map the area “Algeria” (a country of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “ranges over the whole of Africa”. The legend’s word rests on: the book’s words name the continent itself, and say that the bird ranges over the whole of it. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "5f447a6d24d5d5e8e14814da55a85281f4ea16ac8627b84844d70d6ec35bb66d",
+   "note": "“ranges over the whole of Africa” names the continent, not Algeria or another name for that land, so the area is not named by the book.",
+   "rests_on": [
+    "habitat2"
+   ]
+  },
+  {
+   "bird": "Phoenicopterus roseus",
+   "fact": "map-16",
+   "kind": "map",
+   "round": "613",
+   "verdict": "false",
+   "line": "On the map the area “Egypt” (a country of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “ranges over the whole of Africa”. The legend’s word rests on: the book’s words name the continent itself, and say that the bird ranges over the whole of it. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "f67bae45eb82745224cdbb513effe28bccd6e63f5d779e0525bd60540897e290",
+   "note": "“ranges over the whole of Africa” names the continent, not Egypt or another name for that land, so the area is not named by the book.",
+   "rests_on": [
+    "habitat2"
+   ]
+  },
+  {
+   "bird": "Phoenicopterus roseus",
+   "fact": "map-17",
+   "kind": "map",
+   "round": "613",
+   "verdict": "false",
+   "line": "On the map the area “Eritrea” (a country of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “ranges over the whole of Africa”. The legend’s word rests on: the book’s words name the continent itself, and say that the bird ranges over the whole of it. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "b01adae99397fd83cac61bf7cd5dabafbffea191c697c9284fd83717630476c4",
+   "note": "“ranges over the whole of Africa” names the continent, not Eritrea or another name for that land, so the area is not named by the book.",
+   "rests_on": [
+    "habitat2"
+   ]
+  },
+  {
+   "bird": "Phoenicopterus roseus",
+   "fact": "map-18",
+   "kind": "map",
+   "round": "613",
+   "verdict": "false",
+   "line": "On the map the area “Ethiopia” (a country of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “ranges over the whole of Africa”. The legend’s word rests on: the book’s words name the continent itself, and say that the bird ranges over the whole of it. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "0456fc8d56cf14121fe301aaab8af51652d3aae826e7d379ee409f8856e9d615",
+   "note": "“ranges over the whole of Africa” names the continent, not Ethiopia or another name for that land, so the area is not named by the book.",
+   "rests_on": [
+    "habitat2"
+   ]
+  },
+  {
+   "bird": "Phoenicopterus roseus",
+   "fact": "map-19",
+   "kind": "map",
+   "round": "613",
+   "verdict": "false",
+   "line": "On the map the area “Gabon” (a country of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “ranges over the whole of Africa”. The legend’s word rests on: the book’s words name the continent itself, and say that the bird ranges over the whole of it. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "0660045f63d98caacf7bee40771e1726a2ae1c384b8d5617f351957fab684ced",
+   "note": "“ranges over the whole of Africa” names the continent, not Gabon or another name for that land, so the area is not named by the book.",
+   "rests_on": [
+    "habitat2"
+   ]
+  },
+  {
+   "bird": "Phoenicopterus roseus",
+   "fact": "map-20",
+   "kind": "map",
+   "round": "613",
+   "verdict": "false",
+   "line": "On the map the area “Ghana” (a country of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “ranges over the whole of Africa”. The legend’s word rests on: the book’s words name the continent itself, and say that the bird ranges over the whole of it. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "92cdee72d215cf51078e9211d0a41273a1b75c11a4d89e14ad691de3e08b59f8",
+   "note": "The book's words \"ranges over the whole of Africa\" name the continent, not Ghana by its name or an older or shorter name. Africa means another land than this country, so they do not carry the fill.",
+   "rests_on": [
+    "habitat2"
+   ]
+  },
+  {
+   "bird": "Phoenicopterus roseus",
+   "fact": "map-21",
+   "kind": "map",
+   "round": "613",
+   "verdict": "false",
+   "line": "On the map the area “Guinea” (a country of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “ranges over the whole of Africa”. The legend’s word rests on: the book’s words name the continent itself, and say that the bird ranges over the whole of it. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "de12b63dc86893657c95d4193c119aa0a18f2d6d69df2ebe4928cbacbbac39f3",
+   "note": "\"Ranges over the whole of Africa\" names only the continent. The book never names Guinea, so it does not carry the fill.",
+   "rests_on": [
+    "habitat2"
+   ]
+  },
+  {
+   "bird": "Phoenicopterus roseus",
+   "fact": "map-22",
+   "kind": "map",
+   "round": "613",
+   "verdict": "false",
+   "line": "On the map the area “The Gambia” (a country of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “ranges over the whole of Africa”. The legend’s word rests on: the book’s words name the continent itself, and say that the bird ranges over the whole of it. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "72e9518738aa7b8cad97db050fe0bb432e3d9dc9f4119e1f174cc5475570bb9e",
+   "note": "\"Ranges over the whole of Africa\" names the continent, not The Gambia. A continent's name is not a name of this area, so the fill is not carried.",
+   "rests_on": [
+    "habitat2"
+   ]
+  },
+  {
+   "bird": "Phoenicopterus roseus",
+   "fact": "map-23",
+   "kind": "map",
+   "round": "613",
+   "verdict": "false",
+   "line": "On the map the area “Guinea-Bissau” (a country of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “ranges over the whole of Africa”. The legend’s word rests on: the book’s words name the continent itself, and say that the bird ranges over the whole of it. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "e57ddf286557a2001dad9558632ea511149902dea4d7bdb7e3b71bd7cc7f4bed",
+   "note": "\"Ranges over the whole of Africa\" does not name Guinea-Bissau. It names a different, larger land.",
+   "rests_on": [
+    "habitat2"
+   ]
+  },
+  {
+   "bird": "Phoenicopterus roseus",
+   "fact": "map-24",
+   "kind": "map",
+   "round": "613",
+   "verdict": "false",
+   "line": "On the map the area “Equatorial Guinea” (a country of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “ranges over the whole of Africa”. The legend’s word rests on: the book’s words name the continent itself, and say that the bird ranges over the whole of it. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "d3a1c6e0683b102cad4a20769b2e43826f932349e131b961e9170adea037dd65",
+   "note": "\"Ranges over the whole of Africa\" names the continent only. Equatorial Guinea is not named, so the fill is not carried.",
+   "rests_on": [
+    "habitat2"
+   ]
+  },
+  {
+   "bird": "Phoenicopterus roseus",
+   "fact": "map-25",
+   "kind": "map",
+   "round": "613",
+   "verdict": "false",
+   "line": "On the map the area “Kenya” (a country of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “ranges over the whole of Africa”. The legend’s word rests on: the book’s words name the continent itself, and say that the bird ranges over the whole of it. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "06d400759d8621a25063f9311275e060c6b1c201143a93937372054780d672d3",
+   "note": "\"Ranges over the whole of Africa\" does not name Kenya. The rule needs the area's own, older or shorter name, not a continent.",
+   "rests_on": [
+    "habitat2"
+   ]
+  },
+  {
+   "bird": "Phoenicopterus roseus",
+   "fact": "map-26",
+   "kind": "map",
+   "round": "613",
+   "verdict": "false",
+   "line": "On the map the area “Liberia” (a country of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “ranges over the whole of Africa”. The legend’s word rests on: the book’s words name the continent itself, and say that the bird ranges over the whole of it. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "4eff5363126263d91c5369a39e9c20beeb61dc4d66c8fd1c30a17c365f1dfabb",
+   "note": "\"Ranges over the whole of Africa\" names the continent, not Liberia, so it does not carry the fill.",
+   "rests_on": [
+    "habitat2"
+   ]
+  },
+  {
+   "bird": "Phoenicopterus roseus",
+   "fact": "map-27",
+   "kind": "map",
+   "round": "613",
+   "verdict": "false",
+   "line": "On the map the area “Libya” (a country of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “ranges over the whole of Africa”. The legend’s word rests on: the book’s words name the continent itself, and say that the bird ranges over the whole of it. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "9a41e2a6bb4c585cd84f6a466b7efdd6bde7471d2b5265cc214c72f0a129db18",
+   "note": "\"Ranges over the whole of Africa\" does not name Libya. Africa is another land than this country.",
+   "rests_on": [
+    "habitat2"
+   ]
+  },
+  {
+   "bird": "Phoenicopterus roseus",
+   "fact": "map-28",
+   "kind": "map",
+   "round": "613",
+   "verdict": "false",
+   "line": "On the map the area “Lesotho” (a country of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “ranges over the whole of Africa”. The legend’s word rests on: the book’s words name the continent itself, and say that the bird ranges over the whole of it. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "27cdde7725a6418546e2c5034083b32390beaafe1650311d7799a81fa3d53341",
+   "note": "\"Ranges over the whole of Africa\" names only the continent. Lesotho is not named in the book's words.",
+   "rests_on": [
+    "habitat2"
+   ]
+  },
+  {
+   "bird": "Phoenicopterus roseus",
+   "fact": "map-29",
+   "kind": "map",
+   "round": "613",
+   "verdict": "false",
+   "line": "On the map the area “Morocco” (a country of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “ranges over the whole of Africa”. The legend’s word rests on: the book’s words name the continent itself, and say that the bird ranges over the whole of it. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "ab54b60969ef17edbf2285d330f339109dad5d5e1732f0717a73758a2c30584e",
+   "note": "\"Ranges over the whole of Africa\" does not name Morocco. A continent's name is not the area's own, older or shorter name.",
+   "rests_on": [
+    "habitat2"
+   ]
+  },
+  {
+   "bird": "Phoenicopterus roseus",
+   "fact": "map-30",
+   "kind": "map",
+   "round": "613",
+   "verdict": "false",
+   "line": "On the map the area “Madagascar” (a country of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “ranges over the whole of Africa”. The legend’s word rests on: the book’s words name the continent itself, and say that the bird ranges over the whole of it. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "6906ec032c151b939d482075cf60dbe2ec113ebe0946aba29221f8c721bf31dc",
+   "note": "The book says 'ranges over the whole of Africa', which names the continent, not Madagascar by its own name or an older or shorter name of it. Whether the island counts in 'Africa' is also unclear, so the words do not name this area.",
+   "rests_on": [
+    "habitat2"
+   ]
+  },
+  {
+   "bird": "Phoenicopterus roseus",
+   "fact": "map-31",
+   "kind": "map",
+   "round": "613",
+   "verdict": "false",
+   "line": "On the map the area “Mali” (a country of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “ranges over the whole of Africa”. The legend’s word rests on: the book’s words name the continent itself, and say that the bird ranges over the whole of it. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "db5b7bb1904cd22ad86b8a1093d072024ed8d76b028f890640995f1fca8c015c",
+   "note": "'ranges over the whole of Africa' names the continent, a wider land than Mali. The words do not name Mali by its name or an older or shorter name of the same land.",
+   "rests_on": [
+    "habitat2"
+   ]
+  },
+  {
+   "bird": "Phoenicopterus roseus",
+   "fact": "map-32",
+   "kind": "map",
+   "round": "613",
+   "verdict": "false",
+   "line": "On the map the area “Mozambique” (a country of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “ranges over the whole of Africa”. The legend’s word rests on: the book’s words name the continent itself, and say that the bird ranges over the whole of it. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "588e84df4ae699afebe38cc258adf56fe343615ae7807d6a9b71088c6a60b76d",
+   "note": "'ranges over the whole of Africa' names the continent, not Mozambique. The rule asks that the book's words name this area itself.",
+   "rests_on": [
+    "habitat2"
+   ]
+  },
+  {
+   "bird": "Phoenicopterus roseus",
+   "fact": "map-33",
+   "kind": "map",
+   "round": "613",
+   "verdict": "false",
+   "line": "On the map the area “Mauritania” (a country of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “ranges over the whole of Africa”. The legend’s word rests on: the book’s words name the continent itself, and say that the bird ranges over the whole of it. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "11014968dc7cea4d9011f2faf1a140a07a4e8a7442e00169282d88a5ffdab526",
+   "note": "'ranges over the whole of Africa' names the continent, not Mauritania by its name or an older or shorter name of it.",
+   "rests_on": [
+    "habitat2"
+   ]
+  },
+  {
+   "bird": "Phoenicopterus roseus",
+   "fact": "map-34",
+   "kind": "map",
+   "round": "613",
+   "verdict": "false",
+   "line": "On the map the area “Malawi” (a country of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “ranges over the whole of Africa”. The legend’s word rests on: the book’s words name the continent itself, and say that the bird ranges over the whole of it. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "86555d832ab4eafc7573735150869e279000e2d2f7be647291932c580cdc2aad",
+   "note": "'ranges over the whole of Africa' names the continent, a land other than Malawi. Malawi is not named in the book's words.",
+   "rests_on": [
+    "habitat2"
+   ]
+  },
+  {
+   "bird": "Phoenicopterus roseus",
+   "fact": "map-35",
+   "kind": "map",
+   "round": "613",
+   "verdict": "false",
+   "line": "On the map the area “Namibia” (a country of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “ranges over the whole of Africa”. The legend’s word rests on: the book’s words name the continent itself, and say that the bird ranges over the whole of it. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "9315f0c0f5c0e6c18895b9bc8a6837e88d75e21b109d9c6756b3434666b00b73",
+   "note": "'ranges over the whole of Africa' names the continent, not Namibia. The book's words do not name this area.",
+   "rests_on": [
+    "habitat2"
+   ]
+  },
+  {
+   "bird": "Phoenicopterus roseus",
+   "fact": "map-36",
+   "kind": "map",
+   "round": "613",
+   "verdict": "false",
+   "line": "On the map the area “Niger” (a country of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “ranges over the whole of Africa”. The legend’s word rests on: the book’s words name the continent itself, and say that the bird ranges over the whole of it. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "e6a54434947c2ace92bfe31d698f6ca61403e75bc50d10b3b3c7a9c5c9d05d2a",
+   "note": "'ranges over the whole of Africa' names the continent, not Niger by its name or an older or shorter name of it.",
+   "rests_on": [
+    "habitat2"
+   ]
+  },
+  {
+   "bird": "Phoenicopterus roseus",
+   "fact": "map-37",
+   "kind": "map",
+   "round": "613",
+   "verdict": "false",
+   "line": "On the map the area “Nigeria” (a country of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “ranges over the whole of Africa”. The legend’s word rests on: the book’s words name the continent itself, and say that the bird ranges over the whole of it. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "0db3e9e96ce9eda34562b448900133bb77042497ccee7df978960471fc8aaea3",
+   "note": "'ranges over the whole of Africa' names the continent, not Nigeria. The rule needs the area itself to be named.",
+   "rests_on": [
+    "habitat2"
+   ]
+  },
+  {
+   "bird": "Phoenicopterus roseus",
+   "fact": "map-38",
+   "kind": "map",
+   "round": "613",
+   "verdict": "false",
+   "line": "On the map the area “Rwanda” (a country of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “ranges over the whole of Africa”. The legend’s word rests on: the book’s words name the continent itself, and say that the bird ranges over the whole of it. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "6a55996c277f5ca5c7b34d09d37b6f2d30a3f6d341c7aa83d2dc7434874ded4c",
+   "note": "'ranges over the whole of Africa' names the continent, a land other than Rwanda. Rwanda is not named in the book's words.",
+   "rests_on": [
+    "habitat2"
+   ]
+  },
+  {
+   "bird": "Phoenicopterus roseus",
+   "fact": "map-39",
+   "kind": "map",
+   "round": "613",
+   "verdict": "false",
+   "line": "On the map the area “Western Sahara” (a country of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “ranges over the whole of Africa”. The legend’s word rests on: the book’s words name the continent itself, and say that the bird ranges over the whole of it. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "65cb5d60a3a234f54b805bbb2177a5577cbdc63430fcfb962bba9d7587e41996",
+   "note": "'ranges over the whole of Africa' names the continent, not Western Sahara by its name or an older or shorter name of it.",
+   "rests_on": [
+    "habitat2"
+   ]
+  },
+  {
+   "bird": "Phoenicopterus roseus",
+   "fact": "map-40",
+   "kind": "map",
+   "round": "613",
+   "verdict": "false",
+   "line": "On the map the area “Sudan” (a country of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “ranges over the whole of Africa”. The legend’s word rests on: the book’s words name the continent itself, and say that the bird ranges over the whole of it. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "aec0b113cecaab3c3adbbd016b7a8ae8adcc0ea2cd9e310dc83f47381622c266",
+   "note": "The book says only “ranges over the whole of Africa”. That names the continent, not Sudan, and Sudan is not named by any older or shorter name, so the words do not name this area as the rule requires.",
+   "rests_on": [
+    "habitat2"
+   ]
+  },
+  {
+   "bird": "Phoenicopterus roseus",
+   "fact": "map-41",
+   "kind": "map",
+   "round": "613",
+   "verdict": "false",
+   "line": "On the map the area “South Sudan” (a country of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “ranges over the whole of Africa”. The legend’s word rests on: the book’s words name the continent itself, and say that the bird ranges over the whole of it. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "b74304b7792256bfbf6be25b8412a6294e95893b749689203910592a8ee0d4fd",
+   "note": "“Ranges over the whole of Africa” names only the continent. South Sudan is not named by its own or any older name, so the fill is not carried.",
+   "rests_on": [
+    "habitat2"
+   ]
+  },
+  {
+   "bird": "Phoenicopterus roseus",
+   "fact": "map-42",
+   "kind": "map",
+   "round": "613",
+   "verdict": "false",
+   "line": "On the map the area “Senegal” (a country of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “ranges over the whole of Africa”. The legend’s word rests on: the book’s words name the continent itself, and say that the bird ranges over the whole of it. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "96ae44bf9aebc69e347c816c0427a0ec0a097ae326a098714af7a71314c2e851",
+   "note": "The book's words name Africa, not Senegal. A continent-wide range does not name this area, as the rule requires.",
+   "rests_on": [
+    "habitat2"
+   ]
+  },
+  {
+   "bird": "Phoenicopterus roseus",
+   "fact": "map-43",
+   "kind": "map",
+   "round": "613",
+   "verdict": "false",
+   "line": "On the map the area “Sierra Leone” (a country of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “ranges over the whole of Africa”. The legend’s word rests on: the book’s words name the continent itself, and say that the bird ranges over the whole of it. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "e8f7178d1e8c25a538a8ad12d1e009786a4b668b70defb94758fac96a140b5a3",
+   "note": "“Ranges over the whole of Africa” does not name Sierra Leone. The rule requires the area itself, or an older or shorter name of it, to be named.",
+   "rests_on": [
+    "habitat2"
+   ]
+  },
+  {
+   "bird": "Phoenicopterus roseus",
+   "fact": "map-44",
+   "kind": "map",
+   "round": "613",
+   "verdict": "false",
+   "line": "On the map the area “Somalia” (a country of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “ranges over the whole of Africa”. The legend’s word rests on: the book’s words name the continent itself, and say that the bird ranges over the whole of it. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "194bf8e4a609cd0b0877e8788882c4c9f22daa839ac1271edb384d2ef05ea678",
+   "note": "Only the continent is named in “ranges over the whole of Africa”. Somalia is not named.",
+   "rests_on": [
+    "habitat2"
+   ]
+  },
+  {
+   "bird": "Phoenicopterus roseus",
+   "fact": "map-45",
+   "kind": "map",
+   "round": "613",
+   "verdict": "false",
+   "line": "On the map the area “São Tomé and Príncipe” (a country of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “ranges over the whole of Africa”. The legend’s word rests on: the book’s words name the continent itself, and say that the bird ranges over the whole of it. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "c724b32114d0d1c2053d8782229f9588c821e8c615fcb6a8e59d10bcd92b39fb",
+   "note": "The book names Africa, not São Tomé and Príncipe. It is also unclear that “the whole of Africa” takes in offshore islands, since the same sentence names the Cape Verde Islands separately.",
+   "rests_on": [
+    "habitat2"
+   ]
+  },
+  {
+   "bird": "Phoenicopterus roseus",
+   "fact": "map-46",
+   "kind": "map",
+   "round": "613",
+   "verdict": "false",
+   "line": "On the map the area “Eswatini” (a country of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “ranges over the whole of Africa”. The legend’s word rests on: the book’s words name the continent itself, and say that the bird ranges over the whole of it. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "02e17ca4d30639df1c9990e9ddf58eb2c5ea324751ae7fe1d786c3d1427dfb39",
+   "note": "“Ranges over the whole of Africa” does not name Eswatini by any name, so the fill is not carried.",
+   "rests_on": [
+    "habitat2"
+   ]
+  },
+  {
+   "bird": "Phoenicopterus roseus",
+   "fact": "map-47",
+   "kind": "map",
+   "round": "613",
+   "verdict": "false",
+   "line": "On the map the area “Chad” (a country of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “ranges over the whole of Africa”. The legend’s word rests on: the book’s words name the continent itself, and say that the bird ranges over the whole of it. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "b45db3bac4da8c1bac613811c75301ed0d45ce0848e638f8c79497f26039e28b",
+   "note": "The book's words name the continent only. Chad is not named.",
+   "rests_on": [
+    "habitat2"
+   ]
+  },
+  {
+   "bird": "Phoenicopterus roseus",
+   "fact": "map-48",
+   "kind": "map",
+   "round": "613",
+   "verdict": "false",
+   "line": "On the map the area “Togo” (a country of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “ranges over the whole of Africa”. The legend’s word rests on: the book’s words name the continent itself, and say that the bird ranges over the whole of it. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "6eff730ed06d0370dfe1814573899e97169970ee67d2a6d28599b8b6f0e6c50b",
+   "note": "“Ranges over the whole of Africa” does not name Togo, so the fill is not carried.",
+   "rests_on": [
+    "habitat2"
+   ]
+  },
+  {
+   "bird": "Phoenicopterus roseus",
+   "fact": "map-49",
+   "kind": "map",
+   "round": "613",
+   "verdict": "false",
+   "line": "On the map the area “Tunisia” (a country of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “ranges over the whole of Africa”. The legend’s word rests on: the book’s words name the continent itself, and say that the bird ranges over the whole of it. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "57e2dfe920cf08c091909ea1bb8fc00059321620985c389b8a50a88a5552de4d",
+   "note": "Tunisia is not named in “ranges over the whole of Africa”. A continent is not a name of this area.",
+   "rests_on": [
+    "habitat2"
+   ]
+  },
+  {
+   "bird": "Phoenicopterus roseus",
+   "fact": "map-50",
+   "kind": "map",
+   "round": "613",
+   "verdict": "doubt",
+   "line": "On the map the area “Tanzania” (a country of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “ranges over the whole of Africa”. The legend’s word rests on: the book’s words name the continent itself, and say that the bird ranges over the whole of it. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "3f38094fcd151f4296e0ceba930444ad72d3a87279b22c141a3141886087f7bd",
+   "note": "The book says the bird \"ranges over the whole of Africa\", which covers Tanzania, but its words name only the continent, not Tanzania or an older or shorter name for it. It is unclear whether a continent-wide statement carries a fill of this one country.",
+   "rests_on": [
+    "habitat2"
+   ]
+  },
+  {
+   "bird": "Phoenicopterus roseus",
+   "fact": "map-51",
+   "kind": "map",
+   "round": "613",
+   "verdict": "doubt",
+   "line": "On the map the area “Uganda” (a country of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “ranges over the whole of Africa”. The legend’s word rests on: the book’s words name the continent itself, and say that the bird ranges over the whole of it. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "c5978bc996b31ef127faa7a364deb478bd803150fd293ba4b9244a6284f9c6e8",
+   "note": "\"ranges over the whole of Africa\" names the continent, not Uganda. The fill rests on inference from the continent, not on the book naming this area.",
+   "rests_on": [
+    "habitat2"
+   ]
+  },
+  {
+   "bird": "Phoenicopterus roseus",
+   "fact": "map-52",
+   "kind": "map",
+   "round": "613",
+   "verdict": "doubt",
+   "line": "On the map the area “South Africa (main part)” (a subunit of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “ranges over the whole of Africa”. The legend’s word rests on: the book’s words name the continent itself, and say that the bird ranges over the whole of it. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "e2e8dd4e90e72f0c10bcff3d69f97ab99d8ace4c86ced65218b716fd10b5c455",
+   "note": "\"ranges over the whole of Africa\" names the continent, not South Africa. Filling its main part rests on inference from the continent, not on the book naming this area.",
+   "rests_on": [
+    "habitat2"
+   ]
+  },
+  {
+   "bird": "Phoenicopterus roseus",
+   "fact": "map-53",
+   "kind": "map",
+   "round": "613",
+   "verdict": "doubt",
+   "line": "On the map the area “Zambia” (a country of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “ranges over the whole of Africa”. The legend’s word rests on: the book’s words name the continent itself, and say that the bird ranges over the whole of it. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "f56ca3e12d4e5973dc474f994fe94e6fc9f8e10a435b40a9c040d3316f483771",
+   "note": "\"ranges over the whole of Africa\" names the continent, not Zambia. The fill rests on inference from the continent rather than on the book naming this area.",
+   "rests_on": [
+    "habitat2"
+   ]
+  },
+  {
+   "bird": "Phoenicopterus roseus",
+   "fact": "map-54",
+   "kind": "map",
+   "round": "613",
+   "verdict": "doubt",
+   "line": "On the map the area “Zimbabwe” (a country of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “ranges over the whole of Africa”. The legend’s word rests on: the book’s words name the continent itself, and say that the bird ranges over the whole of it. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "379be2663ca9725a155bea6fa416d6980ebe9ddb4a2239553567ba5ff65ac24a",
+   "note": "\"ranges over the whole of Africa\" names the continent, not Zimbabwe. The fill rests on inference from the continent rather than on the book naming this area.",
+   "rests_on": [
+    "habitat2"
+   ]
+  },
+  {
+   "bird": "Phoenicopterus roseus",
+   "fact": "label-6",
+   "kind": "label",
+   "round": "613",
+   "verdict": "true",
+   "line": "Where it lives",
+   "key_sha256": "044217011a0e0e2016eb3bd12fa20673f31a2bd70f3a5b12d6c18cebefe4ebc0",
+   "note": "The title \"Where it lives\" stands over range statements (\"It is found […]\") and breeding places. It claims nothing beyond where the bird is found.",
+   "rests_on": [
+    "habits2",
+    "habitat2",
+    "habitat2",
+    "wp:Distribution/p1/s1",
+    "wp:Distribution/p1/s1",
+    "wp:Distribution/p1/s1",
+    "wp:Distribution/p1/s1",
+    "wp:Distribution/p1/s1",
+    "wp:Distribution/p1/s1",
+    "wp:Distribution/p1/s1",
+    "wp:Distribution/p1/s1",
+    "wp:Distribution/p1/s1",
+    "wp:Distribution/p1/s1",
+    "habitat2",
+    "wp:Distribution/p1/s2",
+    "wp:Distribution/p2/s1",
+    "habits2",
+    "habits2",
+    "habitat2",
+    "habits2",
+    "habitat2",
+    "wp:lead/p1/s2",
+    "wp:Distribution/p1/s1",
+    "wp:Diet_and_feeding/p1/s1",
+    "wp:Distribution/p1/s2",
+    "habits2",
+    "habitat2"
+   ]
+  },
+  {
+   "bird": "Phoenicopterus roseus",
+   "fact": "which",
+   "kind": "say",
+   "round": "614",
+   "verdict": "true",
+   "line": "Spain is drawn as its main part and filled whole, though the book names only the mouth of a river in its south. Nothing else is filled for the book: the Rhone delta and the book’s Asia are not drawn, and its Africa, with Tunis, North Africa and the Cape Verde Islands, has no fill of the book’s.",
+   "key_sha256": "681a7838869c75e0ef6e13a07a34d148916d87f25158b4bc2a0cadf46a196bb8",
+   "note": "The legend fills Spain (main part) for the book's words 'at the mouth of the Guadalquivir in the south of Spain', and fills Africa for Wikipedia's words. The map lists the Rhone delta, Tunis/North Africa, Asia from the Caspian to Lake Baikal and the Cape Verde Islands as 'Named in the book, not drawn'.",
+   "rests_on": [
+    "habits2",
+    "habitat2"
+   ]
+  },
+  {
+   "bird": "Phoenicopterus roseus",
+   "fact": "note-5",
+   "kind": "note",
+   "round": "614",
+   "verdict": "true",
+   "line": "The book names “also breeds in the Cape Verde Islands; ranges over the whole of Africa”, and the map does not draw it: nothing is filled for these words of the book’s: the continent is filled for a sentence of Wikipedia’s, and the Cape Verde Islands lie inside that fill, where the map cannot show a mark of the book’s; so they are not marked as a breeding land.",
+   "key_sha256": "413937e3e24dd46c0077c5b3c7187944db146beda7e12b3225384869766773da",
+   "note": "The book says 'also breeds in the Cape Verde Islands; ranges over the whole of Africa'. The page's map (shown in the other items) fills Africa for Wikipedia's 'Northern (coastal) and […]' and marks breeding only for Kazakhstan and the United Arab Emirates. This item's own grounds give only the book's words.",
+   "rests_on": [
+    "habitat2"
+   ]
+  },
+  {
+   "bird": "Phoenicopterus roseus",
+   "fact": "note-6",
+   "kind": "note",
+   "round": "614",
+   "verdict": "true",
+   "line": "The map is filled from a book of 1899 and from sentences of Wikipedia’s. Africa is filled whole for a sentence of Wikipedia’s, which names only its north, for the coasts, and its lands south of the Sahara; the 1899 book has the bird range over the whole of Africa. The map’s Africa takes in islands off its coasts, so the Canary Islands and Madeira are filled with it, though no source here names them. The Cape Verde Islands, where the book has the bird breed, lie inside that fill and are not marked as a breeding land. Spain is the book’s, drawn as its main part and filled whole, though the book names only a river’s mouth in its south. The book’s Rhone delta and its Asia from the Caspian to Lake Baikal are not drawn. Every other land is filled for Wikipedia’s words. France, Italy and Portugal are drawn as their main parts. France is filled though the sentence names only the Camargue there; Corsica, which it names too, is filled as an island of its own. Bangladesh is filled whole though the sentence says “coastal”, a word that may be meant of the three lands listed after it as well: Pakistan, India and Sri Lanka. Kazakhstan is filled whole though the sentence speaks of its centre, and the United Arab Emirates whole though the sentence names three places in one emirate. Southern Europe and the south and the west of Asia are not filled whole: only the lands that a sentence names there. Of Central Asia only Kazakhstan is filled. The Palestine region, which the long sentence lists too, is not drawn. Germany, where a small population that is presumed to come from escaped birds lives wild, is not filled.",
+   "key_sha256": "ceb13aa434a26a90712c5775601a0c3f652a2ca5fd06e5095a28a4cc41ccc88b",
+   "note": "Each claim matches the grounds: 'Northern (coastal) and […]'; 'central Kazakhstan'; 'three different locations […]'; 'Levant including Palestine region' (not on the map); and Germany's feral population, which is left unfilled.",
+   "rests_on": [
+    "habits2",
+    "habits2",
+    "habits2",
+    "habitat2",
+    "wp:Distribution/p1/s1",
+    "wp:Distribution/p1/s1",
+    "wp:Distribution/p1/s1",
+    "wp:Distribution/p1/s1",
+    "wp:Distribution/p1/s1",
+    "wp:Distribution/p1/s1",
+    "wp:Distribution/p1/s1",
+    "wp:Distribution/p1/s1",
+    "wp:Distribution/p1/s1",
+    "wp:Distribution/p1/s1",
+    "wp:Distribution/p1/s2",
+    "wp:Distribution/p2/s1",
+    "wp:lead/p1/s2",
+    "wp:Distribution/p1/s1",
+    "wp:Diet_and_feeding/p1/s1",
+    "wp:Distribution/p1/s2",
+    "habits2",
+    "habitat2",
+    "wp:Distribution/p3/s1",
+    "wp:lead/p1/s2",
+    "habitat2"
+   ]
+  },
+  {
+   "bird": "Phoenicopterus roseus",
+   "fact": "map-14",
+   "kind": "map",
+   "round": "614",
+   "verdict": "true",
+   "line": "On the map the area “Africa” is filled and listed under “Lives”, for these words of Wikipedia’s: “Africa”. The page fills it by this clause of its rule: the sentence names a part of the land; a part fills the land whole, as a book’s part does.",
+   "key_sha256": "70f0fce1c7f64aff05bc25b1db3c172444070ed7498b6fd91c050462b65b5c1f",
+   "note": "'they are found […]' names parts of Africa as where the bird is found, which carries 'Lives'. Under the rule's clause a part fills the land whole, though the sentence does not name all of Africa.",
+   "rests_on": [
+    "wp:lead/p1/s2"
+   ]
+  },
+  {
+   "bird": "Phoenicopterus roseus",
+   "fact": "label-6",
+   "kind": "label",
+   "round": "614",
+   "verdict": "true",
+   "line": "Where it lives",
+   "key_sha256": "d54005700d1c7df779e7a9c72dccc3045fa3e2a18b95fa63ca712940fe94aeea",
+   "note": "The title stands over the map and range lines, which say where the bird 'is found', 'resides' or breeds. Breeding places are also places where it lives, so the title claims nothing beyond them.",
+   "rests_on": [
+    "habits2",
+    "wp:Distribution/p1/s1",
+    "wp:Distribution/p1/s1",
+    "wp:Distribution/p1/s1",
+    "wp:Distribution/p1/s1",
+    "wp:Distribution/p1/s1",
+    "wp:Distribution/p1/s1",
+    "wp:Distribution/p1/s1",
+    "wp:Distribution/p1/s1",
+    "wp:Distribution/p1/s1",
+    "wp:Distribution/p1/s1",
+    "wp:lead/p1/s2",
+    "wp:Distribution/p1/s2",
+    "wp:Distribution/p2/s1",
+    "habits2",
+    "habits2",
+    "habitat2",
+    "habitat2",
+    "habits2",
+    "habitat2",
+    "wp:lead/p1/s2",
+    "wp:Distribution/p1/s1",
+    "wp:Diet_and_feeding/p1/s1",
+    "wp:Distribution/p1/s2",
+    "habits2",
+    "habitat2"
+   ]
+  },
+  {
+   "bird": "Phoenicopterus roseus",
+   "fact": "note-6",
+   "kind": "note",
+   "round": "801",
+   "verdict": "doubt",
+   "line": "The map is filled from a book of 1899 and from sentences of Wikipedia’s. Africa is filled whole for a sentence of Wikipedia’s, which names only its north, for the coasts, and its lands south of the Sahara; the 1899 book has the bird range over the whole of Africa. A longer sentence of the article names ten lands of Africa one by one: Morocco, Algeria, Tunisia, Libya and Egypt in the north, and Uganda, Kenya, Rwanda, Tanzania and Madagascar south of the Sahara. The map shows the continent whole and does not mark these ten. The map’s Africa takes in islands off its coasts, so the Canary Islands and Madeira are filled with it, though no source here names them. The Cape Verde Islands, where the book has the bird breed, lie inside that fill and are not marked as a breeding land. Spain is the book’s, drawn as its main part and filled whole, though the book names only a river’s mouth in its south. The book’s Rhone delta and its Asia from the Caspian to Lake Baikal are not drawn. Every other land is filled for Wikipedia’s words. France, Italy and Portugal are drawn as their main parts. France is filled though the sentence names only the Camargue there; Corsica, which it names too, is filled as an island of its own. Bangladesh is filled whole though the sentence says “coastal”, a word that may be meant of the three lands listed after it as well: Pakistan, India and Sri Lanka. Kazakhstan is filled whole though the sentence speaks of its centre, and the United Arab Emirates whole though the sentence names three places in one emirate. Southern Europe and the south and the west of Asia are not filled whole: only the lands that a sentence names there. Of Central Asia only Kazakhstan is filled. The Palestine region, which the long sentence lists too, is not drawn. Germany, where a small population that is presumed to come from escaped birds lives wild, is not filled.",
+   "key_sha256": "0179d2a2e00d676e5e27af353f42a3322fcc4f5b9b4f20e683b01b91057a2b11",
+   "note": "Most of the note matches the grounds: Africa is filled from 'Northern (coastal) and […]' with the book's 'whole of Africa' not drawn, the ten African lands are listed, Spain is drawn from the Guadalquivir words, and France, Corsica, coastal Bangladesh, central Kazakhstan, Abu Dhabi, Palestine and Germany are all as the grounds show. But the map's words give only 'Africa': nothing in the grounds shows that this fill takes in the Canary Islands, Madeira or the Cape Verde Islands, so those claims cannot be checked.",
+   "rests_on": [
+    "habits2",
+    "habits2",
+    "habits2",
+    "habitat2",
+    "wp:Distribution/p1/s1",
+    "wp:Distribution/p1/s1",
+    "wp:Distribution/p1/s1",
+    "wp:Distribution/p1/s1",
+    "wp:Distribution/p1/s1",
+    "wp:Distribution/p1/s1",
+    "wp:Distribution/p1/s1",
+    "wp:Distribution/p1/s1",
+    "wp:Distribution/p1/s1",
+    "wp:Distribution/p1/s1",
+    "wp:Distribution/p1/s2",
+    "wp:Distribution/p2/s1",
+    "wp:lead/p1/s2",
+    "wp:Distribution/p1/s1",
+    "wp:Diet_and_feeding/p1/s1",
+    "wp:Distribution/p1/s2",
+    "habits2",
+    "habitat2",
+    "wp:Distribution/p3/s1",
+    "wp:lead/p1/s2",
+    "habitat2"
+   ]
+  },
+  {
+   "bird": "Phoenicopterus roseus",
+   "fact": "rng1b",
+   "kind": "say",
+   "round": "802",
+   "verdict": "true",
+   "line": "In Africa, Wikipedia’s article names ten lands that have it: Morocco, Algeria, Tunisia, Libya and Egypt in the north, and Uganda, Kenya, Rwanda, Tanzania and Madagascar south of the Sahara.",
+   "key_sha256": "370d50323331730a8cf58aa3a6efdf93dcfd20954372d918a5ae7a6741e7a1b1",
+   "note": "The sentence names Algeria, Egypt, Libya, Morocco and Tunisia under 'Northern Africa' and Kenya, Madagascar, Rwanda, Tanzania and Uganda under 'Sub-Saharan Africa', which makes ten. The source's 'parts of' and 'portions of' are only left out, not contradicted. Only this sentence of the article was given, so the count is judged on it.",
+   "rests_on": [
+    "wp:Distribution/p1/s1"
+   ]
+  },
+  {
+   "bird": "Phoenicopterus roseus",
+   "fact": "label-6",
+   "kind": "label",
+   "round": "802",
+   "verdict": "true",
+   "line": "Where it lives",
+   "key_sha256": "9bc1caf695cba4c3e2dc00ada507e6b3de339d4373a8cf8c4f8be074a7ab0ad0",
+   "note": "Everything under the title is about where the bird is found or breeds: Wikipedia's 'It is found in…', 'resides in mudflats…', the breeding records for Kazakhstan and the UAE, and the 1899 book's places, which the page attributes to the book. 'Where it lives' claims nothing beyond these grounds.",
+   "rests_on": [
+    "habits2",
+    "wp:Distribution/p1/s1",
+    "wp:Distribution/p1/s1",
+    "wp:Distribution/p1/s1",
+    "wp:Distribution/p1/s1",
+    "wp:Distribution/p1/s1",
+    "wp:Distribution/p1/s1",
+    "wp:Distribution/p1/s1",
+    "wp:Distribution/p1/s1",
+    "wp:Distribution/p1/s1",
+    "wp:Distribution/p1/s1",
+    "wp:lead/p1/s2",
+    "wp:Distribution/p1/s2",
+    "wp:Distribution/p2/s1",
+    "habits2",
+    "habits2",
+    "habitat2",
+    "habitat2",
+    "habits2",
+    "habitat2",
+    "wp:lead/p1/s2",
+    "wp:Distribution/p1/s1",
+    "wp:Diet_and_feeding/p1/s1",
+    "wp:Distribution/p1/s1",
+    "wp:Distribution/p1/s2",
+    "habits2",
+    "habitat2"
+   ]
+  }
+ ]
+}

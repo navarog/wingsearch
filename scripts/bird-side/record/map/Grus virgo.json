@@ -1,0 +1,27 @@
+{
+ "bird": "Grus virgo",
+ "fills": [
+  {
+   "area": "MNG",
+   "kind": "lives",
+   "words": "Mongolia",
+   "fact": "mapw1",
+   "source": "wikipedia"
+  },
+  {
+   "area": "CN-region-northeast-china",
+   "kind": "lives",
+   "words": "Northeast China",
+   "fact": "mapw2",
+   "source": "wikipedia"
+  },
+  {
+   "area": "IND",
+   "kind": "winters",
+   "words": "Indian",
+   "fact": "mapw3",
+   "source": "wikipedia"
+  }
+ ],
+ "not_drawn": []
+}

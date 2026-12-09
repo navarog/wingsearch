@@ -1,0 +1,26 @@
+{
+ "bird": "Calliphlox amethystina",
+ "files": {
+  "sections/wikipedia/Amethyst_woodstar.html": {
+   "url": "https://en.wikipedia.org/wiki/Amethyst_woodstar",
+   "fetched": "2026-12-07T13:01:00Z",
+   "bytes": 256833,
+   "sha256": "328017b0954702e6016c0fd9ca13d804bfb1ee914502b745b9f1f309ffe8f88a",
+   "licence": "CC BY-SA 4.0"
+  },
+  "sections/wikidata/Q694749.json": {
+   "url": "https://www.wikidata.org/wiki/Special:EntityData/Q694749.json",
+   "fetched": "2026-12-05T05:38:07Z",
+   "bytes": 126692,
+   "sha256": "df6a1fb7e6efbce13a5ad8fb467d3cbc800ab38521b93b6bb72ae05cfdcf00e6",
+   "licence": "CC0 1.0"
+  },
+  "sections/wikidata/Q694749.html": {
+   "url": "https://www.wikidata.org/wiki/Q694749",
+   "fetched": "2026-12-07T13:01:05Z",
+   "bytes": 454406,
+   "sha256": "4d779fdb656c52f5ee4bbd638be50891b4b1340596aeb54078adb72c48f49f1f",
+   "licence": "CC0 1.0"
+  }
+ }
+}

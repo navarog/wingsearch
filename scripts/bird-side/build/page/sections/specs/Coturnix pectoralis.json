@@ -1,0 +1,816 @@
+{
+ "bird": "Coturnix pectoralis",
+ "slug": "stubble-quail",
+ "name": "Stubble Quail",
+ "sources": {
+  "wikipedia": "Stubble_quail",
+  "wikidata": "Q739982"
+ },
+ "why": [
+  "The lead is the bird’s name and the habit behind it: the article has it on farmland once the cereal is cut, and the 1865 book says that the colonists of Tasmania named it for just that. A child can picture a quail in a field of stubble.",
+  "Where the sources give numbers they are drawn: a male’s length against the spread wings, and the weights of male, female and hatchling on one ruler. The old book and the article part on the clutch, on which sex is the larger and on Tasmania; each is shown with its source. The map is filled from the 1865 book for the states it names, with Victoria added and Tasmania left plain for sentences of Wikipedia’s. The page has no picture: the leaves of the book’s account hold no figure."
+ ],
+ "parts": [
+  {
+   "part": "lead",
+   "title": "After the harvest",
+   "tiles": [
+    {
+     "line": {
+      "id": "lead1",
+      "say": "After cereal crops have been harvested, stubble quail are frequently found on the farmland, where they eat insects and grain.",
+      "on": [
+       "wp:Distribution_and_habitat/p1/s8"
+      ]
+     },
+     "big": true
+    },
+    {
+     "line": {
+      "id": "lead2",
+      "say": "An 1865 book tells where the name comes from: the colonists of Tasmania called it the Stubble Quail, for the great numbers that visit the fields once the harvest is over.",
+      "on": [
+       "food1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "lead3",
+      "say": "These quail often nest in a crop that is about to be cut. The harvest then destroys the nest.",
+      "on": [
+       "wp:Breeding/p1/s4"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "size",
+   "title": "Size and look",
+   "tiles": [
+    {
+     "figs": [
+      {
+       "kicker": "How long, a grown male",
+       "stat": {
+        "id": "len",
+        "fig": "18–18.5",
+        "unit": "cm",
+        "as": "about 18.0–18.5 cm",
+        "on": [
+         "wp:Description/p1/s3"
+        ],
+        "q": "about"
+       },
+       "also": {
+        "label": "Total length in an 1865 book:",
+        "stat": {
+         "id": "len-book",
+         "word": "number1",
+         "from": "6¾ inches",
+         "to": "6¾ inches"
+        }
+       }
+      },
+      {
+       "kicker": "Wings spread",
+       "stat": {
+        "id": "span",
+        "fig": "25–33",
+        "unit": "cm",
+        "as": "25–33 cm",
+        "on": [
+         "wp:Description/p1/s4"
+        ]
+       }
+      }
+     ]
+    },
+    {
+     "ruler": {
+      "rows": [
+       {
+        "of": "len",
+        "label": "A male’s length"
+       },
+       {
+        "of": "span",
+        "label": "Its wings, spread",
+        "kind": "span"
+       }
+      ]
+     }
+    },
+    {
+     "ruler": {
+      "rows": [
+       {
+        "label": "A grown male",
+        "stat": {
+         "id": "w-m",
+         "fig": "100",
+         "unit": "g",
+         "as": "around 100g",
+         "on": [
+          "wp:Description/p1/s4"
+         ],
+         "q": "about",
+         "others": [
+          {
+           "id": "w-m-book",
+           "quote": "size1",
+           "from": "The average weight of the male",
+           "to": "four ounces and a half"
+          }
+         ]
+        }
+       },
+       {
+        "label": "A grown female",
+        "other": true,
+        "stat": {
+         "id": "w-f",
+         "fig": "110",
+         "unit": "g",
+         "as": "around 110g",
+         "on": [
+          "wp:Description/p1/s4"
+         ],
+         "q": "about"
+        }
+       },
+       {
+        "label": "Weight at birth (Wikidata)",
+        "stat": {
+         "id": "w-b",
+         "wd": "P2067:1"
+        }
+       }
+      ],
+      "note": "The two weights of grown birds are from Wikipedia’s article; the weight at birth is Wikidata’s figure."
+     }
+    },
+    {
+     "line": {
+      "id": "look1",
+      "say": "A plump bird of the ground. Down the middle of each dark brown feather runs a cream-coloured strip, and together the strips make stripes along the whole bird.",
+      "on": [
+       "wp:Description/p1/s1",
+       "wp:Description/p1/s2"
+      ]
+     },
+     "more": {
+      "id": "sex1",
+      "say": "Wikipedia’s article has females generally slightly larger than males. An 1865 book says the female rarely equals the male in size, and tells her by a white throat and no black markings on the chest.",
+      "on": [
+       "wp:Description/p1/s3",
+       "size1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "habitat",
+   "tiles": [
+    {
+     "line": {
+      "id": "hab1",
+      "say": "It is found in many kinds of habitat, with alpine grasslands at one end and Australia’s very dry regions at the other.",
+      "on": [
+       "wp:Distribution_and_habitat/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "hab2",
+      "say": "It prefers tall grassland, of native grasses or introduced ones, and crops. How dense the ground cover is matters greatly, for it prefers very dense plants.",
+      "on": [
+       "wp:Distribution_and_habitat/p1/s5",
+       "wp:Distribution_and_habitat/p1/s6"
+      ]
+     },
+     "more": {
+      "id": "hab2b",
+      "say": "On the mainland it tends to keep out of wooded country: the canopy there hinders the growth of the thick, grassy undergrowth it prefers.",
+      "on": [
+       "wp:Distribution_and_habitat/p1/s4"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "hab3",
+      "say": "Many kangaroos and rabbits in one area, or many grazing animals of any kind, can make the grass lower and thinner. Then the place no longer suits this quail.",
+      "on": [
+       "wp:Distribution_and_habitat/p1/s7"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "food",
+   "tiles": [
+    {
+     "tiles": [
+      {
+       "icon": "lorc/wheat",
+       "word": {
+        "id": "eat1",
+        "word": "food1",
+        "from": "grain",
+        "to": "grain"
+       }
+      },
+      {
+       "icon": "delapouite/grain",
+       "word": {
+        "id": "eat2",
+        "word": "food1",
+        "from": "seeds",
+        "to": "seeds"
+       }
+      },
+      {
+       "icon": "delapouite/flying-beetle",
+       "word": {
+        "id": "eat3",
+        "word": "food1",
+        "from": "insects",
+        "to": "insects"
+       }
+      }
+     ],
+     "tiles_note": "A beetle stands for “insects”. The three words are an 1865 book’s, which calls these the chief food of the bird."
+    },
+    {
+     "line": {
+      "id": "food1",
+      "say": "By night, too, these quail have been observed foraging, in places where it gets very hot.",
+      "on": [
+       "wp:Evolutionary_adaptations/p1/s5"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "nesting",
+   "tiles": [
+    {
+     "figs": [
+      {
+       "kicker": "Eggs in a clutch",
+       "stat": {
+        "id": "clutch",
+        "fig": "7–8",
+        "unit": "eggs",
+        "as": "about seven or eight yellow eggs",
+        "on": [
+         "wp:Breeding/p1/s3"
+        ],
+        "q": "about"
+       },
+       "also": {
+        "label": "An 1865 book says:",
+        "stat": {
+         "id": "clutch-book",
+         "word": "nest1",
+         "from": "from eleven to fourteen",
+         "to": "from eleven to fourteen"
+        }
+       }
+      },
+      {
+       "kicker": "Days the eggs are sat on",
+       "stat": {
+        "id": "incub",
+        "fig": "18",
+        "unit": "days",
+        "as": "18 days",
+        "on": [
+         "wp:Breeding/p1/s3"
+        ]
+       }
+      }
+     ]
+    },
+    {
+     "line": {
+      "id": "eggs1",
+      "say": "The eggs are yellow. The female alone sits on them.",
+      "on": [
+       "wp:Breeding/p1/s3"
+      ]
+     },
+     "more": {
+      "id": "eggs1b",
+      "say": "An 1865 book found the eggs coloured in many ways: some with large brown blotches all over a straw-white ground, some finely spotted, and every kind between the two.",
+      "on": [
+       "nest1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nest1",
+      "say": "By an 1865 book the nest is placed in many kinds of spot: sometimes among the thick grass of lush flats, sometimes cleverly hidden by a tuft of plants on the open plain.",
+      "on": [
+       "nest2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "seas1",
+      "say": "In Victoria it breeds from August to December, though environmental conditions can shift the season.",
+      "on": [
+       "wp:Breeding/p1/s1"
+      ]
+     },
+     "more": {
+      "id": "seas1b",
+      "say": "An 1865 book gives September and the three months after it as the breeding season, and has it somewhat later in Tasmania than in South Australia and New South Wales.",
+      "on": [
+       "nest3"
+      ]
+     }
+    },
+    {
+     "card": {
+      "id": "card-nest",
+      "card": "nest"
+     },
+     "label": "On the game card, the nest is:"
+    }
+   ]
+  },
+  {
+   "part": "behaviour",
+   "tiles": [
+    {
+     "line": {
+      "id": "beh1",
+      "say": "When it is disturbed on the ground and takes off, its wings make a loud whirring noise. The bird can be identified by that noise too.",
+      "on": [
+       "wp:Description/p1/s5"
+      ]
+     },
+     "more": {
+      "id": "beh1b",
+      "say": "An 1865 book: when flushed, it flies as swiftly as an arrow to a far part of the plain.",
+      "on": [
+       "habitat2"
+      ]
+     }
+    },
+    {
+     "figs": [
+      {
+       "kicker": "Farthest distance recorded",
+       "stat": {
+        "id": "far",
+        "fig": "1,142",
+        "unit": "km",
+        "as": "1142 km",
+        "on": [
+         "wp:Travel/p1/s2"
+        ]
+       }
+      }
+     ]
+    },
+    {
+     "line": {
+      "id": "beh2",
+      "say": "It is a nomad and moves to where it can find what it needs. When there is very little of that, the birds tend to scatter in every direction.",
+      "on": [
+       "wp:Travel/p1/s1"
+      ]
+     },
+     "more": {
+      "id": "beh2b",
+      "say": "It is usually seen alone or as one of a pair, though sometimes in a small group. Where conditions are good there will be larger groups.",
+      "on": [
+       "wp:Travel/p1/s3",
+       "wp:Travel/p1/s4"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "beh3",
+      "say": "A breeding pair may stay together the whole year. If the two are parted when they are flushed, they call so as to find each other again.",
+      "on": [
+       "wp:Breeding/p1/s2"
+      ]
+     },
+     "more": {
+      "id": "beh3b",
+      "say": "At dusk and at dawn the males call. It is a territorial display.",
+      "on": [
+       "wp:Breeding/p1/s6"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "range",
+   "map": {
+    "fills": [
+     {
+      "area": [
+       "AU-TAS",
+       "AU-SA",
+       "AU-NSW"
+      ],
+      "kind": "lives",
+      "word": {
+       "id": "map1",
+       "word": "voice1",
+       "from": "very abundant in Tasmania, South Australia, and New South Wales",
+       "to": "very abundant in Tasmania, South Australia, and New South Wales"
+      }
+     },
+     {
+      "area": "AU-WA",
+      "kind": "lives",
+      "word": {
+       "id": "map2",
+       "word": "voice1",
+       "from": "I have also received specimens from Western Australia",
+       "to": "I have also received specimens from Western Australia"
+      }
+     }
+    ],
+    "not_drawn": [
+     {
+      "word": {
+       "id": "nd1",
+       "word": "voice1",
+       "from": "a single example from the north coast",
+       "to": "a single example from the north coast"
+      },
+      "why": "a coast told only by a direction, and one single bird from it; no area of the map’s set has that name"
+     }
+    ]
+   },
+   "which": {
+    "id": "which",
+    "say": "South Australia, New South Wales and Western Australia are each filled whole; the book’s words for Western Australia are that specimens were received from it. Tasmania stands in the list twice: under “Lives” for the book’s words, and under “Not here” for a sentence of Wikipedia’s, by which the bird is missing there today. The book’s single bird from “the north coast” is not drawn.",
+    "on": [
+     "voice1",
+     "wp:lead/p1/s2"
+    ]
+   },
+   "map_wikipedia": [
+    {
+     "area": "AU-VIC",
+     "kind": "lives",
+     "rule": "named",
+     "word": {
+      "id": "mapw1",
+      "wpw": "wp:Breeding/p1/s1",
+      "from": "Victoria"
+     }
+    },
+    {
+     "area": "AU-TAS",
+     "kind": "not-here",
+     "word": {
+      "id": "mapw2",
+      "wpw": "wp:lead/p1/s2",
+      "from": "Tasmania"
+     }
+    }
+   ],
+   "map_note": {
+    "text": "The fills are from a book of 1865, but for Victoria, which a sentence of Wikipedia’s adds. Tasmania is listed twice: under “Lives”, since the book found the bird very abundant there, and under “Not here” for a sentence of Wikipedia’s, since the bird is no longer found there. Australia is filled in these states only: Queensland, the Northern Territory and the Australian Capital Territory stay plain, though the first line below has the bird in every state and territory of the mainland.",
+    "of": [
+     "map1",
+     "map2",
+     "mapw1",
+     "mapw2",
+     "rng1",
+     "rng2"
+    ]
+   },
+   "tiles": [
+    {
+     "line": {
+      "id": "rng1",
+      "say": "It is native to Australia. On the mainland it is widespread, and it can be found in every state and territory but Tasmania.",
+      "on": [
+       "wp:lead/p1/s1",
+       "wp:lead/p1/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "rng2",
+      "say": "Tasmania once had it too, like every other Australian state. There it became extinct in the 1940s to the 1960s.",
+      "on": [
+       "wp:Distribution_and_habitat/p1/s3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "rng3",
+      "say": "It is commoner in the south-east and the west of Australia, in the areas where rainfall is high. When more rain than average has fallen, the arid zone often has these quail too.",
+      "on": [
+       "wp:Distribution_and_habitat/p1/s2"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "conservation",
+   "tiles": [
+    {
+     "status": {
+      "id": "status",
+      "wd": "P141"
+     }
+    },
+    {
+     "line": {
+      "id": "con1",
+      "say": "Its biggest predators are foxes and feral cats, above all while it is nesting.",
+      "on": [
+       "wp:Threats/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "con2",
+      "say": "No other native upland game bird may be hunted by law in Australia, and for this one the game laws are strict.",
+      "on": [
+       "wp:lead/p1/s3"
+      ]
+     },
+     "more": {
+      "id": "con2b",
+      "say": "Hunting, legal in certain parts of Australia, lowers its numbers too. Seasons and bag limits are among the strict rules meant to spare it when the population is easily harmed, as in breeding or moulting.",
+      "on": [
+       "wp:Threats/p1/s2",
+       "wp:Threats/p1/s3"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "fun",
+   "facts": [
+    {
+     "head": {
+      "id": "ff1",
+      "say": "If it has green leaves to eat as well as grain, this quail can survive without any water to drink.",
+      "on": [
+       "wp:Evolutionary_adaptations/p1/s4"
+      ]
+     },
+     "more": {
+      "id": "ff1b",
+      "say": "It is fitted for very dry country in other ways too: it needs little water in a day and can stand water that is salty.",
+      "on": [
+       "wp:Evolutionary_adaptations/p1/s1",
+       "wp:Evolutionary_adaptations/p1/s2"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff2",
+      "say": "The New Zealand quail, now extinct, was a close relative. Once the Tasman Sea had widened so much that the birds could no longer make the flight, those on each side were cut off, and two species arose.",
+      "on": [
+       "wp:Taxonomy/p1/s2",
+       "wp:Taxonomy/p1/s4",
+       "wp:Taxonomy/p1/s5",
+       "wp:Taxonomy/p1/s6"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff3",
+      "say": "The chicks are guarded by both parents until they are nearly full-sized. But at six weeks, when they are fully feathered, their own parents make them leave the breeding grounds.",
+      "on": [
+       "wp:Breeding/p1/s5"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "names",
+   "tiles": [
+    {
+     "line": {
+      "id": "nam1",
+      "say": "Other common names for it include pectoral quail and grey quail.",
+      "on": [
+       "wp:lead/p1/s1"
+      ]
+     },
+     "more": {
+      "id": "nam1b",
+      "say": "An 1865 book heads its account “Pectoral Quail”.",
+      "on": [
+       "H:s"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam2",
+      "say": "It has sometimes been counted as one species with the New Zealand quail, which is extinct. If that were right, the name of the other bird would take priority, and this one would be named Coturnix novaezelandiae pectoralis.",
+      "on": [
+       "wp:Taxonomy/p1/s2",
+       "wp:Taxonomy/p1/s3"
+      ]
+     },
+     "more": {
+      "id": "nam2b",
+      "say": "An analysis of 2009 showed the two birds to be closely related, and confirmed them as two species.",
+      "on": [
+       "wp:Taxonomy/p1/s4"
+      ]
+     }
+    }
+   ]
+  }
+ ],
+ "candidates": [
+  {
+   "say": "An 1865 book adds that grain can be had only in districts that are farmed.",
+   "on": [
+    "food1"
+   ],
+   "why": "the page ran long; the lead’s line from the book says why the bird comes to the fields"
+  },
+  {
+   "say": "An 1865 book lists what favours its habits: open grassy plains, wide grass flats, and the parts of the country that are farmed.",
+   "on": [
+    "habitat1"
+   ],
+   "why": "the page ran long; the article’s lines on grassland and crops say as much of today"
+  },
+  {
+   "say": "An 1865 book says that from the first settlement of the colony the bird had always given sportsmen considerable amusement.",
+   "on": [
+    "habitat2"
+   ],
+   "why": "the page ran long; Conservation keeps to the hunting of today"
+  },
+  {
+   "say": "A small group holds up to 20 birds.",
+   "on": [
+    "wp:Travel/p1/s3"
+   ],
+   "why": "the page ran long; the line on groups says that they are small"
+  },
+  {
+   "say": "The brown quail looks similar but darker: the streaks on its back are thinner, it has black bars underneath, and its wings whistle when it is flushed.",
+   "on": [
+    "wp:Similar_species/p1/s1",
+    "wp:Similar_species/p1/s2",
+    "wp:Similar_species/p1/s3",
+    "wp:Similar_species/p1/s5"
+   ],
+   "why": "five sentences on another bird; Size and look has its four tiles"
+  },
+  {
+   "say": "The plains-wanderer looks very much like it and is told by long yellow legs, seen when it flies.",
+   "on": [
+    "wp:Similar_species/p1/s6"
+   ],
+   "why": "a fact that helps to tell another bird; the page keeps to this one"
+  },
+  {
+   "say": "The little buttonquail is smaller, its wings are short and round, and when flushed it often calls in alarm, while this quail keeps silent then.",
+   "on": [
+    "wp:Similar_species/p1/s7",
+    "wp:Similar_species/p1/s8"
+   ],
+   "why": "the page ran long; and the silence sits oddly beside the pairs that call to each other after a flush (see the doubts)"
+  },
+  {
+   "say": "It is at ease at 30 to 35 degrees; where it freezes, keeping warm costs it a great deal of energy.",
+   "on": [
+    "wp:Evolutionary_adaptations/p1/s8"
+   ],
+   "why": "the build has no unit word for degrees of temperature, and the sentence’s term for the easy range needs explaining to a child of ten"
+  },
+  {
+   "say": "A large inner part of its kidney lets it pass very concentrated urine.",
+   "on": [
+    "wp:Evolutionary_adaptations/p1/s3"
+   ],
+   "why": "anatomy; the fun fact on water says what it leads to"
+  },
+  {
+   "say": "In arid country it may breed at very irregular times, led more by the conditions than by the length of the day, so that the chicks find food and water.",
+   "on": [
+    "wp:Evolutionary_adaptations/p1/s6",
+    "wp:Evolutionary_adaptations/p1/s7"
+   ],
+   "why": "the page ran long; the line on the season in Victoria says that conditions can shift it"
+  },
+  {
+   "say": "After the two species parted, each lost the power of long flights, the article says.",
+   "on": [
+    "wp:Taxonomy/p1/s7"
+   ],
+   "why": "at odds with the article’s own record of 1,142 km; told in the doubts"
+  },
+  {
+   "say": "An 1865 book finds it so like the Quail of Europe in its way of life that a description of the one would do for the other.",
+   "on": [
+    "habitat1"
+   ],
+   "why": "a comparison with a bird the page does not show; the three fun facts are things this bird does"
+  },
+  {
+   "say": "An 1865 book says it lies well to a pointer.",
+   "on": [
+    "habitat2"
+   ],
+   "why": "a hunter’s phrase that a child of ten would not follow"
+  },
+  {
+   "say": "An 1865 book had smaller birds, with a more buffy tint underneath, from Western Australia and from the north coast, and would not call them another species.",
+   "on": [
+    "voice1"
+   ],
+   "why": "a note on specimens; the map’s line says what the book had from Western Australia"
+  },
+  {
+   "say": "An 1865 book’s other measures, in inches: bill, wing and tarsi.",
+   "on": [
+    "size3"
+   ],
+   "why": "measures of small parts, in fractions of an inch"
+  },
+  {
+   "say": "An 1865 book says the writer often found its nest and eggs, and that they are much like those of the quail of his own country.",
+   "on": [
+    "nest1"
+   ],
+   "why": "the page ran long; the egg colours and the clutch from the same passage are shown"
+  },
+  {
+   "say": "It is an Old World quail of the family Phasianidae.",
+   "on": [
+    "wp:lead/p1/s1",
+    "wp:Taxonomy/p1/s1"
+   ],
+   "why": "the page ran long; Its names keeps the English names and the New Zealand quail"
+  },
+  {
+   "say": "The game card gives the bird a wingspan of 29 cm, grassland as its habitat, and invertebrates and seeds as its food.",
+   "on": [
+    "card:wingspan_cm"
+   ],
+   "why": "of the card a page shows only the nest, named as the card’s"
+  }
+ ],
+ "not_found": [],
+ "doubts": [
+  "The length: Wikipedia gives a grown male about 18.0–18.5 cm; the 1865 book’s total length is 6¾ inches, which is 17.1 cm and lies below it. Wikipedia’s stands on the face (the newer source wins a figure of the living bird) and the book’s right under it, in the book’s own words and inches: the checker cannot reckon a book’s number written with a fraction sign, so the measure is not shown as a number in centimetres and has no row on the ruler.",
+  "The weight: Wikipedia has grown males at around 100 g and females at around 110 g. Wikidata gives 101 g, marked as adult weight, which agrees and is not shown, and 8.6 g, marked as birth weight, which is shown as Wikidata’s on the ruler. The 1865 book’s average for the male is four ounces and a half, about 128 g and so heavier than Wikipedia’s; it stands in the book’s words in the box behind the male’s weight.",
+  "Which sex is the larger: Wikipedia has the females generally slightly larger and heavier; the 1865 book says the female rarely equals the male in size. Both are shown in one small line, each with its source.",
+  "The clutch: Wikipedia says about seven or eight, the 1865 book eleven to fourteen. Both are shown. Wikidata’s “litter size” is 7.5, a number with a fraction and by its look a mean; it is not shown.",
+  "Days on the eggs: Wikipedia’s 18 days is shown. Wikidata’s 19 days rests on a printed handbook that this site links and never copies, so it is not shown.",
+  "The breeding season: Wikipedia gives August to December for Victoria; the 1865 book gives September and the three months after it, later in Tasmania. Both are shown.",
+  "Tasmania: the 1865 book found the bird very abundant there; the article says it died out there between the 1940s and the 1960s and is found in every state and territory but that one. The Range tells both, and the map leaves Tasmania plain.",
+  "Flight: one sentence of the article (Taxonomy, the last) says that this bird and its New Zealand relative each lost the power to fly far; another (Travel) says it can travel very far and gives 1,142 km. The page shows the record and leaves the first sentence among the candidates.",
+  "Voice: the article says the bird is silent when flushed, where the little buttonquail calls; it also says a pair parted by a flush call to each other, and that the males call at dusk and at dawn. The page shows the last two and leaves the first among the candidates.",
+  "The map, the book’s fills: the book’s words name three states where the bird was very abundant (Tasmania, South Australia, New South Wales) and a fourth, Western Australia, from which the writer had received specimens that were smaller and buffier and that he would not call another species. All four are filled as “Lives” by the rule of names, each as the state (the smallest area that holds the name). The single bird from the north coast is not drawn: a coast told by a direction. The names “Stubble Quail of the Colonists of Tasmania” and the colonists of Tasmania in the passage on food are names, not statements of range.",
+  "The map, Wikipedia’s places: Victoria is added as “Lives” (clause “named”) for the sentence that tells when the bird breeds there; “Lives” and not “Breeds”, so that the one state is not marked as the only breeding land beside states the book fills as “Lives”. Tasmania is “not here” for the opening’s second sentence, which has the bird in every state and territory but that one; that takes away the book’s fill, and the legend lists Tasmania both under the book’s words and under “Not here”. The map’s rule draws such a land plain, whatever an equal fill says of it.",
+  "The map, Tasmania, what I was not sure of: whether a land that the book fills and that the article says the bird has left belongs under “Not here” (a sentence takes the book’s fill away), or among the places the book names that are not drawn. The first was taken: the rule of names fills what the book says, and a reason that rests on the article cannot be shown to the reader of a place not drawn, who is given the book’s words alone.",
+  "The map, its two lines: the second readers took all six places in round 601 and doubted the line under the legend and the line under the map twice (rounds 601 and 602). Their grounds list Tasmania under “Lives” and under “Not here”, and do not show that a land which is “Not here” is drawn plain. Both lines now say that Tasmania is listed twice and for which words, and no longer that the map leaves it plain; the box “About this map” says that in the build’s fixed words. Read true in round 603. The first wording also said the book had “only” received specimens from Western Australia; a reader found that more than the book’s words carry, and the word was taken out.",
+  "The map, the mainland: the opening’s second sentence names the mainland of Australia as a place where the bird is widespread, and the map’s set has that area (Australia, main part). The generator refuses the fill beside the book’s states: a fill of Wikipedia’s may not paint over the whole of a fill of the book’s. So Australia is filled in its states only: three from the book, Victoria from a sentence. Queensland, the Northern Territory and the Australian Capital Territory stay plain, since no sentence and no passage names them by name; the line under the map says so. The article’s western and south-eastern Australia are directions, not areas of the set.",
+  "The status: Wikidata’s Least Concern is of the Red List’s edition 2021.3; the opening’s second sentence says the same and names no year.",
+  "Hunting: the opening calls it the one upland game bird, of the native ones, that the law lets people hunt in Australia; the page says so in Conservation and adds the old book’s line on sportsmen. The page does not explain “upland game bird”, which its sources do not explain.",
+  "The lead: the name and the stubble fields are taken as what the bird is known for; the life without drinking stands among the fun facts.",
+  "The fun fact on water first opened with the plain claim that the bird need not drink; a second reader doubted the opening, which stood before the sentence’s condition: green leaves to eat beside the grain. The line now begins with that condition.",
+  "Not used from Wikidata: days on the eggs (see above), the litter size (see above), and the adult weight, which agrees with Wikipedia’s.",
+  "The 1865 book’s year and pages are the packet’s: Gould, Handbook to the Birds of Australia, vol. 2, 1865, pp. 190–192.",
+  "Length: 57 statements and about 1,260 words on the face, above the guide’s aim. The map with its legend, its two lines and the lines of the Range takes about 300 of them, and the book’s lines are told as the book’s, which takes words. The cuts made for length are among the candidates."
+ ],
+ "status_read": [
+  {
+   "on": "wp:lead/p1/s2",
+   "why": "the same status as Wikidata’s (least concern); the sentence names no year"
+  }
+ ]
+}

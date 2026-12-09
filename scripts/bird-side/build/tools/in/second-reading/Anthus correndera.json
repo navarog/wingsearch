@@ -1,0 +1,93 @@
+{
+ "about": "answers of the second reading, one per part (item id, then the number of the part), each with the words that were given",
+ "entries": {
+  "s-1": {
+   "same": true,
+   "words": "15. ANTHUS CORRENDERA, Vieill. (CACHILA PIPIT.)"
+  },
+  "number1-1": {
+   "same": true,
+   "note": "Decimal point in 6·0 is raised in the print, as in the words.",
+   "words": "total length 6·0 inches"
+  },
+  "voice1-1": {
+   "same": false,
+   "differences": [
+    {
+     "words_have": "a Tit-Lark known by that name",
+     "picture_has": "a Tit-Lark knowu by that name",
+     "class": "letter"
+    }
+   ],
+   "note": "The last letter of 'known' in the print looks like a 'u' (an 'n' set upside down: the two strokes are joined at the foot, not at the head), unlike the clear 'n' of 'own' and 'name' on the same line. Not certain at this size; it may be a turned type in the book or a worn 'n'. Everything else agrees, including the curly apostrophe in Azara's.",
+   "words": "Azara’s only reason for calling this bird La Correndera was because he thought it resembled a Tit-Lark known by that name in his own country, but of which he merely had a confused recollection.",
+   "then": "kept: enlarged to 1000 %, the last letter of “known” stands on two flat feet, with a serif to the left of its first stem and to the right of its second, and has no bowl at the foot; the ink has run between the feet and the arch at the head is thin and worn; it is an n, and the first reading stands"
+  },
+  "name3-1": {
+   "same": true,
+   "words": "It is therefore to be regretted, I think, that correndera has been adopted as a specific name by naturalists instead of “Cachila,” the vernacular name of the bird, familiar to every one in the Argentine country."
+  },
+  "habitat1-1": {
+   "same": true,
+   "words": "It is a very common bird, widely and plentifully distributed over the pampas, found alike on marshy and dry grounds, but rare in the region of giant grasses."
+  },
+  "range2-1": {
+   "same": true,
+   "words": "The Cachilas are resident, living in couples all the year round, the sexes being faithful."
+  },
+  "habits2-1": {
+   "same": true,
+   "words": "In the evening, at all seasons, immediately after the sun has set, the Cachilas all rise to a considerable height in the air and fly wildly about, chirping for a few minutes, after which they retire to roost."
+  },
+  "size3-1": {
+   "same": true,
+   "words": "But, as a rule, the Cachilas are the tamest of feathered creatures, and usually creep reluctantly away on their little pink feet when approached."
+  },
+  "habits3-1": {
+   "same": true,
+   "words": "If the pedestrian is a stranger to their habits they easily delude him into attempting their capture with his hat, so little is their fear of man."
+  },
+  "voice2-1": {
+   "same": true,
+   "words": "To sing, the Cachila mounts upwards almost vertically, making at intervals a fluttering pause, accompanied with a few hurried notes."
+  },
+  "voice3-1": {
+   "same": true,
+   "words": "It is a very charming melody, and heard always on the treeless plains when there is no other bird-music, with the exception of the trilling and grasshopper-like notes of a few Synallaxine species."
+  },
+  "voice4-1": {
+   "same": true,
+   "words": "But in character it is utterly unlike the song of the Sky-Lark with its boundless energy, hurry, and abandon; and yet it is impossible not to think of the Sky-Lark when describing the Cachila, which, in its manners, appearance, and in its habit of soaring to a great height when singing, seems so like a small copy of that bird."
+  },
+  "nest1-1": {
+   "same": true,
+   "note": "'laying-' stands at a line end followed by 'season'; read as the compound laying-season, as in the words (compare 'breeding-season' on the next line).",
+   "words": "The Cachila rears two broods in the year; the first is hatched about the middle of August, that is, one to three months before the laying-season of other Passerine species."
+  },
+  "nest4-1": {
+   "same": true,
+   "words": "The nest is placed in a slight hollow in the ground, under a tussock of grass, and is sometimes elaborately made and lined with horsehair and fine grass, and sometimes with a few materials loosely put together."
+  },
+  "nest5-1": {
+   "same": true,
+   "words": "During the solstitial heats I have frequently found nests with frail shades, built of sticks and grass, over them, the short withered grass affording an insufficient protection from the meridian sun."
+  },
+  "nest6-1": {
+   "same": true,
+   "words": "The eggs are four, elongated, with a dirty white and sometimes a dull bluish ground, thickly spotted with dusky brown and drab."
+  },
+  "habitat5-1": {
+   "same": true,
+   "words": "The manners of this species, where I have observed it, are always the same; it lives on the ground on open plains, where the herbage and grass is short, and never perches on trees."
+  },
+  "range3-1": {
+   "same": true,
+   "words": "Hab. Paraguay, Argentina, Patagonia, and Chili."
+  },
+  "number2-1": {
+   "same": true,
+   "note": "Decimal points in 6·0 and 2·9 are raised in the print, as in the words.",
+   "words": "total length 6·0 inches, wing 2·9"
+  }
+ }
+}

@@ -1,0 +1,26 @@
+{
+ "bird": "Cyanopica cooki",
+ "files": {
+  "sections/wikipedia/Iberian_magpie.html": {
+   "url": "https://en.wikipedia.org/wiki/Iberian_magpie",
+   "fetched": "2026-12-07T12:44:08Z",
+   "bytes": 184599,
+   "sha256": "c400c8712186906e1d59adc3c3487ad6ab9052ed767a284e41385da0e8a905d1",
+   "licence": "CC BY-SA 4.0"
+  },
+  "sections/wikidata/Q12256020.json": {
+   "url": "https://www.wikidata.org/wiki/Special:EntityData/Q12256020.json",
+   "fetched": "2026-12-05T05:47:13Z",
+   "bytes": 107878,
+   "sha256": "486d8c204e222fff588333c240be28d08c23b2224c16f2edafcab41dd17dd0d6",
+   "licence": "CC0 1.0"
+  },
+  "sections/wikidata/Q12256020.html": {
+   "url": "https://www.wikidata.org/wiki/Q12256020",
+   "fetched": "2026-12-07T12:44:44Z",
+   "bytes": 404182,
+   "sha256": "6174651f2671c45695e668d15b4b69411c78f571861512ee10ad84594e2f54ea",
+   "licence": "CC0 1.0"
+  }
+ }
+}

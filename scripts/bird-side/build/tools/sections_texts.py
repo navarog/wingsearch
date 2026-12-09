@@ -64,6 +64,9 @@ RULES = {
     'map-words': ('yes', 'the words for the map, for a reader who cannot see it'),
     'label': ('yes', 'a label of the page'),
 }
+# The build's fixed words about a bird of the list of ties (tools/ties.py; page/sections.py, TIE_WORDS) carry the mark data-wd and a
+# key that begins “tie:”. What stays in them is a scientific name or the title of an article, never a label of Wikidata's in the language.
+TIE_RULE = ('part', 'the build’s fixed words about a bird of the list of ties: the frame is translated; the scientific name and the title of an article stay as they are')
 
 
 def words(text):
@@ -94,7 +97,8 @@ def rows_of(b):
     for t in b.texts:
         if t['mark'] == 'name':          # a title or a name of the page: it stands above as a label of the page, once
             continue
-        add(t['mark'], t['key'], t['text'], t['made_from'], RULES.get(t['mark'], ('part', 'see its mark')))
+        rule = TIE_RULE if t['mark'] == 'data-wd' and t['key'].startswith('tie:') else RULES.get(t['mark'], ('part', 'see its mark'))
+        add(t['mark'], t['key'], t['text'], t['made_from'], rule)
     return out
 
 
@@ -141,6 +145,10 @@ def main():
              ('Digits and the signs of units', 'cm, g, km/h, °, %: the sign stays; a figure’s decimal sign and its thousands’ sign follow the language; a counted thing (“eggs”, “days”, “birds”) is a word and is translated'),
              ('Wikidata’s item and property numbers, revision numbers, dates of revisions', 'the date’s form follows the language, the day does not change'),
              ('The bird’s common name', 'is not translated here: it comes from the Wikidata names file in the language')]
+    tied = [b for b, _ in built if b.tie is not None]      # the birds taken by a row of the list of ties (tools/ties.py)
+    if tied:
+        never.append(('The name under which Wikidata holds a status or links an article', 'in the fixed words about a bird of the list of ties (mark `data-wd`, a key that begins `tie:`): '
+                      'the scientific name as Wikidata has it, and the title of an article'))
     md += ['| What | Where |', '|---|---|'] + ['| %s | %s |' % x for x in never]
     md += ['', '## The birds’ names, from the Wikidata names files', '']
     files = sys.argv[1:]
@@ -157,8 +165,16 @@ def main():
                 cells.append('%s (from: %s)' % (n['name'], n['from']) if n else 'none in the file')
                 if n and n['revision'] != b.wdr['revision']:
                     cells[-1] += ' [the names file read revision %s]' % n['revision']
-            md.append('| %s | *%s* | %s | %s, %s |' % (b.spec['name'], b.name, ' | '.join(cells), b.wdr['item'], b.wdr['revision']))
-        md += ['', 'The names files were made from the same copies of the items that the pages’ statuses are read from (the same revisions).']
+            item = '%s, %s' % (b.wdr['item'], b.wdr['revision'])
+            if b.wds is not b.wdr:       # a bird of the list of ties whose status is read in another item than the page's
+                item += '; the status is read in %s, %s' % (b.wds['item'], b.wds['revision'])
+            md.append('| %s | *%s* | %s | %s |' % (b.spec['name'], b.name, ' | '.join(cells), item))
+        if tied:
+            md += ['', 'The names files were made from the same copies of the items that the pages are built from (the same revisions). For a bird of the list of ties '
+                   '(%s) the item named first is the one whose link gives its article, which is not always the card’s own item; where its status is read in another item, '
+                   'that item is named after it.' % ', '.join(b.spec['name'] for b in tied)]
+        else:
+            md += ['', 'The names files were made from the same copies of the items that the pages’ statuses are read from (the same revisions).']
     else:
         md.append('No names file was given.')
     with open(os.path.join(out, 'TRANSLATION.md'), 'w', encoding='utf-8') as f:

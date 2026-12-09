@@ -1,0 +1,25 @@
+{
+ "bird": "Mareca penelope",
+ "readings": [
+  {
+   "figure": "saunders1899-leaf697",
+   "kind": "alt",
+   "text": "An old black-and-white engraving of a duck standing at the edge of water, seen from the side and facing left. Its head is dark with a pale crown, its body is covered with fine wavy lines, and its feet are webbed; tall grass and bushes grow behind it.",
+   "agrees": true,
+   "remark": "The figure is an unframed black-and-white engraving of a duck standing on a pebbly shore with water behind it, seen from the side, head and bill to the left; the head is dark with a pale patch from forehead to crown, both webbed feet show, and reeds, bushes and faint trees stand behind. Fine wavy lines cover the breast, back and flanks, though the belly is plain white, so 'covered' is a little broad but not wrong. It leaves out the white patch and the black-and-white striped feathers on the folded wing, the dark pointed tail, the short bill and the stones lying in the shallow water.",
+   "reader": "a second reader in a fresh context, who saw the picture as the page shows it, the page of the book around it, the top of that page, its quarters enlarged, and these words; nothing else of the work",
+   "on": "2026-12-07",
+   "round": "701"
+  },
+  {
+   "figure": "saunders1899-leaf697",
+   "kind": "credit",
+   "text": "From Saunders, 1899, p. 437, in the upper part of the page. No maker’s name was read on the picture.",
+   "agrees": true,
+   "remark": "The top of the page reads ANATIDAE. with the printed number 437, and the figure fills the upper part of the page, above the heading THE WIGEON. and the text. I searched all four quarters and read no name, initials or monogram: the only small marks are grass ticks, pebbles and leaf strokes at the edges (lower left, lower right ground, right edge of the bush), none of which forms letters. The author Saunders and the year 1899 cannot be seen on these pictures, so that part is not judged.",
+   "reader": "a second reader in a fresh context, who saw the picture as the page shows it, the page of the book around it, the top of that page, its quarters enlarged, and these words; nothing else of the work",
+   "on": "2026-12-07",
+   "round": "701"
+  }
+ ]
+}

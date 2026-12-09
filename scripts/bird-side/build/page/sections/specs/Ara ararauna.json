@@ -1,0 +1,731 @@
+{
+ "bird": "Ara ararauna",
+ "slug": "blue-and-yellow-macaw",
+ "name": "Blue-and-Yellow Macaw",
+ "sources": {
+  "wikipedia": "Blue-and-yellow_macaw",
+  "wikidata": "Q205477"
+ },
+ "why": [
+  "The article’s opening dwells on one thing above the rest: people keep this macaw more often than any other, a million of them as of 2025. So the lead is the macaw that people keep, and the years it can live, wild and kept, stand there on one ruler.",
+  "The bird has no book and no picture: the page rests on the article, on the item’s status and its day-life, and on the card’s nest. The map is filled for the one sentence that lists the lands, and for the island that the opening names by itself."
+ ],
+ "parts": [
+  {
+   "part": "lead",
+   "title": "The macaw people keep",
+   "tiles": [
+    {
+     "line": {
+      "id": "lead1",
+      "say": "Around the world, people keep this macaw as a pet or a companion bird more often than any other macaw.",
+      "on": [
+       "wp:lead/p1/s5"
+      ]
+     },
+     "big": true
+    },
+    {
+     "line": {
+      "id": "lead2",
+      "say": "As of 2025, a million of these macaws live with people around the world: one of the biggest numbers for any large parrot that people keep.",
+      "on": [
+       "wp:lead/p1/s6"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "lead3",
+      "say": "Bird keepers like it for four things: its striking colours, the way it can talk, how easy it is to buy, and how closely it bonds with people.",
+      "on": [
+       "wp:lead/p1/s4"
+      ]
+     },
+     "more": {
+      "id": "lead3b",
+      "say": "Of the large macaws, it is the one that costs the least.",
+      "on": [
+       "wp:lead/p1/s5"
+      ]
+     }
+    },
+    {
+     "ruler": {
+      "rows": [
+       {
+        "label": "Wild birds can live",
+        "stat": {
+         "id": "life-wild",
+         "fig": "30–35",
+         "unit": "years",
+         "as": "from 30 to 35 years",
+         "on": [
+          "wp:Description/p2/s1"
+         ]
+        }
+       },
+       {
+        "label": "Well-kept macaws have lived at least",
+        "other": true,
+        "stat": {
+         "id": "life-kept",
+         "fig": "60",
+         "unit": "years",
+         "as": "60 or more years",
+         "on": [
+          "wp:Aviculture/p1/s5"
+         ]
+        }
+       }
+      ],
+      "note": "The second bar is said of macaws that people keep with good food, exercise and a vet’s care; the source says 60 years or more."
+     }
+    }
+   ]
+  },
+  {
+   "part": "size",
+   "title": "Size and look",
+   "tiles": [
+    {
+     "figs": [
+      {
+       "kicker": "How long",
+       "stat": {
+        "id": "len",
+        "fig": "81–91",
+        "unit": "cm",
+        "as": "81–91 cm",
+        "on": [
+         "wp:Description/p1/s1"
+        ]
+       }
+      },
+      {
+       "kicker": "How heavy",
+       "stat": {
+        "id": "weight",
+        "fig": "1.0–1.5",
+        "unit": "kg",
+        "as": "1.0–1.5 kg",
+        "on": [
+         "wp:Description/p1/s1"
+        ]
+       }
+      }
+     ]
+    },
+    {
+     "line": {
+      "id": "look1",
+      "say": "On top its body wears bright aqua-blue feathers; the head alone is lime-coloured. Underneath it is deep yellow to light orange, a rich colour.",
+      "on": [
+       "wp:Description/p1/s2",
+       "wp:Description/p1/s3"
+      ]
+     },
+     "more": {
+      "id": "look1b",
+      "say": "Black: the beak, the feathers under the chin and the claws. Grey: the feet.",
+      "on": [
+       "wp:Description/p1/s4",
+       "wp:Description/p1/s5"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "face1",
+      "say": "Its skin is white. The face is nearly bare: just a few black feathers, set apart from one another, that make a pattern of stripes round the eyes.",
+      "on": [
+       "wp:Description/p1/s6"
+      ]
+     },
+     "more": {
+      "id": "face1b",
+      "say": "The coloured rings of its eyes are a pale, light yellow.",
+      "on": [
+       "wp:Description/p1/s7"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "var1",
+      "say": "Some birds are more orange or “butterscotch” below, above all on the breast. That was often seen in birds from Trinidad and elsewhere around the Caribbean.",
+      "on": [
+       "wp:Description/p3/s2",
+       "wp:Description/p3/s3"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "habitat",
+   "tiles": [
+    {
+     "line": {
+      "id": "hab1",
+      "say": "It lives in the tropics of Central and South America, where there is forest, woodland or savannah.",
+      "on": [
+       "wp:lead/p1/s3"
+      ]
+     },
+     "more": {
+      "id": "hab1b",
+      "say": "Above all it is found in the forest called varzea, and also in open stretches of terra firme, forest that does not flood.",
+      "on": [
+       "wp:lead/p1/s3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "hab2",
+      "say": "Most of them breed in the countryside and in forest. Small numbers breed in cities: in Rondonópolis in Brazil, for one, they nest in dead palms planted along the streets for show.",
+      "on": [
+       "wp:Distribution_and_habitat/p1/s3"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "food",
+   "tiles": [
+    {
+     "line": {
+      "id": "food1",
+      "say": "With its strong beak it cracks open the shells of nuts.",
+      "on": [
+       "wp:Description/p3/s4"
+      ]
+     }
+    },
+    {
+     "tiles": [
+      {
+       "icon": "delapouite/grain",
+       "word": {
+        "id": "eat1",
+        "wpw": "wp:Description/p3/s5",
+        "from": "seeds"
+       }
+      },
+      {
+       "icon": "delapouite/cherry",
+       "word": {
+        "id": "eat2",
+        "wpw": "wp:Description/p3/s5",
+        "from": "fruits"
+       }
+      }
+     ],
+     "tiles_note": "A cherry stands for “fruits”."
+    },
+    {
+     "line": {
+      "id": "food2",
+      "say": "Besides nuts it eats plant matter, bark and leaves. Insects and snails are on the list too, it is reported, but rarely.",
+      "on": [
+       "wp:Description/p3/s5"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "nesting",
+   "tiles": [
+    {
+     "figs": [
+      {
+       "kicker": "Eggs in a clutch",
+       "stat": {
+        "id": "clutch",
+        "fig": "2–3",
+        "unit": "eggs",
+        "as": "typically lays two or three eggs",
+        "on": [
+         "wp:Breeding/p1/s3"
+        ],
+        "q": "usually"
+       }
+      },
+      {
+       "kicker": "Days the eggs are sat on",
+       "stat": {
+        "id": "incub",
+        "fig": "28",
+        "unit": "days",
+        "as": "about 28 days",
+        "on": [
+         "wp:Breeding/p1/s4"
+        ],
+        "q": "about"
+       }
+      }
+     ]
+    },
+    {
+     "line": {
+      "id": "nest1",
+      "say": "It nests in dead palm trees and almost nowhere else. Most of the nests are in one kind of palm, Mauritia flexuosa.",
+      "on": [
+       "wp:Breeding/p1/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "eggs1",
+      "say": "It is the female that sits on the eggs.",
+      "on": [
+       "wp:Breeding/p1/s4"
+      ]
+     },
+     "more": {
+      "id": "eggs1b",
+      "say": "One chick is the boss and is fed the most. The other chicks die in the nest.",
+      "on": [
+       "wp:Breeding/p1/s5"
+      ]
+     }
+    },
+    {
+     "ruler": {
+      "rows": [
+       {
+        "of": "incub",
+        "label": "On the eggs"
+       },
+       {
+        "label": "From hatching to leaving the nest",
+        "other": true,
+        "stat": {
+         "id": "fledge",
+         "fig": "97",
+         "unit": "days",
+         "as": "about 97 days",
+         "on": [
+          "wp:Breeding/p1/s6"
+         ],
+         "q": "about"
+        }
+       }
+      ]
+     }
+    },
+    {
+     "card": {
+      "id": "card-nest",
+      "card": "nest"
+     },
+     "label": "On the game card, the nest is:"
+    }
+   ]
+  },
+  {
+   "part": "behaviour",
+   "tiles": [
+    {
+     "line": {
+      "id": "beh1",
+      "say": "As a rule, a pair stays together for life.",
+      "on": [
+       "wp:Breeding/p1/s1"
+      ]
+     },
+     "more": {
+      "id": "beh1b",
+      "say": "A bird is grown up enough to breed at some age between 3 and 6 years.",
+      "on": [
+       "wp:Description/p2/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "beh2",
+      "say": "A male’s colours show when he is ready to breed. The brighter and bolder they are, the better his chance of winning a mate.",
+      "on": [
+       "wp:Breeding/p1/s7",
+       "wp:Breeding/p1/s8"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "beh3",
+      "say": "Loud calls, most of all “flock calls”, belong to its nature, and so does chewing things to pieces.",
+      "on": [
+       "wp:Aviculture/p1/s2"
+      ]
+     },
+     "more": {
+      "id": "beh3b",
+      "say": "Even a bird that is well cared for is known to “scream” to get attention.",
+      "on": [
+       "wp:Aviculture/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "beh4",
+      "say": "Its strong beak is also a tool for climbing up trees and hanging from them.",
+      "on": [
+       "wp:Description/p3/s4"
+      ]
+     },
+     "more": {
+      "id": "beh4b",
+      "say": "It is active by day.",
+      "on": [
+       "wd:P9566"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "range",
+   "map_wikipedia": [
+    {
+     "area": "PAN",
+     "kind": "lives",
+     "rule": "named",
+     "word": {
+      "id": "mapw1",
+      "wpw": "wp:Distribution_and_habitat/p1/s1",
+      "from": "Panama"
+     }
+    },
+    {
+     "area": [
+      "BOL",
+      "BRA",
+      "COL",
+      "ECU",
+      "su-GUF",
+      "GUY",
+      "PRY",
+      "PER",
+      "SUR",
+      "VEN"
+     ],
+     "kind": "lives",
+     "rule": "named",
+     "word": {
+      "id": "mapw2",
+      "wpw": "wp:Distribution_and_habitat/p1/s1",
+      "from": "Colombia, Suriname, French Guiana, Venezuela, Guyana, Peru, Brazil, Bolivia, Ecuador, and Paraguay"
+     }
+    },
+    {
+     "area": "su-TTD",
+     "kind": "lives",
+     "rule": "named",
+     "word": {
+      "id": "mapw3",
+      "wpw": "wp:lead/p1/s3",
+      "from": "Trinidad"
+     }
+    }
+   ],
+   "which": {
+    "id": "which",
+    "say": "The sentence that lists the lands gives only their names. Each of them is filled whole but one: of Trinidad and Tobago the island of Trinidad alone is filled, for another sentence names that island by itself.",
+    "on": [
+     "wp:Distribution_and_habitat/p1/s1",
+     "wp:lead/p1/s3"
+    ]
+   },
+   "map_note": {
+    "text": "The map is filled only for sentences of Wikipedia’s, and shows every land of the first line below. Trinidad and Tobago is filled in one part only, the island of Trinidad, which the article names by itself. Puerto Rico and Florida, where the small groups of brought-in birds live, are left unfilled.",
+    "of": [
+     "mapw1",
+     "mapw2",
+     "mapw3",
+     "rng1",
+     "rng1b",
+     "rng3"
+    ]
+   },
+   "tiles": [
+    {
+     "line": {
+      "id": "rng1",
+      "say": "It lives in twelve lands: Panama, Colombia, Venezuela, Guyana, Suriname, French Guiana, Brazil, Ecuador, Peru, Bolivia, Paraguay, and Trinidad and Tobago.",
+      "on": [
+       "wp:Distribution_and_habitat/p1/s1"
+      ]
+     },
+     "more": {
+      "id": "rng1b",
+      "say": "It reaches only a little way into Central America: there it lives in Panama alone.",
+      "on": [
+       "wp:Distribution_and_habitat/p1/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "rng3",
+      "say": "Birds that people brought in have started two small groups elsewhere. One breeds in Puerto Rico. The other is in Florida, and has been in Miami-Dade County since the middle of the 1980s.",
+      "on": [
+       "wp:Distribution_and_habitat/p1/s6"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "conservation",
+   "tiles": [
+    {
+     "status": {
+      "id": "status",
+      "wd": "P141"
+     },
+     "also": {
+      "id": "status-wp",
+      "say": "The IUCN still lists the bird as wiped out in Trinidad, though wild birds were moved there from Guyana between 1999 and 2003.",
+      "on": [
+       "wp:Distribution_and_habitat/p1/s5"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "con1",
+      "say": "In Paraguay it is close to dying out. But over a large part of the South American mainland it is still fairly common and widespread.",
+      "on": [
+       "wp:Conservation_and_threats/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "con2",
+      "say": "Nobody has counted the wild birds. There are believed to be more than 10,000, and the number is going down.",
+      "on": [
+       "wp:Conservation_and_threats/p1/s3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "con3",
+      "say": "In the 1970s, what people did had nearly wiped it out on Trinidad. A recent programme to bring it back has proved a success.",
+      "on": [
+       "wp:Distribution_and_habitat/p1/s4"
+      ]
+     },
+     "more": {
+      "id": "con3b",
+      "say": "It is on Appendix II of CITES, which means that trade in it is restricted.",
+      "on": [
+       "wp:Conservation_and_threats/p1/s4"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "fun",
+   "facts": [
+    {
+     "head": {
+      "id": "ff1",
+      "say": "This macaw has been seen to blush. When it is busy with people, the bare skin of its face blushes, and it fluffs up the feathers on its head, its nape and its cheeks.",
+      "on": [
+       "wp:Aviculture/p2/s1"
+      ]
+     },
+     "more": {
+      "id": "ff1b",
+      "say": "That may be a way of showing how it feels.",
+      "on": [
+       "wp:Aviculture/p2/s2"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff2",
+      "say": "Its feathers lay in a tomb of the Yschma, close to the temple of Pachacamac. They show that people traded across the Andes around the years 1000 to 1470.",
+      "on": [
+       "wp:Aviculture/p3/s1"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff3",
+      "say": "A macaw may live longer than the person who owns it. Anyone thinking of keeping one has to bear that in mind.",
+      "on": [
+       "wp:Aviculture/p1/s6"
+      ]
+     },
+     "more": {
+      "id": "ff3b",
+      "say": "Being so big, it needs plenty of room to fly. The World Parrot Trust says that, if possible, its enclosure should measure 15 m or more from end to end.",
+      "on": [
+       "wp:Aviculture/p1/s3",
+       "wp:Aviculture/p1/s4"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "names",
+   "tiles": [
+    {
+     "line": {
+      "id": "nam1",
+      "say": "People also call it “blue-and-gold macaw”.",
+      "on": [
+       "wp:lead/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam2",
+      "say": "Carl Linnaeus, a naturalist from Sweden, described it for science in 1758. He named it Psittacus ararauna and put it into one group, Psittacus, together with every other parrot.",
+      "on": [
+       "wp:Taxonomy/p1/s1",
+       "wp:Taxonomy/p1/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam3",
+      "say": "Ara comes from ará, which means “macaw” in Tupi, a language of Brazil. The word copies the sound of the birds’ call.",
+      "on": [
+       "wp:Taxonomy/p1/s4",
+       "wp:Taxonomy/p1/s5"
+      ]
+     },
+     "more": {
+      "id": "nam3b",
+      "say": "The second word, ararauna, is Tupi too. It goes back to a Tupi name of the hyacinth macaw, Arára úna, which means a parrot that is big and dark.",
+      "on": [
+       "wp:Taxonomy/p1/s6"
+      ]
+     }
+    }
+   ]
+  }
+ ],
+ "candidates": [
+  {
+   "say": "Its size makes it one of the larger birds of its family.",
+   "on": [
+    "wp:Description/p1/s1"
+   ],
+   "why": "the two figures say it; Size and look has its four tiles"
+  },
+  {
+   "say": "It belongs to the macaws, a big group of parrots of the American tropics.",
+   "on": [
+    "wp:lead/p1/s2"
+   ],
+   "why": "the bird’s name says as much; left out for length"
+  },
+  {
+   "say": "No subspecies are told apart.",
+   "on": [
+    "wp:Taxonomy/p1/s8"
+   ],
+   "why": "a fact for a list of names, not one a child would ask for"
+  },
+  {
+   "say": "The green on the head’s top comes in graded shades.",
+   "on": [
+    "wp:lead/p1/s1"
+   ],
+   "why": "the part on the bird’s look calls the head lime-coloured; one wording is enough, and that one is shown"
+  },
+  {
+   "say": "A million kept birds stand against a wild count that is only believed to be over 10,000.",
+   "on": [
+    "wp:lead/p1/s6",
+    "wp:Conservation_and_threats/p1/s3"
+   ],
+   "why": "a ruler of the two would set an exact count beside a lower bound that nobody measured; each is told in a line of its own part"
+  },
+  {
+   "say": "Across its range the birds’ feathers differ little.",
+   "on": [
+    "wp:Description/p3/s1"
+   ],
+   "why": "said in passing; the line on the orange birds tells the one difference there is"
+  },
+  {
+   "say": "Today it is one of eight living species in the group Ara, which Bernard Germain de Lacépède, a Frenchman, first proposed in 1799.",
+   "on": [
+    "wp:Taxonomy/p1/s3"
+   ],
+   "why": "a second naturalist and a second year under Its names are more than a child reads; left out for length"
+  },
+  {
+   "say": "Georg Marcgrave, a German naturalist, had used the word ararauna as early as 1648, in a work called Historia Naturalis Brasiliae.",
+   "on": [
+    "wp:Taxonomy/p1/s7"
+   ],
+   "why": "left out for length: the page passed 60 statements"
+  },
+  {
+   "say": "It also lives on Trinidad, an island in the Caribbean.",
+   "on": [
+    "wp:lead/p1/s3"
+   ],
+   "why": "the first line of Range names the country and the map shows the island"
+  }
+ ],
+ "not_found": [
+  {
+   "id": "nf-span",
+   "what": "wingspan",
+   "none": "a wingspan.",
+   "looked": "Wikipedia, “Blue-and-yellow macaw”, the revision of 22 November 2026: no sentence gives one. Wikidata, item Q205477, revision 2569022349: no wingspan among its statements."
+  }
+ ],
+ "doubts": [
+  "The name: the card calls the bird Blue-and-Yellow Macaw, as the article does; the article’s second name, with gold for yellow, stands under Its names.",
+  "The colours: the article’s opening calls the underside light yellow to orange and the head’s top graded greens; its part on the look says a deep yellow to light orange and a lime-coloured head. The page keeps to the part on the look.",
+  "The years: 30 to 35 in the wild are said of this bird; 60 or more are said of captive macaws, in the part on keeping this bird, and the sentence does not name the species. The ruler’s second row and its note say “macaws”.",
+  "Trinidad: one sentence has the bird nearly gone from the island in the 1970s and brought back with success; the next has the IUCN still count it as gone from that country. Both are shown: the first as a line of Conservation, the second beside the status. The map fills Trinidad for the opening’s sentence, which names the island without a hedge.",
+  "The numbers: the wild birds were never counted (believed to be over 10,000, and falling), while a million are said to live with people as of 2025. Neither is drawn as a figure: the first is a lower bound, the second has no unit word the sentence carries beside the bird’s name.",
+  "The status is of the Red List’s edition 2021.3, as Wikidata holds it. The article gives the same status and names BirdLife International for it, with no year.",
+  "Wikidata’s “litter size” of 1.7 is no whole number and is not shown; the clutch is the article’s. Wikidata’s range map image is a file of someone else’s with no source of its own: not shown, not read.",
+  "The card prints a wingspan of 109 cm and nectar among the foods; the article has neither, and only the card’s nest is shown.",
+  "The map rests on sentences alone. Filled, each as “lives” by the clause “named”: Panama; the ten lands that the sentence which lists the lands names in a row, from Colombia to Paraguay (French Guiana among them), as one place of ten areas; Trinidad’s main part for the opening’s sentence. Twelve areas: more than the six a guide advises, because the one sentence on the range is a list of twelve lands and names each outright.",
+  "Trinidad and Tobago is filled in its part Trinidad only: four sentences name the island by itself, none names Tobago apart from the country’s name (ruling of 6 Dec 2026 on parts).",
+  "Brazil is filled whole. The state Mato Grosso, which the set has, stands once in the article as the address of a city given as one example of breeding in towns; that is a land named for one district, not a part named as the bird’s place in Brazil, so it neither narrows Brazil nor gets a fill of its own.",
+  "Ecuador is filled as the whole land, far islands with it: the set also has its main part, but the ruling of 7 Dec 2026 on main parts speaks of lands of Europe and is not widened here. French Guiana is the set’s own area of that name, a far part of France named by itself.",
+  "Not filled: Puerto Rico and Florida (small populations from brought-in birds, cut off from the range; Florida for one county). Paraguay is filled though the bird is close to dying out there: the sentence that lists the lands names it without a hedge.",
+  "Spelling: the article writes Yschma for the people of the tomb; the page keeps it.",
+  "The food pictures: grain for “seeds” was held as fitting on an earlier page and a cherry for “fruits” as a stand-in; a reader of pictures has yet to hold them for this page. Nuts, the food the article names first, have no picture in hand and are said in a line."
+ ],
+ "status_read": [
+  {
+   "on": "wp:Conservation_and_threats/p1/s2",
+   "why": "the same status as Wikidata’s (least concern); the sentence names no year"
+  },
+  {
+   "on": "wp:Distribution_and_habitat/p1/s4",
+   "why": "it tells that the bird nearly vanished from one island and was brought back; it names no Red List status, and its decade is the time of the loss, not a year of listing"
+  },
+  {
+   "on": "wp:Conservation_and_threats/p1/s1",
+   "why": "it tells how the bird fares in one country and on the mainland at large; it names no Red List status and no year"
+  }
+ ]
+}

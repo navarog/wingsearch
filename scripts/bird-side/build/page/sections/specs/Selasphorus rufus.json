@@ -1,0 +1,677 @@
+{
+ "bird": "Selasphorus rufus",
+ "slug": "rufous-hummingbird",
+ "name": "Rufous Hummingbird",
+ "sources": {
+  "wikipedia": "Rufous_hummingbird",
+  "wikidata": "Q1190038"
+ },
+ "why": [
+  "The lead is the journey: the article says the bird is known for its flying and gives the distance and the weight of the bird that makes the trip, so the two stand as figures. No picture of this bird is held, so the page opens with those numbers.",
+  "The book of the 1840s speaks beside the article on the throat’s colours, the nest, the range and the old names. The map is filled from the article’s sentences alone, because the book gives only a stretch of coast between two ends."
+ ],
+ "parts": [
+  {
+   "part": "lead",
+   "title": "The long journey",
+   "tiles": [
+    {
+     "line": {
+      "id": "lead1",
+      "say": "This small hummingbird, whose bill is slender, straight and long, is known as an extraordinary flier. On its migrations it flies 3,200 km.",
+      "on": [
+       "wp:lead/p1/s1",
+       "wp:lead/p1/s2"
+      ]
+     },
+     "big": true
+    },
+    {
+     "figs": [
+      {
+       "kicker": "Overland to its winter woods",
+       "stat": {
+        "id": "km",
+        "fig": "3,200",
+        "unit": "km",
+        "as": "over 3,200 km",
+        "on": [
+         "wp:Distribution_and_habitat/p1/s3"
+        ],
+        "q": "over"
+       }
+      },
+      {
+       "kicker": "Weight of the traveller",
+       "stat": {
+        "id": "g34",
+        "fig": "3–4",
+        "unit": "g",
+        "as": "3 to 4 g",
+        "on": [
+         "wp:Distribution_and_habitat/p1/s3"
+        ]
+       }
+      }
+     ]
+    },
+    {
+     "line": {
+      "id": "lead2",
+      "say": "Most of these birds spend the winter in Guerrero, a state of Mexico, in wooded areas. They get there over land, starting from the nearest place where they spend the summer.",
+      "on": [
+       "wp:Distribution_and_habitat/p1/s3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "lead3",
+      "say": "No other hummingbird nests as far north as this one does, in Alaska.",
+      "on": [
+       "wp:Breeding/p1/s1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "size",
+   "title": "Size and look",
+   "tiles": [
+    {
+     "figs": [
+      {
+       "kicker": "How long",
+       "stat": {
+        "id": "len",
+        "fig": "7–9",
+        "unit": "cm",
+        "as": "7–9 cm",
+        "on": [
+         "wp:Description/p2/s5"
+        ]
+       }
+      },
+      {
+       "kicker": "Wings spread",
+       "stat": {
+        "id": "span",
+        "fig": "11",
+        "unit": "cm",
+        "as": "11 cm",
+        "on": [
+         "wp:Description/p2/s5"
+        ]
+       }
+      },
+      {
+       "kicker": "How heavy",
+       "stat": {
+        "id": "weight",
+        "fig": "2–5",
+        "unit": "g",
+        "as": "2–5 g",
+        "on": [
+         "wp:Description/p2/s5"
+        ]
+       }
+      }
+     ]
+    },
+    {
+     "ruler": {
+      "rows": [
+       {
+        "of": "len",
+        "label": "Its length"
+       },
+       {
+        "of": "span",
+        "label": "Its wings, spread",
+        "kind": "span"
+       }
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "look-m",
+      "say": "A grown male is rufous on the face, the flanks and the tail, and white on the breast. His throat patch, or gorget, is an iridescent orange-red.",
+      "on": [
+       "wp:Description/p1/s1"
+      ]
+     },
+     "more": {
+      "id": "look-book",
+      "say": "A book of the 1840s saw the scale-like feathers of his throat as fire-red, purplish-red, yellowish-red, greenish-yellow or yellowish-green, “according to the light in which they are viewed”.",
+      "on": [
+       "look1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "look-f",
+      "say": "The female is green and white, and in the middle of her throat she has some iridescent orange feathers. Her dark tail has a rufous base and white tips. She is slightly bigger than a male.",
+      "on": [
+       "wp:Description/p1/s3",
+       "wp:Description/p2/s1"
+      ]
+     },
+     "more": {
+      "id": "len-book",
+      "say": "A book of the 1840s measured a grown male: “Length to end of tail 3 7⁄12 inches”.",
+      "on": [
+       "size7"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "habitat",
+   "tiles": [
+    {
+     "line": {
+      "id": "hab1",
+      "say": "For breeding it mainly uses forest edges, mountainsides and open areas.",
+      "on": [
+       "wp:Breeding/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "hab2",
+      "say": "Western birds migrate by way of the Rocky Mountains, with the lowlands near them, between May and September. That is the season of wildflowers, and the birds make use of it.",
+      "on": [
+       "wp:Distribution_and_habitat/p1/s1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "food",
+   "tiles": [
+    {
+     "line": {
+      "id": "food1",
+      "say": "It drinks the nectar of flowers with a long tongue that it can stretch out, or it catches insects in flight.",
+      "on": [
+       "wp:Food_and_feeding/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "food2",
+      "say": "By day, while it is active, it has to feed often. At night it goes torpid, which saves energy.",
+      "on": [
+       "wp:Food_and_feeding/p1/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "food3",
+      "say": "A bird that hovers while it is fasting burns fatty acids for its energy. Once it has fed on flower nectar it can switch rapidly, within 40 minutes, to burning carbohydrates.",
+      "on": [
+       "wp:Hovering_and_sexual_dimorphism/p1/s2"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "nesting",
+   "tiles": [
+    {
+     "line": {
+      "id": "nest1",
+      "say": "The nest is the female’s work. She puts it in a sheltered spot, in a shrub or a conifer.",
+      "on": [
+       "wp:Breeding/p1/s2"
+      ]
+     },
+     "more": {
+      "id": "nest1b",
+      "say": "A male mates with several females.",
+      "on": [
+       "wp:Breeding/p1/s3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nest2",
+      "say": "A book of the 1840s describes one nest: outside, mosses, lichens and a few feathers, with slender fibrous roots woven in; inside, a lining of fine cottony seed-down.",
+      "on": [
+       "size1"
+      ]
+     },
+     "more": {
+      "id": "nest2b",
+      "say": "By that book the nest “measures two inches and a quarter in height, and an inch and three quarters in breadth, at the upper part”.",
+      "on": [
+       "size1"
+      ]
+     }
+    },
+    {
+     "card": {
+      "id": "card-nest",
+      "card": "nest"
+     },
+     "label": "On the game card, the nest is:"
+    }
+   ]
+  },
+  {
+   "part": "behaviour",
+   "tiles": [
+    {
+     "ruler": {
+      "rows": [
+       {
+        "label": "Hovering: lift from downstrokes",
+        "stat": {
+         "id": "down",
+         "fig": "75",
+         "unit": "%",
+         "as": "75% of lift",
+         "on": [
+          "wp:Hovering_and_sexual_dimorphism/p1/s1"
+         ]
+        }
+       },
+       {
+        "label": "Hovering: lift from upstrokes",
+        "stat": {
+         "id": "up",
+         "fig": "25",
+         "unit": "%",
+         "as": "25% of lift",
+         "on": [
+          "wp:Hovering_and_sexual_dimorphism/p1/s1"
+         ]
+        },
+        "other": true
+       }
+      ],
+      "note": "What carries the bird’s weight while it hovers, by a study of how its wings move."
+     }
+    },
+    {
+     "line": {
+      "id": "beh1",
+      "say": "Males and females each hold a territory, but not of the same type. The males, which are more aggressive, fight for places thick with flowers and push the females out to where flowers grow more thinly.",
+      "on": [
+       "wp:Hovering_and_sexual_dimorphism/p2/s1",
+       "wp:Hovering_and_sexual_dimorphism/p2/s2"
+      ]
+     },
+     "more": {
+      "id": "beh1b",
+      "say": "So a female’s territory is generally the larger one, and she is forced to fly farther from one source of food to the next.",
+      "on": [
+       "wp:Hovering_and_sexual_dimorphism/p2/s7"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "beh2",
+      "say": "A male’s wings are generally shorter than a female’s. Hovering costs him more energy for that, but he can beat them at a high frequency, and so chase other birds and attack them when he defends his territory.",
+      "on": [
+       "wp:Hovering_and_sexual_dimorphism/p2/s3",
+       "wp:Hovering_and_sexual_dimorphism/p2/s4"
+      ]
+     },
+     "more": {
+      "id": "beh2b",
+      "say": "A female’s longer wings give her a more efficient flight, which makes up for the cost of flying farther.",
+      "on": [
+       "wp:Hovering_and_sexual_dimorphism/p2/s8"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "beh3",
+      "say": "Migrants may stay in one area all summer long. If they do, they often take over feeding places and defend them aggressively, as breeding birds do.",
+      "on": [
+       "wp:Distribution_and_habitat/p1/s2"
+      ]
+     },
+     "more": {
+      "id": "beh3b",
+      "say": "Grown males tend to make their migration slightly earlier than the females or the young.",
+      "on": [
+       "wp:Distribution_and_habitat/p2/s1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "range",
+   "map": {
+    "fills": []
+   },
+   "which": {
+    "id": "which",
+    "say": "Every place on the map is filled for a sentence of Wikipedia’s, and filled whole: Alaska though its sentence names the south, and Guerrero though its sentence speaks of wooded areas there. The book’s range is a stretch of coast between two ends, California and Nootka Sound; it is not drawn.",
+    "on": [
+     "wp:Breeding/p1/s1",
+     "wp:Distribution_and_habitat/p1/s3",
+     "range5"
+    ]
+   },
+   "map_wikipedia": [
+    {
+     "area": "su-USK",
+     "kind": "breeds",
+     "rule": "part",
+     "word": {
+      "id": "mapw1",
+      "wpw": "wp:Breeding/p1/s1",
+      "from": "southern Alaska"
+     }
+    },
+    {
+     "area": "CA-BC",
+     "kind": "breeds",
+     "rule": "named",
+     "word": {
+      "id": "mapw2",
+      "wpw": "wp:Breeding/p1/s1",
+      "from": "British Columbia"
+     }
+    },
+    {
+     "area": "MX-GRO",
+     "kind": "winters",
+     "rule": "named",
+     "word": {
+      "id": "mapw3",
+      "wpw": "wp:Distribution_and_habitat/p1/s3",
+      "from": "Guerrero"
+     }
+    }
+   ],
+   "map_note": {
+    "text": "The map is filled for sentences of Wikipedia’s alone. Alaska is filled whole, though the first line below names only its south; no other part of the United States is filled. Not filled: the Pacific Northwest and California, which that line names too; California is where the breeding range ends. So the map shows less land than the line gives the bird. Of Mexico only Guerrero is filled. A book of the 1840s gives a stretch of coast between two ends, California and Nootka Sound, which is not drawn.",
+    "of": [
+     "mapw1",
+     "mapw2",
+     "mapw3",
+     "rng1",
+     "rng2",
+     "rng3"
+    ]
+   },
+   "tiles": [
+    {
+     "line": {
+      "id": "rng1",
+      "say": "It breeds in the west of North America. The range begins in southern Alaska, takes in British Columbia, then the Pacific Northwest, and goes on to California.",
+      "on": [
+       "wp:Breeding/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "rng2",
+      "say": "For the winter most of the birds go to Guerrero, a state of Mexico.",
+      "on": [
+       "wp:Distribution_and_habitat/p1/s3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "rng3",
+      "say": "A book of the 1840s gives its range as “From California along the north-west coast to Nootka Sound”, and calls it abundant and migratory. By that book it was Captain Cook, the navigator, who discovered the bird, and he found it abundant at Nootka Sound.",
+      "on": [
+       "range5",
+       "range1"
+      ]
+     },
+     "more": {
+      "id": "rng3b",
+      "say": "The same book says it does not appear to have been seen by two naturalists, Dr. Richardson and Mr. Drummond, in the northern parts of America that they crossed.",
+      "on": [
+       "range2"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "conservation",
+   "tiles": [
+    {
+     "status": {
+      "id": "status",
+      "wd": "P141"
+     },
+     "also": {
+      "id": "status-wp",
+      "say": "Near threatened since 2018, when the Red List moved it up from least concern.",
+      "on": [
+       "wp:Conservation_status/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "con1",
+      "say": "The reason given for that step: in the winter season the bird relies on insects as prey, and insects are declining worldwide because of pesticides and more intensive farming. That decline will affect it heavily.",
+      "on": [
+       "wp:Conservation_status/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "con2",
+      "say": "Climate change has shifted many of the flowers it feeds on in the breeding season: they now start to bloom two weeks before the birds reach their breeding places. So the birds may come too late for those flowers.",
+      "on": [
+       "wp:Conservation_status/p1/s2"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "fun",
+   "facts": [
+    {
+     "head": {
+      "id": "ff1",
+      "say": "It is so small that birds and animals which eat insects are a danger to it.",
+      "on": [
+       "wp:Food_and_feeding/p1/s3"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff2",
+      "say": "Females and young birds are essentially impossible to tell from Allen’s hummingbird. Unless someone has checked closely, a migrant in the east may be put down as a “rufous/Allen’s hummingbird”.",
+      "on": [
+       "wp:Distribution_and_habitat/p2/s2"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff3",
+      "say": "The writer of a book of the 1840s had a nest of this bird as a present from a Mr. Nuttall, still on the twig to which the bird had fastened it. A Miss Martin pictured it for him, and the plant as well.",
+      "on": [
+       "nest6"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "names",
+   "tiles": [
+    {
+     "line": {
+      "id": "nam1",
+      "say": "Johann Friedrich Gmelin, a German naturalist, formally described it in 1788. The name he gave it was Trochilus rufus.",
+      "on": [
+       "wp:Taxonomy/p1/s1",
+       "wp:Taxonomy/p1/s3"
+      ]
+     },
+     "more": {
+      "id": "nam1b",
+      "say": "In Latin, rufus means “red”.",
+      "on": [
+       "wp:Taxonomy/p2/s5"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam2",
+      "say": "Today it stands in the genus Selasphorus, which William Swainson, an English naturalist, introduced in 1832. The name joins two Ancient Greek parts: selas, “light” or “flame”, and -phoros, “-carrying”.",
+      "on": [
+       "wp:Taxonomy/p2/s3",
+       "wp:Taxonomy/p2/s4"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam3",
+      "say": "A book of the 1840s calls it the Ruff-necked Humming-bird, and gives two more names: “Cinnamon or Nootka Humming-bird”.",
+      "on": [
+       "H:s",
+       "name1"
+      ]
+     },
+     "more": {
+      "id": "nam3b",
+      "say": "Gmelin worked from two earlier accounts, John Latham’s ruff-necked hummingbird of 1782 and Thomas Pennant’s ruffed honeysucker of 1785. The place he named for it, its type locality, was Nootka Sound, which lies on Vancouver Island’s west coast.",
+      "on": [
+       "wp:Taxonomy/p1/s4",
+       "wp:Taxonomy/p2/s1"
+      ]
+     }
+    }
+   ]
+  }
+ ],
+ "status_read": [],
+ "candidates": [
+  {
+   "say": "The article’s opening gives the length as about 8 cm.",
+   "on": [
+    "wp:lead/p1/s1"
+   ],
+   "why": "the description’s span of 7 to 9 cm stands as the figure; the two agree"
+  },
+  {
+   "say": "An estimate has the breeding in the north-west of North America and the wintering in west-central Mexico.",
+   "on": [
+    "wp:Taxonomy/p2/s2"
+   ],
+   "why": "an estimate, told in passing after the type locality; the plain sentences on where it breeds and winters stand"
+  },
+  {
+   "say": "No subspecies are recognised.",
+   "on": [
+    "wp:Taxonomy/p2/s6"
+   ],
+   "why": "for a specialist"
+  },
+  {
+   "say": "Gmelin put it in the genus Trochilus, with every other hummingbird. Today the genus Selasphorus holds nine species.",
+   "on": [
+    "wp:Taxonomy/p1/s2",
+    "wp:lead/p1/s3"
+   ],
+   "why": "the old name and the present genus are told under Its names"
+  },
+  {
+   "say": "Green on the back or the crown is seen in some males; these rare green-backed males, like the females, are hard to tell from Allen’s hummingbird.",
+   "on": [
+    "wp:Description/p1/s2",
+    "wp:Description/p2/s2"
+   ],
+   "why": "the second fun fact tells the likeness to Allen’s hummingbird"
+  },
+  {
+   "say": "The “notched” R2, the second rectrix, is counted an important field mark for telling grown males of the two species apart.",
+   "on": [
+    "wp:Description/p2/s3"
+   ],
+   "why": "the article does not say what a rectrix is, and the page may not add it"
+  },
+  {
+   "say": "A male’s defended territory gives him plenty to eat, so he need not spend energy on searching; the females are kept from the richest food.",
+   "on": [
+    "wp:Hovering_and_sexual_dimorphism/p2/s5",
+    "wp:Hovering_and_sexual_dimorphism/p2/s6",
+    "wp:Hovering_and_sexual_dimorphism/p2/s9"
+   ],
+   "why": "the lines on territories and on wings tell the gist; the page was near its length"
+  },
+  {
+   "say": "A book of the 1840s calls the male’s upper parts “bright cinnamon or reddish-orange”.",
+   "on": [
+    "look1"
+   ],
+   "why": "the article’s line on the male’s colours stands; the book speaks on the throat"
+  },
+  {
+   "say": "Wikipedia calls the trip a prodigious journey for so light a bird.",
+   "on": [
+    "wp:Distribution_and_habitat/p1/s3"
+   ],
+   "why": "a judgement; the two figures in the lead say it"
+  },
+  {
+   "say": "Wikidata gives a mass of 0.56 gram, marked “birth weight”, and a daily rhythm, “diurnality”.",
+   "on": [
+    "wd:P2067",
+    "wd:P9566"
+   ],
+   "why": "the item does not say what is weighed at birth, and the article has no word on it; that the bird is active by day stands in the article’s own line under Food"
+  }
+ ],
+ "not_found": [
+  {
+   "id": "nf-clutch",
+   "what": "clutch",
+   "none": "a number of eggs in a clutch.",
+   "looked": "Wikipedia, “Rufous hummingbird”, the revision of 14 May 2026: no sentence gives one. Audubon, 1840–44, vol. 4, pp. 200–202, the passages this page holds: the nest is described and measured, the eggs are not. Wikidata, item Q1190038, as it stood on 2 October 2026: none."
+  }
+ ],
+ "doubts": [
+  "No picture: the book’s plate of this bird stands on a leaf of its own, which is not held, and the packet names no figure. The page has no picture and opens with its lead.",
+  "“A book of the 1840s”: John James Audubon’s The Birds of America, vol. 4, 1840–44, pp. 200–202. All eight passages are the book’s own words; the letters of other writers that the account prints are not among them, so no line gives words as another writer’s. The page names the book by its years, not its writer.",
+  "The distance: the opening has the birds fly 3,200 km on their migrations; the sentence on the winter has them travel over 3,200 km by land from the nearest summer home. The first stands in the lead’s line, the second as the figure, each as its sentence has it.",
+  "Weights: the description gives 2 to 5 g; the sentence on the journey speaks of a bird that weighs 3 to 4 g and no more. Both are shown, each under the name its own sentence gives it.",
+  "Length: the opening says about 8 cm, the description 7 to 9 cm. The span stands as the figure. The book’s grown male is 3 7⁄12 inches to the end of the tail; the passage is no number of the proved data, so it stands in a line in the book’s own words and units, not as a figure or on the ruler.",
+  "The clutch: no source in hand gives a number of eggs (the article, the eight passages, Wikidata). Nesting has no figure; a note in the sources says so. The game card’s egg limit is not shown; the card’s nest alone is.",
+  "The nest: the article has only who builds it and where. What it is made of and its measures are the book’s, told as the book’s, in inches as printed.",
+  "Who found it: the book has Captain Cook discover the bird at Nootka Sound; the article has Gmelin describe it in 1788 from two earlier accounts, with Nootka Sound as the type locality. Both are told, each as its source’s; they do not contradict each other.",
+  "The map, the book: its range is one line, a stretch of coast from California to Nootka Sound, with “Abundant” and “Migratory”. By the guide’s rule of names a “from … to …” gives limits, and an end is not a place of its own: California, the one name in it that the map’s set has, is therefore not filled for the book. Nootka Sound and the north-west coast are no areas of the set. The northern parts of America, where two naturalists did not see the bird, are no place of the bird. The book fills nothing, so the map has no list of places not drawn (the checker allows none on a map that no book fills); the line beside the map says that the book’s stretch of coast is not drawn.",
+  "The map, the sentences (S1): the breeding sentence runs the range from the south of Alaska, by way of British Columbia and then the Pacific Northwest, down to California. Alaska is filled whole as “Breeds” (clause “part”; the same sentence has the bird nest in Alaska), British Columbia as “Breeds” (clause “named”), and Guerrero as “Winters” for the sentence on where most birds winter. The United States and Canada are not filled whole: the sentence names parts that the map’s set has, so by the guide’s rule on parts each land is filled in those parts only.",
+  "The map, the Pacific Northwest and California: the map’s set has no area named the Pacific Northwest; by the ruling of 7 Dec 2026 on a part that the set lacks, a part that is small beside its land may stay unfilled, with a word under the map, and so it does. California is named as the end of the range (“to California”); with the Pacific Northwest unfilled it would stand apart from Alaska and British Columbia, and the rule does not fill an end that stands apart. The map therefore shows less than the first line of Range says, and the line under the map says so. A reader may rule otherwise: fill California as an end that the sentence itself joins to the rest, or fill the main part of the United States whole for the Pacific Northwest.",
+  "Lands named in lines and not filled as places of their own: Mexico (filled in Guerrero only, the part its sentence names), the west of North America (a part of a continent), the Rocky Mountains (a range of mountains), Nootka Sound and Vancouver Island (no areas of the map’s set). The article sets Vancouver Island in the west of Canada when it gives the type locality; the map’s set has an area of that name, but the sentence speaks of one place, for the naming, and no line of the page repeats the words.",
+  "A sentence in the article’s part on names gives an estimate: breeding in the north-west of North America, wintering in west-central Mexico. It is not shown and fills nothing: an estimate is a hedge, a part of a continent has no area, and Mexico is filled in the part another sentence names.",
+  "S3: the article has the bird moved up to near threatened in 2018; Wikidata gives the same status with the Red List’s edition 2021.3. The article’s year stands beside the status as what the article says.",
+  "Whose findings: the shares of lift come from one study of hovering; the lines on territories and wing length give the article’s account of males and females, with its “generally” kept.",
+  "No food pictures: the build holds no picture of nectar or of a flower, the food this bird is known for; a beetle alone under “insects” would show half of its food. The foods are said in lines.",
+  "Wikidata’s other statements: a mass of 0.56 gram marked “birth weight” and a daily rhythm, “diurnality”, both with a reference, are not shown (see the candidates); a range map image, imported from another Wikipedia and without a source of its own, is not shown, and nothing was read from it. The game card prints a wingspan of 11 cm, the same as the article’s."
+ ]
+}

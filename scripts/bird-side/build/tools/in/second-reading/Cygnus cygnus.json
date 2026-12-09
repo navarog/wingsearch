@@ -1,0 +1,79 @@
+{
+ "about": "answers of the second reading, one per part (item id, then the number of the part), each with the words that were given",
+ "entries": {
+  "s-1": {
+   "same": true,
+   "note": "First line in capitals as in the words. Second line is set in small capitals with a large initial C (type style); the stress marks stand on the Y of CÝGNUS and the U of MÚSICUS, as in the words.",
+   "words": "THE WHOOPER SWAN. Cýgnus músicus, Bechstein."
+  },
+  "voice1-1": {
+   "same": true,
+   "note": "Curly single quotation marks round Wild, as in the words (the print spaces them off; width of spaces not counted). 'refer-ring' divided at the line end.",
+   "words": "This species is also called the Whistling Swan, both names referring to the peculiarity of its note; while by way of distinguishing it from its larger domesticated congener the prefix ‘Wild’ is frequently employed."
+  },
+  "nest1-1": {
+   "same": true,
+   "words": "Not much more than a century ago this fine bird used to nest in the Orkneys, but at the present day it is only a migrant or winter-visitor to the British Islands."
+  },
+  "range1-1": {
+   "same": true,
+   "note": "Curly apostrophe in Bewick’s as in the words.",
+   "words": "On the coasts of Ireland the Whooper is an irregular winter-visitor, but far less common than the smaller Bewick’s Swan."
+  },
+  "nest3-1": {
+   "same": true,
+   "note": "Færoes with the ligature æ in the print; the line ends 'occa-' as the words do.",
+   "words": "The Whooper is now only a visitor to the Færoes, but is generally distributed during the breeding-season in Iceland; and it occa-"
+  },
+  "nest3-2": {
+   "same": true,
+   "words": "sionally wanders to South Greenland, where it used to nest up to Godthaab, 64° N., until exterminated by the natives."
+  },
+  "range2-1": {
+   "same": true,
+   "words": "In Norway it is seldom known to breed below the Arctic circle, but in Sweden, Finland, and Northern Russia it is found in summer down to lat. 62° N., while, up to 67°, at which Dr. Theel found it on the Yenesei, it can be traced across Siberia to Kamchatka and the Commander Islands."
+  },
+  "habitat1-1": {
+   "same": true,
+   "words": "On migration it visits the estuaries and inland waters of Europe, as far south as the Mediterranean, Black and Caspian Seas, while in severe winters it reaches the lakes of Algeria, Lower Egypt, and Palestine; it has once been obtained in Nepal, and occurs in Japan, Corea and China during the cold season."
+  },
+  "nest4-1": {
+   "same": true,
+   "note": "'willow- or other scrub' with the hanging hyphen in mid line, as in the words.",
+   "words": "The nest is a large structure of coarse herbage, and is generally placed on an island in a lake, concealed in willow- or other scrub where such covert is available."
+  },
+  "nest5-1": {
+   "same": true,
+   "note": "Raised points in 4·5 and 2·9; colon after yellowish-white.",
+   "words": "The eggs, up to 7 in number, are pale yellowish-white: measurements 4·5 by 2·9 in."
+  },
+  "range3-1": {
+   "same": true,
+   "note": "Acute accent on Palmén in the print.",
+   "words": "Incubation often begins in the latter part of May; and Dr. Palmén states that the young grow so slowly as to be unable to fly until the end of August, or even later."
+  },
+  "food1-1": {
+   "same": true,
+   "words": "The food consists of the roots and stems of aquatic weeds, and of grass."
+  },
+  "voice2-1": {
+   "same": true,
+   "note": "The print divides 'trumpet-' / 'like' at a line end, so the picture cannot show whether the hyphen of 'trumpet-like' belongs to the word or only to the line break; all else agrees.",
+   "words": "The note is a loud and trumpet-like whoop, whoop-whoop, whoop, and, when uttered during flight, often forms a rhythmical accompaniment to the strokes of the pinions."
+  },
+  "size1-1": {
+   "same": true,
+   "note": "Raised points in 4·2 and 25·5.",
+   "words": "Whole length of a male 60 in. (bill 4·2); wing 25·5 in.; weight 22 lbs."
+  },
+  "number1-1": {
+   "same": true,
+   "note": "Raised point in 25·5.",
+   "words": "wing 25·5 in."
+  },
+  "habits1-1": {
+   "same": true,
+   "words": "The Whooper (like all the other species of the genus found in the northern hemisphere—except the Mute or Tame Swan), has a remarkable cavity in the keel of the sternum into which the tube of the trachea passes and forms a parallel loop."
+  }
+ }
+}

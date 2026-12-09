@@ -1,0 +1,47 @@
+{
+ "schema": "bird-side/1",
+ "scientific": "Puffinus yelkouan",
+ "common": "Mediterranean Shearwater",
+ "card": {
+  "id": 517,
+  "common": "Mediterranean Shearwater",
+  "set": "promoEurope",
+  "points": 5.0,
+  "wingspan_cm": 88,
+  "egg_limit": 1.0,
+  "nest": "cavity",
+  "habitats": [
+   "wetland"
+  ],
+  "food": {
+   "fish": 2
+  },
+  "food_or": false,
+  "food_alt": false,
+  "continents": [
+   "Europe"
+  ],
+  "fact_line": "These birds are under severe threat from the development of holiday resorts near their breeding sites.",
+  "power": "Discard 1 bonus card to draw 4 new bonus cards and keep 1. Then draw 1 [card].",
+  "color": "white",
+  "predator": false,
+  "from": "the site’s repository (github.com/navarog/wingsearch), src/assets/data/master.json at commit a9ccdc7 of its master branch (4 Dec 2026, 18:32 UTC)"
+ },
+ "names": [],
+ "headings": [],
+ "items": [],
+ "book": "none",
+ "look": {
+  "file": "look/Puffinus yelkouan.json",
+  "result": "a line set as a heading carries the name: read the leaf",
+  "volumes_searched": 32,
+  "volumes_not_searched": 0,
+  "headings_found": 2,
+  "lines_to_read": 21,
+  "read_by_a_person": "The look (32 held volumes) names one line: saunders1899, leaf 1109, line 7, “PUFFINUS YELKOUANUS (Acerbi).”, under “THE LEVANTINE SHEARWATER.”. The two lines are set under the Manx Shearwater’s heading at the head of that bird’s chapter, and the text below them, to leaf 1110, line 31, is the Manx Shearwater’s account. Of the Levantine Shearwater the chapter has one closing paragraph (leaf 1110, lines 32 to 41, printed page 742): that it stands for the Manx Shearwater throughout the Mediterranean and is well known on the Bosphorus, five birds taken in England, that it is browner and larger, and one measure of the wing. That is a short entry (where it is found, records, plumage, a measure) and no account of how the bird lives. No other held book has a heading of the bird."
+ },
+ "page": {},
+ "left_out": [],
+ "dropped": [],
+ "uses": []
+}

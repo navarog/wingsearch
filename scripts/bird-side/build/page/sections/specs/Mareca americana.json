@@ -1,0 +1,840 @@
+{
+ "bird": "Mareca americana",
+ "slug": "american-wigeon",
+ "name": "American Wigeon",
+ "sources": {
+  "wikipedia": "American_wigeon",
+  "wikidata": "Q28106685"
+ },
+ "why": [
+  "The lead is the name “baldpate”: the article gives it in its opening line and explains it by the breeding male’s pale cap, and the 1899 book knew the bird as “the Bald Pate” in the West and in most of the Eastern and Middle States. The book’s leaves hold no figure of the bird, so the page has no picture and opens with its lead.",
+  "Numbers are drawn where the sources give them: the length and the spread wings beside the book’s two measures, and the days on the eggs beside the age at which the young fly. The map takes Mexico, the Caribbean, Central America and the South from the book, and Canada, Alaska and ten states from sentences of the article; the line under it names what is left out."
+ ],
+ "parts": [
+  {
+   "part": "lead",
+   "title": "The baldpate",
+   "tiles": [
+    {
+     "line": {
+      "id": "lead1",
+      "say": "A breeding male has a cream-coloured cap, from the top of his head down to his bill. For that white patch the duck is also called the baldpate: a “pate” is a head.",
+      "on": [
+       "wp:Description/p2/s1",
+       "wp:Description/p2/s2"
+      ]
+     },
+     "big": true
+    },
+    {
+     "line": {
+      "id": "lead2",
+      "say": "An 1899 book says that in the West, and in most parts of the Eastern and Middle States, it is called “the Bald Pate”.",
+      "on": [
+       "voice1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "lead3",
+      "say": "Round his eyes the breeding male has a green mask of feathers.",
+      "on": [
+       "wp:Description/p2/s1"
+      ]
+     },
+     "more": {
+      "id": "lead3b",
+      "say": "The hens stand out much less. Their plumage is mostly grey and brown.",
+      "on": [
+       "wp:Description/p3/s1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "size",
+   "title": "Size and look",
+   "tiles": [
+    {
+     "figs": [
+      {
+       "kicker": "How long",
+       "stat": {
+        "id": "len",
+        "fig": "42–59",
+        "unit": "cm",
+        "as": "42–59 cm",
+        "on": [
+         "wp:Description/p1/s3"
+        ]
+       }
+      },
+      {
+       "kicker": "Wings spread",
+       "stat": {
+        "id": "span",
+        "fig": "76–91",
+        "unit": "cm",
+        "as": "76–91 cm",
+        "on": [
+         "wp:Description/p1/s3"
+        ]
+       }
+      },
+      {
+       "kicker": "How heavy",
+       "stat": {
+        "id": "weight",
+        "fig": "512–1,330",
+        "unit": "g",
+        "as": "512–1,330 g",
+        "on": [
+         "wp:Description/p1/s3"
+        ]
+       }
+      }
+     ]
+    },
+    {
+     "ruler": {
+      "rows": [
+       {
+        "of": "len",
+        "label": "Its length"
+       },
+       {
+        "label": "Its length in an 1899 book",
+        "other": true,
+        "stat": {
+         "id": "len-book",
+         "number": "number1"
+        }
+       },
+       {
+        "of": "span",
+        "label": "Its wings, spread",
+        "kind": "span"
+       },
+       {
+        "label": "The wing in an 1899 book",
+        "other": true,
+        "stat": {
+         "id": "wing-book",
+         "number": "number2"
+        }
+       }
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "look1",
+      "say": "On drake and hen alike the bill is pale blue and black at the tip. The belly is white, the legs and feet grey.",
+      "on": [
+       "wp:Description/p3/s2"
+      ]
+     },
+     "more": {
+      "id": "look2",
+      "say": "In flight a drake can be known by the big white patch on the shoulder of each wing. When the birds turn and bank, the patches flash.",
+      "on": [
+       "wp:Description/p2/s4",
+       "wp:Description/p2/s5"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "look3",
+      "say": "It is a bird of middle size: a pintail is larger and a teal is smaller. In outline, a small bill, a short neck and a round head set it apart from other dabblers.",
+      "on": [
+       "wp:Description/p1/s1",
+       "wp:Description/p1/s2"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "habitat",
+   "tiles": [
+    {
+     "line": {
+      "id": "hab1",
+      "say": "It lives on open wetlands: marshes where some taller plants grow, for example, or wet grassland.",
+      "on": [
+       "wp:Behavior/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "hab2",
+      "say": "In Canada and Alaska, the wetlands of the Boreal Forest and the deltas of subarctic rivers are where most of the birds breed.",
+      "on": [
+       "wp:Distribution_and_habitat/p1/s3"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "food",
+   "tiles": [
+    {
+     "tiles": [
+      {
+       "icon": "lorc/wheat",
+       "word": {
+        "id": "eat1",
+        "wpw": "wp:Behavior/p1/s3",
+        "from": "grain"
+       }
+      }
+     ],
+     "tiles_note": "“Grain” is Wikipedia’s word."
+    },
+    {
+     "line": {
+      "id": "food1",
+      "say": "It usually feeds in one of two ways: it dabbles for plant food, or it grazes, something it does very readily.",
+      "on": [
+       "wp:Behavior/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "food2",
+      "say": "On dry land, too, wigeons commonly feed. There they eat grain left as waste in harvested fields, and graze on clover, lettuce, winter wheat and the grasses of pastures.",
+      "on": [
+       "wp:Behavior/p1/s3"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "nesting",
+   "tiles": [
+    {
+     "figs": [
+      {
+       "kicker": "Eggs in a clutch",
+       "stat": {
+        "id": "clutch",
+        "fig": "7–9",
+        "unit": "eggs",
+        "as": "7–9, cream-colored eggs",
+        "on": [
+         "wp:Breeding/p1/s4"
+        ]
+       },
+       "also": {
+        "label": "An 1899 book says:",
+        "stat": {
+         "id": "clutch-book",
+         "word": "size1",
+         "from": "7–10 ivory-white eggs",
+         "to": "7–10 ivory-white eggs"
+        }
+       }
+      }
+     ]
+    },
+    {
+     "ruler": {
+      "rows": [
+       {
+        "label": "Days the female sits on the eggs",
+        "stat": {
+         "id": "incub",
+         "fig": "23–25",
+         "unit": "days",
+         "as": "23–25 days",
+         "on": [
+          "wp:Breeding/p1/s5"
+         ]
+        }
+       },
+       {
+        "label": "Age when a young bird can fly",
+        "other": true,
+        "stat": {
+         "id": "fly",
+         "fig": "47",
+         "unit": "days",
+         "as": "around 47 days",
+         "on": [
+          "wp:Breeding/p1/s9"
+         ],
+         "q": "about"
+        }
+       }
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nest1",
+      "say": "The nest is a hollow on dry ground, hidden among plants and lined with down and grass. One sentence of the article says it is often some way from water, another that it is close to water, under cover.",
+      "on": [
+       "wp:Breeding/p1/s2",
+       "wp:Breeding/p1/s3",
+       "wp:Description/p3/s7"
+      ]
+     },
+     "more": {
+      "id": "nest1b",
+      "say": "An 1899 book cites Kennicott: always on high dry ground among trees or bushes, a considerable way from water; a rather small hollow among dead leaves, lined with down.",
+      "on": [
+       "size1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "eggs1",
+      "say": "The eggs are cream-coloured, or creamy white. One sentence of the article gives 7–9 to a clutch, another 6–12.",
+      "on": [
+       "wp:Breeding/p1/s4",
+       "wp:Description/p3/s7"
+      ]
+     },
+     "more": {
+      "id": "eggs1b",
+      "say": "On average an egg measures 52.9 mm by 37.5 mm and weighs 43 g. The 1899 book calls the eggs ivory-white and gives “2·1 by 1·5 in.”",
+      "on": [
+       "wp:Breeding/p1/s4",
+       "size1"
+      ]
+     }
+    },
+    {
+     "card": {
+      "id": "card-nest",
+      "card": "nest"
+     },
+     "label": "On the game card, the nest is:"
+    }
+   ]
+  },
+  {
+   "part": "behaviour",
+   "title": "Behaviour and voice",
+   "tiles": [
+    {
+     "line": {
+      "id": "beh1",
+      "say": "Outside the breeding season it is highly sociable and gathers in large flocks, which often hold American coots too.",
+      "on": [
+       "wp:Behavior/p1/s5",
+       "wp:Description/p3/s8"
+      ]
+     },
+     "more": {
+      "id": "beh2",
+      "say": "It eats mostly plants. So most wigeons set off on the autumn migration well before the marshes of the north begin to freeze.",
+      "on": [
+       "wp:Behavior/p1/s4"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "voice1",
+      "say": "It is a noisy species with distinctive calls, and those calls can often tell you in the field which duck it is.",
+      "on": [
+       "wp:Description/p4/s1"
+      ]
+     },
+     "more": {
+      "id": "voice1b",
+      "say": "An 1899 book calls its note a soft, gentle whistle.",
+      "on": [
+       "voice2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "voice2",
+      "say": "A drake whistles three notes; a hen makes hoarse grunts and quacks, and has a low growl.",
+      "on": [
+       "wp:Description/p4/s2",
+       "wp:Description/p4/s3"
+      ]
+     }
+    },
+    {
+     "wp": {
+      "id": "call",
+      "wpq": "wp:Description/p4/s3",
+      "from": "a wheezy whoee-whoe-whoe",
+      "to": "a wheezy whoee-whoe-whoe"
+     },
+     "lead_in": "The male’s whistle, in Wikipedia’s words"
+    }
+   ]
+  },
+  {
+   "part": "range",
+   "title": "Where it lives",
+   "map": {
+    "fills": [
+     {
+      "area": [
+       "sub-central-america",
+       "sub-caribbean"
+      ],
+      "kind": "winters",
+      "word": {
+       "id": "map1",
+       "word": "habitat2",
+       "from": "an annual winter-visitor to Mexico",
+       "to": "Central America"
+      },
+      "why": {
+       "id": "map1w",
+       "say": "the book’s words “an annual winter-visitor”; that such a land is filled, with the season as the legend’s word, is the map’s own rule (its owner’s ruling of 7 Dec 2026) and not something the book says",
+       "on": [
+        "habitat2"
+       ]
+      }
+     },
+     {
+      "area": "US-region-south",
+      "kind": "lives",
+      "word": {
+       "id": "map2",
+       "word": "habitat2",
+       "from": "It frequents the rice-fields of the South",
+       "to": "It frequents the rice-fields of the South"
+      }
+     }
+    ],
+    "not_drawn": [
+     {
+      "word": {
+       "id": "nd1",
+       "word": "food1",
+       "from": "from Alaska eastward",
+       "to": "to Hudson Bay"
+      },
+      "why": "limits (“from … eastward … to”): the book says from where to where the bird is found in summer, and no area of the map’s set is named “the Fur-countries”"
+     },
+     {
+      "word": {
+       "id": "nd2",
+       "word": "food1",
+       "from": "over the greater part of that continent",
+       "to": "numerous on the Chesapeake"
+      },
+      "why": "a part of a continent, told only by its share (“the greater part”), which no area of the map’s set is; and no area of the set has the name “the Chesapeake”"
+     },
+     {
+      "word": {
+       "id": "nd3",
+       "word": "habitat2",
+       "from": "wanders to the Bermudas",
+       "to": "wanders to the Bermudas"
+      },
+      "why": "the book has the bird only wander there: a straggler’s place is not filled"
+     },
+     {
+      "word": {
+       "id": "nd4",
+       "word": "name1",
+       "from": "abundant during winter at New Orleans",
+       "to": "abundant during winter at New Orleans"
+      },
+      "why": "no area of the map’s set has that name"
+     }
+    ]
+   },
+   "which": {
+    "id": "which",
+    "say": "The areas Central America and Caribbean are each filled whole for the book’s “Mexico, the West India Islands and Central America”. The area South (United States of America) is filled whole for the book’s “the South”, though the book speaks only of rice-fields there. “About this map” lists what the book names that is not drawn.",
+    "on": [
+     "habitat2",
+     "food1",
+     "name1"
+    ]
+   },
+   "map_wikipedia": [
+    {
+     "area": [
+      "CAN",
+      "su-USK"
+     ],
+     "kind": "breeds",
+     "rule": "part",
+     "word": {
+      "id": "mapw1",
+      "wpw": "wp:Distribution_and_habitat/p1/s1",
+      "from": "Canada and Alaska"
+     }
+    },
+    {
+     "area": [
+      "US-ID",
+      "US-CO",
+      "US-ND",
+      "US-SD",
+      "US-MN"
+     ],
+     "kind": "breeds",
+     "rule": "named",
+     "word": {
+      "id": "mapw2",
+      "wpw": "wp:Distribution_and_habitat/p1/s1",
+      "from": "Idaho, Colorado, the Dakotas, and Minnesota"
+     }
+    },
+    {
+     "area": [
+      "US-WA",
+      "US-OR"
+     ],
+     "kind": "breeds",
+     "rule": "part",
+     "word": {
+      "id": "mapw3",
+      "wpw": "wp:Distribution_and_habitat/p1/s1",
+      "from": "Washington and Oregon"
+     }
+    },
+    {
+     "area": "US-CA",
+     "kind": "winters",
+     "rule": "part",
+     "word": {
+      "id": "mapw4",
+      "wpw": "wp:Distribution_and_habitat/p1/s5",
+      "from": "California"
+     }
+    },
+    {
+     "area": [
+      "US-LA",
+      "US-TX"
+     ],
+     "kind": "winters",
+     "rule": "part",
+     "word": {
+      "id": "mapw5",
+      "wpw": "wp:Distribution_and_habitat/p1/s6",
+      "from": "Louisiana and Texas"
+     }
+    }
+   ],
+   "map_note": {
+    "text": "Central America (with Mexico), the Caribbean and the South are filled from a book of 1899; every other place is filled for a sentence of Wikipedia’s, each land whole: Canada and Alaska, though not their extreme north; Washington and Oregon, though the sentence says eastern; California for its Central Valley; Louisiana and Texas for the Gulf Coast and the Texas Panhandle. Idaho, Washington and Oregon, drawn as “Breeds”, are winter lands too. North America and the United States are filled in these parts only. Not drawn, being no areas of the map: the United States’ southern half, the Mid-Atlantic coast, the Interior West, the Pacific Flyway, Hudson Bay, New Orleans and the north-west of South America. Left unfilled too: western Europe, Great Britain and Ireland, where the bird is a vagrant. The West and the Eastern and Middle States, where the book says the bird is called “the Bald Pate”, have no fill of their own.",
+    "of": [
+     "map1",
+     "map2",
+     "mapw1",
+     "mapw2",
+     "mapw3",
+     "mapw4",
+     "mapw5",
+     "nd1",
+     "nd2",
+     "nd4",
+     "rng1",
+     "rng1b",
+     "rng2",
+     "rng3",
+     "lead2",
+     "ff2",
+     "nam2"
+    ]
+   },
+   "tiles": [
+    {
+     "line": {
+      "id": "rng1",
+      "say": "It is widespread and common. It breeds in Canada and Alaska, all but their extreme north, and in the Interior West as well: through Minnesota, the Dakotas, Colorado and Idaho, and in eastern Washington and Oregon.",
+      "on": [
+       "wp:Distribution_and_habitat/p1/s1"
+      ]
+     },
+     "more": {
+      "id": "rng1b",
+      "say": "An 1899 book finds it in summer from Alaska eastward to Hudson Bay, and on migration over the greater part of North America.",
+      "on": [
+       "food1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "rng2",
+      "say": "It migrates: in winter it lives to the south of its breeding range. Its winter lands are the United States (the southern half), Idaho, Oregon and Washington, and the coastal region of the Mid-Atlantic; and, farther south still, the Caribbean, Central America and the north-west of South America.",
+      "on": [
+       "wp:Distribution_and_habitat/p2/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "rng3",
+      "say": "Wigeons are found in every flyway, and the Pacific Flyway has the most. Key wintering areas there include California’s Central Valley and Puget Sound in Washington. Farther east, large numbers also winter in the Texas Panhandle, on the Gulf Coast of Texas and Louisiana, and in the Caribbean.",
+      "on": [
+       "wp:Distribution_and_habitat/p1/s4",
+       "wp:Distribution_and_habitat/p1/s5",
+       "wp:Distribution_and_habitat/p1/s6"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "conservation",
+   "tiles": [
+    {
+     "status": {
+      "id": "status",
+      "wd": "P141"
+     }
+    },
+    {
+     "line": {
+      "id": "con1",
+      "say": "For 2009 the tally of breeding wigeons in what is called the traditional survey area was an estimated 2.5 million, a level just under the average of 1955–2009.",
+      "on": [
+       "wp:Distribution_and_habitat/p3/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "con2",
+      "say": "In recent decades the wigeons of Canada’s Prairie Pothole Region have become fewer, while those of Alaska’s interior and west coast have become more.",
+      "on": [
+       "wp:Distribution_and_habitat/p3/s2"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "fun",
+   "facts": [
+    {
+     "head": {
+      "id": "ff1",
+      "say": "Wigeons on the water often join coots and divers that are feeding, and are known to snatch bits of the plants that diving water birds bring up to the surface. That is why they are sometimes named “poacher” ducks or “robber” ducks.",
+      "on": [
+       "wp:Behavior/p1/s2"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff2",
+      "say": "It reaches western Europe as a vagrant, rare but regular. Great Britain and Ireland have seen it in significant numbers since 1958 at least.",
+      "on": [
+       "wp:Distribution_and_habitat/p2/s2"
+      ]
+     },
+     "more": {
+      "id": "ff2b",
+      "say": "An 1899 manual of British birds gives it an account of its own, headed “The American Wigeon”.",
+      "on": [
+       "H:s"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff3",
+      "say": "A young wigeon is out of the nest no later than 24 hours after it hatches, and it can feed itself.",
+      "on": [
+       "wp:Breeding/p1/s7",
+       "wp:Breeding/p1/s8"
+      ]
+     },
+     "more": {
+      "id": "ff3b",
+      "say": "Only the female sits on the eggs, and the male has usually left her before that time is over.",
+      "on": [
+       "wp:Breeding/p1/s5",
+       "wp:Breeding/p1/s6"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "names",
+   "tiles": [
+    {
+     "line": {
+      "id": "nam1",
+      "say": "Johann Friedrich Gmelin, a German naturalist, gave it its formal description in 1789. He named it Anas americana and put it in the genus Anas, together with every other duck, goose and swan.",
+      "on": [
+       "wp:Taxonomy/p1/s1",
+       "wp:Taxonomy/p1/s2"
+      ]
+     },
+     "more": {
+      "id": "nam1b",
+      "say": "Today its genus is Mareca, which it shares with three other dabbling ducks and the Eurasian wigeon. The name Mareca goes back to “Marréco”, a Portuguese word for a small duck.",
+      "on": [
+       "wp:Taxonomy/p1/s5",
+       "wp:Taxonomy/p1/s6"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam2",
+      "say": "An 1899 book has Audubon say that it is abundant in winter at New Orleans, much esteemed there for its juicy flesh, and best known by the name “Zinzin”.",
+      "on": [
+       "name1"
+      ]
+     }
+    }
+   ]
+  }
+ ],
+ "candidates": [
+  {
+   "say": "Out of the breeding season the drake wears eclipse plumage and is then more like a hen to look at.",
+   "on": [
+    "wp:Description/p2/s6"
+   ],
+   "why": "the page ran long; the lead keeps the breeding male’s cap and mask"
+  },
+  {
+   "say": "In the United States it often ranks fifth among the ducks that hunters take; four other ducks rank ahead of it.",
+   "on": [
+    "wp:Distribution_and_habitat/p3/s3"
+   ],
+   "why": "the article’s word is “harvested”, which the page cannot explain from its sources; the page ran long"
+  },
+  {
+   "say": "An 1899 book: numerous on the Chesapeake, where it feeds on the Vallisneria as the Canvas-back does.",
+   "on": [
+    "food1"
+   ],
+   "why": "the passage does not say what the Vallisneria or the Canvas-back is, and the page cannot explain them from its sources; the words stand behind “About this map”"
+  },
+  {
+   "say": "An 1899 book: it frequents the rice-fields of the South.",
+   "on": [
+    "habitat2"
+   ],
+   "why": "the words stand in the map’s legend as the book’s; Habitat keeps to two lines of the article"
+  },
+  {
+   "say": "An 1899 book: it wanders to the Bermudas.",
+   "on": [
+    "habitat2"
+   ],
+   "why": "a straggler’s place; the words stand behind “About this map” among the places not drawn"
+  },
+  {
+   "say": "It is the Eurasian wigeon’s opposite number in the New World.",
+   "on": [
+    "wp:lead/p1/s3"
+   ],
+   "why": "says little to a child who does not know the other wigeon; the page ran long"
+  },
+  {
+   "say": "In the United Kingdom the autumn and the winter bring the most sightings.",
+   "on": [
+    "wp:Distribution_and_habitat/p2/s3"
+   ],
+   "why": "the fun fact on the vagrants has one smaller line, and the 1899 manual of British birds is the better one"
+  },
+  {
+   "say": "Gmelin worked from a hand-coloured plate by Daubenton and from Pennant’s account; Pennant had a specimen that came from New York.",
+   "on": [
+    "wp:Taxonomy/p1/s3",
+    "wp:Taxonomy/p1/s4"
+   ],
+   "why": "a list of names and books; not for a child of ten"
+  },
+  {
+   "say": "The genus Mareca dates from 1824 and is the work of the English naturalist Stephens.",
+   "on": [
+    "wp:Taxonomy/p1/s5"
+   ],
+   "why": "Its names keeps Gmelin and where the word Mareca comes from"
+  },
+  {
+   "say": "The species is not divided into subspecies.",
+   "on": [
+    "wp:Taxonomy/p1/s7"
+   ],
+   "why": "needs “subspecies” explained; not for a child of ten"
+  },
+  {
+   "say": "A grown bird moults twice a year, and a young one once more in its first year.",
+   "on": [
+    "wp:Description/p1/s4"
+   ],
+   "why": "the page ran long"
+  },
+  {
+   "say": "From the Eurasian wigeon it differs by a paler head and an underwing that is not all grey; the hen’s head and neck are coloured differently too.",
+   "on": [
+    "wp:Description/p3/s4",
+    "wp:Description/p3/s5",
+    "wp:Description/p3/s6"
+   ],
+   "why": "a comparison with a bird the page does not show"
+  },
+  {
+   "say": "Breeding starts in April or May.",
+   "on": [
+    "wp:Breeding/p1/s1"
+   ],
+   "why": "the page ran long; Nesting has four tiles"
+  },
+  {
+   "say": "A male’s belly is white, and the patch of the wing behind the speculum is grey.",
+   "on": [
+    "wp:Description/p2/s3",
+    "wp:Description/p3/s3"
+   ],
+   "why": "the white belly of both sexes is said; “speculum” would need explaining"
+  },
+  {
+   "say": "An 1899 book heads its account with the name Mareca americana, and J. F. Gmelin’s name in brackets.",
+   "on": [
+    "H:s"
+   ],
+   "why": "the heading is used once, in a fun fact; Its names keeps to three lines"
+  }
+ ],
+ "not_found": [],
+ "doubts": [
+  "The clutch: the article gives 7–9 in its part on breeding and 6–12 in its description; the 1899 book has 7–10. The breeding part’s figure stands on the face with the book’s words under it, and a line says that the article has two counts.",
+  "The nest and water: one sentence of the article has the nest often some way from water, another close to water, under cover; the 1899 book, after Kennicott, has it always on high dry ground and far from water. The line on the nest tells both sentences, the smaller line the book.",
+  "The length: Wikipedia gives 42–59 cm, the 1899 book 19 inches, which is 48.3 cm and lies inside that span. Both stand on one ruler.",
+  "Whose measures the book’s are: the passage in hand reads only “Length 19 in.; wing 10·5 in.”. The data file lists a description of the adult male among the passages that were not kept, so the measures may be a male’s; the passages in hand do not say, and the rows are named for the book alone.",
+  "The book’s “wing” (10·5 inches, 26.7 cm) is not the spread of both wings; the row is named “The wing” and stands beside Wikipedia’s span of the spread wings without a note, since the passage does not say how the wing was measured.",
+  "The egg: the article has 52.9 mm by 37.5 mm on average, the book 2·1 by 1·5 inches (53.3 by 38.1 mm by this site’s reckoning, which the page does not show). The colour is cream in one sentence, creamy white in another and ivory-white in the book.",
+  "The cap: one sentence calls it cream-coloured, the next a white patch, a third (under Taxonomy) a whitish crown and forehead. The lead keeps the first two as the article has them.",
+  "The voice: the article calls the bird noisy and the male’s whistle wheezy; the 1899 book calls the note soft and gentle. Both are shown.",
+  "The status: Wikidata’s Least Concern is of the Red List’s edition 2021.3; the article says the same and names no year. Its sentence stands in the part on distribution.",
+  "The map, the book’s North America: the book finds the bird in North America, in summer from Alaska to Hudson Bay and on migration over the greater part of the continent. The continent is not filled: its “greater part” is no area of the set, and the same book sends the bird to the Bermudas only as a wanderer. Ruling 3 of 7 Dec 2026 (a region of North America named as a whole: Canada and the United States) was weighed and not applied, because I was not sure that “the greater part of that continent” is words of that kind. Canada and Alaska are filled for a sentence of the article instead.",
+  "The map, “the South”: filled as the set’s group of southern states of the United States, by the rule of names (a shorter name of the same land). The book speaks of rice-fields only.",
+  "The map, Mexico: the article does not name Mexico. It lies between lands the article names (the United States and Central America), so ruling 2 of 7 Dec 2026 does not keep it plain, and the set’s Central America holds it.",
+  "The map, the United States: sentences name ten states and Alaska, so the land is filled in those parts and not whole (ruling of 6 Dec 2026), though one sentence gives its southern half as winter range. Idaho, Washington and Oregon are named for breeding and for winter; they are drawn as “Breeds”, for the first sentence that names them.",
+  "The map, not added: the north-west of South America (a part of a continent), the Mid-Atlantic coast, western Europe with Great Britain and Ireland (a vagrant).",
+  "Words the page keeps and cannot explain from its sources: “flyway”, “vagrant”, “Boreal Forest”, “Interior West”, “traditional survey area”.",
+  "Not used from Wikidata: the range map image (no source, and a page reads nothing from a map of someone else’s). The card’s wingspan, 88 cm, lies inside Wikipedia’s span and is not shown; of the card only the nest is shown."
+ ],
+ "status_read": [
+  {
+   "on": "wp:Distribution_and_habitat/p1/s2",
+   "why": "the same status as Wikidata’s (Least Concern); the sentence names no year"
+  }
+ ]
+}

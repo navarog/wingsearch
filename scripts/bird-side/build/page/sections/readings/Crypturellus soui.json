@@ -1,0 +1,765 @@
+{
+ "about": "A second reader’s verdict on every line, note, title and name of a page in sections. Each reading is held to the very words read: “key_sha256” is the SHA-256 of the line, then “ ⟵ ”, then the words it rests on joined by “ ¦ ” (sections.reading_key); the generator makes those words anew from the pinned sources and looks the hash up. “rests_on” names where those words stand. The grounds themselves are not kept (they may be sentences of Wikipedia’s); a reader’s note is kept with any row of five words or more of such a sentence cut short. Written by tools/sections_readings.py.",
+ "readings": [
+  {
+   "bird": "Crypturellus soui",
+   "fact": "lead1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "There are plenty of these birds, yet people rarely catch sight of one.",
+   "key_sha256": "350801961e3904176bba8ffcd10fddd0bcefc6049eccee576ef3b5cb2a137a74",
+   "note": "Matches \"Despite their abundance […].\"",
+   "rests_on": [
+    "wp:Behavior/p1/s2"
+   ]
+  },
+  {
+   "bird": "Crypturellus soui",
+   "fact": "lead2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Out in the field, it is noticed by ear more often than by eye.",
+   "key_sha256": "2d22251c2739bea25a19520a27bb718f603d656e0141306b8856df1805f7006d",
+   "note": "Matches \"In the field […].\"",
+   "rests_on": [
+    "wp:Behavior/p1/s3"
+   ]
+  },
+  {
+   "bird": "Crypturellus soui",
+   "fact": "lead2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It is a shy and secretive bird.",
+   "key_sha256": "b1d173f5a08edf934287ce01405974b9246d93b079bbf639763495d361c93f9f",
+   "note": "\"shy, secretive\" is in the grounds; leaving out \"pair-solitary\" is no fault.",
+   "rests_on": [
+    "wp:Behavior/p1/s1"
+   ]
+  },
+  {
+   "bird": "Crypturellus soui",
+   "fact": "call1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its call is a whistle: a soft whinny that goes down. Males and females both make it.",
+   "key_sha256": "35b51a8a798f0183d9b5ecca45e11dfe35a2f1f72212f5b4be6522196fb83b53",
+   "note": "Matches \"The whistle call […] … produced by both sexes.\"",
+   "rests_on": [
+    "wp:Behavior/p1/s4"
+   ]
+  },
+  {
+   "bird": "Crypturellus soui",
+   "fact": "call1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It also gives a row of single notes that speeds up at the end.",
+   "key_sha256": "86f42ab098e430d536e9cdb99652b6320b27dc9c97da11cb577ec6b12e714f65",
+   "note": "Matches \"also a series […]\".",
+   "rests_on": [
+    "wp:Behavior/p1/s4"
+   ]
+  },
+  {
+   "bird": "Crypturellus soui",
+   "fact": "len",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "How long: about 21.4–24 cm",
+   "key_sha256": "0a860cbc0094f87b6bb72819d4269d8e5a6a41470bd3a60a9e69f9eee48859a1",
+   "note": "\"approximately 21.4 to […] … in overall length\": the hedge is kept as \"about\", and the figure is the overall length.",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Crypturellus soui",
+   "fact": "w-f",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "A female’s weight: 174–238 g",
+   "key_sha256": "428840465c9c5db172c25097f18ecc7830714fbd8f829beca8755cdf369d4ca6",
+   "note": "\"females 174–238 g\": the number, the unit and the span all match.",
+   "rests_on": [
+    "wp:Description/p1/s2"
+   ]
+  },
+  {
+   "bird": "Crypturellus soui",
+   "fact": "w-m",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "A male’s weight: about 207 g",
+   "key_sha256": "4f99b76428268da2a3636c2e2c40171ed917a9da70124d8e0e6c1b51e9d96b85",
+   "note": "\"Males weigh around […]\": the hedge is kept as \"about\".",
+   "rests_on": [
+    "wp:Description/p1/s2"
+   ]
+  },
+  {
+   "bird": "Crypturellus soui",
+   "fact": "sexes1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Of the two, the female is the bigger and heavier bird, by a little.",
+   "key_sha256": "b61a72297051527f4e15c0f2ce94a87406ea4748114130e985ccc7183dc0dd81",
+   "note": "Matches \"Females are slightly […]\"; \"by a little\" keeps \"slightly\".",
+   "rests_on": [
+    "wp:Description/p1/s3"
+   ]
+  },
+  {
+   "bird": "Crypturellus soui",
+   "fact": "sexes1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Usually she is also the more brightly coloured one; males tend to look darker, with less of a reddish tone.",
+   "key_sha256": "4b7e73c8d84f41e0727562bd720548ed0733a30f1e0fa9d1375609ce1dadb768",
+   "note": "Keeps \"usually\" and \"tends to\"; \"less of a reddish tone\" renders \"less rufescent\".",
+   "rests_on": [
+    "wp:Description/p1/s9"
+   ]
+  },
+  {
+   "bird": "Crypturellus soui",
+   "fact": "look1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its feathers are sooty brown with no bars, and shade into grey on the head. The front of the neck is whitish.",
+   "key_sha256": "1ed899601d004cdecba6466399b053f0d70528218dea2b39c72b26fc01a2969d",
+   "note": "The grounds say 'unbarred sooty-brown […]' and 'The foreneck is whitish.'",
+   "rests_on": [
+    "wp:Description/p1/s4",
+    "wp:Description/p1/s5"
+   ]
+  },
+  {
+   "bird": "Crypturellus soui",
+   "fact": "look1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Underneath, male and female are cinnamon buff, she in a lighter shade. Legs may be yellow, olive or grey.",
+   "key_sha256": "7a6f7537e089c670a1839023bc4efab09fd7650d370e0f124984c07da0d90288",
+   "note": "The grounds say 'underside of both […]' and 'legs can be […].'",
+   "rests_on": [
+    "wp:Description/p1/s6",
+    "wp:Description/p1/s7"
+   ]
+  },
+  {
+   "bird": "Crypturellus soui",
+   "fact": "hab1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "It lives in tropical lowland forest, evergreen forest, forest along river banks and regrown (secondary) forest, and in lowland shrubland too.",
+   "key_sha256": "3bad206a9f01842e5f89d007849408a5ba491843f0837fe19e576d3fe3295af7",
+   "note": "The source has 'lowland evergreen forest', but the line says only 'evergreen forest'. Dropping 'lowland' widens the claim. The other habitats match.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s1"
+   ]
+  },
+  {
+   "bird": "Crypturellus soui",
+   "fact": "hab2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It lives at heights of up to 2,000 m.",
+   "key_sha256": "7b9fd65819767dfa370b6564bf4f4c41d40cd1e7e134cbfee75efab37b33c3e0",
+   "note": "The source gives these habitats 'up to an […]', and the line keeps 'up to'.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s1"
+   ]
+  },
+  {
+   "bird": "Crypturellus soui",
+   "fact": "food1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It eats seeds and berries, and some insects as well.",
+   "key_sha256": "7e17b1ab7642ef8aa1300e786e996ddb1195df0767a665f3e066c654cf849a1c",
+   "note": "The ground says 'They eat seeds […]', and the line keeps the hedge 'some'.",
+   "rests_on": [
+    "wp:Behavior/p1/s5"
+   ]
+  },
+  {
+   "bird": "Crypturellus soui",
+   "fact": "clutch",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Eggs in a clutch: usually 2 eggs",
+   "key_sha256": "5d266ea92a8eb931d51360e61dbe5ac72820002e66b1844364c36cb9df031393",
+   "note": "The source says 'The clutch is […]', which the line gives as 'usually 2 eggs'.",
+   "rests_on": [
+    "wp:Breeding/p1/s5"
+   ]
+  },
+  {
+   "bird": "Crypturellus soui",
+   "fact": "nest1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "The nest is only a small dip in the forest floor, by the foot of a tree or under thick brush. Sometimes a few leaves line it.",
+   "key_sha256": "0e1b6935abacd4479486e10208565c0ddf54727f99d3967c07ca4ea4a4183899",
+   "note": "The source says 'a small depression […]'. The word 'only' is the line's own. The source's wording leaves it unclear whether 'at the base […]' describes where the nest is or where the leaves are, but the line states it firmly as the nest's place.",
+   "rests_on": [
+    "wp:Breeding/p1/s2"
+   ]
+  },
+  {
+   "bird": "Crypturellus soui",
+   "fact": "nest1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The birds breed between May and October.",
+   "key_sha256": "6ca626088d52510285e0da1f722fbea45ab1165509438321fbebd78aea16db8d",
+   "note": "The ground says 'The breeding season ... ranges from May […].'",
+   "rests_on": [
+    "wp:Breeding/p1/s1"
+   ]
+  },
+  {
+   "bird": "Crypturellus soui",
+   "fact": "eggs1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The eggs are glossy and dark purple. They are oval, without the pointed end and the blunt end that eggs usually have.",
+   "key_sha256": "50893597ee92fe168844cca43c17777f62c9bdefb3e24dc68a9c1c330de6732c",
+   "note": "The grounds say 'glossy dark-purple eggs' and 'oval in shape […]'. Another ground calls the colour 'purple drab', but 'dark purple' is carried by the first sentence.",
+   "rests_on": [
+    "wp:Breeding/p1/s5",
+    "wp:Breeding/p1/s6",
+    "wp:Breeding/p1/s7"
+   ]
+  },
+  {
+   "bird": "Crypturellus soui",
+   "fact": "eggs1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An egg measures about 43.1 mm by 32.4 mm.",
+   "key_sha256": "5a27d84b477e2fe0107da52504ee09db8414ec71f805578a819f414ef18ce6e6",
+   "note": "The ground says 'about 43.1 mm […]', and the line keeps both the figures and 'about'.",
+   "rests_on": [
+    "wp:Breeding/p1/s6"
+   ]
+  },
+  {
+   "bird": "Crypturellus soui",
+   "fact": "young1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The female does the courting. Sitting on the eggs is the male’s work, and he alone cares for the young.",
+   "key_sha256": "242c4921b8ad0f809cb21b41dd199710160c9ff18183bd9ab8fd8fa0dd1f4c38",
+   "note": "The grounds say \"The female performs […]\" and \"The young are […]\". The line says only this.",
+   "rests_on": [
+    "wp:Breeding/p1/s3",
+    "wp:Breeding/p1/s8"
+   ]
+  },
+  {
+   "bird": "Crypturellus soui",
+   "fact": "young1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A bird lays its first eggs at one year old.",
+   "key_sha256": "04d4d3b47dd75fdba28370db709145b90510e25f8e6bdc9e004af189dc004513",
+   "note": "The ground says \"Egg laying begins […]\". The line restates it.",
+   "rests_on": [
+    "wp:Breeding/p1/s12"
+   ]
+  },
+  {
+   "bird": "Crypturellus soui",
+   "fact": "beh1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It is able to fly, but it runs instead unless it has to take wing.",
+   "key_sha256": "548f0e9ea0702b53fc37255307dac152faa1c3649afbaefeb33286e157c75bbd",
+   "note": "The ground says \"They can fly […]\". The line matches it.",
+   "rests_on": [
+    "wp:Behavior/p1/s6"
+   ]
+  },
+  {
+   "bird": "Crypturellus soui",
+   "fact": "beh2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It is highly territorial. A bird that comes onto its ground is attacked, unless it is its mate.",
+   "key_sha256": "23116fe7bedc3dbf66a518cbbeceb3c5bc9dd6c5cf42f944f10f1d192fd10776",
+   "note": "The ground says \"highly territorial and […]\". The line matches it.",
+   "rests_on": [
+    "wp:Behavior/p1/s7"
+   ]
+  },
+  {
+   "bird": "Crypturellus soui",
+   "fact": "beh3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wikidata lists it as a bird of the day (diurnal).",
+   "key_sha256": "6abcbeb13dff93c6412e2af3f32cc628ac48194dd3a8bf3c72ebe07fce7f177e",
+   "note": "Wikidata's item states \"diel cycle: diurnality\", and the line attributes this to Wikidata. The odd cited source (a kiwi genome paper) does not change what Wikidata says.",
+   "rests_on": [
+    "wd:P9566"
+   ]
+  },
+  {
+   "bird": "Crypturellus soui",
+   "fact": "which",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Central America and South America are filled whole, with every land in them, though the sentence gives only the two names. Of Trinidad and Tobago, only the island of Trinidad is filled.",
+   "key_sha256": "eba8f1f0a8748e7d4c8aad551557d4cb105eaa0e7519fc92803fe96ef6ed7ac5",
+   "note": "The legend fills \"Central America, South America\" for the words \"Central and South America\" and fills \"Trinidad (main part)\" for \"Trinidad\". The line describes this correctly.",
+   "rests_on": [
+    "wp:lead/p1/s2"
+   ]
+  },
+  {
+   "bird": "Crypturellus soui",
+   "fact": "rng1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its home is Central America and South America. It also lives on Trinidad, an island of the Caribbean.",
+   "key_sha256": "226da94a1536d12f980b99139202f88e2caef52b8633f39267508fcdb1753f91",
+   "note": "The ground says \"found in Central […]\". The line says the same.",
+   "rests_on": [
+    "wp:lead/p1/s2"
+   ]
+  },
+  {
+   "bird": "Crypturellus soui",
+   "fact": "rng2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It does not migrate: it is a resident that breeds where it lives.",
+   "key_sha256": "d9ce307ddf960fd353cdd0ad947142b8fb386eecdcd67ab6e62b3d919af14f19",
+   "note": "\"It is a […]\" carries both \"does not migrate\" and \"breeds where it lives\". The line drops the habitats, which is allowed.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s1"
+   ]
+  },
+  {
+   "bird": "Crypturellus soui",
+   "fact": "con1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It gets by fairly well where forest has been cleared, and on plantations or farmland.",
+   "key_sha256": "692ac5cf03bdaf24f4c98417ce687b4a9b1307966ccb2401aa3a3005b5d8bc5a",
+   "note": "The ground says \"fairly successful utilizing […]\". The line keeps the hedge \"fairly\".",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s2"
+   ]
+  },
+  {
+   "bird": "Crypturellus soui",
+   "fact": "ff1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It looks like a quail or a grouse, yet it is no close relative of those birds.",
+   "key_sha256": "bcf6c948122c1bb30fe91b0f76b1662798ba5b45a7a9215b04381c7d107f25be",
+   "note": "The ground says it \"looks similar to... quail and grouse... it is not […]\". The line matches it and only leaves out Galliformes.",
+   "rests_on": [
+    "wp:Taxonomy/p2/s6"
+   ]
+  },
+  {
+   "bird": "Crypturellus soui",
+   "fact": "ff2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "One study found a male that sat on his nest for as long as 14 days without leaving it.",
+   "key_sha256": "3ca73c0ec58e4235c1f4739b3601a6e6647b054163b3047688e29b634c3d5147",
+   "note": "\"up to 14 […]\" carries \"as long as 14 days\" for a male, with the hedge kept.",
+   "rests_on": [
+    "wp:Breeding/p1/s4"
+   ]
+  },
+  {
+   "bird": "Crypturellus soui",
+   "fact": "ff3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A chick is able to run almost from the moment it hatches. On its first day it starts pecking at the ground.",
+   "key_sha256": "58167305c8dfe400e15d2b7a9edd6dd01f87f3fc6aa48385fb8f08086473a7e5",
+   "note": "\"They can run […]\" say the same, with \"almost\" kept.",
+   "rests_on": [
+    "wp:Breeding/p1/s10",
+    "wp:Breeding/p1/s9"
+   ]
+  },
+  {
+   "bird": "Crypturellus soui",
+   "fact": "ff3b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "By week 3 to 4 it can fly fully.",
+   "key_sha256": "afaae38e42fdf068a6480e587512cf70e85454225fc6785f065c73df5d565cce",
+   "note": "\"By weeks 3 […]\" says the same.",
+   "rests_on": [
+    "wp:Breeding/p1/s11"
+   ]
+  },
+  {
+   "bird": "Crypturellus soui",
+   "fact": "nam1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The word soui copies the bird’s own sound. It comes from the name the bird had in the local language of Cayenne.",
+   "key_sha256": "1e745cb3d4584ddac3284bcfc17e10648fe74aa5a722edc45aa483a35c7df4fa",
+   "note": "\"from the onomatopoeic name ... used in the […]\" carries both sentences.",
+   "rests_on": [
+    "wp:Taxonomy/p1/s5"
+   ]
+  },
+  {
+   "bird": "Crypturellus soui",
+   "fact": "nam1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Cayenne lies in French Guiana, and is the bird’s “type locality”: the place its first description is tied to.",
+   "key_sha256": "28cda8d309208067eb41bbfa535886f272f9abfe2b27e66c889d31970e6a0659",
+   "note": "\"The type locality […].\" The gloss of \"type locality\" only explains the term and adds no claim about the bird.",
+   "rests_on": [
+    "wp:Taxonomy/p1/s4"
+   ]
+  },
+  {
+   "bird": "Crypturellus soui",
+   "fact": "nam2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Johann Hermann, a French naturalist, described it formally in 1783 and named it Tinamus soui.",
+   "key_sha256": "ff7de6eb592f410334cc0d1ef275ff529a37c04b9171d9f5e288c1f0fa74a47b",
+   "note": "\"formally described in […]\" matches.",
+   "rests_on": [
+    "wp:Taxonomy/p1/s1"
+   ]
+  },
+  {
+   "bird": "Crypturellus soui",
+   "fact": "nam2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "He worked from “Le Souï”, a bird the Comte de Buffon had described in 1778.",
+   "key_sha256": "81d878adc4899c7e32ef780948dab0f77731c313c7d74dd3b57f7a6b7750cbae",
+   "note": "\"Hermann based his […] Comte de Buffon\" matches. Dropping \"polymath\" is an omission, not a fault.",
+   "rests_on": [
+    "wp:Taxonomy/p1/s2"
+   ]
+  },
+  {
+   "bird": "Crypturellus soui",
+   "fact": "nam3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Crypturellus joins two Ancient Greek words, for “hidden” and for “tail”, to an ending that makes things small: “small hidden tail”.",
+   "key_sha256": "c09d2419cf6350b94caa859bec97eebad53b15080f1af91f5441a01ebeacbda1",
+   "note": "κρυπτός \"hidden\", οὐρά \"tail\" and the diminutive \"-ellus\" giving \"small hidden tail\" all stand in the grounds.",
+   "rests_on": [
+    "wp:Taxonomy/p2/s4",
+    "wp:Taxonomy/p2/s5"
+   ]
+  },
+  {
+   "bird": "Crypturellus soui",
+   "fact": "nam3b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Male and female alike have almost no tail.",
+   "key_sha256": "48278824882070373376c748d63867f5976d657e8798ac785240f87ab98cfaef",
+   "note": "\"Both male and […]\" matches.",
+   "rests_on": [
+    "wp:Description/p1/s8"
+   ]
+  },
+  {
+   "bird": "Crypturellus soui",
+   "fact": "kin1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Tinamous belong to a group of birds that also holds the flightless ostriches and emus. Tinamous themselves can fly, though in general not strongly.",
+   "key_sha256": "0d0fa70da1462a9488d8927e889bb13df9875c72ef4a9525aec27d3fba7a77b4",
+   "note": "The grounds say palaeognaths are \"a group that […]\" and that \"tinamous can fly […]\"; the line keeps \"in general\".",
+   "rests_on": [
+    "wp:Taxonomy/p2/s2",
+    "wp:Taxonomy/p2/s3"
+   ]
+  },
+  {
+   "bird": "Crypturellus soui",
+   "fact": "kin1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "This is one of 21 species of its genus, and has fourteen subspecies of its own, which differ in the colours of their plumage.",
+   "key_sha256": "43be9bbc17c0ada52161d3af8c6a8a6f4be306c2540c505cca013c8b262b35d4",
+   "note": "\"now one of […]\", \"Fourteen subspecies are recognised\" and \"They differ in […]\" carry the line whole.",
+   "rests_on": [
+    "wp:Taxonomy/p2/s1",
+    "wp:Subspecies/p1/s1",
+    "wp:Subspecies/p1/s2"
+   ]
+  },
+  {
+   "bird": "Crypturellus soui",
+   "fact": "nf-span",
+   "kind": "none",
+   "round": "601",
+   "verdict": "true",
+   "line": "Looked for, and not found: a wingspan. Read for it: Wikipedia, “Little tinamou”, the revision of 6 November 2026: no sentence gives one. Wikidata, item Q609761: no wingspan among its statements.",
+   "key_sha256": "1342abbc1ae5980a701d81ddb86513ad42e73dcbdcc110d7a84a95b22d8eb36d",
+   "note": "No sentence, list, table, caption or box row of the article gives a wingspan. Wikidata has no P2050 statement; it gives only mass, litter size, incubation, status, range map and diel cycle."
+  },
+  {
+   "bird": "Crypturellus soui",
+   "fact": "nf-threats",
+   "kind": "none",
+   "round": "601",
+   "verdict": "true",
+   "line": "Looked for, and not found: a threat to the bird, or whether its numbers rise or fall. Read for it: Wikipedia, “Little tinamou”, the revision of 6 November 2026: its part on conservation is one sentence, which gives the status and the size of the range; no sentence names a threat or says how the numbers change.",
+   "key_sha256": "25994b53ddb70806219560cf485836a5a5a85823d6fed5cd765de1676595a7af",
+   "note": "The Conservation section is the one sentence \"The IUCN list […]\". No part of the article names a threat or a trend; \"Despite their abundance\" says nothing of change."
+  },
+  {
+   "bird": "Crypturellus soui",
+   "fact": "note-1",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "A beetle stands for insects; of those the bird eats some, the article says.",
+   "key_sha256": "7d8deec59d7b234c3de33d04f46e9d48eaf057183fa13251085147eb41ebe6d8",
+   "note": "\"They eat seeds […]\" carries \"some\". The scarab picture is marked a stand-in, which the note's \"stands for\" admits.",
+   "rests_on": [
+    "wp:Behavior/p1/s5",
+    "wp:Behavior/p1/s5",
+    "wp:Behavior/p1/s5"
+   ]
+  },
+  {
+   "bird": "Crypturellus soui",
+   "fact": "note-2",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "Filled only for one sentence of Wikipedia’s. It names Central America, South America and Trinidad and no smaller part of them, so the two big lands are filled whole. Every land the lines below name is filled.",
+   "key_sha256": "ffbfd3ce97899b4e417abf6a6e161e6b63f2c425362f5028363c76e383b33228",
+   "note": "The one sentence \"It is found […]\" names no smaller part of those lands. The map's Lives list (Central America, South America, Trinidad (main part)) covers every land the lines name.",
+   "rests_on": [
+    "wp:lead/p1/s2",
+    "wp:lead/p1/s2",
+    "wp:lead/p1/s2",
+    "wp:Distribution_and_habitat/p1/s1"
+   ]
+  },
+  {
+   "bird": "Crypturellus soui",
+   "fact": "map-1",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the areas “Central America” and “South America” are filled and listed under “Lives”, for these words of Wikipedia’s: “Central and South America”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "0a34b89408cff759cb9c6da885111038a6675c354c31824627caaaeb77f242a1",
+   "note": "\"It is found […]\" names both lands as places of the bird, without a hedge.",
+   "rests_on": [
+    "wp:lead/p1/s2"
+   ]
+  },
+  {
+   "bird": "Crypturellus soui",
+   "fact": "map-2",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Trinidad (main part)” is filled and listed under “Lives”, for these words of Wikipedia’s: “Trinidad”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "b0a3d02e88bbba386ca8a271d98996509f6a8f781b48d3b786bec8ffbe5529d5",
+   "note": "\"as well as […]\" names Trinidad as a place where the bird is found, without a hedge.",
+   "rests_on": [
+    "wp:lead/p1/s2"
+   ]
+  },
+  {
+   "bird": "Crypturellus soui",
+   "fact": "status-read-1",
+   "kind": "status",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wikidata gives this bird the Red List status “least concern” (from the Red List’s edition of 2021). The sentence of Wikipedia’s given as the ground states no other Red List status of the bird, and no newer year for its Red List status: the page need not show it beside Wikidata’s.",
+   "key_sha256": "d14e3a5fcbce4ec981d97d8f1942675cf79d57e9cb40746851084e56acd13e4a",
+   "note": "The sentence states only \"Least Concern\" and gives no year, so it states neither another Red List status nor a newer one than Wikidata's 2021.",
+   "rests_on": [
+    "wp:Conservation/p1/s1"
+   ]
+  },
+  {
+   "bird": "Crypturellus soui",
+   "fact": "label-1",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Heard, seldom seen",
+   "key_sha256": "d0c332e590224a0b88f431d1b5b5f4ecfccc8619fca536e90c592e53b45e46db",
+   "note": "\"Despite their abundance […]\" and \"detected by sound […]\" carry \"Heard, seldom seen\".",
+   "rests_on": [
+    "wp:Behavior/p1/s2",
+    "wp:Behavior/p1/s3",
+    "wp:Behavior/p1/s1",
+    "wp:Behavior/p1/s4",
+    "wp:Behavior/p1/s4"
+   ]
+  },
+  {
+   "bird": "Crypturellus soui",
+   "fact": "label-2",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Size and look",
+   "key_sha256": "aa4f632537c44929b314100ab109d593a8c1a3e003bb54ff8777551468afb82e",
+   "note": "The part holds the length, the weights and the plumage and leg colours from the Description sentences, so \"Size and look\" claims nothing more than stands under it.",
+   "rests_on": [
+    "wp:Description/p1/s1",
+    "wp:Description/p1/s2",
+    "wp:Description/p1/s2",
+    "wp:Description/p1/s3",
+    "wp:Description/p1/s9",
+    "wp:Description/p1/s4",
+    "wp:Description/p1/s5",
+    "wp:Description/p1/s6",
+    "wp:Description/p1/s7"
+   ]
+  },
+  {
+   "bird": "Crypturellus soui",
+   "fact": "label-3",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "As many as three have been seen.",
+   "key_sha256": "88c1cb3db8964c2f2fd911daa13fd750a03bb5ec712d6df16dd1d8e4236753ae",
+   "note": "The source says the clutch is […]\" eggs and adds \"(up to three […])\". \"As many as three have been seen\" keeps that sense and that limit.",
+   "rests_on": [
+    "wp:Breeding/p1/s5"
+   ]
+  },
+  {
+   "bird": "Crypturellus soui",
+   "fact": "label-4",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Weight at birth",
+   "key_sha256": "2c47efab0ca08eff7b186832442a0156f982373bb69756590245f581f5b80a49",
+   "note": "Wikidata gives \"mass: 20 gram\" with the role \"birth weight\", so the name \"Weight at birth\" is what stands under it.",
+   "rests_on": [
+    "wd:P2067:1"
+   ]
+  },
+  {
+   "bird": "Crypturellus soui",
+   "fact": "label-5",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the game card, the nest is:",
+   "key_sha256": "19f3a8ba3a7a2b020a456259400214430df6aa798abd50db80fc9d96e3c66471",
+   "note": "The game card prints \"nest: ground\", and the lead-in claims nothing more than that.",
+   "rests_on": [
+    "card:nest"
+   ]
+  },
+  {
+   "bird": "Crypturellus soui",
+   "fact": "label-6",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its names and kin",
+   "key_sha256": "42f393a144aadfb8e1228ffdffdb6b271cdbad512b0e09d272c8c7718b650455",
+   "note": "Under the title stand the meanings of the names soui and Crypturellus and the type locality, which are its names. The family Tinamidae, the palaeognaths, the 21 species of the genus and the fourteen subspecies are its kin. The title claims nothing beyond these.",
+   "rests_on": [
+    "wp:Taxonomy/p1/s5",
+    "wp:Taxonomy/p1/s4",
+    "wp:Taxonomy/p1/s1",
+    "wp:Taxonomy/p1/s2",
+    "wp:Taxonomy/p2/s4",
+    "wp:Taxonomy/p2/s5",
+    "wp:Description/p1/s8",
+    "wp:Taxonomy/p2/s2",
+    "wp:Taxonomy/p2/s3",
+    "wp:Taxonomy/p2/s1",
+    "wp:Subspecies/p1/s1",
+    "wp:Subspecies/p1/s2"
+   ]
+  },
+  {
+   "bird": "Crypturellus soui",
+   "fact": "hab1",
+   "kind": "say",
+   "round": "602",
+   "verdict": "true",
+   "line": "It lives in tropical lowland forest, lowland evergreen forest, forest along river banks and regrown (secondary) forest, and in lowland shrubland too.",
+   "key_sha256": "6c6c2156e7ce91f90a35f4d6bd0e58010c38cfd93039c5fefa5ba5392a474eae",
+   "note": "The grounds name 'tropical lowland forests […]'. The line gives all five and only leaves out the altitude and 'resident breeder', which is allowed.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s1"
+   ]
+  },
+  {
+   "bird": "Crypturellus soui",
+   "fact": "nest1",
+   "kind": "say",
+   "round": "602",
+   "verdict": "true",
+   "line": "The nest is a small dip in the floor of the forest. Now and then a few leaves line it, at a tree’s foot or in thick brush.",
+   "key_sha256": "9414d5479894cf1881f106398939e6fcd5a0912a54aaad792d6c56793d2d3b36",
+   "note": "The grounds say 'eggs are laid […]'. 'Now and then' keeps the hedge 'sometimes', and the line places the dip at a tree's foot or in brush just as the grounds do.",
+   "rests_on": [
+    "wp:Breeding/p1/s2"
+   ]
+  }
+ ]
+}

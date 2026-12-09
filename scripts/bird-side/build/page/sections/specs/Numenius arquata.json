@@ -1,0 +1,871 @@
+{
+ "bird": "Numenius arquata",
+ "slug": "eurasian-curlew",
+ "name": "Eurasian Curlew",
+ "sources": {
+  "wikipedia": "Eurasian_curlew",
+  "wikidata": "Q18854"
+ },
+ "why": [
+  "The lead is the bill: the article has it very long and curved, the scientific names of the bird are both taken from its shape, and the adult female carries the longest. The page has no picture, so the lead ends with a ruler: the bird’s length, by the article and by the 1899 book, against its spread wings.",
+  "The book is a manual of British birds, and most of what it gives is where the bird is found, county by county and land by land: the map takes the most room, and the one habitat line stands with it under “Where it lives”. Numbers are drawn where the sources have them: Wikidata’s weights of a male and a female, and the falls in numbers from 1996 to 2016."
+ ],
+ "parts": [
+  {
+   "part": "lead",
+   "title": "The long curved bill",
+   "tiles": [
+    {
+     "line": {
+      "id": "lead1",
+      "say": "Its bill is very long and curved. Within its range it is the largest of the wading birds.",
+      "on": [
+       "wp:Description/p1/s3",
+       "wp:Description/p1/s1"
+      ]
+     },
+     "big": true
+    },
+    {
+     "line": {
+      "id": "lead3",
+      "say": "Male and female look the same, but the adult female has the longest bill. An 1899 book calls her the larger bird, too.",
+      "on": [
+       "wp:Description/p1/s4",
+       "size2"
+      ]
+     }
+    },
+    {
+     "ruler": {
+      "rows": [
+       {
+        "label": "How long",
+        "stat": {
+         "id": "len",
+         "fig": "50–60",
+         "unit": "cm",
+         "as": "50–60 cm",
+         "on": [
+          "wp:Description/p1/s2"
+         ]
+        }
+       },
+       {
+        "label": "Length in an 1899 book",
+        "stat": {
+         "id": "len-book",
+         "number": "number1"
+        },
+        "other": true
+       },
+       {
+        "label": "Wings spread",
+        "stat": {
+         "id": "span",
+         "fig": "89–106",
+         "unit": "cm",
+         "as": "89–106 cm",
+         "on": [
+          "wp:Description/p1/s2"
+         ]
+        },
+        "kind": "span"
+       }
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "size",
+   "title": "Size and look",
+   "tiles": [
+    {
+     "ruler": {
+      "rows": [
+       {
+        "label": "How heavy",
+        "stat": {
+         "id": "weight",
+         "fig": "410–1,360",
+         "unit": "g",
+         "as": "410–1,360 g",
+         "on": [
+          "wp:Description/p1/s2"
+         ]
+        }
+       },
+       {
+        "label": "An adult male, by Wikidata",
+        "stat": {
+         "id": "w-m",
+         "wd": "P2067:2"
+        }
+       },
+       {
+        "label": "An adult female, by Wikidata",
+        "stat": {
+         "id": "w-f",
+         "wd": "P2067:3"
+        },
+        "other": true
+       }
+      ]
+     }
+    },
+    {
+     "figs": [
+      {
+       "kicker": "Measured in an 1899 book",
+       "stat": {
+        "id": "meas",
+        "quote": "size1"
+       }
+      }
+     ]
+    },
+    {
+     "line": {
+      "id": "look1",
+      "say": "Its feathers are mainly greyish brown. The back is white and the legs are greyish blue.",
+      "on": [
+       "wp:Description/p1/s3"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "food",
+   "tiles": [
+    {
+     "tiles": [
+      {
+       "icon": "lorc/blackcurrant",
+       "word": {
+        "id": "eat1",
+        "word": "food1",
+        "from": "berries",
+        "to": "berries"
+       }
+      },
+      {
+       "icon": "delapouite/flying-beetle",
+       "word": {
+        "id": "eat2",
+        "word": "food1",
+        "from": "insects",
+        "to": "insects"
+       }
+      },
+      {
+       "icon": "lorc/crab",
+       "word": {
+        "id": "eat3",
+        "wpw": "wp:Food_and_feeding/p1/s1",
+        "from": "small crabs"
+       }
+      }
+     ],
+     "tiles_note": "A beetle stands for “insects”. “Berries” and “insects” are an 1899 book’s words; “small crabs” is Wikipedia’s."
+    },
+    {
+     "line": {
+      "id": "feed1",
+      "say": "It probes soft mud to find small invertebrates: animals without a backbone. Given the chance, it also takes earthworms and small crabs from the surface.",
+      "on": [
+       "wp:Food_and_feeding/p1/s1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "nesting",
+   "tiles": [
+    {
+     "figs": [
+      {
+       "kicker": "Eggs in a clutch",
+       "stat": {
+        "id": "clutch",
+        "fig": "4",
+        "unit": "eggs",
+        "as": "four eggs",
+        "on": [
+         "wp:Breeding/p1/s2"
+        ]
+       }
+      },
+      {
+       "kicker": "Weeks the eggs are sat on",
+       "stat": {
+        "id": "incub",
+        "fig": "4",
+        "unit": "weeks",
+        "as": "four weeks",
+        "on": [
+         "wp:Breeding/p1/s2"
+        ]
+       }
+      }
+     ]
+    },
+    {
+     "line": {
+      "id": "eggs1",
+      "say": "The eggs are laid in April or in May. Both adults sit on them until they start to hatch.",
+      "on": [
+       "wp:Breeding/p1/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nestw",
+      "say": "Its nest is nothing but a scrape, left bare, in a meadow or a place like one.",
+      "on": [
+       "wp:Breeding/p1/s1"
+      ]
+     },
+     "more": {
+      "id": "nestb",
+      "say": "An 1899 book: the shallow nest is on bare ground, in grass-pasture, or among bog-myrtle and heather; the 4 large, pear-shaped eggs are olive-green, blotched with brown.",
+      "on": [
+       "nest2"
+      ]
+     }
+    },
+    {
+     "card": {
+      "id": "card-nest",
+      "card": "nest"
+     },
+     "label": "On the game card, the nest is:"
+    }
+   ]
+  },
+  {
+   "part": "behaviour",
+   "title": "Behaviour and voice",
+   "tiles": [
+    {
+     "line": {
+      "id": "beh1b",
+      "say": "An 1899 book calls it remarkably wary: it seems to take pleasure in alarming every living creature that hears its shrill “cour-lie”.",
+      "on": [
+       "voice1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "call1",
+      "say": "Loud and familiar, its call sounds like “curloo-oo”.",
+      "on": [
+       "wp:Description/p1/s7"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "beh2",
+      "say": "Except in the breeding season, curlews are highly gregarious birds: they keep in company.",
+      "on": [
+       "wp:Behaviour_and_ecology/p1/s2"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "range",
+   "title": "Where it lives",
+   "map": {
+    "fills": [
+     {
+      "area": [
+       "su-WLS",
+       "IMN"
+      ],
+      "kind": "breeds",
+      "word": {
+       "id": "map1",
+       "word": "range1",
+       "from": "freely in Wales",
+       "to": "(including the Isle of Man)"
+      },
+      "why": {
+       "id": "map1w",
+       "quote": "range1",
+       "from": "The Curlew still breeds",
+       "to": "The Curlew still breeds"
+      }
+     },
+     {
+      "area": "su-SCT",
+      "kind": "lives",
+      "word": {
+       "id": "map2",
+       "word": "nest1",
+       "from": "generally distributed over the mainland of Scotland",
+       "to": "generally distributed over the mainland of Scotland"
+      }
+     },
+     {
+      "area": "IRL",
+      "kind": "all-year",
+      "word": {
+       "id": "map3",
+       "word": "range5",
+       "from": "In Ireland it is common throughout the year",
+       "to": "In Ireland it is common throughout the year"
+      }
+     },
+     {
+      "area": [
+       "su-NOR",
+       "SWE",
+       "su-RUE",
+       "POL",
+       "DEU",
+       "su-DNK",
+       "su-NLD"
+      ],
+      "kind": "breeds",
+      "word": {
+       "id": "map4",
+       "word": "range2",
+       "from": "it breeds more or less plentifully in Scandinavia",
+       "to": "Holland and Flanders"
+      },
+      "why": {
+       "id": "map4w",
+       "say": "the book has the bird where “it breeds more or less plentifully”; and a ruling of the map’s owner (7 Dec 2026): for a book’s “Scandinavia” the main part of Norway and Sweden are filled, each whole. Russia is drawn as its part in Europe, for the book speaks of Asia by itself",
+       "on": [
+        "range2",
+        "habitat1"
+       ]
+      }
+     },
+     {
+      "area": "sub-southern-europe",
+      "kind": "lives",
+      "word": {
+       "id": "map6",
+       "word": "habits1",
+       "from": "well known on passage",
+       "to": "the Canaries and Azores"
+      }
+     },
+     {
+      "area": "MDG",
+      "kind": "lives",
+      "word": {
+       "id": "map8",
+       "word": "habits1",
+       "from": "visits Madagascar",
+       "to": "visits Madagascar"
+      }
+     }
+    ],
+    "not_drawn": [
+     {
+      "word": {
+       "id": "nd1",
+       "word": "range1",
+       "from": "the moors of Cornwall",
+       "to": "Dorset, Wilts and Hants"
+      },
+      "why": "counties of England; the map’s set has no area for a county"
+     },
+     {
+      "word": {
+       "id": "nd2",
+       "word": "range1",
+       "from": "as far as the Border",
+       "to": "Thorne Waste in South Yorkshire"
+      },
+      "why": "a limit (“as far as”), then a heath in a county of England; the map’s set has no area for either"
+     },
+     {
+      "word": {
+       "id": "nd7",
+       "word": "nest1",
+       "from": "as well as in the Orkneys and Shetlands",
+       "to": "in autumn and winter"
+      },
+      "why": "island groups of Scotland; the map’s set has no area for them"
+     },
+     {
+      "word": {
+       "id": "nd3",
+       "word": "range2",
+       "from": "only a straggler to the Færoes",
+       "to": "almost unknown in Iceland"
+      },
+      "why": "the book calls the bird only a straggler in the one and almost unknown in the other"
+     },
+     {
+      "word": {
+       "id": "nd4",
+       "word": "range2",
+       "from": "some of the wastes of Brittany",
+       "to": "some of the wastes of Brittany"
+      },
+      "why": "a district of France; the map’s set has no area of that name"
+     },
+     {
+      "word": {
+       "id": "nd9",
+       "word": "range2",
+       "from": "Flanders",
+       "to": "Flanders"
+      },
+      "why": "the book does not say which land of today its Flanders is"
+     },
+     {
+      "word": {
+       "id": "nd5",
+       "word": "habits1",
+       "from": "Immense flights cross Heligoland on migration",
+       "to": "Immense flights cross Heligoland on migration"
+      },
+      "why": "the book says only that flights cross it on migration"
+     },
+     {
+      "word": {
+       "id": "nd8",
+       "word": "habits1",
+       "from": "it winters in Africa",
+       "to": "Damara-land and Natal"
+      },
+      "why": "the continent is named only between two ends (“from … to”), and Africa whole would be more than the book says"
+     },
+     {
+      "word": {
+       "id": "nd6",
+       "word": "habitat1",
+       "from": "the birds found between the Caspian and Lake Baikal",
+       "to": "the Indian region in winter"
+      },
+      "why": "a stretch of Asia between a sea and a lake, and a region, not a land; the map’s set has no area of either name"
+     }
+    ]
+   },
+   "which": {
+    "id": "which",
+    "say": "Each area is filled whole, though the book often means less, as in Scotland and Germany. Denmark and Holland are drawn as their main parts. Of “Central and Southern Europe” only Southern Europe is filled.",
+    "on": [
+     "range1",
+     "nest1",
+     "range5",
+     "range2",
+     "habits1",
+     "habitat1"
+    ]
+   },
+   "map_wikipedia": [
+    {
+     "area": "GBR",
+     "kind": "all-year",
+     "rule": "named",
+     "word": {
+      "id": "mapw1",
+      "wpw": "wp:Distribution_and_habitat/p1/s3",
+      "from": "United Kingdom"
+     }
+    }
+   ],
+   "map_note": {
+    "text": "Filled from a book of 1899; the United Kingdom is added for a sentence of Wikipedia’s, and inside it Scotland and Wales keep the book’s words. Southern Europe is filled for birds on passage, and Flanders, one of the book’s breeding lands, is not drawn. Of Africa, where the second line below has the bird in winter, only Madagascar is filled. Asia, named in the first two lines below, is not drawn.",
+    "of": [
+     "map1",
+     "map2",
+     "map3",
+     "map4",
+     "map6",
+     "map8",
+     "mapw1",
+     "rng1",
+     "rng2"
+    ]
+   },
+   "tiles": [
+    {
+     "line": {
+      "id": "rng1",
+      "say": "It breeds across Europe and Asia, in their temperate parts, and is among the most widespread curlews.",
+      "on": [
+       "wp:lead/p1/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "rng2",
+      "say": "Over most of this range it migrates, to winter in Africa, southern Europe or southern Asia. In milder places, such as Ireland, the United Kingdom and the coasts of Europe next to them, it stays all year.",
+      "on": [
+       "wp:Distribution_and_habitat/p1/s1",
+       "wp:Distribution_and_habitat/p1/s3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "hab1",
+      "say": "An 1899 book finds it all year where the falling tide bares sand, mud-flats or seaweed-covered rocks.",
+      "on": [
+       "habitat2"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "conservation",
+   "tiles": [
+    {
+     "status": {
+      "id": "status",
+      "wd": "P141"
+     },
+     "also": {
+      "id": "status-wp",
+      "say": "The bird was once listed as Least Concern and was moved to Near Threatened in 2008. Late in 2015 the United Kingdom put it on its own Red List of most endangered birds.",
+      "on": [
+       "wp:Status/p1/s1",
+       "wp:Status/p1/s3",
+       "wp:Status/p1/s6"
+      ]
+     }
+    },
+    {
+     "ruler": {
+      "rows": [
+       {
+        "label": "Estimated decline 1996–2016: England, Scotland",
+        "stat": {
+         "id": "fall-es",
+         "fig": "50",
+         "unit": "%",
+         "as": "over 50%",
+         "on": [
+          "wp:Status/p1/s5"
+         ],
+         "q": "over"
+        }
+       },
+       {
+        "label": "Estimated decline 1996–2016: Wales",
+        "stat": {
+         "id": "fall-w",
+         "fig": "80",
+         "unit": "%",
+         "as": "over 80%",
+         "on": [
+          "wp:Status/p1/s5"
+         ],
+         "q": "over"
+        }
+       },
+       {
+        "label": "Estimated decline 1996–2016: Ireland",
+        "stat": {
+         "id": "fall-i",
+         "fig": "90",
+         "unit": "%",
+         "as": "over 90%",
+         "on": [
+          "wp:Status/p1/s5"
+         ],
+         "q": "over"
+        },
+        "other": true
+       }
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "con1",
+      "say": "It is still common, but its numbers are noticeably falling, most of all in Ireland and in the United Kingdom, which together hold roughly a quarter of all the world’s curlews.",
+      "on": [
+       "wp:Status/p1/s4"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "fun",
+   "facts": [
+    {
+     "head": {
+      "id": "old1",
+      "say": "The oldest on record is a female, ringed in 1992 on Brownsea Island. She was seen alive early in March 2026, aged 33 years and 8 or 9 months.",
+      "on": [
+       "wp:Behaviour_and_ecology/p2/s1"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff1",
+      "say": "Even sheep prey on curlew eggs: Springwatch, a BBC nature series, recorded them at it.",
+      "on": [
+       "wp:Predation/p1/s2"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff2",
+      "say": "It tends to nest near a common kestrel’s nest. That can protect it from other predators, corvids for one, though kestrels, too, prey on curlew nests.",
+      "on": [
+       "wp:Breeding/p1/s3"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "names",
+   "tiles": [
+    {
+     "line": {
+      "id": "nam1",
+      "say": "“Curlew” imitates the bird’s call, though an Old French word, corliu, “messenger”, may have shaped it too. Its oldest record is in Piers Plowman, by Langland, from 1377.",
+      "on": [
+       "wp:Taxonomy/p2/s1",
+       "wp:Taxonomy/p2/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam2",
+      "say": "In Europe it is often just “the curlew”; its Scots name, in Scotland, is “whaup”. An 1899 book heads its account “The Common Curlew”.",
+      "on": [
+       "wp:lead/p1/s3",
+       "H:s"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam3",
+      "say": "Arquata goes back to a Latin word for “bow-shaped”, and Numenius, its genus today, seems to be made of words for “new” and “moon”: both point at the curve of the bill.",
+      "on": [
+       "wp:Taxonomy/p1/s2",
+       "wp:Taxonomy/p1/s3",
+       "wp:Taxonomy/p1/s4",
+       "wp:Taxonomy/p1/s5"
+      ]
+     }
+    }
+   ]
+  }
+ ],
+ "candidates": [
+  {
+   "say": "Only the Eurasian whimbrel looks like it: a smaller bird, whose shorter bill has a kink where the curlew’s curves smoothly.",
+   "on": [
+    "wp:Description/p2/s1",
+    "wp:Description/p2/s2"
+   ],
+   "why": "about another bird; the page ran long, and the lead keeps to the curlew’s own bill"
+  },
+  {
+   "say": "In winter dress a flying curlew may be taken for a bar-tailed godwit, which is smaller, with a bill turned slightly up and legs that end before the tail tip.",
+   "on": [
+    "wp:Description/p2/s3",
+    "wp:Description/p2/s4"
+   ],
+   "why": "a point for a birdwatcher with a field guide, not for a child of ten"
+  },
+  {
+   "say": "One curlew alone can generally not be sexed, because the birds vary so much; in a mated pair the two can usually be told apart.",
+   "on": [
+    "wp:Description/p1/s5",
+    "wp:Description/p1/s6"
+   ],
+   "why": "the lead says that the sexes look the same and which has the longer bill"
+  },
+  {
+   "say": "Now and then a stray bird turns up far outside the range: the Marianas and Nova Scotia are two such places.",
+   "on": [
+    "wp:Distribution_and_habitat/p1/s2"
+   ],
+   "why": "vagrants; Range is full with the map and three lines"
+  },
+  {
+   "say": "In the UK, a study by British Trust for Ornithology scientists suggests, curlews have suffered where there is much arable farming and planting of forest, which have cut down the open grassland that is their natural habitat.",
+   "on": [
+    "wp:Status/p2/s1"
+   ],
+   "why": "the page ran long: the map takes a third of its words; Conservation keeps the status, the falls in numbers and the share of the world’s birds"
+  },
+  {
+   "say": "Where marshy fields and moorland were drained and reclaimed, or moorland planted with forest, curlews became fewer locally; in parts of Scandinavia forest was turned into grassland, and they increased.",
+   "on": [
+    "wp:Distribution_and_habitat/p2/s1",
+    "wp:Distribution_and_habitat/p2/s2"
+   ],
+   "why": "the page ran long; told of places and not of the bird as a whole"
+  },
+  {
+   "say": "An 1899 book: on moors and pastures the birds eat berries, worms, snails, spiders and insects; on the sea-shore, crustaceans and marine animals.",
+   "on": [
+    "food1"
+   ],
+   "why": "the page ran long; two of the food pictures stand under words of this passage, and the article’s line names the other foods"
+  },
+  {
+   "say": "In early autumn, an 1899 book says, curlews were excellent for the table; once they had fed on the sea-shore they became unpalatable.",
+   "on": [
+    "food1"
+   ],
+   "why": "the page ran long; a note on the table of 1899 more than on the bird"
+  },
+  {
+   "say": "The bird falls under AEWA, an agreement on migratory waterbirds of Africa and Eurasia.",
+   "on": [
+    "wp:Status/p1/s7"
+   ],
+   "why": "a treaty’s name tells a child little"
+  },
+  {
+   "say": "Foxes and birds of prey take curlew eggs.",
+   "on": [
+    "wp:Predation/p1/s1"
+   ],
+   "why": "the fun facts have the sheep and the kestrels, which are the stranger egg thieves"
+  },
+  {
+   "say": "Eight other curlews share the genus Numenius, which Brisson set up in 1760; three subspecies of this bird are recognised.",
+   "on": [
+    "wp:Taxonomy/p1/s2",
+    "wp:Taxonomy/p3/s1"
+   ],
+   "why": "Its names has three lines already; the list of subspecies is no sentence of the article"
+  },
+  {
+   "say": "An 1899 book describes the adult in spring: pale brown above with darker streaks, rump white, tail barred, under-parts pale brown with dark streaks and nearly white on the belly; in winter the under-parts are almost white, and the young are washed with buff.",
+   "on": [
+    "size2",
+    "size3"
+   ],
+   "why": "a long list of feather tracts; the look has the article’s one plain line"
+  },
+  {
+   "say": "An 1899 book passes on a remark of Mr. Abel Chapman, that for the first few days the young seldom go far from the nest; and says the curlew does not breed until its second spring.",
+   "on": [
+    "nest3",
+    "nest4"
+   ],
+   "why": "the page ran long; Nesting has its figures and three lines"
+  },
+  {
+   "say": "An 1899 book: eggs have been found near Carlisle early in April, and on the high moors of Northumberland sitting birds are not rare by the end of that month; the eggs measure about 2·75 by 1·9 in.",
+   "on": [
+    "nest2"
+   ],
+   "why": "dates of two English districts; the article’s months stand on the face, and the measure is in the passage behind the “i”"
+  },
+  {
+   "say": "It is a wary bird, as a rule.",
+   "on": [
+    "wp:Behaviour_and_ecology/p1/s1"
+   ],
+   "why": "it says nothing that the 1899 book’s line on the wary bird does not say more fully"
+  },
+  {
+   "say": "An 1899 book: its flight is rapid, flocks form a wedge, and it has often been seen to perch on tall trees.",
+   "on": [
+    "habits2"
+   ],
+   "why": "the page ran long; Behaviour keeps the wary bird, the call and the flocks"
+  },
+  {
+   "say": "An 1899 book: when the adults go inland in spring, a few birds not yet adult take their places on the shore and stay for the summer.",
+   "on": [
+    "habitat2"
+   ],
+   "why": "the page ran long; the line on the shore keeps the first half of the passage"
+  },
+  {
+   "say": "Linnaeus named it Scolopax arquata in 1758.",
+   "on": [
+    "wp:Taxonomy/p1/s1"
+   ],
+   "why": "an older scientific name tells a child little; the line keeps what the two names of today mean"
+  },
+  {
+   "say": "The same 1899 book hears a second note, peculiar and rippling, which it calls not unpleasant.",
+   "on": [
+    "voice1"
+   ],
+   "why": "the page ran long; the book’s “cour-lie” is shown"
+  },
+  {
+   "say": "An 1899 book says immense flights cross Heligoland on migration.",
+   "on": [
+    "habits1"
+   ],
+   "why": "Heligoland is no area of the map, and Range is full; the words are listed under “About this map”"
+  },
+  {
+   "say": "An 1899 book says of Asia that the birds found between the Caspian and Lake Baikal show more white on the rump and axillaries than the western form, though they intergrade with it, and that these visit the Indian region in winter.",
+   "on": [
+    "habitat1"
+   ],
+   "why": "the page says no more of these eastern birds than the passage does, and the passage is hard for a child; its places are listed under “About this map”"
+  },
+  {
+   "say": "An 1899 book has it breeding on moors, on high ground and on low-lying heaths.",
+   "on": [
+    "range1"
+   ],
+   "why": "the box “About this map” shows the book’s places; the nest line names the ground"
+  },
+  {
+   "say": "Wikidata gives a wingspan of 0.97 metre, a litter size of 4 and 28 days on the eggs.",
+   "on": [
+    "wd:P2050",
+    "wd:P7725",
+    "wd:P7770"
+   ],
+   "why": "each agrees with the article’s figure, which stands on the face"
+  }
+ ],
+ "not_found": [],
+ "doubts": [
+  "The length: Wikipedia gives 50–60 cm, the 1899 book 21–26 inches, which the build converts to 53.3–66.0 cm. Both are bars of the lead’s ruler, each named for its source; the book’s is the greater.",
+  "The book’s other measures are no numbers of the proved data: “(bill 4·7 to 6), wing 11·5 to 12·25 in.” is shown only in the book’s own words, under Size and look. The book sets the bill’s figures in brackets after the length in inches and does not repeat a unit for them; the page gives none either.",
+  "The wingspan: Wikipedia’s 89–106 cm stands alone. Wikidata’s 0.97 metre (its source is a paper on flight speeds) lies inside it and is not shown; the card prints 98.",
+  "The weight: Wikipedia’s 410–1,360 g is the top bar. Wikidata’s 742 g (male) and 869 g (female), marked “adult weight”, from a handbook of the birds of Europe, the Middle East and North Africa, are single figures; the item does not say whether they are means, and the page does not either. Wikidata’s third mass, 76 g, is marked “birth weight” and is not shown.",
+  "The clutch and the sitting: the article has four eggs and four weeks, the 1899 book 4 eggs, Wikidata a litter size of 4 and 28 days. They agree; the article’s stand as the figures, the book’s 4 in a line.",
+  "The call: the article writes it “curloo-oo”, the 1899 book “cour-lie”. Both are shown, each as its source’s.",
+  "“Animals without a backbone” (for invertebrates) and “they keep in company” (for gregarious) are this page’s glosses for a child; the sources have only the hard words.",
+  "The status: Wikidata’s Near Threatened is of the Red List’s edition 2021.3. The article says the bird was moved up from Least Concern in 2008 and names the United Kingdom’s own Red List (end of 2015); both stand under the status as the article’s. No other sentence of the article that was found speaks of a status.",
+  "The map, Scandinavia (the table of 7 Dec 2026, row “Scandinavia”): the book’s “it breeds more or less plentifully in Scandinavia” fills the main part of Norway and Sweden as “Breeds”, with the ruling named as the fill’s ground. Finland is not filled: the book does not name it.",
+  "The map, Russia: the book names “Russia” in a list of lands of Europe and treats Asia in a passage of its own (“As regards Asia …”). The page draws Russia in Europe, not Russia whole. The set has no “main part” for Russia, so ruling 1 (a land of Europe as its main part) does not name the case, and the table has only “Southern Russia” (Russia in Europe) and “Siberia” (Russia in Asia); the guide’s own clause (the main part where the book treats the far parts by themselves) is what the page goes by. For a decision: Russia whole would colour Siberia to the Pacific as “Breeds” for an 1899 list of European lands.",
+  "The map, Denmark and Holland (ruling 1): drawn as Denmark (main part) and Netherlands (main part); Bornholm and the Caribbean Netherlands stay plain. “North Germany” fills Germany whole.",
+  "The map, Flanders: a first map drew the book’s “Flanders” as the set’s Flemish Region, the smallest area of that name. The second reader doubted the fill in round 602 (the Flanders of 1899 may be the old county, which is not the Flemish Region of today). The fill was taken out: “Flanders” is listed as not drawn, and the line under the map says so. The legend still shows the book’s list of lands whole, with Flanders in it. Belgium is not filled either: the book does not name it.",
+  "The map, Southern Europe: the book has the bird “well known on passage throughout Central and Southern Europe, ranging as far west as the Canaries and Azores”. The legend has no word for a bird on passage; by the rule of names the set’s region “Southern Europe” is filled as “Lives”. The set has no Central Europe. The set’s Southern Europe holds Spain and Portugal whole, with the Canaries, the Azores and Madeira: here the book’s own words reach to the Canaries and Azores. For a decision (a bird on passage; a region filled for words about Europe). The reader of round 601 read the fill true.",
+  "The map, Africa: the book has “it winters in Africa from the Mediterranean to Damara-land and Natal, and visits Madagascar”. A first map filled the continent as “Winters” for these words (the rule of names: the continent is named, the two ends are limits; not sure that the words were of the kind of the table’s row “Asia down to the Himalayas”, so drawn as the guide says). The second reader read that fill false in round 601: the area holds Madagascar, which the book sets apart as a place the bird visits, and the two ends are limits. The fill was taken out; the words are listed as not drawn, as that row of the table has a continent with a limit, and the line under the map says that of Africa only Madagascar is filled. Africa is not filled for the article’s sentence on the winter lands either: that would be a continent for one word of a sentence, and the guide keeps such places to a country or a state. For a decision.",
+  "The map, Madagascar: “visits Madagascar” is a visit without a season (not ruled); by the rule of names it is filled as “Lives”. The article does not name Madagascar; it names Africa, which holds it in the map’s set, so ruling 2 (a far land that only the old book names) does not take it out. It stands alone in Africa on the map. For a decision.",
+  "The map, Ireland: “In Ireland it is common throughout the year” fills the area Ireland as “All year”. The book’s Ireland of 1899 is the whole island; Northern Ireland is not filled for the book, and takes “All year” only as a part of the United Kingdom, which a sentence of Wikipedia’s adds.",
+  "The map, England: the book names only counties and a heath of England (Cornwall, Devon, Somerset, Dorset, Wilts, Hants, South Yorkshire), for which the set has no areas; they are listed as not drawn. England is coloured only through the United Kingdom, added as “All year” for the article’s sentence on the lands where the bird stays the whole year (clause “named”). Scotland (“Lives”) and Wales (“Breeds”) keep the book’s words inside it.",
+  "The map, Scotland: the book’s sentence stands between two on nesting, but says only that the bird is “generally distributed” there, and that it is not positively known to nest in the Outer Hebrides; the page draws Scotland as “Lives”, not “Breeds”. The Orkneys, the Shetlands and the Outer Hebrides have no area of their own and lie inside the filled Scotland.",
+  "The map, not drawn: the Færoes (only a straggler) and Iceland (almost unknown); Brittany (a district of France, no area of the set) and Heligoland (the book says only that flights cross it on migration); the stretch between the Caspian and Lake Baikal and “the Indian region”, which the book gives to eastern birds that intergrade with the western form. Asia has no fill: the article’s temperate Asia and southern Asia name no land of the set, and the line under the map says so.",
+  "The eastern birds (the book’s passage on Asia) are not told on the face of the page; the passage stands among the candidates and its places in the box “About this map”.",
+  "The food pictures: “berries” (a blackcurrant) and “insects” (a beetle, a stand-in) are pairs a reader has held; “small crabs” under the crab is a new pair and waits for the reader of pictures.",
+  "The oldest bird: the article’s sentence gives the age as 33 years and 8 to 9 months and says the bird was seen alive at the beginning of March 2026; the page says no more than that, and leaves out where she breeds. The line stood under “Behaviour and voice” at first; a second reader doubted that title over it in round 606 (an age is no behaviour), and it is now the first of the fun facts.",
+  "The falls in numbers: the article’s sentence says “estimated”, and gives the years; each bar’s name carries both since a second reader doubted the bare names of the lands.",
+  "Length: the part “Where it lives”, with the map’s legend and the lines under it, takes about a third of the words on the face, and the map 19 of the statements (nine of them places not drawn, in the box); the cuts made for it are among the candidates."
+ ],
+ "status_read": []
+}

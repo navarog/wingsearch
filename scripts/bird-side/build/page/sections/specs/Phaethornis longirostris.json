@@ -1,0 +1,692 @@
+{
+ "bird": "Phaethornis longirostris",
+ "slug": "long-billed-hermit",
+ "name": "Long-Billed Hermit",
+ "sources": {
+  "wikipedia": "Long-billed_hermit",
+  "wikidata": "Q1055821"
+ },
+ "why": [
+  "The bird is named for its bill, and the article comes back to the bill twice: it is long and bent downward, the female’s is the shorter and the more bent, and grown males seem to use the pointed tip against each other where they sing. So the lead is the bill.",
+  "The bird has no book and no picture: the page rests on the article, the item’s status and the card’s nest. The article allows 35 of Wikipedia’s own words. They go to the figures first (the length, the weights of the two sexes on a ruler, the clutch, the days on the eggs and to fledging on a second ruler, the birds of one lek, the greatest height), then to the five places of the map. The other heights, the breeding months and the songs are said in lines."
+ ],
+ "parts": [
+  {
+   "part": "lead",
+   "title": "The long, curved bill",
+   "tiles": [
+    {
+     "line": {
+      "id": "lead1",
+      "say": "This hummingbird’s subspecies longirostris has a long bill that curves downward.",
+      "on": [
+       "wp:Description/p1/s3",
+       "wp:Description/p1/s5",
+       "wp:lead/p1/s1"
+      ]
+     },
+     "big": true
+    },
+    {
+     "line": {
+      "id": "lead2",
+      "say": "In that subspecies a female’s bill is shorter than a male’s, but more curved.",
+      "on": [
+       "wp:Description/p1/s3",
+       "wp:Description/p1/s5"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "lead3",
+      "say": "The tip of a grown male’s bill is like a dagger.",
+      "on": [
+       "wp:Breeding/p2/s3"
+      ]
+     },
+     "more": {
+      "id": "lead3b",
+      "say": "It seems that grown males use this tip at the lek, where males sing in a group, in defence against other males.",
+      "on": [
+       "wp:Breeding/p2/s3",
+       "wp:Breeding/p2/s1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "size",
+   "title": "Size and look",
+   "tiles": [
+    {
+     "figs": [
+      {
+       "kicker": "How long",
+       "stat": {
+        "id": "len",
+        "fig": "13–16",
+        "unit": "cm",
+        "as": "13 to 16 cm",
+        "on": [
+         "wp:Description/p1/s1"
+        ]
+       }
+      }
+     ]
+    },
+    {
+     "ruler": {
+      "rows": [
+       {
+        "label": "A male’s weight",
+        "stat": {
+         "id": "w-m",
+         "fig": "5–7.5",
+         "unit": "g",
+         "as": "5 to 7.5 g",
+         "on": [
+          "wp:Description/p1/s2"
+         ]
+        }
+       },
+       {
+        "label": "A female’s weight",
+        "other": true,
+        "stat": {
+         "id": "w-f",
+         "fig": "4–6.5",
+         "unit": "g",
+         "as": "4 to 6.5 g",
+         "on": [
+          "wp:Description/p1/s2"
+         ]
+        }
+       }
+      ],
+      "note": "Both ends of the span lie higher for males than for females."
+     }
+    },
+    {
+     "line": {
+      "id": "look1",
+      "say": "Underneath, the subspecies longirostris is brownish to grayish; above, it is greenish-brown.",
+      "on": [
+       "wp:Description/p1/s3"
+      ]
+     },
+     "more": {
+      "id": "look1b",
+      "say": "Its middle tail feathers are long and end in long white tips. Its uppertail coverts carry bands of ochre, dark and light.",
+      "on": [
+       "wp:Description/p1/s4"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "look2",
+      "say": "The subspecies cephalus looks similar, but towards the south of its range its underparts turn more ochraceous. Susurrus is coloured much like cephalus, but is larger.",
+      "on": [
+       "wp:Description/p1/s6",
+       "wp:Description/p1/s7"
+      ]
+     },
+     "more": {
+      "id": "look3",
+      "say": "Baroni has a whiter belly than the other subspecies; above it is a dull metallic green.",
+      "on": [
+       "wp:Description/p1/s8"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "habitat",
+   "tiles": [
+    {
+     "line": {
+      "id": "hab1",
+      "say": "It lives in the understory and at the edges of landscapes of many kinds.",
+      "on": [
+       "wp:Distribution_and_habitat/p2/s1"
+      ]
+     },
+     "more": {
+      "id": "hab1b",
+      "say": "Among them are cloudforest, rainforest, gallery forest, tall secondary forest and humid semi-deciduous forest.",
+      "on": [
+       "wp:Distribution_and_habitat/p2/s1"
+      ]
+     }
+    },
+    {
+     "figs": [
+      {
+       "kicker": "In northern Colombia, recorded up to",
+       "stat": {
+        "id": "height",
+        "fig": "2,500",
+        "unit": "m",
+        "as": "2,500 m",
+        "on": [
+         "wp:Distribution_and_habitat/p2/s2"
+        ]
+       }
+      }
+     ]
+    },
+    {
+     "line": {
+      "id": "hab2",
+      "say": "Eastern Mexico has records up to 1,500 m, Costa Rica up to 1,000 m and Peru up to 400 m, each counted from sea level.",
+      "on": [
+       "wp:Distribution_and_habitat/p2/s2"
+      ]
+     },
+     "more": {
+      "id": "hab2b",
+      "say": "In Ecuador the records go at least as high as 1,300 m, and possibly as high as 1,700 m.",
+      "on": [
+       "wp:Distribution_and_habitat/p2/s2"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "food",
+   "tiles": [
+    {
+     "line": {
+      "id": "food1",
+      "say": "Nectar is its food. To get it, the bird makes a round of flowering plants of many kinds.",
+      "on": [
+       "wp:Feeding/p1/s1"
+      ]
+     },
+     "more": {
+      "id": "food1b",
+      "say": "It is what is called a “trap-line” feeder, and so are other hermit hummingbirds.",
+      "on": [
+       "wp:Feeding/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "food2",
+      "say": "Among the plants it goes to are Passiflora, Aphelandra, Costus and Heliconia.",
+      "on": [
+       "wp:Feeding/p1/s2",
+       "wp:Feeding/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "food3",
+      "say": "It eats small arthropods as well.",
+      "on": [
+       "wp:Feeding/p1/s3"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "nesting",
+   "tiles": [
+    {
+     "figs": [
+      {
+       "kicker": "Eggs in a clutch",
+       "stat": {
+        "id": "clutch",
+        "fig": "2",
+        "unit": "eggs",
+        "as": "two eggs",
+        "on": [
+         "wp:Breeding/p1/s3"
+        ]
+       }
+      }
+     ]
+    },
+    {
+     "ruler": {
+      "rows": [
+       {
+        "label": "Days on the eggs",
+        "stat": {
+         "id": "incub",
+         "fig": "17–18",
+         "unit": "days",
+         "as": "17 to 18 days",
+         "on": [
+          "wp:Breeding/p1/s3"
+         ]
+        }
+       },
+       {
+        "label": "From hatching to fledging",
+        "other": true,
+        "stat": {
+         "id": "fledge",
+         "fig": "22–23",
+         "unit": "days",
+         "as": "22 to 23 days",
+         "on": [
+          "wp:Breeding/p1/s3"
+         ]
+        }
+       }
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nest1",
+      "say": "Its nest is a cup shaped like a cone, built of spider silk and plant fibers. It hangs under a leaf that droops.",
+      "on": [
+       "wp:Breeding/p1/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "eggs1",
+      "say": "A clutch is two eggs. The time of year when the birds breed differs a great deal across the range.",
+      "on": [
+       "wp:Breeding/p1/s3",
+       "wp:Breeding/p1/s1"
+      ]
+     },
+     "more": {
+      "id": "season",
+      "say": "In Mexico the season lasts from April to July and in Panama from May to September. In Colombia it starts in January and ends in April or May.",
+      "on": [
+       "wp:Breeding/p1/s1"
+      ]
+     }
+    },
+    {
+     "card": {
+      "id": "card-nest",
+      "card": "nest"
+     },
+     "label": "On the game card, the nest is:"
+    }
+   ]
+  },
+  {
+   "part": "behaviour",
+   "tiles": [
+    {
+     "figs": [
+      {
+       "kicker": "Birds in one lek",
+       "stat": {
+        "id": "lek",
+        "fig": "25",
+        "unit": "birds",
+        "as": "up to 25 birds",
+        "on": [
+         "wp:Breeding/p2/s1"
+        ],
+        "q": "up to"
+       }
+      }
+     ]
+    },
+    {
+     "line": {
+      "id": "beh1",
+      "say": "When it is breeding season, the males come together in leks and sing.",
+      "on": [
+       "wp:Breeding/p2/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "song1",
+      "say": "The three northern subspecies sing one piercing note after another, without a break. The notes usually slur upward.",
+      "on": [
+       "wp:Vocalization/p1/s1"
+      ]
+     },
+     "more": {
+      "id": "call1",
+      "say": "When they call, often in flight, it is an explosive, sharp note.",
+      "on": [
+       "wp:Vocalization/p1/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "song2",
+      "say": "The subspecies baroni sings an unbroken string of chipping notes, like a sparrow’s.",
+      "on": [
+       "wp:Vocalization/p1/s3"
+      ]
+     },
+     "more": {
+      "id": "call2",
+      "say": "Its call is thin, and that too is given in flight.",
+      "on": [
+       "wp:Vocalization/p1/s4"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "range",
+   "map_wikipedia": [
+    {
+     "area": "MEX",
+     "kind": "lives",
+     "rule": "part",
+     "word": {
+      "id": "mapw1",
+      "wpw": "wp:lead/p1/s2",
+      "from": "central Mexico"
+     }
+    },
+    {
+     "area": [
+      "GTM",
+      "BLZ",
+      "SLV",
+      "HND",
+      "NIC",
+      "CRI",
+      "PAN"
+     ],
+     "kind": "lives",
+     "rule": "named",
+     "word": {
+      "id": "mapw2",
+      "wpw": "wp:lead/p1/s2",
+      "from": "Central America"
+     }
+    },
+    {
+     "area": "COL",
+     "kind": "lives",
+     "rule": "named",
+     "word": {
+      "id": "mapw3",
+      "wpw": "wp:lead/p1/s2",
+      "from": "Colombia"
+     }
+    },
+    {
+     "area": "ECU",
+     "kind": "lives",
+     "rule": "named",
+     "word": {
+      "id": "mapw4",
+      "wpw": "wp:lead/p1/s2",
+      "from": "Ecuador"
+     }
+    },
+    {
+     "area": "PER",
+     "kind": "lives",
+     "rule": "end",
+     "word": {
+      "id": "mapw5",
+      "wpw": "wp:lead/p1/s2",
+      "from": "Peru"
+     }
+    }
+   ],
+   "which": {
+    "id": "which",
+    "say": "Mexico is filled whole, though the sentence names central Mexico, where the range begins. “Central America” is drawn as seven countries: Guatemala, Belize, El Salvador, Honduras, Nicaragua, Costa Rica and Panama. Colombia, Ecuador and Peru are each filled whole; Peru is the far end of the range.",
+    "on": [
+     "wp:lead/p1/s2"
+    ]
+   },
+   "map_note": {
+    "text": "The map is filled only for one sentence of Wikipedia’s, the one that the first line below retells. Mexico is filled whole, though that sentence has the range begin in central Mexico. “Central America” is drawn as seven countries. Colombia, Ecuador and Peru are each filled whole: the sentence gives no more than their names, and Peru is where the range ends. The lines on heights, further up this page, name eastern Mexico and northern Colombia; on the map both lands are filled whole.",
+    "of": [
+     "mapw1",
+     "mapw2",
+     "mapw3",
+     "mapw4",
+     "mapw5",
+     "rng1",
+     "height",
+     "hab2"
+    ]
+   },
+   "tiles": [
+    {
+     "line": {
+      "id": "rng1",
+      "say": "Its range begins in central Mexico. From there it runs south through Central America, then Colombia and Ecuador, and on into Peru.",
+      "on": [
+       "wp:lead/p1/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "rng2",
+      "say": "Nobody knows of it making big journeys. But it is thought to wander over short distances.",
+      "on": [
+       "wp:Movement/p1/s1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "conservation",
+   "tiles": [
+    {
+     "status": {
+      "id": "status",
+      "wd": "P141"
+     }
+    },
+    {
+     "line": {
+      "id": "con1",
+      "say": "The IUCN has assessed this bird and the “Ecuadorian hermit” separately. The IUCN follows a handbook that treats the subspecies baroni as a species of its own, under that name.",
+      "on": [
+       "wp:Status/p1/s1",
+       "wp:Taxonomy_and_systematics/p3/s1"
+      ]
+     },
+     "more": {
+      "id": "con1b",
+      "say": "For both, the size of the population and its trend are unknown.",
+      "on": [
+       "wp:Status/p1/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "con2",
+      "say": "The range of the subspecies susurrus is small, which potentially puts it at risk.",
+      "on": [
+       "wp:Status/p1/s3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "con3",
+      "say": "The subspecies cephalus is found in many protected areas of Costa Rica.",
+      "on": [
+       "wp:Status/p1/s4"
+      ]
+     },
+     "more": {
+      "id": "con3b",
+      "say": "Baroni is thought fairly common all through its range, and some protected areas have it too.",
+      "on": [
+       "wp:Status/p1/s5"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "fun",
+   "facts": [
+    {
+     "head": {
+      "id": "ff1",
+      "say": "Singing at the lek is a contest. It can take up half the hours of daylight, and is meant to attract females.",
+      "on": [
+       "wp:Breeding/p2/s2"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff2",
+      "say": "As a display, the males wiggle their long tails.",
+      "on": [
+       "wp:Breeding/p2/s1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "names",
+   "tiles": [
+    {
+     "line": {
+      "id": "nam1",
+      "say": "Often it has been counted as one species with today’s long-tailed hermit, a bird from east of the Andes.",
+      "on": [
+       "wp:Taxonomy_and_systematics/p1/s1"
+      ]
+     },
+     "more": {
+      "id": "nam1b",
+      "say": "Back then the two were the western and the eastern long-tailed hermit. After the split the western one got a new name, and the other lost its “eastern”.",
+      "on": [
+       "wp:Taxonomy_and_systematics/p1/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam2",
+      "say": "Two ornithological committees and the Clements taxonomy give this bird four subspecies.",
+      "on": [
+       "wp:Taxonomy_and_systematics/p2/s1"
+      ]
+     },
+     "more": {
+      "id": "nam2b",
+      "say": "A handbook of BirdLife International treats one of them, baroni, as a species apart, the “Ecuadorian hermit”. One of the committees, the SACC, had turned that down in 2006.",
+      "on": [
+       "wp:Taxonomy_and_systematics/p3/s1",
+       "wp:Taxonomy_and_systematics/p3/s2",
+       "wp:Taxonomy_and_systematics/p2/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam3",
+      "say": "It is a hummingbird, of the family Trochilidae. Its scientific name is Phaethornis longirostris.",
+      "on": [
+       "wp:lead/p1/s1"
+      ]
+     }
+    }
+   ]
+  }
+ ],
+ "candidates": [
+  {
+   "say": "The heights it reaches in five lands, side by side on one ruler.",
+   "on": [
+    "wp:Distribution_and_habitat/p2/s2"
+   ],
+   "why": "five rows would take ten of the 35 words of Wikipedia’s that the page may show; the greatest height stands as a figure and the other four are told in lines"
+  },
+  {
+   "say": "More subspecies have been put forward inside two of the four; none was accepted.",
+   "on": [
+    "wp:Taxonomy_and_systematics/p3/s3"
+   ],
+   "why": "a point for specialists, and the article spells one of the two names with a u in that sentence"
+  },
+  {
+   "say": "Four subspecies, as a figure.",
+   "on": [
+    "wp:Taxonomy_and_systematics/p2/s1"
+   ],
+   "why": "said in a line of Its names; as a figure it would take two more of Wikipedia’s words"
+  },
+  {
+   "say": "The round of flowers as a fun fact.",
+   "on": [
+    "wp:Feeding/p1/s1"
+   ],
+   "why": "the sentence says it of the other hermits as well, and Food already tells it"
+  },
+  {
+   "say": "The long-tailed hermit of today carries the name P. superciliosus.",
+   "on": [
+    "wp:Taxonomy_and_systematics/p1/s1"
+   ],
+   "why": "a second scientific name in a line for a child; the English name is enough"
+  }
+ ],
+ "not_found": [
+  {
+   "id": "nf-span",
+   "what": "wingspan",
+   "none": "a wingspan.",
+   "looked": "Wikipedia, “Long-billed hermit”, the revision of 11 October 2026: no sentence, list, table or caption gives one. Wikidata, item Q1055821, as it stood on 21 August 2026: no wingspan."
+  }
+ ],
+ "doubts": [
+  "The name: the card and the article agree (Long-Billed Hermit).",
+  "The bill: one sentence gives the female the shorter and more curved bill, another gives grown males the longer bill and a pointed tip that they seem to use against other males. The article hedges the use (“appear to”); the page says “it seems”. That the tip is told of grown males alone is the page’s reading of the second sentence.",
+  "“The subspecies longirostris” is this page’s wording for what the article calls the nominate subspecies; the colours under Size and look are that subspecies’, and the other three are told by how they differ, as the article does. “Above” and “underneath” stand for the upperparts and the underparts; “uppertail coverts” and “ochraceous” are kept as the article’s words, since the grounds do not explain them.",
+  "The length and the weights stand in sentences that name no subspecies; they are shown as the bird’s. The article says of one subspecies that it is larger than another and gives no figures for it.",
+  "The heights: one sentence gives five lands. The greatest (northern Colombia) is the figure; eastern Mexico, Costa Rica and Peru are told in one line, and Ecuador in a line of its own with both of its hedges (at least; possibly higher). Every span begins at sea level, which the name over the figure does not say and the line under it does.",
+  "The clutch and the days: Wikidata’s litter size of 2 and its 17 days on the eggs both cite a handbook of the world’s birds (the HBW), a work this site links and never copies, and are not shown. The article’s two eggs and its 17 to 18 days are; the two sources do not disagree. Wikidata’s range map is a file of someone else’s without a source: not shown, not read.",
+  "The status: Wikidata’s least concern is of the Red List’s edition 2021.3. The article states the same status, without a year, and adds that the IUCN assessed the bird and the form it counts apart (baroni, as the Ecuadorian hermit) one by one. So the status on this page may be that of the bird without baroni, while the page, like the article and the card, takes baroni as a subspecies. The page shows Wikidata’s status and tells of the separate assessment in a line of Conservation.",
+  "“The IUCN follows a handbook”: the sentence on the status names the handbook by three letters, and the sentence on the split spells them out; the line cites both.",
+  "“Two ornithological committees”: the sentence names an American society’s committee for South America (the SACC), a second committee with “International” in its name (the IOC) and, third, the taxonomy called Clements. The four subspecies’ names stand in a list under that sentence, which the page cannot cite; each of the four is named somewhere on the page from a sentence of the description.",
+  "The songs and calls stand in the article inside quotation marks, as another work’s words. The page tells them in its own words, keeps single adjectives and shows none of the written syllables.",
+  "The map rests on one sentence, the second of the opening, which gives the whole range. Filled as “lives”: Mexico (clause “part”: the sentence has the range begin in central Mexico, a part the set does not have), the seven countries of Central America (clause “named”, one place for the one name), Colombia and Ecuador (“named”) and Peru (clause “end”: the range runs into Peru, and Peru touches Ecuador). Eleven areas in five places: more than the guide’s “about six”, by the ruling that every named land is drawn.",
+  "Central America is an area of the map’s set, and that area holds Mexico too. The sentence sets Mexico apart from Central America, so the place is drawn as the seven countries south of Mexico and not as the set’s region; Mexico has a place of its own. A region named as a whole is filled (the rows of the ruling of 7 Dec 2026 on regions). Other sentences name Costa Rica (a height; protected areas) and Panama (a breeding season): parts of the region that the set has. The rule of 6 Dec 2026 on parts speaks of a land and its states or islands; here the opening has the range run through the whole region, and the two countries are named for other things than where the bird is, so the region is filled whole and the two lie inside it. The other reading (Costa Rica and Panama alone) would leave a gap between Mexico and Costa Rica that no sentence tells of. Named in the hand-back.",
+  "Mexico: three sentences name it, as central Mexico (the range), eastern Mexico (a height) and Mexico alone (a breeding season). Neither part is an area of the set. By the ruling of 7 Dec 2026 on such a land it is filled whole by the clause “part”, and both lines under the map say which part the sentence names. Colombia: named alone by the opening and by the sentence on breeding, and as northern Colombia for a height; filled whole, and the line under the map names the north.",
+  "The kind of every fill is “lives”. Mexico, Panama and Colombia could be drawn as “breeds” for the sentence on the breeding seasons; a legend with two kinds would read as if the bird did not breed in the other lands, which no sentence says. The months are told under Nesting.",
+  "A land that the map’s set has twice, whole and as its main part: Ecuador (ECU, which holds the Galapagos Islands, and su-ECD). No sentence names a far part by itself, and the ruling of 7 Dec 2026 on main parts speaks of lands of Europe; so the whole land is drawn, as the guide says. Named in the hand-back; the page says nothing of it.",
+  "Not drawn: the Andes (a mountain range, no area of the set, and named for another bird, the long-tailed hermit). “Ecuadorian hermit” is a name, not a place.",
+  "Food pictures: none. The build holds no picture of nectar, the main food, and no pair of picture and word that a reader has held for small arthropods; both are said in lines.",
+  "The card of this bird is of the hummingbirds’ kind: its nest reads “none”, and the page shows that as the card’s, beside the article’s cup hung under a leaf.",
+  "Wikipedia’s own words: the page may show 35. It shows eight figures as written (28 words) and five names in the map’s legend (7 words).",
+  "The bill: the sentence on the long, curved bill stands in the description of the subspecies longirostris (it follows the two on that subspecies’ colours and tail), so the two lines of the lead name that subspecies and cite its first sentence too."
+ ],
+ "status_read": [
+  {
+   "on": "wp:Status/p1/s1",
+   "why": "the same status as Wikidata’s (least concern), given to the bird and, apart from it, to the form that the IUCN counts as a species; the sentence names no year"
+  },
+  {
+   "on": "wp:Status/p1/s3",
+   "why": "it speaks of one subspecies and of a danger from the small size of its range; it states no Red List status and no year"
+  }
+ ]
+}

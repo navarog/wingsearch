@@ -1,0 +1,707 @@
+{
+ "schema": "bird-side/1",
+ "scientific": "Anas superciliosa",
+ "common": "Pacific Black Duck",
+ "card": {
+  "id": 320,
+  "common": "Pacific Black Duck",
+  "set": "oceania",
+  "points": 2.0,
+  "wingspan_cm": 88,
+  "egg_limit": 6.0,
+  "nest": "cavity",
+  "habitats": [
+   "wetland"
+  ],
+  "food": {
+   "seed": 1,
+   "wild": 1
+  },
+  "food_or": false,
+  "food_alt": false,
+  "continents": [
+   "Asia",
+   "Oceania"
+  ],
+  "fact_line": "Competition with non-native mallards has severely reduced this species’ numbers in New Zealand.",
+  "power": "For every 2 [egg] in your [wetland], lay 1 [egg] on this bird.",
+  "color": "yellow",
+  "predator": false,
+  "from": "the site’s repository (github.com/navarog/wingsearch), src/assets/data/master.json at commit a9ccdc7 of its master branch (4 Dec 2026, 18:32 UTC)"
+ },
+ "names": [],
+ "headings": [
+  {
+   "id": "s",
+   "volume": "gould1865-2",
+   "leaf": 375,
+   "page": "363",
+   "lines": [
+    [
+     375,
+     5
+    ],
+    [
+     375,
+     6
+    ]
+   ],
+   "parts": [
+    {
+     "leaf": 375,
+     "page": "363",
+     "text_layer": "Sp. 585. ANAS SUPERCILIOSA, Gmelin. AUSTRALIAN WixLp Duck.",
+     "text": "Sp. 585. ANAS SUPERCILIOSA, Gmelin. Australian Wild Duck.",
+     "differences": [
+      {
+       "text_layer": "AUSTRALIAN WixLp Duck.",
+       "scan": "Australian Wild Duck."
+      }
+     ]
+    }
+   ],
+   "level": "species",
+   "speaks_of": "Anas superciliosa, Gmelin, “Australian Wild Duck”: the card's bird under Gould's English name (the colonists' “Black Duck”)",
+   "scan": "https://archive.org/details/handbooktobirdso02gou/page/n374/mode/1up",
+   "note": "The print sets the English name in capitals and small capitals; it is set here with small letters, as the heading of the same book’s other birds in this build is.",
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  }
+ ],
+ "items": [
+  {
+   "id": "range1",
+   "kind": "quotation",
+   "volume": "gould1865-2",
+   "leaf": 375,
+   "page": "363",
+   "lines": [
+    [
+     375,
+     10
+    ],
+    [
+     375,
+     11
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 375,
+     "page": "363",
+     "text_layer": "Gwoom-nan-na, Aborigines of the lowland districts of Western Australia.",
+     "text": "Gwoom-na̋n-na, Aborigines of the lowland districts of Western Australia.",
+     "differences": [
+      {
+       "text_layer": "Gwoom-nan-na",
+       "scan": "Gwoom-na̋n-na"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/handbooktobirdso02gou/page/n374/mode/1up",
+   "scans": [
+    "https://archive.org/details/handbooktobirdso02gou/page/n374/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "range2",
+   "kind": "quotation",
+   "volume": "gould1865-2",
+   "leaf": 375,
+   "page": "363",
+   "lines": [
+    [
+     375,
+     12
+    ],
+    [
+     375,
+     12
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 375,
+     "page": "363",
+     "text_layer": "Black Duck, Colonists of New South Wales and Tasmania.",
+     "text": "Black Duck, Colonists of New South Wales and Tasmania.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/handbooktobirdso02gou/page/n374/mode/1up",
+   "scans": [
+    "https://archive.org/details/handbooktobirdso02gou/page/n374/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "range3",
+   "kind": "quotation",
+   "volume": "gould1865-2",
+   "leaf": 375,
+   "page": "363",
+   "lines": [
+    [
+     375,
+     13
+    ],
+    [
+     375,
+     13
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 375,
+     "page": "363",
+     "text_layer": "He-turrera, Aborigines of New Zealand.",
+     "text": "He-turrera, Aborigines of New Zealand.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/handbooktobirdso02gou/page/n374/mode/1up",
+   "scans": [
+    "https://archive.org/details/handbooktobirdso02gou/page/n374/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "habitat1",
+   "kind": "quotation",
+   "volume": "gould1865-2",
+   "leaf": 375,
+   "page": "363",
+   "lines": [
+    [
+     375,
+     14
+    ],
+    [
+     375,
+     14
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 375,
+     "page": "363",
+     "text_layer": "Grey Duck, Colonists of Swan River.",
+     "text": "Grey Duck, Colonists of Swan River.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/handbooktobirdso02gou/page/n374/mode/1up",
+   "scans": [
+    "https://archive.org/details/handbooktobirdso02gou/page/n374/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "range4",
+   "kind": "quotation",
+   "volume": "gould1865-2",
+   "leaf": 375,
+   "page": "363",
+   "lines": [
+    [
+     375,
+     16
+    ],
+    [
+     375,
+     17
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 375,
+     "page": "363",
+     "text_layer": "This species may be considered as the Australian representative of the Common Wild Duck (4zas boschas) of Europe.",
+     "text": "This species may be considered as the Australian representative of the Common Wild Duck (Anas boschas) of Europe.",
+     "differences": [
+      {
+       "text_layer": "(4zas boschas)",
+       "scan": "(Anas boschas)"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/handbooktobirdso02gou/page/n374/mode/1up",
+   "scans": [
+    "https://archive.org/details/handbooktobirdso02gou/page/n374/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "habits1",
+   "kind": "quotation",
+   "volume": "gould1865-2",
+   "leaf": 375,
+   "page": "363",
+   "lines": [
+    [
+     375,
+     18
+    ],
+    [
+     375,
+     23
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 375,
+     "page": "363",
+     "text_layer": "It enjoys a wide range of habitat, all the southern portion of the continent, Tasmania, and the Islands in Bass’s Straits",
+     "text": "It enjoys a wide range of habitat, all the southern portion of the continent, Tasmania, and the Islands in Bass’s Straits",
+     "differences": []
+    },
+    {
+     "leaf": 375,
+     "page": "363",
+     "text_layer": "it also inhabits New Zealand; at least specimens from thence offer so slight a variation that I cannot consider them to be otherwise than identical.",
+     "text": "it also inhabits New Zealand; at least specimens from thence offer so slight a variation that I cannot consider them to be otherwise than identical.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/handbooktobirdso02gou/page/n374/mode/1up",
+   "scans": [
+    "https://archive.org/details/handbooktobirdso02gou/page/n374/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "habits2",
+   "kind": "quotation",
+   "volume": "gould1865-2",
+   "leaf": 375,
+   "page": "363",
+   "lines": [
+    [
+     375,
+     24
+    ],
+    [
+     376,
+     3
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 375,
+     "page": "363",
+     "text_layer": "In habits, manners, and general economy the European and Australian species approximate most closely; their flesh is similar in flavour, and the one is as highly esteemed and as much sought after for the table in Australia as the other is in Kurope; as regards external appearance, however, no comparison can be made between the two birds; for, while the male of the Anas boschas during the greater part of the year is remarkable for the beauty of his plumage, the Azas superciliosa, being subject to but little periodical change, is gene-",
+     "text": "In habits, manners, and general economy the European and Australian species approximate most closely; their flesh is similar in flavour, and the one is as highly esteemed and as much sought after for the table in Australia as the other is in Europe; as regards external appearance, however, no comparison can be made between the two birds; for, while the male of the Anas boschas during the greater part of the year is remarkable for the beauty of his plumage, the Anas superciliosa, being subject to but little periodical change, is gene-",
+     "differences": [
+      {
+       "text_layer": "Kurope;",
+       "scan": "Europe;"
+      },
+      {
+       "text_layer": "the Azas",
+       "scan": "the Anas"
+      }
+     ]
+    },
+    {
+     "leaf": 376,
+     "page": "364",
+     "text_layer": "rally clothed in a sombre-coloured dress; neither do the sexes offer sufficient difference of colour by which the one may be distinguished from the other.",
+     "text": "rally clothed in a sombre-coloured dress; neither do the sexes offer sufficient difference of colour by which the one may be distinguished from the other.",
+     "differences": [],
+     "joins": "continues; the word is divided between the pages"
+    }
+   ],
+   "scan": "https://archive.org/details/handbooktobirdso02gou/page/n374/mode/1up",
+   "scans": [
+    "https://archive.org/details/handbooktobirdso02gou/page/n374/mode/1up",
+    "https://archive.org/details/handbooktobirdso02gou/page/n375/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 2 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "nest1",
+   "kind": "quotation",
+   "volume": "gould1865-2",
+   "leaf": 376,
+   "page": "364",
+   "lines": [
+    [
+     376,
+     3
+    ],
+    [
+     376,
+     5
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 376,
+     "page": "364",
+     "text_layer": "Arms of the sea, rivers with sedgy banks, lagoons, and water-holes are its favourite places of resort.",
+     "text": "Arms of the sea, rivers with sedgy banks, lagoons, and water-holes are its favourite places of resort.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/handbooktobirdso02gou/page/n375/mode/1up",
+   "scans": [
+    "https://archive.org/details/handbooktobirdso02gou/page/n375/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "voice1",
+   "kind": "quotation",
+   "volume": "gould1865-2",
+   "leaf": 376,
+   "page": "364",
+   "lines": [
+    [
+     376,
+     5
+    ],
+    [
+     376,
+     13
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 376,
+     "page": "364",
+     "text_layer": "I met with it often and under every variety of circumstance, sometimes in flocks, at others either singly or in pairs, and not unfrequently im company with other species. ‘The tameness of its disposition depends much upon whether the locality has or has not been frequented by man; in some of the rivers in Recherche Bay in ‘Tasmania and others in the interior of the continent of Australia, which are rarely visited, it evinced much less shyness than when observed on the waters of the populated districts.",
+     "text": "I met with it often and under every variety of circumstance, sometimes in flocks, at others either singly or in pairs, and not unfrequently in company with other species. The tameness of its disposition depends much upon whether the locality has or has not been frequented by man; in some of the rivers in Recherche Bay in Tasmania and others in the interior of the continent of Australia, which are rarely visited, it evinced much less shyness than when observed on the waters of the populated districts.",
+     "differences": [
+      {
+       "text_layer": "unfrequently im company",
+       "scan": "unfrequently in company"
+      },
+      {
+       "text_layer": "species. ‘The tameness",
+       "scan": "species. The tameness"
+      },
+      {
+       "text_layer": "in ‘Tasmania",
+       "scan": "in Tasmania"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/handbooktobirdso02gou/page/n375/mode/1up",
+   "scans": [
+    "https://archive.org/details/handbooktobirdso02gou/page/n375/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 3 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "habits3",
+   "kind": "quotation",
+   "volume": "gould1865-2",
+   "leaf": 376,
+   "page": "364",
+   "lines": [
+    [
+     376,
+     13
+    ],
+    [
+     376,
+     15
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 376,
+     "page": "364",
+     "text_layer": "It is everywhere either a stationary species or subject to very partial migrations.",
+     "text": "It is everywhere either a stationary species or subject to very partial migrations.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/handbooktobirdso02gou/page/n375/mode/1up",
+   "scans": [
+    "https://archive.org/details/handbooktobirdso02gou/page/n375/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "nest2",
+   "kind": "quotation",
+   "volume": "gould1865-2",
+   "leaf": 376,
+   "page": "364",
+   "lines": [
+    [
+     376,
+     15
+    ],
+    [
+     376,
+     19
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 376,
+     "page": "364",
+     "text_layer": "In the choice of a breeding-place it appears to be influenced by circumstances, sometimes depositing its eggs among long grass and sedges, and not unfrequently resorting to hollow spouts and boles of trees for the same purpose.",
+     "text": "In the choice of a breeding-place it appears to be influenced by circumstances, sometimes depositing its eggs among long grass and sedges, and not unfrequently resorting to hollow spouts and boles of trees for the same purpose.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/handbooktobirdso02gou/page/n375/mode/1up",
+   "scans": [
+    "https://archive.org/details/handbooktobirdso02gou/page/n375/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "size1",
+   "kind": "quotation",
+   "volume": "gould1865-2",
+   "leaf": 376,
+   "page": "364",
+   "lines": [
+    [
+     376,
+     19
+    ],
+    [
+     376,
+     22
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 376,
+     "page": "364",
+     "text_layer": "Nine eggs, taken in September from the hollow part of a tree at: Moore’s River in Western Australia, were of a dark cream-colour, two inches and a quarter long by one inch and five-eighths broad.",
+     "text": "Nine eggs, taken in September from the hollow part of a tree at Moore’s River in Western Australia, were of a dark cream-colour, two inches and a quarter long by one inch and five-eighths broad.",
+     "differences": [
+      {
+       "text_layer": "at: Moore’s",
+       "scan": "at Moore’s"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/handbooktobirdso02gou/page/n375/mode/1up",
+   "scans": [
+    "https://archive.org/details/handbooktobirdso02gou/page/n375/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "look1",
+   "kind": "quotation",
+   "volume": "gould1865-2",
+   "leaf": 376,
+   "page": "364",
+   "lines": [
+    [
+     376,
+     23
+    ],
+    [
+     376,
+     25
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 376,
+     "page": "364",
+     "text_layer": "Head very dark brown; a narrow line above the eye, a broad stripe from the bill beneath the eye, and the throat buff",
+     "text": "Head very dark brown; a narrow line above the eye, a broad stripe from the bill beneath the eye, and the throat buff",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/handbooktobirdso02gou/page/n375/mode/1up",
+   "scans": [
+    "https://archive.org/details/handbooktobirdso02gou/page/n375/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": true
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  }
+ ],
+ "page": {
+  "new_layout": {
+   "all": {
+    "items": [
+     "range1",
+     "range2",
+     "range3",
+     "habitat1",
+     "range4",
+     "habits1",
+     "habits2",
+     "nest1",
+     "voice1",
+     "habits3",
+     "nest2",
+     "size1",
+     "look1"
+    ]
+   }
+  }
+ },
+ "left_out": [],
+ "dropped": [
+  {
+   "item": "name1",
+   "leaf": 375,
+   "parts": [
+    "Nat., vol. i. p. 537. leucophrys, Forst."
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "name2",
+   "leaf": 375,
+   "parts": [
+    [
+     "Anas superciliosa, Gould,",
+     "vii. pl. 9."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  }
+ ],
+ "uses": [
+  "range1",
+  "range2",
+  "range3",
+  "habitat1",
+  "range4",
+  "habits1",
+  "habits2",
+  "nest1",
+  "voice1",
+  "habits3",
+  "nest2",
+  "size1",
+  "look1"
+ ]
+}

@@ -1,0 +1,92 @@
+{
+ "about": "answers of the second reading, one per part (item id, then the number of the part), each with the words that were given",
+ "entries": {
+  "s-1": {
+   "same": true,
+   "words": "206. ANUMBIUS ACUTICAUDATUS (Less.). (FIREWOOD-GATHERER.)"
+  },
+  "voice1-1": {
+   "same": true,
+   "note": "Tildes on Añumbi and Leñatero are in the print; the quotation marks round Firewood-Gatherer are curly double marks in the print as in the words.",
+   "words": "This is a common and very well-known species throughout the Argentine country and Patagonia, also in Uruguay and Paraguay, and is variously called Espinero (Thorn-bird), Tiru-riru, in imitation of its note, and Añumbi (the Guarani name); but its best known name is Leñatero, or “Firewood-Gatherer,” from the quantity of sticks which it collects for building-purposes."
+  },
+  "habitat1-1": {
+   "same": true,
+   "words": "The Firewood-Gatherer is a resident in Argentina, and pairs for life."
+  },
+  "food1-1": {
+   "same": true,
+   "note": "The print divides com-pany at a line end; read as one word.",
+   "words": "Sometimes the young birds remain with their parents for a period of three or four months, all the family going about and feeding in company, and roosting together in the old nest."
+  },
+  "nest1-1": {
+   "same": true,
+   "words": "The nest and the tree"
+  },
+  "nest1-2": {
+   "same": true,
+   "words": "where it is placed are a favourite resort all the year round."
+  },
+  "voice2-1": {
+   "same": true,
+   "words": "Here the birds sit perched a great deal, and repeat at intervals a song or call, composed of four or five loud ticking chirps, followed by a long trilling note."
+  },
+  "food2-1": {
+   "same": true,
+   "words": "They feed exclusively on the ground, where they creep about, carrying the body horizontally and intently searching for insects."
+  },
+  "habits2-1": {
+   "same": true,
+   "words": "If the tree is to its liking, it matters not how much exposed to the winds it may be, or how close to a human habitation, for the bird is utterly unconcerned by the presence of man."
+  },
+  "nest3-1": {
+   "same": true,
+   "words": "It consequently goes far afield in quest of a fresh one, and having got one to its liking, carefully takes it up exactly by the middle, and, carrying it like a balancing-pole, returns to the nest, where, if one end happens to hit against a projecting twig, it drops like the first."
+  },
+  "habitat2-1": {
+   "same": true,
+   "note": "The print divides dis-couraged at a line end; read as one word.",
+   "words": "The bird is not discouraged, but, after a brief interview with its mate, flies cheerfully away to gather more wood."
+  },
+  "size3-1": {
+   "same": true,
+   "words": "The nest of the Añumbi is about two feet in depth, and from ten to twelve inches in diameter, and rests in an oblique position amongst the branches."
+  },
+  "nest5-1": {
+   "same": true,
+   "note": "Not certain from the print: 'passage-' stands at a line end and 'way' begins the next line, so the print does not show whether the hyphen of 'passage-way' (as the words have it) belongs to the word or only to the line division. All other letters and marks agree.",
+   "words": "The entrance is at the top, and a crooked or spiral passage-way leads down to the lower extremity, where the breeding-chamber is situated; this is lined with wool and soft grass, and five white eggs are laid, varying considerably in form, some being much more sharply pointed than others."
+  },
+  "nest9-1": {
+   "same": true,
+   "words": "Two or three nests are sometimes seen on one tree, and Azara says he has seen as many as six."
+  },
+  "size4-1": {
+   "same": true,
+   "note": "Concepcion is printed without an accent, as in the words.",
+   "words": "Mr. Barrows observed the bird at Concepcion, where it is very common, and writes that in that district the nest is sometimes four feet long with an average diameter of two feet, and that the same nest in some cases is used for several seasons successively; also that several nests are sometimes joined together and all occupied at the same time."
+  },
+  "range1-1": {
+   "same": true,
+   "words": "Hab. Argentina, Uruguay, Paraguay."
+  },
+  "number1-1": {
+   "same": true,
+   "note": "The point in 8·3 is a raised point in the print.",
+   "words": "whole length 8·3 inches"
+  },
+  "number2-1": {
+   "same": true,
+   "note": "The points in 8·3 and 3·6 are raised points in the print.",
+   "words": "whole length 8·3 inches, wing 3·6"
+  },
+  "nest10-1": {
+   "same": true,
+   "words": "To build, the Añumbi makes choice of an isolated tree in an open situation, and prefers a dwarf tree with very scanty foliage; for small projecting twigs and leaves hinder the worker when carrying up sticks."
+  },
+  "nest11-1": {
+   "same": true,
+   "words": "The bird uses large sticks for building, and drops a great many; frequently as much fallen material as would fill a barrow lies under the tree."
+  }
+ }
+}

@@ -1,0 +1,873 @@
+{
+ "about": "A second reader’s verdict on every line, note, title and name of a page in sections. Each reading is held to the very words read: “key_sha256” is the SHA-256 of the line, then “ ⟵ ”, then the words it rests on joined by “ ¦ ” (sections.reading_key); the generator makes those words anew from the pinned sources and looks the hash up. “rests_on” names where those words stand. The grounds themselves are not kept (they may be sentences of Wikipedia’s); a reader’s note is kept with any row of five words or more of such a sentence cut short. Written by tools/sections_readings.py.",
+ "readings": [
+  {
+   "bird": "Nyctibius grandis",
+   "fact": "lead1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A moaning growl in the dark: that sound, all its own, is what this bird is best known for. It echoes through the night of the American tropics.",
+   "key_sha256": "c5f41ccf0a2d7a6aaa61b6c39b319b6bfe4949e14e64ba1e8093d27a1d8e8bf3",
+   "note": "Grounds: \"best known for […]\". \"All its own\" renders distinctive and \"American tropics\" renders Neotropical.",
+   "rests_on": [
+    "wp:lead/p3/s1"
+   ]
+  },
+  {
+   "bird": "Nyctibius grandis",
+   "fact": "lead2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It is awake and busy at night, much as owls are.",
+   "key_sha256": "a482716b8fe1f2022966c0e41b474504462c72de27adfc227b34efe2be2496b6",
+   "note": "Grounds: \"Much like owls […].\" The line only puts nocturnal in plainer words.",
+   "rests_on": [
+    "wp:lead/p2/s1"
+   ]
+  },
+  {
+   "bird": "Nyctibius grandis",
+   "fact": "lead3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It hunts from high perches, flying out to seize large insects and small animals with a backbone.",
+   "key_sha256": "0665e5ba3b0c95712aaa53049f909494c5e335af0ab35f6778c2ed8f6cdaac15",
+   "note": "Grounds: \"preys on large […]\". \"Small animals with a backbone\" is a plain rendering of small vertebrates.",
+   "rests_on": [
+    "wp:lead/p2/s2"
+   ]
+  },
+  {
+   "bird": "Nyctibius grandis",
+   "fact": "big1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "No other kind of potoo is as big.",
+   "key_sha256": "de8bfe8bde4ee6114ed9a7057c5ec51dcf7aefd5ade8ffbc726f11636e2495bf",
+   "note": "Grounds: \"is the largest […]\", which the line restates.",
+   "rests_on": [
+    "wp:lead/p1/s1"
+   ]
+  },
+  {
+   "bird": "Nyctibius grandis",
+   "fact": "look1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its head is large for its body. The eyes are big and dark brown; the beak is short but wide.",
+   "key_sha256": "b3aaf417a0ec0a148b4b494de08fd7019f15eca4f12ed7edb0408fb5a63c0227",
+   "note": "Grounds: \"large head in […]\", which the line matches.",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Nyctibius grandis",
+   "fact": "look2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It has oval wings and a long tail. Its feathers are black, grey, white and burgundy.",
+   "key_sha256": "7b324b64c2abb97d100b398fd57902678ef8f6c283f5a45cab601f4ab752bef0",
+   "note": "Grounds: \"wings are elliptical\" (oval), \"tail is elongated\" (long), \"feathers are white […]\" (same four colours).",
+   "rests_on": [
+    "wp:Description/p1/s2"
+   ]
+  },
+  {
+   "bird": "Nyctibius grandis",
+   "fact": "look2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "White bars run across the tail. Otherwise the tail has the same colours as the rest of the bird.",
+   "key_sha256": "81ae206a09957cd35e684bbc179c3488087f3a2130f5e6dc82df533bf2f7b43e",
+   "note": "Grounds: \"tail colors match […]\", which the line matches.",
+   "rests_on": [
+    "wp:Description/p1/s3"
+   ]
+  },
+  {
+   "bird": "Nyctibius grandis",
+   "fact": "hab1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In general its home is forested country, humid or semi-humid.",
+   "key_sha256": "9681c69981e1cf42f773af7037f6835ca12292f2070e651a3e2d0660d2629e4d",
+   "note": "Grounds: \"In general ... distributed from humid […]\". The hedge \"in general\" is kept.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p2/s1"
+   ]
+  },
+  {
+   "bird": "Nyctibius grandis",
+   "fact": "hab1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It is mostly found in thick lowland forest, at the edges of forests and in clearings.",
+   "key_sha256": "4e2d8a05caf88af78a0a511295995bcde4cd10194e1d4b68813a0272e28f4cfd",
+   "note": "Grounds: \"found mostly in […]\". The hedge \"mostly\" is kept and \"thick\" renders dense.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p2/s3"
+   ]
+  },
+  {
+   "bird": "Nyctibius grandis",
+   "fact": "elev",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "It may live in foothills, up to […]",
+   "key_sha256": "8e2fdf39ae912b8a4c693c26b6ecb718a5e6d275e3729bd5bf511c5c0ff487de",
+   "note": "Grounds: \"may also range […])\". The line keeps \"may\", \"up to\", \"about\" and the figure; \"live in\" for \"range into\" is a plainer wording.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p2/s4"
+   ]
+  },
+  {
+   "bird": "Nyctibius grandis",
+   "fact": "branch",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "How thick its perch branch is: usually 20–30 cm",
+   "key_sha256": "5c98c3bd26e462e6ea34de9a1bb56ddea4643e49ea0b7d034a8c4aa9918a3042",
+   "note": "\"usually 20 to […] ... in diameter\": the hedge, span and unit are kept, and thickness means diameter.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p3/s2"
+   ]
+  },
+  {
+   "bird": "Nyctibius grandis",
+   "fact": "h-day",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "By day, higher than: usually 12 m",
+   "key_sha256": "21c779b321eb5d1482f583806f9933b322ec667dd855e95881c7485982b33ded",
+   "note": "\"In the day ... usually higher than […] ... above ground level\": the hedge and figure are kept.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p3/s1"
+   ]
+  },
+  {
+   "bird": "Nyctibius grandis",
+   "fact": "h-nest",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "The nest, at least: 10 m",
+   "key_sha256": "61018d95e089f6d41c98d91ea7563cab6e95f3c4410b8cc1317e459d92999299",
+   "note": "\"The nest is ... at least 10 […]\": the figure and \"at least\" are kept.",
+   "rests_on": [
+    "wp:Breeding/p1/s2"
+   ]
+  },
+  {
+   "bird": "Nyctibius grandis",
+   "fact": "h-night",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "After dark it may come down to: 1.5 m",
+   "key_sha256": "1139621e4ef1871d67b7ed72b0d2c8a1ee1af84968bc475f4939961c522db120",
+   "note": "\"At night time […] ... above the ground\": the hedge \"may\" and the figure are kept.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p3/s3"
+   ]
+  },
+  {
+   "bird": "Nyctibius grandis",
+   "fact": "hab2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It may also live in forest that has grown back and in open woodland, plantations among them, and is sometimes seen near meadows.",
+   "key_sha256": "faf74dc51029081350442756138152aaea619dc188f8b5fd0627cf907b2fe458",
+   "note": "\"It may also […]\": the hedges are kept, and leaving out the foothills is allowed.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p2/s4"
+   ]
+  },
+  {
+   "bird": "Nyctibius grandis",
+   "fact": "hab2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "But it always needs trees or the like, to have a perch that it can blend into.",
+   "key_sha256": "1399a4ee644b442f429ddbb7296d8f3dccd7750799c6b95f657b1772b78d1401",
+   "note": "\"they always require […]\" matches \"trees or the like\" and a perch it can blend into.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p2/s4"
+   ]
+  },
+  {
+   "bird": "Nyctibius grandis",
+   "fact": "food1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Mostly it eats big insects that fly. Above all: large beetles, katydids, and the group of insects that holds crickets and grasshoppers.",
+   "key_sha256": "a28bf10cd5ae10d705c974ba4aae52497c4365c20fff8200b4d8b7eade4fca20",
+   "note": "\"mostly large flying insects […])\": \"mostly\" and \"especially\" are kept, and Orthoptera is plainly reworded.",
+   "rests_on": [
+    "wp:Feeding/p1/s1"
+   ]
+  },
+  {
+   "bird": "Nyctibius grandis",
+   "fact": "food2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Birds and bats are also caught, now and then.",
+   "key_sha256": "8bde812d33b093300ba4b4b5c526f252ec23cc941ba842df0755729c740c2c11",
+   "note": "\"Bats and birds […]\" matches \"now and then\".",
+   "rests_on": [
+    "wp:Feeding/p1/s2"
+   ]
+  },
+  {
+   "bird": "Nyctibius grandis",
+   "fact": "chick",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "One young chick weighed: 220 g",
+   "key_sha256": "ed129010649caf0fd265d2572f8af0e54966ff339a24491b8e2c8db4586b509d",
+   "note": "\"A chick of […]\": it is a single chick, and \"young\" fits \"a few days old\".",
+   "rests_on": [
+    "wp:Breeding/p1/s4"
+   ]
+  },
+  {
+   "bird": "Nyctibius grandis",
+   "fact": "nest1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "For its nest it uses a shallow dip on a thick branch of a tree.",
+   "key_sha256": "774e4fbf8c7172b242c5bfc6a091bf5c023aa0d863a4901e2674126a193ae483",
+   "note": "\"The nest is […]\" matches \"a shallow dip on a thick branch of a tree\".",
+   "rests_on": [
+    "wp:Breeding/p1/s2"
+   ]
+  },
+  {
+   "bird": "Nyctibius grandis",
+   "fact": "season1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Nesting has typically been noted from February to August. Yet in one part of its range or another, breeding birds may be met nearly all year.",
+   "key_sha256": "e519e3b3dc90ae6aa02531bfeed08ccc2c386c988924890380ffce81dcbcfc4e",
+   "note": "Matches 'typically February to August' and 'depending on the […]'. The hedges are kept.",
+   "rests_on": [
+    "wp:Breeding/p1/s1"
+   ]
+  },
+  {
+   "bird": "Nyctibius grandis",
+   "fact": "eggs1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The egg is white and lightly spotted. It measures about 5.2 cm by 3.8 cm.",
+   "key_sha256": "0821ab8bad9837a4e8b11e7effbf1df76abf08b7141719045f8e643610ab54e8",
+   "note": "The grounds give a 'single white […]'. The figures and the 'about' are kept.",
+   "rests_on": [
+    "wp:Breeding/p1/s2"
+   ]
+  },
+  {
+   "bird": "Nyctibius grandis",
+   "fact": "young1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "About a month passes before the young one is seen at the nest on its own. Not much is known of how it is brooded.",
+   "key_sha256": "6fef6e13a8cde9bbc6a680b877d979d9dd3357d5e1db5bf121808db7328eb36c",
+   "note": "Matches 'Few details are […]' and 'about a month […]'.",
+   "rests_on": [
+    "wp:Breeding/p1/s3"
+   ]
+  },
+  {
+   "bird": "Nyctibius grandis",
+   "fact": "young2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "After about 5 weeks, a young bird in the nest looks like a grown one at two-thirds the size, though more lightly built and paler, with a shorter tail and a smaller bill.",
+   "key_sha256": "c0d527dbaadaaf8cd204a5bf2a2793904c008ecbb4a1927e1bf92304bbafefe8",
+   "note": "Matches 'After about 5 […]'. Leaving out the rictal bristles is an omission, not a fault.",
+   "rests_on": [
+    "wp:Breeding/p1/s5"
+   ]
+  },
+  {
+   "bird": "Nyctibius grandis",
+   "fact": "fledge1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The time it needs before it can fly must be 2 months or more. Once that time is over, the young do not come back to the nesting place.",
+   "key_sha256": "833121db5e59c3503404767d766c98665e5e85d9e3aeb33be50df756f835596e",
+   "note": "Matches 'The fledging period […]' and 'the offspring do […]'.",
+   "rests_on": [
+    "wp:Breeding/p1/s6",
+    "wp:Breeding/p1/s7"
+   ]
+  },
+  {
+   "bird": "Nyctibius grandis",
+   "fact": "beh1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "By day it normally perches on a tree stump, holding itself upright. It gets overlooked, because it looks like a piece of the stump.",
+   "key_sha256": "18047dafe87d7de3934beaa31f999acfd79ce8b9450b4b084403eec8f7f8ec5d",
+   "note": "Matches 'Normally, during the […]'.",
+   "rests_on": [
+    "wp:Behavior/p1/s3"
+   ]
+  },
+  {
+   "bird": "Nyctibius grandis",
+   "fact": "beh1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "This camouflage comes not from its colours alone, but from the place where it sits.",
+   "key_sha256": "4269829f149c0b24675b44f8f32fb1b03ce2ca3cec31f234df6f1bfa4d00a664",
+   "note": "Matches 'a camouflage, not […]'.",
+   "rests_on": [
+    "wp:Behavior/p1/s3"
+   ]
+  },
+  {
+   "bird": "Nyctibius grandis",
+   "fact": "hunt1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "When it is out for food, it is usually seen on a perch far above the ground. It waits there for prey to fly past, darts out at it, and comes back to the branch with its catch.",
+   "key_sha256": "0d1981f30bbfc90e29649c722d9aa120c123828d7f1d64752ac26e2403586461",
+   "note": "Matches 'usually seen perched […]' and 'wait until some […]'. The 'usually' is kept.",
+   "rests_on": [
+    "wp:Behavior/p1/s1",
+    "wp:Feeding/p1/s3"
+   ]
+  },
+  {
+   "bird": "Nyctibius grandis",
+   "fact": "hunt1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "After the pounce it nearly always goes back to the perch it left.",
+   "key_sha256": "a648ad09dfcedeb1d4f198c08c9fb45740057ee1f917ad8ddf1f8c0ecd436b2e",
+   "note": "Matches 'almost always returns […]'. The hedge is kept as 'nearly always'.",
+   "rests_on": [
+    "wp:Behavior/p1/s2"
+   ]
+  },
+  {
+   "bird": "Nyctibius grandis",
+   "fact": "beh3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "These birds are shy and keep to themselves.",
+   "key_sha256": "317feaa0b9d4917b080c09b5a8256311b1a82044140623ace3cc334416b1c1ca",
+   "note": "Matches 'Great potoos are […]'.",
+   "rests_on": [
+    "wp:Behavior/p1/s5"
+   ]
+  },
+  {
+   "bird": "Nyctibius grandis",
+   "fact": "guard1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "All day long the grown birds stay close to the nest. They count on their camouflage to keep the young safe.",
+   "key_sha256": "f2fb3e42cd7534f4e487f7650bb36ee08d26d397d612146bebbad4066dae5b0b",
+   "note": "Matches \"Adults stay near […].\"",
+   "rests_on": [
+    "wp:Breeding/p2/s2"
+   ]
+  },
+  {
+   "bird": "Nyctibius grandis",
+   "fact": "which",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Mexico, Guatemala and Brazil are filled whole, though the sentence names only the south of Mexico, the north-east of Guatemala and the south-east of Brazil.",
+   "key_sha256": "311f041e51e7e349d72a9924c695c6b2457493be554652d28583ca8f4735f606",
+   "note": "The legend fills Mexico, Guatemala and Brazil from \"southern Mexico\", \"northeastern Guatemala\" and \"southeastern Brazil\". The line describes that accurately.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s1"
+   ]
+  },
+  {
+   "bird": "Nyctibius grandis",
+   "fact": "rng1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It is found widely in Central America and in South America.",
+   "key_sha256": "3fb957ccae2afb48b06676c57f2145b89545d2a08a6e2227ace2ffacc61fbce6",
+   "note": "Matches \"widely distributed in […].\"",
+   "rests_on": [
+    "wp:lead/p1/s1"
+   ]
+  },
+  {
+   "bird": "Nyctibius grandis",
+   "fact": "rng2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its range starts in southern Mexico, passes through north-eastern Guatemala and takes in most of Central America. Going down through South America, it reaches Bolivia and south-eastern Brazil and no further.",
+   "key_sha256": "cda8d60f7128b818b70f49c2f3730253bffff5f9bcb87f70c7b679e51a09d3c2",
+   "note": "Matches \"from southern Mexico […]\". \"No further\" restates \"as far as\".",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s1"
+   ]
+  },
+  {
+   "bird": "Nyctibius grandis",
+   "fact": "con1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Only one threat to this bird is known: the clearing of forests.",
+   "key_sha256": "631d8f86fdf71cb538ced11eddba3e2379021d354b2faf3d478a7012f1dd9ebd",
+   "note": "Matches \"Forest clearing is […].\"",
+   "rests_on": [
+    "wp:Conservation/p1/s3"
+   ]
+  },
+  {
+   "bird": "Nyctibius grandis",
+   "fact": "con1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It is normally called uncommon. Yet where forests are less disturbed it turns up often, and near the limits of its range it often proves to be rare.",
+   "key_sha256": "0710625e86a1e8eaf4120f773246a7a0dc5d3c60b4cd63b08089a2a6647d035a",
+   "note": "Keeps \"normally described as 'uncommon'\", \"occurs frequently in […]\".",
+   "rests_on": [
+    "wp:Conservation/p1/s2"
+   ]
+  },
+  {
+   "bird": "Nyctibius grandis",
+   "fact": "con2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In country districts of Brazil, people sometimes eat potoos, though only a little: the birds have not much meat on them and are hard to find.",
+   "key_sha256": "6ca26bf98767dfe6565d02a66e8dedad72d1c9e41dafcd5d09e5620907260063",
+   "note": "Matches \"rural area of […].\"",
+   "rests_on": [
+    "wp:Conservation/p2/s1"
+   ]
+  },
+  {
+   "bird": "Nyctibius grandis",
+   "fact": "con2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "People there believe that the feathers hold powers. So the birds are hunted for parts of their bodies, which are used in ceremonies.",
+   "key_sha256": "5be874d50b8bfbdef17f1b4409862ef9045f8c68711d14ad3858f1c164d46fcb",
+   "note": "\"Feathers are believed […]\". Leaving out \"chastity\" adds nothing.",
+   "rests_on": [
+    "wp:Conservation/p2/s2"
+   ]
+  },
+  {
+   "bird": "Nyctibius grandis",
+   "fact": "pred1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A grown potoo probably has few natural enemies. But its eggs, its nestlings and its newly fledged young are, it seems, not rarely eaten by other animals.",
+   "key_sha256": "b27484b2856858f6ce5d1c1d7b2b851ce6808f8bd67662a0cb169e97439288fd",
+   "note": "The hedges are kept: \"likely has few […]\" and \"apparently not uncommon\" predation of eggs […].",
+   "rests_on": [
+    "wp:Breeding/p2/s1"
+   ]
+  },
+  {
+   "bird": "Nyctibius grandis",
+   "fact": "pred2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In Costa Rica the animals thought to rob its nests include collared forest falcons, tayras and monkeys. None of this is confirmed.",
+   "key_sha256": "0ad49b7202f0d185fa0478d899913a915eb4465c5e92f87a92c01b61e6cf4e97",
+   "note": "\"While not confirmed\", the nest predators in Costa Rica […]\". The line keeps the hedge.",
+   "rests_on": [
+    "wp:Breeding/p2/s3"
+   ]
+  },
+  {
+   "bird": "Nyctibius grandis",
+   "fact": "ff1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "At night its eyes can give it away: they shine back the light, and so the bird can be found as it sits upright on a post, a roost or a slanting tree trunk.",
+   "key_sha256": "afc489f3c896afd61b8833d66b47f2d76e49106412794a6b0cadf04025e23faa",
+   "note": "The line matches \"can be located […]\"; \"slanting\" is a plainer word for \"angled\".",
+   "rests_on": [
+    "wp:Behavior/p1/s4"
+   ]
+  },
+  {
+   "bird": "Nyctibius grandis",
+   "fact": "ff2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Very often a bird comes back night after night to hunt from the same perch.",
+   "key_sha256": "e44bec8e227942ba5302ed13d1d92f72c4ed33eda242c8efe7e3665d14fc7b8b",
+   "note": "The source says \"Very often birds […]\", and the line keeps the hedge \"Very often\".",
+   "rests_on": [
+    "wp:Feeding/p1/s4"
+   ]
+  },
+  {
+   "bird": "Nyctibius grandis",
+   "fact": "ff3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The name of its genus, Nyctibius, is from an Ancient Greek word that means night-living: nux for night, bios for life.",
+   "key_sha256": "02ab1a55cbbc9e85e512f7802bb3533e57ed3e840abc9b135fe932f1ea1245a9",
+   "note": "This matches \"from Ancient Greek […]'\". Leaving out the word nuktibios is no fault.",
+   "rests_on": [
+    "wp:Taxonomy/p1/s4"
+   ]
+  },
+  {
+   "bird": "Nyctibius grandis",
+   "fact": "nam1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It is also called the grand potoo.",
+   "key_sha256": "22409fa2fb2893196de7d626e7263dc8ec3562e0752ee5f2d6034d11434a2575",
+   "note": "The source says \"The great potoo […])\".",
+   "rests_on": [
+    "wp:lead/p1/s1"
+   ]
+  },
+  {
+   "bird": "Nyctibius grandis",
+   "fact": "nam2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Johann Friedrich Gmelin, a naturalist from Germany, described it formally in 1789. He counted it among the birds that are like nightjars and called it Caprimulgus grandis.",
+   "key_sha256": "0a228feb697685f9a9e42caeebf5ad50c9422ed008390c0f8b6abbfcc91b82ed",
+   "note": "This matches \"formally described in […]\" and \"placed it with […]\".",
+   "rests_on": [
+    "wp:Taxonomy/p1/s1",
+    "wp:Taxonomy/p1/s2"
+   ]
+  },
+  {
+   "bird": "Nyctibius grandis",
+   "fact": "nam3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Louis Pierre Vieillot, a French ornithologist, set up the genus Nyctibius in 1816. Today this bird is one of seven potoos placed in it.",
+   "key_sha256": "8024b9cdbc3b0e45af8a4114df6f788844b4eb16ad5204db483d6a7a0a6f17e5",
+   "note": "This matches \"one of the […]\".",
+   "rests_on": [
+    "wp:Taxonomy/p1/s3"
+   ]
+  },
+  {
+   "bird": "Nyctibius grandis",
+   "fact": "nf-span",
+   "kind": "none",
+   "round": "601",
+   "verdict": "true",
+   "line": "Not shown: a wingspan. Read for it: Wikipedia, “Great potoo”, the revision of 14 November 2026, gives it only in a list under “Description”, which this page does not cite: no sentence of the article gives one. Wikidata, item Q1262284, revision 2543485816: no wingspan.",
+   "key_sha256": "1568b54eb8365dd8390801119e060f4c70e94f22ee8c1c9b10fe3f03dca699ae",
+   "note": "The wingspan stands only in the list under \"Description\" (\"Range in wingspan: 700 to 804 mm\", \"Average wingspan: 734.8 mm\"), and no sentence gives one. Wikidata has no P2050 statement."
+  },
+  {
+   "bird": "Nyctibius grandis",
+   "fact": "nf-weight",
+   "kind": "none",
+   "round": "601",
+   "verdict": "true",
+   "line": "Not shown: the weight of a grown bird. Read for it: Wikipedia, “Great potoo”, the revision of 14 November 2026, gives weights only in a list under “Description”, which this page does not cite; the one weight in a sentence is a chick’s, and the page shows it. Wikidata, item Q1262284, revision 2543485816: no weight.",
+   "key_sha256": "9f0b5a03cef0ff6bb90e1114f69426d907517d61972e33761a43ed4355fc58b7",
+   "note": "The adult mass stands only in the list under \"Description\" (\"Range in mass: 360 to 650 g\"). The one sentence with a weight is \"A chick of […]\", and Wikidata has no P2067 statement."
+  },
+  {
+   "bird": "Nyctibius grandis",
+   "fact": "note-1",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "Heights above the ground. By day it normally perches or nests in big trees; at night it may move to a lower perch and hunt from there.",
+   "key_sha256": "62fc2050cd830549083cd5c7ec120156a21e4905f89571188574a173a54bb177",
+   "note": "This matches \"In the day […] ... within big trees\" and \"At night time […] ... from which they hunt\"; the hedges \"normally\" and \"may\" are kept.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p3/s1",
+    "wp:Breeding/p1/s2",
+    "wp:Distribution_and_habitat/p3/s3"
+   ]
+  },
+  {
+   "bird": "Nyctibius grandis",
+   "fact": "note-2",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "Two insects the article names among its prey. The pictures are stand-ins: a flying beetle for “beetles”, one cricket for “crickets”.",
+   "key_sha256": "af39e027c61c164a55ca71e8cd2d00aab23482b1be3b2d1284ea80bdd0973391",
+   "note": "The prey sentence names \"large beetles\" and \"crickets\" (within Orthoptera). Both pictures are judged stand-ins, as the note says.",
+   "rests_on": [
+    "wp:Feeding/p1/s1",
+    "wp:Feeding/p1/s1"
+   ]
+  },
+  {
+   "bird": "Nyctibius grandis",
+   "fact": "note-3",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "Filled only for sentences of Wikipedia’s. Central America and South America, named in the lines below, are not filled whole: inside them only Guatemala, Costa Rica, Brazil and Bolivia are filled, the lands that a sentence names. The lands between them stay plain. Costa Rica is marked as a breeding land, because a sentence tells of nests there.",
+   "key_sha256": "1c362f6a4f9a61790471f8c56b921667acbf61b66a2994c1ab3aa6e0d0291278",
+   "note": "The note matches the map's rule (Mexico, Guatemala, Brazil and Bolivia under Lives, Costa Rica under Breeds). The Costa Rica sentence does speak of \"great potoo […]\"; its hedge \"while not confirmed\" is about the predators, not the nests.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Breeding/p2/s3",
+    "wp:lead/p1/s1",
+    "wp:Distribution_and_habitat/p1/s1"
+   ]
+  },
+  {
+   "bird": "Nyctibius grandis",
+   "fact": "map-1",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Mexico” is filled and listed under “Lives”, for these words of Wikipedia’s: “southern Mexico”. The page fills it by this clause of its rule: the sentence names a part of the land; a part fills the land whole, as a book’s part does.",
+   "key_sha256": "721f2b58307e992e3072b65e937679ddc4a0030a4e25673ba3c50764a1dccc1b",
+   "note": "\"They range from […]\" says the bird lives in a part of Mexico. Under the rule that part fills the whole land.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s1"
+   ]
+  },
+  {
+   "bird": "Nyctibius grandis",
+   "fact": "map-2",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Guatemala” is filled and listed under “Lives”, for these words of Wikipedia’s: “northeastern Guatemala”. The page fills it by this clause of its rule: the sentence names a part of the land; a part fills the land whole, as a book’s part does.",
+   "key_sha256": "d3a584461938fba9fbaf504ea3c0ebfc53ffcbee3f0af5a425070a22332fc55f",
+   "note": "\"through northeastern Guatemala\" places the range in a part of Guatemala. Under the rule that part fills the whole land.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s1"
+   ]
+  },
+  {
+   "bird": "Nyctibius grandis",
+   "fact": "map-3",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Brazil” is filled and listed under “Lives”, for these words of Wikipedia’s: “southeastern Brazil”. The page fills it by this clause of its rule: the sentence names a part of the land; a part fills the land whole, as a book’s part does.",
+   "key_sha256": "86077ad185edbd641184183bbedbc43cd20483fbf56dd3295fa379141bc0821d",
+   "note": "\"as far as […]\" puts a part of Brazil inside the range. Under the rule that part fills the whole land.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s1"
+   ]
+  },
+  {
+   "bird": "Nyctibius grandis",
+   "fact": "map-4",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Bolivia” is filled and listed under “Lives”, for these words of Wikipedia’s: “Bolivia”. The page fills it by this clause of its rule: the sentence names the land as an end of the bird’s range, and on the map it joins the other fills.",
+   "key_sha256": "795839587348ee5e337727dcad1ebbb1b1537bc6b9feb5a868df1eb23fa6aa59",
+   "note": "\"as far as […]\" names Bolivia as reached by the range, its southern end.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s1"
+   ]
+  },
+  {
+   "bird": "Nyctibius grandis",
+   "fact": "map-5",
+   "kind": "map",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "On the map the area “Costa Rica” is filled and listed under “Breeds”, for these words of Wikipedia’s: “Costa Rica”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "b94e7fedc4dd7b88b45581c9a07310b4d3f7cadbba1cc7b532648987f6a34d14",
+   "note": "The sentence is about nest predators (\"Predators, while not […]\"). It names Costa Rica while speaking of something else, so it is unclear whether it carries a breeding fill, though nests there are implied.",
+   "rests_on": [
+    "wp:Breeding/p2/s3"
+   ]
+  },
+  {
+   "bird": "Nyctibius grandis",
+   "fact": "status-read-1",
+   "kind": "status",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wikidata gives this bird the Red List status “least concern” (from the Red List’s edition of 2021). The sentence of Wikipedia’s given as the ground states no other Red List status of the bird, and no newer year for its Red List status: the page need not show it beside Wikidata’s.",
+   "key_sha256": "432584604168038298022f9522101160bfe4963e1006fcc630f7e8c7b3970ea6",
+   "note": "\"the great potoo […]\" per the IUCN. The sentence states no other status and gives no year.",
+   "rests_on": [
+    "wp:Conservation/p1/s1"
+   ]
+  },
+  {
+   "bird": "Nyctibius grandis",
+   "fact": "label-1",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "The growl in the night",
+   "key_sha256": "857ef2ed1424cd3716d28beef40fb00b1db07fba0c556acbd2f5e90bbc1f391f",
+   "note": "\"best known for […]\" carries the title.",
+   "rests_on": [
+    "wp:lead/p3/s1",
+    "wp:lead/p2/s1",
+    "wp:lead/p2/s2"
+   ]
+  },
+  {
+   "bird": "Nyctibius grandis",
+   "fact": "label-2",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Size and look",
+   "key_sha256": "3e3f1190ebd15f254be3bd0e903ac9c36b2dd59441e6a6c7fcf2a9f5150c4926",
+   "note": "The part below covers size (\"largest potoo species\") and look (head, eyes, beak, wings, tail, feathers).",
+   "rests_on": [
+    "wp:lead/p1/s1",
+    "wp:Description/p1/s1",
+    "wp:Description/p1/s2",
+    "wp:Description/p1/s3"
+   ]
+  },
+  {
+   "bird": "Nyctibius grandis",
+   "fact": "label-3",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Eggs in a clutch",
+   "key_sha256": "291e425ecb0de7ee5fb0d126427f34fbf4ae7d9ae700edf657801423e42229b1",
+   "note": "\"with a single […]\" in the nest is the number of eggs laid there, which the title names.",
+   "rests_on": [
+    "wp:Breeding/p1/s2"
+   ]
+  },
+  {
+   "bird": "Nyctibius grandis",
+   "fact": "label-4",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "It had hatched a few days before.",
+   "key_sha256": "e282b757e49154d0bbbcd9cbfa23e9d92c8977be030b0b9c0fdbd07a30061c96",
+   "note": "The source says \"A chick of […]\". A chick a few days old had hatched a few days before, so the line adds nothing.",
+   "rests_on": [
+    "wp:Breeding/p1/s4"
+   ]
+  },
+  {
+   "bird": "Nyctibius grandis",
+   "fact": "label-5",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the game card, the nest is:",
+   "key_sha256": "ab247ea35f3b4496bdfdaa891b8f27a7c4b64e6c1a4f7c075638a52eb3e58d19",
+   "note": "The card prints \"nest: cavity\", and the label only introduces that word as the card's nest entry.",
+   "rests_on": [
+    "card:nest"
+   ]
+  },
+  {
+   "bird": "Nyctibius grandis",
+   "fact": "which",
+   "kind": "say",
+   "round": "602",
+   "verdict": "true",
+   "line": "Mexico, Guatemala and Brazil are filled whole, though the sentence names only the south of Mexico, the north-east of Guatemala and the south-east of Brazil.",
+   "key_sha256": "ba81feac70311f59fd57b1882787f77c7cc59f04f7f01e7b7dbc47cae00fdda2",
+   "note": "The map rule lists Lives: Mexico, Guatemala, Brazil, Bolivia. The sentence says only \"southern Mexico\", \"northeastern Guatemala\" and \"southeastern Brazil\", so the line correctly says those three lands are filled whole though only parts are named.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s1"
+   ]
+  },
+  {
+   "bird": "Nyctibius grandis",
+   "fact": "note-3",
+   "kind": "note",
+   "round": "602",
+   "verdict": "doubt",
+   "line": "Filled only for sentences of Wikipedia’s. Central America and South America, named in the lines below, are not filled whole: inside them only Guatemala, Brazil and Bolivia are filled, the lands that a sentence names for the range. The lands between them stay plain. Costa Rica, named under Conservation, is not filled either: the article names it only in passing, for the animals that may rob nests there.",
+   "key_sha256": "9557e6ed61b9712db44e8a0f0fc5ca789655e4b02bf44957610e023feac82d2f",
+   "note": "The map fills Mexico, Guatemala, Brazil and Bolivia, and Costa Rica is named only for \"Predators, while not […]\". But no ground shows that Costa Rica stands under a section called Conservation. Also, the line lists \"only Guatemala, Brazil and Bolivia\" as the lands a sentence names for the range, which holds only if Mexico counts as outside Central America.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:lead/p1/s1",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Breeding/p2/s3"
+   ]
+  },
+  {
+   "bird": "Nyctibius grandis",
+   "fact": "note-3",
+   "kind": "note",
+   "round": "603",
+   "verdict": "true",
+   "line": "Filled only for sentences of Wikipedia’s: the four lands that a sentence names for the range, which are Mexico, Guatemala, Brazil and Bolivia. Central America and South America, named in the lines below, are not filled whole, and the lands between the four stay plain. Costa Rica is not filled either: the sentence that names it is about the animals that may rob nests there, not about the range.",
+   "key_sha256": "dcfb501c7a76e8acda23ab6c6db1f5c48a78c58e162ae65a832910951d3d3cab",
+   "note": "The range sentence names southern Mexico, northeastern Guatemala, southeastern Brazil and Bolivia, plus Central and South America, and the map fills only those four lands. Costa Rica appears only in the sentence on nest predators ('while not confirmed'), so 'animals that may rob nests there' matches the grounds.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:lead/p1/s1",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Breeding/p2/s3"
+   ]
+  }
+ ]
+}

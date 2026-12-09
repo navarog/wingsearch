@@ -1,0 +1,26 @@
+{
+ "bird": "Dicrurus macrocercus",
+ "files": {
+  "sections/wikipedia/Black_drongo.html": {
+   "url": "https://en.wikipedia.org/wiki/Black_drongo",
+   "fetched": "2026-12-07T12:40:40Z",
+   "bytes": 369584,
+   "sha256": "97ac94e44dc92c2143915506184a7eca809478ceb954850d260c2069b5533079",
+   "licence": "CC BY-SA 4.0"
+  },
+  "sections/wikidata/Q46435.json": {
+   "url": "https://www.wikidata.org/wiki/Special:EntityData/Q46435.json",
+   "fetched": "2026-12-05T03:14:49Z",
+   "bytes": 146667,
+   "sha256": "c4f0cd986ab06078a6505ed7a4bd3831c060a1d80648f71e1716c00015ab10d2",
+   "licence": "CC0 1.0"
+  },
+  "sections/wikidata/Q46435.html": {
+   "url": "https://www.wikidata.org/wiki/Q46435",
+   "fetched": "2026-12-07T12:41:17Z",
+   "bytes": 516879,
+   "sha256": "426492656b5d66789999d3ddc801753db8365c6d7bc57903bbc8a6a256f2472a",
+   "licence": "CC0 1.0"
+  }
+ }
+}

@@ -1,0 +1,26 @@
+{
+ "bird": "Columba livia",
+ "files": {
+  "sections/wikipedia/Rock_dove.html": {
+   "url": "https://en.wikipedia.org/wiki/Rock_dove",
+   "fetched": "2026-12-07T12:32:27Z",
+   "bytes": 390142,
+   "sha256": "c184f5f445e207117aa1350c27c53e6f63bf3d59e066a6b34e321d46d414a70d",
+   "licence": "CC BY-SA 4.0"
+  },
+  "sections/wikidata/Q42326.json": {
+   "url": "https://www.wikidata.org/wiki/Special:EntityData/Q42326.json",
+   "fetched": "2026-12-05T05:27:13Z",
+   "bytes": 227889,
+   "sha256": "78f463259095795e26acd69f61afd618836d2d7b2aaf60e61b7898ac5c82a68e",
+   "licence": "CC0 1.0"
+  },
+  "sections/wikidata/Q42326.html": {
+   "url": "https://www.wikidata.org/wiki/Q42326",
+   "fetched": "2026-12-07T12:32:43Z",
+   "bytes": 830950,
+   "sha256": "409b57021a3c7840be00715039d966629974e68c38a3173f8b30962c4e33ed44",
+   "licence": "CC0 1.0"
+  }
+ }
+}

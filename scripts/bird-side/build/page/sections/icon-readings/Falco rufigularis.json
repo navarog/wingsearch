@@ -1,0 +1,23 @@
+{
+ "bird": "Falco rufigularis",
+ "readings": [
+  {
+   "icon": "lorc/snake",
+   "word": "snakes",
+   "where": "a picture under a food word",
+   "seen_before_the_word": "a snake seen from the side, body bent in an S, head at the top right with an eye and an open mouth, tail tip at the lower left (could also be: the letter S at a first glance; a worm or an eel is much less likely because of the head with the open jaws)",
+   "verdict": "fits",
+   "note": "The picture plainly shows a snake bent in an S with head and open mouth, which is the thing the word names.",
+   "round": "608"
+  },
+  {
+   "icon": "lorc/frog",
+   "word": "frogs",
+   "where": "a picture under a food word",
+   "seen_before_the_word": "a frog sitting, seen from the front: two round bulging eyes on top, a wide body, bent hind legs at the sides and webbed feet with toes below (could also be: a toad (the two cannot be told apart in such a shape); frog is likelier)",
+   "verdict": "fits",
+   "note": "The picture plainly shows a sitting frog seen from the front, with bulging eyes and webbed feet, which is the thing the word names.",
+   "round": "608"
+  }
+ ]
+}

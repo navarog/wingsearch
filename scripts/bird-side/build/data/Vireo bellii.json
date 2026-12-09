@@ -1,0 +1,401 @@
+{
+ "schema": "bird-side/1",
+ "scientific": "Vireo bellii",
+ "common": "Bell's Vireo",
+ "card": {
+  "id": 26,
+  "common": "Bell's Vireo",
+  "set": "core",
+  "points": 4.0,
+  "wingspan_cm": 18,
+  "egg_limit": 2.0,
+  "nest": "wild",
+  "habitats": [
+   "forest",
+   "grassland"
+  ],
+  "food": {
+   "invertebrate": 2
+  },
+  "food_or": false,
+  "food_alt": false,
+  "continents": [
+   "North America",
+   "Central America"
+  ],
+  "fact_line": "John Graham Bell taught taxidermy to future US President Theodore Roosevelt.",
+  "power": "Draw 2 new bonus cards and keep 1.",
+  "color": "white",
+  "predator": false,
+  "from": "the site’s repository (github.com/navarog/wingsearch), src/assets/data/master.json at commit a9ccdc7 of its master branch (4 Dec 2026, 18:32 UTC)"
+ },
+ "names": [],
+ "headings": [
+  {
+   "id": "s",
+   "volume": "coues1903-1",
+   "leaf": 424,
+   "page": "368",
+   "lines": [
+    [
+     424,
+     22
+    ],
+    [
+     424,
+     22
+    ]
+   ],
+   "parts": [
+    {
+     "leaf": 424,
+     "page": "368",
+     "text_layer": "V. belli. (To J. G. Bell, of New York. Fig. 229.) Bell's Greenlet.",
+     "text": "V. bel'li. (To J. G. Bell, of New York. Fig. 229.) Bell’s Greenlet.",
+     "differences": [
+      {
+       "text_layer": "V. belli.",
+       "scan": "V. bel'li."
+      },
+      {
+       "text_layer": "Bell's",
+       "scan": "Bell’s"
+      }
+     ]
+    }
+   ],
+   "level": "species",
+   "speaks_of": "V. belli, “Bell's Greenlet”: the card's bird; the book calls the vireos greenlets",
+   "scan": "https://archive.org/details/keytonorthameric01coue/page/n421/mode/1up",
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 2 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  }
+ ],
+ "items": [
+  {
+   "id": "look",
+   "kind": "quotation",
+   "volume": "coues1903-1",
+   "leaf": 424,
+   "page": "368",
+   "lines": [
+    [
+     424,
+     22
+    ],
+    [
+     424,
+     28
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 424,
+     "page": "368",
+     "text_layer": "Olive-green, briiihter on rump, ashier on head, but without decided contrasts; head-markings almost exactly as in gilvus; below, sulphury-j-ellowish, only whitish on chin and middle of belly; inner quills edged with whitish; two whitish wing-bands, but one more conspicuous than the other.",
+     "text": "Olive-green, brighter on rump, ashier on head, but without decided contrasts; head-markings almost exactly as in gilvus; below, sulphury-yellowish, only whitish on chin and middle of belly; inner quills edged with whitish; two whitish wing-bands, but one more conspicuous than the other.",
+     "differences": [
+      {
+       "text_layer": "briiihter",
+       "scan": "brighter"
+      },
+      {
+       "text_layer": "sulphury-j-ellowish",
+       "scan": "sulphury-yellowish"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric01coue/page/n421/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric01coue/page/n421/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 2 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "size1",
+   "kind": "quotation",
+   "volume": "coues1903-1",
+   "leaf": 424,
+   "page": "368",
+   "lines": [
+    [
+     424,
+     28
+    ],
+    [
+     424,
+     30
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 424,
+     "page": "368",
+     "text_layer": "Hardly or not 5.00 long; wing scarcely over 2.00; tail under 2.00",
+     "text": "Hardly or not 5.00 long; wing scarcely over 2.00; tail under 2.00",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric01coue/page/n421/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric01coue/page/n421/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": true
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "like",
+   "kind": "quotation",
+   "volume": "coues1903-1",
+   "leaf": 424,
+   "page": "368",
+   "lines": [
+    [
+     424,
+     34
+    ],
+    [
+     424,
+     36
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 424,
+     "page": "368",
+     "text_layer": "pretty little species",
+     "text": "pretty little species,",
+     "differences": [
+      {
+       "text_layer": "pretty little species",
+       "scan": "pretty little species,"
+      }
+     ]
+    },
+    {
+     "leaf": 424,
+     "page": "368",
+     "text_layer": "like a miniature of gilvus, but readily distinguished from that s})ecies by",
+     "text": "like a miniature of gilvus, but readily distinguished from that species by",
+     "differences": [
+      {
+       "text_layer": "s})ecies",
+       "scan": "species"
+      }
+     ],
+     "joins": "runs on; the text layer has the lines out of order"
+    },
+    {
+     "leaf": 424,
+     "page": "368",
+     "text_layer": "its small size, presence of decided wing-bars, more yellowish under-parts, and different wingformula.",
+     "text": "its small size, presence of decided wing-bars, more yellowish under-parts, and different wing-formula.",
+     "differences": [
+      {
+       "text_layer": "wingformula",
+       "scan": "wing-formula"
+      }
+     ],
+     "joins": "runs on; the text layer has other lines between"
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric01coue/page/n421/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric01coue/page/n421/mode/1up"
+   ],
+   "cut": {
+    "start": true,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 3 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "voice1",
+   "kind": "quotation",
+   "volume": "coues1903-1",
+   "leaf": 424,
+   "page": "368",
+   "lines": [
+    [
+     424,
+     36
+    ],
+    [
+     424,
+     39
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 424,
+     "page": "368",
+     "text_layer": "Middle region of the U. S., W. to the Rocky Mts., E. to the valley of the Ohio, N. to the valley of the Red River in Minnesota and Dakota; an abundant species, inhabiting copses and shrubbery in open country, with much the same sprightly ways and loud song as those of noveboracensis.",
+     "text": "Middle region of the U. S., W. to the Rocky Mts., E. to the valley of the Ohio, N. to the valley of the Red River in Minnesota and Dakota; an abundant species, inhabiting copses and shrubbery in open country, with much the same sprightly ways and loud song as those of noveboracensis.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric01coue/page/n421/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric01coue/page/n421/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "nest1",
+   "kind": "quotation",
+   "volume": "coues1903-1",
+   "leaf": 424,
+   "page": "368",
+   "lines": [
+    [
+     424,
+     39
+    ],
+    [
+     424,
+     39
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 424,
+     "page": "368",
+     "text_layer": "Nest in bushes; eggs 0.67 X 0.48.",
+     "text": "Nest in bushes; eggs 0.67 × 0.48.",
+     "differences": [
+      {
+       "text_layer": "0.67 X 0.48",
+       "scan": "0.67 × 0.48"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric01coue/page/n421/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric01coue/page/n421/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": true
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  }
+ ],
+ "page": {
+  "new_layout": {
+   "all": {
+    "items": [
+     "look",
+     "size1",
+     "like",
+     "voice1",
+     "nest1"
+    ]
+   }
+  }
+ },
+ "left_out": [],
+ "dropped": [
+  {
+   "item": "name1",
+   "leaf": 424,
+   "parts": [
+    "(Lat. 2»isillus, puerile, petty."
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "size2",
+   "leaf": 424,
+   "parts": [
+    [
+     "Size of belli;",
+     "and 8th."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "range1",
+   "leaf": 424,
+   "parts": [
+    [
+     "Arizona and Southern",
+     "nat. size."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "range2",
+   "leaf": 424,
+   "parts": [
+    "(From Baird.) spurious (|uill longer, and 2d primary",
+    {
+     "leaf": 425,
+     "p": "western Mexico; comniou.",
+     "joins": "continues"
+    }
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "nest2",
+   "leaf": 425,
+   "parts": [
+    [
+     "Eggs uutlistiuguishable from",
+     "the same."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  }
+ ],
+ "uses": [
+  "look",
+  "size1",
+  "like",
+  "voice1",
+  "nest1"
+ ]
+}

@@ -1,0 +1,38 @@
+{
+ "book": {
+  "item": "illustrationsofi00jerd",
+  "server": "ia802801.us.archive.org",
+  "dir": "/29/items/illustrationsofi00jerd",
+  "work": "jerdon1847",
+  "volume": "jerdon1847",
+  "text_file": "illustrationsofi00jerd/illustrationsofi00jerd_djvu.xml",
+  "scandata_file": "illustrationsofi00jerd/illustrationsofi00jerd_scandata.xml",
+  "record_file": "illustrationsofi00jerd/record.json"
+ },
+ "files": {
+  "illustrationsofi00jerd/illustrationsofi00jerd_djvu.xml": {
+   "url": "https://ia802801.us.archive.org/29/items/illustrationsofi00jerd/illustrationsofi00jerd_djvu.xml",
+   "sha256": "6f0478283dc64d1ae10576f76b5dd280e7e577e1671f8bea9dc62dcd64d473a7",
+   "bytes": 3096951,
+   "fetched": "2026-12-07T00:14:09Z",
+   "kind": "text layer",
+   "log": "fetch-log line 7777 of an earlier log; taken from the fetch tool’s cache"
+  },
+  "illustrationsofi00jerd/illustrationsofi00jerd_scandata.xml": {
+   "url": "https://ia802801.us.archive.org/29/items/illustrationsofi00jerd/illustrationsofi00jerd_scandata.xml",
+   "sha256": "070b3e0caab2e5b8d72c9bd9d7156c6c53dbe3407a4a6ceb4663d3d3e3fdb58a",
+   "bytes": 334160,
+   "fetched": "2026-12-07T00:14:15Z",
+   "kind": "scan data",
+   "log": "fetch-log line 7778 of an earlier log; taken from the fetch tool’s cache"
+  },
+  "illustrationsofi00jerd/record.json": {
+   "url": "https://archive.org/metadata/illustrationsofi00jerd",
+   "sha256": "ec8eaa15d4c4a20f5301e138c9257e1d1cef276480b7ba0aecb51381d8f5d13b",
+   "bytes": 55313,
+   "fetched": "2026-12-04T17:56:46Z",
+   "kind": "record",
+   "log": "fetch-log line 4152 of an earlier log; taken from the fetch tool’s cache"
+  }
+ }
+}

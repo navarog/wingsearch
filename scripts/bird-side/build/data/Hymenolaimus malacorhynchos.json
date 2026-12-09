@@ -1,0 +1,873 @@
+{
+ "schema": "bird-side/1",
+ "scientific": "Hymenolaimus malacorhynchos",
+ "common": "Blue Duck",
+ "card": {
+  "id": 524,
+  "common": "Blue Duck",
+  "set": "promoNZ",
+  "points": 8.0,
+  "wingspan_cm": 73,
+  "egg_limit": 3.0,
+  "nest": "cavity",
+  "habitats": [
+   "wetland"
+  ],
+  "food": {
+   "invertebrate": 2,
+   "fruit": 1
+  },
+  "food_or": false,
+  "food_alt": false,
+  "continents": [
+   "Oceania"
+  ],
+  "fact_line": "The fleshy black flaps on this bird’s bill turn pink when it is agitated.",
+  "power": "Reset the birdfeeder. If there are no [rodent] in the birdfeeder, lay 1 [egg] on this bird.",
+  "color": "brown",
+  "predator": false,
+  "from": "the site’s repository (github.com/navarog/wingsearch), src/assets/data/master.json at commit a9ccdc7 of its master branch (4 Dec 2026, 18:32 UTC)"
+ },
+ "names": [],
+ "headings": [
+  {
+   "id": "s",
+   "volume": "buller1873",
+   "leaf": 314,
+   "page": "262",
+   "lines": [
+    [
+     314,
+     1
+    ],
+    [
+     314,
+     2
+    ]
+   ],
+   "parts": [
+    {
+     "leaf": 314,
+     "page": "262",
+     "text_layer": "HYMENOLAMUS MALACORHYNCHUS. (BLUE DUCK.)",
+     "text": "HYMENOLÆMUS MALACORHYNCHUS. (BLUE DUCK.)",
+     "differences": [
+      {
+       "text_layer": "HYMENOLAMUS",
+       "scan": "HYMENOLÆMUS"
+      }
+     ]
+    }
+   ],
+   "level": "species",
+   "speaks_of": "“Hymenolæmus malacorhynchus”, “Blue Duck”: the card’s bird by its English name, its scientific name in the book’s spelling (the card writes Hymenolaimus malacorhynchos)",
+   "scan": "https://archive.org/details/historyofbirdsof00bull/page/n313/mode/1up",
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  }
+ ],
+ "items": [
+  {
+   "id": "name3",
+   "kind": "quotation",
+   "volume": "buller1873",
+   "leaf": 314,
+   "page": "262",
+   "lines": [
+    [
+     314,
+     8
+    ],
+    [
+     314,
+     8
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 314,
+     "page": "262",
+     "text_layer": "Native name.—Wio.",
+     "text": "Native name.—Wio.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/historyofbirdsof00bull/page/n313/mode/1up",
+   "scans": [
+    "https://archive.org/details/historyofbirdsof00bull/page/n313/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "size2",
+   "kind": "quotation",
+   "volume": "buller1873",
+   "leaf": 314,
+   "page": "262",
+   "lines": [
+    [
+     314,
+     17
+    ],
+    [
+     314,
+     19
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 314,
+     "page": "262",
+     "text_layer": "Length 22 inches; extent of wings 29; wing, from flexure, 9°5; tail 4°5; bill, along the ridge 2, along the edge of lower mandible 1°75; tarsus 2; middle toe and claw 2°75.",
+     "text": "Length 22 inches; extent of wings 29; wing, from flexure, 9·5; tail 4·5; bill, along the ridge 2, along the edge of lower mandible 1·75; tarsus 2; middle toe and claw 2·75.",
+     "differences": [
+      {
+       "text_layer": "9°5",
+       "scan": "9·5"
+      },
+      {
+       "text_layer": "4°5",
+       "scan": "4·5"
+      },
+      {
+       "text_layer": "1°75",
+       "scan": "1·75"
+      },
+      {
+       "text_layer": "2°75",
+       "scan": "2·75"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/historyofbirdsof00bull/page/n313/mode/1up",
+   "scans": [
+    "https://archive.org/details/historyofbirdsof00bull/page/n313/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 4 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "number1",
+   "kind": "number",
+   "volume": "buller1873",
+   "leaf": 314,
+   "page": "262",
+   "lines": [
+    [
+     314,
+     17
+    ],
+    [
+     314,
+     17
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 314,
+     "page": "262",
+     "text_layer": "Length 22 inches",
+     "text": "Length 22 inches",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/historyofbirdsof00bull/page/n313/mode/1up",
+   "scans": [
+    "https://archive.org/details/historyofbirdsof00bull/page/n313/mode/1up"
+   ],
+   "label": "Length, male",
+   "value": "22",
+   "unit": "inches",
+   "conversion": {
+    "unit": "cm",
+    "factor": 2.54,
+    "decimals": 1,
+    "value": "55.9",
+    "how": "1 inch = 2.54 cm"
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "number2",
+   "kind": "number",
+   "volume": "buller1873",
+   "leaf": 314,
+   "page": "262",
+   "lines": [
+    [
+     314,
+     17
+    ],
+    [
+     314,
+     18
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 314,
+     "page": "262",
+     "text_layer": "Length 22 inches; extent of wings 29",
+     "text": "Length 22 inches; extent of wings 29",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/historyofbirdsof00bull/page/n313/mode/1up",
+   "scans": [
+    "https://archive.org/details/historyofbirdsof00bull/page/n313/mode/1up"
+   ],
+   "label": "Extent of wings, male",
+   "value": "29",
+   "unit": "inches",
+   "conversion": {
+    "unit": "cm",
+    "factor": 2.54,
+    "decimals": 1,
+    "value": "73.7",
+    "how": "1 inch = 2.54 cm"
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "voice1",
+   "kind": "quotation",
+   "volume": "buller1873",
+   "leaf": 315,
+   "page": "263",
+   "lines": [
+    [
+     315,
+     1
+    ],
+    [
+     315,
+     6
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 315,
+     "page": "263",
+     "text_layer": "Far up the mountain-gorge, where the foaming torrent, walled in on both sides, rushes impetuously over its shingle bed, surging around the huge water-worn boulders that obstruct its course, and forming alternately shallow rapids and pools of deep water, there the Blue Duck is perfectly at home; and its peculiar whistling or sibilant note may be readily distinguished amidst the noise of the rushing waters; indeed, as Mr. Travers has already suggested, the bird appears to have been specially endowed with this singular note in consequence of its frequenting such localities.",
+     "text": "Far up the mountain-gorge, where the foaming torrent, walled in on both sides, rushes impetuously over its shingle bed, surging around the huge water-worn boulders that obstruct its course, and forming alternately shallow rapids and pools of deep water, there the Blue Duck is perfectly at home; and its peculiar whistling or sibilant note may be readily distinguished amidst the noise of the rushing waters; indeed, as Mr. Travers has already suggested, the bird appears to have been specially endowed with this singular note in consequence of its frequenting such localities.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/historyofbirdsof00bull/page/n314/mode/1up",
+   "scans": [
+    "https://archive.org/details/historyofbirdsof00bull/page/n314/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "cut_from": "read on the picture",
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "size4",
+   "kind": "quotation",
+   "volume": "buller1873",
+   "leaf": 315,
+   "page": "263",
+   "lines": [
+    [
+     315,
+     9
+    ],
+    [
+     315,
+     11
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 315,
+     "page": "263",
+     "text_layer": "It is avery tame or stupid bird, often remaining perfectly quiet on a projecting boulder till you approach within a few feet of it; then, sidling off into the water, it swims into the nearest rapid and allows itself to be hurried down by the current.",
+     "text": "It is a very tame or stupid bird, often remaining perfectly quiet on a projecting boulder till you approach within a few feet of it; then, sidling off into the water, it swims into the nearest rapid and allows itself to be hurried down by the current.",
+     "differences": [
+      {
+       "text_layer": "avery",
+       "scan": "a very"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/historyofbirdsof00bull/page/n314/mode/1up",
+   "scans": [
+    "https://archive.org/details/historyofbirdsof00bull/page/n314/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "habits2",
+   "kind": "quotation",
+   "volume": "buller1873",
+   "leaf": 315,
+   "page": "263",
+   "lines": [
+    [
+     315,
+     13
+    ],
+    [
+     315,
+     15
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 315,
+     "page": "263",
+     "text_layer": "It has the faculty of turning itself round in the water, and without losing ground, however rapid the stream, as though its body were worked on a pivot—a performance, no doubt, aided by the peculiar lengthened shape of its tail.",
+     "text": "It has the faculty of turning itself round in the water, and without losing ground, however rapid the stream, as though its body were worked on a pivot—a performance, no doubt, aided by the peculiar lengthened shape of its tail.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/historyofbirdsof00bull/page/n314/mode/1up",
+   "scans": [
+    "https://archive.org/details/historyofbirdsof00bull/page/n314/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "habits1",
+   "kind": "quotation",
+   "volume": "buller1873",
+   "leaf": 315,
+   "page": "263",
+   "lines": [
+    [
+     315,
+     15
+    ],
+    [
+     315,
+     17
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 315,
+     "page": "263",
+     "text_layer": "It climbs the slippery face of the rocks with facility, assisting itself in the ascent by its wings, which are armed at the flexure with a hard protuberance or knob.",
+     "text": "It climbs the slippery face of the rocks with facility, assisting itself in the ascent by its wings, which are armed at the flexure with a hard protuberance or knob.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/historyofbirdsof00bull/page/n314/mode/1up",
+   "scans": [
+    "https://archive.org/details/historyofbirdsof00bull/page/n314/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "voice2",
+   "kind": "quotation",
+   "volume": "buller1873",
+   "leaf": 315,
+   "page": "263",
+   "lines": [
+    [
+     315,
+     17
+    ],
+    [
+     315,
+     18
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 315,
+     "page": "263",
+     "text_layer": "As already mentioned, it utters a peculiar whistling note, from which it derives its native name.",
+     "text": "As already mentioned, it utters a peculiar whistling note, from which it derives its native name.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/historyofbirdsof00bull/page/n314/mode/1up",
+   "scans": [
+    "https://archive.org/details/historyofbirdsof00bull/page/n314/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "habitat2",
+   "kind": "quotation",
+   "volume": "buller1873",
+   "leaf": 315,
+   "page": "263",
+   "lines": [
+    [
+     315,
+     19
+    ],
+    [
+     315,
+     21
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 315,
+     "page": "263",
+     "text_layer": "I believe this Duck is to be found at the sources of all our mountain-streams; for although I never succeeded in getting a specimen at the far north, its name was perfectly familiar to the natives of that part of the country.",
+     "text": "I believe this Duck is to be found at the sources of all our mountain-streams; for although I never succeeded in getting a specimen at the far north, its name was perfectly familiar to the natives of that part of the country.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/historyofbirdsof00bull/page/n314/mode/1up",
+   "scans": [
+    "https://archive.org/details/historyofbirdsof00bull/page/n314/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "range2",
+   "kind": "quotation",
+   "volume": "buller1873",
+   "leaf": 315,
+   "page": "263",
+   "lines": [
+    [
+     315,
+     21
+    ],
+    [
+     315,
+     22
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 315,
+     "page": "263",
+     "text_layer": "It does not, however, occur out of New Zealand, nor has it any known ally.",
+     "text": "It does not, however, occur out of New Zealand, nor has it any known ally.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/historyofbirdsof00bull/page/n314/mode/1up",
+   "scans": [
+    "https://archive.org/details/historyofbirdsof00bull/page/n314/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "food1",
+   "kind": "quotation",
+   "volume": "buller1873",
+   "leaf": 315,
+   "page": "263",
+   "lines": [
+    [
+     315,
+     24
+    ],
+    [
+     315,
+     27
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 315,
+     "page": "263",
+     "text_layer": "The crops of those I opened were filled with a species of “ caddis-worm;” on turning out the contents, I discovered the nest of this insect, consisting of a tough integument, shielded by small angular stones firmly glued over the entire surface.",
+     "text": "The crops of those I opened were filled with a species of “caddis-worm;” on turning out the contents, I discovered the nest of this insect, consisting of a tough integument, shielded by small angular stones firmly glued over the entire surface.",
+     "differences": [
+      {
+       "text_layer": "“ caddis-worm;”",
+       "scan": "“caddis-worm;”"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/historyofbirdsof00bull/page/n314/mode/1up",
+   "scans": [
+    "https://archive.org/details/historyofbirdsof00bull/page/n314/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "size5",
+   "kind": "quotation",
+   "volume": "buller1873",
+   "leaf": 315,
+   "page": "263",
+   "lines": [
+    [
+     315,
+     29
+    ],
+    [
+     315,
+     32
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 315,
+     "page": "263",
+     "text_layer": "This insect appears to exist abundantly in all our shingle-rivers; and as we may assume that it forms the chief if not only the food of the Blue Duck, the troublesome task of dislodging the animal from its stone-covered cell appears to explain at once the use of the fleshy membrane which fringes the bill of this bird.",
+     "text": "This insect appears to exist abundantly in all our shingle-rivers; and as we may assume that it forms the chief if not only the food of the Blue Duck, the troublesome task of dislodging the animal from its stone-covered cell appears to explain at once the use of the fleshy membrane which fringes the bill of this bird.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/historyofbirdsof00bull/page/n314/mode/1up",
+   "scans": [
+    "https://archive.org/details/historyofbirdsof00bull/page/n314/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "size7",
+   "kind": "quotation",
+   "volume": "buller1873",
+   "leaf": 316,
+   "page": "264",
+   "lines": [
+    [
+     316,
+     13
+    ],
+    [
+     316,
+     17
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 316,
+     "page": "264",
+     "text_layer": "There are several specimens of the egg of this bird in the Canterbury Museum. ‘They are narrower or more elliptical in form than those of most other Ducks, measuring 2°6 inches in length by 1:7 in breadth; they are of a pale cream-colour, slightly tinged with green, and some of them much stained on the surface, probably from contact with the bird’s feet during the process of incubation.",
+     "text": "There are several specimens of the egg of this bird in the Canterbury Museum. They are narrower or more elliptical in form than those of most other Ducks, measuring 2·6 inches in length by 1·7 in breadth; they are of a pale cream-colour, slightly tinged with green, and some of them much stained on the surface, probably from contact with the bird’s feet during the process of incubation.",
+     "differences": [
+      {
+       "text_layer": "‘They",
+       "scan": "They"
+      },
+      {
+       "text_layer": "2°6",
+       "scan": "2·6"
+      },
+      {
+       "text_layer": "1:7",
+       "scan": "1·7"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/historyofbirdsof00bull/page/n315/mode/1up",
+   "scans": [
+    "https://archive.org/details/historyofbirdsof00bull/page/n315/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 3 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  }
+ ],
+ "page": {
+  "new_layout": {
+   "all": {
+    "items": [
+     "name3",
+     "size2",
+     "number1",
+     "number2",
+     "voice1",
+     "size4",
+     "habits2",
+     "habits1",
+     "voice2",
+     "habitat2",
+     "range2",
+     "food1",
+     "size5",
+     "size7"
+    ]
+   }
+  }
+ },
+ "left_out": [],
+ "dropped": [
+  {
+   "item": "name1",
+   "leaf": 314,
+   "parts": [
+    "Nat. i. p. 526 (1788, ex Lath.)."
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "name2",
+   "leaf": 314,
+   "parts": [
+    "Hist. 1843, vol. xi. p. 370."
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "size1",
+   "leaf": 314,
+   "parts": [
+    [
+     "Inrides bright yellow;",
+     "dark brown."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "range1",
+   "leaf": 314,
+   "parts": [
+    [
+     "I have observed",
+     "more distinct."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "size3",
+   "leaf": 314,
+   "parts": [
+    [
+     "Nestling. ‘Bill horn-colour,",
+     "yellowish flesh-colour.”—Ports."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "habitat1",
+   "leaf": 315,
+   "parts": [
+    [
+     "A stray one is",
+     "mountain haunts."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "habitat3",
+   "leaf": 315,
+   "parts": [
+    [
+     "In the autumn",
+     "of plumage."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "food2",
+   "leaf": 315,
+   "parts": [
+    [
+     "That it is at",
+     "the rest."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "range3",
+   "leaf": 315,
+   "parts": [
+    [
+     "Mr. Potts states",
+     "marked degree."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "nest1",
+   "leaf": 315,
+   "parts": [
+    [
+     "The same accurate",
+     "bank. 2M 2"
+    ],
+    {
+     "leaf": 316,
+     "p": [
+      "I have found",
+      "of beauty."
+     ],
+     "joins": "continues"
+    }
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "size6",
+   "leaf": 316,
+   "parts": [
+    [
+     "The nest, like",
+     "9 lines."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "nest2",
+   "leaf": 316,
+   "parts": [
+    [
+     "I have seen nests",
+     "of September."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "nest3",
+   "leaf": 316,
+   "parts": [
+    [
+     "As I have mentioned",
+     "few feathers.”"
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  }
+ ],
+ "uses": [
+  "name3",
+  "size2",
+  "number1",
+  "number2",
+  "voice1",
+  "size4",
+  "habits2",
+  "habits1",
+  "voice2",
+  "habitat2",
+  "range2",
+  "food1",
+  "size5",
+  "size7"
+ ]
+}

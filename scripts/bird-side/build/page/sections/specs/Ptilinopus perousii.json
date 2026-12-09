@@ -1,0 +1,822 @@
+{
+ "bird": "Ptilinopus perousii",
+ "slug": "many-colored-fruit-dove",
+ "name": "Many-Colored Fruit-Dove",
+ "sources": {
+  "wikipedia": "Many-coloured_fruit_dove",
+  "wikidata": "Q540195"
+ },
+ "why": [
+  "Most of the article is about what this dove meant to people: its Samoan name, its place beside the high chiefs, and the tame bird handed to a French ship in 1787, whose captain the Latin name honours. So the lead is the dove under its Samoan name, with the chiefs and the French ship, and the colours, the figs and the nest follow in their parts.",
+  "The bird has no book and no picture: the page rests on the article, the item’s status and the card’s nest. The map is filled for the one sentence that names the lands of its range. Where the article gives numbers the page draws them: two weights that do not agree, the weeks on the egg and in the nest, and two counts of birds."
+ ],
+ "parts": [
+  {
+   "part": "lead",
+   "title": "The dove called manumā",
+   "tiles": [
+    {
+     "line": {
+      "id": "lead1",
+      "say": "In Samoan this small dove is the manumā. The name is mostly understood as “shy bird”.",
+      "on": [
+       "wp:lead/p1/s1",
+       "wp:Indigenous_names_and_traditional_uses/p1/s1",
+       "wp:Description/p1/s1"
+      ]
+     },
+     "big": true
+    },
+    {
+     "line": {
+      "id": "lead2",
+      "say": "Anthropologists think it went with high chiefs: a pet, special or sacred, and not food.",
+      "on": [
+       "wp:La_Pérouse_Expedition_(c._1787)/p6/s3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "lead3",
+      "say": "In December 1787 a French explorer, La Pérouse, reached the Samoan Islands. Samoans brought a tame, colourful little dove on board.",
+      "on": [
+       "wp:La_Pérouse_Expedition_(c._1787)/p1/s1",
+       "wp:La_Pérouse_Expedition_(c._1787)/p5/s1"
+      ]
+     },
+     "more": {
+      "id": "lead3b",
+      "say": "His account calls it so tame that it would eat out of a hand, and even out of a mouth. Historians and anthropologists now take it to be the manumā.",
+      "on": [
+       "wp:La_Pérouse_Expedition_(c._1787)/p5/s2",
+       "wp:La_Pérouse_Expedition_(c._1787)/p5/s3"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "size",
+   "title": "Size and look",
+   "tiles": [
+    {
+     "figs": [
+      {
+       "kicker": "How long",
+       "stat": {
+        "id": "len",
+        "fig": "23",
+        "unit": "cm",
+        "as": "23 cm",
+        "on": [
+         "wp:Description/p1/s1"
+        ]
+       }
+      }
+     ]
+    },
+    {
+     "ruler": {
+      "rows": [
+       {
+        "label": "Weight in one sentence",
+        "stat": {
+         "id": "w1",
+         "fig": "90",
+         "unit": "g",
+         "as": "about 90 g",
+         "on": [
+          "wp:Description/p1/s2"
+         ],
+         "q": "about"
+        }
+       },
+       {
+        "label": "Weight in another sentence",
+        "other": true,
+        "stat": {
+         "id": "w2",
+         "fig": "110",
+         "unit": "g",
+         "as": "about 110 g",
+         "on": [
+          "wp:Description/p1/s15"
+         ],
+         "q": "about"
+        }
+       }
+      ],
+      "note": "The article gives both, each in its own sentence."
+     }
+    },
+    {
+     "line": {
+      "id": "look1",
+      "say": "The male is pale yellow-white. His crown is bright red, and a broad bar across his back is red too.",
+      "on": [
+       "wp:Description/p1/s4",
+       "wp:Description/p1/s5",
+       "wp:lead/p1/s3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "look2",
+      "say": "The female is green, darker on the back and greyer on the head and breast; her crown is red. Green helps her hide among thick leaves.",
+      "on": [
+       "wp:Description/p1/s7",
+       "wp:Description/p1/s8",
+       "wp:Description/p1/s9",
+       "wp:Description/p1/s10",
+       "wp:lead/p1/s3"
+      ]
+     },
+     "more": {
+      "id": "look2b",
+      "say": "Under the tail she is yellow in Fiji and Tonga, but red in Samoa.",
+      "on": [
+       "wp:Description/p1/s9",
+       "wp:lead/p1/s3"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "habitat",
+   "tiles": [
+    {
+     "line": {
+      "id": "hab1",
+      "say": "It can be found in the treetops of broad-leaved lowland forest, tropical or subtropical.",
+      "on": [
+       "wp:Distribution_and_habitat/p1/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "hab2",
+      "say": "Towns, parks, gardens and plantations can have it too.",
+      "on": [
+       "wp:Distribution_and_habitat/p1/s3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "hab3",
+      "say": "How many live in one place depends on how much food there is.",
+      "on": [
+       "wp:Distribution_and_habitat/p1/s5"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "food",
+   "tiles": [
+    {
+     "line": {
+      "id": "food1",
+      "say": "It eats fruit, and looks for figs in the treetops. In American Samoa and Samoa these are mostly banyan figs.",
+      "on": [
+       "wp:Diet/p1/s1",
+       "wp:Diet/p1/s2",
+       "wp:lead/p2/s1"
+      ]
+     },
+     "more": {
+      "id": "food1b",
+      "say": "If figs grow fewer, that may spell disaster for the dove.",
+      "on": [
+       "wp:Diet/p1/s3"
+      ]
+     }
+    },
+    {
+     "tiles": [
+      {
+       "icon": "delapouite/cherry",
+       "word": {
+        "id": "eat1",
+        "wpw": "wp:Description/p1/s15",
+        "from": "soft fruit"
+       }
+      }
+     ],
+     "tiles_note": "A cherry stands for soft fruit, which its bill is made to pluck."
+    },
+    {
+     "line": {
+      "id": "food2",
+      "say": "In Fiji and Tonga it is known to eat fruit of māgele, bishop wood and ylang ylang.",
+      "on": [
+       "wp:Diet/p1/s4"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "nesting",
+   "tiles": [
+    {
+     "figs": [
+      {
+       "kicker": "Eggs in a clutch",
+       "stat": {
+        "id": "clutch",
+        "wpw": "wp:Breeding/p1/s4",
+        "from": "one white egg"
+       }
+      }
+     ]
+    },
+    {
+     "ruler": {
+      "rows": [
+       {
+        "label": "Weeks on the egg",
+        "stat": {
+         "id": "incub",
+         "fig": "2",
+         "unit": "weeks",
+         "as": "approximately 2 weeks",
+         "on": [
+          "wp:Breeding/p1/s5"
+         ],
+         "q": "about"
+        }
+       },
+       {
+        "label": "Weeks in the nest",
+        "other": true,
+        "stat": {
+         "id": "nestling",
+         "fig": "2",
+         "unit": "weeks",
+         "as": "2 weeks",
+         "on": [
+          "wp:Breeding/p1/s8"
+         ]
+        }
+       }
+      ],
+      "note": "After that the young bird learns to fly and find food, watched by its parents."
+     }
+    },
+    {
+     "line": {
+      "id": "nest1",
+      "say": "The nest is a small, flimsy platform of twigs in a fork of branches, high in the canopy.",
+      "on": [
+       "wp:lead/p2/s2",
+       "wp:Breeding/p1/s2"
+      ]
+     },
+     "more": {
+      "id": "nest1b",
+      "say": "Breeding depends on the weather and on fruit in season.",
+      "on": [
+       "wp:Breeding/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "eggs1",
+      "say": "The female lays just one white egg at each try. Both parents share the sitting.",
+      "on": [
+       "wp:Breeding/p1/s4",
+       "wp:Breeding/p1/s5"
+      ]
+     },
+     "more": {
+      "id": "eggs1b",
+      "say": "A newly hatched chick is blind, has no feathers and depends on its parents, who feed it crop-milk.",
+      "on": [
+       "wp:Breeding/p1/s6",
+       "wp:Breeding/p1/s7"
+      ]
+     }
+    },
+    {
+     "card": {
+      "id": "card-nest",
+      "card": "nest"
+     },
+     "label": "On the game card, the nest is:"
+    }
+   ]
+  },
+  {
+   "part": "behaviour",
+   "tiles": [
+    {
+     "line": {
+      "id": "beh1",
+      "say": "It often goes about in small flocks, where males normally outnumber the females.",
+      "on": [
+       "wp:Social/p1/s1"
+      ]
+     },
+     "more": {
+      "id": "beh1b",
+      "say": "A dove can also be alone, or in a pair.",
+      "on": [
+       "wp:Social/p1/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "beh2",
+      "say": "Its calls are soft and low in pitch, made of coos and whistles.",
+      "on": [
+       "wp:Social/p1/s3"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "range",
+   "map_wikipedia": [
+    {
+     "area": "FJI",
+     "kind": "lives",
+     "rule": "named",
+     "word": {
+      "id": "mapw1",
+      "wpw": "wp:lead/p1/s2",
+      "from": "Fiji"
+     }
+    },
+    {
+     "area": "TON",
+     "kind": "lives",
+     "rule": "named",
+     "word": {
+      "id": "mapw2",
+      "wpw": "wp:lead/p1/s2",
+      "from": "Tonga"
+     }
+    },
+    {
+     "area": [
+      "WSM",
+      "ASM"
+     ],
+     "kind": "lives",
+     "rule": "named",
+     "word": {
+      "id": "mapw3",
+      "wpw": "wp:lead/p1/s2",
+      "from": "Samoan Islands"
+     }
+    }
+   ],
+   "which": {
+    "id": "which",
+    "say": "Each land is filled whole. “Samoan Islands” is drawn as Samoa and American Samoa.",
+    "on": [
+     "wp:lead/p1/s2"
+    ]
+   },
+   "map_note": {
+    "text": "The map is filled for one sentence of Wikipedia’s. Its “Samoan Islands” are drawn as Samoa and American Samoa. The single islands named below are Samoan and get no fill of their own.",
+    "of": [
+     "mapw1",
+     "mapw2",
+     "mapw3",
+     "rng1",
+     "rng1b",
+     "rng2"
+    ]
+   },
+   "tiles": [
+    {
+     "line": {
+      "id": "rng1",
+      "say": "Its home is the south-west of the Pacific Ocean: the Samoan Islands, Tonga and Fiji.",
+      "on": [
+       "wp:lead/p1/s2"
+      ]
+     },
+     "more": {
+      "id": "rng1b",
+      "say": "Its range measures 660,000 square kilometres.",
+      "on": [
+       "wp:Distribution_and_habitat/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "rng2",
+      "say": "One of its two subspecies is found on Samoa (Tau, Ofu, Tutuila, Upolu and Savai’i), the other in Tonga and Fiji.",
+      "on": [
+       "wp:Taxonomy/p1/s7",
+       "wp:Taxonomy/p1/s8"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "conservation",
+   "tiles": [
+    {
+     "status": {
+      "id": "status",
+      "wd": "P141"
+     }
+    },
+    {
+     "ruler": {
+      "rows": [
+       {
+        "label": "A 1970s survey",
+        "stat": {
+         "id": "t70",
+         "fig": "80",
+         "unit": "birds",
+         "as": "around 80 individuals",
+         "on": [
+          "wp:Status/p1/s10"
+         ],
+         "q": "about"
+        }
+       },
+       {
+        "label": "Tutuila, the 1990s",
+        "other": true,
+        "stat": {
+         "id": "t90",
+         "fig": "50",
+         "unit": "birds",
+         "as": "50 individuals",
+         "on": [
+          "wp:Status/p1/s11"
+         ]
+        }
+       }
+      ],
+      "note": "The survey’s sentence names no place."
+     }
+    },
+    {
+     "line": {
+      "id": "con1",
+      "say": "The dove is growing rarer in American Samoa. On Tutuila, people reported large numbers in the 19th century and early in the 20th.",
+      "on": [
+       "wp:Status/p1/s1",
+       "wp:Status/p1/s9"
+      ]
+     },
+     "more": {
+      "id": "con1b",
+      "say": "Banyan fruit, its chief food, is in decline too: forest is cut down, and storms harm the trees. In the 1990s two cyclones killed, damaged or stripped bare a number of banyans.",
+      "on": [
+       "wp:Status/p1/s4",
+       "wp:Status/p1/s5"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "con2",
+      "say": "Hunting adds to the decline on Tutuila. Hunters after other pigeons and doves may kill this one instead; over a quarter of those asked said they had shot one by accident.",
+      "on": [
+       "wp:Status/p1/s6",
+       "wp:Status/p1/s7",
+       "wp:Status/p1/s8"
+      ]
+     },
+     "more": {
+      "id": "con2b",
+      "say": "Four of the doves have been caught to begin a breeding project in captivity.",
+      "on": [
+       "wp:Status/p2/s1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "fun",
+   "facts": [
+    {
+     "head": {
+      "id": "ff1",
+      "say": "A Samoan myth explains the white on the bird: the dove helped Sina look for her missing husband, and she gave it part of her clothing.",
+      "on": [
+       "wp:Cultural_significance/p4/s1",
+       "wp:Cultural_significance/p4/s2"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff2",
+      "say": "In the past people hunted it with the help of traditional pigeon mounds made of stone.",
+      "on": [
+       "wp:lead/p2/s4"
+      ]
+     },
+     "more": {
+      "id": "ff2c",
+      "say": "Beside bigger pigeons, though, such a small bird was not counted much of a prize.",
+      "on": [
+       "wp:Indigenous_names_and_traditional_uses/p1/s2"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff3",
+      "say": "A copper plate engraved with its picture for a volume of 1858 is still kept by the Smithsonian.",
+      "on": [
+       "wp:Formal_description_(c._1849)/p5/s1",
+       "wp:Formal_description_(c._1849)/p5/s2",
+       "wp:Formal_description_(c._1849)/p5/s3",
+       "wp:Formal_description_(c._1849)/p5/s5"
+      ]
+     },
+     "more": {
+      "id": "ff3b",
+      "say": "On it the name is spelled “Ptilonopus perousei”, as people wrote it then.",
+      "on": [
+       "wp:Formal_description_(c._1849)/p5/s4"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "names",
+   "tiles": [
+    {
+     "line": {
+      "id": "nam1",
+      "say": "Two words of Samoan make up the name manumā: mā, for somebody bashful or easily ashamed, and manu, a bird.",
+      "on": [
+       "wp:Taxonomy/p1/s5"
+      ]
+     },
+     "more": {
+      "id": "nam1b",
+      "say": "The tooth-billed pigeon has sometimes been called manumā as well.",
+      "on": [
+       "wp:Indigenous_names_and_traditional_uses/p2/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam2",
+      "say": "The Latin name perousii honours La Pérouse. No Westerner is believed to have met the bird before him.",
+      "on": [
+       "wp:Taxonomy/p1/s6",
+       "wp:Formal_description_(c._1849)/p2/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam3",
+      "say": "The species was described decades after his visit by Titian Ramsay Peale, a naturalist from America.",
+      "on": [
+       "wp:La_Pérouse_Expedition_(c._1787)/p1/s1",
+       "wp:La_Pérouse_Expedition_(c._1787)/p7/s1",
+       "wp:La_Pérouse_Expedition_(c._1787)/p7/s2"
+      ]
+     },
+     "more": {
+      "id": "nam3b",
+      "say": "The name appeared in his report of 1849; the volume itself is dated 1848.",
+      "on": [
+       "wp:Formal_description_(c._1849)/p1/s2",
+       "wp:Formal_description_(c._1849)/p1/s3"
+      ]
+     }
+    }
+   ]
+  }
+ ],
+ "candidates": [
+  {
+   "say": "Rarer birds that lived up in the canopy, as this one does, were linked with the top ranks of the chiefs.",
+   "on": [
+    "wp:Cultural_significance/p7/s2"
+   ],
+   "why": "left out for length; the lead already says that the dove went with high chiefs"
+  },
+  {
+   "say": "Against his paler feathers the red shows up well, so a male is easy to pick out in a tree.",
+   "on": [
+    "wp:Description/p1/s6"
+   ],
+   "why": "left out for length; the line on the male’s colours stands"
+  },
+  {
+   "say": "In another telling of the myth the dove warns Sina that her enemies are still on her trail, and her thanks is her white garment.",
+   "on": [
+    "wp:Cultural_significance/p4/s3"
+   ],
+   "why": "left out for length; one telling of the myth is enough for a fun fact"
+  },
+  {
+   "say": "The calls suit keeping in touch with a mate, or claiming a territory.",
+   "on": [
+    "wp:Social/p1/s3"
+   ],
+   "why": "left out for length; the sentence’s word for it is hard to put plainly"
+  },
+  {
+   "say": "It is one of the smallest birds of the pigeon family, and both sexes have small wings.",
+   "on": [
+    "wp:Description/p1/s15",
+    "wp:Description/p1/s14"
+   ],
+   "why": "Size and look has its four tiles; the length and the two weights say how small it is"
+  },
+  {
+   "say": "People say the female resembles a purple-capped fruit dove that lacks its yellow band.",
+   "on": [
+    "wp:Description/p1/s11"
+   ],
+   "why": "a likeness to a bird the page does not show; a child gains nothing from it"
+  },
+  {
+   "say": "Its fossils go back 0.12 million years.",
+   "on": [
+    "wp:Distribution_and_habitat/p1/s4"
+   ],
+   "why": "the sentence is hard to put plainly and says nothing a child would repeat"
+  },
+  {
+   "say": "Living on islands leaves it open to habitat loss and to predators that people brought in.",
+   "on": [
+    "wp:Distribution_and_habitat/p1/s6"
+   ],
+   "why": "Conservation has its four tiles; the threats told there are the ones the article gives with a place and a time"
+  },
+  {
+   "say": "It faces threats from spreading farms, spreading towns and the loss of forest.",
+   "on": [
+    "wp:Status/p1/s3"
+   ],
+   "why": "left out for length; the loss of forest is told with the banyans"
+  },
+  {
+   "say": "The two cyclones of the 1990s were named Val and Ofa.",
+   "on": [
+    "wp:Status/p1/s5"
+   ],
+   "why": "left out for length; the line tells what the storms did"
+  },
+  {
+   "say": "The hunters are after the Pacific imperial pigeon or the crimson-crowned fruit dove.",
+   "on": [
+    "wp:Status/p1/s7"
+   ],
+   "why": "left out for length; the line says other pigeons and doves"
+  },
+  {
+   "say": "The nest high up is kept from predators and close to food.",
+   "on": [
+    "wp:Breeding/p1/s3"
+   ],
+   "why": "left out for length; the line under the nest tells what breeding depends on"
+  },
+  {
+   "say": "The doves can breed every year, above all in seasons rich in fruit.",
+   "on": [
+    "wp:Breeding/p1/s9"
+   ],
+   "why": "left out for length; the line on weather and fruit carries the same thought"
+  },
+  {
+   "say": "Breeding is strongly affected by predators and by disturbance of the habitat.",
+   "on": [
+    "wp:Breeding/p1/s10"
+   ],
+   "why": "the sentence does not say how; left out for length"
+  },
+  {
+   "say": "From about 1000 to 1500 CE, Samoan chiefdoms built big platforms of earth and stone, the tia seu lupe, whose name means mounds on which pigeons are netted. Large pigeons were the main target, but the manumā and other small fruit eaters were caught too.",
+   "on": [
+    "wp:\"Pigeon-netting\"_mounds/p1/s3",
+    "wp:\"Pigeon-netting\"_mounds/p1/s6",
+    "wp:\"Pigeon-netting\"_mounds/p1/s7"
+   ],
+   "why": "stood as a fun fact and was read true; taken off the face because the checker finds no heading for that part of the article in the pinned page (the heading’s name holds quotation marks), so no line may rest on its sentences. The opening’s sentence on the mounds stands in its place"
+  },
+  {
+   "say": "The Smithsonian keeps the bird the name rests on: a grown male from the island of Upolu.",
+   "on": [
+    "wp:United_States_Exploring_Expedition_(c._1839)/p3/s2",
+    "wp:United_States_Exploring_Expedition_(c._1839)/p3/s3"
+   ],
+   "why": "the copper plate is the better story of the two museum pieces; left out for length"
+  },
+  {
+   "say": "La Pérouse’s own account has him shooting a good many pigeons that were brought to him, to show his strength.",
+   "on": [
+    "wp:Cultural_significance/p3/s3"
+   ],
+   "why": "the sentence speaks of pigeons, not surely of this dove, and the story that follows is of a fight between people"
+  },
+  {
+   "say": "Very tame, hand-raised birds, called lata, could show the spiritual power of a high chief; in a chief’s house such birds sat on perches called tūlā.",
+   "on": [
+    "wp:Cultural_significance/p6/s1",
+    "wp:Cultural_significance/p6/s3"
+   ],
+   "why": "said of tame pigeons and doves in general, not of this species alone"
+  },
+  {
+   "say": "Tonga had pigeon mounds too, large round or oval platforms without arms that could be about five metres high.",
+   "on": [
+    "wp:\"Pigeon-netting\"_mounds/p2/s1",
+    "wp:\"Pigeon-netting\"_mounds/p4/s2",
+    "wp:\"Pigeon-netting\"_mounds/p4/s3"
+   ],
+   "why": "about the mounds and the pigeons hunted there, not about this dove; one fun fact on the mounds is enough"
+  },
+  {
+   "say": "Proverbs and sayings of Samoa still draw on how these doves behave and how they were caught and kept.",
+   "on": [
+    "wp:Indigenous_names_and_traditional_uses/p4/s2"
+   ],
+   "why": "said of the manumā together with other pigeons; left out for length"
+  },
+  {
+   "say": "Samoan names for the dove have differed from island to island and over time; in American Samoa the National Park Service uses manumā for this dove alone.",
+   "on": [
+    "wp:Indigenous_names_and_traditional_uses/p2/s1",
+    "wp:Indigenous_names_and_traditional_uses/p2/s2"
+   ],
+   "why": "Its names already tells that the word has had more than one meaning"
+  },
+  {
+   "say": "La Pérouse was a captain of the French navy; Peale sailed with an exploring expedition of the United States that came to the islands in October of 1839.",
+   "on": [
+    "wp:Taxonomy/p1/s6",
+    "wp:United_States_Exploring_Expedition_(c._1839)/p1/s1"
+   ],
+   "why": "history of the two voyages, not of the bird; left out for length"
+  },
+  {
+   "say": "It has no close relatives.",
+   "on": [
+    "wp:Taxonomy/p1/s3"
+   ],
+   "why": "the sentence gives as its reason only that the bird lives on islands of the South Pacific; too weak a ground for so large a claim"
+  }
+ ],
+ "not_found": [
+  {
+   "id": "nf-span",
+   "what": "wingspan",
+   "none": "a wingspan.",
+   "looked": "Wikipedia, “Many-coloured fruit dove”, the revision of 18 November 2026: no sentence gives one; one says only that the wings are small. Wikidata, item Q540195, revision 2578061177: no wingspan among its statements."
+  }
+ ],
+ "doubts": [
+  "The name: the card calls the bird Many-Colored Fruit-Dove, the article many-coloured (once many-colored) fruit dove; the page’s head is the card’s.",
+  "The weight: one sentence of the article gives about 90 g, another about 110 g. Both stand on one ruler, each named as a sentence’s. Wikidata’s 90 g names as its source the Handbook of the Birds of the World, a work this site links and never copies, and is not shown.",
+  "Wikidata’s “litter size” of 1.4 is no whole number and is not shown; the clutch of one egg is the article’s. It stands under “Eggs in a clutch” in the article’s own three words, because the figure’s fixed unit word would print “1 eggs”.",
+  "The sentence on figs runs two sentences together. It is read here as: the dove looks for figs in the canopy, and in the two Samoas the fig is mostly the banyan. The article’s opening, which has it feed mainly on banyan figs, is cited beside it.",
+  "The female’s look: the sentences on the greyer head, the red crown and the feathers under the tail name no sex; they follow the sentence on the female, and the article’s opening says of the female that her crown is red and that the feathers under her tail vary. Two further sentences there (grey below and green above; a crimson crown only) are unclear and are not used.",
+  "The male’s red: the part on his look calls the crown bright red and the bar red; the opening calls them rose-red and crimson. The page says bright red of the crown and red of the bar.",
+  "The survey of the 1970s: its sentence names no place; the sentences before and after it speak of Tutuila. The ruler’s row names no place, and the note under it says so.",
+  "Samoa: the sentence on the subspecies writes “Samoa” and then lists five islands, three of which (Tutuila, Ofu, Tau) belong to American Samoa. The line keeps the sentence’s word. The article writes “Tau” without marks.",
+  "The year of the name: the article gives 1849 for Peale’s report and says the volume is dated 1848. Both are told.",
+  "The time between the French visit and the name: one sentence of the article sets Peale’s description a rough half-century after La Pérouse, but the article’s own dates, December 1787 for the visit and 1848 or 1849 for the name, lie some sixty years apart. The two do not agree. The page gives the dates and no count of years; Its names says only “decades”.",
+  "The Samoan name is written manuma in three sentences of the article and manumā elsewhere; the page writes manumā.",
+  "The status is of the Red List’s edition 2021.3, as Wikidata holds it; three sentences of the article speak of the same status and name no year.",
+  "The map rests on one sentence, the opening’s, which has the bird live across the Samoan Islands, Tonga and Fiji. Filled: Fiji (lives, named), Tonga (lives, named), and Samoa with American Samoa as one place for the one name “Samoan Islands” (lives, named), as the guide lets a name be drawn that holds two areas of the set. Four areas. Not filled: Polynesia as a region (one sentence speaks of many Polynesian islands, which is neither the region’s name nor the whole of it, and Fiji lies outside the set’s Polynesia); the single islands Tau, Ofu, Tutuila, Upolu and Savai’i, which are no areas of the set and lie inside the two filled lands.",
+  "The pigeon mounds: the article has a whole part on them, but the checker cannot find that part’s heading in the pinned page, because the heading’s name holds quotation marks. No line of the page rests on a sentence of that part; the fun fact on the mounds rests on the article’s opening, which says less (no years, no Samoan name).",
+  "The food picture: the build holds no picture of a fig, the bird’s main food; figs are said in the first line of Food. The one picture, a cherry under the article’s words for what the bill plucks, is a new pair that a reader of pictures has yet to hold against its word."
+ ],
+ "status_read": [
+  {
+   "on": "wp:lead/p2/s5",
+   "why": "the same status as Wikidata’s (Least Concern); the sentence names no year"
+  },
+  {
+   "on": "wp:Status/p1/s1",
+   "why": "says only that the bird is not on the list as threatened or endangered, which agrees with Wikidata’s Least Concern; no year"
+  },
+  {
+   "on": "wp:Status/p1/s2",
+   "why": "gives the reason for the status the bird has and names the next category only as one it does not reach; no other status, no year"
+  }
+ ]
+}

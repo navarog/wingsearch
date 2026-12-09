@@ -1,0 +1,51 @@
+{
+ "bird": "Coturnix pectoralis",
+ "fills": [
+  {
+   "area": "AU-TAS",
+   "kind": "lives",
+   "words": "very abundant in Tasmania, South Australia, and New South Wales",
+   "fact": "map1"
+  },
+  {
+   "area": "AU-SA",
+   "kind": "lives",
+   "words": "very abundant in Tasmania, South Australia, and New South Wales",
+   "fact": "map1"
+  },
+  {
+   "area": "AU-NSW",
+   "kind": "lives",
+   "words": "very abundant in Tasmania, South Australia, and New South Wales",
+   "fact": "map1"
+  },
+  {
+   "area": "AU-WA",
+   "kind": "lives",
+   "words": "I have also received specimens from Western Australia",
+   "fact": "map2"
+  },
+  {
+   "area": "AU-VIC",
+   "kind": "lives",
+   "words": "Victoria",
+   "fact": "mapw1",
+   "source": "wikipedia"
+  }
+ ],
+ "not_drawn": [
+  {
+   "words": "a single example from the north coast",
+   "why": "a coast told only by a direction, and one single bird from it; no area of the map’s set has that name",
+   "fact": "nd1"
+  }
+ ],
+ "not_here": [
+  {
+   "area": "AU-TAS",
+   "words": "Tasmania",
+   "fact": "mapw2",
+   "source": "wikipedia"
+  }
+ ]
+}

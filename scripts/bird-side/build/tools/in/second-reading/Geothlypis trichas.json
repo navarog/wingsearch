@@ -1,0 +1,32 @@
+{
+ "about": "answers of the second reading, one per part (item id, then the number of the part), each with the words that were given",
+ "entries": {
+  "s-1": {
+   "same": true,
+   "note": "The Greek word is small in the print but reads tau, rho, iota, chi, alpha with an acute accent, final sigma, as in the words. The vernacular names are printed in capitals and small capitals (type style); their large initials agree with the capitals of the words (small t in YELLOW-THROATED and YELLOW-THROAT, small m in BLACK-MASKED). The stress mark in trich'as is printed as a slanted prime-like stroke after the h; the words give it as a straight apostrophe in the same place (not counted as a difference).",
+   "words": "G. trich'as. (Gr. τριχάς, name of some bird in Aristotle. Fig. 194.) Yellow-throated Ground Warbler. Maryland Yellow-throat. Black-masked Warbler."
+  },
+  "range2-1": {
+   "same": true,
+   "words": "Eastern U. S. and British Provinces, N. to Labrador, W. in the Mississippi Valley; breeds throughout most of this range; winters from the S. Atlantic and Gulf States southward to the West Indies, Eastern Mexico, and Central America, but is occasionally found at this season N. to Massachusetts."
+  },
+  "voice1-1": {
+   "same": true,
+   "note": "'same-/ness' is divided at a line end.",
+   "words": "An abundant and familiar inhabitant of shrubbery and underbrush, the sameness of which is enlivened by its sprightly presence and hearty song throughout the summer months."
+  },
+  "nest1-1": {
+   "same": true,
+   "note": "The mark after 'brown' is a colon, set with a space before it (spacing only).",
+   "words": "Nest on the ground or near it, usually carefully concealed, of large size and built of any rubbish; eggs 4–6, usually 0.60–0.70 long by 0.50–0.55, white, rather sparingly sprinkled, and mostly at the large end, with several shades of brown: but the markings, like the size and shape of the eggs, are very variable."
+  },
+  "size3-1": {
+   "same": true,
+   "words": "Length 4.75–5.00; extent 6.50–6.90; wing 1.90–2.10; tail hardly more; tarsus 0.75."
+  },
+  "look1-1": {
+   "same": true,
+   "words": "♂, in summer: Upper parts rich olive, inclining to grayish on head, brightest on rump. Wings and tail brown, edged with color of back. Chin, throat, and breast, with under wing- and tail-coverts, rich yellow. Middle under parts dull whitish, shaded on sides. A broad black mask on front and sides of head, bordered behind by hoary-ash."
+  }
+ }
+}

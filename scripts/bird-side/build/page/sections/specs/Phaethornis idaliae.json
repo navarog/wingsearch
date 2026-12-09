@@ -1,0 +1,451 @@
+{
+ "bird": "Phaethornis idaliae",
+ "slug": "minute-hermit",
+ "name": "Minute Hermit",
+ "sources": {
+  "wikipedia": "Minute_hermit",
+  "wikidata": "Q1270116"
+ },
+ "why": [
+  "What the article tells first of this hummingbird is how small it is: it counts the bird among the very smallest of all birds and gives a length and a weight. So the lead is its size, with the two figures right under the first line.",
+  "The bird has no book and no picture: the page rests on a short article, the item’s status and the card’s nest. The article allows 15 of Wikipedia’s own words; they go to the length, the weight, the clutch and the one state the map fills, and all the rest (the height it lives at, the song) is said in lines."
+ ],
+ "parts": [
+  {
+   "part": "lead",
+   "title": "Among the smallest birds on Earth",
+   "tiles": [
+    {
+     "line": {
+      "id": "lead1",
+      "say": "This tiny hummingbird is among the smallest birds in the whole world.",
+      "on": [
+       "wp:Description/p1/s1",
+       "wp:lead/p1/s1"
+      ]
+     },
+     "big": true
+    },
+    {
+     "figs": [
+      {
+       "kicker": "How long",
+       "stat": {
+        "id": "len",
+        "fig": "8.4–9.2",
+        "unit": "cm",
+        "as": "8.4 to 9.2 cm",
+        "on": [
+         "wp:Description/p1/s2"
+        ]
+       }
+      },
+      {
+       "kicker": "How heavy",
+       "stat": {
+        "id": "weight",
+        "fig": "1.8–2.7",
+        "unit": "g",
+        "as": "1.8 to 2.7 g",
+        "on": [
+         "wp:Description/p1/s2"
+        ]
+       }
+      }
+     ]
+    },
+    {
+     "ruler": {
+      "rows": [
+       {
+        "of": "len",
+        "label": "Its length"
+       }
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "size",
+   "title": "How it looks",
+   "tiles": [
+    {
+     "line": {
+      "id": "look1",
+      "say": "The male is a dark, shimmering green on top, and his throat is dark brown.",
+      "on": [
+       "wp:Description/p1/s3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "look2",
+      "say": "The female is reddish orange underneath.",
+      "on": [
+       "wp:Description/p1/s4"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "look3",
+      "say": "Male and female both wear a black “mask”. Both also have a pale stripe over the eye (the supercilium) and a pale malar stripe, on the cheek.",
+      "on": [
+       "wp:Description/p1/s5"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "habitat",
+   "tiles": [
+    {
+     "line": {
+      "id": "hab1",
+      "say": "It lives low down in the forest, in the understory. The forest may be primary forest or forest that is only lightly disturbed, and the bird uses the edges of such forest too.",
+      "on": [
+       "wp:Distribution_and_habitat/p1/s2"
+      ]
+     },
+     "more": {
+      "id": "hab1b",
+      "say": "Forested islands are home to it too, and so is secondary forest that is mature.",
+      "on": [
+       "wp:Distribution_and_habitat/p1/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "hab2",
+      "say": "People have recorded it in Eucalyptus plantations too, where these lie near the habitat it prefers.",
+      "on": [
+       "wp:Distribution_and_habitat/p1/s3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "hab3",
+      "say": "It lives between the level of the sea and a height of 500 m.",
+      "on": [
+       "wp:Distribution_and_habitat/p1/s4"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "food",
+   "tiles": [
+    {
+     "line": {
+      "id": "food1",
+      "say": "It feeds on nectar, which it gets from flowering plants.",
+      "on": [
+       "wp:Feeding/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "food2",
+      "say": "It also eats small arthropods.",
+      "on": [
+       "wp:Feeding/p1/s2"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "nesting",
+   "tiles": [
+    {
+     "figs": [
+      {
+       "kicker": "Eggs in a clutch",
+       "stat": {
+        "id": "clutch",
+        "fig": "2",
+        "unit": "eggs",
+        "as": "two eggs",
+        "on": [
+         "wp:Breeding/p1/s4"
+        ]
+       }
+      }
+     ]
+    },
+    {
+     "line": {
+      "id": "eggs1",
+      "say": "Only the female sits on the eggs.",
+      "on": [
+       "wp:Breeding/p1/s4"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nest1",
+      "say": "Its nest has the shape of an open cup. It hangs beneath a leaf that droops.",
+      "on": [
+       "wp:Breeding/p1/s3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "breed1",
+      "say": "The breeding season begins in October and lasts until February.",
+      "on": [
+       "wp:Breeding/p1/s1"
+      ]
+     }
+    },
+    {
+     "card": {
+      "id": "card-nest",
+      "card": "nest"
+     },
+     "label": "On the game card, the nest is:"
+    }
+   ]
+  },
+  {
+   "part": "behaviour",
+   "tiles": [
+    {
+     "line": {
+      "id": "beh1",
+      "say": "Its song begins with a high note, given three or four times. Then comes a warble that speeds up and goes down.",
+      "on": [
+       "wp:Vocalization/p1/s1"
+      ]
+     },
+     "more": {
+      "id": "beh1b",
+      "say": "The perch it sings from is low.",
+      "on": [
+       "wp:Vocalization/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "beh2",
+      "say": "People assume that it is sedentary, which means that it does not migrate.",
+      "on": [
+       "wp:Movement/p1/s1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "range",
+   "map_wikipedia": [
+    {
+     "area": "BR-RJ",
+     "kind": "lives",
+     "rule": "named",
+     "word": {
+      "id": "mapw1",
+      "wpw": "wp:Distribution_and_habitat/p1/s1",
+      "from": "Rio de Janeiro state"
+     }
+    }
+   ],
+   "which": {
+    "id": "which",
+    "say": "Rio de Janeiro state is filled whole, though the sentence names it only as the southern end of the range. Bahia, which the sentence names only approximately as the other end, is not filled, and nothing else of Brazil is.",
+    "on": [
+     "wp:Distribution_and_habitat/p1/s1"
+    ]
+   },
+   "map_note": {
+    "text": "The map is filled only for one sentence of Wikipedia’s, which gives the two ends of the range. Rio de Janeiro state, the southern end, is filled whole. Bahia, the northern end, stays plain: the sentence names it only roughly. Whatever lies between the two stays plain as well, because no sentence names it. So Brazil is filled in one part only, and the map shows less land than the second line below tells of. The Atlantic Forest of the last line is a forest, not an area of the map, and is not drawn.",
+    "of": [
+     "mapw1",
+     "rng1",
+     "rng2",
+     "rng3"
+    ]
+   },
+   "tiles": [
+    {
+     "line": {
+      "id": "rng1",
+      "say": "Brazil is the only country where it lives.",
+      "on": [
+       "wp:lead/p1/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "rng2",
+      "say": "Its home is the south-east of Brazil. The range begins at about Bahia in the north and ends at Rio de Janeiro state in the south.",
+      "on": [
+       "wp:Distribution_and_habitat/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "rng3",
+      "say": "Its range is very small and lies in the Atlantic Forest.",
+      "on": [
+       "wp:Status/p1/s2"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "conservation",
+   "tiles": [
+    {
+     "status": {
+      "id": "status",
+      "wd": "P141"
+     }
+    },
+    {
+     "line": {
+      "id": "con1",
+      "say": "Nobody knows how many of these birds there are. Their number is believed to be going down.",
+      "on": [
+       "wp:Status/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "con2",
+      "say": "Almost all of the Atlantic Forest, its habitat, has been cleared.",
+      "on": [
+       "wp:Status/p1/s2"
+      ]
+     },
+     "more": {
+      "id": "con3",
+      "say": "A few protected areas do have the bird.",
+      "on": [
+       "wp:Status/p1/s3"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "fun",
+   "facts": [
+    {
+     "head": {
+      "id": "ff1",
+      "say": "It feeds along a “trap-line”, as other hermit hummingbirds do: it flies a circuit from one flowering plant to the next.",
+      "on": [
+       "wp:Feeding/p1/s1"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff2",
+      "say": "The males display to the females at leks, which are their display grounds.",
+      "on": [
+       "wp:Breeding/p1/s2"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "names",
+   "title": "Its name and its kin",
+   "tiles": [
+    {
+     "line": {
+      "id": "nam1",
+      "say": "Its scientific name is Phaethornis idaliae. Its family is that of the hummingbirds, the Trochilidae.",
+      "on": [
+       "wp:lead/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam2",
+      "say": "For a time it was counted as one and the same species as the little hermit.",
+      "on": [
+       "wp:Taxonomy_and_systematics/p1/s1"
+      ]
+     },
+     "more": {
+      "id": "nam2b",
+      "say": "Now the two are treated together as a superspecies.",
+      "on": [
+       "wp:Taxonomy_and_systematics/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam3",
+      "say": "It is monotypic: a species that is not split into subspecies.",
+      "on": [
+       "wp:Taxonomy_and_systematics/p1/s2"
+      ]
+     }
+    }
+   ]
+  }
+ ],
+ "candidates": [
+  {
+   "say": "Wikidata gives a clutch of 2, from a study of clutch sizes.",
+   "on": [
+    "wd:P7725"
+   ],
+   "why": "the same figure as the article’s, which stands on the face; a second figure under it would add nothing"
+  },
+  {
+   "say": "It is one of the hermit hummingbirds.",
+   "on": [
+    "wp:Feeding/p1/s1"
+   ],
+   "why": "the first fun fact already says so; a line of its own would say it twice"
+  }
+ ],
+ "not_found": [
+  {
+   "id": "nf-span",
+   "what": "wingspan",
+   "none": "a wingspan.",
+   "looked": "Wikipedia, “Minute hermit”, the revision of 16 October 2026: nothing in the article gives one. Wikidata, item Q1270116, as it stood on 21 August 2026: no wingspan."
+  }
+ ],
+ "doubts": [
+  "The name: the card and the article agree (Minute Hermit).",
+  "Wikipedia’s own words: the article is short (24 sentences), so the page may show 15 of them. It shows 14: the length and the weight (four words each), the clutch (two) and the one state in the map’s legend (four). The height above the sea (500 m) is said in a line and not shown as a figure, and the song, which the article gives inside quotation marks, is told in the page’s own words and not as a block: either would take the page past the 15.",
+  "The map rests on one sentence, which gives the range as a stretch of south-eastern Brazil between two states. Filled: Rio de Janeiro alone, whole, as “lives”. The sentence names it as the southern end of the range, with no hedge; since it is the map’s only fill there is no other fill for it to join or to stand apart from, and the clause said is “named”: the range reaches that state. Not filled: Bahia, the northern end, which the sentence gives with an “approximately”. The first build filled it too (clause “end”); in round 601 a second reader doubted the fill, since the hedge leaves open whether the bird is in Bahia itself or only near it, and a land named with a hedge is not filled. The state that lies between the two is named by no sentence and stays plain. So the map shows the southern end only, which is less than the lines of the Range say; the line under the map says so.",
+  "Brazil is filled in one part only, by the ruling on parts and whole lands: the opening names the land alone, and the sentence on the range names states that the map’s set has. The Atlantic Forest is no area of the set and is not drawn; the line under the map says so.",
+  "The kind of the fill is “lives” and not “all year”: that the bird stays the year round is only assumed by the article.",
+  "The status is of the Red List’s edition 2021.3, as Wikidata holds it; the article says least concern too and names no year.",
+  "Wikidata’s “litter size” of 2 is a whole number with a reference of its own and agrees with the article’s clutch; the article’s figure stands and Wikidata’s is kept among the candidates. Wikidata’s range map image has no source and is a file of someone else’s: not used.",
+  "The card’s nest reads “none” (the hummingbirds’ cards carry no nest type), while the article describes an open cup under a leaf. The page shows both, each as its source’s.",
+  "Plain words for terms of the article: “on top” for the upperparts, “underneath” for the underparts, “low down in the forest” beside the understory, “cleared” for deforested. The supercilium and the malar stripe keep their names beside the plain words, and so do “sedentary”, “monotypic” and “leks”.",
+  "Small arthropods are said in a line: the build has no picture read for that word, and a beetle under it would be a stand-in the article does not name. Nectar has no picture in the build."
+ ],
+ "status_read": [
+  {
+   "on": "wp:Status/p1/s1",
+   "why": "the same status as Wikidata’s (least concern); the sentence names no year"
+  }
+ ]
+}

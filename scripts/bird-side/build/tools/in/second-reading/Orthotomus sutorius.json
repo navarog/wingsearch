@@ -1,0 +1,93 @@
+{
+ "about": "answers of the second reading, one per part (item id, then the number of the part), each with the words that were given",
+ "entries": {
+  "s-1": {
+   "same": true,
+   "words": "ORTHOTOMUS SUTORIUS. (THE INDIAN TAILOR-BIRD.)"
+  },
+  "voice1-1": {
+   "same": true,
+   "words": "Tavik, Sinhalese, from the note."
+  },
+  "range3-1": {
+   "same": true,
+   "words": "Distribution.—The Tailor-bird is ubiquitous in Ceylon, inhabiting the whole island, without regard to the nature of the locality, from the sea-coast to the highest parts of the upper hills."
+  },
+  "range6-1": {
+   "same": true,
+   "words": "It ranges into the hills of the southern part of the peninsula, but not to so great an altitude as in Ceylon."
+  },
+  "habitat2-1": {
+   "same": true,
+   "words": "Habits.—This interesting little bird, which is a great favourite among Europeans in Ceylon, appears to have no choice of situation, frequenting gardens, cultivated districts, and open country, as well as thick jungle and the depths of the forest."
+  },
+  "voice2-1": {
+   "same": true,
+   "note": "Print has curly double quotation marks round Lettuce, followed by the hyphen and 'tree', as in the words.",
+   "words": "In the vicinity of habitations, however, it is particularly at home, occupying the grounds of European and native houses, and therein delighting in the broad foliage of the “ Lettuce ”-tree and other umbrageous shrubs, about which it hops during the heat of the day, swaying its tail to and fro and repeating its continued and rather tiresome notes."
+  },
+  "nest1-1": {
+   "same": true,
+   "words": "The male during the breeding-season is most persistent in giving forth his sharp te-wike, twike, and his well-known metallic-sounding call somewhat like the sharpening of a saw, which he reiterates close to one’s verandah in some adjacent tree till it becomes deafening."
+  },
+  "food1-1": {
+   "same": true,
+   "note": "'larvæ' is set with the ligature in the print, as in the words.",
+   "words": "After rearing its young brood, however, the little family go about in company for some months, flitting actively around and feeding on larvæ and insects which they secure among the leaves of trees."
+  },
+  "nest3-1": {
+   "same": true,
+   "note": "'com-mences' is divided at a line end; one word.",
+   "words": "Nidification.—The breeding-season in the west and south of the island lasts from about March until November, during which period probably more than one brood is reared; in the Central Province it commences somewhat later, and in the north it is during the cool season or north-east monsoon."
+  },
+  "nest4-1": {
+   "same": true,
+   "words": "In the low"
+  },
+  "nest4-2": {
+   "same": true,
+   "words": "country an umbrageous tree with large leaves, more especially its favourite habitation the “ Lettuce ”-tree, is usually chosen in which to construct its ingenious nest, while in the Central Province it frequently builds in a coffee-bush, sewing four or five leaves together."
+  },
+  "size9-1": {
+   "same": true,
+   "words": "Two, or perhaps three, adjacent leaves, about 4 or 5 feet from the ground, are selected and their ends brought together and so formed as to make a cavity for the nest, which is built inside it and consists of fine grass, bits of cotton, thread, coir-fibre, wool, small roots, and such like, some of which ingredients are passed through the holes perforated in the leaf casing and then incorporated with the body of the structure, the whole forming a very solid and substantial piece of workmanship."
+  },
+  "nest6-1": {
+   "same": true,
+   "words": "The coir used is mostly pulled from the mats in the verandahs of houses near which the nest is often built."
+  },
+  "nest7-1": {
+   "same": true,
+   "note": "'ground-' stands at a line end followed by 'colour'; read as ground-colour, as in the words.",
+   "words": "The eggs are generally three, sometimes four, in number, of a whitish or greenish-white ground-colour, spotted openly throughout, but chiefly at the large end, with one or two shades of rather light brown and brownish red."
+  },
+  "size11-1": {
+   "same": true,
+   "note": "Decimal points in 0·65 and 0·45 are raised in the print, as in the words.",
+   "words": "In shape they are rather pointed ovals, with but little gloss, and measure about 0·65 inch in length by 0·45 inch in breadth."
+  },
+  "name11-1": {
+   "same": true,
+   "note": "Small type; the grave accent on 'à' is present in the print.",
+   "words": "Le petit Figuier à longue queue de la Chine, Sonn. Voy. Ind. ii. p. 206; Long-tailed Warbler, Lath.; The Rufous-headed Tailor-bird, Kelaart."
+  },
+  "name12-1": {
+   "same": true,
+   "note": "The mark after 'Telugu' is a little heavy or elongated (smudged); it looks like a full stop, as in the words, but is not perfectly clear.",
+   "words": "Phutki, Hind.; Tuntuni, Beng.; Patia, lit. “ Leaf-bird,” Nepal.; Likku jitta, Telugu."
+  },
+  "size13-1": {
+   "same": true,
+   "note": "Small type; all figures read as given and all decimal points are raised. The words run over a paragraph break (after '0·7.' the print begins a new paragraph with 'Adult female.'); nothing stands between.",
+   "words": "Adult male. Length 4·2 to 5·0 inches (according to length of tail in breeding-season), average normal length 4·3; wing 1·8 to 1·9; tail 2·0 to 2·5, centre feathers 0·75 to 0·8 longer than the rest; tarsus 0·75; middle toe and claw 0·55; bill to gape 0·65 to 0·7. Adult female. Smaller than male; length 4·1 to 4·2 inches; wing 1·7."
+  },
+  "range7-1": {
+   "same": true,
+   "words": "In India this little bird is spread throughout the whole country to the Himalayas and thence into Burmah and Tenasserim, in which latter province Messrs. Hume and Davison say that it is generally distributed where the country is cultivated; they procured it as far south as Mergui."
+  },
+  "range8-1": {
+   "same": true,
+   "words": "In the Himalayas it breeds up to 4000 feet. In Guzerat and the Mount-Aboo district it is common, and in Sindh it has likewise been procured."
+  }
+ }
+}

@@ -1,0 +1,358 @@
+{
+ "schema": "bird-side/1",
+ "scientific": "Sturnella neglecta",
+ "common": "Western Meadowlark",
+ "card": {
+  "id": 240,
+  "common": "Western Meadowlark",
+  "set": "core",
+  "points": 2.0,
+  "wingspan_cm": 38,
+  "egg_limit": 4.0,
+  "nest": "ground",
+  "habitats": [
+   "grassland"
+  ],
+  "food": {
+   "invertebrate": 1,
+   "seed": 1
+  },
+  "food_or": false,
+  "food_alt": false,
+  "continents": [
+   "North America",
+   "Central America"
+  ],
+  "fact_line": "This pretty bird also has a beautiful flute-like song.",
+  "power": "All players lay 1 [egg] on any 1 [ground] bird. You may lay 1 [egg] on 1 additional [ground] bird.",
+  "color": "brown",
+  "predator": false,
+  "from": "the site’s repository (github.com/navarog/wingsearch), src/assets/data/master.json at commit a9ccdc7 of its master branch (4 Dec 2026, 18:32 UTC)"
+ },
+ "names": [],
+ "headings": [
+  {
+   "id": "s",
+   "volume": "coues1903-1",
+   "leaf": 528,
+   "page": "472",
+   "lines": [
+    [
+     528,
+     48
+    ],
+    [
+     528,
+     49
+    ]
+   ],
+   "parts": [
+    {
+     "leaf": 528,
+     "page": "472",
+     "text_layer": "S. ueglec'ta. (Lat. neglecta, not selected, overlooked; as the variety long was.) Western Meadow Lark.",
+     "text": "S. neglec'ta. (Lat. neglecta, not selected, overlooked; as the variety long was.) Western Meadow Lark.",
+     "differences": [
+      {
+       "text_layer": "ueglec'ta",
+       "scan": "neglec'ta"
+      }
+     ]
+    }
+   ],
+   "level": "species",
+   "speaks_of": "S. neglecta, “Western Meadow Lark”: the card's bird",
+   "scan": "https://archive.org/details/keytonorthameric01coue/page/n525/mode/1up",
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  }
+ ],
+ "items": [
+  {
+   "id": "habitat2",
+   "kind": "quotation",
+   "volume": "coues1903-1",
+   "leaf": 529,
+   "page": "473",
+   "lines": [
+    [
+     529,
+     2
+    ],
+    [
+     529,
+     8
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 529,
+     "page": "473",
+     "text_layer": "Western U. S. and British Provinces; N. to Manitoba, Assiniboia, Saskatchewan, Alberta, and British Columbia, chicHy in southern portions (jf these provinces; E. regularly to the edge of the Great Plains, as in both Dakotas, Nebraska, Kansas, Indian Territory, and Texas thence less regularly or more sparingly iu Minnesota, Iowa, Missouri, Wisconsin, and Illinois* S. in Lower California and st)me parts of Mexico; in the Upi)er Mississippi valley at large",
+     "text": "Western U. S. and British Provinces; N. to Manitoba, Assiniboia, Saskatchewan, Alberta, and British Columbia, chiefly in southern portions of these provinces; E. regularly to the edge of the Great Plains, as in both Dakotas, Nebraska, Kansas, Indian Territory, and Texas, thence less regularly or more sparingly in Minnesota, Iowa, Missouri, Wisconsin, and Illinois; S. in Lower California and some parts of Mexico; in the Upper Mississippi valley at large",
+     "differences": [
+      {
+       "text_layer": "chicHy",
+       "scan": "chiefly"
+      },
+      {
+       "text_layer": "(jf these",
+       "scan": "of these"
+      },
+      {
+       "text_layer": "and Texas thence",
+       "scan": "and Texas, thence"
+      },
+      {
+       "text_layer": "iu Minnesota",
+       "scan": "in Minnesota"
+      },
+      {
+       "text_layer": "Illinois*",
+       "scan": "Illinois;"
+      },
+      {
+       "text_layer": "st)me",
+       "scan": "some"
+      },
+      {
+       "text_layer": "Upi)er",
+       "scan": "Upper"
+      }
+     ]
+    },
+    {
+     "leaf": 529,
+     "page": "473",
+     "text_layer": "preserving its own characteristics, though there often associated with marina proper.",
+     "text": "preserving its own characteristics, though there often associated with magna proper.",
+     "differences": [
+      {
+       "text_layer": "marina",
+       "scan": "magna"
+      }
+     ],
+     "joins": "runs on; the text layer has other lines between"
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric01coue/page/n526/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric01coue/page/n526/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 8 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "voice1",
+   "kind": "quotation",
+   "volume": "coues1903-1",
+   "leaf": 529,
+   "page": "473",
+   "lines": [
+    [
+     529,
+     8
+    ],
+    [
+     529,
+     12
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 529,
+     "page": "473",
+     "text_layer": "The general habits are the same as those of the eastern bird; but the appeai'ance in life is quite different, and the peculiarities of the song are attested by numberless hearers of tliis tine melody, from tlie time wlien the notes fell on the surprised ears of Audubon, Sprague, Harris, and Bell, in ascending tlie Missouri together in 1843, to the present day.",
+     "text": "The general habits are the same as those of the eastern bird; but the appearance in life is quite different, and the peculiarities of the song are attested by numberless hearers of this fine melody, from the time when the notes fell on the surprised ears of Audubon, Sprague, Harris, and Bell, in ascending the Missouri together in 1843, to the present day.",
+     "differences": [
+      {
+       "text_layer": "appeai'ance",
+       "scan": "appearance"
+      },
+      {
+       "text_layer": "tliis tine",
+       "scan": "this fine"
+      },
+      {
+       "text_layer": "tlie time wlien",
+       "scan": "the time when"
+      },
+      {
+       "text_layer": "ascending tlie",
+       "scan": "ascending the"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric01coue/page/n526/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric01coue/page/n526/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 4 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "nest1",
+   "kind": "quotation",
+   "volume": "coues1903-1",
+   "leaf": 529,
+   "page": "473",
+   "lines": [
+    [
+     529,
+     15
+    ],
+    [
+     530,
+     1
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 529,
+     "page": "473",
+     "text_layer": "The nest and eggs are indistinguisliable from those of magna, tliougli the average of very extensive series is sliglitly larger, and the average spotting",
+     "text": "The nest and eggs are indistinguishable from those of magna, though the average of very extensive series is slightly larger, and the average spotting",
+     "differences": [
+      {
+       "text_layer": "indistinguisliable",
+       "scan": "indistinguishable"
+      },
+      {
+       "text_layer": "tliougli",
+       "scan": "though"
+      },
+      {
+       "text_layer": "sliglitly",
+       "scan": "slightly"
+      }
+     ]
+    },
+    {
+     "leaf": 530,
+     "page": "474",
+     "text_layer": "slightly less.",
+     "text": "slightly less.",
+     "differences": [],
+     "joins": "continues"
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric01coue/page/n526/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric01coue/page/n526/mode/1up",
+    "https://archive.org/details/keytonorthameric01coue/page/n527/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 3 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "nest2",
+   "kind": "quotation",
+   "volume": "coues1903-1",
+   "leaf": 530,
+   "page": "474",
+   "lines": [
+    [
+     530,
+     1
+    ],
+    [
+     530,
+     4
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 530,
+     "page": "474",
+     "text_layer": "As in the case of the eastern species, the Western Meadow Larks are affectionate and faithful mates; both sexes share the labors of nidification and incubation; the period of the latter is 15 or Ifi days; the young leave the nest in two weeks or less, and run about before they can fly, like young quails.",
+     "text": "As in the case of the eastern species, the Western Meadow Larks are affectionate and faithful mates; both sexes share the labors of nidification and incubation; the period of the latter is 15 or 16 days; the young leave the nest in two weeks or less, and run about before they can fly, like young quails.",
+     "differences": [
+      {
+       "text_layer": "15 or Ifi days",
+       "scan": "15 or 16 days"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric01coue/page/n527/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric01coue/page/n527/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  }
+ ],
+ "page": {
+  "new_layout": {
+   "all": {
+    "items": [
+     "habitat2",
+     "voice1",
+     "nest1",
+     "nest2"
+    ]
+   }
+  }
+ },
+ "left_out": [],
+ "dropped": [
+  {
+   "item": "habitat1",
+   "leaf": 528,
+   "parts": [
+    [
+     "The colors duller",
+     "witli gray"
+    ],
+    {
+     "leaf": 529,
+     "p": "ICTERID.E — STURNELLIN.E: MEADOW STARLINGS. 473 bars.",
+     "joins": "continues"
+    }
+   ],
+   "why": "proposed by the chooser and not kept"
+  }
+ ],
+ "uses": [
+  "habitat2",
+  "voice1",
+  "nest1",
+  "nest2"
+ ]
+}

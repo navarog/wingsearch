@@ -1,0 +1,26 @@
+{
+ "bird": "Mohoua ochrocephala",
+ "files": {
+  "sections/wikipedia/Yellowhead_(bird).html": {
+   "url": "https://en.wikipedia.org/wiki/Yellowhead_(bird)",
+   "fetched": "2026-12-07T12:41:32Z",
+   "bytes": 292156,
+   "sha256": "64616fbc9c535ceef2f2541328bb2bb04722446c9bbc53e73827dead072989a3",
+   "licence": "CC BY-SA 4.0"
+  },
+  "sections/wikidata/Q1066503.json": {
+   "url": "https://www.wikidata.org/wiki/Special:EntityData/Q1066503.json",
+   "fetched": "2026-12-05T05:53:40Z",
+   "bytes": 127619,
+   "sha256": "25013a6f2bf048a8754e1bcad0146697d46ee7d28bb1b7926b0e028901afceae",
+   "licence": "CC0 1.0"
+  },
+  "sections/wikidata/Q1066503.html": {
+   "url": "https://www.wikidata.org/wiki/Q1066503",
+   "fetched": "2026-12-07T12:42:08Z",
+   "bytes": 466008,
+   "sha256": "7a812beee394dda21cb72dc19734a0de8e9db582ef62cf13ea5883fe435e3c21",
+   "licence": "CC0 1.0"
+  }
+ }
+}

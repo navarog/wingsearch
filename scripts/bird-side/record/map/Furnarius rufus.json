@@ -1,0 +1,44 @@
+{
+ "bird": "Furnarius rufus",
+ "fills": [
+  {
+   "area": "ARG",
+   "kind": "lives",
+   "words": "Argentina, Uruguay, and Paraguay",
+   "fact": "map1"
+  },
+  {
+   "area": "URY",
+   "kind": "lives",
+   "words": "Argentina, Uruguay, and Paraguay",
+   "fact": "map1"
+  },
+  {
+   "area": "PRY",
+   "kind": "lives",
+   "words": "Argentina, Uruguay, and Paraguay",
+   "fact": "map1"
+  },
+  {
+   "area": "BRA",
+   "kind": "lives",
+   "words": "Brazil",
+   "fact": "mapw1",
+   "source": "wikipedia"
+  },
+  {
+   "area": "BOL",
+   "kind": "lives",
+   "words": "Bolivia",
+   "fact": "mapw2",
+   "source": "wikipedia"
+  }
+ ],
+ "not_drawn": [
+  {
+   "words": "to Bahia Blanca in the south",
+   "why": "a limit (“to … in the south”): the book names the place as the southern end of the range in the Argentine Republic",
+   "fact": "nd1"
+  }
+ ]
+}

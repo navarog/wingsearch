@@ -1,0 +1,53 @@
+{
+ "bird": "Archilochus colubris",
+ "fills": [
+  {
+   "area": "su-USB",
+   "kind": "breeds",
+   "words": "U. S.",
+   "fact": "map1",
+   "why": "“breeds from Florida to Labrador”",
+   "why_fact": "map1w"
+  },
+  {
+   "area": "CAN",
+   "kind": "breeds",
+   "words": "southern Canada",
+   "fact": "mapw5",
+   "source": "wikipedia"
+  },
+  {
+   "area": "MEX",
+   "kind": "winters",
+   "words": "southern Mexico",
+   "fact": "mapw3",
+   "source": "wikipedia"
+  },
+  {
+   "area": "sub-central-america",
+   "kind": "winters",
+   "words": "Central America",
+   "fact": "mapw4",
+   "source": "wikipedia"
+  },
+  {
+   "area": "sub-caribbean",
+   "kind": "winters",
+   "words": "the West Indies",
+   "fact": "mapw2",
+   "source": "wikipedia"
+  }
+ ],
+ "not_drawn": [
+  {
+   "words": "Eastern N. Am.",
+   "why": "a part of a continent, for which the map’s set has no area",
+   "fact": "nd3"
+  },
+  {
+   "words": "extends N. to the Fur Countries, W. to the Great Plains, and in winter S. to Cuba, Mexico, and Veragua; breeds from Florida to Labrador",
+   "why": "limits and ends of the range (“N. to”, “W. to”, “S. to”, “from … to …”): the names say how far it reaches each way and between which ends the bird breeds; they are not places of their own, and no area of the map’s set is named the Fur Countries, the Great Plains or Veragua",
+   "fact": "nd1"
+  }
+ ]
+}

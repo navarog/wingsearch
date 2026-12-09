@@ -1,0 +1,26 @@
+{
+ "bird": "Leptoptilos dubius",
+ "files": {
+  "sections/wikipedia/Greater_adjutant.html": {
+   "url": "https://en.wikipedia.org/wiki/Greater_adjutant",
+   "fetched": "2026-12-07T12:34:06Z",
+   "bytes": 422052,
+   "sha256": "f22f0fc90f986056e6a38d4f52a2133ca828de8c7f79ab457ebdb785ffdb15fe",
+   "licence": "CC BY-SA 4.0"
+  },
+  "sections/wikidata/Q644012.json": {
+   "url": "https://www.wikidata.org/wiki/Special:EntityData/Q644012.json",
+   "fetched": "2026-12-05T05:25:15Z",
+   "bytes": 147949,
+   "sha256": "264d0579969258ff8b649dc455742d19fbee61fc2440060a2d67810f99946753",
+   "licence": "CC0 1.0"
+  },
+  "sections/wikidata/Q644012.html": {
+   "url": "https://www.wikidata.org/wiki/Q644012",
+   "fetched": "2026-12-07T12:34:21Z",
+   "bytes": 522633,
+   "sha256": "2b512e5c702d8fbfc866d3137539474f7d6c6afe895365af636ea9dcc0f34492",
+   "licence": "CC0 1.0"
+  }
+ }
+}

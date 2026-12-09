@@ -1,0 +1,26 @@
+{
+ "bird": "Heliothryx auritus",
+ "files": {
+  "sections/wikipedia/Black-eared_fairy.html": {
+   "url": "https://en.wikipedia.org/wiki/Black-eared_fairy",
+   "fetched": "2026-12-07T13:58:03Z",
+   "bytes": 149671,
+   "sha256": "71c0550dffa5075ba03a12329b36223459d8713e1655e670b58ab9a5c82b3937",
+   "licence": "CC BY-SA 4.0"
+  },
+  "sections/wikidata/Q521821.json": {
+   "url": "https://www.wikidata.org/wiki/Special:EntityData/Q521821.json",
+   "fetched": "2026-12-05T05:38:17Z",
+   "bytes": 121118,
+   "sha256": "4b5295e4e7a9a5894c84706d712c412726624a5d5e2ed2951927858bd731f985",
+   "licence": "CC0 1.0"
+  },
+  "sections/wikidata/Q521821.html": {
+   "url": "https://www.wikidata.org/wiki/Q521821",
+   "fetched": "2026-12-07T13:58:08Z",
+   "bytes": 433818,
+   "sha256": "69484c09bcf6aa73f2eac38dd30af957c5cb710a2476ce05c10b6a6a124c1dcc",
+   "licence": "CC0 1.0"
+  }
+ }
+}

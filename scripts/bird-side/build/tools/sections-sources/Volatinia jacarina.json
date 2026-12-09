@@ -1,0 +1,26 @@
+{
+ "bird": "Volatinia jacarina",
+ "files": {
+  "sections/wikipedia/Blue-black_grassquit.html": {
+   "url": "https://en.wikipedia.org/wiki/Blue-black_grassquit",
+   "fetched": "2026-12-07T12:45:41Z",
+   "bytes": 335045,
+   "sha256": "3f8e49cf12d00c2f5268640387b6f93a962e01cfe5cc00fabe4f69c52a6e5506",
+   "licence": "CC BY-SA 4.0"
+  },
+  "sections/wikidata/Q1099397.json": {
+   "url": "https://www.wikidata.org/wiki/Special:EntityData/Q1099397.json",
+   "fetched": "2026-12-05T05:30:08Z",
+   "bytes": 125134,
+   "sha256": "dfaea912ac00e0d3d60e9a5697b2fa82cd0d97bc91aa319073b7103ee93fc157",
+   "licence": "CC0 1.0"
+  },
+  "sections/wikidata/Q1099397.html": {
+   "url": "https://www.wikidata.org/wiki/Q1099397",
+   "fetched": "2026-12-07T12:47:35Z",
+   "bytes": 460843,
+   "sha256": "4d56df1a0634503b73b4476f71b14da62b5505bc8694e5c25e66641cbf027302",
+   "licence": "CC0 1.0"
+  }
+ }
+}

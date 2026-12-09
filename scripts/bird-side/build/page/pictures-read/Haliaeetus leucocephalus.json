@@ -1,0 +1,35 @@
+{
+ "bird": "Haliaeetus leucocephalus",
+ "readings": [
+  {
+   "figure": "coues1903-2-leaf177",
+   "kind": "alt",
+   "text": "An old black-and-white drawing of the head and neck of a bird of prey, seen from the side and facing right. Its large hooked bill is wide open, and the feathers of its head and neck are long and pointed.",
+   "agrees": true,
+   "remark": "The figure is a grey-toned drawing of an eagle's head and neck in profile, facing right, with the strongly hooked bill gaping wide and long, narrow, pointed feathers standing up over the crown and nape and lying down the neck; everything the line says is there and it adds nothing that is not. It leaves out the tongue showing inside the open bill, the dark eye under a pale brow with a pale patch between eye and bill, and the fine bristles under the chin. It also leaves out that the figure is cut off straight at the left edge, where a bit of scaly-feathered shoulder shows, and that a small monogram stands in the lower left corner.",
+   "reader": "a second reader in a fresh context, who saw the picture as the page shows it, the page of the book around it, the top of that page, its quarters enlarged, and these words; nothing else of the work",
+   "on": "2026-12-07",
+   "round": "620"
+  },
+  {
+   "figure": "coues1903-2-leaf177",
+   "kind": "credit",
+   "text": "From Coues, 1903, vol. 2, p. 697, in the lower part of the page. The caption names L. A. Fuertes; the cut has a monogram of joined letters, “LAF”, at its lower left.",
+   "agrees": true,
+   "remark": "The number printed at the top of the page is 697, and the figure fills the lower part of the page, below another eagle cut (Fig. 474), so page and place are right. The caption under it reads 'Fig. 475. - Alaskan White-headed Eagle. (L. A. Fuertes.)', and in the lower left corner of the cut stands a small white monogram that I read as L, A, F: the A and F share a stroke, and the L is a tall upright with only a very short foot set close before them, so at small size it could be taken for an I. The author Coues, the year 1903 and the volume 2 cannot be seen on these pictures (only the running head 'FALCONIDAE - BUTEONINAE: EAGLES.' is there), so that part is not judged.",
+   "reader": "a second reader in a fresh context, who saw the picture as the page shows it, the page of the book around it, the top of that page, its quarters enlarged, and these words; nothing else of the work",
+   "on": "2026-12-07",
+   "round": "620"
+  },
+  {
+   "figure": "coues1903-2-leaf177",
+   "kind": "note",
+   "text": "The book’s caption calls the eagle in the picture the “Alaskan White-headed Eagle”.",
+   "agrees": true,
+   "remark": "Directly under the figure the printed caption reads 'Fig. 475. - Alaskan White-headed Eagle. (L. A. Fuertes.)'; the print is faint on the scan but the words are legible on the whole-page picture. The name quoted in the note is the caption's own wording. The caption belongs to this figure and not to the upper one, which has its own caption, 'Fig. 474. - Bald Eagle. (From Tenney, after Wilson.)'.",
+   "reader": "a second reader in a fresh context, who saw the picture as the page shows it, the page of the book around it, the top of that page, its quarters enlarged, and these words; nothing else of the work",
+   "on": "2026-12-07",
+   "round": "620"
+  }
+ ]
+}

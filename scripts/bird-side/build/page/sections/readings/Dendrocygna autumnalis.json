@@ -1,0 +1,958 @@
+{
+ "about": "A second reader’s verdict on every line, note, title and name of a page in sections. Each reading is held to the very words read: “key_sha256” is the SHA-256 of the line, then “ ⟵ ”, then the words it rests on joined by “ ¦ ” (sections.reading_key); the generator makes those words anew from the pinned sources and looks the hash up. “rests_on” names where those words stand. The grounds themselves are not kept (they may be sentences of Wikipedia’s); a reader’s note is kept with any row of five words or more of such a sentence cut short. Written by tools/sections_readings.py.",
+ "readings": [
+  {
+   "bird": "Dendrocygna autumnalis",
+   "fact": "whistle1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It is a noisy bird, and its name says how: the call is a clear whistle.",
+   "key_sha256": "34df071c78c75c7c75cb5f45944989d9f49a3cd0bb56d4334ef7b5b6b150b1e2",
+   "note": "Grounds: \"As the name […].\" The line adds nothing to this.",
+   "rests_on": [
+    "wp:Description/p3/s1"
+   ]
+  },
+  {
+   "bird": "Dendrocygna autumnalis",
+   "fact": "tree1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Another name for it is the black-bellied tree duck. Hollow trees are where it usually nests; in South America the tree is often a palm.",
+   "key_sha256": "269baaba7b0fecca01c2a24901919d9ccd8d310a80876ffeb74bc990d45a100e",
+   "note": "Grounds: \"or black-bellied […]\" and \"usually nests in […])\". \"Often\" fairly renders \"many times\", and the hedge \"usually\" is kept.",
+   "rests_on": [
+    "wp:lead/p1/s1",
+    "wp:Behavior_and_ecology/p1/s3"
+   ]
+  },
+  {
+   "bird": "Dendrocygna autumnalis",
+   "fact": "squeal1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In the southern United States it is now and then called simply the “whistling duck”, or the “Mexican squealer”.",
+   "key_sha256": "e67c49511215c5e2b7a1dbf0955d1b72b035f304354b5b01b2a3d4650a01f526",
+   "note": "Grounds: \"occasionally just known […]\". \"Now and then\" keeps the hedge \"occasionally\".",
+   "rests_on": [
+    "wp:lead/p1/s4"
+   ]
+  },
+  {
+   "bird": "Dendrocygna autumnalis",
+   "fact": "squeal1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Only two kinds of whistling duck are native to North America; this is one of them.",
+   "key_sha256": "fdeee872025d4480850eedf7ad397155ca4dd39e56a9d6d6f85f62f7f0aaee7d",
+   "note": "Grounds: \"one of only […]\". The line says the same.",
+   "rests_on": [
+    "wp:lead/p1/s4"
+   ]
+  },
+  {
+   "bird": "Dendrocygna autumnalis",
+   "fact": "len",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "How long: 47–56 cm",
+   "key_sha256": "da301bb93d56808d902a3a13fb33849a52774f4e49d97707db592c734ede4783",
+   "note": "Grounds: \"Length ranges from […]\". The number, unit, span and name all match.",
+   "rests_on": [
+    "wp:Description/p1/s2"
+   ]
+  },
+  {
+   "bird": "Dendrocygna autumnalis",
+   "fact": "span",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wings spread: 76–94 cm",
+   "key_sha256": "cc64b98e432233d3b011f1b41b45316e2256844296f3f908c46e874c456b24bf",
+   "note": "Grounds: \"wingspan ranges from […]\". \"Wings spread\" names the wingspan, and the figure matches.",
+   "rests_on": [
+    "wp:Description/p1/s2"
+   ]
+  },
+  {
+   "bird": "Dendrocygna autumnalis",
+   "fact": "weight",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Weight: 652–1,020 g",
+   "key_sha256": "4c6ea49d29dae5ca77cc140cad8521420e3a38f4d931032ece22c001233ab0e7",
+   "note": "Grounds: \"body mass from […]\". The figure and unit match.",
+   "rests_on": [
+    "wp:Description/p1/s2"
+   ]
+  },
+  {
+   "bird": "Dendrocygna autumnalis",
+   "fact": "look1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its bill is long and pink, its legs longish. The tail and the belly are black; the cap, the body and the back of the neck are of a rich chestnut brown.",
+   "key_sha256": "fb600c0ad64b1a4285e5f1fd22446f0bc83d5272aa68e9ea9ab201432d382d5a",
+   "note": "Grounds: \"long pink bill … longish legs\" and \"The belly and […].\" The line matches both.",
+   "rests_on": [
+    "wp:Description/p1/s3",
+    "wp:Description/p1/s4"
+   ]
+  },
+  {
+   "bird": "Dendrocygna autumnalis",
+   "fact": "look-book",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A 1903 book has the bill coral-red, with orange above and a bluish nail, and the feet pinkish-white.",
+   "key_sha256": "d284764279a70c025c7880a80f586ae1e5776c4a790c3e5b0db04eb52489f82e",
+   "note": "Grounds cite Coues, Key to North American Birds, 1903: \"Bill coral-red, with orange above, and bluish nail; feet pinkish-white.\" The kind of source and the year are right; leaving out the iris is no fault.",
+   "rests_on": [
+    "size1"
+   ]
+  },
+  {
+   "bird": "Dendrocygna autumnalis",
+   "fact": "wing1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In flight a lot of white shows on the wings; it is less plain when the bird is on the ground. Among whistling ducks only this one has such a wing bar.",
+   "key_sha256": "648b3e3615128b40e8ef9cca13a8b1892c450836e90fb8ca39fd6121001c3e5e",
+   "note": "Grounds: \"The extensive white […]\" and \"The wing bar […].\" The line's \"only this one\" rests on \"unique\".",
+   "rests_on": [
+    "wp:Description/p1/s6",
+    "wp:Description/p2/s1"
+   ]
+  },
+  {
+   "bird": "Dendrocygna autumnalis",
+   "fact": "wing1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The male looks like the female. Young birds are much the same, with a gray bill and a belly that contrasts less.",
+   "key_sha256": "941ffcc85234d7b9af1aa0cfba553a97a66c0c07e428750c2ccf0b4570cadc86",
+   "note": "Matches \"Males and females […].\"",
+   "rests_on": [
+    "wp:Description/p1/s7"
+   ]
+  },
+  {
+   "bird": "Dendrocygna autumnalis",
+   "fact": "hab1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It lives on fresh water that is quite shallow, in marshes, lakes and ponds, and also on farmland or on reservoirs where plenty of plants grow.",
+   "key_sha256": "08921d75b43ae6fcdf9f89152372cc98833f8e9be522b3ede70cba90a88ec779",
+   "note": "Matches \"quite shallow freshwater […]\". The line keeps the source's own grouping.",
+   "rests_on": [
+    "wp:Behavior_and_ecology/p1/s4"
+   ]
+  },
+  {
+   "bird": "Dendrocygna autumnalis",
+   "fact": "hab2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It is commonly seen on fields just after the harvest, gleaning leftover seeds and the animals without a backbone that the harvesters stirred up from the soil.",
+   "key_sha256": "4a25ffc3bd24b84ec30d0164813c87debaa7fc7c579ebfaae2cc453702ad0d55",
+   "note": "\"Commonly seen gleaning […]\". \"Just after the harvest\" is a plain rendering of \"recently harvested\".",
+   "rests_on": [
+    "wp:Food_and_feeding/p1/s4"
+   ]
+  },
+  {
+   "bird": "Dendrocygna autumnalis",
+   "fact": "hab2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A 1903 book gives a name for it from Texas: the Corn-field Duck.",
+   "key_sha256": "c56dcef041da88389b5ed7d2f05396053a1aa22dac27a2d3004b6e0653f33947",
+   "note": "Coues, Key to North American Birds, vol. 2, 1903, lists \"Corn-field Duck (Texas)\". The kind of source and the year are right.",
+   "rests_on": [
+    "H:s"
+   ]
+  },
+  {
+   "bird": "Dendrocygna autumnalis",
+   "fact": "food1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It eats plants of many kinds: corn, rice and millets, other grasses, and several sorts of weeds.",
+   "key_sha256": "48ad656c29d4e20e77cf25f419969a92b6504a15a8220c0c346b616d85351533",
+   "note": "Matches \"a wide variety […])\".",
+   "rests_on": [
+    "wp:Food_and_feeding/p1/s2"
+   ]
+  },
+  {
+   "bird": "Dendrocygna autumnalis",
+   "fact": "food1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It also takes insects and spiders, water animals without a backbone, snails and other molluscs among them, and tadpoles when there are any.",
+   "key_sha256": "7b9ceaf5d0e05a0cf80b448d2f37c704a27b8a72a37ccf0e87a651a480c5d34c",
+   "note": "Matches \"arthropods (such as […]\". The line names only the examples the source gives.",
+   "rests_on": [
+    "wp:Food_and_feeding/p1/s2"
+   ]
+  },
+  {
+   "bird": "Dendrocygna autumnalis",
+   "fact": "food2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It feeds mainly at night, yet it can be met eating at any time of day.",
+   "key_sha256": "79c95b79d24b17a3861bcb90b1d9d8c9ca09205ef51c08377b00615adbb040cb",
+   "note": "Matches \"feeds mainly at night\" and \"they can be […]\".",
+   "rests_on": [
+    "wp:Behavior_and_ecology/p1/s4",
+    "wp:Food_and_feeding/p1/s1"
+   ]
+  },
+  {
+   "bird": "Dendrocygna autumnalis",
+   "fact": "clutch",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Eggs in a clutch: 9–18 eggs",
+   "key_sha256": "81545a01b715d6f09439095fc0f54825e38d877ba2405caff3fc250770ebdf33",
+   "note": "Matches \"Each clutch consists […]\".",
+   "rests_on": [
+    "wp:Breeding/p2/s1"
+   ]
+  },
+  {
+   "bird": "Dendrocygna autumnalis",
+   "fact": "egg-len",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "An egg’s length: 4.5–6.2 cm",
+   "key_sha256": "4536d55908609221110d5f2381de03ce8ce2607b33fab05bb2bdb2fe841e1fca",
+   "note": "Matches \"measuring 4.5–6.2 […]\".",
+   "rests_on": [
+    "wp:Breeding/p2/s1"
+   ]
+  },
+  {
+   "bird": "Dendrocygna autumnalis",
+   "fact": "egg-wid",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "An egg’s width: 3–4.2 cm",
+   "key_sha256": "a4eab35610960bb4dc40491acf97edaee9d8cc64f3f1445fcd5087f64e7d1e7d",
+   "note": "Matches \"3–4.2 cm […]\".",
+   "rests_on": [
+    "wp:Breeding/p2/s1"
+   ]
+  },
+  {
+   "bird": "Dendrocygna autumnalis",
+   "fact": "nest1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its nest is mostly in a hole. It likes a hollow tree best; when it must, it nests on the ground.",
+   "key_sha256": "9eb2885e68ee217e47b057eff01407558a41779a04bc11f58587e54456ff4936",
+   "note": "\"primarily cavity nesters […]\" carries the line, and \"mostly\" keeps the hedge \"primarily\".",
+   "rests_on": [
+    "wp:Breeding/p1/s4"
+   ]
+  },
+  {
+   "bird": "Dendrocygna autumnalis",
+   "fact": "nest1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Chimneys, empty buildings and nest boxes serve it too. More and more boxes have been put up for it in recent decades, above all in southeast Texas and in Mexico.",
+   "key_sha256": "9ff14acc84a7b913638c9d4c9a9a2db6148e1a14d48180196bcb3f861611295b",
+   "note": "\"chimneys, abandoned buildings […] ... increasingly provided ... over recent decades […]\" is restated faithfully.",
+   "rests_on": [
+    "wp:Breeding/p1/s5"
+   ]
+  },
+  {
+   "bird": "Dendrocygna autumnalis",
+   "fact": "eggs1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The eggs are white. A 1903 book calls them buffy-white, and of the usual shape.",
+   "key_sha256": "8351d03387e54deea1282d84d58fec0938a2465e3e45494e98f9bcbaf4286ac7",
+   "note": "Wikipedia says \"white eggs\". The book is Coues's Key, vol. 2, 1903, which says \"of usual shape, buffy-white\", so the kind of source and the year are right.",
+   "rests_on": [
+    "wp:Breeding/p2/s1",
+    "nest2"
+   ]
+  },
+  {
+   "bird": "Dendrocygna autumnalis",
+   "fact": "care1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Father and mother do every task of bringing up the young together, from sitting on the eggs to looking after the ducklings.",
+   "key_sha256": "9790b73e314f107bf22ab3a149e94a4b3154bcdbc6b7982fe156ab510e958f64",
+   "note": "\"Both parents share […]\" is restated faithfully.",
+   "rests_on": [
+    "wp:Breeding/p1/s3"
+   ]
+  },
+  {
+   "bird": "Dendrocygna autumnalis",
+   "fact": "duck1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In their first two days the ducklings leap out of the nest hole. They can feed themselves at once, and keep with their parents for as long as eight weeks.",
+   "key_sha256": "600aec6f731bba2125d8d00b8386622fc449ab5786c96e65dc3e36b56a2ad144",
+   "note": "\"within two days […] \"up to eight weeks\" are kept, with \"as long as\" for \"up to\".",
+   "rests_on": [
+    "wp:Breeding/p3/s1"
+   ]
+  },
+  {
+   "bird": "Dendrocygna autumnalis",
+   "fact": "duck1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A 1903 book says the nest is often a great distance from water, and that the parents carry the young there in the bill.",
+   "key_sha256": "974bbcacbda0719e745651b58ef22c97860cd80fb705c1d7d6a6adf4350be41a",
+   "note": "The 1903 Coues book says \"often at a great distance from water, to which the young are transported by the parents in the bill\"; the hedge \"often\" is kept.",
+   "rests_on": [
+    "nest1"
+   ]
+  },
+  {
+   "bird": "Dendrocygna autumnalis",
+   "fact": "flock1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It is a very social bird: when not breeding it gathers in large flocks.",
+   "key_sha256": "1646ffc13073b945985f9b19d639eb8270f38baf4453326a4d0edca43ba9e64a",
+   "note": "\"highly gregarious, or […]\" is restated faithfully.",
+   "rests_on": [
+    "wp:Behavior_and_ecology/p1/s2"
+   ]
+  },
+  {
+   "bird": "Dendrocygna autumnalis",
+   "fact": "tame1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It is a common bird, and even wild ones are quite tame.",
+   "key_sha256": "8926c82b70f8532b05526641b013f608c51115786c3204d2af3117f58831a418",
+   "note": "\"a common species […]'\" is restated faithfully.",
+   "rests_on": [
+    "wp:Behavior_and_ecology/p1/s1"
+   ]
+  },
+  {
+   "bird": "Dendrocygna autumnalis",
+   "fact": "move1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "For the most part it stays where it is the whole year, apart from local moves.",
+   "key_sha256": "6005cc1ef9f9ab1e4e367749e07dc5e5ed4b9be630e091ef164ebec222843f8c",
+   "note": "\"largely resident apart […]\" is rendered as \"for the most part stays ... apart from local moves\", and the hedge is kept.",
+   "rests_on": [
+    "wp:Behavior_and_ecology/p1/s2"
+   ]
+  },
+  {
+   "bird": "Dendrocygna autumnalis",
+   "fact": "which",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "South America and Central America are each filled whole; the map’s Central America takes in Mexico, which the book names too. The book’s “to Texas” is a limit and the Rio Grande a river: neither is drawn. Texas, Arizona and Louisiana are filled for a sentence of Wikipedia’s.",
+   "key_sha256": "f05e2a1539eed586d6ad513c4500838ebb3e34218522cdc2c2dde6503a433c08",
+   "note": "The book's \"South and Central America and Mexico\" says the bird is found there; that it may mean only part of South America is allowed under the rule. \"to Texas\" is a limit and the Rio Grande a river, rightly not drawn. Wikipedia's \"southern part of […])\" names those states as part of the range.",
+   "rests_on": [
+    "range1",
+    "wp:Distribution_and_habitat/p1/s1"
+   ]
+  },
+  {
+   "bird": "Dendrocygna autumnalis",
+   "fact": "rng1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Before 2000 it bred mainly from the far south of the United States down to the south-centre of South America. Much of the land of the United States has it all year round.",
+   "key_sha256": "d35c252ff3c4118de19e910167460a6a08e7d01cb19042f73bae2a3215b90efa",
+   "note": "Matches \"before 2000 bred […]\" and \"found year-round […]\"; the hedge \"mainly\" is kept.",
+   "rests_on": [
+    "wp:lead/p1/s1",
+    "wp:lead/p1/s2"
+   ]
+  },
+  {
+   "bird": "Dendrocygna autumnalis",
+   "fact": "rng1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A 1903 book gives South and Central America and Mexico to Texas, and calls it abundant from April to October on the Rio Grande.",
+   "key_sha256": "22fe3378842c9bf82cb27a338752149d5981312ae153b67341512e6ebbf0ef71",
+   "note": "The ground is Coues, Key to North American Birds, 1903: \"South and Central America and Mexico to Texas, abundant from April to October on the Rio Grande\".",
+   "rests_on": [
+    "range1"
+   ]
+  },
+  {
+   "bird": "Dendrocygna autumnalis",
+   "fact": "rng2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its range is wide. In the north it holds Texas, Arizona and Louisiana, in the south of the United States, and Mexico: there mainly the Pacific slope and the Atlantic slope, the Yucatan Peninsula, the south and Baja California.",
+   "key_sha256": "2f276f59266a2ba1671512512ca83a823f39e586c8de78c9a2f3c52ff4a1f8d7",
+   "note": "Matches \"widely distributed… southern part of […])\"; \"mainly\" is kept.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s1"
+   ]
+  },
+  {
+   "bird": "Dendrocygna autumnalis",
+   "fact": "rng2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "From there it goes on into Central America and South America, where Peru, Ecuador, Colombia and Venezuela are among its lands.",
+   "key_sha256": "9c097a8ebef6f0031b0a57bb5ad9d08ea847b3d1209c6f81ae9d563bed7dca96",
+   "note": "\"Its distribution continues […]\"; \"among its lands\" keeps the sense of \"including\".",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s2"
+   ]
+  },
+  {
+   "bird": "Dendrocygna autumnalis",
+   "fact": "rng3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "During the 21st century nesting has been seen, in small numbers, in the Midwest of the United States: in Wisconsin, Indiana, Illinois, Missouri and Ohio among other places. It has strayed to the east of the United States and to Canada too.",
+   "key_sha256": "50bc0470ddf2ee825262d66b8f891d6a3b4c265ae9e3d0752c92c7ef38f9ea8a",
+   "note": "Matches \"small numbers have […]\".",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p3/s1"
+   ]
+  },
+  {
+   "bird": "Dendrocygna autumnalis",
+   "fact": "pop",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Estimated number in the world: 1,100,000–2,000,000 birds",
+   "key_sha256": "40b8e37c94276f57ad7e4f6278b1244e81f6dd713e109d7516f4de559fd2ddcb",
+   "note": "\"its global population […]\": the span and the hedge \"estimated\" are kept, and the figure is named rightly.",
+   "rests_on": [
+    "wp:Status_and_conservation/p1/s1"
+   ]
+  },
+  {
+   "bird": "Dendrocygna autumnalis",
+   "fact": "con1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its numbers are going up.",
+   "key_sha256": "70559d45c8e6e8f469790ea0fd8a0fc62a508e7d6a9c8be38851dafebeab206f",
+   "note": "\"global population is […] … and increasing\" carries \"Its numbers are going up\".",
+   "rests_on": [
+    "wp:Status_and_conservation/p1/s1"
+   ]
+  },
+  {
+   "bird": "Dendrocygna autumnalis",
+   "fact": "con1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A 1903 book calls it “a common market-bird in some places”.",
+   "key_sha256": "9053684e9a1bb0f24eec842b81a4d256f4fedc6667646d6b9d1574d21fec4e1c",
+   "note": "Coues 1903 says \"a common market-bird in some places\"; the line quotes it word for word, with its hedge.",
+   "rests_on": [
+    "range1"
+   ]
+  },
+  {
+   "bird": "Dendrocygna autumnalis",
+   "fact": "ff1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In 1751 George Edwards, an English naturalist, put a picture of it in a book. He made his hand-coloured etching from a live bird; it was kept in Chelsea, London, at the home of an admiral, Charles Wager.",
+   "key_sha256": "3ef7ab2f2cf3c62563934144b3b4ade4e90933c94ccaab3b9b32839d461bd09a",
+   "note": "Matches \"In 1751 the […]\".",
+   "rests_on": [
+    "wp:Taxonomy/p1/s1",
+    "wp:Taxonomy/p1/s3"
+   ]
+  },
+  {
+   "bird": "Dendrocygna autumnalis",
+   "fact": "ff1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The West Indies, he was told, were where the bird came from.",
+   "key_sha256": "0b882520adb9a4df64358039cd95318c7c6307d13df8f3e20de063bc50d2d7e4",
+   "note": "\"Edwards was told […]\"; the line keeps \"he was told\".",
+   "rests_on": [
+    "wp:Taxonomy/p1/s4"
+   ]
+  },
+  {
+   "bird": "Dendrocygna autumnalis",
+   "fact": "ff2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Among ducks its strong bond between mates is quite special: pairs often keep together for many years, which is more often said of geese and swans.",
+   "key_sha256": "1cb3223f51234aebe2534d1072fe60e9fc73e83c643e0e5ac276bc29d18b0c85",
+   "note": "The line matches \"quite unique among […]\" and \"often stay together […]\", and keeps the hedge \"often\".",
+   "rests_on": [
+    "wp:Breeding/p1/s1",
+    "wp:Breeding/p1/s2"
+   ]
+  },
+  {
+   "bird": "Dendrocygna autumnalis",
+   "fact": "ff3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its genus name, Dendrocygna, joins the Ancient Greek word for “tree” to Cygnus, the genus of the swans.",
+   "key_sha256": "8fa97613fe246ffe81015fe170482725b27c8b031de4fd84ca306afff685f82a",
+   "note": "The line matches \"combines the Ancient […]\".",
+   "rests_on": [
+    "wp:Taxonomy/p1/s7",
+    "wp:Taxonomy/p1/s8"
+   ]
+  },
+  {
+   "bird": "Dendrocygna autumnalis",
+   "fact": "nam1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Carl Linnaeus, the Swedish naturalist, gave it the name Anas autumnalis in 1758 and put it among the swans, geese and ducks, in the genus Anas.",
+   "key_sha256": "8d44d104c82fc19d78c4eeb115a6accb603fc3e120426c22da57d71c553df6d1",
+   "note": "The line matches \"in 1758 the […] … placed [it] with the ducks […]\" and \"coined the binomial […]\".",
+   "rests_on": [
+    "wp:Taxonomy/p1/s5",
+    "wp:Taxonomy/p1/s6"
+   ]
+  },
+  {
+   "bird": "Dendrocygna autumnalis",
+   "fact": "nam2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The word autumnalis is Latin for “autumnal”. A 1903 book explains it as “of the period of increase, of harvest”.",
+   "key_sha256": "4db71249d20212775612f2a73d0a7096ff0c6b6501d680124f1084a7a2d928e2",
+   "note": "\"Latin meaning 'autumnal'\" matches the line. Coues' Key to North American Birds, 1903, glosses the word as \"of the period of increase, of harvest\", so the kind of source and the year are right.",
+   "rests_on": [
+    "wp:Taxonomy/p1/s9",
+    "H:s"
+   ]
+  },
+  {
+   "bird": "Dendrocygna autumnalis",
+   "fact": "nam3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In his book of 1751 George Edwards had another English name for it: “red-billed whistling duck”.",
+   "key_sha256": "3066b26896c87472f7045506065121c2906b9946d8eda6048e10b08f8b41ee80",
+   "note": "The line matches \"In 1751 … George Edwards included … a description\" and \"He used the […]'\".",
+   "rests_on": [
+    "wp:Taxonomy/p1/s1",
+    "wp:Taxonomy/p1/s2"
+   ]
+  },
+  {
+   "bird": "Dendrocygna autumnalis",
+   "fact": "nam4",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A 1903 book has it as the Autumnal Tree Duck, or the Black-bellied Tree Duck.",
+   "key_sha256": "63c63ea834d30d98ca11cc4af6a89a1fe2151059c8d7bf7dbc7707dd14500102",
+   "note": "Coues 1903 lists \"Autumnal Tree Duck. Black-bellied Tree Duck.\" Leaving out \"Corn-field Duck (Texas)\" is an omission, not a fault.",
+   "rests_on": [
+    "H:s"
+   ]
+  },
+  {
+   "bird": "Dendrocygna autumnalis",
+   "fact": "note-1",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "A flying beetle stands for “insects”.",
+   "key_sha256": "5f7a4ecd2d849147cfa553b32018ec503f3c60b3a54a7bbbead2aecbc6d92dc0",
+   "note": "The picture under \"insects\" is a winged scarab beetle, judged a \"stand-in\". The line calls it only a stand-in, which fits.",
+   "rests_on": [
+    "wp:Behavior_and_ecology/p1/s4",
+    "wp:Food_and_feeding/p1/s2"
+   ]
+  },
+  {
+   "bird": "Dendrocygna autumnalis",
+   "fact": "note-2",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “to Texas”, and the map does not draw it: a limit (“to”): the book says how far the range reaches, so Texas is an end of the range here and not a place of its own.",
+   "key_sha256": "93a33b927b7fd27d9b19503573eab70316071b01f0c5d10f6ea009f7c87050bc",
+   "note": "In \"South and Central America and Mexico to Texas\", \"to Texas\" is the end of the range, a limit, so not drawing it from these words is right.",
+   "rests_on": [
+    "range1"
+   ]
+  },
+  {
+   "bird": "Dendrocygna autumnalis",
+   "fact": "note-3",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “on the Rio Grande”, and the map does not draw it: a river, not a land; no area of the map’s set has that name.",
+   "key_sha256": "8907e9949ba9e061a34f5c90bf38c9db3ae8fba89bdc413dddd739b69817b4df",
+   "note": "\"on the Rio Grande\" names a river, not a land of the map's set, so it is rightly not drawn.",
+   "rests_on": [
+    "range1"
+   ]
+  },
+  {
+   "bird": "Dendrocygna autumnalis",
+   "fact": "note-4",
+   "kind": "note",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "From a 1903 book: South America and Central America with Mexico, each whole, though the first line below ends the range in South America’s south-centre and the second names only parts of Mexico. Of the United States only Texas, Arizona and Louisiana are filled, for a sentence of Wikipedia’s; the first line has the bird in much of that land. Not filled: the Midwest, where small numbers have nested, and the east of the United States and Canada, where it has strayed.",
+   "key_sha256": "0ed3df69b5a07808c4fb29e05161a22e43e33438d3b69b323fe4520a620f7a35",
+   "note": "The note says South America and Central America \"with Mexico, each whole\" are filled, but the map's own words read \"Lives: South America, Central America, Texas, Arizona, Louisiana\", with no Mexico. It is unclear whether Mexico is filled or counted under Central America. The rest fits: \"much of the […].\" and \"strayed to the […]\".",
+   "rests_on": [
+    "range1",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:lead/p1/s1",
+    "wp:lead/p1/s2",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p3/s1"
+   ]
+  },
+  {
+   "bird": "Dendrocygna autumnalis",
+   "fact": "map-1",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “South America” (a continent of the map’s set; it holds: Argentina, Bolivia, Brazil, Chile (main part), Colombia, Ecuador, Falkland Islands (Malvinas), French Guiana, Guyana, Peru, Paraguay, Suriname, Uruguay, Venezuela) is filled whole and listed under “Lives”, for these words of the book: “South and Central America and Mexico”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "019ed07be7c0ec65896385709820f34218298259fdbebb623fd9879cf5c46c62",
+   "note": "The book's words \"South and Central America and Mexico\" name South America as a land where the bird is found. Under the page's rule the whole area is filled, though the book may mean only part of it.",
+   "rests_on": [
+    "range1"
+   ]
+  },
+  {
+   "bird": "Dendrocygna autumnalis",
+   "fact": "map-2",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Central America” (a subregion of the map’s set; it holds: Belize, Costa Rica, Guatemala, Honduras, Mexico, Nicaragua, Panama, El Salvador) is filled whole and listed under “Lives”, for these words of the book: “South and Central America and Mexico”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "81d35b9fda8e36131891e8fb84911c6069418e5cc997ecd00b93914d0042fca4",
+   "note": "The book's words \"Central America and Mexico\" name Central America and also Mexico, so every land of the area as given is covered. The bird is said to be found there.",
+   "rests_on": [
+    "range1"
+   ]
+  },
+  {
+   "bird": "Dendrocygna autumnalis",
+   "fact": "map-3",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the areas “Texas”, “Arizona” and “Louisiana” are filled and listed under “Lives”, for these words of Wikipedia’s: “Texas, Arizona and Louisiana”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "4dbf0fd1b883bef0a04b53fa77dc4c21f563b7d584f21c513643c83d292863cc",
+   "note": "The sentence says the range \"includes the southern […])\". That names each state, without hedge, as a place where the bird lives; it may mean only the southern parts of them.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s1"
+   ]
+  },
+  {
+   "bird": "Dendrocygna autumnalis",
+   "fact": "status-read-1",
+   "kind": "status",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wikidata gives this bird the Red List status “least concern” (from the Red List’s edition of 2021). The sentence of Wikipedia’s given as the ground states no other Red List status of the bird, and no newer year for its Red List status: the page need not show it beside Wikidata’s.",
+   "key_sha256": "7c4df900638ac3a4c7a7ef227d783ccd8e416dbfde71bbb0aba07a2c6d9745b3",
+   "note": "The sentence says \"listed as a […] IUCN\" and gives no year. That is no other Red List status and no newer year.",
+   "rests_on": [
+    "wp:Status_and_conservation/p1/s1"
+   ]
+  },
+  {
+   "bird": "Dendrocygna autumnalis",
+   "fact": "status-read-2",
+   "kind": "status",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wikidata gives this bird the Red List status “least concern” (from the Red List’s edition of 2021). The sentence of Wikipedia’s given as the ground states no other Red List status of the bird, and no newer year for its Red List status: the page need not show it beside Wikidata’s.",
+   "key_sha256": "083d9374e263a29d00d8f6a24dceb9dcb5235332c83d687275a5c0eaa92d9cb0",
+   "note": "The sentence speaks only of a CITES Appendix III listing, which is not a Red List status.",
+   "rests_on": [
+    "wp:Status_and_conservation/p1/s2"
+   ]
+  },
+  {
+   "bird": "Dendrocygna autumnalis",
+   "fact": "label-1",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its call, in Wikipedia’s words",
+   "key_sha256": "5494b7d7426885382948085047b8f38db8614959e25e1c2da819b9e87df891c4",
+   "note": "The block under it is Wikipedia's own words about the call: \"clear whistling waa […]\".",
+   "rests_on": [
+    "wp:Description/p3/s1"
+   ]
+  },
+  {
+   "bird": "Dendrocygna autumnalis",
+   "fact": "label-2",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "A duck that whistles",
+   "key_sha256": "8d4558f7296e6a092f9f46ab3f55a8053d8f53794f70870a902f596a6bcbee74",
+   "note": "The part under it says the bird is a \"whistling duck\" with \"a clear […]\". The title claims nothing more.",
+   "rests_on": [
+    "wp:Description/p3/s1",
+    "wp:Description/p3/s1",
+    "wp:lead/p1/s1",
+    "wp:Behavior_and_ecology/p1/s3",
+    "wp:lead/p1/s4",
+    "wp:lead/p1/s4"
+   ]
+  },
+  {
+   "bird": "Dendrocygna autumnalis",
+   "fact": "label-3",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its length",
+   "key_sha256": "ecd7328dc8eef8fca75c94326735c10b1aa5b6350c947671f0e1880e46afd66b",
+   "note": "The figure 47–56 cm is the sentence's \"Length ranges from […]\".",
+   "rests_on": [
+    "wp:Description/p1/s2"
+   ]
+  },
+  {
+   "bird": "Dendrocygna autumnalis",
+   "fact": "label-4",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its wings, spread",
+   "key_sha256": "6950f8e18517bc051b213d4a216a6dc799bdd76525870de0d92b15ca16371649",
+   "note": "The figure 76–94 cm is the sentence's \"wingspan ranges from […]\", which is the spread wings.",
+   "rests_on": [
+    "wp:Description/p1/s2"
+   ]
+  },
+  {
+   "bird": "Dendrocygna autumnalis",
+   "fact": "label-5",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Size and look",
+   "key_sha256": "67f88c3e9dfb523b201bb027840752240710913e21936b9d16ab75a82498dc27",
+   "note": "Under the title stand the length, wingspan and body mass figures and the descriptions of bill, plumage and wings. Together these are size and look.",
+   "rests_on": [
+    "wp:Description/p1/s2",
+    "wp:Description/p1/s2",
+    "wp:Description/p1/s2",
+    "wp:Description/p1/s3",
+    "wp:Description/p1/s4",
+    "size1",
+    "wp:Description/p1/s6",
+    "wp:Description/p2/s1",
+    "wp:Description/p1/s7"
+   ]
+  },
+  {
+   "bird": "Dendrocygna autumnalis",
+   "fact": "label-6",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "A 1903 book says:",
+   "key_sha256": "bbfed2c813482ce54e6cce42a955c5535a67db5bd30a9f3b3274e1ed3e8edaac",
+   "note": "The grounds cite Elliott Coues, Key to North American Birds, vol. 2, 1903, p. 907, a book of 1903, and it prints \"Eggs 12–16\", matching the 12–16 on the page.",
+   "rests_on": [
+    "nest2"
+   ]
+  },
+  {
+   "bird": "Dendrocygna autumnalis",
+   "fact": "label-7",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the game card, the nest is:",
+   "key_sha256": "ab247ea35f3b4496bdfdaa891b8f27a7c4b64e6c1a4f7c075638a52eb3e58d19",
+   "note": "The game card prints \"nest: cavity\", and the label stands over \"cavity\" on the page, claiming nothing more.",
+   "rests_on": [
+    "card:nest"
+   ]
+  },
+  {
+   "bird": "Dendrocygna autumnalis",
+   "fact": "which",
+   "kind": "say",
+   "round": "602",
+   "verdict": "false",
+   "line": "South America and Central America are each filled whole; the map’s Central America takes in Mexico, which the book names too. The book’s “to Texas” is a limit and the Rio Grande a river: neither is drawn. Texas, Arizona and Louisiana are filled for a sentence of Wikipedia’s.",
+   "key_sha256": "20ce072320ad7833ead6cb71d424a94429baf28a08bf6245e8fc105239e12dd1",
+   "note": "The legend lists Mexico as its own filled area (\"on the map: South America, Central America, Mexico\"), so nothing in the grounds says the map's Central America takes in Mexico. The rest holds: \"to Texas\" is a limit, the Rio Grande is a river, and Texas, Arizona and Louisiana are filled for Wikipedia's sentence.",
+   "rests_on": [
+    "range1",
+    "wp:Distribution_and_habitat/p1/s1"
+   ]
+  },
+  {
+   "bird": "Dendrocygna autumnalis",
+   "fact": "note-4",
+   "kind": "note",
+   "round": "602",
+   "verdict": "doubt",
+   "line": "From a 1903 book: South America, Central America and Mexico, each whole, though the first line below ends the range in South America’s south-centre and the second names only parts of Mexico. Of the United States only Texas, Arizona and Louisiana are filled, for a sentence of Wikipedia’s; the first line has the bird in much of that land. Not filled: the Midwest, where small numbers have nested, and the east of the United States and Canada, where it has strayed.",
+   "key_sha256": "7d2fb7f04cd977c35acceb2151f4bbf88e0faf9a8a685142e932a20f078d6f67",
+   "note": "The grounds say it \"before 2000 bred […]\", so \"ends the range in South America's south-centre\" drops \"mainly\" and the breeding sense. The rest is carried: Mexico \"mainly along […]\", the Midwest nesting and the strays to the eastern […].",
+   "rests_on": [
+    "range1",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:lead/p1/s1",
+    "wp:lead/p1/s2",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p3/s1"
+   ]
+  },
+  {
+   "bird": "Dendrocygna autumnalis",
+   "fact": "map-3",
+   "kind": "map",
+   "round": "602",
+   "verdict": "true",
+   "line": "On the map the area “Mexico” (a country of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “South and Central America and Mexico”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "edda67e212b321eab5d9c64b192c5ed6b8f84754b4c27806e011925eab6a1f10",
+   "note": "The book's words \"South and Central America and Mexico to Texas\" name Mexico as part of the bird's range, which carries \"Lives\" for the whole area under the page's rule.",
+   "rests_on": [
+    "range1"
+   ]
+  },
+  {
+   "bird": "Dendrocygna autumnalis",
+   "fact": "which",
+   "kind": "say",
+   "round": "603",
+   "verdict": "true",
+   "line": "South America, Central America and Mexico are each filled whole, for the book’s “South and Central America and Mexico”. The book’s “to Texas” is a limit and the Rio Grande a river: neither is drawn. Texas, Arizona and Louisiana are filled for a sentence of Wikipedia’s.",
+   "key_sha256": "c5bc8254bc56d955b8f07d91d73ae6e2fd36fb1d27da5921ab8d23b437f008f2",
+   "note": "The book's \"South and Central America and Mexico to Texas\" says where the bird is found, so the three areas can be filled; the rule allows a book meaning only part of an area, and \"to Texas\" is only a limit. Texas, Arizona and Louisiana rest on Wikipedia's \"includes the southern […] the Rio Grande is a river and not drawn.",
+   "rests_on": [
+    "range1",
+    "wp:Distribution_and_habitat/p1/s1"
+   ]
+  },
+  {
+   "bird": "Dendrocygna autumnalis",
+   "fact": "note-4",
+   "kind": "note",
+   "round": "603",
+   "verdict": "true",
+   "line": "From a 1903 book: South America, Central America and Mexico, each whole, though the first line below has the bird breed, before 2000, mainly as far south as South America’s south-centre, and the second names only parts of Mexico. Of the United States only Texas, Arizona and Louisiana are filled, for a sentence of Wikipedia’s; the first line has the bird in much of that land. Not filled: the Midwest, where small numbers have nested, and the east of the United States and Canada, where it has strayed.",
+   "key_sha256": "92d7ecf373b3e0240bd99b3e04efc77111df14b337487348ef81714c396760d4",
+   "note": "The note matches \"before 2000 bred […])\" and \"found year-round […]\". The Midwest (\"small numbers have […]\") and the eastern U […] (\"has also strayed\") are rightly said to be unfilled, since the map's Lives list does not hold them.",
+   "rests_on": [
+    "range1",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:lead/p1/s1",
+    "wp:lead/p1/s2",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p3/s1"
+   ]
+  },
+  {
+   "bird": "Dendrocygna autumnalis",
+   "fact": "note-4",
+   "kind": "note",
+   "round": "604",
+   "verdict": "true",
+   "line": "From a 1903 book: South America, Central America and Mexico, each whole, though the first line below has the bird breed, before 2000, mainly as far south as South America’s south-centre, and the second names only parts of Mexico. Of the United States only Texas, Arizona and Louisiana are filled, for a sentence of Wikipedia’s; the first line has the bird in much of that land. So North America, to which a line above calls it native, is filled in parts only. Not filled: the Midwest, where small numbers have nested, and the east of the United States and Canada, where it has strayed.",
+   "key_sha256": "8d99047dc798f9efe9ee780242912bbcc22bf64961cd83c5e1876389602ff9d5",
+   "note": "Each part has grounds. Coues 1903 gives 'South and Central America and Mexico to Texas', and the article sentences give 'bred mainly from […]', 'native to North America', and the Midwest nesting and strays to the eastern […]; the map's fills (South America, Central America, Mexico, Texas, Arizona, Louisiana) match what the note says is filled and not filled.",
+   "rests_on": [
+    "range1",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:lead/p1/s1",
+    "wp:lead/p1/s2",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p3/s1",
+    "wp:lead/p1/s4"
+   ]
+  },
+  {
+   "bird": "Dendrocygna autumnalis",
+   "fact": "note-4",
+   "kind": "note",
+   "round": "627",
+   "verdict": "true",
+   "line": "From a 1903 book: South America, Central America and Mexico, each whole, though the first line below has the bird breed, before 2000, mainly as far south as South America’s south-centre, and the second has it in Mexico mainly in parts of that land. Of the United States only Texas, Arizona and Louisiana are filled, for a sentence of Wikipedia’s; the first line has the bird in much of that land. So North America, to which a line above calls it native, is filled in parts only. Not filled: the Midwest, where small numbers have nested, and the east of the United States and Canada, where it has strayed.",
+   "key_sha256": "7119aa046aeeab8a653bd1e800f88e0d447bcd0067d786ab4317f68c6163b2b6",
+   "note": "Each claim matches its grounds: the 1903 book's \"South and Central America and Mexico\", Wikipedia's \"bred mainly from […]\", \"Mexico (mainly along...)\", \"(Texas, Arizona and Louisiana)\", \"year-round in […]\", \"native to North America\", and the Midwest nesting and strays to the eastern […]. The map's Lives list fills only those lands named.",
+   "rests_on": [
+    "range1",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:lead/p1/s1",
+    "wp:lead/p1/s2",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p3/s1",
+    "wp:lead/p1/s4"
+   ]
+  }
+ ]
+}

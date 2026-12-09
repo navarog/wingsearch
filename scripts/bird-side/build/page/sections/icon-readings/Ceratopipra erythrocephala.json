@@ -1,0 +1,14 @@
+{
+ "bird": "Ceratopipra erythrocephala",
+ "readings": [
+  {
+   "icon": "delapouite/cherry",
+   "word": "fruit",
+   "where": "a picture under a food word",
+   "seen_before_the_word": "three cherries hanging on long stalks that meet at the top, with one leaf at the top right, seen from the side (could also be: other small round stalked fruit or berries; cherries are much likelier)",
+   "verdict": "fits",
+   "note": "The picture shows cherries on stalks with a leaf, a plain example of fruit.",
+   "round": "608"
+  }
+ ]
+}

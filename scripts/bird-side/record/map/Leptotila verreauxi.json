@@ -1,0 +1,39 @@
+{
+ "bird": "Leptotila verreauxi",
+ "fills": [
+  {
+   "area": "ARG",
+   "kind": "lives",
+   "words": "Argentine Republic",
+   "fact": "map1"
+  },
+  {
+   "area": "US-TX",
+   "kind": "all-year",
+   "words": "Texas",
+   "fact": "mapw1",
+   "source": "wikipedia"
+  },
+  {
+   "area": "sub-central-america",
+   "kind": "all-year",
+   "words": "Mexico and Central America",
+   "fact": "mapw2",
+   "source": "wikipedia"
+  },
+  {
+   "area": "TTO",
+   "kind": "breeds",
+   "words": "Trinidad and Tobago",
+   "fact": "mapw3",
+   "source": "wikipedia"
+  }
+ ],
+ "not_drawn": [
+  {
+   "words": "the woods of the Plata district",
+   "why": "a district; no area of the map’s set has that name",
+   "fact": "nd1"
+  }
+ ]
+}

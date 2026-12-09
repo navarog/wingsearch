@@ -1,0 +1,23 @@
+{
+ "bird": "Cissa chinensis",
+ "readings": [
+  {
+   "icon": "delapouite/flying-beetle",
+   "word": "invertebrates",
+   "where": "a picture under a food word",
+   "seen_before_the_word": "a beetle seen from above, in the style of an Egyptian scarab: oval body with a seam down the wing-covers, feathered wings spread to both sides, legs, the front legs raised and holding a round ball above the head (could also be: another winged insect (a fly or a bee) or an ornament/amulet; beetle is likelier)",
+   "verdict": "fits",
+   "note": "The picture is plainly a beetle seen from above (scarab style, with spread wings and a ball), and a beetle is a plain example of the group invertebrates.",
+   "round": "batch-12b"
+  },
+  {
+   "icon": "delapouite/rat",
+   "word": "mammals",
+   "where": "a picture under a food word",
+   "seen_before_the_word": "a small rodent sitting up on its hind legs, seen from the side: pointed snout raised towards a small round dot (a crumb or berry), small round ear, forepaws held to the chest, long thick tail lying curled on the ground; by the stout body, small ear and thick tail rather a rat than a mouse (could also be: a rat (about as likely as a mouse, on a closer look a little likelier))",
+   "verdict": "fits",
+   "note": "The picture is a small rodent (mouse or rat) sitting up, a plain example of the group mammals.",
+   "round": "batch-12b"
+  }
+ ]
+}

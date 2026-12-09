@@ -1,0 +1,18 @@
+{
+ "cite": "Gould",
+ "author": "John Gould",
+ "title": "The Birds of Asia",
+ "year": "1850–83",
+ "imprint": "London: printed by Taylor and Francis, published by the author, 1850–1883 (in seven volumes)",
+ "year_from": "the title page as the scan’s text layer has it (vol. 1 and vol. 7, leaf 6: “1850—1883”); the record gives 1850",
+ "scan_by": "Smithsonian Libraries",
+ "author_id": "gould",
+ "author_ids": [
+  "gould",
+  "sharpe"
+ ],
+ "published": 1883,
+ "place": "London",
+ "record_says": "possible-copyright-status: Not in copyright",
+ "others": "the title page names John Gould alone. The parts that came out after his death in 1881 were finished by R. Bowdler Sharpe (so the title page of The Birds of New Guinea says of that work, and the record of this one names nobody else): Sharpe is held as a writer here, so that the ground asks for both"
+}

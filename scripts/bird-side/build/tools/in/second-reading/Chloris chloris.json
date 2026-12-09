@@ -1,0 +1,100 @@
+{
+ "about": "answers of the second reading, one per part (item id, then the number of the part), each with the words that were given",
+ "entries": {
+  "s-1": {
+   "same": true,
+   "note": "First line in capitals 'THE GREENFINCH.'; second line 'Ligurínus chlóris' is set in capitals and small capitals (type style) with the acute on the second I of Ligurínus and on the O of chlóris, then '(Linnæus).' with the æ ligature and a full stop after the bracket.",
+   "words": "THE GREENFINCH. Ligurínus chlóris (Linnæus)."
+  },
+  "voice1-1": {
+   "same": true,
+   "words": "The Greenfinch, sometimes called the Green Linnet, is a common and well-known resident species in the cultivated and wooded districts of Great Britain and Ireland."
+  },
+  "range1-1": {
+   "same": true,
+   "note": "The print sets a thin space before the semicolon after 'abundant'; 'in-crease' is divided at a line end.",
+   "words": "In the bleaker portions of our islands it is, naturally, less abundant; but it has spread with the increase of plantations of late years, and even in some of the Orkneys it now breeds freely, although to the Shetlands, as well as to the Outer Hebrides, it is still a mere visitor, chiefly in autumn."
+  },
+  "habits1-1": {
+   "same": true,
+   "words": "Large flocks annually arrive on our east coast in October."
+  },
+  "habitat1-1": {
+   "same": true,
+   "note": "Færoes with the æ ligature; figures 65° and 60° in old-style type, each with a degree sign; 'N. lat.' with both points.",
+   "words": "To the Færoes the Greenfinch is only a rare wanderer; but south of 65° N. lat. in Norway and 60° in the Ural Mountains it is more or less sedentary in suitable localities throughout Europe."
+  },
+  "range2-1": {
+   "same": true,
+   "note": "Both long dashes stand in the print, 'and—especially on the forehead—more'; no comma after Palestine.",
+   "words": "In Spain, Northern Africa, Palestine and Asia Minor, our comparatively large and dull-coloured bird is only observed during the winter months, and the race which breeds is distinctly smaller, and—especially on the forehead—more brightly coloured."
+  },
+  "range3-1": {
+   "same": true,
+   "words": "Eastward, the Greenfinch is found as far as the north-west of Persia and Turkestan; but in Eastern Siberia, China and Japan, the representative species is L. sinicus, with greyish head, brown mantle, and yellowish-brown under parts."
+  },
+  "range4-1": {
+   "same": true,
+   "note": "'intro-duced' is divided at a line end.",
+   "words": "As a straggler the Greenfinch has occurred in Madeira, and as an introduced species in the United States."
+  },
+  "nest1-1": {
+   "same": true,
+   "words": "The nest is placed in hedges, shrubs and evergreens, often in tolerably tall trees or amongst ivy, and occasionally in such unusual situations as a cavity in a tree or a hollow at the top of a gate-post."
+  },
+  "nest5-1": {
+   "same": true,
+   "words": "It is commonly a rather loose and slovenly structure, built (without much attempt at adaptation to the surroundings) of coarse fibrous roots, moss and wool, with a lining of finer materials, hair, and feathers."
+  },
+  "nest2-1": {
+   "same": true,
+   "note": "A short dash between 4 and 6, longer and thinner than the hyphens of the line; both decimal points are raised points before the figures, '·83' and '·55'; colon after purplish-grey; 'measure-ments' is divided at a line end.",
+   "words": "The eggs, 4–6 in number, are pale greenish-white, blotched, spotted, or even zoned with reddish-brown and purplish-grey: measurements ·83 by ·55 in."
+  },
+  "nest3-1": {
+   "same": true,
+   "words": "Not unfrequently several nests may be found in proximity."
+  },
+  "nest4-1": {
+   "same": true,
+   "words": "The first laying takes place at the end of April or early in May, and two broods are often reared in the season."
+  },
+  "food1-1": {
+   "same": true,
+   "words": "The young are fed upon caterpillars and other insects, and soft seeds; later, berries of various kinds are also consumed; and in autumn flocks may be seen on the stubbles."
+  },
+  "voice2-1": {
+   "same": true,
+   "note": "The words stop before the italic call 'twe-e-eer' that follows in the print.",
+   "words": "The song is poor, while the call-note is a long-drawn"
+  },
+  "voice3-1": {
+   "same": true,
+   "words": "In confinement the Greenfinch is easily domesticated, and shows a moderate capacity for learning the songs of other birds, while it interbreeds with several species of Finch; also, in a wild state, with the Linnet."
+  },
+  "size1-1": {
+   "same": true,
+   "note": "All nine semicolons are there. Two compounds fall on a line end, 'greenish-' / 'yellow' (first line) and 'greyish-' / 'brown' (fourth line), so the print cannot show by itself whether the hyphen belongs to the word; the words keep it, as the print does in mid-line for 'greenish-yellow' lower in the same cut-out. 'por-tions' is an ordinary division at a line end.",
+   "words": "The adult male has the lores dusky-black; forehead greenish-yellow; a golden-yellow stripe over each eye; crown, neck and mantle olive-green, turning to yellow on the rump; secondaries brownish-grey, darker on the shafts and inner margins; quills greyish-brown with yellow outer webs; central tail-feathers and terminal portion of the rest blackish-brown with greyish edges, the basal portions yellow; under parts greenish-yellow, greyer on the flanks; bill dull flesh-colour, darkest at the tip; legs and feet pale wood-brown."
+  },
+  "size2-1": {
+   "same": true,
+   "note": "Raised points in '3·5' and '3·2'; the print has 'in. ;' with the abbreviation point and then the semicolon; no comma after '5 in.' before 'and the wing'.",
+   "words": "Length of the large form about 6 in., and wing 3·5 in.; but a brilliant specimen of the smaller race, now before me, measures rather less than 5 in. and the wing hardly 3·2 in."
+  },
+  "number2-1": {
+   "same": true,
+   "note": "In the print a comma follows 'in.'; it lies after the last word given.",
+   "words": "Length of the large form about 6 in."
+  },
+  "number1-1": {
+   "same": true,
+   "note": "Raised point in '3·5'.",
+   "words": "wing 3·5 in."
+  },
+  "size3-1": {
+   "same": true,
+   "words": "The female is somewhat smaller and far less brightly coloured than the male, the head and mantle being greenish-brown with darker striations; the outer webs of the primaries barely edged with yellow; and the under parts generally dusky, with very little yellow. The young are dull brown, tinged with yellow, and spotted and streaked with darker brown."
+  }
+ }
+}

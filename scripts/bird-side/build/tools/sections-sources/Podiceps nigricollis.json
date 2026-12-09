@@ -1,0 +1,26 @@
+{
+ "bird": "Podiceps nigricollis",
+ "files": {
+  "sections/wikipedia/Black-necked_grebe.html": {
+   "url": "https://en.wikipedia.org/wiki/Black-necked_grebe",
+   "fetched": "2026-12-07T14:23:11Z",
+   "bytes": 402222,
+   "sha256": "a206851846a50454e85f279b38852d1f43fe264894d35da8450eb77e48e34318",
+   "licence": "CC BY-SA 4.0"
+  },
+  "sections/wikidata/Q185183.json": {
+   "url": "https://www.wikidata.org/wiki/Special:EntityData/Q185183.json",
+   "fetched": "2026-12-05T05:42:19Z",
+   "bytes": 204861,
+   "sha256": "eea5c9a7bb0421000806a3d3304bcdf0262219ef1072df1d2795c23f9c3a11ce",
+   "licence": "CC0 1.0"
+  },
+  "sections/wikidata/Q185183.html": {
+   "url": "https://www.wikidata.org/wiki/Q185183",
+   "fetched": "2026-12-07T14:23:16Z",
+   "bytes": 726053,
+   "sha256": "8fac5c5c4f30b2d4d01a1d7bc4d8223c8cd99c37595de39865a90be1cd9e7784",
+   "licence": "CC0 1.0"
+  }
+ }
+}

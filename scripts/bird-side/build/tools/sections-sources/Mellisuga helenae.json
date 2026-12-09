@@ -1,0 +1,26 @@
+{
+ "bird": "Mellisuga helenae",
+ "files": {
+  "sections/wikipedia/Bee_hummingbird.html": {
+   "url": "https://en.wikipedia.org/wiki/Bee_hummingbird",
+   "fetched": "2026-12-07T13:01:10Z",
+   "bytes": 216092,
+   "sha256": "897b261ae0880c696f80dd07facb724e471f3ba4740b1f77d0e702d4442f58e1",
+   "licence": "CC BY-SA 4.0"
+  },
+  "sections/wikidata/Q213036.json": {
+   "url": "https://www.wikidata.org/wiki/Special:EntityData/Q213036.json",
+   "fetched": "2026-12-05T05:38:12Z",
+   "bytes": 132731,
+   "sha256": "b23c259ae3131a81a41041ab3563ff38dcf7ea170e3489f42179bc86fd259e66",
+   "licence": "CC0 1.0"
+  },
+  "sections/wikidata/Q213036.html": {
+   "url": "https://www.wikidata.org/wiki/Q213036",
+   "fetched": "2026-12-07T13:01:15Z",
+   "bytes": 466741,
+   "sha256": "64f06cba82b1070f019a82e8f19bbcf85922ee090fb535d74977a8d12028124f",
+   "licence": "CC0 1.0"
+  }
+ }
+}

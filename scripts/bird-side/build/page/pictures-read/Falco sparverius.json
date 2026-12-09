@@ -1,0 +1,25 @@
+{
+ "bird": "Falco sparverius",
+ "readings": [
+  {
+   "figure": "coues1903-2-leaf155",
+   "kind": "alt",
+   "text": "An old black-and-white picture of the head and shoulders of a bird of prey, seen from the side and facing right. It has a short hooked bill, a large dark eye and two dark upright stripes on its pale cheek.",
+   "agrees": true,
+   "remark": "The figure is a grey halftone of a painted head, neck and upper body of a small falcon in side view facing right, with a short hooked bill, a large dark eye with a highlight, and a white cheek framed by one dark upright stripe below the eye and a second behind the cheek. Everything the line says can be seen and it adds nothing that is not there. It leaves out the dark cap with a pale brow, a third dark patch farther back on the side of the neck, the dark cross-bars on the back at lower left, the few dark spots on the pale breast, and the plain grey ground inside a thin rectangular border.",
+   "reader": "a second reader in a fresh context, who saw the picture as the page shows it, the page of the book around it, the top of that page, its quarters enlarged, and these words; nothing else of the work",
+   "on": "2026-12-07",
+   "round": "620"
+  },
+  {
+   "figure": "coues1903-2-leaf155",
+   "kind": "credit",
+   "text": "From Coues, 1903, vol. 2, p. 675, in the upper part of the page. The caption names L. A. Fuertes; no name or initials were read on the cut.",
+   "agrees": true,
+   "remark": "The page head carries the printed number 675 at the right of the running title, and the figure stands in the upper part of the page, set into the right side of the text. The printed caption under it reads Fig. 464. - Sparrow Hawk, Florida, nat. size. (L. A. Fuertes.), so the caption does name L. A. Fuertes. I searched all four quarters and found no name, initials or monogram on the cut itself, only halftone grain, a smudge at the upper left edge and a small dark blot to the right of the throat. Coues, 1903 and vol. 2 cannot be seen on these pictures and are not judged here.",
+   "reader": "a second reader in a fresh context, who saw the picture as the page shows it, the page of the book around it, the top of that page, its quarters enlarged, and these words; nothing else of the work",
+   "on": "2026-12-07",
+   "round": "620"
+  }
+ ]
+}

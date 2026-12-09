@@ -1,0 +1,26 @@
+{
+ "bird": "Selasphorus rufus",
+ "files": {
+  "sections/wikipedia/Rufous_hummingbird.html": {
+   "url": "https://en.wikipedia.org/wiki/Rufous_hummingbird",
+   "fetched": "2026-12-07T12:32:38Z",
+   "bytes": 215098,
+   "sha256": "85736776fd1aecb0f03ed7649a3d67a3b044ce31da13df3b9c79f594902b95d0",
+   "licence": "CC BY-SA 4.0"
+  },
+  "sections/wikidata/Q1190038.json": {
+   "url": "https://www.wikidata.org/wiki/Special:EntityData/Q1190038.json",
+   "fetched": "2026-12-05T05:51:00Z",
+   "bytes": 157976,
+   "sha256": "08bacc1eceed6ee49af86621fa82756c16dd561c4614295cd44fd8f8d0a60ff2",
+   "licence": "CC0 1.0"
+  },
+  "sections/wikidata/Q1190038.html": {
+   "url": "https://www.wikidata.org/wiki/Q1190038",
+   "fetched": "2026-12-07T12:32:53Z",
+   "bytes": 567637,
+   "sha256": "93a1a40719b6b4ffd48b3bc2bb6d1baa430f3ad583fe70da141210d7766091fc",
+   "licence": "CC0 1.0"
+  }
+ }
+}

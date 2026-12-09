@@ -1,0 +1,724 @@
+{
+ "bird": "Pelargopsis capensis",
+ "slug": "stork-billed-kingfisher",
+ "name": "Stork-Billed Kingfisher",
+ "sources": {
+  "wikipedia": "Stork-billed_kingfisher",
+  "wikidata": "Q862819"
+ },
+ "why": [
+  "What the article tells first of this kingfisher is its size and its bill: very large, heavy, bright red. So the lead is the bill, with the bird’s length on a ruler and the 1880 book’s measure of the bill in the book’s own inches; the page has no picture, because the packet names no figure of the book.",
+  "The book is one of the birds of Sri Lanka and heads its account as the Indian form of the bird; the page tells its lines as the book’s, gives its measures of male, female and egg in the book’s own words, and fills Sri Lanka and India from it. Indonesia is filled for the article’s opening, which names it as the far end of the range; the two regions that sentence names are not filled as regions. The call stands as a short block of the article’s own words."
+ ],
+ "parts": [
+  {
+   "part": "lead",
+   "title": "The big red bill",
+   "tiles": [
+    {
+     "line": {
+      "id": "lead1",
+      "say": "A very large kingfisher with a very large, heavy bill. The bill is bright red, and so are the legs.",
+      "on": [
+       "wp:Description/p1/s1",
+       "wp:Description/p1/s4",
+       "wp:lead/p1/s2"
+      ]
+     },
+     "big": true
+    },
+    {
+     "ruler": {
+      "rows": [
+       {
+        "label": "Its length",
+        "stat": {
+         "id": "len",
+         "fig": "35",
+         "unit": "cm",
+         "as": "35 cm",
+         "on": [
+          "wp:Description/p1/s1"
+         ]
+        }
+       }
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "bill-book",
+      "say": "An 1880 book on the birds of Sri Lanka, which calls its bird the Indian Stork-billed Kingfisher, measured grown males in inches. The bill alone comes to about a quarter of the whole bird’s length:",
+      "on": [
+       "H:s",
+       "size9"
+      ]
+     },
+     "more": {
+      "id": "bill-book-q",
+      "quote": "size9",
+      "from": "bill to gape 3·6 to 3·75",
+      "to": "bill to gape 3·6 to 3·75"
+     }
+    },
+    {
+     "line": {
+      "id": "lead3",
+      "say": "For all its size it is often hard to notice: it sits quietly on a perch while it looks for food.",
+      "on": [
+       "wp:Habits/p1/s2"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "size",
+   "title": "Size and look",
+   "tiles": [
+    {
+     "line": {
+      "id": "look1",
+      "say": "A grown bird has an olive-brown head, a green back, and blue wings and tail. Its neck and underparts are buff.",
+      "on": [
+       "wp:Description/p1/s2",
+       "wp:Description/p1/s3"
+      ]
+     },
+     "more": {
+      "id": "look1b",
+      "say": "Male and female have similar colours.",
+      "on": [
+       "wp:lead/p1/s4"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "races",
+      "say": "Thirteen races are told apart, mostly by small differences of plumage. One race stands out, that of the Philippines’ Sulu Archipelago: it is white on its head, its neck and its underparts.",
+      "on": [
+       "wp:Description/p1/s7"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "size-book",
+      "say": "The 1880 book gives these measures of a grown male of its Indian Stork-billed Kingfisher:",
+      "on": [
+       "H:s",
+       "size9"
+      ]
+     },
+     "more": {
+      "id": "size-book-q",
+      "quote": "size9",
+      "from": "Length 14·75 to 15·3 inches",
+      "to": "tail 3·75 to 4·0"
+     }
+    },
+    {
+     "line": {
+      "id": "size-book-f",
+      "say": "And these of a female, whose wing and tail run a little longer:",
+      "on": [
+       "size10",
+       "size9"
+      ]
+     },
+     "more": {
+      "id": "size-book-fq",
+      "quote": "size10",
+      "from": "Length 15·0 to 15·3 inches",
+      "to": "tail 4·0 to 4·4"
+     }
+    }
+   ]
+  },
+  {
+   "part": "habitat",
+   "tiles": [
+    {
+     "line": {
+      "id": "hab1",
+      "say": "It lives in many kinds of well-wooded country close to lakes, rivers or coasts. This kingfisher is found mostly at streams and ponds of the lowlands, where trees give cover. All through its range it is sedentary: a bird that does not migrate.",
+      "on": [
+       "wp:Habits/p1/s1",
+       "wp:lead/p1/s5",
+       "wp:lead/p1/s6"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "hab2",
+      "say": "An 1880 book on the birds of Sri Lanka found it on the island more or less on all the rivers and wild streams, and also at the brackish lagoons and backwaters round the eastern and northern coasts. In the Western Province it found the bird at the large lakes near the sea, in large paddy fields ringed by jungle, and on four rivers that it names.",
+      "on": [
+       "habitat1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "food",
+   "tiles": [
+    {
+     "tiles": [
+      {
+       "icon": "lorc/frog",
+       "word": {
+        "id": "eat1",
+        "word": "food2",
+        "from": "frogs",
+        "to": "frogs"
+       }
+      },
+      {
+       "icon": "lorc/crab",
+       "word": {
+        "id": "eat2",
+        "word": "food6",
+        "from": "crabs",
+        "to": "crabs"
+       }
+      },
+      {
+       "icon": "delapouite/rat",
+       "word": {
+        "id": "eat3",
+        "wpw": "wp:Habits/p1/s4",
+        "from": "rodents"
+       }
+      }
+     ],
+     "tiles_note": "A rat stands for “rodents”. “Frogs” and “crabs” are an 1880 book’s words; “rodents” is Wikipedia’s word."
+    },
+    {
+     "line": {
+      "id": "food1",
+      "say": "It hunts fish, and also young birds, rodents, crabs and frogs. It has been recorded eating fruits, too.",
+      "on": [
+       "wp:Habits/p1/s4",
+       "wp:Habits/p1/s5"
+      ]
+     },
+     "more": {
+      "id": "food1b",
+      "say": "The writer of an 1880 book on the birds of Sri Lanka found, as far as his own experience went, that it feeds entirely on fish and frogs. Another observer he names found it feeding on crabs and small molluscs as well as on fish.",
+      "on": [
+       "food2",
+       "food6"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "food2",
+      "say": "The 1880 book calls it solitary and rather sluggish. It takes up a post on a branch of a forest tree that hangs over water, or in the mangroves along a brackish lagoon, and at long intervals plunges headlong down on its prey, splashing up the water.",
+      "on": [
+       "food3"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "nesting",
+   "tiles": [
+    {
+     "figs": [
+      {
+       "kicker": "Eggs in a clutch",
+       "stat": {
+        "id": "clutch",
+        "fig": "2–5",
+        "unit": "eggs",
+        "as": "two to five round white eggs is typical",
+        "on": [
+         "wp:Habits/p3/s4"
+        ],
+        "q": "usually"
+       }
+      }
+     ]
+    },
+    {
+     "line": {
+      "id": "nest1",
+      "say": "The nest is a hole that the grown birds dig: in the bank of a river, in a rotting tree, or in a termite nest up in a tree. Both birds of a pair share the digging.",
+      "on": [
+       "wp:Habits/p3/s1",
+       "wp:Habits/p3/s2"
+      ]
+     },
+     "more": {
+      "id": "nest1b",
+      "say": "They start by flying at the soil and striking it loose. Once there is a place to perch, they cling on and peck the hole out.",
+      "on": [
+       "wp:Habits/p3/s3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nest-book",
+      "say": "An 1880 book on the birds of Sri Lanka says it breeds in secluded spots, digging a deep hole in the side of a river bank beneath shady trees, and that on the island it nests in the first three or four months of the year. One nest there lay 7 feet in from the entrance of its hole.",
+      "on": [
+       "nest1",
+       "nest2",
+       "size8"
+      ]
+     },
+     "more": {
+      "id": "nest-book-b",
+      "say": "The same book tells of a nest with five young ones, found in May on streams that run out of the Himalayas. Deserted holes near it looked as if each had served for breeding in an earlier year.",
+      "on": [
+       "nest3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "eggs1",
+      "say": "The eggs are round and white. In length an egg is roughly 34 to 39 mm; across, it is roughly 29 to 32 mm. The 1880 book describes two eggs from one nest in Sri Lanka:",
+      "on": [
+       "wp:Habits/p3/s4",
+       "wp:Habits/p3/s5",
+       "size8"
+      ]
+     },
+     "more": {
+      "id": "eggs-book-q",
+      "quote": "size8",
+      "from": "spherical in shape",
+      "to": "1·45 by 1·23 inch"
+     }
+    },
+    {
+     "card": {
+      "id": "card-nest",
+      "card": "nest"
+     },
+     "label": "On the game card, the nest is:"
+    }
+   ]
+  },
+  {
+   "part": "behaviour",
+   "title": "Behaviour and voice",
+   "tiles": [
+    {
+     "wp": {
+      "id": "call",
+      "wpq": "wp:Habits/p4/s1",
+      "from": "a low and far reaching",
+      "to": "peer-por-por"
+     },
+     "lead_in": "Its call, in Wikipedia’s words"
+    },
+    {
+     "line": {
+      "id": "voice1",
+      "say": "The call comes again about every 5 seconds. This noisy kingfisher cackles as well.",
+      "on": [
+       "wp:Habits/p4/s1"
+      ]
+     },
+     "more": {
+      "id": "voice-book",
+      "say": "An 1880 book on the birds of Sri Lanka says that every now and then it gives out loud, discordant cries and generally moves on to some other likely spot, with a straight and powerful flight. Very early in the morning, the book adds, its far-sounding laugh wakes the traveller who has stopped for the night beside a forest-lined river.",
+      "on": [
+       "voice1",
+       "habitat6"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "flight",
+      "say": "When it flies, the flight is flapping and laboured, yet direct.",
+      "on": [
+       "wp:Description/p1/s5"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "move",
+      "say": "Though it largely stays put, it is able to spread to new places, and when the weather is dry it may go looking for water.",
+      "on": [
+       "wp:Habits/p2/s1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "range",
+   "map": {
+    "fills": [
+     {
+      "area": "LKA",
+      "kind": "lives",
+      "word": {
+       "id": "map1",
+       "word": "habitat4",
+       "from": "regulate its habitat in Ceylon",
+       "to": "regulate its habitat in Ceylon"
+      }
+     },
+     {
+      "area": "IND",
+      "kind": "lives",
+      "word": {
+       "id": "map2",
+       "word": "habitat4",
+       "from": "found over all India",
+       "to": "found over all India"
+      }
+     }
+    ],
+    "not_drawn": [
+     {
+      "word": {
+       "id": "nd1",
+       "word": "habitat5",
+       "from": "At the Sambhur Lake and in Sindh it does not appear to be found",
+       "to": "At the Sambhur Lake and in Sindh it does not appear to be found"
+      },
+      "why": "the book says the bird does not appear to be found at either place"
+     },
+     {
+      "word": {
+       "id": "nd2",
+       "word": "range2",
+       "from": "it extends to the lower Himalayas",
+       "to": "it extends to the lower Himalayas"
+      },
+      "why": "a limit of its range (“extends to”), and a range of mountains"
+     },
+     {
+      "word": {
+       "id": "nd3",
+       "word": "range3",
+       "from": "In Burmah it is replaced by the paler race P. burmanica",
+       "to": "In Burmah it is replaced by the paler race P. burmanica"
+      },
+      "why": "the book says a paler race takes the bird’s place there"
+     }
+    ]
+   },
+   "which": {
+    "id": "which",
+    "say": "India is filled whole, though the book says the bird was met only rarely in the north-west. Sindh and the Sambhur Lake, where it does not appear to be found, and the lower Himalayas, a limit of its range, are not drawn. Burma, where the book puts a paler race in the bird’s place, is not filled.",
+    "on": [
+     "habitat4",
+     "range1",
+     "habitat5",
+     "range2",
+     "range3"
+    ]
+   },
+   "map_wikipedia": [
+    {
+     "area": "IDN",
+     "kind": "lives",
+     "rule": "end",
+     "word": {
+      "id": "mapw1",
+      "wpw": "wp:lead/p1/s1",
+      "from": "Indonesia"
+     }
+    }
+   ],
+   "map_note": {
+    "text": "Sri Lanka and India are filled from a book of 1880; Indonesia, marked “Wikipedia”, for a sentence of the article that names it as the far end of the range, and it is filled whole. Southeast Asia and the Indian subcontinent, which a line of this page names as the bird’s range, are not filled as regions: of their lands the map fills only these three, so it shows less than that line says. The Philippines are not filled: a sentence names only their Sulu Archipelago, for one race. Burma, today’s Myanmar, where the book puts a paler race in the bird’s place, is not filled. Not drawn: Sindh, where the book says the bird does not appear to be found; the Himalayas, a range of mountains; South Africa, which this page names only for the bird’s scientific name.",
+    "of": [
+     "map1",
+     "map2",
+     "mapw1",
+     "nd1",
+     "nd2",
+     "nd3",
+     "rng1",
+     "rng-book",
+     "rng-book-b",
+     "races",
+     "ff1"
+    ]
+   },
+   "tiles": [
+    {
+     "line": {
+      "id": "rng1",
+      "say": "It lives in Southeast Asia and the tropical Indian subcontinent: India is one end of its range, Indonesia the other.",
+      "on": [
+       "wp:lead/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "rng-book",
+      "say": "An 1880 book, after an earlier writer, has it over all India, from the extreme south to Bengal. It adds that the bird extends to the lower Himalayas, and that in Sindh it does not appear to be found.",
+      "on": [
+       "habitat4",
+       "range2",
+       "habitat5"
+      ]
+     },
+     "more": {
+      "id": "rng-book-b",
+      "say": "In Burma, the same book says, a paler race takes its place.",
+      "on": [
+       "range3"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "conservation",
+   "tiles": [
+    {
+     "status": {
+      "id": "status",
+      "wd": "P141"
+     }
+    },
+    {
+     "line": {
+      "id": "con1",
+      "say": "Wikipedia’s article has it widespread, but sparse. An 1880 book found it common in Bengal, but rarely met in the north-west.",
+      "on": [
+       "wp:lead/p1/s1",
+       "range1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "fun",
+   "facts": [
+    {
+     "head": {
+      "id": "ff1",
+      "say": "Linnaeus named it capensis, for South Africa’s Cape of Good Hope. Yet in Africa the bird is not found at all.",
+      "on": [
+       "wp:Taxonomy/p1/s2",
+       "wp:Taxonomy/p1/s7",
+       "wp:Taxonomy/p1/s4",
+       "wp:Taxonomy/p1/s5"
+      ]
+     },
+     "more": {
+      "id": "ff1b",
+      "say": "Brisson, on whose account Linnaeus based his description, believed that the specimen he had was from that Cape. Today the specimen’s real origin is known: West Bengal in India, near Chandannagar.",
+      "on": [
+       "wp:Taxonomy/p1/s3",
+       "wp:Taxonomy/p1/s4",
+       "wp:Taxonomy/p1/s6"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff2",
+      "say": "This kingfisher keeps a territory, and it will chase away eagles! Other large predators get the same treatment.",
+      "on": [
+       "wp:Habits/p1/s3"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff3",
+      "say": "The writer of an 1880 book saw it, when gun-shots disturbed it, take long flights across wide paddy fields and then, once it had reached a safe place, shout loudly for a quarter of an hour.",
+      "on": [
+       "habitat7"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "names",
+   "tiles": [
+    {
+     "line": {
+      "id": "nam1",
+      "say": "Carl Linnaeus, a naturalist from Sweden, was first to describe it formally, in 1766. The name he coined was Alcedo capensis.",
+      "on": [
+       "wp:Taxonomy/p1/s1",
+       "wp:Taxonomy/p1/s2"
+      ]
+     },
+     "more": {
+      "id": "nam1b",
+      "say": "Its genus today is Pelargopsis; Constantin Gloger, a German zoologist, introduced it in 1841.",
+      "on": [
+       "wp:Taxonomy/p1/s8"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam2",
+      "say": "An 1880 book on the birds of Sri Lanka heads its account “Pelargopsis gurial”, “The Indian Stork-billed Kingfisher”. India’s birds were once placed in a subspecies called gurial; today that race is treated as one with the race capensis.",
+      "on": [
+       "H:s",
+       "wp:Taxonomy/p3/s2"
+      ]
+     },
+     "more": {
+      "id": "nam2b",
+      "say": "Among the bird’s other names that book lists the Gurial Kingfisher, the Cape Kingfisher and the Brown-headed Kingfisher.",
+      "on": [
+       "name9"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam3",
+      "say": "The same book gives two Sinhalese names: Maha pelihuduwa, which it translates as “Great Kingfisher”, and Waturanuwa.",
+      "on": [
+       "name10"
+      ]
+     }
+    }
+   ]
+  }
+ ],
+ "status_read": [],
+ "candidates": [
+  {
+   "say": "The 1880 book passes on an earlier writer’s remark that in India the bird keeps chiefly to places with much jungle or forest, or to rivers with well-wooded banks, and says that the same holds in Sri Lanka.",
+   "on": [
+    "habitat4"
+   ],
+   "why": "it says of India what the first line of Habitat already says of the bird; cut to keep the page under 60 statements"
+  },
+  {
+   "say": "The book’s writer saw it take prey several times and thought it a far less active fisher than the other birds of its family he had noticed.",
+   "on": [
+    "food5"
+   ],
+   "why": "the line of Food already has the book’s “rather sluggish”; cut for length"
+  },
+  {
+   "say": "Its head is brown, with a paler chin.",
+   "on": [
+    "wp:lead/p1/s3"
+   ],
+   "why": "the colours are told in the first line of Size and look, which has the head as olive-brown; left out for length"
+  },
+  {
+   "say": "Wikidata has a “litter size” of 3.2.",
+   "on": [
+    "wd:P7725"
+   ],
+   "why": "no whole number: by its look a mean, and the item does not say so; a page may not show it as a count. The article’s span stands as the clutch"
+  },
+  {
+   "say": "About Calcutta, by the 1880 book, the bird was not uncommon, and one observer noted that it bred in mud walls there.",
+   "on": [
+    "range2"
+   ],
+   "why": "one observer’s note of a nesting place that the article does not name; Nesting has its four tiles"
+  },
+  {
+   "say": "The island forms of Nias, the Batu Islands and Mentawai Island are counted with one subspecies in the article’s list.",
+   "on": [
+    "wp:Taxonomy/p3/s1"
+   ],
+   "why": "a matter of the list of subspecies and no line for a child; the islands have no area of their own on the map and lie in Southeast Asia, which is filled"
+  },
+  {
+   "say": "At one time the specimen behind the name was thought to have been taken on Java, in Indonesia.",
+   "on": [
+    "wp:Taxonomy/p1/s5"
+   ],
+   "why": "a suggestion that the article’s next sentence overtakes; the fun fact tells the specimen’s real origin"
+  },
+  {
+   "say": "The book’s writer held the kinds nearest to this bird to be merely races of it.",
+   "on": [
+    "name11"
+   ],
+   "why": "the kept passage does not name the species it speaks of; the line on Burma’s paler race tells the one case the kept passages name"
+  },
+  {
+   "say": "By the book, the Portuguese in Sri Lanka called the bird Alcyone, and Gurial is a name it marks “Beng.”.",
+   "on": [
+    "name9"
+   ],
+   "why": "names without a meaning, and an abbreviation the passage does not spell out; left out for length"
+  },
+  {
+   "say": "One observer, as the book reports, found the birds of Cachar nearer to Burma’s paler race than to this one.",
+   "on": [
+    "range3"
+   ],
+   "why": "a detail of the races, about a district that the passage does not place in any land"
+  },
+  {
+   "say": "The book also measures the male’s leg, two toes with their claws, and the depth of the bill.",
+   "on": [
+    "size9"
+   ],
+   "why": "no measures for a child; the page quotes the length, the wing, the tail and the bill"
+  }
+ ],
+ "not_found": [
+  {
+   "id": "nf-span",
+   "what": "wingspan",
+   "none": "a wingspan.",
+   "looked": "Wikipedia, “Stork-billed kingfisher”, the revision of 23 November 2026: no sentence gives one. Wikidata, item Q862819, revision 2569280313: no wingspan. Legge, 1880, vol. 1, pp. 295–297: the only measures of a wing are “wing 5·75 to 5·9” for the male and “wing 6·0 to 6·3” for the female; no spread of the wings is given."
+  },
+  {
+   "id": "nf-weight",
+   "what": "weight",
+   "none": "a weight.",
+   "looked": "Wikipedia, “Stork-billed kingfisher”, the revision of 23 November 2026: no sentence gives one. Wikidata, item Q862819, revision 2569280313: no mass. Legge, 1880, vol. 1, pp. 295–297, the passages kept: none."
+  },
+  {
+   "id": "nf-threat",
+   "what": "threats",
+   "none": "a threat to the bird, or whether its numbers rise or fall.",
+   "looked": "Wikipedia, “Stork-billed kingfisher”, the revision of 23 November 2026: no sentence speaks of either. Wikidata, item Q862819, revision 2569280313: the status alone. Legge, 1880, vol. 1, pp. 295–297, the passages kept: nothing on either."
+  }
+ ],
+ "doubts": [
+  "The picture: the packet names no figure of the book, so the page has no hero and opens with its lead and a ruler of one row (the length).",
+  "Whose bird the book’s is: Legge heads the account “Pelargopsis gurial”, the Indian Stork-billed Kingfisher: for him the bird of India and Sri Lanka was a species of its own. The article says India’s birds once stood in a subspecies gurial that is now counted with the race capensis. So the book’s bird is a form of the card’s species; every line of the book’s is told as the book’s; the lines of measures name the book’s bird by the English name of its heading, and Its names says what the heading is. The passages of measures do not say which birds were measured; the page calls them the book’s measures of a grown male and of a female.",
+  "Length, a finding: the article has 35 cm and writes 14 in beside it; the book’s male is 14·75 to 15·3 inches long and its female 15·0 to 15·3, so the book’s birds are about an inch longer than the article’s figure. Both are on the page as what they are (the ruler; two lines of the book’s measures in its own inches). No figure of the book is turned into centimetres.",
+  "“About a quarter of the whole bird’s length” (lead) is the writer’s arithmetic from the book’s two measures of the male (bill to gape 3·6 to 3·75 against a length of 14·75 to 15·3); “wing and tail run a little longer” in the female is read off the two passages of measures. Both lines were read true as they stand (rounds 601 and 605).",
+  "Clutch: the article gives two to five eggs as typical; that span stands as the figure, with “usually” for its “typical”. Wikidata’s 3.2 is a mean by its look and may not be shown. The book has one nest with two eggs and one with five young; both are in lines.",
+  "Egg size: the article’s spans in millimetres stand in a line, not as figures (the page’s share of the article’s own words is small, and the call needed its block). The book’s one clutch, 1·45 by 1·23 inch, is shown in the book’s words; by the writer’s arithmetic it lies inside the article’s spans.",
+  "Nest sites: the article has river banks, rotting trees and termite nests in trees; the book has a river bank or the bund of a tank, and reports breeding in mud walls about Calcutta. The page’s line of the book keeps to the river bank: the bund of a tank needs a gloss that the passage does not carry, and the mud walls stand under candidates.",
+  "Flight: the article calls it laboured and flapping, though direct; the book calls it straight and powerful. Both are on the page, in Behaviour and voice.",
+  "Three slips of the article’s text, a finding: its opening spells the word for a bird that does not migrate with an extra letter; the sentence on digging has “next” where “nest” is meant; the sentence on the call lacks a word before “cackling”. The page’s lines say what the words plainly mean, and their readers agreed.",
+  "The fifth sentence of the article’s opening begins with a bare “This”; a second reader of round 601 doubted whose habitat it tells. The line of Habitat now rests on the sentence after it as well, which says “This kingfisher”, and was read true in round 602. Staying put, at two strengths: the opening has the bird sedentary in all of its range, a later sentence only largely so, with moves for water in dry weather. A first wording of the Habitat line gave the stronger one flatly (the bird stays all year wherever it lives) and read against the line of Behaviour. After the batch’s review the clause keeps to the opening’s own word, glossed as a bird that does not migrate; the line of Behaviour tells the weaker one. Read true in round 630.",
+  "The article sets the word tropical before the Indian subcontinent; whether it means the whole of it or its tropical part cannot be told from the sentence. The first line of Range keeps the article’s wording.",
+  "S3: no sentence of the article speaks of a status, so status_read is empty and the status tile has no second line.",
+  "Weight and wingspan: no source in hand gives either (two not_found notes). The game card prints a wingspan of 56 cm; a card’s figure is no source for a page and is not shown. Threats: nothing in the article, the item or the kept passages (a note of the reader’s kind).",
+  "The map, the book’s fills (Legge, 1880; both “Lives”): Sri Lanka for “regulate its habitat in Ceylon” (the passage that names the island by its old name; another passage has the bird on rivers and streams throughout the island); India for “found over all India” (the book reports it on an earlier writer’s word; filled whole though the book has the bird rarely met in the north-west).",
+  "Not filled for the book, each in not_drawn with a reason its passage carries: Sindh and the Sambhur Lake (the book says the bird does not appear to be found there; no sentence of the article names Pakistan, so that land stays plain); the lower Himalayas (a limit, and a range of mountains); Burmah (the book says a paler race takes the bird’s place there). Bengal, Calcutta, Cachar, the Jaffna district and the island’s rivers are places inside lands that are filled, or places that no passage sets in a land; nothing is drawn for them. The Bengal of 1880 reached into today’s Bangladesh; no area of the set is called Bengal and no sentence of the article names Bangladesh, so nothing more is filled for it.",
+  "Burma and ruling C: the book gives Burma’s birds to a paler race, P. burmanica, and its writer thought such kinds merely races of his bird. The article does not say that the bird of Burma is counted apart today, and it names neither Burma nor Myanmar. So ruling C is not in play: the book simply does not give Burma to its bird, nothing is filled there, and the line under the legend and the line under the map both say so.",
+  "The map, the place from a sentence: Indonesia, under “Lives”, by the clause “end”. The article’s opening gives India and Indonesia as the two ends of the range; India is filled by the book, and Indonesia is filled whole, as the rule fills an end that joins the other fills. Its second reader agreed in round 603.",
+  "Between the rulings, Indonesia as an end: whether it joins the other fills can be argued both ways. For it: the fill of India takes in India’s islands in the Bay of Bengal, which lie next to Sumatra across a strip of sea (the writer’s own knowledge of the map, not from a source in hand), much as Algeria lies across the sea from Europe on the European Robin’s page. Against it: the mainland of Southeast Asia, where the range runs, stays plain, so the fill of Indonesia is not reached by land from India. It is drawn, as the guide’s clause asks for an end named outright in the sentence that gives the range, and the line under the map says that the regions are not filled. A finding for the builder: whether Indonesia should stay.",
+  "Between the rulings, Southeast Asia: the article’s opening names it whole as a place of the bird, without a hedge. A first form of the map filled the set’s South-Eastern Asia as one place by the clause “named”, and its second reader agreed (round 601). The checker then refused it: in the set that region holds two paths of India’s islands, which the book’s fill of India already paints. A region that holds a land the book fills is no place from a sentence, and its lands are not listed one by one; so it is left, the line under the map names it as named and not filled, and the map shows less than the first line of Range says (ruling B).",
+  "The Philippines: one sentence gives a white-headed race to the Sulu Archipelago there. A second form of the map filled the Philippines whole by the clause “part”; the second reader of round 603 doubted it (the sentence is about the plumage of one race and names the land largely in passing; the archipelago is a small part). The fill was taken out, as the ruling on a small part allows, and the line under the map says which part the sentence names.",
+  "Between the rulings, the Indian subcontinent: named whole by the same sentence. As a region it would hold India and Sri Lanka, which the book fills, so it is no place from a sentence, and its other lands are not listed one by one. The map shows less than the first line of Range says (ruling B), and the line under the map says so.",
+  "The line under the map met one doubt, in round 605: it pointed at places of the page (the first line below; under Fun facts) that its reader’s grounds do not show. It now says that a line of the page names the regions, and that the page names South Africa only for the scientific name; read true in round 606.",
+  "Other lands the article names that are no place of their own on the map: Java (only as a suggestion about where a specimen came from, which the article’s next sentence overtakes; it lies in Indonesia, which is filled); West Bengal (where the specimen is from: said in passing of one specimen, and inside India, which the book fills); Nias, the Batu Islands and Mentawai Island (no area of the set has these names; they are spoken of in a sentence about subspecies); South Africa and its Cape (the article says the bird is absent from Africa; no fill of the book’s lies there, so there is nothing to take away, and the line under the map names South Africa as not drawn).",
+  "Food pictures: “frogs” under the frog picture and “crabs” under the crab picture are new pairs for this page, to be read by the reader of pictures (the frog was read before as a stand-in for a wider word, the crab as fitting the same word on another bird’s page). “rodents” under the rat was read before as a stand-in and is named under the pictures. Fish, the first food both sources name, has no picture in the build and is said in the lines.",
+  "The article’s own words on the page: 20 of the 26 this short article allows (the figure of the length, the clutch as written, eight words of the call in a marked block, one word under a food picture, one land’s name in the legend).",
+  "Length of the page: 57 statements and about 1,400 words on the face, above the 900 to 1,000 a page with a map usually has: twenty-nine statements rest on the book, whose lines tell an old writer’s own observations at some length, and the two lines under the legend and the map have to name two regions that are not filled, the Philippines, Burma and three more places that are not drawn."
+ ]
+}

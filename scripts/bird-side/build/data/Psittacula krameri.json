@@ -1,0 +1,1280 @@
+{
+ "schema": "bird-side/1",
+ "scientific": "Psittacula krameri",
+ "common": "Rose-Ringed Parakeet",
+ "card": {
+  "id": 424,
+  "common": "Rose-Ringed Parakeet",
+  "set": "asia",
+  "points": 2.0,
+  "wingspan_cm": 45,
+  "egg_limit": 2.0,
+  "nest": "cavity",
+  "habitats": [
+   "forest",
+   "grassland"
+  ],
+  "food": {
+   "seed": 1,
+   "fruit": 1
+  },
+  "food_or": true,
+  "food_alt": false,
+  "continents": [
+   "Asia",
+   "Africa"
+  ],
+  "fact_line": "These birds have the ability to mimic human speech and are popular pets.",
+  "power": "Copy a “When Played” (white) ability on 1 of your neighbors' birds.",
+  "color": "white",
+  "predator": false,
+  "from": "the site’s repository (github.com/navarog/wingsearch), src/assets/data/master.json at commit a9ccdc7 of its master branch (4 Dec 2026, 18:32 UTC)"
+ },
+ "names": [],
+ "headings": [
+  {
+   "id": "s",
+   "volume": "legge1880-1",
+   "leaf": 241,
+   "page": "171",
+   "lines": [
+    [
+     241,
+     0
+    ],
+    [
+     241,
+     1
+    ]
+   ],
+   "parts": [
+    {
+     "leaf": 241,
+     "page": "171",
+     "text_layer": "PALEHORNIS TORQUATUS. (THE ROSE-RINGED PARRAKEET.)",
+     "text": "PALÆORNIS TORQUATUS. (THE ROSE-RINGED PARRAKEET.)",
+     "differences": [
+      {
+       "text_layer": "PALEHORNIS TORQUATUS.",
+       "scan": "PALÆORNIS TORQUATUS."
+      }
+     ]
+    }
+   ],
+   "level": "species",
+   "speaks_of": "“The Rose-ringed Parrakeet”, Palæornis torquatus: the card’s bird by its English name, under an older scientific name; “Psittacus torquatus, Bodd.” is the first of the names the book lists under the heading",
+   "scan": "https://archive.org/details/historyofbirdsof01legg/page/n240/mode/1up",
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  }
+ ],
+ "items": [
+  {
+   "id": "range3",
+   "kind": "quotation",
+   "volume": "legge1880-1",
+   "leaf": 242,
+   "page": "172",
+   "lines": [
+    [
+     242,
+     6
+    ],
+    [
+     242,
+     8
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 242,
+     "page": "172",
+     "text_layer": "Distribution —This pretty Parrakeet is very abundant in the districts which it affects; it is an inhabitant of all the dry low-country parts of Ceylon, and is more abundant on the seaboard and the adjacent maritime regions than in the interior.",
+     "text": "Distribution.—This pretty Parrakeet is very abundant in the districts which it affects; it is an inhabitant of all the dry low-country parts of Ceylon, and is more abundant on the seaboard and the adjacent maritime regions than in the interior.",
+     "differences": [
+      {
+       "text_layer": "Distribution —This",
+       "scan": "Distribution.—This"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/historyofbirdsof01legg/page/n241/mode/1up",
+   "scans": [
+    "https://archive.org/details/historyofbirdsof01legg/page/n241/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "range4",
+   "kind": "quotation",
+   "volume": "legge1880-1",
+   "leaf": 242,
+   "page": "172",
+   "lines": [
+    [
+     242,
+     8
+    ],
+    [
+     242,
+     11
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 242,
+     "page": "172",
+     "text_layer": "It is very partial to the cocoa-nut and palmyra districts on the east and north coasts; commencing, therefore, at the Jaffna peninsula, where it is common, we find it more or less plentiful down the east coast and round the east corner of the island to the Girawa Pattu, or ‘‘ Province of Parrots,” beyond the western boundary of which it is rarely seen.",
+     "text": "It is very partial to the cocoa-nut and palmyra districts on the east and north coasts; commencing, therefore, at the Jaffna peninsula, where it is common, we find it more or less plentiful down the east coast and round the east corner of the island to the Girawa Pattu, or “ Province of Parrots,” beyond the western boundary of which it is rarely seen.",
+     "differences": [
+      {
+       "text_layer": "‘‘ Province",
+       "scan": "“ Province"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/historyofbirdsof01legg/page/n241/mode/1up",
+   "scans": [
+    "https://archive.org/details/historyofbirdsof01legg/page/n241/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "range7",
+   "kind": "quotation",
+   "volume": "legge1880-1",
+   "leaf": 242,
+   "page": "172",
+   "lines": [
+    [
+     242,
+     18
+    ],
+    [
+     242,
+     19
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 242,
+     "page": "172",
+     "text_layer": "This species is common throughout all India, from the south of the Madras Presidency to the foot of the Himalayas.",
+     "text": "This species is common throughout all India, from the south of the Madras Presidency to the foot of the Himalayas.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/historyofbirdsof01legg/page/n241/mode/1up",
+   "scans": [
+    "https://archive.org/details/historyofbirdsof01legg/page/n241/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "range10",
+   "kind": "quotation",
+   "volume": "legge1880-1",
+   "leaf": 242,
+   "page": "172",
+   "lines": [
+    [
+     242,
+     21
+    ],
+    [
+     242,
+     22
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 242,
+     "page": "172",
+     "text_layer": "Captain Butler notices it as very common in Northern Guzerat, as well as on Mount Aboo, and Mr. Hume the same as regards Sindh.",
+     "text": "Captain Butler notices it as very common in Northern Guzerat, as well as on Mount Aboo, and Mr. Hume the same as regards Sindh.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/historyofbirdsof01legg/page/n241/mode/1up",
+   "scans": [
+    "https://archive.org/details/historyofbirdsof01legg/page/n241/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "range11",
+   "kind": "quotation",
+   "volume": "legge1880-1",
+   "leaf": 242,
+   "page": "172",
+   "lines": [
+    [
+     242,
+     24
+    ],
+    [
+     242,
+     24
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 242,
+     "page": "172",
+     "text_layer": "It is also found in North-eastern Africa and Senegambia.",
+     "text": "It is also found in North-eastern Africa and Senegambia.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/historyofbirdsof01legg/page/n241/mode/1up",
+   "scans": [
+    "https://archive.org/details/historyofbirdsof01legg/page/n241/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "food1",
+   "kind": "quotation",
+   "volume": "legge1880-1",
+   "leaf": 242,
+   "page": "172",
+   "lines": [
+    [
+     242,
+     25
+    ],
+    [
+     242,
+     27
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 242,
+     "page": "172",
+     "text_layer": "Habits —The Rose-ringed Parrakeet frequents openly-timbered plains, scrubby land in the vicinity of cocoanut cultivation, low jungle along the sea-coast, and, in fact, all localities where it can obtain an abundance of wild berries and fruit to subsist on.",
+     "text": "Habits.—The Rose-ringed Parrakeet frequents openly-timbered plains, scrubby land in the vicinity of cocoanut cultivation, low jungle along the sea-coast, and, in fact, all localities where it can obtain an abundance of wild berries and fruit to subsist on.",
+     "differences": [
+      {
+       "text_layer": "Habits —The",
+       "scan": "Habits.—The"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/historyofbirdsof01legg/page/n241/mode/1up",
+   "scans": [
+    "https://archive.org/details/historyofbirdsof01legg/page/n241/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "habits1",
+   "kind": "quotation",
+   "volume": "legge1880-1",
+   "leaf": 242,
+   "page": "172",
+   "lines": [
+    [
+     242,
+     27
+    ],
+    [
+     242,
+     29
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 242,
+     "page": "172",
+     "text_layer": "Like the last species it assembles in flocks, but of far greater number, to roost among the cocoanut-trees, often in the midst of a village, and even, as at Trincomalie, in the centre of a town.",
+     "text": "Like the last species it assembles in flocks, but of far greater number, to roost among the cocoanut-trees, often in the midst of a village, and even, as at Trincomalie, in the centre of a town.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/historyofbirdsof01legg/page/n241/mode/1up",
+   "scans": [
+    "https://archive.org/details/historyofbirdsof01legg/page/n241/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "habits3",
+   "kind": "quotation",
+   "volume": "legge1880-1",
+   "leaf": 242,
+   "page": "172",
+   "lines": [
+    [
+     242,
+     46
+    ],
+    [
+     242,
+     49
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 242,
+     "page": "172",
+     "text_layer": "I have often wondered at the skill with which flocks of this Parrakeet glance and twist between the trunks of a tolerably thick palmyra-grove, flying with arrow-like speed, and do not strike against them; but it appears that sometimes they are not quick-sighted enough, for it is on record that they have flown against the walls of houses and been killed.",
+     "text": "I have often wondered at the skill with which flocks of this Parrakeet glance and twist between the trunks of a tolerably thick palmyra-grove, flying with arrow-like speed, and do not strike against them; but it appears that sometimes they are not quick-sighted enough, for it is on record that they have flown against the walls of houses and been killed.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/historyofbirdsof01legg/page/n241/mode/1up",
+   "scans": [
+    "https://archive.org/details/historyofbirdsof01legg/page/n241/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "voice2",
+   "kind": "quotation",
+   "volume": "legge1880-1",
+   "leaf": 243,
+   "page": "173",
+   "lines": [
+    [
+     243,
+     2
+    ],
+    [
+     243,
+     4
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 243,
+     "page": "173",
+     "text_layer": "It is noteworthy that caged specimens in England always become noisy, even in the long summer evenings, about 5 or 6 o’clock, the exact time of going to roost in their native country.",
+     "text": "It is noteworthy that caged specimens in England always become noisy, even in the long summer evenings, about 5 or 6 o’clock, the exact time of going to roost in their native country.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/historyofbirdsof01legg/page/n242/mode/1up",
+   "scans": [
+    "https://archive.org/details/historyofbirdsof01legg/page/n242/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "nest2",
+   "kind": "quotation",
+   "volume": "legge1880-1",
+   "leaf": 243,
+   "page": "173",
+   "lines": [
+    [
+     243,
+     21
+    ],
+    [
+     243,
+     22
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 243,
+     "page": "173",
+     "text_layer": "Nidification—This species breeds in holes in trees, often at a considerable height from the ground, and lays four or five white eggs on the dead wood at the bottom of the cavity.",
+     "text": "Nidification.—This species breeds in holes in trees, often at a considerable height from the ground, and lays four or five white eggs on the dead wood at the bottom of the cavity.",
+     "differences": [
+      {
+       "text_layer": "Nidification—This",
+       "scan": "Nidification.—This"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/historyofbirdsof01legg/page/n242/mode/1up",
+   "scans": [
+    "https://archive.org/details/historyofbirdsof01legg/page/n242/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "nest3",
+   "kind": "quotation",
+   "volume": "legge1880-1",
+   "leaf": 243,
+   "page": "173",
+   "lines": [
+    [
+     243,
+     23
+    ],
+    [
+     243,
+     26
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 243,
+     "page": "173",
+     "text_layer": "The nesting-time is in March and April; and the hen bird is given to sitting very close, for Captain Butler writes that he had to push one off her nest with his hand, and even then she would not leave the hole, although there were no less than three entrances by which she might have escaped.",
+     "text": "The nesting-time is in March and April; and the hen bird is given to sitting very close, for Captain Butler writes that he had to push one off her nest with his hand, and even then she would not leave the hole, although there were no less than three entrances by which she might have escaped.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/historyofbirdsof01legg/page/n242/mode/1up",
+   "scans": [
+    "https://archive.org/details/historyofbirdsof01legg/page/n242/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "size6",
+   "kind": "quotation",
+   "volume": "legge1880-1",
+   "leaf": 243,
+   "page": "173",
+   "lines": [
+    [
+     243,
+     26
+    ],
+    [
+     243,
+     28
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 243,
+     "page": "173",
+     "text_layer": "The eggs, which are of course white, are devoid of gloss, and are broad ovals in shape; they measure as the average size, according to Mr. Hume, 1:2 by 0:95 inch.",
+     "text": "The eggs, which are of course white, are devoid of gloss, and are broad ovals in shape; they measure as the average size, according to Mr. Hume, 1·2 by 0·95 inch.",
+     "differences": [
+      {
+       "text_layer": "1:2 by 0:95",
+       "scan": "1·2 by 0·95"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/historyofbirdsof01legg/page/n242/mode/1up",
+   "scans": [
+    "https://archive.org/details/historyofbirdsof01legg/page/n242/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "name8",
+   "kind": "quotation",
+   "volume": "legge1880-1",
+   "leaf": 241,
+   "page": "171",
+   "lines": [
+    [
+     241,
+     13
+    ],
+    [
+     241,
+     15
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 241,
+     "page": "171",
+     "text_layer": "La Perruche & collier, Buffon, Pl. Enl. p. 551; Alexandrine Parrakeet, Latham; La Perruche a collier rose, Buffon, Hist. Oiseaux; The Rose-collared Parrakeet, Kelaart; Mango Parrot in India; Small Green Parrot and Ring-necked Parrakeet, Europeans in Ceylon.",
+     "text": "La Perruche à collier, Buffon, Pl. Enl. p. 551; Alexandrine Parrakeet, Latham; La Perruche à collier rose, Buffon, Hist. Oiseaux; The Rose-collared Parrakeet, Kelaart; Mango Parrot in India; Small Green Parrot and Ring-necked Parrakeet, Europeans in Ceylon.",
+     "differences": [
+      {
+       "text_layer": "Perruche & collier",
+       "scan": "Perruche à collier"
+      },
+      {
+       "text_layer": "Perruche a collier rose",
+       "scan": "Perruche à collier rose"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/historyofbirdsof01legg/page/n240/mode/1up",
+   "scans": [
+    "https://archive.org/details/historyofbirdsof01legg/page/n240/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 2 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "name9",
+   "kind": "quotation",
+   "volume": "legge1880-1",
+   "leaf": 241,
+   "page": "171",
+   "lines": [
+    [
+     241,
+     16
+    ],
+    [
+     241,
+     18
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 241,
+     "page": "171",
+     "text_layer": "Tiya, Bengal; Gallar, Hind. in N.W. Provinces; Tenthia suga, Nepal; Lybar, Mussooree; Ragoo and Kerah, Mahrattas; Lybar tota, Hind. Shikarees in South; Chilluka, Telegu; Killi, Tamil; Teea-tota, natives of Maunbhoom.",
+     "text": "Tiya, Bengal; Gallar, Hind. in N.W. Provinces; Tenthia suga, Nepal; Lybar, Mussooree; Ragoo and Kerah, Mahrattas; Lybar tota, Hind. Shikarees in South; Chilluka, Telegu; Killi, Tamil; Teea-tota, natives of Maunbhoom.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/historyofbirdsof01legg/page/n240/mode/1up",
+   "scans": [
+    "https://archive.org/details/historyofbirdsof01legg/page/n240/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "name10",
+   "kind": "quotation",
+   "volume": "legge1880-1",
+   "leaf": 241,
+   "page": "171",
+   "lines": [
+    [
+     241,
+     19
+    ],
+    [
+     241,
+     19
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 241,
+     "page": "171",
+     "text_layer": "Rana girawa, Sinhalese.",
+     "text": "Rana girawa, Sinhalese.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/historyofbirdsof01legg/page/n240/mode/1up",
+   "scans": [
+    "https://archive.org/details/historyofbirdsof01legg/page/n240/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "size7",
+   "kind": "quotation",
+   "volume": "legge1880-1",
+   "leaf": 241,
+   "page": "171",
+   "lines": [
+    [
+     241,
+     20
+    ],
+    [
+     241,
+     21
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 241,
+     "page": "171",
+     "text_layer": "Adult male. Length to front of cere 13-5 to 16-1 inches; culmen 1:1; total length of the latter 1-72; wing 6-0 to 6°6; tail 8-2 to 9°8; tarsus 0-5; outer anterior toe 0°95, claw (straight) 0°38; greatest height of upper mandible 0-5.",
+     "text": "Adult male. Length to front of cere 13·5 to 16·1 inches; culmen 1·1; total length of the latter 1·72; wing 6·0 to 6·6; tail 8·2 to 9·8; tarsus 0·5; outer anterior toe 0·95, claw (straight) 0·38; greatest height of upper mandible 0·5.",
+     "differences": [
+      {
+       "text_layer": "13-5 to 16-1",
+       "scan": "13·5 to 16·1"
+      },
+      {
+       "text_layer": "culmen 1:1",
+       "scan": "culmen 1·1"
+      },
+      {
+       "text_layer": "latter 1-72",
+       "scan": "latter 1·72"
+      },
+      {
+       "text_layer": "wing 6-0 to 6°6",
+       "scan": "wing 6·0 to 6·6"
+      },
+      {
+       "text_layer": "tail 8-2 to 9°8",
+       "scan": "tail 8·2 to 9·8"
+      },
+      {
+       "text_layer": "tarsus 0-5",
+       "scan": "tarsus 0·5"
+      },
+      {
+       "text_layer": "toe 0°95",
+       "scan": "toe 0·95"
+      },
+      {
+       "text_layer": "(straight) 0°38",
+       "scan": "(straight) 0·38"
+      },
+      {
+       "text_layer": "mandible 0-5",
+       "scan": "mandible 0·5"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/historyofbirdsof01legg/page/n240/mode/1up",
+   "scans": [
+    "https://archive.org/details/historyofbirdsof01legg/page/n240/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 9 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "range12",
+   "kind": "quotation",
+   "volume": "legge1880-1",
+   "leaf": 242,
+   "page": "172",
+   "lines": [
+    [
+     242,
+     22
+    ],
+    [
+     242,
+     23
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 242,
+     "page": "172",
+     "text_layer": "In Burmah it is likewise common, and extends down the peninsula to the latitude of Penang.",
+     "text": "In Burmah it is likewise common, and extends down the peninsula to the latitude of Penang.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/historyofbirdsof01legg/page/n241/mode/1up",
+   "scans": [
+    "https://archive.org/details/historyofbirdsof01legg/page/n241/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "habits6",
+   "kind": "quotation",
+   "volume": "legge1880-1",
+   "leaf": 243,
+   "page": "173",
+   "lines": [
+    [
+     243,
+     19
+    ],
+    [
+     243,
+     20
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 243,
+     "page": "173",
+     "text_layer": "This is the most commonly domesticated of the Ceylonese Parrakeets, and is a great favourite with Europeans and natives; it learns to talk well, and is very often brought home to England as a pet.",
+     "text": "This is the most commonly domesticated of the Ceylonese Parrakeets, and is a great favourite with Europeans and natives; it learns to talk well, and is very often brought home to England as a pet.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/historyofbirdsof01legg/page/n242/mode/1up",
+   "scans": [
+    "https://archive.org/details/historyofbirdsof01legg/page/n242/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "range13",
+   "kind": "quotation",
+   "volume": "legge1880-1",
+   "leaf": 242,
+   "page": "172",
+   "lines": [
+    [
+     242,
+     23
+    ],
+    [
+     242,
+     24
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 242,
+     "page": "172",
+     "text_layer": "It was introduced into the Andaman Islands by Col. Tytler, but Mr. Hume says it has now entirely disappeared.",
+     "text": "It was introduced into the Andaman Islands by Col. Tytler, but Mr. Hume says it has now entirely disappeared.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/historyofbirdsof01legg/page/n241/mode/1up",
+   "scans": [
+    "https://archive.org/details/historyofbirdsof01legg/page/n241/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  }
+ ],
+ "page": {
+  "new_layout": {
+   "all": {
+    "items": [
+     "range3",
+     "range4",
+     "range7",
+     "range10",
+     "range11",
+     "food1",
+     "habits1",
+     "habits3",
+     "voice2",
+     "nest2",
+     "nest3",
+     "size6",
+     "name8",
+     "name9",
+     "name10",
+     "size7",
+     "range12",
+     "habits6",
+     "range13"
+    ]
+   }
+  }
+ },
+ "left_out": [],
+ "dropped": [
+  {
+   "item": "name1",
+   "leaf": 241,
+   "parts": [
+    "Psittaca torquata, Brisson, Orn. iv. p. 323 (1760)."
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "name2",
+   "leaf": 241,
+   "parts": [
+    "Journ. ii. p. 50 (1825); Sykes, P. Z. S. 1832, p. 96; Jerd."
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "name3",
+   "leaf": 241,
+   "parts": [
+    "Hist. 1840, xii. p. 90; id."
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "name4",
+   "leaf": 241,
+   "parts": [
+    [
+     "Hodgs. p- 113",
+     "Ann. & Mag."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "name5",
+   "leaf": 241,
+   "parts": [
+    "Hist. 1854, xiii. p. 262; Horsf. & Moore, Cat."
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "name6",
+   "leaf": 241,
+   "parts": [
+    [
+     "E. I. Co. ii.",
+     "Hume, Str."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "nest1",
+   "leaf": 241,
+   "parts": [
+    "Nests and Eggs, Rough Draft, p. 116 (1873); Ball, Str."
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "name7",
+   "leaf": 241,
+   "parts": [
+    [
+     "Feath. 1874, p.",
+     "Butler, Str."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "range1",
+   "leaf": 241,
+   "parts": [
+    [
+     "Shikarees in South;",
+     "of Maunbhoom."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "size2",
+   "leaf": 241,
+   "parts": [
+    [
+     "Tris yellowish white",
+     "the tarsus."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "habitat1",
+   "leaf": 241,
+   "parts": [
+    [
+     "Above and beneath",
+     "under-coyverts yellow."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "size4",
+   "leaf": 241,
+   "parts": [
+    "I have not met with a male which exceeded Z2",
+    {
+     "leaf": 242,
+     "p": [
+      "6-6 in the wing,",
+      "at front)."
+     ],
+     "joins": "continues"
+    }
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "range2",
+   "leaf": 242,
+   "parts": [
+    [
+     "The finest specimens",
+     "the island."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "range5",
+   "leaf": 242,
+   "parts": [
+    [
+     "From there up",
+     "tolerably numerous."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "range6",
+   "leaf": 242,
+   "parts": [
+    [
+     "Along the west",
+     "very common."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "habitat2",
+   "leaf": 242,
+   "parts": [
+    [
+     "It occurs in",
+     "elevated patnas."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "range8",
+   "leaf": 242,
+   "parts": [
+    [
+     "It is a denizen",
+     "or south."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "range9",
+   "leaf": 242,
+   "parts": [
+    "Its range extends into the north-western parts of India."
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "food2",
+   "leaf": 242,
+   "parts": [
+    [
+     "It commences to",
+     "companions on."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "food3",
+   "leaf": 242,
+   "parts": [
+    [
+     "They feed for",
+     "when disturbed."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "habits2",
+   "leaf": 242,
+   "parts": [
+    [
+     "In the evening",
+     "to roost."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "food4",
+   "leaf": 242,
+   "parts": [
+    [
+     "They feed chiefly",
+     "to grain."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "food5",
+   "leaf": 242,
+   "parts": [
+    [
+     "Burgess, as noted",
+     "at leisure."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "food6",
+   "leaf": 242,
+   "parts": [
+    [
+     "When looking for",
+     "the tree.”"
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "food7",
+   "leaf": 242,
+   "parts": [
+    [
+     "The Shahin Falcon",
+     "at night."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "voice1",
+   "leaf": 242,
+   "parts": [
+    "Its note is shriller and shorter than that",
+    {
+     "leaf": 243,
+     "p": [
+      "Qs PALZORNIS TORQUATUS.",
+      "and evenings."
+     ],
+     "joins": "continues"
+    }
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "habits4",
+   "leaf": 243,
+   "parts": [
+    [
+     "Layard writes the",
+     "the jungle."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "voice3",
+   "leaf": 243,
+   "parts": [
+    [
+     "About five o’clock",
+     "lovely lustre."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "habits5",
+   "leaf": 243,
+   "parts": [
+    [
+     "I could hear,",
+     "never forget.”"
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "size5",
+   "leaf": 243,
+   "parts": [
+    [
+     "The mouth of",
+     "in diameter."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  }
+ ],
+ "uses": [
+  "range3",
+  "range4",
+  "range7",
+  "range10",
+  "range11",
+  "food1",
+  "habits1",
+  "habits3",
+  "voice2",
+  "nest2",
+  "nest3",
+  "size6",
+  "name8",
+  "name9",
+  "name10",
+  "size7",
+  "range12",
+  "habits6",
+  "range13"
+ ]
+}

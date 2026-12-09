@@ -1,0 +1,26 @@
+{
+ "bird": "Meleagris ocellata",
+ "files": {
+  "sections/wikipedia/Ocellated_turkey.html": {
+   "url": "https://en.wikipedia.org/wiki/Ocellated_turkey",
+   "fetched": "2026-12-07T14:17:33Z",
+   "bytes": 233918,
+   "sha256": "cd0ff3ac6b0f584858ea1d7c04f829567d6e4b7af35bd4c1ffda77704933e3df",
+   "licence": "CC BY-SA 4.0"
+  },
+  "sections/wikidata/Q94601.json": {
+   "url": "https://www.wikidata.org/wiki/Special:EntityData/Q94601.json",
+   "fetched": "2026-12-05T05:33:44Z",
+   "bytes": 130496,
+   "sha256": "15e153123b0486ecfeab58ee46a577ae980d25c52b9380cc4f79dc68d12efecc",
+   "licence": "CC0 1.0"
+  },
+  "sections/wikidata/Q94601.html": {
+   "url": "https://www.wikidata.org/wiki/Q94601",
+   "fetched": "2026-12-07T14:17:38Z",
+   "bytes": 464773,
+   "sha256": "d79104830a6589dd28f80ccf5a6b3ec8d3d515a332296b308436fc5d39035e94",
+   "licence": "CC0 1.0"
+  }
+ }
+}

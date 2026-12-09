@@ -1,0 +1,37 @@
+{
+ "bird": "Cyanoramphus novaezelandiae",
+ "fills": [
+  {
+   "area": "NZ-region-north-island",
+   "kind": "lives",
+   "words": "more plentiful in the southern portion of the North Island",
+   "fact": "map1"
+  },
+  {
+   "area": "NZ-X06",
+   "kind": "lives",
+   "words": "Auckland Islands",
+   "fact": "mapw1",
+   "source": "wikipedia"
+  },
+  {
+   "area": "NZ-region-chatham-islands",
+   "kind": "lives",
+   "words": "Chatham Islands",
+   "fact": "mapw2",
+   "source": "wikipedia"
+  }
+ ],
+ "not_drawn": [
+  {
+   "words": "very generally dispersed over the whole country",
+   "why": "the words hold no name of a land; the one land the sentence names, the North Island, is drawn",
+   "fact": "nd1"
+  },
+  {
+   "words": "than in the far north",
+   "why": "a direction, not a land of its own; the North Island, of which it is the far end, is drawn",
+   "fact": "nd2"
+  }
+ ]
+}

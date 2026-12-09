@@ -1,0 +1,49 @@
+{
+ "schema": "bird-side/1",
+ "scientific": "Crypturellus soui",
+ "common": "Little Tinamou",
+ "card": {
+  "id": 646,
+  "common": "Little Tinamou",
+  "set": "americas",
+  "points": 7.0,
+  "wingspan_cm": 38,
+  "egg_limit": 2.0,
+  "nest": "ground",
+  "habitats": [
+   "forest"
+  ],
+  "food": {
+   "seed": 1,
+   "fruit": 1
+  },
+  "food_or": false,
+  "food_alt": false,
+  "continents": [
+   "Central America",
+   "South America"
+  ],
+  "fact_line": "Tinamou eggs are extremely shiny and often colorful; this species’ eggs are purple.",
+  "power": "All players may discard 1 [egg] from their [forest] to gain 1 [wild] (but not nectar) from the supply.",
+  "color": "brown",
+  "predator": false,
+  "from": "the site’s repository (github.com/navarog/wingsearch), src/assets/data/master.json at commit a9ccdc7 of its master branch (4 Dec 2026, 18:32 UTC)"
+ },
+ "names": [],
+ "headings": [],
+ "items": [],
+ "book": "none",
+ "look": {
+  "file": "look/Crypturellus soui.json",
+  "result": "a line set as a heading carries the name: read the leaf",
+  "volumes_searched": 32,
+  "volumes_not_searched": 0,
+  "headings_found": 1,
+  "lines_to_read": 8,
+  "read_by_a_person": "Read on the text layer, 7 Dec 2026, the leaves the look names. The one line with the bird’s name, “Tinamus soui, Lath.”, stands in the British Museum’s Catalogue, vol. 27, leaf 544, among the older names of the entry “6. Crypturus pileatus.”, which also has “Little Tinamou, Lath.”. That entry is this bird’s and is a catalogue’s entry: the older names with where each was printed, the plumage with its measures, where it is found and the museum’s specimens. The genus headings open other tinamous’ entries (the British Museum’s Catalogue, the Biologia Centrali-Americana, and Sclater and Salvin’s Exotic Ornithology). By the plan’s rule a catalogue’s entry is no account: the bird is written without a book."
+ },
+ "page": {},
+ "left_out": [],
+ "dropped": [],
+ "uses": []
+}

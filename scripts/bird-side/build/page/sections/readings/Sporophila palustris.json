@@ -1,0 +1,1241 @@
+{
+ "about": "A second reader’s verdict on every line, note, title and name of a page in sections. Each reading is held to the very words read: “key_sha256” is the SHA-256 of the line, then “ ⟵ ”, then the words it rests on joined by “ ¦ ” (sections.reading_key); the generator makes those words anew from the pinned sources and looks the hash up. “rests_on” names where those words stand. The grounds themselves are not kept (they may be sentences of Wikipedia’s); a reader’s note is kept with any row of five words or more of such a sentence cut short. Written by tools/sections_readings.py.",
+ "readings": [
+  {
+   "bird": "Sporophila palustris",
+   "fact": "lead1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The Marsh Seedeater sings a sweet, tuneful song that is pleasant to hear: mostly sweet whistles sliding down, with a note of its own that climbs before it falls.",
+   "key_sha256": "7937abfed49601620e26556b78193e3b2fc5aac2c2a7fc6f775aae9ac03b30c1",
+   "note": "The line follows \"sweet, melodious, and […]\"; \"mostly\" keeps \"largely\".",
+   "rests_on": [
+    "wp:Vocalization/p1/s1"
+   ]
+  },
+  {
+   "bird": "Sporophila palustris",
+   "fact": "lead1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In its genus it ranks among the smallest.",
+   "key_sha256": "3d75dfe39060c8f177eec38e89bc5321a5ee9b9ca6f1aac758f46ab192d6e7f1",
+   "note": "\"It is one […]\" is the same as \"ranks among the smallest\".",
+   "rests_on": [
+    "wp:Description/p1/s2"
+   ]
+  },
+  {
+   "bird": "Sporophila palustris",
+   "fact": "lead2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "An 1888 book on the birds of Argentina calls this bird the Marsh Finch, or Spermophila palustris. It says:",
+   "key_sha256": "e892a666ac421a4388979db9625a8053ce3cc846549cafcd1108a934ff0adde0",
+   "note": "The name \"SPERMOPHILA PALUSTRIS… (MARSH FINCH.)\" and the subject (birds of the Argentine Republic) match. The grounds date the book only \"vol. 1, 1888–89\", so the single year 1888 is not clearly carried.",
+   "rests_on": [
+    "H:s",
+    "voice1"
+   ]
+  },
+  {
+   "bird": "Sporophila palustris",
+   "fact": "lead3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The same book finds the song like the Black-headed Goldfinch’s in character. But Mr. Barrows, who discovered the Marsh Finch, says it has a variety and sweetness far beyond that bird’s powers.",
+   "key_sha256": "2228c7405e3b74a225a326e3a48936727f1e1102acb34477b027b581b11e8457",
+   "note": "\"In character this resembles that of the Black-headed Goldfinch; but has, Mr. Barrows says, a variety and sweetness far beyond the powers of that bird\" and \"discovered by Mr. Barrows\" carry the line.",
+   "rests_on": [
+    "voice1",
+    "song1",
+    "disc1"
+   ]
+  },
+  {
+   "bird": "Sporophila palustris",
+   "fact": "len",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "How long: about 10.5–11.5 cm",
+   "key_sha256": "1b9c6ed7fb0f5df89e5c0e49c05b7eb7dbe0199df4580934a2bef614a70b3c7e",
+   "note": "\"about 10.5 to […]… long\" gives the same figure, span, hedge and name.",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Sporophila palustris",
+   "fact": "male",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "One male weighed […]",
+   "key_sha256": "c80b6d01d011eae9714b13b0595f5efd0baa15e598ec1b1fbd85175a6de601ed",
+   "note": "\"one male weighed […]\" matches the line.",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Sporophila palustris",
+   "fact": "female",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "One female weighed: 7.5 g",
+   "key_sha256": "07b352b7fcaa9faf89b3d56c0fc5a5b592a207ddba74bd0c2d19d58647e4ccfa",
+   "note": "\"one female 7.5 g\" matches the line.",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Sporophila palustris",
+   "fact": "look1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A grown male is grey on the cap, the nape and the back, and white on the rest of the head, the throat and the breast. His rump and the rest of his underside are dark brown to cinnamon; his tail and wings are blackish.",
+   "key_sha256": "fccedc89b606ea90e1a57f04f4c0a0bb5eac055d8aa211cf8dfb39e14342e0c1",
+   "note": "The line rests on \"plumbeous gray crown… rest of their […]\", \"tail is blackish\", \"wings are blackish\" and \"throat and breast […]\". Detail is left out, but nothing is added.",
+   "rests_on": [
+    "wp:Description/p1/s5",
+    "wp:Description/p1/s6",
+    "wp:Description/p1/s7",
+    "wp:Description/p1/s8",
+    "wp:Description/p1/s9"
+   ]
+  },
+  {
+   "bird": "Sporophila palustris",
+   "fact": "look2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A female is brownish on the back and the head, at times with a tinge of olive, and in shades of ochre below. Young birds look like grown females.",
+   "key_sha256": "0be2505d9150223d4030700bf9908d95662447c3dc6478a6a88c01362abb92e4",
+   "note": "\"brownish head and […]\" and \"Juveniles resemble adult females\" carry the line.",
+   "rests_on": [
+    "wp:Description/p1/s10",
+    "wp:Description/p1/s12",
+    "wp:Description/p1/s15"
+   ]
+  },
+  {
+   "bird": "Sporophila palustris",
+   "fact": "look3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "An 1888 book has the male clear bluish ash above and pure white from the bill to the middle of the breast; the rest of his underside and his rump are bright chestnut-red.",
+   "key_sha256": "2e2b246f87b349af3d8fa5e10fd9260bee0837a344f6d888b6ec7d1292809ff8",
+   "note": "The plumage matches \"Above, from bill to rump, clear bluish ash; below, from bill to middle of breast… pure white; rest of underparts, rump… bright chestnut-red\". But the grounds date the book \"1888–89\", so \"An 1888 book\" is not clearly carried.",
+   "rests_on": [
+    "size1",
+    "female1"
+   ]
+  },
+  {
+   "bird": "Sporophila palustris",
+   "fact": "look3b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its female is greenish olive above, with faint dusky streaks, and light yellowish buff below.",
+   "key_sha256": "8f870b573125cf1e1019d6ed8241985d6c2b3a3dbb5c4afef6c6b65671c07a19",
+   "note": "The book says 'Female above uniform greenish olive, obscurely streaked with dusky; below light yellowish buff'. 'Faint dusky streaks' renders 'obscurely streaked with dusky' fairly.",
+   "rests_on": [
+    "female1"
+   ]
+  },
+  {
+   "bird": "Sporophila palustris",
+   "fact": "hab1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "When it breeds it lives in tall, damp grassland, in marshes and close to them.",
+   "key_sha256": "9882a1ec312ae9d0d77b92be25a5c012cc945f95b494ac24f251cca1cc1c70f5",
+   "note": "The ground says 'In the breeding […]'.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s2"
+   ]
+  },
+  {
+   "bird": "Sporophila palustris",
+   "fact": "hab1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Outside the breeding season its home is drier grassland, that of the Cerrado.",
+   "key_sha256": "9302951ec22b258cba48971b327d3fd83e74a9eb730c4b4de9fb09abb3d9ef79",
+   "note": "The ground says 'in the non […]'.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s2"
+   ]
+  },
+  {
+   "bird": "Sporophila palustris",
+   "fact": "elev",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "It lives from sea level up to: 1,100 m",
+   "key_sha256": "4b77180176b07141a294efeecb9a5ca8bcbb70ecc138b1f825664c6bd544a110",
+   "note": "The ground says 'ranges from sea […]'. The number, unit and span match.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s3"
+   ]
+  },
+  {
+   "bird": "Sporophila palustris",
+   "fact": "food1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It eats the seeds of grasses, native grasses above all.",
+   "key_sha256": "b1035fc9f0d0c18bd1ae3da00d74fc5a78c0d4c96155fa73b687c99c6bc8dcca",
+   "note": "The ground says 'feeds on grass […]'.",
+   "rests_on": [
+    "wp:Feeding/p1/s1"
+   ]
+  },
+  {
+   "bird": "Sporophila palustris",
+   "fact": "food2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "When it migrates appears to depend on when grass seed is to be had.",
+   "key_sha256": "1f51e9e2aecc1632d813984d75850288dff95d9299ab3794390b96b15d675b18",
+   "note": "The ground says 'migration timing appears […]'. The hedge 'appears' is kept.",
+   "rests_on": [
+    "wp:Movement/p1/s5"
+   ]
+  },
+  {
+   "bird": "Sporophila palustris",
+   "fact": "clutch",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Eggs in a clutch: 2–3 eggs",
+   "key_sha256": "f5d9d7c6e70ac0938f7e0fed9375d7f82f71d8ee7e4a34e18b576a2a2cd96f6f",
+   "note": "The ground says 'The clutch is […]'.",
+   "rests_on": [
+    "wp:Breeding/p1/s5"
+   ]
+  },
+  {
+   "bird": "Sporophila palustris",
+   "fact": "incub",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Days the eggs are sat on, in captivity: 11–12 days",
+   "key_sha256": "69f8219f77637365330dfd09a50a19d522489ddfac43b720eb7e866161b406df",
+   "note": "The ground says 'In captivity incubation […]'. The figure and the captivity qualifier match.",
+   "rests_on": [
+    "wp:Breeding/p1/s6"
+   ]
+  },
+  {
+   "bird": "Sporophila palustris",
+   "fact": "nest-h",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "How high most nests sit: under 1 m",
+   "key_sha256": "8b8195818ee783cc26b0a729bb662c1e2137ec18bc2144cdfab1f48db7c813c1",
+   "note": "The figure and the hedge match 'Most are less […] above the ground'. But the ground sentence does not itself name its subject, so it is unclear that it speaks of nests.",
+   "rests_on": [
+    "wp:Breeding/p1/s4"
+   ]
+  },
+  {
+   "bird": "Sporophila palustris",
+   "fact": "nest1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The nest is the female’s work: a cup of grasses and spider web, fastened to several stalks of grass or of other plants that are not woody.",
+   "key_sha256": "565f5a551775be035332233b6c9ffd84f7d87d68dff6f9b080b2291469b6c602",
+   "note": "The ground says 'The female builds […]'. 'Not woody' is a plain rendering of 'herbaceous'.",
+   "rests_on": [
+    "wp:Breeding/p1/s3"
+   ]
+  },
+  {
+   "bird": "Sporophila palustris",
+   "fact": "nest1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A nest stands at the edge of a marsh, often in a meadow that is always flooded.",
+   "key_sha256": "1637f7abbfa814110be17be15695d5d4773a0f746539aa3e61f2e336c9962815",
+   "note": "The grounds say \"nests on the […]\". The line keeps the \"often\" and adds nothing.",
+   "rests_on": [
+    "wp:Breeding/p1/s2"
+   ]
+  },
+  {
+   "bird": "Sporophila palustris",
+   "fact": "eggs1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Egg colour: light blue or light grey, with spots of grey and brown.",
+   "key_sha256": "c7f7a8c21cc181d162bf039c0e1560f4c2eea1019aedf1ec80824b759e4dd022",
+   "note": "The grounds say \"light gray or […]\". The line gives the same colours and only reorders them.",
+   "rests_on": [
+    "wp:Breeding/p1/s5"
+   ]
+  },
+  {
+   "bird": "Sporophila palustris",
+   "fact": "eggs1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Only the female sits on the eggs. Both parents bring food to the chicks in the nest.",
+   "key_sha256": "ae660c4870b7ce6ae824bff1d0053ec78601bc1ce0ed1820f1fb285a22aafe0a",
+   "note": "The grounds say \"The female alone […]\". The line says the same in plainer words.",
+   "rests_on": [
+    "wp:Breeding/p1/s7"
+   ]
+  },
+  {
+   "bird": "Sporophila palustris",
+   "fact": "season",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Breeding runs from November to February and is busiest in December and January.",
+   "key_sha256": "2795a6b63adbc1b2ef91767d57f480026cd4514874458bf04778dda4b7474436",
+   "note": "The grounds say \"breeds between November […]\". The line matches.",
+   "rests_on": [
+    "wp:Breeding/p1/s1"
+   ]
+  },
+  {
+   "bird": "Sporophila palustris",
+   "fact": "beh1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "While breeding it looks for food in pairs or in family groups. At other times the groups are bigger, with other seed-eating species among them.",
+   "key_sha256": "e5654f4166a08bc79497ddb6bde695654b7e32ee469cf9bc013f684e1d905d45",
+   "note": "The grounds say \"forages in pairs […]\". The line matches.",
+   "rests_on": [
+    "wp:Feeding/p1/s3"
+   ]
+  },
+  {
+   "bird": "Sporophila palustris",
+   "fact": "beh2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its usual call is one sweet whistle that slides down.",
+   "key_sha256": "82043c8a4c31b275329b62c3c3e9bbfda5976f466b9f541ed0ef701b6e685ea5",
+   "note": "The grounds say \"Its usual call […]'\". \"Slides down\" is a plain rendering of \"descending\", and \"usual\" is kept.",
+   "rests_on": [
+    "wp:Vocalization/p1/s2"
+   ]
+  },
+  {
+   "bird": "Sporophila palustris",
+   "fact": "beh2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It makes a second kind of call as well.",
+   "key_sha256": "c54229f5bbed45a9949e4a4a10dee2a1e6ea95f9df37f4355c0826ce53201314",
+   "note": "The grounds say \"it also makes […]\", which carries a second kind of call.",
+   "rests_on": [
+    "wp:Vocalization/p1/s2"
+   ]
+  },
+  {
+   "bird": "Sporophila palustris",
+   "fact": "which",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Each of the four lands is filled whole. Another sentence of the article names only a part of each: the far north of the province of Buenos Aires in Argentina, the far east of Uruguay, the east of Paraguay, and the south of Brazil, on to central Bahia and the south of Mato Grosso.",
+   "key_sha256": "570032e36df5492e15d9ea3e110bb52674205d782cced9065899656113f9a2cf",
+   "note": "The legend fills Argentina, Brazil, Paraguay […] from \"It is found […]\". The other sentence names \"extreme northern Buenos […]\", \"extreme eastern Uruguay\", \"eastern Paraguay\" and […]\", as the line says.",
+   "rests_on": [
+    "wp:lead/p1/s2",
+    "wp:Distribution_and_habitat/p1/s1"
+   ]
+  },
+  {
+   "bird": "Sporophila palustris",
+   "fact": "rng1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "An 1888 book says the bird was discovered in February 1880, on the Lower Uruguay.",
+   "key_sha256": "6e2c41cccaa180d160e7cb6385e832bfccd21c66be16000a6a20a6fd743ccee1",
+   "note": "The content matches \"discovered by Mr. Barrows in February 1880, on the Lower Uruguay\". But the grounds date the work only as \"vol. 1, 1888–89\", so \"an 1888 book\" is narrower than what the grounds show.",
+   "rests_on": [
+    "disc1"
+   ]
+  },
+  {
+   "bird": "Sporophila palustris",
+   "fact": "rng2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its breeding places: the border of Argentina with Uruguay, the east of Uruguay, a part of Argentina’s border with Brazil and, in places, the far south of Brazil.",
+   "key_sha256": "2734571c9d93bcb1ebcd48ce019927895280187fb57b8577b074f57903e3882e",
+   "note": "The grounds say \"breeds along the […]\". The line keeps \"part of\" and renders \"locally\" as \"in places\".",
+   "rests_on": [
+    "wp:Movement/p1/s2"
+   ]
+  },
+  {
+   "bird": "Sporophila palustris",
+   "fact": "rng3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It is a migrant, and nearly a complete one. Once breeding is over, most of the birds travel on a broad front to the south-central part of Brazil.",
+   "key_sha256": "819d13df4bf21a419c9494abc1aa1a041f4169520f824eeacfa0dc94a61f6c69",
+   "note": "Matches \"a nearly complete migrant\" and \"most migrate in […]\". Leaving out the boundary line is an allowed omission.",
+   "rests_on": [
+    "wp:Movement/p1/s1",
+    "wp:Movement/p1/s3"
+   ]
+  },
+  {
+   "bird": "Sporophila palustris",
+   "fact": "rng3b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Some, it seems, stay in the breeding areas or near them all year.",
+   "key_sha256": "5027e7fab63b01e6b7957b2df94afda32e6d10894d8500351cdf4d9704744968",
+   "note": "\"Some apparently remain […]\". The hedge \"apparently\" is kept as \"it seems\".",
+   "rests_on": [
+    "wp:Movement/p1/s4"
+   ]
+  },
+  {
+   "bird": "Sporophila palustris",
+   "fact": "status-wp",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The IUCN first assessed the bird in 1988, as Threatened, and has counted it as Endangered since 1994.",
+   "key_sha256": "b301b64e808fad6bf7e9084fd42a6d19d600f4ec8c9cc7333949d2fc5dbff4cc",
+   "note": "\"originally in 1988 assessed ... as Threatened and […]\" is rendered faithfully.",
+   "rests_on": [
+    "wp:Status/p1/s1"
+   ]
+  },
+  {
+   "bird": "Sporophila palustris",
+   "fact": "pop",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Estimated number of grown birds: 2,000–3,000 birds",
+   "key_sha256": "da9ae0f350622350952c4f1152f422a55e00b773b9afa316630a590a0dd53cf0",
+   "note": "\"estimated population of […]\". The figure, the span and the hedge \"estimated\" all match, and \"grown birds\" is a plain word for mature individuals.",
+   "rests_on": [
+    "wp:Status/p1/s2"
+   ]
+  },
+  {
+   "bird": "Sporophila palustris",
+   "fact": "con1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It breeds in a small area, and its numbers are believed to be falling.",
+   "key_sha256": "1a6956e004b995e2a0d5499c8771d213abf7a6a38e6546c374afdbe5e8b9f312",
+   "note": "\"small breeding range\" and \"believed to be decreasing\", with the hedge \"believed\" kept.",
+   "rests_on": [
+    "wp:Status/p1/s2"
+   ]
+  },
+  {
+   "bird": "Sporophila palustris",
+   "fact": "con1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A few protected areas are known to have breeding birds.",
+   "key_sha256": "00177c867c390c3315c2fd80a5dea2930638e9bb1aaf8edb78fa1b13735d8117",
+   "note": "\"It is known […]\" is restated without change of meaning.",
+   "rests_on": [
+    "wp:Status/p1/s5"
+   ]
+  },
+  {
+   "bird": "Sporophila palustris",
+   "fact": "con2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In parts of Argentina heavy trapping has wiped it out, and trapping threatens the birds of the Uruguay river basin too. Its habitat is still being lost and spoiled: by overgrazing, farming, tree planting, mining and fire.",
+   "key_sha256": "d9310e39a9ba38719cfdb37ff1c272a507e9cc3b9c97fe4485b6125e200f6533",
+   "note": "\"extirpated the species […]\" and the list \"overgrazing, agriculture, afforestation […]\" are rendered faithfully.",
+   "rests_on": [
+    "wp:Status/p1/s3"
+   ]
+  },
+  {
+   "bird": "Sporophila palustris",
+   "fact": "con3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The main threat is plantations of pine and eucalypt, trees from elsewhere, which take the place of the native grassland. Some marshes and grasslands that flood for part of the year have been turned into rice fields.",
+   "key_sha256": "eaa6bbce3b19227e377b2a0a3c3293cf424880aa557482d7e1bb7d81ad83e8e4",
+   "note": "\"main threat of […] ... with exotic pine ... and eucalypt ... plantations\" and \"some seasonally flooded […] ... converted to rice fields\" match. Leaving out the example places is an allowed omission.",
+   "rests_on": [
+    "wp:Status/p1/s4"
+   ]
+  },
+  {
+   "bird": "Sporophila palustris",
+   "fact": "ff1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1888 book makes a guess: this may be the “Chipiu pardo y canela”, a bird that Azara wrote of and nobody had identified. The book calls that just possible.",
+   "key_sha256": "0dd66f0c1a95c2fe7ebf420112c738934bff640f28a4030617892da871a28ca5",
+   "note": "\"It is just possible that Mr. Barrows’s Finch may be Azara’s unidentified Chipiu pardo y canela\" matches the line. The grounds date vol. 1 \"1888–89\", and \"1888\" fits within that span, though the exact year of the volume is not shown.",
+   "rests_on": [
+    "voice2"
+   ]
+  },
+  {
+   "bird": "Sporophila palustris",
+   "fact": "ff1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Azara’s bird lived in the thick reed-beds of the marshes of Paraguay and sang, he says, better than the Goldfinch or the Canary.",
+   "key_sha256": "78a1f4a316fd3cd1d4ae081e17eed79f16489fa2e4fab545e1ef2b940f438e86",
+   "note": "\"living in the dense reed-beds of the Paraguayan marshes\" and \"superior to the Goldfinch or Canary, Azara says\" match the line.",
+   "rests_on": [
+    "voice2"
+   ]
+  },
+  {
+   "bird": "Sporophila palustris",
+   "fact": "ff2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It usually eats holding on to a stem. Sometimes the stem bends over and the bird feeds upside down.",
+   "key_sha256": "d30f680dcd2b5ff90969b6111ed6197f03b566a258ac64b3837c035aa995fb18",
+   "note": "\"It typically feeds […]\": the line's \"usually\" keeps the hedge of \"typically\", and \"sometimes\" is kept.",
+   "rests_on": [
+    "wp:Feeding/p1/s2"
+   ]
+  },
+  {
+   "bird": "Sporophila palustris",
+   "fact": "ff3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A bird once described as a species of its own started an argument. A study of 2008 proposed that it is a Marsh Seedeater of a different colouring.",
+   "key_sha256": "b4760a6033b49435727d444219043e99f81e5d9fb7a5385b17df20070956cb9c",
+   "note": "\"initially described as […] ... opened a controversy\" and \"The author proposed […]\" carry both sentences; the proposal is the 2008 study's author's.",
+   "rests_on": [
+    "wp:Taxonomy_and_systematics/p2/s1",
+    "wp:Taxonomy_and_systematics/p2/s3",
+    "wp:Taxonomy_and_systematics/p2/s4"
+   ]
+  },
+  {
+   "bird": "Sporophila palustris",
+   "fact": "ff3b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The study compared voices and habitats. The year after, classifications began to merge the bird into the Marsh Seedeater.",
+   "key_sha256": "fdf04409a5cc804ab26665406369e1add12ab0abccb101ee4e3488b3e9d6f131",
+   "note": "\"based on vocalization […]\" carry the line.",
+   "rests_on": [
+    "wp:Taxonomy_and_systematics/p2/s3",
+    "wp:Taxonomy_and_systematics/p2/s4"
+   ]
+  },
+  {
+   "bird": "Sporophila palustris",
+   "fact": "nam1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its formal description dates from 1883, under the name Spermophila palustris. By 1938 the name had become Sporophila palustris.",
+   "key_sha256": "e0c46d6e9e6acdd37c039fce8c272bab97243955e7611a8ad20aae413d0122cb",
+   "note": "\"formally described in […]\" and \"By 1938 it […]\".",
+   "rests_on": [
+    "wp:Taxonomy_and_systematics/p1/s2",
+    "wp:Taxonomy_and_systematics/p1/s4"
+   ]
+  },
+  {
+   "bird": "Sporophila palustris",
+   "fact": "nam1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The 1888 book prints “Barrows” after the older name. Mr. Barrows, it says, discovered the bird.",
+   "key_sha256": "179554ed16cd63fe5e7600633b3c48ddb231ffcf043379238992bc062b43f5ee",
+   "note": "\"SPERMOPHILA PALUSTRIS, Barrows\" and \"discovered by Mr. Barrows in February 1880\". The book is vol. 1 of 1888–89, so calling it the 1888 book fits what the grounds show.",
+   "rests_on": [
+    "H:s",
+    "disc1"
+   ]
+  },
+  {
+   "bird": "Sporophila palustris",
+   "fact": "nam2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The old book called it a finch. Since 2012 its genus, Sporophila, has been placed in the family of the tanagers.",
+   "key_sha256": "2de58997fc500926e3f7eb50730db91d9bac2375d8af5fd758c2f1ba87241e75",
+   "note": "\"(MARSH FINCH.)\" in the book, and \"beginning in 2012 […]\".",
+   "rests_on": [
+    "H:s",
+    "wp:Taxonomy_and_systematics/p1/s6",
+    "wp:lead/p1/s1"
+   ]
+  },
+  {
+   "bird": "Sporophila palustris",
+   "fact": "nam2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Before that the genus had two other families: Fringillidae at first and, by 1970, Emberizidae.",
+   "key_sha256": "5d0b03434667e0f96dba6c0f4c99b1ba8db7692dd5b80a4d499a32fc1950fc5b",
+   "note": "\"The genus was […]\" by 1938, and \"By 1970 the […]\".",
+   "rests_on": [
+    "wp:Taxonomy_and_systematics/p1/s3",
+    "wp:Taxonomy_and_systematics/p1/s4",
+    "wp:Taxonomy_and_systematics/p1/s5"
+   ]
+  },
+  {
+   "bird": "Sporophila palustris",
+   "fact": "nf-span",
+   "kind": "none",
+   "round": "601",
+   "verdict": "true",
+   "line": "Looked for, and not found: a wingspan. Read for it: Wikipedia, “Marsh seedeater”, the revision of 6 October 2026: nothing in it gives one. Wikidata, item Q2669208, revision 2572602088: no wingspan. Sclater and Hudson, 1888, p. 45: the wing alone (“wing 2·18”).",
+   "key_sha256": "19ea44086f4f786ccdb1094539e11a5c17a2497de27b0013e1800a6608ee092e",
+   "note": "No part of the article (its sentences, its box or its caption) gives a wingspan. Wikidata has no P2050 statement, and the book gives only \"wing 2·18\"."
+  },
+  {
+   "bird": "Sporophila palustris",
+   "fact": "note-1",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "Each bar is the weight of a single bird.",
+   "key_sha256": "f8944b8fea45fb67be2504de4bd3a1d52afbbc210a5b90bb0bfdd8e1c7a6cb91",
+   "note": "\"one male weighed […]\": each figure is the weight of one bird.",
+   "rests_on": [
+    "wp:Description/p1/s1",
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Sporophila palustris",
+   "fact": "note-2",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The fills are for a sentence of Wikipedia’s that names the four lands. The 1888 book’s “Lower Uruguay”, in the first line below, has no fill of its own. Where the bird breeds and where it goes afterwards is told in the lines below and not drawn.",
+   "key_sha256": "11085fe908d780a36e2ce03299c782b1bc8f8b5ff989fbb1e13bc8961377f2ad",
+   "note": "The map fills Lives for the four lands of \"It is found […]\", and the book's \"Lower Uruguay\" adds no fill of its own. The breeding and migration lines are text only and are not drawn.",
+   "rests_on": [
+    "wp:lead/p1/s2",
+    "disc1",
+    "wp:Movement/p1/s2",
+    "wp:Movement/p1/s1",
+    "wp:Movement/p1/s3"
+   ]
+  },
+  {
+   "bird": "Sporophila palustris",
+   "fact": "map-1",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the areas “Argentina”, “Brazil”, “Paraguay” and “Uruguay” are filled and listed under “Lives”, for these words of Wikipedia’s: “Argentina, Brazil, Paraguay, and Uruguay”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "2325e260ff3958e546acc6013fbf7c7b1594735cb324f13bb524a2b0225957b6",
+   "note": "\"It is found […]\" names all four lands as places where the bird lives, with no hedge, so filling them under \"Lives\" is carried.",
+   "rests_on": [
+    "wp:lead/p1/s2"
+   ]
+  },
+  {
+   "bird": "Sporophila palustris",
+   "fact": "status-read-1",
+   "kind": "status",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wikidata gives this bird the Red List status “endangered” (from the Red List’s edition of 2021). The sentence of Wikipedia’s given as the ground states no other Red List status of the bird, and no newer year for its Red List status: the page need not show it beside Wikidata’s.",
+   "key_sha256": "bd038f64cd5ce58184c40fa016083c981bc031d9bdc6227821fb4829a9067ea8",
+   "note": "The sentence says the bird \"is an Endangered species\", which is the same status as Wikidata's \"endangered\". It gives no other status and no year.",
+   "rests_on": [
+    "wp:lead/p1/s1"
+   ]
+  },
+  {
+   "bird": "Sporophila palustris",
+   "fact": "status-read-2",
+   "kind": "status",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wikidata gives this bird the Red List status “endangered” (from the Red List’s edition of 2021). The sentence of Wikipedia’s given as the ground states no other Red List status of the bird, and no newer year for its Red List status: the page need not show it beside Wikidata’s.",
+   "key_sha256": "12ad9e905591bf9487c7e72163a7eec310bbd059d766af6303233e9ac0f9123a",
+   "note": "The quoted passage speaks of trapping and habitat loss (\"extirpated the species […]\") but states no Red List status and no year, so it states no other status.",
+   "rests_on": [
+    "wp:Status/p1/s3"
+   ]
+  },
+  {
+   "bird": "Sporophila palustris",
+   "fact": "label-1",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "The song in the marsh",
+   "key_sha256": "7b1a78f4111c7e5ec07c0851e93f50d382731ff76b22522554df47a2d2684bf6",
+   "note": "The part tells of the song (\"sweet, melodious, and pleasant\") and of the 1888 book's words \"It inhabits the marshes... to pour out their delightful song\". The title claims nothing beyond these.",
+   "rests_on": [
+    "wp:Vocalization/p1/s1",
+    "wp:Description/p1/s2",
+    "H:s",
+    "voice1",
+    "voice1",
+    "voice1",
+    "song1",
+    "disc1"
+   ]
+  },
+  {
+   "bird": "Sporophila palustris",
+   "fact": "label-2",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1888 book, in inches:",
+   "key_sha256": "33566c3b144c60b942c7e2470c7407bd15bc1ebb1e0fbeb5bc3c3d0b6f564247",
+   "note": "The figures \"total length 4·50 inches, wing 2·18, tail 1·70\" are given in inches in Sclater and Hudson's Argentine Ornithology, vol. 1, dated 1888–89, which supports \"An 1888 book\".",
+   "rests_on": [
+    "size1"
+   ]
+  },
+  {
+   "bird": "Sporophila palustris",
+   "fact": "label-3",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "One male",
+   "key_sha256": "bad14c3ca72468fd172605581500b81b4c1f24229c69fad0898442c444527156",
+   "note": "The sentence says \"one male weighed […]\", so the row name \"One male\" matches the 9 g figure.",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Sporophila palustris",
+   "fact": "label-4",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "One female",
+   "key_sha256": "fefbfe3ece0efdc915dbc95a3a3126bdafbe7a61ae24180c10df1f7bf74e9b22",
+   "note": "The sentence says \"one female 7.5 g\", so the row name \"One female\" matches the 7.5 g figure.",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Sporophila palustris",
+   "fact": "label-5",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Size and look",
+   "key_sha256": "c09100eebe7d68163b6399da77e51c3c910e3cc1569bce22fee5ba1fb790aec2",
+   "note": "Everything under the title is length, weight and plumage, from the article and from the 1888 book's \"Description\", so \"Size and look\" is fair.",
+   "rests_on": [
+    "wp:Description/p1/s1",
+    "size1",
+    "wp:Description/p1/s1",
+    "wp:Description/p1/s1",
+    "wp:Description/p1/s5",
+    "wp:Description/p1/s6",
+    "wp:Description/p1/s7",
+    "wp:Description/p1/s8",
+    "wp:Description/p1/s9",
+    "wp:Description/p1/s10",
+    "wp:Description/p1/s12",
+    "wp:Description/p1/s15",
+    "size1",
+    "female1",
+    "female1"
+   ]
+  },
+  {
+   "bird": "Sporophila palustris",
+   "fact": "label-6",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the game card, the nest is:",
+   "key_sha256": "8014e804355ab4ce8bb53d256a0ee133fa4ed4fafc17e5fcff0ecdfb0d6853fc",
+   "note": "The game card prints \"nest: bowl\", and the label introduces that word.",
+   "rests_on": [
+    "card:nest"
+   ]
+  },
+  {
+   "bird": "Sporophila palustris",
+   "fact": "label-7",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Behaviour and voice",
+   "key_sha256": "c3a1c3f9037b3c4669c29158830a65cde63152704a45ec3bc2cb3c86f1682041",
+   "note": "Under the title stand the foraging habits (\"forages in pairs […] the calls (\"Its usual call is... and it also […]\"), which are behaviour and voice.",
+   "rests_on": [
+    "wp:Feeding/p1/s3",
+    "wp:Vocalization/p1/s2",
+    "wp:Vocalization/p1/s2"
+   ]
+  },
+  {
+   "bird": "Sporophila palustris",
+   "fact": "lead2",
+   "kind": "say",
+   "round": "602",
+   "verdict": "true",
+   "line": "A book of 1888–89 on the birds of Argentina calls this bird the Marsh Finch, or Spermophila palustris. It says:",
+   "key_sha256": "f9f8deb0bfcf58156ca49b964b134fc75a096725552066a4d5f30b296ae3df75",
+   "note": "The heading \"SPERMOPHILA PALUSTRIS, Barrows. (MARSH FINCH.)\" in Argentine Ornithology, 1888–89, carries the name, the old binomial, the year and the subject.",
+   "rests_on": [
+    "H:s",
+    "voice1"
+   ]
+  },
+  {
+   "bird": "Sporophila palustris",
+   "fact": "look3",
+   "kind": "say",
+   "round": "602",
+   "verdict": "true",
+   "line": "The book of 1888–89 has the male clear bluish ash above and pure white from the bill to the middle of the breast; the rest of his underside and his rump are bright chestnut-red.",
+   "key_sha256": "b9165ada63052dff415dd627663d9af8275e9e77f96f3ba5d069cd29e40a0116",
+   "note": "The Description is the male's, since the female's line follows it with \"nearly as in male\". It gives \"Above, from bill to rump, clear bluish ash; below, from bill to middle of breast … pure white; rest of underparts, rump … bright chestnut-red\".",
+   "rests_on": [
+    "size1",
+    "female1"
+   ]
+  },
+  {
+   "bird": "Sporophila palustris",
+   "fact": "nest-h",
+   "kind": "say",
+   "round": "602",
+   "verdict": "true",
+   "line": "Most nests sit under a metre above the ground.",
+   "key_sha256": "7f7b8d812623dc0e0629330da0759184f32b9815d93b9d6b323575b95c71654a",
+   "note": "\"Most are less […]\": the line keeps the hedge \"most\" and the figure.",
+   "rests_on": [
+    "wp:Breeding/p1/s3",
+    "wp:Breeding/p1/s4"
+   ]
+  },
+  {
+   "bird": "Sporophila palustris",
+   "fact": "rng1",
+   "kind": "say",
+   "round": "602",
+   "verdict": "true",
+   "line": "The book of 1888–89 says the bird was discovered in February 1880, on the Lower Uruguay.",
+   "key_sha256": "699e79b7a86779ce7f613caf6c2213fa8a9f9b855a07b4b311d833d86828383b",
+   "note": "\"discovered by Mr. Barrows in February 1880, on the Lower Uruguay\" matches the line.",
+   "rests_on": [
+    "disc1"
+   ]
+  },
+  {
+   "bird": "Sporophila palustris",
+   "fact": "ff1",
+   "kind": "say",
+   "round": "602",
+   "verdict": "true",
+   "line": "The book of 1888–89 makes a guess: this may be the “Chipiu pardo y canela”, a bird that Azara wrote of and nobody had identified. The book calls that just possible.",
+   "key_sha256": "b07b4e6bc90a70b4a4a64111c813055ff34c859ab87eab1139969f4e7fff5e75",
+   "note": "\"It is just possible that Mr. Barrows's Finch may be Azara's unidentified Chipiu pardo y canela\": the guess, its hedge and \"unidentified\" are all kept.",
+   "rests_on": [
+    "voice2"
+   ]
+  },
+  {
+   "bird": "Sporophila palustris",
+   "fact": "nam1b",
+   "kind": "say",
+   "round": "602",
+   "verdict": "true",
+   "line": "The book of 1888–89 prints “Barrows” after the older name. Mr. Barrows, it says, discovered the bird.",
+   "key_sha256": "e53b26b53b1d5969de1d54d6a716bb2dc579afce7aab68fcdb72cc2b79064bc8",
+   "note": "The heading prints \"SPERMOPHILA PALUSTRIS, Barrows.\", and the book says the Finch \"was discovered by Mr. Barrows\".",
+   "rests_on": [
+    "H:s",
+    "disc1"
+   ]
+  },
+  {
+   "bird": "Sporophila palustris",
+   "fact": "nf-span",
+   "kind": "none",
+   "round": "602",
+   "verdict": "true",
+   "line": "Looked for, and not found: a wingspan. Read for it: Wikipedia, “Marsh seedeater”, the revision of 6 October 2026: nothing in it gives one. Wikidata, item Q2669208, revision 2572602088: no wingspan. Sclater and Hudson, 1888–89, vol. 1, p. 45: the wing alone (“wing 2·18”).",
+   "key_sha256": "e20610a37648d69384431cfc5e65ee26de4fb9a7a90ff897ac2feab431f87ea2",
+   "note": "No wingspan stands in the article's sentences, box or caption. Wikidata has no P2050 statement. The book gives only \"wing 2·18\"."
+  },
+  {
+   "bird": "Sporophila palustris",
+   "fact": "note-2",
+   "kind": "note",
+   "round": "602",
+   "verdict": "true",
+   "line": "The fills are for a sentence of Wikipedia’s that names the four lands. The “Lower Uruguay” of the book of 1888–89, in the first line below, has no fill of its own. Where the bird breeds and where it goes afterwards is told in the lines below and not drawn.",
+   "key_sha256": "b9fc3519b4f9f4b260c01a21f057769f136a82f52b4abc371908cb27b6281bcb",
+   "note": "The map fills only Lives for the four lands of \"It is found […]\". Lower Uruguay, the breeding range and the migration are not filled separately, as the map line shows.",
+   "rests_on": [
+    "wp:lead/p1/s2",
+    "disc1",
+    "wp:Movement/p1/s2",
+    "wp:Movement/p1/s1",
+    "wp:Movement/p1/s3"
+   ]
+  },
+  {
+   "bird": "Sporophila palustris",
+   "fact": "label-1",
+   "kind": "label",
+   "round": "602",
+   "verdict": "true",
+   "line": "The song in the marsh",
+   "key_sha256": "e84a7941e798726e2c929a1b96c2e2a4ea8437dde4bcef4f5b60195e986f6778",
+   "note": "The part under the title gives the Wikipedia song sentence and the book's \"It inhabits the marshes … to pour out their delightful song\", so it claims nothing beyond them.",
+   "rests_on": [
+    "wp:Vocalization/p1/s1",
+    "wp:Description/p1/s2",
+    "H:s",
+    "voice1",
+    "voice1",
+    "voice1",
+    "song1",
+    "disc1"
+   ]
+  },
+  {
+   "bird": "Sporophila palustris",
+   "fact": "label-2",
+   "kind": "label",
+   "round": "602",
+   "verdict": "true",
+   "line": "A book of 1888–89, in inches:",
+   "key_sha256": "5e846130de6e7597cefac9646755c974de7f127a255b217336e00d2af217d30e",
+   "note": "It stands over \"total length 4·50 inches, wing 2·18, tail 1·70\" from the 1888–89 book, which gives them in inches.",
+   "rests_on": [
+    "size1"
+   ]
+  },
+  {
+   "bird": "Sporophila palustris",
+   "fact": "label-5",
+   "kind": "label",
+   "round": "602",
+   "verdict": "true",
+   "line": "Size and look",
+   "key_sha256": "4e38b2188ed3948bf33bc1e0a0d709da5a12bad65441a4144da2f1e0cca14f0a",
+   "note": "The title \"Size and look\" stands over the length (about 10.5–11.5 cm; 4·50 inches), the weights (9 g, 7.5 g) and the plumbage descriptions of male, female and young. All of these are size or look, so the title claims nothing beyond them.",
+   "rests_on": [
+    "wp:Description/p1/s1",
+    "size1",
+    "wp:Description/p1/s1",
+    "wp:Description/p1/s1",
+    "wp:Description/p1/s5",
+    "wp:Description/p1/s6",
+    "wp:Description/p1/s7",
+    "wp:Description/p1/s8",
+    "wp:Description/p1/s9",
+    "wp:Description/p1/s10",
+    "wp:Description/p1/s12",
+    "wp:Description/p1/s15",
+    "size1",
+    "female1",
+    "female1"
+   ]
+  },
+  {
+   "bird": "Sporophila palustris",
+   "fact": "lead1",
+   "kind": "say",
+   "round": "605",
+   "verdict": "true",
+   "line": "The Marsh Seedeater sings a sweet, tuneful, pleasant song: mostly sweet whistles sliding down, with a note of its own that climbs before it falls.",
+   "key_sha256": "f7db0bcd78a53ff4bc1542ee425943f6a9744fd25ae45ffd1538f01a885ee0c5",
+   "note": "The ground says the song is \"sweet […]\". The line keeps the hedge \"largely\" as \"mostly\".",
+   "rests_on": [
+    "wp:Vocalization/p1/s1"
+   ]
+  },
+  {
+   "bird": "Sporophila palustris",
+   "fact": "lead3",
+   "kind": "say",
+   "round": "605",
+   "verdict": "true",
+   "line": "The same book finds the song like the Black-headed Goldfinch’s in character. But Mr. Barrows says it has a variety and sweetness far beyond that bird’s powers.",
+   "key_sha256": "6c6c7f80b86227bcdcee3114f373746ba4f37a4693dc9fed7e9f8480906a97b6",
+   "note": "The book (Sclater and Hudson, 1888–89) says \"In character this resembles that of the Black-headed Goldfinch; but has, Mr. Barrows says, a variety and sweetness far beyond the powers of that bird.\" The line follows it closely.",
+   "rests_on": [
+    "voice1",
+    "song1"
+   ]
+  },
+  {
+   "bird": "Sporophila palustris",
+   "fact": "look1",
+   "kind": "say",
+   "round": "605",
+   "verdict": "true",
+   "line": "A grown male is grey on cap, nape and back; the rest of his head, his throat and his breast are white. His rump and the rest of his underside are dark brown to cinnamon, his tail and wings blackish.",
+   "key_sha256": "23b9228080e61909cd421212016d175eaf064c9ae97418a96c2e68e336cde4f6",
+   "note": "The grounds give a plumbeous gray crown, nape and back, the rest of the head white, throat and breast white, rump and the rest of the underparts dark brown […], and tail and wings blackish. The line only leaves out details.",
+   "rests_on": [
+    "wp:Description/p1/s5",
+    "wp:Description/p1/s6",
+    "wp:Description/p1/s7",
+    "wp:Description/p1/s8",
+    "wp:Description/p1/s9"
+   ]
+  },
+  {
+   "bird": "Sporophila palustris",
+   "fact": "eggs1b",
+   "kind": "say",
+   "round": "605",
+   "verdict": "true",
+   "line": "Only the female sits on the eggs; both parents feed the chicks in the nest.",
+   "key_sha256": "ff07c8a9c3df173b3ca24ccc4628defa738e76709f3866c0a02b4b368833a236",
+   "note": "\"The female alone […].\"",
+   "rests_on": [
+    "wp:Breeding/p1/s7"
+   ]
+  },
+  {
+   "bird": "Sporophila palustris",
+   "fact": "beh2",
+   "kind": "say",
+   "round": "605",
+   "verdict": "true",
+   "line": "Its usual call is one sweet whistle that slides down; it makes a second kind of call as well.",
+   "key_sha256": "0afb5a03ab88bfec9253419eb73955ecc6d7efa2fe395979e6f8ae343c7cbfe0",
+   "note": "\"Its usual call […].\" The line names the second call only vaguely, which is an omission and not a fault.",
+   "rests_on": [
+    "wp:Vocalization/p1/s2"
+   ]
+  },
+  {
+   "bird": "Sporophila palustris",
+   "fact": "which",
+   "kind": "say",
+   "round": "605",
+   "verdict": "true",
+   "line": "Each of the four lands is filled whole. Another sentence gives only a part of each: the far north of Argentina’s Buenos Aires province, the far east of Uruguay, the east of Paraguay, and the south of Brazil up to central Bahia and southern Mato Grosso.",
+   "key_sha256": "98969589b59b1153245e9fda5d49bbb3e46c0e0e2dc11a92f947d5f8b1aac671",
+   "note": "The map fills Argentina, Brazil, Paraguay […] under Lives, from \"It is found […]\". The other sentence names only parts: extreme northern Buenos […], extreme eastern Uruguay, eastern Paraguay, and […].",
+   "rests_on": [
+    "wp:lead/p1/s2",
+    "wp:Distribution_and_habitat/p1/s1"
+   ]
+  },
+  {
+   "bird": "Sporophila palustris",
+   "fact": "rng3",
+   "kind": "say",
+   "round": "605",
+   "verdict": "true",
+   "line": "It is a migrant, and nearly a complete one. Once breeding is over, most birds travel on a broad front to the south-central part of Brazil.",
+   "key_sha256": "3d5fc96f42320bed2aadfc80ccd575a6479d8448361339d6684f49c5b265e33c",
+   "note": "The grounds say it is \"a nearly […]\" and that \"after the breeding […]\". The line keeps both \"nearly\" and \"most\".",
+   "rests_on": [
+    "wp:Movement/p1/s1",
+    "wp:Movement/p1/s3"
+   ]
+  },
+  {
+   "bird": "Sporophila palustris",
+   "fact": "con2",
+   "kind": "say",
+   "round": "605",
+   "verdict": "true",
+   "line": "Heavy trapping has wiped it out in parts of Argentina. Its habitat is still being lost and spoiled: by overgrazing, farming, tree planting, mining and fire.",
+   "key_sha256": "ed3165cc7c6c9e10ef4a16eb18c4e8a8ebb3e7424d7383b6ffaac366f1f202e9",
+   "note": "\"Heavy trapping pressure […].\"",
+   "rests_on": [
+    "wp:Status/p1/s3"
+   ]
+  },
+  {
+   "bird": "Sporophila palustris",
+   "fact": "con3",
+   "kind": "say",
+   "round": "605",
+   "verdict": "true",
+   "line": "The main threat is plantations of pine and eucalypt, trees from elsewhere, which take the place of the native grassland. Some marshes, and grasslands that flood in season, have become rice fields.",
+   "key_sha256": "4bb5aa828d4ce03f374750db08c0fb3eaeee1305d724bc098d1960690c1dd0bd",
+   "note": "The ground speaks of \"the main threat […]... with exotic pine... and eucalypt... plantations\" and says \"some seasonally flooded […]\". The line keeps \"some\" and leaves out the places named.",
+   "rests_on": [
+    "wp:Status/p1/s4"
+   ]
+  },
+  {
+   "bird": "Sporophila palustris",
+   "fact": "ff1",
+   "kind": "say",
+   "round": "605",
+   "verdict": "true",
+   "line": "The book of 1888–89 guesses that this may be Azara’s “Chipiu pardo y canela”, a bird nobody had identified. Just possible, it says.",
+   "key_sha256": "c9a0cfe9c5f7f79742840c95e99a5688dcd4a315fd1134dce2f0d8fe10132c13",
+   "note": "The book (1888–89) says \"It is just possible that Mr. Barrows's Finch may be Azara's unidentified Chipiu pardo y canela\". The line keeps both the hedge and the word \"unidentified\".",
+   "rests_on": [
+    "voice2"
+   ]
+  },
+  {
+   "bird": "Sporophila palustris",
+   "fact": "ff1b",
+   "kind": "say",
+   "round": "605",
+   "verdict": "true",
+   "line": "Azara’s bird lived in the thick reed-beds of Paraguay’s marshes and sang, he says, better than the Goldfinch or the Canary.",
+   "key_sha256": "371ccfe0dad1454c64ae7949c08080ab77de08dab040d1baf997147fd31d9486",
+   "note": "The book says Azara's Chipiu lives \"in the dense reed-beds of the Paraguayan marshes\" and is \"superior to the Goldfinch or Canary, Azara says\". The line speaks only of Azara's bird, so the hedge \"just possible\" about whether it is Barrows's Finch is not lost.",
+   "rests_on": [
+    "voice2"
+   ]
+  },
+  {
+   "bird": "Sporophila palustris",
+   "fact": "ff3b",
+   "kind": "say",
+   "round": "605",
+   "verdict": "true",
+   "line": "The year after, classifications began to merge it into the Marsh Seedeater.",
+   "key_sha256": "c3fb938f4b1aade25f4312406853a908d7c55a3b9550f132c832bb97df2138db",
+   "note": "The grounds say \"the next year […]\", the year after the 2008 study. \"Classifications\" is a plainer word for \"taxonomic systems\".",
+   "rests_on": [
+    "wp:Taxonomy_and_systematics/p2/s3",
+    "wp:Taxonomy_and_systematics/p2/s4"
+   ]
+  },
+  {
+   "bird": "Sporophila palustris",
+   "fact": "note-2",
+   "kind": "note",
+   "round": "605",
+   "verdict": "true",
+   "line": "The fills are for a sentence of Wikipedia’s. The “Lower Uruguay” of the book of 1888–89 (first line below) has no fill of its own. The breeding places and the journeys told below are not drawn.",
+   "key_sha256": "df82866b29bea357f6c228ddd30237269ff1150ab1f58834af6fa6a4e3e4736b",
+   "note": "The map fills only \"Lives: Argentina, Brazil, Paraguay, Uruguay\", from the sentence \"It is found […].\" The book's \"Lower Uruguay\" has no separate fill, and the breeding places and migration are not drawn.",
+   "rests_on": [
+    "wp:lead/p1/s2",
+    "disc1",
+    "wp:Movement/p1/s2",
+    "wp:Movement/p1/s1",
+    "wp:Movement/p1/s3"
+   ]
+  },
+  {
+   "bird": "Sporophila palustris",
+   "fact": "label-1",
+   "kind": "label",
+   "round": "605",
+   "verdict": "true",
+   "line": "The song in the marsh",
+   "key_sha256": "c9ef07ea5a4b2cc388029775f615ee6973efbb70c185ebb78cf3ae4efdbe6cbb",
+   "note": "What stands under the title is the song (\"sweet, melodious, and pleasant\") and the book's \"It inhabits the marshes ... to pour out their delightful song\". The title claims nothing beyond these.",
+   "rests_on": [
+    "wp:Vocalization/p1/s1",
+    "wp:Description/p1/s2",
+    "H:s",
+    "voice1",
+    "voice1",
+    "voice1",
+    "song1"
+   ]
+  },
+  {
+   "bird": "Sporophila palustris",
+   "fact": "label-5",
+   "kind": "label",
+   "round": "605",
+   "verdict": "true",
+   "line": "Size and look",
+   "key_sha256": "c5e0c35bb87c070f322f0d043cc8c79b9d8f1eda5384e211eb4ff1405a170a89",
+   "note": "Under the title stand the lengths (\"about 10.5 to […]\", \"total length 4·50 inches\"), the weights (9 g, 7.5 g) and the plumbage of males, females and juveniles. All of these are size and look.",
+   "rests_on": [
+    "wp:Description/p1/s1",
+    "size1",
+    "wp:Description/p1/s1",
+    "wp:Description/p1/s1",
+    "wp:Description/p1/s5",
+    "wp:Description/p1/s6",
+    "wp:Description/p1/s7",
+    "wp:Description/p1/s8",
+    "wp:Description/p1/s9",
+    "wp:Description/p1/s10",
+    "wp:Description/p1/s12",
+    "wp:Description/p1/s15",
+    "size1",
+    "female1",
+    "female1"
+   ]
+  },
+  {
+   "bird": "Sporophila palustris",
+   "fact": "label-7",
+   "kind": "label",
+   "round": "605",
+   "verdict": "true",
+   "line": "Behaviour and voice",
+   "key_sha256": "f13f0dca0c7801de07fe8e81f76dd1cae40bc45f28913a88d5a8dd111b81f116",
+   "note": "Under the title stand the foraging (\"forages in pairs […] the calls (\"a sweet descending whistle\", \"tslit call\"). These are behaviour and voice.",
+   "rests_on": [
+    "wp:Feeding/p1/s3",
+    "wp:Vocalization/p1/s2"
+   ]
+  }
+ ]
+}

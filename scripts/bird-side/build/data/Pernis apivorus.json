@@ -1,0 +1,1070 @@
+{
+ "schema": "bird-side/1",
+ "scientific": "Pernis apivorus",
+ "common": "European Honey Buzzard",
+ "card": {
+  "id": 120,
+  "common": "European Honey Buzzard",
+  "set": "european",
+  "points": 4.0,
+  "wingspan_cm": 134,
+  "egg_limit": 1.0,
+  "nest": "platform",
+  "habitats": [
+   "forest"
+  ],
+  "food": {
+   "invertebrate": 1,
+   "wild": 1
+  },
+  "food_or": false,
+  "food_alt": false,
+  "continents": [
+   "Europe",
+   "Asia",
+   "Africa"
+  ],
+  "fact_line": "This species possesses long toes and claws to rake and excavate wasp nests.",
+  "power": "Reset the birdfeeder. If you do, gain all [invertebrate] in the birdfeeder after resetting.",
+  "color": "teal",
+  "predator": false,
+  "from": "the site’s repository (github.com/navarog/wingsearch), src/assets/data/master.json at commit a9ccdc7 of its master branch (4 Dec 2026, 18:32 UTC)"
+ },
+ "names": [],
+ "headings": [
+  {
+   "id": "s",
+   "volume": "saunders1899",
+   "leaf": 559,
+   "page": "339",
+   "lines": [
+    [
+     559,
+     2
+    ],
+    [
+     559,
+     3
+    ]
+   ],
+   "parts": [
+    {
+     "leaf": 559,
+     "page": "339",
+     "text_layer": "THE HONEY-BUZZARD. Pernis APivoRUS (Linnceus).",
+     "text": "THE HONEY-BUZZARD. Pérnis apívorus (Linnæus).",
+     "differences": [
+      {
+       "text_layer": "Pernis APivoRUS (Linnceus)",
+       "scan": "Pérnis apívorus (Linnæus)"
+      }
+     ]
+    }
+   ],
+   "level": "species",
+   "speaks_of": "“The Honey-Buzzard”, Pernis apivorus (Linnæus)",
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n558/mode/1up",
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  }
+ ],
+ "items": [
+  {
+   "id": "food1",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 559,
+   "page": "339",
+   "lines": [
+    [
+     559,
+     4
+    ],
+    [
+     559,
+     8
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 559,
+     "page": "339",
+     "text_layer": "The Honey-Buzzard is an annual summer-visitor to those wooded districts of Europe which lie between 43° N. lat. and the Arctic circle, and a limited number pass as far west as Great Britain in May and June; while the fact that some nested with us has been known since the days of Willughby.",
+     "text": "The Honey-Buzzard is an annual summer-visitor to those wooded districts of Europe which lie between 43° N. lat. and the Arctic circle, and a limited number pass as far west as Great Britain in May and June; while the fact that some nested with us has been known since the days of Willughby.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n558/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n558/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "range1",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 559,
+   "page": "339",
+   "lines": [
+    [
+     559,
+     8
+    ],
+    [
+     559,
+     11
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 559,
+     "page": "339",
+     "text_layer": "On the return-passage in autumn, examples, mostly young, have been obtained in England up to the latter part of November, as well as on the east coast of Scotland.",
+     "text": "On the return-passage in autumn, examples, mostly young, have been obtained in England up to the latter part of November, as well as on the east coast of Scotland.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n558/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n558/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "nest1",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 559,
+   "page": "339",
+   "lines": [
+    [
+     559,
+     11
+    ],
+    [
+     559,
+     14
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 559,
+     "page": "339",
+     "text_layer": "To V\\'ales this species rarely wanders, but it has bred several times as far west as Herefordshire, and its nests have been found at intervals in various counties, from Hampshire up to Aberdeenshire and East Ross-shire.",
+     "text": "To Wales this species rarely wanders, but it has bred several times as far west as Herefordshire, and its nests have been found at intervals in various counties, from Hampshire up to Aberdeenshire and East Ross-shire.",
+     "differences": [
+      {
+       "text_layer": "V\\'ales",
+       "scan": "Wales"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n558/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n558/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "nest2",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 559,
+   "page": "339",
+   "lines": [
+    [
+     559,
+     14
+    ],
+    [
+     559,
+     18
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 559,
+     "page": "339",
+     "text_layer": "About i860 it became known that several pairs annually resorted to the New Forest; ^5 soon became the standard price which collectors of ' British ' specimens were willing to pay for a couple of well-marked eggs; and nearly ^40 were given for a pair of old birds with their nestlings.",
+     "text": "About 1860 it became known that several pairs annually resorted to the New Forest; £5 soon became the standard price which collectors of ‘British’ specimens were willing to pay for a couple of well-marked eggs; and nearly £40 were given for a pair of old birds with their nestlings.",
+     "differences": [
+      {
+       "text_layer": "i860",
+       "scan": "1860"
+      },
+      {
+       "text_layer": "^5",
+       "scan": "£5"
+      },
+      {
+       "text_layer": "' British '",
+       "scan": "‘British’"
+      },
+      {
+       "text_layer": "^40",
+       "scan": "£40"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n558/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n558/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 4 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "range3",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 559,
+   "page": "339",
+   "lines": [
+    [
+     559,
+     18
+    ],
+    [
+     560,
+     2
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 559,
+     "page": "339",
+     "text_layer": "By about 1870 most of the birds had been killed; and it is with difficulty that the few which still visit us are preserved. In the Shetlands the",
+     "text": "By about 1870 most of the birds had been killed; and it is with difficulty that the few which still visit us are preserved. In the Shetlands the",
+     "differences": []
+    },
+    {
+     "leaf": 560,
+     "page": "340",
+     "text_layer": "Hoiiey-Buzzard has occurred several times on migration, and probably in the Orkneys.",
+     "text": "Honey-Buzzard has occurred several times on migration, and probably in the Orkneys.",
+     "differences": [
+      {
+       "text_layer": "Hoiiey-Buzzard",
+       "scan": "Honey-Buzzard"
+      }
+     ],
+     "joins": "continues"
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n558/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n558/mode/1up",
+    "https://archive.org/details/illustratedmanua00saun/page/n559/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "range2",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 560,
+   "page": "340",
+   "lines": [
+    [
+     560,
+     2
+    ],
+    [
+     560,
+     2
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 560,
+     "page": "340",
+     "text_layer": "To Ireland it is a rare visitor, chiefly in autumn.",
+     "text": "To Ireland it is a rare visitor, chiefly in autumn.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n559/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n559/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "food2",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 560,
+   "page": "340",
+   "lines": [
+    [
+     560,
+     3
+    ],
+    [
+     560,
+     5
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 560,
+     "page": "340",
+     "text_layer": "In Norway the Honey-Buzzard does not breed above the southeastern districts; but in Sweden, Finland and Russia it extends up to, and even a little beyond, the Arctic circle.",
+     "text": "In Norway the Honey-Buzzard does not breed above the south-eastern districts; but in Sweden, Finland and Russia it extends up to, and even a little beyond, the Arctic circle.",
+     "differences": [
+      {
+       "text_layer": "southeastern",
+       "scan": "south-eastern"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n559/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n559/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "range4",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 560,
+   "page": "340",
+   "lines": [
+    [
+     560,
+     5
+    ],
+    [
+     560,
+     6
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 560,
+     "page": "340",
+     "text_layer": "Large numbers pass over Heligoland.",
+     "text": "Large numbers pass over Heligoland.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n559/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n559/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "habitat1",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 560,
+   "page": "340",
+   "lines": [
+    [
+     560,
+     6
+    ],
+    [
+     560,
+     10
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 560,
+     "page": "340",
+     "text_layer": "Southward, this species is distributed throughout Europe during the summer, to Bulgaria, Italy as far as the Adriatic, the Pyrenees, and the mountain forests of Northern Spain; but in the rest of the Peninsula, and, in fact, throughout the Mediterranean basin, it is principally known on passage.",
+     "text": "Southward, this species is distributed throughout Europe during the summer, to Bulgaria, Italy as far as the Adriatic, the Pyrenees, and the mountain forests of Northern Spain; but in the rest of the Peninsula, and, in fact, throughout the Mediterranean basin, it is principally known on passage.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n559/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n559/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "habits1",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 560,
+   "page": "340",
+   "lines": [
+    [
+     560,
+     10
+    ],
+    [
+     560,
+     14
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 560,
+     "page": "340",
+     "text_layer": "Vast flocks have been observed traversing the Straits of Gibraltar from Morocco early in [May and repassing in September; while the species is a regular migrant in Tunisia, less frequent in Egypt, passes by Sinai, and crosses the Bosphorus to and from Asia Minor.",
+     "text": "Vast flocks have been observed traversing the Straits of Gibraltar from Morocco early in May and repassing in September; while the species is a regular migrant in Tunisia, less frequent in Egypt, passes by Sinai, and crosses the Bosphorus to and from Asia Minor.",
+     "differences": [
+      {
+       "text_layer": "[May",
+       "scan": "May"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n559/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n559/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "range5",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 560,
+   "page": "340",
+   "lines": [
+    [
+     560,
+     14
+    ],
+    [
+     560,
+     16
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 560,
+     "page": "340",
+     "text_layer": "Eastward it can be traced through Turkestan to Eastern Siberia, where it becomes rare, as it is also in China and Japan.",
+     "text": "Eastward it can be traced through Turkestan to Eastern Siberia, where it becomes rare, as it is also in China and Japan.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n559/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n559/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "food4",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 560,
+   "page": "340",
+   "lines": [
+    [
+     560,
+     18
+    ],
+    [
+     560,
+     18
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 560,
+     "page": "340",
+     "text_layer": "Our Honey-Buzzard visits South Africa and Madagascar in winter.",
+     "text": "Our Honey-Buzzard visits South Africa and Madagascar in winter.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n559/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n559/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "nest3",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 560,
+   "page": "340",
+   "lines": [
+    [
+     560,
+     19
+    ],
+    [
+     560,
+     22
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 560,
+     "page": "340",
+     "text_layer": "The nest, usually placed upon the remains of the former abode of some other large bird, and often in the main fork of an oak or a beech, is well lined — and sometimes sheltered — with fresh twigs and leaves of the latter.",
+     "text": "The nest, usually placed upon the remains of the former abode of some other large bird, and often in the main fork of an oak or a beech, is well lined—and sometimes sheltered—with fresh twigs and leaves of the latter.",
+     "differences": [
+      {
+       "text_layer": "lined — and sometimes sheltered — with",
+       "scan": "lined—and sometimes sheltered—with"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n559/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n559/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "nest4",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 560,
+   "page": "340",
+   "lines": [
+    [
+     560,
+     22
+    ],
+    [
+     560,
+     25
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 560,
+     "page": "340",
+     "text_layer": "The round and glossy eggs, generally 2, sometimes 3, and exceptionally 4 in number, are laid in June, and are creamy-white, blotched and often deeply suffused with rich brown or red: measurements i'9 by 17 in.",
+     "text": "The round and glossy eggs, generally 2, sometimes 3, and exceptionally 4 in number, are laid in June, and are creamy-white, blotched and often deeply suffused with rich brown or red: measurements 1·9 by 1·7 in.",
+     "differences": [
+      {
+       "text_layer": "i'9 by 17 in",
+       "scan": "1·9 by 1·7 in"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n559/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n559/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "food5",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 560,
+   "page": "340",
+   "lines": [
+    [
+     560,
+     26
+    ],
+    [
+     560,
+     29
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 560,
+     "page": "340",
+     "text_layer": "Wasps, wild bees and their larvae form the principal food of this species in summer, but other insects are also eaten, as are, occasionally, birds, mice and other small mammals, slugs, worms and caterpillars.",
+     "text": "Wasps, wild bees and their larvæ form the principal food of this species in summer, but other insects are also eaten, as are, occasionally, birds, mice and other small mammals, slugs, worms and caterpillars.",
+     "differences": [
+      {
+       "text_layer": "larvae",
+       "scan": "larvæ"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n559/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n559/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "voice1",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 560,
+   "page": "340",
+   "lines": [
+    [
+     560,
+     33
+    ],
+    [
+     560,
+     34
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 560,
+     "page": "340",
+     "text_layer": "The cry, seldom uttered except by the young, is a shrill kee.",
+     "text": "The cry, seldom uttered except by the young, is a shrill kee.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n559/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n559/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "size2",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 560,
+   "page": "340",
+   "lines": [
+    [
+     560,
+     35
+    ],
+    [
+     560,
+     38
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 560,
+     "page": "340",
+     "text_layer": "The adult male has the head ashy-grey; upper parts brown; three or four distinct blackish bars on the tail; under parts white, barred and spotted with brown on the breast. The female is slightly larger, and the grey on the head is usually limited to the lores.",
+     "text": "The adult male has the head ashy-grey; upper parts brown; three or four distinct blackish bars on the tail; under parts white, barred and spotted with brown on the breast. The female is slightly larger, and the grey on the head is usually limited to the lores.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n559/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n559/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "size1",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 560,
+   "page": "340",
+   "lines": [
+    [
+     560,
+     38
+    ],
+    [
+     560,
+     39
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 560,
+     "page": "340",
+     "text_layer": "Length from 22 to 25 in., wing 17-18 in.",
+     "text": "Length from 22 to 25 in., wing 17–18 in.",
+     "differences": [
+      {
+       "text_layer": "17-18",
+       "scan": "17–18"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n559/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n559/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "number2",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 560,
+   "page": "340",
+   "lines": [
+    [
+     560,
+     38
+    ],
+    [
+     560,
+     39
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 560,
+     "page": "340",
+     "text_layer": "Length from 22 to 25 in.",
+     "text": "Length from 22 to 25 in.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n559/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n559/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": true
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "number1",
+   "kind": "number",
+   "volume": "saunders1899",
+   "leaf": 560,
+   "page": "340",
+   "lines": [
+    [
+     560,
+     39
+    ],
+    [
+     560,
+     39
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 560,
+     "page": "340",
+     "text_layer": "wing 17-18 in.",
+     "text": "wing 17–18 in.",
+     "differences": [
+      {
+       "text_layer": "17-18",
+       "scan": "17–18"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n559/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n559/mode/1up"
+   ],
+   "label": "Wing",
+   "value": "17–18",
+   "unit": "inches",
+   "conversion": {
+    "unit": "cm",
+    "factor": 2.54,
+    "decimals": 1,
+    "value": "43.2–45.7",
+    "how": "1 inch = 2.54 cm"
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "size3",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 560,
+   "page": "340",
+   "lines": [
+    [
+     560,
+     39
+    ],
+    [
+     560,
+     42
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 560,
+     "page": "340",
+     "text_layer": "The young bird has a whitish head and pale edges to the upper feathers; the under parts being white streaked with brown: a dark brown form, however, occurs, while varieties are not rare.",
+     "text": "The young bird has a whitish head and pale edges to the upper feathers; the under parts being white streaked with brown: a dark brown form, however, occurs, while varieties are not rare.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n559/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n559/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  }
+ ],
+ "page": {
+  "new_layout": {
+   "all": {
+    "items": [
+     "food1",
+     "range1",
+     "nest1",
+     "nest2",
+     "range3",
+     "range2",
+     "food2",
+     "range4",
+     "habitat1",
+     "habits1",
+     "range5",
+     "food4",
+     "nest3",
+     "nest4",
+     "food5",
+     "voice1",
+     "size2",
+     "size1",
+     "number2",
+     "number1",
+     "size3"
+    ]
+   }
+  }
+ },
+ "left_out": [],
+ "dropped": [
+  {
+   "item": "food3",
+   "leaf": 560,
+   "parts": [
+    [
+     "In the Indian",
+     "P. ptilorhyiichiis."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept: a sentence that is only about another species, the Crested Honey-Buzzard of the Indian region"
+  },
+  {
+   "item": "food6",
+   "leaf": 560,
+   "parts": [
+    [
+     "Owing to the",
+     "during migration."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept: that the bird is not conspicuous among the leaves is a detail a page does not need; its migration and its flocks stand in the passages kept"
+  }
+ ],
+ "uses": [
+  "food1",
+  "range1",
+  "nest1",
+  "nest2",
+  "range3",
+  "range2",
+  "food2",
+  "range4",
+  "habitat1",
+  "habits1",
+  "range5",
+  "food4",
+  "nest3",
+  "nest4",
+  "food5",
+  "voice1",
+  "size2",
+  "size1",
+  "number2",
+  "number1",
+  "size3"
+ ]
+}

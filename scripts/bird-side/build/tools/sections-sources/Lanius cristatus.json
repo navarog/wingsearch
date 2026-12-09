@@ -1,0 +1,26 @@
+{
+ "bird": "Lanius cristatus",
+ "files": {
+  "sections/wikipedia/Brown_shrike.html": {
+   "url": "https://en.wikipedia.org/wiki/Brown_shrike",
+   "fetched": "2026-12-07T12:41:42Z",
+   "bytes": 245352,
+   "sha256": "05b34e010cf13aa7d86b952e8bf4bcb33ee7aed7937285cb46788b820fca54a4",
+   "licence": "CC BY-SA 4.0"
+  },
+  "sections/wikidata/Q790616.json": {
+   "url": "https://www.wikidata.org/wiki/Special:EntityData/Q790616.json",
+   "fetched": "2026-12-05T05:22:56Z",
+   "bytes": 168078,
+   "sha256": "fb176a910992d099b432131bb169cc30628fa76bf206e18ff59445b78d7872ad",
+   "licence": "CC0 1.0"
+  },
+  "sections/wikidata/Q790616.html": {
+   "url": "https://www.wikidata.org/wiki/Q790616",
+   "fetched": "2026-12-07T12:42:19Z",
+   "bytes": 596922,
+   "sha256": "e11e21f522127e0dc56937645f44471a1ba59d645aad3e6997c1da1655646047",
+   "licence": "CC0 1.0"
+  }
+ }
+}

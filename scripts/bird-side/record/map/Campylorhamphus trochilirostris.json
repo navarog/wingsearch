@@ -1,0 +1,69 @@
+{
+ "bird": "Campylorhamphus trochilirostris",
+ "fills": [
+  {
+   "area": "PAN",
+   "kind": "lives",
+   "words": "Argentina, Bolivia, Brazil, Colombia, Ecuador, Panama, Paraguay, Peru, and Venezuela",
+   "fact": "mapw1",
+   "source": "wikipedia"
+  },
+  {
+   "area": "VEN",
+   "kind": "lives",
+   "words": "Argentina, Bolivia, Brazil, Colombia, Ecuador, Panama, Paraguay, Peru, and Venezuela",
+   "fact": "mapw1",
+   "source": "wikipedia"
+  },
+  {
+   "area": "COL",
+   "kind": "lives",
+   "words": "Argentina, Bolivia, Brazil, Colombia, Ecuador, Panama, Paraguay, Peru, and Venezuela",
+   "fact": "mapw1",
+   "source": "wikipedia"
+  },
+  {
+   "area": "ECU",
+   "kind": "lives",
+   "words": "Argentina, Bolivia, Brazil, Colombia, Ecuador, Panama, Paraguay, Peru, and Venezuela",
+   "fact": "mapw1",
+   "source": "wikipedia"
+  },
+  {
+   "area": "PER",
+   "kind": "lives",
+   "words": "Argentina, Bolivia, Brazil, Colombia, Ecuador, Panama, Paraguay, Peru, and Venezuela",
+   "fact": "mapw1",
+   "source": "wikipedia"
+  },
+  {
+   "area": "BRA",
+   "kind": "lives",
+   "words": "Argentina, Bolivia, Brazil, Colombia, Ecuador, Panama, Paraguay, Peru, and Venezuela",
+   "fact": "mapw1",
+   "source": "wikipedia"
+  },
+  {
+   "area": "BOL",
+   "kind": "lives",
+   "words": "Argentina, Bolivia, Brazil, Colombia, Ecuador, Panama, Paraguay, Peru, and Venezuela",
+   "fact": "mapw1",
+   "source": "wikipedia"
+  },
+  {
+   "area": "PRY",
+   "kind": "lives",
+   "words": "Argentina, Bolivia, Brazil, Colombia, Ecuador, Panama, Paraguay, Peru, and Venezuela",
+   "fact": "mapw1",
+   "source": "wikipedia"
+  },
+  {
+   "area": "ARG",
+   "kind": "lives",
+   "words": "Argentina, Bolivia, Brazil, Colombia, Ecuador, Panama, Paraguay, Peru, and Venezuela",
+   "fact": "mapw1",
+   "source": "wikipedia"
+  }
+ ],
+ "not_drawn": []
+}

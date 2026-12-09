@@ -1,0 +1,35 @@
+{
+ "bird": "Menura novaehollandiae",
+ "fills": [
+  {
+   "area": "AU-NSW",
+   "kind": "lives",
+   "words": "the great stronghold of the Lyre-bird is the colony of New South Wales",
+   "fact": "map1"
+  },
+  {
+   "area": "AU-VIC",
+   "kind": "lives",
+   "words": "southern Victoria",
+   "fact": "mapw1",
+   "source": "wikipedia"
+  }
+ ],
+ "not_drawn": [
+  {
+   "words": "strictly peculiar to Australia",
+   "why": "the book goes on at once to say that the bird is known only from one colony, New South Wales, and that colony is filled; the whole of Australia would be far more than the book says",
+   "fact": "nd1"
+  },
+  {
+   "words": "its range does not extend so far to the eastward as Moreton Bay",
+   "why": "a limit: the place the book says the range does not reach; and no area of the map’s set has that name",
+   "fact": "nd2"
+  },
+  {
+   "words": "neither have I been able to trace it to the westward of Port Philip on the southern coast",
+   "why": "a limit: the writer could not trace the bird beyond that place; and no area of the map’s set has that name",
+   "fact": "nd3"
+  }
+ ]
+}

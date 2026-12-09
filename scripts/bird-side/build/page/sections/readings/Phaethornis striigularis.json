@@ -1,0 +1,942 @@
+{
+ "about": "A second reader’s verdict on every line, note, title and name of a page in sections. Each reading is held to the very words read: “key_sha256” is the SHA-256 of the line, then “ ⟵ ”, then the words it rests on joined by “ ¦ ” (sections.reading_key); the generator makes those words anew from the pinned sources and looks the hash up. “rests_on” names where those words stand. The grounds themselves are not kept (they may be sentences of Wikipedia’s); a reader’s note is kept with any row of five words or more of such a sentence cut short. Written by tools/sections_readings.py.",
+ "readings": [
+  {
+   "bird": "Phaethornis striigularis",
+   "fact": "lead1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Small dark streaks mark this bird’s throat. They are often faint and hard to make out.",
+   "key_sha256": "e424d17624713e75689e638b4deb56f67650d373c48b84a38851d6d6449cf695",
+   "note": "The grounds say the throat has \"small dark streaks […]\", and the line keeps the hedge \"often\".",
+   "rests_on": [
+    "wp:Description_and_systematics/p1/s2"
+   ]
+  },
+  {
+   "bird": "Phaethornis striigularis",
+   "fact": "lead2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its name is the stripe-throated hermit. It belongs to the hummingbirds.",
+   "key_sha256": "a2a21130a2c95f09fb725336b0f13a38b18f46df826c553cef56385eb880aff2",
+   "note": "The grounds say \"The stripe-throated hermit ... is a species […]\".",
+   "rests_on": [
+    "wp:lead/p1/s1"
+   ]
+  },
+  {
+   "bird": "Phaethornis striigularis",
+   "fact": "lead2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Among the hermits it is one of the smaller species.",
+   "key_sha256": "b231a32f818d6cbc655a4a350942a1be0c7c828366ed56b9c07f0facb668c991",
+   "note": "The grounds say \"it is among […]\", and the line keeps \"one of\".",
+   "rests_on": [
+    "wp:Description_and_systematics/p1/s1"
+   ]
+  },
+  {
+   "bird": "Phaethornis striigularis",
+   "fact": "lead3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The throat itself, like the middle of the underparts, is a pale greyish brown.",
+   "key_sha256": "0b84af73b3f6285aea75bf9e94e0d3cb0cc13b2855dc6a2ccbdaac1ee290107c",
+   "note": "The grounds say \"the central underparts […]\".",
+   "rests_on": [
+    "wp:Description_and_systematics/p1/s2"
+   ]
+  },
+  {
+   "bird": "Phaethornis striigularis",
+   "fact": "len",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "How long: 9–10 cm",
+   "key_sha256": "6a9be06bfc678801b3ea81a58d1c46ebe9ef985afaf21b9e12ad3937d72ac162",
+   "note": "The sentence gives \"a total length […]\", which matches the number, the unit and the name.",
+   "rests_on": [
+    "wp:Description_and_systematics/p1/s1"
+   ]
+  },
+  {
+   "bird": "Phaethornis striigularis",
+   "fact": "weight",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "How heavy: 2–3 g",
+   "key_sha256": "e24bed9e8bbb80fa98e6e359dd309b4c9f2abfa3989ce3a24d397cfb6e1eb777",
+   "note": "The sentence gives \"a weight of […]\", which matches exactly.",
+   "rests_on": [
+    "wp:Description_and_systematics/p1/s1"
+   ]
+  },
+  {
+   "bird": "Phaethornis striigularis",
+   "fact": "look1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Green, dull but iridescent, covers its crown, nape, mantle and wing-coverts. Its rump is a pale rufous, and its flanks and belly are buff.",
+   "key_sha256": "11a5d22b80ac47af279a9f49445a1ee57a75a0ee91ce16ec832f79c8022b6240",
+   "note": "The grounds say \"wing-coverts, mantle […]\".",
+   "rests_on": [
+    "wp:Description_and_systematics/p1/s2"
+   ]
+  },
+  {
+   "bird": "Phaethornis striigularis",
+   "fact": "look1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its tail and its flight feathers are blackish. Which subspecies a bird belongs to decides the colour of its tail tip: anything from whitish to ochraceous.",
+   "key_sha256": "47af9906e2c68a338042221fac35b2469c26ea5aa3c8c03e781d6f8263478ebf",
+   "note": "The grounds say \"flight-feathers and […]\".",
+   "rests_on": [
+    "wp:Description_and_systematics/p1/s4"
+   ]
+  },
+  {
+   "bird": "Phaethornis striigularis",
+   "fact": "look2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "On its face is a blackish “bandit mask”, with a whitish-buff border above it and another below.",
+   "key_sha256": "5517a36131e61c2a9ff685a2d928a88053de9196a466ea17c6467ea3f7d544a1",
+   "note": "The grounds give a blackish \"bandit-mask\" bordered above by a […] a whitish-buff malar, and the line uses plainer words for these.",
+   "rests_on": [
+    "wp:Description_and_systematics/p1/s3"
+   ]
+  },
+  {
+   "bird": "Phaethornis striigularis",
+   "fact": "look2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Males and females look almost exactly alike. Young birds seem to have a back that is pale rufous all over.",
+   "key_sha256": "6fc9dc05ab1155a3525ed7802222b4040bb0be089e2213145a028045eb67bc54",
+   "note": "The grounds say \"The sexes are […]\" and \"Juveniles apparently have […]\". The line keeps both hedges, as \"almost\" and \"seem\".",
+   "rests_on": [
+    "wp:Description_and_systematics/p2/s1",
+    "wp:Description_and_systematics/p2/s2"
+   ]
+  },
+  {
+   "bird": "Phaethornis striigularis",
+   "fact": "look3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its bill is long and curves downward, as the bills of most other hermits do.",
+   "key_sha256": "155b578bb7a3c96733eb5f8db4e54ca60b158795abbcbb78288a3b6368d4b23a",
+   "note": "\"As in most […]\": the line keeps \"most\" and renders \"decurved\" plainly.",
+   "rests_on": [
+    "wp:Description_and_systematics/p1/s5"
+   ]
+  },
+  {
+   "bird": "Phaethornis striigularis",
+   "fact": "look3b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The bill is black, except that its lower mandible has a yellow half, the one at the base.",
+   "key_sha256": "d864d12356ecb067882c84042f13c501a8305d23292f6130c98b2edc3644beb1",
+   "note": "\"The basal half […]\": the line says the same.",
+   "rests_on": [
+    "wp:Description_and_systematics/p1/s6"
+   ]
+  },
+  {
+   "bird": "Phaethornis striigularis",
+   "fact": "hab1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It lives in wooded places of many kinds.",
+   "key_sha256": "ee42e62d766e4ece18fdb5cf028f2aa80b320f275aa8f7a59316f06a859033cd",
+   "note": "\"found in a […]\" carries \"wooded places of many kinds\".",
+   "rests_on": [
+    "wp:Distribution_and_ecology/p2/s1"
+   ]
+  },
+  {
+   "bird": "Phaethornis striigularis",
+   "fact": "hab1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Gardens, thickets, clearings, woodland and forest are examples.",
+   "key_sha256": "2bae52ea93fb67ec288d76eab54317168f561799eb996d915847ef1b9ed5d80a",
+   "note": "\"e.g. forest […]\": the line gives the same examples and presents them as examples.",
+   "rests_on": [
+    "wp:Distribution_and_ecology/p2/s1"
+   ]
+  },
+  {
+   "bird": "Phaethornis striigularis",
+   "fact": "hab2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Typically the region is a humid one. But locally the bird also lives in drier habitats that are deciduous, for example in Ecuador.",
+   "key_sha256": "ceae7f315bb03833410288406dc73b1b844be510d045c991fa0a235da1f7e6b4",
+   "note": "\"typically in humid […])\": the line keeps \"typically\", \"locally\" and the example.",
+   "rests_on": [
+    "wp:Distribution_and_ecology/p2/s1"
+   ]
+  },
+  {
+   "bird": "Phaethornis striigularis",
+   "fact": "hab3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Foothills and lowlands are where it mostly lives.",
+   "key_sha256": "d52fb7c79785b869317208711a2232d9b1c0b992b1c9feea954315ee2cdaca32",
+   "note": "\"Mainly found in […]\": \"mostly\" keeps the hedge \"mainly\".",
+   "rests_on": [
+    "wp:Distribution_and_ecology/p2/s2"
+   ]
+  },
+  {
+   "bird": "Phaethornis striigularis",
+   "fact": "hab3b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "As an exception it has been recorded as high as 1,800 m above sea level.",
+   "key_sha256": "19e47366da5dbb4fdeb8887d10ca7cf297904f0cabb8490d77837ca8739c45a8",
+   "note": "\"exceptionally been recorded […]\": the line keeps the exception, the figure and the unit.",
+   "rests_on": [
+    "wp:Distribution_and_ecology/p2/s2"
+   ]
+  },
+  {
+   "bird": "Phaethornis striigularis",
+   "fact": "food1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It feeds on nectar from flowers.",
+   "key_sha256": "b5c124692d0f8c5ef55daee8e53a39f81a3f5c626e92dbb328065bdedb7feda3",
+   "note": "\"feeds on flower-nectar\" is the same as \"feeds on nectar from flowers\".",
+   "rests_on": [
+    "wp:Distribution_and_ecology/p3/s1"
+   ]
+  },
+  {
+   "bird": "Phaethornis striigularis",
+   "fact": "food1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The way it gathers the nectar is known as trap-lining.",
+   "key_sha256": "401bf97c05a2070bd5396b0e2699bc80470f01fadcb849645f1f35b8988dd3ad",
+   "note": "\"flower-nectar taken […]\": the line names the same method.",
+   "rests_on": [
+    "wp:Distribution_and_ecology/p3/s1"
+   ]
+  },
+  {
+   "bird": "Phaethornis striigularis",
+   "fact": "food3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It usually looks for food fairly low down. Only now and then does it feed as high as the canopy.",
+   "key_sha256": "46fd3309600d8702308daa00d57c0f664fed64af4c8e13fd3a35a7ddf68ea495",
+   "note": "\"Typically this species […]\": \"usually\" and \"now and then\" keep both hedges.",
+   "rests_on": [
+    "wp:Distribution_and_ecology/p3/s3"
+   ]
+  },
+  {
+   "bird": "Phaethornis striigularis",
+   "fact": "clutch",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Eggs in a clutch: 2 eggs",
+   "key_sha256": "859b54e66d70b8b7a6df39fbbcb1efd0376e081b595e753970ab082badf976d6",
+   "note": "\"The two eggs\" carries a clutch of 2 eggs.",
+   "rests_on": [
+    "wp:Distribution_and_ecology/p4/s3"
+   ]
+  },
+  {
+   "bird": "Phaethornis striigularis",
+   "fact": "incub",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Days to hatching: 15–16 days",
+   "key_sha256": "e9060a6b707bdfe3a3205c23668d41f887d0ec04ea86d185a03581d24c484cc3",
+   "note": "\"hatch after 15 […]\" matches the figure, the span and the name of the figure.",
+   "rests_on": [
+    "wp:Distribution_and_ecology/p4/s3"
+   ]
+  },
+  {
+   "bird": "Phaethornis striigularis",
+   "fact": "nest1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Plant material is what the nest is built of. It has the shape of a little cup.",
+   "key_sha256": "425e5c23ef4e50c8ef9a52832c82b159e46d3470ce6e523e67768d115f165866",
+   "note": "\"a small cup ... consists of plant-material\" carries both sentences. Leaving out the spiderwebs and the dangling tail is no fault.",
+   "rests_on": [
+    "wp:Distribution_and_ecology/p4/s2"
+   ]
+  },
+  {
+   "bird": "Phaethornis striigularis",
+   "fact": "eggs1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The eggs are sat on by the female alone.",
+   "key_sha256": "9792949ee42d3788234c1513da80c45c99e710287376bdda770b5ca364e12ef6",
+   "note": "\"incubated entirely by […]\" carries \"sat on by the female alone\".",
+   "rests_on": [
+    "wp:Distribution_and_ecology/p4/s3"
+   ]
+  },
+  {
+   "bird": "Phaethornis striigularis",
+   "fact": "eggs1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The time of breeding differs from region to region. In Ecuador, for one, a fledgling that was still dependent was seen early in March.",
+   "key_sha256": "1acea46dae3d7964ebff49b072321dfcea8f1b874e48e8b467c646799595742a",
+   "note": "\"timing of breeding […]\" is restated faithfully, with its \"for example\" kept.",
+   "rests_on": [
+    "wp:Distribution_and_ecology/p4/s4"
+   ]
+  },
+  {
+   "bird": "Phaethornis striigularis",
+   "fact": "beh1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "For the most part it keeps to itself.",
+   "key_sha256": "61f26a2c61487cf245dfd7da6b906507c8aaf78c14ea92adf3089b83d310d3d3",
+   "note": "\"essentially solitary\" is fairly given as \"for the most part it keeps to itself\"; the hedge is kept.",
+   "rests_on": [
+    "wp:Distribution_and_ecology/p4/s1"
+   ]
+  },
+  {
+   "bird": "Phaethornis striigularis",
+   "fact": "beh1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Males, though, form leks and sing there, which is to attract the females.",
+   "key_sha256": "115f842ac06ceaca2856cc6056da6ca72e7127da61d4c1760379e318c7e96b81",
+   "note": "\"males form leks […]\" is restated faithfully.",
+   "rests_on": [
+    "wp:Distribution_and_ecology/p4/s1"
+   ]
+  },
+  {
+   "bird": "Phaethornis striigularis",
+   "fact": "song1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A male’s song is squeaky, high-pitched and monotonous.",
+   "key_sha256": "4a251bb82a7b11050a9fd5fe4bab511511f2106fe18da0475743c6c894ffe65a",
+   "note": "\"The male has […]\" carries all three words.",
+   "rests_on": [
+    "wp:Description_and_systematics/p3/s1"
+   ]
+  },
+  {
+   "bird": "Phaethornis striigularis",
+   "fact": "song1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "How exactly the song is built differs across the range of the species.",
+   "key_sha256": "0b297236563d68e87495661d7bc303ef413406e7f0656379f960e10c513f7828",
+   "note": "\"Its exact structure […]\", read with the song sentence, carries the line.",
+   "rests_on": [
+    "wp:Description_and_systematics/p3/s2",
+    "wp:Description_and_systematics/p3/s1"
+   ]
+  },
+  {
+   "bird": "Phaethornis striigularis",
+   "fact": "which",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Oaxaca, Veracruz, Guatemala, Honduras, Colombia, Ecuador and Venezuela are each filled whole, though the sentence names only a part of each. Quintana Roo is filled whole too: the sentence has the range in Mexico end eastward in the south of that state.",
+   "key_sha256": "f15803418a227c732ed76f0acf2dfc4f5c40afb3241925b4d9ebde6739b1c185",
+   "note": "The sentence names only parts of these lands: \"north-eastern Oaxaca\", \"southern Veracruz\", \"north-eastern Guatemala […]\", \"western Ecuador\" and \"north-eastern Venezuela\". It also has the Mexican range run \"east to southern […]\", and the map lists each of these as Lives, so the line describes the fill truly.",
+   "rests_on": [
+    "wp:Distribution_and_ecology/p1/s1"
+   ]
+  },
+  {
+   "bird": "Phaethornis striigularis",
+   "fact": "rng1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It is a bird of Central America and of the north-west of South America.",
+   "key_sha256": "574e4e9a58419f883924dcb57633a6f004058e8a2279abbc182d2ce033091304",
+   "note": "Grounds: \"a species of […].\"",
+   "rests_on": [
+    "wp:lead/p1/s1"
+   ]
+  },
+  {
+   "bird": "Phaethornis striigularis",
+   "fact": "rng1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "As far as anyone knows, it is in essence a bird that stays where it lives all year. Some local movements may happen, though.",
+   "key_sha256": "451004f1622facae518513830500691bbf8ae5e59af07a600fa6482fb43bbc41",
+   "note": "The line keeps the source's hedges: \"As far as […].\"",
+   "rests_on": [
+    "wp:Distribution_and_ecology/p1/s2"
+   ]
+  },
+  {
+   "bird": "Phaethornis striigularis",
+   "fact": "rng2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Panama, Costa Rica, Nicaragua and Belize all have it. So do the north and east of Honduras, the north-east of Guatemala and the south of Mexico.",
+   "key_sha256": "ec181c0371c4356624e24237e43b7135f54f9e2fa8de2f9ae93dad5a3c3491df",
+   "note": "Matches \"southern Mexico … Belize, north-eastern […].\"",
+   "rests_on": [
+    "wp:Distribution_and_ecology/p1/s1"
+   ]
+  },
+  {
+   "bird": "Phaethornis striigularis",
+   "fact": "rng2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In Mexico that means the north-east of Oaxaca and the south of Veracruz, and from there eastward to the south of Quintana Roo.",
+   "key_sha256": "2e9dbf600b9b3d77c6a57ecdc9b3fd6f002203b2a833e199566e20674e8e8bf2",
+   "note": "Matches \"north-eastern Oaxaca […].\"",
+   "rests_on": [
+    "wp:Distribution_and_ecology/p1/s1"
+   ]
+  },
+  {
+   "bird": "Phaethornis striigularis",
+   "fact": "rng3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It also lives in the west of Ecuador, southward as far as El Oro; in the west, the middle and the north of Colombia; and in north-eastern Venezuela.",
+   "key_sha256": "e249d66925d40d7b04a14ad26bcf907e9eb0dea94303b8a51105307041744d7b",
+   "note": "Matches \"western, central and […].\"",
+   "rests_on": [
+    "wp:Distribution_and_ecology/p1/s1"
+   ]
+  },
+  {
+   "bird": "Phaethornis striigularis",
+   "fact": "rng3b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "In Colombia that is mainly the lowlands by the Pacific and the region of the Magdalena valley. In Venezuela it is the mountains of the north and the Andes, on both of their slopes.",
+   "key_sha256": "d5313692e73bddda6c559813d14ddabb9173105461afa132bd4b2019bc576eb9",
+   "note": "Colombia part matches \"mainly Pacific lowlands […]\". But the source says \"both slopes of […]\", tying \"both slopes\" to the Andes only. The line's \"on both of their slopes\" can be read to cover the northern mountains too.",
+   "rests_on": [
+    "wp:Distribution_and_ecology/p1/s1"
+   ]
+  },
+  {
+   "bird": "Phaethornis striigularis",
+   "fact": "con1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In general it is fairly common.",
+   "key_sha256": "4af7ea89c00c66bc1c012784b37a473560f17b573b8e0ec11782f8e6ebc4a7e8",
+   "note": "Grounds: \"It is generally […].\"",
+   "rests_on": [
+    "wp:lead/p1/s2"
+   ]
+  },
+  {
+   "bird": "Phaethornis striigularis",
+   "fact": "ff1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It has been seen piercing flowers at the base. That gets it nectar it could not reach otherwise.",
+   "key_sha256": "b6399e05ac73579b81ca385e7bb43ab828a7410ebf79d593bb16300b934579f8",
+   "note": "Grounds: \"observed piercing the […].\"",
+   "rests_on": [
+    "wp:Distribution_and_ecology/p3/s2"
+   ]
+  },
+  {
+   "bird": "Phaethornis striigularis",
+   "fact": "ff2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Spiderwebs hold the nest’s plant material together, and a “tail” dangles below the cup.",
+   "key_sha256": "b35e16f0c4230b5721be653c4f590a698f94a9a26ade6a1c459e220f562dec06",
+   "note": "Grounds: \"a small cup […].\"",
+   "rests_on": [
+    "wp:Distribution_and_ecology/p4/s2"
+   ]
+  },
+  {
+   "bird": "Phaethornis striigularis",
+   "fact": "nam1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Often it has been counted as a subspecies of a bird named the little hermit, and so have several other small hermits.",
+   "key_sha256": "6da857d46080c0b34c32423744b37eb16a1de006f5add5ed0e8e2ff798b02c87",
+   "note": "Grounds: \"together with several […].\"",
+   "rests_on": [
+    "wp:Description_and_systematics/p4/s1"
+   ]
+  },
+  {
+   "bird": "Phaethornis striigularis",
+   "fact": "nam1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "But data on its form suggest that the grey-chinned hermit may be a closer relative.",
+   "key_sha256": "7500bc5c1642b2d266ca748f1ceb8d4cc262eba526c326bb0a40518bbf6e5a2e",
+   "note": "The ground says \"morphological data suggest […]\". \"Data on its form\" is a plainer wording of that, and the hedge \"may\" is kept.",
+   "rests_on": [
+    "wp:Description_and_systematics/p4/s1"
+   ]
+  },
+  {
+   "bird": "Phaethornis striigularis",
+   "fact": "nam2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Today most major authorities, if not all, count it as a species apart from the little hermit.",
+   "key_sha256": "6881d42b31f64a4dfe44e770f67b65eac85db24139fe1286cd4c64bb8747e480",
+   "note": "The ground says \"At present most […]\" from the little hermit. The line keeps that hedge.",
+   "rests_on": [
+    "wp:Description_and_systematics/p4/s2",
+    "wp:Description_and_systematics/p4/s1"
+   ]
+  },
+  {
+   "bird": "Phaethornis striigularis",
+   "fact": "nam3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The birds named saturatus live mainly in Central America. Typically they are counted as a subspecies of this hermit.",
+   "key_sha256": "98828393256ea5256f2c3bc14c12548dee0d778670d93ff6771357ddc1be14c0",
+   "note": "The ground says \"the mainly Central […]\". The line keeps both \"mainly\" and \"typically\".",
+   "rests_on": [
+    "wp:Description_and_systematics/p4/s3"
+   ]
+  },
+  {
+   "bird": "Phaethornis striigularis",
+   "fact": "nam3b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A suggestion has been made: they may deserve to be a species of their own. Its name would then be Boucard’s hermit or the dusky hermit.",
+   "key_sha256": "488940bb1a7898d4564d81789e87fe2f6c333a26b5b72f18eb7ee6c810bde198",
+   "note": "The ground says \"It has been […]\". The line keeps the hedge and both names.",
+   "rests_on": [
+    "wp:Description_and_systematics/p4/s3"
+   ]
+  },
+  {
+   "bird": "Phaethornis striigularis",
+   "fact": "nam4",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its scientific name is Phaethornis striigularis.",
+   "key_sha256": "909460ddb09ba36f04b796900366a3c217ef37ea42ee4ce2390d0a153cd1628e",
+   "note": "The ground gives \"The stripe-throated […])\".",
+   "rests_on": [
+    "wp:lead/p1/s1"
+   ]
+  },
+  {
+   "bird": "Phaethornis striigularis",
+   "fact": "nf-span",
+   "kind": "none",
+   "round": "601",
+   "verdict": "true",
+   "line": "Looked for, and not found: a wingspan. Read for it: Wikipedia, “Stripe-throated hermit”, the revision of 11 October 2026: no sentence, list, table or caption gives one. Wikidata, item Q875964, as it stood on 15 November 2026: no wingspan.",
+   "key_sha256": "776ec7eb62aeadd69c8c4386d52a6f4d368e4525e671e6a9cf7efb16d5e2808a",
+   "note": "The article gives only a total length (9–10 cm) and a weight, with no wingspan in its sentences, box, captions or lists. Wikidata has no P2050 statement."
+  },
+  {
+   "bird": "Phaethornis striigularis",
+   "fact": "note-1",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "A beetle stands for “insects”: sometimes the bird takes small ones.",
+   "key_sha256": "58bb15e67972f9dfa2a561d2b27857132059bd77669249ec2aaefa66f5b28db4",
+   "note": "The ground says \"sometimes it take […]\", and the picture is a beetle used as a stand-in for \"insects\". The line claims only that the beetle stands for insects and keeps \"sometimes\".",
+   "rests_on": [
+    "wp:Distribution_and_ecology/p3/s2"
+   ]
+  },
+  {
+   "bird": "Phaethornis striigularis",
+   "fact": "note-2",
+   "kind": "note",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "The map is filled only for one sentence of Wikipedia’s, which the second and third lines below retell. Mexico is filled in three of its states only, the ones that sentence names, and in each it names a part: north-eastern Oaxaca, southern Veracruz, southern Quintana Roo. Five more lands are filled whole though the sentence names a part of each: the north-east of Guatemala, the north and east of Honduras, the west, middle and north of Colombia, the west of Ecuador and the north-east of Venezuela. The first line below names Central America and the north-west of South America; of these, only the lands in the legend are filled. El Oro, the Magdalena valley, the Pacific lowlands, the Andes and the other mountains are not drawn as areas of their own.",
+   "key_sha256": "46f851774bb7b6a5c672ef53e924083fc0064640abda2a477f522941823c6093",
+   "note": "The counts and the parts named are right: three Mexican states, five lands filled whole (Guatemala, Honduras, Colombia, Ecuador, Venezuela), and the sub-areas not drawn. But the note says the second and third lines retell the sentence, while the later lines on Ecuador, Colombia and Venezuela retell it too, so the reference is incomplete or unclear.",
+   "rests_on": [
+    "wp:Distribution_and_ecology/p1/s1",
+    "wp:Distribution_and_ecology/p1/s1",
+    "wp:Distribution_and_ecology/p1/s1",
+    "wp:Distribution_and_ecology/p1/s1",
+    "wp:Distribution_and_ecology/p1/s1",
+    "wp:Distribution_and_ecology/p1/s1",
+    "wp:Distribution_and_ecology/p1/s1",
+    "wp:Distribution_and_ecology/p1/s1",
+    "wp:Distribution_and_ecology/p1/s1",
+    "wp:Distribution_and_ecology/p1/s1",
+    "wp:lead/p1/s1",
+    "wp:Distribution_and_ecology/p1/s1",
+    "wp:Distribution_and_ecology/p1/s1",
+    "wp:Distribution_and_ecology/p1/s1",
+    "wp:Distribution_and_ecology/p1/s1"
+   ]
+  },
+  {
+   "bird": "Phaethornis striigularis",
+   "fact": "map-1",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Oaxaca” is filled and listed under “Lives”, for these words of Wikipedia’s: “Oaxaca”. The page fills it by this clause of its rule: the sentence names a part of the land; a part fills the land whole, as a book’s part does.",
+   "key_sha256": "86fe5ae699e3ab080b51eec53bc4078787aa7602335b140f2ad120855300b193",
+   "note": "The sentence says \"It occurs in […] ...)\", so the bird lives in a part of Oaxaca. Under the stated rule that part fills the whole state; the sentence covers only the north-east.",
+   "rests_on": [
+    "wp:Distribution_and_ecology/p1/s1"
+   ]
+  },
+  {
+   "bird": "Phaethornis striigularis",
+   "fact": "map-2",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Veracruz” is filled and listed under “Lives”, for these words of Wikipedia’s: “Veracruz”. The page fills it by this clause of its rule: the sentence names a part of the land; a part fills the land whole, as a book’s part does.",
+   "key_sha256": "7e728834e28290ee031afb506b999e785092f2130a7a0a4f13ba4cb6fad9ebfd",
+   "note": "The sentence says \"It occurs in ... southern Veracruz\", so the bird lives in a part of Veracruz. Under the stated rule that part fills the whole state; the sentence covers only the south.",
+   "rests_on": [
+    "wp:Distribution_and_ecology/p1/s1"
+   ]
+  },
+  {
+   "bird": "Phaethornis striigularis",
+   "fact": "map-3",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Quintana Roo” is filled and listed under “Lives”, for these words of Wikipedia’s: “Quintana Roo”. The page fills it by this clause of its rule: the sentence names the land as an end of the bird’s range, and on the map it joins the other fills.",
+   "key_sha256": "af96c05dab57637ebb15d627f0266c8181de13b1734b05b023da1d2ed42d35d6",
+   "note": "The words \"southern Mexico (... east to southern […])\" place the bird's range up to and into southern Quintana Roo. Quintana Roo is named as the range's eastern end, and the bird is said to occur there, so the fill holds even though only the south is meant.",
+   "rests_on": [
+    "wp:Distribution_and_ecology/p1/s1"
+   ]
+  },
+  {
+   "bird": "Phaethornis striigularis",
+   "fact": "map-4",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Belize” is filled and listed under “Lives”, for these words of Wikipedia’s: “Belize”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "cb9ae0dc125a67e9619fd2382bc6310468f06fe90204f4805fedb79218d66437",
+   "note": "\"It occurs in ... Belize\": the land is named plainly, with no hedge.",
+   "rests_on": [
+    "wp:Distribution_and_ecology/p1/s1"
+   ]
+  },
+  {
+   "bird": "Phaethornis striigularis",
+   "fact": "map-5",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Guatemala” is filled and listed under “Lives”, for these words of Wikipedia’s: “Guatemala”. The page fills it by this clause of its rule: the sentence names a part of the land; a part fills the land whole, as a book’s part does.",
+   "key_sha256": "500da5642afed5769a538cb1548a1a6a6fa92c181ccce6b4d2630149f05d5190",
+   "note": "\"It occurs in ... north-eastern Guatemala\": a part of the land is named as a place where the bird occurs.",
+   "rests_on": [
+    "wp:Distribution_and_ecology/p1/s1"
+   ]
+  },
+  {
+   "bird": "Phaethornis striigularis",
+   "fact": "map-6",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Honduras” is filled and listed under “Lives”, for these words of Wikipedia’s: “Honduras”. The page fills it by this clause of its rule: the sentence names a part of the land; a part fills the land whole, as a book’s part does.",
+   "key_sha256": "21b6b492a3735b9bccc0b80fa7a874d4eaef7d4305afc8b7e99b73ed9f73ec0c",
+   "note": "\"It occurs in ... northern and eastern Honduras\": parts of the land are named as places where the bird occurs.",
+   "rests_on": [
+    "wp:Distribution_and_ecology/p1/s1"
+   ]
+  },
+  {
+   "bird": "Phaethornis striigularis",
+   "fact": "map-7",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the areas “Nicaragua”, “Costa Rica” and “Panama” are filled and listed under “Lives”, for these words of Wikipedia’s: “Nicaragua, Costa Rica, Panama”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "70bf4189369603dd67d05b7cab62c8461d1f02ca8d314227c8bdf3c4e1e49c2b",
+   "note": "\"It occurs in ... Nicaragua, Costa Rica, Panama\": each land is named plainly, with no hedge.",
+   "rests_on": [
+    "wp:Distribution_and_ecology/p1/s1"
+   ]
+  },
+  {
+   "bird": "Phaethornis striigularis",
+   "fact": "map-8",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Colombia” is filled and listed under “Lives”, for these words of Wikipedia’s: “Colombia”. The page fills it by this clause of its rule: the sentence names a part of the land; a part fills the land whole, as a book’s part does.",
+   "key_sha256": "8ace46bc5325d78e4bcec1177d0592f5cfcc387cfd9a9eea85ebfb0bb364829b",
+   "note": "\"western, central and […])\": parts of the land are named as places where the bird occurs. The \"mainly\" only narrows where within those parts.",
+   "rests_on": [
+    "wp:Distribution_and_ecology/p1/s1"
+   ]
+  },
+  {
+   "bird": "Phaethornis striigularis",
+   "fact": "map-9",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Ecuador” is filled and listed under “Lives”, for these words of Wikipedia’s: “Ecuador”. The page fills it by this clause of its rule: the sentence names a part of the land; a part fills the land whole, as a book’s part does.",
+   "key_sha256": "6cff74b5f599c187f001846f5f17e4cf4bf5166c1e9e52543548f15dda6a1988",
+   "note": "\"western Ecuador (south […])\": a part of the land is named as a place where the bird occurs.",
+   "rests_on": [
+    "wp:Distribution_and_ecology/p1/s1"
+   ]
+  },
+  {
+   "bird": "Phaethornis striigularis",
+   "fact": "map-10",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Venezuela” is filled and listed under “Lives”, for these words of Wikipedia’s: “Venezuela”. The page fills it by this clause of its rule: the sentence names a part of the land; a part fills the land whole, as a book’s part does.",
+   "key_sha256": "5800ebfc59a449b2932714a4bfca6fedcf68a6e4ccb753a487e38d923b771120",
+   "note": "\"north-eastern Venezuela […])\": a part of the land is named as a place where the bird occurs.",
+   "rests_on": [
+    "wp:Distribution_and_ecology/p1/s1"
+   ]
+  },
+  {
+   "bird": "Phaethornis striigularis",
+   "fact": "status-read-1",
+   "kind": "status",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wikidata gives this bird the Red List status “least concern” (from the Red List’s edition of 2021). The sentence of Wikipedia’s given as the ground states no other Red List status of the bird, and no newer year for its Red List status: the page need not show it beside Wikidata’s.",
+   "key_sha256": "58588ee3bff28bce551b8ee9ab82939b4b5b7730c8cbe2a60b2516912075579b",
+   "note": "The sentence says only \"considered Least Concern […]\". It gives no other Red List status and no year.",
+   "rests_on": [
+    "wp:lead/p1/s2"
+   ]
+  },
+  {
+   "bird": "Phaethornis striigularis",
+   "fact": "label-1",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Streaks on the throat",
+   "key_sha256": "4b88cc517e9880eb73956dbc90126cd9f66e2e7eb46346189485861dade0dc98",
+   "note": "\"the latter with […]\": the throat has streaks. The title claims nothing more than that, and the page's lines keep the hedge \"often faint\".",
+   "rests_on": [
+    "wp:Description_and_systematics/p1/s2",
+    "wp:lead/p1/s1",
+    "wp:Description_and_systematics/p1/s1",
+    "wp:Description_and_systematics/p1/s2"
+   ]
+  },
+  {
+   "bird": "Phaethornis striigularis",
+   "fact": "label-2",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Size and look",
+   "key_sha256": "3c4e80eebc444a465651aa66d2a52b7edb289dfc291f5c82542c9dbf19f907b4",
+   "note": "The title stands over the length 9–10 cm, the weight 2–3 g, the plumage colours, the face mask, the sexes and juveniles, and the bill. All of these are size or look.",
+   "rests_on": [
+    "wp:Description_and_systematics/p1/s1",
+    "wp:Description_and_systematics/p1/s1",
+    "wp:Description_and_systematics/p1/s2",
+    "wp:Description_and_systematics/p1/s4",
+    "wp:Description_and_systematics/p1/s3",
+    "wp:Description_and_systematics/p2/s1",
+    "wp:Description_and_systematics/p2/s2",
+    "wp:Description_and_systematics/p1/s5",
+    "wp:Description_and_systematics/p1/s6"
+   ]
+  },
+  {
+   "bird": "Phaethornis striigularis",
+   "fact": "label-3",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wikidata has:",
+   "key_sha256": "68c34d77c9255da96649b0131e55ad20e688a26a63466cd400fe17c4850db8d5",
+   "note": "The words stand over the figure 2, which Wikidata's item Q875964 gives as 'litter size: 2'. The label claims only that Wikidata has it.",
+   "rests_on": [
+    "wd:P7725"
+   ]
+  },
+  {
+   "bird": "Phaethornis striigularis",
+   "fact": "label-4",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the game card, the nest is:",
+   "key_sha256": "7c898c1255a350f6cd7d997a6327e4a4e6ba263f20230c077e2a8f5872644889",
+   "note": "The game card prints 'nest: none', and the label introduces exactly that.",
+   "rests_on": [
+    "card:nest"
+   ]
+  },
+  {
+   "bird": "Phaethornis striigularis",
+   "fact": "rng3b",
+   "kind": "say",
+   "round": "602",
+   "verdict": "true",
+   "line": "In Colombia that is mainly the lowlands by the Pacific and the region of the Magdalena valley. In Venezuela it is the Andes, on both slopes, and the mountains of the north.",
+   "key_sha256": "594d6ea0d1349b9bb4beaac13fa4ed982fd87a8d73947f94b37ceb9813ebf8a9",
+   "note": "The line matches \"mainly Pacific lowlands […]\" for Colombia and keeps the hedge \"mainly\". It also matches \"both slopes of […]\" for north-eastern Venezuela.",
+   "rests_on": [
+    "wp:Distribution_and_ecology/p1/s1"
+   ]
+  },
+  {
+   "bird": "Phaethornis striigularis",
+   "fact": "note-2",
+   "kind": "note",
+   "round": "602",
+   "verdict": "true",
+   "line": "The map is filled only for one sentence of Wikipedia’s, the one that gives the range land by land. Mexico is filled in three of its states only, the ones that sentence names, and in each it names a part: north-eastern Oaxaca, southern Veracruz, southern Quintana Roo. Five more lands are filled whole though the sentence names a part of each: the north-east of Guatemala, the north and east of Honduras, the west, middle and north of Colombia, the west of Ecuador and the north-east of Venezuela. The first line below names Central America and the north-west of South America; of these, only the lands in the legend are filled. El Oro, the Magdalena valley, the Pacific lowlands, the Andes and the other mountains are not drawn as areas of their own.",
+   "key_sha256": "f211b171dc19e63558ac78edb22061db7f9f48daba7950991aee2fd36425e50a",
+   "note": "The legend fills Oaxaca, Veracruz and Quintana Roo, the parts the sentence names (\"north-eastern Oaxaca […]\"). It fills Guatemala, Honduras, Colombia, Ecuador and Venezuela whole, though the sentence names only part of each, and it lists El Oro, the Magdalena valley, the lowlands and the mountains as no area of their own. The first line rests on \"Central America and […]\".",
+   "rests_on": [
+    "wp:Distribution_and_ecology/p1/s1",
+    "wp:Distribution_and_ecology/p1/s1",
+    "wp:Distribution_and_ecology/p1/s1",
+    "wp:Distribution_and_ecology/p1/s1",
+    "wp:Distribution_and_ecology/p1/s1",
+    "wp:Distribution_and_ecology/p1/s1",
+    "wp:Distribution_and_ecology/p1/s1",
+    "wp:Distribution_and_ecology/p1/s1",
+    "wp:Distribution_and_ecology/p1/s1",
+    "wp:Distribution_and_ecology/p1/s1",
+    "wp:lead/p1/s1",
+    "wp:Distribution_and_ecology/p1/s1",
+    "wp:Distribution_and_ecology/p1/s1",
+    "wp:Distribution_and_ecology/p1/s1",
+    "wp:Distribution_and_ecology/p1/s1"
+   ]
+  },
+  {
+   "bird": "Phaethornis striigularis",
+   "fact": "which",
+   "kind": "say",
+   "round": "610",
+   "verdict": "true",
+   "line": "Oaxaca, Veracruz, Guatemala, Honduras, Colombia, Ecuador and Venezuela are each filled whole, though the sentence names only a part of each. Quintana Roo is filled whole too: the sentence has the range in Mexico end eastward in the south of that state.",
+   "key_sha256": "56449e53fb8e70d3ab763cdc006bbdc9a9c7d7a97475a6b5bd98179aab8975fa",
+   "note": "The sentence names 'north-eastern Oaxaca', 'southern Veracruz', 'north-eastern Guatemala […]', 'western Ecuador' and 'north-eastern Venezuela', all filled whole on the map. It also gives 'east to southern […]', which matches the line on Quintana Roo.",
+   "rests_on": [
+    "wp:Distribution_and_ecology/p1/s1"
+   ]
+  },
+  {
+   "bird": "Phaethornis striigularis",
+   "fact": "note-2",
+   "kind": "note",
+   "round": "610",
+   "verdict": "true",
+   "line": "The map is filled only for one sentence of Wikipedia’s, the one that gives the range land by land. Mexico is filled in three of its states only, the ones that sentence names, and in each it names a part: north-eastern Oaxaca, southern Veracruz, southern Quintana Roo. Five more lands are filled whole though the sentence names a part of each: the north-east of Guatemala, the north and east of Honduras, the west, middle and north of Colombia, the west of Ecuador and the north-east of Venezuela. The first line below names Central America and the north-west of South America; of these, only the lands in the legend are filled. El Oro, the Magdalena valley, the Pacific lowlands, the Andes and the other mountains are not drawn as areas of their own.",
+   "key_sha256": "70065831b57c627dddcc8869dd471dfcb251ceb7c35f2cb93cc4fdfba0af8486",
+   "note": "Every legend entry is from the one range sentence, and the three Mexican states and their parts match its words. The five lands filled whole with their parts are named as the sentence does; El Oro, the Magdalena valley, the Pacific lowlands and the mountains are only parenthetical.",
+   "rests_on": [
+    "wp:Distribution_and_ecology/p1/s1",
+    "wp:Distribution_and_ecology/p1/s1",
+    "wp:Distribution_and_ecology/p1/s1",
+    "wp:Distribution_and_ecology/p1/s1",
+    "wp:Distribution_and_ecology/p1/s1",
+    "wp:Distribution_and_ecology/p1/s1",
+    "wp:Distribution_and_ecology/p1/s1",
+    "wp:Distribution_and_ecology/p1/s1",
+    "wp:Distribution_and_ecology/p1/s1",
+    "wp:Distribution_and_ecology/p1/s1",
+    "wp:lead/p1/s1",
+    "wp:Distribution_and_ecology/p1/s1",
+    "wp:Distribution_and_ecology/p1/s1",
+    "wp:Distribution_and_ecology/p1/s1",
+    "wp:Distribution_and_ecology/p1/s1"
+   ]
+  },
+  {
+   "bird": "Phaethornis striigularis",
+   "fact": "label-4",
+   "kind": "label",
+   "round": "610",
+   "verdict": "true",
+   "line": "Until the eggs hatch",
+   "key_sha256": "bd377350b5f45af1605444b82303c7698bd4b97a7a01146fa10dbff5650e8b34",
+   "note": "'The two eggs ... hatch after 15 […]' carries a row named 'Until the eggs hatch' over 15–16 days.",
+   "rests_on": [
+    "wp:Distribution_and_ecology/p4/s3"
+   ]
+  }
+ ]
+}

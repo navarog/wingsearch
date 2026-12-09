@@ -1,0 +1,1122 @@
+{
+ "about": "A second reader’s verdict on every line, note, title and name of a page in sections. Each reading is held to the very words read: “key_sha256” is the SHA-256 of the line, then “ ⟵ ”, then the words it rests on joined by “ ¦ ” (sections.reading_key); the generator makes those words anew from the pinned sources and looks the hash up. “rests_on” names where those words stand. The grounds themselves are not kept (they may be sentences of Wikipedia’s); a reader’s note is kept with any row of five words or more of such a sentence cut short. Written by tools/sections_readings.py.",
+ "readings": [
+  {
+   "bird": "Mareca americana",
+   "fact": "lead1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A breeding male has a cream-coloured cap, from the top of his head down to his bill. For that white patch the duck is also called the baldpate: a “pate” is a head.",
+   "key_sha256": "0b17886faaa1997afe10925cc3adcadd187e8faab5892d944fd97072a2f32b32",
+   "note": "The grounds say 'a cream-colored […]' and 'This white patch […])'. The line calls the cap a white patch just as the source does.",
+   "rests_on": [
+    "wp:Description/p2/s1",
+    "wp:Description/p2/s2"
+   ]
+  },
+  {
+   "bird": "Mareca americana",
+   "fact": "lead2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1899 book says that in the West, and in most parts of the Eastern and Middle States, it is called “the Bald Pate”.",
+   "key_sha256": "6a6072d463b0a930f3009817b1946261869faf70282d3412cff1220442af4fe1",
+   "note": "The grounds say 'In the West and in most parts of the Eastern and Middle States it is called “the Bald Pate.”' and cite a book of 1899 (Saunders, An Illustrated Manual of British Birds). The line names the right kind of source and year.",
+   "rests_on": [
+    "voice1"
+   ]
+  },
+  {
+   "bird": "Mareca americana",
+   "fact": "lead3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Round his eyes the breeding male has a green mask of feathers.",
+   "key_sha256": "322058bb693098139eed9986a10bfa45c40d640c56d227f0bfbd3cec87257100",
+   "note": "The grounds say 'a mask of […]' of the breeding male.",
+   "rests_on": [
+    "wp:Description/p2/s1"
+   ]
+  },
+  {
+   "bird": "Mareca americana",
+   "fact": "lead3b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The hens stand out much less. Their plumage is mostly grey and brown.",
+   "key_sha256": "3305a7945d163435e73273e1610bf8949fd9590f2d069919eaedae95273e5fe3",
+   "note": "The grounds say 'much less conspicuous […]'. The line keeps the hedge 'primarily' as 'mostly'.",
+   "rests_on": [
+    "wp:Description/p3/s1"
+   ]
+  },
+  {
+   "bird": "Mareca americana",
+   "fact": "len",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "How long: 42–59 cm",
+   "key_sha256": "4b579e4c6d56d6fe466504e0a05321b0a14a4c8a3310c9f3e75d838db3337ae1",
+   "note": "The grounds say 'It is 42 […]'. The number, unit and name all match.",
+   "rests_on": [
+    "wp:Description/p1/s3"
+   ]
+  },
+  {
+   "bird": "Mareca americana",
+   "fact": "span",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wings spread: 76–91 cm",
+   "key_sha256": "f53f23b71b904ef801ba89a77640d6f684c794ec69b6982943e54de4eabc6552",
+   "note": "The grounds say 'a 76–91 […]'. The line gives this as wings spread, which is the wingspan.",
+   "rests_on": [
+    "wp:Description/p1/s3"
+   ]
+  },
+  {
+   "bird": "Mareca americana",
+   "fact": "weight",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "How heavy: 512–1,330 g",
+   "key_sha256": "f609a2d01a00d791dd3063cecc1eaa0ba8bbf07fbd0c69dac502509a76a11f33",
+   "note": "The grounds say 'a weight of […]'. The figure matches.",
+   "rests_on": [
+    "wp:Description/p1/s3"
+   ]
+  },
+  {
+   "bird": "Mareca americana",
+   "fact": "look1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "On drake and hen alike the bill is pale blue and black at the tip. The belly is white, the legs and feet grey.",
+   "key_sha256": "82717e7f1cc4ffcbc0e1e821c73ac8101514cacace647e8b87a421e2e2ad7a13",
+   "note": "The grounds say 'Both sexes have […].'",
+   "rests_on": [
+    "wp:Description/p3/s2"
+   ]
+  },
+  {
+   "bird": "Mareca americana",
+   "fact": "look2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In flight a drake can be known by the big white patch on the shoulder of each wing. When the birds turn and bank, the patches flash.",
+   "key_sha256": "7bfcc4c414ba15f8d88dd8b8c065840403d572b8bb38533dbd4f95a0a5c1c255",
+   "note": "The grounds say 'drakes can be […]' and 'These white patches […].'",
+   "rests_on": [
+    "wp:Description/p2/s4",
+    "wp:Description/p2/s5"
+   ]
+  },
+  {
+   "bird": "Mareca americana",
+   "fact": "look3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It is a bird of middle size: a pintail is larger and a teal is smaller. In outline, a small bill, a short neck and a round head set it apart from other dabblers.",
+   "key_sha256": "11eb0151240d298cb7e87de3d5497df3a4a5dc3179ba3145c4fcd242028c5bac",
+   "note": "The grounds say 'medium-sized bird […]' and 'distinguished from other […]'.",
+   "rests_on": [
+    "wp:Description/p1/s1",
+    "wp:Description/p1/s2"
+   ]
+  },
+  {
+   "bird": "Mareca americana",
+   "fact": "hab1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It lives on open wetlands: marshes where some taller plants grow, for example, or wet grassland.",
+   "key_sha256": "558bdea11dfed517b49a715a48cfc252dd89a3a23a5af6886d95170b9fb5b308",
+   "note": "\"a bird of […]\": the line keeps both examples as examples.",
+   "rests_on": [
+    "wp:Behavior/p1/s1"
+   ]
+  },
+  {
+   "bird": "Mareca americana",
+   "fact": "hab2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In Canada and Alaska, the wetlands of the Boreal Forest and the deltas of subarctic rivers are where most of the birds breed.",
+   "key_sha256": "eac28299dca7801d960ccbe3b8f987f60f2c93d70ae269e60d4095e3d953cc22",
+   "note": "\"The majority of […]\": \"most of the birds\" matches \"the majority\".",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s3"
+   ]
+  },
+  {
+   "bird": "Mareca americana",
+   "fact": "food1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It usually feeds in one of two ways: it dabbles for plant food, or it grazes, something it does very readily.",
+   "key_sha256": "347e313a14e3fefa3b28e9b6e9ebb268ee8e239046c9d7a21da7cb6feee4937a",
+   "note": "\"usually feeds by […]\": the line keeps the hedge \"usually\".",
+   "rests_on": [
+    "wp:Behavior/p1/s1"
+   ]
+  },
+  {
+   "bird": "Mareca americana",
+   "fact": "food2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "On dry land, too, wigeons commonly feed. There they eat grain left as waste in harvested fields, and graze on clover, lettuce, winter wheat and the grasses of pastures.",
+   "key_sha256": "2ec98b5431fdf4308c83ef546bc9d9df9b88d6b52ed8a59a53af5494bdbdc07f",
+   "note": "\"Wigeons also commonly […]\": the line keeps \"commonly\" and the same list.",
+   "rests_on": [
+    "wp:Behavior/p1/s3"
+   ]
+  },
+  {
+   "bird": "Mareca americana",
+   "fact": "clutch",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Eggs in a clutch: 7–9 eggs",
+   "key_sha256": "1a9924cb418d29688880c64440f942d15f361440511dd77234ba8ceb8799d861",
+   "note": "\"The clutch is […]\": the number and span are the same.",
+   "rests_on": [
+    "wp:Breeding/p1/s4"
+   ]
+  },
+  {
+   "bird": "Mareca americana",
+   "fact": "incub",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Days the female sits on the eggs: 23–25 days",
+   "key_sha256": "350407a31ea01bd4ddfbccb46226626629c8bc20aa55684aa45a67dd8e34e0a9",
+   "note": "\"They are incubated […]\": this carries both the span and the name about the female.",
+   "rests_on": [
+    "wp:Breeding/p1/s5"
+   ]
+  },
+  {
+   "bird": "Mareca americana",
+   "fact": "fly",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Age when a young bird can fly: about 47 days",
+   "key_sha256": "62115cc210c9849da9d6c79b27c7291d7c86201bc9e1220495ebb9067d9c9d4b",
+   "note": "\"The young can […]\": \"about\" keeps the hedge \"around\".",
+   "rests_on": [
+    "wp:Breeding/p1/s9"
+   ]
+  },
+  {
+   "bird": "Mareca americana",
+   "fact": "nest1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The nest is a hollow on dry ground, hidden among plants and lined with down and grass. One sentence of the article says it is often some way from water, another that it is close to water, under cover.",
+   "key_sha256": "b8cab16f69989d1dac6cea83e9d302f34c1134edadb74f738188d5ddc192eea2",
+   "note": "\"a depression on […]\" and \"near water and […]\": the line reports both sentences and keeps the hedge \"often\".",
+   "rests_on": [
+    "wp:Breeding/p1/s2",
+    "wp:Breeding/p1/s3",
+    "wp:Description/p3/s7"
+   ]
+  },
+  {
+   "bird": "Mareca americana",
+   "fact": "nest1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1899 book cites Kennicott: always on high dry ground among trees or bushes, a considerable way from water; a rather small hollow among dead leaves, lined with down.",
+   "key_sha256": "bc11da88a18c9688da34ed8c0954abce0cad928f9861de9faa39b413bafa09b4",
+   "note": "Saunders 1899: \"stated by Kennicott to be always on high dry ground, among trees or bushes, at a considerable distance from water; it is a comparatively small depression among the dead leaves, lined with down\". The source is an 1899 book, as the line says.",
+   "rests_on": [
+    "size1"
+   ]
+  },
+  {
+   "bird": "Mareca americana",
+   "fact": "eggs1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The eggs are cream-coloured, or creamy white. One sentence of the article gives 7–9 to a clutch, another 6–12.",
+   "key_sha256": "f094d1a9e90d4712469f051cc72bcd6f2cd4981930c737fe7991e59f862fbbeb",
+   "note": "\"7–9, cream […]\": the line gives both colours and both figures, each to its own sentence.",
+   "rests_on": [
+    "wp:Breeding/p1/s4",
+    "wp:Description/p3/s7"
+   ]
+  },
+  {
+   "bird": "Mareca americana",
+   "fact": "eggs1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "On average an egg measures 52.9 mm by 37.5 mm and weighs 43 g. The 1899 book calls the eggs ivory-white and gives “2·1 by 1·5 in.”",
+   "key_sha256": "76b995929f22343e403de8a7945c97627cac5a014428656ee520cfb8324358f5",
+   "note": "Wikipedia gives \"on average 52.9 […]\" and \"weigh 43 g\". The 1899 Saunders manual gives \"ivory-white eggs, measuring 2·1 by 1·5 in.\"",
+   "rests_on": [
+    "wp:Breeding/p1/s4",
+    "size1"
+   ]
+  },
+  {
+   "bird": "Mareca americana",
+   "fact": "beh1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Outside the breeding season it is highly sociable and gathers in large flocks, which often hold American coots too.",
+   "key_sha256": "a570e544fc7c980ea7534964dc3ffa2f7999c0edb4ad5236fd97c1b89e497642",
+   "note": "The grounds say \"highly gregarious outside […]\" and \"Flocks often contain […]\"; the hedge \"often\" is kept.",
+   "rests_on": [
+    "wp:Behavior/p1/s5",
+    "wp:Description/p3/s8"
+   ]
+  },
+  {
+   "bird": "Mareca americana",
+   "fact": "beh2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It eats mostly plants. So most wigeons set off on the autumn migration well before the marshes of the north begin to freeze.",
+   "key_sha256": "fe7d6c86be482dc0cce2d479d8c4140658cca48f6ced8c8786687236acb4bd27",
+   "note": "\"Having a largely […]\" carries both \"mostly plants\" and the causal link the line gives it.",
+   "rests_on": [
+    "wp:Behavior/p1/s4"
+   ]
+  },
+  {
+   "bird": "Mareca americana",
+   "fact": "voice1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It is a noisy species with distinctive calls, and those calls can often tell you in the field which duck it is.",
+   "key_sha256": "90dbff59ec009dafc85d99366e17485f5e16555ab1cadfe419a085744bfc2e60",
+   "note": "\"a noisy species […]\": the hedge \"often\" is kept.",
+   "rests_on": [
+    "wp:Description/p4/s1"
+   ]
+  },
+  {
+   "bird": "Mareca americana",
+   "fact": "voice1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1899 book calls its note a soft, gentle whistle.",
+   "key_sha256": "c051ca60fe7f1c7a5e42cf591622ba6801093f3578b111af005ad51f2227266c",
+   "note": "The 1899 book says \"The note is a soft, gentle whistle\", and the source is named rightly.",
+   "rests_on": [
+    "voice2"
+   ]
+  },
+  {
+   "bird": "Mareca americana",
+   "fact": "voice2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A drake whistles three notes; a hen makes hoarse grunts and quacks, and has a low growl.",
+   "key_sha256": "bd7e639d0c0e0885d4778792de94bf4b2c5abf1a9dc2d766c33b85541667c370",
+   "note": "\"Drakes produce a […]\" and \"the female has […]\".",
+   "rests_on": [
+    "wp:Description/p4/s2",
+    "wp:Description/p4/s3"
+   ]
+  },
+  {
+   "bird": "Mareca americana",
+   "fact": "map1w",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "the book’s words “an annual winter-visitor”; that such a land is filled, with the season as the legend’s word, is the map’s own rule (its owner’s ruling of 7 Dec 2026) and not something the book says",
+   "key_sha256": "9525dab3a2cec1c7929f4cd87128b1dddaed70714bd53ee92006235821bdd499",
+   "note": "The book does say \"an annual winter-visitor to Mexico, the West India Islands and Central America\". The line rightly calls the filling the map's own rule under the owner's ruling of 7 Dec 2026, not something the book says.",
+   "rests_on": [
+    "habitat2"
+   ]
+  },
+  {
+   "bird": "Mareca americana",
+   "fact": "which",
+   "kind": "say",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "Central America, which in the map’s set holds Mexico, and the Caribbean are each filled whole. So is the set’s group of southern states of the United States, for the book’s “the South”, though the book speaks only of rice-fields there. “About this map” lists what the book names that is not drawn.",
+   "key_sha256": "80a836e9adbcb98141bf7f14fb30cdc6292c2d75e3407f0ec2b91f2cc281843f",
+   "note": "The grounds never show that the map's \"Central America\" holds Mexico, so that claim cannot be checked. Filling \"the South (United States of America)\" whole for \"frequents the rice-fields of the South\" stretches the book's words, though the line admits they speak only of rice-fields. The rest matches the legend and the \"Named in the book, not drawn\" list.",
+   "rests_on": [
+    "habitat2",
+    "food1",
+    "name1"
+   ]
+  },
+  {
+   "bird": "Mareca americana",
+   "fact": "rng1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It is widespread and common. It breeds in Canada and Alaska, all but their extreme north, and in the Interior West as well: through Minnesota, the Dakotas, Colorado and Idaho, and in eastern Washington and Oregon.",
+   "key_sha256": "e1f66e58ae2701200d554f44389a15e3efdded37444ad14ef0a82fbfd5c36b2a",
+   "note": "\"common and widespread […].\"",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s1"
+   ]
+  },
+  {
+   "bird": "Mareca americana",
+   "fact": "rng1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1899 book finds it in summer from Alaska eastward to Hudson Bay, and on migration over the greater part of North America.",
+   "key_sha256": "24a392b70db0e9e449107aed57d713c5e9d0e41f778267f880d13d1bdb61b852",
+   "note": "\"found in summer from Alaska eastward throughout the Fur-countries to Hudson Bay; and on migration it occurs over the greater part of that continent\". \"That continent\" is North America, and leaving out the Fur-countries is only an omission.",
+   "rests_on": [
+    "food1"
+   ]
+  },
+  {
+   "bird": "Mareca americana",
+   "fact": "rng2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It migrates: in winter it lives to the south of its breeding range. Its winter lands are the United States (the southern half), Idaho, Oregon and Washington, and the coastal region of the Mid-Atlantic; and, farther south still, the Caribbean, Central America and the north-west of South America.",
+   "key_sha256": "6e9de39a9a84e17d4ee29b4c53b77c64ebc7d4faaeb6745726624f6c8c3a3476",
+   "note": "The ground says it 'is migratory and […]' and lists the same places; only the order of the southern lands has changed.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p2/s1"
+   ]
+  },
+  {
+   "bird": "Mareca americana",
+   "fact": "rng3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wigeons are found in every flyway, and the Pacific Flyway has the most. Key wintering areas there are California’s Central Valley and Puget Sound in Washington. Farther east, large numbers also winter in the Texas Panhandle, on the Gulf Coast of Texas and Louisiana, and in the Caribbean.",
+   "key_sha256": "3253973939b33a5176b4001cb1222ff2196d0afcb0308938d13bc9eb01cf8cf5",
+   "note": "The ground has 'found in each flyway', 'most numerous in […]' and 'also support large numbers', all kept by the line.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s4",
+    "wp:Distribution_and_habitat/p1/s5",
+    "wp:Distribution_and_habitat/p1/s6"
+   ]
+  },
+  {
+   "bird": "Mareca americana",
+   "fact": "con1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "For 2009 the tally of breeding wigeons in what is called the traditional survey area was an estimated 2.5 million, a level just under the average of 1955–2009.",
+   "key_sha256": "b6c8ebe88271aa275475721e71a1c25a9d23df65df5b2aec4e5b73d70a418a15",
+   "note": "The ground gives 'an estimated 2.5 […]' in 2009 in the 'traditional […]'; the hedge 'estimated' is kept.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p3/s1"
+   ]
+  },
+  {
+   "bird": "Mareca americana",
+   "fact": "con2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In recent decades the wigeons of Canada’s Prairie Pothole Region have become fewer, while those of Alaska’s interior and west coast have become more.",
+   "key_sha256": "67065fce8eec1e9a0c8ba12f679414c7e4d8eab2064d482bf64af692386c73d0",
+   "note": "The ground says numbers 'declined in the […]', which the line restates.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p3/s2"
+   ]
+  },
+  {
+   "bird": "Mareca americana",
+   "fact": "ff1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wigeons on the water often join coots and divers that are feeding, and are known to snatch bits of the plants that diving water birds bring up to the surface. That is why they are sometimes named “poacher” ducks or “robber” ducks.",
+   "key_sha256": "fa5f6d75ee57bddaba6fee3097b83cc75f16bd36f1dd340c164b584ab2ad9aea",
+   "note": "The hedges 'often' and 'sometimes called \"poacher […]' are kept, as is 'known to grab […]'.",
+   "rests_on": [
+    "wp:Behavior/p1/s2"
+   ]
+  },
+  {
+   "bird": "Mareca americana",
+   "fact": "ff2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It reaches western Europe as a vagrant, rare but regular. Great Britain and Ireland have seen it in significant numbers since 1958 at least.",
+   "key_sha256": "9d0b4c1cba061e193dbf9046ac63ee67f03ba18f901cdb79636286b37a08619a",
+   "note": "The ground has 'rare but regular […]'; nothing is added.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p2/s2"
+   ]
+  },
+  {
+   "bird": "Mareca americana",
+   "fact": "ff2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1899 manual of British birds gives it an account of its own, headed “The American Wigeon”.",
+   "key_sha256": "9f951d4415ec9fd6a8c18bf91fa1adda5b71887948871317835c32e6e4991f77",
+   "note": "The ground shows Saunders, An Illustrated Manual of British Birds, 1899, p. 439, with the heading 'THE AMERICAN WIGEON', so the kind of source and the year are right.",
+   "rests_on": [
+    "H:s"
+   ]
+  },
+  {
+   "bird": "Mareca americana",
+   "fact": "ff3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A young wigeon is out of the nest no later than 24 hours after it hatches, and it can feed itself.",
+   "key_sha256": "4551120788f250125657a5ee8a01bca9f58b8664faf749cbc50584bb2accfa3c",
+   "note": "'Leave the nest […]' matches 'no later than 24 hours', and 'They can feed themselves' carries the rest.",
+   "rests_on": [
+    "wp:Breeding/p1/s7",
+    "wp:Breeding/p1/s8"
+   ]
+  },
+  {
+   "bird": "Mareca americana",
+   "fact": "ff3b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Only the female sits on the eggs, and the male has usually left her before that time is over.",
+   "key_sha256": "8a02c6c905f8c1923e7238c690877b806c90641264a62903084b76a6971cc3e2",
+   "note": "The ground says 'by the female only' and the male 'usually […]'; the hedge 'usually' is kept.",
+   "rests_on": [
+    "wp:Breeding/p1/s5",
+    "wp:Breeding/p1/s6"
+   ]
+  },
+  {
+   "bird": "Mareca americana",
+   "fact": "nam1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Johann Friedrich Gmelin, a German naturalist, gave it its formal description in 1789. He named it Anas americana and put it in the genus Anas, together with every other duck, goose and swan.",
+   "key_sha256": "95e9279bd0d622be2e910a6afa94e4381a6b827d8f9d6c24ddbeb3bafc1cb323",
+   "note": "The ground has 'formally described in […] 'Anas americana'; leaving out Systema Naturae is no fault.",
+   "rests_on": [
+    "wp:Taxonomy/p1/s1",
+    "wp:Taxonomy/p1/s2"
+   ]
+  },
+  {
+   "bird": "Mareca americana",
+   "fact": "nam1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Today its genus is Mareca, which it shares with three other dabbling ducks and the Eurasian wigeon. The name Mareca goes back to “Marréco”, a Portuguese word for a small duck.",
+   "key_sha256": "a992be7324848dde6a2fdfc2e18ebf68d4a8a1f90cb7f81134491beda0a4269c",
+   "note": "The grounds say the bird is placed \"with the […]\". They also say the name \"comes from the […]\"; the line keeps both.",
+   "rests_on": [
+    "wp:Taxonomy/p1/s5",
+    "wp:Taxonomy/p1/s6"
+   ]
+  },
+  {
+   "bird": "Mareca americana",
+   "fact": "nam2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1899 book has Audubon say that it is abundant in winter at New Orleans, much esteemed there for its juicy flesh, and best known by the name “Zinzin”.",
+   "key_sha256": "b8d99dd17f12a224df61c83e7eb4a7c42e6a1803af59ecca13d53226549de018",
+   "note": "The source is Saunders, 1899: \"Audubon says that it is abundant during winter at New Orleans … much esteemed on account of the juiciness of its flesh … best known by the name of 'Zinzin.'\" The kind of source and the year are right.",
+   "rests_on": [
+    "name1"
+   ]
+  },
+  {
+   "bird": "Mareca americana",
+   "fact": "note-1",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "“Grain” is Wikipedia’s word.",
+   "key_sha256": "44faee82df81da33c3ea4a6c162042845302e54b1b88acce05f76aea9d024d0b",
+   "note": "The sentence says \"eating waste grain […]\", so \"grain\" is Wikipedia's word.",
+   "rests_on": [
+    "wp:Behavior/p1/s3"
+   ]
+  },
+  {
+   "bird": "Mareca americana",
+   "fact": "note-2",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “from Alaska eastward throughout the Fur-countries to Hudson Bay”, and the map does not draw it: limits (“from … eastward … to”): the book says from where to where the bird is found in summer, and no area of the map’s set is named “the Fur-countries”.",
+   "key_sha256": "76c84cfc0f0e3ad508c7e23555f6ea451dbe3929266e8cb18c2a3a5aaeb5c179",
+   "note": "The book has \"found in summer from Alaska eastward throughout the Fur-countries to Hudson Bay\". That is a from–to limit, and \"the Fur-countries\" is not an area of the map's set.",
+   "rests_on": [
+    "food1"
+   ]
+  },
+  {
+   "bird": "Mareca americana",
+   "fact": "note-3",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “over the greater part of that continent, being numerous on the Chesapeake”, and the map does not draw it: a part of a continent, told only by its share (“the greater part”), which no area of the map’s set is; and no area of the set has the name “the Chesapeake”.",
+   "key_sha256": "da1513db34922994c9118b1fa1e86a92a858caab8b268925212912d26395d935",
+   "note": "The book has \"on migration it occurs over the greater part of that continent, being numerous on the Chesapeake\". That is a share of a continent, plus a bay that is not an area of the set.",
+   "rests_on": [
+    "food1"
+   ]
+  },
+  {
+   "bird": "Mareca americana",
+   "fact": "note-4",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “wanders to the Bermudas”, and the map does not draw it: the book has the bird only wander there: a straggler’s place is not filled.",
+   "key_sha256": "fe15f58e9d184b84fbcc1de9d51ab9f71362a793136388b16517d036369a299c",
+   "note": "The book says only that it \"wanders to the Bermudas\", which marks a straggler's place, and such places are not filled.",
+   "rests_on": [
+    "habitat2"
+   ]
+  },
+  {
+   "bird": "Mareca americana",
+   "fact": "note-5",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “abundant during winter at New Orleans”, and the map does not draw it: no area of the map’s set has that name.",
+   "key_sha256": "7bc5df65bac58b302b8eb7b8bbfac31b9187353b2095f8c54e1e940d16bc4d38",
+   "note": "The book has \"abundant during winter at New Orleans\"; New Orleans is a city and not an area of the map's set.",
+   "rests_on": [
+    "name1"
+   ]
+  },
+  {
+   "bird": "Mareca americana",
+   "fact": "note-6",
+   "kind": "note",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "Central America (with Mexico), the Caribbean and the South are filled from a book of 1899; every other place is filled for a sentence of Wikipedia’s, each land whole: Canada and Alaska, though not their extreme north; Washington and Oregon, though the sentence says eastern; California for its Central Valley; Louisiana and Texas for the Gulf Coast and the Texas Panhandle. Idaho, Washington and Oregon, drawn as “Breeds”, are winter lands too. North America and the United States are filled in these parts only. Not drawn, being no areas of the map: the United States’ southern half, the Mid-Atlantic coast, the Interior West, the Pacific Flyway, Hudson Bay, New Orleans and the north-west of South America. Left unfilled too: western Europe, Great Britain and Ireland, where the bird is a vagrant. The West and the Eastern and Middle States, named in the lead for a name of the bird, have no fill of their own.",
+   "key_sha256": "97cfcde14e1cfc1a7d3b62c31a4b1b17f8bc5df548cb86c69a08dd087190b65c",
+   "note": "The fills match the map summary and the sentences: \"all but the […]\", \"eastern Washington and Oregon\", \"Central Valley of California\", \"Gulf Coast of […] Idaho, Washington and Oregon in the winter list. But the grounds show \"In the West and in most parts of the Eastern and Middle States it is called 'the Bald Pate'\" only as words of the 1899 book; nothing shows they stand \"in the lead\".",
+   "rests_on": [
+    "habitat2",
+    "habitat2",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s5",
+    "wp:Distribution_and_habitat/p1/s6",
+    "food1",
+    "food1",
+    "name1",
+    "wp:Distribution_and_habitat/p1/s1",
+    "food1",
+    "wp:Distribution_and_habitat/p2/s1",
+    "wp:Distribution_and_habitat/p1/s4",
+    "wp:Distribution_and_habitat/p1/s5",
+    "wp:Distribution_and_habitat/p1/s6",
+    "voice1",
+    "wp:Distribution_and_habitat/p2/s2",
+    "name1"
+   ]
+  },
+  {
+   "bird": "Mareca americana",
+   "fact": "map-1",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Central America” (a subregion of the map’s set; it holds: Belize, Costa Rica, Guatemala, Honduras, Mexico, Nicaragua, Panama, El Salvador) is filled whole and listed under “Winters”, for these words of the book: “an annual winter-visitor to Mexico, the West India Islands and Central America”. The legend’s word rests on: the book’s words “an annual winter-visitor”; that such a land is filled, with the season as the legend’s word, is the map’s own rule (its owner’s ruling of 7 Dec 2026) and not something the book says. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "a40886604e409c512b3a636a6b7b7ce52b1315c1ff6031db69e17af8b629be0a",
+   "note": "The book names both \"Mexico\" and \"Central America\" with \"an annual winter-visitor to\". So every land of the area, Mexico included, is covered, and it is covered as a winter place.",
+   "rests_on": [
+    "habitat2"
+   ]
+  },
+  {
+   "bird": "Mareca americana",
+   "fact": "map-2",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Caribbean” (a subregion of the map’s set; it holds: Aruba, Anguilla, Antigua and Barbuda, The Bahamas, Saint Barthélemy, Barbados, Cuba, Curaçao, Cayman Islands, Dominica, Dominican Republic, Martinique, Guadeloupe, Grenada, Haiti, Jamaica, Saint Kitts and Nevis, Saint Lucia, Saint Martin, Montserrat, Caribbean Netherlands, Puerto Rico, Sint Maarten, Turks and Caicos Islands, Trinidad and Tobago, Saint Vincent and the Grenadines, British Virgin Islands, United States Virgin Islands) is filled whole and listed under “Winters”, for these words of the book: “an annual winter-visitor to Mexico, the West India Islands and Central America”. The legend’s word rests on: the book’s words “an annual winter-visitor”; that such a land is filled, with the season as the legend’s word, is the map’s own rule (its owner’s ruling of 7 Dec 2026) and not something the book says. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "f31d9ba0ab1f67c1795fad486fc0a1bec4463b5d598adadf954dc3ad73fdf032",
+   "note": "\"The West India Islands\" is an older name for the Caribbean islands, and the book calls the bird \"an annual winter-visitor\" there. The Bermudas, which it only \"wanders to\", are not in the area.",
+   "rests_on": [
+    "habitat2"
+   ]
+  },
+  {
+   "bird": "Mareca americana",
+   "fact": "map-3",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “South (United States of America)” (a region of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “It frequents the rice-fields of the South”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "6cbb1167419f90e36bba07007f011cb33a70c21a450a2f21e21c763db525db5e",
+   "note": "The 1899 book says \"It frequents the rice-fields of the South\", so the bird is found in the South. The rice-fields are only part of the area, which the rule allows.",
+   "rests_on": [
+    "habitat2"
+   ]
+  },
+  {
+   "bird": "Mareca americana",
+   "fact": "map-4",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the areas “Canada” and “Alaska” are filled and listed under “Breeds”, for these words of Wikipedia’s: “Canada and Alaska”. The page fills it by this clause of its rule: the sentence names a part of the land; a part fills the land whole, as a book’s part does.",
+   "key_sha256": "c81e0749d137727b67cde5580c4c38ce2d5519da4b64499e899375bbe61cb389",
+   "note": "The sentence says \"breeding in all […]\", so it breeds in most of both lands. By the part clause, both are filled whole.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s1"
+   ]
+  },
+  {
+   "bird": "Mareca americana",
+   "fact": "map-5",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the areas “Idaho”, “Colorado”, “North Dakota”, “South Dakota” and “Minnesota” are filled and listed under “Breeds”, for these words of Wikipedia’s: “Idaho, Colorado, the Dakotas, and Minnesota”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "4b73fd8ccdebc3ca53e17108398aa2e5a5f1cf73a9d4c7f6f0686a61cf89d784",
+   "note": "The sentence says \"breeding ... in the Interior […]\", with no hedge. \"The Dakotas\" covers both North and South Dakota by the ruling.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s1"
+   ]
+  },
+  {
+   "bird": "Mareca americana",
+   "fact": "map-6",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the areas “Washington” and “Oregon” are filled and listed under “Breeds”, for these words of Wikipedia’s: “Washington and Oregon”. The page fills it by this clause of its rule: the sentence names a part of the land; a part fills the land whole, as a book’s part does.",
+   "key_sha256": "d370471e2f8fd9d508586f00e610a326e8164ebf36e4e28fdc67c89b9da899f1",
+   "note": "The sentence says breeding \"as well as […]\". That names part of each land, which fills it under the part clause.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s1"
+   ]
+  },
+  {
+   "bird": "Mareca americana",
+   "fact": "map-7",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “California” is filled and listed under “Winters”, for these words of Wikipedia’s: “California”. The page fills it by this clause of its rule: the sentence names a part of the land; a part fills the land whole, as a book’s part does.",
+   "key_sha256": "9ef16cee4c08714e6cebba74055e213822d177329f586fec6b2d4e961a2f4027",
+   "note": "The sentence says \"Key wintering areas […]\". That is part of California, as a wintering area.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s5"
+   ]
+  },
+  {
+   "bird": "Mareca americana",
+   "fact": "map-8",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the areas “Louisiana” and “Texas” are filled and listed under “Winters”, for these words of Wikipedia’s: “Louisiana and Texas”. The page fills it by this clause of its rule: the sentence names a part of the land; a part fills the land whole, as a book’s part does.",
+   "key_sha256": "14e38c48d2d5f6130aedd57f125b010408a42200c9339ee7b4e9f5f8f2196d3a",
+   "note": "The sentence says \"the Gulf Coast […]\", and also names the Texas Panhandle. These are parts of both lands, for wintering.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s6"
+   ]
+  },
+  {
+   "bird": "Mareca americana",
+   "fact": "status-read-1",
+   "kind": "status",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wikidata gives this bird the Red List status “least concern” (from the Red List’s edition of 2021). The sentence of Wikipedia’s given as the ground states no other Red List status of the bird, and no newer year for its Red List status: the page need not show it beside Wikidata’s.",
+   "key_sha256": "a611d6a5a36cd9f0a73974d760f9e6336b42ee7857f77e7793c7899b26c56901",
+   "note": "The sentence says only \"The conservation status […]\". It gives no other status and no year.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s2"
+   ]
+  },
+  {
+   "bird": "Mareca americana",
+   "fact": "label-1",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "The baldpate",
+   "key_sha256": "10a722bd205d6cfa73876e8aaaa6f38697b2e309a7e9ecd9443653f0dd6ecaca",
+   "note": "The part below explains the other common name \"baldpate\" (\"This white patch […]\") and the 1899 book's \"the Bald Pate\". The title claims nothing more than that.",
+   "rests_on": [
+    "wp:Description/p2/s1",
+    "wp:Description/p2/s2",
+    "voice1",
+    "wp:Description/p2/s1",
+    "wp:Description/p3/s1"
+   ]
+  },
+  {
+   "bird": "Mareca americana",
+   "fact": "label-2",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its length",
+   "key_sha256": "b0d8843b34fb115ec3786be6add90cb8b238720d2f6f2c7cb938d4e2fd9f4592",
+   "note": "The figure 42–59 cm is given as the bird's length: \"It is 42 […]\".",
+   "rests_on": [
+    "wp:Description/p1/s3"
+   ]
+  },
+  {
+   "bird": "Mareca americana",
+   "fact": "label-3",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its length in an 1899 book",
+   "key_sha256": "d4f186e26d0a4196b57e19d6fc8e4e7ffe6bca6e4c06f4d418c0fc48cdba23a0",
+   "note": "The 1899 book gives \"Length 19 in.\", which is 48.3 cm. The row names the right source year and the right measure.",
+   "rests_on": [
+    "number1"
+   ]
+  },
+  {
+   "bird": "Mareca americana",
+   "fact": "label-4",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its wings, spread",
+   "key_sha256": "8992ef5b6d59a59d4cb21b199349cc89ab238d777bb513555f50573e978d4e7a",
+   "note": "The row's figure 76–91 cm is the sentence's \"76–91 cm […]\", which is the spread wings.",
+   "rests_on": [
+    "wp:Description/p1/s3"
+   ]
+  },
+  {
+   "bird": "Mareca americana",
+   "fact": "label-5",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "The wing in an 1899 book",
+   "key_sha256": "26cfffaa36590eb20270b1a0149f4770e1729b8d2b5b6547a861af9698179529",
+   "note": "26.7 cm is Saunders's \"wing 10·5 in.\", and the grounds show his book as the 1899 Illustrated Manual of British Birds.",
+   "rests_on": [
+    "number2"
+   ]
+  },
+  {
+   "bird": "Mareca americana",
+   "fact": "label-6",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Size and look",
+   "key_sha256": "535856d63fd4196ad12cb5ab92fb4cae2a26cf097cf50de937b971daeb019312",
+   "note": "Below the title stand length, wingspan, weight, the 1899 length and wing, and the colours, flight marks and silhouette. All of these are size or look.",
+   "rests_on": [
+    "wp:Description/p1/s3",
+    "wp:Description/p1/s3",
+    "wp:Description/p1/s3",
+    "number1",
+    "number2",
+    "wp:Description/p3/s2",
+    "wp:Description/p2/s4",
+    "wp:Description/p2/s5",
+    "wp:Description/p1/s1",
+    "wp:Description/p1/s2"
+   ]
+  },
+  {
+   "bird": "Mareca americana",
+   "fact": "label-7",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1899 book says:",
+   "key_sha256": "71d9f1d9149c8de49b820b2e41b4083499c2e1f3e8e633ac3c04efd5c77c34a6",
+   "note": "The quotation is from Howard Saunders, An Illustrated Manual of British Birds, 1899, p. 440, so \"An 1899 book\" is right.",
+   "rests_on": [
+    "size1"
+   ]
+  },
+  {
+   "bird": "Mareca americana",
+   "fact": "label-8",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the game card, the nest is:",
+   "key_sha256": "19f3a8ba3a7a2b020a456259400214430df6aa798abd50db80fc9d96e3c66471",
+   "note": "The game card prints \"nest: ground\", which matches what the page shows.",
+   "rests_on": [
+    "card:nest"
+   ]
+  },
+  {
+   "bird": "Mareca americana",
+   "fact": "label-9",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "The male’s whistle, in Wikipedia’s words",
+   "key_sha256": "14e8185be8e8d45b46a7f7674c7d76cc9c40ba8b9c7a29e262553c530dcde6ab",
+   "note": "Wikipedia's sentence reads \"The male whistle […]\", and the block quotes those words.",
+   "rests_on": [
+    "wp:Description/p4/s3"
+   ]
+  },
+  {
+   "bird": "Mareca americana",
+   "fact": "label-10",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Behaviour and voice",
+   "key_sha256": "9cae663a72b4f9f5bb502472547f5747b4ec3b96146bdc7f2d20a9ee0a7a5fc8",
+   "note": "Below the title stand flocking, migration timing tied to diet, and calls (Wikipedia and the 1899 book). These are behaviour and voice.",
+   "rests_on": [
+    "wp:Behavior/p1/s5",
+    "wp:Description/p3/s8",
+    "wp:Behavior/p1/s4",
+    "wp:Description/p4/s1",
+    "voice2",
+    "wp:Description/p4/s2",
+    "wp:Description/p4/s3",
+    "wp:Description/p4/s3"
+   ]
+  },
+  {
+   "bird": "Mareca americana",
+   "fact": "label-11",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Where it lives",
+   "key_sha256": "4a9b4388891ab9b7610897b0ec18cf3d06b63e48d7574728eae3f89368efe3a9",
+   "note": "Below the title stand breeding, wintering and migration areas from Wikipedia and the 1899 book, with the map. \"Where it lives\" claims nothing beyond the range they give.",
+   "rests_on": [
+    "habitat2",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s1",
+    "habitat2",
+    "habitat2",
+    "wp:Distribution_and_habitat/p1/s5",
+    "wp:Distribution_and_habitat/p1/s6",
+    "food1",
+    "food1",
+    "habitat2",
+    "name1",
+    "habitat2",
+    "food1",
+    "name1",
+    "wp:Distribution_and_habitat/p1/s1",
+    "food1",
+    "wp:Distribution_and_habitat/p2/s1",
+    "wp:Distribution_and_habitat/p1/s4",
+    "wp:Distribution_and_habitat/p1/s5",
+    "wp:Distribution_and_habitat/p1/s6"
+   ]
+  },
+  {
+   "bird": "Mareca americana",
+   "fact": "which",
+   "kind": "say",
+   "round": "602",
+   "verdict": "true",
+   "line": "The areas Central America and Caribbean are each filled whole for the book’s “Mexico, the West India Islands and Central America”. The area South (United States of America) is filled whole for the book’s “the South”, though the book speaks only of rice-fields there. “About this map” lists what the book names that is not drawn.",
+   "key_sha256": "6e0213e5731fcd84cdf5e8530754df8d59409f6098a8b5b631a143903ee58530",
+   "note": "The legend fills Central America and Caribbean (Winters) for “an annual winter-visitor to Mexico, the West India Islands and Central America” and South (Lives) for “It frequents the rice-fields of the South”. The line rightly says the book names only rice-fields there, and the map lists the book's other places as “Named in the book, not drawn”.",
+   "rests_on": [
+    "habitat2",
+    "food1",
+    "name1"
+   ]
+  },
+  {
+   "bird": "Mareca americana",
+   "fact": "note-6",
+   "kind": "note",
+   "round": "602",
+   "verdict": "true",
+   "line": "Central America (with Mexico), the Caribbean and the South are filled from a book of 1899; every other place is filled for a sentence of Wikipedia’s, each land whole: Canada and Alaska, though not their extreme north; Washington and Oregon, though the sentence says eastern; California for its Central Valley; Louisiana and Texas for the Gulf Coast and the Texas Panhandle. Idaho, Washington and Oregon, drawn as “Breeds”, are winter lands too. North America and the United States are filled in these parts only. Not drawn, being no areas of the map: the United States’ southern half, the Mid-Atlantic coast, the Interior West, the Pacific Flyway, Hudson Bay, New Orleans and the north-west of South America. Left unfilled too: western Europe, Great Britain and Ireland, where the bird is a vagrant. The West and the Eastern and Middle States, where the book says the bird is called “the Bald Pate”, have no fill of their own.",
+   "key_sha256": "3805a73d1de5d008022e9bb24b143bb7f0a8c05639a37ba2a7cc10d9316b99b2",
+   "note": "Each claim matches the legend and its sentences: “all but the […]”, “eastern Washington and Oregon”, “Central Valley of California”, “Texas Panhandle, the […] “winters … in … Idaho, Washington, Oregon”. The vagrancy to western Europe and the “Bald Pate” lines are also as the grounds say; that the Central America area holds Mexico is only implied by the legend, not shown outright.",
+   "rests_on": [
+    "habitat2",
+    "habitat2",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s5",
+    "wp:Distribution_and_habitat/p1/s6",
+    "food1",
+    "food1",
+    "name1",
+    "wp:Distribution_and_habitat/p1/s1",
+    "food1",
+    "wp:Distribution_and_habitat/p2/s1",
+    "wp:Distribution_and_habitat/p1/s4",
+    "wp:Distribution_and_habitat/p1/s5",
+    "wp:Distribution_and_habitat/p1/s6",
+    "voice1",
+    "wp:Distribution_and_habitat/p2/s2",
+    "name1"
+   ]
+  },
+  {
+   "bird": "Mareca americana",
+   "fact": "label-11",
+   "kind": "label",
+   "round": "602",
+   "verdict": "true",
+   "line": "Where it lives",
+   "key_sha256": "1f72424b22e2d55d4a949278f6d7d36f4359ce6491347bfd297ab660e9866d3b",
+   "note": "The title “Where it lives” stands over breeding, wintering, migration and range statements (“breeding in all […]”). It claims nothing beyond them.",
+   "rests_on": [
+    "habitat2",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s1",
+    "habitat2",
+    "habitat2",
+    "wp:Distribution_and_habitat/p1/s5",
+    "wp:Distribution_and_habitat/p1/s6",
+    "food1",
+    "food1",
+    "habitat2",
+    "name1",
+    "habitat2",
+    "food1",
+    "name1",
+    "wp:Distribution_and_habitat/p1/s1",
+    "food1",
+    "wp:Distribution_and_habitat/p2/s1",
+    "wp:Distribution_and_habitat/p1/s4",
+    "wp:Distribution_and_habitat/p1/s5",
+    "wp:Distribution_and_habitat/p1/s6"
+   ]
+  },
+  {
+   "bird": "Mareca americana",
+   "fact": "rng3",
+   "kind": "say",
+   "round": "801",
+   "verdict": "true",
+   "line": "Wigeons are found in every flyway, and the Pacific Flyway has the most. Key wintering areas there include California’s Central Valley and Puget Sound in Washington. Farther east, large numbers also winter in the Texas Panhandle, on the Gulf Coast of Texas and Louisiana, and in the Caribbean.",
+   "key_sha256": "a72b7714610fcd2e9fe7bf9eb014122b3df79a33de0c67b27eef29ae427eced6",
+   "note": "The line follows the three sentences closely: 'found in each flyway, most numerous in […]'; and 'Texas Panhandle, the […]'. Its 'there' stands for the source's 'here', meaning the Pacific Flyway.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s4",
+    "wp:Distribution_and_habitat/p1/s5",
+    "wp:Distribution_and_habitat/p1/s6"
+   ]
+  },
+  {
+   "bird": "Mareca americana",
+   "fact": "note-6",
+   "kind": "note",
+   "round": "801",
+   "verdict": "true",
+   "line": "Central America (with Mexico), the Caribbean and the South are filled from a book of 1899; every other place is filled for a sentence of Wikipedia’s, each land whole: Canada and Alaska, though not their extreme north; Washington and Oregon, though the sentence says eastern; California for its Central Valley; Louisiana and Texas for the Gulf Coast and the Texas Panhandle. Idaho, Washington and Oregon, drawn as “Breeds”, are winter lands too. North America and the United States are filled in these parts only. Not drawn, being no areas of the map: the United States’ southern half, the Mid-Atlantic coast, the Interior West, the Pacific Flyway, Hudson Bay, New Orleans and the north-west of South America. Left unfilled too: western Europe, Great Britain and Ireland, where the bird is a vagrant. The West and the Eastern and Middle States, where the book says the bird is called “the Bald Pate”, have no fill of their own.",
+   "key_sha256": "89132427cc8246185e9ac4b705887b4b6f775a1321c1e573bd6caddff650cf8e",
+   "note": "The map listing bears out the fills: book areas Central America, Caribbean and South; Canada and Alaska 'all but the […]'; 'eastern Washington and Oregon'; California for the Central Valley; Louisiana and Texas for the Gulf Coast and Panhandle. The sentence 'winters… in… Idaho, Washington, Oregon' makes those winter lands too. The listed places are absent from the drawn areas, though the map's full set of area names is not given to confirm 'being no areas of the map'.",
+   "rests_on": [
+    "habitat2",
+    "habitat2",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s5",
+    "wp:Distribution_and_habitat/p1/s6",
+    "food1",
+    "food1",
+    "name1",
+    "wp:Distribution_and_habitat/p1/s1",
+    "food1",
+    "wp:Distribution_and_habitat/p2/s1",
+    "wp:Distribution_and_habitat/p1/s4",
+    "wp:Distribution_and_habitat/p1/s5",
+    "wp:Distribution_and_habitat/p1/s6",
+    "voice1",
+    "wp:Distribution_and_habitat/p2/s2",
+    "name1"
+   ]
+  },
+  {
+   "bird": "Mareca americana",
+   "fact": "label-11",
+   "kind": "label",
+   "round": "801",
+   "verdict": "true",
+   "line": "Where it lives",
+   "key_sha256": "10fc27811dc8f55e8eb4dda4c917cd2c35c6a0a2ba9da69040a51de2ff99d22d",
+   "note": "The title is a plain heading over breeding, wintering and other range statements from Wikipedia and the 1899 book. It claims nothing beyond where the bird is found.",
+   "rests_on": [
+    "habitat2",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s1",
+    "habitat2",
+    "habitat2",
+    "wp:Distribution_and_habitat/p1/s5",
+    "wp:Distribution_and_habitat/p1/s6",
+    "food1",
+    "food1",
+    "habitat2",
+    "name1",
+    "habitat2",
+    "food1",
+    "name1",
+    "wp:Distribution_and_habitat/p1/s1",
+    "food1",
+    "wp:Distribution_and_habitat/p2/s1",
+    "wp:Distribution_and_habitat/p1/s4",
+    "wp:Distribution_and_habitat/p1/s5",
+    "wp:Distribution_and_habitat/p1/s6"
+   ]
+  }
+ ]
+}

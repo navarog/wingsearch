@@ -1,0 +1,1001 @@
+{
+ "about": "A second reader’s verdict on every line, note, title and name of a page in sections. Each reading is held to the very words read: “key_sha256” is the SHA-256 of the line, then “ ⟵ ”, then the words it rests on joined by “ ¦ ” (sections.reading_key); the generator makes those words anew from the pinned sources and looks the hash up. “rests_on” names where those words stand. The grounds themselves are not kept (they may be sentences of Wikipedia’s); a reader’s note is kept with any row of five words or more of such a sentence cut short. Written by tools/sections_readings.py.",
+ "readings": [
+  {
+   "bird": "Buceros bicornis",
+   "fact": "lead1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "This hornbill’s massive bill has a casque on top, coloured bright yellow and black. Nothing else about the bird stands out as much.",
+   "key_sha256": "e9ca39313ae189c919010367769cde3b4bcea23c60951defede17fcf757568f3",
+   "note": "The ground calls the bright yellow […] 'the most prominent feature', which the line restates in plainer words.",
+   "rests_on": [
+    "wp:Description/p2/s1"
+   ]
+  },
+  {
+   "bird": "Buceros bicornis",
+   "fact": "lead2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Seen from in front, the casque is shaped like a U. Its top dips inward, and the ridge along each side ends in a point at the front.",
+   "key_sha256": "3445ed36edce23e7bc7df29a0b03140e14bec0898212295fa5659024c6eac1c5",
+   "note": "The ground says 'appears U-shaped […]', 'the top is concave' and 'two ridges along […]'. The line matches all three.",
+   "rests_on": [
+    "wp:Description/p2/s2"
+   ]
+  },
+  {
+   "bird": "Buceros bicornis",
+   "fact": "lead3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The casque is hollow inside, and nobody knows of anything it is for.",
+   "key_sha256": "c3c6b8080509c8be8160a9dd90342ca7cc00c71351b06f32cbd92876f27a1ebc",
+   "note": "The ground says 'hollow and serves […]'. Leaving out the sexual-selection remark is an omission, not an addition.",
+   "rests_on": [
+    "wp:Description/p3/s1"
+   ]
+  },
+  {
+   "bird": "Buceros bicornis",
+   "fact": "lead3b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Males butt casques in the air: flying birds strike one another.",
+   "key_sha256": "c52ad12b1269d488f2719a4aa3767e7578697dc9fba295cfb89cf283fbb46f16",
+   "note": "The ground says 'Male hornbills indulge […]', which the line restates.",
+   "rests_on": [
+    "wp:Description/p3/s2"
+   ]
+  },
+  {
+   "bird": "Buceros bicornis",
+   "fact": "lead4",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A young bird has no casque at all. It takes five years for the casque to grow to its full form.",
+   "key_sha256": "808180c8c09bf59e73371648d16a93958b9e114c0d67e63237f384206f4eefab",
+   "note": "The ground says 'no trace of […]' and 'Full development takes […]'.",
+   "rests_on": [
+    "wp:Breeding/p3/s1",
+    "wp:Breeding/p3/s2",
+    "wp:Breeding/p3/s3"
+   ]
+  },
+  {
+   "bird": "Buceros bicornis",
+   "fact": "len",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "How long: 95–130 cm",
+   "key_sha256": "ce5df8caafd8b7172504d004388608925020ac0a828251eab2b0efa77173d97b",
+   "note": "The ground gives '95–130 cm […] the same span and unit as the line.",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Buceros bicornis",
+   "fact": "span",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wings spread: 152 cm",
+   "key_sha256": "caecc3ef0e794be51760a9cd5a2d9773ebd698d023958f6cd33745bb9bd342d8",
+   "note": "The ground gives 'a 152 cm […] the line names it as the wings spread, not the wing.",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Buceros bicornis",
+   "fact": "weight",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "How heavy: 2–4 kg",
+   "key_sha256": "2c9d374e9b9b871ff535e11d2e9ddaca3fc69c0c01e54e54a48cdffcf2f5ae42",
+   "note": "The ground gives 'a weight of […]', which matches the line.",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Buceros bicornis",
+   "fact": "w-male",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "A male, on average: 3 kg",
+   "key_sha256": "1a5166081cce69b0589e9953ecd32dbedb695c75a208631d901e3d8ef567aecb",
+   "note": "The ground says 'The average weight […]', and the line keeps it as an average for the male.",
+   "rests_on": [
+    "wp:Description/p1/s2"
+   ]
+  },
+  {
+   "bird": "Buceros bicornis",
+   "fact": "w-female",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "A female, on average: 2.59 kg",
+   "key_sha256": "0397744168f86ab66517593dd82f6f394ffb9f7b70851f6150ba698155ff43ff",
+   "note": "The ground says 'that of females […]', meaning the average weight of females.",
+   "rests_on": [
+    "wp:Description/p1/s2"
+   ]
+  },
+  {
+   "bird": "Buceros bicornis",
+   "fact": "size1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Of all Asia’s hornbills this one weighs the most, though it is not the longest of them.",
+   "key_sha256": "65e23ee440dd90dd510b03c6145643c70e1f4c5f1f0cb2484492cc9064481037",
+   "note": "Grounds: \"It is the […].\" The line restates this plainly.",
+   "rests_on": [
+    "wp:Description/p1/s3"
+   ]
+  },
+  {
+   "bird": "Buceros bicornis",
+   "fact": "size2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1895 book set down these measures of the bird. Females, it adds, are rather less.",
+   "key_sha256": "a8bbb863325985f7cb133fe9a134554488a550d76dd70f1e52049f4f553607c5",
+   "note": "Blanford's 1895 Fauna of British India gives the measures and says \"Females rather less\". The source kind and year match.",
+   "rests_on": [
+    "size2",
+    "size3"
+   ]
+  },
+  {
+   "bird": "Buceros bicornis",
+   "fact": "hab1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It prefers thick, old forest that has never been logged, in hilly country. It seems to depend on rain forest that covers large stretches.",
+   "key_sha256": "06efd0ccc9dc16cff0483121b006d6096c67c7c9f19f5112caf32946ace7d70f",
+   "note": "\"prefers dense old […]\" and \"appears to be […]\". The hedge \"appears\" is kept as \"seems\".",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p2/s1",
+    "wp:Distribution_and_habitat/p2/s2"
+   ]
+  },
+  {
+   "bird": "Buceros bicornis",
+   "fact": "hab2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1895 book calls it a forest bird that generally keeps to high trees. It appears never to come down to the ground, the book says.",
+   "key_sha256": "ceba37366116667f60efca3db43210074b3162c22c161680db0ee5e8d8a9d40f",
+   "note": "Blanford 1895: \"a forest bird, and generally keeps to high trees … it appears never to descend to the ground\". Both hedges are kept.",
+   "rests_on": [
+    "habitat1"
+   ]
+  },
+  {
+   "bird": "Buceros bicornis",
+   "fact": "food1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In the wild it lives mainly on fruit, and only rarely eats flowers or buds. Figs are an especially important food for it.",
+   "key_sha256": "4137a502fe293febb8c5e588bff55d6732691320b5ff2bb7d83157047e03ac36",
+   "note": "\"diet consists mainly […]\" and \"Figs are particularly important\". The hedges \"mainly\" and \"rarely\" are kept.",
+   "rests_on": [
+    "wp:Food_and_feeding/p1/s3",
+    "wp:Food_and_feeding/p1/s4"
+   ]
+  },
+  {
+   "bird": "Buceros bicornis",
+   "fact": "food2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It will eat animals too: big insects and other arthropods, amphibians, small reptiles, birds and small mammals. It hops along branches and tears up bark, hunting for insects, small lizards and nestlings.",
+   "key_sha256": "61ccbd714df9103d45480a447fb8fb9dcd3cffd8e31e71ce0c27a3a3e2c89bed",
+   "note": "\"will also eat […]\" and \"forage along branches … hopping, looking for […]\". All are carried.",
+   "rests_on": [
+    "wp:Food_and_feeding/p1/s9",
+    "wp:Food_and_feeding/p2/s1"
+   ]
+  },
+  {
+   "bird": "Buceros bicornis",
+   "fact": "food3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "When it has caught its prey it throws it up into the air, then swallows it.",
+   "key_sha256": "b4bb501187a8fd04f663a20f02c3eeb6d49cf1ac6088708919ca75c0daa6cd31",
+   "note": "\"Prey are caught […].\"",
+   "rests_on": [
+    "wp:Food_and_feeding/p2/s2"
+   ]
+  },
+  {
+   "bird": "Buceros bicornis",
+   "fact": "food3b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1895 book describes how it eats: fruit, or other food, is thrown into the air and allowed to drop into the bird’s throat.",
+   "key_sha256": "0121e59b0c686b6ac4d156a1406204ebf0cee939e516ae7c970a5fdd18ddc459",
+   "note": "Blanford 1895: \"the fruit or other food … is tossed in the […] allowed to fall into the bird's throat\". Leaving out \"as with many other Hornbills\" is not a fault.",
+   "rests_on": [
+    "food1"
+   ]
+  },
+  {
+   "bird": "Buceros bicornis",
+   "fact": "clutch",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Eggs in a clutch: 1–2 eggs",
+   "key_sha256": "d448451c0bb48f16fcbda59faaab860c64136f9befc3cbf7d14f612c796d0e46",
+   "note": "\"The clutch consists […]\" matches 1–2 eggs.",
+   "rests_on": [
+    "wp:Breeding/p2/s6"
+   ]
+  },
+  {
+   "bird": "Buceros bicornis",
+   "fact": "incub",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Days the eggs are sat on: 38–40 days",
+   "key_sha256": "b63179c60fd6d0666d496702a6314151f101d9df116ebcc93594a7f63354ad80",
+   "note": "\"she incubates for […]\". \"Sat on\" is a plain word for incubated, and the span matches.",
+   "rests_on": [
+    "wp:Breeding/p2/s6"
+   ]
+  },
+  {
+   "bird": "Buceros bicornis",
+   "fact": "nest1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The female makes her nest in a hollow of a big tree trunk. Then she walls up the entrance with a plaster that is mostly droppings.",
+   "key_sha256": "efe6a6d1465aa40f4628fc1fb65ec5c997fb3d2cb5f06d9f97d7f02431c0cf2c",
+   "note": "The grounds say she 'builds a nest […]'. The line's 'mostly droppings' keeps the hedge of 'mainly'.",
+   "rests_on": [
+    "wp:Breeding/p2/s1"
+   ]
+  },
+  {
+   "bird": "Buceros bicornis",
+   "fact": "nest2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "She stays shut in until her chicks are half grown, and her mate passes food in through a slit left in the seal. When she has come out, the chicks seal the nest up again.",
+   "key_sha256": "614665447f835ac47de413706439526030a3ebf24c179507b3564dea369c077d",
+   "note": "The grounds carry each part: 'remains imprisoned there… until the chicks […]', and 'Once the female […].'",
+   "rests_on": [
+    "wp:Breeding/p2/s2",
+    "wp:Breeding/p2/s5",
+    "wp:Breeding/p2/s8"
+   ]
+  },
+  {
+   "bird": "Buceros bicornis",
+   "fact": "eggs1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1895 book has the eggs laid about April in the Himalayas, but in February in three other places that it names.",
+   "key_sha256": "f87457e1d90fe3552892b8e2080eed339170dbc2c28b22a6c8b7948c62370cb1",
+   "note": "Blanford 1895 says the eggs 'are laid about April in the Himalayas, but in February in Tenasserim, Kanara, and Travancore'. The line keeps 'about', the three places and the year.",
+   "rests_on": [
+    "nest1"
+   ]
+  },
+  {
+   "bird": "Buceros bicornis",
+   "fact": "beh1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Each bird bonds with a single mate, and the birds live in small groups. Bigger groups sometimes gather at fruit trees.",
+   "key_sha256": "e0d520de3ad8b08600e462b39867c6d169386aa7ff9728b5d8bbe6f64afdb839",
+   "note": "'monogamous pair bonds', 'live in small groups' and 'larger groups sometimes […]' carry the line. It keeps 'sometimes'.",
+   "rests_on": [
+    "wp:Breeding/p1/s5",
+    "wp:Food_and_feeding/p1/s1"
+   ]
+  },
+  {
+   "bird": "Buceros bicornis",
+   "fact": "beh1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1895 book found it sometimes in pairs, but more often in flocks of five to twenty or more.",
+   "key_sha256": "528a005346e485e54d0ad2f6e1a0625aebf0d604b714a313144202e2d0b2636d",
+   "note": "Blanford 1895 says 'Sometimes this bird is found in pairs, more often in flocks of from five to twenty or more'. The line keeps both hedges and the span.",
+   "rests_on": [
+    "habits2"
+   ]
+  },
+  {
+   "bird": "Buceros bicornis",
+   "fact": "group",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "A small group: 2–40 birds",
+   "key_sha256": "52d8808e4977b308153e626822895607c92777f8506f8a82c144a453ffd56821",
+   "note": "The grounds say 'live in small […]'. The number, the span and the name all match.",
+   "rests_on": [
+    "wp:Breeding/p1/s5"
+   ]
+  },
+  {
+   "bird": "Buceros bicornis",
+   "fact": "flock",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "One gathering in Bhutan: 150–200 birds",
+   "key_sha256": "0a2b1bbca82b4133883f5e13d492b89407a3e4b2b5c53bf3c56a55fad610b696",
+   "note": "The grounds say 'A congregation of […]'. The line names one gathering in Bhutan with the same span; leaving out 'southeastern' is no fault.",
+   "rests_on": [
+    "wp:Food_and_feeding/p1/s2"
+   ]
+  },
+  {
+   "bird": "Buceros bicornis",
+   "fact": "voice1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "From January to April, the breeding season, it gets very noisy. A pair calls in loud duets: the male starts with a loud “kok” about once every second, the female joins him, and then the two call together in a fast mix of barks and roars.",
+   "key_sha256": "737e93f29ea1114370198b07c760a4ffe3308ad57938da60bdda47f3b8820eaa",
+   "note": "The grounds carry each part: 'During the breeding […])… very vocal', 'a loud \"kok […]', 'the female joins in' and 'rapid mixture of […]'. The line keeps 'about'.",
+   "rests_on": [
+    "wp:Breeding/p1/s1",
+    "wp:Breeding/p1/s2"
+   ]
+  },
+  {
+   "bird": "Buceros bicornis",
+   "fact": "roost1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The birds sleep at roosts that they use regularly. They fly in from far away by the same routes every day and arrive on time, at sunset. A sleeping bird pulls its neck back and holds its bill upward at a slant.",
+   "key_sha256": "62d41db0cf3eb09d37b3f75f99b11e15f4034577255defeb8d821cfed6967f23",
+   "note": "The grounds say 'Roost sites are […]' and 'draw their neck […]'.",
+   "rests_on": [
+    "wp:Roosting/p1/s1",
+    "wp:Roosting/p1/s4"
+   ]
+  },
+  {
+   "bird": "Buceros bicornis",
+   "fact": "which",
+   "kind": "say",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "For the 1895 book, Assam and Myanmar (its Burma) are each filled whole. Its mountain ranges, the Malay Peninsula and Sumatra are not drawn; “About this map” lists the book’s words for them.",
+   "key_sha256": "140246a568103c9f95ff5ba37ea7ca5f4569ce9008990b6a8124a0768c7a9c6f",
+   "note": "The legend fills Assam ('generally distributed in Assam') and Myanmar ('throughout Burma'), and the book's Ghats, Himalayas, Malay Peninsula and Sumatra are listed as 'Named in the book, not drawn'. But the grounds never show a section titled 'About this map', so it is unclear that this is where those words are listed.",
+   "rests_on": [
+    "size4"
+   ]
+  },
+  {
+   "bird": "Buceros bicornis",
+   "fact": "rng1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its home forests lie in India, Nepal and Bhutan, in mainland Southeast Asia, on Sumatra and, on Java, at Ujung Kulon. Along the foot of the Himalayas, and in the Western Ghats, the range is broken into separate pieces.",
+   "key_sha256": "fed6f9316c58554eeecf9ded1491168282ebe1de3c5c2132bc514ac34d4d93eb",
+   "note": "The ground says 'native to the […]' and 'fragmented in the […]'. The line matches both.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s2"
+   ]
+  },
+  {
+   "bird": "Buceros bicornis",
+   "fact": "rng2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1895 book places it along the Western Ghats, throughout the Himalayas up to about 5000 feet and as far west as Kumaun, in Assam, throughout Burma, in the Malay Peninsula and in Sumatra. Elsewhere in the Indian Peninsula, it says, the bird is unknown, and it is wanting in Ceylon.",
+   "key_sha256": "8ff104d177aa9aa34d6bbbe7ff1f8cc38681ad3bd288a4e1e828c8eba09535a2",
+   "note": "Blanford 1895 says 'Along the Sahyádri or Western Gháts', 'throughout the Himalayas as far west as Kumaun, up to about 5000 feet', 'Assam', 'throughout Burma, the Malay Peninsula, and Sumatra', 'unknown elsewhere in the Indian Peninsula' and 'wanting in Ceylon'. The line omits places but adds nothing.",
+   "rests_on": [
+    "size4"
+   ]
+  },
+  {
+   "bird": "Buceros bicornis",
+   "fact": "status-wp",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The Red List has had it as Vulnerable since 2018.",
+   "key_sha256": "44489339c8b312faec820f6d3ea88daac83541dfa53accc6468ccdc43d73a812",
+   "note": "The ground says 'listed as Vulnerable […]'.",
+   "rests_on": [
+    "wp:lead/p1/s4",
+    "wp:Conservation/p1/s1"
+   ]
+  },
+  {
+   "bird": "Buceros bicornis",
+   "fact": "con1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The main danger to it is the loss of its forest home, as the trees are cut down. People hunt it as well: for meat and fat, and for parts of its body, the casque and the tail feathers among them, which are used as ornaments.",
+   "key_sha256": "722aaaa71d51250bebc09fba5eb1ab31f550978e186e37e82061b0abe47d0442",
+   "note": "The ground says 'threatened mainly by […]', which carries 'main danger'. It also says 'hunted for its […]'.",
+   "rests_on": [
+    "wp:Threats/p1/s1",
+    "wp:Threats/p1/s2"
+   ]
+  },
+  {
+   "bird": "Buceros bicornis",
+   "fact": "con2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In many areas, Cambodia for one, its numbers have been seen to fall.",
+   "key_sha256": "dc2e8691b45e2f3372d4a789e56f23d2a49e03105c6c348537adbf3e974e3a0f",
+   "note": "The ground says 'Declines in population […]'.",
+   "rests_on": [
+    "wp:Threats/p1/s6"
+   ]
+  },
+  {
+   "bird": "Buceros bicornis",
+   "fact": "con2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Conservation programmes have tried to supply tribes with feathers of captive hornbills, and with casques made of ceramic, to take the place of real ones.",
+   "key_sha256": "319d015468d7ed3c473b965ab4119aa7fd13f9ed7579d661c5680cf1c0db1cc1",
+   "note": "The ground says 'attempted to provide […]'.",
+   "rests_on": [
+    "wp:Conservation/p1/s2"
+   ]
+  },
+  {
+   "bird": "Buceros bicornis",
+   "fact": "ff1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its wingbeats are heavy, and a flying bird can be heard from far off. People have compared the sound to a steam locomotive puffing as it starts up.",
+   "key_sha256": "230db8c2d36ab89d858e0259a753dd4ea6222e3239f682fa59e4587455da8e4a",
+   "note": "The ground says 'wing beats are heavy', 'can be heard […]' and 'likened to the […]'.",
+   "rests_on": [
+    "wp:Description/p4/s1",
+    "wp:Description/p4/s2"
+   ]
+  },
+  {
+   "bird": "Buceros bicornis",
+   "fact": "ff1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1895 book says the great noise of its wings may often be heard a mile away.",
+   "key_sha256": "6672c4021cc0fef156f9eea16062c561ceb5be5cdf8cb6737c99a86cd6bf31cc",
+   "note": "Blanford 1895 says 'great noise produced by its wings in flying, a sound that may be often heard a mile away'. The hedge is kept.",
+   "rests_on": [
+    "voice1"
+   ]
+  },
+  {
+   "bird": "Buceros bicornis",
+   "fact": "ff2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "William, a great hornbill, was the model for Bombay Natural History Society’s logo. He lived for 26 years in a cage in an office, where he went by the name “office canary”, and died in 1920.",
+   "key_sha256": "4be040bbcdea188a3026b20a92a590a37111e14668fdcf6dc1506e987945289e",
+   "note": "The ground says only that he was 'better known as […]\"'. The line's 'where he went by the name' ties the name to the office, which the ground does not say. The rest is carried: 'lived in a […]', and he was the model […].",
+   "rests_on": [
+    "wp:Use_as_a_symbol/p1/s1",
+    "wp:Use_as_a_symbol/p1/s2",
+    "wp:Use_as_a_symbol/p2/s1"
+   ]
+  },
+  {
+   "bird": "Buceros bicornis",
+   "fact": "ff3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The bright yellow is put on. The male spreads a yellow secretion from his preen gland over his bill and his primary feathers, and that gives them their colour.",
+   "key_sha256": "8ed52dc1f722784320796e09fec987c4b1fffe6ec26524353e13ff17c334986c",
+   "note": "The ground says 'The male spreads […]'.",
+   "rests_on": [
+    "wp:Description/p3/s3"
+   ]
+  },
+  {
+   "bird": "Buceros bicornis",
+   "fact": "nam1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "People in Nepal call it homrai, and in Mussoorie its name is banrao. Each of the two names means “King of the Jungle”.",
+   "key_sha256": "aa0e262aefdb8690e5b4426da3b1b4072f48670f411d551b78887366a1585897",
+   "note": "The grounds say \"called homrai in […]'\", and the line says just that.",
+   "rests_on": [
+    "wp:In_culture/p1/s1"
+   ]
+  },
+  {
+   "bird": "Buceros bicornis",
+   "fact": "nam2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its scientific name, Buceros bicornis, was coined by Carl Linnaeus, who described the bird in 1758. Bicornis is Latin for “two-horned”: the ridges of the casque end in two points at the front.",
+   "key_sha256": "66fca3873045107368e03eaad0596f391c870b4b7bd553cf751ffc91cf976049",
+   "note": "The grounds say Linnaeus described it in 1758 and \"coined the […]\"; bicornis means \"two-horned\", from \"two ridges along […]\".",
+   "rests_on": [
+    "wp:Taxonomy/p1/s1",
+    "wp:Taxonomy/p1/s2",
+    "wp:Taxonomy/p1/s5",
+    "wp:Description/p2/s2"
+   ]
+  },
+  {
+   "bird": "Buceros bicornis",
+   "fact": "nam2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1895 book heads its account of the bird Dichoceros bicornis, the Great Hornbill.",
+   "key_sha256": "6e8fb8030db6e3856c8f4862d8338cc9082084207b5551c09f24e7003a00c49a",
+   "note": "Blanford's Fauna of British India, 1895, p. 142, heads the entry \"1051. Dichoceros bicornis. The Great Hornbill.\"",
+   "rests_on": [
+    "H:s"
+   ]
+  },
+  {
+   "bird": "Buceros bicornis",
+   "fact": "nam3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Kerala, a state of India, made it the official state bird, and calls it Vezhambal. Arunachal Pradesh has it as its official bird too.",
+   "key_sha256": "1bf66525e1b9ac6c57ae300ebf6264498a08d26d1a24173dd0073337de7ff8c1",
+   "note": "The grounds say \"the Government of […]\", that it is \"called Vezhambal\" there, and that it is \"also […]\".",
+   "rests_on": [
+    "wp:In_culture/p1/s2",
+    "wp:In_culture/p1/s3",
+    "wp:lead/p1/s6",
+    "wp:lead/p1/s7"
+   ]
+  },
+  {
+   "bird": "Buceros bicornis",
+   "fact": "note-1",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The 1895 book writes its length as about 52 inches.",
+   "key_sha256": "29e6ff5ffa2dddef5de5a88894712c1860ebefdbc26fc034ba580eef5c36db44",
+   "note": "The 1895 book gives \"Length about 52 inches\"; the page's 132.1 cm is a plain conversion, and the hedge \"about\" is kept.",
+   "rests_on": [
+    "wp:Description/p1/s1",
+    "wp:Description/p1/s1",
+    "number1"
+   ]
+  },
+  {
+   "bird": "Buceros bicornis",
+   "fact": "note-2",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "Cherries stand for “fruits”, which is Wikipedia’s word, and a beetle for “insects”, an 1895 book’s word.",
+   "key_sha256": "73b82b43aebae24df97b79f03b907cc436bbf37bb17e8477ec3c13277ba28b2e",
+   "note": "\"fruits\" is from the Wikipedia sentence (\"diet of fruits\") and \"insects\" from the 1895 book (\"insects and lizards are also eaten\"); the pictures are a cherry and a beetle.",
+   "rests_on": [
+    "wp:Food_and_feeding/p1/s7",
+    "food1"
+   ]
+  },
+  {
+   "bird": "Buceros bicornis",
+   "fact": "note-3",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “Along the Sahyádri or Western Gháts from the neighbourhood of Bombay to Cape Comorin; this bird is unknown elsewhere in the Indian Peninsula, and is wanting in Ceylon”, and the map does not draw it: a range of mountains, told from one end to the other (“from … to …”), and after it two lands where the book says the bird is unknown or wanting.",
+   "key_sha256": "bff6a568ce610216dca486fadf1fe8a8dee7eafe7b41e9a341e9091803841092",
+   "note": "The quoted words are a mountain range given \"from the neighbourhood of Bombay to Cape Comorin\", followed by \"unknown elsewhere in the Indian Peninsula\" and \"wanting in Ceylon\", as the note says.",
+   "rests_on": [
+    "size4"
+   ]
+  },
+  {
+   "bird": "Buceros bicornis",
+   "fact": "note-4",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “throughout the Himalayas as far west as Kumaun”, and the map does not draw it: a range of mountains, with a limit (“as far west as”).",
+   "key_sha256": "caff635cb8ab381eb68c710eb907e7fcc94b6359689450d8f664c2f5818522ea",
+   "note": "\"throughout the Himalayas as far west as Kumaun\" names a mountain range with a western limit, as the note says.",
+   "rests_on": [
+    "size4"
+   ]
+  },
+  {
+   "bird": "Buceros bicornis",
+   "fact": "note-5",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “Cachar, Tipperah, and other countries between Assam and Burma”, and the map does not draw it: no area of the map’s set is called Cachar; the book’s words do not settle which land of today its Tipperah is; and it does not name the other countries.",
+   "key_sha256": "36dd4fb807a151d14f949fa4b350d26d0c5098be785b23e12c2707e3ee68b5df",
+   "note": "The book names Cachar and Tipperah and leaves \"other countries between Assam and Burma\" unnamed; the book's words alone do not fix which land of today Tipperah is. The map's set is not among the grounds, so the claim that no area is called Cachar rests on the note itself.",
+   "rests_on": [
+    "size4"
+   ]
+  },
+  {
+   "bird": "Buceros bicornis",
+   "fact": "note-6",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “the Malay Peninsula, and Sumatra”, and the map does not draw it: a peninsula and an island; no area of the map’s set has either name (it has the country Malaysia, which is not the peninsula).",
+   "key_sha256": "c61ecf6af21cdd1db70a7e7a7e1b7b4d89044807ee7c53aafe4599fdb36e6d2a",
+   "note": "\"the Malay Peninsula, and Sumatra\" are a peninsula and an island, and the peninsula is not the same as the country Malaysia. The map's set is not among the grounds, so the absence of these names from it rests on the note itself.",
+   "rests_on": [
+    "size4"
+   ]
+  },
+  {
+   "bird": "Buceros bicornis",
+   "fact": "note-7",
+   "kind": "note",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "The map is filled from a book of 1895 and from sentences of Wikipedia’s. Assam and Myanmar (the book’s Burma) are the book’s. India, Bhutan, Nepal, Thailand and Cambodia are Wikipedia’s, each filled whole. India, Bhutan and Nepal are filled for a sentence that speaks of their forests; it names India as a land and no part of it. The 1895 book says less of India: away from the Western Ghats it calls the bird unknown in the Indian Peninsula. Thailand is filled for a sentence on how far males range there, Cambodia for one on falling numbers. Mainland Southeast Asia is not filled as a whole: only the lands that a source names one by one. Not drawn, though lines of this page name them: Sumatra, Java with Ujung Kulon, the Malay Peninsula, the Western Ghats, the Himalayas and Kumaun. Ceylon, where the book says the bird is wanting, is left plain. So is Arunachal Pradesh, which is an area of its own on this map: the sentences that name it say only that the bird is its official bird.",
+   "key_sha256": "1837f4946d6148db10afcf3c0987410680016629046e882d9f11107116fb04fc",
+   "note": "Most of the note matches the grounds: Assam and Burma come from the 1895 book; India, Bhutan and Nepal from \"native to the […]\"; Thailand from the home-range sentence; Cambodia from \"Declines in population\"; and Ceylon is \"wanting\" in the book. But nothing in the grounds shows that Arunachal Pradesh is an area of the map's own set, so that claim is not carried.",
+   "rests_on": [
+    "size4",
+    "size4",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p3/s1",
+    "wp:Threats/p1/s6",
+    "size4",
+    "size4",
+    "size4",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s2",
+    "size4",
+    "wp:Threats/p1/s6",
+    "wp:In_culture/p1/s2",
+    "wp:In_culture/p1/s3",
+    "wp:lead/p1/s6",
+    "wp:lead/p1/s7"
+   ]
+  },
+  {
+   "bird": "Buceros bicornis",
+   "fact": "map-1",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Assam” (a state of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “generally distributed in Assam”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "e3b44b126976f11b95ccc75a32c1129faf5693db3b7dd87a7e5a125ed14502f0",
+   "note": "The book says \"is generally distributed in Assam\", which names the area and says the bird is found there.",
+   "rests_on": [
+    "size4"
+   ]
+  },
+  {
+   "bird": "Buceros bicornis",
+   "fact": "map-2",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Myanmar” (a country of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “throughout Burma”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "05e5acfff08f753a0a6af9495022fd4b54719499b58851fb5c4e6ae8965488dc",
+   "note": "The book says it is found \"throughout Burma\", and Burma is the older name of Myanmar.",
+   "rests_on": [
+    "size4"
+   ]
+  },
+  {
+   "bird": "Buceros bicornis",
+   "fact": "map-3",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the areas “India”, “Bhutan” and “Nepal” are filled and listed under “Lives”, for these words of Wikipedia’s: “India, Bhutan, Nepal”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "4a9ed653d6678daf65ef107f1ce7afa94ca7c27abdf9ff75c923d0c57b9dbe3f",
+   "note": "The sentence says \"native to the […]\" with no hedge, naming each land as a place of the bird.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s1"
+   ]
+  },
+  {
+   "bird": "Buceros bicornis",
+   "fact": "map-4",
+   "kind": "map",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "On the map the area “Thailand” is filled and listed under “Lives”, for these words of Wikipedia’s: “Thailand”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "8b3755443f653b6d864b4f7b7da161a375a2ed0674312bb750eae5a5e4262ab6",
+   "note": "\"In Thailand, the […]\" is about range size from a study. It implies the bird is present but does not plainly state that it lives there.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p3/s1"
+   ]
+  },
+  {
+   "bird": "Buceros bicornis",
+   "fact": "map-5",
+   "kind": "map",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "On the map the area “Cambodia” is filled and listed under “Lives”, for these words of Wikipedia’s: “Cambodia”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "00d603f112732f1287816027968fad3f1c576f046ff9df8912fe42ab0d696e79",
+   "note": "\"Declines in population […]\" speaks of falling numbers. It names Cambodia as an example rather than plainly stating that the bird lives there.",
+   "rests_on": [
+    "wp:Threats/p1/s6"
+   ]
+  },
+  {
+   "bird": "Buceros bicornis",
+   "fact": "label-1",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "The casque",
+   "key_sha256": "3c7edc4d5276252c09be639f98a9163e1fd9db0a870e7d616d6e6e5d487707f7",
+   "note": "Everything under the title concerns the casque, \"The most prominent […]\".",
+   "rests_on": [
+    "wp:Description/p2/s1",
+    "wp:Description/p2/s2",
+    "wp:Description/p3/s1",
+    "wp:Description/p3/s2",
+    "wp:Breeding/p3/s1",
+    "wp:Breeding/p3/s2",
+    "wp:Breeding/p3/s3"
+   ]
+  },
+  {
+   "bird": "Buceros bicornis",
+   "fact": "label-2",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Length in an 1895 book",
+   "key_sha256": "97403db8126cbe0647d843d173b380304c10f62156b4a8199281134c2e23df24",
+   "note": "The 1895 book gives \"Length about 52 inches\", which is about 132.1 cm, and the label names it rightly as length from an 1895 book.",
+   "rests_on": [
+    "number1"
+   ]
+  },
+  {
+   "bird": "Buceros bicornis",
+   "fact": "label-3",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1895 book says:",
+   "key_sha256": "94cf643e2225bc07712685e753fb353988bf47dc85a7289b1332875453ebe3fd",
+   "note": "The words \"usually two or three in number\" are quoted from Blanford's 1895 book, as the label says.",
+   "rests_on": [
+    "nest1"
+   ]
+  },
+  {
+   "bird": "Buceros bicornis",
+   "fact": "label-4",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the game card, the nest is:",
+   "key_sha256": "ab247ea35f3b4496bdfdaa891b8f27a7c4b64e6c1a4f7c075638a52eb3e58d19",
+   "note": "The game card prints \"nest: cavity\".",
+   "rests_on": [
+    "card:nest"
+   ]
+  },
+  {
+   "bird": "Buceros bicornis",
+   "fact": "label-5",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Behaviour and voice",
+   "key_sha256": "cf83764e5604580f6eb0d7a487f9e103f6257d4229e88a3b939c8d5885c02468",
+   "note": "The title claims only a topic. What stands under it covers behaviour (pair bonds, small groups, gatherings at fruit trees, regular roosts, sleeping posture) and voice (loud duets in the breeding season), so it claims nothing beyond them.",
+   "rests_on": [
+    "wp:Breeding/p1/s5",
+    "wp:Food_and_feeding/p1/s1",
+    "habits2",
+    "wp:Breeding/p1/s5",
+    "wp:Food_and_feeding/p1/s2",
+    "wp:Breeding/p1/s1",
+    "wp:Breeding/p1/s2",
+    "wp:Roosting/p1/s1",
+    "wp:Roosting/p1/s4"
+   ]
+  },
+  {
+   "bird": "Buceros bicornis",
+   "fact": "size1b",
+   "kind": "say",
+   "round": "602",
+   "verdict": "true",
+   "line": "The female is smaller than the male. Her eyes are bluish-white, where his are red.",
+   "key_sha256": "bc60eca5c0c0cdbc24844955ccab9790864e4251768af08fdf80bc3cceb5ef0f",
+   "note": "The ground says \"Females are smaller […]\". Leaving out the pinkish orbital skin is an allowed omission.",
+   "rests_on": [
+    "wp:Description/p1/s5"
+   ]
+  },
+  {
+   "bird": "Buceros bicornis",
+   "fact": "which",
+   "kind": "say",
+   "round": "602",
+   "verdict": "true",
+   "line": "For the 1895 book, Assam and Myanmar (its Burma) are each filled whole. Its mountain ranges, the Malay Peninsula and Sumatra are not drawn.",
+   "key_sha256": "71ffa7466c8e895d90749860007723aee8b1c7ac6cbb9f36370f2ddf31de8d4c",
+   "note": "The map lists \"Lives: Assam, Myanmar\" from \"generally distributed in Assam\" and \"throughout Burma\". The not-drawn list holds the Western Ghats and the Himalayas (the mountain ranges), the Malay Peninsula and Sumatra. Leaving out Cachar, Tipperah and Ceylon is an allowed omission.",
+   "rests_on": [
+    "size4"
+   ]
+  },
+  {
+   "bird": "Buceros bicornis",
+   "fact": "ff2",
+   "kind": "say",
+   "round": "602",
+   "verdict": "true",
+   "line": "William, a great hornbill, was the model for Bombay Natural History Society’s logo. He lived for 26 years in a cage in an office and died in 1920. People knew him better as the “office canary”.",
+   "key_sha256": "91af49ef2d9580f08b3865b4c20ec4da78070737a3715fe72d9cc130cf6972fd",
+   "note": "The grounds say William \"was the […] was \"better known as […]'\". They say he \"lived in a […]\".",
+   "rests_on": [
+    "wp:Use_as_a_symbol/p1/s1",
+    "wp:Use_as_a_symbol/p1/s2",
+    "wp:Use_as_a_symbol/p2/s1"
+   ]
+  },
+  {
+   "bird": "Buceros bicornis",
+   "fact": "ff2b",
+   "kind": "say",
+   "round": "602",
+   "verdict": "true",
+   "line": "In captivity this bird is on record as living nearly 50 years.",
+   "key_sha256": "93b0b8cb6cf184aace2bb59557e63fa67e6eb7799251d5f781cc31fb605155e4",
+   "note": "The ground says \"It is known […].\" The hedge \"nearly\" is kept.",
+   "rests_on": [
+    "wp:lead/p1/s5"
+   ]
+  },
+  {
+   "bird": "Buceros bicornis",
+   "fact": "note-7",
+   "kind": "note",
+   "round": "602",
+   "verdict": "doubt",
+   "line": "The map is filled from a book of 1895 and from one sentence of Wikipedia’s. Assam and Myanmar (the book’s Burma) are the book’s. India, Bhutan and Nepal are Wikipedia’s, each filled whole, for a sentence that speaks of their forests; it names India as a land and no part of it. The 1895 book says less of India: away from the Western Ghats it calls the bird unknown in the Indian Peninsula. Mainland Southeast Asia is not filled as a whole: only the lands that a source names one by one. Not drawn, though lines of this page name them: Sumatra, Java with Ujung Kulon, the Malay Peninsula, the Western Ghats, the Himalayas and Kumaun. Ceylon, where the book says the bird is wanting, is left plain. Cambodia is not filled: its sentence names it as one of many areas where numbers have fallen, and does not say in plain words that the bird lives there. Arunachal Pradesh is not among the filled areas either: the sentences that name it say only that the bird is its official bird.",
+   "key_sha256": "b556587c70ef55bbabd5b987bb5d304787463a5ac58526e82bc52a84501c2502",
+   "note": "Most claims match: \"Lives: Assam, Myanmar, India, Bhutan, Nepal\", the not-drawn list, the Cambodia sentence (\"Declines in population […]\") and Ceylon being \"wanting\". But the note also says India is filled whole, which takes in Arunachal Pradesh. So \"Arunachal Pradesh is not among the filled areas\" can be read to say that land is left plain, when it is only not filled as an area of its own.",
+   "rests_on": [
+    "size4",
+    "size4",
+    "wp:Distribution_and_habitat/p1/s1",
+    "size4",
+    "size4",
+    "size4",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s2",
+    "size4",
+    "wp:Threats/p1/s6",
+    "wp:In_culture/p1/s2",
+    "wp:In_culture/p1/s3",
+    "wp:lead/p1/s6",
+    "wp:lead/p1/s7"
+   ]
+  },
+  {
+   "bird": "Buceros bicornis",
+   "fact": "note-7",
+   "kind": "note",
+   "round": "603",
+   "verdict": "true",
+   "line": "The map is filled from a book of 1895 and from one sentence of Wikipedia’s. Assam and Myanmar (the book’s Burma) are the book’s. India, Bhutan and Nepal are Wikipedia’s, each filled whole, for a sentence that speaks of their forests; it names India as a land and no part of it. The 1895 book says less of India: away from the Western Ghats it calls the bird unknown in the Indian Peninsula. Mainland Southeast Asia is not filled as a whole: only the lands that a source names one by one. Not drawn, though lines of this page name them: Sumatra, Java with Ujung Kulon, the Malay Peninsula, the Western Ghats, the Himalayas and Kumaun. Ceylon, where the book says the bird is wanting, is left plain. Cambodia is not filled: its sentence names it as one of many areas where numbers have fallen, and does not say in plain words that the bird lives there. Arunachal Pradesh has no fill of its own: the sentences that name it say only that the bird is its official bird.",
+   "key_sha256": "36be312d1c92948e0ab01b644ba1d6a644861e34d3d57d92705088ceac0ff32c",
+   "note": "The map's own words list Lives: Assam, Myanmar, India, Bhutan, Nepal. Assam and Burma are the 1895 book's (\"generally distributed in Assam\", \"throughout Burma\"), and India, Bhutan and Nepal come from \"native to the […]…\". The book does say the bird is \"unknown elsewhere in the Indian Peninsula\" and \"wanting in Ceylon\", Cambodia stands only in \"Declines in population […]\", and Arunachal Pradesh is named only as its official or state bird, so every claim of the note matches its grounds.",
+   "rests_on": [
+    "size4",
+    "size4",
+    "wp:Distribution_and_habitat/p1/s1",
+    "size4",
+    "size4",
+    "size4",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s2",
+    "size4",
+    "wp:Threats/p1/s6",
+    "wp:In_culture/p1/s2",
+    "wp:In_culture/p1/s3",
+    "wp:lead/p1/s6",
+    "wp:lead/p1/s7"
+   ]
+  },
+  {
+   "bird": "Buceros bicornis",
+   "fact": "note-7",
+   "kind": "note",
+   "round": "605",
+   "verdict": "true",
+   "line": "The map is filled from a book of 1895 and from one sentence of Wikipedia’s. Assam and Myanmar (the book’s Burma) are the book’s. India, Bhutan and Nepal are Wikipedia’s, each filled whole, for a sentence that speaks of their forests; it names India as a land and no part of it. The 1895 book says less of India: away from the Western Ghats it calls the bird unknown in the Indian Peninsula. Mainland Southeast Asia is not filled as a whole: only the lands that a source names one by one. Not drawn, though lines of this page name them: Sumatra, Java with Ujung Kulon, the Malay Peninsula, the Western Ghats, the Himalayas and Kumaun. Ceylon, where the book says the bird is wanting, is left plain. Asia is not filled as a continent: a line on the bird’s size only sets it beside Asia’s other hornbills. Cambodia is not filled: its sentence names it as one of many areas where numbers have fallen, and does not say in plain words that the bird lives there. Arunachal Pradesh has no fill of its own: the sentences that name it say only that the bird is its official bird.",
+   "key_sha256": "e83bb7e676f3037a92b5e1a77299439640cb5d44cbe8db707b39a9d7bfcaa6f7",
+   "note": "The map's own words list Lives: Assam, Myanmar, India, Bhutan, Nepal. Blanford 1895 gives 'generally distributed in Assam', 'throughout Burma', 'unknown elsewhere in the Indian Peninsula' and 'wanting in Ceylon'. Wikipedia gives 'native to the […]', while the Cambodia, size and Arunachal Pradesh sentences do not say where the bird lives, so every claim of the note holds.",
+   "rests_on": [
+    "size4",
+    "size4",
+    "wp:Distribution_and_habitat/p1/s1",
+    "size4",
+    "size4",
+    "size4",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s2",
+    "size4",
+    "wp:Description/p1/s3",
+    "wp:Threats/p1/s6",
+    "wp:In_culture/p1/s2",
+    "wp:In_culture/p1/s3",
+    "wp:lead/p1/s6",
+    "wp:lead/p1/s7"
+   ]
+  },
+  {
+   "bird": "Buceros bicornis",
+   "fact": "ff2",
+   "kind": "say",
+   "round": "801",
+   "verdict": "true",
+   "line": "The Bombay Natural History Society’s logo was modelled on William, a great hornbill. He lived for 26 years in a cage in an office and died in 1920. People knew him better as the “office canary”.",
+   "key_sha256": "80e6d1545e3f154a1d6b9cdaf4b0c801ee61f147b6bf7ada1ca662fc69aea656",
+   "note": "Grounds say William was the […] society's logo and that Kinnear's description of him says he was \"better known as […]'\" and \"lived in a […]\". The line adds nothing beyond these words.",
+   "rests_on": [
+    "wp:Use_as_a_symbol/p1/s1",
+    "wp:Use_as_a_symbol/p1/s2",
+    "wp:Use_as_a_symbol/p2/s1"
+   ]
+  }
+ ]
+}

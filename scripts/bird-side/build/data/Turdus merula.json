@@ -1,0 +1,1071 @@
+{
+ "schema": "bird-side/1",
+ "scientific": "Turdus merula",
+ "common": "Common Blackbird",
+ "card": {
+  "id": 77,
+  "common": "Common Blackbird",
+  "set": "european",
+  "points": 4.0,
+  "wingspan_cm": 36,
+  "egg_limit": 5.0,
+  "nest": "bowl",
+  "habitats": [
+   "forest"
+  ],
+  "food": {
+   "invertebrate": 1,
+   "fruit": 2
+  },
+  "food_or": false,
+  "food_alt": false,
+  "continents": [
+   "Europe",
+   "Asia"
+  ],
+  "fact_line": "This bird was made world-famous by the Beatles.",
+  "power": "Place this bird sideways, so that it covers 2 [forest] spaces. Pay the lower egg cost.",
+  "color": "white",
+  "predator": false,
+  "from": "the site’s repository (github.com/navarog/wingsearch), src/assets/data/master.json at commit a9ccdc7 of its master branch (4 Dec 2026, 18:32 UTC)"
+ },
+ "names": [],
+ "headings": [
+  {
+   "id": "s",
+   "volume": "saunders1899",
+   "leaf": 119,
+   "page": "13",
+   "lines": [
+    [
+     119,
+     3
+    ],
+    [
+     119,
+     4
+    ]
+   ],
+   "parts": [
+    {
+     "leaf": 119,
+     "page": "13",
+     "text_layer": "THE BLACKBIRD. TuRDUS MERULA, Linnseus.",
+     "text": "THE BLACKBIRD. Turdus mérula, Linnæus.",
+     "differences": [
+      {
+       "text_layer": "TuRDUS MERULA, Linnseus",
+       "scan": "Turdus mérula, Linnæus"
+      }
+     ]
+    }
+   ],
+   "level": "species",
+   "speaks_of": "“The Blackbird”, Turdus merula, Linnæus",
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n118/mode/1up",
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  }
+ ],
+ "items": [
+  {
+   "id": "nest1",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 119,
+   "page": "13",
+   "lines": [
+    [
+     119,
+     5
+    ],
+    [
+     119,
+     10
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 119,
+     "page": "13",
+     "text_layer": "The Blackbird, \"' the Ouzel-cock so black of hue \" of Shakespeare, is of general distribution throughout the British Islands, where it ma)' be considered as a resident, excepting in some of the bleaker islands; but even in the Outer Hebrides it is increasing as a breedingspecies, and it now nests in Orkney, and is said to have done so in Shetland, to which it is chiefly an autumn and winter visitor.",
+     "text": "The Blackbird, “the Ouzel-cock so black of hue” of Shakespeare, is of general distribution throughout the British Islands, where it may be considered as a resident, excepting in some of the bleaker islands; but even in the Outer Hebrides it is increasing as a breeding-species, and it now nests in Orkney, and is said to have done so in Shetland, to which it is chiefly an autumn and winter visitor.",
+     "differences": [
+      {
+       "text_layer": "\"' the Ouzel-cock so black of hue \"",
+       "scan": "“the Ouzel-cock so black of hue”"
+      },
+      {
+       "text_layer": "ma)'",
+       "scan": "may"
+      },
+      {
+       "text_layer": "breedingspecies",
+       "scan": "breeding-species"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n118/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n118/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 3 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "range1",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 119,
+   "page": "13",
+   "lines": [
+    [
+     119,
+     10
+    ],
+    [
+     119,
+     15
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 119,
+     "page": "13",
+     "text_layer": "Like the Mistle-Thrush, and probably for the same reasons, the Blackbird has spread northward and westward of late years; in several places supplanting the Ring-Ouzel: Avhile in addition to our native-bred birds, some of which are partially migrator}-, large numbers visit us in autumn and winter.",
+     "text": "Like the Mistle-Thrush, and probably for the same reasons, the Blackbird has spread northward and westward of late years; in several places supplanting the Ring-Ouzel; while in addition to our native-bred birds, some of which are partially migratory, large numbers visit us in autumn and winter.",
+     "differences": [
+      {
+       "text_layer": "Ring-Ouzel: Avhile",
+       "scan": "Ring-Ouzel; while"
+      },
+      {
+       "text_layer": "migrator}-,",
+       "scan": "migratory,"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n118/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n118/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 2 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "range2",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 119,
+   "page": "13",
+   "lines": [
+    [
+     119,
+     16
+    ],
+    [
+     119,
+     18
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 119,
+     "page": "13",
+     "text_layer": "In the Faroes the Blackbird has occurred in spring , it undoubtedly wandered to Iceland in the winter of 1877, and it has been recorded from the island of Jan INIayen.",
+     "text": "In the Færoes the Blackbird has occurred in spring; it undoubtedly wandered to Iceland in the winter of 1877, and it has been recorded from the island of Jan Mayen.",
+     "differences": [
+      {
+       "text_layer": "Faroes",
+       "scan": "Færoes"
+      },
+      {
+       "text_layer": "spring , it",
+       "scan": "spring; it"
+      },
+      {
+       "text_layer": "INIayen",
+       "scan": "Mayen"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n118/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n118/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 3 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "nest2",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 119,
+   "page": "13",
+   "lines": [
+    [
+     119,
+     18
+    ],
+    [
+     119,
+     22
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 119,
+     "page": "13",
+     "text_layer": "About 67° N. lat. in Norway appears to be its highest breeding-range; south of which it is found nesting down to the Azores, Madeira, the Canaries, both sides of the Mediterranean, Asia Minor, and even in the sultr}- depths of the Ghor in Palestine.",
+     "text": "About 67° N. lat. in Norway appears to be its highest breeding-range; south of which it is found nesting down to the Azores, Madeira, the Canaries, both sides of the Mediterranean, Asia Minor, and even in the sultry depths of the Ghôr in Palestine.",
+     "differences": [
+      {
+       "text_layer": "sultr}-",
+       "scan": "sultry"
+      },
+      {
+       "text_layer": "Ghor",
+       "scan": "Ghôr"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n118/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n118/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 2 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "name1",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 119,
+   "page": "13",
+   "lines": [
+    [
+     119,
+     22
+    ],
+    [
+     120,
+     3
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 119,
+     "page": "13",
+     "text_layer": "In Russia it does not appear to",
+     "text": "In Russia it does not appear to",
+     "differences": []
+    },
+    {
+     "leaf": 120,
+     "page": "14",
+     "text_layer": "range further north or east than the valley of the Volga; being represented in Turkestan, Afghanistan, and Kashmir by a larger resident species or form, which Seebohm named Mcriila maxima.",
+     "text": "range further north or east than the valley of the Volga; being represented in Turkestan, Afghanistan, and Kashmir by a larger resident species or form, which Seebohm named Merula maxima.",
+     "differences": [
+      {
+       "text_layer": "Mcriila",
+       "scan": "Merula"
+      }
+     ],
+     "joins": "continues"
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n118/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n118/mode/1up",
+    "https://archive.org/details/illustratedmanua00saun/page/n119/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "range3",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 120,
+   "page": "14",
+   "lines": [
+    [
+     120,
+     4
+    ],
+    [
+     120,
+     5
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 120,
+     "page": "14",
+     "text_layer": "In winter its numbers in southern countries are considerably increased by migrants from the north.",
+     "text": "In winter its numbers in southern countries are considerably increased by migrants from the north.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n119/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n119/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "nest3",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 120,
+   "page": "14",
+   "lines": [
+    [
+     120,
+     6
+    ],
+    [
+     120,
+     9
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 120,
+     "page": "14",
+     "text_layer": "The usual nesting-places selected by the Blackbird are bushes, especially evergreens and hedge-rows; occasionally the ground; but the nest differs from that of the Thrush in being lined with dry grasses.",
+     "text": "The usual nesting-places selected by the Blackbird are bushes, especially evergreens and hedge-rows; occasionally the ground; but the nest differs from that of the Thrush in being lined with dry grasses.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n119/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n119/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "nest4",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 120,
+   "page": "14",
+   "lines": [
+    [
+     120,
+     9
+    ],
+    [
+     120,
+     10
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 120,
+     "page": "14",
+     "text_layer": "The 4-6 eggs are of a greenish-blue, spotted and streaked with reddish-brown: measurements i\"i by '85 in.",
+     "text": "The 4–6 eggs are of a greenish-blue, spotted and streaked with reddish-brown: measurements 1·1 by ·85 in.",
+     "differences": [
+      {
+       "text_layer": "i\"i by '85 in",
+       "scan": "1·1 by ·85 in"
+      },
+      {
+       "text_layer": "4-6",
+       "scan": "4–6"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n119/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n119/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 2 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "nest6",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 120,
+   "page": "14",
+   "lines": [
+    [
+     120,
+     15
+    ],
+    [
+     120,
+     17
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 120,
+     "page": "14",
+     "text_layer": "Several broods are hatched during the season, the first often by the end of March.",
+     "text": "Several broods are hatched during the season, the first often by the end of March.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n119/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n119/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "voice1",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 120,
+   "page": "14",
+   "lines": [
+    [
+     120,
+     17
+    ],
+    [
+     120,
+     19
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 120,
+     "page": "14",
+     "text_layer": "The old birds are much more shy during the breedingseason than is the Song-Thrush, but the cock, especially at pairingtime, is very quarrelsome.",
+     "text": "The old birds are much more shy during the breeding-season than is the Song-Thrush, but the cock, especially at pairing-time, is very quarrelsome.",
+     "differences": [
+      {
+       "text_layer": "breedingseason",
+       "scan": "breeding-season"
+      },
+      {
+       "text_layer": "pairingtime",
+       "scan": "pairing-time"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n119/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n119/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 2 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "food1",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 120,
+   "page": "14",
+   "lines": [
+    [
+     120,
+     19
+    ],
+    [
+     120,
+     21
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 120,
+     "page": "14",
+     "text_layer": "The food consists of worms, insects and their larvae, slugs and snails, with seeds, hawthorn- and other berries m winter, and fruit in summer.",
+     "text": "The food consists of worms, insects and their larvæ, slugs and snails, with seeds, hawthorn- and other berries in winter, and fruit in summer.",
+     "differences": [
+      {
+       "text_layer": "larvae",
+       "scan": "larvæ"
+      },
+      {
+       "text_layer": "berries m winter",
+       "scan": "berries in winter"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n119/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n119/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 2 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "voice2",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 120,
+   "page": "14",
+   "lines": [
+    [
+     120,
+     21
+    ],
+    [
+     120,
+     25
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 120,
+     "page": "14",
+     "text_layer": "The Blackbird's powerful song — heard at its best after an April shower — makes it a favourite for the cage, and it is further gifted with a considerable power of mimicry; while its noisy, rattling alarm-note, as it flits from the hedge-rows or copses to which it is partial, must be familiar to every one.",
+     "text": "The Blackbird’s powerful song—heard at its best after an April shower—makes it a favourite for the cage, and it is further gifted with a considerable power of mimicry; while its noisy, rattling alarm-note, as it flits from the hedge-rows or copses to which it is partial, must be familiar to every one.",
+     "differences": [
+      {
+       "text_layer": "song — heard at its best after an April shower — makes",
+       "scan": "song—heard at its best after an April shower—makes"
+      },
+      {
+       "text_layer": "Blackbird's",
+       "scan": "Blackbird’s"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n119/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n119/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 2 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "habits1",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 120,
+   "page": "14",
+   "lines": [
+    [
+     120,
+     25
+    ],
+    [
+     120,
+     27
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 120,
+     "page": "14",
+     "text_layer": "A peculiarity by which the Blackbird may be recognized, even in a bad light, is its habit of sharply raising its tail the moment it perches.",
+     "text": "A peculiarity by which the Blackbird may be recognized, even in a bad light, is its habit of sharply raising its tail the moment it perches.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n119/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n119/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "food2",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 120,
+   "page": "14",
+   "lines": [
+    [
+     120,
+     28
+    ],
+    [
+     120,
+     29
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 120,
+     "page": "14",
+     "text_layer": "As in the case of the Song-Thrush, the young of this species sometimes assist the parents in feeding the second brood.",
+     "text": "As in the case of the Song-Thrush, the young of this species sometimes assist the parents in feeding the second brood.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n119/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n119/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "size1",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 120,
+   "page": "14",
+   "lines": [
+    [
+     120,
+     30
+    ],
+    [
+     120,
+     31
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 120,
+     "page": "14",
+     "text_layer": "The adult male has the entire plumage glossy-black; bill and edges of the eyelids orange-yellow; legs and feet brownish-black.",
+     "text": "The adult male has the entire plumage glossy-black; bill and edges of the eyelids orange-yellow; legs and feet brownish-black.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n119/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n119/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "size2",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 120,
+   "page": "14",
+   "lines": [
+    [
+     120,
+     32
+    ],
+    [
+     120,
+     32
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 120,
+     "page": "14",
+     "text_layer": "Length lo'i in.; wing 5 in.",
+     "text": "Length 10·1 in.; wing 5 in.",
+     "differences": [
+      {
+       "text_layer": "lo'i",
+       "scan": "10·1"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n119/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n119/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "number2",
+   "kind": "number",
+   "volume": "saunders1899",
+   "leaf": 120,
+   "page": "14",
+   "lines": [
+    [
+     120,
+     32
+    ],
+    [
+     120,
+     32
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 120,
+     "page": "14",
+     "text_layer": "Length lo'i in.",
+     "text": "Length 10·1 in.",
+     "differences": [
+      {
+       "text_layer": "lo'i",
+       "scan": "10·1"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n119/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n119/mode/1up"
+   ],
+   "label": "Length",
+   "value": "10·1",
+   "unit": "inches",
+   "conversion": {
+    "unit": "cm",
+    "factor": 2.54,
+    "decimals": 1,
+    "value": "25.7",
+    "how": "1 inch = 2.54 cm"
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "number1",
+   "kind": "number",
+   "volume": "saunders1899",
+   "leaf": 120,
+   "page": "14",
+   "lines": [
+    [
+     120,
+     32
+    ],
+    [
+     120,
+     32
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 120,
+     "page": "14",
+     "text_layer": "wing 5 in.",
+     "text": "wing 5 in.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n119/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n119/mode/1up"
+   ],
+   "label": "Wing",
+   "value": "5",
+   "unit": "inches",
+   "conversion": {
+    "unit": "cm",
+    "factor": 2.54,
+    "decimals": 1,
+    "value": "12.7",
+    "how": "1 inch = 2.54 cm"
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "habitat1",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 120,
+   "page": "14",
+   "lines": [
+    [
+     120,
+     32
+    ],
+    [
+     120,
+     35
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 120,
+     "page": "14",
+     "text_layer": "The female is umber-brown, paler and more rufous on the throat and breast, with darker streaks — some mountain forms being exceptionally light-coloured; bill and legs brownish.",
+     "text": "The female is umber-brown, paler and more rufous on the throat and breast, with darker streaks—some mountain forms being exceptionally light-coloured; bill and legs brownish.",
+     "differences": [
+      {
+       "text_layer": "streaks — some",
+       "scan": "streaks—some"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n119/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n119/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "nest7",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 120,
+   "page": "14",
+   "lines": [
+    [
+     120,
+     35
+    ],
+    [
+     120,
+     38
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 120,
+     "page": "14",
+     "text_layer": "The young male can be distinguished in the nest by its stouter bill and darker hue, especially along the carpal joint; and if a few of the first brown feathers of the breast be pulled out, these will be reproduced of a black colour.",
+     "text": "The young male can be distinguished in the nest by its stouter bill and darker hue, especially along the carpal joint; and if a few of the first brown feathers of the breast be pulled out, these will be reproduced of a black colour.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n119/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n119/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  }
+ ],
+ "page": {
+  "new_layout": {
+   "all": {
+    "items": [
+     "nest1",
+     "range1",
+     "range2",
+     "nest2",
+     "name1",
+     "range3",
+     "nest3",
+     "nest4",
+     "nest6",
+     "voice1",
+     "food1",
+     "voice2",
+     "habits1",
+     "food2",
+     "size1",
+     "size2",
+     "number2",
+     "number1",
+     "habitat1",
+     "nest7"
+    ]
+   }
+  }
+ },
+ "left_out": [],
+ "dropped": [
+  {
+   "item": "nest5",
+   "leaf": 120,
+   "parts": [
+    [
+     "Blue varieties resembUng",
+     "forward (Tr."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept: the first half of one sentence, which the chooser broke at an abbreviation inside a reference in brackets; the page has twenty passages without it"
+  },
+  {
+   "item": "name2",
+   "leaf": 120,
+   "parts": [
+    [
+     "Soc, iii, p.",
+     "a union."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept: the second half of the same broken sentence (it begins inside the reference, and “Norw.” is lost between the halves); a guess about eggs of a cross with the Song-Thrush"
+  }
+ ],
+ "uses": [
+  "nest1",
+  "range1",
+  "range2",
+  "nest2",
+  "name1",
+  "range3",
+  "nest3",
+  "nest4",
+  "nest6",
+  "voice1",
+  "food1",
+  "voice2",
+  "habits1",
+  "food2",
+  "size1",
+  "size2",
+  "number2",
+  "number1",
+  "habitat1",
+  "nest7"
+ ]
+}

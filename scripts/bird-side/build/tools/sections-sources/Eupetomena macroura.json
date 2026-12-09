@@ -1,0 +1,26 @@
+{
+ "bird": "Eupetomena macroura",
+ "files": {
+  "sections/wikipedia/Swallow-tailed_hummingbird.html": {
+   "url": "https://en.wikipedia.org/wiki/Swallow-tailed_hummingbird",
+   "fetched": "2026-12-07T13:57:42Z",
+   "bytes": 212752,
+   "sha256": "254ff4c7c15c6f16c71eafb5b49e780b41de7779c438e312484d7e26e520eee4",
+   "licence": "CC BY-SA 4.0"
+  },
+  "sections/wikidata/Q906894.json": {
+   "url": "https://www.wikidata.org/wiki/Special:EntityData/Q906894.json",
+   "fetched": "2026-12-05T05:40:57Z",
+   "bytes": 132832,
+   "sha256": "f4c0df86dd03d72253f03bdfee86dd576cf36d1bc36ccaf2a3feed535844bbaa",
+   "licence": "CC0 1.0"
+  },
+  "sections/wikidata/Q906894.html": {
+   "url": "https://www.wikidata.org/wiki/Q906894",
+   "fetched": "2026-12-07T13:57:47Z",
+   "bytes": 469031,
+   "sha256": "bbcf1474dba9b6590e4ea9c421d9bf26834655c4cdfcdcd8281b48eb9ebd44bc",
+   "licence": "CC0 1.0"
+  }
+ }
+}

@@ -1,0 +1,913 @@
+{
+ "about": "A second reader’s verdict on every line, note, title and name of a page in sections. Each reading is held to the very words read: “key_sha256” is the SHA-256 of the line, then “ ⟵ ”, then the words it rests on joined by “ ¦ ” (sections.reading_key); the generator makes those words anew from the pinned sources and looks the hash up. “rests_on” names where those words stand. The grounds themselves are not kept (they may be sentences of Wikipedia’s); a reader’s note is kept with any row of five words or more of such a sentence cut short. Written by tools/sections_readings.py.",
+ "readings": [
+  {
+   "bird": "Amandava amandava",
+   "fact": "lead1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "About as big as a sparrow, it is also called the strawberry finch or the red munia. In the breeding season the male wears red over most of his upper parts, and white spots dot his red body and the feathers of his wings.",
+   "key_sha256": "b74618c7e7fdb262c5e0ea4b9214c95a6279d9711f9c9545150c1fc318212895",
+   "note": "Grounds: \"sparrow-sized\", \"red munia or […]\" and \"white spots on […]\". Leaving out the exceptions (eye-stripe, lower belly, wings) is an allowed omission.",
+   "rests_on": [
+    "wp:lead/p1/s1",
+    "wp:lead/p1/s2",
+    "wp:Description/p1/s2",
+    "wp:Description/p1/s3"
+   ]
+  },
+  {
+   "bird": "Amandava amandava",
+   "fact": "lead1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Those colours of the males make it a popular cage bird.",
+   "key_sha256": "38c12841aff3cf11aef6cfd7a173ffa5f2e499c103722db765650d39fc371d95",
+   "note": "Grounds: \"popular as a […]\". \"Those colours\" refers back to the breeding plumage.",
+   "rests_on": [
+    "wp:lead/p1/s2"
+   ]
+  },
+  {
+   "bird": "Amandava amandava",
+   "fact": "lead2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Once breeding is over the male turns duller, though he keeps the red rump. An 1880 book says that after the breeding season he takes on the plumage of the female.",
+   "key_sha256": "f56e56bd677658bd87a6a46da5ae3aa65d0aa9c5316e4bea4edc8a026770a977",
+   "note": "Grounds: \"The non-breeding […]\". Legge's 1880 book says \"After the breeding-season the male assumes the plumage of the female\".",
+   "rests_on": [
+    "wp:Description/p1/s4",
+    "nest1"
+   ]
+  },
+  {
+   "bird": "Amandava amandava",
+   "fact": "lead3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its names tell of the trade in cage birds. Both “amandava” and “avadavat” come from Ahmedabad, a city in Gujarat, India: in former times these birds were shipped out from there for the pet trade.",
+   "key_sha256": "6d49fdc9cb56c296d0733e9cc77da346a27150fa0fa10998829c0e4747c3812e",
+   "note": "Grounds: \"derived from the […]\".",
+   "rests_on": [
+    "wp:lead/p1/s4"
+   ]
+  },
+  {
+   "bird": "Amandava amandava",
+   "fact": "look1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It is a small finch, easy to tell by two things: a rounded black tail, and a bill that is red for part of the year.",
+   "key_sha256": "baa0c9f5d5d9ee49ba2cf110f201be88307540844ba9c19ed3e4a0b38e3a7281",
+   "note": "Grounds: \"easily identified by […]\". \"Red for part of the year\" is a fair plain rendering of \"seasonally red\".",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Amandava amandava",
+   "fact": "look2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A female is duller as well, and less white spotting shows on her feathers.",
+   "key_sha256": "8540c8521c8b533c6daa1ab9210095a15a33b45a5e9f2a132bcbdcbafff283c7",
+   "note": "Grounds: \"the female is […]\".",
+   "rests_on": [
+    "wp:Description/p1/s4"
+   ]
+  },
+  {
+   "bird": "Amandava amandava",
+   "fact": "size-book",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1880 book on the birds of Sri Lanka gives the measures of one adult male, marked “Colombo, June”, in inches:",
+   "key_sha256": "fad1ed6186bfd95d6496b564ebbb218472e4f63885926d658f68b5e01bdf8666",
+   "note": "Grounds: Legge, A History of the Birds of Ceylon, 1880: \"Adult male (Colombo, June). Length 4·1 inches...\". Ceylon is Sri Lanka, and the book gives one male's measures in inches.",
+   "rests_on": [
+    "size8"
+   ]
+  },
+  {
+   "bird": "Amandava amandava",
+   "fact": "hab1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Flat plains are its main home: places where grass or crops stand tall, often with water near.",
+   "key_sha256": "92cd7bd81e95b491009570134b4fbf13e8e30ef07d22a3163ea783d126bf8bc9",
+   "note": "Grounds: \"found mainly on […]\". Both hedges are kept: \"main home\" for \"mainly\" and \"often\" for \"often\".",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s1"
+   ]
+  },
+  {
+   "bird": "Amandava amandava",
+   "fact": "hab2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In India, an 1880 book reports, it is said to take to bushy ground, gardens and sugar-cane fields, as well as grass.",
+   "key_sha256": "ea10fa562ff2f0b3facb6d7f2cec67beb5c6dfbb9a6309d445cfa1e43acc43ef",
+   "note": "Grounds: Legge 1880: \"In India it is said to affect bushy ground, gardens, and sugar-cane fields, as well as grass\". The hedge \"said to\" is kept.",
+   "rests_on": [
+    "habitat7"
+   ]
+  },
+  {
+   "bird": "Amandava amandava",
+   "fact": "hab2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The same book has it go up the Nilghiris to breed, to an elevation of 6000 feet.",
+   "key_sha256": "25cdfc2567a9db2b9b5d9862fb9ccb028a1e2f05c8cd6a7af18f7ccb5ec19655",
+   "note": "Grounds: same 1880 book: \"It ascends the Nilghiris to an elevation of 6000 feet to breed\".",
+   "rests_on": [
+    "range14"
+   ]
+  },
+  {
+   "bird": "Amandava amandava",
+   "fact": "food1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its main food is the seed of grasses. Insects such as termites are eaten as well, at times when there are some to be had.",
+   "key_sha256": "440793783bf394812abac4fe35fe76430aa04e97ea6c18170a5abb4176e2d316",
+   "note": "\"feed mainly on […]\": the line keeps both \"mainly\" and the condition.",
+   "rests_on": [
+    "wp:Behaviour_and_ecology/p1/s6"
+   ]
+  },
+  {
+   "bird": "Amandava amandava",
+   "fact": "food2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The writer of an 1880 book watched a little flock in his field: restless birds, always on the move, that clung to the stalks, reached out their heads and plucked out the seeds of the grass eagerly.",
+   "key_sha256": "946660ddeeda4a118bf6c11f06e7d69018730e0629f96f244c0dc170413d72d4",
+   "note": "Legge 1880: \"the little flock of Amaduvads which frequented my field were constantly on the move… clung actively to the stalks, and reached out their heads, plucking out the seeds of the grass with great avidity.\" The line follows these words.",
+   "rests_on": [
+    "food2"
+   ]
+  },
+  {
+   "bird": "Amandava amandava",
+   "fact": "clutch",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Eggs in a clutch, usually: about 5–6 eggs",
+   "key_sha256": "2ea5d8ae09c962105a0e6748ad73a87d84317226855323ee57868892853b2fab",
+   "note": "\"The usual clutch […]\": the line keeps \"usual\", \"about\" and the span 5–6.",
+   "rests_on": [
+    "wp:Behaviour_and_ecology/p2/s2"
+   ]
+  },
+  {
+   "bird": "Amandava amandava",
+   "fact": "nest1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The nest it builds is shaped like a globe and made from blades of grass.",
+   "key_sha256": "3715c080e0e2d9688aac0f3fd866cb7c1f8cb4155e234b480c56913e67f6ea72",
+   "note": "\"They build a […].\"",
+   "rests_on": [
+    "wp:Behaviour_and_ecology/p2/s1"
+   ]
+  },
+  {
+   "bird": "Amandava amandava",
+   "fact": "nest1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1880 book has the nest described as loosely but not untidily built of fine grass and lined with fine seed-down, with a round entrance at one side. An observer it cites found the birds fond of placing their nests at the roots of bushes.",
+   "key_sha256": "cb647465a396d6913e4c40c59581aece17b5e2a8482ce581676b076d3452dc7e",
+   "note": "Legge 1880: \"loosely but not untidily built of fine grass, and lined with fine seed-down; the entrance circular and at one side\" and \"Miss Cockburn observes that they are fond of placing their nests at the roots of bushes.\"",
+   "rests_on": [
+    "food3",
+    "nest5"
+   ]
+  },
+  {
+   "bird": "Amandava amandava",
+   "fact": "eggs1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The eggs are white. An 1880 book describes them as pointed ovals in shape, pure white and very small.",
+   "key_sha256": "cc5167e7e17076a8f90d766117b771ded72e9e3df35f2123fca364180dc13c12",
+   "note": "\"about five or […]\" and Legge 1880: \"pointed ovals in shape, pure white, and of course very small.\"",
+   "rests_on": [
+    "wp:Behaviour_and_ecology/p2/s2",
+    "size7"
+   ]
+  },
+  {
+   "bird": "Amandava amandava",
+   "fact": "nest2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1880 book gives it two broods in the year. In the plains, it says, the bird breeds from November till February and from June till August; in the Nilghiris, by a writer it cites, the season lasts from May till December.",
+   "key_sha256": "d856ad6282d9c32ce61f1899635e07d8a4c5cb229320d5f330f3db3450cada0a",
+   "note": "Legge 1880: \"two broods in the year, and breeds in the plains from November till February and from June till August; but in the Nilghiris, writes Mr. Hume, the breeding-season lasts from May till December.\"",
+   "rests_on": [
+    "nest4"
+   ]
+  },
+  {
+   "bird": "Amandava amandava",
+   "fact": "beh1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It usually goes about in small flocks. The birds fly with fast wingbeats, then drop into clumps of grass, where it is hard to watch them.",
+   "key_sha256": "8635d0fd89085c397a0bcd7ccfa53e1d7fc641001797b235d7cbbbcc66dfe3c8",
+   "note": "\"usually seen in […].\" \"Usually goes about\" keeps the hedge, though it says a little more than \"usually seen\".",
+   "rests_on": [
+    "wp:Behaviour_and_ecology/p1/s1"
+   ]
+  },
+  {
+   "bird": "Amandava amandava",
+   "fact": "beh1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Flock mates preen one another; ruffled head feathers are the invitation.",
+   "key_sha256": "9dd192d523224b55bcf17820cb951e6539519dd733b72c73b81e9cf644c6526a",
+   "note": "\"Birds of a […].\"",
+   "rests_on": [
+    "wp:Behaviour_and_ecology/p1/s5"
+   ]
+  },
+  {
+   "bird": "Amandava amandava",
+   "fact": "beh2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its call is one low note, “pseep”, a sound of its own, often given on the wing. Its song is a row of low notes.",
+   "key_sha256": "e910fa8535f546d0b8a83ee085de98ca91ed2b49f35d90d2a8be07bc8cbecc8d",
+   "note": "\"distinctive low single […]\" and \"The song is […].\"",
+   "rests_on": [
+    "wp:Behaviour_and_ecology/p1/s3",
+    "wp:Behaviour_and_ecology/p1/s4"
+   ]
+  },
+  {
+   "bird": "Amandava amandava",
+   "fact": "beh3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A pair stays together for as long as the breeding season lasts.",
+   "key_sha256": "78d6c60770b02c57030d26b7e6fcd4783aa896e336fc07badc045c4e9f1aab97",
+   "note": "\"Pairs stay together […]\" carries the line.",
+   "rests_on": [
+    "wp:Behaviour_and_ecology/p1/s2"
+   ]
+  },
+  {
+   "bird": "Amandava amandava",
+   "fact": "beh4",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1880 book says it wanders about a good deal in India: it appears suddenly in a district, stays for some time and then leaves.",
+   "key_sha256": "387e9522cb8b5ef2c8db1716bd64bc87af4f79c3a62f39804297028ef8bd471b",
+   "note": "Legge 1880: \"it wanders about a good deal in India, appearing suddenly in districts, remaining for some time, and then departing.\"",
+   "rests_on": [
+    "range5"
+   ]
+  },
+  {
+   "bird": "Amandava amandava",
+   "fact": "which",
+   "kind": "say",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "India is filled whole, though the book says the bird is not found in any part of Cutch, Kattiawar or Jodhpoor. Sri Lanka is not drawn: the book held that the birds it met there had escaped from cages. Sindh and Bengal, which the book names too, are not drawn.",
+   "key_sha256": "bc9d73772595331095ca897cff3951931e274fdfc57ed8a91f775f8a29640c6c",
+   "note": "The Cutch/Kattiawar/Jodhpoor caveat and the Sri Lanka reason (\"had escaped from confinement\") match the grounds. But \"Sindh and Bengal … are not drawn\" can mislead: the legend fills Pakistan, which holds Sindh, and India whole, which holds West Bengal, so those lands are in fact shaded.",
+   "rests_on": [
+    "range5",
+    "range14",
+    "range15",
+    "range13"
+   ]
+  },
+  {
+   "bird": "Amandava amandava",
+   "fact": "rng1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It is a bird of tropical Asia. In the Indian subcontinent it breeds during the monsoon.",
+   "key_sha256": "2824a46a8314c43bb41018e393d247b1403b032520f064e97fcf8b76187d54e1",
+   "note": "\"open fields and […].\"",
+   "rests_on": [
+    "wp:lead/p1/s2",
+    "wp:lead/p1/s3"
+   ]
+  },
+  {
+   "bird": "Amandava amandava",
+   "fact": "rng1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "One form lives in Pakistan, India, Nepal and Bangladesh. The Burmese form lives in parts of Vietnam, Thailand, Indonesia and China too. Java, further east, has a form of its own, and so has Cambodia.",
+   "key_sha256": "a51b476f240f6977fd9acff51c89b02bb8cd56467da2584c1780cad9c2eadf10",
+   "note": "The nominate form is in \"Bangladesh, India […]\"; flavidiventris is \"also found in […]\"; punicea is \"further east in Java\" and decouxi is in Cambodia.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s3"
+   ]
+  },
+  {
+   "bird": "Amandava amandava",
+   "fact": "rng2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "People have carried it far from home as well. Introduced populations exist in places around the world, among them Hawaii, Japan, Fiji, Singapore, Malaysia, Iran, Egypt, Italy, Portugal, Mexico and southern Spain.",
+   "key_sha256": "268b4aff47f25cd56fc167df3e2808ccbdfe6893870f2ccb920af31b16c2b5e3",
+   "note": "Every place named is in the list of \"several locations worldwide\"; the line only leaves some out.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p2/s1"
+   ]
+  },
+  {
+   "bird": "Amandava amandava",
+   "fact": "rng3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1880 book on the birds of Sri Lanka tells of a flock of about a dozen that its writer found near Colombo in January 1870. The birds came daily to a field of Guinea grass for about a fortnight, came again the next month, stayed a short time and disappeared.",
+   "key_sha256": "5ebcc99c82bfff6799dd111dc3625c83393769e0f6b768ac536d0ab4a99173dc",
+   "note": "\"vicinity of Colombo\", \"January 1870\", \"about a dozen birds\", \"came daily to the field for about a fortnight\", \"appeared again the following month (February)… again disappeared.\"",
+   "rests_on": [
+    "voice1",
+    "range5",
+    "habitat5"
+   ]
+  },
+  {
+   "bird": "Amandava amandava",
+   "fact": "rng3b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "At first he thought they had been set free from ships calling at the port; later, that a north-west wind might possibly have driven them down to the island. The view he found most tenable was that they had escaped from confinement, so he gave the bird no place among the island’s birds as an ordinary straggler.",
+   "key_sha256": "cbb9b7412b841f0ebe8adb3244a7d53e31655a8ff0d975f140174379712e02e2",
+   "note": "\"liberated from ships calling at the port\", \"it is possible that it may have been driven down… by the north-west wind\", and \"to me the most tenable, viz., that it had escaped from confinement… do not give it a place… as an ordinary straggler.\"",
+   "rests_on": [
+    "voice1",
+    "range5",
+    "range15"
+   ]
+  },
+  {
+   "bird": "Amandava amandava",
+   "fact": "con1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Part of Southeast Asia, at least, has seen it grow more and more uncommon. In Thailand it is described as a resident that is uncommon to rare.",
+   "key_sha256": "e21812cd9c6563c2a8d56f76d273bd77fcbc799ac1d66e615230bfcc53146421",
+   "note": "\"increasingly uncommon in […]\" and \"In Thailand… an uncommon to […].\"",
+   "rests_on": [
+    "wp:Conservation/p1/s1",
+    "wp:Conservation/p1/s2"
+   ]
+  },
+  {
+   "bird": "Amandava amandava",
+   "fact": "con2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Cambodia was already sending them to Vietnam by the thousands in the 1920s. By the early 1960s the bird was described there as uncommon and irregular, and today its numbers in Cambodia are thought low, and a worry. Even so, significant numbers still turned up in 2012 in the trade for merit release.",
+   "key_sha256": "1718a94b2c80e534e602e0f7d2d5302a30447e11b967e04dde76e604e73dc4a5",
+   "note": "\"exported by the […]\", \"significant numbers… in the merit […].\"",
+   "rests_on": [
+    "wp:Conservation/p1/s3"
+   ]
+  },
+  {
+   "bird": "Amandava amandava",
+   "fact": "con3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1880 book says they were caught in great numbers in Bengal and sent abroad.",
+   "key_sha256": "901c8a35ecd34ccb4c507c8f6f2f5d83ca66dacd8b5c09b191728429f8a4a4c7",
+   "note": "Legge 1880 p. 664 says \"They are caught in great numbers in Bengal, and sent abroad to Europe and various parts in the East\". The line keeps the place and leaves out where they were sent, which is allowed.",
+   "rests_on": [
+    "range13"
+   ]
+  },
+  {
+   "bird": "Amandava amandava",
+   "fact": "ff1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its beak keeps a calendar. From May it reddens; through November and December it darkens; in April it quickly turns black, and round it goes again. These cycles are linked to the changing length of the day through the seasons.",
+   "key_sha256": "246e3f1d76142ff259fa419722bc0026cd3a91f40151f05244991b81beab1858",
+   "note": "The grounds say the beak \"begins […]\", and the cycles are \"linked […]\". The calendar is only a figure of speech and adds no fact.",
+   "rests_on": [
+    "wp:Behaviour_and_ecology/p3/s1",
+    "wp:Behaviour_and_ecology/p3/s2",
+    "wp:Behaviour_and_ecology/p3/s3"
+   ]
+  },
+  {
+   "bird": "Amandava amandava",
+   "fact": "ff2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1880 book tells how light it is: in June a male sang a low, sweet little song from the top of a grass stalk, and the stalk scarcely bent its head under the tiny weight.",
+   "key_sha256": "e6a180748ed9b6fe189ab7ca105618b1d6994f700ef9590e0d0e1ea7cd10b33b",
+   "note": "Legge 1880 says \"In June the male bird uttered a low sweet little song when perched on the top of a grass-stalk, which scarcely bent its head beneath the tiny weight\". The line follows it closely.",
+   "rests_on": [
+    "voice3"
+   ]
+  },
+  {
+   "bird": "Amandava amandava",
+   "fact": "ff3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1880 book has it from another writer, Jerdon, that the male fights with much spirit, and that people in India kept males for that purpose.",
+   "key_sha256": "07c05a71efd8fa0db3a3907b9cc194301abd1f6e36cdbe1310e9cf8e0d60b2c1",
+   "note": "Legge 1880 says \"In India ... the male, according to Jerdon, fights with much spirit, being kept for that purpose by the natives\". \"People in India\" is a plainer word for \"the natives\" there.",
+   "rests_on": [
+    "habitat7"
+   ]
+  },
+  {
+   "bird": "Amandava amandava",
+   "fact": "nam1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In 1758 Carl Linnaeus, a naturalist from Sweden, described it formally under the name Fringilla amandava.",
+   "key_sha256": "7355180d7af1c3947647cf05d6e64014467445444f521c4b86bcdc61506f1ace",
+   "note": "The grounds say it was \"formally described […]\".",
+   "rests_on": [
+    "wp:Taxonomy/p1/s1"
+   ]
+  },
+  {
+   "bird": "Amandava amandava",
+   "fact": "nam1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "His description rested on a cock and a hen of the “Amaduvads” that Eleazar Albin, an English naturalist, had described and pictured in 1738.",
+   "key_sha256": "852f6a15f159c529b2c939255c25ad687a3d9c2932b6c78f4a7552183b5eff57",
+   "note": "The grounds say Linnaeus based his […].",
+   "rests_on": [
+    "wp:Taxonomy/p1/s2"
+   ]
+  },
+  {
+   "bird": "Amandava amandava",
+   "fact": "nam2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1880 book heads its account “Estrelda amandava”, and calls the bird the Red Waxbill.",
+   "key_sha256": "e6b0ab8fb1b3e3e6e75e093b4acca006b21bc2128bf64d3b3d415b251f6d7baf",
+   "note": "Legge 1880 p. 662 heads the account \"ESTRELDA AMANDAVA. (THE RED WAXBILL.)\".",
+   "rests_on": [
+    "H:s"
+   ]
+  },
+  {
+   "bird": "Amandava amandava",
+   "fact": "nam2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Today the bird is placed in a genus called Amandava, which Edward Blyth, an English zoologist, introduced in 1836. Jean Delacour had put it in the genus Estrilda, and for a while others followed; studies of form, behaviour, biochemistry and DNA now support setting it apart in Amandava.",
+   "key_sha256": "0bf49a736874ef7f4e6ad28ef0b9f03ffe255f623345d8bd00f537037f7aa13e",
+   "note": "The grounds give the genus Amandava, introduced in 1836 […]. They also say Delacour earlier put it in Estrilda, a placement \"followed for a while\", and that morphological, behavioural, biochemical […] Amandava.",
+   "rests_on": [
+    "wp:Taxonomy/p1/s4",
+    "wp:Taxonomy/p2/s1",
+    "wp:Taxonomy/p2/s2"
+   ]
+  },
+  {
+   "bird": "Amandava amandava",
+   "fact": "nam3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The same book lists names used in India: Amaduvad among Europeans; Lal for the male and Munia for the female, but usually Lal-munia (marked “Hind.”); and Yerra jinuwayi in Telugu.",
+   "key_sha256": "f413769d297ccf3fcc52af575beb5cd383901760a6b046721490f53e78c42191",
+   "note": "The line matches \"Amaduvad, Europeans in India. Lal (male), Munia (female), but usually Lal-munia, Hind.; Yerra jinuwayi, Telugu\". The book is the same Legge 1880, p. 662.",
+   "rests_on": [
+    "name4"
+   ]
+  },
+  {
+   "bird": "Amandava amandava",
+   "fact": "nf-span",
+   "kind": "none",
+   "round": "601",
+   "verdict": "true",
+   "line": "Looked for, and not found: a wingspan. Read for it: Wikipedia, “Red avadavat”, the revision of 23 November 2026: no sentence gives one. Wikidata, item Q73741, revision 2573755830: no wingspan. Legge, 1880, vol. 2, p. 662: the only measure of a wing is “wing 1·6”; no spread of the wings is given.",
+   "key_sha256": "32d376ade84d7940ac7e95d63deb05e3ccec5a0d0be15a0f58bbacd1b1be8d08",
+   "note": "No sentence, list, caption or box row of the article gives a wingspan, and Wikidata has no P2050 statement. Legge p. 662 gives only \"wing 1·6\" and no spread of the wings."
+  },
+  {
+   "bird": "Amandava amandava",
+   "fact": "note-1",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wikidata’s figure. It names one work, on the body sizes of birds, as its source.",
+   "key_sha256": "855a9581b38a3a18cbde9f47765709c9edfb9cb1d0beade05fb8fd9615a6ea6e",
+   "note": "Wikidata gives mass 9.9 gram as adult weight. It names one source, \"AVIAN BODY SIZES IN RELATION TO FECUNDITY, MATING SYSTEM, DISPLAY BEHAVIOR, AND RESOURCE SHARING\", which is a work on the body sizes of birds.",
+   "rests_on": [
+    "wd:P2067:2"
+   ]
+  },
+  {
+   "bird": "Amandava amandava",
+   "fact": "note-2",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The words under the pictures are Wikipedia’s. A scarab beetle stands for “insects”.",
+   "key_sha256": "5d25b9baa549e572af7b322186d4447334264a588df0210207ee810ed15c7f80",
+   "note": "\"seeds\" and \"insects\" are words of the sentence \"They feed mainly […]\". The scarab picture was judged a stand-in for \"insects\".",
+   "rests_on": [
+    "wp:Behaviour_and_ecology/p1/s6",
+    "wp:Behaviour_and_ecology/p1/s6"
+   ]
+  },
+  {
+   "bird": "Amandava amandava",
+   "fact": "note-3",
+   "kind": "note",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "The book names “do not give it a place in the Ceylonese avifauna as an ordinary straggler to the island”, and the map does not draw it: the book holds that the birds it met there had escaped from confinement, and gives the bird no place among the island’s birds.",
+   "key_sha256": "d36664e6201c040ffe8775939da5d8219646fbd3cc0351be6ca1141725cc6583",
+   "note": "The book says the most tenable view is \"that it had escaped from confinement\" and gives it no place in the Ceylonese avifauna \"as an ordinary straggler to the island\". The note's \"no place among the island's birds\" drops that qualifier and can be read as a wider exclusion.",
+   "rests_on": [
+    "range15"
+   ]
+  },
+  {
+   "bird": "Amandava amandava",
+   "fact": "note-4",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “common in Sindh during the inundation”, and the map does not draw it: a province, named as where the bird is common while the floods last.",
+   "key_sha256": "1328da0d67173fa2de2c0578b31f43f92adf789d051b3931ff4eb0c7afb9ad2d",
+   "note": "The book says \"it is common in Sindh during the inundation\". \"While the floods last\" is a plain rendering of \"during the inundation\".",
+   "rests_on": [
+    "range14"
+   ]
+  },
+  {
+   "bird": "Amandava amandava",
+   "fact": "note-5",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “caught in great numbers in Bengal”, and the map does not draw it: a province, named as where the birds are caught to be sent abroad.",
+   "key_sha256": "e91e68985c2802f96b48a6ec7274116f32a25927fe573571f47c0e4ef5109671",
+   "note": "The book says \"They are caught in great numbers in Bengal, and sent abroad to Europe and various parts in the East\", which matches \"caught to be sent abroad\".",
+   "rests_on": [
+    "range13"
+   ]
+  },
+  {
+   "bird": "Amandava amandava",
+   "fact": "note-6",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "India is filled from a book of 1880, the places marked “Wikipedia” for one sentence of the article; Myanmar is filled for the form that sentence calls Burmese. China, Thailand and Vietnam are filled whole, though the sentence speaks only of parts of them; of Indonesia only Java is filled. Tropical Asia and the Indian subcontinent, named whole in the first line below, and Southeast Asia, named in Conservation, are not filled as regions. Not filled either: Sri Lanka, where the 1880 book took the birds it met for escaped cage birds; and Hawaii, Japan, Fiji, Singapore, Malaysia, Iran, Egypt, Italy, Portugal, Mexico and southern Spain, where people introduced the bird.",
+   "key_sha256": "582804a510582bc6834bb701f43bfc851e6d47028fd58d76c46de5e600dbf590",
+   "note": "The map's list matches the note: India from the book; Pakistan, Nepal and Bangladesh from the sentence; Myanmar for the \"Burmese form\"; China, Thailand and Vietnam whole though the sentence says \"parts of\"; only the Java provinces of Indonesia. Sri Lanka and the introduced places are not filled, and the book's \"escaped from confinement\" fairly supports \"escaped cage birds\".",
+   "rests_on": [
+    "range5",
+    "wp:Distribution_and_habitat/p1/s3",
+    "wp:Distribution_and_habitat/p1/s3",
+    "wp:Distribution_and_habitat/p1/s3",
+    "wp:Distribution_and_habitat/p1/s3",
+    "wp:Distribution_and_habitat/p1/s3",
+    "wp:Distribution_and_habitat/p1/s3",
+    "wp:Distribution_and_habitat/p1/s3",
+    "wp:Distribution_and_habitat/p1/s3",
+    "wp:Distribution_and_habitat/p1/s3",
+    "range15",
+    "wp:lead/p1/s2",
+    "wp:lead/p1/s3",
+    "wp:Distribution_and_habitat/p1/s3",
+    "wp:Distribution_and_habitat/p2/s1",
+    "voice1",
+    "range5",
+    "habitat5",
+    "voice1",
+    "range5",
+    "range15",
+    "wp:Conservation/p1/s1",
+    "wp:Conservation/p1/s2"
+   ]
+  },
+  {
+   "bird": "Amandava amandava",
+   "fact": "map-1",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “India” (a country of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “it wanders about a good deal in India”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "ec2824c1f8e289b3cdacf75f98b2fd2c03756dec2523ee05d2b82fbad2a26144",
+   "note": "The book says \"it wanders about a good deal in India\" and \"it occurs in the south of the peninsula\", so the bird is found in India. The book describes wandering visits rather than a fixed range, but under the rule a book naming part of an area is no fault.",
+   "rests_on": [
+    "range5"
+   ]
+  },
+  {
+   "bird": "Amandava amandava",
+   "fact": "map-2",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Pakistan” is filled and listed under “Lives”, for these words of Wikipedia’s: “Pakistan”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "7bea005ad4191adea3d7a8cbb7fcf9f0292450cd5c9b12fed5aef56a1cb90207",
+   "note": "\"The nominate subspecies ... is found in […]\" names Pakistan without a hedge.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s3"
+   ]
+  },
+  {
+   "bird": "Amandava amandava",
+   "fact": "map-3",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Nepal” is filled and listed under “Lives”, for these words of Wikipedia’s: “Nepal”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "4b8bdd650e5324dfb43d421f41f09bff06805cc461d5ae9976c9595c4b2bdfc1",
+   "note": "\"is found in […]\" names Nepal without a hedge.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s3"
+   ]
+  },
+  {
+   "bird": "Amandava amandava",
+   "fact": "map-4",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Bangladesh” is filled and listed under “Lives”, for these words of Wikipedia’s: “Bangladesh”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "a0ec456cfbfe11e7789272a26764e66d535a07061c14f219f663cd7b26ef6751",
+   "note": "\"is found in […]\" names Bangladesh without a hedge.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s3"
+   ]
+  },
+  {
+   "bird": "Amandava amandava",
+   "fact": "map-5",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Myanmar” is filled and listed under “Lives”, for these words of Wikipedia’s: “Burmese”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "19dfd3f6a1199423c82e2a479388f655e96b906293a950895057de57c9fa814f",
+   "note": "\"the Burmese form […]...)\": the subspecies is named for Burma and the \"also found in\" places it there first. That says the bird lives in Myanmar, with no hedge.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s3"
+   ]
+  },
+  {
+   "bird": "Amandava amandava",
+   "fact": "map-6",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “People's Republic of China” is filled and listed under “Lives”, for these words of Wikipedia’s: “China”. The page fills it by this clause of its rule: the sentence names a part of the land; a part fills the land whole, as a book’s part does.",
+   "key_sha256": "13d69e3e777bc2c58718ea443239318232c919e512bfdfb22fb1f2538667c540",
+   "note": "\"also found in […]\" says the bird lives in China. It names only a part of the land, which the rule's clause allows.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s3"
+   ]
+  },
+  {
+   "bird": "Amandava amandava",
+   "fact": "map-7",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Thailand” is filled and listed under “Lives”, for these words of Wikipedia’s: “Thailand”. The page fills it by this clause of its rule: the sentence names a part of the land; a part fills the land whole, as a book’s part does.",
+   "key_sha256": "366243188580c129c06c604af2108ac146f6f0c51924b45da230a1845290cc0e",
+   "note": "\"also found in […]\" covers Thailand too. The bird is said to be found there, and a part fills the land under the rule.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s3"
+   ]
+  },
+  {
+   "bird": "Amandava amandava",
+   "fact": "map-8",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Vietnam” is filled and listed under “Lives”, for these words of Wikipedia’s: “Vietnam”. The page fills it by this clause of its rule: the sentence names a part of the land; a part fills the land whole, as a book’s part does.",
+   "key_sha256": "addfce54ef6c0ee093b6e3f1006cbe9ba915bba0b2b7e05cee1bceb320bbc5a1",
+   "note": "\"also found in […] ... Vietnam\" says the bird is found in a part of Vietnam, which fills the land under the stated clause.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s3"
+   ]
+  },
+  {
+   "bird": "Amandava amandava",
+   "fact": "map-9",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Cambodia” is filled and listed under “Lives”, for these words of Wikipedia’s: “Cambodia”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "9d55a0da4e58585a2b8fb6ee2fac2dcde135233df1e2e39290dc06ac1015c199",
+   "note": "\"the population further […] Cambodia, decouxi\" names a population of the bird in Cambodia, with no hedge.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s3"
+   ]
+  },
+  {
+   "bird": "Amandava amandava",
+   "fact": "map-10",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the areas “Banten”, “Jakarta Raya”, “Jawa Barat”, “Jawa Tengah”, “Yogyakarta” and “Jawa Timur” are filled and listed under “Lives”, for these words of Wikipedia’s: “Java”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "bbe752e38888d642b68a7577f5c728586e101224fefb00b8daab58321e7119a9",
+   "note": "\"the population further […]\" names Java as a place of the bird. Banten, Jakarta Raya, Jawa Barat, Jawa Tengah, Yogyakarta and Jawa Timur are the areas that make up Java.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s3"
+   ]
+  },
+  {
+   "bird": "Amandava amandava",
+   "fact": "status-read-1",
+   "kind": "status",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wikidata gives this bird the Red List status “least concern” (from the Red List’s edition of 2021). The sentence of Wikipedia’s given as the ground states no other Red List status of the bird, and no newer year for its Red List status: the page need not show it beside Wikidata’s.",
+   "key_sha256": "7c0a45d66bd6d0d7c130b80b527c7543d6e9c7d5c67203dbab84969292949ab1",
+   "note": "\"the current conservation […])\" states only Least Concern and gives no year, so no newer year either.",
+   "rests_on": [
+    "wp:Conservation/p1/s1"
+   ]
+  },
+  {
+   "bird": "Amandava amandava",
+   "fact": "label-1",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "A grown bird’s weight",
+   "key_sha256": "ce51e81b09e30f1121190ff302016ae397f8d772b3fd626c766d65d09282b546",
+   "note": "Wikidata's \"mass: 9.9 gram; ... object of statement has role: adult weight\" carries \"A grown bird's weight\".",
+   "rests_on": [
+    "wd:P2067:2"
+   ]
+  },
+  {
+   "bird": "Amandava amandava",
+   "fact": "label-2",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "The strawberry finch",
+   "key_sha256": "d0ba83ed90637b36ed748d9855f801e389ea580b1abc68130f74f48dca8e7e86",
+   "note": "\"The red avadavat […]\": the title is one of the bird's names as the article gives it, and claims nothing more.",
+   "rests_on": [
+    "wp:lead/p1/s1",
+    "wp:lead/p1/s2",
+    "wp:Description/p1/s2",
+    "wp:Description/p1/s3",
+    "wp:lead/p1/s2",
+    "wd:P2067:2",
+    "wp:Description/p1/s4",
+    "nest1",
+    "wp:lead/p1/s4"
+   ]
+  },
+  {
+   "bird": "Amandava amandava",
+   "fact": "label-3",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Size and look",
+   "key_sha256": "fca38972e74d36af89d5c9c61b9d903b1264c814ed3bca2449d6ce26e69959b2",
+   "note": "The part gives the look (\"rounded black tail\", \"bill that is […]\", the duller female) and the size (\"small finch\", Legge's \"Length 4·1 inches; wing 1·6...\"), which \"Size and look\" covers.",
+   "rests_on": [
+    "wp:Description/p1/s1",
+    "wp:Description/p1/s4",
+    "size8",
+    "size8"
+   ]
+  },
+  {
+   "bird": "Amandava amandava",
+   "fact": "label-4",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the game card, the nest is:",
+   "key_sha256": "248b79cfcb03da0417a0a9ea502bf026f058f41350eb4da703d7f8016e7621a5",
+   "note": "The game card prints \"nest: wild\" and the label \"On the game card, the nest is:\" stands over \"wild\", claiming nothing more than the card says.",
+   "rests_on": [
+    "card:nest"
+   ]
+  },
+  {
+   "bird": "Amandava amandava",
+   "fact": "which",
+   "kind": "say",
+   "round": "602",
+   "verdict": "true",
+   "line": "India is filled whole, though the book says the bird is not found in any part of Cutch, Kattiawar or Jodhpoor. Sri Lanka is not drawn: the book held that the birds it met there had escaped from cages. Sindh and Bengal, which the book names too, are no places of their own on the map: they lie in lands that are filled for other words (India for the book, Pakistan and Bangladesh for a sentence of Wikipedia’s).",
+   "key_sha256": "cedc4baaf541e8ac7f041494ee5dae237cfe424281e0859fa348eccb078afa7a",
+   "note": "The line matches the book: \"wanders about a good deal in India\" but \"not found ... in any part of Cutch, Kattiawar, or Jodhpoor\", \"common in Sindh\", \"caught in great numbers in Bengal\". The legend fills India from the book and Pakistan and Bangladesh from Wikipedia. \"Escaped from cages\" plainly restates \"escaped from confinement\", which the book gives as the view \"to me the most tenable\"; the author's meeting the bird rests on \"I first discovered it in January 1870\".",
+   "rests_on": [
+    "range5",
+    "range14",
+    "range15",
+    "range13"
+   ]
+  },
+  {
+   "bird": "Amandava amandava",
+   "fact": "note-3",
+   "kind": "note",
+   "round": "602",
+   "verdict": "true",
+   "line": "The book names “do not give it a place in the Ceylonese avifauna as an ordinary straggler to the island”, and the map does not draw it: the book holds that the birds it met there had escaped from confinement, and does not give the bird a place among the island’s birds as an ordinary straggler.",
+   "key_sha256": "db45b86535996c78c6b126d5ad9d645500a61e1662f1b2c97bbdc37ea26d85d0",
+   "note": "The book says \"it had escaped from confinement; and I accordingly do not give it a place in the Ceylonese avifauna as an ordinary straggler to the island\". The note restates this without adding to it.",
+   "rests_on": [
+    "range15"
+   ]
+  },
+  {
+   "bird": "Amandava amandava",
+   "fact": "note-6",
+   "kind": "note",
+   "round": "605",
+   "verdict": "true",
+   "line": "India is filled from a book of 1880, the places marked “Wikipedia” for one sentence of the article; Myanmar is filled for the form that sentence calls Burmese. China, Thailand and Vietnam are filled whole, though the sentence speaks only of parts of them; of Indonesia only Java is filled. Tropical Asia and the Indian subcontinent, named whole in the first line below, are not filled as regions; nor is Southeast Asia, where a line further down the page tells of a decline. Sri Lanka is not filled: the 1880 book took the birds it met there for escaped cage birds. Hawaii, Japan, Fiji, Singapore, Malaysia, Iran, Egypt, Italy, Portugal, Mexico and southern Spain are not filled either: people introduced the bird there.",
+   "key_sha256": "6f7fa03cc34b854748441112e4d2e8d547be8380f64c2309f3e7c0bee63ef432",
+   "note": "The map's Lives list matches the note: India, Pakistan, Nepal, Bangladesh, Myanmar, China, Thailand, Vietnam, Cambodia and only the Java provinces of Indonesia, with Sri Lanka and the introduced lands unfilled. The note itself says Myanmar is filled only for 'the Burmese form' and that China, Thailand and Vietnam stand for 'parts of' them; 'escaped cage birds' fairly renders Legge's 'escaped from confinement', and 1880 is the book's year.",
+   "rests_on": [
+    "range5",
+    "wp:Distribution_and_habitat/p1/s3",
+    "wp:Distribution_and_habitat/p1/s3",
+    "wp:Distribution_and_habitat/p1/s3",
+    "wp:Distribution_and_habitat/p1/s3",
+    "wp:Distribution_and_habitat/p1/s3",
+    "wp:Distribution_and_habitat/p1/s3",
+    "wp:Distribution_and_habitat/p1/s3",
+    "wp:Distribution_and_habitat/p1/s3",
+    "wp:Distribution_and_habitat/p1/s3",
+    "range15",
+    "wp:lead/p1/s2",
+    "wp:lead/p1/s3",
+    "wp:Distribution_and_habitat/p1/s3",
+    "wp:Distribution_and_habitat/p2/s1",
+    "voice1",
+    "range5",
+    "habitat5",
+    "voice1",
+    "range5",
+    "range15",
+    "wp:Conservation/p1/s1",
+    "wp:Conservation/p1/s2"
+   ]
+  }
+ ]
+}

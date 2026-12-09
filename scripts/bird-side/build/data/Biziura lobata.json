@@ -1,0 +1,605 @@
+{
+ "schema": "bird-side/1",
+ "scientific": "Biziura lobata",
+ "common": "Musk Duck",
+ "card": {
+  "id": 315,
+  "common": "Musk Duck",
+  "set": "oceania",
+  "points": 2.0,
+  "wingspan_cm": 87,
+  "egg_limit": 2.0,
+  "nest": "ground",
+  "habitats": [
+   "wetland"
+  ],
+  "food": {
+   "invertebrate": 1,
+   "seed": 1,
+   "fish": 1
+  },
+  "food_or": true,
+  "food_alt": false,
+  "continents": [
+   "Oceania"
+  ],
+  "fact_line": "This duck’s musky odor comes from a gland on its rump, not the hanging lobe of skin under its bill.",
+  "power": "Draw 1 face-up [card] from the tray with a [ground] or [star] nest. You may reset or refill the tray before doing so.",
+  "color": "brown",
+  "predator": false,
+  "from": "the site’s repository (github.com/navarog/wingsearch), src/assets/data/master.json at commit a9ccdc7 of its master branch (4 Dec 2026, 18:32 UTC)"
+ },
+ "names": [],
+ "headings": [
+  {
+   "id": "s",
+   "volume": "gould1865-2",
+   "leaf": 393,
+   "page": "381",
+   "lines": [
+    [
+     393,
+     18
+    ],
+    [
+     393,
+     19
+    ]
+   ],
+   "parts": [
+    {
+     "leaf": 393,
+     "page": "381",
+     "text_layer": "Sp. 595. BIZIURA LOBATA. Musx-Dvcx.",
+     "text": "Sp. 595. BIZIURA LOBATA. Musk-Duck.",
+     "differences": [
+      {
+       "text_layer": "Musx-Dvcx.",
+       "scan": "Musk-Duck."
+      }
+     ]
+    }
+   ],
+   "level": "species",
+   "speaks_of": "“Biziura lobata”, “Musk-Duck”: the card’s bird under the card’s own scientific name",
+   "scan": "https://archive.org/details/handbooktobirdso02gou/page/n392/mode/1up",
+   "note": "The print sets the English name in capitals and small capitals; it is set here with small letters after the first of each word.",
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  }
+ ],
+ "items": [
+  {
+   "id": "range1",
+   "kind": "quotation",
+   "volume": "gould1865-2",
+   "leaf": 393,
+   "page": "381",
+   "lines": [
+    [
+     393,
+     29
+    ],
+    [
+     393,
+     29
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 393,
+     "page": "381",
+     "text_layer": "Go-da-ra, Aborigines of Western Australia.",
+     "text": "Go-da-ra, Aborigines of Western Australia.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/handbooktobirdso02gou/page/n392/mode/1up",
+   "scans": [
+    "https://archive.org/details/handbooktobirdso02gou/page/n392/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "voice1",
+   "kind": "quotation",
+   "volume": "gould1865-2",
+   "leaf": 393,
+   "page": "381",
+   "lines": [
+    [
+     393,
+     31
+    ],
+    [
+     394,
+     1
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 393,
+     "page": "381",
+     "text_layer": "This singular species is widely and very generally distributed over the whole of the southern countries of Austraha, including Tasmania and the smaller islands in Bass’s",
+     "text": "This singular species is widely and very generally distributed over the whole of the southern countries of Australia, including Tasmania and the smaller islands in Bass’s",
+     "differences": [
+      {
+       "text_layer": "of Austraha,",
+       "scan": "of Australia,"
+      }
+     ]
+    },
+    {
+     "leaf": 394,
+     "page": "382",
+     "text_layer": "Straits.",
+     "text": "Straits.",
+     "differences": [],
+     "joins": "continues"
+    }
+   ],
+   "scan": "https://archive.org/details/handbooktobirdso02gou/page/n392/mode/1up",
+   "scans": [
+    "https://archive.org/details/handbooktobirdso02gou/page/n392/mode/1up",
+    "https://archive.org/details/handbooktobirdso02gou/page/n393/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "range2",
+   "kind": "quotation",
+   "volume": "gould1865-2",
+   "leaf": 394,
+   "page": "382",
+   "lines": [
+    [
+     394,
+     1
+    ],
+    [
+     394,
+     4
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 394,
+     "page": "382",
+     "text_layer": "I have specimens in my collection from the extreme western, southern and eastern portions of the continent, which present no differences sufficiently marked to establish a second species.",
+     "text": "I have specimens in my collection from the extreme western, southern and eastern portions of the continent, which present no differences sufficiently marked to establish a second species.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/handbooktobirdso02gou/page/n393/mode/1up",
+   "scans": [
+    "https://archive.org/details/handbooktobirdso02gou/page/n393/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "habitat1",
+   "kind": "quotation",
+   "volume": "gould1865-2",
+   "leaf": 394,
+   "page": "382",
+   "lines": [
+    [
+     394,
+     4
+    ],
+    [
+     394,
+     5
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 394,
+     "page": "382",
+     "text_layer": "It frequents deep bays and inlets of the sea, the upper part of rivers, lakes, and secluded pools.",
+     "text": "It frequents deep bays and inlets of the sea, the upper part of rivers, lakes, and secluded pools.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/handbooktobirdso02gou/page/n393/mode/1up",
+   "scans": [
+    "https://archive.org/details/handbooktobirdso02gou/page/n393/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "food1",
+   "kind": "quotation",
+   "volume": "gould1865-2",
+   "leaf": 394,
+   "page": "382",
+   "lines": [
+    [
+     394,
+     6
+    ],
+    [
+     394,
+     10
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 394,
+     "page": "382",
+     "text_layer": "often a solitary individual takes up its abode in some favourite pool, where it lives a life of complete seclusion, depending for its food and for its preservation from danger upon its powers of diving rather than upon those of flymg.",
+     "text": "often a solitary individual takes up its abode in some favourite pool, where it lives a life of complete seclusion, depending for its food and for its preservation from danger upon its powers of diving rather than upon those of flying.",
+     "differences": [
+      {
+       "text_layer": "those of flymg.",
+       "scan": "those of flying."
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/handbooktobirdso02gou/page/n393/mode/1up",
+   "scans": [
+    "https://archive.org/details/handbooktobirdso02gou/page/n393/mode/1up"
+   ],
+   "cut": {
+    "start": true,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "nest1",
+   "kind": "quotation",
+   "volume": "gould1865-2",
+   "leaf": 394,
+   "page": "382",
+   "lines": [
+    [
+     394,
+     10
+    ],
+    [
+     394,
+     17
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 394,
+     "page": "382",
+     "text_layer": "Although I have many times come suddenly upon this bird I could never force it to take wing, even when I surprised it at one of those small water-holes that are frequently met with in the beds of rivers during droughts, instead of attempting to escape by flight, it would immediately dive and remain submerged for a great length of time, merely rising to the surface at long intervals for the purpose of breathing.",
+     "text": "Although I have many times come suddenly upon this bird I could never force it to take wing, even when I surprised it at one of those small water-holes that are frequently met with in the beds of rivers during droughts, instead of attempting to escape by flight, it would immediately dive and remain submerged for a great length of time, merely rising to the surface at long intervals for the purpose of breathing.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/handbooktobirdso02gou/page/n393/mode/1up",
+   "scans": [
+    "https://archive.org/details/handbooktobirdso02gou/page/n393/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "habits1",
+   "kind": "quotation",
+   "volume": "gould1865-2",
+   "leaf": 395,
+   "page": "383",
+   "lines": [
+    [
+     395,
+     9
+    ],
+    [
+     395,
+     12
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 395,
+     "page": "383",
+     "text_layer": "The young birds if pursued while on the water mount on the back of their parent, who immediately dives with them to a place of safety; just as Grebes do when any danger threatens them.",
+     "text": "The young birds if pursued while on the water mount on the back of their parent, who immediately dives with them to a place of safety; just as Grebes do when any danger threatens them.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/handbooktobirdso02gou/page/n394/mode/1up",
+   "scans": [
+    "https://archive.org/details/handbooktobirdso02gou/page/n394/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "nest2",
+   "kind": "quotation",
+   "volume": "gould1865-2",
+   "leaf": 395,
+   "page": "383",
+   "lines": [
+    [
+     395,
+     13
+    ],
+    [
+     395,
+     17
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 395,
+     "page": "383",
+     "text_layer": "During the pairmg- and breeding-season, which is in the months of September and October, this bird emits a strong musky odour, which is often perceptible long before it can be seen, and this odour is retained for years afterwards in the skins of specimens killed durimg that particular season.",
+     "text": "During the pairing- and breeding-season, which is in the months of September and October, this bird emits a strong musky odour, which is often perceptible long before it can be seen, and this odour is retained for years afterwards in the skins of specimens killed during that particular season.",
+     "differences": [
+      {
+       "text_layer": "the pairmg- and",
+       "scan": "the pairing- and"
+      },
+      {
+       "text_layer": "killed durimg that",
+       "scan": "killed during that"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/handbooktobirdso02gou/page/n394/mode/1up",
+   "scans": [
+    "https://archive.org/details/handbooktobirdso02gou/page/n394/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 2 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "voice2",
+   "kind": "quotation",
+   "volume": "gould1865-2",
+   "leaf": 395,
+   "page": "383",
+   "lines": [
+    [
+     395,
+     18
+    ],
+    [
+     395,
+     20
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 395,
+     "page": "383",
+     "text_layer": "Its note is extremely singular, resembling the sound caused by a large drop of water falling intoa deep well; or it may be imitated by the sudden opening of the lips.",
+     "text": "Its note is extremely singular, resembling the sound caused by a large drop of water falling into a deep well; or it may be imitated by the sudden opening of the lips.",
+     "differences": [
+      {
+       "text_layer": "falling intoa deep",
+       "scan": "falling into a deep"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/handbooktobirdso02gou/page/n394/mode/1up",
+   "scans": [
+    "https://archive.org/details/handbooktobirdso02gou/page/n394/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "size3",
+   "kind": "quotation",
+   "volume": "gould1865-2",
+   "leaf": 395,
+   "page": "383",
+   "lines": [
+    [
+     395,
+     21
+    ],
+    [
+     395,
+     24
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 395,
+     "page": "383",
+     "text_layer": "A most remarkable difference exists in the relative size of the sexes, the bulk and admeasurements of the female being not more than half of those of the male, who alone possesses the wattle under the throat, the use of which I could not detect.",
+     "text": "A most remarkable difference exists in the relative size of the sexes, the bulk and admeasurements of the female being not more than half of those of the male, who alone possesses the wattle under the throat, the use of which I could not detect.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/handbooktobirdso02gou/page/n394/mode/1up",
+   "scans": [
+    "https://archive.org/details/handbooktobirdso02gou/page/n394/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  }
+ ],
+ "page": {
+  "new_layout": {
+   "all": {
+    "items": [
+     "range1",
+     "voice1",
+     "range2",
+     "habitat1",
+     "food1",
+     "nest1",
+     "habits1",
+     "nest2",
+     "voice2",
+     "size3"
+    ]
+   }
+  }
+ },
+ "left_out": [],
+ "dropped": [
+  {
+   "item": "food2",
+   "leaf": 394,
+   "parts": [
+    [
+     "The chief food",
+     "aquatic worms."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept: the print opens Lieut. Breton’s quotation above this sentence (“he has never heard …) and sets no closing mark anywhere in the paragraph, so the picture does not show that the sentence stands outside his words"
+  },
+  {
+   "item": "size1",
+   "leaf": 394,
+   "parts": [
+    [
+     "In Western Australia",
+     "subjéct to"
+    ],
+    {
+     "leaf": 395,
+     "p": [
+      "the sudden rising",
+      "two broad."
+     ],
+     "joins": "continues"
+    }
+   ],
+   "why": "proposed by the chooser and not kept: the print opens Lieut. Breton’s quotation above this sentence (“he has never heard …) and sets no closing mark anywhere in the paragraph, so the picture does not show that the sentence stands outside his words"
+  },
+  {
+   "item": "name1",
+   "leaf": 393,
+   "parts": [
+    [
+     "Biziura lobata, Gould,",
+     "vii. pl. 18."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "habitat2",
+   "leaf": 394,
+   "parts": [
+    [
+     "It would seem",
+     "with Lieut."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "size2",
+   "leaf": 395,
+   "parts": [
+    [
+     "The male has",
+     "greenish grey."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  }
+ ],
+ "uses": [
+  "range1",
+  "voice1",
+  "range2",
+  "habitat1",
+  "food1",
+  "nest1",
+  "habits1",
+  "nest2",
+  "voice2",
+  "size3"
+ ]
+}

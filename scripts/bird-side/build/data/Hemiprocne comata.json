@@ -1,0 +1,48 @@
+{
+ "schema": "bird-side/1",
+ "scientific": "Hemiprocne comata",
+ "common": "Whiskered Treeswift",
+ "card": {
+  "id": 472,
+  "common": "Whiskered Treeswift",
+  "set": "promoAsia",
+  "points": 3.0,
+  "wingspan_cm": 35,
+  "egg_limit": 1.0,
+  "nest": "bowl",
+  "habitats": [
+   "forest",
+   "wetland"
+  ],
+  "food": {
+   "invertebrate": 1
+  },
+  "food_or": false,
+  "food_alt": false,
+  "continents": [
+   "Asia"
+  ],
+  "fact_line": "Treeswifts are iridescently mantled, fork-tailed cousins of the true swifts",
+  "power": "Cache 1 [invertebrate] from your supply on this bird to draw 1 [card] from the deck.",
+  "color": "brown",
+  "predator": false,
+  "from": "the site’s repository (github.com/navarog/wingsearch), src/assets/data/master.json at commit a9ccdc7 of its master branch (4 Dec 2026, 18:32 UTC)"
+ },
+ "names": [],
+ "headings": [],
+ "items": [],
+ "book": "none",
+ "look": {
+  "file": "look/Hemiprocne comata.json",
+  "result": "a line set as a heading carries the name: read the leaf",
+  "volumes_searched": 42,
+  "volumes_not_searched": 0,
+  "headings_found": 10,
+  "lines_to_read": 27,
+  "read_by_a_person": "blanford1895 leaf 193 (“1088. Macropteryx comata. The Tufted Tree-Swift.”, the row’s heading): older names, plumage, measures and three lines of where it is found, a catalogue’s entry with no paragraph on habits; the habits printed on the leaf before are another species’. gould1883-1 leaf 125 (“DENDROCHELIDON COMATUS. Hooded Tree Swift.”): older names, a remark on its looks, where the specimens came from, plumage and measures, nothing of how the bird lives. mcgregor1909 leaf 755 (“HEMIPROCNE COMATA (Temminck). SUMATRAN WHISKERED SWIFT.”): an entry among the corrections, with names, islands and one line of diagnosis. The other leaves the look names are other birds’ headings (a hornbill, a flycatcher, a merganser), the genus’s headings and lines of the books’ lists. No account of this bird in a held book."
+ },
+ "page": {},
+ "left_out": [],
+ "dropped": [],
+ "uses": []
+}

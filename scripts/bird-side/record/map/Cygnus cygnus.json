@@ -1,0 +1,125 @@
+{
+ "bird": "Cygnus cygnus",
+ "fills": [
+  {
+   "area": "con-europe",
+   "kind": "lives",
+   "words": "it visits the estuaries and inland waters of Europe",
+   "fact": "map1"
+  },
+  {
+   "area": "ISL",
+   "kind": "breeds",
+   "words": "generally distributed during the breeding-season in Iceland",
+   "fact": "map2"
+  },
+  {
+   "area": "su-NOR",
+   "kind": "breeds",
+   "words": "In Norway it is seldom known to breed below the Arctic circle",
+   "fact": "map3"
+  },
+  {
+   "area": "SWE",
+   "kind": "lives",
+   "words": "in Sweden, Finland, and Northern Russia it is found in summer",
+   "fact": "map8",
+   "why": "the book’s words are “Northern Russia”; the map fills Russia in Europe whole for them, as the map’s owner ruled on 7 Dec 2026",
+   "why_fact": "map8w"
+  },
+  {
+   "area": "FIN",
+   "kind": "lives",
+   "words": "in Sweden, Finland, and Northern Russia it is found in summer",
+   "fact": "map8",
+   "why": "the book’s words are “Northern Russia”; the map fills Russia in Europe whole for them, as the map’s owner ruled on 7 Dec 2026",
+   "why_fact": "map8w"
+  },
+  {
+   "area": "su-RUE",
+   "kind": "lives",
+   "words": "in Sweden, Finland, and Northern Russia it is found in summer",
+   "fact": "map8",
+   "why": "the book’s words are “Northern Russia”; the map fills Russia in Europe whole for them, as the map’s owner ruled on 7 Dec 2026",
+   "why_fact": "map8w"
+  },
+  {
+   "area": "su-RUA",
+   "kind": "lives",
+   "words": "up to 67°, at which Dr. Theel found it on the Yenesei, it can be traced across Siberia to Kamchatka and the Commander Islands",
+   "fact": "map4",
+   "why": "the book’s word is “Siberia”; the map fills Russia in Asia whole for it, as the map’s owner ruled on 7 Dec 2026",
+   "why_fact": "map4w"
+  },
+  {
+   "area": "GBR",
+   "kind": "winters",
+   "words": "it is only a migrant or winter-visitor to the British Islands",
+   "fact": "map5"
+  },
+  {
+   "area": "IRL",
+   "kind": "winters",
+   "words": "On the coasts of Ireland the Whooper is an irregular winter-visitor",
+   "fact": "map6"
+  },
+  {
+   "area": "JPN",
+   "kind": "winters",
+   "words": "occurs in Japan, Corea and China during the cold season",
+   "fact": "map7"
+  },
+  {
+   "area": "PRK",
+   "kind": "winters",
+   "words": "occurs in Japan, Corea and China during the cold season",
+   "fact": "map7"
+  },
+  {
+   "area": "KOR",
+   "kind": "winters",
+   "words": "occurs in Japan, Corea and China during the cold season",
+   "fact": "map7"
+  },
+  {
+   "area": "CHN",
+   "kind": "winters",
+   "words": "occurs in Japan, Corea and China during the cold season",
+   "fact": "map7"
+  },
+  {
+   "area": "sub-southern-europe",
+   "kind": "winters",
+   "words": "wintering sites in southern Europe",
+   "fact": "mapw1",
+   "source": "wikipedia"
+  }
+ ],
+ "not_drawn": [
+  {
+   "words": "used to nest in the Orkneys",
+   "why": "told as a thing of the past (“used to nest”), and no area of the map’s set has that name",
+   "fact": "nd1"
+  },
+  {
+   "words": "wanders to South Greenland, where it used to nest up to Godthaab, 64° N., until exterminated by the natives",
+   "why": "the book has the bird only wander there now and then, as a straggler, and tells its nesting there as a thing of the past",
+   "fact": "nd2"
+  },
+  {
+   "words": "as far south as the Mediterranean, Black and Caspian Seas",
+   "why": "a limit (“as far south as”), and the three names are seas, not lands",
+   "fact": "nd4"
+  },
+  {
+   "words": "in severe winters it reaches the lakes of Algeria, Lower Egypt, and Palestine",
+   "why": "the book has the bird reach these lakes only in severe winters; and that such far lands are left unfilled, with the book’s words kept as a line under the map, is the map’s own rule (its owner’s ruling of 7 Dec 2026) and not something the book says",
+   "fact": "nd5"
+  },
+  {
+   "words": "it has once been obtained in Nepal",
+   "why": "got there once only: a straggler",
+   "fact": "nd6"
+  }
+ ]
+}

@@ -1,0 +1,26 @@
+{
+ "bird": "Cyanoramphus novaezelandiae",
+ "files": {
+  "sections/wikipedia/Red-crowned_kakariki.html": {
+   "url": "https://en.wikipedia.org/wiki/Red-crowned_kakariki",
+   "fetched": "2026-12-07T12:36:31Z",
+   "bytes": 185775,
+   "sha256": "6d213e355a29613443e951fbb15d77ec33936bb6898d4c5c1d747cc984be7a03",
+   "licence": "CC BY-SA 4.0"
+  },
+  "sections/wikidata/Q198837.json": {
+   "url": "https://www.wikidata.org/wiki/Special:EntityData/Q198837.json",
+   "fetched": "2026-12-05T05:50:34Z",
+   "bytes": 132532,
+   "sha256": "ccd5b68e334beb4e97902231b63a4a468aab9dcfa2571805b2fcc4e5c748c5c9",
+   "licence": "CC0 1.0"
+  },
+  "sections/wikidata/Q198837.html": {
+   "url": "https://www.wikidata.org/wiki/Q198837",
+   "fetched": "2026-12-07T12:36:57Z",
+   "bytes": 477244,
+   "sha256": "48177714f5d41b97fb10a13f3dd0a11adffcca286e9e21d3a61e87813bfba2d4",
+   "licence": "CC0 1.0"
+  }
+ }
+}

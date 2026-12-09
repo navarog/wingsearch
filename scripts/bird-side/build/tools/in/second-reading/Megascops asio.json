@@ -1,0 +1,53 @@
+{
+ "about": "answers of the second reading, one per part (item id, then the number of the part), each with the words that were given",
+ "entries": {
+  "s-1": {
+   "same": true,
+   "note": "The stress mark after a is printed as a short slanting stroke (a prime); the words give a straight apostrophe in that place, read as the same mark. The last letter of LITTLE is worn at the foot and looks nearly like an F; read as E. Common names are in capitals and small capitals as type style.",
+   "words": "M. a'sio. (Lat. asio, a kind of horned owl. Fig. 435.) Little Horned Owl. Screech Owl. Mottled Owl. Gray Owl. Red Owl. American Dukelet."
+  },
+  "habitat1-1": {
+   "same": true,
+   "note": "The opening double quotation mark before mottled is worn: its first stroke looks like two dots, one over the other; read as the same opening mark as before red owl. The closing mark after owl. stands after the full stop, as in the words.",
+   "words": "From this stage the “mottled owl” passes by insensible degrees, through wood-brown, hazel-brown, and tawny into the “red owl.”"
+  },
+  "food1-1": {
+   "same": true,
+   "note": "The comma after subspherical is faint; it looks like a comma and not a full stop. The apostrophe in Woodpecker's is curly in print and in the words; lati-tude is divided at a line end.",
+   "words": "Eastern U. S. and Canada (except the range of M. a. floridanus), W. to the Great Plains, on confines of its range shading into the several varieties noted beyond; resident, and on the whole the most abundant Owl, breeding about buildings as well as in hollow trees or stumps, and feeding on small quadrupeds, as mice and shrews, insects and less frequently small birds and reptiles; nest a slight accumulation of rubbish in the hollow selected for a residence, which is often a Woodpecker’s hole; eggs ordinarily 5 or 6, but from 4 to 7, 8, or 9, white, subspherical, 1.30 to 1.40 × 1.15 to 1.20, laid from the latter half of March to early in May, according to latitude."
+  },
+  "habits2-1": {
+   "same": true,
+   "words": "It is easily tamed, and makes an amusing pet."
+  },
+  "size2-1": {
+   "same": true,
+   "words": "Of medium size in the genus. ♂ ♀: Length 8.00–10.00; extent about 22.00"
+  },
+  "look1-1": {
+   "same": true,
+   "words": "Gray or normal phase, adult ♂ ♀: Upper parts brownish-gray in minutely dappled pattern of lighter and darker shades"
+  },
+  "look2-1": {
+   "same": true,
+   "words": "Red or erythrismal phase: Bright rust-red, sometimes even bronzed"
+  },
+  "nest2-1": {
+   "same": true,
+   "words": "Nestlings are covered with white down."
+  },
+  "voice2-1": {
+   "same": true,
+   "words": "This interesting little Owl, of the quaint and curious cries, so persistent in uttering its doleful ditty, is the best known and most familiar of its uncanny tribe"
+  },
+  "habits3-1": {
+   "same": true,
+   "words": "can see quite well by day, but seldom flies abroad except at night."
+  },
+  "cap435-1": {
+   "same": true,
+   "note": "FIG. is in capitals and small capitals as type style.",
+   "words": "Fig. 435. — Screech Owl, Gray Plumage."
+  }
+ }
+}

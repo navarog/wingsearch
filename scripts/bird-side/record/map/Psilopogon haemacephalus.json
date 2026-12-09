@@ -1,0 +1,39 @@
+{
+ "bird": "Psilopogon haemacephalus",
+ "fills": [
+  {
+   "area": "LKA",
+   "kind": "lives",
+   "words": "diffused throughout all the dry region of Ceylon",
+   "fact": "map1"
+  },
+  {
+   "area": "IND",
+   "kind": "lives",
+   "words": "In Central India and Bengal it is widely distributed",
+   "fact": "map2"
+  }
+ ],
+ "not_drawn": [
+  {
+   "words": "not as far as Sindh, nor is it found in the Punjab or the Himalayas",
+   "why": "the book says the bird does not reach the first and is not found in the other two",
+   "fact": "nd1"
+  },
+  {
+   "words": "common throughout Pegu, and Dr. Armstrong found it in abundance in thin forest-jungle in the Irrawaddy delta",
+   "why": "a place given on two observers’ word and a river’s delta; the passage names no land for them",
+   "fact": "nd2"
+  },
+  {
+   "words": "In Tenasserim it is recorded as common",
+   "why": "a province, as the passage itself calls it",
+   "fact": "nd3"
+  },
+  {
+   "words": "Mr. Davison procured it at Acheen",
+   "why": "the book says only that one collector procured it there",
+   "fact": "nd4"
+  }
+ ]
+}

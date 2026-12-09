@@ -1,0 +1,40 @@
+{
+ "bird": "Daptrius chimachima",
+ "files": {
+  "sections/wikipedia/Yellow-headed_caracara.html": {
+   "url": "https://en.wikipedia.org/wiki/Yellow-headed_caracara",
+   "fetched": "2026-12-07T13:27:45Z",
+   "bytes": 202552,
+   "sha256": "527e5223aa300119770c9e854eedd6f49233f93da2af0e6de5df86e4074cbaf8",
+   "licence": "CC BY-SA 4.0"
+  },
+  "sections/wikidata/Q28484.json": {
+   "url": "https://www.wikidata.org/wiki/Special:EntityData/Q28484.json",
+   "fetched": "2026-12-05T06:09:38Z",
+   "bytes": 137251,
+   "sha256": "4bad066c6998d267fca3d000ea78f0ac339fb771c26ff5172661ee2e8c50be91",
+   "licence": "CC0 1.0"
+  },
+  "sections/wikidata/Q28484.html": {
+   "url": "https://www.wikidata.org/wiki/Q28484",
+   "fetched": "2026-12-07T13:27:55Z",
+   "bytes": 489297,
+   "sha256": "a9ff78475b0bd7303fba17c16eb69ad2d50f0a8f5c1e40581329fec6799c998c",
+   "licence": "CC0 1.0"
+  },
+  "sections/wikidata/Q136805153.json": {
+   "url": "https://www.wikidata.org/wiki/Special:EntityData/Q136805153.json",
+   "fetched": "2026-12-05T05:38:02Z",
+   "bytes": 3139,
+   "sha256": "cc5d01b9f34befe760068e705d406cf2348c7544c1ff1c02d082bcd0b1ff4d86",
+   "licence": "CC0 1.0"
+  },
+  "sections/wikidata/Q136805153.html": {
+   "url": "https://www.wikidata.org/wiki/Q136805153",
+   "fetched": "2026-12-07T13:27:50Z",
+   "bytes": 69906,
+   "sha256": "4d2faca6e6388c73d7be2d2a30a6495978f5989c692a67ea79371a1c4bde286e",
+   "licence": "CC0 1.0"
+  }
+ }
+}

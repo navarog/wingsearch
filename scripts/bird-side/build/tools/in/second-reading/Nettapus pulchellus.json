@@ -1,0 +1,55 @@
+{
+ "about": "answers of the second reading, one per part (item id, then the number of the part), each with the words that were given",
+ "entries": {
+  "s-1": {
+   "same": true,
+   "note": "Second line of the heading is set in capitals and small capitals (GREEN PYGMY GOOSE) as type style; 'Gould.' is in italics.",
+   "words": "Sp. 581. NETTAPUS PULCHELLUS, Gould. Green Pygmy Goose."
+  },
+  "range1-1": {
+   "same": true,
+   "words": "Loon-byte, Aborigines of the northern coast of Australia."
+  },
+  "name2-1": {
+   "same": true,
+   "words": "Little Goose, Residents at Port Essington."
+  },
+  "range2-1": {
+   "same": true,
+   "words": "The acquisition of an entirely new species of Nettapus, a generic name applied to these Pygmy Geese by M. Brandt of St. Petersburg, is not one of the least valuable results of the exploration of the northern coast of Australia; independently of its great beauty, the present species is interesting, as uniting most completely, in the character and disposition of some of its markings, the two previously known species, N. coromandelianus and N. madagascariensis, which differ very considerably in these points."
+  },
+  "size1-1": {
+   "same": true,
+   "note": "In the print 'goose-' ends a line and 'like' begins the next, so the picture cannot show whether the hyphen of 'goose-like' is the word's own or only the line division; all else agrees. Print divides 'obtain-ing' at a line end.",
+   "words": "Although very goose-like in the form of its head, particularly in the elevation of the upper mandible, its largely webbed feet indicate a strictly aquatic mode of life; and in the notes accompanying the two specimens shot at Port Essington by Gilbert, he states that he first saw a pair of these beautiful birds on the 16th of January, swimming on a quiet secluded lake, shut in on all sides by very high grass: both of these he succeeded in killing at a shot; he further states that they are rare in the Peninsula, only one specimen having been procured prior to his obtaining these two."
+  },
+  "habits1-1": {
+   "same": true,
+   "words": "It is an extremely shy species, and at the slightest movement of anything near it, dives and remains under water a long time."
+  },
+  "size2-1": {
+   "same": true,
+   "words": "Having, on dissecting the female, found a nearly developed egg in the ovarium, he was induced"
+  },
+  "size2-2": {
+   "same": true,
+   "note": "Print divides 'in-stance' at the line end.",
+   "words": "to seek for the nest, which he found built up in the long grass about a foot above the water, the bottom of the nest resting on its surface; it was composed of long dried grasses, slightly hollowed for the reception of the eggs: the nest in this instance was destitute of any kind of lining; but one afterwards brought him by the natives was interiorly constructed with feathers and contained six eggs, which are white, one inch and seven-eighths long by one inch and three-eighths broad."
+  },
+  "size3-1": {
+   "same": true,
+   "note": "In the print 'tail-' ends a line and 'coverts' begins the next; given as 'tail-coverts'.",
+   "words": "The male has the head brownish green, indistinctly barred with light brown; beneath the eye an oval spot of white; neck, back and wings deep glossy green; primaries black; outer webs of the secondaries snow-white; feathers of the chest, sides and back of the neck white, with a number of greenish-black circles one within the other, so numerous that the white is nearly lost; flanks similarly marked, but in them the circles, bars, and pencillings are broader and more apparent; tail black glossed with green; abdomen white; under tail-coverts black; irides dark brown; bill dark greenish grey; legs and feet blackish brown, with a yellowish-white nail; under mandible greenish grey, irregularly blotched with a lighter colour."
+  },
+  "size5-1": {
+   "same": true,
+   "note": "The fractions are small stacked figures (1 over 2, 1 over 8, 1 over 2). A pencil stroke crosses the a of 'tarsi'; it is not print.",
+   "words": "Total length 12½ inches; bill 1⅛; wing 6½; tail 3; tarsi 1."
+  },
+  "number1-1": {
+   "same": true,
+   "note": "The fraction is a small stacked 1 over 2.",
+   "words": "Total length 12½ inches"
+  }
+ }
+}

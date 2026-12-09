@@ -1,0 +1,796 @@
+{
+ "bird": "Trichoglossus moluccanus",
+ "slug": "rainbow-lorikeet",
+ "name": "Rainbow Lorikeet",
+ "sources": {
+  "wikipedia": "Rainbow_lorikeet",
+  "wikidata": "Q1809222"
+ },
+ "why": [
+  "The article’s plainest word on this bird is its plumage, very bright and of many colours, so the lead is the colours, one by one; the packet names no figure of the book, so the page has no picture and opens with its lead.",
+  "The 1848 book (Gould) has no measures and no colours, but it saw the birds feed: its words stand under Habitat, Food, Nesting and Behaviour, each told as the book’s. The map is filled by states: one from the book, three from a sentence of the article."
+ ],
+ "parts": [
+  {
+   "part": "lead",
+   "title": "A parrot of many colours",
+   "tiles": [
+    {
+     "line": {
+      "id": "lead1",
+      "say": "This parrot’s feathers are very bright and full of colour: a deep blue head and belly, an orange-yellow chest, and green wings, back and tail.",
+      "on": [
+       "wp:Description/p1/s1",
+       "wp:Description/p1/s2",
+       "wp:Description/p1/s3",
+       "wp:Description/p1/s4",
+       "wp:Description/p1/s5"
+      ]
+     },
+     "big": true,
+     "more": {
+      "id": "lead1b",
+      "say": "A greenish-yellow collar crosses the back of its neck.",
+      "on": [
+       "wp:Description/p1/s3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "lead2",
+      "say": "When it flies, a yellow bar on the wing stands out clearly against the red feathers under the wing.",
+      "on": [
+       "wp:Description/p1/s6"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "lead3",
+      "say": "A young bird’s beak is black. Little by little it brightens, until it is the orange of a grown bird’s.",
+      "on": [
+       "wp:Description/p2/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "lead4",
+      "say": "Males and females look the same: there is little for the eye to tell them apart by.",
+      "on": [
+       "wp:Description/p1/s7",
+       "wp:Description/p4/s2"
+      ]
+     },
+     "more": {
+      "id": "lead4b",
+      "say": "To learn a bird’s sex, a vet operates on it, or a feather is tested for its DNA.",
+      "on": [
+       "wp:Description/p4/s2"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "size",
+   "tiles": [
+    {
+     "figs": [
+      {
+       "kicker": "How long, tail included",
+       "stat": {
+        "id": "len",
+        "fig": "25–30",
+        "unit": "cm",
+        "as": "25 to 30 cm",
+        "on": [
+         "wp:Description/p1/s1"
+        ]
+       }
+      },
+      {
+       "kicker": "How heavy",
+       "stat": {
+        "id": "weight",
+        "fig": "75–157",
+        "unit": "g",
+        "as": "75 to 157 g",
+        "on": [
+         "wp:Description/p1/s1"
+        ]
+       }
+      }
+     ]
+    },
+    {
+     "ruler": {
+      "rows": [
+       {
+        "of": "len",
+        "label": "Its length"
+       }
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "size1",
+      "say": "Among parrots it is one of medium size.",
+      "on": [
+       "wp:Description/p1/s1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "habitat",
+   "tiles": [
+    {
+     "line": {
+      "id": "hab1",
+      "say": "It lives in rainforest, in woodland and in the bush along the coast. Shrubland, wetlands and some places that people have made are home to it too.",
+      "on": [
+       "wp:lead/p1/s3",
+       "wp:Range_and_habitat/p1/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "hab3",
+      "say": "An 1848 book, which calls this bird Swainson’s Lorikeet, says it kept so strictly to forests of eucalyptus trees that its writer could not recall meeting it in any other.",
+      "on": [
+       "food1",
+       "H:s"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "food",
+   "tiles": [
+    {
+     "tiles": [
+      {
+       "icon": "delapouite/cherry",
+       "word": {
+        "id": "eat1",
+        "wpw": "wp:Diet/p1/s5",
+        "from": "fruits"
+       }
+      }
+     ],
+     "tiles_note": "A cherry stands for “fruits”."
+    },
+    {
+     "line": {
+      "id": "food1",
+      "say": "Most of what it eats is nectar, pollen and fruit.",
+      "on": [
+       "wp:Diet/p1/s1"
+      ]
+     },
+     "more": {
+      "id": "food1b",
+      "say": "Its tongue is made for this diet: the tip has a special part that collects nectar and pollen out of flowers.",
+      "on": [
+       "wp:Diet/p1/s1",
+       "wp:Diet/p1/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "food2",
+      "say": "In Australia, eucalyptus nectar is an important food for it.",
+      "on": [
+       "wp:Diet/p1/s3"
+      ]
+     },
+     "more": {
+      "id": "food2b",
+      "say": "An 1848 book says the flowers of the many kinds of eucalyptus gave the bird food in plenty.",
+      "on": [
+       "food1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "food3",
+      "say": "Many people in Sydney give the half-tame lorikeets in their backyards bread, or bread with honey on it. That is poor food for them, and it can harm the health and the growing feathers of young birds.",
+      "on": [
+       "wp:Diet/p3/s1",
+       "wp:Diet/p3/s2"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "nesting",
+   "tiles": [
+    {
+     "figs": [
+      {
+       "kicker": "Eggs in a clutch",
+       "stat": {
+        "id": "clutch",
+        "fig": "1–3",
+        "unit": "eggs",
+        "as": "between one and three eggs",
+        "on": [
+         "wp:Breeding/p1/s6"
+        ]
+       },
+       "also": {
+        "label": "An 1848 book was told:",
+        "stat": {
+         "id": "clutch-book",
+         "word": "nest1",
+         "from": "two in number",
+         "to": "two in number"
+        }
+       }
+      },
+      {
+       "kicker": "Days the eggs are sat on",
+       "stat": {
+        "id": "incub",
+        "fig": "25",
+        "unit": "days",
+        "as": "around 25 days",
+        "on": [
+         "wp:Breeding/p1/s6"
+        ],
+        "q": "about"
+       }
+      }
+     ]
+    },
+    {
+     "line": {
+      "id": "nest1",
+      "say": "Its nest can be in a hollow of a tall tree such as a eucalypt, in a palm trunk, or at an overhanging rock: the places vary.",
+      "on": [
+       "wp:Breeding/p1/s3"
+      ]
+     },
+     "more": {
+      "id": "nest1b",
+      "say": "The writer of an 1848 book did not manage to get its eggs. Aboriginal people told him that they are laid in holes of the largest eucalyptus trees.",
+      "on": [
+       "nest1",
+       "range1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "eggs1",
+      "say": "Only the female sits on the eggs.",
+      "on": [
+       "wp:Breeding/p1/s7"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "season",
+      "say": "In the south of Australia it usually breeds between August and January, from the end of winter into the first part of summer. Elsewhere in Australia it has been found breeding in every month but March.",
+      "on": [
+       "wp:Breeding/p1/s1",
+       "wp:Breeding/p1/s2"
+      ]
+     },
+     "more": {
+      "id": "season-b",
+      "say": "An 1848 book gives September to January as the time when the eggs are sat on.",
+      "on": [
+       "nest1"
+      ]
+     }
+    },
+    {
+     "card": {
+      "id": "card-nest",
+      "card": "nest"
+     },
+     "label": "On the game card, the nest is:"
+    }
+   ]
+  },
+  {
+   "part": "behaviour",
+   "tiles": [
+    {
+     "line": {
+      "id": "beh1",
+      "say": "It mostly keeps to one mate. A pair stays together for a long time, perhaps for life.",
+      "on": [
+       "wp:Breeding/p2/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "beh2",
+      "say": "In many places wild birds have grown so used to people that they can be fed by hand: at campsites, for one, and in gardens in the suburbs.",
+      "on": [
+       "wp:Diet/p2/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "beh3",
+      "say": "An 1848 book tells of the lorikeets it calls Trichoglossi, this bird among them: for some time after sunrise they feed so keenly that they are not easily scared off their trees.",
+      "on": [
+       "food2",
+       "H:s"
+      ]
+     },
+     "more": {
+      "id": "beh3b",
+      "say": "A gun fired right under them, it says, brings only one more scream, or sends them to the next branch, where they start feeding again.",
+      "on": [
+       "food3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "beh4",
+      "say": "An 1848 book says three or four kinds of bird were often seen in one flowering gum tree, and that the din of their “thousand voices” was beyond all describing.",
+      "on": [
+       "voice1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "range",
+   "map": {
+    "fills": [
+     {
+      "area": "AU-NSW",
+      "kind": "lives",
+      "word": {
+       "id": "map1",
+       "word": "nest1",
+       "from": "so numerous in New South Wales",
+       "to": "so numerous in New South Wales"
+      }
+     }
+    ],
+    "not_drawn": [
+     {
+      "word": {
+       "id": "nd1",
+       "word": "range2",
+       "from": "the south-eastern portion of the Australian continent",
+       "to": "Moreton Bay"
+      },
+      "why": "a part of the mainland told by a direction and by its two ends, a limit and not a place of its own; the book adds that it never heard of the bird to the west or to the north of them, so the mainland is not filled whole"
+     },
+     {
+      "word": {
+       "id": "nd2",
+       "word": "range3",
+       "from": "Van Diemen’s Land",
+       "to": "Van Diemen’s Land"
+      },
+      "why": "by the book the bird’s visits to that island do not seem to be regular or frequent: a straggler there"
+     }
+    ]
+   },
+   "map_wikipedia": [
+    {
+     "area": "AU-QLD",
+     "kind": "lives",
+     "rule": "end",
+     "word": {
+      "id": "mapw1",
+      "wpw": "wp:Range_and_habitat/p1/s1",
+      "from": "northern Queensland"
+     }
+    },
+    {
+     "area": "AU-VIC",
+     "kind": "lives",
+     "rule": "named",
+     "word": {
+      "id": "mapw2",
+      "wpw": "wp:Range_and_habitat/p1/s1",
+      "from": "Victoria"
+     }
+    },
+    {
+     "area": "AU-SA",
+     "kind": "lives",
+     "rule": "named",
+     "word": {
+      "id": "mapw3",
+      "wpw": "wp:Range_and_habitat/p1/s1",
+      "from": "South Australia"
+     }
+    }
+   ],
+   "which": {
+    "id": "which",
+    "say": "New South Wales is filled whole, for the book’s words that the bird is numerous there. The book’s outline of the range, a part of the continent between two ends, is not drawn. Van Diemen’s Land is not drawn either. The book says the bird also occurs there, but that its visits do not appear to be regular or frequent.",
+    "on": [
+     "nest1",
+     "range2",
+     "range3"
+    ]
+   },
+   "map_note": {
+    "text": "New South Wales is filled from a book of 1848; Queensland, Victoria and South Australia for a sentence of Wikipedia’s. Each state is filled whole, though the sentence follows the coast and starts the range in Queensland’s north. No other part of Australia is filled. The places where people brought the bird are left unfilled too: Tasmania, Western Australia (only Perth and the state’s south-west are named), New Zealand (only Auckland) and Hong Kong. So is the book’s Van Diemen’s Land, an island the bird only visited.",
+    "of": [
+     "map1",
+     "mapw1",
+     "mapw2",
+     "mapw3",
+     "rng1",
+     "rng2",
+     "rng2b",
+     "rng3",
+     "rng3b"
+    ]
+   },
+   "tiles": [
+    {
+     "line": {
+      "id": "rng1",
+      "say": "Its range follows the eastern coast of Australia. It starts in the north of Queensland, runs south across New South Wales, then turns west, across Victoria and into South Australia.",
+      "on": [
+       "wp:Range_and_habitat/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "rng2",
+      "say": "An 1848 book knew it almost only in the south-east of the continent, between South Australia and Moreton Bay. Its writer had never heard of it farther west or farther north.",
+      "on": [
+       "range2"
+      ]
+     },
+     "more": {
+      "id": "rng2b",
+      "say": "The same book says it also occurs in Van Diemen’s Land, an island, though its visits there do not seem to be regular or frequent.",
+      "on": [
+       "range3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "rng3",
+      "say": "People have brought it to other places as well: Hong Kong, Tasmania, Auckland in New Zealand and Perth in Western Australia.",
+      "on": [
+       "wp:lead/p2/s1"
+      ]
+     },
+     "more": {
+      "id": "rng3b",
+      "say": "In the south-west of Western Australia it was let loose by accident in the 1960s, near a university. Since then it has been classed as a pest.",
+      "on": [
+       "wp:As_a_pest/p2/s1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "conservation",
+   "tiles": [
+    {
+     "status": {
+      "id": "status",
+      "wd": "P141"
+     }
+    },
+    {
+     "line": {
+      "id": "con1",
+      "say": "On the whole it is still widespread, and often common.",
+      "on": [
+       "wp:Status/p1/s1"
+      ]
+     },
+     "more": {
+      "id": "con1b",
+      "say": "BirdLife Australia runs a census every year. By that count, no bird in Australia is seen more often.",
+      "on": [
+       "wp:Status/p1/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "con2",
+      "say": "Many owners of fruit orchards see it as a pest: it often flies in groups and strips trees of their fresh fruit.",
+      "on": [
+       "wp:As_a_pest/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "con3",
+      "say": "Every year a sickness strikes these birds in south-east Queensland and north-east New South Wales: thousands are paralysed and, above all, cannot fly or eat.",
+      "on": [
+       "wp:Lorikeet_paralysis_syndrome/p1/s1"
+      ]
+     },
+     "more": {
+      "id": "con3b",
+      "say": "What causes it is not certain. It comes only between October and June, so it is likely a kind of plant poisoning.",
+      "on": [
+       "wp:Lorikeet_paralysis_syndrome/p1/s1",
+       "wp:Lorikeet_paralysis_syndrome/p1/s2"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "fun",
+   "facts": [
+    {
+     "head": {
+      "id": "ff1",
+      "say": "Lorikeets in their thousands have made the wildlife sanctuary at Currumbin, in Queensland, well known. Each day a huge, noisy flock gathers there at about eight in the morning and about four in the afternoon.",
+      "on": [
+       "wp:Diet/p2/s2",
+       "wp:Diet/p2/s3"
+      ]
+     },
+     "more": {
+      "id": "ff1b",
+      "say": "Visitors are encouraged to give them a nectar that is specially made, and often the birds land on people’s heads and arms to drink it.",
+      "on": [
+       "wp:Diet/p2/s4"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff2",
+      "say": "It eats papaya and mangoes too: ones that fruit bats have already opened.",
+      "on": [
+       "wp:Diet/p1/s5"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff3",
+      "say": "In the 1990s someone in Auckland, New Zealand, set many lorikeets raised in captivity free, against the law, and they began to breed in the wild.",
+      "on": [
+       "wp:As_a_pest/p3/s1"
+      ]
+     },
+     "more": {
+      "id": "ff3b",
+      "say": "By 1999 there were 150–200 of them. In 2000 the Department of Conservation began to remove these wild birds, fearing that they would crowd out native honeyeaters.",
+      "on": [
+       "wp:As_a_pest/p3/s2",
+       "wp:As_a_pest/p3/s3"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "names",
+   "tiles": [
+    {
+     "line": {
+      "id": "nam1",
+      "say": "Johann Friedrich Gmelin, a naturalist from Germany, formally listed it in 1788. He named it Psittacus moluccanus.",
+      "on": [
+       "wp:Taxonomy/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam2",
+      "say": "The word moluccanus rests on a mistake: Gmelin was misled into believing that his specimens were from the Moluccas.",
+      "on": [
+       "wp:Taxonomy/p1/s4"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam3",
+      "say": "Six kinds of lorikeet that used to be listed as subspecies of this bird now count as species of their own.",
+      "on": [
+       "wp:lead/p1/s4"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam4",
+      "say": "The 1848 book’s scientific name for it is Trichoglossus Swainsonii. It gives “Warrin” as the name used by the Aborigines of New South Wales.",
+      "on": [
+       "H:s",
+       "range1"
+      ]
+     }
+    }
+   ]
+  }
+ ],
+ "status_read": [
+  {
+   "on": "wp:Status/p1/s3",
+   "why": "the same status as Wikidata’s (least concern), given as BirdLife International’s view; the sentence names no year"
+  },
+  {
+   "on": "wp:Status/p1/s4",
+   "why": "speaks of some subspecies only, one of Biak above all, and of what endangers them; it names no Red List category and no year for the species"
+  }
+ ],
+ "candidates": [
+  {
+   "say": "Now and then a tree is shared with other pairs of its kind, or with birds of other species.",
+   "on": [
+    "wp:Breeding/p1/s5"
+   ],
+   "why": "Nesting has its four tiles; left out for length"
+  },
+  {
+   "say": "All along the eastern seaboard it is a common bird.",
+   "on": [
+    "wp:lead/p1/s2"
+   ],
+   "why": "Conservation already says it is often common; the sentence’s two ends are those of the first Range line"
+  },
+  {
+   "say": "In towns its noise is a nuisance, and its droppings foul cars and outdoor places.",
+   "on": [
+    "wp:As_a_pest/p1/s2"
+   ],
+   "why": "left out for length; the orchard line carries the pest"
+  },
+  {
+   "say": "In the south-west of Western Australia it competes with native birds for food and for nesting hollows, and some species are pushed out.",
+   "on": [
+    "wp:As_a_pest/p2/s2",
+    "wp:As_a_pest/p2/s3"
+   ],
+   "why": "left out for length; the small line under the places it was brought to says it is classed as a pest there"
+  },
+  {
+   "say": "In 1916 Gregory Mathews moved the type locality of the name to Botany Bay.",
+   "on": [
+    "wp:Taxonomy/p1/s5"
+   ],
+   "why": "a term of naming that a child of ten does not need; Its names has four tiles"
+  },
+  {
+   "say": "A split in 2019 made three out of Australia’s one: red-collared, coconut and rainbow lorikeet.",
+   "on": [
+    "wp:Taxonomy/p3/s4"
+   ],
+   "why": "the sentence counts the coconut lorikeet among the birds of Australia, which no other sentence of the article bears out; the line on the six former subspecies tells the splitting more safely"
+  },
+  {
+   "say": "The red-collared lorikeet was often counted as a subspecies of this bird; most authorities count it apart today.",
+   "on": [
+    "wp:Taxonomy/p3/s1"
+   ],
+   "why": "the line on the six former subspecies says it more widely"
+  },
+  {
+   "say": "Other plants whose nectar matters to it: Pittosporum, Grevillea, the African tulip-tree and the sago palm.",
+   "on": [
+    "wp:Diet/p1/s3"
+   ],
+   "why": "four plant names in a row are no line for a child; eucalyptus, which the 1848 book names too, stands"
+  },
+  {
+   "say": "It eats apples among other crops, and maize and sorghum are raided.",
+   "on": [
+    "wp:Diet/p1/s6"
+   ],
+   "why": "the orchard line of Conservation tells the same kind of thing; left out for length"
+  },
+  {
+   "say": "It often comes to bird feeders in gardens.",
+   "on": [
+    "wp:Diet/p1/s7"
+   ],
+   "why": "feeding by hand stands under Behaviour, and the bread under Food"
+  },
+  {
+   "say": "In Melanesia coconuts are a very important food, and the bird pollinates the palms.",
+   "on": [
+    "wp:Diet/p1/s4"
+   ],
+   "why": "a sentence about birds outside Australia, left from the time when the species was drawn wider; the article’s opening places this species in Australia"
+  },
+  {
+   "say": "On islets of the Admiralty Islands one population has its nests in the ground.",
+   "on": [
+    "wp:Breeding/p1/s4"
+   ],
+   "why": "again about birds outside Australia; not said of the species as the article’s opening draws it"
+  },
+  {
+   "say": "Before Gmelin, Buffon had described the bird in French in 1779.",
+   "on": [
+    "wp:Taxonomy/p1/s2"
+   ],
+   "why": "left out for length; Gmelin’s mistake is the better story"
+  },
+  {
+   "say": "The genus Trichoglossus dates from 1826 and is James Francis Stephens’s.",
+   "on": [
+    "wp:Taxonomy/p1/s6"
+   ],
+   "why": "left out for length"
+  },
+  {
+   "say": "The paralysis is at its worst from December to February, and may come from the fruit of a plant nobody has yet named.",
+   "on": [
+    "wp:Lorikeet_paralysis_syndrome/p1/s2",
+    "wp:Lorikeet_paralysis_syndrome/p1/s3"
+   ],
+   "why": "the line and its small line already give the months and the likely cause"
+  },
+  {
+   "say": "An 1848 book has the feeding lorikeets creep among the leaves and cling under the branches in every position.",
+   "on": [
+    "food3"
+   ],
+   "why": "Behaviour has its four tiles, two of them the book’s; the gunshot is the livelier half of the passage"
+  },
+  {
+   "say": "Wild birds can be fed by hand at a second sanctuary too, Lone Pine in Brisbane.",
+   "on": [
+    "wp:Diet/p2/s5"
+   ],
+   "why": "a second sanctuary adds nothing to the first fun fact"
+  }
+ ],
+ "not_found": [
+  {
+   "id": "nf-span",
+   "what": "wingspan",
+   "none": "a wingspan.",
+   "looked": "Wikipedia, “Rainbow lorikeet”, the revision of 14 November 2026: no sentence gives one, and no list, table, caption or box of the article does. Wikidata, item Q1809222, as it stood on 31 October 2026: no wingspan. Gould, 1848, vol. 5 (unnumbered page): the passages held of the bird’s account give no measure."
+  }
+ ],
+ "doubts": [
+  "The picture: the packet names no figure of the book, so the page has no hero and opens with its lead. No picture file was opened.",
+  "The book’s name for the bird: Gould (1848) heads the account “Trichoglossus Swainsonii … Swainson’s Lorikeet”. The page says so once where it first tells something as the book’s (the last line of Habitat), and gives the book’s scientific name under Its names.",
+  "The map, the book’s part: New South Wales is filled for “so numerous in New South Wales” (nest1). The book’s own outline of the range (the south-eastern portion of the continent, between South Australia and Moreton Bay) is not drawn. By the rule of names a part of a land fills the land, which would fill the whole mainland here; but the book itself says it never heard of the bird west of the one end or north of the other, and the ruling of 6 Dec 2026 fills a land in its named parts and not whole. So the mainland is filled by states only. A reader may rule otherwise.",
+  "The map, Wikipedia’s part (S1): Queensland, Victoria and South Australia are filled for wp:Range_and_habitat/p1/s1. Queensland by the clause “end” (the sentence starts the range in the state’s north, and on the map it joins New South Wales); Victoria and South Australia by “named” (the range runs through both). Each is filled whole, though the range the sentence gives follows the coast; the line under the map says so.",
+  "Tasmania is not filled. The book says the bird occurs in Van Diemen’s Land but that its visits are neither regular nor frequent: taken as a straggler, which the rule of names does not fill. The row of 7 Dec 2026 “rare is not a straggler” was not applied, because the book speaks of visits and not of a bird that lives there in small numbers; I am not sure the words are of that row’s kind, so the guide’s rule is drawn. The article names Tasmania only among the places the bird was brought to (a hedge by the rule; not filled).",
+  "Western Australia (Perth, and the state’s south-west), New Zealand (Auckland) and Hong Kong are named by the article only as places people brought the bird to: populations cut off from the range, not filled, and named in the line under the map.",
+  "The page does not say that Van Diemen’s Land is Tasmania. A first wording called it the old name of Tasmania; a second reader doubted it, since no source in hand says so, and the gloss was taken out. The small line of Range calls it an island, as the book does, and the line under the map names Tasmania and the book’s Van Diemen’s Land each by itself. A reader may wish the gloss back for a child’s sake.",
+  "Size has a ruler of one row (the length): the checker wants a bar on a page that shows figures, and no two figures of this page share a unit.",
+  "The clutch: Wikipedia has one to three eggs; the 1848 book’s writer got no eggs and was told of two. Wikipedia’s span is the figure, the book’s two words stand under it as what the book was told.",
+  "The breeding time: Wikipedia has August to January for southern Australia; the book gives September to January as the period of incubation. Both are on the page, each named.",
+  "The article still holds sentences on birds outside Australia (coconuts in Melanesia, ground nests in the Admiralty Islands, a subspecies of Biak written with another species’ name), though its opening says six former subspecies are counted apart today and places the species in Australia. None of them is used; three stand under candidates.",
+  "The book’s passages on feeding and on the noise speak of “the Trichoglossi” (the lorikeets of the genus) and of three or four kinds of bird in one tree, not of this species alone. The two Behaviour lines say whose they are and of which birds.",
+  "The book’s “the natives” is written “Aboriginal people”; the book’s own line of the native name (“Aborigines of New South Wales”) is cited beside it.",
+  "S3: two sentences speak of a status. One gives the same status as Wikidata’s (least concern) with no year; the other is about some subspecies only. Both are named in status_read; nothing is added to the status tile.",
+  "Wikidata’s “endemic to: Australia” has no reference and is not shown. The game card’s wingspan (46 cm) is not shown either: a page shows only the card’s nest; no source in hand gives a wingspan.",
+  "Food pictures: one, a cherry under Wikipedia’s word “fruits” (a pair read before, as a stand-in). No picture in hand shows nectar; the pollen picture was read as not fitting on another page; both foods are said in a line. The honey picture was weighed for the book’s “honey-food” and left out: the bird does not eat honey, and the article warns against feeding it.",
+  "“Orange-yellow” stands for the article’s chest colour, which it writes with a stroke between the two colour words.",
+  "Length: 59 statements and 1,275 words on the face (the legend, the line under the map and the fixed lines are counted too); seventeen further facts were weighed and stand under candidates."
+ ]
+}

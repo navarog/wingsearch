@@ -1,0 +1,565 @@
+{
+ "bird": "Eulampis jugularis",
+ "slug": "purple-throated-carib",
+ "name": "Purple-Throated Carib",
+ "sources": {
+  "wikipedia": "Purple-throated_carib",
+  "wikidata": "Q784919"
+ },
+ "why": [
+  "The bird is named for its throat, in English and in Latin, and the article gives the throat’s colour: so the lead is the throat, with the meaning of the Latin word under it and the island chain that is the bird’s only home. The bills of the two sexes, the one thing the article has them differ in, are the first fun fact.",
+  "The bird has no book and no picture: the page rests on a short article, the item’s status and the card’s nest. So short an article lets the page show 31 of Wikipedia’s own words: they go to the length, the two weights, the clutch and the days on the eggs, and to the names of the seven lands the map fills. The other numbers are told in lines."
+ ],
+ "parts": [
+  {
+   "part": "lead",
+   "title": "The fiery throat",
+   "tiles": [
+    {
+     "line": {
+      "id": "lead1",
+      "say": "Grown birds of this hummingbird have a throat of fiery purplish red, and a chest of the same colour.",
+      "on": [
+       "wp:lead/p1/s1",
+       "wp:Description/p1/s3",
+       "wp:Description/p1/s4"
+      ]
+     },
+     "more": {
+      "id": "lead1b",
+      "say": "The jugularis in its scientific name means “of the throat” in Medieval Latin.",
+      "on": [
+       "wp:Taxonomy_and_systematics/p1/s4"
+      ]
+     },
+     "big": true
+    },
+    {
+     "line": {
+      "id": "lead2",
+      "say": "The Lesser Antilles are its only home: it lives on their islands and nowhere else.",
+      "on": [
+       "wp:Taxonomy_and_systematics/p1/s3"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "size",
+   "title": "Size and look",
+   "tiles": [
+    {
+     "figs": [
+      {
+       "kicker": "How long",
+       "stat": {
+        "id": "len",
+        "fig": "11–12",
+        "unit": "cm",
+        "as": "11 to 12 cm",
+        "on": [
+         "wp:Description/p1/s1"
+        ]
+       }
+      }
+     ]
+    },
+    {
+     "ruler": {
+      "rows": [
+       {
+        "label": "A male’s weight",
+        "stat": {
+         "id": "w-m",
+         "fig": "9–12",
+         "unit": "g",
+         "as": "9 to 12 g",
+         "on": [
+          "wp:Description/p1/s2"
+         ]
+        }
+       },
+       {
+        "label": "A female’s weight",
+        "other": true,
+        "stat": {
+         "id": "w-f",
+         "fig": "7–10",
+         "unit": "g",
+         "as": "7 to 10 g",
+         "on": [
+          "wp:Description/p1/s2"
+         ]
+        }
+       }
+      ],
+      "note": "Birds weighed without a note of their sex came to between 6.7 g and 10.8 g."
+     }
+    },
+    {
+     "line": {
+      "id": "look1",
+      "say": "On a grown bird the tail is a metallic greenish blue and the wings are a bright golden green; the back and the crown are velvety black.",
+      "on": [
+       "wp:Description/p1/s3",
+       "wp:Description/p1/s4"
+      ]
+     },
+     "more": {
+      "id": "look1b",
+      "say": "In young birds the chest and throat are orange, with red speckles.",
+      "on": [
+       "wp:Description/p1/s6"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "habitat",
+   "tiles": [
+    {
+     "line": {
+      "id": "hab1",
+      "say": "It lives in primary forest and in secondary forest, both inside and at the edges.",
+      "on": [
+       "wp:Distribution_and_habitat/p1/s3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "hab2",
+      "say": "Mostly it lives at heights from 800 m up to 1,200 m.",
+      "on": [
+       "wp:Distribution_and_habitat/p1/s3"
+      ]
+     },
+     "more": {
+      "id": "hab2b",
+      "say": "Late May has brought records from sea level too, on St. Vincent and on St. Lucia.",
+      "on": [
+       "wp:Movement/p1/s2"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "food",
+   "tiles": [
+    {
+     "line": {
+      "id": "food1",
+      "say": "Nectar is its main food. It takes it from flowering trees, from their middle levels up to the treetops.",
+      "on": [
+       "wp:Feeding/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "food2",
+      "say": "It also eats small arthropods. Some it catches in flight; others it picks off spider webs, flowers and leaves.",
+      "on": [
+       "wp:Feeding/p1/s3"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "nesting",
+   "tiles": [
+    {
+     "figs": [
+      {
+       "kicker": "Eggs in a clutch",
+       "stat": {
+        "id": "clutch",
+        "fig": "2",
+        "unit": "eggs",
+        "as": "two eggs",
+        "on": [
+         "wp:Breeding/p1/s5"
+        ]
+       }
+      },
+      {
+       "kicker": "Days the eggs are sat on",
+       "stat": {
+        "id": "incub",
+        "fig": "17–19",
+        "unit": "days",
+        "as": "17 to 19 days",
+        "on": [
+         "wp:Breeding/p1/s6"
+        ]
+       }
+      }
+     ]
+    },
+    {
+     "line": {
+      "id": "nest1",
+      "say": "The nest is a small cup of soft plant fibres and spider silk. Sometimes the bird fixes lichens and strips of bark to its outside.",
+      "on": [
+       "wp:Breeding/p1/s2"
+      ]
+     },
+     "more": {
+      "id": "nest1b",
+      "say": "It is fixed to an upright branch of a tree, typically 3 to 5 m above the ground.",
+      "on": [
+       "wp:Breeding/p1/s3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "eggs1",
+      "say": "Once the eggs have hatched, the young take 17 to 20 days to fledge.",
+      "on": [
+       "wp:Breeding/p1/s6"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "season",
+      "say": "Most nesting falls in the months from February to May. Still, it may begin as early as January, or go on to September.",
+      "on": [
+       "wp:Breeding/p1/s1"
+      ]
+     }
+    },
+    {
+     "card": {
+      "id": "card-nest",
+      "card": "nest"
+     },
+     "label": "On the game card, the nest is:"
+    }
+   ]
+  },
+  {
+   "part": "behaviour",
+   "tiles": [
+    {
+     "line": {
+      "id": "beh1",
+      "say": "Males defend feeding territories centred on flowers the whole year. Females do so outside the breeding season.",
+      "on": [
+       "wp:Feeding/p1/s2"
+      ]
+     },
+     "more": {
+      "id": "beh1b",
+      "say": "Near her nest a female is strongly territorial.",
+      "on": [
+       "wp:Breeding/p1/s4"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "call",
+      "say": "Among its calls are two notes, one sharp and one strident. An agitated bird repeats them rapidly.",
+      "on": [
+       "wp:Vocalization/p1/s1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "range",
+   "map_wikipedia": [
+    {
+     "area": "KNA",
+     "kind": "all-year",
+     "rule": "named",
+     "word": {
+      "id": "mapw6",
+      "wpw": "wp:Distribution_and_habitat/p1/s1",
+      "from": "Saint Kitts and Nevis"
+     }
+    },
+    {
+     "area": "su-ACA",
+     "kind": "all-year",
+     "rule": "named",
+     "word": {
+      "id": "mapw1",
+      "wpw": "wp:Distribution_and_habitat/p1/s1",
+      "from": "Antigua"
+     }
+    },
+    {
+     "area": "MSR",
+     "kind": "all-year",
+     "rule": "named",
+     "word": {
+      "id": "mapw5",
+      "wpw": "wp:Distribution_and_habitat/p1/s1",
+      "from": "Montserrat"
+     }
+    },
+    {
+     "area": "su-GLP",
+     "kind": "all-year",
+     "rule": "named",
+     "word": {
+      "id": "mapw3",
+      "wpw": "wp:Distribution_and_habitat/p1/s1",
+      "from": "Guadeloupe"
+     }
+    },
+    {
+     "area": "DMA",
+     "kind": "all-year",
+     "rule": "named",
+     "word": {
+      "id": "mapw2",
+      "wpw": "wp:Distribution_and_habitat/p1/s1",
+      "from": "Dominica"
+     }
+    },
+    {
+     "area": "su-MTQ",
+     "kind": "all-year",
+     "rule": "named",
+     "word": {
+      "id": "mapw4",
+      "wpw": "wp:Distribution_and_habitat/p1/s1",
+      "from": "Martinique"
+     }
+    },
+    {
+     "area": "LCA",
+     "kind": "all-year",
+     "rule": "named",
+     "word": {
+      "id": "mapw7",
+      "wpw": "wp:Distribution_and_habitat/p1/s1",
+      "from": "Saint Lucia"
+     }
+    }
+   ],
+   "which": {
+    "id": "which",
+    "say": "Of Antigua and Barbuda only Antigua is filled: on Barbuda the bird has only been a vagrant. Saint Vincent, which the sentence also names, is left plain: the sentence names the island alone, and the page does not fill the Grenadines along with it. Saba and Sint Eustatius, which it names too, are not drawn: the legend above has no area for either.",
+    "on": [
+     "wp:Distribution_and_habitat/p1/s1",
+     "wp:Distribution_and_habitat/p1/s2"
+    ]
+   },
+   "map_note": {
+    "text": "Filled only for one sentence of Wikipedia’s: the one behind the first line below. Three islands of that line, Saba, Sint Eustatius and Saint Vincent, are not filled. Of Saint Vincent the line names the island alone, and the map does not fill the Grenadines along with it. Antigua is drawn without Barbuda. The places of the small line, where the bird has only been a vagrant, are left plain too.",
+    "of": [
+     "mapw1",
+     "mapw2",
+     "mapw3",
+     "mapw4",
+     "mapw5",
+     "mapw6",
+     "mapw7",
+     "rng1",
+     "rng1b"
+    ]
+   },
+   "tiles": [
+    {
+     "line": {
+      "id": "rng1",
+      "say": "It is a resident of these islands: Saba, Sint Eustatius, Saint Kitts and Nevis, Antigua, Montserrat, Guadeloupe, Dominica, Martinique, Saint Lucia and Saint Vincent.",
+      "on": [
+       "wp:Distribution_and_habitat/p1/s1"
+      ]
+     },
+     "more": {
+      "id": "rng1b",
+      "say": "As a vagrant it has reached Grenada, Barbuda and Barbados, and the Greater Antilles as well.",
+      "on": [
+       "wp:Distribution_and_habitat/p1/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "rng2",
+      "say": "It generally stays in one place.",
+      "on": [
+       "wp:Movement/p1/s1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "conservation",
+   "tiles": [
+    {
+     "status": {
+      "id": "status",
+      "wd": "P141"
+     }
+    },
+    {
+     "line": {
+      "id": "con1",
+      "say": "How many of these birds there are is not known, nor whether their number is growing or shrinking.",
+      "on": [
+       "wp:Status/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "con2",
+      "say": "Its only home is one chain of small islands. At the heights where it is found, though, it is common.",
+      "on": [
+       "wp:Status/p1/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "con3",
+      "say": "It readily settles in places that people have made. That suggests it is not likely to suffer from losing habitat.",
+      "on": [
+       "wp:Status/p1/s3"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "fun",
+   "facts": [
+    {
+     "head": {
+      "id": "ff1",
+      "say": "A grown male and a grown female are alike in plumage, but not in the bill: his is of medium length and curves down slightly; hers is longer, with a stronger curve.",
+      "on": [
+       "wp:Description/p1/s3",
+       "wp:Description/p1/s5"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff2",
+      "say": "Two men whose descriptions Linnaeus used got the bird’s home wrong. George Edwards, an English naturalist, believed his specimen was from Suriname; Mathurin Jacques Brisson, a French zoologist, believed his was from Cayenne.",
+      "on": [
+       "wp:Taxonomy_and_systematics/p1/s2",
+       "wp:Taxonomy_and_systematics/p1/s3"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "names",
+   "tiles": [
+    {
+     "line": {
+      "id": "nam1",
+      "say": "Carl Linnaeus, the Swedish naturalist, described it formally in 1766. He named it Trochilus jugularis.",
+      "on": [
+       "wp:Taxonomy_and_systematics/p1/s1"
+      ]
+     },
+     "more": {
+      "id": "nam1b",
+      "say": "For it he drew on two earlier accounts: a “red breasted humming bird” in a work of George Edwards, and a “colibry violet de Cayenne” in one of Mathurin Jacques Brisson.",
+      "on": [
+       "wp:Taxonomy_and_systematics/p1/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam2",
+      "say": "Friedrich Boie, a zoologist from Germany, introduced its genus, Eulampis, in 1831. The green-throated carib belongs to that genus as well.",
+      "on": [
+       "wp:Taxonomy_and_systematics/p1/s5"
+      ]
+     },
+     "more": {
+      "id": "nam2b",
+      "say": "No subspecies of it are recognised.",
+      "on": [
+       "wp:Taxonomy_and_systematics/p1/s6"
+      ]
+     }
+    }
+   ]
+  }
+ ],
+ "candidates": [
+  {
+   "say": "It belongs to the hummingbird subfamily Polytminae.",
+   "on": [
+    "wp:lead/p1/s1"
+   ],
+   "why": "the name of a group that tells a child nothing without a line on what the group is, and the article has none"
+  },
+  {
+   "say": "Its genus has it as the type species.",
+   "on": [
+    "wp:Taxonomy_and_systematics/p1/s5"
+   ],
+   "why": "a term of naming that the article does not explain; the page tells who set up the genus and which other bird is in it"
+  },
+  {
+   "say": "Linnaeus’s description is in his Systema Naturae, edition twelve.",
+   "on": [
+    "wp:Taxonomy_and_systematics/p1/s1"
+   ],
+   "why": "left out for length; the year and the first name are shown"
+  },
+  {
+   "say": "As a vagrant it has turned up both north and south of its islands.",
+   "on": [
+    "wp:lead/p1/s2"
+   ],
+   "why": "the small line under the islands names the places themselves"
+  }
+ ],
+ "not_found": [
+  {
+   "id": "nf-span",
+   "what": "wingspan",
+   "none": "a wingspan.",
+   "looked": "Wikipedia, “Purple-throated carib”, the revision of 30 November 2026: no sentence, list, table or caption gives one. Wikidata, item Q784919, as it stood on 30 October 2026: no wingspan."
+  }
+ ],
+ "doubts": [
+  "The name: the card and the article agree on it; the page’s head is the card’s.",
+  "Whose colours: the article gives the colours for adults of both sexes together and other colours for immatures. The lead and Size and look say “grown birds” and “a grown bird”, and each such line cites the sentence that makes the two sexes alike.",
+  "The weight: the article has three spans (males, females, specimens whose sex was not written down). The two sexes stand on one ruler; the third span is told in the note under it. Wikidata has no weight.",
+  "Wikidata’s 18 days on the eggs and its “litter size” of 2 both cite the Handbook of the Birds of the World, a work this site links and never copies: not shown. The clutch and the days are the article’s, and agree with them. Wikidata’s range map image has no source and is a file of someone else’s: not used.",
+  "Wikipedia’s own words: the page may show 31. It shows five figures as written (18 words) and seven names in the map’s legend (11 words): 29. While the map had an eighth name the count stood at 31, and for that reason three numbers of the article stand in lines and not as figures: the heights of 800 to 1,200 m, the nest’s 3 to 5 m above the ground, and the 17 to 20 days to fledging. No food picture and no block.",
+  "Food: the build has no picture of nectar, the main food; the other food is “small arthropods”, a word no reader of pictures has held against a picture. Both are told in lines.",
+  "The calls stand in the article as a quotation of two written calls, another work’s words. The page tells them in a line of its own words, without the written syllables, and shows no block.",
+  "The last sentence of the article’s part on status is a quotation whose speaker the sentence does not name. The page tells what it says in its own words, with “suggests” kept.",
+  "The kind of every fill is “all year”: the sentence calls the bird resident on each island, and another sentence calls it generally sedentary.",
+  "The map rests on one sentence, the first of the article’s part on distribution. Filled, each by the clause “named”: Antigua (su-ACA), Dominica (DMA), Guadeloupe (su-GLP), Martinique (su-MTQ), Montserrat (MSR), Saint Kitts and Nevis (KNA), Saint Lucia (LCA). Seven areas: more than the guide’s six, by the ruling that every named land is drawn.",
+  "Saint Vincent is named as a home of the bird and is not filled. The set has the island only inside the area “Saint Vincent and the Grenadines” (VCT). By the answer of 7 Dec 2026 a land of which a sentence names only a part that the set lacks is filled whole by the clause “part”. The area was filled so three times and a second reader doubted the place each time, because the area also holds the Grenadines, which the sentence does not name: by the clause “part” in round 601, by the clause “named” in round 602, and by the clause “part” once more in round 620, after the second reading of the half had held that the doubt is the very case the answer of 7 Dec settles. A place without a reader’s “true” cannot stand on a map, so the island is plain: for the readers’ doubt, and for no word of a ruling. Both texts under the map say that the sentence names the island alone and that the Grenadines are not filled along with it; that the map has the island only together with the Grenadines they do not say, for a reader is not shown the map’s set and doubts a line about it. The builder put it to the owner (an area for the main island, as Antigua has, or a ruling that the fill stands).",
+  "Antigua and Barbuda is a land the set has whole (ATG) and in two parts (su-ACA, named “Antigua (main part)”, and su-ACB, Barbuda). The sentences name the two islands apart: Antigua as a home, Barbuda for vagrants. So the part Antigua is filled and not the land, as the batch’s rule says of Trinidad and of Tobago.",
+  "Guadeloupe and Martinique are far parts of France in the map’s set. The sentence names each by itself, so each part is filled (the ruling of 7 Dec 2026 on map question 1); France is not filled, and the page says nothing of it.",
+  "Saba and Sint Eustatius are named as homes of the bird and are not filled. The set has no area of either name; both lie inside the area “Caribbean Netherlands” (su-NLY), most of which is a third island, Bonaire, far to the south, that no sentence names. By the ruling of 7 Dec 2026 a land of which only a small part is named may be left unfilled, with the line under the map saying which. Both texts under the map name the two islands. A line that gave the reason in full (the two stand in one area with Bonaire) was doubted in round 620: a reader is not shown the map’s set. So the text beside the legend says only that the legend has no area for either, and the line under the map gives no reason for the two (a line that said the map’s list has no area for either was doubted too, round 621).",
+  "Not filled because hedged: Barbados, Barbuda and Grenada (vagrants). The Greater Antilles, named with them, are no area of the set. Not filled because the bird is missing there: Suriname and Cayenne (which lies in French Guiana), where two old authors wrongly believed their specimens had come from; there is no wider fill to take them out of, so they are no “not here” places. St. Vincent and St. Lucia are named once more for records at sea level: that sentence adds no place (Saint Lucia is filled for the first sentence, Saint Vincent is not drawn).",
+  "Why the three islands are not drawn stands in full only here. The lines under the map first gave the reason (the map’s set has no area for an island by itself). Readers of rounds 601, 603 and 604 doubted it, since their grounds do not hold the set; a reader of round 602 passed one wording. After three rewordings the reason was dropped from the line under the map, which now says only that the three are not filled; the line under the legend says that the legend has no area for them (read true in round 604).",
+  "The line of the islands does not count them: one of the ten names, Saint Kitts and Nevis, holds two islands. The article writes Saint Lucia and Saint Vincent in one sentence and St. Vincent and St. Lucia, shortened so, in another; each line of the page follows its own sentence.",
+  "The status is of the Red List’s edition 2021.3, as Wikidata holds it; the article states the same status and names no year."
+ ],
+ "status_read": [
+  {
+   "on": "wp:Status/p1/s1",
+   "why": "the same status as Wikidata’s (least concern); the sentence names no year"
+  }
+ ]
+}

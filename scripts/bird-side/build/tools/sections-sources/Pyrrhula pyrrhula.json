@@ -1,0 +1,26 @@
+{
+ "bird": "Pyrrhula pyrrhula",
+ "files": {
+  "sections/wikipedia/Eurasian_bullfinch.html": {
+   "url": "https://en.wikipedia.org/wiki/Eurasian_bullfinch",
+   "fetched": "2026-12-07T14:22:24Z",
+   "bytes": 201783,
+   "sha256": "5e5778b632eb429f44f120b6ee6aae07ff2aa339bfa95d2698bd613a609ff940",
+   "licence": "CC BY-SA 4.0"
+  },
+  "sections/wikidata/Q25382.json": {
+   "url": "https://www.wikidata.org/wiki/Special:EntityData/Q25382.json",
+   "fetched": "2026-12-05T00:40:22Z",
+   "bytes": 193875,
+   "sha256": "b48570acf88203d8b6c880304cc94a43732bd657397c26bc5031cd9e7167e6c3",
+   "licence": "CC0 1.0"
+  },
+  "sections/wikidata/Q25382.html": {
+   "url": "https://www.wikidata.org/wiki/Q25382",
+   "fetched": "2026-12-07T14:22:29Z",
+   "bytes": 686647,
+   "sha256": "94409ece58694ff99f133708d5d33c7942d32935fe8afb8722a45e0f7524d832",
+   "licence": "CC0 1.0"
+  }
+ }
+}

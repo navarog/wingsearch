@@ -1,0 +1,516 @@
+{
+ "schema": "bird-side/1",
+ "scientific": "Phoenicopterus roseus",
+ "common": "Greater Flamingo",
+ "card": {
+  "id": 138,
+  "common": "Greater Flamingo",
+  "set": "european",
+  "points": 3.0,
+  "wingspan_cm": 152,
+  "egg_limit": 1.0,
+  "nest": "ground",
+  "habitats": [
+   "wetland"
+  ],
+  "food": {
+   "invertebrate": 1,
+   "seed": 2
+  },
+  "food_or": false,
+  "food_alt": false,
+  "continents": [
+   "Europe",
+   "Asia",
+   "Africa"
+  ],
+  "fact_line": "A greater flamingo at the Adelaide Zoo in Australia lived to be at least 83 years old.",
+  "power": "Choose 1 other player. For each action cube on their [wetland], tuck 1 [card] from your hand behind this bird, then draw an equal number of [card].",
+  "color": "brown",
+  "predator": false,
+  "from": "the site’s repository (github.com/navarog/wingsearch), src/assets/data/master.json at commit a9ccdc7 of its master branch (4 Dec 2026, 18:32 UTC)"
+ },
+ "names": [],
+ "headings": [
+  {
+   "id": "s",
+   "volume": "saunders1899",
+   "leaf": 639,
+   "page": "395",
+   "lines": [
+    [
+     639,
+     2
+    ],
+    [
+     639,
+     3
+    ]
+   ],
+   "parts": [
+    {
+     "leaf": 639,
+     "page": "395",
+     "text_layer": "THE FLAMINGO. PHrENICOPTERUS ROSEUS, PallaS.",
+     "text": "THE FLAMINGO. Phœnicópterus róseus, Pallas.",
+     "differences": [
+      {
+       "text_layer": "PHrENICOPTERUS ROSEUS, PallaS.",
+       "scan": "Phœnicópterus róseus, Pallas."
+      }
+     ]
+    }
+   ],
+   "level": "species",
+   "speaks_of": "“The Flamingo”, Phœnicopterus roseus, Pallas: the card's bird",
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n638/mode/1up",
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  }
+ ],
+ "items": [
+  {
+   "id": "habits2",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 640,
+   "page": "396",
+   "lines": [
+    [
+     640,
+     12
+    ],
+    [
+     640,
+     16
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 640,
+     "page": "396",
+     "text_layer": "Flocks still resort to the lagoons of the Rhone delta, and in years when there is plenty of water they breed on the etang de Valcares; while still larger communities are found at the mouth of the Guadalquivir in the south of Spain, and at Tunis and other suitable places in North Africa.",
+     "text": "Flocks still resort to the lagoons of the Rhone delta, and in years when there is plenty of water they breed on the étang de Valcarès; while still larger communities are found at the mouth of the Guadalquivir in the south of Spain, and at Tunis and other suitable places in North Africa.",
+     "differences": [
+      {
+       "text_layer": "etang de Valcares",
+       "scan": "étang de Valcarès"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n639/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n639/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "habitat2",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 640,
+   "page": "396",
+   "lines": [
+    [
+     640,
+     16
+    ],
+    [
+     640,
+     18
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 640,
+     "page": "396",
+     "text_layer": "The Flamingo also breeds in the Cape Verde Islands; ranges over the whole of Africa; and inhabits Asia from the Caspian to Lake Baikal.",
+     "text": "The Flamingo also breeds in the Cape Verde Islands; ranges over the whole of Africa; and inhabits Asia from the Caspian to Lake Baikal.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n639/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n639/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "size1",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 640,
+   "page": "396",
+   "lines": [
+    [
+     640,
+     19
+    ],
+    [
+     640,
+     26
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 640,
+     "page": "396",
+     "text_layer": "It had long been known that Flamingoes bred in colonies, depositing their eggs on nests built of mud, and raised to heights varying from a few inches to about two feet, according to thr liability of the soil to inundation; but Mr. Abel Chapman was the first to prove, from personal observation (Ibis, 1884, pp. 86-89), that the birds sit with their long legs doubled under their bodies, and do not stand astride of their nests, as popularly supposed and erroneously pictured.",
+     "text": "It had long been known that Flamingoes bred in colonies, depositing their eggs on nests built of mud, and raised to heights varying from a few inches to about two feet, according to the liability of the soil to inundation; but Mr. Abel Chapman was the first to prove, from personal observation (Ibis, 1884, pp. 86–89), that the birds sit with their long legs doubled under their bodies, and do not stand astride of their nests, as popularly supposed and erroneously pictured.",
+     "differences": [
+      {
+       "text_layer": "according to thr",
+       "scan": "according to the"
+      },
+      {
+       "text_layer": "86-89",
+       "scan": "86–89"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n639/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n639/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 2 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "nest1",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 640,
+   "page": "396",
+   "lines": [
+    [
+     640,
+     26
+    ],
+    [
+     640,
+     28
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 640,
+     "page": "396",
+     "text_layer": "The eggs, laid about May 24th, are 2 in number, and have a very chalky-white surface, beneath which the shell is greenish-blue: measurements y6 by 2-25 in.",
+     "text": "The eggs, laid about May 24th, are 2 in number, and have a very chalky-white surface, beneath which the shell is greenish-blue: measurements 3·6 by 2·25 in.",
+     "differences": [
+      {
+       "text_layer": "y6 by 2-25",
+       "scan": "3·6 by 2·25"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n639/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n639/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "food1",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 640,
+   "page": "396",
+   "lines": [
+    [
+     640,
+     28
+    ],
+    [
+     640,
+     30
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 640,
+     "page": "396",
+     "text_layer": "Mr. W. Eagle Clarke found that in the Camargue the food consisted of minute crustaceans {Artonia salina), &c.",
+     "text": "Mr. W. Eagle Clarke found that in the Camargue the food consisted of minute crustaceans (Artemia salina), &c.",
+     "differences": [
+      {
+       "text_layer": "{Artonia",
+       "scan": "(Artemia"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n639/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n639/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "food2",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 640,
+   "page": "396",
+   "lines": [
+    [
+     640,
+     30
+    ],
+    [
+     640,
+     31
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 640,
+     "page": "396",
+     "text_layer": "Flamingoes feed by day; their cry, formation in flight, and moult are Anserine, and they swim with ease.",
+     "text": "Flamingoes feed by day; their cry, formation in flight, and moult are Anserine, and they swim with ease.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n639/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n639/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "size2",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 640,
+   "page": "396",
+   "lines": [
+    [
+     640,
+     32
+    ],
+    [
+     640,
+     34
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 640,
+     "page": "396",
+     "text_layer": "The adult has the general plumage rosy-white, with scarlet wingcoverts and black quills; irides and bare skin next the eye yellow; bill rosy at the base, black at the tip; legs and feet pinkish- red.",
+     "text": "The adult has the general plumage rosy-white, with scarlet wing-coverts and black quills; irides and bare skin next the eye yellow; bill rosy at the base, black at the tip; legs and feet pinkish-red.",
+     "differences": [
+      {
+       "text_layer": "wingcoverts",
+       "scan": "wing-coverts"
+      },
+      {
+       "text_layer": "pinkish- red.",
+       "scan": "pinkish-red."
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n639/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n639/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 2 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "size3",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 640,
+   "page": "396",
+   "lines": [
+    [
+     640,
+     35
+    ],
+    [
+     640,
+     36
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 640,
+     "page": "396",
+     "text_layer": "The length to the tip of the tail varies, irrespective of age or sex, from 50-60 in.; wing 16-17 in-",
+     "text": "The length to the tip of the tail varies, irrespective of age or sex, from 50–60 in.; wing 16–17 in.",
+     "differences": [
+      {
+       "text_layer": "50-60",
+       "scan": "50–60"
+      },
+      {
+       "text_layer": "16-17 in-",
+       "scan": "16–17 in."
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n639/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n639/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 2 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  }
+ ],
+ "page": {
+  "new_layout": {
+   "all": {
+    "items": [
+     "habits2",
+     "habitat2",
+     "size1",
+     "nest1",
+     "food1",
+     "food2",
+     "size2",
+     "size3"
+    ]
+   }
+  }
+ },
+ "left_out": [],
+ "dropped": [
+  {
+   "item": "habitat1",
+   "leaf": 639,
+   "parts": [
+    [
+     "Early in September",
+     "then killed."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "name1",
+   "leaf": 639,
+   "parts": [
+    [
+     "Another adult bird,",
+     "the south-west."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "habits1",
+   "leaf": 639,
+   "parts": [
+    [
+     "G. E. Shelley",
+     "got within"
+    ],
+    {
+     "leaf": 640,
+     "p": "about fifty yards of it.",
+     "joins": "continues"
+    }
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "voice1",
+   "leaf": 640,
+   "parts": [
+    [
+     "The visits of",
+     "Central France."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  }
+ ],
+ "uses": [
+  "habits2",
+  "habitat2",
+  "size1",
+  "nest1",
+  "food1",
+  "food2",
+  "size2",
+  "size3"
+ ]
+}

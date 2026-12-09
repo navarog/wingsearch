@@ -1,0 +1,1018 @@
+{
+ "about": "A second reader’s verdict on every line, note, title and name of a page in sections. Each reading is held to the very words read: “key_sha256” is the SHA-256 of the line, then “ ⟵ ”, then the words it rests on joined by “ ¦ ” (sections.reading_key); the generator makes those words anew from the pinned sources and looks the hash up. “rests_on” names where those words stand. The grounds themselves are not kept (they may be sentences of Wikipedia’s); a reader’s note is kept with any row of five words or more of such a sentence cut short. Written by tools/sections_readings.py.",
+ "readings": [
+  {
+   "bird": "Locustella luscinioides",
+   "fact": "lead1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its song is a reeling sound that does not change, like an insect or a machine. It often sings at dusk.",
+   "key_sha256": "0093cb906ca8623e93319621b3287f5ccd014de4db22f2941778596717fe9496",
+   "note": "The grounds say \"monotonous mechanical insect […]\". The line keeps the hedge \"often\" and puts \"monotonous\" in plainer words.",
+   "rests_on": [
+    "wp:lead/p3/s1"
+   ]
+  },
+  {
+   "bird": "Locustella luscinioides",
+   "fact": "lead2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1899 book says fen-men once called it the “reel-bird” and the “red craking reed-wren”, for its monotonous note. In Holland, it adds, the name is Sworr, and in Germany Schirrvogel.",
+   "key_sha256": "14136a6d084933efbe32c9468f9d13a3174ff665f5df46d0d769c7a168f1d789",
+   "note": "Saunders 1899 says the fen-men \"formerly\" knew it as 'red craking reed-wren' and 'reel-bird' \"from its monotonous note\", and gives Sworr for Holland and Schirrvogel for Germany. \"Once called\" matches \"formerly\".",
+   "rests_on": [
+    "voice4"
+   ]
+  },
+  {
+   "bird": "Locustella luscinioides",
+   "fact": "lead3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Other species of its group sing a similar song, but this one’s is generally deeper and faster. It strongly resembles the song of Roesel’s bush-cricket.",
+   "key_sha256": "98c84be1d8791975298dbd2927c8150ffb31ab773893ee0fbb714487422a30c9",
+   "note": "The grounds say it is \"similar […]\". The line keeps \"generally\".",
+   "rests_on": [
+    "wp:lead/p3/s2"
+   ]
+  },
+  {
+   "bird": "Locustella luscinioides",
+   "fact": "lead4",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It sings from high on the head of a reed, with its beak open and its throat trembling. Male and female both sing.",
+   "key_sha256": "9f25d0aaba9d50fdfe6386ffa9d3fdb7c7b7f2258c1227fdf6f90cd7b9b7d18e",
+   "note": "The grounds say it \"sings from high […]\" and \"Both males and […]\".",
+   "rests_on": [
+    "wp:Description/p2/s3",
+    "wp:Description/p2/s4"
+   ]
+  },
+  {
+   "bird": "Locustella luscinioides",
+   "fact": "len",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "How long: about 14 cm",
+   "key_sha256": "58f482455c25ec568c0eee2fb2821b503645aedc3064a4057149024db417feba",
+   "note": "The grounds say \"around 14 cm […]\". \"About 14 cm\" keeps the hedge, the number and the unit.",
+   "rests_on": [
+    "wp:Description/p1/s7"
+   ]
+  },
+  {
+   "bird": "Locustella luscinioides",
+   "fact": "look1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1899 book describes the adult: reddish-brown above, white on the throat and the middle of the belly, buff on the upper breast and flanks.",
+   "key_sha256": "d0cf8304bc44cc36bc1fa8924fb7972f38fdfeb75985ccbc4aa1e499decdec39",
+   "note": "Saunders 1899 says \"upper parts are reddish-brown; ... throat and centre of abdomen white; upper breast, flanks, and under tail-coverts buff\". The line leaves out the under tail-coverts and adds nothing.",
+   "rests_on": [
+    "size1"
+   ]
+  },
+  {
+   "bird": "Locustella luscinioides",
+   "fact": "look2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Male and female look the same; young birds are yellower underneath. The adult has no streaks on its throat, which tells it from the river warbler.",
+   "key_sha256": "a684634119ac2f890c7e99f08699aeebbe8fcd8cd4ad0229636765985c4ce50b",
+   "note": "The grounds say \"The sexes are identical ... young birds are […]\".",
+   "rests_on": [
+    "wp:lead/p2/s4",
+    "wp:lead/p2/s3"
+   ]
+  },
+  {
+   "bird": "Locustella luscinioides",
+   "fact": "food1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1899 book says its food is insects and their larvae. Wikipedia’s article names damselflies, moths, beetles, flies and grubs, and says small worms are believed to be taken too.",
+   "key_sha256": "aa294b43ff8f053f67df196dd91b560e623bb4135457d373517f27b9de754cc4",
+   "note": "Saunders 1899 says \"insects and their larvæ\". The article names \"flies, beetles, moths […]\" and says \"Small worms are […]\". The line keeps the hedge \"believed\".",
+   "rests_on": [
+    "food1",
+    "wp:Behaviour/p1/s3",
+    "wp:Behaviour/p1/s4"
+   ]
+  },
+  {
+   "bird": "Locustella luscinioides",
+   "fact": "clutch",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Eggs in a clutch: 3–6 eggs",
+   "key_sha256": "23ab59ced703e30ac07288a37a698811a66fc2ceae16a714f36e7e7cd7f82552",
+   "note": "The grounds say \"Three to six […]\", which gives the span 3–6.",
+   "rests_on": [
+    "wp:lead/p2/s2"
+   ]
+  },
+  {
+   "bird": "Locustella luscinioides",
+   "fact": "incub",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Days the eggs are sat on: about 12 days",
+   "key_sha256": "b4983aafb2b09b571d982840060be4f2686f057fdb1d382e8aeaef64a1d2e630",
+   "note": "The grounds say \"Incubation lasts for […]\". The figure keeps the hedge and the number, and \"days the eggs are sat on\" is incubation.",
+   "rests_on": [
+    "wp:Breeding/p1/s11"
+   ]
+  },
+  {
+   "bird": "Locustella luscinioides",
+   "fact": "fledge",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Days to fledging: about 12 days",
+   "key_sha256": "f48c4c9b198aeb165ca1fb2ebca02366fd9d4c80eac8556cef576263ad3dd46e",
+   "note": "\"The young fledge […]\" matches \"about 12 days\", hedge kept.",
+   "rests_on": [
+    "wp:Breeding/p1/s13"
+   ]
+  },
+  {
+   "bird": "Locustella luscinioides",
+   "fact": "nst1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1899 book describes a deep, cup-shaped nest woven of sedge blades, set in sedges and reed-beds or in tufts of spiky rushes on wet ground.",
+   "key_sha256": "fe04953f17383c2bc7240e74ea4e014923ebf79580ad3dcd28c53635c758cfd5",
+   "note": "Saunders 1899: \"deep cup-shaped nest, placed in sedges and reed-beds, or in tufts of spiky rushes which flourish in wet ground, is composed of interwoven sedge-blades\".",
+   "rests_on": [
+    "nest3"
+   ]
+  },
+  {
+   "bird": "Locustella luscinioides",
+   "fact": "egg1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1899 book: the eggs are white or pale buff, thickly freckled and generally girdled with spots of ashy-brown and violet-grey.",
+   "key_sha256": "a5d4c47aedafd1086b36729afea95bed208d1edd13216a80a1e590b670f3ff2a",
+   "note": "\"white or pale buff in ground-colour, thickly freckled, and generally girdled, with ashy-brown and violet-grey spots\"; the hedge \"generally\" is kept.",
+   "rests_on": [
+    "nest4"
+   ]
+  },
+  {
+   "bird": "Locustella luscinioides",
+   "fact": "care1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "By Wikipedia’s article only the female sits on the eggs; she feeds the chicks at first, and the male joins in as they grow. An 1899 book says both sexes sit.",
+   "key_sha256": "08b1012d581984839d62bd39dd6da45a865a8f700a2a093cba0f25548313ec70",
+   "note": "Wikipedia says incubation is \"done exclusively […]\" and \"She also feeds […]\". The 1899 book says \"both sexes incubating\". The line keeps the two sources apart.",
+   "rests_on": [
+    "wp:Breeding/p1/s11",
+    "wp:Breeding/p1/s12",
+    "nest5"
+   ]
+  },
+  {
+   "bird": "Locustella luscinioides",
+   "fact": "beh1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Newly arrived birds flit about in the undergrowth and reeds of the wetlands, and people seldom see them. Once they hold territories they climb to reed tops and sing from places that stand out.",
+   "key_sha256": "28fb7dda4729e70a572d88b0ac9abd4a5f67d0944daf2c84adc33ac27d4917ab",
+   "note": "The line follows \"flit among the […]\".",
+   "rests_on": [
+    "wp:Behaviour/p1/s2"
+   ]
+  },
+  {
+   "bird": "Locustella luscinioides",
+   "fact": "beh2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1899 book quotes Count Wodzicki: in the breeding season the male is excitable and quarrelsome, and curious when an intruder appears.",
+   "key_sha256": "ff324217d84f72a4b2d4e19a71e24aed90939d6c8498abc8568695838f2e8a2f",
+   "note": "\"Count Wodzicki says that in the breeding-season the male is excitable and quarrelsome, displaying also much curiosity on the appearance of an intruder\". The book reports his words rather than quoting them verbatim, but \"quotes\" is a fair loose rendering.",
+   "rests_on": [
+    "nest6"
+   ]
+  },
+  {
+   "bird": "Locustella luscinioides",
+   "fact": "voice1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1899 book writes its call-note as a short “krr”.",
+   "key_sha256": "eaa5ec0c3a16f4f8dc52203c5a8178a6a3fd4c94f4452bde95dc54af464e6ac4",
+   "note": "\"The call-note is a short krr.\"",
+   "rests_on": [
+    "voice5"
+   ]
+  },
+  {
+   "bird": "Locustella luscinioides",
+   "fact": "map4w",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "the book has the bird “in summer” in “Southern Russia”; and a ruling of the map’s owner (7 Dec 2026): for a book’s “Southern Russia” Russia in Europe is filled whole",
+   "key_sha256": "c522137c741489519003d16a9f81e8c1c5af3fbe68881451b26f7c9f7874591a",
+   "note": "The book says \"It is also found in summer ... Southern Russia as far as the Caspian\". The fill of Russia in Europe rests on the stated ruling of 7 Dec 2026; the book means only a part of it.",
+   "rests_on": [
+    "habitat2"
+   ]
+  },
+  {
+   "bird": "Locustella luscinioides",
+   "fact": "which",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The Netherlands, Spain and Russia in Europe are filled whole, though the book names only parts of them; Algeria is filled for one place, the marshes of Zana. For “Austria-Hungary” today’s Austria and Hungary are filled. “About this map” lists what is not drawn.",
+   "key_sha256": "8c6d69271f4e285eea6e2147a9528313be44d294acffa6132a8602bcfd466673",
+   "note": "The legend has Netherlands, Spain and Russia (in Europe) filled from partial book wording (\"almost restricted to the reed-beds of the Maas district\", \"some parts of Andalucía\", \"Southern Russia\"). Algeria is filled from \"breeding in the marshes of Zana\", and Austria-Hungary is drawn as Austria and Hungary. \"Filled whole\" should be read as the legend's \"(main part)\" for the Netherlands and Spain.",
+   "rests_on": [
+    "habitat1",
+    "habitat2",
+    "nest2",
+    "range1"
+   ]
+  },
+  {
+   "bird": "Locustella luscinioides",
+   "fact": "hab1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its home is a reed bed, or a marsh or lagoon grown with sedges, reeds and other marsh plants, perhaps with bushes or sallows scattered about.",
+   "key_sha256": "2c717329000d93aaebb59c27e2aa3c9a733c3c5350c225549c98b279848722f2",
+   "note": "\"to be found […]\"; the hedge \"perhaps\" is kept.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p2/s1"
+   ]
+  },
+  {
+   "bird": "Locustella luscinioides",
+   "fact": "rng1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its breeding lands are Europe and the west of the Palearctic. It migrates, and spends the winter in northern Africa and in Africa south of the Sahara.",
+   "key_sha256": "538752b32d8a077469f6c35f549016769d66b85cac3b1ee226235f5cb0143b35",
+   "note": "Matches \"breeds in Europe […]\" and \"migratory, wintering in […].\"",
+   "rests_on": [
+    "wp:lead/p1/s2",
+    "wp:lead/p1/s3"
+   ]
+  },
+  {
+   "bird": "Locustella luscinioides",
+   "fact": "rng2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1899 book has little doubt that it was a regular summer visitor to England, never a very abundant one, until the fens and meres of the Eastern Counties were drained; its last British bird dates from 1856. Wikipedia’s article counts the United Kingdom among the lands it visits occasionally, and says a few pairs breed there now and then.",
+   "key_sha256": "ec541e92172067c8746be0505d3e6cc96d30929b32fb56d1508a3d2879b71df1",
+   "note": "The 1899 book says \"there can be little doubt that this bird was a regular (though never a very abundant) summer-visitant to England, until the drainage of the fens and meres\", and \"the last British specimen was obtained ... in June 1856\". The article says \"occasional visitor to […])\". The book gives the doubt as Newton's remark and endorses it.",
+   "rests_on": [
+    "voice1",
+    "habits1",
+    "wp:Distribution_and_habitat/p1/s3"
+   ]
+  },
+  {
+   "bird": "Locustella luscinioides",
+   "fact": "con1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The reason given is its large total population and wide range. Its numbers may be falling somewhat, but not enough to put it in a category of higher risk.",
+   "key_sha256": "87f5e3833c141342c713499976f63b4057e8cf0e61c7875fa68ac7c670e175b9",
+   "note": "Matches \"large total population […]\". The hedge in \"may be decreasing somewhat\" is kept.",
+   "rests_on": [
+    "wp:Status/p1/s2",
+    "wp:Status/p1/s5"
+   ]
+  },
+  {
+   "bird": "Locustella luscinioides",
+   "fact": "con2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Europe’s breeding pairs are estimated at 530 to 800 thousand, which makes from 1.6 million to 2.4 million birds in all.",
+   "key_sha256": "3b9a7bfe11e0808cd8cdb0aa4acf5c61ca8225b92c6ac4c62f4e2547610da78d",
+   "note": "The hedge \"estimated\" and the figures \"530 and 800 […]\" and \"1.6 to 2.4 […]\" are kept.",
+   "rests_on": [
+    "wp:Status/p1/s3"
+   ]
+  },
+  {
+   "bird": "Locustella luscinioides",
+   "fact": "con3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1899 book says drainage had made it rarer in Holland, where it appeared to be very local, almost restricted to the reed-beds of the Maas district.",
+   "key_sha256": "8ff9ab906170b6168ba3fba88cf84a2df399c4328a74604d2eae8f0200c31c25",
+   "note": "Matches \"has become rarer of late years, owing to drainage\" and \"appears to be very local, and almost restricted to the reed-beds of the Maas district\". The 1899 date is shown.",
+   "rests_on": [
+    "habitat1"
+   ]
+  },
+  {
+   "bird": "Locustella luscinioides",
+   "fact": "ff1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Males that arrive first take over the best territories, judged by how dense the reeds and sedges are. Females, as they arrive, pair one after another with the males whose territories are best.",
+   "key_sha256": "eb9b53abf82e77c617f214bfd4ddf630522105779e0a9c5344f1cd3a7dec5edc",
+   "note": "Matches \"first males to […]\" and \"successively pair with […].\"",
+   "rests_on": [
+    "wp:Breeding/p1/s2",
+    "wp:Breeding/p1/s3"
+   ]
+  },
+  {
+   "bird": "Locustella luscinioides",
+   "fact": "ff1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Late arrivals get poorer territories and breed less well.",
+   "key_sha256": "aa0f6ef427f9605d32c83e2dd3a985ec5501d1482815a06bb8a91f26e2219f1a",
+   "note": "Matches \"Late arrivals have […].\" Leaving out the reason is not a fault.",
+   "rests_on": [
+    "wp:Breeding/p1/s4"
+   ]
+  },
+  {
+   "bird": "Locustella luscinioides",
+   "fact": "ff2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1899 book likens its nest to a Crake’s in miniature. Wikipedia’s article likens it to the nest of a moorhen.",
+   "key_sha256": "5f17b4434f50615e7bc7cd34b73a3a4a3b8c8722b85e0a305256b5f13ae0a286",
+   "note": "Matches \"may be compared with that of a Crake in miniature\" (1899) and \"in the manner […]\" (the article).",
+   "rests_on": [
+    "nest3",
+    "wp:Breeding/p1/s5"
+   ]
+  },
+  {
+   "bird": "Locustella luscinioides",
+   "fact": "nam1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It is named after Paolo Savi, an Italian ornithologist. In 1821 he was handed specimens of a warbler new to science, and in 1824 he published his full account of it.",
+   "key_sha256": "c270f558e72747695e0ed51b02380bc911de52f779734495b125c6e1d997a014",
+   "note": "Matches \"recognises the Italian […] ... new to science\" and \"published a full […].\"",
+   "rests_on": [
+    "voice3",
+    "wp:Taxonomy/p1/s1",
+    "wp:Taxonomy/p1/s2",
+    "wp:Taxonomy/p1/s3"
+   ]
+  },
+  {
+   "bird": "Locustella luscinioides",
+   "fact": "nam2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Locustella, the name of its genus, is a Latin word for a little grasshopper; it points to the song of some birds of the genus. The second name, luscinioides, joins the Latin for “nightingale” to an Ancient Greek ending that means “resembling”.",
+   "key_sha256": "abc237802b2088366d7f63582aede85f87ccfaca73e51afec3696c3a4742ccd0",
+   "note": "Matches \"diminutive of locusta, 'grasshopper'\", \"refers to the […]\", and \"Latin luscinia, 'nightingale […]'.\"",
+   "rests_on": [
+    "wp:Taxonomy/p1/s4",
+    "wp:Taxonomy/p1/s5",
+    "wp:Taxonomy/p1/s6"
+   ]
+  },
+  {
+   "bird": "Locustella luscinioides",
+   "fact": "nf-weight",
+   "kind": "none",
+   "round": "601",
+   "verdict": "true",
+   "line": "Looked for, and not found: the weight of a grown bird. Read for it: Wikipedia’s article as it stood on 22 June 2026, its sentences and its box: no weight. Wikidata’s item gives one mass, 2.08 gram, marked as a birth weight. The 1899 book, pages 91 and 92, gives a length and a wing and no weight.",
+   "key_sha256": "0e6352226abfc5e7c0cc70950540599bc964fe7ca4a50ef2823f31811fdf1398",
+   "note": "The article's sentences and box give no weight; its only figure is \"around 14 […]\". Wikidata's P2067 is \"2.08 gram\" with the role \"birth weight\". The book's passages on pp. 91–92 give \"Length 5·7 in.\" and a wing, and no weight."
+  },
+  {
+   "bird": "Locustella luscinioides",
+   "fact": "note-1",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "A beetle stands for “insects”, a word of an 1899 book. “Flies” is Wikipedia’s word.",
+   "key_sha256": "6c8bd9c3879dcdda873fd3c2a98ca009fb236701ea35e04eea89a9d4886a047d",
+   "note": "The book says \"The food consists of insects and their larvæ\", and the scarab picture is marked as a stand-in. \"Flies\" is in Wikipedia's \"insects such as […]…\".",
+   "rests_on": [
+    "food1",
+    "wp:Behaviour/p1/s3"
+   ]
+  },
+  {
+   "bird": "Locustella luscinioides",
+   "fact": "note-2",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “a regular (though never a very abundant) summer-visitant to England, until the drainage of the fens and meres of the Eastern Counties”, and the map does not draw it: told as a thing of the past: the book has the bird in England only until the fens were drained.",
+   "key_sha256": "ad2e283d3c7734fd2a425b9643e2719ee3c1146a8a7696d1112e63e7ef6fb0b1",
+   "note": "The book says \"this bird was a regular… summer-visitant to England, until the drainage of the fens\". That is a thing of the past, so leaving England unfilled is right.",
+   "rests_on": [
+    "voice1"
+   ]
+  },
+  {
+   "bird": "Locustella luscinioides",
+   "fact": "note-3",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “the Camargue, at the mouth of the Rhone”, and the map does not draw it: a district and the mouth of a river; no area of the map’s set has that name.",
+   "key_sha256": "8de9369021686fa193fed49b449fa6b31a915dedce35452b0ca21332b790f31d",
+   "note": "\"the Camargue, at the mouth of the Rhone\" names a district and a river mouth, not a whole land. The map's set is not among the grounds, but no list of lands would carry the name Camargue.",
+   "rests_on": [
+    "habitat2"
+   ]
+  },
+  {
+   "bird": "Locustella luscinioides",
+   "fact": "note-4",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “the swamps of Massaciuccoli in Tuscany”, and the map does not draw it: swamps in a district; no area of the map’s set has either name.",
+   "key_sha256": "0821fe7e7024459d36077ea5869ab4aa0af7e92a742fcb6bf9e951cfdae31d70",
+   "note": "\"the swamps of Massaciuccoli in Tuscany\" names swamps within a region, not a land of the map's set. The set itself is not given here.",
+   "rests_on": [
+    "habitat2"
+   ]
+  },
+  {
+   "bird": "Locustella luscinioides",
+   "fact": "note-5",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “the Balkan States”, and the map does not draw it: a group of lands that the book does not name one by one; no area of the map’s set has that name.",
+   "key_sha256": "d1a04a9050d0d8132db0f839d80b060324c93b928df5fb8f8e3cd872b7ee37ee",
+   "note": "\"the Balkan States\" is a group of lands that the book does not name one by one, so no single area can be filled from it.",
+   "rests_on": [
+    "habitat2"
+   ]
+  },
+  {
+   "bird": "Locustella luscinioides",
+   "fact": "note-6",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “Western Turkestan”, and the map does not draw it: the western part of a region; no area of the map’s set has that name.",
+   "key_sha256": "603c809f2163641ac94eec945704acb872223e283b71f61434e516a3d8207c99",
+   "note": "\"Western Turkestan\" is the western part of a historical region, not an area name of the kind the map fills.",
+   "rests_on": [
+    "habitat2"
+   ]
+  },
+  {
+   "bird": "Locustella luscinioides",
+   "fact": "note-7",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “It has been obtained in Cyprus, and once in Palestine”, and the map does not draw it: the book’s words are “has been obtained” and “once”: birds that were taken there, not a bird that lives there.",
+   "key_sha256": "8175000179285308c577daf5e0914fa705045b2f60771cf1284656860d31013d",
+   "note": "The words \"has been obtained in Cyprus, and once in Palestine\" tell of birds that were taken there. They do not say the bird lives there.",
+   "rests_on": [
+    "range1"
+   ]
+  },
+  {
+   "bird": "Locustella luscinioides",
+   "fact": "note-8",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “in the oases of the Sahara as far south as 32° N. lat.”, and the map does not draw it: oases of a desert, and a limit told by a line of latitude; no area of the map’s set has that name.",
+   "key_sha256": "b495b006da18686ac6b578d1d9f24a7281acc23f36e39a8e42848ece98948617",
+   "note": "\"observed it in the oases of the Sahara as far south as 32° N. lat.\" names oases of a desert and a limit of latitude. Neither is an area of the map's set.",
+   "rests_on": [
+    "nest2"
+   ]
+  },
+  {
+   "bird": "Locustella luscinioides",
+   "fact": "note-9",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “it has occurred in Morocco”, and the map does not draw it: the book’s words are “has occurred”: a straggler’s words, not those for a bird that lives there.",
+   "key_sha256": "fde031ab38dfc2f365afebc98c3840348990ccf18f2d3aca2edc7cdb86c95fd3",
+   "note": "\"it has occurred in Morocco\" is the wording for a straggler, not for a bird that lives there, so leaving Morocco undrawn is right.",
+   "rests_on": [
+    "nest2"
+   ]
+  },
+  {
+   "bird": "Locustella luscinioides",
+   "fact": "note-10",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “In the islands of the Mediterranean it appears to be rare”, and the map does not draw it: the islands of a sea, not named one by one; no area of the map’s set has that name.",
+   "key_sha256": "ef230e26b49150504e80c3c5df2f10d3019ba826531daccbb9df940086800189",
+   "note": "The book says \"In the islands of the Mediterranean it appears to be rare, even on migration\". That is a sea's islands not named one by one, so leaving it undrawn matches the map's \"Named in the book, not drawn\" list.",
+   "rests_on": [
+    "range2"
+   ]
+  },
+  {
+   "bird": "Locustella luscinioides",
+   "fact": "note-11",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The fills are from a book of 1899; France, Italy, Sudan and Ethiopia are added for sentences of Wikipedia’s. The Netherlands, Spain, France and Italy are drawn as their main parts, and the book’s “Southern Russia” as Russia in Europe. The map shows less land than the second line below says. England, the Balkan States, Western Turkestan, Cyprus, Palestine and Morocco, all named in the book, are not filled: “About this map” says why.",
+   "key_sha256": "9babb9f941228bf8a28ebe274c21a59f4a090ee893792e645baa0efcd7abe57a",
+   "note": "The map lists Netherlands, Spain, Austria, Hungary, Russia, Algeria and Egypt from the 1899 book, and France, Italy, Sudan and Ethiopia from the Wikipedia sentences. Main parts and Russia in Europe are as stated. England, the Balkan States, Western Turkestan, Cyprus, Palestine and Morocco stand among the book's places not drawn.",
+   "rests_on": [
+    "habitat1",
+    "habitat2",
+    "habitat2",
+    "habitat2",
+    "nest2",
+    "range1",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s2",
+    "voice1",
+    "habitat2",
+    "habitat2",
+    "range1",
+    "nest2",
+    "wp:lead/p1/s2",
+    "wp:lead/p1/s3"
+   ]
+  },
+  {
+   "bird": "Locustella luscinioides",
+   "fact": "map-1",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Netherlands (main part)” (a subunit of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “In Holland, Savi’s Warbler has become rarer”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "d0d42e2ffdb766366c23990ae16bde1950328f269cfaeb69142fdd8aff335436",
+   "note": "The book says \"In Holland\" the bird \"appears to be very local, and almost restricted to the reed-beds of the Maas district\", so it is still found there. Holland is an older name for the Netherlands; the book means only a part of it, which the rule allows.",
+   "rests_on": [
+    "habitat1"
+   ]
+  },
+  {
+   "bird": "Locustella luscinioides",
+   "fact": "map-2",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Spain (main part)” (a subunit of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “in some parts of Andalucía in Spain”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "6012bb07e32602fef92c71b77e02f695ef1d05f85d7d637b8d8e4c2e820e133e",
+   "note": "The book says \"It is also found in summer ... in some parts of Andalucía in Spain\", so the bird is found in Spain. The book means only a part of Spain, which the rule allows.",
+   "rests_on": [
+    "habitat2"
+   ]
+  },
+  {
+   "bird": "Locustella luscinioides",
+   "fact": "map-3",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Austria” (a country of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “Austria-Hungary”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "e3e2d7b5728b9efe10b7793f3d7bc1e3f54f68b5e2815dc830ef20e3a8fd066f",
+   "note": "The book says the bird is \"found in summer\" in \"Austria-Hungary\", an older name whose land holds today's Austria.",
+   "rests_on": [
+    "habitat2"
+   ]
+  },
+  {
+   "bird": "Locustella luscinioides",
+   "fact": "map-4",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Hungary” (a country of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “Austria-Hungary”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "3e2b28985ca8ed0a87483c133788520fb11ead2c610bf3bc285bfa03a91402a9",
+   "note": "The book says the bird is \"found in summer\" in \"Austria-Hungary\", an older name whose land holds today's Hungary.",
+   "rests_on": [
+    "habitat2"
+   ]
+  },
+  {
+   "bird": "Locustella luscinioides",
+   "fact": "map-5",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Russia (in Europe)” (a subunit of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “Southern Russia as far as the Caspian”. The legend’s word rests on: the book has the bird “in summer” in “Southern Russia”; and a ruling of the map’s owner (7 Dec 2026): for a book’s “Southern Russia” Russia in Europe is filled whole. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "3785a54c427728d441501de7b9030207ba49b7fdecb38471bfce176db54fdc4f",
+   "note": "The book says \"found in summer ... Southern Russia as far as the Caspian\". I judged by the 7 Dec 2026 ruling that a book's \"Southern Russia\" fills Russia in Europe whole; the book means only its south.",
+   "rests_on": [
+    "habitat2"
+   ]
+  },
+  {
+   "bird": "Locustella luscinioides",
+   "fact": "map-6",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Algeria” (a country of the map’s set) is filled whole and listed under “Breeds”, for these words of the book: “in Algeria, Mr. Salvin met with it breeding”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "fddc2e46ef0e5e99ab22e742537c5e89275cde755c4be2212196b95aa30f709d",
+   "note": "The book says \"in Algeria, Mr. Salvin met with it breeding in the marshes of Zana\", which carries \"Breeds\" for Algeria. The marshes are only a part of the country, which the rule allows.",
+   "rests_on": [
+    "nest2"
+   ]
+  },
+  {
+   "bird": "Locustella luscinioides",
+   "fact": "map-7",
+   "kind": "map",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "On the map the area “Egypt” (a country of the map’s set) is filled whole and listed under “Winters”, for these words of the book: “it appears to pass the winter in Egypt”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "f1e44ed0ee17777a5be3c93cb91b0fbd150d321b3c1137f46d9d6b64938ab910",
+   "note": "The book says only that \"it appears to pass the winter in Egypt\". The legend's \"Winters\" drops the hedge \"appears to\", though Shelley found it \"tolerably abundant\" there.",
+   "rests_on": [
+    "range1"
+   ]
+  },
+  {
+   "bird": "Locustella luscinioides",
+   "fact": "map-8",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “France (main part)” is filled and listed under “Breeds”, for these words of Wikipedia’s: “France”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "61c3fc093b91716f97623ba57b48dd21d4a12e54ec780fb660ec8f3738e26ca9",
+   "note": "The sentence says \"Savi's warbler breeds in ... France\", with no hedge and no cut-off population.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s1"
+   ]
+  },
+  {
+   "bird": "Locustella luscinioides",
+   "fact": "map-9",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Italy (main part)” is filled and listed under “Breeds”, for these words of Wikipedia’s: “Italy”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "183c30edfa80ce534dbd0d4895ecf7106e9722df10bbab5030adfcbc44b2b7a0",
+   "note": "The sentence lists \"Italy\" among the places where it \"breeds\", without a hedge. It names Sicily separately, so filling the main part under Breeds fits.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s1"
+   ]
+  },
+  {
+   "bird": "Locustella luscinioides",
+   "fact": "map-10",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the areas “Sudan” and “Ethiopia” are filled and listed under “Winters”, for these words of Wikipedia’s: “Sudan and Ethiopia”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "5f2391e767dd99dacf0ed439a1f2efcec2f4edb6d89929fc9c40395555366b39",
+   "note": "\"It winters in […]\" names both lands as wintering places, without a hedge.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s2"
+   ]
+  },
+  {
+   "bird": "Locustella luscinioides",
+   "fact": "status-read-1",
+   "kind": "status",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wikidata gives this bird the Red List status “least concern” (from the Red List’s edition of 2021). The sentence of Wikipedia’s given as the ground states no other Red List status of the bird, and no newer year for its Red List status: the page need not show it beside Wikidata’s.",
+   "key_sha256": "080daa03f8f2fbc2e3fcf50b4df902855aacb0e0995c9ffaf225e651ba09270e",
+   "note": "The sentence states only \"least concern\" and gives no year, so it states no other status and no newer year.",
+   "rests_on": [
+    "wp:Status/p1/s1"
+   ]
+  },
+  {
+   "bird": "Locustella luscinioides",
+   "fact": "label-1",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "The reeling song",
+   "key_sha256": "e7f8b8917ac9477bf633f1174f1c02f9b929c842afae1ff27f96ce3d3521fafc",
+   "note": "Everything under the title is about the song: \"reeling\", the \"reel-bird\" name, the likeness to the bush-cricket, and how and when it sings. \"The reeling song\" claims nothing more.",
+   "rests_on": [
+    "wp:lead/p3/s1",
+    "voice4",
+    "wp:lead/p3/s2",
+    "wp:Description/p2/s3",
+    "wp:Description/p2/s4"
+   ]
+  },
+  {
+   "bird": "Locustella luscinioides",
+   "fact": "label-2",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wings spread",
+   "key_sha256": "32f3dd145fd4f7e637b9c3bac4ebf8390a272648b53a155d47754aa34c868437",
+   "note": "Wikidata's \"wingspan: 20 centimetre\" is fairly named \"Wings spread\".",
+   "rests_on": [
+    "wd:P2050"
+   ]
+  },
+  {
+   "bird": "Locustella luscinioides",
+   "fact": "label-3",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wikidata’s figure.",
+   "key_sha256": "d6e7c1e55f37e087cf5c186d2c5cb3cd6173540a02520c40d420650820f8e348",
+   "note": "The 20 cm figure comes from Wikidata's item Q321272, so \"Wikidata's figure\" is right.",
+   "rests_on": [
+    "wd:P2050"
+   ]
+  },
+  {
+   "bird": "Locustella luscinioides",
+   "fact": "label-4",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its length",
+   "key_sha256": "7c444b8abdad784cbcc32c3b6755af7bb3c3f4fa9a19396f806fd77c80c8ff28",
+   "note": "\"Around 14 cm ... long\" is the bird's length, and the page keeps the hedge as \"about\".",
+   "rests_on": [
+    "wp:Description/p1/s7"
+   ]
+  },
+  {
+   "bird": "Locustella luscinioides",
+   "fact": "label-5",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its wings, spread",
+   "key_sha256": "bc094b56bb5678003331abb4339640c903eb306c168b4dd05275c9aceb53414a",
+   "note": "Wikidata's \"wingspan: 20 centimetre\" matches \"Its wings, spread\".",
+   "rests_on": [
+    "wd:P2050"
+   ]
+  },
+  {
+   "bird": "Locustella luscinioides",
+   "fact": "label-6",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "One wing, in an 1899 book",
+   "key_sha256": "251faebd1beadb6df45cfa77db367cc3230879fc92a1aac7dd4bb1dbf3802ec0",
+   "note": "Saunders 1899 gives \"wing to the tip of the 2nd and longest primary 2·6 in\", which is one wing's length. 2.6 in is 6.6 cm, and the book is from 1899.",
+   "rests_on": [
+    "number2"
+   ]
+  },
+  {
+   "bird": "Locustella luscinioides",
+   "fact": "label-7",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Size and look",
+   "key_sha256": "75dee581f3012399458e0753867a0e1bed5d0120b18389fa3f9f528cb2ff9239",
+   "note": "Under the title stand length, wingspan, wing length and descriptions of the plumage, sexes and young. \"Size and look\" covers these and claims nothing more.",
+   "rests_on": [
+    "wp:Description/p1/s7",
+    "wd:P2050",
+    "number2",
+    "size1",
+    "wp:lead/p2/s4",
+    "wp:lead/p2/s3"
+   ]
+  },
+  {
+   "bird": "Locustella luscinioides",
+   "fact": "label-8",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1899 book says:",
+   "key_sha256": "eaaa8c53b944529998abc406fde6d4e5dceb9e54cba5b79afd7473361ec56d87",
+   "note": "The quotation under it comes from Howard Saunders, An Illustrated Manual of British Birds, 1899, p. 92, and gives 'The 4–6 eggs…'. So a book of 1899 is the right kind of source and year.",
+   "rests_on": [
+    "nest4"
+   ]
+  },
+  {
+   "bird": "Locustella luscinioides",
+   "fact": "label-9",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wikidata says:",
+   "key_sha256": "965fc079df3374bff5ade3ddf776701d035d2b90397655f8f013c13814f94250",
+   "note": "What follows is Wikidata's statement for Q321272, 'egg incubation period: 10 day', which matches '10 days'.",
+   "rests_on": [
+    "wd:P7770"
+   ]
+  },
+  {
+   "bird": "Locustella luscinioides",
+   "fact": "label-10",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the game card, the nest is:",
+   "key_sha256": "8014e804355ab4ce8bb53d256a0ee133fa4ed4fafc17e5fcff0ecdfb0d6853fc",
+   "note": "The game card prints 'nest: bowl', and that is what follows the label.",
+   "rests_on": [
+    "card:nest"
+   ]
+  },
+  {
+   "bird": "Locustella luscinioides",
+   "fact": "label-11",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Behaviour and voice",
+   "key_sha256": "81403045bd2a4a161f96618b729be81d57762ef0645d9469e1bcee72a8c62df6",
+   "note": "Under the title stand lines on how the birds behave (flitting in reeds, climbing to reed tops to sing, the male excitable and quarrelsome) and on the call-note 'krr'. Behaviour and voice is what they are.",
+   "rests_on": [
+    "wp:Behaviour/p1/s2",
+    "nest6",
+    "voice5"
+   ]
+  },
+  {
+   "bird": "Locustella luscinioides",
+   "fact": "label-12",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Where it lives",
+   "key_sha256": "45ad0d7c3a6370ebb041dd9f00af20ba6238bf28e9f3eefbfc99a4591f7d85ad",
+   "note": "Under the title stand the bird's habitat ('reed beds, marshes […]'), the lands where it breeds and winters, and the book's places and former range. It is a plain section title and claims nothing beyond the places and habitat given under it.",
+   "rests_on": [
+    "habitat1",
+    "habitat2",
+    "habitat2",
+    "habitat2",
+    "habitat2",
+    "nest2",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s1",
+    "range1",
+    "wp:Distribution_and_habitat/p1/s2",
+    "voice1",
+    "habitat2",
+    "habitat2",
+    "habitat2",
+    "habitat2",
+    "range1",
+    "nest2",
+    "nest2",
+    "range2",
+    "habitat1",
+    "habitat2",
+    "nest2",
+    "range1",
+    "wp:Distribution_and_habitat/p2/s1",
+    "wp:lead/p1/s2",
+    "wp:lead/p1/s3",
+    "voice1",
+    "habits1",
+    "wp:Distribution_and_habitat/p1/s3"
+   ]
+  },
+  {
+   "bird": "Locustella luscinioides",
+   "fact": "which",
+   "kind": "say",
+   "round": "602",
+   "verdict": "true",
+   "line": "The Netherlands, Spain and Russia in Europe are filled whole, though the book names only parts of them; Algeria is filled for one place, the marshes of Zana. For “Austria-Hungary” today’s Austria and Hungary are filled. “About this map” lists what is not drawn.",
+   "key_sha256": "0f5fe68c9dfbd0394d17f6d3418af493631904e9ff6124a34bc592fcc108c120",
+   "note": "The legend fills the Netherlands, Spain and Russia (in Europe) for the book's partial words (\"almost restricted to the reed-beds of the Maas district\", \"some parts of Andalucía\", \"Southern Russia\"). Algeria rests on \"in Algeria, Mr. Salvin met with it breeding in the marshes of Zana\", and \"Austria-Hungary\" is drawn as Austria and Hungary.",
+   "rests_on": [
+    "habitat1",
+    "habitat2",
+    "nest2"
+   ]
+  },
+  {
+   "bird": "Locustella luscinioides",
+   "fact": "note-8",
+   "kind": "note",
+   "round": "602",
+   "verdict": "true",
+   "line": "The book names “it appears to pass the winter in Egypt”, and the map does not draw it: the book hedges the season: the bird only “appears to” pass the winter there, and the map’s word “Winters” would say more.",
+   "key_sha256": "aa13bfcba958233bd0d0f9e5f4e7f6a6886b26c58f98912093937059aa20acaf",
+   "note": "The book says \"it appears to pass the winter in Egypt\", and Egypt is among the places named but not drawn. The line rightly says the hedge \"appears to\" would be lost under the word \"Winters\".",
+   "rests_on": [
+    "range1"
+   ]
+  },
+  {
+   "bird": "Locustella luscinioides",
+   "fact": "note-12",
+   "kind": "note",
+   "round": "602",
+   "verdict": "true",
+   "line": "The fills are from a book of 1899; France, Italy, Sudan and Ethiopia are added for sentences of Wikipedia’s. The Netherlands, Spain, France and Italy are drawn as their main parts, and the book’s “Southern Russia” as Russia in Europe. The map shows less land than the second line below says. England, the Balkan States, Western Turkestan, Cyprus, Palestine, Egypt and Morocco, all named in the book, are not filled: “About this map” says why.",
+   "key_sha256": "8df161a92fc4fbe4bb95b568f294e342c13444aff19a369ae66b9497baa904ae",
+   "note": "The legend matches: the book's fills, then France, Italy, Sudan and Ethiopia from Wikipedia, with the Netherlands, Spain, France and Italy as main parts and Southern Russia as Russia in Europe. Wikipedia's breeding range in \"Europe and […]\" and wintering in \"northern […]\" is wider than the map, and the seven named places stand in the not-drawn list.",
+   "rests_on": [
+    "habitat1",
+    "habitat2",
+    "habitat2",
+    "habitat2",
+    "nest2",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s2",
+    "voice1",
+    "habitat2",
+    "habitat2",
+    "range1",
+    "range1",
+    "nest2",
+    "wp:lead/p1/s2",
+    "wp:lead/p1/s3"
+   ]
+  },
+  {
+   "bird": "Locustella luscinioides",
+   "fact": "label-12",
+   "kind": "label",
+   "round": "602",
+   "verdict": "true",
+   "line": "Where it lives",
+   "key_sha256": "216f8d76d08af531abdb077186c81ac2f8df1af5b7c9a2b9e964efa86f320f88",
+   "note": "The title stands over the map and its legend, the habitat line (\"reed beds, marshes […]\") and the breeding and wintering range lines. All of these say where the bird lives, so the title claims nothing more.",
+   "rests_on": [
+    "habitat1",
+    "habitat2",
+    "habitat2",
+    "habitat2",
+    "habitat2",
+    "nest2",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s2",
+    "voice1",
+    "habitat2",
+    "habitat2",
+    "habitat2",
+    "habitat2",
+    "range1",
+    "range1",
+    "nest2",
+    "nest2",
+    "range2",
+    "habitat1",
+    "habitat2",
+    "nest2",
+    "wp:Distribution_and_habitat/p2/s1",
+    "wp:lead/p1/s2",
+    "wp:lead/p1/s3",
+    "voice1",
+    "habits1",
+    "wp:Distribution_and_habitat/p1/s3"
+   ]
+  }
+ ]
+}

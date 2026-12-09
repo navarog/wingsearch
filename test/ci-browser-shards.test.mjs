@@ -212,7 +212,7 @@ test('the line reader finds the jobs, what they need and their steps', () => {
   // Only the three jobs the check is about are read here, so a job added beside them changes nothing.
   for (const text of [workflow, workflow + MORE_JOBS]) {
     const jobs = jobsOf(text)
-    for (const [name, needs] of [['build', []], ['browser-tests', ['build']], ['deploy', ['build', 'browser-tests']]]) {
+    for (const [name, needs] of [['build', []], ['browser-tests', ['build']], ['deploy', ['build', 'bird-pages', 'browser-tests']]]) {
       assert.deepEqual(jobs[name]?.needs, needs, `what "${name}" needs`)
       assert.ok(jobs[name].steps.length > 0, `${name}: no steps found`)
     }
@@ -330,10 +330,10 @@ test('the check on the shards finds what it is there for', () => {
   one(/^( {6}- name: Upload smoke test report\n) {8}if: failure\(\)\n/m, '$1', /when it fails/)
 
   // The deploy: without the shards a red browser test is published.
-  one('needs: [build, browser-tests]', 'needs: build', /"deploy" must need "browser-tests"/)
-  one('needs: [build, browser-tests]', 'needs: [browser-tests]', /"deploy" must need "build"/)
-  one('needs: [build, browser-tests]', 'needs:\n      - build', /"deploy" must need "browser-tests"/)
-  assert.deepEqual(changed('needs: [build, browser-tests]', 'needs:\n      - build\n      - browser-tests'), [])
+  one('needs: [build, bird-pages, browser-tests]', 'needs: build', /"deploy" must need "browser-tests"/)
+  one('needs: [build, bird-pages, browser-tests]', 'needs: [browser-tests]', /"deploy" must need "build"/)
+  one('needs: [build, bird-pages, browser-tests]', 'needs:\n      - build', /"deploy" must need "browser-tests"/)
+  assert.deepEqual(changed('needs: [build, bird-pages, browser-tests]', 'needs:\n      - build\n      - browser-tests'), [])
   // The deploy that runs after a red shard although it needs the shards: `needs` decides the
   // order, and the `if` decides whether a failure before it stops it.
   const condition = /^( {2}deploy:\n(?: .*\n)*? {4}if: )(.*)$/m

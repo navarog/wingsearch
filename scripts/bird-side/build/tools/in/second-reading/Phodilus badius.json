@@ -1,0 +1,33 @@
+{
+ "about": "answers of the second reading, one per part (item id, then the number of the part), each with the words that were given",
+ "entries": {
+  "s-1": {
+   "same": true,
+   "note": "Heading is in bold small letters with capitals only at P, T, B and O, as given; 'The Bay Owl.' is in italics.",
+   "words": "1154. Photodilus badius. The Bay Owl."
+  },
+  "name5-1": {
+   "same": true,
+   "words": "The Bay Screech-Owl, Jerdon."
+  },
+  "size1-1": {
+   "same": true,
+   "note": "The decimal points in 11·5, 3·8 and 8·75 are raised points in the print, as the words have them. The words stop at 'tarsus 2'; the print goes on '; bill from gape 1 5.' (outside the words given).",
+   "words": "Length 11·5; tail 3·8; wing 8·75; tarsus 2"
+  },
+  "range1-1": {
+   "same": true,
+   "note": "Print has the acute accent in 'Dún', as the words have. The r of 'Dehra' is a little broken in the print but reads r.",
+   "words": "The Eastern Himalayas as far west as Nepal at low elevations (perhaps farther west, for Mr. R. Thompson told Mr. Hume he had shot this species in Dehra Dún), also Assam, Cachar, Manipur, Burma (where it is rare), and the Malay countries, including Java and Borneo."
+  },
+  "habitat1-1": {
+   "same": true,
+   "note": "Print divides 'conse-quently' at the line end. The dot of the i in 'bird' is faint or wanting in the print; the word reads 'bird'.",
+   "words": "A very nocturnal bird, living in forest, and consequently very rarely seen."
+  },
+  "nest1-1": {
+   "same": true,
+   "words": "Nothing is known of the nidification."
+  }
+ }
+}

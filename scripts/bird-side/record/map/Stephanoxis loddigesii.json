@@ -1,0 +1,27 @@
+{
+ "bird": "Stephanoxis loddigesii",
+ "fills": [
+  {
+   "area": "PRY",
+   "kind": "lives",
+   "words": "eastern Paraguay",
+   "fact": "mapw1",
+   "source": "wikipedia"
+  },
+  {
+   "area": "ARG",
+   "kind": "lives",
+   "words": "far northeastern Argentina",
+   "fact": "mapw2",
+   "source": "wikipedia"
+  },
+  {
+   "area": "BRA",
+   "kind": "lives",
+   "words": "southern Brazil",
+   "fact": "mapw3",
+   "source": "wikipedia"
+  }
+ ],
+ "not_drawn": []
+}

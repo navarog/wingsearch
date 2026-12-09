@@ -1,0 +1,436 @@
+{
+ "schema": "bird-side/1",
+ "scientific": "Pharomachrus mocinno",
+ "common": "Resplendent Quetzal",
+ "card": {
+  "id": 666,
+  "common": "Resplendent Quetzal",
+  "set": "americas",
+  "points": 6.0,
+  "wingspan_cm": 62,
+  "egg_limit": 3.0,
+  "nest": "cavity",
+  "habitats": [
+   "forest"
+  ],
+  "food": {
+   "fruit": 3
+  },
+  "food_or": false,
+  "food_alt": false,
+  "continents": [
+   "Central America",
+   "South America"
+  ],
+  "fact_line": "Quetzals were important in Mayan mythology and are the namesake of Guatemalan currency.",
+  "power": "Attract or return 1 [brilliant] or [emerald] hummingbird.",
+  "color": "brown",
+  "predator": false,
+  "from": "the site’s repository (github.com/navarog/wingsearch), src/assets/data/master.json at commit a9ccdc7 of its master branch (4 Dec 2026, 18:32 UTC)"
+ },
+ "names": [],
+ "headings": [
+  {
+   "id": "s",
+   "volume": "gould1838-gould1838",
+   "leaf": 107,
+   "page": "unnumbered page",
+   "lines": [
+    [
+     107,
+     0
+    ],
+    [
+     107,
+     1
+    ]
+   ],
+   "parts": [
+    {
+     "leaf": 107,
+     "page": "unnumbered page",
+     "text_layer": "TROGON RESPLENDENS. Resplendent ‘Trogon.",
+     "text": "TROGON RESPLENDENS. Resplendent Trogon.",
+     "differences": [
+      {
+       "text_layer": "Resplendent ‘Trogon.",
+       "scan": "Resplendent Trogon."
+      }
+     ]
+    }
+   ],
+   "level": "species",
+   "speaks_of": "Trogon resplendens, “Resplendent Trogon”: the card's bird under its older name",
+   "scan": "https://archive.org/details/monographtrogon00goul/page/n106/mode/1up",
+   "page_from": "read on the picture",
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  }
+ ],
+ "items": [
+  {
+   "id": "size1",
+   "kind": "quotation",
+   "volume": "gould1838-gould1838",
+   "leaf": 107,
+   "page": "unnumbered page",
+   "lines": [
+    [
+     107,
+     10
+    ],
+    [
+     107,
+     18
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 107,
+     "page": "unnumbered page",
+     "text_layer": "Beak gamboge yellow; head covered with long filamentous plumes forming a rounded crest; from the shoulders spring a number of lance-shaped feathers, which hang gracefully over the wings; from the rump are thrown off several pairs of narrow flowing plumes, the longest of which in fine adults measure from three feet to three feet four inches; the others gradually diminishing in length towards the rump, where they again assume the form of the feathers of the back; these plumes, together with the whole of the upper surface, throat, and chest, are of a most resplendent golden green; the breast, belly, and vent are of a rich crimson scarlet; the middle feathers of the tail black; the six outer ones white for nearly their whole length, their bases being black; feet brown.",
+     "text": "Beak gamboge yellow; head covered with long filamentous plumes forming a rounded crest; from the shoulders spring a number of lance-shaped feathers, which hang gracefully over the wings; from the rump are thrown off several pairs of narrow flowing plumes, the longest of which in fine adults measure from three feet to three feet four inches; the others gradually diminishing in length towards the rump, where they again assume the form of the feathers of the back; these plumes, together with the whole of the upper surface, throat, and chest, are of a most resplendent golden green; the breast, belly, and vent are of a rich crimson scarlet; the middle feathers of the tail black; the six outer ones white for nearly their whole length, their bases being black; feet brown.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/monographtrogon00goul/page/n106/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/monographtrogon00goul/page/n106/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "size2",
+   "kind": "quotation",
+   "volume": "gould1838-gould1838",
+   "leaf": 107,
+   "page": "unnumbered page",
+   "lines": [
+    [
+     107,
+     19
+    ],
+    [
+     107,
+     20
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 107,
+     "page": "unnumbered page",
+     "text_layer": "Total length, from the bill to the end of the tail, 12 to 14 inches; wing, 8 to 9; dail, 8 to 9; tarst, 1; length of longest plume about 3 feet.",
+     "text": "Total length, from the bill to the end of the tail, 12 to 14 inches; wing, 8 to 9; tail, 8 to 9; tarsi, 1; length of longest plume about 3 feet.",
+     "differences": [
+      {
+       "text_layer": "dail,",
+       "scan": "tail,"
+      },
+      {
+       "text_layer": "tarst,",
+       "scan": "tarsi,"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/monographtrogon00goul/page/n106/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/monographtrogon00goul/page/n106/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 2 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "number1",
+   "kind": "number",
+   "volume": "gould1838-gould1838",
+   "leaf": 107,
+   "page": "unnumbered page",
+   "lines": [
+    [
+     107,
+     19
+    ],
+    [
+     107,
+     19
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 107,
+     "page": "unnumbered page",
+     "text_layer": "Total length, from the bill to the end of the tail, 12 to 14 inches",
+     "text": "Total length, from the bill to the end of the tail, 12 to 14 inches",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/monographtrogon00goul/page/n106/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/monographtrogon00goul/page/n106/mode/1up"
+   ],
+   "label": "Total length, bill to end of tail",
+   "value": "12 to 14",
+   "unit": "inches",
+   "conversion": {
+    "unit": "cm",
+    "factor": 2.54,
+    "decimals": 1,
+    "value": "30.5–35.6",
+    "how": "1 inch = 2.54 cm"
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "size3",
+   "kind": "quotation",
+   "volume": "gould1838-gould1838",
+   "leaf": 107,
+   "page": "unnumbered page",
+   "lines": [
+    [
+     107,
+     21
+    ],
+    [
+     107,
+     26
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 107,
+     "page": "unnumbered page",
+     "text_layer": "The female or young of the year have only rudiments of the long plumes, seldom reaching more than an inch beyond the tip of the tail; the feathers of the crest are more rounded and not filamentous; the feathers of the shoulders but slightly lanceolate; the outer tailfeathers white barred with black, the centre ones black; the whole of the chest, throat, and head obscure green, the remainder of the upper surface bright green; the breast and belly greyish brown; vent fine scarlet; bill black.",
+     "text": "The female or young of the year have only rudiments of the long plumes, seldom reaching more than an inch beyond the tip of the tail; the feathers of the crest are more rounded and not filamentous; the feathers of the shoulders but slightly lanceolate; the outer tail-feathers white barred with black, the centre ones black; the whole of the chest, throat, and head obscure green, the remainder of the upper surface bright green; the breast and belly greyish brown; vent fine scarlet; bill black.",
+     "differences": [
+      {
+       "text_layer": "tailfeathers",
+       "scan": "tail-feathers"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/monographtrogon00goul/page/n106/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/monographtrogon00goul/page/n106/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "habitat1",
+   "kind": "quotation",
+   "volume": "gould1838-gould1838",
+   "leaf": 107,
+   "page": "unnumbered page",
+   "lines": [
+    [
+     107,
+     32
+    ],
+    [
+     107,
+     38
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 107,
+     "page": "unnumbered page",
+     "text_layer": "Nature appears to have ordained that birds possessing unusual brilliancy of plumage should be inhabitants of retired and obscure situations; and in strict conformity with this law the Resplendent Trogon, by far the most beautiful of its tribe, is only to be found in the dense and gloomy forests of the southern states of Mexico, remote from the haunts of civilized man; which may, perhaps, account for its being so little known to Europeans until within the last few years, for although the long plumes were used to adorn the head-dresses of the ancient Mexicans, and at a later period were transmitted by the Spaniards from time to time to Europe, yet it is only very recently that we have become acquainted with the entire bird.",
+     "text": "Nature appears to have ordained that birds possessing unusual brilliancy of plumage should be inhabitants of retired and obscure situations; and in strict conformity with this law the Resplendent Trogon, by far the most beautiful of its tribe, is only to be found in the dense and gloomy forests of the southern states of Mexico, remote from the haunts of civilized man; which may, perhaps, account for its being so little known to Europeans until within the last few years, for although the long plumes were used to adorn the head-dresses of the ancient Mexicans, and at a later period were transmitted by the Spaniards from time to time to Europe, yet it is only very recently that we have become acquainted with the entire bird.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/monographtrogon00goul/page/n106/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/monographtrogon00goul/page/n106/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "voice1",
+   "kind": "quotation",
+   "volume": "gould1838-gould1838",
+   "leaf": 107,
+   "page": "unnumbered page",
+   "lines": [
+    [
+     107,
+     52
+    ],
+    [
+     107,
+     52
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 107,
+     "page": "unnumbered page",
+     "text_layer": "Habitat Guatimala in Mexico, where it is called Quesal.",
+     "text": "Habitat Guatimala in Mexico, where it is called Quesal.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/monographtrogon00goul/page/n106/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/monographtrogon00goul/page/n106/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "size5",
+   "kind": "quotation",
+   "volume": "gould1838-gould1838",
+   "leaf": 107,
+   "page": "unnumbered page",
+   "lines": [
+    [
+     107,
+     29
+    ],
+    [
+     107,
+     32
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 107,
+     "page": "unnumbered page",
+     "text_layer": "Ir is scarcely possible for the imagination to conceive anything more rich and gorgeous than the golden-green colour which adorns the principal part of the plumage of this splendid bird; or more elegant and graceful than the flowing plumes which sweep pendent from the lower part of the back, forming a long train of metallic brilliancy.",
+     "text": "It is scarcely possible for the imagination to conceive anything more rich and gorgeous than the golden-green colour which adorns the principal part of the plumage of this splendid bird; or more elegant and graceful than the flowing plumes which sweep pendent from the lower part of the back, forming a long train of metallic brilliancy.",
+     "differences": [
+      {
+       "text_layer": "Ir is",
+       "scan": "It is"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/monographtrogon00goul/page/n106/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/monographtrogon00goul/page/n106/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  }
+ ],
+ "page": {
+  "new_layout": {
+   "all": {
+    "items": [
+     "size1",
+     "size2",
+     "number1",
+     "size3",
+     "habitat1",
+     "voice1",
+     "size5"
+    ]
+   }
+  }
+ },
+ "left_out": [],
+ "dropped": [
+  {
+   "item": "name1",
+   "leaf": 107,
+   "parts": [
+    [
+     "I feel assured",
+     "specifically distinct."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "size4",
+   "leaf": 107,
+   "parts": [
+    [
+     "I am induced",
+     "Zrog. resplendens."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  }
+ ],
+ "uses": [
+  "size1",
+  "size2",
+  "number1",
+  "size3",
+  "habitat1",
+  "voice1",
+  "size5"
+ ]
+}

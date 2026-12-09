@@ -1,0 +1,1462 @@
+{
+ "schema": "bird-side/1",
+ "scientific": "Lanius cristatus",
+ "common": "Brown Shrike",
+ "card": {
+  "id": 369,
+  "common": "Brown Shrike",
+  "set": "asia",
+  "points": 6.0,
+  "wingspan_cm": 24,
+  "egg_limit": 3.0,
+  "nest": "bowl",
+  "habitats": [
+   "grassland"
+  ],
+  "food": {
+   "invertebrate": 1,
+   "rodent": 1
+  },
+  "food_or": false,
+  "food_alt": false,
+  "continents": [
+   "Asia"
+  ],
+  "fact_line": "The name Lanius means “butcher,” and was given because shrikes store their prey by hanging it.",
+  "power": "All players may cache 1 [invertebrate] from their personal supply on a bird in their [grassland].",
+  "color": "brown",
+  "predator": false,
+  "from": "the site’s repository (github.com/navarog/wingsearch), src/assets/data/master.json at commit a9ccdc7 of its master branch (4 Dec 2026, 18:32 UTC)"
+ },
+ "names": [],
+ "headings": [
+  {
+   "id": "s",
+   "volume": "legge1880-1",
+   "leaf": 467,
+   "page": "377",
+   "lines": [
+    [
+     467,
+     11
+    ],
+    [
+     467,
+     12
+    ]
+   ],
+   "parts": [
+    {
+     "leaf": 467,
+     "page": "377",
+     "text_layer": "LANIUS CRISTATUS. (THE BROWN SHRIKE.)",
+     "text": "LANIUS CRISTATUS. (THE BROWN SHRIKE.)",
+     "differences": []
+    }
+   ],
+   "level": "species",
+   "speaks_of": "“The Brown Shrike”, Lanius cristatus: the card’s bird under the name it has today",
+   "scan": "https://archive.org/details/historyofbirdsof01legg/page/n466/mode/1up",
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  }
+ ],
+ "items": [
+  {
+   "id": "voice1",
+   "kind": "quotation",
+   "volume": "legge1880-1",
+   "leaf": 467,
+   "page": "377",
+   "lines": [
+    [
+     467,
+     27
+    ],
+    [
+     467,
+     27
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 467,
+     "page": "377",
+     "text_layer": "Batti gadu, Telugu; Curcutea, Beneal. (on account of its harsh voice).",
+     "text": "Batti gadu, Telugu; Curcutea, Bengal. (on account of its harsh voice).",
+     "differences": [
+      {
+       "text_layer": "Beneal.",
+       "scan": "Bengal."
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/historyofbirdsof01legg/page/n466/mode/1up",
+   "scans": [
+    "https://archive.org/details/historyofbirdsof01legg/page/n466/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "name9",
+   "kind": "quotation",
+   "volume": "legge1880-1",
+   "leaf": 469,
+   "page": "379",
+   "lines": [
+    [
+     469,
+     24
+    ],
+    [
+     469,
+     25
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 469,
+     "page": "379",
+     "text_layer": "The present species was named cristatus by Linnzus on account of the erroneous delineation of a crest in the figure on Edwards’s plate.",
+     "text": "The present species was named cristatus by Linnæus on account of the erroneous delineation of a crest in the figure on Edwards’s plate.",
+     "differences": [
+      {
+       "text_layer": "Linnzus",
+       "scan": "Linnæus"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/historyofbirdsof01legg/page/n468/mode/1up",
+   "scans": [
+    "https://archive.org/details/historyofbirdsof01legg/page/n468/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "range2",
+   "kind": "quotation",
+   "volume": "legge1880-1",
+   "leaf": 469,
+   "page": "379",
+   "lines": [
+    [
+     469,
+     27
+    ],
+    [
+     469,
+     27
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 469,
+     "page": "379",
+     "text_layer": "Distribution —This Shrike is a very abundant species in Ceylon during the cool season.",
+     "text": "Distribution.—This Shrike is a very abundant species in Ceylon during the cool season.",
+     "differences": [
+      {
+       "text_layer": "Distribution —This",
+       "scan": "Distribution.—This"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/historyofbirdsof01legg/page/n468/mode/1up",
+   "scans": [
+    "https://archive.org/details/historyofbirdsof01legg/page/n468/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "range3",
+   "kind": "quotation",
+   "volume": "legge1880-1",
+   "leaf": 469,
+   "page": "379",
+   "lines": [
+    [
+     469,
+     27
+    ],
+    [
+     469,
+     32
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 469,
+     "page": "379",
+     "text_layer": "It arrives in the north in great numbers, the better part of which are immature birds, during the early part of September, and establishes itself in the islands off the Jaffna peninsula and on the adjacent mainland, considerably outnumbering the resident species, L. caniceps; thence it spreads over the whole island, inhabiting the east and west coasts in equal numbers; and ascending the hill-zone it takes up its quarters in many of the open valleys.in the coffee-districts, and finds its way up to the Nuwara-Elliya plateau.",
+     "text": "It arrives in the north in great numbers, the better part of which are immature birds, during the early part of September, and establishes itself in the islands off the Jaffna peninsula and on the adjacent mainland, considerably outnumbering the resident species, L. caniceps; thence it spreads over the whole island, inhabiting the east and west coasts in equal numbers; and ascending the hill-zone it takes up its quarters in many of the open valleys in the coffee-districts, and finds its way up to the Nuwara-Elliya plateau.",
+     "differences": [
+      {
+       "text_layer": "valleys.in",
+       "scan": "valleys in"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/historyofbirdsof01legg/page/n468/mode/1up",
+   "scans": [
+    "https://archive.org/details/historyofbirdsof01legg/page/n468/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "range5",
+   "kind": "quotation",
+   "volume": "legge1880-1",
+   "leaf": 470,
+   "page": "380",
+   "lines": [
+    [
+     470,
+     8
+    ],
+    [
+     470,
+     9
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 470,
+     "page": "380",
+     "text_layer": "Its departure from the island takes place at the latter end of April.",
+     "text": "Its departure from the island takes place at the latter end of April.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/historyofbirdsof01legg/page/n469/mode/1up",
+   "scans": [
+    "https://archive.org/details/historyofbirdsof01legg/page/n469/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "range6",
+   "kind": "quotation",
+   "volume": "legge1880-1",
+   "leaf": 470,
+   "page": "380",
+   "lines": [
+    [
+     470,
+     11
+    ],
+    [
+     470,
+     12
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 470,
+     "page": "380",
+     "text_layer": "This species is spread throughout India during the cold season, leaving the country in the hot weather, although some are said to remain and breed in the north.",
+     "text": "This species is spread throughout India during the cold season, leaving the country in the hot weather, although some are said to remain and breed in the north.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/historyofbirdsof01legg/page/n469/mode/1up",
+   "scans": [
+    "https://archive.org/details/historyofbirdsof01legg/page/n469/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "range8",
+   "kind": "quotation",
+   "volume": "legge1880-1",
+   "leaf": 470,
+   "page": "380",
+   "lines": [
+    [
+     470,
+     22
+    ],
+    [
+     470,
+     23
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 470,
+     "page": "380",
+     "text_layer": "Mr. Hume writes that it is a cold-weather visitant to the Province of Tenasserim, and thence it is a straggler to the Andamans as well, though not found in the Nicobars.",
+     "text": "Mr. Hume writes that it is a cold-weather visitant to the Province of Tenasserim, and thence it is a straggler to the Andamans as well, though not found in the Nicobars.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/historyofbirdsof01legg/page/n469/mode/1up",
+   "scans": [
+    "https://archive.org/details/historyofbirdsof01legg/page/n469/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "range9",
+   "kind": "quotation",
+   "volume": "legge1880-1",
+   "leaf": 470,
+   "page": "380",
+   "lines": [
+    [
+     470,
+     24
+    ],
+    [
+     470,
+     26
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 470,
+     "page": "380",
+     "text_layer": "The influx here spoken of, which affects the whole of the peninsula of India, is caused, doubtless, by a migration over the ranges to the eastward of the Himalayas, from Thibet, Mongolia, and perhaps Eastern Siberia.",
+     "text": "The influx here spoken of, which affects the whole of the peninsula of India, is caused, doubtless, by a migration over the ranges to the eastward of the Himalayas, from Thibet, Mongolia, and perhaps Eastern Siberia.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/historyofbirdsof01legg/page/n469/mode/1up",
+   "scans": [
+    "https://archive.org/details/historyofbirdsof01legg/page/n469/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "habitat9",
+   "kind": "quotation",
+   "volume": "legge1880-1",
+   "leaf": 471,
+   "page": "381",
+   "lines": [
+    [
+     471,
+     8
+    ],
+    [
+     471,
+     10
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 471,
+     "page": "381",
+     "text_layer": "Pére David is of opinion that it migrates from India to the borders of Lake Baikal and into the eastern parts of Siberia, as also into Southern China.",
+     "text": "Père David is of opinion that it migrates from India to the borders of Lake Baikal and into the eastern parts of Siberia, as also into Southern China.",
+     "differences": [
+      {
+       "text_layer": "Pére",
+       "scan": "Père"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/historyofbirdsof01legg/page/n470/mode/1up",
+   "scans": [
+    "https://archive.org/details/historyofbirdsof01legg/page/n470/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "name10",
+   "kind": "quotation",
+   "volume": "legge1880-1",
+   "leaf": 471,
+   "page": "381",
+   "lines": [
+    [
+     471,
+     10
+    ],
+    [
+     471,
+     15
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 471,
+     "page": "381",
+     "text_layer": "It seems not unreasonable to doubt whether it performs such a stupendous journey as would be incurred in crossing the vast territory known as Mongolia, with its lonely deserts and lofty ranges of mountains, and thence through the scarcely less extensive region of Thibet, passing finally over the spurs of the Snowy ranges, and then spreading throughout the plas of India; and I would suggest that there is probably a double migratory stream—the one from hibet and the Hoang-ho valley passing into India and Bwmah, and the other from the Trans-Baikal region into China.",
+     "text": "It seems not unreasonable to doubt whether it performs such a stupendous journey as would be incurred in crossing the vast territory known as Mongolia, with its lonely deserts and lofty ranges of mountains, and thence through the scarcely less extensive region of Thibet, passing finally over the spurs of the Snowy ranges, and then spreading throughout the plains of India; and I would suggest that there is probably a double migratory stream—the one from Thibet and the Hoang-ho valley passing into India and Burmah, and the other from the Trans-Baikal region into China.",
+     "differences": [
+      {
+       "text_layer": "plas of India",
+       "scan": "plains of India"
+      },
+      {
+       "text_layer": "from hibet",
+       "scan": "from Thibet"
+      },
+      {
+       "text_layer": "Bwmah",
+       "scan": "Burmah"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/historyofbirdsof01legg/page/n470/mode/1up",
+   "scans": [
+    "https://archive.org/details/historyofbirdsof01legg/page/n470/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 3 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "voice3",
+   "kind": "quotation",
+   "volume": "legge1880-1",
+   "leaf": 471,
+   "page": "381",
+   "lines": [
+    [
+     471,
+     18
+    ],
+    [
+     471,
+     20
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 471,
+     "page": "381",
+     "text_layer": "Habits—TYhis ‘ Butcher-bird” frequents bushy land, uncultivated scrubby ground, hedge-rows, the borders of jungle, and all situations in which there are low trees and shrubs, on the tops of which it perches, flying from one to another, and repeatedly uttering its harsh cry.",
+     "text": "Habits.—This “ Butcher-bird” frequents bushy land, uncultivated scrubby ground, hedge-rows, the borders of jungle, and all situations in which there are low trees and shrubs, on the tops of which it perches, flying from one to another, and repeatedly uttering its harsh cry.",
+     "differences": [
+      {
+       "text_layer": "Habits—TYhis ‘ Butcher-bird”",
+       "scan": "Habits.—This “ Butcher-bird”"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/historyofbirdsof01legg/page/n470/mode/1up",
+   "scans": [
+    "https://archive.org/details/historyofbirdsof01legg/page/n470/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "habitat12",
+   "kind": "quotation",
+   "volume": "legge1880-1",
+   "leaf": 472,
+   "page": "382",
+   "lines": [
+    [
+     472,
+     5
+    ],
+    [
+     472,
+     7
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 472,
+     "page": "382",
+     "text_layer": "I have often seen it on the ground pursuing grasshoppers by darting at them as they fly out of the grass, and have noticed it proceeding across a road with prodigious hops and very erect carriage.",
+     "text": "I have often seen it on the ground pursuing grasshoppers by darting at them as they fly out of the grass, and have noticed it proceeding across a road with prodigious hops and very erect carriage.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/historyofbirdsof01legg/page/n471/mode/1up",
+   "scans": [
+    "https://archive.org/details/historyofbirdsof01legg/page/n471/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "food2",
+   "kind": "quotation",
+   "volume": "legge1880-1",
+   "leaf": 472,
+   "page": "382",
+   "lines": [
+    [
+     472,
+     7
+    ],
+    [
+     472,
+     10
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 472,
+     "page": "382",
+     "text_layer": "Although its food is almost entirely insectivorous, it is occasionally guilty of the crime which has acquired for its family the name of “ Butcher-birds,” as Mr. Bligh informs me that he has known it to impale a White-eye (Zosterops ceylonensis) after the manner of the European species.",
+     "text": "Although its food is almost entirely insectivorous, it is occasionally guilty of the crime which has acquired for its family the name of “ Butcher-birds,” as Mr. Bligh informs me that he has known it to impale a White-eye (Zosterops ceylonensis) after the manner of the European species.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/historyofbirdsof01legg/page/n471/mode/1up",
+   "scans": [
+    "https://archive.org/details/historyofbirdsof01legg/page/n471/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "range20",
+   "kind": "quotation",
+   "volume": "legge1880-1",
+   "leaf": 472,
+   "page": "382",
+   "lines": [
+    [
+     472,
+     14
+    ],
+    [
+     472,
+     15
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 472,
+     "page": "382",
+     "text_layer": "That it does not breed in India is evident, although Tickell was led to suppose that it did so.",
+     "text": "That it does not breed in India is evident, although Tickell was led to suppose that it did so.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/historyofbirdsof01legg/page/n471/mode/1up",
+   "scans": [
+    "https://archive.org/details/historyofbirdsof01legg/page/n471/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "name11",
+   "kind": "quotation",
+   "volume": "legge1880-1",
+   "leaf": 467,
+   "page": "377",
+   "lines": [
+    [
+     467,
+     24
+    ],
+    [
+     467,
+     26
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 467,
+     "page": "377",
+     "text_layer": "The Crested Red or Russet Butcher-bird, Edwards, Nat. Hist. Birds, pl.54; The Crested Red Shrike, The Woodchat Shrike, Rufous-tailed Shrike, Supercilious Shrike (Latham); Butcher-bird in India.",
+     "text": "The Crested Red or Russet Butcher-bird, Edwards, Nat. Hist. Birds, pl. 54; The Crested Red Shrike, The Woodchat Shrike, Rufous-tailed Shrike, Supercilious Shrike (Latham); Butcher-bird in India.",
+     "differences": [
+      {
+       "text_layer": "pl.54",
+       "scan": "pl. 54"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/historyofbirdsof01legg/page/n466/mode/1up",
+   "scans": [
+    "https://archive.org/details/historyofbirdsof01legg/page/n466/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "size13",
+   "kind": "quotation",
+   "volume": "legge1880-1",
+   "leaf": 467,
+   "page": "377",
+   "lines": [
+    [
+     467,
+     28
+    ],
+    [
+     467,
+     30
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 467,
+     "page": "377",
+     "text_layer": "Adult male. Length 7-5 to 7-7 inches; wing 3:4 to 3°55; tail 3:0 to 3-2; tarsus 1-0; mid toe and claw 0°85; bill to gape 0°89. Female. Length 7:4 to 7-6 inches; wing 3-4 to 3°5.",
+     "text": "Adult male. Length 7·5 to 7·7 inches; wing 3·4 to 3·55; tail 3·0 to 3·2; tarsus 1·0; mid toe and claw 0·85; bill to gape 0·85. Female. Length 7·4 to 7·6 inches; wing 3·4 to 3·5.",
+     "differences": [
+      {
+       "text_layer": "7-5 to 7-7",
+       "scan": "7·5 to 7·7"
+      },
+      {
+       "text_layer": "wing 3:4 to 3°55",
+       "scan": "wing 3·4 to 3·55"
+      },
+      {
+       "text_layer": "tail 3:0 to 3-2",
+       "scan": "tail 3·0 to 3·2"
+      },
+      {
+       "text_layer": "tarsus 1-0",
+       "scan": "tarsus 1·0"
+      },
+      {
+       "text_layer": "claw 0°85",
+       "scan": "claw 0·85"
+      },
+      {
+       "text_layer": "gape 0°89",
+       "scan": "gape 0·85"
+      },
+      {
+       "text_layer": "7:4 to 7-6",
+       "scan": "7·4 to 7·6"
+      },
+      {
+       "text_layer": "wing 3-4 to 3°5",
+       "scan": "wing 3·4 to 3·5"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/historyofbirdsof01legg/page/n466/mode/1up",
+   "scans": [
+    "https://archive.org/details/historyofbirdsof01legg/page/n466/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 8 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "habits4",
+   "kind": "quotation",
+   "volume": "legge1880-1",
+   "leaf": 471,
+   "page": "381",
+   "lines": [
+    [
+     471,
+     20
+    ],
+    [
+     471,
+     22
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 471,
+     "page": "381",
+     "text_layer": "It is very querulous in its disposition; and there is no Ceylonese bird that I know of which gives one so much the impression of always being in arage as this!",
+     "text": "It is very querulous in its disposition; and there is no Ceylonese bird that I know of which gives one so much the impression of always being in a rage as this!",
+     "differences": [
+      {
+       "text_layer": "in arage",
+       "scan": "in a rage"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/historyofbirdsof01legg/page/n470/mode/1up",
+   "scans": [
+    "https://archive.org/details/historyofbirdsof01legg/page/n470/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  }
+ ],
+ "page": {
+  "new_layout": {
+   "all": {
+    "items": [
+     "voice1",
+     "name9",
+     "range2",
+     "range3",
+     "range5",
+     "range6",
+     "range8",
+     "range9",
+     "habitat9",
+     "name10",
+     "voice3",
+     "habitat12",
+     "food2",
+     "range20",
+     "name11",
+     "size13",
+     "habits4"
+    ]
+   }
+  }
+ },
+ "left_out": [],
+ "dropped": [
+  {
+   "item": "name1",
+   "leaf": 467,
+   "parts": [
+    [
+     "Nat. i. p. 134.",
+     "(1873); Str."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "name2",
+   "leaf": 467,
+   "parts": [
+    [
+     "Feathers, 1874, p.",
+     "1876, p. 316."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "name3",
+   "leaf": 467,
+   "parts": [
+    "Misc. vol. i. p. 274 (1877)."
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "name4",
+   "leaf": 467,
+   "parts": [
+    "B. i. p. 291 (1845); Swinhoe, Ibis, 1864, p. 420."
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "name5",
+   "leaf": 467,
+   "parts": [
+    "Hist. 1854, xiii. p. 150."
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "name6",
+   "leaf": 467,
+   "parts": [
+    "Otomela cristata, Schalow, Journ. fiir Orn. p. 150 (1875)."
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "habitat1",
+   "leaf": 467,
+   "parts": [
+    [
+     "Birds, pl.54; The",
+     "in India."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "size3",
+   "leaf": 467,
+   "parts": [
+    [
+     "Iris dark brown,",
+     "the toes."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "size4",
+   "leaf": 468,
+   "parts": [
+    [
+     "Birds of the",
+     "3:4 inches."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "size5",
+   "leaf": 468,
+   "parts": [
+    "Bill paler than in the adult; legs and feet bluish grey."
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "name7",
+   "leaf": 468,
+   "parts": [
+    [
+     "Nat. i. p. 135",
+     "Hume, Str."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "name8",
+   "leaf": 468,
+   "parts": [
+    "Feath. 1873, p. 434, et 1874, p. 199."
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "size6",
+   "leaf": 468,
+   "parts": [
+    [
+     "Length 6-5 to",
+     "gape 0°8."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "voice2",
+   "leaf": 468,
+   "parts": [
+    [
+     "These measurements are",
+     "S. Andamans."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "size7",
+   "leaf": 468,
+   "parts": [
+    [
+     "Hume gives the",
+     "wing 3°75."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "size8",
+   "leaf": 468,
+   "parts": [
+    [
+     "“Iris brown; upper",
+     "greenish horny.”"
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "size9",
+   "leaf": 469,
+   "parts": [
+    [
+     "An immature bird",
+     "from Ceylon."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "size10",
+   "leaf": 469,
+   "parts": [
+    [
+     "They measure in",
+     "Ceylonese specimens."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "size11",
+   "leaf": 469,
+   "parts": [
+    [
+     "Seebohm) from Yokohama",
+     "inches respectively."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "size12",
+   "leaf": 469,
+   "parts": [
+    [
+     "The old male",
+     "9th primary."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "habitat2",
+   "leaf": 469,
+   "parts": [
+    [
+     "Lores and a broad",
+     "edge white."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "nest1",
+   "leaf": 469,
+   "parts": [
+    [
+     "After leaving the",
+     "lores 32"
+    ],
+    {
+     "leaf": 470,
+     "p": [
+      "west coast, and",
+      "of Colombo."
+     ],
+     "joins": "continues"
+    }
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "habitat3",
+   "leaf": 470,
+   "parts": [
+    [
+     "Further south it",
+     "that place."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "range4",
+   "leaf": 470,
+   "parts": [
+    [
+     "In the low jJungle-covered",
+     "and Trincomalie."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "habitat4",
+   "leaf": 470,
+   "parts": [
+    [
+     "Though not uncommon",
+     "Horton Plains."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "habitat5",
+   "leaf": 470,
+   "parts": [
+    [
+     "In the coffee-districts",
+     "with it."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "habitat6",
+   "leaf": 470,
+   "parts": [
+    [
+     "Mr. Hume remarks",
+     "Sambhur-Lake district."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "range7",
+   "leaf": 470,
+   "parts": [
+    [
+     "Whether, in its",
+     "is numerous."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "habits1",
+   "leaf": 470,
+   "parts": [
+    [
+     "In these distant",
+     "dark brown."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "nest2",
+   "leaf": 470,
+   "parts": [
+    [
+     "I cannot positively",
+     "not invariably"
+    ],
+    {
+     "leaf": 471,
+     "p": "to its furthest imit, Ceylon.",
+     "joins": "continues"
+    }
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "range10",
+   "leaf": 471,
+   "parts": [
+    [
+     "In the solitudes",
+     "for Col."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "range11",
+   "leaf": 471,
+   "parts": [
+    [
+     "Prjevalski writes that",
+     "Northern Thibet."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "range12",
+   "leaf": 471,
+   "parts": [
+    [
+     "In those localities",
+     "Hoang-ho valley."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "habitat7",
+   "leaf": 471,
+   "parts": [
+    [
+     "In Ala-shan they",
+     "wooded plains."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "habitat8",
+   "leaf": 471,
+   "parts": [
+    [
+     "It breeds commonly",
+     "felled trees.”"
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "habitat10",
+   "leaf": 471,
+   "parts": [
+    [
+     "As the L. phenicurus",
+     "in Dauria.”"
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "food1",
+   "leaf": 471,
+   "parts": [
+    [
+     "Ona sudden, when",
+     "the case."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "range13",
+   "leaf": 471,
+   "parts": [
+    [
+     "Distribution.—Should this species",
+     "low country."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "range14",
+   "leaf": 471,
+   "parts": [
+    [
+     "Lord Tweeddale writes",
+     "that island."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "range15",
+   "leaf": 471,
+   "parts": [
+    [
+     "He also observed",
+     "ot July.”"
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "range16",
+   "leaf": 471,
+   "parts": [
+    [
+     "It must breed",
+     "without rest.”"
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "range17",
+   "leaf": 471,
+   "parts": [
+    [
+     "In the Andamans",
+     "those islands."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "range18",
+   "leaf": 471,
+   "parts": [
+    [
+     "It was found",
+     "the Nicobars."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "range19",
+   "leaf": 471,
+   "parts": [
+    [
+     "In Tenasserim it",
+     "the continent."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "habits2",
+   "leaf": 471,
+   "parts": [
+    [
+     "Habits—Mr. Davison remarks",
+     "very silent."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "voice4",
+   "leaf": 471,
+   "parts": [
+    "Swinhoe, however, says that it has a sweet song."
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "habitat11",
+   "leaf": 472,
+   "parts": [
+    [
+     "said companion very",
+     "general disturbance!"
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "habits3",
+   "leaf": 472,
+   "parts": [
+    [
+     "It is a restless",
+     "another perch."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "voice5",
+   "leaf": 472,
+   "parts": [
+    [
+     "It never takes",
+     "above mentioned."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "voice6",
+   "leaf": 472,
+   "parts": [
+    [
+     "Blyth says that",
+     "at Calcutta."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "nest3",
+   "leaf": 472,
+   "parts": [
+    [
+     "Nidification.—I am unable",
+     "Prjevalski’s notes."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "nest4",
+   "leaf": 472,
+   "parts": [
+    [
+     "The nest and",
+     "a Bulbul,"
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "range21",
+   "leaf": 470,
+   "parts": [
+    [
+     "In these distant regions it chiefly breeds,",
+     "many thousand miles southwards"
+    ],
+    {
+     "leaf": 471,
+     "p": "to its furthest imit, Ceylon.",
+     "joins": "continues"
+    }
+   ],
+   "why": "proposed by the chooser and not kept"
+  }
+ ],
+ "uses": [
+  "voice1",
+  "name9",
+  "range2",
+  "range3",
+  "range5",
+  "range6",
+  "range8",
+  "range9",
+  "habitat9",
+  "name10",
+  "voice3",
+  "habitat12",
+  "food2",
+  "range20",
+  "name11",
+  "size13",
+  "habits4"
+ ]
+}

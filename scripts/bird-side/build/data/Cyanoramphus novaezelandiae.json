@@ -1,0 +1,1784 @@
+{
+ "schema": "bird-side/1",
+ "scientific": "Cyanoramphus novaezelandiae",
+ "common": "Red-Crowned Parakeet",
+ "card": {
+  "id": 536,
+  "common": "Red-Crowned Parakeet",
+  "set": "promoNZ",
+  "points": 1.0,
+  "wingspan_cm": 35,
+  "egg_limit": 5.0,
+  "nest": "cavity",
+  "habitats": [
+   "forest"
+  ],
+  "food": {
+   "invertebrate": 1,
+   "seed": 1,
+   "fruit": 1
+  },
+  "food_or": true,
+  "food_alt": false,
+  "continents": [
+   "Oceania"
+  ],
+  "fact_line": "The flexible diet of this parakeet varies with which foods are available.",
+  "power": "Tuck 1 [card] from your hand behind this bird to gain 1 [die] from the birdfeeder.",
+  "color": "brown",
+  "predator": false,
+  "from": "the site’s repository (github.com/navarog/wingsearch), src/assets/data/master.json at commit a9ccdc7 of its master branch (4 Dec 2026, 18:32 UTC)"
+ },
+ "names": [],
+ "headings": [
+  {
+   "id": "s",
+   "volume": "buller1888-1",
+   "leaf": 257,
+   "page": "137",
+   "lines": [
+    [
+     257,
+     2
+    ],
+    [
+     257,
+     3
+    ]
+   ],
+   "parts": [
+    {
+     "leaf": 257,
+     "page": "137",
+     "text_layer": "PLATYCEECUS NOVJE ZEALANDIJL (RED-FRONTED PARRAKEET.)",
+     "text": "PLATYCERCUS NOVÆ ZEALANDIÆ. (RED-FRONTED PARRAKEET.)",
+     "differences": [
+      {
+       "text_layer": "PLATYCEECUS NOVJE ZEALANDIJL",
+       "scan": "PLATYCERCUS NOVÆ ZEALANDIÆ."
+      }
+     ]
+    }
+   ],
+   "level": "species",
+   "speaks_of": "Platycercus novæ zealandiæ, “Red-fronted Parrakeet”: the card's bird under an older genus name",
+   "scan": "https://archive.org/details/historybirdsnew1bull/page/n256/mode/1up",
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  }
+ ],
+ "items": [
+  {
+   "id": "size2",
+   "kind": "quotation",
+   "volume": "buller1888-1",
+   "leaf": 257,
+   "page": "137",
+   "lines": [
+    [
+     257,
+     37
+    ],
+    [
+     257,
+     38
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 257,
+     "page": "137",
+     "text_layer": "Extreme length 12 inches; wing, from flexure, 5’5; tail 6; culmen ‘8; tarsus ‘8; longer fore toe and claw 1'15; longer hind toe and claw 1.",
+     "text": "Extreme length 12 inches; wing, from flexure, 5·5; tail 6; culmen ·8; tarsus ·8; longer fore toe and claw 1·15; longer hind toe and claw 1.",
+     "differences": [
+      {
+       "text_layer": "5’5",
+       "scan": "5·5"
+      },
+      {
+       "text_layer": "culmen ‘8",
+       "scan": "culmen ·8"
+      },
+      {
+       "text_layer": "tarsus ‘8",
+       "scan": "tarsus ·8"
+      },
+      {
+       "text_layer": "1'15",
+       "scan": "1·15"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/historybirdsnew1bull/page/n256/mode/1up",
+   "scans": [
+    "https://archive.org/details/historybirdsnew1bull/page/n256/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 4 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "number1",
+   "kind": "number",
+   "volume": "buller1888-1",
+   "leaf": 257,
+   "page": "137",
+   "lines": [
+    [
+     257,
+     37
+    ],
+    [
+     257,
+     37
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 257,
+     "page": "137",
+     "text_layer": "Extreme length 12 inches",
+     "text": "Extreme length 12 inches",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/historybirdsnew1bull/page/n256/mode/1up",
+   "scans": [
+    "https://archive.org/details/historybirdsnew1bull/page/n256/mode/1up"
+   ],
+   "label": "Extreme length, male",
+   "value": "12",
+   "unit": "inches",
+   "conversion": {
+    "unit": "cm",
+    "factor": 2.54,
+    "decimals": 1,
+    "value": "30.5",
+    "how": "1 inch = 2.54 cm"
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "size3",
+   "kind": "quotation",
+   "volume": "buller1888-1",
+   "leaf": 257,
+   "page": "137",
+   "lines": [
+    [
+     257,
+     40
+    ],
+    [
+     257,
+     41
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 257,
+     "page": "137",
+     "text_layer": "Extreme length 1025 inches; extent of wings 14; wing, from flexure, 5; tail 5; tarsus ‘7 5; longer fore toe and claw 1.",
+     "text": "Extreme length 10·25 inches; extent of wings 14; wing, from flexure, 5; tail 5; tarsus ·75; longer fore toe and claw 1.",
+     "differences": [
+      {
+       "text_layer": "1025",
+       "scan": "10·25"
+      },
+      {
+       "text_layer": "‘7 5",
+       "scan": "·75"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/historybirdsnew1bull/page/n256/mode/1up",
+   "scans": [
+    "https://archive.org/details/historybirdsnew1bull/page/n256/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 2 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "number2",
+   "kind": "number",
+   "volume": "buller1888-1",
+   "leaf": 257,
+   "page": "137",
+   "lines": [
+    [
+     257,
+     40
+    ],
+    [
+     257,
+     40
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 257,
+     "page": "137",
+     "text_layer": "Extreme length 1025 inches",
+     "text": "Extreme length 10·25 inches",
+     "differences": [
+      {
+       "text_layer": "1025",
+       "scan": "10·25"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/historybirdsnew1bull/page/n256/mode/1up",
+   "scans": [
+    "https://archive.org/details/historybirdsnew1bull/page/n256/mode/1up"
+   ],
+   "label": "Extreme length, female",
+   "value": "10·25",
+   "unit": "inches",
+   "conversion": {
+    "unit": "cm",
+    "factor": 2.54,
+    "decimals": 1,
+    "value": "26.0",
+    "how": "1 inch = 2.54 cm"
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "range3",
+   "kind": "quotation",
+   "volume": "buller1888-1",
+   "leaf": 259,
+   "page": "139",
+   "lines": [
+    [
+     259,
+     18
+    ],
+    [
+     259,
+     20
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 259,
+     "page": "139",
+     "text_layer": "The Red-fronted Parrakeet is very generally dispersed over the whole country, but is more plentiful in the southern portion of the North Island than in the far north, where the yellow-fronted species predominates.",
+     "text": "The Red-fronted Parrakeet is very generally dispersed over the whole country, but is more plentiful in the southern portion of the North Island than in the far north, where the yellow-fronted species predominates.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/historybirdsnew1bull/page/n258/mode/1up",
+   "scans": [
+    "https://archive.org/details/historybirdsnew1bull/page/n258/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "habitat7",
+   "kind": "quotation",
+   "volume": "buller1888-1",
+   "leaf": 259,
+   "page": "139",
+   "lines": [
+    [
+     259,
+     20
+    ],
+    [
+     259,
+     21
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 259,
+     "page": "139",
+     "text_layer": "It frequents every part of the bush, but appears to prefer the outskirts, where the vegetation is low and shrubby, as also the wooded margins of creeks and rivers.",
+     "text": "It frequents every part of the bush, but appears to prefer the outskirts, where the vegetation is low and shrubby, as also the wooded margins of creeks and rivers.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/historybirdsnew1bull/page/n258/mode/1up",
+   "scans": [
+    "https://archive.org/details/historybirdsnew1bull/page/n258/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "habitat8",
+   "kind": "quotation",
+   "volume": "buller1888-1",
+   "leaf": 259,
+   "page": "139",
+   "lines": [
+    [
+     259,
+     21
+    ],
+    [
+     259,
+     23
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 259,
+     "page": "139",
+     "text_layer": "It is often met with amongst the dense koromiko (Veronica) which covers the low river-flats, or among the bushes of Leptospermum and other scrub.",
+     "text": "It is often met with amongst the dense koromiko (Veronica) which covers the low river-flats, or among the bushes of Leptospermum and other scrub.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/historybirdsnew1bull/page/n258/mode/1up",
+   "scans": [
+    "https://archive.org/details/historybirdsnew1bull/page/n258/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "food1",
+   "kind": "quotation",
+   "volume": "buller1888-1",
+   "leaf": 259,
+   "page": "139",
+   "lines": [
+    [
+     259,
+     23
+    ],
+    [
+     259,
+     25
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 259,
+     "page": "139",
+     "text_layer": "It seldom ventures beyond the shelter of the woods, unless it be to visit the farmer s fields for its tithe of grain, or to reach some distant feeding-place, when it rises rather high in the air and flies rapidly, but in a somewhat zigzag course.",
+     "text": "It seldom ventures beyond the shelter of the woods, unless it be to visit the farmer’s fields for its tithe of grain, or to reach some distant feeding-place, when it rises rather high in the air and flies rapidly, but in a somewhat zigzag course.",
+     "differences": [
+      {
+       "text_layer": "farmer s",
+       "scan": "farmer’s"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/historybirdsnew1bull/page/n258/mode/1up",
+   "scans": [
+    "https://archive.org/details/historybirdsnew1bull/page/n258/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "voice3",
+   "kind": "quotation",
+   "volume": "buller1888-1",
+   "leaf": 259,
+   "page": "139",
+   "lines": [
+    [
+     259,
+     25
+    ],
+    [
+     259,
+     27
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 259,
+     "page": "139",
+     "text_layer": "When on the wing it utters a hurried chatteiing note , and when alarmed, or calling to its fellows, it emits a cry resembling the words “ twenty-eight, with a slight emphasis on the last syllable.",
+     "text": "When on the wing it utters a hurried chattering note; and when alarmed, or calling to its fellows, it emits a cry resembling the words “twenty-eight,” with a slight emphasis on the last syllable.",
+     "differences": [
+      {
+       "text_layer": "chatteiing note ,",
+       "scan": "chattering note;"
+      },
+      {
+       "text_layer": "“ twenty-eight,",
+       "scan": "“twenty-eight,”"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/historybirdsnew1bull/page/n258/mode/1up",
+   "scans": [
+    "https://archive.org/details/historybirdsnew1bull/page/n258/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 2 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "voice4",
+   "kind": "quotation",
+   "volume": "buller1888-1",
+   "leaf": 259,
+   "page": "139",
+   "lines": [
+    [
+     259,
+     27
+    ],
+    [
+     259,
+     28
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 259,
+     "page": "139",
+     "text_layer": "It often resorts to the tops of the highest trees, but may always be enticed downwards by imitating this note.",
+     "text": "It often resorts to the tops of the highest trees, but may always be enticed downwards by imitating this note.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/historybirdsnew1bull/page/n258/mode/1up",
+   "scans": [
+    "https://archive.org/details/historybirdsnew1bull/page/n258/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "habits2",
+   "kind": "quotation",
+   "volume": "buller1888-1",
+   "leaf": 259,
+   "page": "139",
+   "lines": [
+    [
+     259,
+     28
+    ],
+    [
+     259,
+     30
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 259,
+     "page": "139",
+     "text_layer": "It is gregarious, forming parties of from three to twelve or more in number, except in the bi'eeding-season, when it is generally met with in pairs *.",
+     "text": "It is gregarious, forming parties of from three to twelve or more in number, except in the breeding-season, when it is generally met with in pairs *.",
+     "differences": [
+      {
+       "text_layer": "bi'eeding",
+       "scan": "breeding"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/historybirdsnew1bull/page/n258/mode/1up",
+   "scans": [
+    "https://archive.org/details/historybirdsnew1bull/page/n258/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "food2",
+   "kind": "quotation",
+   "volume": "buller1888-1",
+   "leaf": 259,
+   "page": "139",
+   "lines": [
+    [
+     259,
+     31
+    ],
+    [
+     259,
+     34
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 259,
+     "page": "139",
+     "text_layer": "Its food consists chiefly of berries and seeds; but I suspect that it also devours small insects and their larvae; for I have observed flocks of a dozen or more on the ground, engaged apparently in a search of that kind, and it is a well-established fact that several of the Australian members of this group subsist partly on insect food.",
+     "text": "Its food consists chiefly of berries and seeds; but I suspect that it also devours small insects and their larvæ; for I have observed flocks of a dozen or more on the ground, engaged apparently in a search of that kind, and it is a well-established fact that several of the Australian members of this group subsist partly on insect food.",
+     "differences": [
+      {
+       "text_layer": "larvae",
+       "scan": "larvæ"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/historybirdsnew1bull/page/n258/mode/1up",
+   "scans": [
+    "https://archive.org/details/historybirdsnew1bull/page/n258/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; corrected: looked at on the page’s picture (leaf 259, printed page 139), the print sets “larvæ” with the ligature, as the second reader said; the pick now has the fix and the ligature is listed among the differences; read again after the correction: the same",
+    "second_reading_found": [
+     {
+      "same": false,
+      "differences": [
+       {
+        "words_have": "their larvae; for",
+        "picture_has": "their larvæ ; for",
+        "class": "ligature"
+       }
+      ],
+      "note": "The print sets larvæ with the æ ligature; the words give it as two letters, ae. Everything else agrees.",
+      "words": "Its food consists chiefly of berries and seeds; but I suspect that it also devours small insects and their larvae; for I have observed flocks of a dozen or more on the ground, engaged apparently in a search of that kind, and it is a well-established fact that several of the Australian members of this group subsist partly on insect food.",
+      "then": "corrected: looked at on the page’s picture (leaf 259, printed page 139), the print sets “larvæ” with the ligature, as the second reader said; the pick now has the fix and the ligature is listed among the differences; read again after the correction: the same",
+      "read_again": {
+       "same": true,
+       "note": "All of the words are in the picture, from 'Its food consists' (second line of the cut-out, indented) to 'insect food.' and agree letter for letter: semicolons after 'seeds' and 'larvæ' (the print sets a thin space before each, not counted), 'larvæ' with the æ ligature in both, commas after 'ground' and 'kind', hyphen in 'well-established' standing mid-line, capital 'A' in 'Australian', full stop after 'food'. The print is clear; no letter or mark was doubtful. The cut-out also shows a part line above and text after 'food.' ('When the corn-fields ...'), not compared.",
+       "words": "Its food consists chiefly of berries and seeds; but I suspect that it also devours small insects and their larvæ; for I have observed flocks of a dozen or more on the ground, engaged apparently in a search of that kind, and it is a well-established fact that several of the Australian members of this group subsist partly on insect food."
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "food3",
+   "kind": "quotation",
+   "volume": "buller1888-1",
+   "leaf": 259,
+   "page": "139",
+   "lines": [
+    [
+     259,
+     34
+    ],
+    [
+     259,
+     37
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 259,
+     "page": "139",
+     "text_layer": "When the corn-fields are ready for the harvest, flocks of this gaily-coloured Parrakeet resort to them to feed on the ripe grain; and it is very pretty to see them, on any alarm being given, rise in the air together and settle on a fence, or on the limb of a dead tree, to wait till the danger has passed, keeping up all the time a low, pleasant chatter.",
+     "text": "When the corn-fields are ready for the harvest, flocks of this gaily-coloured Parrakeet resort to them to feed on the ripe grain; and it is very pretty to see them, on any alarm being given, rise in the air together and settle on a fence, or on the limb of a dead tree, to wait till the danger has passed, keeping up all the time a low, pleasant chatter.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/historybirdsnew1bull/page/n258/mode/1up",
+   "scans": [
+    "https://archive.org/details/historybirdsnew1bull/page/n258/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "nest2",
+   "kind": "quotation",
+   "volume": "buller1888-1",
+   "leaf": 261,
+   "page": "141",
+   "lines": [
+    [
+     261,
+     30
+    ],
+    [
+     261,
+     32
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 261,
+     "page": "141",
+     "text_layer": "A hole in a decaying or dead tree affords this species a natural breeding-place, the eggs beinglaid on the pulverized rotten wood at the bottom; for, as a rule, there is no further attempt atforming a nest *.",
+     "text": "A hole in a decaying or dead tree affords this species a natural breeding-place, the eggs being laid on the pulverized rotten wood at the bottom; for, as a rule, there is no further attempt at forming a nest *.",
+     "differences": [
+      {
+       "text_layer": "beinglaid",
+       "scan": "being laid"
+      },
+      {
+       "text_layer": "atforming",
+       "scan": "at forming"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/historybirdsnew1bull/page/n260/mode/1up",
+   "scans": [
+    "https://archive.org/details/historybirdsnew1bull/page/n260/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 2 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "nest3",
+   "kind": "quotation",
+   "volume": "buller1888-1",
+   "leaf": 261,
+   "page": "141",
+   "lines": [
+    [
+     261,
+     32
+    ],
+    [
+     261,
+     34
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 261,
+     "page": "141",
+     "text_layer": "I ought to mention, however, that in the Canterbury Museum there is a loose nest, formed of moss, and lined with fein-hair and green Pariakeet feathers, which was taken from the hollow of a tree and is assigned (I believe correctly) to this species.",
+     "text": "I ought to mention, however, that in the Canterbury Museum there is a loose nest, formed of moss, and lined with fern-hair and green Parrakeet feathers, which was taken from the hollow of a tree and is assigned (I believe correctly) to this species.",
+     "differences": [
+      {
+       "text_layer": "fein-hair",
+       "scan": "fern-hair"
+      },
+      {
+       "text_layer": "Pariakeet",
+       "scan": "Parrakeet"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/historybirdsnew1bull/page/n260/mode/1up",
+   "scans": [
+    "https://archive.org/details/historybirdsnew1bull/page/n260/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 2 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "nest4",
+   "kind": "quotation",
+   "volume": "buller1888-1",
+   "leaf": 261,
+   "page": "141",
+   "lines": [
+    [
+     261,
+     34
+    ],
+    [
+     261,
+     35
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 261,
+     "page": "141",
+     "text_layer": "The months of November and December constitute the breeding-season.",
+     "text": "The months of November and December constitute the breeding-season.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/historybirdsnew1bull/page/n260/mode/1up",
+   "scans": [
+    "https://archive.org/details/historybirdsnew1bull/page/n260/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "nest5",
+   "kind": "quotation",
+   "volume": "buller1888-1",
+   "leaf": 261,
+   "page": "141",
+   "lines": [
+    [
+     261,
+     35
+    ],
+    [
+     261,
+     36
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 261,
+     "page": "141",
+     "text_layer": "Ihe eggs vary in number from three to seven; and a native stated that he once found a nest containing as many as eleven; but five is the usual number.",
+     "text": "The eggs vary in number from three to seven; and a native stated that he once found a nest containing as many as eleven; but five is the usual number.",
+     "differences": [
+      {
+       "text_layer": "Ihe eggs vary",
+       "scan": "The eggs vary"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/historybirdsnew1bull/page/n260/mode/1up",
+   "scans": [
+    "https://archive.org/details/historybirdsnew1bull/page/n260/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "food5",
+   "kind": "quotation",
+   "volume": "buller1888-1",
+   "leaf": 261,
+   "page": "141",
+   "lines": [
+    [
+     261,
+     36
+    ],
+    [
+     261,
+     39
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 261,
+     "page": "141",
+     "text_layer": "Captain Mair informs me that a pair of these birds bred in the hollow trunk of a hinau-tree for several successive years, although robbed of their young every season, and that he has frequently observed the cock bird feeding the hen, during incubation, by regurgitating berries from his crop.",
+     "text": "Captain Mair informs me that a pair of these birds bred in the hollow trunk of a hinau-tree for several successive years, although robbed of their young every season, and that he has frequently observed the cock bird feeding the hen, during incubation, by regurgitating berries from his crop.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/historybirdsnew1bull/page/n260/mode/1up",
+   "scans": [
+    "https://archive.org/details/historybirdsnew1bull/page/n260/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "nest6",
+   "kind": "quotation",
+   "volume": "buller1888-1",
+   "leaf": 261,
+   "page": "141",
+   "lines": [
+    [
+     261,
+     40
+    ],
+    [
+     261,
+     41
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 261,
+     "page": "141",
+     "text_layer": "Although exhibiting a preference for hollow trees, they sometimes nest in the holes or crevices of rocks.",
+     "text": "Although exhibiting a preference for hollow trees, they sometimes nest in the holes or crevices of rocks.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/historybirdsnew1bull/page/n260/mode/1up",
+   "scans": [
+    "https://archive.org/details/historybirdsnew1bull/page/n260/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "habitat17",
+   "kind": "quotation",
+   "volume": "buller1888-1",
+   "leaf": 261,
+   "page": "141",
+   "lines": [
+    [
+     261,
+     41
+    ],
+    [
+     261,
+     43
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 261,
+     "page": "141",
+     "text_layer": "On the Upper Wanganui the natives pointed out to me a small round cavity in the perpendicular cliff forming the bank of the river, and assured me that this was the entrance to a small chamber where a pair of Parrakeets had reai-ed their young in security for many years.",
+     "text": "On the Upper Wanganui the natives pointed out to me a small round cavity in the perpendicular cliff forming the bank of the river, and assured me that this was the entrance to a small chamber where a pair of Parrakeets had reared their young in security for many years.",
+     "differences": [
+      {
+       "text_layer": "reai-ed",
+       "scan": "reared"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/historybirdsnew1bull/page/n260/mode/1up",
+   "scans": [
+    "https://archive.org/details/historybirdsnew1bull/page/n260/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "size10",
+   "kind": "quotation",
+   "volume": "buller1888-1",
+   "leaf": 261,
+   "page": "141",
+   "lines": [
+    [
+     261,
+     44
+    ],
+    [
+     261,
+     45
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 261,
+     "page": "141",
+     "text_layer": "Ihe eggs are very broadly oval, measuring 1-05 by -85 inch; they are pure white and are very finely granulate on the surface, sometimes with minute limy excrescences near the larger end.",
+     "text": "The eggs are very broadly oval, measuring 1·05 by ·85 inch; they are pure white and are very finely granulate on the surface, sometimes with minute limy excrescences near the larger end.",
+     "differences": [
+      {
+       "text_layer": "Ihe eggs are",
+       "scan": "The eggs are"
+      },
+      {
+       "text_layer": "1-05 by -85",
+       "scan": "1·05 by ·85"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/historybirdsnew1bull/page/n260/mode/1up",
+   "scans": [
+    "https://archive.org/details/historybirdsnew1bull/page/n260/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 2 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "names1",
+   "kind": "quotation",
+   "volume": "buller1888-1",
+   "leaf": 257,
+   "page": "137",
+   "lines": [
+    [
+     257,
+     23
+    ],
+    [
+     257,
+     24
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 257,
+     "page": "137",
+     "text_layer": "Native names. Kakariki, Kakawariki, Powhaitere, Porere, and Torete.",
+     "text": "Native names. Kakariki, Kakawariki, Powhaitere, Porere, and Torete.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/historybirdsnew1bull/page/n256/mode/1up",
+   "scans": [
+    "https://archive.org/details/historybirdsnew1bull/page/n256/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "look1",
+   "kind": "quotation",
+   "volume": "buller1888-1",
+   "leaf": 257,
+   "page": "137",
+   "lines": [
+    [
+     257,
+     31
+    ],
+    [
+     257,
+     31
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 257,
+     "page": "137",
+     "text_layer": "Adult male. General plumage bright grass-green, lighter, or rather yellowish-green, on the underparts.",
+     "text": "Adult male. General plumage bright grass-green, lighter, or rather yellowish-green, on the underparts.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/historybirdsnew1bull/page/n256/mode/1up",
+   "scans": [
+    "https://archive.org/details/historybirdsnew1bull/page/n256/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "look2",
+   "kind": "quotation",
+   "volume": "buller1888-1",
+   "leaf": 257,
+   "page": "137",
+   "lines": [
+    [
+     257,
+     31
+    ],
+    [
+     257,
+     34
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 257,
+     "page": "137",
+     "text_layer": "Forehead, crown, and streak across the eye terminating on the ear-coverts deep crimson, with a spot of the same, more or less distinct, on each side of the rump; on the nape a broad basal mark of yellowish white, observable only when the plumage is disturbed or raised.",
+     "text": "Forehead, crown, and streak across the eye terminating on the ear-coverts deep crimson, with a spot of the same, more or less distinct, on each side of the rump; on the nape a broad basal mark of yellowish white, observable only when the plumage is disturbed or raised.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/historybirdsnew1bull/page/n256/mode/1up",
+   "scans": [
+    "https://archive.org/details/historybirdsnew1bull/page/n256/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "female1",
+   "kind": "quotation",
+   "volume": "buller1888-1",
+   "leaf": 257,
+   "page": "137",
+   "lines": [
+    [
+     257,
+     39
+    ],
+    [
+     257,
+     40
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 257,
+     "page": "137",
+     "text_layer": "Adult female. Of similar plumage to the male, although the frontal crimson cap is not so conspicuous. It is, however, somewhat smaller.",
+     "text": "Adult female. Of similar plumage to the male, although the frontal crimson cap is not so conspicuous. It is, however, somewhat smaller.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/historybirdsnew1bull/page/n256/mode/1up",
+   "scans": [
+    "https://archive.org/details/historybirdsnew1bull/page/n256/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "look3",
+   "kind": "quotation",
+   "volume": "buller1888-1",
+   "leaf": 257,
+   "page": "137",
+   "lines": [
+    [
+     257,
+     36
+    ],
+    [
+     257,
+     37
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 257,
+     "page": "137",
+     "text_layer": "Irides cherry -red; upper mandible bluish white, with a black tip; lower mandible bluish black; feet pale brown.",
+     "text": "Irides cherry-red; upper mandible bluish white, with a black tip; lower mandible bluish black; feet pale brown.",
+     "differences": [
+      {
+       "text_layer": "cherry -red",
+       "scan": "cherry-red"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/historybirdsnew1bull/page/n256/mode/1up",
+   "scans": [
+    "https://archive.org/details/historybirdsnew1bull/page/n256/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "number3",
+   "kind": "number",
+   "volume": "buller1888-1",
+   "leaf": 257,
+   "page": "137",
+   "lines": [
+    [
+     257,
+     40
+    ],
+    [
+     257,
+     40
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 257,
+     "page": "137",
+     "text_layer": "Extreme length 1025 inches; extent of wings 14",
+     "text": "Extreme length 10·25 inches; extent of wings 14",
+     "differences": [
+      {
+       "text_layer": "1025",
+       "scan": "10·25"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/historybirdsnew1bull/page/n256/mode/1up",
+   "scans": [
+    "https://archive.org/details/historybirdsnew1bull/page/n256/mode/1up"
+   ],
+   "label": "Extent of wings, female",
+   "value": "14",
+   "unit": "inches",
+   "conversion": {
+    "unit": "cm",
+    "factor": 2.54,
+    "decimals": 1,
+    "value": "35.6",
+    "how": "1 inch = 2.54 cm"
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  }
+ ],
+ "page": {
+  "new_layout": {
+   "all": {
+    "items": [
+     "size2",
+     "number1",
+     "size3",
+     "number2",
+     "range3",
+     "habitat7",
+     "habitat8",
+     "food1",
+     "voice3",
+     "voice4",
+     "habits2",
+     "food2",
+     "food3",
+     "nest2",
+     "nest3",
+     "nest4",
+     "nest5",
+     "food5",
+     "nest6",
+     "habitat17",
+     "size10",
+     "names1",
+     "look1",
+     "look2",
+     "female1",
+     "look3",
+     "number3"
+    ]
+   }
+  }
+ },
+ "left_out": [],
+ "dropped": [
+  {
+   "item": "name1",
+   "leaf": 257,
+   "parts": [
+    "Traite d’Orn. i. p. 206 (1831)."
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "name2",
+   "leaf": 257,
+   "parts": [
+    "Rev. et Mag. de Zool. vi. p. 153 (1854)."
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "name4",
+   "leaf": 257,
+   "parts": [
+    [
+     "Cyanorhamphus saisseti, Verr.",
+     "387 (1860)."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "size1",
+   "leaf": 257,
+   "parts": [
+    [
+     "Irides cherry -red;",
+     "pale brown."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "range1",
+   "leaf": 258,
+   "parts": [
+    [
+     "Like many other",
+     "value whatever."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "habitat2",
+   "leaf": 258,
+   "parts": [
+    [
+     "Another, obtained in",
+     "spots disappeared."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "habitat3",
+   "leaf": 258,
+   "parts": [
+    [
+     "A Southland paper",
+     "be stuffed."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "habits1",
+   "leaf": 258,
+   "parts": [
+    [
+     "I have in my",
+     "normal colour."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "size4",
+   "leaf": 258,
+   "parts": [
+    [
+     "There are three",
+     "are white."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "habitat4",
+   "leaf": 258,
+   "parts": [
+    [
+     "This specimen was",
+     "M. Broderick."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "size5",
+   "leaf": 258,
+   "parts": [
+    "Bill and feet of the normal colours."
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "size6",
+   "leaf": 258,
+   "parts": [
+    [
+     "The entire plumage is",
+     "ordinary specimens."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "voice1",
+   "leaf": 258,
+   "parts": [
+    [
+     "Note The synonymy",
+     "much confusion."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "habitat5",
+   "leaf": 259,
+   "parts": [
+    [
+     "On comparing a",
+     "the flanks."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "range2",
+   "leaf": 259,
+   "parts": [
+    [
+     "The crimson of",
+     "same manner."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "voice2",
+   "leaf": 259,
+   "parts": [
+    [
+     "I am of opinion",
+     "given above."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "habitat6",
+   "leaf": 259,
+   "parts": [
+    [
+     "There is an example",
+     "accompanying woodcut."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "nest1",
+   "leaf": 259,
+   "parts": [
+    [
+     "Sir William Fox,",
+     "each other.”"
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "food4",
+   "leaf": 260,
+   "parts": [
+    [
+     "The sudden failure,",
+     "define them."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "habits3",
+   "leaf": 260,
+   "parts": [
+    [
+     "Syrrhaptes paradoxus) into",
+     "had come."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "range4",
+   "leaf": 260,
+   "parts": [
+    [
+     "The same question",
+     "the country."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "habits4",
+   "leaf": 260,
+   "parts": [
+    [
+     "This species bears",
+     "adult bird."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "range5",
+   "leaf": 260,
+   "parts": [
+    [
+     "It is also very",
+     "New Zealand."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "habitat9",
+   "leaf": 260,
+   "parts": [
+    [
+     "Riding or driving",
+     "simple verandah."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "habits5",
+   "leaf": 260,
+   "parts": [
+    [
+     "On closer inspection",
+     "little captive."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "habits6",
+   "leaf": 260,
+   "parts": [
+    [
+     "It is very tame,",
+     "a stranger."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "voice5",
+   "leaf": 260,
+   "parts": [
+    [
+     "It knows its",
+     "sedate manner."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "habits7",
+   "leaf": 260,
+   "parts": [
+    [
+     "At the Foxton",
+     "the ticket-window."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "habitat10",
+   "leaf": 260,
+   "parts": [
+    [
+     "In certain particular",
+     "be found."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "habitat11",
+   "leaf": 260,
+   "parts": [
+    [
+     "One such tract",
+     "bush imaginable."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "size7",
+   "leaf": 260,
+   "parts": [
+    [
+     "At intervals of",
+     "the spectator."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "habitat12",
+   "leaf": 260,
+   "parts": [
+    "The bush itself",
+    {
+     "leaf": 261,
+     "p": [
+      "is of the usual",
+      "or abundance."
+     ],
+     "joins": "continues"
+    }
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "size8",
+   "leaf": 261,
+   "parts": [
+    [
+     "And before the",
+     "in height."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "habitat13",
+   "leaf": 261,
+   "parts": [
+    [
+     "In the more open",
+     "of wind."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "habitat14",
+   "leaf": 261,
+   "parts": [
+    [
+     "I do not mention",
+     "the road."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "habitat15",
+   "leaf": 261,
+   "parts": [
+    "We alighted and entered the forest."
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "size9",
+   "leaf": 261,
+   "parts": [
+    [
+     "This was a dense",
+     "of ground."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "habitat16",
+   "leaf": 261,
+   "parts": [
+    [
+     "This luxuriant bed",
+     "be forgotten."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "nest7",
+   "leaf": 261,
+   "parts": [
+    [
+     "Scott states that",
+     "the grass-tussocks."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  }
+ ],
+ "uses": [
+  "size2",
+  "number1",
+  "size3",
+  "number2",
+  "range3",
+  "habitat7",
+  "habitat8",
+  "food1",
+  "voice3",
+  "voice4",
+  "habits2",
+  "food2",
+  "food3",
+  "nest2",
+  "nest3",
+  "nest4",
+  "nest5",
+  "food5",
+  "nest6",
+  "habitat17",
+  "size10",
+  "names1",
+  "look1",
+  "look2",
+  "female1",
+  "look3",
+  "number3"
+ ]
+}

@@ -1,0 +1,612 @@
+{
+ "bird": "Hylocharis chrysura",
+ "slug": "gilded-hummingbird",
+ "name": "Gilded Hummingbird",
+ "sources": {
+  "wikipedia": "Gilded_sapphire",
+  "wikidata": "Q1273179"
+ },
+ "why": [
+  "Both English names of this bird begin with “gilded”, and what the article tells of its look is gold twice over: a golden green body and a golden bronze tail. So the lead is the colour, as the article gives it for grown males, with the female, the bill and the young beside it.",
+  "The bird has no book and no picture: the page rests on a short article, on three statements of the item (the status, a clutch, a weight at birth) and on the card’s nest. The article allows 27 of Wikipedia’s own words; they go to six figures (length, weight, the heights with the most birds, clutch, days on the eggs, days to fledging) and to the five lands of the map. The other heights, the food, the song and the call are said in lines."
+ ],
+ "parts": [
+  {
+   "part": "lead",
+   "title": "Golden green and golden bronze",
+   "tiles": [
+    {
+     "line": {
+      "id": "lead1",
+      "say": "Most of a grown male is an iridescent golden green.",
+      "on": [
+       "wp:Description/p1/s3"
+      ]
+     },
+     "big": true
+    },
+    {
+     "line": {
+      "id": "lead2",
+      "say": "The male’s tail glitters in golden bronze, and his chin is a pale rufous.",
+      "on": [
+       "wp:Description/p1/s3"
+      ]
+     },
+     "more": {
+      "id": "lead2b",
+      "say": "A grown female looks almost the same. She is duller overall, and her lower belly is greyish.",
+      "on": [
+       "wp:Description/p1/s4"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "lead3",
+      "say": "Both sexes have a straight bill of medium length. It is coral red, and its tip is black.",
+      "on": [
+       "wp:Description/p1/s2"
+      ]
+     },
+     "more": {
+      "id": "lead3b",
+      "say": "Young birds look like the grown female, but the feathers on their heads have buff fringes.",
+      "on": [
+       "wp:Description/p1/s5"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "size",
+   "tiles": [
+    {
+     "figs": [
+      {
+       "kicker": "How long",
+       "stat": {
+        "id": "len",
+        "fig": "8–10",
+        "unit": "cm",
+        "as": "8 to 10 cm",
+        "on": [
+         "wp:Description/p1/s1"
+        ]
+       }
+      },
+      {
+       "kicker": "How heavy",
+       "stat": {
+        "id": "weight",
+        "fig": "4–5",
+        "unit": "g",
+        "as": "4 to 5 g",
+        "on": [
+         "wp:Description/p1/s1"
+        ]
+       }
+      }
+     ]
+    },
+    {
+     "ruler": {
+      "rows": [
+       {
+        "label": "Its weight",
+        "of": "weight"
+       },
+       {
+        "label": "Its weight at birth",
+        "other": true,
+        "stat": {
+         "id": "w-birth",
+         "wd": "P2067"
+        }
+       }
+      ],
+      "note": "The lower row is Wikidata’s figure, which is marked there as a birth weight."
+     }
+    }
+   ]
+  },
+  {
+   "part": "habitat",
+   "tiles": [
+    {
+     "line": {
+      "id": "hab1",
+      "say": "Its home is open country, such as savannah where trees stand scattered, forest edges and clearings, plantations, and gardens.",
+      "on": [
+       "wp:Distribution_and_habitat/p1/s2"
+      ]
+     }
+    },
+    {
+     "figs": [
+      {
+       "kicker": "Most numerous at",
+       "stat": {
+        "id": "elev",
+        "fig": "400–800",
+        "unit": "m",
+        "as": "400 and 800 m",
+        "on": [
+         "wp:Distribution_and_habitat/p1/s3"
+        ]
+       },
+       "whose": "The figure is an elevation: how high the land lies."
+      }
+     ]
+    },
+    {
+     "line": {
+      "id": "hab2",
+      "say": "It turns up regularly as low as 200 m and as high as 1,000 m. In places it lives higher still.",
+      "on": [
+       "wp:Distribution_and_habitat/p1/s4"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "food",
+   "tiles": [
+    {
+     "line": {
+      "id": "food1",
+      "say": "It looks for nectar at many kinds of plants, shrubs and trees, native ones and introduced ones alike.",
+      "on": [
+       "wp:Feeding/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "food2",
+      "say": "It goes after nectar at every level of its habitat.",
+      "on": [
+       "wp:Feeding/p1/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "food3",
+      "say": "Besides nectar it eats insects, hawking them from a perch.",
+      "on": [
+       "wp:Feeding/p1/s3"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "nesting",
+   "tiles": [
+    {
+     "figs": [
+      {
+       "kicker": "Eggs in a clutch",
+       "stat": {
+        "id": "clutch",
+        "fig": "2",
+        "unit": "eggs",
+        "as": "two eggs",
+        "on": [
+         "wp:Breeding/p1/s4"
+        ]
+       },
+       "also": {
+        "label": "Wikidata has:",
+        "stat": {
+         "id": "clutch-wd",
+         "wd": "P7725"
+        }
+       }
+      }
+     ]
+    },
+    {
+     "ruler": {
+      "rows": [
+       {
+        "label": "The female sits on the eggs",
+        "stat": {
+         "id": "incub",
+         "fig": "14–15",
+         "unit": "days",
+         "as": "14 to 15 days",
+         "on": [
+          "wp:Breeding/p1/s4"
+         ]
+        }
+       },
+       {
+        "label": "From hatching to fledging",
+        "other": true,
+        "stat": {
+         "id": "fledge",
+         "fig": "20–28",
+         "unit": "days",
+         "as": "20 to 28 days",
+         "on": [
+          "wp:Breeding/p1/s4"
+         ]
+        }
+       }
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nest1",
+      "say": "The nest is a cup made from the seed fibres of plants and from cobweb. On the outside are bits of leaf, and lichen.",
+      "on": [
+       "wp:Breeding/p1/s2"
+      ]
+     },
+     "more": {
+      "id": "nest1b",
+      "say": "Typically the bird puts it 4 to 6 m or so above the ground, in a fork or on a thin branch that grows level, somewhat in the open. Occasionally the height reaches 10 m.",
+      "on": [
+       "wp:Breeding/p1/s3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "eggs1",
+      "say": "A clutch is two eggs. The female incubates them.",
+      "on": [
+       "wp:Breeding/p1/s4"
+      ]
+     },
+     "more": {
+      "id": "eggs1b",
+      "say": "In Brazil the breeding season lasts from September to February. For other places it has not been worked out.",
+      "on": [
+       "wp:Breeding/p1/s1"
+      ]
+     }
+    },
+    {
+     "card": {
+      "id": "card-nest",
+      "card": "nest"
+     },
+     "label": "On the game card, the nest is:"
+    }
+   ]
+  },
+  {
+   "part": "behaviour",
+   "tiles": [
+    {
+     "line": {
+      "id": "beh1",
+      "say": "Its song is a trill that it repeats, high-pitched and like a cricket’s; its length varies.",
+      "on": [
+       "wp:Vocalization/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "beh2",
+      "say": "The call is a rattle, dry and short.",
+      "on": [
+       "wp:Vocalization/p1/s2"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "range",
+   "map_wikipedia": [
+    {
+     "area": "BOL",
+     "kind": "lives",
+     "rule": "part",
+     "word": {
+      "id": "mapw1",
+      "wpw": "wp:Distribution_and_habitat/p1/s1",
+      "from": "Bolivia"
+     }
+    },
+    {
+     "area": "PRY",
+     "kind": "lives",
+     "rule": "named",
+     "word": {
+      "id": "mapw2",
+      "wpw": "wp:Distribution_and_habitat/p1/s1",
+      "from": "Paraguay"
+     }
+    },
+    {
+     "area": "URY",
+     "kind": "lives",
+     "rule": "named",
+     "word": {
+      "id": "mapw3",
+      "wpw": "wp:Distribution_and_habitat/p1/s1",
+      "from": "Uruguay"
+     }
+    },
+    {
+     "area": "BRA",
+     "kind": "lives",
+     "rule": "part",
+     "word": {
+      "id": "mapw4",
+      "wpw": "wp:Distribution_and_habitat/p1/s1",
+      "from": "Brazil"
+     }
+    },
+    {
+     "area": "ARG",
+     "kind": "lives",
+     "rule": "part",
+     "word": {
+      "id": "mapw5",
+      "wpw": "wp:Distribution_and_habitat/p1/s1",
+      "from": "Argentina"
+     }
+    }
+   ],
+   "which": {
+    "id": "which",
+    "say": "Bolivia, Brazil and Argentina are filled whole, though the sentence names only a part of each: Bolivia from its north-east to its south-central part, the centre and south-east of Brazil, and the north of Argentina. Paraguay and Uruguay are filled whole as well.",
+    "on": [
+     "wp:Distribution_and_habitat/p1/s1"
+    ]
+   },
+   "map_note": {
+    "text": "The map is filled only from one sentence of Wikipedia’s. Paraguay and Uruguay are filled whole: the bird is found in essentially all of both. Bolivia, Brazil and Argentina are filled whole too, though the sentence names only a part of each (the second line below says which), and the map has no areas for such parts. So in those three lands the map shows more land than the lines below tell of.",
+    "of": [
+     "mapw1",
+     "mapw2",
+     "mapw3",
+     "mapw4",
+     "mapw5",
+     "rng1",
+     "rng2"
+    ]
+   },
+   "tiles": [
+    {
+     "line": {
+      "id": "rng1",
+      "say": "Its lands are Uruguay, Paraguay, Brazil, Bolivia and Argentina.",
+      "on": [
+       "wp:lead/p1/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "rng2",
+      "say": "In Paraguay and in Uruguay it is found essentially everywhere. Of Argentina it has the north, of Brazil the centre and the south-east, and of Bolivia a stretch from the north-east to the south-central part.",
+      "on": [
+       "wp:Distribution_and_habitat/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "rng3",
+      "say": "It appears to stay in the same place for the most part. Yet in some parts of Brazil, and in Bolivia next to them, it is migratory.",
+      "on": [
+       "wp:Movement/p1/s1"
+      ]
+     },
+     "more": {
+      "id": "rng3b",
+      "say": "Whether it travels elsewhere, and how, is poorly understood.",
+      "on": [
+       "wp:Movement/p1/s2"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "conservation",
+   "tiles": [
+    {
+     "status": {
+      "id": "status",
+      "wd": "P141"
+     }
+    },
+    {
+     "line": {
+      "id": "con1",
+      "say": "Its range is very large. How many of these birds there are is not known, but their number is believed to be growing.",
+      "on": [
+       "wp:Status/p1/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "con2",
+      "say": "No immediate threat to it has been found.",
+      "on": [
+       "wp:Status/p1/s3"
+      ]
+     },
+     "more": {
+      "id": "con2b",
+      "say": "It is thought to be very common wherever it lives.",
+      "on": [
+       "wp:Status/p1/s4"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "fun",
+   "facts": [
+    {
+     "head": {
+      "id": "ff1",
+      "say": "This hummingbird picks spiders out of webs.",
+      "on": [
+       "wp:Feeding/p1/s3"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff2",
+      "say": "It takes readily to places that people have made, gardens and plantations for example, and its range can be expected to expand.",
+      "on": [
+       "wp:Status/p1/s4"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "names",
+   "tiles": [
+    {
+     "line": {
+      "id": "nam1",
+      "say": "Neither its English name nor its scientific name has been settled.",
+      "on": [
+       "wp:Taxonomy/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam2",
+      "say": "The International Ornithological Committee’s name for it is gilded sapphire, Hylocharis chrysura.",
+      "on": [
+       "wp:Taxonomy/p1/s2"
+      ]
+     },
+     "more": {
+      "id": "nam2b",
+      "say": "Two others say gilded hummingbird and keep that scientific name: the Clements taxonomy, and the American Ornithological Society’s South American Classification Committee.",
+      "on": [
+       "wp:Taxonomy/p1/s3",
+       "wp:Taxonomy/p1/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam3",
+      "say": "A fourth, the handbook of BirdLife International, also says gilded hummingbird, but its scientific name there is Amazilia chrysura.",
+      "on": [
+       "wp:Taxonomy/p1/s4"
+      ]
+     },
+     "more": {
+      "id": "nam3b",
+      "say": "The first three agree on its genus, Hylocharis. The rufous-throated sapphire belongs to it as well.",
+      "on": [
+       "wp:Taxonomy/p1/s5"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam4",
+      "say": "Among the hummingbirds it belongs to the “emeralds”, the tribe Trochilini.",
+      "on": [
+       "wp:lead/p1/s1"
+      ]
+     }
+    }
+   ]
+  }
+ ],
+ "candidates": [
+  {
+   "say": "All four naming systems agree that the species is monotypic.",
+   "on": [
+    "wp:Taxonomy/p1/s6"
+   ],
+   "why": "the word needs explaining to a child, and the grounds explain no such word"
+  },
+  {
+   "say": "A beetle could stand under the word “insects”.",
+   "on": [
+    "wp:Feeding/p1/s3"
+   ],
+   "why": "the pair is one a reader of pictures has held as a stand-in, but its word would be the 28th of Wikipedia’s own on a page that may show 27; the insects are said in a line"
+  },
+  {
+   "say": "The nest’s usual height and its greatest could stand as two figures on a ruler.",
+   "on": [
+    "wp:Breeding/p1/s3"
+   ],
+   "why": "the two would cost ten of Wikipedia’s own words; the page’s 27 go to the bird’s measures, the clutch, the days and the lands, and the heights of the nest are said in a line"
+  },
+  {
+   "say": "The song and the call could stand as a block of Wikipedia’s own words.",
+   "on": [
+    "wp:Vocalization/p1/s1",
+    "wp:Vocalization/p1/s2"
+   ],
+   "why": "a block would take the words that the figures and the lands need; both are told in the page’s own words, and only the call’s one written sound is kept"
+  },
+  {
+   "say": "It belongs to the subfamily Trochilinae.",
+   "on": [
+    "wp:lead/p1/s1"
+   ],
+   "why": "a second Latin name of a group, with nothing told of the group; Its names keeps the emeralds and their tribe"
+  },
+  {
+   "say": "The scientific name of the rufous-throated sapphire is H. sapphirina.",
+   "on": [
+    "wp:Taxonomy/p1/s5"
+   ],
+   "why": "the name of another bird; the line names that bird in English"
+  }
+ ],
+ "not_found": [
+  {
+   "id": "nf-span",
+   "what": "wingspan",
+   "none": "a wingspan.",
+   "looked": "Wikipedia, “Gilded sapphire”, the revision of 17 October 2026: no sentence, list, table or caption gives one. Wikidata, item Q1273179, as it stood on 21 August 2026: no wingspan."
+  }
+ ],
+ "doubts": [
+  "The name: the card calls the bird Gilded Hummingbird; the article stands under the title Gilded sapphire and gives the card’s name as a second one. The page’s head is the card’s, and Its names tells who uses which.",
+  "Whose colours: the article gives the golden green, the rufous chin and the bronze tail for adult males, and says of adult females that they are almost the same. The lead says “a grown male” and “the male’s”, and tells the female in a line of her own.",
+  "The weight: the article’s 4 to 5 g stands on the face. Wikidata’s mass of 0.47 gram is marked there as a birth weight and has a reference of its own: it stands on one ruler under the article’s weight, named as Wikidata’s and as a birth weight. What a birth weight is for a bird (an egg’s, a hatchling’s) the item does not say, and the page says no more than the item.",
+  "Wikidata’s “litter size” of 2 is a whole number with a reference of its own and agrees with the article’s clutch; it stands under the article’s figure. Wikidata’s 14 days on the eggs cite a handbook of the world’s birds that this site links and never copies, and are not shown; the article’s 14 to 15 days are. Wikidata’s range map image has no source and is a file of someone else’s: not used.",
+  "The heights: the article has a span where the bird is most numerous (400 to 800 m), and a second sentence with a lower and an upper height where it is found regularly (200 m, 1,000 m) and a “locally even higher”. The first is the figure; the second is said in a line, with its hedges, since the page’s share of Wikipedia’s own words is used up. The small line under the figure says that it is an elevation; “above the sea” is not in the sentence and is not said.",
+  "“Hawking” is the article’s word for how the insects are caught; the page keeps the word and adds no gloss, since the grounds give none.",
+  "The spiders stand as a fun fact and not under Food, so that nothing is told twice; Food has the nectar and the insects.",
+  "The song and the call are quotations inside the article (it does not say in the sentence from whom). The page tells both in its own words and shows no written sound.",
+  "The map rests on one sentence, the first of the article’s part on distribution. Filled as “lives”, each whole: Bolivia, Brazil and Argentina by the clause “part” (the sentence names the north-east to south-centre of Bolivia, the centre and south-east of Brazil, the north of Argentina: parts that the map’s set does not have), Paraguay and Uruguay by the clause “named” (the sentence has the bird in essentially all of both). The article’s opening names the five lands alone, in one row; the fills cite the fuller sentence, so that the reader of each place sees which part is meant.",
+  "By the ruling of 7 Dec 2026 on a land of which only a part is named that the set lacks, such a land is filled whole and the line under the map says which part the source names; the leave to keep a land plain where the part is small was not used, for none of the three parts is small beside its land. Brazil is filled whole though the set has Brazil’s states: no sentence names a state. Brazil whole is the largest patch of the map, and the bird’s part of it is the centre and the south-east: the line under the map says that the map shows more land there than the lines tell of.",
+  "None of the five lands is one that the set has twice (whole and as its main part): the question of Ecuador, Chile and the United States does not arise here.",
+  "The kind of every fill is “lives”. That the bird stays put is hedged in the article (“appears”, “generally”) and stands in another sentence than the one that names the lands. A sentence gives a breeding season for Brazil and says that none is defined elsewhere: that is no ground to mark Brazil alone as “breeds”.",
+  "Named in other sentences and not drawn as places of their own: “parts of Brazil” and the Bolivia next to them, where the bird is migratory (parts that the set does not have; both lands are filled).",
+  "Food pictures: none. The build holds no picture of nectar, the main food, and none of a spider; the beetle for “insects” was left out for the count of Wikipedia’s words. All three foods are said in lines.",
+  "The card of this bird is of the hummingbirds’ kind: its nest reads “none”, and the page shows that as the card’s, beside the article’s cup of seed fibres and cobweb.",
+  "The status is of the Red List’s edition 2019.3, as Wikidata holds it; the article states the same status in one sentence and names no year. The article’s other sentences on the bird’s standing (a large range, numbers believed to rise, no immediate threat, very common) are told in lines.",
+  "The quotation at the end of the article’s part on status (on man-made habitats and a range that may be expected to expand) is told in the page’s own words as a fun fact; the sentence’s first half (very common) is a line of Conservation. In round 601 a reader doubted a first wording that made the gardens the reason for the wider range (“So …”) and said “is expected” for the quotation’s “can be”; the line now joins the two halves with a plain “and” and keeps the “can be”.",
+  "Wikipedia’s own words: the page may show 27. It shows six figures as written (22 words) and five names in the map’s legend (5 words)."
+ ],
+ "status_read": [
+  {
+   "on": "wp:Status/p1/s1",
+   "why": "the same status as Wikidata’s (least concern); the sentence names no year"
+  }
+ ]
+}

@@ -1,0 +1,911 @@
+{
+ "bird": "Psittacula krameri",
+ "slug": "rose-ringed-parakeet",
+ "name": "Rose-Ringed Parakeet",
+ "sources": {
+  "wikipedia": "Rose-ringed_parakeet",
+  "wikidata": "Q208060"
+ },
+ "why": [
+  "The article’s opening says what the bird is known for today: a pet parrot whose escaped birds live wild in cities far from its two homes, as far north as northern Europe. So the lead is the pet that went wild, with the bird’s length on a ruler; the page has no picture, because the packet names no figure of the book.",
+  "The book is one of the birds of Sri Lanka, written in 1880, before the bird had settled in Europe: the page uses it for the island, for the nest and the eggs, for old names and for the measures of a male in the book’s own inches. The map shows the wild range only, from the book’s words and one sentence; the lands people carried the bird to are told in lines and named under the map."
+ ],
+ "parts": [
+  {
+   "part": "lead",
+   "title": "The pet parrot that went wild",
+   "tiles": [
+    {
+     "line": {
+      "id": "lead1",
+      "say": "A popular pet: birds that escaped have settled in a number of cities round the world, in the north and west of Europe too.",
+      "on": [
+       "wp:lead/p3/s2"
+      ]
+     },
+     "more": {
+      "id": "lead1b",
+      "say": "Today no other parrot breeds so far north. Fitted for cold winters at the foot of the Himalaya, it stands a European winter with ease.",
+      "on": [
+       "wp:Distribution/p2/s2",
+       "wp:Europe/p1/s1"
+      ]
+     },
+     "big": true
+    },
+    {
+     "ruler": {
+      "rows": [
+       {
+        "label": "Its length, tail and all",
+        "stat": {
+         "id": "len",
+         "fig": "37–43",
+         "unit": "cm",
+         "as": "37–43 cm",
+         "on": [
+          "wp:Description/p1/s1"
+         ]
+        }
+       }
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "lead2",
+      "say": "Its wild range is in two separate pieces: the Indian subcontinent, and the tropical north of Africa. In many other places it lives because birds bred for the trade in exotic pets escaped and founded populations.",
+      "on": [
+       "wp:lead/p1/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "lead3",
+      "say": "Few parrots have coped so well with land that people have changed: this one has come through the growth of towns and the felling of forests.",
+      "on": [
+       "wp:lead/p3/s1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "size",
+   "title": "Size and look",
+   "tiles": [
+    {
+     "ruler": {
+      "rows": [
+       {
+        "label": "Whole length",
+        "of": "len"
+       },
+       {
+        "label": "Tail, Asian birds",
+        "stat": {
+         "id": "tail-as",
+         "fig": "16–29",
+         "unit": "cm",
+         "as": "16 to 29 cm",
+         "on": [
+          "wp:Description/p1/s2"
+         ]
+        }
+       },
+       {
+        "label": "Tail, African birds",
+        "other": true,
+        "stat": {
+         "id": "tail-af",
+         "fig": "17–27",
+         "unit": "cm",
+         "as": "17 to 27 cm",
+         "on": [
+          "wp:Description/p1/s2"
+         ]
+        }
+       },
+       {
+        "label": "Its wings, spread",
+        "kind": "span",
+        "stat": {
+         "id": "span",
+         "wd": "P2050"
+        }
+       }
+      ],
+      "note": "The tail is a large part of the whole length, and a male’s is longer than a female’s. The spread of the wings is Wikidata’s figure."
+     }
+    },
+    {
+     "ruler": {
+      "rows": [
+       {
+        "label": "Weight, Asian birds",
+        "stat": {
+         "id": "w-as",
+         "fig": "104–143",
+         "unit": "g",
+         "as": "104–143 g",
+         "on": [
+          "wp:Description/p1/s3"
+         ]
+        }
+       },
+       {
+        "label": "Weight, African birds",
+        "other": true,
+        "stat": {
+         "id": "w-af",
+         "fig": "51–93",
+         "unit": "g",
+         "as": "51–93 g",
+         "on": [
+          "wp:Description/p1/s3"
+         ]
+        }
+       }
+      ],
+      "note": "An Asian bird rarely weighs as much as 174 g."
+     }
+    },
+    {
+     "line": {
+      "id": "look1",
+      "say": "Wild birds of both sexes are green; the beak is red and the tail blue. Only the grown male wears the neck ring, pink and black; females and young birds show none, or a shadow of one in pale to dark grey.",
+      "on": [
+       "wp:Description/p1/s5",
+       "wp:Description/p1/s4"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "size-book",
+      "say": "An 1880 book on the birds of Sri Lanka measured grown males, in inches:",
+      "on": [
+       "size7"
+      ]
+     },
+     "more": {
+      "id": "size-book-q",
+      "quote": "size7",
+      "from": "Length to front of cere",
+      "to": "13·5 to 16·1 inches"
+     }
+    }
+   ]
+  },
+  {
+   "part": "habitat",
+   "tiles": [
+    {
+     "line": {
+      "id": "hab1",
+      "say": "An 1880 book on the birds of Sri Lanka has it on plains with open timber, in scrub near coconut plantations and in low jungle by the sea: wherever wild berries and fruit abound.",
+      "on": [
+       "food1"
+      ]
+     },
+     "more": {
+      "id": "hab1b",
+      "say": "It gathers in flocks to roost among the coconut trees, the book says, often in the middle of a village and, as at Trincomalee, even of a town.",
+      "on": [
+       "habits1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "hab2",
+      "say": "The cities where it has escaped or been set free give it few predators, and the gardens of the suburbs and their bird feeders supply the berries, fruit, nuts and seeds it prefers.",
+      "on": [
+       "wp:Feral_birds/p1/s1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "food",
+   "tiles": [
+    {
+     "tiles": [
+      {
+       "icon": "delapouite/raspberry",
+       "word": {
+        "id": "eat1",
+        "wpw": "wp:Diet/p1/s1",
+        "from": "berries"
+       }
+      },
+      {
+       "icon": "lorc/wheat",
+       "word": {
+        "id": "eat2",
+        "wpw": "wp:Diet/p1/s1",
+        "from": "seeds"
+       }
+      },
+      {
+       "icon": "delapouite/grain",
+       "word": {
+        "id": "eat3",
+        "wpw": "wp:Diet/p1/s1",
+        "from": "grains"
+       }
+      }
+     ]
+    },
+    {
+     "line": {
+      "id": "food1",
+      "say": "Wild birds usually eat fruit and berries, seeds, grains and nuts, buds, nectar and vegetables, and insects as well.",
+      "on": [
+       "wp:Diet/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "food2",
+      "say": "Wild flocks will also go several miles to feed in farm fields and orchards, where the damage they do is extensive.",
+      "on": [
+       "wp:Diet/p1/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "food3",
+      "say": "In India it feeds on cereal grains, and in winter on pigeon peas too. In Egypt it eats mulberries in spring and dates in summer, and feeds in fields of sunflowers and corn.",
+      "on": [
+       "wp:Diet/p2/s1",
+       "wp:Diet/p2/s2"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "nesting",
+   "tiles": [
+    {
+     "figs": [
+      {
+       "kicker": "Eggs in a clutch",
+       "stat": {
+        "id": "clutch",
+        "word": "nest2",
+        "from": "four or five",
+        "to": "four or five"
+       },
+       "whose": "The words of an 1880 book."
+      },
+      {
+       "kicker": "Days on the eggs",
+       "stat": {
+        "id": "incub",
+        "wd": "P7770"
+       },
+       "whose": "Wikidata’s figure."
+      }
+     ]
+    },
+    {
+     "line": {
+      "id": "nest1",
+      "say": "An 1880 book has it nest in holes in trees, often high above the ground, in March and April; the eggs lie on the dead wood at the bottom of the hole.",
+      "on": [
+       "nest2",
+       "nest3"
+      ]
+     },
+     "more": {
+      "id": "nest1b",
+      "say": "The book tells of a hen that sat so close that she had to be pushed off the nest by hand; even then she stayed in the hole, though it had three entrances.",
+      "on": [
+       "nest3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "eggs1",
+      "say": "The eggs are white and without gloss, broad ovals in shape. The 1880 book gives their average size, after Mr. Hume, as:",
+      "on": [
+       "size6"
+      ]
+     },
+     "more": {
+      "id": "eggs-book-q",
+      "quote": "size6",
+      "from": "1·2 by 0·95 inch",
+      "to": "1·2 by 0·95 inch"
+     }
+    },
+    {
+     "line": {
+      "id": "nest2",
+      "say": "In north-western India pairs form from September to December. In that cold season they pick and defend nest sites, and so avoid competing for them with other birds. From April to June the parents look after the young.",
+      "on": [
+       "wp:Reproduction/p1/s1",
+       "wp:Reproduction/p1/s3",
+       "wp:Reproduction/p1/s5"
+      ]
+     }
+    },
+    {
+     "card": {
+      "id": "card-nest",
+      "card": "nest"
+     },
+     "label": "On the game card, the nest is:"
+    }
+   ]
+  },
+  {
+   "part": "behaviour",
+   "tiles": [
+    {
+     "line": {
+      "id": "beh1",
+      "say": "A noisy bird: nobody could mistake its squawking call. It does not migrate.",
+      "on": [
+       "wp:Description/p1/s6",
+       "wp:Description/p1/s7"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "beh2",
+      "say": "Males and females alike can mimic human speech. The bird first listens to what is around it, then imitates the speaker’s voice.",
+      "on": [
+       "wp:Mimicry/p1/s1",
+       "wp:Mimicry/p1/s2"
+      ]
+     },
+     "more": {
+      "id": "beh2b",
+      "say": "Beside other talking parrots its speech is extremely clear. An 1880 book already said that it learns to talk well.",
+      "on": [
+       "wp:Mimicry/p1/s5",
+       "habits6"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "beh3",
+      "say": "The writer of an 1880 book often wondered at the skill of the flocks: they twist between the trunks of a palmyra grove with the speed of an arrow and strike none. Yet sometimes, he adds, they have flown against the walls of houses and been killed.",
+      "on": [
+       "habits3"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "range",
+   "map": {
+    "fills": [
+     {
+      "area": "LKA",
+      "kind": "lives",
+      "word": {
+       "id": "map1",
+       "word": "range3",
+       "from": "an inhabitant of all the dry low-country parts of Ceylon",
+       "to": "an inhabitant of all the dry low-country parts of Ceylon"
+      }
+     },
+     {
+      "area": "su-INX",
+      "kind": "lives",
+      "word": {
+       "id": "map2",
+       "word": "range7",
+       "from": "common throughout all India",
+       "to": "common throughout all India"
+      }
+     },
+     {
+      "area": "MMR",
+      "kind": "lives",
+      "word": {
+       "id": "map3",
+       "word": "range12",
+       "from": "In Burmah it is likewise common",
+       "to": "In Burmah it is likewise common"
+      }
+     }
+    ],
+    "not_drawn": [
+     {
+      "word": {
+       "id": "nd4",
+       "word": "range13",
+       "from": "introduced into the Andaman Islands",
+       "to": "now entirely disappeared"
+      },
+      "why": "people brought the bird there, the book says, and it is gone again: no place where it lives"
+     },
+     {
+      "word": {
+       "id": "nd1",
+       "word": "range11",
+       "from": "North-eastern Africa",
+       "to": "North-eastern Africa"
+      },
+      "why": "a part of a continent, told by a direction; the book names no land in it"
+     },
+     {
+      "word": {
+       "id": "nd3",
+       "word": "range11",
+       "from": "Senegambia",
+       "to": "Senegambia"
+      },
+      "why": "the book says only, in one line, that the bird is also found there"
+     },
+     {
+      "word": {
+       "id": "nd2",
+       "word": "range12",
+       "from": "extends down the peninsula to the latitude of Penang",
+       "to": "extends down the peninsula to the latitude of Penang"
+      },
+      "why": "a limit: the book says how far down the peninsula the bird extends"
+     }
+    ]
+   },
+   "which": {
+    "id": "which",
+    "say": "Sri Lanka is filled whole, though the book speaks of the island’s dry low country; India is drawn as its main part for “all India”, and Myanmar is filled for “Burmah”. Not drawn: the Andaman Islands, where the book says the bird was introduced and has disappeared again; North-eastern Africa and Senegambia, which the book adds in a single line; and the peninsula down to the latitude of Penang, an end of the range. No fill rests on the book’s Sindh, named there on Mr. Hume’s word.",
+    "on": [
+     "range3",
+     "range7",
+     "range12",
+     "range13",
+     "range11",
+     "range10"
+    ]
+   },
+   "map_wikipedia": [
+    {
+     "area": "PAK",
+     "kind": "lives",
+     "rule": "end",
+     "word": {
+      "id": "mapw1",
+      "wpw": "wp:Distribution/p1/s1",
+      "from": "Pakistan"
+     }
+    }
+   ],
+   "map_note": {
+    "text": "The map shows the wild range only. Sri Lanka, India’s main part and Myanmar are filled from a book of 1880; Pakistan, marked “Wikipedia”, as the western end of the Asian range. The Andaman Islands are not filled: the book says the bird was introduced there and has disappeared again. Africa is not drawn: the article gives only a belt across the continent and names no land in it, and the book adds only “North-eastern Africa and Senegambia”, in one line. The Indian subcontinent, named whole in the first line below, is filled only in the lands a source names. Egypt, named on this page only for what the bird eats there, is not filled. No land that people carried the bird to is filled: Europe with the six lands named below, Japan, the Middle East, South Africa and the United States.",
+    "of": [
+     "map1",
+     "map2",
+     "map3",
+     "nd4",
+     "nd1",
+     "nd3",
+     "nd2",
+     "mapw1",
+     "rng1",
+     "rng2",
+     "rng3",
+     "eu",
+     "food3"
+    ]
+   },
+   "tiles": [
+    {
+     "line": {
+      "id": "rng1",
+      "say": "In Africa it lives in a narrow belt right across the continent, between roughly 4° and 17° north. In Asia it lives on the Indian subcontinent and in Sri Lanka, from the Indus valley of Pakistan in the west to the Irrawaddy valley of Myanmar in the east.",
+      "on": [
+       "wp:Distribution/p1/s1"
+      ]
+     },
+     "more": {
+      "id": "rng2",
+      "say": "An 1880 book on the birds of Sri Lanka calls it very abundant in the dry low country of the island, common throughout all India and in Burmah, and found also in North-eastern Africa and Senegambia.",
+      "on": [
+       "range3",
+       "range7",
+       "range12",
+       "range11"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "rng3",
+      "say": "People carried it much further. Late in the 20th century it began to colonise many other countries, from birds that escaped from captivity or were released on purpose. On a large scale it has settled in the UK, the Netherlands, Belgium, France, Germany and Italy; birds gone wild are also established in Japan, the Middle East, South Africa and the U.S.",
+      "on": [
+       "wp:Distribution/p2/s1",
+       "wp:Distribution/p2/s3",
+       "wp:Feral_birds/p2/s1"
+      ]
+     }
+    },
+    {
+     "figs": [
+      {
+       "kicker": "Counted in Europe, 2015",
+       "stat": {
+        "id": "eu",
+        "fig": "85,220",
+        "unit": "birds",
+        "as": "85,220 rose-ringed parakeets",
+        "on": [
+         "wp:Europe/p2/s1"
+        ]
+       },
+       "whose": "Found in 10 countries of Europe."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "part": "conservation",
+   "tiles": [
+    {
+     "status": {
+      "id": "status",
+      "wd": "P141"
+     }
+    },
+    {
+     "line": {
+      "id": "con1",
+      "say": "Its numbers seem to be going up. But in some parts of the range where it is native there are fewer of them, since it is popular as a pet and unpopular with farmers.",
+      "on": [
+       "wp:lead/p2/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "con3",
+      "say": "In a park in Seville the parakeets grew 20-fold and the greater noctule, Europe’s largest bat, declined sharply: the parakeets attacked the bats at tree holes, often killing them, and took over most of the holes the bats had used.",
+      "on": [
+       "wp:Aggression_toward_other_animals/p1/s1",
+       "wp:Aggression_toward_other_animals/p1/s2",
+       "wp:Aggression_toward_other_animals/p1/s3",
+       "wp:Europe/p3/s1"
+      ]
+     },
+     "more": {
+      "id": "con3b",
+      "say": "Within 14 years the bats came to occupy 81% fewer tree holes.",
+      "on": [
+       "wp:Aggression_toward_other_animals/p1/s4"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "fun",
+   "facts": [
+    {
+     "head": {
+      "id": "ff1",
+      "say": "Brussels is estimated to have up to 5,000 pairs. They go back to a population that the owner of an attraction park and zoo by the Atomium set free in 1974, wishing for a more colourful Brussels.",
+      "on": [
+       "wp:Belgium,_the_Netherlands,_and_Luxembourg/p1/s3",
+       "wp:Belgium,_the_Netherlands,_and_Luxembourg/p1/s2"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff2",
+      "say": "An 1880 book noted that caged birds in England always grew noisy at about 5 or 6 o’clock, even on long summer evenings: exactly the time when they go to roost in their home country.",
+      "on": [
+       "voice2"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff3",
+      "say": "Keeping it as a pet is an old story: the Greeks of ancient times kept the subspecies from India, the Romans the one from Africa.",
+      "on": [
+       "wp:Aviculture/p1/s1",
+       "wp:Aviculture/p1/s2"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "names",
+   "tiles": [
+    {
+     "line": {
+      "id": "nam1",
+      "say": "Other names: ring-necked parakeet and, in everyday talk, Indian ringneck.",
+      "on": [
+       "wp:lead/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam2",
+      "say": "Psittacula comes from psittacus, Latin for parrot, in a form that means a small one. Krameri honours Wilhelm Heinrich Kramer, a German naturalist.",
+      "on": [
+       "wp:Etymology/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam3",
+      "say": "An 1880 book heads its account “Palæornis torquatus” and lists other names: Buffon’s “La Perruche à collier rose”, the “Rose-collared Parrakeet”, “Mango Parrot” in India, and “Small Green Parrot” among Europeans in Ceylon.",
+      "on": [
+       "H:s",
+       "name8"
+      ]
+     },
+     "more": {
+      "id": "nam3b",
+      "say": "In Sinhalese the book gives Rana girawa; it also names a part of the island the Girawa Pattu, or “Province of Parrots”.",
+      "on": [
+       "name10",
+       "range4"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam4",
+      "say": "Four subspecies are recognised, two of Africa and two of Asia. Genetic studies suggest that the African and the Asian birds should probably be treated as two separate species.",
+      "on": [
+       "wp:Taxonomy/p1/s1",
+       "wp:Taxonomy/p1/s2"
+      ]
+     }
+    }
+   ]
+  }
+ ],
+ "status_read": [
+  {
+   "on": "wp:lead/p2/s1",
+   "why": "the same status as Wikidata’s (least concern); the sentence names no year; what it says of the bird’s numbers stands in a line of Conservation"
+  },
+  {
+   "on": "wp:Taxonomy/p3/s2",
+   "why": "no status: the sentence names the IUCN only among the bodies that took up a new genus name"
+  }
+ ],
+ "candidates": [
+  {
+   "say": "The folded wing: African birds 14–16 cm, Asian birds 15–19 cm. Of the two Asian subspecies, borealis has the longer tail.",
+   "on": [
+    "wp:Description/p1/s2"
+   ],
+   "why": "left out for length: the ruler shows the tail beside the whole length"
+  },
+  {
+   "say": "It does not pair for life: the next season a bird often has another partner.",
+   "on": [
+    "wp:Reproduction/p1/s2"
+   ],
+   "why": "cut to keep the page under 60 statements"
+  },
+  {
+   "say": "Winter pea crops give the female what she needs to form her eggs, and the young are out of the nest ahead of the monsoon.",
+   "on": [
+    "wp:Reproduction/p1/s4",
+    "wp:Reproduction/p1/s6",
+    "wp:Reproduction/p2/s2"
+   ],
+   "why": "left out for length; the section’s second paragraph says the first once more in a study’s terms"
+  },
+  {
+   "say": "Feral birds come regularly to gardens and to feeders close to houses.",
+   "on": [
+    "wp:Diet/p1/s3"
+   ],
+   "why": "Habitat already tells of the gardens and feeders, from another sentence"
+  },
+  {
+   "say": "Kept birds take many foods, a little cooked meat among them, and breeders have raised them in many colours: blue, white, yellow and more. Chicks raised by hand grow tame and learn readily.",
+   "on": [
+    "wp:Diet/p3/s1",
+    "wp:Aviculture/p1/s3",
+    "wp:Mimicry/p1/s3",
+    "wp:Mimicry/p1/s4"
+   ],
+   "why": "about cage birds and their keeping, not the bird in the wild"
+  },
+  {
+   "say": "Around London the winter of 2006 saw three roosts, with a figure of about 6,000 birds.",
+   "on": [
+    "wp:Great_Britain/p1/s4"
+   ],
+   "why": "the sentence can be read as 6,000 in each roost or in the three together; a figure that cannot be read one way is not shown"
+  },
+  {
+   "say": "The four biggest urban areas of the Netherlands: an estimate of 20,000 for 2021, twice that of 2010. Cologne: some 3,000 for 2014.",
+   "on": [
+    "wp:Belgium,_the_Netherlands,_and_Luxembourg/p1/s1",
+    "wp:Germany/p1/s1"
+   ],
+   "why": "counts of single towns in single years; the page shows the one count made across Europe, and Brussels as a fun fact"
+  },
+  {
+   "say": "Israel got its first birds as pets from Iran in the 1960s; feral birds appeared in the 1980s, and by 2025 only four kinds of bird were commoner there.",
+   "on": [
+    "wp:Israel/p1/s2",
+    "wp:Israel/p1/s3",
+    "wp:Israel/p1/s4"
+   ],
+   "why": "left out for length; it would add one more land to the line under the map"
+  },
+  {
+   "say": "Japan imported it widely as a pet in the 1960s; escaped and released birds formed groups in several cities, of which some have since died out.",
+   "on": [
+    "wp:Japan/p1/s2",
+    "wp:Japan/p1/s3",
+    "wp:Japan/p1/s5"
+   ],
+   "why": "left out for length; Japan is named in the line on the lands it was carried to"
+  },
+  {
+   "say": "Around New Zealand feral birds have been seen now and then, and are treated there as a serious possible danger to the native parakeets.",
+   "on": [
+    "wp:New_Zealand/p1/s1"
+   ],
+   "why": "left out for length; birds seen only now and then are no place of the map either"
+  },
+  {
+   "say": "The article lists many more places of feral birds: towns of Turkey, of North Africa and of Iran, eight lands of the Middle East, three states of the U.S., a few escaped birds in Australia, towns of Italy, Portugal with Madeira, and one town of Ukraine.",
+   "on": [
+    "wp:Feral_birds/p2/s2",
+    "wp:Feral_birds/p2/s3",
+    "wp:Feral_birds/p2/s4",
+    "wp:Feral_birds/p2/s5",
+    "wp:Italy/p1/s1",
+    "wp:Portugal/p1/s1",
+    "wp:Ukraine/p1/s1"
+   ],
+   "why": "a list of lands and towns is no line for a child; the page names the wider regions (Europe, the Middle East, the U.S.), and no land is filled for birds that people carried there"
+  },
+  {
+   "say": "In Britain some have proposed a cull for the sake of native birds, which conservation bodies do not back for now; falcons and an owl of that country hunt the parakeets.",
+   "on": [
+    "wp:Great_Britain/p1/s9",
+    "wp:Great_Britain/p2/s1"
+   ],
+   "why": "left out for length"
+  },
+  {
+   "say": "Where it has been introduced it may harm native wildlife and people’s economy and well-being.",
+   "on": [
+    "wp:Feral_birds/p4/s1"
+   ],
+   "why": "cut to keep the page under 60 statements; the bats of Seville are the case the page shows"
+  },
+  {
+   "say": "Single reports tell of deadly attacks near nest holes on a small bat in Italy and on black rats in Spain, of one on a red squirrel near Paris, and of bitten bats in the Rhineland.",
+   "on": [
+    "wp:Aggression_toward_other_animals/p1/s6",
+    "wp:Aggression_toward_other_animals/p1/s8",
+    "wp:Aggression_toward_other_animals/p1/s9"
+   ],
+   "why": "single reports; the study in Seville stands for them"
+  },
+  {
+   "say": "The genetic study of 2016 to 2019 proposed a genus of its own, Alexandrinus, for this bird and its nearest relative; some bodies have taken the name up and others have not.",
+   "on": [
+    "wp:Taxonomy/p3/s1",
+    "wp:Taxonomy/p3/s2"
+   ],
+   "why": "left out for length; Its names says that the African and the Asian birds may be two species"
+  },
+  {
+   "say": "The feral birds of Britain, Germany and Spain are held to come from a mixture of the two Asian subspecies, which are thought to be the better fitted for cool climates.",
+   "on": [
+    "wp:Taxonomy/p2/s1",
+    "wp:Taxonomy/p2/s3"
+   ],
+   "why": "left out for length"
+  },
+  {
+   "say": "A Hindu goddess, Meenakshi, is shown with this bird in her hand in a temple at Madurai.",
+   "on": [
+    "wp:Description/p2/s1"
+   ],
+   "why": "a matter of worship and art rather than of the bird; left out for length"
+  },
+  {
+   "say": "The chance that the bird settles in new places may grow as frosts get fewer and towns and people more.",
+   "on": [
+    "wp:Distribution/p2/s5"
+   ],
+   "why": "the sentence points back to a study that the sentences before it do not name; it cannot stand by itself"
+  },
+  {
+   "say": "Wikidata has a “litter size” of 3.5.",
+   "on": [
+    "wd:P7725"
+   ],
+   "why": "no whole number: by its look a mean, and the item does not say so; a page may not show it as a count. The 1880 book’s words stand as the clutch"
+  },
+  {
+   "say": "The 1880 book calls it the tame parakeet most often kept on the island, a great favourite, and very often brought home to England as a pet.",
+   "on": [
+    "habits6"
+   ],
+   "why": "left out for length; the book’s word that it learns to talk well stands in Behaviour"
+  },
+  {
+   "say": "The 1880 book gives more names: “Alexandrine Parrakeet” from Latham, “Ring-necked Parrakeet” among Europeans on the island, and a row of local names from India (Tiya in Bengal, Killi in Tamil and others).",
+   "on": [
+    "name8",
+    "name9"
+   ],
+   "why": "a list of names without their meaning is no line for a child; the first of them is today the English name of another parakeet, which the article names, and would mislead"
+  },
+  {
+   "say": "Within Sri Lanka the 1880 book has it common on the Jaffna peninsula and down the east coast, and rarely seen west of the Girawa Pattu; in India very common in Northern Guzerat, on Mount Aboo and in Sindh.",
+   "on": [
+    "range4",
+    "range10"
+   ],
+   "why": "places inside lands the map fills whole; left out for length"
+  },
+  {
+   "say": "The rest of the book’s measures of the male: bill, wing 6·0 to 6·6, tail 8·2 to 9·8, foot.",
+   "on": [
+    "size7"
+   ],
+   "why": "left out for length; the page quotes the length alone, in the book’s inches"
+  },
+  {
+   "say": "The 1880 book tells that the bird was once brought to the Andaman Islands by a Colonel Tytler and, on Mr. Hume’s word, has entirely disappeared from them again.",
+   "on": [
+    "range13"
+   ],
+   "why": "no line of its own: the line beside the map and the line under it both tell it already, and Range has its four tiles"
+  }
+ ],
+ "not_found": [],
+ "doubts": [
+  "The picture: the packet names no figure of the book, so the page has no hero and opens with its lead and a ruler of one row (the length).",
+  "The map shows the wild range only. Book’s fills (Legge, 1880; all “Lives”): Sri Lanka for the words on the island’s dry low country, filled whole (the set has no part of the island); India’s main part (su-INX) for “common throughout all India”; Myanmar for “In Burmah it is likewise common”. One place from a sentence: Pakistan, clause “end” (the sentence gives the Indus valley there as the western end of the Asian range, and Pakistan joins India on the map).",
+  "Senegambia, between the rulings: only the 1880 book names it, and it lies on another continent than every land the article names for the wild range, which speaks for ruling 2 (not filled). But the article itself has the bird wild right across Africa, so the first build drew what the rule of names gives for a region’s name that holds two lands of the set: Senegal and The Gambia. In round 601 the second reader read Senegal’s fill true and doubted The Gambia’s (the name is a wider region’s, not that land’s own). A doubt is not argued with, and one name is not filled in half: the fill was taken out. The book’s word now stands among the places not drawn and in the line under the map, which is also what ruling 2 gives.",
+  "Africa otherwise: the article gives a thin band from coast to coast, by its latitudes, and names no land in it; the book names “North-eastern Africa”. Neither is drawn: the band and the corner are small beside the continent, and filling Africa whole for them would show far more than the sources say (the part the set does not have, left unfilled; said under the map). So the map has no fill in Africa at all, though the page says the bird lives there: it shows less than the lines say (ruling B).",
+  "Egypt, between the rulings: one sentence of the article says what the bird eats in Egypt by season and that it nests in palm trees there. It does not say whether those birds are wild or feral, and Egypt is not in the belt of latitudes the article gives for Africa. The page does not fill it and says under the map that it is named only for the bird’s food. By the writer’s own knowledge, which no source in hand states, Egypt’s birds are held to be an introduced population; that is not said on the page.",
+  "The Indian subcontinent is named whole by the article and holds lands the book fills; it is not filled as a region and its other lands are not listed one by one (the batch’s rule). So Nepal, Bhutan and Bangladesh stay plain, and the map shows less than the first line of Range says (ruling B).",
+  "Lands people carried the bird to are not filled (the rule on a cut-off population; the article calls them feral, escaped or released): the UK, the Netherlands, Belgium, France, Germany, Italy, and the regions Japan, the Middle East, South Africa and the U.S., all named in a line of Range and under the map. Ruling 1 decided nothing: no land of Europe is filled.",
+  "Mend of the builder, 7 Dec 2026 (India’s main part): the book’s sentence on the Andaman Islands, which the first writing knew only from the notes, is now a proved passage (range13): the bird was introduced there by Col. Tytler and, on Mr. Hume’s word, has entirely disappeared. So the book names a far part of India by itself, and by the rule of names the fill map2 is India’s main part (su-INX), no longer the whole land (IND). The Andaman Islands stand among the places not drawn, with the book’s reason, and in the line beside the map and the line under it. With the main part, the Nicobar Islands and Lakshadweep are left plain as well; the book’s kept passages name neither. The sentence has no line of its own on the page (under candidates).",
+  "Not drawn for the book: the Andaman Islands (people brought the bird there and it is gone again), “North-eastern Africa” (a part of a continent, told by a direction), “Senegambia” (the book says only, in one line, that the bird is also found there) and “extends down the peninsula to the latitude of Penang” (a limit). Sindh has no fill of its own and no entry among the places not drawn: the line beside the map says that no fill rests on it.",
+  "Whose measures: the book’s measures are headed “Adult male”, and its length is taken to the front of the cere, not to the tip of the bill (the writer’s reading of the book). So it is not set beside the article’s 37 to 43 cm as the same measure; it stands in a line in the book’s own inches, not as a figure.",
+  "Clutch: the article gives none. The 1880 book’s “four or five” stands as the figure, in the book’s words. Wikidata’s 3.5 is no whole number and is not shown.",
+  "Days on the eggs: the article gives none; Wikidata’s 23 days (its source: the British Trust for Ornithology) stands as the figure, named as Wikidata’s.",
+  "Wingspan: the article gives none; Wikidata’s 45 centimetres (a reference address of the British Trust for Ornithology) is a row of the ruler, named as Wikidata’s under it. The game card prints the same number; the card’s is not shown.",
+  "Weight: the article gives one span for African birds and one for Asian birds, and a rare upper figure for Asian birds; both spans are rows of one ruler and the rare figure stands in the note under it.",
+  "Breeding months: the book has the nesting time in March and April; the article has pairs forming from September to December in north-western India and the young cared for from April to June. The two are not at odds, and each is told as its source’s.",
+  "Food: the article calls the bird herbivorous and yet lists insects among what wild birds usually eat. The page lists the foods and does not call it a plant-eater.",
+  "The article’s one sentence under the heading Spain speaks of another bird, the monk parakeet, by name. It is not used; Spain is on the page only through Seville, in the line on the bats.",
+  "The bats of Seville: the growth of the parakeets and the fall in tree holes used by the bats are one study’s figures from one park. They are told in a line that names the park, not as figures or rows.",
+  "The count across Europe (2015) is shown as a figure of the unit birds; the sentence counts “rose-ringed parakeets”.",
+  "S3: two sentences of the article speak of a status or name the IUCN: the opening’s (the same status as Wikidata’s, no year) and one on the genus name (no status). Both are named in status_read.",
+  "Food pictures: “berries” under the raspberry, “seeds” under the ear of wheat and “grains” under the grain picture were all read before as fitting; no stand-in, so no line under the pictures.",
+  "Old words: the book’s list of names has “natives of Maunbhoom”; that word for people is not repeated. “Europeans in Ceylon” is told as the book’s.",
+  "Length of the page: 59 statements and about 1,540 words on the face; the line beside the map and the line under it have to name the places and lands left out, which are many for this bird."
+ ]
+}

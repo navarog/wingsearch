@@ -1,0 +1,642 @@
+{
+ "schema": "bird-side/1",
+ "scientific": "Megascops asio",
+ "common": "Eastern Screech-Owl",
+ "card": {
+  "id": 106,
+  "common": "Eastern Screech-Owl",
+  "set": "core",
+  "points": 4.0,
+  "wingspan_cm": 51,
+  "egg_limit": 2.0,
+  "nest": "cavity",
+  "habitats": [
+   "forest"
+  ],
+  "food": {
+   "invertebrate": 1,
+   "rodent": 1
+  },
+  "food_or": true,
+  "food_alt": false,
+  "continents": [
+   "North America"
+  ],
+  "fact_line": "These owls live near humans, but because they're small and nocturnal, they're rarely seen.",
+  "power": "Roll all dice not in birdfeeder. If any are [rodent], cache 1 [rodent] from the supply on this bird.",
+  "color": "brown",
+  "predator": true,
+  "from": "the site’s repository (github.com/navarog/wingsearch), src/assets/data/master.json at commit a9ccdc7 of its master branch (4 Dec 2026, 18:32 UTC)"
+ },
+ "names": [],
+ "headings": [
+  {
+   "id": "s",
+   "volume": "coues1903-2",
+   "leaf": 113,
+   "page": "633",
+   "lines": [
+    [
+     113,
+     8
+    ],
+    [
+     113,
+     9
+    ]
+   ],
+   "parts": [
+    {
+     "leaf": 113,
+     "page": "633",
+     "text_layer": "M. a'sio. (Lat. «.sw, a Idud of horned owl. Fig. 435.) Little Horned Owl. Screech Owl. Mottled Owl. Gray Owl. Red Owl. American Dukelet.",
+     "text": "M. a'sio. (Lat. asio, a kind of horned owl. Fig. 435.) Little Horned Owl. Screech Owl. Mottled Owl. Gray Owl. Red Owl. American Dukelet.",
+     "differences": [
+      {
+       "text_layer": "«.sw,",
+       "scan": "asio,"
+      },
+      {
+       "text_layer": "Idud",
+       "scan": "kind"
+      }
+     ]
+    }
+   ],
+   "level": "species",
+   "speaks_of": "M. asio, of the genus Megascops, “Little Horned Owl”, “Screech Owl”, “Mottled Owl”, “Gray Owl”, “Red Owl”, “American Dukelet”: the card's bird",
+   "scan": "https://archive.org/details/keytonorthameric02coue/page/n112/mode/1up",
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 2 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  }
+ ],
+ "items": [
+  {
+   "id": "habitat1",
+   "kind": "quotation",
+   "volume": "coues1903-2",
+   "leaf": 113,
+   "page": "633",
+   "lines": [
+    [
+     113,
+     30
+    ],
+    [
+     113,
+     32
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 113,
+     "page": "633",
+     "text_layer": "From this stage the \" mottled owl \" passes by insensible degrees, through wood-brown, hazel-brown, and tawny into the \"red owl.\"",
+     "text": "From this stage the “mottled owl” passes by insensible degrees, through wood-brown, hazel-brown, and tawny into the “red owl.”",
+     "differences": [
+      {
+       "text_layer": "\" mottled owl \"",
+       "scan": "“mottled owl”"
+      },
+      {
+       "text_layer": "\"red owl.\"",
+       "scan": "“red owl.”"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric02coue/page/n112/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric02coue/page/n112/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 2 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "food1",
+   "kind": "quotation",
+   "volume": "coues1903-2",
+   "leaf": 113,
+   "page": "633",
+   "lines": [
+    [
+     113,
+     42
+    ],
+    [
+     113,
+     50
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 113,
+     "page": "633",
+     "text_layer": "Eastern U. S. and Canada (except the range of M. a. floridamis), W. to the Great Plains, on confines of its range sliaiiing into the several varieties noted beyond; resident, and on the whole the most abundant Owl, breeding about buildings as well as in hfdlow trees or stumps, and feedinir on small tiuadrupeds, as mice and shrews, insects and less frequently small birds and reptiles; nt'st a slight accuuuilation of rubbish in tlie hollow .selected for a residence, which is often a Woodpecker's hole; eggs ordinarily 5 or (J, but fmiu 4 to 7, 8, or 9, white, subspherical, 1.30 to 1.40 X 1-15 to 1.20, laid from the latter half of March to early in May, according to latitude.",
+     "text": "Eastern U. S. and Canada (except the range of M. a. floridanus), W. to the Great Plains, on confines of its range shading into the several varieties noted beyond; resident, and on the whole the most abundant Owl, breeding about buildings as well as in hollow trees or stumps, and feeding on small quadrupeds, as mice and shrews, insects and less frequently small birds and reptiles; nest a slight accumulation of rubbish in the hollow selected for a residence, which is often a Woodpecker’s hole; eggs ordinarily 5 or 6, but from 4 to 7, 8, or 9, white, subspherical, 1.30 to 1.40 × 1.15 to 1.20, laid from the latter half of March to early in May, according to latitude.",
+     "differences": [
+      {
+       "text_layer": "floridamis",
+       "scan": "floridanus"
+      },
+      {
+       "text_layer": "sliaiiing",
+       "scan": "shading"
+      },
+      {
+       "text_layer": "hfdlow",
+       "scan": "hollow"
+      },
+      {
+       "text_layer": "feedinir",
+       "scan": "feeding"
+      },
+      {
+       "text_layer": "tiuadrupeds",
+       "scan": "quadrupeds"
+      },
+      {
+       "text_layer": "nt'st",
+       "scan": "nest"
+      },
+      {
+       "text_layer": "accuuuilation",
+       "scan": "accumulation"
+      },
+      {
+       "text_layer": "tlie hollow",
+       "scan": "the hollow"
+      },
+      {
+       "text_layer": ".selected",
+       "scan": "selected"
+      },
+      {
+       "text_layer": "5 or (J,",
+       "scan": "5 or 6,"
+      },
+      {
+       "text_layer": "fmiu",
+       "scan": "from"
+      },
+      {
+       "text_layer": "1.40 X 1-15",
+       "scan": "1.40 × 1.15"
+      },
+      {
+       "text_layer": "Woodpecker's",
+       "scan": "Woodpecker’s"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric02coue/page/n112/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric02coue/page/n112/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 13 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "habits2",
+   "kind": "quotation",
+   "volume": "coues1903-2",
+   "leaf": 114,
+   "page": "634",
+   "lines": [
+    [
+     114,
+     2
+    ],
+    [
+     114,
+     2
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 114,
+     "page": "634",
+     "text_layer": "It is easily tamed, and makes an amusing pet.",
+     "text": "It is easily tamed, and makes an amusing pet.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric02coue/page/n113/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric02coue/page/n113/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "size2",
+   "kind": "quotation",
+   "volume": "coues1903-2",
+   "leaf": 113,
+   "page": "633",
+   "lines": [
+    [
+     113,
+     9
+    ],
+    [
+     113,
+     10
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 113,
+     "page": "633",
+     "text_layer": "Of medium size in the genus, i?: Length 8.00-10.00; extent about 22.00",
+     "text": "Of medium size in the genus. ♂ ♀: Length 8.00–10.00; extent about 22.00",
+     "differences": [
+      {
+       "text_layer": "genus, i?:",
+       "scan": "genus. ♂ ♀:"
+      },
+      {
+       "text_layer": "8.00-10.00",
+       "scan": "8.00–10.00"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric02coue/page/n112/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric02coue/page/n112/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": true
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 2 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "look1",
+   "kind": "quotation",
+   "volume": "coues1903-2",
+   "leaf": 113,
+   "page": "633",
+   "lines": [
+    [
+     113,
+     11
+    ],
+    [
+     113,
+     12
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 113,
+     "page": "633",
+     "text_layer": "Gray ornormal phase, inluh $ 9: Upper parts brownish-gray in minutely dappled pattern of lighter and darker shades",
+     "text": "Gray or normal phase, adult ♂ ♀: Upper parts brownish-gray in minutely dappled pattern of lighter and darker shades",
+     "differences": [
+      {
+       "text_layer": "ornormal",
+       "scan": "or normal"
+      },
+      {
+       "text_layer": "inluh $ 9:",
+       "scan": "adult ♂ ♀:"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric02coue/page/n112/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric02coue/page/n112/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": true
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 2 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "look2",
+   "kind": "quotation",
+   "volume": "coues1903-2",
+   "leaf": 113,
+   "page": "633",
+   "lines": [
+    [
+     113,
+     32
+    ],
+    [
+     113,
+     34
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 113,
+     "page": "633",
+     "text_layer": "Red or erythrismal phase: Bright rust-red, sometimes even bronzed",
+     "text": "Red or erythrismal phase: Bright rust-red, sometimes even bronzed",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric02coue/page/n112/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric02coue/page/n112/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": true
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "nest2",
+   "kind": "quotation",
+   "volume": "coues1903-2",
+   "leaf": 113,
+   "page": "633",
+   "lines": [
+    [
+     113,
+     42
+    ],
+    [
+     113,
+     42
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 113,
+     "page": "633",
+     "text_layer": "Nestlings are covered with white down.",
+     "text": "Nestlings are covered with white down.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric02coue/page/n112/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric02coue/page/n112/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "voice2",
+   "kind": "quotation",
+   "volume": "coues1903-2",
+   "leaf": 113,
+   "page": "633",
+   "lines": [
+    [
+     113,
+     50
+    ],
+    [
+     113,
+     51
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 113,
+     "page": "633",
+     "text_layer": "This interesting little Owl, of the quaint and curious cries, so persistent in utterini^ its doleful ditty, is the best known and most familiar of its uncanny tribe",
+     "text": "This interesting little Owl, of the quaint and curious cries, so persistent in uttering its doleful ditty, is the best known and most familiar of its uncanny tribe",
+     "differences": [
+      {
+       "text_layer": "utterini^",
+       "scan": "uttering"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric02coue/page/n112/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric02coue/page/n112/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": true
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "habits3",
+   "kind": "quotation",
+   "volume": "coues1903-2",
+   "leaf": 114,
+   "page": "634",
+   "lines": [
+    [
+     114,
+     1
+    ],
+    [
+     114,
+     2
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 114,
+     "page": "634",
+     "text_layer": "can see quite well by day, but seldom flies abroad except at night.",
+     "text": "can see quite well by day, but seldom flies abroad except at night.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric02coue/page/n113/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric02coue/page/n113/mode/1up"
+   ],
+   "cut": {
+    "start": true,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "cap435",
+   "kind": "quotation",
+   "volume": "coues1903-2",
+   "leaf": 113,
+   "page": "633",
+   "lines": [
+    [
+     113,
+     52
+    ],
+    [
+     113,
+     52
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 113,
+     "page": "633",
+     "text_layer": "Fig. Voi^. — Screech Owl, Gray Plumage.",
+     "text": "Fig. 435. — Screech Owl, Gray Plumage.",
+     "differences": [
+      {
+       "text_layer": "Fig. Voi^. — Screech Owl, Gray Plumage.",
+       "scan": "Fig. 435. — Screech Owl, Gray Plumage."
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric02coue/page/n112/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric02coue/page/n112/mode/1up"
+   ],
+   "role": "caption",
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  }
+ ],
+ "page": {
+  "new_layout": {
+   "all": {
+    "items": [
+     "habitat1",
+     "food1",
+     "habits2",
+     "size2",
+     "look1",
+     "look2",
+     "nest2",
+     "voice2",
+     "habits3",
+     "cap435"
+    ]
+   }
+  }
+ },
+ "left_out": [],
+ "dropped": [
+  {
+   "item": "size1",
+   "leaf": 113,
+   "parts": [
+    [
+     "Of medium size",
+     "the crown."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "voice1",
+   "leaf": 113,
+   "parts": [
+    [
+     "This interesting little",
+     "group Fig."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "habits1",
+   "leaf": 114,
+   "parts": [
+    [
+     "634 SYSTEMATIC SYNOPSIS.",
+     "at night."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "name1",
+   "leaf": 113,
+   "parts": [
+    [
+     "Mottled Owl. Gray Owl.",
+     "American Dukelet."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  }
+ ],
+ "uses": [
+  "habitat1",
+  "food1",
+  "habits2",
+  "size2",
+  "look1",
+  "look2",
+  "nest2",
+  "voice2",
+  "habits3",
+  "cap435"
+ ]
+}

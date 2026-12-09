@@ -1,0 +1,26 @@
+{
+ "bird": "Crax rubra",
+ "files": {
+  "sections/wikipedia/Great_curassow.html": {
+   "url": "https://en.wikipedia.org/wiki/Great_curassow",
+   "fetched": "2026-12-07T12:51:14Z",
+   "bytes": 170867,
+   "sha256": "c1c97dd761b15e14625c4c330c9d8edd49d27c9cb40b8e9d8114b70f4aab1518",
+   "licence": "CC BY-SA 4.0"
+  },
+  "sections/wikidata/Q572638.json": {
+   "url": "https://www.wikidata.org/wiki/Special:EntityData/Q572638.json",
+   "fetched": "2026-12-05T05:31:46Z",
+   "bytes": 130761,
+   "sha256": "d780fca5c7753a7e0e091a529258e3660b35359a8b6a2990b3482162d2ad0b13",
+   "licence": "CC0 1.0"
+  },
+  "sections/wikidata/Q572638.html": {
+   "url": "https://www.wikidata.org/wiki/Q572638",
+   "fetched": "2026-12-07T12:51:50Z",
+   "bytes": 479987,
+   "sha256": "0269600ff5d7ddaf8316500d18042930ce64bac2568cf880abe6b914b4807b10",
+   "licence": "CC0 1.0"
+  }
+ }
+}

@@ -1,0 +1,26 @@
+{
+ "bird": "Pelargopsis capensis",
+ "files": {
+  "sections/wikipedia/Stork-billed_kingfisher.html": {
+   "url": "https://en.wikipedia.org/wiki/Stork-billed_kingfisher",
+   "fetched": "2026-12-07T12:47:19Z",
+   "bytes": 204769,
+   "sha256": "852d4ee7c4d24570b07c932fcde3675add184b6d52a21d0bd89ec215f5de2d7a",
+   "licence": "CC BY-SA 4.0"
+  },
+  "sections/wikidata/Q862819.json": {
+   "url": "https://www.wikidata.org/wiki/Special:EntityData/Q862819.json",
+   "fetched": "2026-12-05T05:28:26Z",
+   "bytes": 127795,
+   "sha256": "0d5312242c9845346053f80645372f76eaef7ca60e34ad98dfd524d5c996c18a",
+   "licence": "CC0 1.0"
+  },
+  "sections/wikidata/Q862819.html": {
+   "url": "https://www.wikidata.org/wiki/Q862819",
+   "fetched": "2026-12-07T12:47:45Z",
+   "bytes": 439146,
+   "sha256": "499835d708345a09aaca7c969e79c333524655eb89c0bbc9fe76688fb67eb60d",
+   "licence": "CC0 1.0"
+  }
+ }
+}

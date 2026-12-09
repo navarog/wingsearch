@@ -1,0 +1,825 @@
+{
+ "bird": "Merops orientalis",
+ "slug": "green-bee-eater",
+ "name": "Green Bee-Eater",
+ "sources": {
+  "wikipedia": "Asian_green_bee-eater",
+  "wikidata": "Q420840"
+ },
+ "why": [
+  "The bird’s name says what it is known for: it takes bees and other insects on the wing and beats the sting out before it swallows. So the lead is the bee catcher, with the bird’s length and its long tail feathers on one ruler and its green plumage beside them; the page has no picture, because the packet names no figure of the book.",
+  "The book is one of the birds of Sri Lanka, and its bird reached into Africa, where the article today counts another species. The page tells the book’s habits as the book’s, gives its measures in its own inches, fills the map from the book only where the article has today’s bird too, and says under the map what the book names in Africa."
+ ],
+ "parts": [
+  {
+   "part": "lead",
+   "title": "The bee catcher",
+   "tiles": [
+    {
+     "line": {
+      "id": "lead1",
+      "say": "Like the other bee-eaters of its genus it eats mostly insects, and bees, wasps and ants above all. It darts out from an open perch and catches them in the air.",
+      "on": [
+       "wp:Behaviour_and_ecology/p1/s1"
+      ]
+     },
+     "more": {
+      "id": "lead1b",
+      "say": "Before it swallows its catch, a bee-eater beats it on the perch again and again: that takes out the sting and breaks the hard outer shell.",
+      "on": [
+       "wp:Behaviour_and_ecology/p1/s2"
+      ]
+     },
+     "big": true
+    },
+    {
+     "ruler": {
+      "rows": [
+       {
+        "label": "Length, long tail feathers left out",
+        "stat": {
+         "id": "len",
+         "fig": "16–18",
+         "unit": "cm",
+         "as": "16–18 centimetres",
+         "on": [
+          "wp:Description/p1/s2"
+         ]
+        }
+       },
+       {
+        "label": "The long tail feathers add",
+        "other": true,
+        "stat": {
+         "id": "tail",
+         "fig": "7",
+         "unit": "cm",
+         "as": "7 cm",
+         "on": [
+          "wp:Description/p1/s2"
+         ]
+        }
+       }
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "look1",
+      "say": "Its whole plumage is bright green. A blue tinge shows above all on chin and throat, a golden-rufous one on the upper back and the crown.",
+      "on": [
+       "wp:Description/p1/s3"
+      ]
+     },
+     "more": {
+      "id": "look1b",
+      "say": "A thin black stripe runs in front of the eye and on behind it. Below the throat, where the breast begins, lies a slender black crescent.",
+      "on": [
+       "wp:Description/p1/s5"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "lead2",
+      "say": "Wherever it lives it is a familiar bird: abundant, and fairly tame.",
+      "on": [
+       "wp:Distribution_and_habitat/p1/s1"
+      ]
+     },
+     "more": {
+      "id": "lead2b",
+      "say": "An 1880 book on the birds of Sri Lanka calls it one of the most charmingly fearless little birds of the island, and on the eastern sea-coast so tame that it may almost be knocked down with a stick.",
+      "on": [
+       "food1",
+       "habitat4"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "size",
+   "title": "Size and look",
+   "tiles": [
+    {
+     "line": {
+      "id": "look2",
+      "say": "The iris of the eye is crimson, the bill black, the legs dark grey. Male and female look alike.",
+      "on": [
+       "wp:Description/p1/s6",
+       "wp:Description/p1/s11"
+      ]
+     }
+    },
+    {
+     "ruler": {
+      "rows": [
+       {
+        "label": "A grown bird’s weight",
+        "stat": {
+         "id": "w-adult",
+         "wd": "P2067:2"
+        }
+       },
+       {
+        "label": "Its weight at birth",
+        "other": true,
+        "stat": {
+         "id": "w-birth",
+         "wd": "P2067:1"
+        }
+       }
+      ],
+      "note": "Both weights are Wikidata’s, each from the same work on the body sizes of birds."
+     }
+    },
+    {
+     "line": {
+      "id": "size-book",
+      "say": "An 1880 book on the birds of Sri Lanka gives these measures of the grown male and female:",
+      "on": [
+       "size11"
+      ]
+     },
+     "more": {
+      "id": "size-book-q",
+      "quote": "size11",
+      "from": "Length 9·5",
+      "to": "longer than rest"
+     }
+    },
+    {
+     "line": {
+      "id": "span",
+      "say": "From wing tip to wing tip, Wikidata gives 0.231 metre (23.1 cm). Its source is a study of the threat of collision for birds at a wind farm in the northern Western Ghats of India.",
+      "on": [
+       "wd:P2050"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "habitat",
+   "tiles": [
+    {
+     "line": {
+      "id": "hab1",
+      "say": "It breeds in open country that has bushes, and is found in forest, thin scrub and grassland. Often it is a good way from water, which sets it apart from some other bee-eaters.",
+      "on": [
+       "wp:Distribution_and_habitat/p1/s2",
+       "wp:lead/p1/s4",
+       "wp:Distribution_and_habitat/p1/s5"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "hab2",
+      "say": "The plains are where it is mostly seen; yet in the Himalayas it can sometimes be found as high as 2,000 m.",
+      "on": [
+       "wp:Distribution_and_habitat/p2/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "hab3",
+      "say": "An 1880 book on the birds of Sri Lanka found it most abundant on open scrubby land near the sea-coast, round the north of the island and along its south-east and east.",
+      "on": [
+       "habitat2"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "food",
+   "tiles": [
+    {
+     "tiles": [
+      {
+       "icon": "delapouite/ant",
+       "word": {
+        "id": "eat1",
+        "wpw": "wp:Behaviour_and_ecology/p1/s1",
+        "from": "ants"
+       }
+      },
+      {
+       "icon": "delapouite/flying-beetle",
+       "word": {
+        "id": "eat2",
+        "wpw": "wp:Behaviour_and_ecology/p4/s2",
+        "from": "beetles"
+       }
+      },
+      {
+       "icon": "delapouite/fly",
+       "word": {
+        "id": "eat3",
+        "word": "food3",
+        "from": "flies",
+        "to": "flies"
+       }
+      }
+     ],
+     "tiles_note": "“Ants” and “beetles” are Wikipedia’s words, “flies” is an 1880 book’s. The picture of one beetle stands for “beetles”."
+    },
+    {
+     "line": {
+      "id": "food1",
+      "say": "Its food is flying insects: bees, wasps and ants above all, as with the other bee-eaters of its genus. One finding was about the prey it preferred: mostly beetles, and after them hymenopterans (the article’s word). Sometimes it is known to take crabs.",
+      "on": [
+       "wp:Behaviour_and_ecology/p4/s1",
+       "wp:Behaviour_and_ecology/p1/s1",
+       "wp:Behaviour_and_ecology/p4/s2",
+       "wp:Behaviour_and_ecology/p4/s4"
+      ]
+     },
+     "more": {
+      "id": "food1b",
+      "say": "An 1880 book on the birds of Sri Lanka says it usually preys on small flies or on tiny beetles (“minute Coleoptera” in the book), and avoids large dragonflies and other giants among the insects.",
+      "on": [
+       "food3"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "nesting",
+   "tiles": [
+    {
+     "figs": [
+      {
+       "kicker": "Eggs in a clutch",
+       "stat": {
+        "id": "clutch",
+        "fig": "3–5",
+        "unit": "eggs",
+        "as": "3–5 eggs",
+        "on": [
+         "wp:Behaviour_and_ecology/p2/s5"
+        ]
+       },
+       "also": {
+        "label": "An 1880 book has:",
+        "stat": {
+         "id": "clutch-book",
+         "quote": "nest5",
+         "from": "three or four (the usual number) to seven",
+         "to": "three or four (the usual number) to seven"
+        }
+       }
+      },
+      {
+       "kicker": "Days on the eggs",
+       "stat": {
+        "id": "incub",
+        "fig": "14",
+        "unit": "days",
+        "as": "about 14 days",
+        "on": [
+         "wp:Behaviour_and_ecology/p2/s9"
+        ],
+        "q": "about"
+       }
+      }
+     ]
+    },
+    {
+     "line": {
+      "id": "nest1",
+      "say": "It breeds between March and June, and often a pair nests alone, which many bee-eaters do not. The nest is a tunnel made in a bank of sand, which can be up to 1.5 metres long, or a hollow in an upright bank of mud.",
+      "on": [
+       "wp:Behaviour_and_ecology/p2/s1",
+       "wp:Behaviour_and_ecology/p2/s2",
+       "wp:Behaviour_and_ecology/p2/s4",
+       "wp:Behaviour_and_ecology/p2/s5"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nest-book",
+      "say": "An 1880 book says it cuts the hole with its bill and scrapes the loose earth away with its little feet. How deep, in the book’s words:",
+      "on": [
+       "size9"
+      ]
+     },
+     "more": {
+      "id": "nest-book-q",
+      "quote": "size9",
+      "from": "sometimes excavates to a depth of 5 feet",
+      "to": "sometimes excavates to a depth of 5 feet"
+     }
+    },
+    {
+     "line": {
+      "id": "eggs1",
+      "say": "The eggs are glossy white and very round. They lie on the bare ground of a chamber where the tunnel ends, and both parents sit on them.",
+      "on": [
+       "wp:Behaviour_and_ecology/p2/s5",
+       "wp:Behaviour_and_ecology/p2/s6",
+       "wp:Behaviour_and_ecology/p2/s8"
+      ]
+     },
+     "more": {
+      "id": "young1",
+      "say": "They do not all hatch at once. After 3 to 4 weeks the chicks fledge. Helpers often join a breeding pair.",
+      "on": [
+       "wp:Behaviour_and_ecology/p2/s9",
+       "wp:Behaviour_and_ecology/p2/s3"
+      ]
+     }
+    },
+    {
+     "card": {
+      "id": "card-nest",
+      "card": "nest"
+     },
+     "label": "On the game card, the nest is:"
+    }
+   ]
+  },
+  {
+   "part": "behaviour",
+   "tiles": [
+    {
+     "wp": {
+      "id": "call",
+      "wpq": "wp:Description/p2/s1",
+      "from": "a nasal trill",
+      "to": "tree-tree-tree-tree"
+     },
+     "lead_in": "Its call, in Wikipedia’s words"
+    },
+    {
+     "line": {
+      "id": "voice1",
+      "say": "The bird usually gives this trill while flying. An 1880 book hears a sweet little chirrup, and says the bird seizes an insect with an audible snap of its bill.",
+      "on": [
+       "wp:Description/p2/s1",
+       "voice2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "hunt1",
+      "say": "It often hunts from a low perch, perhaps only a metre high or less, and readily uses the wires of fences and electric wires.",
+      "on": [
+       "wp:Distribution_and_habitat/p1/s3",
+       "wp:Distribution_and_habitat/p1/s4"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "roost1",
+      "say": "Small groups are what one usually sees, and often a large number roost together: 200 to 300. At the roost the birds move about excitedly and call loudly, and often they burst apart before they settle back into the roost tree.",
+      "on": [
+       "wp:Behaviour_and_ecology/p1/s6",
+       "wp:Behaviour_and_ecology/p1/s7"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "range",
+   "map": {
+    "fills": [
+     {
+      "area": "LKA",
+      "kind": "lives",
+      "word": {
+       "id": "map1",
+       "word": "range12",
+       "from": "breeds in the sand hills at Hambantota",
+       "to": "localities in Ceylon"
+      }
+     },
+     {
+      "area": [
+       "IND",
+       "MMR"
+      ],
+      "kind": "lives",
+      "word": {
+       "id": "map2",
+       "word": "range14",
+       "from": "spread all over India",
+       "to": "extending into Burmah"
+      }
+     },
+     {
+      "area": "IRN",
+      "kind": "lives",
+      "word": {
+       "id": "map3",
+       "word": "range11",
+       "from": "it extends through Beluchistan and Persia",
+       "to": "it extends through Beluchistan and Persia"
+      }
+     }
+    ],
+    "not_drawn": [
+     {
+      "word": {
+       "id": "nd1",
+       "word": "range11",
+       "from": "to Northern Africa",
+       "to": "Egypt, Nubia, and Abyssinia"
+      },
+      "why": "lands of Africa, which the book reaches going westward of India, beyond Persia: another continent than the other lands it names for the bird"
+     },
+     {
+      "word": {
+       "id": "nd2",
+       "word": "range14",
+       "from": "the Indo-Chinese countries",
+       "to": "the Indo-Chinese countries"
+      },
+      "why": "a group of countries, of which the book names none by itself"
+     }
+    ]
+   },
+   "which": {
+    "id": "which",
+    "say": "Sri Lanka is filled whole, though the book has the bird in the dry parts of the low country, and Iran whole for the book’s “Persia”. Beluchistan, Tenasserim and Arrakan, which the book also names, get no fill of their own. Northern Africa with Egypt, Nubia and Abyssinia, and the Indo-Chinese countries, are named in the book and not drawn.",
+    "on": [
+     "range12",
+     "range13",
+     "range14",
+     "range11"
+    ]
+   },
+   "map_wikipedia": [
+    {
+     "area": "PAK",
+     "kind": "lives",
+     "rule": "part",
+     "word": {
+      "id": "mapw1",
+      "wpw": "wp:Distribution_and_habitat/p2/s3",
+      "from": "Pakistan"
+     }
+    }
+   ],
+   "map_note": {
+    "text": "Sri Lanka, India, Myanmar and Iran are filled from a book of 1880, Pakistan for a sentence of Wikipedia’s that has the bird as a summer visitor in parts of it. Iran is filled whole, though the first line below names only its southern coast. The Indian subcontinent and South Asia, named below as regions, are not filled as regions: only those of their lands that a source names are. Vietnam, the range’s eastern end, would stand apart from the other fills and is left plain, as are the book’s “Indo-Chinese countries”. Africa is not filled, though the 1880 book has the bird in Egypt, Nubia and Abyssinia: the green bee-eaters of Africa and of Arabia count as species of their own today. The Himalayas, a range of mountains, are not drawn.",
+    "of": [
+     "map1",
+     "map2",
+     "map3",
+     "mapw1",
+     "nd1",
+     "nd2",
+     "rng1",
+     "rng1b",
+     "rng-book",
+     "rng2",
+     "hab2"
+    ]
+   },
+   "tiles": [
+    {
+     "line": {
+      "id": "rng1",
+      "say": "It is spread widely over Asia: from Iran’s southern coast in the west, across the Indian subcontinent, and as far east as Vietnam. It stays all year, or moves only a short way with the seasons.",
+      "on": [
+       "wp:lead/p1/s2"
+      ]
+     },
+     "more": {
+      "id": "rng1b",
+      "say": "South Asia’s lowlands have it all year. Some populations move with the seasons: in the rainy season off to drier regions, and for the winter to warmer ones. The patterns of these moves are not clear. Parts of Pakistan have it as a summer visitor.",
+      "on": [
+       "wp:Distribution_and_habitat/p2/s2",
+       "wp:Distribution_and_habitat/p2/s3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "rng-book",
+      "say": "An 1880 book on the birds of Sri Lanka calls it a resident, very numerous in all the dry parts of the low country, and has it breed in sand hills on the island. It has the bird all over India and on into Burma and the Indo-Chinese countries, and westward through “Beluchistan” and Persia to northern Africa, where it says it is not uncommonly found in Egypt, Nubia and Abyssinia.",
+      "on": [
+       "range13",
+       "range12",
+       "range14",
+       "range11"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "rng2",
+      "say": "The green bee-eaters of Africa and of the Arabian Peninsula were once counted as this species. Now they are held to be two species of their own: the one is called African green bee-eater, the other Arabian green bee-eater.",
+      "on": [
+       "wp:lead/p1/s3"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "conservation",
+   "tiles": [
+    {
+     "status": {
+      "id": "status",
+      "wd": "P141"
+     }
+    },
+    {
+     "line": {
+      "id": "con1",
+      "say": "It is becoming common in towns and suburbs too, where it has been seen to perch on television antennae.",
+      "on": [
+       "wp:Behaviour_and_ecology/p1/s8"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "con2",
+      "say": "People who keep bees can sometimes find it a nuisance.",
+      "on": [
+       "wp:Behaviour_and_ecology/p4/s1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "fun",
+   "facts": [
+    {
+     "head": {
+      "id": "ff1",
+      "say": "By one study’s suggestion, this bird may be able to read what a human watcher is doing. The birds could predict whether a person standing in a certain spot would be able to see the entrance of the nest, and acted so as not to give away where the nest was.",
+      "on": [
+       "wp:Behaviour_and_ecology/p2/s10",
+       "wp:Behaviour_and_ecology/p2/s11"
+      ]
+     },
+     "more": {
+      "id": "ff1b",
+      "say": "Before, it was believed that only primates could put themselves in another’s place like this.",
+      "on": [
+       "wp:Behaviour_and_ecology/p2/s12"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff2",
+      "say": "It bathes in sand more often than other bee-eaters do. Sometimes it bathes in water as well, dipping in as it flies.",
+      "on": [
+       "wp:Behaviour_and_ecology/p1/s5"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff3",
+      "say": "In the morning it is somewhat sluggish. Well after sunrise the birds may still be found huddled close together on wires, their bills sometimes tucked into their backs.",
+      "on": [
+       "wp:Behaviour_and_ecology/p1/s4"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "names",
+   "tiles": [
+    {
+     "line": {
+      "id": "nam1",
+      "say": "John Latham, an English ornithologist, was the first to describe it, in 1801. The scientific name he used is still its name today.",
+      "on": [
+       "wp:Taxonomy_and_systematics/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam2",
+      "say": "Wikipedia’s article calls it Asian green bee-eater, and says it is known too as little green bee-eater or simply as green bee-eater.",
+      "on": [
+       "wp:lead/p1/s1"
+      ]
+     },
+     "more": {
+      "id": "nam2b",
+      "say": "An 1880 book heads its account “Merops viridis”, the Green Bee-eater, and says that Europeans in India and Sri Lanka called the bird “Flycatcher”.",
+      "on": [
+       "H:s",
+       "name9"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam3",
+      "say": "The same book lists names people gave the bird, two of them with their meaning:",
+      "on": [
+       "name9"
+      ]
+     },
+     "more": {
+      "id": "nam3-q",
+      "quote": "name9",
+      "from": "Bansputtee",
+      "to": "“Small green bird”"
+     }
+    }
+   ]
+  }
+ ],
+ "status_read": [],
+ "candidates": [
+  {
+   "say": "Young birds look paler and duller, have no long tail feathers and no black crescent, and their throat is yellowish.",
+   "on": [
+    "wp:Description/p1/s10"
+   ],
+   "why": "left out for length"
+  },
+  {
+   "say": "Orthopterans seem to be avoided.",
+   "on": [
+    "wp:Behaviour_and_ecology/p4/s3"
+   ],
+   "why": "a word a child does not know, and no source in hand says which insects they are. The hymenopterans, which come after the beetles, were left out with it at first; since the later mend they stand in the line of Food, as the article’s word"
+  },
+  {
+   "say": "What is hard in its prey comes up again as pellets.",
+   "on": [
+    "wp:Behaviour_and_ecology/p4/s5"
+   ],
+   "why": "true of most birds by the sentence itself; left out for length"
+  },
+  {
+   "say": "In southern India land along rivers held the most birds, farmland fewer, and land near people’s houses the fewest.",
+   "on": [
+    "wp:Behaviour_and_ecology/p3/s1"
+   ],
+   "why": "one count; its figures stand per km in the pinned sentence, a unit that looks cut short (the miles beside them are square miles), so no figure can be shown; the line was cut for length"
+  },
+  {
+   "say": "On an antenna in town it flies out in a short zig-zag, catches an insect and eats it on the perch it left; this is seen mostly from 7 to 8 in the morning and after 4 in the afternoon.",
+   "on": [
+    "wp:Behaviour_and_ecology/p1/s8",
+    "wp:Behaviour_and_ecology/p1/s9"
+   ],
+   "why": "the hours are given without a place or a study; Conservation keeps the towns and the antennae"
+  },
+  {
+   "say": "How many eggs are laid changes with the rain and with how dense the insect food is.",
+   "on": [
+    "wp:Behaviour_and_ecology/p2/s7"
+   ],
+   "why": "left out for length"
+  },
+  {
+   "say": "Its feet are weak, and its three toes are joined where they start.",
+   "on": [
+    "wp:Description/p1/s7"
+   ],
+   "why": "left out for length"
+  },
+  {
+   "say": "Its flight feathers have a rufous colour with a green wash and blackish tips; a flying bird’s wings look coppery-green from above and coppery-orange from below.",
+   "on": [
+    "wp:Description/p1/s4",
+    "wp:Description/p1/s9"
+   ],
+   "why": "left out for length: the lead has the plumage"
+  },
+  {
+   "say": "Four subspecies are accepted; birds of Southeast Asia and the western subspecies differ in the colour of crown, face and underparts.",
+   "on": [
+    "wp:Taxonomy_and_systematics/p1/s2",
+    "wp:Description/p1/s8"
+   ],
+   "why": "left out for length; it was built once and would have named Southeast Asia, a region the map does not fill"
+  },
+  {
+   "say": "Leucistic birds have been noted.",
+   "on": [
+    "wp:Description/p3/s1"
+   ],
+   "why": "the sentence says no more than that, and the word would need explaining"
+  },
+  {
+   "say": "A parasitic worm sometimes infects its gizzard, and a parasite of its blood is known from India.",
+   "on": [
+    "wp:Behaviour_and_ecology/p5/s1",
+    "wp:Behaviour_and_ecology/p5/s2"
+   ],
+   "why": "not a fact a child would repeat; left out for length"
+  },
+  {
+   "say": "The split of the African and the Arabian birds was made in 2021, by the IOC.",
+   "on": [
+    "wp:Taxonomy_and_systematics/p2/s1"
+   ],
+   "why": "the article does not say what the IOC is; the line of Range tells the split without the year"
+  },
+  {
+   "say": "Wikidata has a “litter size” of 5.7.",
+   "on": [
+    "wd:P7725"
+   ],
+   "why": "no whole number: by its look a mean, and the item does not say so; a page may not show it as a count. The article’s figure and the book’s words stand as the clutch"
+  },
+  {
+   "say": "Wikidata has 15 days for the eggs.",
+   "on": [
+    "wd:P7770"
+   ],
+   "why": "its source is the Handbook of the Birds of the World, a work this site links and never copies; the article’s 14 days, with its “about”, stand as the figure"
+  },
+  {
+   "say": "The 1880 book gives 0·78 by 0·7 inch as the average size of a large series.",
+   "on": [
+    "size10"
+   ],
+   "why": "the kept passage does not itself say that the series is one of eggs; by its place in the book, after the passage on the eggs, it is"
+  },
+  {
+   "say": "The 1880 book has the passage grow wider towards the egg-cavity, which is about 3½ inches in width, and often slope down at 30° from the entrance, on Mr. Adam’s word.",
+   "on": [
+    "size9"
+   ],
+   "why": "left out for length; the depth of the hole stands in the book’s words"
+  },
+  {
+   "say": "The 1880 book finds it generally in pairs, or three or four in scattered company, on roadsides and dry open ground where it can find something to keep watch from.",
+   "on": [
+    "habits3"
+   ],
+   "why": "built once, then cut to keep the page under 60 statements"
+  },
+  {
+   "say": "The 1880 book says it perches all day on some little bush or low stick near the ground and sallies out like a flycatcher after its food.",
+   "on": [
+    "food1"
+   ],
+   "why": "built once, then cut for length: the lead and Behaviour tell the same from the article"
+  },
+  {
+   "say": "The 1880 book has it roost in little colonies that retire early, usually to the same tree, with much wheeling about and a continuous clamour.",
+   "on": [
+    "habits4"
+   ],
+   "why": "built once, then cut for length: the line of Behaviour tells the same of the roost from the article"
+  },
+  {
+   "say": "The 1880 book calls it common in the Deccan and the Khandala district and in the north-west of India, very plentiful about the Sambhur Lake, pretty common all the year round in Upper Sindh and comparatively rare in Lower Sindh.",
+   "on": [
+    "habitat3"
+   ],
+   "why": "places inside lands the map fills whole, each on one observer’s word; left out for length"
+  },
+  {
+   "say": "More names in the 1880 book: The Common Indian Bee-eater (Jerdon’s), Hurrial and Patringa (marked “Hind.”), Mo-na-gyee from Arracan, Kurumenne kurulla from the Sinhalese, Kattalan kuruvi from the Tamils of Sri Lanka.",
+   "on": [
+    "name9",
+    "name10"
+   ],
+   "why": "names without a meaning are no line for a child; the two that the book translates stand on the page in the book’s own words"
+  }
+ ],
+ "not_found": [],
+ "doubts": [
+  "The picture: the packet names no figure of the book, so the page has no hero and opens with its lead and a ruler (the length, and what the long tail feathers add).",
+  "Whose bird the book’s is: the 1880 book’s green bee-eater reached from the Indo-Chinese countries to northern Africa. The article says that the birds of Africa and of the Arabian Peninsula, once put with this species, are two species of their own today. So the page tells the book’s African range as the book’s, right before the line on the split, and the map does not fill Africa.",
+  "The map, the book’s fills (Legge, 1880; all “Lives”): Sri Lanka for the words on breeding in the sand hills at Hambantota and like localities in Ceylon, filled whole though the book has the bird in the dry parts of the low country; India and Myanmar for “spread all over India, extending into Burmah”; Iran for “it extends through Beluchistan and Persia”. The India of 1880 held today’s Pakistan and Bangladesh; the fill is today’s India, the area that bears the name. Sri Lanka stands under “Lives”, not “Breeds” or “All year”, though its words speak of breeding and the book calls the bird a resident: the passage with “resident” does not itself name the island, and one plain kind for all the book’s lands reads best.",
+  "Iran: the book’s Persia is an older name of the same land, so Iran is a fill of the book’s, whole. The article has today’s bird only on Iran’s southern coast, and the line under the map says so. Ruling C does not take the fill away: the article names Iran as a land of today’s bird, not as one whose birds are counted apart. The book’s words “through … to” are read as lands the range passes through, not as a limit; the limit is northern Africa.",
+  "The map, the place from a sentence: Pakistan by the clause “part” (a summer visitor in parts of it; the map has no kind for a visitor of one season on a sentence, so it stands under “Lives”). The book’s Sindh and Beluchistan lie in it by the writer’s own knowledge; neither is the name of an area, and no fill rests on them.",
+  "Not filled, each named under the map: Egypt, Nubia, Abyssinia and northern Africa (ruling C: the article says the African birds are counted apart; and ruling 2: a far land that only the old book names); Vietnam (the eastern end of the range in the article’s opening; it would stand apart from Myanmar, the nearest fill, since no source in hand names a land between the two, which by the writer’s own knowledge of the map are Thailand, Laos and Cambodia; so by the rule of ends it stays plain); the Indo-Chinese countries (the book names the group, no land of it); the Indian subcontinent and South Asia (regions the article names whole, which hold India and Sri Lanka, fills of the book’s: left as regions by ruling B, so Bangladesh, Nepal and Bhutan stay plain); the Himalayas (mountains); the Arabian Peninsula (birds counted apart, and no source places today’s bird there).",
+  "Between the rulings: (1) Iran as a fill of the book’s though the book’s species was wider than today’s (see above). (2) Vietnam left plain as an end that would stand apart, though the book’s Indo-Chinese countries would bridge the gap if they were named one by one. (3) The two regions named whole and not filled.",
+  "Not in the spec’s not_drawn, because they only say where in a filled land: Tenasserim and Arrakan (in Myanmar), the Deccan, the Khandala district, the Sambhur Lake and the north-west of India (in India), Upper and Lower Sindh and Beluchistan (in Pakistan, which a sentence fills; Beluchistan reaches into Iran, which the book fills), Hambantota, Trincomalie and the island’s coasts (in Sri Lanka). Bengal and Arracan stand in the kept passages only as the homes of names.",
+  "Length: the article has 16–18 cm without the long middle tail feathers, which add 7 cm, so 23 to 25 cm in all; the book has 9·5 to 10·5 inches, by the length of the tail (about 24 to 27 cm). They agree. The book’s stands in a line in its own unit, not as a figure.",
+  "Wingspan: the article has none. Wikidata’s 0.231 metre rests on a study of collision risk at one wind farm in India’s Western Ghats; the game card prints 29 cm. The two differ and cannot be ranked from what is in hand. The page tells Wikidata’s in a line that names the study, not as a figure or a row of a ruler; the card’s is not shown, because a page shows only the nest from the card.",
+  "Weight: the article has no weight of the bird (one sentence says only that fledging chicks lose weight). Wikidata gives 18 gram for a grown bird and 3.11 gram at birth, both from one work on birds’ body sizes; they stand on a ruler as Wikidata’s. No not_found note is written.",
+  "Clutch: the article has 3–5 eggs; the 1880 book has three or four as the usual number and up to seven; Wikidata’s 5.7 is a mean by its look and may not be shown. The article’s figure stands on the face with the book’s own words right under it.",
+  "Days on the eggs: the article has about 14; Wikidata has 15 from a work this site may not copy. Only the article’s is shown.",
+  "Food: the article says in one place that bee-eaters, like the genus, take bees, wasps and ants above all, and in another, in the past tense, that beetles were mostly the prey it preferred, with hymenopterans next; the book has small flies or tiny beetles. All three are on the page as what they are; the page does not try to settle them. Since the later mend the line of Food tells the second as one finding about preference, with the hymenopterans after the beetles and marked as the article’s word (no source in hand says which insects they are), so that it does not read as a second answer to what the bird eats most. The sentences on catching and on beating out the sting speak of bee-eaters as a kind, this bird with them, and the lead says so.",
+  "Nesting place: one sentence has a tunnel dug into a bank of sand, another hollows in upright mud banks; the line names both.",
+  "Fledging: the pinned sentence is garbled there (two verbs run together); the page reads it as the chicks fledging after 3 to 4 weeks.",
+  "The count of birds per stretch in southern India: the pinned sentence gives the figures per km, with square miles beside them, so the unit is surely cut short. No figure is shown, and the line itself went to the candidates.",
+  "S3: no sentence of the article speaks of a Red List status, a listing or a threat; status_read is empty. The split, made in 2021 by the IOC, is a matter of names, not of a status.",
+  "The book’s names: “Tel.” and “lit.” are left in the book’s own words; the page does not spell out which language “Tel.” means, since the passage does not.",
+  "The book’s measures: the passage does not say which birds were measured; the page says only that the book is one of the birds of Sri Lanka and that the measures are of the grown male and female.",
+  "Food pictures: “ants” under the ant, “beetles” under the beetle (a stand-in, named under the pictures) and “flies” under the fly were all read before; the page wants no new pair read. Bees and wasps have no picture in the build and are said in a line of Food.",
+  "Length of the page: 58 statements and about 1,520 words on the face, above the 900 to 1,000 that a page with a map usually has. Range alone has some 430: the line under the map has to name nine lands and regions left out, each with its reason, and the book’s range is told once in full because the map leaves its African part out. The first build had 70 statements; twelve were cut or merged and stand under candidates."
+ ]
+}

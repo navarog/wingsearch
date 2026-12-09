@@ -1,0 +1,26 @@
+{
+ "bird": "Zonotrichia capensis",
+ "files": {
+  "sections/wikipedia/Rufous-collared_sparrow.html": {
+   "url": "https://en.wikipedia.org/wiki/Rufous-collared_sparrow",
+   "fetched": "2026-12-07T12:55:39Z",
+   "bytes": 276258,
+   "sha256": "b89c4aa852c913099de9bc08790ab86d7e66e267e4eba54f7997bb4efa4a8a85",
+   "licence": "CC BY-SA 4.0"
+  },
+  "sections/wikidata/Q587505.json": {
+   "url": "https://www.wikidata.org/wiki/Special:EntityData/Q587505.json",
+   "fetched": "2026-12-05T05:35:02Z",
+   "bytes": 135003,
+   "sha256": "df3c5cbebc59ef4938eb359a55be1add31dfb5409cd99569deeffea157a7814e",
+   "licence": "CC0 1.0"
+  },
+  "sections/wikidata/Q587505.html": {
+   "url": "https://www.wikidata.org/wiki/Q587505",
+   "fetched": "2026-12-07T12:56:15Z",
+   "bytes": 487519,
+   "sha256": "105663ed837d6467d3ff189052f0416f93008c75d001a82548cfd11f8520a58f",
+   "licence": "CC0 1.0"
+  }
+ }
+}

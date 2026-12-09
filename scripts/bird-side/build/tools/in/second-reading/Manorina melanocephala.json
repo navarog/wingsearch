@@ -1,0 +1,76 @@
+{
+ "about": "answers of the second reading, one per part (item id, then the number of the part), each with the words that were given",
+ "entries": {
+  "s-1": {
+   "same": true,
+   "note": "Two printed lines. MYZANTHA GARRULA stands in full capitals as in the words; the English name is set in capitals and small capitals (large G and H, the rest small capitals, the e after the hyphen a small capital), read as type style. 'Vig. and Horsf.' is in italics.",
+   "words": "Sp. 353. MYZANTHA GARRULA, Vig. and Horsf. Garrulous Honey-eater."
+  },
+  "g-1": {
+   "same": true,
+   "note": "MYZANTHA in full capitals, 'Vigors and Horsfield.' in italics.",
+   "words": "Genus MYZANTHA, Vigors and Horsfield."
+  },
+  "genus1-1": {
+   "same": true,
+   "words": "They are noisy, familiar birds, attractive in their manners, though not in their plumage."
+  },
+  "native1-1": {
+   "same": true,
+   "words": "Cobaygin, Aborigines of New South Wales."
+  },
+  "miner1-1": {
+   "same": true,
+   "note": "The apostrophe in Diemen's is a curved printed apostrophe, as in the words.",
+   "words": "Miner, Colonists of Van Diemen’s Land."
+  },
+  "range2-1": {
+   "same": true,
+   "note": "In the print 'well-' ends a line and 'known' begins the next, so the picture alone cannot show whether the hyphen of 'well-known' is a true hyphen or only the division at the line end; nothing else in the cut-out settles it. A thin slanting hairline (a scratch on the scan, not print) crosses the word 'this'; the word reads 'this' with certainty.",
+   "words": "Tasmania, and all parts of the colonies of New South Wales, Victoria, and South Australia, are alike inhabited by this well-known bird."
+  },
+  "range3-1": {
+   "same": true,
+   "words": "On comparing examples from Tasmania with"
+  },
+  "range3-2": {
+   "same": true,
+   "words": "others killed on the continent of Australia, a difference is found to exist in their relative admeasurements, the Tasmanian birds being more robust and larger in every respect; still as not the slightest difference is observable in the markings of their plumage, I consider them to be merely local varieties and not distinct species."
+  },
+  "habitat1-1": {
+   "same": true,
+   "words": "The natural habits of this bird lead it to frequent the thinly timbered forests of Eucalypti clothing the plains and low hills, rather than the dense brushes."
+  },
+  "companies1-1": {
+   "same": true,
+   "words": "It moves about in small companies of from four to ten in number."
+  },
+  "habits1-1": {
+   "same": true,
+   "note": "The stretch ends with the comma after 'annoying', as in the words; the colon after 'babbling' and the semicolon after 'otherwise' are clear.",
+   "words": "In disposition it is restless, inquisitive, bold, and noisy, and frequently performs the most grotesque actions, spreading out the wings and tail, hanging from the branches in every possible variety of position, and keeping up all the time an incessant babbling: were this only momentary or for a short time, their droll attitudes and singular note would be rather amusing than otherwise; but when they follow you through the entire forest, leaping and flying from branch to branch, they become very troublesome and annoying,"
+  },
+  "nest1-1": {
+   "same": true,
+   "note": "In the print 'hair-' ends a line and 'like' begins the next, so the picture alone cannot show whether the hyphen of 'hair-like' is a true hyphen or only the division at the line end. 'mode-/rately' is divided at a line end and is one word, as in the words.",
+   "words": "The nest is cup-shaped and about the size of that of the European Thrush, very neatly built of fine twigs and coarse grass, and lined either with wool and hair, or fine soft hair-like strips of bark, frequently mixed with feathers; it is usually placed among the small upright branches of a moderately sized tree."
+  },
+  "eggs1-1": {
+   "same": true,
+   "words": "The eggs, which vary considerably, are thirteen lines long by nine and a half lines broad, are of a bluish white, marked all over with reddish brown, without any indication of the zone at the larger end so frequently observable in the eggs of other species."
+  },
+  "sexes1-1": {
+   "same": true,
+   "words": "The sexes offer no other external difference than that the female is a trifle smaller than the male."
+  },
+  "looks1-1": {
+   "same": true,
+   "words": "Face grey; crown of the head dull black; ear-coverts and a crescent-shaped mark inclining upwards to the angle of the bill glossy black; all the upper surface light greyish brown;"
+  },
+  "looks1-2": {
+   "same": true,
+   "note": "'second-/aries' is divided at a line end and is one word. A small reddish speck under 'space' is a stain, not a mark of punctuation. The o of the last word 'yellow' is printed thin but the word reads 'yellow.' with its full stop.",
+   "words": "the feathers at the back of the neck tipped with silvery grey; primaries dark brown margined externally with grey; secondaries dark brown on their inner webs, the outer webs grey at the tip, and wax-yellow at the base; tail greyish brown, with dark brown shafts, and all but the two centre feathers largely tipped with brownish white; chin grey, a patch of dark brown down the centre; under surface grey; the feathers of the breast with a narrow crescent-shaped mark of brown near the tip of each; irides dark hazel; naked space beneath the eye, bill and feet yellow."
+  }
+ }
+}

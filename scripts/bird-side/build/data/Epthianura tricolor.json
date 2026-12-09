@@ -1,0 +1,458 @@
+{
+ "schema": "bird-side/1",
+ "scientific": "Epthianura tricolor",
+ "common": "Crimson Chat",
+ "card": {
+  "id": 283,
+  "common": "Crimson Chat",
+  "set": "oceania",
+  "points": 4.0,
+  "wingspan_cm": 19,
+  "egg_limit": 2.0,
+  "nest": "bowl",
+  "habitats": [
+   "grassland"
+  ],
+  "food": {
+   "invertebrate": 1,
+   "seed": 1,
+   "fruit": 1
+  },
+  "food_or": true,
+  "food_alt": false,
+  "continents": [
+   "Oceania"
+  ],
+  "fact_line": "These birds may track rains in small flocks to find areas where food is more abundant.",
+  "power": "Discard 1 [wild] to tuck 1 [card] from the deck behind this bird.",
+  "color": "brown",
+  "predator": false,
+  "from": "the site’s repository (github.com/navarog/wingsearch), src/assets/data/master.json at commit a9ccdc7 of its master branch (4 Dec 2026, 18:32 UTC)"
+ },
+ "names": [],
+ "headings": [
+  {
+   "id": "s",
+   "volume": "gould1865-1",
+   "leaf": 394,
+   "page": "380",
+   "lines": [
+    [
+     394,
+     25
+    ],
+    [
+     394,
+     26
+    ]
+   ],
+   "parts": [
+    {
+     "leaf": 394,
+     "page": "380",
+     "text_layer": "Sp. 233. EPHTHIANURA TRICOLOR, Gould. TRI-COLOURED EPHTHIANURA.",
+     "text": "Sp. 233. EPHTHIANURA TRICOLOR, Gould. Tri-coloured Ephthianura.",
+     "differences": [
+      {
+       "text_layer": "TRI-COLOURED EPHTHIANURA.",
+       "scan": "Tri-coloured Ephthianura."
+      }
+     ]
+    }
+   ],
+   "level": "species",
+   "speaks_of": "Ephthianura tricolor, Gould, “Tri-coloured Ephthianura”: the card's bird under its older spelling of the genus and its older English name",
+   "scan": "https://archive.org/details/handbooktobirdso01gou/page/n393/mode/1up",
+   "note": "The print sets the English name in capitals and small capitals; it is set here with small letters, as the heading of the same book’s other birds in this build is.",
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  }
+ ],
+ "items": [
+  {
+   "id": "food1",
+   "kind": "quotation",
+   "volume": "gould1865-1",
+   "leaf": 394,
+   "page": "380",
+   "lines": [
+    [
+     394,
+     29
+    ],
+    [
+     395,
+     3
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 394,
+     "page": "380",
+     "text_layer": "While traversing, soon after sunrise on the 11th of December 1839, the forest lands near Peel’s River to the /eastward of Liverpool Plains, a fine male specimen of this bird attracted",
+     "text": "While traversing, soon after sunrise on the 11th of December 1839, the forest lands near Peel’s River to the eastward of Liverpool Plains, a fine male specimen of this bird attracted",
+     "differences": [
+      {
+       "text_layer": "the /eastward",
+       "scan": "the eastward"
+      }
+     ]
+    },
+    {
+     "leaf": 395,
+     "page": "381",
+     "text_layer": "my notice by the beauty of its colouring, the sprightliness and activity of its actions, and the busy manner in which it was engaged in capturing small insects.",
+     "text": "my notice by the beauty of its colouring, the sprightliness and activity of its actions, and the busy manner in which it was engaged in capturing small insects.",
+     "differences": [],
+     "joins": "continues"
+    }
+   ],
+   "scan": "https://archive.org/details/handbooktobirdso01gou/page/n393/mode/1up",
+   "scans": [
+    "https://archive.org/details/handbooktobirdso01gou/page/n393/mode/1up",
+    "https://archive.org/details/handbooktobirdso01gou/page/n394/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "range2",
+   "kind": "quotation",
+   "volume": "gould1865-1",
+   "leaf": 395,
+   "page": "381",
+   "lines": [
+    [
+     395,
+     7
+    ],
+    [
+     395,
+     13
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 395,
+     "page": "381",
+     "text_layer": "In a small collection procured in South Australia by the late F. Strange, two other specimens occurred which I supposed to be male and female; unfortunately they were unaccompanied by any information respecting the habits or economy of this rare bird; more recently, however, both G. French Angas, Esq., and Mr. White have favoured me with brief notes on the subject.",
+     "text": "In a small collection procured in South Australia by the late F. Strange, two other specimens occurred which I supposed to be male and female; unfortunately they were unaccompanied by any information respecting the habits or economy of this rare bird; more recently, however, both G. French Angas, Esq., and Mr. White have favoured me with brief notes on the subject.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/handbooktobirdso01gou/page/n394/mode/1up",
+   "scans": [
+    "https://archive.org/details/handbooktobirdso01gou/page/n394/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "voice1",
+   "kind": "quotation",
+   "volume": "gould1865-1",
+   "leaf": 395,
+   "page": "381",
+   "lines": [
+    [
+     395,
+     33
+    ],
+    [
+     395,
+     35
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 395,
+     "page": "381",
+     "text_layer": "In another note by this gentleman he states that he saw this species and /. aurifrons in considerable numbers about latitude 27° and 28°.",
+     "text": "In another note by this gentleman he states that he saw this species and E. aurifrons in considerable numbers about latitude 27° and 28°.",
+     "differences": [
+      {
+       "text_layer": "and /. aurifrons",
+       "scan": "and E. aurifrons"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/handbooktobirdso01gou/page/n394/mode/1up",
+   "scans": [
+    "https://archive.org/details/handbooktobirdso01gou/page/n394/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "size1",
+   "kind": "quotation",
+   "volume": "gould1865-1",
+   "leaf": 396,
+   "page": "382",
+   "lines": [
+    [
+     396,
+     1
+    ],
+    [
+     396,
+     7
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 396,
+     "page": "382",
+     "text_layer": "The male has the crown of the head, upper tail-coverts, breast, and abdomen bright scarlet; lores, line above and beneath the eye, ear-coverts, occiput, and back dark brown; wings brown, each feather margined with brownish white; tail dark brown, each feather having a large spot of white on the inner web at the tip; chin, throat, and under tail-coverts white; irides straw-white; bill and feet blackish brown.",
+     "text": "The male has the crown of the head, upper tail-coverts, breast, and abdomen bright scarlet; lores, line above and beneath the eye, ear-coverts, occiput, and back dark brown; wings brown, each feather margined with brownish white; tail dark brown, each feather having a large spot of white on the inner web at the tip; chin, throat, and under tail-coverts white; irides straw-white; bill and feet blackish brown.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/handbooktobirdso01gou/page/n395/mode/1up",
+   "scans": [
+    "https://archive.org/details/handbooktobirdso01gou/page/n395/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "look2",
+   "kind": "quotation",
+   "volume": "gould1865-1",
+   "leaf": 396,
+   "page": "382",
+   "lines": [
+    [
+     396,
+     8
+    ],
+    [
+     396,
+     10
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 396,
+     "page": "382",
+     "text_layer": "The female is similar in colour, but has only a slight wash of the scarlet colouring, except on the upper tail-coverts, where it is as brilliant as in the male.",
+     "text": "The female is similar in colour, but has only a slight wash of the scarlet colouring, except on the upper tail-coverts, where it is as brilliant as in the male.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/handbooktobirdso01gou/page/n395/mode/1up",
+   "scans": [
+    "https://archive.org/details/handbooktobirdso01gou/page/n395/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "size2",
+   "kind": "quotation",
+   "volume": "gould1865-1",
+   "leaf": 396,
+   "page": "382",
+   "lines": [
+    [
+     396,
+     11
+    ],
+    [
+     396,
+     11
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 396,
+     "page": "382",
+     "text_layer": "Total length 3¢ inches; bill3%; wing 23; tail 14; tarsi 3.",
+     "text": "Total length 3¼ inches; bill 9⁄16; wing 2¾; tail 1½; tarsi ¾.",
+     "differences": [
+      {
+       "text_layer": "3¢ inches",
+       "scan": "3¼ inches"
+      },
+      {
+       "text_layer": "bill3%",
+       "scan": "bill 9⁄16"
+      },
+      {
+       "text_layer": "wing 23",
+       "scan": "wing 2¾"
+      },
+      {
+       "text_layer": "tail 14",
+       "scan": "tail 1½"
+      },
+      {
+       "text_layer": "tarsi 3.",
+       "scan": "tarsi ¾."
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/handbooktobirdso01gou/page/n395/mode/1up",
+   "scans": [
+    "https://archive.org/details/handbooktobirdso01gou/page/n395/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 5 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  }
+ ],
+ "page": {
+  "new_layout": {
+   "all": {
+    "items": [
+     "food1",
+     "range2",
+     "voice1",
+     "size1",
+     "look2",
+     "size2"
+    ]
+   }
+  }
+ },
+ "left_out": [],
+ "dropped": [
+  {
+   "item": "name1",
+   "leaf": 394,
+   "parts": [
+    [
+     "Epthianura tricolor, Gould,",
+     "iii. pl. 66."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "nest1",
+   "leaf": 395,
+   "parts": [
+    [
+     "In a small collection",
+     "South Australia."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "habitat1",
+   "leaf": 395,
+   "parts": [
+    [
+     "It had never",
+     "to breed."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "habits1",
+   "leaf": 395,
+   "parts": [
+    [
+     "Ona journey made",
+     "this spring."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "habitat2",
+   "leaf": 395,
+   "parts": [
+    [
+     "Those I saw were",
+     "the ground.”"
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "nest2",
+   "leaf": 395,
+   "parts": [
+    [
+     "“ A nest and eggs",
+     "Angaston, South Australia."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "range3",
+   "leaf": 395,
+   "parts": [
+    [
+     "« This,” says Mr. White",
+     "southward to breed."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  }
+ ],
+ "uses": [
+  "food1",
+  "range2",
+  "voice1",
+  "size1",
+  "look2",
+  "size2"
+ ]
+}

@@ -1,0 +1,49 @@
+{
+ "schema": "bird-side/1",
+ "scientific": "Gallicolumba luzonica",
+ "common": "Luzon Bleeding-Heart",
+ "card": {
+  "id": 464,
+  "common": "Luzon Bleeding-Heart",
+  "set": "promoAsia",
+  "points": 3.0,
+  "wingspan_cm": 38,
+  "egg_limit": 2.0,
+  "nest": "platform",
+  "habitats": [
+   "forest"
+  ],
+  "food": {
+   "invertebrate": 1,
+   "seed": 1,
+   "fruit": 1
+  },
+  "food_or": true,
+  "food_alt": false,
+  "continents": [
+   "Asia"
+  ],
+  "fact_line": "These quiet, secretive, and dramatically plumaged doves are endemic to the island of Luzon.",
+  "power": "Up to 3 times, draw 1 [card] from the deck. When you stop, if the total point value is less than 6, tuck all drawn cards behind this bird. Otherwise discard them.",
+  "color": "brown",
+  "predator": false,
+  "from": "the site’s repository (github.com/navarog/wingsearch), src/assets/data/master.json at commit a9ccdc7 of its master branch (4 Dec 2026, 18:32 UTC)"
+ },
+ "names": [],
+ "headings": [],
+ "items": [],
+ "book": "none",
+ "look": {
+  "file": "look/Gallicolumba luzonica.json",
+  "result": "a heading carries the species word under another genus: read the leaf",
+  "volumes_searched": 42,
+  "volumes_not_searched": 0,
+  "headings_found": 4,
+  "lines_to_read": 4,
+  "read_by_a_person": "Read on the text layer, 7 Dec 2026, the leaves the look names. Two headings are this bird’s. “51. PHLEGOENAS LUZONICA (Scopoli). LUZON PUÑALADA.” in McGregor’s Manual of Philippine Birds (1909), leaves 82 and 83: under it stand the older names, the islands and collectors, the plumage of the adult and its measures, and three sentences that say the bird is sold in the markets of Manila and what its Spanish name means; nothing of how the bird lives, feeds or nests. It was read as an entry and no account. “1. Phlogoenas luzonica.” in the British Museum’s Catalogue of Birds, vol. 21, leaf 609, heads a catalogue’s entry. “617. ZOSTEROPS LUZONICA” in McGregor, leaf 643, is a white-eye, and “10. Anas luzonica” in the Catalogue, vol. 27, leaf 227, a duck. No held book has an account of this bird: it is written without a book."
+ },
+ "page": {},
+ "left_out": [],
+ "dropped": [],
+ "uses": []
+}
