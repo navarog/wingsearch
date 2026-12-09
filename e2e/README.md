@@ -1189,7 +1189,7 @@ and the Grassland and Wetland Population Monitor at 390px (10px for 9px),
 which the site had before the condition was fitted as well.
 A text's own fit compares in the same way.
 Fitting a card once more when its dialog has opened would mend it for every fitted text, and is not done.
-On a busy machine with two workers the list with the birds' pages took 4 to 5.4 s, the own pages of 31 cards with their rows 8.4 to 11 s, and a test of made-up words 2.2 to 5.4 s.
+On a busy machine with two workers, in two runs, the list with the birds' pages took 4 to 7.5 s, the own pages of 31 cards with their rows 8.4 to 15.6 s, and a test of made-up words 2.2 to 6.2 s.
 Two rules of the fit are finer than the measure,
 and the spec does not see a fault in either:
 that a text which ended too far down is fitted to end above the next text and not to its reach,

@@ -41,8 +41,9 @@ import {
 // was read on both roads, in every language at both sizes: no size and no place of a line differed.
 //
 // How long: a test is a language and a place or two, and the cards' own pages are a test for every 31
-// cards. On that day, on a busy machine with two workers, the list with the birds' pages took 4 to
-// 5.4 s, the own pages of 31 cards with their rows 8.4 to 11 s, and a test of made-up words 2.2 to 5.4 s.
+// cards. On that day, on a busy machine with two workers, in two runs, the list with the birds' pages
+// took 4 to 7.5 s, the own pages of 31 cards with their rows 8.4 to 15.6 s, and a test of made-up
+// words 2.2 to 6.2 s.
 
 type Place = 'list' | 'own page' | 'row' | 'bird\'s page'
 
