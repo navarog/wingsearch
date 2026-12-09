@@ -1062,7 +1062,9 @@ describe('DailyPageComponent', () => {
           expect(games).toEqual([tried(1), tried(2), GAVE_UP])
         })
 
-        it('a game given up before its first guess: that it was given up, and nothing else', () => {
+        // The page draws "Give up" only once a guess was made, so no visitor ends a game before
+        // its first guess. The page's method, called all the same, tells the end alone.
+        it('a game given up before its first guess, for which the page has no button: that it was given up, and nothing else', () => {
           open({ accepted })
           page.giveUp()
           expect(page.game().result).toBe('gave')

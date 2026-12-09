@@ -308,10 +308,14 @@ test.describe('what is sent', () => {
     await settled(told)
     expect(told.plain().slice(2), 'Birdle opened a second time after one page load').toEqual([])
 
-    // Loaded again on Birdle: the visitor came from this site, so neither line names a site.
+    // Loaded again on Birdle: a page load, so both lines again. A browser goes on naming the page a
+    // loaded page was first reached from, so both name the site again, as the visit's line always did.
     await page.reload()
     await expect(page.locator('app-daily-page h1')).toHaveText('Birdle')
-    await expect.poll(told.plain).toEqual([`${visit} r=https://www.example.com`, `${puzzle} r=https://www.example.com`, visit, puzzle])
+    await expect.poll(told.plain).toEqual([
+      `${visit} r=https://www.example.com`, `${puzzle} r=https://www.example.com`,
+      `${visit} r=https://www.example.com`, `${puzzle} r=https://www.example.com`,
+    ])
 
     // From another site to the list, and from the list to Birdle: the visit names the site, Birdle's line names none.
     await page.goto(`https://forum.example/${WORD}`)
@@ -556,7 +560,8 @@ test.describe('where nothing is counted', () => {
     await settled(told)
 
     expect(told.counts).toEqual([])
-    expect(await kept(told)).toEqual(NOTHING)
+    // The browser keeps the game that was begun, as it always did, and nothing else.
+    expect(await kept(told)).toEqual({ ...NOTHING, localStorage: ['wingsearch.daily'] })
     await leave(told)
   })
 

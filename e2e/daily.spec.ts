@@ -1604,37 +1604,26 @@ test.describe('what the count without cookies is told', () => {
     await leaveCounted(told)
   })
 
-  test('a game given up before its first guess: that it was given up, and nothing else of it', async ({ browser, baseURL }) => {
-    const told = await player(browser, baseURL)
-    const { page } = told
-    await openDaily(page)
-    await sent(told, [visit, opened])
-    await page.locator('.give-up').click()
-    await page.locator('.give-yes').click()
-    await expect(reveal(page).locator('.result')).toBeVisible()
-    await sent(told, [visit, opened, GAVE_UP])
-    // The finished game loaded again tells nothing.
-    await page.reload()
-    await expect(reveal(page).locator('.result')).toBeVisible()
-    await quiet(told)
-    expect(told.inOrder()).toEqual([visit, opened, GAVE_UP, visit, opened])
-    expectOnlyNames(told, [NAME])
-    await leaveCounted(told)
-  })
-
-  test('a game given up after two guesses: the two, and that it was given up', async ({ browser, baseURL }) => {
+  test('a game given up after two guesses: the two, and that it was given up; before the first guess the page offers no way to give up', async ({ browser, baseURL }) => {
     const told = await player(browser, baseURL)
     const { page } = told
     const wrong = wrongGuesses(2)
     await openDaily(page)
+    await sent(told, [visit, opened])
+    // A game is given up after a guess or not at all: the button is drawn with the first row.
+    await expect(guessBox(page)).toBeVisible()
+    await expect(page.locator('.give-up')).toHaveCount(0)
     await guess(page, wrong[0])
     await guess(page, wrong[1])
     await page.locator('.give-up').click()
     await page.locator('.give-yes').click()
     await expect(reveal(page).locator('.result')).toBeVisible()
     await sent(told, [visit, opened, tried(1), tried(2), GAVE_UP])
+    // The finished game loaded again tells nothing of it.
+    await page.reload()
+    await expect(reveal(page).locator('.result')).toBeVisible()
     await quiet(told)
-    expect(told.inOrder()).toEqual([visit, opened, tried(1), tried(2), GAVE_UP])
+    expect(told.inOrder()).toEqual([visit, opened, tried(1), tried(2), GAVE_UP, visit, opened])
     expectOnlyNames(told, [NAME, ...wrong])
     await leaveCounted(told)
   })
