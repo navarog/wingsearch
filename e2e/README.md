@@ -1305,7 +1305,11 @@ after the line about the scan and before the ground,
 the line "Edited for Wingsearch:" with what was done,
 which is what the build's file of credits says of that plate;
 the line lies inside the credit,
-and the card and the plate's place are painted with the pack's file of that bird.
+and the card and the plate's place are painted with the pack's file of that bird;
+on the phone,
+which has three device pixels to a CSS pixel,
+the plate's place has the larger picture of the same edit where the build's file of credits says the plate has one,
+and the card still has the pack's file.
 The three plates that were looked at with them and left as they are have no such line.
 The credits list has the line in the rows of those seven,
 in as many rows as the build's file of credits has edited plates and in none of the three,
@@ -1317,8 +1321,10 @@ The spec types no list of all edited plates, so a plate that is edited later cha
 In German, Polish and Japanese the line reads as the language file has it, under the plate and in the list, which is in English until a translator has the rows.
 With the silhouettes chosen,
 the page of an edited plate shows the edited picture in the plate's place with the line that says what was done,
+on the phone the larger picture of the same edit where the build's file of credits says the plate has one,
 its card stays the silhouette,
-and of the pack's pictures only that page's own is asked for.
+and of the pack's pictures each page asks for one,
+the file its plate is drawn from.
 That every line of such a credit takes a press at its middle on a first visit (at 1280, 1000 and 390px),
 that nothing moves when the credit arrives late,
 and that the room held for a credit is enough for the longest one,
@@ -1467,7 +1473,8 @@ for a screen with more device pixels than CSS pixels).
 It opens plates of each kind, picked from the build's own credits: with a larger picture from the scan, with one an upscaler enlarged, and without one.
 The pack has no plate that an upscaler enlarged,
 so the spec makes some up:
-it serves the build's file of credits with the mark `upscaled` on every plate whose scan is small enough for an upscaler and that has a larger picture of its scan's own pixels,
+it serves the build's file of credits with the mark `upscaled` on every plate whose scan is small enough for an upscaler,
+that was not edited after the cut and that has a larger picture of its scan's own pixels,
 which is all the page knows of an upscaler,
 and changes nothing else;
 once the pack has such a plate,
@@ -1538,6 +1545,27 @@ so a language is no test of its own:
 a test is the English pass and then four languages at the most,
 so that a language more makes no test longer than that.
 A language is one load, and the page then goes on from card to card and to the other column as the tests of the longest credits do ([open-page.ts](open-page.ts)).
+A plate that was edited after the cut has the larger picture of its edit, which the edit's tool makes and the page is told of in the same word.
+The lists above reach such a plate only by chance,
+so the spec opens some itself,
+picked from the build's credits:
+the first plate with a larger picture of each thing a credit says was done ("background removed",
+"edges softened" alone,
+"recut, edges softened" and so on,
+as far as the pack has each with a larger picture),
+and the first edited plate without a larger picture.
+On a phone with three device pixels each of the first is drawn from `large/<id>.webp`,
+at the size its record pins,
+asked for once and not before the plate is in view;
+with one device pixel it is drawn from the card's picture and no larger one is asked for;
+on both the credit's line "Edited for Wingsearch" says what it said and nothing is said of an upscaler.
+The plate without one is drawn from the card's picture on both.
+With the larger picture held back and then let go nothing in the page may move.
+With the card's picture then drawn in its place,
+as the page drew the plate before it had a larger picture,
+every element must have the same box,
+the bird's own box must be the same within a twentieth of a pixel,
+and the credit must be the same to the word.
 And `ngsw.json` must name no larger picture in a list, the data group of the plates must have room for both files of every plate, and `index.html` and a card's page must name none.
 The browsers with other device pixels are contexts the tests open themselves, which refuse every request that leaves the site as the fixture does.
 
