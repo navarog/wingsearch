@@ -1,7 +1,7 @@
 import { readFileSync } from 'node:fs'
 import { join } from 'node:path'
 import { Locator, Page } from '@playwright/test'
-import { TODAY, ZONE, answerOf, at, atRest, guess, guessBox, helpSheet, openDaily, reveal, rows, wrongGuesses } from './daily'
+import { ZONE, answerOf, at, atRest, guess, guessBox, helpSheet, openDaily, reveal, rows, wrongGuesses } from './daily'
 import { VIEWS, VISITS, counted, leave as endVisit } from './count-stand-in'
 import { test, expect, expectPath, birdCount, birdTile, searchBox, tiles } from './fixtures'
 
@@ -1049,8 +1049,8 @@ test('with a views address, a card over the puzzle that is opened and left by ea
   const [bird] = wrongGuesses(1)
   await guess(page, bird)
   await atRest(page)
-  // The visit, the puzzle's page, and the game that began with the guess.
-  const sent = [`${VISITS} p=/`, `${VIEWS} p=wingsearch-view-birdle e=true`, `${VIEWS} p=wingsearch-birdle-start-${TODAY} e=true`]
+  // The visit, the puzzle on its own line, the view of the puzzle's page, and the guess.
+  const sent = [`${VISITS} p=/`, `${VISITS} p=/birdle`, `${VIEWS} p=wingsearch-view-birdle e=true`, `${VISITS} p=birdle-try-1-unsuccessful e=true`]
   await expect.poll(told.plain).toEqual(sent)
 
   for (const [way, leave] of waysOfAPage(false)) {

@@ -2,6 +2,7 @@ import { existsSync, readFileSync } from 'node:fs'
 import { join } from 'node:path'
 import { Page } from '@playwright/test'
 import { DAILY_TITLE } from '../src/app/daily/daily-route'
+import { GUESS_LIMIT } from '../src/app/daily/daily-clues'
 import { numberOn } from '../src/app/daily/daily-schedule'
 import { DENSE_SCREEN } from '../src/app/page-plate/plate-frame'
 import { Told, events, heard, leave, visitor } from './analytics-stand-in'
@@ -1430,34 +1431,71 @@ test.describe('what Analytics is told', () => {
   })
 })
 
-// The count without cookies (src/app/count.service.ts) is told of a game twice: when it starts and
-// when it ends, with the puzzle's number. The build ships with the address for that empty, and then
-// a game sends nothing (count.spec.ts plays one on the build as it is). Here the page is handed a
-// stand-in address, under the site's published name, where alone anything is counted.
+// The count without cookies (src/app/count.service.ts) is told of Birdle, for every visitor: that
+// Birdle was opened, on a line of its own (`/birdle`), and of a game each guess by its number and by
+// whether it solved the puzzle, and how a game ended that no guess solved. All of it goes to the
+// address the visit goes to. The names hold no bird, no puzzle's number and no day. Each game here
+// is played under the site's published name, where alone anything is counted, with the counter
+// answered by a stand-in; count.spec.ts plays one on the build as it is.
 test.describe('what the count without cookies is told', () => {
   test.skip(({ isMobile }) => isMobile, 'what is sent does not depend on the window: the desktop project')
 
   const visit = `${VISITS} p=/ b=153`
-  const opened = `${VIEWS} p=wingsearch-view-birdle e=true b=153`
-  const start = (number = TODAY) => `${VIEWS} p=wingsearch-birdle-start-${number} e=true b=153`
-  const finish = (number = TODAY) => `${VIEWS} p=wingsearch-birdle-finish-${number} e=true b=153`
+  const opened = `${VISITS} p=/birdle b=153`
+  const tried = (number: number, solved = false) => `${VISITS} p=birdle-try-${number}-${solved ? 'successful' : 'unsuccessful'} e=true b=153`
+  const solvedAt = (number: number) => tried(number, true)
+  const upTo = (number: number) => Array.from({ length: number }, (_, at) => tried(at + 1))
+  const OUT_OF_TRIES = `${VISITS} p=birdle-out-of-tries e=true b=153`
+  const GAVE_UP = `${VISITS} p=birdle-gave-up e=true b=153`
+  /** Every name a game can send, made from the game's limit of guesses. */
+  const EVERY_NAME = ['/', '/birdle', 'birdle-out-of-tries', 'birdle-gave-up',
+    ...Array.from({ length: GUESS_LIMIT }, (_, at) => [`birdle-try-${at + 1}-unsuccessful`, `birdle-try-${at + 1}-successful`]).flat()]
 
-  const player = (browser: Parameters<typeof counted>[0], baseURL: string, consent?: 'granted' | 'denied') =>
-    counted(browser, baseURL, { views: VIEWS, consent, more: ZONE })
+  const player = (browser: Parameters<typeof counted>[0], baseURL: string, consent?: 'granted' | 'denied', views = '') =>
+    counted(browser, baseURL, { views, consent, more: ZONE })
 
   /** Nothing more is on its way: a count leaves when it is made, or within the next second and a tenth. */
   const quiet = (told: Counted) => told.page.waitForTimeout(1500)
+  /** What was sent, in the order it was sent. No more than four requests leave in a second, so the last can follow a little later. */
+  const sent = (told: Counted, expected: string[]) => expect.poll(told.inOrder, { timeout: 10_000 }).toEqual(expected)
+
+  /** A page that was loaded again by a browser that has no record of a visit: the how-to-play sheet opens by itself, and is closed. */
+  async function loadedAnew(page: Page) {
+    await page.reload()
+    await expect(page.locator('app-daily-page h1')).toHaveText('Birdle')
+    await expect(rows(page)).toHaveCount(0)
+    if (await helpSheet(page).evaluate((sheet: HTMLDialogElement) => sheet.open))
+      await helpSheet(page).getByRole('button', { name: 'Start guessing' }).click()
+  }
+
+  /** Clears the results in their sheet, as a visitor does, from the button that opens the sheet. */
+  async function clearResults(page: Page, opener: string) {
+    await page.locator(opener).click()
+    await page.locator('app-daily-stats .clear').click()
+    await page.locator('app-daily-stats .clear-yes').click()
+    await expect(page.locator('app-daily-stats .note')).toHaveText('Cleared.')
+    await page.locator('app-daily-stats .done').click()
+    // The button that opened the sheet can have gone with the cleared game, so the page hands the
+    // focus to "Results" in its head once the browser has drawn the closed sheet. A name typed
+    // before that loses the box's focus to it, and with the focus the list of names it is picked from.
+    await expect(page.locator('.open-stats')).toBeFocused()
+    await expect(rows(page)).toHaveCount(0)
+  }
 
   /**
-   * Every request is made of the path or a fixed name with the puzzle's number, and the two marks the
-   * counter reads (an event, an automated browser): nothing else, so no word of the game.
+   * Every request is a path or one of the fixed names, with the two marks the counter reads (an
+   * event, an automated browser): nothing else, so no word of the game. And no name holds a number
+   * but the number of a guess: not the puzzle's, which the page shows, and no day.
    */
   function expectOnlyNames(told: Counted, words: string[]) {
+    expect(told.counts.length, 'every request that arrived has been read').toBe(told.arrived.length)
     for (const count of told.counts) {
       expect(count.method).toBe('POST')
       expect(count.body).toBeNull()
+      expect(count.to).toBe(VISITS)
       expect(Object.keys(count.fields).filter(name => !['p', 'e', 'b'].includes(name)), `fields of ${count.url}`).toEqual([])
-      expect(count.fields.p).toMatch(/^(\/|wingsearch-view-birdle|wingsearch-birdle-(start|finish)-[0-9]+)$/)
+      expect(EVERY_NAME, count.url).toContain(count.fields.p)
+      expect(count.fields.e, count.url).toBe(count.fields.p.startsWith('/') ? undefined : 'true')
       expect(Object.keys(count.headers)).not.toContain('cookie')
       expect(Object.keys(count.headers)).not.toContain('referer')
       const whole = (decodeURIComponent(count.url) + JSON.stringify(count.headers)).toLowerCase()
@@ -1468,42 +1506,46 @@ test.describe('what the count without cookies is told', () => {
   for (const consent of [undefined, 'denied'] as const) {
     const who = consent ? 'a visitor who declined' : 'a visitor who has not answered'
 
-    test(`${who}, a game that is won: one start at the first guess, one finish at the end, nothing else`, async ({ browser, baseURL }) => {
+    test(`${who}, a game that is won at the fourth guess: Birdle's own line, each guess by its number, the last as the one that solved it, nothing else`, async ({ browser, baseURL }) => {
       const told = await player(browser, baseURL, consent)
       await told.context.grantPermissions(['clipboard-read', 'clipboard-write'])
       const { page } = told
       const wrong = wrongGuesses(3)
 
       await openDaily(page)
-      await expect.poll(told.said).toEqual([visit, opened])
-      // The number that is sent is the one the page shows.
+      await sent(told, [visit, opened])
       await expect(page.locator('.number')).toHaveText(`No. ${TODAY}`)
-      // Opening the page, typing and the two sheets are no start.
+      // Opening the page, typing and the two sheets are told of by nothing.
       await guessBox(page).fill('gre')
       await page.locator('.open-help').click()
       await helpSheet(page).locator('.done').click()
       await page.locator('.open-stats').click()
       await page.locator('app-daily-stats .done').click()
       await quiet(told)
-      expect(told.said()).toEqual([visit, opened])
+      expect(told.inOrder()).toEqual([visit, opened])
 
       await guess(page, wrong[0])
-      await expect.poll(told.said).toEqual([visit, opened, start()])
+      await sent(told, [visit, opened, tried(1)])
       await guess(page, wrong[1])
-      // A page loaded again in the middle of the game is a visit, and no start: the next guess is the third.
+      await sent(told, [visit, opened, tried(1), tried(2)])
+      // A page loaded again in the middle of the game is a visit to Birdle, and tells nothing of the
+      // game it draws: the next guess is the third.
       await page.reload()
       await expect(rows(page)).toHaveCount(2)
-      await expect.poll(told.said).toEqual([visit, opened, start(), visit, opened])
+      await sent(told, [visit, opened, tried(1), tried(2), visit, opened])
+      await quiet(told)
+      expect(told.inOrder()).toEqual([visit, opened, tried(1), tried(2), visit, opened])
       await guess(page, wrong[2])
       await page.locator('button.hint').click()
       await expect(page.locator('.hints li')).toHaveCount(1)
-      await quiet(told)
-      expect(told.said()).toEqual([visit, opened, start(), visit, opened])
+      await sent(told, [visit, opened, tried(1), tried(2), visit, opened, tried(3)])
 
       await guess(page, NAME)
       await expect(reveal(page).locator('.result')).toHaveText('Solved in 4!')
-      await expect.poll(told.said).toEqual([visit, opened, start(), visit, opened, finish()])
-      // Sharing, the results and the finished game loaded again are no second finish.
+      const game = [visit, opened, tried(1), tried(2), visit, opened, tried(3), solvedAt(4)]
+      await sent(told, game)
+      // Sharing, the results and the finished game loaded again tell nothing more of the game: a
+      // solved game has no end but its last guess.
       await reveal(page).locator('button.share').click()
       await shared(page)
       await reveal(page).locator('button.results').click()
@@ -1511,8 +1553,11 @@ test.describe('what the count without cookies is told', () => {
       await page.reload()
       await expect(reveal(page).locator('.result')).toHaveText('Solved in 4!')
       await quiet(told)
-      expect(told.said()).toEqual([visit, opened, start(), visit, opened, finish(), visit, opened])
+      expect(told.inOrder()).toEqual([...game, visit, opened])
       expectOnlyNames(told, [NAME, ANSWER['Scientific name'], ...wrong, 'gre', 'solved', 'won'])
+      // The one digit of a name is the number of a guess, 1 to 4 in this game: not the puzzle's number, which is 8.
+      expect(TODAY).toBeGreaterThan(4)
+      expect([...new Set(told.counts.flatMap(count => count.fields.p.match(/\d+/g) ?? []))].sort()).toEqual(['1', '2', '3', '4'])
 
       // What the browser keeps is the game, and the answer about cookies where one was given. The
       // game's record has no mark of anything sent: those are Google Analytics', after Accept.
@@ -1526,33 +1571,75 @@ test.describe('what the count without cookies is told', () => {
     })
   }
 
-  test('a game lost after eight guesses and a game given up are each one start and one finish', async ({ browser, baseURL }) => {
+  test('a game lost at the limit: every guess as one that did not solve it and, after the last, that the game ran out; the next day\'s game by the same names', async ({ browser, baseURL }) => {
     const told = await player(browser, baseURL)
     const { page } = told
-    const wrong = wrongGuesses(8)
+    const wrong = wrongGuesses(GUESS_LIMIT + 1)
 
     await openDaily(page)
-    for (const name of wrong) await guess(page, name)
+    for (const name of wrong.slice(0, GUESS_LIMIT)) await guess(page, name)
     await expect(reveal(page).locator('.result')).toBeVisible()
+    const lost = [visit, opened, ...upTo(GUESS_LIMIT), OUT_OF_TRIES]
+    await sent(told, lost)
+    // The last wrong guess and the end it brought are two requests, the guess first.
+    expect(told.arrived.slice(-2).map(url => new URL(url).searchParams.get('p')))
+      .toEqual([`birdle-try-${GUESS_LIMIT}-unsuccessful`, 'birdle-out-of-tries'])
     await quiet(told)
-    expect(told.said()).toEqual([visit, opened, start(), finish()])
+    expect(told.inOrder()).toEqual(lost)
 
-    // The next day, with the page left open: a new puzzle with its own number, begun and given up.
+    // The next day, with the page left open: a new puzzle, begun and given up. Its first guess has
+    // the name the first guess of the day before had: nothing tells the two days apart, and Birdle's
+    // own line is not sent again, because no page was loaded.
     await page.clock.fastForward('24:00:00')
     await expect(page.locator('.number')).toHaveText(`No. ${TODAY + 1}`)
     await guess(page, wrong[0])
-    await expect.poll(told.said).toEqual([visit, opened, start(), finish(), start(TODAY + 1)])
+    await sent(told, [...lost, tried(1)])
     await page.locator('.give-up').click()
     await page.locator('.give-yes').click()
     await expect(reveal(page).locator('.result')).toBeVisible()
+    await sent(told, [...lost, tried(1), GAVE_UP])
     await quiet(told)
-    expect(told.said()).toEqual([visit, opened, start(), finish(), start(TODAY + 1), finish(TODAY + 1)])
-    // Lost and given up look the same as won: the name says that a game ended, and not how.
-    expectOnlyNames(told, [NAME, answerOf(TODAY + 1)['Common name'], ...wrong, 'lost', 'gave'])
+    expect(told.inOrder()).toEqual([...lost, tried(1), GAVE_UP])
+    expectOnlyNames(told, [NAME, answerOf(TODAY + 1)['Common name'], ...wrong, 'lost'])
     await leaveCounted(told)
   })
 
-  test('after Accept Google Analytics is told its six events as before, and the count is told the same two', async ({ browser, baseURL }) => {
+  test('a game given up before its first guess: that it was given up, and nothing else of it', async ({ browser, baseURL }) => {
+    const told = await player(browser, baseURL)
+    const { page } = told
+    await openDaily(page)
+    await sent(told, [visit, opened])
+    await page.locator('.give-up').click()
+    await page.locator('.give-yes').click()
+    await expect(reveal(page).locator('.result')).toBeVisible()
+    await sent(told, [visit, opened, GAVE_UP])
+    // The finished game loaded again tells nothing.
+    await page.reload()
+    await expect(reveal(page).locator('.result')).toBeVisible()
+    await quiet(told)
+    expect(told.inOrder()).toEqual([visit, opened, GAVE_UP, visit, opened])
+    expectOnlyNames(told, [NAME])
+    await leaveCounted(told)
+  })
+
+  test('a game given up after two guesses: the two, and that it was given up', async ({ browser, baseURL }) => {
+    const told = await player(browser, baseURL)
+    const { page } = told
+    const wrong = wrongGuesses(2)
+    await openDaily(page)
+    await guess(page, wrong[0])
+    await guess(page, wrong[1])
+    await page.locator('.give-up').click()
+    await page.locator('.give-yes').click()
+    await expect(reveal(page).locator('.result')).toBeVisible()
+    await sent(told, [visit, opened, tried(1), tried(2), GAVE_UP])
+    await quiet(told)
+    expect(told.inOrder()).toEqual([visit, opened, tried(1), tried(2), GAVE_UP])
+    expectOnlyNames(told, [NAME, ...wrong])
+    await leaveCounted(told)
+  })
+
+  test('after Accept Google Analytics is told its six events as before, and the count is told what it is told without', async ({ browser, baseURL }) => {
     const told = await player(browser, baseURL, 'granted')
     await told.context.grantPermissions(['clipboard-read', 'clipboard-write'])
     const { page } = told
@@ -1565,7 +1652,7 @@ test.describe('what the count without cookies is told', () => {
     await shared(page)
     await quiet(told)
 
-    expect(told.said()).toEqual([visit, opened, start(), finish()])
+    expect(told.inOrder()).toEqual([visit, opened, tried(1), solvedAt(2)])
     expect(told.hits.map(hit => [hit.get('en'), ...[...hit].filter(([key]) => key.startsWith('epn.')).map(([key, value]) => `${key.slice(4)}=${value}`)]
       .join(' '))).toEqual([
       'page_view',
@@ -1577,12 +1664,29 @@ test.describe('what the count without cookies is told', () => {
       `puzzle_share puzzle_number=${TODAY}`,
     ])
     // Neither is told of the other: no hit names the counter, and no count holds what a hit holds.
-    for (const hit of told.hits) expect(hit.toString()).not.toMatch(/count\.invalid|goatcounter|birdle-(start|finish)/)
+    for (const hit of told.hits) expect(hit.toString()).not.toMatch(/count\.invalid|goatcounter|birdle-(try|gave|out)/)
     expectOnlyNames(told, [NAME, ...wrong, 'puzzle_', 'guess'])
     await leaveCounted(told)
   })
 
-  test('with storage refused the game is played and counted', async ({ browser, baseURL }) => {
+  // Nothing new goes to the address for page views: with one set, it is sent the view of Birdle's
+  // page as before, and the game goes where the visit goes.
+  test('with a views address too, a game goes to the visits address and the views address is sent the view of the page alone', async ({ browser, baseURL }) => {
+    const told = await player(browser, baseURL, 'denied', VIEWS)
+    const { page } = told
+    await openDaily(page)
+    await guess(page, wrongGuesses(1)[0])
+    await guess(page, NAME)
+    await expect(reveal(page).locator('.result')).toHaveText('Solved in 2!')
+    await sent(told, [visit, opened, `${VIEWS} p=wingsearch-view-birdle e=true b=153`, tried(1), solvedAt(2)])
+    await quiet(told)
+    expect(told.counts.filter(count => count.to === VIEWS).map(count => count.fields.p)).toEqual(['wingsearch-view-birdle'])
+    await leaveCounted(told)
+  })
+
+  // The game is then kept in memory and is gone with the page: a page loaded again has no record
+  // to know the game by, and the game played on it is told from its first guess.
+  test('with storage refused the game is played and counted, and counted again from its first guess once the page is loaded again', async ({ browser, baseURL }) => {
     const told = await player(browser, baseURL)
     await told.context.addInitScript(() => {
       Object.defineProperty(window, 'localStorage', {
@@ -1590,73 +1694,114 @@ test.describe('what the count without cookies is told', () => {
       })
     })
     const { page } = told
-    await openDaily(page)
-    await guess(page, wrongGuesses(1)[0])
-    await guess(page, NAME)
-    await expect(reveal(page).locator('.result')).toHaveText('Solved in 2!')
-    await quiet(told)
-
-    expect(told.said()).toEqual([visit, opened, start(), finish()])
-    await leaveCounted(told)
-  })
-
-  test('results cleared and the day\'s game played again on the same page: no second start and no second finish', async ({ browser, baseURL }) => {
-    const told = await player(browser, baseURL)
-    const { page } = told
-    await openDaily(page)
-    await guess(page, NAME)
-    await expect.poll(told.said).toEqual([visit, opened, start(), finish()])
-
-    await reveal(page).locator('button.results').click()
-    await page.locator('app-daily-stats .clear').click()
-    await page.locator('app-daily-stats .clear-yes').click()
-    await expect(page.locator('app-daily-stats .note')).toHaveText('Cleared.')
-    await page.locator('app-daily-stats .done').click()
-    // The button that opened the sheet went with the cleared game, so the page hands the focus to
-    // "Results" in its head once the browser has drawn the closed sheet. A name typed before that
-    // loses the box's focus to it, and with the focus the list of names it is picked from.
-    await expect(page.locator('.open-stats')).toBeFocused()
-    await guess(page, wrongGuesses(1)[0])
-    await guess(page, NAME)
-    await expect(reveal(page).locator('.result')).toHaveText('Solved in 2!')
-    await quiet(told)
-
-    expect(told.said()).toEqual([visit, opened, start(), finish()])
-    await leaveCounted(told)
-  })
-
-  // The start of that game was sent, so its end is sent too: a start is not left without its finish.
-  test('results cleared in the middle of a game: played to its end on the same page, it is the one start and its finish', async ({ browser, baseURL }) => {
-    const told = await player(browser, baseURL)
-    const { page } = told
-    const wrong = wrongGuesses(2)
+    const wrong = wrongGuesses(1)
     await openDaily(page)
     await guess(page, wrong[0])
-    await expect.poll(told.said).toEqual([visit, opened, start()])
+    await sent(told, [visit, opened, tried(1)])
 
-    await page.locator('.open-stats').click()
-    await page.locator('app-daily-stats .clear').click()
-    await page.locator('app-daily-stats .clear-yes').click()
-    await expect(page.locator('app-daily-stats .note')).toHaveText('Cleared.')
-    await page.locator('app-daily-stats .done').click()
-    await expect(page.locator('.open-stats')).toBeFocused()
-    await expect(rows(page)).toHaveCount(0)
-    // The first guess of the game played again is no second start.
-    await guess(page, wrong[1])
-    await quiet(told)
-    expect(told.said()).toEqual([visit, opened, start()])
+    // A newcomer again, to a browser that kept nothing.
+    await loadedAnew(page)
+    await guess(page, wrong[0])
     await guess(page, NAME)
     await expect(reveal(page).locator('.result')).toHaveText('Solved in 2!')
-    await expect.poll(told.said).toEqual([visit, opened, start(), finish()])
+    await sent(told, [visit, opened, tried(1), visit, opened, tried(1), solvedAt(2)])
     await quiet(told)
-    expect(told.said()).toEqual([visit, opened, start(), finish()])
+    expect(told.inOrder()).toEqual([visit, opened, tried(1), visit, opened, tried(1), solvedAt(2)])
     await leaveCounted(told)
   })
 
-  // The address for views counts every request it is sent, so "once" is the page's to keep, from
-  // the game's own record. Two players are then two games, also where their browsers have one
-  // name and one internet address, which a counter that kept "once" itself would take for one.
-  test('two browsers with one name are two starts and two finishes, each marked as an event', async ({ browser, baseURL }) => {
+  test('results cleared and the day\'s game played again on the same page: nothing of it is told a second time', async ({ browser, baseURL }) => {
+    const told = await player(browser, baseURL)
+    const { page } = told
+    await openDaily(page)
+    await guess(page, wrongGuesses(1)[0])
+    await guess(page, NAME)
+    await sent(told, [visit, opened, tried(1), solvedAt(2)])
+
+    await clearResults(page, 'app-daily-reveal button.results')
+    await guess(page, wrongGuesses(2)[1])
+    await guess(page, wrongGuesses(1)[0])
+    await guess(page, NAME)
+    await expect(reveal(page).locator('.result')).toHaveText('Solved in 3!')
+    await quiet(told)
+
+    expect(told.inOrder()).toEqual([visit, opened, tried(1), solvedAt(2)])
+    await leaveCounted(told)
+  })
+
+  // The game is the one that was begun: its first guesses were told, and no number of a guess is told twice.
+  test('results cleared in the middle of a game: played on, on the same page, it tells the guesses beyond those it had told, and how it ends', async ({ browser, baseURL }) => {
+    const told = await player(browser, baseURL)
+    const { page } = told
+    const wrong = wrongGuesses(4)
+    await openDaily(page)
+    await guess(page, wrong[0])
+    await guess(page, wrong[1])
+    await sent(told, [visit, opened, tried(1), tried(2)])
+
+    await clearResults(page, '.open-stats')
+    // The first two guesses of the game played again have numbers that were told.
+    await guess(page, wrong[2])
+    await guess(page, wrong[3])
+    await quiet(told)
+    expect(told.inOrder()).toEqual([visit, opened, tried(1), tried(2)])
+    await guess(page, wrong[0])
+    await sent(told, [visit, opened, tried(1), tried(2), tried(3)])
+    await page.locator('.give-up').click()
+    await page.locator('.give-yes').click()
+    await expect(reveal(page).locator('.result')).toBeVisible()
+    await sent(told, [visit, opened, tried(1), tried(2), tried(3), GAVE_UP])
+    await quiet(told)
+    expect(told.inOrder()).toEqual([visit, opened, tried(1), tried(2), tried(3), GAVE_UP])
+    await leaveCounted(told)
+  })
+
+  // Nothing is kept for the count, so a page that is loaded again knows a game only by its record,
+  // and the record is what "Clear my results" removes: the game played after that is a game.
+  test('results cleared and the page loaded again: the game played then is told from its first guess, because nothing is kept that could say', async ({ browser, baseURL }) => {
+    const told = await player(browser, baseURL)
+    const { page } = told
+    const wrong = wrongGuesses(1)
+    await openDaily(page)
+    await guess(page, wrong[0])
+    await sent(told, [visit, opened, tried(1)])
+    await clearResults(page, '.open-stats')
+    await loadedAnew(page)
+    await guess(page, wrong[0])
+    await guess(page, NAME)
+    await expect(reveal(page).locator('.result')).toHaveText('Solved in 2!')
+    await sent(told, [visit, opened, tried(1), visit, opened, tried(1), solvedAt(2)])
+    await quiet(told)
+    expect(told.inOrder()).toEqual([visit, opened, tried(1), visit, opened, tried(1), solvedAt(2)])
+    await leaveCounted(told)
+  })
+
+  // A tab that goes out of sight in the middle of a game was counted when it was first seen, and
+  // what is told of the game goes on: a guess is a guess wherever the window is. (A page that was
+  // never in sight tells nothing, of itself or of a game: count.service.spec.ts.)
+  test('a guess made while the page is out of sight is told like any other, once the page has been seen', async ({ browser, baseURL }) => {
+    const told = await player(browser, baseURL)
+    await told.context.addInitScript(() => {
+      let hidden = false
+      Object.defineProperty(Document.prototype, 'visibilityState', { get: () => hidden ? 'hidden' : 'visible' })
+      Object.assign(window, { goOutOfSight: () => { hidden = true; document.dispatchEvent(new Event('visibilitychange')) } })
+    })
+    const { page } = told
+    await openDaily(page)
+    await sent(told, [visit, opened])
+    await page.evaluate(() => (window as never as { goOutOfSight(): void }).goOutOfSight())
+    expect(await page.evaluate(() => document.visibilityState)).toBe('hidden')
+    await guess(page, wrongGuesses(1)[0])
+    await guess(page, NAME)
+    await sent(told, [visit, opened, tried(1), solvedAt(2)])
+    await leaveCounted(told)
+  })
+
+  // What the counter makes of a name it is sent again by the same browser name behind the same
+  // internet address is the counter's own, and no test of this site can show it: the visits
+  // address counts such a name once in eight hours. What is held here is what leaves the site:
+  // each browser sends its own requests, the same names, each event marked as one.
+  test('two browsers with one name each send their own requests, by the same names, each event marked as one', async ({ browser, baseURL }) => {
     const players = [await player(browser, baseURL), await player(browser, baseURL, 'denied')]
     for (const told of players) {
       await openDaily(told.page)
@@ -1667,9 +1812,9 @@ test.describe('what the count without cookies is told', () => {
     }
 
     const [one, other] = players.map(told => told.counts)
-    expect(players.map(told => told.said())).toEqual([[visit, opened, start(), finish()], [visit, opened, start(), finish()]])
+    expect(players.map(told => told.inOrder())).toEqual([[visit, opened, tried(1), solvedAt(2)], [visit, opened, tried(1), solvedAt(2)]])
     expect(one.map(count => count.headers['user-agent'])).toEqual(other.map(count => count.headers['user-agent']))
-    for (const count of [...one, ...other].filter(({ to }) => to === VIEWS)) {
+    for (const count of [...one, ...other].filter(({ fields }) => !fields.p.startsWith('/'))) {
       expect(count.fields.e).toBe('true')
       expect(Object.keys(count.fields)).not.toContain('ns')
     }
