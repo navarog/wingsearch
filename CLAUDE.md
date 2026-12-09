@@ -5504,6 +5504,7 @@ https://www.w3.org/TR/appmanifest/),
 so on a fill that is dark the black logo was one black shape,
 and the logo reached past the safe zone,
 where a mask may cut it.
+On a phone, "iOS, iPadOS, and Android 8 and later fill in the transparency with a background color out of your control" (web.dev, Learn PWA, "Web app manifest").
 Chromium found no icon it could take for any other purpose:
 asked through its debugging interface on a build,
 it answered `manifest-missing-suitable-icon` and `no-acceptable-icon`. iOS took none of the files:
@@ -5543,6 +5544,9 @@ What is here follows the documents, and they leave open which colour a given lau
   the blue that Angular's schematic wrote into the page in 2020,
   while the manifest had the site's own brown,
   and where a browser reads both the page's wins (MDN, "Customize your app's theme and background colors").
+  **The page's colour is not an installed app's alone**:
+  "on some browsers, like Safari on macOS and Chrome on Android, the theme-color meta element value is used to style the browser UI too" (the same page).
+  So a visitor in such a browser has the brown around the page where the blue was, with nothing installed; the pages' own pixels are what they were.
   The test holds the two to each other.
 - **An installed copy gets the icons by the platform's own rules.**
   Chrome on Android looks at the manifest of an installed app when the app is opened,
@@ -5556,6 +5560,9 @@ What is here follows the documents, and they leave open which colour a given lau
 - **The service worker fetches the manifest with every version and no icon by itself.**
   The manifest is a file of the `app` group.
   The icons are files of the lazy `assets` group: no page draws one, and a phone asks for them when the site is installed, with a connection.
+  A browser that can offer the install asks for one on a plain visit as well, to see whether the site can be installed.
+  Measured at the server, Chromium with a profile of its own asked for `192-any.png` (11 kB) and for no other icon, and the tests' browser for none.
+  When Safari asks for the `apple-touch-icon`, on a visit or when the site is added, is in no document that was read, and it was not measured.
   The page names the `apple-touch-icon`,
   so `test/offline-pictures.test.mjs` would ask for it in the list the worker fetches by itself;
   it is an entry of that test's `LEFT_TO_THE_VISIT`,
@@ -5813,7 +5820,10 @@ Two things keep the pictures now, the same two as for the fonts:
   and a visitor keeps those of the pages they have read.
   The files of the maps of recorded sightings (`assets/data/bird-sightings/`): a data group of their own as well, with room for every bird's file and the list.
   The cookie question's two pictures (112 kB): only a visitor who has not answered sees them.
-  The icons of the installed app (`assets/icons/pwa/`): no page draws them, and a phone asks for them when the site is installed (see "The icons of the installed app").
+  The icons of the installed app (`assets/icons/pwa/`):
+  no page draws them,
+  a phone asks for them when the site is installed,
+  and a browser that can offer the install asks for one of them on a visit (see "The icons of the installed app").
   And seven symbols that are in the folder and that nothing draws, which are the `!` lines of the group.
 - **What the page has loaded is handed to the worker**:
   [src/app/offline-files.ts](src/app/offline-files.ts) asks again for every file under `assets/` and `media/` that the page loaded before the worker took control.
