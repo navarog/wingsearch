@@ -1685,7 +1685,7 @@ by a language's own name,
 its English name and its code;
 the tag "partly translated" on a language that is only listed and on no other;
 the arrow keys and Escape;
-that a row is a button and no element of the page holds an address with a language in it;
+that a row is a button and no element of the list holds an address with a language in it;
 the panel inside the window with a language in use that reads right to left;
 the way to the dialog about helping with a language,
 at the panel's foot;

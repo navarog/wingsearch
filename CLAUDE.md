@@ -1171,7 +1171,7 @@ the panel hung from the button with two columns and the sheet on a phone,
 the search field,
 the tag of a language that is only partly there,
 the keyboard,
-that no element holds an address with a language in it,
+that no element of the list holds an address with a language in it,
 the way to the dialog about helping with a language,
 the panel inside the window at eighteen sizes of the window and above its button where the room is there,
 and with the cookie question unanswered every part of the open picker taking a press at its middle at three sizes.
@@ -3223,7 +3223,10 @@ and a visitor who does not read English had to open the filters to find the sele
   A pick closes the panel and gives the keyboard back as well.
   The panel also closes when the keyboard leaves the picker and on a press elsewhere on the page.
 - **A row is a button, never a link.**
-  No element of the page holds an address with a language in it: a tag that reports the address of a clicked link to another host would be told the language.
+  The picker puts no address with a language in it into an element of the page: a tag that reports the address of a clicked link to another host would be told the language.
+  The list holds no such address, with the picker open and after a pick.
+  One part of the site does hold one, and it is not the picker's: the row of names of the part about the bird, on the page of a bird that has that part.
+  Its links are the card's own address with what the address bar holds of the view, so with `lang` wherever the address carries it (see "The bird side of a bird's page").
   A pick is handed to the form (`pick`), which goes through `ViewAddressService.choose()` (next section).
 - **The list and the browser are two tokens**, `SITE_LANGUAGES` and `BROWSER_LANGUAGES` in `view-address.service.ts`.
   The first is `i18n/languages.json` and the second `navigator.languages`.
