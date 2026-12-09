@@ -28,9 +28,9 @@ import re
 from sightings_read import Broken
 
 # The word GBIF's record gives a download that is finished and can be read. It was read in the records of
-# three finished downloads on 9 December 2026 (it had been written here from memory before that). If a
-# finished download's record says another word, this is the one line to change, and the sentence that stops
-# the command prints the word the record has.
+# finished downloads on 9 December 2026 (it had been written here from memory before that). If a finished
+# download's record says another word, this is the one line to change, and the sentence that stops the
+# command prints the word the record has.
 FINISHED = 'SUCCEEDED'
 
 # The licences a download of the request can state (the strictest among its datasets), each with the name a

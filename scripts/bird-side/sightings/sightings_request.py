@@ -13,9 +13,10 @@ for GBIF's notice is a place to fill in).
 
 The text is one: SQL below, with the names in the one place that changes. It is the text of the request the
 tool's first download was made from, with two changes. That request asked for records whose status is
-`PRESENT`, which no record has: the word is `DETECTED`. And it asked for the birds by numbers (`specieskey IN`)
-beside six names; a download's own keys are codes and not those numbers, so the birds are asked by name alone
-(`species IN`), the names in their order and each in single quotes.
+`PRESENT`; in a download a record's status is `DETECTED` or `NOT_DETECTED`, so the word is `DETECTED`. And it
+asked for the birds by numbers (`specieskey IN`) beside six names; a download's own keys are codes and not
+those numbers, so the birds are asked by name alone (`species IN`), the names in their order and each in
+single quotes.
 
 Which names. The table of names (names.tsv) says of every name whether a request asks for it (its column
 `asked`):

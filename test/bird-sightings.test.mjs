@@ -6,7 +6,9 @@
 // bird; sightings_take_in.py is the one way those come into the repository, and sightings_check.py holds
 // the repository to what it wrote. This file runs, with no file of counts at hand:
 //
-//   scripts/bird-side/sightings/test_sightings.py   the tool's own tests, on made-up counts
+//   scripts/bird-side/sightings/test_sightings.py   the tool's own tests, on made-up counts: a file whose keys
+//                                                   are codes, every line joined to its card by the bird's
+//                                                   name, the table of names, the request the tool writes
 //   scripts/bird-side/sightings/test_take_in.py     the way in and the check, on runs it makes itself in
 //                                                   folders of temporary files, and on planted faults
 //   scripts/bird-side/sightings/sightings_check.py  the repository as it is
@@ -46,6 +48,24 @@ test('the tool that draws the maps passes its own tests', needsPython, () => {
   assert.ok(ok, done.stdout + done.stderr)
   assert.ok(count >= 60, `${count} tests ran`)
   assert.doesNotMatch(done.stderr, /skipped/, 'a test of the tool skipped itself')
+  // How a line of the file finds its card, and what the tool asks for: each is the name of a test that must
+  // go on being tried, whatever else is added.
+  const tests = read(`${HERE}/test_sightings.py`)
+  for (const name of [
+    'test_a_file_whose_keys_are_codes_is_read_and_every_line_is_joined_by_its_name',
+    'test_a_line_whose_name_is_no_cards_goes_by_a_number_of_the_table_of_keys',
+    'test_it_gives_every_card_its_own_name_and_a_name_to_one_card',
+    'test_a_table_that_breaks_its_rules_is_refused_in_one_sentence',
+    'test_one_changed_cell_turns_a_name_to_be_confirmed_into_a_joined_one',
+    'test_a_name_with_lines_in_two_files_is_refused_and_named',
+    'test_the_named_places_are_in_and_out',
+    'test_the_boxes_stand_on_whole_and_half_degrees_and_on_no_border_of_a_state',
+    'test_a_name_joined_for_a_region_gives_the_card_its_squares_inside_and_counts_the_others_apart',
+    'test_the_full_request_is_the_first_downloads_with_two_changes',
+    'test_a_request_that_follows_it_names_only_the_given_cards_and_no_name_the_full_one_asks',
+    'test_it_proposes_names_for_the_cards_without_a_line_and_joins_nothing',
+  ])
+    assert.match(tests, new RegExp(`^    def ${name}\\(self\\):$`, 'm'), name)
 })
 
 test('the way in takes a run of a download, refuses what must not come in, and the check names every planted fault', needsPython, () => {
@@ -66,6 +86,8 @@ test('the way in takes a run of a download, refuses what must not come in, and t
     'test_every_text_of_a_piece_is_a_fixed_word_or_a_named_text_of_its_record',
     'test_a_map_of_sightings_draws_no_line_but_the_coasts',
     'test_all_the_records_are_of_one_download',
+    'test_a_run_of_two_files_read_as_one_names_both_downloads',
+    'test_a_name_joined_for_a_region_is_said_by_the_record_as_the_table_of_names_says_it',
   ])
     assert.match(tests, new RegExp(`^    def ${name}\\(self\\):$`, 'm'), name)
 })
@@ -185,9 +207,25 @@ test('the frame’s words are the first lines of the sightings’ approved list,
 // Every line of the sightings' approved list is a row of every language file, so that a translator has it
 // (scripts/bird-side/add-labels.py reads this list after the pages' own); until one has written it, a word
 // is shown in English.
+//
+// But for one kind of line: the legend's line of a map whose records are filed under a name that is the
+// bird's in one region alone ("records filed under T. guttata, Australia only"). It is a bird's name and a
+// region's, which the tool's own tests hold to the table of names; no language file has it as a row yet,
+// and a map shows it as it is written, in every language.
+const FILED_UNDER = /^records filed under [A-Z]\. [a-z-]+(?: [a-z-]+)*, [A-Z][A-Za-z ]* only$/
 test('the fixed words of the sightings are rows of every language file, and the script that adds them reads their list', () => {
-  const approved = read(`${HERE}/labels-approved.txt`).split('\n').filter(line => line)
+  const lines = read(`${HERE}/labels-approved.txt`).split('\n').filter(line => line)
+  const approved = lines.filter(line => !FILED_UNDER.test(line))
   assert.ok(approved.length > 6, `${approved.length} lines`)
+  // The lines that are left out here stand last in the list, and each is a name and a region of the table.
+  const filed = lines.filter(line => FILED_UNDER.test(line))
+  assert.deepEqual(lines.slice(lines.length - filed.length), filed, 'a line about a name and its region stands among the other words')
+  const regions = read(`${HERE}/names.tsv`).split('\n').slice(1).map(row => row.split('\t')).filter(row => row[6])
+  assert.equal(filed.length, new Set(regions.map(row => `${row[2]}\t${row[6]}`)).size, 'a line for each name that is joined for a region, and no other')
+  for (const line of ['records filed under T. guttata, Australia only', 'records filed under A. novaeseelandiae major, New Zealand only'])
+    assert.match(line, FILED_UNDER)
+  for (const line of ['Counted by half-degree square.', 'records filed under Taeniopygia guttata, Australia only', 'records filed under T. guttata'])
+    assert.doesNotMatch(line, FILED_UNDER)
   const languages = files('src/assets/data/i18n').filter(name => name.endsWith('.json'))
   assert.ok(languages.length >= 11, `${languages.length} language files`)
   for (const language of languages) {
