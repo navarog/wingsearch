@@ -3,6 +3,8 @@
 
 The site's own words in the part about the bird are the lines of build/page/sections/labels-approved.txt,
 which comes in with the pages (take-in.py), and each is a row of the Other sheet of every workbook. The
+words of the maps of recorded sightings, and of the frame a page shows a bird's two maps in, are the lines
+of a second list, sightings/labels-approved.txt, and are rows in the same way. The
 workbooks are binary and several branches edit them, so the rows are added by a script that can be run
 again and not by hand: on a newer master, take master's i18n/*.xlsx and src/assets/data/i18n/*.json and
 run this once more. take-in.py says when a newer hand-over brings a line that has no row yet.
@@ -12,8 +14,8 @@ run this once more. take-in.py says when a newer hand-over brings a line that ha
 
 It does three things, each a no-op when already done:
 
-  1. appends the lines that i18n/template.xlsx lacks to its Other sheet, in the order of the list
-     (the English text is the key; the Translated cell is left empty);
+  1. appends the lines that i18n/template.xlsx lacks to its Other sheet, in the order of the lists,
+     the pages' first (the English text is the key; the Translated cell is left empty);
   2. runs scripts/transform/sync-i18n-sheets.py, which copies the template's new Other rows into
      every language workbook;
   3. runs scripts/transform/run.py language-to-json, which regenerates src/assets/data/i18n/*.json.
@@ -48,10 +50,24 @@ def load(path, name):
     return module
 
 
-def labels():
-    """The lines of the approved list, in its order. A line is a label as it stands: the list has no comments."""
-    with open(os.path.join(HERE, 'build', 'page', 'sections', 'labels-approved.txt'), encoding='utf-8') as f:
-        return [line for line in f.read().split('\n') if line.strip()]
+# The approved lists, in the order their lines become rows: the pages' own, which comes in with the pages,
+# and the list of the maps of recorded sightings and of the frame of a bird's two maps.
+LISTS = (
+    os.path.join(HERE, 'build', 'page', 'sections', 'labels-approved.txt'),
+    os.path.join(HERE, 'sightings', 'labels-approved.txt'),
+)
+
+
+def labels(lists=LISTS):
+    """The lines of the approved lists, in their order, each once. A line is a label as it stands: a list has
+    no comments. A line that stands in both lists is one row, as a text of the sheet is."""
+    lines = []
+    for path in lists:
+        with open(path, encoding='utf-8') as f:
+            for line in f.read().split('\n'):
+                if line.strip() and line not in lines:
+                    lines.append(line)
+    return lines
 
 
 def main():

@@ -2,6 +2,8 @@ import { Component, ElementRef, HostBinding, HostListener, Input, OnChanges, OnD
 import { Subscription } from 'rxjs'
 import { DEFAULT_LANGUAGE } from '../store/languages'
 import { TranslatePipe } from '../translate.pipe'
+import { BirdSightings } from '../bird-sightings/bird-sightings.service'
+import { FRAME_WORDS, MapFrame, View } from '../bird-sightings/map-frame'
 import { BASE_FROM, BASE_TO, readBase, readPart } from './bird-side-markup'
 import { BirdSide, BirdSideService } from './bird-side.service'
 
@@ -25,12 +27,19 @@ const A_FIGURE = /^[a-z0-9-]+$/
  *   - a link to another place of the part scrolls the page there, under the page's bar, and changes
  *     nothing in the address; a link that leaves the site opens a tab of its own;
  *   - Escape closes an open box and not the page with it.
+ *
+ * A bird can also have a map of recorded sightings (`seen`, see `BirdSightingsService`), a piece that
+ * is read and held to the same lists. Where the page has both, the two maps share one frame in the
+ * Range section (`MapFrame`): the sightings are shown first, and the part's own map with its legend
+ * and its lines, moved into the frame whole and unchanged, is the other view. The lands of the world
+ * are in the page once, in the map of the view that is on. A bird that has the sightings and no part
+ * gets the frame alone, under a heading of its own.
  */
 @Component({
   standalone: false,
   selector: 'app-bird-side',
   template: '',
-  styleUrls: ['./bird-side.component.scss'],
+  styleUrls: ['./bird-side.component.scss', '../bird-sightings/map-frame.scss'],
 })
 export class BirdSideComponent implements OnChanges, OnDestroy {
   private host = inject<ElementRef<HTMLElement>>(ElementRef).nativeElement
@@ -38,6 +47,8 @@ export class BirdSideComponent implements OnChanges, OnDestroy {
   private sides = inject(BirdSideService)
 
   @Input() side: BirdSide | null
+  /** The bird's map of recorded sightings, where it has one. */
+  @Input() seen: BirdSightings | null = null
   /** The id of the card whose page the part ends: the card's address is `card/<id>`, from the site's base. */
   @Input() card: number | null = null
 
@@ -45,6 +56,7 @@ export class BirdSideComponent implements OnChanges, OnDestroy {
   @HostBinding('attr.lang') readonly lang = 'en'
 
   private drawn: BirdSide | null = null
+  private drawnSeen: BirdSightings | null = null
   private sheets: string[] = []
   // The site's own words of the part, as the page has them, and its own names of controls and regions.
   private labels: [Element, string][] = []
@@ -55,7 +67,10 @@ export class BirdSideComponent implements OnChanges, OnDestroy {
   private jumps = new Map<Element, string>()
   private watcher: IntersectionObserver | null = null
   private pictures: HTMLImageElement[] = []
+  // The map that holds the lands, or is to hold them: the map of the view that is on.
   private map: Element | null = null
+  private maps: Partial<Record<View, Element>> = {}
+  private frame: MapFrame | null = null
   private base: Subscription | null = null
 
   constructor() {
@@ -71,7 +86,7 @@ export class BirdSideComponent implements OnChanges, OnDestroy {
 
   // The page is used again for the next bird.
   ngOnChanges(): void {
-    if (this.side !== this.drawn)
+    if (this.side !== this.drawn || this.seen !== this.drawnSeen)
       this.draw()
   }
 
@@ -87,6 +102,8 @@ export class BirdSideComponent implements OnChanges, OnDestroy {
     this.base = null
     this.pictures = []
     this.map = null
+    this.maps = {}
+    this.frame = null
     this.labels = []
     this.names = []
     this.spoken.clear()
@@ -99,25 +116,56 @@ export class BirdSideComponent implements OnChanges, OnDestroy {
   private draw() {
     this.clear()
     const side = this.drawn = this.side
-    if (!side)
+    const seen = this.drawnSeen = this.seen
+    if (!side && !seen)
       return
-    const { nodes, refused } = readPart(side.part + side.boxes)
-    if (!nodes) {
-      console.error(`The part about the bird was not drawn (${side.slug}): ${refused}.`)
-      return
+    let nodes: DocumentFragment | null = null
+    if (side) {
+      const read = readPart(side.part + side.boxes)
+      if (!read.nodes) {
+        console.error(`The part about the bird was not drawn (${side.slug}): ${read.refused}.`)
+        return
+      }
+      nodes = read.nodes
+      this.sheets = side.sheets.filter(name => /^sheet-[a-z0-9-]+$/.test(name))
+      this.host.classList.add(...this.sheets)
+      this.own(nodes, side.labels)
+      this.links(nodes)
+      this.pictures = Array.from(nodes.querySelectorAll<HTMLImageElement>('img[data-figure]'))
+        .filter(picture => A_FIGURE.test(picture.dataset.figure))
+      this.maps.range = Array.from(nodes.querySelectorAll('svg g')).find(group => this.placeOfBase(group))
     }
-    this.sheets = side.sheets.filter(name => /^sheet-[a-z0-9-]+$/.test(name))
-    this.host.classList.add(...this.sheets)
+    const piece = seen ? this.pieceOf(seen, nodes) : null
+    if (piece) {
+      this.own(piece, seen.labels)
+      this.maps.seen = Array.from(piece.querySelectorAll('svg g')).find(group => this.placeOfBase(group))
+      nodes = this.framed(piece, nodes)
+    }
+    if (!nodes)
+      return
+    this.map = this.maps[this.frame?.on ?? 'range'] ?? null
 
-    // The site's own words, which the file names. A title or a name of the bird's page carries the same
-    // mark and is left as it is: the page's own texts are English in every language.
-    const own = new Set(side.labels ?? [])
-    this.labels = Array.from(nodes.querySelectorAll('[data-label]'))
+    this.host.replaceChildren(nodes)
+    this.relabel()
+    this.watch()
+  }
+
+  /**
+   * The site's own words in what is about to be drawn, which its file names. A title or a name of the
+   * bird's page carries the same mark and is left as it is: the page's own texts are English in every
+   * language.
+   */
+  private own(nodes: ParentNode, labels: string[] | undefined) {
+    const own = new Set(labels ?? [])
+    this.labels.push(...Array.from(nodes.querySelectorAll('[data-label]'))
       .map((element): [Element, string] => [element, element.textContent])
-      .filter(([, text]) => own.has(text))
-    this.names = Array.from(nodes.querySelectorAll('[aria-label]'))
+      .filter(([, text]) => own.has(text)))
+    this.names.push(...Array.from(nodes.querySelectorAll('[aria-label]'))
       .map((element): [Element, string] => [element, element.getAttribute('aria-label')])
-      .filter(([, name]) => own.has(name))
+      .filter(([, name]) => own.has(name)))
+  }
+
+  private links(nodes: ParentNode) {
     // The card's own address, with what the address bar holds of the view. It is not always the address
     // bar's: a guessed bird's card is open over the daily puzzle at the puzzle's address, and a place
     // of the part opened in a tab of its own from there has to be the bird's page and not the puzzle.
@@ -135,13 +183,96 @@ export class BirdSideComponent implements OnChanges, OnDestroy {
         link.setAttribute('rel', 'noopener noreferrer')
       }
     }
-    this.pictures = Array.from(nodes.querySelectorAll<HTMLImageElement>('img[data-figure]'))
-      .filter(picture => A_FIGURE.test(picture.dataset.figure))
-    this.map = Array.from(nodes.querySelectorAll('svg g')).find(group => this.placeOfBase(group)) ?? null
+  }
 
-    this.host.replaceChildren(nodes)
-    this.relabel()
-    this.watch()
+  // ---- the map of recorded sightings, and the frame the two maps share ----
+
+  /**
+   * The piece of recorded sightings, read and held to the lists like a part: one element, with no link
+   * in it and no id that the part has. A piece that is anything else is not drawn, and the page is the
+   * page without it.
+   */
+  private pieceOf(seen: BirdSightings, part: DocumentFragment | null): Element | null {
+    const read = readPart(seen.piece)
+    const piece = read.nodes?.childElementCount === 1 ? read.nodes.firstElementChild : null
+    const ids = (within: ParentNode) => Array.from(within.querySelectorAll('[id]')).map(element => element.id)
+    const refused = read.refused
+      ?? (!piece?.matches('div.seen') ? 'it is not one piece of a page'
+        : piece.querySelector('a, button, img') ? 'it holds a link, a button or a picture'
+          : part && [piece.id, ...ids(piece)].some(id => id && ids(part).includes(id)) ? 'an id of it is an id of the part about the bird'
+            : null)
+    if (refused) {
+      console.error(`The map of recorded sightings was not drawn (${seen.slug}): ${refused}.`)
+      return null
+    }
+    return piece
+  }
+
+  /**
+   * Puts the piece into its frame and the frame into the page. With the part: in the Range section, in
+   * the place of the range map, which becomes the frame's other view. Without it, or in a part that has
+   * no range map: alone, under a heading of its own.
+   */
+  private framed(piece: Element, part: DocumentFragment | null): DocumentFragment {
+    const range = part?.querySelector('section.sx-range > div.sx-map') ?? null
+    this.frame = new MapFrame(piece, range, to => this.turned(to), view => this.told(view))
+    this.labels.push(...this.frame.labels)
+    this.names.push(...this.frame.names)
+    if (range)
+      return part
+    const section = document.createElement('section')
+    section.className = 'part sx-part sx-seen'
+    const heading = document.createElement('h2')
+    heading.textContent = FRAME_WORDS.sightings
+    this.labels.push([heading, FRAME_WORDS.sightings])
+    section.append(heading, this.frame.element)
+    const main = part?.querySelector('main.bird')
+    if (main) {
+      main.appendChild(section)
+      return part
+    }
+    const alone = document.createElement('main')
+    alone.classList.add('bird', 'sx')
+    section.classList.add('first')
+    alone.appendChild(section)
+    // A part without its `main` (no part of the site is) keeps everything it has, and the map follows it.
+    const nodes = part ?? document.createDocumentFragment()
+    nodes.appendChild(alone)
+    return nodes
+  }
+
+  /**
+   * Another view has been put on. The lands of the world are in the page once: they go with the view,
+   * from the map that had them into the map that is shown, and lands that arrive later go there too.
+   */
+  private turned(to: View) {
+    const [from, next] = [this.map, this.maps[to] ?? null]
+    this.map = next
+    const [out, into] = [from && this.marksOf(from), next && this.marksOf(next)]
+    if (!out || !into || from === next)
+      return
+    for (let node = out.from.nextSibling; node && node !== out.to;) {
+      const following = node.nextSibling
+      next.insertBefore(node, into.to)
+      node = following
+    }
+  }
+
+  /** What a screen reader is told once a view is on: the sentence, with the view's name as its chip has it. */
+  private told(view: View): string {
+    const word = view === 'seen' ? FRAME_WORDS.sightings : FRAME_WORDS.range
+    const sentence = this.translate.transform(FRAME_WORDS.shown)
+    const told = this.frame?.told
+    if (told) {
+      const language = this.translate.language()
+      const spoken = language !== DEFAULT_LANGUAGE && !this.translate.inEnglish(FRAME_WORDS.shown) && !this.translate.inEnglish(word)
+      if (spoken)
+        told.setAttribute('lang', language)
+      else
+        told.removeAttribute('lang')
+    }
+    // A translation that has lost the place of the view's name is not used.
+    return (sentence.includes('{view}') ? sentence : FRAME_WORDS.shown).replace('{view}', this.translate.transform(word))
   }
 
   private relabel() {
@@ -171,7 +302,8 @@ export class BirdSideComponent implements OnChanges, OnDestroy {
    * place has its size from the start, so nothing moves when its file arrives.
    */
   private watch() {
-    const places: Element[] = [...this.pictures, ...(this.map ? [this.map.closest('svg')] : [])]
+    // Both maps of a frame: the one that is not shown is nowhere, and is near when it is turned to.
+    const places: Element[] = [...this.pictures, ...Object.values(this.maps).filter(map => map).map(map => map.closest('svg'))]
     if (!places.length)
       return
     if (typeof IntersectionObserver === 'undefined') {
@@ -194,11 +326,12 @@ export class BirdSideComponent implements OnChanges, OnDestroy {
         place.src = `assets/bird-side/${place.dataset.figure}.webp`
       return
     }
-    const map = this.map
-    if (!map || this.base)
+    if (!this.map || this.base)
       return
     this.base = this.sides.mapBase().subscribe(file => {
-      const place_ = this.placeOfBase(map)
+      // Into the map of the view that is on now, which can be another than when the lands were asked for.
+      const map = this.map
+      const place_ = map && this.placeOfBase(map)
       if (file === null || !place_)
         return
       const { nodes, refused } = readBase(file)
@@ -209,12 +342,18 @@ export class BirdSideComponent implements OnChanges, OnDestroy {
     })
   }
 
-  /** The two marks in a map between which the lands go, while nothing stands between them. */
-  private placeOfBase(group: Element): { to: Node } | null {
+  /** The two marks in a map between which the lands go. */
+  private marksOf(group: Element): { from: Node, to: Node } | null {
     const marks = Array.from(group.childNodes).filter(node => node.nodeType === Node.COMMENT_NODE)
     const from = marks.find(node => (node as Comment).data === BASE_FROM)
     const to = marks.find(node => (node as Comment).data === BASE_TO)
-    return from && to && from.nextSibling === to ? { to } : null
+    return from && to ? { from, to } : null
+  }
+
+  /** The place of the lands in a map, while nothing stands between its two marks. */
+  private placeOfBase(group: Element): { to: Node } | null {
+    const marks = this.marksOf(group)
+    return marks && marks.from.nextSibling === marks.to ? { to: marks.to } : null
   }
 
   private fetchAll() {

@@ -1,0 +1,20 @@
+{
+ "bird": "Anarhynchus frontalis",
+ "fills": [
+  {
+   "area": "NZ-region-north-island"
+  },
+  {
+   "area": "NZ-region-south-island"
+  },
+  {
+   "area": "NZ-CAN"
+  },
+  {
+   "area": "NZ-BOP"
+  },
+  {
+   "area": "NZ-OTA"
+  }
+ ]
+}
