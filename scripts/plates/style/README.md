@@ -16,8 +16,8 @@ and `npm run test:data` holds the pack to that where the scans are at hand (`PLA
 
 | file | what it is |
 |---|---|
-| `plate_style.py` | the tool: `new`, `apply`, `measure`, `pin`, `check`. Plain code, no model. Same scan, record and masks, same bytes. |
-| `plate_view.py` | the pictures a person or an agent looks at: the scan with a grid, the plate as the site draws it, before and after, the closer look. Changes nothing. |
+| `plate_style.py` | the tool: `new`, `apply`, `measure`, `pin`, `large`, `check`. Plain code, no model. Same scan, record and masks, same bytes. |
+| `plate_view.py` | the pictures a person or an agent looks at: the scan with a grid, the plate as the site draws it, before and after, the closer look, the larger picture as a phone draws it. Changes nothing. |
 | `make_masks.py` | the one step that runs a model: boxes and points in, 1-bit masks out, saved with their SHA-256. Run by hand, on a machine that has the weights; nothing else needs it. |
 | `masks/` | the masks of the pack's edited plates, `<card id>.<name>.png`: 1-bit PNGs the size of the scan after its quarter turn. The pack's record pins each by SHA-256. |
 | `test_plate_style.py` | tests on plates the test draws itself; each check has a planted fault that must turn it red. |
@@ -70,6 +70,7 @@ Run from the repository's root, with numpy, pillow and scipy in the versions of
 
 ```sh
 S=scripts/plates/style
+export PYTHONDONTWRITEBYTECODE=1   # Python then leaves no __pycache__ beside the tool, on which test/plate-style.test.mjs fails
 
 # 0. begin the record: the pack's pins and cut settings, nothing decided
 python $S/plate_style.py new --id <id> --scan <scan> --out <work>
@@ -94,7 +95,13 @@ python $S/plate_style.py pin --record <work>/<id>.json --scan <scan> --picture <
 python scripts/plates/import-plates.py
 node scripts/plates/plate-boxes.mjs
 
-# every edited plate of the pack again, byte for byte; --green also measures each again
+# 5. the larger picture for a card's page ("The larger picture", below): make it and look at it, then pin it
+python $S/plate_style.py large --id <id> --scan <scan> --out <work>/large
+python $S/plate_view.py large --id <id> --scan <scan> --larger <work>/large/<id>.webp --out <work>/views
+python $S/plate_style.py large --id <id> --scan <scan> --pin
+python scripts/plates/import-plates.py
+
+# every edited plate of the pack again, and every larger picture of one, byte for byte; --green also measures each again
 python $S/plate_style.py check --scans <folder with the fetched files> [--green]
 python $S/plate_view.py verify --id <id> --scan <scan> --before <the cutter's picture> --out <views>   # a pinned plate, looked at again
 cd $S && python -m unittest test_plate_style        # about five minutes
@@ -125,11 +132,93 @@ It writes one line of `records.json`, the plate's, and leaves every other byte o
 `check` makes every edited picture of the pack again and compares it with what its record pins
 and with the pack's file; the credit must be the words the operations make; every mask must be
 the file its record pins, and `masks/` must hold no file that no record names.
-With `--green` it measures every plate again, and a red check fails.
+It makes every larger picture of an edited plate again in the same way ("The larger picture",
+below).
+With `--green` it measures every plate again, and its larger picture at that picture's own size,
+and a red check fails.
 `check --records <work>` does the same for the records of a work folder; there a record may be
 kept to show a fault, so stored red checks are named and passed unless `--green` is given, and a
 record that is held (`"held": {"by": "verifier", "why": "..."}`) or whose bird's mask was made by
 hand is named.
+
+## The larger picture
+
+A card's page draws a plate larger than the card does, and a screen with more device pixels than
+CSS pixels is given a second file where the plate has one,
+`src/assets/cards/birds-plates/large/<id>.webp` ("The larger picture on a card's page" in
+[../README.md](../README.md)).
+For a plate that was not edited that file is the cutter's cut-out.
+The cut-out alone of an edited plate is the plate before its edit, so the larger picture of an
+edited plate is made here.
+
+**It is the same edit.**
+The edit is made once, at the scan's size, from the same scan, the same operations and the same
+pinned masks (`edit()`); the two pictures differ in the last step alone.
+`to_card()` scales the edit into the card's picture; `to_page()` scales it to the size the pack's
+rule gives, with the same scaling (colours weighted by opacity, nothing sharpened).
+Where the rule's size is the scan's own, nothing is scaled at all: every pixel is the scan's, with
+the edit's opacity.
+A fade is laid at the scan's size, before either scaling, so it covers the same part of the plate
+in both files.
+No mask is made again and no model runs.
+
+**It holds the part of the plate that the card's picture shows.**
+A card's page lays a larger picture into the box round the drawn pixels of the card's picture
+(`src/assets/data/plate-boxes.json`).
+An edit clears pixels at the edges of the box the cut was fitted by (a background that was taken
+away at an edge, a fade that ends in nothing), so that box can be smaller than the fitted one.
+`shown_box()` reads it from the card's picture as it is written and takes the same part of the
+edit, to whole pixels of the scan; a larger picture of the whole fitted box would lie beside the
+bird of the card's picture when the page lays it.
+The tests draw a plate whose fade ends inside the fitted box and hold the larger picture, made
+small again and laid into that box, to the card's picture.
+
+**The rule is the pack's**, read from the cutter: the part is fitted into `PAGE_BOX` and is never
+made larger than the scan has it (`page_size`), a plate has a larger picture only where it is at
+least `WORTH` times as wide as that part is on the card, and the WebP quality is the cutter's for
+its kind (`quality()`).
+A plate whose scan has too few pixels gets none, and no upscaler has a part in an edited plate's
+picture.
+
+`large --out <folder>` makes the picture, measures it and prints the entry of the record;
+`large --pin` writes the file into the pack and `"large"` into the plate's line of
+`../records.json`, in the cutter's words and beside `edit`, not in it:
+
+```json
+"large": {"size": [562, 903], "bytes": 0, "sha256": "...", "scan": [562, 903]}
+```
+
+`size` is the picture's width and height, `scan` the width and height of that part in the scan.
+`large --take-out` takes both away again.
+`pin` of an edit takes a larger picture that the plate had away as well: it was of the plate
+before that edit.
+
+**What is measured before it is written.**
+Its size is the rule's for the part its card shows.
+`colours` and `paint` (RULES.md) are measured at the larger picture's own size, against the scan
+scaled the same way: where the picture is opaque its colours are the scan's, its opacity is the
+edit's, and where it is see-through no paper tone is mixed in.
+`large` refuses to write a picture with a red check.
+
+**What holds it afterwards.**
+`check` makes each pinned larger picture again and fails on one that differs, on a pinned one the
+rule does not give, on a size that is not the rule's, on an upscaler's name, on a file in
+`large/` that no record pins, and on a pack file that is not the pinned one.
+`../cut-plate.py --check` does not make it; it refuses the cutter's own cut-out pinned under an
+edited plate's name.
+The import (`../import-plates.py`) reads no scan and no mask: it holds the pinned bytes and the
+size the rule gives for the pinned pixels of the scan, and cannot see whose picture the bytes are.
+
+**The look.**
+A larger picture comes into the pack only after someone who did not make it has looked at it:
+`plate_view.py large` draws it as a phone 390 CSS px wide with three device pixels to a CSS pixel
+draws it, on the frame's white and on a dark ground, beside the card's picture drawn the same way
+and the scan, and the closer look's places at the larger picture's size (`--box` adds any other
+part, a foot for one).
+At more pixels a mask's edge can show what the card's picture is too small to show: a rim of the
+scene that was taken away, a stair along the mask, a crack between two masks, paper left in a gap.
+A plate whose larger picture shows such a thing gets none, and its page draws the card's picture.
+No mask, operation or prompt is changed for a larger picture.
 
 ## The work record
 
