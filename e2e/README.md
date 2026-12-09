@@ -228,6 +228,8 @@ Then, without a connection, the same first screen, panel and card must be whole,
 The guard still applies:
 a test names the requests it expects to fail (`guard.mayFail`),
 which are the species links' list under an opened card,
+the file of the players' pictures and the list of the birds that have a map of recorded sightings,
+which a bird's page asks for when the first one of a visit opens,
 the worker's own look for a new version,
 and the birds:
 in the first test those of cards the visit did not show,
@@ -2593,6 +2595,142 @@ and in `print` media the page must be let go of its scroller,
 so that a printer has all of it.
 And a bird without the part must have no element of it and ask for nothing of it.
 Run this file by itself in a tree: a second run of Playwright in the same folder empties `test-results` under the first, which then fails on a trace it cannot find.
+A bird can have a map of recorded sightings too, in one frame with its range map, and such a page opens with the sightings.
+The tests of this file are about the part as it was passed,
+so `open()`,
+`openFromList()` and the two tests that go on to a bird inside an open page turn the frame to the range map first (`rangeFirst()`):
+by the frame's own chip,
+pressed where it stands and not brought into the window,
+because a test that has just opened a page has it at its top,
+where nothing of the part has come near.
+It names no bird: a bird without sightings has no frame, and nothing is pressed.
+A locator that means the range map says `svg.rangemap:not(.seenmap)`, because the map of sightings is drawn on the same base and carries both classes.
+No bird has sightings in the build today,
+so the tests of the record and of the passed page were not tried on a bird that has:
+with a frame in the Range section they will need to say what of it they compare.
+
+[map-two-views.spec.ts](map-two-views.spec.ts) is about the frame that a bird's two maps share:
+the map of recorded sightings and the range map (see [scripts/bird-side/sightings](../scripts/bird-side/sightings/README.md)).
+No bird of the build has a map of sightings, and the way into the repository refuses made-up counts.
+So the tests answer the page's requests for the sightings' files themselves ([made-up-sightings.ts](made-up-sightings.ts)),
+with files that `scripts/bird-side/sightings/made_up_site.py` makes when a test first asks,
+once for each worker,
+into a folder of temporary files outside the repository and outside every build (the program refuses any other place, and a folder that holds files it did not write).
+**`serveMadeUp()` is the one door, and it lays the words "Made-up counts, not data" over every such map**, as a style of the tests' own.
+The tool's own band is a rectangle and a line of text inside the picture,
+which the site's lists do not hold,
+so the files have the piece without it;
+the words stay in the piece's heading and in its picture's description.
+A test that draws a made-up map without `serveMadeUp()` has a map without the words, and `withoutBand()` is the look that says so; one test tries that look on a map whose band it takes away.
+The made-up birds are eight:
+four with both maps (the Acorn Woodpecker, the Red Crossbill, the Sri Lanka Frogmouth and Swainson's Hawk),
+the Trumpeter Swan with exactly eight hexagons and the Red Junglefowl with seven,
+which is the one number from both sides,
+the Wrybill with the range map alone,
+and the American Robin,
+which has no part "The bird",
+with the sightings alone.
+What is held:
+that a bird of eight hexagons has both views with the sightings first and one of seven or three has no chip,
+no arrow and no second map,
+and asks for the list alone;
+that the part of a bird with the range map alone is the same markup with the made-up files served and without;
+that one frame stands in the Range section right after its heading,
+that the chips say which view is on,
+that every control is 42px high or more,
+that the map of either view stands at one place and the chips stay where they were pressed,
+that a switch makes the Range section as tall as the view that is on and moves what stands under it by that much and nothing else,
+that every small "i" of the range view is there and opens its box,
+and that the page is the same again after a switch there and back;
+that the range view's markup is the bird's file's and the part around the frame the part of today;
+the arrows at 1440,
+1280,
+1000 and 761px,
+on a bird whose page has a plate and on one whose page has none,
+because the sheet's margin differs with both (in the sheet's margin, beside the views and not over them, going round);
+an arrow at the middle of the lower of the bird's two maps in either view,
+at 1440,
+1000,
+928 and 761px,
+for every bird with both maps (two whose maps are square, two whose maps are twice as wide as high, and the Trumpeter Swan, whose two maps have two shapes);
+which face draws the arrows' signs and the chips' words;
+on a phone no arrow,
+a finger that goes sideways turning the frame and one that goes up or down scrolling the page (the touches are the browser's own, sent through its debugging interface);
+the keyboard through the chips,
+the arrows and the range view's controls,
+and the line a screen reader is told;
+a box of the range view that is opened from the keyboard and still open when a key on a chip turns the frame,
+which is closed with its view,
+so that one Escape leaves the card;
+where the keyboard goes when a finger or an arrow turns the frame away from the view that had it;
+the page of a bird without the part;
+a first visit with the cookie question unanswered at 1280x800,
+1000x800 and 390x844 (every control of the frame takes a press at its middle, the question's two buttons take theirs, and no cookie is written);
+that a switch writes no cookie,
+stores nothing,
+changes nothing in the address,
+makes no request and says nothing to the stand-in for the analytics tag,
+and that the next bird opens with its own first view;
+that the lands are in the page once,
+that no id stands twice with either view on,
+and that the lands a range map fills have their colours after a switch there and back;
+that no element of a map of sightings has a stroke but the coast's,
+for six birds,
+and that the look finds a land that is given one;
+that nothing in the frame or under it moves when the lands arrive late,
+in either view,
+and when a plate's credit does;
+that the part is first drawn with its frame,
+and without it once the sightings have not answered in the page's three seconds;
+that a bird opened later in a visit is waited for as the first is,
+with its three seconds counted from when its own file was asked for;
+a list or a file that fails,
+after which the page is today's and the next page asks again;
+a piece with a script,
+a handler,
+a link,
+the tool's band,
+an id of the part,
+or something that is no piece of a page,
+each of which is refused whole with a line in the console that the test expects;
+no sideways scroll at 390 and 320px,
+for six birds,
+in either view;
+both chips whole and of a finger's size in every language of the site;
+the frame's colours on a device that asks for a dark page,
+which are the light ones;
+the slide of the view that comes in,
+and none with less motion asked for;
+print media,
+where the view that is on is drawn with its lands and without chips and arrows;
+and on the build as it is,
+for birds the list does not name,
+no frame,
+and at the list no request for anything of the sightings.
+The file takes its `test` from `fixtures.ts`, so an uncaught error, a console error, a failed request or a request to another host fails a test of it like any other.
+
+**Some tests of other files speak of a page as it is today, and will have to say what is so once birds have maps.**
+`bird-side.spec.ts` was run once, on the desktop screen, with the made-up maps answered to its pages too (one line in its `visitor()`, not kept).
+Its tests of the range map held, as did every test of a bird without a made-up map.
+These went red,
+each on a bird that has both maps or on what such a bird changes:
+the test of every bird's page against its record,
+because the page then has one text more than the record of the part,
+the words of the map of sightings;
+the comparisons with the passed page,
+element for element,
+because the frame stands where the range map's element stood and its chips make the Range section taller;
+`layoutFaults()`,
+because from 761px the frame's arrows stand in the sheet's padding,
+which that look takes for reaching past the sheet;
+and the test of the part's fonts,
+because it takes a bird without the part for a page without `app-bird-side`,
+and a bird with a map and no part has one.
+Not tried,
+and of the same kind:
+a test that takes a bird without the part for a page that asks for nothing of the part and ends with the fan art (`bird-side.spec.ts`, `fan-art-section.spec.ts`),
+and the tests that go by the part's list to know which pages end with `app-bird-side`,
+wait for it or go to paper whole (`every-card.spec.ts`, `plate-large.spec.ts`).
 
 [bird-art.spec.ts](bird-art.spec.ts) is not about the site:
 it runs the maintainer's tool for bird pictures that players send,

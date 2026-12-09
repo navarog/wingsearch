@@ -85,6 +85,9 @@ const NOT_WORDS = {
   'Bird art:': 'what the title of an issue begins with in the form a picture is sent with, on GitHub: part of an address, never shown',
   'Ruling …': 'what the title of an issue about a ruling\'s translation is in the form for a better wording, on GitHub, where the '
     + 'form is English: part of an address, never shown',
+  'it is not one piece of a page': 'why a map of recorded sightings is not drawn, said in the console to whoever keeps the site',
+  'it holds a link, a button or a picture': 'why a map of recorded sightings is not drawn, said in the console, as above',
+  'an id of it is an id of the part about the bird': 'why a map of recorded sightings is not drawn, said in the console, as above',
 };
 
 // Files of src/app that hold no text of the interface, each with its reason. They are not read.

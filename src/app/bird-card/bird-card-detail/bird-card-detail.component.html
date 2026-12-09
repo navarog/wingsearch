@@ -120,10 +120,12 @@
     }
 
     <!-- The bird side: the bird itself, in sections, after everything the card says: what Wikipedia,
-         Wikidata and old books say of it, each statement with its source. Only the birds the site has
-         it for have this part; for every other the page ends above. -->
-    @if (side$ | async; as side) {
-      <app-bird-side class="bird-side" [side]="side" [card]="data.card.id"></app-bird-side>
+         Wikidata and old books say of it, each statement with its source, and the bird's map of
+         recorded sightings, in a frame with the part's own map or, for a bird without the part, alone.
+         Only the birds the site has one of the two for have this part; for every other the page ends
+         above. -->
+    @if (side$ | async; as bird) {
+      <app-bird-side class="bird-side" [side]="bird.side" [seen]="bird.seen" [card]="data.card.id"></app-bird-side>
     }
   </article>
 </div>

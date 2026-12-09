@@ -17,6 +17,7 @@ import { WayBackService } from '../../way-back.service'
 import { WORDS } from '../../words.directive'
 import { PLATE_PACK, PlatePack } from '../../plates/plates.service'
 import { PART_SHEET_LOADER } from '../../bird-side/bird-side.service'
+import { ANSWER_WITHIN as MAP_WITHIN, BirdSightings, BirdSightingsService } from '../../bird-sightings/bird-sightings.service'
 import { fakeCommunityArt } from '../../fan-art/community-art.fake'
 import { ANSWER_WITHIN, CommunityArtService } from '../../fan-art/community-art.service'
 import { COMMUNITY_ART, CommunityArt } from '../../fan-art/fan-art'
@@ -63,6 +64,9 @@ describe('BirdCardDetailComponent', () => {
 
   // Whether the style sheet of the part about the bird can be had.
   let sheetArrives = true
+  // What is known of a bird's map of recorded sightings: no bird has one, unless a spec says otherwise.
+  let seenOf: (bird: string) => Observable<BirdSightings | null> = () => of(null)
+  let seenAsked: string[] = []
   // The file of the players' pictures has answered, and holds none, unless a spec says otherwise.
   const NO_PICTURES: CommunityArt = { pictures: {} }
 
@@ -92,6 +96,11 @@ describe('BirdCardDetailComponent', () => {
         ...(pack ? [{ provide: PLATE_PACK, useValue: pack }] : []),
         // The style sheet of the part about the bird is a file of the site, which the spec's page does not have.
         { provide: PART_SHEET_LOADER, useValue: () => of(sheetArrives) },
+        // The maps of recorded sightings are files of the site too; bird-sightings.spec.ts holds the service.
+        { provide: BirdSightingsService, useValue: { seenOf: (bird: string) => {
+          seenAsked.push(bird)
+          return seenOf(bird)
+        } } },
       ],
       schemas: [NO_ERRORS_SCHEMA],
     })
@@ -101,6 +110,8 @@ describe('BirdCardDetailComponent', () => {
 
   beforeEach(() => {
     sheetArrives = true
+    seenOf = () => of(null)
+    seenAsked = []
     configure()
   })
 
@@ -1483,6 +1494,96 @@ describe('BirdCardDetailComponent', () => {
       fixture.detectChanges()
 
       expect(el.querySelector('app-bird-side')).toBeNull()
+    })
+
+    // A bird can have a map of recorded sightings as well, with the part or without it.
+    describe('and the map of recorded sightings', () => {
+      const SEEN: BirdSightings = { bird: 'Melanerpes formicivorus', slug: 'acorn-woodpecker', labels: [], piece: '' }
+      const ROBIN: BirdSightings = { bird: 'Turdus migratorius', slug: 'american-robin', labels: [], piece: '' }
+      const drawnSide = () => fixture.debugElement.query(node => node.name === 'app-bird-side')
+
+      // The part is drawn once the answer about the bird's map is known, and the service gives a
+      // request up after a time of its own (bird-sightings.spec.ts holds that it does). One length,
+      // so that the part of a page is never held longer for a map than the page is held for anything.
+      it('waits for a map no longer than a page waits: the service’s limit is the page’s own three seconds', () => {
+        expect(MAP_WITHIN).toBe(WHOLE_WITHIN)
+        expect(MAP_WITHIN).toBe(3000)
+      })
+
+      it('is asked for by the bird’s scientific name on every bird’s page, with the part or without', () => {
+        open(byName('American Robin'))
+        fixture.componentInstance.showCard(byName('Acorn Woodpecker'))
+        fixture.detectChanges()
+
+        expect(seenAsked).toEqual(['Turdus migratorius', 'Melanerpes formicivorus'])
+        http.expectOne(FILE)
+      })
+
+      it('is handed to the part, which is drawn once both are known and not before', () => {
+        const answer = new Subject<BirdSightings | null>()
+        seenOf = () => answer
+        const el = open(byName('Acorn Woodpecker'))
+        http.expectOne(FILE).flush(SIDE)
+        fixture.detectChanges()
+        // The part is here and it is not known yet whether the bird has sightings: a part drawn now would
+        // be drawn again, with another map on, when the answer came.
+        expect(el.querySelector('app-bird-side')).toBeNull()
+
+        answer.next(SEEN)
+        answer.complete()
+        fixture.detectChanges()
+        expect(parts(el)).toEqual(['rail', 'head', 'how', 'rulings', 'app-fan-art', 'app-page-plate', 'app-bird-side'])
+        expect(drawnSide().properties['side']).toEqual(SIDE)
+        expect(drawnSide().properties['seen']).toEqual(SEEN)
+      })
+
+      it('is not waited for by the page’s own parts, and a bird without it has the part as before', () => {
+        const answer = new Subject<BirdSightings | null>()
+        seenOf = () => answer
+        const el = open(byName('Acorn Woodpecker'))
+        http.expectOne(FILE).flush(SIDE)
+        fixture.detectChanges()
+        expect(parts(el)).toEqual(['rail', 'head', 'how', 'rulings', 'app-fan-art', 'app-page-plate'])
+
+        answer.next(null)
+        answer.complete()
+        fixture.detectChanges()
+        expect(parts(el)).toEqual(['rail', 'head', 'how', 'rulings', 'app-fan-art', 'app-page-plate', 'app-bird-side'])
+        expect(drawnSide().properties['side']).toEqual(SIDE)
+        expect(drawnSide().properties['seen']).toBeNull()
+      })
+
+      it('stands alone at the end of the sheet of a bird that has no part about the bird', () => {
+        seenOf = bird => of(bird === ROBIN.bird ? ROBIN : null)
+        const el = open(byName('American Robin'))
+
+        expect(parts(el)).toEqual(['rail', 'head', 'how', 'rulings', 'app-fan-art', 'app-page-plate', 'app-bird-side'])
+        expect(drawnSide().properties['side']).toBeNull()
+        expect(drawnSide().properties['seen']).toEqual(ROBIN)
+        expect(drawnSide().properties['card']).toBe(byName('American Robin').id)
+        http.expectNone(request => /bird-side/.test(request.url))
+      })
+
+      it('stands alone as well when the bird’s part cannot be had', () => {
+        seenOf = () => of(SEEN)
+        const el = open(byName('Acorn Woodpecker'))
+        http.expectOne(FILE).error(new ProgressEvent('error'))
+        fixture.detectChanges()
+
+        expect(parts(el)).toEqual(['rail', 'head', 'how', 'rulings', 'app-fan-art', 'app-page-plate', 'app-bird-side'])
+        expect(drawnSide().properties['side']).toBeNull()
+        expect(drawnSide().properties['seen']).toEqual(SEEN)
+      })
+
+      it('follows the page to the next bird, and leaves with a bird that has neither', () => {
+        seenOf = bird => of(bird === ROBIN.bird ? ROBIN : null)
+        const el = open(byName('American Robin'))
+        expect(drawnSide().properties['seen']).toEqual(ROBIN)
+
+        fixture.componentInstance.showCard(byName('American Crow'))
+        fixture.detectChanges()
+        expect(el.querySelector('app-bird-side')).toBeNull()
+      })
     })
   })
 })

@@ -92,7 +92,7 @@ export class BirdSideService {
     let side = this.asked.get(scientificName)
     if (!side) {
       const file = this.http.get<BirdSide>(`assets/data/bird-side/${this.birds[scientificName]}.json`).pipe(catchError(() => of(null)))
-      side = forkJoin([file, this.sheet()]).pipe(
+      side = forkJoin([file, this.partSheet()]).pipe(
         map(([bird, sheet]) => {
           // A page without the part is the page as it was; the next page opened asks again.
           if (!bird || !sheet)
@@ -106,7 +106,11 @@ export class BirdSideService {
     return side
   }
 
-  private sheet(): Observable<boolean> {
+  /**
+   * The part's style sheet, put into the document once: whether it is there. A map of recorded sightings
+   * is set by its rules too, also on the page of a bird that has no part.
+   */
+  partSheet(): Observable<boolean> {
     if (!this.sheet$) {
       this.sheet$ = this.loadSheet().pipe(
         map(there => {

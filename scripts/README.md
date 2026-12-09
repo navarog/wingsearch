@@ -312,6 +312,16 @@ and so is `add-labels.py`, which adds the fixed words of the pages to the transl
 needs the spreadsheet packages. **Every statement needs its record**:
 [bird-side/README.md](bird-side/README.md) has the rule, the checks and where each runs.
 
+[bird-side/sightings/](bird-side/sightings/) is the map of recorded sightings that a bird's page can
+show in one frame with its range map: `sightings.py` draws every bird's map from one download of GBIF's
+counts, which the site's owner makes (no program here asks GBIF for anything), and
+`sightings_take_in.py <run>` is the one way the maps come into the repository
+(`bird-side/sightings/record/`, `src/assets/data/bird-sightings/`). The tool's tests, the way in's and
+`sightings_check.py` run in CI, inside `npm run test:data` (`test/bird-sightings.test.mjs`), in plain
+Python on made-up counts, which never come in. No bird has a map yet.
+[bird-side/sightings/README.md](bird-side/sightings/README.md) is the guide, and `RULES.md` beside it
+says what a map rests on.
+
 ## [bird-art/](bird-art/) — pictures players sent
 
 `bird-art.mjs` is the way a bird picture that a player sent through the issue form gets into
