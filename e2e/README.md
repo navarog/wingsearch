@@ -1116,9 +1116,25 @@ which in English is the share of cards on three tiles of the list at 1280px and 
 where the tile cuts it off.
 No English card had a text on another.
 **English is held to more**:
-each English card's condition has the size and the number of lines it had before the fit,
-in every place at both sizes (`room-on-a-bonus-card.english.json`, read on that site),
+every drawing of an English card's condition has to be as it was before the fit,
+in every place at both sizes (`room-on-a-bonus-card.english.json`, read on that site):
+no size that a fit wrote,
+the part of its card's height that the stylesheet asks for (5.2%, or 4.5% where the condition is long),
+and the lines it had,
 so a change of the fit that moves an English condition fails there.
+**The record holds no px**, because the px of a condition are its card's, and a card's are its place's.
+On a bird's page at 1280px a card is 209px wide where the bird has a historical plate and 189px wide where it has none,
+and its condition 16.94 and 15.31px (read on 64 birds' pages, 9 Dec 2026; no card had other lines on the narrower page).
+Held in px, a card's line was the px of the bird's page the test read it on first, and a plate more or less, or other birds read, made the test red with nothing of the fit changed.
+**When a test says that a condition is not drawn as its line of the record has it, the message says whose doing it is.**
+"Made ...px by the fit": the fit moved an English condition, which is what the record is there to find, and the fit is put right.
+"With no size written by the fit":
+the stylesheet asks for another size,
+or the place has another shape and the condition breaks into other lines;
+that line is then changed by hand to what the message says is drawn,
+in the commit that changes the stylesheet or the place.
+A bonus card that is new has no line: the message gives the line it has as it is drawn, for each place, and the line is added with the card.
+Where the message adds that the fit made the new card's condition smaller, the English card is too full, which is settled before a line is written.
 `DOES_NOT_FIT` in the spec is the list of cards whose texts do not fit at their least sizes,
 each with what the measure says of it;
 a card that is on the list and fits fails as one that does not fit and is not on it does.
@@ -1129,11 +1145,12 @@ a condition half as long again as the longest any language has,
 on the Forest Ranger,
 which has three scoring lines,
 and a table of four times the rows of the tallest on the Avid Asian Avian Admirer.
-Each shows its ground first (at the size the stylesheet asks for the condition lies on the points or leaves the card),
+Each shows its ground first (at the size the stylesheet asks for the condition lies on the card's first scoring line),
 then the card fitted,
 in a narrower window and back at its width,
 with the sizes it first had,
-and the condition not under its least size;
+and the condition not under its least size,
+which the spec reads where the card has it (`CONDITION_LEAST_SHARE` in `bonus-card.component.ts`);
 the third holds the fitted card to one size on a first visit,
 after a reload and from the list.
 A card's own page is reached inside the open page for every card of a test but the first, and a bird's page with [open-page.ts](open-page.ts).
@@ -1142,6 +1159,20 @@ every text of every card,
 in every language at both sizes,
 once with a load for every look and once on the road,
 and no size and no place of a line differed.
+**From its tile is a third road, and the spec takes it for one card**, in the third test of made-up words.
+A card that is opened from the list is fitted while its dialog is still growing,
+and the fit compares px on rectangles that the dialog's scale has made smaller,
+so a text that fits or does not fit by a few hundredths of a px can end a px larger there than by the card's address.
+Every English and every Dutch card was opened both ways (9 Dec 2026):
+no condition differed,
+no card had a text on another or outside the card either way,
+and five Dutch cards had a share of cards that was a px larger from the list:
+the Forest,
+Grassland and Wetland Ranger at 1280px (11px for 10px),
+and the Grassland and Wetland Population Monitor at 390px (10px for 9px),
+which the site had before the condition was fitted as well.
+A text's own fit compares in the same way.
+Fitting a card once more when its dialog has opened would mend it for every fitted text, and is not done.
 On a busy machine with two workers the list with the birds' pages took 4 to 5.4 s, the own pages of 31 cards with their rows 8.4 to 11 s, and a test of made-up words 2.2 to 5.4 s.
 Two rules of the fit are finer than the measure,
 and the spec does not see a fault in either:

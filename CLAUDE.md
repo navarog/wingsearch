@@ -67,6 +67,7 @@ which has no reach,
 the least share,
 the order of giving way,
 the same sizes whatever sizes were there before,
+a pass when a font has arrived and when a picture in a text has loaded,
 and one pass a frame.
 `src/app/bonus-card/bonus-card.component.spec.ts` holds what a bonus card hands the fit:
 the two sizes a condition starts from,
@@ -1028,7 +1029,7 @@ with a press at the middle of each of its lines landing on the note.
 in every language of `i18n/languages.json` and in the four places the site draws a bonus card (its tile in the list, its own page, the row beside that card and a bird's page):
 no text of a card on another text of it and none outside the card,
 by the boxes of the letters as a browser laid them (`e2e/card-texts.ts` is the measure and says what it cannot see);
-each English condition at the size and in the lines it had before the condition was fitted;
+each English condition as it was drawn before the condition was fitted (no size of the fit's, the stylesheet's part of its card's height, its lines);
 a named list,
 which is empty,
 of the cards that do not fit at their least sizes;
@@ -5576,6 +5577,9 @@ and [e2e/room-on-a-bonus-card.spec.ts](e2e/room-on-a-bonus-card.spec.ts) reads e
 A sweep at 320, 768, 1000 and 1920px (9 Dec 2026) found seventeen such cards at 768 and 1000px, none English and none that the site before the fit did not have there (`e2e/README.md` names them).
 Most are an explanation that is too long at 7px for its box on the smallest cards the site draws, and that is the explanation's own fit, which the column does not change.
 At those widths the fit also moves sixteen English cards that it leaves alone at the two sizes (`e2e/README.md` names them too).
+And a card that is opened from its tile is fitted while its dialog is still growing,
+as every fitted text of a dialog is:
+there a text can end a px larger than by the card's address (the share of cards of five Dutch cards; `e2e/README.md` has them and what would mend it).
 
 The detail views are off measured heights too.
 In the bonus card's dialog the card wrapper's radius is `clamp(9.75px, 1.365vw, 15.6px)` (2.5% of a card that is `35vw * 1.56` clamped the way its width is;
