@@ -29,20 +29,8 @@ $link: #33627a;
     align-items: center;
     min-height: 44px;
     color: $link;
-    text-decoration: none;
-
-    &:hover,
-    &:focus-visible {
-        text-decoration: underline;
-    }
-
-    // The mark of a link that leaves the site, sized by the letters beside it.
-    mat-icon {
-        width: 0.75em;
-        height: 0.75em;
-        margin-left: 0.25em;
-        vertical-align: baseline;
-    }
+    // Underlined, as the links of the part's sources above it are: the line has no other mark of a link.
+    text-decoration: underline;
 }
 
 // On paper a link to a form is of no use: the line is left out, like the part's other controls.

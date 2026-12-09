@@ -181,6 +181,13 @@ for (const [what, card] of [['a plate', WITH_PART], ['no plate', WITH_PART_ALONE
       await expect(line(page)).toHaveCount(1)
       await expect(line(page).locator('.correct-page > *')).toHaveText([ASK, CORRECT])
       await expect(line(page).locator('h1, h2, h3, h4, img, picture')).toHaveCount(0)
+      // The line brings no id into the part's element: an id of the part stands once in a page.
+      await expect(line(page).locator('svg, [id]')).toHaveCount(0)
+      expect(await side(page).evaluate(part => {
+        const all = Array.from(document.querySelectorAll('[id]')).map(element => element.id)
+        const ofThePart = new Set(Array.from(part.querySelectorAll('[id]')).map(element => element.id))
+        return [...new Set(all.filter((id, at) => all.indexOf(id) !== at))].filter(id => ofThePart.has(id))
+      }), 'ids of the part that stand twice in the page').toEqual([])
       const link = line(page).getByRole('link')
       await expect(link).toHaveCount(1)
       expect(await linkOf(link)).toEqual({

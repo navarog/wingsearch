@@ -350,6 +350,11 @@ test('the page has the block for a bird without the part, before the fan art, an
   assert.match(bare, /<ng-template #correct>\s*<app-correct-page \[card\]="data\.card"><\/app-correct-page>\s*<\/ng-template>/)
   assert.equal(bare.split('<app-correct-page').length - 1, 1)
   assert.equal(bare.split('<app-propose-page').length - 1, 1)
+  // The line stands inside the part's element, and no id inside it may stand twice in a page: the
+  // lands of a map are found by theirs. The arrow of a link that leaves the site is a picture with
+  // an id, and the page draws it elsewhere, so the line has none, and no id of its own.
+  const line = read('src/app/bird-page-forms/correct-page.component.html').replace(/<!--[\s\S]*?-->/g, '')
+  assert.doesNotMatch(line, /<mat-icon|svgIcon|<svg|\bid=|\[id\]|\[attr\.id\]/, 'the line brings no id into the part')
 })
 
 // ---- the words ----

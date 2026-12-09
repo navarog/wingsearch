@@ -244,6 +244,10 @@ describe('CorrectPageComponent', () => {
     expect(links[0].getAttribute('rel').split(' ')).toEqual(['noopener', 'noreferrer'])
     expect(links[0].getAttribute('aria-label')).toBe('Correct or add to this page (opens GitHub in a new tab)')
     expect(el.querySelector('h1, h2, h3, h4, img, picture')).toBeNull()
+    // No arrow of a link that leaves the site, and nothing else that brings an id: the line stands
+    // inside the part's element, where no id may stand that the page has elsewhere, and the
+    // arrow's picture has one.
+    expect(el.querySelector('mat-icon, svg, [id]')).toBeNull()
   })
 
   // The part around the line says that it is English, so a text the language lacks says nothing

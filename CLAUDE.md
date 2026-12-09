@@ -4245,6 +4245,13 @@ The pages come in batches, and nothing here is written for a number of them: a t
   So no frame has the part without the line, the part's element is still the last of the sheet, and the record's checks read what they read before: a bird's file, where the line is not.
   A map that stands alone and a part that is refused are followed by nothing.
   A text of the line that the language has says the site's language on its own element, as a fixed word of the part does (`relabel()`), and a text it lacks is English like the part around it.
+  **Its link is underlined, as the links of the part's sources are, and has no arrow of a link that leaves the site.**
+  That arrow is a picture whose file carries an id,
+  a page draws it elsewhere (under the card, in the fan art),
+  and no id inside the part's element may stand twice in a page:
+  the lands of a map are found by theirs.
+  `e2e/map-two-views.spec.ts` looks for such an id, and found the arrow's while the line had one.
+  **Whatever else the frame is handed to put after the part brings no id that the page has elsewhere.**
   The line is not printed.
 - **What a page with the part costs** (measured on 6 Dec 2026 at a server that answers as Pages does, gzip and `max-age=600`, for the Trumpeter Swan, the Red Junglefowl and the Sri Lanka Frogmouth):
   opened and not scrolled,
@@ -4533,6 +4540,8 @@ a template or a language file.
   On a page that has the part, the part begins after the fan art and the plate, at the end of the sheet, where its arrival moves nothing; a block there would be moved by either of the two.
   Its element draws no box of its own (`display: contents`) and its one section is laid out as a part of the sheet,
   so a test that names the parts of the sheet that have a box (`e2e/fan-art-section.spec.ts`) reads the list it read before.
+  **A test that measures every child of the sheet measures the block by its section**: asked for its own place, an element without a box is at the window's corner wherever the page is scrolled to.
+  `e2e/plate-frame.spec.ts` does, since a look after a scroll put the block 1,883px from where it had been.
   **A bird that has the part by the list and whose file cannot be had, or is refused, has neither the block nor the line**: the site has a page about it, and the next page opened asks for it again.
 - **A bird with the part has one line after the part's sources**: `app-correct-page`, "Something wrong or missing here?" and the link "Correct or add to this page".
   The frame of the part puts it there (see "The bird side of a bird's page").

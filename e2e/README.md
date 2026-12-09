@@ -653,6 +653,7 @@ must have one line as the last thing in the part's element,
 after the part's own markup and under its sources,
 with the link to the correcting form read the same way,
 and no block.
+The line must bring no id into the part, and no id of the part may stand twice in the page.
 The block must be in every frame of the shown page, at one place, and the page must ask for no file of the part; the line must come in the frame the part comes in.
 In a German that the test gives two of the rows,
 the texts the language lacks must be English and say so,
