@@ -1,0 +1,52 @@
+{
+ "bird": "Antrostomus vociferus",
+ "fills": [
+  {
+   "area": "su-USB",
+   "kind": "breeds",
+   "words": "Eastern U. S. and British Provinces, N. in Canada",
+   "fact": "map1",
+   "why": "“breeds from the S. States northward”",
+   "why_fact": "map1w"
+  },
+  {
+   "area": "CAN",
+   "kind": "breeds",
+   "words": "Eastern U. S. and British Provinces, N. in Canada",
+   "fact": "map1",
+   "why": "“breeds from the S. States northward”",
+   "why_fact": "map1w"
+  },
+  {
+   "area": "MEX",
+   "kind": "winters",
+   "words": "eastern Mexico",
+   "fact": "mapw1",
+   "source": "wikipedia"
+  },
+  {
+   "area": "sub-central-america",
+   "kind": "winters",
+   "words": "Central America",
+   "fact": "mapw2",
+   "source": "wikipedia"
+  }
+ ],
+ "not_drawn": [
+  {
+   "words": "to lat. 54° in the region of Lake Winnipeg, W. to Manitoba and Assiniboia, the Dakotas, Nebraska, Kansas, Indian Territory, and Texas; S. in winter to Guatemala",
+   "why": "limits of the range (“N. … to”, “W. to”, “S. … to”): a line of latitude, a lake, and the names that say how far west and, in winter, how far south the bird goes; they are ends of the range, not places of their own",
+   "fact": "nd1"
+  },
+  {
+   "words": "casual in some of the West Indies",
+   "why": "the book calls the bird casual there, which is a straggler; and it names none of the islands",
+   "fact": "nd2"
+  },
+  {
+   "words": "winters on our Gulf coast",
+   "why": "a coast, not a land; no area of the map’s set has that name",
+   "fact": "nd3"
+  }
+ ]
+}

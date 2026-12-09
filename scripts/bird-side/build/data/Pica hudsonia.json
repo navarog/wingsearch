@@ -1,0 +1,547 @@
+{
+ "schema": "bird-side/1",
+ "scientific": "Pica hudsonia",
+ "common": "Black-Billed Magpie",
+ "card": {
+  "id": 35,
+  "common": "Black-Billed Magpie",
+  "set": "core",
+  "points": 3.0,
+  "wingspan_cm": 64,
+  "egg_limit": 3.0,
+  "nest": "wild",
+  "habitats": [
+   "grassland"
+  ],
+  "food": {
+   "wild": 2
+  },
+  "food_or": false,
+  "food_alt": false,
+  "continents": [
+   "North America"
+  ],
+  "fact_line": "These omnivores steal eggs and eat carrion along with a diversity of other foods.",
+  "power": "When another player's [predator] succeeds, gain 1 [die] from the birdfeeder.",
+  "color": "pink",
+  "predator": false,
+  "from": "the site’s repository (github.com/navarog/wingsearch), src/assets/data/master.json at commit a9ccdc7 of its master branch (4 Dec 2026, 18:32 UTC)"
+ },
+ "names": [],
+ "headings": [
+  {
+   "id": "s",
+   "volume": "coues1903-1",
+   "leaf": 549,
+   "page": "493",
+   "lines": [
+    [
+     549,
+     17
+    ],
+    [
+     549,
+     19
+    ]
+   ],
+   "parts": [
+    {
+     "leaf": 549,
+     "page": "493",
+     "text_layer": "P. pi'ca hudson'ica. (Of Hud-^on & Bay. Fig. 338.) American Magpie. Black-billed Magpie.",
+     "text": "P. pi'ca hudson'ica. (Of Hudson’s Bay. Fig. 333.) American Magpie. Black-billed Magpie.",
+     "differences": [
+      {
+       "text_layer": "Hud-^on &",
+       "scan": "Hudson’s"
+      },
+      {
+       "text_layer": "Fig. 338.",
+       "scan": "Fig. 333."
+      }
+     ]
+    }
+   ],
+   "level": "species",
+   "speaks_of": "P. pica hudsonica, “American Magpie”, “Black-billed Magpie”: the card’s bird, the Black-billed Magpie, which the book counts as a form of the Magpie of Europe (Pica pica)",
+   "scan": "https://archive.org/details/keytonorthameric01coue/page/n546/mode/1up",
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 2 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  }
+ ],
+ "items": [
+  {
+   "id": "size2",
+   "kind": "quotation",
+   "volume": "coues1903-1",
+   "leaf": 549,
+   "page": "493",
+   "lines": [
+    [
+     549,
+     29
+    ],
+    [
+     549,
+     36
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 549,
+     "page": "493",
+     "text_layer": "Length 15 or 20 incheaccording to development of tail, w Iik ' i is a foot or less long, extremely giaduated; extent about 2 feet; wing about 8.00; outer primary short, slendei, and falcate; bill 1.25; tarsus 1.67; nndtile toe and claw 1..50. 9 rather smalkr than ^ , but alike in color.",
+     "text": "Length 15 or 20 inches, according to development of tail, which is a foot or less long, extremely graduated; extent about 2 feet; wing about 8.00; outer primary short, slender, and falcate; bill 1.25; tarsus 1.67; middle toe and claw 1.50. ♀ rather smaller than ♂, but alike in color.",
+     "differences": [
+      {
+       "text_layer": "incheaccording",
+       "scan": "inches, according"
+      },
+      {
+       "text_layer": "w Iik ' i is",
+       "scan": "which is"
+      },
+      {
+       "text_layer": "giaduated",
+       "scan": "graduated"
+      },
+      {
+       "text_layer": "slendei,",
+       "scan": "slender,"
+      },
+      {
+       "text_layer": "nndtile",
+       "scan": "middle"
+      },
+      {
+       "text_layer": "1..50",
+       "scan": "1.50"
+      },
+      {
+       "text_layer": "9 rather smalkr than ^ ,",
+       "scan": "♀ rather smaller than ♂,"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric01coue/page/n546/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric01coue/page/n546/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 7 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "number1",
+   "kind": "number",
+   "volume": "coues1903-1",
+   "leaf": 549,
+   "page": "493",
+   "lines": [
+    [
+     549,
+     32
+    ],
+    [
+     549,
+     32
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 549,
+     "page": "493",
+     "text_layer": "extent about 2 feet",
+     "text": "extent about 2 feet",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric01coue/page/n546/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric01coue/page/n546/mode/1up"
+   ],
+   "label": "Extent",
+   "value": "2",
+   "unit": "feet",
+   "qualifier": "about",
+   "conversion": {
+    "unit": "cm",
+    "factor": 30.48,
+    "decimals": 1,
+    "value": "61.0",
+    "how": "1 foot = 30.48 cm"
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "habitat1",
+   "kind": "quotation",
+   "volume": "coues1903-1",
+   "leaf": 549,
+   "page": "493",
+   "lines": [
+    [
+     549,
+     36
+    ],
+    [
+     549,
+     39
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 549,
+     "page": "493",
+     "text_layer": "W(&tein N. Am. from the Great Plains 1o tlu Pacific, except most parts of Califoi nia, common; N. to the Yukon valley",
+     "text": "Western N. Am. from the Great Plains to the Pacific, except most parts of California, common; N. to the Yukon valley",
+     "differences": [
+      {
+       "text_layer": "W(&tein",
+       "scan": "Western"
+      },
+      {
+       "text_layer": "1o tlu",
+       "scan": "to the"
+      },
+      {
+       "text_layer": "Califoi nia",
+       "scan": "California"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric01coue/page/n546/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric01coue/page/n546/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": true
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 3 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "range1",
+   "kind": "quotation",
+   "volume": "coues1903-1",
+   "leaf": 549,
+   "page": "493",
+   "lines": [
+    [
+     549,
+     42
+    ],
+    [
+     549,
+     45
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 549,
+     "page": "493",
+     "text_layer": "The American Magpie is extremely similar to the notorious bird of Europe, and attempts to establish specific characters have failed.",
+     "text": "The American Magpie is extremely similar to the notorious bird of Europe, and attempts to establish specific characters have failed.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric01coue/page/n546/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric01coue/page/n546/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "nest1",
+   "kind": "quotation",
+   "volume": "coues1903-1",
+   "leaf": 549,
+   "page": "493",
+   "lines": [
+    [
+     549,
+     48
+    ],
+    [
+     549,
+     51
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 549,
+     "page": "493",
+     "text_layer": "The nest is usually jdaced in thickets or shrubbery, more rarely high in trees, and is as big as a bushel, bristling with a cheraux-de-frise of sticks outside, with a lateral covered way leading to the nest proper inside, which is built of finer materials and is of ordinary dimensions, with a cavity about 6.00 in diameter by 4 deep.",
+     "text": "The nest is usually placed in thickets or shrubbery, more rarely high in trees, and is as big as a bushel, bristling with a chevaux-de-frise of sticks outside, with a lateral covered way leading to the nest proper inside, which is built of finer materials and is of ordinary dimensions, with a cavity about 6.00 in diameter by 4 deep.",
+     "differences": [
+      {
+       "text_layer": "jdaced",
+       "scan": "placed"
+      },
+      {
+       "text_layer": "cheraux-de-frise",
+       "scan": "chevaux-de-frise"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric01coue/page/n546/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric01coue/page/n546/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 2 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "nest2",
+   "kind": "quotation",
+   "volume": "coues1903-1",
+   "leaf": 549,
+   "page": "493",
+   "lines": [
+    [
+     549,
+     51
+    ],
+    [
+     550,
+     5
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 549,
+     "page": "493",
+     "text_layer": "Eggs 6-9, even 10, usually 7; commonly 1.20 to",
+     "text": "Eggs 6–9, even 10, usually 7; commonly 1.20 to",
+     "differences": [
+      {
+       "text_layer": "6-9",
+       "scan": "6–9"
+      }
+     ]
+    },
+    {
+     "leaf": 550,
+     "page": "494",
+     "text_layer": "1.40 long by 0.85 to 1.00 broad, averaging 1.30 X 0.90, pale drab, soinetiine.s with a greenish tint, heavily dotted, dashed, aud blotched with purplish and variniis brown shades, which usually cover the whole surfiice and sometimes hide the ground color: laid April-June or even July, iu different latitudes.",
+     "text": "1.40 long by 0.85 to 1.00 broad, averaging 1.30 × 0.90, pale drab, sometimes with a greenish tint, heavily dotted, dashed, and blotched with purplish and various brown shades, which usually cover the whole surface and sometimes hide the ground color: laid April–June or even July, in different latitudes.",
+     "differences": [
+      {
+       "text_layer": "1.30 X 0.90",
+       "scan": "1.30 × 0.90"
+      },
+      {
+       "text_layer": "soinetiine.s",
+       "scan": "sometimes"
+      },
+      {
+       "text_layer": "aud blotched",
+       "scan": "and blotched"
+      },
+      {
+       "text_layer": "variniis",
+       "scan": "various"
+      },
+      {
+       "text_layer": "surfiice",
+       "scan": "surface"
+      },
+      {
+       "text_layer": "April-June",
+       "scan": "April–June"
+      },
+      {
+       "text_layer": "iu different",
+       "scan": "in different"
+      }
+     ],
+     "joins": "continues"
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric01coue/page/n546/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric01coue/page/n546/mode/1up",
+    "https://archive.org/details/keytonorthameric01coue/page/n547/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 8 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "habits1",
+   "kind": "quotation",
+   "volume": "coues1903-1",
+   "leaf": 549,
+   "page": "493",
+   "lines": [
+    [
+     549,
+     45
+    ],
+    [
+     549,
+     47
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 549,
+     "page": "493",
+     "text_layer": "It is a rather larger and \"bctti'r\" bud though quite as luucii of a rascal.",
+     "text": "It is a rather larger and “better” bird, though quite as much of a rascal.",
+     "differences": [
+      {
+       "text_layer": "\"bctti'r\" bud though",
+       "scan": "“better” bird, though"
+      },
+      {
+       "text_layer": "luucii",
+       "scan": "much"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric01coue/page/n546/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric01coue/page/n546/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 2 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "look1",
+   "kind": "quotation",
+   "volume": "coues1903-1",
+   "leaf": 549,
+   "page": "493",
+   "lines": [
+    [
+     549,
+     19
+    ],
+    [
+     549,
+     22
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 549,
+     "page": "493",
+     "text_layer": "Lustrous black, with green, purple, violet, and even golden iridescence, especially on tail and wings.",
+     "text": "Lustrous black, with green, purple, violet, and even golden iridescence, especially on tail and wings.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric01coue/page/n546/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric01coue/page/n546/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  }
+ ],
+ "page": {
+  "new_layout": {
+   "all": {
+    "items": [
+     "size2",
+     "number1",
+     "habitat1",
+     "range1",
+     "nest1",
+     "nest2",
+     "habits1",
+     "look1"
+    ]
+   }
+  }
+ },
+ "left_out": [],
+ "dropped": [
+  {
+   "item": "size1",
+   "leaf": 549,
+   "parts": [
+    [
+     "Below, from breast",
+     "e\\(- blackish."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  }
+ ],
+ "uses": [
+  "size2",
+  "number1",
+  "habitat1",
+  "range1",
+  "nest1",
+  "nest2",
+  "habits1",
+  "look1"
+ ]
+}

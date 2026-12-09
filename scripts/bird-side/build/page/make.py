@@ -327,6 +327,9 @@ def text_rem(words_):
     return (sum(TEXT_EM.get(c, .773) for c in words_.lower()) * SMALL_REM + .375 + .06) if words_ else 0.0
 
 
+UNNUMBERED = 'unnumbered page'                # what a data file says of a page that carries no number (tools/batch_choose.py read --page)
+
+
 def page_word(page):
     return ('p. ' + page) if re.match(r'\d', str(page)) else str(page)
 
@@ -361,11 +364,14 @@ def pages_of_parts(parts):
 
 
 def pages_word(pages):
-    """'p. 14' of one page, 'pp. 14–15' of pages that follow one another, 'pp. 14, 17' of others."""
+    """'p. 14' of one page, 'pp. 14–15' of pages that follow one another, 'pp. 14, 17' of others; a page that
+    carries no number is said in its own words (“unnumbered page”), without “p.” before it."""
     if len(pages) == 1:
         return page_word(pages[0])
     if all(p.isdigit() for p in pages) and [int(p) for p in pages] == list(range(int(pages[0]), int(pages[0]) + len(pages))):
         return 'pp. %s–%s' % (pages[0], pages[-1])
+    if UNNUMBERED in pages:
+        return ', '.join(page_word(p) for p in pages)
     return 'pp. ' + ', '.join(pages)
 
 
@@ -1098,6 +1104,8 @@ class Bird:
                 j += 1
             runs.append(str(nums[k]) if j == k else '%d–%d' % (nums[k], nums[j]))
             k = j + 1
+        if not nums and other == [UNNUMBERED]:    # a book of which only pages without a number are used
+            return UNNUMBERED[:1].upper() + UNNUMBERED[1:]
         return ('pp. ' if len(nums) > 1 else 'p. ') + ', '.join(runs) + (''.join('; ' + o for o in other))
 
     def part_sources(self):

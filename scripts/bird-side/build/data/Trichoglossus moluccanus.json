@@ -1,0 +1,598 @@
+{
+ "schema": "bird-side/1",
+ "scientific": "Trichoglossus moluccanus",
+ "common": "Rainbow Lorikeet",
+ "card": {
+  "id": 328,
+  "common": "Rainbow Lorikeet",
+  "set": "oceania",
+  "points": 1.0,
+  "wingspan_cm": 46,
+  "egg_limit": 2.0,
+  "nest": "cavity",
+  "habitats": [
+   "forest"
+  ],
+  "food": {
+   "fruit": 1,
+   "nectar": 1
+  },
+  "food_or": false,
+  "food_alt": false,
+  "continents": [
+   "Oceania"
+  ],
+  "fact_line": "Some wild lorikeets are so accustomed to humans, they can be hand-fed.",
+  "power": "Discard 1 [nectar] to the “spent nectar” space for your [forest]. If you do, gain 2 [die] from the birdfeeder.",
+  "color": "brown",
+  "predator": false,
+  "from": "the site’s repository (github.com/navarog/wingsearch), src/assets/data/master.json at commit a9ccdc7 of its master branch (4 Dec 2026, 18:32 UTC)"
+ },
+ "names": [],
+ "headings": [
+  {
+   "id": "s",
+   "volume": "gould1848-5",
+   "leaf": 201,
+   "page": "unnumbered page",
+   "lines": [
+    [
+     201,
+     0
+    ],
+    [
+     201,
+     1
+    ]
+   ],
+   "parts": [
+    {
+     "leaf": 201,
+     "page": "unnumbered page",
+     "text_layer": "TRICHOGLOSSUS SWAINSONII, Jard. and Seib. Swainson’s Lorikeet.",
+     "text": "TRICHOGLOSSUS SWAINSONII, Jard. and Selb. Swainson’s Lorikeet.",
+     "differences": [
+      {
+       "text_layer": "Seib.",
+       "scan": "Selb."
+      }
+     ]
+    }
+   ],
+   "level": "species",
+   "speaks_of": "Trichoglossus Swainsonii, “Swainson’s Lorikeet”: the name the book gives the card's bird, the Rainbow Lorikeet",
+   "scan": "https://archive.org/details/birdsAustraliav5Goul/page/n200/mode/1up",
+   "page_from": "read on the picture",
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  }
+ ],
+ "items": [
+  {
+   "id": "range1",
+   "kind": "quotation",
+   "volume": "gould1848-5",
+   "leaf": 201,
+   "page": "unnumbered page",
+   "lines": [
+    [
+     201,
+     11
+    ],
+    [
+     201,
+     11
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 201,
+     "page": "unnumbered page",
+     "text_layer": "Warrin, Aborigines of New South Wales.",
+     "text": "Warrin, Aborigines of New South Wales.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/birdsAustraliav5Goul/page/n200/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/birdsAustraliav5Goul/page/n200/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "range2",
+   "kind": "quotation",
+   "volume": "gould1848-5",
+   "leaf": 201,
+   "page": "unnumbered page",
+   "lines": [
+    [
+     201,
+     18
+    ],
+    [
+     201,
+     20
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 201,
+     "page": "unnumbered page",
+     "text_layer": "The present bird, so far as is yet known, is almost exclusively an inhabitant of the south-eastern portion of the Australian continent lymg between South Australia and Moreton Bay, at least I have never heard of its existence in any part westward of the former or northward of the latter.",
+     "text": "The present bird, so far as is yet known, is almost exclusively an inhabitant of the south-eastern portion of the Australian continent lying between South Australia and Moreton Bay, at least I have never heard of its existence in any part westward of the former or northward of the latter.",
+     "differences": [
+      {
+       "text_layer": "lymg",
+       "scan": "lying"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/birdsAustraliav5Goul/page/n200/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/birdsAustraliav5Goul/page/n200/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "range3",
+   "kind": "quotation",
+   "volume": "gould1848-5",
+   "leaf": 201,
+   "page": "unnumbered page",
+   "lines": [
+    [
+     201,
+     20
+    ],
+    [
+     201,
+     21
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 201,
+     "page": "unnumbered page",
+     "text_layer": "It also occurs in Van Diemen’s Land, but its visits to that island do not appear to be either regular or frequent.",
+     "text": "It also occurs in Van Diemen’s Land, but its visits to that island do not appear to be either regular or frequent.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/birdsAustraliav5Goul/page/n200/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/birdsAustraliav5Goul/page/n200/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "food1",
+   "kind": "quotation",
+   "volume": "gould1848-5",
+   "leaf": 201,
+   "page": "unnumbered page",
+   "lines": [
+    [
+     201,
+     22
+    ],
+    [
+     201,
+     24
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 201,
+     "page": "unnumbered page",
+     "text_layer": "The flowers of the various species of Hucalypti furnish this bird with an abundant supply of food, and so exclusively is it confined to the forests composed of those trees, that I do not recollect to have met with it in any other.",
+     "text": "The flowers of the various species of Eucalypti furnish this bird with an abundant supply of food, and so exclusively is it confined to the forests composed of those trees, that I do not recollect to have met with it in any other.",
+     "differences": [
+      {
+       "text_layer": "Hucalypti",
+       "scan": "Eucalypti"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/birdsAustraliav5Goul/page/n200/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/birdsAustraliav5Goul/page/n200/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "voice1",
+   "kind": "quotation",
+   "volume": "gould1848-5",
+   "leaf": 201,
+   "page": "unnumbered page",
+   "lines": [
+    [
+     201,
+     26
+    ],
+    [
+     201,
+     31
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 201,
+     "page": "unnumbered page",
+     "text_layer": "However graphically it might be described, I scarcely believe it possible to convey an idea of the appearance of a forest of flowermg gums tenanted by several species of Ziichoglossi, Meliphagi, &c.; three or four species being frequently seen on the same tree, and often simultaneously attacking the pendent blossoms of the same branch. ‘The incessant din produced by their thousand voices, and the screaming notes they emit, when a flock of either species simultaneously leave the trees for some other part of the forest, baffles all description, and must be seen and heard to be fully comprehended.",
+     "text": "However graphically it might be described, I scarcely believe it possible to convey an idea of the appearance of a forest of flowering gums tenanted by several species of Trichoglossi, Meliphagi, &c.; three or four species being frequently seen on the same tree, and often simultaneously attacking the pendent blossoms of the same branch. The incessant din produced by their thousand voices, and the screaming notes they emit, when a flock of either species simultaneously leave the trees for some other part of the forest, baffles all description, and must be seen and heard to be fully comprehended.",
+     "differences": [
+      {
+       "text_layer": "flowermg",
+       "scan": "flowering"
+      },
+      {
+       "text_layer": "Ziichoglossi",
+       "scan": "Trichoglossi"
+      },
+      {
+       "text_layer": "‘The incessant",
+       "scan": "The incessant"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/birdsAustraliav5Goul/page/n200/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/birdsAustraliav5Goul/page/n200/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 3 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "food2",
+   "kind": "quotation",
+   "volume": "gould1848-5",
+   "leaf": 201,
+   "page": "unnumbered page",
+   "lines": [
+    [
+     201,
+     31
+    ],
+    [
+     201,
+     33
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 201,
+     "page": "unnumbered page",
+     "text_layer": "So intent are the Trichoglossi for some time after sunrise upon extracting their honey-food, that they are not easily alarmed or made to quit the trees upon which they are feeding.",
+     "text": "So intent are the Trichoglossi for some time after sunrise upon extracting their honey-food, that they are not easily alarmed or made to quit the trees upon which they are feeding.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/birdsAustraliav5Goul/page/n200/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/birdsAustraliav5Goul/page/n200/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "food3",
+   "kind": "quotation",
+   "volume": "gould1848-5",
+   "leaf": 201,
+   "page": "unnumbered page",
+   "lines": [
+    [
+     201,
+     33
+    ],
+    [
+     201,
+     36
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 201,
+     "page": "unnumbered page",
+     "text_layer": "The report of a gun discharged immediately beneath them has no other effect than to elicit an extra scream, or cause them to move to a neighbouring branch, where they again recommence feeding with all the avidity possible, creeping among the leaves and clinging beneath the branches in every variety of position.",
+     "text": "The report of a gun discharged immediately beneath them has no other effect than to elicit an extra scream, or cause them to move to a neighbouring branch, where they again recommence feeding with all the avidity possible, creeping among the leaves and clinging beneath the branches in every variety of position.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/birdsAustraliav5Goul/page/n200/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/birdsAustraliav5Goul/page/n200/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "nest1",
+   "kind": "quotation",
+   "volume": "gould1848-5",
+   "leaf": 201,
+   "page": "unnumbered page",
+   "lines": [
+    [
+     201,
+     43
+    ],
+    [
+     201,
+     45
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 201,
+     "page": "unnumbered page",
+     "text_layer": "Although the 7. Swaznsonii is so numerous in New South Wales, I did not succeed in procuring its eggs; the natives informed me that they are two in number, and that they are deposited in the holes of the largest Eucalypti, the period of incubation being from September to January.",
+     "text": "Although the T. Swainsonii is so numerous in New South Wales, I did not succeed in procuring its eggs; the natives informed me that they are two in number, and that they are deposited in the holes of the largest Eucalypti, the period of incubation being from September to January.",
+     "differences": [
+      {
+       "text_layer": "7. Swaznsonii",
+       "scan": "T. Swainsonii"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/birdsAustraliav5Goul/page/n200/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/birdsAustraliav5Goul/page/n200/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  }
+ ],
+ "page": {
+  "new_layout": {
+   "all": {
+    "items": [
+     "range1",
+     "range2",
+     "range3",
+     "food1",
+     "voice1",
+     "food2",
+     "food3",
+     "nest1"
+    ]
+   }
+  }
+ },
+ "left_out": [],
+ "dropped": [
+  {
+   "item": "name1",
+   "leaf": 201,
+   "parts": [
+    "Blue-bellied Parrot, White’s Voy., pl. in p. 140.—Phill."
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "name2",
+   "leaf": 201,
+   "parts": [
+    "Bay., pl. in p. 152.—Shaw, Gen."
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "name3",
+   "leaf": 201,
+   "parts": [
+    "Zool., vol. viii. p. 413. pl. 59."
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "name4",
+   "leaf": 201,
+   "parts": [
+    "Hist. des Perr., tom. i. pl. 24."
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "name5",
+   "leaf": 201,
+   "parts": [
+    "Trans., vol. xv. p. 289. multicolor, Wagl."
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "name6",
+   "leaf": 201,
+   "parts": [
+    [
+     "Psitt. in Abhand.,",
+     "and Selb."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "name7",
+   "leaf": 201,
+   "parts": [
+    "Orn., vol. iii. pl. 112.—Selb."
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "name8",
+   "leaf": 201,
+   "parts": [
+    "Parrots, p. 153. pl. 20.—Swain."
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "name9",
+   "leaf": 201,
+   "parts": [
+    "Ill. 2nd Ser., vol. ii. pl. 92.—Ihb."
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "name10",
+   "leaf": 201,
+   "parts": [
+    "Class. of Birds, vol. ii. p. 304."
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "habits1",
+   "leaf": 201,
+   "parts": [
+    [
+     "Tuis beautiful Lorikeet,",
+     "cordially participate."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "size1",
+   "leaf": 201,
+   "parts": [
+    [
+     "During one of",
+     "feet high."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "food4",
+   "leaf": 201,
+   "parts": [
+    [
+     "The blossoms of",
+     "district, viz."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "food5",
+   "leaf": 201,
+   "parts": [
+    [
+     "I mention this",
+     "so friendly."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "size2",
+   "leaf": 201,
+   "parts": [
+    [
+     "Head, sides of",
+     "feet olive."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  }
+ ],
+ "uses": [
+  "range1",
+  "range2",
+  "range3",
+  "food1",
+  "voice1",
+  "food2",
+  "food3",
+  "nest1"
+ ]
+}

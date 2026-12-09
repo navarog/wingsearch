@@ -1,0 +1,26 @@
+{
+ "bird": "Rhipidura leucophrys",
+ "files": {
+  "sections/wikipedia/Willie_wagtail.html": {
+   "url": "https://en.wikipedia.org/wiki/Willie_wagtail",
+   "fetched": "2026-12-07T12:30:23Z",
+   "bytes": 342119,
+   "sha256": "2d9076c90f599103745be6b7b5c6d99df875b449010c55ccd02fae4a5dd54809",
+   "licence": "CC BY-SA 4.0"
+  },
+  "sections/wikidata/Q642235.json": {
+   "url": "https://www.wikidata.org/wiki/Special:EntityData/Q642235.json",
+   "fetched": "2026-12-05T03:07:31Z",
+   "bytes": 133754,
+   "sha256": "4d8460da4965166f6f532415d17b5c23a317f04ad2fbdbb04196894dac78d585",
+   "licence": "CC0 1.0"
+  },
+  "sections/wikidata/Q642235.html": {
+   "url": "https://www.wikidata.org/wiki/Q642235",
+   "fetched": "2026-12-07T12:30:38Z",
+   "bytes": 485989,
+   "sha256": "a25a5b8fd3a0b2285aa7cf6d5ef57f5619def98b62c1f4246b51ff0a281596f7",
+   "licence": "CC0 1.0"
+  }
+ }
+}

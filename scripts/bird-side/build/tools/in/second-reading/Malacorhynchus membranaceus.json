@@ -1,0 +1,53 @@
+{
+ "about": "answers of the second reading, one per part (item id, then the number of the part), each with the words that were given",
+ "entries": {
+  "s-1": {
+   "same": true,
+   "note": "Second line of the heading is set in capitals and small capitals (PINK-EYED DUCK) as type style, the e of 'eyed' a small capital, so a small letter as given. A pencil tick stands under the N of MALACORHYNCHUS; it is not print.",
+   "words": "Sp. 590. MALACORHYNCHUS MEMBRANACEUS. Pink-eyed Duck."
+  },
+  "range1-1": {
+   "same": true,
+   "words": "Wrongi, Aborigines of New South Wales."
+  },
+  "habitat1-1": {
+   "same": true,
+   "words": "Pink-eyed Duck, Colonists of Swan River."
+  },
+  "range3-1": {
+   "same": true,
+   "note": "Print divides 'occa-sionally' at the line end.",
+   "words": "Although this is by no means a common bird in any part of Australia that I have visited, it is very generally distributed over the southern portion of that country, and it also occasionally visits Tasmania; its occurrence there, however, is very irregular, the shortness or duration of the intervals being evidently influenced by some peculiarity of the season."
+  },
+  "food1-1": {
+   "same": true,
+   "note": "A pencil stroke stands after 'which' in the last line; it is not print.",
+   "words": "Shallow freshwater lagoons seem to be its favourite places of resort; hence, in New South Wales during the rainy season, when the flats and hollows are temporarily filled with water, giving life to myriads of the lower animals upon which this"
+  },
+  "food1-2": {
+   "same": true,
+   "words": "Duck feeds, its presence may at all times be looked for, while on the other hand it is seldom to be met with during seasons of drought."
+  },
+  "habitat2-1": {
+   "same": true,
+   "words": "As it has never yet been seen out of Australia, or even on the northern shores of that country, we may reasonably suppose that toward the interior it finds situations suited to its existence, and where it doubtless breeds; but respecting this portion of its economy no particulars whatever have yet been ascertained."
+  },
+  "voice1-1": {
+   "same": true,
+   "words": "No one of the tribe that I have observed in a state of nature presents a more elegant or graceful appearance than this little Duck, which is generally seen in small companies of from six to twenty in number, swimming over the placid lagoons, and betraying so little fear and shyness on the approach of man, as to present a singular contrast in this respect to the other members of the family."
+  },
+  "habits1-1": {
+   "same": true,
+   "words": "Its flight is very powerful and swift."
+  },
+  "size1-1": {
+   "same": true,
+   "words": "The sexes are so perfectly similar in plumage as not to be certainly distinguished; but the male is generally the larger."
+  },
+  "size2-1": {
+   "same": true,
+   "note": "Print has the ligature in 'fasciæ', as the words have; print divides 'abdo-men' and 'speci-mens' at line ends.",
+   "words": "Sides of the face and chin white; crown greyish brown, becoming paler on the forehead; space round the eye, and a line from either eye uniting at the occiput and passing down the back of the neck brownish black; immediately beneath this line and behind the dark patch surrounding the eye an oblong mark of rose-pink; back and wings brown, very minutely freckled with black; rump dark brown; upper tail-coverts buffy white, with a broad stripe of dark brown across the tip of each; tail dark brown, slightly tipped with white; sides of the head and neck, back of the neck, and all the under surface brownish white, crossed by numerous dark brown fasciæ, which are narrow on the sides of the head and neck, broad and distinct on the back of the neck, the breast, and flanks, and nearly obliterated on the centre of the abdomen; under tail-coverts deep buff; irides dark reddish brown; bill varies from greenish grey to bluish olive; tip of the lower mandible white; tarsi and toes emerald-green in some specimens and yellow-brown in others; webs dark brown."
+  }
+ }
+}

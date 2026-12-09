@@ -1,0 +1,38 @@
+{
+ "bird": "Notiomystis cincta",
+ "fills": [
+  {
+   "area": "su-NZN",
+   "kind": "lives",
+   "words": "comparatively common in the southern parts of the North Island",
+   "fact": "map1"
+  }
+ ],
+ "not_drawn": [
+  {
+   "words": "as far north as the wooded ranges between Waikato Heads and Raglan",
+   "why": "a limit (“as far north as”), set at ranges between two places; no area is filled for a limit",
+   "fact": "nd1"
+  },
+  {
+   "words": "never found in the country north of Auckland",
+   "why": "a country told by a direction, where the book says the bird is never found",
+   "fact": "nd2"
+  },
+  {
+   "words": "the Barrier Islands",
+   "why": "the one locality the book excepts in a country where it says the bird is never found; a single locality set apart like this is not filled",
+   "fact": "nd5"
+  },
+  {
+   "words": "never heard of its occurrence anywhere in the South Island",
+   "why": "the writer had never heard of the bird there, so the island is left plain",
+   "fact": "nd3"
+  },
+  {
+   "words": "in the vicinity of Wellington",
+   "why": "one nest assigned to the bird, correctly as the writer believes, was found near there; the place of a single nest gets no fill of its own",
+   "fact": "nd4"
+  }
+ ]
+}

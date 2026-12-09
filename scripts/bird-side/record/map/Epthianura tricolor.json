@@ -1,0 +1,30 @@
+{
+ "bird": "Epthianura tricolor",
+ "fills": [
+  {
+   "area": "AU-SA",
+   "kind": "lives",
+   "words": "a small collection procured in South Australia by the late F. Strange, two other specimens occurred",
+   "fact": "map1"
+  },
+  {
+   "area": "AUS",
+   "kind": "lives",
+   "words": "Australia",
+   "fact": "mapw1",
+   "source": "wikipedia"
+  }
+ ],
+ "not_drawn": [
+  {
+   "words": "the forest lands near Peel’s River to the eastward of Liverpool Plains",
+   "why": "forest lands by a river, to the east of some plains; no area of the map’s set has either name",
+   "fact": "nd1"
+  },
+  {
+   "words": "about latitude 27° and 28°",
+   "why": "a latitude, not a land; no area of the map’s set has that name",
+   "fact": "nd2"
+  }
+ ]
+}

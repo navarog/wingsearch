@@ -1,0 +1,49 @@
+{
+ "schema": "bird-side/1",
+ "scientific": "Passerina leclancherii",
+ "common": "Orange-Breasted Bunting",
+ "card": {
+  "id": 656,
+  "common": "Orange-Breasted Bunting",
+  "set": "americas",
+  "points": 2.0,
+  "wingspan_cm": 20,
+  "egg_limit": 3.0,
+  "nest": "bowl",
+  "habitats": [
+   "forest"
+  ],
+  "food": {
+   "invertebrate": 1,
+   "seed": 1
+  },
+  "food_or": false,
+  "food_alt": false,
+  "continents": [
+   "Central America",
+   "South America"
+  ],
+  "fact_line": "This bird is closely related to the equally colorful painted bunting of North America.",
+  "power": "Attract or return 1 [mango] or [topaz] hummingbird.",
+  "color": "brown",
+  "predator": false,
+  "from": "the site’s repository (github.com/navarog/wingsearch), src/assets/data/master.json at commit a9ccdc7 of its master branch (4 Dec 2026, 18:32 UTC)"
+ },
+ "names": [],
+ "headings": [],
+ "items": [],
+ "book": "none",
+ "look": {
+  "file": "look/Passerina leclancherii.json",
+  "result": "a line set as a heading carries the name: read the leaf",
+  "volumes_searched": 32,
+  "volumes_not_searched": 0,
+  "headings_found": 7,
+  "lines_to_read": 12,
+  "read_by_a_person": "Read on the text layer, 7 Dec 2026, every leaf the look names. Two headings are this bird’s under an older name of its genus: “5. Cyanospiza leclancheri.” in the British Museum’s Catalogue of Birds, vol. 12, leaf 642, and “CYANOSPIZA LECLANCHERI (Lafresnaye).” in Ridgway 1901 (item cu31924090256870), leaf 624. Both are a catalogue’s entry: older names, plumage, measures and a line of where it is found (south-western Mexico); nothing on how the bird lives. The other lines are other birds’ or no heading: a line of an index (the Catalogue, vol. 12, leaf 865), a fruit dove (“10. Ptilopus leclancheri”, vol. 21, leaf 103), a ground dove (vol. 21, leaf 496) and the snow buntings that Ridgway puts in his genus Passerina (leaves 181 to 188). No account of this bird in a held book."
+ },
+ "page": {},
+ "left_out": [],
+ "dropped": [],
+ "uses": []
+}

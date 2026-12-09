@@ -1,0 +1,1312 @@
+{
+ "schema": "bird-side/1",
+ "scientific": "Copsychus saularis",
+ "common": "Oriental Magpie-Robin",
+ "card": {
+  "id": 412,
+  "common": "Oriental Magpie-Robin",
+  "set": "asia",
+  "points": 0.0,
+  "wingspan_cm": 33,
+  "egg_limit": 4.0,
+  "nest": "cavity",
+  "habitats": [
+   "forest",
+   "grassland"
+  ],
+  "food": {
+   "invertebrate": 1,
+   "seed": 1
+  },
+  "food_or": true,
+  "food_alt": false,
+  "continents": [
+   "Asia"
+  ],
+  "fact_line": "This songbird is the national bird of Bangladesh, where it is widespread.",
+  "power": "For every 3 [egg] in your [grassland], gain 1 [invertebrate] or [seed] from the supply. You may cache up to 2 of them on this bird.",
+  "color": "teal",
+  "predator": false,
+  "from": "the site’s repository (github.com/navarog/wingsearch), src/assets/data/master.json at commit a9ccdc7 of its master branch (4 Dec 2026, 18:32 UTC)"
+ },
+ "names": [],
+ "headings": [
+  {
+   "id": "s",
+   "volume": "legge1880-1",
+   "leaf": 529,
+   "page": "433",
+   "lines": [
+    [
+     529,
+     0
+    ],
+    [
+     529,
+     1
+    ]
+   ],
+   "parts": [
+    {
+     "leaf": 529,
+     "page": "433",
+     "text_layer": "COPSYCHUS SAULARIS, (THE MAGPIE ROBIN.)",
+     "text": "COPSYCHUS SAULARIS. (THE MAGPIE ROBIN.)",
+     "differences": [
+      {
+       "text_layer": "COPSYCHUS SAULARIS,",
+       "scan": "COPSYCHUS SAULARIS."
+      }
+     ]
+    }
+   ],
+   "level": "species",
+   "speaks_of": "“The Magpie Robin”, Copsychus saularis: the card’s bird under the scientific name it has today; the book’s English name is the card’s without “Oriental”",
+   "scan": "https://archive.org/details/historyofbirdsof01legg/page/n528/mode/1up",
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  }
+ ],
+ "items": [
+  {
+   "id": "size7",
+   "kind": "quotation",
+   "volume": "legge1880-1",
+   "leaf": 530,
+   "page": "434",
+   "lines": [
+    [
+     530,
+     18
+    ],
+    [
+     530,
+     21
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 530,
+     "page": "434",
+     "text_layer": "Distribution —The Magpie Robin is universally distributed throughout the whole island up to an altitude of 5500 feet; there is no spot in the low country, save the solitudes of the damp southern and western forests, where it may not from time to time be observed; for it is as much at home in the unfrequented groves of the Park country, or along the lonely tracks through the eastern jungles, as it is in the gardens of Colombo.",
+     "text": "Distribution.—The Magpie Robin is universally distributed throughout the whole island up to an altitude of 5500 feet; there is no spot in the low country, save the solitudes of the damp southern and western forests, where it may not from time to time be observed; for it is as much at home in the unfrequented groves of the Park country, or along the lonely tracks through the eastern jungles, as it is in the gardens of Colombo.",
+     "differences": [
+      {
+       "text_layer": "Distribution —The",
+       "scan": "Distribution.—The"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/historyofbirdsof01legg/page/n529/mode/1up",
+   "scans": [
+    "https://archive.org/details/historyofbirdsof01legg/page/n529/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "range4",
+   "kind": "quotation",
+   "volume": "legge1880-1",
+   "leaf": 530,
+   "page": "434",
+   "lines": [
+    [
+     530,
+     30
+    ],
+    [
+     530,
+     31
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 530,
+     "page": "434",
+     "text_layer": "The Dayal is spread throughout India, becoming scarcer towards the north-west, but not diminishing in numbers in the north-east sub-Himalayan region, Cachar, Burmah, and Tenasserim.",
+     "text": "The Dayal is spread throughout India, becoming scarcer towards the north-west, but not diminishing in numbers in the north-east sub-Himalayan region, Cachar, Burmah, and Tenasserim.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/historyofbirdsof01legg/page/n529/mode/1up",
+   "scans": [
+    "https://archive.org/details/historyofbirdsof01legg/page/n529/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "habitat4",
+   "kind": "quotation",
+   "volume": "legge1880-1",
+   "leaf": 530,
+   "page": "434",
+   "lines": [
+    [
+     530,
+     41
+    ],
+    [
+     530,
+     44
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 530,
+     "page": "434",
+     "text_layer": "Further west, Mr. Hume remarks that the climate is too arid for it in the regions bordering Sindh; it is not common about Mount Aboo and on the adjacent plains, and the same is true of the Sambhur district; it is, however, found in Kattiawar; and Captain Butler has noticed it near Kurrachee in Sindh.",
+     "text": "Further west, Mr. Hume remarks that the climate is too arid for it in the regions bordering Sindh; it is not common about Mount Aboo and on the adjacent plains, and the same is true of the Sambhur district; it is, however, found in Kattiawar; and Captain Butler has noticed it near Kurrachee in Sindh.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/historyofbirdsof01legg/page/n529/mode/1up",
+   "scans": [
+    "https://archive.org/details/historyofbirdsof01legg/page/n529/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "habits2",
+   "kind": "quotation",
+   "volume": "legge1880-1",
+   "leaf": 530,
+   "page": "434",
+   "lines": [
+    [
+     530,
+     46
+    ],
+    [
+     530,
+     49
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 530,
+     "page": "434",
+     "text_layer": "Habits.—This handsome showy bird is a universal favourite in Ceylon, frequenting alike the gardens and compounds of the poor, and the grounds and lawns of the rich, in both of which its attractive black and white plumage and its lively interesting habits combine to render it a pleasing ornament to the verdant face of tropical nature.",
+     "text": "Habits.—This handsome showy bird is a universal favourite in Ceylon, frequenting alike the gardens and compounds of the poor, and the grounds and lawns of the rich, in both of which its attractive black and white plumage and its lively interesting habits combine to render it a pleasing ornament to the verdant face of tropical nature.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/historyofbirdsof01legg/page/n529/mode/1up",
+   "scans": [
+    "https://archive.org/details/historyofbirdsof01legg/page/n529/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "habitat5",
+   "kind": "quotation",
+   "volume": "legge1880-1",
+   "leaf": 530,
+   "page": "434",
+   "lines": [
+    [
+     530,
+     49
+    ],
+    [
+     530,
+     51
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 530,
+     "page": "434",
+     "text_layer": "It does not, however, restrict itself to the society of man, for it is found in all open cultivated lands, as well as sparsely-timbered forest, in the scrubby wastes of the northern and eastern parts, and the grassy wilds of the “ Park” country.",
+     "text": "It does not, however, restrict itself to the society of man, for it is found in all open cultivated lands, as well as sparsely-timbered forest, in the scrubby wastes of the northern and eastern parts, and the grassy wilds of the “ Park” country.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/historyofbirdsof01legg/page/n529/mode/1up",
+   "scans": [
+    "https://archive.org/details/historyofbirdsof01legg/page/n529/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "nest1",
+   "kind": "quotation",
+   "volume": "legge1880-1",
+   "leaf": 530,
+   "page": "434",
+   "lines": [
+    [
+     530,
+     51
+    ],
+    [
+     531,
+     7
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 530,
+     "page": "434",
+     "text_layer": "Its chief attraction lies in its lively actions, and the great amount of",
+     "text": "Its chief attraction lies in its lively actions, and the great amount of",
+     "differences": []
+    },
+    {
+     "leaf": 531,
+     "page": "435",
+     "text_layer": "animation displayed by the males; these consort together when not breeding, and meet continually towards evening in little troops, which perform a sort of tournament on the grassy swards; this consists in a series of prodigious hops towards and away from each other, accompanied by a jerking completely over the back of the tail, and a corresponding spasmodic down-strutting of the wings, which movements are enlivened with loud, cheerful whistles; at a given signal the meeting suddenly disperses, and darting off in opposite directions, all will alight on adjacent branches or roofs, except, perhaps, one, who appears, by common consent, to be left master of the field.",
+     "text": "animation displayed by the males; these consort together when not breeding, and meet continually towards evening in little troops, which perform a sort of tournament on the grassy swards; this consists in a series of prodigious hops towards and away from each other, accompanied by a jerking completely over the back of the tail, and a corresponding spasmodic down-strutting of the wings, which movements are enlivened with loud, cheerful whistles; at a given signal the meeting suddenly disperses, and darting off in opposite directions, all will alight on adjacent branches or roofs, except, perhaps, one, who appears, by common consent, to be left master of the field.",
+     "differences": [],
+     "joins": "continues"
+    }
+   ],
+   "scan": "https://archive.org/details/historyofbirdsof01legg/page/n529/mode/1up",
+   "scans": [
+    "https://archive.org/details/historyofbirdsof01legg/page/n529/mode/1up",
+    "https://archive.org/details/historyofbirdsof01legg/page/n530/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "voice3",
+   "kind": "quotation",
+   "volume": "legge1880-1",
+   "leaf": 531,
+   "page": "435",
+   "lines": [
+    [
+     531,
+     12
+    ],
+    [
+     531,
+     14
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 531,
+     "page": "435",
+     "text_layer": "Its song in Ceylon is considered, and justly so, one of the finest of any bird in the island; its notes are most varied and very sweet, and are all the more attractive from the late and early hours which this pretty songster keeps.",
+     "text": "Its song in Ceylon is considered, and justly so, one of the finest of any bird in the island; its notes are most varied and very sweet, and are all the more attractive from the late and early hours which this pretty songster keeps.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/historyofbirdsof01legg/page/n530/mode/1up",
+   "scans": [
+    "https://archive.org/details/historyofbirdsof01legg/page/n530/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "voice4",
+   "kind": "quotation",
+   "volume": "legge1880-1",
+   "leaf": 531,
+   "page": "435",
+   "lines": [
+    [
+     531,
+     14
+    ],
+    [
+     531,
+     17
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 531,
+     "page": "435",
+     "text_layer": "Its clear voice is heard the first thing in the morning and the last at night, sometimes from the green lawn in front of the bungalow verandah, and as often from the top of a Casuarina or cotton-tree overshadowing the roof; its powers of imitation are considerable, tempting it to mock the voice of fowls and other birds in the vicinity of its domicile.",
+     "text": "Its clear voice is heard the first thing in the morning and the last at night, sometimes from the green lawn in front of the bungalow verandah, and as often from the top of a Casuarina or cotton-tree overshadowing the roof; its powers of imitation are considerable, tempting it to mock the voice of fowls and other birds in the vicinity of its domicile.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/historyofbirdsof01legg/page/n530/mode/1up",
+   "scans": [
+    "https://archive.org/details/historyofbirdsof01legg/page/n530/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "food1",
+   "kind": "quotation",
+   "volume": "legge1880-1",
+   "leaf": 531,
+   "page": "435",
+   "lines": [
+    [
+     531,
+     41
+    ],
+    [
+     531,
+     42
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 531,
+     "page": "435",
+     "text_layer": "The diet of this Robin consists of insects of all sorts; but when tame it will come into verandahs of bungalows and pick up crumbs or any thing that may be thrown out to it.",
+     "text": "The diet of this Robin consists of insects of all sorts; but when tame it will come into verandahs of bungalows and pick up crumbs or any thing that may be thrown out to it.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/historyofbirdsof01legg/page/n530/mode/1up",
+   "scans": [
+    "https://archive.org/details/historyofbirdsof01legg/page/n530/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "nest8",
+   "kind": "quotation",
+   "volume": "legge1880-1",
+   "leaf": 531,
+   "page": "435",
+   "lines": [
+    [
+     531,
+     43
+    ],
+    [
+     531,
+     44
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 531,
+     "page": "435",
+     "text_layer": "Nidification—In the west and south of Ceylon this Robin breeds between the months of February and July, having apparently more than one brood in the season.",
+     "text": "Nidification.—In the west and south of Ceylon this Robin breeds between the months of February and July, having apparently more than one brood in the season.",
+     "differences": [
+      {
+       "text_layer": "Nidification—In",
+       "scan": "Nidification.—In"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/historyofbirdsof01legg/page/n530/mode/1up",
+   "scans": [
+    "https://archive.org/details/historyofbirdsof01legg/page/n530/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "nest10",
+   "kind": "quotation",
+   "volume": "legge1880-1",
+   "leaf": 531,
+   "page": "435",
+   "lines": [
+    [
+     531,
+     45
+    ],
+    [
+     531,
+     46
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 531,
+     "page": "435",
+     "text_layer": "In towns and about houses the nest is placed in holes in walls, under roofs, in decaying cocoanut- or jack-trees, and in the jungle m stumps and hollow trees, &c.",
+     "text": "In towns and about houses the nest is placed in holes in walls, under roofs, in decaying cocoanut- or jack-trees, and in the jungle in stumps and hollow trees, &c.",
+     "differences": [
+      {
+       "text_layer": "jungle m stumps",
+       "scan": "jungle in stumps"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/historyofbirdsof01legg/page/n530/mode/1up",
+   "scans": [
+    "https://archive.org/details/historyofbirdsof01legg/page/n530/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "size9",
+   "kind": "quotation",
+   "volume": "legge1880-1",
+   "leaf": 531,
+   "page": "435",
+   "lines": [
+    [
+     531,
+     47
+    ],
+    [
+     531,
+     50
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 531,
+     "page": "435",
+     "text_layer": "The nest is usually an ample, shallow, loosely made cup of grass, dry roots, and fine twigs, measuring about 3 inches in diameter; sometimes, however, when placed in a niche in an old wall, it is a flat, pad-shaped structure, and is often lined with hair, pieces of rag, cotton, or other substance gathered about human habitations.",
+     "text": "The nest is usually an ample, shallow, loosely made cup of grass, dry roots, and fine twigs, measuring about 3 inches in diameter; sometimes, however, when placed in a niche in an old wall, it is a flat, pad-shaped structure, and is often lined with hair, pieces of rag, cotton, or other substance gathered about human habitations.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/historyofbirdsof01legg/page/n530/mode/1up",
+   "scans": [
+    "https://archive.org/details/historyofbirdsof01legg/page/n530/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "nest11",
+   "kind": "quotation",
+   "volume": "legge1880-1",
+   "leaf": 532,
+   "page": "436",
+   "lines": [
+    [
+     532,
+     1
+    ],
+    [
+     532,
+     5
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 532,
+     "page": "436",
+     "text_layer": "The eggs are from two to four in number, and are broad short ovals in shape, of a pale bluish-green or very light greenish ground-colour, profusely speckled and blotched throughout, but most thickly at the large end, with bluish grey and two shades of umber-brown, with a few blackish blots and occasionally short streaks of deep sepia at the latter part.",
+     "text": "The eggs are from two to four in number, and are broad short ovals in shape, of a pale bluish-green or very light greenish ground-colour, profusely speckled and blotched throughout, but most thickly at the large end, with bluish grey and two shades of umber-brown, with a few blackish blots and occasionally short streaks of deep sepia at the latter part.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/historyofbirdsof01legg/page/n531/mode/1up",
+   "scans": [
+    "https://archive.org/details/historyofbirdsof01legg/page/n531/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "size10",
+   "kind": "quotation",
+   "volume": "legge1880-1",
+   "leaf": 532,
+   "page": "436",
+   "lines": [
+    [
+     532,
+     6
+    ],
+    [
+     532,
+     6
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 532,
+     "page": "436",
+     "text_layer": "They measure from 0°91 to 0:96 inch in length, and from 0°65 to 0°75 in breadth.",
+     "text": "They measure from 0·91 to 0·96 inch in length, and from 0·65 to 0·75 in breadth.",
+     "differences": [
+      {
+       "text_layer": "0°91 to 0:96",
+       "scan": "0·91 to 0·96"
+      },
+      {
+       "text_layer": "0°65 to 0°75",
+       "scan": "0·65 to 0·75"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/historyofbirdsof01legg/page/n531/mode/1up",
+   "scans": [
+    "https://archive.org/details/historyofbirdsof01legg/page/n531/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 2 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "name7",
+   "kind": "quotation",
+   "volume": "legge1880-1",
+   "leaf": 529,
+   "page": "433",
+   "lines": [
+    [
+     529,
+     14
+    ],
+    [
+     529,
+     15
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 529,
+     "page": "433",
+     "text_layer": "The Dial-bird, Latham; Dyal-bird in India; Dayal in Bengal; Dayywr, Hind. (Jerdon); Thabeitgyee, in Arracan; Pedda nalanchi, Telugu; Sa-ka, Siam.",
+     "text": "The Dial-bird, Latham; Dyal-bird in India; Dayal in Bengal; Dayyur, Hind. (Jerdon); Thabeitgyee, in Arracan; Pedda nalanchi, Telugu; Sa-ka, Siam.",
+     "differences": [
+      {
+       "text_layer": "Dayywr",
+       "scan": "Dayyur"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/historyofbirdsof01legg/page/n528/mode/1up",
+   "scans": [
+    "https://archive.org/details/historyofbirdsof01legg/page/n528/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "name8",
+   "kind": "quotation",
+   "volume": "legge1880-1",
+   "leaf": 529,
+   "page": "433",
+   "lines": [
+    [
+     529,
+     16
+    ],
+    [
+     529,
+     17
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 529,
+     "page": "433",
+     "text_layer": "Pollichcha, Sinhalese; Pega, Portuguese in Ceylon; Karavi-kuruvi, lit. ‘“ Charcoal-bird,” Tamuls in Ceylon, also Manathee in Jaffna district (Layard).",
+     "text": "Pollichcha, Sinhalese; Pega, Portuguese in Ceylon; Karavi-kuruvi, lit. “ Charcoal-bird,” Tamuls in Ceylon, also Manathee in Jaffna district (Layard).",
+     "differences": [
+      {
+       "text_layer": "‘“ Charcoal-bird",
+       "scan": "“ Charcoal-bird"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/historyofbirdsof01legg/page/n528/mode/1up",
+   "scans": [
+    "https://archive.org/details/historyofbirdsof01legg/page/n528/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "size12",
+   "kind": "quotation",
+   "volume": "legge1880-1",
+   "leaf": 529,
+   "page": "433",
+   "lines": [
+    [
+     529,
+     18
+    ],
+    [
+     529,
+     19
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 529,
+     "page": "433",
+     "text_layer": "Adult male. Length 8-0 to 8-5 inches; wing 4:0 to 4:1; tail 3-5; tarsus 1:15 to 1-2; mid toe and claw 1:0; bill to gape 1°15.",
+     "text": "Adult male. Length 8·0 to 8·5 inches; wing 4·0 to 4·1; tail 3·5; tarsus 1·15 to 1·2; mid toe and claw 1·0; bill to gape 1·15.",
+     "differences": [
+      {
+       "text_layer": "8-0 to 8-5",
+       "scan": "8·0 to 8·5"
+      },
+      {
+       "text_layer": "wing 4:0 to 4:1",
+       "scan": "wing 4·0 to 4·1"
+      },
+      {
+       "text_layer": "tail 3-5",
+       "scan": "tail 3·5"
+      },
+      {
+       "text_layer": "tarsus 1:15 to 1-2",
+       "scan": "tarsus 1·15 to 1·2"
+      },
+      {
+       "text_layer": "claw 1:0",
+       "scan": "claw 1·0"
+      },
+      {
+       "text_layer": "gape 1°15",
+       "scan": "gape 1·15"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/historyofbirdsof01legg/page/n528/mode/1up",
+   "scans": [
+    "https://archive.org/details/historyofbirdsof01legg/page/n528/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 6 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "range7",
+   "kind": "quotation",
+   "volume": "legge1880-1",
+   "leaf": 530,
+   "page": "434",
+   "lines": [
+    [
+     530,
+     31
+    ],
+    [
+     530,
+     33
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 530,
+     "page": "434",
+     "text_layer": "In the Andamans it is likewise common. Mr. Davison remarks that it is abundant all about Port Blair. Hastward of the kingdom of Burmah it extends into Siam and China.",
+     "text": "In the Andamans it is likewise common. Mr. Davison remarks that it is abundant all about Port Blair. Eastward of the kingdom of Burmah it extends into Siam and China.",
+     "differences": [
+      {
+       "text_layer": "Hastward",
+       "scan": "Eastward"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/historyofbirdsof01legg/page/n529/mode/1up",
+   "scans": [
+    "https://archive.org/details/historyofbirdsof01legg/page/n529/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  }
+ ],
+ "page": {
+  "new_layout": {
+   "all": {
+    "items": [
+     "size7",
+     "range4",
+     "habitat4",
+     "habits2",
+     "habitat5",
+     "nest1",
+     "voice3",
+     "voice4",
+     "food1",
+     "nest8",
+     "nest10",
+     "size9",
+     "nest11",
+     "size10",
+     "name7",
+     "name8",
+     "size12",
+     "range7"
+    ]
+   }
+  }
+ },
+ "left_out": [],
+ "dropped": [
+  {
+   "item": "name1",
+   "leaf": 529,
+   "parts": [
+    [
+     "A. S. B. p. 166",
+     "Ann. & Mag."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "name2",
+   "leaf": 529,
+   "parts": [
+    "Hist. 1853, xii. p. 263; Horsf. & Moore, Cat."
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "name3",
+   "leaf": 529,
+   "parts": [
+    [
+     "E. I. Co, i.",
+     "359; Holdsw."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "name4",
+   "leaf": 529,
+   "parts": [
+    [
+     "P. Z. S. 1872,",
+     "(1874); id."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "name5",
+   "leaf": 529,
+   "parts": [
+    [
+     "Feath. 1874, p.",
+     "t.c. p. 406."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "name6",
+   "leaf": 529,
+   "parts": [
+    [
+     "Copsychus ceylonensis, Sclater,",
+     "44 (1870-71)."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "size2",
+   "leaf": 529,
+   "parts": [
+    [
+     "Inis dark brown;",
+     "claws black."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "size4",
+   "leaf": 529,
+   "parts": [
+    [
+     "Bill not so deep",
+     "neutral brown."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "size5",
+   "leaf": 529,
+   "parts": [
+    "Bill blackish brown; legs and feet dark plumbeous."
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "voice1",
+   "leaf": 529,
+   "parts": [
+    [
+     "This is a description",
+     "chest paler."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "range1",
+   "leaf": 529,
+   "parts": [
+    [
+     "The females of",
+     "continental race."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "range2",
+   "leaf": 529,
+   "parts": [
+    [
+     "Examples from South",
+     "male bird."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "voice2",
+   "leaf": 530,
+   "parts": [
+    [
+     "The Malaccan, Javan,",
+     "being black."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "size6",
+   "leaf": 530,
+   "parts": [
+    [
+     "As regards the",
+     "insular specimens."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "habitat1",
+   "leaf": 530,
+   "parts": [
+    [
+     "I found it scarcer",
+     "Kattregama plains."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "habitat2",
+   "leaf": 530,
+   "parts": [
+    [
+     "In Dumbara and",
+     "Nuwara-Ellya plateau."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "range3",
+   "leaf": 530,
+   "parts": [
+    "It is very common in the Jaffna peninsula."
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "range5",
+   "leaf": 530,
+   "parts": [
+    [
+     "Mr. Davison remarks",
+     "Port Blair."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "range6",
+   "leaf": 530,
+   "parts": [
+    [
+     "Of its range",
+     "of Ramisserum."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "size8",
+   "leaf": 530,
+   "parts": [
+    [
+     "In the Palanis",
+     "been overlooked."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "habitat3",
+   "leaf": 530,
+   "parts": [
+    [
+     "Marshall; and between",
+     "elevations (Brooks)."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "habits1",
+   "leaf": 530,
+   "parts": [
+    [
+     "From all this",
+     "to breed."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "habits3",
+   "leaf": 531,
+   "parts": [
+    [
+     "I have at times",
+     "all males."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "nest2",
+   "leaf": 531,
+   "parts": [
+    [
+     "During the breeding-season,",
+     "their nests."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "nest3",
+   "leaf": 531,
+   "parts": [
+    [
+     "The Dayal is",
+     "its young."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "nest4",
+   "leaf": 531,
+   "parts": [
+    [
+     "In the breeding-season",
+     "of rain."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "nest5",
+   "leaf": 531,
+   "parts": [
+    [
+     "Layard relates the",
+     "beneath him."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "voice5",
+   "leaf": 531,
+   "parts": [
+    [
+     "One morning, after",
+     "of a cat."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "voice6",
+   "leaf": 531,
+   "parts": [
+    [
+     "I found the mewing",
+     "in concert."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "nest6",
+   "leaf": 531,
+   "parts": [
+    [
+     "I seized the",
+     "and died."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "nest7",
+   "leaf": 531,
+   "parts": [
+    [
+     "Hodgson, in writing",
+     "man’s approach."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "habits4",
+   "leaf": 531,
+   "parts": [
+    [
+     "Fighting the tame",
+     "these birds.”"
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "nest9",
+   "leaf": 531,
+   "parts": [
+    [
+     "In the north",
+     "north-east monsoon."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "habitat6",
+   "leaf": 531,
+   "parts": [
+    [
+     "Anest I found,",
+     "their 3K2 on"
+    ],
+    {
+     "leaf": 532,
+     "p": [
+      "ripening plaintains, was",
+      "dried weeds."
+     ],
+     "joins": "continues"
+    }
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "nest12",
+   "leaf": 532,
+   "parts": [
+    [
+     "Some eggs are",
+     "sparingly spotted."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "size11",
+   "leaf": 532,
+   "parts": [
+    [
+     "In Burmah, Mr.",
+     "the entrance.”"
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  }
+ ],
+ "uses": [
+  "size7",
+  "range4",
+  "habitat4",
+  "habits2",
+  "habitat5",
+  "nest1",
+  "voice3",
+  "voice4",
+  "food1",
+  "nest8",
+  "nest10",
+  "size9",
+  "nest11",
+  "size10",
+  "name7",
+  "name8",
+  "size12",
+  "range7"
+ ]
+}

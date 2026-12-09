@@ -1,0 +1,34 @@
+{
+ "bird": "Diomedea exulans",
+ "fills": [
+  {
+   "area": "su-SGG",
+   "kind": "breeds",
+   "words": "South Georgia Island",
+   "fact": "mapw1",
+   "source": "wikipedia"
+  },
+  {
+   "area": "ATF",
+   "kind": "breeds",
+   "words": "Crozet Islands, Kerguelen Islands",
+   "fact": "mapw2",
+   "source": "wikipedia"
+  },
+  {
+   "area": "su-ZAI",
+   "kind": "breeds",
+   "words": "Prince Edward Islands",
+   "fact": "mapw3",
+   "source": "wikipedia"
+  },
+  {
+   "area": "su-AUM",
+   "kind": "breeds",
+   "words": "Macquarie Island",
+   "fact": "mapw4",
+   "source": "wikipedia"
+  }
+ ],
+ "not_drawn": []
+}

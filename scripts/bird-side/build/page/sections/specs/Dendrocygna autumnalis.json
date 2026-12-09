@@ -1,0 +1,774 @@
+{
+ "bird": "Dendrocygna autumnalis",
+ "slug": "black-bellied-whistling-duck",
+ "name": "Black-Bellied Whistling-Duck",
+ "sources": {
+  "wikipedia": "Black-bellied_whistling_duck",
+  "wikidata": "Q752461"
+ },
+ "why": [
+  "The lead is the voice: the bird is named for its whistle, which Wikipedia writes out, and its other name, tree duck, is told right under it with the hollow trees it nests in.",
+  "No picture of this bird is held, so the page opens with its lead. The article is of middling length and the parts are short; the 1903 book adds the old names, its own count of the eggs and a claim about the young that the article tells otherwise."
+ ],
+ "parts": [
+  {
+   "part": "lead",
+   "title": "A duck that whistles",
+   "tiles": [
+    {
+     "line": {
+      "id": "whistle1",
+      "say": "It is a noisy bird, and its name says how: the call is a clear whistle.",
+      "on": [
+       "wp:Description/p3/s1"
+      ]
+     },
+     "big": true
+    },
+    {
+     "wp": {
+      "id": "call",
+      "wpq": "wp:Description/p3/s1",
+      "from": "clear whistling",
+      "to": "waa-chooo call"
+     },
+     "lead_in": "Its call, in Wikipedia’s words"
+    },
+    {
+     "line": {
+      "id": "tree1",
+      "say": "Another name for it is the black-bellied tree duck. Hollow trees are where it usually nests; in South America the tree is often a palm.",
+      "on": [
+       "wp:lead/p1/s1",
+       "wp:Behavior_and_ecology/p1/s3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "squeal1",
+      "say": "In the southern United States it is now and then called simply the “whistling duck”, or the “Mexican squealer”.",
+      "on": [
+       "wp:lead/p1/s4"
+      ]
+     },
+     "more": {
+      "id": "squeal1b",
+      "say": "Only two kinds of whistling duck are native to North America; this is one of them.",
+      "on": [
+       "wp:lead/p1/s4"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "size",
+   "title": "Size and look",
+   "tiles": [
+    {
+     "figs": [
+      {
+       "kicker": "How long",
+       "stat": {
+        "id": "len",
+        "fig": "47–56",
+        "unit": "cm",
+        "as": "47 to 56 cm",
+        "on": [
+         "wp:Description/p1/s2"
+        ]
+       }
+      },
+      {
+       "kicker": "Wings spread",
+       "stat": {
+        "id": "span",
+        "fig": "76–94",
+        "unit": "cm",
+        "as": "76 to 94 cm",
+        "on": [
+         "wp:Description/p1/s2"
+        ]
+       }
+      },
+      {
+       "kicker": "Weight",
+       "stat": {
+        "id": "weight",
+        "fig": "652–1,020",
+        "unit": "g",
+        "as": "652 to 1,020 g",
+        "on": [
+         "wp:Description/p1/s2"
+        ]
+       }
+      }
+     ]
+    },
+    {
+     "ruler": {
+      "rows": [
+       {
+        "of": "len",
+        "label": "Its length"
+       },
+       {
+        "of": "span",
+        "label": "Its wings, spread",
+        "kind": "span"
+       }
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "look1",
+      "say": "Its bill is long and pink, its legs longish. The tail and the belly are black; the cap, the body and the back of the neck are of a rich chestnut brown.",
+      "on": [
+       "wp:Description/p1/s3",
+       "wp:Description/p1/s4"
+      ]
+     },
+     "more": {
+      "id": "look-book",
+      "say": "A 1903 book has the bill coral-red, with orange above and a bluish nail, and the feet pinkish-white.",
+      "on": [
+       "size1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "wing1",
+      "say": "In flight a lot of white shows on the wings; it is less plain when the bird is on the ground. Among whistling ducks only this one has such a wing bar.",
+      "on": [
+       "wp:Description/p1/s6",
+       "wp:Description/p2/s1"
+      ]
+     },
+     "more": {
+      "id": "wing1b",
+      "say": "The male looks like the female. Young birds are much the same, with a gray bill and a belly that contrasts less.",
+      "on": [
+       "wp:Description/p1/s7"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "habitat",
+   "tiles": [
+    {
+     "line": {
+      "id": "hab1",
+      "say": "It lives on fresh water that is quite shallow, in marshes, lakes and ponds, and also on farmland or on reservoirs where plenty of plants grow.",
+      "on": [
+       "wp:Behavior_and_ecology/p1/s4"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "hab2",
+      "say": "It is commonly seen on fields just after the harvest, gleaning leftover seeds and the animals without a backbone that the harvesters stirred up from the soil.",
+      "on": [
+       "wp:Food_and_feeding/p1/s4"
+      ]
+     },
+     "more": {
+      "id": "hab2b",
+      "say": "A 1903 book gives a name for it from Texas: the Corn-field Duck.",
+      "on": [
+       "H:s"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "food",
+   "tiles": [
+    {
+     "tiles": [
+      {
+       "icon": "lorc/wheat",
+       "word": {
+        "id": "eat1",
+        "wpw": "wp:Behavior_and_ecology/p1/s4",
+        "from": "seeds"
+       }
+      },
+      {
+       "icon": "delapouite/flying-beetle",
+       "word": {
+        "id": "eat2",
+        "wpw": "wp:Food_and_feeding/p1/s2",
+        "from": "insects"
+       }
+      }
+     ],
+     "tiles_note": "A flying beetle stands for “insects”."
+    },
+    {
+     "line": {
+      "id": "food1",
+      "say": "It eats plants of many kinds: corn, rice and millets, other grasses, and several sorts of weeds.",
+      "on": [
+       "wp:Food_and_feeding/p1/s2"
+      ]
+     },
+     "more": {
+      "id": "food1b",
+      "say": "It also takes insects and spiders, water animals without a backbone, snails and other molluscs among them, and tadpoles when there are any.",
+      "on": [
+       "wp:Food_and_feeding/p1/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "food2",
+      "say": "It feeds mainly at night, yet it can be met eating at any time of day.",
+      "on": [
+       "wp:Behavior_and_ecology/p1/s4",
+       "wp:Food_and_feeding/p1/s1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "nesting",
+   "tiles": [
+    {
+     "figs": [
+      {
+       "kicker": "Eggs in a clutch",
+       "stat": {
+        "id": "clutch",
+        "fig": "9–18",
+        "unit": "eggs",
+        "as": "9 to 18 white eggs",
+        "on": [
+         "wp:Breeding/p2/s1"
+        ]
+       },
+       "also": {
+        "label": "A 1903 book says:",
+        "stat": {
+         "id": "clutch-book",
+         "word": "nest2",
+         "from": "12–16",
+         "to": "12–16"
+        }
+       }
+      },
+      {
+       "kicker": "An egg’s length",
+       "stat": {
+        "id": "egg-len",
+        "fig": "4.5–6.2",
+        "unit": "cm",
+        "as": "4.5–6.2 cm",
+        "on": [
+         "wp:Breeding/p2/s1"
+        ]
+       }
+      },
+      {
+       "kicker": "An egg’s width",
+       "stat": {
+        "id": "egg-wid",
+        "fig": "3–4.2",
+        "unit": "cm",
+        "as": "3–4.2 cm",
+        "on": [
+         "wp:Breeding/p2/s1"
+        ]
+       }
+      }
+     ]
+    },
+    {
+     "line": {
+      "id": "nest1",
+      "say": "Its nest is mostly in a hole. It likes a hollow tree best; when it must, it nests on the ground.",
+      "on": [
+       "wp:Breeding/p1/s4"
+      ]
+     },
+     "more": {
+      "id": "nest1b",
+      "say": "Chimneys, empty buildings and nest boxes serve it too. More and more boxes have been put up for it in recent decades, above all in southeast Texas and in Mexico.",
+      "on": [
+       "wp:Breeding/p1/s5"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "eggs1",
+      "say": "The eggs are white. A 1903 book calls them buffy-white, and of the usual shape.",
+      "on": [
+       "wp:Breeding/p2/s1",
+       "nest2"
+      ]
+     },
+     "more": {
+      "id": "care1",
+      "say": "Father and mother do every task of bringing up the young together, from sitting on the eggs to looking after the ducklings.",
+      "on": [
+       "wp:Breeding/p1/s3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "duck1",
+      "say": "In their first two days the ducklings leap out of the nest hole. They can feed themselves at once, and keep with their parents for as long as eight weeks.",
+      "on": [
+       "wp:Breeding/p3/s1"
+      ]
+     },
+     "more": {
+      "id": "duck1b",
+      "say": "A 1903 book says the nest is often a great distance from water, and that the parents carry the young there in the bill.",
+      "on": [
+       "nest1"
+      ]
+     }
+    },
+    {
+     "card": {
+      "id": "card-nest",
+      "card": "nest"
+     },
+     "label": "On the game card, the nest is:"
+    }
+   ]
+  },
+  {
+   "part": "behaviour",
+   "tiles": [
+    {
+     "line": {
+      "id": "flock1",
+      "say": "It is a very social bird: when not breeding it gathers in large flocks.",
+      "on": [
+       "wp:Behavior_and_ecology/p1/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "tame1",
+      "say": "It is a common bird, and even wild ones are quite tame.",
+      "on": [
+       "wp:Behavior_and_ecology/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "move1",
+      "say": "For the most part it stays where it is the whole year, apart from local moves.",
+      "on": [
+       "wp:Behavior_and_ecology/p1/s2"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "range",
+   "map": {
+    "fills": [
+     {
+      "area": [
+       "con-south-america",
+       "sub-central-america",
+       "MEX"
+      ],
+      "kind": "lives",
+      "word": {
+       "id": "map1",
+       "word": "range1",
+       "from": "South and Central America and Mexico",
+       "to": "South and Central America and Mexico"
+      }
+     }
+    ],
+    "not_drawn": [
+     {
+      "word": {
+       "id": "nd1",
+       "word": "range1",
+       "from": "to Texas",
+       "to": "to Texas"
+      },
+      "why": "a limit (“to”): the book says how far the range reaches, so Texas is an end of the range here and not a place of its own"
+     },
+     {
+      "word": {
+       "id": "nd2",
+       "word": "range1",
+       "from": "on the Rio Grande",
+       "to": "on the Rio Grande"
+      },
+      "why": "a river, not a land; no area of the map’s set has that name"
+     }
+    ]
+   },
+   "which": {
+    "id": "which",
+    "say": "South America, Central America and Mexico are each filled whole, for the book’s “South and Central America and Mexico”. The book’s “to Texas” is a limit and the Rio Grande a river: neither is drawn. Texas, Arizona and Louisiana are filled for a sentence of Wikipedia’s.",
+    "on": [
+     "range1",
+     "wp:Distribution_and_habitat/p1/s1"
+    ]
+   },
+   "map_wikipedia": [
+    {
+     "area": [
+      "US-TX",
+      "US-AZ",
+      "US-LA"
+     ],
+     "kind": "lives",
+     "rule": "named",
+     "word": {
+      "id": "mapw1",
+      "wpw": "wp:Distribution_and_habitat/p1/s1",
+      "from": "Texas, Arizona and Louisiana"
+     }
+    }
+   ],
+   "map_note": {
+    "text": "From a 1903 book: South America, Central America and Mexico, each whole, though the first line below has the bird breed, before 2000, mainly as far south as South America’s south-centre, and the second has it in Mexico mainly in parts of that land. Of the United States only Texas, Arizona and Louisiana are filled, for a sentence of Wikipedia’s; the first line has the bird in much of that land. So North America, to which a line above calls it native, is filled in parts only. Not filled: the Midwest, where small numbers have nested, and the east of the United States and Canada, where it has strayed.",
+    "of": [
+     "map1",
+     "mapw1",
+     "rng1",
+     "rng2",
+     "rng3",
+     "squeal1b"
+    ]
+   },
+   "tiles": [
+    {
+     "line": {
+      "id": "rng1",
+      "say": "Before 2000 it bred mainly from the far south of the United States down to the south-centre of South America. Much of the land of the United States has it all year round.",
+      "on": [
+       "wp:lead/p1/s1",
+       "wp:lead/p1/s2"
+      ]
+     },
+     "more": {
+      "id": "rng1b",
+      "say": "A 1903 book gives South and Central America and Mexico to Texas, and calls it abundant from April to October on the Rio Grande.",
+      "on": [
+       "range1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "rng2",
+      "say": "Its range is wide. In the north it holds Texas, Arizona and Louisiana, in the south of the United States, and Mexico: there mainly the Pacific slope and the Atlantic slope, the Yucatan Peninsula, the south and Baja California.",
+      "on": [
+       "wp:Distribution_and_habitat/p1/s1"
+      ]
+     },
+     "more": {
+      "id": "rng2b",
+      "say": "From there it goes on into Central America and South America, where Peru, Ecuador, Colombia and Venezuela are among its lands.",
+      "on": [
+       "wp:Distribution_and_habitat/p1/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "rng3",
+      "say": "During the 21st century nesting has been seen, in small numbers, in the Midwest of the United States: in Wisconsin, Indiana, Illinois, Missouri and Ohio among other places. It has strayed to the east of the United States and to Canada too.",
+      "on": [
+       "wp:Distribution_and_habitat/p3/s1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "conservation",
+   "tiles": [
+    {
+     "status": {
+      "id": "status",
+      "wd": "P141"
+     }
+    },
+    {
+     "figs": [
+      {
+       "kicker": "Estimated number in the world",
+       "stat": {
+        "id": "pop",
+        "fig": "1,100,000–2,000,000",
+        "unit": "birds",
+        "as": "1,100,000–2,000,000 birds",
+        "on": [
+         "wp:Status_and_conservation/p1/s1"
+        ]
+       }
+      }
+     ]
+    },
+    {
+     "line": {
+      "id": "con1",
+      "say": "Its numbers are going up.",
+      "on": [
+       "wp:Status_and_conservation/p1/s1"
+      ]
+     },
+     "more": {
+      "id": "con1b",
+      "say": "A 1903 book calls it “a common market-bird in some places”.",
+      "on": [
+       "range1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "fun",
+   "facts": [
+    {
+     "head": {
+      "id": "ff1",
+      "say": "In 1751 George Edwards, an English naturalist, put a picture of it in a book. He made his hand-coloured etching from a live bird; it was kept in Chelsea, London, at the home of an admiral, Charles Wager.",
+      "on": [
+       "wp:Taxonomy/p1/s1",
+       "wp:Taxonomy/p1/s3"
+      ]
+     },
+     "more": {
+      "id": "ff1b",
+      "say": "The West Indies, he was told, were where the bird came from.",
+      "on": [
+       "wp:Taxonomy/p1/s4"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff2",
+      "say": "Among ducks its strong bond between mates is quite special: pairs often keep together for many years, which is more often said of geese and swans.",
+      "on": [
+       "wp:Breeding/p1/s1",
+       "wp:Breeding/p1/s2"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff3",
+      "say": "Its genus name, Dendrocygna, joins the Ancient Greek word for “tree” to Cygnus, the genus of the swans.",
+      "on": [
+       "wp:Taxonomy/p1/s7",
+       "wp:Taxonomy/p1/s8"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "names",
+   "tiles": [
+    {
+     "line": {
+      "id": "nam1",
+      "say": "Carl Linnaeus, the Swedish naturalist, gave it the name Anas autumnalis in 1758 and put it among the swans, geese and ducks, in the genus Anas.",
+      "on": [
+       "wp:Taxonomy/p1/s5",
+       "wp:Taxonomy/p1/s6"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam2",
+      "say": "The word autumnalis is Latin for “autumnal”. A 1903 book explains it as “of the period of increase, of harvest”.",
+      "on": [
+       "wp:Taxonomy/p1/s9",
+       "H:s"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam3",
+      "say": "In his book of 1751 George Edwards had another English name for it: “red-billed whistling duck”.",
+      "on": [
+       "wp:Taxonomy/p1/s1",
+       "wp:Taxonomy/p1/s2"
+      ]
+     },
+     "more": {
+      "id": "nam4",
+      "say": "A 1903 book has it as the Autumnal Tree Duck, or the Black-bellied Tree Duck.",
+      "on": [
+       "H:s"
+      ]
+     }
+    }
+   ]
+  }
+ ],
+ "status_read": [
+  {
+   "on": "wp:Status_and_conservation/p1/s1",
+   "why": "names the IUCN and gives the same status as Wikidata’s (least concern); it names no year"
+  },
+  {
+   "on": "wp:Status_and_conservation/p1/s2",
+   "why": "a listing under a convention on trade, at one country’s request; the word “endangered” stands there in the convention’s name; no Red List status and no year"
+  }
+ ],
+ "candidates": [
+  {
+   "say": "Wikidata gives an adult weight of 831 gram and names a paper on birds’ body sizes as its source.",
+   "on": [
+    "wd:P2067"
+   ],
+   "why": "it lies inside the article’s span of 652 to 1,020 g, which stands on the face; one more weight would add little"
+  },
+  {
+   "say": "Wikidata calls its daily round cathemeral.",
+   "on": [
+    "wd:P9566"
+   ],
+   "why": "a word a child of ten does not know, and no source in hand explains it; the line on feeding by night and at any hour says the thing"
+  },
+  {
+   "say": "Honduras asked for it to be listed in Appendix III of CITES, a convention on the trade between countries in endangered wild animals and plants.",
+   "on": [
+    "wp:Status_and_conservation/p1/s2"
+   ],
+   "why": "a listing for trade, dry for a child; the status, the count and the trend tell how the bird fares"
+  },
+  {
+   "say": "A law on migratory birds lists it among the birds it protects, though the duck is generally no strong migrant.",
+   "on": [
+    "wp:Distribution_and_habitat/p2/s1"
+   ],
+   "why": "a dry fact of law, and the sentence does not say whose law it is"
+  },
+  {
+   "say": "Where the range has its heart, flocks tend to move about in winter: a local spreading out, not a real long migration.",
+   "on": [
+    "wp:Distribution_and_habitat/p2/s2"
+   ],
+   "why": "the line on local moves under Behaviour says it shorter"
+  },
+  {
+   "say": "Records of it exist from every state of the east and from the provinces of Canada beside them.",
+   "on": [
+    "wp:lead/p1/s3"
+   ],
+   "why": "the third line of Range already tells of strays in the east and in Canada"
+  },
+  {
+   "say": "It often wades in the shallows to feed on plants below the surface.",
+   "on": [
+    "wp:Food_and_feeding/p1/s3"
+   ],
+   "why": "Food had its tiles; what it eats and when matter more"
+  },
+  {
+   "say": "Gray on the face and the upper neck, with a thin white ring round the eye that is easy to see.",
+   "on": [
+    "wp:Description/p1/s5"
+   ],
+   "why": "the look has two lines already; the 1903 book has head and neck reddish-chocolate, and the two would need a line each"
+  },
+  {
+   "say": "A 1903 book has the head and neck reddish-chocolate with a black stripe down the nape, and black on the lower back, rump, tail, belly and sides.",
+   "on": [
+    "look2"
+   ],
+   "why": "a long row of feather tracts; the article’s plainer line on the look stands"
+  },
+  {
+   "say": "The white of the wing lies on the secondaries; black primaries and brown coverts lie round it.",
+   "on": [
+    "wp:Description/p1/s6"
+   ],
+   "why": "names of feathers, for a specialist"
+  },
+  {
+   "say": "How to tell it from the fulvous whistling duck and, when young, from the white-faced kind.",
+   "on": [
+    "wp:Description/p2/s3",
+    "wp:Description/p2/s4"
+   ],
+   "why": "field marks for birdwatchers, and mostly about two other ducks"
+  },
+  {
+   "say": "Scientists tell two subspecies apart, which blend into each other in Panama; before 1978 the two names were given to the wrong birds.",
+   "on": [
+    "wp:Taxonomy/p2/s1",
+    "wp:Taxonomy/p2/s2",
+    "wp:Taxonomy/p3/s1"
+   ],
+   "why": "a point for a specialist; the article’s running text does not name the two"
+  },
+  {
+   "say": "Today’s genus, Dendrocygna, was set up in 1837 by William Swainson, an English naturalist, to keep whistling ducks apart from other waterfowl.",
+   "on": [
+    "wp:Taxonomy/p1/s7"
+   ],
+   "why": "a date of naming; the fun fact tells what the genus name means"
+  },
+  {
+   "say": "The 1903 book’s measures: length about 20.00, extent 36.00–38.00, the egg 2.10 × 1.50.",
+   "on": [
+    "size2",
+    "nest2"
+   ],
+   "why": "printed without a unit in the passages; a figure without its unit is no measure"
+  },
+  {
+   "say": "It is a waterfowl of middle size.",
+   "on": [
+    "wp:Description/p1/s1"
+   ],
+   "why": "the figures say it"
+  }
+ ],
+ "not_found": [],
+ "doubts": [
+  "No picture: the packet names no figure of the book for this bird (the cut that the book’s heading names, Fig. 635, stands on a leaf outside the account and is not held), so the page has no hero and opens with its lead.",
+  "The young: the article has the ducklings leap from the nest hole inside two days and feed themselves at once; the 1903 book has the parents carry the young to the water in the bill. Both stand under Nesting, each as its source’s; nothing read says which is right.",
+  "The clutch: the article has 9 to 18 eggs, the 1903 book 12–16. The article’s span stands as the figure (the newer source for a figure of the living bird), the book’s words right under it. The eggs are white in the article and buffy-white in the book; one line gives both.",
+  "The look: the article gives the bill as long and pink, a gray face, a gray upper neck, and in one sentence a pale gray head, in the next a chestnut cap; the 1903 book has the bill coral-red with orange above, and head and neck reddish-chocolate. The page gives the article’s bill and body colours and, under them, the book’s bill as the book’s; the colour of the head is left out.",
+  "The 1903 book’s measures (length about 20.00, extent 36.00–38.00, wing, tail, bill and tarsus; the egg 2.10 × 1.50) name no unit in their passages and are not shown. The game card prints a wingspan of 76 cm, the lower end of the article’s 76–94 cm; the card’s nest alone is shown.",
+  "Wikidata: the mass (831 gram, marked as an adult’s weight, from a paper) lies inside the article’s span and is not shown; the diel cycle (cathemeral) is not shown either, see the candidates. The range map image names no source and may not be shown, and nothing was read from it.",
+  "The count of birds is an estimate; the name over the figure says so, since the generator does not know “estimated” as a hedge. It stands on no ruler: the build’s rulers end at a million.",
+  "Where it lives: the sentence on the habitat can be read with the plentiful plants said of the reservoirs alone or of all the waters; the line keeps the sentence’s order and decides nothing.",
+  "The opening of the article puts the breeding range “before 2000” in the past and then has the bird all year over much of the land of the United States; the first line of Range keeps both as they stand and does not say what changed.",
+  "The map, the book: its words are “South and Central America and Mexico to Texas”, then “abundant from April to October on the Rio Grande”. By the rule of names South America (the continent), Central America and Mexico are filled whole, as “Lives”, in one place of the legend that carries the three names; the map’s area Central America takes in Mexico, which is filled under its own name too, because the book names it and a reader of the line under the map looked for it among the fills. “To Texas” is a limit and is not drawn for the book; the Rio Grande is a river. All of South America is filled, which is more than the article gives: its opening ends the range in the continent’s south-centre.",
+  "The map, the sentences (S1): Texas, Arizona and Louisiana are filled as “Lives” for the sentence that names them as the south of the United States which the range takes in (clause “named”). The United States is not filled whole: by the guide’s rule on parts a land is filled in the parts the set has when a sentence names them, also where another sentence names the land alone, as the opening does here; the line under the map says so. The parts of Mexico that the sentence names lie inside the book’s fill of Mexico and are not marked apart; Peru, Ecuador, Colombia and Venezuela lie inside the book’s South America.",
+  "Not filled, by the rule on hedges and small flocks: Wisconsin, Indiana, Illinois, Missouri and Ohio (small numbers, observed nesting) and the eastern United States and Canada (strayed; recorded). The West Indies are named only as what Edwards was told of one captive bird, and Chelsea as the place where that bird was kept: neither is a place of the bird. Honduras is named for a request to CITES, in a sentence the page does not show, and lies inside the fill of Central America.",
+  "North America: a line of the lead has the bird native to North America. The continent is not filled as a whole: sentences name parts of it that the map’s set has (the three states, Mexico, Central America), so by the guide’s rule on parts it is filled in those parts, and the line under the map says so.",
+  "S3: one sentence of the article names the IUCN and gives the same status as Wikidata’s, with no year; another speaks of CITES, whose full name holds the word “endangered”; it is not shown and stands under candidates. Neither states another Red List status; both are named in status_read, and nothing stands beside Wikidata’s status.",
+  "Food pictures: wheat under “seeds” and a flying beetle under “insects” are pairs that a reader of pictures has held already. The build has no picture for corn, rice, snails or tadpoles; they are said in lines.",
+  "“Corn-field Duck (Texas)” in the book’s heading is a name the bird has in Texas, not a statement of where it lives: it is told as a name and fills nothing on the map.",
+  "The pair bond: the article calls the bird quite unique among ducks for it; the fun fact says “quite special” and keeps the article’s “more often” for the geese and swans.",
+  "Length: the article has 50 sentences. Fifteen further facts stand under candidates; the page was not padded."
+ ]
+}

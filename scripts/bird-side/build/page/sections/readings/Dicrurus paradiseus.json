@@ -1,0 +1,967 @@
+{
+ "about": "A second reader’s verdict on every line, note, title and name of a page in sections. Each reading is held to the very words read: “key_sha256” is the SHA-256 of the line, then “ ⟵ ”, then the words it rests on joined by “ ¦ ” (sections.reading_key); the generator makes those words anew from the pinned sources and looks the hash up. “rests_on” names where those words stand. The grounds themselves are not kept (they may be sentences of Wikipedia’s); a reader’s note is kept with any row of five words or more of such a sentence cut short. Written by tools/sections_readings.py.",
+ "readings": [
+  {
+   "bird": "Dicrurus paradiseus",
+   "fact": "lead1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A medium-sized bird of Asia that stands out by its tail: the outer tail feathers are drawn out long, and only their tips carry a web. These are its rackets.",
+   "key_sha256": "667dce74ec530ddc55e54d719c8005826368dc3926f35d2ed264ca2b067aac42",
+   "note": "The grounds say \"a medium-sized […]\" with \"elongated outer tail […]\". Calling these the rackets matches \"the distinctive tail rackets\".",
+   "rests_on": [
+    "wp:lead/p1/s1",
+    "wp:Description/p1/s1",
+    "wp:Description/p3/s2"
+   ]
+  },
+  {
+   "bird": "Dicrurus paradiseus",
+   "fact": "lead1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The twirled rackets make the tail distinctive. When the bird flies, it can look as though a pair of big bees were after a black bird.",
+   "key_sha256": "95724668f454a47bc7e6313f66ced55ac72590bf445c0fa38113242246d172ef",
+   "note": "This follows \"The tail with […]\", and it keeps the hedge \"can\".",
+   "rests_on": [
+    "wp:Description/p1/s2"
+   ]
+  },
+  {
+   "bird": "Dicrurus paradiseus",
+   "fact": "lead2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In most of its Asian range it is the largest drongo. It is also easy to tell by its crest of curled feathers: the crest starts above the beak and runs back over the crown, farther in some subspecies than in others.",
+   "key_sha256": "0bfb725fcb3862476ef5f0239274c9fc2a5e5a6c164b80f8adb9850b5b32a3ff",
+   "note": "It follows \"In most of […]\". It also follows the crest that begins \"above the beak […]\".",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Dicrurus paradiseus",
+   "fact": "size-book",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1880 book on the birds of Sri Lanka gives these measures of the grown male:",
+   "key_sha256": "66dc2444c1976627bf232050a0c9e88f304ee78cc2e44b3e5defc85fb0301705",
+   "note": "The ground is Legge, A History of the Birds of Ceylon, vol. 1, 1880. It begins \"Adult male. Length…\", so it is an 1880 book on Sri Lanka's birds giving the grown male's measures.",
+   "rests_on": [
+    "size16"
+   ]
+  },
+  {
+   "bird": "Dicrurus paradiseus",
+   "fact": "subsp",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Recognised: 13 subspecies",
+   "key_sha256": "4fcf6a18aa4ee7de214af9ab2c84a24e65a6e6c0038f839dd1683531e6f8e340",
+   "note": "The ground reads \"There are 13 […]\".",
+   "rests_on": [
+    "wp:Taxonomy/p2/s1"
+   ]
+  },
+  {
+   "bird": "Dicrurus paradiseus",
+   "fact": "look1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Sri Lanka’s subspecies, ceylonicus, looks like the one of southern India but is slightly smaller.",
+   "key_sha256": "0f5860e5bc4cb74a221fee59e345200886e512a06367838e6cdfa6363b0f3f5b",
+   "note": "The ground says \"similar to the […]\", so calling it \"the one of southern India\" is carried.",
+   "rests_on": [
+    "wp:Description/p2/s3",
+    "wp:Description/p2/s2"
+   ]
+  },
+  {
+   "bird": "Dicrurus paradiseus",
+   "fact": "look1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1880 book on the island’s birds calls them a race of their own: their racket feathers, it says, are almost constantly smaller than those from anywhere else in the bird’s wide range.",
+   "key_sha256": "315df64a66c37b56a3dbd219da6c3e813b427e28a129995a09058e2d69c613da",
+   "note": "Legge 1880 says it \"constitutes a race in which the racket-feathers are almost constantly smaller than those from any of the localities in the wide range of this species\". The line keeps the hedge \"almost constantly\".",
+   "rests_on": [
+    "range2"
+   ]
+  },
+  {
+   "bird": "Dicrurus paradiseus",
+   "fact": "look2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The largest subspecies, grandis, lives along the Himalayas and has long, glossy hackles on its neck. In the form of the Andaman Islands the neck hackles are shorter and the crest is much reduced; the form of the Nicobar Islands has a longer crest in front, and smaller hackles than the Andaman one.",
+   "key_sha256": "ec2ebeea201a1d05f53e58251f5e51a2bab43b35e3a5b0f6ec8dacd93efef0f5",
+   "note": "This follows \"grandis... the largest and […]\" for the Himalayas. It also follows otiosus with \"shorter neck hackles […]\", and nicobariensis with \"a longer frontal […]\".",
+   "rests_on": [
+    "wp:Description/p2/s4",
+    "wp:Description/p2/s5"
+   ]
+  },
+  {
+   "bird": "Dicrurus paradiseus",
+   "fact": "look2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Spread so widely, and so different from region to region, these drongos have become a well-known example of how species form through isolation and genetic drift.",
+   "key_sha256": "9ed35ab68da0c16a284d3c8888fbfdeb266465b3c9471828be4ad00d96509b2f",
+   "note": "The ground says \"Owing to their […]\". Rendering \"iconic\" as \"well-known\" is a fair plainer word.",
+   "rests_on": [
+    "wp:lead/p1/s7"
+   ]
+  },
+  {
+   "bird": "Dicrurus paradiseus",
+   "fact": "look3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The young are duller and can be without a crest. Birds that are moulting can be without the long tail streamers.",
+   "key_sha256": "04e6427606d514fea70ef4a80e75cd95686bc89692d22cba7532eaf59c48af1b",
+   "note": "The ground says \"Young birds are […]\", and the line keeps \"can\".",
+   "rests_on": [
+    "wp:Description/p3/s1"
+   ]
+  },
+  {
+   "bird": "Dicrurus paradiseus",
+   "fact": "hab1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It lives in forests and is easy to notice there. Its legs are short, so it sits upright, and it often perches on a high branch out in the open.",
+   "key_sha256": "268594097bb36c3f2f10d7c0b518327e97a1b7dc5c37d9685655137df317be4b",
+   "note": "Every part is in the grounds: \"conspicuous in the […]\". The hedge \"often\" is kept.",
+   "rests_on": [
+    "wp:lead/p1/s3",
+    "wp:Behaviour_and_ecology/p1/s2"
+   ]
+  },
+  {
+   "bird": "Dicrurus paradiseus",
+   "fact": "hab1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "On its perch, an 1880 book on the birds of Sri Lanka says, it is constantly jerking up its tail and jumping to and fro while it calls to its companion.",
+   "key_sha256": "3738ce8354ed959367ba6025d5dc394fa4088962313ac378c41c36d4d5e6dda7",
+   "note": "This matches Legge 1880, p. 401: \"constantly jerking up its tail, and jumping to and fro on its perch, while it calls to its companion\". The kind of source and the year are right.",
+   "rests_on": [
+    "voice3"
+   ]
+  },
+  {
+   "bird": "Dicrurus paradiseus",
+   "fact": "alt",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Foothills, below: 1,200 m",
+   "key_sha256": "af4807e0104c7f9267150da8a208951287975d88bda04967a11652cf361370c6",
+   "note": "The ground says \"in the foothills […]\". The number, unit and the word \"below\" are the sentence's, and the name says what the figure is.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s1"
+   ]
+  },
+  {
+   "bird": "Dicrurus paradiseus",
+   "fact": "hab2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In Sri Lanka, the 1880 book found it wherever the forest is luxuriant in the north and east of the island.",
+   "key_sha256": "ada68341ee636006b1ce0a21499f3aee2b483cabaa52043462be336feaa681a9",
+   "note": "Legge 1880 says \"Wherever the forest is luxuriant in the north and east of the island, this splendid bird delights to reign\". The line restates this plainly.",
+   "rests_on": [
+    "voice2"
+   ]
+  },
+  {
+   "bird": "Dicrurus paradiseus",
+   "fact": "food1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "An 1880 book on the birds of Sri Lanka saw it catch a passing beetle or locust with a few strokes of its powerful wings. It always swept down at its prey from its perch, the writer noted; he never saw it fly up.",
+   "key_sha256": "8a51a94176a46a03df41d7a05dbfbb3d687c38f0fc7361a108a29f2592dba96e",
+   "note": "Legge writes generally that the bird \"does not miss a chance of capturing a passing beetle or locust\"; he does not say he saw it do so. The line's \"saw it catch\" may say more than this, though the p. 403 part (\"always sweeps down\", \"I never saw it fly up\") is carried.",
+   "rests_on": [
+    "voice2",
+    "food5"
+   ]
+  },
+  {
+   "bird": "Dicrurus paradiseus",
+   "fact": "food1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Insects are its main food, as they are for other drongos. It eats fruit as well, and it goes to trees in flower for nectar.",
+   "key_sha256": "ec18d2ccfc7a5113a340fd786fd4dd91be83a7462004f319e6a10d7473d0a446",
+   "note": "The ground says \"Like other drongos […]\". The hedge \"mainly\" is kept as \"main food\".",
+   "rests_on": [
+    "wp:Behaviour_and_ecology/p1/s1"
+   ]
+  },
+  {
+   "bird": "Dicrurus paradiseus",
+   "fact": "steal",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In a mixed feeding flock it will sometimes steal the insects that other birds have caught or stirred up.",
+   "key_sha256": "3a0ee661edf7f8d2c8c99c5584704d0141fdeea843704a3a8c383e2268309253",
+   "note": "The ground says \"will sometimes steal […] the flocks are the mixed-species foraging flocks named. The hedge \"sometimes\" is kept.",
+   "rests_on": [
+    "wp:lead/p1/s5",
+    "wp:lead/p1/s4"
+   ]
+  },
+  {
+   "bird": "Dicrurus paradiseus",
+   "fact": "wood",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Several observers have found it keeping company with woodpeckers that were looking for food, and one drongo is reported to have followed a troop of macaques.",
+   "key_sha256": "cf441c7f9b101011314b20b216031b0d3cfe400fcd388b8b6467ed5d4662f949",
+   "note": "The ground says \"Several observers have […]\". The line matches it.",
+   "rests_on": [
+    "wp:Behaviour_and_ecology/p2/s11"
+   ]
+  },
+  {
+   "bird": "Dicrurus paradiseus",
+   "fact": "woodb",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1880 book on the birds of Sri Lanka speaks of its antipathy for woodpeckers: the writer not rarely saw it follow both of the island’s red woodpeckers about and dart at them as they searched the tree trunks for food.",
+   "key_sha256": "f3622c1716f91b058eff69f2135be8f0270fced18bc4833710a9b29092a97bd1",
+   "note": "Legge 1880, p. 401, says \"not unfrequently seen it following about both species of our Red Woodpeckers, and darting at them while they were searching for food on the trunks\". The line matches it.",
+   "rests_on": [
+    "food2"
+   ]
+  },
+  {
+   "bird": "Dicrurus paradiseus",
+   "fact": "clutch",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Eggs in a clutch, usually: 3–4 eggs",
+   "key_sha256": "bb7a2ae6db8b020df2d19bf0d40279fe1d43000b6444b69ba474f371b1133216",
+   "note": "The ground says \"The usual clutch […]\". The span and the hedge \"usually\" are the sentence's.",
+   "rests_on": [
+    "wp:Behaviour_and_ecology/p3/s5"
+   ]
+  },
+  {
+   "bird": "Dicrurus paradiseus",
+   "fact": "nest1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The nest is a cup, set where a tree forks: often a tree with a smooth trunk and a crown that stands apart. The pair may even pick bits of bark off the trunk, so that it is smooth.",
+   "key_sha256": "5736ed87a2dd17fbe9abb55c505f023c0aacbda78f4c91d2c9303e13614571d6",
+   "note": "Grounds: \"cup nest is […]\" and the pair \"may even […]\". The hedges \"often\" and \"may\" are kept.",
+   "rests_on": [
+    "wp:Behaviour_and_ecology/p3/s4"
+   ]
+  },
+  {
+   "bird": "Dicrurus paradiseus",
+   "fact": "eggs1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "At the broad end of each creamy white egg the reddish-brown blotches are densest. In India it breeds between April and August.",
+   "key_sha256": "b231e517a2160d61c0d25745f1096d6918e36965e4b991c293f2220e779b1a4d",
+   "note": "Grounds: \"creamy white with […]\" and \"The breeding season […].\" The line matches both.",
+   "rests_on": [
+    "wp:Behaviour_and_ecology/p3/s6",
+    "wp:Behaviour_and_ecology/p3/s2"
+   ]
+  },
+  {
+   "bird": "Dicrurus paradiseus",
+   "fact": "nestbook",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1880 book on the birds of Sri Lanka could give no account of the nest. Its writer had shot young birds in nestling plumage in July, and reasoned that breeding starts with the rains of the south-west monsoon.",
+   "key_sha256": "69f1d961266ce85e1e8ae253b59ca9f98d8d9299e83557fa7bdfcc5a6a57e93d",
+   "note": "Legge's 1880 History of the Birds of Ceylon says he is \"unable to give any information\" on nidification. It also says that from young \"shot ... in nestling plumage in July\" the season is \"at the commencement of the S.W. monsoon rains\".",
+   "rests_on": [
+    "nest4"
+   ]
+  },
+  {
+   "bird": "Dicrurus paradiseus",
+   "fact": "voice1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its calls vary to an extreme. There are whistles repeated on and on, sounds that are nasal or metallic, notes of a more complex kind, and copies of other birds’ calls.",
+   "key_sha256": "0217343e38fcc2b45fc114799f960d759cfa0136c8e151ba002796170c618196",
+   "note": "Grounds: \"extremely varied and […]\". The line is a faithful plain rendering.",
+   "rests_on": [
+    "wp:Behaviour_and_ecology/p2/s1"
+   ]
+  },
+  {
+   "bird": "Dicrurus paradiseus",
+   "fact": "voice1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It starts calling early: by moonlight as early as 4 in the morning, often with a run of metallic notes.",
+   "key_sha256": "6b7c5c74647406b3b09ef2234018d4746200097f14e053482b3f73cca794238b",
+   "note": "Grounds: \"begin calling from […]\". The hedges \"as early as\" and \"often\" are kept.",
+   "rests_on": [
+    "wp:Behaviour_and_ecology/p2/s2"
+   ]
+  },
+  {
+   "bird": "Dicrurus paradiseus",
+   "fact": "mimic1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It can copy other birds’ alarm calls accurately; it learns them from those birds in mixed flocks, and uses each call where it fits. That is quite unusual: until now, mimicry in birds was believed to pay no heed to what a call first meant.",
+   "key_sha256": "c65a0673a9678cca0c3dc979ce9dda4f294aa32e0607e18ac535241a0c711f12",
+   "note": "Grounds: \"accurately mimic alarm calls ... learnt through interactions […]\", \"context-sensitive use\", and \"quite unusual, as […]\".",
+   "rests_on": [
+    "wp:Behaviour_and_ecology/p2/s3",
+    "wp:Behaviour_and_ecology/p2/s4",
+    "wp:Behaviour_and_ecology/p2/s6"
+   ]
+  },
+  {
+   "bird": "Dicrurus paradiseus",
+   "fact": "mimic1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The writer of an 1880 book on the birds of Sri Lanka had heard it mock, at one time or another, almost every bird in the forest.",
+   "key_sha256": "59c4a71b755b79fab10e011e58b86c662d3c24ccf29457e71fea044fa283139c",
+   "note": "Legge, 1880, Birds of Ceylon: \"at one time or another I have heard it mock almost every bird in the forest.\"",
+   "rests_on": [
+    "voice4"
+   ]
+  },
+  {
+   "bird": "Dicrurus paradiseus",
+   "fact": "why1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Two ideas have been put forward for the mimicry. One: the imitations may help mixed flocks of insect-eating forest birds to form. The other: they distract smaller birds, which helps the drongo to rob them.",
+   "key_sha256": "54638ac29e345a7a33a02a8a85fb9da1cbae6cc7e24a3431cac6ef225685b7b6",
+   "note": "One hypothesis: imitations \"may help […]\" of forest insect feeders. Another idea: mimicry helps in \"diverting the […]\". The line is a fair plain rendering of both.",
+   "rests_on": [
+    "wp:lead/p1/s4",
+    "wp:lead/p1/s5"
+   ]
+  },
+  {
+   "bird": "Dicrurus paradiseus",
+   "fact": "day",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It is aggressive, and sometimes it will mob larger birds, most of all when nesting. It is active by day, starting well ahead of dawn and going on late at dusk.",
+   "key_sha256": "1eb2eee675f1584d1c5fe1e8c5a5dd158036d403b37ddfbe91dd23b94919e5aa",
+   "note": "Grounds: \"aggressive and will […]\" and \"diurnal but are […]\".",
+   "rests_on": [
+    "wp:Behaviour_and_ecology/p1/s3",
+    "wp:lead/p1/s6"
+   ]
+  },
+  {
+   "bird": "Dicrurus paradiseus",
+   "fact": "which",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Sri Lanka is filled whole, though the book has the bird chiefly in the island’s dry region. Tenasserim, which the book names after Burmah, is not drawn as a place of its own. The peninsula of Malacca is not drawn either: there, the book says, the typical form is lost and a smaller race lives.",
+   "key_sha256": "43a67e11b3ec80f5db65c33e34c2ce06974f8706cb5b9e220da74ff0135dbcbf",
+   "note": "The map fills Sri Lanka and Myanmar and has no separate Tenasserim. It lists \"the peninsula of Malacca\" as named in the book but not drawn. The book says there \"we lose it in its typical form\" and the region is \"inhabited by the smaller race\", and calls the bird \"chiefly an inhabitant of the dry region of Ceylon\".",
+   "rests_on": [
+    "range4",
+    "range8"
+   ]
+  },
+  {
+   "bird": "Dicrurus paradiseus",
+   "fact": "rng1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its range runs through the foothills of the Himalayas, from the west of the mountains to their east, and of the Mishmi Hills. In India it is found in the Western Ghats, and in the peninsula’s hills. By way of the mainland and the islands the range reaches Java and Borneo in the east. It is a resident throughout, and breeds.",
+   "key_sha256": "88a3ab00dee9080b6c4860cabf6d69737d38314c77c3295b313a3537db071f39",
+   "note": "The grounds say the range runs \"from the western […]\", covering \"the hills of […]\" and reaching \"Borneo and Java […]\". It is \"a resident […]\"; leaving out the 1,200 m limit is an omission, not a fault.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s2",
+    "wp:Distribution_and_habitat/p1/s3",
+    "wp:Behaviour_and_ecology/p3/s1"
+   ]
+  },
+  {
+   "bird": "Dicrurus paradiseus",
+   "fact": "rng2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Forms of the bird are known from Java, Thailand, northern Burma and Hainan; Sumatra’s form has a very reduced crest, Borneo’s none. Among the islands of Southeast Asia the bill, the crest, the hackles and the tail rackets vary considerably.",
+   "key_sha256": "2c11653ce2b6680deca07eaf28d7224fd64c2c7eac027de695cc7bf03ccbb8a9",
+   "note": "The grounds list formosus (Java), hypoballus […]) and johni (Hainan). They say Bornean brachyphorus lacks a crest, platurus (Sumatra) has a \"very reduced\" crest, and there is \"considerable variation\" in bill, crest, hackles and […] among the islands.",
+   "rests_on": [
+    "wp:Description/p2/s10",
+    "wp:Description/p2/s9",
+    "wp:Description/p2/s8"
+   ]
+  },
+  {
+   "bird": "Dicrurus paradiseus",
+   "fact": "rng3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1880 book on the birds of Sri Lanka has it chiefly in the island’s dry region: from the Vanni to Puttalam on the west side, through all the eastern part, and in the flat jungle country between Haputale and the south-east coast.",
+   "key_sha256": "0d15b9cddf002fa24ba9b32598e7ef31eacb286f45244e43aff3fa2d960c9bf8",
+   "note": "Legge, A History of the Birds of Ceylon, 1880: \"chiefly an inhabitant of the dry region of Ceylon, from the Vanni to Puttalam on the west side, extending through all the eastern portion ... and flat jungle-clad country between Haputale and the south-east coast\". The line correctly gives the kind and year of the source.",
+   "rests_on": [
+    "range4"
+   ]
+  },
+  {
+   "bird": "Dicrurus paradiseus",
+   "fact": "con1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In parts of India, before the 1950s, people often kept it captive. By report the birds were very hardy and, as a crow does, took to a varied diet.",
+   "key_sha256": "496c1214fda7dee0ec19a5bffc8c71a6155c42888b7a50f8999871175ebc0883",
+   "note": "The grounds say \"Prior to the […]\" and \"It was said […]\". The line keeps \"often\", and \"by report\" keeps the hedge of \"was said\".",
+   "rests_on": [
+    "wp:In_culture/p1/s3",
+    "wp:In_culture/p1/s4"
+   ]
+  },
+  {
+   "bird": "Dicrurus paradiseus",
+   "fact": "con1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In ceremonies of the Mizo people of north-east India, who call the bird Vakul, its tail feathers are used.",
+   "key_sha256": "54db704402ff6f89587113b37e5e3383d9f367e071d84d962dbba55def8d6d1f",
+   "note": "The grounds say: \"In Mizo language […].\"",
+   "rests_on": [
+    "wp:In_culture/p1/s2"
+   ]
+  },
+  {
+   "bird": "Dicrurus paradiseus",
+   "fact": "ff1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It is said to play a trick: it copies the call of a bird of prey, the other birds take fright, and in the panic it steals their prey.",
+   "key_sha256": "8b7a5240c7e55ad10d448294d3e7fa2f658bca474f8c1057cc6be7517d99d62c",
+   "note": "The grounds say \"They have been […]\". The line keeps the hedge \"said\".",
+   "rests_on": [
+    "wp:Behaviour_and_ecology/p2/s8"
+   ]
+  },
+  {
+   "bird": "Dicrurus paradiseus",
+   "fact": "ff2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It is known to copy the calls of babblers and other birds that typically belong to mixed flocks, and possibly even how they behave: one drongo, copying a jungle babbler’s calls, was once recorded fluffing itself up and moving its head and body like that bird.",
+   "key_sha256": "63228a2621bdc3b996d783458e031bc86c2b2b9a13637e9351859ae2f7d0b133",
+   "note": "The grounds say they are \"known to imitate […]\". The line keeps both \"possibly\" and \"once\".",
+   "rests_on": [
+    "wp:Behaviour_and_ecology/p2/s9"
+   ]
+  },
+  {
+   "bird": "Dicrurus paradiseus",
+   "fact": "ff3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Courtship may include hops and turns on a branch, and play: the bird drops something and catches it again in mid-air.",
+   "key_sha256": "8c3ceb0f8891bf43c1e851a33c9f3bfcb8fa4816ed4006c9f090a4fe002b8472",
+   "note": "The grounds say the \"courtship display may […]\". The line keeps the hedge \"may\".",
+   "rests_on": [
+    "wp:Behaviour_and_ecology/p3/s3"
+   ]
+  },
+  {
+   "bird": "Dicrurus paradiseus",
+   "fact": "nam1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Brisson, a French zoologist, described it in 1760 from a specimen collected in Thailand. Linnaeus, citing him, coined the name Cuculus paradiseus in 1766. Its genus today, Dicrurus, was introduced in 1816.",
+   "key_sha256": "79fdf502f4edc8b6fbeb2db6433afcdd2a51a06e11f3176d07cb2eee1c18bc0c",
+   "note": "The grounds give Brisson, \"French zoologist\", 1760, \"specimen that had […]\". They say Linnaeus in 1766 \"coined the binomial […]\", and that \"The current genus […] ... in 1816.\"",
+   "rests_on": [
+    "wp:Taxonomy/p1/s1",
+    "wp:Taxonomy/p1/s4",
+    "wp:Taxonomy/p1/s5",
+    "wp:Taxonomy/p1/s6",
+    "wp:Taxonomy/p1/s7"
+   ]
+  },
+  {
+   "bird": "Dicrurus paradiseus",
+   "fact": "nam2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1880 book heads its account “Dissemurus paradiseus”, the Racket-tailed Drongo. Among its other names the book lists Paradise Cuckoo and, from Europeans in Sri Lanka, the Long-tailed King-Crow.",
+   "key_sha256": "db466d73ea2340680caad66a25e197bcc512fd0d2311ad7e3ae54cf43b870832",
+   "note": "Legge 1880, p. 399, heads the account \"DISSEMURUS PARADISEUS. (THE RACKET-TAILED DRONGO.)\". Among the names it lists \"Paradise Cuckoo, Lath.\" and \"The Long-tailed King-Crow, Europeans in Ceylon\".",
+   "rests_on": [
+    "H:s",
+    "name6"
+   ]
+  },
+  {
+   "bird": "Dicrurus paradiseus",
+   "fact": "nam2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "From the island it also gives the Sinhalese name Maha-kawuda and, from the Tamils of the north, Erattu valem kuruvi, which it translates “Double-tailed bird”.",
+   "key_sha256": "be2d8cf181ac04ca8afdfe7a5ddb27c0cc14470bf4a39193e67d7547d610dab0",
+   "note": "Legge 1880 p. 399 gives \"Maha-kawuda, Sinhalese; Erattu valem kuruvi, lit. 'Double-tailed bird,' Tamils in North of Ceylon\". The line says just this.",
+   "rests_on": [
+    "range1"
+   ]
+  },
+  {
+   "bird": "Dicrurus paradiseus",
+   "fact": "nam3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In a good many parts of India its common whistle has earned it the name kothwal, a policeman or guard, whose whistle made a similar note; the black drongo shares the name. Elsewhere it is the Bhimraj or Bhringaraj. The 1880 book lists Bhimraj too, marked “Hind.”, with the literal meaning “King of the Bees”.",
+   "key_sha256": "23488c86448f42eb8a85ed080fb1e382ac891d060167c33091dff2790d67d3c4",
+   "note": "Wikipedia gives kothwal \"in many parts […]\", meaning \"policeman\" or \"guard\" for the whistle, also used for the black drongo, and Bhimraj or Bhringaraj elsewhere. Legge 1880 gives \"Bhimraj, Hind., lit. 'King of the Bees.'\"",
+   "rests_on": [
+    "wp:In_culture/p1/s1",
+    "name6"
+   ]
+  },
+  {
+   "bird": "Dicrurus paradiseus",
+   "fact": "nf-span",
+   "kind": "none",
+   "round": "601",
+   "verdict": "true",
+   "line": "Looked for, and not found: a wingspan. Read for it: Wikipedia, “Greater racket-tailed drongo”, the revision of 23 November 2026: no sentence gives one, nor does its box, a list or a caption. Wikidata, item Q856531, revision 2550836984: no wingspan. Legge, 1880, vol. 1, p. 399: the only measure of a wing is “wing 5·8 to 6·2”, of the grown male; no spread of the wings is given.",
+   "key_sha256": "8909b9a785811dd3f24c650dd51cf8212da6c0305d663bac0110342ab1489d8a",
+   "note": "No wingspan stands in the article's sentences, box, lists or captions, and Wikidata has no P2050. The kept book passages measure only \"wing 5·8 to 6·2\" of the \"Adult male\"."
+  },
+  {
+   "bird": "Dicrurus paradiseus",
+   "fact": "nf-weight",
+   "kind": "none",
+   "round": "601",
+   "verdict": "true",
+   "line": "Looked for, and not found: a weight. Read for it: Wikipedia, “Greater racket-tailed drongo”, the revision of 23 November 2026: no sentence gives one, nor does its box, a list or a caption. Wikidata, item Q856531, revision 2550836984: no mass. Legge, 1880, vol. 1, pp. 399–403, the passages kept: none.",
+   "key_sha256": "6073957270159a75f574329367c9169c948b91ef7ccfc8cf00b39f08de655b8b",
+   "note": "No weight or mass stands anywhere in the article, Wikidata has no P2067, and none of the kept Legge passages gives a weight."
+  },
+  {
+   "bird": "Dicrurus paradiseus",
+   "fact": "note-1",
+   "kind": "note",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "These are the foothills of the Himalayas, from their western to their eastern end, and of the Mishmi Hills.",
+   "key_sha256": "92868307c5e1faf43d0c8cd4de050d9ff8dc2bac352b3fec5d73e16c7be36d9c",
+   "note": "The sentence says \"from the western […]\". The line's \"from their western to their eastern end\" may claim more reach than \"western/eastern Himalayas\" carries.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s1"
+   ]
+  },
+  {
+   "bird": "Dicrurus paradiseus",
+   "fact": "note-2",
+   "kind": "note",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "The words under the pictures are Wikipedia’s. A beetle stands for “insects”, cherries stand for “fruit”.",
+   "key_sha256": "c3fd7c45999fcbdad9b9acab15bc43bb0c9502c7e29d8719c321b984c947797a",
+   "note": "\"insects\" and \"fruit\" are Wikipedia's words, and the beetle picture is held as a stand-in. The fruit picture was \"unread\", so that it shows cherries rests only on its file name \"delapouite/cherry\".",
+   "rests_on": [
+    "wp:Behaviour_and_ecology/p1/s1",
+    "wp:Behaviour_and_ecology/p1/s1"
+   ]
+  },
+  {
+   "bird": "Dicrurus paradiseus",
+   "fact": "note-3",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “the peninsula of Malacca”, and the map does not draw it: a peninsula, where the book says the bird is lost in its typical form and a smaller race lives.",
+   "key_sha256": "9393eaad39dfb99838f6d53ced1d212f4a21f4a5d834dca171e288c7d125d71c",
+   "note": "Legge p. 401: \"through the peninsula of Malacca we lose it in its typical form, and find this region inhabited by the smaller race (D. platyurus)\"; the map lists it as \"Named in the book, not drawn\".",
+   "rests_on": [
+    "range8"
+   ]
+  },
+  {
+   "bird": "Dicrurus paradiseus",
+   "fact": "note-4",
+   "kind": "note",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "Sri Lanka, India, Myanmar and Thailand are filled from a book of 1880; Hainan, Sumatra and Java, marked “Wikipedia”, for sentences of the article. Sri Lanka is filled whole, though the book has the bird chiefly in its dry region; Sumatra and Java are drawn as their provinces. Not filled: Borneo, for which the set has no area as a whole, and the peninsula of Malacca, where the book finds a smaller race. Asia and Southeast Asia are filled only in the lands a source names; the first line below describes a wider range.",
+   "key_sha256": "263ea3f7d467dd7fb1580dfded33910ab237699a0b5cb2bad3170dda8a0da194",
+   "note": "The fills match the map's list: Ceylon, India, Burmah and Siam from Legge; Hainan, Sumatra and Java from the article's forms; Sumatra and Java as provinces. But that the map's set \"has no area\" for Borneo as a whole, and the \"Wikipedia\" marks, cannot be checked: the set's names are not among the grounds.",
+   "rests_on": [
+    "range4",
+    "range8",
+    "range8",
+    "range8",
+    "range8",
+    "wp:Description/p2/s10",
+    "wp:Description/p2/s9",
+    "wp:Description/p2/s10",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s2",
+    "wp:Distribution_and_habitat/p1/s3",
+    "wp:Behaviour_and_ecology/p3/s1",
+    "wp:Description/p2/s10",
+    "wp:Description/p2/s9",
+    "wp:Description/p2/s8",
+    "range4"
+   ]
+  },
+  {
+   "bird": "Dicrurus paradiseus",
+   "fact": "map-1",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Sri Lanka” (a country of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “chiefly an inhabitant of the dry region of Ceylon”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "5e5a25331b7ee1aff09d31e1022c2d7224ff7907b379d32e82c8d5cf7221633e",
+   "note": "\"chiefly an inhabitant of the dry region of Ceylon\": Ceylon is the older name of Sri Lanka, and the book says the bird lives there. It means only part of the island, which is no fault under the rule.",
+   "rests_on": [
+    "range4"
+   ]
+  },
+  {
+   "bird": "Dicrurus paradiseus",
+   "fact": "map-2",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “India” (a country of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “ranges through India”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "50a31353611e5d4fccac59dda87668f71fab66502ae93bf56b6f1cacc15e1bc7",
+   "note": "\"On the continent this fine bird ranges through India\" names India and says the bird is found there, which carries \"Lives\".",
+   "rests_on": [
+    "range8"
+   ]
+  },
+  {
+   "bird": "Dicrurus paradiseus",
+   "fact": "map-3",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Myanmar” (a country of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “into Burmah”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "3e29efbcb625bdb58130cb2b066b544f90fcbac6293bb3dbc2c961e2f97fabb5",
+   "note": "The book says the bird \"ranges through India* into Burmah\". Burmah is an older name of Myanmar, and the words say the bird is found there; the book may mean only part of the land, which the rule allows.",
+   "rests_on": [
+    "range8"
+   ]
+  },
+  {
+   "bird": "Dicrurus paradiseus",
+   "fact": "map-4",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Thailand” (a country of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “spreads eastwards through Siam”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "535206c964a15f282f7c224265ba90bff065a3c3df8deef4586c4e293e9f95b7",
+   "note": "The book says it \"spreads eastwards through Siam\". Siam is the older name of Thailand, and the words say the bird is found there, not only a direction. The book gives the Malacca peninsula to the smaller race D. platyurus, which the book treats as a race of this bird, not as missing.",
+   "rests_on": [
+    "range8"
+   ]
+  },
+  {
+   "bird": "Dicrurus paradiseus",
+   "fact": "map-5",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Hainan” is filled and listed under “Lives”, for these words of Wikipedia’s: “Hainan”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "180d11da9e41a5a4b637362404fd8c0d8487cd6d52bc0c5acd9b225658756213",
+   "note": "The sentence says forms are known \"including ... johni (Hainan)\", which names Hainan as the land of a form of the bird, with no hedge.",
+   "rests_on": [
+    "wp:Description/p2/s10"
+   ]
+  },
+  {
+   "bird": "Dicrurus paradiseus",
+   "fact": "map-6",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the areas “Aceh”, “Sumatera Utara”, “Sumatera Barat”, “Riau”, “Jambi”, “Sumatera Selatan”, “Bengkulu” and “Lampung” are filled and listed under “Lives”, for these words of Wikipedia’s: “Sumatra”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "9616a27016193e61651552782a26bd95019fcf314f05d3f3a499ab64ea32ee53",
+   "note": "The sentence names \"platurus (Sumatra)\" as the Sumatran form of the bird. Its point is the crest, but it gives Sumatra as that form's land, with no hedge.",
+   "rests_on": [
+    "wp:Description/p2/s9"
+   ]
+  },
+  {
+   "bird": "Dicrurus paradiseus",
+   "fact": "map-7",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the areas “Banten”, “Jakarta Raya”, “Jawa Barat”, “Jawa Tengah”, “Yogyakarta” and “Jawa Timur” are filled and listed under “Lives”, for these words of Wikipedia’s: “Java”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "b5c546de6cc907c376c3d5fcad943716c42a510f69fc7025906388f4f2d0bc02",
+   "note": "The sentence lists \"formosus (Java)\" among the known forms, which names Java as a land of the bird.",
+   "rests_on": [
+    "wp:Description/p2/s10"
+   ]
+  },
+  {
+   "bird": "Dicrurus paradiseus",
+   "fact": "label-1",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "The racket tail",
+   "key_sha256": "b12c8dacdacaaeae3a9d195e9cf29c18be19a73570dda9c2444662fd3e773142",
+   "note": "What stands under the title is about the bird being \"distinctive in having […]\", its \"tail rackets\" and the tail's measures. The crest and size lines sit beside these and are not contradicted by the title.",
+   "rests_on": [
+    "wp:lead/p1/s1",
+    "wp:Description/p1/s1",
+    "wp:Description/p3/s2",
+    "wp:Description/p1/s2",
+    "wp:Description/p1/s1",
+    "size16",
+    "size16"
+   ]
+  },
+  {
+   "bird": "Dicrurus paradiseus",
+   "fact": "label-2",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Size and look",
+   "key_sha256": "d5a70a9f334058829a75c1c814da31f72f53d3368551d3fb6b7046f0dbf83aac",
+   "note": "Under the title stand the subspecies' sizes (\"slightly smaller\", \"the largest\") and their looks (hackles, crests, duller young), which the title fits.",
+   "rests_on": [
+    "wp:Taxonomy/p2/s1",
+    "wp:Description/p2/s3",
+    "wp:Description/p2/s2",
+    "range2",
+    "wp:Description/p2/s4",
+    "wp:Description/p2/s5",
+    "wp:lead/p1/s7",
+    "wp:Description/p3/s1"
+   ]
+  },
+  {
+   "bird": "Dicrurus paradiseus",
+   "fact": "label-3",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the game card, the nest is:",
+   "key_sha256": "8014e804355ab4ce8bb53d256a0ee133fa4ed4fafc17e5fcff0ecdfb0d6853fc",
+   "note": "The game card prints \"nest: bowl\", and the page shows \"bowl\".",
+   "rests_on": [
+    "card:nest"
+   ]
+  },
+  {
+   "bird": "Dicrurus paradiseus",
+   "fact": "label-4",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its special alarm note near shikras, as Wikipedia writes it",
+   "key_sha256": "f937e4289a2c172a0036b774a305f79464a7193f392754afb68948db084a74c2",
+   "note": "Wikipedia says \"A special alarm […]...\". \"Near shikras\" is a plainer way of saying \"in the presence of\".",
+   "rests_on": [
+    "wp:Behaviour_and_ecology/p2/s7"
+   ]
+  },
+  {
+   "bird": "Dicrurus paradiseus",
+   "fact": "label-5",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Behaviour and voice",
+   "key_sha256": "a7b375e66a08a49dc987dfed4d2f398155af70be922f88845984693370eb2ea7",
+   "note": "Under the title stand the calls, the mimicry, the mobbing of larger birds and the bird being active by day, which are behaviour and voice.",
+   "rests_on": [
+    "wp:Behaviour_and_ecology/p2/s7",
+    "wp:Behaviour_and_ecology/p2/s1",
+    "wp:Behaviour_and_ecology/p2/s2",
+    "wp:Behaviour_and_ecology/p2/s3",
+    "wp:Behaviour_and_ecology/p2/s4",
+    "wp:Behaviour_and_ecology/p2/s6",
+    "voice4",
+    "wp:lead/p1/s4",
+    "wp:lead/p1/s5",
+    "wp:Behaviour_and_ecology/p1/s3",
+    "wp:lead/p1/s6"
+   ]
+  },
+  {
+   "bird": "Dicrurus paradiseus",
+   "fact": "food1b",
+   "kind": "say",
+   "round": "602",
+   "verdict": "true",
+   "line": "An 1880 book on the birds of Sri Lanka says it does not miss a chance of catching a passing beetle or locust with a few strokes of its powerful wings. It always sweeps down at its prey from its perch, the writer noted; he never saw it fly up.",
+   "key_sha256": "c7031de799f21cf4c127ae825b3a6709b1f81886f51864530d57e94fd0734379",
+   "note": "Legge's 1880 History of the Birds of Ceylon says he 'does not miss a chance of capturing a passing beetle or locust by the exercise of a few strokes of his powerful wings'. It also says 'this bird always sweeps down from its perch at its prey; I never saw it fly up at it'. The source kind and year are right.",
+   "rests_on": [
+    "voice2",
+    "food5"
+   ]
+  },
+  {
+   "bird": "Dicrurus paradiseus",
+   "fact": "note-1",
+   "kind": "note",
+   "round": "602",
+   "verdict": "true",
+   "line": "These foothills run from the western Himalayas across to the eastern Himalayas; the Mishmi Hills are named with them.",
+   "key_sha256": "fcbc39b9f2ac1a17a620d758c7f8a04170fe2618d9beffde9dce6f15ea50efe1",
+   "note": "The sentence gives the range 'from the western […]'. The line restates this span of the foothills and names the Mishmi Hills alongside it.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s1"
+   ]
+  },
+  {
+   "bird": "Dicrurus paradiseus",
+   "fact": "note-2",
+   "kind": "note",
+   "round": "602",
+   "verdict": "true",
+   "line": "The word under the picture is Wikipedia’s. A beetle stands for “insects”.",
+   "key_sha256": "fd0912c63d5d7ed098d48b8627dbf9381f60102783aefe8ab912a00ccda566b6",
+   "note": "'insects' is Wikipedia's word ('feed mainly on insects'). The picture is a beetle, held to be a stand-in, so the line says nothing more.",
+   "rests_on": [
+    "wp:Behaviour_and_ecology/p1/s1"
+   ]
+  },
+  {
+   "bird": "Dicrurus paradiseus",
+   "fact": "note-4",
+   "kind": "note",
+   "round": "602",
+   "verdict": "doubt",
+   "line": "Sri Lanka, India, Myanmar and Thailand are filled from a book of 1880; Hainan, Sumatra and Java for sentences of Wikipedia’s. Sri Lanka is filled whole, though the book has the bird chiefly in its dry region; Sumatra and Java are drawn as their provinces. Borneo, which the two lines below name, has no area of its own in the set and is not filled; nor is the peninsula of Malacca, where the book finds a smaller race. Asia and Southeast Asia are filled only in the lands a source names; the first line below describes a wider range.",
+   "key_sha256": "9b992abe6579c0441a612d3f35495147b24651bb1e790fac6f169136f3755ee4",
+   "note": "Most of the line matches the grounds. Ceylon, India, Burmah and Siam come from the 1880 book; Hainan, Sumatra and Java come from the subspecies sentences. The map lists Sumatra and Java by province, and the 'peninsula of Malacca' is 'named in the book, not drawn' with its smaller race. However, the claim that Borneo 'has no area of its own in the set' cannot be checked, since the map's set of names is not among the grounds; only the map's not filling Borneo is shown.",
+   "rests_on": [
+    "range4",
+    "range8",
+    "range8",
+    "range8",
+    "range8",
+    "wp:Description/p2/s10",
+    "wp:Description/p2/s9",
+    "wp:Description/p2/s10",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s2",
+    "wp:Distribution_and_habitat/p1/s3",
+    "wp:Behaviour_and_ecology/p3/s1",
+    "wp:Description/p2/s10",
+    "wp:Description/p2/s9",
+    "wp:Description/p2/s8",
+    "range4"
+   ]
+  },
+  {
+   "bird": "Dicrurus paradiseus",
+   "fact": "note-4",
+   "kind": "note",
+   "round": "603",
+   "verdict": "true",
+   "line": "Sri Lanka, India, Myanmar and Thailand are filled from a book of 1880; Hainan, Sumatra and Java for sentences of Wikipedia’s. Sri Lanka is filled whole, though the book has the bird chiefly in its dry region; Sumatra and Java are drawn as their provinces. Borneo, which the two lines below name, is not filled; nor is the peninsula of Malacca, where the book finds a smaller race. Asia and Southeast Asia are filled only in the lands a source names; the first line below describes a wider range.",
+   "key_sha256": "b01c8f7e18dd730415c98f49dc0a201b0f213c883fd81db493ae2e1f79367d86",
+   "note": "The book's words carry Sri Lanka ('chiefly an inhabitant of the dry region of Ceylon'), India, Myanmar ('Burmah and Tenasserim') and Thailand ('Siam'), and the Wikipedia sentences name Hainan, Java and Sumatra. Borneo is named in both lines below and is absent from the map's list, and the book says the peninsula of Malacca is 'inhabited by the smaller race (D. platyurus)'. The map lists that peninsula as 'not drawn', though the filled Thailand and Myanmar cover its northern part.",
+   "rests_on": [
+    "range4",
+    "range8",
+    "range8",
+    "range8",
+    "range8",
+    "wp:Description/p2/s10",
+    "wp:Description/p2/s9",
+    "wp:Description/p2/s10",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s2",
+    "wp:Distribution_and_habitat/p1/s3",
+    "wp:Behaviour_and_ecology/p3/s1",
+    "wp:Description/p2/s10",
+    "wp:Description/p2/s9",
+    "wp:Description/p2/s8",
+    "range4"
+   ]
+  },
+  {
+   "bird": "Dicrurus paradiseus",
+   "fact": "note-4",
+   "kind": "note",
+   "round": "605",
+   "verdict": "true",
+   "line": "Sri Lanka, India, Myanmar and Thailand are filled from a book of 1880; Hainan, Sumatra and Java for sentences of Wikipedia’s. Sri Lanka is filled whole, though the book has the bird chiefly in its dry region; Sumatra and Java are drawn as their provinces. Borneo, which the two lines below name, is not filled; nor is the peninsula of Malacca, where the book finds a smaller race, and the book’s Tenasserim is not drawn as a place of its own. Asia and Southeast Asia are filled only in the lands a source names; the first line below describes a wider range.",
+   "key_sha256": "6e4b9eb3995e776bebd0a28cf8fd6180eb66db674c12a9b9d29c08a40a083ac3",
+   "note": "The note matches its grounds. Legge's 1880 book has 'chiefly an inhabitant of the dry region of Ceylon' and 'ranges through India into Burmah and Tenasserim … through Siam'. It also gives 'the peninsula of Malacca … inhabited by the smaller race'. Hainan, Sumatra and Java come from the Wikipedia form sentences, and the map lists Sumatra and Java by province, with no Borneo, Malacca or Tenasserim. Borneo stands in both lines below, and the range line ('Himalayas … Borneo and Java') is wider than the filled lands; only the word 'Asia' in the last sentence has no ground of its own.",
+   "rests_on": [
+    "range4",
+    "range8",
+    "range8",
+    "range8",
+    "range8",
+    "wp:Description/p2/s10",
+    "wp:Description/p2/s9",
+    "wp:Description/p2/s10",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s2",
+    "wp:Distribution_and_habitat/p1/s3",
+    "wp:Behaviour_and_ecology/p3/s1",
+    "wp:Description/p2/s10",
+    "wp:Description/p2/s9",
+    "wp:Description/p2/s8",
+    "range4"
+   ]
+  }
+ ]
+}

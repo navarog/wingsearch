@@ -1,0 +1,97 @@
+{
+ "about": "answers of the second reading, one per part (item id, then the number of the part), each with the words that were given",
+ "entries": {
+  "s-1": {
+   "same": true,
+   "note": "Heading in capitals in the print, as in the words; RUFIPECTUS with I; hyphen in NEW-ZEALAND; full stops after RUFIPECTUS and inside the closing bracket both present.",
+   "words": "PODICEPS RUFIPECTUS. (NEW-ZEALAND DABCHICK.)"
+  },
+  "size2-1": {
+   "same": true,
+   "note": "All decimal points are raised points in the print (1·25, 1·5, 2·1, ·5), as in the words. The picture is small but every figure reads clearly.",
+   "words": "Total length 12 inches; extent of wings 19; wing, from flexure, 5; bill, along the ridge 1, along the edge of lower mandible 1·25; tarsus 1·5; longest toe and claw 2·1; hind toe and claw ·5."
+  },
+  "size4-1": {
+   "same": false,
+   "differences": [
+    {
+     "words_have": "In place of a tail",
+     "picture_has": "1n place of a tail (first character looks like the figure 1, not a capital I)",
+     "class": "letter"
+    }
+   ],
+   "note": "Not certain. The first character of the sentence has a single flag at the upper left and no serif at the upper right, the shape of the figure 1 of this type (as in '12 inches' on the facing cut-outs), whereas the capital I of the same book ('I have') has serifs on both sides. It is either a wrong sort (figure 1 for I) or a worn capital I; the picture is small and I cannot decide. The rest of the sentence agrees.",
+   "words": "In place of a tail there is a tuft of black silky feathers about an inch in length.",
+   "then": "corrected: looked at the place on the picture of the page, enlarged: the first character of the sentence has the flag of this type’s figure 1, a wrong or worn sort; by the rule of a misprint the passage now begins after that word; read again after the correction: the same",
+   "read_again": {
+    "same": true,
+    "note": "Print reads 'In place of a tail there is a tuft of black silky feathers about an inch in length.' The words given begin at 'place'; the 'In' before it was not compared. The cut-out is small but every letter and the closing full stop can be read.",
+    "words": "place of a tail there is a tuft of black silky feathers about an inch in length."
+   }
+  },
+  "habits1-1": {
+   "same": true,
+   "words": "The form inhabiting New Zealand, although readily distinguishable as a species, is very similar to Podiceps nestor of Australia; and its habits of life are precisely the same."
+  },
+  "habitat1-1": {
+   "same": true,
+   "note": "'freshwater' is one word in mid line, as in the words.",
+   "words": "It is very abundant in all the freshwater lakes and lagoons of the South Island, and equally so in the southern portions of the North Island."
+  },
+  "habitat2-1": {
+   "same": true,
+   "note": "The v of 'however' is a little broken in the print but reads as v.",
+   "words": "Strange to say, however, although the physical conditions of the country are the same, it is rarely or never met with in the far north; indeed the only instance that has come to my knowledge of its occurrence in the district north of Auckland is that of a pair shot by Major Mair in the Hurupaki lake (Whangarei) as far back as 1852."
+  },
+  "food1-1": {
+   "same": true,
+   "words": "When hunting for its food, which consists of small mollusca, among the aquatic plants at the bottom of the lagoon, it usually remains under about 20 seconds, and then rises to the surface for an interval of 7 seconds, repeating these actions with the utmost regularity, as I have observed by timing them with my stop-watch."
+  },
+  "habits2-1": {
+   "same": true,
+   "note": "'dis-tance' divided at the line end.",
+   "words": "It flies with difficulty, and only for a short distance, skimming the surface with a very laboured flapping of its little wings."
+  },
+  "size5-1": {
+   "same": false,
+   "differences": [
+    {
+     "words_have": "along the gravelly bottom,",
+     "picture_has": "along the gravelly boftom, (third letter looks like f)",
+     "class": "letter"
+    }
+   ],
+   "note": "Not certain. In 'bottom' the first of the two t's stands taller than the second and has a hook to the right at its head, so that the word looks like 'boftom'; it may be a wrong or damaged sort in the print, or a t distorted in the scan. The picture is small and I cannot decide. Everything else in the passage agrees.",
+   "words": "The form of its body and the laminated structure of its feet are admirably adapted to its subaqueous performances; and in clear water I have watched the bird gliding easily along the gravelly bottom, with the neck stretched forward and moved from side to side, and the wings partially open, the feet being used as a means of progression.",
+   "then": "corrected: looked at the place on the picture of the page, enlarged: the print has “boftom”, a wrong sort; by the rule of a misprint the fix that made it “bottom” is taken out, and the passage now ends before that word and begins again after it; read again after the correction: the same",
+   "read_again": {
+    "same": true,
+    "note": "Print reads 'The form of its body and the laminated structure of its feet are admirably adapted to its subaqueous performances; and in'. The semicolon and 'and in' stand after the last word given and were not compared. 'subaqueous' is set with separate letters, no ligature.",
+    "words": "The form of its body and the laminated structure of its feet are admirably adapted to its subaqueous performances"
+   }
+  },
+  "nest2-1": {
+   "same": true,
+   "note": "'greenish white' without a hyphen, as in the words; 'excres-cences' divided at the line end.",
+   "words": "The eggs of the Dabchick, usually two in number, are of a perfect elliptical form, and greenish white when first laid, with a granulate surface, and often presenting round warty excrescences."
+  },
+  "size7-1": {
+   "same": true,
+   "note": "Raised point in 1·7.",
+   "words": "Examples vary slightly as to size; but an average specimen measures 1·7 inch in length by 1 in breadth."
+  },
+  "len-1": {
+   "same": true,
+   "words": "Total length 12 inches"
+  },
+  "ext-1": {
+   "same": true,
+   "words": "Total length 12 inches; extent of wings 19"
+  },
+  "size5-2": {
+   "same": true,
+   "note": "Print reads 'with the neck stretched forward and moved from side to side, and the wings partially open, the feet being used as a means of progression.' Both commas and the closing full stop agree.",
+   "words": "with the neck stretched forward and moved from side to side, and the wings partially open, the feet being used as a means of progression."
+  }
+ }
+}

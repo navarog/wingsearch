@@ -1,0 +1,1061 @@
+{
+ "about": "A second reader’s verdict on every line, note, title and name of a page in sections. Each reading is held to the very words read: “key_sha256” is the SHA-256 of the line, then “ ⟵ ”, then the words it rests on joined by “ ¦ ” (sections.reading_key); the generator makes those words anew from the pinned sources and looks the hash up. “rests_on” names where those words stand. The grounds themselves are not kept (they may be sentences of Wikipedia’s); a reader’s note is kept with any row of five words or more of such a sentence cut short. Written by tools/sections_readings.py.",
+ "readings": [
+  {
+   "bird": "Heliactin bilophus",
+   "fact": "lead1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The male wears two tufts of feathers above his eyes: his “horns”. They shine red, golden and green.",
+   "key_sha256": "3f23bcb9828b65b9facee06ef52002631b04ff78b44e84e3af512b773d1a5fa9",
+   "note": "The ground says \"males sporting two […]\", and the line says the same.",
+   "rests_on": [
+    "wp:lead/p1/s5"
+   ]
+  },
+  {
+   "bird": "Heliactin bilophus",
+   "fact": "lead2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Six feathers in a row make up each horn. They slant backwards. Each is fiery red at the bottom, then golden, and golden-green at the tip.",
+   "key_sha256": "a0770b41ef5adc1b9ee467348a2a60f9ea8d3d3c0fe9a6831619399a02afef9d",
+   "note": "The ground says \"a row of […]\". The other ground ties this to the male.",
+   "rests_on": [
+    "wp:Description/p2/s2",
+    "wp:Description/p2/s3"
+   ]
+  },
+  {
+   "bird": "Heliactin bilophus",
+   "fact": "lead2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A crest of shiny blue sits on his head, and his black throat has a pointed “beard”.",
+   "key_sha256": "153bf0d88ee2eadd4fb676a5cc5d88b4ed4c63f460c6418a12732b9ddb5e694d",
+   "note": "The ground says \"Males also have […]\"\", and the line matches it.",
+   "rests_on": [
+    "wp:lead/p1/s6"
+   ]
+  },
+  {
+   "bird": "Heliactin bilophus",
+   "fact": "lead3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The female is plainer. She has no horns, no black feathers and no shining feathers on her head. Her throat is brown or yellow-buff.",
+   "key_sha256": "fbc525281c1a921ca7af0e4cd39012d7944249ca56df844a93e18942daed9ae9",
+   "note": "The ground says \"The female is […]\". The throat line rests on \"Its chin and […]\", which is read as speaking of the female since it is given beside her description.",
+   "rests_on": [
+    "wp:Description/p2/s6",
+    "wp:Description/p2/s7"
+   ]
+  },
+  {
+   "bird": "Heliactin bilophus",
+   "fact": "len",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "How long: 9.5–11 cm",
+   "key_sha256": "10faae5c2300ac47b8cadb09155b15f4a33f8f25ddc080bc045bd8b2b60dceb8",
+   "note": "The ground says \"measuring 9.5 to […] ... in length\": the number, unit and span are the sentence's.",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Heliactin bilophus",
+   "fact": "weight",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "How heavy: 1.8–2.8 g",
+   "key_sha256": "16dcb31a38405445da8302ce9a81f2e698c3454e543b00259b16faf68a9b2aab",
+   "note": "The ground says \"weighing 1.8 to […]\", and the figure matches.",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Heliactin bilophus",
+   "fact": "bill",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its bill: 1.6 cm",
+   "key_sha256": "f7e172ae2339e4fd7bcdc65c329115d5250e49845afd8a15bb3bddbb3d95e75b",
+   "note": "The ground says \"The bill is ... measuring 1.6 cm […].\"",
+   "rests_on": [
+    "wp:Description/p1/s5"
+   ]
+  },
+  {
+   "bird": "Heliactin bilophus",
+   "fact": "eggw",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its eggs: 0.29 g",
+   "key_sha256": "1cd3ca651d3a0cdf6562a52cc224614de84743a858802cef86c5e1b02fbddd91",
+   "note": "The ground says the eggs are \"0.29 g (0.010 […]\". The figure is the egg weight, as the name implies.",
+   "rests_on": [
+    "wp:Breeding/p1/s6"
+   ]
+  },
+  {
+   "bird": "Heliactin bilophus",
+   "fact": "look1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Above, both sexes are a metallic yellow-green; below, they are white. The tail is long, and the four feathers in its middle are a good deal longer than the ones at the sides.",
+   "key_sha256": "50dd6c28b7a2035bc3401d221bdb52e3d50799ba3edbbe952a3386099c2b2087",
+   "note": "The grounds say \"metallic yellow-green […]\", \"a long tail\" and \"the middle […]\".",
+   "rests_on": [
+    "wp:Description/p1/s2",
+    "wp:Description/p1/s1",
+    "wp:Description/p1/s6"
+   ]
+  },
+  {
+   "bird": "Heliactin bilophus",
+   "fact": "hab1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It likes open country best: grassland and savanna, for example. It readily moves into places made by people too, gardens for one.",
+   "key_sha256": "cb01133081d2f2e8d668628b31eec476142f0265cfa465e56d7058c7446aefef",
+   "note": "The ground says \"prefers open habitats […]\". The line keeps \"prefers\" as \"likes best\" and \"such as\" as \"for example\".",
+   "rests_on": [
+    "wp:lead/p1/s2"
+   ]
+  },
+  {
+   "bird": "Heliactin bilophus",
+   "fact": "elev-most",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Mostly found below […]",
+   "key_sha256": "fca4924ff10fd82d38277cd4c4a8fe3115a8492d4371335b098116954ee0ae1c",
+   "note": "The ground says \"mostly found below […]\". The figure, its unit and the hedge \"mostly\" all match.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p2/s2"
+   ]
+  },
+  {
+   "bird": "Heliactin bilophus",
+   "fact": "elev-top",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "At the highest: up to 1,000 m",
+   "key_sha256": "953009b8ff572e50683c1d9cb95ce38b7a7ce6a7f9eeea32016e4b5d7d482b99",
+   "note": "The ground says \"it occurs as […]\", which the line gives faithfully as \"At the highest: up to 1,000 m\".",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p2/s2"
+   ]
+  },
+  {
+   "bird": "Heliactin bilophus",
+   "fact": "food1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It drinks the nectar of many different flowering plants.",
+   "key_sha256": "9bb0ccc3ec18166458a5b6955af16fb0775e7b11c4025a5a9cb21e7d27ce7352",
+   "note": "The ground says \"relies on a […]\". \"Many different flowering plants\" is a plainer wording of that.",
+   "rests_on": [
+    "wp:lead/p2/s2",
+    "wp:Feeding/p1/s2"
+   ]
+  },
+  {
+   "bird": "Heliactin bilophus",
+   "fact": "food1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It usually feeds by itself, and it likes blossoms near the ground best.",
+   "key_sha256": "fb6e4cfd3eda762f902d129f2f685098778dda41c7ebe0a4fd68aa5e19af427d",
+   "note": "The ground says \"usually feeds alone […]\". The line keeps the hedge \"usually\".",
+   "rests_on": [
+    "wp:Feeding/p1/s3"
+   ]
+  },
+  {
+   "bird": "Heliactin bilophus",
+   "fact": "food2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Some flowers have a shape that does not suit its bill. From those it may steal the nectar, through a small hole at the bottom of the flower.",
+   "key_sha256": "8a2e57045ee1c31421e40d5456825733797803fc969499a189784146e454d972",
+   "note": "The ground says \"If the shape […]\". The hedge \"may\" is kept, and leaving out \"comparatively short\" is only an omission.",
+   "rests_on": [
+    "wp:lead/p2/s3"
+   ]
+  },
+  {
+   "bird": "Heliactin bilophus",
+   "fact": "food2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A 2016 study saw sungems do so, but could not tell who had made the holes: the sungem, another hummingbird or even an insect.",
+   "key_sha256": "3c64055dc5b1392e8d793e66b2a3c04e8188bb298662bb9584e6c68a586a0a1d",
+   "note": "The grounds say \"A 2016 study […]...\" and \"it could not […]\". The line says the same.",
+   "rests_on": [
+    "wp:Feeding/p2/s5",
+    "wp:Feeding/p2/s6"
+   ]
+  },
+  {
+   "bird": "Heliactin bilophus",
+   "fact": "food3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In a 2014 study of a Cerrado area in Bahia, it visited 9 of the 11 plant species at which hummingbirds were recorded. None of the other hummingbirds living there visited so many.",
+   "key_sha256": "767f68dcfdf72a15f3d5cda07a3d81b5a552187bb241dd9be513fb9c90a08714",
+   "note": "The ground says \"in the studied […])\". The line matches it.",
+   "rests_on": [
+    "wp:Feeding/p1/s4"
+   ]
+  },
+  {
+   "bird": "Heliactin bilophus",
+   "fact": "clutch",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Eggs in a clutch: 2 eggs",
+   "key_sha256": "7589e4a76f6cfe8aaee413af38f229e50723abf7a9c36fefd70c598fb1a56d12",
+   "note": "The ground says \"She lays two […] carries \"Eggs in a clutch: 2 eggs\".",
+   "rests_on": [
+    "wp:lead/p2/s6"
+   ]
+  },
+  {
+   "bird": "Heliactin bilophus",
+   "fact": "incub",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Days on the eggs: about 13 days",
+   "key_sha256": "c3f99983ca048d189589cf15e5b0759a11609dba0240696862e45201e322e3be",
+   "note": "The ground says \"incubated for about […]\". The hedge \"about\" is kept.",
+   "rests_on": [
+    "wp:Breeding/p1/s8"
+   ]
+  },
+  {
+   "bird": "Heliactin bilophus",
+   "fact": "fledge",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Chicks can fly at: 20–22 days",
+   "key_sha256": "4e8aa30558073b0e1ff545d79f3a21d3cf9424d66c152ce96118f2767ae39d66",
+   "note": "The ground says \"can fly when […]\". The span and the unit match.",
+   "rests_on": [
+    "wp:lead/p2/s7"
+   ]
+  },
+  {
+   "bird": "Heliactin bilophus",
+   "fact": "nest1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Her nest is a small cup of spider web and soft material, with lichen for decoration on the outside. She builds it in the fork of a branch, usually about 1 m up.",
+   "key_sha256": "2675b89c8d72dc367d82c5dc221eeaff8cae798fdfaf1986a5221c97a27cfc45",
+   "note": "The grounds say 'small cup nest […]' and 'in a branch […]'. The line keeps both hedges, and 'Her' rests on 'The female alone […]'.",
+   "rests_on": [
+    "wp:Breeding/p1/s2",
+    "wp:Breeding/p1/s3",
+    "wp:Breeding/p1/s5"
+   ]
+  },
+  {
+   "bird": "Heliactin bilophus",
+   "fact": "nest-w",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "One nest: how wide: 2.9 cm",
+   "key_sha256": "e34d3327d4f71e9022d4da7b4c25b7f40e54c25d065ae1518a899f5fa16d2826",
+   "note": "'One nest was […] ... in diameter' matches the line: one nest, 2.9 cm, and 'how wide' fits a diameter.",
+   "rests_on": [
+    "wp:Breeding/p1/s4"
+   ]
+  },
+  {
+   "bird": "Heliactin bilophus",
+   "fact": "nest-h",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "One nest: how high: 1.95 cm",
+   "key_sha256": "c9b65b6d07452d14f359ba32d557ed542450fb49dfe70dc01eddb1128adc589d",
+   "note": "'1.95 cm (0.77 […]' of the one measured nest matches the line.",
+   "rests_on": [
+    "wp:Breeding/p1/s4"
+   ]
+  },
+  {
+   "bird": "Heliactin bilophus",
+   "fact": "eggs1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Her eggs are elliptical and white, and 11 mm by 8 mm in size. She alone sits on them and brings up the young.",
+   "key_sha256": "19165e3fe19d20d52c94ec20be2708de64ac0402cbc90fe2994f1f2f7a18510c",
+   "note": "'white and elliptical […]' and 'The female alone ... incubates the eggs […]' carry the line. Leaving out the clutch of two and the weight is no fault.",
+   "rests_on": [
+    "wp:Breeding/p1/s6",
+    "wp:Breeding/p1/s2"
+   ]
+  },
+  {
+   "bird": "Heliactin bilophus",
+   "fact": "beh1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It is a highly nomadic bird. It moves from area to area as the plants it feeds on come into flower with the seasons.",
+   "key_sha256": "b2e5db523dd2f4ff6731e508ce3c7b7f8ab5a7d0db98acb511f1f2c01f5cc14c",
+   "note": "'a highly nomadic species' and 'moving between areas […]' carry the line.",
+   "rests_on": [
+    "wp:Migration/p1/s1",
+    "wp:lead/p2/s1"
+   ]
+  },
+  {
+   "bird": "Heliactin bilophus",
+   "fact": "beh2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It is reported to defend territories readily, against other sungems and against hummingbird species that rank below it.",
+   "key_sha256": "861dbed9ef702b487f989a198711139540b592e9f1c0e8fae1e8617b9f29c2c2",
+   "note": "'has been reported […]' is kept, hedge included. 'Rank below it' is a plain word for 'subordinate'.",
+   "rests_on": [
+    "wp:lead/p2/s8"
+   ]
+  },
+  {
+   "bird": "Heliactin bilophus",
+   "fact": "beh2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Of the three hummingbird species resident in one Cerrado area, a 2014 study found the sungem the most aggressive. It counted 12 fights between sungems, and 7 attacks on the glittering-bellied emerald, which ranks below it.",
+   "key_sha256": "1d977e597ce87ea1dc0dce5b724a69cda1b077619fab0fb50240c13049887927",
+   "note": "'A 2014 study ... Cerrado habitat' and 'Of the three […]' carry every part of the line.",
+   "rests_on": [
+    "wp:Agonistic_behavior/p1/s1",
+    "wp:Agonistic_behavior/p1/s2"
+   ]
+  },
+  {
+   "bird": "Heliactin bilophus",
+   "fact": "which",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Bolivia, Suriname and every filled state of Brazil but Espírito Santo are filled whole for a part that a sentence names; Espírito Santo is named outright. Brazil as a whole is not filled.",
+   "key_sha256": "0245cafe19d822a68c1a168b7b14281c91c69e3f0ad98e4cc3205e993e531dd2",
+   "note": "The map fills Maranhão, São Paulo, Mato Grosso, Amazonas, Amapá and Bahia, each for a part a sentence names ('southern', 'north of', 'western', 'southern', 'a small area in', 'studied Cerrado area in'), and it fills Bolivia and Suriname for 'Santa Cruz department' and 'small area of […]'. Espírito Santo is named whole ('expanded its range into ... Espírito Santo'), and Brazil is not in the map's 'Lives' list.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s2",
+    "wp:Distribution_and_habitat/p1/s3",
+    "wp:Feeding/p1/s4"
+   ]
+  },
+  {
+   "bird": "Heliactin bilophus",
+   "fact": "rng1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Much of central Brazil is its home. From there its range reaches into Bolivia, into the Santa Cruz department.",
+   "key_sha256": "069e580a82b4b96f3724b59cabcc46029fdf53f67f8245369c7ac0b3e25b38f7",
+   "note": "'found across much […]' carries the line.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s1"
+   ]
+  },
+  {
+   "bird": "Heliactin bilophus",
+   "fact": "rng1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Westwards it reaches western Mato Grosso. In the east it lives from the south of Maranhão down to the north of São Paulo state.",
+   "key_sha256": "a5241794d57d62daf092a5757766d5dee76880d8b2402607ca234567202d9ec4",
+   "note": "'in the east […]' carries the line.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s1"
+   ]
+  },
+  {
+   "bird": "Heliactin bilophus",
+   "fact": "rng2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Lately it has spread into the south of Amazonas and into Espírito Santo, probably because forests were cut down and because it can take to open land made by people.",
+   "key_sha256": "2909e988df0bc991a483bf9a2d4b50197d99d73654be47c2ee7b6710a674028a",
+   "note": "Matches \"recently expanded its […]\"; the hedge \"probably\" is kept.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s2"
+   ]
+  },
+  {
+   "bird": "Heliactin bilophus",
+   "fact": "rng3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It is found in two more small areas as well: one in southern Suriname, the other in Amapá, a state in the north of Brazil.",
+   "key_sha256": "d86cd7e119ee61db0e164628d6664818ec58846b2ed1d9c384fe5abb7aa53f2e",
+   "note": "Matches \"a small area […]\".",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s3"
+   ]
+  },
+  {
+   "bird": "Heliactin bilophus",
+   "fact": "rng3b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It has been reported from Acre too, in the far west of Brazil, outside its normal range. Whether it also lives in Rio de Janeiro state is not confirmed yet.",
+   "key_sha256": "940612b80372c2acd1528568517e1b0588ecf3719277fd99f6d5250dff4b6cee",
+   "note": "Matches \"reported outside of […]\" and \"A possible presence […]\".",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s3",
+    "wp:Distribution_and_habitat/p1/s4"
+   ]
+  },
+  {
+   "bird": "Heliactin bilophus",
+   "fact": "con1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "How many there are, no one knows; the number is believed to be going up.",
+   "key_sha256": "bdeea60160b7dc929187e747cd6244056a3c97d8c471233429cb22c9f770ad1e",
+   "note": "Matches \"its population size […]\"; the hedge \"believed\" is kept.",
+   "rests_on": [
+    "wp:Status/p1/s6"
+   ]
+  },
+  {
+   "bird": "Heliactin bilophus",
+   "fact": "con2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The international bird trade once wanted this species very much. Since the close of the 1970s that trade has been restricted.",
+   "key_sha256": "628aaab40903ba7629771e918130738809daf0bbf384d2bf46c2cc5ed79d3e30",
+   "note": "Matches \"was in high […]\".",
+   "rests_on": [
+    "wp:Status/p1/s2"
+   ]
+  },
+  {
+   "bird": "Heliactin bilophus",
+   "fact": "con2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "CITES, a convention on the international trade in endangered wild animals and plants, has it in Appendix II, like every hummingbird species.",
+   "key_sha256": "9b1c9fbfe7d9e935125afd2c21ad6d49c3812888f848cd6007dcb12adca1de5a",
+   "note": "Matches \"As with all […]\". The gloss of the convention's name follows the full name given in the grounds.",
+   "rests_on": [
+    "wp:Status/p1/s3"
+   ]
+  },
+  {
+   "bird": "Heliactin bilophus",
+   "fact": "con3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A 2019 study of 103 bird species of the Brazilian Cerrado found that the sungem can adapt, and that the changes in climate and in the use of land projected for 2050 trouble it comparatively little.",
+   "key_sha256": "92767281b18a962c55dd99af26e956e006d4d72659162ac0c376fb34a7a7dc6e",
+   "note": "Matches \"A 2019 study ... 103 bird species […] ... projected for 2050 ... adaptable and comparatively […]\".",
+   "rests_on": [
+    "wp:Status/p2/s1"
+   ]
+  },
+  {
+   "bird": "Heliactin bilophus",
+   "fact": "ff1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The male that was drawn in 1820, when the species got its name, is still kept in Leiden: the Naturalis Biodiversity Center has it in its collection.",
+   "key_sha256": "4e2f626f94ca2b958a0bd755d5596e6be6500653755c991fedc9c156942d6c54",
+   "note": "Matches \"figure plate illustrating […]\" (1820), the naming in 1820, and \"part of the […]\".",
+   "rests_on": [
+    "wp:Taxonomy_and_systematics/p1/s1",
+    "wp:Taxonomy_and_systematics/p1/s2",
+    "wp:Taxonomy_and_systematics/p1/s9"
+   ]
+  },
+  {
+   "bird": "Heliactin bilophus",
+   "fact": "ff2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The tip of its bill is flattened from side to side, a form that has been called a “stiletto-shape”. It is probably an adaptation to robbing nectar by piercing flowers.",
+   "key_sha256": "43e048d2a09861e82bedc275fefc9d99e922eecaca5776fb9163347a47477ed3",
+   "note": "The flattened bill tip is said of the sungem's group, and \"The 'stiletto-shape […]\" carries it for this bird. The line keeps the hedge in \"probably an adaptation […]\".",
+   "rests_on": [
+    "wp:Feeding/p2/s2",
+    "wp:Feeding/p2/s3",
+    "wp:Feeding/p2/s4"
+   ]
+  },
+  {
+   "bird": "Heliactin bilophus",
+   "fact": "ff3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In one case, no more than two hours passed between the first egg and the second.",
+   "key_sha256": "3a264639f6b5701bc09e9ea72d7228fbdcd3860e1a078dc25ead428f44fa62b6",
+   "note": "\"the second egg […]\" means no more than two hours passed; the line keeps \"In one case\".",
+   "rests_on": [
+    "wp:Breeding/p1/s7"
+   ]
+  },
+  {
+   "bird": "Heliactin bilophus",
+   "fact": "nam1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Coenraad Jacob Temminck, a zoologist from the Netherlands, named it Trochilus bilophus in 1820.",
+   "key_sha256": "194a932d4bd01e09c18d51424930f1afa90f3604042e4e4903e607529e742b78",
+   "note": "The grounds say \"named as Trochilus […]\". \"A zoologist from the Netherlands\" is a plainer way of saying \"Dutch zoologist\".",
+   "rests_on": [
+    "wp:Taxonomy_and_systematics/p1/s1"
+   ]
+  },
+  {
+   "bird": "Heliactin bilophus",
+   "fact": "nam1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "At first there was only a picture, of a male that Maximilian of Wied-Neuwied, a German prince and naturalist, had collected in Brazil in 1816.",
+   "key_sha256": "43da57affd95000baa98afc834c7d343275af2d3c269bdf849b37198a87aa02f",
+   "note": "The grounds say \"This 1820 account […]\". The line only leaves out the exact place.",
+   "rests_on": [
+    "wp:Taxonomy_and_systematics/p1/s2"
+   ]
+  },
+  {
+   "bird": "Heliactin bilophus",
+   "fact": "nam3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In 1821 Wied-Neuwied described the bird himself and called it cornutus. Temminck’s name is a year older, so it comes first.",
+   "key_sha256": "ce67785c0963465842233952c4e8f31d96c159f7c3f21dfb68b6d018ff7d9f2d",
+   "note": "The grounds say \"In 1821, Wied […]\".",
+   "rests_on": [
+    "wp:Taxonomy_and_systematics/p1/s4"
+   ]
+  },
+  {
+   "bird": "Heliactin bilophus",
+   "fact": "nam3b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "Even so, most works of the twentieth century used cornutus: in 1921 a French naturalist wrongly took Temminck’s picture to date from 1824. In 1999 someone pointed the mistake out.",
+   "key_sha256": "14767dd8e6f6e247e2a54e92dc7f48a210c0670cee1c36479563ed8642e342f9",
+   "note": "The source says cornutus \"was followed in […]\", that is, those after 1921. The line's \"most works of the twentieth century\" can be read to take in works before 1921 as well. The 1921 error by a French naturalist and the 1999 correction are carried.",
+   "rests_on": [
+    "wp:Taxonomy_and_systematics/p1/s7",
+    "wp:Taxonomy_and_systematics/p1/s8"
+   ]
+  },
+  {
+   "bird": "Heliactin bilophus",
+   "fact": "nam2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It is the only member of its genus, Heliactin: a name made of the Greek words for sun and sunbeam. Bilophus joins the Latin for two with the Greek for crest.",
+   "key_sha256": "a154baee1ee1ed0324d36e221d9d52155be7425d26e0b34d4e999d826b1f965e",
+   "note": "The grounds say \"the only member […]\", that it comes from \"helios meaning 'sun […]'\", and that bilophus comes from \"Latin bi meaning […]'\".",
+   "rests_on": [
+    "wp:Taxonomy_and_systematics/p1/s6",
+    "wp:Taxonomy_and_systematics/p2/s1"
+   ]
+  },
+  {
+   "bird": "Heliactin bilophus",
+   "fact": "nam4",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The International Ornithologists’ Union has made “horned sungem” the official common name in English. The bird is also known as plain “sungem”.",
+   "key_sha256": "d60dfe01a30b34358dbe958f91f512df22e8f9e7b05992d108bccf6d1249386e",
+   "note": "The grounds say \"the official English […])\" and \"also known simply […]'\".",
+   "rests_on": [
+    "wp:Taxonomy_and_systematics/p2/s3",
+    "wp:Taxonomy_and_systematics/p2/s4"
+   ]
+  },
+  {
+   "bird": "Heliactin bilophus",
+   "fact": "nf-span",
+   "kind": "none",
+   "round": "601",
+   "verdict": "true",
+   "line": "Looked for, and not found: a wingspan. Read for it: Wikipedia, “Horned sungem”, the revision of 5 July 2026: nothing in the article gives one. Wikidata, item Q774363, as it stood on 1 December 2026: no wingspan.",
+   "key_sha256": "bd98b4080446f389b9f8ba426fafb3c234fd74c1ec7808fc82c63f4728ecb391",
+   "note": "No sentence, list, table, caption or box of the article gives a wingspan; Status/p2/s2 mentions only unspecified \"wing measurements\". The Wikidata statements include no P2050 (wingspan)."
+  },
+  {
+   "bird": "Heliactin bilophus",
+   "fact": "note-1",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "A slender, straight bill, and a comparatively short one.",
+   "key_sha256": "86f2e1e4f4e655498588d5dcec494a58e643d9c8845da76103b1d543ddd0aa5b",
+   "note": "The grounds say \"The bill is […]\".",
+   "rests_on": [
+    "wp:Description/p1/s1",
+    "wp:Description/p1/s5"
+   ]
+  },
+  {
+   "bird": "Heliactin bilophus",
+   "fact": "note-2",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "Both figures are elevations: how high the land lies.",
+   "key_sha256": "f7060d0795970364caf3d7e2bd2aa48df5eacc15b113af0b34cd58a89b64dde1",
+   "note": "The grounds say \"mostly found below […]\". Both page figures are elevations.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p2/s2",
+    "wp:Distribution_and_habitat/p2/s2"
+   ]
+  },
+  {
+   "bird": "Heliactin bilophus",
+   "fact": "note-3",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "A beetle stands for “insects”. The bird catches small ones in the air, and possibly takes some from plants.",
+   "key_sha256": "fd3cf31a85c8ad9c7088f65cb3188009063aecf4042af6672a99b110879ad02d",
+   "note": "The grounds say \"catches small insects […]\", and the line keeps the hedge \"possibly\". The picture is a scarab beetle, and the grounds call it a stand-in, which the line's \"stands for\" honestly reflects.",
+   "rests_on": [
+    "wp:Feeding/p1/s6"
+   ]
+  },
+  {
+   "bird": "Heliactin bilophus",
+   "fact": "note-4",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "Both figures come from a single nest.",
+   "key_sha256": "726ac5925fb8ae875ad2274b589af54259b099395b17d7f9d619f2ccfa571e70",
+   "note": "The grounds say 'One nest was […] ... in height', so both figures are from a single nest.",
+   "rests_on": [
+    "wp:Breeding/p1/s4",
+    "wp:Breeding/p1/s4"
+   ]
+  },
+  {
+   "bird": "Heliactin bilophus",
+   "fact": "note-5",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "Filled only for sentences of Wikipedia’s. Brazil is filled in its parts only: the seven states that a sentence names. So of the central Brazil in the first line below, the map shows less land than the line tells of. Each fill is a whole land, though the sentences mostly name a part: the south of Maranhão and of Amazonas, the north of São Paulo state, the west of Mato Grosso, one department of Bolivia, a small area each in Suriname and in Amapá, a study area in Bahia. Acre (the bird is only reported there) and Rio de Janeiro state (not confirmed) stay plain.",
+   "key_sha256": "11f04d7df6b549b9cf386bd6123d8fe972a07db2849422639ad4b21c2c65ce48",
+   "note": "Seven Brazilian states are filled (Maranhão, São Paulo, Mato Grosso, Amazonas, Espírito Santo, Amapá, Bahia), and the note rightly says most are named only in part ('southern', 'north of', 'western', 'small area', 'studied Cerrado area […]'). Acre is 'reported outside of […]' and Rio de Janeiro […]', so both stay plain, as the note says.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s2",
+    "wp:Distribution_and_habitat/p1/s2",
+    "wp:Distribution_and_habitat/p1/s3",
+    "wp:Distribution_and_habitat/p1/s3",
+    "wp:Feeding/p1/s4",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s2",
+    "wp:Distribution_and_habitat/p1/s3",
+    "wp:Distribution_and_habitat/p1/s3",
+    "wp:Distribution_and_habitat/p1/s4"
+   ]
+  },
+  {
+   "bird": "Heliactin bilophus",
+   "fact": "map-1",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Maranhão” is filled and listed under “Lives”, for these words of Wikipedia’s: “southern Maranhão”. The page fills it by this clause of its rule: the sentence names a part of the land; a part fills the land whole, as a book’s part does.",
+   "key_sha256": "174986623cff32a32a3469dda9e109de4a3edaf98f5cdb263fea60765840894a",
+   "note": "The sentence says the bird 'is found ... from southern Maranhão south', which names part of Maranhão as range; the part clause applies.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s1"
+   ]
+  },
+  {
+   "bird": "Heliactin bilophus",
+   "fact": "map-2",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “São Paulo” is filled and listed under “Lives”, for these words of Wikipedia’s: “State of São Paulo”. The page fills it by this clause of its rule: the sentence names a part of the land; a part fills the land whole, as a book’s part does.",
+   "key_sha256": "584e0832c9900b26f495033d430fe9576792e41a884a689288d7111f6267a93d",
+   "note": "'south to the […]' names part of São Paulo as range; the part clause applies.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s1"
+   ]
+  },
+  {
+   "bird": "Heliactin bilophus",
+   "fact": "map-3",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Mato Grosso” is filled and listed under “Lives”, for these words of Wikipedia’s: “western Mato Grosso”. The page fills it by this clause of its rule: the sentence names a part of the land; a part fills the land whole, as a book’s part does.",
+   "key_sha256": "b781ac74cca14216d84405d3800846944b13b375f00ee6296874e7ccde3f2c10",
+   "note": "'west to western […]' names part of Mato Grosso as range; the part clause applies.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s1"
+   ]
+  },
+  {
+   "bird": "Heliactin bilophus",
+   "fact": "map-4",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Bolivia” is filled and listed under “Lives”, for these words of Wikipedia’s: “Bolivia's Santa Cruz department”. The page fills it by this clause of its rule: the sentence names a part of the land; a part fills the land whole, as a book’s part does.",
+   "key_sha256": "bedcff6c998a02b165876eca4de12c809020dc4af019a15b2a1f2ffec6f59668",
+   "note": "'into Bolivia's Santa […]' names part of Bolivia as range; the part clause applies.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s1"
+   ]
+  },
+  {
+   "bird": "Heliactin bilophus",
+   "fact": "map-5",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Amazonas” is filled and listed under “Lives”, for these words of Wikipedia’s: “southern Amazonas”. The page fills it by this clause of its rule: the sentence names a part of the land; a part fills the land whole, as a book’s part does.",
+   "key_sha256": "c31d99d4183645be192cf9b9bd75c2b37d2549a70bd8aa9a49edef3de866082d",
+   "note": "'recently expanded its […]' names part of Amazonas as range. 'Probably' hedges only the cause, not the bird's presence.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s2"
+   ]
+  },
+  {
+   "bird": "Heliactin bilophus",
+   "fact": "map-6",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Espírito Santo” is filled and listed under “Lives”, for these words of Wikipedia’s: “Espírito Santo”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "08edd55b3055b0be3ddd6482575769cdcbdeb5a09880f1dc5b8a95982aef9764",
+   "note": "'expanded its range into ... Espírito Santo' names the whole state as range. 'Probably' hedges only the cause.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s2"
+   ]
+  },
+  {
+   "bird": "Heliactin bilophus",
+   "fact": "map-7",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Suriname” is filled and listed under “Lives”, for these words of Wikipedia’s: “southern Suriname”. The page fills it by this clause of its rule: the sentence names a part of the land; a part fills the land whole, as a book’s part does.",
+   "key_sha256": "ef0afa360378de8a4dc2606866f68cbd1de6e15c192089d1307aeaa852c894d6",
+   "note": "'It is also […]' names part of Suriname; the part clause applies.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s3"
+   ]
+  },
+  {
+   "bird": "Heliactin bilophus",
+   "fact": "map-8",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Amapá” is filled and listed under “Lives”, for these words of Wikipedia’s: “Amapá”. The page fills it by this clause of its rule: the sentence names a part of the land; a part fills the land whole, as a book’s part does.",
+   "key_sha256": "3544b7464dd354dfeee10040f43d84f650f64622295a5a1248be0b382b535aa3",
+   "note": "'another small area […]' says the bird is found in part of Amapá; the part clause applies.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s3"
+   ]
+  },
+  {
+   "bird": "Heliactin bilophus",
+   "fact": "map-9",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Bahia” is filled and listed under “Lives”, for these words of Wikipedia’s: “Bahia”. The page fills it by this clause of its rule: the sentence names a part of the land; a part fills the land whole, as a book’s part does.",
+   "key_sha256": "a48b30773e66636c60dd2ba0116bb6920e9fa4f4dde75c834e9a2c7a6d6752fa",
+   "note": "The sentence places the bird in 'the studied […]' among the 'other resident […]', so it lives in part of Bahia. Under the page's rule a part fills the whole land.",
+   "rests_on": [
+    "wp:Feeding/p1/s4"
+   ]
+  },
+  {
+   "bird": "Heliactin bilophus",
+   "fact": "status-read-1",
+   "kind": "status",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wikidata gives this bird the Red List status “least concern” (from the Red List’s edition of 2021). The sentence of Wikipedia’s given as the ground states no other Red List status of the bird, and no newer year for its Red List status: the page need not show it beside Wikidata’s.",
+   "key_sha256": "bbe2748a4b88103288f22a1ecf4073f66ed190e3c7bfe5fae5430ac2050687c4",
+   "note": "'currently classified as […]' gives the same status and no year. 'population is thought […]' is a trend, not a status.",
+   "rests_on": [
+    "wp:lead/p2/s9"
+   ]
+  },
+  {
+   "bird": "Heliactin bilophus",
+   "fact": "status-read-2",
+   "kind": "status",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wikidata gives this bird the Red List status “least concern” (from the Red List’s edition of 2021). The sentence of Wikipedia’s given as the ground states no other Red List status of the bird, and no newer year for its Red List status: the page need not show it beside Wikidata’s.",
+   "key_sha256": "50152db460361d05a259226d801caec6a8cec9215b23f3ee7a3ab127ebbbaba4",
+   "note": "'assessed ... as being of […]' gives the same status and no year.",
+   "rests_on": [
+    "wp:Status/p1/s1"
+   ]
+  },
+  {
+   "bird": "Heliactin bilophus",
+   "fact": "status-read-3",
+   "kind": "status",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wikidata gives this bird the Red List status “least concern” (from the Red List’s edition of 2021). The sentence of Wikipedia’s given as the ground states no other Red List status of the bird, and no newer year for its Red List status: the page need not show it beside Wikidata’s.",
+   "key_sha256": "8caaec120cac98f2794e18823ac59cf10cea8dee8b083eb971a3b34e0d1be673",
+   "note": "'considers the species […]' speaks of how common the bird is, not of a Red List category. No other status or year is stated.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s6"
+   ]
+  },
+  {
+   "bird": "Heliactin bilophus",
+   "fact": "status-read-4",
+   "kind": "status",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wikidata gives this bird the Red List status “least concern” (from the Red List’s edition of 2021). The sentence of Wikipedia’s given as the ground states no other Red List status of the bird, and no newer year for its Red List status: the page need not show it beside Wikidata’s.",
+   "key_sha256": "78f632960207041290162f56f076c51c309f1b6ac18eec229f8335fdaf525b41",
+   "note": "'listed in Appendix […]' is a listing under another convention, not a Red List status.",
+   "rests_on": [
+    "wp:Status/p1/s3"
+   ]
+  },
+  {
+   "bird": "Heliactin bilophus",
+   "fact": "label-1",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "The male’s shining horns",
+   "key_sha256": "78e0c0d3448b867144de658a33d3ec35bd33a2ad069010f602755b2b50271d8a",
+   "note": "The grounds say males have 'feather tufts (\"horns\")' that are 'shiny […]' and 'iridescent', which carries 'shining horns' of the male.",
+   "rests_on": [
+    "wp:lead/p1/s5",
+    "wp:Description/p2/s2",
+    "wp:Description/p2/s3",
+    "wp:lead/p1/s6",
+    "wp:Description/p2/s6",
+    "wp:Description/p2/s7"
+   ]
+  },
+  {
+   "bird": "Heliactin bilophus",
+   "fact": "label-2",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "The bird’s length",
+   "key_sha256": "0112997efd7d66302866c176e90e3ffaada03da421f250dd1b85719496ac3c42",
+   "note": "'measuring 9.5 to […] ... in length' is the bird's length and matches 9.5–11 cm.",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Heliactin bilophus",
+   "fact": "label-3",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its bill",
+   "key_sha256": "c9e9d2b7c4bd31cb0b9491da52ddcf5efa2a5a38132105bad23fa0b237f9d9b5",
+   "note": "'The bill ... measuring 1.6 cm ... in length' is the bill, as the row name says.",
+   "rests_on": [
+    "wp:Description/p1/s5"
+   ]
+  },
+  {
+   "bird": "Heliactin bilophus",
+   "fact": "label-4",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "The bird’s weight",
+   "key_sha256": "c0a9fd706a4b96a5d89649c94a60af58db036cb26636251f974e1a7fed057130",
+   "note": "'weighing 1.8 to […]' is the bird's weight and matches 1.8–2.8 g.",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Heliactin bilophus",
+   "fact": "label-5",
+   "kind": "label",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "Size and look",
+   "key_sha256": "7dfb6b75d15b37bb2de2c3d93e898ee7b86b59c3387d8933ce62ca57221db9d4",
+   "note": "Under 'Size and look' stands 0.29 g, which the grounds give as the weight of the eggs ('eggs which are ... 0.29 g in weight'), not the bird's. The title can be read as making it a size of the bird; the other figures and the plumage lines fit.",
+   "rests_on": [
+    "wp:Description/p1/s1",
+    "wp:Description/p1/s1",
+    "wp:Description/p1/s5",
+    "wp:Breeding/p1/s6",
+    "wp:Description/p1/s2",
+    "wp:Description/p1/s1",
+    "wp:Description/p1/s6"
+   ]
+  },
+  {
+   "bird": "Heliactin bilophus",
+   "fact": "label-6",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the game card, the nest is:",
+   "key_sha256": "7c898c1255a350f6cd7d997a6327e4a4e6ba263f20230c077e2a8f5872644889",
+   "note": "The card prints \"nest: none\" and the page shows \"none\" under the label. The label claims only what the card prints.",
+   "rests_on": [
+    "card:nest"
+   ]
+  },
+  {
+   "bird": "Heliactin bilophus",
+   "fact": "label-7",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its other calls, in Wikipedia’s words",
+   "key_sha256": "76d69e3c46372af448b59a87c574a5cdcc765ba2c882f6eb3be4e0ef5d6613b0",
+   "note": "The label matches the sentence's \"Other calls have […]…\". The block quotes Wikipedia's own words and only leaves out \"and are given repeatedly\", which is allowed.",
+   "rests_on": [
+    "wp:Vocalizations/p1/s2"
+   ]
+  },
+  {
+   "bird": "Heliactin bilophus",
+   "fact": "nam3b",
+   "kind": "say",
+   "round": "602",
+   "verdict": "true",
+   "line": "In 1921 a French naturalist wrongly took Temminck’s picture to date from 1824, and so held cornutus to be the valid name. Most later works of the twentieth century followed him. In 1999 someone pointed the mistake out.",
+   "key_sha256": "c6025debce27a72588f148466f562acf36c6b72d45fe9be253efb16a00f5b5e9",
+   "note": "The grounds say Simon 'mistakenly assumed […]', and that 'this mistake was […]'. The line says nothing more.",
+   "rests_on": [
+    "wp:Taxonomy_and_systematics/p1/s7",
+    "wp:Taxonomy_and_systematics/p1/s8"
+   ]
+  },
+  {
+   "bird": "Heliactin bilophus",
+   "fact": "label-4",
+   "kind": "label",
+   "round": "602",
+   "verdict": "true",
+   "line": "Size and look",
+   "key_sha256": "3b11cd4f8cb4e1f81bac07e95ac91aa84e9d817c92a7eb67807c8c014a440475",
+   "note": "Under the title stand length, weight, bill length and colour and tail shape. 'Size and look' covers these and claims nothing beyond them.",
+   "rests_on": [
+    "wp:Description/p1/s1",
+    "wp:Description/p1/s1",
+    "wp:Description/p1/s5",
+    "wp:Description/p1/s2",
+    "wp:Description/p1/s1",
+    "wp:Description/p1/s6"
+   ]
+  },
+  {
+   "bird": "Heliactin bilophus",
+   "fact": "beh3",
+   "kind": "say",
+   "round": "620",
+   "verdict": "true",
+   "line": "On the wing it makes high-pitched sounds, a whole intricate series of them. Its other calls it gives repeatedly.",
+   "key_sha256": "5f37882c96648ccd9c9ac00746af6a5f6b119302c74b93c0897ea8959ff50461",
+   "note": "The line keeps both grounds: \"In flight... gives an intricate […]\" and the other calls \"are given repeatedly.\" It drops only the call syllables, which is no fault.",
+   "rests_on": [
+    "wp:Vocalizations/p1/s1",
+    "wp:Vocalizations/p1/s2"
+   ]
+  },
+  {
+   "bird": "Heliactin bilophus",
+   "fact": "note-5",
+   "kind": "note",
+   "round": "620",
+   "verdict": "true",
+   "line": "Filled only for sentences of Wikipedia’s. Brazil is filled in its parts only: seven of the nine states that sentences name. So of the central Brazil in the first line below, the map shows less land than the line tells of. Each fill is a whole land, though the sentences mostly name a part: the south of Maranhão and of Amazonas, the north of São Paulo state, the west of Mato Grosso, one department of Bolivia, a small area each in Suriname and in Amapá, a study area in Bahia. The other two, Acre (the bird is only reported there) and Rio de Janeiro state (not confirmed), stay plain.",
+   "key_sha256": "eaf24a8490f00a64b0af9e745b19208768cd2227e9da2bfb26f9cad1eae51099",
+   "note": "The sentences name nine Brazilian states, and the map lists seven of them as Lives: Maranhão, São Paulo, Mato Grosso, Amazonas, Espírito Santo, Amapá and Bahia. The parts the note gives match the sentences (southern, north of, western, Santa Cruz department, small areas, the studied Cerrado […]), and Acre (\"has been reported […]\") and Rio de Janeiro […]\") are rightly left plain.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s2",
+    "wp:Distribution_and_habitat/p1/s2",
+    "wp:Distribution_and_habitat/p1/s3",
+    "wp:Distribution_and_habitat/p1/s3",
+    "wp:Feeding/p1/s4",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s2",
+    "wp:Distribution_and_habitat/p1/s3",
+    "wp:Distribution_and_habitat/p1/s3",
+    "wp:Distribution_and_habitat/p1/s4"
+   ]
+  }
+ ]
+}

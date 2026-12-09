@@ -1,0 +1,817 @@
+{
+ "bird": "Falco sparverius",
+ "slug": "american-kestrel",
+ "name": "American Kestrel",
+ "sources": {
+  "wikipedia": "American_kestrel",
+  "wikidata": "Q651545"
+ },
+ "why": [
+  "The article opens with what this bird is known for: no falcon of the Americas is smaller or more common. So the lead is its size, told by two birds a child may know and by a ruler of the two sexes’ weights; the picture beside it is the 1903 book’s own figure of the head, by L. A. Fuertes.",
+  "The article is long (243 sentences), and much of it is about laboratory studies and falconry; the page keeps what a child would repeat: how it hunts, the holes it nests in, the two spots on its head, its old name. The 1903 book speaks beside it on the hovering, the nest, the eggs and the names. Its range is one short line that names no land of the map’s set, so the map is filled from sentences of the article alone."
+ ],
+ "hero": {
+  "figure": "coues1903-2-leaf155",
+  "alt": "An old black-and-white picture of the head and shoulders of a bird of prey, seen from the side and facing right. It has a short hooked bill, a large dark eye and two dark upright stripes on its pale cheek.",
+  "caption": {
+   "id": "cap",
+   "quote": "cap464"
+  },
+  "credit": "From Coues, 1903, vol. 2, p. 675, in the upper part of the page. The caption names L. A. Fuertes; no name or initials were read on the cut."
+ },
+ "parts": [
+  {
+   "part": "lead",
+   "title": "The smallest falcon of the Americas",
+   "tiles": [
+    {
+     "line": {
+      "id": "lead1",
+      "say": "No falcon in the Americas is smaller, and none is more common.",
+      "on": [
+       "wp:lead/p1/s1"
+      ]
+     },
+     "big": true,
+     "more": {
+      "id": "lead1b",
+      "say": "A 1903 book calls it “this elegant little Falcon”.",
+      "on": [
+       "look2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "lead2",
+      "say": "How big one is depends on its subspecies and its sex: the range is roughly two to one, from about a blue jay’s weight to about a mourning dove’s.",
+      "on": [
+       "wp:lead/p1/s3"
+      ]
+     }
+    },
+    {
+     "ruler": {
+      "rows": [
+       {
+        "label": "A male’s weight",
+        "stat": {
+         "id": "w-m",
+         "fig": "80–143",
+         "unit": "g",
+         "as": "typically weighs 80–143 g",
+         "on": [
+          "wp:Description/p1/s6"
+         ],
+         "q": "usually"
+        }
+       },
+       {
+        "label": "A female’s weight, typically",
+        "other": true,
+        "stat": {
+         "id": "w-f",
+         "fig": "86–165",
+         "unit": "g",
+         "as": "86–165 g",
+         "on": [
+          "wp:Description/p1/s6"
+         ]
+        }
+       }
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "size",
+   "title": "Size and look",
+   "tiles": [
+    {
+     "figs": [
+      {
+       "kicker": "How long",
+       "stat": {
+        "id": "len",
+        "fig": "22–31",
+        "unit": "cm",
+        "as": "22 to 31 cm",
+        "on": [
+         "wp:Description/p1/s3"
+        ]
+       }
+      },
+      {
+       "kicker": "Wings spread",
+       "stat": {
+        "id": "span",
+        "fig": "51–61",
+        "unit": "cm",
+        "as": "51–61 cm",
+        "on": [
+         "wp:Description/p1/s3"
+        ]
+       }
+      }
+     ]
+    },
+    {
+     "line": {
+      "id": "sex1",
+      "say": "The female is the larger bird: within one subspecies, typically by about 10% to 15%. The two differ more in their feathers than in their size.",
+      "on": [
+       "wp:Description/p1/s4",
+       "wp:Description/p3/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "look1",
+      "say": "His wings are blue-gray and spotted with black; her wings and back are rufous, barred with dark brown.",
+      "on": [
+       "wp:Description/p3/s2",
+       "wp:Description/p3/s6"
+      ]
+     },
+     "more": {
+      "id": "look1b",
+      "say": "Both have a white head whose top is bluish-gray, and on each side of it two narrow black marks that run up and down. Other falcons have one.",
+      "on": [
+       "wp:Description/p3/s10",
+       "wp:Description/p3/s11"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "habitat",
+   "tiles": [
+    {
+     "line": {
+      "id": "hab1",
+      "say": "It lives in many kinds of open or half-open country, grasslands, meadows and deserts among them. Towns and suburbs can have it too.",
+      "on": [
+       "wp:Ecology_and_behavior/p1/s1",
+       "wp:Ecology_and_behavior/p1/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "hab2",
+      "say": "Three things its home must have: perches, open ground to hunt over, and holes to nest in, whether natural or made by people.",
+      "on": [
+       "wp:Ecology_and_behavior/p1/s3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "hab3",
+      "say": "It can live in very different places: in tropical Central America, north of the Arctic Circle, and more than 4,500 m up in the Andes.",
+      "on": [
+       "wp:Ecology_and_behavior/p1/s4"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "food",
+   "tiles": [
+    {
+     "tiles": [
+      {
+       "icon": "delapouite/cricket",
+       "word": {
+        "id": "eat1",
+        "wpw": "wp:lead/p2/s3",
+        "from": "grasshoppers"
+       }
+      },
+      {
+       "icon": "delapouite/rat",
+       "word": {
+        "id": "eat2",
+        "wpw": "wp:lead/p2/s3",
+        "from": "mice"
+       }
+      }
+     ],
+     "tiles_note": "A rat stands for “mice”."
+    },
+    {
+     "line": {
+      "id": "food1",
+      "say": "Its typical meals are insects, grasshoppers among them, and also mice, lizards and small birds such as sparrows.",
+      "on": [
+       "wp:lead/p2/s3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "food2",
+      "say": "There are reports of kestrels that killed squirrels, bats, snakes and scorpions.",
+      "on": [
+       "wp:Feeding/p1/s2"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "nesting",
+   "tiles": [
+    {
+     "figs": [
+      {
+       "kicker": "Eggs in a clutch",
+       "stat": {
+        "id": "clutch",
+        "fig": "3–7",
+        "unit": "eggs",
+        "as": "Three to seven eggs",
+        "on": [
+         "wp:Reproduction/p3/s1"
+        ]
+       },
+       "also": {
+        "label": "A 1903 book says:",
+        "stat": {
+         "id": "clutch-book",
+         "word": "nest5",
+         "from": "Eggs 3–7, mostly 4 or 5",
+         "to": "Eggs 3–7, mostly 4 or 5"
+        }
+       }
+      },
+      {
+       "kicker": "Days the eggs are sat on",
+       "stat": {
+        "id": "incub",
+        "fig": "30",
+        "unit": "days",
+        "as": "usually lasts 30 days",
+        "on": [
+         "wp:Reproduction/p3/s6"
+        ],
+        "q": "usually"
+       }
+      },
+      {
+       "kicker": "Days until the young can leave",
+       "stat": {
+        "id": "fledge",
+        "fig": "28–31",
+        "unit": "days",
+        "as": "28–31 days",
+        "on": [
+         "wp:Reproduction/p3/s11"
+        ]
+       }
+      }
+     ]
+    },
+    {
+     "line": {
+      "id": "nest1",
+      "say": "Its nest is a hole: in a cliff, a building or a tree, and commonly a nest box.",
+      "on": [
+       "wp:lead/p2/s5",
+       "wp:Reproduction/p2/s5"
+      ]
+     },
+     "more": {
+      "id": "nest1b",
+      "say": "A 1903 book puts it plainly: “They build no nest, but lay in hollows of trees”.",
+      "on": [
+       "nest7"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "eggs1",
+      "say": "Her eggs are cream or white, splotched with gray or brown. She lays them approximately 24 to 72 hours apart.",
+      "on": [
+       "wp:Reproduction/p3/s5",
+       "wp:Reproduction/p3/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "care1",
+      "say": "Sitting on the eggs is mainly the female’s work; the male does 15–20% of it. The chicks grow fast: after 16–17 days they weigh as much as a grown bird.",
+      "on": [
+       "wp:Reproduction/p3/s6",
+       "wp:Reproduction/p3/s10"
+      ]
+     }
+    },
+    {
+     "card": {
+      "id": "card-nest",
+      "card": "nest"
+     },
+     "label": "On the game card, the nest is:"
+    }
+   ]
+  },
+  {
+   "part": "behaviour",
+   "tiles": [
+    {
+     "line": {
+      "id": "beh1",
+      "say": "Its main way of hunting saves energy: it sits on a perch and waits until prey comes near.",
+      "on": [
+       "wp:Feeding/p1/s4",
+       "wp:lead/p2/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "beh2",
+      "say": "It hunts by “kiting” too: it hovers on fast-beating wings and scans the ground.",
+      "on": [
+       "wp:Feeding/p1/s6"
+      ]
+     },
+     "more": {
+      "id": "beh2b",
+      "say": "A 1903 book calls it the bird’s characteristic habit to “hover or poise in the air over some object which seems to promise a meal, and then pounce down upon the prey”.",
+      "on": [
+       "food1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "beh3",
+      "say": "Before it strikes, it typically bobs its head and its tail. Then it flies straight at the prey and seizes it with its talons.",
+      "on": [
+       "wp:Feeding/p2/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "voice1",
+      "say": "It has three basic calls. One is the “whine”, one the “chitter”, and one the “klee”, also written “killy”: upset or excited, it usually gives that one as a fast row of notes.",
+      "on": [
+       "wp:Vocalizations/p1/s1",
+       "wp:Vocalizations/p1/s2"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "range",
+   "map": {
+    "fills": []
+   },
+   "which": {
+    "id": "which",
+    "say": "Every place is filled for a sentence of Wikipedia’s, and filled whole. The United States is filled whole but for Alaska and Hawaii, though its sentence names only the north; Alaska is filled for a sentence of its own. The book’s “Temperate N. Am.” is not drawn.",
+    "on": [
+     "wp:Ecology_and_behavior/p2/s1",
+     "wp:Ecology_and_behavior/p1/s5",
+     "range1"
+    ]
+   },
+   "map_wikipedia": [
+    {
+     "area": "CAN",
+     "kind": "lives",
+     "rule": "named",
+     "word": {
+      "id": "mapw6",
+      "wpw": "wp:Ecology_and_behavior/p2/s1",
+      "from": "Canada"
+     }
+    },
+    {
+     "area": "su-USB",
+     "kind": "lives",
+     "rule": "part",
+     "word": {
+      "id": "mapw7",
+      "wpw": "wp:Ecology_and_behavior/p2/s1",
+      "from": "northern United States"
+     }
+    },
+    {
+     "area": "su-USK",
+     "kind": "lives",
+     "rule": "end",
+     "word": {
+      "id": "mapw1",
+      "wpw": "wp:Ecology_and_behavior/p1/s5",
+      "from": "Alaska"
+     }
+    },
+    {
+     "area": "MEX",
+     "kind": "lives",
+     "rule": "named",
+     "word": {
+      "id": "mapw2",
+      "wpw": "wp:Ecology_and_behavior/p2/s1",
+      "from": "Mexico"
+     }
+    },
+    {
+     "area": "sub-caribbean",
+     "kind": "lives",
+     "rule": "named",
+     "word": {
+      "id": "mapw3",
+      "wpw": "wp:lead/p3/s1",
+      "from": "the Caribbean"
+     }
+    },
+    {
+     "area": "sub-central-america",
+     "kind": "lives",
+     "rule": "part",
+     "word": {
+      "id": "mapw4",
+      "wpw": "wp:Ecology_and_behavior/p1/s4",
+      "from": "the tropics of Central America"
+     }
+    },
+    {
+     "area": "con-south-america",
+     "kind": "lives",
+     "rule": "named",
+     "word": {
+      "id": "mapw5",
+      "wpw": "wp:lead/p3/s2",
+      "from": "South America"
+     }
+    }
+   ],
+   "map_note": {
+    "text": "The map is filled for sentences of Wikipedia’s alone. A 1903 book says only “Temperate N. Am.”: a part of a continent, which is not drawn. North America is filled in the parts that sentences name, not as a whole. Each of those lands is filled whole: the United States (without Alaska and Hawaii) though its sentence names the north, Central America though its sentence names the tropics there. The Arctic edge and the Amazon’s densest rainforest, which the first line below leaves out, lie inside the fills.",
+    "of": [
+     "mapw6",
+     "mapw7",
+     "mapw1",
+     "mapw2",
+     "mapw3",
+     "mapw4",
+     "mapw5",
+     "rng1"
+    ]
+   },
+   "tiles": [
+    {
+     "line": {
+      "id": "rng1",
+      "say": "It is found over nearly all of North and South America, from Alaska and northern Canada to Tierra del Fuego at South America’s southern tip. It is missing from North America’s Arctic edge and from the Amazon’s densest rainforest.",
+      "on": [
+       "wp:lead/p1/s4",
+       "wp:Ecology_and_behavior/p1/s5"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "rng2",
+      "say": "Most of the birds that breed in Canada or in the north of the United States fly south for the winter. Some join the smaller kestrels that live in Mexico all year; sometimes they get as far as the Caribbean and Central America.",
+      "on": [
+       "wp:lead/p3/s3",
+       "wp:Ecology_and_behavior/p2/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "rng3",
+      "say": "A 1903 book gives its home as “Temperate N. Am.”",
+      "on": [
+       "range1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "conservation",
+   "tiles": [
+    {
+     "status": {
+      "id": "status",
+      "wd": "P141"
+     },
+     "also": {
+      "id": "status-wp",
+      "say": "Least concern as well. It speaks of an IUCN assessment of 2025, by which the world holds an estimated 9.2 million grown kestrels.",
+      "on": [
+       "wp:Status_and_conservation/p2/s3",
+       "wp:Status_and_conservation/p1/s8"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "con1",
+      "say": "It is likely the most numerous falcon of North America, though its numbers are hard to count.",
+      "on": [
+       "wp:Status_and_conservation/p1/s1"
+      ]
+     },
+     "more": {
+      "id": "con1b",
+      "say": "A 1903 book called it “very abundant”.",
+      "on": [
+       "range1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "con2",
+      "say": "In the 1700s and 1800s it became more numerous, probably because forests were cut down for farming: the pastures that followed suited it perfectly.",
+      "on": [
+       "wp:Status_and_conservation/p1/s6",
+       "wp:Status_and_conservation/p1/s7"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "con3",
+      "say": "Counts of breeding birds point to a long, slow but steady fall in North America’s breeding population. In New England and on California’s coast, among other regions, the fall is faster.",
+      "on": [
+       "wp:Status_and_conservation/p1/s2"
+      ]
+     },
+     "more": {
+      "id": "con3b",
+      "say": "The subspecies of the south-eastern United States has fallen by 82% since 1940: longleaf pines were cleared for fields, and places to nest went with them.",
+      "on": [
+       "wp:Status_and_conservation/p2/s1",
+       "wp:Status_and_conservation/p2/s2"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "fun",
+   "facts": [
+    {
+     "head": {
+      "id": "ff1",
+      "say": "It has two black spots on each side of its nape. What they are for is debated. The idea most widely accepted calls them “false eyes”: a help against possible attackers.",
+      "on": [
+       "wp:Description/p3/s12",
+       "wp:Description/p3/s13"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff2",
+      "say": "DNA shows that by descent it is not really a kestrel: its genes put it nearer to all the other falcons. Its name has stayed as it was.",
+      "on": [
+       "wp:Taxonomy/p2/s1",
+       "wp:Taxonomy/p2/s2"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff3",
+      "say": "Falconers often fly it, beginners above all. Trained and kept at the right weight, it can hunt birds the size of sparrows and starlings, and now and then catches one up to about twice its own weight.",
+      "on": [
+       "wp:lead/p4/s1",
+       "wp:lead/p4/s2"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "names",
+   "tiles": [
+    {
+     "line": {
+      "id": "nam1",
+      "say": "Until 1983 people mostly called it the “sparrow hawk”, because it had been wrongly linked with the Eurasian sparrowhawk. That year the American Ornithologists’ Union brought out its checklist’s sixth edition, which officially renamed the bird American Kestrel.",
+      "on": [
+       "wp:Etymology/p2/s1",
+       "wp:Etymology/p2/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam2",
+      "say": "A 1903 book heads its account with four names: American Kestrel, Windhover, Rusty-crowned Falcon and Sparrow Hawk.",
+      "on": [
+       "H:s"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam3",
+      "say": "People also call it the grasshopper hawk, for what it eats, and the killy hawk, for its call.",
+      "on": [
+       "wp:Etymology/p2/s3"
+      ]
+     }
+    }
+   ]
+  }
+ ],
+ "status_read": [],
+ "candidates": [
+  {
+   "say": "About 17 subspecies are told apart, mostly by feathers, size and voice.",
+   "on": [
+    "wp:Subspecies/p1/s1"
+   ],
+   "why": "a count for a specialist; the lead tells how much the sizes differ"
+  },
+  {
+   "say": "A large northern female can be double a small southern male in size, or about that.",
+   "on": [
+    "wp:Description/p1/s5"
+   ],
+   "why": "the two-to-one range stands in the lead already"
+  },
+  {
+   "say": "Flight muscles: about 12% of the kestrel’s weight and no more, against about 20% in a Peregrine, one of the strongest fliers.",
+   "on": [
+    "wp:Description/p2/s2"
+   ],
+   "why": "a good ruler of two shares, but a fine point of anatomy; the page was over its length"
+  },
+  {
+   "say": "Wild birds live less than five years; the oldest ringed wild bird was past eleven and a half, and birds in captivity can reach 14 to 17 years.",
+   "on": [
+    "wp:Ecology_and_behavior/p3/s1",
+    "wp:Ecology_and_behavior/p3/s2"
+   ],
+   "why": "a record by itself; another sentence gives the wild life as about three to five years, and the page was over its length"
+  },
+  {
+   "say": "Now and then one strays to Western Europe; strays are on record from the Azores, Malta, Denmark and the UK.",
+   "on": [
+    "wp:lead/p3/s4",
+    "wp:Ecology_and_behavior/p1/s7"
+   ],
+   "why": "stray birds, which a map does not show; the range has its two lines"
+  },
+  {
+   "say": "Wikidata gives a wingspan of 0.58 metre and names a paper on the allometry of wings.",
+   "on": [
+    "wd:P2050"
+   ],
+   "why": "it lies inside Wikipedia’s 51–61 cm and adds nothing a child would repeat; the page was over its length"
+  },
+  {
+   "say": "A 1903 book measures either sex: length 10.00–11.00, extent 20.00–23.00.",
+   "on": [
+    "size3"
+   ],
+   "why": "the passage names no unit, so the figures cannot stand as measures that a child can read"
+  },
+  {
+   "say": "A 1903 book finds the sexes unlike in colour but of nearly the same size, against the rule in the family.",
+   "on": [
+    "look1"
+   ],
+   "why": "Wikipedia has the female larger by about a tenth or more; the line on the sexes tells it, and the difference is kept in the doubts"
+  },
+  {
+   "say": "A 1903 book has the eggs nearly round, usually buffy or pale yellowish-brown, blotched all over with dark brown.",
+   "on": [
+    "nest5"
+   ],
+   "why": "the page was over its length; Wikipedia’s line on the eggs stands, and the difference in the ground colour is kept in the doubts"
+  },
+  {
+   "say": "A 1903 book has the eggs laid from March to June in different places, and found fresh even in July and August.",
+   "on": [
+    "nest9"
+   ],
+   "why": "months of an old book with no sentence of the article beside them; the page was over its length"
+  },
+  {
+   "say": "It sometimes nests in holes of large woodpeckers or in old nests of other birds; a 1903 book adds a hole in a cut bank, and very rarely another bird’s open nest.",
+   "on": [
+    "wp:Reproduction/p2/s3",
+    "nest8"
+   ],
+   "why": "the line on the nest names the usual holes; the rare ones would make it long"
+  },
+  {
+   "say": "Pairs often stay together for good and usually come back to an old nesting place.",
+   "on": [
+    "wp:Reproduction/p1/s3",
+    "wp:Reproduction/p1/s4"
+   ],
+   "why": "true of many birds of prey; the page was over its length"
+  },
+  {
+   "say": "Linnaeus described it in 1758 under the name it still has; a 1903 book explains sparverius as “a sparrower”.",
+   "on": [
+    "wp:Taxonomy/p1/s1",
+    "H:s"
+   ],
+   "why": "a date of naming for a grown reader; the old name “sparrow hawk” tells the story better"
+  },
+  {
+   "say": "One estimate gives North America 1.2 million pairs, with as many again farther south; another counts 236,000 birds there in winter.",
+   "on": [
+    "wp:Status_and_conservation/p1/s4",
+    "wp:Status_and_conservation/p1/s5"
+   ],
+   "why": "two estimates that do not agree; the world figure of the 2025 assessment stands beside the status"
+  },
+  {
+   "say": "Since 2012 a partnership started by the Peregrine Fund gathers what watchers of kestrel nest boxes record.",
+   "on": [
+    "wp:Status_and_conservation/p3/s1",
+    "wp:Status_and_conservation/p3/s2"
+   ],
+   "why": "the name of a programme, for a grown reader"
+  },
+  {
+   "say": "In Florida it may be eaten by pythons, boas and anacondas that people brought in.",
+   "on": [
+    "wp:Ecology_and_behavior/p4/s1"
+   ],
+   "why": "a “may” about one state and a long list of snakes"
+  },
+  {
+   "say": "It commonly takes birds as large as itself, and its lean build lets it get by on less food a day.",
+   "on": [
+    "wp:Description/p2/s6"
+   ],
+   "why": "the fun fact on falconry tells the like"
+  },
+  {
+   "say": "Nestlings can call much like grown birds when 16 days old.",
+   "on": [
+    "wp:Vocalizations/p1/s6"
+   ],
+   "why": "the line on the three calls is enough for the voice"
+  },
+  {
+   "say": "It is often seen beside roads and fields, perched on a tree, a fence post or a power line.",
+   "on": [
+    "wp:Feeding/p1/s5"
+   ],
+   "why": "the line on hunting from a perch tells it; the page was over its length"
+  },
+  {
+   "say": "The article’s long passages on flame retardants, PCBs and pesticides tested on kestrels.",
+   "on": [
+    "wp:Environmental_contaminants/p1/s1"
+   ],
+   "why": "laboratory studies for a grown reader; the page keeps to the bird in the wild"
+  },
+  {
+   "say": "It hunts small prey of the ground as the true kestrels do, and growing fit for that life has left it looking and hunting like them.",
+   "on": [
+    "wp:Taxonomy/p2/s3"
+   ],
+   "why": "the reason behind the fun fact on its DNA: true to the article, but hard for a child; the page was near its length"
+  },
+  {
+   "say": "Kestrels that breed farther south than about 35° north usually stay all year.",
+   "on": [
+    "wp:Ecology_and_behavior/p2/s2"
+   ],
+   "why": "a line of latitude means little to a child; the line on the winter journey has the kestrels that stay in Mexico all year"
+  }
+ ],
+ "not_found": [],
+ "doubts": [
+  "The sexes: Wikipedia has the female larger, typically by about 10% to 15% within a subspecies; the 1903 book says the sexes are of nearly the same size and gives one set of measures for either sex. The page shows Wikipedia’s figures; the book’s remark is among the candidates.",
+  "The eggs’ colour: Wikipedia has them white to cream with brown or gray splotches; the 1903 book has the ground usually buffy or pale yellowish-brown, blotched with dark brown. The line on the eggs is Wikipedia’s; the book’s words are among the candidates.",
+  "The clutch: Wikipedia and the 1903 book agree (three to seven, mostly four or five); the book’s words stand right under the figure.",
+  "The 1903 book’s measures (length 10.00–11.00, extent 20.00–23.00) are printed without a unit in the passage. They are not shown: a figure without its unit is no measure, and the passage does not carry a word for it.",
+  "The weights: the sentence says “typically” once, before the male’s figure, and means the female’s too; the male’s figure carries the hedge, and the female’s row has it in its name.",
+  "Wikidata’s wingspan (0.58 metre) and the card’s 56 cm lie inside Wikipedia’s 51–61 cm; only Wikipedia’s span is shown.",
+  "S3: Wikidata’s status is of the Red List’s edition 2021.3. The article gives the same status in one sentence without a year, and in another names an IUCN assessment of 2025 with a world figure; both sentences stand beside the status as what the article says.",
+  "The map, the book: its whole range is “Temperate N. Am., very abundant”. By the ruling of 7 Dec 2026 on these very words the map first filled Canada and the main part of the United States for them. The second reader of round 601 would not have either place (the words name neither land, and “Temperate” sets the Arctic part of Canada apart), so by this half’s own way for that case (the builder’s; not a ruling of the owner’s) the book’s words were taken out of the map, as a part of a continent for which the map’s set has no area (they stand as the last line of the Range part, since the checker allows no list of places not drawn on a map that no book fills), and both lands are filled from a sentence of the article.",
+  "The map, the sentences (S1): Canada and the United States are filled for the sentence on the kestrels that leave them for the winter (it names the north of the United States; the land is filled whole but for Alaska and Hawaii, clause “part”); Alaska as an end of the range that joins Canada; Mexico for the same sentence’s resident kestrels (its “sometimes” is said of the Caribbean and Central America, not of Mexico); the Caribbean for the sentence on the breeding range; South America for the sentence that has it widely spread there. Every place is listed under “Lives”, also where its sentence speaks of breeding: a legend with “Breeds” for some lands alone would read as if the bird did not breed in the others.",
+  "Central America: it was first filled for the sentence that calls the bird a local breeder there. The second reader of round 601 took “local” for a possible hedge; the place now rests on the sentence that has the bird living in the tropics there (clause “part”). The map’s area of that name takes in Mexico, which is filled for its own sentence too. North America and the Americas as wholes are not filled: sentences name parts of the continent that the map’s set has (Canada, the United States, Alaska, Mexico, the Caribbean, Central America), so by the guide’s rule on parts it is filled in those parts and not whole, and the line under the map says so; the article itself leaves out the Arctic edge.",
+  "Windhover: the 1903 book’s heading gives it among this bird’s names, while its passage on hovering says the name belongs to the corresponding species of Europe. The line on names gives the heading’s four names as the heading has them.",
+  "The food pictures: an insect that could be a grasshopper under “grasshoppers” and a small rodent under “mice” are two new pairs, not yet held against their words by a reader of pictures.",
+  "The two spots: the article puts a pair on either side of the nape and calls their purpose debated; the fun fact keeps both the debate and the most accepted idea."
+ ]
+}

@@ -1,0 +1,62 @@
+{
+ "bird": "Sporophila corvina",
+ "fills": [
+  {
+   "area": "BLZ",
+   "kind": "breeds",
+   "words": "Central America",
+   "fact": "mapw1",
+   "source": "wikipedia"
+  },
+  {
+   "area": "GTM",
+   "kind": "breeds",
+   "words": "Central America",
+   "fact": "mapw1",
+   "source": "wikipedia"
+  },
+  {
+   "area": "HND",
+   "kind": "breeds",
+   "words": "Central America",
+   "fact": "mapw1",
+   "source": "wikipedia"
+  },
+  {
+   "area": "SLV",
+   "kind": "breeds",
+   "words": "Central America",
+   "fact": "mapw1",
+   "source": "wikipedia"
+  },
+  {
+   "area": "NIC",
+   "kind": "breeds",
+   "words": "Central America",
+   "fact": "mapw1",
+   "source": "wikipedia"
+  },
+  {
+   "area": "CRI",
+   "kind": "breeds",
+   "words": "Central America",
+   "fact": "mapw1",
+   "source": "wikipedia"
+  },
+  {
+   "area": "PAN",
+   "kind": "breeds",
+   "words": "Central America",
+   "fact": "mapw1",
+   "source": "wikipedia"
+  },
+  {
+   "area": "MEX",
+   "kind": "breeds",
+   "words": "southern Mexico",
+   "fact": "mapw2",
+   "source": "wikipedia"
+  }
+ ],
+ "not_drawn": []
+}

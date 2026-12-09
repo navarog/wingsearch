@@ -1,0 +1,69 @@
+{
+ "bird": "Colibri coruscans",
+ "fills": [
+  {
+   "area": "VEN",
+   "kind": "lives",
+   "words": "Venezuela",
+   "fact": "mapw1",
+   "source": "wikipedia"
+  },
+  {
+   "area": "COL",
+   "kind": "lives",
+   "words": "Colombia",
+   "fact": "mapw2",
+   "source": "wikipedia"
+  },
+  {
+   "area": "ECU",
+   "kind": "lives",
+   "words": "Ecuador",
+   "fact": "mapw3",
+   "source": "wikipedia"
+  },
+  {
+   "area": "PER",
+   "kind": "lives",
+   "words": "Peru",
+   "fact": "mapw4",
+   "source": "wikipedia"
+  },
+  {
+   "area": "BOL",
+   "kind": "lives",
+   "words": "Bolivia",
+   "fact": "mapw5",
+   "source": "wikipedia"
+  },
+  {
+   "area": "CHL",
+   "kind": "lives",
+   "words": "Chile",
+   "fact": "mapw6",
+   "source": "wikipedia"
+  },
+  {
+   "area": "ARG",
+   "kind": "lives",
+   "words": "Argentina",
+   "fact": "mapw7",
+   "source": "wikipedia"
+  },
+  {
+   "area": "GUY",
+   "kind": "lives",
+   "words": "Guyana",
+   "fact": "mapw8",
+   "source": "wikipedia"
+  },
+  {
+   "area": "BR-RR",
+   "kind": "lives",
+   "words": "Roraima",
+   "fact": "mapw9",
+   "source": "wikipedia"
+  }
+ ],
+ "not_drawn": []
+}

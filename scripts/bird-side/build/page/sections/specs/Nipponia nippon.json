@@ -1,0 +1,736 @@
+{
+ "bird": "Nipponia nippon",
+ "slug": "crested-ibis",
+ "name": "Crested Ibis",
+ "sources": {
+  "wikipedia": "Crested_ibis",
+  "wikidata": "Q493173"
+ },
+ "why": [
+  "Most of the article tells one story: a bird once widespread was left in a single place, was believed gone, was found again in 1981 and has since been brought back to Japan and South Korea. So the lead is the return, and Conservation carries its dates and counts.",
+  "The bird has no book and no picture: the page rests on the article, on the item’s status and clutch, and on the card’s nest. Its map is filled only for sentences that name a land of the map’s set as a home of today, each with its clause; the lands of the past stand in a line and are not filled."
+ ],
+ "parts": [
+  {
+   "part": "lead",
+   "title": "The ibis that came back",
+   "tiles": [
+    {
+     "line": {
+      "id": "lead1",
+      "say": "Once this ibis lived widely in Japan, on the Korean Peninsula and in eastern China. Late in the twentieth century, wild birds were left in one place only: Yangxian, in China’s Shaanxi Province.",
+      "on": [
+       "wp:lead/p2/s1"
+      ]
+     },
+     "big": true
+    },
+    {
+     "line": {
+      "id": "lead2",
+      "say": "People thought it had died out in China too. Then, in 1981, it was found again.",
+      "on": [
+       "wp:Conservation/p1/s2"
+      ]
+     },
+     "more": {
+      "id": "lead2b",
+      "say": "Japan lost its last wild one in October 2003.",
+      "on": [
+       "wp:Conservation/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "lead3",
+      "say": "Since then, programmes to bring it back have built up new populations in Japan and in South Korea.",
+      "on": [
+       "wp:lead/p2/s2"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "size",
+   "title": "Size and look",
+   "tiles": [
+    {
+     "figs": [
+      {
+       "kicker": "How long",
+       "stat": {
+        "id": "len",
+        "fig": "55–78.5",
+        "unit": "cm",
+        "as": "55–78.5 cm",
+        "on": [
+         "wp:Description/p1/s1"
+        ]
+       },
+       "whose": "Medium-sized to large, as ibises go."
+      }
+     ]
+    },
+    {
+     "line": {
+      "id": "look1",
+      "say": "Its face is bare and red, and a thick crest of plumes grows at the back of its neck.",
+      "on": [
+       "wp:Description/p1/s1"
+      ]
+     },
+     "more": {
+      "id": "look2",
+      "say": "Its long bill curves strongly downward; it is black, and red at the tip. Its feet and legs are red as well.",
+      "on": [
+       "wp:Description/p1/s4"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "look3",
+      "say": "Its look changes with the seasons. A winter bird is mostly white, and its wings and tail are tinted salmon-pink.",
+      "on": [
+       "wp:Description/p1/s2"
+      ]
+     },
+     "more": {
+      "id": "look3b",
+      "say": "A summer bird is pale grey on its upper side and breast, with a shawl of darker grey over the back; underneath it is white, tinged salmon-pink.",
+      "on": [
+       "wp:Description/p1/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "look4",
+      "say": "Seen flying from above, its tail and wings are white. From below, a strong pink flush shows on the flight feathers of both.",
+      "on": [
+       "wp:Description/p1/s3"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "habitat",
+   "tiles": [
+    {
+     "line": {
+      "id": "hab1",
+      "say": "Its home is forest on temperate mountains, and hilly country.",
+      "on": [
+       "wp:Habitat/p1/s1"
+      ]
+     },
+     "more": {
+      "id": "hab1b",
+      "say": "It is often busy near mountain streams, ponds and marshes, river banks and rice paddies.",
+      "on": [
+       "wp:Habitat/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "hab2",
+      "say": "It is a bird of the daytime: it spends the day looking for food in wetlands, and roosts in tall trees at night.",
+      "on": [
+       "wp:Behavior/p1/s4"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "food",
+   "tiles": [
+    {
+     "line": {
+      "id": "food1",
+      "say": "Its diet is usually made up of small animals: small fish, snails, earthworms, crickets and beetles among them.",
+      "on": [
+       "wp:Diet/p1/s1"
+      ]
+     }
+    },
+    {
+     "tiles": [
+      {
+       "icon": "lorc/frog",
+       "word": {
+        "id": "eat1",
+        "wpw": "wp:Diet/p1/s1",
+        "from": "frogs"
+       }
+      },
+      {
+       "icon": "lorc/crab",
+       "word": {
+        "id": "eat2",
+        "wpw": "wp:Diet/p1/s1",
+        "from": "crabs"
+       }
+      },
+      {
+       "icon": "delapouite/shrimp",
+       "word": {
+        "id": "eat3",
+        "wpw": "wp:Diet/p1/s1",
+        "from": "shrimp"
+       }
+      }
+     ]
+    },
+    {
+     "line": {
+      "id": "food2",
+      "say": "Rice paddies and shallow water close to the edge are where it usually feeds. It has also been seen feeding on land and in muddy places.",
+      "on": [
+       "wp:Diet/p1/s3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "food3",
+      "say": "In mud or shallow water it mainly feels for food: it pokes its long, curved bill into the water and soil again and again.",
+      "on": [
+       "wp:Diet/p1/s6"
+      ]
+     },
+     "more": {
+      "id": "food3b",
+      "say": "On land it often walks slowly and quietly and scans the ground ahead. When it finds food, it pecks at it at once.",
+      "on": [
+       "wp:Diet/p1/s4",
+       "wp:Diet/p1/s5"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "nesting",
+   "tiles": [
+    {
+     "figs": [
+      {
+       "kicker": "Eggs in a clutch",
+       "stat": {
+        "id": "clutch",
+        "fig": "2–5",
+        "unit": "eggs",
+        "as": "2–5 eggs",
+        "on": [
+         "wp:Breeding/p1/s4"
+        ]
+       },
+       "whose": "Three is the usual number.",
+       "also": {
+        "label": "Wikidata has:",
+        "stat": {
+         "id": "clutch-wd",
+         "wd": "P7725"
+        }
+       }
+      },
+      {
+       "kicker": "Days the eggs are sat on",
+       "stat": {
+        "id": "incub",
+        "fig": "28–30",
+        "unit": "days",
+        "as": "28–30 days",
+        "on": [
+         "wp:Breeding/p1/s6"
+        ]
+       }
+      }
+     ]
+    },
+    {
+     "line": {
+      "id": "nest1",
+      "say": "It breeds from March to May. The nest is built on branches of a tall tree near water, in mountain forest with very little disturbance: a pine, a poplar, a chestnut or a tree of another kind.",
+      "on": [
+       "wp:Breeding/p1/s1",
+       "wp:Breeding/p1/s2"
+      ]
+     },
+     "more": {
+      "id": "nest1b",
+      "say": "It is a rather rough and simple nest. Most of it is dead branches; its lining is moss, stems and the soft leaves of grass.",
+      "on": [
+       "wp:Breeding/p1/s3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "eggs1",
+      "say": "Its eggs are bluish-grey and spotted with brown; their shape is oval.",
+      "on": [
+       "wp:Breeding/p1/s5"
+      ]
+     },
+     "more": {
+      "id": "eggs1b",
+      "say": "Both parents take part in sitting on them. That begins in April.",
+      "on": [
+       "wp:Breeding/p1/s6"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "young1",
+      "say": "Once the chicks hatch, father and mother both feed them. The chicks then grow able to fly and to go from the nest.",
+      "on": [
+       "wp:Breeding/p1/s8"
+      ]
+     }
+    },
+    {
+     "card": {
+      "id": "card-nest",
+      "card": "nest"
+     },
+     "label": "On the game card, the nest is:"
+    }
+   ]
+  },
+  {
+   "part": "behaviour",
+   "tiles": [
+    {
+     "line": {
+      "id": "beh1",
+      "say": "It generally keeps to itself and is quiet. It calls mainly when it takes off, and rarely at other times.",
+      "on": [
+       "wp:Behavior/p1/s1"
+      ]
+     },
+     "more": {
+      "id": "beh1b",
+      "say": "It is most often seen alone, in a pair or in a small group, and seldom joins birds of other kinds.",
+      "on": [
+       "wp:Behavior/p1/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "beh2",
+      "say": "It moves slowly and deliberately. Its wingbeats in flight are steady; the head and neck reach forward, and the legs stretch backward without sticking out past the tail.",
+      "on": [
+       "wp:Behavior/p1/s3"
+      ]
+     }
+    },
+    {
+     "ruler": {
+      "rows": [
+       {
+        "label": "Old enough to breed",
+        "stat": {
+         "id": "mature",
+         "fig": "3",
+         "unit": "years",
+         "as": "around 3 years",
+         "on": [
+          "wp:Breeding/p1/s10"
+         ],
+         "q": "about"
+        }
+       },
+       {
+        "label": "A life in captivity can last",
+        "other": true,
+        "stat": {
+         "id": "oldest",
+         "fig": "17",
+         "unit": "years",
+         "as": "over 17 years",
+         "on": [
+          "wp:Breeding/p1/s10"
+         ],
+         "q": "over"
+        }
+       }
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "range",
+   "map_wikipedia": [
+    {
+     "area": "CN-SN",
+     "kind": "lives",
+     "rule": "part",
+     "word": {
+      "id": "mapw1",
+      "wpw": "wp:Distribution/p1/s3",
+      "from": "Shaanxi"
+     }
+    },
+    {
+     "area": "KOR",
+     "kind": "lives",
+     "rule": "named",
+     "word": {
+      "id": "mapw2",
+      "wpw": "wp:lead/p2/s2",
+      "from": "South Korea"
+     }
+    },
+    {
+     "area": "JPN",
+     "kind": "lives",
+     "rule": "part",
+     "word": {
+      "id": "mapw3",
+      "wpw": "wp:lead/p2/s2",
+      "from": "Japan"
+     }
+    }
+   ],
+   "which": {
+    "id": "which",
+    "say": "Shaanxi and Japan are each filled whole, though their sentences name less: one county of Shaanxi, and in Japan an island and a peninsula.",
+    "on": [
+     "wp:Distribution/p1/s3",
+     "wp:lead/p2/s2"
+    ]
+   },
+   "map_note": {
+    "text": "Filled only for sentences of Wikipedia’s on where the bird lives today. In Shaanxi the birds are in Yangxian County; in Japan, on the Noto Peninsula and Sado Island. The rest of China, North Korea, Taiwan and the Russian Far East, lands of the past in the last line below, are left unfilled.",
+    "of": [
+     "mapw1",
+     "mapw2",
+     "mapw3",
+     "rng1",
+     "rng2",
+     "rng3"
+    ]
+   },
+   "tiles": [
+    {
+     "line": {
+      "id": "rng1",
+      "say": "The wild birds of China are found in Yangxian County, in Shaanxi Province. They do not migrate; once breeding is over they wander about locally.",
+      "on": [
+       "wp:Distribution/p1/s3",
+       "wp:Migration/p1/s4"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "rng2",
+      "say": "Programmes to bring the bird back have founded populations in Japan, on the Noto Peninsula and Sado Island, and in South Korea.",
+      "on": [
+       "wp:lead/p2/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "rng3",
+      "say": "In the past it lived widely in China, and it also nested in Japan and the Russian Far East. To Taiwan and the Korean Peninsula it came as a visitor that did not breed there.",
+      "on": [
+       "wp:Distribution/p1/s1",
+       "wp:Distribution/p1/s2"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "conservation",
+   "tiles": [
+    {
+     "status": {
+      "id": "status",
+      "wd": "P141"
+     },
+     "also": {
+      "id": "status-wp",
+      "say": "China’s State Protection List has the bird on it, and the conservation treaty CITES names it in its Appendix I.",
+      "on": [
+       "wp:Conservation/p1/s4",
+       "wp:Conservation/p2/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "con1",
+      "say": "During the 1980s the species came to the edge of dying out. Among the causes were too much hunting, pesticides, the ongoing loss of habitat, hunger in winter and persecution.",
+      "on": [
+       "wp:Conservation/p2/s1"
+      ]
+     },
+     "more": {
+      "id": "con2",
+      "say": "China and Japan have set up large programmes that breed the bird in captivity, to save the species.",
+      "on": [
+       "wp:Conservation/p1/s3"
+      ]
+     }
+    },
+    {
+     "figs": [
+      {
+       "kicker": "Set free on Sado, September 2008",
+       "stat": {
+        "id": "freed",
+        "fig": "10",
+        "unit": "birds",
+        "as": "10 of the birds",
+        "on": [
+         "wp:Japan/p1/s1"
+        ]
+       }
+      },
+      {
+       "kicker": "Bred so far at the Changnyeong centre",
+       "stat": {
+        "id": "bred",
+        "fig": "360",
+        "unit": "birds",
+        "as": "more than 360 crested ibises",
+        "on": [
+         "wp:South_Korea/p1/s3"
+        ],
+        "q": "over"
+       }
+      }
+     ]
+    },
+    {
+     "line": {
+      "id": "con3",
+      "say": "That release of 2008 was the bird’s first return to the wild in Japan since 1981.",
+      "on": [
+       "wp:Japan/p1/s1",
+       "wp:Japan/p1/s2"
+      ]
+     },
+     "more": {
+      "id": "con3b",
+      "say": "In June 2022 nearly five hundred of them were back on Sado. Tourists now come to see the birds there.",
+      "on": [
+       "wp:Japan/p3/s1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "fun",
+   "facts": [
+    {
+     "head": {
+      "id": "ff1",
+      "say": "At a summit between South Korea and China in 2008, Hu Jintao brought a pair of these birds as a present; in 2013 Xi Jinping gave another pair. South Korea then set out to restore the species.",
+      "on": [
+       "wp:South_Korea/p1/s2"
+      ]
+     },
+     "more": {
+      "id": "ff1b",
+      "say": "In 2021 came the first record of set-free ibises breeding in South Korea.",
+      "on": [
+       "wp:South_Korea/p2/s1"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff2",
+      "say": "Three chicks came out of their eggs on Sado Island, as was confirmed in April 2012. No chick had hatched wild in Japan for 36 years before them.",
+      "on": [
+       "wp:Japan/p2/s1"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff3",
+      "say": "As far back as 1872, the London Zoo kept some of these birds; it had them until 1873.",
+      "on": [
+       "wp:Conservation/p3/s1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "names",
+   "tiles": [
+    {
+     "line": {
+      "id": "nam1",
+      "say": "Other names people use for it are toki, Asian crested ibis and Japanese crested ibis.",
+      "on": [
+       "wp:lead/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam2",
+      "say": "It belongs to the ibis family, Threskiornithidae, and is the only species of its genus, Nipponia.",
+      "on": [
+       "wp:lead/p1/s1",
+       "wp:lead/p1/s2"
+      ]
+     }
+    }
+   ]
+  }
+ ],
+ "candidates": [
+  {
+   "say": "A young bird’s cheeks are downy; elsewhere its face is bare, of an orange-yellow colour.",
+   "on": [
+    "wp:Description/p1/s5"
+   ],
+   "why": "Size and look has its four tiles; the two sentences after it (a smoky tinge, pale brown legs, the colour of the eye) do not say whose look they tell"
+  },
+  {
+   "say": "Loaches, bugs and other crustaceans are on its menu too.",
+   "on": [
+    "wp:Diet/p1/s1"
+   ],
+   "why": "names a child would not know; the line of Food keeps the plain ones and the pictures three more"
+  },
+  {
+   "say": "The northern populations flew south in autumn for the winter, some staying in North Korea; those of southern China and Japan mostly stayed put.",
+   "on": [
+    "wp:Migration/p1/s1",
+    "wp:Migration/p1/s2",
+    "wp:Migration/p1/s3"
+   ],
+   "why": "the article tells this in the present tense of populations that its other sentences call gone; and the lands it names would each need a word under the map"
+  },
+  {
+   "say": "China’s old range, province by province, from Heilongjiang in the north to Hainan Island in the south.",
+   "on": [
+    "wp:Distribution/p1/s1"
+   ],
+   "why": "a long list of provinces and towns of the past; the Range says it in a few words"
+  },
+  {
+   "say": "In 2002 China had 130 colonies in all.",
+   "on": [
+    "wp:Conservation/p1/s5"
+   ],
+   "why": "the sentence does not say colonies of how many birds, or where; “colonies” is no unit a figure may carry"
+  },
+  {
+   "say": "On 31 July 2002, five chicks out of seven hatched at a centre in Shaanxi, the most on record; their parents were picked from 60 pairs raised there.",
+   "on": [
+    "wp:Conservation/p1/s7",
+    "wp:Conservation/p1/s8",
+    "wp:Conservation/p1/s9"
+   ],
+   "why": "three sentences that do not sit clearly together (five of seven what; a record of what); three fun facts are the most a page holds"
+  },
+  {
+   "say": "The Sado programme set itself the aim of 60 wild ibises by 2015.",
+   "on": [
+    "wp:Japan/p1/s1"
+   ],
+   "why": "an aim, not a count; the page shows the 10 set free and the nearly five hundred of 2022"
+  },
+  {
+   "say": "South Korea’s government has set dozens of the birds free.",
+   "on": [
+    "wp:South_Korea/p1/s4"
+   ],
+   "why": "left out for length; the centre’s count and the first breeding record stand"
+  },
+  {
+   "say": "The return to Sado has been called a success story of conservation, with diplomacy between countries and a change in farming on the island behind it.",
+   "on": [
+    "wp:Japan/p3/s2"
+   ],
+   "why": "a judgement in long words; the page shows the counts and the dates and lets them speak"
+  },
+  {
+   "say": "The last sighting on the Korean Peninsula was in 1979, close to the DMZ.",
+   "on": [
+    "wp:South_Korea/p1/s1"
+   ],
+   "why": "the sentence adds that it has been absent there ever since, which is at odds with the populations the opening tells of (see doubts)"
+  },
+  {
+   "say": "Japan and South Korea are today the only lands outside China that keep the species.",
+   "on": [
+    "wp:Conservation/p3/s2"
+   ],
+   "why": "it is not clear whether birds in zoos or birds in the wild are meant; the Range names the three lands"
+  },
+  {
+   "say": "It usually nests in tall trees that have wetlands close by.",
+   "on": [
+    "wp:Habitat/p1/s2"
+   ],
+   "why": "the line on the nest already tells of the tall tree near water"
+  },
+  {
+   "say": "In the breeding season the birds defend their territory strongly.",
+   "on": [
+    "wp:Breeding/p1/s7"
+   ],
+   "why": "left out for length: the page stood over 60 statements"
+  },
+  {
+   "say": "Once out of the nest, the young stay near it with their parents and usually go from those grounds after July.",
+   "on": [
+    "wp:Breeding/p1/s9"
+   ],
+   "why": "left out for length: the page stood over 60 statements"
+  }
+ ],
+ "not_found": [
+  {
+   "id": "nf-weight",
+   "what": "weight",
+   "none": "a weight.",
+   "looked": "Wikipedia, “Crested ibis”, the revision of 18 November 2026: no sentence gives one, and no list, table, caption or box of the article does. Wikidata, item Q493173, as it stood on 6 December 2026: no mass."
+  },
+  {
+   "id": "nf-span",
+   "what": "wingspan",
+   "none": "a wingspan.",
+   "looked": "Wikipedia, “Crested ibis”, the revision of 18 November 2026: no sentence gives one, and no list, table, caption or box of the article does. Wikidata, item Q493173, as it stood on 6 December 2026: no wingspan."
+  }
+ ],
+ "doubts": [
+  "Where it lives today: one sentence says the bird is now found in Yangxian County alone, and one that it has been absent from the Korean Peninsula since 1979; the opening and the parts on Japan and South Korea tell of populations founded there by set-free birds. The page tells Yangxian for China’s wild birds without the word only, and tells the new populations; the map fills all three lands.",
+  "Japan’s dates do not sit easily together: the last wild bird died in October 2003; the release of 2008 is called the first return to the wild since 1981; the chicks of 2012 are the first hatched wild in 36 years. Each stands on the page as its own sentence gives it.",
+  "The sentence on the chicks’ 45–50 days is not clear English: it can be read as the days of feeding after which a chick flies and leaves the nest, and a second reader (round 601) would not pass a line that read it so. The page now tells the feeding and the flying and leaves the days out.",
+  "The clutch: the article gives 2–5 eggs and names 3 as typical; Wikidata’s litter size is 3, from a study of clutch sizes. The article’s span is the figure, the usual number a small line under it, and Wikidata’s value stands beside it.",
+  "The card prints a wingspan of 140 cm; a page shows only the card’s nest, and neither the article nor the item gives a wingspan or a weight.",
+  "The status is the Red List’s of edition 2021.3, as Wikidata holds it (endangered). The article uses the same word once, in passing, with no year. Its two listings of another kind (China’s own list, the treaty CITES) stand in the status tile’s second line.",
+  "The map rests on sentences alone. Filled, each under Lives: Shaanxi (a part: its sentence names Yangxian County), South Korea (named) and Japan (a part: its sentence names an island and a peninsula that the set does not have, so by the answer of 7 Dec 2026 the land is filled whole and the line under the map says which parts). China is filled in Shaanxi only, the part the sentences name.",
+  "Not filled: every land of the past. The Russian Far East, Taiwan, North Korea, Hainan and the Chinese provinces of the old range are named by sentences that begin with was once, or tell of birds that nested or visited in the past; the map shows today’s homes only.",
+  "The food pictures: the build holds no picture of a fish, a snail or a worm; these are said in a line. The three pictures (a frog, a crab, a shrimp) stand under the article’s own words, and a reader of pictures has yet to hold them against those words for this page.",
+  "The article’s Japanese name in another script is not shown; toki stands in Latin letters as the article also writes it."
+ ],
+ "status_read": [
+  {
+   "on": "wp:Conservation/p2/s1",
+   "why": "the same status as Wikidata’s (endangered), said in passing; the decade it names is that of the losses, not of a listing"
+  }
+ ]
+}

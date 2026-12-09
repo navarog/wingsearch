@@ -1,0 +1,90 @@
+{
+ "bird": "Vanellus indicus",
+ "fills": [
+  {
+   "area": "LKA",
+   "kind": "lives",
+   "words": "one of the most well-known Waders in Ceylon",
+   "fact": "map1"
+  },
+  {
+   "area": "IND",
+   "kind": "lives",
+   "words": "In India it is, writes Dr. Jerdon, one of the best-known birds in the country",
+   "fact": "map2"
+  },
+  {
+   "area": "TUR",
+   "kind": "lives",
+   "words": "Turkey, Iran, Iraq, Afghanistan",
+   "fact": "mapw1",
+   "source": "wikipedia"
+  },
+  {
+   "area": "IRN",
+   "kind": "lives",
+   "words": "Turkey, Iran, Iraq, Afghanistan",
+   "fact": "mapw1",
+   "source": "wikipedia"
+  },
+  {
+   "area": "IRQ",
+   "kind": "lives",
+   "words": "Turkey, Iran, Iraq, Afghanistan",
+   "fact": "mapw1",
+   "source": "wikipedia"
+  },
+  {
+   "area": "AFG",
+   "kind": "lives",
+   "words": "Turkey, Iran, Iraq, Afghanistan",
+   "fact": "mapw1",
+   "source": "wikipedia"
+  },
+  {
+   "area": "PAK",
+   "kind": "lives",
+   "words": "Pakistan",
+   "fact": "mapw2",
+   "source": "wikipedia"
+  },
+  {
+   "area": "KAS",
+   "kind": "lives",
+   "words": "Kashmir/Nepal",
+   "fact": "mapw3",
+   "source": "wikipedia"
+  },
+  {
+   "area": "NPL",
+   "kind": "lives",
+   "words": "Kashmir/Nepal",
+   "fact": "mapw3",
+   "source": "wikipedia"
+  },
+  {
+   "area": "BGD",
+   "kind": "lives",
+   "words": "eastern Bangladesh",
+   "fact": "mapw4",
+   "source": "wikipedia"
+  }
+ ],
+ "not_drawn": [
+  {
+   "words": "up to Cashmir, to the west of which, in the Suliman hills",
+   "why": "an end of the range (the book says how far up the bird extends) and, west of it, a range of hills where one observer met with it",
+   "fact": "nd1"
+  },
+  {
+   "words": "on the island of Henjam",
+   "why": "an island in the Persian Gulf, of which the book says only that the bird was procured there",
+   "fact": "nd2"
+  },
+  {
+   "words": "in North-east Cachar it is only a straggler in March and April, and in Burmah it is replaced by the allied species",
+   "why": "a place where the book calls the bird only a straggler, and a land where the book says an allied species takes its place",
+   "fact": "nd3"
+  }
+ ]
+}

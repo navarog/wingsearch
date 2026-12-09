@@ -1,0 +1,865 @@
+{
+ "schema": "bird-side/1",
+ "scientific": "Columba livia",
+ "common": "Rock Pigeon",
+ "card": {
+  "id": 422,
+  "common": "Rock Pigeon",
+  "set": "asia",
+  "points": 0.0,
+  "wingspan_cm": 64,
+  "egg_limit": 4.0,
+  "nest": "platform",
+  "habitats": [
+   "grassland"
+  ],
+  "food": {
+   "invertebrate": 1,
+   "seed": 1
+  },
+  "food_or": true,
+  "food_alt": false,
+  "continents": [
+   "Europe",
+   "Asia",
+   "Africa"
+  ],
+  "fact_line": "These birds were domesticated before 3000 BC as message carriers and for food.",
+  "power": "All players lay 1 [egg]. You lay 1 additional [egg].",
+  "color": "brown",
+  "predator": false,
+  "from": "the site’s repository (github.com/navarog/wingsearch), src/assets/data/master.json at commit a9ccdc7 of its master branch (4 Dec 2026, 18:32 UTC)"
+ },
+ "names": [],
+ "headings": [
+  {
+   "id": "s",
+   "volume": "saunders1899",
+   "leaf": 759,
+   "page": "483",
+   "lines": [
+    [
+     759,
+     3
+    ],
+    [
+     759,
+     4
+    ]
+   ],
+   "parts": [
+    {
+     "leaf": 759,
+     "page": "483",
+     "text_layer": "THE ROCK-DOVE. CoLUMBA LiviA, J. F. Giiielin.",
+     "text": "THE ROCK-DOVE. Columba lívia, J. F. Gmelin.",
+     "differences": [
+      {
+       "text_layer": "CoLUMBA LiviA, J. F. Giiielin",
+       "scan": "Columba lívia, J. F. Gmelin"
+      }
+     ]
+    }
+   ],
+   "level": "species",
+   "speaks_of": "“The Rock-Dove”, Columba livia, J. F. Gmelin: the card's bird, the Rock Pigeon, under its older English name",
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n758/mode/1up",
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  }
+ ],
+ "items": [
+  {
+   "id": "range1",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 759,
+   "page": "483",
+   "lines": [
+    [
+     759,
+     5
+    ],
+    [
+     759,
+     7
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 759,
+     "page": "483",
+     "text_layer": "The Rock-Dove is, I believe, only to be found in a truly wild state in localities where caves or deep fissures exist, and such as these are few and far between in the east and south of England.",
+     "text": "The Rock-Dove is, I believe, only to be found in a truly wild state in localities where caves or deep fissures exist, and such as these are few and far between in the east and south of England.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n758/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n758/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "range7",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 759,
+   "page": "483",
+   "lines": [
+    [
+     759,
+     8
+    ],
+    [
+     759,
+     11
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 759,
+     "page": "483",
+     "text_layer": "Even in some places which appear to offer the requisite conditions - — such as the Channel Islands — this species is little known; while it is very local in Devonshire, and only a few frequent the cliffs of Cornwall.",
+     "text": "Even in some places which appear to offer the requisite conditions—such as the Channel Islands—this species is little known; while it is very local in Devonshire, and only a few frequent the cliffs of Cornwall.",
+     "differences": [
+      {
+       "text_layer": "conditions - — such as the Channel Islands — this",
+       "scan": "conditions—such as the Channel Islands—this"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n758/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n758/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "range2",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 759,
+   "page": "483",
+   "lines": [
+    [
+     759,
+     11
+    ],
+    [
+     759,
+     13
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 759,
+     "page": "483",
+     "text_layer": "It can be traced along the coast of Wales and to one spot in Cumberland, as well as to the Isle of Man, while on the eastern sea-board it is found near Flamborough Head.",
+     "text": "It can be traced along the coast of Wales and to one spot in Cumberland, as well as to the Isle of Man, while on the eastern sea-board it is found near Flamborough Head.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n758/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n758/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "nest1",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 759,
+   "page": "483",
+   "lines": [
+    [
+     759,
+     13
+    ],
+    [
+     759,
+     17
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 759,
+     "page": "483",
+     "text_layer": "Birds — • apparently wild — sometimes frequent holes in cliffs inland, as well as on the coast, but they are open to the suspicion of being partially domesticated individuals which have reverted to a wild state, or the descendants of such.",
+     "text": "Birds—apparently wild—sometimes frequent holes in cliffs inland, as well as on the coast, but they are open to the suspicion of being partially domesticated individuals which have reverted to a wild state, or the descendants of such.",
+     "differences": [
+      {
+       "text_layer": "Birds — • apparently wild — sometimes",
+       "scan": "Birds—apparently wild—sometimes"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n758/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n758/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "range3",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 759,
+   "page": "483",
+   "lines": [
+    [
+     759,
+     17
+    ],
+    [
+     759,
+     21
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 759,
+     "page": "483",
+     "text_layer": "Along the coast of Scotland, from St. Abb's Head northward, the wild Rock-Dove is widely distributed; while in the Shetlands and Orkneys, as well as in the Hebrides, and along the west side, almost every district has its \" Ua' Caloman,\" or ' doo-cave.'",
+     "text": "Along the coast of Scotland, from St. Abb’s Head northward, the wild Rock-Dove is widely distributed; while in the Shetlands and Orkneys, as well as in the Hebrides, and along the west side, almost every district has its “Ua’ Caloman,” or ‘doo-cave.’",
+     "differences": [
+      {
+       "text_layer": "\" Ua' Caloman,\"",
+       "scan": "“Ua’ Caloman,”"
+      },
+      {
+       "text_layer": "' doo-cave.'",
+       "scan": "‘doo-cave.’"
+      },
+      {
+       "text_layer": "Abb's",
+       "scan": "Abb’s"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n758/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n758/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 3 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "range4",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 759,
+   "page": "483",
+   "lines": [
+    [
+     759,
+     21
+    ],
+    [
+     759,
+     23
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 759,
+     "page": "483",
+     "text_layer": "In Ireland, especially among the rugged wavehollowed cliffs facing the Atlantic, the Rock-Dove is abundant, and there the breed is found in all its purity.",
+     "text": "In Ireland, especially among the rugged wave-hollowed cliffs facing the Atlantic, the Rock-Dove is abundant, and there the breed is found in all its purity.",
+     "differences": [
+      {
+       "text_layer": "wavehollowed",
+       "scan": "wave-hollowed"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n758/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n758/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "habitat1",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 759,
+   "page": "483",
+   "lines": [
+    [
+     759,
+     24
+    ],
+    [
+     760,
+     4
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 759,
+     "page": "483",
+     "text_layer": "In the Faeroes this species is plentiful, but in Scandinavia it is very",
+     "text": "In the Færoes this species is plentiful, but in Scandinavia it is very",
+     "differences": [
+      {
+       "text_layer": "Faeroes",
+       "scan": "Færoes"
+      }
+     ]
+    },
+    {
+     "leaf": 760,
+     "page": "484",
+     "text_layer": "local, and in the rest of Europe it is decidedly uncommon, except in mountainous regions, such as the Pyrenees and the various ranges of Spain and Italy",
+     "text": "local, and in the rest of Europe it is decidedly uncommon, except in mountainous regions, such as the Pyrenees and the various ranges of Spain and Italy",
+     "differences": [],
+     "joins": "continues"
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n758/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n758/mode/1up",
+    "https://archive.org/details/illustratedmanua00saun/page/n759/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": true
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; corrected: looked at on the page's picture, the mark after “apparent” is printed as a comma where a sentence ends (a misprint of the book's); no fix corrects the book, so the passage now ends before that clause, at “Spain and Italy”; read again after the correction: the same",
+    "second_reading_found": [
+     {
+      "same": false,
+      "differences": [
+       {
+        "words_have": "birds is apparent.",
+        "picture_has": "birds is apparent,",
+        "class": "punctuation"
+       }
+      ],
+      "note": "The mark after apparent looks like a comma (a point with a small tail below the line), not a clean full stop. A sentence ends there (wide space, then a capital I in Individuals), so a full stop would be expected; it may be a damaged or over-inked full stop, but it cannot be read as a full stop for certain. The same mark shows in the cut-out range5-1. All else agrees.",
+      "words": "local, and in the rest of Europe it is decidedly uncommon, except in mountainous regions, such as the Pyrenees and the various ranges of Spain and Italy; while even there, a considerable admixture of semi-domesticated birds is apparent.",
+      "then": "corrected: looked at on the page's picture, the mark after “apparent” is printed as a comma where a sentence ends (a misprint of the book's); no fix corrects the book, so the passage now ends before that clause, at “Spain and Italy”; read again after the correction: the same",
+      "read_again": {
+       "same": true,
+       "note": "Three printed lines, clear print. The words run from the start of the first line to 'Italy' in the third; the print goes on after 'Italy' with ' ; while even there, a considerable admixture of', which lies after the last word given and was not compared. Commas after 'local', 'uncommon' and 'regions' are as given; 'Europe', 'Pyrenees', 'Spain', 'Italy' are capitalised as given.",
+       "words": "local, and in the rest of Europe it is decidedly uncommon, except in mountainous regions, such as the Pyrenees and the various ranges of Spain and Italy"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "range5",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 760,
+   "page": "484",
+   "lines": [
+    [
+     760,
+     5
+    ],
+    [
+     760,
+     10
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 760,
+     "page": "484",
+     "text_layer": "Individuals from the Canaries and the coasts and rocky islands in the west of the Mediterranean have generally a distinct band of white on the croup, but, proceeding eastward, this has a tendency to become less pure and narrower than in northern examples, until in specimens from the Jordan valley that part is grey.",
+     "text": "Individuals from the Canaries and the coasts and rocky islands in the west of the Mediterranean have generally a distinct band of white on the croup, but, proceeding eastward, this has a tendency to become less pure and narrower than in northern examples, until in specimens from the Jordan valley that part is grey.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n759/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n759/mode/1up"
+   ],
+   "heading_note": "the line “ROCK-DOVE.” at the head of leaf 760 is the account’s own name over its page (a running head), and no other heading",
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "range6",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 760,
+   "page": "484",
+   "lines": [
+    [
+     760,
+     10
+    ],
+    [
+     760,
+     13
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 760,
+     "page": "484",
+     "text_layer": "Birds identical with our own have, however, been obtained in Baluchistan, Afghanistan, Northern India and Kashmir, but about Gilgit and eastward the representative is C. riipestris.",
+     "text": "Birds identical with our own have, however, been obtained in Baluchistan, Afghanistan, Northern India and Kashmir, but about Gilgit and eastward the representative is C. rupestris.",
+     "differences": [
+      {
+       "text_layer": "riipestris",
+       "scan": "rupestris"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n759/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n759/mode/1up"
+   ],
+   "heading_note": "the line “ROCK-DOVE.” at the head of leaf 760 is the account’s own name over its page (a running head), and no other heading",
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "nest2",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 760,
+   "page": "484",
+   "lines": [
+    [
+     760,
+     20
+    ],
+    [
+     760,
+     24
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 760,
+     "page": "484",
+     "text_layer": "In the British Islands the favourite resorts of the Rock-Dove are deep caverns, on the ledges of which a slight nest is constructed, sometimes as early as:\\Iarch: while young and even unhatched eggs have been found in September, so that at least two broods must be reared in the year.",
+     "text": "In the British Islands the favourite resorts of the Rock-Dove are deep caverns, on the ledges of which a slight nest is constructed, sometimes as early as March; while young and even unhatched eggs have been found in September, so that at least two broods must be reared in the year.",
+     "differences": [
+      {
+       "text_layer": "as:\\Iarch: while",
+       "scan": "as March; while"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n759/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n759/mode/1up"
+   ],
+   "heading_note": "the line “ROCK-DOVE.” at the head of leaf 760 is the account’s own name over its page (a running head), and no other heading",
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "nest3",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 760,
+   "page": "484",
+   "lines": [
+    [
+     760,
+     24
+    ],
+    [
+     760,
+     24
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 760,
+     "page": "484",
+     "text_layer": "The 2 white eggs measure 1-5 by 1-15 in.",
+     "text": "The 2 white eggs measure 1·5 by 1·15 in.",
+     "differences": [
+      {
+       "text_layer": "1-5 by 1-15",
+       "scan": "1·5 by 1·15"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n759/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n759/mode/1up"
+   ],
+   "heading_note": "the line “ROCK-DOVE.” at the head of leaf 760 is the account’s own name over its page (a running head), and no other heading",
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "food1",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 760,
+   "page": "484",
+   "lines": [
+    [
+     760,
+     25
+    ],
+    [
+     760,
+     28
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 760,
+     "page": "484",
+     "text_layer": "Like other members of the family, this species is partial to grain, but it makes amends by eating the roots of the couch-grass {Triticum repens), and the seeds of various troublesome weeds, as well as considerable quantities of snails.",
+     "text": "Like other members of the family, this species is partial to grain, but it makes amends by eating the roots of the couch-grass (Triticum repens), and the seeds of various troublesome weeds, as well as considerable quantities of snails.",
+     "differences": [
+      {
+       "text_layer": "{Triticum repens)",
+       "scan": "(Triticum repens)"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n759/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n759/mode/1up"
+   ],
+   "heading_note": "the line “ROCK-DOVE.” at the head of leaf 760 is the account’s own name over its page (a running head), and no other heading",
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "habits1",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 760,
+   "page": "484",
+   "lines": [
+    [
+     760,
+     28
+    ],
+    [
+     760,
+     30
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 760,
+     "page": "484",
+     "text_layer": "It drinks frequently, and both wild and tame Pigeons have been seen to settle on the water like Gulls and drink whilst floating down stream.",
+     "text": "It drinks frequently, and both wild and tame Pigeons have been seen to settle on the water like Gulls and drink whilst floating down stream.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n759/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n759/mode/1up"
+   ],
+   "heading_note": "the line “ROCK-DOVE.” at the head of leaf 760 is the account’s own name over its page (a running head), and no other heading",
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "habits3",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 760,
+   "page": "484",
+   "lines": [
+    [
+     760,
+     30
+    ],
+    [
+     760,
+     32
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 760,
+     "page": "484",
+     "text_layer": "It has a marked objection to alighting on trees— a peculiarity which is still shared by its domesticated relatives.",
+     "text": "It has a marked objection to alighting on trees—a peculiarity which is still shared by its domesticated relatives.",
+     "differences": [
+      {
+       "text_layer": "trees— a",
+       "scan": "trees—a"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n759/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n759/mode/1up"
+   ],
+   "heading_note": "the line “ROCK-DOVE.” at the head of leaf 760 is the account’s own name over its page (a running head), and no other heading",
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "habits2",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 760,
+   "page": "484",
+   "lines": [
+    [
+     760,
+     33
+    ],
+    [
+     760,
+     40
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 760,
+     "page": "484",
+     "text_layer": "In size and general hue the Rock-Dove much resembles the Stock-Dove, but the green on the neck is prolonged to the throat; the mantle is of a paler grey; two very distinct black bars cross the wing-coverts and the secondaries: the croup is white, and the black bar near the tip of the tail-feathers is much narrower than in the Stock-Dove; the upper breast is dark grey with hardly any tinge of vinous; and the axillaries and under wing-coverts are luhite a very conspicuous distinction in flight.",
+     "text": "In size and general hue the Rock-Dove much resembles the Stock-Dove, but the green on the neck is prolonged to the throat; the mantle is of a paler grey; two very distinct black bars cross the wing-coverts and the secondaries; the croup is white, and the black bar near the tip of the tail-feathers is much narrower than in the Stock-Dove; the upper breast is dark grey with hardly any tinge of vinous; and the axillaries and under wing-coverts are white—a very conspicuous distinction in flight.",
+     "differences": [
+      {
+       "text_layer": "secondaries: the",
+       "scan": "secondaries; the"
+      },
+      {
+       "text_layer": "luhite a",
+       "scan": "white—a"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n759/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n759/mode/1up"
+   ],
+   "heading_note": "the line “ROCK-DOVE.” at the head of leaf 760 is the account’s own name over its page (a running head), and no other heading",
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 2 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "size1",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 760,
+   "page": "484",
+   "lines": [
+    [
+     760,
+     40
+    ],
+    [
+     760,
+     42
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 760,
+     "page": "484",
+     "text_layer": "As usual, females are slightly smaller and duller than males; while in the young the metallic tints are wanting.",
+     "text": "As usual, females are slightly smaller and duller than males; while in the young the metallic tints are wanting.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n759/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n759/mode/1up"
+   ],
+   "heading_note": "the line “ROCK-DOVE.” at the head of leaf 760 is the account’s own name over its page (a running head), and no other heading",
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  }
+ ],
+ "page": {
+  "new_layout": {
+   "all": {
+    "items": [
+     "range1",
+     "range7",
+     "range2",
+     "nest1",
+     "range3",
+     "range4",
+     "habitat1",
+     "range5",
+     "range6",
+     "nest2",
+     "nest3",
+     "food1",
+     "habits1",
+     "habits3",
+     "habits2",
+     "size1"
+    ]
+   }
+  }
+ },
+ "left_out": [],
+ "dropped": [],
+ "uses": [
+  "range1",
+  "range7",
+  "range2",
+  "nest1",
+  "range3",
+  "range4",
+  "habitat1",
+  "range5",
+  "range6",
+  "nest2",
+  "nest3",
+  "food1",
+  "habits1",
+  "habits3",
+  "habits2",
+  "size1"
+ ]
+}

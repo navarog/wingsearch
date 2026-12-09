@@ -1,0 +1,525 @@
+{
+ "schema": "bird-side/1",
+ "scientific": "Apteryx maxima",
+ "common": "Great Spotted Kiwi",
+ "card": {
+  "id": 526,
+  "common": "Great Spotted Kiwi",
+  "set": "promoNZ",
+  "points": 4.0,
+  "wingspan_cm": "*",
+  "egg_limit": 1.0,
+  "nest": "wild",
+  "habitats": [
+   "forest",
+   "grassland"
+  ],
+  "food": {
+   "invertebrate": 2,
+   "wild": 1
+  },
+  "food_or": false,
+  "food_alt": false,
+  "continents": [
+   "Oceania"
+  ],
+  "fact_line": "The independent young of this species take nutrients from reserves of yolk in their abdomens.",
+  "power": "Cache 2 [invertebrate] from the supply on this bird. You may spend [invertebrate] cached on this bird whenever there is an egg on it.",
+  "color": "teal",
+  "predator": false,
+  "from": "the site’s repository (github.com/navarog/wingsearch), src/assets/data/master.json at commit a9ccdc7 of its master branch (4 Dec 2026, 18:32 UTC)"
+ },
+ "names": [],
+ "headings": [
+  {
+   "id": "s",
+   "volume": "buller1888-2",
+   "leaf": 400,
+   "page": "330",
+   "lines": [
+    [
+     400,
+     2
+    ],
+    [
+     400,
+     3
+    ]
+   ],
+   "parts": [
+    {
+     "leaf": 400,
+     "page": "330",
+     "text_layer": "APTEETX HAASTI. (LAEGE GREY KIWI.)",
+     "text": "APTERYX HAASTI. (LARGE GREY KIWI.)",
+     "differences": [
+      {
+       "text_layer": "APTEETX",
+       "scan": "APTERYX"
+      },
+      {
+       "text_layer": "LAEGE",
+       "scan": "LARGE"
+      }
+     ]
+    }
+   ],
+   "level": "species",
+   "speaks_of": "Apteryx haasti, “Large Grey Kiwi”: the card’s bird under an older name",
+   "scan": "https://archive.org/details/historybirdsnew2bull/page/n399/mode/1up",
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 2 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  }
+ ],
+ "items": [
+  {
+   "id": "size1",
+   "kind": "quotation",
+   "volume": "buller1888-2",
+   "leaf": 400,
+   "page": "330",
+   "lines": [
+    [
+     400,
+     11
+    ],
+    [
+     400,
+     12
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 400,
+     "page": "330",
+     "text_layer": "Irides black; bill white horn-colour; legs and feet dark brown, changing to brownish black on the posterior aspect of the metatarsi and on the soles; claws dark horn-colour.",
+     "text": "Irides black; bill white horn-colour; legs and feet dark brown, changing to brownish black on the posterior aspect of the metatarsi and on the soles; claws dark horn-colour.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/historybirdsnew2bull/page/n399/mode/1up",
+   "scans": [
+    "https://archive.org/details/historybirdsnew2bull/page/n399/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "size2",
+   "kind": "quotation",
+   "volume": "buller1888-2",
+   "leaf": 400,
+   "page": "330",
+   "lines": [
+    [
+     400,
+     12
+    ],
+    [
+     400,
+     14
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 400,
+     "page": "330",
+     "text_layer": "Total length 25'5 inches; bill, along the ridge 4'75, along the edge of lower mandible 5 ’4; tarsus 2'75; middle toe and claw 3\"1; hallux or hind tarsal claw '75.",
+     "text": "Total length 25·5 inches; bill, along the ridge 4·75, along the edge of lower mandible 5·4; tarsus 2·75; middle toe and claw 3·1; hallux or hind tarsal claw ·75.",
+     "differences": [
+      {
+       "text_layer": "25'5",
+       "scan": "25·5"
+      },
+      {
+       "text_layer": "4'75",
+       "scan": "4·75"
+      },
+      {
+       "text_layer": "5 ’4",
+       "scan": "5·4"
+      },
+      {
+       "text_layer": "2'75",
+       "scan": "2·75"
+      },
+      {
+       "text_layer": "3\"1",
+       "scan": "3·1"
+      },
+      {
+       "text_layer": "claw '75",
+       "scan": "claw ·75"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/historybirdsnew2bull/page/n399/mode/1up",
+   "scans": [
+    "https://archive.org/details/historybirdsnew2bull/page/n399/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 6 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "size3",
+   "kind": "quotation",
+   "volume": "buller1888-2",
+   "leaf": 400,
+   "page": "330",
+   "lines": [
+    [
+     400,
+     19
+    ],
+    [
+     400,
+     21
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 400,
+     "page": "330",
+     "text_layer": "This species resembles Apteryx oweni in general appearance, but is distinguished by its much larger size (equalling that of A. australis), by its darker plumage, which has a strong tinge of chestnut, and by the more robust form and darker colour of the legs and feet.",
+     "text": "This species resembles Apteryx oweni in general appearance, but is distinguished by its much larger size (equalling that of A. australis), by its darker plumage, which has a strong tinge of chestnut, and by the more robust form and darker colour of the legs and feet.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/historybirdsnew2bull/page/n399/mode/1up",
+   "scans": [
+    "https://archive.org/details/historybirdsnew2bull/page/n399/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "range1",
+   "kind": "quotation",
+   "volume": "buller1888-2",
+   "leaf": 400,
+   "page": "330",
+   "lines": [
+    [
+     400,
+     30
+    ],
+    [
+     400,
+     32
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 400,
+     "page": "330",
+     "text_layer": "These were obtained on the high ranges above Okarita, on the west coast of the South Island, where, according to the resident natives, this large Grey Kiwi is tolerably common.",
+     "text": "These were obtained on the high ranges above Okarita, on the west coast of the South Island, where, according to the resident natives, this large Grey Kiwi is tolerably common.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/historybirdsnew2bull/page/n399/mode/1up",
+   "scans": [
+    "https://archive.org/details/historybirdsnew2bull/page/n399/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "range3",
+   "kind": "quotation",
+   "volume": "buller1888-2",
+   "leaf": 401,
+   "page": "331",
+   "lines": [
+    [
+     401,
+     1
+    ],
+    [
+     401,
+     2
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 401,
+     "page": "331",
+     "text_layer": "The resident Maoris, on seeing the first examples that were brought in, said that this was the young of the Eoaroa, a Kiwi said to exceed considerably in size the Tokoeka (^Apteryx australis).",
+     "text": "The resident Maoris, on seeing the first examples that were brought in, said that this was the young of the Roaroa, a Kiwi said to exceed considerably in size the Tokoeka (Apteryx australis).",
+     "differences": [
+      {
+       "text_layer": "Eoaroa",
+       "scan": "Roaroa"
+      },
+      {
+       "text_layer": "(^Apteryx",
+       "scan": "(Apteryx"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/historybirdsnew2bull/page/n400/mode/1up",
+   "scans": [
+    "https://archive.org/details/historybirdsnew2bull/page/n400/mode/1up"
+   ],
+   "cut": {
+    "start": true,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 2 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  }
+ ],
+ "page": {
+  "new_layout": {
+   "all": {
+    "items": [
+     "size1",
+     "size2",
+     "size3",
+     "range1",
+     "range3"
+    ]
+   }
+  }
+ },
+ "left_out": [],
+ "dropped": [
+  {
+   "item": "name1",
+   "leaf": 400,
+   "parts": [
+    "Inst. 1871, vol. iv. p. 204."
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "size4",
+   "leaf": 400,
+   "parts": [
+    [
+     "The quill-tubes are",
+     "and pointed."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "range2",
+   "leaf": 400,
+   "parts": [
+    [
+     "Since that date",
+     "* Trans."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "range4",
+   "leaf": 401,
+   "parts": [
+    [
+     "I am informed",
+     "the Museum."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "range5",
+   "leaf": 401,
+   "parts": [
+    [
+     "These were probably",
+     "the sex."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "name2",
+   "leaf": 401,
+   "parts": [
+    [
+     "There is no proof",
+     "full-grown Turkey."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "habits1",
+   "leaf": 401,
+   "parts": [
+    [
+     "With closely-allied forms",
+     "of species."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "range6",
+   "leaf": 401,
+   "parts": [
+    [
+     "Apteryx haasti is",
+     "the plumage."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "habitat1",
+   "leaf": 401,
+   "parts": [
+    [
+     "It is no answer",
+     "and Wellington."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "range7",
+   "leaf": 401,
+   "parts": [
+    [
+     "The explanation is,",
+     "any certainty."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "range8",
+   "leaf": 401,
+   "parts": [
+    [
+     "As we have seen",
+     "less constant."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "habitat2",
+   "leaf": 401,
+   "parts": [
+    [
+     "Such variation can",
+     "of mountains."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "range9",
+   "leaf": 401,
+   "parts": [
+    [
+     "This principle extended",
+     "New Zealand."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "range10",
+   "leaf": 401,
+   "parts": [
+    [
+     "It rmrst be at",
+     "of species."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "range11",
+   "leaf": 401,
+   "parts": [
+    [
+     "It seems impossible",
+     "admission * Bp."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "range12",
+   "leaf": 401,
+   "parts": [
+    "MS.). 2u2",
+    {
+     "leaf": 402,
+     "p": [
+      "required in support",
+      "natural development."
+     ],
+     "joins": "continues"
+    }
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "range13",
+   "leaf": 402,
+   "parts": [
+    [
+     "And here we have",
+     "existing remnants."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  }
+ ],
+ "uses": [
+  "size1",
+  "size2",
+  "size3",
+  "range1",
+  "range3"
+ ]
+}

@@ -185,7 +185,14 @@ def hand_out(rnd, only=None):
                 f.write('Wikidata, item %s, revision %s (last changed on %s): every statement the reader tool knows, with its marks and references.\n\n' % (bird.wdr['item'], bird.wdr['revision'], bird.wd_day()))
                 for pid, sts in bird.wdr['statements'].items():
                     for st in sts:
-                        f.write('%s %s %s\n' % (pid, bird.wd_line(st), bird.wd_ref_line(st)))
+                        if bird.wd(pid) is bird.wdr:         # a tied bird's status is read in another item: given after this one
+                            f.write('%s %s %s\n' % (pid, bird.wd_line(st), bird.wd_ref_line(st)))
+                if bird.wds is not bird.wdr:
+                    # a bird taken by its row of the list of ties (tools/ties.py): the status is the one of the item the row names for it
+                    f.write('\nWikidata, item %s, revision %s (last changed on %s), which Wikidata holds under the name %s: the page’s conservation status is read in it.\n\n'
+                            % (bird.wds['item'], bird.wds['revision'], bird.wd_day(bird.wds), bird.tie['status_held_under_the_name']))
+                    for st in bird.wds['statements'].get('P141', []):
+                        f.write('P141 %s %s\n' % (bird.wd_line(st), bird.wd_ref_line(st)))
                 f.write('\nProperties the tool reads: %s\n' % ', '.join('%s (%s)' % (k, v) for k, v in sections.wikidata_entity.PROPS.items()))
             with open(os.path.join(folder, bird.slug + '-book.txt'), 'w', encoding='utf-8') as f:
                 f.write('The passages of the proved data for this bird (the books read), each with its id, its book and its page.\n\n')

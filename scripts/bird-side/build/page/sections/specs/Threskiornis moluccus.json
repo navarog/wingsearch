@@ -1,0 +1,847 @@
+{
+ "bird": "Threskiornis moluccus",
+ "slug": "australian-ibis",
+ "name": "Australian Ibis",
+ "sources": {
+  "wikipedia": "Australian_white_ibis",
+  "wikidata": "Q667540"
+ },
+ "why": [
+  "The article tells, from its opening on, of a marsh bird that moved into the cities and was given nicknames there, and the card’s own line is about “bin chicken”: so the lead is the town bird, its nicknames and the myth that it is a stranger. The page has no picture, because the packet names no figure of the book.",
+  "Where the article gives numbers they are drawn: the bird against a male’s bill, male against female by weight, the nests counted at one marsh. The 1865 book stands beside it where its writer met the bird himself, in one year, 1839; where he only supposes, the page says that he supposes. The map fills the states that a source names as a place of the bird, and no more of Australia."
+ ],
+ "parts": [
+  {
+   "part": "lead",
+   "title": "The bin chicken",
+   "tiles": [
+    {
+     "line": {
+      "id": "lead1",
+      "say": "This ibis is common in towns and cities, and has a habit of rummaging in rubbish left outdoors. That has earned it a string of names, “bin chicken” and “tip turkey” among them.",
+      "on": [
+       "wp:Etymology/p1/s1"
+      ]
+     },
+     "big": true
+    },
+    {
+     "line": {
+      "id": "lead2",
+      "say": "Once it was rare in towns. From the late 1970s on, more and more of these birds have settled in the towns of the east coast.",
+      "on": [
+       "wp:lead/p2/s1"
+      ]
+     },
+     "more": {
+      "id": "lead2b",
+      "say": "A drought late in the 1970s drove birds eastwards, and the first town visits were noted after it. Sydney had no breeding record before the 1980s.",
+      "on": [
+       "wp:Distribution/p1/s3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "lead3",
+      "say": "It was able to settle in towns by growing less afraid when people are close, and by eating a much wider range of food, human refuse included.",
+      "on": [
+       "wp:Urban_populations/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "lead4",
+      "say": "It is a close relative of the sacred ibis of Africa, yet it is native to Australia. A town myth has it that people brought the bird in, or that it comes from Egypt: neither is true.",
+      "on": [
+       "wp:lead/p1/s4",
+       "wp:lead/p1/s5"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "size",
+   "title": "Size and look",
+   "tiles": [
+    {
+     "ruler": {
+      "rows": [
+       {
+        "label": "Its length",
+        "stat": {
+         "id": "len",
+         "fig": "65–75",
+         "unit": "cm",
+         "as": "around 65–75 cm",
+         "on": [
+          "wp:Description/p1/s1"
+         ],
+         "q": "about",
+         "others": [
+          {
+           "id": "len-book",
+           "number": "number1"
+          }
+         ]
+        }
+       },
+       {
+        "label": "The bill of a male",
+        "other": true,
+        "stat": {
+         "id": "bill",
+         "fig": "16.7",
+         "unit": "cm",
+         "as": "over 16.7 cm",
+         "on": [
+          "wp:Description/p1/s1"
+         ],
+         "q": "over"
+        }
+       }
+      ],
+      "note": "The bill of a female measures less than that of a male."
+     }
+    },
+    {
+     "ruler": {
+      "rows": [
+       {
+        "label": "Weight of a male",
+        "stat": {
+         "id": "w-m",
+         "fig": "1.7–2.5",
+         "unit": "kg",
+         "as": "1.7–2.5 kg",
+         "on": [
+          "wp:Description/p1/s2"
+         ]
+        }
+       },
+       {
+        "label": "Weight of a female",
+        "other": true,
+        "stat": {
+         "id": "w-f",
+         "fig": "1.4–1.9",
+         "unit": "kg",
+         "as": "1.4–1.9 kg",
+         "on": [
+          "wp:Description/p1/s2"
+         ]
+        }
+       }
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "look1",
+      "say": "Its feathers are mostly white. Head and neck are bald and black, the long bill is black and curves down, and the legs are black.",
+      "on": [
+       "wp:lead/p1/s3",
+       "wp:Description/p1/s1"
+      ]
+     },
+     "more": {
+      "id": "look1b",
+      "say": "A young bird has a feathered head and neck, and its bill is shorter.",
+      "on": [
+       "wp:Description/p1/s8",
+       "wp:Description/p1/s9"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "look2",
+      "say": "An 1865 book describes ten narrow bands of rose-pink across the back of its head and neck.",
+      "on": [
+       "size1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "habitat",
+   "tiles": [
+    {
+     "line": {
+      "id": "hab1",
+      "say": "It lives in marshy wetlands, often with open grassland near by.",
+      "on": [
+       "wp:Distribution/p1/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "hab2",
+      "say": "An 1865 book tells of the bird in 1839: it kept solely to wet hollows, river banks, lagoons and the like, wading knee-deep among rushes and green plants in search of frogs, newts and insects.",
+      "on": [
+       "food1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "food",
+   "tiles": [
+    {
+     "tiles": [
+      {
+       "icon": "lorc/frog",
+       "word": {
+        "id": "eat1",
+        "word": "food1",
+        "from": "frogs",
+        "to": "frogs"
+       }
+      },
+      {
+       "icon": "delapouite/flying-beetle",
+       "word": {
+        "id": "eat2",
+        "word": "food1",
+        "from": "insects",
+        "to": "insects"
+       }
+      }
+     ],
+     "tiles_note": "A beetle stands for “insects”. Both words are an 1865 book’s."
+    },
+    {
+     "line": {
+      "id": "food1",
+      "say": "It eats animals without backbones, of the land and of the water, and scraps left by people.",
+      "on": [
+       "wp:Feeding/p1/s1"
+      ]
+     },
+     "more": {
+      "id": "food1b",
+      "say": "Crayfish and mussels are what it likes best. It digs for them with that long bill.",
+      "on": [
+       "wp:Feeding/p1/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "food2",
+      "say": "Scavenging at tips and bins, it scatters the rubbish about. It is known even to snatch the sandwiches of picnickers.",
+      "on": [
+       "wp:Relationship_with_humans/p2/s1",
+       "wp:Relationship_with_humans/p2/s2"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "nesting",
+   "tiles": [
+    {
+     "figs": [
+      {
+       "kicker": "Eggs in a clutch",
+       "stat": {
+        "id": "clutch",
+        "fig": "2–3",
+        "unit": "eggs",
+        "as": "Two to three dull white eggs",
+        "on": [
+         "wp:Breeding/p1/s4"
+        ]
+       }
+      },
+      {
+       "kicker": "Days the eggs are sat on",
+       "stat": {
+        "id": "incub",
+        "fig": "21–23",
+        "unit": "days",
+        "as": "21–23 days",
+        "on": [
+         "wp:Breeding/p1/s5"
+        ]
+       }
+      },
+      {
+       "kicker": "Days a chick takes to fledge",
+       "stat": {
+        "id": "fledge",
+        "fig": "48",
+        "unit": "days",
+        "as": "48 days",
+        "on": [
+         "wp:Breeding/p1/s6"
+        ]
+       }
+      }
+     ]
+    },
+    {
+     "line": {
+      "id": "nest1",
+      "say": "Its nest is a platform of reeds, grasses or sticks, shallow and shaped like a dish. It is built in a tree, generally near water such as a lake, a swamp or a river.",
+      "on": [
+       "wp:Breeding/p1/s2"
+      ]
+     },
+     "more": {
+      "id": "nest1b",
+      "say": "It commonly nests close to waterbirds of other kinds, such as cormorants, spoonbills, herons or egrets.",
+      "on": [
+       "wp:Breeding/p1/s3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "eggs1",
+      "say": "The eggs are dull white and measure 65 mm by 44 mm.",
+      "on": [
+       "wp:Breeding/p1/s4"
+      ]
+     },
+     "more": {
+      "id": "eggs1b",
+      "say": "A chick hatches naked and helpless.",
+      "on": [
+       "wp:Breeding/p1/s6"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "season",
+      "say": "When it breeds depends on the place: generally from August to November in Australia’s south, and from February to May in the north, once the wet season is over.",
+      "on": [
+       "wp:Breeding/p1/s1"
+      ]
+     }
+    },
+    {
+     "card": {
+      "id": "card-nest",
+      "card": "nest"
+     },
+     "label": "On the game card, the nest is:"
+    }
+   ]
+  },
+  {
+   "part": "behaviour",
+   "title": "Behaviour and voice",
+   "tiles": [
+    {
+     "line": {
+      "id": "beh1",
+      "say": "It calls with a long croak.",
+      "on": [
+       "wp:Description/p2/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "beh2",
+      "say": "The writer of an 1865 book met it in pairs, or in small flocks of five to twenty.",
+      "on": [
+       "habits1"
+      ]
+     },
+     "more": {
+      "id": "beh2b",
+      "say": "Once it had eaten its fill, he wrote, it perched on bare branches of the big gum-trees by its feeding place, so watchful that it took the utmost caution to come within gunshot.",
+      "on": [
+       "food1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "beh3",
+      "say": "It can breed from the age of three years, and can live to twenty-eight.",
+      "on": [
+       "wp:Description/p3/s1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "range",
+   "map": {
+    "fills": [
+     {
+      "area": "AU-NSW",
+      "kind": "lives",
+      "word": {
+       "id": "map1",
+       "word": "food1",
+       "from": "to visit New South Wales",
+       "to": "acted equally on the present bird"
+      }
+     }
+    ],
+    "not_drawn": [
+     {
+      "word": {
+       "id": "nd1",
+       "word": "voice1",
+       "from": "some unknown part of Australia",
+       "to": "doubtless towards the interior"
+      },
+      "why": "the writer only supposes that the bird goes there, and he calls the part unknown; “towards the interior” is a direction"
+     },
+     {
+      "word": {
+       "id": "nd2",
+       "word": "voice1",
+       "from": "a single skin from the north coast",
+       "to": "a single skin from the north coast"
+      },
+      "why": "a coast told by a direction; no area of the map’s set has that name"
+     }
+    ]
+   },
+   "which": {
+    "id": "which",
+    "say": "New South Wales is filled whole for the book, which tells of the bird there in one year, 1839. The unknown part of Australia where its writer supposes the bird goes, and the north coast, are not drawn. Western Australia is filled whole, though its sentence names Perth and towns of the south-west.",
+    "on": [
+     "food1",
+     "voice1",
+     "wp:lead/p2/s2"
+    ]
+   },
+   "map_wikipedia": [
+    {
+     "area": "AU-WA",
+     "kind": "lives",
+     "rule": "part",
+     "word": {
+      "id": "mapw1",
+      "wpw": "wp:lead/p2/s2",
+      "from": "Perth, Western Australia"
+     }
+    },
+    {
+     "area": "AU-VIC",
+     "kind": "lives",
+     "rule": "named",
+     "word": {
+      "id": "mapw2",
+      "wpw": "wp:Relationship_with_humans/p2/s1",
+      "from": "Victoria"
+     }
+    }
+   ],
+   "map_note": {
+    "text": "New South Wales is filled from a book of 1865; Western Australia and Victoria for sentences of Wikipedia’s, each state whole. The first line below speaks of the east, the north and the south-west of Australia; the map fills only these three states, and the rest stays plain, Tasmania with it. Queensland is plain too: a line of this page names it, but only as a land where the bird is protected.",
+    "of": [
+     "map1",
+     "mapw1",
+     "mapw2",
+     "rng1",
+     "con2b"
+    ]
+   },
+   "tiles": [
+    {
+     "line": {
+      "id": "rng1",
+      "say": "It is widespread in the east, the north and the south-west of Australia. Tasmania has none.",
+      "on": [
+       "wp:Distribution/p1/s1",
+       "wp:Distribution/p2/s3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "rng2",
+      "say": "Towns where people now commonly see it: Sydney, Melbourne, Brisbane, Adelaide, Darwin, Townsville, Wollongong and the Gold Coast.",
+      "on": [
+       "wp:lead/p2/s1"
+      ]
+     },
+     "more": {
+      "id": "rng2b",
+      "say": "Of late it has also grown more common in Perth, and in towns around it in the south-west of Australia.",
+      "on": [
+       "wp:lead/p2/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "rng3",
+      "say": "The writer of an 1865 book met it in New South Wales in 1839, and was assured that it was seldom so plentiful there. He believed that many seasons could pass without one appearing.",
+      "on": [
+       "food1",
+       "habits1",
+       "range2"
+      ]
+     },
+     "more": {
+      "id": "rng3b",
+      "say": "He supposed that it must retire to some unknown part of Australia, doubtless towards the interior.",
+      "on": [
+       "voice1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "conservation",
+   "tiles": [
+    {
+     "status": {
+      "id": "status",
+      "wd": "P141"
+     }
+    },
+    {
+     "figs": [
+      {
+       "kicker": "Nests reported, Macquarie Marshes, 1998",
+       "stat": {
+        "id": "nests",
+        "fig": "11,000",
+        "unit": "nests",
+        "as": "11,000 nests",
+        "on": [
+         "wp:Distribution/p2/s1"
+        ]
+       }
+      }
+     ]
+    },
+    {
+     "line": {
+      "id": "con1",
+      "say": "Once, one of its main breeding places was the Macquarie Marshes, in the north-west of New South Wales.",
+      "on": [
+       "wp:Distribution/p2/s1"
+      ]
+     },
+     "more": {
+      "id": "con1b",
+      "say": "Since 2000 no ibis has been reported breeding there.",
+      "on": [
+       "wp:Distribution/p2/s1",
+       "wp:Distribution/p2/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "con2",
+      "say": "Of late people have argued over whether it is a pest, or a species that may be endangered.",
+      "on": [
+       "wp:Relationship_with_humans/p1/s1"
+      ]
+     },
+     "more": {
+      "id": "con2b",
+      "say": "In Victoria, Queensland and New South Wales it is a protected species.",
+      "on": [
+       "wp:Relationship_with_humans/p3/s1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "fun",
+   "facts": [
+    {
+     "head": {
+      "id": "ff1",
+      "say": "It has been seen eating cane toads. It flicks a toad about so that the toad lets out its poison, washes it in water close by, and then eats it.",
+      "on": [
+       "wp:Feeding/p1/s3"
+      ]
+     },
+     "more": {
+      "id": "ff1b",
+      "say": "It is something the birds have learned, researchers said, and it was seen in several different regions.",
+      "on": [
+       "wp:Feeding/p1/s4"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff2",
+      "say": "The ibis came second in December 2017, when Guardian Australia first asked the nation to vote for a Bird of the Year: the favourite native bird of Australia.",
+      "on": [
+       "wp:In_culture/p3/s1"
+      ]
+     },
+     "more": {
+      "id": "ff2b",
+      "say": "For much of the vote it was in front. The magpie beat it in the end, by 843 votes.",
+      "on": [
+       "wp:In_culture/p3/s2"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff3",
+      "say": "Surplus birds at Healesville Sanctuary were moved away to Sale. Within a few days they had come back.",
+      "on": [
+       "wp:Relationship_with_humans/p2/s3",
+       "wp:Relationship_with_humans/p2/s4"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "names",
+   "tiles": [
+    {
+     "line": {
+      "id": "nam1",
+      "say": "An 1865 book calls it the White Ibis, with the scientific name Threskiornis strictipennis, and gives “White Ibis” as the name used by the colonists of New South Wales.",
+      "on": [
+       "H:s",
+       "range1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam2",
+      "say": "“Bin chicken” was a word of the week on the Macquarie Dictionary’s blog in March 2021.",
+      "on": [
+       "wp:In_culture/p1/s2"
+      ]
+     }
+    }
+   ]
+  }
+ ],
+ "status_read": [
+  {
+   "on": "wp:Relationship_with_humans/p1/s1",
+   "why": "it tells of a debate and says “possibly”: no Red List status of the bird is stated, and no year; a line of Conservation tells of the debate"
+  }
+ ],
+ "candidates": [
+  {
+   "say": "Wikidata has a grown male at 2.006 kg and a grown female at 1.606 kg.",
+   "on": [
+    "wd:P2067:2",
+    "wd:P2067:3"
+   ],
+   "why": "both lie inside Wikipedia’s spans, which stand on the ruler; Wikidata does not say whether they are averages"
+  },
+  {
+   "say": "Wikidata has a weight of 69 g, marked as a birth weight.",
+   "on": [
+    "wd:P2067:1"
+   ],
+   "why": "the article gives no weight at hatching to set beside it"
+  },
+  {
+   "say": "Wikidata gives a clutch (its “litter size”) of 2.",
+   "on": [
+    "wd:P7725"
+   ],
+   "why": "it lies inside the article’s two to three, which stands as the figure; one figure of the clutch is enough"
+  },
+  {
+   "say": "For comparison the article gives the American white ibis, which generally gets to 1 kg.",
+   "on": [
+    "wp:Description/p1/s3"
+   ],
+   "why": "a figure of another bird"
+  },
+  {
+   "say": "The white may get stained brown; lacy black plumes of the inner wing are shown like a tail; in a breeding bird the upper tail goes yellow; red skin shows under the wing.",
+   "on": [
+    "wp:Description/p1/s4",
+    "wp:Description/p1/s5",
+    "wp:Description/p1/s6",
+    "wp:Description/p1/s7"
+   ],
+   "why": "Size and look has its four tiles, and the plumes need the word “secondaries” explained"
+  },
+  {
+   "say": "An 1865 book gives the thighs and knees as deep purple, the lower legs and feet as light purple, and the tips of the long wing feathers as deep bluish green.",
+   "on": [
+    "size1"
+   ],
+   "why": "the article calls the legs black or dark; the book’s colours are told in the doubts and not set against it on the face"
+  },
+  {
+   "say": "From 1970 it was mostly counted as one species with Africa’s sacred ibis and Asia’s black-headed ibis; a study of plumage in 1991 and one of chromosomes after it made most authorities count it as a full species again.",
+   "on": [
+    "wp:Taxonomy/p1/s2",
+    "wp:Taxonomy/p1/s4",
+    "wp:Taxonomy/p1/s6",
+    "wp:Taxonomy/p1/s7",
+    "wp:Taxonomy/p1/s8",
+    "wp:Taxonomy/p1/s9",
+    "wp:Taxonomy/p1/s10"
+   ],
+   "why": "a history of how scientists sorted three birds: hard for a child of ten; Its names keeps to names that people use"
+  },
+  {
+   "say": "Georges Cuvier was the first to describe it, in 1829.",
+   "on": [
+    "wp:Taxonomy/p1/s1"
+   ],
+   "why": "a date without a story; the page ran long"
+  },
+  {
+   "say": "The article’s part on the Solomon Islands: fairly common, going about 30 at most together, feeding among village chickens, nesting a few pairs together in trees of the forest and on islands of a lake.",
+   "on": [
+    "wp:In_Solomon_Islands/p1/s1",
+    "wp:In_Solomon_Islands/p1/s2",
+    "wp:In_Solomon_Islands/p1/s4"
+   ],
+   "why": "the sentences do not name the land themselves, only their heading does, and a second reader is given sentences alone: a line could not say where"
+  },
+  {
+   "say": "Free-flying flocks of once captive birds were set up at zoos from about 1971, Sydney’s Taronga Zoo among them; it is speculated that such tame flocks encouraged visiting wild flocks to stay.",
+   "on": [
+    "wp:Urban_populations/p2/s1",
+    "wp:Urban_populations/p5/s1"
+   ],
+   "why": "a long story that the article itself calls poorly known and tells as speculation"
+  },
+  {
+   "say": "Town numbers rose again after another inland drought in 1998; the first big colony was in Bankstown, a suburb of Sydney.",
+   "on": [
+    "wp:Urban_populations/p7/s1",
+    "wp:Urban_populations/p7/s3"
+   ],
+   "why": "the lead has the story of the 1970s; left out for length"
+  },
+  {
+   "say": "Nobody counts the bird across the country, so official numbers do not exist; booms are known from the 1970s, the early 2000s and about 2010.",
+   "on": [
+    "wp:Distribution/p3/s1",
+    "wp:Distribution/p3/s2"
+   ],
+   "why": "Conservation has its four tiles"
+  },
+  {
+   "say": "Sydney brought in plans to control troublesome town flocks; birds of two parks there, where their strong smell was a problem, have been culled.",
+   "on": [
+    "wp:lead/p2/s4",
+    "wp:Relationship_with_humans/p1/s2",
+    "wp:Relationship_with_humans/p1/s3"
+   ],
+   "why": "Conservation has its four tiles; left out for length"
+  },
+  {
+   "say": "The larger numbers do not seem to bring risks for nature.",
+   "on": [
+    "wp:Relationship_with_humans/p4/s1"
+   ],
+   "why": "left out for length"
+  },
+  {
+   "say": "Among wild birds studied at Healesville Sanctuary some nested with the same partner again and again; others changed regularly.",
+   "on": [
+    "wp:Breeding/p2/s1"
+   ],
+   "why": "left out for length"
+  },
+  {
+   "say": "Two councils of New South Wales took coats of arms held up by two ibises, in 1987 and 1989; a Queensland minister proposed the ibis as mascot of the Olympic Games of 2032; Brisbane has a trail of bin chicken sculptures, some of them stolen.",
+   "on": [
+    "wp:In_culture/p2/s1",
+    "wp:In_culture/p4/s1",
+    "wp:In_culture/p5/s1",
+    "wp:In_culture/p5/s3"
+   ],
+   "why": "about people more than about the bird; the vote for a Bird of the Year is the fun fact of this kind"
+  },
+  {
+   "say": "The dictionary’s blog wrote that the bird might rival the kangaroo as the most iconic animal of Australia.",
+   "on": [
+    "wp:In_culture/p1/s2"
+   ],
+   "why": "left out for length; the word of the week is told"
+  },
+  {
+   "say": "Close relatives such as the spoonbills and the straw-necked ibis have not taken to towns in the same way.",
+   "on": [
+    "wp:Urban_populations/p1/s1"
+   ],
+   "why": "left out for length"
+  },
+  {
+   "say": "In east-coast towns it has become common in parks and at rubbish dumps.",
+   "on": [
+    "wp:Distribution/p1/s2"
+   ],
+   "why": "the lead says as much, and the sentence counts Perth among the east-coast towns"
+  },
+  {
+   "say": "The article calls the birds an example of wildlife moving because the climate changes.",
+   "on": [
+    "wp:Urban_populations/p7/s2"
+   ],
+   "why": "the sentence does not say whose finding it is; left out"
+  },
+  {
+   "say": "The bird has gone from natural breeding places, the Macquarie Marshes among them.",
+   "on": [
+    "wp:lead/p2/s3"
+   ],
+   "why": "the figure and the two lines of Conservation tell it with the numbers"
+  },
+  {
+   "say": "An 1865 book’s writer had seen, from anywhere but New South Wales, a single skin: from the north coast.",
+   "on": [
+    "voice1"
+   ],
+   "why": "the line under the map’s legend tells of the north coast; left out for length"
+  }
+ ],
+ "not_found": [
+  {
+   "id": "nf-span",
+   "what": "wingspan",
+   "none": "a wingspan in a source that this page may show.",
+   "looked": "Wikipedia, “Australian white ibis”, the revision of 16 November 2026: no sentence gives one, and neither does a list, a table, a caption or the box. Gould, 1865, vol. 2, pp. 284–285: the total length only. Wikidata, item Q667540, as it stood on 15 November 2026: one wingspan, and the source it cites for it is a work this site links and never copies; so this page does not show it."
+  }
+ ],
+ "doubts": [
+  "The picture: the packet names no figure of the book, so the page has no hero and opens with its lead.",
+  "The map, the book (Gould, 1865): New South Wales is filled whole as “Lives” for the words that bring the bird there in 1839, though the book adds that many seasons may pass without it. The words on where the bird retires (some unknown part of Australia, doubtless towards the interior) are a supposition of the writer’s: they are not drawn, since a fill of all Australia for them would turn a guess into a place. The north coast (one skin) is a coast told by a direction. “White Ibis of the Colonists of New South Wales” is a name, not a place, and is used under Its names.",
+  "The map, the sentences: the article names Australia by parts the map’s set does not have (the east, the north, the south-west; “much of” the land) and names states as places of the bird. By the guide’s rule a land of which sentences name parts that the set has is filled in those parts and not whole; and the generator refuses a fill from a sentence that would cover the whole of the book’s fill, New South Wales. So Australia is filled in its states only: Western Australia by the clause “part” (its sentence names Perth and the towns round it) and Victoria by “named” (counted a problem species there).",
+  "Queensland is not filled. A first build filled it by the clause “named” for the sentence that calls the bird a protected species there; the second reader of round 3151 answered “false”: the sentence speaks of protection, not of where the bird lives. The only other sentences that name the state speak of a flock seeded at one wildlife sanctuary (a small flock set up by people: not a ground for a fill) and of a minister. The towns Brisbane, Townsville and the Gold Coast are named without their state. So the map shows less than the article knows; the line under the map says that Queensland is plain and why.",
+  "The ruling of 7 Dec 2026 on a land named by a part that the set lacks would let Australia be filled whole for the east, the north and the south-west. It was not used: the sentences name states too, which the rule of 6 Dec fills in place of the whole; the generator refused “Australia (main part)” from a sentence when it was tried (it would cover the whole of the book’s New South Wales); and “Australia” whole would paint Tasmania, where the article says the bird is missing. The line under the map says which parts the source names and that only three states are filled.",
+  "The map leaves out: Queensland (above); the Northern Territory and South Australia, whose towns Darwin and Adelaide the article names without the states; the Australian Capital Territory, named only for the flock of one reserve; Tasmania, where the bird is missing (plain already: no fill covers it, so no “not here” can be drawn); the Solomon Islands, which only a heading of the article names.",
+  "The Solomon Islands: the article has a part on the bird there, and none of its four sentences names the land. A second reader is given sentences without their headings, and a place of the map needs the land’s name inside its sentence. The page says nothing of the islands; the facts stand among the candidates.",
+  "The length: Wikipedia has around 65–75 cm; the 1865 book’s total length of 30 inches is 76.2 cm, a little above that span. Wikipedia’s stands on the face, the book’s behind the “i”.",
+  "The legs and the head: the article calls the legs black (the opening) or dark (Description), and the head bald and black; the 1865 book gives purple legs and bands of rose-pink across the back of head and neck. The page says black with the article, shows the book’s bands as the book’s, and keeps the book’s leg colours among the candidates.",
+  "The weights: Wikipedia’s spans stand on the ruler. Wikidata’s 2.006 kg (male) and 1.606 kg (female) lie inside them and are not shown; nor is its birth weight of 69 g. No statement of Wikidata’s but the status is on the page.",
+  "The clutch: Wikipedia’s two to three stands; Wikidata’s 2 is not shown. Wikidata’s 21 days on the eggs and its wingspan both cite the Handbook of the Birds of the World, a work this site links and never copies: neither is shown. The card prints a wingspan of 118 cm; the page shows only the card’s nest.",
+  "The ages: twenty-eight years could not stand as a figure (the generator reads number words up to twelve), so the two ages stand in one line and not on a ruler.",
+  "1839: the book says that one cause brought this bird and the Straw-necked Ibis to New South Wales in that year. The passages in hand do not say what the cause was, and the page does not say it.",
+  "Perth: one sentence of the article (Distribution, its second) lists Perth among east-coast towns. The page takes Perth from the opening’s sentence, which puts it in Western Australia.",
+  "The scavenging: the sentence on rubbish scattered from tips and bins is about Victoria, where the bird came to be counted a problem species. The line of Food tells the scavenging without the state; Victoria is on the map for the same sentence.",
+  "S3: one sentence speaks of a status by the generator’s words: a debate over pest or possibly endangered. It states no Red List status and no year; it is named in status_read and told as a debate in a line of Conservation. No sentence names the Red List or the IUCN. Wikidata’s Least Concern is of the Red List’s edition of 2023.",
+  "Food pictures: “frogs” under the frog is a new pair, to be read by the reader of pictures; “insects” under the beetle was read before as a stand-in. Crayfish and mussels, the favourite foods, have no picture in the build and are said in a line.",
+  "Its names: the book’s heading carries a scientific name of its own, told as the book’s and from the heading alone. Cuvier’s first description (1829) is among the candidates.",
+  "The book’s line under Habitat was reworded twice for the second reader: first it said that the writer himself noticed where the bird kept (the book says “was noticed”), then it closed the book’s list, which ends in “&c.”. It now says “and the like”.",
+  "Length: 58 statements and about 1,150 words on the face, above the 800 aimed at; the map’s legend and its two lines take some 300 of them. The cuts made for length are among the candidates."
+ ]
+}

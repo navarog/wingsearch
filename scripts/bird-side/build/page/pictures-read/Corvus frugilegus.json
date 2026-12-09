@@ -1,0 +1,25 @@
+{
+ "bird": "Corvus frugilegus",
+ "readings": [
+  {
+   "figure": "saunders1899-leaf437",
+   "kind": "alt",
+   "text": "An old black-and-white engraving of a large dark bird standing on bare ground, seen from the side and facing right. It has a long, stout, pointed bill with a pale patch around its base, and grasses and broad-leaved plants grow behind it.",
+   "agrees": true,
+   "remark": "The figure is a black-ink engraving of one dark, crow-like bird standing upright on bare, pebbly ground, seen from the side with head and bill pointing right. The bill is long, stout and pointed, and a pale stippled patch surrounds its base and runs down to the throat; grasses and nettle-like plants stand behind the bird on the left and a broad-leaved plant on the right, so everything the line says can be seen. It leaves out the small distant houses and trees at the right edge, the tuft of grass in the foreground, the long tail and wing tips sloping down to the lower left, and the strong clawed feet.",
+   "reader": "a second reader in a fresh context, who saw the picture as the page shows it, the page of the book around it, the top of that page, its quarters enlarged, and these words; nothing else of the work",
+   "on": "2026-12-07",
+   "round": "701"
+  },
+  {
+   "figure": "saunders1899-leaf437",
+   "kind": "credit",
+   "text": "From Saunders, 1899, p. 247, in the upper part of the page. No maker’s name was read on the picture.",
+   "agrees": true,
+   "remark": "The top of the page is printed with the running head CORVIDAE. and the number 247, and the figure fills the upper half of the page, above the heading THE ROOK, so the page number and the place are right. I searched all four enlarged quarters, including the ground scribbles and grass in the two lower corners, and found no name, initials, monogram or title on the figure, so 'no maker's name was read' holds. The author Saunders and the year 1899 are printed nowhere on these pictures and could not be checked.",
+   "reader": "a second reader in a fresh context, who saw the picture as the page shows it, the page of the book around it, the top of that page, its quarters enlarged, and these words; nothing else of the work",
+   "on": "2026-12-07",
+   "round": "701"
+  }
+ ]
+}

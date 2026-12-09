@@ -1,0 +1,26 @@
+{
+ "bird": "Ramphodon naevius",
+ "files": {
+  "sections/wikipedia/Saw-billed_hermit.html": {
+   "url": "https://en.wikipedia.org/wiki/Saw-billed_hermit",
+   "fetched": "2026-12-07T13:59:57Z",
+   "bytes": 205367,
+   "sha256": "c93b8e5de483a6d971d7facb1afbbbde3da9ece0e04f5090cc403bb2bb7d728b",
+   "licence": "CC BY-SA 4.0"
+  },
+  "sections/wikidata/Q836998.json": {
+   "url": "https://www.wikidata.org/wiki/Special:EntityData/Q836998.json",
+   "fetched": "2026-12-05T05:40:16Z",
+   "bytes": 119530,
+   "sha256": "edf28b57b5b40d08865fccd412812e908859cf7f06c4cfa71860a9b2c5dc629b",
+   "licence": "CC0 1.0"
+  },
+  "sections/wikidata/Q836998.html": {
+   "url": "https://www.wikidata.org/wiki/Q836998",
+   "fetched": "2026-12-07T14:00:02Z",
+   "bytes": 433216,
+   "sha256": "ff3423507a65fcc328049612fb4c38cf32d1d3807045f1be7d68ff4b8be90bde",
+   "licence": "CC0 1.0"
+  }
+ }
+}

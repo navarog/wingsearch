@@ -1,0 +1,26 @@
+{
+ "bird": "Ciconia ciconia",
+ "files": {
+  "sections/wikipedia/White_stork.html": {
+   "url": "https://en.wikipedia.org/wiki/White_stork",
+   "fetched": "2026-12-07T12:52:37Z",
+   "bytes": 883300,
+   "sha256": "c1dc4029f23d41ef51bd01b7ba5432e6c4c7c5dce7c374369485f8d73c7ce064",
+   "licence": "CC BY-SA 4.0"
+  },
+  "sections/wikidata/Q25352.json": {
+   "url": "https://www.wikidata.org/wiki/Special:EntityData/Q25352.json",
+   "fetched": "2026-12-05T02:57:36Z",
+   "bytes": 220760,
+   "sha256": "03395737f16aa8db77667d431908fd82feb67e123661c9eacbac41193298eb16",
+   "licence": "CC0 1.0"
+  },
+  "sections/wikidata/Q25352.html": {
+   "url": "https://www.wikidata.org/wiki/Q25352",
+   "fetched": "2026-12-07T12:53:13Z",
+   "bytes": 775055,
+   "sha256": "3042370f873aa6d06e879b375364ce9db941ec6120ffa027f913c3f10bd88197",
+   "licence": "CC0 1.0"
+  }
+ }
+}

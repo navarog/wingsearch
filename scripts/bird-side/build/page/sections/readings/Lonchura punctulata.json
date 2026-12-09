@@ -1,0 +1,865 @@
+{
+ "about": "A second reader’s verdict on every line, note, title and name of a page in sections. Each reading is held to the very words read: “key_sha256” is the SHA-256 of the line, then “ ⟵ ”, then the words it rests on joined by “ ¦ ” (sections.reading_key); the generator makes those words anew from the pinned sources and looks the hash up. “rests_on” names where those words stand. The grounds themselves are not kept (they may be sentences of Wikipedia’s); a reader’s note is kept with any row of five words or more of such a sentence cut short. Written by tools/sections_readings.py.",
+ "readings": [
+  {
+   "bird": "Lonchura punctulata",
+   "fact": "lead1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Look at its breast and belly: the feathers there are marked like scales, and the bird is named for them.",
+   "key_sha256": "4e8ca4e9672d6f96e2e65eb7f43700f1fa754abd5c02d35230047252df91ff5e",
+   "note": "Grounds: \"Its name is […].\" Dropping \"distinct\" is a leaving-out, not a fault.",
+   "rests_on": [
+    "wp:lead/p1/s3"
+   ]
+  },
+  {
+   "bird": "Lonchura punctulata",
+   "fact": "lead2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It is a finch about the size of a sparrow, and its home is tropical Asia.",
+   "key_sha256": "1aa6380f5a68d4ae8fb1c5257d4e7f7f6e41e329d823526b996159bfa28cff75",
+   "note": "Grounds: \"a sparrow-sized […]\"; \"about the size of a sparrow\" is a plain rewording.",
+   "rests_on": [
+    "wp:lead/p1/s1"
+   ]
+  },
+  {
+   "bird": "Lonchura punctulata",
+   "fact": "len",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its length: about 11–12 cm",
+   "key_sha256": "aa5d5b965c7daef4a3e19ac4f4a0ae3f33193dd7b8de746fc9f7e0b454ce6e01",
+   "note": "Grounds: \"about 11–12 […]\". The hedge, number, unit and span all match.",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Lonchura punctulata",
+   "fact": "lead3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A young bird looks different: pale brown above, without the grown bird’s dark head, and plain buff below. It can be mistaken for the young of other munias.",
+   "key_sha256": "6a48d638cf9aaf32a470a3d08d2f5f300ab81189d3c8754e2faf9515362fc85d",
+   "note": "Grounds: \"pale brown upperparts […]\". The line keeps \"can\" and only leaves out the named species and places.",
+   "rests_on": [
+    "wp:Description/p2/s1"
+   ]
+  },
+  {
+   "bird": "Lonchura punctulata",
+   "fact": "weight",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "How heavy: 12–16 g",
+   "key_sha256": "718f4c67ad64d7925b55ded860a54d39e1fc5b16fbb0a0c1b180faa27964e57c",
+   "note": "Grounds: \"weighs 12–16 grams\". The line adds no hedge the sentence lacks, and the span matches.",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Lonchura punctulata",
+   "fact": "look1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A grown bird is brown above, with a head of darker brown; below it is white, and the scale marks are dark. Its dark bill is short and stubby, as is usual in birds that eat grain. Male and female look alike, though the male’s markings underneath are darker, and so is his throat.",
+   "key_sha256": "51948e09aeb7a73e352a0240e9c8c366c8fe75dd62d829b04426463801eb27c8",
+   "note": "Each part has its ground: \"stubby dark bill […]\", and \"males have darker […]\".",
+   "rests_on": [
+    "wp:Description/p1/s2",
+    "wp:Description/p1/s3",
+    "wp:Description/p1/s4"
+   ]
+  },
+  {
+   "bird": "Lonchura punctulata",
+   "fact": "size-book",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1880 book on the birds of Sri Lanka gives these measures of the grown male and female:",
+   "key_sha256": "4702f0ac64da48420ad18d328d9ac11a728c1aaa6ba0c7e82af538eead12d72a",
+   "note": "Grounds: \"Adult male and female. Length 5·1 inches...\" from Legge, A History of the Birds of Ceylon, 1880. The kind of book, the year and the subject (Ceylon, now Sri Lanka) are right.",
+   "rests_on": [
+    "size1"
+   ]
+  },
+  {
+   "bird": "Lonchura punctulata",
+   "fact": "hab1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Many kinds of country suit it, though it usually stays near grassland and water.",
+   "key_sha256": "dffc7a5cdb98f61df28870be3d70019ba60b3835f7e854e7650d85897d985d69",
+   "note": "Grounds: \"found in a […]\". The line keeps \"usually\".",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s1"
+   ]
+  },
+  {
+   "bird": "Lonchura punctulata",
+   "fact": "hab1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Mostly it is a bird of the plains. It can be seen in the Himalayan foothills as well, where it may live at heights near 2,500 m; the Nilgiris have it as high as 2,100 m in summer.",
+   "key_sha256": "ce1887920a0453bd7c654cc7ef33745fd061c838eaab1023a4fcceeecbceb0e7",
+   "note": "Grounds: \"found mainly on […]\", and Nilgiris \"up to 2,100 m... during the summer\". The line keeps the hedges \"mostly\" and \"may\", and \"as high as\" matches \"up to\".",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s3"
+   ]
+  },
+  {
+   "bird": "Lonchura punctulata",
+   "fact": "hab2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In Sri Lanka, an 1880 book found it chiefly on open land: grass fields and pastures, gardens and the yards around villages, rice fields, and the “patna-hills” of the Central Province.",
+   "key_sha256": "a8584db9eb0abff81f99461b17b532852a6c8d8f1042f249a8d42c2c25fc8e9b",
+   "note": "Grounds (Legge 1880, Ceylon): \"chiefly frequents open land, grass- and pasture-fields, gardens and compounds around native villages, paddy-fields, and patna-hills in the Central Province\". The line keeps \"chiefly\" and the list.",
+   "rests_on": [
+    "habitat3"
+   ]
+  },
+  {
+   "bird": "Lonchura punctulata",
+   "fact": "hab2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The same book says it roosts in companies among the branches of shrubs and low trees, and that lime and orange trees are favourites.",
+   "key_sha256": "db5ed606895b09bd1dc137321fced115a759a6a1a948d5e59d2715bcfdfeb33e",
+   "note": "Matches \"roosts in companies among the branches of shrubs and low trees, the lime and orange being favourite resorts.\" The grounds do not show which book \"the same book\" points back to, so that part could not be checked.",
+   "rests_on": [
+    "habits2"
+   ]
+  },
+  {
+   "bird": "Lonchura punctulata",
+   "fact": "food1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Grass seeds are its main food. It also eats small berries, those of Lantana for one, and insects.",
+   "key_sha256": "006afd07f97202bfdb9ec99052fb04edc2e99433125e422a6442796058640035",
+   "note": "\"eats mainly grass […]\" supports grass seeds as the main food, with berries (\"such as […] besides.",
+   "rests_on": [
+    "wp:Food_and_foraging/p1/s1",
+    "wp:lead/p2/s1"
+   ]
+  },
+  {
+   "bird": "Lonchura punctulata",
+   "fact": "food1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Before the breeding season it may eat algae too, a food rich in protein; some other munias do the same.",
+   "key_sha256": "cd8d075a561df63cb0f62758d74f1f8bb4ac02b58485dc00cdc2f0f6ff8b7d17",
+   "note": "The hedge \"may\" is kept, and \"Like some other munias\", \"a rich protein source\" and \"prior to the […]\" are all carried over.",
+   "rests_on": [
+    "wp:Food_and_foraging/p1/s3"
+   ]
+  },
+  {
+   "bird": "Lonchura punctulata",
+   "fact": "food2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1880 book on the birds of Sri Lanka says it feeds on the ground in large flocks, the birds close together, and calls it very destructive to the rice: it settles on the stalk and picks out the grain, in spite of shouting watch-boys, scarecrows and loud bamboo clappers.",
+   "key_sha256": "4f899013b3bc388fbf047f3c155fcfe4d54a59890323beba0bd0413c6cf23481",
+   "note": "Ceylon is Sri Lanka and paddy is rice; \"large flocks\", \"feeding in close contact on the ground\", \"very destructive\", \"alighting on the stalk and picking out the grain\", and the watch-boys, scarecrows and bamboo clappers all stand in the 1880 Legge text.",
+   "rests_on": [
+    "food1",
+    "food2"
+   ]
+  },
+  {
+   "bird": "Lonchura punctulata",
+   "fact": "clutch",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Eggs in a clutch: usually 4–6 eggs",
+   "key_sha256": "18f38b9518fcb6c0502fe0cd7d06290b10eb0c430f377b339a8e59109b5a283d",
+   "note": "Matches \"usually contain four […]\", with the hedge \"usually\" kept.",
+   "rests_on": [
+    "wp:Breeding/p3/s1"
+   ]
+  },
+  {
+   "bird": "Lonchura punctulata",
+   "fact": "incub",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Days until the eggs hatch: 10–16 days",
+   "key_sha256": "ea9d48e52775bb23f7620f3f274a9192861f79904bcdf546f08e565f4f44cd63",
+   "note": "Matches \"hatch in 10 […].\"",
+   "rests_on": [
+    "wp:Breeding/p3/s2"
+   ]
+  },
+  {
+   "bird": "Lonchura punctulata",
+   "fact": "nest1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The nest is a big dome with its door at the side, woven loosely out of grass blades or of leaves, bamboo leaves among them. It sits in a tree, or beneath a house’s eaves. Male and female build it together.",
+   "key_sha256": "bfb38b43914a170b42886516e351591cf777f79c488b64981e05adf28f089b64",
+   "note": "Matches \"large domed structure […]\" and \"Both sexes build […].\"",
+   "rests_on": [
+    "wp:Breeding/p2/s8",
+    "wp:Breeding/p3/s2"
+   ]
+  },
+  {
+   "bird": "Lonchura punctulata",
+   "fact": "eggs1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Male and female both sit on the eggs. A clutch can hold as many as ten. An 1880 book on the birds of Sri Lanka describes the eggs as oval, pure white and quite glossy.",
+   "key_sha256": "43f0e7d0cd682dc1b10428c07f8844161b428aec61d4c51bc590184462579e13",
+   "note": "Matches \"Both sexes ... incubate the eggs\" and \"can contain up […]\"; the 1880 Legge text gives \"ovals in shape, and pure white, with a considerable gloss.\"",
+   "rests_on": [
+    "wp:Breeding/p3/s2",
+    "wp:Breeding/p3/s1",
+    "nest5"
+   ]
+  },
+  {
+   "bird": "Lonchura punctulata",
+   "fact": "season",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It breeds in the rainy season of summer; in India mainly from June to August, and in October as well. The time can vary.",
+   "key_sha256": "cce5f4ed05e3c644a35a451af766bd95ccc5ec87fbf53131089d7022a1a2a4e1",
+   "note": "Matches \"during the summer […]\", with \"mainly\" and \"can vary\" kept.",
+   "rests_on": [
+    "wp:Breeding/p1/s1"
+   ]
+  },
+  {
+   "bird": "Lonchura punctulata",
+   "fact": "season-b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In Sri Lanka, by an 1880 book, these birds breed nearly all the year round, with April to July perhaps the favourite season.",
+   "key_sha256": "3bcce4a3582260252a0d1dbc0d829af41dd82df199ccd55e175b5ce6ef96b960",
+   "note": "Legge's 1880 book on Ceylon says \"pretty well all the year round, but the favourite season is perhaps from April to July\"; both the hedge \"perhaps\" and the sense of \"pretty well\" are kept.",
+   "rests_on": [
+    "nest19"
+   ]
+  },
+  {
+   "bird": "Lonchura punctulata",
+   "fact": "flock",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "A flock: up to 100 birds",
+   "key_sha256": "343c5c94da543849af964ebaac66f9ee78ac13b0d48afd2ce4ee718835f667b9",
+   "note": "\"as many as […]\" is given as \"up to 100 birds\"; the number and the hedge are both kept.",
+   "rests_on": [
+    "wp:Sociality/p1/s1"
+   ]
+  },
+  {
+   "bird": "Lonchura punctulata",
+   "fact": "roost",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "At a shared roost they sit side by side, touching one another, and the bird on the outside often pushes in towards the middle. Birds of a flock sometimes preen one another, usually only about the face and neck.",
+   "key_sha256": "592e4f9fd48827f08311c22150fca7b1c35b30d6dcd1ad937e81a2389079de73",
+   "note": "\"sit side by […]\", \"sometimes preen each other\" and \"usually limited to […]\" are all carried, hedges kept.",
+   "rests_on": [
+    "wp:Sociality/p2/s1",
+    "wp:Sociality/p2/s2",
+    "wp:Sociality/p2/s3",
+    "wp:Sociality/p2/s4"
+   ]
+  },
+  {
+   "bird": "Lonchura punctulata",
+   "fact": "song",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The male’s song is very soft and can be heard only from close by; it is complex and it varies. He sings sitting upright, the feathers of his head raised.",
+   "key_sha256": "4767661d1cebc0403bde929dabf848c1b4d3a45ae7d996efec3b4de2dbc1c67b",
+   "note": "\"very soft but […]\" and \"erect with the […]\" match the line.",
+   "rests_on": [
+    "wp:Breeding/p1/s3",
+    "wp:Breeding/p1/s5"
+   ]
+  },
+  {
+   "bird": "Lonchura punctulata",
+   "fact": "which",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Sri Lanka is filled whole: the book has the bird abundant in the island’s north and south and on both its coasts. India is filled whole, though the book says that in the continental part the bird ranges more towards the east than the west. The stretch the book gives from Lower Bengal to the country below the Himalayas gets no fill of its own.",
+   "key_sha256": "93acd2677a3705d38b7f233e1115801a55f26f95ab72548d6d08cd99ad21f128",
+   "note": "Ceylon is Sri Lanka, and the book has the bird abundant in the island's north, south and both coasts. \"In India it is very abundant … ranging more towards the east of the continental portion\" is given faithfully. The legend shows no fill drawn from the Lower Bengal to sub-Himalayan sentence.",
+   "rests_on": [
+    "range1",
+    "range2",
+    "range5",
+    "range9"
+   ]
+  },
+  {
+   "bird": "Lonchura punctulata",
+   "fact": "rng1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its natural home is Asia alone. The range begins with India and Sri Lanka and runs east as far as Indonesia and the Philippines.",
+   "key_sha256": "573e0f281edc8d1d2a3f4d0cfa3d1e44a3d671e34d068afe14c7015da78899f4",
+   "note": "\"endemic to Asia […]\" matches the line.",
+   "rests_on": [
+    "wp:lead/p3/s1"
+   ]
+  },
+  {
+   "bird": "Lonchura punctulata",
+   "fact": "rng1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Over its large range 11 subspecies are recognised. Among its populations are those of the eastern Himalayas, of southern China, of Thailand, of the Philippines, and of Singapore and Sumatra; island populations live on Java, Bali, Lombok, Sulawesi and Flores, among others.",
+   "key_sha256": "06c638c1bd8570c2e0635d1667148c5a4645847121e257b0514a3ae598de8995",
+   "note": "\"11 recognised subspecies\" is kept. The named populations and islands (Java, Bali, Lombok, Sulawesi, Flores) all stand in the grounds, and \"among others\" covers what is left out.",
+   "rests_on": [
+    "wp:Taxonomy/p2/s1",
+    "wp:Taxonomy/p2/s4",
+    "wp:Taxonomy/p2/s5"
+   ]
+  },
+  {
+   "bird": "Lonchura punctulata",
+   "fact": "rng2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In Pakistan it lives only in a narrow belt: Swat is its western end and Lahore the other, and it avoids the desert. In Kashmir it has been seen too, but rarely.",
+   "key_sha256": "df1e4293ea6b7e0828aadb9cc3f098a7d8b35bb206ddfd9f8d35957f6306a2bf",
+   "note": "\"restricted to a […]\" match the line.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s4",
+    "wp:Distribution_and_habitat/p1/s5"
+   ]
+  },
+  {
+   "bird": "Lonchura punctulata",
+   "fact": "rng2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1880 book calls it the most numerous munia of Sri Lanka, abundant in the island’s north and south and on both coasts, by the sea as much as inland; in India, it says, the bird is very abundant.",
+   "key_sha256": "f0c41d1cd89181ea835955c79fad1079533b1710c0c7367db75812f6d02a837f",
+   "note": "The book is Legge's of 1880. \"most numerous of the family of Munias inhabiting Ceylon\", \"north and south … east and west coasts, frequenting the sea-board as much as the interior\" and \"In India it is very abundant\" match the line.",
+   "rests_on": [
+    "range1",
+    "range2",
+    "range5"
+   ]
+  },
+  {
+   "bird": "Lonchura punctulata",
+   "fact": "rng3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It is a popular cage bird, and people have taken it to other regions of the world. Birds that escaped now live wild there: in Puerto Rico since 1971 and in Hawaii since 1883, on Hispaniola, in Japan, in parts of Australia, and in the southern United States, mainly Florida and California.",
+   "key_sha256": "b6d485bc0b9dd7b9ab83a75b70b5c3d617bb248cdfa741166db9f3ba6329607f",
+   "note": "\"Escaped cagebirds established […]\" carries those places. \"feral populations … Hispaniola, as well […]\" carries the rest, with introduction \"due to its […]\".",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p2/s2",
+    "wp:Distribution_and_habitat/p2/s4",
+    "wp:lead/p3/s2"
+   ]
+  },
+  {
+   "bird": "Lonchura punctulata",
+   "fact": "con1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It is an abundant bird with an extremely large range. Nobody has put a number on its population, but it is large and stable. Some populations have shrunk, however, as more birds are caught for cages.",
+   "key_sha256": "f8d6ceb7ed50bd1d3650a61fee5230f2f55ec09b0d024036ecaa1491fdde3c8f",
+   "note": "\"abundant species\", \"extremely large range\", \"unquantified, is large […]\" and \"some populations are […]\" match the line.",
+   "rests_on": [
+    "wp:Conservation/p1/s1",
+    "wp:Conservation/p1/s2",
+    "wp:Conservation/p1/s4"
+   ]
+  },
+  {
+   "bird": "Lonchura punctulata",
+   "fact": "con2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It is looked on as a pest of farming in many areas: it feeds in big flocks on grain crops such as rice. In India’s rice fields, where it is especially common, it is held to be a minor pest, because it feeds on the grain.",
+   "key_sha256": "7727737ef6ffbca66e834ae7316f4328fd3725bcf506fbb540f1777414e99fdc",
+   "note": "Grounds: \"In many areas […]\" and \"especially common in […]\"; the line matches both.",
+   "rests_on": [
+    "wp:Conservation/p2/s1",
+    "wp:Distribution_and_habitat/p1/s2"
+   ]
+  },
+  {
+   "bird": "Lonchura punctulata",
+   "fact": "con3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "For Buddhist rituals of setting living creatures free, great numbers of these munias are trapped in Southeast Asia. Most are let go in the end, yet up to 90 of every 100 may die after their release.",
+   "key_sha256": "e3664bdec56fbb4bbbaddf0458deb8c7a8133c495f64923c992ea5d55d2a52d8",
+   "note": "Grounds: \"trapped in large […]\" in Southeast Asia, and \"most birds are […]%\" is kept as \"up to 90 of every 100 may die\".",
+   "rests_on": [
+    "wp:Conservation/p2/s2",
+    "wp:Conservation/p2/s3"
+   ]
+  },
+  {
+   "bird": "Lonchura punctulata",
+   "fact": "ff1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In Southern California it brings up another bird’s chicks as if they were its own. The pin-tailed whydah, a parasitic bird, uses it widely there as a host for its young. Both birds are feral in that place, and in their home ranges the two do not meet.",
+   "key_sha256": "160ed310f5c11ed00b909baf4a67283b2ffe37895bc12c83a9e713e720c19800",
+   "note": "Grounds: \"extensively used as […]\" and \"do not naturally […]\"; all are carried.",
+   "rests_on": [
+    "wp:Breeding/p4/s1",
+    "wp:Breeding/p4/s2"
+   ]
+  },
+  {
+   "bird": "Lonchura punctulata",
+   "fact": "ff2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "An 1880 book tells how fast a nest goes up: large ones, more than a foot across, were built in a few days, the birds working without a stop and flying about with huge straws streaming behind them. The book passes on another writer’s word, Layard’s, of thirty or forty nests in one tree.",
+   "key_sha256": "dce73aebd9ba37fa3362ae46d213290ebe77e69500e55196552a313aa87dd41f",
+   "note": "The book says \"Some large nests frequently measure more than a foot in diameter\". The line's \"large ones, more than a foot across, were built in a few days\" drops \"some\" and \"frequently\" and can be read of all large nests. The 1880 book and Layard's \"thirty or forty nests\" are right.",
+   "rests_on": [
+    "nest4",
+    "nest6"
+   ]
+  },
+  {
+   "bird": "Lonchura punctulata",
+   "fact": "ff3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Because it is easy to keep, this munia is popular with people who study behaviour. A feeding bird can search for food by itself, or watch for flock-mates with a find and join them; in such studies the finders are called producers, and scroungers are the ones that take food a producer has found.",
+   "key_sha256": "de8105a1594a478bd6977c7a526c7b34c9df51ecb57cc7fc64701d5d7a6a7799",
+   "note": "Grounds: \"ease of maintaining […]\". The line leaves out physiology, which is allowed.",
+   "rests_on": [
+    "wp:Food_and_foraging/p2/s1",
+    "wp:Foraging_models/p1/s1",
+    "wp:Specialised_foraging/p1/s2"
+   ]
+  },
+  {
+   "bird": "Lonchura punctulata",
+   "fact": "nam1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In 1743 George Edwards, an English naturalist, pictured and described it; the name he used for it in English was Gowry Bird. Carl Linnaeus gave it its scientific name in 1758: Loxia punctulata, for he grouped it with the crossbills.",
+   "key_sha256": "17b7a6456892da73b40fcd0246549f81f78c16c9822c3125c16e61234c4b43b0",
+   "note": "Grounds: Edwards in 1743 gave \"an illustration and […]\" and \"used the English […]'\". Linnaeus in 1758 \"placed [it] with the crossbills […]\" and \"coined the binomial […]\".",
+   "rests_on": [
+    "wp:Taxonomy/p1/s1",
+    "wp:Taxonomy/p1/s2",
+    "wp:Taxonomy/p1/s4",
+    "wp:Taxonomy/p1/s5"
+   ]
+  },
+  {
+   "bird": "Lonchura punctulata",
+   "fact": "nam2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Today its genus is Lonchura, a name made of two Ancient Greek words: lonkhē, a spear-head or lance, and oura, a tail. The species name comes from the Modern Latin punctulatus, which means spotted or dotted.",
+   "key_sha256": "ba5e905734d8adff9f5b8c9ae70592598c41714bc3d3bcb9cd96e0427eb58d82",
+   "note": "Grounds: \"Lonchura combines the […]'\" and \"Modern Latin punctulatus […]'\".",
+   "rests_on": [
+    "wp:Taxonomy/p1/s7",
+    "wp:Taxonomy/p1/s8",
+    "wp:Taxonomy/p1/s9"
+   ]
+  },
+  {
+   "bird": "Lonchura punctulata",
+   "fact": "nam3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It is also called the spotted munia, and the pet trade knows it as spice finch or nutmeg mannikin. Its name in the Philippines is mayang pakíng.",
+   "key_sha256": "115710952bbf60bdfc93e67d88f2ec22eb4e4aadc9044fc123fb5b0784bdd30d",
+   "note": "Grounds: \"scaly-breasted munia […])\".",
+   "rests_on": [
+    "wp:lead/p1/s1",
+    "wp:lead/p3/s1"
+   ]
+  },
+  {
+   "bird": "Lonchura punctulata",
+   "fact": "nam4",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1880 book heads its account “Munia punctulata”, the Spotted Munia, and lists other English names: Cowry Grosbeak, with a plate of Edwards’s as its source, the Reddish Indian Finch, and the Barred Munia.",
+   "key_sha256": "a0b8f67a49322ba066c8af6c81e1d2b10e6a61424da5115202a32587efcb68a2",
+   "note": "The 1880 Legge book heads \"MUNIA PUNCTULATA. (THE SPOTTED MUNIA.)\" and lists \"Cowry Grosbeak, Edwards, Birds, pl. 40; The Reddish Indian Finch, Kelaart; The Barred Munia of some\". Leaving out \"of some\" and Kelaart is an allowed omission.",
+   "rests_on": [
+    "H:s",
+    "name5"
+   ]
+  },
+  {
+   "bird": "Lonchura punctulata",
+   "fact": "nam4b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The same book gives its names in Sri Lanka: Wé-kurulla in Sinhalese, Tinna kuruvi among the Tamils, and Pastro de Neli among the Portuguese of the island.",
+   "key_sha256": "a7d5ab8945bc5242092b4d3f61925a1da9ebb72dbedd1b365926783e9abe52a9",
+   "note": "Ground: \"Wé-kurulla, Sinhalese; Tinna kuruvi, Tamils; Pastro de Neli, Portuguese in Ceylon\", from the same 1880 book; the line matches it.",
+   "rests_on": [
+    "name6"
+   ]
+  },
+  {
+   "bird": "Lonchura punctulata",
+   "fact": "nf-span",
+   "kind": "none",
+   "round": "601",
+   "verdict": "true",
+   "line": "Looked for, and not found: a wingspan. Read for it: Wikipedia, “Scaly-breasted munia”, the revision of 30 November 2026: no sentence gives one. Wikidata, item Q36197, revision 2570981814: no wingspan. Legge, 1880, vol. 2, p. 656: the only measure of a wing is “wing 2·1 to 2·25”; no spread of the wings is given.",
+   "key_sha256": "ea60e6840248600f3adc703c003d41588c320685c9f5332ee12868751690983f",
+   "note": "No sentence, list, table, caption or box entry of the article gives a wingspan. The Wikidata statements include no P2050. The book's only wing measure is \"wing 2·1 to 2·25\" (p. 656), which is a wing length, not a spread."
+  },
+  {
+   "bird": "Lonchura punctulata",
+   "fact": "note-1",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The words under the pictures are Wikipedia’s. A beetle stands for “insects”.",
+   "key_sha256": "263b6e52d0ef7d63d75146367c198efaf8f377fa5898386e6f13dad24114b706",
+   "note": "The three words come from \"feeds mainly on […]\". The flying-beetle picture is marked a stand-in, and the line says so.",
+   "rests_on": [
+    "wp:Food_and_foraging/p1/s1",
+    "wp:Food_and_foraging/p1/s1",
+    "wp:Food_and_foraging/p1/s1"
+   ]
+  },
+  {
+   "bird": "Lonchura punctulata",
+   "fact": "note-2",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "Sri Lanka and India are filled from a book of 1880; the places marked “Wikipedia” from sentences of the article on the bird’s populations. Those sentences put the bird in Pakistan and Iran as well, west of India, where the first line below starts its range. Pakistan is filled whole, though the bird lives only in a narrow belt of it. Of Indonesia only Sumatra, Java, Bali and Sulawesi are filled; Lombok and Flores, named below, are not: the map has no area for either island by itself. Not filled either: Asia, tropical Asia and Southeast Asia as wholes; the eastern Himalayas, a range of mountains; China, of which only the south is named; Kashmir, where the bird has been seen only rarely. No fill is made for the lands people carried it to: the United States with Hawaii, Puerto Rico, Hispaniola, Japan and Australia.",
+   "key_sha256": "3ad0a2476a2b44ec73d62f9e8ebbd16f04131040f7cfb88f67221f334f004709",
+   "note": "Each claim is borne out by its grounds: Legge 1880 for Ceylon and India; \"including Pakistan, India, Iran\"; \"restricted to a […]\"; \"yunnanensis of southern China\"; \"observed in Kashmir […]\"; and the introduced lands. The fill list holds Sumatran, Javan, Bali and Sulawesi provinces but no area for Lombok or Flores alone.",
+   "rests_on": [
+    "range1",
+    "range5",
+    "wp:Taxonomy/p2/s2",
+    "wp:Taxonomy/p2/s2",
+    "wp:Taxonomy/p2/s2",
+    "wp:Taxonomy/p2/s4",
+    "wp:Taxonomy/p2/s4",
+    "wp:Taxonomy/p2/s4",
+    "wp:Taxonomy/p2/s5",
+    "wp:Taxonomy/p2/s5",
+    "wp:lead/p1/s1",
+    "wp:lead/p3/s1",
+    "wp:Taxonomy/p2/s1",
+    "wp:Taxonomy/p2/s4",
+    "wp:Taxonomy/p2/s5",
+    "wp:Distribution_and_habitat/p1/s4",
+    "wp:Distribution_and_habitat/p1/s5",
+    "wp:Distribution_and_habitat/p2/s2",
+    "wp:Distribution_and_habitat/p2/s4",
+    "wp:lead/p3/s2",
+    "wp:Conservation/p2/s2",
+    "wp:Conservation/p2/s3",
+    "wp:Breeding/p4/s1",
+    "wp:Breeding/p4/s2"
+   ]
+  },
+  {
+   "bird": "Lonchura punctulata",
+   "fact": "map-1",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Sri Lanka” (a country of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “the most numerous of the family of Munias inhabiting Ceylon”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "28d7ffef86d725024a11f3b6bdc5d861e27b6c9d6ed66920fd5cb807a48df0d5",
+   "note": "\"the most numerous of the family of Munias inhabiting Ceylon\": Ceylon is the older name of Sri Lanka, and \"inhabiting\" says the bird lives there.",
+   "rests_on": [
+    "range1"
+   ]
+  },
+  {
+   "bird": "Lonchura punctulata",
+   "fact": "map-2",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “India” (a country of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “In India it is very abundant”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "474080c9e2161be330523d8d1afc1b26566ff444103d33da974c30e998e20156",
+   "note": "\"In India it is very abundant, inhabiting the peninsula throughout\" says the bird is found in India. The book may mean only parts of the present-day area, which is no fault under the rule.",
+   "rests_on": [
+    "range5"
+   ]
+  },
+  {
+   "bird": "Lonchura punctulata",
+   "fact": "map-3",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Pakistan” is filled and listed under “Lives”, for these words of Wikipedia’s: “Pakistan”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "55afa13e3d6b69cd40ffd8856c62b247307a6eedf106d2e97ef75ad3c7173f81",
+   "note": "\"the nominate form […]\" names Pakistan as a place the bird is found, without a hedge.",
+   "rests_on": [
+    "wp:Taxonomy/p2/s2"
+   ]
+  },
+  {
+   "bird": "Lonchura punctulata",
+   "fact": "map-4",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Iran” is filled and listed under “Lives”, for these words of Wikipedia’s: “Iran”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "fe01325398434903007eb7ce688af52ecd3dc1dc5229c467126f22bb243533cc",
+   "note": "The same sentence lists Iran (\"including Pakistan, India, Iran\") as a place where the nominate form is found.",
+   "rests_on": [
+    "wp:Taxonomy/p2/s2"
+   ]
+  },
+  {
+   "bird": "Lonchura punctulata",
+   "fact": "map-5",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the areas “Nepal” and “Bangladesh” are filled and listed under “Lives”, for these words of Wikipedia’s: “Nepal, Bangladesh”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "709b3c0cbc8b314e9555992d82a0f561fea46aa3728ff19d90a2676c2ddf60c6",
+   "note": "The same sentence lists \"Nepal, Bangladesh\" as places where the nominate form is found.",
+   "rests_on": [
+    "wp:Taxonomy/p2/s2"
+   ]
+  },
+  {
+   "bird": "Lonchura punctulata",
+   "fact": "map-6",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Thailand” is filled and listed under “Lives”, for these words of Wikipedia’s: “Thailand”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "3d28ceb7ace5cf2c5e17599d89c960a125edc41e6dd7ef7123ea7a988173edb7",
+   "note": "\"topela of Thailand\" names Thailand as the land of a population of the bird.",
+   "rests_on": [
+    "wp:Taxonomy/p2/s4"
+   ]
+  },
+  {
+   "bird": "Lonchura punctulata",
+   "fact": "map-7",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Philippines” is filled and listed under “Lives”, for these words of Wikipedia’s: “Philippines”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "a1b9e2695d38c675c33dcda69474928490894e6edaac59a6e59c16a3135c4a37",
+   "note": "\"cabanisi of the Philippines\" names the Philippines as the land of a population of the bird.",
+   "rests_on": [
+    "wp:Taxonomy/p2/s4"
+   ]
+  },
+  {
+   "bird": "Lonchura punctulata",
+   "fact": "map-8",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the areas “Singapore”, “Aceh”, “Sumatera Utara”, “Sumatera Barat”, “Riau”, “Jambi”, “Sumatera Selatan”, “Bengkulu” and “Lampung” are filled and listed under “Lives”, for these words of Wikipedia’s: “Singapore and Sumatra”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "aca7f3b0f9d93cd562ffa281df5d2032813d49bbfcf7d2ffa3c3c39596a45635",
+   "note": "\"fretensis of Singapore […]\" names both lands as the home of a population of the bird, with no hedge. The filled provinces are those of Sumatra.",
+   "rests_on": [
+    "wp:Taxonomy/p2/s4"
+   ]
+  },
+  {
+   "bird": "Lonchura punctulata",
+   "fact": "map-9",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the areas “Banten”, “Jakarta Raya”, “Jawa Barat”, “Jawa Tengah”, “Yogyakarta”, “Jawa Timur” and “Bali” are filled and listed under “Lives”, for these words of Wikipedia’s: “Java, Bali”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "f8151ee6fefdc267633d6d5c9d84b69e584156174218279bde33eb10ae49405e",
+   "note": "\"nisoria (Java, Bali […])\" names Java and Bali as places of the bird without a hedge. The six Java provinces and Bali match those words.",
+   "rests_on": [
+    "wp:Taxonomy/p2/s5"
+   ]
+  },
+  {
+   "bird": "Lonchura punctulata",
+   "fact": "map-10",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the areas “Sulawesi Utara”, “Gorontalo”, “Sulawesi Tengah”, “Sulawesi Barat”, “Sulawesi Selatan” and “Sulawesi Tenggara” are filled and listed under “Lives”, for these words of Wikipedia’s: “Sulawesi”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "d2473a33658b624403b1a044852460b2d77e71bcc5fc90c0dd41a1a5a2cfd6ad",
+   "note": "\"particeps (Sulawesi)\" names Sulawesi as a place of the bird without a hedge. The six provinces filled are those of Sulawesi.",
+   "rests_on": [
+    "wp:Taxonomy/p2/s5"
+   ]
+  },
+  {
+   "bird": "Lonchura punctulata",
+   "fact": "status-read-1",
+   "kind": "status",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wikidata gives this bird the Red List status “least concern” (from the Red List’s edition of 2021). The sentence of Wikipedia’s given as the ground states no other Red List status of the bird, and no newer year for its Red List status: the page need not show it beside Wikidata’s.",
+   "key_sha256": "aec815969f0dedcc0b118a7776f2d13cbb4c0dc2c3f02c17a29dd69c097feedd",
+   "note": "\"listed as of […] IUCN\" gives the same status as Wikidata and no year.",
+   "rests_on": [
+    "wp:lead/p3/s3"
+   ]
+  },
+  {
+   "bird": "Lonchura punctulata",
+   "fact": "status-read-2",
+   "kind": "status",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wikidata gives this bird the Red List status “least concern” (from the Red List’s edition of 2021). The sentence of Wikipedia’s given as the ground states no other Red List status of the bird, and no newer year for its Red List status: the page need not show it beside Wikidata’s.",
+   "key_sha256": "d5d8ed7c88e67894c1f2f0b203f8fb6c210a546862f3993291c675d855c94817",
+   "note": "\"classified as least […]\" gives the same status and no year.",
+   "rests_on": [
+    "wp:Conservation/p1/s1"
+   ]
+  },
+  {
+   "bird": "Lonchura punctulata",
+   "fact": "status-read-3",
+   "kind": "status",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wikidata gives this bird the Red List status “least concern” (from the Red List’s edition of 2021). The sentence of Wikipedia’s given as the ground states no other Red List status of the bird, and no newer year for its Red List status: the page need not show it beside Wikidata’s.",
+   "key_sha256": "746b45b48d4069e6c87d06e49524fd371ed85ffe4e389f70057a63aa38ecb3a7",
+   "note": "\"not globally threatened\" names no other Red List category and no year, and it agrees with least concern.",
+   "rests_on": [
+    "wp:Conservation/p1/s3"
+   ]
+  },
+  {
+   "bird": "Lonchura punctulata",
+   "fact": "label-1",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "The scaly breast",
+   "key_sha256": "30150efbbedd267ad7cb221decc6bd4d1e698e77d56e663ae5ada5edb350e6c0",
+   "note": "\"Its name is […]\" carries a title about the scaly breast. The size and young-bird lines under it claim nothing more.",
+   "rests_on": [
+    "wp:lead/p1/s3",
+    "wp:lead/p1/s1",
+    "wp:Description/p1/s1",
+    "wp:Description/p2/s1"
+   ]
+  },
+  {
+   "bird": "Lonchura punctulata",
+   "fact": "label-2",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Size and look",
+   "key_sha256": "364c8b9d27caaf492a9df596ac9a092ecbca7c1569b04bf24f6b93d9a583d7e1",
+   "note": "What stands under the title gives the size (length 11–12 cm, weight 12–16 g, Legge's measures) and the look (\"brown upperparts\", \"dark brown head\", \"white with dark […]\").",
+   "rests_on": [
+    "wp:Description/p1/s1",
+    "wp:Description/p1/s2",
+    "wp:Description/p1/s3",
+    "wp:Description/p1/s4",
+    "size1",
+    "size1"
+   ]
+  },
+  {
+   "bird": "Lonchura punctulata",
+   "fact": "label-3",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the game card, the nest is:",
+   "key_sha256": "248b79cfcb03da0417a0a9ea502bf026f058f41350eb4da703d7f8016e7621a5",
+   "note": "\"The game card: nest: wild.\" The label only introduces what the card prints.",
+   "rests_on": [
+    "card:nest"
+   ]
+  },
+  {
+   "bird": "Lonchura punctulata",
+   "fact": "label-4",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its calls, in Wikipedia’s words",
+   "key_sha256": "63b79bed8b314c2e14fb72909360e6cd0cb103ed77257b62456ddc57b68e0940",
+   "note": "The words under the label, \"a short whistle […]\", are the article's own words about calls.",
+   "rests_on": [
+    "wp:Sociality/p1/s2"
+   ]
+  },
+  {
+   "bird": "Lonchura punctulata",
+   "fact": "ff2",
+   "kind": "say",
+   "round": "602",
+   "verdict": "true",
+   "line": "An 1880 book tells how fast a nest goes up. Some large nests, it says, frequently measure more than a foot across, yet the birds build them in a few days, working without a stop and flying about with huge straws streaming behind them. The book passes on another writer’s word, Layard’s, of thirty or forty nests in one tree.",
+   "key_sha256": "a50e8e489da242b921c10c9cdf717e43909e37edeeb7572c4b8da933c7f5f867",
+   "note": "The 1880 Legge book says 'Some large nests frequently measure more than a foot in diameter', built 'in a few days, working without cessation' with 'immense straws or grass-stalks … streaming after them'. It also says 'Layard speaks of thirty or forty nests being placed in one tree'; the line keeps the hedges and adds nothing.",
+   "rests_on": [
+    "nest4",
+    "nest6"
+   ]
+  }
+ ]
+}

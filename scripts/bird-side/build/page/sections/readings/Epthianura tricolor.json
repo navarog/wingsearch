@@ -1,0 +1,931 @@
+{
+ "about": "A second reader’s verdict on every line, note, title and name of a page in sections. Each reading is held to the very words read: “key_sha256” is the SHA-256 of the line, then “ ⟵ ”, then the words it rests on joined by “ ¦ ” (sections.reading_key); the generator makes those words anew from the pinned sources and looks the hash up. “rests_on” names where those words stand. The grounds themselves are not kept (they may be sentences of Wikipedia’s); a reader’s note is kept with any row of five words or more of such a sentence cut short. Written by tools/sections_readings.py.",
+ "readings": [
+  {
+   "bird": "Epthianura tricolor",
+   "fact": "lead1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "This small bird is found in Australia. A grown male wears brown feathers, with a red crown and red underparts, a white throat and a black mask round his eyes.",
+   "key_sha256": "7c80d7cd5debfbe1652e8c72e6e93267c4bd28764156e0d56a864f3782bb02f2",
+   "note": "The grounds say 'small bird found […]' and 'Adult males are […].' The line matches.",
+   "rests_on": [
+    "wp:lead/p1/s1",
+    "wp:Description/p1/s3"
+   ]
+  },
+  {
+   "bird": "Epthianura tricolor",
+   "fact": "len",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "How long: usually 10–13 cm",
+   "key_sha256": "d93424c28c0bd6e5640333ad1c3b320233dd030f2299dac8c3e579a9355a4695",
+   "note": "The grounds say 'usually 10–13 cm … in length'. The figure, the unit and the hedge 'usually' are kept.",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Epthianura tricolor",
+   "fact": "w",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its usual weight: 10–11 g",
+   "key_sha256": "e3042959923d7c2b0dc3c4c040314f9b6309759e578900de0722e6a33d6d8a1f",
+   "note": "The grounds say 'usually … 10–11 g … in weight'. The figure and the hedge are kept.",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Epthianura tricolor",
+   "fact": "lead2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The writer of an 1865 book met a fine male soon after sunrise on 11 December 1839. He tells what made him notice it:",
+   "key_sha256": "918d1cac5b1fcf24f42c43375dbea69f573068ccadeac1b0f1b61ae972f13920",
+   "note": "Gould's Handbook (1865) says 'soon after sunrise on the 11th of December 1839 … a fine male specimen … attracted my notice by the beauty of its colouring…'. The kind of source and the year are right, and the line leaves out the place.",
+   "rests_on": [
+    "food1"
+   ]
+  },
+  {
+   "bird": "Epthianura tricolor",
+   "fact": "lead3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A male is usually more brightly coloured than a female, in particular during the breeding season, so as to attract a mate. Females and young birds have much the same colours, with paler markings.",
+   "key_sha256": "c0d025466d43aaaa23e5976c1f1373119b48d3a5a030020165b4d9de05ece231",
+   "note": "The grounds say 'usually more brightly […]' and 'colored similarly, but […]'. Both hedge and reason are kept.",
+   "rests_on": [
+    "wp:Description/p1/s5",
+    "wp:Description/p1/s4"
+   ]
+  },
+  {
+   "bird": "Epthianura tricolor",
+   "fact": "lead3b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1865 book calls the male’s crown, breast and abdomen bright scarlet. The female, it says, has only a slight wash of scarlet, except on the upper tail-coverts, where it is as brilliant as the male’s.",
+   "key_sha256": "413deb28de3202d5f3f4a59045f7305263779b180a0641d0655d39080ce179bd",
+   "note": "The 1865 book says 'crown of the head, upper tail-coverts, breast, and abdomen bright scarlet' and the female has 'only a slight wash of the scarlet colouring, except on the upper tail-coverts, where it is as brilliant as in the male'. Leaving out the tail-coverts for the male is only an omission.",
+   "rests_on": [
+    "size1",
+    "look2"
+   ]
+  },
+  {
+   "bird": "Epthianura tricolor",
+   "fact": "look1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its legs are long and thin. Its bill is pointed and curves downward.",
+   "key_sha256": "45e32e42b54d0bba2de67563e4352f1dc0c8028d66a2c6a187fc6a46ed307889",
+   "note": "The grounds say 'long, thin legs […]'.",
+   "rests_on": [
+    "wp:Description/p1/s2"
+   ]
+  },
+  {
+   "bird": "Epthianura tricolor",
+   "fact": "look2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1865 book gives the male a dark brown back and tail, with a large white spot at the tip of each tail feather, and eyes with straw-white irises.",
+   "key_sha256": "d8eeea819c1234a8789d671f7f799ffca7a3d30755e9541b2a2b050fef29b473",
+   "note": "The 1865 book says 'back dark brown', 'tail dark brown, each feather having a large spot of white on the inner web at the tip' and 'irides straw-white'. The line leaves out 'inner web' but still places the spot at the tip.",
+   "rests_on": [
+    "size1"
+   ]
+  },
+  {
+   "bird": "Epthianura tricolor",
+   "fact": "look2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wikipedia’s article calls the male’s eye yellow.",
+   "key_sha256": "5615830b1d0d53eeaea77381084e6a5f37ee65701f463051bbed5d9a2a736299",
+   "note": "The article sentence says 'A male crimson […] … a yellow eye'.",
+   "rests_on": [
+    "wp:Similar_species/p1/s3"
+   ]
+  },
+  {
+   "bird": "Epthianura tricolor",
+   "fact": "robin",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It is often confused with a similar bird: the male of the Red-capped Robin. The robin’s body is black, with crimson on the chest and cap; it has white marks on the wings and a dark eye.",
+   "key_sha256": "365ffcac3f71b3b402d0509e465ad3c4e9116d9fd2c3a7eb0fd3ced65671ba97",
+   "note": "The grounds say 'similar to and […]' and 'the red-capped […]'.",
+   "rests_on": [
+    "wp:Similar_species/p1/s1",
+    "wp:Similar_species/p1/s3"
+   ]
+  },
+  {
+   "bird": "Epthianura tricolor",
+   "fact": "robin-b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Of the two bills, the chat’s is the longer and the thinner.",
+   "key_sha256": "58f26eaee2f7d6953b75dd0184db6bd5ec861fa55a34ffd20d177307c43ee1c7",
+   "note": "The grounds say \"the crimson chat's […]\". The line says the same of the two bills.",
+   "rests_on": [
+    "wp:Similar_species/p1/s4"
+   ]
+  },
+  {
+   "bird": "Epthianura tricolor",
+   "fact": "hab1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It lives in deserts and semi-arid country, in woodland and grassland, and in shrubland by the coast.",
+   "key_sha256": "160ec8c5df39bcafcc2bbc2500a8fd3c58da55f4e6b281089de4386d5353ad38",
+   "note": "The grounds name \"deserts, semi-arid […]\". The line gives these same habitats and only leaves out the range.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s1"
+   ]
+  },
+  {
+   "bird": "Epthianura tricolor",
+   "fact": "hab2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Samphire, acacia, bluebush and saltbush: it lives in shrubland of all these kinds.",
+   "key_sha256": "9b761abc438156547abc4f91d1977d3debe6fbef7fa64b6f46337a82710c32f9",
+   "note": "The grounds say \"various types of […]\". The line names the same four kinds.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s3"
+   ]
+  },
+  {
+   "bird": "Epthianura tricolor",
+   "fact": "hab2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Saltbush, mulga and Spinifex are plants often linked with it. One of them can usually be found near where the bird is seen.",
+   "key_sha256": "b4247418d25b2b108c148a7f346b6470c54420fbc4215b2809d960f71eef1f61",
+   "note": "The grounds say \"a saltbush, Spinifex […]\" and that these are \"plants often […]\". The line keeps both \"usually\" and \"often\".",
+   "rests_on": [
+    "wp:Similar_species/p1/s5"
+   ]
+  },
+  {
+   "bird": "Epthianura tricolor",
+   "fact": "hab3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "As a rule it tends to live at the edges of wet regions, where the land is drier.",
+   "key_sha256": "7cb3e28ac017d02c59c3ab2e032a692fc52f178c075711224feb62ded8c36b42",
+   "note": "The grounds say \"Generally, they tend […]\". \"As a rule\" and \"tends to\" keep both hedges.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s2"
+   ]
+  },
+  {
+   "bird": "Epthianura tricolor",
+   "fact": "hab3b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "When too little rain falls, it moves to wetter places.",
+   "key_sha256": "5c3dee6fcb086035e3df8c28a9b636a353945e0dd518915fe4b7d0190e205871",
+   "note": "The grounds say \"They move to […]\". The line leaves out the reason but adds nothing.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s4"
+   ]
+  },
+  {
+   "bird": "Epthianura tricolor",
+   "fact": "food1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It eats spiders and insects, in shrubs or on the ground.",
+   "key_sha256": "771f183559ea77753a07ed07069034508bb1e2e009444c9ea4257881b43c6e75",
+   "note": "The grounds say \"eat insects and […]\". The line says the same.",
+   "rests_on": [
+    "wp:Diet/p1/s1"
+   ]
+  },
+  {
+   "bird": "Epthianura tricolor",
+   "fact": "food2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It can also get nectar, or seeds, out of flowers near the ground.",
+   "key_sha256": "b07625a11b900270d7dc8268bbd254d2fe6d8be9db5737111545182bda06c050",
+   "note": "The grounds say \"they can use […]\". The line keeps \"can\" and the nectar-or-seeds choice.",
+   "rests_on": [
+    "wp:Diet/p1/s1"
+   ]
+  },
+  {
+   "bird": "Epthianura tricolor",
+   "fact": "incub",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Days the eggs are sat on: 12–13 days",
+   "key_sha256": "ea4e95c4d95a842ac8ec96c37dbd1b4caa07518175ba976935b71cea09236806",
+   "note": "The grounds say \"incubate the eggs […]\". The line has the same span and unit, and the right name for the figure.",
+   "rests_on": [
+    "wp:Breeding/p2/s4"
+   ]
+  },
+  {
+   "bird": "Epthianura tricolor",
+   "fact": "eggs1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The eggs are pink and white, with spots of brown-red. An egg measures 17 mm by 13 mm.",
+   "key_sha256": "36d52aecbedee1bc996fabbe6fc856b09a97e81d81e5ef6c3e8cc64817ffb114",
+   "note": "The grounds say \"pink and white […]\". The colours and size match.",
+   "rests_on": [
+    "wp:Breeding/p2/s3"
+   ]
+  },
+  {
+   "bird": "Epthianura tricolor",
+   "fact": "nest1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Male and female both help to build the nest: a cup set in a low shrub or in grass, close to the ground.",
+   "key_sha256": "4bcc3ccccc8b2a9988381693cf4cb6dffaa0734b762735db529ce9c5fd9b81af",
+   "note": "The ground reads \"both sexes help […]\", and the line says just that.",
+   "rests_on": [
+    "wp:Breeding/p2/s1"
+   ]
+  },
+  {
+   "bird": "Epthianura tricolor",
+   "fact": "nest1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It is usually built of twigs, grass, feathers, hair and rootlets.",
+   "key_sha256": "9ead1c1c2055a3556fd481b1bf1b050a0e6a86eb1fa0e3284bd283e525c50dbc",
+   "note": "The ground reads \"usually made with […]\". The line keeps the hedge \"usually\" and only reorders the list.",
+   "rests_on": [
+    "wp:Breeding/p2/s2"
+   ]
+  },
+  {
+   "bird": "Epthianura tricolor",
+   "fact": "care1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Both parents help to sit on the eggs. After hatching, the young are fed by their parents for two weeks; by then they are able to fly and to find their own food.",
+   "key_sha256": "9df354a23ac2fc3a7f47ace68ee21c45074e54691dcc0770821841b7c91b3521",
+   "note": "The ground says \"Both parents help […]\". The line leaves out the 12–13 days, which is no fault.",
+   "rests_on": [
+    "wp:Breeding/p2/s4"
+   ]
+  },
+  {
+   "bird": "Epthianura tricolor",
+   "fact": "care1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "August to October is the breeding time in the south. Further north, where it is drier, the birds breed after rain, at nearly any time.",
+   "key_sha256": "0ca6b619730975403068b17c01e40eafda36c1b9d39a60ef03e4e3192dd01f68",
+   "note": "The ground gives \"from August to […]\". The line's \"nearly any time\" keeps the hedge.",
+   "rests_on": [
+    "wp:Breeding/p1/s2"
+   ]
+  },
+  {
+   "bird": "Epthianura tricolor",
+   "fact": "beh1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It lives in small flocks, and the birds keep in pairs all year: in the breeding season and out of it.",
+   "key_sha256": "13ee2a4e785bf5c1de20fddbcd2f48469f4c906f108387d574089b9aca031260",
+   "note": "The ground reads \"found in small […]\", which matches the line's \"all year: in the breeding season and out of it\".",
+   "rests_on": [
+    "wp:Breeding/p1/s1"
+   ]
+  },
+  {
+   "bird": "Epthianura tricolor",
+   "fact": "beh1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A flock builds its nests in clusters. Male and female both defend them.",
+   "key_sha256": "97c290a7140db2bdf7be485f586586188c7a719e0e7d34249cc1951d38dc3ca8",
+   "note": "The ground reads \"These flocks form […]\", and the line says just that.",
+   "rests_on": [
+    "wp:Breeding/p1/s3"
+   ]
+  },
+  {
+   "bird": "Epthianura tricolor",
+   "fact": "beh2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "To keep up with the rain, flocks may roam widely round their range. Such roaming is a help in finding the best nectar and flowers.",
+   "key_sha256": "42cb04929dca5832548add5cd1f2d57d059202631abd18d2f56fd800e5a23957",
+   "note": "The grounds say \"may wander over […]\" and \"This nomadic movement […]\". The line keeps the hedge \"may\".",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s5",
+    "wp:Distribution_and_habitat/p1/s6"
+   ]
+  },
+  {
+   "bird": "Epthianura tricolor",
+   "fact": "beh2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "But they make no regular journeys with the seasons.",
+   "key_sha256": "1b20365f4468fe35a7a2f37713edebaa5fc39513177d1f39413eeb006605594f",
+   "note": "The ground reads \"chats do not […]\", which the line puts in plainer words.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s7"
+   ]
+  },
+  {
+   "bird": "Epthianura tricolor",
+   "fact": "beh3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It is usually seen on the ground or close to it, and it walks more often than it hops.",
+   "key_sha256": "dac962ed2452ed501b901166085844bd59604e667992a10f32d85030b55417a3",
+   "note": "The ground reads \"walk more often […]\". The line keeps the hedge \"usually\".",
+   "rests_on": [
+    "wp:Diet/p1/s2"
+   ]
+  },
+  {
+   "bird": "Epthianura tricolor",
+   "fact": "beh4",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "High whistles, such as “see” and “seet”, and soft twangs with a metallic ring, “dik-it-dik-it”: these make up most of its calls.",
+   "key_sha256": "8787b0686208f3912ab223c68a65103538721a2fe6bf641de8d82d196334dd1c",
+   "note": "The ground says \"Most calls are […]\\\")\". The line keeps \"most\" and \"such as\" and only changes the order.",
+   "rests_on": [
+    "wp:Breeding/p1/s4"
+   ]
+  },
+  {
+   "bird": "Epthianura tricolor",
+   "fact": "which",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "For the book’s words, South Australia is filled whole: a small collection made there held two of these birds. The forest lands near Peel’s River, the Liverpool Plains and the latitude that the book also names are not drawn.",
+   "key_sha256": "a6d2eb7f02ccea3ffd02b56148a52c34422c0acf4f4ed770a0fb59f26fb2a047",
+   "note": "The book says that in \"a small collection procured in South Australia by the late F. Strange, two other specimens occurred\", which supports \"Lives\" for South Australia. The map grounds list Peel's River, the Liverpool Plains and latitude 27° and 28° as named in the book but not drawn, as the line says.",
+   "rests_on": [
+    "range2",
+    "food1",
+    "voice1"
+   ]
+  },
+  {
+   "bird": "Epthianura tricolor",
+   "fact": "rng1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its home is the middle part of Australia. Westward it reaches the coast and eastward the Great Dividing Range; northward it reaches the tropics and southward the coast.",
+   "key_sha256": "eb52c028b2447809e15ec3e8d53ea3979219976e5240955aa34facecca8b2ec2",
+   "note": "The source says \"in the central […]\". The line restates this without adding anything.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s1"
+   ]
+  },
+  {
+   "bird": "Epthianura tricolor",
+   "fact": "rng2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The writer of an 1865 book met a male in the forest lands near Peel’s River, east of the Liverpool Plains. Two more birds, he says, were in a small collection made in South Australia.",
+   "key_sha256": "f64d23f3af9120902df631bc943e60e3e08d99a5bb1dec810e3843f3a10fad36",
+   "note": "The source has \"a fine male specimen of this bird attracted my notice\" in \"the forest lands near Peel's River to the eastward of Liverpool Plains\" and \"two other specimens\" in \"a small collection procured in South Australia\". The 1865 book year matches; the line gives no date for the 1839 meeting, so it adds none.",
+   "rests_on": [
+    "food1",
+    "range2"
+   ]
+  },
+  {
+   "bird": "Epthianura tricolor",
+   "fact": "rng2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A note in the same book tells of this species seen in considerable numbers about latitude 27° and 28°.",
+   "key_sha256": "825a5435d4d835c0971d52681035444d19a2bbd403bcc7824b56d399c762647a",
+   "note": "The book has \"In another note by this gentleman he states that he saw this species ... in considerable numbers about latitude 27° and 28°.\" Leaving out E. aurifrons is only an omission.",
+   "rests_on": [
+    "voice1"
+   ]
+  },
+  {
+   "bird": "Epthianura tricolor",
+   "fact": "status-wp",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The federal bodies concerned, and those of New South Wales, hold the bird’s conservation to be secure.",
+   "key_sha256": "7d4c67548a88f500b4529132ed3436878cce2e194f3c908b2361b05d66cbe576",
+   "note": "The source says \"According to relevant […].\"",
+   "rests_on": [
+    "wp:Similar_species/p1/s6"
+   ]
+  },
+  {
+   "bird": "Epthianura tricolor",
+   "fact": "con1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The one threat of any weight is that predators kill it.",
+   "key_sha256": "e8d18f98c3c0d9ca39d2bcc7db9474c379ec5b68a08b674e060ccd1a5985ec4e",
+   "note": "The source says \"Its only significant […].\"",
+   "rests_on": [
+    "wp:Similar_species/p1/s7"
+   ]
+  },
+  {
+   "bird": "Epthianura tricolor",
+   "fact": "con1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Cats, foxes and snakes prey on it, and so do larger birds such as ravens.",
+   "key_sha256": "6dbb46debe774bb37e0a098713486f2f2f5368463b2d9321912ec9196f2edf3c",
+   "note": "The source says \"Predators include cats […].\"",
+   "rests_on": [
+    "wp:Breeding/p2/s6"
+   ]
+  },
+  {
+   "bird": "Epthianura tricolor",
+   "fact": "con2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The writer of an 1865 book called it “this rare bird”.",
+   "key_sha256": "e1a7d45e62539917b08c1e8daee238dae7f0bb3c267b243c68d582c113fe54f3",
+   "note": "The 1865 Handbook has the words \"this rare bird\".",
+   "rests_on": [
+    "range2"
+   ]
+  },
+  {
+   "bird": "Epthianura tricolor",
+   "fact": "ff1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Either of the parents will pretend to be hurt when a predator comes close to the nest, to lead it away.",
+   "key_sha256": "410cd5db15892188fbd7963e8efb1f22ace8c1c5da616500e93c6dca84388300",
+   "note": "The source says \"either parent will […]\".",
+   "rests_on": [
+    "wp:Breeding/p2/s5"
+   ]
+  },
+  {
+   "bird": "Epthianura tricolor",
+   "fact": "ff2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The tip of its tongue is like a brush. The bird can use it to draw nectar out of flowers.",
+   "key_sha256": "77ff79ef6a2f0e74530bb1c58888e7da939624abb5aba36d0cb412ce1df859d4",
+   "note": "The source has \"a brush-like […]\" and \"can use their […]\". The hedge \"can\" is kept, and leaving out \"close to the ground\" is only an omission.",
+   "rests_on": [
+    "wp:Description/p1/s2",
+    "wp:Diet/p1/s1"
+   ]
+  },
+  {
+   "bird": "Epthianura tricolor",
+   "fact": "nam1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Other names for it are the tricoloured chat, the crimson-breasted nun and the saltbush canary.",
+   "key_sha256": "1127edc8bfcba99fb072a83fe976c6a80a562fdaff9dfa949bbe8f9964957e4a",
+   "note": "The grounds say: \"also known as […]\". The line gives the same three names in another order.",
+   "rests_on": [
+    "wp:lead/p1/s2"
+   ]
+  },
+  {
+   "bird": "Epthianura tricolor",
+   "fact": "nam2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "When agitated it chatters: a quick “check-check”. Wikipedia’s article says its name comes from that sound.",
+   "key_sha256": "2525a690a733080a3ca1262d91bb74a6ea09f63f2c55c7c84a4848c7a7389d27",
+   "note": "The grounds say: \"When agitated they […].\" The line says no more than that.",
+   "rests_on": [
+    "wp:Breeding/p1/s5"
+   ]
+  },
+  {
+   "bird": "Epthianura tricolor",
+   "fact": "nam3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1865 book heads its account “Tri-coloured Ephthianura”. It writes the scientific name Ephthianura tricolor, where Wikipedia’s article writes Epthianura.",
+   "key_sha256": "e59ec769d23721a315896ce396b4ce2805855c045b8b597ef7dcfaace0c07adc",
+   "note": "The 1865 Gould passage heads the account \"EPHTHIANURA TRICOLOR, Gould. Tri-coloured Ephthianura.\" The article's first sentence writes \"Epthianura tricolor\", so both spellings are as the line gives them.",
+   "rests_on": [
+    "H:s",
+    "wp:lead/p1/s1"
+   ]
+  },
+  {
+   "bird": "Epthianura tricolor",
+   "fact": "nf-span",
+   "kind": "none",
+   "round": "601",
+   "verdict": "true",
+   "line": "Looked for, and not found: a wingspan. Read for it: Wikipedia, “Crimson chat”, the revision of 11 October 2026: none. Gould, 1865, vol. 1, pp. 380–382: the length of one wing, no wingspan. Wikidata, item Q1059525, as it stood on 21 August 2026: none.",
+   "key_sha256": "af6c823ea1858a78230725e9610ab3dbabb6db96122216431a3ad59849b97f90",
+   "note": "The article gives a length, a weight and egg sizes, and no wingspan in its text, box or captions. Gould gives only \"wing 2¾\", one wing's length. Wikidata has no P2050 statement, only mass, litter size, incubation, diel cycle and status."
+  },
+  {
+   "bird": "Epthianura tricolor",
+   "fact": "note-1",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The first row is Wikipedia’s range. The two below are Wikidata’s: one is marked as an adult weight, the other as a birth weight.",
+   "key_sha256": "58105fbcdf333a9d763abdb234842f5b259283362c48a6ee581ea0afa17a2162",
+   "note": "The first row, \"10–11 g\", is the article's \"10–11 g […]\". The two Wikidata rows are marked \"adult weight\" (10.7 g) and \"birth weight\" (1.4 g), as the line says.",
+   "rests_on": [
+    "wp:Description/p1/s1",
+    "wd:P2067:2",
+    "wd:P2067:1"
+   ]
+  },
+  {
+   "bird": "Epthianura tricolor",
+   "fact": "note-2",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "A flying beetle stands for “insects”.",
+   "key_sha256": "d1ea76aeaa677afeaa1a30aa83492465bd859e401466cc8084d6342e44b91279",
+   "note": "The picture under \"insects\" is delapouite/flying-beetle, and against the word it was judged a \"stand-in\". So \"stands for\" fits what the grounds say.",
+   "rests_on": [
+    "wp:Diet/p1/s1",
+    "wp:Diet/p1/s1"
+   ]
+  },
+  {
+   "bird": "Epthianura tricolor",
+   "fact": "note-3",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “the forest lands near Peel’s River to the eastward of Liverpool Plains”, and the map does not draw it: forest lands by a river, to the east of some plains; no area of the map’s set has either name.",
+   "key_sha256": "2f77e40f645e33dd2b86bc5c30870f4bc639eab62f95dc908b606e8cbc086dab",
+   "note": "The book names \"the forest lands near Peel’s River to the eastward of Liverpool Plains\", which is a river and plains, not a named area. The map's set is not among the grounds, so that no area has either name cannot be checked, but nothing speaks against it.",
+   "rests_on": [
+    "food1"
+   ]
+  },
+  {
+   "bird": "Epthianura tricolor",
+   "fact": "note-4",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “about latitude 27° and 28°”, and the map does not draw it: a latitude, not a land; no area of the map’s set has that name.",
+   "key_sha256": "c7c94035597ae9b9e6052ca917df7ea74f3b1e764275bab90844dfd860ea3a6a",
+   "note": "\"about latitude 27° and 28°\" is a latitude and names no land. The line is right that it is not drawn.",
+   "rests_on": [
+    "voice1"
+   ]
+  },
+  {
+   "bird": "Epthianura tricolor",
+   "fact": "note-5",
+   "kind": "note",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "South Australia is filled from a book of 1865. Australia is filled whole for a sentence of Wikipedia’s, though that sentence gives only its middle part: from the coast in the west as far as the Great Dividing Range in the east, and from the tropics in the north to the coast in the south. The river, the plains and the latitude of the second line below are not drawn.",
+   "key_sha256": "d1381b1e1b0db72e9fc83534c5949ab91feaa6de287b53c018cfcb3987bb30f8",
+   "note": "The account of South Australia (from the 1865 book) and of Australia filled whole for \"the central part […]\" is right. But the river and plains stand in the second line below, while \"latitude 27° and 28°\" stands in the third, so \"of the second line below\" misplaces the latitude.",
+   "rests_on": [
+    "range2",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s1",
+    "food1",
+    "range2",
+    "voice1"
+   ]
+  },
+  {
+   "bird": "Epthianura tricolor",
+   "fact": "map-1",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “South Australia” (a state of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “a small collection procured in South Australia by the late F. Strange, two other specimens occurred”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "f8e154f49b6bbc432ff60d7eb21e0158b62e57da804d5fb6b400dd4e12a53378",
+   "note": "The book says specimens of the bird were \"procured in South Australia\", which names the area and says the bird was found there, which fits \"Lives\". The book does not say which part of the state is meant; under the rule that is no fault.",
+   "rests_on": [
+    "range2"
+   ]
+  },
+  {
+   "bird": "Epthianura tricolor",
+   "fact": "map-2",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Australia” is filled and listed under “Lives”, for these words of Wikipedia’s: “Australia”. The page fills it by this clause of its rule: the sentence names a part of the land; a part fills the land whole, as a book’s part does.",
+   "key_sha256": "c4ec398db75807e0cf6df0b2760c79c5704265a4be2cca554d70212027068a28",
+   "note": "The sentence says crimson chats \"can […]\". That names Australia as where the bird lives, and under the rule a part fills the land whole.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s1"
+   ]
+  },
+  {
+   "bird": "Epthianura tricolor",
+   "fact": "label-1",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1865 book says:",
+   "key_sha256": "0334954be8fd9fe53d1592e0c36271b3d8ab13e45963fb989b5f33e78739515f",
+   "note": "The quotation is from John Gould, Handbook to the Birds of Australia, vol. 1, 1865, p. 382, so \"an 1865 book\" is right in both kind and year.",
+   "rests_on": [
+    "size2"
+   ]
+  },
+  {
+   "bird": "Epthianura tricolor",
+   "fact": "label-2",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Red crown, red breast",
+   "key_sha256": "7f33187cf32fa29117537082db48fab308a1888f8e3ec90f34dfd6e5412853c2",
+   "note": "Wikipedia says adult males \"have red crowns […]\", and Gould gives the male a \"crown of the head ... breast, and abdomen bright scarlet\".",
+   "rests_on": [
+    "wp:lead/p1/s1",
+    "wp:Description/p1/s3",
+    "wp:Description/p1/s1",
+    "size2",
+    "wp:Description/p1/s1",
+    "food1",
+    "food1",
+    "wp:Description/p1/s5",
+    "wp:Description/p1/s4",
+    "size1",
+    "look2"
+   ]
+  },
+  {
+   "bird": "Epthianura tricolor",
+   "fact": "label-3",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its usual weight",
+   "key_sha256": "80984a789d084962843e243bbd2a81129528f80a242b33b54179e356856c2dca",
+   "note": "The sentence says the birds are \"usually ... 10–11 g ... in weight\", so \"usual weight\" keeps the hedge.",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Epthianura tricolor",
+   "fact": "label-4",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "An adult, on Wikidata",
+   "key_sha256": "efb17b69e3663261dc419bb47093f6dd8629d67374e48b39feb87b3832603a06",
+   "note": "Wikidata gives mass 10.7 gram with the role \"adult weight\".",
+   "rests_on": [
+    "wd:P2067:2"
+   ]
+  },
+  {
+   "bird": "Epthianura tricolor",
+   "fact": "label-5",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "At birth, on Wikidata",
+   "key_sha256": "bf99c82a0dbb20b16d45d5eabdfb16c42eba503c191a85b39565b0955c034e30",
+   "note": "Wikidata gives mass 1.4 gram with the role \"birth weight\".",
+   "rests_on": [
+    "wd:P2067:1"
+   ]
+  },
+  {
+   "bird": "Epthianura tricolor",
+   "fact": "label-6",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Size and look",
+   "key_sha256": "6ba51d502fb27fd8d0cb167670a177f21b12b1de75a5a2ecceba0c3750569056",
+   "note": "The part holds weights and descriptions of the legs, bill, colours and eye, which is what \"size and look\" claims.",
+   "rests_on": [
+    "wd:P2067:2",
+    "wd:P2067:1",
+    "wp:Description/p1/s2",
+    "size1",
+    "wp:Similar_species/p1/s3",
+    "wp:Similar_species/p1/s1",
+    "wp:Similar_species/p1/s3",
+    "wp:Similar_species/p1/s4"
+   ]
+  },
+  {
+   "bird": "Epthianura tricolor",
+   "fact": "label-7",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Eggs in a clutch",
+   "key_sha256": "e8c58773c6ef37a0d419eb102d508d6d9497e0a0b93dddfb07cf9cb814d09afd",
+   "note": "The sentence says \"The female lays […] ... eggs\". \"Clutch\" is a plain word for the eggs laid at one time; the sentence does not use the word itself.",
+   "rests_on": [
+    "wp:Breeding/p2/s3"
+   ]
+  },
+  {
+   "bird": "Epthianura tricolor",
+   "fact": "label-8",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the game card, the nest is:",
+   "key_sha256": "8014e804355ab4ce8bb53d256a0ee133fa4ed4fafc17e5fcff0ecdfb0d6853fc",
+   "note": "The game card prints \"nest: bowl\".",
+   "rests_on": [
+    "card:nest"
+   ]
+  },
+  {
+   "bird": "Epthianura tricolor",
+   "fact": "note-5",
+   "kind": "note",
+   "round": "602",
+   "verdict": "true",
+   "line": "South Australia is filled from a book of 1865. Australia is filled whole for a sentence of Wikipedia’s, though that sentence gives only its middle part: from the coast in the west as far as the Great Dividing Range in the east, and from the tropics in the north to the coast in the south. The river, the plains and the latitude that the lines below it name from the book are not drawn.",
+   "key_sha256": "33f1b0e1bf5e1dfaa0911208cd460758e1107bdaad40742640bd94a51ecc6793",
+   "note": "The map lists 'Lives: South Australia, Australia', the 1865 Gould book records specimens 'procured in South Australia', and the Wikipedia sentence gives 'the central part […]', as the note says. Peel's River, the Liverpool Plains and 'about latitude 27° and 28°' are shown as named in the book but not drawn.",
+   "rests_on": [
+    "range2",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s1",
+    "food1",
+    "range2",
+    "voice1"
+   ]
+  },
+  {
+   "bird": "Epthianura tricolor",
+   "fact": "note-1",
+   "kind": "note",
+   "round": "603",
+   "verdict": "true",
+   "line": "The first row is Wikipedia’s range. The second is Wikidata’s figure, which it marks as a birth weight.",
+   "key_sha256": "fc4e67f997af475be93484a7c620df14defdd790666a90b2c16f12d136bb4509",
+   "note": "The first row, 'Its usual weight: 10–11 g', matches Wikipedia's 'usually … 10–11 g … in weight'. The second, 1.4 g, is Wikidata's mass marked 'object of statement has role: birth weight'.",
+   "rests_on": [
+    "wp:Description/p1/s1",
+    "wd:P2067:1"
+   ]
+  },
+  {
+   "bird": "Epthianura tricolor",
+   "fact": "label-2",
+   "kind": "label",
+   "round": "603",
+   "verdict": "doubt",
+   "line": "Red crown, red breast",
+   "key_sha256": "ff745cc2c704fed5abdbdd031b38b507d266bfa77757a56346d80b5a17ce5ab8",
+   "note": "Both sources give the red crown and red breast or underparts only for the male: Wikipedia's 'Adult males … have red crowns […]' and Gould's 'The male has the crown … breast, and abdomen bright scarlet'. The title can be read of the bird as a whole, yet Gould says the female 'has only a slight wash of the scarlet'.",
+   "rests_on": [
+    "wp:lead/p1/s1",
+    "wp:Description/p1/s3",
+    "wp:Description/p1/s1",
+    "size2",
+    "food1",
+    "food1",
+    "wp:Description/p1/s5",
+    "wp:Description/p1/s4",
+    "size1",
+    "look2"
+   ]
+  },
+  {
+   "bird": "Epthianura tricolor",
+   "fact": "label-4",
+   "kind": "label",
+   "round": "603",
+   "verdict": "true",
+   "line": "Size and look",
+   "key_sha256": "f24f6d856fa504045593afc65f25ca7f930fc646190f86fef352925d8efbeaad",
+   "note": "The part gives weights (10–11 g, and the 1.4 g birth weight) and the bird's look: legs, bill, colours, eye, and how it differs from the Red-capped Robin. 'Size and look' claims nothing more than these.",
+   "rests_on": [
+    "wp:Description/p1/s1",
+    "wd:P2067:1",
+    "wp:Description/p1/s2",
+    "size1",
+    "wp:Similar_species/p1/s3",
+    "wp:Similar_species/p1/s1",
+    "wp:Similar_species/p1/s3",
+    "wp:Similar_species/p1/s4"
+   ]
+  },
+  {
+   "bird": "Epthianura tricolor",
+   "fact": "label-2",
+   "kind": "label",
+   "round": "604",
+   "verdict": "true",
+   "line": "The male’s red crown and breast",
+   "key_sha256": "ec824b456959bc17874be87a4739d686be7c0b4b8246c1cd4926bc055c8960cd",
+   "note": "The grounds say adult males \"have red crowns […]\", and Gould's 1865 book gives \"the crown of the head ... breast, and abdomen bright scarlet\". The title claims nothing beyond the male's red crown and breast.",
+   "rests_on": [
+    "wp:lead/p1/s1",
+    "wp:Description/p1/s3",
+    "wp:Description/p1/s1",
+    "size2",
+    "food1",
+    "food1",
+    "wp:Description/p1/s5",
+    "wp:Description/p1/s4",
+    "size1",
+    "look2"
+   ]
+  },
+  {
+   "bird": "Epthianura tricolor",
+   "fact": "rng2b",
+   "kind": "say",
+   "round": "627",
+   "verdict": "true",
+   "line": "A note in the same book tells of this species and another, E. aurifrons, seen in considerable numbers about latitude 27° and 28°.",
+   "key_sha256": "6941bca85f4266932f4e15bb438d42b72f9aae70e7196399c34119d6bd32b327",
+   "note": "The grounds say that in another note the gentleman 'saw this species and E. aurifrons in considerable numbers about latitude 27° and 28°'. The line keeps the figures and the 'about', and only leaves out who saw them.",
+   "rests_on": [
+    "voice1"
+   ]
+  },
+  {
+   "bird": "Epthianura tricolor",
+   "fact": "note-5",
+   "kind": "note",
+   "round": "627",
+   "verdict": "true",
+   "line": "South Australia is filled from a book of 1865. Australia is filled whole for a sentence of Wikipedia’s, though that sentence gives only its middle part: from the coast in the west as far as the Great Dividing Range in the east, and from the tropics in the north to the coast in the south. The river, the plains and the latitude that the lines below it name from the book are not drawn.",
+   "key_sha256": "3a9798daff2cdfe155f5b415eccfad23c5e99b61fef756ec460f4e0428bf4cc5",
+   "note": "The map lists 'Lives: South Australia, Australia', with South Australia resting on the 1865 book's 'collection procured in South Australia'. The note states plainly that the Wikipedia sentence covers only 'the central part […]', and that Peel's River, the Liverpool Plains and the latitude are 'not drawn', as the map's own words say.",
+   "rests_on": [
+    "range2",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s1",
+    "food1",
+    "range2",
+    "voice1"
+   ]
+  }
+ ]
+}

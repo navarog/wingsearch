@@ -1,0 +1,69 @@
+{
+ "about": "answers of the second reading, one per part (item id, then the number of the part), each with the words that were given",
+ "entries": {
+  "s-1": {
+   "same": true,
+   "note": "First line in capitals: THE LITTLE GREBE. Second line in capitals and small capitals as type style: Podicipes fluviátilis, with a clear acute stress mark on the a, then (Tunstall).",
+   "words": "THE LITTLE GREBE. Podicipes fluviátilis (Tunstall)."
+  },
+  "nest1-1": {
+   "same": true,
+   "note": "Two long dashes round familiarly known as the Dabchick; curly apostrophe in St. James’s; as in the words.",
+   "words": "This species—familiarly known as the Dabchick—is resident and generally distributed on the reedy streams, lakes and ponds of England; it may even be found nesting on some of the ornamental waters of London, notably in St. James’s Park."
+  },
+  "size1-1": {
+   "same": true,
+   "note": "west-ward and how-ever are divided at line ends; 2,000 with a comma, as in the words.",
+   "words": "In Scotland it is less plentiful, though found northward to the Shetlands, and westward it nests in the Outer Hebrides, while it breeds up to an elevation of 2,000 feet or even more in the Highlands; it is however more frequently noticed in winter, when there is less chance of concealment and the freezing of the inland waters drives it to the coast."
+  },
+  "range1-1": {
+   "same": true,
+   "words": "In Ireland it is common, and breeds in every county."
+  },
+  "range2-1": {
+   "same": true,
+   "note": "Færoes with the ligature and 62° with the degree sign, as in the words.",
+   "words": "The Little Grebe is seldom met with in the Færoes and has not yet been recorded from Iceland; while in Norway its range seldom extends beyond lat. 62°."
+  },
+  "range3-1": {
+   "same": true,
+   "words": "On both sides of the Baltic it is rare, even in summer; but it is of tolerably general distribution over the rest of the Continent, and is resident in the south; as it is in temperate Asia as far east as Japan, and also in North Africa."
+  },
+  "range4-1": {
+   "same": true,
+   "note": "closely-allied is divided in the print at a line end after closely-; the words have closely-allied with the hyphen. archipelago with a small a, as in the words.",
+   "words": "Very closely-allied forms are its representatives in South Africa, Madagascar, Southern Asia, the Malay archipelago, Northern Australia, New Zealand, and North America."
+  },
+  "nest2-1": {
+   "same": true,
+   "note": "Two long dashes round which is somewhat large for the size of the bird, as in the words.",
+   "words": "The nest—which is somewhat large for the size of the bird—is composed of and moored to aquatic plants, or shrubs; and in it"
+  },
+  "nest2-2": {
+   "same": true,
+   "note": "4–6 with a short dash, as in the words.",
+   "words": "from 4–6 eggs, rather pointed at both ends, are deposited between April and August; two clutches being often produced in the season."
+  },
+  "nest3-1": {
+   "same": true,
+   "words": "The sitting bird, on leaving the nest, almost always covers them with weeds, which are plucked by the bill with astonishing rapidity."
+  },
+  "food1-1": {
+   "same": true,
+   "words": "The food is usually small fish, insects and vegetable matter, but in winter marine animals are often consumed."
+  },
+  "voice1-1": {
+   "same": true,
+   "words": "The note of the old bird is a whit, whit."
+  },
+  "size2-1": {
+   "same": true,
+   "note": "Print: Length 9·5 ; wing nearly 4 in. with a raised point in 9·5 and no in. after it; the space before the semicolon is only spacing.",
+   "words": "Length 9·5; wing nearly 4 in."
+  },
+  "number1-1": {
+   "same": true,
+   "words": "wing nearly 4 in."
+  }
+ }
+}

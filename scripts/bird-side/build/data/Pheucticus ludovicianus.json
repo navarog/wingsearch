@@ -1,0 +1,398 @@
+{
+ "schema": "bird-side/1",
+ "scientific": "Pheucticus ludovicianus",
+ "common": "Rose-Breasted Grosbeak",
+ "card": {
+  "id": 209,
+  "common": "Rose-Breasted Grosbeak",
+  "set": "core",
+  "points": 6.0,
+  "wingspan_cm": 33,
+  "egg_limit": 3.0,
+  "nest": "bowl",
+  "habitats": [
+   "forest"
+  ],
+  "food": {
+   "invertebrate": 1,
+   "seed": 1,
+   "fruit": 1
+  },
+  "food_or": false,
+  "food_alt": false,
+  "continents": [
+   "North America",
+   "Central America"
+  ],
+  "fact_line": "This pretty, sweet-sounding bird has the gruesome nickname “cut-throat.”",
+  "power": "Gain 1 [seed] or [fruit] from the birdfeeder, if available.",
+  "color": "brown",
+  "predator": false,
+  "from": "the site’s repository (github.com/navarog/wingsearch), src/assets/data/master.json at commit a9ccdc7 of its master branch (4 Dec 2026, 18:32 UTC)"
+ },
+ "names": [],
+ "headings": [
+  {
+   "id": "s",
+   "volume": "coues1903-1",
+   "leaf": 504,
+   "page": "448",
+   "lines": [
+    [
+     504,
+     4
+    ],
+    [
+     504,
+     5
+    ]
+   ],
+   "parts": [
+    {
+     "leaf": 504,
+     "page": "448",
+     "text_layer": "Z. ludovicia'na. (Lat. of Louisiana. Figs. 303, 304, 311.) Rose-breasted Song Grosbeak.",
+     "text": "Z. ludovicia'na. (Lat. of Louisiana. Figs. 303, 304, 311.) Rose-breasted Song Grosbeak.",
+     "differences": []
+    }
+   ],
+   "level": "species",
+   "speaks_of": "Z. ludoviciana, “Rose-breasted Song Grosbeak”: the card’s bird, the Rose-breasted Grosbeak, under the genus the book puts it in (Zamelodia, whose heading stands on the page before)",
+   "scan": "https://archive.org/details/keytonorthameric01coue/page/n501/mode/1up",
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  }
+ ],
+ "items": [
+  {
+   "id": "size2",
+   "kind": "quotation",
+   "volume": "coues1903-1",
+   "leaf": 504,
+   "page": "448",
+   "lines": [
+    [
+     504,
+     25
+    ],
+    [
+     504,
+     27
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 504,
+     "page": "448",
+     "text_layer": "Lengtli 7.75-8.50; extent 12.00-13 00; wing 3.90- 4.25; tail 3.25: tarsus 0.90.",
+     "text": "Length 7.75–8.50; extent 12.00–13.00; wing 3.90–4.25; tail 3.25; tarsus 0.90.",
+     "differences": [
+      {
+       "text_layer": "Lengtli",
+       "scan": "Length"
+      },
+      {
+       "text_layer": "13 00",
+       "scan": "13.00"
+      },
+      {
+       "text_layer": "3.90- 4.25",
+       "scan": "3.90-4.25"
+      },
+      {
+       "text_layer": "3.25:",
+       "scan": "3.25;"
+      },
+      {
+       "text_layer": "7.75-8.50",
+       "scan": "7.75–8.50"
+      },
+      {
+       "text_layer": "12.00-13.00",
+       "scan": "12.00–13.00"
+      },
+      {
+       "text_layer": "3.90-4.25",
+       "scan": "3.90–4.25"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric01coue/page/n501/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric01coue/page/n501/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 7 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "nest1",
+   "kind": "quotation",
+   "volume": "coues1903-1",
+   "leaf": 504,
+   "page": "448",
+   "lines": [
+    [
+     504,
+     31
+    ],
+    [
+     504,
+     33
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 504,
+     "page": "448",
+     "text_layer": "Nest in bushes and low trees, a thin, fiat structure, chiefly composed of rootlets and other slender fibres; eggs 3-5, rarely only 2, 1.00 X 0.75, dull greenish, fully splashed and dotted with various dark browns, laid in June.",
+     "text": "Nest in bushes and low trees, a thin, flat structure, chiefly composed of rootlets and other slender fibres; eggs 3–5, rarely only 2, 1.00 × 0.75, dull greenish, fully splashed and dotted with various dark browns, laid in June.",
+     "differences": [
+      {
+       "text_layer": "fiat",
+       "scan": "flat"
+      },
+      {
+       "text_layer": "1.00 X 0.75",
+       "scan": "1.00 × 0.75"
+      },
+      {
+       "text_layer": "3-5",
+       "scan": "3–5"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric01coue/page/n501/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric01coue/page/n501/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 3 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "range2",
+   "kind": "quotation",
+   "volume": "coues1903-1",
+   "leaf": 504,
+   "page": "448",
+   "lines": [
+    [
+     504,
+     27
+    ],
+    [
+     504,
+     30
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 504,
+     "page": "448",
+     "text_layer": "Eastern U. S. and British Provinces, N. to Labrador and region of the Saskatchewan; W. in U. S. to the Red River Valley, and edge of the Missouri River plains; winters extralimital in Cuba. Central Am., and northern S. Am.; breeds frcnn the Middle States, Kansas, etc., northward, and in mountains S. to the Carolinas.",
+     "text": "Eastern U. S. and British Provinces, N. to Labrador and region of the Saskatchewan; W. in U. S. to the Red River Valley, and edge of the Missouri River plains; winters extralimital in Cuba, Central Am., and northern S. Am.; breeds from the Middle States, Kansas, etc., northward, and in mountains S. to the Carolinas.",
+     "differences": [
+      {
+       "text_layer": "Cuba. Central",
+       "scan": "Cuba, Central"
+      },
+      {
+       "text_layer": "frcnn",
+       "scan": "from"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric01coue/page/n501/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric01coue/page/n501/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 2 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "habits1",
+   "kind": "quotation",
+   "volume": "coues1903-1",
+   "leaf": 504,
+   "page": "448",
+   "lines": [
+    [
+     504,
+     30
+    ],
+    [
+     504,
+     31
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 504,
+     "page": "448",
+     "text_layer": "A splendid bird! Few combine such attractions for eye and ear.",
+     "text": "A splendid bird! Few combine such attractions for eye and ear.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric01coue/page/n501/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric01coue/page/n501/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "look1",
+   "kind": "quotation",
+   "volume": "coues1903-1",
+   "leaf": 504,
+   "page": "448",
+   "lines": [
+    [
+     504,
+     5
+    ],
+    [
+     504,
+     10
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 504,
+     "page": "448",
+     "text_layer": "Adult $: Head and neck all around, and most of upper parts, black; rump, upper tail-coverts, and under parts white; breast and under wing-coverts exquisite carmine or rt>se-red; wings and tail black, variegated with white; bill white; feet grayish-blue; iris brown.",
+     "text": "Adult ♂: Head and neck all around, and most of upper parts, black; rump, upper tail-coverts, and under parts white; breast and under wing-coverts exquisite carmine or rose-red; wings and tail black, variegated with white; bill white; feet grayish-blue; iris brown.",
+     "differences": [
+      {
+       "text_layer": "rt>se-red",
+       "scan": "rose-red"
+      },
+      {
+       "text_layer": "Adult $:",
+       "scan": "Adult ♂:"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric01coue/page/n501/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric01coue/page/n501/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 2 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  }
+ ],
+ "page": {
+  "new_layout": {
+   "all": {
+    "items": [
+     "size2",
+     "nest1",
+     "range2",
+     "habits1",
+     "look1"
+    ]
+   }
+  }
+ },
+ "left_out": [],
+ "dropped": [
+  {
+   "item": "size1",
+   "leaf": 504,
+   "parts": [
+    [
+     "Adult $: Head",
+     "bill brown."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "range1",
+   "leaf": 504,
+   "parts": [
+    [
+     "It then resembles",
+     "and tail-feathers."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "habitat1",
+   "leaf": 504,
+   "parts": [
+    [
+     "Eastern U. S.",
+     "in Cuba."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "habitat2",
+   "leaf": 504,
+   "parts": [
+    [
+     "Central Am., and",
+     "the Carolinas."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  }
+ ],
+ "uses": [
+  "size2",
+  "nest1",
+  "range2",
+  "habits1",
+  "look1"
+ ]
+}

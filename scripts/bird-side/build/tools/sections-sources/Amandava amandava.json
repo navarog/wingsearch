@@ -1,0 +1,26 @@
+{
+ "bird": "Amandava amandava",
+ "files": {
+  "sections/wikipedia/Red_avadavat.html": {
+   "url": "https://en.wikipedia.org/wiki/Red_avadavat",
+   "fetched": "2026-12-07T12:55:59Z",
+   "bytes": 239803,
+   "sha256": "8648ec6b2e2d30429914792254a23b3bdb126a05ae257cec1b353214fa9b53e2",
+   "licence": "CC BY-SA 4.0"
+  },
+  "sections/wikidata/Q73741.json": {
+   "url": "https://www.wikidata.org/wiki/Special:EntityData/Q73741.json",
+   "fetched": "2026-12-05T05:26:42Z",
+   "bytes": 163663,
+   "sha256": "3a8bf3472e32fe6573d049cfa35cb933ad13cb5380d2c846518bca53ad5ce80b",
+   "licence": "CC0 1.0"
+  },
+  "sections/wikidata/Q73741.html": {
+   "url": "https://www.wikidata.org/wiki/Q73741",
+   "fetched": "2026-12-07T12:56:36Z",
+   "bytes": 577024,
+   "sha256": "23adc37bac6c156b248bd937caf2cd4e98b54602de42fa580039eb900876a88c",
+   "licence": "CC0 1.0"
+  }
+ }
+}

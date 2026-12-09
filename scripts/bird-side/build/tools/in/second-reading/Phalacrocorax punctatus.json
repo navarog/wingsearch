@@ -1,0 +1,23 @@
+{
+ "about": "answers of the second reading, one per part (item id, then the number of the part), each with the words that were given",
+ "entries": {
+  "s-1": {
+   "same": true,
+   "note": "Second line of the heading is set in capitals and small capitals (SPOTTED CORMORANT) as type style.",
+   "words": "Sp. 24. PHALACROCORAX PUNCTATUS. Spotted Cormorant."
+  },
+  "range1-1": {
+   "same": true,
+   "words": "Pa-degga-degga, Aborigines of New Zealand."
+  },
+  "voice1-1": {
+   "same": true,
+   "words": "This beautiful species of Cormorant is a native of New Zealand; but although numbers of Europeans have now for many years visited those islands, it is extremely rare in our collections, and the following brief note by Latham is all that has been recorded respecting it."
+  },
+  "nest1-1": {
+   "same": true,
+   "note": "No quotation mark stands before 'It' or after 'water.' in the print.",
+   "words": "It builds among rocks, and not unfrequently on trees when growing near the water."
+  }
+ }
+}

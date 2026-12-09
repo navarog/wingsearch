@@ -1,0 +1,680 @@
+{
+ "bird": "Cursorius coromandelicus",
+ "slug": "indian-courser",
+ "name": "Indian Courser",
+ "sources": {
+  "wikipedia": "Indian_courser",
+  "wikidata": "Q546548"
+ },
+ "why": [
+  "The article gives no measure of the bird and names no single famous trait. What its sentences agree on is the running: a bird of the ground that runs in spurts, flies low and runs again, and whose genus is named with the Latin word for a runner. So the lead is the runner. The page has no picture, because the packet names no figure of the book; the one figure the article gives, the clutch, stands in Nesting with its bar.",
+  "The book is one of the birds of Sri Lanka (1880). What it says of the island stands as the island’s: the measures of grown birds in the book’s own inches, the ground it was found on, its narrow range in the north. The map is the book’s alone, India and Sri Lanka: the article names no land outside those two as a place of the bird."
+ ],
+ "parts": [
+  {
+   "part": "lead",
+   "title": "The runner",
+   "tiles": [
+    {
+     "line": {
+      "id": "lead1",
+      "say": "A bird of the ground: it runs in spurts across dry, open, half-desert country.",
+      "on": [
+       "wp:lead/p1/s2",
+       "wp:Behaviour_and_ecology/p1/s4"
+      ]
+     },
+     "more": {
+      "id": "lead1b",
+      "say": "Cursorius, its genus name, is from the Latin cursor, a word that means “runner”.",
+      "on": [
+       "wp:Taxonomy/p1/s6"
+      ]
+     },
+     "big": true
+    },
+    {
+     "line": {
+      "id": "lead2",
+      "say": "It flies low and, once landed, begins to run.",
+      "on": [
+       "wp:Behaviour_and_ecology/p1/s6"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "lead3",
+      "say": "Its long legs are whitish. Like other coursers it has only three toes on each foot, and all three point forward.",
+      "on": [
+       "wp:Description/p2/s1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "size",
+   "title": "Size and look",
+   "tiles": [
+    {
+     "line": {
+      "id": "look1",
+      "say": "Its crown is chestnut, its breast rufous. A black stripe through the eye starts where the beak begins.",
+      "on": [
+       "wp:Description/p1/s2",
+       "wp:Description/p1/s3"
+      ]
+     },
+     "more": {
+      "id": "look1b",
+      "say": "Long feathers form a white stripe; where they meet, on the nape, sits a dark black patch.",
+      "on": [
+       "wp:Description/p1/s4"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "look2",
+      "say": "It looks similar to the cream-coloured courser, but is brighter in colour and has the broader eye-stripe. In flight its rump looks white, and its wing tips are not as starkly black as that bird’s.",
+      "on": [
+       "wp:Description/p1/s1",
+       "wp:Description/p1/s2",
+       "wp:Description/p1/s5"
+      ]
+     },
+     "more": {
+      "id": "look2b",
+      "say": "An 1880 book says the Cream-coloured Courser is larger in the bill and stouter in the leg than this bird.",
+      "on": [
+       "voice1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "look3",
+      "say": "Male and female look the same.",
+      "on": [
+       "wp:Description/p1/s6"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "size-book",
+      "say": "An 1880 book on the birds of Sri Lanka gives these measures of grown males and females of the island:",
+      "on": [
+       "size10"
+      ]
+     },
+     "more": {
+      "id": "size-book-q",
+      "quote": "size10",
+      "from": "Length 8·8",
+      "to": "tarsus 1·95 to 2·15"
+     }
+    }
+   ]
+  },
+  {
+   "part": "habitat",
+   "tiles": [
+    {
+     "line": {
+      "id": "hab1",
+      "say": "Its country is dry and stony, scrubby or rocky; it is rarely found on sandy ground, and it avoids the zones of wet forest.",
+      "on": [
+       "wp:Distribution_and_habitat/p1/s1",
+       "wp:Distribution_and_habitat/p1/s3"
+      ]
+     },
+     "more": {
+      "id": "hab1b",
+      "say": "Tall grass would block its view: usually it is found where the grass stands no taller than the bird itself.",
+      "on": [
+       "wp:Behaviour_and_ecology/p1/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "hab2",
+      "say": "In Sri Lanka, an 1880 book found it on bare pasture, on sandy plains dotted with herbage and bushes, and on dried-up paddy fields near the sea shore.",
+      "on": [
+       "habitat7"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "food",
+   "tiles": [
+    {
+     "tiles": [
+      {
+       "icon": "delapouite/flying-beetle",
+       "word": {
+        "id": "eat1",
+        "wpw": "wp:Behaviour_and_ecology/p1/s3",
+        "from": "beetles"
+       }
+      },
+      {
+       "icon": "delapouite/cricket",
+       "word": {
+        "id": "eat2",
+        "wpw": "wp:Behaviour_and_ecology/p1/s3",
+        "from": "crickets"
+       }
+      }
+     ],
+     "tiles_note": "The words under the pictures are Wikipedia’s. A scarab beetle stands for “beetles”; a jumping insect that could as well be a grasshopper stands for “crickets”."
+    },
+    {
+     "line": {
+      "id": "food1",
+      "say": "Insects are its food: in the main grasshoppers and crickets, beetles and termites, picked off the ground in stubble fields or on land that is not farmed.",
+      "on": [
+       "wp:Behaviour_and_ecology/p1/s3"
+      ]
+     },
+     "more": {
+      "id": "food1b",
+      "say": "An 1880 book names grasshoppers, beetles (it says Coleoptera) and various insects. Some that its writer shot at Aripu had stomachs filled with a large, flat insect that looked like a tick.",
+      "on": [
+       "food1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "nesting",
+   "tiles": [
+    {
+     "figs": [
+      {
+       "kicker": "Eggs in a clutch",
+       "stat": {
+        "id": "clutch",
+        "fig": "2–3",
+        "unit": "eggs",
+        "as": "2 or 3 speckled and well-camouflaged eggs",
+        "on": [
+         "wp:Behaviour_and_ecology/p2/s3"
+        ]
+       }
+      }
+     ]
+    },
+    {
+     "ruler": {
+      "rows": [
+       {
+        "of": "clutch",
+        "label": "Eggs in one nest"
+       }
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nest1",
+      "say": "Its nest is a scrape in the ground, where the ground is bare and stony.",
+      "on": [
+       "wp:Behaviour_and_ecology/p2/s3"
+      ]
+     },
+     "more": {
+      "id": "nest1b",
+      "say": "The eggs are speckled, well camouflaged and very round, like a ball.",
+      "on": [
+       "wp:Behaviour_and_ecology/p2/s3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "months",
+      "say": "Most of its breeding falls between March and August.",
+      "on": [
+       "wp:Behaviour_and_ecology/p2/s1"
+      ]
+     },
+     "more": {
+      "id": "months-b",
+      "say": "An 1880 book has it stated to lay in India, as a rule, from March until July.",
+      "on": [
+       "nest2"
+      ]
+     }
+    },
+    {
+     "card": {
+      "id": "card-nest",
+      "card": "nest"
+     },
+     "label": "On the game card, the nest is:"
+    }
+   ]
+  },
+  {
+   "part": "behaviour",
+   "tiles": [
+    {
+     "line": {
+      "id": "beh1",
+      "say": "Usually one sees them in small flocks, out looking for insects.",
+      "on": [
+       "wp:Behaviour_and_ecology/p1/s1",
+       "wp:lead/p1/s2"
+      ]
+     }
+    },
+    {
+     "wp": {
+      "id": "call",
+      "wpq": "wp:Behaviour_and_ecology/p1/s4",
+      "from": "take to flight",
+      "to": "gwaat call"
+     },
+     "lead_in": "Its call as it flies up, in Wikipedia’s words"
+    },
+    {
+     "line": {
+      "id": "fly1",
+      "say": "On the wing it is strong, with rapid beats of its wings.",
+      "on": [
+       "wp:Behaviour_and_ecology/p1/s5"
+      ]
+     },
+     "more": {
+      "id": "fly1b",
+      "say": "An 1880 book does not agree on the wingbeats: it describes a rolling flight with rather slow flaps, something like a roller’s; sometimes, it says, the bird mounts high in the air and comes down to the ground with outstretched wings.",
+      "on": [
+       "habits1",
+       "wp:Behaviour_and_ecology/p1/s5"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "chick1",
+      "say": "A chick’s colours protect it. At an alarm it crouches and keeps still, and is then extremely hard to spot.",
+      "on": [
+       "wp:Behaviour_and_ecology/p2/s4"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "range",
+   "map": {
+    "fills": [
+     {
+      "area": "IND",
+      "kind": "lives",
+      "word": {
+       "id": "map1",
+       "word": "range5",
+       "from": "In India it would appear to inhabit",
+       "to": "more than the southern"
+      }
+     },
+     {
+      "area": "LKA",
+      "kind": "lives",
+      "word": {
+       "id": "map2",
+       "word": "range3",
+       "from": "a very limited range in Ceylon",
+       "to": "a very limited range in Ceylon"
+      }
+     }
+    ],
+    "not_drawn": [
+     {
+      "word": {
+       "id": "nd1",
+       "word": "range5",
+       "from": "it does not seem to extend into the far north-west",
+       "to": "it does not seem to extend into the far north-west"
+      },
+      "why": "a direction, and the book says the bird does not seem to reach it"
+     },
+     {
+      "word": {
+       "id": "nd2",
+       "word": "habitat6",
+       "from": "it is unknown on the Malabar coast",
+       "to": "it is unknown on the Malabar coast"
+      },
+      "why": "a coast, and the book has it from another writer that the bird is unknown there"
+     },
+     {
+      "word": {
+       "id": "nd3",
+       "word": "habitat4",
+       "from": "the plains of Guzerat in the cold weather",
+       "to": "the plains of Guzerat in the cold weather"
+      },
+      "why": "plains named for one season: by the observer the book quotes, the bird is not found there during the hot weather"
+     }
+    ]
+   },
+   "which": {
+    "id": "which",
+    "say": "India and Sri Lanka are each filled whole, though the book says less: in India the bird would appear to live in the northern parts of the peninsula more than the southern, and in Sri Lanka it is confined to the Jaffna peninsula and the north-west coast. The far north-west, which the book says the bird does not seem to reach, the Malabar coast, where it is said to be unknown, and the plains of Guzerat, where an observer found it in the cold weather and not in the hot, are not drawn as places of their own.",
+    "on": [
+     "range5",
+     "range3",
+     "habitat6",
+     "habitat4"
+    ]
+   },
+   "map_note": {
+    "text": "The map is filled from a book of 1880 and shows India and Sri Lanka, each whole. The lines below end the range short of Bangladesh, so the map may show more of India’s east than they give the bird; Bangladesh itself stays plain. In Sri Lanka a line below has the bird only sometimes, in the dry north. South Asia, which a line below names whole, is not filled as a region: the map shows only the two lands the book names. The valley of the Indus is a river’s valley and is not drawn. Gujarat and Rajasthan lie inside India.",
+    "of": [
+     "map1",
+     "map2",
+     "rng1",
+     "rng1b",
+     "rng2",
+     "rng3"
+    ]
+   },
+   "tiles": [
+    {
+     "line": {
+      "id": "rng1",
+      "say": "Mainland South Asia is its home, mainly the plains that the river systems of the Indus and the Ganges bound.",
+      "on": [
+       "wp:lead/p1/s1"
+      ]
+     },
+     "more": {
+      "id": "rng1b",
+      "say": "The range starts at the valley of the Indus, runs east but stops short of Bangladesh, and in the south reaches the tip of India’s peninsula. Sri Lanka has it sometimes: in the island’s north, in the dry zone.",
+      "on": [
+       "wp:Distribution_and_habitat/p1/s1",
+       "wp:Distribution_and_habitat/p1/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "rng2",
+      "say": "It is not uncommon on the drier east coast of southern India, the Coromandel region, and is commonly seen on the plateau of the Deccan and in the arid parts of India’s north-west, in Gujarat and Rajasthan.",
+      "on": [
+       "wp:Distribution_and_habitat/p1/s4",
+       "wp:Distribution_and_habitat/p1/s6"
+      ]
+     },
+     "more": {
+      "id": "rng2b",
+      "say": "Elsewhere in the peninsula it is found in patches. In some areas it stays all year, but it makes local movements.",
+      "on": [
+       "wp:Distribution_and_habitat/p1/s5",
+       "wp:Distribution_and_habitat/p1/s7"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "rng3",
+      "say": "An 1880 book on the birds of Sri Lanka gives it a very limited range there: the Jaffna peninsula and the north-west coast, with the island of Manaar, as far south as Pomp-Aripu. One observer saw it about Aripu in almost every month of the year.",
+      "on": [
+       "range3",
+       "habitat1"
+      ]
+     },
+     "more": {
+      "id": "rng3b",
+      "say": "Of India the same book says that it seems to live more in the northern parts of the peninsula than the southern, and does not seem to reach the far north-west. It quotes an observer who found the bird common on the plains of Guzerat in the cold weather, and not there in the hot.",
+      "on": [
+       "range5",
+       "habitat4"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "conservation",
+   "tiles": [
+    {
+     "status": {
+      "id": "status",
+      "wd": "P141"
+     }
+    },
+    {
+     "line": {
+      "id": "con1",
+      "say": "The dry, open places it uses are threatened by what people do, such as building and farming.",
+      "on": [
+       "wp:Threats/p1/s1"
+      ]
+     },
+     "more": {
+      "id": "con1b",
+      "say": "In some areas, vehicles and industry have destroyed habitat where it used to occur.",
+      "on": [
+       "wp:Threats/p1/s3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "con2",
+      "say": "Parts of Gujarat once had it as a very common bird of open and fallow land under short grass; from many areas there it has vanished.",
+      "on": [
+       "wp:Threats/p1/s2"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "fun",
+   "facts": [
+    {
+     "head": {
+      "id": "ff1",
+      "say": "An 1880 book passes on what a writer named Jerdon noted: the bird nods its head when it stops running.",
+      "on": [
+       "habits2"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff2",
+      "say": "A chick can move about as soon as it hatches. At first its parents feed it; after a week it begins to find food on its own.",
+      "on": [
+       "wp:Behaviour_and_ecology/p2/s6"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff3",
+      "say": "If the nest or the chicks are approached, the grown birds stay quiet: they neither call nor display.",
+      "on": [
+       "wp:Behaviour_and_ecology/p2/s5"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "names",
+   "tiles": [
+    {
+     "line": {
+      "id": "nam1",
+      "say": "India’s Coromandel Coast is the type locality of the species, and from it comes coromandelicus, the second half of its scientific name.",
+      "on": [
+       "wp:Taxonomy/p1/s7",
+       "wp:lead/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam2",
+      "say": "Johann Friedrich Gmelin, a naturalist from Germany, formally described it in 1789. He counted it among the plovers and gave it the name Charadrius coromandelicus.",
+      "on": [
+       "wp:Taxonomy/p1/s1",
+       "wp:Taxonomy/p1/s2"
+      ]
+     },
+     "more": {
+      "id": "nam2b",
+      "say": "For his description he went by John Latham’s “Coromandel plover”: Latham, an English ornithologist, had described that bird in 1785, and had himself gone by a hand-coloured print, one that went with a work of the Comte de Buffon.",
+      "on": [
+       "wp:Taxonomy/p1/s3",
+       "wp:Taxonomy/p1/s4"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam3",
+      "say": "Today its genus is Cursorius, which Latham introduced in 1790. It has no recognised subspecies.",
+      "on": [
+       "wp:Taxonomy/p1/s5",
+       "wp:Taxonomy/p1/s8"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam4",
+      "say": "The heading of an 1880 book’s account calls it “The Indian Courier”. Among the names the book lists are Coromandel Plover, from Latham; The Indian Courier-Plover; Nukri, marked “Hind.”; and Yerra chitawa, a Telugu name.",
+      "on": [
+       "H:s",
+       "name5"
+      ]
+     }
+    }
+   ]
+  }
+ ],
+ "status_read": [],
+ "candidates": [
+  {
+   "say": "With three other coursers, close relatives of the region, it is held to make up a superspecies.",
+   "on": [
+    "wp:Description/p3/s1"
+   ],
+   "why": "a term that needs explaining, and the sentence gives only the scientific names of the three; left out for length"
+  },
+  {
+   "say": "The 1880 book likens its actions and bearing to the bustards, or still more to a bird of Australia it calls the Collared Plain-Wanderer.",
+   "on": [
+    "habitat9"
+   ],
+   "why": "a likeness to birds a child does not know; it would also name a far land on a page whose map shows two"
+  },
+  {
+   "say": "The 1880 book’s writer had no data from the extreme south of India, but concluded that the bird lives on the plains and open country of the Carnatic.",
+   "on": [
+    "habitat6"
+   ],
+   "why": "a conclusion without a record, of a region inside a land the map fills whole"
+  },
+  {
+   "say": "The 1880 book has Layard finding it on the Wally plains in April, and says it was more numerous about Aripu in the winter season than at other times.",
+   "on": [
+    "habitat1"
+   ],
+   "why": "places inside a land the map fills whole; the line of Range keeps the observer who saw it in almost every month"
+  },
+  {
+   "say": "People of the north-west coast of Sri Lanka told the 1880 book’s writer that it breeds there early in the year; he would not vouch for it and thought it lays later.",
+   "on": [
+    "nest1"
+   ],
+   "why": "hearsay that the writer himself doubts; Nesting has its four tiles"
+  },
+  {
+   "say": "The article has records from the middle of May for the south of India and for Sri Lanka, and from the middle of April for Darbhanga.",
+   "on": [
+    "wp:Behaviour_and_ecology/p2/s2"
+   ],
+   "why": "the sentence does not say what the records are of (by its place, breeding); Nesting has its four tiles"
+  },
+  {
+   "say": "The 1880 book has “They average in size 1·19 by 0·97 inch.”",
+   "on": [
+    "size9"
+   ],
+   "why": "by its place this is the size of the eggs, but the passage as held does not name what it measures; the page says no more than the words carry"
+  },
+  {
+   "say": "The rest of the book’s measures: bare tibia, middle toe and claw, outer toe and claw, bill to gape.",
+   "on": [
+    "size10"
+   ],
+   "why": "the quotation on the page stops at the tarsus: length, wing, tail and leg are what a child can picture"
+  },
+  {
+   "say": "Wikidata has a “litter size” of 2.4.",
+   "on": [
+    "wd:P7725"
+   ],
+   "why": "no whole number: by its look a mean, and the item does not say so; a page may not show it as a count. The article’s figure stands as the clutch"
+  },
+  {
+   "say": "Wikidata has a wingspan of 59 centimetres.",
+   "on": [
+    "wd:P2050"
+   ],
+   "why": "its source is the Handbook of the Birds of the World, a work this site links and never copies; the game card prints 54 cm, which a page does not show either"
+  },
+  {
+   "say": "The 1880 book names a relative, C. gallicus, and gives that bird’s lands: the south of Europe, northern Africa, and western Asia as far as Sindh and Rajpootana.",
+   "on": [
+    "range2"
+   ],
+   "why": "the lands are another bird’s, the Cream-coloured Courser’s: never a place of this page’s map, and not told on the page"
+  }
+ ],
+ "not_found": [
+  {
+   "id": "nf-weight",
+   "what": "weight",
+   "none": "a weight.",
+   "looked": "Wikipedia, “Indian courser”, the revision of 13 November 2026: no sentence gives one, nor does its box, a list or a caption. Wikidata, item Q546548, revision 2568605192: no mass. Legge, 1880, vol. 2, pp. 977–979, the passages kept: none."
+  }
+ ],
+ "doubts": [
+  "The picture: the packet names no figure of the book, so the page has no hero and opens with its lead. The lead has no ruler: no source in hand gives a measure of the bird that may stand as a figure (the article has none, the book’s are no numbers of the data). The page’s one bar is the clutch’s, in Nesting.",
+  "The lead: no source names one thing the bird is known for. The running was chosen because three sentences of the article tell it (it runs in spurts, it runs on after landing, the genus is named for a runner) and the 1880 book’s English name is “The Indian Courier”. A reader may rule for another lead.",
+  "The status: Wikidata’s item has two statements. Near threatened, with the Red List 2025.2 as its source, has the preferred rank and is what the page shows; least concern, from the Red List 2021.3, has the normal rank and is not shown. The article’s box gives the same status as the page, without a year; no sentence of the article speaks of a status, so status_read is empty.",
+  "The map, the book’s fills (Legge, 1880; both “Lives”): India for “In India it would appear to inhabit the northern parts of the peninsula more than the southern” (the country whole, as the word names it; the India of 1880 took in more than today’s); Sri Lanka for “a very limited range in Ceylon”, filled whole though the book confines the bird to the Jaffna peninsula and the north-west coast (the set has no part of the island). The book does not call the bird a straggler there: one observer saw it in almost every month.",
+  "The map, not drawn for the book: the far north-west (a direction, and the bird is said not to reach it), the Malabar coast (unknown there, on Jerdon’s word), the plains of Guzerat (see the next doubt). The Carnatic, the Jaffna peninsula, Manaar, Aripu and the Wally plains only say where inside a filled land and are in no list.",
+  "Guzerat, between the rulings: the book has the bird common on the plains of Guzerat in the cold weather and absent in the hot. A land the book gives the bird as a visitor of one season is filled with the season by the table of ruling 3; but a state of India is filled for the book only where the book names it by a name the set has and does not name India itself. The book names India itself and spells the state in the old way, so Gujarat is not filled apart as a winter place; it lies inside India, filled as “Lives”, and the words stand under “About this map” and in a line of Range.",
+  "The map, no place from a sentence. South Asia: the article names the region whole, twice; it holds both lands the book fills, so it is not a place and is named under the map as not filled (ruling B). The valley of the Indus: where the article starts the range; no area of the set has the name, and the article never names the land it lies in, so nothing is filled for it. Bangladesh: named only as the land the range stops short of; it is plain on the map and cannot be a “not here”, since no fill of the book’s covers it. Rajasthan and Gujarat: states inside India, which the book fills; a sentence’s fill may not lie inside a book’s. Sri Lanka: the article’s sentence hedges it and names a part; the fill is the book’s.",
+  "India filled whole: the country as the set has it reaches east of Bangladesh and takes in far islands, while the article ends the range before Bangladesh and speaks of the mainland. The set also has India’s main part, but the book names no far part of India by itself, so the whole land is filled, as the word names it. The line under the map says that the map may show more of India’s east than the lines below give the bird.",
+  "A land no sentence names: the range as the article tells it (from the Indus valley) would by the writer’s own knowledge reach into today’s Pakistan, but no sentence of the pinned article and no kept passage names that land as a place of this bird, so it is neither filled nor named on the page. One caption of the article’s gallery places a photograph in Nepal; no sentence names Nepal, and a page cites sentences alone, so it is not on the page either. A finding for the builder.",
+  "Sri Lanka, two sources: the article has the bird there only sometimes, in the dry north; the 1880 book gives it a narrow range in the north and has an observer who saw it in almost every month. Both stand in Range, each as its source’s, and the line under the map says that the fill is the book’s.",
+  "Sandy ground: the article has it rarely on sand; the 1880 book found it in Sri Lanka on sandy plains with herbage and bushes. Both stand in Habitat, each as its source’s.",
+  "The flight: the article calls it strong, with quick wing beats; the 1880 book describes a rolling flight with rather slow flaps. Both stand in Behaviour, the book’s under the article’s; the page does not say which is right.",
+  "Breeding months: the article has mainly March to August; the book has India’s birds stated to lay from March until July as a rule. Both are shown in Nesting.",
+  "The measures: the article gives no length. The book’s are of the adult male and female of Ceylon, the two sexes together, in inches; they stand in a line in the book’s own words (length, wing, tail and tarsus), not as figures, and nothing is turned into centimetres.",
+  "Wingspan: the article has none. Wikidata’s 59 cm cites the Handbook of the Birds of the World, a work this site links and never copies; the game card prints 54 cm. Neither is shown. No “not found” note is written for it, because the item does have one.",
+  "Weight: no source in hand gives one; the note in the sources says what was read.",
+  "Clutch: the article gives two or three eggs; Wikidata’s 2.4 is a mean by its look and may not be shown. The figure stands with its bar; the bar is the only one on the page.",
+  "Egg size: the book’s passage size9 gives an average size and does not name what is measured; it is not used.",
+  "The call: the article writes it out, so the page shows those words as Wikipedia’s, in a marked block cut from the sentence (nine words).",
+  "Food pictures: “beetles” under the scarab and “crickets” under the jumping insect were both read before as stand-ins and are named so under the pictures. Termites, which the article names first, have no picture in the build and are said in the line.",
+  "The names: “Hind.” after Nukri is the book’s own abbreviation and is quoted as it stands; the page does not spell it out. Buffon’s French name in the same passage is not shown.",
+  "The book’s passage on the European relative (range2) is not used on the page; the next passage (voice1) is, for what it says of bill and leg."
+ ]
+}

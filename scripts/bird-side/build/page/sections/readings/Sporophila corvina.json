@@ -1,0 +1,698 @@
+{
+ "about": "A second reader’s verdict on every line, note, title and name of a page in sections. Each reading is held to the very words read: “key_sha256” is the SHA-256 of the line, then “ ⟵ ”, then the words it rests on joined by “ ¦ ” (sections.reading_key); the generator makes those words anew from the pinned sources and looks the hash up. “rests_on” names where those words stand. The grounds themselves are not kept (they may be sentences of Wikipedia’s); a reader’s note is kept with any row of five words or more of such a sentence cut short. Written by tools/sections_readings.py.",
+ "readings": [
+  {
+   "bird": "Sporophila corvina",
+   "fact": "lead1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Males of this bird wear very different feathers from one subspecies to the next. The name “variable seedeater” is well earned.",
+   "key_sha256": "6160ceab53ab23cc8c0ff64a2e90fba966de037f041b22e75347f1e665b6bdf7",
+   "note": "Grounds: \"the males of […]\". The subspecies \"differ primarily in […]\", which carries \"from one subspecies to the next\".",
+   "rests_on": [
+    "wp:Taxonomy/p3/s1",
+    "wp:Description/p1/s3"
+   ]
+  },
+  {
+   "bird": "Sporophila corvina",
+   "fact": "subsp",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Forms of this bird: 4 subspecies",
+   "key_sha256": "620e2b6863b9f45baf1923f8a41980d3147b8ec2f29f11302254372fd4896347",
+   "note": "Grounds: \"There are four subspecies\".",
+   "rests_on": [
+    "wp:Description/p1/s3"
+   ]
+  },
+  {
+   "bird": "Sporophila corvina",
+   "fact": "lead2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It is mainly the male’s feathers that tell the subspecies apart. Between their females the differences are minor.",
+   "key_sha256": "29c8cb2bb52fe77ccf7423e084e9c26a718a1db89be4dc3777be782cb27a8199",
+   "note": "Grounds: \"differ primarily in […]\" and \"The racial differences […]\". \"Mainly\" keeps the hedge of \"primarily\".",
+   "rests_on": [
+    "wp:Description/p1/s3",
+    "wp:Description/p3/s2"
+   ]
+  },
+  {
+   "bird": "Sporophila corvina",
+   "fact": "lead2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wherever subspecies meet, they breed with each other freely.",
+   "key_sha256": "086d52689b7ac8616609f2831beed12cf744d132d78f6e69a5e2c84920bceb3f",
+   "note": "Grounds: \"all subspecies hybridize […]\".",
+   "rests_on": [
+    "wp:Taxonomy/p3/s3"
+   ]
+  },
+  {
+   "bird": "Sporophila corvina",
+   "fact": "lead3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Across large parts of Panama and Costa Rica, a bird cannot be clearly put into one subspecies: most show some degree of blending between subspecies.",
+   "key_sha256": "cd2aad9d458f2e7e33ce16236fd6bc2708a4e332d2be603da265c18677f4cbdb",
+   "note": "Grounds: \"In large parts […]\". Leaving out the names of the three subspecies is an allowed omission.",
+   "rests_on": [
+    "wp:Taxonomy/p3/s4"
+   ]
+  },
+  {
+   "bird": "Sporophila corvina",
+   "fact": "len",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "How long: 10.5 cm",
+   "key_sha256": "97a94abc67e3e816adb7006b04f008a84d0ecbbd71cdf9fcc64ff3f553e24f6c",
+   "note": "Grounds: \"It is 10.5 […]\".",
+   "rests_on": [
+    "wp:Description/p1/s2"
+   ]
+  },
+  {
+   "bird": "Sporophila corvina",
+   "fact": "weight",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "How heavy: 11 g",
+   "key_sha256": "0d887723cce8eb5c7b35fdecd361176dd87fa4758f6375c6d3fd6229628b102b",
+   "note": "Grounds: \"weighs 11 g […])\".",
+   "rests_on": [
+    "wp:Description/p1/s2"
+   ]
+  },
+  {
+   "bird": "Sporophila corvina",
+   "fact": "look1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It is small and sturdy, and its black bill is shaped like a cone.",
+   "key_sha256": "3c09f1b7dbdef35a851a87089c152ca61cef11e788a888bf4418e60e23ef4c81",
+   "note": "Grounds: \"a small, robust […]\".",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Sporophila corvina",
+   "fact": "look1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "One subspecies is mainly black; the others are pied.",
+   "key_sha256": "ed86716a5a26063eb4f8c27ebfd41597fec22886c90a43bf07a703e371e55d4c",
+   "note": "Grounds: \"The mainly black […]\".",
+   "rests_on": [
+    "wp:Taxonomy/p3/s2"
+   ]
+  },
+  {
+   "bird": "Sporophila corvina",
+   "fact": "look2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A female is olive-brown on her upper side and paler underneath. Like a male, she has white wing linings.",
+   "key_sha256": "6365b3d7242ab5065152a9f14b659f8c11b0febacdd8d373eddb92052ead8fbe",
+   "note": "Grounds: \"Females are olive […]\".",
+   "rests_on": [
+    "wp:Description/p3/s1"
+   ]
+  },
+  {
+   "bird": "Sporophila corvina",
+   "fact": "look2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Young birds look like the grown females of their own subspecies.",
+   "key_sha256": "831c81bd04161c1a9ced2b3e9a633493b3fa2e6baedd3551996571a247680f36",
+   "note": "The grounds say \"Juveniles are like […].\" The line says the same in plainer words.",
+   "rests_on": [
+    "wp:Description/p3/s3"
+   ]
+  },
+  {
+   "bird": "Sporophila corvina",
+   "fact": "hab1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It lives in lowlands and foothills, in half-open places such as gardens, roadsides, low scrub and the edges of forest.",
+   "key_sha256": "ec524765f407bdf2e0f822be05626025175045c4c75dddf0fb72a8586cf9a590",
+   "note": "The grounds give \"lowlands and foothills\" and \"semi-open areas […]\". The line leaves out the altitude, which is allowed.",
+   "rests_on": [
+    "wp:Ecology/p1/s1"
+   ]
+  },
+  {
+   "bird": "Sporophila corvina",
+   "fact": "alt",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "How high it lives: up to 1,500 m",
+   "key_sha256": "9d0ca6483c7787ebcd950ac8d98994686c0c08eb0107ff3af3a98a3ed3259032",
+   "note": "The grounds say \"up to 1,500 […]\" of where the bird lives. The figure, unit and \"up to\" all match.",
+   "rests_on": [
+    "wp:Ecology/p1/s1"
+   ]
+  },
+  {
+   "bird": "Sporophila corvina",
+   "fact": "food1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Mostly it eats the seeds of grasses. Berries, some insects and other seeds are on its menu too.",
+   "key_sha256": "eeee73360c5000cedf5c30a5cdc64ae91a9f3148238dce991cede8f434a09818",
+   "note": "The grounds say it \"feeds mainly on […]\". The line keeps both \"mainly\" (as \"mostly\") and \"some\".",
+   "rests_on": [
+    "wp:Ecology/p2/s1"
+   ]
+  },
+  {
+   "bird": "Sporophila corvina",
+   "fact": "clutch",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Eggs in a clutch: 2–3 eggs",
+   "key_sha256": "76234f6c160ec95f564125c96c0ffa6adf49217bfe645f9b7d4b28554bf8555e",
+   "note": "The grounds say \"The clutch is […] … eggs\", which matches 2–3 eggs.",
+   "rests_on": [
+    "wp:Ecology/p3/s3"
+   ]
+  },
+  {
+   "bird": "Sporophila corvina",
+   "fact": "incub",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Days until they hatch: 12–14 days",
+   "key_sha256": "f147ea39e50ed05f057a7b373a5fc7ad55281beae826a2eb90e59ec28b957f96",
+   "note": "The grounds say the eggs are \"incubated … for 12–14 […]\", which matches the figure.",
+   "rests_on": [
+    "wp:Ecology/p3/s3"
+   ]
+  },
+  {
+   "bird": "Sporophila corvina",
+   "fact": "nest1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The female builds the nest: a flimsy cup of rough plant stuff, with a lining of a few finer fibres.",
+   "key_sha256": "114a0dcea640d6653ca77bfe22edb5896164e728519663ec2f3e5b07afc1c298",
+   "note": "The grounds say \"flimsy cup nest […]\". The line matches.",
+   "rests_on": [
+    "wp:Ecology/p3/s1"
+   ]
+  },
+  {
+   "bird": "Sporophila corvina",
+   "fact": "nest1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It sits in a tree, where a twig forks.",
+   "key_sha256": "194ffd82fc584c47292281b125cc3e692323c6520f383e9a00efc5324ad35519",
+   "note": "The grounds say \"placed in a tree … in the fork […]\". The line leaves out the height, which is allowed.",
+   "rests_on": [
+    "wp:Ecology/p3/s2"
+   ]
+  },
+  {
+   "bird": "Sporophila corvina",
+   "fact": "nest-h",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "How high up the nest is: 0.4–6 m",
+   "key_sha256": "953cf2a631b94ee17a156ae09ddd1e27f50aafe4a303ed45067ac89140cf8c9c",
+   "note": "The grounds say \"0.4 to 6 m … up, occasionally higher\". The figure drops \"occasionally higher\", so 6 m can be read as the top limit.",
+   "rests_on": [
+    "wp:Ecology/p3/s2"
+   ]
+  },
+  {
+   "bird": "Sporophila corvina",
+   "fact": "eggs1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The eggs are pale grey with brown speckles. Only the female sits on them until they hatch.",
+   "key_sha256": "d75bda003a5e4f8fe61088287e0d0906e9e8df463f795c36c7a174a04c7a98da",
+   "note": "The grounds say \"brown-speckled pale […] … to hatching\". The line's \"only the female\" rests on \"alone\".",
+   "rests_on": [
+    "wp:Ecology/p3/s3"
+   ]
+  },
+  {
+   "bird": "Sporophila corvina",
+   "fact": "beh1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its call is a harsh “chur”.",
+   "key_sha256": "80ef116a117f7a1eac4c0de52c35c884b7794cc3951c185af1919aea90cf36e0",
+   "note": "The grounds say it \"has a harsh […]\", which is what the line says.",
+   "rests_on": [
+    "wp:Ecology/p4/s1"
+   ]
+  },
+  {
+   "bird": "Sporophila corvina",
+   "fact": "beh2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A male’s song mixes twitters, whistles and warbles.",
+   "key_sha256": "68dc60087854dc0d730511acff8b1a397c77e38df7341fa7cd1427d31d957d0d",
+   "note": "The grounds say \"The male's song […]\"; the line gives the same three in another order.",
+   "rests_on": [
+    "wp:Ecology/p4/s2"
+   ]
+  },
+  {
+   "bird": "Sporophila corvina",
+   "fact": "beh2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Males on the Pacific slope sing a more elaborate song.",
+   "key_sha256": "669941d80d78f3bd553632797ba911fca1d67fde8d8442ef2d7e8dcc97b21ffe",
+   "note": "The grounds say the male's song \"is more elaborate […]\", which the line restates.",
+   "rests_on": [
+    "wp:Ecology/p4/s2"
+   ]
+  },
+  {
+   "bird": "Sporophila corvina",
+   "fact": "beh3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In weedy fields, pasture and other grassland, it also gathers in flocks with seedeaters of other species.",
+   "key_sha256": "d2c83fcf00807896a7f6452c69737d84fa87d096323dc8618750acc19ea03433",
+   "note": "The grounds say \"It also flocks […]\", which the line restates.",
+   "rests_on": [
+    "wp:Ecology/p1/s2"
+   ]
+  },
+  {
+   "bird": "Sporophila corvina",
+   "fact": "which",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Mexico is filled whole, though the sentence names only southern Mexico. “Central America” is drawn as seven lands, each filled whole: Belize, Guatemala, Honduras, El Salvador, Nicaragua, Costa Rica and Panama.",
+   "key_sha256": "d50ba6e7ade1f62883a9967d8c2c616cbab998b0869f4c573f79c2ae5c08d322",
+   "note": "The legend and the map's rule show Mexico filled whole for \"southern Mexico\" and \"Central America\" drawn as the seven named lands under Breeds. The line describes this correctly.",
+   "rests_on": [
+    "wp:lead/p1/s1"
+   ]
+  },
+  {
+   "bird": "Sporophila corvina",
+   "fact": "rng1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its breeding range starts in southern Mexico, goes on through Central America and ends in the Chocó, in the north-west of South America.",
+   "key_sha256": "d2e4fd714ede42d715c7708aa160d326325f4e7e17ca6495c257045e96fa29a2",
+   "note": "The grounds say it \"breeds from southern […]\", which the line follows.",
+   "rests_on": [
+    "wp:lead/p1/s1"
+   ]
+  },
+  {
+   "bird": "Sporophila corvina",
+   "fact": "rng2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its own group of forms is the one found west of the Andes. The relatives it was once joined with are found east of those mountains.",
+   "key_sha256": "c0643bb29ffcc5ded418767042e1af7823668488f08ebf5244385fefa726f44e",
+   "note": "The grounds put the \"corvina group\" west of the Andes and the \"americana group and murallae\" east of them, and say these \"were merged into […]\" in 1952. The line restates both points.",
+   "rests_on": [
+    "wp:Taxonomy/p1/s4"
+   ]
+  },
+  {
+   "bird": "Sporophila corvina",
+   "fact": "con1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In the lowlands and foothills it is a common bird, even an abundant one.",
+   "key_sha256": "79c3fe3a31598e1ac4f5a3133cb6cb428574c87a8d51993004b51b36c30166c6",
+   "note": "The grounds say it is \"a common […]\". The line leaves out the 1,500 m limit and the semi-open habitats, but omitting them is no fault.",
+   "rests_on": [
+    "wp:Ecology/p1/s1"
+   ]
+  },
+  {
+   "bird": "Sporophila corvina",
+   "fact": "ff1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In 2005 a male with odd colours was reported from a reserve in Ecuador’s El Oro Province. His white areas were bright tawny chestnut instead, all but those on his wings.",
+   "key_sha256": "f923b86dc8ae5d8006ce27d4cfc2f16ce2008bb6c8ba42e81bd1738f69c993e1",
+   "note": "The grounds say \"A hypermelanic male […]\" and that \"its white areas […]\". The line restates this in plainer words.",
+   "rests_on": [
+    "wp:Description/p4/s1",
+    "wp:Description/p4/s2"
+   ]
+  },
+  {
+   "bird": "Sporophila corvina",
+   "fact": "ff1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A similar bird had been collected in 1963 near Gamboa in Panama.",
+   "key_sha256": "bb3f13120bc9685074fbf41113efcf7e7cbbe269799cca137cc129b449fcb864",
+   "note": "The grounds say \"A similar bird […]\"; the line restates this without the road's name.",
+   "rests_on": [
+    "wp:Description/p4/s3"
+   ]
+  },
+  {
+   "bird": "Sporophila corvina",
+   "fact": "ff2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A male may breed while he still looks partly like a young bird: in his first year he may not yet have his full adult feathers.",
+   "key_sha256": "7b20f8f786158c144bbda75c5608ffdca4ec5ffb2ceff39a278ffcfea9c23294",
+   "note": "Matches \"Males may not […]\"; both hedges ('may') are kept.",
+   "rests_on": [
+    "wp:Description/p3/s4"
+   ]
+  },
+  {
+   "bird": "Sporophila corvina",
+   "fact": "ff3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Odd birds like those two seem to give a glimpse of how new species come about.",
+   "key_sha256": "af0914b004b5ed0a10fabda00a1b26b23da64a59499d0f5b1ab7d56823d1b03d",
+   "note": "\"Such individuals seem […]\" is carried, and the hedge 'seem' is kept.",
+   "rests_on": [
+    "wp:Description/p4/s4"
+   ]
+  },
+  {
+   "bird": "Sporophila corvina",
+   "fact": "ff3b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In two groups of birds, Oryzoborus and Sporophila, several species differ to the eye in one thing only: one has white areas, and the other is coloured there as those two birds were.",
+   "key_sha256": "087e2883a4822ae2f9403353591ec8fcaf889bdc7567c285d019716912bfd99e",
+   "note": "\"in the genera […]\". 'Coloured there as those two birds were' is a plain rendering of 'hypermelanic just as'.",
+   "rests_on": [
+    "wp:Description/p4/s4"
+   ]
+  },
+  {
+   "bird": "Sporophila corvina",
+   "fact": "nam1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It used to be counted as one subspecies of another bird, Sporophila americana of north-eastern South America. The combined species then carried the name variable seedeater.",
+   "key_sha256": "d72fefe873c66ffdefb79ad39a0295bbf78e1da1bbf7889831c0a3ec0d39058a",
+   "note": "\"formerly considered a […]\". Leaving out murallae is an omission, not a fault.",
+   "rests_on": [
+    "wp:Taxonomy/p1/s2",
+    "wp:Taxonomy/p1/s3"
+   ]
+  },
+  {
+   "bird": "Sporophila corvina",
+   "fact": "nam1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The split rests mainly on work by Stiles in 1996. Yet before 1952, when Meyer de Schauensee made one species of them, the birds on the two sides of the Andes had been held to be separate species.",
+   "key_sha256": "5fb7de5aa7b5700086d5940f3db0a13634e16844de041dbf6526dac34ee645c7",
+   "note": "\"split based mainly […] ... and west ... of the Andes […]\".",
+   "rests_on": [
+    "wp:Taxonomy/p1/s4"
+   ]
+  },
+  {
+   "bird": "Sporophila corvina",
+   "fact": "nam2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It was widely thought that Sporophila aurita was its correct scientific name: Bonaparte’s name of 1850 is ten years older than S. corvina.",
+   "key_sha256": "c7cf19f0dcfa5767d8d57d7e4871c413dce1520b391fd1270f1312bc63f81b48",
+   "note": "\"Sporophila aurita (Bonaparte […]\".",
+   "rests_on": [
+    "wp:Taxonomy/p2/s2"
+   ]
+  },
+  {
+   "bird": "Sporophila corvina",
+   "fact": "nam2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "But the specimen behind that name has disappeared, and the first description was very vague, so nobody can judge which birds it meant. That makes the older name invalid and S. corvina the correct one.",
+   "key_sha256": "cee8f595554fae01284532a4d2deb188e9d054d28fa05548d439bb941a5a2bcd",
+   "note": "\"the type for […]\".",
+   "rests_on": [
+    "wp:Taxonomy/p2/s3",
+    "wp:Taxonomy/p2/s4"
+   ]
+  },
+  {
+   "bird": "Sporophila corvina",
+   "fact": "nam3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Some have held the mainly black subspecies, S. c. corvina, to be a species of its own, the black seedeater. Since every subspecies mixes freely with the others where they meet, that is generally no longer accepted.",
+   "key_sha256": "ec95b847ed15ce2107b5b74f2e182151b46f7fbb308581b640e86f34f3b6c71d",
+   "note": "\"has been considered […]\" and \"As all subspecies […]\"; the hedge 'generally' is kept.",
+   "rests_on": [
+    "wp:Taxonomy/p3/s2",
+    "wp:Taxonomy/p3/s3"
+   ]
+  },
+  {
+   "bird": "Sporophila corvina",
+   "fact": "nam4",
+   "kind": "say",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "Some of the mixed populations were once named as subspecies of their own. Three such names come from Panama alone: collaris, fortipes and semicollaris.",
+   "key_sha256": "217b7e4c57019d553fb93c0ac812af7d7479e48fab99fe9226c8d51319abd6f2",
+   "note": "The source gives \"e.g. semicollaris […]\" as examples. 'Three such names come from Panama alone' can be read as a full count of exactly three, which the 'e.g.' does not carry.",
+   "rests_on": [
+    "wp:Taxonomy/p3/s5"
+   ]
+  },
+  {
+   "bird": "Sporophila corvina",
+   "fact": "nf-span",
+   "kind": "none",
+   "round": "601",
+   "verdict": "true",
+   "line": "Looked for, and not found: a wingspan. Read for it: Wikipedia, “Variable seedeater”, the revision of 6 December 2026: no sentence, list, caption or box gives one. Wikidata, item Q3121257, as it stood on 20 November 2026: no wingspan.",
+   "key_sha256": "9458197321c3bc62a0b97eeef9336a0f6b95610be76ba585186cf0e6a9266021",
+   "note": "No sentence, list, caption or box row of the article gives a wingspan; it gives only length (10.5 cm) and weight (11 g). Wikidata has no P2050 statement."
+  },
+  {
+   "bird": "Sporophila corvina",
+   "fact": "nf-threat",
+   "kind": "none",
+   "round": "601",
+   "verdict": "true",
+   "line": "Looked for, and not found: a threat to the bird, or whether its numbers rise or fall. Read for it: Wikipedia, “Variable seedeater”, the revision of 6 December 2026: no sentence speaks of either; one calls the bird common to abundant. Wikidata, item Q3121257, as it stood on 20 November 2026: the status, and nothing on either.",
+   "key_sha256": "70b2ea82e6050777761f60c33c63d6ea8655b549e1ab782c4a31f1be7e7d7dcb",
+   "note": "No part of the article (sentences, lists, captions, box) names a threat or a trend in numbers; Ecology/p1/s1 calls the bird \"common to abundant\" and the box gives only \"Least Concern (IUCN 3.1)\". Wikidata has only the P141 status."
+  },
+  {
+   "bird": "Sporophila corvina",
+   "fact": "note-1",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "A beetle stands for “insects”.",
+   "key_sha256": "7dd7841e5a90f27b7dc7f21c682e42b611ee45150de86a48a69b5fe6a8f6252e",
+   "note": "The picture under \"insects\" is described as \"a scarab beetle\" and judged a \"stand-in\" for the word, so a beetle stands for \"insects\" as the line says.",
+   "rests_on": [
+    "wp:Ecology/p2/s1",
+    "wp:Ecology/p2/s1",
+    "wp:Ecology/p2/s1"
+   ]
+  },
+  {
+   "bird": "Sporophila corvina",
+   "fact": "note-2",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "Now and then a nest is higher still.",
+   "key_sha256": "6b9de8765cf22cb5f3613154441fa96a680c595a51397970886e8c30bc49d892",
+   "note": "The sentence says \"0.4 to 6 m … up, occasionally higher\", and \"now and then higher still\" keeps that hedge.",
+   "rests_on": [
+    "wp:Ecology/p3/s2"
+   ]
+  },
+  {
+   "bird": "Sporophila corvina",
+   "fact": "note-3",
+   "kind": "note",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "Filled only for one sentence of Wikipedia’s, the one the first line below rests on. Mexico is filled whole, though that line has the bird only in its south. Nothing in South America is filled: the sentence names only the Chocó, in that continent’s north-west, and the map does not draw the Chocó.",
+   "key_sha256": "27863f15c791be7405aae3e412f9952b9ae897e32c2d0f6b9222b9d9635b49c2",
+   "note": "The sentence does say \"southern Mexico\" and names only \"the Chocó of […]\" there, and no South American land is filled. But the grounds do not show that the map does not draw the Chocó, and the frame given (to 75° W, 6° N) may take in part of it.",
+   "rests_on": [
+    "wp:lead/p1/s1",
+    "wp:lead/p1/s1",
+    "wp:lead/p1/s1"
+   ]
+  },
+  {
+   "bird": "Sporophila corvina",
+   "fact": "map-1",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the areas “Belize”, “Guatemala”, “Honduras”, “El Salvador”, “Nicaragua”, “Costa Rica” and “Panama” are filled and listed under “Breeds”, for these words of Wikipedia’s: “Central America”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "01a4490db4f17ae4dfcf797c86c23844033fe97fcedc52d545235f86e47d037e",
+   "note": "\"breeds … through Central America\" names that land as a breeding place with no hedge, which carries the seven Central American areas under \"Breeds\".",
+   "rests_on": [
+    "wp:lead/p1/s1"
+   ]
+  },
+  {
+   "bird": "Sporophila corvina",
+   "fact": "map-2",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Mexico” is filled and listed under “Breeds”, for these words of Wikipedia’s: “southern Mexico”. The page fills it by this clause of its rule: the sentence names a part of the land; a part fills the land whole, as a book’s part does.",
+   "key_sha256": "0c965bf6fcd1247d8dc21b0f86af84e79e777acb5993e8c3dbfe1c1e8485d74b",
+   "note": "\"breeds from southern Mexico\" names a part of Mexico, and the rule fills a part as the land whole; the sentence means only the south of Mexico.",
+   "rests_on": [
+    "wp:lead/p1/s1"
+   ]
+  },
+  {
+   "bird": "Sporophila corvina",
+   "fact": "label-1",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "One bird, many looks",
+   "key_sha256": "52acd2b7e81b98b449feed4657a1030e5dec3acdd7f3579d02de738fca690c9f",
+   "note": "Under it stand \"the males of […]\", which carry \"many looks\" for one bird.",
+   "rests_on": [
+    "wp:Taxonomy/p3/s1",
+    "wp:Description/p1/s3",
+    "wp:Description/p1/s3",
+    "wp:Description/p1/s3",
+    "wp:Description/p3/s2",
+    "wp:Taxonomy/p3/s3",
+    "wp:Taxonomy/p3/s4"
+   ]
+  },
+  {
+   "bird": "Sporophila corvina",
+   "fact": "label-2",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Size and look",
+   "key_sha256": "fbe5f71ab50d49dda2b3cf546f1a446bd5aaf6e5dab2bd8a66b9eff02905c2e6",
+   "note": "Under it stand length, weight (\"10.5 cm … 11 g\"), the bill and the plumage of male, female and young, all of size and look.",
+   "rests_on": [
+    "wp:Description/p1/s2",
+    "wp:Description/p1/s2",
+    "wp:Description/p1/s1",
+    "wp:Taxonomy/p3/s2",
+    "wp:Description/p3/s1",
+    "wp:Description/p3/s3"
+   ]
+  },
+  {
+   "bird": "Sporophila corvina",
+   "fact": "label-3",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the game card, the nest is:",
+   "key_sha256": "8014e804355ab4ce8bb53d256a0ee133fa4ed4fafc17e5fcff0ecdfb0d6853fc",
+   "note": "The words come before what the game card prints: \"nest: bowl\", and claim nothing more.",
+   "rests_on": [
+    "card:nest"
+   ]
+  },
+  {
+   "bird": "Sporophila corvina",
+   "fact": "nest-h",
+   "kind": "fig",
+   "round": "602",
+   "verdict": "true",
+   "line": "The nest’s height; now and then higher: 0.4–6 m",
+   "key_sha256": "7746dd04f87f7510d4236d00f1abee608e2b7aaebacbeaad8bf3f8d4ac770190",
+   "note": "The ground says \"0.4 to 6 m … up, occasionally higher\", so the name \"now and then higher\" keeps the hedge. The figure, unit and span match.",
+   "rests_on": [
+    "wp:Ecology/p3/s2"
+   ]
+  },
+  {
+   "bird": "Sporophila corvina",
+   "fact": "nam4",
+   "kind": "say",
+   "round": "602",
+   "verdict": "true",
+   "line": "Some of the mixed populations were once named as subspecies of their own: collaris, fortipes and semicollaris, for example, all three from Panama alone.",
+   "key_sha256": "e0a89d4ba0d460c2245f3b0642c7c2dde9e317c72bcd6c4cec80c8c400c2bf22",
+   "note": "\"Some of these […]\" carries the line: mixed means hybrid, once means in the past, and the hedges \"some\" and \"for example\" are kept.",
+   "rests_on": [
+    "wp:Taxonomy/p3/s5"
+   ]
+  },
+  {
+   "bird": "Sporophila corvina",
+   "fact": "note-2",
+   "kind": "note",
+   "round": "602",
+   "verdict": "true",
+   "line": "Filled only for one sentence of Wikipedia’s, the one the first line below rests on. Mexico is filled whole, though that line has the bird only in its south. Nothing in South America is filled: of that continent the sentence names only the Chocó, in its north-west.",
+   "key_sha256": "5809cf61600f4f448e714ebf49713c109c5fdb6475317d29901c96aab55de392",
+   "note": "The map's Breeds list holds Mexico and the Central American lands only, all resting on \"breeds from southern […]\". The note rightly says Mexico is filled whole though the sentence names only its south, and that the Chocó is the only South American place the sentence names, which is left unfilled.",
+   "rests_on": [
+    "wp:lead/p1/s1",
+    "wp:lead/p1/s1",
+    "wp:lead/p1/s1"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,120 @@
+{
+ "about": "answers of the second reading, one per part (item id, then the number of the part), each with the words that were given",
+ "entries": {
+  "s-1": {
+   "same": true,
+   "note": "The stop after 'GURIAL' is small and pale; it reads as a full stop, though its shape is not clean.",
+   "words": "PELARGOPSIS GURIAL. (THE INDIAN STORK-BILLED KINGFISHER.)"
+  },
+  "habitat1-1": {
+   "same": true,
+   "words": "Distribution.—This large and noisy Kingfisher is found more or less on all the rivers and wild streams throughout the island, frequenting likewise the brackish lagoons and backwaters round the eastern and northern coasts, and the large sea-board lakes of the Western Province; in the latter district it is found in large jungle-begirt paddy-fields, and on the Gindurah, Kaluganga, Kelaniganga, and Maha-oya rivers."
+  },
+  "habitat4-1": {
+   "same": true,
+   "words": "Jerdon remarks of this Kingfisher that it is found over all India, from the extreme south to Bengal, chiefly where there is much jungle or forest or where the banks of rivers are well wooded—precisely the same conditions which regulate its habitat in Ceylon."
+  },
+  "range1-1": {
+   "same": true,
+   "words": "It is common in Bengal, but has been met but rarely in the north-west."
+  },
+  "habitat5-1": {
+   "same": true,
+   "words": "At the Sambhur Lake and in Sindh it does not appear to be found."
+  },
+  "food2-1": {
+   "same": true,
+   "words": "Habits.—The Stork-billed Kingfisher always frequents the vicinity of water, and, as far as my experience goes, feeds entirely on fish and frogs."
+  },
+  "food3-1": {
+   "same": true,
+   "words": "It is solitary in habit and rather sluggish, taking up its post on the branches of forest-trees overhanging water, or in the mangroves lining brackish lagoons, and at long intervals plunges headlong down on its prey, splashing up the water in its descent."
+  },
+  "voice1-1": {
+   "same": true,
+   "words": "Every now and then it gives out its loud discordant cries, and generally moves on to some other likely spot with a straight-on-end and powerful flight."
+  },
+  "habitat6-1": {
+   "same": true,
+   "words": "It is very early astir in the morning, awakening with its far-sounding laugh the traveller who has halted for the night on the borders of the forest-lined river, or welcoming the sportsman on the termination of his long and early morning drive to some lonely Snipe-ground."
+  },
+  "habitat7-1": {
+   "same": true,
+   "words": "I have seen it, when disturbed by gun-shots, take long flights across extensive paddy-fields, and after reaching a place of safety shout vociferously for a quarter of an hour."
+  },
+  "food5-1": {
+   "same": true,
+   "words": "I have been more fortunate than this; for I have seen it several times in the act of seizing its prey; but it certainly is a far less active fisher than other members of its family that have come under my notice."
+  },
+  "food6-1": {
+   "same": true,
+   "words": "Layard found this bird feeding on crabs and small Mollusca, as well as on fish."
+  },
+  "nest1-1": {
+   "same": true,
+   "words": "Nidification.—Breeds in secluded spots, excavating a deep hole in the side of a river-bank or in the bund of a tank beneath shady trees."
+  },
+  "nest2-1": {
+   "same": true,
+   "words": "The nesting-time in Ceylon is during the first three or four months in the year."
+  },
+  "size8-1": {
+   "same": true,
+   "note": "Raised decimal points in '1·45' and '1·23', as in the words.",
+   "words": "Mr. Edward Creasey, Ceylon Survey Dept., found a nest in the Jaffna district which was situated 7 feet from the entrance to the hole; it contained two eggs, which were spherical in shape, pure white, and measured 1·45 by 1·23 inch."
+  },
+  "nest3-1": {
+   "same": true,
+   "words": "Mr. Thompson found it breeding in May on the streams debouching from the Himalayas, and speaks of a nest containing five young ones, near which there were some deserted habitations, each having the appearance of having served its turn as a breeding-place in former years."
+  },
+  "name9-1": {
+   "same": true,
+   "note": "'Brown-' stands at a line end and 'headed' begins the next line, so the print cannot show whether the hyphen of 'Brown-headed' is the word's own or only the line division.",
+   "words": "The Gurial Kingfisher, Latham, Hist. iv. p. 12; The Cape Kingfisher, Kelaart; Brown-headed Kingfisher, Jerdon; Gurial, Beng.; Alcyone, Portuguese in Ceylon."
+  },
+  "name10-1": {
+   "same": true,
+   "note": "The print has a space after the opening quotation mark (width of spaces not counted). Double curly quotation marks in both.",
+   "words": "Maha pelihuduwa, lit. “Great Kingfisher,” also Waturanuwa, Sinhalese."
+  },
+  "size9-1": {
+   "same": false,
+   "differences": [
+    {
+     "words_have": "gonys-angle 0·8.",
+     "picture_has": "gonys-angle 0·8,",
+     "class": "punctuation"
+    }
+   ],
+   "note": "Not read for certain. The last figure and the mark after it stand at the pale right-hand end of the second line: the figure reads '0·8' but is weak (the 8 looks almost like an S), and the mark after it looks like a comma rather than a clean full stop. It may be a full stop with a smudge. Everything else, all figures and raised decimal points, agrees with the words.",
+   "words": "Adult male. Length 14·75 to 15·3 inches; wing 5·75 to 5·9; tail 3·75 to 4·0; tarsus 0·7; middle toe 1·0, its claw (straight) 0·42; outer toe 1·0, its claw (straight) 0·3; bill to gape 3·6 to 3·75, depth at gonys-angle 0·8.",
+   "then": "kept: enlarged to 800 %, the mark after “0·8” is a round point on the line with no tail below it; the comma after “1·0” in the line above has a plain tail; it is a full stop, pale at the line’s end, and the first reading stands"
+  },
+  "size10-1": {
+   "same": false,
+   "differences": [
+    {
+     "words_have": "15·3 inches; wing",
+     "picture_has": "15·3 inches : wing",
+     "class": "punctuation"
+    }
+   ],
+   "note": "Not read for certain. The whole line is lightly printed. The mark after 'inches' looks like a colon (two dots, no tail visible), while the three later marks (after 6·3, 4·4 and 0·8) are plain semicolons; it may be a semicolon whose tail did not print. A small speck also stands just before 'tail'; it is a mark on the paper. All figures and raised decimal points agree with the words.",
+   "words": "Female. Length 15·0 to 15·3 inches; wing 6·0 to 6·3; tail 4·0 to 4·4; tarsus 0·8; bill to gape 3·8.",
+   "then": "kept: enlarged to 800 %, the mark after “inches” has a point above and below it a point with a short tail to the left, as the semicolons after “6·3” and “4·4” in the same line have; it is a semicolon, lightly printed, and the first reading stands"
+  },
+  "range2-1": {
+   "same": true,
+   "words": "It is not uncommon about Calcutta, and Dr. Hamilton observed that it bred in mud walls in that neighbourhood; it extends to the lower Himalayas."
+  },
+  "range3-1": {
+   "same": true,
+   "words": "In Burmah it is replaced by the paler race P. burmanica, and even in Cachar Mr. Hume says the Stork-billed Kingfisher belongs more to the latter than to the present species."
+  },
+  "name11-1": {
+   "same": true,
+   "note": "Single curly quotation marks in both, with a space after the opening mark in the print as in the words.",
+   "words": "All these species are so nearly allied that they appear to me to be merely races of P. gurial; and I observe Mr. Hume remarks to the same effect, ‘ Stray Feathers,’ 1877, p. 19."
+  }
+ }
+}

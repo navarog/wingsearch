@@ -1,0 +1,706 @@
+{
+ "schema": "bird-side/1",
+ "scientific": "Saxicola rubicola",
+ "common": "European Stonechat",
+ "card": {
+  "id": 556,
+  "common": "European Stonechat",
+  "set": "promoUK",
+  "points": 2.0,
+  "wingspan_cm": 20,
+  "egg_limit": 3.0,
+  "nest": "bowl",
+  "habitats": [
+   "grassland",
+   "wetland"
+  ],
+  "food": {
+   "invertebrate": 1,
+   "seed": 1,
+   "fruit": 1
+  },
+  "food_or": true,
+  "food_alt": false,
+  "continents": [
+   "Europe",
+   "Asia",
+   "Africa"
+  ],
+  "fact_line": "This bird is named for its call, which sounds like two small stones being hit together.",
+  "power": "Discard up to 3 [invertebrate], [seed], or [fruit] in any combination. For each, lay 1 [egg] on this bird.",
+  "color": "teal",
+  "predator": false,
+  "from": "the site’s repository (github.com/navarog/wingsearch), src/assets/data/master.json at commit a9ccdc7 of its master branch (4 Dec 2026, 18:32 UTC)"
+ },
+ "names": [],
+ "headings": [
+  {
+   "id": "s",
+   "volume": "saunders1899",
+   "leaf": 143,
+   "page": "29",
+   "lines": [
+    [
+     143,
+     2
+    ],
+    [
+     143,
+     3
+    ]
+   ],
+   "parts": [
+    {
+     "leaf": 143,
+     "page": "29",
+     "text_layer": "THE STONECHAT. PratIncola rubicola (Linngeus).",
+     "text": "THE STONECHAT. Pratíncola rubícola (Linnæus).",
+     "differences": [
+      {
+       "text_layer": "PratIncola rubicola (Linngeus)",
+       "scan": "Pratíncola rubícola (Linnæus)"
+      }
+     ]
+    }
+   ],
+   "level": "species",
+   "speaks_of": "“The Stonechat”, Pratíncola rubícola (Linnæus): the card’s bird under an older name",
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n142/mode/1up",
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  }
+ ],
+ "items": [
+  {
+   "id": "range1",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 143,
+   "page": "29",
+   "lines": [
+    [
+     143,
+     4
+    ],
+    [
+     143,
+     9
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 143,
+     "page": "29",
+     "text_layer": "Unlike the preceding migratory species, the Stonechat is a resident in the greater part of our islands, although a partial movement takes place from the colder to the more sheltered situations in winter; at which season there is an influx of visitors from those parts of the Continent where the climate is too severe to allow of a stay.",
+     "text": "Unlike the preceding migratory species, the Stonechat is a resident in the greater part of our islands, although a partial movement takes place from the colder to the more sheltered situations in winter; at which season there is an influx of visitors from those parts of the Continent where the climate is too severe to allow of a stay.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n142/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n142/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "range3",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 143,
+   "page": "29",
+   "lines": [
+    [
+     143,
+     11
+    ],
+    [
+     143,
+     14
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 143,
+     "page": "29",
+     "text_layer": "It breeds sparingly in the Orkneys, and is only a visitor to the Shetlands, but it is found to the extreme western limits of the Outer Hebrides, for I observed it on St. Kilda in August 1 886.",
+     "text": "It breeds sparingly in the Orkneys, and is only a visitor to the Shetlands, but it is found to the extreme western limits of the Outer Hebrides, for I observed it on St. Kilda in August 1886.",
+     "differences": [
+      {
+       "text_layer": "1 886",
+       "scan": "1886"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n142/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n142/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "range4",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 143,
+   "page": "29",
+   "lines": [
+    [
+     143,
+     14
+    ],
+    [
+     143,
+     14
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 143,
+     "page": "29",
+     "text_layer": "In Ireland it is common and resident.",
+     "text": "In Ireland it is common and resident.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n142/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n142/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "range5",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 143,
+   "page": "29",
+   "lines": [
+    [
+     143,
+     15
+    ],
+    [
+     143,
+     19
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 143,
+     "page": "29",
+     "text_layer": "The northern range of the Stonechat in Europe is no:: neaily so extensive as that of the Whinchat, and scarcely reaches to the south of Sweden; while in the north of Germany the bird is uncommon beyond the Elbe and unknown beyond theWeser,as well as of irregular distribution.",
+     "text": "The northern range of the Stonechat in Europe is not nearly so extensive as that of the Whinchat, and scarcely reaches to the south of Sweden; while in the north of Germany the bird is uncommon beyond the Elbe and unknown beyond the Weser, as well as of irregular distribution.",
+     "differences": [
+      {
+       "text_layer": "no:: neaily",
+       "scan": "not nearly"
+      },
+      {
+       "text_layer": "theWeser,as",
+       "scan": "the Weser, as"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n142/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n142/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 2 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "nest1",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 143,
+   "page": "29",
+   "lines": [
+    [
+     143,
+     19
+    ],
+    [
+     143,
+     21
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 143,
+     "page": "29",
+     "text_layer": "In Central Europe it is unaccountably local; but in the south it is common, breeding in Spain even in the hot plains below Seville.",
+     "text": "In Central Europe it is unaccountably local; but in the south it is common, breeding in Spain even in the hot plains below Seville.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n142/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n142/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "habitat1",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 143,
+   "page": "29",
+   "lines": [
+    [
+     143,
+     21
+    ],
+    [
+     143,
+     24
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 143,
+     "page": "29",
+     "text_layer": "Migrants from the north go down in winter to the shores and islands of the Mediterranean, North Africa, Asia Minor, and Palestine; and examples have been obtained to the south of Senegal.",
+     "text": "Migrants from the north go down in winter to the shores and islands of the Mediterranean, North Africa, Asia Minor, and Palestine; and examples have been obtained to the south of Senegal.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n142/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n142/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "nest2",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 144,
+   "page": "30",
+   "lines": [
+    [
+     144,
+     5
+    ],
+    [
+     144,
+     8
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 144,
+     "page": "30",
+     "text_layer": "The nest, constructed very early in April, is concealed amongst the herbage on broken ground, or at the foot of some thick furze or other bush, and is composed of dry grass and moss with a lining of bents, hair, and feathers.",
+     "text": "The nest, constructed very early in April, is concealed amongst the herbage on broken ground, or at the foot of some thick furze or other bush, and is composed of dry grass and moss with a lining of bents, hair, and feathers.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n143/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n143/mode/1up"
+   ],
+   "heading_note": "the line “STONECHAT.” at the head of leaf 144 is the account’s own name over its page (a running head), and no other heading",
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "nest3",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 144,
+   "page": "30",
+   "lines": [
+    [
+     144,
+     8
+    ],
+    [
+     144,
+     10
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 144,
+     "page": "30",
+     "text_layer": "The 5 or 6 eggs are of a bluish-green (greener than those of the Whinchat), spotted and zoned with pale reddish-brown: average measurements 7 by '58 in.",
+     "text": "The 5 or 6 eggs are of a bluish-green (greener than those of the Whinchat), spotted and zoned with pale reddish-brown: average measurements ·7 by ·58 in.",
+     "differences": [
+      {
+       "text_layer": "7 by '58 in.",
+       "scan": "·7 by ·58 in."
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n143/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n143/mode/1up"
+   ],
+   "heading_note": "the line “STONECHAT.” at the head of leaf 144 is the account’s own name over its page (a running head), and no other heading",
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "nest5",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 144,
+   "page": "30",
+   "lines": [
+    [
+     144,
+     13
+    ],
+    [
+     144,
+     14
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 144,
+     "page": "30",
+     "text_layer": "Two broods are produced during the season.",
+     "text": "Two broods are produced during the season.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n143/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n143/mode/1up"
+   ],
+   "heading_note": "the line “STONECHAT.” at the head of leaf 144 is the account’s own name over its page (a running head), and no other heading",
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "voice1",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 144,
+   "page": "30",
+   "lines": [
+    [
+     144,
+     14
+    ],
+    [
+     144,
+     20
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 144,
+     "page": "30",
+     "text_layer": "The song, commenced early in the spring, continues until the latter part of June, and, although short, is rather pleasing; but the scolding note, h-weef, Jiir, jnr, uttered by the male as — -conspicuous by his black head, white neck, and ruddy breast — he darts from spray to spray on some furzecovered moor, is the most familiar indication of the presence of this sprightly bird.",
+     "text": "The song, commenced early in the spring, continues until the latter part of June, and, although short, is rather pleasing; but the scolding note, h-weet, jur, jur, uttered by the male as—conspicuous by his black head, white neck, and ruddy breast—he darts from spray to spray on some furze-covered moor, is the most familiar indication of the presence of this sprightly bird.",
+     "differences": [
+      {
+       "text_layer": "h-weef, Jiir, jnr,",
+       "scan": "h-weet, jur, jur,"
+      },
+      {
+       "text_layer": "as — -conspicuous",
+       "scan": "as—conspicuous"
+      },
+      {
+       "text_layer": "breast — he",
+       "scan": "breast—he"
+      },
+      {
+       "text_layer": "furzecovered",
+       "scan": "furze-covered"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n143/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n143/mode/1up"
+   ],
+   "heading_note": "the line “STONECHAT.” at the head of leaf 144 is the account’s own name over its page (a running head), and no other heading",
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 4 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "food1",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 144,
+   "page": "30",
+   "lines": [
+    [
+     144,
+     20
+    ],
+    [
+     144,
+     23
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 144,
+     "page": "30",
+     "text_layer": "The insect-prey of the Stonechat, including small moths and butterflies, is often taken on the wing; grubs, worms and beetles forming its principal diet, with the addition of a few seeds.",
+     "text": "The insect-prey of the Stonechat, including small moths and butterflies, is often taken on the wing; grubs, worms and beetles forming its principal diet, with the addition of a few seeds.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n143/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n143/mode/1up"
+   ],
+   "heading_note": "the line “STONECHAT.” at the head of leaf 144 is the account’s own name over its page (a running head), and no other heading",
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "number1",
+   "kind": "number",
+   "volume": "saunders1899",
+   "leaf": 144,
+   "page": "30",
+   "lines": [
+    [
+     144,
+     31
+    ],
+    [
+     144,
+     31
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 144,
+     "page": "30",
+     "text_layer": "Length 5 in.",
+     "text": "Length 5 in.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n143/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n143/mode/1up"
+   ],
+   "heading_note": "the line “STONECHAT.” at the head of leaf 144 is the account’s own name over its page (a running head), and no other heading",
+   "label": "Length",
+   "value": "5",
+   "unit": "inches",
+   "conversion": {
+    "unit": "cm",
+    "factor": 2.54,
+    "decimals": 1,
+    "value": "12.7",
+    "how": "1 inch = 2.54 cm"
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  }
+ ],
+ "page": {
+  "new_layout": {
+   "all": {
+    "items": [
+     "range1",
+     "range3",
+     "range4",
+     "range5",
+     "nest1",
+     "habitat1",
+     "nest2",
+     "nest3",
+     "nest5",
+     "voice1",
+     "food1",
+     "number1"
+    ]
+   }
+  }
+ },
+ "left_out": [],
+ "dropped": [
+  {
+   "item": "range2",
+   "leaf": 143,
+   "parts": [
+    [
+     "The Stonechat is",
+     "abandoning it."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "range6",
+   "leaf": 143,
+   "parts": [
+    [
+     "In South Africa",
+     "breast; North-eastern"
+    ],
+    {
+     "leaf": 144,
+     "p": [
+      "Africa is inhabited",
+      "and axillaries."
+     ],
+     "joins": "continues"
+    }
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "nest4",
+   "leaf": 144,
+   "parts": [
+    [
+     "The parent birds",
+     "her nest."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "size1",
+   "leaf": 144,
+   "parts": [
+    [
+     "Adult male in",
+     "feet black."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "size2",
+   "leaf": 144,
+   "parts": [
+    [
+     "Length 5 in.;",
+     "the Whinchat."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  }
+ ],
+ "uses": [
+  "range1",
+  "range3",
+  "range4",
+  "range5",
+  "nest1",
+  "habitat1",
+  "nest2",
+  "nest3",
+  "nest5",
+  "voice1",
+  "food1",
+  "number1"
+ ]
+}

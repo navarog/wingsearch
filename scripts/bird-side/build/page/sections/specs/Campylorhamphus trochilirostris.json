@@ -1,0 +1,641 @@
+{
+ "bird": "Campylorhamphus trochilirostris",
+ "slug": "red-billed-scythebill",
+ "name": "Red-Billed Scythebill",
+ "sources": {
+  "wikipedia": "Red-billed_scythebill",
+  "wikidata": "Q1078618"
+ },
+ "why": [
+  "The bill is in the bird’s name, and it is the first thing the article says of its look: very long, slim and bent strongly downwards. So the lead is the bill, with its colour and with the shorter, darker bill of a young bird.",
+  "The bird has no book and no picture: the page rests on the article, the item’s status and the card’s nest. The article’s figures are shown (length, weight, clutch, the count of subspecies, and three heights on one ruler); one song written out is the one block of Wikipedia’s words; the map is filled for the one sentence that names nine lands."
+ ],
+ "parts": [
+  {
+   "part": "lead",
+   "title": "The long, curved bill",
+   "tiles": [
+    {
+     "line": {
+      "id": "lead1",
+      "say": "Its bill is very long and thin, and it curves downwards dramatically. The bird itself is a slim woodcreeper of middle size.",
+      "on": [
+       "wp:Description/p1/s2"
+      ]
+     },
+     "big": true
+    },
+    {
+     "line": {
+      "id": "lead2",
+      "say": "In grown birds of the subspecies trochilirostris the bill is bright red, or a reddish brown; its tip and its base are often dusky.",
+      "on": [
+       "wp:Description/p1/s4",
+       "wp:Description/p1/s12"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "lead3",
+      "say": "A young bird’s bill is darker than a grown bird’s, and much shorter.",
+      "on": [
+       "wp:Description/p1/s13"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "size",
+   "title": "Size and look",
+   "tiles": [
+    {
+     "figs": [
+      {
+       "kicker": "How long",
+       "stat": {
+        "id": "len",
+        "fig": "22–28",
+        "unit": "cm",
+        "as": "22 to 28 cm",
+        "on": [
+         "wp:Description/p1/s1"
+        ]
+       }
+      },
+      {
+       "kicker": "How heavy",
+       "stat": {
+        "id": "weight",
+        "fig": "30–55",
+        "unit": "g",
+        "as": "30 to 55 g",
+        "on": [
+         "wp:Description/p1/s1"
+        ]
+       }
+      }
+     ]
+    },
+    {
+     "line": {
+      "id": "look1",
+      "say": "Male and female wear the same feathers.",
+      "on": [
+       "wp:Description/p1/s3"
+      ]
+     },
+     "more": {
+      "id": "look1b",
+      "say": "Young birds have less rich colours than grown ones. Their streaks are less clear-cut and more ochre.",
+      "on": [
+       "wp:Description/p1/s13"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "look2",
+      "say": "Grown birds of the subspecies trochilirostris are reddish olive-brown on the crown, the nape and the back; the back is a little lighter. The flight feathers and the tail are rufous-chestnut, the tail slightly darker.",
+      "on": [
+       "wp:Description/p1/s4",
+       "wp:Description/p1/s5",
+       "wp:Description/p1/s7"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "look3",
+      "say": "In grown birds of that subspecies, trochilirostris, the chin and the throat are white, the chin with thin brownish streaks. Underneath, the brown is slightly lighter than the back’s; the breast has buff streaks, which narrow towards the belly.",
+      "on": [
+       "wp:Description/p1/s4",
+       "wp:Description/p1/s9",
+       "wp:Description/p1/s10"
+      ]
+     },
+     "more": {
+      "id": "look3b",
+      "say": "In those birds the iris of the eye is hazel to dark brown; the feet and legs are greyish olive to a dull pea-green.",
+      "on": [
+       "wp:Description/p1/s4",
+       "wp:Description/p1/s12"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "habitat",
+   "tiles": [
+    {
+     "line": {
+      "id": "hab1",
+      "say": "It lives in wooded country of many different kinds. Most of it is open or half-open.",
+      "on": [
+       "wp:Distribution_and_habitat/p2/s1"
+      ]
+     },
+     "more": {
+      "id": "hab1b",
+      "say": "Among them are secondary forest, gallery forest, the woodland of the Gran Chaco, cerrado and caatinga, clumps of forest in savannah, and some scrublands.",
+      "on": [
+       "wp:Distribution_and_habitat/p2/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "hab2",
+      "say": "Its favourites in the Amazon Basin are riverside canebrakes and the várzea and igapó forests, which are flooded for part of each year.",
+      "on": [
+       "wp:Distribution_and_habitat/p2/s3"
+      ]
+     }
+    },
+    {
+     "ruler": {
+      "rows": [
+       {
+        "label": "It mostly lives below",
+        "stat": {
+         "id": "elev1",
+         "fig": "1,200",
+         "unit": "m",
+         "as": "below about 1,200 m",
+         "on": [
+          "wp:Distribution_and_habitat/p2/s4"
+         ],
+         "q": "about"
+        }
+       },
+       {
+        "label": "Highest in Ecuador",
+        "stat": {
+         "id": "elev2",
+         "fig": "1,900",
+         "unit": "m",
+         "as": "reaches 1,900 m",
+         "on": [
+          "wp:Distribution_and_habitat/p2/s4"
+         ],
+         "q": "up to"
+        }
+       },
+       {
+        "label": "Highest in Venezuela",
+        "other": true,
+        "stat": {
+         "id": "elev3",
+         "fig": "2,100",
+         "unit": "m",
+         "as": "2,100 m",
+         "on": [
+          "wp:Distribution_and_habitat/p2/s4"
+         ]
+        }
+       }
+      ],
+      "note": "These are elevations: how high the land lies where the bird lives."
+     }
+    }
+   ]
+  },
+  {
+   "part": "food",
+   "tiles": [
+    {
+     "line": {
+      "id": "food1",
+      "say": "It eats chiefly arthropods, above all soft-bodied ones such as spiders. Small vertebrates are on its menu too.",
+      "on": [
+       "wp:Feeding/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "food2",
+      "say": "To get at its prey it typically probes into cracks and holes: in bark and rotting wood, in bamboo, in clumps of moss, in bromeliads and in epiphytes.",
+      "on": [
+       "wp:Feeding/p1/s4"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "nesting",
+   "tiles": [
+    {
+     "figs": [
+      {
+       "kicker": "Eggs in a clutch",
+       "stat": {
+        "id": "clutch",
+        "fig": "1–3",
+        "unit": "eggs",
+        "as": "one to three eggs",
+        "on": [
+         "wp:Breeding/p1/s4"
+        ]
+       },
+       "whose": "Usually there are two."
+      }
+     ]
+    },
+    {
+     "line": {
+      "id": "nest1",
+      "say": "Its nest is a hole in a tree or in a stump. The bird lines the hole with leaves and other bits of plants.",
+      "on": [
+       "wp:Breeding/p1/s3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "eggs1",
+      "say": "How long the eggs are sat on is not known, nor how long the young take to fledge.",
+      "on": [
+       "wp:Breeding/p1/s4"
+      ]
+     },
+     "more": {
+      "id": "par1",
+      "say": "There are signs that both parents help to look after the young.",
+      "on": [
+       "wp:Breeding/p1/s5"
+      ]
+     }
+    },
+    {
+     "card": {
+      "id": "card-nest",
+      "card": "nest"
+     },
+     "label": "On the game card, the nest is:"
+    }
+   ]
+  },
+  {
+   "part": "behaviour",
+   "tiles": [
+    {
+     "line": {
+      "id": "beh1",
+      "say": "It usually looks for food alone, sometimes in a pair. Often it joins flocks of several species that feed together.",
+      "on": [
+       "wp:Feeding/p1/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "beh2",
+      "say": "On trunks and branches it hitches its way up and along. It does this mostly between the upper understory and the subcanopy, and sometimes higher or lower too.",
+      "on": [
+       "wp:Feeding/p1/s3"
+      ]
+     }
+    },
+    {
+     "wp": {
+      "id": "song",
+      "wpq": "wp:Vocalization/p1/s4",
+      "from": "wuut wuut",
+      "to": "wit-wit-triffit"
+     },
+     "lead_in": "A song from north-eastern Brazil, in Wikipedia’s words"
+    },
+    {
+     "line": {
+      "id": "voice1",
+      "say": "A short run of fluted notes makes up its song in north-eastern Brazil, and the end of it goes up.",
+      "on": [
+       "wp:Vocalization/p1/s4"
+      ]
+     },
+     "more": {
+      "id": "voice1b",
+      "say": "It has calls of various kinds as well.",
+      "on": [
+       "wp:Vocalization/p1/s5"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "range",
+   "map_wikipedia": [
+    {
+     "area": [
+      "PAN",
+      "VEN",
+      "COL",
+      "ECU",
+      "PER",
+      "BRA",
+      "BOL",
+      "PRY",
+      "ARG"
+     ],
+     "kind": "lives",
+     "rule": "named",
+     "word": {
+      "id": "mapw1",
+      "wpw": "wp:lead/p1/s2",
+      "from": "Argentina",
+      "to": "Venezuela"
+     }
+    }
+   ],
+   "which": {
+    "id": "which",
+    "say": "Each of the nine lands is filled whole for its name alone: the sentence does not say where in a land the bird lives. Panama is filled like the others, though the bird is scarce there.",
+    "on": [
+     "wp:lead/p1/s2",
+     "wp:Status/p1/s5"
+    ]
+   },
+   "map_note": {
+    "text": "Filled only for one sentence of Wikipedia’s, which names the nine lands of the first line below. The third line says what the map cannot show: in most of its range the bird is found only locally, and in Panama and high up it is scarce.",
+    "of": [
+     "mapw1",
+     "rng1",
+     "rng3"
+    ]
+   },
+   "tiles": [
+    {
+     "line": {
+      "id": "rng1",
+      "say": "Nine countries have it: Panama, Colombia, Venezuela, Ecuador, Peru, Brazil, Bolivia, Paraguay and Argentina.",
+      "on": [
+       "wp:lead/p1/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "rng2",
+      "say": "It is thought to stay the whole year, all over its range.",
+      "on": [
+       "wp:Movement/p1/s1"
+      ]
+     },
+     "more": {
+      "id": "rng2b",
+      "say": "That range is very large.",
+      "on": [
+       "wp:Status/p1/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "rng3",
+      "say": "Through most of the range it is held to be uncommon to fairly common, but only locally. It is a scarce bird in Panama. At upper elevations it is scarce too.",
+      "on": [
+       "wp:Status/p1/s4",
+       "wp:Status/p1/s5"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "conservation",
+   "tiles": [
+    {
+     "status": {
+      "id": "status",
+      "wd": "P141"
+     }
+    },
+    {
+     "line": {
+      "id": "con1",
+      "say": "By an estimate, at least 500,000 mature birds are alive. Their number is believed to be going down, though.",
+      "on": [
+       "wp:Status/p1/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "con2",
+      "say": "No threat that presses on it right now has been found.",
+      "on": [
+       "wp:Status/p1/s3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "con3",
+      "say": "At least some of its populations are thought to be very sensitive when people disturb them.",
+      "on": [
+       "wp:Status/p1/s6"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "fun",
+   "facts": [
+    {
+     "head": {
+      "id": "ff1",
+      "say": "Its songs differ widely across its range. One song in Venezuela is a fast whinny that falls.",
+      "on": [
+       "wp:Vocalization/p1/s1",
+       "wp:Vocalization/p1/s2"
+      ]
+     },
+     "more": {
+      "id": "ff1b",
+      "say": "The song of western Ecuador and Peru is made of fewer whistled notes, in a series that goes down and slows bit by bit.",
+      "on": [
+       "wp:Vocalization/p1/s3"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff2",
+      "say": "When it nests depends very much on where it lives in its very large range.",
+      "on": [
+       "wp:Breeding/p1/s1"
+      ]
+     },
+     "more": {
+      "id": "ff2b",
+      "say": "In the north of Venezuela it nests from May to July, for instance; in the south of Brazil, from September to November.",
+      "on": [
+       "wp:Breeding/p1/s2"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "names",
+   "tiles": [
+    {
+     "line": {
+      "id": "nam1",
+      "say": "Its scientific name is Campylorhamphus trochilirostris. It belongs to the subfamily Dendrocolaptinae, a part of the ovenbird family, the Furnariidae.",
+      "on": [
+       "wp:lead/p1/s1"
+      ]
+     }
+    },
+    {
+     "figs": [
+      {
+       "kicker": "Subspecies",
+       "stat": {
+        "id": "subsp",
+        "fig": "12",
+        "unit": "subspecies",
+        "as": "12 subspecies",
+        "on": [
+         "wp:Taxonomy_and_systematics/p1/s1"
+        ]
+       }
+      }
+     ]
+    },
+    {
+     "line": {
+      "id": "nam2",
+      "say": "Some of its subspecies are hard to tell apart.",
+      "on": [
+       "wp:Taxonomy_and_systematics/p2/s3"
+      ]
+     },
+     "more": {
+      "id": "nam2b",
+      "say": "A few more have been proposed, each to be split off from one that exists.",
+      "on": [
+       "wp:Taxonomy_and_systematics/p2/s4"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam3",
+      "say": "At times it was counted as one species with the black-billed scythebill, and also as that bird’s sister species. Genetic data indicate that it is neither.",
+      "on": [
+       "wp:Taxonomy_and_systematics/p2/s1"
+      ]
+     },
+     "more": {
+      "id": "nam3b",
+      "say": "A further suggestion: its sister species is the curve-billed scythebill.",
+      "on": [
+       "wp:Taxonomy_and_systematics/p2/s2"
+      ]
+     }
+    }
+   ]
+  }
+ ],
+ "candidates": [
+  {
+   "say": "In the subspecies trochilirostris the crown has longish spots, whitish to ochre, with narrow blackish edges; on the nape they get narrower, and on the upper back they are thin streaks.",
+   "on": [
+    "wp:Description/p1/s6"
+   ],
+   "why": "a fine point of the feathers; Size and look has its four tiles"
+  },
+  {
+   "say": "In that subspecies the face and the neck are thinly streaked, and the stripe over the eye is weak.",
+   "on": [
+    "wp:Description/p1/s4"
+   ],
+   "why": "a fine point of the feathers, and the sentence’s word for the stripe is one a child does not know"
+  },
+  {
+   "say": "In that subspecies the rump is cinnamon-rufous and hardly stands out from the back; the wing coverts have wide edges of reddish olive-brown, the primaries dusky tips, and the coverts under the wing are light cinnamon to ochre.",
+   "on": [
+    "wp:Description/p1/s7",
+    "wp:Description/p1/s8",
+    "wp:Description/p1/s11"
+   ],
+   "why": "left out for length: the page gives the colours a child can see from afar"
+  },
+  {
+   "say": "The streaks of the breast do not go on to the coverts under the tail.",
+   "on": [
+    "wp:Description/p1/s10"
+   ],
+   "why": "left out for length"
+  },
+  {
+   "say": "The eleven other subspecies differ from the first and from each other in size, in the bill and in colour.",
+   "on": [
+    "wp:Description/p2/s1"
+   ],
+   "why": "the sentence only heads a list, and the differences stand in that list, which a page cannot cite"
+  },
+  {
+   "say": "Each subspecies has its own stretch of the range.",
+   "on": [
+    "wp:Distribution_and_habitat/p1/s1"
+   ],
+   "why": "the sentence only heads a list; the stretches (departments, states, rivers) stand in that list, which a page cannot cite"
+  },
+  {
+   "say": "A young bird’s bill is much shorter than a grown one’s.",
+   "on": [
+    "wp:Description/p1/s13"
+   ],
+   "why": "weighed as a fun fact; it is told in the lead, where the bill is, and a fun fact is not said elsewhere on the page"
+  },
+  {
+   "say": "Nobody knows how long the eggs are sat on.",
+   "on": [
+    "wp:Breeding/p1/s4"
+   ],
+   "why": "weighed as a fun fact; it stands under Nesting as the line on the eggs"
+  }
+ ],
+ "not_found": [
+  {
+   "id": "nf-span",
+   "what": "wingspan",
+   "none": "a wingspan.",
+   "looked": "Wikipedia, “Red-billed scythebill”, the revision of 15 November 2026: no sentence, list, caption or box gives one. Wikidata, item Q1078618, as it stood on 21 August 2026: no wingspan."
+  }
+ ],
+ "doubts": [
+  "Whose colours: the article describes the feathers, the bill’s colour, the eyes and the legs for grown birds of one subspecies, the one named like the species, and gives the eleven others only in a list of differences, which is no sentence and cannot be cited. The page’s lines on colour say “the subspecies trochilirostris” each time. By that list the bill is longer, shorter, stouter or more bent in some subspecies; the page does not say so.",
+  "The young bird’s shorter and darker bill stands in the paragraph on that one subspecies, but its sentence speaks of juveniles and adults without a name; the page says it of a young bird without naming a subspecies.",
+  "“Decurved” is said as “curves downwards”, “ochraceous” as “ochre”, “cavity” as “hole”, “mature individuals” as “mature birds”, “local” as “only locally”.",
+  "The card prints a wingspan of 40 cm, forest as the habitat, and invertebrates and a rodent as food. No source in hand gives a wingspan; the article says wooded country that is mostly open or half-open, and names arthropods and small vertebrates, no rodent. Only the card’s nest is shown.",
+  "Wikidata’s “litter size” of 2 cites the Handbook of the Birds of the World, a work this site links and never copies, and is not shown. The article’s clutch (one to three, usually two) is shown and agrees with it.",
+  "Wikidata’s range map image has no reference and is a file of someone else’s: not shown, and nothing was read from it.",
+  "The status is of the Red List’s edition 2021.3, as Wikidata holds it. The article states the same status in one sentence without a year; its box adds the version of the categories (3.1), which is no year of listing.",
+  "The numbers: the article estimates the mature birds at half a million or more and holds a belief that they are getting fewer, and in the next sentence says that no threat has been made out. Both are shown as they stand. The count is said in a line: the hedge “at least” is none the generator knows, and a figure would have spent five of the forty words of Wikipedia’s that this page may show.",
+  "Wikipedia’s words: 5% of this short article is 40 words. They are spent on the figures, the row of nine lands in the map’s legend and the five words of one song. The other two songs written out are told in the page’s own words, without their syllables.",
+  "The stay all year is hedged in the article (“believed”); the page says “thought to”, and the map’s kind is “lives”, not “all year”.",
+  "The map rests on one sentence, the article’s second, which names nine lands one after the other as places of the bird: Panama, Colombia, Venezuela, Ecuador, Peru, Brazil, Bolivia, Paraguay, Argentina. All nine are filled, whole, as one place of the legend with the clause “named”. GUIDE3 says at most about six areas; nine are drawn because the sentence names each outright and any six would be a choice of the writer’s.",
+  "Ecuador is filled whole (the area ECU), as the guide says for a land the set has twice, and so the Galapagos Islands are coloured with it. No sentence places the bird on those islands. The ruling of 7 Dec 2026 on main parts speaks of lands of Europe only and was not widened. The first wording of the line under the legend said that the fill takes in the islands; in round 601 a second reader would not pass it (nothing given to that reader says what the area holds), and the clause was taken out. The page does not say it now.",
+  "Panama is filled though one sentence calls the bird scarce there: by the ruling of 7 Dec 2026 a land called rare or scarce for the bird is filled (rare is not a straggler). The line under the legend and the line under the map both say that it is scarce there.",
+  "Brazil and Venezuela are filled whole for their names in the second sentence. Another sentence names the north of Venezuela and the south of Brazil for the months of nesting, and one names Ecuador and Venezuela for the greatest heights: parts and heights for which the set has no area. The article’s list of where each subspecies lives names states of Brazil that the set has (Acre, Piauí, Ceará, Paraná, Pernambuco, Bahia, Mato Grosso, Mato Grosso do Sul) and departments of other lands; a list is no sentence, cannot be cited, and fills nothing. By that list the bird is missing from large parts of the filled lands (Argentina south of Entre Ríos, for one).",
+  "The Amazon Basin, named for the flooded forest, is no area of the set (the state Amazonas is another thing) and has no fill of its own; it lies inside filled lands.",
+  "Food pictures: the build holds no picture of a spider or of arthropods as a whole, and none of a small vertebrate that the article names; the food is said in lines and the part has no pictures.",
+  "The quotation in the article’s last sentence on status (some populations sensitive to disturbance) is the article’s quotation of a source it does not name in the sentence; the page says it in its own words, with the sentence’s “at least some” and “believed”."
+ ],
+ "status_read": [
+  {
+   "on": "wp:Status/p1/s1",
+   "why": "the same status as Wikidata’s (least concern); the sentence names no year"
+  }
+ ]
+}

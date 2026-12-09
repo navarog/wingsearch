@@ -1,0 +1,733 @@
+{
+ "bird": "Leipoa ocellata",
+ "slug": "malleefowl",
+ "name": "Malleefowl",
+ "sources": {
+  "wikipedia": "Malleefowl",
+  "wikidata": "Q901228"
+ },
+ "why": [
+  "Both sources begin with the mound. The article’s opening gives two things the bird is notable for: the big mounds the males make to nest in, and chicks that get no care. The 1865 book’s account turns on eggs that the bird does not hatch itself. So the lead is the mound, with its measures on one ruler; the page has no picture, because the packet names no figure of the book.",
+  "The article is short (39 sentences) and has no sentence on food, so the page has no Food part. Most of its section on breeding is used: how the mound is built and tended, the eggs, and the chick’s way out, with figures where the article gives them. The book of 1865 adds the look of the bird, its old names and the taste of its egg. The map is one colony of the book’s, Western Australia; the land as a whole is not filled (the notes on the map say why)."
+ ],
+ "parts": [
+  {
+   "part": "lead",
+   "title": "The mound that hatches the eggs",
+   "tiles": [
+    {
+     "line": {
+      "id": "lead1",
+      "say": "The males build large mounds to nest in. Once the chicks have hatched, their parents take no care of them.",
+      "on": [
+       "wp:lead/p1/s2"
+      ]
+     },
+     "big": true,
+     "more": {
+      "id": "lead1b",
+      "say": "The chicks tend to hatch singly, and a chick has no contact with grown birds or with the others.",
+      "on": [
+       "wp:Breeding/p8/s1"
+      ]
+     }
+    },
+    {
+     "ruler": {
+      "rows": [
+       {
+        "label": "The hole he scrapes, across",
+        "stat": {
+         "id": "hole-w",
+         "fig": "3",
+         "unit": "m",
+         "as": "about 3 m",
+         "on": [
+          "wp:Breeding/p2/s1"
+         ],
+         "q": "about"
+        }
+       },
+       {
+        "label": "The hole, deep",
+        "other": true,
+        "stat": {
+         "id": "hole-d",
+         "fig": "1",
+         "unit": "m",
+         "as": "just under 1 m",
+         "on": [
+          "wp:Breeding/p2/s1"
+         ],
+         "q": "under"
+        }
+       },
+       {
+        "label": "The mound usually rises above the ground",
+        "stat": {
+         "id": "mound-h",
+         "fig": "0.6",
+         "unit": "m",
+         "as": "about 0.6 m",
+         "on": [
+          "wp:Breeding/p2/s2"
+         ],
+         "q": "about"
+        }
+       }
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "build1",
+      "say": "In winter the male picks his spot, usually a small clearing among the mallee’s stunted trees. He rakes the sandy soil backwards with his feet to scrape a hollow.",
+      "on": [
+       "wp:Breeding/p2/s1"
+      ]
+     },
+     "more": {
+      "id": "build1b",
+      "say": "Late in winter and early in spring he begins to fill it: he scrapes bark, leaves and sticks into rows from up to 50 m around, and builds the mound.",
+      "on": [
+       "wp:Breeding/p2/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "lead2",
+      "say": "An 1865 book says it does not hatch its own eggs: they are laid in mounds of mixed sand and herbage, and left there for the heat of the mass to bring out the young.",
+      "on": [
+       "nest1"
+      ]
+     },
+     "more": {
+      "id": "lead2b",
+      "say": "The same book cites a Mr. Schomburgk, who wrote about this bird. He put one egg under a domestic hen: it hatched the next day, and the young bird appeared feathered and able to find its own food at once.",
+      "on": [
+       "size15",
+       "food3"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "size",
+   "title": "Size and look",
+   "tiles": [
+    {
+     "line": {
+      "id": "size1",
+      "say": "It is a stocky bird of Australia that lives on the ground, about as big as a domestic chicken. The chicken is a distant relative.",
+      "on": [
+       "wp:lead/p1/s1"
+      ]
+     }
+    },
+    {
+     "figs": [
+      {
+       "kicker": "How long",
+       "stat": {
+        "id": "len",
+        "number": "number1"
+       },
+       "whose": "From an 1865 book."
+      },
+      {
+       "kicker": "A grown female weighs",
+       "stat": {
+        "id": "w-f",
+        "wd": "P2067:3"
+       },
+       "whose": "Wikidata’s figure.",
+       "also": {
+        "label": "At birth, by Wikidata:",
+        "stat": {
+         "id": "w-birth",
+         "wd": "P2067:2"
+        }
+       }
+      }
+     ]
+    },
+    {
+     "line": {
+      "id": "look1",
+      "say": "An 1865 book calls it altogether more slender and elegant in form than the Wattled Talegallus. Unlike that bird, it has its head and neck thickly clothed with feathers.",
+      "on": [
+       "look1"
+      ]
+     },
+     "more": {
+      "id": "look1b",
+      "say": "On its back and wings, the book says, each feather has three distinct bands near the tip: greyish white, brown and black. It calls the form of these marks “ocellate”.",
+      "on": [
+       "look2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "look2",
+      "say": "The female looks so nearly like the male, says the book, that it describes only one of them. She is somewhat smaller.",
+      "on": [
+       "look3"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "habitat",
+   "tiles": [
+    {
+     "line": {
+      "id": "hab1",
+      "say": "It lives in semi-arid mallee scrub, at the edges of southern Australia’s fairly fertile parts.",
+      "on": [
+       "wp:Distribution_and_habitat/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "hab2",
+      "say": "To the writer of an 1865 book it appeared better suited to plain, open country than to tangled brush.",
+      "on": [
+       "habitat2"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "nesting",
+   "tiles": [
+    {
+     "figs": [
+      {
+       "kicker": "Eggs in a clutch",
+       "stat": {
+        "id": "clutch",
+        "wpw": "wp:Breeding/p5/s1",
+        "from": "two or three to over 30"
+       }
+      },
+      {
+       "kicker": "Days until an egg hatches",
+       "stat": {
+        "id": "incub",
+        "wpw": "wp:Breeding/p5/s4",
+        "from": "between about 50 and almost 100 days"
+       },
+       "whose": "It depends on the temperature."
+      }
+     ]
+    },
+    {
+     "ruler": {
+      "rows": [
+       {
+        "label": "A single egg, against the female’s weight",
+        "stat": {
+         "id": "egg-share",
+         "fig": "10",
+         "unit": "%",
+         "as": "about 10%",
+         "on": [
+          "wp:Breeding/p5/s2"
+         ],
+         "q": "about"
+        }
+       },
+       {
+        "label": "A season’s eggs, commonly, against her weight",
+        "other": true,
+        "stat": {
+         "id": "season-share",
+         "fig": "250",
+         "unit": "%",
+         "as": "250%",
+         "on": [
+          "wp:Breeding/p5/s2"
+         ]
+        }
+       }
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "eggs1",
+      "say": "The eggs are large, with thin shells. Mostly a clutch holds about 15, and usually they come about a week apart. The number varies greatly from bird to bird, and with the rain.",
+      "on": [
+       "wp:Breeding/p5/s1",
+       "wp:Breeding/p5/s3"
+      ]
+     },
+     "more": {
+      "id": "eggs1b",
+      "say": "Laying usually falls between September and February. It needs enough rain first, so that the litter starts to rot.",
+      "on": [
+       "wp:Breeding/p3/s3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "tend1",
+      "say": "After rain the male turns the material over and mixes it, to help it rot. If conditions allow, he digs a chamber for the eggs in August, as the southern winter ends; sometimes the female helps to dig.",
+      "on": [
+       "wp:Breeding/p3/s1",
+       "wp:Breeding/p3/s2"
+      ]
+     },
+     "more": {
+      "id": "tend1b",
+      "say": "He goes on looking after the nest mound. As summer draws near he works more soil into it, bit by bit, presumably to control the heat.",
+      "on": [
+       "wp:Breeding/p3/s4"
+      ]
+     }
+    },
+    {
+     "card": {
+      "id": "card-nest",
+      "card": "nest"
+     },
+     "label": "On the game card, the nest is:"
+    }
+   ]
+  },
+  {
+   "part": "behaviour",
+   "tiles": [
+    {
+     "line": {
+      "id": "beh1",
+      "say": "It is a shy and wary bird that keeps to itself. Usually it flies only to get away from danger, or up into a tree where it roosts.",
+      "on": [
+       "wp:Behaviour/p1/s1"
+      ]
+     },
+     "more": {
+      "id": "beh1b",
+      "say": "Though very active, it is seldom seen. Disturbed, it freezes and trusts its finely patterned feathers to hide it, or else slips quickly and silently into the undergrowth.",
+      "on": [
+       "wp:Behaviour/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "beh2",
+      "say": "A pair holds a territory, yet the two usually feed and roost apart.",
+      "on": [
+       "wp:Breeding/p1/s1"
+      ]
+     },
+     "more": {
+      "id": "beh2b",
+      "say": "Pairs are thought to stay together for life. The males keep close for nine months each year to defend the nests. At other times they can wander, and do not always come back to their old territory.",
+      "on": [
+       "wp:Breeding/p4/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "chick1",
+      "say": "A hatchling breaks out of its egg with its strong feet. Then it lies on its back and scratches its way up to the surface.",
+      "on": [
+       "wp:Breeding/p6/s1"
+      ]
+     },
+     "more": {
+      "id": "chick1b",
+      "say": "Each hard struggle lasts 5 to 10 minutes. After it the chick takes a rest of an hour or so, then begins again.",
+      "on": [
+       "wp:Breeding/p6/s1"
+      ]
+     }
+    },
+    {
+     "figs": [
+      {
+       "kicker": "Hours to reach the surface",
+       "stat": {
+        "id": "dig-h",
+        "fig": "2–15",
+        "unit": "hours",
+        "as": "between 2 and 15 hours",
+        "on": [
+         "wp:Breeding/p6/s2"
+        ]
+       }
+      },
+      {
+       "kicker": "Gained in one struggle",
+       "stat": {
+        "id": "dig-cm",
+        "fig": "3–15",
+        "unit": "cm",
+        "as": "3 to 15 cm",
+        "on": [
+         "wp:Breeding/p6/s1"
+        ]
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "part": "range",
+   "map": {
+    "fills": [
+     {
+      "area": "AU-WA",
+      "kind": "lives",
+      "word": {
+       "id": "map1",
+       "word": "range2",
+       "from": "Western and Southern Australia",
+       "to": "Western and Southern Australia"
+      }
+     }
+    ],
+    "not_drawn": [
+     {
+      "word": {
+       "id": "nd1",
+       "word": "range2",
+       "from": "Southern Australia",
+       "to": "Southern Australia"
+      },
+      "why": "a name that no area of the map’s set has; it may mean the colony of South Australia or the south of the land, and the book’s words do not say which"
+     }
+    ]
+   },
+   "which": {
+    "id": "which",
+    "say": "Western Australia is filled whole for the book’s words. Its “Southern Australia” may mean the colony of South Australia or the south of the land, and has no fill of its own.",
+    "on": [
+     "range2"
+    ]
+   },
+   "map_note": {
+    "text": "Western Australia is filled whole, from a book of 1865. Australia is not filled as a whole, though the first line below places the bird in the land’s south. Of the three populations named there, only the one in Western Australia lies in a filled area: the Murray–Murrumbidgee basin and the country west of Spencer Gulf are not marked.",
+    "of": [
+     "map1",
+     "rng1",
+     "rng1b"
+    ]
+   },
+   "tiles": [
+    {
+     "line": {
+      "id": "rng1",
+      "say": "It lives in the south of Australia. Today it is down to three populations there, each apart from the others.",
+      "on": [
+       "wp:Distribution_and_habitat/p1/s1"
+      ]
+     },
+     "more": {
+      "id": "rng1b",
+      "say": "One is in the Murray–Murrumbidgee basin. One lies west of Spencer Gulf, on the Simpson Desert’s fringes. One is in Western Australia: the semi-arid fringe of its fertile south-west corner.",
+      "on": [
+       "wp:Distribution_and_habitat/p1/s1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "conservation",
+   "tiles": [
+    {
+     "status": {
+      "id": "status",
+      "wd": "P141"
+     },
+     "also": {
+      "id": "status-wp",
+      "say": "Australia lists it as vulnerable, under a national Act of 1999. Its status differs from state to state there, and has changed over time.",
+      "on": [
+       "wp:Australia/p1/s1",
+       "wp:Australia/p1/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "con1",
+      "say": "The introduced red fox preys on it, and that is one factor. The critical problems, though, are changed patterns of fire, and a habitat that is still being destroyed and broken up.",
+      "on": [
+       "wp:Conservation_status/p1/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "con2",
+      "say": "Climate change has made droughts more frequent and more severe, and the bird is particularly at risk from them.",
+      "on": [
+       "wp:Conservation_status/p1/s3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "con3",
+      "say": "Huge stretches of Australia were its home before Europeans arrived.",
+      "on": [
+       "wp:Conservation_status/p1/s4"
+      ]
+     },
+     "more": {
+      "id": "con3b",
+      "say": "A centre meant for teaching people about the bird opened at Ongerup, Western Australia, in February 2007. It keeps a pair in a large aviary and collects reports of sightings.",
+      "on": [
+       "wp:Australian_Malleefowl_Centre/p1/s1",
+       "wp:Australian_Malleefowl_Centre/p1/s2",
+       "wp:Australian_Malleefowl_Centre/p1/s3",
+       "wp:Australian_Malleefowl_Centre/p1/s4"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "fun",
+   "facts": [
+    {
+     "head": {
+      "id": "ff1",
+      "say": "A chick pops out of the nest material with its eyes and beak shut tight. At once it takes a deep breath and opens its eyes; then it freezes, for up to 20 minutes.",
+      "on": [
+       "wp:Breeding/p6/s3"
+      ]
+     },
+     "more": {
+      "id": "ff1b",
+      "say": "Next it gets out of the hole quickly, staggers or rolls down to the foot of the mound, and within moments has vanished in the scrub.",
+      "on": [
+       "wp:Breeding/p7/s1"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff2",
+      "say": "Within a day a chick can fly strongly, though its tail feathers have not grown yet.",
+      "on": [
+       "wp:Breeding/p7/s2"
+      ]
+     },
+     "more": {
+      "id": "ff2b",
+      "say": "It runs reasonably well when an hour has passed. After two, it runs very fast and can flutter a short way.",
+      "on": [
+       "wp:Breeding/p7/s2"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff3",
+      "say": "In a letter that an 1865 book cites, a man named Gilbert states that the egg’s flavour is very similar to that of the Tortoise or Turtle.",
+      "on": [
+       "nest29"
+      ]
+     },
+     "more": {
+      "id": "ff3b",
+      "say": "Mixed with tea, he adds, it is remarkably like the Hawk’s-bill Turtle’s in its peculiar roughness and earthy flavour.",
+      "on": [
+       "nest29"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "names",
+   "tiles": [
+    {
+     "line": {
+      "id": "nam1",
+      "say": "No other living bird belongs to its genus, Leipoa. A close relative, the giant malleefowl, is extinct.",
+      "on": [
+       "wp:lead/p1/s3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam2",
+      "say": "An 1865 book heads its account “Ocellated Leipoa”, and gives “Native Pheasant” as the name the colonists of Western Australia had for it.",
+      "on": [
+       "H:s",
+       "range1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam3",
+      "say": "The same book gives two names used by Aborigines: Ngow in the lowland, and Ngow-oo in the mountain districts of Western Australia.",
+      "on": [
+       "habitat1"
+      ]
+     }
+    }
+   ]
+  }
+ ],
+ "status_read": [
+  {
+   "on": "wp:Conservation_status/p1/s1",
+   "why": "says only that the bird is held to be threatened over its whole range: a general word that agrees with Wikidata’s vulnerable; it names no list, no category and no year"
+  },
+  {
+   "on": "wp:International/p1/s1",
+   "why": "the same status as Wikidata’s (vulnerable), on the same list; the sentence names no year"
+  }
+ ],
+ "candidates": [
+  {
+   "say": "An 1865 book counts it among the most important new finds for the study of birds that the exploration of Western and Southern Australia had brought to light.",
+   "on": [
+    "range2"
+   ],
+   "why": "the map’s legend already shows the book’s own words for the two lands, and the box behind it the whole passage; said once more in a line it only made the part longer"
+  },
+  {
+   "say": "The young, an 1865 book says, force their way through the sides of the mound and begin an active life from the moment they see the light of day.",
+   "on": [
+    "nest1"
+   ],
+   "why": "the article tells the chick’s way out step by step, and the page follows it; the book’s one clause would say it a second time"
+  },
+  {
+   "say": "A Mr. Schomburgk, cited in the 1865 book, remarks that the mound’s base is sunk twenty or twenty-four inches into the ground, and the hollow filled with leaves of the Eucalypti.",
+   "on": [
+    "size15"
+   ],
+   "why": "the lead’s ruler shows the article’s depth of the hole; the book’s measure is in inches and is no number of the data, so it could stand only as a line, and the lead has its four tiles"
+  },
+  {
+   "say": "The same writer had been led to believe that three or four days pass between the eggs of one female.",
+   "on": [
+    "size15"
+   ],
+   "why": "a belief of one old writer, against the article’s “usually about a week”; kept under doubts, not shown"
+  },
+  {
+   "say": "A male usually builds his first mound, or takes over one that exists, in his fourth year; it tends to be less impressive than an older bird’s.",
+   "on": [
+    "wp:Breeding/p4/s1"
+   ],
+   "why": "left out for length; the lead has its four tiles"
+  },
+  {
+   "say": "How much litter a mound holds varies: it may be nearly all plant matter, or mostly sand, or anything between.",
+   "on": [
+    "wp:Breeding/p2/s3"
+   ],
+   "why": "left out for length; the 1865 book’s “mixed sand and herbage” stands in the lead"
+  },
+  {
+   "say": "Birds of any age take no notice of each other, except to mate or in disputes over territory.",
+   "on": [
+    "wp:Breeding/p8/s1"
+   ],
+   "why": "the line on the pair already says that the two feed and roost apart"
+  },
+  {
+   "say": "It flies away only when surprised or chased.",
+   "on": [
+    "wp:Behaviour/p1/s1"
+   ],
+   "why": "the first line of Behaviour already says when it flies"
+  },
+  {
+   "say": "It has many ways of running from predators.",
+   "on": [
+    "wp:Behaviour/p1/s2"
+   ],
+   "why": "the sentence names none of them; too vague to tell a child"
+  },
+  {
+   "say": "Wikidata gives its daily cycle as diurnality.",
+   "on": [
+    "wd:P9566"
+   ],
+   "why": "one word of Wikidata’s that no other source in hand takes up; Behaviour has its four tiles"
+  },
+  {
+   "say": "The 1865 book also gives the bill at 1½, the wing at 12, the tail at 8½ and the tarsi at 2½, in inches.",
+   "on": [
+    "size17"
+   ],
+   "why": "measures of parts that are no numbers of the data; the total length stands as the figure"
+  },
+  {
+   "say": "The 1865 book says the bird is adorned with a beautifully variegated style of colouring.",
+   "on": [
+    "look1"
+   ],
+   "why": "the line on the three bands of each feather shows it better"
+  },
+  {
+   "say": "The book’s notes on how the bird lives were sent to its writer by Gilbert and Sir George Grey, and are given in their own words.",
+   "on": [
+    "habits3"
+   ],
+   "why": "tells where the book’s account comes from, not a fact of the bird; the fun fact names Gilbert"
+  },
+  {
+   "say": "Across the south of the mainland, several areas important for birds have been named as significant for its conservation.",
+   "on": [
+    "wp:Important_bird_areas/p1/s1"
+   ],
+   "why": "the sentence opens a list that is not among the article’s sentences; by itself it tells a child little"
+  },
+  {
+   "say": "The centre at Ongerup carries the bird’s name, and lies on the road that links Albany with Esperance.",
+   "on": [
+    "wp:Australian_Malleefowl_Centre/p1/s1"
+   ],
+   "why": "the line on the centre is long enough without its full name and the road"
+  }
+ ],
+ "not_found": [
+  {
+   "id": "nf-span",
+   "what": "wingspan",
+   "none": "a wingspan.",
+   "looked": "Wikipedia, “Malleefowl”, the revision of 9 September 2026: no sentence, list, table or caption gives one. Wikidata, item Q901228, as it stood on 15 November 2026: no wingspan. Gould, 1865, vol. 2, pp. 155–166: the length of one wing (“wing 12”), no wingspan."
+  }
+ ],
+ "doubts": [
+  "The picture: the packet names no figure of the book, so the page has no hero and opens with its lead and a ruler.",
+  "The map, the book (Gould, 1865): one passage calls the bird one of the most important novelties that “the exploration of Western and Southern Australia” had unfolded, which names lands where the bird was found. “Western … Australia” is the colony, named so twice more in the same account, and the area “Western Australia” is filled whole. “Southern Australia” can be read two ways: as the colony of South Australia (the two words stand side by side and share the one noun, and the first of the pair is a colony’s name), or as the south of the land. A first build read it as the colony and filled the area “South Australia”; a second reader held that the words may mean the south of the continent, and the fill was taken out. The words now stand among the places not drawn, with the reason that the passage carries: it does not say which is meant. Read as the south of the land, the rule of names would fill Australia whole for a part of it. When this was decided a sentence of the article filled Australia whole in any case, and the choice made no difference to the picture; that fill has since been taken out (next note), so the choice now shows: the map draws the bird in Western Australia alone, though the page’s first line of Range places it in the south of Australia, with two of its three populations outside that state. Three ways are open, and they are DECISION 2 of the report, for the owner: Western Australia alone (as built); South Australia beside it, for the book’s “Southern Australia” read as the colony; the whole land for the article’s sentence, and no fill of the book’s.",
+  "The map, the article’s part: one sentence has the bird at the edges of the fertile parts of southern Australia, a part for which the map’s set has no area, and goes on to name three separate populations; it places one of them by a state that the set has (the fringe of Western Australia’s south-west corner) and the other two by a river basin, a gulf and a desert, which are no areas of the set. A first build filled the whole land for the sentence, by the ruling of 7 Dec 2026 on a part that the set lacks. That fill lay over the whole of the book’s fill of Western Australia, in the same colour; where a sentence’s fill would paint over the whole of a book’s, the book’s fill stands, so the whole land is not filled. By the guide’s rule on parts (a land of which a sentence names parts that the set has is filled in those parts and not whole) the land is filled in Western Australia alone, which the book fills already; two of the three populations have no place on the map, and the line under the map says which are not marked (ruling B of 7 Dec 2026: a map that shows less than the page’s words is no fault). A reader may rule that the whole land should be filled instead.",
+  "Not places of the map: the book’s two lines of names (the colonists of Western Australia; Aborigines of the lowland and of the mountain districts of Western Australia) give names the bird has, and stand under Its names only. The article names Western Australia once more to place a town, Ongerup; a state named to place one locality is no fill. Western Australia is filled for the book’s other words in any case.",
+  "The clutch: the article gives it in words that are no span (from two or three up to more than 30, mostly about 15), so the figure stands as Wikipedia’s own words and the line under it says what is usual. Wikidata has 12.8, a number with a fraction, by its look a mean: not shown.",
+  "Days between eggs: the article says usually about a week; a writer cited in the 1865 book had been led to believe three or four days. The page gives the article’s; the book’s stands under candidates.",
+  "Days until hatching: the article gives a span with a hedge at each end (about 50, almost 100). A figure can carry one hedge only, and a second reader held that “about 50–100 days” loses the “almost”; the span now stands in the article’s own words, marked as Wikipedia’s. Wikidata has a period whose only source is a handbook that this site may link to and may not copy; it is not shown.",
+  "Weights: the article gives none in grams or kilograms, only what an egg weighs as a share of the female. Wikidata’s weight of a grown female (1.8 kg) and its birth weight (175 g) each name a source of their own and are shown as Wikidata’s. Wikidata’s weight of a grown male has for its only source a handbook that this site may link to and may not copy; it is not shown, so the page has a female’s weight and no male’s.",
+  "The depth of the hole: the article has it just under 1 m; a writer cited in the 1865 book has the mound’s base sunk twenty or twenty-four inches into the ground. They may not measure the same thing; the page shows the article’s figure, and the book’s stands under candidates.",
+  "Food: no sentence of the article says what the bird eats, and the book’s passages do not either; the game card’s food is not a source for a page. The page has no Food part.",
+  "“Ocellate” is kept as the book’s own word, in quotation marks: the passage does not explain it. “Wattled Talegallus” is the book’s name for another bird and is kept as the book writes it.",
+  "S3: four sentences of the article speak of a status. One gives the Red List’s vulnerable, as Wikidata does, with no year; one calls the bird threatened in general words; both are named in status_read. Australia’s own listing as vulnerable, under a national Act, stands beside the status as the article’s, with the sentence that says the status differs between states. The year 1999 is the Act’s, not a year of listing: the line says “a national Act of 1999”. A first wording said “vulnerable too”; a second reader held that the two sentences name no other listing, and the word was taken out.",
+  "Wikidata’s “endemic to: Australia” has no reference and is not shown.",
+  "The wingspan: no source in hand gives one; the game card has 86 cm, which a page may not show. Said under “Looked for, and not found”.",
+  "The hen: the passage that tells of the egg put under a domestic hen does not itself name the bird; it follows the passage in which the same writer’s communication “respecting this bird” is cited. The line rests on both.",
+  "Length: 56 statements, the one place of the map, the one place not drawn and the note of the wingspan among them. The words on the face are above the 500 to 800 aimed at, because the legend, the fixed lines of the status and the lines of the map are counted too. Fifteen further facts were weighed and stand under candidates."
+ ]
+}

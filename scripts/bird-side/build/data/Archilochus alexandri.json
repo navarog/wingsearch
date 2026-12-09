@@ -1,0 +1,1142 @@
+{
+ "schema": "bird-side/1",
+ "scientific": "Archilochus alexandri",
+ "common": "Black-Chinned Hummingbird",
+ "card": {
+  "id": 36,
+  "common": "Black-Chinned Hummingbird",
+  "set": "core",
+  "points": 4.0,
+  "wingspan_cm": 8,
+  "egg_limit": 2.0,
+  "nest": "bowl",
+  "habitats": [
+   "forest",
+   "grassland",
+   "wetland"
+  ],
+  "food": {
+   "wild": 1
+  },
+  "food_or": false,
+  "food_alt": false,
+  "continents": [
+   "North America"
+  ],
+  "fact_line": "To display, males of this species will fly up 30 m then dive, reaching speeds near 100 kilometers per hour.",
+  "power": "All players gain 1 [fruit] from the supply.",
+  "color": "brown",
+  "predator": false,
+  "from": "the site’s repository (github.com/navarog/wingsearch), src/assets/data/master.json at commit a9ccdc7 of its master branch (4 Dec 2026, 18:32 UTC)"
+ },
+ "names": [],
+ "headings": [
+  {
+   "id": "s",
+   "volume": "cassin1856",
+   "leaf": 271,
+   "page": "141",
+   "lines": [
+    [
+     271,
+     0
+    ],
+    [
+     271,
+     2
+    ]
+   ],
+   "parts": [
+    {
+     "leaf": 271,
+     "page": "141",
+     "text_layer": "TROCHILUS ALEXANDRI.— BouRCiER and Mulsant. The Purple-throated Humming Bird. PLATE XXII.— Adult Males.",
+     "text": "TROCHILUS ALEXANDRI.— Bourcier and Mulsant. The Purple-throated Humming Bird. PLATE XXII.— Adult Males.",
+     "differences": [
+      {
+       "text_layer": "BouRCiER",
+       "scan": "Bourcier"
+      }
+     ]
+    }
+   ],
+   "level": "species",
+   "speaks_of": "Trochilus alexandri, “The Purple-throated Humming Bird”: the card's bird under its older names",
+   "scan": "https://archive.org/details/illustrationsofb00cass/page/n198/mode/1up",
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  }
+ ],
+ "items": [
+  {
+   "id": "range16",
+   "kind": "quotation",
+   "volume": "cassin1856",
+   "leaf": 277,
+   "page": "147",
+   "lines": [
+    [
+     277,
+     24
+    ],
+    [
+     277,
+     26
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 277,
+     "page": "147",
+     "text_layer": "In the United States, there have been discovered as yet not more than five species of Humming Birds, including that which is presented to the reader in our present plaie.",
+     "text": "In the United States, there have been discovered as yet not more than five species of Humming Birds, including that which is presented to the reader in our present plate.",
+     "differences": [
+      {
+       "text_layer": "plaie",
+       "scan": "plate"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/illustrationsofb00cass/page/n204/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustrationsofb00cass/page/n204/mode/1up"
+   ],
+   "cut": {
+    "start": true,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "range20",
+   "kind": "quotation",
+   "volume": "cassin1856",
+   "leaf": 280,
+   "page": "148",
+   "lines": [
+    [
+     280,
+     3
+    ],
+    [
+     280,
+     5
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 280,
+     "page": "148",
+     "text_layer": "Within the limits of the United States, the Humming Bird now before the reader, has been noticed only by Dr. Heermann, whose fine collection made in California contained numerous specimens.",
+     "text": "Within the limits of the United States, the Humming Bird now before the reader, has been noticed only by Dr. Heermann, whose fine collection made in California contained numerous specimens.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/illustrationsofb00cass/page/n205/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustrationsofb00cass/page/n205/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "range24",
+   "kind": "quotation",
+   "volume": "cassin1856",
+   "leaf": 280,
+   "page": "148",
+   "lines": [
+    [
+     280,
+     5
+    ],
+    [
+     280,
+     6
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 280,
+     "page": "148",
+     "text_layer": "He detected it in one locality only, which was the burying-ground at Sacramento city.",
+     "text": "He detected it in one locality only, which was the burying-ground at Sacramento city.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/illustrationsofb00cass/page/n205/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustrationsofb00cass/page/n205/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "food7",
+   "kind": "quotation",
+   "volume": "cassin1856",
+   "leaf": 280,
+   "page": "148",
+   "lines": [
+    [
+     280,
+     6
+    ],
+    [
+     280,
+     10
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 280,
+     "page": "148",
+     "text_layer": "There several pairs remained during the season of incubation, and reared their young, finding suitable food and protection amongst the flowering plants, with which, with great feeling and propriety, that last resting-place of the emigrant and stranger has been adorned.",
+     "text": "There several pairs remained during the season of incubation, and reared their young, finding suitable food and protection amongst the flowering plants, with which, with great feeling and propriety, that last resting-place of the emigrant and stranger has been adorned.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/illustrationsofb00cass/page/n205/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustrationsofb00cass/page/n205/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "food8",
+   "kind": "quotation",
+   "volume": "cassin1856",
+   "leaf": 280,
+   "page": "148",
+   "lines": [
+    [
+     280,
+     11
+    ],
+    [
+     280,
+     12
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 280,
+     "page": "148",
+     "text_layer": "as composed of fine mosses, lined with the feathery down of various seeds, and containing two white eggs.",
+     "text": "as composed of fine mosses, lined with the feathery down of various seeds, and containing two white eggs.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/illustrationsofb00cass/page/n205/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustrationsofb00cass/page/n205/mode/1up"
+   ],
+   "cut": {
+    "start": true,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; corrected: enlarged to 400 %, the second letter of “nest” has no cross-bar and stands as a c (a damaged e of the print); the passage now begins after that word; read again after the correction: the same",
+    "second_reading_found": [
+     {
+      "same": false,
+      "differences": [
+       {
+        "words_have": "represents the nest as composed",
+        "picture_has": "represents the ncst as composed",
+        "class": "letter"
+       }
+      ],
+      "note": "Not certain: the second letter of 'nest' prints as a 'c' (no cross-bar visible), so the word reads 'ncst' in the cut-out. It is probably a damaged or under-inked 'e', but it cannot be read as an 'e' for certain at this size. Everything else agrees.",
+      "words": "Dr. Heermann represents the nest as composed of fine mosses, lined with the feathery down of various seeds, and containing two white eggs.",
+      "then": "corrected: enlarged to 400 %, the second letter of “nest” has no cross-bar and stands as a c (a damaged e of the print); the passage now begins after that word; read again after the correction: the same",
+      "read_again": {
+       "same": true,
+       "note": "Print reads 'Dr. Heermann represents the nest as composed of fine mosses, lined with / the feathery down of various seeds, and containing two white eggs. He saw'. The words given agree letter for letter, both commas and the final full stop included. All of the words are in the picture and clearly legible.",
+       "words": "as composed of fine mosses, lined with the feathery down of various seeds, and containing two white eggs."
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "range21",
+   "kind": "quotation",
+   "volume": "cassin1856",
+   "leaf": 280,
+   "page": "148",
+   "lines": [
+    [
+     280,
+     12
+    ],
+    [
+     280,
+     13
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 280,
+     "page": "148",
+     "text_layer": "He saw this bird also at Guaymas, in Mexico.",
+     "text": "He saw this bird also at Guaymas, in Mexico.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/illustrationsofb00cass/page/n205/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustrationsofb00cass/page/n205/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "size5",
+   "kind": "quotation",
+   "volume": "cassin1856",
+   "leaf": 280,
+   "page": "148",
+   "lines": [
+    [
+     280,
+     29
+    ],
+    [
+     280,
+     30
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 280,
+     "page": "148",
+     "text_layer": "Total length of skin, about 3|^ inches; wing, 2jo; tail, 1 inch.",
+     "text": "Total length of skin, about 3¼ inches; wing, 2 1⁄10; tail, 1 inch.",
+     "differences": [
+      {
+       "text_layer": "3|^",
+       "scan": "3¼"
+      },
+      {
+       "text_layer": "2jo",
+       "scan": "2 1⁄10"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/illustrationsofb00cass/page/n205/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustrationsofb00cass/page/n205/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 2 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "range25",
+   "kind": "quotation",
+   "volume": "cassin1856",
+   "leaf": 280,
+   "page": "148",
+   "lines": [
+    [
+     280,
+     36
+    ],
+    [
+     280,
+     36
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 280,
+     "page": "148",
+     "text_layer": "Hab. California and Mexico.",
+     "text": "Hab. California and Mexico.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/illustrationsofb00cass/page/n205/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustrationsofb00cass/page/n205/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "range23",
+   "kind": "quotation",
+   "volume": "cassin1856",
+   "leaf": 280,
+   "page": "148",
+   "lines": [
+    [
+     280,
+     37
+    ],
+    [
+     280,
+     38
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 280,
+     "page": "148",
+     "text_layer": "This bird is about the size of, or slightly larger than the rubythroated Humming Bird [T. colubris) of North America",
+     "text": "This bird is about the size of, or slightly larger than the ruby-throated Humming Bird (T. colubris) of North America",
+     "differences": [
+      {
+       "text_layer": "rubythroated",
+       "scan": "ruby-throated"
+      },
+      {
+       "text_layer": "[T. colubris)",
+       "scan": "(T. colubris)"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/illustrationsofb00cass/page/n205/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustrationsofb00cass/page/n205/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": true
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 2 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; corrected: enlarged to 400 %, the last letter of “the” before “general” has no cross-bar and stands as a c (a damaged e of the print), and a small dark speck stands over the o of “of” in the next sentence; the passage now ends before both, at “of North America”; read again after the correction: the same",
+    "second_reading_found": [
+     {
+      "same": false,
+      "differences": [
+       {
+        "words_have": "in the general distribution",
+        "picture_has": "in thc general distribution",
+        "class": "letter"
+       },
+       {
+        "words_have": "Those of the throat",
+        "picture_has": "Those òf the throat (a small dark mark stands above the o)",
+        "class": "accent"
+       }
+      ],
+      "note": "Two places not certain. (1) The last letter of 'the' at the start of the third line prints as a 'c' (no cross-bar visible), reading 'thc'; probably a damaged 'e'. (2) Above the 'o' of 'of' in 'Those of the throat' there is a small dark mark like a dot or a short grave stroke; it is most likely a speck of ink or a spot on the paper and not a printed accent, but it cannot be told for certain. 'ruby-' is divided from 'throated' at the line end; the words give 'ruby-throated'. Everything else agrees.",
+      "words": "This bird is about the size of, or slightly larger than the ruby-throated Humming Bird (T. colubris) of North America, and resembles it in the general distribution of its colors. Those of the throat are, however, entirely different.",
+      "then": "corrected: enlarged to 400 %, the last letter of “the” before “general” has no cross-bar and stands as a c (a damaged e of the print), and a small dark speck stands over the o of “of” in the next sentence; the passage now ends before both, at “of North America”; read again after the correction: the same",
+      "read_again": {
+       "same": true,
+       "note": "Print reads 'OBS. This bird is about the size of, or slightly larger than the ruby- / throated Humming Bird (T. colubris) of North America, and resembles it in'. The words given agree letter for letter, capitals, comma, brackets and the point after T. included. One place the picture cannot settle: 'ruby-' stands at the end of the first line and 'throated' begins the second, so the hyphen in 'ruby-throated' coincides with the line break; the print shows a hyphen there, but whether it is the hyphen of the compound or only the line-end division cannot be told from this cut-out. No letter is worn or unreadable.",
+       "words": "This bird is about the size of, or slightly larger than the ruby-throated Humming Bird (T. colubris) of North America"
+      }
+     }
+    ]
+   }
+  }
+ ],
+ "page": {
+  "new_layout": {
+   "all": {
+    "items": [
+     "range16",
+     "range20",
+     "range24",
+     "food7",
+     "food8",
+     "range21",
+     "size5",
+     "range25",
+     "range23"
+    ]
+   }
+  }
+ },
+ "left_out": [],
+ "dropped": [
+  {
+   "item": "range1",
+   "leaf": 271,
+   "parts": [
+    [
+     "The large and",
+     "and Mexico."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "range2",
+   "leaf": 271,
+   "parts": [
+    [
+     "That portion of",
+     "Humming Birds."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "range3",
+   "leaf": 271,
+   "parts": [
+    [
+     "Within that range,",
+     "in plumage."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "range4",
+   "leaf": 271,
+   "parts": [
+    [
+     "Southward into Brazil",
+     "this continent."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "habitat1",
+   "leaf": 271,
+   "parts": [
+    [
+     "Almost every color",
+     "organization. (141)"
+    ],
+    {
+     "leaf": 272,
+     "p": [
+      "There are, however,",
+      "brilliant colors."
+     ],
+     "joins": "continues"
+    }
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "habitat2",
+   "leaf": 272,
+   "parts": [
+    [
+     "Of these, one",
+     "dark green."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "habitat3",
+   "leaf": 272,
+   "parts": [
+    [
+     "The Giant Humming",
+     "little smaller."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "food1",
+   "leaf": 272,
+   "parts": [
+    [
+     "On the other",
+     "much larger."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "range5",
+   "leaf": 272,
+   "parts": [
+    [
+     "The common ruby-throated",
+     "far South."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "range6",
+   "leaf": 272,
+   "parts": [
+    [
+     "This exceedingly long",
+     "tropical countries."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "voice1",
+   "leaf": 272,
+   "parts": [
+    [
+     "Numerous others have",
+     "singular appearance."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "range7",
+   "leaf": 272,
+   "parts": [
+    [
+     "These seem to",
+     "our knowledge,"
+    ],
+    {
+     "leaf": 273,
+     "p": "to assign a use in the economy of the species.",
+     "joins": "continues"
+    }
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "habits1",
+   "leaf": 273,
+   "parts": [
+    [
+     "The wings in",
+     "rapid flight."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "food2",
+   "leaf": 273,
+   "parts": [
+    [
+     "The food of the",
+     "principally insects."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "food3",
+   "leaf": 273,
+   "parts": [
+    [
+     "The tongue appears",
+     "these purposes."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "range8",
+   "leaf": 273,
+   "parts": [
+    [
+     "It is long, and",
+     "than others."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "food4",
+   "leaf": 273,
+   "parts": [
+    [
+     "The tongue is",
+     "soft insects."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "food5",
+   "leaf": 273,
+   "parts": [
+    [
+     "It admits, too,",
+     "is secured."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "habitat4",
+   "leaf": 273,
+   "parts": [
+    "The upper parts are usually plainer."
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "range9",
+   "leaf": 273,
+   "parts": [
+    [
+     "In the countries",
+     "restricted localities."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "size1",
+   "leaf": 273,
+   "parts": [
+    [
+     "Many inhabit only",
+     "the sea."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "range10",
+   "leaf": 273,
+   "parts": [
+    [
+     "One of the most",
+     "no other."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "range11",
+   "leaf": 273,
+   "parts": [
+    [
+     "We have been",
+     "greater abundance."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "habits2",
+   "leaf": 273,
+   "parts": [
+    [
+     "In allusion to",
+     "wherever a tree"
+    ],
+    {
+     "leaf": 274,
+     "p": "flower blooms, may these little birds be seen.",
+     "joins": "continues"
+    }
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "habitat5",
+   "leaf": 274,
+   "parts": [
+    [
+     "In the garden,",
+     "same sweets."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "habits3",
+   "leaf": 274,
+   "parts": [
+    [
+     "Sometimes they are",
+     "to follow."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "habits4",
+   "leaf": 274,
+   "parts": [
+    [
+     "Perched upon a",
+     "coquetting flowerets."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "habitat6",
+   "leaf": 274,
+   "parts": [
+    [
+     "Again and again",
+     "the field.\""
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "range12",
+   "leaf": 274,
+   "parts": [
+    [
+     "In an interesting",
+     "Humming Birds."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "range13",
+   "leaf": 274,
+   "parts": [
+    [
+     "From it, we make",
+     "are numerous."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "range14",
+   "leaf": 274,
+   "parts": [
+    [
+     "Near the capital,",
+     "me alive."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "food6",
+   "leaf": 274,
+   "parts": [
+    [
+     "I had nearly",
+     "confined together,"
+    ],
+    {
+     "leaf": 275,
+     "p": [
+      "I never observed",
+      "mutilated forms."
+     ],
+     "joins": "continues"
+    }
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "nest1",
+   "leaf": 275,
+   "parts": [
+    [
+     "They breed in",
+     "sitting alternately."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "nest2",
+   "leaf": 275,
+   "parts": [
+    [
+     "When attending their",
+     "the nest."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "habits5",
+   "leaf": 275,
+   "parts": [
+    [
+     "Their motions, when",
+     "their approach."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "nest3",
+   "leaf": 275,
+   "parts": [
+    [
+     "\"Nothing can exceed",
+     "breeding season."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "size2",
+   "leaf": 275,
+   "parts": [
+    "I witnessed a combat of this kind near Otumba, 10",
+    {
+     "leaf": 276,
+     "p": [
+      "during a heavy",
+      "ancient Mexicans."
+     ],
+     "joins": "continues"
+    }
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "habits6",
+   "leaf": 276,
+   "parts": [
+    [
+     "It may be properly",
+     "subsequent naturalists."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "nest4",
+   "leaf": 276,
+   "parts": [
+    [
+     "But as both of",
+     "Humming Birds."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "range15",
+   "leaf": 276,
+   "parts": [
+    [
+     "It is from the",
+     "United States."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "habitat7",
+   "leaf": 276,
+   "parts": [
+    [
+     "It is abundant",
+     "of Florida."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "habits7",
+   "leaf": 276,
+   "parts": [
+    [
+     "At length, an",
+     "about a hun-"
+    ],
+    {
+     "leaf": 277,
+     "p": [
+      "dred yards, and",
+      "in defiance."
+     ],
+     "joins": "continues-word"
+    }
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "voice2",
+   "leaf": 277,
+   "parts": [
+    [
+     "The war, for",
+     "of observation."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "name1",
+   "leaf": 277,
+   "parts": [
+    [
+     "They are the",
+     "whose husband."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "range17",
+   "leaf": 277,
+   "parts": [
+    [
+     "In addition to",
+     "before us."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "name2",
+   "leaf": 277,
+   "parts": [
+    [
+     "Another species or",
+     "was intended."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "range18",
+   "leaf": 277,
+   "parts": [
+    [
+     "They are not",
+     "numerous Mexican"
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "range19",
+   "leaf": 280,
+   "parts": [
+    [
+     "species will be",
+     "southwestern territories."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "range22",
+   "leaf": 280,
+   "parts": [
+    [
+     "The plant represented",
+     "of Mexico."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "size3",
+   "leaf": 280,
+   "parts": [
+    [
+     "Size small, in",
+     "and feeble."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "size4",
+   "leaf": 280,
+   "parts": [
+    [
+     "Small; bill long;",
+     "and weak."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "size6",
+   "leaf": 280,
+   "parts": [
+    [
+     "Entire upper parts",
+     "feet dark."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  }
+ ],
+ "uses": [
+  "range16",
+  "range20",
+  "range24",
+  "food7",
+  "food8",
+  "range21",
+  "size5",
+  "range25",
+  "range23"
+ ]
+}

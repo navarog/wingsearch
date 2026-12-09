@@ -1,0 +1,919 @@
+{
+ "about": "A second reader’s verdict on every line, note, title and name of a page in sections. Each reading is held to the very words read: “key_sha256” is the SHA-256 of the line, then “ ⟵ ”, then the words it rests on joined by “ ¦ ” (sections.reading_key); the generator makes those words anew from the pinned sources and looks the hash up. “rests_on” names where those words stand. The grounds themselves are not kept (they may be sentences of Wikipedia’s); a reader’s note is kept with any row of five words or more of such a sentence cut short. Written by tools/sections_readings.py.",
+ "readings": [
+  {
+   "bird": "Phalacrocorax punctatus",
+   "fact": "lead1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "This shag is named for its spots. On an adult, the back and the wings are dotted with small black ones.",
+   "key_sha256": "b81cd2ee191eb148150e1da3ec2c29481a370a0670cfe91a93c247874152f26a",
+   "note": "Grounds: \"The adults have […].\" The line says the same.",
+   "rests_on": [
+    "wp:Description/p1/s6"
+   ]
+  },
+  {
+   "bird": "Phalacrocorax punctatus",
+   "fact": "lead2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A black double crest, curved downward, grows on its forehead and on its nape, and is very distinctive.",
+   "key_sha256": "399c63c199a26faa6a9cfa4890be52e7255cdf0c8fe3f5a99d3afa2a8472e5ea",
+   "note": "Grounds: \"very distinctive black […]\". \"Curved downward\" renders \"decurved\".",
+   "rests_on": [
+    "wp:Description/p1/s3"
+   ]
+  },
+  {
+   "bird": "Phalacrocorax punctatus",
+   "fact": "lead2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Adults that are not breeding have no crest, and are paler underneath.",
+   "key_sha256": "04a1a8b3e6583c603378e5aa1e6d878948e0f6a776aa796f9b89890f82013e9a",
+   "note": "Grounds: \"non-breeding adults […].\" The line matches.",
+   "rests_on": [
+    "wp:Description/p1/s9"
+   ]
+  },
+  {
+   "bird": "Phalacrocorax punctatus",
+   "fact": "lead3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1865 book calls it a beautiful species of cormorant. It says the bird was then extremely rare in collections, though Europeans had visited New Zealand for many years.",
+   "key_sha256": "128e65fadaba64ef4effa5ee81c01c369f8054626f0c5b170ccbc997c28bab9d",
+   "note": "Gould's Handbook to the Birds of Australia, 1865, a book, says \"This beautiful species of Cormorant\", \"for many years visited those islands\" and \"extremely rare in our collections\". The line matches these words.",
+   "rests_on": [
+    "voice1"
+   ]
+  },
+  {
+   "bird": "Phalacrocorax punctatus",
+   "fact": "tall",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "How tall: usually 64–74 cm",
+   "key_sha256": "21e9d119470d5814559cbd02ef06f4da2b56bc13864bbd19efe5e71b7ffdbc6c",
+   "note": "Grounds: \"usually between 64 […] ... high\". The figure, the unit, the hedge \"usually\" and the name \"tall\" all match.",
+   "rests_on": [
+    "wp:Description/p1/s2"
+   ]
+  },
+  {
+   "bird": "Phalacrocorax punctatus",
+   "fact": "weight",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "How heavy: 700–1,200 g",
+   "key_sha256": "eac6b47d1459b7f4e7cff43de091992257560cd2da3b742bafd7e0a0d050b9e4",
+   "note": "In \"They are usually […]\", the hedge \"usually\" can be read to cover the weight too. The line gives 700–1,200 g without it.",
+   "rests_on": [
+    "wp:Description/p1/s2"
+   ]
+  },
+  {
+   "bird": "Phalacrocorax punctatus",
+   "fact": "look1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It is a medium-sized bird of the sea with a very slim body, feathered in grey and blue.",
+   "key_sha256": "b83b7892363bd118490df4f0a71deb848683765c3bff84a491be8b09c607a615",
+   "note": "Grounds: \"medium-sized marine bird\", \"Their bodies are […].\" The line matches.",
+   "rests_on": [
+    "wp:Description/p1/s1",
+    "wp:Description/p1/s3",
+    "wp:Description/p1/s5"
+   ]
+  },
+  {
+   "bird": "Phalacrocorax punctatus",
+   "fact": "look1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its bill is long, slender and hooked, orange-brown in colour; its feet are yellow-orange.",
+   "key_sha256": "a19741b0c414af0a8ea6554708f2423facc0a8d8c952c2c2dfe0becaee9e771c",
+   "note": "Grounds: \"a long, slender […].\" The line matches.",
+   "rests_on": [
+    "wp:Description/p1/s4"
+   ]
+  },
+  {
+   "bird": "Phalacrocorax punctatus",
+   "fact": "look2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The iris of its eye is brown, inside a blue ring. Between eye and bill it has a little patch of bare skin, which turns green-blue shortly before the breeding season.",
+   "key_sha256": "944d8cd4a73a7190d63f8c6f5348b4ac64629ea06cff1c95ce5e60f4f63781ec",
+   "note": "Grounds: \"irises are brown […]\" and \"small patch of […].\" The line matches.",
+   "rests_on": [
+    "wp:Description/p1/s7",
+    "wp:Description/p1/s8"
+   ]
+  },
+  {
+   "bird": "Phalacrocorax punctatus",
+   "fact": "look3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Male and female look very much alike, but their calls and the way they behave when mating tell them apart.",
+   "key_sha256": "e8dad43252477be3ca55457d00f4dc29614d49a114cc3670fcf9ba15f83bb750",
+   "note": "Grounds: \"do look very […]\" and \"can be told […].\" The line matches.",
+   "rests_on": [
+    "wp:Description/p1/s10",
+    "wp:Description/p1/s11"
+   ]
+  },
+  {
+   "bird": "Phalacrocorax punctatus",
+   "fact": "hab1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It seldom goes into fresh water or into closed-in estuaries.",
+   "key_sha256": "a0a4f8f641c66e92fa3fde7fc631539e4756ef2f978617a55b44ad25b95ad635",
+   "note": "The source says \"seldom go into […]\". The line keeps the hedge \"seldom\".",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p2/s2"
+   ]
+  },
+  {
+   "bird": "Phalacrocorax punctatus",
+   "fact": "hab2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "For nesting it prefers cliffs on rocky coasts, where it takes ledges or cracks and forms colonies of more than a thousand birds.",
+   "key_sha256": "fe97f96c0c8e4b8d8b465ab9f62183e90a4ef072c3809c5868763e19baf07944",
+   "note": "The source says \"prefers to nest […]\". The line matches, with \"more than\" for \"over\".",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p2/s1"
+   ]
+  },
+  {
+   "bird": "Phalacrocorax punctatus",
+   "fact": "hab2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1865 book gives a brief note on its nesting: it builds among rocks, and not seldom on trees growing near the water.",
+   "key_sha256": "1f6fdda36458b2277cd8d8e71dd9bfdfc9165973d5b4c7f921856145e4d5f587",
+   "note": "Gould's Handbook, 1865, says \"builds among rocks, and not unfrequently on trees when growing near the water\". The book calls this \"the following brief note by Latham\", so it is a note the book quotes. The year and kind of source are right.",
+   "rests_on": [
+    "nest1",
+    "voice1"
+   ]
+  },
+  {
+   "bird": "Phalacrocorax punctatus",
+   "fact": "hab3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "While breeding, the birds are mostly at their breeding places. At other times they are spread more widely, over other stretches of coast.",
+   "key_sha256": "0514d24c9da7e0d0b798bfe58ed673da6b8361fbedf50c8b8b6349fa124806d1",
+   "note": "The source says \"mostly be found […]\". The hedge \"mostly\" is kept.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s4"
+   ]
+  },
+  {
+   "bird": "Phalacrocorax punctatus",
+   "fact": "food1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It eats mainly small fish and sea animals without backbones.",
+   "key_sha256": "f6c4e0daef0588062147c331f1c7285b7596d9d686ebedf22c7d56d845436a55",
+   "note": "The source says \"main diet consists […]\". \"Mainly\" keeps that, and \"sea animals without backbones\" is a plain rendering of \"marine invertebrates\".",
+   "rests_on": [
+    "wp:Diet_and_foraging/p1/s2"
+   ]
+  },
+  {
+   "bird": "Phalacrocorax punctatus",
+   "fact": "food2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "To catch a fish it dives from the surface of the sea, then drives itself along under water with its webbed feet.",
+   "key_sha256": "2b2f782521a0ee4dd8334b195bd4dbd6c2d73a2a0383a8b8f220a197e263455c",
+   "note": "The source says \"diving from the […]\". The line matches.",
+   "rests_on": [
+    "wp:Diet_and_foraging/p1/s3"
+   ]
+  },
+  {
+   "bird": "Phalacrocorax punctatus",
+   "fact": "food2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "At times one may be seen fishing by itself; more often a number of them fish together, following a shoal or making long dives.",
+   "key_sha256": "b05535446e33d6be0a6c46898f0ecde6333b096bfa81758d03ef33912a389a70",
+   "note": "The source says \"Sometimes they may […]\". The hedges are kept.",
+   "rests_on": [
+    "wp:Diet_and_foraging/p1/s7"
+   ]
+  },
+  {
+   "bird": "Phalacrocorax punctatus",
+   "fact": "food3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A dive lasts about 30 seconds on average, and between two dives the bird usually rests 10 to 15 seconds on the surface.",
+   "key_sha256": "32f7e58f9329d0a9dc1aff814dc871271b47f3b1ffedc2df0472fe37ac2e86ca",
+   "note": "The source says \"an average of […]\". The hedges and figures are kept.",
+   "rests_on": [
+    "wp:Diet_and_foraging/p1/s4"
+   ]
+  },
+  {
+   "bird": "Phalacrocorax punctatus",
+   "fact": "food3b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The record for one dive stands at 70 seconds.",
+   "key_sha256": "6158d4265ceea3c3175036ca42e988c5c6437d5854e050d02f854fe257d6fe60",
+   "note": "The source says \"The longest dive […].\" The line matches.",
+   "rests_on": [
+    "wp:Diet_and_foraging/p1/s5"
+   ]
+  },
+  {
+   "bird": "Phalacrocorax punctatus",
+   "fact": "feed",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "How far from shore it can feed: up to […]",
+   "key_sha256": "4398e0608e45ecf0d771d88de18b1bc39e29c6fa3aea85988352e985cf74d18c",
+   "note": "The source says \"able to feed […]\". The number, unit, \"up to\" and what the figure measures all match.",
+   "rests_on": [
+    "wp:Diet_and_foraging/p1/s1"
+   ]
+  },
+  {
+   "bird": "Phalacrocorax punctatus",
+   "fact": "guard",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Days both parents guard the chicks: about 30 days",
+   "key_sha256": "526c20fcbff4a76b8f5cbf32b4d3f35bc9206c8a88826e684e90121dfea69dc6",
+   "note": "The ground says \"both parents continuously […]\". The figure, its hedge and its name match.",
+   "rests_on": [
+    "wp:Breeding/p1/s1"
+   ]
+  },
+  {
+   "bird": "Phalacrocorax punctatus",
+   "fact": "chick1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A newly hatched chick is naked, weak and completely blind, with very poor coordination.",
+   "key_sha256": "7d7bbed3aa3ce54a0c7259d239a004d36fd76c4993392263b206687148f886ae",
+   "note": "The ground says \"completely blind, naked […]\". The line says the same in other words.",
+   "rests_on": [
+    "wp:Breeding/p1/s4"
+   ]
+  },
+  {
+   "bird": "Phalacrocorax punctatus",
+   "fact": "leave1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "On leaving the nest the article gives two answers: not before a chick is 52 days old, and, in another place, that some start to leave between day 24 and day 30.",
+   "key_sha256": "b1268bb5cd07ecec9d8a9c6141981746c3aa946e6c8ebb24457a816b4b4e0155",
+   "note": "\"Some chicks start […]\" is a sentence of its own after the day 24–30 sentence. The grounds do not clearly tie it to day 24–30, so the line's span may say more than they carry.",
+   "rests_on": [
+    "wp:Breeding/p1/s2",
+    "wp:Breeding/p1/s12",
+    "wp:Breeding/p1/s13"
+   ]
+  },
+  {
+   "bird": "Phalacrocorax punctatus",
+   "fact": "g-eyes",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Age when its eyes start to open: 4–6 days",
+   "key_sha256": "7d11d04dbb7730877183621fba793f2061954c34e3054e96cf217bc6f0af9baf",
+   "note": "The ground says \"Between day 4 […]\".",
+   "rests_on": [
+    "wp:Breeding/p1/s6"
+   ]
+  },
+  {
+   "bird": "Phalacrocorax punctatus",
+   "fact": "g-down",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Age when the down grows thicker: 12–17 days",
+   "key_sha256": "e91968f2152cbdf895c250aa4df6864d0d5a917f0608ee76f1b239cc7a2cf20c",
+   "note": "The ground says down \"is becoming thicker […]\".",
+   "rests_on": [
+    "wp:Breeding/p1/s8"
+   ]
+  },
+  {
+   "bird": "Phalacrocorax punctatus",
+   "fact": "g-spots",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Age when spotted feathers grow on the wings: 24–30 days",
+   "key_sha256": "b383b9cf130529b45bac17136611b996af95e81b2379f14b786828782767e39e",
+   "note": "The ground says \"Between day 24 […]\".",
+   "rests_on": [
+    "wp:Breeding/p1/s12"
+   ]
+  },
+  {
+   "bird": "Phalacrocorax punctatus",
+   "fact": "g-size",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Age when it is almost as big as an adult: 30–35 days",
+   "key_sha256": "7a3df6c3548e61d4a84e915ab51b3549d7c3d906a0e34ddd7486bddae9cc26b9",
+   "note": "The ground says \"Between day 30 […]\".",
+   "rests_on": [
+    "wp:Breeding/p1/s14"
+   ]
+  },
+  {
+   "bird": "Phalacrocorax punctatus",
+   "fact": "eggs1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The eggs are blue with a chalky covering. The nest under them has a base of sticks and is often lined with seaweed.",
+   "key_sha256": "cdc3021f5273183766bf448c309d94f1bd9db955de1b241f77d44fa69ecb3ac6",
+   "note": "The grounds say \"blue eggs with […]\" and \"Seaweed is often […]\". The hedge \"often\" is kept.",
+   "rests_on": [
+    "wp:Breeding/p1/s1",
+    "wp:Distribution_and_habitat/p2/s3"
+   ]
+  },
+  {
+   "bird": "Phalacrocorax punctatus",
+   "fact": "eggs1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The two birds of a pair share the work of sitting on the eggs and raising the chicks. They may breed at any time of year.",
+   "key_sha256": "3a6c7455368b99e9817febfd2d305ca0fda19c6fd0082ce96c1a893dee4a8dc6",
+   "note": "The grounds say \"These pairs ... the tasks of […]\" and \"They may breed […]\". The hedge \"may\" is kept.",
+   "rests_on": [
+    "wp:Breeding/p1/s19",
+    "wp:Breeding/p1/s3"
+   ]
+  },
+  {
+   "bird": "Phalacrocorax punctatus",
+   "fact": "beh1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Normally it makes little noise, except at the places where it rests, roosts or nests. When it does make a sound, that is a loud grunt.",
+   "key_sha256": "8ac51761dfe15c77bb63b7bfa6c8ecb2a59a40d930f6e7827c19a195998906ee",
+   "note": "The grounds say \"Normally they do […]\" and \"it can be […]\".",
+   "rests_on": [
+    "wp:Description/p1/s12",
+    "wp:Description/p1/s13"
+   ]
+  },
+  {
+   "bird": "Phalacrocorax punctatus",
+   "fact": "beh2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In the air they usually keep a V-formation.",
+   "key_sha256": "007a1ff4fc5eb7bf5acd6db39f866fa4066eec26c4d47d51dfc9cd8279d4ffd2",
+   "note": "\"usually fly in […]\": the line keeps the hedge \"usually\".",
+   "rests_on": [
+    "wp:Description/p1/s14"
+   ]
+  },
+  {
+   "bird": "Phalacrocorax punctatus",
+   "fact": "colony",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Pairs in a breeding colony, sometimes even: 700 pairs",
+   "key_sha256": "2c9fa06dbf6761485ce028ed77391f0f2700881aaff72fec93838d1b5d337b75",
+   "note": "\"can sometimes consist […]\": the figure, the unit and the hedge \"sometimes\" all match.",
+   "rests_on": [
+    "wp:Breeding/p1/s18"
+   ]
+  },
+  {
+   "bird": "Phalacrocorax punctatus",
+   "fact": "flock",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Birds in a large winter flock: up to 2,000 birds",
+   "key_sha256": "437fca8a71e554239b3168782ceb873e10cd55476194c4627078d38083950dce",
+   "note": "\"large winter flocks […]\": the figure, the \"up to\" and the name all match.",
+   "rests_on": [
+    "wp:Breeding/p1/s23"
+   ]
+  },
+  {
+   "bird": "Phalacrocorax punctatus",
+   "fact": "beh4",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In winter it forms large flocks. These often fly in long lines between the places where they feed and where they roost.",
+   "key_sha256": "590dfbbcc114dc3b45224b108a0d5c7d02f53769089558f166cef7cd24f5114c",
+   "note": "\"They form large […]\": the line keeps \"often\".",
+   "rests_on": [
+    "wp:Breeding/p1/s23"
+   ]
+  },
+  {
+   "bird": "Phalacrocorax punctatus",
+   "fact": "which",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "New Zealand is filled whole: an 1865 book calls the bird a native of that land, and these words of it name no smaller place.",
+   "key_sha256": "f2127c42848a701344175f50d0337c84fa627189481c562b5ddcce2395b61683",
+   "note": "Gould's 1865 Handbook says \"is a native of New Zealand\"; its other place words, \"those islands\", mean the same land, so no smaller place is named. The book is of the kind and year the line gives.",
+   "rests_on": [
+    "voice1"
+   ]
+  },
+  {
+   "bird": "Phalacrocorax punctatus",
+   "fact": "rng1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It lives in New Zealand and nowhere else. It is mainly a bird of the South Island; on the North Island it lives in some places.",
+   "key_sha256": "dac091f6d7297192db4d2815d0209b800294ce620b43cbe7805ba559000786bf",
+   "note": "\"endemic to New Zealand\", \"being mainly found […]\" and \"they also inhabit […]\" carry every part of the line.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s2",
+    "wp:Distribution_and_habitat/p1/s3"
+   ]
+  },
+  {
+   "bird": "Phalacrocorax punctatus",
+   "fact": "rng2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It breeds on coasts only: those of New Zealand and of some of the islands offshore.",
+   "key_sha256": "9cd83481d699f9cb77acf8c1d8129de995595812f945b04d96719731c382e665",
+   "note": "\"It breeds only […]\": the line keeps the \"only\" and the \"some\".",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s2"
+   ]
+  },
+  {
+   "bird": "Phalacrocorax punctatus",
+   "fact": "rng2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Near Stewart Island and on the west coast its numbers are high. There are large colonies near Christchurch, around Banks Peninsula, and on Shag Rock, a rocky outcrop in Wellington Harbour.",
+   "key_sha256": "6f5201cd4f1836f68ccee6569bfb33b75507b486056430beb61aaf3fece275cc",
+   "note": "\"High numbers can […]\" and \"Large colonies can […]\" carry the line.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s3",
+    "wp:Distribution_and_habitat/p1/s5"
+   ]
+  },
+  {
+   "bird": "Phalacrocorax punctatus",
+   "fact": "stay",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Once breeding is over, most stay within: 200 km",
+   "key_sha256": "42ddcfcdb321eead293a473fcf1ae0d7b0df4538d1b5af129cbebaef972e2d56",
+   "note": "\"After breeding, most […]\": the figure, the unit and \"most\" match.",
+   "rests_on": [
+    "wp:Breeding/p1/s22"
+   ]
+  },
+  {
+   "bird": "Phalacrocorax punctatus",
+   "fact": "pop",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Breeding pairs in New Zealand, by estimates: 10,000–50,000 pairs",
+   "key_sha256": "195a81ddbbf02b7b4bdfc9d09b05bed6f218bb27d8e984ae9e8ba649c38a4fde",
+   "note": "\"estimates are between […]\": the span, the unit and the hedge \"by estimates\" match.",
+   "rests_on": [
+    "wp:Description/p1/s16"
+   ]
+  },
+  {
+   "bird": "Phalacrocorax punctatus",
+   "fact": "con1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In the Hauraki Gulf it was once common, but its numbers have fallen significantly in the last century.",
+   "key_sha256": "434f95d67cf48cbff6574b107007f9cf8e8ab9d58b0ad65dad78af04e03fde7d",
+   "note": "\"used to be […]\" and \"significant decline in […]\" are carried faithfully.",
+   "rests_on": [
+    "wp:Conservation_status/p1/s2"
+   ]
+  },
+  {
+   "bird": "Phalacrocorax punctatus",
+   "fact": "con1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "DNA tests have lately pointed to the birds from the north of New Zealand being genetically distinct. That adds to the worry over the decline still going on in and around Auckland.",
+   "key_sha256": "5d86598372a33443fad7304ab936d2355dcbd41f4b13eca104a9097f5b3421fe",
+   "note": "\"DNA analysis has […] … in and around Auckland\" matches the line.",
+   "rests_on": [
+    "wp:Conservation_status/p1/s3"
+   ]
+  },
+  {
+   "bird": "Phalacrocorax punctatus",
+   "fact": "con2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Some birds drown after fishing nets catch them by accident.",
+   "key_sha256": "4e7110ef5e1baa429372ebf95199301186a7e4b9c624a2e7f62b1ae39185e362",
+   "note": "\"Some birds are […]\" keeps the hedge \"some\".",
+   "rests_on": [
+    "wp:Predators,_parasites_and_disease/p1/s1"
+   ]
+  },
+  {
+   "bird": "Phalacrocorax punctatus",
+   "fact": "con2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It does not appear to suffer much from predators or disease.",
+   "key_sha256": "6335a46930b6edfa6442e6c38b67d85aaa809bcc84bd5fdb1f11b64036aea62f",
+   "note": "\"does not appear […]\" keeps the hedge \"appear\", and \"significant\" is fairly rendered as \"much\".",
+   "rests_on": [
+    "wp:Predators,_parasites_and_disease/p1/s5"
+   ]
+  },
+  {
+   "bird": "Phalacrocorax punctatus",
+   "fact": "ff1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Red-billed gulls are commonly found hanging about a colony. When the parents have fed their young and gone off for more food, a gull flies to the nest and stands on its edge, where its manner and its voice give the impression of swearing.",
+   "key_sha256": "0524b6ef2fd4526c4bd2a2c7d68690a4a6b920eaa0b2b547898d71f1156ac162",
+   "note": "\"common to find […]\", parents \"leave nests to […]\", and gulls \"fly to the […]\" all match.",
+   "rests_on": [
+    "wp:Breeding/p2/s1",
+    "wp:Breeding/p2/s3",
+    "wp:Breeding/p2/s4"
+   ]
+  },
+  {
+   "bird": "Phalacrocorax punctatus",
+   "fact": "ff1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The young at once bring up some of their food, and the gull eats it.",
+   "key_sha256": "b440791eef909b31069c94704f4196e80df8c775c19fac89ca54d600c3837e8e",
+   "note": "\"The young immediately […]\" matches.",
+   "rests_on": [
+    "wp:Breeding/p2/s5"
+   ]
+  },
+  {
+   "bird": "Phalacrocorax punctatus",
+   "fact": "ff2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It often carries a few small stones in its gizzard. They might help to grind its food, or to keep unwanted parasites out of its gut.",
+   "key_sha256": "dc092b9eceb4d43b1b210fb4d65c18e4a57baff6cc6ae9a14a661ed61a297131",
+   "note": "\"often carry some […]\" keeps both hedges, \"often\" and \"might\".",
+   "rests_on": [
+    "wp:Diet_and_foraging/p1/s6"
+   ]
+  },
+  {
+   "bird": "Phalacrocorax punctatus",
+   "fact": "ff3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Among the ticks that might trouble it is one, Ixodes jacksoni, which appears only on this bird.",
+   "key_sha256": "6fd262ef31c9fba03c620b61c8331301fc6164f7056c890d6306d6d0fa0cf083",
+   "note": "\"they might be […] … Ixodes jacksoni … that only appears […]\" keeps the hedge \"might\" and the \"only\".",
+   "rests_on": [
+    "wp:Predators,_parasites_and_disease/p1/s3"
+   ]
+  },
+  {
+   "bird": "Phalacrocorax punctatus",
+   "fact": "nam1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It is also called pārekareka.",
+   "key_sha256": "a5c0d7897a5d099dd0c47424d09f24e07546f417a3ad74e5b5934f5999f91256",
+   "note": "\"The spotted shag […]\" gives the alternative name.",
+   "rests_on": [
+    "wp:lead/p1/s1"
+   ]
+  },
+  {
+   "bird": "Phalacrocorax punctatus",
+   "fact": "nam1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1865 book gives “Pa-degga-degga” as its name among the native people of New Zealand.",
+   "key_sha256": "a3045789991b3ef11e9c7ead3a51f14c355387f42f5e6b7211b55e7e183e79aa",
+   "note": "The ground shows \"Pa-degga-degga, Aborigines of New Zealand\" in Gould's Handbook to the Birds of Australia, 1865, so the line has the right year and kind of source.",
+   "rests_on": [
+    "range1"
+   ]
+  },
+  {
+   "bird": "Phalacrocorax punctatus",
+   "fact": "nam2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Johann Forster first called it the “crested shag”. He shot the bird when out hunting with the explorer James Cook, on Cook’s second voyage.",
+   "key_sha256": "3607434a4dd8cfa61781e3bfbfcbf3822b7b939f1b1f201505dd1b8ea58ea4fa",
+   "note": "Grounds: 'initially called the […]' and 'shot the bird […]'. The line drops 'English Naval' and keeps everything else.",
+   "rests_on": [
+    "wp:Taxonomy/p1/s1",
+    "wp:Taxonomy/p1/s2"
+   ]
+  },
+  {
+   "bird": "Phalacrocorax punctatus",
+   "fact": "nam2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Forster’s assistant, the Swede Anders Sparrman, described it in 1786 under the name Pelicanus punctatus.",
+   "key_sha256": "eadabe3453ad6e373767538adf11b753c243d9eee4f93d5e47b17f6c39c12c5c",
+   "note": "Grounds: 'Swedish naturalist Anders […].' The line matches.",
+   "rests_on": [
+    "wp:Taxonomy/p1/s3"
+   ]
+  },
+  {
+   "bird": "Phalacrocorax punctatus",
+   "fact": "nam3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1865 book heads its account “Spotted Cormorant”.",
+   "key_sha256": "c892df1a66ba3c8d1fb962de3201ea31d072a595ba9c862b21050b45d0798dda",
+   "note": "Gould's Handbook, vol. 2, 1865, p. 582 heads the account 'PHALACROCORAX PUNCTATUS. Spotted Cormorant.' The kind of source and the year are right.",
+   "rests_on": [
+    "H:s"
+   ]
+  },
+  {
+   "bird": "Phalacrocorax punctatus",
+   "fact": "nam4",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Because it looks so unlike the typical shags, it once had a genus apart for a while, Stictocarbo, shared with the Pitt shag, a similar bird. Later genetic studies place it among the typical shags after all.",
+   "key_sha256": "affa8f92a894a1a1d3a1b0a7b8ae7d422d6eea08b8c1031244d131330bae831f",
+   "note": "Grounds: 'for a time […]' and 'Subsequent genetic studies […].' Nothing is added.",
+   "rests_on": [
+    "wp:lead/p1/s2",
+    "wp:lead/p1/s3"
+   ]
+  },
+  {
+   "bird": "Phalacrocorax punctatus",
+   "fact": "nf-span",
+   "kind": "none",
+   "round": "601",
+   "verdict": "true",
+   "line": "Looked for, and not found: a wingspan in a source that this page may take figures from. Read for it: Wikipedia, “Spotted shag”, the revision of 15 August 2026: no sentence, list, table or caption gives one. Gould, 1865, vol. 2, p. 582: none. Wikidata, item Q27074616, as it stood on 8 September 2026: one wingspan, 95 centimetres, whose only source is the Handbook of the Birds of the World, the printed forerunner of a Cornell Lab site, which this site links and never copies. So this page does not show it.",
+   "key_sha256": "3b76a63374027c65e557cc14b3c93d0eeda4acc4e575d9b5da9c261c90052f57",
+   "note": "No sentence, list, table, caption or box row of the article gives a wingspan, and the Gould passages give none. Wikidata's only wingspan (P2050: 95, Q174728 = centimetre) is sourced solely to the Handbook of the Birds of the World, as the line says."
+  },
+  {
+   "bird": "Phalacrocorax punctatus",
+   "fact": "note-1",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The map is filled from a book of 1865, which names New Zealand as a whole. The first line below says more: the bird is mainly on the South Island, and on the North Island in some places.",
+   "key_sha256": "e87ca9026411999be4225e4050d6db00469190c748bde04f96464730185aba76",
+   "note": "Gould says 'a native of New Zealand', naming it whole. The article says 'being mainly found […]' and 'they also inhabit […]', which the line keeps.",
+   "rests_on": [
+    "voice1",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s2",
+    "wp:Distribution_and_habitat/p1/s3"
+   ]
+  },
+  {
+   "bird": "Phalacrocorax punctatus",
+   "fact": "map-1",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “New Zealand” (a country of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “a native of New Zealand”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "8b4baf9bad66cf4c2db5280866040e9fec259669848be5139bdbd1212d87f6eb",
+   "note": "Gould: 'This beautiful species of Cormorant is a native of New Zealand'. This names the area and says the bird is found there, which fits 'Lives'.",
+   "rests_on": [
+    "voice1"
+   ]
+  },
+  {
+   "bird": "Phalacrocorax punctatus",
+   "fact": "status-read-1",
+   "kind": "status",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wikidata gives this bird the Red List status “least concern” (from the Red List’s edition of 2021). The sentence of Wikipedia’s given as the ground states no other Red List status of the bird, and no newer year for its Red List status: the page need not show it beside Wikidata’s.",
+   "key_sha256": "3c753afa6b40acdfe5187d6af9750d6c0d374159d82883122387fc19f1fea2a8",
+   "note": "'The species is […].' This states no other Red List status and no year, and it does not conflict with least concern.",
+   "rests_on": [
+    "wp:Conservation_status/p1/s1"
+   ]
+  },
+  {
+   "bird": "Phalacrocorax punctatus",
+   "fact": "label-1",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Spots and a double crest",
+   "key_sha256": "c40c71e71e3d46834488ce64c21ef378c290506e04901a4e97f9d6024531cb7c",
+   "note": "The part speaks of 'small black spots […]' and 'a very distinctive […]'. The title claims nothing more.",
+   "rests_on": [
+    "wp:Description/p1/s6",
+    "wp:Description/p1/s3",
+    "wp:Description/p1/s9",
+    "voice1"
+   ]
+  },
+  {
+   "bird": "Phalacrocorax punctatus",
+   "fact": "label-2",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Size and look",
+   "key_sha256": "32ca489e22af732730a02f8e3b7dce6993c368ca7565fa3cc5b8e035802ed6b5",
+   "note": "The part gives size ('usually between 64 […] ... high', '700 and 1,200 grams') and appearance (slim body, bill, feet, iris, facial skin, plumage). 'Size and look' claims nothing beyond that.",
+   "rests_on": [
+    "wp:Description/p1/s2",
+    "wp:Description/p1/s2",
+    "wp:Description/p1/s1",
+    "wp:Description/p1/s3",
+    "wp:Description/p1/s5",
+    "wp:Description/p1/s4",
+    "wp:Description/p1/s7",
+    "wp:Description/p1/s8",
+    "wp:Description/p1/s10",
+    "wp:Description/p1/s11"
+   ]
+  },
+  {
+   "bird": "Phalacrocorax punctatus",
+   "fact": "label-3",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Eggs in a clutch",
+   "key_sha256": "184b31b95d40054e1f8e9d6345f6ac56de1a548a423de4f8a4de2c0458439481",
+   "note": "The sentence says 'lays one to […]', which is the number of eggs in a clutch, and the page shows the same hedge.",
+   "rests_on": [
+    "wp:Breeding/p1/s1"
+   ]
+  },
+  {
+   "bird": "Phalacrocorax punctatus",
+   "fact": "label-4",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the game card, the nest is:",
+   "key_sha256": "dc6d69fc33b5a0e66cc8506d72ef0e126b0579e03ea4458895a737579b16c1cf",
+   "note": "The game card prints 'nest: platform', so the label matches what stands under it.",
+   "rests_on": [
+    "card:nest"
+   ]
+  },
+  {
+   "bird": "Phalacrocorax punctatus",
+   "fact": "label-5",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Behaviour and voice",
+   "key_sha256": "38d2a728f239b68d560735b96888f2b04875ebc3f8b947b8b36816e3c67a053f",
+   "note": "The grounds cover voice ('loud grunts', 'do not produce […]') and behaviour (V-formation flight, colonies, winter flocks), so the title claims nothing more than what stands under it.",
+   "rests_on": [
+    "wp:Description/p1/s12",
+    "wp:Description/p1/s13",
+    "wp:Description/p1/s14",
+    "wp:Breeding/p1/s18",
+    "wp:Breeding/p1/s23",
+    "wp:Breeding/p1/s23"
+   ]
+  },
+  {
+   "bird": "Phalacrocorax punctatus",
+   "fact": "label-6",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "of their breeding grounds.",
+   "key_sha256": "be6d372d715e79c9f816b6746fa6d02d4741be14b643b859f1f5dbd9fd07434c",
+   "note": "Read with its figure, the label says 'Once breeding is over, most stay within 200 km of their breeding grounds', which matches 'After breeding, most […].'",
+   "rests_on": [
+    "wp:Breeding/p1/s22"
+   ]
+  },
+  {
+   "bird": "Phalacrocorax punctatus",
+   "fact": "weight",
+   "kind": "fig",
+   "round": "602",
+   "verdict": "true",
+   "line": "How heavy, usually: 700–1,200 g",
+   "key_sha256": "0c676b778b1860d3c754265febad1f3ad6dec34701ba3611422075273a5baa71",
+   "note": "The sentence 'They are usually […]' carries the same span and unit. Its 'usually' governs the weight too, so the line keeps the hedge.",
+   "rests_on": [
+    "wp:Description/p1/s2"
+   ]
+  },
+  {
+   "bird": "Phalacrocorax punctatus",
+   "fact": "leave1",
+   "kind": "say",
+   "round": "602",
+   "verdict": "true",
+   "line": "On leaving the nest the article gives two answers. One sentence says: not before a chick is 52 days old. Another has many gone from the nests by the time the contour feathers are complete, from day 40 to day 50.",
+   "key_sha256": "49f713c99a3985f8b80502f5223701897642db20c9246acc24691cdb9db1294b",
+   "note": "'Chicks do not […]' gives the first answer. 'Complete between day […] ... By this time ... many birds will […]' gives the second, with its 'many' kept. The line leaves out the tail but adds nothing.",
+   "rests_on": [
+    "wp:Breeding/p1/s2",
+    "wp:Breeding/p1/s15",
+    "wp:Breeding/p1/s16"
+   ]
+  },
+  {
+   "bird": "Phalacrocorax punctatus",
+   "fact": "nf-span",
+   "kind": "none",
+   "round": "603",
+   "verdict": "doubt",
+   "line": "Looked for, and not found: a wingspan in a source that this page may take figures from. Read for it: Wikipedia, “Spotted shag”, the revision of 15 August 2026: no sentence, list, table or caption gives one. Gould, 1865, vol. 2, p. 582: none. Wikidata, item Q27074616, as it stood on 8 September 2026: one wingspan, 95 centimetres; the only source the item names for it is a printed handbook that this site never copies from. So this page does not show it.",
+   "key_sha256": "ee2a5e3075eeb3969493dfae80ca109345d06921672b6ea8dd6da3dab045cf30",
+   "note": "The article has no wingspan anywhere: the only body figure is 'between 64 and […] … high', and the box and captions give none. The Gould passages give none either, and Wikidata P2050 does read 'wingspan: 95 Q174728 … stated in: Handbook of the Birds of the World'. But the grounds give the unit only as 'Q174728', not as centimetres, and nothing in them shows that this site never copies from that handbook, so the reason the line gives for not showing the figure is not carried."
+  },
+  {
+   "bird": "Phalacrocorax punctatus",
+   "fact": "nf-span",
+   "kind": "none",
+   "round": "604",
+   "verdict": "true",
+   "line": "Looked for, and not found: a wingspan in the article or in the 1865 book. Read for it: Wikipedia, “Spotted shag”, the revision of 15 August 2026: no sentence, list, table or caption gives one. Gould, 1865, vol. 2, p. 582: none. Wikidata, item Q27074616, as it stood on 8 September 2026, does give a wingspan: 95, with the unit named only by an item number, stated in a handbook. This page does not show that figure.",
+   "key_sha256": "28a2ecb8302f467aa5c5e25ea8adba2a8f9a4fd2849c1a13ddf61308e3002358",
+   "note": "No sentence, box row or caption of the article gives a wingspan; the only size figure is 'between 64 and […] … high'. Wikidata P2050 reads 'wingspan: 95 Q174728', stated in Handbook of the Birds of the World, as the line says. The Gould 1865 p. 582 passages given name no wingspan, though they are only the passages taken, not the whole page."
+  }
+ ]
+}

@@ -1,0 +1,26 @@
+{
+ "bird": "Pionus menstruus",
+ "files": {
+  "sections/wikipedia/Blue-headed_parrot.html": {
+   "url": "https://en.wikipedia.org/wiki/Blue-headed_parrot",
+   "fetched": "2026-12-07T12:47:50Z",
+   "bytes": 161927,
+   "sha256": "5123d632c27b1ae429cff69418e14dd3bd5a28bc5e2d55e1e2f5c441dd947d35",
+   "licence": "CC BY-SA 4.0"
+  },
+  "sections/wikidata/Q641947.json": {
+   "url": "https://www.wikidata.org/wiki/Special:EntityData/Q641947.json",
+   "fetched": "2026-12-05T05:30:24Z",
+   "bytes": 132322,
+   "sha256": "4f29333cf6cd987017c114e4c58ebb51ea63a722c1be4849c467a2c6145e7a05",
+   "licence": "CC0 1.0"
+  },
+  "sections/wikidata/Q641947.html": {
+   "url": "https://www.wikidata.org/wiki/Q641947",
+   "fetched": "2026-12-07T12:48:17Z",
+   "bytes": 471516,
+   "sha256": "75205ebfc458ef48fd5ac176d085e042483a59eda20cdc8dbfdcd19c0ed41e6b",
+   "licence": "CC0 1.0"
+  }
+ }
+}

@@ -1,0 +1,50 @@
+{
+ "schema": "bird-side/1",
+ "scientific": "Turdus grayi",
+ "common": "Clay-Colored Thrush",
+ "card": {
+  "id": 619,
+  "common": "Clay-Colored Thrush",
+  "set": "americas",
+  "points": 3.0,
+  "wingspan_cm": 37,
+  "egg_limit": 2.0,
+  "nest": "bowl",
+  "habitats": [
+   "forest",
+   "grassland"
+  ],
+  "food": {
+   "invertebrate": 1,
+   "fruit": 1
+  },
+  "food_or": false,
+  "food_alt": false,
+  "continents": [
+   "Central America",
+   "South America"
+  ],
+  "fact_line": "This national bird of Costa Rica sings a pretty song at the beginning of the rainy season.",
+  "power": "If there is a hummingbird in your [wetland], return it.",
+  "color": "brown",
+  "predator": false,
+  "from": "the site’s repository (github.com/navarog/wingsearch), src/assets/data/master.json at commit a9ccdc7 of its master branch (4 Dec 2026, 18:32 UTC)"
+ },
+ "names": [],
+ "headings": [],
+ "items": [],
+ "book": "none",
+ "look": {
+  "file": "look/Turdus grayi.json",
+  "result": "a line set as a heading carries the name: read the leaf",
+  "volumes_searched": 32,
+  "volumes_not_searched": 0,
+  "headings_found": 12,
+  "lines_to_read": 40,
+  "read_by_a_person": "Read on the text layer, 7 Dec 2026, every leaf the look names. One heading is this bird’s: “10. Turdus grayi.” in Salvin and Godman’s Biologia Centrali-Americana, Aves, vol. 1 (the Internet Archive’s item cu31924000110472), leaves 67 and 68, printed pages 18 and 19: the older names, a Latin description, the places it was taken, and then an account of where it lives, how common it is, its nest and its eggs. That volume is a held text and no volume of the build, and it is not this batch’s to bring in: the bird is written without a book, and the account waits for a later batch. The leaf the list names in Buller 1873 (leaf 173) carries “Turnagra turdus, Gray”, a line of older names of another bird. The other headings are other birds’: the species word under other genera in the British Museum’s Catalogue of Birds, a catalogue; other thrushes in Sclater and Hudson 1888 and in Sclater and Salvin 1869; the Great Gray Owl in Ridgway 1914."
+ },
+ "page": {},
+ "left_out": [],
+ "dropped": [],
+ "uses": []
+}

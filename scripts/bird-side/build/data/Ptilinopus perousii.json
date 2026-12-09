@@ -1,0 +1,47 @@
+{
+ "schema": "bird-side/1",
+ "scientific": "Ptilinopus perousii",
+ "common": "Many-Colored Fruit-Dove",
+ "card": {
+  "id": 312,
+  "common": "Many-Colored Fruit-Dove",
+  "set": "oceania",
+  "points": 2.0,
+  "wingspan_cm": 30,
+  "egg_limit": 2.0,
+  "nest": "platform",
+  "habitats": [
+   "forest"
+  ],
+  "food": {
+   "fruit": 1
+  },
+  "food_or": false,
+  "food_alt": false,
+  "continents": [
+   "Oceania"
+  ],
+  "fact_line": "This dove depends on two species of fig trees for most of its diet.",
+  "power": "All players gain 1 [fruit] from the supply. You gain 1 additional [fruit] from the supply.",
+  "color": "brown",
+  "predator": false,
+  "from": "the site’s repository (github.com/navarog/wingsearch), src/assets/data/master.json at commit a9ccdc7 of its master branch (4 Dec 2026, 18:32 UTC)"
+ },
+ "names": [],
+ "headings": [],
+ "items": [],
+ "book": "none",
+ "look": {
+  "file": "look/Ptilinopus perousii.json",
+  "result": "a line set as a heading carries the name: read the leaf",
+  "volumes_searched": 34,
+  "volumes_not_searched": 0,
+  "headings_found": 2,
+  "lines_to_read": 8,
+  "read_by_a_person": "Read on the text layer, 7 Dec 2026, every leaf the look names. One heading is this bird’s: “14. Ptilopus perousei.” in the British Museum’s Catalogue of Birds, vol. 21 (leaf 111), a catalogue’s entry. Under “Genus PTILINOPUS, Swainson.” in Gould’s Handbook to the Birds of Australia (1865), vol. 2 (leaves 118 and 119) and in his Birds of Australia, vol. 5 (leaves 229, 233 and 237) stand three fruit pigeons of Australia, other birds. A catalogue’s entry is no account (ruled 6 Dec 2026): the bird is written without a book."
+ },
+ "page": {},
+ "left_out": [],
+ "dropped": [],
+ "uses": []
+}

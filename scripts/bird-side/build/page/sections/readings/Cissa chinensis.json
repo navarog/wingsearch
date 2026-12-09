@@ -1,0 +1,984 @@
+{
+ "about": "A second reader’s verdict on every line, note, title and name of a page in sections. Each reading is held to the very words read: “key_sha256” is the SHA-256 of the line, then “ ⟵ ”, then the words it rests on joined by “ ¦ ” (sections.reading_key); the generator makes those words anew from the pinned sources and looks the hash up. “rests_on” names where those words stand. The grounds themselves are not kept (they may be sentences of Wikipedia’s); a reader’s note is kept with any row of five words or more of such a sentence cut short. Written by tools/sections_readings.py.",
+ "readings": [
+  {
+   "bird": "Cissa chinensis",
+   "fact": "lead1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wild birds are usually a bright, lush green. Kept in captivity or poorly fed, a bird often fades to turquoise.",
+   "key_sha256": "a33475c90b4783342f11f8d4509fdedd13479db786dd53eacca5d042141b18fe",
+   "note": "The source says 'usually a bright […]' and 'often fades to […]'. The line keeps both hedges.",
+   "rests_on": [
+    "wp:lead/p1/s2"
+   ]
+  },
+  {
+   "bird": "Cissa chinensis",
+   "fact": "lead1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The reason, says Wikipedia’s article: the pigment behind the colour is based on carotenoids.",
+   "key_sha256": "40d1b0b1948bf632548777a6c050beedd656afb36bf366c24f0734060028293c",
+   "note": "The source gives the reason: 'as the pigment […]'.",
+   "rests_on": [
+    "wp:lead/p1/s2"
+   ]
+  },
+  {
+   "bird": "Cissa chinensis",
+   "fact": "old1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A book of 1850–83 calls this bird by an older name, the Hunting Cissa. It says the colours of its feathers seem to fade very easily:",
+   "key_sha256": "5118a617c0b4e1bf0a83fe2f19030753a9c2e601e07b2a206eeec561f056ecf2",
+   "note": "The book's heading is 'CISSA VENATORIA. Hunting Cissa.', in Gould's Birds of Asia, 1850–83. 'seems to be very evanescent' supports 'seem to fade very easily', and the hedge 'seem' is kept.",
+   "rests_on": [
+    "H:s",
+    "size2"
+   ]
+  },
+  {
+   "bird": "Cissa chinensis",
+   "fact": "old2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In plainer words: a bird with fresh feathers has an emerald-green body. That green gives way to blue, and the chestnut-red of the long wing feathers (the primaries) to brown when light falls on them.",
+   "key_sha256": "e218084dc83c8968dd1d9bdbc9734815486be0eebdab13e34402678600d0ff48",
+   "note": "This restates 'emerald-green of the body of newly-moulted birds giving place to glaucous blue, and the chestnut-red of the primaries to brown on exposure to light'. 'Long wing feathers' is only a plain gloss of 'primaries'.",
+   "rests_on": [
+    "size2"
+   ]
+  },
+  {
+   "bird": "Cissa chinensis",
+   "fact": "plate",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book’s plate shows two birds: a male with freshly moulted feathers, and one in the faded colours.",
+   "key_sha256": "9da28226cfaacfe705954b523022a4dd1ac85ca1a5cfa9c9f318e9e01dae2f2a",
+   "note": "The book says 'The Plate represents a newly-moulted male, and a bird in the faded colouring above mentioned.'",
+   "rests_on": [
+    "size3"
+   ]
+  },
+  {
+   "bird": "Cissa chinensis",
+   "fact": "size1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It belongs to the family of the crows. It is roughly as big as a Eurasian jay, or a little smaller.",
+   "key_sha256": "05a0eff92dfd6c1081d3492420936884788c9f8f430b31b5acfa05d1da208a7b",
+   "note": "The source says 'a member of […]'.",
+   "rests_on": [
+    "wp:lead/p1/s1"
+   ]
+  },
+  {
+   "bird": "Cissa chinensis",
+   "fact": "tail",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its tail is tipped with white, and quite long next to the tails of the other birds in its genus.",
+   "key_sha256": "c9661e032362bd8f6981757b4001954f865c4bbf2741aaa424671b73a4aa61dc",
+   "note": "The source says 'Compared to that […].'",
+   "rests_on": [
+    "wp:lead/p1/s3"
+   ]
+  },
+  {
+   "bird": "Cissa chinensis",
+   "fact": "look0",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Underneath, its green is slightly lighter. The book of 1850–83 describes the body so:",
+   "key_sha256": "f4170f3977abde4fe54357631014d583455819df87db1e91a12c7ebddeb6581d",
+   "note": "The source says 'slightly lighter on […] the book adds 'somewhat lighter beneath than above'.",
+   "rests_on": [
+    "wp:lead/p1/s2",
+    "size1"
+   ]
+  },
+  {
+   "bird": "Cissa chinensis",
+   "fact": "look1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A thick stripe of black crosses each eye. It starts at the bill and ends at the nape, the back of the neck.",
+   "key_sha256": "ddc90e51b683678033b148b73327670a8a369d67bb1609ecc32f1e64c76d0679",
+   "note": "The source says 'a thick black […]'.",
+   "rests_on": [
+    "wp:lead/p1/s2"
+   ]
+  },
+  {
+   "bird": "Cissa chinensis",
+   "fact": "look1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In the old book the jet-black stripe begins at the nostrils, goes round the eye and joins up at the back of the head.",
+   "key_sha256": "2ba5224d89de0d480b296a2c8e01ea3f507c34afb9a1169619e1cc09edd2b6af",
+   "note": "The book says 'a broad stripe of jet-black commences at the nostrils, surrounds the eye and, passing backwards, unites at the occiput'. The occiput is the back of the head.",
+   "rests_on": [
+    "size1"
+   ]
+  },
+  {
+   "bird": "Cissa chinensis",
+   "fact": "look2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its bill, its legs and the fleshy rims round its eyes are red. The wings are a reddish maroon.",
+   "key_sha256": "e696d77dce1c0f790bb562f3a059d2243e6ef3cebe9d580f491d77ae814e68bc",
+   "note": "The grounds say \"red fleshy eye […]\" and \"The wings are […].\"",
+   "rests_on": [
+    "wp:lead/p1/s4",
+    "wp:lead/p1/s5"
+   ]
+  },
+  {
+   "bird": "Cissa chinensis",
+   "fact": "look2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The old book calls the red of the wings “rich chestnut-red” and that of the legs, the feet and the skin round the eye “fine red”; the irises of its eyes are crimson.",
+   "key_sha256": "4b8c37dbd5992e071eebbde97d8f774be13e882d5fc830658c343f724e0f44ec",
+   "note": "Gould gives \"remainder of the wings rich chestnut-red\", \"skin round the eye, legs and feet fine red\" and \"irides crimson\". The line names no year, so there is nothing to check there.",
+   "rests_on": [
+    "size1",
+    "size4"
+   ]
+  },
+  {
+   "bird": "Cissa chinensis",
+   "fact": "hab1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its home is evergreen forest, bamboo forest included, along with clearings and scrub.",
+   "key_sha256": "a2f3bba072e8a24a2ab93c67981dd8e8b4e4858869f67dbb710013461fe86501",
+   "note": "The sentence says \"in evergreen forest […].\"",
+   "rests_on": [
+    "wp:lead/p2/s1"
+   ]
+  },
+  {
+   "bird": "Cissa chinensis",
+   "fact": "hab2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It looks for food at two levels: down on the ground, and up in the treetops.",
+   "key_sha256": "5bf0237f2f4ce330c214e301c98108864fba96dce627d3dde9976dbc464499a5",
+   "note": "The sentence says \"seeks food both […]\".",
+   "rests_on": [
+    "wp:lead/p3/s1"
+   ]
+  },
+  {
+   "bird": "Cissa chinensis",
+   "fact": "food1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A very large share of its food is animal prey: eggs and young birds, mammals, small reptiles and invertebrates without number.",
+   "key_sha256": "6c889a2df31b7be51ba0a9218002041b28628843b5118ecd61683429459c1d97",
+   "note": "\"a very high […]\" is matched closely.",
+   "rests_on": [
+    "wp:lead/p3/s1"
+   ]
+  },
+  {
+   "bird": "Cissa chinensis",
+   "fact": "food2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Meat from a freshly killed animal is taken too.",
+   "key_sha256": "ba63227541c0e8ff7b84078e479fe88fb21061278ef5108d9da611be5ef0e6f5",
+   "note": "\"It will also […]\" is carried by \"meat from a freshly killed animal\".",
+   "rests_on": [
+    "wp:lead/p3/s2"
+   ]
+  },
+  {
+   "bird": "Cissa chinensis",
+   "fact": "clutch",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Eggs in a clutch: usually 4–6 eggs",
+   "key_sha256": "b56a02a637d08bb8a434e59faea403988da546586079bd32425cae1bd1c36e55",
+   "note": "The sentence says \"There are usually […]\", and the hedge \"usually\" is kept.",
+   "rests_on": [
+    "wp:lead/p4/s2"
+   ]
+  },
+  {
+   "bird": "Cissa chinensis",
+   "fact": "nest1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Often the nest sits among tangled climbing vines; other nests are built in trees or in big shrubs.",
+   "key_sha256": "e11fce2ff51c701c4f412da8ef0e034ee67c3d435b313d8ddbbf0d0a364b61c1",
+   "note": "The sentence says \"built in trees […]\", and \"often\" is kept. The split into \"other nests\" is a fair plain reading.",
+   "rests_on": [
+    "wp:lead/p4/s1"
+   ]
+  },
+  {
+   "bird": "Cissa chinensis",
+   "fact": "eggs1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Usually four to six eggs are laid.",
+   "key_sha256": "c8ba9c55e256efd88de8dfb63a4f21acdbf4d7922eaf27e24b7518e43163c014",
+   "note": "The sentence says \"There are usually […]\", and the hedge is kept.",
+   "rests_on": [
+    "wp:lead/p4/s2"
+   ]
+  },
+  {
+   "bird": "Cissa chinensis",
+   "fact": "young1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The newborns are usually the first to be fed.",
+   "key_sha256": "6ddbebb82261dcda4e69e955c923ed1d51e3032998c232c25b44b9eb0ca3d706",
+   "note": "The sentence says \"They will usually […]\", and \"usually\" is kept.",
+   "rests_on": [
+    "wp:lead/p3/s3"
+   ]
+  },
+  {
+   "bird": "Cissa chinensis",
+   "fact": "voice1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It often whistles and chatters as well.",
+   "key_sha256": "9377afc7531ebe466e612c1d12eae3c6309c9d9f935d5d3161e505e027168372",
+   "note": "\"It also frequently […]\": \"often\" is a fair plainer word for \"frequently\".",
+   "rests_on": [
+    "wp:lead/p5/s2"
+   ]
+  },
+  {
+   "bird": "Cissa chinensis",
+   "fact": "voice-bk",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A Dr. Hamilton, a book of 1850–83 reports, likened its chatter to that of a jay or a magpie, and said it has a pleasant note besides.",
+   "key_sha256": "d6a3d37a35381775c87f8303081b8a7ac46d5d47a8bc75f8eb5c4ad3dabceaff",
+   "note": "\"besides a kind of chattering like a Jay or Magpie, it has an agreeable note\", reported by Dr. F. B. Hamilton in Gould's Birds of Asia, vol. 5, 1850–83, so the source kind and years match.",
+   "rests_on": [
+    "voice2"
+   ]
+  },
+  {
+   "bird": "Cissa chinensis",
+   "fact": "tame",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The same Dr. Hamilton reported that the bird becomes very tame.",
+   "key_sha256": "8e88360d5c027c3386e6fc6d1083b72b728f42e9e4401cd4442b374ce86b36e9",
+   "note": "Hamilton's report ends \"and becomes very tame\".",
+   "rests_on": [
+    "voice2"
+   ]
+  },
+  {
+   "bird": "Cissa chinensis",
+   "fact": "tame-b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The old book adds that it bears being kept as well as any other bird of the crow kind.",
+   "key_sha256": "1fe9fc48beea57534d5959c59b396ec772ab756a3b97295fa8fd8a720ee0fe18",
+   "note": "\"it bears confinement as well as any other of the Corvine birds\": \"kept\" and \"bird of the crow kind\" are plain renderings of these words.",
+   "rests_on": [
+    "range1"
+   ]
+  },
+  {
+   "bird": "Cissa chinensis",
+   "fact": "which",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Nepal, Assam and Tripura are filled whole for the book’s “Nepaul”, “Assam” and “Tipperah”; of Assam the book only says that the bird is said to be found there. The Himalayas, Arakan, Tenasserim and Sylhet, which the book names too, are not drawn.",
+   "key_sha256": "0fa5b5adc5c9235914d1bc21276377ce2a0c38c817abd60ccb25663abdaa4910",
+   "note": "The map's grounds list Lives: Nepal, Assam, Tripura for \"Nepaul\", \"said to be found in Assam\" and \"the hills of Tipperah\". The line states the Assam hedge openly. The Himalayas, Arakan, Tenasserim and Sylhet are listed as \"Named in the book, not drawn\".",
+   "rests_on": [
+    "range2",
+    "voice2"
+   ]
+  },
+  {
+   "bird": "Cissa chinensis",
+   "fact": "rng1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its home is a broad band of land running south-east. It begins in the lower Himalayas of north-eastern India and reaches down into Borneo’s north-west, Sumatra, Malaysia and central Thailand.",
+   "key_sha256": "fc696877ca074ad8f0c49218ed957fdf65036959dbf90a6dda6e145eb4751935",
+   "note": "\"from the lower […]\": the line gives the same places in another order.",
+   "rests_on": [
+    "wp:lead/p2/s1"
+   ]
+  },
+  {
+   "bird": "Cissa chinensis",
+   "fact": "rng2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A book of 1850–83 gives its home as Nepal and the south-eastern Himalayas, and adds that it is said to be found in Assam, Arakan and Tenasserim too.",
+   "key_sha256": "4116edc8de998ec3b7d8e040e97fa430f742b84f42b304f9bdc515ecca1da4e2",
+   "note": "\"The native habitat ... is Nepaul, and the south-eastern parts of the Himalayas; it is also said to be found in Assam, Arakan and Tenasserim\": the line keeps the hedge \"said to be found\".",
+   "rests_on": [
+    "range2"
+   ]
+  },
+  {
+   "bird": "Cissa chinensis",
+   "fact": "rng2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A Dr. Hamilton told its writer that the bird lives in the hills of Tipperah and Sylhet.",
+   "key_sha256": "25645fef69aee302e63543f7aa5f747300111b271b260c3fd9e0dae20bf356dd",
+   "note": "\"Dr. F. B. Hamilton informs us that it inhabits the hills of Tipperah and Sylhet\".",
+   "rests_on": [
+    "voice2"
+   ]
+  },
+  {
+   "bird": "Cissa chinensis",
+   "fact": "rng3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In China it is found only in the far south.",
+   "key_sha256": "e9e2955786d1cc9a1a21b657950fb17dfac0b5dd70b34a959a9a3a339afbc7ab",
+   "note": "\"the species only […]\".",
+   "rests_on": [
+    "wp:Taxonomy/p1/s4"
+   ]
+  },
+  {
+   "bird": "Cissa chinensis",
+   "fact": "con1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A book of 1850–83 calls it one of the most beautiful birds that could be chosen for an aviary, and is sorry that it was not sent to Europe more often.",
+   "key_sha256": "c8f67ad2ce7c14408e548dd4236ab44713baf50b8c31fcb3aeaa54cf729aab93",
+   "note": "\"one of the most beautiful birds for the aviary that could be selected\" and \"it is to be regretted that it is not more frequently sent to Europe\".",
+   "rests_on": [
+    "range1"
+   ]
+  },
+  {
+   "bird": "Cissa chinensis",
+   "fact": "ff1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "People were said to train this bird to hunt like a hawk and catch small birds.",
+   "key_sha256": "8eed7e54fe397f5342eca06b4a2088acf74a6838b8d20945f9288a3273d80299",
+   "note": "\"it is said to be instructed to hunt like a hawk to catch small birds\": the line keeps the hedge \"said\" and adds nothing.",
+   "rests_on": [
+    "voice2"
+   ]
+  },
+  {
+   "bird": "Cissa chinensis",
+   "fact": "ff1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A book of 1850–83 passes this on from a Dr. Hamilton, as something that was said.",
+   "key_sha256": "2bf5c20f3f03639c9ca2e4e8b1adbeb63e6f69353003d65b439a80bec23c7258",
+   "note": "The grounds give Gould, The Birds of Asia, vol. 5, 1850–83, and \"Dr. F. B. Hamilton informs us … that it is said\", so the book passes on hearsay from Hamilton.",
+   "rests_on": [
+    "voice2"
+   ]
+  },
+  {
+   "bird": "Cissa chinensis",
+   "fact": "ff2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "One of these birds lived for a considerable time in the gardens of the Zoological Society of London.",
+   "key_sha256": "2e3c9afdb182abb1ef7ebb3b7e509ad3325108ad604e0e71ef853cf73823a22b",
+   "note": "\"A fine specimen of the Hunting Cissa lived for a considerable time in the Gardens of the Zoological Society of London\": one bird, same place and wording.",
+   "rests_on": [
+    "range1"
+   ]
+  },
+  {
+   "bird": "Cissa chinensis",
+   "fact": "ff2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The old book calls it “a most attractive object” there.",
+   "key_sha256": "63e644177e1f4593070b43cc3a723ce99fdd5c8289ee008a8038a44648985487",
+   "note": "\"where it was a most attractive object\": quoted exactly.",
+   "rests_on": [
+    "range1"
+   ]
+  },
+  {
+   "bird": "Cissa chinensis",
+   "fact": "nam1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The Comte de Buffon, a Frenchman, described the bird in 1775, in his book on the natural history of birds. He gave it no scientific name.",
+   "key_sha256": "a69a9e2a1e279915bafc6a4a9bb9ec33b1e451767a73cecc8187156b23a39b1e",
+   "note": "\"described by the […]\" and \"Neither the plate […]\".",
+   "rests_on": [
+    "wp:Taxonomy/p1/s1",
+    "wp:Taxonomy/p1/s3"
+   ]
+  },
+  {
+   "bird": "Cissa chinensis",
+   "fact": "nam1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "François-Nicolas Martinet engraved a plate of the bird to go with Buffon’s text; it was coloured by hand.",
+   "key_sha256": "4b235583c5cf730f67bb211d4aab2320351489689e2d5f6b2a7e4d9e615ea03c",
+   "note": "\"a hand-coloured […] … produced … to accompany Buffon's text\".",
+   "rests_on": [
+    "wp:Taxonomy/p1/s2"
+   ]
+  },
+  {
+   "bird": "Cissa chinensis",
+   "fact": "nam2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In 1783 Pieter Boddaert, a Dutch naturalist, named it Coracias chinensis. He picked chinensis because he wrongly thought the bird in Martinet’s plate was from China.",
+   "key_sha256": "e8ae5417bcd7f00b19ac0bde0fccaae08c9ba40b87dcdfd20a34f50a250254bd",
+   "note": "\"in 1783 the […]\" and \"chosen by Boddaert […]\".",
+   "rests_on": [
+    "wp:Taxonomy/p1/s3",
+    "wp:Taxonomy/p2/s3"
+   ]
+  },
+  {
+   "bird": "Cissa chinensis",
+   "fact": "nam3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its genus, Cissa, was set up in 1826 by Friedrich Boie, a German zoologist. The name is taken from kissa, Ancient Greek for a jay or a magpie.",
+   "key_sha256": "429f4060b02a01474e52d228e46008edf4d42525e50a7d5a9fd47bb8b082814d",
+   "note": "\"genus Cissa that […]\" and \"from the Ancient […]'\".",
+   "rests_on": [
+    "wp:Taxonomy/p2/s1",
+    "wp:Taxonomy/p2/s2"
+   ]
+  },
+  {
+   "bird": "Cissa chinensis",
+   "fact": "nam3b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Today the genus holds four species; of this one, five subspecies are recognised.",
+   "key_sha256": "ea8086e1f41c1233f0740a60e4441a141e007613078d760351f8aef2bf40b80f",
+   "note": "\"now one of […]\" and \"Five subspecies are recognised\".",
+   "rests_on": [
+    "wp:Taxonomy/p2/s1",
+    "wp:Taxonomy/p3/s1"
+   ]
+  },
+  {
+   "bird": "Cissa chinensis",
+   "fact": "nam4",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In the book of 1850–83 its scientific name is Cissa venatoria.",
+   "key_sha256": "418733b00a29559f148cc214e84935b97c930ae197e32c9bd0d67f46423faa19",
+   "note": "The book's heading reads \"CISSA VENATORIA. Hunting Cissa.\", so the book names it Cissa venatoria.",
+   "rests_on": [
+    "H:s"
+   ]
+  },
+  {
+   "bird": "Cissa chinensis",
+   "fact": "nf-span",
+   "kind": "none",
+   "round": "601",
+   "verdict": "true",
+   "line": "Looked for, and not found: a wingspan. Read for it: Wikipedia, “Common green magpie”, the revision of 15 November 2025: no sentence gives one, and no list, caption or box of the article does. Wikidata, item Q795552, as it stood on 15 November 2026: it has no statement of a wingspan. Gould, 1850–83, vol. 5, the unnumbered page of the “Hunting Cissa”: the passages held give no measure of the bird.",
+   "key_sha256": "c9564d074ffc1984b3d44cb3e9fb16cc254a048a40be27cda95b767b07ee7175",
+   "note": "No sentence, list, caption or box of the article gives a wingspan. The Wikidata statements include no P2050, and the Gould passages describe plumage only, with no measure."
+  },
+  {
+   "bird": "Cissa chinensis",
+   "fact": "nf-weight",
+   "kind": "none",
+   "round": "601",
+   "verdict": "true",
+   "line": "Looked for, and not found: a weight. Read for it: Wikipedia, “Common green magpie”, the revision of 15 November 2025: no sentence gives one, and no list, caption or box of the article does. Wikidata, item Q795552, as it stood on 15 November 2026: it has no statement of a mass. Gould, 1850–83, vol. 5, the unnumbered page of the “Hunting Cissa”: the passages held give no measure of the bird.",
+   "key_sha256": "739683dbc8f43a7ed766d1d3ec4273e9987b8dab573952cc260a0bdac3b0ff90",
+   "note": "No sentence, list, caption or box gives a weight. The Wikidata item has no P2067, and the Gould passages hold no measure."
+  },
+  {
+   "bird": "Cissa chinensis",
+   "fact": "nf-threat",
+   "kind": "none",
+   "round": "601",
+   "verdict": "true",
+   "line": "Looked for, and not found: a threat to the bird, or whether its numbers rise or fall. Read for it: Wikipedia, “Common green magpie”, the revision of 15 November 2025: no sentence speaks of either. Wikidata, item Q795552, as it stood on 15 November 2026: the status alone. Gould, 1850–83, vol. 5, the unnumbered page of the “Hunting Cissa”: nothing on either in the passages held.",
+   "key_sha256": "1d84ea11bf9873ed3f0740930299b52d4b979f1d96560d2fbc39cb5ee7fdf9d5",
+   "note": "The article gives only 'Least Concern (IUCN 3.1)' in its box and speaks of no threat or population trend. Wikidata has P141 and range statements only, and Gould's passages say nothing on either."
+  },
+  {
+   "bird": "Cissa chinensis",
+   "fact": "note-1",
+   "kind": "note",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "A beetle stands for “invertebrates”, a snake for “reptiles” and a rat for “mammals”.",
+   "key_sha256": "df0cc903389a0053decae17dd8fee9fa8f23c998a88a5d7346fc302d6a3fc1ba",
+   "note": "The words 'invertebrates', 'reptiles' and 'mammals' stand in the sentence, and the snake was confirmed by a reader. The beetle ('delapouite/flying-beetle') and rat ('delapouite/rat') pictures are marked 'unread', so the grounds do not confirm they show a beetle and a rat.",
+   "rests_on": [
+    "wp:lead/p3/s1",
+    "wp:lead/p3/s1",
+    "wp:lead/p3/s1"
+   ]
+  },
+  {
+   "bird": "Cissa chinensis",
+   "fact": "note-2",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “the south-eastern parts of the Himalayas”, and the map does not draw it: a range of mountains, and a part of it at that; no area of the map’s set has that name.",
+   "key_sha256": "cfab2dad875279cd265b6fac417b4766f09f1cf032a4d47d6b58a1b7f862a5ad",
+   "note": "Gould names 'the south-eastern parts of the Himalayas', which is a part of a mountain range, so it is rightly left undrawn.",
+   "rests_on": [
+    "range2"
+   ]
+  },
+  {
+   "bird": "Cissa chinensis",
+   "fact": "note-3",
+   "kind": "note",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "The book names “Arakan and Tenasserim”, and the map does not draw it: old names of two stretches of coast in today’s Myanmar; no area of the map’s set has either name.",
+   "key_sha256": "396a98bffd6a4057bcfd904af84d1721e97f8b41f222b67d72db9ced7071f546",
+   "note": "The book names 'Arakan and Tenasserim', but the grounds do not say they are old names of coastal stretches in today's Myanmar. The map's set of names is not given here, so 'no area of the map's set has either name' cannot be checked.",
+   "rests_on": [
+    "range2"
+   ]
+  },
+  {
+   "bird": "Cissa chinensis",
+   "fact": "note-4",
+   "kind": "note",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "The book names “Sylhet”, and the map does not draw it: a district of today’s Bangladesh; no area of the map’s set has that name.",
+   "key_sha256": "990aa1bbe6ddb03e389243845588f5a0895f74cd328b0101558682c9016bd5ee",
+   "note": "The book names 'the hills of Tipperah and Sylhet', but nothing in the grounds calls Sylhet a district of today's Bangladesh. The map's set is not given, so the absence of the name cannot be checked.",
+   "rests_on": [
+    "voice2"
+   ]
+  },
+  {
+   "bird": "Cissa chinensis",
+   "fact": "note-5",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The map is filled from a book of 1850–83 and, for Thailand and Malaysia, from a sentence of Wikipedia’s. Thailand is filled whole, though the sentence names only its central part. Of north-eastern India only Assam and Tripura are filled. Sumatra is not drawn, and of Borneo only what belongs to Malaysia. China is left plain: only its far south is named.",
+   "key_sha256": "99d5a518259180ac0d34052969069f4315dc341e4e4956dfcd9bf82f4c0b19cb",
+   "note": "The map summary reads 'Lives: Nepal, Assam, Tripura, Thailand, Malaysia', which matches Gould's 'Nepaul', 'Assam' and 'Tipperah' and Wikipedia's 'central Thailand, Malaysia […]'. The China sentence says the species 'only […]', which carries the note's last line.",
+   "rests_on": [
+    "range2",
+    "range2",
+    "voice2",
+    "wp:lead/p2/s1",
+    "wp:lead/p2/s1",
+    "wp:lead/p2/s1",
+    "wp:Taxonomy/p1/s4"
+   ]
+  },
+  {
+   "bird": "Cissa chinensis",
+   "fact": "map-1",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Nepal” (a country of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “Nepaul”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "ad9085ec8e21ad0ffd803e3c90c113f712be039369eee67c40ba277214d8c028",
+   "note": "'The native habitat of the Hunting Cissa is Nepaul': this is an older spelling of Nepal, and the book says the bird lives there.",
+   "rests_on": [
+    "range2"
+   ]
+  },
+  {
+   "bird": "Cissa chinensis",
+   "fact": "map-2",
+   "kind": "map",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "On the map the area “Assam” (a state of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “it is also said to be found in Assam”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "e6745aa7fbf4c6323826487914f53c4179d0c59cd1bf814a1be3c460074baff9",
+   "note": "Gould writes only 'it is also said to be found in Assam', a hearsay hedge. Filling Assam under 'Lives' states as plain fact what the book gives only as report.",
+   "rests_on": [
+    "range2"
+   ]
+  },
+  {
+   "bird": "Cissa chinensis",
+   "fact": "map-3",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Tripura” (a state of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “the hills of Tipperah”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "8e8210146bf4b3e71f2d263355fe5997ffd649ddaab2995cd9a8fee709ad5bab",
+   "note": "The book says it \"inhabits the hills of Tipperah\". Tipperah is the older name of Tripura, and \"inhabits\" fits \"Lives\". The hills mean only part of the old district, which the rule allows.",
+   "rests_on": [
+    "voice2"
+   ]
+  },
+  {
+   "bird": "Cissa chinensis",
+   "fact": "map-4",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Thailand” is filled and listed under “Lives”, for these words of Wikipedia’s: “central Thailand”. The page fills it by this clause of its rule: the sentence names a part of the land; a part fills the land whole, as a book’s part does.",
+   "key_sha256": "b77d1df3fc9900f9e58b6d48d50d86d703d63baca761cb00c325f6338795284c",
+   "note": "The sentence says the bird \"is found ... in a broad […]\", so it names a part of Thailand as a place where the bird is found, not only a limit.",
+   "rests_on": [
+    "wp:lead/p2/s1"
+   ]
+  },
+  {
+   "bird": "Cissa chinensis",
+   "fact": "map-5",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Malaysia” is filled and listed under “Lives”, for these words of Wikipedia’s: “Malaysia”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "3f4174d6c8ff0dc59ebc4dd65728a1b16e390d0f9231658c28ffc5803ddc78ad",
+   "note": "The sentence lists \"Malaysia\" among the places where the bird \"is found\", with no hedge.",
+   "rests_on": [
+    "wp:lead/p2/s1"
+   ]
+  },
+  {
+   "bird": "Cissa chinensis",
+   "fact": "label-1",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "The green that fades",
+   "key_sha256": "f11fe7f9bba308bc00afe5337ecb35a5d8e76c6d2bc5b31028a22a2a189b5161",
+   "note": "The title fits the grounds: the green \"often fades to […]\", and Gould says the plumage \"seems to be very evanescent\".",
+   "rests_on": [
+    "wp:lead/p1/s2",
+    "wp:lead/p1/s2",
+    "H:s",
+    "size2",
+    "size2",
+    "size2",
+    "size3"
+   ]
+  },
+  {
+   "bird": "Cissa chinensis",
+   "fact": "label-2",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Size and look",
+   "key_sha256": "0cd11c61c3da99ee70c59277dd01c8c49275adb1dced630667c45971b74add62",
+   "note": "Under the title stand the size (\"roughly the size […]\") and descriptions of colour, stripe, tail, bill and legs.",
+   "rests_on": [
+    "wp:lead/p1/s1",
+    "wp:lead/p1/s3",
+    "wp:lead/p1/s2",
+    "size1",
+    "size1",
+    "wp:lead/p1/s2",
+    "size1",
+    "wp:lead/p1/s4",
+    "wp:lead/p1/s5",
+    "size1",
+    "size4"
+   ]
+  },
+  {
+   "bird": "Cissa chinensis",
+   "fact": "label-3",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the game card, the nest is:",
+   "key_sha256": "8014e804355ab4ce8bb53d256a0ee133fa4ed4fafc17e5fcff0ecdfb0d6853fc",
+   "note": "The card prints \"nest: bowl\", and the page shows \"bowl\".",
+   "rests_on": [
+    "card:nest"
+   ]
+  },
+  {
+   "bird": "Cissa chinensis",
+   "fact": "label-4",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its voice, in Wikipedia’s words",
+   "key_sha256": "a37fed2f1a725d6e4bd5df648fb3b59dac7936b8ffa1d142a778efecc9222655",
+   "note": "What stands under it is Wikipedia's own words: \"The voice is […].\"",
+   "rests_on": [
+    "wp:lead/p5/s1"
+   ]
+  },
+  {
+   "bird": "Cissa chinensis",
+   "fact": "which",
+   "kind": "say",
+   "round": "602",
+   "verdict": "true",
+   "line": "Nepal and Tripura are filled whole for the book’s “Nepaul” and “Tipperah”. Assam is filled for Wikipedia’s sentence and not for the book, which only says that the bird is said to be found there. The Himalayas, Arakan, Tenasserim and Sylhet, which the book names too, are not drawn.",
+   "key_sha256": "aedb592fae3b9f4c040a21668853669706a8f2e32f7ffcc42668b86a1379257a",
+   "note": "The book gives \"native habitat ... is Nepaul\" and \"inhabits the hills of Tipperah\", but only \"said to be found in Assam, Arakan and Tenasserim\". The legend fills Assam under Wikipedia's \"north eastern India\", and the map lists the Himalayas, Arakan, Tenasserim and Sylhet as not drawn.",
+   "rests_on": [
+    "range2",
+    "voice2"
+   ]
+  },
+  {
+   "bird": "Cissa chinensis",
+   "fact": "note-1",
+   "kind": "note",
+   "round": "602",
+   "verdict": "true",
+   "line": "A snake stands for “reptiles”.",
+   "key_sha256": "254262c5d671578090bfd27b1569681956abce78b7e7c3b07fe5014425afad72",
+   "note": "The picture under \"reptiles\" is a snake that a fresh reader named a snake, and the sentence lists \"small reptiles\" among the prey.",
+   "rests_on": [
+    "wp:lead/p3/s1",
+    "wp:lead/p3/s1",
+    "wp:lead/p3/s1"
+   ]
+  },
+  {
+   "bird": "Cissa chinensis",
+   "fact": "note-3",
+   "kind": "note",
+   "round": "602",
+   "verdict": "true",
+   "line": "The book names “Arakan and Tenasserim”, and the map does not draw it: the book gives these two only on report (“said to be found”), not as its own finding.",
+   "key_sha256": "32f767bb93adfe926460c5e69109fe1ab57172707576233613a6d9a8a4832611",
+   "note": "The book's words are \"it is also said to be found in Assam, Arakan and Tenasserim\", which is report and not the book's own finding, as the line says.",
+   "rests_on": [
+    "range2"
+   ]
+  },
+  {
+   "bird": "Cissa chinensis",
+   "fact": "note-4",
+   "kind": "note",
+   "round": "602",
+   "verdict": "doubt",
+   "line": "The book names “Sylhet”, and the map does not draw it: the book names it only for its hills, together with Tipperah; no area of the map’s set is called Sylhet.",
+   "key_sha256": "60ebc7fd5b0996fcd2fa56f5a17c6b3956eeb1e55e2be699d22023bca0503684",
+   "note": "\"inhabits the hills of Tipperah and Sylhet\" names Sylhet with its hills, but the same words fill Tripura, so \"only for its hills\" gives no reason to leave it out. The grounds do not show the map's set of areas, so they cannot carry \"no area of the map's set is called Sylhet\".",
+   "rests_on": [
+    "voice2"
+   ]
+  },
+  {
+   "bird": "Cissa chinensis",
+   "fact": "note-5",
+   "kind": "note",
+   "round": "602",
+   "verdict": "true",
+   "line": "The map is filled from a book of 1850–83 and from a sentence of Wikipedia’s. For the sentence’s north-eastern India the five states the map has there beside Tripura are filled, and Thailand is filled whole, though the sentence names only its central part. Sumatra is not drawn, and of Borneo only what belongs to Malaysia. China is left plain: only its far south is named.",
+   "key_sha256": "0fb32f96595bcca7772a9fcf24a68fcc7c1df71e95c3c0f66c97bcb554daef5c",
+   "note": "The legend fills Assam, Meghalaya, Manipur, Mizoram and Nagaland for \"north eastern India\", Thailand whole for \"central Thailand\", and Malaysia, but not Sumatra or China. China's sentence says \"only occurs in […]\", and the book is dated 1850–83.",
+   "rests_on": [
+    "range2",
+    "voice2",
+    "wp:lead/p2/s1",
+    "wp:lead/p2/s1",
+    "wp:lead/p2/s1",
+    "wp:lead/p2/s1",
+    "wp:Taxonomy/p1/s4"
+   ]
+  },
+  {
+   "bird": "Cissa chinensis",
+   "fact": "map-3",
+   "kind": "map",
+   "round": "602",
+   "verdict": "true",
+   "line": "On the map the areas “Assam”, “Meghalaya”, “Manipur”, “Mizoram” and “Nagaland” are filled and listed under “Lives”, for these words of Wikipedia’s: “north eastern India”. The page fills it by this clause of its rule: the sentence names a part of the land; a part fills the land whole, as a book’s part does.",
+   "key_sha256": "d423a7a3ef4eae2e60bbbf96be2e1ed329383b4287ff49504d34242fc3f75c4f",
+   "note": "\"It is found […]\" says the bird lives in a part of north-eastern India. Under the clause the page cites, a part fills the land whole, so the five states can be filled.",
+   "rests_on": [
+    "wp:lead/p2/s1"
+   ]
+  },
+  {
+   "bird": "Cissa chinensis",
+   "fact": "which",
+   "kind": "say",
+   "round": "603",
+   "verdict": "true",
+   "line": "Nepal and Tripura are filled whole for the book’s “Nepaul” and “Tipperah”. Assam is filled for Wikipedia’s sentence and not for the book, which only says that the bird is said to be found there. The Himalayas, Arakan, Tenasserim and Sylhet, which the book names too, are not drawn.",
+   "key_sha256": "4e2d1a8cc0028c1ffeeaf334b58c759a2f44e63c05df544766728fba0411ab60",
+   "note": "The book says the bird's \"native habitat … is Nepaul\" and that \"it inhabits the hills of Tipperah\", so filling Nepal and Tripura under Lives fits; the hills are only part of Tripura, which the rule allows. The book hedges Assam (\"it is also said to be found in Assam\"), the legend puts Assam under Wikipedia's \"north eastern India\", and none of the Himalayas, Arakan, Tenasserim or Sylhet stands among the filled areas.",
+   "rests_on": [
+    "range2",
+    "voice2"
+   ]
+  },
+  {
+   "bird": "Cissa chinensis",
+   "fact": "note-4",
+   "kind": "note",
+   "round": "603",
+   "verdict": "doubt",
+   "line": "The map is filled from a book of 1850–83 and from a sentence of Wikipedia’s. For the sentence’s north-eastern India the five states the map has there beside Tripura are filled, and Thailand is filled whole, though the sentence names only its central part. Sumatra is not drawn, and of Borneo only what belongs to Malaysia. China is left plain: only its far south is named.",
+   "key_sha256": "b670d28e1affe9b40cc609ff62eecb05e0e9389126fc77032b4848a871cf0588",
+   "note": "The book's years, Thailand filled whole for \"central Thailand\", Sumatra left undrawn, Borneo shown only through Malaysia, and China left plain for \"only occurs in […]\" all match the grounds. But \"the five states the map has there beside Tripura\" claims these are all of the map's areas in north-eastern India, and the grounds do not give the map's full set of names, so that cannot be checked.",
+   "rests_on": [
+    "range2",
+    "voice2",
+    "wp:lead/p2/s1",
+    "wp:lead/p2/s1",
+    "wp:lead/p2/s1",
+    "wp:lead/p2/s1",
+    "wp:Taxonomy/p1/s4"
+   ]
+  },
+  {
+   "bird": "Cissa chinensis",
+   "fact": "note-4",
+   "kind": "note",
+   "round": "604",
+   "verdict": "true",
+   "line": "The map is filled from a book of 1850–83 and from a sentence of Wikipedia’s. For the sentence’s north-eastern India five states are filled (Assam, Meghalaya, Manipur, Mizoram and Nagaland), and not the whole of India. Thailand is filled whole, though the sentence names only its central part. Sumatra is not drawn, and of Borneo only what belongs to Malaysia. China is left plain: only its far south is named.",
+   "key_sha256": "4c25137c15b6defc74af58387284ff64264c4fe38636cfe081e46a91b8ee770a",
+   "note": "The map's own list (Lives: Nepal, Tripura, Assam, Meghalaya, Manipur, Mizoram, Nagaland, Thailand, Malaysia) bears out each claim: the five named states stand for the sentence's 'north eastern India', Thailand is filled whole against 'central Thailand', Sumatra is absent, Borneo is covered only through Malaysia, and China is left plain ('only occurs in […]'). Tripura is also filled, but from the book's 'hills of Tipperah', which the note rightly leaves out of the sentence's five; the book's years 1850–83 match the grounds.",
+   "rests_on": [
+    "range2",
+    "voice2",
+    "wp:lead/p2/s1",
+    "wp:lead/p2/s1",
+    "wp:lead/p2/s1",
+    "wp:lead/p2/s1",
+    "wp:Taxonomy/p1/s4"
+   ]
+  },
+  {
+   "bird": "Cissa chinensis",
+   "fact": "label-3",
+   "kind": "label",
+   "round": "606",
+   "verdict": "true",
+   "line": "A usual clutch",
+   "key_sha256": "e270f76a9df999bb3f52c41f992227e0d0f1d38a6f5ec243d8bb5b5b7c77c9f2",
+   "note": "The label \"A usual clutch\" stands over \"usually 4–6 eggs\", which rests on \"There are usually […].\" The label keeps the source's hedge \"usually\" and claims nothing more.",
+   "rests_on": [
+    "wp:lead/p4/s2"
+   ]
+  },
+  {
+   "bird": "Cissa chinensis",
+   "fact": "note-1",
+   "kind": "note",
+   "round": "611",
+   "verdict": "true",
+   "line": "A snake stands for “reptiles”.",
+   "key_sha256": "c2d55d12c47cb47ee7273d2c5749054e198df033cfd19ff7a5728c0f40e4bde5",
+   "note": "The picture under “reptiles” is a snake (“held against the word: stand-in”), and the sentence says the bird takes “small reptiles”. The line says only that the snake stands for reptiles, not that the bird eats snakes.",
+   "rests_on": [
+    "wp:lead/p3/s1",
+    "wp:lead/p3/s1",
+    "wp:lead/p3/s1"
+   ]
+  },
+  {
+   "bird": "Cissa chinensis",
+   "fact": "which",
+   "kind": "say",
+   "round": "621",
+   "verdict": "true",
+   "line": "Nepal and Tripura are filled whole for the book’s “Nepaul” and “Tipperah”. Assam is filled for Wikipedia’s sentence and not for the book, which only says that the bird is said to be found there. The Himalayas, Arakan, Tenasserim and Sylhet, which the book names too, are not drawn.",
+   "key_sha256": "afb421966c9759e277789dd26802bc373cacd4c7ff1b28df25933fae5f3b75d8",
+   "note": "The legend puts Nepal under “Nepaul” and Tripura under “the hills of Tipperah”, and Assam under Wikipedia’s “north eastern India”. The book does hedge Assam (“it is also said to be found in Assam”). The south-eastern Himalayas, Arakan and Tenasserim are listed as not drawn, and Sylhet stands in no filled area, though the line shortens “the south-eastern parts of the Himalayas” to “the Himalayas”.",
+   "rests_on": [
+    "range2",
+    "voice2"
+   ]
+  },
+  {
+   "bird": "Cissa chinensis",
+   "fact": "note-4",
+   "kind": "note",
+   "round": "621",
+   "verdict": "true",
+   "line": "The map is filled from a book of 1850–83 and from a sentence of Wikipedia’s. For the sentence’s north-eastern India five states are filled (Assam, Meghalaya, Manipur, Mizoram and Nagaland), and not the whole of India. Thailand is filled whole, though the sentence names only its central part. Sumatra is filled in the eight provinces that lie on the island. Of Borneo only what belongs to Malaysia is filled. China is left plain: only its far south is named.",
+   "key_sha256": "f35d2389c9aabae3d40dd2c80b86ad4f9ee429fcdce024e763b5811bfdcc0c21",
+   "note": "The legend matches each claim: five north-eastern states for “north eastern India”, Thailand whole for “central Thailand”, eight Sumatran provinces for “Sumatra”, and Malaysia for “Malaysia”. China is unfilled, as fits “the species only […]”.",
+   "rests_on": [
+    "range2",
+    "voice2",
+    "wp:lead/p2/s1",
+    "wp:lead/p2/s1",
+    "wp:lead/p2/s1",
+    "wp:lead/p2/s1",
+    "wp:lead/p2/s1",
+    "wp:Taxonomy/p1/s4"
+   ]
+  },
+  {
+   "bird": "Cissa chinensis",
+   "fact": "map-6",
+   "kind": "map",
+   "round": "621",
+   "verdict": "true",
+   "line": "On the map the areas “Aceh”, “Sumatera Utara”, “Sumatera Barat”, “Riau”, “Jambi”, “Sumatera Selatan”, “Bengkulu” and “Lampung” are filled and listed under “Lives”, for these words of Wikipedia’s: “Sumatra”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "08bafa350de18546dada0e31129ebd3a6349f628c1a3611d4b8a81392de34638",
+   "note": "The sentence names “Sumatra” as a place where the bird is found (“It is found … down into … Sumatra”), with no hedge and no cut-off population.",
+   "rests_on": [
+    "wp:lead/p2/s1"
+   ]
+  }
+ ]
+}

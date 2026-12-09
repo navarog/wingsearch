@@ -1,0 +1,13 @@
+{
+ "bird": "Mellisuga helenae",
+ "fills": [
+  {
+   "area": "CUB",
+   "kind": "lives",
+   "words": "Cuba",
+   "fact": "mapw1",
+   "source": "wikipedia"
+  }
+ ],
+ "not_drawn": []
+}

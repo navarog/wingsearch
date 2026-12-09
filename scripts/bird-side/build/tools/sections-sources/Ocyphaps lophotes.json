@@ -1,0 +1,26 @@
+{
+ "bird": "Ocyphaps lophotes",
+ "files": {
+  "sections/wikipedia/Crested_pigeon.html": {
+   "url": "https://en.wikipedia.org/wiki/Crested_pigeon",
+   "fetched": "2026-12-07T12:36:10Z",
+   "bytes": 167566,
+   "sha256": "1012a644c8f08e5e4cc73af4a1c393096f9c02d7f73c9227b9bb997ddd84254d",
+   "licence": "CC BY-SA 4.0"
+  },
+  "sections/wikidata/Q167857.json": {
+   "url": "https://www.wikidata.org/wiki/Special:EntityData/Q167857.json",
+   "fetched": "2026-12-05T03:01:31Z",
+   "bytes": 127097,
+   "sha256": "955659a633ad0948ca89b0e249e138293174727b9710cb4466ceac82401545ce",
+   "licence": "CC0 1.0"
+  },
+  "sections/wikidata/Q167857.html": {
+   "url": "https://www.wikidata.org/wiki/Q167857",
+   "fetched": "2026-12-07T12:36:36Z",
+   "bytes": 465572,
+   "sha256": "a9b823b9cbdb8a05baf8296d9efd7aad174f8079af57cc4c183f7bd745dcad5b",
+   "licence": "CC0 1.0"
+  }
+ }
+}

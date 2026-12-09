@@ -1,0 +1,29 @@
+{
+ "bird": "Biziura lobata",
+ "fills": [
+  {
+   "area": "su-AUS",
+   "kind": "lives",
+   "words": "widely and very generally distributed over the whole of the southern countries of Australia",
+   "fact": "map1"
+  },
+  {
+   "area": "AU-TAS",
+   "kind": "lives",
+   "words": "including Tasmania",
+   "fact": "map2"
+  }
+ ],
+ "not_drawn": [
+  {
+   "words": "the smaller islands in Bass’s Straits",
+   "why": "islands named only by the strait they lie in; no area of the map’s set has that name",
+   "fact": "nd1"
+  },
+  {
+   "words": "the extreme western, southern and eastern portions of the continent",
+   "why": "portions of the continent told only by a direction; no area of the map’s set has such a name",
+   "fact": "nd2"
+  }
+ ]
+}

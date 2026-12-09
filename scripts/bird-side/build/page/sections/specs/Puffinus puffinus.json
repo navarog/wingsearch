@@ -1,0 +1,951 @@
+{
+ "bird": "Puffinus puffinus",
+ "slug": "manx-shearwater",
+ "name": "Manx Shearwater",
+ "sources": {
+  "wikipedia": "Manx_shearwater",
+  "wikidata": "Q208405"
+ },
+ "why": [
+  "The lead is the yearly journey: the article is at its best on the flight to the South Atlantic, on what a long life of such flights adds up to, and on the young bird that sets out alone. The one figure there is the length of the journey south.",
+  "The 1899 book gives measures in inches, an egg, a call written out and the local names of the islands; each stands as the book’s. The map is the book’s for four lands and Wikipedia’s for the rest, with the winter lands marked; its line is long because the page names many small islands that no map of this set can show."
+ ],
+ "hero": {
+  "figure": "saunders1899-leaf1109",
+  "alt": "An old black-and-white engraving of a seabird standing on a low rocky shore, seen from the side and facing left, with the sea behind it. The bird is dark above and white below, with a slender bill hooked at the tip and webbed feet, and a few small birds fly in the distance.",
+  "credit": "From Saunders, 1899, p. 741, in the upper part of the page. No maker’s name was read on the picture."
+ },
+ "parts": [
+  {
+   "part": "lead",
+   "title": "The long way south",
+   "tiles": [
+    {
+     "line": {
+      "id": "lead1",
+      "say": "This seabird nests in the north Atlantic and spends the winter in the South Atlantic.",
+      "on": [
+       "wp:Distribution_and_habitat/p1/s3",
+       "wp:Distribution_and_habitat/p3/s1"
+      ]
+     },
+     "big": true
+    },
+    {
+     "figs": [
+      {
+       "kicker": "How long the trip south can be",
+       "stat": {
+        "id": "trip",
+        "fig": "10,000",
+        "unit": "km",
+        "as": "over 10,000 km",
+        "on": [
+         "wp:Distribution_and_habitat/p3/s4"
+        ],
+        "q": "over"
+       }
+      }
+     ]
+    },
+    {
+     "line": {
+      "id": "lead2",
+      "say": "A bird that lives to 50 has probably flown more than a million kilometres on its migrations alone.",
+      "on": [
+       "wp:Distribution_and_habitat/p3/s4"
+      ]
+     },
+     "more": {
+      "id": "lead2b",
+      "say": "One bird was ringed in 1957, at about 5 years of age. In April 2002 it still bred on Bardsey, an island off Wales. By the estimate of an ornithologist, Chris Mead, its 50 years of life had taken it more than 8 million km.",
+      "on": [
+       "wp:Distribution_and_habitat/p3/s6"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "lead3",
+      "say": "No parent goes with a young bird on its first migration. Just a few days out of the nest, it can already cover up to 2,000 km.",
+      "on": [
+       "wp:Distribution_and_habitat/p3/s2",
+       "wp:Distribution_and_habitat/p3/s3"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "size",
+   "title": "Size and look",
+   "tiles": [
+    {
+     "figs": [
+      {
+       "kicker": "How long",
+       "stat": {
+        "id": "len",
+        "fig": "30–38",
+        "unit": "cm",
+        "as": "30–38 cm",
+        "on": [
+         "wp:Description/p1/s1"
+        ]
+       }
+      },
+      {
+       "kicker": "Wings spread",
+       "stat": {
+        "id": "span",
+        "fig": "76–89",
+        "unit": "cm",
+        "as": "76–89 cm",
+        "on": [
+         "wp:Description/p1/s1"
+        ]
+       }
+      },
+      {
+       "kicker": "How heavy",
+       "stat": {
+        "id": "weight",
+        "fig": "350–575",
+        "unit": "g",
+        "as": "350–575 g",
+        "on": [
+         "wp:Description/p1/s1"
+        ]
+       }
+      }
+     ]
+    },
+    {
+     "ruler": {
+      "rows": [
+       {
+        "of": "len",
+        "label": "Its length"
+       },
+       {
+        "label": "Its total length in an 1899 book",
+        "other": true,
+        "stat": {
+         "id": "len-book",
+         "number": "number1"
+        }
+       },
+       {
+        "of": "span",
+        "label": "Its wings, spread",
+        "kind": "span"
+       },
+       {
+        "label": "The wing in an 1899 book",
+        "other": true,
+        "stat": {
+         "id": "wing-book",
+         "number": "number2"
+        }
+       }
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "look1",
+      "say": "Seen flying, it is shaped like a cross, because its wings stand out at right angles to its body. It is black above and white below. Low over the sea it shows first one side and then the other, and so seems to change from black to white.",
+      "on": [
+       "wp:Description/p1/s3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "look2",
+      "say": "On stiff wings it dips from side to side, beating them seldom, and its wingtips nearly touch the water. That is the “shearing” flight typical of its genus. An 1899 book calls the flight rapid and skimming.",
+      "on": [
+       "wp:Description/p1/s2",
+       "habits1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "habitat",
+   "tiles": [
+    {
+     "line": {
+      "id": "hab1",
+      "say": "It is wholly a bird of the sea, and typically flies within 10 m of the surface. An 1899 book adds that, contrary to a popular idea, it often settles on the sea.",
+      "on": [
+       "wp:Distribution_and_habitat/p1/s1",
+       "habits1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "hab2",
+      "say": "Small islands are where it nests, underground in burrows, and it goes to them only by night.",
+      "on": [
+       "wp:Distribution_and_habitat/p1/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "hab3",
+      "say": "On land it moves badly, and so large gulls can attack it, great black-backed gulls among them, and the great skua too. Peregrine falcons and golden eagles are also on record as killing grown birds.",
+      "on": [
+       "wp:Predators_and_parasites/p1/s1",
+       "wp:Predators_and_parasites/p1/s2"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "food",
+   "tiles": [
+    {
+     "line": {
+      "id": "food1",
+      "say": "Its food is small fish, such as sand eels, sprats and herrings, along with crustaceans, cephalopods and offal from the surface. An 1899 book lists surface-fish, offal and small cuttle-fish, and says that the oil the bird vomits is green but leaves a yellow stain.",
+      "on": [
+       "wp:Food_and_feeding/p1/s1",
+       "food2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "food2",
+      "say": "It snatches food from the surface, or dives and chases it. It hunts by itself or in a small flock. An 1899 book says it dives freely and stays under water for about 20 seconds.",
+      "on": [
+       "wp:Food_and_feeding/p1/s2",
+       "habits1"
+      ]
+     }
+    },
+    {
+     "figs": [
+      {
+       "kicker": "How far from the colony its feeding grounds can be",
+       "stat": {
+        "id": "feed",
+        "fig": "1,500",
+        "unit": "km",
+        "as": "up to 1,500 km",
+        "on": [
+         "wp:Distribution_and_habitat/p2/s1"
+        ],
+        "q": "up to"
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "part": "nesting",
+   "tiles": [
+    {
+     "figs": [
+      {
+       "kicker": "Eggs in a clutch",
+       "stat": {
+        "id": "clutch",
+        "fig": "1",
+        "unit": "egg",
+        "as": "single white egg",
+        "on": [
+         "wp:Breeding/p2/s1"
+        ]
+       }
+      },
+      {
+       "kicker": "How long the egg is, on average",
+       "stat": {
+        "id": "egg-len",
+        "fig": "61",
+        "unit": "mm",
+        "as": "61 mm",
+        "on": [
+         "wp:Breeding/p2/s1"
+        ]
+       },
+       "also": {
+        "label": "An 1899 book’s measurements:",
+        "stat": {
+         "id": "egg-book",
+         "word": "nest2",
+         "from": "2·4 by 1·65 in.",
+         "to": "2·4 by 1·65 in."
+        }
+       }
+      },
+      {
+       "kicker": "How heavy the egg is",
+       "stat": {
+        "id": "egg-wt",
+        "fig": "57",
+        "unit": "g",
+        "as": "57 g",
+        "on": [
+         "wp:Breeding/p2/s1"
+        ]
+       }
+      }
+     ]
+    },
+    {
+     "line": {
+      "id": "nest1",
+      "say": "Its nest is a burrow. A European rabbit has often dug it earlier, though a shearwater can dig a hole for itself. An 1899 book finds the egg on a slight nest of dry grass at the burrow’s end.",
+      "on": [
+       "wp:Breeding/p1/s3",
+       "nest2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "eggs1",
+      "say": "The one egg is white, and 7% of its weight is shell. An 1899 book calls it smooth, with little of the musky smell that is so strong in a Fulmar’s egg.",
+      "on": [
+       "wp:Breeding/p2/s1",
+       "nest2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nest2",
+      "say": "The birds are back at their colonies from March onwards. Often the females then go away once more, for two to three weeks, before the egg is laid in early May.",
+      "on": [
+       "wp:Breeding/p1/s1"
+      ]
+     },
+     "more": {
+      "id": "nest2b",
+      "say": "A male comes back to the colony where he hatched. Up to half of the females may move to another.",
+      "on": [
+       "wp:Breeding/p1/s2"
+      ]
+     }
+    },
+    {
+     "card": {
+      "id": "card-nest",
+      "card": "nest"
+     },
+     "label": "On the game card, the nest is:"
+    }
+   ]
+  },
+  {
+   "part": "behaviour",
+   "title": "Behaviour and voice",
+   "tiles": [
+    {
+     "line": {
+      "id": "beh1",
+      "say": "At sea it is mainly silent. At night its breeding colonies are loud with harsh cackling calls. An 1899 book writes the note as cuck-cuck-ōō, generally repeated three times.",
+      "on": [
+       "wp:Voice/p1/s1",
+       "wp:Behaviour/p2/s2",
+       "voice2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "beh2",
+      "say": "Both before they visit their chicks and afterwards, the shearwaters of Skomer Island sit on the water beside their colony, often more than 10,000 of them together. This is called “rafting”.",
+      "on": [
+       "wp:Rafting/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "beh3",
+      "say": "Carried hundreds of kilometres away and set free, even inland, it is able to fly straight back to its burrow.",
+      "on": [
+       "wp:Distribution_and_habitat/p4/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "beh4",
+      "say": "A female can recognise the voice of her mate, but not that of her young. She has no need to: a chick in her burrow is likely to be her own.",
+      "on": [
+       "wp:Voice/p3/s1",
+       "wp:Voice/p3/s2"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "range",
+   "map": {
+    "fills": [
+     {
+      "area": "su-WLS",
+      "kind": "breeds",
+      "word": {
+       "id": "map1",
+       "word": "nest1",
+       "from": "it nests on the coast of Wales",
+       "to": "it nests on the coast of Wales"
+      }
+     },
+     {
+      "area": "FRO",
+      "kind": "breeds",
+      "word": {
+       "id": "map2",
+       "word": "range2",
+       "from": "breeds in considerable numbers in the Færoes",
+       "to": "breeds in considerable numbers in the Færoes"
+      }
+     },
+     {
+      "area": "su-NOR",
+      "kind": "lives",
+      "word": {
+       "id": "map3",
+       "word": "range2",
+       "from": "is met with on the coast of Norway",
+       "to": "is met with on the coast of Norway"
+      }
+     },
+     {
+      "area": "ISL",
+      "kind": "lives",
+      "word": {
+       "id": "map4",
+       "word": "range2",
+       "from": "plentiful in the south-west of Iceland",
+       "to": "plentiful in the south-west of Iceland"
+      }
+     }
+    ],
+    "not_drawn": [
+     {
+      "word": {
+       "id": "nd1",
+       "word": "nest1",
+       "from": "perhaps also on Lundy",
+       "to": "in the Scilly group, off Cornwall"
+      },
+      "why": "no area of the map’s set has the name of Lundy or of the Scilly group, and of Lundy the book says only “perhaps”"
+     },
+     {
+      "word": {
+       "id": "nd2",
+       "word": "food1",
+       "from": "several in the Orkneys and Shetlands",
+       "to": "several in the Orkneys and Shetlands"
+      },
+      "why": "no area of the map’s set has these names"
+     },
+     {
+      "word": {
+       "id": "nd3",
+       "word": "food1",
+       "from": "On the east side of the mainland of Great Britain",
+       "to": "no nesting-places are known"
+      },
+      "why": "one side of an island, told by a direction; no area of the map’s set is named Great Britain, and the book knows no nesting-place there"
+     },
+     {
+      "word": {
+       "id": "nd4",
+       "word": "range2",
+       "from": "throughout the North Sea",
+       "to": "throughout the North Sea"
+      },
+      "why": "a sea, not a land"
+     },
+     {
+      "word": {
+       "id": "nd5",
+       "word": "range2",
+       "from": "has occurred in South Greenland",
+       "to": "has occurred in South Greenland"
+      },
+      "why": "the book says only that the bird “has occurred” there, which is how it tells of a straggler"
+     }
+    ]
+   },
+   "which": {
+    "id": "which",
+    "say": "Wales, Iceland and the main part of Norway are filled whole, though the book speaks of the coast of Wales, the south-west of Iceland and the coast of Norway. Lundy, the Scilly group, the Orkneys and Shetlands, the east side of Great Britain, the North Sea and South Greenland, which the book names too, are not drawn. The Azores, Madeira and the Canaries, from which the book only records the bird, are filled for a sentence of Wikipedia’s.",
+    "on": [
+     "nest1",
+     "food1",
+     "range2"
+    ]
+   },
+   "map_wikipedia": [
+    {
+     "area": "IRL",
+     "kind": "breeds",
+     "rule": "named",
+     "word": {
+      "id": "mapw1",
+      "wpw": "wp:Distribution_and_habitat/p1/s3",
+      "from": "Ireland"
+     }
+    },
+    {
+     "area": [
+      "su-FXX",
+      "IMN",
+      "GGY",
+      "JEY",
+      "su-PAZ",
+      "su-ESC",
+      "su-PMD"
+     ],
+     "kind": "breeds",
+     "rule": "named",
+     "word": {
+      "id": "mapw2",
+      "wpw": "wp:Distribution_and_habitat/p1/s3",
+      "from": "France",
+      "to": "Madeira"
+     }
+    },
+    {
+     "area": [
+      "su-SCT",
+      "su-NIR"
+     ],
+     "kind": "breeds",
+     "rule": "part",
+     "word": {
+      "id": "mapw3",
+      "wpw": "wp:Distribution_and_habitat/p1/s4",
+      "from": "Scotland",
+      "to": "Northern Ireland"
+     }
+    }
+   ],
+   "map_note": {
+    "text": "Filled from a book of 1899 and, where the legend says “Wikipedia”, from the article. The United Kingdom is filled in its parts only (Scotland, Wales and Northern Ireland, off which the chief colonies lie); England is left plain. France and Norway are drawn as their main parts, the Channel Islands as Guernsey and Jersey. Iceland and Norway are marked “Lives”: the book does not say that the bird nests there, though the first line below has colonies in Iceland. Brazil, Argentina and South Africa are left plain: the birds winter off these lands, not in them. Not filled: the young, small colonies of North America’s northeast, between Massachusetts and Newfoundland and Labrador, and South Greenland, where the book says the bird has occurred. The book’s east side of Great Britain and its North Sea are not drawn as places of their own. The small islands and places this page names (Skomer, Skokholm, Rùm, Bardsey, Copeland, the Calf of Man, Lundy, the Scilly group, the Orkneys and Shetlands, Trollaval, Trøllanes and Trøllhøvdi) have no area of their own on the map.",
+    "of": [
+     "map1",
+     "map2",
+     "map3",
+     "map4",
+     "mapw1",
+     "mapw2",
+     "mapw3",
+     "nd1",
+     "nd2",
+     "nd3",
+     "nd4",
+     "nd5",
+     "lead2b",
+     "beh2",
+     "rng1",
+     "rng2",
+     "rng3",
+     "rng4",
+     "con2",
+     "ff1",
+     "ff3",
+     "nam2",
+     "nam3"
+    ]
+   },
+   "tiles": [
+    {
+     "line": {
+      "id": "rng1",
+      "say": "It has nesting colonies in Iceland and the Faroe Islands, in Ireland, the United Kingdom and the Isle of Man, in France and the Channel Islands, and on Madeira, the Azores and the Canary Islands, all of them in the north Atlantic.",
+      "on": [
+       "wp:Distribution_and_habitat/p1/s3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "rng2",
+      "say": "The colonies that matter most lie off Wales, Northern Ireland and Scotland, on islands that hold more than 300,000 pairs together. Of all the birds of Britain and Ireland, three in four nest on only three islands: Rùm, Skokholm and Skomer.",
+      "on": [
+       "wp:Distribution_and_habitat/p1/s4",
+       "wp:Distribution_and_habitat/p1/s5"
+      ]
+     },
+     "more": {
+      "id": "rng2b",
+      "say": "About 7,000 to 9,000 pairs breed in Iceland and at least 15,000 on the Faroes. No other population has more than a few hundred pairs.",
+      "on": [
+       "wp:Distribution_and_habitat/p1/s6",
+       "wp:Distribution_and_habitat/p1/s7"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "rng3",
+      "say": "In winter most of them are off Brazil and Argentina. Smaller numbers winter off the southwest of South Africa.",
+      "on": [
+       "wp:Distribution_and_habitat/p3/s1"
+      ]
+     },
+     "more": {
+      "id": "rng4",
+      "say": "It has recently spread to North America’s northeast as well, between Massachusetts and Newfoundland and Labrador. Breeding was first recorded there in 1973, and the populations are still small.",
+      "on": [
+       "wp:Distribution_and_habitat/p1/s8"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "conservation",
+   "tiles": [
+    {
+     "status": {
+      "id": "status",
+      "wd": "P141"
+     }
+    },
+    {
+     "line": {
+      "id": "con1",
+      "say": "Its numbers now seem to be going down, but not so fast or so far that the bird would count as vulnerable.",
+      "on": [
+       "wp:Status/p1/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "con2",
+      "say": "Cats and rats are a grave problem wherever they are found. In the late 1700s, rats that came off a wrecked ship destroyed the Calf of Man’s big colony. Once an island is cleared of cats and rats, the birds’ numbers can recover.",
+      "on": [
+       "wp:Predators_and_parasites/p2/s1",
+       "wp:Status/p2/s6"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "con3",
+      "say": "Artificial light is a danger to young birds that have only just flown from the nest: it can bring them down in built-up places.",
+      "on": [
+       "wp:Status/p2/s3"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "fun",
+   "facts": [
+    {
+     "head": {
+      "id": "ff1",
+      "say": "On Copeland Island in Northern Ireland a breeding shearwater, ringed as a grown bird in July 1953, was trapped again in July 2003. It was then at least 55 years of age, and in 2003/04 it was the oldest wild bird known to be living anywhere in the world.",
+      "on": [
+       "wp:Behaviour/p1/s2"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff2",
+      "say": "There are records of red deer killing young shearwaters and eating them, on at least three islands. People think the deer do it because they need more calcium.",
+      "on": [
+       "wp:Predators_and_parasites/p2/s3",
+       "wp:Predators_and_parasites/p2/s4"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff3",
+      "say": "Three breeding colonies are linked with trolls: Trollaval, on the island of Rùm, and, in the Faroes, Trøllhøvdi and Trøllanes. The night-time din of the birds is believed to be the reason.",
+      "on": [
+       "wp:In_culture/p2/s2"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "names",
+   "tiles": [
+    {
+     "line": {
+      "id": "nam1",
+      "say": "In the 1600s these birds were called Manks puffins. “Puffin” was then a word for the cured carcass of a fat nestling shearwater, once a delicacy.",
+      "on": [
+       "wp:lead/p1/s2",
+       "wp:lead/p1/s3",
+       "wp:Taxonomy/p3/s2"
+      ]
+     },
+     "more": {
+      "id": "nam1b",
+      "say": "Only much later did the name pass to the Atlantic puffin, possibly because the two nest in similar ways.",
+      "on": [
+       "wp:lead/p1/s4"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam2",
+      "say": "Its present English name is first on record in 1835. The Calf of Man, where the species nested, gave it the name. An 1899 book says the bird owes its name to Ray, who called it the “Puffin of the Isle of Man”.",
+      "on": [
+       "wp:Taxonomy/p3/s4",
+       "voice1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam3",
+      "say": "The 1899 book also gives local names: “Lyrie” in the Orkneys and Shetlands, “Cuckle” on Lundy, and “Skidden” and “Crew” in the Scilly group. Its scientific name for the bird is Puffinus anglórum.",
+      "on": [
+       "food1",
+       "nest1",
+       "H:s"
+      ]
+     }
+    }
+   ]
+  }
+ ],
+ "candidates": [
+  {
+   "say": "By night the rafts drift in towards the island and by morning they are further out, so that in daylight a ring of empty water lies round it; it might be a way to wait for dusk in less danger from hunters.",
+   "on": [
+    "wp:Rafting/p1/s2",
+    "wp:Rafting/p1/s3"
+   ],
+   "why": "the page stands at 60 statements; the line on rafting keeps the main thing"
+  },
+  {
+   "say": "Parents with a chick on Ireland’s west coast have been seen to go as far as the Mid-Atlantic Ridge for food.",
+   "on": [
+    "wp:Distribution_and_habitat/p2/s2"
+   ],
+   "why": "a ridge under the sea would need explaining; the figure of 1,500 km says how far they go"
+  },
+  {
+   "say": "A burrow may serve again in a later year, and a fitting hole beneath rocks may do for a nest too.",
+   "on": [
+    "wp:Breeding/p1/s4",
+    "wp:Breeding/p1/s5"
+   ],
+   "why": "Nesting has four tiles already"
+  },
+  {
+   "say": "The male’s calls have clear, ringing tones that the harsher female lacks; a pair calling together shows it.",
+   "on": [
+    "wp:Voice/p1/s4"
+   ],
+   "why": "the page stands at 60 statements; the 1899 book’s written call stands for the voice"
+  },
+  {
+   "say": "On moonlit nights the birds call less.",
+   "on": [
+    "wp:Voice/p1/s2"
+   ],
+   "why": "the page stands at 60 statements"
+  },
+  {
+   "say": "Its shrieks are said to have won it the nickname “Devil Bird” in several languages.",
+   "on": [
+    "wp:Voice/p2/s2"
+   ],
+   "why": "the article gives it as an anecdote in another writer’s words; the troll names among the fun facts tell the same story"
+  },
+  {
+   "say": "Its eye is built a little for seeing at night, but the gain is small; the birds probably find their nests by smell and hearing as well.",
+   "on": [
+    "wp:Vision/p2/s1",
+    "wp:Vision/p2/s7"
+   ],
+   "why": "the article’s account of the eye is too hard for a child of ten, and this line is thin without it"
+  },
+  {
+   "say": "Seabirds with tube noses can smell food from tens of kilometres off.",
+   "on": [
+    "wp:Food_and_feeding/p2/s1"
+   ],
+   "why": "said of the whole group of seabirds, not of this species by itself"
+  },
+  {
+   "say": "On Rùm deer kill 4% of the chicks, and sheep have had a part in it too.",
+   "on": [
+    "wp:Predators_and_parasites/p2/s3"
+   ],
+   "why": "the fun fact keeps to the deer and the reason; three island names would lengthen the line under the map"
+  },
+  {
+   "say": "People have eaten the fat, oily chicks since before history was written; in the Faroes some 1000 to 5000 are still taken by law each year, and Man’s Calf may once have given 10,000 birds a year.",
+   "on": [
+    "wp:In_culture/p1/s1",
+    "wp:In_culture/p1/s2",
+    "wp:Status/p2/s5"
+   ],
+   "why": "about people eating the bird; Its names tells what “puffin” first meant, and the page is full"
+  },
+  {
+   "say": "An 1899 book: in the Orkneys and Shetlands the islanders prized the bird as food, and were secretive about it.",
+   "on": [
+    "food1"
+   ],
+   "why": "the same story as the line above; the book’s local name from these islands is shown"
+  },
+  {
+   "say": "Europe has an estimated 350,000 to 390,000 breeding pairs, which is 95% of all there are.",
+   "on": [
+    "wp:Status/p1/s1"
+   ],
+   "why": "it would name Europe as a land of the bird, and the map could not fill a continent with sense; the pairs of the chief colonies stand under Range"
+  },
+  {
+   "say": "In the north the numbers hold and the range grows; on the Macaronesian islands people’s doings harm the birds, lights among them.",
+   "on": [
+    "wp:Status/p2/s1",
+    "wp:Status/p2/s2"
+   ],
+   "why": "“Macaronesian” would need explaining; the line on artificial light stands"
+  },
+  {
+   "say": "Sightings in the Pacific’s northeast are growing, and nesting is suspected in Alaska and British Columbia.",
+   "on": [
+    "wp:Distribution_and_habitat/p1/s9"
+   ],
+   "why": "a suspicion only; it would name two more lands that the map leaves plain"
+  },
+  {
+   "say": "A Danish zoologist, Brünnich, described it in 1764 under the name Procellaria puffinus.",
+   "on": [
+    "wp:Taxonomy/p3/s1"
+   ],
+   "why": "Its names has three tiles on the English names, which a child can follow"
+  },
+  {
+   "say": "The word “puffin” is known from 1337 at the latest; from 1678 on it slowly passed to the other seabird.",
+   "on": [
+    "wp:Taxonomy/p3/s3"
+   ],
+   "why": "Its names tells the story without the two years"
+  },
+  {
+   "say": "Several shearwaters that were once counted as forms of this one are species of their own today, and a form of its own has been proposed for the Canary Islands.",
+   "on": [
+    "wp:Taxonomy/p1/s3",
+    "wp:Taxonomy/p1/s4"
+   ],
+   "why": "needs “subspecies” explained; not for a child of ten"
+  },
+  {
+   "say": "It often carries feather lice, fleas, ticks and mites; a virus disease called puffinosis can kill up to 70% of the birds that catch it.",
+   "on": [
+    "wp:Predators_and_parasites/p3/s1",
+    "wp:Predators_and_parasites/p3/s6",
+    "wp:Predators_and_parasites/p3/s7"
+   ],
+   "why": "a long list of parasites; not what a child comes for"
+  },
+  {
+   "say": "An 1899 book: it is usually a bird of night or twilight, yet big flocks may be seen by day too.",
+   "on": [
+    "habits2"
+   ],
+   "why": "agrees with the article’s night visits; the page stands at 60 statements"
+  },
+  {
+   "say": "It likes company, and many can be watched from a boat or a headland, above all when they migrate in autumn.",
+   "on": [
+    "wp:Behaviour/p2/s1"
+   ],
+   "why": "the page stands at 60 statements; rafting shows the flocks"
+  },
+  {
+   "say": "Whales and their kin at their feeding can draw it in; boats it seldom follows.",
+   "on": [
+    "wp:Food_and_feeding/p1/s3"
+   ],
+   "why": "the article’s word is “cetaceans”, which the page cannot explain from its sources"
+  },
+  {
+   "say": "On average the egg is 42 mm across.",
+   "on": [
+    "wp:Breeding/p2/s1"
+   ],
+   "why": "the figure shows the egg’s length; the 1899 book’s two measures in inches stand under it"
+  },
+  {
+   "say": "Wikidata gives a wingspan of 82 centimetres and an adult weight of 521 grams, each with a reference of its own.",
+   "on": [
+    "wd:P2050",
+    "wd:P2067"
+   ],
+   "why": "both lie inside the article’s spans, which stand on the face"
+  },
+  {
+   "say": "An 1899 book: until a comparatively recent date the Calf of Man had the bird in abundance.",
+   "on": [
+    "voice1"
+   ],
+   "why": "the article dates the end of that colony to the late 1700s; told in the doubts"
+  },
+  {
+   "say": "From July to March its breeding colonies lie deserted.",
+   "on": [
+    "wp:Distribution_and_habitat/p3/s1"
+   ],
+   "why": "it stood in the lead and was taken out: the page’s own lines sit badly with it (an egg laid in early May, a breeding bird trapped on its island in July); told in the doubts"
+  }
+ ],
+ "not_found": [],
+ "doubts": [
+  "The length: Wikipedia gives 30–38 cm, the 1899 book a total length of 15 inches, which is 38.1 cm and stands at the top of that span. Both are on the ruler, each named for its source.",
+  "The article’s sentence gives the 30–38 cm without the word “long”; the page reads it as the length, as the inches beside it and the wingspan after it suggest.",
+  "The wing: the 1899 book’s “wing 9·5 in.” (24.1 cm) is the measure of one wing as old books take it; the book does not say how it was taken, so the row is named only “The wing in an 1899 book”.",
+  "Wingspan and weight: Wikipedia’s spans stand alone. Wikidata’s 82 cm (its source is the British Trust for Ornithology’s BirdFacts) and 521 g (marked as an adult weight, from a paper on body sizes) lie inside them and are not shown; the card prints a wingspan of 77.",
+  "The egg: the article has 61 mm by 42 mm on average, the 1899 book 2·4 by 1·65 inches, which is about the same. The article’s length is the figure; the book’s words stand under it in inches, since the book’s measure of the egg is no number of the data.",
+  "The clutch: the article and the 1899 book both say a single white egg; the figure is Wikipedia’s, and the book’s same words are not shown a second time.",
+  "The voice: the 1899 book writes the note as cuck-cuck-ōō; the article describes croons, howls and screams and writes out no call. The page gives the article’s “cackling” and the book’s syllables side by side.",
+  "The Calf of Man: the article says rats destroyed the big colony there in the late 1700s, and yet lists the Isle of Man among the lands with colonies today; the 1899 book says the bird was abundant there until a comparatively recent date. The page tells the article’s story under Conservation and fills the Isle of Man for the article’s list.",
+  "The map, the United Kingdom: one sentence of the article names the United Kingdom, the next names Scotland, Wales and Northern Ireland for the chief colonies. By the ruling of 6 Dec 2026 the land is filled in those parts and not whole. Wales is the 1899 book’s fill; Scotland and Northern Ireland are Wikipedia’s (clause “part”: the colonies are on islands off them). England stays plain, though the book knew nesting places in the Scilly group, for which the map’s set has no area.",
+  "The map, main parts: France and Norway are drawn as their main parts by the ruling of 7 Dec 2026 on lands of Europe. The Azores and Madeira (Portugal) and the Canary Islands (Spain) are named by themselves in the article and are filled as areas of their own.",
+  "The map, Iceland and Norway: the 1899 book calls the bird plentiful in the south-west of Iceland and met with on the coast of Norway, and says of neither that it nests there; both are “Lives”. The article has colonies in Iceland, but a sentence may not paint over a book’s fill, so Iceland is not marked “Breeds”; the line under the map says so. Norway is named by the book alone; it is a neighbour of lands the article names, so it is filled.",
+  "The map, the Azores, Madeira and the Canaries: the 1899 book says only that the bird is recorded from them, which may mean a straggler; they are not filled for the book. They are filled as “Breeds” for the article’s sentence that lists them among the lands with colonies. The line under the legend says so.",
+  "The map, the winter lands: the article has the birds wintering off Brazil and Argentina and, in smaller numbers, off the southwest of South Africa. The three lands were first filled as “Winters” (Brazil and Argentina by the clause “named”, South Africa by the clause “part”); in round 601 the second reader doubted both places, since the sentence puts the birds off these lands and not in them. The fills were taken out, and the line under the map names the three lands as left plain.",
+  "The map, North America: the article has the bird newly breeding between Newfoundland and Labrador and Massachusetts, in small populations. Both are named as the ends of a stretch that would stand apart from every other fill, and the population is small and cut off from the rest, so neither is filled; the line under the map names them. British Columbia and Alaska, where nesting is only suspected, are not on the page.",
+  "The map has more areas from Wikipedia than the guide’s “about six”: the article lists ten lands with colonies in one sentence, and the ruling of 7 Dec 2026 says a land named alone as a place of the bird is filled.",
+  "The 1899 book’s chapter heading names a second bird under this one. Nothing of it is told, and the heading is cited only for the scientific name the book gives the Manx Shearwater.",
+  "Puffinus anglórum is written with the book’s accent, as the proved heading has it.",
+  "The 1899 book says the bird owes its “trivial name” to Ray; the page says “its name”, which may be read more widely than the book means.",
+  "Food: the build has no picture of a fish, a squid or offal, so Food has no pictures; the foods are said in a line.",
+  "The status: Wikidata’s Least Concern is of the Red List’s edition 2021.3; the article says the same and names no year. The article’s sentence before it, on the falling numbers, is not among those the generator finds; the page takes from it only the fall and that it is too small to count.",
+  "The lead: the yearly flight to the South Atlantic and the long life are taken as what the bird is known for; the night visits to the burrows and the cries stand under Habitat and Behaviour.",
+  "Not used from Wikidata: the range map image (no source, and a page reads nothing from a map of someone else’s).",
+  "Length: 60 statements and about 1,550 words on the face; the map with its legend, the line under the legend and the line under the map takes over 450 of them, because the sources name many lands and small islands.",
+  "The months of the empty colonies: the article has the colonies empty of birds between July and March. Two lines of this page sit badly with that: the egg is laid in early May, and the old bird of Copeland Island, a breeding bird, was trapped there in July. A second reader of the page doubted the article’s sentence. No source in hand says when the young leave, so the page does not correct it; the sentence was taken out of the lead and is not shown."
+ ],
+ "status_read": [
+  {
+   "on": "wp:Status/p1/s3",
+   "why": "the same status as Wikidata’s (Least Concern); the sentence names no year"
+  }
+ ]
+}

@@ -1,0 +1,1126 @@
+{
+ "schema": "bird-side/1",
+ "scientific": "Amandava amandava",
+ "common": "Red Avadavat",
+ "card": {
+  "id": 416,
+  "common": "Red Avadavat",
+  "set": "asia",
+  "points": 2.0,
+  "wingspan_cm": 13,
+  "egg_limit": 3.0,
+  "nest": "wild",
+  "habitats": [
+   "grassland",
+   "wetland"
+  ],
+  "food": {
+   "seed": 1
+  },
+  "food_or": false,
+  "food_alt": false,
+  "continents": [
+   "Asia"
+  ],
+  "fact_line": "In courtship display, male avadavats hold a feather or stem in their bill and slowly bow.",
+  "power": "Give 1 [card] from your hand to another player. If you do, draw 2 [card].",
+  "color": "brown",
+  "predator": false,
+  "from": "the site’s repository (github.com/navarog/wingsearch), src/assets/data/master.json at commit a9ccdc7 of its master branch (4 Dec 2026, 18:32 UTC)"
+ },
+ "names": [],
+ "headings": [
+  {
+   "id": "s",
+   "volume": "legge1880-2",
+   "leaf": 34,
+   "page": "662",
+   "lines": [
+    [
+     34,
+     21
+    ],
+    [
+     34,
+     22
+    ]
+   ],
+   "parts": [
+    {
+     "leaf": 34,
+     "page": "662",
+     "text_layer": "ESTRELDA AMANDAVA. (THE RED WAXBILL.)",
+     "text": "ESTRELDA AMANDAVA. (THE RED WAXBILL.)",
+     "differences": []
+    }
+   ],
+   "level": "species",
+   "speaks_of": "“The Red Waxbill”, Estrelda amandava: the card’s bird under an older genus name; the book sets its whole account as a note in small type under the pages of the Plain Brown Munia, because the birds it met near Colombo had, it holds, escaped from confinement",
+   "scan": "https://archive.org/details/historyofbirdsof02legg/page/n33/mode/1up",
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  }
+ ],
+ "items": [
+  {
+   "id": "nest1",
+   "kind": "quotation",
+   "volume": "legge1880-2",
+   "leaf": 35,
+   "page": "663",
+   "lines": [
+    [
+     35,
+     25
+    ],
+    [
+     35,
+     25
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 35,
+     "page": "663",
+     "text_layer": "After the breeding-season the male assumes the plumage of the female.",
+     "text": "After the breeding-season the male assumes the plumage of the female.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/historyofbirdsof02legg/page/n34/mode/1up",
+   "scans": [
+    "https://archive.org/details/historyofbirdsof02legg/page/n34/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "voice1",
+   "kind": "quotation",
+   "volume": "legge1880-2",
+   "leaf": 35,
+   "page": "663",
+   "lines": [
+    [
+     35,
+     40
+    ],
+    [
+     35,
+     42
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 35,
+     "page": "663",
+     "text_layer": "Distribution —In 1870, when I detected this little bird in the vicinity of Colombo, I was under the impression, as it had not been before noticed in Ceylon, that it owed its visit to the island to the agency of man—in short, that it had been liberated from ships calling at the port.",
+     "text": "Distribution.—In 1870, when I detected this little bird in the vicinity of Colombo, I was under the impression, as it had not been before noticed in Ceylon, that it owed its visit to the island to the agency of man—in short, that it had been liberated from ships calling at the port.",
+     "differences": [
+      {
+       "text_layer": "Distribution —In",
+       "scan": "Distribution.—In"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/historyofbirdsof02legg/page/n34/mode/1up",
+   "scans": [
+    "https://archive.org/details/historyofbirdsof02legg/page/n34/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "range5",
+   "kind": "quotation",
+   "volume": "legge1880-2",
+   "leaf": 35,
+   "page": "663",
+   "lines": [
+    [
+     35,
+     42
+    ],
+    [
+     35,
+     45
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 35,
+     "page": "663",
+     "text_layer": "I have since become aware that it wanders about a good deal in India, appearing suddenly in districts, remaining for some time, and then departing; and as it occurs in the south of the peninsula it is possible that it may have been driven down to Ceylon by the north-west wind which had been blowing before I first discovered it in January 1870.",
+     "text": "I have since become aware that it wanders about a good deal in India, appearing suddenly in districts, remaining for some time, and then departing; and as it occurs in the south of the peninsula it is possible that it may have been driven down to Ceylon by the north-west wind which had been blowing before I first discovered it in January 1870.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/historyofbirdsof02legg/page/n34/mode/1up",
+   "scans": [
+    "https://archive.org/details/historyofbirdsof02legg/page/n34/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "habitat5",
+   "kind": "quotation",
+   "volume": "legge1880-2",
+   "leaf": 36,
+   "page": "664",
+   "lines": [
+    [
+     36,
+     15
+    ],
+    [
+     36,
+     18
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 36,
+     "page": "664",
+     "text_layer": "The spot where I met with it was in the Guinea-grass field attached to my quarters on the Galle face; there were about a dozen birds in the flock, and they came daily to the field for about a fortnight; they appeared again the following month (February), and after staying a short time again disappeared.",
+     "text": "The spot where I met with it was in the Guinea-grass field attached to my quarters on the Galle face; there were about a dozen birds in the flock, and they came daily to the field for about a fortnight; they appeared again the following month (February), and after staying a short time again disappeared.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/historyofbirdsof02legg/page/n35/mode/1up",
+   "scans": [
+    "https://archive.org/details/historyofbirdsof02legg/page/n35/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "food2",
+   "kind": "quotation",
+   "volume": "legge1880-2",
+   "leaf": 36,
+   "page": "664",
+   "lines": [
+    [
+     36,
+     36
+    ],
+    [
+     36,
+     38
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 36,
+     "page": "664",
+     "text_layer": "Habits.—I noticed that the little flock of Amaduvads which frequented my field were constantly on the move, the restless little birds flying up and settling down continually; they clung actively to the stalks, and reached out their heads, plucking out the seeds of the grass with great avidity.",
+     "text": "Habits.—I noticed that the little flock of Amaduvads which frequented my field were constantly on the move, the restless little birds flying up and settling down continually; they clung actively to the stalks, and reached out their heads, plucking out the seeds of the grass with great avidity.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/historyofbirdsof02legg/page/n35/mode/1up",
+   "scans": [
+    "https://archive.org/details/historyofbirdsof02legg/page/n35/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "voice3",
+   "kind": "quotation",
+   "volume": "legge1880-2",
+   "leaf": 36,
+   "page": "664",
+   "lines": [
+    [
+     36,
+     38
+    ],
+    [
+     36,
+     39
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 36,
+     "page": "664",
+     "text_layer": "In June the male bird uttered a low sweet little song when perched on the top of a grass-stalk, which scarcely bent its head beneath the tiny weight.",
+     "text": "In June the male bird uttered a low sweet little song when perched on the top of a grass-stalk, which scarcely bent its head beneath the tiny weight.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/historyofbirdsof02legg/page/n35/mode/1up",
+   "scans": [
+    "https://archive.org/details/historyofbirdsof02legg/page/n35/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "range13",
+   "kind": "quotation",
+   "volume": "legge1880-2",
+   "leaf": 36,
+   "page": "664",
+   "lines": [
+    [
+     36,
+     39
+    ],
+    [
+     36,
+     40
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 36,
+     "page": "664",
+     "text_layer": "They are caught in great numbers in Bengal, and sent abroad to Europe and various parts in the Hast.",
+     "text": "They are caught in great numbers in Bengal, and sent abroad to Europe and various parts in the East.",
+     "differences": [
+      {
+       "text_layer": "the Hast.",
+       "scan": "the East."
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/historyofbirdsof02legg/page/n35/mode/1up",
+   "scans": [
+    "https://archive.org/details/historyofbirdsof02legg/page/n35/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "habitat7",
+   "kind": "quotation",
+   "volume": "legge1880-2",
+   "leaf": 36,
+   "page": "664",
+   "lines": [
+    [
+     36,
+     42
+    ],
+    [
+     36,
+     43
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 36,
+     "page": "664",
+     "text_layer": "In India it is said to affect bushy ground, gardens, and sugar-cane fields, as well as grass; and the male, according to Jerdon, fights with much spirit, being kept for that purpose by the natives.",
+     "text": "In India it is said to affect bushy ground, gardens, and sugar-cane fields, as well as grass; and the male, according to Jerdon, fights with much spirit, being kept for that purpose by the natives.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/historyofbirdsof02legg/page/n35/mode/1up",
+   "scans": [
+    "https://archive.org/details/historyofbirdsof02legg/page/n35/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "nest4",
+   "kind": "quotation",
+   "volume": "legge1880-2",
+   "leaf": 36,
+   "page": "664",
+   "lines": [
+    [
+     36,
+     44
+    ],
+    [
+     36,
+     45
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 36,
+     "page": "664",
+     "text_layer": "Nidification.—This little bird has two broods in the year, and breeds in the plains from November till February and from June till August; but in the Nilghiris, writes Mr. Hume, the breeding-season lasts from May till December.",
+     "text": "Nidification.—This little bird has two broods in the year, and breeds in the plains from November till February and from June till August; but in the Nilghiris, writes Mr. Hume, the breeding-season lasts from May till December.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/historyofbirdsof02legg/page/n35/mode/1up",
+   "scans": [
+    "https://archive.org/details/historyofbirdsof02legg/page/n35/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "food3",
+   "kind": "quotation",
+   "volume": "legge1880-2",
+   "leaf": 36,
+   "page": "664",
+   "lines": [
+    [
+     36,
+     45
+    ],
+    [
+     36,
+     47
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 36,
+     "page": "664",
+     "text_layer": "The nest is described as an oblate spheroid mass, loosely but not untidily built of fine grass, and lined with fine seed-down; the entrance circular and at one side.",
+     "text": "The nest is described as an oblate spheroid mass, loosely but not untidily built of fine grass, and lined with fine seed-down; the entrance circular and at one side.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/historyofbirdsof02legg/page/n35/mode/1up",
+   "scans": [
+    "https://archive.org/details/historyofbirdsof02legg/page/n35/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "nest5",
+   "kind": "quotation",
+   "volume": "legge1880-2",
+   "leaf": 36,
+   "page": "664",
+   "lines": [
+    [
+     36,
+     47
+    ],
+    [
+     36,
+     48
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 36,
+     "page": "664",
+     "text_layer": "Miss Cockburn observes that they are fond of placing their nests at the roots of bushes.",
+     "text": "Miss Cockburn observes that they are fond of placing their nests at the roots of bushes.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/historyofbirdsof02legg/page/n35/mode/1up",
+   "scans": [
+    "https://archive.org/details/historyofbirdsof02legg/page/n35/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "size7",
+   "kind": "quotation",
+   "volume": "legge1880-2",
+   "leaf": 36,
+   "page": "664",
+   "lines": [
+    [
+     36,
+     48
+    ],
+    [
+     36,
+     49
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 36,
+     "page": "664",
+     "text_layer": "The eggs are pointed ovals in shape, pure white, and of course yery small, averaging in size only * 0°55 to 0:43 inch.”",
+     "text": "The eggs are pointed ovals in shape, pure white, and of course very small, averaging in size only “ 0·55 to 0·43 inch.”",
+     "differences": [
+      {
+       "text_layer": "yery small",
+       "scan": "very small"
+      },
+      {
+       "text_layer": "* 0°55 to 0:43",
+       "scan": "“ 0·55 to 0·43"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/historyofbirdsof02legg/page/n35/mode/1up",
+   "scans": [
+    "https://archive.org/details/historyofbirdsof02legg/page/n35/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 2 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "name4",
+   "kind": "quotation",
+   "volume": "legge1880-2",
+   "leaf": 34,
+   "page": "662",
+   "lines": [
+    [
+     34,
+     29
+    ],
+    [
+     34,
+     29
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 34,
+     "page": "662",
+     "text_layer": "Amaduvad, Buropeans in India. Lal (male), Muna (female), but usually Lal-munia, Hind.; Yerra jinuwayi, Telugu.",
+     "text": "Amaduvad, Europeans in India. Lal (male), Munia (female), but usually Lal-munia, Hind.; Yerra jinuwayi, Telugu.",
+     "differences": [
+      {
+       "text_layer": "Buropeans",
+       "scan": "Europeans"
+      },
+      {
+       "text_layer": "Muna (female)",
+       "scan": "Munia (female)"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/historyofbirdsof02legg/page/n33/mode/1up",
+   "scans": [
+    "https://archive.org/details/historyofbirdsof02legg/page/n33/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 2 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "size8",
+   "kind": "quotation",
+   "volume": "legge1880-2",
+   "leaf": 34,
+   "page": "662",
+   "lines": [
+    [
+     34,
+     30
+    ],
+    [
+     34,
+     31
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 34,
+     "page": "662",
+     "text_layer": "Adult male (Colombo, June). Length 4:1 inches; wing 1°6; tail 1-7; tarsus 0-5; middle toe and claw 0-62; bill at front O-4.",
+     "text": "Adult male (Colombo, June). Length 4·1 inches; wing 1·6; tail 1·7; tarsus 0·5; middle toe and claw 0·62; bill at front 0·4.",
+     "differences": [
+      {
+       "text_layer": "4:1 inches",
+       "scan": "4·1 inches"
+      },
+      {
+       "text_layer": "wing 1°6",
+       "scan": "wing 1·6"
+      },
+      {
+       "text_layer": "tail 1-7",
+       "scan": "tail 1·7"
+      },
+      {
+       "text_layer": "tarsus 0-5",
+       "scan": "tarsus 0·5"
+      },
+      {
+       "text_layer": "claw 0-62",
+       "scan": "claw 0·62"
+      },
+      {
+       "text_layer": "front O-4",
+       "scan": "front 0·4"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/historyofbirdsof02legg/page/n33/mode/1up",
+   "scans": [
+    "https://archive.org/details/historyofbirdsof02legg/page/n33/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 6 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "range14",
+   "kind": "quotation",
+   "volume": "legge1880-2",
+   "leaf": 36,
+   "page": "664",
+   "lines": [
+    [
+     36,
+     27
+    ],
+    [
+     36,
+     29
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 36,
+     "page": "664",
+     "text_layer": "It ascends the Nilghiris to an elevation of 6000 feet to breed; near Mahabaleshwar it is rare according to Dr. Fairbank; further north it occurs, as an instance of local distribution, at Mount Aboo, but is not found, writes Mr. Hume, in any part of Cutch, Kattiawar, or Jodhpoor, although it is common in Sindh during the inundation.",
+     "text": "It ascends the Nilghiris to an elevation of 6000 feet to breed; near Mahabaleshwar it is rare according to Dr. Fairbank; further north it occurs, as an instance of local distribution, at Mount Aboo, but is not found, writes Mr. Hume, in any part of Cutch, Kattiawar, or Jodhpoor, although it is common in Sindh during the inundation.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/historyofbirdsof02legg/page/n35/mode/1up",
+   "scans": [
+    "https://archive.org/details/historyofbirdsof02legg/page/n35/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "range15",
+   "kind": "quotation",
+   "volume": "legge1880-2",
+   "leaf": 36,
+   "page": "664",
+   "lines": [
+    [
+     36,
+     14
+    ],
+    [
+     36,
+     15
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 36,
+     "page": "664",
+     "text_layer": "to me the most tenable, viz., that it had escaped from confinement; and I accordingly do not give it a place in the Ceylonese avifauna as an ordinary straggler to the island.",
+     "text": "to me the most tenable, viz., that it had escaped from confinement; and I accordingly do not give it a place in the Ceylonese avifauna as an ordinary straggler to the island.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/historyofbirdsof02legg/page/n35/mode/1up",
+   "scans": [
+    "https://archive.org/details/historyofbirdsof02legg/page/n35/mode/1up"
+   ],
+   "cut": {
+    "start": true,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  }
+ ],
+ "page": {
+  "new_layout": {
+   "all": {
+    "items": [
+     "nest1",
+     "voice1",
+     "range5",
+     "habitat5",
+     "food2",
+     "voice3",
+     "range13",
+     "habitat7",
+     "nest4",
+     "food3",
+     "nest5",
+     "size7",
+     "name4",
+     "size8",
+     "range14",
+     "range15"
+    ]
+   }
+  }
+ },
+ "left_out": [],
+ "dropped": [
+  {
+   "item": "name1",
+   "leaf": 34,
+   "parts": [
+    [
+     "B. p. 118 (1849);",
+     "J. A. 8."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "name2",
+   "leaf": 34,
+   "parts": [
+    [
+     "P. Z. 8, 1872,",
+     "1875, p. 496."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "size1",
+   "leaf": 34,
+   "parts": [
+    [
+     "Length 4:1 inches;",
+     "front O-4."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "size2",
+   "leaf": 34,
+   "parts": [
+    [
+     "Iris vermilion, blackish",
+     "reddish grey."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "size3",
+   "leaf": 35,
+   "parts": [
+    [
+     "As regards size:",
+     "from N.W."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "size4",
+   "leaf": 35,
+   "parts": [
+    [
+     "Himalayas 2:2; one",
+     "the back)."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "size5",
+   "leaf": 35,
+   "parts": [
+    [
+     "Mr. Cripps, in",
+     "0°66 oz."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "habitat1",
+   "leaf": 35,
+   "parts": [
+    [
+     "Distribution.—This is essentially",
+     "met with."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "range1",
+   "leaf": 35,
+   "parts": [
+    [
+     "Its distribution is",
+     "and southeast."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "range2",
+   "leaf": 35,
+   "parts": [
+    [
+     "It is found around",
+     "tolerably common."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "range3",
+   "leaf": 35,
+   "parts": [
+    [
+     "It is numerous,",
+     "is common."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "habitat2",
+   "leaf": 35,
+   "parts": [
+    [
+     "In the interior",
+     "hills at all."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "range4",
+   "leaf": 35,
+   "parts": [
+    [
+     "In India it is",
+     "of Bengal."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "nest2",
+   "leaf": 35,
+   "parts": [
+    [
+     "Both these examples",
+     "a moult."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "range6",
+   "leaf": 36,
+   "parts": [
+    [
+     "Davidson and Wender",
+     "Ahmednugur district."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "range7",
+   "leaf": 36,
+   "parts": [
+    [
+     "It is found throughout",
+     "of Ramisserum."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "habitat3",
+   "leaf": 36,
+   "parts": [
+    [
+     "Jerdon remarks that",
+     "forest districts."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "voice2",
+   "leaf": 36,
+   "parts": [
+    [
+     "Mr. Ball notes",
+     "Chota Nagpur."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "range8",
+   "leaf": 36,
+   "parts": [
+    [
+     "In Furreedpore Mr.",
+     "throughout Bengal."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "habitat4",
+   "leaf": 36,
+   "parts": [
+    [
+     "Mr. Hume records",
+     "Saugor districts."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "range9",
+   "leaf": 36,
+   "parts": [
+    [
+     "Himalayas. ‘Travelling westward",
+     "the island."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "habitat6",
+   "leaf": 36,
+   "parts": [
+    [
+     "In June following",
+     "day or two."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "food1",
+   "leaf": 36,
+   "parts": [
+    [
+     "In 1872 I observed",
+     "the ramparts."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "range10",
+   "leaf": 36,
+   "parts": [
+    [
+     "No other instances",
+     "our lists."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "range11",
+   "leaf": 36,
+   "parts": [
+    [
+     "Jerdon thus sketches",
+     "tableland generally."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "range12",
+   "leaf": 36,
+   "parts": [
+    [
+     "It is more common",
+     "and Burmah.”"
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "size6",
+   "leaf": 36,
+   "parts": [
+    [
+     "It ascends the",
+     "the N.W."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "nest3",
+   "leaf": 36,
+   "parts": [
+    [
+     "Provinces and Rajpootana,”",
+     "it nesting.”"
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "name3",
+   "leaf": 36,
+   "parts": [
+    [
+     "Blyth says that",
+     "numbers” (Jerdon)."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  }
+ ],
+ "uses": [
+  "nest1",
+  "voice1",
+  "range5",
+  "habitat5",
+  "food2",
+  "voice3",
+  "range13",
+  "habitat7",
+  "nest4",
+  "food3",
+  "nest5",
+  "size7",
+  "name4",
+  "size8",
+  "range14",
+  "range15"
+ ]
+}

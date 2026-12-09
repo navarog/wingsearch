@@ -1,0 +1,68 @@
+{
+ "bird": "Somateria mollissima",
+ "fills": [
+  {
+   "area": "su-WLS",
+   "kind": "winters",
+   "words": "only a winter-visitor in somewhat small numbers to Wales",
+   "fact": "map1"
+  },
+  {
+   "area": "su-ENG",
+   "kind": "lives",
+   "words": "the western and southern coasts of England, but along the east side it gradually becomes more abundant northward",
+   "fact": "map2"
+  },
+  {
+   "area": "su-SCT",
+   "kind": "breeds",
+   "words": "In Scotland it nests in suitable localities",
+   "fact": "map3"
+  },
+  {
+   "area": "ISL",
+   "kind": "lives",
+   "words": "abundant in Iceland, the Færoes, and Norway",
+   "fact": "map4"
+  },
+  {
+   "area": "FRO",
+   "kind": "lives",
+   "words": "abundant in Iceland, the Færoes, and Norway",
+   "fact": "map4"
+  },
+  {
+   "area": "su-NOR",
+   "kind": "lives",
+   "words": "abundant in Iceland, the Færoes, and Norway",
+   "fact": "map4"
+  }
+ ],
+ "not_drawn": [
+  {
+   "words": "On the Irish coast only about thirty-six examples have been obtained",
+   "why": "the book only counts the examples obtained there: about thirty-six, chiefly in cold weather",
+   "fact": "nd1"
+  },
+  {
+   "words": "thence northward it can be traced to Jan Mayen, Spitsbergen and Franz Josef Land",
+   "why": "ends of the range, told with a direction (“thence northward … to”); and no area of the map’s set is named Franz Josef Land",
+   "fact": "nd2"
+  },
+  {
+   "words": "both islands of Novaya Zemlya, but it is rare at the mouth of the Yenesei",
+   "why": "no area of the map’s set has the name of these islands, and the mouth of a river is no land of the set",
+   "fact": "nd3"
+  },
+  {
+   "words": "eastward it is not known to extend beyond Cape Chelyuskin, and has not been found by recent travellers at the mouth of the Lena or in Kamchatka",
+   "why": "a limit (“not known to extend beyond”), and two places where the book says the bird has not been found",
+   "fact": "nd4"
+  },
+  {
+   "words": "occurs irregularly on the coasts of Europe, and exceptionally as far south as the Adriatic and other portions of the Mediterranean",
+   "why": "coasts and seas, not lands of the map’s set, where the book has the bird in winter only irregularly or exceptionally; “as far south as” is a limit",
+   "fact": "nd5"
+  }
+ ]
+}

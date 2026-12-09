@@ -1,0 +1,1049 @@
+{
+ "about": "A second reader’s verdict on every line, note, title and name of a page in sections. Each reading is held to the very words read: “key_sha256” is the SHA-256 of the line, then “ ⟵ ”, then the words it rests on joined by “ ¦ ” (sections.reading_key); the generator makes those words anew from the pinned sources and looks the hash up. “rests_on” names where those words stand. The grounds themselves are not kept (they may be sentences of Wikipedia’s); a reader’s note is kept with any row of five words or more of such a sentence cut short. Written by tools/sections_readings.py.",
+ "readings": [
+  {
+   "bird": "Setophaga ruticilla",
+   "fact": "lead1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It often holds its tail partly spread, like a fan. It has been seen to flash the tail’s orange and yellow off and on, to startle insects and chase them out of the undergrowth.",
+   "key_sha256": "71b187dd3521504b4a67fb71a4090052feb68a7d1f5ccc1ab488922972bff782",
+   "note": "The line keeps 'often held partly […]' and 'have been observed […]'.",
+   "rests_on": [
+    "wp:Feeding/p1/s4",
+    "wp:Feeding/p1/s5"
+   ]
+  },
+  {
+   "bird": "Setophaga ruticilla",
+   "fact": "lead2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A breeding male is jet black above, with big orange-red patches on wings and tail. Females and young birds have yellow where he has orange.",
+   "key_sha256": "3be003b33a57f8461d4a9ab6ce090ef48c88808deda8cad96f6691408c879d59",
+   "note": "This matches 'breeding males … jet black above […]' and 'orange patches … replaced by yellow […]'.",
+   "rests_on": [
+    "wp:Description/p1/s7",
+    "wp:Description/p1/s10"
+   ]
+  },
+  {
+   "bird": "Setophaga ruticilla",
+   "fact": "len",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its whole length: 11–14 cm",
+   "key_sha256": "9ef40362899818aad7c0cf6b0187462476b596b5749f331255bcf5339c934b12",
+   "note": "The source has '11 to 14 cm … in total length'.",
+   "rests_on": [
+    "wp:Description/p1/s2"
+   ]
+  },
+  {
+   "bird": "Setophaga ruticilla",
+   "fact": "tail",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its tail: 4.9–5.8 cm",
+   "key_sha256": "24fde102a60d7f2970c86e0fa4a481243b9a2cc7b3b1b1345ea5c11d704a38e5",
+   "note": "The source has 'the tail is […]'.",
+   "rests_on": [
+    "wp:Description/p1/s6"
+   ]
+  },
+  {
+   "bird": "Setophaga ruticilla",
+   "fact": "lead4",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "At mating time, a 1903 book says, the redstart shines among the birds that throng the woodland.",
+   "key_sha256": "e161350b8618ab6ec688a13e004d8271f3412b0823c685ed1c1e29134805fa55",
+   "note": "'During the nuptial ecstasies the lovely Redstart shines among the birds that throng the woodland'. The grounds give Coues, Key to North American Birds, 1903, so 'a 1903 book' is right.",
+   "rests_on": [
+    "habitat1"
+   ]
+  },
+  {
+   "bird": "Setophaga ruticilla",
+   "fact": "span",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wings spread: 16–23 cm",
+   "key_sha256": "dd9e25eb1d86f6f4509dca66d676cd3d1d3a4f1ddd98e3350022c5a08f5bbebf",
+   "note": "The source has 'a wingspan […]'.",
+   "rests_on": [
+    "wp:Description/p1/s2"
+   ]
+  },
+  {
+   "bird": "Setophaga ruticilla",
+   "fact": "w-ms",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "A male in summer, on average: 8.6 g",
+   "key_sha256": "771de1b8ced86fb0b882f5b2785d77b4a822751d03a36843e464cdb7fb00243a",
+   "note": "The source has 'Males weigh an […] … in summer'.",
+   "rests_on": [
+    "wp:Description/p1/s5"
+   ]
+  },
+  {
+   "bird": "Setophaga ruticilla",
+   "fact": "w-mw",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "A male in winter: 7.2 g",
+   "key_sha256": "964d130408fbed7219d6793e0f5d0ede255f8cd2f792f3535edd6d70ef9285a9",
+   "note": "In 'Males weigh an […] in winter', the 7.2 g is an average. The line drops 'on average', unlike its sibling lines, and can be read as a fixed weight.",
+   "rests_on": [
+    "wp:Description/p1/s5"
+   ]
+  },
+  {
+   "bird": "Setophaga ruticilla",
+   "fact": "w-fs",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "A female in summer, on average: 8.7 g",
+   "key_sha256": "3d08bbd1b5c2ea98ab4fc64fcad67bd3f5767bd3734e5929b12b532370b56b36",
+   "note": "The source has 'females drop even […]'. The sentence implies the summer figure; it does not name the season outright.",
+   "rests_on": [
+    "wp:Description/p1/s5"
+   ]
+  },
+  {
+   "bird": "Setophaga ruticilla",
+   "fact": "w-fw",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "A female in winter, on average: 6.9 g",
+   "key_sha256": "ebdbeb4be0ec3d81a04bb03a11dee7181095b278959afffa3a549c0ec4dd43de",
+   "note": "The source has 'to an average […]', as the winter weight paralleling the males.",
+   "rests_on": [
+    "wp:Description/p1/s5"
+   ]
+  },
+  {
+   "bird": "Setophaga ruticilla",
+   "fact": "look1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A 1903 book paints the grown male: lustrous blue-black with white belly and flanks, and “rich flame-color” on his sides and the lining of his wings. The side feathers of his tail are orange for half their length or more.",
+   "key_sha256": "d27018987b6d4f1b27a0b1f94309f861f9977779c9fe159c16786bcf8f523574",
+   "note": "The 1903 Coues grounds give the adult male as \"Lustrous blue-black; belly, flanks, and crissum white\" with sides and wing lining \"rich flame-color\". They also say \"All lateral tail-feathers similarly colored for half or more of their length\", and that colour is the reddish-orange.",
+   "rests_on": [
+    "male"
+   ]
+  },
+  {
+   "bird": "Setophaga ruticilla",
+   "fact": "look1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The female, by the same book: olive above, white below, yellow where the male is orange; rather smaller.",
+   "key_sha256": "7fe255104b52a85e1724856816bca2ccbe62532aedb0032dd90b758af9d177d7",
+   "note": "The same 1903 book says the female's black is \"replaced on upper parts with olive… and below with white\", her sides are \"rich yellow where ♂ is orange\", and she is \"Rather smaller than ♂\".",
+   "rests_on": [
+    "female"
+   ]
+  },
+  {
+   "bird": "Setophaga ruticilla",
+   "fact": "hab1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "When it breeds it lives at forest edges, in second growth and in open-canopy forests, mostly deciduous ones. Its breeding places are often near water.",
+   "key_sha256": "80a54ea0d544986272812f319ed6741d8445ffeaefd7240a92c500acbfca88d7",
+   "note": "In the breeding season it \"inhabits open-canopy […]\", and its breeding habitats are \"often located near water\". The hedge \"often\" is kept.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s4",
+    "wp:Breeding/p1/s1"
+   ]
+  },
+  {
+   "bird": "Setophaga ruticilla",
+   "fact": "hab2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In winter, in South and Central America, almost any woody place may hold it, but it tends to avoid farmland without forest.",
+   "key_sha256": "1ee6d7a4e1096e5ae45eca1cfdc73467fabef5c82c342083659f8372587d8096",
+   "note": "On its wintering grounds it \"may be found […]\". The hedges \"may\" and \"tends\" are kept.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s7"
+   ]
+  },
+  {
+   "bird": "Setophaga ruticilla",
+   "fact": "elev-sa",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "How high: South America: up to 3,000 m",
+   "key_sha256": "9ab21138bd5cfd03b61fe4235bd394cd76e21d82af6279ce9af72178b2805c6c",
+   "note": "The sentence says \"elevations up to […]\", which matches the figure and its hedge.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s9"
+   ]
+  },
+  {
+   "bird": "Setophaga ruticilla",
+   "fact": "elev-jam",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "How high: Jamaica, only: 1,500 m",
+   "key_sha256": "dd4ae097ac943134cbeedc2a580beaaa20b13d6774c596efa4ea40fe913c15af",
+   "note": "The sentence's \"but only 1,500 m… in Jamaica\" continues \"up to\", so it is an upper limit. The line \"Jamaica, only: 1,500 m\" loses the \"up to\" and can be read as an elevation of exactly 1,500 m.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s9"
+   ]
+  },
+  {
+   "bird": "Setophaga ruticilla",
+   "fact": "food1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Insects are almost its only food. It usually catches them by flycatching, and it is also known to pick them off leaves.",
+   "key_sha256": "b4bebd83066c8c35a048de96ced305859f1e690d4a02f76aae55bbb7464c20e6",
+   "note": "The grounds say \"feed almost exclusively […]\" and \"have been known […]\".",
+   "rests_on": [
+    "wp:Feeding/p1/s1",
+    "wp:Feeding/p1/s2"
+   ]
+  },
+  {
+   "bird": "Setophaga ruticilla",
+   "fact": "food2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Largely it eats beetles, flies, aphids, moths, small wasps, stoneflies, caterpillars, spiders, leafhoppers and planthoppers.",
+   "key_sha256": "de1723cced3cfe798dd5f8b2b683af4c381a23853fba4219f74c90043e00f0d3",
+   "note": "The line names the same items as \"The diet consists […]\", only in another order.",
+   "rests_on": [
+    "wp:Feeding/p1/s7"
+   ]
+  },
+  {
+   "bird": "Setophaga ruticilla",
+   "fact": "food2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It takes few seeds and berries; magnolia, barberry and serviceberry are the plants they most often come from.",
+   "key_sha256": "fc1c2c48700c1a3ee90c5b74cb13ae1f55a9a74a722b741bf9a43ca11e68cb79",
+   "note": "The grounds say \"Few berries and […].\"",
+   "rests_on": [
+    "wp:Feeding/p1/s8"
+   ]
+  },
+  {
+   "bird": "Setophaga ruticilla",
+   "fact": "clutch",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Eggs in a clutch: 2–5 eggs",
+   "key_sha256": "d2f2f461bbf6a94a15435f7383c16d35cf95daa12724aa84e8a25abc82cb2ddf",
+   "note": "The sentence says \"laying 2–5 […]\".",
+   "rests_on": [
+    "wp:Breeding/p1/s2"
+   ]
+  },
+  {
+   "bird": "Setophaga ruticilla",
+   "fact": "incub",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Days the female sits on the eggs: 10–13 days",
+   "key_sha256": "451f420cf222f398335364dc28feeed04a73ef5748fd290c5cfb441757aeb76a",
+   "note": "The ground says \"incubated by the […]\", and the line gives the same figure, span and sitter.",
+   "rests_on": [
+    "wp:Breeding/p1/s3"
+   ]
+  },
+  {
+   "bird": "Setophaga ruticilla",
+   "fact": "fledge",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Days the young spend in the nest: 9 days",
+   "key_sha256": "e8d2037a2e38be028da34c1e73eb2318b35b238fe2633247cd3ed0cf9899f115",
+   "note": "The ground says \"fledge after 9 […]\", which matches the figure and its name.",
+   "rests_on": [
+    "wp:Breeding/p1/s4"
+   ]
+  },
+  {
+   "bird": "Setophaga ruticilla",
+   "fact": "eggs1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A 1903 book says its eggs cannot be told from other warblers’ eggs.",
+   "key_sha256": "4a980c83c9b76054d590746f99d2e4ddacd56a1cc7b97e388cc3707bb40497d2",
+   "note": "Coues's 1903 Key says \"not distinguishable from other Warbler eggs\", and the line names the right kind of source and year.",
+   "rests_on": [
+    "nest1"
+   ]
+  },
+  {
+   "bird": "Setophaga ruticilla",
+   "fact": "nest1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The nest is a neat cup, low down in a bush.",
+   "key_sha256": "48d7cc2c5026535d2b9a782956f63a327a882456dc243447faee6fd5f71c8875",
+   "note": "The ground says \"in the lower […]\", and the line only uses plainer words.",
+   "rests_on": [
+    "wp:Breeding/p1/s2"
+   ]
+  },
+  {
+   "bird": "Setophaga ruticilla",
+   "fact": "nest1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A 1903 book: a neat, compact nest in the fork of a shrub or sapling, not far up.",
+   "key_sha256": "c5a824b47f111ee203425b37ffd9d8461f6191a789616a11333f2ec425c5381d",
+   "note": "Coues 1903 says \"a neat, compact structure in fork of a shrub or sapling at little elevation\", and \"not far up\" renders \"at little elevation\".",
+   "rests_on": [
+    "nest1"
+   ]
+  },
+  {
+   "bird": "Setophaga ruticilla",
+   "fact": "voice1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its song is a run of musical notes that sound like “see”. The call: a soft “chip”.",
+   "key_sha256": "1e384a5b538d558ed4963ca46a243615fafcc00392932fe660f5a380094d328e",
+   "note": "The grounds say \"a series of […]\" and \"a soft chip\", and the line follows both.",
+   "rests_on": [
+    "wp:Description/p1/s13",
+    "wp:Description/p1/s14"
+   ]
+  },
+  {
+   "bird": "Setophaga ruticilla",
+   "fact": "terr1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Males are always very territorial. The better males hold the best places, such as moist mangroves; lesser males hold second-rate places such as dry scrub forest.",
+   "key_sha256": "7f639b89b9e3255dd326e6f823b0d258e8a25194bfdedcec82b42b8e7f1487ca",
+   "note": "The ground says \"invariably very territorial … superior males occupy […] … inferior males … secondary habitats such […]\". \"Always\" renders \"invariably\".",
+   "rests_on": [
+    "wp:Breeding/p2/s4"
+   ]
+  },
+  {
+   "bird": "Setophaga ruticilla",
+   "fact": "map1w",
+   "kind": "say",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "a ruling of the map’s owner (7 Dec 2026): for a book’s “Temperate N. Am.” Canada and the main part of the United States are filled, each whole",
+   "key_sha256": "2568b4171391d3a89528074efc1efb941fa51f9310c544ea507338fac99f6dfb",
+   "note": "The only ground is the book's \"Temperate N. Am., but chiefly Eastern\". Nothing given shows a ruling of 7 Dec 2026, and \"Temperate\" does not plainly carry all of Canada filled whole.",
+   "rests_on": [
+    "range1"
+   ]
+  },
+  {
+   "bird": "Setophaga ruticilla",
+   "fact": "which",
+   "kind": "say",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "Canada and the main part of the United States are each filled whole, though the book adds “but chiefly Eastern”. The Caribbean stands for its “West Indies”. “About this map” lists the book’s words that are not drawn.",
+   "key_sha256": "d61727114f6d6714c53746c126267f75bf8b19e25f45bd3c7ac112367c70aa71",
+   "note": "The map grounds bear out \"Lives: Canada, United States (main part)\", Caribbean for \"West Indies\", and a list \"Named in the book, not drawn\" that includes \"but chiefly Eastern\". But no ground shows that this list stands under a heading \"About this map\".",
+   "rests_on": [
+    "range1",
+    "voice1"
+   ]
+  },
+  {
+   "bird": "Setophaga ruticilla",
+   "fact": "rng1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its breeding range lies in North America: the south of Canada and the east of the United States.",
+   "key_sha256": "00d21ba96d167687b62d65ecda55ce35732d4318bb3203a8636e217a9aaa616b",
+   "note": "The ground says \"breeding is in […]\", and the line says the same.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s2"
+   ]
+  },
+  {
+   "bird": "Setophaga ruticilla",
+   "fact": "rng2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It migrates, and winters in the West Indies, Central America and the north of South America. Very rarely one strays to western Europe.",
+   "key_sha256": "7791fd239249ea0744e460ce10e109f6955c2791aced204c93c62f1e6792375b",
+   "note": "The grounds say \"migratory, wintering in […]\"; the line keeps all of this.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s3"
+   ]
+  },
+  {
+   "bird": "Setophaga ruticilla",
+   "fact": "rng3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A 1903 book has it breeding in much of its United States range and in all of its “British American” range, abundantly from the Northern States northward.",
+   "key_sha256": "f501d4aa83e2aaf426fe88b30944202432a87faa0ac6c700edcfa37b2aa99b6c",
+   "note": "The grounds say \"Breeds in much of its U. S., and all of its British American range, abundantly from the Northern States northward\". The source is Coues's Key, a 1903 book, so the line names it rightly.",
+   "rests_on": [
+    "voice1"
+   ]
+  },
+  {
+   "bird": "Setophaga ruticilla",
+   "fact": "con1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Perhaps less common than it once was, it still seems to be among the most stable and plentiful New World warblers.",
+   "key_sha256": "dbb125ab46a0e1eabb32c4fb9ac21acce5da96552de9793d3bbc5da70d899b19",
+   "note": "The grounds say \"perhaps not as […]\" and \"appears to be […]\"; the line keeps both hedges.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s1"
+   ]
+  },
+  {
+   "bird": "Setophaga ruticilla",
+   "fact": "con2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It is often found among shade-grown coffee, and coffee farms gain from redstarts and from other “coffee birds”. That has encouraged the farmers to work shade trees and nearby forest patches into their farming, as more habitat for the birds.",
+   "key_sha256": "19bed515de5dc43b0bb9c2c1a84b50f95bdf40fe205fd23c7b5012466cc291d8",
+   "note": "The grounds say \"often found in […]\" and that the benefits \"have encouraged coffee […] ... as additional habitat\"; the line keeps the \"often\".",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s8",
+    "wp:Conservation/p1/s2"
+   ]
+  },
+  {
+   "bird": "Setophaga ruticilla",
+   "fact": "con2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Keeping natural habitat, where the bird winters and where it breeds, would still be the most effective way to protect it.",
+   "key_sha256": "d539c787e5361e927bd76e178ffcf54585083fb40e7adab29a59b62f9bc6ecb8",
+   "note": "The grounds say \"the most effective method ... would be natural […]\"; the line keeps the \"would\".",
+   "rests_on": [
+    "wp:Conservation/p1/s4"
+   ]
+  },
+  {
+   "bird": "Setophaga ruticilla",
+   "fact": "age-max",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "The oldest banded redstart known: over 10 years",
+   "key_sha256": "15906f06a641f5285d794f904f6b4446b27a45840883063fc84ad80e949d4cb6",
+   "note": "The grounds say \"The oldest known […]\"; the figure, the unit and \"over\" all match.",
+   "rests_on": [
+    "wp:Mortality/p1/s1"
+   ]
+  },
+  {
+   "bird": "Setophaga ruticilla",
+   "fact": "age-other",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Other adults, known to live: about 5 years",
+   "key_sha256": "011b52665033ea034900414ebccece86fc25af0d82180dc8526096cf2b52f74c",
+   "note": "The grounds say \"Other adults have […]\"; the line keeps the hedge as \"about\".",
+   "rests_on": [
+    "wp:Mortality/p1/s2"
+   ]
+  },
+  {
+   "bird": "Setophaga ruticilla",
+   "fact": "ff1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The male’s orange is a mix. He has one red pigment and two yellow ones, and together they make orange. The female has only the yellow ones.",
+   "key_sha256": "1f7b5029e710bbeb8b74ad1708e47255d0de6fb516cc2a620e6514b631be5283",
+   "note": "The grounds say males have \"the red carotenoid […]\" and females have \"only the yellow carotenoids\".",
+   "rests_on": [
+    "wp:Description/p1/s11"
+   ]
+  },
+  {
+   "bird": "Setophaga ruticilla",
+   "fact": "ff2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A 1903 book reasons that the male does not get his “full-dress suit” until his third year: the spring migration includes males still patched irregularly with black.",
+   "key_sha256": "08813e2d5d14d5882d2fdd9a4e520a0d6d580acfae0cec1ad163e9d14af25369",
+   "note": "The book (Coues, 1903) reasons from \"The spring migration includes males ... irregularly patched with black\" that \"the Redstart does not acquire his full-dress suit until in his third year\"; the line gives this reasoning faithfully.",
+   "rests_on": [
+    "moult"
+   ]
+  },
+  {
+   "bird": "Setophaga ruticilla",
+   "fact": "ff3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "American black bears are among its common predators on the ground, with domestic cats, fox snakes, eastern chipmunks and red squirrels.",
+   "key_sha256": "df3580de0fa381d3871bec3df20941affafe061000e03e1a9ebe5c1e38dfe918",
+   "note": "The grounds list \"Common terrestrial predators […]\"; every animal the line names is on that list.",
+   "rests_on": [
+    "wp:Mortality/p1/s6",
+    "wp:Mortality/p1/s3"
+   ]
+  },
+  {
+   "bird": "Setophaga ruticilla",
+   "fact": "nam1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A 1903 book explains the name: “redstart” is corrupted from “rothstert”, red-tail.",
+   "key_sha256": "d94273b8f1d3555eb814045fc3574436e2380eea51c1a42d56afd0fe5aade443",
+   "note": "The grounds are Coues, Key to North American Birds, 1903, which says “‘redstart’ is corrupted from rothstert, red-tail”. The book and year match the line.",
+   "rests_on": [
+    "H:s"
+   ]
+  },
+  {
+   "bird": "Setophaga ruticilla",
+   "fact": "nam1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wikipedia’s article says the name points to the red tail of the male; “start” is an old word that means tail.",
+   "key_sha256": "32344d13b599b202bc8f89038c7c4adfce412d9d8d78324ffc1ad1a9135b5a23",
+   "note": "The sentence says “\"Redstart\" refers to […]”, which the line follows.",
+   "rests_on": [
+    "wp:Taxonomy/p4/s1"
+   ]
+  },
+  {
+   "bird": "Setophaga ruticilla",
+   "fact": "nam2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book’s other names for it are Little Oriole, Fire-tail and “Live Coals”.",
+   "key_sha256": "1168a243a285a78bf190ab35f301057d2298bf325d9e9831d0f026cf2982df12",
+   "note": "The book lists “American Redstart. Little Oriole. Fire-tail. ‘Live Coals.’” The line gives the three other names exactly.",
+   "rests_on": [
+    "H:s"
+   ]
+  },
+  {
+   "bird": "Setophaga ruticilla",
+   "fact": "note-1",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “but chiefly Eastern”, and the map does not draw it: a side of the continent, told by a direction; no area of the map’s set has that name.",
+   "key_sha256": "83b51993e0c96d520ef7911b8e5ded6109d5ca9152e4f1971d12668174dfc733",
+   "note": "“but chiefly Eastern” is only a direction within “Temperate N. Am.” and names no area. Leaving it undrawn is right.",
+   "rests_on": [
+    "range1"
+   ]
+  },
+  {
+   "bird": "Setophaga ruticilla",
+   "fact": "note-2",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “W. to the Great Basin regularly”, and the map does not draw it: a limit (“W. to”): how far west it goes regularly; and no area of the map’s set is named the Great Basin.",
+   "key_sha256": "3e66961e7d8292ec58696f76002e2797aeac1fe359412e9de89a903d71a6e9bc",
+   "note": "“W. to the Great Basin regularly” is a westward limit, and the Great Basin is no area of the set. The line describes it correctly.",
+   "rests_on": [
+    "range1"
+   ]
+  },
+  {
+   "bird": "Setophaga ruticilla",
+   "fact": "note-3",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “casually to Upper and Lower California”, and the map does not draw it: the book has it reach there only casually, not regularly: a limit of its range (“to”), not a place where it lives.",
+   "key_sha256": "ecfcdb32129de0c2a7ff27bdf02b75a70cfc46339e71d6993b1bd88e8f6a3389",
+   "note": "The book says “casually to Upper and Lower California”, set against “regularly” for the Great Basin. It is a casual limit, not a place where the bird lives, as the line says.",
+   "rests_on": [
+    "range1"
+   ]
+  },
+  {
+   "bird": "Setophaga ruticilla",
+   "fact": "note-4",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “abundantly from the Northern States northward”, and the map does not draw it: a direction (“northward”) from a part of the United States that is no area of the map’s set.",
+   "key_sha256": "13f0150a397216a7b5c94a990ea98828abe67b73c2aebdfdb98dc8c984a5af8e",
+   "note": "“abundantly from the Northern States northward” is a direction from a part of the U.S. that is no area of the set. The line is accurate.",
+   "rests_on": [
+    "voice1"
+   ]
+  },
+  {
+   "bird": "Setophaga ruticilla",
+   "fact": "note-5",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "A 1903 book’s words fill this map; its “Temperate N. Am.” is drawn, by a ruling, as two whole lands. The first line below names only the south of Canada and the east of the United States; of South America, which is filled whole, the second names only the north.",
+   "key_sha256": "141d6bf1ddab5efda2ffc9dc02c0c18aef21352cf8d73c91d3daa189c92af58c",
+   "note": "The ruling fills Canada and the main part of the United States whole for “Temperate N. Am.”. The page lines say “the south of Canada and the east of the United States” and “the north of South America”, while the map lists South America whole under Winters.",
+   "rests_on": [
+    "range1",
+    "range1",
+    "voice1",
+    "wp:Distribution_and_habitat/p1/s2",
+    "wp:Distribution_and_habitat/p1/s3"
+   ]
+  },
+  {
+   "bird": "Setophaga ruticilla",
+   "fact": "map-1",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Canada” (a country of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “Temperate N. Am.”. The legend’s word rests on: a ruling of the map’s owner (7 Dec 2026): for a book’s “Temperate N. Am.” Canada and the main part of the United States are filled, each whole. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "1e8c875d18c6c697892be7e11b0841337d5f9090baba4d2f332e31443fdefb03",
+   "note": "The book says the bird is found in “Temperate N. Am.”, and the 7 Dec 2026 ruling fills Canada whole for those words. The book means only temperate Canada, which the rule allows.",
+   "rests_on": [
+    "range1"
+   ]
+  },
+  {
+   "bird": "Setophaga ruticilla",
+   "fact": "map-2",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “United States (main part)” (a subunit of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “Temperate N. Am.”. The legend’s word rests on: a ruling of the map’s owner (7 Dec 2026): for a book’s “Temperate N. Am.” Canada and the main part of the United States are filled, each whole. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "d16f3d4a704df7d020c73d5dd6d7a604bbd04a28a72a300612123972a568e744",
+   "note": "The 7 Dec 2026 ruling fills the main part of the United States whole for “Temperate N. Am.”. The book means chiefly the east (“chiefly Eastern”, only casually to California), which the rule allows.",
+   "rests_on": [
+    "range1"
+   ]
+  },
+  {
+   "bird": "Setophaga ruticilla",
+   "fact": "map-3",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Caribbean” (a subregion of the map’s set; it holds: Aruba, Anguilla, Antigua and Barbuda, The Bahamas, Saint Barthélemy, Barbados, Cuba, Curaçao, Cayman Islands, Dominica, Dominican Republic, Martinique, Guadeloupe, Grenada, Haiti, Jamaica, Saint Kitts and Nevis, Saint Lucia, Saint Martin, Montserrat, Caribbean Netherlands, Puerto Rico, Sint Maarten, Turks and Caicos Islands, Trinidad and Tobago, Saint Vincent and the Grenadines, British Virgin Islands, United States Virgin Islands) is filled whole and listed under “Winters”, for these words of the book: “winters in the West Indies, Mexico, and Cent. and S. Am.”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "1509f1569659033a185a444b602de761b8af5f6e9ccfbb74b16f40c89c1f77ca",
+   "note": "The book says \"winters in the West Indies\", and the West Indies is another name for the Caribbean islands, so the book says the bird winters there. Some islands of the area, such as Aruba, Curaçao and Trinidad, may lie outside what the book means, but the rule allows filling the whole area.",
+   "rests_on": [
+    "voice1"
+   ]
+  },
+  {
+   "bird": "Setophaga ruticilla",
+   "fact": "map-4",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Mexico” (a country of the map’s set) is filled whole and listed under “Winters”, for these words of the book: “winters in the West Indies, Mexico, and Cent. and S. Am.”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "34edbfa84729fdc6d8cf8420ca6b8ad95ca700b3220bbcf144622b556a81b771",
+   "note": "The book names Mexico itself: \"winters in the West Indies, Mexico\".",
+   "rests_on": [
+    "voice1"
+   ]
+  },
+  {
+   "bird": "Setophaga ruticilla",
+   "fact": "map-5",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Central America” (a subregion of the map’s set; it holds: Belize, Costa Rica, Guatemala, Honduras, Mexico, Nicaragua, Panama, El Salvador) is filled whole and listed under “Winters”, for these words of the book: “winters in the West Indies, Mexico, and Cent. and S. Am.”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "2e157d7702e61f03e69e58e2ba2b20f7f0877c8cc9aa7dacde1b9b2ce20f62b7",
+   "note": "The book says \"winters in ... Mexico, and Cent. ... Am.\". This covers every land of the area, Mexico included.",
+   "rests_on": [
+    "voice1"
+   ]
+  },
+  {
+   "bird": "Setophaga ruticilla",
+   "fact": "map-6",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “South America” (a continent of the map’s set; it holds: Argentina, Bolivia, Brazil, Chile (main part), Colombia, Ecuador, Falkland Islands (Malvinas), French Guiana, Guyana, Peru, Paraguay, Suriname, Uruguay, Venezuela) is filled whole and listed under “Winters”, for these words of the book: “winters in the West Indies, Mexico, and Cent. and S. Am.”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "b25e25d38a7eeda45ed73118bcc180e29f8d4b81de2b897f8cae850f39ccd6ad",
+   "note": "The book says \"winters in ... S. Am.\", a shorter name for South America. The book likely means only a part of it, such as the north, but the rule allows filling the whole area.",
+   "rests_on": [
+    "voice1"
+   ]
+  },
+  {
+   "bird": "Setophaga ruticilla",
+   "fact": "label-1",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "The flashing tail",
+   "key_sha256": "3ae259b69764399427fd58b59ee7a7c13fe25e0c26af84ec9e64bec6060c969f",
+   "note": "Beneath the title stand \"The tail is […]\" and \"flashing the orange […]\", so the title claims nothing more than its grounds.",
+   "rests_on": [
+    "wp:Feeding/p1/s4",
+    "wp:Feeding/p1/s5",
+    "wp:Description/p1/s7",
+    "wp:Description/p1/s10",
+    "wp:Description/p1/s2",
+    "wp:Description/p1/s6",
+    "habitat1",
+    "habitat1"
+   ]
+  },
+  {
+   "bird": "Setophaga ruticilla",
+   "fact": "label-2",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "A 1903 book:",
+   "key_sha256": "08408d48a5bdb5b4508b275b4c0df7355c3f49726208618c3399b90c89b7aab9",
+   "note": "The figure under the label comes from Coues's book of 1903, p. 342: \"extent 7.50–8.00\". Read as inches, this gives 19.1–20.3 cm.",
+   "rests_on": [
+    "ext"
+   ]
+  },
+  {
+   "bird": "Setophaga ruticilla",
+   "fact": "label-3",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Length in a 1903 book",
+   "key_sha256": "99eb5ac8eb98096989e052adc92227d3a7db3c85e2f0205a752661fa3f0b94c2",
+   "note": "The book gives \"Length 5.00–5.50\" (Coues, 1903). Read as inches, this gives 12.7–14.0 cm, so the label's name, kind of source and year all fit.",
+   "rests_on": [
+    "len"
+   ]
+  },
+  {
+   "bird": "Setophaga ruticilla",
+   "fact": "label-4",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Size and look",
+   "key_sha256": "b1d6d674524ad13dc94ded70564123560cddbd9d368d3aaa3ec5d40c059d8a98",
+   "note": "Beneath the title stand the lengths, the wingspans, the weights and the book's account of the plumage. These are all about size and look.",
+   "rests_on": [
+    "wp:Description/p1/s2",
+    "ext",
+    "len",
+    "wp:Description/p1/s5",
+    "wp:Description/p1/s5",
+    "wp:Description/p1/s5",
+    "wp:Description/p1/s5",
+    "male",
+    "female"
+   ]
+  },
+  {
+   "bird": "Setophaga ruticilla",
+   "fact": "label-5",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "A 1903 book says:",
+   "key_sha256": "eff3ebd332e39f27c7aa3d8ef31052fa17a2935e96fc2f9565a5cfef994e2c8c",
+   "note": "The figure under the label comes from Coues's book of 1903, p. 343: \"eggs 3–5\".",
+   "rests_on": [
+    "eggs"
+   ]
+  },
+  {
+   "bird": "Setophaga ruticilla",
+   "fact": "label-6",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the game card, the nest is:",
+   "key_sha256": "8014e804355ab4ce8bb53d256a0ee133fa4ed4fafc17e5fcff0ecdfb0d6853fc",
+   "note": "The card prints \"nest: bowl\", and the page shows \"bowl\".",
+   "rests_on": [
+    "card:nest"
+   ]
+  },
+  {
+   "bird": "Setophaga ruticilla",
+   "fact": "label-7",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Behaviour and voice",
+   "key_sha256": "6adff08425c164bbbda0556c8f65503c6957efb1520e03392b37f6e9ee1617bf",
+   "note": "The title stands over the song (\"a series of […]\"), the call (\"a soft chip\") and territorial behaviour (\"Males are invariably […]\"), so \"Behaviour and voice\" claims nothing beyond them.",
+   "rests_on": [
+    "wp:Description/p1/s13",
+    "wp:Description/p1/s14",
+    "wp:Breeding/p2/s4"
+   ]
+  },
+  {
+   "bird": "Setophaga ruticilla",
+   "fact": "label-8",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Conservation and life span",
+   "key_sha256": "097e53fb524dffeb94a47b56f935c96a30e51303570dd2cc6ca1f03227e41783",
+   "note": "The title stands over the IUCN status (least concern), abundance, coffee-farm habitat and habitat preservation, which are conservation, and over \"lived to over […]\" and \"reach around 5 years\", which are life span. It claims no more than these.",
+   "rests_on": [
+    "wd:P141",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s8",
+    "wp:Conservation/p1/s2",
+    "wp:Conservation/p1/s4",
+    "wp:Mortality/p1/s1",
+    "wp:Mortality/p1/s2"
+   ]
+  },
+  {
+   "bird": "Setophaga ruticilla",
+   "fact": "w-mw",
+   "kind": "fig",
+   "round": "602",
+   "verdict": "true",
+   "line": "A male in winter, on average: 7.2 g",
+   "key_sha256": "efabbc31c683a14dd2f085015cd8011a6604c2c58596c1631480c712ea4f0a1b",
+   "note": "The sentence says males weigh \"an […] in winter\". The drop is of that average, as the parallel \"to an average […]\" for females shows.",
+   "rests_on": [
+    "wp:Description/p1/s5"
+   ]
+  },
+  {
+   "bird": "Setophaga ruticilla",
+   "fact": "elev-jam",
+   "kind": "fig",
+   "round": "602",
+   "verdict": "true",
+   "line": "How high: Jamaica, only up to: 1,500 m",
+   "key_sha256": "88b2893746d89fe7bf3d1642828bace12a696bd3b579b209a76c5899ff39fd52",
+   "note": "\"found at elevations […] in Jamaica\": the \"up to\" carries over to Jamaica, so the figure, unit and hedge match.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s9"
+   ]
+  },
+  {
+   "bird": "Setophaga ruticilla",
+   "fact": "map1w",
+   "kind": "say",
+   "round": "602",
+   "verdict": "doubt",
+   "line": "a ruling of the map’s owner (7 Dec 2026): for a book’s “Temperate N. Am.” Canada and the main part of the United States are filled, each whole",
+   "key_sha256": "2ecd618cef87e801072701d2f832818873199eb7f84e3f9a41ad7df531f1aea8",
+   "note": "The book's words \"Temperate N. Am.\" are quoted correctly. The ruling of 7 Dec 2026 is not among the grounds, though, so I cannot check what it says. Read as the book's words alone, \"Temperate\" would not cover all of Canada.",
+   "rests_on": [
+    "range1",
+    "voice1"
+   ]
+  },
+  {
+   "bird": "Setophaga ruticilla",
+   "fact": "which",
+   "kind": "say",
+   "round": "602",
+   "verdict": "doubt",
+   "line": "Canada and the main part of the United States are each filled whole, though the book adds “but chiefly Eastern”. The Caribbean stands for its “West Indies”. The Great Basin and Upper and Lower California, its reach to the west, are not drawn.",
+   "key_sha256": "d2889b8a3e9fbf126a7589fdd3f7bdc57158c8e422bb8e46e7ea654f0c7d5da5",
+   "note": "The book's words \"but chiefly Eastern\" and \"winters in the West Indies\" are rendered fairly. But the Great Basin and Upper California lie inside the United States (main part), which is filled, and Lower California lies inside Mexico, which is filled. Saying they \"are not drawn\" can only mean they are not drawn apart, and the line does not say so.",
+   "rests_on": [
+    "range1",
+    "voice1"
+   ]
+  },
+  {
+   "bird": "Setophaga ruticilla",
+   "fact": "note-5",
+   "kind": "note",
+   "round": "602",
+   "verdict": "true",
+   "line": "A 1903 book’s words fill this map; its “Temperate N. Am.” is drawn, by a ruling, as two whole lands. The first line below names only the south of Canada and the east of the United States; of South America, which is filled whole, the second names only the north.",
+   "key_sha256": "c8df12f391dbb6bc294f633cd1e9e98b5734c740f18a67c473f97014d52b383d",
+   "note": "The note matches the Wikipedia lines \"spanning southern Canada […]\" and \"northern South America\". It also matches the map, where South America is filled whole and Canada and the United States (main part) are filled under the ruling. The book's year, 1903, is right.",
+   "rests_on": [
+    "range1",
+    "range1",
+    "voice1",
+    "voice1",
+    "wp:Distribution_and_habitat/p1/s2",
+    "wp:Distribution_and_habitat/p1/s3"
+   ]
+  },
+  {
+   "bird": "Setophaga ruticilla",
+   "fact": "which",
+   "kind": "say",
+   "round": "603",
+   "verdict": "true",
+   "line": "The main part of the United States and Canada are each filled whole, though the book has the bird breed in “much” of its United States range only; Canada stands for the book’s “British American” range. The Caribbean stands for its “West Indies”.",
+   "key_sha256": "c05a7816371ff5eaed80afee6065a5ffda654a08990e4b093c37193d6a237439",
+   "note": "The book says \"Breeds in much of its U. S., and all of its British American range\" and \"winters in the West Indies\". The legend maps these words to United States (main part), Canada and Caribbean, so the line's mapping and its \"much\" hedge match.",
+   "rests_on": [
+    "range1",
+    "voice1"
+   ]
+  },
+  {
+   "bird": "Setophaga ruticilla",
+   "fact": "note-1",
+   "kind": "note",
+   "round": "603",
+   "verdict": "true",
+   "line": "The book names “Temperate N. Am.”, and the map does not draw it: the temperate part of a continent; no area of the map’s set has that name.",
+   "key_sha256": "2544cdd13a5327c4c224cd84a287c704dcdb32e80503ccec62f9ca490f0905fd",
+   "note": "The map grounds list \"Named in the book, not drawn: Temperate N. Am\". No legend entry rests on it, and it is not the name of any listed area.",
+   "rests_on": [
+    "range1"
+   ]
+  },
+  {
+   "bird": "Setophaga ruticilla",
+   "fact": "note-6",
+   "kind": "note",
+   "round": "603",
+   "verdict": "true",
+   "line": "A 1903 book’s words fill this map. Canada and the main part of the United States are filled whole; the first line below names only the south of Canada and the east of the United States. Of South America, also filled whole, the second line names only the north. No fill rests on the book’s “Temperate N. Am.”.",
+   "key_sha256": "66947cc61fb24f6275af20f76a9c5fe1c161b3e5a6b8b1a4a191cc1844a8b40c",
+   "note": "The lines below the map are \"the south of Canada and the east of the United States\" and \"the north of South America\". These match the note's \"first line\" and \"second line\", while the map fills Canada, the main part of the United States and South America whole. \"Temperate N. Am.\" is among the names not drawn.",
+   "rests_on": [
+    "voice1",
+    "voice1",
+    "range1",
+    "wp:Distribution_and_habitat/p1/s2",
+    "wp:Distribution_and_habitat/p1/s3"
+   ]
+  },
+  {
+   "bird": "Setophaga ruticilla",
+   "fact": "map-1",
+   "kind": "map",
+   "round": "603",
+   "verdict": "true",
+   "line": "On the map the area “United States (main part)” (a subunit of the map’s set) is filled whole and listed under “Breeds”, for these words of the book: “Breeds in much of its U. S., and all of its British American range”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "ea9fddf71e851a2b5e732e1fa57e10afef5d7fc93cf80a77459cef470a0f067d",
+   "note": "\"Breeds in much of its U. S.\" names the United States by a shorter name and says it nests there. The book means only part of it (\"much\"), which the rule allows.",
+   "rests_on": [
+    "voice1"
+   ]
+  },
+  {
+   "bird": "Setophaga ruticilla",
+   "fact": "map-2",
+   "kind": "map",
+   "round": "603",
+   "verdict": "true",
+   "line": "On the map the area “Canada” (a country of the map’s set) is filled whole and listed under “Breeds”, for these words of the book: “Breeds in much of its U. S., and all of its British American range”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "c8e7003e47eb83af4610877aa5fd85dc15c044f7024c6e4265aa49af22c0da73",
+   "note": "\"Breeds in ... all of its British American range\" uses \"British American\", a 1903 name for British North America, essentially today's Canada, and says the bird nests there. The book covers only the part of Canada within the bird's range, which the rule allows.",
+   "rests_on": [
+    "voice1"
+   ]
+  },
+  {
+   "bird": "Setophaga ruticilla",
+   "fact": "note-1",
+   "kind": "note",
+   "round": "801",
+   "verdict": "doubt",
+   "line": "The book names “Temperate N. Am.”, and the map does not draw it: it gets no fill of its own: Canada and the main part of the United States are filled already, for the book’s words on where the bird breeds.",
+   "key_sha256": "84bcade142ded18aa4df8251f98c31dff2103982a2d93a50fae3b7fddf888ac2",
+   "note": "The grounds give only \"Temperate N. Am., but chiefly Eastern; W. to the Great Basin regularly…\". Nothing in them shows that Canada and the main part of the United States are filled for the book's breeding words, so the note's claim about the map's fill is not carried by its own grounds.",
+   "rests_on": [
+    "range1"
+   ]
+  },
+  {
+   "bird": "Setophaga ruticilla",
+   "fact": "note-6",
+   "kind": "note",
+   "round": "801",
+   "verdict": "true",
+   "line": "A 1903 book’s words fill this map. Canada and the main part of the United States are filled whole, for the book’s words on where the bird breeds; its “Temperate N. Am.” adds no fill beside them. The first line below names only the south of Canada and the east of the United States. Of South America, also filled whole, the second line names only the north.",
+   "key_sha256": "785b53efe81b69ae69c7a9e93524d00d53771ecfc97fd3ad5fd4219db5094fe7",
+   "note": "The map gives \"Breeds: United States (main part), Canada\" and lists \"Temperate N. Am\" under \"Named in the book, not drawn\". The Wikipedia lines say \"southern Canada and […] the source is Coues, Key to North American Birds, 1903, so every part of the note matches its grounds.",
+   "rests_on": [
+    "voice1",
+    "voice1",
+    "range1",
+    "wp:Distribution_and_habitat/p1/s2",
+    "wp:Distribution_and_habitat/p1/s3"
+   ]
+  },
+  {
+   "bird": "Setophaga ruticilla",
+   "fact": "which",
+   "kind": "say",
+   "round": "803",
+   "verdict": "true",
+   "line": "The main part of the United States and Canada are each filled whole, though the book has the bird breed in “much” of its United States range only; Canada stands for the book’s “British American” range. The Caribbean stands for its “West Indies”.",
+   "key_sha256": "fa9b8c14e4260ed0ed96c1e2586c41988291b1a1485e58c32293fd74991a24fe",
+   "note": "The book says \"Breeds in much of its U. S., and all of its British American range\" and \"winters in the West Indies\". The map fills United States (main part) and Canada under Breeds and the Caribbean under Winters, so the line's caveat on \"much\" and its two stand-ins match the grounds.",
+   "rests_on": [
+    "range1",
+    "voice1"
+   ]
+  },
+  {
+   "bird": "Setophaga ruticilla",
+   "fact": "note-5",
+   "kind": "note",
+   "round": "803",
+   "verdict": "true",
+   "line": "A 1903 book’s words fill this map. Canada and the main part of the United States are filled whole, for the book’s words on where the bird breeds; its “Temperate N. Am.” adds no fill beside them. The first line below names only the south of Canada and the east of the United States. Of South America, also filled whole, the second line names only the north.",
+   "key_sha256": "0bea1fb3d6b203b35ee814b4ec138b6beef4862d28e9239872161a91da6fa3e5",
+   "note": "The map's only fills are Breeds (United States main part, Canada) and Winters (incl. South America), so \"Temperate N. Am.\" adds no fill. The page lines say \"the south of Canada and the east of the United States\" and \"the north of South America\", as the note states.",
+   "rests_on": [
+    "voice1",
+    "voice1",
+    "range1",
+    "wp:Distribution_and_habitat/p1/s2",
+    "wp:Distribution_and_habitat/p1/s3"
+   ]
+  }
+ ]
+}

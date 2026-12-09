@@ -1,0 +1,57 @@
+{
+ "about": "answers of the second reading, one per part (item id, then the number of the part), each with the words that were given",
+ "entries": {
+  "s-1": {
+   "same": true,
+   "note": "Second line of the heading is set in capitals and small capitals (MUSK-DUCK) as type style; letters, hyphen and full stops agree.",
+   "words": "Sp. 595. BIZIURA LOBATA. Musk-Duck."
+  },
+  "range1-1": {
+   "same": true,
+   "words": "Go-da-ra, Aborigines of Western Australia."
+  },
+  "voice1-1": {
+   "same": true,
+   "note": "Print divides 'dis-tributed' and 'Austra-lia' at line ends; apostrophe in Bass’s is a curly one in the print.",
+   "words": "This singular species is widely and very generally distributed over the whole of the southern countries of Australia, including Tasmania and the smaller islands in Bass’s"
+  },
+  "voice1-2": {
+   "same": true,
+   "words": "Straits."
+  },
+  "range2-1": {
+   "same": true,
+   "note": "A speck of dirt stands under the first o of 'portions'; it is not a mark of the print.",
+   "words": "I have specimens in my collection from the extreme western, southern and eastern portions of the continent, which present no differences sufficiently marked to establish a second species."
+  },
+  "habitat1-1": {
+   "same": true,
+   "note": "Print divides 'up-per' at the line end.",
+   "words": "It frequents deep bays and inlets of the sea, the upper part of rivers, lakes, and secluded pools."
+  },
+  "food1-1": {
+   "same": true,
+   "words": "often a solitary individual takes up its abode in some favourite pool, where it lives a life of complete seclusion, depending for its food and for its preservation from danger upon its powers of diving rather than upon those of flying."
+  },
+  "nest1-1": {
+   "same": true,
+   "words": "Although I have many times come suddenly upon this bird I could never force it to take wing, even when I surprised it at one of those small water-holes that are frequently met with in the beds of rivers during droughts, instead of attempting to escape by flight, it would immediately dive and remain submerged for a great length of time, merely rising to the surface at long intervals for the purpose of breathing."
+  },
+  "habits1-1": {
+   "same": true,
+   "words": "The young birds if pursued while on the water mount on the back of their parent, who immediately dives with them to a place of safety; just as Grebes do when any danger threatens them."
+  },
+  "nest2-1": {
+   "same": true,
+   "words": "During the pairing- and breeding-season, which is in the months of September and October, this bird emits a strong musky odour, which is often perceptible long before it can be seen, and this odour is retained for years afterwards in the skins of specimens killed during that particular season."
+  },
+  "voice2-1": {
+   "same": true,
+   "words": "Its note is extremely singular, resembling the sound caused by a large drop of water falling into a deep well; or it may be imitated by the sudden opening of the lips."
+  },
+  "size3-1": {
+   "same": true,
+   "words": "A most remarkable difference exists in the relative size of the sexes, the bulk and admeasurements of the female being not more than half of those of the male, who alone possesses the wattle under the throat, the use of which I could not detect."
+  }
+ }
+}

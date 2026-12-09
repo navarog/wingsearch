@@ -1,0 +1,50 @@
+{
+ "about": "answers of the second reading, one per part (item id, then the number of the part), each with the words that were given",
+ "entries": {
+  "s-1": {
+   "same": true,
+   "note": "Capitals SWAINSONII with two I, a comma, 'Jard. and Selb.' italic with two full stops, then 'Swainson's Lorikeet.' with the curly apostrophe as in the words.",
+   "words": "TRICHOGLOSSUS SWAINSONII, Jard. and Selb. Swainson’s Lorikeet."
+  },
+  "range1-1": {
+   "same": true,
+   "note": "Clear print; 'Warrin' italic (type style only), comma, 'Aborigines of New South Wales.'",
+   "words": "Warrin, Aborigines of New South Wales."
+  },
+  "range2-1": {
+   "same": true,
+   "note": "Clear print; 'south-eastern' hyphen inside the line.",
+   "words": "The present bird, so far as is yet known, is almost exclusively an inhabitant of the south-eastern portion of the Australian continent lying between South Australia and Moreton Bay, at least I have never heard of its existence in any part westward of the former or northward of the latter."
+  },
+  "range3-1": {
+   "same": true,
+   "note": "Clear print; curly apostrophe in 'Diemen's' as in the words.",
+   "words": "It also occurs in Van Diemen’s Land, but its visits to that island do not appear to be either regular or frequent."
+  },
+  "food1-1": {
+   "same": true,
+   "note": "Clear print; 'Eucalypti' italic (type style only).",
+   "words": "The flowers of the various species of Eucalypti furnish this bird with an abundant supply of food, and so exclusively is it confined to the forests composed of those trees, that I do not recollect to have met with it in any other."
+  },
+  "voice1-1": {
+   "same": true,
+   "note": "Clear print. 'Trichoglossi, Meliphagi,' italic, then '&c.' with full stop and a semicolon; 'pendent' with e; two sentences, both as given.",
+   "words": "However graphically it might be described, I scarcely believe it possible to convey an idea of the appearance of a forest of flowering gums tenanted by several species of Trichoglossi, Meliphagi, &c.; three or four species being frequently seen on the same tree, and often simultaneously attacking the pendent blossoms of the same branch. The incessant din produced by their thousand voices, and the screaming notes they emit, when a flock of either species simultaneously leave the trees for some other part of the forest, baffles all description, and must be seen and heard to be fully comprehended."
+  },
+  "food2-1": {
+   "same": true,
+   "note": "Clear print; 'honey-food' hyphen inside the line. The T of the italic 'Trichoglossi' is a little blurred or doubled in the print but is plainly a T.",
+   "words": "So intent are the Trichoglossi for some time after sunrise upon extracting their honey-food, that they are not easily alarmed or made to quit the trees upon which they are feeding."
+  },
+  "food3-1": {
+   "same": true,
+   "note": "Clear print.",
+   "words": "The report of a gun discharged immediately beneath them has no other effect than to elicit an extra scream, or cause them to move to a neighbouring branch, where they again recommence feeding with all the avidity possible, creeping among the leaves and clinging beneath the branches in every variety of position."
+  },
+  "nest1-1": {
+   "same": true,
+   "note": "Clear print; 'T. Swainsonii' and 'Eucalypti' italic; semicolon after 'eggs' at the line end.",
+   "words": "Although the T. Swainsonii is so numerous in New South Wales, I did not succeed in procuring its eggs; the natives informed me that they are two in number, and that they are deposited in the holes of the largest Eucalypti, the period of incubation being from September to January."
+  }
+ }
+}

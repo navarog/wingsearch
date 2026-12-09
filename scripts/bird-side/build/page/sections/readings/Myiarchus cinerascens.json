@@ -1,0 +1,886 @@
+{
+ "about": "A second reader’s verdict on every line, note, title and name of a page in sections. Each reading is held to the very words read: “key_sha256” is the SHA-256 of the line, then “ ⟵ ”, then the words it rests on joined by “ ¦ ” (sections.reading_key); the generator makes those words anew from the pinned sources and looks the hash up. “rests_on” names where those words stand. The grounds themselves are not kept (they may be sentences of Wikipedia’s); a reader’s note is kept with any row of five words or more of such a sentence cut short. Written by tools/sections_readings.py.",
+ "readings": [
+  {
+   "bird": "Myiarchus cinerascens",
+   "fact": "lead1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It is mainly an insect-eater, and it hunts from a perch: it flies out and takes its prey off the ground, or off leaves in the undergrowth.",
+   "key_sha256": "e91d8999cb52ef4817be555df9e8e9c842c25c0c9e327c75c3ac9af9d79d2a37",
+   "note": "'primarily an insectivore […]'. 'Mainly' keeps the hedge 'primarily'.",
+   "rests_on": [
+    "wp:Feeding/p1/s1"
+   ]
+  },
+  {
+   "bird": "Myiarchus cinerascens",
+   "fact": "lead2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Less often it picks prey from trunks and branches. It hardly ever catches prey in mid-air.",
+   "key_sha256": "1a8311ad5515217cda98fdbf335b80451717e63d21b05a1e37ec669580ddbf7f",
+   "note": "'less often from […]'. Both hedges are kept.",
+   "rests_on": [
+    "wp:Feeding/p1/s1"
+   ]
+  },
+  {
+   "bird": "Myiarchus cinerascens",
+   "fact": "lead3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Many other tyrant flycatchers go back to the perch they left. This one often flies on to a different perch instead.",
+   "key_sha256": "f30e3c5acc013137a67a1cf63b3607e80902c55fc7c3c39509d3d1816d280932",
+   "note": "'Unlike many other […]'. 'Many' and 'often' are kept.",
+   "rests_on": [
+    "wp:Feeding/p1/s2"
+   ]
+  },
+  {
+   "bird": "Myiarchus cinerascens",
+   "fact": "len",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "How long: 19–22 cm",
+   "key_sha256": "562f6894be3a13aff3c6ba3a1905b4a73272128b76a656b1adb0c1d7e9112907",
+   "note": "'measuring ... (19 to 22 […]'. The number, unit and span match.",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Myiarchus cinerascens",
+   "fact": "span",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wings spread: 30–32 cm",
+   "key_sha256": "d02d001b639a076bdaaa881a7e45cc2f986021b96c96f9025b6270db181459f4",
+   "note": "'a wingspan of ... (30 to 32 cm)'. The figure is the wingspan, as the line's name says.",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Myiarchus cinerascens",
+   "fact": "weight",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "How heavy: 20–37 g",
+   "key_sha256": "d7653b9bde2acd543a9650de56dd9e3ca6f0a6ea7572fad6f053ad43b7192382",
+   "note": "'a mass of ... (20 to 37 g)'. The figure matches.",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Myiarchus cinerascens",
+   "fact": "look1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It is slim, with a long tail and a rather large head that bears a short, slightly peaked crest. Above it is olive brown, and the head is darker. The breast is grey, the belly a very pale yellow.",
+   "key_sha256": "af59384c9ba938765767faa6a29113b90d22afd53978b7f15601166ca197903c",
+   "note": "'slim and long […]'. Everything in the line is carried.",
+   "rests_on": [
+    "wp:Description/p1/s2",
+    "wp:Description/p1/s3",
+    "wp:Description/p1/s4"
+   ]
+  },
+  {
+   "bird": "Myiarchus cinerascens",
+   "fact": "look1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A 1903 book has the throat very pale ash, sometimes almost whitish, changing by degrees to very pale yellow or yellowish-white on the rest of the under parts.",
+   "key_sha256": "2bb96e5942a86e69f327c0d36b37d0adc0e944e4104975021bdb32dc807529fb",
+   "note": "Coues, Key to North American Birds, 1903 is a book of 1903: 'throat very pale ash, sometimes almost whitish, changing gradually to very pale yellow or yellowish-white on rest of under parts'.",
+   "rests_on": [
+    "look1"
+   ]
+  },
+  {
+   "bird": "Myiarchus cinerascens",
+   "fact": "look2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "Its wings and tail feathers are brown, their outer webs rufous, and it has two dull wing bars. Male and female are much alike.",
+   "key_sha256": "57cfb18a91dc0a21e357c65357c79929a8c92744634b965d7fee7e102b9de97a",
+   "note": "'The brown tail […]'. It is unclear whether 'brown' qualifies the wings too, yet the line states plainly that the wings are brown. Two dull wing bars and 'The sexes are similar' are carried.",
+   "rests_on": [
+    "wp:Description/p1/s5",
+    "wp:Description/p1/s6"
+   ]
+  },
+  {
+   "bird": "Myiarchus cinerascens",
+   "fact": "sizeb",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A 1903 book measures it against a bird it calls crinitus: the size of that bird, or rather less, but with a slenderer bill.",
+   "key_sha256": "bd7dda56464439420d7ed88160a304b1ab4d6340372e83accf5ece229226f3b8",
+   "note": "The 1903 book says 'Size of crinitus, or rather less ... bill slenderer'. Leaving out the longer tarsi is allowed.",
+   "rests_on": [
+    "size1"
+   ]
+  },
+  {
+   "bird": "Myiarchus cinerascens",
+   "fact": "food1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Insects are its main food. It eats some fruit too, above all in winter if there are no insects to be had.",
+   "key_sha256": "9b313ab0dab739344a8023c7ee878f26a641b685e97f0ad94f81160497d6272c",
+   "note": "\"primarily an insectivore\" and \"also takes some […]\" carry the line.",
+   "rests_on": [
+    "wp:Feeding/p1/s1",
+    "wp:Feeding/p1/s3"
+   ]
+  },
+  {
+   "bird": "Myiarchus cinerascens",
+   "fact": "clutch",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "false",
+   "line": "Eggs in a clutch: 3–4 eggs",
+   "key_sha256": "683fc104a5c05b61f79c9dbc33d9eee04bedf10b812273d1967b3a638496c3f4",
+   "note": "The sentence says \"the normal clutch […]\". The figure drops the hedge \"normal\" and is named as the span of any clutch.",
+   "rests_on": [
+    "wp:Breeding/p1/s1"
+   ]
+  },
+  {
+   "bird": "Myiarchus cinerascens",
+   "fact": "nest1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It builds its nest in a hole: a cavity in a tree, or a hole of that kind, whether natural or made by people.",
+   "key_sha256": "1908e101e8d82351bb9b3efcdb6e3f85ccc6d301eb814cebdc192c3d1a650f79",
+   "note": "\"built in a […]\" says the same.",
+   "rests_on": [
+    "wp:Breeding/p1/s1"
+   ]
+  },
+  {
+   "bird": "Myiarchus cinerascens",
+   "fact": "boxes1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In the United States there are bluebird trails: networks of nest boxes that people set up for the three bluebird species of the continent. They may be good for this flycatcher too, since it will use the boxes as well.",
+   "key_sha256": "f906012391f6394844168329196c8d5c9d7d4638b9d7d460159d53a2b2a19909",
+   "note": "It follows \"bluebird trails, a […]\" and keeps the hedge \"may\".",
+   "rests_on": [
+    "wp:Conservation_and_threats/p1/s3"
+   ]
+  },
+  {
+   "bird": "Myiarchus cinerascens",
+   "fact": "eggs1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A 1903 book says it nests like the other birds of its genus. Their eggs cannot be told from its own, the book says, though its eggs are on average paler, and more finely marked, than those of the bird the book calls crinitus.",
+   "key_sha256": "df611b3cfa69d5584e1b600d68d3d0380784a3275a9393395e6ff0c20b8e1914",
+   "note": "Coues 1903 says \"nesting like others of the genus, and eggs indistinguishable, though averaging paler, with finer markings than those of crinitus\". The line reads \"indistinguishable\" as from the genus, a fair reading.",
+   "rests_on": [
+    "range2"
+   ]
+  },
+  {
+   "bird": "Myiarchus cinerascens",
+   "fact": "voice1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Other species of its genus, Myiarchus, are confusingly similar to it. Its calls are what separates it from them.",
+   "key_sha256": "cbb1498bd8d05aa8488da560e82d8cb5e7f85a9578f915dd661a717e78b7f98d",
+   "note": "\"separated from other […]\" carries the line.",
+   "rests_on": [
+    "wp:Vocalizations/p1/s1"
+   ]
+  },
+  {
+   "bird": "Myiarchus cinerascens",
+   "fact": "which",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The United States is filled whole, without Alaska and Hawaii, though the book says “Western” and gives Oregon, Wyoming, Colorado, Utah and Nevada as the northern ends of the range. Mexico is filled whole for “through Mexico”; Guatemala, the southern end the book names, is not filled. “About this map” lists what the book names and the map does not draw.",
+   "key_sha256": "12c5ecd93986330099cabd65b497a1e9bfbdb76f496e61800c9ae828cc16f136",
+   "note": "The legend fills \"United States (main part)\" for \"Western U. S.\" and Mexico for \"through Mexico\". The rule's text lists \"to Guatemala\" and the northern limits as named, not drawn, which matches the line.",
+   "rests_on": [
+    "range2"
+   ]
+  },
+  {
+   "bird": "Myiarchus cinerascens",
+   "fact": "rng1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its breeding range begins in the western United States and reaches as far as central Mexico.",
+   "key_sha256": "ab5812f4c5e7410290aa0da2987a49e366a27d32bc46531f4eaf0c377050539f",
+   "note": "\"breeds ... from the western […]\" carries the line.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s1"
+   ]
+  },
+  {
+   "bird": "Myiarchus cinerascens",
+   "fact": "hab1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The places it breeds in are open woodland, desert scrub, brushy pastures and forest along rivers.",
+   "key_sha256": "4a9290c0e91949490bb78c8db13ce95c5c753493edb31985d9550886e7548696",
+   "note": "\"breeds in desert […]\": riparian forest is forest along rivers.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s1"
+   ]
+  },
+  {
+   "bird": "Myiarchus cinerascens",
+   "fact": "rng2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It migrates only a short way. For winter it draws back from most of the United States and from northern and central Mexico, and stays between southern Mexico and Honduras.",
+   "key_sha256": "469e09aebeeee91f0861d40ff1e1f8a4289f3c39cc02dc8583ce5772a11ad260",
+   "note": "\"short-distance migrant […]\" carries the line.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s2"
+   ]
+  },
+  {
+   "bird": "Myiarchus cinerascens",
+   "fact": "rng2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A 1903 book says it ordinarily comes over “our border”, into the United States, early in March, and passes on in that month and April.",
+   "key_sha256": "b6a8998851f59c32f2e91c76ec41981aecff5b44c57c24e079b3825e557dd9e9",
+   "note": "Coues 1903 says it \"ordinarily comes over our border early in March, passes on in that month and April\". Reading \"our border\" as the United States border fits the book's own \"Lower Colorado valley, U. S.\" in the same sentence.",
+   "rests_on": [
+    "range2"
+   ]
+  },
+  {
+   "bird": "Myiarchus cinerascens",
+   "fact": "rng3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It is given to wandering. Single birds are often seen outside the usual breeding range, as far off as North America’s east coast.",
+   "key_sha256": "8166ff78055a0098d502a8440ca5f90c04a476b41e9136c841d668e7644f9919",
+   "note": "The source says \"prone to wander […]\". The line keeps the hedge \"often\".",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s3"
+   ]
+  },
+  {
+   "bird": "Myiarchus cinerascens",
+   "fact": "rng3b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A 1903 book reports that it was said to winter in the Lower Colorado valley, in the United States.",
+   "key_sha256": "b2eb9ac3c2ba51d4bd908b26a91183d78576a782bbe1ae8d7f78e58fdfb2d00b",
+   "note": "Coues 1903 says \"said to winter in the Lower Colorado valley, U. S.\". The line keeps the hedge \"said to\" as \"was said to\".",
+   "rests_on": [
+    "range2"
+   ]
+  },
+  {
+   "bird": "Myiarchus cinerascens",
+   "fact": "con1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its range is extensive and its population very large, and its numbers are generally going up.",
+   "key_sha256": "306614f76962eefe2d7d9693b31c2c471addbfcebd93a26c83a4ac46e31afdf2",
+   "note": "The source says \"extensive range, very […] line keeps \"generally\".",
+   "rests_on": [
+    "wp:Conservation_and_threats/p1/s1"
+   ]
+  },
+  {
+   "bird": "Myiarchus cinerascens",
+   "fact": "con1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A law called Migratory Bird Treaty Act protects it, as one species among others.",
+   "key_sha256": "7a228e98f1028ed93030c72a87026c22db68b6b67c35976f35b47aaf8c6dd758",
+   "note": "The source says \"one of the […]\".",
+   "rests_on": [
+    "wp:Conservation_and_threats/p1/s2"
+   ]
+  },
+  {
+   "bird": "Myiarchus cinerascens",
+   "fact": "con2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Noise pollution has been found to affect it for the worse. That is noise at a harmful level, higher than is natural; cars, aeroplanes or factories can be the cause.",
+   "key_sha256": "284185d78a212aa9c4e1ce14c37cd2b80b60db0b417d32c0643379ba7bf2f1d7",
+   "note": "The bird was \"found to be […]\". The source defines it as \"unnaturally high and […]\" that \"can be caused by ... automobiles, airplanes or factories\".",
+   "rests_on": [
+    "wp:Conservation_and_threats/p2/s1",
+    "wp:Conservation_and_threats/p2/s2"
+   ]
+  },
+  {
+   "bird": "Myiarchus cinerascens",
+   "fact": "con2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In one study, nestlings where the noise was at its highest also showed less feather growth and less body mass.",
+   "key_sha256": "d29382a855268c3ead2470e61b2949f0bc78b40b85ab89f37c6356ed3dd9df93",
+   "note": "The source says \"At the highest […]\", and this is within \"one study\".",
+   "rests_on": [
+    "wp:Conservation_and_threats/p2/s3",
+    "wp:Conservation_and_threats/p2/s4"
+   ]
+  },
+  {
+   "bird": "Myiarchus cinerascens",
+   "fact": "con3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Abnormal noise may also shrink the area inside its territory in which it can listen, and so affect how well it finds prey or avoids predators.",
+   "key_sha256": "2afd7e63d64d9b43df6f42203d0c893a0e07bf99fd70d46106fe551f781d6836",
+   "note": "The source says \"may also decrease ... listening area within […]\". The line keeps the hedge \"may\".",
+   "rests_on": [
+    "wp:Conservation_and_threats/p2/s5"
+   ]
+  },
+  {
+   "bird": "Myiarchus cinerascens",
+   "fact": "ff1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Small mammals and reptiles are on its menu too, but rarely. It kills such prey by beating it against something hard.",
+   "key_sha256": "42e72ca3a1b336e823fb4cba218be50b8394b1f0a199138033462db0071b524a",
+   "note": "The source says \"Rarely, it takes […]\".",
+   "rests_on": [
+    "wp:Feeding/p1/s4"
+   ]
+  },
+  {
+   "bird": "Myiarchus cinerascens",
+   "fact": "ff2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its genus is called Myiarchus. Two Greek words went into that name: one for “fly” (muia) and one for “ruler” or “chief” (arkos).",
+   "key_sha256": "2874889992321e2ea8231e27907fa4ccb447d64db00b09d7c27aed92fdd27de7",
+   "note": "The source says Myiarchus is a compound \"from the Greek […] ... 'fly' and arkos ... 'ruler' or 'chief'\".",
+   "rests_on": [
+    "wp:Taxonomy/p3/s1"
+   ]
+  },
+  {
+   "bird": "Myiarchus cinerascens",
+   "fact": "ff3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A number of parasites use it as their host. Two of them are mites: a nasal mite and a quill mite.",
+   "key_sha256": "956d395dd9d847ca114716e971610b1893e2c14d206742c53734aefbd5012340",
+   "note": "The grounds say it is \"host to […] ... and the quill mite\". \"Two of them are mites\" claims no more than those two named.",
+   "rests_on": [
+    "wp:Parasites_and_predators/p1/s1"
+   ]
+  },
+  {
+   "bird": "Myiarchus cinerascens",
+   "fact": "nam1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The second word of its scientific name, cinerascens, is Latin and means “ashen”.",
+   "key_sha256": "cd4f0447c2e00b34c20564ab2e762f01a3e593b99babdcc5819de7f9012ead10",
+   "note": "The grounds say \"The species epithet […]'.\"",
+   "rests_on": [
+    "wp:Taxonomy/p3/s2"
+   ]
+  },
+  {
+   "bird": "Myiarchus cinerascens",
+   "fact": "nam1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A 1903 book gives the Latin as “ashy” and calls the bird the Ash-throated Crested Flycatcher.",
+   "key_sha256": "cfd828b2083ebdee12373efac72ccaf11497b2e13eb9f4b80ef9b887e527c808",
+   "note": "The grounds show Coues, Key to North American Birds, 1903: \"Lat. cinerascens, ashy ... Ash-throated Crested Flycatcher.\"",
+   "rests_on": [
+    "H:s"
+   ]
+  },
+  {
+   "bird": "Myiarchus cinerascens",
+   "fact": "nam2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "George Newbold Lawrence was the first to describe it, in 1851. His specimen had been collected in the west of Texas, and at first the bird’s scientific name was Tyrannula cinerascens.",
+   "key_sha256": "dbc406b789ecefbba7ee5c9ca8cde2cf2911e0617d5d90723a8e24435620d552",
+   "note": "The grounds say \"First described in […].\"",
+   "rests_on": [
+    "wp:Taxonomy/p1/s1"
+   ]
+  },
+  {
+   "bird": "Myiarchus cinerascens",
+   "fact": "nam2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In that same year it was described once more by mistake, as Tyrannula mexicanus. Philip Lutley Sclater put the error right in 1859: studying Mexico’s tyrant flycatchers, he saw that the two names meant one species.",
+   "key_sha256": "3ada7fab5f643c131cf4ce811674d91502418ce61772b0434b470986909cba40",
+   "note": "The grounds say \"mistakenly described again […].\"",
+   "rests_on": [
+    "wp:Taxonomy/p1/s2"
+   ]
+  },
+  {
+   "bird": "Myiarchus cinerascens",
+   "fact": "nam3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "During that same study of 1859 it was moved out of the genus Tyrannula and into Myiarchus, where it is today.",
+   "key_sha256": "c8588ab0a081250973c9be3c19122995589f6338af20bb44d5fadcc2faaed952",
+   "note": "The grounds say \"During the same […]\", and that analysis was the one of 1859.",
+   "rests_on": [
+    "wp:Taxonomy/p1/s2",
+    "wp:Taxonomy/p1/s3"
+   ]
+  },
+  {
+   "bird": "Myiarchus cinerascens",
+   "fact": "nam4",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It is a passerine, one of the tyrant flycatcher family, and has two recognised subspecies.",
+   "key_sha256": "6cb478ed5a3062a334b4b30a71dde21e6fbd60f2ed938c85dc45bc384ec3b065",
+   "note": "The grounds say it is \"a passerine […]\" and \"has two recognized subspecies\".",
+   "rests_on": [
+    "wp:lead/p1/s1",
+    "wp:Taxonomy/p2/s1"
+   ]
+  },
+  {
+   "bird": "Myiarchus cinerascens",
+   "fact": "nam5",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "At times in the past it was counted as one species with Nutting’s flycatcher. But the two differ in form and in voice.",
+   "key_sha256": "10e3eafcaefabcb00071d4fd0093cbc346a82a81cd73b411f261e87405f05ef3",
+   "note": "The grounds say it \"has sometimes been […]\"; \"at times\" keeps the hedge \"sometimes\".",
+   "rests_on": [
+    "wp:Taxonomy/p1/s4"
+   ]
+  },
+  {
+   "bird": "Myiarchus cinerascens",
+   "fact": "nam5b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Whether those two species interbreed is not agreed.",
+   "key_sha256": "e47fd9f6d2146e22adf5e89968982159492b2eef7aaffd5cd425b1120ee30565",
+   "note": "The grounds say \"There is disagreement […].\"",
+   "rests_on": [
+    "wp:Taxonomy/p1/s5"
+   ]
+  },
+  {
+   "bird": "Myiarchus cinerascens",
+   "fact": "note-1",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "A beetle stands for “insects” and a cherry for “fruit”. Both are Wikipedia’s words.",
+   "key_sha256": "a8ea49d6f219f762deb024f4da6d55bc21bbb1db25890ffa7cc8edd4a4f9fe1c",
+   "note": "The words \"insects\" and \"fruit\" both stand in the sentence \"It also takes […].\" The pictures are the flying-beetle (held as a stand-in) and the cherry (its reading came back empty).",
+   "rests_on": [
+    "wp:Feeding/p1/s3",
+    "wp:Feeding/p1/s3"
+   ]
+  },
+  {
+   "bird": "Myiarchus cinerascens",
+   "fact": "note-2",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “N. to Oregon, Wyoming, Colorado, Utah, and Nevada”, and the map does not draw it: a limit (“N. to”): the book says how far north the range goes; the five states lie inside the United States, which is filled already.",
+   "key_sha256": "e7126d0ffe845bcb963c64fd75939c7084b6d8911279a1fb10ffbb7100cd7339",
+   "note": "The book has \"N. to Oregon, Wyoming, Colorado, Utah, and Nevada\", a northward limit. The five states lie within the United States, which the map fills already.",
+   "rests_on": [
+    "range2"
+   ]
+  },
+  {
+   "bird": "Myiarchus cinerascens",
+   "fact": "note-3",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “to Guatemala”, and the map does not draw it: a limit (“S. … to”): the book says how far south the range runs, and a name after such words is an end of the range, not a place of its own.",
+   "key_sha256": "34cc4d0baf812308eeaa77a2f7d14b7f11d035048ea54ba8345545abddf18342",
+   "note": "\"S. through Mexico to Guatemala\": Guatemala stands after \"to\" as the southern end of the range, so it is a limit, not a place the book says the bird lives.",
+   "rests_on": [
+    "range2"
+   ]
+  },
+  {
+   "bird": "Myiarchus cinerascens",
+   "fact": "note-4",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “W. from western Texas through New Mexico, Arizona, Southern and Lower California to the Pacific”, and the map does not draw it: a direction with its limits (“W. from … to”): the book says how the range runs westward to the ocean; Texas, New Mexico, Arizona and California lie inside the United States, which is filled already, and Lower California, an old name for the peninsula of Baja California, inside Mexico, which is filled too.",
+   "key_sha256": "ee88f26a456a719bd03000c7376c4d4a6274a6d8aacdf88e4aa6d6742892020f",
+   "note": "\"W. from western Texas through New Mexico, Arizona, Southern and Lower California to the Pacific\" is a direction with its limits. The places named lie within the filled United States and Mexico.",
+   "rests_on": [
+    "range2"
+   ]
+  },
+  {
+   "bird": "Myiarchus cinerascens",
+   "fact": "note-5",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “said to winter in the Lower Colorado valley, U. S.”, and the map does not draw it: a hedge (“said to”) and a river valley: the book only passes the report on, and no area of the map’s set has that name.",
+   "key_sha256": "4b73e829f6a35b090920c9323deeae73927bacf80e99d549e9fd75d3fba3e7bd",
+   "note": "\"said to winter in the Lower Colorado valley, U. S.\" is hedged by \"said to\" and names a river valley, which is not an area of the map's set.",
+   "rests_on": [
+    "range2"
+   ]
+  },
+  {
+   "bird": "Myiarchus cinerascens",
+   "fact": "note-6",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The map is filled from a 1903 book: the United States, without Alaska and Hawaii, as a breeding land, and Mexico. Each is filled whole, also the east of the United States, though the book’s words are “Western U. S.” and the lines below have the bird breed in the west and reach the east coast only as a wanderer. Honduras, the far end of the winter range in the second line below, would stand apart from the filled lands and is not filled.",
+   "key_sha256": "ea5ba1d6fc7b975b0b68213fdb66513f4fb7d38afa286dfed7169aceffe4a04e",
+   "note": "The map fills Mexico under Lives and United States (main part) under Breeds, although the book says \"Western U. S.\". Wikipedia's lines give breeding \"from the western […]\", and single birds \"as far away […]\". Honduras does not touch the filled lands.",
+   "rests_on": [
+    "range2",
+    "range2",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s2",
+    "wp:Distribution_and_habitat/p1/s3"
+   ]
+  },
+  {
+   "bird": "Myiarchus cinerascens",
+   "fact": "map-1",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “United States (main part)” (a subunit of the map’s set) is filled whole and listed under “Breeds”, for these words of the book: “Western U. S.”. The legend’s word rests on: “ordinarily comes over our border early in March, passes on in that month and April, and lays in May and June”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "31b9d135aa1f51f46265de0ca7b8214bcfec501e814ac922cda684a38fcdf60e",
+   "note": "\"Western U. S.\" names the United States, and \"comes over our border ... lays in May and June\" carries Breeds. The book means only the west, which is no fault under the rule.",
+   "rests_on": [
+    "range2"
+   ]
+  },
+  {
+   "bird": "Myiarchus cinerascens",
+   "fact": "map-2",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Mexico” (a country of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “through Mexico”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "7727fb6ee6f237ef0d46403db6b8ddfc6e014e7a422da0749e74af1cda115174",
+   "note": "\"S. through Mexico to Guatemala\" says the range runs through Mexico, so the bird is found there, which carries Lives. The limit is Guatemala, not Mexico.",
+   "rests_on": [
+    "range2"
+   ]
+  },
+  {
+   "bird": "Myiarchus cinerascens",
+   "fact": "status-read-1",
+   "kind": "status",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wikidata gives this bird the Red List status “least concern” (from the Red List’s edition of 2021). The sentence of Wikipedia’s given as the ground states no other Red List status of the bird, and no newer year for its Red List status: the page need not show it beside Wikidata’s.",
+   "key_sha256": "e9a927811d6dd2c81b96633e14bc3960f3879a4b7ba297f870be345f7c3e09a2",
+   "note": "The sentence states only \"listed as a […]\" and gives no year.",
+   "rests_on": [
+    "wp:Conservation_and_threats/p1/s1"
+   ]
+  },
+  {
+   "bird": "Myiarchus cinerascens",
+   "fact": "label-1",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Hunting from a perch",
+   "key_sha256": "a85f1b1980f11a46564b754de0f1cd06d55d8e7ab357eb8429bbe4a854f281eb",
+   "note": "The grounds say it \"flies from a […]\" and \"often moves on […]\", so the title says nothing beyond what stands under it.",
+   "rests_on": [
+    "wp:Feeding/p1/s1",
+    "wp:Feeding/p1/s1",
+    "wp:Feeding/p1/s2"
+   ]
+  },
+  {
+   "bird": "Myiarchus cinerascens",
+   "fact": "label-2",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its length",
+   "key_sha256": "7b181a9e7ad783abb8c0a549b3620d3360935bab9a22f24a6adfded18f22be98",
+   "note": "The figure 19–22 cm is given in the sentence as \"(19 to 22 […]\", so the row's name matches.",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Myiarchus cinerascens",
+   "fact": "label-3",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its wings, spread",
+   "key_sha256": "cca853611922388dee899e8435369cf1cc64c3ec791f433684d4d9e0f0376db7",
+   "note": "The row stands over 30–32 cm, which the sentence gives as the bird's wingspan: \"a wingspan of […])\".",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Myiarchus cinerascens",
+   "fact": "label-4",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Size and look",
+   "key_sha256": "77f3ceffe526c63d8b43971387dbf4e14676e1e402161222112ddb6b57716a9c",
+   "note": "The part holds length, wingspan, mass and plumage, all from the grounds (\"measuring … in length\", \"upperparts are olive brown\", Coues's description). \"Size and look\" claims nothing more.",
+   "rests_on": [
+    "wp:Description/p1/s1",
+    "wp:Description/p1/s1",
+    "wp:Description/p1/s1",
+    "wp:Description/p1/s2",
+    "wp:Description/p1/s3",
+    "wp:Description/p1/s4",
+    "look1",
+    "wp:Description/p1/s5",
+    "wp:Description/p1/s6",
+    "size1"
+   ]
+  },
+  {
+   "bird": "Myiarchus cinerascens",
+   "fact": "label-5",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "A 1903 book says:",
+   "key_sha256": "7bea0f99f837c7225952ec80ae32413139c8fb8ef913348246bde0c1bb3d7e50",
+   "note": "The figure \"3–6, usually 4\" is from Coues, Key to North American Birds, 1903, p. 520, a book of 1903 as the line says.",
+   "rests_on": [
+    "range2"
+   ]
+  },
+  {
+   "bird": "Myiarchus cinerascens",
+   "fact": "label-6",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "The months it lays in",
+   "key_sha256": "19544c11ec7804f340eb96353157eaa191e6cc9cb990767ea1d987b556579b63",
+   "note": "The book says it \"lays in May and June\", so the name fits the figure.",
+   "rests_on": [
+    "range2"
+   ]
+  },
+  {
+   "bird": "Myiarchus cinerascens",
+   "fact": "label-7",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "A 1903 book’s words.",
+   "key_sha256": "98f0eb730a27f92f8a4465d50af5f5a1d9f41d88375e0c74c9fe4e45eb0eb741",
+   "note": "\"May and June\" is quoted from the 1903 book (Coues, p. 520), so the small line names the right kind of source and year.",
+   "rests_on": [
+    "range2"
+   ]
+  },
+  {
+   "bird": "Myiarchus cinerascens",
+   "fact": "label-8",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the game card, the nest is:",
+   "key_sha256": "ab247ea35f3b4496bdfdaa891b8f27a7c4b64e6c1a4f7c075638a52eb3e58d19",
+   "note": "The game card prints \"nest: cavity\", which is what the line introduces.",
+   "rests_on": [
+    "card:nest"
+   ]
+  },
+  {
+   "bird": "Myiarchus cinerascens",
+   "fact": "label-9",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its calls, in Wikipedia’s words",
+   "key_sha256": "8d651e7b26bf8e895be58db15b0afc2e247d881bdcb123991c666a12626903b7",
+   "note": "The block quotes the article's own words for the calls: \"a burry […]\".",
+   "rests_on": [
+    "wp:Vocalizations/p1/s1"
+   ]
+  },
+  {
+   "bird": "Myiarchus cinerascens",
+   "fact": "label-10",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its voice",
+   "key_sha256": "40d523d0e3d4c5665a32e819efc72c35a6c49994a9f156e883efb0d6dc76a2fe",
+   "note": "The part holds only the calls and how they separate it from similar Myiarchus species: \"separated … by its calls\".",
+   "rests_on": [
+    "wp:Vocalizations/p1/s1",
+    "wp:Vocalizations/p1/s1"
+   ]
+  },
+  {
+   "bird": "Myiarchus cinerascens",
+   "fact": "label-11",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Where it lives",
+   "key_sha256": "34d116a2d1bc4e2fe1a22043d07a1b8fffb9adeb3442f1612409e66cdc414ac4",
+   "note": "The part gives the range, breeding range, wintering area, migration and wandering from the article and from Coues 1903. \"Where it lives\" is a general title for these and claims nothing beyond them.",
+   "rests_on": [
+    "range2",
+    "range2",
+    "range2",
+    "range2",
+    "range2",
+    "range2",
+    "range2",
+    "range2",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s2",
+    "range2",
+    "wp:Distribution_and_habitat/p1/s3",
+    "range2"
+   ]
+  },
+  {
+   "bird": "Myiarchus cinerascens",
+   "fact": "look2",
+   "kind": "say",
+   "round": "602",
+   "verdict": "true",
+   "line": "The outer webs of its wings and of its brown tail feathers are rufous, and it has two dull wing bars. Male and female are much alike.",
+   "key_sha256": "603f193bd15da550fc43118056897e99ba1eb4bf6abb11beb2329f5f47d80050",
+   "note": "The grounds say \"The brown tail […]\" and \"The sexes are similar\". The line restates this with nothing added.",
+   "rests_on": [
+    "wp:Description/p1/s5",
+    "wp:Description/p1/s6"
+   ]
+  },
+  {
+   "bird": "Myiarchus cinerascens",
+   "fact": "clutch",
+   "kind": "fig",
+   "round": "602",
+   "verdict": "true",
+   "line": "Eggs in a clutch, normally: 3–4 eggs",
+   "key_sha256": "0af542356d53d84b774c4b44773af56f0d00600e98e7eb9c10847331931a63ff",
+   "note": "The grounds say \"the normal clutch […]\". That matches the figure 3–4 eggs and its name \"Eggs in a clutch, normally\".",
+   "rests_on": [
+    "wp:Breeding/p1/s1"
+   ]
+  },
+  {
+   "bird": "Myiarchus cinerascens",
+   "fact": "label-4",
+   "kind": "label",
+   "round": "602",
+   "verdict": "true",
+   "line": "Size and look",
+   "key_sha256": "17bffcc2e8c53a4cf32371a275437ac3bcd4f5582345ea2e3c11a54bc83de844",
+   "note": "The title stands over the length, wingspan and mass, the descriptions of plumage and shape, and the 1903 comparison of size. \"Size and look\" claims nothing more than these.",
+   "rests_on": [
+    "wp:Description/p1/s1",
+    "wp:Description/p1/s1",
+    "wp:Description/p1/s1",
+    "wp:Description/p1/s2",
+    "wp:Description/p1/s3",
+    "wp:Description/p1/s4",
+    "look1",
+    "wp:Description/p1/s5",
+    "wp:Description/p1/s6",
+    "size1"
+   ]
+  },
+  {
+   "bird": "Myiarchus cinerascens",
+   "fact": "label-5",
+   "kind": "label",
+   "round": "602",
+   "verdict": "true",
+   "line": "A 1903 book says:",
+   "key_sha256": "165047141677153e5fee331f7d6421428109f9aad4e98684d0176edc922ac2a5",
+   "note": "The figure \"3–6, usually 4\" comes from Coues, Key to North American Birds, vol. 1, 1903, where the eggs \"number 3–6, usually 4\". Book and year are as the grounds show.",
+   "rests_on": [
+    "range2"
+   ]
+  },
+  {
+   "bird": "Myiarchus cinerascens",
+   "fact": "note-1",
+   "kind": "note",
+   "round": "610",
+   "verdict": "true",
+   "line": "A beetle stands for “insects” and a cherry for “fruit”. Both are Wikipedia’s words.",
+   "key_sha256": "ee0240f6c87208f54d5682023e5fc4ab887a9e4924262911a450008cccbe884a",
+   "note": "Both words appear in the sentence \"It also takes […].\" The line only says the beetle stands for \"insects\", which fits the stand-in reading of the picture, and that the cherry stands for \"fruit\".",
+   "rests_on": [
+    "wp:Feeding/p1/s3",
+    "wp:Feeding/p1/s3"
+   ]
+  }
+ ]
+}

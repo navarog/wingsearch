@@ -1,0 +1,26 @@
+# The 44 birds whose Wikidata item is odd: the answers (6 Dec 2026)
+
+For whoever builds a batch of pages. The list is `lists/THE-44.tsv`, a copy of the list as the search for these birds made it
+(one line a bird, column `recommendation`) with `THE-44.md` and the seven decisions W1 to W7 in
+the report of that search (neither is kept here). The answer that was given, word for word:
+
+- "**W1:** yes. A Wikidata synonym statement without a reference may be the ground for taking a status or an
+  article from the tied item. The page says under which name Wikidata holds it."
+- "**UNTIED (3):** the site's own species link is tie enough. Say so on the page."
+- "**NO-ARTICLE (card 99):** take the link as it stands, and say the article is under that title."
+- "**The rest:** take your recommendation in each line, including the two-step ties, the preferred statement,
+  the newer edition, and the split note on card 178."
+- "Build these into the page batches."
+
+## How a batch applies it
+- A bird of the 44 is built as its line's `recommendation` says, with these two changes to the lines:
+  - **Cards 211, 399 and 708 (kind UNTIED) are no longer held back** (W3, way (a)): 211 takes its status from
+    the card's own item and its article from the other item; 708 takes both from the other item; 399 takes
+    both from the species' item, and the page says that the card names a subspecies where Wikidata holds a
+    species. Each page says that the tie is the site's own species link.
+  - **Card 99 (kind NO-ARTICLE) takes the link as it stands** (W7, way (a)): the article is the one the title
+    leads to, the page says under which title the article stands, and the status of the tied item is kept.
+- Wherever a status or an article comes from another item than the card's own, the page says under which name
+  Wikidata holds it. The tie itself is never shown as a fact.
+- The 21 birds without a status with a reference keep "Wikidata gives no status with a reference".
+- Nothing else of the batch rules changes (sources, one style, every fact cited, no map with a border).

@@ -1,0 +1,469 @@
+{
+ "schema": "bird-side/1",
+ "scientific": "Platalea regia",
+ "common": "Royal Spoonbill",
+ "card": {
+  "id": 335,
+  "common": "Royal Spoonbill",
+  "set": "oceania",
+  "points": 4.0,
+  "wingspan_cm": 120,
+  "egg_limit": 2.0,
+  "nest": "platform",
+  "habitats": [
+   "wetland"
+  ],
+  "food": {
+   "invertebrate": 1,
+   "fish": 1
+  },
+  "food_or": false,
+  "food_alt": false,
+  "continents": [
+   "Asia",
+   "Oceania"
+  ],
+  "fact_line": "Spoonbills nest in colonies, often alongside many other water birds.",
+  "power": "Draw 1 face-up [card] from the tray with a [platform] or [star] nest. You may reset or refill the tray before doing so.",
+  "color": "brown",
+  "predator": false,
+  "from": "the site’s repository (github.com/navarog/wingsearch), src/assets/data/master.json at commit a9ccdc7 of its master branch (4 Dec 2026, 18:32 UTC)"
+ },
+ "names": [],
+ "headings": [
+  {
+   "id": "s",
+   "volume": "gould1865-2",
+   "leaf": 299,
+   "page": "287",
+   "lines": [
+    [
+     299,
+     7
+    ],
+    [
+     299,
+     8
+    ]
+   ],
+   "parts": [
+    {
+     "leaf": 299,
+     "page": "287",
+     "text_layer": "Sp. 541. PLATALEA REGIA, Gould. Roya Spoon,it.",
+     "text": "Sp. 541. PLATALEA REGIA, Gould. Royal Spoonbill.",
+     "differences": [
+      {
+       "text_layer": "Roya Spoon,it.",
+       "scan": "Royal Spoonbill."
+      }
+     ]
+    }
+   ],
+   "level": "species",
+   "speaks_of": "“Platalea regia, Gould”, “Royal Spoonbill”: the card’s bird under the card’s own names",
+   "scan": "https://archive.org/details/handbooktobirdso02gou/page/n298/mode/1up",
+   "note": "The print sets the English name in capitals and small capitals; it is set here with small letters after the first of each word.",
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  }
+ ],
+ "items": [
+  {
+   "id": "nest1",
+   "kind": "quotation",
+   "volume": "gould1865-2",
+   "leaf": 299,
+   "page": "287",
+   "lines": [
+    [
+     299,
+     16
+    ],
+    [
+     299,
+     20
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 299,
+     "page": "287",
+     "text_layer": "The fine crest which adorns the head is, doubtless, only assumed during the pairing and breeding season, as I have seen adult specimens both with and without these feathers, and this is precisely the case with the European bird.",
+     "text": "The fine crest which adorns the head is, doubtless, only assumed during the pairing and breeding season, as I have seen adult specimens both with and without these feathers, and this is precisely the case with the European bird.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/handbooktobirdso02gou/page/n298/mode/1up",
+   "scans": [
+    "https://archive.org/details/handbooktobirdso02gou/page/n298/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "range1",
+   "kind": "quotation",
+   "volume": "gould1865-2",
+   "leaf": 299,
+   "page": "287",
+   "lines": [
+    [
+     299,
+     21
+    ],
+    [
+     299,
+     24
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 299,
+     "page": "287",
+     "text_layer": "The Royal Spoonbill is tolerably common on the eastern and northern coast of Australia, and I have been informed that, although a rare visitant there, it has been killed within the colony of New South Wales.",
+     "text": "The Royal Spoonbill is tolerably common on the eastern and northern coast of Australia, and I have been informed that, although a rare visitant there, it has been killed within the colony of New South Wales.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/handbooktobirdso02gou/page/n298/mode/1up",
+   "scans": [
+    "https://archive.org/details/handbooktobirdso02gou/page/n298/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "range2",
+   "kind": "quotation",
+   "volume": "gould1865-2",
+   "leaf": 299,
+   "page": "287",
+   "lines": [
+    [
+     299,
+     24
+    ],
+    [
+     299,
+     26
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 299,
+     "page": "287",
+     "text_layer": "All my specimens were procured at Moreton Bay, and I have seen others from Port Essington.",
+     "text": "All my specimens were procured at Moreton Bay, and I have seen others from Port Essington.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/handbooktobirdso02gou/page/n298/mode/1up",
+   "scans": [
+    "https://archive.org/details/handbooktobirdso02gou/page/n298/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "food1",
+   "kind": "quotation",
+   "volume": "gould1865-2",
+   "leaf": 299,
+   "page": "287",
+   "lines": [
+    [
+     299,
+     26
+    ],
+    [
+     300,
+     2
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 299,
+     "page": "287",
+     "text_layer": "In its habits and disposition it as closely assimilates to its European prototype as it does in general appearance, for, like that bird, it takes wp its abode on the margin of those marshy inlets of the sea that run for a considerable distance into the interior, and on the banks of rivers and lakes, and feeds upon small-shelled mollusks, frogs, insects and the",
+     "text": "In its habits and disposition it as closely assimilates to its European prototype as it does in general appearance, for, like that bird, it takes up its abode on the margin of those marshy inlets of the sea that run for a considerable distance into the interior, and on the banks of rivers and lakes, and feeds upon small-shelled mollusks, frogs, insects and the",
+     "differences": [
+      {
+       "text_layer": "it takes wp its",
+       "scan": "it takes up its"
+      }
+     ]
+    },
+    {
+     "leaf": 300,
+     "page": "288",
+     "text_layer": "fry of fish, which are readily taken by its beautifully organized bill.",
+     "text": "fry of fish, which are readily taken by its beautifully organized bill.",
+     "differences": [],
+     "joins": "continues"
+    }
+   ],
+   "scan": "https://archive.org/details/handbooktobirdso02gou/page/n298/mode/1up",
+   "scans": [
+    "https://archive.org/details/handbooktobirdso02gou/page/n298/mode/1up",
+    "https://archive.org/details/handbooktobirdso02gou/page/n299/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "size3",
+   "kind": "quotation",
+   "volume": "gould1865-2",
+   "leaf": 300,
+   "page": "288",
+   "lines": [
+    [
+     300,
+     3
+    ],
+    [
+     300,
+     6
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 300,
+     "page": "288",
+     "text_layer": "But little difference exists in the outward appearance of the sexes, both having the ornamental crest, which at the will of the bird is spread out on all sides, and droops gracefully over the back of the neck.",
+     "text": "But little difference exists in the outward appearance of the sexes, both having the ornamental crest, which at the will of the bird is spread out on all sides, and droops gracefully over the back of the neck.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/handbooktobirdso02gou/page/n299/mode/1up",
+   "scans": [
+    "https://archive.org/details/handbooktobirdso02gou/page/n299/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "size1",
+   "kind": "quotation",
+   "volume": "gould1865-2",
+   "leaf": 300,
+   "page": "288",
+   "lines": [
+    [
+     300,
+     7
+    ],
+    [
+     300,
+     9
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 300,
+     "page": "288",
+     "text_layer": "The whole of the plumage is white; bill, face, legs, and feet black; on the crown of the head and over each eye a triangular mark of orange; eye red.",
+     "text": "The whole of the plumage is white; bill, face, legs, and feet black; on the crown of the head and over each eye a triangular mark of orange; eye red.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/handbooktobirdso02gou/page/n299/mode/1up",
+   "scans": [
+    "https://archive.org/details/handbooktobirdso02gou/page/n299/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "size2",
+   "kind": "quotation",
+   "volume": "gould1865-2",
+   "leaf": 300,
+   "page": "288",
+   "lines": [
+    [
+     300,
+     10
+    ],
+    [
+     300,
+     10
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 300,
+     "page": "288",
+     "text_layer": "Total length 29 inches; bill 83; wing 15; tail 53; tarsi 55.",
+     "text": "Total length 29 inches; bill 8½; wing 15; tail 5½; tarsi 5½.",
+     "differences": [
+      {
+       "text_layer": "bill 83;",
+       "scan": "bill 8½;"
+      },
+      {
+       "text_layer": "tail 53;",
+       "scan": "tail 5½;"
+      },
+      {
+       "text_layer": "tarsi 55.",
+       "scan": "tarsi 5½."
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/handbooktobirdso02gou/page/n299/mode/1up",
+   "scans": [
+    "https://archive.org/details/handbooktobirdso02gou/page/n299/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 3 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "number1",
+   "kind": "number",
+   "volume": "gould1865-2",
+   "leaf": 300,
+   "page": "288",
+   "lines": [
+    [
+     300,
+     10
+    ],
+    [
+     300,
+     10
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 300,
+     "page": "288",
+     "text_layer": "Total length 29 inches",
+     "text": "Total length 29 inches",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/handbooktobirdso02gou/page/n299/mode/1up",
+   "scans": [
+    "https://archive.org/details/handbooktobirdso02gou/page/n299/mode/1up"
+   ],
+   "label": "Total length",
+   "value": "29",
+   "unit": "inches",
+   "conversion": {
+    "unit": "cm",
+    "factor": 2.54,
+    "decimals": 1,
+    "value": "73.7",
+    "how": "1 inch = 2.54 cm"
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  }
+ ],
+ "page": {
+  "new_layout": {
+   "all": {
+    "items": [
+     "nest1",
+     "range1",
+     "range2",
+     "food1",
+     "size3",
+     "size1",
+     "size2",
+     "number1"
+    ]
+   }
+  }
+ },
+ "left_out": [],
+ "dropped": [
+  {
+   "item": "name1",
+   "leaf": 299,
+   "parts": [
+    [
+     "Platalea regia, Gould,",
+     "vi. pl. 50."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  }
+ ],
+ "uses": [
+  "nest1",
+  "range1",
+  "range2",
+  "food1",
+  "size3",
+  "size1",
+  "size2",
+  "number1"
+ ]
+}

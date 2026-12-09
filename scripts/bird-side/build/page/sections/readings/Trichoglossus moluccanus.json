@@ -1,0 +1,905 @@
+{
+ "about": "A second reader’s verdict on every line, note, title and name of a page in sections. Each reading is held to the very words read: “key_sha256” is the SHA-256 of the line, then “ ⟵ ”, then the words it rests on joined by “ ¦ ” (sections.reading_key); the generator makes those words anew from the pinned sources and looks the hash up. “rests_on” names where those words stand. The grounds themselves are not kept (they may be sentences of Wikipedia’s); a reader’s note is kept with any row of five words or more of such a sentence cut short. Written by tools/sections_readings.py.",
+ "readings": [
+  {
+   "bird": "Trichoglossus moluccanus",
+   "fact": "lead1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "This parrot’s feathers are very bright and full of colour: a deep blue head and belly, an orange-yellow chest, and green wings, back and tail.",
+   "key_sha256": "2ee8cc71e7759d3a0128eacbc47c994e25a7a01e46ef042ccbdd413084b9444d",
+   "note": "Grounds: 'very bright and colorful', 'head is deep blue', 'belly is deep blue', 'chest is orange/yellow', and 'wings, back, and […]. The line adds nothing beyond these.",
+   "rests_on": [
+    "wp:Description/p1/s1",
+    "wp:Description/p1/s2",
+    "wp:Description/p1/s3",
+    "wp:Description/p1/s4",
+    "wp:Description/p1/s5"
+   ]
+  },
+  {
+   "bird": "Trichoglossus moluccanus",
+   "fact": "lead1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A greenish-yellow collar crosses the back of its neck.",
+   "key_sha256": "5f382e1721b02c36fd0aa1fb6e4f53ae077c73b4c68850ad9bd3a264fa7e1d5c",
+   "note": "'a greenish-yellow […]': a nuchal collar is one at the back of the neck.",
+   "rests_on": [
+    "wp:Description/p1/s3"
+   ]
+  },
+  {
+   "bird": "Trichoglossus moluccanus",
+   "fact": "lead2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "When it flies, a yellow bar on the wing stands out clearly against the red feathers under the wing.",
+   "key_sha256": "fb4f5fee349742ec3100581b1a3f5999e0009a50f95fe45f198bf894439eb72a",
+   "note": "'In flight, a […].' The red underwing coverts are the red feathers under the wing.",
+   "rests_on": [
+    "wp:Description/p1/s6"
+   ]
+  },
+  {
+   "bird": "Trichoglossus moluccanus",
+   "fact": "lead3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A young bird’s beak is black. Little by little it brightens, until it is the orange of a grown bird’s.",
+   "key_sha256": "bfaad5a98d4d4131b0072900cb49222b3bc585fba60ae841e1cc5295caa7cc0e",
+   "note": "'Juveniles have a […].'",
+   "rests_on": [
+    "wp:Description/p2/s1"
+   ]
+  },
+  {
+   "bird": "Trichoglossus moluccanus",
+   "fact": "lead4",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Males and females look the same: there is little for the eye to tell them apart by.",
+   "key_sha256": "2b9af72e64348739ea46d6e8b87cd5ca630bf8aa3cfc1c043ec0c2e52e16f1ab",
+   "note": "'Males and females […].'",
+   "rests_on": [
+    "wp:Description/p1/s7",
+    "wp:Description/p4/s2"
+   ]
+  },
+  {
+   "bird": "Trichoglossus moluccanus",
+   "fact": "lead4b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "To learn a bird’s sex, a vet operates on it, or a feather is tested for its DNA.",
+   "key_sha256": "6097f544cdf990ea3e1782011de10fa9d58c742c84fc59edac28622b06e415cd",
+   "note": "'surgical sexing by […]'. 'A vet operates on it' is plainer wording for surgical sexing.",
+   "rests_on": [
+    "wp:Description/p4/s2"
+   ]
+  },
+  {
+   "bird": "Trichoglossus moluccanus",
+   "fact": "len",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "How long, tail included: 25–30 cm",
+   "key_sha256": "f4344a76e77d899adfe2b916ed662b6b1bd0cca1b7938c7b1cf68498c7266152",
+   "note": "'length ranging from […] ... including the tail'. The number, unit, span and name all match.",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Trichoglossus moluccanus",
+   "fact": "weight",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "How heavy: 75–157 g",
+   "key_sha256": "8a899861541fff623e3d360ada7d6817fdfc016c812f033b03d6804a1b7c250a",
+   "note": "'the weight varies […]'. The number, unit and span match.",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Trichoglossus moluccanus",
+   "fact": "size1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Among parrots it is one of medium size.",
+   "key_sha256": "ffd9d1d4ac8aada5d94a8f9a2e24788cda5c03d631e665fc4361b6b8e5b6868c",
+   "note": "'The rainbow lorikeet […]'.",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Trichoglossus moluccanus",
+   "fact": "hab1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It lives in rainforest, in woodland and in the bush along the coast. Shrubland, wetlands and some places that people have made are home to it too.",
+   "key_sha256": "54f205baf514892dcd796a6f73fd22552e38bb337078c69f243bcab7e2772648",
+   "note": "'rainforest, coastal bush […]' and 'shrubland, wetlands and […]'. Leaving out 'forest' is no fault, and the hedge 'some' is kept.",
+   "rests_on": [
+    "wp:lead/p1/s3",
+    "wp:Range_and_habitat/p1/s2"
+   ]
+  },
+  {
+   "bird": "Trichoglossus moluccanus",
+   "fact": "hab3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1848 book, which calls this bird Swainson’s Lorikeet, says it kept so strictly to forests of eucalyptus trees that its writer could not recall meeting it in any other.",
+   "key_sha256": "5dc96c1b0bec6b968fb98e4f96d57d4bfd38901bcdf1a0c6ff7ad42fbfcfdb6d",
+   "note": "The 1848 Gould volume heads the account 'Swainson’s Lorikeet' and says 'so exclusively is it confined to the forests composed of those trees, that I do not recollect to have met with it in any other'.",
+   "rests_on": [
+    "food1",
+    "H:s"
+   ]
+  },
+  {
+   "bird": "Trichoglossus moluccanus",
+   "fact": "food1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Most of what it eats is nectar, pollen and fruit.",
+   "key_sha256": "55880aec91a71c47ffce23cc29da4e140c409d93ae3730ad70cf55cfdd8f3a61",
+   "note": "'feed mainly on […]': 'most of what it eats' keeps the hedge 'mainly'.",
+   "rests_on": [
+    "wp:Diet/p1/s1"
+   ]
+  },
+  {
+   "bird": "Trichoglossus moluccanus",
+   "fact": "food1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its tongue is made for this diet: the tip has a special part that collects nectar and pollen out of flowers.",
+   "key_sha256": "0f2f38c44f555b156f1f99bfc86b8c510c6d513e383a9fcc3bda4ebc4cdb33aa",
+   "note": "'a tongue adapted […]' and 'The end of […]'.",
+   "rests_on": [
+    "wp:Diet/p1/s1",
+    "wp:Diet/p1/s2"
+   ]
+  },
+  {
+   "bird": "Trichoglossus moluccanus",
+   "fact": "food2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In Australia, eucalyptus nectar is an important food for it.",
+   "key_sha256": "38b8885c7a536a8e115923ce86720b67c7cb0da2d59be3ec294dfb1605aa9a38",
+   "note": "'Nectar from eucalyptus […]'.",
+   "rests_on": [
+    "wp:Diet/p1/s3"
+   ]
+  },
+  {
+   "bird": "Trichoglossus moluccanus",
+   "fact": "food2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1848 book says the flowers of the many kinds of eucalyptus gave the bird food in plenty.",
+   "key_sha256": "48738aa3168ad03b1bf458fc35b3ee54ab11e497f31fd6a98495856c05ab758b",
+   "note": "Gould 1848: 'The flowers of the various species of Eucalypti furnish this bird with an abundant supply of food'.",
+   "rests_on": [
+    "food1"
+   ]
+  },
+  {
+   "bird": "Trichoglossus moluccanus",
+   "fact": "food3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Many people in Sydney give the half-tame lorikeets in their backyards bread, or bread with honey on it. That is poor food for them, and it can harm the health and the growing feathers of young birds.",
+   "key_sha256": "d2bd66addb2ded467e97c0e24df421039507bb3aefd249ca02fd790641352ec6",
+   "note": "'Semitame lorikeets are […]... many people... feed them bread […]' and 'inadequate source... can lead to […]'.",
+   "rests_on": [
+    "wp:Diet/p3/s1",
+    "wp:Diet/p3/s2"
+   ]
+  },
+  {
+   "bird": "Trichoglossus moluccanus",
+   "fact": "clutch",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Eggs in a clutch: 1–3 eggs",
+   "key_sha256": "3858a57838df074c1791012c5c96c3fc341140a6159788893d477157f6d61387",
+   "note": "'The clutch size […]'.",
+   "rests_on": [
+    "wp:Breeding/p1/s6"
+   ]
+  },
+  {
+   "bird": "Trichoglossus moluccanus",
+   "fact": "incub",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Days the eggs are sat on: about 25 days",
+   "key_sha256": "3cfee81e12ac782a54881f7d9836e5764254404f73f08e03407195a017e5c962",
+   "note": "'incubated for around […]': 'about' keeps the hedge 'around'.",
+   "rests_on": [
+    "wp:Breeding/p1/s6"
+   ]
+  },
+  {
+   "bird": "Trichoglossus moluccanus",
+   "fact": "nest1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its nest can be in a hollow of a tall tree such as a eucalypt, in a palm trunk, or at an overhanging rock: the places vary.",
+   "key_sha256": "213ea8e6150cd620c8b3882314364dfdc23052ee8dde2985efd9d7a2335d50ce",
+   "note": "'Nesting sites are […]'.",
+   "rests_on": [
+    "wp:Breeding/p1/s3"
+   ]
+  },
+  {
+   "bird": "Trichoglossus moluccanus",
+   "fact": "nest1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The writer of an 1848 book did not manage to get its eggs. Aboriginal people told him that they are laid in holes of the largest eucalyptus trees.",
+   "key_sha256": "879e3ec48c95888e5f5e858855bd239988c135f9e896cca567e5815c14d05a66",
+   "note": "Gould 1848: 'I did not succeed in procuring its eggs; the natives informed me that... they are deposited in the holes of the largest Eucalypti'. The same work's 'Warrin, Aborigines of New South Wales' supports reading 'natives' as Aboriginal people.",
+   "rests_on": [
+    "nest1",
+    "range1"
+   ]
+  },
+  {
+   "bird": "Trichoglossus moluccanus",
+   "fact": "eggs1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Only the female sits on the eggs.",
+   "key_sha256": "e06be477ea93c9a99c226bdc25df2b699b615e510486341b818c2844b3b36185",
+   "note": "The ground says \"Incubation duties are […]\", which the line says plainly.",
+   "rests_on": [
+    "wp:Breeding/p1/s7"
+   ]
+  },
+  {
+   "bird": "Trichoglossus moluccanus",
+   "fact": "season",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In the south of Australia it usually breeds between August and January, from the end of winter into the first part of summer. Elsewhere in Australia it has been found breeding in every month but March.",
+   "key_sha256": "6f7270b6af78d0136c92324bff793a5884542bca9a845250629807a6b41f7e96",
+   "note": "The grounds give \"usually occurs from […])\" for southern Australia and \"recorded in every […]\" elsewhere. The hedge and the span are kept.",
+   "rests_on": [
+    "wp:Breeding/p1/s1",
+    "wp:Breeding/p1/s2"
+   ]
+  },
+  {
+   "bird": "Trichoglossus moluccanus",
+   "fact": "season-b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1848 book gives September to January as the time when the eggs are sat on.",
+   "key_sha256": "6005b44dc58a389b4e7147c33acbb6674c635d42045ec142a43b438b13c591fd",
+   "note": "Gould's 1848 book gives \"the period of incubation being from September to January\". The line rightly says only that the book gives this, though the book has it from what \"the natives informed me\".",
+   "rests_on": [
+    "nest1"
+   ]
+  },
+  {
+   "bird": "Trichoglossus moluccanus",
+   "fact": "beh1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It mostly keeps to one mate. A pair stays together for a long time, perhaps for life.",
+   "key_sha256": "33c8495ed8e85a93042935f87111cce7ad6f047a7e2c6df66913270b22d97ac8",
+   "note": "The ground says \"mostly monogamous and […]\". The line keeps \"mostly\" and the hedge on life.",
+   "rests_on": [
+    "wp:Breeding/p2/s1"
+   ]
+  },
+  {
+   "bird": "Trichoglossus moluccanus",
+   "fact": "beh2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In many places wild birds have grown so used to people that they can be fed by hand: at campsites, for one, and in gardens in the suburbs.",
+   "key_sha256": "7750ba69640b8ce314b6c60329e9ad20a14c81d953fbcd4f031d6fe5e8b4bfc7",
+   "note": "The ground says \"In many places […]\". The line keeps the examples as examples.",
+   "rests_on": [
+    "wp:Diet/p2/s1"
+   ]
+  },
+  {
+   "bird": "Trichoglossus moluccanus",
+   "fact": "beh3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1848 book tells of the lorikeets it calls Trichoglossi, this bird among them: for some time after sunrise they feed so keenly that they are not easily scared off their trees.",
+   "key_sha256": "1ff988e49678ed2a44ca13af5faca084b3c00ef799ef46b3f411d23c452a15d1",
+   "note": "The ground says \"So intent are the Trichoglossi for some time after sunrise... not easily alarmed or made to quit the trees\". The passage stands on the book's page for T. Swainsonii, which bears out \"this bird among them\".",
+   "rests_on": [
+    "food2",
+    "H:s"
+   ]
+  },
+  {
+   "bird": "Trichoglossus moluccanus",
+   "fact": "beh3b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A gun fired right under them, it says, brings only one more scream, or sends them to the next branch, where they start feeding again.",
+   "key_sha256": "f4b78b4d536c78018bdda4c8a8f658cef783959897f76fcbe396f0ef748aaa14",
+   "note": "The ground says a gun \"discharged immediately beneath them has no other effect than to elicit an extra scream, or cause them to move to a neighbouring branch, where they again recommence feeding\".",
+   "rests_on": [
+    "food3"
+   ]
+  },
+  {
+   "bird": "Trichoglossus moluccanus",
+   "fact": "beh4",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1848 book says three or four kinds of bird were often seen in one flowering gum tree, and that the din of their “thousand voices” was beyond all describing.",
+   "key_sha256": "c6ab102a771865b3de76b4730792ef0e9e4978ccd6b3174947b6d50e1999dc3c",
+   "note": "The ground says \"three or four species being frequently seen on the same tree\" of flowering gums, and \"The incessant din produced by their thousand voices... baffles all description\". The 1848 book is rightly named.",
+   "rests_on": [
+    "voice1"
+   ]
+  },
+  {
+   "bird": "Trichoglossus moluccanus",
+   "fact": "which",
+   "kind": "say",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "New South Wales is filled whole, for the book’s words that the bird is numerous there. The book’s outline of the range, a part of the continent between two ends, is not drawn. Nor is Van Diemen’s Land: the bird’s visits there, the book says, did not seem to be regular or frequent.",
+   "key_sha256": "83050ee1289ee5bed03955bd753d5d808e15a2dfbd97183ff77a8095b9f0a9e7",
+   "note": "The NSW fill and the undrawn outline match the legend. But the map's grounds say only that Van Diemen's Land is \"Named in the book, not drawn\" and give no reason, while the line's colon offers \"do not appear to be either regular or frequent\" as the reason. The book also says \"It also occurs in Van Diemen's Land\".",
+   "rests_on": [
+    "nest1",
+    "range2",
+    "range3"
+   ]
+  },
+  {
+   "bird": "Trichoglossus moluccanus",
+   "fact": "rng1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its range follows the eastern coast of Australia. It starts in the north of Queensland, runs south across New South Wales, then turns west, across Victoria and into South Australia.",
+   "key_sha256": "64707e427e4c6f419f5c687ae22cf1fd6cfe9582db878368e97e6af62062ae4b",
+   "note": "The ground says \"found along the […]\".",
+   "rests_on": [
+    "wp:Range_and_habitat/p1/s1"
+   ]
+  },
+  {
+   "bird": "Trichoglossus moluccanus",
+   "fact": "rng2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1848 book knew it almost only in the south-east of the continent, between South Australia and Moreton Bay. Its writer had never heard of it farther west or farther north.",
+   "key_sha256": "13a63d81fe02d29bfd9e2115fe249cd2024f2131b733629ebabba3d6d6bae0d8",
+   "note": "Matches Gould 1848: \"so far as is yet known, is almost exclusively an inhabitant of the south-eastern portion… between South Australia and Moreton Bay\". It also matches \"I have never heard of its existence in any part westward of the former or northward of the latter.\"",
+   "rests_on": [
+    "range2"
+   ]
+  },
+  {
+   "bird": "Trichoglossus moluccanus",
+   "fact": "rng2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "The same book says it also came to Van Diemen’s Land, the old name of Tasmania, though its visits did not seem to be regular or frequent.",
+   "key_sha256": "3fc442620f4fc0508171de5ebb915d20ba0ccb23d48284a4ede0782197cbf448",
+   "note": "The book says \"It also occurs in Van Diemen's Land, but its visits… do not appear to be either regular or frequent\". The gloss \"the old name of Tasmania\" is not in the grounds.",
+   "rests_on": [
+    "range3"
+   ]
+  },
+  {
+   "bird": "Trichoglossus moluccanus",
+   "fact": "rng3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "People have brought it to other places as well: Hong Kong, Tasmania, Auckland in New Zealand and Perth in Western Australia.",
+   "key_sha256": "fdd5f7f1236bc2abd2d6bd98c74d8e88e32bddb91f091afc00f443c663a3bb2e",
+   "note": "\"introduced to Perth […]\" carries all four places.",
+   "rests_on": [
+    "wp:lead/p2/s1"
+   ]
+  },
+  {
+   "bird": "Trichoglossus moluccanus",
+   "fact": "rng3b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In the south-west of Western Australia it was let loose by accident in the 1960s, near a university. Since then it has been classed as a pest.",
+   "key_sha256": "1ecaac3096a25c03038faab564be7061c2cb28adb249893ab0d0f0b01baf2ab8",
+   "note": "\"accidentally released into […]\". Leaving out the university's name is no fault.",
+   "rests_on": [
+    "wp:As_a_pest/p2/s1"
+   ]
+  },
+  {
+   "bird": "Trichoglossus moluccanus",
+   "fact": "con1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the whole it is still widespread, and often common.",
+   "key_sha256": "3ada54e3a65b24b4a8337101f6d08e77f4d20e3f70b69c39cdb92d9c3f431425",
+   "note": "\"Overall, the rainbow […].\" The hedge \"often\" is kept.",
+   "rests_on": [
+    "wp:Status/p1/s1"
+   ]
+  },
+  {
+   "bird": "Trichoglossus moluccanus",
+   "fact": "con1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "BirdLife Australia runs a census every year. By that count, no bird in Australia is seen more often.",
+   "key_sha256": "59cea35d9477d2e1185e08756e216d99eb0b282ff2b5e277f7cd9d18ec3e9ca5",
+   "note": "\"According to the […].\" The line keeps the attribution to the census.",
+   "rests_on": [
+    "wp:Status/p1/s2"
+   ]
+  },
+  {
+   "bird": "Trichoglossus moluccanus",
+   "fact": "con2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Many owners of fruit orchards see it as a pest: it often flies in groups and strips trees of their fresh fruit.",
+   "key_sha256": "58469783d6d6e0b62172383ba673e0d6fa4576d5bd5bc7fed74e0042c4aa0e9f",
+   "note": "\"Many fruit orchard […].\"",
+   "rests_on": [
+    "wp:As_a_pest/p1/s1"
+   ]
+  },
+  {
+   "bird": "Trichoglossus moluccanus",
+   "fact": "con3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Every year a sickness strikes these birds in south-east Queensland and north-east New South Wales: thousands are paralysed and, above all, cannot fly or eat.",
+   "key_sha256": "554279a583af6639c9fb58eb3057ed879c2d62fe3e87d77136e938eb16c86e8e",
+   "note": "\"affects rainbow lorikeets […].\"",
+   "rests_on": [
+    "wp:Lorikeet_paralysis_syndrome/p1/s1"
+   ]
+  },
+  {
+   "bird": "Trichoglossus moluccanus",
+   "fact": "con3b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "What causes it is not certain. It comes only between October and June, so it is likely a kind of plant poisoning.",
+   "key_sha256": "97525d3410096f63a13eb9a5bac8387c3f7c4597735b52ab9ce5ba8ad7e76ad6",
+   "note": "The grounds give \"uncertain etiology\" and \"occurring only October–June… this likely is […]\". The hedge \"likely\" is kept.",
+   "rests_on": [
+    "wp:Lorikeet_paralysis_syndrome/p1/s1",
+    "wp:Lorikeet_paralysis_syndrome/p1/s2"
+   ]
+  },
+  {
+   "bird": "Trichoglossus moluccanus",
+   "fact": "ff1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Lorikeets in their thousands have made the wildlife sanctuary at Currumbin, in Queensland, well known. Each day a huge, noisy flock gathers there at about eight in the morning and about four in the afternoon.",
+   "key_sha256": "321ca41418adaca4fb33be9d5897b915c73f31b5b0fca1dd2ca6cfc2a66c9139",
+   "note": "\"Currumbin Wildlife Sanctuary […]\". Also \"Around 8 am […]\"; \"about\" matches \"Around\".",
+   "rests_on": [
+    "wp:Diet/p2/s2",
+    "wp:Diet/p2/s3"
+   ]
+  },
+  {
+   "bird": "Trichoglossus moluccanus",
+   "fact": "ff1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Visitors are encouraged to give them a nectar that is specially made, and often the birds land on people’s heads and arms to drink it.",
+   "key_sha256": "88d58b59dd9e90c9449d465c3c74612ce5b8b8a0bbd212a4a6ab211eb4bfc22c",
+   "note": "Matches \"Visitors are encouraged […]\". The hedge \"often\" is kept; dropping \"happily\" is only an omission.",
+   "rests_on": [
+    "wp:Diet/p2/s4"
+   ]
+  },
+  {
+   "bird": "Trichoglossus moluccanus",
+   "fact": "ff2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It eats papaya and mangoes too: ones that fruit bats have already opened.",
+   "key_sha256": "73c43b0097bfd517413486fba6fb17d41b180a7b652109442ea6bf57f37dee4b",
+   "note": "Matches \"as well as […]\".",
+   "rests_on": [
+    "wp:Diet/p1/s5"
+   ]
+  },
+  {
+   "bird": "Trichoglossus moluccanus",
+   "fact": "ff3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In the 1990s someone in Auckland, New Zealand, set many lorikeets raised in captivity free, against the law, and they began to breed in the wild.",
+   "key_sha256": "3cd96e0cad19062159f693d0e71eee045be51dd2729ecd56eb9d74fbb360b1f3",
+   "note": "Matches \"a resident of […]\". \"Many\" is a fair plain word for \"significant numbers\".",
+   "rests_on": [
+    "wp:As_a_pest/p3/s1"
+   ]
+  },
+  {
+   "bird": "Trichoglossus moluccanus",
+   "fact": "ff3b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "By 1999 there were 150–200 of them. In 2000 the Department of Conservation began to remove these wild birds, fearing that they would crowd out native honeyeaters.",
+   "key_sha256": "0501d2335047169ff388a3a2050c9d465c13a3d42bf443ed52dc8d8e9cd62939",
+   "note": "Matches \"By 1999, a […]\" and \"concerned that rainbow […]\". Leaving out the second concern (island habitats) is an omission, not a fault.",
+   "rests_on": [
+    "wp:As_a_pest/p3/s2",
+    "wp:As_a_pest/p3/s3"
+   ]
+  },
+  {
+   "bird": "Trichoglossus moluccanus",
+   "fact": "nam1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Johann Friedrich Gmelin, a naturalist from Germany, formally listed it in 1788. He named it Psittacus moluccanus.",
+   "key_sha256": "58bc2a82bbfc09492538d316b75e53f85e05f98fc7d2e6d7532b5a74f78582a2",
+   "note": "Matches \"formally listed in […]\".",
+   "rests_on": [
+    "wp:Taxonomy/p1/s1"
+   ]
+  },
+  {
+   "bird": "Trichoglossus moluccanus",
+   "fact": "nam2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The word moluccanus rests on a mistake: Gmelin was misled into believing that his specimens were from the Moluccas.",
+   "key_sha256": "33b5a46596a546704671a171be0f2ca7f23440a32425270401bd17eac6f7fc3a",
+   "note": "Matches \"Gmelin was misled […]\".",
+   "rests_on": [
+    "wp:Taxonomy/p1/s4"
+   ]
+  },
+  {
+   "bird": "Trichoglossus moluccanus",
+   "fact": "nam3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Six kinds of lorikeet that used to be listed as subspecies of this bird now count as species of their own.",
+   "key_sha256": "06c2270b11e9c46a09b62e98ec0a0cb5c565bd205ac1eaf74a9258ded1e05914",
+   "note": "Matches \"Six taxa traditionally […]\".",
+   "rests_on": [
+    "wp:lead/p1/s4"
+   ]
+  },
+  {
+   "bird": "Trichoglossus moluccanus",
+   "fact": "nam4",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The 1848 book’s scientific name for it is Trichoglossus Swainsonii. It gives “Warrin” as the name used by the Aborigines of New South Wales.",
+   "key_sha256": "74242b15161c409d4dd4e2c93a4429e7b9a60d5afb7ebe16204fcfe5579b3ea0",
+   "note": "Gould's The Birds of Australia, vol. 5, 1848, heads the account \"TRICHOGLOSSUS SWAINSONII\" and lists \"Warrin, Aborigines of New South Wales\". The kind of source and the year are right.",
+   "rests_on": [
+    "H:s",
+    "range1"
+   ]
+  },
+  {
+   "bird": "Trichoglossus moluccanus",
+   "fact": "nf-span",
+   "kind": "none",
+   "round": "601",
+   "verdict": "true",
+   "line": "Looked for, and not found: a wingspan. Read for it: Wikipedia, “Rainbow lorikeet”, the revision of 14 November 2026: no sentence gives one, and no list, table, caption or box of the article does. Wikidata, item Q1809222, as it stood on 31 October 2026: no wingspan. Gould, 1848, vol. 5 (unnumbered page): the passages held of the bird’s account give no measure.",
+   "key_sha256": "d7a6b761fd0dec38e3625c625ef8e6337efc08175050b02da9378dd4250dd782",
+   "note": "No sentence, table, caption or box of the article gives a wingspan; the box has no measures, and Description gives only length and weight. The Wikidata statements read include no P2050, and the Gould passages give no measure."
+  },
+  {
+   "bird": "Trichoglossus moluccanus",
+   "fact": "note-1",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "A cherry stands for “fruits”.",
+   "key_sha256": "3326cd639217a4fd5dea1d7a3f80b2e29affd9a65fe9ff40b20373996d58429a",
+   "note": "The page word \"fruits\" rests on \"They also consume […]\". The cherry picture is marked as a stand-in, which the line says.",
+   "rests_on": [
+    "wp:Diet/p1/s5"
+   ]
+  },
+  {
+   "bird": "Trichoglossus moluccanus",
+   "fact": "note-2",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “the south-eastern portion of the Australian continent lying between South Australia and Moreton Bay”, and the map does not draw it: a part of the mainland told by a direction and by its two ends, a limit and not a place of its own; the book adds that it never heard of the bird to the west or to the north of them, so the mainland is not filled whole.",
+   "key_sha256": "9bb4259e52a2b3355a139579ea58ee9c75b33244de7609fbd5817821ab252028",
+   "note": "The book says \"almost exclusively an inhabitant of the south-eastern portion … lying between South Australia and Moreton Bay\" and \"never heard of its existence in any part westward of the former or northward of the latter\". This is a stretch of land told by its ends, and the line reports it faithfully.",
+   "rests_on": [
+    "range2"
+   ]
+  },
+  {
+   "bird": "Trichoglossus moluccanus",
+   "fact": "note-3",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “Van Diemen’s Land”, and the map does not draw it: by the book the bird’s visits to that island do not seem to be regular or frequent: a straggler there.",
+   "key_sha256": "2c4fafb0c2c4f38fb4d1fa3ab0754498ccce8215d6f90bd95d73e626b99624c8",
+   "note": "The book says \"its visits to that island do not appear to be either regular or frequent\". The line keeps that hedge, and \"straggler\" is a fair plain word for such irregular, infrequent visits.",
+   "rests_on": [
+    "range3"
+   ]
+  },
+  {
+   "bird": "Trichoglossus moluccanus",
+   "fact": "note-4",
+   "kind": "note",
+   "round": "601",
+   "verdict": "false",
+   "line": "New South Wales is filled from a book of 1848; Queensland, Victoria and South Australia for a sentence of Wikipedia’s. Each state is filled whole, though the sentence follows the coast and starts the range in Queensland’s north. No other part of Australia is filled. The places where people brought the bird are left unfilled too: Tasmania (the book’s Van Diemen’s Land, which the bird only visited), Western Australia (only Perth and the state’s south-west are named), New Zealand (only Auckland) and Hong Kong.",
+   "key_sha256": "25d45f001203c7a21158570dbd4cd286e1e2194a5a6ef93bcf619e106008b662",
+   "note": "The grounds name only \"Perth, Western Australia\" among the introductions. The line's \"only Perth and the state's south-west are named\" adds a south-west that no ground names. The rest matches the sentence, the book and the map summary.",
+   "rests_on": [
+    "nest1",
+    "wp:Range_and_habitat/p1/s1",
+    "wp:Range_and_habitat/p1/s1",
+    "wp:Range_and_habitat/p1/s1",
+    "wp:Range_and_habitat/p1/s1",
+    "range2",
+    "range3",
+    "wp:lead/p2/s1"
+   ]
+  },
+  {
+   "bird": "Trichoglossus moluccanus",
+   "fact": "map-1",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “New South Wales” (a state of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “so numerous in New South Wales”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "3e5d2ed3656f729f344ee690c64ff0e0fd39c0db345516d4bb0c3b47f4612885",
+   "note": "\"so numerous in New South Wales\" names the area and says the bird is found there, which carries \"Lives\".",
+   "rests_on": [
+    "nest1"
+   ]
+  },
+  {
+   "bird": "Trichoglossus moluccanus",
+   "fact": "map-2",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Queensland” is filled and listed under “Lives”, for these words of Wikipedia’s: “northern Queensland”. The page fills it by this clause of its rule: the sentence names the land as an end of the bird’s range, and on the map it joins the other fills.",
+   "key_sha256": "f1ec69280efa99e6cf3a2ba8efb4088fa16a4a0ff844c72f9f2690c8df1bae0c",
+   "note": "\"found along the […]\" says the bird lives in Queensland, at the end of its range there.",
+   "rests_on": [
+    "wp:Range_and_habitat/p1/s1"
+   ]
+  },
+  {
+   "bird": "Trichoglossus moluccanus",
+   "fact": "map-3",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Victoria” is filled and listed under “Lives”, for these words of Wikipedia’s: “Victoria”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "84ad28f1d5baa2c87243f370853dcfaa38c8fbfa42af0631505b52a56653ce94",
+   "note": "\"then west through Victoria\" names Victoria as part of where the bird is found, with no hedge.",
+   "rests_on": [
+    "wp:Range_and_habitat/p1/s1"
+   ]
+  },
+  {
+   "bird": "Trichoglossus moluccanus",
+   "fact": "map-4",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “South Australia” is filled and listed under “Lives”, for these words of Wikipedia’s: “South Australia”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "8484dd11302a46113ef8e70d1d8c8f8eff85a4939b1606b377f3dd53f2934c8c",
+   "note": "\"through Victoria and […]\" names South Australia as part of where the bird is found, with no hedge.",
+   "rests_on": [
+    "wp:Range_and_habitat/p1/s1"
+   ]
+  },
+  {
+   "bird": "Trichoglossus moluccanus",
+   "fact": "status-read-1",
+   "kind": "status",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wikidata gives this bird the Red List status “least concern” (from the Red List’s edition of 2021). The sentence of Wikipedia’s given as the ground states no other Red List status of the bird, and no newer year for its Red List status: the page need not show it beside Wikidata’s.",
+   "key_sha256": "afa87b9f9df61f78e28c280d00b7b5d486556c78025cb339fdb171579e55d16d",
+   "note": "\"considered to be […]\" gives the same status as Wikidata and no year, so there is no other status and no newer one.",
+   "rests_on": [
+    "wp:Status/p1/s3"
+   ]
+  },
+  {
+   "bird": "Trichoglossus moluccanus",
+   "fact": "status-read-2",
+   "kind": "status",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wikidata gives this bird the Red List status “least concern” (from the Red List’s edition of 2021). The sentence of Wikipedia’s given as the ground states no other Red List status of the bird, and no newer year for its Red List status: the page need not show it beside Wikidata’s.",
+   "key_sha256": "dfbd0786e0e8e7f75a0f58367969bcddaa83764906f9c2147dba9c8f70a70d20",
+   "note": "The sentence speaks of \"some localised subspecies\", especially T. h. rosenbergii, being \"threatened\". That is a subspecies alone, not a Red List status of the bird.",
+   "rests_on": [
+    "wp:Status/p1/s4"
+   ]
+  },
+  {
+   "bird": "Trichoglossus moluccanus",
+   "fact": "label-1",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "A parrot of many colours",
+   "key_sha256": "e554527c6d0b2e7a5b4897478a54ec21eeff9397d1f46e83e0d8f54f97cbb2c4",
+   "note": "\"The plumage … is very bright […]\", with deep blue, green, orange/yellow and red described, carries \"A parrot of many colours\".",
+   "rests_on": [
+    "wp:Description/p1/s1",
+    "wp:Description/p1/s2",
+    "wp:Description/p1/s3",
+    "wp:Description/p1/s4",
+    "wp:Description/p1/s5",
+    "wp:Description/p1/s3",
+    "wp:Description/p1/s6",
+    "wp:Description/p2/s1",
+    "wp:Description/p1/s7",
+    "wp:Description/p4/s2",
+    "wp:Description/p4/s2"
+   ]
+  },
+  {
+   "bird": "Trichoglossus moluccanus",
+   "fact": "label-2",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1848 book was told:",
+   "key_sha256": "b194b7c2d550d1ef77a42979d8969818db95f74dd96f3ec361a94f8c4bda7493",
+   "note": "The grounds are John Gould, The Birds of Australia, vol. 5, 1848, and say 'the natives informed me that they are two in number', so the eggs are reported, not seen. 'An 1848 book was told' keeps that hedge and has the right kind of source and year, though strictly it was the author who was told.",
+   "rests_on": [
+    "nest1"
+   ]
+  },
+  {
+   "bird": "Trichoglossus moluccanus",
+   "fact": "label-3",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the game card, the nest is:",
+   "key_sha256": "ab247ea35f3b4496bdfdaa891b8f27a7c4b64e6c1a4f7c075638a52eb3e58d19",
+   "note": "The game card prints 'nest: cavity', and the label claims only that this is the card's nest.",
+   "rests_on": [
+    "card:nest"
+   ]
+  },
+  {
+   "bird": "Trichoglossus moluccanus",
+   "fact": "which",
+   "kind": "say",
+   "round": "602",
+   "verdict": "true",
+   "line": "New South Wales is filled whole, for the book’s words that the bird is numerous there. The book’s outline of the range, a part of the continent between two ends, is not drawn. Van Diemen’s Land is not drawn either. The book says the bird also occurs there, but that its visits do not appear to be regular or frequent.",
+   "key_sha256": "f65ce58b8a83cdb9e1fc862ddaf8dcdef97533b36fc8499175d88201c2bdae90",
+   "note": "The line matches \"so numerous in New South Wales\" and the map's \"Lives: New South Wales\". It matches \"Named in the book, not drawn\" for both the south-eastern portion and Van Diemen's Land. It also matches \"It also occurs in Van Diemen's Land, but its visits to that island do not appear to be either regular or frequent\".",
+   "rests_on": [
+    "nest1",
+    "range2",
+    "range3"
+   ]
+  },
+  {
+   "bird": "Trichoglossus moluccanus",
+   "fact": "rng2b",
+   "kind": "say",
+   "round": "602",
+   "verdict": "true",
+   "line": "The same book says it also occurs in Van Diemen’s Land, an island, though its visits there do not seem to be regular or frequent.",
+   "key_sha256": "b8014ad23d5594058d57b7f94ba7eda7eeddac834a4e83a74807797421c80467",
+   "note": "This follows \"It also occurs in Van Diemen's Land, but its visits to that island do not appear to be either regular or frequent\". The words \"that island\" carry \"an island\".",
+   "rests_on": [
+    "range3"
+   ]
+  },
+  {
+   "bird": "Trichoglossus moluccanus",
+   "fact": "note-4",
+   "kind": "note",
+   "round": "602",
+   "verdict": "true",
+   "line": "New South Wales is filled from a book of 1848; Queensland, Victoria and South Australia for a sentence of Wikipedia’s. Each state is filled whole, though the sentence follows the coast and starts the range in Queensland’s north. No other part of Australia is filled. The places where people brought the bird are left unfilled too: Tasmania, Western Australia (only Perth and the state’s south-west are named), New Zealand (only Auckland) and Hong Kong. So is the book’s Van Diemen’s Land, an island the bird only visited.",
+   "key_sha256": "d52fe14d4635bccc8f8b0c2ffa3fa3184c2917e4b0e72bac492c29f9174a2055",
+   "note": "The map lists only New South Wales, Queensland, Victoria and South Australia as Lives, which bears out the 1848 book source and \"from northern Queensland\". The introductions sentence names Perth, Western Australia […]. The book frames Van Diemen's Land as \"its visits to that island\", which carries \"only visited\".",
+   "rests_on": [
+    "nest1",
+    "wp:Range_and_habitat/p1/s1",
+    "wp:Range_and_habitat/p1/s1",
+    "wp:Range_and_habitat/p1/s1",
+    "wp:Range_and_habitat/p1/s1",
+    "range2",
+    "range3",
+    "wp:lead/p2/s1",
+    "wp:As_a_pest/p2/s1"
+   ]
+  },
+  {
+   "bird": "Trichoglossus moluccanus",
+   "fact": "label-2",
+   "kind": "label",
+   "round": "603",
+   "verdict": "true",
+   "line": "Its length",
+   "key_sha256": "b58b457a3558b71b90d2606e84ae50ece94138c2593da44bd047f31ff5e53551",
+   "note": "The sentence says \"the length ranging […] ... including the tail\"; the label \"Its length\" over 25–30 cm claims no more than that.",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  }
+ ]
+}

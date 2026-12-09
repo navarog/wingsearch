@@ -1,0 +1,109 @@
+{
+ "bird": "Fringilla coelebs",
+ "fills": [
+  {
+   "area": "con-europe",
+   "kind": "breeds",
+   "words": "during the breeding-season throughout the temperate regions of Europe",
+   "fact": "map1",
+   "why": "a ruling of the map’s owner (7 Dec 2026): for a book’s “throughout … Europe” Europe is filled whole, with the Faroe Islands named under the map",
+   "why_fact": "map1w"
+  },
+  {
+   "area": "GBR",
+   "kind": "lives",
+   "words": "the British Islands",
+   "fact": "map2"
+  },
+  {
+   "area": "IRL",
+   "kind": "lives",
+   "words": "the British Islands",
+   "fact": "map2"
+  },
+  {
+   "area": "EGY",
+   "kind": "winters",
+   "words": "At that season it visits Egypt as well as the coast of Morocco, Algeria and Tunisia",
+   "fact": "map4",
+   "why": "“though common in winter”",
+   "why_fact": "map4w"
+  },
+  {
+   "area": "MAR",
+   "kind": "winters",
+   "words": "At that season it visits Egypt as well as the coast of Morocco, Algeria and Tunisia",
+   "fact": "map4",
+   "why": "“though common in winter”",
+   "why_fact": "map4w"
+  },
+  {
+   "area": "DZA",
+   "kind": "winters",
+   "words": "At that season it visits Egypt as well as the coast of Morocco, Algeria and Tunisia",
+   "fact": "map4",
+   "why": "“though common in winter”",
+   "why_fact": "map4w"
+  },
+  {
+   "area": "TUN",
+   "kind": "winters",
+   "words": "At that season it visits Egypt as well as the coast of Morocco, Algeria and Tunisia",
+   "fact": "map4",
+   "why": "“though common in winter”",
+   "why_fact": "map4w"
+  },
+  {
+   "area": "IRN",
+   "kind": "breeds",
+   "words": "Our Chaffinch breeds on Hermon, Lebanon, and in the forest region of Persia",
+   "fact": "map5"
+  },
+  {
+   "area": "NZ-region-north-island",
+   "kind": "lives",
+   "words": "North and South Islands",
+   "fact": "mapw2",
+   "source": "wikipedia"
+  },
+  {
+   "area": "NZ-region-south-island",
+   "kind": "lives",
+   "words": "North and South Islands",
+   "fact": "mapw2",
+   "source": "wikipedia"
+  }
+ ],
+ "not_drawn": [
+  {
+   "words": "in some of the treeless Outer Hebrides, as well as the Orkneys",
+   "why": "no area of the map’s set has either name",
+   "fact": "nd1"
+  },
+  {
+   "words": "As a wanderer the Chaffinch has been obtained in the Færoes",
+   "why": "a wanderer is a straggler, and a straggler’s land is not filled for itself; the islands lie inside the map’s Europe and take its colour",
+   "fact": "nd2"
+  },
+  {
+   "words": "nearly up to the North Cape",
+   "why": "a limit (“up to”): the book says how far north the bird occurs in summer, and a cape is no area of the map’s set",
+   "fact": "nd3"
+  },
+  {
+   "words": "has been found as far east as Omsk in Siberia",
+   "why": "a limit (“as far east as”): the book says how far east the bird has been found",
+   "fact": "nd4"
+  },
+  {
+   "words": "Colonel Irby found it breeding near Gibraltar, but in the south of Spain it must be very local in summer, though common in winter",
+   "why": "not filled for itself: the book has the bird there in summer and in winter, but does not say plainly that it stays the whole year; Spain lies in the map’s Europe and keeps its colour",
+   "fact": "nd5"
+  },
+  {
+   "words": "on Hermon, Lebanon",
+   "why": "read as two mountains, for the book says “on”; a range of mountains is not filled",
+   "fact": "nd6"
+  }
+ ]
+}

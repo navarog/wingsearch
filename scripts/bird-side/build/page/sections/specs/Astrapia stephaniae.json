@@ -1,0 +1,608 @@
+{
+ "bird": "Astrapia stephaniae",
+ "slug": "princess-stephanies-astrapia",
+ "name": "Princess Stephanie's Astrapia",
+ "sources": {
+  "wikipedia": "Stephanie%27s_astrapia",
+  "wikidata": "Q2214265"
+ },
+ "why": [
+  "The article itself picks out one thing as the bird’s mark, the male’s middle tail feathers, and its only two measures are his length and theirs: so the lead is the tail, with the two on one ruler.",
+  "The bird has no book and no picture: the page rests on a short article, the item’s status and two weights, and the card’s nest. The article has nothing on habitat, so that part is left out; no source gives a clutch, so Nesting has the article’s two lines and a note in the sources. The map is filled for the one sentence that names a land of the map’s set."
+ ],
+ "parts": [
+  {
+   "part": "lead",
+   "title": "The long black tail",
+   "tiles": [
+    {
+     "line": {
+      "id": "lead1",
+      "say": "What marks this bird-of-paradise out most is the male’s tail: its middle feathers are extremely long.",
+      "on": [
+       "wp:Description/p1/s8",
+       "wp:Description/p1/s2",
+       "wp:lead/p1/s1"
+      ]
+     },
+     "big": true
+    },
+    {
+     "ruler": {
+      "rows": [
+       {
+        "label": "A male’s length",
+        "stat": {
+         "id": "len",
+         "fig": "84",
+         "unit": "cm",
+         "as": "around 84 cm",
+         "on": [
+          "wp:Description/p1/s2"
+         ],
+         "q": "about"
+        }
+       },
+       {
+        "label": "His middle tail feathers",
+        "other": true,
+        "stat": {
+         "id": "tail",
+         "fig": "47",
+         "unit": "cm",
+         "as": "47 cm",
+         "on": [
+          "wp:Description/p1/s2"
+         ]
+        }
+       }
+      ],
+      "note": "These feathers make up a big share of a male’s length."
+     }
+    },
+    {
+     "line": {
+      "id": "lead2",
+      "say": "The long feathers are black all over. Their gloss is purple, and the shaft that runs down the middle of each is white.",
+      "on": [
+       "wp:Description/p1/s8"
+      ]
+     },
+     "more": {
+      "id": "lead2b",
+      "say": "The male ribbon-tailed astrapia has exaggerated white tail feathers, and these black ones nearly rival them.",
+      "on": [
+       "wp:Description/p1/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "lead3",
+      "say": "The female has a blackish tail, and a reasonably long one.",
+      "on": [
+       "wp:Description/p1/s11",
+       "wp:Description/p1/s10"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "size",
+   "title": "Size and look",
+   "tiles": [
+    {
+     "ruler": {
+      "rows": [
+       {
+        "label": "A grown male’s weight",
+        "stat": {
+         "id": "w-m",
+         "wd": "P2067:1"
+        }
+       },
+       {
+        "label": "A grown female’s weight",
+        "other": true,
+        "stat": {
+         "id": "w-f",
+         "wd": "P2067:2"
+        }
+       }
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "look1",
+      "say": "On top, a male’s head shines greenish-blue; towards the back it turns indigo blue.",
+      "on": [
+       "wp:Description/p1/s3"
+      ]
+     },
+     "more": {
+      "id": "look1b",
+      "say": "The throat usually looks dark, depending on the angle; otherwise he shines aqua to greenish-blue from chin to upper breast.",
+      "on": [
+       "wp:Description/p1/s3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "look2",
+      "say": "Under that shining patch come dense black feathers, and under those a narrow, shining band of coppery-red to orange-red.",
+      "on": [
+       "wp:Description/p1/s4",
+       "wp:Description/p1/s3"
+      ]
+     },
+     "more": {
+      "id": "look2b",
+      "say": "Dull light green is the colour of the back, though from some sides it may look brownish or black.",
+      "on": [
+       "wp:Description/p1/s6"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "look3",
+      "say": "The female looks very different from the male: dark brown for the most part, and blackish-blue on the head and upper breast.",
+      "on": [
+       "wp:Description/p1/s10",
+       "wp:Description/p1/s11"
+      ]
+     },
+     "more": {
+      "id": "look3b",
+      "say": "Her underside is cinnamon-brown with black bars.",
+      "on": [
+       "wp:Description/p1/s11"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "food",
+   "tiles": [
+    {
+     "line": {
+      "id": "food1",
+      "say": "Like most of its relatives, it eats mainly fruit. Its favourites belong to the genus Heptapleurum.",
+      "on": [
+       "wp:Feeding/p1/s1"
+      ]
+     },
+     "more": {
+      "id": "food1b",
+      "say": "Animals it catches make up the rest of its food.",
+      "on": [
+       "wp:Feeding/p1/s2"
+      ]
+     }
+    },
+    {
+     "tiles": [
+      {
+       "icon": "lorc/frog",
+       "word": {
+        "id": "eat1",
+        "wpw": "wp:Feeding/p1/s3",
+        "from": "frogs"
+       }
+      },
+      {
+       "icon": "delapouite/flying-beetle",
+       "word": {
+        "id": "eat2",
+        "wpw": "wp:Feeding/p1/s3",
+        "from": "insects"
+       }
+      }
+     ],
+     "tiles_note": "The beetle is a stand-in for “insects”. Frogs and insects are among the prey recorded for this bird."
+    },
+    {
+     "line": {
+      "id": "food2",
+      "say": "Spiders and some kinds of skink have been recorded as its prey too.",
+      "on": [
+       "wp:Feeding/p1/s3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "food3",
+      "say": "It usually feeds alone.",
+      "on": [
+       "wp:Feeding/p1/s4"
+      ]
+     },
+     "more": {
+      "id": "food3b",
+      "say": "Now and then it keeps company with other birds-of-paradise, the brown sicklebill for one, and with birds of other kinds.",
+      "on": [
+       "wp:Feeding/p1/s4",
+       "wp:lead/p1/s1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "nesting",
+   "tiles": [
+    {
+     "line": {
+      "id": "nest1",
+      "say": "Nest and chicks are the female’s work alone, as with most other kinds of birds-of-paradise.",
+      "on": [
+       "wp:Courtship_and_breeding/p1/s5"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nest2",
+      "say": "Breeding usually falls somewhere between May and July, though it can happen at any time of year.",
+      "on": [
+       "wp:Courtship_and_breeding/p1/s1"
+      ]
+     }
+    },
+    {
+     "card": {
+      "id": "card-nest",
+      "card": "nest"
+     },
+     "label": "On the game card, the nest is:"
+    }
+   ]
+  },
+  {
+   "part": "behaviour",
+   "tiles": [
+    {
+     "line": {
+      "id": "beh1",
+      "say": "Males call to draw females to the perches where they display.",
+      "on": [
+       "wp:Courtship_and_breeding/p1/s2"
+      ]
+     },
+     "more": {
+      "id": "beh1b",
+      "say": "A male takes more than one mate. The way the males display is known as lekking.",
+      "on": [
+       "wp:Courtship_and_breeding/p1/s2"
+      ]
+     }
+    },
+    {
+     "figs": [
+      {
+       "kicker": "Birds displaying",
+       "stat": {
+        "id": "lekn",
+        "fig": "5",
+        "unit": "birds",
+        "as": "as many as 5 birds",
+        "on": [
+         "wp:Courtship_and_breeding/p1/s3"
+        ],
+        "q": "up to"
+       },
+       "whose": "Three is more usual."
+      }
+     ]
+    },
+    {
+     "line": {
+      "id": "beh2",
+      "say": "In the display, the males hop between one another’s perches and swap places.",
+      "on": [
+       "wp:Courtship_and_breeding/p1/s4"
+      ]
+     },
+     "more": {
+      "id": "beh2b",
+      "say": "They also chase the female, one perch after the next.",
+      "on": [
+       "wp:Courtship_and_breeding/p1/s4"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "range",
+   "map_wikipedia": [
+    {
+     "area": "PNG",
+     "kind": "lives",
+     "rule": "part",
+     "word": {
+      "id": "mapw1",
+      "wpw": "wp:lead/p1/s1",
+      "from": "Papua New Guinea"
+     }
+    }
+   ],
+   "which": {
+    "id": "which",
+    "say": "Papua New Guinea is filled whole, though the sentence names only one part of it, the Bird’s Tail Peninsula.",
+    "on": [
+     "wp:lead/p1/s1"
+    ]
+   },
+   "map_note": {
+    "text": "Filled only for one sentence of Wikipedia’s. All of Papua New Guinea is coloured, though that sentence and the first line below name just one part of it, the Bird’s Tail Peninsula; the map does not draw the peninsula by itself. Belgium and Austria are named further down only for a princess and a prince, not as places of the bird; they stay plain.",
+    "of": [
+     "mapw1",
+     "rng1",
+     "ff3",
+     "nam1b"
+    ]
+   },
+   "tiles": [
+    {
+     "line": {
+      "id": "rng1",
+      "say": "It is native to Papua New Guinea: to the part called the Bird’s Tail Peninsula.",
+      "on": [
+       "wp:lead/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "rng2",
+      "say": "In one small area its range overlaps with that of the ribbon-tailed astrapia.",
+      "on": [
+       "wp:lead/p3/s1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "conservation",
+   "tiles": [
+    {
+     "status": {
+      "id": "status",
+      "wd": "P141"
+     }
+    },
+    {
+     "line": {
+      "id": "con1",
+      "say": "Wherever it lives, it is a common bird.",
+      "on": [
+       "wp:Status_and_conservation/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "con2",
+      "say": "CITES names it in its Appendix II.",
+      "on": [
+       "wp:Status_and_conservation/p1/s2"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "fun",
+   "facts": [
+    {
+     "head": {
+      "id": "ff1",
+      "say": "Where both live, it quite often breeds with another bird, the ribbon-tailed astrapia. The young of such pairs have a name of their own: Barnes’s astrapia.",
+      "on": [
+       "wp:Hybridization/p1/s1",
+       "wp:Hybridization/p1/s2",
+       "wp:lead/p3/s1"
+      ]
+     },
+     "more": {
+      "id": "ff1b",
+      "say": "Such a bird has extremely long middle tail feathers, black and white in shares that vary. Sometimes they show a strange, spiky shape near the tail’s end.",
+      "on": [
+       "wp:Hybridization/p1/s3"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff2",
+      "say": "When the bird was discovered, its genus had another name. That name means “Queen of Stars”, as the moon is nicknamed, or “Star chief”.",
+      "on": [
+       "wp:Etymology/p1/s4"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff3",
+      "say": "Princess Stephanie’s husband Rudolf, the Crown Prince of Austria, was honoured too: by rudolphi, in the scientific name of the blue bird-of-paradise.",
+      "on": [
+       "wp:Etymology/p1/s3"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "names",
+   "tiles": [
+    {
+     "line": {
+      "id": "nam1",
+      "say": "Another name for it is Stephanie’s astrapia, without the Princess.",
+      "on": [
+       "wp:lead/p1/s1"
+      ]
+     },
+     "more": {
+      "id": "nam1b",
+      "say": "The stephaniae in its scientific name honours Princess Stephanie of Belgium.",
+      "on": [
+       "wp:Etymology/p1/s3",
+       "wp:Etymology/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam2",
+      "say": "Astrapia, the name of its genus, means “flash of lightning”.",
+      "on": [
+       "wp:Etymology/p1/s2"
+      ]
+     },
+     "more": {
+      "id": "nam2b",
+      "say": "That points to the brilliant, shimmering feathers which every astrapia has in some form.",
+      "on": [
+       "wp:Etymology/p1/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam3",
+      "say": "Its closest relative is the ribbon-tailed astrapia. The two are very much alike, but this bird lacks the eye-catching bobble of feathers that the ribbon-tailed has.",
+      "on": [
+       "wp:Subspecies_and_taxonomy/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam4",
+      "say": "Two subspecies are recognised at present.",
+      "on": [
+       "wp:Subspecies_and_taxonomy/p1/s4"
+      ]
+     },
+     "more": {
+      "id": "nam4b",
+      "say": "A third, ducalis, has been counted as well, but it is now treated as the same as the subspecies that carries the species’ own name.",
+      "on": [
+       "wp:Subspecies_and_taxonomy/p1/s3"
+      ]
+     }
+    }
+   ]
+  }
+ ],
+ "candidates": [
+  {
+   "say": "The wing is black on top with a strong purple gloss, and a lighter black underneath.",
+   "on": [
+    "wp:Description/p1/s7"
+   ],
+   "why": "Size and look has its four tiles; the head, the breast, the back and the female come first"
+  },
+  {
+   "say": "Further down, the underside looks dull coppery-red or black, as the angle changes.",
+   "on": [
+    "wp:Description/p1/s5"
+   ],
+   "why": "the same: four tiles are the most a part holds, and the band above it is the more striking mark"
+  },
+  {
+   "say": "Dark brown eyes, a blackish bill, grey-blackish feet and a pale green mouth.",
+   "on": [
+    "wp:Description/p1/s9"
+   ],
+   "why": "a list of small parts; left out for length"
+  },
+  {
+   "say": "The article says Carl Hunstein described the bird first, in 1884.",
+   "on": [
+    "wp:lead/p1/s2"
+   ],
+   "why": "the box of the same article sets other authors and another year after the scientific name (Finsch and A. B. Meyer, 1886); the page tells neither"
+  },
+  {
+   "say": "The astrapias stand close to two other genera, Epimachus and Paradigalla, and nearest to Paradigalla.",
+   "on": [
+    "wp:Subspecies_and_taxonomy/p1/s2"
+   ],
+   "why": "names of genera that a child cannot place; the nearest relative is told instead"
+  },
+  {
+   "say": "The article calls the bird very distinctive and hard to mistake for any other.",
+   "on": [
+    "wp:Description/p1/s1"
+   ],
+   "why": "a judgement and no thing to see; the lead tells what makes the bird so"
+  },
+  {
+   "say": "The genus it was first put in was written Astarchia.",
+   "on": [
+    "wp:Etymology/p1/s4"
+   ],
+   "why": "the fun fact tells what the old name means and leaves the name out: its spelling in the article is in doubt (see doubts)"
+  },
+  {
+   "say": "Its family’s scientific name is Paradisaeidae.",
+   "on": [
+    "wp:lead/p1/s1"
+   ],
+   "why": "the page says bird-of-paradise throughout, which a child can read"
+  }
+ ],
+ "not_found": [
+  {
+   "id": "nf-clutch",
+   "what": "clutch",
+   "none": "the number of eggs in a clutch.",
+   "looked": "Wikipedia, “Stephanie’s astrapia”, the revision of 15 October 2026: no sentence gives one, and no list, caption or box of the article does; its part on breeding tells the season, the display and who cares for nest and chicks. Wikidata, item Q2214265, as it stood on 21 August 2026: no statement of a clutch."
+  },
+  {
+   "id": "nf-span",
+   "what": "wingspan",
+   "none": "a wingspan.",
+   "looked": "Wikipedia, “Stephanie’s astrapia”, the revision of 15 October 2026: no sentence gives one, and no list, caption or box of the article does. Wikidata, item Q2214265, as it stood on 21 August 2026: no wingspan."
+  },
+  {
+   "id": "nf-threats",
+   "what": "threats",
+   "none": "a threat to the bird, or whether its numbers rise or fall.",
+   "looked": "Wikipedia, “Stephanie’s astrapia”, the revision of 15 October 2026: no sentence speaks of either; the article calls the bird common and names its place with CITES. Wikidata, item Q2214265, as it stood on 21 August 2026: nothing on either beside the status."
+  }
+ ],
+ "doubts": [
+  "The name: the card calls the bird Princess Stephanie’s Astrapia, the article is headed with the shorter name and gives the card’s as a second one; the page’s head is the card’s, and Its names tells both.",
+  "Who described the bird, and when: one sentence of the opening gives Carl Hunstein and 1884; the article’s box sets Finsch and A. B. Meyer, 1886, after the scientific name. The two are at odds inside one article, no other source is in hand, and the page tells neither. The card’s own line of text has the bird named for the princess in 1884; a page shows only the card’s nest.",
+  "Where it lives: the opening sentence names the Bird’s Tail Peninsula as the bird’s home, and the page says that and no more. The article’s list of the two subspecies (a list, which a page does not cite) gives each a range of mountains, and two fragments in French that an edit left after the list (the two sentences of the second paragraph under Subspecies and taxonomy) name more mountains. Whether all of those lie on the peninsula could not be settled from the sources in hand; the fragments are cited nowhere.",
+  "The map rests on that one sentence. Papua New Guinea is filled whole by the clause “part”: the sentence names a part of the land for which the map’s set has no area, with the land’s name in brackets after it. The area taken is the whole land, islands and Bougainville with it, and not the set’s “Papua New Guinea (main part)”: the guide takes the whole land where the source does not name the far parts by themselves, and the ruling of 7 Dec 2026 on main parts speaks of lands of Europe. A question for the builder. Belgium and Austria, named for the princess and the prince, are no places of the bird; the line under the map says so.",
+  "The weights are Wikidata’s alone (150 g for a grown male, 134 g for a grown female; the item names a book, The Birds of Paradise, without a year). Each is one figure, not a span; the article gives no weight.",
+  "The length: the article measures the male alone (about 84 cm, of which the middle tail feathers are 47 cm). No source in hand gives the female’s size. The card prints a wingspan of 45 cm; a page does not show it, and neither the article nor the item has one.",
+  "The former genus: the article writes it Astarchia. A look into the held books read the heading of an old monograph, which is no volume of this build, as “Astrarchia stephaniae”. The page tells what the article says the old name means and does not print the name.",
+  "Words turned into plainer ones: the article’s word for the white middle stems of the tail feathers is told as shafts, its word for the hybrids’ middle tail feathers as tail feathers, its word for members of the family as birds-of-paradise. The description of the body from the breast down names no sex; the article’s paragraph speaks of the male there and turns to the female after it, so the lines on the breast and the back say “he” only where their sentence names the male.",
+  "The display: the sentence counts birds, up to five and more often three; the figure’s name says birds, as the sentence does, though the sentences round it speak of males.",
+  "The breeding season: the sentence says it usually falls in May to July and that breeding is possible the year round, in an odd wording; the line says it can happen at any time of year.",
+  "The status is of the Red List’s edition 2021.3, as Wikidata holds it; the article says least concern too, in two sentences that are the same word for word, and names no year.",
+  "The food pictures: the build holds no picture of a spider or a skink, and the sentence on fruit has no word that could stand under a picture of fruit, so fruit, spiders and skinks are said in lines. A frog stands under “frogs” (a pair no reader of pictures has held yet) and a beetle under “insects” (read before as a stand-in)."
+ ],
+ "status_read": [
+  {
+   "on": "wp:lead/p2/s1",
+   "why": "the same status as Wikidata’s (least concern); the sentence names no year"
+  },
+  {
+   "on": "wp:Status_and_conservation/p1/s1",
+   "why": "the same status as Wikidata’s (least concern); the sentence names no year"
+  }
+ ]
+}

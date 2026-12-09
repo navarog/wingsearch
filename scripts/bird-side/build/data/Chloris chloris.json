@@ -1,0 +1,999 @@
+{
+ "schema": "bird-side/1",
+ "scientific": "Chloris chloris",
+ "common": "European Greenfinch",
+ "card": {
+  "id": 554,
+  "common": "European Greenfinch",
+  "set": "promoUK",
+  "points": 2.0,
+  "wingspan_cm": 26,
+  "egg_limit": 3.0,
+  "nest": "bowl",
+  "habitats": [
+   "forest"
+  ],
+  "food": {
+   "seed": 2
+  },
+  "food_or": false,
+  "food_alt": false,
+  "continents": [
+   "Europe",
+   "Asia",
+   "Oceania"
+  ],
+  "fact_line": "Although rather sociable, these birds are known to squabble with other birds over food.",
+  "power": "Gain all [seed] that are in the birdfeeder.",
+  "color": "brown",
+  "predator": false,
+  "from": "the site’s repository (github.com/navarog/wingsearch), src/assets/data/master.json at commit a9ccdc7 of its master branch (4 Dec 2026, 18:32 UTC)"
+ },
+ "names": [],
+ "headings": [
+  {
+   "id": "s",
+   "volume": "saunders1899",
+   "leaf": 331,
+   "page": "169",
+   "lines": [
+    [
+     331,
+     2
+    ],
+    [
+     331,
+     3
+    ]
+   ],
+   "parts": [
+    {
+     "leaf": 331,
+     "page": "169",
+     "text_layer": "THE GREENFINCH. LiGURiNUS CHLORis (Linnffius).",
+     "text": "THE GREENFINCH. Ligurínus chlóris (Linnæus).",
+     "differences": [
+      {
+       "text_layer": "LiGURiNUS CHLORis (Linnffius)",
+       "scan": "Ligurínus chlóris (Linnæus)"
+      }
+     ]
+    }
+   ],
+   "level": "species",
+   "speaks_of": "“The Greenfinch”, Ligurinus chloris (Linnæus): the card's bird under its older name",
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n330/mode/1up",
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  }
+ ],
+ "items": [
+  {
+   "id": "voice1",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 331,
+   "page": "169",
+   "lines": [
+    [
+     331,
+     4
+    ],
+    [
+     331,
+     6
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 331,
+     "page": "169",
+     "text_layer": "The Greenfinch, sometimes called the Green Linnet, is a common and well-known resident species in the cultivated and wooded districts of Great Britain and Ireland.",
+     "text": "The Greenfinch, sometimes called the Green Linnet, is a common and well-known resident species in the cultivated and wooded districts of Great Britain and Ireland.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n330/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n330/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "range1",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 331,
+   "page": "169",
+   "lines": [
+    [
+     331,
+     6
+    ],
+    [
+     331,
+     10
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 331,
+     "page": "169",
+     "text_layer": "In the bleaker portions of our islands it is, naturally, less abundant; but it has spread with the increase of plantations of late years, and even in some of the Orkneys it now breeds freely, although to the Shetlands, as well as to the Outer Hebrides, it is still a mere visitor, chiefly in autumn.",
+     "text": "In the bleaker portions of our islands it is, naturally, less abundant; but it has spread with the increase of plantations of late years, and even in some of the Orkneys it now breeds freely, although to the Shetlands, as well as to the Outer Hebrides, it is still a mere visitor, chiefly in autumn.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n330/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n330/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "habits1",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 331,
+   "page": "169",
+   "lines": [
+    [
+     331,
+     10
+    ],
+    [
+     331,
+     11
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 331,
+     "page": "169",
+     "text_layer": "Large flocks annually arrive on our east coast in October.",
+     "text": "Large flocks annually arrive on our east coast in October.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n330/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n330/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "habitat1",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 331,
+   "page": "169",
+   "lines": [
+    [
+     331,
+     12
+    ],
+    [
+     331,
+     14
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 331,
+     "page": "169",
+     "text_layer": "To the Faeroes the Greenfinch is only a rare wanderer; but south of 65° N. lat. in Norway and 60° in the Ural Mountains it is more or less sedentary in suitable localities throughout Europe.",
+     "text": "To the Færoes the Greenfinch is only a rare wanderer; but south of 65° N. lat. in Norway and 60° in the Ural Mountains it is more or less sedentary in suitable localities throughout Europe.",
+     "differences": [
+      {
+       "text_layer": "Faeroes",
+       "scan": "Færoes"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n330/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n330/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "range2",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 331,
+   "page": "169",
+   "lines": [
+    [
+     331,
+     14
+    ],
+    [
+     331,
+     18
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 331,
+     "page": "169",
+     "text_layer": "In Spain, Northern Africa, Palestine and Asia Minor, our comparatively large and dull-coloured bird is only observed during the winter months, and the race which breeds is distinctly smaller, and — especially on the forehead — more brightly coloured.",
+     "text": "In Spain, Northern Africa, Palestine and Asia Minor, our comparatively large and dull-coloured bird is only observed during the winter months, and the race which breeds is distinctly smaller, and—especially on the forehead—more brightly coloured.",
+     "differences": [
+      {
+       "text_layer": "and — especially on the forehead — more",
+       "scan": "and—especially on the forehead—more"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n330/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n330/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "range3",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 332,
+   "page": "170",
+   "lines": [
+    [
+     332,
+     1
+    ],
+    [
+     332,
+     4
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 332,
+     "page": "170",
+     "text_layer": "Eastward, the Greenfinch is found as far as the north-west of Persia and Turkestan; but in Eastern Siberia, China and Japan, the representative species is L. sinicus, with greyish head, brown mantle, and yellowish-brown under parts.",
+     "text": "Eastward, the Greenfinch is found as far as the north-west of Persia and Turkestan; but in Eastern Siberia, China and Japan, the representative species is L. sinicus, with greyish head, brown mantle, and yellowish-brown under parts.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n331/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n331/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "range4",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 332,
+   "page": "170",
+   "lines": [
+    [
+     332,
+     4
+    ],
+    [
+     332,
+     6
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 332,
+     "page": "170",
+     "text_layer": "As a straggler the Greenfinch has occurred in Madeira, and as an introduced species in the United States.",
+     "text": "As a straggler the Greenfinch has occurred in Madeira, and as an introduced species in the United States.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n331/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n331/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "nest1",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 332,
+   "page": "170",
+   "lines": [
+    [
+     332,
+     7
+    ],
+    [
+     332,
+     9
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 332,
+     "page": "170",
+     "text_layer": "The nest is placed in hedges, shrubs and evergreens, often in tolerably tall trees or amongst ivy, and occasionally in such unusual situations as a cavity in a tree or a hollow at the top of a gate-post.",
+     "text": "The nest is placed in hedges, shrubs and evergreens, often in tolerably tall trees or amongst ivy, and occasionally in such unusual situations as a cavity in a tree or a hollow at the top of a gate-post.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n331/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n331/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "nest5",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 332,
+   "page": "170",
+   "lines": [
+    [
+     332,
+     10
+    ],
+    [
+     332,
+     12
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 332,
+     "page": "170",
+     "text_layer": "It is commonly a rather loose and slovenly structure, built (without much attempt at adaptation to the surroundings) of coarse fibrous roots, moss and wool, with a lining of finer materials, hair, and feathers.",
+     "text": "It is commonly a rather loose and slovenly structure, built (without much attempt at adaptation to the surroundings) of coarse fibrous roots, moss and wool, with a lining of finer materials, hair, and feathers.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n331/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n331/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "nest2",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 332,
+   "page": "170",
+   "lines": [
+    [
+     332,
+     13
+    ],
+    [
+     332,
+     15
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 332,
+     "page": "170",
+     "text_layer": "The eggs, 4-6 in number, are pale greenish-white, blotched, spotted, or even zoned with reddish-brown and purplish-grey: measurements -83 by -55 in.",
+     "text": "The eggs, 4–6 in number, are pale greenish-white, blotched, spotted, or even zoned with reddish-brown and purplish-grey: measurements ·83 by ·55 in.",
+     "differences": [
+      {
+       "text_layer": "-83 by -55 in",
+       "scan": "·83 by ·55 in"
+      },
+      {
+       "text_layer": "4-6",
+       "scan": "4–6"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n331/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n331/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 2 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "nest3",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 332,
+   "page": "170",
+   "lines": [
+    [
+     332,
+     15
+    ],
+    [
+     332,
+     16
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 332,
+     "page": "170",
+     "text_layer": "Not unfrequently several nests may be found in proximity.",
+     "text": "Not unfrequently several nests may be found in proximity.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n331/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n331/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "nest4",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 332,
+   "page": "170",
+   "lines": [
+    [
+     332,
+     16
+    ],
+    [
+     332,
+     17
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 332,
+     "page": "170",
+     "text_layer": "The first laying takes place at the end of April or early in May, and two broods are often reared in the season.",
+     "text": "The first laying takes place at the end of April or early in May, and two broods are often reared in the season.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n331/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n331/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "food1",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 332,
+   "page": "170",
+   "lines": [
+    [
+     332,
+     18
+    ],
+    [
+     332,
+     20
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 332,
+     "page": "170",
+     "text_layer": "The young are fed upon caterpillars and other insects, and soft seeds; later, berries of various kinds are also consumed; and in autumn flocks may be seen on the stubbles.",
+     "text": "The young are fed upon caterpillars and other insects, and soft seeds; later, berries of various kinds are also consumed; and in autumn flocks may be seen on the stubbles.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n331/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n331/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "voice2",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 332,
+   "page": "170",
+   "lines": [
+    [
+     332,
+     20
+    ],
+    [
+     332,
+     21
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 332,
+     "page": "170",
+     "text_layer": "The song is poor, while the call-note is a long-drawn",
+     "text": "The song is poor, while the call-note is a long-drawn",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n331/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n331/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": true
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "voice3",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 332,
+   "page": "170",
+   "lines": [
+    [
+     332,
+     22
+    ],
+    [
+     332,
+     25
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 332,
+     "page": "170",
+     "text_layer": "In confinement the Greenfinch is easily domesticated, and shows a moderate capacity for learning the songs of other birds, while it interbreeds with several species of Finch; also, in a wild state, with the Linnet.",
+     "text": "In confinement the Greenfinch is easily domesticated, and shows a moderate capacity for learning the songs of other birds, while it interbreeds with several species of Finch; also, in a wild state, with the Linnet.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n331/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n331/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "size1",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 332,
+   "page": "170",
+   "lines": [
+    [
+     332,
+     26
+    ],
+    [
+     332,
+     33
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 332,
+     "page": "170",
+     "text_layer": "The adult male has the lores dusky-black; forehead greenishyellow; a golden-yellow stripe over each eye; crown, neck and mantle olive-green, turning to yellow on the rump; secondaries brownish-grey, darker on the shafts and inner margins; quills greyishbrown with yellow outer webs; central tail-feathers and terminal portion of the rest blackish-brown with greyish edges, the basal portions yellow; under parts greenish-yellow, greyer on the flanks; bill dull flesh-colour, darkest at the tip; legs and feet pale wood-brown.",
+     "text": "The adult male has the lores dusky-black; forehead greenish-yellow; a golden-yellow stripe over each eye; crown, neck and mantle olive-green, turning to yellow on the rump; secondaries brownish-grey, darker on the shafts and inner margins; quills greyish-brown with yellow outer webs; central tail-feathers and terminal portion of the rest blackish-brown with greyish edges, the basal portions yellow; under parts greenish-yellow, greyer on the flanks; bill dull flesh-colour, darkest at the tip; legs and feet pale wood-brown.",
+     "differences": [
+      {
+       "text_layer": "greenishyellow",
+       "scan": "greenish-yellow"
+      },
+      {
+       "text_layer": "greyishbrown",
+       "scan": "greyish-brown"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n331/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n331/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 2 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "size2",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 332,
+   "page": "170",
+   "lines": [
+    [
+     332,
+     34
+    ],
+    [
+     332,
+     36
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 332,
+     "page": "170",
+     "text_layer": "Length of the large form about 6 in., and wing 3-5 in.; but a brilliant specimen of the smaller race, now before me, measures rather less than 5 in. and the wing hardly 3-2 in.",
+     "text": "Length of the large form about 6 in., and wing 3·5 in.; but a brilliant specimen of the smaller race, now before me, measures rather less than 5 in. and the wing hardly 3·2 in.",
+     "differences": [
+      {
+       "text_layer": "wing 3-5 in",
+       "scan": "wing 3·5 in"
+      },
+      {
+       "text_layer": "hardly 3-2 in",
+       "scan": "hardly 3·2 in"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n331/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n331/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 2 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "number2",
+   "kind": "number",
+   "volume": "saunders1899",
+   "leaf": 332,
+   "page": "170",
+   "lines": [
+    [
+     332,
+     34
+    ],
+    [
+     332,
+     34
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 332,
+     "page": "170",
+     "text_layer": "Length of the large form about 6 in.",
+     "text": "Length of the large form about 6 in.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n331/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n331/mode/1up"
+   ],
+   "label": "Length",
+   "value": "6",
+   "unit": "inches",
+   "qualifier": "about",
+   "conversion": {
+    "unit": "cm",
+    "factor": 2.54,
+    "decimals": 1,
+    "value": "15.2",
+    "how": "1 inch = 2.54 cm"
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "number1",
+   "kind": "number",
+   "volume": "saunders1899",
+   "leaf": 332,
+   "page": "170",
+   "lines": [
+    [
+     332,
+     34
+    ],
+    [
+     332,
+     34
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 332,
+     "page": "170",
+     "text_layer": "wing 3-5 in.",
+     "text": "wing 3·5 in.",
+     "differences": [
+      {
+       "text_layer": "wing 3-5 in",
+       "scan": "wing 3·5 in"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n331/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n331/mode/1up"
+   ],
+   "label": "Wing",
+   "value": "3·5",
+   "unit": "inches",
+   "conversion": {
+    "unit": "cm",
+    "factor": 2.54,
+    "decimals": 1,
+    "value": "8.9",
+    "how": "1 inch = 2.54 cm"
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "size3",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 332,
+   "page": "170",
+   "lines": [
+    [
+     332,
+     36
+    ],
+    [
+     332,
+     41
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 332,
+     "page": "170",
+     "text_layer": "The female is somewhat smaller and far less brightly coloured than the male, the head and mantle being greenish-brown with darker striations; the outer webs of the primaries barely edged with yellow; and the under parts generally dusky, with very little yellow. The young are dull brown, tinged with yellow, and spotted and streaked with darker brown.",
+     "text": "The female is somewhat smaller and far less brightly coloured than the male, the head and mantle being greenish-brown with darker striations; the outer webs of the primaries barely edged with yellow; and the under parts generally dusky, with very little yellow. The young are dull brown, tinged with yellow, and spotted and streaked with darker brown.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n331/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n331/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  }
+ ],
+ "page": {
+  "new_layout": {
+   "all": {
+    "items": [
+     "voice1",
+     "range1",
+     "habits1",
+     "habitat1",
+     "range2",
+     "range3",
+     "range4",
+     "nest1",
+     "nest5",
+     "nest2",
+     "nest3",
+     "nest4",
+     "food1",
+     "voice2",
+     "voice3",
+     "size1",
+     "size2",
+     "number2",
+     "number1",
+     "size3"
+    ]
+   }
+  }
+ },
+ "left_out": [],
+ "dropped": [
+  {
+   "item": "name1",
+   "leaf": 331,
+   "parts": [
+    [
+     "Extremes of this",
+     "examples have been"
+    ],
+    {
+     "leaf": 332,
+     "p": "Styled L. aiiraiitiiventris.",
+     "joins": "continues"
+    }
+   ],
+   "why": "proposed by the chooser and not kept: a sentence that is only about the names given to the smaller southern race, a subspecies"
+  }
+ ],
+ "uses": [
+  "voice1",
+  "range1",
+  "habits1",
+  "habitat1",
+  "range2",
+  "range3",
+  "range4",
+  "nest1",
+  "nest5",
+  "nest2",
+  "nest3",
+  "nest4",
+  "food1",
+  "voice2",
+  "voice3",
+  "size1",
+  "size2",
+  "number2",
+  "number1",
+  "size3"
+ ]
+}

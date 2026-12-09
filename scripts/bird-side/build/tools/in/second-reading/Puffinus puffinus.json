@@ -1,0 +1,68 @@
+{
+ "about": "answers of the second reading, one per part (item id, then the number of the part), each with the words that were given",
+ "entries": {
+  "s-1": {
+   "same": true,
+   "note": "Three lines in the picture: first and third in capitals as in the words; the second is set in small capitals with a large initial P (type style), PUFFINUS without a stress mark and ANGLÓRUM with one on the O, as in the words; full stop after the closing bracket.",
+   "words": "THE MANX SHEARWATER. Puffinus anglórum (Temminck). THE LEVANTINE SHEARWATER."
+  },
+  "voice1-1": {
+   "same": true,
+   "note": "Curly double marks round Puffin of the Isle of Man, curly single marks round Ornithology (comma inside) and Calf, curly apostrophe in Willughby’s, all as in the words.",
+   "words": "It owes its trivial name to Ray, who calls it the “Puffin of the Isle of Man” in Willughby’s ‘Ornithology,’ and until a comparatively recent date it was abundant on the ‘Calf’ of Man."
+  },
+  "nest1-1": {
+   "same": true,
+   "note": "Curly double marks round Cuckle, Skidden and Crew; the semicolon stands outside the closing mark after Cuckle and the full stop inside it after Crew, as in the words.",
+   "words": "Southward it nests on the coast of Wales, notably on Skomer off Pembrokeshire; perhaps also on Lundy, where it is well known as the “Cuckle”; and in the Scilly group, off Cornwall, where it is termed “Skidden” and “Crew.”"
+  },
+  "food1-1": {
+   "same": true,
+   "note": "Curly double marks round Lyrie with the comma inside, as in the words.",
+   "words": "On the east side of the mainland of Great Britain, though the bird is plentiful, especially near fishing-banks, no nesting-places are known; but there are several in the Orkneys and Shetlands, where the “Lyrie,” as the bird is called, is highly appreciated as an article of food by the natives, who are amusingly secretive and even wilfully inaccurate on the subject."
+  },
+  "range2-1": {
+   "same": true,
+   "note": "Færoes with the ligature æ in the print; no comma after Madeira, as in the words.",
+   "words": "This Shearwater breeds in considerable numbers in the Færoes, and is met with on the coast of Norway, as well as throughout the North Sea; it is also plentiful in the south-west of Iceland, and has occurred in South Greenland; while it is recorded from the Azores, Madeira and the Canaries."
+  },
+  "nest2-1": {
+   "same": true,
+   "note": "Raised points in 2·4 and 1·65; colon after Fulmar; 'measure-ments' divided at the line end.",
+   "words": "The single white egg is deposited in a slight nest of dry grass at the end of a burrow, and is smooth in texture, with little of the musky odour which is so pronounced in that of the Fulmar: measurements 2·4 by 1·65 in."
+  },
+  "food2-1": {
+   "same": true,
+   "note": "No comma before '&c.', and the semicolon follows its full stop, as in the words.",
+   "words": "The food consists of surface-fish, offal, small cuttle-fish &c.; the oil vomited by the bird is green, but leaves a yellow stain."
+  },
+  "habits1-1": {
+   "same": true,
+   "note": "Long dashes round 'contrary to a popular idea' as in the words.",
+   "words": "The flight is rapid and skimming, but—contrary to a popular idea—this species often settles on the sea; and it dives freely, remaining under water for about 20 seconds."
+  },
+  "habits2-1": {
+   "same": true,
+   "words": "It is usually nocturnal or crepuscular in its habits, but large flocks may also be seen by day."
+  },
+  "voice2-1": {
+   "same": true,
+   "note": "The long-marks over the two o's of 'cuck-cuck-ōō' run together in the print and look like one bar over both letters; I read them as a macron on each o, as the words have, but cannot tell from the picture whether it is one bar or two.",
+   "words": "The note is cuck-cuck-ōō, generally repeated three times."
+  },
+  "size2-1": {
+   "same": true,
+   "note": "Raised point in 9·5.",
+   "words": "Total length 15 in.; wing 9·5 in."
+  },
+  "number1-1": {
+   "same": true,
+   "words": "Total length 15 in."
+  },
+  "number2-1": {
+   "same": true,
+   "note": "Raised point in 9·5.",
+   "words": "wing 9·5 in."
+  }
+ }
+}

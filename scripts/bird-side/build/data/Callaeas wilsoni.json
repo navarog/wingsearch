@@ -1,0 +1,847 @@
+{
+ "schema": "bird-side/1",
+ "scientific": "Callaeas wilsoni",
+ "common": "North Island Kōkako",
+ "card": {
+  "id": 534,
+  "common": "North Island Kōkako",
+  "set": "promoNZ",
+  "points": 6.0,
+  "wingspan_cm": 51,
+  "egg_limit": 2.0,
+  "nest": "bowl",
+  "habitats": [
+   "forest"
+  ],
+  "food": {
+   "fruit": 2,
+   "wild": 1
+  },
+  "food_or": false,
+  "food_alt": false,
+  "continents": [
+   "Oceania"
+  ],
+  "fact_line": "The hauntingly beautiful call of this masked songbird has rich flute- and organ-like tones.",
+  "power": "You may reset the birdfeeder. Then gain 1 [fruit] or [nectar] from the birdfeeder, if available.",
+  "color": "brown",
+  "predator": false,
+  "from": "the site’s repository (github.com/navarog/wingsearch), src/assets/data/master.json at commit a9ccdc7 of its master branch (4 Dec 2026, 18:32 UTC)"
+ },
+ "names": [],
+ "headings": [
+  {
+   "id": "s",
+   "volume": "buller1873",
+   "leaf": 186,
+   "page": "152",
+   "lines": [
+    [
+     186,
+     1
+    ],
+    [
+     186,
+     2
+    ]
+   ],
+   "parts": [
+    {
+     "leaf": 186,
+     "page": "152",
+     "text_layer": "GLAUCOPIS WILSONI (BLUE-WATTLED CROW.)",
+     "text": "GLAUCOPIS WILSONI. (BLUE-WATTLED CROW.)",
+     "differences": [
+      {
+       "text_layer": "WILSONI (",
+       "scan": "WILSONI. ("
+      }
+     ]
+    }
+   ],
+   "level": "species",
+   "speaks_of": "Glaucopis wilsoni, “Blue-wattled Crow”: the card's bird under an older name",
+   "scan": "https://archive.org/details/historyofbirdsof00bull/page/n185/mode/1up",
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  }
+ ],
+ "items": [
+  {
+   "id": "range1",
+   "kind": "quotation",
+   "volume": "buller1873",
+   "leaf": 186,
+   "page": "152",
+   "lines": [
+    [
+     186,
+     18
+    ],
+    [
+     186,
+     20
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 186,
+     "page": "152",
+     "text_layer": "The wattles, which form a distinguishing feature in this bird, are, during life, of a bright ultramarine-blue; but they fade soon after death and in the dried state become almost black.",
+     "text": "The wattles, which form a distinguishing feature in this bird, are, during life, of a bright ultramarine-blue; but they fade soon after death and in the dried state become almost black.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/historyofbirdsof00bull/page/n185/mode/1up",
+   "scans": [
+    "https://archive.org/details/historyofbirdsof00bull/page/n185/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "size2",
+   "kind": "quotation",
+   "volume": "buller1873",
+   "leaf": 186,
+   "page": "152",
+   "lines": [
+    [
+     186,
+     20
+    ],
+    [
+     186,
+     22
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 186,
+     "page": "152",
+     "text_layer": "Total length 16°5 inches; extent of -wings 20°5; wing, from flexure, 7:25; tail 7:75; bill, along the ridge 1:25, along the edge of lower mandible 1; tarsus 2°5; middle toe and claw 2°15; hind toe and claw 1°5.",
+     "text": "Total length 16·5 inches; extent of wings 20·5; wing, from flexure, 7·25; tail 7·75; bill, along the ridge 1·25, along the edge of lower mandible 1; tarsus 2·5; middle toe and claw 2·15; hind toe and claw 1·5.",
+     "differences": [
+      {
+       "text_layer": "16°5",
+       "scan": "16·5"
+      },
+      {
+       "text_layer": "-wings 20°5",
+       "scan": "wings 20·5"
+      },
+      {
+       "text_layer": "7:25",
+       "scan": "7·25"
+      },
+      {
+       "text_layer": "7:75",
+       "scan": "7·75"
+      },
+      {
+       "text_layer": "1:25",
+       "scan": "1·25"
+      },
+      {
+       "text_layer": "2°5",
+       "scan": "2·5"
+      },
+      {
+       "text_layer": "2°15",
+       "scan": "2·15"
+      },
+      {
+       "text_layer": "claw 1°5.",
+       "scan": "claw 1·5."
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/historyofbirdsof00bull/page/n185/mode/1up",
+   "scans": [
+    "https://archive.org/details/historyofbirdsof00bull/page/n185/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 8 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "voice5",
+   "kind": "quotation",
+   "volume": "buller1873",
+   "leaf": 187,
+   "page": "153",
+   "lines": [
+    [
+     187,
+     18
+    ],
+    [
+     187,
+     19
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 187,
+     "page": "153",
+     "text_layer": "Tus singular representative of the Crow family is sparingly dispersed over the North Island, being very local in its distribution.",
+     "text": "This singular representative of the Crow family is sparingly dispersed over the North Island, being very local in its distribution.",
+     "differences": [
+      {
+       "text_layer": "Tus",
+       "scan": "This"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/historyofbirdsof00bull/page/n186/mode/1up",
+   "scans": [
+    "https://archive.org/details/historyofbirdsof00bull/page/n186/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "habitat1",
+   "kind": "quotation",
+   "volume": "buller1873",
+   "leaf": 187,
+   "page": "153",
+   "lines": [
+    [
+     187,
+     19
+    ],
+    [
+     187,
+     20
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 187,
+     "page": "153",
+     "text_layer": "It is met with more frequently in the wooded hills than in the low-timbered bottoms, but its range is too eccentric to be defined with any precision.",
+     "text": "It is met with more frequently in the wooded hills than in the low-timbered bottoms, but its range is too eccentric to be defined with any precision.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/historyofbirdsof00bull/page/n186/mode/1up",
+   "scans": [
+    "https://archive.org/details/historyofbirdsof00bull/page/n186/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "voice6",
+   "kind": "quotation",
+   "volume": "buller1873",
+   "leaf": 187,
+   "page": "153",
+   "lines": [
+    [
+     187,
+     34
+    ],
+    [
+     187,
+     35
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 187,
+     "page": "153",
+     "text_layer": "The notes of the male are loud and varied; but the most noticeable one is a long-drawn organ-note of surpassing depth and richness.",
+     "text": "The notes of the male are loud and varied; but the most noticeable one is a long-drawn organ-note of surpassing depth and richness.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/historyofbirdsof00bull/page/n186/mode/1up",
+   "scans": [
+    "https://archive.org/details/historyofbirdsof00bull/page/n186/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "food1",
+   "kind": "quotation",
+   "volume": "buller1873",
+   "leaf": 188,
+   "page": "154",
+   "lines": [
+    [
+     188,
+     1
+    ],
+    [
+     188,
+     1
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 188,
+     "page": "154",
+     "text_layer": "This species subsists chiefly on small fruits and berries.",
+     "text": "This species subsists chiefly on small fruits and berries.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/historyofbirdsof00bull/page/n187/mode/1up",
+   "scans": [
+    "https://archive.org/details/historyofbirdsof00bull/page/n187/mode/1up"
+   ],
+   "cut": {
+    "start": true,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "food2",
+   "kind": "quotation",
+   "volume": "buller1873",
+   "leaf": 188,
+   "page": "154",
+   "lines": [
+    [
+     188,
+     1
+    ],
+    [
+     188,
+     4
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 188,
+     "page": "154",
+     "text_layer": "I have sometimes found its crop distended with the ripe pulpy seed of the tataramoa (ubus australis), or with the berries of the kaiwiria (Parsonia albiflora); and it is said to feed also on the leaves of the thistle and wild cabbage.",
+     "text": "I have sometimes found its crop distended with the ripe pulpy seed of the tataramoa (Rubus australis), or with the berries of the kaiwiria (Parsonia albiflora); and it is said to feed also on the leaves of the thistle and wild cabbage.",
+     "differences": [
+      {
+       "text_layer": "(ubus",
+       "scan": "(Rubus"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/historyofbirdsof00bull/page/n187/mode/1up",
+   "scans": [
+    "https://archive.org/details/historyofbirdsof00bull/page/n187/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "habits1",
+   "kind": "quotation",
+   "volume": "buller1873",
+   "leaf": 188,
+   "page": "154",
+   "lines": [
+    [
+     188,
+     5
+    ],
+    [
+     188,
+     6
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 188,
+     "page": "154",
+     "text_layer": "Its wings are small and rounded, and its flight is consequently feeble and generally limited to very short distances.",
+     "text": "Its wings are small and rounded, and its flight is consequently feeble and generally limited to very short distances.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/historyofbirdsof00bull/page/n187/mode/1up",
+   "scans": [
+    "https://archive.org/details/historyofbirdsof00bull/page/n187/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "habitat4",
+   "kind": "quotation",
+   "volume": "buller1873",
+   "leaf": 188,
+   "page": "154",
+   "lines": [
+    [
+     188,
+     6
+    ],
+    [
+     188,
+     8
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 188,
+     "page": "154",
+     "text_layer": "Its progression through the forest is usually performed by a succession of hops, the wings and tail being partially spread—a movement precisely similar to that of the Huia (Heteralocha acutirostris) already described.",
+     "text": "Its progression through the forest is usually performed by a succession of hops, the wings and tail being partially spread—a movement precisely similar to that of the Huia (Heteralocha acutirostris) already described.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/historyofbirdsof00bull/page/n187/mode/1up",
+   "scans": [
+    "https://archive.org/details/historyofbirdsof00bull/page/n187/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "habits2",
+   "kind": "quotation",
+   "volume": "buller1873",
+   "leaf": 188,
+   "page": "154",
+   "lines": [
+    [
+     188,
+     9
+    ],
+    [
+     188,
+     10
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 188,
+     "page": "154",
+     "text_layer": "In disposition the Kokako appears to inherit the characteristics of the Crow family, being very shy and crafty.",
+     "text": "In disposition the Kokako appears to inherit the characteristics of the Crow family, being very shy and crafty.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/historyofbirdsof00bull/page/n187/mode/1up",
+   "scans": [
+    "https://archive.org/details/historyofbirdsof00bull/page/n187/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "nest2",
+   "kind": "quotation",
+   "volume": "buller1873",
+   "leaf": 188,
+   "page": "154",
+   "lines": [
+    [
+     188,
+     19
+    ],
+    [
+     188,
+     19
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 188,
+     "page": "154",
+     "text_layer": "Nothing is yet positively known of the breeding-habits of this species.",
+     "text": "Nothing is yet positively known of the breeding-habits of this species.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/historyofbirdsof00bull/page/n187/mode/1up",
+   "scans": [
+    "https://archive.org/details/historyofbirdsof00bull/page/n187/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "len",
+   "kind": "number",
+   "volume": "buller1873",
+   "leaf": 186,
+   "page": "152",
+   "lines": [
+    [
+     186,
+     20
+    ],
+    [
+     186,
+     20
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 186,
+     "page": "152",
+     "text_layer": "Total length 16°5 inches",
+     "text": "Total length 16·5 inches",
+     "differences": [
+      {
+       "text_layer": "16°5",
+       "scan": "16·5"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/historyofbirdsof00bull/page/n185/mode/1up",
+   "scans": [
+    "https://archive.org/details/historyofbirdsof00bull/page/n185/mode/1up"
+   ],
+   "label": "Total length, male",
+   "value": "16·5",
+   "unit": "inches",
+   "conversion": {
+    "unit": "cm",
+    "factor": 2.54,
+    "decimals": 1,
+    "value": "41.9",
+    "how": "1 inch = 2.54 cm"
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "ext",
+   "kind": "number",
+   "volume": "buller1873",
+   "leaf": 186,
+   "page": "152",
+   "lines": [
+    [
+     186,
+     20
+    ],
+    [
+     186,
+     21
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 186,
+     "page": "152",
+     "text_layer": "Total length 16°5 inches; extent of -wings 20°5",
+     "text": "Total length 16·5 inches; extent of wings 20·5",
+     "differences": [
+      {
+       "text_layer": "16°5",
+       "scan": "16·5"
+      },
+      {
+       "text_layer": "-wings 20°5",
+       "scan": "wings 20·5"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/historyofbirdsof00bull/page/n185/mode/1up",
+   "scans": [
+    "https://archive.org/details/historyofbirdsof00bull/page/n185/mode/1up"
+   ],
+   "label": "Extent of wings, male",
+   "value": "20·5",
+   "unit": "inches",
+   "conversion": {
+    "unit": "cm",
+    "factor": 2.54,
+    "decimals": 1,
+    "value": "52.1",
+    "how": "1 inch = 2.54 cm"
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 2 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  }
+ ],
+ "page": {
+  "new_layout": {
+   "all": {
+    "items": [
+     "range1",
+     "size2",
+     "voice5",
+     "habitat1",
+     "voice6",
+     "food1",
+     "food2",
+     "habits1",
+     "habitat4",
+     "habits2",
+     "nest2",
+     "len",
+     "ext"
+    ]
+   }
+  }
+ },
+ "left_out": [],
+ "dropped": [
+  {
+   "item": "voice1",
+   "leaf": 186,
+   "parts": [
+    "Calleas wilsont, Gray, Ibis, 1862, p. 227."
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "voice2",
+   "leaf": 186,
+   "parts": [
+    "Calleas olivascens, Pelz."
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "voice3",
+   "leaf": 186,
+   "parts": [
+    "Wien, 1867, p. 317, note."
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "voice4",
+   "leaf": 186,
+   "parts": [
+    [
+     "Obs, As will",
+     "distinct species."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "nest1",
+   "leaf": 187,
+   "parts": [
+    [
+     "Accepting the result",
+     "full breeding-plumage."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "habitat2",
+   "leaf": 187,
+   "parts": [
+    [
+     "During many years",
+     "Tangihua ranges."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "habitat3",
+   "leaf": 187,
+   "parts": [
+    [
+     "In particular localities,",
+     "rather abundant."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "range2",
+   "leaf": 187,
+   "parts": [
+    [
+     "The first specimen",
+     "dusky cheeks."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "voice7",
+   "leaf": 187,
+   "parts": [
+    [
+     "I have not been",
+     "forest music."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "voice8",
+   "leaf": 187,
+   "parts": [
+    [
+     "Another of its",
+     "Kokako begins.”"
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "habits3",
+   "leaf": 188,
+   "parts": [
+    [
+     "I purchased a",
+     "and character."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "habits4",
+   "leaf": 188,
+   "parts": [
+    [
+     "My presence had",
+     "corner table."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "nest3",
+   "leaf": 188,
+   "parts": [
+    [
+     "A young settler,",
+     "this family."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "food3",
+   "leaf": 188,
+   "parts": [
+    [
+     "A Maori at Wellington",
+     "perfectly correct."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  }
+ ],
+ "uses": [
+  "range1",
+  "size2",
+  "voice5",
+  "habitat1",
+  "voice6",
+  "food1",
+  "food2",
+  "habits1",
+  "habitat4",
+  "habits2",
+  "nest2",
+  "len",
+  "ext"
+ ]
+}

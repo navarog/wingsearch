@@ -1,0 +1,1051 @@
+{
+ "about": "A second reader’s verdict on every line, note, title and name of a page in sections. Each reading is held to the very words read: “key_sha256” is the SHA-256 of the line, then “ ⟵ ”, then the words it rests on joined by “ ¦ ” (sections.reading_key); the generator makes those words anew from the pinned sources and looks the hash up. “rests_on” names where those words stand. The grounds themselves are not kept (they may be sentences of Wikipedia’s); a reader’s note is kept with any row of five words or more of such a sentence cut short. Written by tools/sections_readings.py.",
+ "readings": [
+  {
+   "bird": "Diomedea exulans",
+   "fact": "lead1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "No bird alive today has a longer wingspan than the snowy albatross. It is the largest albatross species, too.",
+   "key_sha256": "11ab56c9f4342837c5d66119c142ed99d7b5d1f07e8b0538a2f9a47351fc73dd",
+   "note": "The grounds say \"the longest wingspan […]\". The line says no more than that.",
+   "rests_on": [
+    "wp:Size/p1/s1",
+    "wp:lead/p2/s2",
+    "wp:lead/p1/s2"
+   ]
+  },
+  {
+   "bird": "Diomedea exulans",
+   "fact": "span",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wings, tip to tip: up to 3.7 m",
+   "key_sha256": "411fab15e47ee25dc313e8b270bab47b5acb42f13daa2b6c16d7ed07c7a5f775",
+   "note": "The grounds say \"reaching up to […]\", and the line keeps the \"up to\".",
+   "rests_on": [
+    "wp:Size/p1/s1"
+   ]
+  },
+  {
+   "bird": "Diomedea exulans",
+   "fact": "span-bird",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Mean span, Bird Island: 3.1 m",
+   "key_sha256": "53e0099305dbd2ad84c8bd569bde1da5d4bf67d111ab59c6b7bdc73399e2c9d0",
+   "note": "The grounds give \"a mean span […]\", which matches the figure, place and name.",
+   "rests_on": [
+    "wp:Size/p1/s1"
+   ]
+  },
+  {
+   "bird": "Diomedea exulans",
+   "fact": "span-rep1",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "One report, not verified: 4.22 m",
+   "key_sha256": "cb6348bb69eca7ddfeb3af8b8fbfcf3bd3f2665d7988a8a8f89d4b5af8ff3f23",
+   "note": "The grounds say \"Two specimens have […]\". One report of 4.22 m, unverified, is what that says.",
+   "rests_on": [
+    "wp:Size/p1/s5"
+   ]
+  },
+  {
+   "bird": "Diomedea exulans",
+   "fact": "span-rep2",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Another report, not verified: 5.3 m",
+   "key_sha256": "d8810ac9ab9de45898e69a186aef4264a4f9d65e63d74f2e64d7bf699e36de16",
+   "note": "The same sentence gives the second report as \"5.3 m (17 […])\" and calls both \"unverified\".",
+   "rests_on": [
+    "wp:Size/p1/s5"
+   ]
+  },
+  {
+   "bird": "Diomedea exulans",
+   "fact": "book1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Many exaggerated accounts of this bird’s weight and size had been published, says the writer of an 1865 book. So he weighed and measured numerous birds himself, of both sexes and of all ages.",
+   "key_sha256": "eb3a106d7f4bc58636f4b1096f2f45024626d8abb60f79519ca78130105a17df",
+   "note": "Gould's Handbook, 1865, says \"Many exaggerated and marvellous accounts having been published respecting the weight and the dimensions\" and that \"after killing numerous examples of both sexes and of all ages\" he found the average weight and span. Saying he weighed and measured them is a plain rendering, and leaving out the killing is allowed.",
+   "rests_on": [
+    "size1"
+   ]
+  },
+  {
+   "bird": "Diomedea exulans",
+   "fact": "len",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "How long: about 107–135 cm",
+   "key_sha256": "ed94a8f1fd3ba3960a90840f3fce9b8fcf6cc033465bb47541ebfaa4409d6f05",
+   "note": "The grounds say \"The length of […]\", and the line keeps the \"about\".",
+   "rests_on": [
+    "wp:Size/p1/s7"
+   ]
+  },
+  {
+   "bird": "Diomedea exulans",
+   "fact": "weight",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "What adults can weigh: 5.9–12.7 kg",
+   "key_sha256": "e29c8be351af1fd30fc21131ff7f324cb167441acae81417d439d360df99d144",
+   "note": "The grounds say \"Adults can weigh […]\", which matches the line's span and wording.",
+   "rests_on": [
+    "wp:Size/p2/s1"
+   ]
+  },
+  {
+   "bird": "Diomedea exulans",
+   "fact": "weight-m",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Males on South Georgia, on average: 9.11 kg",
+   "key_sha256": "d56920d138eeceb77b6f750ad22d83ffd4e60901bfa9f4005fac50a849bfd105",
+   "note": "The grounds say \"On South Georgia […]\".",
+   "rests_on": [
+    "wp:Size/p2/s5"
+   ]
+  },
+  {
+   "bird": "Diomedea exulans",
+   "fact": "weight-f",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Females on South Georgia, on average: 7.27 kg",
+   "key_sha256": "904f60ac1c1e2cf1a5db57e19468f8451e55715523d4499f8b38cfe0df237982",
+   "note": "The grounds say \"53 females were […]\" on South Georgia.",
+   "rests_on": [
+    "wp:Size/p2/s5"
+   ]
+  },
+  {
+   "bird": "Diomedea exulans",
+   "fact": "weight-young",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Fledglings on South Georgia, on average: 10.9 kg",
+   "key_sha256": "ca0aebfdd386fd21495d3802b06c2ce8416bd1738b1319a4b5497892efd6fa57",
+   "note": "The sentence says \"On South Georgia […]\". The place, the average, the number and the unit all match.",
+   "rests_on": [
+    "wp:Size/p2/s9"
+   ]
+  },
+  {
+   "bird": "Diomedea exulans",
+   "fact": "look1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A grown bird has a white body, wings that are white and black, pink feet and a large pink bill.",
+   "key_sha256": "3fd1ca8d54fc3318090c80e0607eb4dce8efa93442b9523c2b11c4dcb15d4f1e",
+   "note": "The grounds say \"The adults have […]\" and \"The large bill […].\" Nothing is added.",
+   "rests_on": [
+    "wp:Description/p1/s3",
+    "wp:Description/p1/s6"
+   ]
+  },
+  {
+   "bird": "Diomedea exulans",
+   "fact": "look1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A male’s wings are whiter than a female’s: they are black only at the tips and along the trailing edges.",
+   "key_sha256": "6715ab4579a44369fdcdea7753f490b73dfe50b759d0ad8549d6b9c3c364f188",
+   "note": "The grounds say \"Males have whiter […].\" \"Only\" matches \"just\".",
+   "rests_on": [
+    "wp:Description/p1/s4"
+   ]
+  },
+  {
+   "bird": "Diomedea exulans",
+   "fact": "look2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A young bird starts out chocolate brown and turns whiter as it ages. An 1865 book says very old birds are entirely white except for the pinions, which are black.",
+   "key_sha256": "40badf194672173600594b5947aac416e84c94ee1c191d76cf17cf590b7e6be1",
+   "note": "The grounds say \"juveniles starting chocolate brown\" and \"As they age […]\". Gould's 1865 Handbook says \"very old birds are entirely white, with the exception of the pinions, which are black.\" The source kind and year match.",
+   "rests_on": [
+    "wp:Description/p1/s1",
+    "wp:Description/p1/s2",
+    "size8"
+   ]
+  },
+  {
+   "bird": "Diomedea exulans",
+   "fact": "hab1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Most of its life passes in the air. It comes down only to feed and to breed.",
+   "key_sha256": "aad40dee99055f97e2d494b0d0573de24cd1c595a4f877b6465b9d6037cb48d7",
+   "note": "The grounds say \"spend most of […].\" \"Most\" and \"only\" are both kept.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s3"
+   ]
+  },
+  {
+   "bird": "Diomedea exulans",
+   "fact": "hab2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1865 book calls the open sea its natural home, which it never leaves except to breed. For that it usually goes to rocky islands that are very hard to reach.",
+   "key_sha256": "0bca194c5a03992ee92e2e720dbb7b73feec46f8d5d60c3ac4197cb2b05b40b9",
+   "note": "Gould 1865 says \"The open sea is, in fact, its natural home, and this it never leaves except for the purpose of breeding, when it usually resorts to rocky islands the most difficult of access.\" The \"usually\" is kept.",
+   "rests_on": [
+    "nest1"
+   ]
+  },
+  {
+   "bird": "Diomedea exulans",
+   "fact": "hab3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "To find food it travels vast distances. It tends to feed in colder waters farther south, and farther out on the open oceans, than albatrosses such as its relative the royal albatross.",
+   "key_sha256": "98b6778e1daf99568734c40237dfa20c2b8fc134f7893ab54416561a69d4a299",
+   "note": "The grounds say \"travel vast distances […]...\". The \"tend\" is kept, and the comparison is the source's own.",
+   "rests_on": [
+    "wp:Feeding/p1/s1"
+   ]
+  },
+  {
+   "bird": "Diomedea exulans",
+   "fact": "food1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its food is small fish, crustaceans and cephalopods.",
+   "key_sha256": "2a1b79cc8a9664731fc28a5256dbca6e79af9c0455df97c3802119abe68f8c76",
+   "note": "The grounds say \"They feed on […].\" The line only reorders the list.",
+   "rests_on": [
+    "wp:Feeding/p1/s4"
+   ]
+  },
+  {
+   "bird": "Diomedea exulans",
+   "fact": "food2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It feeds at the surface of the sea, mainly by daylight. It is not well made for diving.",
+   "key_sha256": "12b926253b5b3cbe72363d8f86ebed0d03ef67a08851d811ae0d6aff488ffb4c",
+   "note": "The grounds say \"They feed at […].\" The \"mainly\" is kept.",
+   "rests_on": [
+    "wp:Feeding/p1/s2"
+   ]
+  },
+  {
+   "bird": "Diomedea exulans",
+   "fact": "food2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1865 book says it is active by night as well as by day. It appears to be always on the wing, the book says, scanning the surface of the ocean for mollusks, medusæ and the other sea animals that are its food.",
+   "key_sha256": "e2b083d45977b94e0e4b648a12a3645d6efaeb6d3b184f56a11cb67f294ac750",
+   "note": "Gould 1865 says \"it is nocturnal as well as diurnal\" and \"it appears to be perpetually on the wing, scanning the surface of the ocean for mollusks and medusæ, and the other marine animals that constitute its food.\" The \"appears\" is kept.",
+   "rests_on": [
+    "food2"
+   ]
+  },
+  {
+   "bird": "Diomedea exulans",
+   "fact": "food3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Fishing vessels attract this bird, as has been shown. It feeds there on bait, on the fish caught and on offal.",
+   "key_sha256": "0ff9f46d6f0d26092b23462d45c8cee47fe44d89cb3f06249a3b66ce185f4b42",
+   "note": "The line matches \"has been shown […].\"",
+   "rests_on": [
+    "wp:Feeding/p1/s5"
+   ]
+  },
+  {
+   "bird": "Diomedea exulans",
+   "fact": "clutch",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Eggs in a clutch: 1 egg",
+   "key_sha256": "1d4807c5841f2414d284ee6af9561dd76d954068991002124749bcf4dcde118c",
+   "note": "The ground says \"They lay one egg\", which gives 1 egg.",
+   "rests_on": [
+    "wp:Reproduction/p1/s5"
+   ]
+  },
+  {
+   "bird": "Diomedea exulans",
+   "fact": "incub",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Weeks the egg is sat on: about 11 weeks",
+   "key_sha256": "4eda33481010df05021e256786fdb7d1f245473d846be3dc38bdddce4d71e6d9",
+   "note": "The ground says \"Incubation takes about […] the line keeps the hedge.",
+   "rests_on": [
+    "wp:Reproduction/p1/s8"
+   ]
+  },
+  {
+   "bird": "Diomedea exulans",
+   "fact": "egg-len",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "How long the egg is: about 10 cm",
+   "key_sha256": "b091024ff62bc0ff251e018154a92b984650d0edabfea49798dce07775e80b2c",
+   "note": "The ground says \"is about 10 […]\", and the line keeps the hedge and the figure.",
+   "rests_on": [
+    "wp:Reproduction/p1/s5"
+   ]
+  },
+  {
+   "bird": "Diomedea exulans",
+   "fact": "nest1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its nest is a big bowl made of grassy plants and soil peat, 1 metre across at the bottom and half a metre across at the top.",
+   "key_sha256": "6cac927f6499e9164925a0d3068fc8427b8475abf0e372d517e4a8c99b41ec45",
+   "note": "The ground says \"large bowls built […].\"",
+   "rests_on": [
+    "wp:Reproduction/p1/s7"
+   ]
+  },
+  {
+   "bird": "Diomedea exulans",
+   "fact": "eggs1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The egg is white and has a few spots. Laying time is from 10 December to 5 January.",
+   "key_sha256": "c6f0d8c46686d2367924fd1d82a36a9466cf02ce91fe4ba7fd4d752a2d1084df",
+   "note": "The grounds say \"white, with a […].\"",
+   "rests_on": [
+    "wp:Reproduction/p1/s5",
+    "wp:Reproduction/p1/s6"
+   ]
+  },
+  {
+   "bird": "Diomedea exulans",
+   "fact": "chick1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Both parents take part in sitting on the egg, and few birds of any kind sit as long as these 11 weeks. While the chick is still small they take turns on the nest, and the one that is off looks for food.",
+   "key_sha256": "53d1e50f5eafbae584b0438d51d2e6697a5fb7db577653e4c3322e2f173c0121",
+   "note": "The grounds say \"both parents are involved\", \"The 11-week […]\" and \"the parents take […]\". \"Few birds sit as long\" does not go beyond \"among the longest\".",
+   "rests_on": [
+    "wp:Reproduction/p1/s8",
+    "wp:Reproduction/p1/s9",
+    "wp:Reproduction/p1/s10"
+   ]
+  },
+  {
+   "bird": "Diomedea exulans",
+   "fact": "beh1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Thanks to its large wingspan it can stay in the air several hours in one go and never flap its wings. For every metre it drops, it travels 22 metres.",
+   "key_sha256": "2e168e6c1f02240079952f54b9775cf34fe6ebd8c9da6dd6b4856fc3946e0eb7",
+   "note": "The ground says \"capable of remaining […])\". The line's \"never flap\" is tied to those hours.",
+   "rests_on": [
+    "wp:Size/p1/s6"
+   ]
+  },
+  {
+   "bird": "Diomedea exulans",
+   "fact": "speed",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "A speed recorded in flight: 135 km/h",
+   "key_sha256": "c02ba3fff7a6eec9a1594de21b23e6ad9631ae556799d8be2b49ebc6bff03113",
+   "note": "The ground says \"speeds of 135 […]\" during flight.",
+   "rests_on": [
+    "wp:Feeding/p1/s3"
+   ]
+  },
+  {
+   "bird": "Diomedea exulans",
+   "fact": "beh3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A pair usually stays together for life. It breeds every second year.",
+   "key_sha256": "d13f119ae9b2acc534314c0070d75baca0340e6b576ddb35bdac02009125b617",
+   "note": "The grounds say \"monogamous species, usually […]\", and the line keeps \"usually\".",
+   "rests_on": [
+    "wp:Reproduction/p1/s1",
+    "wp:Reproduction/p1/s14"
+   ]
+  },
+  {
+   "bird": "Diomedea exulans",
+   "fact": "beh3b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In courtship the two birds bray; they wave their heads, hold their wings spread and rap bill on bill.",
+   "key_sha256": "404c0522af9d41aa409637c87881f3ca4d032994feadf4d76c6c5ec2ed6a27e2",
+   "note": "The grounds say \"When courting they […]\", and the line restates exactly this.",
+   "rests_on": [
+    "wp:Reproduction/p1/s3"
+   ]
+  },
+  {
+   "bird": "Diomedea exulans",
+   "fact": "which",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The French Southern and Antarctic Lands are filled whole for two of their island groups, the Crozet and the Kerguelen Islands. New Zealand’s South Island is filled whole for the sea off one peninsula on its east coast.",
+   "key_sha256": "c45fed643bae139a15ce5cbbf6ff145a77c1afdfabd7f9b3812d74b2753365c4",
+   "note": "The legend fills the French Southern and Antarctic Lands as Breeds for \"Crozet Islands, Kerguelen Islands\". It fills South Island as All year for the words \"seen feeding year […]\", which is what the line describes.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s1"
+   ]
+  },
+  {
+   "bird": "Diomedea exulans",
+   "fact": "rng1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its breeding places are islands: Macquarie Island, the Kerguelen Islands, South Georgia Island, the Prince Edward Islands and the Crozet Islands.",
+   "key_sha256": "dc4b9257f6619175b7ae367649b2020d2cdc546962df818326ca4e95f40622a3",
+   "note": "The grounds say \"breeds on South […]\"; the line gives the same five places in another order.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s1"
+   ]
+  },
+  {
+   "bird": "Diomedea exulans",
+   "fact": "rng1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "All year round it is seen feeding off the Kaikōura Peninsula, which is part of the east coast of New Zealand’s South Island.",
+   "key_sha256": "dcaf538a775743fdaa7ea8bb086b9fe7a465e7e9c3f7652d76769fc918407353",
+   "note": "The grounds say \"is seen feeding […]\", which the line restates faithfully.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s1"
+   ]
+  },
+  {
+   "bird": "Diomedea exulans",
+   "fact": "rng2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It ranges over all the southern oceans, between 28° and 60°.",
+   "key_sha256": "6c3166464d89094c1c4fba7d548236ec05fd76daf8452f2f935b8bdd9a5166f4",
+   "note": "The grounds say \"ranges in all […]°\", and the line gives the same span without adding to it.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s1"
+   ]
+  },
+  {
+   "bird": "Diomedea exulans",
+   "fact": "rng2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1865 book found it most abundant between the 30th and 60th degrees of south latitude. It seemed equally numerous in all parts of the ocean between them.",
+   "key_sha256": "df07e6aac6fb3ca2b48af94f46b107a2177aacb19fa79584c91fe31840e9f8c7",
+   "note": "Gould's 1865 Handbook says \"most abundant between the 30th and 60th degrees of south latitude\" and that it \"appears to be equally numerous\". The line keeps that hedge as \"seemed\", and the source kind and year are right.",
+   "rests_on": [
+    "nest1"
+   ]
+  },
+  {
+   "bird": "Diomedea exulans",
+   "fact": "journey",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Some birds, one year: over 120,000 km",
+   "key_sha256": "1625d4a24c597d8010ed926e41eb7c245d33cd505046fd94be42dd358d3db66f",
+   "note": "The grounds say \"Some individual snowy albatrosses ... covering more than […] ... in one year\". The figure, its unit, the hedge \"some\" and the span of one year all match.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s2"
+   ]
+  },
+  {
+   "bird": "Diomedea exulans",
+   "fact": "con1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The biggest threat to it is longline fishing: the bait attracts the birds, and they get caught just as the fish do.",
+   "key_sha256": "b9e085d2243592bcfafd5ac1ca942524f19dbcd9f652ae5e50a322f031d8d83b",
+   "note": "The grounds say \"The biggest threat […]\", which the line restates.",
+   "rests_on": [
+    "wp:Conservation/p2/s1"
+   ]
+  },
+  {
+   "bird": "Diomedea exulans",
+   "fact": "con1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Pollution takes its toll too, mainly plastics and fishing hooks that were left behind.",
+   "key_sha256": "24ed2ac237c3fa4f9a9f2201d7f41af50f44b2772d30d79bfe116027d83805c4",
+   "note": "The grounds say \"pollution is also […]\"; the line keeps \"mainly\", and \"left behind\" is a plain way to say \"abandoned\".",
+   "rests_on": [
+    "wp:Conservation/p2/s1"
+   ]
+  },
+  {
+   "bird": "Diomedea exulans",
+   "fact": "con2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The CCAMLR has brought in measures around South Georgia that are meant to cut the bycatch of albatrosses by 99%.",
+   "key_sha256": "47ebc623727c03c0b5f4a6667856ca8decc29722bd8529169767a33f87501edc",
+   "note": "The grounds say \"The CCAMLR has […]%\". The line's \"meant to cut\" keeps this as an aim rather than a result.",
+   "rests_on": [
+    "wp:Conservation/p2/s2"
+   ]
+  },
+  {
+   "bird": "Diomedea exulans",
+   "fact": "age-breed",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Starts breeding at: 11–15 years",
+   "key_sha256": "02a42a0f5b01a6ca96545aa244f520910d9679dd30450d10470d9f5dc66502d4",
+   "note": "The grounds say \"they will not […]\", and the line gives the same span and unit.",
+   "rests_on": [
+    "wp:Reproduction/p1/s15"
+   ]
+  },
+  {
+   "bird": "Diomedea exulans",
+   "fact": "life",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Can live: over 50 years",
+   "key_sha256": "b69cfb1bbd74a813dd973a2129fe879c51cb3bf3497750d8fb8c40ee17f6d7e0",
+   "note": "The grounds say \"They can live […]\", and the line keeps \"can\" and \"over\".",
+   "rests_on": [
+    "wp:Reproduction/p1/s17"
+   ]
+  },
+  {
+   "bird": "Diomedea exulans",
+   "fact": "ff1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its long wing bones once ended up as the stems of tobacco pipes. Sailors used to catch the birds to get them.",
+   "key_sha256": "d84923517c38ecb18897d68fb235f9df0f0c29e22bcf183e458d08da2c582684",
+   "note": "The grounds say \"Sailors used to […]\", and the line says the same.",
+   "rests_on": [
+    "wp:Relationship_with_humans/p1/s1"
+   ]
+  },
+  {
+   "bird": "Diomedea exulans",
+   "fact": "ff2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Above its nasal passage sits a salt gland. It helps the bird get rid of salt, because it takes in so much sea water.",
+   "key_sha256": "bac7cc5ee1b2cc6be9f77e0b852f64bbaabe727e66a0dd5f84b8f111f1102099",
+   "note": "The grounds say \"a salt gland […]\", and the line says the same.",
+   "rests_on": [
+    "wp:Description/p1/s7"
+   ]
+  },
+  {
+   "bird": "Diomedea exulans",
+   "fact": "ff2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A very salty fluid runs out of its nose. That is probably why some birds have a pink-yellow stain on the neck.",
+   "key_sha256": "2d9c2914d8ac84d140963df1510c6c3c86e6d57c351c937577ca6994c0005e1d",
+   "note": "The grounds say \"a high saline […]\" and \"a probable cause […]\". The line keeps both \"probably\" and \"some\".",
+   "rests_on": [
+    "wp:Description/p1/s8"
+   ]
+  },
+  {
+   "bird": "Diomedea exulans",
+   "fact": "ff3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In the days of sailing ships it often kept ships company for days, wheeling round them in wide circles, and nobody ever saw it settle on the sea. Yet an 1865 book says that in calm or moderate weather it sometimes rests on the water.",
+   "key_sha256": "e8a4cbd6a5acb0c730424ea42b09d97eee2b502fd6d9f203b55ff37da1644817",
+   "note": "The Wikipedia sentence says \"often accompanied ships […]\". Gould's Handbook, 1865, says \"during calm or moderate weather it sometimes rests on the surface\", so the book's year and its \"sometimes\" are right.",
+   "rests_on": [
+    "wp:Relationship_with_humans/p1/s4",
+    "voice1"
+   ]
+  },
+  {
+   "bird": "Diomedea exulans",
+   "fact": "nam1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It is also called the goonie, the white-winged albatross or the wandering albatross.",
+   "key_sha256": "c02d720f0f92dfdc20d14243ccda96d240f551c3f38e7a1ba3c15aa7589c5773",
+   "note": "The grounds say \"also known as […]\", and the line gives the same three names.",
+   "rests_on": [
+    "wp:lead/p1/s1"
+   ]
+  },
+  {
+   "bird": "Diomedea exulans",
+   "fact": "nam2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Carl Linnaeus was the first to describe the species, in 1758. He named it Diomedea exulans.",
+   "key_sha256": "3be487ad31d2a7cacd3a739a1417e9cbf5f575827b217fbbb802251fc0ea73b1",
+   "note": "The grounds say \"first described as […]\", and the line says the same.",
+   "rests_on": [
+    "wp:Taxonomy/p1/s2"
+   ]
+  },
+  {
+   "bird": "Diomedea exulans",
+   "fact": "nam2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Diomedea comes from Diomedes, a figure of Greek myth whose companions turned into birds. Exulans comes from a Latin word that means “exile” or “wanderer”, for the long flights it makes.",
+   "key_sha256": "aa2f30338510e508b489ef4593df552c9975590c39aef5e5043bf8ff17bea1af",
+   "note": "The grounds say \"Diomedes from Greek […]\", and the line says the same.",
+   "rests_on": [
+    "wp:Taxonomy/p1/s3"
+   ]
+  },
+  {
+   "bird": "Diomedea exulans",
+   "fact": "nam3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1865 book calls it the Wandering Albatros, with a single s at the end, and by far the largest and most powerful species of its tribe.",
+   "key_sha256": "28c5c4bba9f4fff15d2e1b2ec3656f1ed624cd0a0d14c940047b7ccf91c9d122",
+   "note": "Gould's Handbook of 1865 gives the heading \"Wandering Albatros\" with a single s. On p. 427 it says \"by far the largest and most powerful species of its tribe\", which the line quotes.",
+   "rests_on": [
+    "H:s",
+    "name3"
+   ]
+  },
+  {
+   "bird": "Diomedea exulans",
+   "fact": "note-1",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "Bird Island is in South Georgia. The two longest bars are reports of one specimen each, and both remain unverified.",
+   "key_sha256": "cf459c454a570fc281998c61910408be6011d4bbac369d3a8fe81c09fcac22fa",
+   "note": "The grounds say 'a mean span […]' and 'Two specimens have […] … and 5.3 m …, but these reports […]', which carries one specimen per bar, both unverified.",
+   "rests_on": [
+    "wp:Size/p1/s1",
+    "wp:Size/p1/s1",
+    "wp:Size/p1/s5",
+    "wp:Size/p1/s5"
+   ]
+  },
+  {
+   "bird": "Diomedea exulans",
+   "fact": "note-2",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The males and females are 52 and 53 birds that were weighed on South Georgia. The fledglings there averaged more than either.",
+   "key_sha256": "b6c5b94270d2aba4ff1bf596ff0d8fc5571fab40841083b02c6af0e17fd65b2a",
+   "note": "The grounds say '52 males were […]' and 'fledglings were found […]', which is more than either.",
+   "rests_on": [
+    "wp:Size/p2/s1",
+    "wp:Size/p2/s5",
+    "wp:Size/p2/s5",
+    "wp:Size/p2/s9"
+   ]
+  },
+  {
+   "bird": "Diomedea exulans",
+   "fact": "note-3",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "Filled from one sentence of Wikipedia’s alone. Nothing is filled from the 1865 book: its words below give degrees of latitude and the ocean, not a land. Two fills are wider than the sentence’s words: the French Southern and Antarctic Lands, for the Crozet and the Kerguelen Islands, and the South Island, off which the bird is seen at sea. The rest of New Zealand is not filled. The southern oceans are seas and have no fill.",
+   "key_sha256": "66f3bb8b3b007b2f082069aa9fa331bc15d961737d484929410878ec9a52000a",
+   "note": "The map gives 'Breeds: South Georgia (main part), French Southern and Antarctic Lands, Prince Edward Islands, Macquarie Island. All year: South Island', as the note says. The book's words name only 'the 30th and 60th degrees of south latitude', 'the ocean' and unnamed 'rocky islands', so no land is filled from it; the sentence says the bird is 'seen feeding … off the Kaikōura Peninsula', so the note rightly calls that fill wider.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s1",
+    "nest1"
+   ]
+  },
+  {
+   "bird": "Diomedea exulans",
+   "fact": "note-4",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "Within six years the young birds are back at the colony, but they do not breed yet.",
+   "key_sha256": "718ad1cfa69b02cf2ab2b080ce483df52ec3c27317867a6a5fc6905f44bfdb42",
+   "note": "The grounds say 'Adolescents return to […].'",
+   "rests_on": [
+    "wp:Reproduction/p1/s15",
+    "wp:Reproduction/p1/s17"
+   ]
+  },
+  {
+   "bird": "Diomedea exulans",
+   "fact": "map-1",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “South Georgia (main part)” is filled and listed under “Breeds”, for these words of Wikipedia’s: “South Georgia Island”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "f261b77e8a848bc14b142a0b092181bf802741eb3a4985e3a92150ae9fe4bb73",
+   "note": "The sentence says 'The snowy albatross […]', plainly and without a hedge.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s1"
+   ]
+  },
+  {
+   "bird": "Diomedea exulans",
+   "fact": "map-2",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “French Southern and Antarctic Lands” is filled and listed under “Breeds”, for these words of Wikipedia’s: “Crozet Islands, Kerguelen Islands”. The page fills it by this clause of its rule: the sentence names a part of the land; a part fills the land whole, as a book’s part does.",
+   "key_sha256": "de7442626be81d42c07610f7f31396f0f1a0f9af0c65f4d0195b87072cc276c2",
+   "note": "The sentence says it 'breeds on … Crozet Islands, Kerguelen Islands'. These are parts of the French Southern and Antarctic Lands, and under the rule a named part fills the whole land, though the breeding is said only of those islands.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s1"
+   ]
+  },
+  {
+   "bird": "Diomedea exulans",
+   "fact": "map-3",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Prince Edward Islands” is filled and listed under “Breeds”, for these words of Wikipedia’s: “Prince Edward Islands”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "7842b0f4643ad1d5ae54321020ecaa39fc0178e25edac8b9a424c79aa12a4b74",
+   "note": "The sentence says it 'breeds on … Prince Edward Islands', without a hedge.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s1"
+   ]
+  },
+  {
+   "bird": "Diomedea exulans",
+   "fact": "map-4",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Macquarie Island” is filled and listed under “Breeds”, for these words of Wikipedia’s: “Macquarie Island”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "bd3b36f7884421f25660753429c1619517deaee063e2ef84c685e9431d1ee225",
+   "note": "The sentence says it 'breeds on … and Macquarie Island', without a hedge.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s1"
+   ]
+  },
+  {
+   "bird": "Diomedea exulans",
+   "fact": "map-5",
+   "kind": "map",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "On the map the area “South Island” is filled and listed under “All year”, for these words of Wikipedia’s: “South Island”. The page fills it by this clause of its rule: the sentence names a part of the land; a part fills the land whole, as a book’s part does.",
+   "key_sha256": "adc66f554d8556a5947c094a67faa732d3825643a1a48ce3d66239be6ccef4d4",
+   "note": "The sentence says the bird 'is seen feeding […]'. That places it at sea off the land, not as living on the South Island; and the clause cited ('names a part of the land') fits poorly, since what the sentence actually names is waters off the land.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s1"
+   ]
+  },
+  {
+   "bird": "Diomedea exulans",
+   "fact": "status-read-1",
+   "kind": "status",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wikidata gives this bird the Red List status “vulnerable” (from the Red List’s edition of 2021). The sentence of Wikipedia’s given as the ground states no other Red List status of the bird, and no newer year for its Red List status: the page need not show it beside Wikidata’s.",
+   "key_sha256": "6d2b2bc708cca7597106f6134ae780e2a286bdad23cc085117ab5456f7e3ddbd",
+   "note": "The sentence says 'The IUCN lists […]', which is the same status as Wikidata's, with no year given.",
+   "rests_on": [
+    "wp:Conservation/p1/s1"
+   ]
+  },
+  {
+   "bird": "Diomedea exulans",
+   "fact": "label-1",
+   "kind": "label",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "The longest wings",
+   "key_sha256": "293467e6eeae73657f7e0d92df8d246f5d0e04f179cf06d09d25791283daa7a7",
+   "note": "The grounds say 'the longest wingspan […]'. 'The longest wings' can be read as wing length rather than wingspan, and it drops 'of any living bird'.",
+   "rests_on": [
+    "wp:Size/p1/s1"
+   ]
+  },
+  {
+   "bird": "Diomedea exulans",
+   "fact": "label-2",
+   "kind": "label",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "The widest wings of any living bird",
+   "key_sha256": "20084ea740e8a827ad8921301395195e03c6eb453b254e3a46ff1e0d9c7ed862",
+   "note": "The grounds say 'longest wingspan' and 'greatest known wingspan […]'. 'Widest wings' can be read as the broadest wings, which the grounds do not say.",
+   "rests_on": [
+    "wp:Size/p1/s1",
+    "wp:lead/p2/s2",
+    "wp:lead/p1/s2",
+    "wp:Size/p1/s1",
+    "wp:Size/p1/s1",
+    "wp:Size/p1/s5",
+    "wp:Size/p1/s5",
+    "size1",
+    "size1"
+   ]
+  },
+  {
+   "bird": "Diomedea exulans",
+   "fact": "label-3",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "What adults can weigh",
+   "key_sha256": "8c939ab7de8e15ea1fe1599ee28f2d8f2314a415d22938fc03aa3dc47815c93d",
+   "note": "'Adults can weigh […]' matches the row name and figure.",
+   "rests_on": [
+    "wp:Size/p2/s1"
+   ]
+  },
+  {
+   "bird": "Diomedea exulans",
+   "fact": "label-4",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Size and look",
+   "key_sha256": "710672f1fff3f7b1b60430e7a67864c20b8c7d4b2dfc4b16fdf380747844d513",
+   "note": "The part gives length, weights and plumage ('white bodies with […]', 'juveniles starting chocolate brown'), which is size and look.",
+   "rests_on": [
+    "wp:Size/p1/s7",
+    "wp:Size/p2/s1",
+    "wp:Size/p2/s5",
+    "wp:Size/p2/s5",
+    "wp:Size/p2/s9",
+    "wp:Description/p1/s3",
+    "wp:Description/p1/s6",
+    "wp:Description/p1/s4",
+    "wp:Description/p1/s1",
+    "wp:Description/p1/s2",
+    "size8"
+   ]
+  },
+  {
+   "bird": "Diomedea exulans",
+   "fact": "label-5",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "One egg in an 1865 book:",
+   "key_sha256": "12e433ad6cc8465273b2468038055a64fcdabf38f0a0e98f37ac5117ca9bf703",
+   "note": "Gould's 1865 Handbook describes 'a fine egg of this species, which is four inches and three-quarters long', which is one egg in an 1865 book.",
+   "rests_on": [
+    "size7"
+   ]
+  },
+  {
+   "bird": "Diomedea exulans",
+   "fact": "label-6",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the game card, the nest is:",
+   "key_sha256": "19f3a8ba3a7a2b020a456259400214430df6aa798abd50db80fc9d96e3c66471",
+   "note": "The game card prints 'nest: ground'.",
+   "rests_on": [
+    "card:nest"
+   ]
+  },
+  {
+   "bird": "Diomedea exulans",
+   "fact": "label-7",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Three times round the Southern Ocean.",
+   "key_sha256": "765ac6a59363a456fec0c693fc1589d2b7af8dc5a0be0d39e5d9c1676145d8de",
+   "note": "'Some individual snowy […]'. The hedge 'some' stays in the figure's name 'Some birds, one year'.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s2"
+   ]
+  },
+  {
+   "bird": "Diomedea exulans",
+   "fact": "label-8",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Conservation and life span",
+   "key_sha256": "70fcfb9a78899bffab3212548e9123d18808a2cf966cc50a7e33e2f64512d96c",
+   "note": "The part shows the IUCN status, the threats and measures, and 'breeding until 11 […]' and 'live for over […]', which is conservation and life span.",
+   "rests_on": [
+    "wd:P141",
+    "wp:Conservation/p2/s1",
+    "wp:Conservation/p2/s1",
+    "wp:Conservation/p2/s2",
+    "wp:Reproduction/p1/s15",
+    "wp:Reproduction/p1/s17"
+   ]
+  },
+  {
+   "bird": "Diomedea exulans",
+   "fact": "which",
+   "kind": "say",
+   "round": "602",
+   "verdict": "true",
+   "line": "The French Southern and Antarctic Lands are filled whole for two of their island groups, the Crozet and the Kerguelen Islands. New Zealand’s South Island, off which the bird is seen feeding, is not filled.",
+   "key_sha256": "f457055372733f8da82353d728c41f17743ea49ae5a7d98adf775c1b95290b09",
+   "note": "The legend puts \"Crozet Islands, Kerguelen Islands\" on the map as French Southern and Antarctic Lands, and the line says openly that the whole land is filled for those two groups. The sentence says only that the bird is \"seen feeding […]\", and the map's fill list has no South Island.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s1"
+   ]
+  },
+  {
+   "bird": "Diomedea exulans",
+   "fact": "note-3",
+   "kind": "note",
+   "round": "602",
+   "verdict": "true",
+   "line": "Filled from one sentence of Wikipedia’s alone. Nothing is filled from the 1865 book: its words below give degrees of latitude and the ocean, not a land. The French Southern and Antarctic Lands are filled whole for two of their island groups, the Crozet and the Kerguelen Islands. New Zealand’s South Island is not filled: the bird is seen feeding off one of its peninsulas, at sea. The southern oceans are seas and have no fill.",
+   "key_sha256": "8bf8ea0d0649e8de8a7fc8461029d9aafdb299769a6473805f627ad05cc27821",
+   "note": "Every fill comes from the one Wikipedia sentence. The 1865 book gives only \"between the 30th and 60th degrees of south latitude\", \"the ocean\" and unnamed \"rocky islands\", so no land. \"Off the Kaikōura Peninsula\" carries feeding at sea, not a fill of South Island, and \"all the southern oceans\" is sea.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s1",
+    "nest1"
+   ]
+  },
+  {
+   "bird": "Diomedea exulans",
+   "fact": "label-1",
+   "kind": "label",
+   "round": "602",
+   "verdict": "doubt",
+   "line": "The longest wingspan",
+   "key_sha256": "d443421afd7afebaff8e0628fb82172237db70dfd695a564a8fdb93e8cddf0c5",
+   "note": "The grounds say \"the longest wingspan […]\". Without \"of any living bird\", the bare row name can be read as a claim about all birds, or as this bird's greatest span overall, which the unverified 4.22 m and 5.3 m reports leave unsettled.",
+   "rests_on": [
+    "wp:Size/p1/s1"
+   ]
+  },
+  {
+   "bird": "Diomedea exulans",
+   "fact": "label-2",
+   "kind": "label",
+   "round": "602",
+   "verdict": "true",
+   "line": "The longest wingspan of all living birds",
+   "key_sha256": "4de609fb304a0a776f868bf50db6ed42bfef98681827caeb9eaaeb5e9adaeb29",
+   "note": "The title matches \"has the longest […]\". The content beneath it (3.7 m, the 3.1 m mean, the unverified reports, Gould's measurements) is all about wingspan and size.",
+   "rests_on": [
+    "wp:Size/p1/s1",
+    "wp:lead/p2/s2",
+    "wp:lead/p1/s2",
+    "wp:Size/p1/s1",
+    "wp:Size/p1/s1",
+    "wp:Size/p1/s5",
+    "wp:Size/p1/s5",
+    "size1",
+    "size1"
+   ]
+  },
+  {
+   "bird": "Diomedea exulans",
+   "fact": "label-1",
+   "kind": "label",
+   "round": "603",
+   "verdict": "true",
+   "line": "Its wingspan",
+   "key_sha256": "12032b18692739b20cd665e54836e1ed33e04f0c56b7629aa5492844baaef927",
+   "note": "The label \"Its wingspan\" names the figure \"up to 3.7 m\", and the sentence says the wingspan is \"reaching up to […])\". The label claims nothing more than that.",
+   "rests_on": [
+    "wp:Size/p1/s1"
+   ]
+  },
+  {
+   "bird": "Diomedea exulans",
+   "fact": "beh2",
+   "kind": "say",
+   "round": "605",
+   "verdict": "true",
+   "line": "An 1865 book says its powers of flight are much greater than those of any other bird its writer had observed.",
+   "key_sha256": "7f3a45af13a2cbb7f8675336a51398ae99b642701ada65a1c43c87ab9b981ada",
+   "note": "Gould's 1865 Handbook says the powers of flight \"are much greater than those of any other bird that has come under my observation\". The line keeps this limit (\"its writer had observed\") and names the right kind of source and year.",
+   "rests_on": [
+    "habits1"
+   ]
+  },
+  {
+   "bird": "Diomedea exulans",
+   "fact": "note-3",
+   "kind": "note",
+   "round": "606",
+   "verdict": "true",
+   "line": "Filled from one sentence of Wikipedia’s alone. Nothing is filled from the 1865 book: its words below give degrees of latitude and the ocean, not a land. The French Southern and Antarctic Lands are filled whole for two of their island groups, the Crozet and the Kerguelen Islands. New Zealand’s South Island is not filled: the bird is seen feeding off its Kaikōura Peninsula, at sea. The southern oceans are seas and have no fill.",
+   "key_sha256": "9a3fd51229789c88c1259023975025d98cea552b0c2619e2fb3a54d2e043c667",
+   "note": "The map's breeding fills (South Georgia, French Southern and Antarctic Lands for 'Crozet Islands, Kerguelen […], Macquarie Island) all come from the one sentence. That sentence has the bird only 'seen feeding … off the Kaikōura Peninsula' and ranging 'in all the […]'. The 1865 Gould book gives only '30th and 60th degrees of south latitude', 'the ocean' and unnamed 'rocky islands', no land the map could fill.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s1",
+    "nest1"
+   ]
+  }
+ ]
+}

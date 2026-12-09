@@ -1,0 +1,26 @@
+{
+ "bird": "Archilochus alexandri",
+ "files": {
+  "sections/wikipedia/Black-chinned_hummingbird.html": {
+   "url": "https://en.wikipedia.org/wiki/Black-chinned_hummingbird",
+   "fetched": "2026-12-07T12:29:36Z",
+   "bytes": 205260,
+   "sha256": "19c932157343be8979b57ec19447fbb144b122c11ad2cb6829f32a03b4066474",
+   "licence": "CC BY-SA 4.0"
+  },
+  "sections/wikidata/Q973463.json": {
+   "url": "https://www.wikidata.org/wiki/Special:EntityData/Q973463.json",
+   "fetched": "2026-12-05T02:37:36Z",
+   "bytes": 141098,
+   "sha256": "efff957a68b37c678d6b45a88113f2e829f640398eaf422e67297429335b5ec5",
+   "licence": "CC0 1.0"
+  },
+  "sections/wikidata/Q973463.html": {
+   "url": "https://www.wikidata.org/wiki/Q973463",
+   "fetched": "2026-12-07T12:29:57Z",
+   "bytes": 519607,
+   "sha256": "dcfc3fb0173ebd41161556a173ff2201a08647039165a9f49bd5d0ee9523bd60",
+   "licence": "CC0 1.0"
+  }
+ }
+}

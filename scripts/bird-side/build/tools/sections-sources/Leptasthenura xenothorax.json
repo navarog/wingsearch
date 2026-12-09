@@ -1,0 +1,26 @@
+{
+ "bird": "Leptasthenura xenothorax",
+ "files": {
+  "sections/wikipedia/White-browed_tit-spinetail.html": {
+   "url": "https://en.wikipedia.org/wiki/White-browed_tit-spinetail",
+   "fetched": "2026-12-07T13:00:29Z",
+   "bytes": 122090,
+   "sha256": "ac6c383455dd23444230f3133a2284644e986516b32594b0e460a11f3c78735e",
+   "licence": "CC BY-SA 4.0"
+  },
+  "sections/wikidata/Q1270671.json": {
+   "url": "https://www.wikidata.org/wiki/Special:EntityData/Q1270671.json",
+   "fetched": "2026-12-05T05:37:46Z",
+   "bytes": 105222,
+   "sha256": "c794504bc11a37404e30c3e4d971402b32a8e5b2b10e57c44cc7e7da3335f5c7",
+   "licence": "CC0 1.0"
+  },
+  "sections/wikidata/Q1270671.html": {
+   "url": "https://www.wikidata.org/wiki/Q1270671",
+   "fetched": "2026-12-07T13:00:34Z",
+   "bytes": 385017,
+   "sha256": "55d701ba712bc68f7690ce85db6f0befd0051b36e3997a2491373c54c0e2b2df",
+   "licence": "CC0 1.0"
+  }
+ }
+}

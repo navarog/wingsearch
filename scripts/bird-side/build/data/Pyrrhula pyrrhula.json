@@ -1,0 +1,678 @@
+{
+ "schema": "bird-side/1",
+ "scientific": "Pyrrhula pyrrhula",
+ "common": "Bullfinch",
+ "card": {
+  "id": 55,
+  "common": "Bullfinch",
+  "set": "european",
+  "points": 3.0,
+  "wingspan_cm": 24,
+  "egg_limit": 4.0,
+  "nest": "bowl",
+  "habitats": [
+   "forest"
+  ],
+  "food": {
+   "seed": 1,
+   "fruit": 1
+  },
+  "food_or": false,
+  "food_alt": false,
+  "continents": [
+   "Europe",
+   "Asia"
+  ],
+  "fact_line": "The bullfinch feeds on the buds of fruit trees and is considered a pest in orchards.",
+  "power": "Reset the birdfeeder. If you do, gain 1 [seed] or 1 [fruit] from the birdfeeder after resetting.",
+  "color": "brown",
+  "predator": false,
+  "from": "the site’s repository (github.com/navarog/wingsearch), src/assets/data/master.json at commit a9ccdc7 of its master branch (4 Dec 2026, 18:32 UTC)"
+ },
+ "names": [],
+ "headings": [
+  {
+   "id": "s",
+   "volume": "saunders1899",
+   "leaf": 367,
+   "page": "195",
+   "lines": [
+    [
+     367,
+     3
+    ],
+    [
+     367,
+     4
+    ]
+   ],
+   "parts": [
+    {
+     "leaf": 367,
+     "page": "195",
+     "text_layer": "THE BULLFINCH. PVRRHULA EUROP.EA, Vicillot.",
+     "text": "THE BULLFINCH. Pýrrhula europǽa, Vieillot.",
+     "differences": [
+      {
+       "text_layer": "PVRRHULA EUROP.EA, Vicillot.",
+       "scan": "Pýrrhula europǽa, Vieillot."
+      }
+     ]
+    }
+   ],
+   "level": "species",
+   "speaks_of": "“The Bullfinch”, Pyrrhula europæa, Vieillot: the card's bird under an older name",
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n366/mode/1up",
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  }
+ ],
+ "items": [
+  {
+   "id": "habitat1",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 367,
+   "page": "195",
+   "lines": [
+    [
+     367,
+     5
+    ],
+    [
+     367,
+     9
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 367,
+     "page": "195",
+     "text_layer": "During the greater portion of the year the Bullfinch is a frequenter of wooded districts, in which, unless the white rump and —in the male — the bright colour of the breast should catch the eye, the bird may often escape notice, and thus be considered rarer than is really the case.",
+     "text": "During the greater portion of the year the Bullfinch is a frequenter of wooded districts, in which, unless the white rump and—in the male—the bright colour of the breast should catch the eye, the bird may often escape notice, and thus be considered rarer than is really the case.",
+     "differences": [
+      {
+       "text_layer": "and —in the male — the",
+       "scan": "and—in the male—the"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n366/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n366/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "food1",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 367,
+   "page": "195",
+   "lines": [
+    [
+     367,
+     9
+    ],
+    [
+     367,
+     13
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 367,
+     "page": "195",
+     "text_layer": "In spring, however, it frequently attracts the attention of the gardener by its visits to his fruit-trees, and although the damage done to the young buds may sometimes be over-estimated, it cannot be denied that there is apparent ground for complaint.",
+     "text": "In spring, however, it frequently attracts the attention of the gardener by its visits to his fruit-trees, and although the damage done to the young buds may sometimes be over-estimated, it cannot be denied that there is apparent ground for complaint.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n366/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n366/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "range1",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 367,
+   "page": "195",
+   "lines": [
+    [
+     367,
+     13
+    ],
+    [
+     367,
+     18
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 367,
+     "page": "195",
+     "text_layer": "Throughout suitable localities in England and Wales the Bullfinch is generally distributed, especially on dry, sandy soils; and, although rather more local in Scotland, it has of late years spread to some of the Hebrides — especially to the southeastern part of Skye, but to the Orkneys and Shetlands it is a rare visitor.",
+     "text": "Throughout suitable localities in England and Wales the Bullfinch is generally distributed, especially on dry, sandy soils; and, although rather more local in Scotland, it has of late years spread to some of the Hebrides—especially to the south-eastern part of Skye, but to the Orkneys and Shetlands it is a rare visitor.",
+     "differences": [
+      {
+       "text_layer": "Hebrides — especially",
+       "scan": "Hebrides—especially"
+      },
+      {
+       "text_layer": "southeastern",
+       "scan": "south-eastern"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n366/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n366/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 2 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "range2",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 367,
+   "page": "195",
+   "lines": [
+    [
+     367,
+     18
+    ],
+    [
+     367,
+     19
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 367,
+     "page": "195",
+     "text_layer": "In Ireland it is common, except in treeless districts, and in the south is increasing.",
+     "text": "In Ireland it is common, except in treeless districts, and in the south is increasing.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n366/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n366/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "range3",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 367,
+   "page": "195",
+   "lines": [
+    [
+     367,
+     20
+    ],
+    [
+     368,
+     4
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 367,
+     "page": "195",
+     "text_layer": "In Northern and Eastern Europe and in Siberia, migrating southward in winter, is found a large and brilliant race, which has been separated by Brehm as P. major, and this has been freely imported and has been taken in Yorkshire; but our smaller bird inhabits",
+     "text": "In Northern and Eastern Europe and in Siberia, migrating southward in winter, is found a large and brilliant race, which has been separated by Brehm as P. major, and this has been freely imported and has been taken in Yorkshire; but our smaller bird inhabits",
+     "differences": []
+    },
+    {
+     "leaf": 368,
+     "page": "196",
+     "text_layer": "the countries south of the Baltic and west of Central Russia, as far as the northern portions of the Spanish Peninsula, while in Italy it reaches Naples and Sicily; wandering occasionally to several islands in the Mediterranean, and even to Algeria.",
+     "text": "the countries south of the Baltic and west of Central Russia, as far as the northern portions of the Spanish Peninsula, while in Italy it reaches Naples and Sicily; wandering occasionally to several islands in the Mediterranean, and even to Algeria.",
+     "differences": [],
+     "joins": "continues"
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n366/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n366/mode/1up",
+    "https://archive.org/details/illustratedmanua00saun/page/n367/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "nest1",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 368,
+   "page": "196",
+   "lines": [
+    [
+     368,
+     10
+    ],
+    [
+     368,
+     12
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 368,
+     "page": "196",
+     "text_layer": "The unmistakable nest of the Bullfinch is a platform of fine twigs of the birch, beech, fir &c., surmounted by fine roots and a little hair woven into a shallow cup for the eggs.",
+     "text": "The unmistakable nest of the Bullfinch is a platform of fine twigs of the birch, beech, fir &c., surmounted by fine roots and a little hair woven into a shallow cup for the eggs.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n367/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n367/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "food2",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 368,
+   "page": "196",
+   "lines": [
+    [
+     368,
+     18
+    ],
+    [
+     368,
+     24
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 368,
+     "page": "196",
+     "text_layer": "The young are fed partly on insects and their larvK, and partly on seeds softened by the parent; but later in the year I have seen both old and young birds feeding upon the berries of the rowan-tree, dogrose, hawthorn &c., while the seeds of such weeds as the dock, thistle, ragweed, groundsel, chickweed and plantain, are largely consumed.",
+     "text": "The young are fed partly on insects and their larvæ, and partly on seeds softened by the parent; but later in the year I have seen both old and young birds feeding upon the berries of the rowan-tree, dog-rose, hawthorn &c., while the seeds of such weeds as the dock, thistle, ragweed, groundsel, chickweed and plantain, are largely consumed.",
+     "differences": [
+      {
+       "text_layer": "larvK",
+       "scan": "larvæ"
+      },
+      {
+       "text_layer": "dogrose",
+       "scan": "dog-rose"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n367/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n367/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 2 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "food3",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 368,
+   "page": "196",
+   "lines": [
+    [
+     368,
+     24
+    ],
+    [
+     368,
+     28
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 368,
+     "page": "196",
+     "text_layer": "It is open to doubt whether the Bullfinch's destructiveness to buds in spring may not originate in a search for concealed insects, but in any case a charge of shot fired into the tender branches of a fruit-tree does far more damage than the depredations of the bird.",
+     "text": "It is open to doubt whether the Bullfinch’s destructiveness to buds in spring may not originate in a search for concealed insects, but in any case a charge of shot fired into the tender branches of a fruit-tree does far more damage than the depredations of the bird.",
+     "differences": [
+      {
+       "text_layer": "Bullfinch's",
+       "scan": "Bullfinch’s"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n367/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n367/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "voice1",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 368,
+   "page": "196",
+   "lines": [
+    [
+     368,
+     28
+    ],
+    [
+     368,
+     28
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 368,
+     "page": "196",
+     "text_layer": "The call-note is a soft ivheoii.",
+     "text": "The call-note is a soft wheou.",
+     "differences": [
+      {
+       "text_layer": "ivheoii",
+       "scan": "wheou"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n367/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n367/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "size2",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 368,
+   "page": "196",
+   "lines": [
+    [
+     368,
+     36
+    ],
+    [
+     368,
+     36
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 368,
+     "page": "196",
+     "text_layer": "Length 6 in.; wing 3-25 in.",
+     "text": "Length 6 in.; wing 3·25 in.",
+     "differences": [
+      {
+       "text_layer": "3-25",
+       "scan": "3·25"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n367/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n367/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "number1",
+   "kind": "number",
+   "volume": "saunders1899",
+   "leaf": 368,
+   "page": "196",
+   "lines": [
+    [
+     368,
+     36
+    ],
+    [
+     368,
+     36
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 368,
+     "page": "196",
+     "text_layer": "Length 6 in.",
+     "text": "Length 6 in.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n367/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n367/mode/1up"
+   ],
+   "label": "Length",
+   "value": "6",
+   "unit": "inches",
+   "conversion": {
+    "unit": "cm",
+    "factor": 2.54,
+    "decimals": 1,
+    "value": "15.2",
+    "how": "1 inch = 2.54 cm"
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "number2",
+   "kind": "number",
+   "volume": "saunders1899",
+   "leaf": 368,
+   "page": "196",
+   "lines": [
+    [
+     368,
+     36
+    ],
+    [
+     368,
+     36
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 368,
+     "page": "196",
+     "text_layer": "wing 3-25 in.",
+     "text": "wing 3·25 in.",
+     "differences": [
+      {
+       "text_layer": "3-25",
+       "scan": "3·25"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n367/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n367/mode/1up"
+   ],
+   "label": "Wing",
+   "value": "3·25",
+   "unit": "inches",
+   "conversion": {
+    "unit": "cm",
+    "factor": 2.54,
+    "decimals": 1,
+    "value": "8.3",
+    "how": "1 inch = 2.54 cm"
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  }
+ ],
+ "page": {
+  "new_layout": {
+   "all": {
+    "items": [
+     "habitat1",
+     "food1",
+     "range1",
+     "range2",
+     "range3",
+     "nest1",
+     "food2",
+     "food3",
+     "voice1",
+     "size2",
+     "number1",
+     "number2"
+    ]
+   }
+  }
+ },
+ "left_out": [],
+ "dropped": [
+  {
+   "item": "habitat2",
+   "leaf": 368,
+   "parts": [
+    [
+     "In the mountainous",
+     "in Madeira."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "size1",
+   "leaf": 368,
+   "parts": [
+    [
+     "The adult male",
+     "dark brown."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  }
+ ],
+ "uses": [
+  "habitat1",
+  "food1",
+  "range1",
+  "range2",
+  "range3",
+  "nest1",
+  "food2",
+  "food3",
+  "voice1",
+  "size2",
+  "number1",
+  "number2"
+ ]
+}

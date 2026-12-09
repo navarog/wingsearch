@@ -1,0 +1,122 @@
+{
+ "about": "answers of the second reading, one per part (item id, then the number of the part), each with the words that were given",
+ "entries": {
+  "s-1": {
+   "same": true,
+   "note": "Heading in capitals on two lines; no diaeresis seen on the E of NISAETUS; apostrophe in BONELLI’S is a curly one in the print.",
+   "words": "NISAETUS FASCIATUS. (BONELLI’S EAGLE.)"
+  },
+  "range1-1": {
+   "same": true,
+   "words": "Distribution.—This powerful Eagle, the finest of the short, curved-billed genus Nisaetus, and so well known in Southern Europe and Northern India, has been once procured in Ceylon."
+  },
+  "range2-1": {
+   "same": true,
+   "words": "It can therefore only be looked upon as a straggler to the island, and takes its place in our lists as such, in common with the Scavenger-Vulture and the Amurian Kestrel."
+  },
+  "range3-1": {
+   "same": true,
+   "words": "Bonelli’s Eagle is, as far as the Indian peninsula is concerned, chiefly confined to the northern part of it."
+  },
+  "range5-1": {
+   "same": true,
+   "words": "Lord Lilford and Mr. Howard Saunders speak of its common occurrence in Spain, and on the northern coasts of Africa it is also pretty freely distributed."
+  },
+  "habitat2-1": {
+   "same": true,
+   "words": "Mr. Brooke has met with it in Sardinia; and Canon Tristram remarks that it is more common in Palestine than the next species, being generally found in the wooded hills about Carmel, Tabor, and the Lake of Galilee."
+  },
+  "habitat3-1": {
+   "same": true,
+   "words": "Habits.—Rocky wooded hills, mountainous jungles, and forests in the vicinity of high land are the habitat of this bold and daring Eagle."
+  },
+  "size5-1": {
+   "same": true,
+   "words": "The present species is very powerful in the legs and feet, and is known to kill the smaller kinds of game and hares with ease."
+  },
+  "food2-1": {
+   "same": true,
+   "note": "Print has curly double quotation marks, with a space after the opening one, as the words have.",
+   "words": "It is, however, so strong and active on the wing that it preys largely on various birds, such as Jungle-fowl, Partridges, Ducks, and Herons, and, according to Jerdon “ even Peafowl.”"
+  },
+  "voice3-1": {
+   "same": true,
+   "words": "The note of this Hawk-Eagle is described as being a “ shrill croaking cry.”"
+  },
+  "habitat4-1": {
+   "same": false,
+   "differences": [
+    {
+     "words_have": "Nidification—In the plains",
+     "picture_has": "Nidification.—In the plains",
+     "class": "punctuation"
+    }
+   ],
+   "note": "The print has a full stop after the italic word Nidification, before the dash (as it has in Distribution.— and Habits.—); the words leave it out. All the rest agrees; Hima-layas is divided at a line end.",
+   "words": "Nidification—In the plains of India Bonelli’s Eagle breeds in December and January, and in the Himalayas and the district of Kumaon much later, commencing in April and continuing until June.",
+   "then": "corrected: the full stop after “Nidification” is now set, as the print has it, and listed among the differences; read again after the correction: the same",
+   "read_again": {
+    "same": true,
+    "note": "Print reads the same; 'Himalayas' is divided at the line end (Hima-/layas) and the apostrophe in Bonelli's is curly in print.",
+    "words": "Nidification.—In the plains of India Bonelli’s Eagle breeds in December and January, and in the Himalayas and the district of Kumaon much later, commencing in April and continuing until June."
+   }
+  },
+  "nest4-1": {
+   "same": true,
+   "words": "The nest is usually placed in the ledge of a cliff, but it has been found fixed in the branches of large trees."
+  },
+  "nest5-1": {
+   "same": true,
+   "words": "It is a huge platform of sticks, containing in the centre a circle or layer of fresh green leaves, on which the eggs are laid, and which the bird covers them with on leaving the nest, in the same manner that I have myself seen the Grey-backed Sea-Eagle do."
+  },
+  "size6-1": {
+   "same": true,
+   "note": "Single curly quotation marks round The Ibis in the print, as in the words.",
+   "words": "Mr. Hume, in his interesting account of the taking of this Eagle’s nest, given in ‘ The Ibis’ for 1869 (p. 143), speaks of one nest visited as being five feet in diameter."
+  },
+  "nest6-1": {
+   "same": true,
+   "words": "The eggs are usually two in number; but some nests have been found with only one."
+  },
+  "size10-1": {
+   "same": true,
+   "note": "Both decimal points are raised points in the print.",
+   "words": "They average in size 2·78 by 2·1 inches."
+  },
+  "name6-1": {
+   "same": true,
+   "words": "The Crestless Hawk-Eagle, Jerdon; The Genoese Eagle, Kelaart."
+  },
+  "name7-1": {
+   "same": true,
+   "note": "No accent seen on the A of Aguila.",
+   "words": "Perdicero; Aguila blanca, Spanish."
+  },
+  "name8-1": {
+   "same": true,
+   "words": "Mhorungi, lit. “ Peacock-killer,” Hind.; Rajali, Tam. (apud Jerdon)."
+  },
+  "size11-1": {
+   "same": true,
+   "note": "All decimal points raised. In the second line the word tarsus has a blot over its first s (it looks struck through), but the word reads tarsus.",
+   "words": "Adult male. Length to front of cere 25·0 to 26·5 inches; culmen from cere 1·6; wing 18·5 to 19·5, expanse 62·0; tail 11·5; tarsus 3·5 to 3·7; mid toe 2·3 to 2·5, claw (straight) 1·2; hind toe 1·5 to 1·6, claw (straight) 1·6; height of bill at cere 0·7."
+  },
+  "size12-1": {
+   "same": true,
+   "note": "Small, rather faint type; all figures and raised points could be read.",
+   "words": "Female. Length to front of cere 26·0 to 27·0; culmen from cere 1·6 to 1·7; wing 18·6 to 20·3; tail 11·2 to 12·0; tarsus 3·6 to 4·0; mid toe 2·6, claw (straight) 1·3; hind toe 1·6."
+  },
+  "range7-1": {
+   "same": true,
+   "words": "It is not uncommon in portions of Bengal, but not so in the lower districts of the Province."
+  },
+  "range8-1": {
+   "same": true,
+   "words": "In Southern Europe, Bonelli’s Eagle is a well-known bird."
+  },
+  "food6-1": {
+   "same": true,
+   "words": "It is very destructive among Fowls and Pigeons; and it is recorded, in the ‘ Birds of India,’ that a pair committed great devastation among several pigeon-houses in the Nilghiris."
+  }
+ }
+}

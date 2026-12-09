@@ -1,0 +1,1101 @@
+{
+ "about": "A second reader’s verdict on every line, note, title and name of a page in sections. Each reading is held to the very words read: “key_sha256” is the SHA-256 of the line, then “ ⟵ ”, then the words it rests on joined by “ ¦ ” (sections.reading_key); the generator makes those words anew from the pinned sources and looks the hash up. “rests_on” names where those words stand. The grounds themselves are not kept (they may be sentences of Wikipedia’s); a reader’s note is kept with any row of five words or more of such a sentence cut short. Written by tools/sections_readings.py.",
+ "readings": [
+  {
+   "bird": "Manorina melanocephala",
+   "fact": "lead1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "This bird earns its name: it calls almost without a stop, young birds above all.",
+   "key_sha256": "445a9d6562f830ffdce5bc2b0481f82c77b1f883d5fe090b6f36029f2d5edd19",
+   "note": "Grounds: 'As the common […].' The hedge 'almost' and the stress on young birds are both kept.",
+   "rests_on": [
+    "wp:lead/p1/s5"
+   ]
+  },
+  {
+   "bird": "Manorina melanocephala",
+   "fact": "lead1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1865 book tells of birds that follow a walker through the whole forest, babbling all the while.",
+   "key_sha256": "b0a0c2b86fa5e9032fe0d133b07fb65003a065b8ef816266b235a0c7a3599d24",
+   "note": "Gould 1865 says 'when they follow you through the entire forest' while 'keeping up all the time an incessant babbling'. The line's 'walker' plainly renders 'you'.",
+   "rests_on": [
+    "habits1"
+   ]
+  },
+  {
+   "bird": "Manorina melanocephala",
+   "fact": "lead2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It is rarely seen alone or in a pair: colonies can hold several dozen to several hundred birds.",
+   "key_sha256": "059c67d7298c08c883f5532643a53e47eb8c58138a2c13b09f58a7b2f260ba04",
+   "note": "Grounds: 'rarely seen singly […].' The 'can' is kept.",
+   "rests_on": [
+    "wp:Social_organisation/p1/s1"
+   ]
+  },
+  {
+   "bird": "Manorina melanocephala",
+   "fact": "coal",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "A flock called a coalition: usually 5–8 birds",
+   "key_sha256": "c3265c58ffe16dcbc597801d10ea79a6a8f826b9625c7940de96febad4072c9a",
+   "note": "Grounds: 'coalitions… usually comprise […]'. The hedge 'usually' and the span match.",
+   "rests_on": [
+    "wp:Social_organisation/p2/s5"
+   ]
+  },
+  {
+   "bird": "Manorina melanocephala",
+   "fact": "mob",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "A coalition mobbing a possible predator: up to 40 birds",
+   "key_sha256": "6db89b6f68c04b2c4deb6fb9fefdc2bd54679282d0f03a846ea1f54f5c3c4925",
+   "note": "Grounds: 'coalitions of up […]'. 'Up to 40' and the mobbing context are kept.",
+   "rests_on": [
+    "wp:Social_organisation/p2/s5"
+   ]
+  },
+  {
+   "bird": "Manorina melanocephala",
+   "fact": "len",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "How long: 24–28 cm",
+   "key_sha256": "7dd5fd1ad0d795ad012e272295d61ca92b674c45b9fb3812c35a0713f7b1925f",
+   "note": "Grounds: '24–28 centimetres… in length'.",
+   "rests_on": [
+    "wp:Appearance/p1/s1"
+   ]
+  },
+  {
+   "bird": "Manorina melanocephala",
+   "fact": "span",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wings spread: 36–45 cm",
+   "key_sha256": "0f6e7e422d08f1dff7d9db56046c1172a4f1ec0caed4680ccffaddb0a4906b5a",
+   "note": "Grounds: 'a wingspan of […]'. The figure is said of the wingspan, as on the page.",
+   "rests_on": [
+    "wp:Appearance/p1/s1"
+   ]
+  },
+  {
+   "bird": "Manorina melanocephala",
+   "fact": "weight",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "How heavy: 70–80 g",
+   "key_sha256": "63ce782c4234500dda8729c10a9efcfd864aac7224c49f7ed2ad83b9802dd9a2",
+   "note": "Grounds: 'weighing 70–80 grams'.",
+   "rests_on": [
+    "wp:Appearance/p1/s1"
+   ]
+  },
+  {
+   "bird": "Manorina melanocephala",
+   "fact": "look1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A grey bird; its bill, legs and feet are orange-yellow. A black band crosses the crown, the tail is tipped with white, and behind the eye sits a yellow patch of skin.",
+   "key_sha256": "04d02bda483cfa55a787b5fbcf0bd015af0256c27ef5754c8d869c1e4c4e980a",
+   "note": "Grounds: 'a grey bird', 'orange-yellow bill', 'orange-yellow legs […]'.",
+   "rests_on": [
+    "wp:lead/p1/s2",
+    "wp:Appearance/p1/s2"
+   ]
+  },
+  {
+   "bird": "Manorina melanocephala",
+   "fact": "look1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1865 book finds the female a trifle smaller than the male.",
+   "key_sha256": "0eba161cb69d776b36313ec97143c394a84c2079144b26234d3e8fb175d4331e",
+   "note": "Gould 1865, p. 575: 'the female is a trifle smaller than the male'.",
+   "rests_on": [
+    "sexes1"
+   ]
+  },
+  {
+   "bird": "Manorina melanocephala",
+   "fact": "hab1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its main home is dry, open forest of eucalypts with no shrubs under the trees.",
+   "key_sha256": "7f698c48d83fe71247ca48e66062965453d76c6d40e50614291508d42f66d5f8",
+   "note": "'primarily inhabits dry […]' matches 'main home … with no shrubs under the trees'.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p2/s1"
+   ]
+  },
+  {
+   "bird": "Manorina melanocephala",
+   "fact": "hab2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It regularly lives on lightly wooded farms and grazing land, in roadside reserves, and in suburban parks and gardens that lack thick shrubs.",
+   "key_sha256": "f1de3efe4fd7b3bc65cf46532fda81010c49090ba0f21bcd10597f6166c112f8",
+   "note": "'regularly inhabits … lightly-timbered farming […]'. The line leaves some habitats out but adds nothing.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p2/s3"
+   ]
+  },
+  {
+   "bird": "Manorina melanocephala",
+   "fact": "food1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its main foods are nectar, fruit and insects. Now and then it eats a small reptile or amphibian.",
+   "key_sha256": "6d7e1e01e09c56d988ec2f12422b9172f459f7bd0910d8bbd91c00e746f00191",
+   "note": "'primarily eats nectar […]'. 'Main' and 'now and then' keep both hedges.",
+   "rests_on": [
+    "wp:Feeding/p1/s1"
+   ]
+  },
+  {
+   "bird": "Manorina melanocephala",
+   "fact": "food2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "From eucalypt leaves it gathers manna, honeydew and lerp, which can cover most of what its body needs.",
+   "key_sha256": "571cb49cf09cf3c0e2b64d0f9c514f37072d888fbd49e2018c06da671f36bf23",
+   "note": "'can meet most […]'. The hedges 'can' and 'most' are kept.",
+   "rests_on": [
+    "wp:Feeding/p2/s3"
+   ]
+  },
+  {
+   "bird": "Manorina melanocephala",
+   "fact": "food3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "For nectar it hangs upside down or straddles thin branches like an acrobat.",
+   "key_sha256": "7a34bf1cabcf8a56b44667aa78068fdf068bfb888dfc0f374d9a56e8d8e97181",
+   "note": "'collects nectar directly […]'.",
+   "rests_on": [
+    "wp:Feeding/p1/s4"
+   ]
+  },
+  {
+   "bird": "Manorina melanocephala",
+   "fact": "clutch",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Eggs in a clutch: 2–4 eggs",
+   "key_sha256": "8a7595f6c10b3f56bbae46d8bb0dcba3e8bdb9b3f350515c370182abf35817fd",
+   "note": "'The clutch consists […]' gives the same span and unit.",
+   "rests_on": [
+    "wp:Breeding/p3/s2"
+   ]
+  },
+  {
+   "bird": "Manorina melanocephala",
+   "fact": "nest1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The nest is the female’s work alone: a deep cup of twigs and grass, woven with spider webs and animal hair.",
+   "key_sha256": "2470fb92877d2383ee3cd0b88df90a3c25c740a2fdf8942cc97d13faa96f4670",
+   "note": "'The female alone […]'.",
+   "rests_on": [
+    "wp:Breeding/p2/s5"
+   ]
+  },
+  {
+   "bird": "Manorina melanocephala",
+   "fact": "nest1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1865 book finds it very neatly built, about the size of a European thrush’s nest.",
+   "key_sha256": "a7cf9ee61be2382d16c2a98ba27b42a4c8399bd2424e15201b23f3bebb056553",
+   "note": "The ground is Gould's Handbook to the […], 1865, so it is a book of 1865. It says 'about the size of that of the European Thrush, very neatly built'.",
+   "rests_on": [
+    "nest1"
+   ]
+  },
+  {
+   "bird": "Manorina melanocephala",
+   "fact": "eggs1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The eggs vary a great deal: white to cream, pinkish or buff, with freckles, spots or blotches of reddish brown to purplish red.",
+   "key_sha256": "a9dbdd557c37fd113e0450295225f5824e8f9703d6c051f502a48e882b69362c",
+   "note": "'Eggs vary greatly … white to cream […]'. The line shortens the colour range but adds nothing.",
+   "rests_on": [
+    "wp:Breeding/p3/s1"
+   ]
+  },
+  {
+   "bird": "Manorina melanocephala",
+   "fact": "help1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Only the female sits on the eggs, around sixteen days. Up to twenty males may help raise the young of one nest.",
+   "key_sha256": "568506232435adf8d249747d8e40ff552a2ed871f8b34352e1c9677fc99bf833",
+   "note": "'Incubation is by […] … around sixteen days' and 'up to twenty […]' / 'attending a single brood'. The hedges 'around' and 'up to' are kept.",
+   "rests_on": [
+    "wp:Breeding/p3/s3",
+    "wp:Breeding/p4/s1",
+    "wp:lead/p4/s5"
+   ]
+  },
+  {
+   "bird": "Manorina melanocephala",
+   "fact": "beh1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The colony unites to mob predators and intruders. Five to fifteen birds fly round one; some dive at it, then pull away or strike it.",
+   "key_sha256": "eb3a055c1eda9880e07ba2e0628c1841a82918326799413e8935abd1e219c02d",
+   "note": "Matches 'The noisy miner […]' and 'Five to fifteen […].' Dropping 'inter-specific' is a plain omission.",
+   "rests_on": [
+    "wp:Agonistic_behaviour/p3/s1",
+    "wp:Agonistic_behaviour/p3/s3"
+   ]
+  },
+  {
+   "bird": "Manorina melanocephala",
+   "fact": "beh2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Most kinds of bird that enter the territory are chased at once. Mammals such as sheep, cattle, wallabies and bats are attacked too, though less fiercely.",
+   "key_sha256": "84ecd74ef6b582c5476d25e425648301cea0a6a27bc17e0455bd3f57d8398cee",
+   "note": "Matches 'most species of […]' and 'Non-predatory mammals […].' The line drops 'non-predatory', but the named examples keep it within the grounds.",
+   "rests_on": [
+    "wp:Agonistic_behaviour/p3/s5",
+    "wp:Agonistic_behaviour/p3/s7"
+   ]
+  },
+  {
+   "bird": "Manorina melanocephala",
+   "fact": "dawn1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "From May through January the birds sing a “dawn song” together, in chorus, early in the morning.",
+   "key_sha256": "ab80baf5cef8a2c0b459e136bcef37593a0a895b81460c950af96dcbfb673413",
+   "note": "Matches 'a communal song … emitted in chorus […].'",
+   "rests_on": [
+    "wp:Vocalisations/p2/s6"
+   ]
+  },
+  {
+   "bird": "Manorina melanocephala",
+   "fact": "which",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Each of the five states is filled whole. The book’s “continent of Australia” is not drawn as a whole.",
+   "key_sha256": "0b7cd29962d0df51647f1d5f901cce1788e3775f4188b88885c3745ddc4cf172",
+   "note": "The map lists Lives for Tasmania, New South Wales, Victoria, South Australia and Queensland, and says 'Named in the book, not drawn: the continent of Australia.' The line describes this correctly.",
+   "rests_on": [
+    "range2",
+    "range3",
+    "wp:lead/p2/s1"
+   ]
+  },
+  {
+   "bird": "Manorina melanocephala",
+   "fact": "rng1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It lives only in the east and south-east of Australia. From Far North Queensland, with its scattered populations, the range curves through New South Wales, then Victoria, to South Australia’s south-east and Tasmania’s east.",
+   "key_sha256": "eaf2e8655bd610f402b32916d2ea279122058eaa281367d6c3753095f3bed1f4",
+   "note": "Matches 'endemic to eastern […].'",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s1"
+   ]
+  },
+  {
+   "bird": "Manorina melanocephala",
+   "fact": "rng1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Everywhere it stays put all year.",
+   "key_sha256": "8c5ecb73b2140f28b3a0092c363a1020829e0dca9aaf9a005ab133f7cb4ffe78",
+   "note": "Matches 'It is sedentary […].'",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s3"
+   ]
+  },
+  {
+   "bird": "Manorina melanocephala",
+   "fact": "rng2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In South Australia its range has kept growing. Wikipedia’s article dates the first record near Adelaide to the early 1890s.",
+   "key_sha256": "29e142d69f16e2d3a7b93dddca1facb8575e97ec359ec8e195285440895d2206",
+   "note": "Matches 'Its range in […].' The source is named correctly as Wikipedia.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s2"
+   ]
+  },
+  {
+   "bird": "Manorina melanocephala",
+   "fact": "rng2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Yet an 1865 book already has it in all parts of South Australia.",
+   "key_sha256": "d29224d85a98472c0f6b2f92038fe143924da8e277a7963363d810fb3841b283",
+   "note": "Gould's Handbook, 1865, says 'all parts of the colonies of New South Wales […] South Australia, are alike inhabited by this well-known bird.' The kind of source and the year are right.",
+   "rests_on": [
+    "range2"
+   ]
+  },
+  {
+   "bird": "Manorina melanocephala",
+   "fact": "con1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It is plentiful. In some areas its numbers are so extreme that other species are threatened.",
+   "key_sha256": "9d55616034476cc02b6405645f7cfa02caf1246e604ae3ed3e77e31c734de5a0",
+   "note": "Matches 'Abundant throughout its […].'",
+   "rests_on": [
+    "wp:Conservation_status/p1/s1"
+   ]
+  },
+  {
+   "bird": "Manorina melanocephala",
+   "fact": "con1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A colony defends its territory so hard that smaller birds are shut out.",
+   "key_sha256": "173e835792d42025f2d3e2e0073a98134d070e25a859cc586cc77f9d279c4a77",
+   "note": "Matches 'the territory of […] … with smaller species excluded.'",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s4"
+   ]
+  },
+  {
+   "bird": "Manorina melanocephala",
+   "fact": "con2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Moving them away is unlikely to help: in a study in Victoria, moved birds settled in no new territory.",
+   "key_sha256": "c685cc7d1fb81c6d9ee8f401b75143149ed333453c7bed9b9953f2a528d59b1b",
+   "note": "Grounds give 'unlikely to be […]', the 'Victorian study where […]', and 'The translocated birds […]'. The line follows the source order, which ties that last sentence to the Victorian study.",
+   "rests_on": [
+    "wp:Conservation_status/p2/s1",
+    "wp:Conservation_status/p2/s2",
+    "wp:Conservation_status/p2/s3"
+   ]
+  },
+  {
+   "bird": "Manorina melanocephala",
+   "fact": "con2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "They are protected all over Australia; a cull needs a permit, yet one has been put forward.",
+   "key_sha256": "299c7ccc8faec1bd592a6e49097ac8946ac90a48510ca9d17af993d11f4849ad",
+   "note": "'protected across Australia […]' carries every part of the line. Leaving out 'most humane and practical' is an omission, not a fault.",
+   "rests_on": [
+    "wp:Conservation_status/p2/s6"
+   ]
+  },
+  {
+   "bird": "Manorina melanocephala",
+   "fact": "km1",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Moved birds wandered: up to 4.2 km",
+   "key_sha256": "4651d3ce102202d2eb0e9aef2fc5c63f53cfe60de5fa77a625749029e7321a3e",
+   "note": "'wandered up to […]' matches the number, the unit and the 'up to' hedge. The 50-day limit is only left out.",
+   "rests_on": [
+    "wp:Conservation_status/p2/s4"
+   ]
+  },
+  {
+   "bird": "Manorina melanocephala",
+   "fact": "km2",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Two radio-tracked birds flew back: 18 km",
+   "key_sha256": "c8a8e2a018072772b0168dac4ca677f903bc02765a7c84d0abde11cd5171b94d",
+   "note": "'Two birds with […]' matches the figure and what it is said of.",
+   "rests_on": [
+    "wp:Conservation_status/p2/s5"
+   ]
+  },
+  {
+   "bird": "Manorina melanocephala",
+   "fact": "ff1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It is on record flipping dry droppings of emus and eastern grey kangaroos to search for insects.",
+   "key_sha256": "a19ea7370974cd6ae7b60b69818637db75c4508b001d650a713681a6afc552c3",
+   "note": "'recorded turning over […] ... and eastern grey kangaroo ..., searching for insects' is restated faithfully.",
+   "rests_on": [
+    "wp:Feeding/p1/s5"
+   ]
+  },
+  {
+   "bird": "Manorina melanocephala",
+   "fact": "ff2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It can show or hide the yellow patch of bare skin behind its eye: flat feathers bare it, fluffed feathers hide it.",
+   "key_sha256": "4cfeec555a28131dba2f4729d8adf9108166d470d8b7a25785a9059347ac9da7",
+   "note": "'exposing or covering […]' carries the line. 'Flat' is a plainer word for 'sleeked'.",
+   "rests_on": [
+    "wp:Flock_behaviour/p3/s1"
+   ]
+  },
+  {
+   "bird": "Manorina melanocephala",
+   "fact": "ff3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Young miners quit the nest while they can only fly downwards and scramble back up. Many end up on the ground, still looked after, and people often “rescue” them by mistake.",
+   "key_sha256": "f1660d2ad425e0abfc99116e552210d0852348c8746a473ac357f275a848b310",
+   "note": "The line rests on 'leave the nest […]' and 'often mistakenly rescued'.",
+   "rests_on": [
+    "wp:Breeding/p3/s7",
+    "wp:Breeding/p3/s9",
+    "wp:Breeding/p3/s10"
+   ]
+  },
+  {
+   "bird": "Manorina melanocephala",
+   "fact": "nam1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "John Latham described it four times in one work of 1801, seemingly unaware that all four were one bird.",
+   "key_sha256": "007e7ce7eeb70d335b0ccca0e99431716b80780b56b623bc9b1e9c24c2216172",
+   "note": "'described the noisy […]' matches the line, including the hedge 'seemingly'.",
+   "rests_on": [
+    "wp:Taxonomy/p1/s1"
+   ]
+  },
+  {
+   "bird": "Manorina melanocephala",
+   "fact": "nam2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1865 book calls it Myzantha garrula, the Garrulous Honey-eater. It notes two more names: Miner, among colonists of Van Diemen’s Land, and Cobaygin, among Aboriginal people in New South Wales.",
+   "key_sha256": "4fed9b9431f089e23f6e4096cab1ba3348ee16bb2b0341fc68b598b9a6a6f87a",
+   "note": "Gould's 1865 Handbook gives 'MYZANTHA GARRULA ... Garrulous Honey-eater', 'Miner, Colonists of Van Diemen's Land' and 'Cobaygin, Aborigines of New South Wales'. The kind of source and the year are right.",
+   "rests_on": [
+    "H:s",
+    "miner1",
+    "native1"
+   ]
+  },
+  {
+   "bird": "Manorina melanocephala",
+   "fact": "nam3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Of its genus, Myzantha, the 1865 book says:",
+   "key_sha256": "1e4d8c98067f702d43f38ef71a4ac86aa62a959ff3faa63cd3690beca664a58f",
+   "note": "'Genus MYZANTHA' and the genus-level passage are from Gould's Handbook, 1865, p. 574. The lead-in names the right genus, book and year.",
+   "rests_on": [
+    "H:g",
+    "H:s",
+    "genus1"
+   ]
+  },
+  {
+   "bird": "Manorina melanocephala",
+   "fact": "note-1",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The two sources do not agree.",
+   "key_sha256": "0e571ecbce3a15b48f7fa45b16a14f3f28903fd70e7bced223b326465769471f",
+   "note": "Wikipedia gives 'weighing 70–80 grams', while Wikidata gives 63 g for the adult male and 57 g for the adult female. The two sources do disagree.",
+   "rests_on": [
+    "wp:Appearance/p1/s1",
+    "wd:P2067:2",
+    "wd:P2067:1"
+   ]
+  },
+  {
+   "bird": "Manorina melanocephala",
+   "fact": "note-2",
+   "kind": "note",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "A beetle stands for “insects”, cherries for “fruit”. Nectar has no picture here.",
+   "key_sha256": "445133df3198712072bd5a5189fcdca8c52330a6bcd488e90c6318f5b8a08452",
+   "note": "The beetle picture was read and held as a 'stand-in' for insects. The picture under 'fruit' was never read (the reader wrote nothing, 'unread'), so the grounds do not show that it shows cherries. Nectar does appear in 'primarily eats nectar […] has no picture on the page.",
+   "rests_on": [
+    "wp:Feeding/p1/s1",
+    "wp:Feeding/p1/s1"
+   ]
+  },
+  {
+   "bird": "Manorina melanocephala",
+   "fact": "note-3",
+   "kind": "note",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "The book names “the continent of Australia”, and the map does not draw it: the book names the mainland only as the place where the birds were killed that it compares with Tasmania’s; of the mainland it gives three colonies as the bird’s home, and those are filled.",
+   "key_sha256": "f709fbd17cdaf0634c5432f693a39a0cacb10bdc7f92fcc0bd3a10a1d7bdc01e",
+   "note": "The book does name 'the continent of Australia' only as where the compared birds were 'killed', so not drawing it is right. But this item's only ground is that comparison passage: it does not carry the claim that the book names three mainland colonies as the bird's home, or that they are filled.",
+   "rests_on": [
+    "range3"
+   ]
+  },
+  {
+   "bird": "Manorina melanocephala",
+   "fact": "note-4",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "Four states are filled from a book of 1865; Queensland for a sentence of Wikipedia’s that names its far north and far north-west. The first line below has less: only South Australia’s south-east and Tasmania’s east. The rest of Australia stays plain.",
+   "key_sha256": "7ae0031d6d6825c954e9555831208cd4c2a1c61b74486bc57d04f054be1a0d1a",
+   "note": "Gould 1865 says Tasmania, New South Wales […] South Australia are 'alike inhabited', and the map fills Queensland from 'Far North Queensland … far north-west […] first line gives only 'South Australia’s south-east and Tasmania’s east', and the map fills no other area.",
+   "rests_on": [
+    "range2",
+    "range2",
+    "range2",
+    "range2",
+    "wp:lead/p2/s1",
+    "range3",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s2",
+    "range2"
+   ]
+  },
+  {
+   "bird": "Manorina melanocephala",
+   "fact": "map-1",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Tasmania” (a state of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “Tasmania”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "e4bada8e13449372b7b3f49dc3db9b95949ff2a9e45431d6cfca6eb1a23a3c6b",
+   "note": "The book says: 'Tasmania … are alike inhabited by this well-known bird.' It names the area and says the bird is found there.",
+   "rests_on": [
+    "range2"
+   ]
+  },
+  {
+   "bird": "Manorina melanocephala",
+   "fact": "map-2",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “New South Wales” (a state of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “New South Wales”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "1f7b6e111129b67d7f5e93c39f11a6d8e7787c542ac513051f863429602a335e",
+   "note": "The book says: 'all parts of the colonies of New South Wales … are alike inhabited by this well-known bird.'",
+   "rests_on": [
+    "range2"
+   ]
+  },
+  {
+   "bird": "Manorina melanocephala",
+   "fact": "map-3",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Victoria” (a state of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “Victoria”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "c1099d207d68b9787f468ab1fdab08a06c576e8d85f58ded563958f352c4c095",
+   "note": "The book says: 'all parts of the colonies of … Victoria … are alike inhabited by this well-known bird.'",
+   "rests_on": [
+    "range2"
+   ]
+  },
+  {
+   "bird": "Manorina melanocephala",
+   "fact": "map-4",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “South Australia” (a state of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “South Australia”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "69b7a8b36f7d97e08a86f32c53fbed20c142703a2abb0d659ad4b8cc87041c02",
+   "note": "The book says: 'all parts of the colonies of … South Australia … are alike inhabited.' The 1865 colony was larger than the present state, but it covers the whole of the map's area.",
+   "rests_on": [
+    "range2"
+   ]
+  },
+  {
+   "bird": "Manorina melanocephala",
+   "fact": "map-5",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Queensland” is filled and listed under “Lives”, for these words of Wikipedia’s: “Far North Queensland”. The page fills it by this clause of its rule: the sentence names a part of the land; a part fills the land whole, as a book’s part does.",
+   "key_sha256": "9be76637b0d8acd306f77b9bcd5676a245ec2edc72b9dc7ec62508752b94ced6",
+   "note": "The sentence says the bird is 'Found in a […]'. These are parts of Queensland where the bird is found, and the page's clause fills the whole land from a part.",
+   "rests_on": [
+    "wp:lead/p2/s1"
+   ]
+  },
+  {
+   "bird": "Manorina melanocephala",
+   "fact": "status-read-1",
+   "kind": "status",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wikidata gives this bird the Red List status “least concern” (from the Red List’s edition of 2021). The sentence of Wikipedia’s given as the ground states no other Red List status of the bird, and no newer year for its Red List status: the page need not show it beside Wikidata’s.",
+   "key_sha256": "3db861f35c5770d84c6d7602c84f6a1bc97a2b240cceac25d2d772a1cb955505",
+   "note": "The sentence says only that the bird 'is considered of […]'. It states no other Red List status and no year.",
+   "rests_on": [
+    "wp:Conservation_status/p1/s1"
+   ]
+  },
+  {
+   "bird": "Manorina melanocephala",
+   "fact": "status-read-2",
+   "kind": "status",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wikidata gives this bird the Red List status “least concern” (from the Red List’s edition of 2021). The sentence of Wikipedia’s given as the ground states no other Red List status of the bird, and no newer year for its Red List status: the page need not show it beside Wikidata’s.",
+   "key_sha256": "7574962ee2a6b835de06940ac248a6375e44ac946c8e3392bbe4fbfea80f1194",
+   "note": "The sentence speaks of the miner's role in woodland bird decline and of managing its populations. It states no Red List status and no year.",
+   "rests_on": [
+    "wp:Conservation_status/p1/s3"
+   ]
+  },
+  {
+   "bird": "Manorina melanocephala",
+   "fact": "label-1",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Noisy by name",
+   "key_sha256": "7142cfe66ee6d6e14224d8058d0f4074c56402ece186056ac2cd118fa26c015b",
+   "note": "The title matches 'As the common […]… almost constant vocalisations' and Gould's 1865 'noisy… incessant babbling'. The lines on colonies under it are not about noise, but the title claims nothing against them.",
+   "rests_on": [
+    "wp:lead/p1/s5",
+    "habits1",
+    "wp:Social_organisation/p1/s1",
+    "wp:Social_organisation/p2/s5",
+    "wp:Social_organisation/p2/s5"
+   ]
+  },
+  {
+   "bird": "Manorina melanocephala",
+   "fact": "label-2",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Weight in Wikipedia’s article",
+   "key_sha256": "2cdcff4e4bbc16d3721bc1774406204f321b867b2db338811c11d1e961f25dc8",
+   "note": "The article's sentence says 'weighing 70–80 grams', which is the weight the row shows.",
+   "rests_on": [
+    "wp:Appearance/p1/s1"
+   ]
+  },
+  {
+   "bird": "Manorina melanocephala",
+   "fact": "label-3",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Adult male, on Wikidata",
+   "key_sha256": "aff81f8b309c48e8f9f3bbde9f5e307076f2fb44f82c5a467de4a99dcc97ec61",
+   "note": "Wikidata gives 'mass: 63 gram', marked 'male organism' with the role 'adult weight', so 'Adult male, on Wikidata' fits.",
+   "rests_on": [
+    "wd:P2067:2"
+   ]
+  },
+  {
+   "bird": "Manorina melanocephala",
+   "fact": "label-4",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Adult female, on Wikidata",
+   "key_sha256": "d391c257fce4ae0765be8a68593a0b45cdabbb1ca637331124dd538da635dec4",
+   "note": "Wikidata gives 'mass: 57 gram', marked 'female organism' with the role 'adult weight', so 'Adult female, on Wikidata' fits.",
+   "rests_on": [
+    "wd:P2067:1"
+   ]
+  },
+  {
+   "bird": "Manorina melanocephala",
+   "fact": "label-5",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Size and look",
+   "key_sha256": "884577d7fd90337523a3b28719f7b81d612d7ff67f316af59c670e6fc6297cf1",
+   "note": "Under the title stand length, wingspan, weights and plumage ('grey bird… black band over […]… patch of yellow skin'), plus Gould's 1865 note that the female is 'a trifle smaller'. All of this is size and look.",
+   "rests_on": [
+    "wp:Appearance/p1/s1",
+    "wp:Appearance/p1/s1",
+    "wp:Appearance/p1/s1",
+    "wd:P2067:2",
+    "wd:P2067:1",
+    "wp:lead/p1/s2",
+    "wp:Appearance/p1/s2",
+    "sexes1"
+   ]
+  },
+  {
+   "bird": "Manorina melanocephala",
+   "fact": "label-6",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the game card, the nest is:",
+   "key_sha256": "8014e804355ab4ce8bb53d256a0ee133fa4ed4fafc17e5fcff0ecdfb0d6853fc",
+   "note": "The game card prints 'nest: bowl', and the words before it introduce exactly that.",
+   "rests_on": [
+    "card:nest"
+   ]
+  },
+  {
+   "bird": "Manorina melanocephala",
+   "fact": "label-7",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Behaviour and voice",
+   "key_sha256": "e7a1d37411c0acd999182c59cd80c5b3cf6137aae99a5f8ead6168924492d910",
+   "note": "Under the title stand mobbing ('colony unites to mob… intruders and predators', 'Five to fifteen birds'), chasing of birds and the less vigorous attacks on mammals, and the 'dawn song… from May through January'. These are behaviour and voice.",
+   "rests_on": [
+    "wp:Agonistic_behaviour/p3/s1",
+    "wp:Agonistic_behaviour/p3/s3",
+    "wp:Agonistic_behaviour/p3/s5",
+    "wp:Agonistic_behaviour/p3/s7",
+    "wp:Vocalisations/p2/s6"
+   ]
+  },
+  {
+   "bird": "Manorina melanocephala",
+   "fact": "note-2",
+   "kind": "note",
+   "round": "602",
+   "verdict": "true",
+   "line": "A beetle stands for “insects”. Nectar, one of its main foods, has no picture here.",
+   "key_sha256": "3cc2c462916036545f879950d640a1ea3d24a3a7ca66090154d8c8e37e2790dd",
+   "note": "The insects picture is a scarab beetle, judged a stand-in. \"Primarily eats nectar […]\" makes nectar a main food, and only fruit and insects are on the page, so nectar has no picture.",
+   "rests_on": [
+    "wp:Feeding/p1/s1",
+    "wp:Feeding/p1/s1"
+   ]
+  },
+  {
+   "bird": "Manorina melanocephala",
+   "fact": "note-3",
+   "kind": "note",
+   "round": "602",
+   "verdict": "true",
+   "line": "The book names “the continent of Australia”, and the map does not draw it: the book names the mainland only as the place where the birds were killed that it compares with Tasmania’s: a comparison of specimens, not its account of where the bird lives.",
+   "key_sha256": "62cab3af6825d92579e62a1236b57f354133896d12ff80a3e6927d2d7014a337",
+   "note": "The book's words \"comparing examples from Tasmania with others killed on the continent of Australia\" name the mainland only as the source of specimens for a size comparison, not as an account of range. Only this passage is given, so the \"only\" is judged against it alone.",
+   "rests_on": [
+    "range3"
+   ]
+  },
+  {
+   "bird": "Manorina melanocephala",
+   "fact": "lead1c",
+   "kind": "say",
+   "round": "604",
+   "verdict": "true",
+   "line": "Early notes record its habit of scaring the prey away at the moment hunters meant to shoot.",
+   "key_sha256": "c98ac7a82a7dcd7ac824369e87a495b05e3bed74cd54f932b2e8cc0638329edc",
+   "note": "The ground says \"recorded its tendency […]\". \"Habit\" and \"at the moment hunters meant to shoot\" are plain rewordings of that.",
+   "rests_on": [
+    "wp:Taxonomy/p1/s2"
+   ]
+  },
+  {
+   "bird": "Manorina melanocephala",
+   "fact": "look1c",
+   "kind": "say",
+   "round": "604",
+   "verdict": "true",
+   "line": "Male, female and young look much alike, though a young bird is brownish-grey.",
+   "key_sha256": "8e224cbbf1d396a847aecb923ac05bcfd4111d2e938196e35ed8c87101c47701",
+   "note": "The ground says \"Males, females and […]\", and the line matches it.",
+   "rests_on": [
+    "wp:lead/p1/s4"
+   ]
+  },
+  {
+   "bird": "Manorina melanocephala",
+   "fact": "build",
+   "kind": "fig",
+   "round": "604",
+   "verdict": "true",
+   "line": "Nest-building takes: 5–6 days",
+   "key_sha256": "99ce568946ea77696feaf3b1624503f3c82b735cffd2200d0057b9a8c5458fe0",
+   "note": "\"The female completes […]\" carries \"Nest-building takes: 5–6 days\"; the span and unit are the same.",
+   "rests_on": [
+    "wp:Breeding/p2/s10"
+   ]
+  },
+  {
+   "bird": "Manorina melanocephala",
+   "fact": "nest1c",
+   "kind": "say",
+   "round": "604",
+   "verdict": "true",
+   "line": "Now and then a nest holds things people made, such as tissue paper, twine or scraps of material.",
+   "key_sha256": "02b226b5d03888c7a7ab7a5d68feab4042204f77b1ff350824ccae6c501ab86b",
+   "note": "The ground's hedge \"Occasionally\" is kept as \"Now and then\", and the same three man-made materials are named.",
+   "rests_on": [
+    "wp:Breeding/p2/s6"
+   ]
+  },
+  {
+   "bird": "Manorina melanocephala",
+   "fact": "voice1",
+   "kind": "say",
+   "round": "604",
+   "verdict": "true",
+   "line": "One alarm is mainly for hunters in the air: a run of high, slurred whistles.",
+   "key_sha256": "ed964ee95ce6e510a7b857d66150af7f00deea9a5283e4c2e1a2dc77f919336b",
+   "note": "The ground says \"primarily used when […]\", which the line keeps as \"mainly\", and \"a series of […]\", which it keeps as \"a run of high, slurred whistles\".",
+   "rests_on": [
+    "wp:Vocalisations/p1/s4",
+    "wp:Vocalisations/p1/s5"
+   ]
+  },
+  {
+   "bird": "Manorina melanocephala",
+   "fact": "which",
+   "kind": "say",
+   "round": "604",
+   "verdict": "true",
+   "line": "Queensland, South Australia and Tasmania are filled whole, though the sentences name parts of them.",
+   "key_sha256": "6674b3e8ff7dc739b261b690aacd76e0013933694901757bedcc6590a92ed1a1",
+   "note": "The legend fills Queensland, South Australia and Tasmania from \"Far North Queensland\", \"southeastern South Australia […]\", which are parts of those states. One sentence does say \"to Tasmania\" without a part, but the fill rests on \"eastern Tasmania\".",
+   "rests_on": [
+    "wp:lead/p2/s1",
+    "wp:Distribution_and_habitat/p1/s1"
+   ]
+  },
+  {
+   "bird": "Manorina melanocephala",
+   "fact": "nam2w",
+   "kind": "say",
+   "round": "604",
+   "verdict": "true",
+   "line": "In 1865 John Gould named it Myzantha garrula, the garrulous honeyeater. He noted that miner was its name among Tasmania’s colonists, and cobaygin among Aboriginal people in New South Wales.",
+   "key_sha256": "bd600c46655b50f5bb490dabcf11007771109372bbb70809d521cf8a7200e7d7",
+   "note": "The grounds say Gould \"renamed it Myzantha […] that the \"colonists of […]\".",
+   "rests_on": [
+    "wp:Taxonomy/p1/s4",
+    "wp:Taxonomy/p1/s5"
+   ]
+  },
+  {
+   "bird": "Manorina melanocephala",
+   "fact": "nam3w",
+   "kind": "say",
+   "round": "604",
+   "verdict": "true",
+   "line": "Melanocephala means black head: Ancient Greek melas, black, joined with kephale, head. The bird’s crown is black.",
+   "key_sha256": "478ffb961ab6904411a77a3986c54f82462f2fa9172adf5a1480305aea4450cf",
+   "note": "The ground says \"derived from the […]\", and the line matches it.",
+   "rests_on": [
+    "wp:Taxonomy/p2/s3"
+   ]
+  },
+  {
+   "bird": "Manorina melanocephala",
+   "fact": "nam3x",
+   "kind": "say",
+   "round": "604",
+   "verdict": "true",
+   "line": "People also call it Mickey miner or soldierbird.",
+   "key_sha256": "ef38e71551fb12d3c8cd87a89e7734edb273ffa57448f9e297c6fb961c58214e",
+   "note": "The ground says \"Other common names […]\", and the line matches it.",
+   "rests_on": [
+    "wp:Taxonomy/p2/s4"
+   ]
+  },
+  {
+   "bird": "Manorina melanocephala",
+   "fact": "note-3",
+   "kind": "note",
+   "round": "604",
+   "verdict": "true",
+   "line": "Filled only for sentences of Wikipedia’s. Three states are filled whole for a part: Queensland’s far north and far north-west, South Australia’s south-east, Tasmania’s east. The rest of Australia stays plain.",
+   "key_sha256": "79f1075dbd1e67f22c0c25f9320809f5da282e85dba2b7e394940505c4ea3185",
+   "note": "The sentences name \"Far North Queensland\", \"far north-west Queensland\", \"southeastern South Australia […]\", and the map fills those three states whole. Only the five named states are filled, so the rest of Australia stays plain.",
+   "rests_on": [
+    "wp:lead/p2/s1",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s1"
+   ]
+  },
+  {
+   "bird": "Manorina melanocephala",
+   "fact": "map-2",
+   "kind": "map",
+   "round": "604",
+   "verdict": "true",
+   "line": "On the map the area “New South Wales” is filled and listed under “Lives”, for these words of Wikipedia’s: “New South Wales”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "20dda9eb95a7d625a5be322102bf6187d00ab5ab0205a04e8527d585bcb86354",
+   "note": "The sentence says 'to New South […]'. That names New South Wales as a place the bird lives, with no hedge, though only east of that line.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s1"
+   ]
+  },
+  {
+   "bird": "Manorina melanocephala",
+   "fact": "map-3",
+   "kind": "map",
+   "round": "604",
+   "verdict": "true",
+   "line": "On the map the area “Victoria” is filled and listed under “Lives”, for these words of Wikipedia’s: “Victoria”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "daf110f4538d608d261503fe89c28e04cc1cf455ba3ccde283791870ffb7cbf1",
+   "note": "The bird's range runs 'through Victoria into […]', which names Victoria as part of where the bird lives.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s1"
+   ]
+  },
+  {
+   "bird": "Manorina melanocephala",
+   "fact": "map-4",
+   "kind": "map",
+   "round": "604",
+   "verdict": "true",
+   "line": "On the map the area “South Australia” is filled and listed under “Lives”, for these words of Wikipedia’s: “southeastern South Australia”. The page fills it by this clause of its rule: the sentence names a part of the land; a part fills the land whole, as a book’s part does.",
+   "key_sha256": "867206e777eca87c54fb36164d0ac8d1ee732727ac86c07c7f55570aa398e176",
+   "note": "The words 'into southeastern South Australia' name a part of the land as range. Under the rule a part fills the whole; the bird lives only in the southeast.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s1"
+   ]
+  },
+  {
+   "bird": "Manorina melanocephala",
+   "fact": "map-5",
+   "kind": "map",
+   "round": "604",
+   "verdict": "true",
+   "line": "On the map the area “Tasmania” is filled and listed under “Lives”, for these words of Wikipedia’s: “eastern Tasmania”. The page fills it by this clause of its rule: the sentence names a part of the land; a part fills the land whole, as a book’s part does.",
+   "key_sha256": "eb70352b556889f2986fe68c30e3d0b2ed4655e3484e80a1db0778df65894775",
+   "note": "The words 'and eastern Tasmania' name a part of the land as range. Under the rule a part fills the whole; the bird lives only in the east.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s1"
+   ]
+  },
+  {
+   "bird": "Manorina melanocephala",
+   "fact": "label-1",
+   "kind": "label",
+   "round": "604",
+   "verdict": "true",
+   "line": "Noisy by name",
+   "key_sha256": "7b9d9e68d07fb5438ecce62f02eb110d2644604fe614196b1fe606100e7d412a",
+   "note": "'As the common […]… almost constant vocalisations' carries the title. The page lines beneath match their sentences ('particularly from young birds', 'several dozens to […]', 'usually five to eight', 'up to 40').",
+   "rests_on": [
+    "wp:lead/p1/s5",
+    "wp:Taxonomy/p1/s2",
+    "wp:Social_organisation/p1/s1",
+    "wp:Social_organisation/p2/s5",
+    "wp:Social_organisation/p2/s5"
+   ]
+  },
+  {
+   "bird": "Manorina melanocephala",
+   "fact": "label-5",
+   "kind": "label",
+   "round": "604",
+   "verdict": "true",
+   "line": "Size and look",
+   "key_sha256": "209a0d384a42dbe62c68f48b618cca3fd79798767de7ca43e9728c9ab839ac1b",
+   "note": "The section gives length, wingspan and weight ('24–28 centimetres', '36–45 centimetres', '70–80 grams'), Wikidata's male and female masses, and the plumage description. A plain 'Size and look' title claims nothing beyond these.",
+   "rests_on": [
+    "wp:Appearance/p1/s1",
+    "wp:Appearance/p1/s1",
+    "wp:Appearance/p1/s1",
+    "wd:P2067:2",
+    "wd:P2067:1",
+    "wp:lead/p1/s2",
+    "wp:Appearance/p1/s2",
+    "wp:lead/p1/s4"
+   ]
+  },
+  {
+   "bird": "Manorina melanocephala",
+   "fact": "label-7",
+   "kind": "label",
+   "round": "604",
+   "verdict": "true",
+   "line": "Behaviour and voice",
+   "key_sha256": "b5463768a87db50631f3d4e4ce3adbb0c40694b32181164c9ab893238397cbfa",
+   "note": "The section covers mobbing behaviour ('colony unites to mob…', 'immediately chased', 'also attacked, though […]') and calls (the aerial alarm call, the 'dawn song… from May through January'), so 'Behaviour and voice' fits what stands under it.",
+   "rests_on": [
+    "wp:Agonistic_behaviour/p3/s1",
+    "wp:Agonistic_behaviour/p3/s3",
+    "wp:Agonistic_behaviour/p3/s5",
+    "wp:Agonistic_behaviour/p3/s7",
+    "wp:Vocalisations/p1/s4",
+    "wp:Vocalisations/p1/s5",
+    "wp:Vocalisations/p2/s6"
+   ]
+  },
+  {
+   "bird": "Manorina melanocephala",
+   "fact": "note-2",
+   "kind": "note",
+   "round": "621",
+   "verdict": "true",
+   "line": "A beetle stands for “insects”. Nectar, one of its main foods, has no picture here.",
+   "key_sha256": "570a7984366c0e17c436cb904236c7dc93d3869c2b3c3d6b63c3013ef2de5181",
+   "note": "The page has pictures only for \"fruit\" and \"insects\", and the insects picture is a scarab beetle judged a stand-in, so \"a beetle stands for insects\" holds. The sentence \"primarily eats nectar […]\" carries nectar as one of its main foods, and no picture is listed for it.",
+   "rests_on": [
+    "wp:Feeding/p1/s1",
+    "wp:Feeding/p1/s1"
+   ]
+  },
+  {
+   "bird": "Manorina melanocephala",
+   "fact": "nam2w",
+   "kind": "say",
+   "round": "641",
+   "verdict": "true",
+   "line": "In his book of 1865 John Gould listed it as Myzantha garrula, the garrulous honeyeater. He noted that miner was its name among Tasmania’s colonists, and cobaygin among Aboriginal people in New South Wales.",
+   "key_sha256": "052b433e2b389cbaedd2feaa4a4bdf539f641b4e487d47a604e18cb90775aaae",
+   "note": "The grounds say Gould 'renamed it Myzantha […]'. They also say 'the colonists of […]'. The line keeps these and only leaves out the alternate name.",
+   "rests_on": [
+    "wp:Taxonomy/p1/s4",
+    "wp:Taxonomy/p1/s5"
+   ]
+  }
+ ]
+}

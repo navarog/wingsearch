@@ -1,0 +1,48 @@
+{
+ "bird": "Progne subis",
+ "fills": [
+  {
+   "area": "su-USB",
+   "kind": "breeds",
+   "words": "U. S. and British Provinces",
+   "fact": "map1",
+   "why": "“breeds throughout its range”",
+   "why_fact": "map1w"
+  },
+  {
+   "area": "CAN",
+   "kind": "breeds",
+   "words": "U. S. and British Provinces",
+   "fact": "map1",
+   "why": "“breeds throughout its range”",
+   "why_fact": "map1w"
+  },
+  {
+   "area": "con-south-america",
+   "kind": "winters",
+   "words": "winters extralimital, in S. Am.",
+   "fact": "map2"
+  },
+  {
+   "area": "MX-BCN",
+   "kind": "breeds",
+   "words": "Baja California",
+   "fact": "mapw1",
+   "source": "wikipedia"
+  },
+  {
+   "area": "MX-BCS",
+   "kind": "breeds",
+   "words": "Baja California",
+   "fact": "mapw1",
+   "source": "wikipedia"
+  }
+ ],
+ "not_drawn": [
+  {
+   "words": "in the East in boxes provided for its accommodation, in the West",
+   "why": "“the East” and “the West” are sides of the range, told by directions, not areas of the map’s set; both lie inside the lands already filled",
+   "fact": "nd1"
+  }
+ ]
+}

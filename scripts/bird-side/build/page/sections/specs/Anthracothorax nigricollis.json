@@ -1,0 +1,788 @@
+{
+ "bird": "Anthracothorax nigricollis",
+ "slug": "black-throated-mango",
+ "name": "Black-Throated Mango",
+ "sources": {
+  "wikipedia": "Black-throated_mango",
+  "wikidata": "Q998729"
+ },
+ "why": [
+  "The bird carries its mark in its name: a grown male is black from the chin to the chest, and a female has a thin black stripe in the same place. So the lead is the black throat, for the male, the female and the young; the other colours stand under Size and look.",
+  "The bird has no book and no picture: the page rests on a short article, on three statements of the item (the status, a clutch, a weight at birth) and on the card’s nest. The article allows 43 of Wikipedia’s own words; they go to eight figures (length, weight, three heights, clutch, days on the eggs, days to fledging), to the ten places of the map’s legend and to one word under a food picture. The song, the calls and the months of nesting are said in lines."
+ ],
+ "parts": [
+  {
+   "part": "lead",
+   "title": "The black throat",
+   "tiles": [
+    {
+     "line": {
+      "id": "lead1",
+      "say": "A grown male has a black chin, a black throat, and black down the middle of his chest.",
+      "on": [
+       "wp:Description/p1/s3",
+       "wp:Description/p1/s6",
+       "wp:Description/p1/s17"
+      ]
+     },
+     "big": true,
+     "more": {
+      "id": "lead1b",
+      "say": "Beside the black he is a metallic bluish green.",
+      "on": [
+       "wp:Description/p1/s3",
+       "wp:Description/p1/s6",
+       "wp:Description/p1/s17"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "lead2",
+      "say": "On a female the black is a thin, ragged stripe on chin and throat, with a white border.",
+      "on": [
+       "wp:Description/p1/s8",
+       "wp:Description/p1/s10",
+       "wp:Description/p1/s17"
+      ]
+     },
+     "more": {
+      "id": "lead2b",
+      "say": "Young birds look somewhat like grown females, but chin, throat and breast are white, with a thin black line down the centre.",
+      "on": [
+       "wp:Description/p1/s12"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "size",
+   "title": "Size and look",
+   "tiles": [
+    {
+     "figs": [
+      {
+       "kicker": "How long",
+       "stat": {
+        "id": "len",
+        "fig": "10.2–14",
+        "unit": "cm",
+        "as": "10.2 to 14 cm",
+        "on": [
+         "wp:Description/p1/s1"
+        ]
+       }
+      },
+      {
+       "kicker": "How heavy",
+       "stat": {
+        "id": "weight",
+        "fig": "6–9",
+        "unit": "g",
+        "as": "6 to 9 g",
+        "on": [
+         "wp:Description/p1/s1"
+        ]
+       }
+      }
+     ]
+    },
+    {
+     "ruler": {
+      "rows": [
+       {
+        "label": "Its weight",
+        "of": "weight"
+       },
+       {
+        "label": "Its weight at birth",
+        "other": true,
+        "stat": {
+         "id": "w-birth",
+         "wd": "P2067"
+        }
+       }
+      ],
+      "note": "The lower row is Wikidata’s figure; the item marks it as a birth weight."
+     }
+    },
+    {
+     "line": {
+      "id": "look1",
+      "say": "Crown, nape and upperparts of a grown male are a metallic bronze-green; his wings are greyish brown.",
+      "on": [
+       "wp:Description/p1/s3",
+       "wp:Description/p1/s5",
+       "wp:Description/p1/s17"
+      ]
+     },
+     "more": {
+      "id": "look1b",
+      "say": "Violet shimmers on the four outer pairs of his tail feathers: they are a metallic magenta-rufous, and their edges are dark blue.",
+      "on": [
+       "wp:Description/p1/s3",
+       "wp:Description/p1/s4",
+       "wp:Description/p1/s17"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "look2",
+      "say": "Males and females alike have a black bill that curves slightly downward.",
+      "on": [
+       "wp:Description/p1/s2"
+      ]
+     },
+     "more": {
+      "id": "look2b",
+      "say": "A female is metallic green above and lacks the bronzy tone of the male. Her four outer pairs of tail feathers are rufous; the base is wide and purple, the tips are whitish.",
+      "on": [
+       "wp:Description/p1/s8",
+       "wp:Description/p1/s9",
+       "wp:Description/p1/s17"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "habitat",
+   "tiles": [
+    {
+     "line": {
+      "id": "hab1",
+      "say": "It lives in many kinds of landscape in the tropical lowlands; most of them are open or semi-open. Gallery forests are among them, and dense forest at its edges.",
+      "on": [
+       "wp:Distribution_and_habitat/p2/s1",
+       "wp:Distribution_and_habitat/p2/s2"
+      ]
+     }
+    },
+    {
+     "ruler": {
+      "rows": [
+       {
+        "label": "Venezuela: it reaches",
+        "stat": {
+         "id": "h-ven",
+         "fig": "1,400",
+         "unit": "m",
+         "as": "reaches 1,400 m",
+         "on": [
+          "wp:Distribution_and_habitat/p2/s3"
+         ],
+         "q": "up to"
+        }
+       },
+       {
+        "label": "Colombia: it reaches",
+        "stat": {
+         "id": "h-col",
+         "fig": "1,700",
+         "unit": "m",
+         "as": "1,700 m",
+         "on": [
+          "wp:Distribution_and_habitat/p2/s3"
+         ]
+        }
+       },
+       {
+        "label": "Eastern Brazil: it reaches",
+        "other": true,
+        "stat": {
+         "id": "h-bra",
+         "fig": "2,000",
+         "unit": "m",
+         "as": "2,000 m",
+         "on": [
+          "wp:Distribution_and_habitat/p2/s3"
+         ]
+        }
+       }
+      ],
+      "note": "As a rule this is a lowland bird. The rows show how high it gets in three places."
+     }
+    }
+   ]
+  },
+  {
+   "part": "food",
+   "tiles": [
+    {
+     "line": {
+      "id": "food1",
+      "say": "It feeds on nectar, and it favours flowers that grow on tall trees.",
+      "on": [
+       "wp:Feeding/p1/s1"
+      ]
+     },
+     "more": {
+      "id": "food1b",
+      "say": "Trees of six genera are named as known sources, Eucalyptus and Tabebuia among them. Shrubs and vines of many genera feed it too, native ones as well as introduced ones.",
+      "on": [
+       "wp:Feeding/p1/s1",
+       "wp:Feeding/p1/s2",
+       "wp:Feeding/p1/s3"
+      ]
+     }
+    },
+    {
+     "tiles": [
+      {
+       "icon": "delapouite/flying-beetle",
+       "word": {
+        "id": "eat1",
+        "wpw": "wp:Feeding/p1/s5",
+        "from": "insects"
+       }
+      }
+     ],
+     "tiles_note": "A beetle stands for “insects”, which the bird eats as well as nectar."
+    },
+    {
+     "line": {
+      "id": "food3",
+      "say": "Most often it hawks insects from a high perch. Much less often it does so low down, for example along a road or a stream.",
+      "on": [
+       "wp:Feeding/p1/s5"
+      ]
+     },
+     "more": {
+      "id": "food3b",
+      "say": "It also picks insects off leaves, though less commonly than it hawks them.",
+      "on": [
+       "wp:Feeding/p1/s6"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "nesting",
+   "tiles": [
+    {
+     "figs": [
+      {
+       "kicker": "Eggs in a clutch",
+       "stat": {
+        "id": "clutch",
+        "fig": "2",
+        "unit": "eggs",
+        "as": "two eggs",
+        "on": [
+         "wp:Breeding/p1/s5"
+        ]
+       },
+       "also": {
+        "label": "Wikidata has:",
+        "stat": {
+         "id": "clutch-wd",
+         "wd": "P7725"
+        }
+       }
+      }
+     ]
+    },
+    {
+     "ruler": {
+      "rows": [
+       {
+        "label": "Days on the eggs",
+        "stat": {
+         "id": "incub",
+         "fig": "16–18",
+         "unit": "days",
+         "as": "16 to 18 days",
+         "on": [
+          "wp:Breeding/p1/s6"
+         ]
+        }
+       },
+       {
+        "label": "Hatching to fledging",
+        "other": true,
+        "stat": {
+         "id": "fledge",
+         "fig": "20–26",
+         "unit": "days",
+         "as": "20 to 26 days",
+         "on": [
+          "wp:Breeding/p1/s6"
+         ]
+        }
+       }
+      ],
+      "note": "After fledging, it takes about two weeks until the young are independent."
+     }
+    },
+    {
+     "line": {
+      "id": "nest1",
+      "say": "The female builds the nest: a cup of soft plant matter, such as rootlets and seed down, held together by spider silk. Lichen covers its outside.",
+      "on": [
+       "wp:Breeding/p1/s3"
+      ]
+     },
+     "more": {
+      "id": "eggs1",
+      "say": "A clutch is two eggs. Only the female sits on them, and she alone feeds the nestlings.",
+      "on": [
+       "wp:Breeding/p1/s5",
+       "wp:Breeding/p1/s7"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "season1",
+      "say": "The breeding season changes from place to place. On Trinidad the bird’s nesting runs from December to July, on Venezuela’s coast between January and April.",
+      "on": [
+       "wp:Breeding/p1/s1",
+       "wp:Breeding/p1/s2"
+      ]
+     },
+     "more": {
+      "id": "season1b",
+      "say": "Amazonian Brazil has its nests in July and August, other parts of Brazil from November to February. In Colombia it perhaps nests all year round.",
+      "on": [
+       "wp:Breeding/p1/s2"
+      ]
+     }
+    },
+    {
+     "card": {
+      "id": "card-nest",
+      "card": "nest"
+     },
+     "label": "On the game card, the nest is:"
+    }
+   ]
+  },
+  {
+   "part": "behaviour",
+   "tiles": [
+    {
+     "line": {
+      "id": "beh1",
+      "say": "A male keeps a feeding territory in trees and defends it, though less vigorously than some other hummingbirds do.",
+      "on": [
+       "wp:Feeding/p1/s4"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "beh2",
+      "say": "It is not a very vocal bird. Males sing from trees; the song is written out as one sound, repeated in a string.",
+      "on": [
+       "wp:Vocalization/p1/s1",
+       "wp:Vocalization/p1/s2"
+      ]
+     },
+     "more": {
+      "id": "beh2b",
+      "say": "Among its calls are “tsick”, and “twick” or “tiuck”.",
+      "on": [
+       "wp:Vocalization/p1/s3"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "range",
+   "map_wikipedia": [
+    {
+     "area": "PAN",
+     "kind": "lives",
+     "rule": "part",
+     "word": {
+      "id": "mapw1",
+      "wpw": "wp:Distribution_and_habitat/p1/s1",
+      "from": "Panama"
+     }
+    },
+    {
+     "area": "COL",
+     "kind": "lives",
+     "rule": "part",
+     "word": {
+      "id": "mapw2",
+      "wpw": "wp:Distribution_and_habitat/p1/s1",
+      "from": "Colombia"
+     }
+    },
+    {
+     "area": "VEN",
+     "kind": "lives",
+     "rule": "part",
+     "word": {
+      "id": "mapw3",
+      "wpw": "wp:Distribution_and_habitat/p1/s1",
+      "from": "Venezuela"
+     }
+    },
+    {
+     "area": [
+      "GUY",
+      "SUR",
+      "su-GUF"
+     ],
+     "kind": "lives",
+     "rule": "named",
+     "word": {
+      "id": "mapw4",
+      "wpw": "wp:Distribution_and_habitat/p1/s1",
+      "from": "the Guianas"
+     }
+    },
+    {
+     "area": "ECU",
+     "kind": "lives",
+     "rule": "part",
+     "word": {
+      "id": "mapw5",
+      "wpw": "wp:Distribution_and_habitat/p1/s1",
+      "from": "Ecuador"
+     }
+    },
+    {
+     "area": "PER",
+     "kind": "lives",
+     "rule": "part",
+     "word": {
+      "id": "mapw6",
+      "wpw": "wp:Distribution_and_habitat/p1/s1",
+      "from": "Peru"
+     }
+    },
+    {
+     "area": "BOL",
+     "kind": "lives",
+     "rule": "part",
+     "word": {
+      "id": "mapw7",
+      "wpw": "wp:Distribution_and_habitat/p1/s1",
+      "from": "Bolivia"
+     }
+    },
+    {
+     "area": "PRY",
+     "kind": "lives",
+     "rule": "part",
+     "word": {
+      "id": "mapw8",
+      "wpw": "wp:Distribution_and_habitat/p1/s1",
+      "from": "Paraguay"
+     }
+    },
+    {
+     "area": "BRA",
+     "kind": "lives",
+     "rule": "part",
+     "word": {
+      "id": "mapw9",
+      "wpw": "wp:Distribution_and_habitat/p1/s1",
+      "from": "Brazil"
+     }
+    },
+    {
+     "area": "TTO",
+     "kind": "lives",
+     "rule": "named",
+     "word": {
+      "id": "mapw10",
+      "wpw": "wp:Distribution_and_habitat/p1/s1",
+      "from": "Trinidad and Tobago"
+     }
+    }
+   ],
+   "which": {
+    "id": "which",
+    "say": "Eight lands are filled whole though the sentence names only a part of each: the west of Panama, much of Venezuela and of Colombia, the east of Ecuador, of Peru and of Paraguay, the north and east of Bolivia, most of Brazil. “The Guianas” is drawn as Guyana, Suriname and French Guiana. Argentina, named only for its far north, is not filled.",
+    "on": [
+     "wp:Distribution_and_habitat/p1/s1"
+    ]
+   },
+   "map_note": {
+    "text": "Filled only for one sentence of Wikipedia’s: the one behind the line below that tells where the subspecies A. n. nigricollis lives. In eight lands the map shows more land than that line tells of, for it has no areas for their parts. Trinidad and Tobago is filled as one country. Left plain: Argentina, named only for its far north; Uruguay, where the bird has been a vagrant; Chile, which is without it.",
+    "of": [
+     "mapw1",
+     "mapw2",
+     "mapw3",
+     "mapw4",
+     "mapw5",
+     "mapw6",
+     "mapw7",
+     "mapw8",
+     "mapw9",
+     "mapw10",
+     "rng1",
+     "rng1b",
+     "rng2"
+    ]
+   },
+   "tiles": [
+    {
+     "line": {
+      "id": "rng1",
+      "say": "Its lands are Panama, Trinidad and Tobago, and every country on the mainland of South America except Chile.",
+      "on": [
+       "wp:lead/p1/s2"
+      ]
+     },
+     "more": {
+      "id": "rng1b",
+      "say": "In Uruguay it has turned up as a vagrant.",
+      "on": [
+       "wp:Distribution_and_habitat/p1/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "rng2",
+      "say": "The subspecies A. n. nigricollis lives from western Panama on: in much of Venezuela and Colombia, in the Guianas, in most of Brazil, in the east of Ecuador, of Peru and of Paraguay, in the north and east of Bolivia, in the far north of Argentina, on Trinidad and on Tobago.",
+      "on": [
+       "wp:Taxonomy_and_systematics/p1/s2",
+       "wp:Distribution_and_habitat/p1/s1"
+      ]
+     },
+     "more": {
+      "id": "rng2b",
+      "say": "The other subspecies, A. n. iridescens, lives in the extreme south-west of Colombia, in western Ecuador, and in the extreme north-west of Peru.",
+      "on": [
+       "wp:Distribution_and_habitat/p1/s3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "rng3",
+      "say": "It generally stays in one place. Some populations, though, apparently move at times: with the seasons, or to where plants are in flower.",
+      "on": [
+       "wp:Movement/p1/s1"
+      ]
+     },
+     "more": {
+      "id": "rng3b",
+      "say": "The birds of eastern Brazil are reported to migrate over a long distance. The details of such movements have not been worked out.",
+      "on": [
+       "wp:Movement/p1/s2",
+       "wp:Movement/p1/s3"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "conservation",
+   "tiles": [
+    {
+     "status": {
+      "id": "status",
+      "wd": "P141"
+     }
+    },
+    {
+     "line": {
+      "id": "con1",
+      "say": "Among the places it lives in are cacao plantations and shade coffee, and the parks and gardens of populated areas.",
+      "on": [
+       "wp:Distribution_and_habitat/p2/s1",
+       "wp:Distribution_and_habitat/p2/s2"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "fun",
+   "facts": [
+    {
+     "head": {
+      "id": "ff1",
+      "say": "Stinging ants lived in the tree that held one nest, found in Ecuador’s Cuyabeno Faunistic Reserve.",
+      "on": [
+       "wp:Breeding/p2/s1"
+      ]
+     },
+     "more": {
+      "id": "ff1b",
+      "say": "The ants would likely keep predators away. Whether the birds pick such trees on purpose is not known.",
+      "on": [
+       "wp:Breeding/p2/s2"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff2",
+      "say": "Most of its nests sit out in the open like a saddle: on a leafless part of a tree, say, or on something people made, such as a utility wire.",
+      "on": [
+       "wp:Breeding/p1/s4"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "names",
+   "tiles": [
+    {
+     "line": {
+      "id": "nam1",
+      "say": "It is a hummingbird, of the family Trochilidae, and belongs to the subfamily Polytminae.",
+      "on": [
+       "wp:lead/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam2",
+      "say": "Like many hummingbirds, it was moved about between several genera before it settled in Anthracothorax, its genus today.",
+      "on": [
+       "wp:Taxonomy_and_systematics/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam3",
+      "say": "As of early 2023 it has two subspecies in the world’s taxonomic systems: A. n. iridescens and the nominate one, A. n. nigricollis.",
+      "on": [
+       "wp:Taxonomy_and_systematics/p1/s2"
+      ]
+     },
+     "more": {
+      "id": "nam3b",
+      "say": "A. n. iridescens was earlier counted as part of another bird, the green-breasted mango.",
+      "on": [
+       "wp:Taxonomy_and_systematics/p1/s3"
+      ]
+     }
+    }
+   ]
+  }
+ ],
+ "candidates": [
+  {
+   "say": "The two subspecies look essentially the same.",
+   "on": [
+    "wp:Description/p1/s17"
+   ],
+   "why": "it is why the lead and the look can speak of a grown male and a female without naming a subspecies; as a line of its own it tells a child little"
+  },
+  {
+   "say": "In both sexes the two innermost feathers of the tail are a dusky bronze green; a male’s flanks and sides are bronzy green; a female is green on the rest of her underparts.",
+   "on": [
+    "wp:Description/p1/s4",
+    "wp:Description/p1/s7",
+    "wp:Description/p1/s9",
+    "wp:Description/p1/s11"
+   ],
+   "why": "Size and look already has four tiles of colours; these are the plainer ones"
+  },
+  {
+   "say": "Young birds have some brown on head and back that looks like bars, and dull cinnamon-buff feather tips on the lower back and the rump; young females have more marks of their own.",
+   "on": [
+    "wp:Description/p1/s13",
+    "wp:Description/p1/s14",
+    "wp:Description/p1/s15"
+   ],
+   "why": "the lead tells the young bird’s white throat with its black line; three more sentences of feather colours are more than a child reads"
+  },
+  {
+   "say": "Within the nominate subspecies the green of the upperparts differs: some birds are a pure, dark green there, others a green that has a tone of copper or of bronze.",
+   "on": [
+    "wp:Description/p1/s16"
+   ],
+   "why": "a fine point for someone who compares skins; left out for length"
+  },
+  {
+   "say": "The six genera of trees are Tabebuia, Spathodea, Erythrina, Eucalyptus, Mabea and Spirotheca.",
+   "on": [
+    "wp:Feeding/p1/s2"
+   ],
+   "why": "six Latin names in a row; the line gives their number and the two a child may have heard of"
+  },
+  {
+   "say": "The song could stand as a block of Wikipedia’s own words.",
+   "on": [
+    "wp:Vocalization/p1/s2"
+   ],
+   "why": "the written song counts as seven words, which the figures and the lands need; the line says what it is made of"
+  },
+  {
+   "say": "The time until the young are independent could stand as a figure, in weeks.",
+   "on": [
+    "wp:Breeding/p1/s6"
+   ],
+   "why": "it would not sit on the ruler of days; it is said in the note under that ruler"
+  },
+  {
+   "say": "The ants in the nest tree were of the genus Pseudomyrmex.",
+   "on": [
+    "wp:Breeding/p2/s1"
+   ],
+   "why": "the fun fact is the stinging ants; their Latin name adds nothing for a child"
+  },
+  {
+   "say": "With the two subspecies the article gives a name and a year each, in brackets: Vieillot, 1817, and Gould, 1861.",
+   "on": [
+    "wp:Taxonomy_and_systematics/p1/s2"
+   ],
+   "why": "the sentence does not say what the brackets mean (who described the bird, and when), and the page may not say it for the sentence"
+  },
+  {
+   "say": "The Latin name of the green-breasted mango is A. prevostii.",
+   "on": [
+    "wp:Taxonomy_and_systematics/p1/s3"
+   ],
+   "why": "the name of another bird; the line names that bird in English"
+  }
+ ],
+ "not_found": [
+  {
+   "id": "nf-span",
+   "what": "wingspan",
+   "none": "a wingspan.",
+   "looked": "Wikipedia, “Black-throated mango”, the revision of 5 November 2025: no sentence, list, table or caption gives one. Wikidata, item Q998729, as it stood on 15 November 2026: no wingspan."
+  },
+  {
+   "id": "nf-threats",
+   "what": "threats",
+   "none": "a threat to the bird, or whether its numbers rise or fall.",
+   "looked": "Wikipedia, “Black-throated mango”, the revision of 5 November 2025: no sentence speaks of either. Wikidata, item Q998729, as it stood on 15 November 2026: the status alone."
+  }
+ ],
+ "doubts": [
+  "The name: the card and the article agree on it; the page’s head is the card’s.",
+  "Whose colours: the article describes adult males and females of the nominate subspecies, and says of the other subspecies that it is essentially the same. So the lead and Size and look say “a grown male” and “a female” without a subspecies, and each such line cites the sentence that makes the two alike. The sentence on females does not say “adult”; the page says “a female”.",
+  "The weight: the article’s 6 to 9 g stands on the face. Wikidata’s mass of 0.87 gram is marked there as a birth weight and has a reference of its own: it stands on one ruler under the article’s weight, named as Wikidata’s and as a birth weight. What a birth weight is for a bird (an egg’s, a hatchling’s) the item does not say, and the page says no more than the item.",
+  "Wikidata’s “litter size” of 2 is a whole number with a reference of its own and agrees with the article’s clutch; it stands under the article’s figure. Wikidata’s range map image has no source and is a file of someone else’s: not used.",
+  "The heights: one sentence gives three (1,400 m for Venezuela, 1,700 m for Colombia, 2,000 m for eastern Brazil) after one verb, “reaches”. The generator takes the hedge into the first figure alone, where the verb stands right before the number: that figure shows “up to”, the other two do not. Every row’s name says “it reaches”, so that no row loses the verb. The sentence does not say above what the heights are measured, and the page does not either.",
+  "“Hawking” is the article’s word for how the insects are caught; the page keeps the word and adds no gloss, since the grounds give none.",
+  "The song stands in the article as a quotation of one syllable written seven times, another work’s words. The page says what it is made of (one sound, repeated) and shows neither the syllable nor a count. The three written calls stand in the article’s own sentence, without quotation marks; the page names them, in another order than the sentence’s.",
+  "Where the bird is found: the article’s opening has every country of South America’s mainland but Chile, which takes in Uruguay; the part on distribution says that the bird has been a vagrant in Uruguay. The page shows both, the second as a small line under the first, and the map leaves Uruguay plain.",
+  "The map rests on one sentence, the first of the article’s part on distribution (the range of the nominate subspecies). Filled as “lives”, each whole: Panama, Colombia, Venezuela, Ecuador, Peru, Bolivia, Paraguay and Brazil by the clause “part” (the sentence names the west, much, much, the east, the east, the north and east, the east, and most of them: parts that the map’s set does not have); Guyana, Suriname and French Guiana as one place for the one name the Guianas (clause “named”: a region’s name that holds three areas of the set, drawn as the guide draws Korea); Trinidad and Tobago as the country (clause “named”: the sentence names both islands, and by the batch’s rule a sentence that names both fills the country and not the two parts). Twelve areas in ten places: more than the guide’s six, by the ruling that every named land is drawn.",
+  "Argentina is not filled. The sentence names only its far north, a part the set does not have. By the ruling of 7 Dec 2026 such a land is filled whole by the clause “part”, and a small part may be left unfilled with the line under the map saying which. The writer took that leave: the far north is small beside a land that runs a long way south, and a fill of the whole would draw this bird of the tropical lowlands down to the land’s cold end. The line under the legend and the line under the map both name Argentina and its far north.",
+  "Not filled either: Uruguay (a vagrant: a hedge) and Chile (the bird is missing there; there is no wider fill to take it out of, so it is no “not here” place). The opening’s phrase for the countries of the mainland names no land but Chile by its name, and the continent is not filled for it.",
+  "Named in other sentences and not drawn as places of their own: Trinidad alone (months of nesting; the country is filled), the coast of Venezuela, Amazonian Brazil and eastern Brazil (parts that the set does not have; both lands are filled), Colombia with a “perhaps” (months of nesting; filled for the other sentence), Ecuador for one nest in a reserve (filled for the other sentence), and the three parts given for the second subspecies (the extreme south-west of Colombia, western Ecuador, the extreme north-west of Peru: all three lands are filled for the first sentence).",
+  "Ecuador is filled as the whole land (ECU), not as its main part (su-ECD). The set has the land twice, with the Galapagos Islands apart; no sentence names a far part by itself, and the ruling on main parts is for lands of Europe and is not widened. The page says nothing of it. Chile, which the set also has twice, is not filled at all.",
+  "Brazil is filled whole though the set has Brazil’s states: no sentence names a state. Brazil whole is the largest patch of the map; the sentence has the bird in most of it.",
+  "The kind of every fill is “lives”. The sentence on the months of nesting names Trinidad, parts of Venezuela and of Brazil, and Colombia with a “perhaps”: no ground to mark some lands as “breeds” and not the others. That the bird stays put is hedged (“generally”).",
+  "Conservation: the article has no part on the bird’s standing and no sentence on a threat or on its numbers, and no sentence speaks of a status, so `status_read` is empty. The part has Wikidata’s status and one line on the places made by people among the bird’s habitats, the nearest the article comes to the matter; a note in the sources says that a threat and a trend were looked for and not found. One sentence has ants in a nest tree that would likely keep predators off: it names no threat to the bird as a whole.",
+  "The place of the nest (in the open, like a saddle; a utility wire) is a fun fact and is not said again under Nesting; the nest among ants is the other fun fact.",
+  "Food pictures: one, a beetle for the article’s word “insects”, a pair that a reader of pictures has already held as a stand-in. The build has no picture of nectar, the main food: it is said in the first line of Food.",
+  "The card of this bird is of the hummingbirds’ kind: its nest reads “none”, and the page shows that as the card’s, beside the article’s cup nest.",
+  "The status is of the Red List’s edition 2021.3, as Wikidata holds it; no sentence of the article states one.",
+  "The brackets after the two subspecies’ names (a name and a year each) are not explained in their sentence; the page leaves them out rather than say who described what, and when.",
+  "Wikipedia’s own words: the page may show 43. It shows eight figures as written (25 words), ten names in the map’s legend (13 words) and one word under a food picture: 39.",
+  "Round 601: a reader doubted “the rest of Brazil” for the months of nesting (the sentence has other parts of the country, which need not be all the rest): the line now says “other parts of Brazil”. A reader doubted the line under the map for pointing at “the second line below” (the small line on Uruguay stands between): the line now names the line it means by what it tells."
+ ],
+ "status_read": []
+}

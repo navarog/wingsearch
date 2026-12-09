@@ -1,0 +1,621 @@
+{
+ "bird": "Myioborus pictus",
+ "slug": "painted-whitestart",
+ "name": "Painted Whitestart",
+ "sources": {
+  "wikipedia": "Painted_redstart",
+  "wikidata": "Q251316"
+ },
+ "why": [
+  "Both sources dwell on the bird’s three colours, and the old book’s whole account of its look is a list of them. So the lead is the look: the grown bird, the 1903 book’s finer detail, worn plumage and the young. No figure of the book is set for this bird; the page opens with words.",
+  "The article is short (28 sentences). Size gets one ruler with the two sources’ lengths and the wingspan; habitat and food stand as one part, because food has one clause only; the singing female has a small part of her own. The map is the 1903 book’s for Mexico and Arizona, and a sentence of Wikipedia’s adds New Mexico and Texas."
+ ],
+ "parts": [
+  {
+   "part": "lead",
+   "title": "Black, red and white",
+   "tiles": [
+    {
+     "line": {
+      "id": "look1",
+      "say": "A grown bird is mostly glossy black. Its belly and lower breast are bright red, and it has large white patches on the wings, white outer feathers in the tail and a white crescent under each eye.",
+      "on": [
+       "wp:Description/p2/s2",
+       "wp:lead/p1/s3"
+      ]
+     },
+     "big": true
+    },
+    {
+     "line": {
+      "id": "look2",
+      "say": "A 1903 book calls the black lustrous and the red carmine-red. It finds white on the eyelids, the lining of the wings and nearly all of the outer tail feather; bill and feet are black.",
+      "on": [
+       "look"
+      ]
+     },
+     "more": {
+      "id": "look2b",
+      "say": "Wikipedia’s article has the bill and the legs blackish.",
+      "on": [
+       "wp:Description/p2/s3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "poor1",
+      "say": "In poor plumage, the 1903 book adds, the black is less lustrous, the red of the belly smaller and more brick-red, and the white of wings and tail more restricted.",
+      "on": [
+       "poor"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "young1",
+      "say": "A young bird has neither the red belly nor the glossy black of a grown one. It is brownish-grey all over, paler on the belly and under the tail, and its wing patches are tinged pale cream or buff.",
+      "on": [
+       "wp:Description/p3/s1",
+       "wp:Description/p3/s2"
+      ]
+     },
+     "more": {
+      "id": "young1b",
+      "say": "A 1903 book has the very young dull black, or only slightly lustrous, with white nearly as in the adult.",
+      "on": [
+       "young"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "size",
+   "tiles": [
+    {
+     "ruler": {
+      "rows": [
+       {
+        "label": "How long",
+        "stat": {
+         "id": "len",
+         "fig": "13–15",
+         "unit": "cm",
+         "as": "13–15 cm",
+         "on": [
+          "wp:Description/p1/s1"
+         ]
+        }
+       },
+       {
+        "label": "How long, in a 1903 book",
+        "stat": {
+         "id": "len-book",
+         "number": "len"
+        },
+        "other": true
+       },
+       {
+        "label": "Wings spread",
+        "stat": {
+         "id": "span",
+         "fig": "21",
+         "unit": "cm",
+         "as": "21 cm",
+         "on": [
+          "wp:Description/p1/s1"
+         ]
+        },
+        "kind": "span"
+       }
+      ]
+     }
+    },
+    {
+     "figs": [
+      {
+       "kicker": "How heavy",
+       "stat": {
+        "id": "weight",
+        "fig": "8.5–11.3",
+        "unit": "g",
+        "as": "8.5–11.3 g",
+        "on": [
+         "wp:Description/p1/s1"
+        ]
+       }
+      }
+     ]
+    },
+    {
+     "line": {
+      "id": "big1",
+      "say": "Of all the Myioborus species this one is the largest, and it is among the largest warblers too. Its length, tail included, reaches 150 mm.",
+      "on": [
+       "wp:Description/p1/s1",
+       "wp:lead/p1/s2"
+      ]
+     },
+     "more": {
+      "id": "big1b",
+      "say": "It has two subspecies, which look only slightly different.",
+      "on": [
+       "wp:Taxonomy/p2/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "sex1",
+      "say": "Male and female have the same plumage. On average the males are slightly larger.",
+      "on": [
+       "wp:lead/p1/s4",
+       "wp:Description/p2/s1"
+      ]
+     },
+     "more": {
+      "id": "sex1b",
+      "say": "A 1903 book finds the female not particularly different from the male, though rather less richly coloured.",
+      "on": [
+       "hen"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "habitat",
+   "title": "Habitat and food",
+   "tiles": [
+    {
+     "line": {
+      "id": "hab1",
+      "say": "It lives in mountainous places, in open oak woods and in canyons.",
+      "on": [
+       "wp:lead/p1/s1",
+       "wp:Distribution_and_habitat/p1/s1"
+      ]
+     }
+    },
+    {
+     "figs": [
+      {
+       "kicker": "How high up it is common, in Mexico and Central America",
+       "stat": {
+        "id": "high",
+        "fig": "1,500–2,500",
+        "unit": "m",
+        "as": "1,500–2,500 m",
+        "on": [
+         "wp:Distribution_and_habitat/p1/s1"
+        ]
+       }
+      }
+     ]
+    },
+    {
+     "line": {
+      "id": "food1",
+      "say": "It is thought to eat nothing but insects.",
+      "on": [
+       "wp:Distribution_and_habitat/p1/s1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "nesting",
+   "tiles": [
+    {
+     "figs": [
+      {
+       "kicker": "Eggs in a clutch",
+       "stat": {
+        "id": "clutch",
+        "fig": "3–4",
+        "unit": "eggs",
+        "as": "3 or 4 white to cream-colored eggs",
+        "on": [
+         "wp:Breeding/p1/s3"
+        ]
+       },
+       "also": {
+        "label": "A 1903 book says:",
+        "stat": {
+         "id": "clutch-book",
+         "word": "eggs",
+         "from": "3–4",
+         "to": "3–4"
+        }
+       }
+      },
+      {
+       "kicker": "Days the eggs are sat on",
+       "stat": {
+        "id": "incub",
+        "fig": "14",
+        "unit": "days",
+        "as": "about 14 days",
+        "on": [
+         "wp:Breeding/p1/s4"
+        ],
+        "q": "about"
+       }
+      }
+     ]
+    },
+    {
+     "line": {
+      "id": "eggs1",
+      "say": "The female lays eggs that are white to cream in colour, with fine speckles of brown and reddish.",
+      "on": [
+       "wp:Breeding/p1/s3"
+      ]
+     },
+     "more": {
+      "id": "eggs1b",
+      "say": "A 1903 book has the eggs pure white, speckled and wreathed with pale reddish-brown, from April to June. It gives their size as “0.65 × 0.50” and names no unit there.",
+      "on": [
+       "nest2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nest1",
+      "say": "The nest is on the ground, on a steep slope, hidden among tufts of grass, roots or rocks. It is large and shallow, built of bark strips, plant fibres, leaves and grass.",
+      "on": [
+       "wp:Breeding/p1/s1",
+       "wp:Breeding/p1/s2"
+      ]
+     },
+     "more": {
+      "id": "nest1b",
+      "say": "A 1903 book finds the nest usually under a projecting stone, or in a bank near water: large, flat and shallow, of bark, weed-fibre, grasses and a few hairs.",
+      "on": [
+       "nest1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nest2",
+      "say": "Most other details of its nesting are not known.",
+      "on": [
+       "wp:Breeding/p1/s4"
+      ]
+     }
+    },
+    {
+     "card": {
+      "id": "card-nest",
+      "card": "nest"
+     },
+     "label": "On the game card, the nest is:"
+    }
+   ]
+  },
+  {
+   "part": "behaviour",
+   "title": "Its song",
+   "tiles": [
+    {
+     "line": {
+      "id": "voice1",
+      "say": "The female can sing just as well as the male. That is unusual among birds, and most of all among warblers.",
+      "on": [
+       "wp:Voice/p1/s1",
+       "wp:lead/p1/s5"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "voice2",
+      "say": "When a pair is courting in spring, the two often sing together, and that is how they bond.",
+      "on": [
+       "wp:Voice/p1/s1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "range",
+   "map": {
+    "fills": [
+     {
+      "area": "MEX",
+      "kind": "lives",
+      "word": {
+       "id": "map1",
+       "word": "habitat1",
+       "from": "Mountains of Mexico",
+       "to": "Mountains of Mexico"
+      }
+     },
+     {
+      "area": "US-AZ",
+      "kind": "lives",
+      "word": {
+       "id": "map2",
+       "word": "habitat1",
+       "from": "common in summer in Santa Rita",
+       "to": "Huachuca Mts. of Arizona"
+      }
+     }
+    ],
+    "not_drawn": [
+     {
+      "word": {
+       "id": "nd1",
+       "word": "habitat1",
+       "from": "N. to Arizona, New Mexico",
+       "to": "N. to Arizona, New Mexico"
+      },
+      "why": "a limit (“N. to”): the book says how far north the range reaches"
+     },
+     {
+      "word": {
+       "id": "nd2",
+       "word": "habitat1",
+       "from": "doubtless also Texas",
+       "to": "doubtless also Texas"
+      },
+      "why": "the book supposes it (“doubtless”) and does not say the bird was found there"
+     }
+    ]
+   },
+   "which": {
+    "id": "which",
+    "say": "Mexico and Arizona are filled whole, though the book names only mountains in them. Its “N. to Arizona, New Mexico” is a limit and its “doubtless also Texas” a guess: neither is drawn for the book.",
+    "on": [
+     "habitat1"
+    ]
+   },
+   "map_wikipedia": [
+    {
+     "area": "US-NM",
+     "kind": "lives",
+     "rule": "part",
+     "word": {
+      "id": "mapw1",
+      "wpw": "wp:Distribution_and_habitat/p1/s1",
+      "from": "New Mexico"
+     }
+    },
+    {
+     "area": "US-TX",
+     "kind": "lives",
+     "rule": "part",
+     "word": {
+      "id": "mapw2",
+      "wpw": "wp:Distribution_and_habitat/p1/s1",
+      "from": "Texas"
+     }
+    }
+   ],
+   "map_note": {
+    "text": "Mexico and Arizona are filled from a book of 1903. New Mexico and Texas are filled whole for a sentence of Wikipedia’s that names only parts of them: the Mogollon Rim, the Madrean sky islands; in Texas, Big Bend National Park. Central America and Nicaragua, named in the lines below, are not drawn.",
+    "of": [
+     "map1",
+     "map2",
+     "mapw1",
+     "mapw2",
+     "rng1",
+     "rng2"
+    ]
+   },
+   "tiles": [
+    {
+     "line": {
+      "id": "rng1",
+      "say": "It is found across inland Central America, and in Mexico. Northward its range runs to the Mogollon Rim and the Madrean sky islands, in New Mexico and Arizona, and, in Texas, to Big Bend National Park.",
+      "on": [
+       "wp:lead/p1/s1",
+       "wp:Distribution_and_habitat/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "rng2",
+      "say": "Nicaragua is as far south as it may go, in summer and in winter.",
+      "on": [
+       "wp:Distribution_and_habitat/p1/s2"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "conservation",
+   "tiles": [
+    {
+     "status": {
+      "id": "status",
+      "wd": "P141"
+     }
+    },
+    {
+     "line": {
+      "id": "con1",
+      "say": "Wikipedia’s article calls it common in the oak woods and canyons where it lives.",
+      "on": [
+       "wp:Distribution_and_habitat/p1/s1"
+      ]
+     },
+     "more": {
+      "id": "con1b",
+      "say": "A 1903 book called it common in summer in three mountain ranges of Arizona: the Santa Rita, the Santa Catalina and the Huachuca Mountains.",
+      "on": [
+       "habitat1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "fun",
+   "facts": [
+    {
+     "head": {
+      "id": "ff1",
+      "say": "In 2010 one of these birds turned up at Auburn in California, east of Sacramento: farther north in that state than the bird had ever been recorded.",
+      "on": [
+       "wp:Distribution_and_habitat/p1/s3"
+      ]
+     },
+     "more": {
+      "id": "ff1b",
+      "say": "In 2013 another was seen in Berkeley, also in California.",
+      "on": [
+       "wp:Distribution_and_habitat/p1/s4"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff2",
+      "say": "A 1903 book supposed that the bird was in Texas too: “doubtless”, it wrote. Wikipedia’s article does take its range into Texas.",
+      "on": [
+       "habitat1",
+       "wp:Distribution_and_habitat/p1/s1"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff3",
+      "say": "The inside of a young bird’s mouth is a deep yellow-orange.",
+      "on": [
+       "wp:Description/p3/s3"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "names",
+   "tiles": [
+    {
+     "line": {
+      "id": "nam1",
+      "say": "In 1829 the naturalist William Swainson gave the species its first description. He put it in the genus Setophaga, where the American redstart is too, and there it stayed for nearly one and a half centuries.",
+      "on": [
+       "wp:Taxonomy/p1/s1"
+      ]
+     },
+     "more": {
+      "id": "nam1b",
+      "say": "One naturalist of those years set it among the Old World flycatchers instead, in the genus Muscicapa.",
+      "on": [
+       "wp:Taxonomy/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam2",
+      "say": "By the middle of the 1960s researchers advised moving it to Myioborus, the genus it is in today, because it is like the other whitestarts in various ways.",
+      "on": [
+       "wp:Taxonomy/p1/s2"
+      ]
+     },
+     "more": {
+      "id": "nam2b",
+      "say": "Within Myioborus it is sister to all the rest of the species.",
+      "on": [
+       "wp:Taxonomy/p1/s3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam3",
+      "say": "The American Ornithological Society took up a proposal in 2026 that changes what the Myioborus species are called as a group: Whitestart, and no longer Redstart.",
+      "on": [
+       "wp:Taxonomy/p3/s1"
+      ]
+     },
+     "more": {
+      "id": "nam3b",
+      "say": "Ken Kauffman, a bird expert, noted that birders had asked for this for years. In an Audubon Society magazine article of 2026 he explained why it made sense, given where the word “redstart” came from in Old English.",
+      "on": [
+       "wp:Taxonomy/p3/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam4",
+      "say": "A 1903 book calls it the Painted Redstart, and explains the Latin of its name: picta, painted.",
+      "on": [
+       "H:s"
+      ]
+     }
+    }
+   ]
+  }
+ ],
+ "status_read": [],
+ "candidates": [
+  {
+   "say": "The same change of group name reaches another bird, the slate-throated one, which is rare in the south-west of the United States.",
+   "on": [
+    "wp:Taxonomy/p3/s3"
+   ],
+   "why": "about another bird; the sentence also sets this bird’s own subspecies name in brackets after that one, which looks like a slip of the article"
+  },
+  {
+   "say": "Wikidata gives a “litter size” of 4.6.",
+   "on": [
+    "wd:P7725"
+   ],
+   "why": "no whole number: by its look a mean, which a page may not show as a count; the clutch on the page is the article’s and the book’s"
+  },
+  {
+   "say": "The 1903 book lists more white: a large patch on the wings made by two rows of coverts, edgings of secondaries and primaries, a shrinking space on the next two or three tail feathers, and the crissum.",
+   "on": [
+    "look"
+   ],
+   "why": "feather names a child of ten does not know; the lead keeps the white a reader can picture"
+  },
+  {
+   "say": "The 1903 book lists where the very young bird is white: a spot on the lower eyelid, the wing patch, edges of wing feathers, the tibiae and the outer tail feather.",
+   "on": [
+    "young"
+   ],
+   "why": "the same reason; the small line keeps the book’s main point"
+  }
+ ],
+ "not_found": [
+  {
+   "id": "nf-threat",
+   "what": "threats",
+   "none": "a threat to the bird, or whether its numbers rise or fall.",
+   "looked": "Wikipedia, “Painted redstart”, the revision of 2 December 2026: no sentence speaks of either. Wikidata, item Q251316, as it stood on 1 December 2026: the status alone. Coues, 1903, vol. 1, pp. 343–344: nothing on either."
+  }
+ ],
+ "doubts": [
+  "The length: the article gives 13–15 cm in its Description and, in its opening, a length that reaches 150 mm with the tail; the 1903 book gives 5.00–5.50 inches, shown by the generator as 12.7–14.0 cm. The article’s span and the book’s stand on one ruler, each named; the 150 mm is told in a line.",
+  "The wingspan: the article’s 21 cm stands alone; the card prints 22.",
+  "The clutch: the article has 3 or 4 and the 1903 book “3–4”; both are shown. Wikidata’s “litter size” of 4.6 is no whole number and is not shown.",
+  "The egg’s size: the book writes “0.65 × 0.50” and states no unit in that passage (its length of the bird is in inches). The page shows the book’s own figures and says that no unit is named; nothing is reckoned from them.",
+  "The young: the article’s juvenile is brownish-grey; the 1903 book’s “very young” is dull black or only slightly lustrous. Both are shown, each as its source’s.",
+  "The sexes: the article says the plumage is the same; the 1903 book finds the female rather less richly coloured. Both are shown.",
+  "Bill and legs: blackish in the article, “Bill and feet black” in the book. Both are shown.",
+  "The book’s name: its heading reads “S. pic'ta … Painted Redstart”, with the genus cut to one letter and a mark in the species word; both are the book’s own. The page’s line carries only “Painted Redstart” and “picta”, which the heading has in full, and does not say which genus the letter stands for: the heading does not spell it. The heading also names a “Fig. 202”; no figure is set for this bird, so the page has no picture.",
+  "The map, the book’s part: “Mountains of Mexico” fills Mexico and “common in summer in Santa Rita, Santa Catalina, and Huachuca Mts. of Arizona” fills Arizona, each whole and as “Lives”. The ruling of 7 Dec 2026 has a row for a land the book gives the bird as a visitor of a season (the season as the legend’s word); “common in summer” was not surely of that kind, and the legend has no word for a summer, so the rule of names is followed: “Lives”. “N. to Arizona, New Mexico” is a limit and “doubtless also Texas” a guess: neither is drawn for the book.",
+  "The map, Wikipedia’s part (S1): New Mexico and Texas are filled whole as “Lives”, clause “part”, for the one sentence that takes the range north to the Mogollon Rim and the sky islands in Arizona and its neighbour, and to a national park of Texas. The map’s set has none of those parts (note 5 of the rulings of 7 Dec 2026): the lands are filled whole and the line under the map names the parts. The park is small beside Texas; Texas is filled all the same, because it joins Mexico and New Mexico on the map and the book, too, expected the bird there.",
+  "The map, not drawn: Central America. Two sentences place the bird there, one of them only in its inland mountains; the map’s set has Central America only as a region that holds Mexico and reaches to Panama, and another sentence lets the bird go at most as far as Nicaragua, with “may”. A fill of the whole region would colour Costa Rica and Panama against that sentence, and a fill of some of its lands would be this page’s own reckoning. So no land of Central America is filled, and the line under the map says so (ruling B: a map that shows less than the page says stays, with its line). Nicaragua is named with a hedge and as an end that would stand apart; California is named for two single birds. Neither is filled.",
+  "The article’s lists, which this page does not cite, give each subspecies its range (down to northern Nicaragua); the page’s lines rest on sentences alone.",
+  "The status: Wikidata’s Least Concern, of the Red List’s edition 2021.3. No sentence of the article speaks of a status; nothing is added to the status tile.",
+  "Conservation is thin: the status, and one line on how common the bird is with the 1903 book’s word under it. A note in the sources says that nothing on threats or on rising or falling numbers was found.",
+  "The article’s sentence about Nicaragua names summer and winter together, an odd phrase; the page keeps both seasons and the “may”.",
+  "The sister taxon: the article’s term is kept as “sister to all the rest of the species”; the page cannot explain it from its sources.",
+  "Food has no picture: the only word is the article’s “insectivorous”, inside a hedge (“thought to be”); it is said in a line."
+ ]
+}

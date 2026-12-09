@@ -1,0 +1,79 @@
+{
+ "about": "answers of the second reading, one per part (item id, then the number of the part), each with the words that were given",
+ "entries": {
+  "s-1": {
+   "same": true,
+   "note": "First line in full capitals as the words have it; no author's name follows it. The second line is set in capitals and small capitals (WARBLING GRASS-PARRAKEET.), taken as type style; the large initials W, G, P agree with the words. A tick drawn by hand stands under the letters AC of MELOPSITTACUS; it is not print.",
+   "words": "Sp. 439. MELOPSITTACUS UNDULATUS. Warbling Grass-Parrakeet."
+  },
+  "range1-1": {
+   "same": true,
+   "words": "Canary Parrot of the Colonists of New South Wales."
+  },
+  "habitat1-1": {
+   "same": true,
+   "words": "Betcherrygah of the Natives of the Liverpool Plains."
+  },
+  "look1-1": {
+   "same": true,
+   "note": "'Psittacidæ' has the ligature in the print as in the words. 'preeminent' is printed without a hyphen and without a diaeresis. 'inhabit-/ing', 'ex-/treme' and 'op-/portunity' are divided at line ends.",
+   "words": "Among the numerous members of the Psittacidæ inhabiting Australia, this lovely little bird is preeminent both for beauty of plumage and elegance of form, which, together with its extreme cheerfulness of disposition and sprightliness of manner, render it an especial favourite with all who have had an opportunity of seeing it alive"
+  },
+  "habitat2-1": {
+   "same": true,
+   "note": "The hyphens of 'grass-seeds' and 'breeding-season' fall at line ends in this cut-out; the same compounds are printed with their hyphens within a line in cut-outs food2-1 and nest2-1, so the hyphens of the words are taken as the book's.",
+   "words": "In all probability it is generally dispersed over the central parts of Australia; in the whole of the southern portion it is migratory, appearing in large flocks in spring, when the grass-seeds are plentiful, and retiring again after the breeding-season is over to more northern latitudes."
+  },
+  "nest1-1": {
+   "same": true,
+   "note": "'Euca-/lypti' is divided at the line end.",
+   "words": "On arriving at Brezi, to the north of the Liverpool Plains, in the beginning of December, I found myself surrounded by numbers, breeding in all the hollow spouts of the large Eucalypti bordering the Mokai; and on crossing the plains between that river and the Peel, in the direction of the Turi Mountain, I saw them in flocks of thousands."
+  },
+  "habits1-1": {
+   "same": true,
+   "note": "'screech-/ing' is divided at the line end.",
+   "words": "Their flight is remarkably straight and rapid, and is generally accompanied by a screeching noise."
+  },
+  "habits2-1": {
+   "same": true,
+   "words": "During the heat of the day, when flocks of them are sitting motionless among the leaves of the gum-trees, they are with difficulty detected."
+  },
+  "nest2-1": {
+   "same": true,
+   "note": "'pro-/viding' is divided at the line end.",
+   "words": "The breeding-season is at its height in December, and by the end of the month the young are generally capable of providing for themselves."
+  },
+  "nest3-1": {
+   "same": true,
+   "words": "The eggs are three or four in number, pure white, nine lines long by seven lines in diameter, and are deposited in the holes and spouts of the gum-trees without any nests."
+  },
+  "habits3-1": {
+   "same": true,
+   "note": "'ap-/pearance' is divided at the line end.",
+   "words": "As cage-birds they are as interesting as can possibly be imagined; for, independently of their highly ornamental appearance, they are constantly coquetting, squabbling, and assuming every variety of graceful position."
+  },
+  "voice1-1": {
+   "same": true,
+   "words": "Their inward song, which cannot well be described, is unceasingly warbled forth from morn to eve, and is even continued throughout the night if they are placed in a room where an animated conversation is carried on; indeed I am unacquainted with any Australian species which has been brought to England, that has contributed so much to the pleasure of those who keep living birds."
+  },
+  "habits4-1": {
+   "same": true,
+   "note": "'intro-/duced' is divided at the line end.",
+   "words": "I believe I was one of the first who introduced living examples to this country"
+  },
+  "range3-1": {
+   "same": true,
+   "note": "The apostrophe of dealer's is curly in the print and in the words.",
+   "words": "Since that period nearly every ship coming direct from the southern parts of Australia has added to the numbers of this bird in England; and I have more than once seen two thousand at a time in a small room at a dealer’s in Wapping."
+  },
+  "food2-1": {
+   "same": true,
+   "note": "'con-/finement' is divided at the line end. 'canary seed' is two words without a hyphen in the print.",
+   "words": "In a state of nature they feed exclusively upon grass-seeds, with which their crops are always found crammed: in confinement they thrive equally well upon canary seed."
+  },
+  "look2-1": {
+   "same": true,
+   "words": "face and throat yellow, ornamented on each cheek with a patch of rich blue, below which are three circular drops or spots of bluish black"
+  }
+ }
+}

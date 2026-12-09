@@ -1,0 +1,756 @@
+{
+ "bird": "Protonotaria citrea",
+ "slug": "prothonotary-warbler",
+ "name": "Prothonotary Warbler",
+ "sources": {
+  "wikipedia": "Prothonotary_warbler",
+  "wikidata": "Q206535"
+ },
+ "why": [
+  "The bird is known for its yellow and for the name that yellow gave it, so the lead is the name and the 1903 book’s own account of the colours. The book has no figure of the bird; the lead ends with a ruler instead, which sets the article’s length and wingspan beside the book’s two measures.",
+  "The article is short (49 sentences). Nesting in holes, the dummy nests of the male and the hearing of 1948 are what it tells at most length, and they carry Nesting and the fun facts. The map is the book’s, with the winter lands added from one sentence."
+ ],
+ "parts": [
+  {
+   "part": "lead",
+   "title": "Named for yellow robes",
+   "tiles": [
+    {
+     "line": {
+      "id": "lead1",
+      "say": "This small songbird is named for its feathers: they look like the yellow robes that clerks of the Pope, called prothonotaries, once wore.",
+      "on": [
+       "wp:lead/p1/s1",
+       "wp:lead/p1/s2"
+      ]
+     },
+     "big": true
+    },
+    {
+     "line": {
+      "id": "lead2",
+      "say": "A 1903 book has the grown male and female golden-yellow, paler on the belly. The yellow turns olive on the back, then bluish-ashy on rump, wings and tail.",
+      "on": [
+       "size1"
+      ]
+     },
+     "more": {
+      "id": "lead2b",
+      "say": "In its finest feathers, the book says, the yellow of the head sometimes becomes orange-red.",
+      "on": [
+       "orange"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "lead3",
+      "say": "The 1903 book calls it a beautiful species, striking in form and colours, with sedate manners.",
+      "on": [
+       "nest1"
+      ]
+     }
+    },
+    {
+     "ruler": {
+      "rows": [
+       {
+        "label": "How long",
+        "stat": {
+         "id": "len",
+         "fig": "13",
+         "unit": "cm",
+         "as": "13 cm",
+         "on": [
+          "wp:Description/p1/s1"
+         ]
+        }
+       },
+       {
+        "label": "How long, in a 1903 book",
+        "stat": {
+         "id": "len-book",
+         "number": "len"
+        },
+        "other": true
+       },
+       {
+        "label": "Wings spread",
+        "stat": {
+         "id": "span",
+         "fig": "22",
+         "unit": "cm",
+         "as": "22 cm",
+         "on": [
+          "wp:Description/p1/s1"
+         ]
+        },
+        "kind": "span"
+       },
+       {
+        "label": "The 1903 book’s “extent”",
+        "stat": {
+         "id": "span-book",
+         "number": "ext"
+        },
+        "kind": "span"
+       }
+      ],
+      "note": "The book’s two figures are a little larger. “Extent” is the book’s own word, set here beside the spread wings."
+     }
+    }
+   ]
+  },
+  {
+   "part": "size",
+   "title": "Size and look",
+   "tiles": [
+    {
+     "ruler": {
+      "rows": [
+       {
+        "label": "How heavy, on average",
+        "stat": {
+         "id": "weight",
+         "fig": "14.3",
+         "unit": "g",
+         "as": "a mean 14.3 g",
+         "on": [
+          "wp:Description/p1/s1"
+         ]
+        }
+       },
+       {
+        "label": "An adult’s weight, on Wikidata",
+        "stat": {
+         "id": "weight-wd",
+         "wd": "P2067"
+        },
+        "other": true
+       }
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "look1",
+      "say": "Its back is olive and its wings and tail are blue-grey; underneath it is yellow. The bill is pointed and rather long, and the legs are black.",
+      "on": [
+       "wp:Description/p1/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "look2",
+      "say": "A grown male’s head is bright orange-yellow. Females and young birds are duller, with a yellow head.",
+      "on": [
+       "wp:Description/p1/s3",
+       "wp:Description/p1/s4"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "habitat",
+   "tiles": [
+    {
+     "line": {
+      "id": "hab1",
+      "say": "Its breeding places are mostly hardwood swamps.",
+      "on": [
+       "wp:Distribution_and_habitat/p1/s1"
+      ]
+     },
+     "more": {
+      "id": "hab1b",
+      "say": "It may also nest beside other water: a pond, a stream, a creek or a swimming pool.",
+      "on": [
+       "wp:Distribution_and_habitat/p1/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "hab2",
+      "say": "A 1903 book has it living in swamps and thickets.",
+      "on": [
+       "nest1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "hab3",
+      "say": "In winter it lives mainly in mangrove swamps.",
+      "on": [
+       "wp:Distribution_and_habitat/p3/s1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "food",
+   "tiles": [
+    {
+     "tiles": [
+      {
+       "icon": "delapouite/flying-beetle",
+       "word": {
+        "id": "eat1",
+        "wpw": "wp:Behavior_and_ecology/p2/s1",
+        "from": "insects"
+       }
+      }
+     ],
+     "tiles_note": "A flying beetle stands for “insects”."
+    },
+    {
+     "line": {
+      "id": "food1",
+      "say": "It feeds mainly on insects and snails, and hunts for them busily among low leaves.",
+      "on": [
+       "wp:Behavior_and_ecology/p2/s1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "nesting",
+   "tiles": [
+    {
+     "figs": [
+      {
+       "kicker": "Eggs in a clutch",
+       "stat": {
+        "id": "clutch",
+        "fig": "3–7",
+        "unit": "eggs",
+        "as": "3–7 eggs",
+        "on": [
+         "wp:Behavior_and_ecology/p1/s2"
+        ]
+       },
+       "also": {
+        "label": "A 1903 book says:",
+        "stat": {
+         "id": "clutch-book",
+         "word": "eggs",
+         "from": "usually 4–5",
+         "to": "varying 3–7"
+        }
+       }
+      }
+     ]
+    },
+    {
+     "line": {
+      "id": "nest1",
+      "say": "Among the eastern warblers it alone makes its nest in cavities, natural or artificial. Sometimes it uses an old hole of a downy woodpecker.",
+      "on": [
+       "wp:Behavior_and_ecology/p1/s1"
+      ]
+     },
+     "more": {
+      "id": "nest1b",
+      "say": "A 1903 book finds the nest in holes or other sheltered cavities of trees, stumps and logs, built of the most mixed materials.",
+      "on": [
+       "nest1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "eggs1",
+      "say": "The eggs, a 1903 book says, are creamy white, thickly speckled with brown and gray.",
+      "on": [
+       "nest1"
+      ]
+     }
+    },
+    {
+     "card": {
+      "id": "card-nest",
+      "card": "nest"
+     },
+     "label": "On the game card, the nest is:"
+    }
+   ]
+  },
+  {
+   "part": "behaviour",
+   "title": "Behaviour and voice",
+   "tiles": [
+    {
+     "line": {
+      "id": "beh1",
+      "say": "Spring is when people often see them in wetlands, fetching food or nest material for their mates.",
+      "on": [
+       "wp:lead/p3/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "voice1",
+      "say": "Its song is simple, loud and ringing: “sweet” five times over.",
+      "on": [
+       "wp:Behavior_and_ecology/p3/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "voice2",
+      "say": "Its call, a dry, loud “chip”, is like the hooded warbler’s. In flight it calls a loud “seeep”.",
+      "on": [
+       "wp:Behavior_and_ecology/p3/s2",
+       "wp:Behavior_and_ecology/p3/s3"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "range",
+   "map": {
+    "fills": [
+     {
+      "area": "su-USB",
+      "kind": "lives",
+      "word": {
+       "id": "map1",
+       "word": "range1",
+       "from": "Eastern U. S., southerly",
+       "to": "Eastern U. S., southerly"
+      }
+     }
+    ],
+    "not_drawn": [
+     {
+      "word": {
+       "id": "nd1",
+       "word": "range1",
+       "from": "N. to Virginia, southern Michigan, and S. E. Minnesota",
+       "to": "N. to Virginia, southern Michigan, and S. E. Minnesota"
+      },
+      "why": "a limit (“N. to”): the book says how far north the bird goes"
+     },
+     {
+      "word": {
+       "id": "nd2",
+       "word": "range1",
+       "from": "casually to Maine and Ontario",
+       "to": "casually to Maine and Ontario"
+      },
+      "why": "the book has the bird there only casually, and “to” names an end of its range"
+     },
+     {
+      "word": {
+       "id": "nd3",
+       "word": "range1",
+       "from": "W. to Kansas, Nebraska, Indian Territory, and Texas",
+       "to": "W. to Kansas, Nebraska, Indian Territory, and Texas"
+      },
+      "why": "a limit (“W. to”): the book says how far west the bird goes"
+     }
+    ]
+   },
+   "which": {
+    "id": "which",
+    "say": "For the book’s “Eastern U. S., southerly” (the east of the United States, chiefly towards the south) the whole main part of the United States is filled, the West too: more land than the book means. Its limits to the north and the west are not drawn.",
+    "on": [
+     "range1"
+    ]
+   },
+   "map_wikipedia": [
+    {
+     "area": "sub-caribbean",
+     "kind": "winters",
+     "rule": "named",
+     "word": {
+      "id": "mapw1",
+      "wpw": "wp:Distribution_and_habitat/p3/s1",
+      "from": "West Indies"
+     }
+    },
+    {
+     "area": [
+      "BLZ",
+      "GTM",
+      "SLV",
+      "HND",
+      "NIC",
+      "CRI",
+      "PAN"
+     ],
+     "kind": "winters",
+     "rule": "named",
+     "word": {
+      "id": "mapw2",
+      "wpw": "wp:Distribution_and_habitat/p3/s1",
+      "from": "Central America"
+     }
+    }
+   ],
+   "map_note": {
+    "text": "The main part of the United States is filled from a 1903 book, the West too, though a line below has the bird there only as a rare vagrant. The winter lands are marked for a sentence of Wikipedia’s. Ontario and South America are not filled: the lines below name only the extreme south-east of the one and the north of the other.",
+    "of": [
+     "map1",
+     "mapw1",
+     "mapw2",
+     "rng1",
+     "rng1b",
+     "rng2"
+    ]
+   },
+   "tiles": [
+    {
+     "line": {
+      "id": "rng1",
+      "say": "It breeds, mostly in hardwood swamps, in the eastern United States and in the extreme south-east of Ontario.",
+      "on": [
+       "wp:Distribution_and_habitat/p1/s1"
+      ]
+     },
+     "more": {
+      "id": "rng1b",
+      "say": "In the western United States it shows up in some parts as a rare vagrant, California most of all.",
+      "on": [
+       "wp:Distribution_and_habitat/p4/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "rng2",
+      "say": "It spends the winter in Central America, the West Indies and the north of South America.",
+      "on": [
+       "wp:Distribution_and_habitat/p3/s1"
+      ]
+     },
+     "more": {
+      "id": "rng2b",
+      "say": "During spring migration they stand out especially in Belize.",
+      "on": [
+       "wp:Distribution_and_habitat/p2/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "rng3",
+      "say": "A 1903 book follows it north to Virginia, southern Michigan and south-eastern Minnesota, and west to Kansas, Nebraska, Indian Territory and Texas.",
+      "on": [
+       "range1"
+      ]
+     },
+     "more": {
+      "id": "rng3b",
+      "say": "The book adds that it comes “casually” to Maine and Ontario, and that it “winters extra-limital”: beyond the limits, with no land named.",
+      "on": [
+       "range1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "conservation",
+   "tiles": [
+    {
+     "status": {
+      "id": "status",
+      "wd": "P141"
+     },
+     "also": {
+      "id": "status-wp",
+      "say": "Canada lists these warblers as endangered.",
+      "on": [
+       "wp:Conservation_status/p1/s3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "con1",
+      "say": "Its numbers are going down, because it is losing the places where it lives.",
+      "on": [
+       "wp:Conservation_status/p1/s1"
+      ]
+     },
+     "more": {
+      "id": "con2",
+      "say": "The brown-headed cowbird is a parasite of these warblers, and the house wren does better than they do in the contest for nest sites.",
+      "on": [
+       "wp:Conservation_status/p1/s2"
+      ]
+     }
+    },
+    {
+     "figs": [
+      {
+       "kicker": "Ontario’s breeding birds, 2008 estimate",
+       "stat": {
+        "id": "ont",
+        "fig": "30",
+        "unit": "birds",
+        "as": "approximately 30 individuals",
+        "on": [
+         "wp:Conservation_status/p1/s3"
+        ],
+        "q": "about"
+       }
+      },
+      {
+       "kicker": "Pairs in one South Carolina forest",
+       "stat": {
+        "id": "pairs",
+        "fig": "2,000",
+        "unit": "pairs",
+        "as": "more than 2,000 pairs",
+        "on": [
+         "wp:Conservation_status/p1/s4"
+        ],
+        "q": "over"
+       }
+      }
+     ]
+    },
+    {
+     "line": {
+      "id": "con3",
+      "say": "The species holds on in protected places. One is the Francis Beidler Forest in South Carolina, with the densest population known.",
+      "on": [
+       "wp:Conservation_status/p1/s4"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "fun",
+   "facts": [
+    {
+     "head": {
+      "id": "ff1",
+      "say": "A male often makes several nests in his territory and leaves them unfinished and unused. The real nest is the female’s work, and she lays the eggs.",
+      "on": [
+       "wp:Behavior_and_ecology/p1/s2"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff2",
+      "say": "They often move in quick jerks, and they even crawl along sticks or trees upside down.",
+      "on": [
+       "wp:lead/p3/s1"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff3",
+      "say": "In 1948 Alger Hiss denied, before the House’s committee on un-American activities, that he knew Whittaker Chambers. Chambers then testified that Hiss had once boasted to him of seeing this warbler beside the Potomac River.",
+      "on": [
+       "wp:The_Hiss-Chambers_Hearing/p1/s1",
+       "wp:The_Hiss-Chambers_Hearing/p2/s1",
+       "wp:The_Hiss-Chambers_Hearing/p2/s2",
+       "wp:The_Hiss-Chambers_Hearing/p3/s2",
+       "wp:The_Hiss-Chambers_Hearing/p3/s3"
+      ]
+     },
+     "more": {
+      "id": "ff3b",
+      "say": "Hiss then confirmed that he had spotted one on the Potomac. That convinced many on the committee that the two men knew each other.",
+      "on": [
+       "wp:The_Hiss-Chambers_Hearing/p3/s4"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "names",
+   "tiles": [
+    {
+     "line": {
+      "id": "nam1",
+      "say": "Buffon, a French scholar, described it in 1779 from a bird collected in Louisiana, and called it “Le figuier protonotaire” in French.",
+      "on": [
+       "wp:Taxonomy/p1/s1",
+       "wp:Taxonomy/p1/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam2",
+      "say": "Today this warbler is the only species of its genus, Protonotaria, which dates from 1858.",
+      "on": [
+       "wp:Taxonomy/p1/s5"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam3",
+      "say": "Protonotaria is from the Late Latin protonotarius: a prothonotary, a notary at the Byzantine court whose robes were golden-yellow. Citrea comes from the Latin citreus, the colour “citrine”.",
+      "on": [
+       "wp:Taxonomy/p2/s1",
+       "wp:Taxonomy/p2/s2"
+      ]
+     },
+     "more": {
+      "id": "nam3b",
+      "say": "A 1903 book explains citrea as “pertaining to the citron; i. e., yellow”.",
+      "on": [
+       "H:s"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam4",
+      "say": "An older name for it is “golden swamp warbler”.",
+      "on": [
+       "wp:Taxonomy/p2/s3"
+      ]
+     }
+    }
+   ]
+  }
+ ],
+ "status_read": [],
+ "candidates": [
+  {
+   "say": "The place it likes best for finding food is a dense, woody stream.",
+   "on": [
+    "wp:Behavior_and_ecology/p2/s1"
+   ],
+   "why": "the article’s words for the place are hard to picture; the food line tells where it hunts"
+  },
+  {
+   "say": "Where it stays while migrating is poorly known.",
+   "on": [
+    "wp:Distribution_and_habitat/p2/s1"
+   ],
+   "why": "a thing that is not known is no fact for a child; Habitat has three tiles"
+  },
+  {
+   "say": "Seen from below as it flies, the tail is short and wide, with a dark tip and a white base.",
+   "on": [
+    "wp:Description/p1/s5"
+   ],
+   "why": "left out to keep the page under its most; the look has two lines and the book’s colours stand in the lead"
+  },
+  {
+   "say": "A 1903 book calls the bill entirely black and very large, “at least 0.50 long”.",
+   "on": [
+    "size1"
+   ],
+   "why": "the book states no unit for the 0.50, so the measure is not shown; the article’s line on the bill stands"
+  },
+  {
+   "say": "A 1903 book measures the eggs as “0.68 × 0.54”.",
+   "on": [
+    "nest1"
+   ],
+   "why": "the book states no unit for the two numbers; they are not shown"
+  },
+  {
+   "say": "A 1903 book: most of the tail-feathers are largely white on their inner webs.",
+   "on": [
+    "size1"
+   ],
+   "why": "a detail of single feathers, hard for a child of ten"
+  },
+  {
+   "say": "Buffon gave no scientific name; Pieter Boddaert, a Dutch naturalist, coined Motacilla citrea in 1783.",
+   "on": [
+    "wp:Taxonomy/p1/s4"
+   ],
+   "why": "Its names has four tiles; the first describer and the genus are told"
+  },
+  {
+   "say": "Spencer Baird, an American naturalist, set up the genus in 1858.",
+   "on": [
+    "wp:Taxonomy/p1/s5"
+   ],
+   "why": "the line on the genus keeps the year and that the bird is its only species; one more name says little to a child"
+  },
+  {
+   "say": "Martinet engraved a plate of the bird, coloured by hand, to go with Buffon’s text.",
+   "on": [
+    "wp:Taxonomy/p1/s3"
+   ],
+   "why": "about the making of an old book, not about the bird"
+  },
+  {
+   "say": "Plate three of Audubon’s The Birds of America is a painting of this warbler.",
+   "on": [
+    "wp:Art_and_literature/p1/s1"
+   ],
+   "why": "a good fact, left out to keep the page under its most: three fun facts stand, and the part of the names is full"
+  },
+  {
+   "say": "A study of 2010 found Swainson’s warbler to be its sister species.",
+   "on": [
+    "wp:Taxonomy/p3/s1"
+   ],
+   "why": "needs “sister species” explained; not for a child of ten"
+  },
+  {
+   "say": "It has no subspecies.",
+   "on": [
+    "wp:Taxonomy/p1/s6"
+   ],
+   "why": "says little to a child"
+  },
+  {
+   "say": "Aldo Leopold’s A Sand County Almanac mentions it, and so does Kurt Vonnegut’s novel Jailbird.",
+   "on": [
+    "wp:Art_and_literature/p2/s2",
+    "wp:Art_and_literature/p2/s4"
+   ],
+   "why": "what the two writers say would have to be shown in their own words, which stand in the article as quotations; a page copies none"
+  },
+  {
+   "say": "Richard Nixon sat on the committee, and people credit the hearing with helping his rise in politics.",
+   "on": [
+    "wp:The_Hiss-Chambers_Hearing/p3/s1",
+    "wp:The_Hiss-Chambers_Hearing/p3/s5"
+   ],
+   "why": "about a man’s career, not about the bird; the fun fact keeps to the warbler’s part in the hearing"
+  }
+ ],
+ "not_found": [],
+ "doubts": [
+  "The length: Wikipedia has 13 cm, the 1903 book “Length about 5.50” (inches, 14.0 cm as the build converts it). Both stand on one ruler in the lead, each named for its source.",
+  "The wingspan: Wikipedia has 22 cm, the 1903 book “extent 9.25” (23.5 cm as converted); the card prints 23. The book’s row is named with the book’s own word, “extent”, and the note under the ruler says that it is set beside the spread wings: the book’s passage does not itself say what “extent” measures.",
+  "The weight: Wikipedia gives a mean of 14.3 g, Wikidata 14.9 g marked as an adult’s weight (its source is a paper on body sizes). Both are rows of one ruler. “Mean” is no hedge the generator knows; it stands in the row’s name as “on average”.",
+  "The clutch: Wikipedia has 3–7 eggs; the 1903 book “usually 4–5, but varying 3–7”. They agree on the span; both are shown.",
+  "The name: the opening of the article derives it from yellow robes of papal clerks, its part on taxonomy from a notary at the Byzantine court in golden-yellow robes. The page tells the first in the lead and the second under Its names, each from its own sentence, and does not choose.",
+  "Citrea: the article gives the Latin citreus as the colour “citrine”, the 1903 book’s heading as “pertaining to the citron; i. e., yellow”. Both are shown, each named. The stress mark in the heading (“cit'rea”) is the book’s own and is not shown.",
+  "Ontario: the article has the bird breeding in the extreme south-east of Ontario (about 30 birds as of 2008); the 1903 book knew it there only “casually”. Both lines stand; the map does not fill Ontario.",
+  "“Mostly” in the article’s sentence on where the bird breeds: a second reader took it as said of the hardwood swamps, not of the lands. The range line therefore keeps the swamps beside the word, though Habitat says the same.",
+  "Two measures of the book have no unit in its words and are not shown: the bill (“at least 0.50 long”) and the eggs (“0.68 × 0.54”).",
+  "“Winters extra-limital”: the book names no winter land. The page gives the words and says only “beyond the limits, with no land named”; which limits the book means (those of the land it covers) is not said in the passage.",
+  "“Indian Territory” is the 1903 book’s name of a land; the page keeps it and does not say what the land is called today, since no source in hand says so.",
+  "The book’s “olivaceous” is worded as “olive”, and “Adult ♂ ♀” as the grown male and female.",
+  "“Eastern warbler” is the article’s term and is kept (“among the eastern warblers”); the article does not say east of what.",
+  "The hearing of 1948: the committee’s full name would be a row of five words of the article, so the fun fact names it as the House’s committee on un-American activities. The year of Hiss’s denial is read from the sentence before it (3 August 1948) and its “two days later”.",
+  "The cowbird: the article says only that the warblers experience parasitism by it; the page says the cowbird is a parasite of these warblers and does not say how.",
+  "The status: Wikidata’s Least Concern is of the Red List’s edition 2021.3. The article states no Red List status; its sentence on Canada’s listing (endangered) is shown beside the status as a country’s own listing, and the 2008 estimate of the same sentence is a figure of the part.",
+  "The map, the book’s fill: “Eastern U. S., southerly” is drawn as the main part of the United States (the table’s row “Western U. S.” of the rulings of 7 Dec 2026, words of the same kind). The fill is “Lives”: the book does not say “breeds”, only that the bird winters elsewhere.",
+  "The map, the West: the fill of the United States for the book’s eastern words colours the West too, where the article has the bird only as a rare vagrant in some parts, most of all in California. A first form left the region “West” of the map’s set plain (“not here”) for that sentence. The second reader of round 601 doubted it: a rare vagrant does turn up there, so the sentence does not say that the bird is missing. The place was taken out and not argued for; the West stays filled, and the line under the map says so.",
+  "The map, the winter lands (S1): one sentence of the article names three: the West Indies, then Central America, then the north of South America. The set’s “Caribbean” is filled for “West Indies”. For “Central America” the seven lands from Belize and Guatemala to Panama are filled as one place; the set’s own area “Central America” holds Mexico too, which the sentence does not name, so it was not used. South America is not filled: the sentence names only its north, the set has no area for that part, and a continent filled whole would say far more (ruling 5 of 7 Dec 2026: a part that the set lacks may be left, with the line under the map saying which).",
+  "The map, Ontario: the article names only the extreme south-east of Ontario, a small part beside the province, and the book has the bird there only casually. Ontario is left unfilled (ruling 5 of 7 Dec 2026) and the line under the map says which part the sentence names.",
+  "The map, Belize: the article says the birds are prominent there on spring migration; the legend has no word for a passage. Belize is coloured as a winter land only because it is one of the seven lands of Central America.",
+  "Not used from Wikidata: the range map image (its only source is the Wikimedia project it was imported from, and a page reads nothing from a map of someone else’s)."
+ ]
+}

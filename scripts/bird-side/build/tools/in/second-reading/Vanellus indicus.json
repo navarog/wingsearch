@@ -1,0 +1,111 @@
+{
+ "about": "answers of the second reading, one per part (item id, then the number of the part), each with the words that were given",
+ "entries": {
+  "s-1": {
+   "same": true,
+   "words": "LOBIVANELLUS INDICUS. (THE RED-WATTLED LAPWING.)"
+  },
+  "range3-1": {
+   "same": true,
+   "words": "Distribution.—This Lapwing, though widely distributed throughout the low country, is somewhat partial in its choice of locality."
+  },
+  "size6-1": {
+   "same": true,
+   "words": "In India it is, writes Dr. Jerdon, one of the best-known birds in the country, extending from the extreme south up to Cashmir, to the west of which, in the Suliman hills, Mr. Ball met with it in the higher valleys up to an altitude of 3500 feet."
+  },
+  "range7-1": {
+   "same": true,
+   "words": "In the Persian Gulf Captain Butler procured it on the island of Henjam."
+  },
+  "range8-1": {
+   "same": true,
+   "words": "In the north-western corner of the peninsula, composed of Cutch, Kattiawar, and Guzerat, it is common, and in Sindh is everywhere abundant, though not so much so, according to Mr. Hume, as in the North-west Provinces."
+  },
+  "range10-1": {
+   "same": true,
+   "note": "The print divides 'perma-nent' at a line end; taken as the one word 'permanent'.",
+   "words": "In Furreedpore Mr. Cripps found it to be a permanent resident; but further east it becomes scarce, for in North-east Cachar it is only a straggler in March and April, and in Burmah it is replaced by the allied species above mentioned."
+  },
+  "habits1-1": {
+   "same": true,
+   "words": "Habits.—This is one of the most well-known Waders in Ceylon, taking there the place of the equally familiar Lapwing in the British Isles."
+  },
+  "voice3-1": {
+   "same": false,
+   "differences": [
+    {
+     "words_have": "to the inexperienced 6H",
+     "picture_has": "to the inexperienced [end of the last line of the page; then, alone on a line of its own at the right foot of the page] 6 H",
+     "class": "word"
+    }
+   ],
+   "note": "From 'When on the wing' to 'inexperienced' print and words agree in every letter and mark. The words then end with '6H'. In the print the sentence stops at 'inexperienced' at the end of the page's last line; the figure 6 and a small capital H stand below it, set apart at the right foot of the page with a space between them. This looks like the printer's sheet signature and not a word of the sentence (the sentence goes on with 'sportsman' in voice3-2). The two characters 6 and H are in the picture; what differs is that the words run them together as one word joined to the sentence.",
+   "words": "When on the wing or when approached while on the ground, particularly at night, it is constantly uttering its harsh and rather amusing notes; these consist of a shrill cry, followed by others resembling the words “ Pity to do it,” “ Did you do it?”—which are particularly annoying to the inexperienced 6H",
+   "then": "corrected: the passage now ends at “Did you do it?”, on the line before: “6 H” at the foot of the page is the printer’s sheet signature and no word of the sentence; read again after the correction: the same",
+   "read_again": {
+    "same": true,
+    "note": "Print reads the same, with curly double quotation marks; the words begin mid-line and the print runs on after the last closing mark with a dash (not compared). The space the words set after each opening mark is a matter of width only.",
+    "words": "When on the wing or when approached while on the ground, particularly at night, it is constantly uttering its harsh and rather amusing notes; these consist of a shrill cry, followed by others resembling the words “ Pity to do it,” “ Did you do it?”"
+   }
+  },
+  "voice3-2": {
+   "same": true,
+   "words": "sportsman, as they are always vociferously given out after having been fired at and missed!"
+  },
+  "voice4-1": {
+   "same": true,
+   "words": "At night it is a most watchful bird, and ever ready in the jungle to alarm slumbering nature around it with utterance of these cries."
+  },
+  "voice5-1": {
+   "same": true,
+   "note": "The print divides 'Trinco-malie' at a line end; taken as the one word 'Trincomalie'.",
+   "words": "Layard alludes to this habit of annoying the native tank-shooters, by whom, it may be remarked, the market at Trincomalie used to be supplied with venison; and in India the same notes have gained for it its popular name of “ Did you do it?”"
+  },
+  "food1-1": {
+   "same": true,
+   "note": "The ligature of 'larvæ' is in the print.",
+   "words": "Its food consists of worms, crickets, beetles, and aqueous insects; and it may not unfrequently be found in newly-burnt clearings in the low country jungles searching for larvæ &c. in the charred and blackened soil."
+  },
+  "food2-1": {
+   "same": true,
+   "words": "Col. Sykes records the finding of corn in its stomach."
+  },
+  "nest3-1": {
+   "same": true,
+   "note": "The acute accent of 'Hurullé' is in the print.",
+   "words": "Nidification.—This Lapwing breeds in the Western Province in May, June, and July, and in the latter month I have taken its nest at Hurullé tank, not far from Anaradhapura."
+  },
+  "habitat7-1": {
+   "same": true,
+   "words": "It chooses an elevated spot in a meadow, a bund in a paddy-field, or a dry place in a marsh or weedy tank, and scrapes out a hollow in the soil, which is sometimes lined with little rounded pellets of mud, which have the appearance of being made by the bird with its bill; amongst these are mixed some dried grass-stalks cut up into short pieces, and tiny twigs or fragments of leaves."
+  },
+  "nest4-1": {
+   "same": true,
+   "note": "The print divides 'gene-rally' at a line end; taken as the one word 'generally'.",
+   "words": "The interior of the nest is sometimes of the same colour as the eggs, which are generally three in number and of a stone-grey or olive colour, much stained or clouded with dusky bluish grey, and over this thickly covered with short streaks, blotches, spots, and markings of all shapes of blackish sepia, which are thickest round the large end."
+  },
+  "size7-1": {
+   "same": true,
+   "note": "All four figures agree; raised decimal points in the print. A short horizontal stroke lies across the word 'in' after 'series' (a blemish or a pen mark); the word still reads 'in'.",
+   "words": "A small series in my possession measure 1·62 to 1·71 inch in length, and 1·15 to 1·2 in breadth."
+  },
+  "nest5-1": {
+   "same": true,
+   "words": "When frightened from her eggs the parent bird stealthily leaves the nest and flies to a little distance, alighting and running to and fro; but when young are concealed in the grass the old birds are very noisy, flying round and round with loud cries."
+  },
+  "name5-1": {
+   "same": true,
+   "note": "No mark is to be seen over the A of 'Al-kati' in the print.",
+   "words": "Goa Sandpiper, Gmelin; Indian Lapwing, Plover, Pewit; “Pity to do it,” “Did you do it?” Sportsmen, from their cry. Titai, Titi, Tituri, Titiri, in different parts of India; Yennepa chitawa, Telugu (Jerdon); Verklikker, Dutch in Ceylon; Al-kati, Ceylonese Tamils, lit. “ Man pointer.”"
+  },
+  "name6-1": {
+   "same": true,
+   "words": "Kiralla, Kibulla, Sinhalese."
+  },
+  "size11-1": {
+   "same": true,
+   "note": "All fourteen figures agree; raised decimal points in the print.",
+   "words": "Adult male and female (Ceylon). Length 12·6 to 13·0 inches; wing 8·0 to 8·4; tail 3·9 to 4·3; tarsus 3·0 to 3·1; bare tibia 1·5; middle toe and claw 1·2 to 1·42; bill to gape 1·3 to 1·4; spur, in the breeding-season, 0·2."
+  }
+ }
+}

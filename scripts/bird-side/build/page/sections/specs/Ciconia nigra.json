@@ -1,0 +1,863 @@
+{
+ "bird": "Ciconia nigra",
+ "slug": "black-stork",
+ "name": "Black Stork",
+ "sources": {
+  "wikipedia": "Black_stork",
+  "wikidata": "Q25398"
+ },
+ "why": [
+  "The lead is the bird’s shyness: an 1899 book sets it against the White Stork, which keeps company with people, and Wikipedia’s article calls it wary. The book’s own picture stands beside the lead, with the book’s note on the bird it was taken from.",
+  "The book names many lands, so the map and its legend take a large share of the page’s statements and words, and the other parts are kept short for it. Numbers are drawn where a source gives two of a kind: the bird’s length against its wings, and the two routes to its winter lands."
+ ],
+ "hero": {
+  "figure": "saunders1899-leaf629",
+  "alt": "An old black-and-white engraving of a tall bird standing on long thin legs among bushes and grasses, seen from the side. It has a long, straight, pointed bill, a dark head, neck, back and wings, and a white belly.",
+  "credit": "From Saunders, 1899, p. 389, in the upper part of the page. No maker’s name was read on the picture."
+ },
+ "parts": [
+  {
+   "part": "lead",
+   "title": "The shy stork",
+   "tiles": [
+    {
+     "line": {
+      "id": "lead1",
+      "say": "The White Stork lives in the company of people. Not so the Black Stork, an 1899 book says: it breeds in the most secluded spots, generally in marshy woods, and builds its nest in high trees.",
+      "on": [
+       "nest2"
+      ]
+     },
+     "big": true
+    },
+    {
+     "line": {
+      "id": "lead2",
+      "say": "It is wary and shy, and it keeps away from people.",
+      "on": [
+       "wp:lead/p2/s1",
+       "wp:Behaviour/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "lead3",
+      "say": "The book says its illustration was taken from a bird that lived for about thirty years in the gardens of the Zoological Society, in the Regent’s Park.",
+      "on": [
+       "habits2"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "size",
+   "title": "Size and look",
+   "tiles": [
+    {
+     "figs": [
+      {
+       "kicker": "How long",
+       "stat": {
+        "id": "len",
+        "fig": "95–100",
+        "unit": "cm",
+        "as": "between 95 and 100 cm",
+        "on": [
+         "wp:Description/p1/s1"
+        ],
+        "others": [
+         {
+          "id": "len-book",
+          "number": "number1"
+         }
+        ]
+       }
+      },
+      {
+       "kicker": "Wings spread",
+       "stat": {
+        "id": "span",
+        "fig": "145–155",
+        "unit": "cm",
+        "as": "145-to-155 cm",
+        "on": [
+         "wp:Description/p1/s1"
+        ]
+       }
+      },
+      {
+       "kicker": "How heavy",
+       "stat": {
+        "id": "weight",
+        "fig": "3",
+        "unit": "kg",
+        "as": "around 3 kg",
+        "on": [
+         "wp:Description/p1/s1"
+        ],
+        "q": "about"
+       }
+      }
+     ]
+    },
+    {
+     "ruler": {
+      "rows": [
+       {
+        "of": "len",
+        "label": "Its length"
+       },
+       {
+        "of": "span",
+        "label": "Its wings, spread",
+        "kind": "span"
+       },
+       {
+        "label": "The wing, in an 1899 book",
+        "other": true,
+        "stat": {
+         "id": "wing-book",
+         "number": "number2"
+        }
+       }
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "look1",
+      "say": "An 1899 book describes the grown bird: head, neck, upper breast and mantle glossy black, shot with blue, purple, copper and green; white below the breast; bill, legs and feet coral-red.",
+      "on": [
+       "size2"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "food",
+   "tiles": [
+    {
+     "tiles": [
+      {
+       "icon": "lorc/frog",
+       "word": {
+        "id": "eat1",
+        "word": "food1",
+        "from": "frogs",
+        "to": "frogs"
+       }
+      },
+      {
+       "icon": "lorc/snake",
+       "word": {
+        "id": "eat2",
+        "word": "food1",
+        "from": "reptiles",
+        "to": "reptiles"
+       }
+      },
+      {
+       "icon": "delapouite/rat",
+       "word": {
+        "id": "eat3",
+        "word": "food1",
+        "from": "small mammals",
+        "to": "small mammals"
+       }
+      }
+     ],
+     "tiles_note": "A snake stands for “reptiles”, a rat for “small mammals”. The three words are an 1899 book’s."
+    },
+    {
+     "line": {
+      "id": "food1",
+      "say": "Its food is largely fish, an 1899 book says; frogs, reptiles, small mammals and water insects are eaten as well.",
+      "on": [
+       "food1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "food2",
+      "say": "It looks for food mostly in fresh water, wading slowly and with patience through the shallows, often alone.",
+      "on": [
+       "wp:Feeding/p2/s1",
+       "wp:Feeding/p2/s2"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "nesting",
+   "tiles": [
+    {
+     "figs": [
+      {
+       "kicker": "Eggs in a clutch",
+       "stat": {
+        "id": "clutch",
+        "wpw": "wp:Breeding/p4/s1",
+        "from": "two to five, or rarely even six"
+       },
+       "also": {
+        "label": "An 1899 book says:",
+        "stat": {
+         "id": "clutch-book",
+         "word": "nest3",
+         "from": "4–5 eggs",
+         "to": "4–5 eggs"
+        }
+       }
+      },
+      {
+       "kicker": "Days the eggs are sat on",
+       "stat": {
+        "id": "incub",
+        "fig": "32–38",
+        "unit": "days",
+        "as": "32 to 38 days",
+        "on": [
+         "wp:Breeding/p4/s5"
+        ]
+       }
+      },
+      {
+       "kicker": "Days the young take to fledge",
+       "stat": {
+        "id": "fledge",
+        "fig": "60–71",
+        "unit": "days",
+        "as": "60 to 71 days",
+        "on": [
+         "wp:Breeding/p4/s7"
+        ]
+       }
+      }
+     ]
+    },
+    {
+     "line": {
+      "id": "nest1",
+      "say": "An 1899 book tells of a nest in Jutland: a large, heavy mass of sticks, lined with tufts of green moss, about thirty-five feet from the ground in a good-sized beech.",
+      "on": [
+       "size1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "eggs1",
+      "say": "The eggs, the book says, are coarse in texture and dull greyish-white, about 2·6 by 2 inches.",
+      "on": [
+       "nest3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "care1",
+      "say": "While the female sits, the male stands by her, the book says, and the birds show little fear of intruders.",
+      "on": [
+       "habits1"
+      ]
+     }
+    },
+    {
+     "card": {
+      "id": "card-nest",
+      "card": "nest"
+     },
+     "label": "On the game card, the nest is:"
+    }
+   ]
+  },
+  {
+   "part": "behaviour",
+   "title": "Its voice",
+   "tiles": [
+    {
+     "line": {
+      "id": "voice1",
+      "say": "An 1899 book says the young utter a peculiar guttural note, while the grown birds merely make a clattering noise with their bills.",
+      "on": [
+       "voice1"
+      ]
+     },
+     "more": {
+      "id": "voice1b",
+      "say": "Wikipedia’s article says grown birds seldom clatter their bills together when they meet at the nest.",
+      "on": [
+       "wp:Behaviour/p2/s4"
+      ]
+     }
+    },
+    {
+     "wp": {
+      "id": "call",
+      "wpq": "wp:Behaviour/p2/s1",
+      "from": "its main call",
+      "to": "a loud inhalation"
+     },
+     "lead_in": "Its main call, in Wikipedia’s words"
+    }
+   ]
+  },
+  {
+   "part": "range",
+   "map": {
+    "fills": [
+     {
+      "area": [
+       "SWE",
+       "su-DNK",
+       "DEU",
+       "POL",
+       "su-RUE",
+       "su-ESX"
+      ],
+      "kind": "breeds",
+      "word": {
+       "id": "map1",
+       "word": "habitat1",
+       "from": "it breeds sparingly in the forests of the south of Sweden",
+       "to": "Turkey and Spain"
+      }
+     },
+     {
+      "area": "sub-northern-africa",
+      "kind": "lives",
+      "word": {
+       "id": "map2",
+       "word": "range3",
+       "from": "It is found throughout Northern Africa",
+       "to": "It is found throughout Northern Africa"
+      }
+     },
+     {
+      "area": [
+       "IRN",
+       "su-RUA"
+      ],
+      "kind": "lives",
+      "word": {
+       "id": "map3",
+       "word": "nest1",
+       "from": "can be traced",
+       "to": "and Mongolia"
+      },
+      "why": {
+       "id": "map3w",
+       "say": "the book traces the bird through “Siberia up to 55° N. lat.”; and a ruling of the map’s owner (7 Dec 2026): for a book’s “Siberia” Russia in Asia is filled, whole",
+       "on": [
+        "nest1"
+       ]
+      }
+     },
+     {
+      "area": "CHN",
+      "kind": "breeds",
+      "word": {
+       "id": "map4",
+       "word": "nest1",
+       "from": "China, where it nests",
+       "to": "near Pekin"
+      }
+     },
+     {
+      "area": "IND",
+      "kind": "winters",
+      "word": {
+       "id": "map5",
+       "word": "nest1",
+       "from": "flocks winter in India",
+       "to": "flocks winter in India"
+      }
+     }
+    ],
+    "not_drawn": [
+     {
+      "word": {
+       "id": "nd1",
+       "word": "range1",
+       "from": "a far rarer visitor to England",
+       "to": "Scotland or Ireland"
+      },
+      "why": "the book has it in England only as a rare visitor, not as a bird that lives or breeds there, and it has no sure record from Scotland or Ireland"
+     },
+     {
+      "word": {
+       "id": "nd2",
+       "word": "habitat1",
+       "from": "only a straggler to Norway",
+       "to": "only a straggler to Norway"
+      },
+      "why": "the book calls it only a straggler there"
+     },
+     {
+      "word": {
+       "id": "nd3",
+       "word": "range2",
+       "from": "In the rest of Europe",
+       "to": "visit Madeira"
+      },
+      "why": "a migrant passes through, and the legend has no word for that; “the rest of Europe” is no one area of the map’s set; and the visit to Madeira is hearsay (“is even said”)"
+     },
+     {
+      "word": {
+       "id": "nd4",
+       "word": "nest1",
+       "from": "Eastward it breeds in Palestine",
+       "to": "Eastward it breeds in Palestine"
+      },
+      "why": "an old name of a region: no one area of today’s map is the Palestine of an 1899 book, and the map’s owner has ruled (7 Dec 2026) that the word is not drawn"
+     },
+     {
+      "word": {
+       "id": "nd5",
+       "word": "range3",
+       "from": "from Morocco to Egypt",
+       "to": "down to Cape Colony"
+      },
+      "why": "ends of the range, told with “from … to” and “down to”; the filled Northern Africa holds Morocco and Egypt"
+     },
+     {
+      "word": {
+       "id": "nd6",
+       "word": "habitat1",
+       "from": "the Danubian Provinces, Turkey",
+       "to": "the Danubian Provinces, Turkey"
+      },
+      "why": "no area of the map’s set is named the Danubian Provinces, and the Turkey of 1899, named here among lands of Europe, is not plainly the land the map calls Turkey today"
+     }
+    ]
+   },
+   "which": {
+    "id": "which",
+    "say": "Sweden, Germany, Russia in Europe, Russia in Asia, China and India are filled whole, though the book speaks of less than the whole of each. Denmark and Spain are drawn as their main parts. Turkestan and the Danubian Provinces have no area on the map.",
+    "on": [
+     "habitat1",
+     "nest1"
+    ]
+   },
+   "map_wikipedia": [
+    {
+     "area": "su-PRX",
+     "kind": "breeds",
+     "rule": "named",
+     "word": {
+      "id": "mapw1",
+      "wpw": "wp:lead/p1/s4",
+      "from": "Portugal"
+     }
+    },
+    {
+     "area": "MNG",
+     "kind": "breeds",
+     "rule": "part",
+     "word": {
+      "id": "mapw2",
+      "wpw": "wp:Distribution_and_habitat/p4/s10",
+      "from": "Mongolia"
+     }
+    }
+   ],
+   "map_note": {
+    "text": "The fills are from a book of 1899, but for Portugal (its main part) and Mongolia, added for sentences of Wikipedia’s; the article has the bird breed in Mongolia’s north. The book’s “Turkey” is left out: the Turkey of 1899 is not plainly today’s. Sweden and Denmark stay filled, though the last line below says the bird no longer breeds there. Nothing is filled for the winter south of the Sahara or for the cut-off population of Southern Africa, both named below.",
+    "of": [
+     "map1",
+     "mapw1",
+     "mapw2",
+     "nd6",
+     "rng2",
+     "rng3"
+    ]
+   },
+   "tiles": [
+    {
+     "line": {
+      "id": "rng1",
+      "say": "It breeds in scattered places across Europe, above all in Spain and Portugal and in the centre and east. Across Siberia it is found patchily, as far as the Pacific Ocean.",
+      "on": [
+       "wp:lead/p1/s4",
+       "wp:Distribution_and_habitat/p4/s9"
+      ]
+     },
+     "more": {
+      "id": "rng2",
+      "say": "Most storks of Europe fly to tropical Africa, south of the Sahara, for the winter: birds from western Germany and farther west by way of the Iberian Peninsula, the rest by way of Turkey and the Levant. Asia’s storks winter on the Indian subcontinent. A cut-off population in Southern Africa does not migrate.",
+      "on": [
+       "wp:Distribution_and_habitat/p2/s1",
+       "wp:lead/p1/s5",
+       "wp:lead/p1/s7"
+      ]
+     }
+    },
+    {
+     "ruler": {
+      "rows": [
+       {
+        "label": "The trip, western route",
+        "stat": {
+         "id": "west",
+         "fig": "5,667",
+         "unit": "km",
+         "as": "around 5,667 km",
+         "on": [
+          "wp:Migration/p1/s5"
+         ],
+         "q": "about"
+        }
+       },
+       {
+        "label": "The trip, eastern route, about",
+        "other": true,
+        "stat": {
+         "id": "east",
+         "fig": "7,000",
+         "unit": "km",
+         "as": "7,000 km",
+         "on": [
+          "wp:Migration/p1/s5"
+         ]
+        }
+       }
+      ],
+      "note": "Storks followed by satellite took 37 days on average by the western route and 80 by the eastern."
+     }
+    },
+    {
+     "line": {
+      "id": "rng3",
+      "say": "It no longer breeds on the north-western edge of its range. Sweden and Denmark, for example, once had a few breeding birds; after the 1950s none has been verified.",
+      "on": [
+       "wp:Status_and_conservation/p1/s4"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "conservation",
+   "tiles": [
+    {
+     "status": {
+      "id": "status",
+      "wd": "P141"
+     },
+     "also": {
+      "id": "status-wp",
+      "say": "on the Red List it has been rated Least Concern since 1998. The IUCN’s Green Status of Species has classed it as Moderately Depleted since October 2021.",
+      "on": [
+       "wp:Status_and_conservation/p1/s1",
+       "wp:Status_and_conservation/p3/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "con1",
+      "say": "It is widespread, yet nowhere is it abundant, and how the population as a whole is doing is unclear.",
+      "on": [
+       "wp:Status_and_conservation/p1/s3"
+      ]
+     },
+     "more": {
+      "id": "con1b",
+      "say": "Its numbers appear to be rising on the Iberian Peninsula and falling in China, in India and in parts of western Europe.",
+      "on": [
+       "wp:lead/p3/s2"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "fun",
+   "facts": [
+    {
+     "head": {
+      "id": "ff1",
+      "say": "Hold the shell of a Black Stork’s egg up to the light, an 1899 book says, and the skin lining it shows green. In a White Stork’s egg it shows yellowish.",
+      "on": [
+       "nest3"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff2",
+      "say": "It has been watched hunting with its wings held so that they shade the water.",
+      "on": [
+       "wp:Feeding/p2/s3"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff3",
+      "say": "One Black Stork’s nest, the 1899 book says, was on an old nest of the White-tailed Eagle.",
+      "on": [
+       "size1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "names",
+   "tiles": [
+    {
+     "line": {
+      "id": "nam1",
+      "say": "Francis Willughby, an English naturalist of the 17th century, wrote about the bird after seeing one in Frankfurt. The name he gave it was Ciconia nigra: in Latin, “stork” and “black”.",
+      "on": [
+       "wp:Taxonomy_and_etymology/p1/s1",
+       "wp:Taxonomy_and_etymology/p1/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam2",
+      "say": "Carl Linnaeus described it in 1758 as Ardea nigra. Two years later Mathurin Jacques Brisson, a zoologist from France, moved it to a new genus, Ciconia.",
+      "on": [
+       "wp:Taxonomy_and_etymology/p1/s3",
+       "wp:Taxonomy_and_etymology/p1/s4"
+      ]
+     }
+    }
+   ]
+  }
+ ],
+ "candidates": [
+  {
+   "say": "It prefers country with more woods than the white stork does. It breeds where big marshy wetlands are broken up by woods, and it also lives in hills and mountains that have enough creeks; usually it is found at rivers, ponds, estuaries, lake edges and other wetlands of fresh water.",
+   "on": [
+    "wp:Distribution_and_habitat/p3/s1",
+    "wp:Distribution_and_habitat/p3/s2"
+   ],
+   "why": "Habitat was written, read true in round 601, and then left out for length: the lead already has the marshy woods from the book, and Food has the fresh water"
+  },
+  {
+   "say": "The sexes are alike in plumage, the 1899 book says; a young bird’s upper feathers are dull metallic-brown with dirty-white edges, and its bill and legs are olive-green, later orange-red.",
+   "on": [
+    "size4"
+   ],
+   "why": "the page ran long, for the map takes a large share of it; the grown bird’s look is shown"
+  },
+  {
+   "say": "In May 1814 a bird with a slight shot-wound was caught on West Sedgemoor in Somersetshire; it lived more than twelve months in the possession of Montagu, and the 1899 book has it in the British Museum.",
+   "on": [
+    "range4"
+   ],
+   "why": "a good story, but a long one; three shorter fun facts stand"
+  },
+  {
+   "say": "An 1899 book calls it a far rarer visitor to England than its congener, with no authentic record from Scotland or Ireland. The article has six records from Scotland, all between 1946 and 1983.",
+   "on": [
+    "range1",
+    "wp:Distribution_and_habitat/p4/s5"
+   ],
+   "why": "a matter of single stray birds in one country; the packet does not say which bird the “congener” is; the book’s words are listed under “About this map”"
+  },
+  {
+   "say": "The 1899 book has the sitting begin in the latter half of April; as a rule, it says, the bird reaches its northern breeding places rather earlier than its congener and leaves later in autumn.",
+   "on": [
+    "nest4"
+   ],
+   "why": "the packet does not say which bird the “congener” is, and the article’s late April for the laying says no more"
+  },
+  {
+   "say": "In Spain, Bulgaria and Turkey, the 1899 book says, clefts and ledges of cliffs are also used.",
+   "on": [
+    "nest5"
+   ],
+   "why": "the page ran long; the nest in a tree, which the lead tells of, is the usual one"
+  },
+  {
+   "say": "Kinds of fish it eats: sticklebacks, burbots, perches, eels, roaches and pikes among them.",
+   "on": [
+    "wp:Feeding/p1/s1"
+   ],
+   "why": "the book’s line already puts fish first; a list of kinds is not worth a child’s while"
+  },
+  {
+   "say": "Crabs, birds, snails and earthworms may be eaten too, and insects such as water beetles.",
+   "on": [
+    "wp:Feeding/p1/s2"
+   ],
+   "why": "the book’s line and the three pictures tell the food; the page ran long"
+  },
+  {
+   "say": "It also walks after deer, farm animals and other big mammals, presumably so as to eat the small creatures they flush out.",
+   "on": [
+    "wp:Feeding/p2/s5"
+   ],
+   "why": "a good fun fact; three stand, two of them the book’s"
+  },
+  {
+   "say": "Black storks greet one another with an up-down display, the head bobbed quickly up and down and the white feathers on show; done more forcefully it is a threat.",
+   "on": [
+    "wp:Behaviour/p3/s1",
+    "wp:Behaviour/p3/s2",
+    "wp:Behaviour/p3/s3"
+   ],
+   "why": "the page ran long; hard to picture from words alone"
+  },
+  {
+   "say": "Flocks on migration or in winter can reach 100 birds; otherwise it goes alone or as a pair.",
+   "on": [
+    "wp:Behaviour/p1/s2"
+   ],
+   "why": "the page ran long; the lead says it is shy"
+  },
+  {
+   "say": "It hisses as a warning or a threat, and a displaying male gives a long run of wheezy squeals.",
+   "on": [
+    "wp:Behaviour/p2/s2",
+    "wp:Behaviour/p2/s3"
+   ],
+   "why": "the main call stands in Wikipedia’s own words; one block is enough"
+  },
+  {
+   "say": "The nest of sticks and twigs sits 4 to 25 m up; an old one can measure 1 to 2 m across, and nests usually stand a kilometre or more apart.",
+   "on": [
+    "wp:Breeding/p2/s4",
+    "wp:Breeding/p3/s3",
+    "wp:Breeding/p3/s2"
+   ],
+   "why": "the book’s nest in Jutland stands on the face (the book first); Nesting has its four tiles"
+  },
+  {
+   "say": "An egg can be 64 to 70 mm long and 50 to 53 mm wide.",
+   "on": [
+    "wp:Breeding/p4/s2"
+   ],
+   "why": "the book’s measure in inches stands in a line and agrees; two measures of one egg would crowd the part"
+  },
+  {
+   "say": "Male and female share the sitting, and both feed the young.",
+   "on": [
+    "wp:Breeding/p4/s5",
+    "wp:Breeding/p5/s2"
+   ],
+   "why": "the book’s line on the pair at the nest stands; told in the doubts, since the book speaks only of the female sitting"
+  },
+  {
+   "say": "When food is short a parent has now and then been seen to kill one chick, generally the weakest.",
+   "on": [
+    "wp:Breeding/p5/s3"
+   ],
+   "why": "a hard fact for a child’s page, and the article says it has been seen only rarely"
+  },
+  {
+   "say": "Ring finds in Europe suggest that almost a fifth of the chicks live to breed and about one in twenty lives past 20 years; in captivity the oldest reached 36 years.",
+   "on": [
+    "wp:Breeding/p6/s1",
+    "wp:Breeding/p6/s2"
+   ],
+   "why": "a ruler of three shares was weighed; the page ran long"
+  },
+  {
+   "say": "An estimate of 2006 gave Spain and Portugal 405 to 483 pairs.",
+   "on": [
+    "wp:Distribution_and_habitat/p4/s2"
+   ],
+   "why": "the line on the trend says that numbers appear to rise there"
+  },
+  {
+   "say": "It can stand 102 cm tall, and the long shaggy feathers of its breast form a ruff.",
+   "on": [
+    "wp:Description/p1/s2",
+    "wp:Description/p1/s5"
+   ],
+   "why": "the size part has its figures and the book’s description; the page ran long"
+  },
+  {
+   "say": "It soars on thermals, which form only over land, so it crosses the Mediterranean where the sea is narrowest.",
+   "on": [
+    "wp:Migration/p1/s3",
+    "wp:Migration/p1/s4"
+   ],
+   "why": "the range part has its three tiles; the two routes are told and drawn"
+  },
+  {
+   "say": "After it had gone from Belgium it came back to breed there, in Luxembourg and in Burgundy by the year 2000.",
+   "on": [
+    "wp:Distribution_and_habitat/p4/s1"
+   ],
+   "why": "the page ran long; the line on the trend says that it rises in some places"
+  },
+  {
+   "say": "In southern Africa it may take over the nest of another bird, a hamerkop’s for one.",
+   "on": [
+    "wp:Breeding/p3/s4"
+   ],
+   "why": "the book’s nest on an eagle’s old nest is the fun fact"
+  },
+  {
+   "say": "South Korea made the bird a natural monument in 1968.",
+   "on": [
+    "wp:lead/p3/s5"
+   ],
+   "why": "about a law of one country; the conservation part is short"
+  },
+  {
+   "say": "The word “stork” goes back to Old English.",
+   "on": [
+    "wp:Taxonomy_and_etymology/p1/s5"
+   ],
+   "why": "true of every stork, not of this one"
+  }
+ ],
+ "not_found": [],
+ "doubts": [
+  "Length: Wikipedia’s 95 to 100 cm stands on the face; the 1899 book’s 38 inches (96.5 cm) lies inside it and is behind the “i”. The book’s “wing 21 in.” (53.3 cm) is the wing’s own measure, not the spread; it stands on the ruler under the book’s own word “wing”.",
+  "Wingspan: Wikipedia’s span stands alone. Wikidata’s 1.5 metre (from a paper on flight speeds) lies inside it and is not shown; the card prints 155.",
+  "Clutch: the article’s words (two to five, rarely six) and the book’s “4–5 eggs” are both shown. Wikidata’s “litter size” of 3.5 is no whole number and is not shown.",
+  "Voice: the 1899 book says the grown birds merely clatter their bills; the article gives the bird several calls and says that clattering at the nest is rare. Both are on the page, each named.",
+  "At the nest: the book has the male stand by the sitting female; the article has both sexes share the sitting. Only the book’s line is on the face (the two do not contradict each other outright); the article’s is among the candidates.",
+  "Shy, and yet “little fear of intruders”: both are the 1899 book’s own (secluded breeding places; little fear shown at the nest). The page tells both and does not explain them.",
+  "The eggs’ size is told in the book’s own inches (“about 2·6 by 2 in.”), in a line; the book’s measure there is no number of the proved data.",
+  "The map, Europe (map question 1): the book’s “Denmark” and “Spain” are drawn as their main parts, and Portugal, added for the article’s sentence on where it breeds in Europe, as its main part; the line under the legend and the line under the map say so.",
+  "The map, Russia (the table’s rows “Southern Russia” and “Siberia”): “Central and Southern Russia” is drawn as Russia in Europe, and “Siberia up to 55° N. lat.” as Russia in Asia, whole; the second fill names the ruling as its ground. The article puts the northern limit in Siberia higher than the book does; the page does not tell either limit.",
+  "The map, “breeds sparingly” (the table’s row on a land a book calls rare): Sweden, Denmark, Germany and the rest are filled as “Breeds” though the book says “sparingly”. The article says the bird has not been verified breeding in Sweden or Denmark after the 1950s: the map keeps the book’s fill, and the line under the map and the last line of the part say so.",
+  "The map, Germany and Poland: the book’s words are of 1899. Brunswick, Hanover, Pomerania and East Prussia are named as parts of Germany, and today’s Germany is filled; today’s Poland is filled for the book’s “Poland”. Where the lands of 1899 lay is not told by a source in hand, and the page does not say it.",
+  "The map, Turkey: a fill of Turkey as “Breeds” for the book’s “Turkey” was drawn by the rule of names and doubted by the second reader in round 601 (the Turkey of an 1899 list of lands of Europe is most likely the Ottoman lands in Europe, not plainly today’s Turkey). The fill was taken out; the word stands under “About this map” with the Danubian Provinces, and the line under the map says so.",
+  "The map, Mongolia: the book’s fill of Mongolia as “Lives” (“can be traced—through … and Mongolia”) stood in one fill with Persia and Siberia, whose ground named the ruling on Siberia. The second reader of round 601 said that the book’s words carry Mongolia but doubted the line, since its ground spoke of another land. By the batch’s rule the book’s fill of Mongolia was taken out and not argued for. Mongolia is drawn instead for a sentence of the article, which has the bird breed in the north of the land (clause “part”, filled whole, as “Breeds”); the line under the map says so. The book’s words for it still stand in the legend, in the quotation that fills Iran and Russia in Asia.",
+  "The map, Palestine (the table’s row): “Eastward it breeds in Palestine” is not drawn; it is listed under “About this map” with the ruling.",
+  "The map, England: “a far rarer visitor to England than its congener” is not drawn. The row “a land the book calls rare is filled” was weighed; I was not sure these words are of that kind (a visitor, with no season; the passage after it tells of one bird caught in 1814; the article calls the bird a rare vagrant in the British Isles), so the words are drawn as the rule of names has a straggler: not filled. For a decision.",
+  "The map, “In the rest of Europe it occurs as a migrant”: not drawn. The row “Throughout Europe …” was weighed; these words are of a remainder, which leaves out lands the book itself denies the bird (Norway, Scotland, Ireland), and of a migrant passing through, for which the legend has no word. A fill of the continent would paint those lands. For a decision.",
+  "The map, Madeira: “is even said to visit Madeira” is hearsay of a visit without a season; not drawn.",
+  "The map, Persia and Turkestan: Iran (the book’s Persia) is filled as “Lives” for “can be traced … through”; the article has breeding recorded in Iran. Turkestan has no area in the map’s set.",
+  "The map, China and India: the People’s Republic of China is filled whole as “Breeds” for nests in the mountains near Pekin, and India whole as “Winters” though the book has the flocks only as far south as the Deccan. The article says that birds of the east spend the winter mostly in the south of China; the map shows China as “Breeds” only.",
+  "The map, Africa: the set’s Northern Africa (Morocco, Algeria, Tunisia, Libya, Egypt, Sudan and Western Sahara) is filled as “Lives” for “It is found throughout Northern Africa”. “From Morocco to Egypt, Nubia and Abyssinia” and “down to Cape Colony” are read as ends and not drawn. The article’s winter lands south of the Sahara are not drawn: one sentence names ten of them, seven only for a part or a river basin, and the page keeps the fills from sentences to Portugal. The article’s Southern Africa is named for a cut-off population and is not filled.",
+  "The status: Wikidata’s Least Concern is of the Red List’s edition 2021.3. The article gives 1998 as the year since when, and a second rating of the IUCN (the Green Status of Species, since October 2021); both stand beside the status as the article’s. The article also says the bird’s real state is uncertain, which a line tells.",
+  "The picture: the figure’s file was opened once to write its description. No lettering was read on the cut; the book’s passage on the bird that sat for the illustration is told in the lead, beside the picture, as the book’s.",
+  "Food pictures: “frogs” under the frog picture is a new pair and not yet read by a reader of pictures. Fish, the main food, has no picture in the build and is said in a line.",
+  "Length: 54 statements and about 1,100 words on the face, above the guide’s aim; the map’s legend, with the book’s long passage on the breeding lands, and the two lines under it take about 290 of them. Habitat was left out as a part for length (its two lines are among the candidates, with the other cuts); what the book says of the breeding places stands in the lead."
+ ],
+ "status_read": [
+  {
+   "on": "wp:lead/p3/s1",
+   "why": "the same status as Wikidata’s, with no year; it adds that the bird’s real state is uncertain, which the line con1 tells"
+  },
+  {
+   "on": "wp:lead/p3/s4",
+   "why": "names two agreements that protect the bird, one of them on the trade in endangered kinds; no Red List status and no year"
+  },
+  {
+   "on": "wp:Status_and_conservation/p1/s4",
+   "why": "tells where the bird has died out as a breeding bird; no Red List status; told in the line rng3"
+  },
+  {
+   "on": "wp:Status_and_conservation/p1/s9",
+   "why": "names two agreements that protect the bird, one of them on the trade in endangered kinds; no Red List status and no year"
+  }
+ ]
+}

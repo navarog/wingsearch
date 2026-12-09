@@ -1,0 +1,50 @@
+{
+ "schema": "bird-side/1",
+ "scientific": "Corvus macrorhynchos",
+ "common": "Large-Billed Crow",
+ "card": {
+  "id": 405,
+  "common": "Large-Billed Crow",
+  "set": "asia",
+  "points": 6.0,
+  "wingspan_cm": 115,
+  "egg_limit": 2.0,
+  "nest": "platform",
+  "habitats": [
+   "forest",
+   "grassland",
+   "wetland"
+  ],
+  "food": {
+   "seed": 1,
+   "wild": 1
+  },
+  "food_or": false,
+  "food_alt": false,
+  "continents": [
+   "Asia"
+  ],
+  "fact_line": "These gregarious crows will take advantage of almost any food source, living or dead.",
+  "power": "Cache 1 [wild] from your supply on any bird. If you do, you may tuck 1 [card] from your hand behind this bird.",
+  "color": "brown",
+  "predator": false,
+  "from": "the site’s repository (github.com/navarog/wingsearch), src/assets/data/master.json at commit a9ccdc7 of its master branch (4 Dec 2026, 18:32 UTC)"
+ },
+ "names": [],
+ "headings": [],
+ "items": [],
+ "book": "none",
+ "look": {
+  "file": "look/Corvus macrorhynchos.json",
+  "result": "a line set as a heading carries the name: read the leaf",
+  "volumes_searched": 42,
+  "volumes_not_searched": 0,
+  "headings_found": 3,
+  "lines_to_read": 12,
+  "read_by_a_person": "Read on the text layer, 7 Dec 2026, every leaf the look names. None holds an account of this bird. “Green-billed Jungle-Crow, Europeans in Ceylon” (Legge 1880, vol. 1, leaf 349) is a local name in the account of the Ceylonese Coucal, a cuckoo. “Fig. 2, Large Billed Crow. Corvus macrorhynchus.” (Gray’s Illustrations of Indian Zoology, vol. 2, leaf 8) is a line of the list of plates. The headings of the genus are other crows’ (McGregor 1909, leaves 747 and 748), lines of older names of other birds (Gould’s Birds of Asia) or entries of the British Museum’s Catalogue of Birds, vol. 3, a catalogue. The bird is written without a book."
+ },
+ "page": {},
+ "left_out": [],
+ "dropped": [],
+ "uses": []
+}

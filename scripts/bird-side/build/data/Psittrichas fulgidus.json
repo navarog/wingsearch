@@ -1,0 +1,48 @@
+{
+ "schema": "bird-side/1",
+ "scientific": "Psittrichas fulgidus",
+ "common": "Pesquet's Parrot",
+ "card": {
+  "id": 322,
+  "common": "Pesquet's Parrot",
+  "set": "oceania",
+  "points": 3.0,
+  "wingspan_cm": 74,
+  "egg_limit": 2.0,
+  "nest": "cavity",
+  "habitats": [
+   "forest"
+  ],
+  "food": {
+   "fruit": 1,
+   "nectar": 1
+  },
+  "food_or": false,
+  "food_alt": false,
+  "continents": [
+   "Oceania"
+  ],
+  "fact_line": "This bird went viral on the internet as the “Dracula parrot.”",
+  "power": "If the player to your right has a [nectar] in their personal supply, gain 1 [nectar] from the general supply.",
+  "color": "brown",
+  "predator": false,
+  "from": "the site’s repository (github.com/navarog/wingsearch), src/assets/data/master.json at commit a9ccdc7 of its master branch (4 Dec 2026, 18:32 UTC)"
+ },
+ "names": [],
+ "headings": [],
+ "items": [],
+ "book": "none",
+ "look": {
+  "file": "look/Psittrichas fulgidus.json",
+  "result": "a line set as a heading carries the name: read the leaf",
+  "volumes_searched": 34,
+  "volumes_not_searched": 0,
+  "headings_found": 3,
+  "lines_to_read": 3,
+  "read_by_a_person": "Read on the text layer, 7 Dec 2026, every leaf the look names. No heading is this bird’s. In Buller’s Birds of New Zealand, vol. 1 (1888), leaves 294 and 381, the words “Parrots” and “Parrot” stand in the running text of accounts of New Zealand’s own parrots and head nothing. “8. Dicaeum fulgidum” in the British Museum’s Catalogue of Birds, vol. 10, leaf 40, is a flowerpecker. No held book has an account of this bird: it is written without a book."
+ },
+ "page": {},
+ "left_out": [],
+ "dropped": [],
+ "uses": []
+}

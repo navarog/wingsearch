@@ -1,0 +1,545 @@
+{
+ "schema": "bird-side/1",
+ "scientific": "Myioborus pictus",
+ "common": "Painted Whitestart",
+ "card": {
+  "id": 184,
+  "common": "Painted Whitestart",
+  "set": "core",
+  "points": 1.0,
+  "wingspan_cm": 22,
+  "egg_limit": 3.0,
+  "nest": "ground",
+  "habitats": [
+   "forest"
+  ],
+  "food": {
+   "invertebrate": 1
+  },
+  "food_or": false,
+  "food_alt": false,
+  "continents": [
+   "North America",
+   "Central America"
+  ],
+  "fact_line": "When they forage, whitestarts will flick their wings or tails to flush insects.",
+  "power": "Gain 1 [invertebrate] from the supply.",
+  "color": "brown",
+  "predator": false,
+  "from": "the site’s repository (github.com/navarog/wingsearch), src/assets/data/master.json at commit a9ccdc7 of its master branch (4 Dec 2026, 18:32 UTC)"
+ },
+ "names": [],
+ "headings": [
+  {
+   "id": "s",
+   "volume": "coues1903-1",
+   "leaf": 399,
+   "page": "343",
+   "lines": [
+    [
+     399,
+     14
+    ],
+    [
+     399,
+     16
+    ]
+   ],
+   "parts": [
+    {
+     "leaf": 399,
+     "page": "343",
+     "text_layer": "S. pic'ta. (Lat. pi eta, painted. Fig. 202.) Painted Eedstart.",
+     "text": "S. pic'ta. (Lat. picta, painted. Fig. 202.) Painted Redstart.",
+     "differences": [
+      {
+       "text_layer": "pi eta",
+       "scan": "picta"
+      },
+      {
+       "text_layer": "Eedstart",
+       "scan": "Redstart"
+      }
+     ]
+    }
+   ],
+   "level": "species",
+   "speaks_of": "S. picta, “Painted Redstart”: the card's bird under its older name; the book counts it in the genus Setophaga",
+   "scan": "https://archive.org/details/keytonorthameric01coue/page/n396/mode/1up",
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 2 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  }
+ ],
+ "items": [
+  {
+   "id": "look",
+   "kind": "quotation",
+   "volume": "coues1903-1",
+   "leaf": 399,
+   "page": "343",
+   "lines": [
+    [
+     399,
+     16
+    ],
+    [
+     399,
+     29
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 399,
+     "page": "343",
+     "text_layer": "Adult <J 9: Lustrous black; middle of breast and belly carminered; eyelids, a large patch on wings formed by greater and middle coverts, broad edging of inner secondaries, edging of inner webs of primaries toward base, lining of wings, nearly all the outer tail-feather, and a diminish- . ing space on next two or three, together with crissum, white. Bill and feet black.",
+     "text": "Adult ♂ ♀: Lustrous black; middle of breast and belly carmine-red; eyelids, a large patch on wings formed by greater and middle coverts, broad edging of inner secondaries, edging of inner webs of primaries toward base, lining of wings, nearly all the outer tail-feather, and a diminishing space on next two or three, together with crissum, white. Bill and feet black.",
+     "differences": [
+      {
+       "text_layer": "Adult <J 9:",
+       "scan": "Adult ♂ ♀:"
+      },
+      {
+       "text_layer": "carminered",
+       "scan": "carmine-red"
+      },
+      {
+       "text_layer": "diminish- . ing",
+       "scan": "diminishing"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric01coue/page/n396/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric01coue/page/n396/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 3 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "len",
+   "kind": "number",
+   "volume": "coues1903-1",
+   "leaf": 399,
+   "page": "343",
+   "lines": [
+    [
+     399,
+     30
+    ],
+    [
+     399,
+     30
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 399,
+     "page": "343",
+     "text_layer": "Length 5.00-5.50",
+     "text": "Length 5.00–5.50",
+     "differences": [
+      {
+       "text_layer": "5.00-5.50",
+       "scan": "5.00–5.50"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric01coue/page/n396/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric01coue/page/n396/mode/1up"
+   ],
+   "label": "Length",
+   "value": "5.00–5.50",
+   "unit": "inches",
+   "conversion": {
+    "unit": "cm",
+    "factor": 2.54,
+    "decimals": 1,
+    "value": "12.7–14.0",
+    "how": "1 inch = 2.54 cm"
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "hen",
+   "kind": "quotation",
+   "volume": "coues1903-1",
+   "leaf": 399,
+   "page": "343",
+   "lines": [
+    [
+     399,
+     32
+    ],
+    [
+     399,
+     35
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 399,
+     "page": "343",
+     "text_layer": "9 not particularly difl\"erent from ^, though rather less richly colored.",
+     "text": "♀ not particularly different from ♂, though rather less richly colored.",
+     "differences": [
+      {
+       "text_layer": "9 not particularly difl\"erent from ^,",
+       "scan": "♀ not particularly different from ♂,"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric01coue/page/n396/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric01coue/page/n396/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "poor",
+   "kind": "quotation",
+   "volume": "coues1903-1",
+   "leaf": 399,
+   "page": "343",
+   "lines": [
+    [
+     399,
+     35
+    ],
+    [
+     399,
+     40
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 399,
+     "page": "343",
+     "text_layer": "In poor plumages, the black is not so lustrous; red of belly less extensive and of a more bricky-red tone; white of wings and tail more restricted.",
+     "text": "In poor plumages, the black is not so lustrous; red of belly less extensive and of a more bricky-red tone; white of wings and tail more restricted.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric01coue/page/n396/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric01coue/page/n396/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "young",
+   "kind": "quotation",
+   "volume": "coues1903-1",
+   "leaf": 399,
+   "page": "343",
+   "lines": [
+    [
+     399,
+     40
+    ],
+    [
+     399,
+     50
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 399,
+     "page": "343",
+     "text_layer": "Very young: Dull black, or only slightly lustrous; white nearly as in the adult; spot on lower eyelid, patch on wing, outer edge of first primary only, outer edges of secondaries, inside of wings, axillars. crissum, tibiae, outer tail-feather except at base, and a diminishing space on the 2d and .'M, white.",
+     "text": "Very young: Dull black, or only slightly lustrous; white nearly as in the adult; spot on lower eyelid, patch on wing, outer edge of first primary only, outer edges of secondaries, inside of wings, axillars, crissum, tibiæ, outer tail-feather except at base, and a diminishing space on the 2d and 3d, white.",
+     "differences": [
+      {
+       "text_layer": "axillars. crissum, tibiae,",
+       "scan": "axillars, crissum, tibiæ,"
+      },
+      {
+       "text_layer": "2d and .'M,",
+       "scan": "2d and 3d,"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric01coue/page/n396/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric01coue/page/n396/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 2 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "habitat1",
+   "kind": "quotation",
+   "volume": "coues1903-1",
+   "leaf": 399,
+   "page": "343",
+   "lines": [
+    [
+     399,
+     50
+    ],
+    [
+     400,
+     4
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 399,
+     "page": "343",
+     "text_layer": "Mountains of Mexico, N. to Arizona, New Mexico, and doubtless also Texas; common in summer in Santa Rita, Santa Catalina, and",
+     "text": "Mountains of Mexico, N. to Arizona, New Mexico, and doubtless also Texas; common in summer in Santa Rita, Santa Catalina, and",
+     "differences": []
+    },
+    {
+     "leaf": 400,
+     "page": "344",
+     "text_layer": "Huachuca Mts. of Arizona.",
+     "text": "Huachuca Mts. of Arizona.",
+     "differences": [],
+     "joins": "runs on; the text layer has other lines between"
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric01coue/page/n396/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric01coue/page/n396/mode/1up",
+    "https://archive.org/details/keytonorthameric01coue/page/n397/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "nest1",
+   "kind": "quotation",
+   "volume": "coues1903-1",
+   "leaf": 400,
+   "page": "344",
+   "lines": [
+    [
+     400,
+     4
+    ],
+    [
+     400,
+     5
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 400,
+     "page": "344",
+     "text_layer": "Nest on ground, usually under a projecting stone, or in a bank near water; large, flat, shallow, of bark, weed-fibre, grasses, and a few hairs.",
+     "text": "Nest on ground, usually under a projecting stone, or in a bank near water; large, flat, shallow, of bark, weed-fibre, grasses, and a few hairs.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric01coue/page/n397/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric01coue/page/n397/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "nest2",
+   "kind": "quotation",
+   "volume": "coues1903-1",
+   "leaf": 400,
+   "page": "344",
+   "lines": [
+    [
+     400,
+     5
+    ],
+    [
+     400,
+     7
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 400,
+     "page": "344",
+     "text_layer": "Eggs 3-4, 0.65 X 0.50, pure white, speckled and wreathed with pale reddish-brown; Apr.-June.",
+     "text": "Eggs 3–4, 0.65 × 0.50, pure white, speckled and wreathed with pale reddish-brown; Apr.–June.",
+     "differences": [
+      {
+       "text_layer": "0.65 X 0.50",
+       "scan": "0.65 × 0.50"
+      },
+      {
+       "text_layer": "Apr.-June",
+       "scan": "Apr.–June"
+      },
+      {
+       "text_layer": "3-4",
+       "scan": "3–4"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric01coue/page/n397/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric01coue/page/n397/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 3 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "eggs",
+   "kind": "quotation",
+   "volume": "coues1903-1",
+   "leaf": 400,
+   "page": "344",
+   "lines": [
+    [
+     400,
+     5
+    ],
+    [
+     400,
+     5
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 400,
+     "page": "344",
+     "text_layer": "Eggs 3-4",
+     "text": "Eggs 3–4",
+     "differences": [
+      {
+       "text_layer": "3-4",
+       "scan": "3–4"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric01coue/page/n397/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric01coue/page/n397/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": true
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  }
+ ],
+ "page": {
+  "new_layout": {
+   "all": {
+    "items": [
+     "look",
+     "len",
+     "hen",
+     "poor",
+     "young",
+     "habitat1",
+     "nest1",
+     "nest2",
+     "eggs"
+    ]
+   }
+  }
+ },
+ "left_out": [],
+ "dropped": [
+  {
+   "item": "size1",
+   "leaf": 399,
+   "parts": [
+    [
+     "Length 5.00-5.50; wing",
+     "richly colored."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept: the length is kept as a number and the female's sentence by itself"
+  }
+ ],
+ "uses": [
+  "look",
+  "len",
+  "hen",
+  "poor",
+  "young",
+  "habitat1",
+  "nest1",
+  "nest2",
+  "eggs"
+ ]
+}

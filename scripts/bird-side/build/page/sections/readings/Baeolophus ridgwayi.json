@@ -1,0 +1,732 @@
+{
+ "about": "A second reader’s verdict on every line, note, title and name of a page in sections. Each reading is held to the very words read: “key_sha256” is the SHA-256 of the line, then “ ⟵ ”, then the words it rests on joined by “ ¦ ” (sections.reading_key); the generator makes those words anew from the pinned sources and looks the hash up. “rests_on” names where those words stand. The grounds themselves are not kept (they may be sentences of Wikipedia’s); a reader’s note is kept with any row of five words or more of such a sentence cut short. Written by tools/sections_readings.py.",
+ "readings": [
+  {
+   "bird": "Baeolophus ridgwayi",
+   "fact": "lead1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Until 1996 this bird and the oak titmouse counted as one species, the plain titmouse.",
+   "key_sha256": "967a0f2fa303f8a777cd35a2a894a674747a3c2b6a495b65847840d7c5c7f9a1",
+   "note": "Rests on \"split the plain […]\", which means the two were counted as one species, the plain titmouse, until then.",
+   "rests_on": [
+    "wp:lead/p1/s2"
+   ]
+  },
+  {
+   "bird": "Baeolophus ridgwayi",
+   "fact": "lead2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "That year the American Ornithologists’ Union divided the species in two: the songs, the habitat each prefers and the genes all differ clearly.",
+   "key_sha256": "96fad517f797cb4fc04eaec657b0ff6af2d72bd515bdc0c164cb05e00c143183",
+   "note": "Matches \"The American Ornithologists […]\".",
+   "rests_on": [
+    "wp:lead/p1/s2"
+   ]
+  },
+  {
+   "bird": "Baeolophus ridgwayi",
+   "fact": "lead3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "To look at, the two are almost the same. Voice and range set them apart.",
+   "key_sha256": "cddcfc9bd6ca0d03e06bcfe333e83ad807d14c2bf36b0d38645a8c79a144cd1e",
+   "note": "Matches \"appear almost identical […]\".",
+   "rests_on": [
+    "wp:lead/p8/s1"
+   ]
+  },
+  {
+   "bird": "Baeolophus ridgwayi",
+   "fact": "lead3b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Of the two, the oak titmouse is browner on the back.",
+   "key_sha256": "0b2ab7769b49a75fee9480e1693e7f7e150702288aa5e3b81f77fd5ab50c135c",
+   "note": "Matches \"The oak titmouse […]\".",
+   "rests_on": [
+    "wp:lead/p8/s2"
+   ]
+  },
+  {
+   "bird": "Baeolophus ridgwayi",
+   "fact": "look1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A small grey bird of the tit family, the Paridae. It has a small tuft, or crest.",
+   "key_sha256": "fc1b0b15613a5c1752c60ae3e5576e540d77a46ac89f087f23edbd99a3b34e72",
+   "note": "Matches \"small, gray bird […]\" and \"in the tit […]\".",
+   "rests_on": [
+    "wp:lead/p2/s1",
+    "wp:lead/p1/s1"
+   ]
+  },
+  {
+   "bird": "Baeolophus ridgwayi",
+   "fact": "look1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Males and females look much the same.",
+   "key_sha256": "b0252337e8ec9a16620b8f8a0f3d7747aca0a8cae6ece23ba3f04d5b921768fe",
+   "note": "\"Male and female […]\" carries \"look much the same\".",
+   "rests_on": [
+    "wp:lead/p2/s2"
+   ]
+  },
+  {
+   "bird": "Baeolophus ridgwayi",
+   "fact": "look2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The tufted titmouse has black on its forehead, rusty flanks and a whiter belly.",
+   "key_sha256": "7869038cfcadba72c6c5410b0f55f553556d5414dc138251c380cbbb2eaa6f87",
+   "note": "Matches \"has whiter belly […]\".",
+   "rests_on": [
+    "wp:lead/p8/s5"
+   ]
+  },
+  {
+   "bird": "Baeolophus ridgwayi",
+   "fact": "look2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its range does not overlap the juniper titmouse’s.",
+   "key_sha256": "dd92c68ca674b374fa489c12844ac5b875533af8eae5cd470d4051ddd6194cbf",
+   "note": "Matches \"The tufted titmouse […]\".",
+   "rests_on": [
+    "wp:lead/p8/s5"
+   ]
+  },
+  {
+   "bird": "Baeolophus ridgwayi",
+   "fact": "hab1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It prefers open woods that are warm and dry: pinyon with juniper, juniper alone, and riverside woods in the desert.",
+   "key_sha256": "93c2fee1aa25679444ea222536eebd32810faf86f30ea7d145bebfa324e8f711",
+   "note": "Matches \"prefers open woodlands […]\"; riparian is rendered as riverside.",
+   "rests_on": [
+    "wp:lead/p3/s2"
+   ]
+  },
+  {
+   "bird": "Baeolophus ridgwayi",
+   "fact": "hab2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It will sleep in a cavity or in dense foliage.",
+   "key_sha256": "77d7055af27cb62033c933fdd8be5518107ac2769b67118b53ca1f64170eb808",
+   "note": "Matches \"will sleep in […]\"; the line leaves out birdhouses, which is allowed.",
+   "rests_on": [
+    "wp:lead/p4/s1"
+   ]
+  },
+  {
+   "bird": "Baeolophus ridgwayi",
+   "fact": "food1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Besides insects it eats spiders. Acorns, berries and some seeds are on its menu too.",
+   "key_sha256": "adaa4494c84a8285d9da4de37f1e0e4754ba61e35be09d0a3461e8620572ed95",
+   "note": "The grounds say \"eats insects and spiders\" and \"also eats berries […]\". The line keeps the hedge \"some\".",
+   "rests_on": [
+    "wp:lead/p5/s1",
+    "wp:lead/p5/s2"
+   ]
+  },
+  {
+   "bird": "Baeolophus ridgwayi",
+   "fact": "food1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Sometimes one is seen to catch an insect in mid-air.",
+   "key_sha256": "8ea94db28797fb5f45255c08ff72875de1448fdb3c1f096fe5e9dbdda6cd0f69",
+   "note": "The grounds say \"sometimes seen catching […]\", and the line keeps \"sometimes\".",
+   "rests_on": [
+    "wp:lead/p5/s1"
+   ]
+  },
+  {
+   "bird": "Baeolophus ridgwayi",
+   "fact": "food2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It looks for food on trunks, branches, twigs and leaves, and now and then on the ground.",
+   "key_sha256": "f4553a8a3a4afe18b6fd858354eb32d339144641b6c883d7400b72e3f74f3de1",
+   "note": "The grounds say \"forages on foliage […]\". \"Now and then\" keeps the hedge \"occasionally\", and \"leaves\" is a plain word for \"foliage\".",
+   "rests_on": [
+    "wp:lead/p5/s3"
+   ]
+  },
+  {
+   "bird": "Baeolophus ridgwayi",
+   "fact": "clutch",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Eggs in a clutch: 3–9 eggs",
+   "key_sha256": "9620b2b0d23cb4dba768a2afb647645923f7d0020d3fd6de6cf2c8cd247a585e",
+   "note": "The grounds say \"laying 3–9 […]\". The figure is the sentence's full span with its unit. Leaving out the usual range is an omission, not a fault.",
+   "rests_on": [
+    "wp:lead/p7/s2"
+   ]
+  },
+  {
+   "bird": "Baeolophus ridgwayi",
+   "fact": "incub",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Days on the eggs: 14–16 days",
+   "key_sha256": "262c128217a150b2b3277b3e785c9ac9f4c6fa480e3236dc11a2f4f251961d49",
+   "note": "The grounds say \"primary incubator, the […]\". The figure and what it measures match.",
+   "rests_on": [
+    "wp:lead/p7/s3"
+   ]
+  },
+  {
+   "bird": "Baeolophus ridgwayi",
+   "fact": "nestdays",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Days the young stay in the nest: 16–21 days",
+   "key_sha256": "d64e0849b1dbfc676eb90b32c84bd53ba956fed7933a5b363f61ea06687e9419",
+   "note": "The grounds say \"tended by both […]\". The figure and its name match.",
+   "rests_on": [
+    "wp:lead/p7/s4"
+   ]
+  },
+  {
+   "bird": "Baeolophus ridgwayi",
+   "fact": "nest1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It nests in a hole: one that a woodpecker made, a natural cavity or a nest box.",
+   "key_sha256": "4234085630dab1e5c906a4bea26dd8b4e8097b66a5da62b30ec7ae984fbed42c",
+   "note": "The grounds say \"builds its nest […]\", and the line names the same three sites.",
+   "rests_on": [
+    "wp:lead/p7/s1"
+   ]
+  },
+  {
+   "bird": "Baeolophus ridgwayi",
+   "fact": "nest1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The lining is of fur, feathers, hair, mud, moss and grass.",
+   "key_sha256": "09c0c3252eb41798e533dd7a3c902c6f9f5c2fcb97453b3e55d3711e68371f92",
+   "note": "The grounds say \"lining it with […]\". The line gives the same materials in reverse order.",
+   "rests_on": [
+    "wp:lead/p7/s1"
+   ]
+  },
+  {
+   "bird": "Baeolophus ridgwayi",
+   "fact": "eggs1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Breeding lasts from March into July and is busiest in April and May. Mostly it is the female that sits on the eggs.",
+   "key_sha256": "1bae73e986a7fa7a37edc0a06dc564394a80acf67190e36619c9cf98aee6eebb",
+   "note": "The grounds say \"breeds from March […]\" and \"The female is […]\". \"Mostly\" keeps the sense of \"primary\".",
+   "rests_on": [
+    "wp:lead/p7/s2",
+    "wp:lead/p7/s3"
+   ]
+  },
+  {
+   "bird": "Baeolophus ridgwayi",
+   "fact": "young1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Both parents care for the young in the nest, and go on doing so for three to four weeks more once the young have left it.",
+   "key_sha256": "7ee56b0b0e6c1656c4b1bee8d225ccdbcc604194e4f860c374d2b834e44a4218",
+   "note": "The grounds say \"tended by both […]\" and \"continue to tend […]\".",
+   "rests_on": [
+    "wp:lead/p7/s4",
+    "wp:lead/p7/s5"
+   ]
+  },
+  {
+   "bird": "Baeolophus ridgwayi",
+   "fact": "beh1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It goes about in pairs or in small groups, not in big flocks.",
+   "key_sha256": "1e8530f3d4834b751ae94d66a521f4e0012a205fae9738788d37b87d40ce7c02",
+   "note": "The grounds say \"It forms pairs […]\", and the line says the same.",
+   "rests_on": [
+    "wp:lead/p4/s3"
+   ]
+  },
+  {
+   "bird": "Baeolophus ridgwayi",
+   "fact": "beh1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "When the breeding season is over it may join flocks of mixed species to look for food.",
+   "key_sha256": "6c43fd9471a5f3a38ba24530bb03e4d3dda36cff6ec6aeb2b85de3232676b0fa",
+   "note": "The grounds say \"It may join […]\", and the line keeps the hedge \"may\".",
+   "rests_on": [
+    "wp:lead/p4/s4"
+   ]
+  },
+  {
+   "bird": "Baeolophus ridgwayi",
+   "fact": "song1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The song is a rolling run of notes that all keep one pitch.",
+   "key_sha256": "b618e691d1bfd97d0aadc6e2255638aad87e5d98a5d5595065ee3f48814c71cb",
+   "note": "\"a rolling series […]\" matches the line.",
+   "rests_on": [
+    "wp:lead/p6/s1"
+   ]
+  },
+  {
+   "bird": "Baeolophus ridgwayi",
+   "fact": "song1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An oak titmouse’s song is a repeated string of between three and seven syllables, and every syllable has a low note and a high one.",
+   "key_sha256": "5f400f5df3705666ba994460e5f1cb99cbf542c0a894a1c0589df9336890cfaf",
+   "note": "\"a repeated series […]\" is said of the oak titmouse […] line says it of the oak titmouse.",
+   "rests_on": [
+    "wp:lead/p8/s3"
+   ]
+  },
+  {
+   "bird": "Baeolophus ridgwayi",
+   "fact": "which",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Each of the five lands is filled whole, though the sentence names only a part: the south-east of Oregon, the middle of Colorado and of Arizona, California’s share of the eastern Mojave Desert, and the far north-east of Sonora.",
+   "key_sha256": "4176d580bb46f6cfd34fabebc02ee807f316179d00431f589edd5d77f8cda770",
+   "note": "The legend fills Oregon, Colorado, California, Arizona and Sonora whole. The sentence names only parts of them: \"southeastern Oregon\", \"central Colorado\", \"eastern Mojave Desert […]\", \"central Arizona\" and \"extreme northeastern Sonora\". The note says this correctly.",
+   "rests_on": [
+    "wp:lead/p3/s1"
+   ]
+  },
+  {
+   "bird": "Baeolophus ridgwayi",
+   "fact": "rng1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It stays all year, and lives mainly in the Great Basin.",
+   "key_sha256": "99d920686a20a7124533a31ce8408a80c1c442beac9127823ecf8a653a01a4c1",
+   "note": "\"lives year-round […]...\": the hedge \"primarily\" is kept as \"mainly\", and the bird is resident year-round throughout.",
+   "rests_on": [
+    "wp:lead/p3/s1"
+   ]
+  },
+  {
+   "bird": "Baeolophus ridgwayi",
+   "fact": "rng2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "As a resident it is found from the south-east of Oregon and the middle of Colorado down to central Arizona and California’s part of the eastern Mojave Desert. It reaches the west of Texas and, in Mexico, the far north-east of Sonora.",
+   "key_sha256": "7d7e30e686a14311ec2ad49a519e3097db9faabcd1918f8da510577d034c2276",
+   "note": "The line follows \"resident from southeastern […]\" faithfully.",
+   "rests_on": [
+    "wp:lead/p3/s1"
+   ]
+  },
+  {
+   "bird": "Baeolophus ridgwayi",
+   "fact": "rng3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its range and the oak titmouse’s overlap in just one small area, in California.",
+   "key_sha256": "335935ec178b2ebf332b9f25e3157f069efea707ea8cd3b0582186beecd4e195",
+   "note": "The grounds say \"Ranges overlap only […]\", and the line says the same.",
+   "rests_on": [
+    "wp:lead/p8/s4",
+    "wp:lead/p8/s1"
+   ]
+  },
+  {
+   "bird": "Baeolophus ridgwayi",
+   "fact": "con1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It makes use of what people put up: a nest box may hold its nest, and it will sleep in a birdhouse.",
+   "key_sha256": "726e1561df9718fac048bbc4de14f1dc3afd55433f6230a1f29c54e28923759b",
+   "note": "\"builds its nest […]\" and \"will sleep in […]\" carry the line, and \"may\" keeps the nest box as one option among several.",
+   "rests_on": [
+    "wp:lead/p7/s1",
+    "wp:lead/p4/s1"
+   ]
+  },
+  {
+   "bird": "Baeolophus ridgwayi",
+   "fact": "con1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It comes to feeders that offer seeds, suet and peanut butter.",
+   "key_sha256": "16f9b75943424d490c8a880fe26e36cd5766ad3ab13baf8ef2b45b9d40ded4af",
+   "note": "The grounds say \"visit feeders with […]\", and the line names the same three foods.",
+   "rests_on": [
+    "wp:lead/p5/s5"
+   ]
+  },
+  {
+   "bird": "Baeolophus ridgwayi",
+   "fact": "ff1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "When it roosts among leaves, it picks a twig closed in by dense foliage or by a heap of dead pine needles. That is like roosting in a hole.",
+   "key_sha256": "083bf8c7d24d392d8382395c2489d018ee6f0d74e34d456b57f86a1fe3a508d4",
+   "note": "Matches \"chooses a twig […].\"",
+   "rests_on": [
+    "wp:lead/p4/s2"
+   ]
+  },
+  {
+   "bird": "Baeolophus ridgwayi",
+   "fact": "ff2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "To open a seed it sometimes hammers it against a branch.",
+   "key_sha256": "f098bb80bdbc87531bd11029236669d893ab46229fb751e301b82df441bc64c2",
+   "note": "\"sometimes hammering seeds […]\" carries the line, and its hedge \"sometimes\" is kept.",
+   "rests_on": [
+    "wp:lead/p5/s2"
+   ]
+  },
+  {
+   "bird": "Baeolophus ridgwayi",
+   "fact": "ff3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It can hang upside down to look for food: its legs and feet are strong.",
+   "key_sha256": "a88ebfc0b9118ecb13edc7e7e61739ce9a7f748b10f89a179196d23f24bc7779",
+   "note": "\"Strong legs and […].\"",
+   "rests_on": [
+    "wp:lead/p5/s4"
+   ]
+  },
+  {
+   "bird": "Baeolophus ridgwayi",
+   "fact": "nf-weight",
+   "kind": "none",
+   "round": "601",
+   "verdict": "true",
+   "line": "Looked for, and not found: how much it weighs. Read for it: Wikipedia, “Juniper titmouse”, the revision of 17 October 2026: no sentence gives a weight. Wikidata, item Q2224815, as it stood on 3 November 2026: no mass.",
+   "key_sha256": "62537141424bd47df7ea2e2e992d87b228e72332a40ec185bb0574c6aa57655f",
+   "note": "No sentence, box row or list item of the article gives a weight. The Wikidata statements listed hold no mass (P2067)."
+  },
+  {
+   "bird": "Baeolophus ridgwayi",
+   "fact": "nf-span",
+   "kind": "none",
+   "round": "601",
+   "verdict": "true",
+   "line": "Looked for, and not found: a wingspan. Read for it: Wikipedia, “Juniper titmouse”, the revision of 17 October 2026: no sentence gives one. Wikidata, item Q2224815, as it stood on 3 November 2026: no wingspan.",
+   "key_sha256": "4f06e1614e76755c4354be944408ea265355d1c7c192a9dabeb9ea91579e76bf",
+   "note": "No wingspan stands anywhere in the article. Wikidata has no P2050 statement."
+  },
+  {
+   "bird": "Baeolophus ridgwayi",
+   "fact": "nf-threat",
+   "kind": "none",
+   "round": "601",
+   "verdict": "true",
+   "line": "Looked for, and not found: a threat to the bird, or whether its numbers rise or fall. Read for it: Wikipedia, “Juniper titmouse”, the revision of 17 October 2026: no sentence speaks of either. Wikidata, item Q2224815, as it stood on 3 November 2026: the status alone.",
+   "key_sha256": "7d79a00ede0de8a21b8ca6e763d89766d45ce15005b95702dad15f629879e6b1",
+   "note": "The article speaks of no threat and no rise or fall in numbers; the box gives only \"Least Concern (IUCN 3.1)\". Wikidata's only conservation statement is the P141 status."
+  },
+  {
+   "bird": "Baeolophus ridgwayi",
+   "fact": "note-1",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "A beetle stands for “insects”.",
+   "key_sha256": "a0445a1b0485a7e5accd7af70610b41109cc84760387c8a25e20abe87cd68123",
+   "note": "The picture under \"insects\" is a flying beetle, judged a \"stand-in\" for the word, so saying a beetle stands for insects is accurate.",
+   "rests_on": [
+    "wp:lead/p5/s1",
+    "wp:lead/p5/s2",
+    "wp:lead/p5/s2",
+    "wp:lead/p5/s2"
+   ]
+  },
+  {
+   "bird": "Baeolophus ridgwayi",
+   "fact": "note-2",
+   "kind": "note",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "Filled only for one sentence of Wikipedia’s. The Great Basin, where the first line below has the bird mainly living, is no area of the map’s set and has no fill of its own. Texas is left plain: the sentence names its west only as a far end of the range, and on the map Texas would touch none of the filled lands. Mexico is drawn only as its state Sonora.",
+   "key_sha256": "1187c835e6229b8a7d9aa23c01429853905820d03fe6670a191aee987d448fa7",
+   "note": "The sentence has the bird \"resident from southeastern Oregon ... as far as […]\". That reads as residence in west Texas, not merely a far end of the range, yet southeastern Oregon is filled. The claim that Texas would touch no filled land rests on geography the grounds do not give.",
+   "rests_on": [
+    "wp:lead/p3/s1",
+    "wp:lead/p3/s1",
+    "wp:lead/p3/s1",
+    "wp:lead/p3/s1",
+    "wp:lead/p3/s1",
+    "wp:lead/p3/s1",
+    "wp:lead/p3/s1"
+   ]
+  },
+  {
+   "bird": "Baeolophus ridgwayi",
+   "fact": "map-1",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Oregon” is filled and listed under “All year”, for these words of Wikipedia’s: “Oregon”. The page fills it by this clause of its rule: the sentence names a part of the land; a part fills the land whole, as a book’s part does.",
+   "key_sha256": "03bf65fba0bb76e41949a084a756f2c8e25e8235383420839acbbba01b76aa20",
+   "note": "\"resident from southeastern Oregon\" in a sentence about living year-round. Only part of Oregon is named, which the stated rule allows to fill the whole land.",
+   "rests_on": [
+    "wp:lead/p3/s1"
+   ]
+  },
+  {
+   "bird": "Baeolophus ridgwayi",
+   "fact": "map-2",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Colorado” is filled and listed under “All year”, for these words of Wikipedia’s: “Colorado”. The page fills it by this clause of its rule: the sentence names a part of the land; a part fills the land whole, as a book’s part does.",
+   "key_sha256": "d7a534c2982f2ab1c22f359cde1e6d7ea8d9af6bff58c3bae257d654666fe6d8",
+   "note": "\"resident from ... central Colorado\". Only part of Colorado is named, which the stated rule allows to fill the whole land under \"All year\".",
+   "rests_on": [
+    "wp:lead/p3/s1"
+   ]
+  },
+  {
+   "bird": "Baeolophus ridgwayi",
+   "fact": "map-3",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “California” is filled and listed under “All year”, for these words of Wikipedia’s: “California”. The page fills it by this clause of its rule: the sentence names a part of the land; a part fills the land whole, as a book’s part does.",
+   "key_sha256": "4acaa9c822426a3e2f66ff48af841b6cb01c9d1c465e1bdabadba4e3427bcbe8",
+   "note": "The sentence says the bird 'lives year-round' and 'is resident ... south to the […]', so its year-round range reaches into part of California. The rule lets a part fill the whole land.",
+   "rests_on": [
+    "wp:lead/p3/s1"
+   ]
+  },
+  {
+   "bird": "Baeolophus ridgwayi",
+   "fact": "map-4",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Arizona” is filled and listed under “All year”, for these words of Wikipedia’s: “Arizona”. The page fills it by this clause of its rule: the sentence names a part of the land; a part fills the land whole, as a book’s part does.",
+   "key_sha256": "597a189ab7aef9175cb7a88fab8d68c4348cd906659c13b287801868ca7ad30f",
+   "note": "The bird is 'resident from […] ... central Arizona', so it lives year-round in part of Arizona. Under the rule a part fills the land.",
+   "rests_on": [
+    "wp:lead/p3/s1"
+   ]
+  },
+  {
+   "bird": "Baeolophus ridgwayi",
+   "fact": "map-5",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Sonora” is filled and listed under “All year”, for these words of Wikipedia’s: “Sonora”. The page fills it by this clause of its rule: the sentence names a part of the land; a part fills the land whole, as a book’s part does.",
+   "key_sha256": "f8abbd52e790b9cef12dbc3844a05839a3ee1f602b3ee2fbe83edef1f795d72b",
+   "note": "The bird is resident 'as far as ... extreme northeastern Sonora, Mexico', which is only a part of Sonora. The rule lets that part fill the land under All year.",
+   "rests_on": [
+    "wp:lead/p3/s1"
+   ]
+  },
+  {
+   "bird": "Baeolophus ridgwayi",
+   "fact": "label-1",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "One bird became two",
+   "key_sha256": "df37f3b93466f5a1a24f1686ce7c02223b1eaa79ebb925521bf75642945d1089",
+   "note": "The grounds say the AOU 'split the plain […]', which is one species becoming two.",
+   "rests_on": [
+    "wp:lead/p1/s2",
+    "wp:lead/p1/s2",
+    "wp:lead/p8/s1",
+    "wp:lead/p8/s2"
+   ]
+  },
+  {
+   "bird": "Baeolophus ridgwayi",
+   "fact": "label-2",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "How it looks",
+   "key_sha256": "ff6267d4633f4f289e5d8f6ff44e5726b8eed65e28f97c7ee32c63a4971ff9e2",
+   "note": "What stands under this title describes the bird's looks: 'small, gray bird […]', and the comparison with the tufted titmouse.",
+   "rests_on": [
+    "wp:lead/p2/s1",
+    "wp:lead/p1/s1",
+    "wp:lead/p2/s2",
+    "wp:lead/p8/s5",
+    "wp:lead/p8/s5"
+   ]
+  },
+  {
+   "bird": "Baeolophus ridgwayi",
+   "fact": "label-3",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Usually 4 to 7.",
+   "key_sha256": "7010618d6c3c15adb625adea55eeb065663e7cf29408e150918b0e44f8996f7e",
+   "note": "The sentence reads 'laying 3–9 […]', and the line keeps the hedge 'usually'.",
+   "rests_on": [
+    "wp:lead/p7/s2"
+   ]
+  },
+  {
+   "bird": "Baeolophus ridgwayi",
+   "fact": "label-4",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Sitting on the eggs",
+   "key_sha256": "36aa7bcc21f0444beb0303cf18bfa3f1e7fa362ba07e86457135cb9c78c25e55",
+   "note": "The 14–16 days are said of incubation: 'The female is […].'",
+   "rests_on": [
+    "wp:lead/p7/s3"
+   ]
+  },
+  {
+   "bird": "Baeolophus ridgwayi",
+   "fact": "label-5",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Young in the nest",
+   "key_sha256": "956a9aa5ad590c3fbb27ae9aac4593258f3bdada7135606eaea1c765fe507024",
+   "note": "The 16–21 days are said of the young in the nest: 'tended by both […].'",
+   "rests_on": [
+    "wp:lead/p7/s4"
+   ]
+  },
+  {
+   "bird": "Baeolophus ridgwayi",
+   "fact": "label-6",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the game card, the nest is:",
+   "key_sha256": "ab247ea35f3b4496bdfdaa891b8f27a7c4b64e6c1a4f7c075638a52eb3e58d19",
+   "note": "The game card prints 'nest: cavity', and that is what the label introduces.",
+   "rests_on": [
+    "card:nest"
+   ]
+  },
+  {
+   "bird": "Baeolophus ridgwayi",
+   "fact": "label-7",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its call, in Wikipedia’s words",
+   "key_sha256": "ee1640befbd4e8f129b745039a649571ae53bcbae31c6c5026e81507119f0307",
+   "note": "The block quotes Wikipedia's own words for the call: 'Its call sounds […].'",
+   "rests_on": [
+    "wp:lead/p6/s2"
+   ]
+  },
+  {
+   "bird": "Baeolophus ridgwayi",
+   "fact": "label-8",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Behaviour and voice",
+   "key_sha256": "a4f5fd77b0bf5b85b2c4b6677e463819624c0575d64d8045363b48cd888a33b5",
+   "note": "The part holds social habits ('forms pairs or […]') and song and call ('rolling series of notes', 'raspy tschick-adee'), which 'Behaviour and voice' fits. The oak titmouse line is a comparison of songs, so it also belongs under voice.",
+   "rests_on": [
+    "wp:lead/p4/s3",
+    "wp:lead/p4/s4",
+    "wp:lead/p6/s1",
+    "wp:lead/p8/s3",
+    "wp:lead/p6/s2"
+   ]
+  },
+  {
+   "bird": "Baeolophus ridgwayi",
+   "fact": "label-9",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Conservation and people",
+   "key_sha256": "2fbb6761af555408b94bca739a36746cff42b87c7df0db1ce74633d7e08e3745",
+   "note": "The part holds the Red List status ('least concern', from Wikidata with an IUCN reference) and the bird's use of people's things ('nest box', 'birdhouses', 'visit feeders with […]'). 'Conservation and people' claims no more than that.",
+   "rests_on": [
+    "wd:P141",
+    "wp:lead/p7/s1",
+    "wp:lead/p4/s1",
+    "wp:lead/p5/s5"
+   ]
+  },
+  {
+   "bird": "Baeolophus ridgwayi",
+   "fact": "which",
+   "kind": "say",
+   "round": "602",
+   "verdict": "true",
+   "line": "Each of the four lands is filled whole, though the sentence names only a part: the south-east of Oregon, the middle of Colorado and of Arizona, and California’s share of the eastern Mojave Desert.",
+   "key_sha256": "1718be512051865584e68daee72d76631070e7982880c6fddb15e8710c844cbc",
+   "note": "The sentence names only parts: \"southeastern Oregon and […]\". The map fills Oregon, Colorado, California and Arizona whole under All year, which is what the line says.",
+   "rests_on": [
+    "wp:lead/p3/s1"
+   ]
+  },
+  {
+   "bird": "Baeolophus ridgwayi",
+   "fact": "note-2",
+   "kind": "note",
+   "round": "602",
+   "verdict": "true",
+   "line": "Filled only for one sentence of Wikipedia’s. It runs from Oregon and Colorado south to California and Arizona, and these four are filled. It then goes on ‘as far as’ the west of Texas and the far north-east of Sonora, in Mexico: these two far ends are left plain. The Great Basin, where the first line below has the bird mainly living, is no area of the map’s set and has no fill of its own.",
+   "key_sha256": "aee8df29c2d63c37568f12059ef8ef08c87cd5ed5c9ba59c868b97ede991be5d",
+   "note": "The map fills only the four lands, and the sentence's \"as far as […]\" are not among the filled areas. \"Lives year-round […]\" matches the page's \"lives mainly in the Great Basin\". The set's names are not given, but the Great Basin is not among the filled areas.",
+   "rests_on": [
+    "wp:lead/p3/s1",
+    "wp:lead/p3/s1",
+    "wp:lead/p3/s1",
+    "wp:lead/p3/s1",
+    "wp:lead/p3/s1",
+    "wp:lead/p3/s1"
+   ]
+  }
+ ]
+}

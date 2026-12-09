@@ -1,0 +1,26 @@
+{
+ "bird": "Pedionomus torquatus",
+ "files": {
+  "sections/wikipedia/Plains-wanderer.html": {
+   "url": "https://en.wikipedia.org/wiki/Plains-wanderer",
+   "fetched": "2026-12-07T12:50:42Z",
+   "bytes": 247401,
+   "sha256": "7c393cfd7448501938eea4c9b32285f910e13162182de46f9dd43c97a43e7e8e",
+   "licence": "CC BY-SA 4.0"
+  },
+  "sections/wikidata/Q665606.json": {
+   "url": "https://www.wikidata.org/wiki/Special:EntityData/Q665606.json",
+   "fetched": "2026-12-05T03:04:57Z",
+   "bytes": 127666,
+   "sha256": "65013922714870723ae636c8e620665f0adb42e5ab73d0f123ea057833f843a1",
+   "licence": "CC0 1.0"
+  },
+  "sections/wikidata/Q665606.html": {
+   "url": "https://www.wikidata.org/wiki/Q665606",
+   "fetched": "2026-12-07T12:51:19Z",
+   "bytes": 470236,
+   "sha256": "9ce6c80b7011bda0228e9b0bbec8f2291b221bb2f1aeb473bd6e5c1981851725",
+   "licence": "CC0 1.0"
+  }
+ }
+}

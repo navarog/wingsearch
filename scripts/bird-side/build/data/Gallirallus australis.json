@@ -1,0 +1,865 @@
+{
+ "schema": "bird-side/1",
+ "scientific": "Gallirallus australis",
+ "common": "Weka",
+ "card": {
+  "id": 545,
+  "common": "Weka",
+  "set": "promoNZ",
+  "points": 2.0,
+  "wingspan_cm": "*",
+  "egg_limit": 4.0,
+  "nest": "ground",
+  "habitats": [
+   "forest",
+   "grassland",
+   "wetland"
+  ],
+  "food": {
+   "wild": 2
+  },
+  "food_or": false,
+  "food_alt": false,
+  "continents": [
+   "Oceania"
+  ],
+  "fact_line": "Both scavengers and predators, these flightless rails are known to eat anything from fruit to petrels.",
+  "power": "When another player resets the birdfeeder, cache 1 [die] from the birdfeeder on this bird at the end of their turn.",
+  "color": "pink",
+  "predator": false,
+  "from": "the site’s repository (github.com/navarog/wingsearch), src/assets/data/master.json at commit a9ccdc7 of its master branch (4 Dec 2026, 18:32 UTC)"
+ },
+ "names": [],
+ "headings": [
+  {
+   "id": "s",
+   "volume": "buller1873",
+   "leaf": 208,
+   "page": "170",
+   "lines": [
+    [
+     208,
+     1
+    ],
+    [
+     208,
+     2
+    ]
+   ],
+   "parts": [
+    {
+     "leaf": 208,
+     "page": "170",
+     "text_layer": "OCYDROMUS AUSTRALIS. (SOUTH-ISLAND WOODHEN.)",
+     "text": "OCYDROMUS AUSTRALIS. (SOUTH-ISLAND WOODHEN.)",
+     "differences": []
+    }
+   ],
+   "level": "species",
+   "speaks_of": "“Ocydromus australis”, “South-Island Woodhen”: the card’s species by its species word, under an older name of its genus; Buller’s heading is of its South Island birds, whose native name the account gives as Weka",
+   "scan": "https://archive.org/details/historyofbirdsof00bull/page/n207/mode/1up",
+   "of": "of Buller’s “South-Island Woodhen”",
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  }
+ ],
+ "items": [
+  {
+   "id": "name2",
+   "kind": "quotation",
+   "volume": "buller1873",
+   "leaf": 208,
+   "page": "170",
+   "lines": [
+    [
+     208,
+     9
+    ],
+    [
+     208,
+     9
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 208,
+     "page": "170",
+     "text_layer": "Native name.—W eka.",
+     "text": "Native name.—Weka.",
+     "differences": [
+      {
+       "text_layer": "W eka",
+       "scan": "Weka"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/historyofbirdsof00bull/page/n207/mode/1up",
+   "scans": [
+    "https://archive.org/details/historyofbirdsof00bull/page/n207/mode/1up"
+   ],
+   "of": "of Buller’s “South-Island Woodhen”",
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "size1",
+   "kind": "quotation",
+   "volume": "buller1873",
+   "leaf": 208,
+   "page": "170",
+   "lines": [
+    [
+     208,
+     31
+    ],
+    [
+     208,
+     33
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 208,
+     "page": "170",
+     "text_layer": "Total length 24 inches; extent of wings 24; wing, from flexure, 8; tail 7; bill, along the ridge 1°75, along the edge of lower mandible 2; tarsus 2°75; middle toe and claw 3°25; hind toe and claw 1°25.",
+     "text": "Total length 24 inches; extent of wings 24; wing, from flexure, 8; tail 7; bill, along the ridge 1·75, along the edge of lower mandible 2; tarsus 2·75; middle toe and claw 3·25; hind toe and claw 1·25.",
+     "differences": [
+      {
+       "text_layer": "1°75",
+       "scan": "1·75"
+      },
+      {
+       "text_layer": "2°75",
+       "scan": "2·75"
+      },
+      {
+       "text_layer": "3°25",
+       "scan": "3·25"
+      },
+      {
+       "text_layer": "1°25",
+       "scan": "1·25"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/historyofbirdsof00bull/page/n207/mode/1up",
+   "scans": [
+    "https://archive.org/details/historyofbirdsof00bull/page/n207/mode/1up"
+   ],
+   "of": "of Buller’s “South-Island Woodhen”",
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 4 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "number1",
+   "kind": "number",
+   "volume": "buller1873",
+   "leaf": 208,
+   "page": "170",
+   "lines": [
+    [
+     208,
+     31
+    ],
+    [
+     208,
+     31
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 208,
+     "page": "170",
+     "text_layer": "Total length 24 inches",
+     "text": "Total length 24 inches",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/historyofbirdsof00bull/page/n207/mode/1up",
+   "scans": [
+    "https://archive.org/details/historyofbirdsof00bull/page/n207/mode/1up"
+   ],
+   "of": "of Buller’s “South-Island Woodhen”",
+   "label": "Total length, male",
+   "value": "24",
+   "unit": "inches",
+   "conversion": {
+    "unit": "cm",
+    "factor": 2.54,
+    "decimals": 1,
+    "value": "61.0",
+    "how": "1 inch = 2.54 cm"
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "size2",
+   "kind": "quotation",
+   "volume": "buller1873",
+   "leaf": 208,
+   "page": "170",
+   "lines": [
+    [
+     208,
+     34
+    ],
+    [
+     208,
+     36
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 208,
+     "page": "170",
+     "text_layer": "Female. Smaller than the male, with darker plumage and duller-coloured legs. Total length 21 inches; extent of wings 21; wing, from flexure, 7; tail 5°5; bill, along the ridge 1:75, along the edge of lower mandible 2; tarsus 2°25; middle toe and claw 2°75; hind toe and claw 1.",
+     "text": "Female. Smaller than the male, with darker plumage and duller-coloured legs. Total length 21 inches; extent of wings 21; wing, from flexure, 7; tail 5·5; bill, along the ridge 1·75, along the edge of lower mandible 2; tarsus 2·25; middle toe and claw 2·75; hind toe and claw 1.",
+     "differences": [
+      {
+       "text_layer": "5°5",
+       "scan": "5·5"
+      },
+      {
+       "text_layer": "1:75",
+       "scan": "1·75"
+      },
+      {
+       "text_layer": "2°25",
+       "scan": "2·25"
+      },
+      {
+       "text_layer": "2°75",
+       "scan": "2·75"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/historyofbirdsof00bull/page/n207/mode/1up",
+   "scans": [
+    "https://archive.org/details/historyofbirdsof00bull/page/n207/mode/1up"
+   ],
+   "of": "of Buller’s “South-Island Woodhen”",
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 4 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "number2",
+   "kind": "number",
+   "volume": "buller1873",
+   "leaf": 208,
+   "page": "170",
+   "lines": [
+    [
+     208,
+     34
+    ],
+    [
+     208,
+     34
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 208,
+     "page": "170",
+     "text_layer": "Total length 21 inches",
+     "text": "Total length 21 inches",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/historyofbirdsof00bull/page/n207/mode/1up",
+   "scans": [
+    "https://archive.org/details/historyofbirdsof00bull/page/n207/mode/1up"
+   ],
+   "of": "of Buller’s “South-Island Woodhen”",
+   "label": "Total length, female",
+   "value": "21",
+   "unit": "inches",
+   "conversion": {
+    "unit": "cm",
+    "factor": 2.54,
+    "decimals": 1,
+    "value": "53.3",
+    "how": "1 inch = 2.54 cm"
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "look1",
+   "kind": "quotation",
+   "volume": "buller1873",
+   "leaf": 209,
+   "page": "171",
+   "lines": [
+    [
+     209,
+     5
+    ],
+    [
+     209,
+     6
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 209,
+     "page": "171",
+     "text_layer": "Examples from different localities exhibit so much variety in size and plumage as to suggest the existence of another, closely allied species.",
+     "text": "Examples from different localities exhibit so much variety in size and plumage as to suggest the existence of another, closely allied species.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/historyofbirdsof00bull/page/n208/mode/1up",
+   "scans": [
+    "https://archive.org/details/historyofbirdsof00bull/page/n208/mode/1up"
+   ],
+   "of": "of Buller’s “South-Island Woodhen”",
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "habitat2",
+   "kind": "quotation",
+   "volume": "buller1873",
+   "leaf": 209,
+   "page": "171",
+   "lines": [
+    [
+     209,
+     10
+    ],
+    [
+     209,
+     12
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 209,
+     "page": "171",
+     "text_layer": "Dr. Hector informs me that on all the high mountains of the Otago Province he met with a “ cream-coloured ” variety, very readily distinguishable from the common bird.",
+     "text": "Dr. Hector informs me that on all the high mountains of the Otago Province he met with a “cream-coloured” variety, very readily distinguishable from the common bird.",
+     "differences": [
+      {
+       "text_layer": "“ cream-coloured ”",
+       "scan": "“cream-coloured”"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/historyofbirdsof00bull/page/n208/mode/1up",
+   "scans": [
+    "https://archive.org/details/historyofbirdsof00bull/page/n208/mode/1up"
+   ],
+   "of": "of Buller’s “South-Island Woodhen”",
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "size3",
+   "kind": "quotation",
+   "volume": "buller1873",
+   "leaf": 209,
+   "page": "171",
+   "lines": [
+    [
+     209,
+     12
+    ],
+    [
+     209,
+     14
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 209,
+     "page": "171",
+     "text_layer": "Mr. Buchanan confirms this observation, and states that on the Black Peak, at an elevation of 6000 feet, he found this light variety very abundant, but none of the other birds; the former, indeed, were so numerous as to prevent his getting any sleep.",
+     "text": "Mr. Buchanan confirms this observation, and states that on the Black Peak, at an elevation of 6000 feet, he found this light variety very abundant, but none of the other birds; the former, indeed, were so numerous as to prevent his getting any sleep.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/historyofbirdsof00bull/page/n208/mode/1up",
+   "scans": [
+    "https://archive.org/details/historyofbirdsof00bull/page/n208/mode/1up"
+   ],
+   "of": "of Buller’s “South-Island Woodhen”",
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "habitat4",
+   "kind": "quotation",
+   "volume": "buller1873",
+   "leaf": 209,
+   "page": "171",
+   "lines": [
+    [
+     209,
+     35
+    ],
+    [
+     209,
+     37
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 209,
+     "page": "171",
+     "text_layer": "Mocu of what I have said in treating of the North-Island Woodhen is equally applicable to the present species, which is spread all over the South Island, being extremely plentiful in certain localities.",
+     "text": "Much of what I have said in treating of the North-Island Woodhen is equally applicable to the present species, which is spread all over the South Island, being extremely plentiful in certain localities.",
+     "differences": [
+      {
+       "text_layer": "Mocu of",
+       "scan": "Much of"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/historyofbirdsof00bull/page/n208/mode/1up",
+   "scans": [
+    "https://archive.org/details/historyofbirdsof00bull/page/n208/mode/1up"
+   ],
+   "of": "of Buller’s “South-Island Woodhen”",
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "nest5",
+   "kind": "quotation",
+   "volume": "buller1873",
+   "leaf": 211,
+   "page": "173",
+   "lines": [
+    [
+     211,
+     27
+    ],
+    [
+     211,
+     30
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 211,
+     "page": "173",
+     "text_layer": "The breeding habits of this species are in no respect different from those of the North- Island Woodhen; but the eggs, which are from five to seven in number, are more richly coloured. There is a fine series of these in the Canterbury Museum, all of which were collected between the 20th of October and 25th of November.",
+     "text": "The breeding habits of this species are in no respect different from those of the North-Island Woodhen; but the eggs, which are from five to seven in number, are more richly coloured. There is a fine series of these in the Canterbury Museum, all of which were collected between the 20th of October and 25th of November.",
+     "differences": [
+      {
+       "text_layer": "North- Island",
+       "scan": "North-Island"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/historyofbirdsof00bull/page/n210/mode/1up",
+   "scans": [
+    "https://archive.org/details/historyofbirdsof00bull/page/n210/mode/1up"
+   ],
+   "of": "of Buller’s “South-Island Woodhen”",
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "size5",
+   "kind": "quotation",
+   "volume": "buller1873",
+   "leaf": 211,
+   "page": "173",
+   "lines": [
+    [
+     211,
+     30
+    ],
+    [
+     211,
+     33
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 211,
+     "page": "173",
+     "text_layer": "Ordinary examples measure 2-4 inches in length by 1-6 in breadth; and are white, sometimes with a yellowish tinge, marked over the entire surface, but particularly at the larger end, with irregular spots and blotches of pale reddish brown, among which are spots of purplish grey having the appearance of markings under the surface.",
+     "text": "Ordinary examples measure 2·4 inches in length by 1·6 in breadth; and are white, sometimes with a yellowish tinge, marked over the entire surface, but particularly at the larger end, with irregular spots and blotches of pale reddish brown, among which are spots of purplish grey having the appearance of markings under the surface.",
+     "differences": [
+      {
+       "text_layer": "2-4 inches",
+       "scan": "2·4 inches"
+      },
+      {
+       "text_layer": "1-6 in",
+       "scan": "1·6 in"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/historyofbirdsof00bull/page/n210/mode/1up",
+   "scans": [
+    "https://archive.org/details/historyofbirdsof00bull/page/n210/mode/1up"
+   ],
+   "of": "of Buller’s “South-Island Woodhen”",
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 2 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  }
+ ],
+ "page": {
+  "new_layout": {
+   "all": {
+    "items": [
+     "name2",
+     "size1",
+     "number1",
+     "size2",
+     "number2",
+     "look1",
+     "habitat2",
+     "size3",
+     "habitat4",
+     "nest5",
+     "size5"
+    ]
+   }
+  }
+ },
+ "left_out": [],
+ "dropped": [
+  {
+   "item": "name1",
+   "leaf": 208,
+   "parts": [
+    "Mag. de Zool. 1842, pl. 42."
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "habitat1",
+   "leaf": 208,
+   "parts": [
+    [
+     "Inides bright reddish",
+     "claws brown."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "habitat3",
+   "leaf": 209,
+   "parts": [
+    [
+     "My brother, Mr.",
+     "lighter colour."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "range1",
+   "leaf": 209,
+   "parts": [
+    [
+     "A specimen brought",
+     "and flanks."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "size4",
+   "leaf": 209,
+   "parts": [
+    [
+     "Sir G. Grey informed",
+     "dislodge them."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "habits1",
+   "leaf": 209,
+   "parts": [
+    [
+     "I am glad, however,",
+     "mischievous rogue."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "habitat5",
+   "leaf": 210,
+   "parts": [
+    [
+     "When two males",
+     "grassy tussocks."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "nest1",
+   "leaf": 210,
+   "parts": [
+    [
+     "The greatest sin",
+     "the Harrier."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "food1",
+   "leaf": 210,
+   "parts": [
+    [
+     "So many choice",
+     "dear meat."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "range2",
+   "leaf": 210,
+   "parts": [
+    [
+     "The Maoris of",
+     "own fat."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "voice1",
+   "leaf": 210,
+   "parts": [
+    [
+     "“It is generally",
+     "frequently heard."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "habitat6",
+   "leaf": 210,
+   "parts": [
+    [
+     "I have known",
+     "bushman’s hut."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "voice2",
+   "leaf": 210,
+   "parts": [
+    [
+     "But the Weka,",
+     "in October."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "nest2",
+   "leaf": 210,
+   "parts": [
+    [
+     "The nest is found",
+     "the bush."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "habitat7",
+   "leaf": 210,
+   "parts": [
+    [
+     "Grass is usually",
+     "basin-shaped within."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "nest3",
+   "leaf": 210,
+   "parts": [
+    "Whilst being led forth hunting, the brood",
+    {
+     "leaf": 211,
+     "p": [
+      "is most sedulously",
+      "the male."
+     ],
+     "joins": "continues"
+    }
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "food2",
+   "leaf": 211,
+   "parts": [
+    [
+     "Insects, worms, lizards,",
+     "these omnivora."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "food3",
+   "leaf": 211,
+   "parts": [
+    [
+     "When the parent",
+     "devour” *."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "nest4",
+   "leaf": 211,
+   "parts": [
+    [
+     "Lady Barker, in",
+     "around us."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "voice3",
+   "leaf": 211,
+   "parts": [
+    [
+     "The bird looked",
+     "than ever!"
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "voice4",
+   "leaf": 211,
+   "parts": [
+    [
+     "In some specimens",
+     "New-Zealand Institute."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  }
+ ],
+ "uses": [
+  "name2",
+  "size1",
+  "number1",
+  "size2",
+  "number2",
+  "look1",
+  "habitat2",
+  "size3",
+  "habitat4",
+  "nest5",
+  "size5"
+ ]
+}

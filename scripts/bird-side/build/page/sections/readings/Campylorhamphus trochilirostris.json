@@ -1,0 +1,832 @@
+{
+ "about": "A second reader’s verdict on every line, note, title and name of a page in sections. Each reading is held to the very words read: “key_sha256” is the SHA-256 of the line, then “ ⟵ ”, then the words it rests on joined by “ ¦ ” (sections.reading_key); the generator makes those words anew from the pinned sources and looks the hash up. “rests_on” names where those words stand. The grounds themselves are not kept (they may be sentences of Wikipedia’s); a reader’s note is kept with any row of five words or more of such a sentence cut short. Written by tools/sections_readings.py.",
+ "readings": [
+  {
+   "bird": "Campylorhamphus trochilirostris",
+   "fact": "lead1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its bill is very long and thin, and it curves downwards dramatically. The bird itself is a slim woodcreeper of middle size.",
+   "key_sha256": "9413477c9528d4a486e534ac2c58c2a4b3dc2f670962dc1f26c106957100ac23",
+   "note": "Matches 'a slim, medium […].'",
+   "rests_on": [
+    "wp:Description/p1/s2"
+   ]
+  },
+  {
+   "bird": "Campylorhamphus trochilirostris",
+   "fact": "lead2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In grown birds of the subspecies trochilirostris the bill is bright red, or a reddish brown; its tip and its base are often dusky.",
+   "key_sha256": "9e36a03ecfd3e9cb1cbdf071750dddd262f1eef45dbc553fbae818d7120eaf54",
+   "note": "Matches 'their bill bright […])', said of adults of the […]. The hedge 'often' is kept.",
+   "rests_on": [
+    "wp:Description/p1/s4",
+    "wp:Description/p1/s12"
+   ]
+  },
+  {
+   "bird": "Campylorhamphus trochilirostris",
+   "fact": "lead3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A young bird’s bill is darker than a grown bird’s, and much shorter.",
+   "key_sha256": "3899c3707e6df145d4308c4aaa7a043df37d917d379fd02cf60f7341c105c9a0",
+   "note": "Matches 'Juveniles … a darker and […]'. The comparison with adults is in the source.",
+   "rests_on": [
+    "wp:Description/p1/s13"
+   ]
+  },
+  {
+   "bird": "Campylorhamphus trochilirostris",
+   "fact": "len",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "How long: 22–28 cm",
+   "key_sha256": "ac8b3453bf72777d75f2343df7a5d82fb6a4b0cc899ad81313a3d1f64bf62c5e",
+   "note": "Matches 'is 22 to […]'. The number, unit and span are the same, and it is the length.",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Campylorhamphus trochilirostris",
+   "fact": "weight",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "How heavy: 30–55 g",
+   "key_sha256": "1908d9e0fed1261c9d3abf616b4376efc11d47903c92be7709729816252b9d24",
+   "note": "Matches 'weighs 30 to […])'. The number, unit and span are the same, and it is the weight.",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Campylorhamphus trochilirostris",
+   "fact": "look1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Male and female wear the same feathers.",
+   "key_sha256": "1a58821f5e9d9d645145b4d728d40a7b4d01eecfb6af1265d5c6a95a1ff0c8c9",
+   "note": "Matches 'The sexes have […].'",
+   "rests_on": [
+    "wp:Description/p1/s3"
+   ]
+  },
+  {
+   "bird": "Campylorhamphus trochilirostris",
+   "fact": "look1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Young birds have less rich colours than grown ones. Their streaks are less clear-cut and more ochre.",
+   "key_sha256": "3092adebc515dbd7c6a25576ecfb3e859379f6b974367a2044eec121dfbee57a",
+   "note": "Matches 'Juveniles are less […]'.",
+   "rests_on": [
+    "wp:Description/p1/s13"
+   ]
+  },
+  {
+   "bird": "Campylorhamphus trochilirostris",
+   "fact": "look2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Grown birds of the subspecies trochilirostris are reddish olive-brown on the crown, the nape and the back; the back is a little lighter. The flight feathers and the tail are rufous-chestnut, the tail slightly darker.",
+   "key_sha256": "13e3555511958cf30b2121716369ef263d74c075a9ad70f8715cd8a42b722c3d",
+   "note": "Matches 'crown, nape, and […]' and 'flight feathers are […]', said of nominate adults.",
+   "rests_on": [
+    "wp:Description/p1/s4",
+    "wp:Description/p1/s5",
+    "wp:Description/p1/s7"
+   ]
+  },
+  {
+   "bird": "Campylorhamphus trochilirostris",
+   "fact": "look3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In grown birds of that subspecies, trochilirostris, the chin and the throat are white, the chin with thin brownish streaks. Underneath, the brown is slightly lighter than the back’s; the breast has buff streaks, which narrow towards the belly.",
+   "key_sha256": "ef396d80a5547eeb7a37f99fba5d63d8a6664342115d2ddc7033caef759c78c0",
+   "note": "Matches 'throat and chin […]' and 'underparts are a […]'.",
+   "rests_on": [
+    "wp:Description/p1/s4",
+    "wp:Description/p1/s9",
+    "wp:Description/p1/s10"
+   ]
+  },
+  {
+   "bird": "Campylorhamphus trochilirostris",
+   "fact": "look3b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In those birds the iris of the eye is hazel to dark brown; the feet and legs are greyish olive to a dull pea-green.",
+   "key_sha256": "da09cddf4a2d48fa9a4a66e870ea46d145493ab9a8b9a626c010e02258cd7c0b",
+   "note": "Matches 'iris is dark […]', said of nominate adults, which is what 'those birds' refers to.",
+   "rests_on": [
+    "wp:Description/p1/s4",
+    "wp:Description/p1/s12"
+   ]
+  },
+  {
+   "bird": "Campylorhamphus trochilirostris",
+   "fact": "hab1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It lives in wooded country of many different kinds. Most of it is open or half-open.",
+   "key_sha256": "f845aa2322927d0419f5da4008240924a56fb32d3a2ad6bef76ad11ca7b3e7bd",
+   "note": "Grounds: 'inhabits a wide […].' The line says the same in plainer words.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p2/s1"
+   ]
+  },
+  {
+   "bird": "Campylorhamphus trochilirostris",
+   "fact": "hab1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Among them are secondary forest, gallery forest, the woodland of the Gran Chaco, cerrado and caatinga, clumps of forest in savannah, and some scrublands.",
+   "key_sha256": "ce9018e54f605089d6a4b73bc631124a8b0da4c21bc8b16a08fc7fa92eaab254",
+   "note": "The line names the same habitats as 'Gran Chaco woodland […]', only in another order, and it keeps the 'some'.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p2/s2"
+   ]
+  },
+  {
+   "bird": "Campylorhamphus trochilirostris",
+   "fact": "hab2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its favourites in the Amazon Basin are riverside canebrakes and the várzea and igapó forests, which are flooded for part of each year.",
+   "key_sha256": "6d055287889adf2471b392803677117ca5d3f40a2e7e6ab418e76921a07b71f2",
+   "note": "'favors seasonally flooded […]' in the Amazon Basin. 'Flooded for part of each year' is a plain rendering of 'seasonally flooded'.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p2/s3"
+   ]
+  },
+  {
+   "bird": "Campylorhamphus trochilirostris",
+   "fact": "elev1",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "It mostly lives below: about 1,200 m",
+   "key_sha256": "9e9edfb1448c75a3fe449f73aec8b721074c38b9fbd82fae57faac2d5e6c724f",
+   "note": "'mostly occurs below […]': the line keeps both the hedge 'mostly' and the 'about'.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p2/s4"
+   ]
+  },
+  {
+   "bird": "Campylorhamphus trochilirostris",
+   "fact": "elev2",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Highest in Ecuador: up to 1,900 m",
+   "key_sha256": "7902091bfc0958e2b727abef37e195c7b481d1281b1bb88cada40e9ae2b3dcf7",
+   "note": "'reaches 1,900 m […]': the line gives the same figure and place, and 'up to' matches 'reaches'.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p2/s4"
+   ]
+  },
+  {
+   "bird": "Campylorhamphus trochilirostris",
+   "fact": "elev3",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Highest in Venezuela: 2,100 m",
+   "key_sha256": "88691545569bd4c488391c3ecfb72e6ff434bcc56cbae5be9557ce1c789ac8aa",
+   "note": "'reaches ... 2,100 m (6,900 […]': the line gives the same figure and place.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p2/s4"
+   ]
+  },
+  {
+   "bird": "Campylorhamphus trochilirostris",
+   "fact": "food1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It eats chiefly arthropods, above all soft-bodied ones such as spiders. Small vertebrates are on its menu too.",
+   "key_sha256": "0882107fa33f1df04bed76af3790b12c9bf13a362db2ef5f5c67002cc3601b49",
+   "note": "'chiefly arthropods, especially […]': the line keeps 'chiefly' and the other terms.",
+   "rests_on": [
+    "wp:Feeding/p1/s1"
+   ]
+  },
+  {
+   "bird": "Campylorhamphus trochilirostris",
+   "fact": "food2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "To get at its prey it typically probes into cracks and holes: in bark and rotting wood, in bamboo, in clumps of moss, in bromeliads and in epiphytes.",
+   "key_sha256": "711ad47f13d573ea053b5a267fddfdc152199b283bc7e585771a3764bec355cd",
+   "note": "'typically takes its […]': the line keeps 'typically' and the same list.",
+   "rests_on": [
+    "wp:Feeding/p1/s4"
+   ]
+  },
+  {
+   "bird": "Campylorhamphus trochilirostris",
+   "fact": "clutch",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Eggs in a clutch: 1–3 eggs",
+   "key_sha256": "0f8b4c2b1814a6c5e62265638c29a4577f039f9fc8dfd9e1ececffbe9c93b7a3",
+   "note": "'The clutch size […] span 1–3 is right, and leaving out 'usually two' is only an omission.",
+   "rests_on": [
+    "wp:Breeding/p1/s4"
+   ]
+  },
+  {
+   "bird": "Campylorhamphus trochilirostris",
+   "fact": "nest1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its nest is a hole in a tree or in a stump. The bird lines the hole with leaves and other bits of plants.",
+   "key_sha256": "053f7ac3bd544bc67245aae79e0202fa542f37d27fc0eea434cd6af6e1af850b",
+   "note": "'nests in a […]': the line says the same thing.",
+   "rests_on": [
+    "wp:Breeding/p1/s3"
+   ]
+  },
+  {
+   "bird": "Campylorhamphus trochilirostris",
+   "fact": "eggs1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "How long the eggs are sat on is not known, nor how long the young take to fledge.",
+   "key_sha256": "19529e4b202a51810b8b981d06c38accafc4c49d561c0bac4cd6aa5598f03ba8",
+   "note": "The ground says \"the incubation period […].\"",
+   "rests_on": [
+    "wp:Breeding/p1/s4"
+   ]
+  },
+  {
+   "bird": "Campylorhamphus trochilirostris",
+   "fact": "par1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "There are signs that both parents help to look after the young.",
+   "key_sha256": "3e74fb876385e511f19230703a030a60b69744f6ba822afbe55de2a38e1bf4cc",
+   "note": "\"Evidence suggests that […]\" is kept as \"There are signs\", so the hedge stays.",
+   "rests_on": [
+    "wp:Breeding/p1/s5"
+   ]
+  },
+  {
+   "bird": "Campylorhamphus trochilirostris",
+   "fact": "beh1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It usually looks for food alone, sometimes in a pair. Often it joins flocks of several species that feed together.",
+   "key_sha256": "e3513bf18fb18838a40dc73d806c02bf06019667ff142821a7d0359b35ed0709",
+   "note": "The line matches \"usually forages singly […]\" with its hedges intact.",
+   "rests_on": [
+    "wp:Feeding/p1/s2"
+   ]
+  },
+  {
+   "bird": "Campylorhamphus trochilirostris",
+   "fact": "beh2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "On trunks and branches it hitches its way up and along. It does this mostly between the upper understory and the subcanopy, and sometimes higher or lower too.",
+   "key_sha256": "d186de77c8b7b372047db0e171c63b2c53a148895cffaf96f5e8a4f37b4e81c9",
+   "note": "The line matches \"hitches up and […].\"",
+   "rests_on": [
+    "wp:Feeding/p1/s3"
+   ]
+  },
+  {
+   "bird": "Campylorhamphus trochilirostris",
+   "fact": "voice1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A short run of fluted notes makes up its song in north-eastern Brazil, and the end of it goes up.",
+   "key_sha256": "233317bb8b25b435082b4323ac866bfc34fbfdbcf0deafe6018afd648c681032",
+   "note": "The ground says \"In northeastern Brazil […].\" Leaving out the transcription is no fault.",
+   "rests_on": [
+    "wp:Vocalization/p1/s4"
+   ]
+  },
+  {
+   "bird": "Campylorhamphus trochilirostris",
+   "fact": "voice1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "Besides its songs it has a variety of calls.",
+   "key_sha256": "d7f12bda7f4ca4feede8ebcf3ea08bc290ec0ad6308f7e7fd81704ae975c6845",
+   "note": "The ground says only \"The species also […].\" The plural \"its songs\" is not carried by this ground, which names no songs at all.",
+   "rests_on": [
+    "wp:Vocalization/p1/s5"
+   ]
+  },
+  {
+   "bird": "Campylorhamphus trochilirostris",
+   "fact": "which",
+   "kind": "say",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "Each of the nine lands is filled whole for its name alone: the sentence does not say where in a land the bird lives. Ecuador’s fill takes in the Galapagos Islands, which belong to that land on the map. Panama is filled like the others, though the bird is scarce there.",
+   "key_sha256": "3dcd8bf40954e1ecd73384042ff8461e606ef3f68836ddeef91585ba52060515",
+   "note": "The country list and \"It is scarce […]\" carry the fill of nine whole lands. No ground says the Galapagos Islands are part of Ecuador's fill on the map, so that claim goes beyond the grounds.",
+   "rests_on": [
+    "wp:lead/p1/s2",
+    "wp:Status/p1/s5"
+   ]
+  },
+  {
+   "bird": "Campylorhamphus trochilirostris",
+   "fact": "rng1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Nine countries have it: Panama, Colombia, Venezuela, Ecuador, Peru, Brazil, Bolivia, Paraguay and Argentina.",
+   "key_sha256": "5ea2d13118edeebde503afef04732828353747dc9793ad598edae10348f3b169",
+   "note": "The same nine countries are given in \"It is found […].\"",
+   "rests_on": [
+    "wp:lead/p1/s2"
+   ]
+  },
+  {
+   "bird": "Campylorhamphus trochilirostris",
+   "fact": "rng2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It is thought to stay the whole year, all over its range.",
+   "key_sha256": "3c69ce5f5968913a45fc73bf8ae2f9957059c30354439fb1e4326ef7c04158bd",
+   "note": "\"believed to be […]\" is kept as \"thought to stay the whole year\", so the hedge stays.",
+   "rests_on": [
+    "wp:Movement/p1/s1"
+   ]
+  },
+  {
+   "bird": "Campylorhamphus trochilirostris",
+   "fact": "rng2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "That range is very large.",
+   "key_sha256": "713c0d81253aae9ee58d964616dd60644e384c57f79377e13669bda7fdf6bdf3",
+   "note": "The ground says \"It has a […].\"",
+   "rests_on": [
+    "wp:Status/p1/s2"
+   ]
+  },
+  {
+   "bird": "Campylorhamphus trochilirostris",
+   "fact": "rng3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "Through most of the range it is held to be uncommon to fairly common, but only locally. In Panama it is scarce, and high up as well.",
+   "key_sha256": "f8624256f5246acbc707c3b97082b2063c98ed61fd18c7605e805e94c4e2d1dc",
+   "note": "The ground says 'scarce in Panama […]', which means scarce at upper elevations anywhere. 'In Panama it is scarce, and high up as well' can be read as limiting the upper elevations to Panama.",
+   "rests_on": [
+    "wp:Status/p1/s4",
+    "wp:Status/p1/s5"
+   ]
+  },
+  {
+   "bird": "Campylorhamphus trochilirostris",
+   "fact": "con1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "By an estimate, at least 500,000 mature birds are alive. Their number is believed to be going down, though.",
+   "key_sha256": "63cb193f835fcbaea571edb551a6603aef416361b034d69fe611b51214a74b3e",
+   "note": "Matches 'an estimated population […]', keeping both 'estimated' and 'believed'.",
+   "rests_on": [
+    "wp:Status/p1/s2"
+   ]
+  },
+  {
+   "bird": "Campylorhamphus trochilirostris",
+   "fact": "con2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "No threat that presses on it right now has been found.",
+   "key_sha256": "4df026021c405775d57c93eb3736e53b3c5747212e7404e6a45c6c904a189b69",
+   "note": "'No immediate threats […]' is rendered plainly.",
+   "rests_on": [
+    "wp:Status/p1/s3"
+   ]
+  },
+  {
+   "bird": "Campylorhamphus trochilirostris",
+   "fact": "con3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "At least some of its populations are thought to be very sensitive when people disturb them.",
+   "key_sha256": "5bc277c53c498afe419631c01bb188b65b645f2fa70944d45789aa8bbac390c5",
+   "note": "Matches 'At least some […]', with the hedges kept.",
+   "rests_on": [
+    "wp:Status/p1/s6"
+   ]
+  },
+  {
+   "bird": "Campylorhamphus trochilirostris",
+   "fact": "ff1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its songs differ widely across its range. One song in Venezuela is a fast whinny that falls.",
+   "key_sha256": "5a64d5fdc08c5900e5582bcb5d7d732ae787f407a5434e4d551332a63002475d",
+   "note": "Matches 'songs vary widely […]' and 'One in Venezuela […]\"'.",
+   "rests_on": [
+    "wp:Vocalization/p1/s1",
+    "wp:Vocalization/p1/s2"
+   ]
+  },
+  {
+   "bird": "Campylorhamphus trochilirostris",
+   "fact": "ff1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The song of western Ecuador and Peru is made of fewer whistled notes, in a series that goes down and slows bit by bit.",
+   "key_sha256": "c26ebb90d7978ac74f1ee033d9da82e0c38660c655f8bcdb9bc7aeac4ae9c04d",
+   "note": "Matches 'In western Ecuador […]\"'.",
+   "rests_on": [
+    "wp:Vocalization/p1/s3"
+   ]
+  },
+  {
+   "bird": "Campylorhamphus trochilirostris",
+   "fact": "ff2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "When it nests depends very much on where it lives in its very large range.",
+   "key_sha256": "79455271033daaa7ae8c04cd3e7a5b6e751967c768119b85f081b534a09ccfd3",
+   "note": "Matches 'breeding seasons vary […]'.",
+   "rests_on": [
+    "wp:Breeding/p1/s1"
+   ]
+  },
+  {
+   "bird": "Campylorhamphus trochilirostris",
+   "fact": "ff2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In the north of Venezuela it nests from May to July, for instance; in the south of Brazil, from September to November.",
+   "key_sha256": "e90e9ed112122155e012a69cf20fdcf07f938e74e7f1ab3eeacc830073a528de",
+   "note": "Matches 'nests between May […]', with 'for instance' kept.",
+   "rests_on": [
+    "wp:Breeding/p1/s2"
+   ]
+  },
+  {
+   "bird": "Campylorhamphus trochilirostris",
+   "fact": "nam1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its scientific name is Campylorhamphus trochilirostris. It belongs to the subfamily Dendrocolaptinae, a part of the ovenbird family, the Furnariidae.",
+   "key_sha256": "564bbb22e41ad702c8ca0aae566d7a99e60a7fd0341129de45fd3b73968ed1bd",
+   "note": "Matches 'Campylorhamphus trochilirostris ... in the subfamily […]'.",
+   "rests_on": [
+    "wp:lead/p1/s1"
+   ]
+  },
+  {
+   "bird": "Campylorhamphus trochilirostris",
+   "fact": "subsp",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Subspecies: 12 subspecies",
+   "key_sha256": "554e149dd0132c71b62e12cbc71d8a649f8f9227d66f82e234222020bd25b7a4",
+   "note": "Matches 'The red-billed […]'.",
+   "rests_on": [
+    "wp:Taxonomy_and_systematics/p1/s1"
+   ]
+  },
+  {
+   "bird": "Campylorhamphus trochilirostris",
+   "fact": "nam2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Some of its subspecies are hard to tell apart.",
+   "key_sha256": "22e5474de20e3c3c8f778b07d5f4dcb3db92fe7ac557778b307c31e9d12780e1",
+   "note": "The ground says \"Some of the […]\"; the line says the same in plainer words.",
+   "rests_on": [
+    "wp:Taxonomy_and_systematics/p2/s3"
+   ]
+  },
+  {
+   "bird": "Campylorhamphus trochilirostris",
+   "fact": "nam2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A few more have been proposed, each to be split off from one that exists.",
+   "key_sha256": "c9c319ca31224ed31adfa9ddd73bc6bb19c54eb7537d6b53e0e4cce0db7e81e4",
+   "note": "The ground says \"a small number […]\". \"A few more have been proposed\" keeps both the small number and the hedge.",
+   "rests_on": [
+    "wp:Taxonomy_and_systematics/p2/s4"
+   ]
+  },
+  {
+   "bird": "Campylorhamphus trochilirostris",
+   "fact": "nam3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "At times it was counted as one species with the black-billed scythebill, and also as that bird’s sister species. Genetic data indicate that it is neither.",
+   "key_sha256": "f35b95f80e0ede45de6c60e207e95cbc5c48f0f5a23ab7d07ea96f096c16c4e9",
+   "note": "The ground says the two birds \"have at times […]\". The line keeps \"at times\" and \"indicate\".",
+   "rests_on": [
+    "wp:Taxonomy_and_systematics/p2/s1"
+   ]
+  },
+  {
+   "bird": "Campylorhamphus trochilirostris",
+   "fact": "nam3b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A further suggestion: its sister species is the curve-billed scythebill.",
+   "key_sha256": "f1a6d122ac55448e8a2129c204604431a2614175a3c3aaaebeaca7dafb3c8117",
+   "note": "The ground says the two \"have also been […]\". The line frames it as a suggestion, so the hedge is kept.",
+   "rests_on": [
+    "wp:Taxonomy_and_systematics/p2/s2"
+   ]
+  },
+  {
+   "bird": "Campylorhamphus trochilirostris",
+   "fact": "nf-span",
+   "kind": "none",
+   "round": "601",
+   "verdict": "true",
+   "line": "Looked for, and not found: a wingspan. Read for it: Wikipedia, “Red-billed scythebill”, the revision of 15 November 2026: no sentence, list, caption or box gives one. Wikidata, item Q1078618, as it stood on 21 August 2026: no wingspan.",
+   "key_sha256": "bd928c999215da78ff6fbc83819c13e87ceee28299d2e6f18665e718a77bf2e3",
+   "note": "No sentence, list, caption or box of the article gives a wingspan; it gives only length (22 to 28 cm) and weight. The Wikidata statements read have no P2050."
+  },
+  {
+   "bird": "Campylorhamphus trochilirostris",
+   "fact": "note-1",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "These are elevations: how high the land lies where the bird lives.",
+   "key_sha256": "1f20a1e92f2f694b2c64422afdd4b29e763437db5264b121b135b586a3498a66",
+   "note": "The rows rest on \"In elevation it […] ... reaches 1,900 m ... in Ecuador and […] ... in Venezuela\". These are indeed elevations where the bird occurs.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p2/s4",
+    "wp:Distribution_and_habitat/p2/s4",
+    "wp:Distribution_and_habitat/p2/s4"
+   ]
+  },
+  {
+   "bird": "Campylorhamphus trochilirostris",
+   "fact": "note-2",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "Filled only for one sentence of Wikipedia’s, which names the nine lands of the first line below. The third line says what the map cannot show: in most of its range the bird is found only locally, and in Panama and high up it is scarce.",
+   "key_sha256": "b8c4bf152a0317ed0eb8652b180761d1116a49361f9b92c0b9e1d7025c7b9b37",
+   "note": "The map's fills rest on the one sentence \"It is found […], ... and Venezuela\", which names nine lands. The third line matches \"uncommon to fairly […]\" and \"scarce in Panama […]\".",
+   "rests_on": [
+    "wp:lead/p1/s2",
+    "wp:lead/p1/s2",
+    "wp:Status/p1/s4",
+    "wp:Status/p1/s5"
+   ]
+  },
+  {
+   "bird": "Campylorhamphus trochilirostris",
+   "fact": "map-1",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the areas “Argentina”, “Bolivia”, “Brazil”, “Colombia”, “Ecuador”, “Panama”, “Paraguay”, “Peru” and “Venezuela” are filled and listed under “Lives”, for these words of Wikipedia’s: “Argentina, Bolivia, Brazil, Colombia, Ecuador, Panama, Paraguay, Peru, and Venezuela”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "cb0f358cad7ee0139e2a6b24caf4a07cfd8520b3df9601aa5168947638b0ddde",
+   "note": "The sentence \"It is found […]\" names each land as a place of the bird, with no hedge.",
+   "rests_on": [
+    "wp:lead/p1/s2"
+   ]
+  },
+  {
+   "bird": "Campylorhamphus trochilirostris",
+   "fact": "status-read-1",
+   "kind": "status",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wikidata gives this bird the Red List status “least concern” (from the Red List’s edition of 2021). The sentence of Wikipedia’s given as the ground states no other Red List status of the bird, and no newer year for its Red List status: the page need not show it beside Wikidata’s.",
+   "key_sha256": "01425680f947f053000360fe70593d1ddf08da2de52b2b9abe1c4bd4a95e8903",
+   "note": "The sentence \"The IUCN has […]\" states the same status and gives no year.",
+   "rests_on": [
+    "wp:Status/p1/s1"
+   ]
+  },
+  {
+   "bird": "Campylorhamphus trochilirostris",
+   "fact": "label-1",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "The long, curved bill",
+   "key_sha256": "6660db80282b4137aaab308103a12bd96fc21a023f4e288d5eaaedb0dc8146db",
+   "note": "The lines under the title describe the bill: \"very long, slim […]\", its colours in adults, and the juvenile's shorter bill. The title claims nothing beyond these.",
+   "rests_on": [
+    "wp:Description/p1/s2",
+    "wp:Description/p1/s4",
+    "wp:Description/p1/s12",
+    "wp:Description/p1/s13"
+   ]
+  },
+  {
+   "bird": "Campylorhamphus trochilirostris",
+   "fact": "label-2",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Size and look",
+   "key_sha256": "1f438902a990f32c177f93bd5a4e9c4d750d1b8045dee9655ecf37c70bdfa31d",
+   "note": "The title stands over the length (22 to 28 cm), the weight (30 to 55 g) and the plumage, iris and leg colours. 'Size and look' claims nothing beyond these.",
+   "rests_on": [
+    "wp:Description/p1/s1",
+    "wp:Description/p1/s1",
+    "wp:Description/p1/s3",
+    "wp:Description/p1/s13",
+    "wp:Description/p1/s4",
+    "wp:Description/p1/s5",
+    "wp:Description/p1/s7",
+    "wp:Description/p1/s4",
+    "wp:Description/p1/s9",
+    "wp:Description/p1/s10",
+    "wp:Description/p1/s4",
+    "wp:Description/p1/s12"
+   ]
+  },
+  {
+   "bird": "Campylorhamphus trochilirostris",
+   "fact": "label-3",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Usually there are two.",
+   "key_sha256": "d73c761ed8ae8d2f115b6f403afab1a7dafbec66a5ce770d53db56cb252ac654",
+   "note": "The source says 'one to three […]', and the line keeps the hedge 'usually'.",
+   "rests_on": [
+    "wp:Breeding/p1/s4"
+   ]
+  },
+  {
+   "bird": "Campylorhamphus trochilirostris",
+   "fact": "label-4",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the game card, the nest is:",
+   "key_sha256": "ab247ea35f3b4496bdfdaa891b8f27a7c4b64e6c1a4f7c075638a52eb3e58d19",
+   "note": "The game card prints 'nest: cavity', and the line only introduces that.",
+   "rests_on": [
+    "card:nest"
+   ]
+  },
+  {
+   "bird": "Campylorhamphus trochilirostris",
+   "fact": "label-5",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "A song from north-eastern Brazil, in Wikipedia’s words",
+   "key_sha256": "a09c2b6c29f5172af626bf43191e3e2b663b88360c16fea020e2c0a79643b61f",
+   "note": "The source says 'In northeastern Brazil […]'\"'. The label names the place and the kind of sound as the sentence does.",
+   "rests_on": [
+    "wp:Vocalization/p1/s4"
+   ]
+  },
+  {
+   "bird": "Campylorhamphus trochilirostris",
+   "fact": "voice1b",
+   "kind": "say",
+   "round": "602",
+   "verdict": "true",
+   "line": "It has calls of various kinds as well.",
+   "key_sha256": "fc5b829ff4717b841cdcba7398bf3c5e8f59b672563c1ccbe040ac80096710e5",
+   "note": "\"Makes a variety […]\" carries \"calls of various kinds as well\"; \"also\" matches \"as well\".",
+   "rests_on": [
+    "wp:Vocalization/p1/s5"
+   ]
+  },
+  {
+   "bird": "Campylorhamphus trochilirostris",
+   "fact": "which",
+   "kind": "say",
+   "round": "602",
+   "verdict": "true",
+   "line": "Each of the nine lands is filled whole for its name alone: the sentence does not say where in a land the bird lives. Panama is filled like the others, though the bird is scarce there.",
+   "key_sha256": "f09d6fcf03deb10fb362afb15a12a1f4fb25836b0be1d7b99c0b5dc4b32e1088",
+   "note": "The sentence only lists the nine countries (\"It is found […], … and Venezuela\") and says nothing of where in each one, so all are filled whole. \"It is scarce […]\" carries the remark about Panama.",
+   "rests_on": [
+    "wp:lead/p1/s2",
+    "wp:Status/p1/s5"
+   ]
+  },
+  {
+   "bird": "Campylorhamphus trochilirostris",
+   "fact": "rng3",
+   "kind": "say",
+   "round": "602",
+   "verdict": "true",
+   "line": "Through most of the range it is held to be uncommon to fairly common, but only locally. It is a scarce bird in Panama. At upper elevations it is scarce too.",
+   "key_sha256": "21783a5f5042d548f4784ae2fa83f7abd70824c4c4c968053d70873d54d25bab",
+   "note": "\"Considered uncommon to […]\" matches \"held to be … but only locally\" through most of the range. \"Scarce in Panama […]\" is split faithfully into two sentences.",
+   "rests_on": [
+    "wp:Status/p1/s4",
+    "wp:Status/p1/s5"
+   ]
+  },
+  {
+   "bird": "Campylorhamphus trochilirostris",
+   "fact": "note-2",
+   "kind": "note",
+   "round": "602",
+   "verdict": "true",
+   "line": "Filled only for one sentence of Wikipedia’s, which names the nine lands of the first line below. The third line says what the map cannot show: in most of its range the bird is found only locally, and in Panama and high up it is scarce.",
+   "key_sha256": "b1fe986feeaab7c4a6762c3b416afc494e2b1b3ffebefa5ac5db1a6edcd692d1",
+   "note": "The map rests on the one sentence listing the nine countries, which is the first line below. The third line's content (\"though local, over […]\") is summed up fairly as found only locally in most of the range and scarce in Panama and high up.",
+   "rests_on": [
+    "wp:lead/p1/s2",
+    "wp:lead/p1/s2",
+    "wp:Status/p1/s4",
+    "wp:Status/p1/s5"
+   ]
+  },
+  {
+   "bird": "Campylorhamphus trochilirostris",
+   "fact": "which",
+   "kind": "say",
+   "round": "603",
+   "verdict": "true",
+   "line": "Each of the nine lands is filled whole for its name alone: the sentence does not say where in a land the bird lives. Panama is filled like the others, though the bird is scarce there.",
+   "key_sha256": "afa82ffce819b4c787c2bcd9fac27a153e1d5fbea507d37049a7ab58b807a22d",
+   "note": "The sentence “It is found […], … and Venezuela” names only the lands and says nothing of where within them the bird lives. “It is scarce […]” carries the claim that the bird is scarce in Panama.",
+   "rests_on": [
+    "wp:lead/p1/s2",
+    "wp:Status/p1/s5"
+   ]
+  },
+  {
+   "bird": "Campylorhamphus trochilirostris",
+   "fact": "note-2",
+   "kind": "note",
+   "round": "603",
+   "verdict": "true",
+   "line": "Filled only for one sentence of Wikipedia’s, which names the nine lands of the first line below. The third line says what the map cannot show: in most of its range the bird is found only locally, and in Panama and high up it is scarce.",
+   "key_sha256": "b26f14e5e8673ffc6e54c146af258a02537341ad05637aadceffffd14ddb7c2a",
+   "note": "The nine lands match “It is found […], … and Venezuela.” “Found only locally in most of its range” rests on “though local, over […]”, and the Panama claim on “scarce in Panama […]”; the note drops the “uncommon to fairly common” part, which is an omission, not a fault.",
+   "rests_on": [
+    "wp:lead/p1/s2",
+    "wp:lead/p1/s2",
+    "wp:Status/p1/s4",
+    "wp:Status/p1/s5"
+   ]
+  },
+  {
+   "bird": "Campylorhamphus trochilirostris",
+   "fact": "map-1",
+   "kind": "map",
+   "round": "603",
+   "verdict": "true",
+   "line": "On the map the areas “Panama”, “Venezuela”, “Colombia”, “Ecuador”, “Peru”, “Brazil”, “Bolivia”, “Paraguay” and “Argentina” are filled and listed under “Lives”, for these words of Wikipedia’s: “Argentina, Bolivia, Brazil, Colombia, Ecuador, Panama, Paraguay, Peru, and Venezuela”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "0edb49e827e4b68e7ccb32daefb2658a962d3fe4ebbc0d2a92a4adbaa604983a",
+   "note": "“It is found […]” names each of the nine lands as a place where the bird lives, without a hedge, so all nine carry the “Lives” fill.",
+   "rests_on": [
+    "wp:lead/p1/s2"
+   ]
+  }
+ ]
+}

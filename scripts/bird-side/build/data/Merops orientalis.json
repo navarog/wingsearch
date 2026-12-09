@@ -1,0 +1,1322 @@
+{
+ "schema": "bird-side/1",
+ "scientific": "Merops orientalis",
+ "common": "Green Bee-Eater",
+ "card": {
+  "id": 398,
+  "common": "Green Bee-Eater",
+  "set": "asia",
+  "points": 4.0,
+  "wingspan_cm": 29,
+  "egg_limit": 3.0,
+  "nest": "wild",
+  "habitats": [
+   "forest",
+   "grassland",
+   "wetland"
+  ],
+  "food": {
+   "invertebrate": 3
+  },
+  "food_or": false,
+  "food_alt": false,
+  "continents": [
+   "Asia",
+   "Africa"
+  ],
+  "fact_line": "These insectivores often roost in large groups.",
+  "power": "If there is at least 1 bird on the tray that has [invertebrate] in its food cost, tuck 1 of them behind this bird.",
+  "color": "brown",
+  "predator": false,
+  "from": "the site’s repository (github.com/navarog/wingsearch), src/assets/data/master.json at commit a9ccdc7 of its master branch (4 Dec 2026, 18:32 UTC)"
+ },
+ "names": [],
+ "headings": [
+  {
+   "id": "s",
+   "volume": "legge1880-1",
+   "leaf": 397,
+   "page": "309",
+   "lines": [
+    [
+     397,
+     0
+    ],
+    [
+     397,
+     1
+    ]
+   ],
+   "parts": [
+    {
+     "leaf": 397,
+     "page": "309",
+     "text_layer": "MEROPS” VIRIDIS, (THE GREEN BEE-EATER.)",
+     "text": "MEROPS VIRIDIS. (THE GREEN BEE-EATER.)",
+     "differences": [
+      {
+       "text_layer": "MEROPS” VIRIDIS,",
+       "scan": "MEROPS VIRIDIS."
+      }
+     ]
+    }
+   ],
+   "level": "species",
+   "speaks_of": "“The Green Bee-eater”, Merops viridis: the card’s bird by its English name, under an older species name; “Merops orientalis, Lath.” is the second of the names the book lists under the heading",
+   "scan": "https://archive.org/details/historyofbirdsof01legg/page/n396/mode/1up",
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  }
+ ],
+ "items": [
+  {
+   "id": "habitat2",
+   "kind": "quotation",
+   "volume": "legge1880-1",
+   "leaf": 398,
+   "page": "310",
+   "lines": [
+    [
+     398,
+     24
+    ],
+    [
+     398,
+     25
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 398,
+     "page": "310",
+     "text_layer": "It is most abundant about open scrubby land near the sea-coast round the north of the island and along the south-east and eastern sea-boards.",
+     "text": "It is most abundant about open scrubby land near the sea-coast round the north of the island and along the south-east and eastern sea-boards.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/historyofbirdsof01legg/page/n397/mode/1up",
+   "scans": [
+    "https://archive.org/details/historyofbirdsof01legg/page/n397/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "habitat3",
+   "kind": "quotation",
+   "volume": "legge1880-1",
+   "leaf": 398,
+   "page": "310",
+   "lines": [
+    [
+     398,
+     44
+    ],
+    [
+     398,
+     47
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 398,
+     "page": "310",
+     "text_layer": "In the Deccan and Khandala district it is common according to Mr. Fairbank, and the same is true as regards the north-west of India; for Mr. Adam records it as very plentiful about the Sambhur Lake, and Mr. Hume found it pretty common all the year round in Upper Sindh, though comparatively rare in Lower Sindh.",
+     "text": "In the Deccan and Khandala district it is common according to Mr. Fairbank, and the same is true as regards the north-west of India; for Mr. Adam records it as very plentiful about the Sambhur Lake, and Mr. Hume found it pretty common all the year round in Upper Sindh, though comparatively rare in Lower Sindh.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/historyofbirdsof01legg/page/n397/mode/1up",
+   "scans": [
+    "https://archive.org/details/historyofbirdsof01legg/page/n397/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "range11",
+   "kind": "quotation",
+   "volume": "legge1880-1",
+   "leaf": 399,
+   "page": "311",
+   "lines": [
+    [
+     399,
+     1
+    ],
+    [
+     399,
+     2
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 399,
+     "page": "311",
+     "text_layer": "Westward of India it extends through Beluchistan and Persia to Northern Africa, and there is not uncommonly found in Egypt, Nubia, and Abyssinia.",
+     "text": "Westward of India it extends through Beluchistan and Persia to Northern Africa, and there is not uncommonly found in Egypt, Nubia, and Abyssinia.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/historyofbirdsof01legg/page/n398/mode/1up",
+   "scans": [
+    "https://archive.org/details/historyofbirdsof01legg/page/n398/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "food1",
+   "kind": "quotation",
+   "volume": "legge1880-1",
+   "leaf": 399,
+   "page": "311",
+   "lines": [
+    [
+     399,
+     3
+    ],
+    [
+     399,
+     5
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 399,
+     "page": "311",
+     "text_layer": "Habits.—This is one of the most charmingly fearless little birds in Ceylon; unlike the last it is very terrestrial in its habits, perching all day on some little bush or low stick near the ground, and sallying out like a Flycatcher after its food, when it at once returns to its perch or sweeps off to another close by.",
+     "text": "Habits.—This is one of the most charmingly fearless little birds in Ceylon; unlike the last it is very terrestrial in its habits, perching all day on some little bush or low stick near the ground, and sallying out like a Flycatcher after its food, when it at once returns to its perch or sweeps off to another close by.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/historyofbirdsof01legg/page/n398/mode/1up",
+   "scans": [
+    "https://archive.org/details/historyofbirdsof01legg/page/n398/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "habits3",
+   "kind": "quotation",
+   "volume": "legge1880-1",
+   "leaf": 399,
+   "page": "311",
+   "lines": [
+    [
+     399,
+     5
+    ],
+    [
+     399,
+     7
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 399,
+     "page": "311",
+     "text_layer": "It is generally found in pairs, or three or four in scattered company, which frequent roadsides and dry open ground of all description where they can find objects to take up their watch upon.",
+     "text": "It is generally found in pairs, or three or four in scattered company, which frequent roadsides and dry open ground of all description where they can find objects to take up their watch upon.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/historyofbirdsof01legg/page/n398/mode/1up",
+   "scans": [
+    "https://archive.org/details/historyofbirdsof01legg/page/n398/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "habitat4",
+   "kind": "quotation",
+   "volume": "legge1880-1",
+   "leaf": 399,
+   "page": "311",
+   "lines": [
+    [
+     399,
+     7
+    ],
+    [
+     399,
+     10
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 399,
+     "page": "311",
+     "text_layer": "About Trincomalie, and, in fact, anywhere on the sea-coast of the eastern side of the island, it is very fond of the sandy scrubby wastes lining the sea-beach, and is so tame that it may be almost knocked down witha stick, so near an approach will it allow before taking wing.",
+     "text": "About Trincomalie, and, in fact, anywhere on the sea-coast of the eastern side of the island, it is very fond of the sandy scrubby wastes lining the sea-beach, and is so tame that it may be almost knocked down with a stick, so near an approach will it allow before taking wing.",
+     "differences": [
+      {
+       "text_layer": "witha stick",
+       "scan": "with a stick"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/historyofbirdsof01legg/page/n398/mode/1up",
+   "scans": [
+    "https://archive.org/details/historyofbirdsof01legg/page/n398/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "habits4",
+   "kind": "quotation",
+   "volume": "legge1880-1",
+   "leaf": 399,
+   "page": "311",
+   "lines": [
+    [
+     399,
+     11
+    ],
+    [
+     399,
+     14
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 399,
+     "page": "311",
+     "text_layer": "It roosts in little colonies, retirmg early to rest and congregating in close company; it resorts usually to the same tree, round which much noisy preparation goes on—flying up and wheeling round, alighting on a neighbouring tree-top and then returning, after which the little flock will start out again from the branches and make another little detour, keeping up all the while a continuous clamour.",
+     "text": "It roosts in little colonies, retiring early to rest and congregating in close company; it resorts usually to the same tree, round which much noisy preparation goes on—flying up and wheeling round, alighting on a neighbouring tree-top and then returning, after which the little flock will start out again from the branches and make another little detour, keeping up all the while a continuous clamour.",
+     "differences": [
+      {
+       "text_layer": "retirmg",
+       "scan": "retiring"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/historyofbirdsof01legg/page/n398/mode/1up",
+   "scans": [
+    "https://archive.org/details/historyofbirdsof01legg/page/n398/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "food3",
+   "kind": "quotation",
+   "volume": "legge1880-1",
+   "leaf": 399,
+   "page": "311",
+   "lines": [
+    [
+     399,
+     17
+    ],
+    [
+     399,
+     18
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 399,
+     "page": "311",
+     "text_layer": "It usually preys on small flies or minute Coleoptera, avoiding large dragonflies and other giants of the insect kingdom, upon which the last species feasts and beats to death in the manner aforementioned.",
+     "text": "It usually preys on small flies or minute Coleoptera, avoiding large dragonflies and other giants of the insect kingdom, upon which the last species feasts and beats to death in the manner aforementioned.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/historyofbirdsof01legg/page/n398/mode/1up",
+   "scans": [
+    "https://archive.org/details/historyofbirdsof01legg/page/n398/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "range12",
+   "kind": "quotation",
+   "volume": "legge1880-1",
+   "leaf": 399,
+   "page": "311",
+   "lines": [
+    [
+     399,
+     23
+    ],
+    [
+     399,
+     23
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 399,
+     "page": "311",
+     "text_layer": "Nidification.—This Bee-eater breeds in the sand hills at Hambantota and other similar localities in Ceylon.",
+     "text": "Nidification.—This Bee-eater breeds in the sand hills at Hambantota and other similar localities in Ceylon.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/historyofbirdsof01legg/page/n398/mode/1up",
+   "scans": [
+    "https://archive.org/details/historyofbirdsof01legg/page/n398/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "size9",
+   "kind": "quotation",
+   "volume": "legge1880-1",
+   "leaf": 399,
+   "page": "311",
+   "lines": [
+    [
+     399,
+     26
+    ],
+    [
+     399,
+     29
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 399,
+     "page": "311",
+     "text_layer": "It cuts the hole, after the manner of the last species, with its bill, scraping away the loose earth with its little feet, and sometimes excavates to a depth of 5 feet, the passage increasing in width and often, according to Mr. Adam, declining at an angle of 30° from the entrance to the egg-cavity, which is about 34 inches in width.",
+     "text": "It cuts the hole, after the manner of the last species, with its bill, scraping away the loose earth with its little feet, and sometimes excavates to a depth of 5 feet, the passage increasing in width and often, according to Mr. Adam, declining at an angle of 30° from the entrance to the egg-cavity, which is about 3½ inches in width.",
+     "differences": [
+      {
+       "text_layer": "about 34 inches",
+       "scan": "about 3½ inches"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/historyofbirdsof01legg/page/n398/mode/1up",
+   "scans": [
+    "https://archive.org/details/historyofbirdsof01legg/page/n398/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "nest5",
+   "kind": "quotation",
+   "volume": "legge1880-1",
+   "leaf": 399,
+   "page": "311",
+   "lines": [
+    [
+     399,
+     29
+    ],
+    [
+     399,
+     31
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 399,
+     "page": "311",
+     "text_layer": "No nestingmaterials are used, the eggs, which vary from three or four (the usual number) to seven, being laid on the bare ground.",
+     "text": "No nesting-materials are used, the eggs, which vary from three or four (the usual number) to seven, being laid on the bare ground.",
+     "differences": [
+      {
+       "text_layer": "nestingmaterials",
+       "scan": "nesting-materials"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/historyofbirdsof01legg/page/n398/mode/1up",
+   "scans": [
+    "https://archive.org/details/historyofbirdsof01legg/page/n398/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "size10",
+   "kind": "quotation",
+   "volume": "legge1880-1",
+   "leaf": 399,
+   "page": "311",
+   "lines": [
+    [
+     399,
+     31
+    ],
+    [
+     399,
+     32
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 399,
+     "page": "311",
+     "text_layer": "The average size of a large series is 0:78 by 0:7 inch.",
+     "text": "The average size of a large series is 0·78 by 0·7 inch.",
+     "differences": [
+      {
+       "text_layer": "0:78 by 0:7",
+       "scan": "0·78 by 0·7"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/historyofbirdsof01legg/page/n398/mode/1up",
+   "scans": [
+    "https://archive.org/details/historyofbirdsof01legg/page/n398/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "name9",
+   "kind": "quotation",
+   "volume": "legge1880-1",
+   "leaf": 397,
+   "page": "309",
+   "lines": [
+    [
+     397,
+     15
+    ],
+    [
+     397,
+     17
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 397,
+     "page": "309",
+     "text_layer": "The Common Indian Bee-eater (Jerdon); Flycatcher, Europeans in India and Ceylon; Hurrial, Patringa, Hind.; Bansputtee, lit. “ Bamboo-leaf,’ Bengal; Chinna passeriki, Tel., lit. “Small green bird” (Jerd.); Mo-na-gyee, Arracan (Blyth).",
+     "text": "The Common Indian Bee-eater (Jerdon); Flycatcher, Europeans in India and Ceylon; Hurrial, Patringa, Hind.; Bansputtee, lit. “ Bamboo-leaf,” Bengal; Chinna passeriki, Tel., lit. “Small green bird” (Jerd.); Mo-na-gyee, Arracan (Blyth).",
+     "differences": [
+      {
+       "text_layer": "Bamboo-leaf,’",
+       "scan": "Bamboo-leaf,”"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/historyofbirdsof01legg/page/n396/mode/1up",
+   "scans": [
+    "https://archive.org/details/historyofbirdsof01legg/page/n396/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "name10",
+   "kind": "quotation",
+   "volume": "legge1880-1",
+   "leaf": 397,
+   "page": "309",
+   "lines": [
+    [
+     397,
+     18
+    ],
+    [
+     397,
+     18
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 397,
+     "page": "309",
+     "text_layer": "Kurumenne kurulla, Sinhalese; Kattalan kuruvi, ‘Tamils in Ceylon.",
+     "text": "Kurumenne kurulla, Sinhalese; Kattalan kuruvi, Tamils in Ceylon.",
+     "differences": [
+      {
+       "text_layer": "‘Tamils",
+       "scan": "Tamils"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/historyofbirdsof01legg/page/n396/mode/1up",
+   "scans": [
+    "https://archive.org/details/historyofbirdsof01legg/page/n396/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "size11",
+   "kind": "quotation",
+   "volume": "legge1880-1",
+   "leaf": 397,
+   "page": "309",
+   "lines": [
+    [
+     397,
+     19
+    ],
+    [
+     397,
+     20
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 397,
+     "page": "309",
+     "text_layer": "Adult male and female. Length 9-5 to 10°5 inches, according to length of tail; wing 3-6 to 3-8; tail 5-1, central feathers 2:0 to 2:3 longer than rest; tarsus 0°4; middle toe and claw 0-6; bill to gape 1:4 to 1-55.",
+     "text": "Adult male and female. Length 9·5 to 10·5 inches, according to length of tail; wing 3·6 to 3·8; tail 5·1, central feathers 2·0 to 2·3 longer than rest; tarsus 0·4; middle toe and claw 0·6; bill to gape 1·4 to 1·55.",
+     "differences": [
+      {
+       "text_layer": "9-5 to 10°5",
+       "scan": "9·5 to 10·5"
+      },
+      {
+       "text_layer": "wing 3-6 to 3-8",
+       "scan": "wing 3·6 to 3·8"
+      },
+      {
+       "text_layer": "tail 5-1",
+       "scan": "tail 5·1"
+      },
+      {
+       "text_layer": "2:0 to 2:3",
+       "scan": "2·0 to 2·3"
+      },
+      {
+       "text_layer": "tarsus 0°4",
+       "scan": "tarsus 0·4"
+      },
+      {
+       "text_layer": "claw 0-6",
+       "scan": "claw 0·6"
+      },
+      {
+       "text_layer": "1:4 to 1-55",
+       "scan": "1·4 to 1·55"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/historyofbirdsof01legg/page/n396/mode/1up",
+   "scans": [
+    "https://archive.org/details/historyofbirdsof01legg/page/n396/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 7 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "range13",
+   "kind": "quotation",
+   "volume": "legge1880-1",
+   "leaf": 398,
+   "page": "310",
+   "lines": [
+    [
+     398,
+     23
+    ],
+    [
+     398,
+     24
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 398,
+     "page": "310",
+     "text_layer": "Distribution —The Green Bee-eater is a resident species and very numerous in all the dry parts of the low country.",
+     "text": "Distribution.—The Green Bee-eater is a resident species and very numerous in all the dry parts of the low country.",
+     "differences": [
+      {
+       "text_layer": "Distribution —The",
+       "scan": "Distribution.—The"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/historyofbirdsof01legg/page/n397/mode/1up",
+   "scans": [
+    "https://archive.org/details/historyofbirdsof01legg/page/n397/mode/1up"
+   ],
+   "cut": {
+    "start": true,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "range14",
+   "kind": "quotation",
+   "volume": "legge1880-1",
+   "leaf": 398,
+   "page": "310",
+   "lines": [
+    [
+     398,
+     41
+    ],
+    [
+     398,
+     42
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 398,
+     "page": "310",
+     "text_layer": "This species is spread all over India, extending into Burmah, Tenasserim, Arrakan, and the Indo-Chinese countries.",
+     "text": "This species is spread all over India, extending into Burmah, Tenasserim, Arrakan, and the Indo-Chinese countries.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/historyofbirdsof01legg/page/n397/mode/1up",
+   "scans": [
+    "https://archive.org/details/historyofbirdsof01legg/page/n397/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "voice2",
+   "kind": "quotation",
+   "volume": "legge1880-1",
+   "leaf": 399,
+   "page": "311",
+   "lines": [
+    [
+     399,
+     14
+    ],
+    [
+     399,
+     16
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 399,
+     "page": "311",
+     "text_layer": "Its note is a sweet little chirrup, unlike the loud voice of the last species. It is either uttered when the bird is perched or when it is sailing along in pursuit of an insect, which it seizes with an audible snap of its bill.",
+     "text": "Its note is a sweet little chirrup, unlike the loud voice of the last species. It is either uttered when the bird is perched or when it is sailing along in pursuit of an insect, which it seizes with an audible snap of its bill.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/historyofbirdsof01legg/page/n398/mode/1up",
+   "scans": [
+    "https://archive.org/details/historyofbirdsof01legg/page/n398/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  }
+ ],
+ "page": {
+  "new_layout": {
+   "all": {
+    "items": [
+     "habitat2",
+     "habitat3",
+     "range11",
+     "food1",
+     "habits3",
+     "habitat4",
+     "habits4",
+     "food3",
+     "range12",
+     "size9",
+     "nest5",
+     "size10",
+     "name9",
+     "name10",
+     "size11",
+     "range13",
+     "range14",
+     "voice2"
+    ]
+   }
+  }
+ },
+ "left_out": [],
+ "dropped": [
+  {
+   "item": "name1",
+   "leaf": 397,
+   "parts": [
+    "Nat. i. p. 182 (1766); Bonn."
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "name2",
+   "leaf": 397,
+   "parts": [
+    [
+     "Orn. pt. i. p.",
+     "Blyth, Cat."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "name3",
+   "leaf": 397,
+   "parts": [
+    [
+     "B. no. 236, p.",
+     "Ann. & Mag."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "name4",
+   "leaf": 397,
+   "parts": [
+    "Hist. 1853, xii. p. 173; Horsf. & Moore, Cat."
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "name5",
+   "leaf": 397,
+   "parts": [
+    [
+     "E. I. Co. p.",
+     "Adam, Str."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "name6",
+   "leaf": 397,
+   "parts": [
+    [
+     "Feath. 1873, p.",
+     "Oates, Str."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "range1",
+   "leaf": 397,
+   "parts": [
+    "Feath. 1876, p. 304; Dresser, B. of Europe, pt. 51 (1876)."
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "name7",
+   "leaf": 397,
+   "parts": [
+    "Le Guépier & gorge bleue, Levaill. pl. 10. p. 39."
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "size1",
+   "leaf": 397,
+   "parts": [
+    [
+     "Length 9-5 to",
+     "to 1-55."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "size2",
+   "leaf": 397,
+   "parts": [
+    [
+     "Tris scarlet; bill",
+     "scales whitish."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "size3",
+   "leaf": 397,
+   "parts": [
+    [
+     "Iris light red",
+     "blackish slate."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "name8",
+   "leaf": 397,
+   "parts": [
+    [
+     "Ceylonese specimens of",
+     "his name of"
+    ],
+    {
+     "leaf": 398,
+     "p": [
+      "ferrugineiceps: they are",
+      "in Madras."
+     ],
+     "joins": "continues"
+    }
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "habits1",
+   "leaf": 398,
+   "parts": [
+    [
+     "That the species",
+     "golden tinge."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "nest1",
+   "leaf": 398,
+   "parts": [
+    [
+     "I once shot a",
+     "tail-feathers half-grown."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "habitat1",
+   "leaf": 398,
+   "parts": [
+    [
+     "Perhaps the latter",
+     "adult character."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "size4",
+   "leaf": 398,
+   "parts": [
+    [
+     "As regards the",
+     "Ceylonese birds."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "size5",
+   "leaf": 398,
+   "parts": [
+    [
+     "Some Indian examples",
+     "my limit."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "size6",
+   "leaf": 398,
+   "parts": [
+    [
+     "The dimensions given",
+     "A. viridis."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "range2",
+   "leaf": 398,
+   "parts": [
+    [
+     "Concerning the species",
+     "with rufous."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "range3",
+   "leaf": 398,
+   "parts": [
+    [
+     "He further remarks",
+     "low country."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "habits2",
+   "leaf": 398,
+   "parts": [
+    [
+     "Its habitat seems",
+     "of climate."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "range4",
+   "leaf": 398,
+   "parts": [
+    [
+     "It is common",
+     "of Nattande."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "range5",
+   "leaf": 398,
+   "parts": [
+    [
+     "So much does",
+     "the hills."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "range6",
+   "leaf": 398,
+   "parts": [
+    [
+     "South of these",
+     "Yala districts."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "range7",
+   "leaf": 398,
+   "parts": [
+    [
+     "I have traced",
+     "the sea-coast."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "size7",
+   "leaf": 398,
+   "parts": [
+    [
+     "In the Eastern",
+     "in Ceylon."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "range8",
+   "leaf": 398,
+   "parts": [
+    [
+     "I conclude that",
+     "that part."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "range9",
+   "leaf": 398,
+   "parts": [
+    [
+     "It is common in the south",
+     "the hills."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "size8",
+   "leaf": 398,
+   "parts": [
+    [
+     "Mr. Fairbank procured",
+     "5000 feet."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "range10",
+   "leaf": 398,
+   "parts": [
+    "In Chota Nagpur it is one of the ‘most abundant of birds.”"
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "habitat5",
+   "leaf": 399,
+   "parts": [
+    [
+     "In the interior",
+     "village tanks."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "voice1",
+   "leaf": 399,
+   "parts": [
+    [
+     "Its note is a",
+     "last species."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "food2",
+   "leaf": 399,
+   "parts": [
+    [
+     "It is either",
+     "its bill."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "food4",
+   "leaf": 399,
+   "parts": [
+    [
+     "Jerdon says that",
+     "a Kingfisher."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "nest2",
+   "leaf": 399,
+   "parts": [
+    [
+     "I found the young",
+     "any nests."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "nest3",
+   "leaf": 399,
+   "parts": [
+    "The nesting-time is in April and May."
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "nest4",
+   "leaf": 399,
+   "parts": [
+    [
+     "Mr. Hume says",
+     "barren plain."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "nest6",
+   "leaf": 399,
+   "parts": [
+    [
+     "The eggs are",
+     "‘brilliantly glossy.”"
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  }
+ ],
+ "uses": [
+  "habitat2",
+  "habitat3",
+  "range11",
+  "food1",
+  "habits3",
+  "habitat4",
+  "habits4",
+  "food3",
+  "range12",
+  "size9",
+  "nest5",
+  "size10",
+  "name9",
+  "name10",
+  "size11",
+  "range13",
+  "range14",
+  "voice2"
+ ]
+}

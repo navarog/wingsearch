@@ -1,0 +1,822 @@
+{
+ "about": "A second reader’s verdict on every line, note, title and name of a page in sections. Each reading is held to the very words read: “key_sha256” is the SHA-256 of the line, then “ ⟵ ”, then the words it rests on joined by “ ¦ ” (sections.reading_key); the generator makes those words anew from the pinned sources and looks the hash up. “rests_on” names where those words stand. The grounds themselves are not kept (they may be sentences of Wikipedia’s); a reader’s note is kept with any row of five words or more of such a sentence cut short. Written by tools/sections_readings.py.",
+ "readings": [
+  {
+   "bird": "Caloenas nicobarica",
+   "fact": "lead1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Of all birds alive today, this one is sometimes called the nearest relative of two extinct birds: the dodo and the Rodrigues solitaire.",
+   "key_sha256": "47013ca91c67cb2de987e10730aa6843538011078292ca83d845f712483a055d",
+   "note": "Grounds: 'closest living relative […]' and 'sometimes called the […]'. The line keeps the hedge 'sometimes'.",
+   "rests_on": [
+    "wp:lead/p1/s2",
+    "wp:Taxonomy/p4/s1"
+   ]
+  },
+  {
+   "bird": "Caloenas nicobarica",
+   "fact": "lead1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The claim rests on a study of DNA. By its results this is one possibility, and a weak one; the sample it used was limited.",
+   "key_sha256": "69544de5c983a65dae54f435363479cf238e4f1041c3bd261723354549c77b19",
+   "note": "Grounds: 'cladistic analysis of […]' and 'one weak possibility […]'. 'A study of DNA' is a plainer wording of the same thing.",
+   "rests_on": [
+    "wp:Taxonomy/p4/s1",
+    "wp:Taxonomy/p4/s2"
+   ]
+  },
+  {
+   "bird": "Caloenas nicobarica",
+   "fact": "lead2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It is the only member of its genus, Caloenas, that is still alive. Beside it the genus holds two extinct birds, the Kanaka pigeon and the spotted green pigeon.",
+   "key_sha256": "be746cf1d7de30c36960ca69ab50257e11deca9f0dadd5ea337dc0c849fd9ab3",
+   "note": "Ground: 'the only living […]'.",
+   "rests_on": [
+    "wp:lead/p1/s2"
+   ]
+  },
+  {
+   "bird": "Caloenas nicobarica",
+   "fact": "lead3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The little evidence there is suggests that this pigeon has been distinct from every other living thing since some time between 56 and 34 million years ago, most likely.",
+   "key_sha256": "6e43933902a0ac2d7507215328ecb5a5c2fc2f753debc9e07dd7026fa79dbde2",
+   "note": "Ground: 'what little evidence […]'. The line keeps both 'suggests' and 'most likely'.",
+   "rests_on": [
+    "wp:Taxonomy/p8/s3"
+   ]
+  },
+  {
+   "bird": "Caloenas nicobarica",
+   "fact": "len",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "How long: 32–35 cm",
+   "key_sha256": "be84f7ca65565b006cd31f8715e5429d77f5efa03cec4e3bab408f97d8a92fe0",
+   "note": "Ground: 'measuring 32–35 […]'.",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Caloenas nicobarica",
+   "fact": "w-f",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "A female’s weight: 490–600 g",
+   "key_sha256": "b62cfe9d880f818be88d1f0f3c6c9e774f9723d12a22029eefc83541e339e551",
+   "note": "Ground: 'Females, weighing 490 […]'.",
+   "rests_on": [
+    "wp:Description/p2/s1"
+   ]
+  },
+  {
+   "bird": "Caloenas nicobarica",
+   "fact": "w-m",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "A male’s weight: 460–525 g",
+   "key_sha256": "ac615b4816584aa2009fd41d1e34d6b8305eeeaa6f864e83ff8ece1dfb5efdab",
+   "note": "Ground: 'the 460–525 […]'.",
+   "rests_on": [
+    "wp:Description/p2/s1"
+   ]
+  },
+  {
+   "bird": "Caloenas nicobarica",
+   "fact": "look1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Head and upper neck are grey. The neck feathers then pass into long hackles of green and copper. The short tail is pure white; all its other feathers are metallic green, and look black in dull light.",
+   "key_sha256": "a51f0f21cc8cc8115edcf50e9579aa1ec8ec941e7a0e30ab537b088a17ddc9f3",
+   "note": "Grounds: 'head is grey […]' and 'rest of its […]'. 'Long' is carried by 'elongated neck feathers'.",
+   "rests_on": [
+    "wp:Description/p1/s2",
+    "wp:Description/p1/s3",
+    "wp:Description/p1/s4",
+    "wp:Taxonomy/p3/s1"
+   ]
+  },
+  {
+   "bird": "Caloenas nicobarica",
+   "fact": "look1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its dark bill has a small blackish knob. Feet and legs are strong, and dull red.",
+   "key_sha256": "7dbc9f3e2c6b79f5897cca5660cdf6b6ef461938906af55cae04519869eb2adc",
+   "note": "Ground: 'The cere of […]'.",
+   "rests_on": [
+    "wp:Description/p1/s5"
+   ]
+  },
+  {
+   "bird": "Caloenas nicobarica",
+   "fact": "look2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A female’s underparts are browner, her hackles shorter and the knob on her bill smaller. A young bird has a black tail and almost none of the metallic shine.",
+   "key_sha256": "df88016f3a96fb0f157646647d819cb5310a4cff0ed8a3d5159ef25579330659",
+   "note": "Grounds: 'smaller bill knob […]' and 'Immature birds have […]'.",
+   "rests_on": [
+    "wp:Description/p2/s1",
+    "wp:Description/p2/s2"
+   ]
+  },
+  {
+   "bird": "Caloenas nicobarica",
+   "fact": "hab1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its home is on small islands and near coasts.",
+   "key_sha256": "c4439a1cc695efa9650f9d3709105b505a6a1bc909d2e73d4fe0ecc0fbd55588",
+   "note": "The source says 'found on small […]'. The line says the same in plainer words.",
+   "rests_on": [
+    "wp:lead/p1/s1"
+   ]
+  },
+  {
+   "bird": "Caloenas nicobarica",
+   "fact": "hab1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wikidata names two habitats for it: forest and shrubland.",
+   "key_sha256": "08959837067a74dddd2b41e10f9c726469f6facebe1cbc37010fbc52ae146042",
+   "note": "Wikidata gives two habitat statements, 'forest' and 'shrubland', each with an IUCN reference.",
+   "rests_on": [
+    "wd:P2974:1",
+    "wd:P2974:2"
+   ]
+  },
+  {
+   "bird": "Caloenas nicobarica",
+   "fact": "hab2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It usually sleeps on islets off the shore where no predators live, and spends the day where there is more to eat. It does not shy away from places where people live.",
+   "key_sha256": "c785f97a7bb89a7ad04a2969084eab0be1774fbc9c62b27252d4acd241f49231",
+   "note": "The source says 'usually sleeping on […]' and 'not shying away […]'. The hedge 'usually' is kept.",
+   "rests_on": [
+    "wp:Behaviour_and_ecology/p2/s1"
+   ]
+  },
+  {
+   "bird": "Caloenas nicobarica",
+   "fact": "food1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Seeds, fruit and buds are what it eats. Places that have grain attract it.",
+   "key_sha256": "929627b3b6f32a646138681c378820964055f12d4aba56c4ee3f875f44512b65",
+   "note": "The source says 'Its diet consists […].'",
+   "rests_on": [
+    "wp:Behaviour_and_ecology/p2/s2"
+   ]
+  },
+  {
+   "bird": "Caloenas nicobarica",
+   "fact": "food2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It has a stone in its gizzard that helps to grind hard food.",
+   "key_sha256": "0e24b166196cfa8c40903ba70b618d7190169e3639159fe02a2430230ee87653",
+   "note": "The source says 'A gizzard stone […].' The line says nothing more.",
+   "rests_on": [
+    "wp:Behaviour_and_ecology/p2/s3"
+   ]
+  },
+  {
+   "bird": "Caloenas nicobarica",
+   "fact": "clutch",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Eggs in a clutch: 1 egg",
+   "key_sha256": "072e7c11096f0979c94d6b7af92459986941f065ac2407ac5d8034ad02c5234b",
+   "note": "The source says 'It lays one […].' This gives one egg.",
+   "rests_on": [
+    "wp:Behaviour_and_ecology/p3/s3"
+   ]
+  },
+  {
+   "bird": "Caloenas nicobarica",
+   "fact": "nest1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It makes its nest on islets off the shore, in dense forest, and often in a large colony.",
+   "key_sha256": "611626a93e88b3e8282bf8851dec25ac03a1ec3b7ac46c01abe6aef3d564a6b1",
+   "note": "The source says 'nests in dense […]'. The hedge 'often' is kept.",
+   "rests_on": [
+    "wp:Behaviour_and_ecology/p3/s1"
+   ]
+  },
+  {
+   "bird": "Caloenas nicobarica",
+   "fact": "nest1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The nest is a loose one of sticks, built in a tree.",
+   "key_sha256": "9e2fc4c8aae022751d8a8ef8d2835601b4afc7f27decaf6dc0831553c17b0bb4",
+   "note": "The source says 'It builds a […].'",
+   "rests_on": [
+    "wp:Behaviour_and_ecology/p3/s2"
+   ]
+  },
+  {
+   "bird": "Caloenas nicobarica",
+   "fact": "eggs1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The egg is white with a faint tinge of blue, and elliptical in shape.",
+   "key_sha256": "9189804833748245769105758ff1d0aa1b2a059a4f2d5a06acf0cfdcc978726e",
+   "note": "The source says 'one elliptical faintly […]'.",
+   "rests_on": [
+    "wp:Behaviour_and_ecology/p3/s3"
+   ]
+  },
+  {
+   "bird": "Caloenas nicobarica",
+   "fact": "nest3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Batti Malv is a remote sanctuary for wildlife. In modern times the most important colony of the Nicobar Islands was found there.",
+   "key_sha256": "f36e4883b068e8ec292f6ededb03372a234c810af235caaa5bb48d57ba1567a5",
+   "note": "The source says that on the Nicobar Islands 'the most significant […]'. The line says the same.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s1"
+   ]
+  },
+  {
+   "bird": "Caloenas nicobarica",
+   "fact": "beh1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It roams in flocks, moving from one island to the next.",
+   "key_sha256": "7d9944399b6f884b8422fadcc3a547f4223bd610538d763753ae095728561f14",
+   "note": "The grounds say \"roams in flocks […]\", which the line restates plainly.",
+   "rests_on": [
+    "wp:Behaviour_and_ecology/p2/s1"
+   ]
+  },
+  {
+   "bird": "Caloenas nicobarica",
+   "fact": "beh2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A group does not fly as a loose flock, the way other pigeons do. It tends to travel in a column or in single file.",
+   "key_sha256": "b9e0a0b9ce5e30db1c9a102815105dbd4fe04570f8ead6db0bab1b6aa32f3cc2",
+   "note": "The grounds say \"Unlike other pigeons […]\". The line keeps the hedge \"tends to\".",
+   "rests_on": [
+    "wp:Behaviour_and_ecology/p2/s5"
+   ]
+  },
+  {
+   "bird": "Caloenas nicobarica",
+   "fact": "high",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Height over the water between islands, at least: usually 60 m",
+   "key_sha256": "c8dccda66677310c89714626fe93e0847da8c8d68f4154fd8b001932984d2c9b",
+   "note": "The grounds say \"typically flies high […]\" when flying between islands. \"Usually\" matches \"typically\", and the number, unit and \"at least\" are kept.",
+   "rests_on": [
+    "wp:Behaviour_and_ecology/p2/s8"
+   ]
+  },
+  {
+   "bird": "Caloenas nicobarica",
+   "fact": "voice1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "This bird is very vocal. Its call is low in pitch and is repeated again and again.",
+   "key_sha256": "c39c8452f354ad0456c4e47dde41a722591eb179f6017d588151eb21e6297b83",
+   "note": "The grounds say \"a very vocal […]\", which the line restates plainly.",
+   "rests_on": [
+    "wp:Description/p3/s1"
+   ]
+  },
+  {
+   "bird": "Caloenas nicobarica",
+   "fact": "which",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Malaysia, Cambodia and Vietnam are filled whole, though the sentence names Peninsular Malaysia and southern Cambodia and Vietnam. Indonesia is filled whole for “the Indonesian Archipelago”.",
+   "key_sha256": "b2758bcd0d762f18fafd0c0162a83e3a66f9a902f5ae909ae52ab97b6d195d09",
+   "note": "The legend fills Malaysia for \"Peninsular Malaysia\", Cambodia and Vietnam for \"southern Cambodia and […] Indonesia (Lives) for \"the Indonesian Archipelago\". The line describes exactly this.",
+   "rests_on": [
+    "wp:Behaviour_and_ecology/p1/s1",
+    "wp:lead/p1/s1"
+   ]
+  },
+  {
+   "bird": "Caloenas nicobarica",
+   "fact": "rng1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its range begins at India’s Andaman and Nicobar Islands and runs eastward through the islands of Indonesia, as far as Palau and the Solomons.",
+   "key_sha256": "0a73275099f5d27f339bf41152ec833d49e512c112683b6b308a7c210776334c",
+   "note": "The grounds say \"from the Andaman […]\". The line only leaves out \"small islands and coastal regions\", which is allowed.",
+   "rests_on": [
+    "wp:lead/p1/s1"
+   ]
+  },
+  {
+   "bird": "Caloenas nicobarica",
+   "fact": "rng2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It breeds in Peninsular Malaysia and in southern Cambodia and Vietnam, on islands off south-western Thailand, in Myanmar’s Mergui Archipelago and on India’s Andaman and Nicobar Islands.",
+   "key_sha256": "17bbb3b5d6e205258928f3c2c3cbac8c4b58414b7b336dcfcfc7a54b8e82f870",
+   "note": "Every place in the line stands in the breeding-range sentence: the Andaman and […], the Mergui Archipelago, offshore islands of […], and southern Cambodia and Vietnam.",
+   "rests_on": [
+    "wp:Behaviour_and_ecology/p1/s1"
+   ]
+  },
+  {
+   "bird": "Caloenas nicobarica",
+   "fact": "rng2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It also breeds on many small islands that lie between the Solomon Islands, the Philippines and Sumatra.",
+   "key_sha256": "0fe22628a07629e5e2eb7d9f563fd82591ddfaf8ea278e35ba28de905ee82421",
+   "note": "The grounds say \"many of the […]\". The line keeps \"many\".",
+   "rests_on": [
+    "wp:Behaviour_and_ecology/p1/s1"
+   ]
+  },
+  {
+   "bird": "Caloenas nicobarica",
+   "fact": "rng3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Across this wide range the birds hardly differ. Only those of Palau are a subspecies of their own, C. n. pelewensis, and even they are almost the same.",
+   "key_sha256": "9dcfa8d31090de3544e6dec1a1385c6e431856ac6f61c5e9fb91482bb1a20965",
+   "note": "The grounds say \"hardly any variation […]\" on Palau, and \"otherwise almost identical\". The line's \"only\" and \"almost the same\" rest on these words.",
+   "rests_on": [
+    "wp:Description/p2/s3",
+    "wp:Description/p2/s4",
+    "wp:Behaviour_and_ecology/p1/s2"
+   ]
+  },
+  {
+   "bird": "Caloenas nicobarica",
+   "fact": "palau",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Adult birds on Palau, an estimate: 1,000 birds",
+   "key_sha256": "b1b9dbf8d3811a587a67d2b8ac1bb4fcec7f26e054cd9abe0b35ca5362890078",
+   "note": "The grounds say \"with an estimated […]\" on Palau. The figure keeps the number, the hedge and that it counts adults.",
+   "rests_on": [
+    "wp:Conservation/p1/s7"
+   ]
+  },
+  {
+   "bird": "Caloenas nicobarica",
+   "fact": "con1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It is hunted for food, in considerable numbers, and for its gizzard stones too.",
+   "key_sha256": "7f11ee13732c77260ac0edb3e52ed5ce49606e5584861cd5444f673ef66643d0",
+   "note": "The grounds say \"hunted in considerable […]\"; the line says the same.",
+   "rests_on": [
+    "wp:Conservation/p1/s1"
+   ]
+  },
+  {
+   "bird": "Caloenas nicobarica",
+   "fact": "con1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It is also trapped to be sold locally as a pet. It stands on CITES Appendix I, so trading it between countries for profit is forbidden.",
+   "key_sha256": "ae071e5451627b26d6294befc151cdc775001cb01597b278b034a20dc00d1fee",
+   "note": "\"Trapped for the […]\" and \"on CITES Appendix […]\" are matched in plainer words.",
+   "rests_on": [
+    "wp:Conservation/p1/s2"
+   ]
+  },
+  {
+   "bird": "Caloenas nicobarica",
+   "fact": "con2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Hunting and trapping alone might be bearable. But the bird is losing nesting habitat: the islets it needs are often logged to make plantations, wrecked by building work, or polluted by industry or harbours close by.",
+   "key_sha256": "68cda47a5ede07260087be02573c58e0e176bc310f0b2fead955758a5b7be7ad",
+   "note": "\"Might be sustainable […]\" keeps its hedge as \"might be bearable\". \"Available nesting habitat […]\" and \"often logged for […]\" are matched, with \"often\" kept.",
+   "rests_on": [
+    "wp:Conservation/p1/s1",
+    "wp:Conservation/p1/s2",
+    "wp:Conservation/p1/s4",
+    "wp:Conservation/p1/s5"
+   ]
+  },
+  {
+   "bird": "Caloenas nicobarica",
+   "fact": "con2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "More travel also brings predators to a growing number of breeding sites. Colonies may be driven away from such places, or wiped out.",
+   "key_sha256": "56efe2721951b1c814710d5176bd93b2a443da1d33e398f08b05a9b60743bcc6",
+   "note": "\"Increased travel introduces […]\" are matched, with \"may\" kept.",
+   "rests_on": [
+    "wp:Conservation/p1/s6"
+   ]
+  },
+  {
+   "bird": "Caloenas nicobarica",
+   "fact": "ff1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its white tail stands out. Seen from behind in flight, it may work like a tail light and help a flock to stay together as it crosses the sea at dusk or dawn.",
+   "key_sha256": "ffb481b78ac4c4929791c34aa3fdcb6e663681b433fcee66a0c0a365bf4c23bd",
+   "note": "\"Prominent white tail […]\" is matched, with \"may\" kept.",
+   "rests_on": [
+    "wp:Behaviour_and_ecology/p2/s6"
+   ]
+  },
+  {
+   "bird": "Caloenas nicobarica",
+   "fact": "ff1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A young bird’s tail is not white. So a grown bird sees at a glance which flock members are too young to be a mate or a rival, or to guide a flock safely between islands.",
+   "key_sha256": "91c39a0a64d19bc550f897697f2a8cbd161547834fe17671fdee17629e2836b4",
+   "note": "\"Young birds' lack […]\" and \"obvious at a […]\" are matched faithfully.",
+   "rests_on": [
+    "wp:Behaviour_and_ecology/p2/s7"
+   ]
+  },
+  {
+   "bird": "Caloenas nicobarica",
+   "fact": "ff2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The stones from its gizzard have sometimes been made into jewellery.",
+   "key_sha256": "97cbd169d48f8b5d6304963946fe8e47c0efe1a0ca01bda7dc1590f2cfa09515",
+   "note": "\"Gizzard stones which […]\" is matched, with \"sometimes\" kept.",
+   "rests_on": [
+    "wp:Conservation/p1/s1"
+   ]
+  },
+  {
+   "bird": "Caloenas nicobarica",
+   "fact": "ff3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In 2017 several of these pigeons were seen in the Kimberley, in Western Australia, and a young one was caught. Nobody had sighted the bird on mainland Australia before.",
+   "key_sha256": "387eaa5d5aad0a80d7dc00c92c915b3cb185558f43d2521579f57dafff3a9946",
+   "note": "\"In 2017, several individual ... sighted in the […]\" carries every part of the line.",
+   "rests_on": [
+    "wp:Behaviour_and_ecology/p4/s1"
+   ]
+  },
+  {
+   "bird": "Caloenas nicobarica",
+   "fact": "nam1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Another name for it is the Nicobar dove. Both its common name and its scientific name point to the Nicobar Islands.",
+   "key_sha256": "a3a4df1d9a756bbffa4e6c77458fc0ac65680fcc3a9c145cdfaa02ac454a74d9",
+   "note": "\"The Nicobar pigeon […]\" and \"Nicobar Islands (which […])\" carry both sentences.",
+   "rests_on": [
+    "wp:lead/p1/s1",
+    "wp:Distribution_and_habitat/p1/s1"
+   ]
+  },
+  {
+   "bird": "Caloenas nicobarica",
+   "fact": "nam2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Carl Linnaeus, a Swedish naturalist, named it Columba nicobarica in 1758. He placed it in the genus Columba, alongside every other pigeon.",
+   "key_sha256": "41085823c190190c0a56df0ba048d1b490cf34f8451647d72778b8ca2f4f7411",
+   "note": "\"In 1758 the […]\" and \"coined the binomial […]\" carry the line.",
+   "rests_on": [
+    "wp:Taxonomy/p1/s2",
+    "wp:Taxonomy/p1/s3"
+   ]
+  },
+  {
+   "bird": "Caloenas nicobarica",
+   "fact": "nam3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Today it is in the genus Caloenas. George Robert Gray, an English zoologist, set that genus up in 1840 and made this pigeon its type species.",
+   "key_sha256": "df09a8d6f0915e53ef477492d9a0ae17db7ed7a68d773e05b965292ebd5ec893",
+   "note": "The ground reads \"now placed in […]\", and the line says only that.",
+   "rests_on": [
+    "wp:Taxonomy/p1/s4"
+   ]
+  },
+  {
+   "bird": "Caloenas nicobarica",
+   "fact": "nf-span",
+   "kind": "none",
+   "round": "601",
+   "verdict": "true",
+   "line": "Looked for, and not found: a wingspan. Read for it: Wikipedia, “Nicobar pigeon”, the revision of 4 December 2026: no sentence gives one, and neither does its box, a list or a caption. Wikidata, item Q605804, as it stood on 15 November 2026: no wingspan.",
+   "key_sha256": "cac0242fad5ca8052eb9815693bbf3b1ea8636438962e539e3d4669fb81db9fb",
+   "note": "No sentence, list, table, caption or box row of the article gives a wingspan; the box has only status, classification and synonyms. The Wikidata item has no P2050 statement."
+  },
+  {
+   "bird": "Caloenas nicobarica",
+   "fact": "note-1",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "On average the females are a little bigger, though the two sexes overlap a good deal.",
+   "key_sha256": "f29c4554552673f0013436f226fb31f4404c3aae6e28416f549b5d61fcaed296",
+   "note": "The ground reads \"on average slightly […]\", and the line keeps both the average and the overlap.",
+   "rests_on": [
+    "wp:Description/p2/s1",
+    "wp:Description/p2/s1"
+   ]
+  },
+  {
+   "bird": "Caloenas nicobarica",
+   "fact": "note-2",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "A cherry stands for “fruit”.",
+   "key_sha256": "34c174867ebe886f5f5c967375a84c22dfc88c0aac43c8baab6ed42884e1b8dd",
+   "note": "The picture under \"fruit\" is delapouite/cherry, and the diet sentence names \"fruit\". The blind reader left the picture unread, but the line only says what the picture stands for.",
+   "rests_on": [
+    "wp:Behaviour_and_ecology/p2/s2",
+    "wp:Behaviour_and_ecology/p2/s2"
+   ]
+  },
+  {
+   "bird": "Caloenas nicobarica",
+   "fact": "note-3",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "Filled only for sentences of Wikipedia’s. India is filled only in its Andaman and Nicobar Islands. Myanmar and Thailand stay plain: the second line below names only the Mergui Archipelago of the one and islands off the south-west of the other. The Solomon Islands and the Philippines stay plain as edges of a stretch of small islands; the Solomons, the range’s far end, would also stand apart from the other fills. Australia, on whose mainland the bird was first sighted in 2017, is not filled.",
+   "key_sha256": "c6a83a7816cb3187cf746520c374a733957dcf50ad3a3a29a09cf0032538a957",
+   "note": "The note matches what is filled: Andaman and Nicobar, Malaysia, Cambodia, Vietnam, Indonesia and Palau. The second line names only \"Myanmar's Mergui Archipelago\" and \"islands off south-western Thailand\", the lead runs \"to the Solomons […]\", and the article says 2017 was \"the first time […]\".",
+   "rests_on": [
+    "wp:Behaviour_and_ecology/p1/s1",
+    "wp:Behaviour_and_ecology/p1/s1",
+    "wp:Behaviour_and_ecology/p1/s1",
+    "wp:lead/p1/s1",
+    "wp:Behaviour_and_ecology/p1/s2",
+    "wp:lead/p1/s1",
+    "wp:Behaviour_and_ecology/p1/s1",
+    "wp:Behaviour_and_ecology/p1/s1",
+    "wp:Behaviour_and_ecology/p4/s1"
+   ]
+  },
+  {
+   "bird": "Caloenas nicobarica",
+   "fact": "map-1",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Andaman and Nicobar” is filled and listed under “Breeds”, for these words of Wikipedia’s: “Andaman and Nicobar Islands”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "0b4fe1fa1352a58837c50d1edd819786b091b66243a49f589f1094644453a3ea",
+   "note": "The ground reads \"breeding range encompasses […]\", which names the area with no hedge.",
+   "rests_on": [
+    "wp:Behaviour_and_ecology/p1/s1"
+   ]
+  },
+  {
+   "bird": "Caloenas nicobarica",
+   "fact": "map-2",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Malaysia” is filled and listed under “Breeds”, for these words of Wikipedia’s: “Peninsular Malaysia”. The page fills it by this clause of its rule: the sentence names a part of the land; a part fills the land whole, as a book’s part does.",
+   "key_sha256": "dc6912cfcdea3ae0540133ec9bdfa6ac33f986e046bc5a6ba1c3feb1f7a4d468",
+   "note": "The breeding-range sentence names \"Peninsular Malaysia\", a part of Malaysia, and the page's rule lets a part fill the whole land.",
+   "rests_on": [
+    "wp:Behaviour_and_ecology/p1/s1"
+   ]
+  },
+  {
+   "bird": "Caloenas nicobarica",
+   "fact": "map-3",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the areas “Cambodia” and “Vietnam” are filled and listed under “Breeds”, for these words of Wikipedia’s: “southern Cambodia and Vietnam”. The page fills it by this clause of its rule: the sentence names a part of the land; a part fills the land whole, as a book’s part does.",
+   "key_sha256": "d8d1c3b646a6e9107d74ef1f0d06e19f61a96fd5dabbe61c2b1141de41bf16d3",
+   "note": "The breeding-range sentence names \"southern Cambodia and Vietnam\". Whether \"southern\" covers Vietnam too or not, each is named whole or in part, and the rule lets a part fill the land.",
+   "rests_on": [
+    "wp:Behaviour_and_ecology/p1/s1"
+   ]
+  },
+  {
+   "bird": "Caloenas nicobarica",
+   "fact": "map-4",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Indonesia” is filled and listed under “Lives”, for these words of Wikipedia’s: “the Indonesian Archipelago”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "9509c2f1532d7c51bae2d20ef3642174d119322dcb97ad4ce5cab9ab3cc3e7b6",
+   "note": "The lead says the bird is \"found on small […]\", which names Indonesia's islands as a place where it is found.",
+   "rests_on": [
+    "wp:lead/p1/s1"
+   ]
+  },
+  {
+   "bird": "Caloenas nicobarica",
+   "fact": "map-5",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Palau” is filled and listed under “Lives”, for these words of Wikipedia’s: “Palau”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "9b4f3a69fdfc5bfac73e526ef5fa30b3944a0c1a3264f6843dfda7df2f3e6bcc",
+   "note": "The ground reads \"On Palau, the […]\". That is the bird's own subspecies found there, so the bird lives on Palau.",
+   "rests_on": [
+    "wp:Behaviour_and_ecology/p1/s2"
+   ]
+  },
+  {
+   "bird": "Caloenas nicobarica",
+   "fact": "status-read-1",
+   "kind": "status",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wikidata gives this bird the Red List status “near threatened” (from the Red List’s edition of 2021). The sentence of Wikipedia’s given as the ground states no other Red List status of the bird, and no newer year for its Red List status: the page need not show it beside Wikidata’s.",
+   "key_sha256": "0db13963d224d4cc1d3e88c320d8853f77e6bd4a55bfa96c2722494cc81d487a",
+   "note": "The sentence says only \"the IUCN considers […]\". It gives no other Red List status and no year.",
+   "rests_on": [
+    "wp:Conservation/p1/s8"
+   ]
+  },
+  {
+   "bird": "Caloenas nicobarica",
+   "fact": "label-1",
+   "kind": "label",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "The dodo’s living relative",
+   "key_sha256": "488e8f2eb4e819410bc3d2dc8f0f454ed862442ed01c9702aaa0700dcffef3b6",
+   "note": "The lead says flatly \"is the closest […]\". The study sentence hedges: \"sometimes called the […]\". The title \"The dodo's living relative\" drops that hedge.",
+   "rests_on": [
+    "wp:lead/p1/s2",
+    "wp:Taxonomy/p4/s1",
+    "wp:Taxonomy/p4/s1",
+    "wp:Taxonomy/p4/s2",
+    "wp:lead/p1/s2",
+    "wp:Taxonomy/p8/s3"
+   ]
+  },
+  {
+   "bird": "Caloenas nicobarica",
+   "fact": "label-2",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Size and look",
+   "key_sha256": "f239333f1bae6d7e1324c6f0fcf37092057edd7b12c3646cba77eec964b2ca91",
+   "note": "Everything under the title is length, weight, plumage, bill, legs, sex differences and young birds, from \"measuring 32–35 cm\", the weight sentence and the plumage sentences. The title \"Size and look\" claims no more than that.",
+   "rests_on": [
+    "wp:Description/p1/s1",
+    "wp:Description/p2/s1",
+    "wp:Description/p2/s1",
+    "wp:Description/p1/s2",
+    "wp:Description/p1/s3",
+    "wp:Description/p1/s4",
+    "wp:Taxonomy/p3/s1",
+    "wp:Description/p1/s5",
+    "wp:Description/p2/s1",
+    "wp:Description/p2/s2"
+   ]
+  },
+  {
+   "bird": "Caloenas nicobarica",
+   "fact": "label-3",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the game card, the nest is:",
+   "key_sha256": "dc6d69fc33b5a0e66cc8506d72ef0e126b0579e03ea4458895a737579b16c1cf",
+   "note": "The game card prints \"nest: platform\", and the label only introduces what it prints.",
+   "rests_on": [
+    "card:nest"
+   ]
+  },
+  {
+   "bird": "Caloenas nicobarica",
+   "fact": "label-4",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Behaviour and voice",
+   "key_sha256": "a517f63bda680e5d4cf62712d036f0e1bff6398576dfd3b763c27c2e985a352f",
+   "note": "What stands under it is flocking, flight and the \"very vocal species […]\", which is behaviour and voice. The figure \"usually 60 m\" under it loses the source's \"at least 60 metres\", but that is a fault of the figure, not of the title.",
+   "rests_on": [
+    "wp:Behaviour_and_ecology/p2/s1",
+    "wp:Behaviour_and_ecology/p2/s5",
+    "wp:Behaviour_and_ecology/p2/s8",
+    "wp:Description/p3/s1"
+   ]
+  },
+  {
+   "bird": "Caloenas nicobarica",
+   "fact": "label-5",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "It is widespread and very common in some places, but in the long run its future is more and more in danger.",
+   "key_sha256": "9f19816d5ba169f04cdfba1eefede8f919bac8ea8a16cc468b7414e5f00eb775",
+   "note": "This matches \"widely distributed and […]\" and \"its long-term […]\" in plainer words, with nothing added.",
+   "rests_on": [
+    "wp:Conservation/p1/s7"
+   ]
+  },
+  {
+   "bird": "Caloenas nicobarica",
+   "fact": "label-1",
+   "kind": "label",
+   "round": "602",
+   "verdict": "doubt",
+   "line": "The dodo’s nearest kin, perhaps",
+   "key_sha256": "3ab1b97357ecad6a17259e39b6eeee196ecfad1e6ff43fe15b28bf1871586847",
+   "note": "The grounds say only 'closest living relative […]', and 'sometimes called' it, a 'weak possibility'. 'Perhaps' keeps that hedge, but 'nearest kin' drops 'living', so it can be read as the dodo's nearest kin of all, which the grounds do not say (they group the dodo with the Rodrigues solitaire among the didines).",
+   "rests_on": [
+    "wp:lead/p1/s2",
+    "wp:Taxonomy/p4/s1",
+    "wp:Taxonomy/p4/s1",
+    "wp:Taxonomy/p4/s2",
+    "wp:lead/p1/s2",
+    "wp:Taxonomy/p8/s3"
+   ]
+  },
+  {
+   "bird": "Caloenas nicobarica",
+   "fact": "label-1",
+   "kind": "label",
+   "round": "603",
+   "verdict": "true",
+   "line": "The dodo’s nearest living kin, perhaps",
+   "key_sha256": "2ae48294ab3f82e2f77fdfd4a1bc773496cb4aefd3898cc320a9ec03deaa8c1c",
+   "note": "The grounds say it 'is the closest […] … dodo', a 'weak possibility'. The title keeps that hedge with 'perhaps' and claims nothing more.",
+   "rests_on": [
+    "wp:lead/p1/s2",
+    "wp:Taxonomy/p4/s1",
+    "wp:Taxonomy/p4/s1",
+    "wp:Taxonomy/p4/s2",
+    "wp:lead/p1/s2",
+    "wp:Taxonomy/p8/s3"
+   ]
+  },
+  {
+   "bird": "Caloenas nicobarica",
+   "fact": "note-2",
+   "kind": "note",
+   "round": "621",
+   "verdict": "true",
+   "line": "A cherry stands for “fruit”.",
+   "key_sha256": "eb0431c52998d0af93c4bd3d0f5ff7f55dc8d4d492f5fa8e55aed19154f68599",
+   "note": "The page shows a cherry picture under the word “fruit”, and the reader's description (\"three cherries hanging on long stalks\") was judged to fit; the line claims only that the cherry stands for “fruit”, and the diet sentence names fruit.",
+   "rests_on": [
+    "wp:Behaviour_and_ecology/p2/s2",
+    "wp:Behaviour_and_ecology/p2/s2"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,49 @@
+{
+ "schema": "bird-side/1",
+ "scientific": "Coereba flaveola",
+ "common": "Bananaquit",
+ "card": {
+  "id": 606,
+  "common": "Bananaquit",
+  "set": "americas",
+  "points": 1.0,
+  "wingspan_cm": 19,
+  "egg_limit": 4.0,
+  "nest": "bowl",
+  "habitats": [
+   "grassland",
+   "wetland"
+  ],
+  "food": {
+   "nectar": 2
+  },
+  "food_or": false,
+  "food_alt": false,
+  "continents": [
+   "Central America",
+   "South America"
+  ],
+  "fact_line": "These birds use their curved bills to probe for nectar or pierce flowers from the outside.",
+  "power": "If there is a hummingbird in your [forest], return it.",
+  "color": "brown",
+  "predator": false,
+  "from": "the site’s repository (github.com/navarog/wingsearch), src/assets/data/master.json at commit a9ccdc7 of its master branch (4 Dec 2026, 18:32 UTC)"
+ },
+ "names": [],
+ "headings": [],
+ "items": [],
+ "book": "none",
+ "look": {
+  "file": "look/Coereba flaveola.json",
+  "result": "a line set as a heading carries the name: read the leaf",
+  "volumes_searched": 32,
+  "volumes_not_searched": 0,
+  "headings_found": 9,
+  "lines_to_read": 18,
+  "read_by_a_person": "Read on the text layer, 7 Dec 2026, the leaves the look names. No heading is this bird’s. The headings carry the species word under other genera and are other birds’: “2. Basileuterus flaveolus.”, “17. Passer flaveolus.”, “1. Sycalis flaveola.”, “1. Capsiempis flaveola.” and “4. Chiromachæris flaveola.” in the British Museum’s Catalogue, and “1. Capsiempis flaveola.” in the Biologia Centrali-Americana, Aves, vol. 2, leaf 37; the line “In Brazil C. flaveola appears to be more common” on leaf 38 speaks of that Capsiempis, a tyrant. The lines in lists are indexes; Gray’s Genera, vol. 3, leaf 490, has “Certhiola flaveola” as one name in a list. The genus headings are of Certhia, the creepers. No held book has an account of this bird: it is written without a book."
+ },
+ "page": {},
+ "left_out": [],
+ "dropped": [],
+ "uses": []
+}

@@ -1,0 +1,102 @@
+{
+ "about": "answers of the second reading, one per part (item id, then the number of the part), each with the words that were given",
+ "entries": {
+  "s-1": {
+   "same": true,
+   "note": "Two lines. English name in capitals with full stop. Latin name set in small capitals with a capital N, stress marks on the U of NUCIFRAGA and on the second A of CARYOCATACTES present; (Linnæus) with the ligature and a full stop.",
+   "words": "THE NUTCRACKER. Núcifraga caryocatáctes (Linnæus)."
+  },
+  "range1-1": {
+   "same": true,
+   "note": "princi-pally divided at the line end; one word.",
+   "words": "The Nutcracker is an irregular visitor to England and Wales, but about thirty fairly authenticated occurrences are on record, principally in the southern half of our island, and all of them, so far as is known, in autumn."
+  },
+  "range5-1": {
+   "same": true,
+   "note": "Max-well divided at the line end; one word.",
+   "words": "In Scotland one was shot at Invergarry and one in Orkney, both in October 1868; while Sir Herbert E. Maxwell has recorded an occurrence in Wigtownshire in 1891. As yet there is no evidence that the bird has visited Ireland."
+  },
+  "habitat1-1": {
+   "same": true,
+   "words": "A form with a stout bill (as in the engraving) breeds in the coniferous forests south of lat. 67° in Scandinavia, some of the islands of the Baltic, West Russia, East Prussia, the Hartz Mountains, the Jura, the Black Forest, the French, Swiss and Italian Alps, and eastward, by the Carpathians, to Transylvania."
+  },
+  "range2-1": {
+   "same": true,
+   "words": "This form is said to be resident."
+  },
+  "range6-1": {
+   "same": true,
+   "note": "The print has developement with the e after p, and Yenesei, as in the words; ends with the semicolon.",
+   "words": "In Siberia, from the Ob and the Yenesei eastward—perhaps to portions of China—occurs a form with a slender bill and with a greater developement of white spots;"
+  },
+  "range6-2": {
+   "same": true,
+   "words": "while in birds from Manchuria, Corea, Japan and the Kuril Islands, the bill is moderate, though inclined to be thick."
+  },
+  "range3-1": {
+   "same": true,
+   "words": "The Siberian form, with slender bill, is known to wander westward in autumn, at irregular intervals and sometimes in large numbers; and there is evidence that this is the chief visitor to Western Europe, including Great Britain."
+  },
+  "range4-1": {
+   "same": true,
+   "words": "Some form of Nutcracker occurs in the Pyrenees and has been observed in Estremadura; it has also been found in Sicily and Sardinia; but not yet in Greece, Turkey, or the Caucasus."
+  },
+  "nest1-1": {
+   "same": true,
+   "note": "Abbé with the accent; ornitholo-gists divided at the line end; ends &c. with full stop.",
+   "words": "The Nutcracker often begins to breed early in March, when the forests are still difficult of access owing to the snow; and although eggs were obtained in the French Alps by the late Abbé Caire as long ago as 1846, it was not until after 1862 that English ornithologists became acquainted with some specimens taken on the island of Bornholm, followed by others from Germany, Switzerland, &c."
+  },
+  "size1-1": {
+   "same": true,
+   "note": "A small speck stands over the d of and in the second line; taken as dirt.",
+   "words": "The rather bulky nest, composed of twigs, with grass, roots, and a little moss and lichen for a lining, is placed from fifteen to thirty feet from the ground in a spruce fir, close to the stem."
+  },
+  "nest2-1": {
+   "same": true,
+   "note": "Colon after Magpie; both points (1.3 and .95) are raised, as in the words.",
+   "words": "Sometimes the bird will sit upon only two eggs, but 3 are usual; they are pale bluish-green, spotted with ash-brown, like some light varieties of those of the Magpie: measurements 1·3 by ·95 in."
+  },
+  "habits2-1": {
+   "same": true,
+   "words": "Seebohm was mistaken in supposing that the Nutcrackers on the Yenesei retired in June to breed; they disappeared because it was time to moult, and nearly all his specimens are immature birds."
+  },
+  "food1-1": {
+   "same": true,
+   "note": "œsophagus with the ligature.",
+   "words": "The seeds of fir-cones are a favourite food, especially those of the arolla pine (Pinus cembra); also hazel-nuts, of which the bird can carry a dozen in its dilatable pouch and œsophagus; while scraps of meat and refuse are freely eaten."
+  },
+  "habits1-1": {
+   "same": true,
+   "words": "Its flight is dipping, but less laboured than that of the Jay."
+  },
+  "nest3-1": {
+   "same": true,
+   "words": "One of the notes is gurre, gurre, and another resembles the noise made by springing a rattle; but before nesting begins the birds become silent and very wary."
+  },
+  "size3-1": {
+   "same": true,
+   "words": "The adult male is umber-brown above and below, profusely spotted with drop-shaped white markings on the back and breast, and more sparingly on the throat; quills glossy black; tail-feathers greenish-black, with broad white tips to all except the central pair; under tail-coverts white; bill and legs black."
+  },
+  "size2-1": {
+   "same": true,
+   "note": "Both points (12.5 and 7.3) are raised, as in the words.",
+   "words": "Length 12·5 in.; wing 7·3 in."
+  },
+  "number2-1": {
+   "same": true,
+   "words": "Length 12·5 in."
+  },
+  "number1-1": {
+   "same": true,
+   "words": "wing 7·3 in."
+  },
+  "size4-1": {
+   "same": true,
+   "words": "The female generally shows a rather browner tint on the quills."
+  },
+  "size5-1": {
+   "same": true,
+   "words": "The fledgling is covered with filamentous hair-brown feathers with white streaks down their centres; but almost as soon as the quills are developed, the back and breast are covered with brown feathers spotted with white, as in the adult."
+  }
+ }
+}

@@ -1,0 +1,1026 @@
+{
+ "schema": "bird-side/1",
+ "scientific": "Anumbius annumbi",
+ "common": "Firewood-Gatherer",
+ "card": {
+  "id": 626,
+  "common": "Firewood-Gatherer",
+  "set": "americas",
+  "points": 2.0,
+  "wingspan_cm": 30,
+  "egg_limit": 5.0,
+  "nest": "wild",
+  "habitats": [
+   "grassland"
+  ],
+  "food": {
+   "invertebrate": 1,
+   "seed": 1
+  },
+  "food_or": true,
+  "food_alt": false,
+  "continents": [
+   "South America"
+  ],
+  "fact_line": "This bird makes a massive bundle of twigs for its nest.",
+  "power": "Move up to 3 [egg] from other bird(s) to this bird, or move up to 3 [egg] from this bird to other bird(s).",
+  "color": "brown",
+  "predator": false,
+  "from": "the site’s repository (github.com/navarog/wingsearch), src/assets/data/master.json at commit a9ccdc7 of its master branch (4 Dec 2026, 18:32 UTC)"
+ },
+ "names": [],
+ "headings": [
+  {
+   "id": "s",
+   "volume": "sclater1888-1",
+   "leaf": 235,
+   "page": "189",
+   "lines": [
+    [
+     235,
+     17
+    ],
+    [
+     235,
+     18
+    ]
+   ],
+   "parts": [
+    {
+     "leaf": 235,
+     "page": "189",
+     "text_layer": "206. ANUMBIUS ACUTICAUDATUS (Less.). (FIREWOOD-GATHERER.)",
+     "text": "206. ANUMBIUS ACUTICAUDATUS (Less.). (FIREWOOD-GATHERER.)",
+     "differences": []
+    }
+   ],
+   "level": "species",
+   "speaks_of": "“Firewood-Gatherer”, Anumbius acuticaudatus (Less.): the card’s bird by its English name, under an older species name of the same genus",
+   "scan": "https://archive.org/details/argentineornitho01sclarich/page/n234/mode/1up",
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  }
+ ],
+ "items": [
+  {
+   "id": "voice1",
+   "kind": "quotation",
+   "volume": "sclater1888-1",
+   "leaf": 235,
+   "page": "189",
+   "lines": [
+    [
+     235,
+     31
+    ],
+    [
+     235,
+     36
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 235,
+     "page": "189",
+     "text_layer": "This is a common and very well-known species throughout the Argentine country and Patagonia, also in Uruguay and Paraguay, and is variously called Espinero (Thorn-bird), Tiru-riru, in imitation of its note, and Anumbi (the Guarani name); but its best known name is Lenatero, or \" Firewood-Gatherer/' from the quantity of sticks which it collects for building-purposes.",
+     "text": "This is a common and very well-known species throughout the Argentine country and Patagonia, also in Uruguay and Paraguay, and is variously called Espinero (Thorn-bird), Tiru-riru, in imitation of its note, and Añumbi (the Guarani name); but its best known name is Leñatero, or “Firewood-Gatherer,” from the quantity of sticks which it collects for building-purposes.",
+     "differences": [
+      {
+       "text_layer": "and Anumbi (the",
+       "scan": "and Añumbi (the"
+      },
+      {
+       "text_layer": "Lenatero",
+       "scan": "Leñatero"
+      },
+      {
+       "text_layer": "\" Firewood-Gatherer/'",
+       "scan": "“Firewood-Gatherer,”"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/argentineornitho01sclarich/page/n234/mode/1up",
+   "scans": [
+    "https://archive.org/details/argentineornitho01sclarich/page/n234/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 3 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "habitat1",
+   "kind": "quotation",
+   "volume": "sclater1888-1",
+   "leaf": 235,
+   "page": "189",
+   "lines": [
+    [
+     235,
+     37
+    ],
+    [
+     235,
+     37
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 235,
+     "page": "189",
+     "text_layer": "The Fire wood- Gatherer is a resident in Argentina, and pairs for life.",
+     "text": "The Firewood-Gatherer is a resident in Argentina, and pairs for life.",
+     "differences": [
+      {
+       "text_layer": "Fire wood- Gatherer",
+       "scan": "Firewood-Gatherer"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/argentineornitho01sclarich/page/n234/mode/1up",
+   "scans": [
+    "https://archive.org/details/argentineornitho01sclarich/page/n234/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "food1",
+   "kind": "quotation",
+   "volume": "sclater1888-1",
+   "leaf": 235,
+   "page": "189",
+   "lines": [
+    [
+     235,
+     38
+    ],
+    [
+     235,
+     40
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 235,
+     "page": "189",
+     "text_layer": "Sometimes the young birds remain with their parents for a period of three or four months, all the family going about and feeding in company, and roosting together in the old nest.",
+     "text": "Sometimes the young birds remain with their parents for a period of three or four months, all the family going about and feeding in company, and roosting together in the old nest.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/argentineornitho01sclarich/page/n234/mode/1up",
+   "scans": [
+    "https://archive.org/details/argentineornitho01sclarich/page/n234/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "nest1",
+   "kind": "quotation",
+   "volume": "sclater1888-1",
+   "leaf": 235,
+   "page": "189",
+   "lines": [
+    [
+     235,
+     40
+    ],
+    [
+     236,
+     1
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 235,
+     "page": "189",
+     "text_layer": "The nest and the tree",
+     "text": "The nest and the tree",
+     "differences": []
+    },
+    {
+     "leaf": 236,
+     "page": "190",
+     "text_layer": "where it is placed are a favourite resort all the year round.",
+     "text": "where it is placed are a favourite resort all the year round.",
+     "differences": [],
+     "joins": "continues"
+    }
+   ],
+   "scan": "https://archive.org/details/argentineornitho01sclarich/page/n234/mode/1up",
+   "scans": [
+    "https://archive.org/details/argentineornitho01sclarich/page/n234/mode/1up",
+    "https://archive.org/details/argentineornitho01sclarich/page/n235/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "voice2",
+   "kind": "quotation",
+   "volume": "sclater1888-1",
+   "leaf": 236,
+   "page": "190",
+   "lines": [
+    [
+     236,
+     1
+    ],
+    [
+     236,
+     4
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 236,
+     "page": "190",
+     "text_layer": "Here the birds sit perched a great deal, and repeat at intervals a song or call, composed of four or five loud ticking chirps, followed by a long trilling note.",
+     "text": "Here the birds sit perched a great deal, and repeat at intervals a song or call, composed of four or five loud ticking chirps, followed by a long trilling note.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/argentineornitho01sclarich/page/n235/mode/1up",
+   "scans": [
+    "https://archive.org/details/argentineornitho01sclarich/page/n235/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "food2",
+   "kind": "quotation",
+   "volume": "sclater1888-1",
+   "leaf": 236,
+   "page": "190",
+   "lines": [
+    [
+     236,
+     4
+    ],
+    [
+     236,
+     5
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 236,
+     "page": "190",
+     "text_layer": "They feed exclusively on the ground, where they creep about, carrying the body horizontally and intently searching for insects.",
+     "text": "They feed exclusively on the ground, where they creep about, carrying the body horizontally and intently searching for insects.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/argentineornitho01sclarich/page/n235/mode/1up",
+   "scans": [
+    "https://archive.org/details/argentineornitho01sclarich/page/n235/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "habits2",
+   "kind": "quotation",
+   "volume": "sclater1888-1",
+   "leaf": 236,
+   "page": "190",
+   "lines": [
+    [
+     236,
+     18
+    ],
+    [
+     236,
+     20
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 236,
+     "page": "190",
+     "text_layer": "If the tree is to its liking, it matters not how much exposed to the winds it may be, or how close to a human habitation, for the bird is utterly unconcerned by the presence of man.",
+     "text": "If the tree is to its liking, it matters not how much exposed to the winds it may be, or how close to a human habitation, for the bird is utterly unconcerned by the presence of man.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/argentineornitho01sclarich/page/n235/mode/1up",
+   "scans": [
+    "https://archive.org/details/argentineornitho01sclarich/page/n235/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "nest3",
+   "kind": "quotation",
+   "volume": "sclater1888-1",
+   "leaf": 236,
+   "page": "190",
+   "lines": [
+    [
+     236,
+     30
+    ],
+    [
+     236,
+     34
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 236,
+     "page": "190",
+     "text_layer": "It consequently goes far afield in quest of a fresh one, and having got one to its liking, carefully takes it up exactly by the middle, arid, carrying it like a balancing-pole, returns to the nest, where, if one end happens to hit against a projecting twig, it drops like the first.",
+     "text": "It consequently goes far afield in quest of a fresh one, and having got one to its liking, carefully takes it up exactly by the middle, and, carrying it like a balancing-pole, returns to the nest, where, if one end happens to hit against a projecting twig, it drops like the first.",
+     "differences": [
+      {
+       "text_layer": "middle, arid,",
+       "scan": "middle, and,"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/argentineornitho01sclarich/page/n235/mode/1up",
+   "scans": [
+    "https://archive.org/details/argentineornitho01sclarich/page/n235/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "habitat2",
+   "kind": "quotation",
+   "volume": "sclater1888-1",
+   "leaf": 236,
+   "page": "190",
+   "lines": [
+    [
+     236,
+     34
+    ],
+    [
+     236,
+     36
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 236,
+     "page": "190",
+     "text_layer": "The bird is not discouraged, but, after a brief interview with its mate, flies cheerfully away to gather more wood.",
+     "text": "The bird is not discouraged, but, after a brief interview with its mate, flies cheerfully away to gather more wood.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/argentineornitho01sclarich/page/n235/mode/1up",
+   "scans": [
+    "https://archive.org/details/argentineornitho01sclarich/page/n235/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "size3",
+   "kind": "quotation",
+   "volume": "sclater1888-1",
+   "leaf": 237,
+   "page": "191",
+   "lines": [
+    [
+     237,
+     7
+    ],
+    [
+     237,
+     9
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 237,
+     "page": "191",
+     "text_layer": "The nest of the Anumbi is about two feet in depth, and from ten to twelve inches in diameter, and rests in an oblique position amongst the branches.",
+     "text": "The nest of the Añumbi is about two feet in depth, and from ten to twelve inches in diameter, and rests in an oblique position amongst the branches.",
+     "differences": [
+      {
+       "text_layer": "of the Anumbi is",
+       "scan": "of the Añumbi is"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/argentineornitho01sclarich/page/n236/mode/1up",
+   "scans": [
+    "https://archive.org/details/argentineornitho01sclarich/page/n236/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "nest5",
+   "kind": "quotation",
+   "volume": "sclater1888-1",
+   "leaf": 237,
+   "page": "191",
+   "lines": [
+    [
+     237,
+     9
+    ],
+    [
+     237,
+     13
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 237,
+     "page": "191",
+     "text_layer": "The entrance is at the top, and a crooked or spiral passageway leads down to the lower extremity, where the breeding-chamber is situated; this is lined with wool and soft grass, and five white eggs are laid, varying considerably in form, some being much more sharply pointed than others.",
+     "text": "The entrance is at the top, and a crooked or spiral passage-way leads down to the lower extremity, where the breeding-chamber is situated; this is lined with wool and soft grass, and five white eggs are laid, varying considerably in form, some being much more sharply pointed than others.",
+     "differences": [
+      {
+       "text_layer": "passageway",
+       "scan": "passage-way"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/argentineornitho01sclarich/page/n236/mode/1up",
+   "scans": [
+    "https://archive.org/details/argentineornitho01sclarich/page/n236/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "nest9",
+   "kind": "quotation",
+   "volume": "sclater1888-1",
+   "leaf": 237,
+   "page": "191",
+   "lines": [
+    [
+     237,
+     22
+    ],
+    [
+     237,
+     23
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 237,
+     "page": "191",
+     "text_layer": "Two or three nests are sometimes seen on one tree, and Azara says he has seen as many as six.",
+     "text": "Two or three nests are sometimes seen on one tree, and Azara says he has seen as many as six.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/argentineornitho01sclarich/page/n236/mode/1up",
+   "scans": [
+    "https://archive.org/details/argentineornitho01sclarich/page/n236/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "size4",
+   "kind": "quotation",
+   "volume": "sclater1888-1",
+   "leaf": 237,
+   "page": "191",
+   "lines": [
+    [
+     237,
+     23
+    ],
+    [
+     237,
+     28
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 237,
+     "page": "191",
+     "text_layer": "Mr. Barrows observed the bird at Concepcion, where it is very common, and writes that in that district the nest is sometimes four feet long with an average diameter of two feet, and that the same nest in some cases is used for several seasons successively; also that several nests are sometimes joined together and all occupied at the same time.",
+     "text": "Mr. Barrows observed the bird at Concepcion, where it is very common, and writes that in that district the nest is sometimes four feet long with an average diameter of two feet, and that the same nest in some cases is used for several seasons successively; also that several nests are sometimes joined together and all occupied at the same time.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/argentineornitho01sclarich/page/n236/mode/1up",
+   "scans": [
+    "https://archive.org/details/argentineornitho01sclarich/page/n236/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "range1",
+   "kind": "quotation",
+   "volume": "sclater1888-1",
+   "leaf": 235,
+   "page": "189",
+   "lines": [
+    [
+     235,
+     30
+    ],
+    [
+     235,
+     30
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 235,
+     "page": "189",
+     "text_layer": "Hab. Argentina, Uruguay, Paraguay.",
+     "text": "Hab. Argentina, Uruguay, Paraguay.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/argentineornitho01sclarich/page/n234/mode/1up",
+   "scans": [
+    "https://archive.org/details/argentineornitho01sclarich/page/n234/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "number1",
+   "kind": "number",
+   "volume": "sclater1888-1",
+   "leaf": 235,
+   "page": "189",
+   "lines": [
+    [
+     235,
+     28
+    ],
+    [
+     235,
+     28
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 235,
+     "page": "189",
+     "text_layer": "whole length 8 '3 inches",
+     "text": "whole length 8·3 inches",
+     "differences": [
+      {
+       "text_layer": "8 '3",
+       "scan": "8·3"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/argentineornitho01sclarich/page/n234/mode/1up",
+   "scans": [
+    "https://archive.org/details/argentineornitho01sclarich/page/n234/mode/1up"
+   ],
+   "label": "Whole length",
+   "value": "8·3",
+   "unit": "inches",
+   "conversion": {
+    "unit": "cm",
+    "factor": 2.54,
+    "decimals": 1,
+    "value": "21.1",
+    "how": "1 inch = 2.54 cm"
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "number2",
+   "kind": "number",
+   "volume": "sclater1888-1",
+   "leaf": 235,
+   "page": "189",
+   "lines": [
+    [
+     235,
+     28
+    ],
+    [
+     235,
+     28
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 235,
+     "page": "189",
+     "text_layer": "whole length 8 '3 inches, wing 3*6",
+     "text": "whole length 8·3 inches, wing 3·6",
+     "differences": [
+      {
+       "text_layer": "8 '3",
+       "scan": "8·3"
+      },
+      {
+       "text_layer": "3*6",
+       "scan": "3·6"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/argentineornitho01sclarich/page/n234/mode/1up",
+   "scans": [
+    "https://archive.org/details/argentineornitho01sclarich/page/n234/mode/1up"
+   ],
+   "label": "Wing",
+   "value": "3·6",
+   "unit": "inches",
+   "conversion": {
+    "unit": "cm",
+    "factor": 2.54,
+    "decimals": 1,
+    "value": "9.1",
+    "how": "1 inch = 2.54 cm"
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 2 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "nest10",
+   "kind": "quotation",
+   "volume": "sclater1888-1",
+   "leaf": 236,
+   "page": "190",
+   "lines": [
+    [
+     236,
+     14
+    ],
+    [
+     236,
+     16
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 236,
+     "page": "190",
+     "text_layer": "To build, the Anumbi makes choice of an isolated tree in an open situation, and prefers a dwarf tree with very scanty foliage; for small projecting twigs and leaves hinder the worker when carrying up sticks.",
+     "text": "To build, the Añumbi makes choice of an isolated tree in an open situation, and prefers a dwarf tree with very scanty foliage; for small projecting twigs and leaves hinder the worker when carrying up sticks.",
+     "differences": [
+      {
+       "text_layer": "the Anumbi makes",
+       "scan": "the Añumbi makes"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/argentineornitho01sclarich/page/n235/mode/1up",
+   "scans": [
+    "https://archive.org/details/argentineornitho01sclarich/page/n235/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "nest11",
+   "kind": "quotation",
+   "volume": "sclater1888-1",
+   "leaf": 236,
+   "page": "190",
+   "lines": [
+    [
+     236,
+     25
+    ],
+    [
+     236,
+     27
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 236,
+     "page": "190",
+     "text_layer": "The bird uses large sticks for building, and drops a great many; frequently as much fallen material as would fill a barrow lies under the tree.",
+     "text": "The bird uses large sticks for building, and drops a great many; frequently as much fallen material as would fill a barrow lies under the tree.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/argentineornitho01sclarich/page/n235/mode/1up",
+   "scans": [
+    "https://archive.org/details/argentineornitho01sclarich/page/n235/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  }
+ ],
+ "page": {
+  "new_layout": {
+   "all": {
+    "items": [
+     "voice1",
+     "habitat1",
+     "food1",
+     "nest1",
+     "voice2",
+     "food2",
+     "habits2",
+     "nest3",
+     "habitat2",
+     "size3",
+     "nest5",
+     "nest9",
+     "size4",
+     "range1",
+     "number1",
+     "number2",
+     "nest10",
+     "nest11"
+    ]
+   }
+  }
+ },
+ "left_out": [],
+ "dropped": [
+  {
+   "item": "name1",
+   "leaf": 235,
+   "parts": [
+    [
+     "Nomencl. p. 64;",
+     "Bull Nutt."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "size1",
+   "leaf": 235,
+   "parts": [
+    [
+     "Description. — Above",
+     "tail 3- 7."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "food3",
+   "leaf": 236,
+   "parts": [
+    [
+     "When the male",
+     "to carry."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "habits1",
+   "leaf": 236,
+   "parts": [
+    [
+     "This is a most",
+     "is feeble."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "nest2",
+   "leaf": 236,
+   "parts": [
+    [
+     "I have frequently",
+     "with lassos."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "size2",
+   "leaf": 236,
+   "parts": [
+    [
+     "Durnford writes wonderingly",
+     "with its"
+    ],
+    {
+     "leaf": 237,
+     "p": "stick.",
+     "joins": "continues"
+    }
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "nest4",
+   "leaf": 237,
+   "parts": [
+    [
+     "In the rich Buenos",
+     "projecting twigs."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "nest6",
+   "leaf": 237,
+   "parts": [
+    [
+     "The nest, being",
+     "genus Molothrus."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "nest7",
+   "leaf": 237,
+   "parts": [
+    [
+     "When deprived of",
+     "the materials."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "nest8",
+   "leaf": 237,
+   "parts": [
+    [
+     "I watched one",
+     "to remain."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  }
+ ],
+ "uses": [
+  "voice1",
+  "habitat1",
+  "food1",
+  "nest1",
+  "voice2",
+  "food2",
+  "habits2",
+  "nest3",
+  "habitat2",
+  "size3",
+  "nest5",
+  "nest9",
+  "size4",
+  "range1",
+  "number1",
+  "number2",
+  "nest10",
+  "nest11"
+ ]
+}

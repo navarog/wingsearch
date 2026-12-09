@@ -1,0 +1,651 @@
+{
+ "bird": "Poecile montanus",
+ "slug": "willow-tit",
+ "name": "Willow Tit",
+ "sources": {
+  "wikipedia": "Willow_tit",
+  "wikidata": "Q215211"
+ },
+ "why": [
+  "Of what the article tells, the thing a child would repeat is that this tit makes the hole for its nest by itself and gets even through hard bark: that is the lead, with the bird’s length and weight beside it. Its likeness to the marsh tit, which kept it unnoticed in Great Britain for so long, stands under Size and look and as the first fun fact.",
+  "The bird has no book and no picture: the page rests on the article, on three statements of the item (the status, a wingspan, the days on the eggs) and on the card’s nest. Habitat is one sentence and stands with the Range. The map is filled for the one sentence that gives the bird’s range and names a land of the map’s set, Europe; the one block of Wikipedia’s words is the call written out, and the two ages stand on a ruler."
+ ],
+ "parts": [
+  {
+   "part": "lead",
+   "title": "The tit that digs its own hole",
+   "tiles": [
+    {
+     "line": {
+      "id": "lead1",
+      "say": "This bird digs the hole for its nest by itself. Even hard bark does not stop it.",
+      "on": [
+       "wp:Breeding/p1/s1"
+      ]
+     },
+     "big": true
+    },
+    {
+     "figs": [
+      {
+       "kicker": "How long",
+       "stat": {
+        "id": "len",
+        "fig": "11.5",
+        "unit": "cm",
+        "as": "11.5 cm",
+        "on": [
+         "wp:Description/p1/s1"
+        ]
+       }
+      },
+      {
+       "kicker": "How heavy",
+       "stat": {
+        "id": "weight",
+        "fig": "11",
+        "unit": "g",
+        "as": "around 11 g",
+        "on": [
+         "wp:Description/p1/s1"
+        ],
+        "q": "about"
+       }
+      }
+     ]
+    },
+    {
+     "line": {
+      "id": "lead2",
+      "say": "It usually digs in a stump that is rotten, or in a tree whose wood has decayed to some degree.",
+      "on": [
+       "wp:Breeding/p1/s1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "size",
+   "title": "Size and look",
+   "tiles": [
+    {
+     "ruler": {
+      "rows": [
+       {
+        "of": "len",
+        "label": "Its length"
+       },
+       {
+        "label": "Its wings, tip to tip",
+        "other": true,
+        "stat": {
+         "id": "span",
+         "fig": "17–20.5",
+         "unit": "cm",
+         "as": "17–20.5 cm",
+         "on": [
+          "wp:Description/p1/s1"
+         ],
+         "others": [
+          {
+           "id": "span-wd",
+           "wd": "P2050"
+          }
+         ]
+        }
+       }
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "look1",
+      "say": "Its feathers are off-white and grey-brown, with a cap and a bib of black.",
+      "on": [
+       "wp:lead/p1/s3"
+      ]
+     },
+     "more": {
+      "id": "look1b",
+      "say": "Its face is white at the sides and its back grey-brown. Underneath, the bird is buff.",
+      "on": [
+       "wp:Description/p1/s3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "look2",
+      "say": "Its head is large and its bill thin. The long cap is a dull black.",
+      "on": [
+       "wp:Description/p1/s2"
+      ]
+     },
+     "more": {
+      "id": "look2b",
+      "say": "Males and females look much alike.",
+      "on": [
+       "wp:Description/p1/s4"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "marsh1",
+      "say": "How to tell it from a marsh tit: its cap is sooty brown, while the marsh tit’s is a glossy blue-black.",
+      "on": [
+       "wp:Description/p3/s1"
+      ]
+     },
+     "more": {
+      "id": "marsh1b",
+      "say": "Otherwise the two are coloured much the same, but its underside is more buff and its flanks clearly more rufous. Pale buff feather edges make a light patch on its folded wing.",
+      "on": [
+       "wp:Description/p3/s1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "food",
+   "tiles": [
+    {
+     "tiles": [
+      {
+       "icon": "delapouite/flying-beetle",
+       "word": {
+        "id": "eat1",
+        "wpw": "wp:Food_and_feeding/p1/s1",
+        "from": "insects"
+       }
+      },
+      {
+       "icon": "delapouite/caterpillar",
+       "word": {
+        "id": "eat2",
+        "wpw": "wp:Food_and_feeding/p1/s1",
+        "from": "caterpillars"
+       }
+      },
+      {
+       "icon": "delapouite/grain",
+       "word": {
+        "id": "eat3",
+        "wpw": "wp:Food_and_feeding/p1/s1",
+        "from": "seeds"
+       }
+      }
+     ],
+     "tiles_note": "A beetle stands for “insects”."
+    },
+    {
+     "line": {
+      "id": "food1",
+      "say": "It eats much the same things as other tits do.",
+      "on": [
+       "wp:Food_and_feeding/p1/s1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "nesting",
+   "tiles": [
+    {
+     "figs": [
+      {
+       "kicker": "Eggs in a clutch",
+       "stat": {
+        "id": "clutch",
+        "fig": "6–9",
+        "unit": "eggs",
+        "as": "typically between six and nine eggs",
+        "on": [
+         "wp:Breeding/p1/s4"
+        ],
+        "q": "usually"
+       }
+      },
+      {
+       "kicker": "Days the eggs are sat on",
+       "stat": {
+        "id": "incub",
+        "fig": "13–15",
+        "unit": "days",
+        "as": "13–15 days",
+        "on": [
+         "wp:Breeding/p1/s7"
+        ],
+        "others": [
+         {
+          "id": "incub-wd",
+          "wd": "P7770"
+         }
+        ]
+       }
+      }
+     ]
+    },
+    {
+     "line": {
+      "id": "nest1",
+      "say": "In most cases the nest is a cup of stuff matted like felt: hair, fur and chips of wood, for example. Feathers are used now and then.",
+      "on": [
+       "wp:Breeding/p1/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "eggs1",
+      "say": "The eggs are white with spots and speckles of red-brown, often thickest at the broader end.",
+      "on": [
+       "wp:Breeding/p1/s5"
+      ]
+     },
+     "more": {
+      "id": "eggs2",
+      "say": "One egg is laid each day. An egg measures about 15.8 mm by 12.3 mm and weighs 1.2 g.",
+      "on": [
+       "wp:Breeding/p1/s3",
+       "wp:Breeding/p1/s6"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "young1",
+      "say": "Only the female sits on the eggs. Both parents feed the chicks and care for them, but she alone broods them.",
+      "on": [
+       "wp:Breeding/p1/s7",
+       "wp:Breeding/p1/s8"
+      ]
+     },
+     "more": {
+      "id": "young2",
+      "say": "After 17–20 days the young fledge. There is just one brood a season.",
+      "on": [
+       "wp:Breeding/p1/s9",
+       "wp:Breeding/p1/s10"
+      ]
+     }
+    },
+    {
+     "card": {
+      "id": "card-nest",
+      "card": "nest"
+     },
+     "label": "On the game card, the nest is:"
+    }
+   ]
+  },
+  {
+   "part": "behaviour",
+   "title": "Voice and life span",
+   "tiles": [
+    {
+     "wp": {
+      "id": "call",
+      "wpq": "wp:Description/p4/s1",
+      "from": "a nasal zee, zee, zee"
+     },
+     "lead_in": "Its commonest call, in Wikipedia’s words"
+    },
+    {
+     "line": {
+      "id": "call2",
+      "say": "Its notes clearly vary a good deal. Now and then it gives a two-part note, ipsee, ipsee, four or five times over.",
+      "on": [
+       "wp:Description/p4/s1",
+       "wp:Description/p4/s2"
+      ]
+     }
+    },
+    {
+     "ruler": {
+      "rows": [
+       {
+        "label": "Life span, once past year one",
+        "stat": {
+         "id": "life",
+         "fig": "3",
+         "unit": "years",
+         "as": "typical lifespan is thus only three years",
+         "on": [
+          "wp:Breeding/p2/s2"
+         ],
+         "q": "usually"
+        }
+       },
+       {
+        "label": "The oldest on record",
+        "other": true,
+        "stat": {
+         "id": "oldest",
+         "fig": "11",
+         "unit": "years",
+         "as": "11 years",
+         "on": [
+          "wp:Breeding/p2/s3"
+         ]
+        }
+       }
+      ],
+      "note": "Two birds reached that greatest age: one in Finland, one near Nottingham in England."
+     }
+    },
+    {
+     "line": {
+      "id": "surv1",
+      "say": "A study in northern Finland used ringed birds that were found again. It put a young bird’s chance of living through its first year at 0.58, a little more than half; for adults the yearly rate was 0.64.",
+      "on": [
+       "wp:Breeding/p2/s1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "range",
+   "title": "Where it lives",
+   "map_wikipedia": [
+    {
+     "area": "con-europe",
+     "kind": "lives",
+     "rule": "part",
+     "word": {
+      "id": "mapw1",
+      "wpw": "wp:lead/p1/s2",
+      "from": "Europe"
+     }
+    }
+   ],
+   "which": {
+    "id": "which",
+    "say": "Europe is filled whole, islands and all. The sentence says less: it names temperate and subarctic Europe.",
+    "on": [
+     "wp:lead/p1/s2"
+    ]
+   },
+   "map_note": {
+    "text": "The map is filled only for a sentence of Wikipedia’s. That sentence names the temperate and subarctic parts of Europe, and Europe is filled whole. It has the bird across the Palearctic as well; that is not drawn as such, and the map shows Europe alone.",
+    "of": [
+     "mapw1",
+     "rng1"
+    ]
+   },
+   "tiles": [
+    {
+     "line": {
+      "id": "rng1",
+      "say": "It is common and widespread. It breeds in the temperate and subarctic parts of Europe and right across the Palearctic, and stays there all year.",
+      "on": [
+       "wp:lead/p1/s2"
+      ]
+     },
+     "more": {
+      "id": "rng1b",
+      "say": "Most of them do not migrate.",
+      "on": [
+       "wp:lead/p1/s5"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "rng2",
+      "say": "Compared with its close relative the marsh tit, it is more a specialist of conifers. That explains why it breeds much farther north.",
+      "on": [
+       "wp:lead/p1/s4"
+      ]
+     },
+     "more": {
+      "id": "rng2b",
+      "say": "Its range is extremely large.",
+      "on": [
+       "wp:Status/p1/s1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "conservation",
+   "tiles": [
+    {
+     "status": {
+      "id": "status",
+      "wd": "P141"
+     }
+    },
+    {
+     "figs": [
+      {
+       "kicker": "How far the United Kingdom’s count fell, 1995 to 2017",
+       "stat": {
+        "id": "uk83",
+        "fig": "83",
+        "unit": "%",
+        "as": "83%",
+        "on": [
+         "wp:Status/p1/s4"
+        ]
+       }
+      }
+     ]
+    },
+    {
+     "line": {
+      "id": "con1",
+      "say": "The world’s grown birds are estimated at 175 to 253 million.",
+      "on": [
+       "wp:Status/p1/s1"
+      ]
+     },
+     "more": {
+      "id": "con1b",
+      "say": "That great number seems to be falling slowly, but not fast enough to come near the level called vulnerable.",
+      "on": [
+       "wp:Status/p1/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "con3",
+      "say": "In the United Kingdom the range shrank as well. Three things are believed to lie behind the fast fall there: lost habitat, other tits (blue tits above all) competing for nest holes, and great spotted woodpeckers robbing nests.",
+      "on": [
+       "wp:Status/p1/s4",
+       "wp:Status/p1/s5",
+       "wp:Status/p1/s6"
+      ]
+     },
+     "more": {
+      "id": "con3b",
+      "say": "Over those years, great spotted woodpeckers became four times as many.",
+      "on": [
+       "wp:Status/p1/s7",
+       "wp:Status/p1/s4"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "fun",
+   "facts": [
+    {
+     "head": {
+      "id": "ff1",
+      "say": "Toward the west of its range, its races look more and more like the marsh tit. In Great Britain the likeness went so far that nobody knew it as a breeding bird there until the 19th century was ending, although it was widespread.",
+      "on": [
+       "wp:Description/p2/s1"
+      ]
+     },
+     "more": {
+      "id": "ff1b",
+      "say": "Eastern birds are much paler than marsh tits.",
+      "on": [
+       "wp:Description/p2/s1"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff2",
+      "say": "A flea called the moorhen flea lives on this bird as a parasite.",
+      "on": [
+       "wp:Food_and_feeding/p1/s2"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "names",
+   "tiles": [
+    {
+     "line": {
+      "id": "nam1",
+      "say": "Thomas Conrad von Baldenstein, a naturalist from Switzerland, described the bird in 1827. He gave it a name of three parts: Parus cinereus montanus.",
+      "on": [
+       "wp:Taxonomy/p1/s1"
+      ]
+     },
+     "more": {
+      "id": "nam1b",
+      "say": "It was described from the mountain forests of the Canton of Grisons, in Switzerland.",
+      "on": [
+       "wp:Taxonomy/p1/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam2",
+      "say": "Its species name, montanus, means “of the mountains” in Latin.",
+      "on": [
+       "wp:Taxonomy/p1/s4"
+      ]
+     },
+     "more": {
+      "id": "nam2b",
+      "say": "Poecile, the name of its genus, was what the Ancient Greeks called a small bird. Which bird, nobody can tell now.",
+      "on": [
+       "wp:Taxonomy/p1/s4"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam3",
+      "say": "Today its genus is Poecile, which Johann Jakob Kaup, a naturalist from Germany, set up in 1829.",
+      "on": [
+       "wp:Taxonomy/p1/s3"
+      ]
+     },
+     "more": {
+      "id": "nam3b",
+      "say": "An analysis of genes has shown that the Caspian tit is its sister species.",
+      "on": [
+       "wp:Taxonomy/p2/s1",
+       "wp:Taxonomy/p2/s3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam4",
+      "say": "Fourteen subspecies are recognised. The Sichuan tit used to count as a subspecies of this bird as well; a study of 2002 that compared DNA made it a species of its own.",
+      "on": [
+       "wp:Taxonomy/p3/s1",
+       "wp:Taxonomy/p4/s1",
+       "wp:Taxonomy/p4/s2"
+      ]
+     },
+     "more": {
+      "id": "nam4b",
+      "say": "A larger study, published in 2017, confirmed that.",
+      "on": [
+       "wp:Taxonomy/p4/s3"
+      ]
+     }
+    }
+   ]
+  }
+ ],
+ "candidates": [
+  {
+   "say": "The feathers of its crown and of its bib are longer than a marsh tit’s, but that is hard to see.",
+   "on": [
+    "wp:Description/p3/s2"
+   ],
+   "why": "the sentence itself says the mark is not easily noticed; the cap’s colour and the wing patch tell the two apart on the page"
+  },
+  {
+   "say": "Its dull black cap reaches down to the mantle.",
+   "on": [
+    "wp:Description/p1/s2"
+   ],
+   "why": "a word for a part of the back that a child of ten does not know, and no sentence explains it"
+  },
+  {
+   "say": "Poecile was once held to be a subgenus of Parus; an analysis of genes supports it as a group of its own, and within it most Old World species stand apart from the chickadees of the New World.",
+   "on": [
+    "wp:Taxonomy/p2/s1",
+    "wp:Taxonomy/p2/s2"
+   ],
+   "why": "the history of a genus, not of this bird; Its names has its four tiles"
+  },
+  {
+   "say": "The fourteen subspecies as a figure of its own.",
+   "on": [
+    "wp:Taxonomy/p3/s1"
+   ],
+   "why": "said in a line of Its names; a fifth tile would be one too many there"
+  },
+  {
+   "say": "The willow tit is a passerine of the tit family, Paridae.",
+   "on": [
+    "wp:lead/p1/s1"
+   ],
+   "why": "the page’s lead and its names say what kind of bird it is; the family’s Latin name is not worth a child’s while"
+  },
+  {
+   "say": "An egg against the bird that lays it, on one ruler: 1.2 g and about 11 g.",
+   "on": [
+    "wp:Breeding/p1/s6",
+    "wp:Description/p1/s1"
+   ],
+   "why": "Size and look and Nesting each have their four tiles; the egg’s weight is told in a line"
+  }
+ ],
+ "not_found": [],
+ "doubts": [
+  "The lead: the article’s opening tells of a common, widespread bird of conifers; the page’s lead is the nest hole it digs for itself, from the part on breeding, as the thing a child would repeat. A second reader holds that the title is true of what stands under it, not that it is the right choice.",
+  "The wingspan: the article has 17 to 20.5 cm, Wikidata 19 cm (its source is a page of the British Trust for Ornithology), the card prints 20. They agree; the article’s span is on the face, Wikidata’s figure in the box behind it.",
+  "The days on the eggs: the article has 13 to 15, Wikidata 14 (source: the British Trust for Ornithology). They agree; the article’s span is on the face, Wikidata’s in the box.",
+  "The typical life: the sentence gives three years with the word “typical”, some words before the number, and for birds that got through their first year. The figure carries the hedge as “usually” and its box shows the seven words it stands in; the row’s name says for which birds it holds.",
+  "The survival rates of the Finnish study are given as the article gives them (0.58 and 0.64); “a little more than half” is this page’s own gloss of 0.58.",
+  "The egg’s measures: the sentence gives two lengths with one “around” before them and does not say which is the length and which the width; the line says “about 15.8 mm by 12.3 mm”.",
+  "The status is of the Red List’s edition 2021.3, as Wikidata holds it; the article states the same status and names no year. A second sentence gives the reason (a slow fall, far from the bar of the next category) and names no status; both are in status_read.",
+  "The map rests on one sentence. It is the only sentence that gives the bird’s range, and it names Europe by its temperate and subarctic parts and the Palearctic. The map’s set has Europe and no part of that kind: Europe is filled whole by the clause “part” (the ruling of 6 Dec 2026, upheld on 7 Dec 2026 for a part the set does not have; those parts are most of the continent, not a small part). The set’s Europe takes Spain, Portugal, France and the Netherlands as their main parts, and holds Iceland, Svalbard, Jan Mayen and the islands of the Mediterranean, which are filled with it; the line under the legend says “islands and all”.",
+  "The second readers and the fill of Europe: in round 601 the place stood under “All year” (the sentence calls the bird a resident that breeds there) with the sentence’s four words for the land in the legend, and its reader would not pass a whole continent for a sentence that names parts of it. Reworded to “Lives”, the least the sentence says: doubted again in round 602 on the same ground. With the land’s name alone in the legend (“Europe”) and the part said in the line under it, the place was read true in round 603. The doubt was one of substance (does a part carry the whole continent), and the rewordings changed the kind and the legend’s words, not the fill: the hand-back says so and puts it as a question.",
+  "Lands of Europe that other sentences name, and that are not drawn as places of their own: Great Britain (unnoticed there as a breeding bird until late in the 19th century), the United Kingdom (a fall of 83%), England and Finland (the two oldest birds; a study in Finland’s north), Switzerland (where the bird was described from). None of these sentences says where in Europe the range lies; all five lands lie inside the fill of Europe, and a second fill of the same kind would change nothing on the map. The other reading of the ruling on parts (fill the named parts only, and not Europe) would leave a map of Great Britain and Finland for a bird the same article places all through temperate and subarctic Europe; it was not taken, and the hand-back puts it as a question.",
+  "Asia: the card gives Europe and Asia. No sentence of the article names Asia or a land of Asia; the one word for it is the Palearctic, for which the set has no area. The article’s list of subspecies names lands of Asia, but a list is no sentence and is not cited. So the map shows Europe alone, and the line under it says so.",
+  "The food pictures: all three pairs (a beetle for insects, a caterpillar, grain for seeds) were read before; the beetle is a stand-in and the note says so."
+ ],
+ "status_read": [
+  {
+   "on": "wp:Status/p1/s3",
+   "why": "the same status as Wikidata’s (least concern); the sentence names no year"
+  },
+  {
+   "on": "wp:Status/p1/s2",
+   "why": "names no status and no year: it says the numbers fall too slowly to come near the bar of the next category"
+  }
+ ]
+}

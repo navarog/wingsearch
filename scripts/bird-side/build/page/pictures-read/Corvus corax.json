@@ -1,0 +1,25 @@
+{
+ "bird": "Corvus corax",
+ "readings": [
+  {
+   "figure": "saunders1899-leaf429",
+   "kind": "alt",
+   "text": "An old black-and-white engraving of a large dark bird standing on a pale, rough mound. It is seen from the side with its head turned back over its shoulder, and it has a stout bill and long curved claws.",
+   "agrees": true,
+   "remark": "The figure is a black-ink engraving on cream paper of a big all-dark bird standing side-on on a pale, rough mound, its breast and toes toward the left and its head twisted back so the stout, slightly hooked bill points right over its back; long curved claws grip the mound. Everything the line says can be seen and it adds nothing that is not there. It leaves out the setting a visitor would want: a bare shaded hillside and streaky clouds behind, a small T-shaped post on the far slope at the left, and that the mound looks like a woolly carcass (fleece-like strokes, a coiled horn-like form at its left end), though I could not make that out for certain. It also omits the shaggy throat feathers, the pale-ringed eye and the long folded wings and tail.",
+   "reader": "a second reader in a fresh context, who saw the picture as the page shows it, the page of the book around it, the top of that page, its quarters enlarged, and these words; nothing else of the work",
+   "on": "2026-12-07",
+   "round": "701"
+  },
+  {
+   "figure": "saunders1899-leaf429",
+   "kind": "credit",
+   "text": "From Saunders, 1899, p. 241, in the upper part of the page. No maker’s name was read on the picture.",
+   "agrees": true,
+   "remark": "The top of the page prints 241 at the upper right beside the running head CORVIDÆ, and the figure fills the upper half of the page above the heading THE RAVEN, so the page number and the place are right. I searched all four quarters and read no name, initials, monogram or title on the figure; the only marks near its lower edge (loops under the mound at lower left, a small hooked stroke at the mound's right tip) read as hatching and grass, not letters. The author Saunders and the year 1899 cannot be seen on these pictures, so that part is not judged.",
+   "reader": "a second reader in a fresh context, who saw the picture as the page shows it, the page of the book around it, the top of that page, its quarters enlarged, and these words; nothing else of the work",
+   "on": "2026-12-07",
+   "round": "701"
+  }
+ ]
+}

@@ -1,0 +1,1060 @@
+{
+ "about": "A second reader’s verdict on every line, note, title and name of a page in sections. Each reading is held to the very words read: “key_sha256” is the SHA-256 of the line, then “ ⟵ ”, then the words it rests on joined by “ ¦ ” (sections.reading_key); the generator makes those words anew from the pinned sources and looks the hash up. “rests_on” names where those words stand. The grounds themselves are not kept (they may be sentences of Wikipedia’s); a reader’s note is kept with any row of five words or more of such a sentence cut short. Written by tools/sections_readings.py.",
+ "readings": [
+  {
+   "bird": "Corvus frugilegus",
+   "fact": "lead1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Rooks nest together in the crowns of tall trees, often near a farm or a village. Such a group of nests is called a rookery.",
+   "key_sha256": "5739fdbea559c22e21cb39c2f1d5dc29f6d17cf68ffd818f2bad02ca2d2e39d1",
+   "note": "The grounds say \"nest collectively in […]\". The hedge \"often\" is kept.",
+   "rests_on": [
+    "wp:lead/p1/s4"
+   ]
+  },
+  {
+   "bird": "Corvus frugilegus",
+   "fact": "lead2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1899 book: the rook is well known for living in noisy flocks all year, and for tending to breed close to people’s homes.",
+   "key_sha256": "d383ec0ff57896eb89f2c6afaffeef75fff77f7c9fc31b842c9682078710436e",
+   "note": "The source is Saunders, An Illustrated Manual of British Birds, 1899, and the line names an 1899 book. It says \"even better known than the Jackdaw, owing to its custom of living in noisy flocks throughout the year, and its tendency to select the vicinity of human habitations for its breeding-places\", which the line renders plainly.",
+   "rests_on": [
+    "nest1"
+   ]
+  },
+  {
+   "bird": "Corvus frugilegus",
+   "fact": "lead3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A male and a female pair for life and keep together within the flock.",
+   "key_sha256": "dc923b9d521826694daceccc8d35e67f2d7be3a30deca44772e2c78ea847d277",
+   "note": "The grounds say \"Males and females […].\"",
+   "rests_on": [
+    "wp:Behaviour_and_ecology/p1/s2"
+   ]
+  },
+  {
+   "bird": "Corvus frugilegus",
+   "fact": "len",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its length: 44–46 cm",
+   "key_sha256": "dc5c888c26ba9a9fb88689d4a8215bb1d8fe4416a29dc371c8b9eedbff01bdd3",
+   "note": "The grounds give \"44 to 46 […]\". The number, unit and span match.",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Corvus frugilegus",
+   "fact": "span",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its wings, spread: 81–99 cm",
+   "key_sha256": "043d2028515b1dbce4a384aa8ffec48ebf25dd6b51ee3e6f1d4b3c7dae5282b1",
+   "note": "The grounds give \"81 to 99 […]\". The figure is for the wingspan, as the line's name says.",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Corvus frugilegus",
+   "fact": "weight",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "How heavy: 280–340 g",
+   "key_sha256": "464c6aa4d7ab960839532a14559c7688bf3b716a39593574f7ccd5ee2981aad8",
+   "note": "The grounds give \"280 to 340 […]\". The figure matches, and leaving out \"adult\" is an omission, not a claim.",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Corvus frugilegus",
+   "fact": "look1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The feathers are black, and in bright sunlight often shine blue or bluish-purple. A grown rook has bare, whitish skin round the base of its bill, which sets it apart from the rest of the crow family.",
+   "key_sha256": "e03c61f5cc4009d66c1f5c63b4e23fddb5d3119e3a8c3459d3fbf2133e60a5d2",
+   "note": "The grounds say \"black feathers that […]\". They also say \"In adults, a […]\". The hedge \"often\" and the word \"adults\" are kept.",
+   "rests_on": [
+    "wp:Description/p1/s2",
+    "wp:Description/p1/s5"
+   ]
+  },
+  {
+   "bird": "Corvus frugilegus",
+   "fact": "hab1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Rooks choose open farmland with pasture or crops, so long as tall trees fit for nesting stand there. They generally keep away from moorland, heaths, marshes, swamps and forests.",
+   "key_sha256": "fa08b8cae482a1a48f3ba15082f2bfe4417a2d7072e2c2b815b36537e916cf6b",
+   "note": "The grounds say \"choosing open agricultural […]\". They also say \"generally avoid forests […]\", and \"generally\" is kept.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s2",
+    "wp:Distribution_and_habitat/p1/s3"
+   ]
+  },
+  {
+   "bird": "Corvus frugilegus",
+   "fact": "hab3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "They often live near people, nesting by villages, farms and open towns, though not in big, heavily built-up places.",
+   "key_sha256": "835e6d9cb8a02845630584e2dc1b95f9490d6e72ebe59698a99c8f6518202f36",
+   "note": "The grounds say \"often associated with […]\". \"Often live near\" is a fair plain rendering.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s5"
+   ]
+  },
+  {
+   "bird": "Corvus frugilegus",
+   "fact": "plants",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Share of plants in its food: about 60%",
+   "key_sha256": "6dc5dc2af4c526d0077afe3fa355f276bcbea8fe31ff761192cdf2c8fc7f7841",
+   "note": "The grounds say \"about 60% of […]\". The hedge \"about\" is kept, and \"plants\" is a plainer word for vegetable matter.",
+   "rests_on": [
+    "wp:Diet_and_feeding/p1/s1"
+   ]
+  },
+  {
+   "bird": "Corvus frugilegus",
+   "fact": "food1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its plant food includes seeds, berries, acorns, fruit, roots, potatoes and cereals. The animal part is mostly earthworms and insect grubs, which the rook finds by pushing its strong bill into the ground.",
+   "key_sha256": "acd692d04cec9952400a5df1b4c7fac514ea6e837c0a5793b16340067ca60207",
+   "note": "Matches \"cereals, potatoes, roots […]\" and \"predominantly earthworms and […]\".",
+   "rests_on": [
+    "wp:Diet_and_feeding/p1/s2"
+   ]
+  },
+  {
+   "bird": "Corvus frugilegus",
+   "fact": "food2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1899 book: it eats chiefly insects and their grubs, but in practice anything; when other food fails, it steals eggs.",
+   "key_sha256": "92e13009d7f5ae5a183ed9ff1e25f433d1ace5e79f66dc5f37a5789b5b804add",
+   "note": "The 1899 Saunders text says \"chiefly insects and their larvæ, but practically the Rook will eat anything\" and \"in default of other food it undoubtedly pilfers eggs\".",
+   "rests_on": [
+    "food4",
+    "food1"
+   ]
+  },
+  {
+   "bird": "Corvus frugilegus",
+   "fact": "incub",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Days the eggs are sat on: 16–18 days",
+   "key_sha256": "b3e2e0cd321f13c75af4be3edf94f42786a3cd1dca778e955fc1efa91a6d1623",
+   "note": "The sentence says \"incubated for 16 […]\", and the figure, unit and name all match.",
+   "rests_on": [
+    "wp:Breeding/p2/s4"
+   ]
+  },
+  {
+   "bird": "Corvus frugilegus",
+   "fact": "eggs1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1899 book counts 3–5 eggs, bluish-green and blotched and streaked with olive-brown.",
+   "key_sha256": "fbba6999693fc22218801cb2d7f3a60956c7ecb4823bd7c6c8091dbffe72f896",
+   "note": "The 1899 book gives \"The 3–5 eggs are bluish-green, blotched and streaked with olive-brown\".",
+   "rests_on": [
+    "nest6"
+   ]
+  },
+  {
+   "bird": "Corvus frugilegus",
+   "fact": "nest1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The nest is a cup of sticks, made firm with earth; its lining is straw, dead leaves, roots, moss and grasses.",
+   "key_sha256": "2094dd43f5206e409dea90cceb432cfa2b4eb0c4c5425ec140bdfd62efc5dc5e",
+   "note": "Matches \"cup-shaped and […]\".",
+   "rests_on": [
+    "wp:Breeding/p1/s4"
+   ]
+  },
+  {
+   "bird": "Corvus frugilegus",
+   "fact": "nest1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1899 book: usually built about the middle of March, generally in tall trees, occasionally on chimney-tops or church spires.",
+   "key_sha256": "3fc6cccaf09435cabc166d8dcf685351b3fe07e40098b2596dafdeafdc270755",
+   "note": "The 1899 book has \"usually built about the middle of March\", \"generally placed in tall trees\" and \"occasionally on chimney-tops and ornaments of church-spires\", and the hedges are kept.",
+   "rests_on": [
+    "nest5"
+   ]
+  },
+  {
+   "bird": "Corvus frugilegus",
+   "fact": "care1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The female does nearly all the sitting on the eggs, and the male feeds her.",
+   "key_sha256": "6f449738e61f47c8181d49d1a30426bd4c9a9a1bbbb2c37dbba0c1dbb2ff642b",
+   "note": "Matches \"almost entirely by […]\".",
+   "rests_on": [
+    "wp:Breeding/p2/s4"
+   ]
+  },
+  {
+   "bird": "Corvus frugilegus",
+   "fact": "beh1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Rooks are very sociable: one generally sees them in flocks. In autumn the flocks grow, and at dusk the birds gather before roosting, often a great many, with jackdaws for company.",
+   "key_sha256": "506a0a5946e25a3c7493d719239943f975eec8bac697688578a97b54d6b96931",
+   "note": "Matches \"highly gregarious\", \"generally seen in flocks\" and \"Flocks increase in […]\". The \"often\" is kept.",
+   "rests_on": [
+    "wp:Behaviour_and_ecology/p1/s1",
+    "wp:Behaviour_and_ecology/p1/s4"
+   ]
+  },
+  {
+   "bird": "Corvus frugilegus",
+   "fact": "voice1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its call is usually given as caw or kaah: somewhat like a carrion crow’s call, though less harsh.",
+   "key_sha256": "555a8bd63f940a0c0a0ec610ff7ab129d8ce860b2b15c347a23eb2d57f9b7bd3",
+   "note": "Matches \"usually described as […]\".",
+   "rests_on": [
+    "wp:Voice/p1/s1"
+   ]
+  },
+  {
+   "bird": "Corvus frugilegus",
+   "fact": "map4w",
+   "kind": "say",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "a ruling of the map’s owner (7 Dec 2026): for a book’s “Scandinavia” the main part of Norway and Sweden are filled, each whole",
+   "key_sha256": "15d42a1a5c06e59e115dbe9fb138cb58a8961ec09c6f92fda1e039b48ca67931",
+   "note": "The ground is only the book's words, \"In Scandinavia … it breeds below the line of the fells\", and they do not show the claimed ruling of 7 Dec 2026 or its terms. The book also says the bird \"as a rule … emigrates in winter\", so a whole-year or winter fill would not be carried; breeding in only part of the land is no fault under the rule.",
+   "rests_on": [
+    "nest3"
+   ]
+  },
+  {
+   "bird": "Corvus frugilegus",
+   "fact": "map5w",
+   "kind": "say",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "a ruling of the map’s owner (7 Dec 2026): for a book’s name of the peninsula, the main parts of Spain and Portugal are filled, each whole",
+   "key_sha256": "b616676ce605b6c822dc1645bd2320a6041ecd3f8e7d0bb84ac0ead83a23c00c",
+   "note": "The only ground is the book's line \"only known as a winter-visitor to the Iberian Peninsula\". No ground states the map owner's ruling of 7 Dec 2026 or what it fills, so the line's claim about that ruling cannot be checked.",
+   "rests_on": [
+    "food2"
+   ]
+  },
+  {
+   "bird": "Corvus frugilegus",
+   "fact": "which",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Each land is filled whole, though the book means only a part of Persia, Siberia and Egypt, and has the rook only as a visitor in the Shetlands. Finland, which the book names for one frontier, and Northern Ireland stay plain.",
+   "key_sha256": "38991ef9f8cff3081a08281078509899d9503a25b0b8f1fd2df3c6852e9690da",
+   "note": "The book has \"Northern Persia\", Siberia \"as far as the valley of the Irtish\", Egypt \"as far south as Memphis\", and the Shetlands where the rook \"is at present only a visitor\". The map lists Finland as named but not drawn, and fills Ireland but not Northern Ireland, which matches the line.",
+   "rests_on": [
+    "nest3",
+    "nest4",
+    "range2",
+    "range4"
+   ]
+  },
+  {
+   "bird": "Corvus frugilegus",
+   "fact": "rng1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The rook’s range runs from western Europe and Scandinavia to eastern Siberia. In Britain, Ireland and much of central and northern Europe western rooks stay all year; in parts of Scandinavia, and in Iceland, they are vagrants.",
+   "key_sha256": "f1bfb5b8b3b4347c061dc380cc724f099d13f19be6990cb37ed6e6f00c93c666",
+   "note": "This follows \"from Scandinavia and […]\" and \"resident in Ireland […]\".",
+   "rests_on": [
+    "wp:lead/p1/s2",
+    "wp:Distribution_and_habitat/p1/s1"
+   ]
+  },
+  {
+   "bird": "Corvus frugilegus",
+   "fact": "rng3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Several hundred rooks were set free in New Zealand from 1862 to 1874; they now count there as an invasive pest.",
+   "key_sha256": "d4911a16d5c90df11042691315262b99949b2051abc891272b4c27415604948a",
+   "note": "This follows \"several hundred birds […]\" and \"the species is […]\".",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p2/s1",
+    "wp:Distribution_and_habitat/p2/s2"
+   ]
+  },
+  {
+   "bird": "Corvus frugilegus",
+   "fact": "con1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Rooks live over a wide range in large numbers. The numbers may be going down slightly, but not fast enough to cause worry.",
+   "key_sha256": "b102feed10476a223ae4a145041c81e6a086305e8f45245f283c2ec58cce39ed",
+   "note": "This follows \"wide distribution and […]\" and \"may be declining slightly ... not at so […]\"; the hedge \"may\" is kept.",
+   "rests_on": [
+    "wp:Relationship_with_humans/p4/s1",
+    "wp:Relationship_with_humans/p4/s3"
+   ]
+  },
+  {
+   "bird": "Corvus frugilegus",
+   "fact": "con2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Their main threats: shooting, pesticides and seed dressings, and changes in how farmland is used.",
+   "key_sha256": "a19ed906401545a1a842fd10b722f4f94e481cae92191ed9a19a8e1072ae8b45",
+   "note": "This follows \"changes in agricultural […]\".",
+   "rests_on": [
+    "wp:Relationship_with_humans/p4/s2"
+   ]
+  },
+  {
+   "bird": "Corvus frugilegus",
+   "fact": "ff1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wild rooks have not been seen to use tools, but captive ones have: they worked out how to make a hook by bending a wire, to reach an item.",
+   "key_sha256": "2d01a233033d5e82823b01be2d992940d978bd92a2bb76b756adf70d7f8c113d",
+   "note": "This follows \"wild rooks have […]\", \"In captivity ... capable of using tools\" and \"figured out […]\".",
+   "rests_on": [
+    "wp:Intelligence/p1/s1",
+    "wp:Intelligence/p2/s1",
+    "wp:Intelligence/p2/s4"
+   ]
+  },
+  {
+   "bird": "Corvus frugilegus",
+   "fact": "ff2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In France, rooks at a theme park have even been taught to collect litter.",
+   "key_sha256": "cfa770e259391fc7f7bde2f771b3ffe603fdd8ce52662febf9f9e4267604a371",
+   "note": "This follows \"trained to pick […]\".",
+   "rests_on": [
+    "wp:Diet_and_feeding/p2/s3"
+   ]
+  },
+  {
+   "bird": "Corvus frugilegus",
+   "fact": "ff3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In 1532 Henry VIII brought in a Vermin Act to destroy rooks, crows and jackdaws and protect the grain. Naturalists later saw that rooks, eating pests in the ground, did more good than harm.",
+   "key_sha256": "dbdc11990ed19aedfe1dc4dd7338acc25270831879d3ccbae899ac7328802c21",
+   "note": "This follows \"Henry VIII introduced […]\" and the naturalists who \"appreciated that in […]\".",
+   "rests_on": [
+    "wp:Relationship_with_humans/p1/s2",
+    "wp:Relationship_with_humans/p2/s3"
+   ]
+  },
+  {
+   "bird": "Corvus frugilegus",
+   "fact": "nam1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The English name “rook” goes back, in the end, to the bird’s harsh call. A group of rooks can be called a storytelling, a clamour, a parliament or a building.",
+   "key_sha256": "f097996bea1f1f9a114a0e08abe4e8889e92de1dc822a8ee34b3d0010c1089f7",
+   "note": "This follows \"ultimately derived from […]\" and \"Collective nouns for […]\".",
+   "rests_on": [
+    "wp:Taxonomy_and_etymology/p1/s4",
+    "wp:Taxonomy_and_etymology/p1/s6"
+   ]
+  },
+  {
+   "bird": "Corvus frugilegus",
+   "fact": "nam2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Carl Linnaeus, a Swedish naturalist, gave the rook its scientific name in 1758. The words are Latin: frugilegus stands for “fruit-gathering” and Corvus for “raven”.",
+   "key_sha256": "11b3d119b375a3f08e5b720aa230638fa9afc5a1ec008f787e5984a60d921ccc",
+   "note": "The grounds say Linnaeus, a Swedish naturalist, gave the binomial in 1758, and that it is Latin: Corvus \"raven\", frugilegus \"fruit-gathering\".",
+   "rests_on": [
+    "wp:Taxonomy_and_etymology/p1/s1",
+    "wp:Taxonomy_and_etymology/p1/s2"
+   ]
+  },
+  {
+   "bird": "Corvus frugilegus",
+   "fact": "note-1",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “Flocks of Rooks made their appearance towards the end of November 1880 in Iceland, and the Færoes are sometimes visited”, and the map does not draw it: the book has one coming of flocks to Iceland, in November 1880, and says the Færoes are sometimes visited: visits now and then, not places where the bird lives.",
+   "key_sha256": "a441023bb902b5708969973bf28344e56e9facadf807dbfa2e17f27bb41baf9c",
+   "note": "The book has \"Flocks of Rooks made their appearance towards the end of November 1880 in Iceland\" and \"the Færoes are sometimes visited\". Both are visits, not a place where the bird lives.",
+   "rests_on": [
+    "habits1"
+   ]
+  },
+  {
+   "bird": "Corvus frugilegus",
+   "fact": "note-2",
+   "kind": "note",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "The book names “it also nests in Finland on the frontier of the St. Petersburg district, and eastward, sparingly, as far as Archangel”, and the map does not draw it: the book names Finland for one place, its frontier with the St. Petersburg district, and a land named for one district is not filled; “as far as Archangel” is an end of the range.",
+   "key_sha256": "0c1574ea3c55152f6a9596c545c3253cc4e7507280087f4857c81d7c5177bdc0",
+   "note": "The book does say \"it also nests in Finland on the frontier of the St. Petersburg district\" and \"as far as Archangel\". But the reason \"a land named for one district is not filled\" is a rule the grounds do not state. The page's stated rule fills a whole area even where the book means only a part.",
+   "rests_on": [
+    "nest3"
+   ]
+  },
+  {
+   "bird": "Corvus frugilegus",
+   "fact": "note-3",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “throughout the rest of Northern and Central Europe”, and the map does not draw it: two parts of a continent, told by directions; no area of the map’s set is “Northern and Central Europe”.",
+   "key_sha256": "412bd7c30fa44fa89e3f3d9ecd8de84a965235cf3fb2072c4a57f907676bba7a",
+   "note": "\"throughout the rest of Northern and Central Europe\" names parts of a continent by direction, not a single area.",
+   "rests_on": [
+    "food2"
+   ]
+  },
+  {
+   "bird": "Corvus frugilegus",
+   "fact": "note-4",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “nesting southward down to the vicinity of Biarritz in France, Modena and Venetia in Italy, the Dobrudscha, and the Crimea”, and the map does not draw it: a limit (“down to”): the book says how far south it nests, by naming places at the edge.",
+   "key_sha256": "146131ee495395c3a2b9598b9b5faaaf246db45c841163012a16e121cc944df6",
+   "note": "\"nesting southward down to the vicinity of Biarritz ... and the Crimea\" is worded as a southern limit of nesting.",
+   "rests_on": [
+    "food2"
+   ]
+  },
+  {
+   "bird": "Corvus frugilegus",
+   "fact": "note-5",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “Turkestan”, and the map does not draw it: no area of the map’s set has that name.",
+   "key_sha256": "4a8e9f5ab1ba7f6edfdfd4efa81d17b41a8270c967b67b15765ceee9b4dcf405",
+   "note": "The book names \"Turkestan\" among nesting places. The map's set is not given here, so the claim that no area bears that name is judged only as the page's own account.",
+   "rests_on": [
+    "nest4"
+   ]
+  },
+  {
+   "bird": "Corvus frugilegus",
+   "fact": "note-6",
+   "kind": "note",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "The book names “North-western India, and Palestine”, and the map does not draw it: a part of India told by a direction, which is no area of the map’s set; and Palestine, which a ruling of the map’s owner (7 Dec 2026) leaves undrawn.",
+   "key_sha256": "ec0db4d42857f2621b95e1a3bce356fec0377f9055551bd00d97695b9aa4af7d",
+   "note": "The book does name \"North-western India, and Palestine\" as winter visits. The ruling of 7 Dec 2026 that leaves Palestine undrawn does not stand in the grounds, so it cannot be checked.",
+   "rests_on": [
+    "nest4"
+   ]
+  },
+  {
+   "bird": "Corvus frugilegus",
+   "fact": "note-7",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “occasionally in Algeria”, and the map does not draw it: the book finds it there only occasionally, not as a rule.",
+   "key_sha256": "8b4cc37a7d2115421569f40edb485ee27c8015b69942913ef7c33f6d1b15f966",
+   "note": "The book says \"occasionally in Algeria\", which is a hedge of occasional occurrence.",
+   "rests_on": [
+    "nest4"
+   ]
+  },
+  {
+   "bird": "Corvus frugilegus",
+   "fact": "note-8",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "Most fills rest on a book of 1899. Norway, Spain and Portugal are drawn as their main parts. Not filled, though the book or a line below has rooks there: the rest of northern and central Europe, “Turkestan”, “North-western India”, “Palestine” and New Zealand.",
+   "key_sha256": "9afb89f35c934e7c17cdfe257b8763b3c91675848f2264d9640f54426102a5c6",
+   "note": "The map summary shows most fills drawn from the 1899 book, with Norway, Spain and Portugal as \"main part\". The book names northern and central Europe, Turkestan, North-western India and Palestine, and the lines below have New Zealand (\"introduced\", \"invasive pest\"); none of these is filled.",
+   "rests_on": [
+    "range1",
+    "nest2",
+    "range4",
+    "nest3",
+    "food2",
+    "nest4",
+    "nest4",
+    "wp:Breeding/p2/s1",
+    "wp:lead/p1/s2",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p2/s1",
+    "wp:Distribution_and_habitat/p2/s2"
+   ]
+  },
+  {
+   "bird": "Corvus frugilegus",
+   "fact": "map-1",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “England” (a subunit of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “generally distributed throughout England and Wales”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "7b9db346e15943bddb6e535bb1c82d1a6d731a76ff9f1fb8c5f6d225f3981f5f",
+   "note": "The book says \"the Rook is generally distributed throughout England and Wales\", which carries the \"Lives\" fill for England.",
+   "rests_on": [
+    "range1"
+   ]
+  },
+  {
+   "bird": "Corvus frugilegus",
+   "fact": "map-2",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Wales” (a subunit of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “generally distributed throughout England and Wales”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "aaf482d4d4526b53e9c988d09ba2d7579130ee26decaab0371a188e52156cf24",
+   "note": "\"the Rook is generally distributed throughout England and Wales\" names Wales and says the bird is found there, which carries \"Lives\".",
+   "rests_on": [
+    "range1"
+   ]
+  },
+  {
+   "bird": "Corvus frugilegus",
+   "fact": "map-3",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Scotland” (a subunit of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “In Scotland it has for some years been increasing in numbers”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "45eb656cffa59b3ce220321f4b7bda2455d7b8f3fe7ff7c4672f19cc773105e0",
+   "note": "\"In Scotland it has for some years been increasing in numbers and northward range, breeding in Caithness and Sutherland…\" says the bird is found in Scotland, which carries \"Lives\".",
+   "rests_on": [
+    "nest2"
+   ]
+  },
+  {
+   "bird": "Corvus frugilegus",
+   "fact": "map-4",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Ireland” (a country of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “In Ireland it is common”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "50e8bd7b9d3529d5d4dca3e5bc8f4c26aa28cdbaa3f64465f1a285e57aea3c18",
+   "note": "\"In Ireland it is common\" says the bird is found there. The book's 1899 \"Ireland\" means the whole island, which covers the country as given.",
+   "rests_on": [
+    "range4"
+   ]
+  },
+  {
+   "bird": "Corvus frugilegus",
+   "fact": "map-5",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Norway (main part)” (a subunit of the map’s set) is filled whole and listed under “Breeds”, for these words of the book: “In Scandinavia—whence, as a rule, this species emigrates in winter—it breeds below the line of the fells”. The legend’s word rests on: a ruling of the map’s owner (7 Dec 2026): for a book’s “Scandinavia” the main part of Norway and Sweden are filled, each whole. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "6a5823113253239a8012c23359a23ffd0651f6fc1556d6144eb1458f5c7bb9eb",
+   "note": "\"In Scandinavia… it breeds below the line of the fells\" says the bird nests there, and by the 7 Dec 2026 ruling Scandinavia fills the main part of Norway. The book means only the land below the fells, which is no fault under the rule.",
+   "rests_on": [
+    "nest3"
+   ]
+  },
+  {
+   "bird": "Corvus frugilegus",
+   "fact": "map-6",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Sweden” (a country of the map’s set) is filled whole and listed under “Breeds”, for these words of the book: “In Scandinavia—whence, as a rule, this species emigrates in winter—it breeds below the line of the fells”. The legend’s word rests on: a ruling of the map’s owner (7 Dec 2026): for a book’s “Scandinavia” the main part of Norway and Sweden are filled, each whole. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "f4cf047d062361e6da99e27d1bbc109eb02ec351ab477aa3fed31c3a0ae084e8",
+   "note": "\"In Scandinavia… it breeds below the line of the fells\" says the bird nests there, and by the 7 Dec 2026 ruling Scandinavia fills Sweden. The book means only part of the land, which is no fault under the rule.",
+   "rests_on": [
+    "nest3"
+   ]
+  },
+  {
+   "bird": "Corvus frugilegus",
+   "fact": "map-7",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Spain (main part)” (a subunit of the map’s set) is filled whole and listed under “Winters”, for these words of the book: “only known as a winter-visitor to the Iberian Peninsula”. The legend’s word rests on: a ruling of the map’s owner (7 Dec 2026): for a book’s name of the peninsula, the main parts of Spain and Portugal are filled, each whole. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "a29d7c48c5230c50c665f41d3ff95b6c4ffc8d9da7f3e31772d2c9805083249b",
+   "note": "\"only known as a winter-visitor to the Iberian Peninsula\" says the bird spends the winter there, and by the 7 Dec 2026 ruling the peninsula fills the main part of Spain.",
+   "rests_on": [
+    "food2"
+   ]
+  },
+  {
+   "bird": "Corvus frugilegus",
+   "fact": "map-8",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Portugal (main part)” (a subunit of the map’s set) is filled whole and listed under “Winters”, for these words of the book: “only known as a winter-visitor to the Iberian Peninsula”. The legend’s word rests on: a ruling of the map’s owner (7 Dec 2026): for a book’s name of the peninsula, the main parts of Spain and Portugal are filled, each whole. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "800b3ec59a3864ae11c811179e31d2f3e6a386b84b91c3395fbc5dd560b21fd0",
+   "note": "\"only known as a winter-visitor to the Iberian Peninsula\" says the bird spends the winter there, and by the 7 Dec 2026 ruling the peninsula fills the main part of Portugal.",
+   "rests_on": [
+    "food2"
+   ]
+  },
+  {
+   "bird": "Corvus frugilegus",
+   "fact": "map-9",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Iran” (a country of the map’s set) is filled whole and listed under “Breeds”, for these words of the book: “It nests in the wooded districts of Northern Persia, Turkestan, and Siberia”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "54ff6b90004f8d06f5ff2fc1d5d800e8f3c9516541866c9d181200fe1e50ab61",
+   "note": "\"It nests in the wooded districts of Northern Persia\" says the bird breeds there, and Persia is the older name of Iran. The book means only the north, which is no fault under the rule.",
+   "rests_on": [
+    "nest4"
+   ]
+  },
+  {
+   "bird": "Corvus frugilegus",
+   "fact": "map-10",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Russia (in Asia)” (a subunit of the map’s set) is filled whole and listed under “Breeds”, for these words of the book: “It nests in the wooded districts of Northern Persia, Turkestan, and Siberia”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "38f351bfb9f66983128cca94a5d07085445c361225f1a60d52cec79f15c2bdd8",
+   "note": "\"It nests in the wooded districts of… Siberia as far as the valley of the Irtish\" says the bird breeds there, and Siberia is the older name of most of Asian Russia. The book means only the western part up to the Irtish, which is no fault under the rule.",
+   "rests_on": [
+    "nest4"
+   ]
+  },
+  {
+   "bird": "Corvus frugilegus",
+   "fact": "map-11",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Afghanistan” (a country of the map’s set) is filled whole and listed under “Winters”, for these words of the book: “visiting Afghanistan, Kashmir, North-western India, and Palestine in winter, at which season it is also found in Egypt”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "b3db68350b613670595baa0987c54aaae9e4a509340eecdae0caad9b4057a031",
+   "note": "\"visiting Afghanistan… in winter\" names Afghanistan and says the bird spends the winter there, which carries \"Winters\".",
+   "rests_on": [
+    "nest4"
+   ]
+  },
+  {
+   "bird": "Corvus frugilegus",
+   "fact": "map-12",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Jammu and Kashmir” (a state of the map’s set) is filled whole and listed under “Winters”, for these words of the book: “visiting Afghanistan, Kashmir, North-western India, and Palestine in winter, at which season it is also found in Egypt”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "e1987bb150252dfd0cb3081a6bd7caeb13e7306e1e733fa4175c9f7a26995d82",
+   "note": "The book says the bird is 'visiting ... Kashmir ... in winter', so it is found there and spends the winter there. 'Kashmir' is a shorter name for the land of Jammu and Kashmir; the book may mean only part of the area, which the rule allows.",
+   "rests_on": [
+    "nest4"
+   ]
+  },
+  {
+   "bird": "Corvus frugilegus",
+   "fact": "map-13",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Egypt” (a country of the map’s set) is filled whole and listed under “Winters”, for these words of the book: “visiting Afghanistan, Kashmir, North-western India, and Palestine in winter, at which season it is also found in Egypt”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "7e6f661d0d52d682b8a6e4fa50ae52e7a1e61af3573029750cae18d50a4a5025",
+   "note": "'at which season [winter] it is also found in Egypt as far south as Memphis' names Egypt as a winter place. 'As far south as Memphis' only limits the range within Egypt, so the book means part of the area, which the rule allows.",
+   "rests_on": [
+    "nest4"
+   ]
+  },
+  {
+   "bird": "Corvus frugilegus",
+   "fact": "map-14",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Russia” is filled and listed under “Breeds”, for these words of Wikipedia’s: “Russia”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "5ee3764c40a88c9e953068a958d6a1a7a00ac231c1cddd124f6ae8d0aeeb80b2",
+   "note": "'in the harsher […]' says the bird lays eggs, and so breeds, in Russia. The hedge 'may' is on the date, not on breeding there.",
+   "rests_on": [
+    "wp:Breeding/p2/s1"
+   ]
+  },
+  {
+   "bird": "Corvus frugilegus",
+   "fact": "status-read-1",
+   "kind": "status",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wikidata gives this bird the Red List status “least concern” (from the Red List’s edition of 2021). The sentence of Wikipedia’s given as the ground states no other Red List status of the bird, and no newer year for its Red List status: the page need not show it beside Wikidata’s.",
+   "key_sha256": "614282207e94056929fbbf1d14b2c0ed760293f7e53424ff0a5bcc269809624b",
+   "note": "The sentence states only 'least concern' from the IUCN and gives no year, so it states no other status and no newer year.",
+   "rests_on": [
+    "wp:Relationship_with_humans/p4/s3"
+   ]
+  },
+  {
+   "bird": "Corvus frugilegus",
+   "fact": "label-1",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "The rookery",
+   "key_sha256": "9cfb6741e59aa0e132b2ba665087acbf5b33a51c8259abd4d69749c5590421f8",
+   "note": "The part opens with 'the groups of […]' and goes on to colonial nesting near homes and pairs within flocks. The title claims nothing beyond these grounds.",
+   "rests_on": [
+    "wp:lead/p1/s4",
+    "nest1",
+    "wp:Behaviour_and_ecology/p1/s2"
+   ]
+  },
+  {
+   "bird": "Corvus frugilegus",
+   "fact": "label-2",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Size and look",
+   "key_sha256": "2dcff88fe66ccd4245e5b3aa38d12df940c950d2cc511bdacdbc23934a6de78d",
+   "note": "The part holds the weight, length and wingspan from 'a fairly large […] ... 44 to 46 cm ... 81 to 99 cm wingspan', with the plumage and bare-skin description. 'Size and look' fits these.",
+   "rests_on": [
+    "wp:Description/p1/s1",
+    "wp:Description/p1/s1",
+    "wp:Description/p1/s1",
+    "wp:Description/p1/s2",
+    "wp:Description/p1/s5"
+   ]
+  },
+  {
+   "bird": "Corvus frugilegus",
+   "fact": "label-3",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Eggs in a clutch",
+   "key_sha256": "3ab8defe5ebeafbf1aeb2a26d0cef281b2374265d5c4e00615dcf1ba4ccfaba3",
+   "note": "'Eggs are usually […]' supports the name 'Eggs in a clutch' over 'usually three to five'.",
+   "rests_on": [
+    "wp:Breeding/p2/s1"
+   ]
+  },
+  {
+   "bird": "Corvus frugilegus",
+   "fact": "label-4",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the game card, the nest is:",
+   "key_sha256": "dc6d69fc33b5a0e66cc8506d72ef0e126b0579e03ea4458895a737579b16c1cf",
+   "note": "The game card prints 'nest: platform', so the label matches it.",
+   "rests_on": [
+    "card:nest"
+   ]
+  },
+  {
+   "bird": "Corvus frugilegus",
+   "fact": "label-5",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Flocks and voice",
+   "key_sha256": "9f2bf3b8693807a6cb346ae910555a5f7f0c95b192a7b7ae9cee9608fa538489",
+   "note": "The part covers 'highly gregarious birds ... seen in flocks' and 'The call is […]', so 'Flocks and voice' fits.",
+   "rests_on": [
+    "wp:Behaviour_and_ecology/p1/s1",
+    "wp:Behaviour_and_ecology/p1/s4",
+    "wp:Voice/p1/s1"
+   ]
+  },
+  {
+   "bird": "Corvus frugilegus",
+   "fact": "map4w",
+   "kind": "say",
+   "round": "602",
+   "verdict": "true",
+   "line": "the book has it breeding in Scandinavia; and a ruling of the map’s owner (7 Dec 2026): for a book’s “Scandinavia” the main part of Norway and Sweden are filled, each whole",
+   "key_sha256": "44ec6ea298a33dd0758863ad4ba5f44ba756c1ce6c4e24a9377aea2cbe6ef178",
+   "note": "The book says \"In Scandinavia... it breeds below the line of the fells\", which carries breeding in Scandinavia. The ruling is stated as the map owner's and is taken as given.",
+   "rests_on": [
+    "nest3"
+   ]
+  },
+  {
+   "bird": "Corvus frugilegus",
+   "fact": "map5w",
+   "kind": "say",
+   "round": "602",
+   "verdict": "true",
+   "line": "the book has it as a winter visitor to the peninsula; and a ruling of the map’s owner (7 Dec 2026): for a book’s name of the peninsula, the main parts of Spain and Portugal are filled, each whole",
+   "key_sha256": "c975fd1c585968f6839c460250e6ebe372e5401194863935cd5ae8f08e90d463",
+   "note": "The book says \"it is only known as a winter-visitor to the Iberian Peninsula\", which matches a winter visitor to the peninsula. The ruling is taken as given.",
+   "rests_on": [
+    "food2"
+   ]
+  },
+  {
+   "bird": "Corvus frugilegus",
+   "fact": "which",
+   "kind": "say",
+   "round": "602",
+   "verdict": "true",
+   "line": "Each land is filled whole, though the book means only a part of Finland, Persia, Siberia and Egypt, and has the rook only as a visitor in the Shetlands. Northern Ireland stays plain.",
+   "key_sha256": "cdeaadcb25e94f37c4e7b1666c71a5aad6d4a040ff25cb35a9ee6199df135498",
+   "note": "The partial areas match the book: Finland \"on the frontier of the St. Petersburg district\", \"Northern Persia\", Siberia \"as far as the valley of the Irtish\", Egypt \"as far south as Memphis\", and the Shetlands \"only a visitor\". The map lists Ireland but not Northern Ireland, so the line's report that Northern Ireland stays plain holds.",
+   "rests_on": [
+    "nest3",
+    "nest4",
+    "range2",
+    "range4"
+   ]
+  },
+  {
+   "bird": "Corvus frugilegus",
+   "fact": "note-2",
+   "kind": "note",
+   "round": "602",
+   "verdict": "true",
+   "line": "The book names “on the frontier of the St. Petersburg district, and eastward, sparingly, as far as Archangel”, and the map does not draw it: a frontier, a direction and a limit (“as far as”): the book says where in Finland it nests and how far east; Finland itself is filled.",
+   "key_sha256": "7bacee73630f28928ee4c408b6de1bcf1da2290f18ee86c8bc387ec4a93d65dd",
+   "note": "The book's \"on the frontier of the St. Petersburg district, and eastward, sparingly, as far as Archangel\" is a frontier, a direction and a limit, and Finland is listed as filled. \"How far east\" reaches past Finland to Archangel, but the line does not say otherwise.",
+   "rests_on": [
+    "nest3"
+   ]
+  },
+  {
+   "bird": "Corvus frugilegus",
+   "fact": "note-6",
+   "kind": "note",
+   "round": "602",
+   "verdict": "doubt",
+   "line": "The book names “North-western India, and Palestine”, and the map does not draw it: a part of India told by a direction; and the Palestine of 1899, a region that is no one area of the map’s set.",
+   "key_sha256": "137126f9604e9e00dd38ba668faa41ca953be0629db8d413599e3db0b01bbba6",
+   "note": "\"North-western India\" is indeed a part told by a direction. The grounds do not give the map's set of areas, so the claim that Palestine \"is no one area of the map's set\" cannot be checked.",
+   "rests_on": [
+    "nest4"
+   ]
+  },
+  {
+   "bird": "Corvus frugilegus",
+   "fact": "note-8",
+   "kind": "note",
+   "round": "602",
+   "verdict": "true",
+   "line": "Most fills rest on a book of 1899. Norway, Spain and Portugal are drawn as their main parts. Not filled, though the book or a line below has rooks there: the rest of northern and central Europe, “Turkestan”, “North-western India”, “Palestine” and New Zealand.",
+   "key_sha256": "2f5ccc12d5388e90370d126fd87844ee6a79529dac7662cd3756e924e8bad562",
+   "note": "All fills but Russia rest on Saunders 1899, and Norway, Spain and Portugal appear as \"(main part)\". The book has rooks \"throughout the rest of Northern and Central Europe\", in Turkestan, North-western India and Palestine, and a line below has them released in New Zealand; none of these is drawn.",
+   "rests_on": [
+    "range1",
+    "nest2",
+    "range4",
+    "nest3",
+    "food2",
+    "nest4",
+    "nest4",
+    "nest3",
+    "wp:Breeding/p2/s1",
+    "wp:lead/p1/s2",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p2/s1",
+    "wp:Distribution_and_habitat/p2/s2"
+   ]
+  },
+  {
+   "bird": "Corvus frugilegus",
+   "fact": "map-5",
+   "kind": "map",
+   "round": "602",
+   "verdict": "true",
+   "line": "On the map the area “Norway (main part)” (a subunit of the map’s set) is filled whole and listed under “Breeds”, for these words of the book: “In Scandinavia—whence, as a rule, this species emigrates in winter—it breeds below the line of the fells”. The legend’s word rests on: the book has it breeding in Scandinavia; and a ruling of the map’s owner (7 Dec 2026): for a book’s “Scandinavia” the main part of Norway and Sweden are filled, each whole. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "6e70e6b36c14693eec87f023893404c030c8062adbcb75bf7ebee945049a79f1",
+   "note": "\"In Scandinavia... it breeds below the line of the fells\" says it nests there, and the ruling maps \"Scandinavia\" to the main part of Norway. The book means only the part below the fells, which is no fault under the rule.",
+   "rests_on": [
+    "nest3"
+   ]
+  },
+  {
+   "bird": "Corvus frugilegus",
+   "fact": "map-6",
+   "kind": "map",
+   "round": "602",
+   "verdict": "true",
+   "line": "On the map the area “Sweden” (a country of the map’s set) is filled whole and listed under “Breeds”, for these words of the book: “In Scandinavia—whence, as a rule, this species emigrates in winter—it breeds below the line of the fells”. The legend’s word rests on: the book has it breeding in Scandinavia; and a ruling of the map’s owner (7 Dec 2026): for a book’s “Scandinavia” the main part of Norway and Sweden are filled, each whole. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "e245cf0c08d3423ffd3044c1c4b38a7f4bb7329462e09003897297db09d59d57",
+   "note": "The same words, \"it breeds below the line of the fells\" in Scandinavia, under the ruling for Sweden. The book means only part of Sweden, which is allowed by the rule.",
+   "rests_on": [
+    "nest3"
+   ]
+  },
+  {
+   "bird": "Corvus frugilegus",
+   "fact": "map-7",
+   "kind": "map",
+   "round": "602",
+   "verdict": "true",
+   "line": "On the map the area “Finland” (a country of the map’s set) is filled whole and listed under “Breeds”, for these words of the book: “it also nests in Finland”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "ed2dcecc12bda267e4c9fa1ee75948fd45f73cc6e56ce71d05d3b222c8f7beb6",
+   "note": "\"it also nests in Finland\" names the area and says it breeds there. The book means only the part \"on the frontier of the St. Petersburg district\", which is no fault under the rule.",
+   "rests_on": [
+    "nest3"
+   ]
+  },
+  {
+   "bird": "Corvus frugilegus",
+   "fact": "map-8",
+   "kind": "map",
+   "round": "602",
+   "verdict": "true",
+   "line": "On the map the area “Spain (main part)” (a subunit of the map’s set) is filled whole and listed under “Winters”, for these words of the book: “only known as a winter-visitor to the Iberian Peninsula”. The legend’s word rests on: the book has it as a winter visitor to the peninsula; and a ruling of the map’s owner (7 Dec 2026): for a book’s name of the peninsula, the main parts of Spain and Portugal are filled, each whole. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "d0683c0cede5175451978df9ca60dcf65c2634805936ab06c772c43c952543dc",
+   "note": "\"only known as a winter-visitor to the Iberian Peninsula\" carries Winters, and the ruling maps the peninsula to the main part of Spain.",
+   "rests_on": [
+    "food2"
+   ]
+  },
+  {
+   "bird": "Corvus frugilegus",
+   "fact": "map-9",
+   "kind": "map",
+   "round": "602",
+   "verdict": "true",
+   "line": "On the map the area “Portugal (main part)” (a subunit of the map’s set) is filled whole and listed under “Winters”, for these words of the book: “only known as a winter-visitor to the Iberian Peninsula”. The legend’s word rests on: the book has it as a winter visitor to the peninsula; and a ruling of the map’s owner (7 Dec 2026): for a book’s name of the peninsula, the main parts of Spain and Portugal are filled, each whole. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "25c1c50747e833c1b31515d505d172ad1e5600ac6fd0fcd9b644b34994658e4d",
+   "note": "The 1899 book says the bird is \"only known as a winter-visitor to the Iberian Peninsula\", which supports the legend's word \"Winters\". The ruling of 7 Dec 2026 fills the main parts of Spain and Portugal, each whole, for the book's name of the peninsula, so filling Portugal (main part) is in order.",
+   "rests_on": [
+    "food2"
+   ]
+  },
+  {
+   "bird": "Corvus frugilegus",
+   "fact": "which",
+   "kind": "say",
+   "round": "603",
+   "verdict": "doubt",
+   "line": "Each land is filled whole, though the book means only a part of Finland, Persia, Siberia and Egypt, and has the rook only as a visitor in the Shetlands. Northern Ireland stays plain.",
+   "key_sha256": "43777a7a4c589268b360606ec1b27cba1c1db271f152d7bc9a8077a469ea9e99",
+   "note": "The parts are right: 'in Finland on the frontier of the St. Petersburg district', 'Northern Persia', Siberia 'as far as the valley of the Irtish', Egypt 'as far south as Memphis', and the Shetlands 'only a visitor'. Northern Ireland is not on the map's list, so it is indeed plain. But 'Each land is filled whole' goes against the legend, which draws Norway, Spain and Portugal only as their '(main part)'.",
+   "rests_on": [
+    "nest3",
+    "nest4",
+    "range2",
+    "range4"
+   ]
+  },
+  {
+   "bird": "Corvus frugilegus",
+   "fact": "note-6",
+   "kind": "note",
+   "round": "603",
+   "verdict": "true",
+   "line": "The book names “North-western India”, and the map does not draw it: a part of India told by a direction.",
+   "key_sha256": "e3cd92ae858550b0fdddb291793693cd74944010ae0d78affc2d8a4f167312ca",
+   "note": "The book has 'visiting Afghanistan, Kashmir, North-western India ... in winter', and the map lists 'North-western India' under 'Named in the book, not drawn'. It is a part of India told by a direction.",
+   "rests_on": [
+    "nest4"
+   ]
+  },
+  {
+   "bird": "Corvus frugilegus",
+   "fact": "note-7",
+   "kind": "note",
+   "round": "603",
+   "verdict": "doubt",
+   "line": "The book names “Palestine”, and the map does not draw it: the book has it visiting Palestine in winter; a ruling of the map’s owner (7 Dec 2026) leaves a book’s “Palestine” undrawn.",
+   "key_sha256": "b7aa616a1c34799a68b9fe9fc736656fa987dc79e7d2d1d2d06ee40dcb4e51aa",
+   "note": "The book does say 'visiting ... Palestine in winter', and the map lists Palestine as not drawn. The 7 Dec 2026 ruling the line cites appears nowhere in the grounds, so that part cannot be checked.",
+   "rests_on": [
+    "nest4"
+   ]
+  },
+  {
+   "bird": "Corvus frugilegus",
+   "fact": "note-9",
+   "kind": "note",
+   "round": "603",
+   "verdict": "true",
+   "line": "Most fills rest on a book of 1899. Norway, Spain and Portugal are drawn as their main parts. Not filled, though the book or a line below has rooks there: the rest of northern and central Europe, “Turkestan”, “North-western India”, “Palestine” and New Zealand.",
+   "key_sha256": "6f493a14bb0e3080208008f0fb1f6e44d0c141389c33ca7eb97dea5fac0ab62d",
+   "note": "Every fill but Russia, which rests on Wikipedia's 'Russia', rests on Saunders 1899, and the legend shows Norway, Spain and Portugal as '(main part)'. The rest of Northern and Central Europe, Turkestan, North-western India and Palestine are listed as named but not drawn, and New Zealand is named in a page line ('introduced into New Zealand') but is not filled.",
+   "rests_on": [
+    "range1",
+    "nest2",
+    "range4",
+    "nest3",
+    "food2",
+    "nest4",
+    "nest4",
+    "nest3",
+    "wp:Breeding/p2/s1",
+    "wp:lead/p1/s2",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p2/s1",
+    "wp:Distribution_and_habitat/p2/s2"
+   ]
+  },
+  {
+   "bird": "Corvus frugilegus",
+   "fact": "which",
+   "kind": "say",
+   "round": "604",
+   "verdict": "true",
+   "line": "Finland, Persia, Siberia and Egypt are filled whole, though the book means only a part of each, and Scotland with the Shetlands, where the book has the rook only as a visitor. Northern Ireland stays plain.",
+   "key_sha256": "0c5bedeb7baa2f390a69f18296f95307288740f3c728bfeea1e4018d497bbf8b",
+   "note": "The legend fills Finland, Iran, Russia (in Asia) and Egypt whole, though the book has only \"Finland on the frontier of the St. Petersburg district\", \"Northern Persia\", \"Siberia as far as the valley of the Irtish\" and \"Egypt as far south as Memphis\". Scotland is filled under Lives while the book has the Shetlands \"only a visitor\". Northern Ireland is not among the map's filled areas, so \"stays plain\" holds by its absence, though no ground names it.",
+   "rests_on": [
+    "nest3",
+    "nest4",
+    "range2",
+    "range4"
+   ]
+  },
+  {
+   "bird": "Corvus frugilegus",
+   "fact": "note-7",
+   "kind": "note",
+   "round": "604",
+   "verdict": "true",
+   "line": "The book names “Palestine”, and the map does not draw it: the book of 1899 names Palestine without saying what land it means by the name; the map draws no area for it.",
+   "key_sha256": "461dd9ff268694f067f2ed4e83f5e6dbceabf20d823c8f6c8444cec62b43738f",
+   "note": "The book names \"Palestine\" only in \"visiting Afghanistan, Kashmir, North-western India, and Palestine in winter\" and does not say what land it means. The map lists Palestine under \"Named in the book, not drawn\".",
+   "rests_on": [
+    "nest4"
+   ]
+  }
+ ]
+}

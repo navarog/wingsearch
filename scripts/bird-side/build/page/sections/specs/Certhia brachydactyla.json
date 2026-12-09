@@ -1,0 +1,867 @@
+{
+ "bird": "Certhia brachydactyla",
+ "slug": "short-toed-treecreeper",
+ "name": "Short-Toed Treecreeper",
+ "sources": {
+  "wikipedia": "Short-toed_treecreeper",
+  "wikidata": "Q125895"
+ },
+ "why": [
+  "What a child sees of this bird is its climb: up a trunk in a spiral, propped on its tail, then a flight to the foot of the next tree. So the lead is the climb. Its look-alike, the common treecreeper, stands under Size and look, with the share of birds that cannot be named even in the hand drawn against a hundred.",
+  "The bird has no book and no picture: the page rests on the article, the item’s status and the card’s nest. Where the article gives numbers the page draws them (the heights it breeds at in three countries, the days on the eggs and in the nest). The one block of Wikipedia’s words is the call and the song written out. The map is filled land by land, only for sentences that name a land of the map’s set."
+ ],
+ "parts": [
+  {
+   "part": "lead",
+   "title": "Up the trunk in a spiral",
+   "tiles": [
+    {
+     "line": {
+      "id": "lead1",
+      "say": "To find food it typically climbs a tree trunk in a spiral: it starts near the foot of the tree and props itself on its stiff tail feathers.",
+      "on": [
+       "wp:Feeding/p1/s1"
+      ]
+     },
+     "big": true
+    },
+    {
+     "line": {
+      "id": "lead2",
+      "say": "It does not climb back down head first, the way a nuthatch does. It flies to the foot of another tree close by.",
+      "on": [
+       "wp:Feeding/p1/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "lead3",
+      "say": "It goes up in short hops, like a mouse, with its feet spread wide.",
+      "on": [
+       "wp:Habits/p1/s1"
+      ]
+     },
+     "more": {
+      "id": "lead3b",
+      "say": "Small, quiet-voiced and hidden by its plumage, it is easy to overlook.",
+      "on": [
+       "wp:Habits/p1/s1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "size",
+   "title": "Size and look",
+   "tiles": [
+    {
+     "figs": [
+      {
+       "kicker": "How long",
+       "stat": {
+        "id": "len",
+        "fig": "12.5",
+        "unit": "cm",
+        "as": "12.5 centimetres",
+        "on": [
+         "wp:Description/p2/s1"
+        ]
+       }
+      },
+      {
+       "kicker": "How heavy",
+       "stat": {
+        "id": "weight",
+        "fig": "7.5–11",
+        "unit": "g",
+        "as": "7.5–11 g",
+        "on": [
+         "wp:Description/p2/s1"
+        ]
+       }
+      }
+     ]
+    },
+    {
+     "line": {
+      "id": "look1",
+      "say": "Above, it is a dull grey-brown with an intricate pattern in white, buff and black. Below it is dingy, but for a white throat.",
+      "on": [
+       "wp:Description/p2/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "twin1",
+      "say": "Where both live, it is easily mixed up with the common treecreeper. The other is whiter underneath, and its bill is slightly shorter.",
+      "on": [
+       "wp:lead/p1/s2",
+       "wp:Description/p4/s2"
+      ]
+     }
+    },
+    {
+     "ruler": {
+      "rows": [
+       {
+        "label": "Birds that cannot be safely named in the hand",
+        "stat": {
+         "id": "hand5",
+         "fig": "5",
+         "unit": "%",
+         "as": "5%",
+         "on": [
+          "wp:Description/p4/s5"
+         ]
+        }
+       }
+      ],
+      "note": "The short-toed’s bill is usually longer and its toes shorter, but that does not settle every bird."
+     }
+    }
+   ]
+  },
+  {
+   "part": "habitat",
+   "tiles": [
+    {
+     "line": {
+      "id": "hab1",
+      "say": "It likes well-grown trees best, oak above all, and avoids woods of conifers alone.",
+      "on": [
+       "wp:Distribution_and_habitat/p1/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "hab2",
+      "say": "Where it lives beside the common treecreeper, it tends to choose deciduous trees and lower ground.",
+      "on": [
+       "wp:lead/p1/s3"
+      ]
+     }
+    },
+    {
+     "ruler": {
+      "rows": [
+       {
+        "label": "Highest in Germany",
+        "stat": {
+         "id": "h-de",
+         "fig": "900",
+         "unit": "m",
+         "as": "up to 900 metres",
+         "on": [
+          "wp:Distribution_and_habitat/p2/s1"
+         ],
+         "q": "up to"
+        }
+       },
+       {
+        "label": "Highest in France",
+        "stat": {
+         "id": "h-fr",
+         "fig": "1,800",
+         "unit": "m",
+         "as": "1,800 metres",
+         "on": [
+          "wp:Distribution_and_habitat/p2/s1"
+         ]
+        }
+       },
+       {
+        "label": "Highest in Switzerland",
+        "stat": {
+         "id": "h-ch",
+         "fig": "1,400",
+         "unit": "m",
+         "as": "1,400 metres",
+         "on": [
+          "wp:Distribution_and_habitat/p2/s1"
+         ]
+        }
+       }
+      ],
+      "note": "How far up it breeds, here and there. Usually it is a bird of the lowlands."
+     }
+    },
+    {
+     "line": {
+      "id": "hab3",
+      "say": "It is a mountain bird in North Africa and in Turkey.",
+      "on": [
+       "wp:Distribution_and_habitat/p2/s2"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "food",
+   "tiles": [
+    {
+     "tiles": [
+      {
+       "icon": "delapouite/flying-beetle",
+       "word": {
+        "id": "eat1",
+        "wpw": "wp:Feeding/p1/s3",
+        "from": "insects"
+       }
+      },
+      {
+       "icon": "delapouite/grain",
+       "word": {
+        "id": "eat2",
+        "wpw": "wp:Feeding/p1/s5",
+        "from": "seeds"
+       }
+      }
+     ],
+     "tiles_note": "A beetle stands for “insects”. Seeds it may add in the colder months."
+    },
+    {
+     "line": {
+      "id": "food1",
+      "say": "Its main food is insects, picked off the trunk as it climbs.",
+      "on": [
+       "wp:lead/p2/s4"
+      ]
+     },
+     "more": {
+      "id": "food1b",
+      "say": "Its long, thin bill pulls spiders and insects out of cracks in bark.",
+      "on": [
+       "wp:Feeding/p1/s3"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "nesting",
+   "tiles": [
+    {
+     "figs": [
+      {
+       "kicker": "Eggs in a clutch",
+       "stat": {
+        "id": "clutch",
+        "fig": "5–7",
+        "unit": "eggs",
+        "as": "typical clutch 5–7 eggs",
+        "on": [
+         "wp:Breeding/p2/s2"
+        ],
+        "q": "usually"
+       }
+      }
+     ]
+    },
+    {
+     "ruler": {
+      "rows": [
+       {
+        "label": "On the eggs",
+        "stat": {
+         "id": "incub",
+         "fig": "13–15",
+         "unit": "days",
+         "as": "13 – 15 days",
+         "on": [
+          "wp:Breeding/p2/s3"
+         ]
+        }
+       },
+       {
+        "label": "From hatching to fledging",
+        "other": true,
+        "stat": {
+         "id": "fledge",
+         "fig": "15–18",
+         "unit": "days",
+         "as": "15 – 18 days",
+         "on": [
+          "wp:Breeding/p2/s3"
+         ]
+        }
+       }
+      ],
+      "note": "Only the female sits on the eggs and broods the chicks. Both parents feed them."
+     }
+    },
+    {
+     "line": {
+      "id": "nest1",
+      "say": "It nests in a crack of a tree or behind a flake of bark. Old woodpecker nests, cracks in walls or buildings, and nest boxes are used too.",
+      "on": [
+       "wp:Breeding/p1/s1",
+       "wp:Breeding/p1/s2"
+      ]
+     },
+     "more": {
+      "id": "nest1b",
+      "say": "Twigs, grass, bark or pine needles make the nest’s base, which is often bulky; finer stuff lines it.",
+      "on": [
+       "wp:Breeding/p2/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "eggs1",
+      "say": "The eggs are white, blotched with purple-red, and are laid from April to the middle of June.",
+      "on": [
+       "wp:Breeding/p2/s2"
+      ]
+     }
+    },
+    {
+     "card": {
+      "id": "card-nest",
+      "card": "nest"
+     },
+     "label": "On the game card, the nest is:"
+    }
+   ]
+  },
+  {
+   "part": "behaviour",
+   "title": "Behaviour and voice",
+   "tiles": [
+    {
+     "line": {
+      "id": "beh1",
+      "say": "This is no wary bird: for the most part it takes no notice of people.",
+      "on": [
+       "wp:Habits/p1/s2"
+      ]
+     },
+     "more": {
+      "id": "beh1b",
+      "say": "Its flight is erratic and wavy, with butterfly-like fluttering, side-slips and tumbles.",
+      "on": [
+       "wp:Habits/p1/s3"
+      ]
+     }
+    },
+    {
+     "wp": {
+      "id": "call",
+      "wpq": "wp:Description/p3/s1",
+      "from": "a repeated shrill",
+      "to": "teet-teet-teet-e-roi-tiit"
+     },
+     "lead_in": "Its call and a song, in Wikipedia’s words"
+    },
+    {
+     "line": {
+      "id": "voice2",
+      "say": "The song changes from place to place: Danish birds sing a shorter one, and in North Africa it is lower in pitch.",
+      "on": [
+       "wp:Description/p3/s2"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "range",
+   "map_wikipedia": [
+    {
+     "area": "DEU",
+     "kind": "breeds",
+     "rule": "named",
+     "word": {
+      "id": "mapw1",
+      "wpw": "wp:Distribution_and_habitat/p2/s1",
+      "from": "Germany"
+     }
+    },
+    {
+     "area": "su-FXX",
+     "kind": "breeds",
+     "rule": "named",
+     "word": {
+      "id": "mapw2",
+      "wpw": "wp:Distribution_and_habitat/p2/s1",
+      "from": "France"
+     }
+    },
+    {
+     "area": "CHE",
+     "kind": "breeds",
+     "rule": "named",
+     "word": {
+      "id": "mapw3",
+      "wpw": "wp:Distribution_and_habitat/p2/s1",
+      "from": "Switzerland"
+     }
+    },
+    {
+     "area": "su-DNK",
+     "kind": "breeds",
+     "rule": "named",
+     "word": {
+      "id": "mapw4",
+      "wpw": "wp:Status_and_conservation/p2/s2",
+      "from": "Denmark"
+     }
+    },
+    {
+     "area": "SWE",
+     "kind": "breeds",
+     "rule": "named",
+     "word": {
+      "id": "mapw5",
+      "wpw": "wp:Distribution_and_habitat/p3/s2",
+      "from": "Sweden"
+     }
+    },
+    {
+     "area": "TUR",
+     "kind": "lives",
+     "rule": "named",
+     "word": {
+      "id": "mapw6",
+      "wpw": "wp:Distribution_and_habitat/p2/s2",
+      "from": "Turkey"
+     }
+    },
+    {
+     "area": "GRC",
+     "kind": "breeds",
+     "rule": "end",
+     "word": {
+      "id": "mapw7",
+      "wpw": "wp:Distribution_and_habitat/p1/s1",
+      "from": "Greece"
+     }
+    },
+    {
+     "area": "sub-northern-africa",
+     "kind": "lives",
+     "rule": "named",
+     "word": {
+      "id": "mapw8",
+      "wpw": "wp:Distribution_and_habitat/p2/s2",
+      "from": "North Africa"
+     }
+    }
+   ],
+   "which": {
+    "id": "which",
+    "say": "Northern Africa is filled whole for “North Africa”; another sentence says north-west Africa.",
+    "on": [
+     "wp:Distribution_and_habitat/p2/s2",
+     "wp:Distribution_and_habitat/p1/s1"
+    ]
+   },
+   "map_note": {
+    "text": "Filled land by land, only for sentences of Wikipedia’s, and not Europe whole. Northern Africa is filled whole, though the first line below says the north-west of Africa.",
+    "of": [
+     "mapw1",
+     "mapw2",
+     "mapw3",
+     "mapw4",
+     "mapw5",
+     "mapw6",
+     "mapw7",
+     "mapw8",
+     "rng1",
+     "rng1b"
+    ]
+   },
+   "tiles": [
+    {
+     "line": {
+      "id": "rng1",
+      "say": "It breeds in Europe’s temperate woods, as far as Greece and Turkey, and in the north-west of Africa.",
+      "on": [
+       "wp:Distribution_and_habitat/p1/s1"
+      ]
+     },
+     "more": {
+      "id": "rng1b",
+      "say": "It lives in much of Europe’s warmer regions, further south on the whole than the common treecreeper.",
+      "on": [
+       "wp:lead/p1/s1",
+       "wp:lead/p1/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "rng2",
+      "say": "It stays in its woods all year and hardly migrates. After breeding, though, some may stray beyond the usual range.",
+      "on": [
+       "wp:lead/p2/s3",
+       "wp:Distribution_and_habitat/p3/s1"
+      ]
+     },
+     "more": {
+      "id": "rng2b",
+      "say": "Strays have reached Sweden, and the bird now breeds there.",
+      "on": [
+       "wp:Distribution_and_habitat/p3/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "rng3",
+      "say": "It is moving north in the west: Denmark had its first breeding in 1946.",
+      "on": [
+       "wp:Status_and_conservation/p2/s2"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "conservation",
+   "tiles": [
+    {
+     "status": {
+      "id": "status",
+      "wd": "P141"
+     }
+    },
+    {
+     "line": {
+      "id": "con1",
+      "say": "There are a great many: between 4.1 and 14 million birds, by an estimate.",
+      "on": [
+       "wp:Status_and_conservation/p1/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "con2",
+      "say": "In much of its range this is a common bird.",
+      "on": [
+       "wp:Status_and_conservation/p2/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "con3",
+      "say": "One study suggests that where forest is cut up into small pieces, fewer of these treecreepers are found.",
+      "on": [
+       "wp:Breeding/p3/s1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "fun",
+   "facts": [
+    {
+     "head": {
+      "id": "ff1",
+      "say": "In winter it keeps to itself. But when it is cold, up to twenty birds or more will sleep together in one sheltered crack, or in a star shape under the eaves of a building.",
+      "on": [
+       "wp:Habits/p1/s4"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff2",
+      "say": "By voice, this bird and the common treecreeper can usually be told apart. Yet both are known to have sung each other’s song.",
+      "on": [
+       "wp:Description/p4/s4"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff3",
+      "say": "A second brood often follows the first. The male gets a new nest under way while the first chicks are still being fed by the female.",
+      "on": [
+       "wp:Breeding/p2/s4",
+       "wp:Breeding/p2/s5"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "names",
+   "tiles": [
+    {
+     "line": {
+      "id": "nam1",
+      "say": "Its English name and its scientific name say the same thing: its toes are shorter than the common treecreeper’s.",
+      "on": [
+       "wp:Taxonomy/p1/s2"
+      ]
+     },
+     "more": {
+      "id": "nam1b",
+      "say": "The second word joins two Greek ones: dactulos, “finger”, and brakhus, “short”.",
+      "on": [
+       "wp:Taxonomy/p1/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam2",
+      "say": "Christian Ludwig Brehm was the first to describe it, in 1820.",
+      "on": [
+       "wp:Taxonomy/p1/s1"
+      ]
+     }
+    }
+   ]
+  }
+ ],
+ "candidates": [
+  {
+   "say": "Now and then it feeds on a wall, on bare ground or among fallen pine needles, though trees are its normal place.",
+   "on": [
+    "wp:Feeding/p1/s4"
+   ],
+   "why": "the page ran long; the lead and the first line of Food tell where it feeds as a rule"
+  },
+  {
+   "say": "It has five subspecies, all very much alike; they differ in looks and in song.",
+   "on": [
+    "wp:lead/p2/s1",
+    "wp:Subspecies/p1/s1"
+   ],
+   "why": "the page ran long; the line on the song says that it changes from place to place"
+  },
+  {
+   "say": "The first word of the scientific name was a little bird of the trees that Aristotle and others described.",
+   "on": [
+    "wp:Taxonomy/p1/s2"
+   ],
+   "why": "the page ran long; Its names keeps the half of the name that tells of the toes"
+  },
+  {
+   "say": "By sight alone, a poorly marked bird may be impossible to name.",
+   "on": [
+    "wp:Description/p4/s3"
+   ],
+   "why": "the page ran long; the bar of the 5% says how hard the two are to tell apart"
+  },
+  {
+   "say": "The common treecreeper is also more spotted and warmer in colour above.",
+   "on": [
+    "wp:Description/p4/s2"
+   ],
+   "why": "the page ran long; the line keeps the underside and the bill"
+  },
+  {
+   "say": "Male and female look alike; young birds are whitish below, and their belly is sometimes buff.",
+   "on": [
+    "wp:Description/p2/s3"
+   ],
+   "why": "the page ran long"
+  },
+  {
+   "say": "In the parts of Europe that the two share, the common treecreeper tends to be found mostly in conifer forest and higher up.",
+   "on": [
+    "wp:Distribution_and_habitat/p1/s3"
+   ],
+   "why": "the page ran long; the line before it says the same from this bird’s side"
+  },
+  {
+   "say": "The common treecreeper’s song is made of ripples, twitters and a closing whistle, and it has a call that this bird rarely gives; so birds that call or sing can usually be told apart.",
+   "on": [
+    "wp:Description/p4/s4"
+   ],
+   "why": "the page ran long; the fun fact tells the more surprising half of the same sentence"
+  },
+  {
+   "say": "The Cyprus subspecies has a very short and simple song. European birds give no answer to that song or to the North African one.",
+   "on": [
+    "wp:Description/p3/s2",
+    "wp:Description/p3/s3"
+   ],
+   "why": "the page ran long; the line on the song keeps two of the three places"
+  },
+  {
+   "say": "Its range is wide: somewhere between 1 and 10 million square kilometres.",
+   "on": [
+    "wp:Status_and_conservation/p1/s1"
+   ],
+   "why": "a figure too large for a child to picture; the count of birds stands"
+  },
+  {
+   "say": "Once the first chicks are 10 to 12 days old the male does the feeding, and the female finishes the new nest.",
+   "on": [
+    "wp:Breeding/p2/s5"
+   ],
+   "why": "the page ran long; the fun fact stops at the new nest"
+  },
+  {
+   "say": "An egg measures 15.6 mm by 12.2 mm.",
+   "on": [
+    "wp:Breeding/p2/s2"
+   ],
+   "why": "the page ran long, and the sentence does not say which measure is the length"
+  },
+  {
+   "say": "The nest’s lining may also hold lichen or spider web; flaps put up for the bird are used like nest boxes.",
+   "on": [
+    "wp:Breeding/p2/s1",
+    "wp:Breeding/p1/s2"
+   ],
+   "why": "the page ran long; the two lines on the nest keep the main things"
+  },
+  {
+   "say": "Going east across Europe from the west, birds generally get darker and colder brown above.",
+   "on": [
+    "wp:Subspecies/p1/s2"
+   ],
+   "why": "the page ran long, and it needs the subspecies explained"
+  },
+  {
+   "say": "Eight treecreeper species are recognised today, all very similar and all in the one genus Certhia; this bird is one of the northern four.",
+   "on": [
+    "wp:Taxonomy/p2/s1",
+    "wp:Taxonomy/p2/s2",
+    "wp:Taxonomy/p2/s5"
+   ],
+   "why": "a family tree with three more birds and their homes; Its names keeps to this bird’s own name and its subspecies"
+  },
+  {
+   "say": "The northern treecreepers have a more warbling song that nearly always starts or ends with a shrill note; the Himalayan ones trill faster and lack that note.",
+   "on": [
+    "wp:Taxonomy/p2/s3",
+    "wp:Taxonomy/p2/s4"
+   ],
+   "why": "said of two groups of species, not of this bird alone"
+  },
+  {
+   "say": "The breeding areas lie where July is on average between 17 or 18 and 26 degrees Celsius.",
+   "on": [
+    "wp:Distribution_and_habitat/p2/s3"
+   ],
+   "why": "the sentence’s word for such a line of equal warmth is too hard for a child of ten, and the page cannot explain it from its sources"
+  },
+  {
+   "say": "Three birds seen on Corsica in 1969 seemed to belong to the subspecies of North Africa.",
+   "on": [
+    "wp:Distribution_and_habitat/p3/s3"
+   ],
+   "why": "three stray birds of one year"
+  },
+  {
+   "say": "No brown treecreeper is on record from Europe; it looks so much like this bird that a stray might not be named with certainty.",
+   "on": [
+    "wp:Description/p5/s1",
+    "wp:Description/p5/s2"
+   ],
+   "why": "about a bird that has not come; one look-alike is enough for the page"
+  },
+  {
+   "say": "Birds that depend on tree trunks, a fairly scarce thing, live only in the larger forests; tits and firecrests are spread evenly through woods of every size.",
+   "on": [
+    "wp:Breeding/p3/s2"
+   ],
+   "why": "a rule about many species; the line on cut-up forest says what it means for this bird"
+  },
+  {
+   "say": "The chicks hatch downy and helpless.",
+   "on": [
+    "wp:Breeding/p2/s3"
+   ],
+   "why": "the sentence’s word for helpless young is a hard one, and Nesting is full"
+  },
+  {
+   "say": "It lays about six eggs.",
+   "on": [
+    "wp:lead/p2/s3"
+   ],
+   "why": "the article’s opening rounds the clutch; the figure of the part on breeding stands on the face"
+  },
+  {
+   "say": "It has a weak off-white stripe over the eye.",
+   "on": [
+    "wp:Description/p2/s2"
+   ],
+   "why": "the sentence names it by a bird-watcher’s word, which the page cannot explain from its sources"
+  },
+  {
+   "say": "All treecreepers are small birds, streaked and spotted brown above, with a rufous rump and whitish below; their bill is long and curved, and their tail feathers, long and stiff, prop them as they climb.",
+   "on": [
+    "wp:Description/p1/s1",
+    "wp:Description/p1/s2"
+   ],
+   "why": "said of every treecreeper; the page tells this bird’s own colours, and the lead has the tail"
+  },
+  {
+   "say": "How its numbers are changing has not been measured; they are not believed to be falling by anything near 30% within ten years, or within three generations.",
+   "on": [
+    "wp:Status_and_conservation/p1/s3"
+   ],
+   "why": "the page ran long, and the second half is a rule of a list of threatened birds, hard to say plainly"
+  },
+  {
+   "say": "On the Channel Islands’ smaller islands and in the Caucasus it is rare.",
+   "on": [
+    "wp:Status_and_conservation/p2/s1"
+   ],
+   "why": "the map can show neither: a second reader would not pass a fill of Guernsey and Jersey for those smaller islands, and the Caucasus is no area of the map’s set; the line keeps what is said of most of the range"
+  },
+  {
+   "say": "Strays have also reached England, the Balearic Islands and Lithuania.",
+   "on": [
+    "wp:Distribution_and_habitat/p3/s2"
+   ],
+   "why": "a list of places where the bird does not live; the line keeps Sweden, where it stayed to breed"
+  },
+  {
+   "say": "Wikidata gives a grown bird’s mass as 8.4 gram and a hatchling’s as 1.16 gram.",
+   "on": [
+    "wd:P2067"
+   ],
+   "why": "the article’s span of weights stands on the face; the item has two masses under one property, and a page shows one figure for a weight"
+  }
+ ],
+ "not_found": [
+  {
+   "id": "nf-span",
+   "what": "wingspan",
+   "none": "a wingspan.",
+   "looked": "Wikipedia, “Short-toed treecreeper”, the revision of 8 June 2026: no sentence gives one. Wikidata, item Q125895, revision 2569066186: no wingspan."
+  }
+ ],
+ "doubts": [
+  "The lead: the climb is taken as what the bird is known for. The article’s opening also dwells on how easily it is mixed up with the common treecreeper; that stands under Size and look.",
+  "The clutch: the part on breeding gives 5 to 7 as typical, the article’s opening about six. The first stands as the figure. Wikidata’s “litter size” of 5.9 is no whole number and is not shown.",
+  "Days on the eggs: the article has 13 to 15. Wikidata’s 14 days name as their source the Handbook of the Birds of the World, a work this site links and never copies, and are not shown.",
+  "The weight: the article’s 7.5 to 11 g stands on the face. Wikidata has two masses, 8.4 gram marked as an adult’s and 1.16 gram marked as a weight at birth; neither is shown.",
+  "Not used from Wikidata: the range map image (no source of its own, and a page reads nothing from a map of someone else’s) and “diel cycle: diurnality”, whose source is given only as an item number. The card prints a wingspan of 20 cm; no source in hand gives one.",
+  "The 5%: the sentence does not say from which bird the 5% cannot be told; the paragraph it stands in is about the common treecreeper. The row’s name says only that they cannot be safely named.",
+  "The song: the block shows the song of what the article calls the nominate subspecies; the small line over it says “a song”.",
+  "The heights: “up to” stands in the sentence before the first of the three figures and is meant of all three. The figure for Germany carries it; the rows are named “Highest in …” so that the other two say it too.",
+  "The status: Wikidata’s least concern is of the Red List’s edition 2021.3; the article says the same in one sentence and names no year. A second sentence names the Red List’s rule for a falling population and states no status.",
+  "The map rests on sentences alone. Filled: Germany, France as its main part and Switzerland (breeds, named: one sentence gives the heights it breeds at in each); Denmark as its main part (breeds, named: it first bred there in 1946 and is spreading through it); Sweden (breeds, named: the sentence lists it among lands reached by strays and adds that the bird now breeds there); Turkey (lives, named) and Northern Africa (lives, named, for “North Africa”: a mountain species in both); Greece (breeds, as an end of the range that joins Turkey). Eight areas.",
+  "The Channel Islands: one sentence calls the bird rare on the smaller ones, and by the ruling of 7 Dec 2026 rare is not a straggler. Guernsey and Jersey were filled for it at first (lives, by the clause of a part). A second reader in round 601 would not pass the fill: the sentence names neither area, and the two are not the smaller islands. The fill was taken out, and the page’s line no longer names the islands or the Caucasus.",
+  "Not filled: Europe whole (one sentence says much of its warmer regions, another gives the range by its ends; England and Lithuania have only strays); Portugal (an end of the range that would stand apart: no sentence names Spain as a place of the bird; see the next note); England, the Balearic Islands and Lithuania (strays; no line of the page names them); Corsica (three birds in 1969); Cyprus (named only as the home of a subspecies whose song is told, and an island that two lands of the map’s set share; no line of the page names it); the Caucasus (no area of the set; no line of the page names it). Spain is named only as the land of a study, and no line of the page names it.",
+  "Portugal and Greece: one sentence names both as ends of the range. By the rule of the ends Greece is filled, because it joins Turkey, and Portugal is not, because Spain lies between it and the other fills. The first line of Range named Portugal at first, and the line under the map told why it stays plain. Second readers would not pass that line in four rounds (601 to 604): the reason is the page’s rule and not in the sentences, and the sentence treats the two lands alike. So the line of Range no longer names Portugal, and the line under the map does not speak of it. The map is as the rule draws it.",
+  "Open on the map: Sweden is filled whole for a bird the sentence calls a vagrant there and, in a bracket, a breeding bird now. Northern Africa is filled whole though the sentence on breeding says the north-west of Africa, a part the set does not have. Europe is not filled for “across Europe”, because the same sentence gives the ends."
+ ],
+ "status_read": [
+  {
+   "on": "wp:Status_and_conservation/p1/s3",
+   "why": "names the Red List’s rule for a falling population; states no status of the bird and no year"
+  },
+  {
+   "on": "wp:Status_and_conservation/p1/s4",
+   "why": "the same status as Wikidata’s (least concern); the sentence names no year"
+  }
+ ]
+}

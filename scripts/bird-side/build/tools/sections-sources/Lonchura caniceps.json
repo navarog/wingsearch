@@ -1,0 +1,26 @@
+{
+ "bird": "Lonchura caniceps",
+ "files": {
+  "sections/wikipedia/Grey-headed_mannikin.html": {
+   "url": "https://en.wikipedia.org/wiki/Grey-headed_mannikin",
+   "fetched": "2026-12-07T14:19:27Z",
+   "bytes": 97753,
+   "sha256": "eee8d9d94f988b944ed14e6e714aaf715363c901c6377f9f9c195cfef2fd8c47",
+   "licence": "CC BY-SA 4.0"
+  },
+  "sections/wikidata/Q1300919.json": {
+   "url": "https://www.wikidata.org/wiki/Special:EntityData/Q1300919.json",
+   "fetched": "2026-12-05T03:02:38Z",
+   "bytes": 115090,
+   "sha256": "7b3d78092f431af1ad0d781dbfa6a6807ab82bf7fd09bb806703ea7b0c7bddad",
+   "licence": "CC0 1.0"
+  },
+  "sections/wikidata/Q1300919.html": {
+   "url": "https://www.wikidata.org/wiki/Q1300919",
+   "fetched": "2026-12-07T14:19:32Z",
+   "bytes": 409355,
+   "sha256": "e98931882504cbea7ebba7a89111671960ff0f70737db628f787c7933ff1a9ac",
+   "licence": "CC0 1.0"
+  }
+ }
+}

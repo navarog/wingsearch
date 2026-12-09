@@ -1,0 +1,23 @@
+{
+ "bird": "Somateria mollissima",
+ "readings": [
+  {
+   "icon": "lorc/crab",
+   "word": "crab",
+   "where": "a picture under a food word",
+   "seen_before_the_word": "a crab seen from the front and slightly above: a domed shell, two round eyes, and two big pincers held in front; no walking legs drawn (could also be: a lobster or crayfish seen head-on (because only shell, eyes and claws are drawn); crab is likelier)",
+   "verdict": "fits",
+   "note": "The picture shows a crab from the front, with domed shell, two eyes and two big pincers, which is the thing the word names.",
+   "round": "702"
+  },
+  {
+   "icon": "delapouite/shrimp",
+   "word": "crustaceans",
+   "where": "a picture under a food word",
+   "seen_before_the_word": "a shrimp or prawn seen from the side: a curled, ringed body, a pointed head with one eye, long feelers swept back, small legs underneath and a tail fan (could also be: a crayfish or small lobster (but it has no big claws); shrimp is likelier)",
+   "verdict": "fits",
+   "note": "The picture shows a shrimp or prawn from the side, which is a plain example of the group of crustaceans.",
+   "round": "702"
+  }
+ ]
+}

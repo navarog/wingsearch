@@ -1,0 +1,1000 @@
+{
+ "about": "A second reader’s verdict on every line, note, title and name of a page in sections. Each reading is held to the very words read: “key_sha256” is the SHA-256 of the line, then “ ⟵ ”, then the words it rests on joined by “ ¦ ” (sections.reading_key); the generator makes those words anew from the pinned sources and looks the hash up. “rests_on” names where those words stand. The grounds themselves are not kept (they may be sentences of Wikipedia’s); a reader’s note is kept with any row of five words or more of such a sentence cut short. Written by tools/sections_readings.py.",
+ "readings": [
+  {
+   "bird": "Ketupa blakistoni",
+   "fact": "lead1",
+   "kind": "say",
+   "round": "3101",
+   "verdict": "true",
+   "line": "No kind of owl alive today is larger than this one.",
+   "key_sha256": "dd38c190cda7519125ec7d4577a43519db7abd6a7c2c78bb9052e344b9a9842f",
+   "note": "The ground says 'the largest living […]', and the line says no living owl is larger.",
+   "rests_on": [
+    "wp:lead/p1/s1"
+   ]
+  },
+  {
+   "bird": "Ketupa blakistoni",
+   "fact": "span",
+   "kind": "fig",
+   "round": "3101",
+   "verdict": "true",
+   "line": "Wings, tip to tip: 178–190 cm",
+   "key_sha256": "fb9da7d1e3b42bb13b61e8ede8f6dc975e4465fd7d903e0a56b396912c307c02",
+   "note": "'The wingspan range known ... is 178 to […]' matches the number, unit, span and the name 'wings, tip to tip'.",
+   "rests_on": [
+    "wp:Description/p1/s13"
+   ]
+  },
+  {
+   "bird": "Ketupa blakistoni",
+   "fact": "len",
+   "kind": "fig",
+   "round": "3101",
+   "verdict": "true",
+   "line": "How long: 60–72 cm",
+   "key_sha256": "d8a56d04344b542a592bb26a8db8e5e60aa1036ad51006f4310c7f62e9b0d88c",
+   "note": "'measures 60 to […] ... in total length' matches the figure and the name 'How long'.",
+   "rests_on": [
+    "wp:Description/p1/s4"
+   ]
+  },
+  {
+   "bird": "Ketupa blakistoni",
+   "fact": "lead2",
+   "kind": "say",
+   "round": "3101",
+   "verdict": "true",
+   "line": "The Eurasian eagle-owl is sometimes held to be the largest owl of all. But on average this owl is ahead of it in at least two main measures, weight and wingspan.",
+   "key_sha256": "9292df8464249d25d5bf159829f7544dde933282145bcfae44990b1a661737f3",
+   "note": "The line keeps 'sometimes considered the largest' and 'average measurements ... surpass ... in at least […]'.",
+   "rests_on": [
+    "wp:Description/p1/s5",
+    "wp:Description/p1/s9"
+   ]
+  },
+  {
+   "bird": "Ketupa blakistoni",
+   "fact": "lead2b",
+   "kind": "say",
+   "round": "3101",
+   "verdict": "true",
+   "line": "The great grey owl is slightly longer, on average and at its longest, yet it weighs a good deal less.",
+   "key_sha256": "8f6099cfe6e9c3339bcec41d83e01bf42e9e61a7f917c9ba4884a320c8d49dc3",
+   "note": "Blakiston's 'measures slightly less […]'; the line restates this faithfully.",
+   "rests_on": [
+    "wp:Description/p1/s4"
+   ]
+  },
+  {
+   "bird": "Ketupa blakistoni",
+   "fact": "span-max",
+   "kind": "fig",
+   "round": "3101",
+   "verdict": "doubt",
+   "line": "Largest birds’ wings, possibly: about 200 cm",
+   "key_sha256": "af43981baf3df7c7bf93e773d0fe721060a19557b712002920916df11619d74e",
+   "note": "The ground is about wingspan: 'largest specimens can […]'. The name 'Largest birds' wings' can be read as wing length rather than wingspan. The hedges 'possibly' and 'about' are kept.",
+   "rests_on": [
+    "wp:Description/p1/s14"
+   ]
+  },
+  {
+   "bird": "Ketupa blakistoni",
+   "fact": "w-f",
+   "kind": "fig",
+   "round": "3101",
+   "verdict": "true",
+   "line": "A female’s weight: up to 2.95–4.6 kg",
+   "key_sha256": "abdf2f4c7e9e3efd193c89616f72ade53bff7113904eb6e3698600f2f63709e4",
+   "note": "'the female, at […]' is given with the same number, span and 'up to'. The line leaves out that this comes from a pair field study, which is an omission and not an added claim.",
+   "rests_on": [
+    "wp:Description/p1/s2"
+   ]
+  },
+  {
+   "bird": "Ketupa blakistoni",
+   "fact": "w-m",
+   "kind": "fig",
+   "round": "3101",
+   "verdict": "true",
+   "line": "A male’s weight: 2.95–3.6 kg",
+   "key_sha256": "602af44eb451bcfd9108b29c9c567e5e86c0670f59050cf49afa1092b0265e4c",
+   "note": "'A pair field study ... showed males weighing […]' matches the figure. The study context is left out, which is permitted.",
+   "rests_on": [
+    "wp:Description/p1/s2"
+   ]
+  },
+  {
+   "bird": "Ketupa blakistoni",
+   "fact": "look1",
+   "kind": "say",
+   "round": "3101",
+   "verdict": "true",
+   "line": "It is buff-brown, with heavy streaks of darker brown above; below it is paler and less streaked. The throat is white, the iris yellow.",
+   "key_sha256": "ff2dad4cfb5c489dd42362cb72ebf05804fbd22af4078327dad30cdddc81a1d2",
+   "note": "The grounds say 'upperparts are buff […]', 'throat is white' and 'iris is yellow'; the line says the same.",
+   "rests_on": [
+    "wp:Description/p3/s3",
+    "wp:Description/p3/s4",
+    "wp:Description/p3/s5",
+    "wp:Description/p3/s6"
+   ]
+  },
+  {
+   "bird": "Ketupa blakistoni",
+   "fact": "look1b",
+   "kind": "say",
+   "round": "3101",
+   "verdict": "true",
+   "line": "Its ear tufts are rather broad and ragged; they hang a little to one side and do not look upright.",
+   "key_sha256": "c927e91c00fe9170cddcc78c8f1c076e0f916a1bce7e113b44a873fc90b898f0",
+   "note": "The ground says 'relatively broad and […]'; the line's 'rather broad' keeps the hedge 'relatively'.",
+   "rests_on": [
+    "wp:Description/p3/s2"
+   ]
+  },
+  {
+   "bird": "Ketupa blakistoni",
+   "fact": "look2",
+   "kind": "say",
+   "round": "3101",
+   "verdict": "true",
+   "line": "Its wing beats make no sound. Eagle-owls are like it in that; fish owls of the other kinds are not.",
+   "key_sha256": "0f702c209af1ac826eb3b9506b191603c215414630a9ce4611ddf5fad8ca140d",
+   "note": "The grounds say silent wing beats are a trait Blakiston's shares 'with eagle-owls […]'. Leaving out the hedged remark about fewer sound-blocking combs is an omission, not a fault.",
+   "rests_on": [
+    "wp:Description/p2/s7"
+   ]
+  },
+  {
+   "bird": "Ketupa blakistoni",
+   "fact": "hab1",
+   "kind": "say",
+   "round": "3101",
+   "verdict": "true",
+   "line": "Its home is thick, very old forest that has been disturbed little or not at all, close to water: on a floodplain, say, or along a wooded coast.",
+   "key_sha256": "57bf2a6f2139b19bec2e6e0aa9f73dc42f599091b563ab82de87e026df6bd3cc",
+   "note": "The line follows 'dense, minimally or […]'; 'say' keeps these as examples.",
+   "rests_on": [
+    "wp:Habitat/p1/s1"
+   ]
+  },
+  {
+   "bird": "Ketupa blakistoni",
+   "fact": "hab2",
+   "kind": "say",
+   "round": "3101",
+   "verdict": "true",
+   "line": "As a rule it needs lengths of productive river that stay at least partly free of ice through the winter.",
+   "key_sha256": "4d6dcb49b82bdd1d3270ec573230bfec9f39eafd0649bd1d509b5a38f685f6f2",
+   "note": "'As a rule' keeps the hedge 'typically', and the line follows 'stretches of productive […]'.",
+   "rests_on": [
+    "wp:Habitat/p1/s5"
+   ]
+  },
+  {
+   "bird": "Ketupa blakistoni",
+   "fact": "hab2b",
+   "kind": "say",
+   "round": "3101",
+   "verdict": "true",
+   "line": "A slow stream is as likely to keep these owls going as a main river channel; a few metres of open water are all they need to live through a winter.",
+   "key_sha256": "8a685e9a59327728cf6bfa3ecaaf260dbcb3e4c6622f300e5c1f03d827df914d",
+   "note": "The line matches 'Slower-moving streams […]'.",
+   "rests_on": [
+    "wp:Habitat/p1/s7"
+   ]
+  },
+  {
+   "bird": "Ketupa blakistoni",
+   "fact": "hab3",
+   "kind": "say",
+   "round": "3101",
+   "verdict": "true",
+   "line": "In a bitter northern winter, water stays open only where the current runs fast enough or warm spring water wells up.",
+   "key_sha256": "ba8a7fb3e84920b57a39f69006c01e8f1b8f0c0ce20b0e892fd16d890eeb7a00",
+   "note": "The line matches 'open water is […]'.",
+   "rests_on": [
+    "wp:Habitat/p1/s6"
+   ]
+  },
+  {
+   "bird": "Ketupa blakistoni",
+   "fact": "food1",
+   "kind": "say",
+   "round": "3101",
+   "verdict": "true",
+   "line": "Above all it eats fish. Salmon and trout are among the kinds it commonly catches.",
+   "key_sha256": "dbddd0a58647de3351d638588d71552ba593c2fb4279465af2b0cb54f6f49921",
+   "note": "The line follows 'The main prey […]', and trout and salmon are named among the 'common prey'. 'Among the kinds' keeps it from claiming they are the only ones.",
+   "rests_on": [
+    "wp:Feeding_and_behavior/p1/s2"
+   ]
+  },
+  {
+   "bird": "Ketupa blakistoni",
+   "fact": "food2",
+   "kind": "say",
+   "round": "3101",
+   "verdict": "true",
+   "line": "From Japan, many different mammals are on record as its prey. They matter most in its food in winter.",
+   "key_sha256": "14e6ec211700f9e8def54e9d0931d00f0653a8df9f25bd11372ebf8b0ecadf73",
+   "note": "The line follows 'A wide variety […]'.",
+   "rests_on": [
+    "wp:Feeding_and_behavior/p2/s1"
+   ]
+  },
+  {
+   "bird": "Ketupa blakistoni",
+   "fact": "food2b",
+   "kind": "say",
+   "round": "3101",
+   "verdict": "true",
+   "line": "Sometimes it takes large mammals: cats, small dogs, a fox, rabbits and hares.",
+   "key_sha256": "d255313b0b1bd05d50d76841632d3072b3619d4ce826d621be1e560ca4c62bfc",
+   "note": "The line keeps 'sometimes' from 'Large mammals are […]', and lists the same animals: hares, rabbits, fox, cats and small dogs.",
+   "rests_on": [
+    "wp:Feeding_and_behavior/p2/s4"
+   ]
+  },
+  {
+   "bird": "Ketupa blakistoni",
+   "fact": "food3",
+   "kind": "say",
+   "round": "3101",
+   "verdict": "true",
+   "line": "There are some signs that the two sexes choose different prey: males prefer frogs and smaller fish, females bigger fish.",
+   "key_sha256": "aea2589e3371002fcda48a47e216acb732e8d8ae1f8d0e4bf17ef6134b10ae06",
+   "note": "'Some signs' keeps the hedge of 'some evidence', and the line follows 'males favouring frogs […]'.",
+   "rests_on": [
+    "wp:Feeding_and_behavior/p1/s8"
+   ]
+  },
+  {
+   "bird": "Ketupa blakistoni",
+   "fact": "food3b",
+   "kind": "say",
+   "round": "3101",
+   "verdict": "true",
+   "line": "It is known to take crayfish and other crustaceans in some numbers. How much they matter in its food is not known.",
+   "key_sha256": "0ed7d58e2e557b291810a446e55ee099872a7f689413c4eec4b91596eff9ca16",
+   "note": "The line matches 'known to be […] ... is unknown'.",
+   "rests_on": [
+    "wp:Feeding_and_behavior/p1/s7"
+   ]
+  },
+  {
+   "bird": "Ketupa blakistoni",
+   "fact": "incub",
+   "kind": "fig",
+   "round": "3101",
+   "verdict": "true",
+   "line": "Days the eggs are sat on: about 35 days",
+   "key_sha256": "d5a85fce86cb1863798b2ec21fd9d88fe788b22dcc7e404d7059075c8f2c6b48",
+   "note": "\"The incubation period […]\": the figure, the unit and the hedge \"about\" are all kept.",
+   "rests_on": [
+    "wp:Breeding/p2/s5"
+   ]
+  },
+  {
+   "bird": "Ketupa blakistoni",
+   "fact": "nest1",
+   "kind": "say",
+   "round": "3101",
+   "verdict": "doubt",
+   "line": "It likes best to nest in the hollow of a tree. The hollow has to be quite big to take such birds.",
+   "key_sha256": "985aafd41f5cd4d3c3caf8cf546adb62226e7a385eeea1969a36b876dd46fe52",
+   "note": "The grounds say they \"prefer nesting in […]\". The line drops \"in Japan and Russia\", so it can be read as a preference everywhere. The second sentence matches \"have to be […]\".",
+   "rests_on": [
+    "wp:Breeding/p1/s4",
+    "wp:Breeding/p2/s1"
+   ]
+  },
+  {
+   "bird": "Ketupa blakistoni",
+   "fact": "nest1b",
+   "kind": "say",
+   "round": "3101",
+   "verdict": "true",
+   "line": "Of all the birds in the world that use holes in trees, it is easily among the largest.",
+   "key_sha256": "3069fd566c4906a1b5ae882500258f43ba739c6a6453b125b8991040c58df50e",
+   "note": "Matches \"easily one of […]\".",
+   "rests_on": [
+    "wp:Habitat/p1/s3"
+   ]
+  },
+  {
+   "bird": "Ketupa blakistoni",
+   "fact": "nest-h",
+   "kind": "fig",
+   "round": "3101",
+   "verdict": "true",
+   "line": "How high nests are: 2–18 m",
+   "key_sha256": "3b5d99a4cd8109995bf285f142efbc9e9d0892cddb89084dc00706f14592cf7c",
+   "note": "\"Nest height range […]\": the span and unit match, and the name fits the figure.",
+   "rests_on": [
+    "wp:Breeding/p1/s7"
+   ]
+  },
+  {
+   "bird": "Ketupa blakistoni",
+   "fact": "nest-n",
+   "kind": "fig",
+   "round": "3101",
+   "verdict": "true",
+   "line": "Normally at least: 12 m",
+   "key_sha256": "d4ce8e07cf5d3f2bb144f89d139bb1838858c0767a1762687eb2385f8587d685",
+   "note": "\"but normally is […]\": the hedge \"normally\" and the figure are kept. It is shown beside the nest-height row.",
+   "rests_on": [
+    "wp:Breeding/p1/s7"
+   ]
+  },
+  {
+   "bird": "Ketupa blakistoni",
+   "fact": "eggs1",
+   "kind": "say",
+   "round": "3101",
+   "verdict": "true",
+   "line": "Egg-laying starts as early as the middle of March, while snow still covers the ground and the trees. An egg is 6.2 cm long and 4.9 cm wide.",
+   "key_sha256": "c4ce7af8afa509c10d4abf9445d59b9ee59977e0f15999b2cd150ede8a27606f",
+   "note": "Matches \"begins as early […]\" and \"6.2 cm (2.4 […]\".",
+   "rests_on": [
+    "wp:Breeding/p1/s3",
+    "wp:Breeding/p2/s3"
+   ]
+  },
+  {
+   "bird": "Ketupa blakistoni",
+   "fact": "eggs1b",
+   "kind": "say",
+   "round": "3101",
+   "verdict": "true",
+   "line": "Within 35 to 40 days the young are out of the nest, but their parents often feed and look after them for several months more.",
+   "key_sha256": "364367423ea504acc12bc2f887955b1be8be018f1d746b72b44a0c33ddf99e17",
+   "note": "Matches \"young leave the […]\", and the hedge \"often\" is kept.",
+   "rests_on": [
+    "wp:Breeding/p2/s5"
+   ]
+  },
+  {
+   "bird": "Ketupa blakistoni",
+   "fact": "beh1",
+   "kind": "say",
+   "round": "3101",
+   "verdict": "true",
+   "line": "It hunts most often in two ways. It wades in the shallows of a river, or it sits on the bank and watches the water for something moving.",
+   "key_sha256": "c9edd9a4e5ce8872bb434d4d3ad0a6dba719e58a813c3b20a797ab3572948a90",
+   "note": "Matches \"two most common […]\".",
+   "rests_on": [
+    "wp:Feeding_and_behavior/p3/s1"
+   ]
+  },
+  {
+   "bird": "Ketupa blakistoni",
+   "fact": "beh1b",
+   "kind": "say",
+   "round": "3101",
+   "verdict": "true",
+   "line": "When it sits and waits, an owl may go four hours before it spots prey.",
+   "key_sha256": "cf6cbd883e5dae25ea05ffa84974ddd31638bc3103d8897d6eeae2c5177cac25",
+   "note": "Matches \"In this behavior […] hedge \"may\" is kept.",
+   "rests_on": [
+    "wp:Feeding_and_behavior/p3/s1",
+    "wp:Feeding_and_behavior/p3/s3"
+   ]
+  },
+  {
+   "bird": "Ketupa blakistoni",
+   "fact": "beh2",
+   "kind": "say",
+   "round": "3101",
+   "verdict": "true",
+   "line": "It is up and about mainly at dusk and at dawn. It spends an unusual lot of its time on the ground, for an owl.",
+   "key_sha256": "1cce71aa67cdc02e69254afd97081bbcd5ec6be21bb3f4409b711d9927fc45f2",
+   "note": "Matches \"primarily active at […]\", with \"primarily\" given as \"mainly\", and \"For an owl […]\".",
+   "rests_on": [
+    "wp:Feeding_and_behavior/p4/s1",
+    "wp:Feeding_and_behavior/p4/s3"
+   ]
+  },
+  {
+   "bird": "Ketupa blakistoni",
+   "fact": "beh3",
+   "kind": "say",
+   "round": "3101",
+   "verdict": "true",
+   "line": "Young birds stay on their parents’ ground for two years at the most. Then they leave to find a place of their own.",
+   "key_sha256": "ebe55dc5b1fd3f72be7eb7ab561b96c0b286e4fcbd3097b6c587e602c215bbf5",
+   "note": "\"linger on their […]\" carries \"two years at the most\" and leaving to find a place of their own.",
+   "rests_on": [
+    "wp:Breeding/p2/s8"
+   ]
+  },
+  {
+   "bird": "Ketupa blakistoni",
+   "fact": "which",
+   "kind": "say",
+   "round": "3101",
+   "verdict": "true",
+   "line": "Hokkaido is filled whole, as its sentence names it. The Kuril Islands, named beside it, have no fill of their own.",
+   "key_sha256": "af910a6630ecf4ecafe8a692e1675b18267ebe9f8479cea4fe31bfed9d9a4b37",
+   "note": "The sentence names \"Hokkaido in Japan […] legend fills only Hokkaido. The Kuril Islands are a group of islands, which the map's set does not hold, so leaving them unfilled is right.",
+   "rests_on": [
+    "wp:lead/p1/s2"
+   ]
+  },
+  {
+   "bird": "Ketupa blakistoni",
+   "fact": "rng1",
+   "kind": "say",
+   "round": "3101",
+   "verdict": "true",
+   "line": "Its home is Japan’s island of Hokkaido, together with the Kuril Islands.",
+   "key_sha256": "64078d389e3e5b875eebe463182157eeed72e17008ec4df98e4c8f492d54b1ce",
+   "note": "\"It is native […]\" says this, and the second sentence names Hokkaido as an island in Japan.",
+   "rests_on": [
+    "wp:lead/p1/s2",
+    "wp:Taxonomy/p1/s1"
+   ]
+  },
+  {
+   "bird": "Ketupa blakistoni",
+   "fact": "rng2",
+   "kind": "say",
+   "round": "3101",
+   "verdict": "true",
+   "line": "On the rocky Kuril Islands it seems to share the coasts with two larger fish-eating birds of prey, Steller’s sea eagle and the white-tailed eagle.",
+   "key_sha256": "5a5bcab0c367e95592e6d385d24bd094de28c6274be35918d7c734c87a4e6b86",
+   "note": "\"seem to co […] ... and white-tailed eagles ... on the coasts […]\" and \"these larger fish […]\" carry the line, and the hedge \"seems\" is kept.",
+   "rests_on": [
+    "wp:Feeding_and_behavior/p1/s11"
+   ]
+  },
+  {
+   "bird": "Ketupa blakistoni",
+   "fact": "rng3",
+   "kind": "say",
+   "round": "3101",
+   "verdict": "doubt",
+   "line": "The fish owls of Russia were counted as a subspecies of this bird. They are now the northern fish owl: they and Japan’s birds were found to have parted at least half a million years ago.",
+   "key_sha256": "95402c22afba11f2ebd42a2cea896c05adba2dd0476d1ce1ced2c34c13579f96",
+   "note": "The grounds speak of \"the Russian subspecies […])\", not of all \"the fish owls of Russia\". Read broadly, the line takes in more than that subspecies, while the grounds count the Kunashir (Kuril) pairs as Blakiston's fish owls. The split \"of at least […]\" is carried.",
+   "rests_on": [
+    "wp:Subspecies/p1/s1",
+    "wp:Subspecies/p1/s3"
+   ]
+  },
+  {
+   "bird": "Ketupa blakistoni",
+   "fact": "status-wp",
+   "kind": "say",
+   "round": "3101",
+   "verdict": "true",
+   "line": "The IUCN classes this owl as endangered. No year is given.",
+   "key_sha256": "c656097c36f76152fdc04077fb3d96c16903b626c4d1fc41c602755a8f0bf693",
+   "note": "\"classified as an […]\" is the status, and neither sentence gives a year.",
+   "rests_on": [
+    "wp:Status/p1/s1",
+    "wp:Status/p1/s2"
+   ]
+  },
+  {
+   "bird": "Ketupa blakistoni",
+   "fact": "pop-jp",
+   "kind": "fig",
+   "round": "3101",
+   "verdict": "true",
+   "line": "Japan’s birds, an estimate: 100–150 birds",
+   "key_sha256": "bff57079dfc95e133a78729d97c6369d85f6927e875e62b95970e2055f654b35",
+   "note": "\"The current population […]\" gives the same span and unit, and the line keeps the hedge as \"an estimate\".",
+   "rests_on": [
+    "wp:Status/p1/s3"
+   ]
+  },
+  {
+   "bird": "Ketupa blakistoni",
+   "fact": "pairs-kun",
+   "kind": "fig",
+   "round": "3101",
+   "verdict": "doubt",
+   "line": "Pairs on Kunashir Island […]",
+   "key_sha256": "4f3e5dd64bbf19722c95d0c698a3addb8f5fb599221b3e83415cd74b5e18cfa0",
+   "note": "The sentence says \"During surveys in […] ... were registered\". The name \"Pairs on Kunashir Island\" drops the surveys and their years, so it can be read as the island's whole present number rather than a survey count.",
+   "rests_on": [
+    "wp:Status/p1/s3"
+   ]
+  },
+  {
+   "bird": "Ketupa blakistoni",
+   "fact": "con1",
+   "kind": "say",
+   "round": "3101",
+   "verdict": "true",
+   "line": "What puts it in danger: riverside forest is lost far and wide, ever more land beside rivers is built on, and dams are built.",
+   "key_sha256": "787a67169ce686b2ea27ec6c84dea8c158e51dda7f5e9cfd40b720c82f9aa4f8",
+   "note": "\"widespread loss of […]\" says the same in plainer words.",
+   "rests_on": [
+    "wp:Status/p1/s2"
+   ]
+  },
+  {
+   "bird": "Ketupa blakistoni",
+   "fact": "con1b",
+   "kind": "say",
+   "round": "3101",
+   "verdict": "true",
+   "line": "In Japan it is unlikely to die by hunting, but cars have hit fish owls there and power lines have killed them.",
+   "key_sha256": "a5487d240e43d227d999c7f357c7259a8eb8f61a78f25f21e731b5a93749fb7e",
+   "note": "\"In Japan, death […]\" says the same.",
+   "rests_on": [
+    "wp:Status/p1/s4"
+   ]
+  },
+  {
+   "bird": "Ketupa blakistoni",
+   "fact": "con2",
+   "kind": "say",
+   "round": "3101",
+   "verdict": "true",
+   "line": "To help it, people in Japan teach about it, put up large nest boxes and set out extra food.",
+   "key_sha256": "1143229049df56c71f75a8f6417a87708db2aa3659ca426e64b4f9a3be31e5da",
+   "note": "The grounds say 'conservation efforts in Japan … including education, installation […]'. The line says no more than that.",
+   "rests_on": [
+    "wp:Status/p1/s7"
+   ]
+  },
+  {
+   "bird": "Ketupa blakistoni",
+   "fact": "con2b",
+   "kind": "say",
+   "round": "3101",
+   "verdict": "true",
+   "line": "There are signs that its numbers on Hokkaido are slowly coming back, though fit places for it to live are lacking.",
+   "key_sha256": "d1812107816c2e46b419029d50a55b39a07b1655c1816a26db9f824b13b10201",
+   "note": "The grounds say 'evidence … of a gradual recovery … in Hokkaido' and 'the lack of […]'. The line keeps both, including the hedge of evidence.",
+   "rests_on": [
+    "wp:Status/p1/s10"
+   ]
+  },
+  {
+   "bird": "Ketupa blakistoni",
+   "fact": "ff1",
+   "kind": "say",
+   "round": "3101",
+   "verdict": "true",
+   "line": "The Ainu people of Hokkaido revere this owl as a divine being, a Kamuy. They call it Kotan koru Kamuy: the god who protects the village.",
+   "key_sha256": "7960f7b964e5eec0f2ba16ae55dfe1a16eef6cfec7d717d357ebd3d385c7ff7b",
+   "note": "The grounds say 'revered by the […])'. The line matches.",
+   "rests_on": [
+    "wp:Importance_to_indigenous_peoples/p1/s1"
+   ]
+  },
+  {
+   "bird": "Ketupa blakistoni",
+   "fact": "ff2",
+   "kind": "say",
+   "round": "3101",
+   "verdict": "doubt",
+   "line": "A pair calls together in such good time before the breeding season that people who do not know the call often take it for one bird.",
+   "key_sha256": "45a2ffeb64bc0aaf6695b07002aac58b8283bb3b73ca6e8c2d587028157cf21d",
+   "note": "The source says the duet is 'so synchronized'. 'In such good time' can be read as 'so early' rather than 'so closely together', so the line may say something the grounds do not.",
+   "rests_on": [
+    "wp:Description/p4/s8"
+   ]
+  },
+  {
+   "bird": "Ketupa blakistoni",
+   "fact": "ff2b",
+   "kind": "say",
+   "round": "3101",
+   "verdict": "true",
+   "line": "Among the birds of Japan, two calls from the male are answered by a single note from the female.",
+   "key_sha256": "ebd9bd1b755e83593c052f8da4de4c62bb49552997bba63d0722fefb78a72d13",
+   "note": "The grounds say 'In the nominate […]'. 'Among the birds of Japan' plainly means this owl's birds in Japan.",
+   "rests_on": [
+    "wp:Description/p4/s2"
+   ]
+  },
+  {
+   "bird": "Ketupa blakistoni",
+   "fact": "ff3",
+   "kind": "say",
+   "round": "3101",
+   "verdict": "true",
+   "line": "Now and then one of these owls may even tread a regular footpath beside a river where it hunts.",
+   "key_sha256": "6da65a893c519bd5be7dcce9ffdbe7ae000393630e5474c8fa8746f90545a452",
+   "note": "The grounds say 'Occasionally, an owl […]'. The line keeps the hedges 'now and then' and 'may'.",
+   "rests_on": [
+    "wp:Feeding_and_behavior/p4/s4"
+   ]
+  },
+  {
+   "bird": "Ketupa blakistoni",
+   "fact": "nam1",
+   "kind": "say",
+   "round": "3101",
+   "verdict": "true",
+   "line": "Wikipedia’s article calls the bird Blakiston’s fish owl. Henry Seebohm, who described it formally in 1884, named it for Thomas Blakiston, an English naturalist.",
+   "key_sha256": "0fbb029218e3d5f487bb7ea394c9279358a936726b53fd10e73449e05a1bc97c",
+   "note": "The grounds say 'formally described in […] … Henry Seebohm' and 'named this bird […]'. The grounds also use the name 'Blakiston's fish owl'.",
+   "rests_on": [
+    "wp:Taxonomy/p1/s1",
+    "wp:lead/p1/s6"
+   ]
+  },
+  {
+   "bird": "Ketupa blakistoni",
+   "fact": "nam1b",
+   "kind": "say",
+   "round": "3101",
+   "verdict": "true",
+   "line": "Blakiston had collected the first specimen in 1883, at Hakodate on Hokkaido.",
+   "key_sha256": "98b7ce05bc0b7b2fbc9caeb844763a10091bf51a92e4d57f278414d8b1a7b900",
+   "note": "The grounds say Blakiston 'collected the original […]'.",
+   "rests_on": [
+    "wp:lead/p1/s6"
+   ]
+  },
+  {
+   "bird": "Ketupa blakistoni",
+   "fact": "nam3",
+   "kind": "say",
+   "round": "3101",
+   "verdict": "true",
+   "line": "It is one of the typical owls, the family that holds most kinds of owl. With three other fish-eating owls and some eagle-owls it is placed in the genus Ketupa.",
+   "key_sha256": "caffaf65f6538a8d062c5f96ae8ee6a6898eec7470572a5e3f0464abdec4ba3b",
+   "note": "The grounds say 'typical owls (Strigidae […]'.",
+   "rests_on": [
+    "wp:lead/p1/s3",
+    "wp:lead/p1/s4"
+   ]
+  },
+  {
+   "bird": "Ketupa blakistoni",
+   "fact": "note-1",
+   "kind": "note",
+   "round": "3101",
+   "verdict": "true",
+   "line": "Spread out, the wings are more than twice as wide as the bird is long.",
+   "key_sha256": "303d49c874a8d00b5c25507203a67054ae95b3ba57556890c914bce15d559884",
+   "note": "The least wingspan, 178 cm, is more than twice the greatest length, 72 cm (2 × 72 = 144), so the line holds across both spans.",
+   "rests_on": [
+    "wp:Description/p1/s4",
+    "wp:Description/p1/s13",
+    "wp:Description/p1/s14"
+   ]
+  },
+  {
+   "bird": "Ketupa blakistoni",
+   "fact": "note-2",
+   "kind": "note",
+   "round": "3101",
+   "verdict": "true",
+   "line": "The female is the larger bird, by about 25%.",
+   "key_sha256": "22954380d64c91cbf788eeaab7a6bb5c550fec85eb5fc6dc332130ab1415a8c6",
+   "note": "The source says the female \"is about 25% larger\" than the males, and the line keeps the hedge \"about\".",
+   "rests_on": [
+    "wp:Description/p1/s2",
+    "wp:Description/p1/s2"
+   ]
+  },
+  {
+   "bird": "Ketupa blakistoni",
+   "fact": "note-3",
+   "kind": "note",
+   "round": "3101",
+   "verdict": "true",
+   "line": "A rat stands for “rodents”.",
+   "key_sha256": "001457f41816b233e695f1b210dd0da82028adac7bed6134d3d0cbaecd368c86",
+   "note": "The picture under \"rodents\" is delapouite/rat, judged a stand-in for the word, so a rat does stand for \"rodents\".",
+   "rests_on": [
+    "wp:Feeding_and_behavior/p2/s5",
+    "wp:Feeding_and_behavior/p2/s2",
+    "wp:Feeding_and_behavior/p3/s5"
+   ]
+  },
+  {
+   "bird": "Ketupa blakistoni",
+   "fact": "note-4",
+   "kind": "note",
+   "round": "3101",
+   "verdict": "doubt",
+   "line": "Filled only for a sentence of Wikipedia’s: Hokkaido, the one part of Japan that it names. The Kuril Islands (first line below) have no area on this map. Russia is left plain: the article counts its owls apart (third line below).",
+   "key_sha256": "347db685db9131f2f98eee541ebd05b80d5914c68ca28a1e1ddca6eb1cbe2746",
+   "note": "The grounds carry \"native to Hokkaido […]\" and the Russian birds being split off as the northern fish owl. Nothing given shows that the map's set has no Kuril area or that Hokkaido is the only part of Japan the article names.",
+   "rests_on": [
+    "wp:lead/p1/s2",
+    "wp:lead/p1/s2",
+    "wp:Taxonomy/p1/s1",
+    "wp:Subspecies/p1/s1",
+    "wp:Subspecies/p1/s3"
+   ]
+  },
+  {
+   "bird": "Ketupa blakistoni",
+   "fact": "map-1",
+   "kind": "map",
+   "round": "3101",
+   "verdict": "true",
+   "line": "On the map the area “Hokkaido” is filled and listed under “Lives”, for these words of Wikipedia’s: “Hokkaido”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "fd1090bbf7597c239cc14d7f8648701278fe90ed84714a3baac4d0c53b9c3e98",
+   "note": "\"It is native […]\" names Hokkaido as a place where the bird lives, with no hedge.",
+   "rests_on": [
+    "wp:lead/p1/s2"
+   ]
+  },
+  {
+   "bird": "Ketupa blakistoni",
+   "fact": "label-1",
+   "kind": "label",
+   "round": "3101",
+   "verdict": "true",
+   "line": "The largest owl alive",
+   "key_sha256": "aca8562f14dd3fbf840216bbc45a66da7e6501d8d88fb9b3b4cbaa4a81ceb093",
+   "note": "The article calls it \"the largest living […]\" and \"the overall largest […]\".",
+   "rests_on": [
+    "wp:lead/p1/s1",
+    "wp:Description/p1/s13",
+    "wp:Description/p1/s4",
+    "wp:Description/p1/s5",
+    "wp:Description/p1/s9",
+    "wp:Description/p1/s4"
+   ]
+  },
+  {
+   "bird": "Ketupa blakistoni",
+   "fact": "label-2",
+   "kind": "label",
+   "round": "3101",
+   "verdict": "true",
+   "line": "Its whole length",
+   "key_sha256": "92f8c3f9157caed1f317bd7e3e81e0eb6737658f5549d0b382ff293355e334ea",
+   "note": "\"60 to 72 cm ... in total length\" is the bird's whole length.",
+   "rests_on": [
+    "wp:Description/p1/s4"
+   ]
+  },
+  {
+   "bird": "Ketupa blakistoni",
+   "fact": "label-3",
+   "kind": "label",
+   "round": "3101",
+   "verdict": "true",
+   "line": "Wings, tip to tip",
+   "key_sha256": "722c1bd5bf9fb7b308fa75d4d6b7d3bc82cf9f2efe0a181bb3d7d0b678ead232",
+   "note": "\"The wingspan range ... is 178 to […]\" is the measure from wing tip to wing tip.",
+   "rests_on": [
+    "wp:Description/p1/s13"
+   ]
+  },
+  {
+   "bird": "Ketupa blakistoni",
+   "fact": "label-4",
+   "kind": "label",
+   "round": "3101",
+   "verdict": "true",
+   "line": "Size and look",
+   "key_sha256": "80f01d5818417d8444c1fbdc2b968c6750eb95353e617ae93eb0cbab99f09fdd",
+   "note": "The part below gives wingspan and weights (size) and colours, ear tufts and plumage (look), so the title claims nothing more.",
+   "rests_on": [
+    "wp:Description/p1/s14",
+    "wp:Description/p1/s2",
+    "wp:Description/p1/s2",
+    "wp:Description/p3/s3",
+    "wp:Description/p3/s4",
+    "wp:Description/p3/s5",
+    "wp:Description/p3/s6",
+    "wp:Description/p3/s2",
+    "wp:Description/p2/s7"
+   ]
+  },
+  {
+   "bird": "Ketupa blakistoni",
+   "fact": "label-5",
+   "kind": "label",
+   "round": "3101",
+   "verdict": "true",
+   "line": "Eggs in a clutch",
+   "key_sha256": "ab309a15082af38ad8fbbba44fd63934bb12c43385e9d51aa2623f210b6027e1",
+   "note": "\"Clutch size is […]\" is the number of eggs in a clutch.",
+   "rests_on": [
+    "wp:Breeding/p2/s2"
+   ]
+  },
+  {
+   "bird": "Ketupa blakistoni",
+   "fact": "label-6",
+   "kind": "label",
+   "round": "3101",
+   "verdict": "true",
+   "line": "On the game card, the nest is:",
+   "key_sha256": "ab247ea35f3b4496bdfdaa891b8f27a7c4b64e6c1a4f7c075638a52eb3e58d19",
+   "note": "The game card prints \"nest: cavity\".",
+   "rests_on": [
+    "card:nest"
+   ]
+  },
+  {
+   "bird": "Ketupa blakistoni",
+   "fact": "label-7",
+   "kind": "label",
+   "round": "3101",
+   "verdict": "true",
+   "line": "A young bird’s cry, in Wikipedia’s words",
+   "key_sha256": "99151cfd2b9386f4c93ff148df327e77fe8a4ca3d51c9b5207aa3ac667bf4ace",
+   "note": "\"Juveniles have a […]\" supports a title about a young bird's cry, and the hedge \"typically\" stays in the quoted words.",
+   "rests_on": [
+    "wp:Description/p4/s10"
+   ]
+  },
+  {
+   "bird": "Ketupa blakistoni",
+   "fact": "label-8",
+   "kind": "label",
+   "round": "3101",
+   "verdict": "true",
+   "line": "That is 20 breeding pairs, plus birds without a mate.",
+   "key_sha256": "2803c35ed38dda3f5814d7e9b7cbcb717b709bfd3c3d9f0f873d6d75fb2c0260",
+   "note": "\"100–150 birds […])\" matches the line, and the figure's name already carries the hedge \"an estimate\".",
+   "rests_on": [
+    "wp:Status/p1/s3"
+   ]
+  },
+  {
+   "bird": "Ketupa blakistoni",
+   "fact": "label-9",
+   "kind": "label",
+   "round": "3101",
+   "verdict": "true",
+   "line": "Recorded in surveys from 2016 to 2019.",
+   "key_sha256": "501fab1d3e8d898089ddcc92a6909a79abb4c09c5d77806db04aa9bb69aa4d0c",
+   "note": "\"During surveys in […] ... were registered\" matches \"recorded in surveys from 2016 to 2019\".",
+   "rests_on": [
+    "wp:Status/p1/s3"
+   ]
+  },
+  {
+   "bird": "Ketupa blakistoni",
+   "fact": "span-max",
+   "kind": "fig",
+   "round": "3102",
+   "verdict": "true",
+   "line": "Largest birds’ wingspan, possibly: about 200 cm",
+   "key_sha256": "13ed04442208c2df6b929b3df2f5c1232e7cb260343741b7eb29d372df1a0cfb",
+   "note": "The ground says \"It is possible […]\". The line keeps the hedge as \"possibly\" and \"about\", and keeps the figure and the unit.",
+   "rests_on": [
+    "wp:Description/p1/s14"
+   ]
+  },
+  {
+   "bird": "Ketupa blakistoni",
+   "fact": "nest1",
+   "kind": "say",
+   "round": "3102",
+   "verdict": "doubt",
+   "line": "For a nest it needs a cavernous hollow in a very old tree. The hollow has to be quite big to take such birds.",
+   "key_sha256": "3b04e43cae06520ae77dbba9f3c6818190af0177886af838ae50c22c5cdf657a",
+   "note": "The ground says \"cavernous old-growth […]\". The line's \"a very old tree\" adds a degree (\"very\") that \"old-growth\" does not plainly carry. The second sentence matches \"have to be […]\".",
+   "rests_on": [
+    "wp:Habitat/p1/s2",
+    "wp:Breeding/p2/s1"
+   ]
+  },
+  {
+   "bird": "Ketupa blakistoni",
+   "fact": "rng3",
+   "kind": "say",
+   "round": "3102",
+   "verdict": "true",
+   "line": "What used to be this bird’s Russian subspecies is now named the northern fish owl. It and the birds of Japan were found to have parted at least half a million years ago.",
+   "key_sha256": "4c5c5ffabcf755c18accfcf79798672e560de7d84f673ee365f5c282e4e78739",
+   "note": "The ground says \"the Russian subspecies […])\" and \"a point of […]\" from \"the Japanese birds\". The line says both and adds nothing.",
+   "rests_on": [
+    "wp:Subspecies/p1/s1",
+    "wp:Subspecies/p1/s3"
+   ]
+  },
+  {
+   "bird": "Ketupa blakistoni",
+   "fact": "pairs-kun",
+   "kind": "fig",
+   "round": "3102",
+   "verdict": "true",
+   "line": "Pairs recorded on Kunashir Island, 2016–2019: 28 pairs",
+   "key_sha256": "a46fa3a9922bfd6cdb850eeebe7348c9b24974cc41706cc9aa2bd59f5686770c",
+   "note": "The ground says \"During surveys in […].\" The figure, the span of years and the place all match.",
+   "rests_on": [
+    "wp:Status/p1/s3"
+   ]
+  },
+  {
+   "bird": "Ketupa blakistoni",
+   "fact": "ff2",
+   "kind": "say",
+   "round": "3102",
+   "verdict": "true",
+   "line": "Before the breeding season a pair calls so exactly together that people who do not know the call often take it for one bird.",
+   "key_sha256": "1c639e2bfd3d4d32f9ba85fefc28850270352f099faed26a7176e9678a5c5d1d",
+   "note": "The ground says the duet \"in the period […]\". The line keeps \"often\" and adds nothing.",
+   "rests_on": [
+    "wp:Description/p4/s8"
+   ]
+  },
+  {
+   "bird": "Ketupa blakistoni",
+   "fact": "note-1",
+   "kind": "note",
+   "round": "3102",
+   "verdict": "true",
+   "line": "Spread out, the wings are more than twice as wide as the bird is long.",
+   "key_sha256": "fa30d09ce9de0aa888d9e8c6f68648650bf3db84d9e698a1adec9c2fe5f6bd2f",
+   "note": "The grounds give a length of \"60 to 72 cm\" and a wingspan of \"178 to 190 cm\". Even the smallest span, 178 cm, is more than twice the greatest length (2 × 72 = 144 cm), so the line holds.",
+   "rests_on": [
+    "wp:Description/p1/s4",
+    "wp:Description/p1/s13",
+    "wp:Description/p1/s14"
+   ]
+  },
+  {
+   "bird": "Ketupa blakistoni",
+   "fact": "note-4",
+   "kind": "note",
+   "round": "3102",
+   "verdict": "true",
+   "line": "Filled only for a sentence of Wikipedia’s (first line below). Japan is filled in Hokkaido only, the part that sentence names. The Kuril Islands, named beside it, are not drawn. Russia is left plain: the article now names the Russian subspecies as another owl (third line below).",
+   "key_sha256": "6a58dce87ea2f10ea56bd17eca0bd3339fd0c317d2e2cf7c4107fae0625fc5f2",
+   "note": "The map fills only Hokkaido, from \"native to Hokkaido […]\". The ground \"the Russian subspecies […])\" carries the stated reason for leaving Russia plain.",
+   "rests_on": [
+    "wp:lead/p1/s2",
+    "wp:lead/p1/s2",
+    "wp:Taxonomy/p1/s1",
+    "wp:Subspecies/p1/s1",
+    "wp:Subspecies/p1/s3"
+   ]
+  },
+  {
+   "bird": "Ketupa blakistoni",
+   "fact": "label-9",
+   "kind": "label",
+   "round": "3102",
+   "verdict": "true",
+   "line": "The count comes from surveys in those years.",
+   "key_sha256": "c7c796573278a563566d6ff3b6da1978cd177266c2be75dcc0223ea36280a517",
+   "note": "The ground says \"During surveys in […] ... were registered\", so the count does come from surveys in those years.",
+   "rests_on": [
+    "wp:Status/p1/s3"
+   ]
+  },
+  {
+   "bird": "Ketupa blakistoni",
+   "fact": "nest1",
+   "kind": "say",
+   "round": "3103",
+   "verdict": "true",
+   "line": "For a nest it needs a cavernous hollow in an old-growth tree. The hollow has to be quite big to take such birds.",
+   "key_sha256": "cc712fd718aa3031f4706a48987597b4cf774b22cc6826898d3f322b93139079",
+   "note": "Both sentences are carried by the grounds: \"requires cavernous old […]\" and \"Nest cavities have […].\" The line only puts them in plainer, singular words.",
+   "rests_on": [
+    "wp:Habitat/p1/s2",
+    "wp:Breeding/p2/s1"
+   ]
+  },
+  {
+   "bird": "Ketupa blakistoni",
+   "fact": "note-3",
+   "kind": "note",
+   "round": "3105",
+   "verdict": "true",
+   "line": "A rat stands for “rodents”.",
+   "key_sha256": "6f15eb3d3fb306a7fd2cb54313f0915cedda91c3409107b94f3cb9c3cc83a304",
+   "note": "The picture under \"rodents\" is delapouite/rat, which the reader judged a stand-in for the word. The note claims only that it stands for \"rodents\", and the source says \"numerous rodents\" are taken, so it adds no rat species.",
+   "rests_on": [
+    "wp:Feeding_and_behavior/p2/s5",
+    "wp:Feeding_and_behavior/p2/s2",
+    "wp:Feeding_and_behavior/p3/s5"
+   ]
+  }
+ ]
+}

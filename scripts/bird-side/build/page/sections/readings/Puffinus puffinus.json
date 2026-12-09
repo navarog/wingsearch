@@ -1,0 +1,1084 @@
+{
+ "about": "A second reader’s verdict on every line, note, title and name of a page in sections. Each reading is held to the very words read: “key_sha256” is the SHA-256 of the line, then “ ⟵ ”, then the words it rests on joined by “ ¦ ” (sections.reading_key); the generator makes those words anew from the pinned sources and looks the hash up. “rests_on” names where those words stand. The grounds themselves are not kept (they may be sentences of Wikipedia’s); a reader’s note is kept with any row of five words or more of such a sentence cut short. Written by tools/sections_readings.py.",
+ "readings": [
+  {
+   "bird": "Puffinus puffinus",
+   "fact": "lead1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "This seabird nests in the north Atlantic and spends the winter in the South Atlantic. From July to March its breeding colonies lie deserted.",
+   "key_sha256": "a73f98169cb464376f3041b0deac83926ee47c94c0909d205d42e511628f5c09",
+   "note": "The grounds say colonies are 'in […]', and that the birds 'migrate […]'. The line states no more than this.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s3",
+    "wp:Distribution_and_habitat/p3/s1"
+   ]
+  },
+  {
+   "bird": "Puffinus puffinus",
+   "fact": "trip",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "How long the trip south can be […]",
+   "key_sha256": "ce43bdace82665a32f71a47e8d92cd630281e7d5da5d3fcf562ef8df4ef443df",
+   "note": "'The journey south […]'. The number, the unit, the 'over' and the 'can be' all match.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p3/s4"
+   ]
+  },
+  {
+   "bird": "Puffinus puffinus",
+   "fact": "lead2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A bird that lives to 50 has probably flown more than a million kilometres on its migrations alone.",
+   "key_sha256": "bd8113cf1f75c4349812ed47e01edb7b25659885bdc57a042f965db5a9326b7d",
+   "note": "'a 50-year […] ... on migration alone'. The hedge 'probably' is kept.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p3/s4"
+   ]
+  },
+  {
+   "bird": "Puffinus puffinus",
+   "fact": "lead2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "One bird was ringed in 1957, at about 5 years of age. In April 2002 it still bred on Bardsey, an island off Wales. By the estimate of an ornithologist, Chris Mead, its 50 years of life had taken it more than 8 million km.",
+   "key_sha256": "b2de1c082ad19d53595173555e99b5a8fcb9870fc369bb051b003affff4a6d09",
+   "note": "Matches 'Chris Mead estimated', 'ringed in 1957 […]' and 'over 8 million km ... during its 50 […]'.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p3/s6"
+   ]
+  },
+  {
+   "bird": "Puffinus puffinus",
+   "fact": "lead3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "No parent goes with a young bird on its first migration. Just a few days out of the nest, it can already cover up to 2,000 km.",
+   "key_sha256": "e89d007d0ad38a2220af3baa398e326bab9c9211c749c91d34c6c008736d8561",
+   "note": "Matches 'first migration without […]' and 'Only a few […]'. The 'up to' is kept.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p3/s2",
+    "wp:Distribution_and_habitat/p3/s3"
+   ]
+  },
+  {
+   "bird": "Puffinus puffinus",
+   "fact": "len",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "How long: 30–38 cm",
+   "key_sha256": "e4cc0c9a56f7e17c49908965265d208a9d9b65faa1cccb35aaa763e385cecec2",
+   "note": "'The Manx shearwater […]' is given as the bird's length.",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Puffinus puffinus",
+   "fact": "span",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wings spread: 76–89 cm",
+   "key_sha256": "ebf3816b7a1876d8b708fbe8a93d70bec1bfbc3bd1ba7b9a264f9f7918427e8e",
+   "note": "'a 76–89 cm ... wingspan'.",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Puffinus puffinus",
+   "fact": "weight",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "How heavy: 350–575 g",
+   "key_sha256": "2bb23bbb496d152a7a6cdc05d43f486aeaba21058997665d0a295411af08974a",
+   "note": "'weighs 350–575 g'.",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Puffinus puffinus",
+   "fact": "look1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Seen flying, it is shaped like a cross, because its wings stand out at right angles to its body. It is black above and white below. Low over the sea it shows first one side and then the other, and so seems to change from black to white.",
+   "key_sha256": "c10ece5267651cc2b2f0fbfbf3ebff323f740ffbef36ae16794bc9819f479145",
+   "note": "Matches 'looks like a […]'.",
+   "rests_on": [
+    "wp:Description/p1/s3"
+   ]
+  },
+  {
+   "bird": "Puffinus puffinus",
+   "fact": "look2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "On stiff wings it dips from side to side, beating them seldom, and its wingtips nearly touch the water. That is the “shearing” flight typical of its genus. An 1899 book calls the flight rapid and skimming.",
+   "key_sha256": "01c6e39e2aded2180ca5b349592253c11802652ff902fd4b77a2765396ff40f6",
+   "note": "Matches 'typically \"shearing\" flight […]'. Saunders' 1899 manual says 'The flight is rapid and skimming'.",
+   "rests_on": [
+    "wp:Description/p1/s2",
+    "habits1"
+   ]
+  },
+  {
+   "bird": "Puffinus puffinus",
+   "fact": "hab1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It is wholly a bird of the sea, and typically flies within 10 m of the surface. An 1899 book adds that, contrary to a popular idea, it often settles on the sea.",
+   "key_sha256": "34193f9ea45d800181b498a20821acca852c88b24b7768b53a5622366f5a135e",
+   "note": "Matches 'entirely marine, typically […]' and Saunders 1899: 'contrary to a popular idea—this species often settles on the sea'. The 'often' is kept.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s1",
+    "habits1"
+   ]
+  },
+  {
+   "bird": "Puffinus puffinus",
+   "fact": "hab2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Small islands are where it nests, underground in burrows, and it goes to them only by night.",
+   "key_sha256": "39eed4cc697a1cc0becacee8497cd74f163d0cb3c207ec8d962fbd074b2b8efd",
+   "note": "Matches 'nests in burrows […]'. 'Underground' only spells out what a burrow is.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s2"
+   ]
+  },
+  {
+   "bird": "Puffinus puffinus",
+   "fact": "food1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its food is small fish, such as sand eels, sprats and herrings, along with crustaceans, cephalopods and offal from the surface. An 1899 book lists surface-fish, offal and small cuttle-fish, and says that the oil the bird vomits is green but leaves a yellow stain.",
+   "key_sha256": "5faa1c3b8d22f7a2c3748f8e6d1d8378d5cbf57ed7bd7d9a90af4ae4c4f47989",
+   "note": "Matches 'small fish (herrings […]'. The 1899 part follows 'surface-fish, offal, small cuttle-fish' and 'oil vomited by the bird is green, but leaves a yellow stain'.",
+   "rests_on": [
+    "wp:Food_and_feeding/p1/s1",
+    "food2"
+   ]
+  },
+  {
+   "bird": "Puffinus puffinus",
+   "fact": "food2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It snatches food from the surface, or dives and chases it. It hunts by itself or in a small flock. An 1899 book says it dives freely and stays under water for about 20 seconds.",
+   "key_sha256": "386f628c59003bf9c5797708bea57e869788e9aae6b2435deb41c89df4362dd3",
+   "note": "Matches 'catches food off […]'. The 1899 part follows 'dives freely, remaining under water for about 20 seconds', and the 'about' is kept.",
+   "rests_on": [
+    "wp:Food_and_feeding/p1/s2",
+    "habits1"
+   ]
+  },
+  {
+   "bird": "Puffinus puffinus",
+   "fact": "feed",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "How far from the colony its feeding grounds can be: up […]",
+   "key_sha256": "fa216eb6c1a0c5647c9d6ffb88317e0a6cbb603c97b2c2a4ce9e1fb7daba8706",
+   "note": "Matches 'offshore feeding grounds […]', with 'up to' kept. The name's 'can be' matches the sentence.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p2/s1"
+   ]
+  },
+  {
+   "bird": "Puffinus puffinus",
+   "fact": "clutch",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Eggs in a clutch: 1 egg",
+   "key_sha256": "4074da3d0c0b196c9db1cb427335b0f03948002146d44f4aad4f8199363d30a9",
+   "note": "'The single white egg' carries one egg in a clutch.",
+   "rests_on": [
+    "wp:Breeding/p2/s1"
+   ]
+  },
+  {
+   "bird": "Puffinus puffinus",
+   "fact": "egg-len",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "How long the egg is, on average: 61 mm",
+   "key_sha256": "591d5bf058e8f698eabb5492ca465ef63617a1fdcaf41346497585758962d1e5",
+   "note": "'The single white […]' gives the length as 61 mm, with 'on average' kept.",
+   "rests_on": [
+    "wp:Breeding/p2/s1"
+   ]
+  },
+  {
+   "bird": "Puffinus puffinus",
+   "fact": "egg-wt",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "How heavy the egg is: 57 g",
+   "key_sha256": "ab60138f2e4fbca32bc7a6d3d399585ac70d30b3471e5d3f5aa91dbc75d47a5e",
+   "note": "'and weighs 57 […])' gives the figure, unit and name as the sentence has them.",
+   "rests_on": [
+    "wp:Breeding/p2/s1"
+   ]
+  },
+  {
+   "bird": "Puffinus puffinus",
+   "fact": "nest1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its nest is a burrow. A European rabbit has often dug it earlier, though a shearwater can dig a hole for itself. An 1899 book finds the egg on a slight nest of dry grass at the burrow’s end.",
+   "key_sha256": "97b433f72108479eed3581c996c3f15c02c83fc81d113be89830307dff75eae7",
+   "note": "Matches 'often previously excavated […]'. The 1899 part follows 'deposited in a slight nest of dry grass at the end of a burrow'.",
+   "rests_on": [
+    "wp:Breeding/p1/s3",
+    "nest2"
+   ]
+  },
+  {
+   "bird": "Puffinus puffinus",
+   "fact": "eggs1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The one egg is white, and 7% of its weight is shell. An 1899 book calls it smooth, with little of the musky smell that is so strong in a Fulmar’s egg.",
+   "key_sha256": "fcb95630a0479de030e880c2eeb9e0ac2d7ea166b697b4caa97c7834d6ad4ef7",
+   "note": "Matches 'single white egg … of which 7 […]'. The 1899 part follows 'smooth in texture, with little of the musky odour which is so pronounced in that of the Fulmar'.",
+   "rests_on": [
+    "wp:Breeding/p2/s1",
+    "nest2"
+   ]
+  },
+  {
+   "bird": "Puffinus puffinus",
+   "fact": "nest2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The birds are back at their colonies from March onwards. Often the females then go away once more, for two to three weeks, before the egg is laid in early May.",
+   "key_sha256": "efb498bc436fb84745f4fdde65c48f04d9e759d8ff62847cbaff59ec027a391f",
+   "note": "Matches \"return to the […]\", and keeps the hedge \"often\".",
+   "rests_on": [
+    "wp:Breeding/p1/s1"
+   ]
+  },
+  {
+   "bird": "Puffinus puffinus",
+   "fact": "beh1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "At sea it is mainly silent. At night its breeding colonies are loud with harsh cackling calls. An 1899 book writes the note as cuck-cuck-ōō, generally repeated three times.",
+   "key_sha256": "ae224774b9ab7cb584f2234226a6aab7fdf96e3b42b090ef7791a7efd33caf08",
+   "note": "\"mainly silent at sea\" and \"at night, the […]\" carry the first two sentences. The 1899 book (Saunders, 1899) gives \"cuck-cuck-ōō, generally repeated three times\".",
+   "rests_on": [
+    "wp:Voice/p1/s1",
+    "wp:Behaviour/p2/s2",
+    "voice2"
+   ]
+  },
+  {
+   "bird": "Puffinus puffinus",
+   "fact": "beh2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Both before they visit their chicks and afterwards, the shearwaters of Skomer Island sit on the water beside their colony, often more than 10,000 of them together. This is called “rafting”.",
+   "key_sha256": "db375496788ef9035c49350dab706637ff5b773a47bcfd670dbba2809c610e4a",
+   "note": "Matches \"sit, often in […]\" and the term \"rafting\".",
+   "rests_on": [
+    "wp:Rafting/p1/s1"
+   ]
+  },
+  {
+   "bird": "Puffinus puffinus",
+   "fact": "beh3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Carried hundreds of kilometres away and set free, even inland, it is able to fly straight back to its burrow.",
+   "key_sha256": "b5069c2baec7cfbf064e3a161f257b066e4f1107f77e2744c131ec454c64efd3",
+   "note": "Matches \"able to fly […]\". \"Carried\" only spells out what \"released\" implies.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p4/s1"
+   ]
+  },
+  {
+   "bird": "Puffinus puffinus",
+   "fact": "beh4",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A female can recognise the voice of her mate, but not that of her young. She has no need to: a chick in her burrow is likely to be her own.",
+   "key_sha256": "b03e444499a04736a429cba341bcec80c325e22f8866aeb87d02b08c5cd16bac",
+   "note": "Matches \"Females can recognize […]\".",
+   "rests_on": [
+    "wp:Voice/p3/s1",
+    "wp:Voice/p3/s2"
+   ]
+  },
+  {
+   "bird": "Puffinus puffinus",
+   "fact": "which",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wales, Iceland and the main part of Norway are filled whole, though the book speaks of the coast of Wales, the south-west of Iceland and the coast of Norway. Lundy, the Scilly group, the Orkneys and Shetlands, the east side of Great Britain, the North Sea and South Greenland, which the book names too, are not drawn. The Azores, Madeira and the Canaries, from which the book only records the bird, are filled for a sentence of Wikipedia’s.",
+   "key_sha256": "9929777270637af3abfa96f068ea442f1bdfd750607a0d1e4b14deb0a9123158",
+   "note": "The legend fills Wales, Iceland and Norway (main part) for the book's \"coast of Wales\", \"south-west of Iceland\" and \"coast of Norway\". The not-drawn list holds Lundy, Scilly, Orkneys and Shetlands, the east side, the North Sea and South Greenland. The Azores, Madeira and Canaries are filled under Breeds for Wikipedia's words, while the book says only \"recorded from\".",
+   "rests_on": [
+    "nest1",
+    "food1",
+    "range2"
+   ]
+  },
+  {
+   "bird": "Puffinus puffinus",
+   "fact": "rng1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It has nesting colonies in Iceland and the Faroe Islands, in Ireland, the United Kingdom and the Isle of Man, in France and the Channel Islands, and on Madeira, the Azores and the Canary Islands, all of them in the north Atlantic.",
+   "key_sha256": "891a9e7d1a9ff1ac3f693a2b9a0115dd2138f24314546879e516a0b2028aa152",
+   "note": "The same lands as \"nesting colonies are […]\".",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s3"
+   ]
+  },
+  {
+   "bird": "Puffinus puffinus",
+   "fact": "rng2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The colonies that matter most lie off Wales, Northern Ireland and Scotland, on islands that hold more than 300,000 pairs together. Of all the birds of Britain and Ireland, three in four nest on only three islands: Rùm, Skokholm and Skomer.",
+   "key_sha256": "a635dd59201c2cccbca7792359329201eab8c2e445940255d73578d370139e31",
+   "note": "Matches \"most important colonies […]\" and \"Three-quarters of […]\".",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s4",
+    "wp:Distribution_and_habitat/p1/s5"
+   ]
+  },
+  {
+   "bird": "Puffinus puffinus",
+   "fact": "rng2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "About 7,000 to 9,000 pairs breed in Iceland and at least 15,000 on the Faroes. No other population has more than a few hundred pairs.",
+   "key_sha256": "ebada9996ff074ce13dd26c8dc6321358a7fa71ae87a8345d61133d8900b3258",
+   "note": "Matches \"Around 7000–9000 […]\" and \"Other populations are […]\".",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s6",
+    "wp:Distribution_and_habitat/p1/s7"
+   ]
+  },
+  {
+   "bird": "Puffinus puffinus",
+   "fact": "rng3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In winter most of them are off Brazil and Argentina. Smaller numbers winter off the southwest of South Africa.",
+   "key_sha256": "8ed1539c99b394acdc6ae083d6cbcf798f20c84b053b4447bd81798a0ae7ee02",
+   "note": "\"wintering mainly off […]\". \"Most of them\" keeps the sense of \"mainly\".",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p3/s1"
+   ]
+  },
+  {
+   "bird": "Puffinus puffinus",
+   "fact": "rng4",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It has recently spread to North America’s northeast as well, between Massachusetts and Newfoundland and Labrador. Breeding was first recorded there in 1973, and the populations are still small.",
+   "key_sha256": "8e2ced96cc42d4445d0a8eb11db1def58ff8572ea9c61ee7fa25b2c2345b5218",
+   "note": "The grounds say the northeast of […]' and that 'breeding was first […]'. The line matches this.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s8"
+   ]
+  },
+  {
+   "bird": "Puffinus puffinus",
+   "fact": "con1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its numbers now seem to be going down, but not so fast or so far that the bird would count as vulnerable.",
+   "key_sha256": "c4461baa99447de26e4e7e96fc515e929681cff6f51aa7fb6b49e22cba527c57",
+   "note": "The line keeps the hedge of 'now appears to […]'. It turns 'not rapid or […]' into plainer words without adding anything.",
+   "rests_on": [
+    "wp:Status/p1/s2"
+   ]
+  },
+  {
+   "bird": "Puffinus puffinus",
+   "fact": "con2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Cats and rats are a grave problem wherever they are found. In the late 1700s, rats that came off a wrecked ship destroyed the Calf of Man’s big colony. Once an island is cleared of cats and rats, the birds’ numbers can recover.",
+   "key_sha256": "4cf29268a1164c37ad875d4a691decbfc77cab2767527feecb20f00dbea8528c",
+   "note": "'Serious problem where […] Calf of Man colony 'destroyed by rats […]' and 'populations can recover […]' are all carried faithfully.",
+   "rests_on": [
+    "wp:Predators_and_parasites/p2/s1",
+    "wp:Status/p2/s6"
+   ]
+  },
+  {
+   "bird": "Puffinus puffinus",
+   "fact": "con3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Artificial light is a danger to young birds that have only just flown from the nest: it can bring them down in built-up places.",
+   "key_sha256": "dc225ead4059c553d72a3ca3f034ee52b87917cb4d9e926de6557dc2c2e644fb",
+   "note": "'Newly fledged Manx […]' supports the line, which keeps the hedge with 'can'.",
+   "rests_on": [
+    "wp:Status/p2/s3"
+   ]
+  },
+  {
+   "bird": "Puffinus puffinus",
+   "fact": "ff1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "On Copeland Island in Northern Ireland a breeding shearwater, ringed as a grown bird in July 1953, was trapped again in July 2003. It was then at least 55 years of age, and in 2003/04 it was the oldest wild bird known to be living anywhere in the world.",
+   "key_sha256": "9c82cb27ad3bbc4b508c1f903a5375b4e076e0ab9a6439e3c5ec5c6d880dc6a2",
+   "note": "The grounds give 'ringed as an adult … in July 1953', 'retrapped in July […]' and 'as of 2003 […]'. All match the line.",
+   "rests_on": [
+    "wp:Behaviour/p1/s2"
+   ]
+  },
+  {
+   "bird": "Puffinus puffinus",
+   "fact": "ff2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "There are records of red deer killing young shearwaters and eating them, on at least three islands. People think the deer do it because they need more calcium.",
+   "key_sha256": "75c9f427a8a2bc4c2b8c95b9cf093f611f49b07e0bee6a7fb73a7fe049228ef0",
+   "note": "'Recorded killing and […]' and 'thought to be […]' are kept, with the hedges intact.",
+   "rests_on": [
+    "wp:Predators_and_parasites/p2/s3",
+    "wp:Predators_and_parasites/p2/s4"
+   ]
+  },
+  {
+   "bird": "Puffinus puffinus",
+   "fact": "ff3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Three breeding colonies are linked with trolls: Trollaval, on the island of Rùm, and, in the Faroes, Trøllhøvdi and Trøllanes. The night-time din of the birds is believed to be the reason.",
+   "key_sha256": "7cce1cddd3c11c440a476781cc5ae067b58d3adf571006ef8936ed11fa1d39e6",
+   "note": "Trollaval on Rùm […] Faroes 'are believed to […]'. The line keeps the 'believed'.",
+   "rests_on": [
+    "wp:In_culture/p2/s2"
+   ]
+  },
+  {
+   "bird": "Puffinus puffinus",
+   "fact": "nam1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In the 1600s these birds were called Manks puffins. “Puffin” was then a word for the cured carcass of a fat nestling shearwater, once a delicacy.",
+   "key_sha256": "4b8a1e7968eaf4c6b6c4b89d306e5cd217f58bd09b87813a24abf49c8d036b2e",
+   "note": "The grounds say they 'were called Manks […]' and that puffin 'referred to the […]'. The line's 'then' fits the Manks puffins usage.",
+   "rests_on": [
+    "wp:lead/p1/s2",
+    "wp:lead/p1/s3",
+    "wp:Taxonomy/p3/s2"
+   ]
+  },
+  {
+   "bird": "Puffinus puffinus",
+   "fact": "nam1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Only much later did the name pass to the Atlantic puffin, possibly because the two nest in similar ways.",
+   "key_sha256": "d6af093d44e5818e674889d6872641dd7b3ef2adb7fea64715ccb58ea29db66b",
+   "note": "'The Atlantic puffin […]' supports the line, which keeps the hedge 'possibly'.",
+   "rests_on": [
+    "wp:lead/p1/s4"
+   ]
+  },
+  {
+   "bird": "Puffinus puffinus",
+   "fact": "nam2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its present English name is first on record in 1835. The Calf of Man, where the species nested, gave it the name. An 1899 book says the bird owes its name to Ray, who called it the “Puffin of the Isle of Man”.",
+   "key_sha256": "8aef246cf682d83bdd5e32539e370a242383cfc703a7016aef981031cbf8dc87",
+   "note": "The grounds say the name 'was first […]'. Saunders' 1899 Manual says 'It owes its trivial name to Ray, who calls it the “Puffin of the Isle of Man”', so the kind of source and the year are right.",
+   "rests_on": [
+    "wp:Taxonomy/p3/s4",
+    "voice1"
+   ]
+  },
+  {
+   "bird": "Puffinus puffinus",
+   "fact": "nam3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The 1899 book also gives local names: “Lyrie” in the Orkneys and Shetlands, “Cuckle” on Lundy, and “Skidden” and “Crew” in the Scilly group. Its scientific name for the bird is Puffinus anglórum.",
+   "key_sha256": "6b9bd9959ab7e0b7655183f0a0e26aff2a787b9ac84300fae2fe5f44fa9a2c79",
+   "note": "The book gives “Lyrie” for the Orkneys and Shetlands, “Cuckle” for Lundy, and “Skidden” and “Crew” for the Scilly group. Its heading gives the name “Puffinus anglórum (Temminck)”. The “perhaps” in the book is about nesting on Lundy, not about the name.",
+   "rests_on": [
+    "food1",
+    "nest1",
+    "H:s"
+   ]
+  },
+  {
+   "bird": "Puffinus puffinus",
+   "fact": "note-1",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “perhaps also on Lundy, where it is well known as the “Cuckle”; and in the Scilly group, off Cornwall”, and the map does not draw it: no area of the map’s set has the name of Lundy or of the Scilly group, and of Lundy the book says only “perhaps”.",
+   "key_sha256": "93aaba386f8eb91110913590f90d5dd224c06e52f8f10e0cacbe8d8afc89dc5d",
+   "note": "The book says “perhaps also on Lundy … and in the Scilly group, off Cornwall”. Neither Lundy nor the Scilly group is an area of the map, and the hedge on Lundy is reported correctly.",
+   "rests_on": [
+    "nest1"
+   ]
+  },
+  {
+   "bird": "Puffinus puffinus",
+   "fact": "note-2",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “several in the Orkneys and Shetlands”, and the map does not draw it: no area of the map’s set has these names.",
+   "key_sha256": "f62df7567875dfdf6ecc828338dca7aaa428d8cb75a65b00a549cf2cc87e4a9d",
+   "note": "The book says “there are several in the Orkneys and Shetlands”. These are island groups with no area of their own in the map's set.",
+   "rests_on": [
+    "food1"
+   ]
+  },
+  {
+   "bird": "Puffinus puffinus",
+   "fact": "note-3",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “On the east side of the mainland of Great Britain, though the bird is plentiful, especially near fishing-banks, no nesting-places are known”, and the map does not draw it: one side of an island, told by a direction; no area of the map’s set is named Great Britain, and the book knows no nesting-place there.",
+   "key_sha256": "7bf5ac0980f9ba2477f22dc8e2be850222758bd13f693732f46b00587c5f85e4",
+   "note": "The book says “On the east side of the mainland of Great Britain … no nesting-places are known”. That is a direction on an island where no nesting is known, so it rightly gives no fill.",
+   "rests_on": [
+    "food1"
+   ]
+  },
+  {
+   "bird": "Puffinus puffinus",
+   "fact": "note-4",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “throughout the North Sea”, and the map does not draw it: a sea, not a land.",
+   "key_sha256": "37309f24d8066080ad584050f98de177f8529c66c0b8aa69b193b29b79ab60a3",
+   "note": "The book says “throughout the North Sea”. That is a sea, not a land, so it rightly gives no fill.",
+   "rests_on": [
+    "range2"
+   ]
+  },
+  {
+   "bird": "Puffinus puffinus",
+   "fact": "note-5",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “has occurred in South Greenland”, and the map does not draw it: the book says only that the bird “has occurred” there, which is how it tells of a straggler.",
+   "key_sha256": "ead1fd4cb055281770b9c87adb4a4d811fdb99ac6577d99b210271aef3c93af2",
+   "note": "The book says only that the bird “has occurred in South Greenland”, set against “breeds” and “plentiful” elsewhere. That marks a straggler, so it is rightly not filled.",
+   "rests_on": [
+    "range2"
+   ]
+  },
+  {
+   "bird": "Puffinus puffinus",
+   "fact": "note-6",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "Filled from a book of 1899 and, where the legend says “Wikipedia”, from the article. The United Kingdom is filled in its parts only (Scotland, Wales and Northern Ireland, off which the chief colonies lie); England is left plain. France and Norway are drawn as their main parts, the Channel Islands as Guernsey and Jersey. Iceland and Norway are marked “Lives”: the book does not say that the bird nests there, though the first line below has colonies in Iceland. Brazil, Argentina and South Africa are filled whole as winter lands, though the birds winter off their coasts, and off South Africa’s southwest only. Not filled: the young, small colonies of North America’s northeast, between Massachusetts and Newfoundland and Labrador, and South Greenland, where the book says the bird has occurred. The small islands and places this page names (Skomer, Skokholm, Rùm, Bardsey, Copeland, the Calf of Man, Lundy, the Scilly group, the Orkneys and Shetlands, Trollaval, Trøllanes and Trøllhøvdi) have no area of their own on the map.",
+   "key_sha256": "77b145d3a4c21cc42638f105adf14674d65799be5d2acd714d9ba5214992a72c",
+   "note": "The note matches the map list (Lives: Norway main part, Iceland; Breeds: Wales, Scotland, Northern Ireland, France main part, Guernsey, Jersey and the rest; Winters: Brazil, Argentina, South Africa). It also matches the article on colonies off “Wales, Scotland […]”, on wintering “off southwest South Africa”, and on the northeast of […] being “recently colonised … populations remain small”. The small places it lists are all named on the page.",
+   "rests_on": [
+    "nest1",
+    "range2",
+    "range2",
+    "range2",
+    "wp:Distribution_and_habitat/p1/s3",
+    "wp:Distribution_and_habitat/p1/s3",
+    "wp:Distribution_and_habitat/p1/s4",
+    "wp:Distribution_and_habitat/p3/s1",
+    "wp:Distribution_and_habitat/p3/s1",
+    "nest1",
+    "food1",
+    "range2",
+    "wp:Distribution_and_habitat/p3/s6",
+    "wp:Rafting/p1/s1",
+    "wp:Distribution_and_habitat/p1/s3",
+    "wp:Distribution_and_habitat/p1/s4",
+    "wp:Distribution_and_habitat/p1/s5",
+    "wp:Distribution_and_habitat/p3/s1",
+    "wp:Distribution_and_habitat/p1/s8",
+    "wp:Predators_and_parasites/p2/s1",
+    "wp:Status/p2/s6",
+    "wp:Behaviour/p1/s2",
+    "wp:In_culture/p2/s2",
+    "wp:Taxonomy/p3/s4",
+    "voice1",
+    "food1",
+    "nest1",
+    "H:s"
+   ]
+  },
+  {
+   "bird": "Puffinus puffinus",
+   "fact": "map-1",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Wales” (a subunit of the map’s set) is filled whole and listed under “Breeds”, for these words of the book: “it nests on the coast of Wales”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "3a112293dcf48a31737b6aa60a2dcf7c6540f3c10a941c33cd613a9458d02996",
+   "note": "The book says “Southward it nests on the coast of Wales”, which names Wales and says the bird nests there. The book means only the coast, which is no fault under the rule.",
+   "rests_on": [
+    "nest1"
+   ]
+  },
+  {
+   "bird": "Puffinus puffinus",
+   "fact": "map-2",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Faroe Islands” (a country of the map’s set) is filled whole and listed under “Breeds”, for these words of the book: “breeds in considerable numbers in the Færoes”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "38d43e22c3a6de3d915be74da8c99a8ff5cfba2e9680aef52e12061d69d654f8",
+   "note": "The book says “breeds in considerable numbers in the Færoes”. “Færoes” is another spelling of the Faroe Islands, and the book says the bird breeds there.",
+   "rests_on": [
+    "range2"
+   ]
+  },
+  {
+   "bird": "Puffinus puffinus",
+   "fact": "map-3",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Norway (main part)” (a subunit of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “is met with on the coast of Norway”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "8493d0e4fbf4d35d83b877c44374fa4be15ed1541fe384db93574255f7409bec",
+   "note": "The book says the bird “is met with on the coast of Norway”, so it is found there, which fits “Lives”. The book means only the coast, which is no fault under the rule.",
+   "rests_on": [
+    "range2"
+   ]
+  },
+  {
+   "bird": "Puffinus puffinus",
+   "fact": "map-4",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Iceland” (a country of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “plentiful in the south-west of Iceland”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "778d39c2c542d8f4cd0387e4ff7c2753c720499dc23737ecaf652963c23fbc7f",
+   "note": "The 1899 book says \"it is also plentiful in the south-west of Iceland\", so the bird is found there, which fits \"Lives\". The book means only the south-west, which the rule allows.",
+   "rests_on": [
+    "range2"
+   ]
+  },
+  {
+   "bird": "Puffinus puffinus",
+   "fact": "map-5",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Ireland” is filled and listed under “Breeds”, for these words of Wikipedia’s: “Ireland”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "cac3253cc0e7a9f2330a75f20398c3154f2b780e56a18766f527c5e0dfa76200",
+   "note": "\"Its nesting colonies […] ... Ireland\" names Ireland as a breeding place, with no hedge.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s3"
+   ]
+  },
+  {
+   "bird": "Puffinus puffinus",
+   "fact": "map-6",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the areas “France (main part)”, “Isle of Man”, “Guernsey”, “Jersey”, “Azores”, “Canary Islands” and “Madeira” are filled and listed under “Breeds”, for these words of Wikipedia’s: “France, the Isle of Man, the Channel Islands, the Azores, Canary Islands, and Madeira”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "63f0bb558c421545c20a82c43f9f68e96611e2e955317c2852b9c8ca26bf6926",
+   "note": "The sentence names France, the Isle […] as places of nesting colonies. \"Channel Islands\" covers Guernsey and Jersey, so by the ruling it fills both.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s3"
+   ]
+  },
+  {
+   "bird": "Puffinus puffinus",
+   "fact": "map-7",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the areas “Scotland” and “Northern Ireland” are filled and listed under “Breeds”, for these words of Wikipedia’s: “Scotland, and Northern Ireland”. The page fills it by this clause of its rule: the sentence names a part of the land; a part fills the land whole, as a book’s part does.",
+   "key_sha256": "bc267247864906351c3ac1e47462c3674492e6d28b982197cd9fab0c39c4be43",
+   "note": "\"The most important colonies ... are on islands […]\": these islands are parts of Scotland and Northern Ireland and hold breeding colonies, so \"Breeds\" fits.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s4"
+   ]
+  },
+  {
+   "bird": "Puffinus puffinus",
+   "fact": "map-8",
+   "kind": "map",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "On the map the areas “Brazil” and “Argentina” are filled and listed under “Winters”, for these words of Wikipedia’s: “Brazil and Argentina”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "aad768e14c18a05e9a264e8fea34db85c875910a952e2e675900622bac22b0db",
+   "note": "\"wintering mainly off […]\" puts the birds at sea off these lands, not in them. It is unclear that this carries a fill of the land itself.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p3/s1"
+   ]
+  },
+  {
+   "bird": "Puffinus puffinus",
+   "fact": "map-9",
+   "kind": "map",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "On the map the area “South Africa” is filled and listed under “Winters”, for these words of Wikipedia’s: “southwest South Africa”. The page fills it by this clause of its rule: the sentence names a part of the land; a part fills the land whole, as a book’s part does.",
+   "key_sha256": "371208b228bfa41d74e29bb67ac0a285d44129b2e18e84232f26a0244b662fd5",
+   "note": "\"with smaller numbers […]\" puts the birds offshore, and only some of them. It is unclear that this carries a fill of the land.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p3/s1"
+   ]
+  },
+  {
+   "bird": "Puffinus puffinus",
+   "fact": "status-read-1",
+   "kind": "status",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wikidata gives this bird the Red List status “least concern” (from the Red List’s edition of 2021). The sentence of Wikipedia’s given as the ground states no other Red List status of the bird, and no newer year for its Red List status: the page need not show it beside Wikidata’s.",
+   "key_sha256": "048420de7d502bd61accbc435b1a4c3dc42bd5e97a0f7d180a8e3e698d946789",
+   "note": "The sentence states only \"least concern\" and gives no year, so it states no other Red List status and no newer year.",
+   "rests_on": [
+    "wp:Status/p1/s3"
+   ]
+  },
+  {
+   "bird": "Puffinus puffinus",
+   "fact": "label-1",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "The long way south",
+   "key_sha256": "0e4bbcc6f433dcf72e8ca0df8192f6064da6ba9ba02f6860385549c91850342f",
+   "note": "The part speaks of migration to the South Atlantic, with \"The journey south […]\", so the title fits what stands under it.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s3",
+    "wp:Distribution_and_habitat/p3/s1",
+    "wp:Distribution_and_habitat/p3/s4",
+    "wp:Distribution_and_habitat/p3/s4",
+    "wp:Distribution_and_habitat/p3/s6",
+    "wp:Distribution_and_habitat/p3/s2",
+    "wp:Distribution_and_habitat/p3/s3"
+   ]
+  },
+  {
+   "bird": "Puffinus puffinus",
+   "fact": "label-2",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its length",
+   "key_sha256": "211764e922cd217e570d564947e872d8e71ab5f2f352ba545d54f619c2ee1bb8",
+   "note": "\"The Manx shearwater […]\" is the bird's length, and the row's name says no more than that.",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Puffinus puffinus",
+   "fact": "label-3",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its total length in an 1899 book",
+   "key_sha256": "4158cf588f5f02d2b4c87f67c87283ac3ec1c64928127eae4700bf2f71eb65bd",
+   "note": "The 1899 book says \"Total length 15 in.\", which is 38.1 cm, and the grounds show the book's year as 1899.",
+   "rests_on": [
+    "number1"
+   ]
+  },
+  {
+   "bird": "Puffinus puffinus",
+   "fact": "label-4",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its wings, spread",
+   "key_sha256": "2bb0249ea78e515a6c9f76be136ab9605180da86765f48229c2367fd9c274fe7",
+   "note": "The row stands over 76–89 cm, which the sentence gives as the wingspan (\"a 76–89 […] \"Its wings, spread\" names just that.",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Puffinus puffinus",
+   "fact": "label-5",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "The wing in an 1899 book",
+   "key_sha256": "fa3176e407800327baa158c6bf8668069b12b7ea2c28f3762edcb5c66da745ad",
+   "note": "The ground is Saunders, An Illustrated Manual of British Birds, 1899: \"wing 9·5 in.\" This is a wing figure from an 1899 book, and 9.5 in is 24.1 cm.",
+   "rests_on": [
+    "number2"
+   ]
+  },
+  {
+   "bird": "Puffinus puffinus",
+   "fact": "label-6",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Size and look",
+   "key_sha256": "887125a0851d202db8313b6f7b24abe64adceeb673fd5a8f2a48ffef71232ecd",
+   "note": "What stands under the title is length, wingspan, weight, the 1899 book's length and wing, plumage and shape in flight, and the manner of flight. All of these are size or look, and the title claims nothing beyond them.",
+   "rests_on": [
+    "wp:Description/p1/s1",
+    "wp:Description/p1/s1",
+    "wp:Description/p1/s1",
+    "number1",
+    "number2",
+    "wp:Description/p1/s3",
+    "wp:Description/p1/s2",
+    "habits1"
+   ]
+  },
+  {
+   "bird": "Puffinus puffinus",
+   "fact": "label-7",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1899 book’s measurements:",
+   "key_sha256": "e3b7c2a1c686c398707f97d4351bb38480a294dbfe243975f9a0082b1f34e6f6",
+   "note": "It introduces \"measurements 2·4 by 1·65 in.\" of the egg, from Saunders' 1899 manual, under the egg figure. The source's own word is \"measurements\".",
+   "rests_on": [
+    "nest2"
+   ]
+  },
+  {
+   "bird": "Puffinus puffinus",
+   "fact": "label-8",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the game card, the nest is:",
+   "key_sha256": "248b79cfcb03da0417a0a9ea502bf026f058f41350eb4da703d7f8016e7621a5",
+   "note": "The game card prints \"nest: wild\", and the label introduces exactly that.",
+   "rests_on": [
+    "card:nest"
+   ]
+  },
+  {
+   "bird": "Puffinus puffinus",
+   "fact": "label-9",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Behaviour and voice",
+   "key_sha256": "42246bc8498e6753fc0c434dd0c3cdb4365af01dcc75deea4099a686728e0024",
+   "note": "What stands under it is calls at sea and at the colonies, the 1899 note, rafting off Skomer, homing to the burrow and voice recognition. All of these are behaviour or voice, and the title claims no more.",
+   "rests_on": [
+    "wp:Voice/p1/s1",
+    "wp:Behaviour/p2/s2",
+    "voice2",
+    "wp:Rafting/p1/s1",
+    "wp:Distribution_and_habitat/p4/s1",
+    "wp:Voice/p3/s1",
+    "wp:Voice/p3/s2"
+   ]
+  },
+  {
+   "bird": "Puffinus puffinus",
+   "fact": "hab3",
+   "kind": "say",
+   "round": "602",
+   "verdict": "true",
+   "line": "On land it moves badly, and so large gulls can attack it, great black-backed gulls among them, and the great skua too. Peregrine falcons and golden eagles are also on record as killing grown birds.",
+   "key_sha256": "a6056fbdeea8c3c2cf9d67df718c9fcc9909367a6740c9d1261a512434df62d9",
+   "note": "The grounds say \"Because of their […]\" and \"peregrine falcon and […].\" The line says no more than this.",
+   "rests_on": [
+    "wp:Predators_and_parasites/p1/s1",
+    "wp:Predators_and_parasites/p1/s2"
+   ]
+  },
+  {
+   "bird": "Puffinus puffinus",
+   "fact": "nest2b",
+   "kind": "say",
+   "round": "602",
+   "verdict": "true",
+   "line": "A male comes back to the colony where he hatched. Up to half of the females may move to another.",
+   "key_sha256": "ded0fcbb390657b365c4d1878f246467036c24a1485029985d4626d990115d3a",
+   "note": "The line follows \"Males return to […]\" and keeps both \"up to\" and \"may\".",
+   "rests_on": [
+    "wp:Breeding/p1/s2"
+   ]
+  },
+  {
+   "bird": "Puffinus puffinus",
+   "fact": "which",
+   "kind": "say",
+   "round": "602",
+   "verdict": "true",
+   "line": "Wales, Iceland and the main part of Norway are filled whole, though the book speaks of the coast of Wales, the south-west of Iceland and the coast of Norway. Lundy, the Scilly group, the Orkneys and Shetlands, the east side of Great Britain, the North Sea and South Greenland, which the book names too, are not drawn. The Azores, Madeira and the Canaries, from which the book only records the bird, are filled for a sentence of Wikipedia’s.",
+   "key_sha256": "9eb0aa744a6a1c846668369a679b978d9765fd5d6ffff8b4c018bf84271b0a87",
+   "note": "The map fills Wales, Iceland and Norway (main part) whole, against the book's \"coast of Wales\", \"south-west of Iceland\" and \"coast of Norway\". It lists Lundy, Scilly, the Orkneys and Shetlands, the east side of Great Britain, the North Sea and South Greenland as not drawn. It fills the Azores, Madeira and the Canaries under Wikipedia's words, where the book has only \"recorded from\".",
+   "rests_on": [
+    "nest1",
+    "food1",
+    "range2"
+   ]
+  },
+  {
+   "bird": "Puffinus puffinus",
+   "fact": "note-6",
+   "kind": "note",
+   "round": "602",
+   "verdict": "true",
+   "line": "Filled from a book of 1899 and, where the legend says “Wikipedia”, from the article. The United Kingdom is filled in its parts only (Scotland, Wales and Northern Ireland, off which the chief colonies lie); England is left plain. France and Norway are drawn as their main parts, the Channel Islands as Guernsey and Jersey. Iceland and Norway are marked “Lives”: the book does not say that the bird nests there, though the first line below has colonies in Iceland. Brazil, Argentina and South Africa are left plain: the birds winter off these lands, not in them. Not filled: the young, small colonies of North America’s northeast, between Massachusetts and Newfoundland and Labrador, and South Greenland, where the book says the bird has occurred. The small islands and places this page names (Skomer, Skokholm, Rùm, Bardsey, Copeland, the Calf of Man, Lundy, the Scilly group, the Orkneys and Shetlands, Trollaval, Trøllanes and Trøllhøvdi) have no area of their own on the map.",
+   "key_sha256": "775e9a9152cdfb8ed1e80ce1ae5b1b2ed8cfafc9254813e26aa1a6edf2b9fc3e",
+   "note": "The map's rule shows Scotland, Wales and Northern Ireland filled and England not, France and Norway as main parts, the Channel Islands as Guernsey and Jersey, and Iceland and Norway under \"Lives\" (the book says \"met with\" and \"plentiful\", not nesting), while Wikipedia's sentence has nesting colonies in Iceland. The wintering is \"off Brazil and Argentina … off southwest South Africa\", and North America and South Greenland are not among the filled areas. That the small islands have no area of their own fits the map's list, though the grounds do not give the full set.",
+   "rests_on": [
+    "nest1",
+    "range2",
+    "range2",
+    "range2",
+    "wp:Distribution_and_habitat/p1/s3",
+    "wp:Distribution_and_habitat/p1/s3",
+    "wp:Distribution_and_habitat/p1/s4",
+    "nest1",
+    "food1",
+    "range2",
+    "wp:Distribution_and_habitat/p3/s6",
+    "wp:Rafting/p1/s1",
+    "wp:Distribution_and_habitat/p1/s3",
+    "wp:Distribution_and_habitat/p1/s4",
+    "wp:Distribution_and_habitat/p1/s5",
+    "wp:Distribution_and_habitat/p3/s1",
+    "wp:Distribution_and_habitat/p1/s8",
+    "wp:Predators_and_parasites/p2/s1",
+    "wp:Status/p2/s6",
+    "wp:Behaviour/p1/s2",
+    "wp:In_culture/p2/s2",
+    "wp:Taxonomy/p3/s4",
+    "voice1",
+    "food1",
+    "nest1",
+    "H:s"
+   ]
+  },
+  {
+   "bird": "Puffinus puffinus",
+   "fact": "note-6",
+   "kind": "note",
+   "round": "604",
+   "verdict": "true",
+   "line": "Filled from a book of 1899 and, where the legend says “Wikipedia”, from the article. The United Kingdom is filled in its parts only (Scotland, Wales and Northern Ireland, off which the chief colonies lie); England is left plain. France and Norway are drawn as their main parts, the Channel Islands as Guernsey and Jersey. Iceland and Norway are marked “Lives”: the book does not say that the bird nests there, though the first line below has colonies in Iceland. Brazil, Argentina and South Africa are left plain: the birds winter off these lands, not in them. Not filled: the young, small colonies of North America’s northeast, between Massachusetts and Newfoundland and Labrador, and South Greenland, where the book says the bird has occurred. The book’s east side of Great Britain and its North Sea are not drawn as places of their own. The small islands and places this page names (Skomer, Skokholm, Rùm, Bardsey, Copeland, the Calf of Man, Lundy, the Scilly group, the Orkneys and Shetlands, Trollaval, Trøllanes and Trøllhøvdi) have no area of their own on the map.",
+   "key_sha256": "39d1f27fd5b48e907a99bb38306ea81cddef17894dcbdef18d76fb1925ec1f73",
+   "note": "The map's own listing matches each claim: Wales, Scotland and […] are marked Breeds and England is not filled; France and Norway are main parts; the Channel Islands are Guernsey and Jersey; Norway and Iceland are marked Lives. The other claims follow from the grounds: the book says only “met with” for Norway and “plentiful in the south-west” for Iceland; the birds winter “off Brazil and Argentina” and “off southwest South Africa”; the North American colonies, South Greenland, the North Sea and the east side of Great Britain appear only under “not drawn”.",
+   "rests_on": [
+    "nest1",
+    "range2",
+    "range2",
+    "range2",
+    "wp:Distribution_and_habitat/p1/s3",
+    "wp:Distribution_and_habitat/p1/s3",
+    "wp:Distribution_and_habitat/p1/s4",
+    "nest1",
+    "food1",
+    "food1",
+    "range2",
+    "range2",
+    "wp:Distribution_and_habitat/p3/s6",
+    "wp:Rafting/p1/s1",
+    "wp:Distribution_and_habitat/p1/s3",
+    "wp:Distribution_and_habitat/p1/s4",
+    "wp:Distribution_and_habitat/p1/s5",
+    "wp:Distribution_and_habitat/p3/s1",
+    "wp:Distribution_and_habitat/p1/s8",
+    "wp:Predators_and_parasites/p2/s1",
+    "wp:Status/p2/s6",
+    "wp:Behaviour/p1/s2",
+    "wp:In_culture/p2/s2",
+    "wp:Taxonomy/p3/s4",
+    "voice1",
+    "food1",
+    "nest1",
+    "H:s"
+   ]
+  },
+  {
+   "bird": "Puffinus puffinus",
+   "fact": "lead1",
+   "kind": "say",
+   "round": "801",
+   "verdict": "true",
+   "line": "This seabird nests in the north Atlantic and spends the winter in the South Atlantic.",
+   "key_sha256": "e3019b449bad8c93dfbe18d66f1d68bc9cb965969578c5c256107472eb95a412",
+   "note": "The grounds say \"nesting colonies are […]\" and that the birds \"migrate […]\". Dropping \"mainly\" loses no hedge, because the line names only the South Atlantic, and southwest South Africa also borders the South Atlantic.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s3",
+    "wp:Distribution_and_habitat/p3/s1"
+   ]
+  },
+  {
+   "bird": "Puffinus puffinus",
+   "fact": "label-1",
+   "kind": "label",
+   "round": "801",
+   "verdict": "true",
+   "line": "The long way south",
+   "key_sha256": "9af9be6e5f1ecd6ff3988ff2a4bb9c4347e4b5ae01844340ea28a264b3f029af",
+   "note": "The title is carried by \"migrate to the […]\" and \"The journey south […]\". It claims only a long southward journey, which the grounds under it state.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s3",
+    "wp:Distribution_and_habitat/p3/s1",
+    "wp:Distribution_and_habitat/p3/s4",
+    "wp:Distribution_and_habitat/p3/s4",
+    "wp:Distribution_and_habitat/p3/s6",
+    "wp:Distribution_and_habitat/p3/s2",
+    "wp:Distribution_and_habitat/p3/s3"
+   ]
+  }
+ ]
+}

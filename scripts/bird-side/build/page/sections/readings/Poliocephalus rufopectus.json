@@ -1,0 +1,963 @@
+{
+ "about": "A second reader’s verdict on every line, note, title and name of a page in sections. Each reading is held to the very words read: “key_sha256” is the SHA-256 of the line, then “ ⟵ ”, then the words it rests on joined by “ ¦ ” (sections.reading_key); the generator makes those words anew from the pinned sources and looks the hash up. “rests_on” names where those words stand. The grounds themselves are not kept (they may be sentences of Wikipedia’s); a reader’s note is kept with any row of five words or more of such a sentence cut short. Written by tools/sections_readings.py.",
+ "readings": [
+  {
+   "bird": "Poliocephalus rufopectus",
+   "fact": "lead1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In daylight this grebe is always to be found in the water, where it swims on the surface and often dives for food.",
+   "key_sha256": "35372269594a18d34f12c7eeaef4438e48249f50de5fff88d633a85048dde511",
+   "note": "Matches \"During the day […]\". The lead sentence calls it a member of […].",
+   "rests_on": [
+    "wp:Behaviour/p1/s2",
+    "wp:lead/p1/s1"
+   ]
+  },
+  {
+   "bird": "Poliocephalus rufopectus",
+   "fact": "lead2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It usually flies only at night. If it is in danger by day, or is disturbed, it does not fly off: it swims away or dives.",
+   "key_sha256": "5aee64499febd6dd6aaff357774ddf72d1442dac3838b7dede7044b3bd937d0f",
+   "note": "Matches \"usually fly only […]\" and \"in danger or […]\". The hedge \"usually\" is kept.",
+   "rests_on": [
+    "wp:Behaviour/p1/s1",
+    "wp:Behaviour/p1/s3"
+   ]
+  },
+  {
+   "bird": "Poliocephalus rufopectus",
+   "fact": "lead3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The writer of an 1873 book timed its hunting dives with a stop-watch. The bird usually stayed under for about 20 seconds, then came up to the surface for 7 seconds, and did so again and again, very regularly.",
+   "key_sha256": "c8a3d76dbdef8dec16095ce72fba01f6c3f36a3906a18e237ad762452bbb8ddb",
+   "note": "Buller's 1873 book says \"usually remains under about 20 seconds, and then rises to the surface for an interval of 7 seconds, repeating these actions with the utmost regularity\", timed \"with my stop-watch\". The hedges \"usually\" and \"about\" are kept.",
+   "rests_on": [
+    "food1"
+   ]
+  },
+  {
+   "bird": "Poliocephalus rufopectus",
+   "fact": "lead3b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The same book says it flies with difficulty and only for a short way, skimming the surface with very laboured flapping of its little wings.",
+   "key_sha256": "3a4c904c5f56f421f844b48b9f7d8cf0f0ae3a841ec4b3ec7468dc6cd0a866d9",
+   "note": "Same 1873 book: \"flies with difficulty, and only for a short distance, skimming the surface with a very laboured flapping of its little wings\".",
+   "rests_on": [
+    "habits2"
+   ]
+  },
+  {
+   "bird": "Poliocephalus rufopectus",
+   "fact": "len",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "It grows to […]",
+   "key_sha256": "1348779ff20773701170e12a732f8570d722c5f2f2a3d76f6c2c51e5845e3752",
+   "note": "The source says \"It grows to […]\". The number, unit and hedge all match.",
+   "rests_on": [
+    "wp:Description/p1/s2"
+   ]
+  },
+  {
+   "bird": "Poliocephalus rufopectus",
+   "fact": "weight",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "How heavy: about 250 g",
+   "key_sha256": "37c0e5f386a60b2f6a03ee65a6115facf88a5d76826f0c2b374bfc14277e40f7",
+   "note": "The source says \"weighs about 250 g\". The number, unit and hedge all match.",
+   "rests_on": [
+    "wp:Description/p1/s2"
+   ]
+  },
+  {
+   "bird": "Poliocephalus rufopectus",
+   "fact": "look1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its feathers are dark brown. The small head is black with fine silver feathers; the bill is black and pointed, and the yellow eyes are a mark of this bird.",
+   "key_sha256": "fc59849895faf63f1e5501c19deb7e272e5db8383919d3fb63694f16802ce9fd",
+   "note": "Matches \"dark brown plumage […]\".",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Poliocephalus rufopectus",
+   "fact": "look1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Birds that are not breeding are paler. The female tends to be a little smaller and lighter than the male, with a slightly shorter bill.",
+   "key_sha256": "635ae2deb88d0af4a9164fea1086f316b057643a88066b289e31e3330f03e9df",
+   "note": "Matches \"Non-breeding individuals […]\". The hedge \"tend to\" is kept.",
+   "rests_on": [
+    "wp:Description/p1/s3"
+   ]
+  },
+  {
+   "bird": "Poliocephalus rufopectus",
+   "fact": "look2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A chick wears uneven stripes on its head and neck, and has a black bill, until it grows its adult feathers.",
+   "key_sha256": "fae6204225373a8d22c453781121735bd41196f4eee59d085c449875c0f5753d",
+   "note": "Matches \"Until the adult […]\".",
+   "rests_on": [
+    "wp:Breeding/p1/s6"
+   ]
+  },
+  {
+   "bird": "Poliocephalus rufopectus",
+   "fact": "hab1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It lives mainly on shallow freshwater lakes and on ponds, and in inlets that are sheltered.",
+   "key_sha256": "743459dafa8dbfa8c0deface726c66fee0585b24e0b1e24593a63180fe431daf",
+   "note": "Matches \"inhabits mainly shallow […]\". The hedge \"mainly\" is kept.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s1"
+   ]
+  },
+  {
+   "bird": "Poliocephalus rufopectus",
+   "fact": "hab2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "An 1873 book knew it on freshwater lakes and lagoons, where it hunted among the water plants at the bottom.",
+   "key_sha256": "220df1df8eaf064d14986d8c84bf1c1f35df47a83831eaa9f40ba4cd7315450a",
+   "note": "The 1873 book does place it in 'all the freshwater lakes and lagoons'. But the hunting 'among the aquatic plants at the bottom' is said only 'of the lagoon', and the line's 'where' stretches it to lakes too.",
+   "rests_on": [
+    "habitat1",
+    "food1"
+   ]
+  },
+  {
+   "bird": "Poliocephalus rufopectus",
+   "fact": "food1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It eats mostly water insects and their young, the larvae, along with small molluscs such as snails of fresh water.",
+   "key_sha256": "9ab428637f431d5ae1ca4ddd019cdc612d166ce67f15d371c473e44ff7d30b8c",
+   "note": "Matches 'mostly of aquatic […]', and keeps the hedge 'mostly'.",
+   "rests_on": [
+    "wp:Diet/p1/s1"
+   ]
+  },
+  {
+   "bird": "Poliocephalus rufopectus",
+   "fact": "food2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Sometimes it eats larger prey as well, for example fish and crayfish from fresh water.",
+   "key_sha256": "7553df81ddbf7c6ccebab5aa7758775b6606733a8acb905b2e69563aee1b7c51",
+   "note": "Matches 'Bigger prey such […]', and keeps 'sometimes'.",
+   "rests_on": [
+    "wp:Diet/p1/s2"
+   ]
+  },
+  {
+   "bird": "Poliocephalus rufopectus",
+   "fact": "food2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its short, pointed bill suits a diet that is mainly animals without a backbone.",
+   "key_sha256": "b933b36880df44450349ec2d17d15571267f070e6597f591f4fa65c5a26416f6",
+   "note": "'bill, being short […]': 'animals without a backbone' is a plain gloss of invertebrate, and 'mainly' is kept.",
+   "rests_on": [
+    "wp:Diet/p1/s3"
+   ]
+  },
+  {
+   "bird": "Poliocephalus rufopectus",
+   "fact": "food3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It gets its prey by diving and feeding under water, or it picks it off the top of the water.",
+   "key_sha256": "e0e1b9f92374a19a800baa32e774f0c96801530bd4e827efb6f54f1af0248f1f",
+   "note": "Matches 'catch their prey […]'.",
+   "rests_on": [
+    "wp:Diet/p1/s4"
+   ]
+  },
+  {
+   "bird": "Poliocephalus rufopectus",
+   "fact": "food3b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1873 book names small mollusca as its food, hunted among the water plants at the bottom of the lagoon.",
+   "key_sha256": "c1b2a6e2d4bac090b6b71054ec94524194f0b37ddbb2b0fb2912a8780aca6b67",
+   "note": "The 1873 book says 'its food, which consists of small mollusca, among the aquatic plants at the bottom of the lagoon'.",
+   "rests_on": [
+    "food1"
+   ]
+  },
+  {
+   "bird": "Poliocephalus rufopectus",
+   "fact": "clutch",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Eggs in a clutch, on average: 2 […]",
+   "key_sha256": "32e47668055b277bcb2fb096ded2b221dd6a29445e353af67629d5d3894dd005",
+   "note": "'On average 2 […]': the number, the span and the hedge all match.",
+   "rests_on": [
+    "wp:Breeding/p1/s2"
+   ]
+  },
+  {
+   "bird": "Poliocephalus rufopectus",
+   "fact": "incub",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Days on the eggs, on average: 22–23 days",
+   "key_sha256": "25db89862214fd67f1176391e5d5f873aebeda2f3ff795086aad4de71d2618d2",
+   "note": "'On average 2 […]': 'on average' reads as covering the whole clause, so the hedge applies to the incubation span too.",
+   "rests_on": [
+    "wp:Breeding/p1/s2"
+   ]
+  },
+  {
+   "bird": "Poliocephalus rufopectus",
+   "fact": "fed",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Parents feed the young: up to 70 days",
+   "key_sha256": "31ed5c710f9adb0025d633706a4c18be8a11b9669a0a3e2a189039d0a69b3991",
+   "note": "'feeding their young […]': the 'up to' and the figure match.",
+   "rests_on": [
+    "wp:Breeding/p1/s5"
+   ]
+  },
+  {
+   "bird": "Poliocephalus rufopectus",
+   "fact": "nest1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "For the nest the birds mostly use the plants around it, some of them floating plant matter.",
+   "key_sha256": "b9e9d234a7eee48f481b6f9b7ed927808c44f0ab26c700a9e4fd2eb810b2620e",
+   "note": "'mostly made out […]': 'mostly' is kept, and 'some of them floating' fairly renders 'including'.",
+   "rests_on": [
+    "wp:Breeding/p1/s3"
+   ]
+  },
+  {
+   "bird": "Poliocephalus rufopectus",
+   "fact": "nest1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The birds breed between June and March.",
+   "key_sha256": "c7db001a50f63068c2f823ebe8c2a295ba49ad549cda605e7ae0c52e5467b0a1",
+   "note": "Grounds: \"The breeding season […].\" The line says the same.",
+   "rests_on": [
+    "wp:Breeding/p1/s1"
+   ]
+  },
+  {
+   "bird": "Poliocephalus rufopectus",
+   "fact": "eggs1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1873 book describes the eggs: a perfect ellipse in shape, greenish white when first laid, with a grainy surface that often has round, warty lumps.",
+   "key_sha256": "4a65de04663257f50331317c4b21171a39274ec1eff8c8dee9fda5c37fb09e95",
+   "note": "Buller 1873 p. 352: \"perfect elliptical form, and greenish white when first laid, with a granulate surface, and often presenting round warty excrescences\". The line keeps the \"often\" and names the right book and year.",
+   "rests_on": [
+    "nest2"
+   ]
+  },
+  {
+   "bird": "Poliocephalus rufopectus",
+   "fact": "eggs1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book adds that the eggs vary slightly in size, and that an average one measures 1·7 inch in length by 1 in breadth.",
+   "key_sha256": "57d7923b9cd85fd78a78732acd74a2a024619031ad3f05ab8706618469137622",
+   "note": "Buller 1873 p. 352: \"Examples vary slightly as to size; but an average specimen measures 1·7 inch in length by 1 in breadth.\" The figures, units and hedge match.",
+   "rests_on": [
+    "nest2",
+    "size7"
+   ]
+  },
+  {
+   "bird": "Poliocephalus rufopectus",
+   "fact": "beh1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "They flock together in autumn and winter. At breeding time one mostly sees them in pairs: one male with one female.",
+   "key_sha256": "5d0ffea957b5700a52f5735881e0ad9111185f3dda419bff3a50f29d542fcc5d",
+   "note": "Grounds: \"During autumn and […].\" The \"mostly\" is kept, and \"one male with one female\" is a plain rendering of \"monogamous pairs\".",
+   "rests_on": [
+    "wp:Behaviour/p1/s4"
+   ]
+  },
+  {
+   "bird": "Poliocephalus rufopectus",
+   "fact": "beh2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "They guard their territory and act aggressively towards intruders.",
+   "key_sha256": "a1f461ce913e04a136cfbbaa6b5bcf7b02cc8b97f93b3d9cecd0b1410d665911",
+   "note": "Grounds: \"They show aggressive […].\" \"Guard their territory\" is a plain wording of territorial behaviour.",
+   "rests_on": [
+    "wp:Behaviour/p1/s5"
+   ]
+  },
+  {
+   "bird": "Poliocephalus rufopectus",
+   "fact": "voice1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Otherwise silent, the bird gives short calls when it is in danger, and all through the breeding season.",
+   "key_sha256": "1b538875daaa88befe626e9e475210bbd0d9f6de0b9647797933365b7db1f4c0",
+   "note": "Grounds: \"the otherwise silent […].\" The line matches.",
+   "rests_on": [
+    "wp:Behaviour/p1/s5"
+   ]
+  },
+  {
+   "bird": "Poliocephalus rufopectus",
+   "fact": "beh3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1873 book says its body and its feet are admirably fitted for its feats under water. It writes of the neck stretched forward and moved from side to side, the wings partly open, and the feet used to drive the bird along.",
+   "key_sha256": "0d881543c31653d1b700478e7cead766015645028fa628df86fec61946cdb107",
+   "note": "Buller 1873 p. 351: \"form of its body and the laminated structure of its feet are admirably adapted to its subaqueous performances … neck stretched forward and moved from side to side, and the wings partially open, the feet being used as a means of progression.\" The line paraphrases this faithfully.",
+   "rests_on": [
+    "size5"
+   ]
+  },
+  {
+   "bird": "Poliocephalus rufopectus",
+   "fact": "which",
+   "kind": "say",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "The North Island is filled whole, though the book speaks only of its southern portions. The South Island, which the book names too, is left plain for a sentence of Wikipedia’s. “About this map” lists the places the book names that are not drawn.",
+   "key_sha256": "9cc03b391acb289193b09f9a19f0648310ea432b6250dd1276d6362693aacf1a",
+   "note": "The map's words list South Island both under \"Lives\" (the book's words) and under \"Not here\" (Wikipedia's words), so it is unclear that South Island is \"left plain\". The North Island being filled whole for \"the southern portions\" is allowed by the rule. The \"Named in the book, not drawn\" list also holds items that are not places, such as \"The form inhabiting New Zealand\".",
+   "rests_on": [
+    "habitat1",
+    "habitat2"
+   ]
+  },
+  {
+   "bird": "Poliocephalus rufopectus",
+   "fact": "rng1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It lives in New Zealand and nowhere else.",
+   "key_sha256": "27edf035da17da24de42a50c593867238bd20197bc49c617974ed2b055eb2359",
+   "note": "Wikidata: \"endemic to: New Zealand\". The article: \"endemic to New Zealand\".",
+   "rests_on": [
+    "wd:P183",
+    "wp:lead/p1/s1"
+   ]
+  },
+  {
+   "bird": "Poliocephalus rufopectus",
+   "fact": "rng2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Nowadays the North Island is where it is mainly found. It is well spread there on coastal lakes along stretches of the west coast, and it lives on ponds too, at Gisborne and Hawke’s Bay among other places.",
+   "key_sha256": "a5e7329a2af1cc535afeac405354ea12e9939f8f7a2f85c2a0f13ddcb42f971f",
+   "note": "Grounds: \"Currently it is […].\" The hedge \"mainly\" is kept, and \"among other places\" covers the omitted names.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s2"
+   ]
+  },
+  {
+   "bird": "Poliocephalus rufopectus",
+   "fact": "rng3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It was once found in the South Island too, on lowland lakes. But in the 1800s it declined fast, for reasons nobody knows; the last record of regular breeding in the South Island is from 1941.",
+   "key_sha256": "02b0cdfa4482b4a9cd66456967ec100f5ff2d4965b64d39035155023725359da",
+   "note": "Matches 'also present in […].'",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s3"
+   ]
+  },
+  {
+   "bird": "Poliocephalus rufopectus",
+   "fact": "rng3b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Near Tākaka, a pair bred in 2012: the first to do so in recent history.",
+   "key_sha256": "5cb0f77c2934c174b5b2d8661d091ff966af9283d4638f546ca61770292cf4ba",
+   "note": "Matches 'In 2012 a […].'",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s4"
+   ]
+  },
+  {
+   "bird": "Poliocephalus rufopectus",
+   "fact": "rng4",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1873 book found it very abundant on all the freshwater lakes and lagoons of the South Island, and equally so in the southern parts of the North Island.",
+   "key_sha256": "5fbaf66dd8808ac833f68ab572be78c981d861e932a41957d41cd43e94970eb2",
+   "note": "Buller 1873, p. 351: 'very abundant in all the freshwater lakes and lagoons of the South Island, and equally so in the southern portions of the North Island.' The source kind and year are right.",
+   "rests_on": [
+    "habitat1"
+   ]
+  },
+  {
+   "bird": "Poliocephalus rufopectus",
+   "fact": "rng4b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In the far north, the book says, it was rarely or never met with. The writer knew of a single case in the district north of Auckland: a pair shot on a lake there as far back as 1852.",
+   "key_sha256": "e2e1282a15bfde1db29fb5c5f90825743f8238549d9f02fbe842ba58018977d2",
+   "note": "Buller: 'rarely or never met with in the far north; indeed the only instance … in the district north of Auckland is that of a pair shot … in the Hurupaki lake … as far back as 1852.'",
+   "rests_on": [
+    "habitat2"
+   ]
+  },
+  {
+   "bird": "Poliocephalus rufopectus",
+   "fact": "status-wp",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The IUCN classed the bird as Endangered in 1994. In 2016 it was moved to Near Threatened, and in 2022 to least concern.",
+   "key_sha256": "2059b08f8dbc28f9821490496cc60b6773d509b63ef9d15ba73ef4ca65d19e15",
+   "note": "Matches 'In 1994, the […] … as Endangered … reclassified as Near […].'",
+   "rests_on": [
+    "wp:Conservation/p1/s2"
+   ]
+  },
+  {
+   "bird": "Poliocephalus rufopectus",
+   "fact": "pop",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Birds, after a recent rise: about 1,900–2,000 birds",
+   "key_sha256": "da5c4f52cb4f8f6b87fa158385ab5a6339604261a02273b077c63ce4241de727",
+   "note": "'its population has […]'. The hedge 'about' keeps 'around', and the span and unit match.",
+   "rests_on": [
+    "wp:Conservation/p1/s2"
+   ]
+  },
+  {
+   "bird": "Poliocephalus rufopectus",
+   "fact": "con1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its numbers went up because of conservation work, some of which was looking after its habitat.",
+   "key_sha256": "87e9d0e7322f072e2b04dfaa335d512a79287e2036309748dbb8af9bd3464557",
+   "note": "'due to conservation […]'. 'Some of which' fairly renders 'including'.",
+   "rests_on": [
+    "wp:Conservation/p1/s2"
+   ]
+  },
+  {
+   "bird": "Poliocephalus rufopectus",
+   "fact": "con1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "There are still rather few of these birds, but their number is thought to have stopped falling.",
+   "key_sha256": "1968c2cd5aa4acddae6db4b1fdd7209b942b6a1ac5896a49aeb696a58fb4a3f0",
+   "note": "'although the population […]'. The hedge 'thought' is kept.",
+   "rests_on": [
+    "wp:Conservation/p1/s4"
+   ]
+  },
+  {
+   "bird": "Poliocephalus rufopectus",
+   "fact": "ff1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A chick cannot fly for its first few weeks, yet it can swim and dive.",
+   "key_sha256": "3e9ee0429f3868714847e87fb13afadc1d03101375efda2908fa1bd459baa044",
+   "note": "'being flightless for […]'. Leaving out 'precocial' is allowed.",
+   "rests_on": [
+    "wp:Breeding/p1/s4"
+   ]
+  },
+  {
+   "bird": "Poliocephalus rufopectus",
+   "fact": "ff2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In place of a tail it has a tuft of black, silky feathers about an inch long, says an 1873 book.",
+   "key_sha256": "968f475740f5175a40ddc1b0089aff2fd9b857b5c856cbc05c0ee6ac15ffbdde",
+   "note": "Buller 1873: '[in] place of a tail there is a tuft of black silky feathers about an inch in length'. The hedge 'about' is kept.",
+   "rests_on": [
+    "size4"
+   ]
+  },
+  {
+   "bird": "Poliocephalus rufopectus",
+   "fact": "ff3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "What people do is, on balance, good for it at present: farm dams, and ponds made to water farm animals, give it more room to live.",
+   "key_sha256": "6c936e2eeb2c0d4cba88896b036cd443d51fea8768477985e622e6d3df74262a",
+   "note": "The grounds say \"currently has a […]\", which matches \"on balance, good for it at present\". \"Farm dams and […]\" carries the rest of the line.",
+   "rests_on": [
+    "wp:Conservation/p1/s3"
+   ]
+  },
+  {
+   "bird": "Poliocephalus rufopectus",
+   "fact": "nam1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Other names for it are the New Zealand grebe and weweia, which is its Māori name.",
+   "key_sha256": "24a30fab79e6df28383f82f6baefd3dc9667b3355c529c306e4263f75923c0fd",
+   "note": "The grounds say \"also known as […]\".",
+   "rests_on": [
+    "wp:lead/p1/s1"
+   ]
+  },
+  {
+   "bird": "Poliocephalus rufopectus",
+   "fact": "nam2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It was first described in 1843 by George Robert Gray, an English ornithologist, under the name Podiceps rufopectus.",
+   "key_sha256": "caa1e0b2f8368dfb7da0a0cf229f6ee74ceec7c53c503b3ba25e4bc24c30afa9",
+   "note": "The grounds say \"originally described by […]\". Leaving out the subgenus is allowed.",
+   "rests_on": [
+    "wp:Taxonomy/p2/s1"
+   ]
+  },
+  {
+   "bird": "Poliocephalus rufopectus",
+   "fact": "nam3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its genus, Poliocephalus, holds just two species. The other one is Australia’s native hoary-headed grebe.",
+   "key_sha256": "5882b56ed02349296bff1a8f0f5a89c53aa6d4db58ca120c85ae188d11c0dcd7",
+   "note": "The grounds say \"one of two […] ... native to Australia\".",
+   "rests_on": [
+    "wp:Taxonomy/p2/s3"
+   ]
+  },
+  {
+   "bird": "Poliocephalus rufopectus",
+   "fact": "nam3b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1873 book heads its account “Podiceps rufipectus (New-Zealand Dabchick)”. It says the bird is very like Podiceps nestor of Australia, with precisely the same habits of life, though easy to tell apart as a species.",
+   "key_sha256": "b92d9ac422af61e03d361a1a3fc0e839f15ad809b65da2c4dec51ab8918f1871",
+   "note": "Buller's 1873 History heads the account \"PODICEPS RUFIPECTUS. (NEW-ZEALAND DABCHICK.)\". It says \"although readily distinguishable as a species, is very similar to Podiceps nestor of Australia; and its habits of life are precisely the same\".",
+   "rests_on": [
+    "H:s",
+    "habits1"
+   ]
+  },
+  {
+   "bird": "Poliocephalus rufopectus",
+   "fact": "note-1",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "A beetle stands for “insects”, which is Wikipedia’s word.",
+   "key_sha256": "05e2f092ee68d573c55ae671b40280ece89acbc81a7e8e2f956175271d905d62",
+   "note": "The page word is \"insects\", from \"aquatic insects and […]\". The picture is a flying beetle, judged a stand-in, so \"a beetle stands for insects\" is fair.",
+   "rests_on": [
+    "wp:Diet/p1/s1"
+   ]
+  },
+  {
+   "bird": "Poliocephalus rufopectus",
+   "fact": "note-2",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "Female and male both sit on the eggs, and both help to rear and feed the young after they hatch.",
+   "key_sha256": "a0e7167a3fffee48355813326a1a5fa59673157ff8400598702a87c1c29935d3",
+   "note": "The grounds say \"incubated 22–23 […]\" and \"Both parents assist […]\".",
+   "rests_on": [
+    "wp:Breeding/p1/s2",
+    "wp:Breeding/p1/s5"
+   ]
+  },
+  {
+   "bird": "Poliocephalus rufopectus",
+   "fact": "note-3",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “rarely or never met with in the far north”, and the map does not draw it: a direction, not a land of the map’s set, and the book says the bird is rarely or never met with there.",
+   "key_sha256": "d142d642d82e1b3f7bcb364e571ac2807aea432b8262892cac62b3e795bd002a",
+   "note": "The book says \"it is rarely or never met with in the far north\", which is a direction, so it carries no fill. The map's set of names is not among the grounds, so that part was judged only as far as the words go.",
+   "rests_on": [
+    "habitat2"
+   ]
+  },
+  {
+   "bird": "Poliocephalus rufopectus",
+   "fact": "note-4",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “the district north of Auckland”, and the map does not draw it: a district told by a direction from Auckland, and the book knew of the bird there only once; Auckland itself is named only as the point it lies north of.",
+   "key_sha256": "b3130ddb1cd7af605cb29f8c89ae4c95723a9cf75f1c8eab6a540d626a64608f",
+   "note": "The book says \"the only instance that has come to my knowledge of its occurrence in the district north of Auckland\". Auckland serves only as the point of reference, so \"only once\" and the rest of the line are carried.",
+   "rests_on": [
+    "habitat2"
+   ]
+  },
+  {
+   "bird": "Poliocephalus rufopectus",
+   "fact": "note-5",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “the Hurupaki lake (Whangarei)”, and the map does not draw it: a lake where the book tells of one pair shot in 1852, the only case it knew of in that district; no area of the map’s set has either name.",
+   "key_sha256": "dc1c5a9f2b6ea5864e415cdaa3b59bf82886856e8c8ca3fa55a6595ccd9cecbd",
+   "note": "The book says \"a pair shot by Major Mair in the Hurupaki lake (Whangarei) as far back as 1852\" and that this was the only instance in that district. The map's set of names is not given, so the line's claim that no area has either name could not be checked against it.",
+   "rests_on": [
+    "habitat2"
+   ]
+  },
+  {
+   "bird": "Poliocephalus rufopectus",
+   "fact": "note-6",
+   "kind": "note",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "The book names “The form inhabiting New Zealand”, and the map does not draw it: the book goes on to name the land’s two main islands, and the map fills those: a land whose parts are named is filled in those parts and not whole (a ruling of the map’s owner, 6 Dec 2026).",
+   "key_sha256": "2abb28dd8b41369791cd1b45fb50c484e92c00276d3f9d395858a122b8e2f4ab",
+   "note": "The book does go on to name \"the South Island\" and \"the southern portions of the North Island\". But the page's map summary lists the South Island as \"Not here\", and note-8 says it is left plain, so \"the map fills those\" is doubtful. The cited ruling on lands whose parts are named is not in these grounds.",
+   "rests_on": [
+    "habits1",
+    "habitat1"
+   ]
+  },
+  {
+   "bird": "Poliocephalus rufopectus",
+   "fact": "note-7",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “Podiceps nestor of Australia”, and the map does not draw it: Australia is named as the land of another bird, to which the book likens this one; the book does not place this bird there.",
+   "key_sha256": "b75d95ddc112ff0f75884fb31ac30deedd21cc6e0c99146a853a3da6c0b7accd",
+   "note": "The book says only that this bird \"is very similar to Podiceps nestor of Australia\". It names Australia as the land of another bird and does not place this one there.",
+   "rests_on": [
+    "habits1"
+   ]
+  },
+  {
+   "bird": "Poliocephalus rufopectus",
+   "fact": "note-8",
+   "kind": "note",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "The North Island is filled from a book of 1873, and filled whole, though the book speaks of its southern parts. The book found the bird in the South Island too; that island is left plain for a sentence of Wikipedia’s, which dates the last regular breeding there to 1941. So of New Zealand only the North Island is filled. Gisborne and Hawke’s Bay lie inside the filled island and are not marked by themselves. Auckland is named only as the point that a district lies north of, and Tākaka is no area of the map: neither is drawn by itself. Australia, home of a related grebe, is no place of this bird and is not filled.",
+   "key_sha256": "a32d7c9f8c76fa2db76b725a80a89bef8bb3f557a53f7102a659c5be319cfcd3",
+   "note": "Most of the note matches its grounds: the book's \"southern portions of the North Island\", the 1941 breeding sentence, Auckland named only as a limit, and Australia's related grebe. But the map summary lists the South Island under both \"Lives\" and \"Not here\", so \"only the North Island is filled\" is unclear. The Wikipedia sentence also does not say the bird is missing there.",
+   "rests_on": [
+    "habitat1",
+    "habitat1",
+    "wp:Distribution_and_habitat/p1/s3",
+    "wd:P183",
+    "wp:lead/p1/s1",
+    "wp:Distribution_and_habitat/p1/s2",
+    "wp:Distribution_and_habitat/p1/s3",
+    "wp:Distribution_and_habitat/p1/s4",
+    "habitat1",
+    "habitat2",
+    "wp:Taxonomy/p2/s3",
+    "H:s",
+    "habits1"
+   ]
+  },
+  {
+   "bird": "Poliocephalus rufopectus",
+   "fact": "map-1",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “South Island” (a subunit of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “very abundant in all the freshwater lakes and lagoons of the South Island”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "49c2ec2c1a7573c340499c9cd7c7e085872ee7764093287e033b561f412ae966",
+   "note": "The book says it is \"very abundant in all the freshwater lakes and lagoons of the South Island\". It names the area and says the bird is found there.",
+   "rests_on": [
+    "habitat1"
+   ]
+  },
+  {
+   "bird": "Poliocephalus rufopectus",
+   "fact": "map-2",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “North Island” (a subunit of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “the southern portions of the North Island”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "867aa458bd92057d76e8de29f7cacf6b667bd4f68bea52eb3a485d7b99a12afb",
+   "note": "The book says \"equally so in the southern portions of the North Island\". The book means only the south of the island, which is no fault under the rule.",
+   "rests_on": [
+    "habitat1"
+   ]
+  },
+  {
+   "bird": "Poliocephalus rufopectus",
+   "fact": "map-3",
+   "kind": "map",
+   "round": "601",
+   "verdict": "false",
+   "line": "On the map the area “South Island” is left unfilled and listed under “Not here” (the bird is missing there), for these words of Wikipedia’s: “South Island”.",
+   "key_sha256": "4e1adb66b7f21c407742fe6c068d9cef86f0f555aff419236aa2153eb810288e",
+   "note": "The sentence says the species \"was […]\", \"underwent a rapid decline\" and that \"the last regular […]\". It does not say the bird is missing from the South Island.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s3"
+   ]
+  },
+  {
+   "bird": "Poliocephalus rufopectus",
+   "fact": "label-1",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Always in the water by day",
+   "key_sha256": "3a9f5cf0567aca3846777e96dde506202848f2dbd89bb636857a95c268a917e7",
+   "note": "The grounds say \"During the day […]\".",
+   "rests_on": [
+    "wp:Behaviour/p1/s2",
+    "wp:lead/p1/s1",
+    "wp:Behaviour/p1/s1",
+    "wp:Behaviour/p1/s3",
+    "food1",
+    "habits2"
+   ]
+  },
+  {
+   "bird": "Poliocephalus rufopectus",
+   "fact": "label-2",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1873 book’s measures:",
+   "key_sha256": "e7d3484d1767d0327f8375fbb19035be94d16f322ed3505420ce3ff87192eb52",
+   "note": "The 1873 book gives \"Total length 12 inches; extent of wings 19\", which are measures.",
+   "rests_on": [
+    "size2"
+   ]
+  },
+  {
+   "bird": "Poliocephalus rufopectus",
+   "fact": "label-3",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Size and look",
+   "key_sha256": "d1ffef113cb57b8c4107e58e5b9d9587d62f90ce7ac562f0dad22b7d422a1610",
+   "note": "Under the title stand the length, the weight and the description of plumage, head, bill and eyes, which are size and look.",
+   "rests_on": [
+    "wp:Description/p1/s2",
+    "size2",
+    "wp:Description/p1/s2",
+    "wp:Description/p1/s1",
+    "wp:Description/p1/s3",
+    "wp:Breeding/p1/s6"
+   ]
+  },
+  {
+   "bird": "Poliocephalus rufopectus",
+   "fact": "label-4",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1873 book says:",
+   "key_sha256": "604352da4871c511d5bb3312587c212d23e6122de77ac277c82f819eea6d5dee",
+   "note": "The words that follow are a quotation of the 1873 book: \"usually two in number\".",
+   "rests_on": [
+    "nest2"
+   ]
+  },
+  {
+   "bird": "Poliocephalus rufopectus",
+   "fact": "label-5",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Sitting on the eggs",
+   "key_sha256": "751bb8e3bc2fbf840a616f4e2d4876338755f569b04055038397b5cc87c5cf82",
+   "note": "The label names the incubation row, and the sentence says the eggs are 'incubated 22–23 […]'. The label claims nothing beyond that.",
+   "rests_on": [
+    "wp:Breeding/p1/s2"
+   ]
+  },
+  {
+   "bird": "Poliocephalus rufopectus",
+   "fact": "label-6",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the game card, the nest is:",
+   "key_sha256": "248b79cfcb03da0417a0a9ea502bf026f058f41350eb4da703d7f8016e7621a5",
+   "note": "The label only introduces what the card prints, and the card says 'nest: wild'.",
+   "rests_on": [
+    "card:nest"
+   ]
+  },
+  {
+   "bird": "Poliocephalus rufopectus",
+   "fact": "label-7",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Behaviour and voice",
+   "key_sha256": "9b4be7ef454652688fb2d3a73f39f0557a89d8b5228af4128ec0515136993edd",
+   "note": "Under the title stand flocking, pairs, territorial aggression and 'short calls … when in danger', which are behaviour and voice. The 1873 Buller passage on diving with neck stretched, wings partly open and feet driving the bird is also behaviour.",
+   "rests_on": [
+    "wp:Behaviour/p1/s4",
+    "wp:Behaviour/p1/s5",
+    "wp:Behaviour/p1/s5",
+    "size5"
+   ]
+  },
+  {
+   "bird": "Poliocephalus rufopectus",
+   "fact": "hab2",
+   "kind": "say",
+   "round": "602",
+   "verdict": "true",
+   "line": "An 1873 book knew it on freshwater lakes and lagoons. It tells of the bird hunting among the water plants at the bottom of the lagoon.",
+   "key_sha256": "dd5ffb6839b4c77c456d64470fe249c672f2cc6d0d6d7abbb5f8d87710160a22",
+   "note": "The book says it is \"very abundant in all the freshwater lakes and lagoons\" and tells of it \"hunting for its food ... among the aquatic plants at the bottom of the lagoon\". The line only leaves out the islands.",
+   "rests_on": [
+    "habitat1",
+    "food1"
+   ]
+  },
+  {
+   "bird": "Poliocephalus rufopectus",
+   "fact": "which",
+   "kind": "say",
+   "round": "602",
+   "verdict": "true",
+   "line": "Both islands are filled whole. Of the North Island the book speaks only of the southern portions, and it says the bird was rarely or never met with in the far north. “About this map” lists what the book names and the map does not draw.",
+   "key_sha256": "6c2653af5cbb172c9229f6632d3a222e1e4b0d031aa1ac5b03c9acccfb3c3e19",
+   "note": "The map's grounds fill \"Lives: South Island, North Island\". The book names only \"the southern portions of the North Island\" as a place it is abundant and says it is \"rarely or never met with in the far north\". The not-drawn list stands as given.",
+   "rests_on": [
+    "habitat1",
+    "habitat2"
+   ]
+  },
+  {
+   "bird": "Poliocephalus rufopectus",
+   "fact": "note-3",
+   "kind": "note",
+   "round": "602",
+   "verdict": "true",
+   "line": "The book names “the far north”, and the map does not draw it: a direction, not a land of the map’s set, and the book says the bird is rarely or never met with there.",
+   "key_sha256": "f87a35607e554b532549425a17c05a271e3ef3b6aae6338f59f14fab1be6ccb0",
+   "note": "\"it is rarely or never met with in the far north\": a direction within a land, not an area of its own, with the bird said to be rarely or never there.",
+   "rests_on": [
+    "habitat2"
+   ]
+  },
+  {
+   "bird": "Poliocephalus rufopectus",
+   "fact": "note-6",
+   "kind": "note",
+   "round": "602",
+   "verdict": "true",
+   "line": "The book names “New Zealand”, and the map does not draw it: the book also names the South Island and the North Island as the bird’s places, and the map fills those two, the parts that the book names, and not the whole land.",
+   "key_sha256": "731aff4a3feb059630c3023a0572999d010ebfc02c744724d130283395a8270d",
+   "note": "The book names \"New Zealand\" in \"The form inhabiting New Zealand\" and places the bird in \"the South Island\" and \"the North Island\". The map fills those two islands.",
+   "rests_on": [
+    "habits1",
+    "habitat1"
+   ]
+  },
+  {
+   "bird": "Poliocephalus rufopectus",
+   "fact": "note-7",
+   "kind": "note",
+   "round": "602",
+   "verdict": "true",
+   "line": "The book names “Australia”, and the map does not draw it: Australia is named as the land of another bird, to which the book likens this one; the book does not place this bird there.",
+   "key_sha256": "8904332131285cf0b28887c08eb901a677fdfffc03c991615db4c17aeedd83ed",
+   "note": "\"very similar to Podiceps nestor of Australia\": Australia is named as the land of another bird, not as a place of this one.",
+   "rests_on": [
+    "habits1"
+   ]
+  },
+  {
+   "bird": "Poliocephalus rufopectus",
+   "fact": "note-8",
+   "kind": "note",
+   "round": "602",
+   "verdict": "true",
+   "line": "The map is filled from a book of 1873 and shows the bird’s land as that book knew it: the South Island and the North Island, each filled whole, though of the North Island the book speaks only of the southern parts. Today, the lines below say, the bird’s main home is the North Island; in the South Island, which stays filled for the book’s words, regular breeding was last recorded in 1941. New Zealand is filled in these two islands only. Gisborne and Hawke’s Bay lie inside the filled North Island and are not marked by themselves. Auckland is named only as the point that a district lies north of, and Tākaka is no area of the map: neither is drawn by itself. Australia, home of a related grebe, is no place of this bird and is not filled.",
+   "key_sha256": "430f8d4a119ebeb4c16ecbc144e4be28e82d36c04d9d32b02d17fcd41f246206",
+   "note": "This rests on \"Currently it is […]\". It also rests on \"district north of Auckland\", on Tākaka being named only for a 2012 breeding, and on Australia being home of the hoary-headed grebe while the bird is \"endemic to […]\". Every claim of the line is carried.",
+   "rests_on": [
+    "habitat1",
+    "habitat1",
+    "wd:P183",
+    "wp:lead/p1/s1",
+    "wp:Distribution_and_habitat/p1/s2",
+    "wp:Distribution_and_habitat/p1/s3",
+    "wp:Distribution_and_habitat/p1/s4",
+    "habitat1",
+    "habitat2",
+    "wp:Taxonomy/p2/s3",
+    "H:s",
+    "habits1"
+   ]
+  },
+  {
+   "bird": "Poliocephalus rufopectus",
+   "fact": "nam2",
+   "kind": "say",
+   "round": "604",
+   "verdict": "true",
+   "line": "It was first described in 1843 by the ornithologist George Robert Gray, under the name Podiceps rufopectus.",
+   "key_sha256": "ed382ebdb721362898aad639ef0c19473bc02a4f8e07388b32f22b81181cb3be",
+   "note": "The grounds say it was \"originally described […]\", which carries the line. Leaving out \"English\" and the subgenus is an omission, not a fault.",
+   "rests_on": [
+    "wp:Taxonomy/p2/s1"
+   ]
+  }
+ ]
+}

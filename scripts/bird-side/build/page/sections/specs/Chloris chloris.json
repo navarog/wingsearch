@@ -1,0 +1,872 @@
+{
+ "bird": "Chloris chloris",
+ "slug": "european-greenfinch",
+ "name": "European Greenfinch",
+ "sources": {
+  "wikipedia": "European_greenfinch",
+  "wikidata": "Q27075785"
+ },
+ "why": [
+  "The lead is the colour: the article has a sparrow-sized finch, green in the main, with yellow on wing and tail; its scientific name goes back to a Greek word for green, and the 1899 book paints the male feather by feather. A child can check it at a garden feeder.",
+  "The article gives days for each step of the nesting, so they stand on one ruler; the length, the spread wings and the book’s one wing stand on another. The article’s last part is the disease that cut the numbers, and that carries Conservation. Habitat was thin (one sentence of the article) and stands with Food under one title. The map is the 1899 book’s, with the four lands where the article has the bird introduced."
+ ],
+ "hero": {
+  "figure": "saunders1899-leaf331",
+  "alt": "An old black-and-white engraving of one bird seen from above, showing its back, as it leans forward on a dark clump of leaves with its head lower than its tail. It has a short, thick bill, and its dark wing and tail feathers are marked with pale streaks; faint plants are sketched behind it.",
+  "credit": "From Saunders, 1899, p. 169, in the upper part of the page. No maker’s name was read on the picture."
+ },
+ "parts": [
+  {
+   "part": "lead",
+   "title": "Green, with yellow",
+   "tiles": [
+    {
+     "line": {
+      "id": "lead1",
+      "say": "A greenfinch is about the size and shape of a house sparrow, but its colour is mainly green, and there is yellow in its wings and its tail.",
+      "on": [
+       "wp:Description/p1/s2"
+      ]
+     },
+     "big": true
+    },
+    {
+     "line": {
+      "id": "lead2",
+      "say": "An 1899 book describes the grown male: olive-green on crown, neck and mantle, turning to yellow on the rump, with a golden-yellow stripe over each eye and greenish-yellow under parts.",
+      "on": [
+       "size1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "lead3",
+      "say": "That book of 1899 calls it a common and well-known bird of the farmed and wooded districts of Great Britain and Ireland, where it stays all year.",
+      "on": [
+       "voice1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "size",
+   "title": "Size and look",
+   "tiles": [
+    {
+     "figs": [
+      {
+       "kicker": "How long",
+       "stat": {
+        "id": "len",
+        "fig": "15",
+        "unit": "cm",
+        "as": "15 cm",
+        "on": [
+         "wp:Description/p1/s1"
+        ],
+        "others": [
+         {
+          "id": "len-book",
+          "number": "number2"
+         }
+        ]
+       }
+      },
+      {
+       "kicker": "Wings spread",
+       "stat": {
+        "id": "span",
+        "fig": "24.5–27.5",
+        "unit": "cm",
+        "as": "24.5 to 27.5 cm",
+        "on": [
+         "wp:Description/p1/s1"
+        ]
+       }
+      }
+     ]
+    },
+    {
+     "ruler": {
+      "rows": [
+       {
+        "of": "len",
+        "label": "Its length"
+       },
+       {
+        "of": "span",
+        "label": "Its wings, spread",
+        "kind": "span"
+       },
+       {
+        "label": "One wing, in an 1899 book",
+        "other": true,
+        "stat": {
+         "id": "wing-book",
+         "number": "number1"
+        }
+       }
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "look1",
+      "say": "A female is not so bright, and neither is a young bird; both show brown tones on their backs.",
+      "on": [
+       "wp:Description/p1/s3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "bill1",
+      "say": "Its bill is thick and shaped like a cone.",
+      "on": [
+       "wp:Description/p1/s4"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "habitat",
+   "title": "Habitat and food",
+   "tiles": [
+    {
+     "line": {
+      "id": "hab1",
+      "say": "When it breeds it favours the edges of woodland, hedges on farmland, and gardens whose plants grow fairly thick.",
+      "on": [
+       "wp:Breeding/p1/s2"
+      ]
+     }
+    },
+    {
+     "tiles": [
+      {
+       "icon": "delapouite/caterpillar",
+       "word": {
+        "id": "eat1",
+        "word": "food1",
+        "from": "caterpillars",
+        "to": "caterpillars"
+       }
+      },
+      {
+       "icon": "delapouite/grain",
+       "word": {
+        "id": "eat2",
+        "word": "food1",
+        "from": "seeds",
+        "to": "seeds"
+       }
+      },
+      {
+       "icon": "delapouite/raspberry",
+       "word": {
+        "id": "eat3",
+        "word": "food1",
+        "from": "berries",
+        "to": "berries"
+       }
+      }
+     ]
+    },
+    {
+     "line": {
+      "id": "food1",
+      "say": "It eats many different things: flowers and buds, fruit and berries, seeds, and some arthropods.",
+      "on": [
+       "wp:Food_and_feeding/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "food2",
+      "say": "An 1899 book says the young are fed on caterpillars and other insects, and on soft seeds; later, berries of various kinds are eaten as well.",
+      "on": [
+       "food1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "nesting",
+   "tiles": [
+    {
+     "figs": [
+      {
+       "kicker": "Eggs in a clutch",
+       "stat": {
+        "id": "clutch",
+        "fig": "4–6",
+        "unit": "eggs",
+        "as": "4–6 eggs",
+        "on": [
+         "wp:Breeding/p1/s5"
+        ]
+       }
+      },
+      {
+       "kicker": "Broods in a year",
+       "stat": {
+        "id": "broods",
+        "fig": "2–3",
+        "unit": "broods",
+        "as": "two or three broods",
+        "on": [
+         "wp:Breeding/p1/s14"
+        ]
+       }
+      }
+     ]
+    },
+    {
+     "ruler": {
+      "rows": [
+       {
+        "label": "Days the female sits on the eggs",
+        "stat": {
+         "id": "incub",
+         "fig": "13–14",
+         "unit": "days",
+         "as": "13–14 days",
+         "on": [
+          "wp:Breeding/p1/s8"
+         ]
+        }
+       },
+       {
+        "label": "Days until the chicks leave the nest, not yet able to fly",
+        "stat": {
+         "id": "leave",
+         "fig": "13",
+         "unit": "days",
+         "as": "about 13 days",
+         "on": [
+          "wp:Breeding/p1/s12"
+         ],
+         "q": "about"
+        }
+       },
+       {
+        "label": "Days after hatching until they fledge",
+        "other": true,
+        "stat": {
+         "id": "fledge",
+         "fig": "16–18",
+         "unit": "days",
+         "as": "usually fledge 16–18 days",
+         "on": [
+          "wp:Breeding/p1/s13"
+         ],
+         "q": "usually"
+        }
+       }
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "sit1",
+      "say": "The female sits on the eggs. While she does, her mate brings food to her at the nest.",
+      "on": [
+       "wp:Breeding/p1/s8",
+       "wp:Breeding/p1/s9"
+      ]
+     },
+     "more": {
+      "id": "eggs1",
+      "say": "The eggs are beige, or white tinged with grey or blue, and carry reddish or brownish blotches or spots, mostly round the broader end.",
+      "on": [
+       "wp:Breeding/p1/s6"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nest1",
+      "say": "The female builds the nest, in a tree or a bush, and the male goes along with her.",
+      "on": [
+       "wp:Breeding/p1/s3",
+       "wp:Breeding/p1/s4"
+      ]
+     }
+    },
+    {
+     "card": {
+      "id": "card-nest",
+      "card": "nest"
+     },
+     "label": "On the game card, the nest is:"
+    }
+   ]
+  },
+  {
+   "part": "behaviour",
+   "title": "Behaviour and voice",
+   "tiles": [
+    {
+     "line": {
+      "id": "voice1",
+      "say": "Its song is full of trills and twitters, with wheezes mixed in.",
+      "on": [
+       "wp:Description/p1/s5"
+      ]
+     },
+     "more": {
+      "id": "voice1b",
+      "say": "An 1899 book calls the song poor.",
+      "on": [
+       "voice2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "disp1",
+      "say": "The male has a display flight that is called a “butterfly” flight.",
+      "on": [
+       "wp:Description/p1/s5"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "season1",
+      "say": "Its breeding season starts in the latter half of March and runs on to June. The young fledge early in July.",
+      "on": [
+       "wp:Breeding/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "flock1",
+      "say": "A book of 1899 on British birds says large flocks arrive on “our east coast” every October.",
+      "on": [
+       "habits1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "range",
+   "map": {
+    "fills": [
+     {
+      "area": "con-europe",
+      "kind": "lives",
+      "word": {
+       "id": "map1",
+       "word": "habitat1",
+       "from": "throughout Europe",
+       "to": "throughout Europe"
+      },
+      "why": {
+       "id": "map1w",
+       "say": "the book has the bird “more or less sedentary in suitable localities throughout Europe” south of 65° N. lat. in Norway and of 60° in the Ural Mountains, and on the Færoes “only a rare wanderer”; by a ruling of the map’s owner (7 Dec 2026) Europe is filled whole for a book’s “throughout Europe”, the Faroe Islands with it",
+       "on": [
+        "habitat1"
+       ]
+      }
+     },
+     {
+      "area": [
+       "GBR",
+       "IRL"
+      ],
+      "kind": "all-year",
+      "word": {
+       "id": "map2",
+       "word": "voice1",
+       "from": "resident species",
+       "to": "Great Britain and Ireland"
+      }
+     },
+     {
+      "area": "sub-northern-africa",
+      "kind": "lives",
+      "word": {
+       "id": "map3",
+       "word": "range2",
+       "from": "Northern Africa",
+       "to": "Northern Africa"
+      }
+     },
+     {
+      "area": "TUR",
+      "kind": "lives",
+      "word": {
+       "id": "map4",
+       "word": "range2",
+       "from": "Asia Minor",
+       "to": "Asia Minor"
+      }
+     }
+    ],
+    "not_drawn": [
+     {
+      "word": {
+       "id": "nd1",
+       "word": "range1",
+       "from": "even in some of the Orkneys",
+       "to": "chiefly in autumn"
+      },
+      "why": "no area of the map’s set has the name of the Orkneys, the Shetlands or the Outer Hebrides; in the last two the book has the bird only as a visitor"
+     },
+     {
+      "word": {
+       "id": "nd2",
+       "word": "habitat1",
+       "from": "To the Færoes",
+       "to": "60° in the Ural Mountains"
+      },
+      "why": "the Færoes have the bird only as a rare wanderer, so no fill is made for these words, though the fill of Europe colours the islands; the rest are limits told by lines of latitude, and the map draws no such line"
+     },
+     {
+      "word": {
+       "id": "nd3",
+       "word": "range2",
+       "from": "Palestine",
+       "to": "Palestine"
+      },
+      "why": "left undrawn by a ruling of the map’s owner (7 Dec 2026): a book’s “Palestine” is not drawn"
+     },
+     {
+      "word": {
+       "id": "nd4",
+       "word": "range3",
+       "from": "as far as the north-west of Persia",
+       "to": "L. sinicus"
+      },
+      "why": "a limit (“as far as”): the book says how far east the bird is found; the lands named after it are given to another species, not to this bird"
+     },
+     {
+      "word": {
+       "id": "nd5",
+       "word": "range4",
+       "from": "As a straggler",
+       "to": "in the United States"
+      },
+      "why": "Madeira has the bird only as a straggler; the United States is left undrawn by a ruling of the map’s owner (7 Dec 2026): a far land that an old book names is not filled for the book’s words alone"
+     }
+    ]
+   },
+   "which": {
+    "id": "which",
+    "say": "Europe is filled whole, also north of the lines the book gives for Norway and the Urals. Northern Africa is filled whole, and Turkey whole for the book’s “Asia Minor”. “About this map” lists the places the book names that are not drawn.",
+    "on": [
+     "habitat1",
+     "range2"
+    ]
+   },
+   "map_wikipedia": [
+    {
+     "area": [
+      "AUS",
+      "NZL",
+      "URY"
+     ],
+     "kind": "lives",
+     "rule": "named",
+     "word": {
+      "id": "mapw1",
+      "wpw": "wp:lead/p2/s3",
+      "from": "Australia, New Zealand, Uruguay"
+     }
+    },
+    {
+     "area": "ARG",
+     "kind": "lives",
+     "rule": "named",
+     "word": {
+      "id": "mapw2",
+      "wpw": "wp:lead/p2/s3",
+      "from": "Argentina"
+     }
+    }
+   ],
+   "map_note": {
+    "text": "The map is filled from a book of 1899; four far lands are added for a sentence of Wikipedia’s, which has the bird introduced there. The fill of Europe takes in the Faroe Islands, where the book has the bird only as “a rare wanderer”. The book also names Palestine, and the United States “as an introduced species”: neither is filled. Of the Southwest Asia of the first line below, only Turkey is drawn.",
+    "of": [
+     "map1",
+     "map2",
+     "map3",
+     "map4",
+     "mapw1",
+     "mapw2",
+     "rng1",
+     "rng3"
+    ]
+   },
+   "tiles": [
+    {
+     "line": {
+      "id": "rng1",
+      "say": "It is found widely across Europe, and in Southwest Asia and North Africa too.",
+      "on": [
+       "wp:lead/p2/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "rng2",
+      "say": "It mainly stays where it is all year, but some far-northern populations move farther south.",
+      "on": [
+       "wp:lead/p2/s2"
+      ]
+     },
+     "more": {
+      "id": "rng2b",
+      "say": "An 1899 book: in Spain, Northern Africa, Palestine and Asia Minor the comparatively large and dull-coloured bird is seen only in the winter months, and the race that breeds is distinctly smaller and more brightly coloured.",
+      "on": [
+       "range2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "rng3",
+      "say": "People have also taken it to new lands: New Zealand, Australia, Argentina and Uruguay.",
+      "on": [
+       "wp:lead/p2/s3"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "conservation",
+   "title": "Conservation and a disease",
+   "tiles": [
+    {
+     "status": {
+      "id": "status",
+      "wd": "P141"
+     }
+    },
+    {
+     "line": {
+      "id": "con1",
+      "say": "In Great Britain, from 2005 on, a parasite called Trichomonas gallinae turned up in the bodies of dead greenfinches and common chaffinches. The parasite is known for infecting raptors and pigeons.",
+      "on": [
+       "wp:Predators_and_parasites/p1/s1",
+       "wp:Predators_and_parasites/p1/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "con2",
+      "say": "The number of greenfinches fell from about 4.3 million down to roughly 2.8 million, while common chaffinches, counted overall, showed no significant change.",
+      "on": [
+       "wp:Predators_and_parasites/p1/s6"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "fun",
+   "facts": [
+    {
+     "head": {
+      "id": "ff1",
+      "say": "An 1899 book says the nest is occasionally in an unusual place, such as a hollow at the top of a gate-post.",
+      "on": [
+       "nest1"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff2",
+      "say": "An 1899 book says a greenfinch kept in a cage is easily tamed and shows a moderate gift for learning the songs of other birds.",
+      "on": [
+       "voice3"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff3",
+      "say": "In 1803 William Wordsworth, an English poet, made this bird the subject of a poem: The Green Linnet.",
+      "on": [
+       "wp:In_literature/p1/s1"
+      ]
+     },
+     "more": {
+      "id": "ff3b",
+      "say": "An 1899 book says the greenfinch is sometimes called the Green Linnet.",
+      "on": [
+       "voice1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "names",
+   "tiles": [
+    {
+     "line": {
+      "id": "nam1",
+      "say": "Carl Linnaeus described the bird in 1758 and named it Loxia chloris. That was in the tenth edition of his Systema Naturae.",
+      "on": [
+       "wp:Taxonomy/p1/s1"
+      ]
+     },
+     "more": {
+      "id": "nam1b",
+      "say": "The word chloris goes back to khloris, which was the bird’s name in Ancient Greek and comes from khloros, “green”.",
+      "on": [
+       "wp:Taxonomy/p1/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam3",
+      "say": "An 1899 book heads its account “The Greenfinch” and gives the scientific name as Ligurinus chloris.",
+      "on": [
+       "H:s"
+      ]
+     }
+    }
+   ]
+  }
+ ],
+ "candidates": [
+  {
+   "say": "An 1899 book says it is less plentiful in the bleaker parts of “our islands”, but had spread of late years as plantations increased.",
+   "on": [
+    "range1"
+   ],
+   "why": "a note on the British Islands of the 1890s; the page ran long, and Habitat stands with Food under one title"
+  },
+  {
+   "say": "An 1899 book says that in autumn flocks may be seen on the stubbles.",
+   "on": [
+    "food1"
+   ],
+   "why": "the line on the October flocks is enough; the page ran long"
+  },
+  {
+   "say": "The disease then spread: Finland, Sweden and Norway had infected dead birds in 2008, and Germany a year later.",
+   "on": [
+    "wp:Predators_and_parasites/p1/s3"
+   ],
+   "why": "the page ran long; Conservation keeps the first finding and the fall in numbers"
+  },
+  {
+   "say": "It finds food on the ground as well as up in bushes and trees.",
+   "on": [
+    "wp:Food_and_feeding/p1/s2"
+   ],
+   "why": "the page ran long; Food keeps to what it eats"
+  },
+  {
+   "say": "Both parents feed the chicks; after the first days the food is a paste of seeds, yellowish and often regurgitated.",
+   "on": [
+    "wp:Breeding/p1/s11"
+   ],
+   "why": "the article’s sentence is broken (a word is missing in it), and “regurgitated” would need explaining"
+  },
+  {
+   "say": "An 1899 book gives the male’s bill as dull flesh-colour, darkest at the tip, and his legs and feet as pale wood-brown.",
+   "on": [
+    "size1"
+   ],
+   "why": "details of colour; the lead has the book’s male already"
+  },
+  {
+   "say": "An 1899 book adds that the female is somewhat smaller than the male, and that the young are dull brown, tinged with yellow, spotted and streaked with darker brown.",
+   "on": [
+    "size3"
+   ],
+   "why": "the article’s line says the main thing, and the page ran long"
+  },
+  {
+   "say": "An 1899 book calls the nest commonly a rather loose and slovenly structure of coarse fibrous roots, moss and wool, lined with finer materials, hair and feathers.",
+   "on": [
+    "nest5"
+   ],
+   "why": "Nesting has its four tiles; the page ran long"
+  },
+  {
+   "say": "An 1899 book: the eggs are pale greenish-white, blotched, spotted or even zoned with reddish-brown and purplish-grey, and measure ·83 by ·55 in.",
+   "on": [
+    "nest2"
+   ],
+   "why": "the article’s colours stand on the face; the two do not quite agree (told in the doubts)"
+  },
+  {
+   "say": "An average egg: 20.0 by 14.6 mm, and 2.17 g in weight.",
+   "on": [
+    "wp:Breeding/p1/s7"
+   ],
+   "why": "two numbers in one figure, and Nesting has its four tiles"
+  },
+  {
+   "say": "As a rule one egg is laid a day, and the first comes a day or two after the nest is finished.",
+   "on": [
+    "wp:Breeding/p1/s5"
+   ],
+   "why": "Nesting has its four tiles; the clutch itself is shown as a figure"
+  },
+  {
+   "say": "A chick just out of the egg wears long, thick down of a greyish-white colour.",
+   "on": [
+    "wp:Breeding/p1/s10"
+   ],
+   "why": "Nesting has its four tiles"
+  },
+  {
+   "say": "An 1899 book has the first laying at the end of April or early in May, and says two broods are often reared in the season.",
+   "on": [
+    "nest4"
+   ],
+   "why": "the article’s season and its broods stand on the face; the book’s dates are later and its broods fewer (told in the doubts)"
+  },
+  {
+   "say": "An 1899 book says several nests are not unfrequently found close together.",
+   "on": [
+    "nest3"
+   ],
+   "why": "the page ran long"
+  },
+  {
+   "say": "An 1899 book has the nest in hedges, shrubs and evergreens, often in tolerably tall trees or amongst ivy.",
+   "on": [
+    "nest1"
+   ],
+   "why": "the article’s line has trees and bushes; the book’s odd places are the fun fact"
+  },
+  {
+   "say": "Down in Australasia the birds breed from October until March.",
+   "on": [
+    "wp:Breeding/p2/s1"
+   ],
+   "why": "the page ran long; Range keeps three lines under the map"
+  },
+  {
+   "say": "An 1899 book finds it eastward as far as the north-west of Persia and Turkestan.",
+   "on": [
+    "range3"
+   ],
+   "why": "the words stand in the list of what the map does not draw"
+  },
+  {
+   "say": "It is thought that common chaffinches carried the disease, since so many of them nest in Europe’s north and pass the winter in Great Britain.",
+   "on": [
+    "wp:Predators_and_parasites/p1/s4"
+   ],
+   "why": "a belief about another bird; Conservation keeps to the greenfinch"
+  },
+  {
+   "say": "After 2006, the peak year, fewer infected dead birds were picked up each year in Great Britain.",
+   "on": [
+    "wp:Predators_and_parasites/p1/s5"
+   ],
+   "why": "the page ran long; the fall in the number of living birds is the stronger fact"
+  },
+  {
+   "say": "Finland saw much the same once the disease had come there in 2008: fewer greenfinches, and only a small change for common chaffinches.",
+   "on": [
+    "wp:Predators_and_parasites/p1/s7"
+   ],
+   "why": "the page ran long"
+  },
+  {
+   "say": "A study published in 2012 showed the greenfinches are no close relatives of the other birds placed in Carduelis; they were therefore put in the genus Chloris, a name Georges Cuvier of France first gave in 1800.",
+   "on": [
+    "wp:Taxonomy/p2/s1",
+    "wp:Taxonomy/p2/s2"
+   ],
+   "why": "hard for a child of ten (a genus, a molecular study); Its names keeps the first name and the book’s"
+  },
+  {
+   "say": "Of the genus Chloris, this bird is the type species.",
+   "on": [
+    "wp:Taxonomy/p2/s3"
+   ],
+   "why": "“type species” would need explaining"
+  },
+  {
+   "say": "Ten subspecies of the greenfinch are recognised.",
+   "on": [
+    "wp:Subspecies/p1/s1"
+   ],
+   "why": "a bare count; the book’s smaller race stands in the line under Range"
+  },
+  {
+   "say": "Males show more fluctuating asymmetry than females, and their bones are more easily disturbed while they grow.",
+   "on": [
+    "wp:Description/p1/s6",
+    "wp:Description/p1/s7"
+   ],
+   "why": "hard words that the article does not explain"
+  },
+  {
+   "say": "An 1899 book says that in cages it interbreeds with several species of Finch, and in a wild state with the Linnet.",
+   "on": [
+    "voice3"
+   ],
+   "why": "“the Linnet” is the book’s name for another bird, and the packet does not say which bird of today it is"
+  },
+  {
+   "say": "The writer of the 1899 book had a brilliant bird of “the smaller race” before him: “rather less than 5 in.”, the wing “hardly 3·2 in.”",
+   "on": [
+    "size2"
+   ],
+   "why": "a measure of one bird, in the book’s own inches; the page ran long"
+  },
+  {
+   "say": "An 1899 book calls the call-note “long-drawn”.",
+   "on": [
+    "voice2"
+   ],
+   "why": "the passage breaks off in the middle of the book’s sentence, after those words"
+  },
+  {
+   "say": "Wikidata: a wingspan of 0.25 metre, and 14 days on the eggs.",
+   "on": [
+    "wd:P2050",
+    "wd:P7770"
+   ],
+   "why": "both lie inside the article’s spans, which stand on the face"
+  }
+ ],
+ "not_found": [],
+ "doubts": [
+  "The length: Wikipedia gives 15 cm, the 1899 book “about 6 in.” (15.2 cm) for what it calls the large form; they nearly agree. Wikipedia’s stands on the face, the book’s behind the “i”. The book’s bird of the smaller race (“rather less than 5 in.”) is no number of the packet and is kept among the candidates.",
+  "The wing: the book’s “wing 3·5 in.” (8.9 cm) is one wing of the large form, and stands on the ruler under a name that says so; the article’s 24.5 to 27.5 cm is the spread of both wings. Wikidata’s wingspan (0.25 metre) lies inside the article’s span and is not shown; the card prints 26.",
+  "A weight of the grown bird was looked for and found in no source. The article’s one weight is an egg’s, and Wikidata’s one mass is the same figure, marked “birth weight”. A note “looked for, and not found” cannot stand, because the generator finds the egg’s weight in the article; so the page says nothing of a weight, and this line keeps the search.",
+  "The clutch: the article and the 1899 book both have 4–6. Wikidata’s “litter size” is 4.9, a figure with a fraction, and is not shown.",
+  "The season: the article starts breeding in March’s later half; the 1899 book has the first laying at the end of April or early in May (of the British Islands, in its day). The broods: two or three a year in the article, “two … often” in the book. The article’s stand on the face; the book’s are among the candidates.",
+  "The eggs’ colour: the article has beige, or a white tinged grey or blue, and reddish or brownish marks; the 1899 book a pale greenish-white with reddish-brown and purplish-grey marks. The article’s stands on the face.",
+  "The song: the article tells what it is made of; the 1899 book calls it poor. Both are shown. The book’s passage on the voice breaks off in the middle of a sentence, so only its first clause is used.",
+  "“Our east coast”: the book is a manual of British birds, as its title in the citation says. The line on the flocks keeps “our east coast” in quotation marks and says what kind of book it is; it does not name the coast’s land.",
+  "The numbers of greenfinches (from 4.3 to 2.8 million): the article’s sentence names neither the land nor the years; the sentence before it is about Great Britain. The page gives the numbers without a place. They stand in a line, not on a ruler: the generator has no unit for millions.",
+  "The map, Europe: the book’s “throughout Europe” fills the continent by the table of the ruling of 7 Dec 2026 (the row “Throughout Europe …”), with the Faroe Islands named under the map: the book has the bird there only as a rare wanderer, and the fill colours them, as it colours the land north of the book’s limits (65° N. in Norway, 60° in the Urals) and Iceland. The legend’s word is “Lives”, not “All year”: the book says “more or less sedentary”, and the article has some northern populations migrating. The fill names the ruling as its ground, in our own words beside the legend’s word; a second reader doubted that ground twice (first because it spoke of the line under the map, then because it left out the book’s limits and the Færoes), and the third wording, which gives the book’s limits, the Færoes and the ruling, was read true. The fill itself was read true each time.",
+  "The map, Great Britain and Ireland: the United Kingdom and Ireland are both drawn as “All year” for the book’s “resident species”; together they are the two islands the book names. The Orkneys (where it bred), the Shetlands and the Outer Hebrides (a visitor only) have no area of their own and lie inside the filled United Kingdom.",
+  "The map, Northern Africa and Asia Minor: the book has its large bird there in the winter months only and a smaller race that breeds; the page takes both for this bird and draws “Lives”. “Northern Africa” is the name of an area of the map’s set, which reaches down to Sudan: more land than the book is likely to mean (a first wording of the line under the legend said “down to Sudan”; its reader had no ground for that, and the words went). Turkey is filled whole for “Asia Minor”, the older name of its Asian part. Spain, named in one breath with them, lies inside the filled Europe; no land of Europe is filled by itself, so the ruling on main parts (question 1) decides nothing here.",
+  "The map, what a ruling leaves undrawn: “Palestine” (the table’s row); the United States, which the book names “as an introduced species” and the article does not name at all (question 2: a far land that only the old book names). Madeira is a straggler’s place, Persia and Turkestan stand after “as far as” (a limit), and Eastern Siberia, China and Japan are given by the book to another species.",
+  "The map, Wikipedia’s lands: Australia, New Zealand and Uruguay (one place of three names) and Argentina are filled as “Lives” for the sentence that has the bird introduced there, each by the clause “named”. “Southwest Asia” of the article is no area of the set under that name (the set has “Western Asia”), so nothing is filled for it; the line under the map says that only Turkey is drawn.",
+  "The status: Wikidata’s Least Concern is of the Red List’s edition 2021.3. No sentence of the article states a status.",
+  "Older names in the book: “the Linnet” and “L. sinicus” are other birds, and the packet does not say which birds of today they are; no line of the page carries them. The heading’s Ligurinus chloris is told as the book’s name for this bird.",
+  "The lead: the green and yellow plumage is taken as what the bird is known for; its commonness in Britain, by the 1899 book, stands beside it.",
+  "The book’s two races: the 1899 book’s length and wing are of “the large form”, and it tells of a smaller, brighter race that breeds in Spain, Northern Africa, Palestine and Asia Minor. The page takes both for this bird (the article counts ten subspecies and names none), and says so in the line under Range in the book’s own terms.",
+  "Not used from Wikidata: the range map image (no source, and a page reads nothing from a map of someone else’s); the wingspan and the days on the eggs (inside the article’s spans); the mass (an egg’s, marked “birth weight”); the litter size (a fraction).",
+  "Length: 56 statements and a little over 1,000 words on the face, above the guide’s aim of 800; the map with its legend, its ground for Europe and its two lines takes about 300 of them. The cuts made for length are among the candidates."
+ ],
+ "status_read": []
+}

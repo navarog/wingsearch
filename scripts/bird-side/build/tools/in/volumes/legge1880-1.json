@@ -1,0 +1,38 @@
+{
+ "book": {
+  "item": "historyofbirdsof01legg",
+  "server": "ia800804.us.archive.org",
+  "dir": "/13/items/historyofbirdsof01legg",
+  "work": "legge1880",
+  "volume": "vol. 1",
+  "text_file": "historyofbirdsof01legg/historyofbirdsof01legg_djvu.xml",
+  "scandata_file": "historyofbirdsof01legg/historyofbirdsof01legg_scandata.xml",
+  "record_file": "historyofbirdsof01legg/record.json"
+ },
+ "files": {
+  "historyofbirdsof01legg/historyofbirdsof01legg_djvu.xml": {
+   "url": "https://ia800804.us.archive.org/13/items/historyofbirdsof01legg/historyofbirdsof01legg_djvu.xml",
+   "sha256": "81bbca8b39028b11a996536562b15b53cf51943cd9257de8f9e4c1198e0e2f30",
+   "bytes": 34519935,
+   "fetched": "2026-12-07T00:03:23Z",
+   "kind": "text layer",
+   "log": "fetch-log line 7671 of an earlier log; taken from the fetch tool’s cache"
+  },
+  "historyofbirdsof01legg/historyofbirdsof01legg_scandata.xml": {
+   "url": "https://ia800804.us.archive.org/13/items/historyofbirdsof01legg/historyofbirdsof01legg_scandata.xml",
+   "sha256": "d9619a670580ce5d88ab0ee5a8f0ec2a6f452331bd172d3dfddceb69ab18887a",
+   "bytes": 751062,
+   "fetched": "2026-12-07T00:03:29Z",
+   "kind": "scan data",
+   "log": "fetch-log line 7672 of an earlier log; taken from the fetch tool’s cache"
+  },
+  "historyofbirdsof01legg/record.json": {
+   "url": "https://archive.org/metadata/historyofbirdsof01legg",
+   "sha256": "443670dcc8d0f33b8edf621a27acdb22266a20abcd38df4f8465bf3d8ceca4b7",
+   "bytes": 140811,
+   "fetched": "2026-12-04T17:56:11Z",
+   "kind": "record",
+   "log": "fetch-log line 4136 of an earlier log; taken from the fetch tool’s cache"
+  }
+ }
+}
