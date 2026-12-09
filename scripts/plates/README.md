@@ -277,7 +277,7 @@ The ground says what must be true. The record says where that was read.
 
 | `ground` | what must be true | plates | what the record has to hold |
 |---|---|---|---|
-| `artist` | everyone the source names as an artist of the plate died more than 100 years ago | 430 | `evidence.last` and `evidence.died`: who died last, and the year, 1925 or earlier. `evidence.names`: how every name the source gives is accounted for (below). `read.died`: the words that give each person's year of death |
+| `artist` | those who drew the plate died more than 100 years ago, and so did everyone else the record has a year of death for | 430 | `evidence.last` and `evidence.died`: who died last of those the credit names as having drawn the plate, and the year, 1925 or earlier, which the credit's line about the ground prints (below). `evidence.names`: how every name the source gives is accounted for (below). `read.died`: the words that give each person's year of death, for everyone the credit names and everyone else the source names as an artist |
 | `before-1870` | the plate was made before 1870, and the source states that its author died more than 100 years ago | 19 | a `date` whose latest year is before 1870, the same year in `evidence.latest`, and that statement in `pageSays.licence` |
 | `us-before-1929` | the plate was published in the United States before 1929 | 30 | a `date` whose latest year is before 1929, the same year in `evidence.latest`, and `evidence.publishedIn`: `"United States"`. For a book, `read.publishedIn` quotes the record's publisher field, and the import looks in those words for the place: New York, Philadelphia, Washington or Boston (a book from another city of the United States needs its city added to `PLACE_IN_THE_UNITED_STATES` first) |
 | `old-publication` | the plate was published more than 140 years ago, and the source states that its author died more than 70 years ago | 21 | a `date` that is a year, or a span of years, ending in 1885 or earlier, the same year in `evidence.latest`, and that statement in `pageSays.licence` |
@@ -374,28 +374,54 @@ record that says the source states no rights: the import reads no fetched file, 
 record left out. So a new record is not done when the import passes it. It is done when
 `check-fetched.py` passes it too, on the folder that holds its files.
 
-**The `artist` ground counts everyone the source names as an artist,** not only the artist the
-credit prints. What a record accounts for by itself is the page's Artist field. A page can name
+**The line about the `artist` ground names the one who drew the plate.** Under a credit on this
+ground the site prints "The artist died more than 100 years ago" and after it a name and a year,
+`evidence.last` and `evidence.died`. Where a record says who drew the plate, the line counts
+those who drew it, who are the names of the credit's first line, and names the one of them who
+died last. A record can have a year of death for someone else as well: the author of the plate's
+book, where the scan's page names him in its Artist field. He is counted only where the record
+names no one who drew the plate, which is a credit that ends "and others" (the four plates of
+*Nederlandsche Vogelen*): there the line counts everyone the record has a year for. The import
+refuses a record whose line names anyone else (`last_counted()` in `import-plates.py`), and
+`test/plates.test.mjs` reckons the same for every record and for the site's file.
+
+The line used to count everyone on every plate, and under one plate it then named a man who did
+not draw it: the Southern Rough-Winged Swallow's (card 681), whose credit says that Claude W.
+Wyatt drew it, read "(Richard Bowdler Sharpe, 1909)", the author of the book. It reads "(Claude
+W. Wyatt, 1900)" now. No other plate's line changed with the rule: on every other plate the one
+who died last of those who drew it is also the one who died last of everyone its record has a year
+for, and the test names card 681 as the one plate where the two differ, so that a second is looked
+at.
+
+**A year that is too late keeps a plate off the ground, whoever's it is.** The import refuses a
+record on this ground where anyone under `read.died` died after 1925, counted in the line or not:
+nothing comes onto the ground by being left out of the line. No record has such a year today.
+Whether a plate may stand on this ground when only the author of its book died less than 100
+years ago has not come up, and is the site owner's to rule on when it does.
+
+**Every name the source gives has to be accounted for,** not only the artist the credit prints.
+What a record accounts for by itself is the page's Artist field. A page can name
 people elsewhere: the engravers in a Date field (the page of the scan the American Bittern's plate
-first came from, card 4), the author of the book in a Description (card 310). Those are counted only where the hand review says who they are, and for most plates it
+first came from, card 4), the author of the book in a Description (card 310). Those have a year in the record only where the hand review says who they are, and for most plates it
 does not, because they did not make the picture. One did matter: the page of the Toco Toucan's
 plate (card 692) has John Gould in its Artist field and says in its Description that the
-illustration is by Edward Lear. The review now credits Lear and counts both, and
+illustration is by Edward Lear. The review now credits Lear, the record has a year for both, and
 `test/plates.test.mjs` fails on a record whose own quotes name a maker of the picture, with life
-dates, who is not counted. That test reads what a record quotes and nothing else; a page that names
+dates, and that has no year of death for them. That test reads what a record quotes and nothing else; a page that names
 an illustrator in words no record quotes is still for a reader to find. So is a page that names
 no illustrator at all where its book has one, which no test can see: the page of the Southern
 Rough-Winged Swallow's plate (card 681) names nobody but the author of its book. Who drew the
 plate was read on the Internet Archive's page of the volume that the file page links, and the
 plate's leaf has his initials, as a machine read them ("Who drew the Southern Rough-Winged
-Swallow's plate", below): the review credits the one who drew it and counts both.
+Swallow's plate", below): the review credits the one who drew it, and the line names him.
 `evidence.names` says how
 the names are accounted for:
 
 - `"one"`: the source names exactly one artist, the one the credit prints (`pageSays.artist` is
   that name);
 - `"linked"`: the source's page links every name to a person with life dates. They are kept in
-  `pageSays.people`, and `evidence.last` is the one of them who died last;
+  `pageSays.people`, and `evidence.last` is the one who died last of those of them the credit
+  names (of all of them where the credit ends "and others");
 - `"review"`: someone has looked and says who the names are; `evidence.read` says where that is
   written down. For the plates from the survey that is `decisions.json`: its `artists` section by
   the exact field ("J and E Gould E Lear", or a printing firm beside the artists), or the card's
@@ -1856,7 +1882,7 @@ two are held back.
 | Willow Tit (445) | held back. The plate shows two kinds of tit, and its page says which is which: "On top: Coal tit [Periparus ater (Linnaeus, 1758)]; below: Willow tit". The plate itself prints one title over both figures, "PARUS PALUSTRIS.", and no word at either (read on the scan, which no script reads), so nothing printed names a figure as the card's bird; and the scan ends through the lower figure's tail and the tip of its nearer wing. An edit after the cut takes a figure out of such a plate only where the plate's own words name it and the scan has it whole, so none was made. The file's rendition is the file itself, fetched on 5 December |
 | Amazon Kingfisher (599) | in the pack, edited after the cut. The page names John Gerrard Keulemans with his life dates as the one artist and gives no work and no year, so the credit says "before 1912", the year he died. It also notes that the site the file was taken from claims a copyright, and that this does not apply because the author died more than 70 years ago; the record keeps that note. The plate prints no name; the two birds were read as one kind, the male and the female. The file's rendition is the file itself, fetched on 5 December |
 | Jabiru (639) | in the pack, edited after the cut. The file's name and its Description call the bird *Mycteria americana*, an older name; the page files it under the category "Jabiru mycteria (illustrations)", which the record quotes for the card's scientific name, and the print itself is lettered "Le Jabiru, de Cayenne" (read on the scan, which no script reads). A slip with another print is pasted on the sheet beside the plate; nothing of it is in the picture |
-| Southern Rough-Winged Swallow (681) | in the pack, edited after the cut. The page's Author field names Richard Bowdler Sharpe, with his life dates, and nobody else, and the page does not say who drew the book's plates. The file shows no lettering (the scan ends inside the print); the four swallows were read as one kind, old and young. Who drew the plate was read at the Internet Archive on 8 December 2026 ("Who drew the Southern Rough-Winged Swallow's plate", below): the credit names Claude W. Wyatt, and the ground counts him and Sharpe |
+| Southern Rough-Winged Swallow (681) | in the pack, edited after the cut. The page's Author field names Richard Bowdler Sharpe, with his life dates, and nobody else, and the page does not say who drew the book's plates. The file shows no lettering (the scan ends inside the print); the four swallows were read as one kind, old and young. Who drew the plate was read at the Internet Archive on 8 December 2026 ("Who drew the Southern Rough-Winged Swallow's plate", below): the credit names Claude W. Wyatt, and so does the line about the ground |
 | Sungrebe (690) | in the pack, edited after the cut. The bird stands on a bank with both feet drawn: it is not a swimming bird. The page gives the print's date as "between 1700 and 1880", which is a catalogue's bracket, so the credit says "before 1804", the year its artist died |
 
 **The files that were cut later, for an edit.** The same search found files whose plain cut was
@@ -1929,12 +1955,15 @@ So the book's own leaf, as far as a machine's reading shows it, letters the plat
 initials of the one who drew it and with the firm that printed it, and the Archive's page says
 whose initials they are and when he died. The credit names Claude W. Wyatt: the Archive's
 spelling of his name, turned the way the pack writes a name. `credit` in `decisions.json` says
-why, and the record's `evidence.names` is `"review"`. The ground is `artist`, as it was. It counts
-Wyatt (1900, quoted from the Archive's page) and Sharpe (1909, quoted from the file page), because
-the file page names Sharpe in the field that the ground accounts for; Sharpe died last, so the
-credit's line about the ground names him and his year. A record has no place for the author of a
-book beside its artist, so that line is where Sharpe is still named. Mintern Bros. printed the
-plates and are not counted, as no printer is.
+why, and the record's `evidence.names` is `"review"`. The ground is `artist`, as it was, and its
+line names Wyatt and his year, 1900, quoted from the Archive's page: he drew the plate, and the
+line counts those who drew it. The record keeps Sharpe's year too (1909, quoted from the file
+page), because the file page names him in the field that a record accounts for, and the import
+holds that year to the ground's 100 years as well. At first the line named Sharpe, who died last
+of the two: it then counted everyone a record had a year for ("The line about the `artist` ground
+names the one who drew the plate", above). No line of a credit names Sharpe now; the record and
+`decisions.json` name him, as the author of the book. Mintern Bros. printed the plates and are not
+counted, as no printer is.
 
 What was not read: the picture of the leaf, so the lettering is quoted as the machine read it and
 nobody has looked at it; the volume's title page beyond the machine's reading of it, in which the

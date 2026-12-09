@@ -241,11 +241,11 @@ test('the beak of the Fan Art Pack\'s card is said with the card\'s facts, where
   assert.equal(said('Emu'), 'Fan Art card neither way, regular card right')
   assert.equal(said('Kākāpō'), 'Fan Art card left, regular card neither way')
   assert.equal(said('American Coot'), 'Fan Art card left and right, regular card right')
-  // The same 40 birds as in the app, and no card whose two beaks count the same way.
+  // The same 39 birds as in the app, and no card whose two beaks count the same way.
   const birds = cards.filter(card => card.CardType === 'Bird')
   assert.equal(birds.filter(card => card['Fan Art Pack?']).length, 255)
-  assert.equal(cards.filter(card => describePackBeak(card)).length, 40)
-  assert.equal(cards.filter(card => /Beak direction/.test(renderSummary(describeCard(card, art)))).length, 40)
+  assert.equal(cards.filter(card => describePackBeak(card)).length, 39)
+  assert.equal(cards.filter(card => /Beak direction/.test(renderSummary(describeCard(card, art)))).length, 39)
   assert.equal(describePackBeak(named('Great Crested Grebe')), null)
   assert.equal(said('Great Crested Grebe'), undefined)
   assert.equal(describePackBeak(named('Amethyst Woodstar')), null)

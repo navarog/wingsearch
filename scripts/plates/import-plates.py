@@ -110,10 +110,13 @@ FACTORS = (2,)                   # what an upscaler may enlarge a cut by
 
 # The grounds, as dates. Fixed years and not "years ago": a rule that loosens by itself
 # every January is one nobody decided.
-ARTIST_DIED_BY = 1925            # 'artist': everyone named died more than 100 years ago
+ARTIST_DIED_BY = 1925            # 'artist': the one the credit's line names died more than 100 years ago
 MADE_BEFORE = 1870               # 'before-1870'
 US_PUBLISHED_BEFORE = 1929       # 'us-before-1929'
 OLD_PUBLICATION_LATEST = 1885    # 'old-publication': published more than 140 years ago
+# The line under a credit on the artist ground names a person and a year ("evidence.last", "evidence.died").
+NOT_THE_LAST = ('"evidence.last" and "evidence.died": not the one who died last of those the line counts in "{}": '
+                'those the credit names as having drawn the plate, or everyone where it names nobody or ends "and others"')
 # 'printed-by-1849': the year of the painter's death is not known, and the year of printing settles
 # it. Someone whose plate was in print in 1849 was by then no younger than 16, and nobody is known
 # to have lived past 122: 1849 - 16 + 122 = 1955, which is more than 70 years ago. The site prints
@@ -313,6 +316,34 @@ def from_a_book(record):
     return (record.get('source') or {}).get('name') == ARCHIVE
 
 
+def drew(record):
+    """Who the record says drew the plate: the names of its credit's first line.
+
+    None where that line does not say: it ends "and others", or names nobody ("artist not named").
+
+    The line is cut into names at ", " and at " and ". A name that holds either (a "Jr." after a
+    comma, a firm of two names) would be read as two people, and its record refused for want of a
+    year of death for each half. That errs to the safe side, and no credit of the record is such a
+    name; the first that is needs a rule here, and the same rule in the data test's own reckoning.
+    """
+    credit = text(record.get('artist'))
+    names = [name.strip() for name in re.split(r', | and ', credit)]
+    return None if credit == ARTIST_NOT_NAMED or not credit or names[-1] == 'others' else names
+
+
+def last_counted(record, people):
+    """Whom the line under the credit names on the artist ground, of `people` (pairs of a name and a year of death).
+
+    Where the record says who drew the plate, the line counts those who drew it, and names the one of
+    them who died last. Someone else the source names beside them, the author of the plate's book for
+    one, is counted only where the record names no one who drew the plate: then the line counts
+    everyone. None where none of `people` is counted.
+    """
+    names = drew(record)
+    counted = [person for person in people if names is None or person[0] in names]
+    return max(counted, key=lambda person: person[1]) if counted else None
+
+
 def ground_problems(record):
     """What the record's ground still needs, each naming the field."""
     ground = record.get('ground')
@@ -333,7 +364,9 @@ def ground_problems(record):
             found.append('"evidence.last" and "evidence.died": who of the artists died last, and the year')
         elif died > ARTIST_DIED_BY:
             found.append(f'"evidence.died": {last} died in {died}, less than 100 years ago')
-        # "The artist died more than 100 years ago" has to hold for everyone the source names.
+        # "The artist died more than 100 years ago" is said of the one the line names: who died last of
+        # those who drew the plate (last_counted()). Nobody else the record has a year of death for may
+        # have died later than that year allows either: read_problems() holds every year of "read.died".
         field, people = text(says.get('artist')), says.get('people') or []
         if names == 'one':
             if not (field == text(record.get('artist')) == last):
@@ -342,15 +375,15 @@ def ground_problems(record):
         elif names == 'linked':
             if not people or ' / '.join(str(person[0]) for person in people) != field:
                 found.append(f'"pageSays.people": the life dates of everyone in {field!r}, in that order')
-            elif [last, died] != list(max(people, key=lambda person: person[1])):
-                found.append('"evidence.last" and "evidence.died": not the person in "pageSays.people" who died last')
+            elif [last, died] != list(last_counted(record, people) or []):
+                found.append(NOT_THE_LAST.format('pageSays.people'))
         elif names == 'printed':
             # The names are those the plate itself prints: who drew it and who put it on stone.
             listed = [person[0] for person in people if isinstance(person, list) and len(person) == 2]
             if not listed or len(listed) != len(people):
                 found.append('"pageSays.people": everyone the plate prints as its artist, each with the year of death')
-            elif [last, died] != list(max(people, key=lambda person: person[1])):
-                found.append('"evidence.last" and "evidence.died": not the person in "pageSays.people" who died last')
+            elif [last, died] != list(last_counted(record, people) or []):
+                found.append(NOT_THE_LAST.format('pageSays.people'))
             elif sorted(listed) != sorted(entry.get('who') for entry in (record.get('read') or {}).get('died') or []):
                 found.append('"read.died": one entry for each person in "pageSays.people", and for nobody else')
             if not any(entry.get('on') == 'plate' for entry in (record.get('read') or {}).get('artist') or [] if isinstance(entry, dict)):
@@ -604,11 +637,22 @@ def read_problems(record):
                                        for entry in read.get('name') or [] if isinstance(read.get('name'), list)):
         found.append('"read.name": the name the plate prints for its bird, marked "on": "plate"')
     if record.get('ground') == 'artist' and not found:
+        years = [(entry.get('who'), entry.get('died')) for entry in read['died']]
+        unread = [name for name in drew(record) or [] if name not in dict(years)]
         if not any(entry.get('who') == evidence.get('last') and entry.get('died') == evidence.get('died')
                    and str(evidence.get('died')) in entry['words'] for entry in read['died']):
             found.append('"read.died": the words that give the year in "evidence.died" for the person in "evidence.last"')
-        elif any(not isinstance(entry.get('died'), int) or entry['died'] > evidence['died'] for entry in read['died']):
-            found.append('"evidence.last" and "evidence.died": not the person in "read.died" who died last')
+        elif any(not isinstance(died, int) for who, died in years):
+            found.append('"read.died": the year of death of each person, as a number under "died"')
+        elif unread:
+            found.append(f'"read.died": the year of death of {unread[0]}, whom the credit names as the one who drew the plate')
+        elif [evidence.get('last'), evidence.get('died')] != list(last_counted(record, years) or []):
+            found.append(NOT_THE_LAST.format('read.died'))
+        else:
+            # The line names one of those who drew the plate. A year the record holds for anyone else,
+            # the author of the plate's book for one, still keeps the plate off this ground when it is
+            # too late: nothing comes onto the ground by being left out of the line.
+            found += [f'"read.died": {who} died in {died}, less than 100 years ago' for who, died in years if died > ARTIST_DIED_BY]
     return found
 
 
@@ -946,8 +990,8 @@ def credit(record):
         'scan': record['scan'].get('cite') or record['scan'].get('by'),
         'page': record['scan']['page'],
         'ground': ground,
-        # Who died last of the artists, for the artist ground; beside a ground that rests on a year,
-        # the painter who is known to have died less than 100 years ago.
+        # For the artist ground, who died last of those who drew the plate (last_counted()); beside a
+        # ground that rests on a year, the painter who is known to have died less than 100 years ago.
         'last': evidence.get('last') if ground == 'artist' else (evidence.get('painter') or {}).get('who'),
         'died': evidence.get('died') if ground == 'artist' else (evidence.get('painter') or {}).get('died'),
         # The source's record of the book states no rights, or nothing but a copyright notice of the
