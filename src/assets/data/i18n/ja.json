@@ -2086,12 +2086,6 @@
     "Every visit is counted without cookies by GoatCounter: the site you came from and your country.": {
       "Translated": "\u3059\u3079\u3066\u306e\u8a2a\u554f\u306f GoatCounter \u304c Cookie \u3092\u4f7f\u308f\u305a\u306b\u30ab\u30a6\u30f3\u30c8\u3057\u307e\u3059\u3002\u5bfe\u8c61\u306f\u3001\u3069\u306e\u30b5\u30a4\u30c8\u304b\u3089\u6765\u305f\u304b\u3068\u3001\u30a2\u30af\u30bb\u30b9\u5143\u306e\u56fd\u3067\u3059\u3002"
     },
-    "It also counts the kind of page you open and each {name} game started and finished.": {
-      "Translated": "\u958b\u3044\u305f\u30da\u30fc\u30b8\u306e\u7a2e\u985e\u3068\u3001{name} \u306e\u30b2\u30fc\u30e0\u306e\u958b\u59cb\u3068\u7d42\u4e86\u3082\u30ab\u30a6\u30f3\u30c8\u3057\u307e\u3059\u3002"
-    },
-    "Every game is counted without cookies at its start and its end, with the puzzle's number alone.": {
-      "Translated": null
-    },
     "Edited for Wingsearch: {what}": {
       "Translated": null
     },
@@ -2780,6 +2774,15 @@
       "Translated": null
     },
     "Coast: Natural Earth, public domain.": {
+      "Translated": null
+    },
+    "It also counts the kind of page you open.": {
+      "Translated": null
+    },
+    "A visit to {name}, a game's guesses and how it ends are counted too.": {
+      "Translated": null
+    },
+    "Counted without cookies: a guess's number and result, how a game ended. No bird, nothing typed.": {
       "Translated": null
     },
     "There is no page about this bird yet. Anyone can propose one.": {

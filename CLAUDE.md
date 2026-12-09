@@ -171,9 +171,21 @@ and `src/app/store/filter-choice.spec.ts` holds what a click in such a row does 
 the request,
 when it is sent and when not,
 the host a visitor came from,
-the names of a page view and of a game of Birdle,
+Birdle's own line,
+the names of a guess of a game of Birdle and of a game's end,
+everything that can ever be sent as a list made from the game's limit of guesses,
+the names of a page view,
 the limit of four requests a second,
 and what the question and the footer say with each of the two addresses set and empty (see "The count without cookies").
+`src/app/daily/daily-page.component.spec.ts` holds the puzzle's page,
+and among it what the page tells the count of a game:
+a guess once,
+by its number and by whether it solved the puzzle,
+the two ends,
+and what it tells after a page loaded again,
+results cleared,
+storage refused,
+midnight with the page open and a game that another tab played on.
 The sentence search (see "Reading a search as a sentence") has three:
 `sentence-search.spec.ts` for the parser as plain functions,
 `sentence-search.reducer.spec.ts` for what the reducer does with a reading,
@@ -468,8 +480,10 @@ and looks for the same kinds of slip in all 150 cards of the six packs.
 the two lines of `src/index.html` that hold the count addresses and that no other file names a host of the counter's,
 that no script comes from another host,
 what the service's code reads of the page and that it names no cookie and no store,
-the four sentences about the count,
+the sentences about the count,
 which are rows of every language file and keep their names in every translation,
+that none of them promises a count of every guess,
+that a sentence the site shows no more is in no language file and in no translation memory,
 the notes that `i18n/README.md` has for translators about those rows,
 and that no browser test writes the cookie question's heading itself (see "The count without cookies").
 `test/de-asia-bonus-cards.test.mjs` holds the German bonus cards of the Asia expansion (ids 1039 to 1049) to their two fields (see "Internationalization"):
@@ -1482,8 +1496,13 @@ with no cookie,
 no referrer and nothing kept;
 nothing of the address and nothing from use;
 the host a visitor came from;
+Birdle's own line,
+with the visit of a page that was loaded on Birdle and otherwise the first time Birdle is opened,
+once for a page load;
 the page views and their limit of four a second with a views address,
-and on the build as it is what its own two lines say and nothing else;
+and on the build as it is what its own two lines say and nothing else,
+in the order it leaves,
+through every kind of page and a game of Birdle;
 nothing at a local address,
 under another name,
 in a frame or while the page is hidden;
@@ -1493,7 +1512,15 @@ and the words about the count and the question's place on a first visit (see "Th
 `e2e/count-lines.ts` reads the two count lines of the build under test, once, and says what a build with those lines sends and says.
 Every browser test that finds the cookie question by its heading asks it for the heading (`QUESTION`), and the tests of the build as it is ask it for the requests and the sentences.
 So no browser test changes when a line does, as none changes with the flag of the Fan Art Pack filter, and a build with either line changed is held to its own state by the same tests.
-`e2e/daily.spec.ts` holds what the count is told of a game of Birdle.
+`e2e/daily.spec.ts` holds what the count is told of a game of Birdle:
+a game won,
+a game lost at the limit and a game given up,
+each by its names in the order they leave;
+a page loaded again,
+storage refused,
+results cleared,
+a guess made while the page is out of sight;
+and that nothing of a game goes to a views address.
 `e2e/own-origin.spec.ts` checks the fonts (a first visit asks no other host for anything while the banner waits,
 but,
 under the published name,
@@ -2297,14 +2324,15 @@ the room is as tall as the question there,
 the row of links follows the form in the flow (it is not pulled up while the form holds the question, or it would lie on the question on a window 850 to 1500px wide),
 and only a row taller than the question pushes the links and the cards down.
 The room for everyone else is 300px, which is a question 200px tall with its margin and the links' 64px.
-The question is 234px tall there,
+The question is 254px tall there,
 in every language of the site (see "Cookies, consent, and preferences" for its size),
-so the cards of a first visit start 650px down the page at 1280×800 and those of a visitor who has answered 616px.
+so the cards of a first visit start 670px down the page at 1280×800 and those of a visitor who has answered 616px.
 Until the question had its line about the count without cookies it was 200px tall in English, and the two started alike; in German it was 240px.
-With a views address the question has a sentence more and is 254px tall, 274px in German and Japanese, and the cards of a first visit start that much lower.
+It was 234px while that line was the sentence about visits alone, before the sentence about Birdle came after it.
+With a views address the question has a sentence more and is 274px tall, 254px in Danish, Spanish and Portuguese, and the cards of a first visit start that much lower.
 **When the question leaves the form** (it is answered, or the footer's Cookie settings is opened before it is) the room is the 300px again with the links in its foot,
 and the cards are where every other visitor has them in one step:
-34px further up,
+54px further up,
 in every language.
 Only the panel's opening and closing slide the room.
 That is why the row's `min-height` on a first visit with the panel closed is the keyword `auto` and not `0`: a transition runs from one length to another and never from a keyword.
@@ -4803,7 +4831,7 @@ Everything is in [src/app/daily/](src/app/daily/); the files are small and each 
   and takes away the 12px a link keeps above itself (without that the cards started 12px lower once the question was answered).
   While the search form shows chips under its panel the row is not pulled up: it follows the form in the flow, 12px under the chips (see "Reading a search as a sentence").
   On a first visit the cookie question is in that room, as content of the form, and the row follows the form in the flow instead: pulled up behind the question, a link would lie on it.
-  The question is 34px taller than the room has for it,
+  The question is 54px taller than the room has for it,
   so in a window from 850px wide the cards start that much lower on a first visit than once the question is answered,
   and go up by it in one step at the answer (see "Reading a search as a sentence").
   On a phone the question stands in the flow above the links, and the links and the cards move up when it is answered, as the cards always did there.
@@ -4816,7 +4844,12 @@ Everything is in [src/app/daily/](src/app/daily/); the files are small and each 
   `AppComponent.loadDaily()` imports `daily-page.component` when the address is the puzzle's,
   and everything of the game hangs off that import:
   the components are standalone and nothing in `app.module.ts` names them.
-  What the list's first load holds of the puzzle is the link, the name, the title and five texts (`daily-route.ts`).
+  What the list's first load holds of the puzzle is the link,
+  the name,
+  the title and five texts (`daily-route.ts`),
+  and the game's limit of guesses (`daily-limit.ts`),
+  which the count without cookies reads because the names it sends follow that limit.
+  **The count's service imports nothing else of the game**: the builder moves a file into the first load whole, and with the limit read from `daily-clues.ts` the clues' code came with it.
   Because one chunk is now loaded on demand, the builder splits the first load into two script files (a shared chunk, preloaded from `index.html`, and `main`).
   `build-output.test.mjs` fails if a page names the puzzle's chunk up front.
   The service worker does fetch the chunk by itself (`/*.js` of its `app` group), which is what lets `/birdle` open without a connection.
@@ -5020,12 +5053,13 @@ Everything is in [src/app/daily/](src/app/daily/); the files are small and each 
   in `counted` of `daily-words.ts`,
   what Analytics counts of a game for a visitor who accepted.
   Nothing on the page carries `appAnalyticsEvent`; a card opened over the puzzle, from a row or from the reveal, sends nothing.
-- **The count without cookies is told that a game began and that it ended**,
-  with the puzzle's number,
-  once a views address is set;
-  the build ships without one,
-  and then a game sends nothing (see "The count without cookies").
-  The two sheets say so in `countedAll` of `daily-words.ts`, before the sentence about Analytics, and only while games are counted.
+- **The count without cookies is told a game's guesses and how a game ended that no guess solved**,
+  for every visitor,
+  wherever visits are counted:
+  a guess by its number in the game and by whether it solved the puzzle,
+  and the end of a game that ran out of guesses or was given up (see "The count without cookies").
+  It is told nothing of the bird, of the puzzle's number or of the day, and nothing that was typed.
+  The two sheets say so in `countedAll` of `daily-words.ts`, before the sentence about Analytics, wherever visits are counted.
 - **Words** (`daily-words.ts`):
   every sentence goes through the lookup and is a row of the `Other` sheets (`scripts/daily/add-strings.py`);
   none is translated yet,
@@ -5424,15 +5458,18 @@ The things worth knowing before touching it:
   On a site that counts nothing it has no such line and is the box it was: 347px at the most and, in English, 200px tall, so that the list does not move at the answer.
   Everything below is about the question with its line.
   At 347px that line took three lines of text, four in the longest languages, and the question grew by as much.
-  At 460px the line is two lines in every language of the site and the sentence under it at most four,
+  At 460px the line is three lines in every language of the site,
+  the sentence about visits and after it the sentence about Birdle,
+  and the sentence under it at most four,
   so from 850px the question is one height in all of them:
-  234px,
+  254px,
   where it was 200px in English and up to 240px in translation.
-  On a phone it is as wide as the screen leaves it (385px on a screen of 390px) and 234 to 290px tall by the language,
+  (With the sentence about visits alone the line was two lines and the question 234px.)
+  On a phone it is as wide as the screen leaves it (385px on a screen of 390px) and 254 to 310px tall by the language,
   where it was 200 to 240px;
-  on a screen 320px wide it is 290 to 350px,
+  on a screen 320px wide it is 330 to 390px,
   where it was 220 to 280px.
-  With a views address it has one sentence more: 254px from 850px (274px in German and Japanese) and 274 to 310px on a screen of 390px.
+  With a views address it has one sentence more: 274px from 850px (254px in Danish, Spanish and Portuguese), 274 to 330px on a screen of 390px and 350 to 410px on one of 320px.
   **The two choices are `#005a00` and not `darkgreen`.**
   The picture the question stands on has a darker patch at its lower left,
   where the choices are,
@@ -5444,8 +5481,8 @@ The things worth knowing before touching it:
   From 850px the room under the closed panel is then the 300px it is for every other visitor,
   with the two links in its foot,
   which has 200px for the question;
-  the question is 234px tall there in every language,
-  and the list goes up by those 34px;
+  the question is 254px tall there in every language,
+  and the list goes up by those 54px;
   the list is at its place in one step,
   as it was when the question was a sibling of the form.
   On a phone the links and the list go up to the panel in one step.
@@ -5469,13 +5506,16 @@ Every visit to the published site is counted,
 for every visitor,
 whatever they answered about Google Analytics:
 [src/app/count.service.ts](src/app/count.service.ts) sends one request to GoatCounter's `/count` address when a page is first seen.
-That request is the whole count: no script of the counter's is loaded, and Google's tag and this service know nothing of each other.
+Birdle is counted on a line of its own, and of a game of Birdle a guess and how the game ended, by requests of the same kind to the same address.
+Those requests are the whole count: no script of the counter's is loaded, and Google's tag and this service know nothing of each other.
 
 - **The addresses are two lines of `src/index.html`, and stand nowhere else.**
-  `<meta name="count-visits">` holds this site's own counter, which counts visits: with its "Sessions" on, one browser name behind one internet address is one visit in eight hours.
-  `<meta name="count-views">` is for a second counter, one that several sites share and that counts every request it is sent: page views by kind, and Birdle's games.
-  **It ships empty, so nothing is sent for a page view or for a game.**
+  `<meta name="count-visits">` holds this site's own counter, which counts visits, Birdle and what is told of a game.
+  With its "Sessions" on, one browser name behind one internet address is one visit in eight hours, and is counted once in that time for each other name it sends.
+  `<meta name="count-views">` is for a second counter, one that several sites share and that counts every request it is sent: page views by kind.
+  **It ships empty, so nothing is sent for a page view.**
   Putting `https://navarog.goatcounter.com/count` into it switches those on.
+  **Nothing of Birdle's own line or of a game goes to it**, set or empty.
   Emptying `count-visits` switches the whole count off, whatever the other line says, and the pages then say nothing about a count.
   **Either line is the whole change: nothing else in the repository names the state a build is in.**
   The pages' words follow the lines,
@@ -5503,15 +5543,26 @@ That request is the whole count: no script of the counter's is loaded, and Googl
 - **What is sent** is a `POST` without a body,
   its fields in the address:
   `p`,
-  which is `/` for a visit;
+  which is `/` for a visit,
+  `/birdle` for Birdle's own line,
+  and a name for a guess,
+  a game's end or a page view;
   `r`,
-  on a visit,
+  on a visit and on Birdle's line of a page that was loaded on Birdle,
   the site the visitor came from;
-  `e=true` on a page view or a game;
+  `e=true` on a guess,
+  a game's end or a page view,
+  which tells the counter that the name is an event and no path;
   and `b=153` from an automated browser (`navigator.webdriver`),
   which the counter answers and does not count.
-  With a views address a page view is `wingsearch-view-list`, `-card`, `-rulings` or `-birdle`, and a game of Birdle is `wingsearch-birdle-start-<number>` and `wingsearch-birdle-finish-<number>`.
-  The names carry the site because the address is shared.
+  A guess is `birdle-try-<n>-unsuccessful` or `birdle-try-<n>-successful`, with its number in the game from 1, and a game that no guess solved ends as `birdle-out-of-tries` or `birdle-gave-up`.
+  A solved game has its last guess's `-successful` and no other end.
+  The names follow `GUESS_LIMIT`:
+  `count.service.spec.ts` makes the list of everything that can be sent from that limit (with eight guesses, sixteen names of a guess, the two ends and the two paths),
+  and holds the service to it whatever it is handed.
+  **No name holds a bird, the puzzle's number, a day or anything typed**: the one digit in a name is the number of a guess.
+  With a views address a page view is `wingsearch-view-list`, `-card`, `-rulings` or `-birdle`.
+  Those names carry the site because that address is shared; the visits address is the site's own, and its names carry none.
   The request is made with `credentials: 'omit'` and `referrerPolicy: 'no-referrer'`: the browser sends no cookie with it, keeps none from the answer, and names no page in a `Referer` header.
   What a browser adds by itself is the internet address it connects from (from which the counter takes the country),
   its own name (`User-Agent`),
@@ -5519,7 +5570,10 @@ That request is the whole count: no script of the counter's is loaded, and Googl
   and the header `Origin`,
   which names the site's host.
 - **The service is never handed an address, a title or a card.**
-  `AppComponent` tells it the kind of page, one of four words (`pageKind`), and Birdle's page the puzzle's number.
+  `AppComponent` tells it the kind of page, one of four words (`pageKind`).
+  Birdle's page tells it the number of a guess and whether that guess solved the puzzle (`guessed()`), and how a game ended that no guess solved, one of two words (`ended()`).
+  A number that is no whole number from 1 to the game's limit sends nothing, and neither does any other word for an end.
+  **Every word that is sent is written in the service**: nobody hands it a name.
   Of the page's own address it reads the host name and the origin.
   Of the page the visitor came from it keeps the host (`https://www.example.com`),
   nothing where that is this site itself,
@@ -5536,26 +5590,56 @@ That request is the whole count: no script of the counter's is loaded, and Googl
   the referring page's address) and looks for it in every request.
   **Handing the service anything else, or adding a field, changes what the pages may truthfully say** (the last point).
 - **A visit is counted when the page is first seen**, once for each page that is loaded: a tab opened in the background is no visit until it is looked at (`visibilityState`).
+- **Birdle's own line is the path `/birdle`,
+  once for a page load**,
+  when Birdle is first in sight:
+  with the visit where the page was loaded on Birdle,
+  and otherwise the first time the router arrives at Birdle.
+  **The visit's `/` is sent for every page load, Birdle's too.**
+  So `/` goes on meaning a visit to the site, as it did before Birdle had a line, and `/birdle` says how many of those visits opened Birdle.
+  The line names the site the visitor came from, as `/` does, only where the page was loaded on Birdle: a visitor who went there from the list came to Birdle from this site.
+  It is a path and no event, it does not wait for a views address, and Birdle opened a second time after the same load sends nothing.
 - **A page view is a route, never a keystroke.**
   The page a load opens is a view, sent with the visit.
   After that a card that is opened is one, another card again, and the list, the rules question page and Birdle are one each time they take the screen from another of the three.
   A card that closes over the page it was opened from is none: that page never left.
   Nothing typed, no filter and no step through the history of one page is a view, because none of them moves the router to another kind of page.
   A card opened over Birdle is none either (it adds a history entry and no route), and an address `/card/<id>` that names no card is still counted as `card`.
-- **Birdle keeps "once" itself.**
-  `DailyPageComponent` tells the service at the first guess of a day's puzzle and in `finish()`,
-  which runs when a game ends while the page is open:
-  solved,
-  out of guesses or given up,
-  and the name does not say which.
-  A page loaded again draws the game from its record and calls neither.
-  The views address counts every request, so two players behind one internet address whose browsers have the same name are two games, which a counter that kept "once" itself would take for one.
-  Nothing is stored for it (the bits of `DayRecord.e` are Analytics' own), so a game is counted a second time where the browser refuses storage and the page is loaded and played again.
-  For as long as a page is open it tells each of the two once for a puzzle (`toldGames`).
-  So results cleared and the day's game played again on the same page are not counted again,
-  and a game whose results were cleared half-way has its end counted when it is played to it:
-  a start that was sent is not left without its finish.
-  Results cleared and the page loaded again are a second start, and a second finish if that game is played to its end: the record is what the clearing removes, and nothing else is kept that could say.
+- **Birdle keeps "once" itself, from the game's own record.**
+  `DailyPageComponent` tells the service after each guess that the game took (`countGuess`) and when a game is given up (`countGivenUp`).
+  The last wrong guess of a game that ran out of guesses is followed by the game's end, as a second request.
+  The page draws "Give up" only once a guess was made, so no visitor's game ends before its first guess.
+  What the game does not take (a bird that was guessed before, a guess after the end) is no guess and is told as none.
+  A page loaded again draws the game from its record and tells nothing of it: the next guess is told by its number.
+  **Nothing is stored for the count** (the bits of `DayRecord.e` are Analytics' own).
+  For as long as a page is open it remembers for each puzzle how many guesses were told and whether the game is over (`told`),
+  and what it remembers of a puzzle begins at what the game's record holds the first time the page asks:
+  at a guess,
+  at a give-up,
+  or when the results are cleared,
+  before the record goes.
+  So results cleared and the day's game played again on the same page tell no number of a guess a second time,
+  and nothing once a game of that puzzle has ended there;
+  a game whose results were cleared half-way tells the guesses beyond those that were told,
+  and how it ends,
+  but for one that is solved at a guess whose number was told,
+  which tells nothing more (the guess that solved it has that number, and a solved game has no other end);
+  a new day's puzzle on a page that was left open over midnight is told from its first guess,
+  by the same names,
+  with no second `/birdle`;
+  and a game that another tab played on is told from where its record stands.
+  A guess made while the page is out of sight is told like any other once the page has been seen; a page that was never in sight has no visit, and tells nothing of a game either.
+  Results cleared and the page loaded again are a game told from its first guess,
+  and so is a game in a browser that refuses storage once the page is loaded again:
+  the record is what could say,
+  and it is gone.
+  So is a game on a page that had told nothing of the puzzle when another tab played it and cleared the results.
+  **The counter counts visitors, not requests.**
+  With "Sessions" on it counts a name once for one browser name behind one internet address in eight hours.
+  So its figures say how many such visitors made a first guess, a fourth, or gave up, and not how many guesses were made: a name that such a visitor sends again in that time adds nothing.
+  And what a page does not tell is in no figure: a game that is played again on the same page after the results were cleared can be solved without a `-successful`.
+  That is how the counter is described; no test and nothing else in the repository has tried it against a counter.
+  So **no sentence a page shows says more than that these things are counted**: none says "every guess" or "each guess", and `test/count.test.mjs` fails on one that does.
 - **Never more than four requests in a second.**
   The counter takes four requests a second from one internet address and browser name and refuses the fifth, and a browser writes a refused request to the console.
   `inTurn` lets four leave in any second and a tenth and sends the rest when there is room; past sixteen that wait, the newest are dropped.
@@ -5581,29 +5665,54 @@ That request is the whole count: no script of the counter's is loaded, and Googl
   so its lines are made alike in length (`text-wrap: balance`):
   broken where the width ends,
   its last line was the one word "country.".
-  With a views address a second sentence follows in both places (`COUNT_WORDS.views`), and Birdle's how-to-play and results sheets get one of their own (`countedAll` in `daily-words.ts`).
+  A second sentence follows in both places, about Birdle (`COUNT_WORDS.puzzle`): a visit to it, a game's guesses and how it ends are counted too.
+  With a views address the sentence about kinds of pages stands between the two (`COUNT_WORDS.views`).
+  Birdle's how-to-play and results sheets have a sentence of their own wherever visits are counted (`countedAll` in `daily-words.ts`):
+  a guess's number and result,
+  how a game ended,
+  no bird and nothing typed.
+  **Each sentence of the line is an element of its own** (`countLines()`),
+  in the question and in the footer,
+  so that each says for itself whether it is English:
+  nine languages have the sentence about visits and none has the two others,
+  and a mark on the whole line would call the translated sentence English,
+  or the English ones the language's.
   With no visits address the question has the heading it always had, and its size (see "Cookies, consent, and preferences"), and no page speaks of a count.
   **A visitor must never read that something is counted while it is not, nor the reverse.**
-  So no sentence about kinds of pages or about Birdle's games is drawn while `count-views` is empty, and a sentence that is drawn says only what the service sends.
+  So no sentence about kinds of pages is drawn while `count-views` is empty, none about Birdle while `count-visits` is, and a sentence that is drawn says only what the service sends.
   A local build, which sends nothing, shows what the published site says, because it is the same build.
   No page links to the counter, and no sentence offers a look at the numbers: the counts are the owner's.
-  The four sentences are rows of the `Other` sheets, from `scripts/count/strings.json` by `scripts/count/add-strings.py`, which works as the plates' script does.
-  `i18n/README.md` tells translators about them: a note for each row, where Birdle's sentence stands, and that the rows say exactly what the site sends and nothing of who can see the counts.
+  The five sentences are rows of the `Other` sheets, from `scripts/count/strings.json` by `scripts/count/add-strings.py`, which works as the plates' script does.
+  **A sentence that is reworded gets a new key**,
+  and its old key is listed under `retired` in `strings.json` with why:
+  the script takes its row out of the template and of every language's workbook,
+  with the translations in it.
+  Two went that way when a game came to be counted by its guesses:
+  the sentence about page views,
+  which also spoke of games started and finished and which nine languages had translated,
+  and Birdle's sentence about a game's start and end with the puzzle's number.
+  `i18n/README.md` tells translators about the rows:
+  a note for each,
+  where Birdle's sentence stands and the five things it says,
+  that the rows say exactly what the site sends,
+  that none says "every guess" or "each guess",
+  and nothing of who can see the counts.
   The script does not write that file.
   **A merge that takes the workbooks and the language files from `master` takes those 23 files and not the folder**, or the notes go with it, as they did once; `test/count.test.mjs` fails then.
-  The three of the question and the footer are translated in the nine languages that have the rest of the question translated,
+  The heading and the sentence about visits are translated in the nine languages that have the rest of the question translated,
   by machine,
   read by no native speaker;
   Lithuanian and Turkish show them in English,
   as they show the question's other paragraph.
-  Birdle's sentence is English in every language, like every sentence of Birdle.
+  The sentence about kinds of pages and the sentence about Birdle are English in every language, and say so, until a translator has their rows.
+  Birdle's sentence in its sheets is English in every language, like every sentence of Birdle.
   It is two lines of the how-to-play sheet on a phone 390px wide, and with them the sheet still shows all it says on a screen 844px tall.
   A third line, which a longer sentence was, cut the sheet's last sentence off behind its button there; on a smaller phone the sheet scrolls with or without the sentence.
   The question and the footer read them through a method (`heading()`, `counted()`), not `| translate`, because both are on screen before the language file arrives.
-  The second sentence names Birdle,
+  The sentence about Birdle names it,
   and Birdle's name is no row of the sheets (see "The daily puzzle"):
   its row has the place `{name}`,
-  `countLine()` puts the name in after the translation,
+  `countLines()` puts the name in after the translation,
   and a translation that has lost the place is not used.
   `test/count.test.mjs` holds each translation to the names of its sentence (Google Analytics, GoatCounter, the place of Birdle's name).
 

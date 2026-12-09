@@ -28,8 +28,8 @@ export class DailyHelpComponent {
   readonly w = useWords()
   readonly words = WORDS
   readonly name = DAILY_NAME
-  /** Whether every game is counted without cookies: the sheet says so only where it is. */
-  readonly countsGames = inject(CountService).countsViews
+  /** Whether a game is counted without cookies, which it is wherever visits are: the sheet says so only where it is. */
+  readonly countsGames = inject(CountService).countsVisits
   readonly limit = GUESS_LIMIT
   readonly hintAfter = HINT_AFTER
   /** Opened by itself for a newcomer: the button then says "Start guessing". */

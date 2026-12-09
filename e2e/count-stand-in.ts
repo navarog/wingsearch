@@ -52,6 +52,12 @@ export interface Counted {
   context: BrowserContext
   /** Every request to a host of the counter's, in order. */
   counts: Count[]
+  /**
+   * The address of each of them, in the order the browser made them: written down the moment a
+   * request arrives here, before anything of it is read. `counts` holds a request once its headers
+   * have been read, so two requests that leave in the same moment can stand there either way round.
+   */
+  arrived: string[]
   /** Every request to one of Google's hosts, and the hits Google's stand-in tag sent. */
   google: string[]
   hits: URLSearchParams[]
@@ -67,6 +73,8 @@ export interface Counted {
   consoleErrors: string[]
   /** What was counted, as `address field=value …` for each request. */
   said(): string[]
+  /** The same from `arrived`: in the order the browser made the requests, also where two left in one moment. */
+  inOrder(): string[]
   /** The same without the mark of an automated browser, which every request of a test carries. */
   plain(): string[]
 }
@@ -114,8 +122,10 @@ export async function counted(browser: Browser, local: string, visit: Visit = {}
   const served = new URL(local)
   const context = await browser.newContext({ ...device(), serviceWorkers: worker ? 'allow' : 'block', ...more, baseURL: shownAt })
   const told: Counted = {
-    page: null, context, counts: [], google: [], hits: [], others: [], written: [], errors: [], consoleErrors: [],
+    page: null, context, counts: [], arrived: [], google: [], hits: [], others: [], written: [], errors: [], consoleErrors: [],
     said: () => told.counts.map(({ to, fields }) => [to, ...Object.entries(fields).map(([name, value]) => `${name}=${value}`)].join(' ')),
+    inOrder: () => told.arrived.map(address => new URL(address))
+      .map(url => [url.origin + url.pathname, ...[...url.searchParams].map(([name, value]) => `${name}=${value}`)].join(' ')),
     plain: () => told.said().map(count => count.replace(/ b=153$/, '')),
   }
   if (consent) await context.addCookies([{ name: 'consent', value: consent, url: shownAt }])
@@ -123,6 +133,7 @@ export async function counted(browser: Browser, local: string, visit: Visit = {}
   const count = async (route: Route) => {
     const request = route.request()
     const url = new URL(request.url())
+    told.arrived.push(request.url())
     told.counts.push({
       to: url.origin + url.pathname, url: request.url(), method: request.method(),
       fields: Object.fromEntries(url.searchParams), headers: await request.allHeaders(), body: request.postData(),

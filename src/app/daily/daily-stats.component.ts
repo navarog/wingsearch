@@ -29,8 +29,8 @@ export class DailyStatsComponent {
 
   readonly w = useWords()
   readonly words = WORDS
-  /** Whether every game is counted without cookies: the sheet says so only where it is. */
-  readonly countsGames = inject(CountService).countsViews
+  /** Whether a game is counted without cookies, which it is wherever visits are: the sheet says so only where it is. */
+  readonly countsGames = inject(CountService).countsVisits
   readonly asking = signal(false)
   readonly done = signal(false)
   /** The longest bar is the most frequent number of guesses. */
