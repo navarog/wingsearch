@@ -3,8 +3,12 @@
         <!-- While visits are counted without cookies the question is about Google Analytics alone, and
         says first what is counted either way. With no count it is the question it always was. -->
         <strong id="consent-heading" [appEnglish]="english(headingWords)">{{ heading() }}</strong>
-        @if (counted(); as line) {
-            <p class="counted" [appEnglish]="countedInEnglish()">{{ line }}</p>
+        @if (counting) {
+            <p class="counted">
+                @for (said of counted(); track $index) {
+                    <span [appEnglish]="said.english">{{ said.text }}</span>@if (!$last) {&ngsp;}
+                }
+            </p>
         }
         <p class="text" [appEnglish]="english('If you accept, Google Analytics counts visits and which features get used. Your language and expansion settings are kept in cookies on this device either way.')"
             >{{ t('If you accept, Google Analytics counts visits and which features get used. Your language and expansion settings are kept in cookies on this device either way.') }}</p>

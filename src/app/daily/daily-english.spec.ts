@@ -110,7 +110,7 @@ describe('DailyPageComponent in another language', () => {
     ? { ...card, 'Common name': 'Fischadler', translated: ['Common name'] } : { ...card, translated: [] })
   const osprey = cards.find(card => card['Common name'] === 'Fischadler')
 
-  // `countsGames`: whether the build counts the puzzle's games without cookies, which the two sheets then say.
+  // `countsGames`: whether the build counts without cookies, a game's guesses with the visits, which the two sheets then say.
   function open(state: object = elsewhere(cards), countsGames = false) {
     const [year, month, day] = dateOf(TODAY).split('-').map(Number)
     jasmine.clock().mockDate(new Date(year, month - 1, day, 12))
@@ -124,7 +124,10 @@ describe('DailyPageComponent in another language', () => {
       providers: [
         provideMockStore({ initialState: state }), provideRouter([]), TranslatePipe,
         { provide: AnalyticsService, useValue: { counting, sendEvent: () => undefined } },
-        { provide: CountService, useValue: { countsVisits: countsGames, countsViews: countsGames, birdle: () => undefined } },
+        {
+          provide: CountService,
+          useValue: { countsVisits: countsGames, countsViews: false, guessed: () => undefined, ended: () => undefined },
+        },
       ],
     })
     store = TestBed.inject(MockStore)
@@ -188,7 +191,7 @@ describe('DailyPageComponent in another language', () => {
     expect(all('app-daily-stats .sure, app-daily-stats .clear-yes, app-daily-stats .clear-no').map(english)).toEqual([true, true, true])
   })
 
-  // On a build that counts games without cookies both sheets have a sentence more, a row like the others.
+  // On a build that counts without cookies both sheets have a sentence more, a row like the others.
   it('marks the sentence about the count without cookies in both sheets, and not once the language has it', () => {
     open(elsewhere(cards), true)
     const lines = () => all('app-daily-help .counted-all, app-daily-stats .counted-all')

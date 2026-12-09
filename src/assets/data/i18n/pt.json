@@ -6024,12 +6024,6 @@
     "Every visit is counted without cookies by GoatCounter: the site you came from and your country.": {
       "Translated": "Cada visita \u00e9 contada sem cookies pelo GoatCounter: o site de onde voc\u00ea veio e o seu pa\u00eds."
     },
-    "It also counts the kind of page you open and each {name} game started and finished.": {
-      "Translated": "Ele tamb\u00e9m conta o tipo de p\u00e1gina que voc\u00ea abre e cada partida de {name} iniciada e terminada."
-    },
-    "Every game is counted without cookies at its start and its end, with the puzzle's number alone.": {
-      "Translated": null
-    },
     "Edited for Wingsearch: {what}": {
       "Translated": null
     },
@@ -6715,6 +6709,15 @@
       "Translated": null
     },
     "Coast: Natural Earth, public domain.": {
+      "Translated": null
+    },
+    "It also counts the kind of page you open.": {
+      "Translated": null
+    },
+    "A visit to {name}, a game's guesses and how it ends are counted too.": {
+      "Translated": null
+    },
+    "Counted without cookies: a guess's number and result, how a game ended. No bird, nothing typed.": {
       "Translated": null
     },
     "These pictures are plates from old bird books and, where a credit says so, newer pictures by their makers, each in the public domain or under a free licence that its credit names. Open a bird to see its picture whole, with its credit under it.": {

@@ -1,7 +1,7 @@
 import { readFileSync } from 'node:fs'
 import { join } from 'node:path'
 import { BrowserContext, Locator, Page } from '@playwright/test'
-import { COUNTS, LINE, MORE, QUESTION, SAYS } from './count-lines'
+import { COUNTS, LINE, MORE, PUZZLE_ROW, QUESTION, SAYS } from './count-lines'
 import { test, expect, openFilters } from './fixtures'
 import { fromOwnServer } from './own-server'
 
@@ -275,8 +275,14 @@ test('in German the sentence about a book\'s name for the bird and the list\'s s
   await english(list.locator('li .fact', { hasText: name }), 'the sentence in the bird\'s row without a German row')
 })
 
-test('in German the lines about the count without cookies are marked where the language lacks them', async ({ page, context }) => {
+test('in German the lines about the count without cookies are marked sentence by sentence, each where the language lacks it', async ({ page, context }) => {
   test.skip(!COUNTS.visits, 'this build counts nothing without cookies, and says nothing of a count')
+  // The sentences of the line, each an element of its own, with what each says of its language.
+  const marks = (line: Locator) => line.locator('> span').evaluateAll(sentences => sentences.map(sentence =>
+    [sentence.getAttribute('lang'), sentence.getAttribute('dir')].filter(Boolean).join(' ')))
+  // The sentences that came after the first are rows no language has today: emptied by name, so
+  // that the test is the same on the day a translator fills one.
+  await germanWith(context, { [MORE]: null, [PUZZLE_ROW]: null })
   // A first visit by a link that names the language: the question is on the page.
   await page.goto('?lang=de')
   await expect(page.locator('html')).toHaveAttribute('lang', 'de')
@@ -285,23 +291,31 @@ test('in German the lines about the count without cookies are marked where the l
   const footer = page.locator('span.counted')
   await expect(question.locator('.counted')).toBeVisible()
   await expect(footer).toHaveCount(1)
-  // The German file has the line's first sentence, and the heading: neither is marked.
-  await expect(question.locator('.counted')).not.toContainText(LINE)
+  // The German file has the heading and the line's first sentence: neither is marked. A sentence
+  // it lacks is English in the middle of that line, and says so by itself.
   await own(question.locator('#consent-heading'))
-  await own(question.locator('.counted'))
-  await own(footer)
+  const later = SAYS.sentences.slice(1)
+  for (const line of [question.locator('.counted'), footer]) {
+    await expect(line.locator('> span')).toHaveCount(SAYS.sentences.length)
+    await expect(line.locator('> span').first()).not.toHaveText(LINE)
+    await expect(line.locator('> span').last()).toHaveText(later.at(-1))
+    await expect.poll(() => marks(line)).toEqual(['', ...later.map(() => 'en ltr')])
+    // The line itself says nothing: a mark on it would be the language of the German sentence too.
+    await own(line)
+  }
 
-  // The same visit in a German that lacks them. The puzzle's name is put into the second sentence
-  // after the translation, so its row is the sentence with the name's place.
-  await germanWith(context, { [QUESTION]: null, [LINE]: null, [MORE.replace('Birdle', '{name}')]: null })
+  // The same visit in a German that lacks them all. The puzzle's name is put into its sentence
+  // after the translation, so that sentence's row is the sentence with the name's place.
+  await germanWith(context, { [QUESTION]: null, [LINE]: null, [MORE]: null, [PUZZLE_ROW]: null })
   await page.reload()
   await expect(page.locator('html')).toHaveAttribute('lang', 'de')
   await expect(question.locator('#consent-heading')).toHaveText(QUESTION)
   await english(question.locator('#consent-heading'))
-  await expect(question.locator('.counted')).toHaveText(SAYS.line)
-  await english(question.locator('.counted'))
-  await expect(footer).toHaveText(SAYS.line)
-  await english(footer)
+  for (const line of [question.locator('.counted'), footer]) {
+    await expect(line.locator('> span')).toHaveText(SAYS.sentences)
+    await expect(line).toHaveText(SAYS.line)
+    await expect.poll(() => marks(line)).toEqual(SAYS.sentences.map(() => 'en ltr'))
+  }
   // The sentence under them is a row the language still has.
   await own(question.locator('.text'))
 })
