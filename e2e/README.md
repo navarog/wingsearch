@@ -2372,7 +2372,7 @@ No bird of the build has a map of sightings, and the way into the repository ref
 So the tests answer the page's requests for the sightings' files themselves ([made-up-sightings.ts](made-up-sightings.ts)),
 with files that `scripts/bird-side/sightings/made_up_site.py` makes when a test first asks,
 once for each worker,
-into a folder of temporary files outside the repository and outside every build (the program refuses any other place).
+into a folder of temporary files outside the repository and outside every build (the program refuses any other place, and a folder that holds files it did not write).
 **`serveMadeUp()` is the one door, and it lays the words "Made-up counts, not data" over every such map**, as a style of the tests' own.
 The tool's own band is a rectangle and a line of text inside the picture,
 which the site's lists do not hold,
@@ -2405,12 +2405,20 @@ the arrows at 1440,
 1000 and 761px,
 on a bird whose page has a plate and on one whose page has none,
 because the sheet's margin differs with both (in the sheet's margin, beside the views and not over them, going round);
+an arrow at the middle of the lower of the bird's two maps in either view,
+at 1440,
+1000,
+928 and 761px,
+for every bird with both maps (two whose maps are square, two whose maps are twice as wide as high, and the Trumpeter Swan, whose two maps have two shapes);
 which face draws the arrows' signs and the chips' words;
 on a phone no arrow,
 a finger that goes sideways turning the frame and one that goes up or down scrolling the page (the touches are the browser's own, sent through its debugging interface);
 the keyboard through the chips,
 the arrows and the range view's controls,
 and the line a screen reader is told;
+a box of the range view that is opened from the keyboard and still open when a key on a chip turns the frame,
+which is closed with its view,
+so that one Escape leaves the card;
 where the keyboard goes when a finger or an arrow turns the frame away from the view that had it;
 the page of a bird without the part;
 a first visit with the cookie question unanswered at 1280x800,

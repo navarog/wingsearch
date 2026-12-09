@@ -228,14 +228,17 @@ on a later page of a visit too,
 the frame in the Range section with its two chips,
 the range view as the bird's file has it,
 the arrows going round,
+the shape of the lower of the two maps told to the stylesheet for the arrows' place,
 a finger that goes sideways and one that scrolls,
 where the keyboard goes when its view is no longer shown,
+an open box of the view that goes closed with it,
 the lands of the world in the page once and going with the view,
 a bird with one of the two maps,
 a piece that is refused whole,
 and the frame's six words following the language.
 `bird-card-detail.component.spec.ts` holds the page to asking for a bird's sightings by its scientific name,
 to handing the part both answers once both are known,
+to waiting for a map no longer than the page's own three seconds,
 and to a map that stands alone at the end of the sheet of a bird without the part.
 A spec that builds `SearchComponent`,
 `AppEffects` or `ViewAddressService` must provide `ADDRESS_BAR` (`FakeAddressBar` in `src/app/view-address.fake.ts`),
@@ -672,6 +675,8 @@ The scripts are plain Python with no package and make no request; on a machine w
 part of `npm run test:pages`,
 holds the build to serving the repository's files of the sightings byte for byte and no other,
 to no file that holds a made-up map or says a word of made-up counts,
+to no file outside the sightings' own folder that holds a map of sightings at all,
+with those words or without,
 to no page that names a file of the sightings or holds a chip,
 an arrow or a second map,
 and to a service worker that lists none of the files.
@@ -1129,9 +1134,15 @@ and nothing but what stands under the Range section moving at a switch;
 the range view being the markup of the bird's own file;
 the arrows in the sheet's margin at four widths,
 on a bird whose page has a plate and on one whose page has none;
+an arrow at the middle of the lower of the bird's two maps,
+whichever view is on,
+for birds whose maps are square,
+twice as wide as high and of two shapes;
 that the arrows' signs and the chips' words are drawn by a face the site serves;
 a finger that goes sideways and one that scrolls the page;
 the keyboard and what a screen reader is told;
+a box of the range view that is open when the keyboard turns the frame,
+which is closed with its view;
 a bird without the part,
 whose page ends with the map alone under its heading;
 a first visit at 1280,
@@ -4099,12 +4110,21 @@ What is here is the tool that draws the maps, the one way they come in, the chec
   Two chips above the frame, real buttons in a group named "Map" that say which is on with `aria-pressed`, as the rows of filter buttons do.
   They are not tabs: tabs promise that the arrow keys go from one to the other and that one stop of the Tab key holds them all, and no other control of the site works so.
   From 761px an arrow stands at either side, in the sheet's margin, so that a view is as wide with them as without: buttons named "Previous map" and "Next map", which go round the two views.
+  They stand at the middle of the lower of the bird's two maps, at one height whichever view is on, so that the arrow that was pressed stays under the pointer.
+  A bird's two maps need not have one shape, because the tool picks the frame of a map of sightings by its own rule; where they have one, that is the middle of both.
+  The frame tells the stylesheet the shape (`--mf-ratio`, from the maps' own `viewBox`),
+  and the stylesheet has the width of a map from 761px:
+  620px where the part sets a map over its words and 510px where it sets them side by side.
+  **A change of the part's style sheet that makes a map another width there needs those two numbers changed** (`--mf-map-wide` in `map-frame.scss`);
+  `e2e/map-two-views.spec.ts` measures the arrows against the maps at four widths and fails until they are.
   Their signs are text in the site's own face (`‹` and `›` in Jost): the site draws no arrows of its own.
   On a narrower screen there are no arrows, and a finger that goes sideways over the views turns the frame (48px at least, and half as far again sideways as up or down).
   The views say `touch-action: pan-y pinch-zoom`, so a drag that goes up or down is the browser's, which scrolls the page and tells the frame that the touch is no longer its own.
   A mouse does not turn the frame by dragging: it selects the words under it.
   Every control is 44px high.
   After a switch a `role="status"` line says "Map shown: Range (books)" to a screen reader, and when the view that had the keyboard is no longer shown the keyboard goes to the chip of the view that is.
+  A box behind a small "i" of the range view stands after the part, outside the frame, so a switch closes every open box of the view it turns away.
+  A press on a chip closes such a box by the browser's own doing; a key on a chip does not, and the box lay over the map of sightings.
   The view that comes in slides the last of its way, in 0.2 s, and not for a visitor who asked for less motion.
 - **The map of either view stands at one place, and the frame is as tall as the view that is on.**
   The piece's heading stands beside its map on a wide screen and under it on a narrow one, so that the two maps cover each other and the eye stays where it was.
@@ -4135,9 +4155,10 @@ What is here is the tool that draws the maps, the one way they come in, the chec
   no list of the site holds either,
   so a made-up piece as the tool writes it is refused by the page.
   The browser tests answer a page with files that `scripts/bird-side/sightings/made_up_site.py` makes when they run,
-  into a folder of temporary files (it refuses a folder inside a repository or a build).
+  into a folder of temporary files (it refuses a folder inside a repository or a build, and a folder that holds files it did not write).
   Those files hold the piece without its band, with the words in its heading and in its picture's description, and `e2e/made-up-sightings.ts` lays the words over every such map.
   The way in refuses a made-up record, the check names a made-up piece planted in the data, and `tools/card-pages/bird-sightings.test.mjs` fails on a build that holds one.
+  That test also fails on a map of sightings in any file of the build outside the sightings' own folder, whatever the file says of its counts: a made-up file can lose its words, and its markup stays.
 - **The fixed words** (the chips,
   the arrows' names,
   the group's name,
