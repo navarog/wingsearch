@@ -18,8 +18,9 @@
 // - A browser lays a `maskable` icon that has transparent pixels "onto a solid fill (e.g., white)
 //   of the user agent's choice" (W3C, Web Application Manifest, "Icon masks and safe zone",
 //   https://www.w3.org/TR/appmanifest/), so a transparent icon's ground is the platform's choice.
-// - A launcher may cut a `maskable` icon down to a circle of 40% of its width about its middle
-//   (the same section). The drawing lies inside that circle as it is, so there it has its own size.
+// - A `maskable` icon may be cut down to its safe zone, a circle about its middle with a radius
+//   of two fifths of its width (the same section). The drawing lies inside that circle as it
+//   is, so there it has its own size.
 //   An icon for `any` purpose is shown as it is, so there the shapes are a quarter larger.
 // - iOS takes the page's `apple-touch-icon`, and "The background of the icon is not transparent"
 //   is what it should be ("Does not provide a valid apple-touch-icon",
@@ -45,8 +46,8 @@ export const FAVICON = 'src/favicon.ico'
  * A name has to begin with a digit, or angular.json does not copy the file into the build, and
  * a changed icon gets a new name: a browser may not look again at an address it knows.
  * The drawing is 512 units wide, and its farthest drawn point is 197 units from the middle.
- * As it is (1/1) that is 0.385 of the width, inside the safe zone of a maskable icon (0.40);
- * a quarter larger (5/4) it is 0.481, inside the circle that touches the tile's edges.
+ * As it is (1/1) that is 0.385 of the width, inside the safe zone of a maskable icon (a radius
+ * of 0.40); a quarter larger (5/4) it is 0.481, inside the circle that touches the tile's edges.
  */
 export const ICONS = [
   { name: '192-any-perch.png', size: 192, scale: [5, 4] },

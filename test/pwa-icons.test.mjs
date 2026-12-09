@@ -135,7 +135,7 @@ function pictureFaults(what, picture, size, ground, { masked, behind }) {
   }
   if (clear) faults.push(`${what}: ${clear} pixel(s) are not opaque. ${behind} puts a colour of its own behind them, and the drawing was chosen on its own ground`)
   if (masked && pastZone) {
-    faults.push(`${what}: ${pastZone} pixel(s) outside the safe zone (a circle of ${SAFE} of the width about the middle) are not the ground's colour: a mask may cut the drawing there`)
+    faults.push(`${what}: ${pastZone} pixel(s) outside the safe zone (a circle about the middle with a radius of ${SAFE} of the width) are not the ground's colour: a mask may cut the drawing there`)
   }
   // The drawing has to be seen on its ground. Its brown is what tells it from the ground (the bird's
   // body, the field's rim); its beak and its teal are close to the ground and are not counted.
@@ -470,7 +470,7 @@ test('a fault of each kind is found', () => {
   says(asItWas, [FAVICON, 'is not what scripts/images/pwa-icons.mjs makes'])
   // A drawing that reaches past the safe zone: one dark pixel in a corner of a maskable file, and the same in a plain one, which may have it.
   const corner = data => { data[0] = data[1] = data[2] = 0 }
-  says(faults(withFile(state, maskable, changed(state.file(maskable), corner))), [maskable, 'outside the safe zone'])
+  says(faults(withFile(state, maskable, changed(state.file(maskable), corner))), [maskable, 'outside the safe zone', 'with a radius of 0.4 of the width'])
   assert.ok(!faults(withFile(state, plain, changed(state.file(plain), corner))).some(fault => fault.includes('safe zone')))
   // A ground that is not the manifest's, and a ground as dark as the drawing's lines: opaque, inside the zone, and nothing to see.
   says(faults(manifest(m => { m.background_color = '#000000' })), ['not the ground\'s colour'])
