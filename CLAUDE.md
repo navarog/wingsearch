@@ -2229,16 +2229,21 @@ the room is as tall as the question there,
 the row of links follows the form in the flow (it is not pulled up while the form holds the question, or it would lie on the question on a window 850 to 1500px wide),
 and only a row taller than the question pushes the links and the cards down.
 The room for everyone else is 300px, which is a question 200px tall with its margin and the links' 64px.
-The question is 254px tall there,
-in every language of the site (see "Cookies, consent, and preferences" for its size),
-so the cards of a first visit start 670px down the page at 1280×800 and those of a visitor who has answered 616px.
+The question is 274px tall there,
+and 294px in German,
+Japanese,
+Polish and Ukrainian (see "Cookies, consent, and preferences" for its size),
+so the cards of a first visit start 690px down the page at 1280×800,
+710px in those four languages,
+and those of a visitor who has answered 616px.
 Until the question had its line about the count without cookies it was 200px tall in English, and the two started alike; in German it was 240px.
 It was 234px while that line was the sentence about visits alone, before the sentence about Birdle came after it.
-With a views address the question has a sentence more and is 274px tall, 254px in Danish, Spanish and Portuguese, and the cards of a first visit start that much lower.
+It was 254px in every language while the sentence about Birdle was the line's last, before the sentence about the controls came after it.
+With a views address the question has a sentence more and is 294px tall, 314px in Japanese, and the cards of a first visit start that much lower.
 **When the question leaves the form** (it is answered, or the footer's Cookie settings is opened before it is) the room is the 300px again with the links in its foot,
 and the cards are where every other visitor has them in one step:
-54px further up,
-in every language.
+74px further up,
+and 94px in those four languages.
 Only the panel's opening and closing slide the room.
 That is why the row's `min-height` on a first visit with the panel closed is the keyword `auto` and not `0`: a transition runs from one length to another and never from a keyword.
 With `0` there the room slid from nothing to 300px when the question left, and the cards jumped up to the panel and came down again over 225 ms.
@@ -4607,7 +4612,8 @@ Everything is in [src/app/daily/](src/app/daily/); the files are small and each 
   and takes away the 12px a link keeps above itself (without that the cards started 12px lower once the question was answered).
   While the search form shows chips under its panel the row is not pulled up: it follows the form in the flow, 12px under the chips (see "Reading a search as a sentence").
   On a first visit the cookie question is in that room, as content of the form, and the row follows the form in the flow instead: pulled up behind the question, a link would lie on it.
-  The question is 54px taller than the room has for it,
+  The question is 74px taller than the room has for it,
+  94px in four of the languages,
   so in a window from 850px wide the cards start that much lower on a first visit than once the question is answered,
   and go up by it in one step at the answer (see "Reading a search as a sentence").
   On a phone the question stands in the flow above the links, and the links and the cards move up when it is answered, as the cards always did there.
@@ -5241,18 +5247,21 @@ The things worth knowing before touching it:
   On a site that counts nothing it has no such line and is the box it was: 347px at the most and, in English, 200px tall, so that the list does not move at the answer.
   Everything below is about the question with its line.
   At 347px that line took three lines of text, four in the longest languages, and the question grew by as much.
-  At 460px the line is three lines in every language of the site,
-  the sentence about visits and after it the sentence about Birdle,
-  and the sentence under it at most four,
-  so from 850px the question is one height in all of them:
-  254px,
-  where it was 200px in English and up to 240px in translation.
-  (With the sentence about visits alone the line was two lines and the question 234px.)
-  On a phone it is as wide as the screen leaves it (385px on a screen of 390px) and 254 to 310px tall by the language,
+  At 460px the line is four lines in eight languages of the site and five in German,
+  Japanese,
+  Polish and Ukrainian:
+  the sentence about visits,
+  after it the sentence about Birdle and last the sentence about the controls,
+  which is English in every language.
+  The sentence under it is at most four lines, so from 850px the question is 274px tall, and 294px in those four languages, where it was 200px in English and up to 240px in translation.
+  (With the sentence about visits alone the line was two lines and the question 234px.
+  With the sentence about Birdle as its last the line was three lines and the question 254px, in every language.)
+  On a phone it is as wide as the screen leaves it (385px on a screen of 390px) and 294 to 334px tall by the language,
   where it was 200 to 240px;
-  on a screen 320px wide it is 330 to 390px,
+  on a screen 320px wide it is 370 to 430px,
   where it was 220 to 280px.
-  With a views address it has one sentence more: 274px from 850px (254px in Danish, Spanish and Portuguese), 274 to 330px on a screen of 390px and 350 to 410px on one of 320px.
+  There the cards of a first visit start below the first screen of a phone 568px tall in every language (595 to 655px down the page).
+  With a views address it has one sentence more: 294px from 850px (314px in Japanese), 314 to 350px on a screen of 390px and 390 to 450px on one of 320px.
   **The two choices are `#005a00` and not `darkgreen`.**
   The picture the question stands on has a darker patch at its lower left,
   where the choices are,
@@ -5264,8 +5273,9 @@ The things worth knowing before touching it:
   From 850px the room under the closed panel is then the 300px it is for every other visitor,
   with the two links in its foot,
   which has 200px for the question;
-  the question is 254px tall there in every language,
-  and the list goes up by those 54px;
+  the question is 274px tall there,
+  294px in four of the languages,
+  and the list goes up by those 74 or 94px;
   the list is at its place in one step,
   as it was when the question was a sibling of the form.
   On a phone the links and the list go up to the panel in one step.
