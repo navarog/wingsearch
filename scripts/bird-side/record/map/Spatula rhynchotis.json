@@ -1,0 +1,48 @@
+{
+ "bird": "Spatula rhynchotis",
+ "fills": [
+  {
+   "area": "AU-NSW",
+   "kind": "lives",
+   "words": "New South Wales",
+   "fact": "map1"
+  },
+  {
+   "area": "AU-SA",
+   "kind": "lives",
+   "words": "South Australia",
+   "fact": "map2"
+  },
+  {
+   "area": "AU-WA",
+   "kind": "lives",
+   "words": "much more rare in Western Australia",
+   "fact": "map3"
+  },
+  {
+   "area": "AU-TAS",
+   "kind": "lives",
+   "words": "more abundant in Tasmania",
+   "fact": "map4"
+  },
+  {
+   "area": "NZL",
+   "kind": "lives",
+   "words": "New Zealand",
+   "fact": "mapw1",
+   "source": "wikipedia"
+  }
+ ],
+ "not_drawn": [
+  {
+   "words": "Swan River",
+   "why": "listed as one of the “countries” of the bird; no area of the map’s set has that name, and the same sentence goes on to speak of Western Australia, which is filled",
+   "fact": "nd1"
+  },
+  {
+   "words": "the islands in Bass’s Straits",
+   "why": "islands named only by the strait they lie in; no area of the map’s set has that name",
+   "fact": "nd2"
+  }
+ ]
+}

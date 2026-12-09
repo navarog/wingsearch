@@ -1,0 +1,53 @@
+{
+ "bird": "Rhipidura leucophrys",
+ "fills": [
+  {
+   "area": "su-AUS",
+   "kind": "lives",
+   "words": "found in every part of Australia yet visited by Europeans",
+   "fact": "map1"
+  },
+  {
+   "area": "su-PNX",
+   "kind": "lives",
+   "words": "New Guinea",
+   "fact": "mapw1",
+   "source": "wikipedia"
+  },
+  {
+   "area": "ID-PA",
+   "kind": "lives",
+   "words": "New Guinea",
+   "fact": "mapw1",
+   "source": "wikipedia"
+  },
+  {
+   "area": "ID-PB",
+   "kind": "lives",
+   "words": "New Guinea",
+   "fact": "mapw1",
+   "source": "wikipedia"
+  },
+  {
+   "area": "SLB",
+   "kind": "lives",
+   "words": "the Solomon Islands",
+   "fact": "mapw2",
+   "source": "wikipedia"
+  },
+  {
+   "area": "IDN",
+   "kind": "lives",
+   "words": "Eastern Indonesia",
+   "fact": "mapw3",
+   "source": "wikipedia"
+  }
+ ],
+ "not_drawn": [
+  {
+   "words": "With the exception of Van Diemen’s Land",
+   "why": "the book makes it the exception to where the bird had been found",
+   "fact": "nd1"
+  }
+ ]
+}

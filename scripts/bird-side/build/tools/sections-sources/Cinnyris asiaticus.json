@@ -1,0 +1,26 @@
+{
+ "bird": "Cinnyris asiaticus",
+ "files": {
+  "sections/wikipedia/Purple_sunbird.html": {
+   "url": "https://en.wikipedia.org/wiki/Purple_sunbird",
+   "fetched": "2026-12-07T12:49:19Z",
+   "bytes": 221543,
+   "sha256": "2c135f2788e313b5a3a0c441a1b04f1b3e274fd046f0f2eee830180e6cc264fb",
+   "licence": "CC BY-SA 4.0"
+  },
+  "sections/wikidata/Q1797393.json": {
+   "url": "https://www.wikidata.org/wiki/Special:EntityData/Q1797393.json",
+   "fetched": "2026-12-05T05:50:19Z",
+   "bytes": 126400,
+   "sha256": "e1bdd503ce08384b2ea66e3e0fc657a6c68d09d9bb7d29647e9c02a080fd9a33",
+   "licence": "CC0 1.0"
+  },
+  "sections/wikidata/Q1797393.html": {
+   "url": "https://www.wikidata.org/wiki/Q1797393",
+   "fetched": "2026-12-07T12:49:45Z",
+   "bytes": 453502,
+   "sha256": "0fa759d87e959591bb62a7bdf292fc3fa3866ee2947c3650c392be7c1bde90a4",
+   "licence": "CC0 1.0"
+  }
+ }
+}

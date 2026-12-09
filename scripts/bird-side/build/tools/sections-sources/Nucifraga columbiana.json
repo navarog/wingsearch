@@ -1,0 +1,26 @@
+{
+ "bird": "Nucifraga columbiana",
+ "files": {
+  "sections/wikipedia/Clark%27s_nutcracker.html": {
+   "url": "https://en.wikipedia.org/wiki/Clark%27s_nutcracker",
+   "fetched": "2026-12-07T12:49:50Z",
+   "bytes": 302102,
+   "sha256": "599be9e5d1ed01488c845b5db06a6855efa2609c4ec3c83926a369292733c977",
+   "licence": "CC BY-SA 4.0"
+  },
+  "sections/wikidata/Q1142785.json": {
+   "url": "https://www.wikidata.org/wiki/Special:EntityData/Q1142785.json",
+   "fetched": "2026-12-05T02:40:11Z",
+   "bytes": 137057,
+   "sha256": "67bb4017efa31db7c2a706260f93f5b01fa22b3e19eeac2731ff0e786abbc89a",
+   "licence": "CC0 1.0"
+  },
+  "sections/wikidata/Q1142785.html": {
+   "url": "https://www.wikidata.org/wiki/Q1142785",
+   "fetched": "2026-12-07T12:50:16Z",
+   "bytes": 495560,
+   "sha256": "2c858e4ee302f22871efae962d4dfd0db8acdd7ed5e65b30b40cb4c1b0f57a9f",
+   "licence": "CC0 1.0"
+  }
+ }
+}

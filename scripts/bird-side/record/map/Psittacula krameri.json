@@ -1,0 +1,52 @@
+{
+ "bird": "Psittacula krameri",
+ "fills": [
+  {
+   "area": "LKA",
+   "kind": "lives",
+   "words": "an inhabitant of all the dry low-country parts of Ceylon",
+   "fact": "map1"
+  },
+  {
+   "area": "su-INX",
+   "kind": "lives",
+   "words": "common throughout all India",
+   "fact": "map2"
+  },
+  {
+   "area": "MMR",
+   "kind": "lives",
+   "words": "In Burmah it is likewise common",
+   "fact": "map3"
+  },
+  {
+   "area": "PAK",
+   "kind": "lives",
+   "words": "Pakistan",
+   "fact": "mapw1",
+   "source": "wikipedia"
+  }
+ ],
+ "not_drawn": [
+  {
+   "words": "introduced into the Andaman Islands by Col. Tytler, but Mr. Hume says it has now entirely disappeared",
+   "why": "people brought the bird there, the book says, and it is gone again: no place where it lives",
+   "fact": "nd4"
+  },
+  {
+   "words": "North-eastern Africa",
+   "why": "a part of a continent, told by a direction; the book names no land in it",
+   "fact": "nd1"
+  },
+  {
+   "words": "Senegambia",
+   "why": "the book says only, in one line, that the bird is also found there",
+   "fact": "nd3"
+  },
+  {
+   "words": "extends down the peninsula to the latitude of Penang",
+   "why": "a limit: the book says how far down the peninsula the bird extends",
+   "fact": "nd2"
+  }
+ ]
+}

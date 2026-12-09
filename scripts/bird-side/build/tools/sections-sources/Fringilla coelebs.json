@@ -1,0 +1,26 @@
+{
+ "bird": "Fringilla coelebs",
+ "files": {
+  "sections/wikipedia/Eurasian_chaffinch.html": {
+   "url": "https://en.wikipedia.org/wiki/Eurasian_chaffinch",
+   "fetched": "2026-12-07T12:26:09Z",
+   "bytes": 364571,
+   "sha256": "78c95436a22efa113c9ed3a7220e85ebbceba27ae80b71b9e8ba140c4eb90b64",
+   "licence": "CC BY-SA 4.0"
+  },
+  "sections/wikidata/Q25383.json": {
+   "url": "https://www.wikidata.org/wiki/Special:EntityData/Q25383.json",
+   "fetched": "2026-12-05T02:50:40Z",
+   "bytes": 215043,
+   "sha256": "f729d69ff5d69f8cf053273f8d2043c51f461b817d06e0f5643d88e5b7d7bcc8",
+   "licence": "CC0 1.0"
+  },
+  "sections/wikidata/Q25383.html": {
+   "url": "https://www.wikidata.org/wiki/Q25383",
+   "fetched": "2026-12-07T12:26:15Z",
+   "bytes": 763462,
+   "sha256": "03c0a1be996e9ac2b3f780ed5fdc33ed3a84ddc75aa613484563e5b8d4ec52f7",
+   "licence": "CC0 1.0"
+  }
+ }
+}

@@ -1,0 +1,800 @@
+{
+ "bird": "Archilochus colubris",
+ "slug": "ruby-throated-hummingbird",
+ "name": "Ruby-Throated Hummingbird",
+ "sources": {
+  "wikipedia": "Ruby-throated_hummingbird",
+  "wikidata": "Q834843"
+ },
+ "why": [
+  "The lead is the flight over the Gulf of Mexico: the article itself calls it an impressive feat for so light a bird, and it gives the distance, the hours and the weight, so the three stand as figures. No picture of this bird is held, so the page opens with those numbers.",
+  "The 1903 book says little of this bird; it speaks beside the article on the throat, the food, the nest and the names. The map tells the two halves of its year apart: where it breeds and where it winters."
+ ],
+ "parts": [
+  {
+   "part": "lead",
+   "title": "Non-stop over the Gulf",
+   "tiles": [
+    {
+     "line": {
+      "id": "cross1",
+      "say": "On their spring migration, part of these birds fly from Mexico’s Yucatan Peninsula over the Gulf of Mexico. They reach Florida and Louisiana first.",
+      "on": [
+       "wp:Behavior_and_ecology/p2/s1"
+      ]
+     },
+     "big": true
+    },
+    {
+     "figs": [
+      {
+       "kicker": "Flown over water without a stop",
+       "stat": {
+        "id": "km",
+        "fig": "800",
+        "unit": "km",
+        "as": "800 km",
+        "on": [
+         "wp:Behavior_and_ecology/p2/s2"
+        ]
+       }
+      },
+      {
+       "kicker": "Time the crossing takes",
+       "stat": {
+        "id": "hours",
+        "fig": "20",
+        "unit": "hours",
+        "as": "20-hour",
+        "on": [
+         "wp:Behavior_and_ecology/p2/s3"
+        ]
+       }
+      },
+      {
+       "kicker": "An adult’s body weight",
+       "stat": {
+        "id": "g3",
+        "fig": "3",
+        "unit": "g",
+        "as": "3 g",
+        "on": [
+         "wp:Behavior_and_ecology/p2/s2"
+        ]
+       }
+      }
+     ]
+    },
+    {
+     "line": {
+      "id": "cross2",
+      "say": "To get ready for the Gulf crossing these tiny birds can double the fat they carry, researchers found. On the way no food or water is to be had, and they burn the whole of that store.",
+      "on": [
+       "wp:Behavior_and_ecology/p2/s3"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "size",
+   "title": "Size and look",
+   "tiles": [
+    {
+     "figs": [
+      {
+       "kicker": "How long",
+       "stat": {
+        "id": "len",
+        "fig": "7–9",
+        "unit": "cm",
+        "as": "7 to 9 cm",
+        "on": [
+         "wp:Description/p1/s1"
+        ]
+       }
+      },
+      {
+       "kicker": "Wings spread",
+       "stat": {
+        "id": "span",
+        "fig": "8–11",
+        "unit": "cm",
+        "as": "8 to 11 cm",
+        "on": [
+         "wp:Description/p1/s1"
+        ]
+       }
+      }
+     ]
+    },
+    {
+     "ruler": {
+      "rows": [
+       {
+        "of": "len",
+        "label": "Its length"
+       },
+       {
+        "of": "span",
+        "label": "Its wings, spread",
+        "kind": "span"
+       },
+       {
+        "label": "Its bill",
+        "stat": {
+         "id": "bill",
+         "fig": "2",
+         "unit": "cm",
+         "as": "up to 2 cm",
+         "on": [
+          "wp:Description/p1/s4"
+         ],
+         "q": "up to"
+        },
+        "other": true
+       }
+      ]
+     }
+    },
+    {
+     "ruler": {
+      "rows": [
+       {
+        "label": "Its weight can be",
+        "stat": {
+         "id": "weight",
+         "fig": "2–6",
+         "unit": "g",
+         "as": "2 to 6 g",
+         "on": [
+          "wp:Description/p1/s2"
+         ]
+        }
+       },
+       {
+        "label": "A male, on average",
+        "stat": {
+         "id": "w-m",
+         "fig": "3.4",
+         "unit": "g",
+         "as": "3.4 g",
+         "on": [
+          "wp:Description/p1/s2"
+         ]
+        }
+       },
+       {
+        "label": "A female, on average",
+        "stat": {
+         "id": "w-f",
+         "fig": "3.8",
+         "unit": "g",
+         "as": "3.8 g",
+         "on": [
+          "wp:Description/p1/s2"
+         ]
+        },
+        "other": true
+       }
+      ],
+      "note": "Wikipedia calls the female slightly larger than the male."
+     }
+    },
+    {
+     "line": {
+      "id": "look1",
+      "say": "Grown birds are metallic green on top and greyish white underneath, and their wings are nearly black. The grown male has a throat patch that shines ruby red, edged narrowly with velvety black along the top. From many angles its red looks dull black.",
+      "on": [
+       "wp:Description/p1/s3",
+       "wp:Description/p3/s2",
+       "wp:Description/p3/s3"
+      ]
+     },
+     "more": {
+      "id": "look2",
+      "say": "The female’s throat is white, either plain or with a light marking of dusky streaks or dots. A 1903 book has it “sometimes specked with dusky”.",
+      "on": [
+       "wp:Description/p3/s4",
+       "look2"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "habitat",
+   "tiles": [
+    {
+     "line": {
+      "id": "hab1",
+      "say": "It breeds in gardens and orchards, along the edges of forests, and in forests of pine and of deciduous trees.",
+      "on": [
+       "wp:Distribution_and_habitat/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "hab2",
+      "say": "The female builds her nest in a sheltered spot, in a tree or a shrub. The trees she favours are usually deciduous: hackberry, poplar, birch, hornbeam or oak, for example. Pines have been used too.",
+      "on": [
+       "wp:Distribution_and_habitat/p1/s2",
+       "wp:Breeding/p3/s2"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "food",
+   "tiles": [
+    {
+     "line": {
+      "id": "food1",
+      "say": "Its main food is nectar, from flowers and from trees in flower, together with spiders and small insects.",
+      "on": [
+       "wp:Food_and_feeding/p1/s1"
+      ]
+     },
+     "more": {
+      "id": "food1b",
+      "say": "A 1903 book: it “feeds on insects and sweets of flowers”.",
+      "on": [
+       "food1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "food2",
+      "say": "It feeds at flowers with a long tongue that can be stretched out. Insects it catches in flight, or picks off leaves, bark, flowers and spiders’ webs.",
+      "on": [
+       "wp:Food_and_feeding/p1/s5"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "food3",
+      "say": "Now and then its diet may also include the sugar-rich sap of trees, taken from the wells of sapsuckers.",
+      "on": [
+       "wp:Food_and_feeding/p1/s4"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "nesting",
+   "tiles": [
+    {
+     "figs": [
+      {
+       "kicker": "Eggs in a clutch",
+       "stat": {
+        "id": "clutch-book",
+        "word": "nest1",
+        "from": "eggs 2",
+        "to": "eggs 2"
+       },
+       "whose": "A 1903 book’s words."
+      },
+      {
+       "kicker": "Broods in a summer",
+       "stat": {
+        "id": "broods",
+        "fig": "1–2",
+        "unit": "broods",
+        "as": "one to two broods",
+        "on": [
+         "wp:Breeding/p4/s1"
+        ]
+       }
+      }
+     ]
+    },
+    {
+     "ruler": {
+      "rows": [
+       {
+        "label": "Days the chicks are brooded",
+        "stat": {
+         "id": "brooded",
+         "fig": "12–14",
+         "unit": "days",
+         "as": "12 to 14 days",
+         "on": [
+          "wp:Breeding/p4/s2"
+         ]
+        }
+       },
+       {
+        "label": "Days old at leaving the nest",
+        "stat": {
+         "id": "fledge",
+         "fig": "18–22",
+         "unit": "days",
+         "as": "18 to 22 days",
+         "on": [
+          "wp:Breeding/p4/s4"
+         ]
+        },
+        "other": true
+       }
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nest1",
+      "say": "The nest is usually built on a small tree limb that slopes downward, 3.1 to 12.2 m above the ground. It is made of bud scales held together with spider silk, with lichen outside and a lining of fibres such as animal hair and plant down.",
+      "on": [
+       "wp:Breeding/p3/s1",
+       "wp:Breeding/p3/s4"
+      ]
+     },
+     "more": {
+      "id": "nest1b",
+      "say": "A 1903 book calls it “a beautiful structure, of downy substances, stuccoed with lichens outside”.",
+      "on": [
+       "nest1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "eggs1",
+      "say": "A female lays two white eggs (the range is 1 to 3), each about 12.9 mm by 8.5 mm.",
+      "on": [
+       "wp:Breeding/p4/s1"
+      ]
+     }
+    },
+    {
+     "card": {
+      "id": "card-nest",
+      "card": "nest"
+     },
+     "label": "On the game card, the nest is:"
+    }
+   ]
+  },
+  {
+   "part": "behaviour",
+   "tiles": [
+    {
+     "line": {
+      "id": "beh1",
+      "say": "It lives alone. Grown birds are not social, except during courtship, which is over in a few minutes, and the female looks after her young as well. Toward other hummingbirds both sexes are aggressive at any age: they may defend a territory, such as a place to feed, and attack and chase those that come into it.",
+      "on": [
+       "wp:Behavior_and_ecology/p1/s1",
+       "wp:Behavior_and_ecology/p1/s2",
+       "wp:Behavior_and_ecology/p1/s3",
+       "wp:Behavior_and_ecology/p1/s4"
+      ]
+     },
+     "more": {
+      "id": "beh1b",
+      "say": "A 1903 book has it “generally seen hovering about flowers, sometimes in flocks”.",
+      "on": [
+       "habitat1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "hover",
+      "say": "The wing can turn almost 180°, which lets the bird fly backward as well as forward and hover in mid-air. While a hummingbird hovers, its wings make up to 80 beats a second.",
+      "on": [
+       "wp:Flight/p1/s3",
+       "wp:Flight/p4/s3"
+      ]
+     },
+     "more": {
+      "id": "torpor",
+      "say": "When it gets colder, above all on cold nights, the birds may save energy by going into a torpor in which the body cools down.",
+      "on": [
+       "wp:Behavior_and_ecology/p4/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "court",
+      "say": "To court a female that enters his territory, a male performs a “dive display”: he rises 2.45–3.1 m above her and 1.52–1.82 m to each side of her. If she perches, he starts to fly very fast level arcs under 0.5 m in front of her.",
+      "on": [
+       "wp:Breeding/p2/s2",
+       "wp:Breeding/p2/s3",
+       "wp:Breeding/p2/s4"
+      ]
+     }
+    },
+    {
+     "wp": {
+      "id": "tik",
+      "wpq": "wp:Vocalization/p2/s1",
+      "from": "the male makes",
+      "to": "with his wings"
+     },
+     "lead_in": "During his courtship displays, in Wikipedia’s words"
+    }
+   ]
+  },
+  {
+   "part": "range",
+   "map": {
+    "fills": [
+     {
+      "area": "su-USB",
+      "kind": "breeds",
+      "word": {
+       "id": "map1",
+       "word": "habitat1",
+       "from": "U. S.",
+       "to": "U. S."
+      },
+      "why": {
+       "id": "map1w",
+       "quote": "habitat1",
+       "from": "breeds from Florida to Labrador",
+       "to": "breeds from Florida to Labrador"
+      }
+     }
+    ],
+    "not_drawn": [
+     {
+      "word": {
+       "id": "nd3",
+       "word": "habitat1",
+       "from": "Eastern N. Am.",
+       "to": "Eastern N. Am."
+      },
+      "why": "a part of a continent, for which the map’s set has no area"
+     },
+     {
+      "word": {
+       "id": "nd1",
+       "word": "habitat1",
+       "from": "extends N. to the Fur Countries",
+       "to": "breeds from Florida to Labrador"
+      },
+      "why": "limits and ends of the range (“N. to”, “W. to”, “S. to”, “from … to …”): the names say how far it reaches each way and between which ends the bird breeds; they are not places of their own, and no area of the map’s set is named the Fur Countries, the Great Plains or Veragua"
+     }
+    ]
+   },
+   "which": {
+    "id": "which",
+    "say": "The United States (without Alaska and Hawaii) is filled whole for the book’s “U. S.”, though the book means the east and ends the range at the Great Plains. The book’s “Eastern N. Am.”, its limits to the north, west and south, and the two ends between which it has the bird breed are not drawn. Canada and the winter lands are filled for sentences of Wikipedia’s.",
+    "on": [
+     "habitat1",
+     "wp:Distribution_and_habitat/p2/s3",
+     "wp:Distribution_and_habitat/p2/s1"
+    ]
+   },
+   "map_wikipedia": [
+    {
+     "area": "CAN",
+     "kind": "breeds",
+     "rule": "part",
+     "word": {
+      "id": "mapw5",
+      "wpw": "wp:Distribution_and_habitat/p2/s3",
+      "from": "southern Canada"
+     }
+    },
+    {
+     "area": "MEX",
+     "kind": "winters",
+     "rule": "part",
+     "word": {
+      "id": "mapw3",
+      "wpw": "wp:Distribution_and_habitat/p2/s1",
+      "from": "southern Mexico"
+     }
+    },
+    {
+     "area": "sub-central-america",
+     "kind": "winters",
+     "rule": "named",
+     "word": {
+      "id": "mapw4",
+      "wpw": "wp:Distribution_and_habitat/p2/s1",
+      "from": "Central America"
+     }
+    },
+    {
+     "area": "sub-caribbean",
+     "kind": "winters",
+     "rule": "named",
+     "word": {
+      "id": "mapw2",
+      "wpw": "wp:Distribution_and_habitat/p2/s1",
+      "from": "the West Indies"
+     }
+    }
+   ],
+   "map_note": {
+    "text": "From a 1903 book: the United States (without Alaska and Hawaii), filled whole though the first line below gives the bird only its east. The other lands are marked for sentences of Wikipedia’s, each whole: of Canada the first line names only the south, and of Panama the second names only the far west. Florida, which the second line below names as a winter land, has no mark of its own: it lies inside the United States, where the book has the bird breed from Florida to Labrador. The book’s “Eastern N. Am.” is not drawn.",
+    "of": [
+     "map1",
+     "nd3",
+     "mapw5",
+     "mapw3",
+     "mapw4",
+     "mapw2",
+     "rng1",
+     "rng2",
+     "rng3"
+    ]
+   },
+   "tiles": [
+    {
+     "line": {
+      "id": "rng1",
+      "say": "It breeds in southern Canada, in Ontario above all, and all through the east of the United States, as far west as the 100th meridian. No hummingbird in the United States has a larger breeding range.",
+      "on": [
+       "wp:Distribution_and_habitat/p2/s3",
+       "wp:Distribution_and_habitat/p1/s3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "rng2",
+      "say": "It is a migrant. Most of the winter it spends in Florida, in Central America and the south of Mexico, as far down as the extreme west of Panama, and in the West Indies. Mexico and Florida are where it is mostly seen at that season.",
+      "on": [
+       "wp:Distribution_and_habitat/p2/s1",
+       "wp:Distribution_and_habitat/p2/s4"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "rng3",
+      "say": "A 1903 book gives eastern North America, especially the United States: north to the Fur Countries, west to the Great Plains, and in winter south to Cuba, Mexico and Veragua. It has the bird breed from Florida to Labrador.",
+      "on": [
+       "habitat1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "conservation",
+   "tiles": [
+    {
+     "status": {
+      "id": "status",
+      "wd": "P141"
+     },
+     "also": {
+      "id": "status-wp",
+      "say": "Least concern too, by the Red List in 2023.",
+      "on": [
+       "wp:Population_and_status/p1/s3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "con1",
+      "say": "Across its breeding range in eastern North America there were 34 to 36 million of these birds as of 2021. No other hummingbird of North America is so numerous.",
+      "on": [
+       "wp:Population_and_status/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "con2",
+      "say": "From 1970 until early in the 21st century its numbers grew substantially. All the same, over the census that was reported in 2021 they declined by 17%.",
+      "on": [
+       "wp:Population_and_status/p1/s2"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "fun",
+   "facts": [
+    {
+     "head": {
+      "id": "ff1",
+      "say": "Along a branch, shuffling is the only way it can move. It can use its feet, though, to scratch-preen.",
+      "on": [
+       "wp:Description/p2/s4"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff2",
+      "say": "People have even come upon its nests on extension cords, on wire and on loops of chain.",
+      "on": [
+       "wp:Breeding/p3/s3"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff3",
+      "say": "Even big hunting animals without a backbone have preyed on it: green darners, orb-weaver spiders and praying mantises. More than once a mantis has been seen to ambush a grown hummingbird at a feeder.",
+      "on": [
+       "wp:Longevity_and_mortality/p2/s6"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "names",
+   "tiles": [
+    {
+     "line": {
+      "id": "nam1",
+      "say": "Carl Linnaeus, the Swedish naturalist, formally described it in 1758 and named it Trochilus colubris.",
+      "on": [
+       "wp:Taxonomy/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam2",
+      "say": "The word colubris comes from the Spanish colibrí, which means hummingbird.",
+      "on": [
+       "wp:Taxonomy/p1/s4"
+      ]
+     },
+     "more": {
+      "id": "nam2b",
+      "say": "A 1903 book calls the word “Latinized from the barbarous colibri”, and adds a second name for the bird: Scrapper.",
+      "on": [
+       "H:s"
+      ]
+     }
+    }
+   ]
+  }
+ ],
+ "status_read": [],
+ "candidates": [
+  {
+   "say": "Elsewhere the article has some migrating birds fly 900 miles without a stop, from Mexico or Panama over the Caribbean and the Gulf of Mexico to the east of the United States.",
+   "on": [
+    "wp:Distribution_and_habitat/p2/s2"
+   ],
+   "why": "a second crossing, given in miles alone and with other starting points; the 800 km stand as the figure, and the doubts say so"
+  },
+  {
+   "say": "On the autumn flight along the Gulf’s northern coast, older birds were heavier and carried more fuel than birds in their first year.",
+   "on": [
+    "wp:Distribution_and_habitat/p3/s1"
+   ],
+   "why": "a finding about ages; the lead tells the fattening in one line"
+  },
+  {
+   "say": "The oldest banded bird on record reached nine years and one month. Males rarely live past 5 years.",
+   "on": [
+    "wp:Longevity_and_mortality/p1/s1",
+    "wp:Longevity_and_mortality/p1/s2"
+   ],
+   "why": "a record by itself; the page was over its length"
+  },
+  {
+   "say": "In spring the males reach the breeding area before the females and set up a territory.",
+   "on": [
+    "wp:Breeding/p2/s1"
+   ],
+   "why": "true of many migrants; the line on courtship was long"
+  },
+  {
+   "say": "The chicks are fed by their mother 1 to 3 times an hour, usually while she hovers.",
+   "on": [
+    "wp:Breeding/p4/s3"
+   ],
+   "why": "the page was over its length"
+  },
+  {
+   "say": "The young get insects, because nectar gives growing birds too little protein.",
+   "on": [
+    "wp:Food_and_feeding/p2/s1"
+   ],
+   "why": "the page was over its length; the main foods stand"
+  },
+  {
+   "say": "Hummingbirds slightly prefer tube-shaped flowers that are red, orange or bright pink.",
+   "on": [
+    "wp:Food_and_feeding/p1/s3"
+   ],
+   "why": "said of hummingbirds, not of this species alone"
+  },
+  {
+   "say": "A hummingbird’s heart can beat up to 1260 times a minute.",
+   "on": [
+    "wp:Behavior_and_ecology/p3/s1"
+   ],
+   "why": "said of hummingbirds; the hovering and the wing beats stand for them"
+  },
+  {
+   "say": "Its calls are fast, squeaky chirps, used mainly as threats.",
+   "on": [
+    "wp:Vocalization/p1/s1"
+   ],
+   "why": "the sound of the wings stands in Wikipedia’s own words; the page was over its length"
+  },
+  {
+   "say": "Linnaeus worked from the earlier accounts of Mark Catesby (1729) and George Edwards (1743). Today the bird stands in the genus Archilochus, which Ludwig Reichenbach set up in 1854.",
+   "on": [
+    "wp:Taxonomy/p1/s2",
+    "wp:Taxonomy/p1/s5"
+   ],
+   "why": "dates of naming, for a specialist"
+  },
+  {
+   "say": "A 1903 book on the male: tail forked, golden-green above, greyish below, the sides green.",
+   "on": [
+    "look1"
+   ],
+   "why": "agrees with the article’s line on the look, which stands"
+  },
+  {
+   "say": "A 1903 book gives the male’s length as 3.25 and his extent as 5.00, and the egg as 0.50 by 0.33.",
+   "on": [
+    "size1",
+    "nest1"
+   ],
+   "why": "the passages name no unit, and a figure without its unit is no measure"
+  },
+  {
+   "say": "Old nests may be used for several seasons; they are repaired every year.",
+   "on": [
+    "wp:Breeding/p3/s6"
+   ],
+   "why": "the page was over its length"
+  },
+  {
+   "say": "In the east of North America no hummingbird is more common; an estimate for 2021 is about 35 million.",
+   "on": [
+    "wp:lead/p1/s2"
+   ],
+   "why": "the fuller sentence, with 34 to 36 million, stands under Conservation"
+  },
+  {
+   "say": "Small, swift birds of prey lead the list of animals that hunt hummingbirds, and blue jays often rob nests.",
+   "on": [
+    "wp:Longevity_and_mortality/p2/s4",
+    "wp:Longevity_and_mortality/p2/s7"
+   ],
+   "why": "two lists of enemies, said of hummingbirds; the fun fact on mantises is of this bird"
+  },
+  {
+   "say": "Once each year, on the grounds where it winters, it moults its feathers.",
+   "on": [
+    "wp:Description/p3/s7"
+   ],
+   "why": "the page was over its length"
+  }
+ ],
+ "not_found": [],
+ "doubts": [
+  "No picture: the cuts on the leaves of the book’s account show parts only and are taken from another work; none is held. The page has no picture and opens with its lead.",
+  "The crossing: one sentence gives 800 km over water without a stop, from the Yucatan Peninsula over the Gulf of Mexico; another speaks of 900 miles without a stop, over the Gulf and the Caribbean, with Mexico or Panama as the start. The article does not say that they are one flight. The first has a metric figure and stands in the lead; the second is given in miles alone and is among the candidates.",
+  "Weights: the crossing’s sentence gives an adult 3 g; the description gives a range of 2 to 6 g and averages of 3.4 g (male) and 3.8 g (female). All four are shown, each under the name its own sentence gives it.",
+  "The clutch: the article’s sentence has females lay two eggs (one to three is the range) and does not use the word clutch; the 1903 book has “eggs 2” after its words on the nest. The figure named “Eggs in a clutch” is the book’s, as printed; the article’s numbers are told in the line on the eggs. The two agree.",
+  "The 1903 book’s measures (the male’s length, extent, wing, tail and bill; the egg) name no unit in their passages and are not shown. The game card prints a wingspan of 10 cm, inside Wikipedia’s 8 to 11 cm; the card’s nest alone is shown.",
+  "Alone or in flocks: the article calls the bird solitary and not social; the 1903 book has it sometimes in flocks about flowers. Both stand under Behaviour, each as its source’s.",
+  "Whose facts: several sentences of the article speak of hummingbirds as a family (flight, heart and breathing, liked colours of flowers, enemies). Of these the page shows one line, on hovering and the wing beats, in the sentences’ own terms (“the bird”, “a hummingbird”); the 1903 book has this very bird hovering about flowers. The sentence on torpor says “they” after a paragraph on hummingbirds; the line says “the birds”. The sentences on the tongue and on tree sap say “the birds” and “their”; the page takes them as said of this bird, whose article it is.",
+  "The map, the book: its range is “Eastern N. Am., especially U. S.”, with limits north (the Fur Countries), west (the Great Plains) and, in winter, south (Cuba, Mexico and Veragua), and it breeds “from Florida to Labrador”. The United States (main part) is filled for “U. S.” by the rule of names, as “Breeds”; the legend’s word rests on the book’s breeding from Florida to Labrador. Canada was first filled for “Eastern N. Am.”, by the ruling of 7 Dec 2026 on those very words. The second reader of round 601 would not have it (the words do not name Canada), so by this half’s own way for that case (the builder’s; not a ruling of the owner’s) the book’s words went into “not drawn”, as a part of a continent for which the map’s set has no area, and Canada is filled from a sentence of the article that names its south (clause “part”). The limits and the two ends are not drawn as places of their own.",
+  "The map, the sentences (S1): the winter lands are Wikipedia’s, all from the one sentence on where the bird is for most of the winter (Florida, which that sentence names too, is not marked; see below): Mexico for its south (clause “part”), Central America (“named”; the map’s area of that name takes in Mexico) and the Caribbean for the West Indies, an older name for those islands. They were first filled for the article’s opening sentence; the second reader of round 601 took its “generally” for a hedge, so the places now rest on the later sentence. That sentence ends the winter range in the far west of Panama; Central America is filled whole, and the line under the map says so.",
+  "Florida: three sentences of the article name it as a winter land; the 1903 book has the bird breed from Florida northward, and the article has it breed all through the east of the United States. An area has one kind on the map. A first build marked Florida “Winters” for the sentence that names it, which painted over the book’s “Breeds” there; the mark was taken out, so that the state stays a breeding land inside the United States, and the line under the map says that the winter in Florida is not marked. The map shows less than the lines say, and stays so.",
+  "Lands named in lines and not filled as places of their own: Ontario (inside Canada), Louisiana (inside the United States), the Yucatan Peninsula (inside Mexico), Panama (inside Central America). Of the book’s limits, Cuba lies inside the Caribbean and Labrador inside Canada; the Fur Countries, the Great Plains and Veragua are no areas of the map’s set. The Gulf of Mexico is a sea. South Carolina, the type locality, and the lands in the title of Catesby’s book are named for other things than the range; no line of the page names them.",
+  "S3: the article has the same category as Wikidata and names the Red List in 2023; Wikidata’s reference is the edition 2021.3. The article’s year stands beside the status as what the article says.",
+  "The decline: the sentence ties the 17% to the census that was reported in 2021 and does not say since when. The line keeps to that.",
+  "Where it breeds: one sentence says through most of the United States’ east and Canada’s south-centre and south-east, another through the east of the United States up to the 100th meridian, with southern Canada and Ontario above all. The first line of Range rests on the second.",
+  "No food pictures: the build holds no picture of nectar or of a flower, the food this bird is known for; a beetle alone under “insects” would show half of its food. The foods are said in lines.",
+  "Wikidata’s only statement beside the status is a range map image, imported from another Wikipedia and without a source of its own: not shown, and nothing was read from it."
+ ]
+}

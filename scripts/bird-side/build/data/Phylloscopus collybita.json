@@ -1,0 +1,976 @@
+{
+ "schema": "bird-side/1",
+ "scientific": "Phylloscopus collybita",
+ "common": "Common Chiffchaff",
+ "card": {
+  "id": 80,
+  "common": "Common Chiffchaff",
+  "set": "european",
+  "points": 3.0,
+  "wingspan_cm": 20,
+  "egg_limit": 3.0,
+  "nest": "ground",
+  "habitats": [
+   "forest",
+   "wetland"
+  ],
+  "food": {
+   "invertebrate": 1,
+   "seed": 1,
+   "fruit": 1
+  },
+  "food_or": true,
+  "food_alt": false,
+  "continents": [
+   "Europe",
+   "Africa"
+  ],
+  "fact_line": "The chiffchaff’s name comes from its song, said to announce the arrival of spring.",
+  "power": "Choose 1-5 birds in this habitat. Tuck 1 [card] from your hand behind each.",
+  "color": "brown",
+  "predator": false,
+  "from": "the site’s repository (github.com/navarog/wingsearch), src/assets/data/master.json at commit a9ccdc7 of its master branch (4 Dec 2026, 18:32 UTC)"
+ },
+ "names": [],
+ "headings": [
+  {
+   "id": "s",
+   "volume": "saunders1899",
+   "leaf": 193,
+   "page": "67",
+   "lines": [
+    [
+     193,
+     2
+    ],
+    [
+     193,
+     3
+    ]
+   ],
+   "parts": [
+    {
+     "leaf": 193,
+     "page": "67",
+     "text_layer": "THE CHIFFCHAFF. Phylloscopus rufus (Bechstein).",
+     "text": "THE CHIFFCHAFF. Phylloscopus rufus (Bechstein).",
+     "differences": []
+    }
+   ],
+   "level": "species",
+   "speaks_of": "“The Chiffchaff”, Phylloscopus rufus (Bechstein): the card's bird under its older name",
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n192/mode/1up",
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  }
+ ],
+ "items": [
+  {
+   "id": "voice1",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 193,
+   "page": "67",
+   "lines": [
+    [
+     193,
+     4
+    ],
+    [
+     193,
+     8
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 193,
+     "page": "67",
+     "text_layer": "The Chiffchaff is the earUest visitor among our spring migrants; the familiar note, from which its name is derived, being sometimes heard at the beginning of March, while a few birds often pass the winter in various sheltered portions of our islands, especially in Devon and Cornwall.",
+     "text": "The Chiffchaff is the earliest visitor among our spring migrants; the familiar note, from which its name is derived, being sometimes heard at the beginning of March, while a few birds often pass the winter in various sheltered portions of our islands, especially in Devon and Cornwall.",
+     "differences": [
+      {
+       "text_layer": "earUest",
+       "scan": "earliest"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n192/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n192/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "range2",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 193,
+   "page": "67",
+   "lines": [
+    [
+     193,
+     12
+    ],
+    [
+     193,
+     15
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 193,
+     "page": "67",
+     "text_layer": "In Scotland it is everywhere much scarcer than the Willow-Wren, and very rare to the north-west of the Great Glen, while merely a straggler to the Outer Hebrides and Orkneys.",
+     "text": "In Scotland it is everywhere much scarcer than the Willow-Wren, and very rare to the north-west of the Great Glen, while merely a straggler to the Outer Hebrides and Orkneys.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n192/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n192/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "habitat1",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 193,
+   "page": "67",
+   "lines": [
+    [
+     193,
+     15
+    ],
+    [
+     193,
+     16
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 193,
+     "page": "67",
+     "text_layer": "In Ireland it breeds in every wooded district.",
+     "text": "In Ireland it breeds in every wooded district.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n192/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n192/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "range3",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 193,
+   "page": "67",
+   "lines": [
+    [
+     193,
+     17
+    ],
+    [
+     193,
+     20
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 193,
+     "page": "67",
+     "text_layer": "In Northern Europe the Chiffchaff ranges in summer to a little above the Arctic circle and as far east as the valley of the Volga, beyond which it is replaced by the Siberian Chiffchaff, Phylloscopus tristis, a rather smaller bird, browner and duller in coloration.",
+     "text": "In Northern Europe the Chiffchaff ranges in summer to a little above the Arctic circle and as far east as the valley of the Volga, beyond which it is replaced by the Siberian Chiffchaff, Phylloscopus tristis, a rather smaller bird, browner and duller in coloration.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n192/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n192/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "habitat2",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 193,
+   "page": "67",
+   "lines": [
+    [
+     193,
+     20
+    ],
+    [
+     193,
+     25
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 193,
+     "page": "67",
+     "text_layer": "Southward, our Chiffchaff is generally distributed in suitable localities as far as the shores and islands of the Mediterranean, and is more or less resident south of the Pyrenees and the Alps; while its numbers are largely augmented at the times of migration and in winter.",
+     "text": "Southward, our Chiffchaff is generally distributed in suitable localities as far as the shores and islands of the Mediterranean, and is more or less resident south of the Pyrenees and the Alps; while its numbers are largely augmented at the times of migration and in winter.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n192/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n192/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "size1",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 194,
+   "page": "68",
+   "lines": [
+    [
+     194,
+     3
+    ],
+    [
+     194,
+     8
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 194,
+     "page": "68",
+     "text_layer": "The nest of the Chiffchaff is usually placed near to, but a little above the ground, in rank vegetation or ferns; occasionally in ivy against a wall, at an elevation of a couple of feet or so, while instances are on record in England of the nest having been found from three to nine feet up, in laurel, holly, bramble, and other bushes.",
+     "text": "The nest of the Chiffchaff is usually placed near to, but a little above the ground, in rank vegetation or ferns; occasionally in ivy against a wall, at an elevation of a couple of feet or so, while instances are on record in England of the nest having been found from three to nine feet up, in laurel, holly, bramble, and other bushes.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n193/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n193/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "nest1",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 194,
+   "page": "68",
+   "lines": [
+    [
+     194,
+     8
+    ],
+    [
+     194,
+     11
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 194,
+     "page": "68",
+     "text_layer": "In this country nidification begins about the end of April; the oval domed nest, with a hole rather nearer the top than the middle, being composed of dry grass, leaves and moss, with an abundance of feathers as a lining.",
+     "text": "In this country nidification begins about the end of April; the oval domed nest, with a hole rather nearer the top than the middle, being composed of dry grass, leaves and moss, with an abundance of feathers as a lining.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n193/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n193/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "nest2",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 194,
+   "page": "68",
+   "lines": [
+    [
+     194,
+     11
+    ],
+    [
+     194,
+     14
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 194,
+     "page": "68",
+     "text_layer": "The eggs, commonly 6 in number, are of a pure or creamy-white, spotted with purplish-brown, and sometimes with underlying blotches of violet-grey; occasionally they are spotted with pale red: average measurements \"6 by '45 in.",
+     "text": "The eggs, commonly 6 in number, are of a pure or creamy-white, spotted with purplish-brown, and sometimes with underlying blotches of violet-grey; occasionally they are spotted with pale red: average measurements ·6 by ·45 in.",
+     "differences": [
+      {
+       "text_layer": "\"6 by '45 in.",
+       "scan": "·6 by ·45 in."
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n193/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n193/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "nest3",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 194,
+   "page": "68",
+   "lines": [
+    [
+     194,
+     15
+    ],
+    [
+     194,
+     15
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 194,
+     "page": "68",
+     "text_layer": "A second brood is produced in June.",
+     "text": "A second brood is produced in June.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n193/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n193/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "voice2",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 194,
+   "page": "68",
+   "lines": [
+    [
+     194,
+     15
+    ],
+    [
+     194,
+     20
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 194,
+     "page": "68",
+     "text_layer": "The song, if such it may be called, ends in May, to begin again in September, and by it the presence of the bird is often betrayed while the owner of the voice is invisible, for the Chiffchaff frequents the branches of loftier trees than the Willow-Wren does; groves of tall elms and larches being peculiarly attractive.",
+     "text": "The song, if such it may be called, ends in May, to begin again in September, and by it the presence of the bird is often betrayed while the owner of the voice is invisible, for the Chiffchaff frequents the branches of loftier trees than the Willow-Wren does; groves of tall elms and larches being peculiarly attractive.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n193/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n193/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "food1",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 194,
+   "page": "68",
+   "lines": [
+    [
+     194,
+     20
+    ],
+    [
+     194,
+     21
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 194,
+     "page": "68",
+     "text_layer": "Its food consists of insects and their larvffi.",
+     "text": "Its food consists of insects and their larvæ.",
+     "differences": [
+      {
+       "text_layer": "larvffi",
+       "scan": "larvæ"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n193/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n193/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "size2",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 194,
+   "page": "68",
+   "lines": [
+    [
+     194,
+     26
+    ],
+    [
+     194,
+     32
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 194,
+     "page": "68",
+     "text_layer": "Adult in spring: — olive-green on the upper parts, rather yellower on the rump; a pale yellow streak above the eye, passing into white behind the ear-coverts; wing-coverts, quills and tail-feathers dull brown, edged with olive-green; chin, throat, breast, belly and lower tail-coverts dull white, tinged with greenish-buff; under wingcoverts pale yellow; bill brown; iris hazel; legs and feet very dark brown.",
+     "text": "Adult in spring:—olive-green on the upper parts, rather yellower on the rump; a pale yellow streak above the eye, passing into white behind the ear-coverts; wing-coverts, quills and tail-feathers dull brown, edged with olive-green; chin, throat, breast, belly and lower tail-coverts dull white, tinged with greenish-buff; under wing-coverts pale yellow; bill brown; iris hazel; legs and feet very dark brown.",
+     "differences": [
+      {
+       "text_layer": "spring: — olive-green",
+       "scan": "spring:—olive-green"
+      },
+      {
+       "text_layer": "wingcoverts",
+       "scan": "wing-coverts"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n193/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n193/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 2 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "size3",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 194,
+   "page": "68",
+   "lines": [
+    [
+     194,
+     32
+    ],
+    [
+     194,
+     32
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 194,
+     "page": "68",
+     "text_layer": "Length 4-6 in.; wing 2-35 in.; tarsus '6 in.",
+     "text": "Length 4·6 in.; wing 2·35 in.; tarsus ·6 in.",
+     "differences": [
+      {
+       "text_layer": "4-6",
+       "scan": "4·6"
+      },
+      {
+       "text_layer": "2-35",
+       "scan": "2·35"
+      },
+      {
+       "text_layer": "'6 in",
+       "scan": "·6 in"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n193/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n193/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 3 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "number1",
+   "kind": "number",
+   "volume": "saunders1899",
+   "leaf": 194,
+   "page": "68",
+   "lines": [
+    [
+     194,
+     32
+    ],
+    [
+     194,
+     32
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 194,
+     "page": "68",
+     "text_layer": "Length 4-6 in.",
+     "text": "Length 4·6 in.",
+     "differences": [
+      {
+       "text_layer": "4-6",
+       "scan": "4·6"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n193/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n193/mode/1up"
+   ],
+   "label": "Length",
+   "value": "4·6",
+   "unit": "inches",
+   "conversion": {
+    "unit": "cm",
+    "factor": 2.54,
+    "decimals": 1,
+    "value": "11.7",
+    "how": "1 inch = 2.54 cm"
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "number2",
+   "kind": "number",
+   "volume": "saunders1899",
+   "leaf": 194,
+   "page": "68",
+   "lines": [
+    [
+     194,
+     32
+    ],
+    [
+     194,
+     32
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 194,
+     "page": "68",
+     "text_layer": "wing 2-35 in.",
+     "text": "wing 2·35 in.",
+     "differences": [
+      {
+       "text_layer": "2-35",
+       "scan": "2·35"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n193/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n193/mode/1up"
+   ],
+   "label": "Wing",
+   "value": "2·35",
+   "unit": "inches",
+   "conversion": {
+    "unit": "cm",
+    "factor": 2.54,
+    "decimals": 1,
+    "value": "6.0",
+    "how": "1 inch = 2.54 cm"
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "sexes1",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 194,
+   "page": "68",
+   "lines": [
+    [
+     194,
+     32
+    ],
+    [
+     194,
+     35
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 194,
+     "page": "68",
+     "text_layer": "The plumage is alike in both sexes. The young are slightly greener than the adults and the eye-streak is fainter. After the autumn moult the yellow tint in the plumage is much more pronounced.",
+     "text": "The plumage is alike in both sexes. The young are slightly greener than the adults and the eye-streak is fainter. After the autumn moult the yellow tint in the plumage is much more pronounced.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n193/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n193/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "willow1",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 194,
+   "page": "68",
+   "lines": [
+    [
+     194,
+     36
+    ],
+    [
+     194,
+     37
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 194,
+     "page": "68",
+     "text_layer": "The Chiffchaff may be distinguished from the Willow- Wren by its smaller size, duller hue, darker legs, and more rounded wing.",
+     "text": "The Chiffchaff may be distinguished from the Willow-Wren by its smaller size, duller hue, darker legs, and more rounded wing.",
+     "differences": [
+      {
+       "text_layer": "Willow- Wren",
+       "scan": "Willow-Wren"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n193/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n193/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "autumn1",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 194,
+   "page": "68",
+   "lines": [
+    [
+     194,
+     21
+    ],
+    [
+     194,
+     25
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 194,
+     "page": "68",
+     "text_layer": "By October the autumn migration from our islands may be said to have terminated, except for those individuals which, as already stated, remain till December or even through the winter, and these, if severe weather sets in, pay the penalty for running such a risk.",
+     "text": "By October the autumn migration from our islands may be said to have terminated, except for those individuals which, as already stated, remain till December or even through the winter, and these, if severe weather sets in, pay the penalty for running such a risk.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n193/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n193/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  }
+ ],
+ "page": {
+  "new_layout": {
+   "all": {
+    "items": [
+     "voice1",
+     "range2",
+     "habitat1",
+     "range3",
+     "habitat2",
+     "size1",
+     "nest1",
+     "nest2",
+     "nest3",
+     "voice2",
+     "food1",
+     "size2",
+     "size3",
+     "number1",
+     "number2",
+     "sexes1",
+     "willow1",
+     "autumn1"
+    ]
+   }
+  }
+ },
+ "left_out": [],
+ "dropped": [
+  {
+   "item": "range1",
+   "leaf": 193,
+   "parts": [
+    [
+     "Tolerably abundant in",
+     "and Northumberland."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "range4",
+   "leaf": 193,
+   "parts": [
+    [
+     "At the latter",
+     "Minor and G 2"
+    ],
+    {
+     "leaf": 194,
+     "p": "Persia.",
+     "joins": "continues"
+    }
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "range5",
+   "leaf": 194,
+   "parts": [
+    [
+     "In the Canary",
+     "is resident."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "range6",
+   "leaf": 194,
+   "parts": [
+    [
+     "By October the",
+     "such a risk."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "size4",
+   "leaf": 194,
+   "parts": [
+    [
+     "The 2nd quill",
+     "6th inclusive."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "size5",
+   "leaf": 194,
+   "parts": [
+    [
+     "In the Willow-",
+     "6th quill."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  }
+ ],
+ "uses": [
+  "voice1",
+  "range2",
+  "habitat1",
+  "range3",
+  "habitat2",
+  "size1",
+  "nest1",
+  "nest2",
+  "nest3",
+  "voice2",
+  "food1",
+  "size2",
+  "size3",
+  "number1",
+  "number2",
+  "sexes1",
+  "willow1",
+  "autumn1"
+ ]
+}

@@ -1,0 +1,55 @@
+{
+ "bird": "Falco sparverius",
+ "fills": [
+  {
+   "area": "CAN",
+   "kind": "lives",
+   "words": "Canada",
+   "fact": "mapw6",
+   "source": "wikipedia"
+  },
+  {
+   "area": "su-USB",
+   "kind": "lives",
+   "words": "northern United States",
+   "fact": "mapw7",
+   "source": "wikipedia"
+  },
+  {
+   "area": "su-USK",
+   "kind": "lives",
+   "words": "Alaska",
+   "fact": "mapw1",
+   "source": "wikipedia"
+  },
+  {
+   "area": "MEX",
+   "kind": "lives",
+   "words": "Mexico",
+   "fact": "mapw2",
+   "source": "wikipedia"
+  },
+  {
+   "area": "sub-caribbean",
+   "kind": "lives",
+   "words": "the Caribbean",
+   "fact": "mapw3",
+   "source": "wikipedia"
+  },
+  {
+   "area": "sub-central-america",
+   "kind": "lives",
+   "words": "the tropics of Central America",
+   "fact": "mapw4",
+   "source": "wikipedia"
+  },
+  {
+   "area": "con-south-america",
+   "kind": "lives",
+   "words": "South America",
+   "fact": "mapw5",
+   "source": "wikipedia"
+  }
+ ],
+ "not_drawn": []
+}

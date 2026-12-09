@@ -1,0 +1,893 @@
+{
+ "bird": "Fringilla coelebs",
+ "slug": "common-chaffinch",
+ "name": "Common Chaffinch",
+ "sources": {
+  "wikipedia": "Eurasian_chaffinch",
+  "wikidata": "Q25383"
+ },
+ "why": [
+  "The lead is the song. The article begins with the male’s strong voice, tells of a study of how a young bird comes by its song, and of contests between singing males; the 1899 book writes the song down in syllables. A child can listen for it.",
+  "Length, wings, weight, clutch and the days at the nest are figures of the article; the book’s length and its count of eggs stand beside them. The book’s own lines are named as the book’s, and where book and article disagree (a second brood) both are shown. The map is the 1899 book’s, with one place from Wikipedia (New Zealand’s two main islands); three fills of a first form that the second reader did not pass were taken out."
+ ],
+ "hero": {
+  "figure": "saunders1899-leaf349",
+  "alt": "An old black-and-white engraving of one small bird perched on a piece of rough wooden fencing, its body seen from the side and its head turned to the right. It has a short, thick bill, a dark patch on its forehead and a dark wing with a white patch and pale bars; twigs and leafy plants stand around the wood.",
+  "credit": "From Saunders, 1899, p. 183, in the upper part of the page. No maker’s name was read on the picture."
+ },
+ "parts": [
+  {
+   "part": "lead",
+   "title": "The song it has to learn",
+   "tiles": [
+    {
+     "line": {
+      "id": "lead1",
+      "say": "The male chaffinch has a strong voice. He sings from perches out in the open, and his song brings a female into his territory.",
+      "on": [
+       "wp:lead/p1/s4",
+       "wp:Breeding/p1/s5"
+      ]
+     },
+     "big": true
+    },
+    {
+     "line": {
+      "id": "lead2",
+      "say": "A young chaffinch has to learn its song. If it does not hear a grown male sing in a certain period after it hatches, it never learns the song properly.",
+      "on": [
+       "wp:Voice/p2/s1",
+       "wp:Voice/p2/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "lead3",
+      "say": "A male usually has two or three types of song. The song also differs from region to region, like a dialect.",
+      "on": [
+       "wp:Voice/p1/s1"
+      ]
+     },
+     "more": {
+      "id": "lead3b",
+      "say": "An 1899 book says the song varies much from place to place; one of the commonest forms, it says, goes “toll-toll, pretty-little dé-ár”.",
+      "on": [
+       "voice2"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "size",
+   "title": "Size and look",
+   "tiles": [
+    {
+     "figs": [
+      {
+       "kicker": "How long",
+       "stat": {
+        "id": "len",
+        "fig": "14.5",
+        "unit": "cm",
+        "as": "about 14.5 cm",
+        "on": [
+         "wp:Description/p1/s1"
+        ],
+        "q": "about",
+        "others": [
+         {
+          "id": "len-book",
+          "number": "number1"
+         }
+        ]
+       }
+      },
+      {
+       "kicker": "Wings spread",
+       "stat": {
+        "id": "span",
+        "fig": "24.5–28.5",
+        "unit": "cm",
+        "as": "24.5–28.5 cm",
+        "on": [
+         "wp:Description/p1/s1"
+        ]
+       }
+      },
+      {
+       "kicker": "How heavy",
+       "stat": {
+        "id": "weight",
+        "fig": "18–29",
+        "unit": "g",
+        "as": "18–29 g",
+        "on": [
+         "wp:Description/p1/s1"
+        ]
+       }
+      }
+     ]
+    },
+    {
+     "ruler": {
+      "rows": [
+       {
+        "of": "len",
+        "label": "Its length"
+       },
+       {
+        "of": "span",
+        "label": "Its wings, spread",
+        "kind": "span"
+       }
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "look1",
+      "say": "The male is the colourful one: his cap is blue-grey and his underparts are rust-red.",
+      "on": [
+       "wp:lead/p1/s2",
+       "wp:lead/p1/s3"
+      ]
+     },
+     "more": {
+      "id": "look1b",
+      "say": "An 1899 book describes the male in spring: forehead black, crown and nape bluish-grey, back reddish-brown, rump yellowish-green.",
+      "on": [
+       "habits2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "look2",
+      "say": "The female is much duller, mostly grey-brown above. Both sexes have two white wing bars that stand out, and white at the sides of the tail.",
+      "on": [
+       "wp:lead/p1/s3",
+       "wp:Description/p4/s1",
+       "wp:Description/p4/s2"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "habitat",
+   "tiles": [
+    {
+     "line": {
+      "id": "hab1",
+      "say": "It breeds in wooded places, in regions whose July isotherm (a measure of how warm July is) runs from 12 to 30 °C.",
+      "on": [
+       "wp:Distribution_and_habitat/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "hab2",
+      "say": "An 1899 book finds it common all through the farmed or wooded parts of the British Islands; it may even nest in low bushes on some of the treeless Outer Hebrides.",
+      "on": [
+       "nest1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "food",
+   "tiles": [
+    {
+     "tiles": [
+      {
+       "icon": "delapouite/grain",
+       "word": {
+        "id": "eat1",
+        "wpw": "wp:Feeding/p1/s1",
+        "from": "seeds"
+       }
+      },
+      {
+       "icon": "delapouite/caterpillar",
+       "word": {
+        "id": "eat2",
+        "wpw": "wp:Feeding/p1/s6",
+        "from": "caterpillars"
+       }
+      },
+      {
+       "icon": "delapouite/flying-beetle",
+       "word": {
+        "id": "eat3",
+        "word": "food1",
+        "from": "insects",
+        "to": "insects"
+       }
+      }
+     ],
+     "tiles_note": "A beetle stands for “insects”, a word of an 1899 book; “seeds” and “caterpillars” are Wikipedia’s words."
+    },
+    {
+     "line": {
+      "id": "food1",
+      "say": "When it is not breeding it eats mainly seeds and other plant matter, picked up from the ground, often in large flocks in open country.",
+      "on": [
+       "wp:Feeding/p1/s1",
+       "wp:Feeding/p1/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "food2",
+      "say": "In the breeding season it turns to invertebrates, above all caterpillars that strip leaves. It hunts in trees and now and then catches an insect in the air. Its young get invertebrates only.",
+      "on": [
+       "wp:Feeding/p1/s4",
+       "wp:Feeding/p1/s5",
+       "wp:Feeding/p1/s6"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "food3",
+      "say": "An 1899 book says it may be considered one of the gardener’s best friends: it pilfers fruit, vegetables and newly sown seeds, but young and old feed largely on insects and the seeds of weeds.",
+      "on": [
+       "food1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "nesting",
+   "tiles": [
+    {
+     "figs": [
+      {
+       "kicker": "Eggs in a clutch",
+       "stat": {
+        "id": "clutch",
+        "fig": "4–5",
+        "unit": "eggs",
+        "as": "typically 4–5 eggs",
+        "on": [
+         "wp:Breeding/p2/s5"
+        ],
+        "q": "usually"
+       },
+       "also": {
+        "label": "An 1899 book says:",
+        "stat": {
+         "id": "clutch-book",
+         "word": "nest6",
+         "from": "4–6 in number",
+         "to": "4–6 in number"
+        }
+       }
+      },
+      {
+       "kicker": "Days the eggs are sat on",
+       "stat": {
+        "id": "incub",
+        "fig": "10–16",
+        "unit": "days",
+        "as": "10–16 days",
+        "on": [
+         "wp:Breeding/p2/s8"
+        ]
+       }
+      },
+      {
+       "kicker": "Days in the nest after hatching",
+       "stat": {
+        "id": "fledge",
+        "fig": "11–18",
+        "unit": "days",
+        "as": "11–18 days",
+        "on": [
+         "wp:Breeding/p2/s11"
+        ]
+       }
+      }
+     ]
+    },
+    {
+     "line": {
+      "id": "nest1",
+      "say": "The nest is the female’s work alone: a deep cup of moss and grass, usually several metres up where a tree or a bush forks, with spider silk and lichen over the outside.",
+      "on": [
+       "wp:Breeding/p2/s1",
+       "wp:Breeding/p2/s2",
+       "wp:Breeding/p2/s3"
+      ]
+     },
+     "more": {
+      "id": "nest1b",
+      "say": "An 1899 book calls the nest almost too well known to need describing: wool, green moss, lichens and other things felted together, lined with hair and feathers.",
+      "on": [
+       "nest5"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "eggs1",
+      "say": "An 1899 book describes the eggs: usually pale greenish-blue, clouded with reddish-brown and spotted with purplish-brown; now and then blue with no spots.",
+      "on": [
+       "nest6"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "brood1",
+      "say": "A second brood in one year is very rare, and the pair always uses a new nest for it.",
+      "on": [
+       "wp:Breeding/p2/s13"
+      ]
+     },
+     "more": {
+      "id": "brood1b",
+      "say": "An 1899 book says otherwise: two broods are generally reared in the season.",
+      "on": [
+       "nest7"
+      ]
+     }
+    },
+    {
+     "card": {
+      "id": "card-nest",
+      "card": "nest"
+     },
+     "label": "On the game card, the nest is:"
+    }
+   ]
+  },
+  {
+   "part": "behaviour",
+   "title": "Behaviour and voice",
+   "tiles": [
+    {
+     "line": {
+      "id": "call1",
+      "say": "Chaffinches use from two to eight calls. Some are heard from both sexes all year, others only in the breeding season.",
+      "on": [
+       "wp:Voice/p3/s1",
+       "wp:Voice/p3/s3",
+       "wp:Voice/p3/s4"
+      ]
+     },
+     "more": {
+      "id": "call1b",
+      "say": "An 1899 book writes the call-note “chissick” and the alarm-note “spink, spink, spink”, to which, it says, the bird owes one of its many local names.",
+      "on": [
+       "voice1",
+       "voice2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "chick1",
+      "say": "Chicks hatch nearly naked, eyes closed. Both parents feed them, the mother most. After the young leave the nest, both go on helping to feed them for three more weeks.",
+      "on": [
+       "wp:Breeding/p2/s9",
+       "wp:Breeding/p2/s11",
+       "wp:Breeding/p2/s12"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "range",
+   "map": {
+    "fills": [
+     {
+      "area": "con-europe",
+      "kind": "breeds",
+      "word": {
+       "id": "map1",
+       "word": "nest3",
+       "from": "during the breeding-season throughout the temperate regions of Europe",
+       "to": "during the breeding-season throughout the temperate regions of Europe"
+      },
+      "why": {
+       "id": "map1w",
+       "say": "a ruling of the map’s owner (7 Dec 2026): for a book’s “throughout … Europe” Europe is filled whole, with the Faroe Islands named under the map",
+       "on": [
+        "nest3"
+       ]
+      }
+     },
+     {
+      "area": [
+       "GBR",
+       "IRL"
+      ],
+      "kind": "lives",
+      "word": {
+       "id": "map2",
+       "word": "nest1",
+       "from": "the British Islands",
+       "to": "the British Islands"
+      }
+     },
+     {
+      "area": [
+       "EGY",
+       "MAR",
+       "DZA",
+       "TUN"
+      ],
+      "kind": "winters",
+      "word": {
+       "id": "map4",
+       "word": "range1",
+       "from": "At that season it visits Egypt",
+       "to": "Morocco, Algeria and Tunisia"
+      },
+      "why": {
+       "id": "map4w",
+       "quote": "nest4",
+       "from": "though common in winter",
+       "to": "though common in winter"
+      }
+     },
+     {
+      "area": "IRN",
+      "kind": "breeds",
+      "word": {
+       "id": "map5",
+       "word": "habitat1",
+       "from": "Our Chaffinch breeds on Hermon",
+       "to": "the forest region of Persia"
+      }
+     }
+    ],
+    "not_drawn": [
+     {
+      "word": {
+       "id": "nd1",
+       "word": "nest1",
+       "from": "in some of the treeless Outer Hebrides",
+       "to": "as well as the Orkneys"
+      },
+      "why": "no area of the map’s set has either name"
+     },
+     {
+      "word": {
+       "id": "nd2",
+       "word": "nest3",
+       "from": "As a wanderer the Chaffinch has been obtained in the Færoes",
+       "to": "As a wanderer the Chaffinch has been obtained in the Færoes"
+      },
+      "why": "a wanderer is a straggler, and a straggler’s land is not filled for itself; the islands lie inside the map’s Europe and take its colour"
+     },
+     {
+      "word": {
+       "id": "nd3",
+       "word": "nest3",
+       "from": "nearly up to the North Cape",
+       "to": "nearly up to the North Cape"
+      },
+      "why": "a limit (“up to”): the book says how far north the bird occurs in summer, and a cape is no area of the map’s set"
+     },
+     {
+      "word": {
+       "id": "nd4",
+       "word": "habitat1",
+       "from": "has been found as far east as Omsk in Siberia",
+       "to": "has been found as far east as Omsk in Siberia"
+      },
+      "why": "a limit (“as far east as”): the book says how far east the bird has been found"
+     },
+     {
+      "word": {
+       "id": "nd5",
+       "word": "nest4",
+       "from": "Colonel Irby found it breeding near Gibraltar",
+       "to": "though common in winter"
+      },
+      "why": "not filled for itself: the book has the bird there in summer and in winter, but does not say plainly that it stays the whole year; Spain lies in the map’s Europe and keeps its colour"
+     },
+     {
+      "word": {
+       "id": "nd6",
+       "word": "habitat1",
+       "from": "on Hermon, Lebanon",
+       "to": "on Hermon, Lebanon"
+      },
+      "why": "read as two mountains, for the book says “on”; a range of mountains is not filled"
+     }
+    ]
+   },
+   "which": {
+    "id": "which",
+    "say": "Europe is filled whole, though the book speaks of its temperate regions. Iran is filled whole for the forest region of Persia, and Morocco, Algeria and Tunisia for their coast; the United Kingdom and Ireland stand for the British Islands. Hermon and Lebanon, which the legend’s words name beside Persia, are not drawn, and the south of Spain is not drawn apart from Europe.",
+    "on": [
+     "nest3",
+     "nest4",
+     "range1",
+     "habitat1",
+     "nest1"
+    ]
+   },
+   "map_wikipedia": [
+    {
+     "area": [
+      "NZ-region-north-island",
+      "NZ-region-south-island"
+     ],
+     "kind": "lives",
+     "rule": "named",
+     "word": {
+      "id": "mapw2",
+      "wpw": "wp:Distribution_and_habitat/p1/s4",
+      "from": "North and South Islands"
+     }
+    }
+   ],
+   "map_note": {
+    "text": "The fills are from a book of 1899; a sentence of Wikipedia’s adds the North and South Island of New Zealand. Europe is filled whole, though the first line below says most of Europe; the Faroe Islands lie in it, where the book knows the bird only as a wanderer. Russia in Asia is not filled, though that line takes the range into Siberia, as far as Lake Baikal. No line below names Iran, or the lands in Africa that the book has the bird visit in winter.",
+    "of": [
+     "map1",
+     "map2",
+     "map4",
+     "map5",
+     "mapw2",
+     "nd2",
+     "nd4",
+     "rng1",
+     "rng2",
+     "rng3"
+    ]
+   },
+   "tiles": [
+    {
+     "line": {
+      "id": "rng1",
+      "say": "It breeds over most of Europe, and eastward through temperate Asia into Siberia, as far as the river Angara and Lake Baikal’s south end.",
+      "on": [
+       "wp:Distribution_and_habitat/p1/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "rng2",
+      "say": "Chaffinches of milder regions stay put all year. Those of the colder north leave for the winter and spend it further south; large numbers from northern Europe winter in Great Britain.",
+      "on": [
+       "wp:lead/p2/s7",
+       "wp:Distribution_and_habitat/p2/s1",
+       "wp:Predators_and_parasites/p2/s3"
+      ]
+     },
+     "more": {
+      "id": "rng2b",
+      "say": "An 1899 book on British birds tells of large flocks arriving from the Continent on “our east coast”.",
+      "on": [
+       "habits1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "rng3",
+      "say": "In the latter half of the 1800s people took chaffinches from Great Britain to several of its territories overseas. By 1900 they had settled New Zealand’s North Island and South Island, and today they are among its most common and widespread passerine birds.",
+      "on": [
+       "wp:Distribution_and_habitat/p1/s3",
+       "wp:Distribution_and_habitat/p1/s4"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "conservation",
+   "title": "Conservation and life span",
+   "tiles": [
+    {
+     "status": {
+      "id": "status",
+      "wd": "P141"
+     }
+    },
+    {
+     "line": {
+      "id": "con1",
+      "say": "Europe is estimated to hold 130 to 240 million breeding pairs. With the birds that breed in Asia there are from 530 to 1,400 million chaffinches, and no evidence points to a serious overall fall in numbers.",
+      "on": [
+       "wp:Status/p1/s1",
+       "wp:Status/p1/s2",
+       "wp:Status/p1/s3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "life1",
+      "say": "Going by ringed birds in a British study, a chaffinch typically lives only 3 years. The oldest on record, a bird in Switzerland, reached 15 years, 6 months.",
+      "on": [
+       "wp:Breeding/p3/s1",
+       "wp:Breeding/p3/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "trap1",
+      "say": "The chaffinch was once a popular cage bird, and wild ones were trapped and sold in large numbers. In Great Britain fewer were kept as pets after laws of 1880 to 1896 banned trapping wild birds.",
+      "on": [
+       "wp:Relationship_to_humans/p1/s1",
+       "wp:Relationship_to_humans/p1/s7"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "fun",
+   "facts": [
+    {
+     "head": {
+      "id": "ff1",
+      "say": "A chaffinch gets brighter as its feathers wear. When it has moulted in autumn, the new feathers have buff tips that give the colours a brown cast; over the winter the tips wear off, and by spring the brighter colours underneath show.",
+      "on": [
+       "wp:Description/p2/s1",
+       "wp:Description/p2/s2"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff2",
+      "say": "Belgium has a traditional sport called vinkenzetting: male chaffinches compete, and the one that gives the most calls in an hour wins.",
+      "on": [
+       "wp:Relationship_to_humans/p2/s2"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff3",
+      "say": "One call, written “uh-weet”, is sometimes called the rain call. Recent research challenges the link with rainy weather: the call fits better with a predator being near.",
+      "on": [
+       "wp:Voice/p3/s7",
+       "wp:Voice/p3/s8",
+       "wp:Voice/p3/s9"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "names",
+   "tiles": [
+    {
+     "line": {
+      "id": "nam1",
+      "say": "Linnaeus named it Fringilla coelebs in 1758. Fringilla is Latin for finch; coelebs means unmarried or single. He remarked that in winter, in Sweden, only the female birds went south.",
+      "on": [
+       "wp:Taxonomy/p1/s1",
+       "wp:Taxonomy/p1/s2",
+       "wp:Taxonomy/p1/s3"
+      ]
+     },
+     "more": {
+      "id": "nam1b",
+      "say": "An 1899 book says that because the sexes partly separate for a while, Linnæus used the name cœlebs, or bachelor, in reference to the deserted males.",
+      "on": [
+       "name2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam2",
+      "say": "“Chaffinch” comes from Old English ceaffinc: chaff plus finch. The likely reason: once a crop was threshed, chaffinches would sometimes pick over the heaps of waste chaff for weeks, looking for grain.",
+      "on": [
+       "wp:Taxonomy/p2/s1",
+       "wp:Taxonomy/p2/s2"
+      ]
+     }
+    }
+   ]
+  }
+ ],
+ "candidates": [
+  {
+   "say": "The 1899 book’s measure of the wing, 3·4 inches.",
+   "on": [
+    "number2"
+   ],
+   "why": "one wing’s length, not the spread of both; beside the wingspan on the ruler it would be read as a second wingspan"
+  },
+  {
+   "say": "An 1899 book: the female’s head and back are light yellowish-brown, her breast pale yellowish-grey.",
+   "on": [
+    "size2"
+   ],
+   "why": "the article’s line on the female says as much in plainer words; Size and look has four tiles"
+  },
+  {
+   "say": "An 1899 book: the young look like the female, paler at first, but young males begin to show brighter colours within a fortnight.",
+   "on": [
+    "size3"
+   ],
+   "why": "the page passed 60 statements; Size and look has four tiles"
+  },
+  {
+   "say": "An 1899 book: the nest may be found about the middle of April, at a moderate height, and on Scotland’s mountains the bird was undoubtedly increasing.",
+   "on": [
+    "nest5",
+    "nest1"
+   ],
+   "why": "notes on Britain in the 1890s; the lines on the nest and on the habitat ran long"
+  },
+  {
+   "say": "An 1899 book: inland in north-west Africa another species takes the chaffinch’s place.",
+   "on": [
+    "range1"
+   ],
+   "why": "the book gives that bird under an older scientific name, and the packet does not say which bird of today it is"
+  },
+  {
+   "say": "The study of how the song is learned was the work of William Thorpe, a British ethologist; he also found that a hormone can make silent males sing late in the year.",
+   "on": [
+    "wp:Voice/p2/s1",
+    "wp:Voice/p2/s3"
+   ],
+   "why": "the lead keeps to what the bird does; the experiment is hard to tell a child of ten in one line"
+  },
+  {
+   "say": "Chaffinches first breed at one year old; in the main they are monogamous, and in a subspecies that stays put a pair sometimes lasts into a second year.",
+   "on": [
+    "wp:Breeding/p1/s1",
+    "wp:Breeding/p1/s2"
+   ],
+   "why": "the page passed 60 statements; Behaviour keeps the calls and the chicks"
+  },
+  {
+   "say": "An average egg is 19 mm by 15 mm and weighs 2.2 g; the mother broods the chicks for about six days.",
+   "on": [
+    "wp:Breeding/p2/s7",
+    "wp:Breeding/p2/s9"
+   ],
+   "why": "the page passed 60 statements; the book’s own measure of the egg, in inches, is not shown either"
+  },
+  {
+   "say": "The article calls the eggs very variable in colour, from a pale bluish green to a light red, marked in purple-brown.",
+   "on": [
+    "wp:Breeding/p2/s5",
+    "wp:Breeding/p2/s6"
+   ],
+   "why": "the 1899 book’s line on the eggs says much the same and stands on the page"
+  },
+  {
+   "say": "Crows, squirrels and cats take eggs and nestlings, stoats and weasels probably too; clutches begun later in spring lose fewer.",
+   "on": [
+    "wp:Predators_and_parasites/p1/s1",
+    "wp:Predators_and_parasites/p1/s2"
+   ],
+   "why": "the page passed 60 statements"
+  },
+  {
+   "say": "The common cuckoo does not use the chaffinch as a host, unlike the brambling, a close relative.",
+   "on": [
+    "wp:Predators_and_parasites/p1/s3"
+   ],
+   "why": "weighed as a fun fact; it tells what does not happen, and needs the cuckoo’s habit explained first"
+  },
+  {
+   "say": "From 2005 a parasite known from pigeons and birds of prey was found in dead chaffinches and greenfinches in Great Britain; greenfinch numbers fell, the chaffinch’s not significantly.",
+   "on": [
+    "wp:Predators_and_parasites/p2/s1",
+    "wp:Predators_and_parasites/p2/s5"
+   ],
+   "why": "a hard subject for a child’s page, and Conservation has four tiles"
+  },
+  {
+   "say": "In the British ring study 53 per cent of young birds lived through their first year, and 59 per cent of adults through a year.",
+   "on": [
+    "wp:Breeding/p3/s1"
+   ],
+   "why": "the article writes the unit in two words, which the generator does not read as a unit, so no ruler; the typical life span says it plainer"
+  },
+  {
+   "say": "Trapping thinned the birds of London’s parks as the 1800s ended; contests were held, with bets, on which caged bird would sing its song most often.",
+   "on": [
+    "wp:Relationship_to_humans/p1/s2",
+    "wp:Relationship_to_humans/p1/s4"
+   ],
+   "why": "the line on trapping ran long; the Belgian contest among the fun facts is of today"
+  },
+  {
+   "say": "A guide to cage birds of 1882 advised the parents of a sulky boy to buy him a chaffinch; caged birds were sometimes blinded in the belief that they would sing more.",
+   "on": [
+    "wp:Relationship_to_humans/p1/s3",
+    "wp:Relationship_to_humans/p1/s5"
+   ],
+   "why": "the first is about people, and its charm lies in quoted words the page may not copy; the second is too cruel for a child’s page"
+  },
+  {
+   "say": "A bird book of 1544 by William Turner has two folk names for it, spink and sheld-appel; spink is probably taken from a call.",
+   "on": [
+    "wp:Taxonomy/p2/s4",
+    "wp:Taxonomy/p2/s5",
+    "wp:Taxonomy/p2/s8"
+   ],
+   "why": "the page passed 60 statements; the 1899 book’s line on the alarm-note already tells that “spink” became a local name"
+  },
+  {
+   "say": "The article is headed Eurasian chaffinch and gives common chaffinch and plain chaffinch beside it; the 1899 book’s heading is “The Chaffinch”.",
+   "on": [
+    "wp:lead/p1/s1",
+    "H:s"
+   ],
+   "why": "the page passed 60 statements; the card’s name stands at the top of the page"
+  },
+  {
+   "say": "In South Africa one very small colony is left, in suburbs of Cape Town; now and then a stray reaches the east of North America, though some of those seen may have escaped.",
+   "on": [
+    "wp:Distribution_and_habitat/p1/s5",
+    "wp:Distribution_and_habitat/p2/s3"
+   ],
+   "why": "a remnant in one town, and strays: the map fills neither, and the line on New Zealand ran long"
+  },
+  {
+   "say": "A study of 2009 held the three subspecies of the Canary Islands distinct enough to be species of their own.",
+   "on": [
+    "wp:Subspecies/p3/s1"
+   ],
+   "why": "needs “subspecies” explained; the article reports the proposal and does not say that those birds are counted apart today"
+  },
+  {
+   "say": "The article gives an estimate of the size of its range, in millions of square kilometres.",
+   "on": [
+    "wp:Status/p1/s1"
+   ],
+   "why": "a number a child cannot picture; the map shows the range"
+  }
+ ],
+ "not_found": [],
+ "doubts": [
+  "The length: Wikipedia gives about 14.5 cm, the 1899 book 6 inches, which is 15.2 cm. Wikipedia’s stands on the face (the newer source wins a figure of the living bird); the book’s is behind the “i”.",
+  "The wingspan: Wikipedia’s 24.5–28.5 cm stands alone. Wikidata’s 0.26 metre (from a paper on flight speeds) lies inside it and is not shown; the card prints 23, which lies below the span and is not shown either.",
+  "The weight: Wikipedia’s 18–29 g stands alone. Wikidata’s 22 gram, marked “adult weight”, lies inside it; its 2.16 gram is marked “birth weight”. Neither is shown.",
+  "The clutch: Wikipedia has typically 4–5 eggs, the 1899 book 4–6; both are shown. Wikidata’s “litter size” is 4.5, a number with a fraction, and is not shown.",
+  "Days on the eggs: the article’s opening says about 13 days, its Breeding section 10–16 days; the span stands on the face. Wikidata’s 12 days (its source: the British Trust for Ornithology) lies inside it and is not shown. Days in the nest: the opening says around 14, the Breeding section 11–18; the span stands.",
+  "A second brood: the article says it is very rare, the 1899 book that two broods are generally reared in the season. Both are shown, the book’s under the article’s, with the word “otherwise”.",
+  "The seasons of the book: the passage on the flocks from the Continent begins “At that season”, and the passage on Linnæus’s name says “at this time”; the sentences before them are not among the packet’s passages, so the page names no season for either. The passage on Egypt and the coast of north-west Africa also begins “At that season”; there the sentence before it is in the packet and ends with the winter in the south of Spain, and the map’s “Winters” rests on those words.",
+  "The name coelebs: the article has Linnaeus remark that only the females left Sweden in winter; the 1899 book says he meant the deserted males by “bachelor”. The two fit together and both are shown; the page does not join them into one story.",
+  "“Isotherm” and “passerine” are the article’s words and hard ones. The page glosses the first as a measure of how warm July is and keeps the second as it is; a second reader may want either put otherwise.",
+  "The map, Europe (the table’s row “Throughout Europe …”): the 1899 book has the bird generally distributed in the breeding season through the temperate regions of Europe down to the Mediterranean, and in summer in small numbers nearly up to the North Cape. The page takes these for words of the row’s kind and fills the set’s Europe as “Breeds”, with the ruling as the fill’s ground. By the guide’s rule of names the continent would be filled too, since the book names it. The set’s Europe holds the Faroe Islands (the book: a wanderer only), Iceland, Svalbard and Jan Mayen; no sentence takes them out, and the line under the map names the Faroes. Whether the book’s words are of the row’s kind is for a decision.",
+  "The map, the British Islands: the United Kingdom and Ireland are filled as “Lives” (a name that holds several areas fills each). The book’s words there name no season, so “Lives” is drawn inside the “Breeds” of Europe. The Isle of Man, Jersey and Guernsey keep Europe’s fill. England and Scotland, which the book names for parts, lie in the United Kingdom and are not listed apart; the Outer Hebrides and the Orkneys have no area.",
+  "The map, Spain (map question 1; a land the book calls rare; a visitor of a season): the book has the bird breeding near Gibraltar, very local in summer in the south of Spain and common there in winter. A first form of the page drew Spain as its main part and as “All year”, because the book has it there in summer and in winter. The second reader doubted it (round 601): the words are a hedged inference about one region and do not plainly say that the bird stays the whole year. The fill was taken out, not argued for; the words stand under “Named in the book, not drawn”, the line under the legend says that Spain is not drawn apart, and Spain keeps the “Breeds” of the filled Europe. Drawn as “Winters” it would hide the breeding the book also reports; as “Lives” it would say less than Europe’s fill. Gibraltar has no area in the set.",
+  "The map, Africa (a visitor of a season; map question 2): the book has the bird visit Egypt and the coast of Morocco, Algeria and Tunisia in winter. The four are filled as “Winters”, the three of the coast whole, though the book gives their inland to another species. No sentence of the article names a land of North Africa. The page does not take them for far lands: Morocco is the other shore of a strait from Spain, Algeria and Tunisia lie further along that coast and face Europe, Egypt faces Crete and Turkey, which the article names for a subspecies, and the article names South Africa on the same continent. This lies between the ruling’s two cases: filled as the guide says, for a decision. Egypt, the furthest from every land the article names, is the weakest of the four.",
+  "The map, Persia and Lebanon: the book has the bird breed “on Hermon, Lebanon” and in the forest region of Persia. Iran is filled as “Breeds” for Persia; it is a neighbour of the southern Caucasus, which the article names for a subspecies, so it is no far land (map question 2). A first form of the page filled Lebanon too, for its name, by the rule of names (no ruling asked for it). The second reader read that fill false (round 601): the words pair Lebanon with Mount Hermon and so name the mountains, and a range of mountains is not filled. The fill was taken out; “on Hermon, Lebanon” stands under “Named in the book, not drawn”, and the line under the legend says so. No sentence of the article names either land.",
+  "The map, Siberia (the table’s row “Siberia”): the book’s words are a limit (as far east as Omsk) and are not drawn. The article’s opening has the bird breed eastward as far as Siberia, and a first form of the page filled Russia in Asia as “Breeds” for that word, by the clause “end” (it joins the filled Europe). The second reader doubted it (round 601): the sentence gives Siberia as a limit, and it is unclear whether the bird breeds in it or only up to it. The fill was taken out, not argued for; the line under the map says that Russia in Asia is not filled though the first line below takes the range into Siberia. The Distribution section’s sentence, which ends the range at a river and a lake in Siberia, was not tried in its place.",
+  "The map, New Zealand: the article has the bird on both main islands, brought by people and now common; the two islands are filled as “Lives” (clause “named”), and not the land whole, because the sentence names the islands. With them the picture is cut to the whole world. South Africa (one very small colony) and eastern North America (strays, some perhaps escaped) are not filled, and no line of the page names them.",
+  "The map, lands of the article that are not filled: Great Britain as a winter land (the United Kingdom is filled as “Lives” for the book, and a “Winters” laid over it would hide that the bird nests there); the lands of the subspecies (Mallorca, Corsica, the south of Greece, Crete, the west of Turkey, the southern Caucasus, the Canary Islands), which stand in sentences about how the subspecies are counted and are taken as named in passing; Belgium and Italy, the route in Linnaeus’s remark; Norway, Sweden, Finland, Germany, the Netherlands and Switzerland, named for a disease, a study and one old bird. All but Turkey, the Caucasus and the Canary Islands lie inside the filled Europe.",
+  "The status: Wikidata’s Least Concern is of the Red List’s edition 2021.3; the article says the same twice and names no year.",
+  "The lead: the song is taken as what the bird is known for. The card’s own line is about winter flocks of males and the name “bachelor”; that story stands under Its names.",
+  "The 1899 book names another bird, under an older scientific name, as the chaffinch’s representative inland in north-west Africa. No line of the page carries that name; it stands only in the book’s passage behind the “i” of the map’s winter lands.",
+  "Not used from Wikidata: the range map image (a file, and without a source of its own) and “diel cycle: diurnality”, whose source is given only as an item number.",
+  "Length: the page stands at the guide’s most, 60 statements; the map with its legend and its two lines takes a large share of the words. The cuts made for length are among the candidates."
+ ],
+ "status_read": [
+  {
+   "on": "wp:lead/p3/s2",
+   "why": "the same status as Wikidata’s; the sentence names no year"
+  },
+  {
+   "on": "wp:Status/p1/s3",
+   "why": "the same status as Wikidata’s; the sentence names no year"
+  }
+ ]
+}

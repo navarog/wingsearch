@@ -1,0 +1,38 @@
+{
+ "book": {
+  "item": "argentineornitho01sclarich",
+  "server": "ia801006.us.archive.org",
+  "dir": "/17/items/argentineornitho01sclarich",
+  "work": "sclater1888",
+  "volume": "vol. 1",
+  "text_file": "argentineornitho01sclarich/argentineornitho01sclarich_djvu.xml",
+  "scandata_file": "argentineornitho01sclarich/argentineornitho01sclarich_page_numbers.json",
+  "record_file": "argentineornitho01sclarich/record.json"
+ },
+ "files": {
+  "argentineornitho01sclarich/argentineornitho01sclarich_djvu.xml": {
+   "url": "https://ia801006.us.archive.org/17/items/argentineornitho01sclarich/argentineornitho01sclarich_djvu.xml",
+   "sha256": "d33088ee331b7c27ce4b45804f3465f7dbfdb96e0725f7190759c9927f1f07ba",
+   "bytes": 7454218,
+   "fetched": "2026-12-07T00:02:35Z",
+   "kind": "text layer",
+   "log": "fetch-log line 7663 of an earlier log; taken from the fetch tool’s cache"
+  },
+  "argentineornitho01sclarich/argentineornitho01sclarich_page_numbers.json": {
+   "url": "https://ia801006.us.archive.org/17/items/argentineornitho01sclarich/argentineornitho01sclarich_page_numbers.json",
+   "sha256": "cedcb1ca1c1a5d145049e51b1b266a6196d919f715e43103fa571e0d3548fcde",
+   "bytes": 44820,
+   "fetched": "2026-12-07T00:02:40Z",
+   "kind": "page numbers (the item has no scan data: the Archive’s list stands in its place)",
+   "log": "fetch-log line 7664 of an earlier log; taken from the fetch tool’s cache"
+  },
+  "argentineornitho01sclarich/record.json": {
+   "url": "https://archive.org/metadata/argentineornitho01sclarich",
+   "sha256": "ec228c28e9fba3912b59f40bbaa331384a84784f63b60f62eb5dce1fda5b965e",
+   "bytes": 54722,
+   "fetched": "2026-12-04T17:52:51Z",
+   "kind": "record",
+   "log": "fetch-log line 4076 of an earlier log; taken from the fetch tool’s cache"
+  }
+ }
+}

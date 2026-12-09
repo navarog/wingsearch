@@ -1,0 +1,26 @@
+{
+ "bird": "Houbaropsis bengalensis",
+ "files": {
+  "sections/wikipedia/Bengal_florican.html": {
+   "url": "https://en.wikipedia.org/wiki/Bengal_florican",
+   "fetched": "2026-12-07T12:40:09Z",
+   "bytes": 210386,
+   "sha256": "5479a7c2508deb67147000233ed09c2dc570e8ee07029ebed381fd0d0db41c51",
+   "licence": "CC BY-SA 4.0"
+  },
+  "sections/wikidata/Q809610.json": {
+   "url": "https://www.wikidata.org/wiki/Special:EntityData/Q809610.json",
+   "fetched": "2026-12-05T05:41:59Z",
+   "bytes": 125777,
+   "sha256": "20d5e3fdf54364d3cdcf3457c13ac4c5f8af1cbbc6a60f8f4789780903879df8",
+   "licence": "CC0 1.0"
+  },
+  "sections/wikidata/Q809610.html": {
+   "url": "https://www.wikidata.org/wiki/Q809610",
+   "fetched": "2026-12-07T12:40:56Z",
+   "bytes": 442397,
+   "sha256": "719838276f8a0ab55a8f72da5b8f4ccbba399407137e95c9b234d217f318f7f3",
+   "licence": "CC0 1.0"
+  }
+ }
+}

@@ -1,0 +1,838 @@
+{
+ "bird": "Thalasseus sandvicensis",
+ "slug": "sandwich-tern",
+ "name": "Sandwich Tern",
+ "sources": {
+  "wikipedia": "Sandwich_tern",
+  "wikidata": "Q27547"
+ },
+ "why": [
+  "The lead is the crowded colony: the article comes back three times to how densely this tern nests and gives the distance from nest to nest, which the page sets on one ruler against the bird’s own length. The page has no picture: the packet names no figure of the book.",
+  "The 1899 book stands where it knows most: its three measures on the size ruler, its eggs and nests, its “kirhitt” beside Wikipedia’s spelling of the call, its dates of coming and going, and the places of the map. Habitat had one sentence and stands in the lead; the food is said in lines, because the build holds no picture of a fish."
+ ],
+ "parts": [
+  {
+   "part": "lead",
+   "title": "The crowded colony",
+   "tiles": [
+    {
+     "line": {
+      "id": "lead1",
+      "say": "On coasts and islands, the colonies this tern breeds in are very dense.",
+      "on": [
+       "wp:Behaviour/p1/s1"
+      ]
+     },
+     "big": true,
+     "more": {
+      "id": "lead1b",
+      "say": "Only as an exception does it breed inland, and then on a large freshwater lake near the coast.",
+      "on": [
+       "wp:Behaviour/p1/s1"
+      ]
+     }
+    },
+    {
+     "ruler": {
+      "rows": [
+       {
+        "label": "From nest to nest, often only",
+        "stat": {
+         "id": "gap",
+         "fig": "20–30",
+         "unit": "cm",
+         "as": "20–30 cm",
+         "on": [
+          "wp:Behaviour/p1/s3"
+         ]
+        }
+       },
+       {
+        "label": "How long one tern is",
+        "other": true,
+        "stat": {
+         "id": "len",
+         "fig": "36–41",
+         "unit": "cm",
+         "as": "36–41 cm",
+         "on": [
+          "wp:Description/p1/s1"
+         ]
+        }
+       }
+      ],
+      "note": "A nest is often nearer to the next one than the bird is long."
+     }
+    },
+    {
+     "line": {
+      "id": "lead2",
+      "say": "Toward a possible predator this tern is not very aggressive. It relies on how densely the nests are packed, and on fiercer neighbours: it nests close to more aggressive birds, black-headed gulls and Arctic terns among them.",
+      "on": [
+       "wp:Behaviour/p1/s3"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "size",
+   "title": "Size and look",
+   "tiles": [
+    {
+     "figs": [
+      {
+       "kicker": "Wings spread",
+       "stat": {
+        "id": "span",
+        "fig": "95–105",
+        "unit": "cm",
+        "as": "95–105 cm",
+        "on": [
+         "wp:Description/p1/s1"
+        ]
+       }
+      },
+      {
+       "kicker": "How heavy",
+       "stat": {
+        "id": "weight",
+        "fig": "200–300",
+        "unit": "g",
+        "as": "200–300 g",
+        "on": [
+         "wp:Description/p1/s2"
+        ]
+       }
+      }
+     ]
+    },
+    {
+     "ruler": {
+      "rows": [
+       {
+        "of": "len",
+        "label": "Its length"
+       },
+       {
+        "of": "span",
+        "label": "Its wings, spread",
+        "kind": "span"
+       },
+       {
+        "label": "Length in an 1899 book",
+        "other": true,
+        "stat": {
+         "id": "len-book",
+         "number": "number1"
+        }
+       },
+       {
+        "label": "Wing in an 1899 book",
+        "other": true,
+        "stat": {
+         "id": "wing-book",
+         "number": "number3"
+        }
+       }
+      ],
+      "note": "The book’s two measures are in inches: 16 for the length and 12 for the wing."
+     }
+    },
+    {
+     "line": {
+      "id": "look1",
+      "say": "The bill is black and ends in a yellow tip; it is thin and sharp. The legs are short and black.",
+      "on": [
+       "wp:Description/p2/s1",
+       "wp:Description/p2/s2"
+      ]
+     },
+     "more": {
+      "id": "bill1",
+      "say": "An 1899 book gives the bill as 2·5 inches long.",
+      "on": [
+       "size2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "look2",
+      "say": "The wings are pale grey above and the underparts are white: in flight it looks very pale. It has a shaggy black crest.",
+      "on": [
+       "wp:Description/p2/s3",
+       "wp:lead/p2/s1"
+      ]
+     },
+     "more": {
+      "id": "look1b",
+      "say": "A young bird’s bill has no yellow tip: it is blackish all through, at times yellowish at the base. Its back and wings look scaly, and its tail has dark tips.",
+      "on": [
+       "wp:Description/p2/s5"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "food",
+   "tiles": [
+    {
+     "line": {
+      "id": "food1",
+      "say": "It feeds on fish and gets them by plunge-diving, almost always in the sea.",
+      "on": [
+       "wp:Behaviour/p2/s1"
+      ]
+     },
+     "more": {
+      "id": "food1b",
+      "say": "It usually dives directly. The “stepped-hover” that Arctic terns favour is not its way.",
+      "on": [
+       "wp:Behaviour/p2/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "food2",
+      "say": "An 1899 book says it lives chiefly on fish, especially the sand-lance and young gar-fish.",
+      "on": [
+       "food1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "nesting",
+   "tiles": [
+    {
+     "figs": [
+      {
+       "kicker": "Eggs in a clutch",
+       "stat": {
+        "id": "clutch",
+        "fig": "1–3",
+        "unit": "eggs",
+        "as": "one to three eggs",
+        "on": [
+         "wp:lead/p2/s4"
+        ]
+       },
+       "also": {
+        "label": "An 1899 book says:",
+        "stat": {
+         "id": "clutch-book",
+         "word": "nest7",
+         "from": "usually 2 and rarely 3",
+         "to": "usually 2 and rarely 3"
+        }
+       }
+      }
+     ]
+    },
+    {
+     "line": {
+      "id": "nest1",
+      "say": "The nest is a scrape in the ground.",
+      "on": [
+       "wp:Behaviour/p1/s2"
+      ]
+     },
+     "more": {
+      "id": "nest1b",
+      "say": "An 1899 book: the nests are often mere shallow holes scratched in the sand among sea-campion or other plants; in some places fairly solid structures of bents had been noticed.",
+      "on": [
+       "nest6"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "eggs2",
+      "say": "An 1899 book: many eggs are a warm stone colour, thickly scrolled and spotted with ash-grey, black or deep reddish-brown; in others the ground colour is creamy white.",
+      "on": [
+       "nest7"
+      ]
+     },
+     "more": {
+      "id": "eggs2b",
+      "say": "The book gives the eggs’ measurements as 2 in. by 1·5 in.",
+      "on": [
+       "nest7"
+      ]
+     }
+    },
+    {
+     "card": {
+      "id": "card-nest",
+      "card": "nest"
+     },
+     "label": "On the game card, the nest is:"
+    }
+   ]
+  },
+  {
+   "part": "behaviour",
+   "title": "Behaviour and voice",
+   "tiles": [
+    {
+     "line": {
+      "id": "vocal1",
+      "say": "This is a very vocal tern, and its call is loud and grating.",
+      "on": [
+       "wp:Description/p4/s1"
+      ]
+     },
+     "more": {
+      "id": "cry1",
+      "say": "An 1899 book writes the cry as “kirhitt, kirhitt”: hoarse and grating, and heard a long way off.",
+      "on": [
+       "voice1"
+      ]
+     }
+    },
+    {
+     "wp": {
+      "id": "call",
+      "wpq": "wp:Description/p4/s1",
+      "from": "its call is",
+      "to": "kerr ink"
+     },
+     "lead_in": "How Wikipedia writes the call"
+    },
+    {
+     "line": {
+      "id": "flight1",
+      "say": "An 1899 book calls its flight strong and rapid: every stroke of the wings carries the bird a long way forward. Except when sitting on its eggs, it is usually on the wing.",
+      "on": [
+       "voice1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "range",
+   "map": {
+    "fills": [
+     {
+      "area": [
+       "GBR",
+       "IRL"
+      ],
+      "kind": "lives",
+      "word": {
+       "id": "map1",
+       "word": "range1",
+       "from": "a regular visitor to the British Islands",
+       "to": "a regular visitor to the British Islands"
+      }
+     },
+     {
+      "area": "su-FXX",
+      "kind": "lives",
+      "word": {
+       "id": "map2",
+       "word": "nest3",
+       "from": "On migration it visits the shores of France",
+       "to": "On migration it visits the shores of France"
+      }
+     },
+     {
+      "area": [
+       "su-ESX",
+       "su-ITD"
+      ],
+      "kind": "breeds",
+      "word": {
+       "id": "map3",
+       "word": "nest3",
+       "from": "in Spain, where some remain to nest",
+       "to": "in Sardinia"
+      }
+     },
+     {
+      "area": "su-ESC",
+      "kind": "breeds",
+      "word": {
+       "id": "map4",
+       "word": "nest4",
+       "from": "It nests in the Canaries",
+       "to": "It nests in the Canaries"
+      }
+     }
+    ],
+    "not_drawn": [
+     {
+      "word": {
+       "id": "nd1",
+       "word": "nest3",
+       "from": "in 1898 several pairs bred on an islet near Guernsey",
+       "to": "in 1898 several pairs bred on an islet near Guernsey"
+      },
+      "why": "an islet near the island, not the island itself, and a few pairs in one year: a small flock apart from the rest is not filled"
+     },
+     {
+      "word": {
+       "id": "nd2",
+       "word": "nest3",
+       "from": "perhaps in Sicily",
+       "to": "perhaps in Sicily"
+      },
+      "why": "a hedge (“perhaps”): the book is not sure that any nest there"
+     },
+     {
+      "word": {
+       "id": "nd3",
+       "word": "nest4",
+       "from": "frequents the northern waters of Africa",
+       "to": "frequents the northern waters of Africa"
+      },
+      "why": "waters off a part of a continent, told by a direction; the book names no land of the map’s set there"
+     },
+     {
+      "word": {
+       "id": "nd4",
+       "word": "nest4",
+       "from": "going down the west coast in winter as far as Cape Colony",
+       "to": "reaching Natal on the east"
+      },
+      "why": "a direction and two limits (“as far as”, “reaching”): the book says how far along Africa’s two coasts the bird goes in winter, and the two names are the ends of that reach"
+     },
+     {
+      "word": {
+       "id": "nd5",
+       "word": "nest6",
+       "from": "on Walney Island",
+       "to": "on Walney Island"
+      },
+      "why": "no area of the map’s set has that name"
+     }
+    ]
+   },
+   "which": {
+    "id": "which",
+    "say": "The United Kingdom and Ireland are filled whole for the book’s “British Islands”. France and Spain are drawn as their main parts and filled whole, though the book speaks only of France’s shores and, in Spain, of birds on passage of which some stay to nest. Not drawn: the islet near Guernsey, Sicily, the northern waters of Africa, Cape Colony, Natal and Walney Island.",
+    "on": [
+     "range1",
+     "nest3",
+     "nest4",
+     "nest6"
+    ]
+   },
+   "map_wikipedia": [
+    {
+     "area": [
+      "su-ENG",
+      "su-SCT",
+      "su-WLS"
+     ],
+     "kind": "breeds",
+     "rule": "named",
+     "word": {
+      "id": "mapw1",
+      "wpw": "wp:Migration/p1/s2",
+      "from": "Great Britain"
+     }
+    },
+    {
+     "area": "IND",
+     "kind": "winters",
+     "rule": "part",
+     "word": {
+      "id": "mapw2",
+      "wpw": "wp:lead/p1/s3",
+      "from": "India"
+     }
+    },
+    {
+     "area": "LKA",
+     "kind": "winters",
+     "rule": "part",
+     "word": {
+      "id": "mapw3",
+      "wpw": "wp:lead/p1/s3",
+      "from": "Sri Lanka"
+     }
+    }
+   ],
+   "map_note": {
+    "text": "The map is filled from a book of 1899 and from two sentences of Wikipedia’s. The book’s lands are the United Kingdom and Ireland (its “British Islands”), France and Spain as their main parts, Sardinia and the Canaries; each is filled whole, though the book says less of France (its shores) and of Spain (birds on passage, of which some nest). England, Scotland and Wales are marked “Breeds” for Wikipedia’s “Great Britain”. India and Sri Lanka are filled whole as winter lands, though the sentence names only their coasts. Africa is left plain: the sentence names only its coasts, a small part of so large a land, and Senegal and South Africa, the two ends of the winter coast in a line below, would stand apart from the other fills. Of Europe, where a line below has the breeding range begin, only the book’s lands are filled. North-western Europe and the Indian Subcontinent are not filled as such; the Caspian Sea and the Mediterranean are seas. North America and South America, which this page names only for another bird, Cabot’s tern, are left plain.",
+    "of": [
+     "map1",
+     "map2",
+     "map3",
+     "map4",
+     "mapw1",
+     "mapw2",
+     "mapw3",
+     "rng1",
+     "rng1b",
+     "rng3",
+     "rng3b",
+     "flu1",
+     "nam4"
+    ]
+   },
+   "tiles": [
+    {
+     "line": {
+      "id": "rng1",
+      "say": "This tern is a migrant that travels far. Its breeding range reaches from Europe as far as the Caspian Sea.",
+      "on": [
+       "wp:Migration/p1/s1",
+       "wp:lead/p1/s3"
+      ]
+     },
+     "more": {
+      "id": "rng1b",
+      "say": "In winter it is found in the Mediterranean and along the coasts of Sri Lanka, India and Africa.",
+      "on": [
+       "wp:lead/p1/s3"
+      ]
+     }
+    },
+    {
+     "figs": [
+      {
+       "kicker": "How far Great Britain’s breeding terns migrate",
+       "stat": {
+        "id": "dist",
+        "fig": "10,000",
+        "unit": "km",
+        "as": "over 10,000 km",
+        "on": [
+         "wp:Migration/p1/s2"
+        ],
+        "q": "over"
+       }
+      }
+     ]
+    },
+    {
+     "line": {
+      "id": "rng3",
+      "say": "Different breeding groups have different winter homes. Terns that breed in Great Britain go to Africa’s west coast, between Senegal and South Africa; those of the Caspian Sea’s coasts go to the Indian Subcontinent, as far south as Sri Lanka.",
+      "on": [
+       "wp:Migration/p1/s2"
+      ]
+     },
+     "more": {
+      "id": "rng3b",
+      "say": "An 1899 book calls it a regular visitor to the British Islands: it comes to some places towards the end of March, to the east coast usually about the middle of April, and leaves for the south early in autumn.",
+      "on": [
+       "range1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "conservation",
+   "tiles": [
+    {
+     "status": {
+      "id": "status",
+      "wd": "P141"
+     }
+    },
+    {
+     "figs": [
+      {
+       "kicker": "Sandwich Terns in the world, an estimate",
+       "stat": {
+        "id": "pop",
+        "fig": "460,000–500,000",
+        "unit": "birds",
+        "as": "460,000–500,000 individuals",
+        "on": [
+         "wp:Status/p1/s2"
+        ]
+       }
+      }
+     ]
+    },
+    {
+     "line": {
+      "id": "flu1",
+      "say": "Breeding so close together made these terns highly vulnerable to the bird flu outbreaks of 2021–2023. In 2022 great numbers died in many colonies of north-western Europe.",
+      "on": [
+       "wp:Status/p3/s1"
+      ]
+     },
+     "more": {
+      "id": "flu1b",
+      "say": "Death was more likely for older birds. With these more experienced birds lost, breeding is likely to go less well in the future.",
+      "on": [
+       "wp:Status/p3/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "aewa1",
+      "say": "An agreement to conserve the migratory waterbirds of Africa and Eurasia, known as AEWA, applies to the Sandwich Tern.",
+      "on": [
+       "wp:Status/p2/s1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "fun",
+   "facts": [
+    {
+     "head": {
+      "id": "ff1",
+      "say": "As part of courtship, a male offers a fish to a female.",
+      "on": [
+       "wp:Behaviour/p2/s3"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff2",
+      "say": "An adult’s black forehead does not last the year. After the moult of July and August it is largely white through autumn and winter; the black returns with the moult of spring, in February to March.",
+      "on": [
+       "wp:Description/p2/s4"
+      ]
+     },
+     "more": {
+      "id": "ff2b",
+      "say": "An 1899 book: in June the black on the forehead begins to shrink, and by the end of August much of it is gone; the nape stays mottled all winter.",
+      "on": [
+       "range2"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff3",
+      "say": "An 1899 book says fishermen knew this bird simply as “the Tern”; other kinds went under the general name “Sea-Swallows”.",
+      "on": [
+       "name2"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "names",
+   "tiles": [
+    {
+     "line": {
+      "id": "nam1",
+      "say": "The ornithologist John Latham first described it, in 1787, under the name Sterna sandvicensis.",
+      "on": [
+       "wp:Taxonomy/p2/s1"
+      ]
+     },
+     "more": {
+      "id": "nam1b",
+      "say": "Sandwich in Kent is behind both names: the English one and “sandvicensis”.",
+      "on": [
+       "wp:Taxonomy/p2/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam2",
+      "say": "Today it stands in the genus Thalasseus, a name made from thalassa, the Greek for “sea”.",
+      "on": [
+       "wp:Taxonomy/p2/s1",
+       "wp:Taxonomy/p2/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam3",
+      "say": "An 1899 book heads its account “The Sandwich Tern. Sterna cantíaca”. It says the bird takes its name from the place where it was first observed, in 1784.",
+      "on": [
+       "H:s",
+       "range1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam4",
+      "say": "Birds that breed on North America’s Atlantic coasts and in the north and east of South America were once counted as Sandwich Terns. Today they are treated as a species of their own, Cabot’s tern.",
+      "on": [
+       "wp:Taxonomy/p3/s2",
+       "wp:Taxonomy/p3/s3"
+      ]
+     }
+    }
+   ]
+  }
+ ],
+ "candidates": [
+  {
+   "say": "Its nearest relatives are the lesser crested, Chinese crested, Cabot’s and elegant terns; it has been known to breed with lesser crested terns and with elegant terns.",
+   "on": [
+    "wp:lead/p1/s2"
+   ],
+   "why": "a list of birds a child does not know; Its names keeps the one relative that was split off from it"
+  },
+  {
+   "say": "On average a male weighs a little more than a female, and the two overlap a great deal.",
+   "on": [
+    "wp:Description/p1/s2"
+   ],
+   "why": "a small difference without a figure of its own"
+  },
+  {
+   "say": "The long flight feathers grow darker in the course of the summer.",
+   "on": [
+    "wp:Description/p2/s3"
+   ],
+   "why": "a detail for a birdwatcher; the look has three lines already"
+  },
+  {
+   "say": "A young bird is like a young roseate tern, with less black on its crown.",
+   "on": [
+    "wp:Description/p2/s5"
+   ],
+   "why": "compares it with a bird the page does not otherwise name"
+  },
+  {
+   "say": "Lesser crested and elegant terns have bills that are orange all over; the Chinese crested tern has a yellow bill tipped with black, the Sandwich Tern’s colours the other way round.",
+   "on": [
+    "wp:Description/p3/s4",
+    "wp:Description/p3/s5"
+   ],
+   "why": "about other birds; a fun fact must be true of this one"
+  },
+  {
+   "say": "Cabot’s tern has a stouter bill and loses the black of its forehead sooner in summer; its young are mostly a plainer grey.",
+   "on": [
+    "wp:Description/p3/s1",
+    "wp:Description/p3/s3"
+   ],
+   "why": "tells apart two birds that the page keeps apart by where they breed"
+  },
+  {
+   "say": "By late summer the white edge of the long wing feathers has worn away and left them with a hooked tip.",
+   "on": [
+    "wp:Description/p3/s2"
+   ],
+   "why": "needs the parts of a feather explained; not for a child of ten"
+  },
+  {
+   "say": "The article gives the size of its world range as a span of 100,000 to 1,000,000, with the unit km.",
+   "on": [
+    "wp:Status/p1/s1"
+   ],
+   "why": "an area given in km, not km²: the unit is unclear, so the figure is not shown (see the doubts)"
+  },
+  {
+   "say": "Whether its numbers rise or fall has not been measured.",
+   "on": [
+    "wp:Status/p1/s3"
+   ],
+   "why": "Conservation has four tiles; the status tile already says the bird is not threatened"
+  },
+  {
+   "say": "The countries that joined AEWA have to take many steps to protect such birds, as an action plan sets out.",
+   "on": [
+    "wp:Status/p2/s2",
+    "wp:Status/p2/s3"
+   ],
+   "why": "about the agreement, not about the bird"
+  },
+  {
+   "say": "It has no subspecies.",
+   "on": [
+    "wp:Taxonomy/p3/s1"
+   ],
+   "why": "needs the word explained; the split of Cabot’s tern is told under Its names in plainer words"
+  },
+  {
+   "say": "It was put into the genus Thalasseus after DNA studies, which found that the three kinds of head pattern among terns go with three branches of their family tree.",
+   "on": [
+    "wp:Taxonomy/p2/s1"
+   ],
+   "why": "hard for a child of ten; Its names keeps what the name means"
+  },
+  {
+   "say": "Cabot’s tern is genetically nearer to the elegant tern than to the Sandwich Tern, and it has strayed to Western Europe.",
+   "on": [
+    "wp:Taxonomy/p3/s2",
+    "wp:Taxonomy/p3/s3"
+   ],
+   "why": "about another bird"
+  },
+  {
+   "say": "Terns are seabirds of small to middling size, like gulls but usually more lightly built, with long pointed wings and, often, a tail with a deep fork.",
+   "on": [
+    "wp:Taxonomy/p1/s1",
+    "wp:Taxonomy/p1/s2"
+   ],
+   "why": "said of all terns, not of this species"
+  },
+  {
+   "say": "In most of its range it is unlikely to be taken for another bird.",
+   "on": [
+    "wp:Description/p1/s1"
+   ],
+   "why": "a note for birdwatchers, without the birds it could be taken for"
+  },
+  {
+   "say": "An 1899 book names Walney Island as a place where solid nests of bents were noticed.",
+   "on": [
+    "nest6"
+   ],
+   "why": "the line on the nests says “in some places”; the island is no area of the map and would be one more name to explain"
+  },
+  {
+   "say": "An 1899 book: it visits the shores of France on migration, is common on passage in Spain, where some stay to nest as they do in Sardinia, and nests in the Canaries.",
+   "on": [
+    "nest3",
+    "nest4"
+   ],
+   "why": "these places stand in the map’s legend in the book’s own words; Range has its three tiles"
+  },
+  {
+   "say": "An 1899 book: in winter it goes down Africa’s west coast as far as Cape Colony, and reaches Natal on the east.",
+   "on": [
+    "nest4"
+   ],
+   "why": "ends of a reach, listed under “About this map”; the line of the article on Senegal and South Africa says nearly the same of today"
+  }
+ ],
+ "not_found": [],
+ "doubts": [
+  "The length: Wikipedia gives 36–41 cm, the 1899 book 16 inches, which is 40.6 cm and lies inside that span. Both are on the size ruler.",
+  "The bill: the 1899 book gives 2·5 in. The build’s tool turns a book’s inches into centimetres with one decimal and printed 6.3 cm for it, where 2.5 × 2.54 is 6.35 (a second reader found it; it is the only conversion of the build that differs). Until the tool rounds in decimals the bill is not on the ruler; it stands in a line in the book’s own unit, with no centimetres beside it.",
+  "The wingspan: Wikipedia’s 95–105 cm stands on the face. Wikidata’s 1 metre (from a paper on the flight speed of three terns) lies inside it and is not shown; the card prints 99. The book’s “wing 12 in.” is one wing and is shown as the book’s, under its own name.",
+  "The clutch: the article says one to three eggs in its opening and, further down, one or two with three as a rarity; the 1899 book says usually 2 and rarely 3. The figure is the opening’s span, which holds the other two, with the book’s words under it.",
+  "The call: Wikipedia writes it in two ways, the 1899 book in a third (“kirhitt, kirhitt”). Wikipedia’s spelling is shown as its own words in a marked block, the book’s in a line.",
+  "The forehead: the article has it turn white after a moult in July and August; the 1899 book has the black begin to shrink in June and much of it gone by the end of August. Both are shown in one fun fact, each with its source.",
+  "The name: the article has Latham describe the bird in 1787 from Sandwich in Kent; the 1899 book says it was first observed at the place of its name in 1784 and uses Gmelin’s name Sterna cantiaca. Each is told as its source’s.",
+  "The world range: the article gives it as a span with the unit km, where an area is meant. The page does not show it.",
+  "“Often only” before the distance from nest to nest is no hedge the generator knows; it stands in the name of the ruler’s row.",
+  "The map, the book: the British Islands are filled as “Lives” (the book’s passage says a regular visitor that comes in spring and leaves in autumn, and not in so many words that it nests there); the United Kingdom and Ireland are taken for the name, as on the Snow Bunting’s page. France is “Lives” for a visit on migration; Spain and Sardinia are “Breeds” for the birds that stay to nest; the Canaries are “Breeds”. The Canaries are named by the book alone; they lie off the African coast that the article names for the winter and belong to a land of Europe, so they are filled and not taken for a far land.",
+  "The map, Wikipedia: Great Britain is marked “Breeds” in England, Scotland and Wales (clause “named”), over the book’s “Lives”; Northern Ireland and Ireland keep the book’s fill. India and Sri Lanka are filled as “Winters” (clause “part”: the sentence speaks of their coasts). Africa is not filled: a continent of which the sentence names only the coasts (the ruling on a small part of a land), and Senegal and South Africa are ends that would stand apart. Europe, which the article’s sentence gives as one end of the breeding range, would be filled by the rule (an end that joins the other fills); the generator refuses that fill, because it would paint over the book’s “Lives” of France and of the British Islands. The page goes without it, the line under the map says that only the book’s lands of Europe are filled, and a request is written.",
+  "The game card lists the Americas among the bird’s continents. The article says the birds there are now a species of their own, Cabot’s tern; the page says so under Its names and leaves the Americas plain.",
+  "The status: Wikidata’s Least Concern is of the Red List’s edition 2021.3; the article says the same and names no year.",
+  "The 1899 book’s passages in hand do not say outright that the bird nests in the British Islands; a passage on nests names Walney Island without saying where it lies. The page does not say more than that.",
+  "Not used from Wikidata: the range map image (no source, and a page reads nothing from a map of someone else’s)."
+ ],
+ "status_read": [
+  {
+   "on": "wp:Status/p1/s3",
+   "why": "it speaks of the Red List’s measure of a decline and says the bird is not thought to come near it; it states no status and no year"
+  },
+  {
+   "on": "wp:Status/p1/s4",
+   "why": "the same status as Wikidata’s (Least Concern); the sentence names no year"
+  }
+ ]
+}

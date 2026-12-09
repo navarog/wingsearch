@@ -1,0 +1,97 @@
+{
+ "bird": "Falco rufigularis",
+ "fills": [
+  {
+   "area": "MEX",
+   "kind": "lives",
+   "words": "Mexico",
+   "fact": "mapw1",
+   "source": "wikipedia"
+  },
+  {
+   "area": "sub-central-america",
+   "kind": "lives",
+   "words": "Central America",
+   "fact": "mapw2",
+   "source": "wikipedia"
+  },
+  {
+   "area": "su-TTD",
+   "kind": "lives",
+   "words": "Trinidad",
+   "fact": "mapw3",
+   "source": "wikipedia"
+  },
+  {
+   "area": "ARG",
+   "kind": "lives",
+   "words": "every mainland South American country except Chile and Uruguay",
+   "fact": "mapw4",
+   "source": "wikipedia"
+  },
+  {
+   "area": "BOL",
+   "kind": "lives",
+   "words": "every mainland South American country except Chile and Uruguay",
+   "fact": "mapw4",
+   "source": "wikipedia"
+  },
+  {
+   "area": "BRA",
+   "kind": "lives",
+   "words": "every mainland South American country except Chile and Uruguay",
+   "fact": "mapw4",
+   "source": "wikipedia"
+  },
+  {
+   "area": "COL",
+   "kind": "lives",
+   "words": "every mainland South American country except Chile and Uruguay",
+   "fact": "mapw4",
+   "source": "wikipedia"
+  },
+  {
+   "area": "su-ECD",
+   "kind": "lives",
+   "words": "every mainland South American country except Chile and Uruguay",
+   "fact": "mapw4",
+   "source": "wikipedia"
+  },
+  {
+   "area": "GUY",
+   "kind": "lives",
+   "words": "every mainland South American country except Chile and Uruguay",
+   "fact": "mapw4",
+   "source": "wikipedia"
+  },
+  {
+   "area": "PRY",
+   "kind": "lives",
+   "words": "every mainland South American country except Chile and Uruguay",
+   "fact": "mapw4",
+   "source": "wikipedia"
+  },
+  {
+   "area": "PER",
+   "kind": "lives",
+   "words": "every mainland South American country except Chile and Uruguay",
+   "fact": "mapw4",
+   "source": "wikipedia"
+  },
+  {
+   "area": "SUR",
+   "kind": "lives",
+   "words": "every mainland South American country except Chile and Uruguay",
+   "fact": "mapw4",
+   "source": "wikipedia"
+  },
+  {
+   "area": "VEN",
+   "kind": "lives",
+   "words": "every mainland South American country except Chile and Uruguay",
+   "fact": "mapw4",
+   "source": "wikipedia"
+  }
+ ],
+ "not_drawn": []
+}

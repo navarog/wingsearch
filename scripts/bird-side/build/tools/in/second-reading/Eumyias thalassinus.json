@@ -1,0 +1,29 @@
+{
+ "about": "answers of the second reading, one per part (item id, then the number of the part), each with the words that were given",
+ "entries": {
+  "s-1": {
+   "same": true,
+   "note": "One line in bold capitals with a full stop at the end.",
+   "words": "MUSCICAPA MELANOPS."
+  },
+  "range1-1": {
+   "same": true,
+   "note": "First word printed 'THE' in capitals and small capitals (type style); 'Muscicapa Melanops' in italics with capital M twice. 'Fly-catchers' has the hyphen and capital F; 'colouring' has the u.",
+   "words": "The Muscicapa Melanops presents a new feature among the Fly-catchers as it regards style of colouring, being intermediate between those of the East endowed with brilliant scarlet, and others in our northern regions which possess a more unostentatious and quiet livery."
+  },
+  "spread1-1": {
+   "same": true,
+   "note": "'M. Melanops' in italics; 'Dukhun', 'Himalaya' and 'softer-winged' read clearly.",
+   "words": "Although little is known respecting the habits and manners of the M. Melanops, still, as we have seen it in collections from other parts of India, we are able to say that it is extensively spread, since it thus appears that it is found in the Dukhun as well as in the range of the Himalaya mountains, doubtless at their more temperate altitudes, their stationary residence being most probably determined by the abundance of food, which is well known to consist of the softer-winged insects."
+  },
+  "looks1-1": {
+   "same": true,
+   "note": "Print has a space before the semicolon in 'green ;' (space width, not counted). No comma after 'blue' in print or words.",
+   "words": "The whole of the upper and under surface is of lively verditer blue changing in different lights to various tints of green; beak, legs, and the under webs of the quill-feathers, as well as the intermediate space between the eye and the base of the bill, black."
+  },
+  "female1-1": {
+   "same": true,
+   "words": "Female rather less than the male, which it greatly resembles, but from which it may be distinguished by a less brilliant colour, and by the absence of the black mark between the bill and the eye."
+  }
+ }
+}

@@ -1,0 +1,155 @@
+{
+ "bird": "Numenius arquata",
+ "fills": [
+  {
+   "area": "su-WLS",
+   "kind": "breeds",
+   "words": "freely in Wales and the neighbouring counties, and on the high ground northwards (including the Isle of Man)",
+   "fact": "map1",
+   "why": "“The Curlew still breeds”",
+   "why_fact": "map1w"
+  },
+  {
+   "area": "IMN",
+   "kind": "breeds",
+   "words": "freely in Wales and the neighbouring counties, and on the high ground northwards (including the Isle of Man)",
+   "fact": "map1",
+   "why": "“The Curlew still breeds”",
+   "why_fact": "map1w"
+  },
+  {
+   "area": "su-SCT",
+   "kind": "lives",
+   "words": "generally distributed over the mainland of Scotland",
+   "fact": "map2"
+  },
+  {
+   "area": "IRL",
+   "kind": "all-year",
+   "words": "In Ireland it is common throughout the year",
+   "fact": "map3"
+  },
+  {
+   "area": "su-NOR",
+   "kind": "breeds",
+   "words": "it breeds more or less plentifully in Scandinavia, Russia, Poland, North Germany, Denmark, Holland and Flanders",
+   "fact": "map4",
+   "why": "the book has the bird where “it breeds more or less plentifully”; and a ruling of the map’s owner (7 Dec 2026): for a book’s “Scandinavia” the main part of Norway and Sweden are filled, each whole. Russia is drawn as its part in Europe, for the book speaks of Asia by itself",
+   "why_fact": "map4w"
+  },
+  {
+   "area": "SWE",
+   "kind": "breeds",
+   "words": "it breeds more or less plentifully in Scandinavia, Russia, Poland, North Germany, Denmark, Holland and Flanders",
+   "fact": "map4",
+   "why": "the book has the bird where “it breeds more or less plentifully”; and a ruling of the map’s owner (7 Dec 2026): for a book’s “Scandinavia” the main part of Norway and Sweden are filled, each whole. Russia is drawn as its part in Europe, for the book speaks of Asia by itself",
+   "why_fact": "map4w"
+  },
+  {
+   "area": "su-RUE",
+   "kind": "breeds",
+   "words": "it breeds more or less plentifully in Scandinavia, Russia, Poland, North Germany, Denmark, Holland and Flanders",
+   "fact": "map4",
+   "why": "the book has the bird where “it breeds more or less plentifully”; and a ruling of the map’s owner (7 Dec 2026): for a book’s “Scandinavia” the main part of Norway and Sweden are filled, each whole. Russia is drawn as its part in Europe, for the book speaks of Asia by itself",
+   "why_fact": "map4w"
+  },
+  {
+   "area": "POL",
+   "kind": "breeds",
+   "words": "it breeds more or less plentifully in Scandinavia, Russia, Poland, North Germany, Denmark, Holland and Flanders",
+   "fact": "map4",
+   "why": "the book has the bird where “it breeds more or less plentifully”; and a ruling of the map’s owner (7 Dec 2026): for a book’s “Scandinavia” the main part of Norway and Sweden are filled, each whole. Russia is drawn as its part in Europe, for the book speaks of Asia by itself",
+   "why_fact": "map4w"
+  },
+  {
+   "area": "DEU",
+   "kind": "breeds",
+   "words": "it breeds more or less plentifully in Scandinavia, Russia, Poland, North Germany, Denmark, Holland and Flanders",
+   "fact": "map4",
+   "why": "the book has the bird where “it breeds more or less plentifully”; and a ruling of the map’s owner (7 Dec 2026): for a book’s “Scandinavia” the main part of Norway and Sweden are filled, each whole. Russia is drawn as its part in Europe, for the book speaks of Asia by itself",
+   "why_fact": "map4w"
+  },
+  {
+   "area": "su-DNK",
+   "kind": "breeds",
+   "words": "it breeds more or less plentifully in Scandinavia, Russia, Poland, North Germany, Denmark, Holland and Flanders",
+   "fact": "map4",
+   "why": "the book has the bird where “it breeds more or less plentifully”; and a ruling of the map’s owner (7 Dec 2026): for a book’s “Scandinavia” the main part of Norway and Sweden are filled, each whole. Russia is drawn as its part in Europe, for the book speaks of Asia by itself",
+   "why_fact": "map4w"
+  },
+  {
+   "area": "su-NLD",
+   "kind": "breeds",
+   "words": "it breeds more or less plentifully in Scandinavia, Russia, Poland, North Germany, Denmark, Holland and Flanders",
+   "fact": "map4",
+   "why": "the book has the bird where “it breeds more or less plentifully”; and a ruling of the map’s owner (7 Dec 2026): for a book’s “Scandinavia” the main part of Norway and Sweden are filled, each whole. Russia is drawn as its part in Europe, for the book speaks of Asia by itself",
+   "why_fact": "map4w"
+  },
+  {
+   "area": "sub-southern-europe",
+   "kind": "lives",
+   "words": "well known on passage throughout Central and Southern Europe, ranging as far west as the Canaries and Azores",
+   "fact": "map6"
+  },
+  {
+   "area": "MDG",
+   "kind": "lives",
+   "words": "visits Madagascar",
+   "fact": "map8"
+  },
+  {
+   "area": "GBR",
+   "kind": "all-year",
+   "words": "United Kingdom",
+   "fact": "mapw1",
+   "source": "wikipedia"
+  }
+ ],
+ "not_drawn": [
+  {
+   "words": "the moors of Cornwall, Devon and Somerset, sparingly in Dorset, Wilts and Hants",
+   "why": "counties of England; the map’s set has no area for a county",
+   "fact": "nd1"
+  },
+  {
+   "words": "as far as the Border; also on low-lying heaths, such as Thorne Waste in South Yorkshire",
+   "why": "a limit (“as far as”), then a heath in a county of England; the map’s set has no area for either",
+   "fact": "nd2"
+  },
+  {
+   "words": "as well as in the Orkneys and Shetlands, but is not positively known to nest in the Outer Hebrides, though it occurs there in autumn and winter",
+   "why": "island groups of Scotland; the map’s set has no area for them",
+   "fact": "nd7"
+  },
+  {
+   "words": "only a straggler to the Færoes, and is almost unknown in Iceland",
+   "why": "the book calls the bird only a straggler in the one and almost unknown in the other",
+   "fact": "nd3"
+  },
+  {
+   "words": "some of the wastes of Brittany",
+   "why": "a district of France; the map’s set has no area of that name",
+   "fact": "nd4"
+  },
+  {
+   "words": "Flanders",
+   "why": "the book does not say which land of today its Flanders is",
+   "fact": "nd9"
+  },
+  {
+   "words": "Immense flights cross Heligoland on migration",
+   "why": "the book says only that flights cross it on migration",
+   "fact": "nd5"
+  },
+  {
+   "words": "it winters in Africa from the Mediterranean to Damara-land and Natal",
+   "why": "the continent is named only between two ends (“from … to”), and Africa whole would be more than the book says",
+   "fact": "nd8"
+  },
+  {
+   "words": "the birds found between the Caspian and Lake Baikal exhibit more white on the rump and axillaries than our western form, though they intergrade with it; and these visit the Indian region in winter",
+   "why": "a stretch of Asia between a sea and a lake, and a region, not a land; the map’s set has no area of either name",
+   "fact": "nd6"
+  }
+ ]
+}

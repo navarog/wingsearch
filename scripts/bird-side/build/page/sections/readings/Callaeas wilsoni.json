@@ -1,0 +1,823 @@
+{
+ "about": "A second reader’s verdict on every line, note, title and name of a page in sections. Each reading is held to the very words read: “key_sha256” is the SHA-256 of the line, then “ ⟵ ”, then the words it rests on joined by “ ¦ ” (sections.reading_key); the generator makes those words anew from the pinned sources and looks the hash up. “rests_on” names where those words stand. The grounds themselves are not kept (they may be sentences of Wikipedia’s); a reader’s note is kept with any row of five words or more of such a sentence cut short. Written by tools/sections_readings.py.",
+ "readings": [
+  {
+   "bird": "Callaeas wilsoni",
+   "fact": "lead1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Nothing about this bird stands out more than its wattles: two fleshy flaps of vivid blue. They hang loose at the root of the bill, one on each side of its lower half.",
+   "key_sha256": "6c697f98d9e519b441c6d535e2c62b3b061c196b61f59a86325b9f794e8038ad",
+   "note": "Grounded in \"most notable feature […]\" and \"a pair of […]\".",
+   "rests_on": [
+    "wp:Physical_features/p3/s1",
+    "wp:Physical_features/p1/s1"
+   ]
+  },
+  {
+   "bird": "Callaeas wilsoni",
+   "fact": "lead1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "As a rule they are a deep blue, cobalt or ultramarine, with a slight touch of purple. From bird to bird their shape and size can differ a little.",
+   "key_sha256": "3376bda4526a77ce0c6069ef5b5de827282953621897028648957cfb3b1ae6f1",
+   "note": "\"As a rule\" keeps the hedge of \"typically\". The line follows \"saturated cobalt or […]\".",
+   "rests_on": [
+    "wp:Physical_features/p3/s2"
+   ]
+  },
+  {
+   "bird": "Callaeas wilsoni",
+   "fact": "lead-book",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1873 book calls the wattles a distinguishing feature of this bird. In the living bird, it says, they are a bright ultramarine-blue.",
+   "key_sha256": "5787f2758cf98890ac6082af1d166126e94444b274ca087e306a01592707f719",
+   "note": "The ground is Buller's 1873 book: \"The wattles, which form a distinguishing feature in this bird, are, during life, of a bright ultramarine-blue\". The kind of source and the year match.",
+   "rests_on": [
+    "range1"
+   ]
+  },
+  {
+   "bird": "Callaeas wilsoni",
+   "fact": "lead2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A young bird’s wattles are pink or lilac. They turn bluer and bluer as it grows up.",
+   "key_sha256": "630b2c67670cb1556d5793d2e2b8d0648b670e965278f2c2b0bc1e6d53d23607",
+   "note": "\"Juveniles have pink […].\"",
+   "rests_on": [
+    "wp:Physical_features/p3/s3"
+   ]
+  },
+  {
+   "bird": "Callaeas wilsoni",
+   "fact": "lead4",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "People think the wattles play a part when kōkako signal to each other and when they court. They can also tell how healthy a bird is.",
+   "key_sha256": "a9443ddb73b0e22a1182affa4307aef6b2ea834130a07bc8f27ebf94dccf1a5c",
+   "note": "\"People think\" keeps the hedge of \"thought to play […]\". The second sentence matches \"the wattles can […]\".",
+   "rests_on": [
+    "wp:Physical_features/p3/s3",
+    "wp:Physical_features/p3/s7"
+   ]
+  },
+  {
+   "bird": "Callaeas wilsoni",
+   "fact": "len",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "How long: about 38–40 cm",
+   "key_sha256": "8ad51815e5fe7893483b869bba658bbe78eda2ea55f163b257b5771af6935c4b",
+   "note": "\"measuring about 38 […] ... in length\". The number, unit, span, hedge and name all match.",
+   "rests_on": [
+    "wp:Physical_features/p5/s1"
+   ]
+  },
+  {
+   "bird": "Callaeas wilsoni",
+   "fact": "look1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its whole body is a soft grey, somewhere between slate-grey and smoky blue; the wings and tail are a little darker. The feathers are silky.",
+   "key_sha256": "ba26bab07b16f7b211f5d714267b7544c8583f6d7b143fad08c319adf5f316a3",
+   "note": "\"soft, slate-grey […]\" and \"silky grey plumage\".",
+   "rests_on": [
+    "wp:Physical_features/p1/s2",
+    "wp:Physical_features/p1/s1"
+   ]
+  },
+  {
+   "bird": "Callaeas wilsoni",
+   "fact": "look1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "On its face it wears a small black mask, which lies round the eyes and reaches as far as the root of the bill.",
+   "key_sha256": "cc9f35017e2fb5bc20da6beb07780b275d03998a44e2ea88597784ab5b01d714",
+   "note": "\"a black facial […]\" and \"a small black mask\".",
+   "rests_on": [
+    "wp:Physical_features/p2/s1",
+    "wp:lead/p1/s2"
+   ]
+  },
+  {
+   "bird": "Callaeas wilsoni",
+   "fact": "look2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its sturdy bill is black, rather short, and bent down a little. Its strong feet and legs, bluish-grey to black in colour, are made for moving nimbly among the branches of trees.",
+   "key_sha256": "2201098d7737b3b12d32325df5ca36b4f619986d02194c0a2d01ad1180edfffe",
+   "note": "\"bill is black […]\", and \"legs and feet […]\".",
+   "rests_on": [
+    "wp:Physical_features/p2/s1",
+    "wp:Physical_features/p2/s2",
+    "wp:Physical_features/p4/s1"
+   ]
+  },
+  {
+   "bird": "Callaeas wilsoni",
+   "fact": "look2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Male and female differ very little; males tend to be a little bigger.",
+   "key_sha256": "d7103a590591512164b61f69819f4c9f402bcc43623be456aab103f49067d9db",
+   "note": "\"Sexual dimorphism is […].\"",
+   "rests_on": [
+    "wp:Physical_features/p6/s1"
+   ]
+  },
+  {
+   "bird": "Callaeas wilsoni",
+   "fact": "hab1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The kōkako is a forest bird. Small numbers of them live on in several of the North Island’s native forests.",
+   "key_sha256": "7fb8d99c93a7674644b9f90f0f56fda4c3df6b1e66c4b3f02993a37bca08cb66",
+   "note": "The grounds say it is 'a forest bird' and that it survives 'in low numbers […]'. The line matches both.",
+   "rests_on": [
+    "wp:lead/p1/s1",
+    "wp:Threats_and_conservation/p2/s1"
+   ]
+  },
+  {
+   "bird": "Callaeas wilsoni",
+   "fact": "hab2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1873 book says it is met with more often in the wooded hills than in the low-timbered bottoms.",
+   "key_sha256": "f07ac35fa36e2fdd132b303ec728c50fc23fd1c7f6336be258c466e59ead8c02",
+   "note": "The line follows Buller 1873, p. 153: 'met with more frequently in the wooded hills than in the low-timbered bottoms'. The source kind and year are right.",
+   "rests_on": [
+    "habitat1"
+   ]
+  },
+  {
+   "bird": "Callaeas wilsoni",
+   "fact": "hab2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1873 book also calls it thinly spread over the North Island and very local, with a range too irregular to be described exactly.",
+   "key_sha256": "7f54973d82a4eb336db76083d807be860d01d355c322f05d0b90204ca7b0020e",
+   "note": "'Sparingly dispersed over the North Island, being very local' and 'range is too eccentric to be defined with any precision' are fairly given as 'thinly spread', 'very local' and 'too irregular to be described exactly'.",
+   "rests_on": [
+    "voice5",
+    "habitat1"
+   ]
+  },
+  {
+   "bird": "Callaeas wilsoni",
+   "fact": "food1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its diet is mixed: fruits, leaves, and animals without a backbone. The sturdy bill is suited to it.",
+   "key_sha256": "74eeb364201d15fe04081239eceaff5da4b03c22d3a00ae49840ad1fe28c7c4d",
+   "note": "'Omnivorous diet of […]' and 'bill is black […] diet are given in plainer words.",
+   "rests_on": [
+    "wp:Physical_features/p2/s2"
+   ]
+  },
+  {
+   "bird": "Callaeas wilsoni",
+   "fact": "food2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1873 book says it lives chiefly on small fruits and berries.",
+   "key_sha256": "077f5f35397091a1494e6e2a81cbed7486173438e649eac8977568044e67436c",
+   "note": "'Subsists chiefly on small fruits and berries' (Buller 1873, p. 154). The hedge 'chiefly' is kept.",
+   "rests_on": [
+    "food1"
+   ]
+  },
+  {
+   "bird": "Callaeas wilsoni",
+   "fact": "food2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its writer sometimes found a bird’s crop swollen with the ripe, pulpy seed of the tataramoa, or with berries of the kaiwiria.",
+   "key_sha256": "97ecfcb5ade2eb0cecdca81e54669d5abf8d583789874941033125721e4c922d",
+   "note": "'I have sometimes found its crop distended with the ripe pulpy seed of the tataramoa ... or with the berries of the kaiwiria'. The hedge 'sometimes' and both foods are kept.",
+   "rests_on": [
+    "food2"
+   ]
+  },
+  {
+   "bird": "Callaeas wilsoni",
+   "fact": "food3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1873 book adds that it is said to feed on the leaves of the thistle and of wild cabbage too.",
+   "key_sha256": "deaa41285ea06f5dd82152f11bc139c11b0155d66b58adc15b90e23dff430041",
+   "note": "'It is said to feed also on the leaves of the thistle and wild cabbage'. The hearsay hedge 'is said' is kept, and the 1873 date is right.",
+   "rests_on": [
+    "food2"
+   ]
+  },
+  {
+   "bird": "Callaeas wilsoni",
+   "fact": "nest-days",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "The nesting period: 50 days",
+   "key_sha256": "abddda041feac4b53bbee01747e29cb69a0e96747039731273567713f3b1cf06",
+   "note": "The sentence names 'a prolonged (50 […]'. The figure, unit and name all match.",
+   "rests_on": [
+    "wp:Threats_and_conservation/p2/s2"
+   ]
+  },
+  {
+   "bird": "Callaeas wilsoni",
+   "fact": "nest1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Only the female sits on the nest: she does all the warming of the eggs and all the brooding, right through a long nesting period.",
+   "key_sha256": "f268ca8526985a2c81dd1068c5d6761656d177af9a3759420b10c123761f3cf2",
+   "note": "'Female kōkako ... carry out all […] ... nesting period' carries 'only the female' doing the warming and brooding.",
+   "rests_on": [
+    "wp:Threats_and_conservation/p2/s2"
+   ]
+  },
+  {
+   "bird": "Callaeas wilsoni",
+   "fact": "nest1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Studies have found that this leaves the females more likely to be killed by predators.",
+   "key_sha256": "d94ebce9763b18b5d25ea03722dd2bcbb394f950c9614d6e4dcb7eb54834f38f",
+   "note": "'Research has shown […]'. 'Studies have found' and 'more likely to be killed by predators' fairly render this.",
+   "rests_on": [
+    "wp:Threats_and_conservation/p2/s2"
+   ]
+  },
+  {
+   "bird": "Callaeas wilsoni",
+   "fact": "nest2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "After years of such losses, populations are mostly male, and for that reason they produce few young.",
+   "key_sha256": "dc6357faa4c187ce829c3a329964f77a6fe39ea552aa8ecd7032a455ead5dcce",
+   "note": "\"Years of such […]\" carries \"mostly male\" and \"for that reason they produce few young\".",
+   "rests_on": [
+    "wp:Threats_and_conservation/p2/s3"
+   ]
+  },
+  {
+   "bird": "Callaeas wilsoni",
+   "fact": "nest3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1873 book says that nothing was yet known for certain about how this bird breeds.",
+   "key_sha256": "8d8020f1509298920c4da6a70d794bd850c36107ed61a8490d93bb47bc4cfcb9",
+   "note": "Buller 1873, p. 154: \"Nothing is yet positively known of the breeding-habits of this species.\" The kind of source and the year match.",
+   "rests_on": [
+    "nest2"
+   ]
+  },
+  {
+   "bird": "Callaeas wilsoni",
+   "fact": "beh1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Kōkako do not fly strongly. Instead they are built to climb and leap through the treetops, pushing through the thick leaves on powerful claws and legs.",
+   "key_sha256": "514e0b02791267804e78b6fafb6108d4749aa15248c95649b132d9d131227f06",
+   "note": "\"not strong fliers […]\" is rendered faithfully.",
+   "rests_on": [
+    "wp:Physical_features/p4/s2"
+   ]
+  },
+  {
+   "bird": "Callaeas wilsoni",
+   "fact": "beh1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1873 book: the wings are small and rounded, so its flight is feeble and generally goes only a very short way.",
+   "key_sha256": "803ccc7d39d231ab76c7a93afb9e5da102e23d6bc514504252aff5db226b7361",
+   "note": "\"wings are small and rounded, and its flight is consequently feeble and generally limited to very short distances\" is kept, with the hedge \"generally\"; Buller 1873.",
+   "rests_on": [
+    "habits1"
+   ]
+  },
+  {
+   "bird": "Callaeas wilsoni",
+   "fact": "beh2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1873 book says it usually moves through the forest by a run of hops, wings and tail partly spread, and that the Huia moves in precisely the same way.",
+   "key_sha256": "5cc63d5a6c915a00fdd09721496b99f644b91bcf87e4c6d99c8e31e5494af1b1",
+   "note": "\"usually performed by a succession of hops, the wings and tail being partially spread—a movement precisely similar to that of the Huia\" keeps \"usually\" and \"precisely\"; Buller 1873.",
+   "rests_on": [
+    "habitat4"
+   ]
+  },
+  {
+   "bird": "Callaeas wilsoni",
+   "fact": "beh2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its long, rounded tail helps it to keep its balance and to move nimbly. The dark, broad tail feathers are often fanned out a little while the bird climbs or displays.",
+   "key_sha256": "82897416df38447e8c767ed27fa4f1bd5bcfd08a35ca3de41a7358bd77301448",
+   "note": "\"a long, rounded […]\" and \"dark and broad […]\" are kept, hedge \"often\" included.",
+   "rests_on": [
+    "wp:Physical_features/p5/s1",
+    "wp:Physical_features/p5/s2"
+   ]
+  },
+  {
+   "bird": "Callaeas wilsoni",
+   "fact": "beh3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "By nature it is very shy and crafty, says an 1873 book.",
+   "key_sha256": "55c8542c982c8b40180a38d9514d4763beacb4bc829eca5603fc2e6dcf61ec0a",
+   "note": "\"In disposition ... being very shy and crafty\" (Buller 1873). The book's \"appears\" hedges only the crow-family inheritance, which the line leaves out.",
+   "rests_on": [
+    "habits2"
+   ]
+  },
+  {
+   "bird": "Callaeas wilsoni",
+   "fact": "voice1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1873 book calls the male’s notes loud and varied. The one most noticed, it says, is a long-drawn organ-note of surpassing depth and richness.",
+   "key_sha256": "8ddf6c3408ffaa921a0f4ab6b794b85d90d1ae497e2a64dbf1679bd4b40c02cf",
+   "note": "\"The notes of the male are loud and varied; but the most noticeable one is a long-drawn organ-note of surpassing depth and richness\" (Buller 1873, p. 153) is rendered faithfully.",
+   "rests_on": [
+    "voice6"
+   ]
+  },
+  {
+   "bird": "Callaeas wilsoni",
+   "fact": "which",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The North Island is filled whole, though the book calls the bird thinly spread there and very local.",
+   "key_sha256": "22763d2a36a61ac6e81a84dc6fb59e3810dd9baa8051bc11de417a4ec782b063",
+   "note": "The map fills North Island whole, and the book says \"sparingly dispersed over the North Island, being very local in its distribution\". The line states both correctly.",
+   "rests_on": [
+    "voice5"
+   ]
+  },
+  {
+   "bird": "Callaeas wilsoni",
+   "fact": "rng1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "New Zealand’s North Island is its only home in the world.",
+   "key_sha256": "9ee254f4cef85e1d3f7ca360220e488534f722445bb89c1fbd78e25b4339b9e5",
+   "note": "\"endemic to the […]\" carries \"only home in the world\".",
+   "rests_on": [
+    "wp:lead/p1/s1",
+    "wd:P183"
+   ]
+  },
+  {
+   "bird": "Callaeas wilsoni",
+   "fact": "rng2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "As of 2010 the kōkako was living in ten named places. Pureora Forest Park is one of them, the Hunua Ranges another, and in Northland there is Waipoua Forest.",
+   "key_sha256": "c3b13c7b545241383bff3af1ab94859f740872ccbb91c295dd7148af6556f01c",
+   "note": "The grounds list ten places as of 2010 (Pureora, Whirinaki, Mapara, Hunua, Ngapukeriki, Kaharoa, Te Urewera, Puketi, Waitākere, Waipoua), and they name 'Waipoua Forest in Northland'. 'Living in' is a plain rendering of 'present in'.",
+   "rests_on": [
+    "wp:Distribution/p1/s1"
+   ]
+  },
+  {
+   "bird": "Callaeas wilsoni",
+   "fact": "rng3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Visitors can easily see kōkako on several island sanctuaries off the coast that are open to the public, Kapiti Island and Tiritiri Matangi among them. The forest there is growing back and is still low enough for a close view.",
+   "key_sha256": "0fadaf6098e70831a4f1bebaff0d98c32d97fbdb5eea88817294093c8ec3c5e8",
+   "note": "This matches 'can be seen […]'. The word 'still' only restates 'regenerating'.",
+   "rests_on": [
+    "wp:Distribution/p1/s2"
+   ]
+  },
+  {
+   "bird": "Callaeas wilsoni",
+   "fact": "rng3b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "New populations are being started as well, by setting birds free on islands off the coast that have no predators.",
+   "key_sha256": "42322d782edc9f466bac36669ddb5e46e41b68f5ef04c17d633c09091d5599be",
+   "note": "This matches 'New populations are […].'",
+   "rests_on": [
+    "wp:Threats_and_conservation/p3/s7"
+   ]
+  },
+  {
+   "bird": "Callaeas wilsoni",
+   "fact": "status-wp",
+   "kind": "say",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "it gives the same status and a year: as of 2022 the IUCN no longer counts the kōkako as threatened. In New Zealand the authorities think that it could yet be at risk, because its survival leans heavily on conservation work.",
+   "key_sha256": "d66426c0568397d0d9e9a5d7e1d7646362fcc02957e8e5196625095a156484b4",
+   "note": "The grounds say the IUCN no […] it threatened as of 2022, now Least Concern, and that NZ authorities believe it 'could still […]'. Those parts are carried. But 'the same status' points to a status the grounds do not show, so whether the two match cannot be checked.",
+   "rests_on": [
+    "wp:Threats_and_conservation/p4/s2",
+    "wp:Threats_and_conservation/p4/s3"
+   ]
+  },
+  {
+   "bird": "Callaeas wilsoni",
+   "fact": "con1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Early in the 1900s the kōkako was a common bird of the forests, all over the North Island and on the islands off its shores.",
+   "key_sha256": "0bc2fb1640225305f2b69a2740cd47c3e863af3e7437026f7ce462e8d7b4f238",
+   "note": "This matches 'In the early […].'",
+   "rests_on": [
+    "wp:Threats_and_conservation/p1/s1"
+   ]
+  },
+  {
+   "bird": "Callaeas wilsoni",
+   "fact": "con1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Two things above all sped up its decline: settlers cleared the forests, and predators such as stoats, rats and possums were brought in.",
+   "key_sha256": "15b1ec9f9a5884acfaf3e4f994f7c3beb4f6d710b8894e5d7fbd54b3610adcf3",
+   "note": "'Above all' renders 'primarily accelerated'. The grounds name settlers clearing forests and introduced rats, stoats and possums.",
+   "rests_on": [
+    "wp:Threats_and_conservation/p1/s2"
+   ]
+  },
+  {
+   "bird": "Callaeas wilsoni",
+   "fact": "con2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "To keep up its numbers on the mainland, two things are vital: pest control paid for by the government, and breeding programmes in captivity.",
+   "key_sha256": "bc1088941b1c47a45632fcf4fa320b720c243b0297fbd7ae71642f361fbfcb4a",
+   "note": "This matches 'Government-funded pest […].'",
+   "rests_on": [
+    "wp:Threats_and_conservation/p3/s1"
+   ]
+  },
+  {
+   "bird": "Callaeas wilsoni",
+   "fact": "con2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A poison known as 1080, which breaks down in nature, has helped especially well: it cuts down the predators, and that has turned the decline round.",
+   "key_sha256": "4019148c0f50d8b04369a45d3e25c805d8f9f9d1d8646bfcf115662c18efc305",
+   "note": "This matches 'biodegradable 1080 poison […]'.",
+   "rests_on": [
+    "wp:Threats_and_conservation/p3/s4"
+   ]
+  },
+  {
+   "bird": "Callaeas wilsoni",
+   "fact": "con3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In Mapara Wildlife Reserve, in Waikato, the number of breeding kōkako grew tenfold from 1991 to 1999, thanks to a run of four 1080 operations from the air.",
+   "key_sha256": "ca3980f8bc1eacdb3be72eda36a8c1db239e76543656b5cdf4f71b3c8af86a56",
+   "note": "This matches 'between 1991 and […].'",
+   "rests_on": [
+    "wp:Threats_and_conservation/p3/s5"
+   ]
+  },
+  {
+   "bird": "Callaeas wilsoni",
+   "fact": "con3b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The Bay of Plenty has a forest, Otanewainuku, where kōkako have been brought back too: a population lives there again.",
+   "key_sha256": "f7a8fa02f579024e3367fbffeb4ad96b296f3a6f0c2d5f8d3e04aa4e47d1cab2",
+   "note": "This matches 'A population of […].'",
+   "rests_on": [
+    "wp:Threats_and_conservation/p3/s6"
+   ]
+  },
+  {
+   "bird": "Callaeas wilsoni",
+   "fact": "ff1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The wattles help the bird to stay cool. When it gets warm, more blood flows into them and the heat can get away.",
+   "key_sha256": "da10202c8f7ce0e6908fabcbe4e39038263c1e2fd96b12af95cb6164345c1ac3",
+   "note": "Grounds: the wattles \"help dissipate body […]\" and \"When the bird […].\" The line says no more.",
+   "rests_on": [
+    "wp:Physical_features/p3/s4",
+    "wp:Physical_features/p3/s5"
+   ]
+  },
+  {
+   "bird": "Callaeas wilsoni",
+   "fact": "ff1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In the cold, less blood flows there, and that helps the body to keep its warmth.",
+   "key_sha256": "57326c039af245bc69e73abacd1be8112d0f7982fe0f95a9b747aa6dfd76514c",
+   "note": "Grounds: \"When it is […].\"",
+   "rests_on": [
+    "wp:Physical_features/p3/s6"
+   ]
+  },
+  {
+   "bird": "Callaeas wilsoni",
+   "fact": "ff2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Now and then a grown kōkako has orange wattles.",
+   "key_sha256": "82fbcd7979f085cc01a2d3c88cfc3e45ebdbc5b4f74c01bdc7960911d4887d15",
+   "note": "Grounds: \"adults occasionally have […]\". \"Now and then\" keeps the hedge \"occasionally\".",
+   "rests_on": [
+    "wp:Physical_features/p3/s3"
+   ]
+  },
+  {
+   "bird": "Callaeas wilsoni",
+   "fact": "ff3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The blue does not last. An 1873 book says the wattles fade soon after the bird’s death, and are almost black once they have dried.",
+   "key_sha256": "d288e9613d8880f822dd3ee065a3b7fe0718b46e71f7efe333c356705cf1604b",
+   "note": "Buller 1873, p. 152: the wattles \"fade soon after death and in the dried state become almost black\". The line names the right kind of source and year.",
+   "rests_on": [
+    "range1"
+   ]
+  },
+  {
+   "bird": "Callaeas wilsoni",
+   "fact": "nam1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its name, “kōkako”, was taken from the sounds the bird makes.",
+   "key_sha256": "85484298d5b75bc0d9f8dc0c4169eee66f82b299855a672e4ad22386925d412d",
+   "note": "Grounds: \"The name 'kōkako […]\". \"Sounds the bird makes\" is a plainer word for its vocalization.",
+   "rests_on": [
+    "wp:lead/p1/s4"
+   ]
+  },
+  {
+   "bird": "Callaeas wilsoni",
+   "fact": "nam2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The blue wattles of the grown birds earned it another name, the blue-wattled crow. Yet it is no member of the crow family.",
+   "key_sha256": "30e7d00aff47a05fc1e285d542f689b097cf712811fc84238def0b74d5d298a6",
+   "note": "Grounds: \"Adults have distinctive […].\"",
+   "rests_on": [
+    "wp:lead/p1/s3"
+   ]
+  },
+  {
+   "bird": "Callaeas wilsoni",
+   "fact": "nam2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1873 book heads its account Glaucopis wilsoni, the Blue-wattled Crow. It speaks of the bird as a member of the Crow family, and it uses the name Kokako too.",
+   "key_sha256": "ec4a20d24c2cc72a461e34b1df7c5c9862c6cd86e4442228035cd663985b25cb",
+   "note": "Buller 1873 heads it \"GLAUCOPIS WILSONI. (BLUE-WATTLED CROW.)\", calls it a \"representative of the Crow family\", and writes \"the Kokako\".",
+   "rests_on": [
+    "H:s",
+    "voice5",
+    "habits2"
+   ]
+  },
+  {
+   "bird": "Callaeas wilsoni",
+   "fact": "nf-weight",
+   "kind": "none",
+   "round": "601",
+   "verdict": "true",
+   "line": "Looked for, and not found: a weight. Read for it: Wikipedia, “North Island kōkako”, the revision of 13 September 2026: no sentence, list, table or caption gives one. Wikidata, item Q12255595, as it stood on 13 September 2026: no mass. Buller, 1873, pp. 152–154, the passages held for this bird: none.",
+   "key_sha256": "6a7425ddf2d7098ce9f54199e4d8356049611891913ea81273e3542c4d763d82",
+   "note": "No sentence, box row or caption of the article gives a weight; the article gives only a length of about 38 to 40 cm. Wikidata lists no P2067 mass, and Buller's passages give lengths and wing extent but no weight."
+  },
+  {
+   "bird": "Callaeas wilsoni",
+   "fact": "nf-clutch",
+   "kind": "none",
+   "round": "601",
+   "verdict": "true",
+   "line": "Looked for, and not found: the number of eggs in a clutch. Read for it: Wikipedia, “North Island kōkako”, the revision of 13 September 2026: no sentence, list, table or caption gives a number of eggs. Wikidata, item Q12255595, as it stood on 13 September 2026: no clutch size. Buller, 1873, pp. 152–154, the passages held for this bird: the book says that nothing was yet positively known of the breeding-habits of this species.",
+   "key_sha256": "c0304e4cf7ff9c4001309372a190614d1c2310c8c990e760936687b07648f7f9",
+   "note": "The article speaks only of a \"prolonged (50 […]\" and gives no number of eggs. Wikidata has no P7725, and Buller says \"Nothing is yet positively known of the breeding-habits of this species.\""
+  },
+  {
+   "bird": "Callaeas wilsoni",
+   "fact": "note-1",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "A cherry stands for “fruits”, which is Wikipedia’s word. “Berries” is an 1873 book’s word.",
+   "key_sha256": "e523ca09fe56e397300cb0048bb4077b477c3ea77807936224f43fb53103dc3b",
+   "note": "Wikipedia says \"omnivorous diet of […]\", and the picture under \"fruits\" is a cherry, marked as a stand-in. Buller 1873 says \"small fruits and berries\", so \"berries\" is that book's word.",
+   "rests_on": [
+    "food1",
+    "wp:Physical_features/p2/s2"
+   ]
+  },
+  {
+   "bird": "Callaeas wilsoni",
+   "fact": "note-2",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The map is filled from a book of 1873, for its words “the North Island”. The island is filled whole, though the book calls the bird thinly spread and very local there, and though the lines below tell of single forests and of islands off the coast. Of New Zealand only the North Island is filled. Northland, Waikato and the Bay of Plenty, which lines of this page name, are not marked by themselves, and neither are the islands Tiritiri Matangi and Kapiti.",
+   "key_sha256": "dd766c4fdf562ee4f8a3422a0b36c7b8b01447230ce943c5699747667fdfac87",
+   "note": "The book says \"sparingly dispersed over the North Island, being very local in its distribution\", and the map is \"Lives: North Island\" only. The page lines do name Northland, Waikato, the Bay of Plenty, Tiritiri Matangi and Kapiti, none of which the map marks by itself.",
+   "rests_on": [
+    "voice5",
+    "wp:lead/p1/s1",
+    "wd:P183",
+    "wp:Distribution/p1/s1",
+    "wp:Distribution/p1/s2",
+    "wp:Threats_and_conservation/p3/s7",
+    "wp:Threats_and_conservation/p3/s5",
+    "wp:Threats_and_conservation/p3/s6"
+   ]
+  },
+  {
+   "bird": "Callaeas wilsoni",
+   "fact": "map-1",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “North Island” (a subunit of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “the North Island”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "7582832c7df7d645806aacfdb7849141dbaad0c3e542abfbd3a5dbcf36fda99d",
+   "note": "The 1873 book says the bird is \"sparingly dispersed over the North Island\", so it is found there, which carries \"Lives\". The book calls it \"very local\", so it means only parts of the island, which the rule allows.",
+   "rests_on": [
+    "voice5"
+   ]
+  },
+  {
+   "bird": "Callaeas wilsoni",
+   "fact": "label-1",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "The blue wattles",
+   "key_sha256": "fd31440cc7e33d62571b6c2ea3d5f71db8f706187578edfd1a4061c60a546689",
+   "note": "The part is about the wattles: \"most notable feature […]\" and \"typically a saturated […]\". The title claims nothing beyond this, though the text also tells of pink, lilac and occasionally orange wattles.",
+   "rests_on": [
+    "wp:Physical_features/p3/s1",
+    "wp:Physical_features/p1/s1",
+    "wp:Physical_features/p3/s2",
+    "range1",
+    "wp:Physical_features/p3/s3",
+    "wp:Physical_features/p3/s3",
+    "wp:Physical_features/p3/s7"
+   ]
+  },
+  {
+   "bird": "Callaeas wilsoni",
+   "fact": "label-2",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1873 book’s measures:",
+   "key_sha256": "71198ec07a70013476e15cc5f1637210bbf1098f741d8a132b03d47bbe40ed5f",
+   "note": "The measures \"Total length 16·5 inches; extent of wings 20·5\" are cited to Buller, A History of the Birds of New Zealand, 1873, p. 152.",
+   "rests_on": [
+    "size2"
+   ]
+  },
+  {
+   "bird": "Callaeas wilsoni",
+   "fact": "label-3",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its length",
+   "key_sha256": "33c6c860a77630b2cc44ab7864fbc207d6588636a04a4715845755d248ffea7b",
+   "note": "The sentence gives \"about 38 to […] ... in length\", so \"Its length\" names the figure rightly.",
+   "rests_on": [
+    "wp:Physical_features/p5/s1"
+   ]
+  },
+  {
+   "bird": "Callaeas wilsoni",
+   "fact": "label-4",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Size and look",
+   "key_sha256": "924bb0069e44fa1b93d484b25039d6ad9fd54ed1a61a5a8521ab35d6a470e33f",
+   "note": "The part gives measures (length, wings) and plumage, mask, bill, legs and dimorphism, which together are size and look.",
+   "rests_on": [
+    "wp:Physical_features/p5/s1",
+    "size2",
+    "wp:Physical_features/p1/s2",
+    "wp:Physical_features/p1/s1",
+    "wp:Physical_features/p2/s1",
+    "wp:lead/p1/s2",
+    "wp:Physical_features/p2/s1",
+    "wp:Physical_features/p2/s2",
+    "wp:Physical_features/p4/s1",
+    "wp:Physical_features/p6/s1"
+   ]
+  },
+  {
+   "bird": "Callaeas wilsoni",
+   "fact": "label-5",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the game card, the nest is:",
+   "key_sha256": "8014e804355ab4ce8bb53d256a0ee133fa4ed4fafc17e5fcff0ecdfb0d6853fc",
+   "note": "The game card prints \"nest: bowl\".",
+   "rests_on": [
+    "card:nest"
+   ]
+  },
+  {
+   "bird": "Callaeas wilsoni",
+   "fact": "label-6",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Behaviour and voice",
+   "key_sha256": "d42e8b7a5f307116d79ae179ba9d23e8ed5c026532c215e0cec2490c6741d4b8",
+   "note": "The part covers movement (\"climbing and leaping\", \"succession of hops\"), disposition (\"very shy and crafty\") and the male's notes (\"loud and varied\"), which are behaviour and voice.",
+   "rests_on": [
+    "wp:Physical_features/p4/s2",
+    "habits1",
+    "habitat4",
+    "wp:Physical_features/p5/s1",
+    "wp:Physical_features/p5/s2",
+    "habits2",
+    "voice6"
+   ]
+  },
+  {
+   "bird": "Callaeas wilsoni",
+   "fact": "label-7",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its main call, put into words",
+   "key_sha256": "aebccfae40025ce389e2c3ed54f7e3edbc4fa56cbc54ffad26db707711b12bc7",
+   "note": "The source says \"the bird's main […]'\", so the line names it rightly as the main call put into words.",
+   "rests_on": [
+    "wp:lead/p1/s4"
+   ]
+  },
+  {
+   "bird": "Callaeas wilsoni",
+   "fact": "status-wp",
+   "kind": "say",
+   "round": "602",
+   "verdict": "true",
+   "line": "it says that as of 2022 the IUCN no longer counts the kōkako as threatened and gives it the status Least Concern. In New Zealand the authorities think that it could yet be at risk, because its survival leans heavily on conservation work.",
+   "key_sha256": "612aba389eebb88c8f12a807586f649e909475c839c0e00cf86cfea08276c5a1",
+   "note": "The grounds say \"The IUCN no […]\" and \"as its survival […]\". The line keeps the year, the status, the hedge \"could\" and the reason, and adds nothing.",
+   "rests_on": [
+    "wp:Threats_and_conservation/p4/s2",
+    "wp:Threats_and_conservation/p4/s3"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,24 @@
+{
+ "about": "answers of the second reading, one per part (item id, then the number of the part), each with the words that were given",
+ "entries": {
+  "s-1": {
+   "same": true,
+   "note": "The vernacular name is printed in capitals and small capitals (type style); its large initials agree with the capitals of the words (small t in ASH-THROATED). 'FLY-/CATCHER' is divided at a line end, so it is compared as one word; the cut-out cannot show whether a hyphen would stand there in an undivided line. The stress mark in cineras'cens is printed as a slanted prime-like stroke after the s; the words give it as a straight apostrophe in the same place (not counted as a difference).",
+   "words": "M. cineras'cens. (Lat. cinerascens, ashy. Fig. 349.) Ash-throated Crested Flycatcher."
+  },
+  "size1-1": {
+   "same": true,
+   "note": "'crini-/tus' is divided at a line end; '0.75-' ends one line with the range dash and '0.85' begins the next.",
+   "words": "Size of crinitus, or rather less, 8.00–8.50; wing and tail about 4.00; but tarsi longer and bill slenderer; tarsus 0.80–0.90; bill 0.75–0.85, but only 0.27–0.33 broad at base, where only about as wide as high, and obviously narrower than in crinitus"
+  },
+  "range2-1": {
+   "same": true,
+   "note": "Not read for certain: the mark after 'New Mexico' is blotted; it looks like a comma with a heavy head and could be taken for a full stop with a speck beside it ('Arizona' follows in a list). 'west-/ern' is divided at a line end.",
+   "words": "Western U. S.; N. to Oregon, Wyoming, Colorado, Utah, and Nevada; S. through Mexico to Guatemala; W. from western Texas through New Mexico, Arizona, Southern and Lower California to the Pacific; said to winter in the Lower Colorado valley, U. S., but ordinarily comes over our border early in March, passes on in that month and April, and lays in May and June; nesting like others of the genus, and eggs indistinguishable, though averaging paler, with finer markings than those of crinitus; they number 3–6, usually 4, and measure on an average 0.87 × 0.65."
+  },
+  "look1-1": {
+   "same": true,
+   "words": "Adult ♂ ♀: Rather olivaceous-brown above, quite brown on head; throat very pale ash, sometimes almost whitish, changing gradually to very pale yellow or yellowish-white on rest of under parts."
+  }
+ }
+}

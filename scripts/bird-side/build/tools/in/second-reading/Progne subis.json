@@ -1,0 +1,41 @@
+{
+ "about": "answers of the second reading, one per part (item id, then the number of the part), each with the words that were given",
+ "entries": {
+  "s-1": {
+   "same": true,
+   "note": "The stress mark after su is printed as a short straight slanting stroke (a prime), not a curly apostrophe; the words set it as a straight mark. PURPLE MARTIN is in small capitals with capital P and M.",
+   "words": "P. su'bis. (Lat. subis, name of an unknown bird. Fig. 213.) Purple Martin."
+  },
+  "look-1": {
+   "same": true,
+   "words": "Adult ♂: Intense lustrous steel-blue. Wings and tail blackish, with bluish lustre. Bill black; feet blackish."
+  },
+  "len-1": {
+   "same": true,
+   "note": "The decimal points stand on the line; a dash joins the two figures.",
+   "words": "Length 7.50–8.50"
+  },
+  "ext-1": {
+   "same": true,
+   "words": "extent 15.50"
+  },
+  "hen-1": {
+   "same": true,
+   "words": "♀: Dark grayish-brown, glossed on back and head with steel-blue. Wings and tail fuscous, paler on inner webs, with narrow gray edgings. Beneath, whitish, shaded with dark gray in most parts, the feathers very generally with dusky shaft-line."
+  },
+  "young-1": {
+   "same": true,
+   "note": "steel-blue is divided at a line end (steel- / blue), so its hyphen cannot be told apart from a line-end hyphen.",
+   "words": "Young birds of both sexes resemble adult ♀, though the young males are rather darker. The steel-blue appears at first in patches."
+  },
+  "nest1-1": {
+   "same": true,
+   "words": "Eggs 3–5, 0.95 to 1.00 × 0.70 to 0.75."
+  },
+  "nest2-1": {
+   "same": true,
+   "note": "The first m of accommodation is slightly broken in the print (its first stroke stands a little apart); read as m. extralimital is printed as one word without a hyphen.",
+   "words": "U. S. and British Provinces, abundant and generally distributed; breeds throughout its range, usually in the East in boxes provided for its accommodation, in the West in holes in trees; winters extralimital, in S. Am."
+  }
+ }
+}

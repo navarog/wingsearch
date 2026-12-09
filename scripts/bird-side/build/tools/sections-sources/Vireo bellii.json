@@ -1,0 +1,26 @@
+{
+ "bird": "Vireo bellii",
+ "files": {
+  "sections/wikipedia/Bell%27s_vireo.html": {
+   "url": "https://en.wikipedia.org/wiki/Bell%27s_vireo",
+   "fetched": "2026-12-07T12:30:02Z",
+   "bytes": 147208,
+   "sha256": "c5f4a757595082c3b279fc0509d400fbb35e98cd68e376e76f25225637e27ca2",
+   "licence": "CC BY-SA 4.0"
+  },
+  "sections/wikidata/Q1303897.json": {
+   "url": "https://www.wikidata.org/wiki/Special:EntityData/Q1303897.json",
+   "fetched": "2026-12-05T02:36:54Z",
+   "bytes": 127860,
+   "sha256": "e2d7c5ae64b0a1ce6e588b4ab134edf002da91aa21f8c17101c82b9f5aa70a3a",
+   "licence": "CC0 1.0"
+  },
+  "sections/wikidata/Q1303897.html": {
+   "url": "https://www.wikidata.org/wiki/Q1303897",
+   "fetched": "2026-12-07T12:30:17Z",
+   "bytes": 467920,
+   "sha256": "617f2b6f8154926b47190e0bd539561dd3bcda78784dc094f443a5592d9a0619",
+   "licence": "CC0 1.0"
+  }
+ }
+}

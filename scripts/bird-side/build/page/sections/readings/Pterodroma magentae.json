@@ -1,0 +1,666 @@
+{
+ "about": "A second reader’s verdict on every line, note, title and name of a page in sections. Each reading is held to the very words read: “key_sha256” is the SHA-256 of the line, then “ ⟵ ”, then the words it rests on joined by “ ¦ ” (sections.reading_key); the generator makes those words anew from the pinned sources and looks the hash up. “rests_on” names where those words stand. The grounds themselves are not kept (they may be sentences of Wikipedia’s); a reader’s note is kept with any row of five words or more of such a sentence cut short. Written by tools/sections_readings.py.",
+ "readings": [
+  {
+   "bird": "Pterodroma magentae",
+   "fact": "lead1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "For more than a hundred years people believed this seabird was extinct. Then, in the 1970s, it was found again.",
+   "key_sha256": "36af2eeb5f0661373626fc95028c0488526fdebc6b7dd4e2ac7ca12204d89247",
+   "note": "The grounds say \"believed to be […] \"seabird\" is in the article's opening sentence.",
+   "rests_on": [
+    "wp:lead/p1/s2"
+   ]
+  },
+  {
+   "bird": "Pterodroma magentae",
+   "fact": "extinct",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Believed extinct for: 111 years",
+   "key_sha256": "e34f33a92acef0da8509eaf1bd7c250007e4eee253761c6eee8f3b2e68a981ed",
+   "note": "The grounds say \"believed for be […]\", which matches the figure and its name.",
+   "rests_on": [
+    "wp:History/p3/s1"
+   ]
+  },
+  {
+   "bird": "Pterodroma magentae",
+   "fact": "birds",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Grown birds today, by estimate: 80–100 birds",
+   "key_sha256": "cb962771a14d2dc2c61b041fde57652bbbc86416fcee2946b03a76c9be8de18e",
+   "note": "The grounds say \"current population is […]\". The span and the hedge are kept, and \"grown birds\" renders \"mature individuals\".",
+   "rests_on": [
+    "wp:Conservation/p1/s6"
+   ]
+  },
+  {
+   "bird": "Pterodroma magentae",
+   "fact": "lead2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "With his team, the conservationist David Crockett started to check sightings that locals reported in the 1970s. Crockett caught one of the birds on 1 January 1978.",
+   "key_sha256": "3c642ca16cf29a7d39ce4096c7fd83902b401b8e1636bd39e9b9d6b428c08e6d",
+   "note": "The grounds say \"Crockett and his […]\". The line keeps the source's own placing of \"in the 1970s\".",
+   "rests_on": [
+    "wp:History/p3/s2"
+   ]
+  },
+  {
+   "bird": "Pterodroma magentae",
+   "fact": "lead2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It took ten more years until a burrow of the bird was found. That discovery confirmed that the living birds are linked to the Magenta’s specimen.",
+   "key_sha256": "e8c89d54871af89584be91648bfcacdc8377ec9df4f0b43bb11168e1d44462ca",
+   "note": "The grounds say \"another ten years […]\" and \"confirmed the link […]\".",
+   "rests_on": [
+    "wp:History/p3/s3",
+    "wp:History/p3/s4"
+   ]
+  },
+  {
+   "bird": "Pterodroma magentae",
+   "fact": "lead3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Few birds in the world are as rare as this small seabird, a gadfly petrel.",
+   "key_sha256": "af0205539ebecce2045acf2b978f71a8751bdd23fa929cafc1bd25ac59a2d3ad",
+   "note": "The grounds call it \"one of the […]\" and \"a small seabird […]\"; the line is a fair rewording.",
+   "rests_on": [
+    "wp:lead/p1/s2",
+    "wp:lead/p1/s1"
+   ]
+  },
+  {
+   "bird": "Pterodroma magentae",
+   "fact": "weight",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "A grown bird weighs: 400–580 g",
+   "key_sha256": "c96c5a4b77bab332372e448d496d8585bc3ab28aa385fa16b01454c619e6c365",
+   "note": "The grounds say \"Adults weigh 400 […]\", which matches the figure, the unit and the name.",
+   "rests_on": [
+    "wp:Description/p1/s4"
+   ]
+  },
+  {
+   "bird": "Pterodroma magentae",
+   "fact": "size1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "For a petrel, it is of medium size.",
+   "key_sha256": "ae77adc15a7897cc812ec1a70f1f1b1bb55641b164e5c9e4f685d014ff5e5319",
+   "note": "The grounds say \"This medium-sized petrel\".",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Pterodroma magentae",
+   "fact": "look1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It is brownish-grey on the neck, the head and the upper part of the breast. Underneath it is white.",
+   "key_sha256": "0218d6a25beb7f53ef29cc5edd4fe44f0654077e625b4b01b2a25c0dd433a51e",
+   "note": "The grounds say \"brownish-grey head […]\".",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Pterodroma magentae",
+   "fact": "look1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Under the wings it is brown. The bill is black, the legs are pink.",
+   "key_sha256": "74eaaab50289e50d9f4d12478cc4b31cc703c91a4de7145e3266acdbc70c3519",
+   "note": "The grounds say \"undersides of the […]\" and \"black bill and […]\".",
+   "rests_on": [
+    "wp:Description/p1/s2",
+    "wp:Description/p1/s3"
+   ]
+  },
+  {
+   "bird": "Pterodroma magentae",
+   "fact": "hab1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its burrows lie beneath dense forest.",
+   "key_sha256": "c40012e00cbb47bc5f13feacfec5a673b7e0a21fb3347c2204aa04605a249694",
+   "note": "The ground says \"burrows under dense forest\"; \"beneath dense forest\" says the same.",
+   "rests_on": [
+    "wp:Description/p2/s1"
+   ]
+  },
+  {
+   "bird": "Pterodroma magentae",
+   "fact": "hab2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "While they breed, the birds seek their food over the open ocean.",
+   "key_sha256": "d8dbf7155a73ce60c718b2fe80c70b6be33cf74336cfea11b9d9b22160c06d4f",
+   "note": "The ground says that during the breeding season \"the birds forage […]\".",
+   "rests_on": [
+    "wp:Description/p2/s3"
+   ]
+  },
+  {
+   "bird": "Pterodroma magentae",
+   "fact": "clutch",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Eggs in a clutch: 1 egg",
+   "key_sha256": "151012fe794018f7ce47023d4aacdc8a803b337cb2e638c61cdf5b92dd87b056",
+   "note": "\"Raising one egg […]\" carries a clutch of 1 egg.",
+   "rests_on": [
+    "wp:Description/p2/s2"
+   ]
+  },
+  {
+   "bird": "Pterodroma magentae",
+   "fact": "burrow",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Length of a burrow: 1–3 m",
+   "key_sha256": "7129c8bc57ae727096e8857a24c9756f1547d64f8b55811e75c1a951508445ca",
+   "note": "The ground gives \"1–3 m […]\": the same number, unit and span, and it is said of the burrow.",
+   "rests_on": [
+    "wp:Description/p2/s1"
+   ]
+  },
+  {
+   "bird": "Pterodroma magentae",
+   "fact": "nest1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "For its nest it uses a burrow.",
+   "key_sha256": "311a7ac460cb2bf57ebe7e4b7165029d981d7a33db9e641ab49828f450bad122",
+   "note": "The ground says \"The bird nests […]\".",
+   "rests_on": [
+    "wp:Description/p2/s1"
+   ]
+  },
+  {
+   "bird": "Pterodroma magentae",
+   "fact": "eggs1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A pair raises a single egg each time. Both parents sit on it, and both feed the chick.",
+   "key_sha256": "04cdfe5266d03e194e83806f4416937fd0fd830cfdd6b5b6e792cf5e0484093b",
+   "note": "The ground says \"raising one egg […]\".",
+   "rests_on": [
+    "wp:Description/p2/s2"
+   ]
+  },
+  {
+   "bird": "Pterodroma magentae",
+   "fact": "eggs1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The two partners stay together for a long time.",
+   "key_sha256": "6a2a911c7f856efedd6ba00ce4b85e21670679af71266e430009ebc4dd312ecc",
+   "note": "\"Long-term monogamous […]\" carries the partners staying together a long time.",
+   "rests_on": [
+    "wp:Description/p2/s2"
+   ]
+  },
+  {
+   "bird": "Pterodroma magentae",
+   "fact": "season",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "September to May is the time when they breed.",
+   "key_sha256": "05dd1aa12f6302dd0ef6323d59ed876f1a4ad695fae8afb5e91c75b2de44cada",
+   "note": "The ground says \"The breeding season […]\".",
+   "rests_on": [
+    "wp:Description/p2/s3"
+   ]
+  },
+  {
+   "bird": "Pterodroma magentae",
+   "fact": "which",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The map’s area “Chatham Islands” is filled whole, though the sentence names Chatham Island alone. New Zealand, named in the same sentence, is not filled as a whole: the sentence says where in New Zealand the bird is found.",
+   "key_sha256": "147d7ad49995697e2ed2d0755191f832faf2dac7a0aafc4535371398482a1aee",
+   "note": "The legend and the map's own words show the sentence's \"Chatham Island\" given as the area \"Chatham Islands\", so the line truly says that area is filled whole. The sentence \"Found exclusively on […]\" does say where in New Zealand the bird is found.",
+   "rests_on": [
+    "wp:lead/p1/s2"
+   ]
+  },
+  {
+   "bird": "Pterodroma magentae",
+   "fact": "rng1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It is found on Chatham Island in New Zealand, and nowhere else.",
+   "key_sha256": "3f8fb6a98f026b2329fe940d0581876020d120b4e26975bccc54102fc172f16b",
+   "note": "The ground says \"Found exclusively on […]\", and Wikidata says \"endemic to: New Zealand\"; \"nowhere else\" keeps the \"exclusively\".",
+   "rests_on": [
+    "wp:lead/p1/s2",
+    "wd:P183"
+   ]
+  },
+  {
+   "bird": "Pterodroma magentae",
+   "fact": "rng1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "No trace has been found of it having lived on any other island.",
+   "key_sha256": "e973486a95411c960e0a6873feb58ce20ff97bb4efc70137ae47b4a9d3652968",
+   "note": "The ground says it \"has not been […]\", and the line says just that.",
+   "rests_on": [
+    "wp:History/p1/s1"
+   ]
+  },
+  {
+   "bird": "Pterodroma magentae",
+   "fact": "rng2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It used to be widespread on Chatham Island. Today the only place left to it is the Tuku Valley, a forested valley in the island’s south-west.",
+   "key_sha256": "1592c45a69bc368bda71c33d8142887b10409a70610deb950b947f0fdfee9c33",
+   "note": "\"Formerly widespread on […]\" and \"now confined to […]\" carry both sentences.",
+   "rests_on": [
+    "wp:Conservation/p1/s1"
+   ]
+  },
+  {
+   "bird": "Pterodroma magentae",
+   "fact": "rng2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Fossils and old records show that no other burrowing seabird on the island was once as plentiful.",
+   "key_sha256": "cc54794e3abf734810a45b7eb74a84821d60d1d41a5f61752faf48ca933d0359",
+   "note": "\"Fossil records and […]\" is restated faithfully.",
+   "rests_on": [
+    "wp:History/p1/s1"
+   ]
+  },
+  {
+   "bird": "Pterodroma magentae",
+   "fact": "rng3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The first one ever collected was taken from a ship out on the South Pacific, half-way from New Zealand to South America.",
+   "key_sha256": "a45860a59035aee95818ac5bfae319ab401562748a0e08f20045838fb84aeb46",
+   "note": "The ground says the first specimen was \"collected from […]\". The line leaves out the date, which is no fault.",
+   "rests_on": [
+    "wp:History/p2/s1"
+   ]
+  },
+  {
+   "bird": "Pterodroma magentae",
+   "fact": "pairs05",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Breeding pairs known, 2005: 13 pairs",
+   "key_sha256": "3e5a61544a54890e643e70e2169ae1b0bde65b0b2a6efb3cdc4660d486292e87",
+   "note": "\"In the 2005 […]\" matches the number, the year and \"known\".",
+   "rests_on": [
+    "wp:Conservation/p1/s4"
+   ]
+  },
+  {
+   "bird": "Pterodroma magentae",
+   "fact": "pairs17",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Breeding pairs watched, 2017: 34 pairs",
+   "key_sha256": "dcd039c4c0dca275045882bff5893cdf8f144c9d56bf4768c7d9387ddc285013",
+   "note": "\"In 2017, 34 […]\" is fairly given as \"watched\".",
+   "rests_on": [
+    "wp:Conservation/p1/s5"
+   ]
+  },
+  {
+   "bird": "Pterodroma magentae",
+   "fact": "con1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The main threats are predators that people brought in, chiefly cats and rats. Pigs gone wild are another threat: they make burrows cave in.",
+   "key_sha256": "f5520ab4a0d7a1b1d89b2340e27cd5b3dd4c82fc2d91c47d10ce4b7f9a31ac85",
+   "note": "\"Introduced mammalian predators […]\" and \"feral pigs collapsing burrows\" carry both sentences.",
+   "rests_on": [
+    "wp:Conservation/p2/s1"
+   ]
+  },
+  {
+   "bird": "Pterodroma magentae",
+   "fact": "con1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its numbers are assumed to have dropped by more than 80% over the past 60 years, and it is limited to one small place.",
+   "key_sha256": "84ac71152c2eb1f0808228b45258e40042a10c41015779456c1b1a1c19c746b6",
+   "note": "The hedge \"assumed\", the figure \"in excess of […]\" are all kept.",
+   "rests_on": [
+    "wp:Conservation/p1/s3"
+   ]
+  },
+  {
+   "bird": "Pterodroma magentae",
+   "fact": "con2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Since 2006 a small piece of land has had a fence round it that keeps predators out, and 60 of the birds have been moved there.",
+   "key_sha256": "ef4a1fc39c0895ac397ad934b9cf252bf26ead5af27a32a7c466c5b83e838ff7",
+   "note": "\"A predator-proof […]\" carries the line.",
+   "rests_on": [
+    "wp:Conservation/p4/s4"
+   ]
+  },
+  {
+   "bird": "Pterodroma magentae",
+   "fact": "con2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The island also has a plan: chicks are to be moved to a place cleared of the main threats, named Sweetwater Secure Breeding Site. Eight chicks were moved in 2007 and fledged from it.",
+   "key_sha256": "820cea59c230745213b9ac0bff06543899febb02a4b77e1e70c550abd4c0d2e0",
+   "note": "\"A conservation strategy […]\" and \"In 2007, eight […]\" carry the line.",
+   "rests_on": [
+    "wp:Conservation/p4/s1",
+    "wp:Conservation/p4/s3"
+   ]
+  },
+  {
+   "bird": "Pterodroma magentae",
+   "fact": "ff1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The land where the bird was found again belonged to Manuel and Evelyn Tuanui. In 1983 they made the government a gift of 1,283 hectares, to protect the bird. That land became the Tuku Nature Reserve.",
+   "key_sha256": "1e42ed5f0983b0d657c0ad07db8f33bb9b21b702b59be169d2f48842f05780bc",
+   "note": "The grounds say the land 'on […]. They 'in 1983 donated […].'",
+   "rests_on": [
+    "wp:Conservation/p3/s1"
+   ]
+  },
+  {
+   "bird": "Pterodroma magentae",
+   "fact": "ff1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A report of 2004 found about 80 percent of the bird’s breeding burrows inside this reserve.",
+   "key_sha256": "94a27b44c9ddfc49586532df38a1c0d093257be8f6562540a80dd4fa069a6dc0",
+   "note": "The grounds say 'In a 2004 […].' The line keeps the year, the 'about' and 'this reserve'.",
+   "rests_on": [
+    "wp:Conservation/p3/s2"
+   ]
+  },
+  {
+   "bird": "Pterodroma magentae",
+   "fact": "ff2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The Chatham Islands’ native people, the Moriori, took this bird for food, as they did other birds.",
+   "key_sha256": "9ff69308e19838ea3dd248497049f585ecc094b6f732b01fb7b557454a916135",
+   "note": "The grounds say 'Moriori, the indigenous […]'.",
+   "rests_on": [
+    "wp:History/p1/s2"
+   ]
+  },
+  {
+   "bird": "Pterodroma magentae",
+   "fact": "ff2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The proof lies in their middens, old waste heaps: bones of the bird were found there.",
+   "key_sha256": "416f54f532169a78b2ce78a01c4a6b65443d35a91d9b921147ac6bb5a636ba1e",
+   "note": "The grounds say the harvest is 'evidenced by bones […]'. Calling middens old waste heaps is only a plainer word.",
+   "rests_on": [
+    "wp:History/p1/s2"
+   ]
+  },
+  {
+   "bird": "Pterodroma magentae",
+   "fact": "nam1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It is named after a ship: the Magenta, an Italian ship from which the first specimen was collected on 22 July 1867.",
+   "key_sha256": "86d3aea0129bc3d55f6fca1feca3c0deaaecad0b592a7d64d19ab8aca2a5f9ab",
+   "note": "The grounds say the names 'come from this ship' and that the specimen was 'collected from […]'.",
+   "rests_on": [
+    "wp:History/p2/s2",
+    "wp:History/p2/s1"
+   ]
+  },
+  {
+   "bird": "Pterodroma magentae",
+   "fact": "nam1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The ship gave the bird its English name and also its scientific one, Pterodroma magentae.",
+   "key_sha256": "b479cd8b50c21e0d5cfa113779876b47d8731d3b576f6fc799f61e7ab9b1ea4b",
+   "note": "The grounds say 'The name 'Magenta […]'. The lead sentence gives the full name Pterodroma magentae.",
+   "rests_on": [
+    "wp:History/p2/s2",
+    "wp:lead/p1/s1"
+   ]
+  },
+  {
+   "bird": "Pterodroma magentae",
+   "fact": "nam2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Another name for it is the Chatham Island tāiko.",
+   "key_sha256": "805fcfae4c59525eae60699bcbeaa38da503056cde447661fa83733d67c74c08",
+   "note": "The lead says 'The magenta petrel […]'.",
+   "rests_on": [
+    "wp:lead/p1/s1"
+   ]
+  },
+  {
+   "bird": "Pterodroma magentae",
+   "fact": "nf-span",
+   "kind": "none",
+   "round": "601",
+   "verdict": "true",
+   "line": "Looked for, and not found: a wingspan. Read for it: Wikipedia, “Magenta petrel”, the revision of 25 November 2026: no sentence gives one, and no list, caption or box of the article does. Wikidata, item Q1266122, as it stood on 1 December 2026: one wingspan, 102 centimetre, whose source is the Handbook of the Birds of the World, a work this site links and never copies. So this page does not show it.",
+   "key_sha256": "9b17bd0cd687113edc1e24e7cad78d2320ec93d83e654d26a0ecaafe2e7e7d0e",
+   "note": "No sentence, list, caption or box of the article gives a wingspan; it gives only 'Adults weigh 400 […]' and burrow lengths. Wikidata P2050 gives 102 centimetre with the Handbook of the Birds of the World as its source, as the line says."
+  },
+  {
+   "bird": "Pterodroma magentae",
+   "fact": "note-1",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The map is filled for one sentence of Wikipedia’s. Of New Zealand it fills the Chatham Islands alone, and those whole, though the lines below put the bird on Chatham Island only, and today in the Tuku Valley in its south-west. South America, named below for a spot out at sea, is not filled.",
+   "key_sha256": "0199ac3f5a0ff3633bb58d1428823ecfef3e20dda7f9f75768c94246fbbc3a5c",
+   "note": "The map rule says 'Lives: Chatham Islands', and the sentences say 'Found exclusively on […]' and 'now confined to […]'. South America is named only for the place where the specimen was taken, 'midway between New […]'.",
+   "rests_on": [
+    "wp:lead/p1/s2",
+    "wp:lead/p1/s2",
+    "wd:P183",
+    "wp:Conservation/p1/s1",
+    "wp:History/p2/s1"
+   ]
+  },
+  {
+   "bird": "Pterodroma magentae",
+   "fact": "note-2",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "In 2005 these were all the breeding pairs then known, and they raised 11 chicks that fledged. The 34 of 2017 are the pairs that people were watching.",
+   "key_sha256": "4a57b75990740899793dd1c2649f196f975eb6476aed4ae239cb91f1935d8d75",
+   "note": "The grounds say 'the 13 known […]' in 2005 and 'In 2017, 34 […].' The note keeps the 2005 pairs as the ones known and the 2017 pairs as the ones watched.",
+   "rests_on": [
+    "wp:Conservation/p1/s4",
+    "wp:Conservation/p1/s5"
+   ]
+  },
+  {
+   "bird": "Pterodroma magentae",
+   "fact": "map-1",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Chatham Islands” is filled and listed under “Lives”, for these words of Wikipedia’s: “Chatham Island”. The page fills it by this clause of its rule: the sentence names a part of the land; a part fills the land whole, as a book’s part does.",
+   "key_sha256": "9b27edad03131862c23b3e4c2120b538a9653b7a3c8a97d507ee578ee740e218",
+   "note": "\"Found exclusively on […]\" says the bird lives there. Chatham Island is one part of the Chatham Islands area, and the page's rule fills the whole area for a part.",
+   "rests_on": [
+    "wp:lead/p1/s2"
+   ]
+  },
+  {
+   "bird": "Pterodroma magentae",
+   "fact": "status-read-1",
+   "kind": "status",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wikidata gives this bird the Red List status “critically endangered” (from the Red List’s edition of 2021). The sentence of Wikipedia’s given as the ground states no other Red List status of the bird, and no newer year for its Red List status: the page need not show it beside Wikidata’s.",
+   "key_sha256": "0d71fdd91d767650a8866f19424b3d978e854e61bb036a7e04e762d8bb4db332",
+   "note": "The sentence says only \"classified as critically endangered\" and gives no year. That matches Wikidata's status, and it states no other or newer one.",
+   "rests_on": [
+    "wp:Conservation/p1/s3"
+   ]
+  },
+  {
+   "bird": "Pterodroma magentae",
+   "fact": "label-1",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Thought extinct, then found again",
+   "key_sha256": "6d5e726a1a0fbcbb2b3ac7281624ce43a1be51d428150cd7da2f0d02d102abb7",
+   "note": "\"believed to be […]\" carries the title \"Thought extinct, then found again\".",
+   "rests_on": [
+    "wp:lead/p1/s2",
+    "wp:History/p3/s1",
+    "wp:Conservation/p1/s6",
+    "wp:History/p3/s2",
+    "wp:History/p3/s3",
+    "wp:History/p3/s4",
+    "wp:lead/p1/s2",
+    "wp:lead/p1/s1"
+   ]
+  },
+  {
+   "bird": "Pterodroma magentae",
+   "fact": "label-2",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Size and look",
+   "key_sha256": "3fc03d8e486b4fe21b610dbfe8e758e1061477cb6b6ae31c0f5bb243f9b97dbe",
+   "note": "What stands under the title is weight (\"Adults weigh 400 […]\"), \"medium-sized\", and colours of head, underparts, wings, bill and legs, all of size and look.",
+   "rests_on": [
+    "wp:Description/p1/s4",
+    "wp:Description/p1/s1",
+    "wp:Description/p1/s1",
+    "wp:Description/p1/s2",
+    "wp:Description/p1/s3"
+   ]
+  },
+  {
+   "bird": "Pterodroma magentae",
+   "fact": "label-3",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the game card, the nest is:",
+   "key_sha256": "248b79cfcb03da0417a0a9ea502bf026f058f41350eb4da703d7f8016e7621a5",
+   "note": "The words introduce what the game card prints, \"nest: wild\", and claim nothing more.",
+   "rests_on": [
+    "card:nest"
+   ]
+  },
+  {
+   "bird": "Pterodroma magentae",
+   "fact": "nf-span",
+   "kind": "none",
+   "round": "603",
+   "verdict": "doubt",
+   "line": "Looked for, and not found: a wingspan. Read for it: Wikipedia, “Magenta petrel”, the revision of 25 November 2026: no sentence gives one, and no list, caption or box of the article does. Wikidata, item Q1266122, as it stood on 1 December 2026: one wingspan, 102 centimetre, whose source is a printed handbook, the forerunner of a website that this site links and never copies. So this page does not show it.",
+   "key_sha256": "c507b16a5b5fe4b96016809a93905557eaedd4892b380355d498722d350e0348",
+   "note": "The article has no wingspan in any sentence, list, caption or box, and Wikidata does give 'wingspan: 102 centimetre', 'stated in: Handbook of the Birds of the World', so the core of the line holds. But calling that source 'a printed handbook, the forerunner of a website that this site links and never copies' goes beyond the grounds, which name only the handbook's title."
+  },
+  {
+   "bird": "Pterodroma magentae",
+   "fact": "nf-span",
+   "kind": "none",
+   "round": "604",
+   "verdict": "true",
+   "line": "Looked for, and not found: a wingspan. Read for it: Wikipedia, “Magenta petrel”, the revision of 25 November 2026: no sentence gives one, and no list, caption or box of the article does. Wikidata, item Q1266122, as it stood on 1 December 2026: one wingspan, 102 centimetre, stated in a handbook from which this site copies nothing. So this page does not show it.",
+   "key_sha256": "3cb09f53133f40e8cfffd845f2dc92aedbd6b5baee8b096186cc8d16b94e009a",
+   "note": "No sentence, list, caption or box row of the article gives a wingspan; its only figures are weight (400–580 g), burrow length, dates and counts. Wikidata P2050 does state 'wingspan: 102 centimetre', sourced to Handbook of the Birds of the World, exactly as the line says."
+  },
+  {
+   "bird": "Pterodroma magentae",
+   "fact": "lead2b",
+   "kind": "say",
+   "round": "606",
+   "verdict": "true",
+   "line": "It took ten more years until a burrow of the bird was found. That discovery confirmed that the living birds are linked to the specimen collected from the ship Magenta in 1867.",
+   "key_sha256": "f640bf62b53bc35134fd2a91ad660d3f2278390af4f59d0c106f149e48515a2c",
+   "note": "The line rests on three sentences: \"It was another […]\", and the first specimen being \"collected from His […]\". Together they carry everything the line says.",
+   "rests_on": [
+    "wp:History/p3/s3",
+    "wp:History/p3/s4",
+    "wp:History/p2/s1"
+   ]
+  },
+  {
+   "bird": "Pterodroma magentae",
+   "fact": "label-1",
+   "kind": "label",
+   "round": "606",
+   "verdict": "true",
+   "line": "Thought extinct, then found again",
+   "key_sha256": "c8574827766dab2e07435b6ee3a15041aa3eb5403278c3e35a2849b4f859dbb4",
+   "note": "The title rests on \"believed to be […]\". It claims nothing beyond those words or the lines under it.",
+   "rests_on": [
+    "wp:lead/p1/s2",
+    "wp:History/p3/s1",
+    "wp:Conservation/p1/s6",
+    "wp:History/p3/s2",
+    "wp:History/p3/s3",
+    "wp:History/p3/s4",
+    "wp:History/p2/s1",
+    "wp:lead/p1/s2",
+    "wp:lead/p1/s1"
+   ]
+  }
+ ]
+}

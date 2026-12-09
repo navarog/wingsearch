@@ -1,0 +1,1003 @@
+{
+ "about": "A second reader’s verdict on every line, note, title and name of a page in sections. Each reading is held to the very words read: “key_sha256” is the SHA-256 of the line, then “ ⟵ ”, then the words it rests on joined by “ ¦ ” (sections.reading_key); the generator makes those words anew from the pinned sources and looks the hash up. “rests_on” names where those words stand. The grounds themselves are not kept (they may be sentences of Wikipedia’s); a reader’s note is kept with any row of five words or more of such a sentence cut short. Written by tools/sections_readings.py.",
+ "readings": [
+  {
+   "bird": "Ara macao",
+   "fact": "lead1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A large parrot of the Americas, dressed in red, yellow, blue and green.",
+   "key_sha256": "a8f8ef973c7ba07bebcf30bad1b95f3871fbf0b6d2817130cc6802450b6db4c6",
+   "note": "Grounds: \"a large yellow […]\". The line keeps the colours and the Americas and adds nothing.",
+   "rests_on": [
+    "wp:lead/p1/s1"
+   ]
+  },
+  {
+   "bird": "Ara macao",
+   "fact": "lead2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Most of its feathers are scarlet. The rump is light blue, there are yellow feathers on the upper wing, and the wing’s flight feathers are dark blue on top.",
+   "key_sha256": "aba094f2a8836d5d27d4db5b8a2d55c024361a0fc49130cadf9bfc256ba2f348",
+   "note": "Grounds: \"plumage is mostly scarlet\", \"rump ... light blue\", \"greater upper wing […]\" and \"upper sides of […]\". \"Yellow feathers on the upper wing\" is a plainer wording of the coverts.",
+   "rests_on": [
+    "wp:Description/p1/s3"
+   ]
+  },
+  {
+   "bird": "Ara macao",
+   "fact": "lead2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Underneath, wing and tail have dark red flight feathers with a golden metallic shine.",
+   "key_sha256": "3a5964fdcdc2937c31af515bd500b5e2c683522d5d9f92fc45dbca8fe0d03853",
+   "note": "Grounds: \"the undersides of […]\". The line says the same.",
+   "rests_on": [
+    "wp:Description/p1/s3"
+   ]
+  },
+  {
+   "bird": "Ara macao",
+   "fact": "lead3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Honduras has it as its national bird.",
+   "key_sha256": "dc4b8f5b648734326d582214fca3cf18de8ad4eed0bf7e7721dde3c271d90ad4",
+   "note": "Grounds: \"It is the […].\"",
+   "rests_on": [
+    "wp:lead/p1/s5"
+   ]
+  },
+  {
+   "bird": "Ara macao",
+   "fact": "len",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "How long: about 84 cm",
+   "key_sha256": "b9a628d6c2716f082908041743eb65a1b7ed34a7d3915db6396124fb9fbe0e19",
+   "note": "Grounds: \"It is about […]\". The number, unit and hedge \"about\" are kept, and it is a length.",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Ara macao",
+   "fact": "weight",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Average weight: about 1 kg",
+   "key_sha256": "516e078b24681f1bde18a8b397f74ac226016ad1ecd69eba15105d4aeb7aef28",
+   "note": "Grounds: \"The average weight […]\". \"Average\" and \"about\" are both kept.",
+   "rests_on": [
+    "wp:Description/p1/s2"
+   ]
+  },
+  {
+   "bird": "Ara macao",
+   "fact": "len-ca",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Central American birds, on average: 89 cm",
+   "key_sha256": "71499b5bf0654e2222d926aeaa8cda06ee73fb463d083f035ff3825deed21c94",
+   "note": "Grounds: \"The Central American […] ... in length.\" The figure, unit and \"on average\" match, and \"Central American birds\" are that subspecies.",
+   "rests_on": [
+    "wp:Description/p1/s5"
+   ]
+  },
+  {
+   "bird": "Ara macao",
+   "fact": "tail1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "More than half of that length is the pointed tail. Among the large macaws, none has so much tail for its size.",
+   "key_sha256": "056d5b360e21c1f147665dc98dcec1a597541554069ec36cf513689e72d3b9ba",
+   "note": "Grounds: \"more than half […]\" and \"a larger percentage […]\". \"So much tail for its size\" restates the larger percentage.",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Ara macao",
+   "fact": "look1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The face is bare white skin from around the eye to the bill, with tiny white feathers on it. The bill’s upper half is mostly pale, the colour of horn; the lower half is black.",
+   "key_sha256": "dd78c51289729518ff2c599aa1fc587b16a70848815ff2c973cb092bb48a7f38",
+   "note": "Grounds: \"bare white skin […]\" and \"upper mandible is […]\". The hedge \"mostly\" is kept.",
+   "rests_on": [
+    "wp:Description/p2/s1",
+    "wp:Description/p2/s2",
+    "wp:Description/p2/s3"
+   ]
+  },
+  {
+   "bird": "Ara macao",
+   "fact": "look1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "People often take it for the green-winged macaw, which is slightly larger. That bird has clearer red lines on its face, and its wing has no yellow.",
+   "key_sha256": "8cfd890c7655ce363c1993132dd8862856162a4aee53f54cf8bec6ffbf07d06f",
+   "note": "Grounds: \"frequently confused with […]\". \"Often\" matches \"frequently\", and \"clearer\" matches \"more distinct\".",
+   "rests_on": [
+    "wp:Description/p3/s1"
+   ]
+  },
+  {
+   "bird": "Ara macao",
+   "fact": "hab1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It lives mainly in savannas, along river edges, in open woodlands and in humid lowland rain forest of the subtropics.",
+   "key_sha256": "dea3e46769ceff6ead6a1207b88f3717a8253bee5795ae5172f7ad92a96c94c6",
+   "note": "'inhabits primarily humid […]'. 'Mainly' keeps the hedge 'primarily', and the line names the same four habitats.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s1"
+   ]
+  },
+  {
+   "bird": "Ara macao",
+   "fact": "hab2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In Costa Rica, people who watched these macaws found them almost always high up in the canopy of the forest, and rarely on the ground or close to it.",
+   "key_sha256": "1aa26f711f364a4935eb32d212ad751eea5083762a7c15827ec703c5f60c00a3",
+   "note": "'Field observations in […]'. 'Almost always' matches 'nearly all their time'.",
+   "rests_on": [
+    "wp:Behavior/p1/s2"
+   ]
+  },
+  {
+   "bird": "Ara macao",
+   "fact": "canopy",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Usual height above ground: over 10 m",
+   "key_sha256": "f3517b917bdfd5d1c12c17005a4cb9312ed7f2a6e438416aca78db7149b5d4e1",
+   "note": "'usually more than […]'. The hedge 'usually' and the figure 'over 10 m' are both kept, and the sentence says this of their height in the canopy.",
+   "rests_on": [
+    "wp:Behavior/p1/s2"
+   ]
+  },
+  {
+   "bird": "Ara macao",
+   "fact": "food1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In the wild it also eats nuts, flowers and nectar.",
+   "key_sha256": "3683b75611b8d047385e1d8e0b8a6d59fbd52960877d6ab4255ce6ddc4293937",
+   "note": "'Wild scarlet macaws […]'. The line names part of that list for wild birds.",
+   "rests_on": [
+    "wp:Feeding/p1/s1"
+   ]
+  },
+  {
+   "bird": "Ara macao",
+   "fact": "food2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "On Costa Rica’s central Pacific side they have learned to eat from teak trees, which people brought in, and from almond beach trees.",
+   "key_sha256": "ebc15d2fbffcf85068f22912200405bee085b682aaab77aa3b819505d7fa3554",
+   "note": "'In Costa Rica's […]'. 'Which people brought in' plainly renders 'introduced', and the line says this only of teak, as the source does.",
+   "rests_on": [
+    "wp:Feeding/p3/s1"
+   ]
+  },
+  {
+   "bird": "Ara macao",
+   "fact": "clutch",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Eggs in a clutch: 2–3 eggs",
+   "key_sha256": "1cced8ccd3cdc0ec93576040f2a462f1e3bdbae4f98d8f9b9b6a0c64f4c38768",
+   "note": "'The hen lays […]'. This matches '2–3 eggs'.",
+   "rests_on": [
+    "wp:Mating/p1/s3"
+   ]
+  },
+  {
+   "bird": "Ara macao",
+   "fact": "incub",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "How long the eggs are sat on: about 5 weeks",
+   "key_sha256": "f8aa9c0ec62f6ae37754981f1423bb8cde856ce00b451cab7ca0e973367b73c8",
+   "note": "'The female incubates […]'. The figure, its hedge and the name (incubation) all match.",
+   "rests_on": [
+    "wp:Mating/p1/s4"
+   ]
+  },
+  {
+   "bird": "Ara macao",
+   "fact": "eggs1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The eggs are white. The female sits on them, and the chicks leave the nest when they are about 90 days old.",
+   "key_sha256": "16207dbeaa1f62b7cbd888a531ab5590e6440b02958ad0c4c1abce560ab4316a",
+   "note": "The grounds give 'white eggs', 'The female incubates', and 'the chicks […]'. Leaving the nest at about 90 days old matches the last of these.",
+   "rests_on": [
+    "wp:Mating/p1/s3",
+    "wp:Mating/p1/s4"
+   ]
+  },
+  {
+   "bird": "Ara macao",
+   "fact": "eggs1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The young stay with their parents for about another year.",
+   "key_sha256": "f0885b688fbbd38387292d506c44808baf3d49e218bcf0a68486e46fdca9aca6",
+   "note": "'fledge from the […]'. 'A year later' reads naturally as after fledging, so 'about another year' keeps the hedge.",
+   "rests_on": [
+    "wp:Mating/p1/s4"
+   ]
+  },
+  {
+   "bird": "Ara macao",
+   "fact": "nest1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The nest is a large hollow in a tree.",
+   "key_sha256": "a09b4074f71ce548f0221531fcd21f213e38d8ddaf1e9194ccdba89e82f69119",
+   "note": "'lays two or […]'. 'A large hollow in a tree' is a plain rendering of this.",
+   "rests_on": [
+    "wp:Mating/p1/s3"
+   ]
+  },
+  {
+   "bird": "Ara macao",
+   "fact": "mate1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A scarlet macaw keeps one partner for the whole of its life.",
+   "key_sha256": "cd90b8b05df8f81b72b6ba79ff87e4c116727142b421e30da4f7e7a75b6873a8",
+   "note": "The line matches \"monogamous ... remaining with one […].\"",
+   "rests_on": [
+    "wp:Mating/p1/s2"
+   ]
+  },
+  {
+   "bird": "Ara macao",
+   "fact": "mate1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A young bird is five years old before it is sexually mature.",
+   "key_sha256": "20dd949e7348d540fd9dce660d9f4a25e95e73764ebf21fd829c7cf83378ab37",
+   "note": "The line matches \"Juveniles reach sexual […].\"",
+   "rests_on": [
+    "wp:Mating/p1/s5"
+   ]
+  },
+  {
+   "bird": "Ara macao",
+   "fact": "beh1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "What people typically see is one bird, or a pair of them, in flight over the treetops; in some areas there are flocks.",
+   "key_sha256": "09ea8420fde62ce2a9a1e2dbb59fdc522ccc0e2487a5dc39d9a9c6a051778f59",
+   "note": "The line matches \"A typical sighting […].\" The hedge \"in some areas\" is kept.",
+   "rests_on": [
+    "wp:Behavior/p1/s1"
+   ]
+  },
+  {
+   "bird": "Ara macao",
+   "fact": "beh2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its squawks, squeaks and screams are very loud, and are made to carry for many kilometres, to call its group.",
+   "key_sha256": "87815d88d1a51fa23dbd61d1a5d37945944a7b0bcadc90d73060db2f9c35a9b3",
+   "note": "The line matches \"very loud ... squawks, squeaks and […].\" Leaving out the pitch is allowed.",
+   "rests_on": [
+    "wp:Description/p4/s1"
+   ]
+  },
+  {
+   "bird": "Ara macao",
+   "fact": "beh2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Mostly they talk to each other in harsh honks. In captivity, macaws are known as skilled mimics of human speech.",
+   "key_sha256": "1f6bf64fc3ba95737fedafcb5dc2355d4654ec9ac7605497be1f822ded705ead",
+   "note": "\"primarily through raucous honks\" becomes \"mostly ... harsh honks\", and \"captive macaws […]\" is kept. Leaving out \"highly variable\" is an allowed omission.",
+   "rests_on": [
+    "wp:Behavior/p1/s4"
+   ]
+  },
+  {
+   "bird": "Ara macao",
+   "fact": "beh3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "For most of the year these macaws are fairly gentle. In the breeding season they may turn fiercely aggressive.",
+   "key_sha256": "4913db7c856e73b9c78b9ee2f3c39520357ca08cd402bd31f3617f07848e1534",
+   "note": "\"comparatively docile at […]\" becomes \"fairly gentle\", and the hedge in \"may be formidably […]\" is kept.",
+   "rests_on": [
+    "wp:Mating/p1/s1"
+   ]
+  },
+  {
+   "bird": "Ara macao",
+   "fact": "which",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Every land is filled whole, though the range is said to lie in lowlands. Costa Rica is named for its Central Pacific and for separate regions of its Pacific coast; Panama for its mainland, where the bird is seldom seen.",
+   "key_sha256": "417ea791bd533d15b898d0817266562f1bdbe985157a4486f05390d32974ea98",
+   "note": "The map fills whole lands while the range sentence says \"in lowlands\". Costa Rica rests on \"Costa Rica's Central Pacific\" and \"isolated regions on […]\", and Panama on \"seen infrequently on […]\".",
+   "rests_on": [
+    "wp:lead/p1/s2",
+    "wp:Feeding/p3/s1",
+    "wp:Distribution_and_habitat/p2/s3"
+   ]
+  },
+  {
+   "bird": "Ara macao",
+   "fact": "rng1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its range reaches from south-eastern Mexico to Brazil, Bolivia and Peru. Ecuador, Colombia, Venezuela and Honduras belong to it too, as do two islands: Trinidad in the Caribbean and Coiba in the Pacific.",
+   "key_sha256": "a8bbefaac3f7b334d89d8dc95ea56bee7d002c1addd1b6c09d28323621a528db",
+   "note": "The line names all the lands of \"from southeastern Mexico […] ... Trinidad ... Coiba\". It regroups them without adding any, and drops the lowland altitude span, which is an allowed omission.",
+   "rests_on": [
+    "wp:lead/p1/s2"
+   ]
+  },
+  {
+   "bird": "Ara macao",
+   "fact": "rng1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In former times the northern end of the range took in southern Tamaulipas.",
+   "key_sha256": "3fbe2ed080c32e57e113ade221fafc7e86653c5ffbc2082fd570cdfd6911035e",
+   "note": "The line matches \"Formerly, the northern […].\"",
+   "rests_on": [
+    "wp:lead/p1/s3"
+   ]
+  },
+  {
+   "bird": "Ara macao",
+   "fact": "rng2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In South America the range is wide. It takes in much of the rainforest in the continent’s northern half and of the basin of the Amazon, and goes south as far as Bolivia and, east of the Andes, Peru.",
+   "key_sha256": "5026493c6bf533e09ebaf99a967ff7023c591187ad511df4f35f5fbb84406a15",
+   "note": "The line matches \"extensive, spanning much […].\"",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s3"
+   ]
+  },
+  {
+   "bird": "Ara macao",
+   "fact": "rng3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In Central America and the south of North America, the range begins on the Yucatán Peninsula (Belize and the far south-east of Mexico) and runs south through Guatemala, Honduras, El Salvador and Nicaragua.",
+   "key_sha256": "6986142963c93cac5e1744be745da46d5cdfbe56d4cd8c5da08c0867352f8a17",
+   "note": "Matches 'extends from the […]'. Leaving out Coiba is no fault.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p2/s1"
+   ]
+  },
+  {
+   "bird": "Ara macao",
+   "fact": "rng3b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the mainland of Panama it is seldom seen. Costa Rica has it in separate regions on its Pacific coast, chiefly near Carara National Park, Peninsula de Osa and the Nicoya Peninsula.",
+   "key_sha256": "2a9817911a2c34a09d48dfeb28b8e76998e8272db2836bcc0dcc9e9d93cb3a02",
+   "note": "Matches 'seen infrequently on […]' and 'isolated regions on […]'.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p2/s3"
+   ]
+  },
+  {
+   "bird": "Ara macao",
+   "fact": "status-wp",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The USFWS lists A. m. cyanopterus, the subspecies of the north, as endangered.",
+   "key_sha256": "074ec0fabbc0bb633f76fabc84f56d1bf0a57b802d0cc7762b333a1e95f8d4ef",
+   "note": "Matches 'The northern subspecies […].'",
+   "rests_on": [
+    "wp:Conservation_status/p3/s1"
+   ]
+  },
+  {
+   "bird": "Ara macao",
+   "fact": "pop",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wild birds, estimated: 50,000–499,999 birds",
+   "key_sha256": "16b381517c7b20162deea6011d9ff4220904a89dc9a8bef403dd034e7c31d429",
+   "note": "'currently estimated to […]': the number, the span and the hedge are kept.",
+   "rests_on": [
+    "wp:Conservation_status/p1/s4"
+   ]
+  },
+  {
+   "bird": "Ara macao",
+   "fact": "pop-n",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Northern subspecies, estimated: 2,000–3,000 birds",
+   "key_sha256": "abdca177446d0e0eefc303eb98e7afff56c7a960bb35901e94be7c723b57abee",
+   "note": "'The USFWS estimates […]': the figure, the span and the hedge are kept.",
+   "rests_on": [
+    "wp:Conservation_status/p3/s2"
+   ]
+  },
+  {
+   "bird": "Ara macao",
+   "fact": "con1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Where its habitat was destroyed, or where birds were caught for the parrot trade, it has died out in some areas; elsewhere it is still fairly common.",
+   "key_sha256": "8a06e456b598c3976853f326618f412520481a6199a8048576881cf4f9c5cd51",
+   "note": "Matches 'In some areas ... local extinction because […].'",
+   "rests_on": [
+    "wp:lead/p1/s4"
+   ]
+  },
+  {
+   "bird": "Ara macao",
+   "fact": "con1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Trading it between countries for profit is banned: because of poaching for the trade in pets, it stands on Appendix I of CITES.",
+   "key_sha256": "b76c9726515432ddc1e21bdacd92bceb84092891e83ecc05e92718a253e57679",
+   "note": "'Commercial international trade ... is prohibited by […]' is fairly rendered.",
+   "rests_on": [
+    "wp:Conservation_status/p2/s1"
+   ]
+  },
+  {
+   "bird": "Ara macao",
+   "fact": "con2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its habitat is broken into pieces. In Middle America the bird lives mostly in tiny populations scattered through its old range; over most of its old range in South America there are still large numbers.",
+   "key_sha256": "af6ecb67235a40041dc464dd03dad9a33cd3121d11cd7ef9df6b08f20ab740b6",
+   "note": "Matches 'habitat is fragmented', 'mostly confined to […]' and 'still occur in […]'.",
+   "rests_on": [
+    "wp:Conservation_status/p1/s2",
+    "wp:Conservation_status/p1/s3"
+   ]
+  },
+  {
+   "bird": "Ara macao",
+   "fact": "con2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In Costa Rica, people who protect the macaws found that many grown birds kill their own chicks, because food and nest sites are short. Researchers now watch nests, take out chicks in danger, raise them by hand and set them free.",
+   "key_sha256": "13ba7dc50e40b818e786b663e2bf74ace1e59ad7abf1f9d73be6dfabc63719c0",
+   "note": "'many adult macaws […]' and 'monitor nests and […] ... before releasing them' are carried in plainer words.",
+   "rests_on": [
+    "wp:Chick_Rescue_Efforts/p1/s1",
+    "wp:Chick_Rescue_Efforts/p1/s2"
+   ]
+  },
+  {
+   "bird": "Ara macao",
+   "fact": "ff1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "This parrot eats minerals. In some regions it is known to visit natural mineral deposits, called licks, from time to time and eat from them.",
+   "key_sha256": "9e3c09152461e17d93130ed7199c1996983bea757381f7a4d8ff2eda33dcc00e",
+   "note": "The opening 'This parrot eats minerals' is said without limit. The grounds speak only of birds 'in some regions' that 'periodically visit' licks of clay and sediment and eat them.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s2"
+   ]
+  },
+  {
+   "bird": "Ara macao",
+   "fact": "ff1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The minerals serve its digestion and give it vital nutrients such as sodium and calcium. Often the birds gather at clay licks.",
+   "key_sha256": "cdf69f762c529358aa375882b71ffad9f43ade9b6fce969dedc6ebdfcee9ec51",
+   "note": "The grounds say the licks are eaten 'for digestive purposes […]', and that 'They often gather […].' Leaving out 'in some regions' and 'periodically' drops detail but adds no claim, since the line keeps 'often'.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s2",
+    "wp:Behavior/p1/s3"
+   ]
+  },
+  {
+   "bird": "Ara macao",
+   "fact": "ff2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Kept by people, one of these birds may live as long as 75 years, or even 90. A more usual life lasts 40 to 50 years.",
+   "key_sha256": "c529565ab1579d2559b676b698d156ae6f8bda81a61076fc82cb1f51c21d5489",
+   "note": "The source says 'can live up […]'. 'Kept by people' and 'may live as long as' keep both the setting and the hedge.",
+   "rests_on": [
+    "wp:Description/p5/s1"
+   ]
+  },
+  {
+   "bird": "Ara macao",
+   "fact": "ff3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Scarlet macaws were bred in captivity during the 11th century, at Paquime in northern Mexico. Bones, perches, breeding pens and bits of eggshell have been uncovered.",
+   "key_sha256": "901447c8fa008dab827bdf35c64cd787eade92c9d874b4e18f9f3083f8522830",
+   "note": "The source says 'Captive breeding occurred […]' and 'Breeding pens, perches […].' The line only omits the hedged Mimbres Valley site.",
+   "rests_on": [
+    "wp:Aviculture/p1/s1",
+    "wp:Aviculture/p1/s2",
+    "wp:Aviculture/p1/s3"
+   ]
+  },
+  {
+   "bird": "Ara macao",
+   "fact": "nam1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The same bird also goes by three other names: red-and-blue macaw, red-breasted macaw and red-and-yellow macaw.",
+   "key_sha256": "9d4fc56dcda454f330785f4fc52255d49830614e4af5f6d68de9e88245d54034",
+   "note": "The source says 'also called the […]', which are the same three names.",
+   "rests_on": [
+    "wp:lead/p1/s1"
+   ]
+  },
+  {
+   "bird": "Ara macao",
+   "fact": "nam2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Carl Linnaeus, a naturalist from Sweden, described it formally in 1758. That was in his Systema Naturae, tenth edition, under the name Psittacus macao.",
+   "key_sha256": "c6695ce0e5aff79737b537a1c1bd2e8ad980c4a39a254deae420d713ce99bd8a",
+   "note": "The source says 'formally described by […]'.",
+   "rests_on": [
+    "wp:Taxonomy/p1/s1"
+   ]
+  },
+  {
+   "bird": "Ara macao",
+   "fact": "nam3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its genus today is Ara; Central and South America have six genera of macaws. There are two subspecies, which differ in size and in details of colour in the wing feathers.",
+   "key_sha256": "a3d1cf67b2e73fe09c3509b606a8c9799cc04af00475f80bebe558f467dfbe91",
+   "note": "The source says 'now placed in […]' and 'The two subspecies […]'.",
+   "rests_on": [
+    "wp:Taxonomy/p1/s2",
+    "wp:Taxonomy/p2/s1"
+   ]
+  },
+  {
+   "bird": "Ara macao",
+   "fact": "nf-span",
+   "kind": "none",
+   "round": "601",
+   "verdict": "true",
+   "line": "Looked for, and not found: a wingspan. Read for it: Wikipedia, “Scarlet macaw”, the revision of 6 December 2026: no sentence, list, caption or box gives one. Wikidata, item Q243761, as it stood on 25 November 2026: no wingspan.",
+   "key_sha256": "b0aa5a1574355978ad3a65a3093daee6a28d56b079106741191a8e7433595a23",
+   "note": "No sentence, list, caption or box row of the article gives a wingspan; it gives only a length of 84 cm and 89 cm and a weight. Wikidata has no P2050 statement."
+  },
+  {
+   "bird": "Ara macao",
+   "fact": "note-1",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "Birds of the subspecies in Central America are larger.",
+   "key_sha256": "186e112201f6f8300967e8e8a39c28ecae26ef644b0320507fedc72cf6480f5b",
+   "note": "The source says 'The Central American […]'.",
+   "rests_on": [
+    "wp:Description/p1/s1",
+    "wp:Description/p1/s5"
+   ]
+  },
+  {
+   "bird": "Ara macao",
+   "fact": "note-2",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "Cherries stand for “fruits”.",
+   "key_sha256": "f269e3d236d4eb213598f5d3cbdbda78b1a37116e34567ffe89a863742ee371d",
+   "note": "The cherry picture stands under 'fruits' and was judged a 'stand-in' for the word, so 'stand for' is right. 'Fruits' is in the feeding sentence.",
+   "rests_on": [
+    "wp:Feeding/p1/s1",
+    "wp:Feeding/p1/s1"
+   ]
+  },
+  {
+   "bird": "Ara macao",
+   "fact": "note-3",
+   "kind": "note",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "Filled only for sentences of Wikipedia’s, each land whole. Mexico is left plain: the lines below place the bird only in its far south-east. Tamaulipas, its home in former times, and the island of Coiba have no fill. In South America only the lands of the first line are filled; Peru whole, though the second line has the bird east of the Andes there.",
+   "key_sha256": "991be36f70fa2f68958e390259c17177e5177631a715117635f4e0ed78210775",
+   "note": "The map fills 'Panama' as a whole land (only Trinidad is marked '(main part)'), so the claim that 'the island of Coiba' has no fill is unclear. Coiba is an island of Panama and would lie within a Panama filled whole. The other claims fit the map's list and the quoted sentences.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p2/s1",
+    "wp:Distribution_and_habitat/p2/s1",
+    "wp:Feeding/p3/s1",
+    "wp:Distribution_and_habitat/p2/s3",
+    "wp:lead/p1/s2",
+    "wp:lead/p1/s2",
+    "wp:lead/p1/s2",
+    "wp:lead/p1/s2",
+    "wp:lead/p1/s3",
+    "wp:Distribution_and_habitat/p1/s3",
+    "wp:Distribution_and_habitat/p2/s1",
+    "wp:Distribution_and_habitat/p2/s3"
+   ]
+  },
+  {
+   "bird": "Ara macao",
+   "fact": "map-1",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Belize” is filled and listed under “Lives”, for these words of Wikipedia’s: “Belize”. The page fills it by this clause of its rule: the sentence names the land as an end of the bird’s range, and on the map it joins the other fills.",
+   "key_sha256": "9deb825aa2d34508d7fa7a08509ab20b6444c7d7bb0335c314b210dc2626ea53",
+   "note": "The sentence puts Belize inside the start of the range: \"extends from […])\". That carries 'Lives'.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p2/s1"
+   ]
+  },
+  {
+   "bird": "Ara macao",
+   "fact": "map-2",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the areas “Guatemala”, “El Salvador”, “Honduras” and “Nicaragua” are filled and listed under “Lives”, for these words of Wikipedia’s: “Guatemala, El Salvador, Honduras and Nicaragua”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "3222ed87ce1b8718ad827d096da2b7e18770a5665e8730f6f855b617369a62ea",
+   "note": "The words \"southward through Guatemala […]\" name all four lands as part of the range, with no hedge.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p2/s1"
+   ]
+  },
+  {
+   "bird": "Ara macao",
+   "fact": "map-3",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Costa Rica” is filled and listed under “Lives”, for these words of Wikipedia’s: “Costa Rica”. The page fills it by this clause of its rule: the sentence names a part of the land; a part fills the land whole, as a book’s part does.",
+   "key_sha256": "6b4ecf9c1a3c07be377e1393728f2f6d7792f32a0a211afcef1b404af697dfaa",
+   "note": "\"In Costa Rica's […]\" says the birds live and feed in a part of Costa Rica. Under the rule, a part fills the land.",
+   "rests_on": [
+    "wp:Feeding/p3/s1"
+   ]
+  },
+  {
+   "bird": "Ara macao",
+   "fact": "map-4",
+   "kind": "map",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "On the map the area “Panama” is filled and listed under “Lives”, for these words of Wikipedia’s: “Panamá”. The page fills it by this clause of its rule: the sentence names a part of the land; a part fills the land whole, as a book’s part does.",
+   "key_sha256": "cd9f980baf6c9632e2bd6476d3575d2a0271af0aebf53893ebb9710166a0077e",
+   "note": "The sentence says the bird \"is seen infrequently […]\". That hedge makes it unclear whether it carries a plain 'Lives' fill for Panama.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p2/s3"
+   ]
+  },
+  {
+   "bird": "Ara macao",
+   "fact": "map-5",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the areas “Peru”, “Ecuador”, “Colombia”, “Bolivia” and “Venezuela” are filled and listed under “Lives”, for these words of Wikipedia’s: “Peru, Ecuador, Colombia, Bolivia, Venezuela”. The page fills it by this clause of its rule: the sentence names the land as an end of the bird’s range, and on the map it joins the other fills.",
+   "key_sha256": "9d8e12b9e00bf66dd0b68a01b0212a325b6376800294213ad19a8bf841b72c5a",
+   "note": "The words \"Its range extends […]\" list these lands within the range.",
+   "rests_on": [
+    "wp:lead/p1/s2"
+   ]
+  },
+  {
+   "bird": "Ara macao",
+   "fact": "map-6",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Brazil” is filled and listed under “Lives”, for these words of Wikipedia’s: “Brazil”. The page fills it by this clause of its rule: the sentence names the land as an end of the bird’s range, and on the map it joins the other fills.",
+   "key_sha256": "07f95e06155c18b9ae76593bbb7e0feced0fe9ba5f48b6a0ad60f48962a4f5b3",
+   "note": "Brazil is named in the same list of the range: \"Honduras, and Brazil […]\".",
+   "rests_on": [
+    "wp:lead/p1/s2"
+   ]
+  },
+  {
+   "bird": "Ara macao",
+   "fact": "map-7",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Trinidad (main part)” is filled and listed under “Lives”, for these words of Wikipedia’s: “Trinidad”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "ebcc94e5e51e8e416a958d4196b035cc64b3ad57a8a3b3c453a87ba5c531327b",
+   "note": "The range takes in \"the Caribbean island […]\", which is the main island the area names.",
+   "rests_on": [
+    "wp:lead/p1/s2"
+   ]
+  },
+  {
+   "bird": "Ara macao",
+   "fact": "status-read-1",
+   "kind": "status",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wikidata gives this bird the Red List status “least concern” (from the Red List’s edition of 2021). The sentence of Wikipedia’s given as the ground states no other Red List status of the bird, and no newer year for its Red List status: the page need not show it beside Wikidata’s.",
+   "key_sha256": "dc8a55015dffcad1f089ebee6f8191aed2a87acedf5dafb89a260ee1f329e25f",
+   "note": "The sentence states only \"classified by IUCN […]\". It gives no other status and no year.",
+   "rests_on": [
+    "wp:Conservation_status/p1/s3"
+   ]
+  },
+  {
+   "bird": "Ara macao",
+   "fact": "label-1",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Red, yellow and blue",
+   "key_sha256": "76f586f7a5ba61f36c44c2c36a32d5947717095b62005e11993c218cc5cb77d2",
+   "note": "The grounds say the plumage is […]\", with light blue, yellow and dark blue parts. The title claims nothing beyond these, though it leaves out green.",
+   "rests_on": [
+    "wp:lead/p1/s1",
+    "wp:Description/p1/s3",
+    "wp:Description/p1/s3",
+    "wp:lead/p1/s5"
+   ]
+  },
+  {
+   "bird": "Ara macao",
+   "fact": "label-2",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its length",
+   "key_sha256": "f23877162aaef21d6f85a82fd02951ffb4254b030a26b0774ad07488dda7c3c5",
+   "note": "The sentence \"It is about […]\" is a length, matching the row name and its figure of \"about 84 cm\".",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Ara macao",
+   "fact": "label-3",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Size and look",
+   "key_sha256": "83e69acc9f5768297762763af9a1c54267fcdc034e72c916cb545180154400b8",
+   "note": "The part holds the length (about 84 cm, 89 cm for the Central American subspecies), the weight (about 1 kg), the tail, the bare white face skin, the bill colours and how it differs from the green-winged macaw. All of that is size and look, and the title claims nothing more.",
+   "rests_on": [
+    "wp:Description/p1/s1",
+    "wp:Description/p1/s2",
+    "wp:Description/p1/s5",
+    "wp:Description/p1/s1",
+    "wp:Description/p2/s1",
+    "wp:Description/p2/s2",
+    "wp:Description/p2/s3",
+    "wp:Description/p3/s1"
+   ]
+  },
+  {
+   "bird": "Ara macao",
+   "fact": "label-4",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wikidata has:",
+   "key_sha256": "b538975c08ce6ba7101beea4b1d37b5b5621905990484fbef7477d54ad2b6495",
+   "note": "The 26 days under it is from Wikidata's item Q243761: \"egg incubation period: 26 day\". So \"Wikidata has:\" names its source rightly.",
+   "rests_on": [
+    "wd:P7770"
+   ]
+  },
+  {
+   "bird": "Ara macao",
+   "fact": "label-5",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the game card, the nest is:",
+   "key_sha256": "ab247ea35f3b4496bdfdaa891b8f27a7c4b64e6c1a4f7c075638a52eb3e58d19",
+   "note": "The game card prints \"nest: cavity\", which is exactly what the page shows under these words.",
+   "rests_on": [
+    "card:nest"
+   ]
+  },
+  {
+   "bird": "Ara macao",
+   "fact": "which",
+   "kind": "say",
+   "round": "602",
+   "verdict": "true",
+   "line": "Every land is filled whole, though the range is said to lie in lowlands. Costa Rica is named for its Central Pacific and for separate regions of its Pacific coast.",
+   "key_sha256": "8957bd5cd5aa4ffee87f33ad22e32feb1dd1742c829faf301e55043bff7b9bc7",
+   "note": "The ground's words \"in lowlands of […] … up to 1,000 m\" and the legend showing whole lands bear out the first sentence. Costa Rica is named in \"Costa Rica's […]\" and in \"isolated regions on […]\"; the legend lists Trinidad as \"(main part)\", which reads as the island and not a part of a land.",
+   "rests_on": [
+    "wp:lead/p1/s2",
+    "wp:Feeding/p3/s1",
+    "wp:Distribution_and_habitat/p2/s3"
+   ]
+  },
+  {
+   "bird": "Ara macao",
+   "fact": "ff1",
+   "kind": "say",
+   "round": "602",
+   "verdict": "true",
+   "line": "In some regions this parrot is known to eat minerals: from time to time it visits natural mineral deposits, called licks, and eats from them.",
+   "key_sha256": "c9f9fde433375e1654c333d4d868f18ba8b8e542ee5bf86c5c1d3c6990f42180",
+   "note": "The line keeps \"In some regions […]\", with its hedge, in plainer words.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s2"
+   ]
+  },
+  {
+   "bird": "Ara macao",
+   "fact": "note-3",
+   "kind": "note",
+   "round": "602",
+   "verdict": "doubt",
+   "line": "Filled only for sentences of Wikipedia’s, each land whole. Mexico is left plain: the lines below place the bird only in its far south-east. Panama is left plain too: the last line has the bird seldom seen on its mainland. Tamaulipas, its home in former times, and the island of Coiba have no fill. In South America only the lands of the first line are filled; Peru whole, though the second line has the bird east of the Andes there.",
+   "key_sha256": "b7b91efecc9c28493872c6bfd8accf7960778c4287f252ee30357831a60e4719",
+   "note": "Most of the note holds. The map lists no Mexico, Panama or Coiba, and Tamaulipas is \"Formerly\". The Panama line, \"seldom seen\", is the last given, and the South American lands filled all stand in the range line. But in the order the lines are given, the second line is the Tamaulipas one, not \"east of the Andes\" (the third), so the reference may be wrong.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p2/s1",
+    "wp:Distribution_and_habitat/p2/s1",
+    "wp:Feeding/p3/s1",
+    "wp:lead/p1/s2",
+    "wp:lead/p1/s2",
+    "wp:lead/p1/s2",
+    "wp:lead/p1/s2",
+    "wp:lead/p1/s3",
+    "wp:Distribution_and_habitat/p1/s3",
+    "wp:Distribution_and_habitat/p2/s1",
+    "wp:Distribution_and_habitat/p2/s3"
+   ]
+  },
+  {
+   "bird": "Ara macao",
+   "fact": "note-3",
+   "kind": "note",
+   "round": "603",
+   "verdict": "true",
+   "line": "Filled only for sentences of Wikipedia’s, each land whole. Mexico is left plain: the lines below place the bird only in its far south-east. Panama is left plain too: a line below has the bird seldom seen on its mainland. Tamaulipas, its home in former times, and the island of Coiba have no fill. In South America only the lands of the first line below are filled; Peru whole, though another line has the bird east of the Andes there.",
+   "key_sha256": "93c8a8a9314347fa20bb9d9451daeae48808949cd197a59d8daf05d9413d01f4",
+   "note": "The note matches its grounds. 'Extreme southeastern Mexico' and 'southeastern Mexico' support leaving Mexico plain, and 'seen infrequently on […]' supports Panama. The map lists neither 'Formerly … southern Tamaulipas' nor Coiba. The South American fills (Peru, Ecuador, Colombia […], Brazil, Trinidad) are exactly the lands of the 'Its range extends […]…' line, assuming that is the 'first line below'. 'Peru (east of […])' stands in the other line.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p2/s1",
+    "wp:Distribution_and_habitat/p2/s1",
+    "wp:Feeding/p3/s1",
+    "wp:lead/p1/s2",
+    "wp:lead/p1/s2",
+    "wp:lead/p1/s2",
+    "wp:lead/p1/s2",
+    "wp:lead/p1/s3",
+    "wp:Distribution_and_habitat/p1/s3",
+    "wp:Distribution_and_habitat/p2/s1",
+    "wp:Distribution_and_habitat/p2/s3"
+   ]
+  },
+  {
+   "bird": "Ara macao",
+   "fact": "which",
+   "kind": "say",
+   "round": "604",
+   "verdict": "true",
+   "line": "Every land is filled whole, though the range is said to lie in lowlands. Costa Rica is named for its Central Pacific and for separate regions of its Pacific coast.",
+   "key_sha256": "73de41da8329be9b60f5e41dd556ba51726f624601fc1fabb206c88589e4840e",
+   "note": "The lowlands come from \"in lowlands of […] ... up to 1,000 m\". Costa Rica is named in \"In Costa Rica's […]\" and in \"known in Costa […]\". The legend fills Costa Rica, like every land, whole.",
+   "rests_on": [
+    "wp:lead/p1/s2",
+    "wp:Feeding/p3/s1",
+    "wp:Distribution_and_habitat/p2/s3"
+   ]
+  },
+  {
+   "bird": "Ara macao",
+   "fact": "note-3",
+   "kind": "note",
+   "round": "604",
+   "verdict": "doubt",
+   "line": "Filled only for sentences of Wikipedia’s, each land whole. Mexico is left plain: the lines below place the bird only in its far south-east. Panama is left plain too: a line below has the bird seldom seen on its mainland. Tamaulipas, its home in former times, and the island of Coiba have no fill. In South America only the lands of the first line below are filled; Peru whole, though another line has the bird east of the Andes there.",
+   "key_sha256": "7a71d38f6f5b078698ff143409590a2cfe82e32fb86c6700b20cd5256b443b51",
+   "note": "\"Only in its far south-east\" goes beyond the grounds. One line says just \"southeastern Mexico\", and another says \"Formerly, the northern […]\", which is not the far south-east. The rest holds: Panama \"seen infrequently on […]\", Coiba unfilled, the first line's South American lands filled, and Peru \"(east of […])\".",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p2/s1",
+    "wp:Distribution_and_habitat/p2/s1",
+    "wp:Feeding/p3/s1",
+    "wp:lead/p1/s2",
+    "wp:lead/p1/s2",
+    "wp:lead/p1/s2",
+    "wp:lead/p1/s2",
+    "wp:lead/p1/s3",
+    "wp:Distribution_and_habitat/p1/s3",
+    "wp:Distribution_and_habitat/p2/s1",
+    "wp:Distribution_and_habitat/p2/s3"
+   ]
+  },
+  {
+   "bird": "Ara macao",
+   "fact": "map-4",
+   "kind": "map",
+   "round": "604",
+   "verdict": "true",
+   "line": "On the map the areas “Venezuela”, “Colombia”, “Ecuador”, “Peru” and “Bolivia” are filled and listed under “Lives”, for these words of Wikipedia’s: “Peru, Ecuador, Colombia, Bolivia, Venezuela”. The page fills it by this clause of its rule: the sentence names the land as an end of the bird’s range, and on the map it joins the other fills.",
+   "key_sha256": "b8f31d9dba2b95b11c059d17f9e880608624c5290871a9a823a635051899ea75",
+   "note": "\"Its range extends […] ...\" names these lands as places the range reaches, which carries \"Lives\" for each of them.",
+   "rests_on": [
+    "wp:lead/p1/s2"
+   ]
+  },
+  {
+   "bird": "Ara macao",
+   "fact": "note-3",
+   "kind": "note",
+   "round": "605",
+   "verdict": "true",
+   "line": "Filled only for sentences of Wikipedia’s, each land whole. Mexico is left plain: the lines below name its south-east, a part of the land. Panama is left plain too: a line below has the bird seldom seen on its mainland. Tamaulipas, its home in former times, and the island of Coiba have no fill. In South America only the lands of the first line below are filled; Peru whole, though another line has the bird east of the Andes there.",
+   "key_sha256": "e4e69db48e40f6ec41a12c9853f592300b738d64e8f20cabb3a361c49e92ecd2",
+   "note": "Each claim matches its grounds. Mexico is named only as \"southeastern\"/\"extreme southeastern Mexico\", Panama as \"seen infrequently on […]\", and Tamaulipas only \"Formerly\"; Coiba, Tamaulipas, Mexico and Panama are all absent from the map's Lives list. The South American lands filled (Venezuela, Colombia, Ecuador, Peru, Bolivia, Brazil, Trinidad) are those of the first range line, and Peru is filled whole although another sentence gives \"Peru (east of […])\".",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p2/s1",
+    "wp:Distribution_and_habitat/p2/s1",
+    "wp:Feeding/p3/s1",
+    "wp:lead/p1/s2",
+    "wp:lead/p1/s2",
+    "wp:lead/p1/s2",
+    "wp:lead/p1/s2",
+    "wp:lead/p1/s3",
+    "wp:Distribution_and_habitat/p1/s3",
+    "wp:Distribution_and_habitat/p2/s1",
+    "wp:Distribution_and_habitat/p2/s3"
+   ]
+  }
+ ]
+}

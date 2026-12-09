@@ -1,0 +1,671 @@
+{
+ "schema": "bird-side/1",
+ "scientific": "Actitis hypoleucos",
+ "common": "Common Sandpiper",
+ "card": {
+  "id": 373,
+  "common": "Common Sandpiper",
+  "set": "asia",
+  "points": 2.0,
+  "wingspan_cm": 40,
+  "egg_limit": 2.0,
+  "nest": "ground",
+  "habitats": [
+   "wetland"
+  ],
+  "food": {
+   "invertebrate": 1,
+   "fish": 1
+  },
+  "food_or": true,
+  "food_alt": false,
+  "continents": [
+   "Europe",
+   "Asia",
+   "Africa",
+   "Oceania"
+  ],
+  "fact_line": "Common sandpipers often forage alone, but can be found roosting in large groups.",
+  "power": "Draw 1 [card] for each bird in your [wetland] with an [egg] on it. Keep 1 and discard the rest.",
+  "color": "brown",
+  "predator": false,
+  "from": "the site’s repository (github.com/navarog/wingsearch), src/assets/data/master.json at commit a9ccdc7 of its master branch (4 Dec 2026, 18:32 UTC)"
+ },
+ "names": [],
+ "headings": [
+  {
+   "id": "s",
+   "volume": "gould1865-2",
+   "leaf": 275,
+   "page": "263",
+   "lines": [
+    [
+     275,
+     4
+    ],
+    [
+     275,
+     5
+    ]
+   ],
+   "parts": [
+    {
+     "leaf": 275,
+     "page": "263",
+     "text_layer": "Sp. 528. ACTITIS HYPOLEUCOS. ComMon SANDPIPER.",
+     "text": "Sp. 528. ACTITIS HYPOLEUCOS. Common Sandpiper.",
+     "differences": [
+      {
+       "text_layer": "ComMon SANDPIPER.",
+       "scan": "Common Sandpiper."
+      }
+     ]
+    }
+   ],
+   "level": "species",
+   "speaks_of": "Actitis hypoleucos, “Common Sandpiper”: the card's bird, as it occurs in Australia (Gould's earlier “Actitis empusa”, which the account now holds to be identical with the Common Sandpiper of Europe)",
+   "scan": "https://archive.org/details/handbooktobirdso02gou/page/n274/mode/1up",
+   "note": "The print sets the English name in capitals and small capitals; it is set here with small letters, as the heading of the same book’s other birds in this build is.",
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  }
+ ],
+ "items": [
+  {
+   "id": "name5",
+   "kind": "quotation",
+   "volume": "gould1865-2",
+   "leaf": 275,
+   "page": "263",
+   "lines": [
+    [
+     275,
+     16
+    ],
+    [
+     275,
+     16
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 275,
+     "page": "263",
+     "text_layer": "Green Sandpiper, Colonists of Port Essington.",
+     "text": "Green Sandpiper, Colonists of Port Essington.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/handbooktobirdso02gou/page/n274/mode/1up",
+   "scans": [
+    "https://archive.org/details/handbooktobirdso02gou/page/n274/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "range1",
+   "kind": "quotation",
+   "volume": "gould1865-2",
+   "leaf": 275,
+   "page": "263",
+   "lines": [
+    [
+     275,
+     18
+    ],
+    [
+     275,
+     22
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 275,
+     "page": "263",
+     "text_layer": "Although I have seen specimens of this bird from every colony, with the exception of that on the north coast, I am unable to say in which it is most plentiful, or in which it may be sought for at any given period with the certainty of finding it.",
+     "text": "Although I have seen specimens of this bird from every colony, with the exception of that on the north coast, I am unable to say in which it is most plentiful, or in which it may be sought for at any given period with the certainty of finding it.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/handbooktobirdso02gou/page/n274/mode/1up",
+   "scans": [
+    "https://archive.org/details/handbooktobirdso02gou/page/n274/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "habitat1",
+   "kind": "quotation",
+   "volume": "gould1865-2",
+   "leaf": 275,
+   "page": "263",
+   "lines": [
+    [
+     275,
+     22
+    ],
+    [
+     275,
+     24
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 275,
+     "page": "263",
+     "text_layer": "I did not meet with it myself in any of my various wanderings, but Gilbert observed it both at Swan River and at Port Essington.",
+     "text": "I did not meet with it myself in any of my various wanderings, but Gilbert observed it both at Swan River and at Port Essington.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/handbooktobirdso02gou/page/n274/mode/1up",
+   "scans": [
+    "https://archive.org/details/handbooktobirdso02gou/page/n274/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "range4",
+   "kind": "quotation",
+   "volume": "gould1865-2",
+   "leaf": 276,
+   "page": "264",
+   "lines": [
+    [
+     276,
+     2
+    ],
+    [
+     276,
+     5
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 276,
+     "page": "264",
+     "text_layer": "‘Those persons resident in Australia who are conversant with our British birds will readily recognize the ‘well-known Summer Snipe, a bird which appears to be almost universally distributed over the Old World.",
+     "text": "Those persons resident in Australia who are conversant with our British birds will readily recognize the well-known Summer Snipe, a bird which appears to be almost universally distributed over the Old World.",
+     "differences": [
+      {
+       "text_layer": "‘Those persons",
+       "scan": "Those persons"
+      },
+      {
+       "text_layer": "‘well-known",
+       "scan": "well-known"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/handbooktobirdso02gou/page/n275/mode/1up",
+   "scans": [
+    "https://archive.org/details/handbooktobirdso02gou/page/n275/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 2 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "food2",
+   "kind": "quotation",
+   "volume": "gould1865-2",
+   "leaf": 276,
+   "page": "264",
+   "lines": [
+    [
+     276,
+     6
+    ],
+    [
+     276,
+     7
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 276,
+     "page": "264",
+     "text_layer": "Its food consists of aquatic insects and very small-shelled mollusks.",
+     "text": "Its food consists of aquatic insects and very small-shelled mollusks.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/handbooktobirdso02gou/page/n275/mode/1up",
+   "scans": [
+    "https://archive.org/details/handbooktobirdso02gou/page/n275/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "range2",
+   "kind": "quotation",
+   "volume": "gould1865-2",
+   "leaf": 276,
+   "page": "264",
+   "lines": [
+    [
+     276,
+     8
+    ],
+    [
+     276,
+     12
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 276,
+     "page": "264",
+     "text_layer": "It will be seen that I formerly regarded this bird as distinct from the Common Sandpiper of Europe; but a more careful and minute comparison induces me now to believe that it is identical; and, if so, the species is an inhabitant of nearly every country of the world.",
+     "text": "It will be seen that I formerly regarded this bird as distinct from the Common Sandpiper of Europe; but a more careful and minute comparison induces me now to believe that it is identical; and, if so, the species is an inhabitant of nearly every country of the world.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/handbooktobirdso02gou/page/n275/mode/1up",
+   "scans": [
+    "https://archive.org/details/handbooktobirdso02gou/page/n275/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "range3",
+   "kind": "quotation",
+   "volume": "gould1865-2",
+   "leaf": 276,
+   "page": "264",
+   "lines": [
+    [
+     276,
+     12
+    ],
+    [
+     276,
+     15
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 276,
+     "page": "264",
+     "text_layer": "It is very generally distributed over Africa from north to south; and specimens from China, Japan, and the Indian Islands are precisely like those killed in the British Islands.",
+     "text": "It is very generally distributed over Africa from north to south; and specimens from China, Japan, and the Indian Islands are precisely like those killed in the British Islands.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/handbooktobirdso02gou/page/n275/mode/1up",
+   "scans": [
+    "https://archive.org/details/handbooktobirdso02gou/page/n275/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "nest1",
+   "kind": "quotation",
+   "volume": "gould1865-2",
+   "leaf": 276,
+   "page": "264",
+   "lines": [
+    [
+     276,
+     16
+    ],
+    [
+     276,
+     18
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 276,
+     "page": "264",
+     "text_layer": "In Europe this species makes its slight nest in a tuft of rushes bordering a stream, in which it deposits its four large pointed eggs.",
+     "text": "In Europe this species makes its slight nest in a tuft of rushes bordering a stream, in which it deposits its four large pointed eggs.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/handbooktobirdso02gou/page/n275/mode/1up",
+   "scans": [
+    "https://archive.org/details/handbooktobirdso02gou/page/n275/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "look2",
+   "kind": "quotation",
+   "volume": "gould1865-2",
+   "leaf": 276,
+   "page": "264",
+   "lines": [
+    [
+     276,
+     19
+    ],
+    [
+     276,
+     23
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 276,
+     "page": "264",
+     "text_layer": "The sexes are precisely alike in the colour of their plumage, and but little difference exists in their size; the young, on the contrary, which are met with in greater abundance than the adults, have the brown feathers of the upper surface barred or freckled with darker brown.",
+     "text": "The sexes are precisely alike in the colour of their plumage, and but little difference exists in their size; the young, on the contrary, which are met with in greater abundance than the adults, have the brown feathers of the upper surface barred or freckled with darker brown.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/handbooktobirdso02gou/page/n275/mode/1up",
+   "scans": [
+    "https://archive.org/details/handbooktobirdso02gou/page/n275/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "look1",
+   "kind": "quotation",
+   "volume": "gould1865-2",
+   "leaf": 276,
+   "page": "264",
+   "lines": [
+    [
+     276,
+     24
+    ],
+    [
+     276,
+     25
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 276,
+     "page": "264",
+     "text_layer": "‘The adults have all the upper surface pale glossy or bronzy brown, each feather crossed with irregular bars of dark brown",
+     "text": "The adults have all the upper surface pale glossy or bronzy brown, each feather crossed with irregular bars of dark brown",
+     "differences": [
+      {
+       "text_layer": "‘The adults",
+       "scan": "The adults"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/handbooktobirdso02gou/page/n275/mode/1up",
+   "scans": [
+    "https://archive.org/details/handbooktobirdso02gou/page/n275/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": true
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "size2",
+   "kind": "quotation",
+   "volume": "gould1865-2",
+   "leaf": 276,
+   "page": "264",
+   "lines": [
+    [
+     276,
+     35
+    ],
+    [
+     276,
+     35
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 276,
+     "page": "264",
+     "text_layer": "Total length 64 inches; bill 14; wing 4¢; tail 22; tarsi 1.",
+     "text": "Total length 6¼ inches; bill 1⅛; wing 4⅛; tail 2¼; tarsi 1.",
+     "differences": [
+      {
+       "text_layer": "length 64 inches",
+       "scan": "length 6¼ inches"
+      },
+      {
+       "text_layer": "bill 14",
+       "scan": "bill 1⅛"
+      },
+      {
+       "text_layer": "wing 4¢",
+       "scan": "wing 4⅛"
+      },
+      {
+       "text_layer": "tail 22",
+       "scan": "tail 2¼"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/handbooktobirdso02gou/page/n275/mode/1up",
+   "scans": [
+    "https://archive.org/details/handbooktobirdso02gou/page/n275/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 4 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  }
+ ],
+ "page": {
+  "new_layout": {
+   "all": {
+    "items": [
+     "name5",
+     "range1",
+     "habitat1",
+     "range4",
+     "food2",
+     "range2",
+     "range3",
+     "nest1",
+     "look2",
+     "look1",
+     "size2"
+    ]
+   }
+  }
+ },
+ "left_out": [],
+ "dropped": [
+  {
+   "item": "name1",
+   "leaf": 275,
+   "parts": [
+    "Nat., tom. 1. p. 250. leucoptera, Pall."
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "name2",
+   "leaf": 275,
+   "parts": [
+    "Man, d’Orn., 2nd edit., tom. 1. p. 657, et tom. iv. p. 419."
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "name3",
+   "leaf": 275,
+   "parts": [
+    [
+     "Tringoides hypoleucos, Gray,",
+     "in Brit."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "name4",
+   "leaf": 275,
+   "parts": [
+    [
+     "Actitis empusa, Gould,",
+     "vi. pl. 35."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "habitat2",
+   "leaf": 275,
+   "parts": [
+    [
+     "When speaking of",
+     "species once."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "food1",
+   "leaf": 275,
+   "parts": [
+    [
+     "On referring to",
+     "constant motion:"
+    ],
+    {
+     "leaf": 276,
+     "p": [
+      "occasionally I saw",
+      "Old World."
+     ],
+     "joins": "continues"
+    }
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "number1",
+   "leaf": 276,
+   "parts": [
+    "Total length 64 inches"
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "size1",
+   "leaf": 275,
+   "parts": [
+    [
+     "When near the",
+     "shaking motion.”"
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  }
+ ],
+ "uses": [
+  "name5",
+  "range1",
+  "habitat1",
+  "range4",
+  "food2",
+  "range2",
+  "range3",
+  "nest1",
+  "look2",
+  "look1",
+  "size2"
+ ]
+}

@@ -1,0 +1,26 @@
+{
+ "bird": "Mergus octosetaceus",
+ "files": {
+  "sections/wikipedia/Brazilian_merganser.html": {
+   "url": "https://en.wikipedia.org/wiki/Brazilian_merganser",
+   "fetched": "2026-12-05T03:23:25Z",
+   "bytes": 160402,
+   "sha256": "e0d1da2fca668c75dc7a41c9ebf8026c7be9d2a017363c7f5db327292003e2f1",
+   "licence": "CC BY-SA 4.0"
+  },
+  "sections/wikidata/Q907237.json": {
+   "url": "https://www.wikidata.org/wiki/Special:EntityData/Q907237.json",
+   "fetched": "2026-12-05T05:30:39Z",
+   "bytes": 120521,
+   "sha256": "ffb6a52165d6c52bbfbf77c19a118a9e9418beff5f5c9f6b3587ca1becb5a546",
+   "licence": "CC0 1.0"
+  },
+  "sections/wikidata/Q907237.html": {
+   "url": "https://www.wikidata.org/wiki/Q907237",
+   "fetched": "2026-12-07T12:49:24Z",
+   "bytes": 431055,
+   "sha256": "27e8a9d0126bd5ea70b2fa64154f66f4f339693aeb93c3356db7ef6ecb31279e",
+   "licence": "CC0 1.0"
+  }
+ }
+}

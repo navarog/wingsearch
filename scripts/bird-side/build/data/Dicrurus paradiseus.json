@@ -1,0 +1,1292 @@
+{
+ "schema": "bird-side/1",
+ "scientific": "Dicrurus paradiseus",
+ "common": "Greater Racket-Tailed Drongo",
+ "card": {
+  "id": 460,
+  "common": "Greater Racket-Tailed Drongo",
+  "set": "promoAsia",
+  "points": 4.0,
+  "wingspan_cm": 45,
+  "egg_limit": 2.0,
+  "nest": "bowl",
+  "habitats": [
+   "forest"
+  ],
+  "food": {
+   "invertebrate": 1,
+   "fruit": 1
+  },
+  "food_or": false,
+  "food_alt": false,
+  "continents": [
+   "Asia"
+  ],
+  "fact_line": "Its mimicry of other birds’ vocalizations may help this drongo form mixed-species feeding flocks.",
+  "power": "Tuck a bird with a “When Activated” (brown) power from your hand behind this bird. You may copy its power.",
+  "color": "brown",
+  "predator": false,
+  "from": "the site’s repository (github.com/navarog/wingsearch), src/assets/data/master.json at commit a9ccdc7 of its master branch (4 Dec 2026, 18:32 UTC)"
+ },
+ "names": [],
+ "headings": [
+  {
+   "id": "s",
+   "volume": "legge1880-1",
+   "leaf": 493,
+   "page": "399",
+   "lines": [
+    [
+     493,
+     0
+    ],
+    [
+     493,
+     1
+    ]
+   ],
+   "parts": [
+    {
+     "leaf": 493,
+     "page": "399",
+     "text_layer": "DISSEMURUS PARADISEUS. (THE RACKET-TAILED DRONGO,)",
+     "text": "DISSEMURUS PARADISEUS. (THE RACKET-TAILED DRONGO.)",
+     "differences": [
+      {
+       "text_layer": "DRONGO,)",
+       "scan": "DRONGO.)"
+      }
+     ]
+    }
+   ],
+   "level": "species",
+   "speaks_of": "“The Racket-tailed Drongo”, Dissemurus paradiseus: the card’s bird under an older genus name; the book tells of the birds of Ceylon as a race with smaller racket-feathers",
+   "scan": "https://archive.org/details/historyofbirdsof01legg/page/n492/mode/1up",
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  }
+ ],
+ "items": [
+  {
+   "id": "range1",
+   "kind": "quotation",
+   "volume": "legge1880-1",
+   "leaf": 493,
+   "page": "399",
+   "lines": [
+    [
+     493,
+     11
+    ],
+    [
+     493,
+     12
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 493,
+     "page": "399",
+     "text_layer": "Maha-kawuda, Sinhalese; Erattu valem kuruvi, lit. “ Double-tailed bird,” Tamils in North of Ceylon.",
+     "text": "Maha-kawuda, Sinhalese; Erattu valem kuruvi, lit. “ Double-tailed bird,” Tamils in North of Ceylon.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/historyofbirdsof01legg/page/n492/mode/1up",
+   "scans": [
+    "https://archive.org/details/historyofbirdsof01legg/page/n492/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "range2",
+   "kind": "quotation",
+   "volume": "legge1880-1",
+   "leaf": 494,
+   "page": "400",
+   "lines": [
+    [
+     494,
+     5
+    ],
+    [
+     494,
+     6
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 494,
+     "page": "400",
+     "text_layer": "The Ceylonese Racket-tailed Drongo constitutes a race in which the racket-feathers are almost constantly smaller than those from any of the localities in the wide range of this species.",
+     "text": "The Ceylonese Racket-tailed Drongo constitutes a race in which the racket-feathers are almost constantly smaller than those from any of the localities in the wide range of this species.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/historyofbirdsof01legg/page/n493/mode/1up",
+   "scans": [
+    "https://archive.org/details/historyofbirdsof01legg/page/n493/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "range4",
+   "kind": "quotation",
+   "volume": "legge1880-1",
+   "leaf": 494,
+   "page": "400",
+   "lines": [
+    [
+     494,
+     46
+    ],
+    [
+     494,
+     48
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 494,
+     "page": "400",
+     "text_layer": "Distribution.—This showy bird is chiefly an inhabitant of the dry region of Ceylon, from the Vanni to Puttalam on the west side, extending through all the eastern portion of the island and flat jungle-clad country between Haputale and the south-east coast up to the slopes of the Morowak-Korale ranges.",
+     "text": "Distribution.—This showy bird is chiefly an inhabitant of the dry region of Ceylon, from the Vanni to Puttalam on the west side, extending through all the eastern portion of the island and flat jungle-clad country between Haputale and the south-east coast up to the slopes of the Morowak-Korale ranges.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/historyofbirdsof01legg/page/n493/mode/1up",
+   "scans": [
+    "https://archive.org/details/historyofbirdsof01legg/page/n493/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "range8",
+   "kind": "quotation",
+   "volume": "legge1880-1",
+   "leaf": 495,
+   "page": "401",
+   "lines": [
+    [
+     495,
+     11
+    ],
+    [
+     495,
+     14
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 495,
+     "page": "401",
+     "text_layer": "On the continent this fine bird ranges through India* into Burmah and Tenasserim, and spreads eastwards through Siam, whence many specimens have found their way into European collections; on going south through the peninsula of Malacca we lose it in its typical form, and find this region inhabited by the smaller race (D. platyurus).",
+     "text": "On the continent this fine bird ranges through India* into Burmah and Tenasserim, and spreads eastwards through Siam, whence many specimens have found their way into European collections; on going south through the peninsula of Malacca we lose it in its typical form, and find this region inhabited by the smaller race (D. platyurus).",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/historyofbirdsof01legg/page/n494/mode/1up",
+   "scans": [
+    "https://archive.org/details/historyofbirdsof01legg/page/n494/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "range10",
+   "kind": "quotation",
+   "volume": "legge1880-1",
+   "leaf": 495,
+   "page": "401",
+   "lines": [
+    [
+     495,
+     17
+    ],
+    [
+     495,
+     18
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 495,
+     "page": "401",
+     "text_layer": "Jerdon says that it isfound in all jungles of the west coast, from Travancore up to Goa, especially in the Wynaad and other elevated districts.",
+     "text": "Jerdon says that it is found in all jungles of the west coast, from Travancore up to Goa, especially in the Wynaad and other elevated districts.",
+     "differences": [
+      {
+       "text_layer": "isfound",
+       "scan": "is found"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/historyofbirdsof01legg/page/n494/mode/1up",
+   "scans": [
+    "https://archive.org/details/historyofbirdsof01legg/page/n494/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "habitat8",
+   "kind": "quotation",
+   "volume": "legge1880-1",
+   "leaf": 495,
+   "page": "401",
+   "lines": [
+    [
+     495,
+     23
+    ],
+    [
+     495,
+     25
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 495,
+     "page": "401",
+     "text_layer": "With regard to Siam, I am unable to give particulars of its docal distribution in that kingdom; but I have seen specimens from Bangkok and other localities, and I have no doubt it has been met with in whatever forest-districts Huropeans have been able to collect.",
+     "text": "With regard to Siam, I am unable to give particulars of its local distribution in that kingdom; but I have seen specimens from Bangkok and other localities, and I have no doubt it has been met with in whatever forest-districts Europeans have been able to collect.",
+     "differences": [
+      {
+       "text_layer": "docal",
+       "scan": "local"
+      },
+      {
+       "text_layer": "Huropeans",
+       "scan": "Europeans"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/historyofbirdsof01legg/page/n494/mode/1up",
+   "scans": [
+    "https://archive.org/details/historyofbirdsof01legg/page/n494/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 2 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "voice2",
+   "kind": "quotation",
+   "volume": "legge1880-1",
+   "leaf": 495,
+   "page": "401",
+   "lines": [
+    [
+     495,
+     26
+    ],
+    [
+     495,
+     31
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 495,
+     "page": "401",
+     "text_layer": "Habits —W herever the forest is luxuriant in the north and east of the island, this splendid bird delights to reign; he is a petty monarch among the numerous feathered denizens of the woods—now exercising his varied talents in closely mocking their notes, now dashing at some diligent Woodpecker who has ventured to “fix? himself'for a moment on a trunk too near the swarthy tyrant; and while he thus amuses himself, he does not miss a chance of capturing a passing beetle or locust by the exercise of a few strokes of his powerful wings.",
+     "text": "Habits.—Wherever the forest is luxuriant in the north and east of the island, this splendid bird delights to reign; he is a petty monarch among the numerous feathered denizens of the woods—now exercising his varied talents in closely mocking their notes, now dashing at some diligent Woodpecker who has ventured to “fix” himself for a moment on a trunk too near the swarthy tyrant; and while he thus amuses himself, he does not miss a chance of capturing a passing beetle or locust by the exercise of a few strokes of his powerful wings.",
+     "differences": [
+      {
+       "text_layer": "Habits —W herever",
+       "scan": "Habits.—Wherever"
+      },
+      {
+       "text_layer": "“fix? himself'for",
+       "scan": "“fix” himself for"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/historyofbirdsof01legg/page/n494/mode/1up",
+   "scans": [
+    "https://archive.org/details/historyofbirdsof01legg/page/n494/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 2 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "food1",
+   "kind": "quotation",
+   "volume": "legge1880-1",
+   "leaf": 495,
+   "page": "401",
+   "lines": [
+    [
+     495,
+     34
+    ],
+    [
+     495,
+     37
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 495,
+     "page": "401",
+     "text_layer": "When seen flying about from limb to limb of the lofty monarchs of the forest, it gives one the impression of spending a very happy existence, displaying its long tail-feathers as it launches itself into the air and sweeps down with a graceful flight on its insect prey.",
+     "text": "When seen flying about from limb to limb of the lofty monarchs of the forest, it gives one the impression of spending a very happy existence, displaying its long tail-feathers as it launches itself into the air and sweeps down with a graceful flight on its insect prey.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/historyofbirdsof01legg/page/n494/mode/1up",
+   "scans": [
+    "https://archive.org/details/historyofbirdsof01legg/page/n494/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "voice3",
+   "kind": "quotation",
+   "volume": "legge1880-1",
+   "leaf": 495,
+   "page": "401",
+   "lines": [
+    [
+     495,
+     37
+    ],
+    [
+     495,
+     38
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 495,
+     "page": "401",
+     "text_layer": "When seated, it is constantly jerking up its tail, and jumping to and fro on its perch, while it calls to its companion, who is performing doubtless the like antics in some neighbouring tree.",
+     "text": "When seated, it is constantly jerking up its tail, and jumping to and fro on its perch, while it calls to its companion, who is performing doubtless the like antics in some neighbouring tree.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/historyofbirdsof01legg/page/n494/mode/1up",
+   "scans": [
+    "https://archive.org/details/historyofbirdsof01legg/page/n494/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "voice4",
+   "kind": "quotation",
+   "volume": "legge1880-1",
+   "leaf": 495,
+   "page": "401",
+   "lines": [
+    [
+     495,
+     39
+    ],
+    [
+     495,
+     40
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 495,
+     "page": "401",
+     "text_layer": "Its notes are wonderfully varied; and at one time or another I have heard it mock almost every bird in the forest.",
+     "text": "Its notes are wonderfully varied; and at one time or another I have heard it mock almost every bird in the forest.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/historyofbirdsof01legg/page/n494/mode/1up",
+   "scans": [
+    "https://archive.org/details/historyofbirdsof01legg/page/n494/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "food2",
+   "kind": "quotation",
+   "volume": "legge1880-1",
+   "leaf": 495,
+   "page": "401",
+   "lines": [
+    [
+     495,
+     43
+    ],
+    [
+     495,
+     45
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 495,
+     "page": "401",
+     "text_layer": "With regard to its antipathy for Woodpeckers, I may remark that I have not unfrequently seen it following about both species of our Red Woodpeckers, and darting at them while they were searching for food on the trunks of the trees.",
+     "text": "With regard to its antipathy for Woodpeckers, I may remark that I have not unfrequently seen it following about both species of our Red Woodpeckers, and darting at them while they were searching for food on the trunks of the trees.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/historyofbirdsof01legg/page/n494/mode/1up",
+   "scans": [
+    "https://archive.org/details/historyofbirdsof01legg/page/n494/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "food5",
+   "kind": "quotation",
+   "volume": "legge1880-1",
+   "leaf": 497,
+   "page": "403",
+   "lines": [
+    [
+     497,
+     12
+    ],
+    [
+     497,
+     13
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 497,
+     "page": "403",
+     "text_layer": "It is noteworthy that this bird always sweeps down from its perch at its prey; I never saw it fly up at it, although it generally mounts again with the impetus imparted by its first onset.",
+     "text": "It is noteworthy that this bird always sweeps down from its perch at its prey; I never saw it fly up at it, although it generally mounts again with the impetus imparted by its first onset.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/historyofbirdsof01legg/page/n496/mode/1up",
+   "scans": [
+    "https://archive.org/details/historyofbirdsof01legg/page/n496/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "name6",
+   "kind": "quotation",
+   "volume": "legge1880-1",
+   "leaf": 493,
+   "page": "399",
+   "lines": [
+    [
+     493,
+     9
+    ],
+    [
+     493,
+     10
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 493,
+     "page": "399",
+     "text_layer": "Le Coucou vert hupé de Siam, Brisson; Paradise Cuckoo, Lath.; The Paradise Drongo; The Long-tailed King-Crow, Europeans in Ceylon. bhimraj, Hind., lit. “ King of the Bees.”",
+     "text": "Le Coucou vert hupé de Siam, Brisson; Paradise Cuckoo, Lath.; The Paradise Drongo; The Long-tailed King-Crow, Europeans in Ceylon. Bhimraj, Hind., lit. “ King of the Bees.”",
+     "differences": [
+      {
+       "text_layer": "bhimraj",
+       "scan": "Bhimraj"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/historyofbirdsof01legg/page/n492/mode/1up",
+   "scans": [
+    "https://archive.org/details/historyofbirdsof01legg/page/n492/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "size16",
+   "kind": "quotation",
+   "volume": "legge1880-1",
+   "leaf": 493,
+   "page": "399",
+   "lines": [
+    [
+     493,
+     13
+    ],
+    [
+     493,
+     15
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 493,
+     "page": "399",
+     "text_layer": "Adult male. Length 17:0 to 19-0 inches, according to length of tail; wing 5:8 to 6-2; tail 11-0 to 12:5 to tip of outer feather, the penultimate, in one of the latter measurement, 6°8 shorter; racket never exceeding 2°75; tarsus 0°9 to 1:0; mid toe 0°8, its claw (straight) 0°35; bill to gape 1°45.",
+     "text": "Adult male. Length 17·0 to 19·0 inches, according to length of tail; wing 5·8 to 6·2; tail 11·0 to 12·5 to tip of outer feather, the penultimate, in one of the latter measurement, 6·8 shorter; racket never exceeding 2·75; tarsus 0·9 to 1·0; mid toe 0·8, its claw (straight) 0·35; bill to gape 1·45.",
+     "differences": [
+      {
+       "text_layer": "17:0 to 19-0",
+       "scan": "17·0 to 19·0"
+      },
+      {
+       "text_layer": "5:8 to 6-2",
+       "scan": "5·8 to 6·2"
+      },
+      {
+       "text_layer": "11-0 to 12:5",
+       "scan": "11·0 to 12·5"
+      },
+      {
+       "text_layer": "6°8 shorter",
+       "scan": "6·8 shorter"
+      },
+      {
+       "text_layer": "2°75",
+       "scan": "2·75"
+      },
+      {
+       "text_layer": "0°9 to 1:0",
+       "scan": "0·9 to 1·0"
+      },
+      {
+       "text_layer": "toe 0°8",
+       "scan": "toe 0·8"
+      },
+      {
+       "text_layer": "0°35",
+       "scan": "0·35"
+      },
+      {
+       "text_layer": "1°45",
+       "scan": "1·45"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/historyofbirdsof01legg/page/n492/mode/1up",
+   "scans": [
+    "https://archive.org/details/historyofbirdsof01legg/page/n492/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 9 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "range11",
+   "kind": "quotation",
+   "volume": "legge1880-1",
+   "leaf": 495,
+   "page": "401",
+   "lines": [
+    [
+     495,
+     21
+    ],
+    [
+     495,
+     23
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 495,
+     "page": "401",
+     "text_layer": "In Tenasserim, Messrs. Hume and Davison say that it is common alike on hills and plains, frequenting chiefly the forests, but occurring also in gardens and scrub-jungle.",
+     "text": "In Tenasserim, Messrs. Hume and Davison say that it is common alike on hills and plains, frequenting chiefly the forests, but occurring also in gardens and scrub-jungle.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/historyofbirdsof01legg/page/n494/mode/1up",
+   "scans": [
+    "https://archive.org/details/historyofbirdsof01legg/page/n494/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "nest4",
+   "kind": "quotation",
+   "volume": "legge1880-1",
+   "leaf": 497,
+   "page": "403",
+   "lines": [
+    [
+     497,
+     14
+    ],
+    [
+     497,
+     16
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 497,
+     "page": "403",
+     "text_layer": "Concerning the nidification of either the Ceylonese or Indian races of this species, I am, I regret to say, unable to give any information. As I have shot the young in nestling plumage in July, it is patent that the breeding-season is at the commencement of the S.W. monsoon rains.",
+     "text": "Concerning the nidification of either the Ceylonese or Indian races of this species, I am, I regret to say, unable to give any information. As I have shot the young in nestling plumage in July, it is patent that the breeding-season is at the commencement of the S.W. monsoon rains.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/historyofbirdsof01legg/page/n496/mode/1up",
+   "scans": [
+    "https://archive.org/details/historyofbirdsof01legg/page/n496/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  }
+ ],
+ "page": {
+  "new_layout": {
+   "all": {
+    "items": [
+     "range1",
+     "range2",
+     "range4",
+     "range8",
+     "range10",
+     "habitat8",
+     "voice2",
+     "food1",
+     "voice3",
+     "voice4",
+     "food2",
+     "food5",
+     "name6",
+     "size16",
+     "range11",
+     "nest4"
+    ]
+   }
+  }
+ },
+ "left_out": [],
+ "dropped": [
+  {
+   "item": "name1",
+   "leaf": 493,
+   "parts": [
+    [
+     "Ceylon B. App.",
+     "487 (1862)."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "name2",
+   "leaf": 493,
+   "parts": [
+    "Hist. 1854, xiii. p. 128."
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "name3",
+   "leaf": 493,
+   "parts": [
+    "P. Z. 8. 1872, p. 459; Legge, Ibis, 1875, p. 288."
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "name4",
+   "leaf": 493,
+   "parts": [
+    "B. ili. p. 264 (1877); Tweeddale, Ibis, 1878, p. 82."
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "size3",
+   "leaf": 493,
+   "parts": [
+    [
+     "The above measurements",
+     "in length."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "size4",
+   "leaf": 493,
+   "parts": [
+    [
+     "In males, the",
+     "in length."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "size5",
+   "leaf": 493,
+   "parts": [
+    [
+     "Tris varying from",
+     "feet black."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "size6",
+   "leaf": 493,
+   "parts": [
+    "Iris brown; bill black; legs and feet bluish black."
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "size7",
+   "leaf": 493,
+   "parts": [
+    [
+     "Just after quitting",
+     "with white."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "size8",
+   "leaf": 493,
+   "parts": [
+    [
+     "In the next stage",
+     "hind neck"
+    ],
+    {
+     "leaf": 494,
+     "p": [
+      "are more lengthened",
+      "terminal spots."
+     ],
+     "joins": "continues"
+    }
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "size9",
+   "leaf": 494,
+   "parts": [
+    [
+     "In adult examples",
+     "18°75 inches."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "size10",
+   "leaf": 494,
+   "parts": [
+    [
+     "The wings also",
+     "different character."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "size11",
+   "leaf": 494,
+   "parts": [
+    [
+     "The crest in",
+     "posterior ones."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "size12",
+   "leaf": 494,
+   "parts": [
+    [
+     "I find, on examination",
+     "our bird."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "size13",
+   "leaf": 494,
+   "parts": [
+    [
+     "One inthe British",
+     "Ceylonese form."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "size14",
+   "leaf": 494,
+   "parts": [
+    [
+     "Its measurements are:—wing",
+     "the same."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "number1",
+   "leaf": 494,
+   "parts": [
+    "wing 6-1 inches"
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "range3",
+   "leaf": 494,
+   "parts": [
+    [
+     "It is on the",
+     "title ceylonensis."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "voice1",
+   "leaf": 494,
+   "parts": [
+    [
+     "More extended observations",
+     "D. paradiseus."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "habitat1",
+   "leaf": 494,
+   "parts": [
+    [
+     "I obtained a",
+     "at Poole."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "habitat2",
+   "leaf": 494,
+   "parts": [
+    [
+     "The web is entire,",
+     "under tail-coverts."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "name5",
+   "leaf": 494,
+   "parts": [
+    [
+     "Having met with",
+     "D. intermedius."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "habitat3",
+   "leaf": 494,
+   "parts": [
+    [
+     "In the latter",
+     "not injured."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "range5",
+   "leaf": 495,
+   "parts": [
+    "close to the sea-coast in places where the jungle is heavy."
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "range6",
+   "leaf": 495,
+   "parts": [
+    [
+     "I have found",
+     "central zone."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "habitat4",
+   "leaf": 495,
+   "parts": [
+    [
+     "In the Western",
+     "general range."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "habitat5",
+   "leaf": 495,
+   "parts": [
+    [
+     "It is thercfore",
+     "low country."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "range7",
+   "leaf": 495,
+   "parts": [
+    [
+     "I have no certain",
+     "Whyte’s collectors."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "habitat6",
+   "leaf": 495,
+   "parts": [
+    [
+     "Layard procured it",
+     "with it."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "range9",
+   "leaf": 495,
+   "parts": [
+    [
+     "It has a peculiar",
+     "and Tenasserim."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "size15",
+   "leaf": 495,
+   "parts": [
+    [
+     "In the Travancore",
+     "Palani lulls."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "habitat7",
+   "leaf": 495,
+   "parts": [
+    [
+     "Hume and Davison",
+     "and scrub-jungle."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "habitat9",
+   "leaf": 495,
+   "parts": [
+    [
+     "It is consequently",
+     "mountain system."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "voice5",
+   "leaf": 495,
+   "parts": [
+    [
+     "Mr. Parker writes",
+     "(Spizaetus ceylonensis)."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "voice6",
+   "leaf": 495,
+   "parts": [
+    [
+     "It has a metallic-sounding",
+     "the time."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "voice7",
+   "leaf": 495,
+   "parts": [
+    [
+     "Mr. Bourdillon writes,",
+     "form. 9 oF"
+    ],
+    {
+     "leaf": 496,
+     "p": "“a a.",
+     "joins": "continues"
+    }
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "food3",
+   "leaf": 497,
+   "parts": [
+    [
+     "Eagle, and see",
+     "has captured."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "voice8",
+   "leaf": 497,
+   "parts": [
+    [
+     "I have also heard",
+     "(Brachyurus coronata)."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "nest1",
+   "leaf": 497,
+   "parts": [
+    [
+     "During the breeding-season",
+     "Black Kite-Eagle."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "food4",
+   "leaf": 497,
+   "parts": [
+    [
+     "Within a few",
+     "such flock.”"
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "nest2",
+   "leaf": 497,
+   "parts": [
+    [
+     "As I have shot",
+     "and roots.”"
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "nest3",
+   "leaf": 497,
+   "parts": [
+    [
+     "Doubtless our bird",
+     "in number."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "habitat10",
+   "leaf": 497,
+   "parts": [
+    [
+     "The accompanying woodeuts",
+     "to life-size."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  }
+ ],
+ "uses": [
+  "range1",
+  "range2",
+  "range4",
+  "range8",
+  "range10",
+  "habitat8",
+  "voice2",
+  "food1",
+  "voice3",
+  "voice4",
+  "food2",
+  "food5",
+  "name6",
+  "size16",
+  "range11",
+  "nest4"
+ ]
+}

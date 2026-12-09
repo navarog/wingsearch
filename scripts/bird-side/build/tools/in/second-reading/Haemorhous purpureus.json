@@ -1,0 +1,51 @@
+{
+ "about": "answers of the second reading, one per part (item id, then the number of the part), each with the words that were given",
+ "entries": {
+  "s-1": {
+   "same": true,
+   "note": "The stress mark after purpu is printed as a short slanting stroke (a prime); the words give a straight apostrophe in that place, read as the same mark. CRIM-SON is divided at a line end. Common names are in capitals and small capitals as type style; the word better is in small letters.",
+   "words": "C. purpu'reus. (Lat. purpureus, purple. Figs. 241, 242.) Purple Finch (better Crimson Finch). Purple Linnet. Red Linnet."
+  },
+  "size2-1": {
+   "same": true,
+   "note": "10.00– stands at a line end with its dash, 10.60 on the next line.",
+   "words": "Length 6.00–6.25; extent 10.00–10.60; wing 3.00–3.25; tail 2.25–2.50; tarsus 0.62; middle toe and claw 0.87; bill under 0.50."
+  },
+  "habitat2-1": {
+   "same": true,
+   "note": "The point after S in U. S. sits a little above the line in the print; read as the full stop of the abbreviation. The apostrophe in Hudson's is curly in print and in the words.",
+   "words": "U. S. from Atlantic to the Great Plains; N. to Labrador, Hudson’s Bay, and the Saskatchewan."
+  },
+  "range1-1": {
+   "same": true,
+   "words": "Breeds from the Middle States, Minnesota and N. Dakota northward; winters in most of the U. S., particularly the Middle and S. States."
+  },
+  "food1-1": {
+   "same": true,
+   "words": "When not breeding the birds are generally found in flocks, and it is to be feared they damage in spring the blossoms of fruit-trees."
+  },
+  "plumage1-1": {
+   "same": true,
+   "words": "Adult ♂: Rose-red, paler below, insensibly whitening on belly and crissum, brightest anteriorly, intensified to crimson on crown, darker and more brownish-red on back, where also streaked with dark brown."
+  },
+  "plumage2-1": {
+   "same": true,
+   "words": "The shade of red is very variable, almost anything but purplish — according to season, and age and vigor of the individual."
+  },
+  "nest2-1": {
+   "same": true,
+   "note": "gen-erally is divided at a line end.",
+   "words": "An engaging bird, of bright colors, sweet song, and many amiable traits, among them its fondness for the society of man; it comes fearlessly about our houses to build its own, which is generally situated on a horizontal bough or fork"
+  },
+  "nest3-1": {
+   "same": true,
+   "note": "surface-mark-ings: the second hyphen is a division at a line end. The full stop after reared is printed heavy.",
+   "words": "it is usually lined with hair, and the eggs, to the number of 4 or 5, are pale dull greenish, or almost whitish, sparsely sprinkled and scratched with blackish surface-markings and lilac shell-spots; size about 0.85 × 0.65; two broods are often reared."
+  },
+  "cap242-1": {
+   "same": true,
+   "note": "FIG. is in capitals and small capitals as type style.",
+   "words": "Fig. 242. — Purple Finch, ♂, reduced. (Sheppard del. Nichols, sc.)"
+  }
+ }
+}

@@ -1,0 +1,26 @@
+{
+ "bird": "Gallicolumba luzonica",
+ "files": {
+  "sections/wikipedia/Luzon_bleeding-heart.html": {
+   "url": "https://en.wikipedia.org/wiki/Luzon_bleeding-heart",
+   "fetched": "2026-12-07T12:42:24Z",
+   "bytes": 130629,
+   "sha256": "613575b0295a2d971fe686e9411f6f643f4e66b9daaedc9626ceae140c4aa94d",
+   "licence": "CC BY-SA 4.0"
+  },
+  "sections/wikidata/Q1049295.json": {
+   "url": "https://www.wikidata.org/wiki/Special:EntityData/Q1049295.json",
+   "fetched": "2026-12-05T05:48:05Z",
+   "bytes": 128230,
+   "sha256": "ad45265b10725de0dc27a9f618b71a28c9164fdc7f07b7d3ccae10b24dd482e8",
+   "licence": "CC0 1.0"
+  },
+  "sections/wikidata/Q1049295.html": {
+   "url": "https://www.wikidata.org/wiki/Q1049295",
+   "fetched": "2026-12-07T12:43:00Z",
+   "bytes": 453888,
+   "sha256": "bad85e6dcdb40aa1d1393ab9a01872f19f0e5a13c0cc935a6631a30e0405e05d",
+   "licence": "CC0 1.0"
+  }
+ }
+}

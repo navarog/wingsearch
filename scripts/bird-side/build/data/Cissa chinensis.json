@@ -1,0 +1,422 @@
+{
+ "schema": "bird-side/1",
+ "scientific": "Cissa chinensis",
+ "common": "Common Green Magpie",
+ "card": {
+  "id": 370,
+  "common": "Common Green Magpie",
+  "set": "asia",
+  "points": 5.0,
+  "wingspan_cm": 62,
+  "egg_limit": 3.0,
+  "nest": "bowl",
+  "habitats": [
+   "forest"
+  ],
+  "food": {
+   "invertebrate": 2,
+   "rodent": 1
+  },
+  "food_or": false,
+  "food_alt": false,
+  "continents": [
+   "Asia"
+  ],
+  "fact_line": "Despite its Latin name, this bird is generally found in the Himalayas and southeast Asia – not China.",
+  "power": "Gain 1 [invertebrate] or [rodent] from the birdfeeder, if there is one. You may cache it on this bird.",
+  "color": "brown",
+  "predator": false,
+  "from": "the site’s repository (github.com/navarog/wingsearch), src/assets/data/master.json at commit a9ccdc7 of its master branch (4 Dec 2026, 18:32 UTC)"
+ },
+ "names": [],
+ "headings": [
+  {
+   "id": "s",
+   "volume": "gould1883-5",
+   "leaf": 225,
+   "page": "unnumbered page",
+   "lines": [
+    [
+     225,
+     0
+    ],
+    [
+     225,
+     1
+    ]
+   ],
+   "parts": [
+    {
+     "leaf": 225,
+     "page": "unnumbered page",
+     "text_layer": "CISSA VENATORIA. Hunting Cissa.",
+     "text": "CISSA VENATORIA. Hunting Cissa.",
+     "differences": []
+    }
+   ],
+   "level": "species",
+   "speaks_of": "Cissa venatoria, “Hunting Cissa”: the name the book gives the card's bird, the Common Green Magpie",
+   "scan": "https://archive.org/details/BirdsAsiaJohnGoVGoul/page/n224/mode/1up",
+   "page_from": "read on the picture",
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  }
+ ],
+ "items": [
+  {
+   "id": "voice2",
+   "kind": "quotation",
+   "volume": "gould1883-5",
+   "leaf": 225,
+   "page": "unnumbered page",
+   "lines": [
+    [
+     225,
+     32
+    ],
+    [
+     225,
+     34
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 225,
+     "page": "unnumbered page",
+     "text_layer": "Dr. F. B. Hamilton informs us that it inhabits the hills of Tipperah and Sylhet; that it is said to be instructed to hunt like a hawk to catch small birds, and that, besides a kind of chattering like a Jay or Magpie, it has an agreeable note and becomes very tame.",
+     "text": "Dr. F. B. Hamilton informs us that it inhabits the hills of Tipperah and Sylhet; that it is said to be instructed to hunt like a hawk to catch small birds, and that, besides a kind of chattering like a Jay or Magpie, it has an agreeable note and becomes very tame.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/BirdsAsiaJohnGoVGoul/page/n224/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/BirdsAsiaJohnGoVGoul/page/n224/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "range1",
+   "kind": "quotation",
+   "volume": "gould1883-5",
+   "leaf": 225,
+   "page": "unnumbered page",
+   "lines": [
+    [
+     225,
+     35
+    ],
+    [
+     225,
+     39
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 225,
+     "page": "unnumbered page",
+     "text_layer": "A fine specimen of the Hunting Cissa lived for a considerable time in the Gardens of the Zoological Society of London, where it was a most attractive object, and it is to be regretted that it is not more frequently sent to Europe; for its transmission cannot be a matter of difficulty, as it bears confinement as well as any other of the Corvine birds, while at the same time it forms one of the most beautiful birds for the aviary that could be selected.",
+     "text": "A fine specimen of the Hunting Cissa lived for a considerable time in the Gardens of the Zoological Society of London, where it was a most attractive object, and it is to be regretted that it is not more frequently sent to Europe; for its transmission cannot be a matter of difficulty, as it bears confinement as well as any other of the Corvine birds, while at the same time it forms one of the most beautiful birds for the aviary that could be selected.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/BirdsAsiaJohnGoVGoul/page/n224/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/BirdsAsiaJohnGoVGoul/page/n224/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "size1",
+   "kind": "quotation",
+   "volume": "gould1883-5",
+   "leaf": 225,
+   "page": "unnumbered page",
+   "lines": [
+    [
+     225,
+     42
+    ],
+    [
+     225,
+     48
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 225,
+     "page": "unnumbered page",
+     "text_layer": "Plumage of the head, crest, upper and under surface of the body pale grass-green, somewhat lighter beneath than above, and with a wash of yellow on the forehead; wing-coverts grass-green; remainder of the wings rich chestnut-red, except the apical portions of the innermost quills, which are first grey, then crossed by a broad irregular band of black, and finally tipped with bluish-grey; central tail-feathers light grass-green, fading into grey at the tip, and with dark brown shafts; lateral tail-feathers green at the base, the apical half being bluish-grey, crossed near the tip by a broad band of black; a broad stripe of jet-black commences at the nostrils, surrounds the eye and, passing backwards, unites at the occiput",
+     "text": "Plumage of the head, crest, upper and under surface of the body pale grass-green, somewhat lighter beneath than above, and with a wash of yellow on the forehead; wing-coverts grass-green; remainder of the wings rich chestnut-red, except the apical portions of the innermost quills, which are first grey, then crossed by a broad irregular band of black, and finally tipped with bluish-grey; central tail-feathers light grass-green, fading into grey at the tip, and with dark brown shafts; lateral tail-feathers green at the base, the apical half being bluish-grey, crossed near the tip by a broad band of black; a broad stripe of jet-black commences at the nostrils, surrounds the eye and, passing backwards, unites at the occiput",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/BirdsAsiaJohnGoVGoul/page/n224/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/BirdsAsiaJohnGoVGoul/page/n224/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": true
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "range2",
+   "kind": "quotation",
+   "volume": "gould1883-5",
+   "leaf": 225,
+   "page": "unnumbered page",
+   "lines": [
+    [
+     225,
+     19
+    ],
+    [
+     225,
+     20
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 225,
+     "page": "unnumbered page",
+     "text_layer": "The native habitat of the Hunting Cissa is Nepaul, and the south-eastern parts of the Himalayas; it is also said to be found in Assam, Arakan and Tenasserim.",
+     "text": "The native habitat of the Hunting Cissa is Nepaul, and the south-eastern parts of the Himalayas; it is also said to be found in Assam, Arakan and Tenasserim.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/BirdsAsiaJohnGoVGoul/page/n224/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/BirdsAsiaJohnGoVGoul/page/n224/mode/1up"
+   ],
+   "cut": {
+    "start": true,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "size2",
+   "kind": "quotation",
+   "volume": "gould1883-5",
+   "leaf": 225,
+   "page": "unnumbered page",
+   "lines": [
+    [
+     225,
+     20
+    ],
+    [
+     225,
+     22
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 225,
+     "page": "unnumbered page",
+     "text_layer": "The colouring of its plumage, both of the body and wing's, seems to be very evanescent, the beautiful emerald-green of the body of newly-moulted birds giving place to glaucous blue, and the chestnut-red of the primaries to brown on exposure to light",
+     "text": "The colouring of its plumage, both of the body and wings, seems to be very evanescent, the beautiful emerald-green of the body of newly-moulted birds giving place to glaucous blue, and the chestnut-red of the primaries to brown on exposure to light",
+     "differences": [
+      {
+       "text_layer": "wing's",
+       "scan": "wings"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/BirdsAsiaJohnGoVGoul/page/n224/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/BirdsAsiaJohnGoVGoul/page/n224/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": true
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "size3",
+   "kind": "quotation",
+   "volume": "gould1883-5",
+   "leaf": 225,
+   "page": "unnumbered page",
+   "lines": [
+    [
+     225,
+     50
+    ],
+    [
+     225,
+     50
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 225,
+     "page": "unnumbered page",
+     "text_layer": "The Plate represents a newly-moulted male, and a bird in the faded colouring above mentioned.",
+     "text": "The Plate represents a newly-moulted male, and a bird in the faded colouring above mentioned.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/BirdsAsiaJohnGoVGoul/page/n224/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/BirdsAsiaJohnGoVGoul/page/n224/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "size4",
+   "kind": "quotation",
+   "volume": "gould1883-5",
+   "leaf": 225,
+   "page": "unnumbered page",
+   "lines": [
+    [
+     225,
+     48
+    ],
+    [
+     225,
+     49
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 225,
+     "page": "unnumbered page",
+     "text_layer": "skin round the eye, legs and feet fine red; irides crimson.",
+     "text": "skin round the eye, legs and feet fine red; irides crimson.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/BirdsAsiaJohnGoVGoul/page/n224/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/BirdsAsiaJohnGoVGoul/page/n224/mode/1up"
+   ],
+   "cut": {
+    "start": true,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  }
+ ],
+ "page": {
+  "new_layout": {
+   "all": {
+    "items": [
+     "voice2",
+     "range1",
+     "size1",
+     "range2",
+     "size2",
+     "size3",
+     "size4"
+    ]
+   }
+  }
+ },
+ "left_out": [],
+ "dropped": [
+  {
+   "item": "habits1",
+   "leaf": 225,
+   "parts": [
+    [
+     "Ir will be seen",
+     "and Tenasserim."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "voice1",
+   "leaf": 225,
+   "parts": [
+    [
+     "I have had many",
+     "their appetite."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "food1",
+   "leaf": 225,
+   "parts": [
+    [
+     "The Shrike-like habit,",
+     "in this.”"
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  }
+ ],
+ "uses": [
+  "voice2",
+  "range1",
+  "size1",
+  "range2",
+  "size2",
+  "size3",
+  "size4"
+ ]
+}

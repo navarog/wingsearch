@@ -1,0 +1,905 @@
+{
+ "about": "A second reader’s verdict on every line, note, title and name of a page in sections. Each reading is held to the very words read: “key_sha256” is the SHA-256 of the line, then “ ⟵ ”, then the words it rests on joined by “ ¦ ” (sections.reading_key); the generator makes those words anew from the pinned sources and looks the hash up. “rests_on” names where those words stand. The grounds themselves are not kept (they may be sentences of Wikipedia’s); a reader’s note is kept with any row of five words or more of such a sentence cut short. Written by tools/sections_readings.py.",
+ "readings": [
+  {
+   "bird": "Turdus grayi",
+   "fact": "lead1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Costa Rica has made this brownish thrush its national bird.",
+   "key_sha256": "411266b2120bc873d95e00af2a8c3e6a71d9c8af64c5c26804e49aab2414cd7e",
+   "note": "The ground says \"It is the […]\" and \"The plumage is brownish\"; the line says no more.",
+   "rests_on": [
+    "wp:lead/p1/s2",
+    "wp:lead/p1/s1",
+    "wp:Description/p1/s3"
+   ]
+  },
+  {
+   "bird": "Turdus grayi",
+   "fact": "lead2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In 1977 the people of Costa Rica picked it as a symbol of their nation, for its strong and tuneful song.",
+   "key_sha256": "d1cdf4ff42d70749049049ff90aa83445f10b26db60dc8eab8461b6c23a446b7",
+   "note": "The ground says \"In 1977, Costa […]\"; the line leaves out the rainy season, which is allowed.",
+   "rests_on": [
+    "wp:Culture/p1/s1"
+   ]
+  },
+  {
+   "bird": "Turdus grayi",
+   "fact": "lead2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The song always comes as the rainy season starts. Local people say that it calls the rains.",
+   "key_sha256": "49208c2b0026494176d45b34dc7e940340df21aaaff9dd4e45af5b9126c0b545",
+   "note": "The grounds say \"song that always […]\" and \"said by local […]'\".",
+   "rests_on": [
+    "wp:Culture/p1/s1",
+    "wp:Call/p2/s2"
+   ]
+  },
+  {
+   "bird": "Turdus grayi",
+   "fact": "lead3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It won over many birds of the country that are far more colourful.",
+   "key_sha256": "42de59fe11f3527e9b6334f3860b126835be597ea86ecdfbbd3557251966f8c7",
+   "note": "The ground says it was chosen \"over many much […]\"; \"won over\" here means it was chosen over them.",
+   "rests_on": [
+    "wp:Culture/p1/s1"
+   ]
+  },
+  {
+   "bird": "Turdus grayi",
+   "fact": "lead3b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It tends to live close to houses and settlements, unlike many forest songbirds of Costa Rica. That is why most people there have known it from early in the country’s history.",
+   "key_sha256": "5df3a7ee7bcdc2be78ac64c8b8ded86af9b9a06a249790b1f2adb973d3f8a887",
+   "note": "The ground says \"unlike many of […]\"; \"most people\" is a fair plain wording of \"the general population\".",
+   "rests_on": [
+    "wp:Culture/p1/s2"
+   ]
+  },
+  {
+   "bird": "Turdus grayi",
+   "fact": "len",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "How long: 23–27 cm",
+   "key_sha256": "e40c978597578771787a0d3e460df8a1c0f41be0e05e67d2074c5839a6a6649b",
+   "note": "The ground gives the length as \"23–27 cm […])\"; number, unit and span match.",
+   "rests_on": [
+    "wp:Description/p1/s2"
+   ]
+  },
+  {
+   "bird": "Turdus grayi",
+   "fact": "weight",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "false",
+   "line": "How heavy: 74–76 g",
+   "key_sha256": "1b841aad9ce7d14d3fe551bbac30d82327ffe7f4234212bfc63afb1646b7679d",
+   "note": "The ground says \"weighs 74–76 […]\"; the figure drops the hedge \"on average\" and so reads as the whole range of weights.",
+   "rests_on": [
+    "wp:Description/p1/s2"
+   ]
+  },
+  {
+   "bird": "Turdus grayi",
+   "fact": "look3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In looks and habits it is like other thrushes of its genus, the American robin among them.",
+   "key_sha256": "e9a1c9c4f5f0e66709bc6714b05c112ad88733664df441ec8a69c8470f6b4458",
+   "note": "The ground says \"In general appearance […]\".",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Turdus grayi",
+   "fact": "sz1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It is about as long as that robin, or a little shorter.",
+   "key_sha256": "dc7d3d3abd7d4d335556ee1807440dc4d68473da1aa4fb489ee33ed31d9eb710",
+   "note": "The grounds say \"about the same […]\", with the American robin named just before as the comparison.",
+   "rests_on": [
+    "wp:Description/p1/s1",
+    "wp:Description/p1/s2"
+   ]
+  },
+  {
+   "bird": "Turdus grayi",
+   "fact": "look1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It is a brownish bird. Its underside is somewhat paler than its back, and its flanks are palest.",
+   "key_sha256": "74ca22484751b22d68c18083d6f07d0fc7ffb5643609ffa25a4e6db4718380b3",
+   "note": "The ground says \"brownish, somewhat lighter […]\".",
+   "rests_on": [
+    "wp:Description/p1/s3"
+   ]
+  },
+  {
+   "bird": "Turdus grayi",
+   "fact": "look1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Where the land is humid, the birds are darker than in dry regions.",
+   "key_sha256": "09f48a2ef1e436ac6135f5ffba3e3ad53dcdba986c44fac45ff9c17abd6a3f57",
+   "note": "Matches 'Birds from humid […].'",
+   "rests_on": [
+    "wp:Description/p1/s4"
+   ]
+  },
+  {
+   "bird": "Turdus grayi",
+   "fact": "look2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Three marks help to tell it: a greenish-yellow bill that is dark at the base, reddish eyes, and legs that are pinkish or flesh-coloured.",
+   "key_sha256": "61f20fc61d0fc6322e73e41f449bfeea7aeeff45a38be733f47e4c84f6727e8b",
+   "note": "Bill 'greenish-yellow with […]', legs 'pinkish or flesh […] irises 'reddish' are the three 'useful identification points' the grounds name.",
+   "rests_on": [
+    "wp:Description/p1/s7"
+   ]
+  },
+  {
+   "bird": "Turdus grayi",
+   "fact": "look2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its throat has faint streaks. Young birds are faintly mottled on the back and underneath.",
+   "key_sha256": "00800a09ed0de569068d8dace71a0203ced81d1f67822e5981718efb48e8f6de",
+   "note": "Matches 'The throat is […]' and 'Immature birds have […].'",
+   "rests_on": [
+    "wp:Description/p1/s5",
+    "wp:Description/p1/s6"
+   ]
+  },
+  {
+   "bird": "Turdus grayi",
+   "fact": "food1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It usually looks for its food on the ground or close to it, alone or two together.",
+   "key_sha256": "5d7583dfb6ad67721762bfd0e60b5aa397aa9c53d42e9ba7d6163ad7ab864e1b",
+   "note": "Keeps the hedge 'usually' and 'on the ground […]'. Leaving out 'fruit or invertebrates' is an omission, not a fault.",
+   "rests_on": [
+    "wp:Diet/p1/s1"
+   ]
+  },
+  {
+   "bird": "Turdus grayi",
+   "fact": "food1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Flocks, though, may feed high up in trees that bear fruit.",
+   "key_sha256": "66a97c3e5888c907c48a5efc4366240d731b0bb95d0884d1281bc303c4cb281c",
+   "note": "Keeps the hedge in 'but flocks may […].'",
+   "rests_on": [
+    "wp:Diet/p1/s1"
+   ]
+  },
+  {
+   "bird": "Turdus grayi",
+   "fact": "food2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It will go after army ants and eat the small prey that the marching ants stir up.",
+   "key_sha256": "b5513631c5ff19fd0e7579a7b118af2d8df832dfb12b648baac5e0473e203849",
+   "note": "'It will follow […]' supports the line; 'go after' and 'marching ants' are plainer words for 'follow' and 'ant columns'.",
+   "rests_on": [
+    "wp:Diet/p1/s2"
+   ]
+  },
+  {
+   "bird": "Turdus grayi",
+   "fact": "clutch",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Eggs in a clutch: 2–4 eggs",
+   "key_sha256": "1af278c43f0791afa8d7c4c7f9d2903adbc31d278814489958540f2d57fba89b",
+   "note": "'lays 2 to […]' gives the same number and span.",
+   "rests_on": [
+    "wp:Breeding/p1/s2"
+   ]
+  },
+  {
+   "bird": "Turdus grayi",
+   "fact": "nest1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The nest is a heavy cup built of mud, leaves, feathers, moss and grass.",
+   "key_sha256": "f1d3aafcdcd709f3b5d9ef4e139e5356b97c5190cd41c828c8433b7a552099fa",
+   "note": "'a heavy cup […]' has the same materials in another order.",
+   "rests_on": [
+    "wp:Breeding/p1/s1"
+   ]
+  },
+  {
+   "bird": "Turdus grayi",
+   "fact": "nest1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It rests on something firm, up off the ground. That may be a thing people have built, such as a windowsill.",
+   "key_sha256": "5cd2602b0fbc7e9901ee0550d2b998272b345525a8145811bb56576c7e368839",
+   "note": "'on a firm […]' supports the line, and it keeps the hedge 'may'.",
+   "rests_on": [
+    "wp:Breeding/p1/s1"
+   ]
+  },
+  {
+   "bird": "Turdus grayi",
+   "fact": "eggs1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The eggs are pale blue, marked with red-brown and grey. They are laid from March to July.",
+   "key_sha256": "7c03646a0d35b1f2b896aeb23b1850d540a7097fe3d7e740f6e1ad36d3e22114",
+   "note": "Matches 'pale blue eggs […]'. Leaving out double-brooding is an omission.",
+   "rests_on": [
+    "wp:Breeding/p1/s2"
+   ]
+  },
+  {
+   "bird": "Turdus grayi",
+   "fact": "eggs1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The bird may raise two broods.",
+   "key_sha256": "ca6768efd4398ea5965e5119c247750264e353b4bda80ea8ce8d732b8f568b5f",
+   "note": "\"may double-brood\" is carried by \"may raise two broods\", and the hedge \"may\" is kept.",
+   "rests_on": [
+    "wp:Breeding/p1/s2"
+   ]
+  },
+  {
+   "bird": "Turdus grayi",
+   "fact": "beh1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its song is rather low and keeps a slow, even pace. It strings together many musical, slurred phrases and often repeats them in no regular order.",
+   "key_sha256": "ad285015c411c3756ffd9d3bda4714335baac3249421a65c757f14c5af68b796",
+   "note": "\"rather low-pitched […]\" is restated faithfully, and \"often\" is kept.",
+   "rests_on": [
+    "wp:Call/p1/s1"
+   ]
+  },
+  {
+   "bird": "Turdus grayi",
+   "fact": "beh1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The naturalist Alexander Skutch described it as a long carolling of phrases that vary, mostly rich and tuneful, with short trills, warbles and whistles and, at times, notes that are dry and piercing.",
+   "key_sha256": "10b16270d1668684319a2d184cb3741eb1014b30df2654ce5f0423f06200a2c3",
+   "note": "\"a long-continued […]\" is paraphrased without adding anything, and \"mostly\" and \"now and then\" are kept. Skutch is called \"a naturalist\" in the grounds.",
+   "rests_on": [
+    "wp:Call/p2/s1"
+   ]
+  },
+  {
+   "bird": "Turdus grayi",
+   "fact": "beh2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In flight it calls “tock”, like an American robin but more harshly.",
+   "key_sha256": "4982a7d1bd2624ed72ec01c4e3e7a03042360092596355d591fcafaa3ea9ff37",
+   "note": "\"The tock flight […]\" matches the line.",
+   "rests_on": [
+    "wp:Call/p1/s2"
+   ]
+  },
+  {
+   "bird": "Turdus grayi",
+   "fact": "beh3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It guards its nest fiercely. Apart from that it is not especially territorial.",
+   "key_sha256": "bf5442cd1ea64fc5ef08fe2e88a009731c923152dde45e007b1d38632368a249",
+   "note": "\"aggressive in defense […]\" matches the line.",
+   "rests_on": [
+    "wp:Breeding/p1/s3"
+   ]
+  },
+  {
+   "bird": "Turdus grayi",
+   "fact": "which",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Costa Rica is filled whole: a sentence has the bird living close to people’s homes there, and names no part of the land.",
+   "key_sha256": "896f90a60e4a603a7aec6624e0653e9a2ce799d77e7a0df12c79d3b8cd9a8f7f",
+   "note": "The sentence says the bird \"has been […]\". That places it living near homes in Costa Rica, and the sentence names no part of the country.",
+   "rests_on": [
+    "wp:Culture/p1/s2"
+   ]
+  },
+  {
+   "bird": "Turdus grayi",
+   "fact": "rng1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its range runs from the south of Texas down to the north of Colombia.",
+   "key_sha256": "90137dba2551a20e6d636c4af6a7c6348b71f27d93b9fce28c362f865feb1785",
+   "note": "\"It ranges from […] ... to northern Colombia\" matches the line.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s1"
+   ]
+  },
+  {
+   "bird": "Turdus grayi",
+   "fact": "rng2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Beyond the Isthmus of Tehuantepec, to its north and west, it is found only on the Atlantic slope.",
+   "key_sha256": "31b758fdb9675bde9873c949cb444e5b85ee8da34fb04021441956db41039e38",
+   "note": "\"West and north […]\" is carried. The source's exception is given at once by the next line (rng2b), so the \"only\" is not left standing alone.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s2"
+   ]
+  },
+  {
+   "bird": "Turdus grayi",
+   "fact": "rng2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The one exception is a group around Oaxaca City, in Mexico, which probably comes from cage birds that escaped.",
+   "key_sha256": "ae6e46459ab617a8d0c2e29ae54dbd7fd1559fafff29b0096dee3a3332791ad1",
+   "note": "\"except for a […]\" is carried, and the hedge \"probably\" is kept. The source names a single exception, so \"the one exception\" holds.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s2"
+   ]
+  },
+  {
+   "bird": "Turdus grayi",
+   "fact": "hab1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It is a familiar garden and yard bird across much of the range.",
+   "key_sha256": "b5fd23dc33795ad30fdce8ee5d034d52915cf55724fc55efa32002a65f265118",
+   "note": "\"In much of […]\" carries the line, and \"much of\" is kept.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s3"
+   ]
+  },
+  {
+   "bird": "Turdus grayi",
+   "fact": "hab1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Song thrushes, Eurasian blackbirds and American robins are garden birds in the same way.",
+   "key_sha256": "b54ed3348a962fac480c939899ebc4803a2e9eab83d4f80fc3cf0a296a6153f0",
+   "note": "The ground says it is familiar […]\". The line restates that comparison.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s3"
+   ]
+  },
+  {
+   "bird": "Turdus grayi",
+   "fact": "con1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It is a common bird in Middle America.",
+   "key_sha256": "8ba71589bbd7f1215a6e7267b24f28e68600d47abb0ceba11dd077f1156f6ba6",
+   "note": "\"a common Middle […]\" carries the line.",
+   "rests_on": [
+    "wp:lead/p1/s1"
+   ]
+  },
+  {
+   "bird": "Turdus grayi",
+   "fact": "con1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In South Texas its range is growing fast.",
+   "key_sha256": "85e5cab76d47e118f6554c1e676f3ec9e23b0999519317597f7612e8a63613fc",
+   "note": "\"South Texas (where […])\" carries the line.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s1"
+   ]
+  },
+  {
+   "bird": "Turdus grayi",
+   "fact": "ff1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "To defend its nest, it has been known to mob birds of prey, even ones as big as golden eagles.",
+   "key_sha256": "575f75af54bd66b82b012787a0b50a713a04decb3bfe5e6575bb643a7aa6e706",
+   "note": "\"aggressive in defense […]\" matches the line.",
+   "rests_on": [
+    "wp:Breeding/p1/s3"
+   ]
+  },
+  {
+   "bird": "Turdus grayi",
+   "fact": "ff2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its mating call of the dry season changes from region to region. A few hundred miles on, it already sounds noticeably different.",
+   "key_sha256": "e44ce3ef7cbf05e059b506ff4edf6622792b863cb222b10d5232579e1218cc16",
+   "note": "\"dry season mating […]\" matches the line.",
+   "rests_on": [
+    "wp:Call/p1/s3"
+   ]
+  },
+  {
+   "bird": "Turdus grayi",
+   "fact": "ff3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "When a bronzed cowbird’s egg lies in the nest, only about 25% of these thrushes throw it out.",
+   "key_sha256": "2604f406811d0d0fc9446e9c2c014d6d7c5514d8f7a3b322ff2edb1c1318b462",
+   "note": "\"only about 25 […]\" is kept with its \"about\".",
+   "rests_on": [
+    "wp:Breeding/p1/s4"
+   ]
+  },
+  {
+   "bird": "Turdus grayi",
+   "fact": "ff3b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Very few kinds of bird are like this, with some birds throwing such eggs out and others not. Its fierce defence against birds that lay eggs in other birds’ nests may be the reason that it never fully learned to tell their eggs.",
+   "key_sha256": "bcea666dc38160efae05149e53bcd561ffa6b589a4022dea4addbf2a846d3067",
+   "note": "\"one of only […]\" and \"may explain why […]\" are both kept with the hedge. \"Never fully learned\" is a plainer word for \"has not evolved […]\".",
+   "rests_on": [
+    "wp:Breeding/p1/s4"
+   ]
+  },
+  {
+   "bird": "Turdus grayi",
+   "fact": "nam1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Yigüirro is the name that people in Costa Rica know it well by.",
+   "key_sha256": "4c24f932f4eb533a2acdd3ff42494ad2c1a53d7d7b4fb56a27491ad356f18ec7",
+   "note": "\"where it is […]\" carries the line.",
+   "rests_on": [
+    "wp:lead/p1/s2"
+   ]
+  },
+  {
+   "bird": "Turdus grayi",
+   "fact": "nam2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Clay-colored robin is another of its common names.",
+   "key_sha256": "a0372c0966fca94d1598f53e0b81c8dad697f0422ae42e0f51b7fc13c9c6f81c",
+   "note": "\"Other common names […]\" carries the line.",
+   "rests_on": [
+    "wp:lead/p1/s3"
+   ]
+  },
+  {
+   "bird": "Turdus grayi",
+   "fact": "nam2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Scientists call it Turdus grayi and place it in the thrush family, the Turdidae.",
+   "key_sha256": "e0a4e67bdb83e44cf94dc72df83d6e5227aa4d0ced113d1100f24f0454880d57",
+   "note": "\"(Turdus grayi) ... of the thrush […])\" carries the line.",
+   "rests_on": [
+    "wp:lead/p1/s1"
+   ]
+  },
+  {
+   "bird": "Turdus grayi",
+   "fact": "nf-span",
+   "kind": "none",
+   "round": "601",
+   "verdict": "true",
+   "line": "Looked for, and not found: a wingspan. Read for it: Wikipedia, “Clay-colored thrush”, the revision of 2 April 2026: no sentence gives one, and neither does its box, a list or a caption. Wikidata, item Q551736, as it stood on 14 November 2026: no wingspan.",
+   "key_sha256": "1bdbc8ba089b2de51adbf2af0c74d15bf2724fa437faf73780cd4734bcdb3b0d",
+   "note": "No sentence, box row, caption or list item of the article gives a wingspan. The Wikidata statements listed hold no P2050."
+  },
+  {
+   "bird": "Turdus grayi",
+   "fact": "nf-threat",
+   "kind": "none",
+   "round": "601",
+   "verdict": "true",
+   "line": "Looked for, and not found: a threat to the bird. Read for it: Wikipedia, “Clay-colored thrush”, the revision of 2 April 2026: no sentence names a threat; one calls the bird common, and one has its range growing fast in South Texas, which this page tells. Wikidata, item Q551736, as it stood on 14 November 2026: the status alone.",
+   "key_sha256": "aa296f6514b831b5b882ea674d1c20be0bb3d8f4abf9eb15a2a8529fcf51efad",
+   "note": "No sentence names a threat to the species. Lead s1 calls it \"a common Middle […]\", and the range sentence has it \"rapidly expanding its range\" in South Texas. The brood-parasite sentence speaks of nest defence, not of a threat to the bird. Of Wikidata's statements, only P141 bears on threat."
+  },
+  {
+   "bird": "Turdus grayi",
+   "fact": "note-1",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "A cherry stands for fruit of any kind, a beetle for invertebrates.",
+   "key_sha256": "0f33655c7996c58db9e23fbc93bb4fae00d92f29e13bacf56244248a3c385e1a",
+   "note": "The diet sentence gives \"fruit or invertebrates\". The pictures under those words are delapouite/cherry and delapouite/flying-beetle, so the note says only what the icons stand for.",
+   "rests_on": [
+    "wp:Diet/p1/s1",
+    "wp:Diet/p1/s1"
+   ]
+  },
+  {
+   "bird": "Turdus grayi",
+   "fact": "note-2",
+   "kind": "note",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "Filled only for a sentence of Wikipedia’s, and only Costa Rica; the bird’s range is far wider than this one fill. Texas and Colombia, in the first line below, are not filled: the sentence names them as the two ends of the range, and only the south of the one and the north of the other, and each would stand apart from Costa Rica. No sentence names the lands between them. Mexico is not filled either: it is named only for the cut-off group around Oaxaca City.",
+   "key_sha256": "299cd52dab9d6f84952a34f44eae8403c28716f2e90e5da5f2eb19c09ebe01b5",
+   "note": "\"No sentence names the lands between them\" is too broad: Costa Rica is named in sentences, and Mexico (\"Oaxaca City, Mexico\") lies between Texas and Colombia. Captions also name Guatemala, Honduras and Panama. The rest holds: South Texas and northern Colombia are named only as ends of the range, and Mexico only for the Oaxaca City population.",
+   "rests_on": [
+    "wp:Culture/p1/s2",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s2",
+    "wp:Distribution_and_habitat/p1/s2"
+   ]
+  },
+  {
+   "bird": "Turdus grayi",
+   "fact": "map-1",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Costa Rica” is filled and listed under “Lives”, for these words of Wikipedia’s: “Costa Rica”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "fc3b776674d1d012ccac4ba699d43bea2e85b54762e50cb5205eeab78639ac1b",
+   "note": "The sentence puts the bird among \"the forest songsters […]\" and speaks of its \"tendency to live […]\" there, with no hedge and no cut-off population meant.",
+   "rests_on": [
+    "wp:Culture/p1/s2"
+   ]
+  },
+  {
+   "bird": "Turdus grayi",
+   "fact": "label-1",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Costa Rica’s national bird",
+   "key_sha256": "a23394b0d9938089b7ded688a18f9e6a164865b23bb4d5ed0e59a87bd070a39e",
+   "note": "Lead s2: \"It is the […]\". The lines under the title are all about that status and its reasons.",
+   "rests_on": [
+    "wp:lead/p1/s2",
+    "wp:lead/p1/s1",
+    "wp:Description/p1/s3",
+    "wp:Culture/p1/s1",
+    "wp:Culture/p1/s1",
+    "wp:Call/p2/s2",
+    "wp:Culture/p1/s1",
+    "wp:Culture/p1/s2"
+   ]
+  },
+  {
+   "bird": "Turdus grayi",
+   "fact": "label-2",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "That is the average.",
+   "key_sha256": "866c12a846948fefd5117e9ec7d7bc310c2d5586b08e70adfd31b57ace136af5",
+   "note": "The sentence reads \"weighs 74–76 […]\".",
+   "rests_on": [
+    "wp:Description/p1/s2"
+   ]
+  },
+  {
+   "bird": "Turdus grayi",
+   "fact": "label-3",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Size and look",
+   "key_sha256": "1bd6c37db4d884d308e9138c9d24e645ea59908b2d52427af610e4b5bce2de98",
+   "note": "What stands under the title is length, weight, likeness to the American robin, plumage, bill, legs, irises and immature mottling, all from the Description sentences.",
+   "rests_on": [
+    "wp:Description/p1/s2",
+    "wp:Description/p1/s2",
+    "wp:Description/p1/s1",
+    "wp:Description/p1/s1",
+    "wp:Description/p1/s2",
+    "wp:Description/p1/s3",
+    "wp:Description/p1/s4",
+    "wp:Description/p1/s7",
+    "wp:Description/p1/s5",
+    "wp:Description/p1/s6"
+   ]
+  },
+  {
+   "bird": "Turdus grayi",
+   "fact": "label-4",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the game card, the nest is:",
+   "key_sha256": "8014e804355ab4ce8bb53d256a0ee133fa4ed4fafc17e5fcff0ecdfb0d6853fc",
+   "note": "The game card prints \"nest: bowl\".",
+   "rests_on": [
+    "card:nest"
+   ]
+  },
+  {
+   "bird": "Turdus grayi",
+   "fact": "label-5",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Where it lives",
+   "key_sha256": "783cbe09480adf1feae3b3c5e37167bc091ea1b674157a4717d56abc05207410",
+   "note": "Under the title stand the range sentence (South Texas to northern Colombia), the Atlantic-slope limit, the Oaxaca City exception, yards and gardens, and the Costa Rica fill. All of these are about where it lives.",
+   "rests_on": [
+    "wp:Culture/p1/s2",
+    "wp:Culture/p1/s2",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s2",
+    "wp:Distribution_and_habitat/p1/s2",
+    "wp:Distribution_and_habitat/p1/s3",
+    "wp:Distribution_and_habitat/p1/s3"
+   ]
+  },
+  {
+   "bird": "Turdus grayi",
+   "fact": "weight",
+   "kind": "fig",
+   "round": "602",
+   "verdict": "true",
+   "line": "How heavy, on average: 74–76 g",
+   "key_sha256": "9b2fb225ef284319e75afb35981c61ea78d43e5bbb8c8c6c86bfa58c58cb063a",
+   "note": "The source says \"weighs 74–76 […]\". The number, the unit, the span and the hedge \"on average\" all match the line.",
+   "rests_on": [
+    "wp:Description/p1/s2"
+   ]
+  },
+  {
+   "bird": "Turdus grayi",
+   "fact": "note-2",
+   "kind": "note",
+   "round": "602",
+   "verdict": "doubt",
+   "line": "Filled only for a sentence of Wikipedia’s, and only Costa Rica; the bird’s range is far wider than this one fill. Texas and Colombia, in the first line below, are not filled: the sentence names them as the two ends of the range, and only the south of the one and the north of the other, and each would stand apart from Costa Rica. Mexico is not filled either: it is named only for the cut-off group around Oaxaca City.",
+   "key_sha256": "45a773d6002b1ca90044236b6adc75f48c2d9b741f49ff1937abfca8ac98e215",
+   "note": "The grounds carry that the range runs \"from South Texas … to northern Colombia\" and that Mexico is named only for \"a population […]\". But \"each would stand apart from Costa Rica\" and \"cut-off group\" are not in the grounds, and the Costa Rica fill rests on a sentence about the bird being familiar to the country's people, which only implies that it lives there.",
+   "rests_on": [
+    "wp:Culture/p1/s2",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s2",
+    "wp:Distribution_and_habitat/p1/s2"
+   ]
+  },
+  {
+   "bird": "Turdus grayi",
+   "fact": "note-2",
+   "kind": "note",
+   "round": "603",
+   "verdict": "true",
+   "line": "Filled only for a sentence of Wikipedia’s, and only Costa Rica; the lines below name more lands than that. Texas and Colombia are not filled: the sentence names them only as the two ends of the range, and of each only a part, the south of Texas and the north of Colombia. Mexico is not filled either: it is named only for the group around Oaxaca City, which probably comes from escaped cage birds.",
+   "key_sha256": "a7468d87725b85e4bf6641bbcaca933d27af499b25e6a84c4ce3cbfb8ce9d8e5",
+   "note": "The map shows only Costa Rica as \"Lives\". \"ranges from South Texas … to northern Colombia\" names only parts of Texas and Colombia as the ends of the range. Mexico appears only in \"a population around […]\", and the note keeps the hedge \"probably\".",
+   "rests_on": [
+    "wp:Culture/p1/s2",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s2",
+    "wp:Distribution_and_habitat/p1/s2"
+   ]
+  },
+  {
+   "bird": "Turdus grayi",
+   "fact": "note-2",
+   "kind": "note",
+   "round": "604",
+   "verdict": "true",
+   "line": "Filled only for a sentence of Wikipedia’s, and only Costa Rica; the lines below name more lands than that. Texas and Colombia are not filled: the sentence names them only as the two ends of the range, and of each only a part, the south of Texas and the north of Colombia. Mexico is not filled either: it is named only for the group around Oaxaca City, which probably comes from escaped cage birds. The Isthmus of Tehuantepec, in the second line below, and Middle America, named under Conservation, have no fill of their own.",
+   "key_sha256": "f3c2af7311213d7c4c18bbfb8e7b99ad775400c5c78d1a7410ae2eab7de9c801",
+   "note": "The grounds carry each part of the note. 'Ranges from South Texas … to northern Colombia' names those lands only as the two ends of the range, and only a part of each. 'Mexico' is named only in 'a population around […]', and the note keeps the 'probably'. The Isthmus of Tehuantepec and Middle America have no fill on the map, which fills only Costa Rica.",
+   "rests_on": [
+    "wp:Culture/p1/s2",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s2",
+    "wp:Distribution_and_habitat/p1/s2",
+    "wp:lead/p1/s1"
+   ]
+  },
+  {
+   "bird": "Turdus grayi",
+   "fact": "lead1",
+   "kind": "say",
+   "round": "606",
+   "verdict": "true",
+   "line": "Costa Rica has made this brownish thrush its national bird.",
+   "key_sha256": "3b82b0e044013cbffd8b01d10ea8e319245e5fe77cd4dacb87d537a1e8c1264b",
+   "note": "The grounds give \"its status as […]\" and \"The plumage is brownish\".",
+   "rests_on": [
+    "wp:Call/p2/s2",
+    "wp:Culture/p1/s1",
+    "wp:lead/p1/s1",
+    "wp:Description/p1/s3"
+   ]
+  },
+  {
+   "bird": "Turdus grayi",
+   "fact": "eject",
+   "kind": "fig",
+   "round": "606",
+   "verdict": "true",
+   "line": "Thrushes that throw a bronzed cowbird’s egg out of the nest: about 25%",
+   "key_sha256": "958f7c3ccabb0a18fbabe66612841e94ab3342d96bdc4f4a319d68ca8b342024",
+   "note": "The grounds say \"only about 25 […]\"; the line keeps the figure and the \"about\".",
+   "rests_on": [
+    "wp:Breeding/p1/s4"
+   ]
+  },
+  {
+   "bird": "Turdus grayi",
+   "fact": "beh3b",
+   "kind": "say",
+   "round": "606",
+   "verdict": "doubt",
+   "line": "Its fierce defence against birds that lay eggs in other birds’ nests may be the reason that it never fully learned to tell their eggs.",
+   "key_sha256": "9eccb829f84669ccde6b99dcc904d6ff6d4d55bc001b4789d11903b22a4e2035",
+   "note": "The source says the bird \"has not evolved […] the eggs, but the line says it \"never fully learned\" to tell them. Learning in a lifetime is not the same as evolving, though the hedge \"may explain\" is kept.",
+   "rests_on": [
+    "wp:Breeding/p1/s4"
+   ]
+  },
+  {
+   "bird": "Turdus grayi",
+   "fact": "nam1",
+   "kind": "say",
+   "round": "606",
+   "verdict": "true",
+   "line": "Yigüirro is the name under which Costa Ricans chose it as a national symbol.",
+   "key_sha256": "8523bc5d94ed2d2ab2bf078ff6901b020ccea4d4f7f32ca2f3a3a9eb46b6d7da",
+   "note": "The grounds say \"Costa Ricans chose […]\", so that is the name used there.",
+   "rests_on": [
+    "wp:Culture/p1/s1"
+   ]
+  },
+  {
+   "bird": "Turdus grayi",
+   "fact": "note-2",
+   "kind": "note",
+   "round": "606",
+   "verdict": "true",
+   "line": "Very few kinds of bird are split like this, with some throwing such eggs out and others not.",
+   "key_sha256": "1d4e4756f22673ed90e6dd19e3e89ac9d48868562a4e4a3fb161588d4eb418a0",
+   "note": "The grounds say \"one of only […] some individuals ejecting the eggs.",
+   "rests_on": [
+    "wp:Breeding/p1/s4"
+   ]
+  },
+  {
+   "bird": "Turdus grayi",
+   "fact": "label-1",
+   "kind": "label",
+   "round": "606",
+   "verdict": "true",
+   "line": "Costa Rica’s national bird",
+   "key_sha256": "24d83fef122cf05c27b50200f88897bb7fbfafcd720014d15905feb634b9be44",
+   "note": "The grounds give \"its status as […]\", and the lines under the title all concern that choice and its reasons.",
+   "rests_on": [
+    "wp:Call/p2/s2",
+    "wp:Culture/p1/s1",
+    "wp:lead/p1/s1",
+    "wp:Description/p1/s3",
+    "wp:Culture/p1/s1",
+    "wp:Culture/p1/s1",
+    "wp:Call/p2/s2",
+    "wp:Culture/p1/s1",
+    "wp:Culture/p1/s2"
+   ]
+  },
+  {
+   "bird": "Turdus grayi",
+   "fact": "beh3b",
+   "kind": "say",
+   "round": "607",
+   "verdict": "true",
+   "line": "Its fierce defence against birds that lay eggs in other birds’ nests may be why the species never evolved to recognise their eggs completely.",
+   "key_sha256": "3ddfd08da64f2a39d84ce3208af71ad685241a1e867ca0602d6c9de7a0cf9894",
+   "note": "The grounds say \"Aggressive defense against […]\". The line keeps the hedge \"may\", and \"their eggs\" refers back to the brood parasites. \"Never evolved\" says no more than \"has not evolved\".",
+   "rests_on": [
+    "wp:Breeding/p1/s4"
+   ]
+  },
+  {
+   "bird": "Turdus grayi",
+   "fact": "note-1",
+   "kind": "note",
+   "round": "621",
+   "verdict": "true",
+   "line": "A cherry stands for fruit of any kind, a beetle for invertebrates.",
+   "key_sha256": "6b768c76c25ed57e42ce645862740e0e20f53503e869cada6cc477c4c91c4737",
+   "note": "The sentence says the bird forages \"for fruit […]\", and the pictures under those words are a cherry and a beetle. The note only says the pictures stand for those general groups, and claims no cherries or beetles in the diet.",
+   "rests_on": [
+    "wp:Diet/p1/s1",
+    "wp:Diet/p1/s1"
+   ]
+  },
+  {
+   "bird": "Turdus grayi",
+   "fact": "lead3",
+   "kind": "say",
+   "round": "641",
+   "verdict": "true",
+   "line": "It was chosen over many birds of the country that are far more colourful.",
+   "key_sha256": "c20be22c4205ecf1467bd663bd2400cbf75c427b1a34a245c41422276a642772",
+   "note": "The source says it was chosen \"over many much […]\". \"Far more colourful\" is a plain rewording of that.",
+   "rests_on": [
+    "wp:Culture/p1/s1"
+   ]
+  },
+  {
+   "bird": "Turdus grayi",
+   "fact": "food2",
+   "kind": "say",
+   "round": "641",
+   "verdict": "true",
+   "line": "It will follow behind army ants and eat the small prey that the marching ants stir up.",
+   "key_sha256": "6e99371a7f2ea00fa0c2d4a5ca1db826a16addec7d4e3b2240df9b9c941aece5",
+   "note": "The source says it \"will follow […]\". \"Follow behind\" and \"marching ants\" only reword this and add nothing.",
+   "rests_on": [
+    "wp:Diet/p1/s2"
+   ]
+  },
+  {
+   "bird": "Turdus grayi",
+   "fact": "label-1",
+   "kind": "label",
+   "round": "641",
+   "verdict": "true",
+   "line": "Costa Rica’s national bird",
+   "key_sha256": "64aaae01bd7d289a62bc6737e37797a8d17c7264471726453e9de3f006c485e0",
+   "note": "The grounds say the song \"has earned the […]\", and Costa Ricans chose it in 1977 \"as a national symbol\". The title claims no more than this, and the lines under it are about why it holds that status.",
+   "rests_on": [
+    "wp:Call/p2/s2",
+    "wp:Culture/p1/s1",
+    "wp:lead/p1/s1",
+    "wp:Description/p1/s3",
+    "wp:Culture/p1/s1",
+    "wp:Culture/p1/s1",
+    "wp:Call/p2/s2",
+    "wp:Culture/p1/s1",
+    "wp:Culture/p1/s2"
+   ]
+  }
+ ]
+}

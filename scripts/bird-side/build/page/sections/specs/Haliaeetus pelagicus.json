@@ -434,23 +434,49 @@
       "wpw": "wp:Distribution_and_habitat/p1/s3",
       "from": "Hokkaidō"
      }
+    },
+    {
+     "area": "CHN",
+     "kind": "winters",
+     "rule": "named",
+     "word": {
+      "id": "mapw5",
+      "wpw": "wp:Distribution_and_habitat/p1/s2",
+      "from": "China"
+     }
+    },
+    {
+     "area": [
+      "PRK",
+      "KOR"
+     ],
+     "kind": "winters",
+     "rule": "named",
+     "word": {
+      "id": "mapw6",
+      "wpw": "wp:Distribution_and_habitat/p1/s2",
+      "from": "Korea"
+     }
     }
    ],
    "which": {
     "id": "which",
-    "say": "Kamchatka, Sakhalin and Khabarovsk are filled whole, though the sentences name the Kamchatka Peninsula, northern Sakhalin and the Khabarovsk stretch of a coast.",
+    "say": "Kamchatka, Sakhalin and Khabarovsk are filled whole, though the sentences name the Kamchatka Peninsula, northern Sakhalin and the Khabarovsk stretch of a coast. “Korea” is drawn as North Korea and South Korea; these two and China are filled whole.",
     "on": [
      "wp:Distribution_and_habitat/p1/s1",
-     "wp:Conservation_status/p2/s4"
+     "wp:Conservation_status/p2/s4",
+     "wp:Distribution_and_habitat/p1/s2"
     ]
    },
    "map_note": {
-    "text": "Filled only for sentences of Wikipedia’s. Of the four countries in the first line below, Russia and Japan are filled only in the parts the legend lists; Korea and China are not filled. The sea, the river and the island groups in the other lines have no fill of their own.",
+    "text": "Filled only for sentences of Wikipedia’s. Of the four countries in the first line below, Russia and Japan are filled only in the parts the legend lists: for them, sentences say where in the land. Korea and China are filled whole, as winter lands: for them, the sentence gives only the land’s name. The sea, the river and the island groups in the other lines have no fill of their own.",
     "of": [
      "mapw1",
      "mapw2",
      "mapw3",
      "mapw4",
+     "mapw5",
+     "mapw6",
      "rng1",
      "rng2",
      "rng3"
@@ -773,8 +799,8 @@
   "The numbers: the article gives 5,000 as today’s estimate and says it is falling, gives about 3,200 breeding pairs in all, and elsewhere calls the outlook favourable. The page shows the first two and not the judgement. No sentence names a year for any of the counts. The pairs of the three places on the ruler do not add up to the total: the article names more places than the ruler has rows (Kamchatka with 320 recorded, Sakhalin, the Shantar Islands, the Kuril Islands).",
   "Spellings: the article writes Koryakan, Penshina and, once, Okhostsk; the ruler’s names keep the first two as the article has them.",
   "The status is of the Red List’s edition 2021.3, as Wikidata holds it; the article says vulnerable too, in two sentences, and names no year.",
-  "The map rests on sentences alone. Filled: Kamchatka (“Kamchatka Peninsula”, breeds, named), Sakhalin (“northern Sakhalin”, breeds, a part), Khabarovsk (“Khabarovsk region”, lives, a part: the sentence says pairs live on that region’s coast and does not say they breed), Hokkaido (winters, named). Four areas.",
-  "Not filled, though the article names them as places of the bird: Russia, Japan and China whole (the opening sentence; filling Russia whole would paint Europe for a bird of the Pacific coast, and China whole would make a land where few winter the largest patch of the map); Korea (the set has two areas, North Korea and South Korea, and a second reader in round 601 would not pass both for the one name); Northeast China (the one sentence with that name is about another bird, a vulture, and names the land in passing: a second reader in round 601 would not pass it); the state named Amur (the sentences mean the lower river, which does not run through that state); the Shantar Islands, the Kuril Islands and the Okhotsk Sea (no area of the set). Not filled because hedged or strays: Alaska, Maine, Massachusetts, Nova Scotia, Texas, Newfoundland and Labrador, Taiwan, Beijing, the Sakha Republic (vagrants), and Korea as a home all year of the dark form (“may have”).",
+  "The map rests on sentences alone. Filled: Kamchatka (“Kamchatka Peninsula”, breeds, named), Sakhalin (“northern Sakhalin”, breeds, a part), Khabarovsk (“Khabarovsk region”, lives, a part: the sentence says pairs live on that region’s coast and does not say they breed), Hokkaido (winters, named); and, since the ruling of 6 Dec 2026 on parts and whole lands, China (winters, named) and North Korea with South Korea (winters, named, one place for the one name “Korea”): one sentence has many of the birds leave the breeding grounds in winter for these lands and names no part of them. Seven areas.",
+  "Filled in parts only, though the article also names the land alone: Russia and Japan (the opening sentence and the sentence on the winter name the lands; other sentences name parts that the set has, and by the ruling of 6 Dec 2026 the parts are filled. Russia whole would paint Europe for a bird of the Pacific coast). Not filled: Northeast China as an area of its own (the one sentence with that name is about another bird, a vulture, and names the land in passing: a second reader in round 601 would not pass it; it lies inside China, which is filled); the state named Amur (the sentences mean the lower river, which does not run through that state); the Shantar Islands, the Kuril Islands and the Okhotsk Sea (no area of the set). Not filled because hedged or strays: Alaska, Maine, Massachusetts, Nova Scotia, Texas, Newfoundland and Labrador, Taiwan, the Sakha Republic (vagrants), and Korea as a home all year of the dark form (“may have”); Beijing, named for a stray, lies inside China. Before the ruling China and Korea were left unfilled: China whole is now the largest patch of the map, and in round 601 a second reader would not pass North Korea and South Korea for the one name; the reader’s instruction now carries the ruling.",
   "The food pictures: the build holds no picture of a fish, the bird’s main food; fish is said in the first line of Food, and the two pictures (a duck, a crab) show lesser prey. A reader of pictures has yet to hold them against their words."
  ],
  "status_read": [

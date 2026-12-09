@@ -1,0 +1,1121 @@
+{
+ "schema": "bird-side/1",
+ "scientific": "Gerygone igata",
+ "common": "Grey Warbler",
+ "card": {
+  "id": 294,
+  "common": "Grey Warbler",
+  "set": "oceania",
+  "points": 1.0,
+  "wingspan_cm": 16,
+  "egg_limit": 3.0,
+  "nest": "wild",
+  "habitats": [
+   "forest"
+  ],
+  "food": {
+   "invertebrate": 1,
+   "seed": 1,
+   "fruit": 1
+  },
+  "food_or": true,
+  "food_alt": false,
+  "continents": [
+   "Oceania"
+  ],
+  "fact_line": "Grey warblers build a pear-shaped nest with a side entrance near the top.",
+  "power": "Play another bird in your [forest]. Pay its normal cost with a 1 [egg] discount.",
+  "color": "white",
+  "predator": false,
+  "from": "the site’s repository (github.com/navarog/wingsearch), src/assets/data/master.json at commit a9ccdc7 of its master branch (4 Dec 2026, 18:32 UTC)"
+ },
+ "names": [],
+ "headings": [
+  {
+   "id": "s",
+   "volume": "buller1873",
+   "leaf": 139,
+   "page": "107",
+   "lines": [
+    [
+     139,
+     1
+    ],
+    [
+     139,
+     2
+    ]
+   ],
+   "parts": [
+    {
+     "leaf": 139,
+     "page": "107",
+     "text_layer": "GERYGONE FLAVIVENTRIS. (GREY WARBLER.)",
+     "text": "GERYGONE FLAVIVENTRIS. (GREY WARBLER.)",
+     "differences": []
+    }
+   ],
+   "level": "species",
+   "speaks_of": "Gerygone flaviventris, “Grey Warbler”: the card's bird under an older name",
+   "scan": "https://archive.org/details/historyofbirdsof00bull/page/n138/mode/1up",
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  }
+ ],
+ "items": [
+  {
+   "id": "size1",
+   "kind": "quotation",
+   "volume": "buller1873",
+   "leaf": 139,
+   "page": "107",
+   "lines": [
+    [
+     139,
+     19
+    ],
+    [
+     139,
+     20
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 139,
+     "page": "107",
+     "text_layer": "Total length 4°5 mches; extent of wings 6; wing, from flexure, 2°12; tail 2; culmen ‘3; tarsus °75; middle toe and claw ‘5; hind toe and claw °75.",
+     "text": "Total length 4·5 inches; extent of wings 6; wing, from flexure, 2·12; tail 2; culmen ·3; tarsus ·75; middle toe and claw ·5; hind toe and claw ·75.",
+     "differences": [
+      {
+       "text_layer": "4°5 mches",
+       "scan": "4·5 inches"
+      },
+      {
+       "text_layer": "2°12",
+       "scan": "2·12"
+      },
+      {
+       "text_layer": "‘3",
+       "scan": "·3"
+      },
+      {
+       "text_layer": "tarsus °75",
+       "scan": "tarsus ·75"
+      },
+      {
+       "text_layer": "‘5",
+       "scan": "·5"
+      },
+      {
+       "text_layer": "claw °75",
+       "scan": "claw ·75"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/historyofbirdsof00bull/page/n138/mode/1up",
+   "scans": [
+    "https://archive.org/details/historyofbirdsof00bull/page/n138/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 6 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "nest1",
+   "kind": "quotation",
+   "volume": "buller1873",
+   "leaf": 139,
+   "page": "107",
+   "lines": [
+    [
+     139,
+     26
+    ],
+    [
+     139,
+     29
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 139,
+     "page": "107",
+     "text_layer": "Tuis little bird, of sombre plumage and unobtrusive habits, is an interesting species, whether we regard it merely as the familiar frequenter of our gardens and hedgerows, or, more especially, as the builder of a beautiful pensile nest and the foster-parent of our two parasitical Cuckoos (Hudynamis taitensis and Chrysococcyx lucidus).",
+     "text": "This little bird, of sombre plumage and unobtrusive habits, is an interesting species, whether we regard it merely as the familiar frequenter of our gardens and hedgerows, or, more especially, as the builder of a beautiful pensile nest and the foster-parent of our two parasitical Cuckoos (Eudynamis taitensis and Chrysococcyx lucidus).",
+     "differences": [
+      {
+       "text_layer": "Tuis",
+       "scan": "This"
+      },
+      {
+       "text_layer": "(Hudynamis",
+       "scan": "(Eudynamis"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/historyofbirdsof00bull/page/n138/mode/1up",
+   "scans": [
+    "https://archive.org/details/historyofbirdsof00bull/page/n138/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 2 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "food2",
+   "kind": "quotation",
+   "volume": "buller1873",
+   "leaf": 139,
+   "page": "107",
+   "lines": [
+    [
+     139,
+     31
+    ],
+    [
+     139,
+     33
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 139,
+     "page": "107",
+     "text_layer": "Its food consists of minute flies and insects and their larve, in the eager pursuit of which it appears to spend every moment of its waking hours, moving about with great agility and uttering at short intervals a trilling note of much sweetness, though of little variety.",
+     "text": "Its food consists of minute flies and insects and their larvæ, in the eager pursuit of which it appears to spend every moment of its waking hours, moving about with great agility and uttering at short intervals a trilling note of much sweetness, though of little variety.",
+     "differences": [
+      {
+       "text_layer": "larve",
+       "scan": "larvæ"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/historyofbirdsof00bull/page/n138/mode/1up",
+   "scans": [
+    "https://archive.org/details/historyofbirdsof00bull/page/n138/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "voice2",
+   "kind": "quotation",
+   "volume": "buller1873",
+   "leaf": 140,
+   "page": "108",
+   "lines": [
+    [
+     140,
+     3
+    ],
+    [
+     140,
+     5
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 140,
+     "page": "108",
+     "text_layer": "Layard compares the note to the creaking sound of a wheel-barrow; and I have sometimes heard it so subdued and regular, as to be scarcely distinguishable from the musical chirping of the pihireinga or native cricket.",
+     "text": "Layard compares the note to the creaking sound of a wheel-barrow; and I have sometimes heard it so subdued and regular, as to be scarcely distinguishable from the musical chirping of the pihireinga or native cricket.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/historyofbirdsof00bull/page/n139/mode/1up",
+   "scans": [
+    "https://archive.org/details/historyofbirdsof00bull/page/n139/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "nest2",
+   "kind": "quotation",
+   "volume": "buller1873",
+   "leaf": 140,
+   "page": "108",
+   "lines": [
+    [
+     140,
+     6
+    ],
+    [
+     140,
+     8
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 140,
+     "page": "108",
+     "text_layer": "The Grey Warbler builds a large and remarkably ingenious nest, in which it lays from three to six eggs, and, as I am inclined to think, breeds twice in the season. ‘The construction of the nest, which is of great size as compared with the bird, occupies a considerable time.",
+     "text": "The Grey Warbler builds a large and remarkably ingenious nest, in which it lays from three to six eggs, and, as I am inclined to think, breeds twice in the season. The construction of the nest, which is of great size as compared with the bird, occupies a considerable time.",
+     "differences": [
+      {
+       "text_layer": "‘The construction",
+       "scan": "The construction"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/historyofbirdsof00bull/page/n139/mode/1up",
+   "scans": [
+    "https://archive.org/details/historyofbirdsof00bull/page/n139/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "nest4",
+   "kind": "quotation",
+   "volume": "buller1873",
+   "leaf": 140,
+   "page": "108",
+   "lines": [
+    [
+     140,
+     12
+    ],
+    [
+     140,
+     16
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 140,
+     "page": "108",
+     "text_layer": "Selected on account of its unwearied industry, or because of the peculiar fitness of its warm domed nest for the nurture of a semitropical species, this little bird is the willing victim of our two migratory Cuckoos, the Warauroa and Koheperoa—the former of which, at any rate, deposits its egg in the nest of this species, while both of them delegate to this tiny creature the task of rearing their young.",
+     "text": "Selected on account of its unwearied industry, or because of the peculiar fitness of its warm domed nest for the nurture of a semitropical species, this little bird is the willing victim of our two migratory Cuckoos, the Warauroa and Koheperoa—the former of which, at any rate, deposits its egg in the nest of this species, while both of them delegate to this tiny creature the task of rearing their young.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/historyofbirdsof00bull/page/n139/mode/1up",
+   "scans": [
+    "https://archive.org/details/historyofbirdsof00bull/page/n139/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "nest5",
+   "kind": "quotation",
+   "volume": "buller1873",
+   "leaf": 140,
+   "page": "108",
+   "lines": [
+    [
+     140,
+     17
+    ],
+    [
+     140,
+     19
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 140,
+     "page": "108",
+     "text_layer": "I have found the intrusive egg of the former in the nest with those of the Grey Warbler, and I have frequently observed the voracious young Cuckoo being attended and fed by the fosterparent, but I have never seen the young of these birds together.",
+     "text": "I have found the intrusive egg of the former in the nest with those of the Grey Warbler, and I have frequently observed the voracious young Cuckoo being attended and fed by the foster-parent, but I have never seen the young of these birds together.",
+     "differences": [
+      {
+       "text_layer": "fosterparent",
+       "scan": "foster-parent"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/historyofbirdsof00bull/page/n139/mode/1up",
+   "scans": [
+    "https://archive.org/details/historyofbirdsof00bull/page/n139/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "nest9",
+   "kind": "quotation",
+   "volume": "buller1873",
+   "leaf": 140,
+   "page": "108",
+   "lines": [
+    [
+     140,
+     33
+    ],
+    [
+     140,
+     36
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 140,
+     "page": "108",
+     "text_layer": "Instead of being scarce, the Grey Warbler continues to be one of our commonest species—a circumstance owing, no doubt, in some measure, to its being a pensile-nest builder, and thus escaping the ravages of the Norway rat, the great enemy to the increase or perpetuation of our indigenous birds.",
+     "text": "Instead of being scarce, the Grey Warbler continues to be one of our commonest species—a circumstance owing, no doubt, in some measure, to its being a pensile-nest builder, and thus escaping the ravages of the Norway rat, the great enemy to the increase or perpetuation of our indigenous birds.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/historyofbirdsof00bull/page/n139/mode/1up",
+   "scans": [
+    "https://archive.org/details/historyofbirdsof00bull/page/n139/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "nest10",
+   "kind": "quotation",
+   "volume": "buller1873",
+   "leaf": 140,
+   "page": "108",
+   "lines": [
+    [
+     140,
+     37
+    ],
+    [
+     140,
+     37
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 140,
+     "page": "108",
+     "text_layer": "The young on leaving the nest are extremely nimble and somewhat shy.",
+     "text": "The young on leaving the nest are extremely nimble and somewhat shy.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/historyofbirdsof00bull/page/n139/mode/1up",
+   "scans": [
+    "https://archive.org/details/historyofbirdsof00bull/page/n139/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "voice3",
+   "kind": "quotation",
+   "volume": "buller1873",
+   "leaf": 140,
+   "page": "108",
+   "lines": [
+    [
+     140,
+     37
+    ],
+    [
+     140,
+     39
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 140,
+     "page": "108",
+     "text_layer": "For several days after quitting their domed cradle they remain in its vicinity, following the old birds about in a restless manner and emitting incessantly a scarcely audible piping note.",
+     "text": "For several days after quitting their domed cradle they remain in its vicinity, following the old birds about in a restless manner and emitting incessantly a scarcely audible piping note.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/historyofbirdsof00bull/page/n139/mode/1up",
+   "scans": [
+    "https://archive.org/details/historyofbirdsof00bull/page/n139/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "size7",
+   "kind": "quotation",
+   "volume": "buller1873",
+   "leaf": 142,
+   "page": "110",
+   "lines": [
+    [
+     142,
+     24
+    ],
+    [
+     142,
+     24
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 142,
+     "page": "110",
+     "text_layer": "Ordinary specimens measure ‘7 of an inch in length by °5 in breadth.",
+     "text": "Ordinary specimens measure ·7 of an inch in length by ·5 in breadth.",
+     "differences": [
+      {
+       "text_layer": "‘7",
+       "scan": "·7"
+      },
+      {
+       "text_layer": "°5",
+       "scan": "·5"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/historyofbirdsof00bull/page/n141/mode/1up",
+   "scans": [
+    "https://archive.org/details/historyofbirdsof00bull/page/n141/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 2 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "nest27",
+   "kind": "quotation",
+   "volume": "buller1873",
+   "leaf": 142,
+   "page": "110",
+   "lines": [
+    [
+     142,
+     25
+    ],
+    [
+     142,
+     26
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 142,
+     "page": "110",
+     "text_layer": "I have remarked that among the highly variable eggs of this species several distinct types may be recognized, and that all the eggs in one nest are invariably alike.",
+     "text": "I have remarked that among the highly variable eggs of this species several distinct types may be recognized, and that all the eggs in one nest are invariably alike.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/historyofbirdsof00bull/page/n141/mode/1up",
+   "scans": [
+    "https://archive.org/details/historyofbirdsof00bull/page/n141/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "len",
+   "kind": "number",
+   "volume": "buller1873",
+   "leaf": 139,
+   "page": "107",
+   "lines": [
+    [
+     139,
+     19
+    ],
+    [
+     139,
+     19
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 139,
+     "page": "107",
+     "text_layer": "Total length 4°5 mches",
+     "text": "Total length 4·5 inches",
+     "differences": [
+      {
+       "text_layer": "4°5 mches",
+       "scan": "4·5 inches"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/historyofbirdsof00bull/page/n138/mode/1up",
+   "scans": [
+    "https://archive.org/details/historyofbirdsof00bull/page/n138/mode/1up"
+   ],
+   "label": "Total length",
+   "value": "4·5",
+   "unit": "inches",
+   "conversion": {
+    "unit": "cm",
+    "factor": 2.54,
+    "decimals": 1,
+    "value": "11.4",
+    "how": "1 inch = 2.54 cm"
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "ext",
+   "kind": "number",
+   "volume": "buller1873",
+   "leaf": 139,
+   "page": "107",
+   "lines": [
+    [
+     139,
+     19
+    ],
+    [
+     139,
+     19
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 139,
+     "page": "107",
+     "text_layer": "Total length 4°5 mches; extent of wings 6",
+     "text": "Total length 4·5 inches; extent of wings 6",
+     "differences": [
+      {
+       "text_layer": "4°5 mches",
+       "scan": "4·5 inches"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/historyofbirdsof00bull/page/n138/mode/1up",
+   "scans": [
+    "https://archive.org/details/historyofbirdsof00bull/page/n138/mode/1up"
+   ],
+   "label": "Extent of wings",
+   "value": "6",
+   "unit": "inches",
+   "conversion": {
+    "unit": "cm",
+    "factor": 2.54,
+    "decimals": 1,
+    "value": "15.2",
+    "how": "1 inch = 2.54 cm"
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  }
+ ],
+ "page": {
+  "new_layout": {
+   "all": {
+    "items": [
+     "size1",
+     "nest1",
+     "food2",
+     "voice2",
+     "nest2",
+     "nest4",
+     "nest5",
+     "nest9",
+     "nest10",
+     "voice3",
+     "size7",
+     "nest27",
+     "len",
+     "ext"
+    ]
+   }
+  }
+ },
+ "left_out": [],
+ "dropped": [
+  {
+   "item": "name1",
+   "leaf": 139,
+   "parts": [
+    "Ereb. and Terror, p. 5, pl. 4. fig. 1 (1844)."
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "food1",
+   "leaf": 139,
+   "parts": [
+    [
+     "A figure of this",
+     "this work."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "habits1",
+   "leaf": 139,
+   "parts": [
+    [
+     "It belongs to",
+     "its relations."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "voice1",
+   "leaf": 139,
+   "parts": [
+    "The bird is P 2",
+    {
+     "leaf": 140,
+     "p": [
+      "easily attracted by",
+      "captive bird."
+     ],
+     "joins": "continues"
+    }
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "nest3",
+   "leaf": 140,
+   "parts": [
+    [
+     "In one instance",
+     "in October."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "nest6",
+   "leaf": 140,
+   "parts": [
+    [
+     "Either the parasitic",
+     "the nest."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "range1",
+   "leaf": 140,
+   "parts": [
+    [
+     "The latter supposition",
+     "New Zealand."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "nest7",
+   "leaf": 140,
+   "parts": [
+    [
+     "Although, as already",
+     "for incubation."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "nest8",
+   "leaf": 140,
+   "parts": [
+    [
+     "The production of",
+     "legitimate offspring."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "nest11",
+   "leaf": 140,
+   "parts": [
+    [
+     "On these occasions",
+     "easily distin-"
+    ],
+    {
+     "leaf": 141,
+     "p": [
+      "guishable as “old",
+      "under consideration."
+     ],
+     "joins": "continues-word"
+    }
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "nest12",
+   "leaf": 141,
+   "parts": [
+    [
+     "The cavity or",
+     "second brood."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "size2",
+   "leaf": 141,
+   "parts": [
+    [
+     "At the close",
+     "protracted building-operations."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "nest13",
+   "leaf": 141,
+   "parts": [
+    [
+     "I have examined",
+     "the porch."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "nest14",
+   "leaf": 141,
+   "parts": [
+    [
+     "This peculiarity, coupled",
+     "that view."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "nest15",
+   "leaf": 141,
+   "parts": [
+    [
+     "In my ‘ Essay",
+     "Gerygone assimilis."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "size3",
+   "leaf": 141,
+   "parts": [
+    [
+     "The two forms",
+     "inches by 3°5."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "nest16",
+   "leaf": 141,
+   "parts": [
+    [
+     "It is composed",
+     "fibres, &c."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "nest17",
+   "leaf": 141,
+   "parts": [
+    [
+     "The spiders’ nests",
+     "finished exterior."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "nest18",
+   "leaf": 141,
+   "parts": [
+    [
+     "The entrance, which",
+     "ingenious contrivance."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "nest19",
+   "leaf": 141,
+   "parts": [
+    [
+     "It is surrounded",
+     "the nest."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "size4",
+   "leaf": 141,
+   "parts": [
+    [
+     "This facing is",
+     "the cell."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "size5",
+   "leaf": 141,
+   "parts": [
+    [
+     "The interior apartment",
+     "little builder."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "nest20",
+   "leaf": 141,
+   "parts": [
+    [
+     "The nest of the",
+     "the other.”"
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "size6",
+   "leaf": 141,
+   "parts": [
+    [
+     "A specimen of",
+     "typical examples."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "nest21",
+   "leaf": 142,
+   "parts": [
+    [
+     "As I have previously",
+     "green colour."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "nest22",
+   "leaf": 142,
+   "parts": [
+    [
+     "These spiders’ nests",
+     "eagerly devours."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "food3",
+   "leaf": 142,
+   "parts": [
+    [
+     "Thus, while engaged",
+     "its own."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "nest23",
+   "leaf": 142,
+   "parts": [
+    [
+     "In the Canterbury",
+     "dry leaves."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "nest24",
+   "leaf": 142,
+   "parts": [
+    [
+     "It is almost",
+     "fibrous rootlets."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "nest25",
+   "leaf": 142,
+   "parts": [
+    [
+     "The threshold is",
+     "is constructed."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "nest26",
+   "leaf": 142,
+   "parts": [
+    [
+     "Mr. Potts, in",
+     "delicate handling."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "nest28",
+   "leaf": 142,
+   "parts": [
+    [
+     "Two examples, taken",
+     "_* Trans."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "name2",
+   "leaf": 142,
+   "parts": [
+    "New-Zealand Inst. 1869, vol. i. p. 50."
+   ],
+   "why": "proposed by the chooser and not kept"
+  }
+ ],
+ "uses": [
+  "size1",
+  "nest1",
+  "food2",
+  "voice2",
+  "nest2",
+  "nest4",
+  "nest5",
+  "nest9",
+  "nest10",
+  "voice3",
+  "size7",
+  "nest27",
+  "len",
+  "ext"
+ ]
+}

@@ -1,0 +1,25 @@
+{
+ "bird": "Locustella luscinioides",
+ "readings": [
+  {
+   "figure": "saunders1899-leaf227",
+   "kind": "alt",
+   "text": "An old black-and-white engraving of a slim bird standing on a low bank at the edge of water, with grass and leafy plants around it. It is seen from the side, facing right, with a thin pointed bill, a pale underside and a long tail.",
+   "agrees": true,
+   "remark": "The figure is a black-ink engraving, a borderless vignette, of one slim bird standing on a low earthy bank with a small pool of water below it at the lower left and grasses and broad-leaved plants behind and beside it. The bird is in side view facing right, with a thin pointed bill, a white throat, breast and belly, and a fairly long, broad, round-ended tail pointing down to the left; nothing in the line is contradicted by the picture. It leaves out that the upper parts are plain and dark without streaks, that the body is held at a slant with the head raised, that there is a faint pale line over the eye, and that the legs are pale with long toes.",
+   "reader": "a second reader in a fresh context, who saw the picture as the page shows it, the page of the book around it, the top of that page, its quarters enlarged, and these words; nothing else of the work",
+   "on": "2026-12-07",
+   "round": "701"
+  },
+  {
+   "figure": "saunders1899-leaf227",
+   "kind": "credit",
+   "text": "From Saunders, 1899, p. 91, in the upper part of the page. No maker’s name was read on the picture.",
+   "agrees": true,
+   "remark": "The top of the page shows the printed number 91 at the right of the running head SYLVIINAE, and on the whole page the figure fills the upper half, above the heading SAVI'S WARBLER and the text. I searched all four enlarged quarters, including the water lines at the lower left and the loose grass strokes at the lower right, and found no name, initials or monogram, so the statement that no maker's name was read holds. The author Saunders and the year 1899 cannot be seen on these pictures; that part is not judged.",
+   "reader": "a second reader in a fresh context, who saw the picture as the page shows it, the page of the book around it, the top of that page, its quarters enlarged, and these words; nothing else of the work",
+   "on": "2026-12-07",
+   "round": "701"
+  }
+ ]
+}

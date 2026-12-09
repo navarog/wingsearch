@@ -1,0 +1,14 @@
+{
+ "bird": "Threskiornis moluccus",
+ "readings": [
+  {
+   "icon": "lorc/frog",
+   "word": "frogs",
+   "where": "a picture under a food word",
+   "seen_before_the_word": "a squatting frog seen from the front: two bulging eyes on top of a wide head, round body, folded hind legs out to the sides, toed feet at the bottom (could also be: a toad (less likely; the big folded jumping legs and smooth outline read as a frog))",
+   "verdict": "fits",
+   "note": "The picture is plainly a squatting frog seen from the front, which is exactly the thing the word names.",
+   "round": "3301"
+  }
+ ]
+}

@@ -7,7 +7,8 @@
 The text layer of a book is the Internet Archive's `<item>_djvu.xml`: one OBJECT per scanned page, its
 lines, its words and where each word sits on the page. The page a reader sees as "n75" is the 76th of the
 pages that the item's `_scandata.xml` marks as shown; the printed page number is the one that file gives
-for the leaf (and is read again on the picture of the page before anything is quoted from it).
+for the leaf (and is read again on the picture of the page before anything is quoted from it). An item
+without a `_scandata.xml` has the Archive's list of page numbers in its place (`_page_numbers.json`).
 
 Nothing here makes a request. Every outside file is listed in sources.json with its address, its sha256,
 its size and the time it was fetched (SOURCES.md prints the list). The files themselves are not kept with
@@ -81,6 +82,14 @@ def _leaf_of(name):
     return int(m.group(1)) if m else None
 
 
+def leaves_named(path):
+    """Whether every leaf of a leaf file carries its number in its name (`…_0004.djvu`): then a leaf's number is its
+    own, and not its place in the file."""
+    with open(path, encoding='utf-8', errors='replace') as f:
+        found = re.findall(r'<PARAM\s+name="PAGE"\s+value="([^"]*)"', f.read())
+    return bool(found) and all(_leaf_of(n) is not None for n in found)
+
+
 def parse_djvu(path):
     """{leaf: {'w': width, 'h': height, 'lines': [[text, left, top, right, bottom], ...]}}"""
     pages = {}
@@ -118,7 +127,18 @@ def parse_djvu(path):
 
 
 def parse_scandata(path):
-    """{leaf: {'shown': bool, 'printed': '596' or '', 'type': 'Normal'}} and the list of shown leaves in order."""
+    """{leaf: {'shown': bool, 'printed': '596' or '', 'type': 'Normal'}} and the list of shown leaves in order.
+
+    An item that has no `_scandata.xml` (the record lists none) is read from the Archive's own list of page numbers,
+    `<item>_page_numbers.json`: the printed number is the one the Archive read by machine on the page ('' where it
+    read none). The list does not say which leaves the reader shows, and may leave a leaf out: the shown leaves of
+    such a volume are the leaves its leaf file holds (Book.leaves). A number of that list is a guess of a machine:
+    the reader of the picture reads the number again, and where it is another the data file says
+    `page_from: "read on the picture"` (proof.py, rule 3)."""
+    if path.endswith('.json'):
+        with open(path, encoding='utf-8') as f:
+            doc = json.load(f)
+        return {int(p['leafNum']): {'shown': True, 'printed': str(p.get('pageNumber') or ''), 'type': ''} for p in doc['pages']}
     with open(path, encoding='utf-8', errors='replace') as f:
         text = f.read()
     leaves = {}
@@ -160,7 +180,14 @@ class Book:
     @property
     def leaves(self):
         if self._leaves is None:
-            self._leaves = parse_scandata(source_file(self.meta['scandata_file']))
+            path = source_file(self.meta['scandata_file'])
+            leaves = parse_scandata(path)
+            if path.endswith('.json'):
+                # The Archive's list of page numbers says nothing of which leaves the reader shows, and an older list
+                # leaves a leaf out. The leaves the reader shows are the ones the leaf file holds (as in every volume
+                # that has scan data): a picture's number is counted among those.
+                leaves = {leaf: leaves.get(leaf, {'shown': True, 'printed': '', 'type': ''}) for leaf in sorted(self.pages)}
+            self._leaves = leaves
         return self._leaves
 
     def shown(self):

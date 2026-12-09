@@ -1,0 +1,759 @@
+{
+ "bird": "Atlapetes blancae",
+ "slug": "antioquia-brushfinch",
+ "name": "Antioquia Brushfinch",
+ "sources": {
+  "wikipedia": "Antioquia_brushfinch",
+  "wikidata": "Q580894"
+ },
+ "why": [
+  "What the article tells first of this bird is how it came to be known: named from three museum specimens in 2007, and noticed by a man going to mass in January 2018. So the lead is that story, and the rest of the page keeps the article’s own caution: much is known from few sightings and from one nest.",
+  "The bird has no book and no picture: the page rests on the article, the item’s status and the card’s nest. Where the article gives numbers the page draws them (wing against tail, the one nest that was measured, the birds and the area they have); the map fills Colombia for the one sentence that says where in that land the bird lives."
+ ],
+ "parts": [
+  {
+   "part": "lead",
+   "title": "Found on the way to mass",
+   "tiles": [
+    {
+     "line": {
+      "id": "lead1",
+      "say": "Scientists described this bird in 2007 from three museum specimens. Then a Colombian man noticed it while heading to mass one Sunday, in January 2018.",
+      "on": [
+       "wp:lead/p1/s2",
+       "wp:Rediscovery/p1/s1"
+      ]
+     },
+     "big": true
+    },
+    {
+     "line": {
+      "id": "lead2",
+      "say": "The three specimens came from Antioquia in Colombia. Until then they had been wrongly labelled as slaty brushfinches.",
+      "on": [
+       "wp:lead/p1/s2"
+      ]
+     },
+     "more": {
+      "id": "lead3",
+      "say": "All three were gathered in the twentieth century. A date stands on one label alone: 1971.",
+      "on": [
+       "wp:lead/p1/s4"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "lead4",
+      "say": "After several tries had failed, later fieldwork in Antioquia did find the bird again.",
+      "on": [
+       "wp:Rediscovery/p1/s2"
+      ]
+     },
+     "more": {
+      "id": "lead5",
+      "say": "Researchers have been at work lately, but much of what they know about it is still preliminary.",
+      "on": [
+       "wp:lead/p1/s5"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "size",
+   "title": "Size and look",
+   "tiles": [
+    {
+     "figs": [
+      {
+       "kicker": "How heavy, on average",
+       "stat": {
+        "id": "weight",
+        "fig": "27.91",
+        "unit": "g",
+        "as": "an average of 27.91 g",
+        "on": [
+         "wp:Description/p1/s4"
+        ]
+       }
+      }
+     ]
+    },
+    {
+     "ruler": {
+      "rows": [
+       {
+        "label": "Wing length",
+        "stat": {
+         "id": "wing",
+         "fig": "71.75",
+         "unit": "mm",
+         "as": "around 71.75 mm",
+         "on": [
+          "wp:Description/p1/s4"
+         ],
+         "q": "about"
+        }
+       },
+       {
+        "label": "Tail length",
+        "other": true,
+        "stat": {
+         "id": "tail",
+         "fig": "77.75",
+         "unit": "mm",
+         "as": "77.75 mm",
+         "on": [
+          "wp:Description/p1/s4"
+         ]
+        }
+       }
+      ],
+      "note": "The tail is the longer of the two."
+     }
+    },
+    {
+     "line": {
+      "id": "look1",
+      "say": "For a finch it is large, and its feathers are grey: dark grey on tail and back, whitish grey on the throat, the breast and the belly.",
+      "on": [
+       "wp:Description/p1/s1"
+      ]
+     },
+     "more": {
+      "id": "look2",
+      "say": "The top of its head is reddish-brown, and it has a black mask. A thin, pale stripe on the side of the face is called the moustache stripe.",
+      "on": [
+       "wp:Description/p1/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "look3",
+      "say": "Males are generally bigger than females, with larger wings and tails and longer beaks. Their crowns are redder, their throats and chests whiter.",
+      "on": [
+       "wp:Description/p1/s5",
+       "wp:Description/p1/s6"
+      ]
+     },
+     "more": {
+      "id": "look4",
+      "say": "A young bird is browner than an adult above and below. Its mask is greyer, its crown browner and its lower bill yellowish.",
+      "on": [
+       "wp:Description/p1/s7"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "habitat",
+   "tiles": [
+    {
+     "line": {
+      "id": "hab1",
+      "say": "It mainly lives where the land has been disturbed or is growing back: among weedy grasses, native shrubs, low trees, and overgrown pasture mixed with shrubs.",
+      "on": [
+       "wp:Habitat_and_Distribution/p2/s1"
+      ]
+     },
+     "more": {
+      "id": "hab1b",
+      "say": "It prefers ground that shrubs and herbs cover only in part.",
+      "on": [
+       "wp:Habitat_and_Distribution/p2/s3"
+      ]
+     }
+    },
+    {
+     "figs": [
+      {
+       "kicker": "How high up it has been found",
+       "stat": {
+        "id": "alt",
+        "fig": "2,400–2,900",
+        "unit": "m",
+        "as": "roughly 2400 to 2900 meters",
+        "on": [
+         "wp:Habitat_and_Distribution/p1/s2"
+        ],
+        "q": "about"
+       }
+      },
+      {
+       "kicker": "Ground cover it prefers",
+       "stat": {
+        "id": "cover",
+        "fig": "25–75",
+        "unit": "%",
+        "as": "25%-75% groundcover",
+        "on": [
+         "wp:Habitat_and_Distribution/p2/s3"
+        ]
+       }
+      }
+     ]
+    },
+    {
+     "line": {
+      "id": "hab2",
+      "say": "These places often lie on acid, rocky soil, open to strong sun and to winds and temperatures that keep changing, or at small wetlands that form in hollows of the land.",
+      "on": [
+       "wp:Habitat_and_Distribution/p2/s2"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "food",
+   "tiles": [
+    {
+     "tiles": [
+      {
+       "icon": "delapouite/cherry",
+       "word": {
+        "id": "eat1",
+        "wpw": "wp:Diet/p1/s1",
+        "from": "fruits"
+       }
+      },
+      {
+       "icon": "delapouite/grain",
+       "word": {
+        "id": "eat2",
+        "wpw": "wp:Diet/p1/s1",
+        "from": "seeds"
+       }
+      },
+      {
+       "icon": "delapouite/flying-beetle",
+       "word": {
+        "id": "eat3",
+        "wpw": "wp:Diet/p1/s1",
+        "from": "insects"
+       }
+      }
+     ],
+     "tiles_note": "A cherry stands for “fruits”, and a beetle for “insects”."
+    },
+    {
+     "line": {
+      "id": "food1",
+      "say": "It eats both plant and animal food, and a mix of it: insects, nectar, seeds and fruits.",
+      "on": [
+       "wp:Diet/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "food2",
+      "say": "It has been seen pulling insects, young and grown, off plants, and pecking into wood to find them.",
+      "on": [
+       "wp:Diet/p1/s2"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "nesting",
+   "tiles": [
+    {
+     "figs": [
+      {
+       "kicker": "Days on the eggs, as reported",
+       "stat": {
+        "id": "incub",
+        "wpw": "wp:Reproduction/p3/s2",
+        "from": "twenty days"
+       }
+      }
+     ]
+    },
+    {
+     "line": {
+      "id": "nest1",
+      "say": "Few nests have been watched. The bird is known to build a cup-shaped nest of dry plant material, low down near the ground.",
+      "on": [
+       "wp:Reproduction/p2/s1"
+      ]
+     },
+     "more": {
+      "id": "eggs1",
+      "say": "The nest that was observed held two eggs, spotted with reddish-brown and white, most thickly towards the base.",
+      "on": [
+       "wp:Reproduction/p2/s2"
+      ]
+     }
+    },
+    {
+     "ruler": {
+      "rows": [
+       {
+        "label": "The nest’s width",
+        "stat": {
+         "id": "nest-w",
+         "fig": "10",
+         "unit": "cm",
+         "as": "10 cm wide",
+         "on": [
+          "wp:Reproduction/p2/s2"
+         ]
+        }
+       },
+       {
+        "label": "The nest’s length",
+        "stat": {
+         "id": "nest-l",
+         "fig": "9.5",
+         "unit": "cm",
+         "as": "9.5 cm long",
+         "on": [
+          "wp:Reproduction/p2/s2"
+         ]
+        }
+       },
+       {
+        "label": "The nest’s height",
+        "stat": {
+         "id": "nest-h",
+         "fig": "8",
+         "unit": "cm",
+         "as": "8 cm high",
+         "on": [
+          "wp:Reproduction/p2/s2"
+         ]
+        }
+       },
+       {
+        "label": "The nest’s depth",
+        "other": true,
+        "stat": {
+         "id": "nest-d",
+         "fig": "5",
+         "unit": "cm",
+         "as": "5 cm deep",
+         "on": [
+          "wp:Reproduction/p2/s2"
+         ]
+        }
+       }
+      ],
+      "note": "These are the measures of the nest that was observed."
+     }
+    },
+    {
+     "line": {
+      "id": "season1",
+      "say": "May is the busiest month for breeding. In general the season lasts from late February into early August.",
+      "on": [
+       "wp:Reproduction/p1/s1"
+      ]
+     },
+     "more": {
+      "id": "season2",
+      "say": "The region gets two rainy seasons a year, yet only the first one sets breeding off.",
+      "on": [
+       "wp:Reproduction/p1/s3"
+      ]
+     }
+    },
+    {
+     "card": {
+      "id": "card-nest",
+      "card": "nest"
+     },
+     "label": "On the game card, the nest is:"
+    }
+   ]
+  },
+  {
+   "part": "behaviour",
+   "title": "Voice and behaviour",
+   "tiles": [
+    {
+     "line": {
+      "id": "beh1",
+      "say": "Researchers have made out two kinds of call and one song among its notes and phrases.",
+      "on": [
+       "wp:Vocalizations/p1/s1"
+      ]
+     },
+     "more": {
+      "id": "beh1b",
+      "say": "What these calls and songs are for is not yet understood.",
+      "on": [
+       "wp:Vocalizations/p2/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "beh2",
+      "say": "Pairs that are breeding have been heard to call as a cue for a spell of feeding; the female then leaves off sitting on the eggs for a short while.",
+      "on": [
+       "wp:Vocalizations/p2/s3"
+      ]
+     },
+     "more": {
+      "id": "beh2b",
+      "say": "Morning is the time of day when they call and sing most often.",
+      "on": [
+       "wp:Vocalizations/p2/s4"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "beh3",
+      "say": "It seems the male and the female have different jobs at breeding time: he guards the nest and gives territory calls, she sits on the eggs.",
+      "on": [
+       "wp:Reproduction/p3/s1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "range",
+   "map_wikipedia": [
+    {
+     "area": "COL",
+     "kind": "lives",
+     "rule": "part",
+     "word": {
+      "id": "mapw1",
+      "wpw": "wp:Habitat_and_Distribution/p1/s1",
+      "from": "Colombia"
+     }
+    }
+   ],
+   "which": {
+    "id": "which",
+    "say": "Colombia is filled whole, though the sentence places the bird on one high plateau of Antioquia, which is one of Colombia’s departments.",
+    "on": [
+     "wp:Habitat_and_Distribution/p1/s1"
+    ]
+   },
+   "map_note": {
+    "text": "The map is filled only for a sentence of Wikipedia’s. Colombia is filled whole, but the bird lives on just one high plateau in Antioquia, one of Colombia’s departments. Antioquia and the plateau of Santa Rosa de Osos are not drawn by themselves.",
+    "of": [
+     "mapw1",
+     "rng1",
+     "rng2"
+    ]
+   },
+   "tiles": [
+    {
+     "line": {
+      "id": "rng1",
+      "say": "It lives nowhere but on one high plateau, that of Santa Rosa de Osos in Antioquia, a department of Colombia.",
+      "on": [
+       "wp:Habitat_and_Distribution/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "rng2",
+      "say": "Records of sightings suggest the birds are split between two areas that do not join: one group in the plateau’s north, and a smaller one in the south.",
+      "on": [
+       "wp:Habitat_and_Distribution/p1/s3"
+      ]
+     },
+     "more": {
+      "id": "rng2b",
+      "say": "Being spread over two cut-off patches raises the risk of inbreeding.",
+      "on": [
+       "wp:Conservation/p1/s4"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "rng3",
+      "say": "Since it was found again, many studies have come upon it in and around several municipalities close by.",
+      "on": [
+       "wp:Rediscovery/p1/s2",
+       "wp:Rediscovery/p1/s4"
+      ]
+     },
+     "more": {
+      "id": "rng3b",
+      "say": "Yet its numbers and the area it lives in turned out to be small.",
+      "on": [
+       "wp:Rediscovery/p1/s5"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "conservation",
+   "tiles": [
+    {
+     "status": {
+      "id": "status",
+      "wd": "P141"
+     }
+    },
+    {
+     "figs": [
+      {
+       "kicker": "Only this many birds live",
+       "stat": {
+        "id": "pop",
+        "fig": "405",
+        "unit": "birds",
+        "as": "only 405 individuals",
+        "on": [
+         "wp:Conservation/p1/s1"
+        ]
+       }
+      },
+      {
+       "kicker": "The area they live in",
+       "stat": {
+        "id": "area",
+        "fig": "322",
+        "unit": "ha",
+        "as": "322 hectares",
+        "on": [
+         "wp:Conservation/p1/s1"
+        ]
+       },
+       "whose": "It is small and broken into many pieces."
+      }
+     ]
+    },
+    {
+     "line": {
+      "id": "con1",
+      "say": "Its numbers are falling mainly because farms and pastures spread and it loses its habitat.",
+      "on": [
+       "wp:Conservation/p1/s2"
+      ]
+     },
+     "more": {
+      "id": "con1b",
+      "say": "The region’s protected areas hardly overlap, or do not overlap at all, with where it lives, and they lack the habitats it prefers.",
+      "on": [
+       "wp:Conservation/p1/s5"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "con2",
+      "say": "Researchers say low shrubs and thickets need more protection, though people do not usually think them important to protect.",
+      "on": [
+       "wp:Conservation/p2/s1",
+       "wp:Conservation/p2/s2"
+      ]
+     },
+     "more": {
+      "id": "con2b",
+      "say": "Pastures should have strips of low trees and shrubs for wildlife, so that the bird’s patches of habitat are better linked.",
+      "on": [
+       "wp:Conservation/p2/s4"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "fun",
+   "facts": [
+    {
+     "head": {
+      "id": "ff1",
+      "say": "It had been overlooked, though it lives fairly close to Medellín, a city where 3.7 million people live.",
+      "on": [
+       "wp:Rediscovery/p1/s3"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff2",
+      "say": "To get at the nectar more easily, it has been seen tearing the flowers right off.",
+      "on": [
+       "wp:Diet/p1/s4"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff3",
+      "say": "It is believed that males have many different territory calls, and that they often mimic other birds in them.",
+      "on": [
+       "wp:Vocalizations/p2/s2"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "names",
+   "title": "Its relatives",
+   "tiles": [
+    {
+     "line": {
+      "id": "nam2",
+      "say": "Its genus, Atlapetes, belongs to the family Passerellidae. Many of the genus’s species live in the Andes.",
+      "on": [
+       "wp:Taxonomy/p1/s2",
+       "wp:Taxonomy/p1/s3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam3",
+      "say": "First gene tests hint that its closest relative may be the slaty brushfinch.",
+      "on": [
+       "wp:Taxonomy/p1/s5"
+      ]
+     },
+     "more": {
+      "id": "nam3b",
+      "say": "That is the very bird the three museum specimens were once labelled as.",
+      "on": [
+       "wp:lead/p1/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam4",
+      "say": "Since it was found again, it has been approved as a species of its own, by a body named South American Classification Committee.",
+      "on": [
+       "wp:Taxonomy/p1/s1"
+      ]
+     }
+    }
+   ]
+  }
+ ],
+ "candidates": [
+  {
+   "say": "The second half of its scientific name, blancae, points to its whitish underparts; it also honours Blanca Huertas, a Colombian scientist of butterflies and moths, whose husband described the bird.",
+   "on": [
+    "wp:lead/p1/s3"
+   ],
+   "why": "two lines of Its names said this and were read true in round 601; they were taken out because the checker cannot find this sentence in the pinned bytes as plain words (inside it the article has a small marker of a link to another language, which the reader of sentences drops and the checker keeps). To be put back when the two tools read the sentence alike; a request is written"
+  },
+  {
+   "say": "Its fruits and seeds came from plants such as Vaccinium meridionale and two more.",
+   "on": [
+    "wp:Diet/p1/s3"
+   ],
+   "why": "three plants under their scientific names alone; the article gives no English name a child could read"
+  },
+  {
+   "say": "Grazing land already takes up 73% of one municipality where the southern group lives.",
+   "on": [
+    "wp:Habitat_and_Distribution/p2/s7"
+   ],
+   "why": "Conservation has its four tiles; the loss of habitat to pasture is said there in a line"
+  },
+  {
+   "say": "The changed land also suits Shiny Cowbirds, known as brood parasites of other brushfinches.",
+   "on": [
+    "wp:Conservation/p1/s3"
+   ],
+   "why": "the sentence’s term needs an explanation that the sentence does not give, and it speaks of other brushfinches, not of this one"
+  },
+  {
+   "say": "Recent studies point to a healthy balance of males and females: a 45% chance that a bird is a male.",
+   "on": [
+    "wp:Conservation/p1/s6"
+   ],
+   "why": "hard to say plainly for a child, and no tile is free for it"
+  },
+  {
+   "say": "Fences round small wetlands in pastures could keep livestock from trampling and grazing them; farmers and neighbours should be part of the plans.",
+   "on": [
+    "wp:Conservation/p2/s5",
+    "wp:Conservation/p2/s3"
+   ],
+   "why": "two more proposals; the page keeps the two that say what the bird needs (shrubs kept, patches linked)"
+  },
+  {
+   "say": "It has nine primaries, and some birds show a small white wing patch.",
+   "on": [
+    "wp:Description/p1/s3"
+   ],
+   "why": "feather words a child of ten does not know; the look has its lines"
+  },
+  {
+   "say": "Young birds have a larger, paler gape and a shorter tail than adults.",
+   "on": [
+    "wp:Description/p1/s8",
+    "wp:Description/p1/s9"
+   ],
+   "why": "left out for length; one line on the young stands"
+  },
+  {
+   "say": "The range it may have is put at 521 to 789 or so, a third of it suitable.",
+   "on": [
+    "wp:Habitat_and_Distribution/p2/s4",
+    "wp:Habitat_and_Distribution/p2/s5"
+   ],
+   "why": "the sentences write a unit of length where an area is meant, so the figure cannot stand with its unit; see doubts"
+  },
+  {
+   "say": "Three places are counted as key habitat, and two strips of land are proposed for surveys.",
+   "on": [
+    "wp:Conservation/p3/s1",
+    "wp:Conservation/p3/s4"
+   ],
+   "why": "the place names are spelled in several ways there, and the count of sites does not agree with the sentence after it; see doubts"
+  },
+  {
+   "say": "Breeding falls in the time of longer days and more rain.",
+   "on": [
+    "wp:Reproduction/p1/s2"
+   ],
+   "why": "the line on the two rainy seasons says the more striking half"
+  }
+ ],
+ "not_found": [
+  {
+   "id": "nf-span",
+   "what": "wingspan",
+   "none": "a wingspan.",
+   "looked": "Wikipedia, “Antioquia brushfinch”, the revision of 25 November 2026: no sentence gives one; it gives a wing length only. Wikidata, item Q580894, revision 2569075544: no wingspan."
+  },
+  {
+   "id": "nf-clutch",
+   "what": "clutch",
+   "stands": true,
+   "none": "a clutch size as a figure. Wikipedia tells only what one observed nest held; the page says that in a line of Nesting.",
+   "looked": "Wikipedia, “Antioquia brushfinch”, the revision of 25 November 2026: the part on reproduction says how many eggs the observed nest held and gives no clutch size for the species. Wikidata, item Q580894, revision 2569075544: no clutch size."
+  }
+ ],
+ "doubts": [
+  "How it became known: the article says it was described in 2007 from three museum specimens and speaks of a rediscovery in 2018; it does not say in so many words that nobody had seen it alive before. The lead tells the two dated facts and adds nothing.",
+  "The measures: the weight is given as an average, the wing with “around”, the tail plainly; the page keeps each as written. The article gives no body length and no wingspan. The card prints a wingspan of 27 cm, which a page does not show.",
+  "The clutch: the article gives no clutch size for the species, only that the observed nest held two eggs. The page first showed 2 under “Eggs in a clutch” with a line saying where it was counted; a second reader in round 601 would not pass one nest’s count as the bird’s clutch, so the figure was taken out, the two eggs stand in a line as the observed nest’s, and the sources carry the note. The nest’s measures are that nest’s too, and the note under the ruler says so. The twenty days on the eggs are “reported”; the name over the figure says so.",
+  "Two figures for the land it has: the part on conservation gives 322 hectares, the part on habitat a range that may be roughly 521 to 789, with an unbroken stretch of 14 to 19 or so, both written with a unit of length where an area must be meant. The page shows the 322 hectares alone.",
+  "Spellings in the article: the slaty brushfinch’s genus is once written with -us; the plateau’s chief municipality is written in three ways in the part on conservation. The page writes Santa Rosa de Osos, as the part on habitat does, and names no other municipality.",
+  "The sites of key habitat: one sentence counts two and one, the next says “both”. Not shown.",
+  "The status is of the Red List’s edition 2021.3, as Wikidata holds it (critically endangered); the article says the same in one sentence and names no year. Wikidata’s range map (P181) is a file without a source and is not shown or read.",
+  "The map rests on one sentence. Filled: Colombia, whole, by the clause “part”: the sentence on where it lives names a plateau in one department of Colombia, and the map’s set has neither the department nor the plateau. By the answer of 7 Dec 2026 on a land of which only a part is named that the set does not have, the land is filled whole and the line under the map says which part; the writer may leave a land unfilled where the part is small, and did not: the bird lives in no other land, and a map of where in the world it lives serves a child. The article’s opening also names Colombia alone as the bird’s land. Not filled, no area in the set: Antioquia, the plateau, the municipalities, the city of Medellín.",
+  "The food pictures: fruits, seeds and insects have pictures whose pairs a reader has held before (a cherry and a beetle as stand-ins); nectar has no picture in the build and is said in the first line of Food.",
+  "The card gives grassland as habitat and seed, fruit and nectar as food; the article adds insects. Only the card’s nest (a bowl) is shown, beside the article’s cup-shaped nest.",
+  "The meaning of the scientific name (the whitish underparts, and a Colombian woman who studies butterflies and moths) is in the article’s opening and is not on the page: see the first candidate. The last part of the page is therefore titled for the bird’s relatives, and holds the genus and family, the likely closest relative and the approval as a species."
+ ],
+ "status_read": [
+  {
+   "on": "wp:Conservation/p1/s1",
+   "why": "the same status as Wikidata’s (critically endangered); the sentence names no year"
+  }
+ ]
+}

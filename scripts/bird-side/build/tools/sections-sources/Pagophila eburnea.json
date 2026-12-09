@@ -1,0 +1,26 @@
+{
+ "bird": "Pagophila eburnea",
+ "files": {
+  "sections/wikipedia/Ivory_gull.html": {
+   "url": "https://en.wikipedia.org/wiki/Ivory_gull",
+   "fetched": "2026-12-07T14:24:03Z",
+   "bytes": 287541,
+   "sha256": "fbbb0a233bc1ae6118a53adf6c179ef919160d03643314748f10e15a4fe9436c",
+   "licence": "CC BY-SA 4.0"
+  },
+  "sections/wikidata/Q723064.json": {
+   "url": "https://www.wikidata.org/wiki/Special:EntityData/Q723064.json",
+   "fetched": "2026-12-05T05:47:34Z",
+   "bytes": 171079,
+   "sha256": "5d671dba98e7e6bbb6728da951ae91d162e510362bcc952a7093c741dc3f670f",
+   "licence": "CC0 1.0"
+  },
+  "sections/wikidata/Q723064.html": {
+   "url": "https://www.wikidata.org/wiki/Q723064",
+   "fetched": "2026-12-07T14:24:08Z",
+   "bytes": 620025,
+   "sha256": "19730b67e240b22fdd57f4f81926b0ac8f002fa4435bc23dfc9c75b0c0742f08",
+   "licence": "CC0 1.0"
+  }
+ }
+}

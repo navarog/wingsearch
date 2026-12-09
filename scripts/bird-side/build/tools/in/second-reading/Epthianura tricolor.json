@@ -1,0 +1,41 @@
+{
+ "about": "answers of the second reading, one per part (item id, then the number of the part), each with the words that were given",
+ "entries": {
+  "s-1": {
+   "same": true,
+   "note": "First line in full capitals as the words have it. The second line is set in capitals and small capitals (TRI-COLOURED EPHTHIANURA.), taken as type style; the large initials T and E agree with the words.",
+   "words": "Sp. 233. EPHTHIANURA TRICOLOR, Gould. Tri-coloured Ephthianura."
+  },
+  "food1-1": {
+   "same": true,
+   "note": "A thin slanting stroke stands between 'the' and 'eastward'; it looks like a pencil stroke or a scratch and not like type. 'Decem-/ber' is divided at the line end. The apostrophe of Peel's is curly in the print and in the words.",
+   "words": "While traversing, soon after sunrise on the 11th of December 1839, the forest lands near Peel’s River to the eastward of Liverpool Plains, a fine male specimen of this bird attracted"
+  },
+  "food1-2": {
+   "same": true,
+   "words": "my notice by the beauty of its colouring, the sprightliness and activity of its actions, and the busy manner in which it was engaged in capturing small insects."
+  },
+  "range2-1": {
+   "same": true,
+   "note": "'unaccom-/panied' is divided at the line end.",
+   "words": "In a small collection procured in South Australia by the late F. Strange, two other specimens occurred which I supposed to be male and female; unfortunately they were unaccompanied by any information respecting the habits or economy of this rare bird; more recently, however, both G. French Angas, Esq., and Mr. White have favoured me with brief notes on the subject."
+  },
+  "voice1-1": {
+   "same": true,
+   "words": "In another note by this gentleman he states that he saw this species and E. aurifrons in considerable numbers about latitude 27° and 28°."
+  },
+  "size1-1": {
+   "same": true,
+   "words": "The male has the crown of the head, upper tail-coverts, breast, and abdomen bright scarlet; lores, line above and beneath the eye, ear-coverts, occiput, and back dark brown; wings brown, each feather margined with brownish white; tail dark brown, each feather having a large spot of white on the inner web at the tip; chin, throat, and under tail-coverts white; irides straw-white; bill and feet blackish brown."
+  },
+  "look2-1": {
+   "same": true,
+   "words": "The female is similar in colour, but has only a slight wash of the scarlet colouring, except on the upper tail-coverts, where it is as brilliant as in the male."
+  },
+  "size2-1": {
+   "same": true,
+   "note": "The fractions are built up in the print, one figure over the other with a bar between (1 over 4, 9 over 16, 3 over 4, 1 over 2, 3 over 4); the figures agree with the words.",
+   "words": "Total length 3¼ inches; bill 9⁄16; wing 2¾; tail 1½; tarsi ¾."
+  }
+ }
+}

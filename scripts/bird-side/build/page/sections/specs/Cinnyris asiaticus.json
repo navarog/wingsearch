@@ -1,0 +1,813 @@
+{
+ "bird": "Cinnyris asiaticus",
+ "slug": "purple-sunbird",
+ "name": "Purple Sunbird",
+ "sources": {
+  "wikipedia": "Purple_sunbird",
+  "wikidata": "Q1797393"
+ },
+ "why": [
+  "The article’s opening tells what gives the bird its name: a male that looks plain black in hard light and shows his purple only from near by or when the light is kind. So the lead is the purple, with the bird’s length on a ruler and its way at flowers, for which the 1880 book has an old name from Sri Lanka; the page has no picture, because the packet names no figure of the book.",
+  "The book is one of the birds of Sri Lanka; the page tells its places on the island, the nest, the eggs and the old names as the book’s, and gives its measures in the book’s own inches. The map is filled from the book for India and Nepal and from the article’s sentences for six more lands, Sri Lanka among them: the kept passages of the book name provinces and towns of the island, never the island by its name."
+ ],
+ "parts": [
+  {
+   "part": "lead",
+   "title": "Purple in good light",
+   "tiles": [
+    {
+     "line": {
+      "id": "lead1",
+      "say": "In harsh sunlight a male can look all black. Seen closer, or in good light, he shines purple.",
+      "on": [
+       "wp:lead/p1/s5"
+      ]
+     },
+     "big": true
+    },
+    {
+     "ruler": {
+      "rows": [
+       {
+        "label": "Its length",
+        "stat": {
+         "id": "len",
+         "fig": "10",
+         "unit": "cm",
+         "as": "Less than 10 cm",
+         "on": [
+          "wp:Description/p1/s2"
+         ],
+         "q": "under"
+        }
+       }
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "lead2",
+      "say": "It is a small bird of the sunbird family, and nectar and insects are its main food. It can hover at a flower for nectar, as a hummingbird does, but often it perches at the foot of the flower instead.",
+      "on": [
+       "wp:lead/p1/s1",
+       "wp:lead/p1/s4",
+       "wp:lead/p1/s3"
+      ]
+     },
+     "more": {
+      "id": "lead2b",
+      "say": "An 1880 book on the birds of Sri Lanka says that Europeans there called it the “Purple Humming-bird”.",
+      "on": [
+       "food1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "size",
+   "title": "Size and look",
+   "tiles": [
+    {
+     "line": {
+      "id": "look1",
+      "say": "The male’s upper side is a glossy, metallic black with a blue to purple tone, and his wings look dark brown. In breeding dress he is the same purplish black underneath; out of it, he may be yellow below with a black streak down the middle.",
+      "on": [
+       "wp:Description/p1/s3",
+       "wp:Description/p1/s4"
+      ]
+     },
+     "more": {
+      "id": "look2",
+      "say": "A breeding male also has a bright blue patch on the shoulder, and yellow tufts on his breast that he will sometimes show in display.",
+      "on": [
+       "wp:Description/p1/s7",
+       "wp:Description/p1/s6"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "fem",
+      "say": "The female is olive brown above and yellowish underneath: yellow on the throat and breast, paler further back.",
+      "on": [
+       "wp:Description/p2/s1",
+       "wp:Description/p2/s4"
+      ]
+     },
+     "more": {
+      "id": "young",
+      "say": "Young birds wear the female’s colours; young males grow black feathers on the way to becoming adult.",
+      "on": [
+       "wp:Description/p2/s6"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "size-book",
+      "say": "An 1880 book on the birds of Sri Lanka measures the grown male in inches, with the length taken to the forehead:",
+      "on": [
+       "size8"
+      ]
+     },
+     "more": {
+      "id": "size-book-q",
+      "quote": "size8",
+      "from": "Length to forehead 3·7 inches",
+      "to": "wing 2·2 to 2·3"
+     }
+    }
+   ]
+  },
+  {
+   "part": "habitat",
+   "tiles": [
+    {
+     "line": {
+      "id": "hab1",
+      "say": "It lives in thin forest and in gardens, even gardens in densely built parts of cities.",
+      "on": [
+       "wp:Distribution_and_habitat/p1/s3"
+      ]
+     }
+    },
+    {
+     "ruler": {
+      "rows": [
+       {
+        "label": "In southern India",
+        "stat": {
+         "id": "high-s",
+         "fig": "2,400",
+         "unit": "m",
+         "as": "up to 2,400 m",
+         "on": [
+          "wp:Distribution_and_habitat/p2/s2"
+         ],
+         "q": "up to"
+        }
+       },
+       {
+        "label": "In the Himalayas",
+        "other": true,
+        "stat": {
+         "id": "high-h",
+         "fig": "1,700",
+         "unit": "m",
+         "as": "up to 1,700 m",
+         "on": [
+          "wp:Distribution_and_habitat/p2/s2"
+         ],
+         "q": "up to"
+        }
+       }
+      ],
+      "note": "How high it goes. Its main home is the plains."
+     }
+    }
+   ]
+  },
+  {
+   "part": "food",
+   "tiles": [
+    {
+     "line": {
+      "id": "food1",
+      "say": "Nectar is its main food. It also takes insects and fruit.",
+      "on": [
+       "wp:Description/p2/s8"
+      ]
+     },
+     "more": {
+      "id": "food1b",
+      "say": "An 1880 book has it feed on small flies and insects, especially spiders, as well as honey, and describes it fluttering and poising itself over flowers while it extracts the nectar from them.",
+      "on": [
+       "food3",
+       "food2"
+      ]
+     }
+    },
+    {
+     "tiles": [
+      {
+       "icon": "delapouite/flying-beetle",
+       "word": {
+        "id": "eat1",
+        "wpw": "wp:Description/p2/s8",
+        "from": "insects"
+       }
+      },
+      {
+       "icon": "delapouite/cherry",
+       "word": {
+        "id": "eat2",
+        "wpw": "wp:Description/p2/s8",
+        "from": "fruits"
+       }
+      },
+      {
+       "icon": "lorc/blackcurrant",
+       "word": {
+        "id": "eat3",
+        "wpw": "wp:Behaviour_and_ecology/p1/s8",
+        "from": "berries"
+       }
+      }
+     ],
+     "tiles_note": "The words under the pictures are Wikipedia’s. A beetle stands for “insects”, cherries stand for “fruits”."
+    },
+    {
+     "line": {
+      "id": "food2",
+      "say": "Its bill is rather short and curves downward, and its tongue is a tube with a brush at the tip, which helps it to feed on nectar.",
+      "on": [
+       "wp:Description/p1/s1",
+       "wp:Description/p1/s2"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "nesting",
+   "tiles": [
+    {
+     "figs": [
+      {
+       "kicker": "Eggs in a clutch",
+       "stat": {
+        "id": "clutch",
+        "fig": "2",
+        "unit": "eggs",
+        "as": "Two eggs are usually",
+        "on": [
+         "wp:Behaviour_and_ecology/p2/s9"
+        ],
+        "q": "usually"
+       },
+       "also": {
+        "label": "An 1880 book says:",
+        "stat": {
+         "id": "clutch-book",
+         "word": "nest13",
+         "from": "Two is the usual number of eggs",
+         "to": "sometimes three are laid"
+        }
+       }
+      },
+      {
+       "kicker": "Days to hatching",
+       "stat": {
+        "id": "hatch",
+        "fig": "15–17",
+        "unit": "days",
+        "as": "15 to 17 days",
+        "on": [
+         "wp:Behaviour_and_ecology/p2/s11"
+        ]
+       }
+      }
+     ]
+    },
+    {
+     "line": {
+      "id": "nest1",
+      "say": "For a nest it makes a pouch out of cobwebs, lichens, bark and thin strips of plants, usually hung from a branch low down, often on a thorny plant. Nothing in it is woven: cobwebs hold most of it together. The way in is a hole in the side, often shaded by a part that juts out over it.",
+      "on": [
+       "wp:Behaviour_and_ecology/p2/s2",
+       "wp:Behaviour_and_ecology/p2/s10",
+       "wp:Behaviour_and_ecology/p2/s5",
+       "wp:Behaviour_and_ecology/p2/s3"
+      ]
+     },
+     "more": {
+      "id": "nest1b",
+      "say": "An 1880 book calls the nest pear-shaped, tapering to the point it hangs from, with the opening near the top under a little hood. On the weaving the book does not agree with the line above: there, after Wikipedia’s article, nothing is woven, while by the book the nest is made of grass interwoven with hairs, often covered with spiders’ webs, and lined with cotton and feathers.",
+      "on": [
+       "nest5",
+       "wp:Behaviour_and_ecology/p2/s5"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "eggs1",
+      "say": "An 1880 book describes the eggs: greenish white, closely marked with small specks of brownish and greyish brown, which generally almost run together at the large end. It quotes Mr. Hume’s measure:",
+      "on": [
+       "nest13",
+       "size7"
+      ]
+     },
+     "more": {
+      "id": "eggs-book-q",
+      "quote": "size7",
+      "from": "the average size of fifty eggs",
+      "to": "0·64 by 0·46 inch"
+     }
+    },
+    {
+     "line": {
+      "id": "season",
+      "say": "The main breeding season falls before the monsoon. Northern India has it from April to June; Sri Lanka, from January to June.",
+      "on": [
+       "wp:Behaviour_and_ecology/p1/s4"
+      ]
+     },
+     "more": {
+      "id": "season-b",
+      "say": "An 1880 book on the birds of Sri Lanka has it breeding in April, May and June in the south of the island, and nesting as late as August in the north.",
+      "on": [
+       "nest3"
+      ]
+     }
+    },
+    {
+     "card": {
+      "id": "card-nest",
+      "card": "nest"
+     },
+     "label": "On the game card, the nest is:"
+    }
+   ]
+  },
+  {
+   "part": "behaviour",
+   "tiles": [
+    {
+     "line": {
+      "id": "beh1",
+      "say": "These are very noisy birds: they call a lot, and will join in mobbing owls or other predators.",
+      "on": [
+       "wp:Behaviour_and_ecology/p1/s1"
+      ]
+     },
+     "more": {
+      "id": "beh1b",
+      "say": "The song is a quick rattle and then ringing, metallic notes. Among its other calls are a “chwit” or a “chwing!”.",
+      "on": [
+       "wp:Behaviour_and_ecology/p1/s2",
+       "wp:Behaviour_and_ecology/p1/s3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "beh2",
+      "say": "While feeding it flicks its wings. An 1880 book has it constantly opening and closing its wings, both when it flits about the branches in search of food and when it sings, at rest, on some prominent twig.",
+      "on": [
+       "wp:Behaviour_and_ecology/p1/s5",
+       "food3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "beh3",
+      "say": "Courting, the male lifts his head, spreads his tail like a fan and flutters, wings partly open, so that the tufts on his breast show; and he sings in front of the female.",
+      "on": [
+       "wp:Behaviour_and_ecology/p2/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "care",
+      "say": "The female builds nearly the whole nest, which may take roughly five to ten days, and she alone sits on the eggs. The male helps to feed the chicks, but she does more of it, and makes more trips when the chicks are older.",
+      "on": [
+       "wp:Behaviour_and_ecology/p2/s4",
+       "wp:Behaviour_and_ecology/p2/s6",
+       "wp:Behaviour_and_ecology/p2/s11",
+       "wp:Behaviour_and_ecology/p2/s12"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "range",
+   "map": {
+    "fills": [
+     {
+      "area": "IND",
+      "kind": "lives",
+      "word": {
+       "id": "map1",
+       "word": "nest11",
+       "from": "In India verandahs",
+       "to": "frequently chosen"
+      }
+     },
+     {
+      "area": "NPL",
+      "kind": "lives",
+      "word": {
+       "id": "map2",
+       "word": "nest1",
+       "from": "only a summer visitant to Nepal",
+       "to": "only a summer visitant to Nepal"
+      }
+     }
+    ],
+    "not_drawn": []
+   },
+   "which": {
+    "id": "which",
+    "say": "India is filled whole for the book’s word that verandahs seem to be frequently chosen there, and Nepal though the book has it there only as a summer visitor, on Blyth’s view. No fill rests on the book’s Sindh, Kattiawar or Tenasserim, each named there on one observer’s word.",
+    "on": [
+     "nest11",
+     "nest1",
+     "range7",
+     "habitat9"
+    ]
+   },
+   "map_wikipedia": [
+    {
+     "area": "IRN",
+     "kind": "lives",
+     "rule": "named",
+     "word": {
+      "id": "mapw1",
+      "wpw": "wp:Distribution_and_habitat/p2/s3",
+      "from": "Iran"
+     }
+    },
+    {
+     "area": "AFG",
+     "kind": "lives",
+     "rule": "named",
+     "word": {
+      "id": "mapw2",
+      "wpw": "wp:Distribution_and_habitat/p2/s3",
+      "from": "Afghanistan"
+     }
+    },
+    {
+     "area": "PAK",
+     "kind": "lives",
+     "rule": "named",
+     "word": {
+      "id": "mapw3",
+      "wpw": "wp:Distribution_and_habitat/p2/s3",
+      "from": "Pakistan"
+     }
+    },
+    {
+     "area": "LKA",
+     "kind": "lives",
+     "rule": "named",
+     "word": {
+      "id": "mapw4",
+      "wpw": "wp:Distribution_and_habitat/p2/s1",
+      "from": "Sri Lanka"
+     }
+    },
+    {
+     "area": "BGD",
+     "kind": "lives",
+     "rule": "named",
+     "word": {
+      "id": "mapw5",
+      "wpw": "wp:Distribution_and_habitat/p2/s6",
+      "from": "Bangladesh"
+     }
+    },
+    {
+     "area": "MMR",
+     "kind": "lives",
+     "rule": "named",
+     "word": {
+      "id": "mapw6",
+      "wpw": "wp:Distribution_and_habitat/p2/s6",
+      "from": "Myanmar"
+     }
+    }
+   ],
+   "map_note": {
+    "text": "India and Nepal are filled from a book of 1880, the places marked “Wikipedia” from the article. In Nepal the book has the bird only as a summer visitor, on one writer’s view. Iran, Afghanistan and Pakistan are filled whole, though the article places the bird in their dry zone. West Asia, the Indian subcontinent and Southeast Asia, wide regions in the first line below, are not filled as regions: of their lands the map fills only the eight that the book or a sentence names. The Arabian peninsula and Indochina are not filled either: no sentence names a land of them.",
+    "of": [
+     "map1",
+     "map2",
+     "mapw1",
+     "mapw2",
+     "mapw3",
+     "mapw4",
+     "mapw5",
+     "mapw6",
+     "rng1"
+    ]
+   },
+   "tiles": [
+    {
+     "line": {
+      "id": "rng1",
+      "say": "It is spread widely, from West Asia across the Indian subcontinent into Southeast Asia: from the Arabian peninsula, where it lives in parts, to Indochina. In between, its range takes in the dry zone of Iran, Afghanistan and Pakistan, then India and Sri Lanka, Bangladesh and Myanmar. Over most of the range it stays all year and makes no long journeys.",
+      "on": [
+       "wp:Distribution_and_habitat/p1/s1",
+       "wp:lead/p1/s2",
+       "wp:Distribution_and_habitat/p2/s3",
+       "wp:Distribution_and_habitat/p2/s1",
+       "wp:Distribution_and_habitat/p2/s6",
+       "wp:Distribution_and_habitat/p1/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "rng2",
+      "say": "An 1880 book on the birds of Sri Lanka found it common in certain districts of the Western Province, wherever the country is open and bush-covered, and so around Colombo. In the south-west it was rather sparing; in the scrubby country beyond Hambantota, in many parts of the Eastern Province and in the north generally, it was common in spots which suit its habits.",
+      "on": [
+       "habitat2",
+       "habitat3"
+      ]
+     },
+     "more": {
+      "id": "rng2b",
+      "say": "On the mainland, the same book says, it has a very wide range. It quotes Blyth, by whom the bird arrives at Calcutta in the cool season and leaves before breeding time, and who held it to be only a summer visitor to Nepal.",
+      "on": [
+       "range6",
+       "nest1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "rng3",
+      "say": "How it moves about is not well understood. In north-western India and Pakistan, in the drier parts, they are said to come in large numbers ahead of summer. A male ringed at Bharatpur was found again at Dehra Dun, which lies about 350 km to the north.",
+      "on": [
+       "wp:Distribution_and_habitat/p3/s1",
+       "wp:Distribution_and_habitat/p1/s4",
+       "wp:Distribution_and_habitat/p3/s2"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "conservation",
+   "tiles": [
+    {
+     "status": {
+      "id": "status",
+      "wd": "P141"
+     }
+    },
+    {
+     "line": {
+      "id": "con1",
+      "say": "It is an important pollinator of some plants, among them Woodfordia, Acacia, Dendrophthoe and Butea monosperma. But sometimes it steals nectar: it slits a flower at the base, as with those of Hamelia patens.",
+      "on": [
+       "wp:Behaviour_and_ecology/p1/s7"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "fun",
+   "facts": [
+    {
+     "head": {
+      "id": "ff1",
+      "say": "An 1880 book has a remark of Blyth’s: he took so large a spider from this bird’s stomach that he wondered how it could have been swallowed.",
+      "on": [
+       "food4"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff2",
+      "say": "In Sri Lanka and southern India it sometimes makes its nest out of a cobweb structure that a colony of social spiders has built, by altering and lining it.",
+      "on": [
+       "wp:Behaviour_and_ecology/p2/s8"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff3",
+      "say": "Sometimes the nest is built close to where people live, fastened to a wire or another man-made thing; indoors too, in an unused toilet.",
+      "on": [
+       "wp:Behaviour_and_ecology/p2/s10"
+      ]
+     },
+     "more": {
+      "id": "ff3b",
+      "say": "In India, an 1880 book says, verandahs seem to be frequently chosen; and so, being much under observation, few birds have had so much written about their nesting habits.",
+      "on": [
+       "nest11"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "names",
+   "tiles": [
+    {
+     "line": {
+      "id": "nam1",
+      "say": "An 1880 book heads its account “Cinnyris asiaticus”, the scientific name the bird still has, and “The Purple Sun-bird”.",
+      "on": [
+       "H:s",
+       "wp:lead/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam2",
+      "say": "An 1880 book lists names the bird went by. In Sinhalese: Gewàl kurulla. Among the Tamils of Sri Lanka: Tahn-kudi. In English: Purple Indian Creeper, Sugar-Creeper, Mahratta Creeper, Eastern Creeper, the Short-billed Purple Honey-bird and, “of some”, the Purple Honeysucker.",
+      "on": [
+       "name8",
+       "food1"
+      ]
+     }
+    }
+   ]
+  }
+ ],
+ "status_read": [],
+ "candidates": [
+  {
+   "say": "A breeding male can be mistaken for Loten’s sunbird, found in the same places; that bird’s bill is longer and bends down more, and a broad maroon band crosses its breast.",
+   "on": [
+    "wp:Description/p1/s5"
+   ],
+   "why": "left out for length: Size and look keeps to this bird’s own colours"
+  },
+  {
+   "say": "In the breeding season the collar feathers of the male show a maroon shine; both sexes have white tips to the outer feathers of the tail.",
+   "on": [
+    "wp:Description/p1/s8",
+    "wp:Description/p2/s5"
+   ],
+   "why": "left out for length"
+  },
+  {
+   "say": "A pale stripe beyond the eye and a darkish stripe at the eye.",
+   "on": [
+    "wp:Description/p2/s2",
+    "wp:Description/p2/s3"
+   ],
+   "why": "the two sentences stand in the paragraph on the female but do not say whose face they describe, and the first uses a birdwatcher’s word (supercilium) that the page would have to explain without a source"
+  },
+  {
+   "say": "The female on the lead: olive on top, yellowish underneath.",
+   "on": [
+    "wp:lead/p1/s6"
+   ],
+   "why": "cut for length: Size and look says it with more detail"
+  },
+  {
+   "say": "It goes about as a pair or a small group; where a garden has the right flowers many may gather, and now and then 40 to 50 have been noted. The 1880 book saw the males keep together in little troops outside the breeding season, in a variety of plumages while moulting.",
+   "on": [
+    "wp:Description/p2/s7",
+    "wp:Description/p2/s9",
+    "nest2"
+   ],
+   "why": "cut to keep the page under 60 statements"
+  },
+  {
+   "say": "The 1880 book has it numerous in the Nilghiris, breeding there as high as 6000 feet on one observer’s word.",
+   "on": [
+    "size4"
+   ],
+   "why": "cut for length; the ruler of Habitat gives the article’s two heights, and the book’s 6000 feet lie under the article’s figure for southern India"
+  },
+  {
+   "say": "It is known to eat small berries, those of Salvadora persica among them, and grapes grown by people; insects are at times caught the way a flycatcher does it.",
+   "on": [
+    "wp:Behaviour_and_ecology/p1/s8",
+    "wp:Behaviour_and_ecology/p1/s9"
+   ],
+   "why": "left out for length; the word “berries” stands under a food picture"
+  },
+  {
+   "say": "At flowers it perches as a rule and hovers rarely.",
+   "on": [
+    "wp:Behaviour_and_ecology/p1/s6"
+   ],
+   "why": "the lead already says that it can hover and often perches; the book’s different picture stands in Food as the book’s"
+  },
+  {
+   "say": "To make the hollow of the nest wider, the bird spreads a wing inside and turns about.",
+   "on": [
+    "wp:Behaviour_and_ecology/p2/s7"
+   ],
+   "why": "left out for length"
+  },
+  {
+   "say": "The article names races: brevirostris, a dry-zone race from the Arabian peninsula to Rajasthan and Gujarat, its yellow tufts faintly green, which may spend the winter south near Goa; intermedius north of where Orissa meets Andhra Pradesh; and the nominate race, in India and in Sri Lanka.",
+   "on": [
+    "wp:Distribution_and_habitat/p2/s1",
+    "wp:Distribution_and_habitat/p2/s3",
+    "wp:Distribution_and_habitat/p2/s4",
+    "wp:Distribution_and_habitat/p2/s5",
+    "wp:Distribution_and_habitat/p2/s6"
+   ],
+   "why": "names of races are no line for a child; the lands they hold stand in the first line of Range"
+  },
+  {
+   "say": "In captivity sunbirds have reached an age of close to 22 years.",
+   "on": [
+    "wp:Behaviour_and_ecology/p3/s1"
+   ],
+   "why": "the sentence speaks of sunbirds, not of this species by name; a page may not show it as this bird’s age"
+  },
+  {
+   "say": "Wikidata has a “litter size” of 1.7.",
+   "on": [
+    "wd:P7725"
+   ],
+   "why": "no whole number: by its look a mean, and the item does not say so; a page may not show it as a count. The article’s own figure stands as the clutch"
+  },
+  {
+   "say": "Wikidata has 14 days for the eggs.",
+   "on": [
+    "wd:P7770"
+   ],
+   "why": "its source is the Handbook of the Birds of the World, a work this site links and never copies; the article’s 15 to 17 days stand as the figure"
+  },
+  {
+   "say": "The 1880 book thinks the bird perhaps more local on the island than the sunbird it treats just before, and finds its song less loud and less varied than that of a larger relative; its usual notes it calls sharp but not unpleasant little chirps.",
+   "on": [
+    "range3",
+    "food2"
+   ],
+   "why": "comparisons with another bird that the kept passages do not name"
+  },
+  {
+   "say": "Its flight is fast and direct.",
+   "on": [
+    "wp:lead/p1/s3"
+   ],
+   "why": "left out for length"
+  },
+  {
+   "say": "The 1880 book’s other measures of the male: tail 1·4, tarsus 0·55, middle toe and claw 0·5.",
+   "on": [
+    "size8"
+   ],
+   "why": "the page quotes the length, the bill and the wing; the rest is left out for length"
+  },
+  {
+   "say": "The 1880 book has the nest generally hung from the spreading branches of a shrub or the down-hanging side boughs of small trees.",
+   "on": [
+    "nest5"
+   ],
+   "why": "the article’s line on the low branch of a thorny plant says nearly the same"
+  },
+  {
+   "say": "The 1880 book has Hume finding it common all over Sindh, Capt. Lloyd calling it abundant in Kattiawar, and Davison meeting it in Tenasserim from Pahpoon to about Yea.",
+   "on": [
+    "range7",
+    "habitat9"
+   ],
+   "why": "provinces and districts on single observers’ word; the page gives the range by lands, and the line under the legend says that no fill rests on the three"
+  }
+ ],
+ "not_found": [
+  {
+   "id": "nf-weight",
+   "what": "weight",
+   "none": "a weight.",
+   "looked": "Wikipedia, “Purple sunbird”, the revision of 19 July 2026: no sentence gives one. Wikidata, item Q1797393, revision 2533973975: no mass. Legge, 1880, vol. 1, pp. 566–568, the passages kept: none."
+  },
+  {
+   "id": "nf-span",
+   "what": "wingspan",
+   "none": "a wingspan.",
+   "looked": "Wikipedia, “Purple sunbird”, the revision of 19 July 2026: no sentence gives one. Wikidata, item Q1797393, revision 2533973975: no wingspan. Legge, 1880, vol. 1, p. 566: the only measure of a wing is “wing 2·2 to 2·3”, of the grown male; no spread of the wings is given."
+  },
+  {
+   "id": "nf-threat",
+   "what": "threats",
+   "none": "a threat to the bird, or whether its numbers rise or fall.",
+   "looked": "Wikipedia, “Purple sunbird”, the revision of 19 July 2026: no sentence speaks of either. Wikidata, item Q1797393, revision 2533973975: the status alone. Legge, 1880, vol. 1, pp. 566–568, the passages kept: nothing on either."
+  }
+ ],
+ "doubts": [
+  "The picture: the packet names no figure of the book, so the page has no hero and opens with its lead and a ruler of one row (the length).",
+  "Length: the article says under 10 cm; the 1880 book’s male measures 3·7 inches to the forehead, the bill not counted (0·73 to 0·77 along the culmen). The two agree. The book’s stands in a line in its own unit, named as a length taken to the forehead, not as a figure.",
+  "Whose measures: the passage (size8) says “Adult male” and no more; the page calls them the book’s measures of the grown male and says only that the book is one of the birds of Sri Lanka.",
+  "Hovering: the article’s opening has the bird able to hover at a flower though often perching, and a later sentence has it hover rarely; the 1880 book describes it fluttering and poising itself over flowers. The lead tells the article’s view and Food the book’s, as the book’s. The page does not say which is right.",
+  "The nest: by the article nothing in the nest is woven, cobwebs holding it; the 1880 book speaks of grass interwoven with hairs. Both stand on the page, each as its source’s, and since the mend of the second pass the book’s line says in words that it does not agree with the line above on the weaving (it now cites the article’s sentence beside the book’s passage).",
+  "The card’s nest: the game card prints the nest as “bowl”, while the article and the book both describe a hanging pouch with its entrance in the side. The card’s word is shown as the card’s, as on every page. The card’s row has no place for a note: it is a name and the card’s word, and the name’s reader is given the card’s word alone. A finding for the builder.",
+  "Clutch: the article has two eggs as the usual number; the book two as usual and sometimes three; both are shown. Wikidata’s 1.7 is a mean by its look and may not be shown.",
+  "Days on the eggs: the article has 15 to 17; Wikidata’s 14 rests on a work the site only links, and is not shown.",
+  "Breeding months in Sri Lanka: the article gives January to June; the 1880 book April, May and June in the south of the island and nests as late as August in the north. Both are shown, each as its source’s.",
+  "Heights: the sentence with the two heights follows the one on the nominate subspecies and has “It” for its subject. The batch’s review read the heights as that subspecies’. Two readings of the second pass show that this cannot be told from the sources: a note under the ruler that named the subspecies was doubted in round 630 (a figure rests on one sentence, and the reader of a row’s name or of the ruler’s note is given that sentence alone, which does not name the subspecies); a line that rested on both sentences and said the heights of the subspecies outright was doubted in round 631 (“It” may mean the subspecies or the whole species). A hedged sentence in the line above the ruler was read true in round 632 and then taken out again on the builder’s ruling: the rows stand on their sentence as they did, and a sentence about what the article says of “it” is no line for a child’s page. The rows, their names and the ruler’s note are as they were first read. The book’s 6000 feet in the Nilghiris is under candidates.",
+  "The map, the book’s fills (Legge, 1880; both “Lives”): India for the words that verandahs seem to be frequently chosen in India (nest11: the bird nests there; the whole land for the one word “India”); Nepal for “only a summer visitant to Nepal” (nest1: Blyth’s view as the book reports it). By the ruling on a land the book gives the bird as a visitor of a season, Nepal is filled; the legend has no word for a summer visitor (“Breeds” would say it nests there, which the book does not say), so Nepal stands under “Lives” and the season is told in the line under the map.",
+  "Sri Lanka is not a fill of the book’s, though the book is one of the island’s birds: its kept passages name the Western Province, Colombo, Hambantota, the Eastern Province and “the island”, and have “Ceylon” only in lines of names. So Sri Lanka is filled for a sentence of the article (the range of the nominate race).",
+  "The map, the places from sentences (all “Lives”, all by the clause “named”): Iran, Afghanistan and Pakistan for the sentence on the race of the dry zone (filled whole; the sentence has the bird in the dry zone that runs through them, and the line under the map says so); Sri Lanka for the sentence on the nominate race; Bangladesh and Myanmar for the sentence on the race intermedius.",
+  "Not filled: the Arabian peninsula (the opening says parts of it, another sentence starts the dry zone there; no sentence names a land of it, and it would stand apart from the other fills across the sea); Indochina (a region; no sentence names its lands). West Asia, the Indian subcontinent and Southeast Asia, the wide regions of the first line of Range, are not filled as regions (the subcontinent holds India, which the book fills; a sentence’s fill may not paint over it): the line under the map says so, and that the map shows only the eight lands named one by one. South Asia, the opening’s word, is not on the page. The states the article names inside India (Rajasthan, Gujarat, Goa, Orissa, Andhra Pradesh) lie in the book’s fill of India. Sindh, Kattiawar and Tenasserim (in the book: places on single observers’ word), Calcutta (a town) and the Nilghiris (hills) are not drawn for the book.",
+  "Sunbirds’ age in captivity: the article’s last sentence gives close to 22 years for sunbirds, without naming this species; not shown (candidates).",
+  "S3: no sentence of the article speaks of a Red List status, of a listing or of a threat; status_read is empty. The second tile of Conservation tells what the article says the bird does for plants and to them (it pollinates some and robs others of nectar); the sources say that no threat was found.",
+  "The plants in Conservation are named as the article names them, by their scientific names; the page adds no English names, having no source for them.",
+  "Food pictures: “insects” (a beetle, a stand-in), “fruits” (cherries, a stand-in) and “berries” (blackcurrants) are pairs read before; none is new. Nectar, the main food, has no picture in the build and is said in a line.",
+  "Weight and wingspan: no source in hand gives either (the article has none in a sentence; the item has none; the book measures the folded wing). The game card prints a wingspan of 16 cm, which a page does not show.",
+  "Length of the page: 58 statements and about 1,480 words on the face, above the 900 to 1,000 a page with a map usually has: the legend lists eight places with their words, three notes stand in the sources, and the line under the map has to name three lands filled whole, three regions and two ends of the range that are not filled."
+ ]
+}

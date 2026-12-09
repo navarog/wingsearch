@@ -1,0 +1,589 @@
+{
+ "schema": "bird-side/1",
+ "scientific": "Ramphastos sulfuratus",
+ "common": "Keel-Billed Toucan",
+ "card": {
+  "id": 640,
+  "common": "Keel-Billed Toucan",
+  "set": "americas",
+  "points": 5.0,
+  "wingspan_cm": 55,
+  "egg_limit": 2.0,
+  "nest": "cavity",
+  "habitats": [
+   "forest"
+  ],
+  "food": {
+   "fruit": 2,
+   "rodent": 1
+  },
+  "food_or": false,
+  "food_alt": false,
+  "continents": [
+   "Central America",
+   "South America"
+  ],
+  "fact_line": "The beak makes up a third of a toucan’s length but only three percent of its weight.",
+  "power": "Choose up to 3 birds with [fruit] in their food cost. Cache 1 [fruit] from the supply on each.",
+  "color": "teal",
+  "predator": false,
+  "from": "the site’s repository (github.com/navarog/wingsearch), src/assets/data/master.json at commit a9ccdc7 of its master branch (4 Dec 2026, 18:32 UTC)"
+ },
+ "names": [],
+ "headings": [
+  {
+   "id": "s",
+   "volume": "gould1834-gould1834",
+   "leaf": 59,
+   "page": "unnumbered page",
+   "lines": [
+    [
+     59,
+     0
+    ],
+    [
+     59,
+     1
+    ]
+   ],
+   "parts": [
+    {
+     "leaf": 59,
+     "page": "unnumbered page",
+     "text_layer": "RAMPHASTOS CARINATUS, Swainson. Sharp-billed Toucan.",
+     "text": "RAMPHASTOS CARINATUS, Swainson. Sharp-billed Toucan.",
+     "differences": []
+    }
+   ],
+   "level": "species",
+   "speaks_of": "Ramphastos carinatus, Swainson, “Sharp-billed Toucan”: the Keel-billed Toucan under an older name; Ridgway’s list of 1914 gives Swainson’s carinatus, with a question mark, and Wagler’s carinatus of Mexico under this bird",
+   "scan": "https://archive.org/details/monographrampha00goul/page/n58/mode/1up",
+   "page_from": "read on the picture",
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  }
+ ],
+ "items": [
+  {
+   "id": "size1",
+   "kind": "quotation",
+   "volume": "gould1834-gould1834",
+   "leaf": 59,
+   "page": "unnumbered page",
+   "lines": [
+    [
+     59,
+     14
+    ],
+    [
+     59,
+     14
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 59,
+     "page": "unnumbered page",
+     "text_layer": "Total length, 20 inches; bed/, 6.",
+     "text": "Total length, 20 inches; bill, 6.",
+     "differences": [
+      {
+       "text_layer": "bed/",
+       "scan": "bill"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/monographrampha00goul/page/n58/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/monographrampha00goul/page/n58/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "number1",
+   "kind": "number",
+   "volume": "gould1834-gould1834",
+   "leaf": 59,
+   "page": "unnumbered page",
+   "lines": [
+    [
+     59,
+     14
+    ],
+    [
+     59,
+     14
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 59,
+     "page": "unnumbered page",
+     "text_layer": "Total length, 20 inches",
+     "text": "Total length, 20 inches",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/monographrampha00goul/page/n58/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/monographrampha00goul/page/n58/mode/1up"
+   ],
+   "label": "Total length",
+   "value": "20",
+   "unit": "inches",
+   "conversion": {
+    "unit": "cm",
+    "factor": 2.54,
+    "decimals": 1,
+    "value": "50.8",
+    "how": "1 inch = 2.54 cm"
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "range1",
+   "kind": "quotation",
+   "volume": "gould1834-gould1834",
+   "leaf": 59,
+   "page": "unnumbered page",
+   "lines": [
+    [
+     59,
+     20
+    ],
+    [
+     59,
+     26
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 59,
+     "page": "unnumbered page",
+     "text_layer": "The Royal collection at Berlin, however, afforded the opportunity of examining a series of specimens at one view, the minute imspection of which convinced me that, like most other species, especially those whose beaks are characterized by a variety of delicate tints, the colours of the mandibles of the present species, as well as the naked skin round the eye, undergo considerable change after death; still it is easy to observe that the original colour is very different in different individuals, whence I am led to conclude that the colours of the beak are greatly influenced by the season of the year, and are doubtless in the finest and most brilliant state during the time of pairing.",
+     "text": "The Royal collection at Berlin, however, afforded the opportunity of examining a series of specimens at one view, the minute inspection of which convinced me that, like most other species, especially those whose beaks are characterized by a variety of delicate tints, the colours of the mandibles of the present species, as well as the naked skin round the eye, undergo considerable change after death; still it is easy to observe that the original colour is very different in different individuals, whence I am led to conclude that the colours of the beak are greatly influenced by the season of the year, and are doubtless in the finest and most brilliant state during the time of pairing.",
+     "differences": [
+      {
+       "text_layer": "imspection",
+       "scan": "inspection"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/monographrampha00goul/page/n58/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/monographrampha00goul/page/n58/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "name2",
+   "kind": "quotation",
+   "volume": "gould1834-gould1834",
+   "leaf": 59,
+   "page": "unnumbered page",
+   "lines": [
+    [
+     59,
+     31
+    ],
+    [
+     59,
+     32
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 59,
+     "page": "unnumbered page",
+     "text_layer": "It is certain that Edwards saw this bird in a living state in the year 1759, and described it under the name of the Yellow-breasted Toucan.",
+     "text": "It is certain that Edwards saw this bird in a living state in the year 1759, and described it under the name of the Yellow-breasted Toucan.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/monographrampha00goul/page/n58/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/monographrampha00goul/page/n58/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "range2",
+   "kind": "quotation",
+   "volume": "gould1834-gould1834",
+   "leaf": 59,
+   "page": "unnumbered page",
+   "lines": [
+    [
+     59,
+     32
+    ],
+    [
+     59,
+     34
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 59,
+     "page": "unnumbered page",
+     "text_layer": "His details and figure are characterized by the accuracy which is usually found in the writings of that talented naturalist: he states that it was brought to this country from Jamaica, where it was in all probability received from the adjacent continent.",
+     "text": "His details and figure are characterized by the accuracy which is usually found in the writings of that talented naturalist: he states that it was brought to this country from Jamaica, where it was in all probability received from the adjacent continent.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/monographrampha00goul/page/n58/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/monographrampha00goul/page/n58/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "name3",
+   "kind": "quotation",
+   "volume": "gould1834-gould1834",
+   "leaf": 59,
+   "page": "unnumbered page",
+   "lines": [
+    [
+     59,
+     36
+    ],
+    [
+     59,
+     37
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 59,
+     "page": "unnumbered page",
+     "text_layer": "In vol. 2, pl. 64, is another drawing and description of a Toucan, which he has called the Brazilian Pie.",
+     "text": "In vol. 2, pl. 64, is another drawing and description of a Toucan, which he has called the Brazilian Pie.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/monographrampha00goul/page/n58/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/monographrampha00goul/page/n58/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "habits1",
+   "kind": "quotation",
+   "volume": "gould1834-gould1834",
+   "leaf": 59,
+   "page": "unnumbered page",
+   "lines": [
+    [
+     59,
+     43
+    ],
+    [
+     59,
+     44
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 59,
+     "page": "unnumbered page",
+     "text_layer": "The specimens in the Zoological Society’s Museum and in the Berlin collection are from the southern provinces of Mexico, which may be considered its true and natural habitat.",
+     "text": "The specimens in the Zoological Society’s Museum and in the Berlin collection are from the southern provinces of Mexico, which may be considered its true and natural habitat.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/monographrampha00goul/page/n58/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/monographrampha00goul/page/n58/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "voice1",
+   "kind": "quotation",
+   "volume": "gould1834-gould1834",
+   "leaf": 59,
+   "page": "unnumbered page",
+   "lines": [
+    [
+     59,
+     45
+    ],
+    [
+     59,
+     45
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 59,
+     "page": "unnumbered page",
+     "text_layer": "It is called Pito canoa by the inhabitants of Mexico.",
+     "text": "It is called Pito canoa by the inhabitants of Mexico.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/monographrampha00goul/page/n58/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/monographrampha00goul/page/n58/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "look1",
+   "kind": "quotation",
+   "volume": "gould1834-gould1834",
+   "leaf": 59,
+   "page": "unnumbered page",
+   "lines": [
+    [
+     59,
+     7
+    ],
+    [
+     59,
+     13
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 59,
+     "page": "unnumbered page",
+     "text_layer": "Beak very long and compressed laterally, with a narrow marginal band of black at the base; upper mandible green, with a spot of orange yellow on each side and a line of the same colour extending along the culmen throughout its whole length; lower mandible blue shaded with green; tips red; naked skin round the eye, tarsus, and toes violet; eyes light green; throat and breast delicate lemon yellow; pectoral band and under iailcoverts scarlet; uropygium white; the remainder of the plumage shining black, with a slight tinge of rufous on the back of the neck.",
+     "text": "Beak very long and compressed laterally, with a narrow marginal band of black at the base; upper mandible green, with a spot of orange yellow on each side and a line of the same colour extending along the culmen throughout its whole length; lower mandible blue shaded with green; tips red; naked skin round the eye, tarsus, and toes violet; eyes light green; throat and breast delicate lemon yellow; pectoral band and under tail-coverts scarlet; uropygium white; the remainder of the plumage shining black, with a slight tinge of rufous on the back of the neck.",
+     "differences": [
+      {
+       "text_layer": "iailcoverts",
+       "scan": "tail-coverts"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/monographrampha00goul/page/n58/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/monographrampha00goul/page/n58/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "drawing1",
+   "kind": "quotation",
+   "volume": "gould1834-gould1834",
+   "leaf": 59,
+   "page": "unnumbered page",
+   "lines": [
+    [
+     59,
+     34
+    ],
+    [
+     59,
+     36
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 59,
+     "page": "unnumbered page",
+     "text_layer": "Speaking of its bill, he observes, that the drawing from life of one bird of this genus is worth ten from dead specimens, as the bills always lose, after death, their natural beautiful hues.",
+     "text": "Speaking of its bill, he observes, that the drawing from life of one bird of this genus is worth ten from dead specimens, as the bills always lose, after death, their natural beautiful hues.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/monographrampha00goul/page/n58/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/monographrampha00goul/page/n58/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "keel1",
+   "kind": "quotation",
+   "volume": "gould1834-gould1834",
+   "leaf": 59,
+   "page": "unnumbered page",
+   "lines": [
+    [
+     59,
+     26
+    ],
+    [
+     59,
+     30
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 59,
+     "page": "unnumbered page",
+     "text_layer": "In some examples the orange spot on the sides of the bill is almost wanting, and in others divided into a succession of small ones, or dilated into a broad band, occupying nearly the whole length of the mandible; but notwithstanding these variations, the present bird possesses specific characters which readily distinguish it; these consist of the carinated form of the upper mandible, the culmen of which is invariably yellow, bordered round its base by a narrow edging of black.",
+     "text": "In some examples the orange spot on the sides of the bill is almost wanting, and in others divided into a succession of small ones, or dilated into a broad band, occupying nearly the whole length of the mandible; but notwithstanding these variations, the present bird possesses specific characters which readily distinguish it; these consist of the carinated form of the upper mandible, the culmen of which is invariably yellow, bordered round its base by a narrow edging of black.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/monographrampha00goul/page/n58/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/monographrampha00goul/page/n58/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  }
+ ],
+ "page": {
+  "new_layout": {
+   "all": {
+    "items": [
+     "size1",
+     "number1",
+     "range1",
+     "name2",
+     "range2",
+     "name3",
+     "habits1",
+     "voice1",
+     "look1",
+     "drawing1",
+     "keel1"
+    ]
+   }
+  }
+ },
+ "left_out": [],
+ "dropped": [
+  {
+   "item": "name1",
+   "leaf": 59,
+   "parts": [
+    [
+     "Yellow-breasted Toucan, Edw.,",
+     "329, (adult)."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  }
+ ],
+ "uses": [
+  "size1",
+  "number1",
+  "range1",
+  "name2",
+  "range2",
+  "name3",
+  "habits1",
+  "voice1",
+  "look1",
+  "drawing1",
+  "keel1"
+ ]
+}

@@ -1,0 +1,14 @@
+{
+ "bird": "Orthotomus sutorius",
+ "readings": [
+  {
+   "icon": "lorc/maggot",
+   "word": "larvæ",
+   "where": "a picture under a food word",
+   "seen_before_the_word": "most likely a fat grub (beetle larva) curled into a C, seen from the side: bumpy, ringed back running over the top and down the left, a few short legs pointing inward near the top, an oval head at the right with a curved jaw under it; at a glance it is only a curly blob (could also be: a sheep's woolly fleece, a cauliflower or a bushy tree crown with an egg or nut beside it; the curled grub is likelier on a closer look)",
+   "verdict": "fits",
+   "note": "On a closer look the picture shows a curled, ringed beetle grub with short legs and a head, which is a plain example of a larva, but it is hard to read at a glance and could be taken for a woolly or curly blob without the word under it.",
+   "round": "620"
+  }
+ ]
+}

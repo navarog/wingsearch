@@ -1,0 +1,17 @@
+{
+ "cite": "Sclater & Hudson",
+ "author": "P. L. Sclater and W. H. Hudson",
+ "title": "Argentine Ornithology: a descriptive catalogue of the birds of the Argentine Republic",
+ "year": "1888–89",
+ "imprint": "London: R. H. Porter, 1888 (vol. I) and 1889 (vol. II)",
+ "year_from": "the title pages as the scans’ text layers have them (vol. I, leaf 6; vol. II, leaf 8); the record gives 1888-89",
+ "scan_by": "University of California Libraries (sponsor: MSN)",
+ "author_id": "sclater",
+ "author_ids": [
+  "sclater",
+  "hudson"
+ ],
+ "published": 1889,
+ "place": "London",
+ "record_says": "possible-copyright-status: NOT_IN_COPYRIGHT"
+}

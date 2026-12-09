@@ -1,0 +1,780 @@
+{
+ "bird": "Tachybaptus ruficollis",
+ "slug": "little-grebe",
+ "name": "Little Grebe",
+ "sources": {
+  "wikipedia": "Little_grebe",
+  "wikidata": "Q25421"
+ },
+ "why": [
+  "The lead is the dive: Wikipedia has the bird as a first-rate swimmer and diver that hunts under water, its genus name is made of the Greek for fast and for sinking under, and it is the smallest of its family on three continents. The game card’s own line is about the same name.",
+  "Where the sources give numbers they are drawn: the length against the spread wings and the 1899 book’s wing, the clutch of the article beside the book’s. The article has nothing on conservation, so that part holds the status and what the 1899 book says of how common the bird was. The map is the 1899 book’s, with Africa and India from sentences of the article."
+ ],
+ "hero": {
+  "figure": "saunders1899-leaf1089",
+  "alt": "An old black-and-white engraving of two small water birds. The nearer one swims on the water, dark and seen from the side, with a short pointed bill; the other stands upright behind it among reeds and leafy plants, with a pale front, a darker cap and back, and its bill pointing down.",
+  "credit": "From Saunders, 1899, p. 725, in the upper part of the page. No maker’s name was read on the picture."
+ },
+ "parts": [
+  {
+   "part": "lead",
+   "title": "The little diver",
+   "tiles": [
+    {
+     "line": {
+      "id": "lead1",
+      "say": "This bird is an excellent diver and swimmer. It goes after its prey under water: fish, and water animals without a backbone.",
+      "on": [
+       "wp:Behaviour/p1/s1"
+      ]
+     },
+     "big": true
+    },
+    {
+     "line": {
+      "id": "lead2",
+      "say": "Among the grebes of Europe, Asia and Africa, this one is the smallest.",
+      "on": [
+       "wp:lead/p2/s1",
+       "wp:lead/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "lead3",
+      "say": "Its genus name, Tachybaptus, joins two words of Ancient Greek: bapto, “to sink under”, and takhus, “fast”.",
+      "on": [
+       "wp:lead/p1/s2",
+       "wp:Taxonomy/p1/s4"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "size",
+   "title": "Size and look",
+   "tiles": [
+    {
+     "figs": [
+      {
+       "kicker": "How long",
+       "stat": {
+        "id": "len",
+        "fig": "23–29",
+        "unit": "cm",
+        "as": "23 to 29 centimetres",
+        "on": [
+         "wp:lead/p2/s1"
+        ]
+       },
+       "also": {
+        "label": "An 1899 book says:",
+        "stat": {
+         "id": "len-book",
+         "word": "size2",
+         "from": "Length 9·5; wing nearly 4 in.",
+         "to": "Length 9·5; wing nearly 4 in."
+        }
+       }
+      },
+      {
+       "kicker": "Wings spread",
+       "stat": {
+        "id": "span",
+        "wd": "P2050"
+       },
+       "whose": "Wikidata’s figure."
+      }
+     ]
+    },
+    {
+     "ruler": {
+      "rows": [
+       {
+        "of": "len",
+        "label": "Its length"
+       },
+       {
+        "of": "span",
+        "label": "Its wings, spread"
+       },
+       {
+        "label": "Its wing, in an 1899 book",
+        "other": true,
+        "stat": {
+         "id": "wing",
+         "number": "number1"
+        }
+       }
+      ],
+      "note": "The wing is an 1899 book’s measure. In the book’s own units it is nearly 4 inches."
+     }
+    },
+    {
+     "line": {
+      "id": "look1",
+      "say": "In summer a grown bird cannot be mistaken. It is mostly dark on top, and its cheeks, neck and flanks are a rich rufous.",
+      "on": [
+       "wp:Description/p1/s2"
+      ]
+     },
+     "more": {
+      "id": "look1b",
+      "say": "In winter it is easily known: by its size, by buff plumage that is darker on the cap and back, and by a rear end like a “powder puff”.",
+      "on": [
+       "wp:Description/p3/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "look2",
+      "say": "A young bird’s bill is yellow with a small tip of black, and its cheeks and the sides of its neck are streaked black and white.",
+      "on": [
+       "wp:Description/p2/s1"
+      ]
+     },
+     "more": {
+      "id": "look2b",
+      "say": "The bill darkens as the young bird grows older, and on a grown bird it is black.",
+      "on": [
+       "wp:Description/p2/s2"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "habitat",
+   "tiles": [
+    {
+     "line": {
+      "id": "hab1",
+      "say": "It breeds on freshwater lakes, in places thick with plants, and in small colonies.",
+      "on": [
+       "wp:Distribution/p1/s1"
+      ]
+     },
+     "more": {
+      "id": "hab1b",
+      "say": "Over most of its range, open stretches of water are where it is commonly found.",
+      "on": [
+       "wp:lead/p2/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "hab2",
+      "say": "Once breeding is over it moves out to more open water. Now and then it even shows up in small bays on the coast.",
+      "on": [
+       "wp:Distribution/p1/s3"
+      ]
+     },
+     "more": {
+      "id": "hab2b",
+      "say": "In Scotland, an 1899 book says, it is noticed more often in winter: there is less to hide in then, and the freezing of the inland waters drives it to the coast.",
+      "on": [
+       "size1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "hab3",
+      "say": "In the Highlands of Scotland, an 1899 book says, it breeds up to 2,000 feet or even more.",
+      "on": [
+       "size1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "food",
+   "tiles": [
+    {
+     "tiles": [
+      {
+       "icon": "delapouite/flying-beetle",
+       "word": {
+        "id": "eat1",
+        "word": "food1",
+        "from": "insects",
+        "to": "insects"
+       }
+      }
+     ],
+     "tiles_note": "A beetle stands for “insects”, which is an 1899 book’s word."
+    },
+    {
+     "line": {
+      "id": "food1",
+      "say": "An 1899 book says its food is usually small fish, insects and plant matter, and that in winter it often eats sea animals.",
+      "on": [
+       "food1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "nesting",
+   "tiles": [
+    {
+     "figs": [
+      {
+       "kicker": "Eggs in a clutch",
+       "stat": {
+        "id": "clutch",
+        "fig": "4–7",
+        "unit": "eggs",
+        "as": "Usually four to seven eggs",
+        "on": [
+         "wp:Behaviour/p2/s2"
+        ],
+        "q": "usually"
+       },
+       "also": {
+        "label": "An 1899 book says:",
+        "stat": {
+         "id": "clutch-book",
+         "word": "nest2",
+         "from": "4–6 eggs",
+         "to": "4–6 eggs"
+        }
+       }
+      },
+      {
+       "kicker": "Days the eggs are sat on",
+       "stat": {
+        "id": "incub",
+        "wd": "P7770"
+       },
+       "whose": "Wikidata’s figure."
+      }
+     ]
+    },
+    {
+     "line": {
+      "id": "nest1",
+      "say": "Like every grebe it nests at the edge of the water: it is a poor walker, because its legs sit very far back.",
+      "on": [
+       "wp:Behaviour/p2/s1"
+      ]
+     },
+     "more": {
+      "id": "nest1b",
+      "say": "An 1899 book calls the nest somewhat large for the size of the bird. It is made of water plants or shrubs, and moored to them.",
+      "on": [
+       "nest2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "eggs1",
+      "say": "A grown bird that leaves its nest usually takes care that weeds cover the eggs. Predators are then less likely to detect it.",
+      "on": [
+       "wp:Behaviour/p2/s3",
+       "wp:Behaviour/p2/s4"
+      ]
+     },
+     "more": {
+      "id": "eggs1b",
+      "say": "An 1899 book says the sitting bird plucks the weeds with its bill, astonishingly fast.",
+      "on": [
+       "nest3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "eggs2",
+      "say": "The eggs are rather pointed at both ends, an 1899 book says. They are laid between April and August, and there are often two clutches in a season.",
+      "on": [
+       "nest2"
+      ]
+     },
+     "more": {
+      "id": "eggs2b",
+      "say": "The rainy season is its breeding time in India.",
+      "on": [
+       "wp:Behaviour/p2/s6"
+      ]
+     }
+    },
+    {
+     "card": {
+      "id": "card-nest",
+      "card": "nest"
+     },
+     "label": "On the game card, the nest is:"
+    }
+   ]
+  },
+  {
+   "part": "behaviour",
+   "title": "Behaviour and voice",
+   "tiles": [
+    {
+     "line": {
+      "id": "beh1",
+      "say": "It hides skilfully, using the plants around it as cover.",
+      "on": [
+       "wp:Behaviour/p1/s2"
+      ]
+     }
+    },
+    {
+     "wp": {
+      "id": "call",
+      "wpq": "wp:Description/p3/s2",
+      "from": "weet-weet-weet",
+      "to": "weet-weet-weet"
+     },
+     "lead_in": "One way Wikipedia writes its breeding call"
+    },
+    {
+     "line": {
+      "id": "voice1",
+      "say": "Its breeding call is a trill, and it sounds like the whinny of a horse. One bird may give it alone, or two as a duet.",
+      "on": [
+       "wp:Description/p3/s2"
+      ]
+     },
+     "more": {
+      "id": "voice1b",
+      "say": "An 1899 book writes the note of the old bird as “whit, whit”.",
+      "on": [
+       "voice1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "range",
+   "map": {
+    "fills": [
+     {
+      "area": "su-ENG",
+      "kind": "all-year",
+      "word": {
+       "id": "map1",
+       "word": "nest1",
+       "from": "resident and generally distributed",
+       "to": "ponds of England"
+      }
+     },
+     {
+      "area": "su-SCT",
+      "kind": "lives",
+      "word": {
+       "id": "map2",
+       "word": "size1",
+       "from": "In Scotland it is less plentiful",
+       "to": "In Scotland it is less plentiful"
+      }
+     },
+     {
+      "area": [
+       "IRL",
+       "su-NIR"
+      ],
+      "kind": "breeds",
+      "word": {
+       "id": "map3",
+       "word": "range1",
+       "from": "In Ireland it is common, and breeds in every county",
+       "to": "In Ireland it is common, and breeds in every county"
+      }
+     },
+     {
+      "area": "su-NOR",
+      "kind": "lives",
+      "word": {
+       "id": "map4",
+       "word": "range2",
+       "from": "in Norway its range seldom extends beyond lat. 62°",
+       "to": "in Norway its range seldom extends beyond lat. 62°"
+      }
+     }
+    ],
+    "not_drawn": [
+     {
+      "word": {
+       "id": "nd1",
+       "word": "nest1",
+       "from": "the ornamental waters of London",
+       "to": "St. James’s Park"
+      },
+      "why": "a city and a park in it; no area of the map’s set has either name"
+     },
+     {
+      "word": {
+       "id": "nd2",
+       "word": "size1",
+       "from": "northward to the Shetlands",
+       "to": "in the Highlands"
+      },
+      "why": "no area of the map’s set has any of these three names, and the first is given as a limit (“northward to”)"
+     },
+     {
+      "word": {
+       "id": "nd3",
+       "word": "range2",
+       "from": "seldom met with in the Færoes",
+       "to": "recorded from Iceland"
+      },
+      "why": "the book has not found the bird in Iceland, and of the Færoes it says only that the bird is seldom met with there, which this page reads as a bird that strays there"
+     },
+     {
+      "word": {
+       "id": "nd4",
+       "word": "range3",
+       "from": "On both sides of the Baltic",
+       "to": "also in North Africa"
+      },
+      "why": "the two sides of a sea, the rest of a mainland and its south, a part of Asia told by its climate and a part of Africa told by a direction: the book does not name the lands it means by them; Japan is named only as the far end eastward (“as far east as”)"
+     },
+     {
+      "word": {
+       "id": "nd5",
+       "word": "range4",
+       "from": "South Africa",
+       "to": "North America"
+      },
+      "why": "the book puts very closely allied forms in these lands, which stand for the bird there; it does not say the bird itself is found in them"
+     }
+    ]
+   },
+   "which": {
+    "id": "which",
+    "say": "England, Scotland and Ireland with Northern Ireland are each filled whole, and Norway as its main part, though the book says less of some of them. The rest of the Continent, temperate Asia and Japan, which the book names too, are not drawn. Its North Africa lies in Africa, which is filled for a sentence of Wikipedia’s.",
+    "on": [
+     "nest1",
+     "size1",
+     "range1",
+     "range2",
+     "range3",
+     "range4"
+    ]
+   },
+   "map_wikipedia": [
+    {
+     "area": "con-africa",
+     "kind": "breeds",
+     "rule": "part",
+     "word": {
+      "id": "mapw2",
+      "wpw": "wp:Distribution/p1/s1",
+      "from": "most of Africa"
+     }
+    },
+    {
+     "area": "IND",
+     "kind": "breeds",
+     "rule": "named",
+     "word": {
+      "id": "mapw1",
+      "wpw": "wp:Behaviour/p2/s6",
+      "from": "India"
+     }
+    }
+   ],
+   "map_note": {
+    "text": "The map is filled from a book of 1899, but for Africa and India, which sentences of Wikipedia’s add. Africa is filled whole, though the sentence says “most of Africa”. England, Scotland and Ireland are each filled whole, and Norway as its main part, though the book says less: fewer birds in Scotland, and in Norway a range that seldom passes latitude 62°. Europe and Asia are not filled as whole continents, though lines of this page name both: of Europe the map shows the book’s lands, of Asia only India. Left plain as well, though lines of this page name them: New Guinea, the south of the Continent, temperate Asia, Japan, the two sides of the Baltic, the Færoes and Iceland.",
+    "of": [
+     "con1b",
+     "map1",
+     "map2",
+     "map3",
+     "map4",
+     "mapw1",
+     "mapw2",
+     "nd3",
+     "nd4",
+     "lead2",
+     "rng1",
+     "rng2",
+     "rng2b"
+    ]
+   },
+   "tiles": [
+    {
+     "line": {
+      "id": "rng1",
+      "say": "It breeds across Europe, in most of Africa, and over much of Asia, down as far as New Guinea.",
+      "on": [
+       "wp:Distribution/p1/s1"
+      ]
+     },
+     "more": {
+      "id": "rng1b",
+      "say": "For the winter most of the birds shift to more open water or to the coast. The species is a migrant only where the waters of its range freeze.",
+      "on": [
+       "wp:Distribution/p1/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "rng2",
+      "say": "An 1899 book calls it resident in the south of the Continent, in temperate Asia as far east as Japan, and in North Africa.",
+      "on": [
+       "range3"
+      ]
+     },
+     "more": {
+      "id": "rng2b",
+      "say": "In Norway, the book says, its range seldom reaches beyond latitude 62°. It was seldom met with in the Færoes and had not yet been recorded from Iceland.",
+      "on": [
+       "range2"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "conservation",
+   "tiles": [
+    {
+     "status": {
+      "id": "status",
+      "wd": "P141"
+     }
+    },
+    {
+     "line": {
+      "id": "con1",
+      "say": "An 1899 book called it common in Ireland, where it bred in every county, and less plentiful in Scotland.",
+      "on": [
+       "range1",
+       "size1"
+      ]
+     },
+     "more": {
+      "id": "con1b",
+      "say": "On both sides of the Baltic, the book says, it was rare, even in summer.",
+      "on": [
+       "range3"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "fun",
+   "facts": [
+    {
+     "head": {
+      "id": "ff1",
+      "say": "Soon after hatching the young can swim, and they leave the nest. Often a chick rides on the back of a grown bird that is swimming.",
+      "on": [
+       "wp:Behaviour/p2/s5"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff2",
+      "say": "An 1899 book says it could even be found nesting on some of London’s ornamental waters, notably in St. James’s Park.",
+      "on": [
+       "nest1"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff3",
+      "say": "Its ten subspecies do not all have the same eye colour: it goes from dark in the west to light in the east, and to red in the south-east.",
+      "on": [
+       "wp:Subspecies/p1/s1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "names",
+   "tiles": [
+    {
+     "line": {
+      "id": "nam1",
+      "say": "Another name for it is the dabchick. An 1899 book says it was familiarly known by that name.",
+      "on": [
+       "wp:lead/p1/s1",
+       "nest1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam2",
+      "say": "The second word of its scientific name, ruficollis, means “red-necked”. It joins the Latin rufus, “red”, to the Modern Latin -collis, “-necked”, which comes from the Latin collum, “neck”.",
+      "on": [
+       "wp:lead/p1/s1",
+       "wp:lead/p1/s3",
+       "wp:Taxonomy/p1/s3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam3",
+      "say": "Peter Simon Pallas, a German naturalist, described it formally in 1764, in a sales catalogue. He gave it the name Colymbus ruficollis.",
+      "on": [
+       "wp:Taxonomy/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam4",
+      "say": "An 1899 book calls it the Little Grebe too, but gives it another scientific name: Podicipes fluviátilis.",
+      "on": [
+       "H:s",
+       "wp:lead/p1/s1"
+      ]
+     }
+    }
+   ]
+  }
+ ],
+ "candidates": [
+  {
+   "say": "An 1899 book calls it resident and generally distributed on the reedy streams, lakes and ponds of England.",
+   "on": [
+    "nest1"
+   ],
+   "why": "the map’s legend shows these very words under “All year”. The passage also shares a row of five words with the article by chance, and each box that shows it counts against the page’s share of Wikipedia’s words; so only four statements rest on it (the fill, London as not drawn, the fun fact, the old name)"
+  },
+  {
+   "say": "In summer the grown bird also shows a gape of bright yellow.",
+   "on": [
+    "wp:Description/p1/s2"
+   ],
+   "why": "“gape” would need explaining, and the sentence does not explain it"
+  },
+  {
+   "say": "Young birds, and grown ones that are not breeding, are a dirty brownish grey where the summer bird is rufous.",
+   "on": [
+    "wp:Description/p1/s3"
+   ],
+   "why": "the winter line says much the same, and Size and look has its four tiles"
+  },
+  {
+   "say": "It is a small bird of the water whose bill is pointed.",
+   "on": [
+    "wp:Description/p1/s1"
+   ],
+   "why": "the picture and the lead show as much"
+  },
+  {
+   "say": "The first described bird of this species came from the Netherlands.",
+   "on": [
+    "wp:Taxonomy/p1/s2"
+   ],
+   "why": "a note for specialists; it would also name a land in passing that the map leaves plain"
+  },
+  {
+   "say": "Its genus holds five species today; Johann Friedrich Gmelin, a naturalist from Germany, brought the genus in in 1789.",
+   "on": [
+    "wp:Taxonomy/p1/s4"
+   ],
+   "why": "Its names has four tiles; the lead tells what the genus name means"
+  },
+  {
+   "say": "Ten subspecies are accepted: four are widespread and six have small ranges. Besides the eye, they differ in size and in how much white the wing shows.",
+   "on": [
+    "wp:Subspecies/p1/s1"
+   ],
+   "why": "the eye colour is the fun fact; the rest needs “subspecies” explained and is a matter for specialists"
+  },
+  {
+   "say": "Three of the subspecies have at times been counted as a species of their own, the tricoloured grebe, whose eyes are red and whose flanks are blackish.",
+   "on": [
+    "wp:Subspecies/p2/s1"
+   ],
+   "why": "needs “species” and “subspecies” explained; not for a child of ten"
+  },
+  {
+   "say": "An 1899 book puts very closely allied forms in South Africa, Madagascar, Southern Asia, the Malay archipelago, Northern Australia, New Zealand and North America.",
+   "on": [
+    "range4"
+   ],
+   "why": "seven far lands of other forms, not of this bird as the book counts it; the line under the map would have to name each as left plain"
+  },
+  {
+   "say": "The article’s sentence gives the breeding call in two spellings; the block shows the first alone.",
+   "on": [
+    "wp:Description/p3/s2"
+   ],
+   "why": "a block of both spellings is a row of seven of Wikipedia’s words, which the page’s share could not carry beside the 1899 book’s passage that meets the article by chance"
+  },
+  {
+   "say": "In Scotland an 1899 book finds it northward to the Shetlands and nesting in the Outer Hebrides.",
+   "on": [
+    "size1"
+   ],
+   "why": "small places inside Scotland, which the map fills; the page ran long"
+  },
+  {
+   "say": "Wikidata has one mass, 13.7 gram, marked “birth weight”.",
+   "on": [
+    "wd:P2067"
+   ],
+   "why": "not a grown bird’s weight; “birth” is an odd word for a bird that hatches, and the item says no more"
+  },
+  {
+   "say": "Wikidata gives a “litter size” of 3.7.",
+   "on": [
+    "wd:P7725"
+   ],
+   "why": "a number with a fraction, by its look a mean, which the item does not say; a page may not show it as a count"
+  },
+  {
+   "say": "The game card prints a wingspan of 42 cm.",
+   "on": [
+    "card:wingspan_cm"
+   ],
+   "why": "a page shows only the card’s nest; the figure agrees with Wikidata’s, which is shown"
+  }
+ ],
+ "not_found": [
+  {
+   "id": "nf-weight",
+   "what": "weight",
+   "none": "the weight of a grown bird.",
+   "looked": "Wikipedia, “Little grebe”, the revision of 11 July 2026: no sentence, list, table or caption gives a weight. Wikidata, item Q25421, as it stood on 28 November 2026: one mass, 13.7 gram, marked “birth weight”; none of a grown bird. Saunders, 1899, pp. 725–726, the passages held for this bird: none."
+  }
+ ],
+ "doubts": [
+  "The length: Wikipedia gives 23 to 29 cm. The 1899 book’s “Length 9·5” is in inches (the unit stands once, after the wing) and comes to about 24 cm, inside Wikipedia’s span. The book’s length is no number of the proved data (only the wing is), so it stands under the figure in the book’s own words and units.",
+  "The wingspan: the article gives none. Wikidata’s 42 cm is shown and named as Wikidata’s (its reference is a page of the British Trust for Ornithology’s BirdFacts); the card prints 42 as well.",
+  "The wing: the book’s “wing nearly 4 in.” is the folded wing, about a quarter of the spread wings; the ruler shows it beside the length and the spread and names it as the 1899 book’s.",
+  "The clutch: Wikipedia has usually four to seven, the 1899 book “from 4–6 eggs”. Both are shown. Wikidata’s “litter size” of 3.7 is a number with a fraction and is not shown.",
+  "Days on the eggs: the article gives no figure. Wikidata’s 20 days (its source: the British Trust for Ornithology) is shown and named as Wikidata’s.",
+  "The weight: no source in hand gives a grown bird’s. Wikidata’s only mass is 13.7 gram, marked “birth weight”; it is not shown.",
+  "Covering the eggs: the article says the bird usually does so, the 1899 book “almost always”. The article’s hedge stands in the line; the book adds how fast the weeds are plucked.",
+  "The voice: the article writes the breeding call one way (shown as a block of its own words), the 1899 book writes “the note of the old bird” another way. They may be two different calls; both are shown, each as its source’s.",
+  "Food: the 1899 book names small fish, insects and vegetable matter, and marine animals in winter; the article names fish and water animals without a backbone. The build has no picture of a fish, so the one picture is the beetle under the book’s “insects”, and the fish stands in the line.",
+  "The lead: the dive is taken as what the bird is known for, with the genus name that speaks of it; that the bird is the smallest of its family on three continents stands there too.",
+  "The map, Britain and Ireland: the book names England, Scotland and Ireland. Wales is not named and stays plain. The book’s “Ireland” of 1899 is the whole island, so Ireland and Northern Ireland are both filled. England is “All year” for the book’s “resident”, Ireland “Breeds”, Scotland “Lives”.",
+  "The map, Norway: filled as its main part (ruling 1 of 7 Dec 2026) for the book’s words on the bird’s range there, which seldom passes latitude 62°. The words could be read as a limit; they are read here as placing the bird in Norway.",
+  "The map, the Færoes: the book says the bird is seldom met with there. Ruling 3 of 7 Dec 2026 fills a land the book calls rare; a straggler’s land is not filled. I was not sure which kind “seldom met with” is, read it as a bird that strays there, and left the islands plain, with the book’s words behind “About this map”.",
+  "The map, the Continent: the book’s “the rest of the Continent” is the mainland of Europe without the lands it names before (the Baltic’s two sides, Norway beyond 62°). The set’s Europe holds Iceland, where the book says the bird was not recorded, and the British lands the book treats apart; so Europe is not filled for these words, and they are listed as not drawn.",
+  "The map, North Africa: the set has an area “Northern Africa” (Algeria, Egypt, Libya, Morocco, Western Sahara, Sudan, Tunisia). It was first filled whole as “All year” for the book’s “resident … also in North Africa” (the article names most of Africa for the bird, so ruling 2 of 7 Dec 2026 on a far land that only an old book names did not stop the fill). The second reader of round 601 agreed with “All year” and doubted that the book’s words cover every land the area holds, Sudan and Western Sahara among them. The fill was taken out and the words are listed as not drawn. The north of Africa is filled all the same, as “Breeds”, inside the Africa that a sentence of the article fills (below).",
+  "The map, the continents: one sentence of the article names Europe, the greater part of Africa and a large part of Asia as the breeding range. Africa is filled whole as “Breeds” (clause “part”, ruling 4 of 7 Dec 2026: the part named is the greater part of the land). Europe, which the sentence names outright, should be filled whole by the rule of 6 Dec 2026, and the generator refuses it: a sentence’s fill may not paint over the whole of a fill of the book’s, and England, Scotland, Ireland and Norway are such fills. Asia is not filled whole: another sentence names India, a part of Asia that the set has, and by the ruling of 6 Dec 2026 a land is then filled in its named parts only. So the map shows Africa whole, of Asia only India, and of Europe only the book’s four lands, which is an uneven picture of one sentence; the line under the map says so. This is a case for the owner’s eye.",
+  "The map, New Guinea: named by the article as the far end of the range in Asia. It is an island that two lands share, and as an end of a range it would stand apart from every other fill; it is not filled.",
+  "The map, India: filled whole as “Breeds” for the article’s sentence on the breeding season there (clause “named”).",
+  "The map, the allied forms: the 1899 book counts the birds of South Africa, Madagascar, Southern Asia, the Malay archipelago, Northern Australia, New Zealand and North America as very closely allied forms that stand for the bird there, not as the bird. The article’s range (most of Africa, and Asia as far down as New Guinea) is wider than the book’s species. None of those lands is filled for the book; ruling C of 7 Dec 2026 is about the opposite case and was not used.",
+  "The status: Wikidata’s Least Concern is of the Red List’s edition 2021.3. No sentence of the article speaks of a status, a threat or a trend, so Conservation holds, beside the status, what the 1899 book says of how common the bird was in Britain and Ireland.",
+  "The share of Wikipedia’s words: the 1899 book’s passage on England meets the article in a row of five words by chance (both tell the bird’s other name), and the checker counts that row in every box that shows the passage. The article is short (5% of it is 29 words). So only four statements rest on that passage, the block of the call is cut to its first spelling, and what else rested on the passage is among the candidates.",
+  "Not used from Wikidata: the range map image (no source of its own, and a page reads nothing from a map of someone else’s).",
+  "Length: the map with its legend and its two lines takes about a third of the words on the face. The cuts made for length are among the candidates."
+ ]
+}

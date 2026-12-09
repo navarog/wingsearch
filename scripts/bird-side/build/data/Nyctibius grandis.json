@@ -1,0 +1,48 @@
+{
+ "schema": "bird-side/1",
+ "scientific": "Nyctibius grandis",
+ "common": "Great Potoo",
+ "card": {
+  "id": 631,
+  "common": "Great Potoo",
+  "set": "americas",
+  "points": 5.0,
+  "wingspan_cm": 75,
+  "egg_limit": 1.0,
+  "nest": "cavity",
+  "habitats": [
+   "forest"
+  ],
+  "food": {
+   "invertebrate": 2
+  },
+  "food_or": false,
+  "food_alt": false,
+  "continents": [
+   "Central America",
+   "South America"
+  ],
+  "fact_line": "This nocturnal bird is more likely to make its eerie call on moonlit nights.",
+  "power": "Gain 1 [invertebrate] from the birdfeeder, if available. You may reset the birdfeeder first.",
+  "color": "brown",
+  "predator": false,
+  "from": "the site’s repository (github.com/navarog/wingsearch), src/assets/data/master.json at commit a9ccdc7 of its master branch (4 Dec 2026, 18:32 UTC)"
+ },
+ "names": [],
+ "headings": [],
+ "items": [],
+ "book": "none",
+ "look": {
+  "file": "look/Nyctibius grandis.json",
+  "result": "a line set as a heading carries the name: read the leaf",
+  "volumes_searched": 32,
+  "volumes_not_searched": 0,
+  "headings_found": 34,
+  "lines_to_read": 59,
+  "read_by_a_person": "Read on the text layer, 7 Dec 2026, the leaves the look names. Three places are this bird’s, and none is an account. “2. Nyctibius grandis.” in Salvin and Godman’s Biologia Centrali-Americana, Aves, vol. 2, leaf 409: a catalogue’s entry (older names, a Latin diagnosis, where it is found). “Nyctibius grandis (Gmelin). Grand Potoo.” in Ridgway’s Birds of North and Middle America, 1914, leaves 612 to 614: a catalogue’s entry (the plumage, the measures in millimetres, the range, the older names). “1. Nyctibius grandis.” in Sclater and Salvin’s Exotic Ornithology, leaf 92: one line of a synopsis of the genus under another potoo’s account. The other headings carry the species word under other genera and are other birds’; the lines in lists are contents and indexes; the other titles are other potoos (Jamaican, Mexican, Panama). By the plan’s rule a catalogue’s entry is no account: the bird is written without a book."
+ },
+ "page": {},
+ "left_out": [],
+ "dropped": [],
+ "uses": []
+}

@@ -1,0 +1,605 @@
+{
+ "schema": "bird-side/1",
+ "scientific": "Pandion haliaetus",
+ "common": "Osprey",
+ "card": {
+  "id": 182,
+  "common": "Osprey",
+  "set": "core",
+  "points": 5.0,
+  "wingspan_cm": 160,
+  "egg_limit": 2.0,
+  "nest": "platform",
+  "habitats": [
+   "wetland"
+  ],
+  "food": {
+   "fish": 1
+  },
+  "food_or": false,
+  "food_alt": false,
+  "continents": [
+   "North America",
+   "Central America",
+   "South America",
+   "Europe",
+   "Asia",
+   "Africa",
+   "Oceania"
+  ],
+  "fact_line": "Ospreys are excellent hunters, catching a fish in at least 1 out of every 4 dives.",
+  "power": "All players gain 1 [fish] from the supply.",
+  "color": "brown",
+  "predator": false,
+  "from": "the site’s repository (github.com/navarog/wingsearch), src/assets/data/master.json at commit a9ccdc7 of its master branch (4 Dec 2026, 18:32 UTC)"
+ },
+ "names": [],
+ "headings": [
+  {
+   "id": "s",
+   "volume": "coues1903-2",
+   "leaf": 179,
+   "page": "699",
+   "lines": [
+    [
+     179,
+     10
+    ],
+    [
+     179,
+     10
+    ]
+   ],
+   "parts": [
+    {
+     "leaf": 179,
+     "page": "699",
+     "text_layer": "P. haliae'tiis carolinerisis. (See Haliaiitus.) Amehican Osprey. Fisil Hawk.",
+     "text": "P. haliaë'tus carolinensis. (See Haliaëtus.) American Osprey. Fish Hawk.",
+     "differences": [
+      {
+       "text_layer": "haliae'tiis",
+       "scan": "haliaë'tus"
+      },
+      {
+       "text_layer": "carolinerisis.",
+       "scan": "carolinensis."
+      },
+      {
+       "text_layer": "Haliaiitus.",
+       "scan": "Haliaëtus."
+      },
+      {
+       "text_layer": "Amehican",
+       "scan": "American"
+      },
+      {
+       "text_layer": "Fisil",
+       "scan": "Fish"
+      }
+     ]
+    }
+   ],
+   "level": "species",
+   "speaks_of": "P. haliaëtus carolinensis, of the genus Pandion, “American Osprey”, “Fish Hawk”: the American form of the card's species",
+   "scan": "https://archive.org/details/keytonorthameric02coue/page/n178/mode/1up",
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 5 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  }
+ ],
+ "items": [
+  {
+   "id": "number1",
+   "kind": "number",
+   "volume": "coues1903-2",
+   "leaf": 179,
+   "page": "699",
+   "lines": [
+    [
+     179,
+     42
+    ],
+    [
+     179,
+     42
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 179,
+     "page": "699",
+     "text_layer": "Length 2 feet or rather less",
+     "text": "Length 2 feet or rather less",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric02coue/page/n178/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric02coue/page/n178/mode/1up"
+   ],
+   "label": "Length",
+   "value": "2",
+   "unit": "feet",
+   "qualifier": "or rather less",
+   "qualifier_place": "after",
+   "conversion": {
+    "unit": "cm",
+    "factor": 30.48,
+    "decimals": 1,
+    "value": "61.0",
+    "how": "1 foot = 30.48 cm"
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "number2",
+   "kind": "number",
+   "volume": "coues1903-2",
+   "leaf": 179,
+   "page": "699",
+   "lines": [
+    [
+     179,
+     42
+    ],
+    [
+     179,
+     42
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 179,
+     "page": "699",
+     "text_layer": "extent about 5 feet",
+     "text": "extent about 5 feet",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric02coue/page/n178/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric02coue/page/n178/mode/1up"
+   ],
+   "label": "Extent",
+   "value": "5",
+   "unit": "feet",
+   "qualifier": "about",
+   "conversion": {
+    "unit": "cm",
+    "factor": 30.48,
+    "decimals": 1,
+    "value": "152.4",
+    "how": "1 foot = 30.48 cm"
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "range1",
+   "kind": "quotation",
+   "volume": "coues1903-2",
+   "leaf": 179,
+   "page": "699",
+   "lines": [
+    [
+     179,
+     47
+    ],
+    [
+     179,
+     48
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 179,
+     "page": "699",
+     "text_layer": "J^ntire temperate North America, over inland waters and especially along sea-coasts, migratory, abundant.",
+     "text": "Entire temperate North America, over inland waters and especially along sea-coasts, migratory, abundant.",
+     "differences": [
+      {
+       "text_layer": "J^ntire",
+       "scan": "Entire"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric02coue/page/n178/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric02coue/page/n178/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "nest1",
+   "kind": "quotation",
+   "volume": "coues1903-2",
+   "leaf": 179,
+   "page": "699",
+   "lines": [
+    [
+     179,
+     49
+    ],
+    [
+     179,
+     51
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 179,
+     "page": "699",
+     "text_layer": "Ikeeds anywiiere in its range; nest bulky, finally acrpiiring enormous dimensions by yearly repairs and additions, placed usually in u tree or stnut busli, sometimes on rocks or the ground; sometimes hundreds togetlier.",
+     "text": "Breeds anywhere in its range; nest bulky, finally acquiring enormous dimensions by yearly repairs and additions, placed usually in a tree or stout bush, sometimes on rocks or the ground; sometimes hundreds together.",
+     "differences": [
+      {
+       "text_layer": "Ikeeds",
+       "scan": "Breeds"
+      },
+      {
+       "text_layer": "anywiiere",
+       "scan": "anywhere"
+      },
+      {
+       "text_layer": "acrpiiring",
+       "scan": "acquiring"
+      },
+      {
+       "text_layer": "in u tree",
+       "scan": "in a tree"
+      },
+      {
+       "text_layer": "stnut",
+       "scan": "stout"
+      },
+      {
+       "text_layer": "busli,",
+       "scan": "bush,"
+      },
+      {
+       "text_layer": "togetlier.",
+       "scan": "together."
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric02coue/page/n178/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric02coue/page/n178/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 7 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "size3",
+   "kind": "quotation",
+   "volume": "coues1903-2",
+   "leaf": 180,
+   "page": "700",
+   "lines": [
+    [
+     180,
+     6
+    ],
+    [
+     180,
+     8
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 180,
+     "page": "700",
+     "text_layer": "Some nests grow to be 6 or 8 feet in diameter, and as much in depth, and smaller birds, such as Grackles, frequently build theirs in the interstices of the mass without molestation from the bird of prey.",
+     "text": "Some nests grow to be 6 or 8 feet in diameter, and as much in depth, and smaller birds, such as Grackles, frequently build theirs in the interstices of the mass without molestation from the bird of prey.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric02coue/page/n179/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric02coue/page/n179/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "look1",
+   "kind": "quotation",
+   "volume": "coues1903-2",
+   "leaf": 179,
+   "page": "699",
+   "lines": [
+    [
+     179,
+     27
+    ],
+    [
+     179,
+     28
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 179,
+     "page": "699",
+     "text_layer": "Head, neck, and under parts white",
+     "text": "Head, neck, and under parts white",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric02coue/page/n178/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric02coue/page/n178/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": true
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "food1",
+   "kind": "quotation",
+   "volume": "coues1903-2",
+   "leaf": 179,
+   "page": "699",
+   "lines": [
+    [
+     179,
+     48
+    ],
+    [
+     179,
+     49
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 179,
+     "page": "699",
+     "text_layer": "Few birds are better known than this indu.strious fisherman, so often purveyor perforce of the IJald Eagle.",
+     "text": "Few birds are better known than this industrious fisherman, so often purveyor perforce of the Bald Eagle.",
+     "differences": [
+      {
+       "text_layer": "indu.strious",
+       "scan": "industrious"
+      },
+      {
+       "text_layer": "IJald",
+       "scan": "Bald"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric02coue/page/n178/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric02coue/page/n178/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 2 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "nest5",
+   "kind": "quotation",
+   "volume": "coues1903-2",
+   "leaf": 180,
+   "page": "700",
+   "lines": [
+    [
+     180,
+     1
+    ],
+    [
+     180,
+     2
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 180,
+     "page": "700",
+     "text_layer": "in May in most latitudes, through June in the North, and from Fehruary to April in the South, 2 or usually 3, seldom 4, in number, very variable in size, say 2.50 X 1-85 on an average",
+     "text": "in May in most latitudes, through June in the North, and from February to April in the South, 2 or usually 3, seldom 4, in number, very variable in size, say 2.50 × 1.85 on an average",
+     "differences": [
+      {
+       "text_layer": "Fehruary",
+       "scan": "February"
+      },
+      {
+       "text_layer": "2.50 X 1-85",
+       "scan": "2.50 × 1.85"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric02coue/page/n179/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric02coue/page/n179/mode/1up"
+   ],
+   "cut": {
+    "start": true,
+    "end": true
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 2 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "habits1",
+   "kind": "quotation",
+   "volume": "coues1903-2",
+   "leaf": 180,
+   "page": "700",
+   "lines": [
+    [
+     180,
+     8
+    ],
+    [
+     180,
+     8
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 180,
+     "page": "700",
+     "text_layer": "This certainly proves the amiability of the Osprey",
+     "text": "This certainly proves the amiability of the Osprey",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric02coue/page/n179/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric02coue/page/n179/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": true
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  }
+ ],
+ "page": {
+  "new_layout": {
+   "all": {
+    "items": [
+     "number1",
+     "number2",
+     "range1",
+     "nest1",
+     "size3",
+     "look1",
+     "food1",
+     "nest5",
+     "habits1"
+    ]
+   }
+  }
+ },
+ "left_out": [],
+ "dropped": [
+  {
+   "item": "size1",
+   "leaf": 179,
+   "parts": [
+    [
+     "Bill blackish, bluing",
+     "yellow or red."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "size2",
+   "leaf": 179,
+   "parts": [
+    [
+     "Length 2 feet",
+     "the same."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "nest2",
+   "leaf": 179,
+   "parts": [
+    "Eggs laid -Viler J. Woli.)"
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "nest3",
+   "leaf": 180,
+   "parts": [
+    [
+     "700 SYSTEM A",
+     "or mahogany."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "nest4",
+   "leaf": 180,
+   "parts": [
+    [
+     "This certainly proves",
+     "observed domiciled."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  }
+ ],
+ "uses": [
+  "number1",
+  "number2",
+  "range1",
+  "nest1",
+  "size3",
+  "look1",
+  "food1",
+  "nest5",
+  "habits1"
+ ]
+}

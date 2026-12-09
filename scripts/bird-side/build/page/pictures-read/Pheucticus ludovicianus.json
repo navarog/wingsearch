@@ -1,0 +1,25 @@
+{
+ "bird": "Pheucticus ludovicianus",
+ "readings": [
+  {
+   "figure": "coues1903-1-leaf504",
+   "kind": "alt",
+   "text": "An old black-and-white engraving: a bird with a dark head and back, a thick pale bill and white marks on its dark wing, perched on a thin branch beside a tree trunk, with leafy twigs below it.",
+   "agrees": true,
+   "remark": "The figure is a black-and-white engraving of a stout bird with a dark head, dark back, a thick pale cone-shaped bill and two rows of white marks on its dark wing, gripping a thin branch that crosses in front of a tree trunk; leafy twigs stand at the lower left and at the right, mostly below the bird, those at the right reaching up to the height of its belly. Nothing in the line is absent from the picture. It leaves out that the bird faces right with its head in profile, that its throat is black and its breast and belly pale, that its long tail hangs down in front of the trunk, that a thicker bare branch runs across the lower right, and that the initials E.S and H.H.N. stand at the foot of the figure.",
+   "reader": "a second reader in a fresh context, who saw the picture as the page shows it, the page of the book around it, the top of that page, its quarters enlarged, and these words; nothing else of the work",
+   "on": "2026-12-07",
+   "round": "701"
+  },
+  {
+   "figure": "coues1903-1-leaf504",
+   "kind": "credit",
+   "text": "From Coues, 1903, vol. 1, p. 448. The caption says “Sheppard del. Nichols sc.”: drawn by Sheppard, engraved by Nichols.",
+   "agrees": true,
+   "remark": "The page number printed at the top of the page is 448, as the line says, and the printed caption under this figure reads 'Fig. 304. - Rose-breasted Grosbeak, reduced. (Shep-pard del. Nichols sc.)', the name Sheppard being split by a hyphen at the line end, so the caption is quoted as it stands. The two names are in the caption, not on the figure itself: on the figure I read only the initials E.S at the foot of the trunk and H.H.N. at the lower right, which fit Sheppard and Nichols. The line gives no place on the page (the figure is the upper one, at the upper left) and no figure number, so there is nothing wrong there, only something missing. Coues, 1903 and vol. 1 cannot be seen on these pictures; the running head says only 'Systematic Synopsis. - Passeres - Oscines.'",
+   "reader": "a second reader in a fresh context, who saw the picture as the page shows it, the page of the book around it, the top of that page, its quarters enlarged, and these words; nothing else of the work",
+   "on": "2026-12-07",
+   "round": "701"
+  }
+ ]
+}

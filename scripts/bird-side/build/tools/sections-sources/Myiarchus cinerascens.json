@@ -1,0 +1,26 @@
+{
+ "bird": "Myiarchus cinerascens",
+ "files": {
+  "sections/wikipedia/Ash-throated_flycatcher.html": {
+   "url": "https://en.wikipedia.org/wiki/Ash-throated_flycatcher",
+   "fetched": "2026-12-07T12:55:49Z",
+   "bytes": 174304,
+   "sha256": "9981ed74f0779c307cc9fea0eb747f439bb6a077d8ec0cbfc860d2e0830afd7d",
+   "licence": "CC BY-SA 4.0"
+  },
+  "sections/wikidata/Q650369.json": {
+   "url": "https://www.wikidata.org/wiki/Special:EntityData/Q650369.json",
+   "fetched": "2026-12-05T02:36:08Z",
+   "bytes": 120965,
+   "sha256": "ff5d24d9fd7ea994aeb9a426e85104af82b00e8259c8000807f94c18a3b0fd2b",
+   "licence": "CC0 1.0"
+  },
+  "sections/wikidata/Q650369.html": {
+   "url": "https://www.wikidata.org/wiki/Q650369",
+   "fetched": "2026-12-07T12:56:25Z",
+   "bytes": 447209,
+   "sha256": "fd5eb7808b808373a5261392806003999ba5dd8325d86f75cc187e518a4fbd45",
+   "licence": "CC0 1.0"
+  }
+ }
+}

@@ -1,0 +1,560 @@
+{
+ "bird": "Leistes militaris",
+ "slug": "red-breasted-meadowlark",
+ "name": "Red-Breasted Meadowlark",
+ "sources": {
+  "wikipedia": "Red-breasted_meadowlark",
+  "wikidata": "Q283013",
+  "wikidata_status": "Q28919173"
+ },
+ "why": [
+  "The article ties the bird’s names to the male’s colours: black with bright red, a look it calls “redcoat”. So the lead is the male’s colours and the names they gave rise to, with the plainer female and the young under them; the male’s display flight and his song written out stand under Behaviour.",
+  "The bird has no book and no picture: the page rests on a short article, on Wikidata’s status and two of its weights, and on the card’s nest. The article is 26 sentences long, so few of its own words can be shown: they go to the length, the weight, the clutch and the song. The map is filled only for the one sentence that gives the range, by its ends."
+ ],
+ "parts": [
+  {
+   "part": "lead",
+   "title": "The redcoat",
+   "tiles": [
+    {
+     "line": {
+      "id": "lead1",
+      "say": "The male is mostly black, with bright red on his throat, his belly and the “epaulets” of his wings.",
+      "on": [
+       "wp:Description/p1/s3"
+      ]
+     },
+     "big": true
+    },
+    {
+     "line": {
+      "id": "lead2",
+      "say": "This “redcoat” look is where its species name, militaris, comes from. On Trinidad it has earned the bird the name “soldier bird”.",
+      "on": [
+       "wp:Description/p1/s4"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "lead3",
+      "say": "The female’s feathers are dark brown on her upper side, with buff edges. Underneath she is buff, tinged reddish, and pale streaks run through her crown and eye.",
+      "on": [
+       "wp:Description/p1/s5"
+      ]
+     },
+     "more": {
+      "id": "lead3b",
+      "say": "Young birds look like her, only paler, and they have no reddish tint underneath.",
+      "on": [
+       "wp:Description/p1/s6"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "size",
+   "title": "Size and look",
+   "tiles": [
+    {
+     "figs": [
+      {
+       "kicker": "How long",
+       "stat": {
+        "id": "len",
+        "fig": "19",
+        "unit": "cm",
+        "as": "19 cm",
+        "on": [
+         "wp:Description/p1/s1"
+        ]
+       }
+      },
+      {
+       "kicker": "How heavy",
+       "stat": {
+        "id": "weight",
+        "fig": "40–48",
+        "unit": "g",
+        "as": "40–48 g",
+        "on": [
+         "wp:Description/p1/s1"
+        ]
+       }
+      }
+     ]
+    },
+    {
+     "ruler": {
+      "rows": [
+       {
+        "label": "Weight, in Wikipedia’s article",
+        "of": "weight"
+       },
+       {
+        "label": "A grown male, on Wikidata",
+        "other": true,
+        "stat": {
+         "id": "w-m",
+         "wd": "P2067:2"
+        }
+       },
+       {
+        "label": "A grown female, on Wikidata",
+        "other": true,
+        "stat": {
+         "id": "w-f",
+         "wd": "P2067:3"
+        }
+       }
+      ],
+      "note": "Wikidata’s male is heavier than the top of Wikipedia’s span; its female lies inside the span."
+     }
+    },
+    {
+     "line": {
+      "id": "size1",
+      "say": "The males are bigger than the females.",
+      "on": [
+       "wp:Description/p1/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "twin1",
+      "say": "A male white-browed meadowlark is easy to tell from this bird: he has a bright white eyebrow stripe (a supercilium). The two species’ females look almost the same.",
+      "on": [
+       "wp:Description/p2/s2"
+      ]
+     },
+     "more": {
+      "id": "twin1b",
+      "say": "Of the two females, the red-breasted is the smaller one. Her bill is longer and her wings are shorter, and underneath she has more red and fewer streaks.",
+      "on": [
+       "wp:Description/p2/s3"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "habitat",
+   "tiles": [
+    {
+     "line": {
+      "id": "hab1",
+      "say": "It goes with open country, as other meadowlarks do: damp grassland, pasture and farmed land, for example.",
+      "on": [
+       "wp:Distribution_and_habitat/p2/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "hab2",
+      "say": "It prefers land with a bush or a fence post here and there, which the males use as perches to sing from.",
+      "on": [
+       "wp:Distribution_and_habitat/p2/s1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "food",
+   "tiles": [
+    {
+     "tiles": [
+      {
+       "icon": "delapouite/flying-beetle",
+       "word": {
+        "id": "eat1",
+        "wpw": "wp:Food_and_feeding/p1/s1",
+        "from": "insects"
+       }
+      },
+      {
+       "icon": "delapouite/grain",
+       "word": {
+        "id": "eat2",
+        "wpw": "wp:Food_and_feeding/p1/s1",
+        "from": "seeds"
+       }
+      }
+     ],
+     "tiles_note": "A beetle stands for “insects”, its main food. Of seeds it eats some."
+    },
+    {
+     "line": {
+      "id": "food1",
+      "say": "Insects are its main food. It also eats some seeds, and rice is among them.",
+      "on": [
+       "wp:Food_and_feeding/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "food2",
+      "say": "It looks for its food on the ground, as a bobolink does.",
+      "on": [
+       "wp:Food_and_feeding/p1/s1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "nesting",
+   "tiles": [
+    {
+     "figs": [
+      {
+       "kicker": "Eggs in a clutch, normally",
+       "stat": {
+        "id": "clutch",
+        "fig": "2–4",
+        "unit": "eggs",
+        "as": "two to four reddish brown-blotched cream eggs",
+        "on": [
+         "wp:Breeding/p1/s4"
+        ]
+       }
+      }
+     ]
+    },
+    {
+     "line": {
+      "id": "eggs1",
+      "say": "The eggs are cream, blotched with reddish brown.",
+      "on": [
+       "wp:Breeding/p1/s4"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nest1",
+      "say": "The nest is a deep open cup with a lining of grass. It is built on the ground, among tall grasses.",
+      "on": [
+       "wp:Breeding/p1/s3"
+      ]
+     },
+     "more": {
+      "id": "nest1b",
+      "say": "Often several nests stand near one another.",
+      "on": [
+       "wp:Breeding/p1/s3"
+      ]
+     }
+    },
+    {
+     "card": {
+      "id": "card-nest",
+      "card": "nest"
+     },
+     "label": "On the game card, the nest is:"
+    }
+   ]
+  },
+  {
+   "part": "behaviour",
+   "tiles": [
+    {
+     "line": {
+      "id": "beh1",
+      "say": "In his display flight the male climbs into the air, as high as 10 m. Then he floats down like a parachute, wings folded, and sings a wheezing song as he comes.",
+      "on": [
+       "wp:Breeding/p1/s1"
+      ]
+     }
+    },
+    {
+     "wp": {
+      "id": "song",
+      "wpq": "wp:Breeding/p1/s1",
+      "from": "ti-ti-pee-pee-KWAAAAAA"
+     },
+     "lead_in": "The male’s song in display, in Wikipedia’s words"
+    },
+    {
+     "line": {
+      "id": "beh2",
+      "say": "Its call is short: “tsip”.",
+      "on": [
+       "wp:Breeding/p1/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "beh3",
+      "say": "It is a sociable bird (gregarious).",
+      "on": [
+       "wp:Food_and_feeding/p1/s1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "range",
+   "map_wikipedia": [
+    {
+     "area": "PER",
+     "kind": "lives",
+     "rule": "end",
+     "word": {
+      "id": "mapw1",
+      "wpw": "wp:Distribution_and_habitat/p1/s1",
+      "from": "Peru"
+     }
+    },
+    {
+     "area": "BRA",
+     "kind": "lives",
+     "rule": "end",
+     "word": {
+      "id": "mapw2",
+      "wpw": "wp:Distribution_and_habitat/p1/s1",
+      "from": "Brazil"
+     }
+    }
+   ],
+   "which": {
+    "id": "which",
+    "say": "Peru and Brazil are filled whole, though the sentence names only the north-east of Peru and the middle of Brazil, as the southern ends of the range.",
+    "on": [
+     "wp:Distribution_and_habitat/p1/s1"
+    ]
+   },
+   "map_note": {
+    "text": "Filled only for one sentence of Wikipedia’s, which gives the range by its four ends. Only the two southern ends are drawn: Peru and Brazil, each filled whole, though the sentence means the north-east of Peru and the middle of Brazil. The two northern ends in the first line below, the south-west of Costa Rica and the island of Trinidad, are left plain, though the bird lives there too; so is all the land between the ends, which the sentence does not name. Nicaragua and Tobago, in the lines below, are not filled either: one is named for a first sighting, the other for sightings whose meaning is uncertain.",
+    "of": [
+     "mapw1",
+     "mapw2",
+     "rng1",
+     "rng2",
+     "rng3"
+    ]
+   },
+   "tiles": [
+    {
+     "line": {
+      "id": "rng1",
+      "say": "It is a resident bird, at home from the south-west of Costa Rica and from Trinidad southward to Peru’s north-east and the middle of Brazil.",
+      "on": [
+       "wp:Distribution_and_habitat/p1/s1"
+      ]
+     },
+     "more": {
+      "id": "rng1b",
+      "say": "Costa Rica is new ground for it: the bird settled there only recently.",
+      "on": [
+       "wp:Distribution_and_habitat/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "rng2",
+      "say": "In 2008 it was seen in Nicaragua, which was a first for that country.",
+      "on": [
+       "wp:Distribution_and_habitat/p1/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "rng3",
+      "say": "It has been seen on Tobago too. Nobody is sure whether a small number breed there, or whether the birds strayed over from South America or Trinidad.",
+      "on": [
+       "wp:Distribution_and_habitat/p2/s3"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "conservation",
+   "tiles": [
+    {
+     "status": {
+      "id": "status",
+      "wd": "P141"
+     }
+    },
+    {
+     "line": {
+      "id": "con1",
+      "say": "Clearing forest and ranching have made more open land, and this bird has gained from it.",
+      "on": [
+       "wp:Distribution_and_habitat/p2/s2"
+      ]
+     },
+     "more": {
+      "id": "con1b",
+      "say": "Its range is growing.",
+      "on": [
+       "wp:Distribution_and_habitat/p2/s2"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "fun",
+   "facts": [
+    {
+     "head": {
+      "id": "ff1",
+      "say": "George Edwards, a naturalist from England, drew and described this bird under the name “Greater Bull-Finch”. His account came out in 1747.",
+      "on": [
+       "wp:Taxonomy/p1/s3"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff2",
+      "say": "Edwards and Linnaeus both wrote about specimens without knowing where they had come from. In 1902 two German ornithologists named Suriname as the “type locality”.",
+      "on": [
+       "wp:Taxonomy/p1/s4"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff3",
+      "say": "One of Linnaeus’s sources was a catalogue he himself had made of the curiosities that Adolf Frederick, king of Sweden, kept in his cabinet.",
+      "on": [
+       "wp:Taxonomy/p1/s3"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "names",
+   "tiles": [
+    {
+     "line": {
+      "id": "nam1",
+      "say": "Its older name was red-breasted blackbird, yet it is no close relative of the group of red-winged blackbirds.",
+      "on": [
+       "wp:lead/p1/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam2",
+      "say": "Carl Linnaeus, a naturalist from Sweden, described it formally in 1758. He did so in his Systema Naturae, in its tenth edition.",
+      "on": [
+       "wp:Taxonomy/p1/s1"
+      ]
+     },
+     "more": {
+      "id": "nam2b",
+      "say": "His name for it was Emberiza militaris, for he counted it among the buntings of the genus Emberiza.",
+      "on": [
+       "wp:Taxonomy/p1/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam3",
+      "say": "It belongs to the Icteridae, a family of birds of the New World. Within the species, no subspecies are recognised.",
+      "on": [
+       "wp:lead/p1/s1",
+       "wp:Taxonomy/p1/s5"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam4",
+      "say": "The white-browed meadowlark, a very close relative that breeds further south, was once counted as a subspecies of this bird.",
+      "on": [
+       "wp:Description/p2/s1"
+      ]
+     }
+    }
+   ]
+  }
+ ],
+ "candidates": [
+  {
+   "say": "Weight at birth, on Wikidata: 6.25 g.",
+   "on": [
+    "wd:P2067:1"
+   ],
+   "why": "the item marks this mass “birth weight” and does not say whether an egg or a chick just hatched was weighed; the two weights of grown birds are shown"
+  },
+  {
+   "say": "Wikidata’s “litter size”: 2.8.",
+   "on": [
+    "wd:P7725"
+   ],
+   "why": "no whole number, so by its look a mean; a page may not show it as a count. The clutch is the article’s"
+  },
+  {
+   "say": "In display the male rises up to 10 m.",
+   "on": [
+    "wp:Breeding/p1/s1"
+   ],
+   "why": "as a figure it would cost four more of Wikipedia’s words, and the page may show 25 in all; the height is said in the line on the display, and the words go to the song"
+  },
+  {
+   "say": "It is a small icterid.",
+   "on": [
+    "wp:Description/p1/s1"
+   ],
+   "why": "the length and the weight say how small; the family is named under Its names"
+  },
+  {
+   "say": "Linnaeus’s account is the bird’s first formal description; he had no specimen of known origin.",
+   "on": [
+    "wp:Taxonomy/p1/s1",
+    "wp:Taxonomy/p1/s4"
+   ],
+   "why": "said in two places already (a fun fact and Its names)"
+  },
+  {
+   "say": "The card prints a wingspan of 29 cm, grassland as habitat, and invertebrates and seeds as food.",
+   "on": [
+    "card:wingspan_cm"
+   ],
+   "why": "a page shows only the card’s nest"
+  }
+ ],
+ "not_found": [
+  {
+   "id": "nf-span",
+   "what": "wingspan",
+   "none": "a wingspan.",
+   "looked": "Wikipedia, “Red-breasted meadowlark”, the revision of 23 November 2026: no sentence gives one, and neither does a list, a table, a caption or the box. Wikidata, item Q283013, as it stood on 14 November 2026: no wingspan."
+  }
+ ],
+ "doubts": [
+  "The weight: the article gives 40–48 g for the bird; Wikidata gives 54.3 g for a grown male and 46 g for a grown female, from a paper on the body sizes of birds. The male’s figure lies above the article’s span. Both sources are shown on one ruler, each row named for its source, and the note under it says how they differ. The article says males are the larger sex, which fits Wikidata’s two figures.",
+  "Wikidata’s third mass, 6.25 g, is marked “birth weight”. For a bird that may mean an egg or a chick just hatched; the item does not say which. Not shown. Wikidata’s “litter size” of 2.8 is no whole number and is not shown; the clutch is the article’s.",
+  "The Wikidata statements other than the status (the two weights) are read in item Q283013, as the batch’s rule allows until the owner rules otherwise; the status is read in item Q28919173. The page’s fixed words say the rest.",
+  "The clutch: the article calls two to four the normal clutch. “Normal” is no hedge the generator knows. In round 3141 the hedge stood in a small line under the figure, and a second reader doubted the figure, which had lost it; the hedge now stands in the name over the figure (“Eggs in a clutch, normally”), as the checker allows.",
+  "The eggs’ colour: the article’s words can be read as cream eggs with reddish-brown blotches, or as reddish eggs with brown blotches on cream. The page takes the first reading.",
+  "The sentence on the white-browed meadowlark is loosely built: read strictly, its second half could be said of this bird. The page reads it as it is meant: the white-browed was once counted as a subspecies of the red-breasted.",
+  "“Epaulets” and “supercilium” are kept as the article’s words, each with a plain gloss (the wings’ epaulets; an eyebrow stripe).",
+  "“Resident”: the range sentence calls the bird resident. The map’s kind is “lives”, not “all year”, so that the legend says no more than a plain reading of the word carries; the first line of Range keeps the word “resident”.",
+  "The map rests on one sentence, which gives the range by four ends: two in the north (the south-west of Costa Rica, and Trinidad) and two in the south (the north-east of Peru, the middle of Brazil). By the rule an end is filled only where it joins the other fills. Peru and Brazil lie side by side and are filled, each by the clause “end”. Costa Rica would stand apart (Panama and Colombia lie between and no sentence names them): left plain. Trinidad is an island that the sentence names whole, as an end: it too would stand apart from Peru and Brazil (Venezuela and Guyana lie between, unnamed), so it is left plain. A reading that takes an island named whole as a place of its own would fill Trinidad (main part); the writer kept to the rule of ends. The line under the map says what is drawn and what is left plain. A form of it that gave “named as ends” as the reason was doubted in round 3144, since that holds for the two filled ends as well; the line now states what the map shows and leaves the rule to these notes.",
+  "Peru and Brazil are each named only for a part that the map’s set lacks (the set has Brazil’s states, but the sentence names none). Neither part is small beside its land, so each land is filled whole, and the lines under the map say which part the sentence means. The clause given is “end”, since that is the clause that decides whether the land is filled at all; “part” would be true as well.",
+  "Not places of the range, and not filled: Nicaragua (a first sighting, in 2008), Tobago (sightings that may be wanderers), Suriname (named in 1902 as the type locality: where the first specimens are held to come from, not a statement of where the bird lives).",
+  "A map that shows only the southern ends says less than the page’s first Range line; by the ruling that is no fault, and the line under the map says what is missing. No ruling of 7 Dec 2026 on words of old books applies: the bird has no book.",
+  "Wikipedia’s own words: the page may show 25 (5% of the article). It shows the length, the weight, the clutch as the sentence writes it (eight words, since the unit word stands at the sentence’s end), two food words, two names in the legend and the song. The display’s height is said in a line and not shown as a figure, to stay under the limit.",
+  "The food pictures: a beetle stands for “insects” and a head of grain for “seeds”, both pairs read before. Rice has no picture and is said in a line.",
+  "Looked for and not found: a wingspan (neither the article nor the item has one; the card prints one, and a page shows only the card’s nest). No sentence of the article speaks of a Red List status, so nothing stands beside Wikidata’s status."
+ ],
+ "status_read": []
+}

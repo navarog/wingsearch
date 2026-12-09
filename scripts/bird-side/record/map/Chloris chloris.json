@@ -1,0 +1,92 @@
+{
+ "bird": "Chloris chloris",
+ "fills": [
+  {
+   "area": "con-europe",
+   "kind": "lives",
+   "words": "throughout Europe",
+   "fact": "map1",
+   "why": "the book has the bird “more or less sedentary in suitable localities throughout Europe” south of 65° N. lat. in Norway and of 60° in the Ural Mountains, and on the Færoes “only a rare wanderer”; by a ruling of the map’s owner (7 Dec 2026) Europe is filled whole for a book’s “throughout Europe”, the Faroe Islands with it",
+   "why_fact": "map1w"
+  },
+  {
+   "area": "GBR",
+   "kind": "all-year",
+   "words": "resident species in the cultivated and wooded districts of Great Britain and Ireland",
+   "fact": "map2"
+  },
+  {
+   "area": "IRL",
+   "kind": "all-year",
+   "words": "resident species in the cultivated and wooded districts of Great Britain and Ireland",
+   "fact": "map2"
+  },
+  {
+   "area": "sub-northern-africa",
+   "kind": "lives",
+   "words": "Northern Africa",
+   "fact": "map3"
+  },
+  {
+   "area": "TUR",
+   "kind": "lives",
+   "words": "Asia Minor",
+   "fact": "map4"
+  },
+  {
+   "area": "AUS",
+   "kind": "lives",
+   "words": "Australia, New Zealand, Uruguay",
+   "fact": "mapw1",
+   "source": "wikipedia"
+  },
+  {
+   "area": "NZL",
+   "kind": "lives",
+   "words": "Australia, New Zealand, Uruguay",
+   "fact": "mapw1",
+   "source": "wikipedia"
+  },
+  {
+   "area": "URY",
+   "kind": "lives",
+   "words": "Australia, New Zealand, Uruguay",
+   "fact": "mapw1",
+   "source": "wikipedia"
+  },
+  {
+   "area": "ARG",
+   "kind": "lives",
+   "words": "Argentina",
+   "fact": "mapw2",
+   "source": "wikipedia"
+  }
+ ],
+ "not_drawn": [
+  {
+   "words": "even in some of the Orkneys it now breeds freely, although to the Shetlands, as well as to the Outer Hebrides, it is still a mere visitor, chiefly in autumn",
+   "why": "no area of the map’s set has the name of the Orkneys, the Shetlands or the Outer Hebrides; in the last two the book has the bird only as a visitor",
+   "fact": "nd1"
+  },
+  {
+   "words": "To the Færoes the Greenfinch is only a rare wanderer; but south of 65° N. lat. in Norway and 60° in the Ural Mountains",
+   "why": "the Færoes have the bird only as a rare wanderer, so no fill is made for these words, though the fill of Europe colours the islands; the rest are limits told by lines of latitude, and the map draws no such line",
+   "fact": "nd2"
+  },
+  {
+   "words": "Palestine",
+   "why": "left undrawn by a ruling of the map’s owner (7 Dec 2026): a book’s “Palestine” is not drawn",
+   "fact": "nd3"
+  },
+  {
+   "words": "as far as the north-west of Persia and Turkestan; but in Eastern Siberia, China and Japan, the representative species is L. sinicus",
+   "why": "a limit (“as far as”): the book says how far east the bird is found; the lands named after it are given to another species, not to this bird",
+   "fact": "nd4"
+  },
+  {
+   "words": "As a straggler the Greenfinch has occurred in Madeira, and as an introduced species in the United States",
+   "why": "Madeira has the bird only as a straggler; the United States is left undrawn by a ruling of the map’s owner (7 Dec 2026): a far land that an old book names is not filled for the book’s words alone",
+   "fact": "nd5"
+  }
+ ]
+}

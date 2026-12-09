@@ -1,0 +1,14 @@
+{
+ "bird": "Leptasthenura xenothorax",
+ "readings": [
+  {
+   "icon": "delapouite/flying-beetle",
+   "word": "arthropods",
+   "where": "a picture under a food word",
+   "seen_before_the_word": "a beetle seen from above in the Egyptian scarab style: rounded body split down the middle, wings spread to both sides, angled legs, and a round ball held above the head (could also be: a bug or other winged insect in general; less likely a fly or a bee (the ball above the head could be taken for a head or a sun disc))",
+   "verdict": "fits",
+   "note": "The picture shows a beetle seen from above (scarab style, wings spread), and a beetle is a plain example of the group arthropods.",
+   "round": "13b-1"
+  }
+ ]
+}

@@ -1,0 +1,43 @@
+{
+ "bird": "Ploceus philippinus",
+ "fills": [
+  {
+   "area": "LKA",
+   "kind": "lives",
+   "words": "In the south-west and south of Ceylon the Common Weaver-bird breeds",
+   "fact": "map1",
+   "why": "“The Baya is common throughout all the low country”",
+   "why_fact": "map1w"
+  },
+  {
+   "area": "IND",
+   "kind": "lives",
+   "words": "found throughout peninsular and continental India",
+   "fact": "map2"
+  },
+  {
+   "area": "MMR",
+   "kind": "lives",
+   "words": "Burma",
+   "fact": "mapw1",
+   "source": "wikipedia"
+  }
+ ],
+ "not_drawn": [
+  {
+   "words": "would appear, from Mr. Hume’s first writings on the subject, to extend to Burmah and Tenasserim",
+   "why": "the book says only that it would appear to reach there, by one writer’s first reports, and adds that the same writer later took the bird of those regions for another kind",
+   "fact": "nd1"
+  },
+  {
+   "words": "not found in the Philippine archipelago",
+   "why": "the book says the bird is missing there",
+   "fact": "nd2"
+  },
+  {
+   "words": "Nepal, Sikhim, and Eastern Bengal",
+   "why": "the book names them as the home of a bird that one writer took for another kind, P. baya, not as places of this bird",
+   "fact": "nd3"
+  }
+ ]
+}

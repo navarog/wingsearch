@@ -1,0 +1,47 @@
+{
+ "schema": "bird-side/1",
+ "scientific": "Pterodroma magentae",
+ "common": "Magenta Petrel",
+ "card": {
+  "id": 528,
+  "common": "Magenta Petrel",
+  "set": "promoNZ",
+  "points": 6.0,
+  "wingspan_cm": 102,
+  "egg_limit": 1.0,
+  "nest": "wild",
+  "habitats": [
+   "wetland"
+  ],
+  "food": {
+   "fish": 2
+  },
+  "food_or": false,
+  "food_alt": false,
+  "continents": [
+   "Oceania"
+  ],
+  "fact_line": "These perilously endangered seabirds build nests deep in underground burrows.",
+  "power": "Give 1 bonus card to another player. If you do, draw 2 new bonus cards and lay 1 [egg] on this bird.",
+  "color": "white",
+  "predator": false,
+  "from": "the site’s repository (github.com/navarog/wingsearch), src/assets/data/master.json at commit a9ccdc7 of its master branch (4 Dec 2026, 18:32 UTC)"
+ },
+ "names": [],
+ "headings": [],
+ "items": [],
+ "book": "none",
+ "look": {
+  "file": "look/Pterodroma magentae.json",
+  "result": "a heading carries the bird’s genus: read the species under it",
+  "volumes_searched": 34,
+  "volumes_not_searched": 0,
+  "headings_found": 0,
+  "lines_to_read": 4,
+  "read_by_a_person": "Read on the text layer, 7 Dec 2026, the leaves the look names. No heading is this bird’s. Under “Genus PTERODROMA” in Gould’s Handbook to the Birds of Australia, vol. 2 (1865), leaf 461 and the leaves after it, stand the accounts of two other petrels, the Great-winged Petrel (Pterodroma macroptera) and the Atlantic Petrel; no species under the genus is this one. No held book has an account of this bird: it is written without a book."
+ },
+ "page": {},
+ "left_out": [],
+ "dropped": [],
+ "uses": []
+}

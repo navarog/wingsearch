@@ -1,0 +1,990 @@
+{
+ "about": "A second reader’s verdict on every line, note, title and name of a page in sections. Each reading is held to the very words read: “key_sha256” is the SHA-256 of the line, then “ ⟵ ”, then the words it rests on joined by “ ¦ ” (sections.reading_key); the generator makes those words anew from the pinned sources and looks the hash up. “rests_on” names where those words stand. The grounds themselves are not kept (they may be sentences of Wikipedia’s); a reader’s note is kept with any row of five words or more of such a sentence cut short. Written by tools/sections_readings.py.",
+ "readings": [
+  {
+   "bird": "Gallirallus australis",
+   "fact": "lead1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The weka is a bird that cannot fly: a sturdy brown rail about as big as a chicken.",
+   "key_sha256": "039f2267875ec1779c18aab7eb02931bfddb86fd1066fd4a02d305aa632aec2f",
+   "note": "The grounds say it is 'a flightless […]' and that weka 'are sturdy […]'; the line keeps 'about'.",
+   "rests_on": [
+    "wp:lead/p1/s1",
+    "wp:lead/p2/s1"
+   ]
+  },
+  {
+   "bird": "Gallirallus australis",
+   "fact": "lead2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Where weka are fairly common, a furtive curiosity sends them round houses and camps, searching for scraps of food or for anything strange that they can carry away.",
+   "key_sha256": "829e021c160e906dece14a699492446ec083383a17f743693ebd36881c93baca",
+   "note": "This follows 'Where the weka […]'. 'Fairly common', 'strange' and 'can carry away' are plainer words for the same things.",
+   "rests_on": [
+    "wp:Habitat_and_diet/p2/s3"
+   ]
+  },
+  {
+   "bird": "Gallirallus australis",
+   "fact": "lead2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Shiny things above all: weka are known to have taken them.",
+   "key_sha256": "a569a067fff41d589347b5e3fe676c8c8921e4619009208438ea8b3f58804553",
+   "note": "The ground is 'They have been […]'. 'Above all' renders 'in particular', and 'known to have taken' keeps the hedge.",
+   "rests_on": [
+    "wp:Habitat_and_diet/p2/s4"
+   ]
+  },
+  {
+   "bird": "Gallirallus australis",
+   "fact": "lead3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "To some iwi (tribes) of the Māori the weka matters; they admire how curious, bold and feisty it is. Those very traits made weka fairly easy to catch.",
+   "key_sha256": "f9bb2ea3b45d075ac8c2815b6e812b2d6e0d421b36969819eba7630a6f615f3a",
+   "note": "The ground is 'significant to some […]'. The line keeps 'some' and 'relatively' (as 'fairly').",
+   "rests_on": [
+    "wp:Human_interaction/p1/s1"
+   ]
+  },
+  {
+   "bird": "Gallirallus australis",
+   "fact": "len-m",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "How long, a male: 50–60 cm",
+   "key_sha256": "6eb7cca452307dd9ddb8f1aae75403824c8778749273362a8e66b155a6564827",
+   "note": "The ground is 'The male ... at 50–60 […]'. The number, unit, span and sex all match.",
+   "rests_on": [
+    "wp:Description/p1/s3"
+   ]
+  },
+  {
+   "bird": "Gallirallus australis",
+   "fact": "len-f",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "How long, a female: 46–50 cm",
+   "key_sha256": "6ea9e8ccb02a56dd7c333f443bebba12d3b1d83c6bc4215dbc8b2ccbfdb35cd6",
+   "note": "The ground is 'Females measure 46 […]'. This matches.",
+   "rests_on": [
+    "wp:Description/p1/s4"
+   ]
+  },
+  {
+   "bird": "Gallirallus australis",
+   "fact": "span",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wings spread: 50–60 cm",
+   "key_sha256": "e426c62f136ebfdc6994403536da7799b53a43e03fa0da0994d0d2f2324e6219",
+   "note": "The ground is 'The reduced wingspan […]'. The figure is the wingspan, and leaving out 'reduced' is an omission, not a fault.",
+   "rests_on": [
+    "wp:Description/p1/s5"
+   ]
+  },
+  {
+   "bird": "Gallirallus australis",
+   "fact": "bill",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "The beak’s length: about 5 cm",
+   "key_sha256": "20a9117b5a80cf1713af4d78cc6ced846b97b9b94288dbfd1700f4db5e8ef165",
+   "note": "The ground is 'beak is about […]'. The line keeps the hedge 'about'.",
+   "rests_on": [
+    "wp:Description/p2/s1"
+   ]
+  },
+  {
+   "bird": "Gallirallus australis",
+   "fact": "wt-m",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "A male’s weight: 532–1,605 g",
+   "key_sha256": "e62ef043b78b5b69150ac8a5f4da6de077dee3fd7e7a939d531da86f13b5bfec",
+   "note": "The ground is 'The male ... 532–1,605 g ... in weight'. This matches.",
+   "rests_on": [
+    "wp:Description/p1/s3"
+   ]
+  },
+  {
+   "bird": "Gallirallus australis",
+   "fact": "wt-f",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "A female’s weight: 350–1,035 g",
+   "key_sha256": "c3edba5feecb132dde8733192aa4df135efca01f58735efd849da7e5eb36e80a",
+   "note": "The ground is 'Females ... weigh 350–1,035 g'. This matches.",
+   "rests_on": [
+    "wp:Description/p1/s4"
+   ]
+  },
+  {
+   "bird": "Gallirallus australis",
+   "fact": "look1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The weka is mostly a rich brown, mottled with grey and black. How pale or dark the brown is depends on the subspecies.",
+   "key_sha256": "ca37dd1006be009b9b94ab412cc0563024508be94e2ae5814310069d1c56ab33",
+   "note": "The line matches \"predominantly rich brown […]\"; \"mostly\" keeps \"predominantly\".",
+   "rests_on": [
+    "wp:Description/p1/s2"
+   ]
+  },
+  {
+   "bird": "Gallirallus australis",
+   "fact": "look2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1873 book says of the South Island’s bird that the female is smaller than the male, with darker plumage and duller-coloured legs.",
+   "key_sha256": "abbddbdb1177757696b754850744bff95914e691b652ef3c15b22614f878c90a",
+   "note": "The ground is Buller's 1873 book on the \"South-Island Woodhen\": \"Female. Smaller than the male, with darker plumage and duller-coloured legs.\"",
+   "rests_on": [
+    "size2"
+   ]
+  },
+  {
+   "bird": "Gallirallus australis",
+   "fact": "hab1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Weka live in such places as rocky shores, sand dunes, forests and sub-alpine grassland, and in partly built-up places that people have changed.",
+   "key_sha256": "8ba458b1828859ab6a398b66d1e3393383767874bd19c44fee56a682df403035",
+   "note": "The ground lists \"forests, sub-alpine […]\"; \"such as\" is kept.",
+   "rests_on": [
+    "wp:Habitat_and_diet/p1/s1"
+   ]
+  },
+  {
+   "bird": "Gallirallus australis",
+   "fact": "hab2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1873 book tells of a “cream-coloured” variety of the South Island’s bird, which a Dr. Hector met with on all the high mountains of the Otago Province.",
+   "key_sha256": "40a2e08f2c90aa6a540599e79815cb04c6d0f1744c86bf429a753e2c959c41cf",
+   "note": "Buller 1873, of the South-Island Woodhen: \"Dr. Hector informs me that on all the high mountains of the Otago Province he met with a 'cream-coloured' variety\".",
+   "rests_on": [
+    "habitat2"
+   ]
+  },
+  {
+   "bird": "Gallirallus australis",
+   "fact": "share-plant",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Plant foods: 70%",
+   "key_sha256": "76a28ff2e1e30c7df9219c0b657c3d5f72e15dbb9397364b95ffdf256131c90e",
+   "note": "The ground says \"a diet comprising ... 70% plant foods\".",
+   "rests_on": [
+    "wp:Habitat_and_diet/p1/s2"
+   ]
+  },
+  {
+   "bird": "Gallirallus australis",
+   "fact": "share-animal",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Animal foods: 30%",
+   "key_sha256": "547872b5aaef93c891acf2a3c6b0ae790eba4311a7a148fc2ec68d81402e2e0a",
+   "note": "The ground says \"a diet comprising […]\".",
+   "rests_on": [
+    "wp:Habitat_and_diet/p1/s2"
+   ]
+  },
+  {
+   "bird": "Gallirallus australis",
+   "fact": "food1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Among its animal foods are earthworms, spiders, slugs and snails, but also frogs, mice, rats and small birds.",
+   "key_sha256": "9e86735fa54509c016aad69d87d3df567682a96d1e5b8a2cd1a1bb45ed52e2ec",
+   "note": "Earthworms, spiders, slugs, snails, frogs, mice, rats and small birds all stand in the ground's list beginning \"Animal foods include\".",
+   "rests_on": [
+    "wp:Habitat_and_diet/p1/s3"
+   ]
+  },
+  {
+   "bird": "Gallirallus australis",
+   "fact": "food1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Weka of Stewart Island have been seen preying on the eggs and chicks of sooty shearwaters.",
+   "key_sha256": "e2fc9b57df8ac777c871832fa03c5dfd55961184568d86972c23ca7250d23912",
+   "note": "The ground says \"Stewart Island weka […]\"; the line rightly speaks of the Stewart Island birds only.",
+   "rests_on": [
+    "wp:Habitat_and_diet/p1/s4"
+   ]
+  },
+  {
+   "bird": "Gallirallus australis",
+   "fact": "food2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In the bush weka matter as spreaders of seeds: they carry seeds that are too big for the smaller birds that eat berries.",
+   "key_sha256": "5b649ceb394552c9274f9c728e7ef60c5914d5a4c8182f7590f40c961032e81b",
+   "note": "The ground says \"important in the […]\".",
+   "rests_on": [
+    "wp:Habitat_and_diet/p2/s2"
+   ]
+  },
+  {
+   "bird": "Gallirallus australis",
+   "fact": "clutch",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Eggs in a clutch: about 4 eggs",
+   "key_sha256": "e6e64ff00e7c14952111ae9ccb3389c19b47b97f4968b065c696d5395f621f01",
+   "note": "The ground says \"a bowl to […]\"; the figure keeps the hedge \"about\".",
+   "rests_on": [
+    "wp:Breeding_and_Nesting/p1/s2"
+   ]
+  },
+  {
+   "bird": "Gallirallus australis",
+   "fact": "broods",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Broods in a year, with plenty of food: up to 4 broods",
+   "key_sha256": "1a97c0a3fb69f9e9e6ae7bfb1bd247e0bafad60636402533555f97db617efa6b",
+   "note": "The source says \"when food is […]\". The condition, the 'up to' and the yearly span are all kept.",
+   "rests_on": [
+    "wp:Breeding_and_Nesting/p1/s1"
+   ]
+  },
+  {
+   "bird": "Gallirallus australis",
+   "fact": "nest1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The nest lies on the ground, hidden under thick plants. It is a bowl shaped out of grass or something like it.",
+   "key_sha256": "1abb85e88d80548e94b911c985f6fa32ef538273717b50eb21f51b4968da6548",
+   "note": "The source says \"made on the […]\". The line restates this and leaves out the egg count, which is allowed.",
+   "rests_on": [
+    "wp:Breeding_and_Nesting/p1/s2"
+   ]
+  },
+  {
+   "bird": "Gallirallus australis",
+   "fact": "eggs1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The eggs are creamy or pinkish with brown and mauve blotches; a female lays three on average.",
+   "key_sha256": "1ede070a546153e556f38ef1bb069b2eaffc14a26d3905f506ac7fe6abe04d2d",
+   "note": "The source says \"On average, female […]\". The 'on average' hedge is kept.",
+   "rests_on": [
+    "wp:Breeding_and_Nesting/p1/s4"
+   ]
+  },
+  {
+   "bird": "Gallirallus australis",
+   "fact": "nest2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Male and female both sit on the eggs. After a month the chicks hatch, and both parents feed them until they are fully grown, at six to ten weeks.",
+   "key_sha256": "2238917dec30f7604f2c76f8fec51514163e82848e7dfcaab41fc25d686821f4",
+   "note": "The sources say \"Both sexes incubate\" and \"hatch after a […]\". The line matches both.",
+   "rests_on": [
+    "wp:Breeding_and_Nesting/p1/s5",
+    "wp:Breeding_and_Nesting/p1/s6"
+   ]
+  },
+  {
+   "bird": "Gallirallus australis",
+   "fact": "beh1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It flicks its pointed tail almost without a pause. In the rail family that is a typical sign of unease.",
+   "key_sha256": "d0e1ce51988db9b49b28c31b3ca9c0d199c6774a8b002cf2253206ce2a442c7f",
+   "note": "\"near-constantly being […]\" is fairly rendered as \"almost without a pause\" and \"typical sign of unease\".",
+   "rests_on": [
+    "wp:Description/p2/s2"
+   ]
+  },
+  {
+   "bird": "Gallirallus australis",
+   "fact": "beh2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The beak is fairly large, stout and tapered, and reddish-brown. The weka uses it as a weapon.",
+   "key_sha256": "422130b91922492145badcf02a10783ccc321e09c1ac9da0bcf29d828027bf01",
+   "note": "The source says \"relatively large, reddish […]\". The line leaves out the 5 cm figure, which is allowed.",
+   "rests_on": [
+    "wp:Description/p2/s1"
+   ]
+  },
+  {
+   "bird": "Gallirallus australis",
+   "fact": "which",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The South Island is filled whole: an 1873 book says that its “South-Island Woodhen” is spread all over that island. The book treats the woodhen of the North Island as another bird, so nothing on the North Island is filled for the book. The high mountains of Otago and the Black Peak, where it tells of a pale variety, have no fill of their own.",
+   "key_sha256": "51a57703d5feec5a1a11f5eb555553a17da9e2ed0679bbff21f046bd0455bf45",
+   "note": "The book's \"spread all over the South Island\" carries the fill of the South Island. \"the present species\" set against \"the North-Island Woodhen\" shows the book treats them as two birds, and the map lists the Otago high mountains and the Black Peak (the cream-coloured or light variety) as named but not drawn. The 1873 date matches the grounds, and Northland is filled from Wikipedia, not from the book.",
+   "rests_on": [
+    "habitat4",
+    "H:s",
+    "habitat2",
+    "size3"
+   ]
+  },
+  {
+   "bird": "Gallirallus australis",
+   "fact": "rng1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "New Zealand is the only land where the weka lives. Four subspecies are recognised, but genetic evidence backs only two: a northern and a southern.",
+   "key_sha256": "ef12302aee5d933c608abf2d51fb78e3be07d30b55b84eedfe707a3b70c1f286",
+   "note": "The sources say \"endemic to New Zealand\" and \"Four subspecies are […]\".",
+   "rests_on": [
+    "wp:lead/p1/s2",
+    "wp:lead/p1/s4"
+   ]
+  },
+  {
+   "bird": "Gallirallus australis",
+   "fact": "rng2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1873 book says the woodhen of the South Island is spread all over that island, and extremely plentiful in certain localities.",
+   "key_sha256": "af1c6d376aacde8529770ef0f66ced320cb62f9fba1bd2f7c48fbb86a2c29157",
+   "note": "The book (Buller, 1873) says \"spread all over the South Island, being extremely plentiful in certain localities\". The line gives the right source and year.",
+   "rests_on": [
+    "habitat4"
+   ]
+  },
+  {
+   "bird": "Gallirallus australis",
+   "fact": "rng2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "From Nelson to Fiordland, in the north and west of the South Island: that is mainly where the western weka lives.",
+   "key_sha256": "e27d0c5a5e1d52b710a74c635d5d7262a05dd586ee163fb49ad7035f84085746",
+   "note": "The source says \"found mainly in […]\". The hedge 'mainly' is kept.",
+   "rests_on": [
+    "wp:Taxonomy_and_distribution/p4/s1"
+   ]
+  },
+  {
+   "bird": "Gallirallus australis",
+   "fact": "rng3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The North Island weka has original populations in Poverty Bay and Northland; birds of that stock have been set free elsewhere.",
+   "key_sha256": "9c30f662b96d133133a2343f03894b1a66829e194ae16f8edcf76bcfb2d2e14b",
+   "note": "The grounds say 'represented by original […]'. The line says the same.",
+   "rests_on": [
+    "wp:Taxonomy_and_distribution/p3/s3"
+   ]
+  },
+  {
+   "bird": "Gallirallus australis",
+   "fact": "rng3b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The buff weka once lived in the South Island’s eastern districts. Now it is found only on Pitt Island and Chatham Island, where people brought it early in the 1900s.",
+   "key_sha256": "931b1af0280c51696512b7fc580409c1edc88f44c1badc8fbb0d9268d08cb4db",
+   "note": "The grounds say 'formerly inhabited the […]'. 'Found only' matches 'confined', and 'people brought it' is a plain rendering of 'introduced'.",
+   "rests_on": [
+    "wp:Taxonomy_and_distribution/p2/s1"
+   ]
+  },
+  {
+   "bird": "Gallirallus australis",
+   "fact": "con1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Weka face eight main threats, by the count of the Department of Conservation.",
+   "key_sha256": "3c654b250eda261b66a0bebc527c030f1f41b96bfcc0790f7dde8fa418a8638a",
+   "note": "The grounds say 'The Department of […].'",
+   "rests_on": [
+    "wp:Threats/p1/s1"
+   ]
+  },
+  {
+   "bird": "Gallirallus australis",
+   "fact": "con1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Ferrets, cats and dogs prey on grown weka. Stoats and ferrets threaten the chicks, rats and stoats the eggs.",
+   "key_sha256": "24a15ff921173394d78515571a6e0ceb3ae4863361f61a9342d8b44e83273310",
+   "note": "The grounds say 'ferrets, cats, and […]'. The line keeps every pairing.",
+   "rests_on": [
+    "wp:Threats/p1/s2"
+   ]
+  },
+  {
+   "bird": "Gallirallus australis",
+   "fact": "con2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Forests and wetlands have been changed and spoiled. Motor vehicles kill a significant number of weka in some regions, and the poison baits and traps of pest control sometimes kill weka too.",
+   "key_sha256": "33cd70d72a56353ac91147d11148ae56ecf5d1952eab464548276219086117f6",
+   "note": "The grounds say 'modification and degradation […]' and 'Pest control operations […] … poison baits, and traps'. The line keeps the hedges 'some regions' and 'sometimes'.",
+   "rests_on": [
+    "wp:Threats/p1/s4",
+    "wp:Threats/p1/s7",
+    "wp:Threats/p1/s8"
+   ]
+  },
+  {
+   "bird": "Gallirallus australis",
+   "fact": "con3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Weka populations can hold on where people have greatly changed the land, yet weka are gone from huge parts of the range they once had.",
+   "key_sha256": "ad183bfc8262d0ba398bc5335214d629d55f9ae8bcbe7e42e7ce5271f12c0f9c",
+   "note": "The grounds say 'can persist in […]'. The line's 'where people have greatly changed the land' is a plain rendering of 'highly modified habitats'.",
+   "rests_on": [
+    "wp:Conservation_status/p2/s5"
+   ]
+  },
+  {
+   "bird": "Gallirallus australis",
+   "fact": "young",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Young in one year: up to 14 young",
+   "key_sha256": "d4ce0e097bdc72eb355227878c3df4ef0d714b7a03a5be993c7dc0bbfa4d060f",
+   "note": "The grounds say 'up to 14 […]'. The line keeps the number and the hedge 'up to'. The source sets this at sites with year-round breeding, which the fig line need not repeat.",
+   "rests_on": [
+    "wp:Conservation_status/p2/s4"
+   ]
+  },
+  {
+   "bird": "Gallirallus australis",
+   "fact": "ff1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1873 book tells of a Mr. Buchanan on the Black Peak, 6000 feet up: the pale woodhens there were so many that he could not get any sleep.",
+   "key_sha256": "0cd89c509fd094e36dd12034f66be3376f268f5636307da88297b42d9e29c5a9",
+   "note": "The grounds are Buller's 1873 History of the Birds of New Zealand: 'on the Black Peak, at an elevation of 6000 feet, he found this light variety very abundant … so numerous as to prevent his getting any sleep'. The line names a book and the year correctly.",
+   "rests_on": [
+    "size3",
+    "habitat2"
+   ]
+  },
+  {
+   "bird": "Gallirallus australis",
+   "fact": "ff2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Māori used weka as lures to catch dogs. Weka also gave them food, perfume, feathers for clothing and an oil to treat inflammations.",
+   "key_sha256": "0eb8816116d195a914e5c4254b5a913584da09a1f5c92b59d2d86d1a2cc47d88",
+   "note": "The grounds say 'source of food […]'. The line lists all of these.",
+   "rests_on": [
+    "wp:Human_interaction/p1/s2"
+   ]
+  },
+  {
+   "bird": "Gallirallus australis",
+   "fact": "ff3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Some subspecies of the weka are threatened. Yet weka have themselves been a problem for threatened wildlife of other kinds on offshore islands, above all on an island they were brought to and would not naturally live on.",
+   "key_sha256": "1695e12ab931d6b6530fc7aa6e4c7d43a73235f704beb8e6adb208ff79a2c7d3",
+   "note": "The grounds say 'some subspecies are […]'. 'Above all' matches 'especially'.",
+   "rests_on": [
+    "wp:Conservation_status/p2/s1"
+   ]
+  },
+  {
+   "bird": "Gallirallus australis",
+   "fact": "nam1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "“Weka” is a word of the Māori language. Other names for the bird are Māori hen and woodhen.",
+   "key_sha256": "0cea5a1d95be92608571e3f75f2bf9817a138b2bfda7fdc3517ab1ce68458d66",
+   "note": "\"The common name […]\" and \"also known as […]\" carry both sentences.",
+   "rests_on": [
+    "wp:Taxonomy_and_distribution/p1/s1",
+    "wp:lead/p1/s1"
+   ]
+  },
+  {
+   "bird": "Gallirallus australis",
+   "fact": "nam1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "“Bush hens” was the name that early settlers and explorers from Europe had for weka.",
+   "key_sha256": "a65c0d55e6cc1e3030fbb8b164991d8a655fca9f02578d3393e34591f676eb79",
+   "note": "\"Early European explorers […]'\": in context, the name belongs to those settlers and explorers.",
+   "rests_on": [
+    "wp:Human_interaction/p1/s3"
+   ]
+  },
+  {
+   "bird": "Gallirallus australis",
+   "fact": "nam2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Anders Erikson Sparrman named the species Rallus australis in 1789. He worked from specimens collected between 1772 and 1775, on a voyage with Captain James Cook.",
+   "key_sha256": "88276e1803e55f0247460d32d9b149d07479637a5a8b80e59fd16d1ffe36ebbf",
+   "note": "\"named Rallus australis […]\" and \"based on specimens […]\" match the line.",
+   "rests_on": [
+    "wp:Taxonomy_and_distribution/p1/s2",
+    "wp:Taxonomy_and_distribution/p1/s3"
+   ]
+  },
+  {
+   "bird": "Gallirallus australis",
+   "fact": "nam2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In Latin, australis means “southern”.",
+   "key_sha256": "e932c5f8190534849e90d5a0215f633abee028fc8a3892a13cd0e887e8f94ea1",
+   "note": "\"Australis is Latin […]'\" matches the line.",
+   "rests_on": [
+    "wp:Taxonomy_and_distribution/p1/s4"
+   ]
+  },
+  {
+   "bird": "Gallirallus australis",
+   "fact": "nam3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1873 book heads its account of the South Island’s bird “Ocydromus australis” and “South-Island Woodhen”, and gives Weka as the native name.",
+   "key_sha256": "67480f7c6978f14c0c9f5396aa93ebd52a5c84dd4f3e7fb7cf91ab26f4447c98",
+   "note": "Buller's 1873 book heads its account \"OCYDROMUS AUSTRALIS. (SOUTH-ISLAND WOODHEN.)\" and gives \"Native name.—Weka\". The kind of source and the year are right.",
+   "rests_on": [
+    "H:s",
+    "name2"
+   ]
+  },
+  {
+   "bird": "Gallirallus australis",
+   "fact": "nam3b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Ocydromus was a genus that Johann Georg Wagler suggested in 1830, with each kind of weka counted as a species; this was generally adopted. Later all weka were put into one species with four subspecies, in the genus Gallirallus.",
+   "key_sha256": "7663bff893e289d18450f8ec6265214eb7e98c7ea2b734e89d62049c6afb0553",
+   "note": "\"Wagler's suggestion of […]\" and \"later classified as […]\" carry the line.",
+   "rests_on": [
+    "wp:Taxonomy_and_distribution/p1/s5",
+    "wp:Taxonomy_and_distribution/p1/s6"
+   ]
+  },
+  {
+   "bird": "Gallirallus australis",
+   "fact": "note-1",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "Males are the bigger sex, but the two spans of weight overlap.",
+   "key_sha256": "f07f4818e7bce174848e73d32920d9985908c31a9ef96e23b747b1b1b9c4247a",
+   "note": "\"The male is […]\" carries the first part. The male's 532–1,605 g and the female's 350–1,035 g overlap between 532 and 1,035 g.",
+   "rests_on": [
+    "wp:Description/p1/s3",
+    "wp:Description/p1/s4"
+   ]
+  },
+  {
+   "bird": "Gallirallus australis",
+   "fact": "note-2",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The words under the pictures are Wikipedia’s. A scarab beetle stands for “beetles”.",
+   "key_sha256": "6e6879a4d771131213402776fb45f7a53c3213bcdbd0fee029fb83457f1f209f",
+   "note": "The words berries, seeds, beetles and ants are in the article's food sentences. The beetle picture is described as an Egyptian-scarab-like beetle, held as a \"stand-in\".",
+   "rests_on": [
+    "wp:Habitat_and_diet/p2/s1",
+    "wp:Habitat_and_diet/p2/s1",
+    "wp:Habitat_and_diet/p1/s3",
+    "wp:Habitat_and_diet/p1/s3"
+   ]
+  },
+  {
+   "bird": "Gallirallus australis",
+   "fact": "note-3",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The weka eats both plants and animals, and more of its diet is plants.",
+   "key_sha256": "fd89fb2d798388a9e6172207efca16048d4660f81b6aad5246ba08ced05f4161",
+   "note": "\"They are omnivorous […]\" carries the line.",
+   "rests_on": [
+    "wp:Habitat_and_diet/p1/s2",
+    "wp:Habitat_and_diet/p1/s2"
+   ]
+  },
+  {
+   "bird": "Gallirallus australis",
+   "fact": "note-4",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “the North-Island Woodhen”, and the map does not draw it: the name of another bird of the book, which it treats apart; the book places the present bird on the South Island.",
+   "key_sha256": "0871ef48301b311420ec25c19628880c0573bbaeb9452de2be515b1e3afec7cf",
+   "note": "\"in treating of the North-Island Woodhen ... equally applicable to the present species\" shows a separately treated bird. \"spread all over the South Island\" places the present bird there.",
+   "rests_on": [
+    "habitat4"
+   ]
+  },
+  {
+   "bird": "Gallirallus australis",
+   "fact": "note-5",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “on all the high mountains of the Otago Province”, and the map does not draw it: the mountains of a province, where the book tells of a pale variety of the bird; mountains get no fill.",
+   "key_sha256": "8df0ae9033816cbf080c975f0a96896bed0eb17178499abb3f24ce31b77bc09b",
+   "note": "The book says \"on all the high mountains of the Otago Province he met with a 'cream-coloured' variety\". Calling it a pale variety of mountains, which get no fill, matches these words.",
+   "rests_on": [
+    "habitat2"
+   ]
+  },
+  {
+   "bird": "Gallirallus australis",
+   "fact": "note-6",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “on the Black Peak”, and the map does not draw it: a mountain peak, not a land.",
+   "key_sha256": "6a8ffb83b1e8f41b40fc596168e58142e53db2f642ec83c21fa9bc8866552c00",
+   "note": "The book has \"on the Black Peak, at an elevation of 6000 feet\". That is a peak, not a land of the map.",
+   "rests_on": [
+    "size3"
+   ]
+  },
+  {
+   "bird": "Gallirallus australis",
+   "fact": "note-7",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The South Island is filled whole from a book of 1873, whose account is of that island’s birds. Northland is filled for a sentence of Wikipedia’s. Poverty Bay, and Pitt Island and Chatham Island, where people brought the buff weka, are named in the lines below and not drawn. The fill of the South Island does not show that the western weka lives mainly in its north and west, nor that the buff weka no longer lives in its east.",
+   "key_sha256": "f7f1bfb2a22e01b916dfae5b7bd092ae4ba35ec4178701b892d09672f457d487",
+   "note": "Each claim is carried. \"Spread all over the South Island\" (Buller 1873, of the South-Island Woodhen) supports the South Island fill, and \"original populations in […]\" supports Northland. \"Found mainly in […]\" support the rest; \"that island's birds\" is read as the woodhen of that island.",
+   "rests_on": [
+    "habitat4",
+    "wp:Taxonomy_and_distribution/p3/s3",
+    "habitat4",
+    "wp:Taxonomy_and_distribution/p4/s1",
+    "wp:Taxonomy_and_distribution/p3/s3",
+    "wp:Taxonomy_and_distribution/p2/s1"
+   ]
+  },
+  {
+   "bird": "Gallirallus australis",
+   "fact": "note-8",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "Recorded at several sites where weka bred the whole year through.",
+   "key_sha256": "d66e303f822a66e6d857d427b4134f7677d1425827cfb3459ff1956eb4276cda",
+   "note": "The ground says \"Year-round breeding […]\", which is just what the line says.",
+   "rests_on": [
+    "wp:Conservation_status/p2/s4"
+   ]
+  },
+  {
+   "bird": "Gallirallus australis",
+   "fact": "map-1",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “South Island” (a subunit of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “spread all over the South Island”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "6be9ecc09f25a5fb87746e6b4ec1a8642f8ae9b6c76331b130679d8b6fa0fe17",
+   "note": "The book says the woodhen \"is spread all over the South Island\". That names the area and says the bird is found there, which carries Lives.",
+   "rests_on": [
+    "habitat4"
+   ]
+  },
+  {
+   "bird": "Gallirallus australis",
+   "fact": "map-2",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Northland” is filled and listed under “Lives”, for these words of Wikipedia’s: “Northland”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "6895841e1c5934e3204990a9122d6088ae94822ea4e30f78660e5f60d4794e2d",
+   "note": "The sentence says the North Island weka \"is represented by […]\", with no hedge. That names the land as a place where the bird lives.",
+   "rests_on": [
+    "wp:Taxonomy_and_distribution/p3/s3"
+   ]
+  },
+  {
+   "bird": "Gallirallus australis",
+   "fact": "status-read-1",
+   "kind": "status",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wikidata gives this bird the Red List status “vulnerable” (from the Red List’s edition of 2021). The sentence of Wikipedia’s given as the ground states no other Red List status of the bird, and no newer year for its Red List status: the page need not show it beside Wikidata’s.",
+   "key_sha256": "1ec305995edc18f3eeaf65fd3011adf6b63efb4b2050dd216f43680e0bd5397c",
+   "note": "\"Weka are classed […]\" gives no other status and no year.",
+   "rests_on": [
+    "wp:Conservation_status/p1/s1"
+   ]
+  },
+  {
+   "bird": "Gallirallus australis",
+   "fact": "status-read-2",
+   "kind": "status",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wikidata gives this bird the Red List status “vulnerable” (from the Red List’s edition of 2021). The sentence of Wikipedia’s given as the ground states no other Red List status of the bird, and no newer year for its Red List status: the page need not show it beside Wikidata’s.",
+   "key_sha256": "604eb1d7f75b8b816c61d4e7dec393750d540e056046c2d241e1a7b03537b026",
+   "note": "The sentence speaks of the Department of Conservation's threatened, data deficient and non-threatened statuses, set in its 1999 recovery plan. These are New Zealand statuses, not Red List statuses.",
+   "rests_on": [
+    "wp:Conservation_status/p1/s2"
+   ]
+  },
+  {
+   "bird": "Gallirallus australis",
+   "fact": "label-1",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Flightless and curious",
+   "key_sha256": "87a05fbcae2de81ff576e9043b74ff8630bfb9052f151a8f377e11d0c83e7451",
+   "note": "The grounds say \"a flightless bird species\" and \"their furtive curiosity\", and they admire \"their curiosity\". Both words of the title are carried.",
+   "rests_on": [
+    "wp:lead/p1/s1",
+    "wp:lead/p2/s1",
+    "wp:Habitat_and_diet/p2/s3",
+    "wp:Habitat_and_diet/p2/s4",
+    "wp:Human_interaction/p1/s1"
+   ]
+  },
+  {
+   "bird": "Gallirallus australis",
+   "fact": "label-2",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1873 book:",
+   "key_sha256": "cff2c4c432f37a2bfff188e2a4b224be53414903e7c650b35a83de2f77229d41",
+   "note": "The ground is Buller, A History of the Birds of New Zealand, 1873, which gives \"Total length 24 inches\" (about 61.0 cm). So \"An 1873 book\" names the right kind of source and year.",
+   "rests_on": [
+    "number1"
+   ]
+  },
+  {
+   "bird": "Gallirallus australis",
+   "fact": "label-3",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1873 book:",
+   "key_sha256": "907f356d79c6e936a764da3ae4ff30c377bde1e150585de4faf7662c368f8d52",
+   "note": "Under 'How long, a female', the grounds give 'Total length 21 inches' from Buller's 1873 A History of the Birds of New Zealand, so a book of 1873 is the right kind and year.",
+   "rests_on": [
+    "number2"
+   ]
+  },
+  {
+   "bird": "Gallirallus australis",
+   "fact": "label-4",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "A male’s length",
+   "key_sha256": "95e08aa70b48e6a7d1d739b21d090141a0b543d98990edd5a1a94803925ec86c",
+   "note": "'The male is […] … in length' carries 'A male's length' over 50–60 cm.",
+   "rests_on": [
+    "wp:Description/p1/s3"
+   ]
+  },
+  {
+   "bird": "Gallirallus australis",
+   "fact": "label-5",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "A female’s length",
+   "key_sha256": "eac79053d5db0141386c2941caaf8902c13ae624509fdc4acd87ad7c6d82bf46",
+   "note": "'Females measure 46 […] … in length' carries 'A female's length' over 46–50 cm.",
+   "rests_on": [
+    "wp:Description/p1/s4"
+   ]
+  },
+  {
+   "bird": "Gallirallus australis",
+   "fact": "label-6",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "The wings, spread",
+   "key_sha256": "b03ca3fdea7639e0d1051b0e927fd5974c178bba0492bf4fac5dba0a6a245172",
+   "note": "'The reduced wingspan […]' is the spread wings, so the row's name fits the figure.",
+   "rests_on": [
+    "wp:Description/p1/s5"
+   ]
+  },
+  {
+   "bird": "Gallirallus australis",
+   "fact": "label-7",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Size and look",
+   "key_sha256": "27e6d99cb25fc2bef21e91640a7b08e060e423c925ec615ffe08579cc5246dc8",
+   "note": "Everything under the title is size (lengths, wingspan, beak, weights) or look (plumage colour, the female's darker plumage and duller legs), so 'Size and look' claims nothing more.",
+   "rests_on": [
+    "wp:Description/p1/s3",
+    "number1",
+    "wp:Description/p1/s4",
+    "number2",
+    "wp:Description/p1/s5",
+    "wp:Description/p2/s1",
+    "wp:Description/p1/s3",
+    "wp:Description/p1/s4",
+    "wp:Description/p1/s2",
+    "size2"
+   ]
+  },
+  {
+   "bird": "Gallirallus australis",
+   "fact": "label-8",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1873 book, of the South Island’s bird:",
+   "key_sha256": "f55dc43c219e2960cea69dcfe5d66d2370eb1b6675c3f6d15971bd9b616ea585",
+   "note": "The words 'the eggs, which are from five to seven in number' come from Buller, 1873, p. 173, of his 'South-Island Woodhen', so 'of the South Island's bird' and the year are carried.",
+   "rests_on": [
+    "nest5"
+   ]
+  },
+  {
+   "bird": "Gallirallus australis",
+   "fact": "label-9",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the game card, the nest is:",
+   "key_sha256": "19f3a8ba3a7a2b020a456259400214430df6aa798abd50db80fc9d96e3c66471",
+   "note": "The game card prints 'nest: ground', which is what the label introduces.",
+   "rests_on": [
+    "card:nest"
+   ]
+  },
+  {
+   "bird": "Gallirallus australis",
+   "fact": "clutch",
+   "kind": "fig",
+   "round": "702",
+   "verdict": "true",
+   "line": "Eggs the nest is built to hold: about 4 eggs",
+   "key_sha256": "743cddb4350f710ac8db9321b572625be22287728fae524ab3fa8f8fc48a12d9",
+   "note": "The ground says the nest is built \"to hold about […]\"; the line keeps the figure and the hedge \"about\", and its name matches what the sentence says the figure is.",
+   "rests_on": [
+    "wp:Breeding_and_Nesting/p1/s2"
+   ]
+  },
+  {
+   "bird": "Gallirallus australis",
+   "fact": "label-8",
+   "kind": "label",
+   "round": "702",
+   "verdict": "true",
+   "line": "An 1873 book, of the eggs of the South Island’s bird:",
+   "key_sha256": "479156be81ffb550fc95e66947a297af33d85dc2dee585fb723b2389aee33822",
+   "note": "The ground is Buller's 1873 \"A History of the Birds of New Zealand\", writing of the \"South-Island Woodhen\" that \"the eggs ... are from five to seven in number\". So \"An 1873 book, of the eggs of the South Island's bird\" names the right kind of source, year and subject, and claims no more.",
+   "rests_on": [
+    "nest5"
+   ]
+  },
+  {
+   "bird": "Gallirallus australis",
+   "fact": "clutch",
+   "kind": "fig",
+   "round": "704",
+   "verdict": "true",
+   "line": "Eggs in a clutch, on average: 3 eggs",
+   "key_sha256": "d8b2dfad4a7ac07433c2f7e4bf631549c4893519067319e92d1b32349fe72f7e",
+   "note": "The ground says \"On average, female […] ... eggs\". The number and the hedge \"on average\" are kept, and the name fits the figure.",
+   "rests_on": [
+    "wp:Breeding_and_Nesting/p1/s4"
+   ]
+  },
+  {
+   "bird": "Gallirallus australis",
+   "fact": "nest1",
+   "kind": "say",
+   "round": "704",
+   "verdict": "true",
+   "line": "The nest lies on the ground, hidden under thick plants. It is a bowl shaped out of grass or something like it, with room for some four eggs.",
+   "key_sha256": "3f8f669bd519b3447970a0c11bccda9a5c6124cc5569642762c26e848cf696bc",
+   "note": "The ground says \"on the ground […]\" and \"about four eggs\". \"Some four\" keeps the hedge of \"about\".",
+   "rests_on": [
+    "wp:Breeding_and_Nesting/p1/s2"
+   ]
+  },
+  {
+   "bird": "Gallirallus australis",
+   "fact": "eggs1",
+   "kind": "say",
+   "round": "704",
+   "verdict": "true",
+   "line": "The eggs are creamy or pinkish, with blotches of brown and mauve.",
+   "key_sha256": "bc0bd7aae184153d1390b30190c210e527362db161caa185968212b9ef4c143e",
+   "note": "The ground says \"creamy or pinkish […]\", and the line says no more.",
+   "rests_on": [
+    "wp:Breeding_and_Nesting/p1/s4"
+   ]
+  },
+  {
+   "bird": "Gallirallus australis",
+   "fact": "label-8",
+   "kind": "label",
+   "round": "704",
+   "verdict": "true",
+   "line": "An 1873 book, of the eggs of the South Island’s bird:",
+   "key_sha256": "526a93e5262a827342fcaec56b9163e760ab3236d6f4ed3050ad9601ef85fe4c",
+   "note": "The quotation is from Buller's \"A History of the Birds of New Zealand, 1873\", a book. It speaks of the eggs (\"from five to seven in number\") of his \"South-Island Woodhen\", so both the year and the bird fit.",
+   "rests_on": [
+    "nest5"
+   ]
+  }
+ ]
+}

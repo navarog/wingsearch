@@ -1,0 +1,26 @@
+{
+ "bird": "Passerina leclancherii",
+ "files": {
+  "sections/wikipedia/Orange-breasted_bunting.html": {
+   "url": "https://en.wikipedia.org/wiki/Orange-breasted_bunting",
+   "fetched": "2026-12-07T12:50:11Z",
+   "bytes": 117310,
+   "sha256": "cbb8857415c3e12a44c989be6fc9ed2cd14c29fe7080893ddc13621ac17d1d7e",
+   "licence": "CC BY-SA 4.0"
+  },
+  "sections/wikidata/Q1049605.json": {
+   "url": "https://www.wikidata.org/wiki/Special:EntityData/Q1049605.json",
+   "fetched": "2026-12-05T05:33:55Z",
+   "bytes": 115047,
+   "sha256": "675358ae3eaf253c125c335137bffac5082ee3cdd9dab76531050585c49d9b86",
+   "licence": "CC0 1.0"
+  },
+  "sections/wikidata/Q1049605.html": {
+   "url": "https://www.wikidata.org/wiki/Q1049605",
+   "fetched": "2026-12-07T12:50:37Z",
+   "bytes": 420133,
+   "sha256": "4b8356b7f208ded8eafd84f7ef3023370fd650c35bfbf9c97da57aa4086a347b",
+   "licence": "CC0 1.0"
+  }
+ }
+}

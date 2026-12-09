@@ -1,0 +1,1000 @@
+{
+ "schema": "bird-side/1",
+ "scientific": "Cyanistes caeruleus",
+ "common": "Eurasian Blue Tit",
+ "card": {
+  "id": 550,
+  "common": "Eurasian Blue Tit",
+  "set": "promoUK",
+  "points": 2.0,
+  "wingspan_cm": 18,
+  "egg_limit": 5.0,
+  "nest": "cavity",
+  "habitats": [
+   "forest"
+  ],
+  "food": {
+   "invertebrate": 1,
+   "seed": 1
+  },
+  "food_or": false,
+  "food_alt": false,
+  "continents": [
+   "Europe"
+  ],
+  "fact_line": "Blue tits are famed for their acrobatic skills and can hang upside down when looking for food.",
+  "power": "When another player gains [seed], gain 1 [seed] from the supply.",
+  "color": "pink",
+  "predator": false,
+  "from": "the site’s repository (github.com/navarog/wingsearch), src/assets/data/master.json at commit a9ccdc7 of its master branch (4 Dec 2026, 18:32 UTC)"
+ },
+ "names": [],
+ "headings": [
+  {
+   "id": "s",
+   "volume": "saunders1899",
+   "leaf": 249,
+   "page": "109",
+   "lines": [
+    [
+     249,
+     1
+    ],
+    [
+     249,
+     2
+    ]
+   ],
+   "parts": [
+    {
+     "leaf": 249,
+     "page": "109",
+     "text_layer": "THE BLUE TITMOUSE. Parus c.eruleus, Linnffius.",
+     "text": "THE BLUE TITMOUSE. Parus cærúleus, Linnæus.",
+     "differences": [
+      {
+       "text_layer": "Parus c.eruleus, Linnffius",
+       "scan": "Parus cærúleus, Linnæus"
+      }
+     ]
+    }
+   ],
+   "level": "species",
+   "speaks_of": "“The Blue Titmouse”, Parus cæruleus, Linnæus: the card's bird under its older name",
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n248/mode/1up",
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  }
+ ],
+ "items": [
+  {
+   "id": "range5",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 249,
+   "page": "109",
+   "lines": [
+    [
+     249,
+     3
+    ],
+    [
+     249,
+     5
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 249,
+     "page": "109",
+     "text_layer": "The Blue Titmouse is one of the best known of British birds, and is generally distributed throughout the greater part of our islands.",
+     "text": "The Blue Titmouse is one of the best known of British birds, and is generally distributed throughout the greater part of our islands.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n248/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n248/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "range1",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 249,
+   "page": "109",
+   "lines": [
+    [
+     249,
+     5
+    ],
+    [
+     249,
+     8
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 249,
+     "page": "109",
+     "text_layer": "In Scotland, however, it does not appear to reach the Outer Hebrides, though found in Jura, Mull, &c.; while it is very local in the north-west, resident in Sutherland and Caithness, and only a wanderer to the Orkneys and Shetlands.",
+     "text": "In Scotland, however, it does not appear to reach the Outer Hebrides, though found in Jura, Mull, &c.; while it is very local in the north-west, resident in Sutherland and Caithness, and only a wanderer to the Orkneys and Shetlands.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n248/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n248/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "range6",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 249,
+   "page": "109",
+   "lines": [
+    [
+     249,
+     8
+    ],
+    [
+     249,
+     9
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 249,
+     "page": "109",
+     "text_layer": "In Ireland it is the commonest of the genus.",
+     "text": "In Ireland it is the commonest of the genus.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n248/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n248/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "habits1",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 249,
+   "page": "109",
+   "lines": [
+    [
+     249,
+     9
+    ],
+    [
+     249,
+     11
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 249,
+     "page": "109",
+     "text_layer": "In autumn considerable numbers of Blue and Great Tits arrive on our east coast; and still larger flocks pass by Heligoland.",
+     "text": "In autumn considerable numbers of Blue and Great Tits arrive on our east coast; and still larger flocks pass by Heligoland.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n248/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n248/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "habitat1",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 249,
+   "page": "109",
+   "lines": [
+    [
+     249,
+     12
+    ],
+    [
+     249,
+     14
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 249,
+     "page": "109",
+     "text_layer": "In Norway the Blue Titmouse breeds as far north as lat. 64°, but further east its range does not extend beyond 61^ N., nor is the bird found in Russia beyond the Ural Mountains.",
+     "text": "In Norway the Blue Titmouse breeds as far north as lat. 64°, but further east its range does not extend beyond 61° N., nor is the bird found in Russia beyond the Ural Mountains.",
+     "differences": [
+      {
+       "text_layer": "61^ N.",
+       "scan": "61° N."
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n248/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n248/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "range2",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 249,
+   "page": "109",
+   "lines": [
+    [
+     249,
+     14
+    ],
+    [
+     249,
+     16
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 249,
+     "page": "109",
+     "text_layer": "It is generally distributed over the remainder of Europe, except in some of the Greek islands, and is common in Asia Minor",
+     "text": "It is generally distributed over the remainder of Europe, except in some of the Greek islands, and is common in Asia Minor",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n248/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n248/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": true
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "nest1",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 250,
+   "page": "110",
+   "lines": [
+    [
+     250,
+     11
+    ],
+    [
+     250,
+     13
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 250,
+     "page": "110",
+     "text_layer": "The Blue Titmouse makes its nest in April, and generally selects a hole in a wall or a tree; but, exceptionally, curious sites, too numerous to mention, have been recorded.",
+     "text": "The Blue Titmouse makes its nest in April, and generally selects a hole in a wall or a tree; but, exceptionally, curious sites, too numerous to mention, have been recorded.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n249/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n249/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "name1",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 250,
+   "page": "110",
+   "lines": [
+    [
+     250,
+     13
+    ],
+    [
+     250,
+     16
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 250,
+     "page": "110",
+     "text_layer": "The bird defends its dwelling with great pertinacity, hissing like a snake, and pecking at the fingers of the intruder in a way which has gained for it the name of \" Billy-biter.\"",
+     "text": "The bird defends its dwelling with great pertinacity, hissing like a snake, and pecking at the fingers of the intruder in a way which has gained for it the name of “Billy-biter.”",
+     "differences": [
+      {
+       "text_layer": "\" Billy-biter.\"",
+       "scan": "“Billy-biter.”"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n249/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n249/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "nest2",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 250,
+   "page": "110",
+   "lines": [
+    [
+     250,
+     16
+    ],
+    [
+     250,
+     17
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 250,
+     "page": "110",
+     "text_layer": "The nest is composed of wool and moss, with feathers and hair in varying proportions.",
+     "text": "The nest is composed of wool and moss, with feathers and hair in varying proportions.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n249/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n249/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "nest3",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 250,
+   "page": "110",
+   "lines": [
+    [
+     250,
+     17
+    ],
+    [
+     250,
+     20
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 250,
+     "page": "110",
+     "text_layer": "The eggs, usually 7-8 (though as many as 18 are on record), are white, spotted with light red — more minutely than those of our other Tits; measurements •58 by \"45 in.",
+     "text": "The eggs, usually 7–8 (though as many as 18 are on record), are white, spotted with light red—more minutely than those of our other Tits: measurements ·58 by ·45 in.",
+     "differences": [
+      {
+       "text_layer": "red — more",
+       "scan": "red—more"
+      },
+      {
+       "text_layer": "Tits; measurements •58 by \"45 in",
+       "scan": "Tits: measurements ·58 by ·45 in"
+      },
+      {
+       "text_layer": "7-8",
+       "scan": "7–8"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n249/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n249/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 3 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "nest4",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 250,
+   "page": "110",
+   "lines": [
+    [
+     250,
+     20
+    ],
+    [
+     250,
+     22
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 250,
+     "page": "110",
+     "text_layer": "This species and the Great Titmouse may be encouraged to almost any extent by hanging up suitable nestingboxes.",
+     "text": "This species and the Great Titmouse may be encouraged to almost any extent by hanging up suitable nesting-boxes.",
+     "differences": [
+      {
+       "text_layer": "nestingboxes",
+       "scan": "nesting-boxes"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n249/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n249/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "food1",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 250,
+   "page": "110",
+   "lines": [
+    [
+     250,
+     22
+    ],
+    [
+     250,
+     25
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 250,
+     "page": "110",
+     "text_layer": "The young are fed largely with larv?e of the gooseberry- and winter-moths. Aphides and other insects; while the parents also prey on the grubs of wood-boring beetles, the maggots from oakgalls, spiders, &c.",
+     "text": "The young are fed largely with larvæ of the gooseberry- and winter-moths, Aphides and other insects; while the parents also prey on the grubs of wood-boring beetles, the maggots from oak-galls, spiders, &c.",
+     "differences": [
+      {
+       "text_layer": "larv?e",
+       "scan": "larvæ"
+      },
+      {
+       "text_layer": "winter-moths. Aphides",
+       "scan": "winter-moths, Aphides"
+      },
+      {
+       "text_layer": "oakgalls",
+       "scan": "oak-galls"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n249/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n249/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 3 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "food2",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 250,
+   "page": "110",
+   "lines": [
+    [
+     250,
+     25
+    ],
+    [
+     250,
+     27
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 250,
+     "page": "110",
+     "text_layer": "In summer and autumn the Blue Titmouse may perhaps damage fruit to a small extent; in winter a meat-bone hung up will always prove an attraction.",
+     "text": "In summer and autumn the Blue Titmouse may perhaps damage fruit to a small extent; in winter a meat-bone hung up will always prove an attraction.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n249/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n249/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "voice1",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 250,
+   "page": "110",
+   "lines": [
+    [
+     250,
+     27
+    ],
+    [
+     250,
+     28
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 250,
+     "page": "110",
+     "text_layer": "The note is a harsh chee, chee, chee.",
+     "text": "The note is a harsh chee, chee, chee.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n249/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n249/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "size1",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 250,
+   "page": "110",
+   "lines": [
+    [
+     250,
+     29
+    ],
+    [
+     250,
+     36
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 250,
+     "page": "110",
+     "text_layer": "Adult male: forehead, and a line which runs backward over each eye and encircles the crown, white; crown, cobalt-blue; a blue-black stripe runs through the eye to the nape, where it meets a dark blue band which crosses the nape, encircles the white cheek.s, and joins the bluish-black throat; mantle and rump yellowish-green; tail and wings blue, the coverts and inner secondaries of the latter tipped with white; breast and abdomen sulphur-yellow, with a bluish-black streak down the middle; bill blackish; legs and feet bluish-grey.",
+     "text": "Adult male: forehead, and a line which runs backward over each eye and encircles the crown, white; crown, cobalt-blue; a blue-black stripe runs through the eye to the nape, where it meets a dark blue band which crosses the nape, encircles the white cheeks, and joins the bluish-black throat; mantle and rump yellowish-green; tail and wings blue, the coverts and inner secondaries of the latter tipped with white; breast and abdomen sulphur-yellow, with a bluish-black streak down the middle; bill blackish; legs and feet bluish-grey.",
+     "differences": [
+      {
+       "text_layer": "cheek.s",
+       "scan": "cheeks"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n249/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n249/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "size2",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 250,
+   "page": "110",
+   "lines": [
+    [
+     250,
+     37
+    ],
+    [
+     250,
+     37
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 250,
+     "page": "110",
+     "text_layer": "Length 4\"3 in.; wing to the tips of 3rd — 4th and longest quills 2 \"4 in.",
+     "text": "Length 4·3 in.; wing to the tips of 3rd—4th and longest quills 2·4 in.",
+     "differences": [
+      {
+       "text_layer": "Length 4\"3 in",
+       "scan": "Length 4·3 in"
+      },
+      {
+       "text_layer": "3rd — 4th",
+       "scan": "3rd—4th"
+      },
+      {
+       "text_layer": "quills 2 \"4 in",
+       "scan": "quills 2·4 in"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n249/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n249/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 3 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "number1",
+   "kind": "number",
+   "volume": "saunders1899",
+   "leaf": 250,
+   "page": "110",
+   "lines": [
+    [
+     250,
+     37
+    ],
+    [
+     250,
+     37
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 250,
+     "page": "110",
+     "text_layer": "Length 4\"3 in.",
+     "text": "Length 4·3 in.",
+     "differences": [
+      {
+       "text_layer": "Length 4\"3 in",
+       "scan": "Length 4·3 in"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n249/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n249/mode/1up"
+   ],
+   "label": "Length",
+   "value": "4·3",
+   "unit": "inches",
+   "conversion": {
+    "unit": "cm",
+    "factor": 2.54,
+    "decimals": 1,
+    "value": "10.9",
+    "how": "1 inch = 2.54 cm"
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "number2",
+   "kind": "number",
+   "volume": "saunders1899",
+   "leaf": 250,
+   "page": "110",
+   "lines": [
+    [
+     250,
+     37
+    ],
+    [
+     250,
+     37
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 250,
+     "page": "110",
+     "text_layer": "wing to the tips of 3rd — 4th and longest quills 2 \"4 in.",
+     "text": "wing to the tips of 3rd—4th and longest quills 2·4 in.",
+     "differences": [
+      {
+       "text_layer": "3rd — 4th",
+       "scan": "3rd—4th"
+      },
+      {
+       "text_layer": "quills 2 \"4 in",
+       "scan": "quills 2·4 in"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n249/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n249/mode/1up"
+   ],
+   "label": "Wing",
+   "value": "2·4",
+   "unit": "inches",
+   "conversion": {
+    "unit": "cm",
+    "factor": 2.54,
+    "decimals": 1,
+    "value": "6.1",
+    "how": "1 inch = 2.54 cm"
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 2 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "size3",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 250,
+   "page": "110",
+   "lines": [
+    [
+     250,
+     38
+    ],
+    [
+     250,
+     39
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 250,
+     "page": "110",
+     "text_layer": "The female is somewhat duller in colour. The young exhibit less blue and more yellow in their comparatively dingy plumage.",
+     "text": "The female is somewhat duller in colour. The young exhibit less blue and more yellow in their comparatively dingy plumage.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n249/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n249/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  }
+ ],
+ "page": {
+  "new_layout": {
+   "all": {
+    "items": [
+     "range5",
+     "range1",
+     "range6",
+     "habits1",
+     "habitat1",
+     "range2",
+     "nest1",
+     "name1",
+     "nest2",
+     "nest3",
+     "nest4",
+     "food1",
+     "food2",
+     "voice1",
+     "size1",
+     "size2",
+     "number1",
+     "number2",
+     "size3"
+    ]
+   }
+  }
+ },
+ "left_out": [],
+ "dropped": [
+  {
+   "item": "range3",
+   "leaf": 249,
+   "parts": [
+    [
+     "Continental specimens of",
+     "teneriffm: birds"
+    ],
+    {
+     "leaf": 250,
+     "p": [
+      "with the same",
+      "intense coloration."
+     ],
+     "joins": "continues"
+    }
+   ],
+   "why": "proposed by the chooser and not kept: most of the sentence is about two other forms, P. ultramarinus of North Africa and P. teneriffæ of the Canaries, which are no birds of the card; a page's map must not take their lands for the Blue Tit's"
+  },
+  {
+   "item": "range4",
+   "leaf": 250,
+   "parts": [
+    [
+     "The young are",
+     "and winter-moths."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept: it is the first half of a sentence that the chooser divided where the text layer has a full stop for the print's comma; its words stand in food1, which was set by hand to begin at the sentence's own beginning"
+  }
+ ],
+ "uses": [
+  "range5",
+  "range1",
+  "range6",
+  "habits1",
+  "habitat1",
+  "range2",
+  "nest1",
+  "name1",
+  "nest2",
+  "nest3",
+  "nest4",
+  "food1",
+  "food2",
+  "voice1",
+  "size1",
+  "size2",
+  "number1",
+  "number2",
+  "size3"
+ ]
+}

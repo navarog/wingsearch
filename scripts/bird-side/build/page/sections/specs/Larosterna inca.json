@@ -1,0 +1,653 @@
+{
+ "bird": "Larosterna inca",
+ "slug": "inca-tern",
+ "name": "Inca Tern",
+ "sources": {
+  "wikipedia": "Inca_tern",
+  "wikidata": "Q839862"
+ },
+ "why": [
+  "What sets this tern apart is on its face: a white moustache of long feathers, on a dark grey bird with a red bill. The article says that no other tern is coloured like it and that zoos keep it for its looks. So the lead is the moustache, and the colours follow under Size and look.",
+  "The bird has no book and no picture: the page rests on the article, on the item’s status and weight and on the card’s nest. Its map is filled for the three lands that sentences name as places of the bird. The article is short, so the page is short; its figures are the few the article gives, and its one ruler sets the article’s weight beside the item’s."
+ ],
+ "parts": [
+  {
+   "part": "lead",
+   "title": "The white moustache",
+   "tiles": [
+    {
+     "line": {
+      "id": "lead1",
+      "say": "This tern wears a moustache: long, satiny white feathers that fan out along the side of its neck.",
+      "on": [
+       "wp:Description/p1/s3"
+      ]
+     },
+     "big": true,
+     "more": {
+      "id": "lead1b",
+      "say": "It is the end of a white stripe that begins where the bill does.",
+      "on": [
+       "wp:Description/p1/s3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "lead2",
+      "say": "No other tern is coloured like it.",
+      "on": [
+       "wp:Description/p1/s2"
+      ]
+     },
+     "more": {
+      "id": "lead2b",
+      "say": "It is popular in zoos, thanks to its unusual feathers.",
+      "on": [
+       "wp:Captivity/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "lead3",
+      "say": "Wikipedia’s article likens the moustache to one in the style of Salvador Dalí.",
+      "on": [
+       "wp:Description/p1/s3"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "size",
+   "title": "Size and look",
+   "tiles": [
+    {
+     "figs": [
+      {
+       "kicker": "How long",
+       "stat": {
+        "id": "len",
+        "fig": "39–42",
+        "unit": "cm",
+        "as": "roughly 39 to 42 cm",
+        "on": [
+         "wp:Description/p1/s1"
+        ],
+        "q": "about"
+       }
+      },
+      {
+       "kicker": "How heavy",
+       "stat": {
+        "id": "weight",
+        "fig": "180–210",
+        "unit": "g",
+        "as": "between 180 to 210 g",
+        "on": [
+         "wp:Description/p1/s1"
+        ]
+       }
+      }
+     ]
+    },
+    {
+     "ruler": {
+      "rows": [
+       {
+        "of": "weight",
+        "label": "Wikipedia’s span"
+       },
+       {
+        "label": "Wikidata, for an adult",
+        "other": true,
+        "stat": {
+         "id": "weight-wd",
+         "wd": "P2067"
+        }
+       }
+      ],
+      "note": "Wikidata’s one figure is the lower end of Wikipedia’s span."
+     }
+    },
+    {
+     "line": {
+      "id": "look1",
+      "say": "A grown bird is mostly dark slate-grey. Its throat is a little paler, and so are some feathers under the wing.",
+      "on": [
+       "wp:Description/p1/s2"
+      ]
+     },
+     "more": {
+      "id": "look1b",
+      "say": "The hind edge of the wing is white. The black tail has a moderate fork.",
+      "on": [
+       "wp:Description/p1/s4",
+       "wp:Description/p1/s5"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "look2",
+      "say": "Its bill is red, anywhere from bright to dark, and the bare skin where the bill begins is yellow. Legs and feet are dark red.",
+      "on": [
+       "wp:Description/p1/s7",
+       "wp:Description/p1/s6"
+      ]
+     },
+     "more": {
+      "id": "chick1b",
+      "say": "A chick’s bill and legs start out dark, the colour of horn, and little by little turn red like a grown bird’s.",
+      "on": [
+       "wp:Description/p1/s9"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "habitat",
+   "tiles": [
+    {
+     "line": {
+      "id": "hab1",
+      "say": "It nests on guano islands and sea cliffs, and also on things people made: a ledge under a pier, say, or a barge left unused.",
+      "on": [
+       "wp:Distribution_and_habitat/p3/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "hab2",
+      "say": "Sandy beaches are where it will flock together with other seabirds and shore birds.",
+      "on": [
+       "wp:Distribution_and_habitat/p3/s2"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "food",
+   "tiles": [
+    {
+     "line": {
+      "id": "food1",
+      "say": "Its main food is small fish, anchoveta for one.",
+      "on": [
+       "wp:Feeding/p1/s1"
+      ]
+     },
+     "more": {
+      "id": "food1b",
+      "say": "It eats crustaceans from the plankton too, and offal or carrion: the remains of dead animals.",
+      "on": [
+       "wp:Feeding/p1/s1"
+      ]
+     }
+    },
+    {
+     "tiles": [
+      {
+       "icon": "delapouite/shrimp",
+       "word": {
+        "id": "eat1",
+        "wpw": "wp:Feeding/p1/s1",
+        "from": "planktonic crustaceans"
+       }
+      }
+     ],
+     "tiles_note": "A shrimp stands for “planktonic crustaceans”, which it eats besides fish."
+    },
+    {
+     "line": {
+      "id": "food2",
+      "say": "It catches its prey mainly with a plunging dive. It also picks things off the surface, in flight or while it floats.",
+      "on": [
+       "wp:Feeding/p1/s4"
+      ]
+     }
+    },
+    {
+     "figs": [
+      {
+       "kicker": "A feeding flock can have",
+       "stat": {
+        "id": "flock",
+        "fig": "5,000",
+        "unit": "birds",
+        "as": "over 5,000 birds",
+        "on": [
+         "wp:Feeding/p1/s3"
+        ],
+        "q": "over"
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "part": "nesting",
+   "tiles": [
+    {
+     "figs": [
+      {
+       "kicker": "Eggs in a clutch",
+       "stat": {
+        "id": "clutch",
+        "fig": "2",
+        "unit": "eggs",
+        "as": "usually two eggs",
+        "on": [
+         "wp:Breeding/p1/s4"
+        ],
+        "q": "usually"
+       },
+       "whose": "Sometimes there is only one."
+      },
+      {
+       "kicker": "From hatching to fledging",
+       "stat": {
+        "id": "fledge",
+        "fig": "4",
+        "unit": "weeks",
+        "as": "about four weeks",
+        "on": [
+         "wp:Breeding/p1/s6"
+        ],
+        "q": "about"
+       }
+      }
+     ]
+    },
+    {
+     "line": {
+      "id": "nest1",
+      "say": "A nest may be in a crack or a cave of a rocky cliff, between boulders on an island’s slope, or in a burrow that penguins or petrels have left.",
+      "on": [
+       "wp:Breeding/p1/s3"
+      ]
+     },
+     "more": {
+      "id": "nest1b",
+      "say": "It also nests on and under things people have built.",
+      "on": [
+       "wp:Breeding/p1/s3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "eggs1",
+      "say": "It seems to have no set season for breeding. Eggs have been found from April to July and from October to December; in August, other signs of breeding were noted.",
+      "on": [
+       "wp:Breeding/p1/s1",
+       "wp:Breeding/p1/s2"
+      ]
+     },
+     "more": {
+      "id": "chick1",
+      "say": "A chick is purplish-brown when it hatches. Then it turns brownish-grey, before its grown-up feathers come.",
+      "on": [
+       "wp:Description/p1/s8"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "par1",
+      "say": "Both parents sit on the eggs, and both bring food to the young.",
+      "on": [
+       "wp:Breeding/p1/s5"
+      ]
+     },
+     "more": {
+      "id": "par1b",
+      "say": "How long the eggs take to hatch is not known. Once fledged, the young still depend fully on the grown birds for a month or more.",
+      "on": [
+       "wp:Breeding/p1/s6"
+      ]
+     }
+    },
+    {
+     "card": {
+      "id": "card-nest",
+      "card": "nest"
+     },
+     "label": "On the game card, the nest is:"
+    }
+   ]
+  },
+  {
+   "part": "behaviour",
+   "tiles": [
+    {
+     "line": {
+      "id": "beh1",
+      "say": "It is at its noisiest in the colonies where it nests.",
+      "on": [
+       "wp:Vocalization/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "beh2",
+      "say": "Among its calls are harsh, cackling notes and a mewing.",
+      "on": [
+       "wp:Vocalization/p1/s2"
+      ]
+     },
+     "more": {
+      "id": "beh2b",
+      "say": "The mewing has been compared to a kitten’s.",
+      "on": [
+       "wp:Vocalization/p1/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "beh3",
+      "say": "It hardly migrates at all, though some birds move north once breeding is over.",
+      "on": [
+       "wp:Movement/p1/s1"
+      ]
+     },
+     "more": {
+      "id": "beh3b",
+      "say": "Some stray birds have flown a very long way.",
+      "on": [
+       "wp:Movement/p1/s2"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "range",
+   "map_wikipedia": [
+    {
+     "area": "PER",
+     "kind": "breeds",
+     "rule": "part",
+     "word": {
+      "id": "mapw1",
+      "wpw": "wp:Distribution_and_habitat/p1/s2",
+      "from": "northern Perú"
+     }
+    },
+    {
+     "area": "CHL",
+     "kind": "breeds",
+     "rule": "end",
+     "word": {
+      "id": "mapw2",
+      "wpw": "wp:Distribution_and_habitat/p1/s2",
+      "from": "Chile"
+     }
+    },
+    {
+     "area": "ECU",
+     "kind": "lives",
+     "rule": "part",
+     "word": {
+      "id": "mapw3",
+      "wpw": "wp:lead/p1/s2",
+      "from": "Ecuador"
+     }
+    }
+   ],
+   "which": {
+    "id": "which",
+    "say": "Peru, Chile and Ecuador are filled whole, though the sentences say less: the bird breeds from a place in northern Peru down to a river near Valparaíso in Chile, and is found on Ecuador’s Pacific coast.",
+    "on": [
+     "wp:Distribution_and_habitat/p1/s2",
+     "wp:lead/p1/s2"
+    ]
+   },
+   "map_note": {
+    "text": "Filled only for sentences of Wikipedia’s. Peru and Chile are filled whole as lands where it breeds, but the second line below gives the two ends of the breeding range: a place in the north of Peru and a river near Valparaíso in Chile. Ecuador is filled whole for its Pacific coast. Costa Rica, Panama, Guatemala and Hawaii, in the last line below, are left plain: there the bird is a casual visitor or a stray.",
+    "of": [
+     "mapw1",
+     "mapw2",
+     "mapw3",
+     "rng1",
+     "rng2",
+     "rng2b",
+     "rng3"
+    ]
+   },
+   "tiles": [
+    {
+     "line": {
+      "id": "rng1",
+      "say": "It lives along the Pacific coast of three lands: Peru, Chile and Ecuador.",
+      "on": [
+       "wp:lead/p1/s2"
+      ]
+     },
+     "more": {
+      "id": "rng1b",
+      "say": "Its home is the region of the Humboldt Current.",
+      "on": [
+       "wp:Distribution_and_habitat/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "rng2",
+      "say": "Lobos de Tierra, which is in the north of Peru, is where its breeding range begins. It ends at the river Aconcagua, near Valparaíso in Chile.",
+      "on": [
+       "wp:Distribution_and_habitat/p1/s2"
+      ]
+     },
+     "more": {
+      "id": "rng2b",
+      "say": "When breeding is over, some wander north into Ecuador, and south as far as the area of Puerto Montt in Chile.",
+      "on": [
+       "wp:Distribution_and_habitat/p1/s3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "rng3",
+      "say": "To Costa Rica and Panama it comes as a casual visitor. In Hawaii and in Guatemala, strays have been recorded.",
+      "on": [
+       "wp:Distribution_and_habitat/p1/s4"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "conservation",
+   "tiles": [
+    {
+     "status": {
+      "id": "status",
+      "wd": "P141"
+     }
+    },
+    {
+     "line": {
+      "id": "con1",
+      "say": "Nobody knows how many there are. The numbers are believed to be falling, and the bird’s range is somewhat limited.",
+      "on": [
+       "wp:Status/p1/s2"
+      ]
+     },
+     "more": {
+      "id": "con1b",
+      "say": "For 2011, one estimate put the population at about 150,000.",
+      "on": [
+       "wp:Status/p1/s5"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "con2",
+      "say": "During an El Niño, its breeding succeeds far less than at other times.",
+      "on": [
+       "wp:Status/p1/s3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "con3",
+      "say": "People catch its main prey, small fish, and that is probably a threat. So is climate change.",
+      "on": [
+       "wp:Status/p1/s4",
+       "wp:Feeding/p1/s1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "fun",
+   "facts": [
+    {
+     "head": {
+      "id": "ff1",
+      "say": "Big flocks crowd round fishing boats. They also follow the feeding of whales and dolphins, sea lions and cormorants.",
+      "on": [
+       "wp:Feeding/p1/s2"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff2",
+      "say": "The strays recorded in Hawaii stayed on those islands from March right through November.",
+      "on": [
+       "wp:Distribution_and_habitat/p1/s5",
+       "wp:Distribution_and_habitat/p1/s4"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff3",
+      "say": "Birds can escape from captivity. That makes it hard to tell whether one seen far from home is a true stray.",
+      "on": [
+       "wp:Captivity/p1/s2"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "names",
+   "title": "Its family",
+   "tiles": [
+    {
+     "line": {
+      "id": "nam1",
+      "say": "Larosterna, its genus, holds no other bird. No subspecies of it are accepted.",
+      "on": [
+       "wp:Taxonomy_and_systematics/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam2",
+      "say": "Gulls, skimmers and terns make up its family, the Laridae. Among them it is one of the terns.",
+      "on": [
+       "wp:lead/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam3",
+      "say": "Its feathers set it apart, yet it is a closer relative of the typical terns, Sterna, than five other groups of terns that look far more like them.",
+      "on": [
+       "wp:Taxonomy_and_systematics/p1/s2"
+      ]
+     }
+    }
+   ]
+  }
+ ],
+ "candidates": [
+  {
+   "say": "From Colombia there are sightings that nobody has proved; a committee of bird experts counts the bird there as hypothetical, and one photographed sighting of July 2023 stands in a nature database.",
+   "on": [
+    "wp:Distribution_and_habitat/p2/s1",
+    "wp:Distribution_and_habitat/p2/s2"
+   ],
+   "why": "hedged twice over, and nothing a child would ask first; the land is not filled either"
+  },
+  {
+   "say": "Near Puerto Montt the wanderers are known from photographed sightings in a nature database, once four birds together.",
+   "on": [
+    "wp:Distribution_and_habitat/p1/s3"
+   ],
+   "why": "a detail of one database; the line on the wandering after breeding already names the place"
+  },
+  {
+   "say": "The anchoveta’s scientific name is Engraulis ringens.",
+   "on": [
+    "wp:Feeding/p1/s1"
+   ],
+   "why": "a name of another animal; left out for length"
+  },
+  {
+   "say": "Its eye has a brown iris.",
+   "on": [
+    "wp:Description/p1/s6"
+   ],
+   "why": "the line on the bill, the legs and the feet is long enough, and the iris is a hard word for little gain"
+  },
+  {
+   "say": "It is a tern of the subfamily Sterninae.",
+   "on": [
+    "wp:lead/p1/s1"
+   ],
+   "why": "the family is told; a second Latin group name adds little for a child"
+  }
+ ],
+ "not_found": [
+  {
+   "id": "nf-span",
+   "what": "wingspan",
+   "none": "a wingspan.",
+   "looked": "Wikipedia, “Inca tern”, the revision of 3 December 2026: no sentence gives one, and no list, table, caption or box. Wikidata, item Q839862, revision 2569283406: no wingspan."
+  }
+ ],
+ "doubts": [
+  "The weight: the article gives a span of 180 to 210 g; Wikidata gives one figure, 180 g, marked as an adult’s weight and resting on a study of ageing in birds. That is the lower end of the article’s span. Both stand on the face: the article’s span as the large figure, and the two on one ruler under it, each row named for its source.",
+  "The clutch: the article says usually two, now and then one. Wikidata’s “litter size” of 2 cites the Handbook of the Birds of the World, a work this site links and never copies, and is not shown.",
+  "The wingspan: the card prints 85 cm, but of the card a page shows only the nest. Neither the article nor the item gives a wingspan; the sources say so once, as a thing looked for.",
+  "The numbers: one sentence of the article says that the size of the population is unknown, another gives one estimate of about 150,000 for 2011. Both are told, the estimate as one estimate.",
+  "Strays: the article’s opening calls the bird a stray in Hawaii and in Central America as a whole; its part on distribution is finer (a casual visitor in two lands of Central America, a stray in a third and in Hawaii). The page follows the finer sentence.",
+  "“Casual visitor” is read here as a hedge of the kind the rule of names leaves unfilled (a bird that comes without rule, not a visitor of a season): Costa Rica and Panama are not filled, and the line under the map says so. Guatemala and Hawaii (strays) and Colombia (counted as hypothetical) are not filled either; Colombia is named in no line of the page.",
+  "The map rests on sentences alone. Filled: Peru (breeds; the sentence names its north as the place where the breeding range begins: a part), Chile (breeds; named as the southern end of the breeding range, and it joins Peru: an end), Ecuador (lives; the opening names its Pacific coast as a place of the bird: a part). Chile and Ecuador are filled as whole lands, as the guide says for a land outside Europe; that colours their far islands too (Easter Island, the Galápagos), where no sentence places the bird. The ruling of 7 Dec 2026 on main parts speaks of lands of Europe and is not widened here.",
+  "Spellings: the article writes two names of lands with an accent; the page’s own lines write Peru and Panama, and the map’s legend keeps the article’s spelling.",
+  "The status is of the Red List’s edition 2021.3, as Wikidata holds it; the article says near threatened too, in two sentences, and names no year.",
+  "The food picture: the build holds no picture of a fish, the bird’s main food; fish is said in the first line of Food, and the one picture (a shrimp) stands for a lesser food. A reader of pictures has yet to hold it against its word.",
+  "The sentence on El Niño stands in the article inside quotation marks, and the article does not say in its text whose words they are. The page tells the fact in its own words.",
+  "The calls: the article gives two of them in quotation marks; the page says them in its own words and shows no block of Wikipedia’s words.",
+  "How long the eggs are sat on: the article says that it is not known. The page says so in a line of Nesting."
+ ],
+ "status_read": [
+  {
+   "on": "wp:lead/p1/s1",
+   "why": "the same status as Wikidata’s (near threatened); the sentence names no year"
+  },
+  {
+   "on": "wp:Status/p1/s1",
+   "why": "the same status as Wikidata’s (near threatened); the sentence names no year"
+  }
+ ]
+}

@@ -1,0 +1,628 @@
+{
+ "bird": "Microchera albocoronata",
+ "slug": "snowcap",
+ "name": "Snowcap",
+ "sources": {
+  "wikipedia": "Snowcap",
+  "wikidata": "Q524681"
+ },
+ "why": [
+  "The article says in one sentence what this bird is known for: the white on a grown male’s forehead and crown, from which both of its names come. So the lead is the white cap, and the colours round it stand under Size and look, subspecies by subspecies.",
+  "The bird has no book and no picture: the page rests on the article, the item’s status and weight, and the card’s nest. The article allows 33 of Wikipedia’s own words. They go to the figures first (length, weight, clutch, and four heights on one ruler), then to the four lands of the map. The nest’s height and the song are said in lines."
+ ],
+ "parts": [
+  {
+   "part": "lead",
+   "title": "The white cap",
+   "tiles": [
+    {
+     "line": {
+      "id": "lead1",
+      "say": "A grown male of this hummingbird has a white forehead and a white crown. That holds for both subspecies.",
+      "on": [
+       "wp:lead/p1/s1",
+       "wp:Description/p1/s3"
+      ]
+     },
+     "big": true
+    },
+    {
+     "line": {
+      "id": "lead2",
+      "say": "Its English name and its scientific name both come from that white.",
+      "on": [
+       "wp:Description/p1/s3"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "size",
+   "title": "Size and look",
+   "tiles": [
+    {
+     "figs": [
+      {
+       "kicker": "How long",
+       "stat": {
+        "id": "len",
+        "fig": "6.5–7",
+        "unit": "cm",
+        "as": "6.5 to 7 cm",
+        "on": [
+         "wp:Description/p1/s1"
+        ]
+       }
+      },
+      {
+       "kicker": "How heavy",
+       "stat": {
+        "id": "weight",
+        "fig": "2.7",
+        "unit": "g",
+        "as": "about 2.7 g",
+        "on": [
+         "wp:Description/p1/s1"
+        ],
+        "q": "about",
+        "others": [
+         {
+          "id": "weight-wd",
+          "wd": "P2067"
+         }
+        ]
+       }
+      }
+     ]
+    },
+    {
+     "line": {
+      "id": "look-m",
+      "say": "In the subspecies albocoronata the male is dark purple above; his nape is purplish black. A reddish gloss lies on his back and rump. Face and underside are black, glossed with reddish purple.",
+      "on": [
+       "wp:Taxonomy_and_systematics/p1/s1",
+       "wp:Description/p1/s4",
+       "wp:Description/p1/s5"
+      ]
+     },
+     "more": {
+      "id": "look-m-b",
+      "say": "In the subspecies parvirostris a male’s tail feathers show less white. His gloss is brighter: a coppery purple, above and below.",
+      "on": [
+       "wp:Description/p1/s7"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "look-f",
+      "say": "In both subspecies a grown female’s back is metallic green. Underneath she is a pale grayish white.",
+      "on": [
+       "wp:Description/p1/s8",
+       "wp:Description/p1/s9"
+      ]
+     },
+     "more": {
+      "id": "look-f-b",
+      "say": "Bronze are the middle feathers of her tail. The outer ones are black for the most part, with white tips and white at the base.",
+      "on": [
+       "wp:Description/p1/s10"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "bill",
+      "say": "Males and females alike have black legs and a black bill, which is short.",
+      "on": [
+       "wp:Description/p1/s2"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "habitat",
+   "tiles": [
+    {
+     "line": {
+      "id": "hab1",
+      "say": "It lives in humid forest of the lowlands and the mountains, in half-open woodland, and in forest that has grown back.",
+      "on": [
+       "wp:Distribution_and_habitat/p1/s4"
+      ]
+     },
+     "more": {
+      "id": "hab1b",
+      "say": "Deep inside the forest it is less common than at gaps in it, or in opener country such as plantations.",
+      "on": [
+       "wp:Distribution_and_habitat/p1/s5"
+      ]
+     }
+    },
+    {
+     "ruler": {
+      "rows": [
+       {
+        "label": "Costa Rica: breeds mostly",
+        "stat": {
+         "id": "alt-cri",
+         "fig": "300–800",
+         "unit": "m",
+         "as": "300 and 800 m",
+         "on": [
+          "wp:Distribution_and_habitat/p1/s6"
+         ]
+        }
+       },
+       {
+        "label": "Costa Rica: breeds locally",
+        "stat": {
+         "id": "alt-cri-top",
+         "fig": "1,000",
+         "unit": "m",
+         "as": "as high as 1,000 m",
+         "on": [
+          "wp:Distribution_and_habitat/p1/s6"
+         ],
+         "q": "up to"
+        }
+       },
+       {
+        "label": "Costa Rica: a few wander",
+        "stat": {
+         "id": "alt-wander",
+         "fig": "1,400",
+         "unit": "m",
+         "as": "about 1,400 m",
+         "on": [
+          "wp:Movement/p1/s1"
+         ],
+         "q": "about"
+        }
+       },
+       {
+        "label": "Found in Panama",
+        "other": true,
+        "stat": {
+         "id": "alt-pan",
+         "fig": "600–1,650",
+         "unit": "m",
+         "as": "600 and 1,650 m",
+         "on": [
+          "wp:Distribution_and_habitat/p1/s7"
+         ]
+        }
+       }
+      ],
+      "note": "Three rows are from Costa Rica. Its wanderers are a few birds that climb above the zone where they breed, once breeding is over."
+     }
+    },
+    {
+     "line": {
+      "id": "hab3",
+      "say": "When breeding is over, Costa Rica’s snowcaps mostly move down to lower ground.",
+      "on": [
+       "wp:Movement/p1/s1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "food",
+   "tiles": [
+    {
+     "line": {
+      "id": "food1",
+      "say": "It looks for nectar at every height of its home, down in the understory and up in the canopy.",
+      "on": [
+       "wp:Feeding/p1/s1"
+      ]
+     },
+     "more": {
+      "id": "food1b",
+      "say": "It typically takes the nectar from small flowers: those of trees, vines, shrubs and epiphytes.",
+      "on": [
+       "wp:Feeding/p1/s3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "food2",
+      "say": "Besides nectar, it picks arthropods off leaves.",
+      "on": [
+       "wp:Feeding/p1/s4"
+      ]
+     },
+     "more": {
+      "id": "food2b",
+      "say": "Males catch small insects as well, by hawking: they start from a perch.",
+      "on": [
+       "wp:Feeding/p1/s4"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "nesting",
+   "tiles": [
+    {
+     "figs": [
+      {
+       "kicker": "Eggs in a clutch",
+       "stat": {
+        "id": "clutch",
+        "fig": "2",
+        "unit": "eggs",
+        "as": "two eggs",
+        "on": [
+         "wp:Breeding/p1/s5"
+        ]
+       }
+      }
+     ]
+    },
+    {
+     "line": {
+      "id": "nest1",
+      "say": "The female builds the nest: a small cup of plant down and scales of tree ferns, with some lichen and moss on its outside.",
+      "on": [
+       "wp:Breeding/p1/s3"
+      ]
+     },
+     "more": {
+      "id": "nest1b",
+      "say": "Its place is typically 1.7 to 3 m up from the ground: a twig, or a vine that dangles.",
+      "on": [
+       "wp:Breeding/p1/s4"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "eggs1",
+      "say": "How long the eggs are sat on is not known, nor how long the young take to fledge.",
+      "on": [
+       "wp:Breeding/p1/s5"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "season",
+      "say": "January to May is its breeding season in Costa Rica. For other lands the season has not been worked out.",
+      "on": [
+       "wp:Breeding/p1/s1"
+      ]
+     }
+    },
+    {
+     "card": {
+      "id": "card-nest",
+      "card": "nest"
+     },
+     "label": "On the game card, the nest is:"
+    }
+   ]
+  },
+  {
+   "part": "behaviour",
+   "tiles": [
+    {
+     "line": {
+      "id": "beh1",
+      "say": "To court females, males gather at leks, up to six in a loose group.",
+      "on": [
+       "wp:Breeding/p1/s2"
+      ]
+     },
+     "more": {
+      "id": "beh1b",
+      "say": "At the lek a male sings from his perch and chases other males.",
+      "on": [
+       "wp:Breeding/p1/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "beh2",
+      "say": "The male’s song is a soft melody that sputters and warbles.",
+      "on": [
+       "wp:Vocalization/p1/s1"
+      ]
+     },
+     "more": {
+      "id": "beh2b",
+      "say": "One of its calls is soft, high-pitched and dry. In aggressive meetings it chatters and gives buzzy notes.",
+      "on": [
+       "wp:Vocalization/p1/s2"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "range",
+   "map_wikipedia": [
+    {
+     "area": "HND",
+     "kind": "lives",
+     "rule": "named",
+     "word": {
+      "id": "mapw1",
+      "wpw": "wp:lead/p1/s2",
+      "from": "Honduras"
+     }
+    },
+    {
+     "area": "NIC",
+     "kind": "lives",
+     "rule": "named",
+     "word": {
+      "id": "mapw2",
+      "wpw": "wp:lead/p1/s2",
+      "from": "Nicaragua"
+     }
+    },
+    {
+     "area": "CRI",
+     "kind": "lives",
+     "rule": "named",
+     "word": {
+      "id": "mapw3",
+      "wpw": "wp:lead/p1/s2",
+      "from": "Costa Rica"
+     }
+    },
+    {
+     "area": "PAN",
+     "kind": "lives",
+     "rule": "named",
+     "word": {
+      "id": "mapw4",
+      "wpw": "wp:lead/p1/s2",
+      "from": "Panama"
+     }
+    }
+   ],
+   "which": {
+    "id": "which",
+    "say": "All four lands are filled whole, though other sentences say less of each. For the subspecies parvirostris they name the Caribbean slope, from Honduras’s south through Nicaragua to Costa Rica, some places on the Pacific slope of Costa Rica and, with a “possibly”, Panama’s west. For the subspecies albocoronata they name western Panama.",
+    "on": [
+     "wp:lead/p1/s2",
+     "wp:Distribution_and_habitat/p1/s1",
+     "wp:Distribution_and_habitat/p1/s2",
+     "wp:Distribution_and_habitat/p1/s3"
+    ]
+   },
+   "map_note": {
+    "text": "Filled only for sentences of Wikipedia’s: the four lands of the first line below, each filled whole. The other lines place the bird in parts of them: the south of Honduras, the west of Panama and, for one subspecies, the Caribbean slope. Central America is filled in these four lands only.",
+    "of": [
+     "mapw1",
+     "mapw2",
+     "mapw3",
+     "mapw4",
+     "rng0",
+     "rng1",
+     "rng1b",
+     "rng2"
+    ]
+   },
+   "tiles": [
+    {
+     "line": {
+      "id": "rng0",
+      "say": "It is a bird of four lands: Honduras, Nicaragua, Costa Rica and Panama.",
+      "on": [
+       "wp:lead/p1/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "rng1",
+      "say": "The subspecies parvirostris lives further north than the other, and more widely. Its home is Central America’s Caribbean slope, from the south of Honduras by way of Nicaragua to Costa Rica; possibly it reaches the west of Panama too.",
+      "on": [
+       "wp:Distribution_and_habitat/p1/s1",
+       "wp:Distribution_and_habitat/p1/s2"
+      ]
+     },
+     "more": {
+      "id": "rng1b",
+      "say": "Here and there it also lives on the Pacific slope of Costa Rica.",
+      "on": [
+       "wp:Distribution_and_habitat/p1/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "rng2",
+      "say": "The other subspecies, albocoronata, lives in the west of Panama, on the Caribbean slope and on the Pacific one.",
+      "on": [
+       "wp:Distribution_and_habitat/p1/s3"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "conservation",
+   "tiles": [
+    {
+     "status": {
+      "id": "status",
+      "wd": "P141"
+     }
+    },
+    {
+     "line": {
+      "id": "con1",
+      "say": "Nobody knows how many snowcaps there are. Their number is believed to be going down.",
+      "on": [
+       "wp:Status/p1/s1"
+      ]
+     },
+     "more": {
+      "id": "con1b",
+      "say": "The IUCN has identified no threat that is pressing right now.",
+      "on": [
+       "wp:Status/p1/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "con2",
+      "say": "It is common in places in Costa Rica. But severe loss of forest is a threat in many parts of the bird’s range.",
+      "on": [
+       "wp:Status/p1/s3"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "fun",
+   "facts": [
+    {
+     "head": {
+      "id": "ff1",
+      "say": "Spiderweb holds the nest together.",
+      "on": [
+       "wp:Breeding/p1/s3"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff2",
+      "say": "A male defends the places where he feeds against other snowcaps. But he gives way to larger hummingbirds.",
+      "on": [
+       "wp:Feeding/p1/s2"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff3",
+      "say": "A young male looks like a grown female, but has a thin white line over his eye as well. Bit by bit, his whitish underside turns purplish black.",
+      "on": [
+       "wp:Description/p1/s11"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "names",
+   "tiles": [
+    {
+     "line": {
+      "id": "nam1",
+      "say": "It is one of the hummingbirds known as the “emeralds”.",
+      "on": [
+       "wp:lead/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam2",
+      "say": "There are two subspecies: albocoronata and parvirostris.",
+      "on": [
+       "wp:Taxonomy_and_systematics/p1/s1"
+      ]
+     },
+     "more": {
+      "id": "nam2b",
+      "say": "When first described, albocoronata was named Mellisuga albo-coronata, and parvirostris was named Panychlora parvirostris.",
+      "on": [
+       "wp:Taxonomy_and_systematics/p1/s1",
+       "wp:Taxonomy_and_systematics/p1/s2"
+      ]
+     }
+    }
+   ]
+  }
+ ],
+ "candidates": [
+  {
+   "say": "In the subspecies albocoronata the male’s middle tail feathers are a metallic bronze; the others have a white base and a black end.",
+   "on": [
+    "wp:Description/p1/s6"
+   ],
+   "why": "a fourth list of feather colours; Size and look keeps the body of each sex and the female’s tail"
+  },
+  {
+   "say": "The feathers that cover the base of the tail are glossed reddish in that male and bronze in the female.",
+   "on": [
+    "wp:Description/p1/s4",
+    "wp:Description/p1/s8"
+   ],
+   "why": "the article’s word for those feathers is one a child does not know, and the lines are full"
+  },
+  {
+   "say": "The second way the song is written out.",
+   "on": [
+    "wp:Vocalization/p1/s1"
+   ],
+   "why": "the article sets the song’s letters inside quotation marks, as another work’s words; the page shows none of them"
+  },
+  {
+   "say": "It belongs to the tribe Trochilini of the subfamily Trochilinae.",
+   "on": [
+    "wp:lead/p1/s1"
+   ],
+   "why": "two Latin names of groups tell a child nothing; Its names keeps the “emeralds”"
+  },
+  {
+   "say": "The nest’s height above the ground as a figure of its own.",
+   "on": [
+    "wp:Breeding/p1/s4"
+   ],
+   "why": "the sentence’s hedge stands far before the figure, so the height is said in a line with the hedge; and the words were needed for the heights of the land"
+  }
+ ],
+ "not_found": [
+  {
+   "id": "nf-span",
+   "what": "wingspan",
+   "none": "a wingspan.",
+   "looked": "Wikipedia, “Snowcap”, the revision of 5 October 2025: no sentence, list, table or caption gives one. Wikidata, item Q524681, as it stood on 14 November 2026: no wingspan."
+  }
+ ],
+ "doubts": [
+  "The weight: the article says about 2.7 g; Wikidata’s 2.7 g is marked there as an adult weight and cites a paper on communities of hummingbirds. The two agree. The article’s figure stands on the face with its hedge, Wikidata’s in the box behind it.",
+  "The clutch: Wikidata’s litter size of 2 cites the Handbook of the Birds of the World, a work this site links and never copies, and is not shown; the article’s two eggs are, and the two agree. Wikidata’s range map is a file of someone else’s without a source and is not shown or read.",
+  "“The subspecies albocoronata” is this page’s wording for what the article calls the nominate subspecies; the male’s colours in the first line of look are that subspecies’ alone, as the article gives them. The white cap, the bill and legs and the female’s colours are said of both subspecies.",
+  "The heights: the row for breeding in Costa Rica keeps the article’s “mostly” in its name, the next row its “locally”; the generator knows neither word as a hedge. The row for Panama is where the bird is found there, not where it breeds; its name says so.",
+  "The nest’s height: the article’s “typically” stands far before the figure, so the height is said in a line that keeps the hedge, not shown as a figure.",
+  "The leks: the sentence’s loose groups hold six at most, and it does not say six of what; the page’s line keeps that open (“up to six in a loose group”).",
+  "The song and the calls: the article gives them inside quotation marks, as another work’s words. The page tells them in its own words and shows none of the written-out syllables (a block of them stood here until the second reading of the half). The article writes the song in two ways, joined by “or”.",
+  "“Hawking” is kept as the article’s word; the line adds only that the male starts from a perch, which the sentence says.",
+  "The status is of the Red List’s edition 2021.3, as Wikidata holds it; the article states the same status in one sentence and names no year. A second sentence names the IUCN for threats it has not found, and states no status.",
+  "The map rests on sentences alone. Filled as lands where it lives, each by the clause “named”, all four for the opening’s second sentence: Honduras, Nicaragua, Costa Rica, Panama. Four areas in four places. The kind is “lives” for all four, though one sentence has the bird breed in Costa Rica: the page tells the breeding in lines, and a map with one land marked apart would show a difference the article does not make.",
+  "Honduras and Panama: other sentences name only a part (the south of Honduras; the west of Panama), parts the map’s set does not have. By the ruling of 7 Dec 2026 on such a land each is filled whole, and both lines under the map say which part is named. For one of the two subspecies Panama is hedged (“possibly”); for the other, and in the sentence on heights, it is not, so Panama is filled.",
+  "Central America is an area of the map’s set (a region). One sentence names its Caribbean side and then the four lands one by one; by the rule of 6 Dec 2026 (where a sentence names parts, fill the parts) the region is filled in those four lands only, and the line under the map says so. Belize, Guatemala and El Salvador stay plain.",
+  "The line on what is filled whole was worded twice more after second readers’ doubts: round 601 asked that it say less of all four lands, not of two, and keep the hedge on Panama; round 602 asked for the sentence that names the subspecies, which is now among its grounds. The line on threats names the IUCN since round 601: without the name it read as a wider claim than the sentence makes, beside the felling of forest told in the next line.",
+  "No land that the map’s set has twice, whole and as its main part, is filled on this map.",
+  "Food pictures: none. The build holds no picture of nectar, the main food. A beetle has been read as a stand-in for “insects”, but it would be the page’s only picture and would stand over a lesser food of the males; arthropods and insects are said in lines.",
+  "The card of this bird is of the hummingbirds’ kind: its nest reads “none”, and the page shows that as the card’s, beside the article’s small cup."
+ ],
+ "status_read": [
+  {
+   "on": "wp:Status/p1/s1",
+   "why": "the same status as Wikidata’s (least concern); the sentence names no year"
+  },
+  {
+   "on": "wp:Status/p1/s2",
+   "why": "it names the IUCN only for threats that body has not found; it states no status and no year"
+  }
+ ]
+}

@@ -1,0 +1,98 @@
+{
+ "bird": "Lanius collurio",
+ "fills": [
+  {
+   "area": "su-ENG",
+   "kind": "lives",
+   "words": "arrives in the south of England very early in May",
+   "fact": "map1"
+  },
+  {
+   "area": "su-WLS",
+   "kind": "lives",
+   "words": "and in Wales",
+   "fact": "map6"
+  },
+  {
+   "area": "su-SCT",
+   "kind": "lives",
+   "words": "In the south-east of Scotland it has occasionally been known to breed, as well as at Cambuslang, Lanarkshire, in 1893; but beyond the Forth it is rare",
+   "fact": "map2",
+   "why": "the book has it breeding there now and then, and calls it rare beyond the Forth",
+   "why_fact": "map2w"
+  },
+  {
+   "area": "su-ESX",
+   "kind": "lives",
+   "words": "the only specimen recorded from Southern Spain, though in the north the bird is found from Catalonia to Santander",
+   "fact": "map4"
+  },
+  {
+   "area": "su-NOR",
+   "kind": "lives",
+   "words": "In summer the Red-backed Shrike is found in Scandinavia",
+   "fact": "map3",
+   "why": "the book’s own words are “In summer the Red-backed Shrike is found in Scandinavia”; and a ruling of the map’s owner (7 Dec 2026): for a book’s “Scandinavia” the main part of Norway and Sweden are filled, each whole",
+   "why_fact": "map3w"
+  },
+  {
+   "area": "SWE",
+   "kind": "lives",
+   "words": "In summer the Red-backed Shrike is found in Scandinavia",
+   "fact": "map3",
+   "why": "the book’s own words are “In summer the Red-backed Shrike is found in Scandinavia”; and a ruling of the map’s owner (7 Dec 2026): for a book’s “Scandinavia” the main part of Norway and Sweden are filled, each whole",
+   "why_fact": "map3w"
+  },
+  {
+   "area": "sub-western-europe",
+   "kind": "breeds",
+   "words": "Western Europe",
+   "fact": "mapw1",
+   "source": "wikipedia"
+  },
+  {
+   "area": "sub-southern-africa",
+   "kind": "winters",
+   "words": "southern Africa",
+   "fact": "mapw3",
+   "source": "wikipedia"
+  }
+ ],
+ "not_drawn": [
+  {
+   "words": "In the Shetlands Saxby says that he shot a young male on October 5th 1866, and that on June 9th (probably a slip for July) 1870, he saw a female Red-backed Shrike followed by three young birds already tolerably strong on the wing",
+   "why": "two dated records, of 1866 and of 1870; the book does not say that the bird lives there",
+   "fact": "nd1"
+  },
+  {
+   "words": "In Ireland the only example on record was shot on August 10th 1878, near Belfast",
+   "why": "the book knows of one bird there and no more",
+   "fact": "nd2"
+  },
+  {
+   "words": "Northern Europe as high as about 64° N. lat., and southward throughout the greater part of the Continent",
+   "why": "parts of a continent, told by a direction, a limit of latitude and “the greater part”; the book names no single lands here",
+   "fact": "nd3"
+  },
+  {
+   "words": "only once obtained it, with its nest, in the north of Portugal",
+   "why": "one find on record, in the south-west, where the book says the bird appears to be rare",
+   "fact": "nd4"
+  },
+  {
+   "words": "the basin of the Mediterranean",
+   "why": "the lands round a sea, which no area of the map’s set names; the book says comparatively few stay to breed there",
+   "fact": "nd5"
+  },
+  {
+   "words": "the high grounds of Hermon, Lebanon, and the Altai Mountains",
+   "why": "high grounds: a mountain, a range of mountains, and between them a name that is most likely the range called Lebanon, not the land",
+   "fact": "nd6"
+  },
+  {
+   "words": "its migrations extend to Natal and Cape Colony",
+   "why": "a limit (“extend to”): the book says how far its winter journeys reach",
+   "fact": "nd7"
+  }
+ ]
+}

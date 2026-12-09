@@ -1,0 +1,53 @@
+{
+ "bird": "Archilochus alexandri",
+ "fills": [
+  {
+   "area": "US-CA",
+   "kind": "lives",
+   "words": "Hab. California and Mexico.",
+   "fact": "map1"
+  },
+  {
+   "area": "MEX",
+   "kind": "lives",
+   "words": "Hab. California and Mexico.",
+   "fact": "map1"
+  },
+  {
+   "area": "su-USB",
+   "kind": "lives",
+   "words": "most of the western United States",
+   "fact": "mapw1",
+   "source": "wikipedia"
+  },
+  {
+   "area": "CA-BC",
+   "kind": "lives",
+   "words": "British Columbia",
+   "fact": "mapw2",
+   "source": "wikipedia"
+  }
+ ],
+ "not_drawn": [
+  {
+   "words": "Within the limits of the United States",
+   "why": "a land named for one district: the book says that there only one man has noticed the bird, and that his collection was made in California",
+   "fact": "nd1"
+  },
+  {
+   "words": "the burying-ground at Sacramento city",
+   "why": "a burying-ground in a town, where one man detected the bird; no area of the map’s set has that name",
+   "fact": "nd2"
+  },
+  {
+   "words": "at Guaymas",
+   "why": "a single place where the bird was seen, not a land; no area of the map’s set has that name",
+   "fact": "nd3"
+  },
+  {
+   "words": "of North America",
+   "why": "said of another bird, the ruby-throated Humming Bird, with which the book compares this one in size",
+   "fact": "nd4"
+  }
+ ]
+}

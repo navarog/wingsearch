@@ -1,0 +1,903 @@
+{
+ "bird": "Bombycilla cedrorum",
+ "slug": "cedar-waxwing",
+ "name": "Cedar Waxwing",
+ "sources": {
+  "wikipedia": "Cedar_waxwing",
+  "wikidata": "Q184314"
+ },
+ "why": [
+  "The lead is the red, wax-like tips on the wing: they gave the bird its name, the article calls them what stands out most on it, and the 1903 book has two notes of its own on them (grown birds often lack them; nobody knows their use).",
+  "Where the article gives numbers they are drawn: the length against the spread wings, the days on the eggs and in the nest, how fast and how high it flies. Its wandering after berries has no part of its own and stands under the map. The page opens with the 1903 book’s own cut of the bird (Fig. 216, p. 360), which was set by eye in the second pass: the tool that looks for a figure finds only a band without text, and this cut stands beside the lines."
+ ],
+ "hero": {
+  "figure": "coues1903-1-leaf416",
+  "alt": "An old black-and-white drawing of the head of a bird, seen from the side and facing left: a long pointed crest swept back, a black mask around the eye and a short bill.",
+  "credit": "From Coues, 1903, vol. 1, p. 360. The caption says “Ad. nat. del. E. C.”: drawn from nature by E. C. These letters match the initials of the book’s writer, Elliott Coues; the caption does not give a name."
+ },
+ "parts": [
+  {
+   "part": "lead",
+   "title": "The sealing-wax tips",
+   "tiles": [
+    {
+     "line": {
+      "id": "lead1",
+      "say": "Some of its wing feathers end in red tips that look like sealing wax. That is how the bird got its common name.",
+      "on": [
+       "wp:lead/p1/s3"
+      ]
+     },
+     "big": true
+    },
+    {
+     "line": {
+      "id": "lead2",
+      "say": "The wax-like drops sit in a small cluster at the tips of the secondaries, which are flight feathers of the wing. Nothing on the bird stands out more. The Bohemian waxwing has them too; the Japanese waxwing does not.",
+      "on": [
+       "wp:Description/p1/s6"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "lead3",
+      "say": "A 1903 book notes that birds which look grown up and fully feathered often have no wax tips.",
+      "on": [
+       "wax1"
+      ]
+     },
+     "more": {
+      "id": "lead3b",
+      "say": "It thinks the tips possibly drop off by themselves, apart from the moult of the feather. What they are for, it says, is unknown.",
+      "on": [
+       "wax2",
+       "wax1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "size",
+   "title": "Size and look",
+   "tiles": [
+    {
+     "figs": [
+      {
+       "kicker": "How long, roughly",
+       "stat": {
+        "id": "len",
+        "fig": "15–18",
+        "unit": "cm",
+        "as": "15–18 cm",
+        "on": [
+         "wp:Description/p1/s1"
+        ],
+        "others": [
+         {
+          "id": "len-book",
+          "quote": "size2",
+          "from": "Length 6.50–7.25",
+          "to": "Length 6.50–7.25"
+         }
+        ]
+       }
+      },
+      {
+       "kicker": "Wings spread",
+       "stat": {
+        "id": "span",
+        "fig": "22–30",
+        "unit": "cm",
+        "as": "22 to 30 cm",
+        "on": [
+         "wp:Description/p1/s2"
+        ]
+       }
+      },
+      {
+       "kicker": "How heavy",
+       "stat": {
+        "id": "weight",
+        "fig": "30",
+        "unit": "g",
+        "as": "roughly 30 g",
+        "on": [
+         "wp:Description/p1/s1"
+        ],
+        "q": "about"
+       }
+      }
+     ]
+    },
+    {
+     "ruler": {
+      "rows": [
+       {
+        "of": "len",
+        "label": "Its length"
+       },
+       {
+        "of": "span",
+        "label": "Its wings, spread",
+        "kind": "span"
+       }
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "look1",
+      "say": "Its colours are mainly brown, grey and yellow. A thin white border runs round its black mask, and the crest is often laid flat, drooping behind the head.",
+      "on": [
+       "wp:lead/p1/s2",
+       "wp:Description/p1/s15",
+       "wp:Description/p1/s13"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "look2",
+      "say": "Male and female look the same. A young bird is streaked on the flanks and the throat, and the black mask is often missing.",
+      "on": [
+       "wp:Description/p1/s17",
+       "wp:Description/p1/s16"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "habitat",
+   "tiles": [
+    {
+     "line": {
+      "id": "hab1",
+      "say": "It likes best the trees along the edges of woods and forests, above all where it can get at berries, and at water as well.",
+      "on": [
+       "wp:Distribution_and_habitat/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "hab2",
+      "say": "Running water draws waxwings by its sound. They like to drink from shallow creeks and to bathe in them.",
+      "on": [
+       "wp:Distribution_and_habitat/p1/s3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "hab3",
+      "say": "In towns and suburbs it often favours parkland, golf courses, cemeteries and other planted grounds where the trees stand well apart; also bushes that bear berries, and water close by, a birdbath or a fountain for example.",
+      "on": [
+       "wp:Distribution_and_habitat/p1/s4"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "food",
+   "tiles": [
+    {
+     "tiles": [
+      {
+       "icon": "delapouite/raspberry",
+       "word": {
+        "id": "eat1",
+        "word": "food1",
+        "from": "berries",
+        "to": "berries"
+       }
+      },
+      {
+       "icon": "delapouite/cherry",
+       "word": {
+        "id": "eat2",
+        "wpw": "wp:Digestion/p1/s1",
+        "from": "fruits"
+       }
+      },
+      {
+       "icon": "delapouite/flying-beetle",
+       "word": {
+        "id": "eat3",
+        "wpw": "wp:Diet/p1/s1",
+        "from": "insects"
+       }
+      }
+     ],
+     "tiles_note": "A cherry stands for “fruits” and a beetle for “insects”. “Berries” is a 1903 book’s word; the other two words are Wikipedia’s."
+    },
+    {
+     "line": {
+      "id": "food1",
+      "say": "All year round it eats sugary fruit and berries: those of dogwood, hawthorn, serviceberry, winterberry, juniper and cedar, for example. In the breeding season insects become an important part of its food as well.",
+      "on": [
+       "wp:Diet/p1/s1"
+      ]
+     },
+     "more": {
+      "id": "food1b",
+      "say": "It can live on fruit alone, because it digests fruits that hold simple sugars so well.",
+      "on": [
+       "wp:Digestion/p1/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "food3",
+      "say": "It relies mainly on fruit until the fruit runs out in spring, when the birds begin eating flowers and insects. For such cases, a study of 212 birds found that fruit made up 84% of what was in the stomachs, invertebrates 12% and flowers 4%.",
+      "on": [
+       "wp:Digestion/p1/s3",
+       "wp:Digestion/p1/s4"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "food2",
+      "say": "It swallows berries whole. Insects it sometimes catches by flying out over water.",
+      "on": [
+       "wp:Diet/p1/s3",
+       "wp:Diet/p1/s4"
+      ]
+     },
+     "more": {
+      "id": "food2b",
+      "say": "Seeds that can still sprout turn up in its droppings, which suggests it may play an important part in spreading seeds.",
+      "on": [
+       "wp:Digestion/p3/s2"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "nesting",
+   "tiles": [
+    {
+     "figs": [
+      {
+       "kicker": "Eggs in a clutch",
+       "stat": {
+        "id": "clutch",
+        "fig": "5–6",
+        "unit": "eggs",
+        "as": "Usually, five or six eggs",
+        "on": [
+         "wp:Breeding/p1/s10"
+        ],
+        "q": "usually"
+       },
+       "also": {
+        "label": "A 1903 book says:",
+        "stat": {
+         "id": "clutch-book",
+         "word": "food1",
+         "from": "eggs 3–6",
+         "to": "eggs 3–6"
+        }
+       }
+      },
+      {
+       "kicker": "Days the eggs are sat on",
+       "stat": {
+        "id": "incub",
+        "fig": "11–13",
+        "unit": "days",
+        "as": "11 to 13 days",
+        "on": [
+         "wp:Breeding/p1/s10"
+        ]
+       }
+      },
+      {
+       "kicker": "Days in the nest after hatching",
+       "stat": {
+        "id": "fledge",
+        "fig": "14–18",
+        "unit": "days",
+        "as": "about 14 to 18 days",
+        "on": [
+         "wp:Breeding/p1/s15"
+        ],
+        "q": "about"
+       }
+      }
+     ]
+    },
+    {
+     "line": {
+      "id": "nest1",
+      "say": "The nest is an open cup, loosely built of twigs and grass and lined with softer stuff. A tree branch holds it up, on average 2 to 6 metres above the ground, though sometimes a good deal higher.",
+      "on": [
+       "wp:Breeding/p1/s6"
+      ]
+     },
+     "more": {
+      "id": "nest1b",
+      "say": "A 1903 book has the nest in trees or bushes, in the crotch of a bough or saddled on a limb, and says the bird breeds late, in June and July, in orchards and groves.",
+      "on": [
+       "food1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "eggs1",
+      "say": "The eggs are oval and smooth, with very little gloss or none. The shells are light grey or bluish grey, in various shades, marked irregularly with spots of dark brown or blotches of greyish brown.",
+      "on": [
+       "wp:Breeding/p1/s11",
+       "wp:Breeding/p1/s12"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "build1",
+      "say": "Building a nest takes about five or six days, and as many as 2,500 trips there and back. Sometimes the female steals stuff for her nest out of the nests of other species.",
+      "on": [
+       "wp:Breeding/p1/s7",
+       "wp:Breeding/p1/s8"
+      ]
+     }
+    },
+    {
+     "card": {
+      "id": "card-nest",
+      "card": "nest"
+     },
+     "label": "On the game card, the nest is:"
+    }
+   ]
+  },
+  {
+   "part": "behaviour",
+   "title": "Behaviour and voice",
+   "tiles": [
+    {
+     "line": {
+      "id": "beh1",
+      "say": "It is a sociable bird, seen in flocks the whole year. It holds no territory, and birds will often groom one another.",
+      "on": [
+       "wp:Behavior_and_ecology/p1/s1",
+       "wp:Behavior_and_ecology/p1/s2"
+      ]
+     },
+     "more": {
+      "id": "beh1b",
+      "say": "When it is not breeding, hundreds of birds often feed together in one big flock.",
+      "on": [
+       "wp:Distribution_and_habitat/p2/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "court1",
+      "say": "To court a female, the male hops about in a kind of dance; an interested female hops back. In courtship the two also sit side by side and pass small things to and fro, such as a flower petal or an insect.",
+      "on": [
+       "wp:Breeding/p1/s2",
+       "wp:Breeding/p1/s3",
+       "wp:Breeding/p1/s4"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "voice1",
+      "say": "Its two common calls are whistles, very high in pitch, and buzzy trills that last about half a second. They are often written “see” or “sree”.",
+      "on": [
+       "wp:Vocalizations/p1/s1"
+      ]
+     }
+    },
+    {
+     "figs": [
+      {
+       "kicker": "How fast it flies",
+       "stat": {
+        "id": "speed",
+        "fig": "40",
+        "unit": "km/h",
+        "as": "40 km/h",
+        "on": [
+         "wp:Description/p2/s2"
+        ]
+       }
+      },
+      {
+       "kicker": "How high it flies",
+       "stat": {
+        "id": "height",
+        "fig": "610",
+        "unit": "m",
+        "as": "up to 610 m",
+        "on": [
+         "wp:Description/p2/s2"
+        ],
+        "q": "up to"
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "part": "range",
+   "map": {
+    "fills": [
+     {
+      "area": "con-north-america",
+      "kind": "lives",
+      "word": {
+       "id": "map1",
+       "word": "food1",
+       "from": "N. Am. at large",
+       "to": "N. Am. at large"
+      }
+     },
+     {
+      "area": "su-USB",
+      "kind": "winters",
+      "word": {
+       "id": "map2",
+       "word": "food1",
+       "from": "winters in most of the U. S.",
+       "to": "winters in most of the U. S."
+      }
+     }
+    ],
+    "not_drawn": [
+     {
+      "word": {
+       "id": "nd1",
+       "word": "food1",
+       "from": "to lat. 54° N. at least",
+       "to": "to lat. 54° N. at least"
+      },
+      "why": "a limit (“to”): the book says how far north, at least, the bird goes, and tells it by a line of latitude, which is no area of the map’s set"
+     }
+    ]
+   },
+   "which": {
+    "id": "which",
+    "say": "The book’s “N. Am. at large” is drawn as the whole continent of North America; its northern limit, “to lat. 54° N. at least”, is not drawn. The United States is filled whole, without Alaska and Hawaii, as a winter land, though the book says “most of the U. S.” The book also has the bird breed throughout its North American range; no fill is marked “Breeds” for those words.",
+    "on": [
+     "food1"
+    ]
+   },
+   "map_wikipedia": [
+    {
+     "area": "CAN",
+     "kind": "breeds",
+     "rule": "part",
+     "word": {
+      "id": "mapw1",
+      "wpw": "wp:lead/p1/s4",
+      "from": "southern Canada"
+     }
+    },
+    {
+     "area": [
+      "BLZ",
+      "GTM",
+      "HND",
+      "SLV",
+      "NIC",
+      "CRI",
+      "PAN"
+     ],
+     "kind": "winters",
+     "rule": "named",
+     "word": {
+      "id": "mapw2",
+      "wpw": "wp:lead/p1/s4",
+      "from": "Central America"
+     }
+    }
+   ],
+   "map_note": {
+    "text": "North America is filled for a 1903 book’s “N. Am. at large”, and the United States (without Alaska and Hawaii) as a winter land for the same book’s words. For a sentence of Wikipedia’s, Canada is marked as a breeding land, whole, though the sentence names only its south, and seven lands of Central America, from Belize to Panama, as winter lands. The far north-west of South America, named in the first line below, is not filled. Nor are western Europe and the United Kingdom, where the last line has only rare strays and reported sightings.",
+    "of": [
+     "map1",
+     "map2",
+     "mapw1",
+     "mapw2",
+     "rng1",
+     "rng3"
+    ]
+   },
+   "tiles": [
+    {
+     "line": {
+      "id": "rng1",
+      "say": "It is native to North and Central America. It nests in the south of Canada, in open country with trees. Winter takes it to the United States, into the southern half of that land, to Central America and to the far north-west of South America.",
+      "on": [
+       "wp:lead/p1/s4"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "rng2",
+      "say": "It is a nomad, and its winter movements are erratic. Even so, most of the birds migrate farther south, to the United States and past them, and sometimes as far as the north of South America.",
+      "on": [
+       "wp:Distribution_and_habitat/p2/s2"
+      ]
+     },
+     "more": {
+      "id": "rng2b",
+      "say": "A 1903 book says it migrates, or rather wanders, according to its food supply.",
+      "on": [
+       "food1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "rng3",
+      "say": "Rare strays have got as far as western Europe. For the United Kingdom there are seven reported sightings.",
+      "on": [
+       "wp:Distribution_and_habitat/p2/s4"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "conservation",
+   "title": "Conservation and life span",
+   "tiles": [
+    {
+     "status": {
+      "id": "status",
+      "wd": "P141"
+     }
+    },
+    {
+     "line": {
+      "id": "con1",
+      "say": "Its numbers are going up within its range. One reason is that fields are being left to grow into shrubland and forest. Another is that people plant mountain ash and other fruiting trees as landscaping.",
+      "on": [
+       "wp:Conservation_status/p1/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "con2",
+      "say": "Waxwings do sometimes fly into windows. Cars hit them too, when they look for food along roadsides.",
+      "on": [
+       "wp:Conservation_status/p1/s3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "life1",
+      "say": "The oldest cedar waxwing that anyone has observed had lived eight years plus two months.",
+      "on": [
+       "wp:Description/p4/s1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "fun",
+   "facts": [
+    {
+     "head": {
+      "id": "ff1",
+      "say": "When berries hang at the very tip of a twig, where no more than one bird at once can get at them, birds of a flock may sit in a row along the twig and hand berries from bill to bill, so that each gets its chance to eat.",
+      "on": [
+       "wp:Diet/p2/s1"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff2",
+      "say": "Sometimes it eats overripe fruit that has started to ferment, and gets drunk on it.",
+      "on": [
+       "wp:Diet/p3/s1"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff3",
+      "say": "The tail is usually yellow or orange, and which of the two depends on what the bird eats. A bird that fed on the berries of Eurasian honeysuckles, plants brought in from elsewhere, while it grew its tail feathers has tail tips of a darker orange.",
+      "on": [
+       "wp:Description/p1/s9",
+       "wp:Description/p1/s10"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "names",
+   "tiles": [
+    {
+     "line": {
+      "id": "nam1",
+      "say": "It owes its common name to a juniper, the eastern redcedar: the bird is fond of that tree’s small cones.",
+      "on": [
+       "wp:Diet/p1/s2"
+      ]
+     },
+     "more": {
+      "id": "nam1b",
+      "say": "The Latin word cedrorum in its scientific name means “of the cedars”.",
+      "on": [
+       "wp:Taxonomy/p1/s5",
+       "H:s"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam2",
+      "say": "Louis Pierre Vieillot gave the three kinds of waxwing a genus of their own, Bombycilla, in 1808. The name was his try at putting “silktail” into Latin.",
+      "on": [
+       "wp:Taxonomy/p1/s1",
+       "wp:Taxonomy/p1/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam3",
+      "say": "Other names for it are cedar bird, cherry bird, Canada robin and southern waxwing.",
+      "on": [
+       "wp:Description/p3/s1"
+      ]
+     },
+     "more": {
+      "id": "nam3b",
+      "say": "A 1903 book lists Carolina Waxwing, Canada Waxwing, Cedar-bird, Cherry-bird and “The Polite Bird”.",
+      "on": [
+       "H:s"
+      ]
+     }
+    }
+   ]
+  }
+ ],
+ "candidates": [
+  {
+   "say": "The drops may be of the same colour as madrone berries, which the bird is known to eat.",
+   "on": [
+    "wp:Description/p1/s5"
+   ],
+   "why": "a “may”, and a berry a child will not know; the lead keeps to what the tips are and who has them"
+  },
+  {
+   "say": "The drops are put down to the way the tip of the feather is built: its coloured layers lie inside a see-through skin.",
+   "on": [
+    "wp:Description/p1/s7"
+   ],
+   "why": "hard words (pigmented and medullary layers, cuticle) that the page cannot explain from its sources"
+  },
+  {
+   "say": "A grown bird has a pale yellow belly. The tail is rather short and ends square.",
+   "on": [
+    "wp:Description/p1/s12",
+    "wp:Description/p1/s11"
+   ],
+   "why": "the page ran long; the tail and its colour stand among the fun facts"
+  },
+  {
+   "say": "The Bohemian waxwing, a close relative that breeds farther north and west, is bigger and less brown.",
+   "on": [
+    "wp:Description/p1/s3"
+   ],
+   "why": "the page ran long; the lead already names the Bohemian waxwing"
+  },
+  {
+   "say": "Broad, pointed wings; a short, wide bill.",
+   "on": [
+    "wp:Description/p1/s8",
+    "wp:Description/p1/s14"
+   ],
+   "why": "the page ran long; the look keeps to colours, mask and crest"
+  },
+  {
+   "say": "It flies strongly and straight. A flock on the wing moves like starlings do: like small, pale ones of the European kind.",
+   "on": [
+    "wp:Description/p2/s1"
+   ],
+   "why": "the page ran long; the two figures of the flight are shown"
+  },
+  {
+   "say": "It calls often, most of all when flying.",
+   "on": [
+    "wp:Vocalizations/p1/s3"
+   ],
+   "why": "the page ran long; the two calls are told"
+  },
+  {
+   "say": "It is often seen in trees that are in fruit. Farms, orchards and gardens that have such trees, or shrubs in fruit, are places to look for it too.",
+   "on": [
+    "wp:Distribution_and_habitat/p1/s2",
+    "wp:Distribution_and_habitat/p1/s5"
+   ],
+   "why": "the page ran long; Habitat keeps the wood’s edge, the water and the towns"
+  },
+  {
+   "say": "When berries run short, the birds move in huge numbers.",
+   "on": [
+    "wp:Distribution_and_habitat/p2/s3"
+   ],
+   "why": "the page ran long; the 1903 book’s line under the map says that it wanders after its food"
+  },
+  {
+   "say": "Now and then single Bohemian waxwings join the big winter flocks.",
+   "on": [
+    "wp:Distribution_and_habitat/p2/s5"
+   ],
+   "why": "the page ran long"
+  },
+  {
+   "say": "A mated pair will sometimes rub beaks.",
+   "on": [
+    "wp:Breeding/p1/s5"
+   ],
+   "why": "the page ran long; the dance and the passing of gifts are told"
+  },
+  {
+   "say": "Breeding starts as spring ends and goes on into late summer; the 1903 book says the bird breeds late, in June and July.",
+   "on": [
+    "wp:Breeding/p1/s1",
+    "food1"
+   ],
+   "why": "the book’s months stand under the nest; the article names no months"
+  },
+  {
+   "say": "On the outside the nest is some 12–16 cm across.",
+   "on": [
+    "wp:Breeding/p1/s9"
+   ],
+   "why": "the page ran long; Nesting has three figures already"
+  },
+  {
+   "say": "A pair typically raises one or two broods in a season, and the young are fed by both parents.",
+   "on": [
+    "wp:Breeding/p1/s14",
+    "wp:Breeding/p1/s13"
+   ],
+   "why": "the page ran long; Nesting has four tiles"
+  },
+  {
+   "say": "The 1903 book: eggs livid or pale bluish, with sharp blackish spots, usually thick, and paler ones in the shell; narrow and long, about 0.82 by 0.60 of an inch.",
+   "on": [
+    "food1"
+   ],
+   "why": "the article’s egg colours stand on the face; the two do not quite agree, told in the doubts"
+  },
+  {
+   "say": "On fruit farms it is sometimes to blame for significant damage, and so it can be thought of as a pest, the more so as it feeds in big groups.",
+   "on": [
+    "wp:Diet/p1/s5"
+   ],
+   "why": "the page ran long; Conservation keeps what helps the bird and what kills it"
+  },
+  {
+   "say": "The seeds are sorted out and leave the body ahead of the fruit’s pulp, which keeps its digestion quick.",
+   "on": [
+    "wp:Digestion/p5/s1",
+    "wp:Digestion/p5/s2"
+   ],
+   "why": "the article’s part on digestion is long and learned; Food keeps two plain facts from it"
+  },
+  {
+   "say": "Fed on one kind of fruit alone (guelder rose), waxwings in a trial lost weight; with catkins rich in pollen added, they gained it.",
+   "on": [
+    "wp:Digestion/p2/s1"
+   ],
+   "why": "needs the trial explained, and sits oddly beside the line that it can live on fruit alone; told in the doubts"
+  },
+  {
+   "say": "Many fleshy fruits are rich in energy and poor in protein; flowers and their pollen make up for it.",
+   "on": [
+    "wp:Digestion/p2/s2",
+    "wp:Digestion/p2/s3"
+   ],
+   "why": "hard for a child of ten; the ruler shows the share of flowers"
+  },
+  {
+   "say": "Fruit skins come out undigested: the bird uses only 36.5% of what it eats, and so has to eat a great deal of fruit.",
+   "on": [
+    "wp:Digestion/p3/s1",
+    "wp:Digestion/p3/s2"
+   ],
+   "why": "the figure needs “use efficiency” explained; the line on the seeds rests on the same sentence"
+  },
+  {
+   "say": "After a meal of fruit with many small seeds it sits still for a while: the article calls it loafing.",
+   "on": [
+    "wp:Digestion/p4/s3"
+   ],
+   "why": "a long sentence of the article that is hard to put plainly"
+  },
+  {
+   "say": "The 1903 book says it is especially fond of going to cedar thickets, to feed on the berries.",
+   "on": [
+    "food1"
+   ],
+   "why": "the book’s word “berries” stands under a food picture, and Its names tells the tale of the cedar"
+  },
+  {
+   "say": "Vieillot joined bombyx, a Latin word for silk, to “cilla”, taking that to mean tail; it is in truth a part of an ending.",
+   "on": [
+    "wp:Taxonomy/p1/s3",
+    "wp:Taxonomy/p1/s4"
+   ],
+   "why": "word history that is hard for a child of ten; Its names says what he meant the name to be"
+  },
+  {
+   "say": "The 1903 book also lists the name Récollet; the article writes a like name another way.",
+   "on": [
+    "H:s",
+    "wp:Description/p3/s1"
+   ],
+   "why": "the two spellings differ and neither source explains the name; told in the doubts"
+  },
+  {
+   "say": "It belongs to the waxwing family, the Bombycillidae, among the perching birds.",
+   "on": [
+    "wp:lead/p1/s1"
+   ],
+   "why": "the page ran long"
+  },
+  {
+   "say": "The 1903 book’s wingspan: “extent 11.50–12.00”, in inches.",
+   "on": [
+    "size2"
+   ],
+   "why": "it lies at the upper end of the article’s span; the book’s length stands behind the “i” of the length"
+  }
+ ],
+ "not_found": [],
+ "doubts": [
+  "The lead: the wax tips are taken as what the bird is known for; the berry eating, which gave it the other half of its name, stands under Food and Its names.",
+  "The wax tips: the article says the drops sit on the tips of the secondaries and calls them the most prominent feature; the 1903 book says that birds which seem grown and full-feathered often lack them, and guesses that they may be shed apart from the moult. The article says nothing of birds without them. Both are shown, the book’s as the book’s.",
+  "The length: the article has around 6–7 inches, 15–18 cm; the 1903 book’s 6.50–7.25 inches are 16.5–18.4 cm, a little over the article’s upper end. The article’s stands on the face, the book’s behind the “i” in its own words and units. The article’s “around” stands before the inches, where the generator cannot take it as the figure’s hedge, so the name over the figure says “roughly”.",
+  "The wingspan: the article’s 22 to 30 cm stands alone. The 1903 book’s extent of 11.50–12.00 inches (29.2–30.5 cm) lies at its upper end and a little over; it is among the candidates. The card prints 25 cm.",
+  "The clutch: the article’s usual clutch is 5 or 6, the 1903 book’s 3–6. Both are shown.",
+  "The eggs’ colour: the article has light grey or bluish grey shells with spots of dark brown or greyish-brown blotches; the 1903 book has livid or pale bluish with blackish spots. The article’s stands on the face; the book’s is among the candidates.",
+  "Who builds the nest: one sentence of the article gives the five or six days and the 2,500 trips to the female, another says that both parents build. The page says how long building takes and names no builder; the stealing of nest material is told of the female, as its sentence has it.",
+  "Fruit alone: the article says the bird can live on fruit alone, and two paragraphs on it tells of a trial in which birds fed one kind of fruit lost weight. The page shows the first as a small line under Food and keeps the trial among the candidates.",
+  "The shares in the stomachs (84, 12 and 4 per cent, of 212 birds): the article’s sentence begins with words that point back to the sentence before it, on the spring, when fruit runs out. The shares first stood on a ruler with a line under it; in round 601 a second reader doubted all four (the bare rows read as the bird’s food in general, and the scope was lost). A figure rests on one sentence only, so the ruler was taken out and the shares stand in a line that rests on both sentences and keeps the article’s “such cases”.",
+  "The tail: the article calls the tail itself yellow or orange, by what the bird eats, and then speaks of orange-tipped tail feathers; it seems to mean the band at the tail’s end. The page keeps the article’s words.",
+  "The map, the book’s continent: the book’s “N. Am. at large” names the continent, so the continent of the map’s set is filled whole as “Lives”, as the rule of names says for a continent a book names and as the American Cliff Swallow’s page draws the same words of the same book. The set’s continent holds Greenland, Alaska, Mexico, Central America down to Panama, the Caribbean islands and Bermuda, which is more than the book’s “N. Am.”; the line under the legend says “the whole continent”. The book adds a northern limit by a line of latitude, 54° N. at least; it is listed as not drawn. The table of 7 Dec draws parts of the continent that a book names by the continent (“Eastern”, “Temperate”) as Canada with the United States; these words name the continent at large with a limit, and I was not sure that they are of that kind, so the guide’s rule was followed.",
+  "The map, the legend’s word for the continent: “Lives”, not “Breeds”. The book says the bird breeds throughout its North American range, but “Breeds” over the set’s whole continent would mark Greenland, Mexico and the Caribbean as breeding lands, which neither source says.",
+  "The map, the United States: filled as “Winters” for the book’s words that it winters in most of the U. S. (the main part, whole; Alaska keeps the “Lives” of the continent). By the book the bird breeds there too, so “All year” was weighed; it would rest on putting two of the book’s phrases together, and the article names the United States only as a winter land, so the legend keeps the book’s own word. The line under the legend says that no fill is marked “Breeds” for the book’s words.",
+  "The map, Wikipedia’s fills (S1): Canada is marked “Breeds” for the article’s opening, which names its south (clause “part”). The seven lands from Belize to Panama are marked “Winters” for the same sentence’s Central America (clause “named”), as on the Rose-breasted Grosbeak’s page: the set’s area of that name holds Mexico, which the sentence does not name. Mexico keeps the “Lives” of the continent. The article’s own naming of the United States as a winter land is not drawn again: the book’s fill says the same.",
+  "The map, not filled: the far north-west of South America and the north of South America (parts of a continent told by a direction; no area of the set has such a name); western Europe and the United Kingdom (rare vagrants and reported sightings: a hedge, by the rule not filled).",
+  "The status: Wikidata’s Least Concern is of the Red List’s edition 2021.3; the article says the same twice and names no year.",
+  "The names: the 1903 book lists Récollet, the article a like name spelled otherwise; neither explains it, and the page shows neither. The article’s Canada robin and southern waxwing are not in the book; the book’s Carolina Waxwing, Canada Waxwing and Polite Bird are not in the article.",
+  "Not used from Wikidata: the range map image (no source, and a page reads nothing from a map of someone else’s) and “diel cycle: diurnality”, whose source is given only as an item number and of which the article says nothing.",
+  "Explained on the page beyond the sources’ words: the secondaries as flight feathers of the wing (the article’s own words, turned round), “introduced” honeysuckles as plants brought in from elsewhere, “intoxicating” as getting drunk, and viable seeds as seeds that can still sprout.",
+  "Length: 58 statements; the cuts made for length are among the candidates. The words on the face are above the guide’s aim: the map’s legend and its two lines and the status take a large share of them."
+ ],
+ "status_read": [
+  {
+   "on": "wp:lead/p1/s6",
+   "why": "the same status as Wikidata’s (Least Concern); the sentence names no year"
+  },
+  {
+   "on": "wp:Conservation_status/p1/s1",
+   "why": "the same status as Wikidata’s (Least Concern), said of waxwings; the sentence names no year"
+  }
+ ]
+}

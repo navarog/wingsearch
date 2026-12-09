@@ -1,0 +1,91 @@
+{
+ "bird": "Copsychus saularis",
+ "fills": [
+  {
+   "area": "LKA",
+   "kind": "lives",
+   "words": "a universal favourite in Ceylon, frequenting alike the gardens and compounds of the poor",
+   "fact": "map1"
+  },
+  {
+   "area": "su-INX",
+   "kind": "lives",
+   "words": "The Dayal is spread throughout India, becoming scarcer towards the north-west, but not diminishing in numbers in the north-east sub-Himalayan region, Cachar, Burmah, and Tenasserim",
+   "fact": "map2"
+  },
+  {
+   "area": "MMR",
+   "kind": "lives",
+   "words": "The Dayal is spread throughout India, becoming scarcer towards the north-west, but not diminishing in numbers in the north-east sub-Himalayan region, Cachar, Burmah, and Tenasserim",
+   "fact": "map2"
+  },
+  {
+   "area": "su-INA",
+   "kind": "lives",
+   "words": "In the Andamans it is likewise common",
+   "fact": "map3"
+  },
+  {
+   "area": "THA",
+   "kind": "lives",
+   "words": "it extends into Siam and China",
+   "fact": "map4"
+  },
+  {
+   "area": "CHN",
+   "kind": "lives",
+   "words": "it extends into Siam and China",
+   "fact": "map4"
+  },
+  {
+   "area": "NPL",
+   "kind": "lives",
+   "words": "Nepal, Bangladesh",
+   "fact": "mapw1",
+   "source": "wikipedia"
+  },
+  {
+   "area": "BGD",
+   "kind": "lives",
+   "words": "Nepal, Bangladesh",
+   "fact": "mapw1",
+   "source": "wikipedia"
+  },
+  {
+   "area": "PAK",
+   "kind": "lives",
+   "words": "Pakistan",
+   "fact": "mapw2",
+   "source": "wikipedia"
+  },
+  {
+   "area": "IDN",
+   "kind": "lives",
+   "words": "Indonesia",
+   "fact": "mapw3",
+   "source": "wikipedia"
+  },
+  {
+   "area": "MYS",
+   "kind": "lives",
+   "words": "Malaysia, and Singapore",
+   "fact": "mapw4",
+   "source": "wikipedia"
+  },
+  {
+   "area": "SGP",
+   "kind": "lives",
+   "words": "Malaysia, and Singapore",
+   "fact": "mapw4",
+   "source": "wikipedia"
+  },
+  {
+   "area": "BTN",
+   "kind": "lives",
+   "words": "Bhutan",
+   "fact": "mapw5",
+   "source": "wikipedia"
+  }
+ ],
+ "not_drawn": []
+}

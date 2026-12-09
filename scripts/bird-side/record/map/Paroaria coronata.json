@@ -1,0 +1,49 @@
+{
+ "bird": "Paroaria coronata",
+ "fills": [
+  {
+   "area": "BOL",
+   "kind": "lives",
+   "words": "Bolivia",
+   "fact": "map1"
+  },
+  {
+   "area": "PRY",
+   "kind": "lives",
+   "words": "Paraguay",
+   "fact": "map2"
+  },
+  {
+   "area": "ARG",
+   "kind": "lives",
+   "words": "Argentina",
+   "fact": "map3"
+  },
+  {
+   "area": "URY",
+   "kind": "lives",
+   "words": "Uruguay",
+   "fact": "mapw1",
+   "source": "wikipedia"
+  },
+  {
+   "area": "BR-RS",
+   "kind": "lives",
+   "words": "Rio Grande do Sul",
+   "fact": "mapw2",
+   "source": "wikipedia"
+  }
+ ],
+ "not_drawn": [
+  {
+   "words": "South Brazil",
+   "why": "a part of Brazil, told by a direction; no area of the map’s set has that name",
+   "fact": "nd1"
+  },
+  {
+   "words": "as far south as the province of Buenos Ayres",
+   "why": "a limit (“as far south as”): the book says how far south the bird is found, and calls it scarce there",
+   "fact": "nd2"
+  }
+ ]
+}

@@ -1,0 +1,1072 @@
+{
+ "schema": "bird-side/1",
+ "scientific": "Anthus correndera",
+ "common": "Correndera Pipit",
+ "card": {
+  "id": 622,
+  "common": "Correndera Pipit",
+  "set": "americas",
+  "points": 2.0,
+  "wingspan_cm": 25,
+  "egg_limit": 4.0,
+  "nest": "ground",
+  "habitats": [
+   "grassland",
+   "wetland"
+  ],
+  "food": {
+   "invertebrate": 1
+  },
+  "food_or": false,
+  "food_alt": false,
+  "continents": [
+   "South America"
+  ],
+  "fact_line": "This bird’s genus has 45 species; they all specialize in foraging ground insects in grasslands.",
+  "power": "Play another bird in this column, leaving no empty spaces to its left. Pay its normal cost.",
+  "color": "white",
+  "predator": false,
+  "from": "the site’s repository (github.com/navarog/wingsearch), src/assets/data/master.json at commit a9ccdc7 of its master branch (4 Dec 2026, 18:32 UTC)"
+ },
+ "names": [],
+ "headings": [
+  {
+   "id": "s",
+   "volume": "sclater1888-1",
+   "leaf": 51,
+   "page": "17",
+   "lines": [
+    [
+     51,
+     1
+    ],
+    [
+     51,
+     2
+    ]
+   ],
+   "parts": [
+    {
+     "leaf": 51,
+     "page": "17",
+     "text_layer": "15. ANTHUS CORRENDERA, Vieffl. (CACHILA PIPIT.)",
+     "text": "15. ANTHUS CORRENDERA, Vieill. (CACHILA PIPIT.)",
+     "differences": [
+      {
+       "text_layer": "Vieffl.",
+       "scan": "Vieill."
+      }
+     ]
+    }
+   ],
+   "level": "species",
+   "speaks_of": "“Cachila Pipit”, Anthus correndera, Vieill.: the card’s bird under the scientific name it has today; the book’s English name is made from “Cachila”, the bird’s name in the Argentine country",
+   "scan": "https://archive.org/details/argentineornitho01sclarich/page/n50/mode/1up",
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  }
+ ],
+ "items": [
+  {
+   "id": "number1",
+   "kind": "number",
+   "volume": "sclater1888-1",
+   "leaf": 51,
+   "page": "17",
+   "lines": [
+    [
+     51,
+     15
+    ],
+    [
+     51,
+     15
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 51,
+     "page": "17",
+     "text_layer": "total length 6*0 inches",
+     "text": "total length 6·0 inches",
+     "differences": [
+      {
+       "text_layer": "6*0",
+       "scan": "6·0"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/argentineornitho01sclarich/page/n50/mode/1up",
+   "scans": [
+    "https://archive.org/details/argentineornitho01sclarich/page/n50/mode/1up"
+   ],
+   "label": "Total length",
+   "value": "6·0",
+   "unit": "inches",
+   "conversion": {
+    "unit": "cm",
+    "factor": 2.54,
+    "decimals": 1,
+    "value": "15.2",
+    "how": "1 inch = 2.54 cm"
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "voice1",
+   "kind": "quotation",
+   "volume": "sclater1888-1",
+   "leaf": 51,
+   "page": "17",
+   "lines": [
+    [
+     51,
+     17
+    ],
+    [
+     51,
+     19
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 51,
+     "page": "17",
+     "text_layer": "Azara's only reason for calling this bird La Correndera was because he thought it resembled a Tit-Lark known by that name in his own country, but of which he merely had a confused recollection.",
+     "text": "Azara’s only reason for calling this bird La Correndera was because he thought it resembled a Tit-Lark known by that name in his own country, but of which he merely had a confused recollection.",
+     "differences": [
+      {
+       "text_layer": "Azara's",
+       "scan": "Azara’s"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/argentineornitho01sclarich/page/n50/mode/1up",
+   "scans": [
+    "https://archive.org/details/argentineornitho01sclarich/page/n50/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; kept: enlarged to 1000 %, the last letter of “known” stands on two flat feet, with a serif to the left of its first stem and to the right of its second, and has no bowl at the foot; the ink has run between the feet and the arch at the head is thin and worn; it is an n, and the first reading stands",
+    "second_reading_found": [
+     {
+      "same": false,
+      "differences": [
+       {
+        "words_have": "a Tit-Lark known by that name",
+        "picture_has": "a Tit-Lark knowu by that name",
+        "class": "letter"
+       }
+      ],
+      "note": "The last letter of 'known' in the print looks like a 'u' (an 'n' set upside down: the two strokes are joined at the foot, not at the head), unlike the clear 'n' of 'own' and 'name' on the same line. Not certain at this size; it may be a turned type in the book or a worn 'n'. Everything else agrees, including the curly apostrophe in Azara's.",
+      "words": "Azara’s only reason for calling this bird La Correndera was because he thought it resembled a Tit-Lark known by that name in his own country, but of which he merely had a confused recollection.",
+      "then": "kept: enlarged to 1000 %, the last letter of “known” stands on two flat feet, with a serif to the left of its first stem and to the right of its second, and has no bowl at the foot; the ink has run between the feet and the arch at the head is thin and worn; it is an n, and the first reading stands"
+     }
+    ]
+   }
+  },
+  {
+   "id": "name3",
+   "kind": "quotation",
+   "volume": "sclater1888-1",
+   "leaf": 51,
+   "page": "17",
+   "lines": [
+    [
+     51,
+     19
+    ],
+    [
+     51,
+     22
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 51,
+     "page": "17",
+     "text_layer": "It is therefore to be regretted, I think, that correndera has been adopted as a specific name by naturalists instead of \"Cachila,\" the vernacular name of the bird, familiar to every one in the Argentine country.",
+     "text": "It is therefore to be regretted, I think, that correndera has been adopted as a specific name by naturalists instead of “Cachila,” the vernacular name of the bird, familiar to every one in the Argentine country.",
+     "differences": [
+      {
+       "text_layer": "\"Cachila,\"",
+       "scan": "“Cachila,”"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/argentineornitho01sclarich/page/n50/mode/1up",
+   "scans": [
+    "https://archive.org/details/argentineornitho01sclarich/page/n50/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "habitat1",
+   "kind": "quotation",
+   "volume": "sclater1888-1",
+   "leaf": 51,
+   "page": "17",
+   "lines": [
+    [
+     51,
+     31
+    ],
+    [
+     51,
+     33
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 51,
+     "page": "17",
+     "text_layer": "It is a very common bird, widely and plentifully distributed over the pampas, found alike on marshy and dry grounds, but rare in the region of giant grasses.",
+     "text": "It is a very common bird, widely and plentifully distributed over the pampas, found alike on marshy and dry grounds, but rare in the region of giant grasses.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/argentineornitho01sclarich/page/n50/mode/1up",
+   "scans": [
+    "https://archive.org/details/argentineornitho01sclarich/page/n50/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "range2",
+   "kind": "quotation",
+   "volume": "sclater1888-1",
+   "leaf": 52,
+   "page": "18",
+   "lines": [
+    [
+     52,
+     5
+    ],
+    [
+     52,
+     6
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 52,
+     "page": "18",
+     "text_layer": "The Cachilas are resident, living in couples all the year round, the sexes being faithful.",
+     "text": "The Cachilas are resident, living in couples all the year round, the sexes being faithful.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/argentineornitho01sclarich/page/n51/mode/1up",
+   "scans": [
+    "https://archive.org/details/argentineornitho01sclarich/page/n51/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "habits2",
+   "kind": "quotation",
+   "volume": "sclater1888-1",
+   "leaf": 52,
+   "page": "18",
+   "lines": [
+    [
+     52,
+     8
+    ],
+    [
+     52,
+     10
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 52,
+     "page": "18",
+     "text_layer": "In the evening, at all seasons, immediately after the sun has set, the Cachilas all rise to a considerable height in the air and fly wildly about, chirping for a few minutes, after which they retire to roost.",
+     "text": "In the evening, at all seasons, immediately after the sun has set, the Cachilas all rise to a considerable height in the air and fly wildly about, chirping for a few minutes, after which they retire to roost.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/argentineornitho01sclarich/page/n51/mode/1up",
+   "scans": [
+    "https://archive.org/details/argentineornitho01sclarich/page/n51/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "size3",
+   "kind": "quotation",
+   "volume": "sclater1888-1",
+   "leaf": 52,
+   "page": "18",
+   "lines": [
+    [
+     52,
+     14
+    ],
+    [
+     52,
+     16
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 52,
+     "page": "18",
+     "text_layer": "But, as a rule, the Cachilas are the tamest of feathered creatures, and usually creep reluctantly away on their little pink feet when approached.",
+     "text": "But, as a rule, the Cachilas are the tamest of feathered creatures, and usually creep reluctantly away on their little pink feet when approached.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/argentineornitho01sclarich/page/n51/mode/1up",
+   "scans": [
+    "https://archive.org/details/argentineornitho01sclarich/page/n51/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "habits3",
+   "kind": "quotation",
+   "volume": "sclater1888-1",
+   "leaf": 52,
+   "page": "18",
+   "lines": [
+    [
+     52,
+     16
+    ],
+    [
+     52,
+     18
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 52,
+     "page": "18",
+     "text_layer": "If the pedestrian is a stranger to their habits they easily delude him into attempting their capture with his hat, so little is their fear of man.",
+     "text": "If the pedestrian is a stranger to their habits they easily delude him into attempting their capture with his hat, so little is their fear of man.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/argentineornitho01sclarich/page/n51/mode/1up",
+   "scans": [
+    "https://archive.org/details/argentineornitho01sclarich/page/n51/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "voice2",
+   "kind": "quotation",
+   "volume": "sclater1888-1",
+   "leaf": 52,
+   "page": "18",
+   "lines": [
+    [
+     52,
+     19
+    ],
+    [
+     52,
+     20
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 52,
+     "page": "18",
+     "text_layer": "To sing, the Cachila mounts upwards almost vertically, making at intervals a fluttering pause, accompanied with a few hurried notes.",
+     "text": "To sing, the Cachila mounts upwards almost vertically, making at intervals a fluttering pause, accompanied with a few hurried notes.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/argentineornitho01sclarich/page/n51/mode/1up",
+   "scans": [
+    "https://archive.org/details/argentineornitho01sclarich/page/n51/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "voice3",
+   "kind": "quotation",
+   "volume": "sclater1888-1",
+   "leaf": 52,
+   "page": "18",
+   "lines": [
+    [
+     52,
+     27
+    ],
+    [
+     52,
+     30
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 52,
+     "page": "18",
+     "text_layer": "It is a very charming melody, and heard always on the treeless plains when there is no other bird-music, with the exception of the trilling and grasshopper-like notes of a few Synallaxine species.",
+     "text": "It is a very charming melody, and heard always on the treeless plains when there is no other bird-music, with the exception of the trilling and grasshopper-like notes of a few Synallaxine species.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/argentineornitho01sclarich/page/n51/mode/1up",
+   "scans": [
+    "https://archive.org/details/argentineornitho01sclarich/page/n51/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "voice4",
+   "kind": "quotation",
+   "volume": "sclater1888-1",
+   "leaf": 52,
+   "page": "18",
+   "lines": [
+    [
+     52,
+     30
+    ],
+    [
+     52,
+     35
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 52,
+     "page": "18",
+     "text_layer": "But in character it is utterly unlike the song of the Sky-Lark with its boundless energy, hurry, and abandon; and yet it is impossible not to think of the Sky-Lark when describing the Cachila, which, in its manners, appearance, and in its habit of soaring to a great height when singing, seems so like a small copy of that bird.",
+     "text": "But in character it is utterly unlike the song of the Sky-Lark with its boundless energy, hurry, and abandon; and yet it is impossible not to think of the Sky-Lark when describing the Cachila, which, in its manners, appearance, and in its habit of soaring to a great height when singing, seems so like a small copy of that bird.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/argentineornitho01sclarich/page/n51/mode/1up",
+   "scans": [
+    "https://archive.org/details/argentineornitho01sclarich/page/n51/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "nest1",
+   "kind": "quotation",
+   "volume": "sclater1888-1",
+   "leaf": 52,
+   "page": "18",
+   "lines": [
+    [
+     52,
+     36
+    ],
+    [
+     52,
+     38
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 52,
+     "page": "18",
+     "text_layer": "The Cachila rears two broods in the year; the first is hatched about the middle of August, that is, one to three months before the layingseason of other Passerine species.",
+     "text": "The Cachila rears two broods in the year; the first is hatched about the middle of August, that is, one to three months before the laying-season of other Passerine species.",
+     "differences": [
+      {
+       "text_layer": "layingseason",
+       "scan": "laying-season"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/argentineornitho01sclarich/page/n51/mode/1up",
+   "scans": [
+    "https://archive.org/details/argentineornitho01sclarich/page/n51/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "nest4",
+   "kind": "quotation",
+   "volume": "sclater1888-1",
+   "leaf": 53,
+   "page": "19",
+   "lines": [
+    [
+     53,
+     3
+    ],
+    [
+     53,
+     5
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 53,
+     "page": "19",
+     "text_layer": "The nest is placed in a slight hollow in the ground, under a tussock of grass, and is sometimes elaborately made and lined with horsehair and fine grass, and sometimes with a few materials loosely put together.",
+     "text": "The nest is placed in a slight hollow in the ground, under a tussock of grass, and is sometimes elaborately made and lined with horsehair and fine grass, and sometimes with a few materials loosely put together.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/argentineornitho01sclarich/page/n52/mode/1up",
+   "scans": [
+    "https://archive.org/details/argentineornitho01sclarich/page/n52/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "nest5",
+   "kind": "quotation",
+   "volume": "sclater1888-1",
+   "leaf": 53,
+   "page": "19",
+   "lines": [
+    [
+     53,
+     6
+    ],
+    [
+     53,
+     8
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 53,
+     "page": "19",
+     "text_layer": "During the solstitial heats I have frequently found nests with frail shades, built of sticks and grass, over them, the short withered grass affording an insufficient protection from the meridian sun.",
+     "text": "During the solstitial heats I have frequently found nests with frail shades, built of sticks and grass, over them, the short withered grass affording an insufficient protection from the meridian sun.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/argentineornitho01sclarich/page/n52/mode/1up",
+   "scans": [
+    "https://archive.org/details/argentineornitho01sclarich/page/n52/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "nest6",
+   "kind": "quotation",
+   "volume": "sclater1888-1",
+   "leaf": 53,
+   "page": "19",
+   "lines": [
+    [
+     53,
+     8
+    ],
+    [
+     53,
+     10
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 53,
+     "page": "19",
+     "text_layer": "The eggs are four, elongated, with a dirty white and sometimes a dull bluish ground, thickly spotted with dusky brown and drab.",
+     "text": "The eggs are four, elongated, with a dirty white and sometimes a dull bluish ground, thickly spotted with dusky brown and drab.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/argentineornitho01sclarich/page/n52/mode/1up",
+   "scans": [
+    "https://archive.org/details/argentineornitho01sclarich/page/n52/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "habitat5",
+   "kind": "quotation",
+   "volume": "sclater1888-1",
+   "leaf": 53,
+   "page": "19",
+   "lines": [
+    [
+     53,
+     12
+    ],
+    [
+     53,
+     14
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 53,
+     "page": "19",
+     "text_layer": "The manners of this species, where I have observed it, are always the same; it lives on the ground on open plains, where the herbage and grass is short, and never perches on trees.",
+     "text": "The manners of this species, where I have observed it, are always the same; it lives on the ground on open plains, where the herbage and grass is short, and never perches on trees.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/argentineornitho01sclarich/page/n52/mode/1up",
+   "scans": [
+    "https://archive.org/details/argentineornitho01sclarich/page/n52/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "range3",
+   "kind": "quotation",
+   "volume": "sclater1888-1",
+   "leaf": 51,
+   "page": "17",
+   "lines": [
+    [
+     51,
+     16
+    ],
+    [
+     51,
+     16
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 51,
+     "page": "17",
+     "text_layer": "Hab. Paraguay, Argentina, Patagonia, and Chili.",
+     "text": "Hab. Paraguay, Argentina, Patagonia, and Chili.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/argentineornitho01sclarich/page/n50/mode/1up",
+   "scans": [
+    "https://archive.org/details/argentineornitho01sclarich/page/n50/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "number2",
+   "kind": "number",
+   "volume": "sclater1888-1",
+   "leaf": 51,
+   "page": "17",
+   "lines": [
+    [
+     51,
+     15
+    ],
+    [
+     51,
+     15
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 51,
+     "page": "17",
+     "text_layer": "total length 6*0 inches, wing 2-9",
+     "text": "total length 6·0 inches, wing 2·9",
+     "differences": [
+      {
+       "text_layer": "6*0",
+       "scan": "6·0"
+      },
+      {
+       "text_layer": "2-9",
+       "scan": "2·9"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/argentineornitho01sclarich/page/n50/mode/1up",
+   "scans": [
+    "https://archive.org/details/argentineornitho01sclarich/page/n50/mode/1up"
+   ],
+   "label": "Wing",
+   "value": "2·9",
+   "unit": "inches",
+   "conversion": {
+    "unit": "cm",
+    "factor": 2.54,
+    "decimals": 1,
+    "value": "7.4",
+    "how": "1 inch = 2.54 cm"
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 2 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  }
+ ],
+ "page": {
+  "new_layout": {
+   "all": {
+    "items": [
+     "number1",
+     "voice1",
+     "name3",
+     "habitat1",
+     "range2",
+     "habits2",
+     "size3",
+     "habits3",
+     "voice2",
+     "voice3",
+     "voice4",
+     "nest1",
+     "nest4",
+     "nest5",
+     "nest6",
+     "habitat5",
+     "range3",
+     "number2"
+    ]
+   }
+  }
+ },
+ "left_out": [],
+ "dropped": [
+  {
+   "item": "name1",
+   "leaf": 51,
+   "parts": [
+    [
+     "Nomencl. p. 8",
+     "Barrows, Bull."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "name2",
+   "leaf": 51,
+   "parts": [
+    [
+     "La-Plata Reise, ii.",
+     "1876, p. 158."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "size1",
+   "leaf": 51,
+   "parts": [
+    [
+     "Description. — Above",
+     "tail 2-3."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "name4",
+   "leaf": 51,
+   "parts": [
+    [
+     "Azara's Spanish bird",
+     "southern hemisphere."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "name5",
+   "leaf": 51,
+   "parts": [
+    [
+     "In the volume",
+     "61° S.)."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "range1",
+   "leaf": 51,
+   "parts": [
+    [
+     "While abundant, it",
+     "of earth."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "habitat2",
+   "leaf": 51,
+   "parts": [
+    [
+     "Those frequenting marshy",
+     "the ground."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "habitat3",
+   "leaf": 51,
+   "parts": [
+    [
+     "They also look",
+     "looser plumage."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "habits1",
+   "leaf": 52,
+   "parts": [
+    [
+     "Several pairs frequent",
+     "not frequent."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "size2",
+   "leaf": 52,
+   "parts": [
+    [
+     "When approached they",
+     "the intruder."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "habitat4",
+   "leaf": 52,
+   "parts": [
+    [
+     "This is a habit",
+     "grassy plains."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "size4",
+   "leaf": 52,
+   "parts": [
+    [
+     "When he has thus",
+     "the performance."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "nest2",
+   "leaf": 52,
+   "parts": [
+    [
+     "By anticipating the",
+     "later period."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "nest3",
+   "leaf": 53,
+   "parts": [
+    [
+     "The second brood",
+     "parasitical eggs."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "nest7",
+   "leaf": 53,
+   "parts": [
+    [
+     "In some eggs",
+     "brownish-drab colour."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "voice5",
+   "leaf": 53,
+   "parts": [
+    "The song varies considerably in different districts."
+   ],
+   "why": "proposed by the chooser and not kept"
+  }
+ ],
+ "uses": [
+  "number1",
+  "voice1",
+  "name3",
+  "habitat1",
+  "range2",
+  "habits2",
+  "size3",
+  "habits3",
+  "voice2",
+  "voice3",
+  "voice4",
+  "nest1",
+  "nest4",
+  "nest5",
+  "nest6",
+  "habitat5",
+  "range3",
+  "number2"
+ ]
+}

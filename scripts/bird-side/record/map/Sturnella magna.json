@@ -1,0 +1,40 @@
+{
+ "bird": "Sturnella magna",
+ "fills": [
+  {
+   "area": "su-USB",
+   "kind": "breeds",
+   "words": "Eastern U. S. and British Provinces",
+   "fact": "map1",
+   "why": "“Breeds throughout its range”",
+   "why_fact": "map1w"
+  },
+  {
+   "area": "CAN",
+   "kind": "breeds",
+   "words": "Eastern U. S. and British Provinces",
+   "fact": "map1",
+   "why": "“Breeds throughout its range”",
+   "why_fact": "map1w"
+  },
+  {
+   "area": "SLV",
+   "kind": "all-year",
+   "words": "El Salvador",
+   "fact": "mapw1",
+   "source": "wikipedia"
+  }
+ ],
+ "not_drawn": [
+  {
+   "words": "N. to about 54°; mixing in the Upper Mississippi valley with neglecta, and extending to edge of the Plains",
+   "why": "limits and a river valley: a line of latitude (“N. to”), the valley where it mixes with neglecta, and an edge that it reaches (“extending to”); no area of the map’s set has these names",
+   "fact": "nd1"
+  },
+  {
+   "words": "winters usually from the Middle States southward",
+   "why": "no area of the map’s set has the name “Middle States”, and “southward” is a direction",
+   "fact": "nd2"
+  }
+ ]
+}

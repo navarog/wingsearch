@@ -1,0 +1,50 @@
+{
+ "schema": "bird-side/1",
+ "scientific": "Ara ararauna",
+ "common": "Blue-and-Yellow Macaw",
+ "card": {
+  "id": 614,
+  "common": "Blue-and-Yellow Macaw",
+  "set": "americas",
+  "points": 5.0,
+  "wingspan_cm": 109,
+  "egg_limit": 2.0,
+  "nest": "cavity",
+  "habitats": [
+   "forest"
+  ],
+  "food": {
+   "seed": 1,
+   "fruit": 1,
+   "nectar": 1
+  },
+  "food_or": false,
+  "food_alt": false,
+  "continents": [
+   "Central America",
+   "South America"
+  ],
+  "fact_line": "The black feather pattern on a blue-and-yellow macaw’s face is unique like a fingerprint.",
+  "power": "Tuck 1 [card] from your hand behind this bird to attract 1 hummingbird.",
+  "color": "brown",
+  "predator": false,
+  "from": "the site’s repository (github.com/navarog/wingsearch), src/assets/data/master.json at commit a9ccdc7 of its master branch (4 Dec 2026, 18:32 UTC)"
+ },
+ "names": [],
+ "headings": [],
+ "items": [],
+ "book": "none",
+ "look": {
+  "file": "look/Ara ararauna.json",
+  "result": "a line set as a heading carries the name: read the leaf",
+  "volumes_searched": 32,
+  "volumes_not_searched": 0,
+  "headings_found": 4,
+  "lines_to_read": 15,
+  "read_by_a_person": "Read on the text layer, 7 Dec 2026, the leaves the look names. One heading is this bird’s: “1. Ara ararauna.” in Salvin and Godman’s Biologia Centrali-Americana, Aves, vol. 2, leaf 573. What stands under it is a catalogue’s entry: the older names with where each was printed, a Latin diagnosis, a paragraph on its range over tropical South America, and that it only just enters the book’s limits, at the mouth of the Atrato. The held text is marked a catalogue. The lines in Gray’s Genera, vol. 3, are names in lists; the genus headings open other macaws’ entries. By the plan’s rule a catalogue’s entry is no account: the bird is written without a book."
+ },
+ "page": {},
+ "left_out": [],
+ "dropped": [],
+ "uses": []
+}

@@ -1,0 +1,802 @@
+{
+ "about": "A second reader’s verdict on every line, note, title and name of a page in sections. Each reading is held to the very words read: “key_sha256” is the SHA-256 of the line, then “ ⟵ ”, then the words it rests on joined by “ ¦ ” (sections.reading_key); the generator makes those words anew from the pinned sources and looks the hash up. “rests_on” names where those words stand. The grounds themselves are not kept (they may be sentences of Wikipedia’s); a reader’s note is kept with any row of five words or more of such a sentence cut short. Written by tools/sections_readings.py.",
+ "readings": [
+  {
+   "bird": "Nipponia nippon",
+   "fact": "lead1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Once this ibis lived widely in Japan, on the Korean Peninsula and in eastern China. Late in the twentieth century, wild birds were left in one place only: Yangxian, in China’s Shaanxi Province.",
+   "key_sha256": "d32a250f753c486d1dc8b6a1704495906e7134db12ba6de41e60818debcdd23f",
+   "note": "The grounds say 'once widespread across […]' and 'by the late […]'. 'One place only' is a plain rendering of 'restricted to'.",
+   "rests_on": [
+    "wp:lead/p2/s1"
+   ]
+  },
+  {
+   "bird": "Nipponia nippon",
+   "fact": "lead2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "People thought it had died out in China too. Then, in 1981, it was found again.",
+   "key_sha256": "a7b5d15cfd7f404f534266bad0b4ff11fff6051a5e2b18b251c7a2d26621b02a",
+   "note": "The grounds say 'previously thought to […]'.",
+   "rests_on": [
+    "wp:Conservation/p1/s2"
+   ]
+  },
+  {
+   "bird": "Nipponia nippon",
+   "fact": "lead2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Japan lost its last wild one in October 2003.",
+   "key_sha256": "c270110dc057836c9dd094d76e23e0568c3cb9cf39cd6e2160a925296b41484e",
+   "note": "The grounds say 'The last wild […]'.",
+   "rests_on": [
+    "wp:Conservation/p1/s1"
+   ]
+  },
+  {
+   "bird": "Nipponia nippon",
+   "fact": "lead3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Since then, programmes to bring it back have built up new populations in Japan and in South Korea.",
+   "key_sha256": "0cfae74d0eb3840b4e783b466abd4b9ee12e82dc65b6635057ab9647c03cfa57",
+   "note": "The grounds say 'Reintroduction programs have […]'. The line only leaves out Sado Island and […].",
+   "rests_on": [
+    "wp:lead/p2/s2"
+   ]
+  },
+  {
+   "bird": "Nipponia nippon",
+   "fact": "len",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "How long: 55–78.5 cm",
+   "key_sha256": "b425a65207ea6bef04c5b71255dff65b321ad398d12d7a25378e2cb819197a54",
+   "note": "The grounds give '55–78.5 cm ... long', which matches the line's number, unit, span and name.",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Nipponia nippon",
+   "fact": "look1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its face is bare and red, and a thick crest of plumes grows at the back of its neck.",
+   "key_sha256": "1ea43e2b584c4d82f4810c033d12963266e3251b8e30eedda5ed61b2ef0ebd3e",
+   "note": "The grounds say 'bare red face […]'. The nape is the back of the neck.",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Nipponia nippon",
+   "fact": "look2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its long bill curves strongly downward; it is black, and red at the tip. Its feet and legs are red as well.",
+   "key_sha256": "39e2265bf7eec248a468bdc5222532413ddd003dd9f0e6c0934dd04c4c44460a",
+   "note": "The grounds say 'long and strongly […]'.",
+   "rests_on": [
+    "wp:Description/p1/s4"
+   ]
+  },
+  {
+   "bird": "Nipponia nippon",
+   "fact": "look3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its look changes with the seasons. A winter bird is mostly white, and its wings and tail are tinted salmon-pink.",
+   "key_sha256": "6299e36c0497719cd89596b09078a21eeb81779a30263c88e235a4da4571e59b",
+   "note": "The grounds say 'varies with seasons […]'. 'Mostly' keeps the hedge 'largely'.",
+   "rests_on": [
+    "wp:Description/p1/s2"
+   ]
+  },
+  {
+   "bird": "Nipponia nippon",
+   "fact": "look3b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A summer bird is pale grey on its upper side and breast, with a shawl of darker grey over the back; underneath it is white, tinged salmon-pink.",
+   "key_sha256": "1a2045194456e74bac7c91ea795e2122b91f93006bc292f69c6ab18bcb8755fe",
+   "note": "The grounds say 'in summer, it […]'.",
+   "rests_on": [
+    "wp:Description/p1/s2"
+   ]
+  },
+  {
+   "bird": "Nipponia nippon",
+   "fact": "look4",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Seen flying from above, its tail and wings are white. From below, a strong pink flush shows on the flight feathers of both.",
+   "key_sha256": "fa2f2c6b0f2cdcefb94381f6849e95a156bbe2b7bb191e89078022b0a8874bc1",
+   "note": "The grounds say 'upper side of […]'.",
+   "rests_on": [
+    "wp:Description/p1/s3"
+   ]
+  },
+  {
+   "bird": "Nipponia nippon",
+   "fact": "hab1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its home is forest on temperate mountains, and hilly country.",
+   "key_sha256": "d9eab487df3eb37e38b59f142af3b2052fd2353cbbe654004620d5b555d18511",
+   "note": "Grounds: \"inhabits temperate mountain […]\". The line says the same in plainer words.",
+   "rests_on": [
+    "wp:Habitat/p1/s1"
+   ]
+  },
+  {
+   "bird": "Nipponia nippon",
+   "fact": "hab1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It is often busy near mountain streams, ponds and marshes, river banks and rice paddies.",
+   "key_sha256": "d2a814e158d957886195e81f06e22219bdf0e32d1c7a643b76751d8b5b672e6d",
+   "note": "\"Frequently active near […]\" is kept, with \"often\" for \"frequently\".",
+   "rests_on": [
+    "wp:Habitat/p1/s1"
+   ]
+  },
+  {
+   "bird": "Nipponia nippon",
+   "fact": "hab2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It is a bird of the daytime: it spends the day looking for food in wetlands, and roosts in tall trees at night.",
+   "key_sha256": "483fe39d99a66120d57ace6f6c5c5ce9c01bf7bdc348a24acd5ec38334fd2f3f",
+   "note": "Grounds: \"diurnal, spending the […]\". The line matches.",
+   "rests_on": [
+    "wp:Behavior/p1/s4"
+   ]
+  },
+  {
+   "bird": "Nipponia nippon",
+   "fact": "food1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its diet is usually made up of small animals: small fish, snails, earthworms, crickets and beetles among them.",
+   "key_sha256": "8f317316dba58cef788c2d879f4ac88298198647b77306157deda0cdc80b0333",
+   "note": "Grounds: \"diet usually consists […], … snails, crickets, earthworms, beetles … and other invertebrates […]\". The hedge \"usually\" is kept, \"among them\" marks the items as a partial list, and \"small animals\" covers the whole list.",
+   "rests_on": [
+    "wp:Diet/p1/s1"
+   ]
+  },
+  {
+   "bird": "Nipponia nippon",
+   "fact": "food2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Rice paddies and shallow water close to the edge are where it usually feeds. It has also been seen feeding on land and in muddy places.",
+   "key_sha256": "0af24c86d847976aa58987892a888281a3798f2d3ac8778073e5522a5bec5f25",
+   "note": "Grounds: \"typically forages in […]\". The line keeps the hedge with \"usually\".",
+   "rests_on": [
+    "wp:Diet/p1/s3"
+   ]
+  },
+  {
+   "bird": "Nipponia nippon",
+   "fact": "food3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In mud or shallow water it mainly feels for food: it pokes its long, curved bill into the water and soil again and again.",
+   "key_sha256": "b424ea6fd7fc8092135a4cac50bd02929442f7f575b1dac1147e7a8debbd6c6d",
+   "note": "Grounds: \"primarily relies on […]. \"Mainly\" keeps \"primarily\".",
+   "rests_on": [
+    "wp:Diet/p1/s6"
+   ]
+  },
+  {
+   "bird": "Nipponia nippon",
+   "fact": "food3b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "On land it often walks slowly and quietly and scans the ground ahead. When it finds food, it pecks at it at once.",
+   "key_sha256": "bbd48947e93303084d350546dca5d653bfa72a31f730f0f844875bde509974d9",
+   "note": "Grounds: \"often moves slowly […]\" and \"Upon discovering food […]\". The line keeps \"often\".",
+   "rests_on": [
+    "wp:Diet/p1/s4",
+    "wp:Diet/p1/s5"
+   ]
+  },
+  {
+   "bird": "Nipponia nippon",
+   "fact": "clutch",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Eggs in a clutch: 2–5 eggs",
+   "key_sha256": "859c6623de38c077ccdce825bc0ff8bb657fd0f3858fa0281bff20d851790944",
+   "note": "Grounds: \"Each clutch contains […]\". The figure and its name match; the line only leaves out \"typically 3\".",
+   "rests_on": [
+    "wp:Breeding/p1/s4"
+   ]
+  },
+  {
+   "bird": "Nipponia nippon",
+   "fact": "incub",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Days the eggs are sat on: 28–30 days",
+   "key_sha256": "1a6435ac59acde2efb617942c182aedc464106afc092b96c1623ac20ac685b67",
+   "note": "Grounds: incubation is \"lasting 28–30 days\". The figure and the name for incubation match.",
+   "rests_on": [
+    "wp:Breeding/p1/s6"
+   ]
+  },
+  {
+   "bird": "Nipponia nippon",
+   "fact": "nest1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It breeds from March to May. The nest is built on branches of a tall tree near water, in mountain forest with very little disturbance: a pine, a poplar, a chestnut or a tree of another kind.",
+   "key_sha256": "4dfca874a015eb801f1269956d23de15cd5000d54e09723aad12a2c579f82106",
+   "note": "Grounds: \"Breeding season is […]\" and nests are built […]\". The line matches both.",
+   "rests_on": [
+    "wp:Breeding/p1/s1",
+    "wp:Breeding/p1/s2"
+   ]
+  },
+  {
+   "bird": "Nipponia nippon",
+   "fact": "nest1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It is a rather rough and simple nest. Most of it is dead branches; its lining is moss, stems and the soft leaves of grass.",
+   "key_sha256": "ccc95ef41ce00f664b02dba69efd3ebc8341cd17253131e30a28568ed515fcb2",
+   "note": "Matches the grounds: 'relatively crude and […]'. 'Most of it' fairly renders 'primarily'.",
+   "rests_on": [
+    "wp:Breeding/p1/s3"
+   ]
+  },
+  {
+   "bird": "Nipponia nippon",
+   "fact": "eggs1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its eggs are bluish-grey and spotted with brown; their shape is oval.",
+   "key_sha256": "405e904e784ad79686d2568ed8f5198ff6f0b6309ef657cb0be89cf95867e067",
+   "note": "Matches the grounds: 'oval-shaped, bluish […]'.",
+   "rests_on": [
+    "wp:Breeding/p1/s5"
+   ]
+  },
+  {
+   "bird": "Nipponia nippon",
+   "fact": "eggs1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Both parents take part in sitting on them. That begins in April.",
+   "key_sha256": "cb35e9285adf9f1861b3ba9e6ca2e13899d5fec0259883a68e1c9fead85a9d86",
+   "note": "Matches the grounds: 'Incubation begins in […]'. Leaving out the 28–30 days is not a fault.",
+   "rests_on": [
+    "wp:Breeding/p1/s6"
+   ]
+  },
+  {
+   "bird": "Nipponia nippon",
+   "fact": "young1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "Once the chicks hatch, father and mother both feed them. In 45–50 days of this feeding the chicks become fliers and move out of the nest.",
+   "key_sha256": "971a77d179cb2a1b50c590f951f19300a66438f6ada8b6fdc521e0449b447ec4",
+   "note": "The grounds say the chicks 'gain the ability […]', which is garbled. The line reads this firmly as fledging after 45–50 days […], a meaning the source does not clearly carry.",
+   "rests_on": [
+    "wp:Breeding/p1/s8"
+   ]
+  },
+  {
+   "bird": "Nipponia nippon",
+   "fact": "beh1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It generally keeps to itself and is quiet. It calls mainly when it takes off, and rarely at other times.",
+   "key_sha256": "de99207d7f59b81e02d749e85e9ffc76711686e4035906a27e1bcdbbeb32f6e9",
+   "note": "Matches the grounds: 'generally solitary and […]'. The hedges 'generally', 'mainly' and 'rarely' are kept.",
+   "rests_on": [
+    "wp:Behavior/p1/s1"
+   ]
+  },
+  {
+   "bird": "Nipponia nippon",
+   "fact": "beh1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It is most often seen alone, in a pair or in a small group, and seldom joins birds of other kinds.",
+   "key_sha256": "3ece20570154a7509d57d04d408547fb68062ccf0ec1a97daf98182aa98377cd",
+   "note": "Matches the grounds: 'most often observed […]'.",
+   "rests_on": [
+    "wp:Behavior/p1/s2"
+   ]
+  },
+  {
+   "bird": "Nipponia nippon",
+   "fact": "beh2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It moves slowly and deliberately. Its wingbeats in flight are steady; the head and neck reach forward, and the legs stretch backward without sticking out past the tail.",
+   "key_sha256": "159192e869b9b45c1bbfc2e34e0442c4fb738e477863f4fbb962a84d48b24e17",
+   "note": "Matches the grounds: 'slow and deliberate … steady, deliberate wingbeats […]'.",
+   "rests_on": [
+    "wp:Behavior/p1/s3"
+   ]
+  },
+  {
+   "bird": "Nipponia nippon",
+   "fact": "mature",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Old enough to breed: about 3 years",
+   "key_sha256": "3e8004791c9771b6deb248c5ab19f52cc11d000f2deb803aa10e14e1056bdce1",
+   "note": "The grounds say 'Sexual maturity occurs […]'. The line keeps the hedge as 'about', and 'Old enough to breed' is what sexual maturity means.",
+   "rests_on": [
+    "wp:Breeding/p1/s10"
+   ]
+  },
+  {
+   "bird": "Nipponia nippon",
+   "fact": "oldest",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "A life in captivity can last: over 17 years",
+   "key_sha256": "c424f212f5f452c7bbbec622ae628ab432f6c4fc3756e1602d977965fc01a170",
+   "note": "The grounds say 'in captivity, they […]'. The line keeps 'over' and the captivity condition.",
+   "rests_on": [
+    "wp:Breeding/p1/s10"
+   ]
+  },
+  {
+   "bird": "Nipponia nippon",
+   "fact": "which",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Shaanxi and Japan are each filled whole, though their sentences name less: one county of Shaanxi, and in Japan an island and a peninsula.",
+   "key_sha256": "0d9e6e04db2fa59bc365a693b016dddc6f00e867d4f37768d73b291b0537f075",
+   "note": "The legend fills Shaanxi and Japan whole. The sentences name only 'Yangxian County, Shaanxi' and 'in Japan […]', so the line describes the grounds accurately.",
+   "rests_on": [
+    "wp:Distribution/p1/s3",
+    "wp:lead/p2/s2"
+   ]
+  },
+  {
+   "bird": "Nipponia nippon",
+   "fact": "rng1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The wild birds of China are found in Yangxian County, in Shaanxi Province. They do not migrate; once breeding is over they wander about locally.",
+   "key_sha256": "a55d983c94340278d9b2c9052399210ce040657e4a2afbbfd86a8aaa4fe8dbcc",
+   "note": "Grounds: 'now only found […]' and 'non-migratory behavior […]'. The line drops 'only', which is an omission, not an addition.",
+   "rests_on": [
+    "wp:Distribution/p1/s3",
+    "wp:Migration/p1/s4"
+   ]
+  },
+  {
+   "bird": "Nipponia nippon",
+   "fact": "rng2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Programmes to bring the bird back have founded populations in Japan, on the Noto Peninsula and Sado Island, and in South Korea.",
+   "key_sha256": "3b0a7eb9fc773db607216ab1280a06c6060c8ac14689842290c90c27a80109bd",
+   "note": "Grounds: 'Reintroduction programs have […].'",
+   "rests_on": [
+    "wp:lead/p2/s2"
+   ]
+  },
+  {
+   "bird": "Nipponia nippon",
+   "fact": "rng3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In the past it lived widely in China, and it also nested in Japan and the Russian Far East. To Taiwan and the Korean Peninsula it came as a visitor that did not breed there.",
+   "key_sha256": "35bfa46c347fc3e9f2c323a576ce589e4743667a89b50dd7a669454c94c2a268",
+   "note": "Grounds: 'once widely distributed […]' and 'nested in the […]'.",
+   "rests_on": [
+    "wp:Distribution/p1/s1",
+    "wp:Distribution/p1/s2"
+   ]
+  },
+  {
+   "bird": "Nipponia nippon",
+   "fact": "status-wp",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "China’s State Protection List has the bird on it, and the conservation treaty CITES names it in its Appendix I.",
+   "key_sha256": "4f094a0654c8c702055e8ea5a41f4685f8d50084754ff6cac4cea5551437ee33",
+   "note": "Grounds: 'They are on […]' and 'listed in Appendix […]'.",
+   "rests_on": [
+    "wp:Conservation/p1/s4",
+    "wp:Conservation/p2/s2"
+   ]
+  },
+  {
+   "bird": "Nipponia nippon",
+   "fact": "con1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "During the 1980s the species came to the edge of dying out. Among the causes were too much hunting, pesticides, the ongoing loss of habitat, hunger in winter and persecution.",
+   "key_sha256": "f39820bc9b4a246b6e804a341c0e133bd85d16032a2b5163eee754c33b7611f0",
+   "note": "Grounds: 'In the 1980s ... decimated by overhunting […] ... winter starvation and persecution ... brink of extinction'. 'Among the causes' rightly leaves room for the causes not named.",
+   "rests_on": [
+    "wp:Conservation/p2/s1"
+   ]
+  },
+  {
+   "bird": "Nipponia nippon",
+   "fact": "con2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "China and Japan have set up large programmes that breed the bird in captivity, to save the species.",
+   "key_sha256": "c866e63dcd6545be409f5e3006065ff5b1be241363bfd1c00e8f076fbabffdc5",
+   "note": "Grounds: 'Extensive captive breeding […].'",
+   "rests_on": [
+    "wp:Conservation/p1/s3"
+   ]
+  },
+  {
+   "bird": "Nipponia nippon",
+   "fact": "freed",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Set free on Sado, September 2008: 10 birds",
+   "key_sha256": "55dfd1e8f22116ea9538a0efc8846c8913e8a9eeb5b915a17775196879360598",
+   "note": "Grounds: 'On September 25 […]'. Place, month and number all match.",
+   "rests_on": [
+    "wp:Japan/p1/s1"
+   ]
+  },
+  {
+   "bird": "Nipponia nippon",
+   "fact": "bred",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Bred so far at the Changnyeong centre: over 360 birds",
+   "key_sha256": "81ea1289ddfc9410494bc97a3713589a410a840ddcc6433d8153b1e6b8db2c67",
+   "note": "Grounds: 'The restoration center […].' The hedge 'more than' is kept as 'over'.",
+   "rests_on": [
+    "wp:South_Korea/p1/s3"
+   ]
+  },
+  {
+   "bird": "Nipponia nippon",
+   "fact": "con3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "That release of 2008 was the bird’s first return to the wild in Japan since 1981.",
+   "key_sha256": "ab1fe597ddc66366ba33bee23bf4cece2e4687d188daae12dec365986d2421c1",
+   "note": "Grounds: the 2008 Sado release, and 'the first time […]'.",
+   "rests_on": [
+    "wp:Japan/p1/s1",
+    "wp:Japan/p1/s2"
+   ]
+  },
+  {
+   "bird": "Nipponia nippon",
+   "fact": "con3b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In June 2022 nearly five hundred of them were back on Sado. Tourists now come to see the birds there.",
+   "key_sha256": "22b5a93935216d58c4e7c6490ee24088e1bb5cc2a2ad48420f9ef4832a6f2242",
+   "note": "Grounds: 'On June 23 […].' The hedge 'nearly' is kept.",
+   "rests_on": [
+    "wp:Japan/p3/s1"
+   ]
+  },
+  {
+   "bird": "Nipponia nippon",
+   "fact": "ff1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "At a summit between South Korea and China in 2008, Hu Jintao brought a pair of these birds as a present; in 2013 Xi Jinping gave another pair. South Korea then set out to restore the species.",
+   "key_sha256": "7e542d266ff86acc69a2753f979691bc21fb9f501f25959cd1b976ed07cb97db",
+   "note": "Grounds: Hu Jintao \"delivered […]\", and South Korea \"made […] this. Dropping \"former\" adds nothing.",
+   "rests_on": [
+    "wp:South_Korea/p1/s2"
+   ]
+  },
+  {
+   "bird": "Nipponia nippon",
+   "fact": "ff1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In 2021 came the first record of set-free ibises breeding in South Korea.",
+   "key_sha256": "a2fd5eb2ecc243898355d702799995b81ee3de92c5d1cb2110e24b06f6632d25",
+   "note": "Grounds: \"Reintroduced ibises were […]\". \"Set-free\" is a plain word for reintroduced, and the line drops only the later sporadic records.",
+   "rests_on": [
+    "wp:South_Korea/p2/s1"
+   ]
+  },
+  {
+   "bird": "Nipponia nippon",
+   "fact": "ff2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Three chicks came out of their eggs on Sado Island, as was confirmed in April 2012. No chick had hatched wild in Japan for 36 years before them.",
+   "key_sha256": "6ea4ad4325ad87a9cf00f9aa2e011c2dbf0b451c0f84596c930a7ae36c073d83",
+   "note": "Grounds: \"On April 23 […].\" The line keeps the month, the place and the 36 years, and its second sentence keeps \"in the wild\".",
+   "rests_on": [
+    "wp:Japan/p2/s1"
+   ]
+  },
+  {
+   "bird": "Nipponia nippon",
+   "fact": "ff3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "As far back as 1872, the London Zoo kept some of these birds; it had them until 1873.",
+   "key_sha256": "e68c04e5b5772535764f86fea8630269ee4bbef3aa3526cd8514daf9d47e9632",
+   "note": "Grounds: \"The London Zoo […].\" The plural and both years match, and \"as far back as\" adds no claim.",
+   "rests_on": [
+    "wp:Conservation/p3/s1"
+   ]
+  },
+  {
+   "bird": "Nipponia nippon",
+   "fact": "nam1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Other names people use for it are toki, Asian crested ibis and Japanese crested ibis.",
+   "key_sha256": "69bb01f251705e2e62987cddc731909d5ab743deb833c65791f2f4b13bad5061",
+   "note": "Grounds: \"also called the […]\". All three names are given.",
+   "rests_on": [
+    "wp:lead/p1/s1"
+   ]
+  },
+  {
+   "bird": "Nipponia nippon",
+   "fact": "nam2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It belongs to the ibis family, Threskiornithidae, and is the only species of its genus, Nipponia.",
+   "key_sha256": "982ed7678e07f5de1ce64cc5611cc85354b852b23f563f4d4bab67d045961012",
+   "note": "Grounds: \"a species of […]\" and \"It is the […].\"",
+   "rests_on": [
+    "wp:lead/p1/s1",
+    "wp:lead/p1/s2"
+   ]
+  },
+  {
+   "bird": "Nipponia nippon",
+   "fact": "nf-weight",
+   "kind": "none",
+   "round": "601",
+   "verdict": "true",
+   "line": "Looked for, and not found: a weight. Read for it: Wikipedia, “Crested ibis”, the revision of 18 November 2026: no sentence gives one, and no list, table, caption or box of the article does. Wikidata, item Q493173, as it stood on 6 December 2026: no mass.",
+   "key_sha256": "7734a720799c503dbe211fe1520b29b8dd145fbb33377ede47e6bff8491323f4",
+   "note": "No sentence, list, table, caption or box row of the article gives a weight or mass; it gives only the length of 55–78.5 cm. Wikidata has only P141 and P7725, so no P2067 mass."
+  },
+  {
+   "bird": "Nipponia nippon",
+   "fact": "nf-span",
+   "kind": "none",
+   "round": "601",
+   "verdict": "true",
+   "line": "Looked for, and not found: a wingspan. Read for it: Wikipedia, “Crested ibis”, the revision of 18 November 2026: no sentence gives one, and no list, table, caption or box of the article does. Wikidata, item Q493173, as it stood on 6 December 2026: no wingspan.",
+   "key_sha256": "e86cf5fd7ace6b7cfe80d7f0f3c8a746846438adcc9ae082b7b25f018320c1bb",
+   "note": "No sentence, list, table, caption or box row gives a wingspan; the article gives only the length. Wikidata has no P2050 statement."
+  },
+  {
+   "bird": "Nipponia nippon",
+   "fact": "note-1",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "Filled only for sentences of Wikipedia’s on where the bird lives today. In Shaanxi the birds are in Yangxian County; in Japan, on the Noto Peninsula and Sado Island. The rest of China, North Korea, Taiwan and the Russian Far East, lands of the past in the last line below, are left unfilled.",
+   "key_sha256": "8b14cca81d45ede4d550857f479b2aa6488c1e63e803dc9dc0a880ffb47284fb",
+   "note": "The filled lands rest on present-tense sentences: \"now only found […]\" and \"established populations in […]\". The rest of China, the Russian Far East, Taiwan and the Korean Peninsula appear only as past range in Distribution s1–s2, and \"has not been […] ... 1979\" places North Korea in the past too.",
+   "rests_on": [
+    "wp:Distribution/p1/s3",
+    "wp:lead/p2/s2",
+    "wp:lead/p2/s2",
+    "wp:Distribution/p1/s3",
+    "wp:Migration/p1/s4",
+    "wp:lead/p2/s2",
+    "wp:Distribution/p1/s1",
+    "wp:Distribution/p1/s2"
+   ]
+  },
+  {
+   "bird": "Nipponia nippon",
+   "fact": "map-1",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Shaanxi” is filled and listed under “Lives”, for these words of Wikipedia’s: “Shaanxi”. The page fills it by this clause of its rule: the sentence names a part of the land; a part fills the land whole, as a book’s part does.",
+   "key_sha256": "96d5486ffd5244c8168cb1eed4677f2cba299b7be64cafea2e13c09d62537496",
+   "note": "Grounds: \"it is now […]\". This says the bird lives in a part of Shaanxi, and under the stated rule a part fills the land whole; the sentence covers only Yangxian County, not all of Shaanxi.",
+   "rests_on": [
+    "wp:Distribution/p1/s3"
+   ]
+  },
+  {
+   "bird": "Nipponia nippon",
+   "fact": "map-2",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “South Korea” is filled and listed under “Lives”, for these words of Wikipedia’s: “South Korea”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "cc3b5d52a49bb212f95cd9a0cc0de68687d311b0c2cee5cc6f4aa5a3dff0d236",
+   "note": "The sentence says reintroduction programs \"have […]\". It names the land plainly as a place where the bird now lives, with no hedge.",
+   "rests_on": [
+    "wp:lead/p2/s2"
+   ]
+  },
+  {
+   "bird": "Nipponia nippon",
+   "fact": "map-3",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Japan” is filled and listed under “Lives”, for these words of Wikipedia’s: “Japan”. The page fills it by this clause of its rule: the sentence names a part of the land; a part fills the land whole, as a book’s part does.",
+   "key_sha256": "070eebaf162c7ac4cbf831793c771f9e85043a4ca7e632ed6855d3f6e154dfd1",
+   "note": "\"established populations ... in Japan on […]\" says the bird lives in Japan. The sentence means only parts of Japan, which the page's rule lets fill the whole land.",
+   "rests_on": [
+    "wp:lead/p2/s2"
+   ]
+  },
+  {
+   "bird": "Nipponia nippon",
+   "fact": "status-read-1",
+   "kind": "status",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wikidata gives this bird the Red List status “endangered” (from the Red List’s edition of 2021). The sentence of Wikipedia’s given as the ground states no other Red List status of the bird, and no newer year for its Red List status: the page need not show it beside Wikidata’s.",
+   "key_sha256": "137da7b1da48182c2b65300a5df7a8f453741bf23004abe87d0b9a70d33901b5",
+   "note": "The sentence only calls the bird \"the endangered species\" when speaking of the 1980s. It gives no other Red List status and no newer year than Wikidata's 2021 \"endangered\".",
+   "rests_on": [
+    "wp:Conservation/p2/s1"
+   ]
+  },
+  {
+   "bird": "Nipponia nippon",
+   "fact": "label-1",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "The ibis that came back",
+   "key_sha256": "8347da8951caf7b20849f8eba1c260cb1fc4a21f52d9383dff921e339dcb5615",
+   "note": "The parts under the title tell of \"their rediscovery in 1981\" and \"the reintroduction of […]\". They also say reintroduction \"established populations\", which carries \"came back\".",
+   "rests_on": [
+    "wp:lead/p2/s1",
+    "wp:Conservation/p1/s2",
+    "wp:Conservation/p1/s1",
+    "wp:lead/p2/s2"
+   ]
+  },
+  {
+   "bird": "Nipponia nippon",
+   "fact": "label-2",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Medium-sized to large, as ibises go.",
+   "key_sha256": "e227f23470b3afc6914a8ceac48e59b87f4b9b8bf017cddf39554574be5b06a4",
+   "note": "The sentence says \"It is a […]\".",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Nipponia nippon",
+   "fact": "label-3",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Size and look",
+   "key_sha256": "9638dd260a0725a198adaef49560b207a3d1ad10bf2cc461099d2036f1d24e52",
+   "note": "Everything under the title is the bird's length, face, crest, bill, legs and plumage, taken from the description sentences. Those are its size and look.",
+   "rests_on": [
+    "wp:Description/p1/s1",
+    "wp:Description/p1/s1",
+    "wp:Description/p1/s4",
+    "wp:Description/p1/s2",
+    "wp:Description/p1/s2",
+    "wp:Description/p1/s3"
+   ]
+  },
+  {
+   "bird": "Nipponia nippon",
+   "fact": "label-4",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Three is the usual number.",
+   "key_sha256": "fd9632cf56efb740ea0b627ab8eb86ea0989c2c1b687382bc7fb1361365ec117",
+   "note": "\"Each clutch contains […]\": \"usual\" keeps the hedge of \"typically\".",
+   "rests_on": [
+    "wp:Breeding/p1/s4"
+   ]
+  },
+  {
+   "bird": "Nipponia nippon",
+   "fact": "label-5",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wikidata has:",
+   "key_sha256": "91d7478c56acd02f47dee8fc08c7ad4c17171dbc6475b0b4af23df185f417072",
+   "note": "It stands over Wikidata's \"litter size: 3\" from item Q493173, which is indeed Wikidata's.",
+   "rests_on": [
+    "wd:P7725"
+   ]
+  },
+  {
+   "bird": "Nipponia nippon",
+   "fact": "label-6",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the game card, the nest is:",
+   "key_sha256": "dc6d69fc33b5a0e66cc8506d72ef0e126b0579e03ea4458895a737579b16c1cf",
+   "note": "The game card prints \"nest: platform\".",
+   "rests_on": [
+    "card:nest"
+   ]
+  },
+  {
+   "bird": "Nipponia nippon",
+   "fact": "young1",
+   "kind": "say",
+   "round": "602",
+   "verdict": "true",
+   "line": "Once the chicks hatch, father and mother both feed them. The chicks then grow able to fly and to go from the nest.",
+   "key_sha256": "1d137fb8afb245588610d8d5b41cb09641ec92a0f7427891889887074207f402",
+   "note": "The grounds say \"both parents feed […]\". The line says only this, and leaving out the \"45–50 days […]\" is not a fault.",
+   "rests_on": [
+    "wp:Breeding/p1/s8"
+   ]
+  }
+ ]
+}

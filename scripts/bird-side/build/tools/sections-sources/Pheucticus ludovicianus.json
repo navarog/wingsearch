@@ -1,0 +1,26 @@
+{
+ "bird": "Pheucticus ludovicianus",
+ "files": {
+  "sections/wikipedia/Rose-breasted_grosbeak.html": {
+   "url": "https://en.wikipedia.org/wiki/Rose-breasted_grosbeak",
+   "fetched": "2026-12-07T12:42:34Z",
+   "bytes": 253389,
+   "sha256": "241e23cb053bf2ef39a008f8e6677cfc075ddd88b3c2bbb57016b58b2daaec9b",
+   "licence": "CC BY-SA 4.0"
+  },
+  "sections/wikidata/Q839834.json": {
+   "url": "https://www.wikidata.org/wiki/Special:EntityData/Q839834.json",
+   "fetched": "2026-12-05T02:46:12Z",
+   "bytes": 152910,
+   "sha256": "99033db1c47fddceb520d997bc5afa4e5a52625bdf6f3787c82f819d11cdd2a2",
+   "licence": "CC0 1.0"
+  },
+  "sections/wikidata/Q839834.html": {
+   "url": "https://www.wikidata.org/wiki/Q839834",
+   "fetched": "2026-12-07T12:43:11Z",
+   "bytes": 552468,
+   "sha256": "ce6a70a9b5918e03e919d0e36a1abbe8c7e482bd225dac8993848733d6a05d4a",
+   "licence": "CC0 1.0"
+  }
+ }
+}

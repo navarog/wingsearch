@@ -1,0 +1,757 @@
+{
+ "bird": "Pyrrhula pyrrhula",
+ "slug": "bullfinch",
+ "name": "Bullfinch",
+ "sources": {
+  "wikipedia": "Eurasian_bullfinch",
+  "wikidata": "Q25382"
+ },
+ "why": [
+  "The lead is the bird in the orchard: the article has it eating the buds of fruit trees and paid for by the head in England, and the 1899 book is at its best where it weighs the gardener’s complaint. The book’s remark on the gun is kept for the fun facts.",
+  "The article gives no measure of the bird, so the size is the book’s length and wing on one ruler, with Wikidata’s wingspan and weight beside them. The map is the 1899 book’s alone; the line under it says where the article’s range is wider."
+ ],
+ "hero": {
+  "figure": "saunders1899-leaf367",
+  "alt": "An old black-and-white engraving of a plump small bird perched on a rough branch, seen from the side and facing left. It has a black cap, a short thick bill, a pale breast, a pale band across its dark wing and a dark tail; twigs and bushes are drawn behind it.",
+  "credit": "From Saunders, 1899, p. 195, in the upper part of the page. No maker’s name was read on the picture."
+ },
+ "parts": [
+  {
+   "part": "lead",
+   "title": "The bud eater",
+   "tiles": [
+    {
+     "line": {
+      "id": "lead1",
+      "say": "Seeds are its main food, and so are the buds of fruit trees. In an orchard that can make a pest of it.",
+      "on": [
+       "wp:Food_and_feeding/p1/s1"
+      ]
+     },
+     "big": true
+    },
+    {
+     "line": {
+      "id": "lead2",
+      "say": "In England, for hundreds of years, each parish paid a reward for every bullfinch that was killed.",
+      "on": [
+       "wp:Food_and_feeding/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "lead3",
+      "say": "An 1899 book says that in spring it often catches the gardener’s eye by visiting his fruit trees. The damage to the young buds “may sometimes be over-estimated”, it adds, yet there is “apparent ground for complaint”.",
+      "on": [
+       "food1"
+      ]
+     },
+     "more": {
+      "id": "lead3b",
+      "say": "The book even thinks it open to doubt whether the bird is not really searching the buds for hidden insects.",
+      "on": [
+       "food3"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "size",
+   "title": "Size and look",
+   "tiles": [
+    {
+     "figs": [
+      {
+       "kicker": "How long, in an 1899 book",
+       "stat": {
+        "id": "len",
+        "number": "number1"
+       }
+      },
+      {
+       "kicker": "Wings spread",
+       "stat": {
+        "id": "span",
+        "wd": "P2050"
+       },
+       "whose": "Wikidata’s figure."
+      },
+      {
+       "kicker": "How heavy, a grown bird",
+       "stat": {
+        "id": "weight",
+        "wd": "P2067:2"
+       },
+       "whose": "Wikidata’s figure."
+      }
+     ]
+    },
+    {
+     "ruler": {
+      "rows": [
+       {
+        "of": "len",
+        "label": "Its length"
+       },
+       {
+        "label": "Its wing",
+        "other": true,
+        "stat": {
+         "id": "wing",
+         "number": "number2"
+        }
+       }
+      ],
+      "note": "Both are an 1899 book’s measures. In its own units: length 6 inches, wing 3·25 inches."
+     }
+    },
+    {
+     "line": {
+      "id": "look1",
+      "say": "This small bird of the finch family is bulky and bull-headed. It is grey above, with black flight feathers and a short, stocky black bill.",
+      "on": [
+       "wp:lead/p1/s1",
+       "wp:Description/p1/s1",
+       "wp:Description/p1/s2"
+      ]
+     },
+     "more": {
+      "id": "look1b",
+      "say": "Grown birds have a black cap and face; in young birds these are greyish-brown. The white rump and the bars on the wings stand out in flight.",
+      "on": [
+       "wp:Description/p1/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "look2",
+      "say": "A grown male is rich red on the chest and underparts. On a female or a young bird the same feathers are grey-buff.",
+      "on": [
+       "wp:Description/p1/s3"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "habitat",
+   "tiles": [
+    {
+     "line": {
+      "id": "hab1",
+      "say": "For breeding it favours woodland of mixed trees with some conifers among them; parkland and gardens count too.",
+      "on": [
+       "wp:Distribution_and_habitat/p1/s3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "hab2",
+      "say": "An 1899 book says it frequents wooded districts for the greater part of the year.",
+      "on": [
+       "habitat1"
+      ]
+     },
+     "more": {
+      "id": "hab2b",
+      "say": "There, the book says, it may often escape notice unless its white rump and, in the male, the bright colour of the breast catch the eye; so it may be thought rarer than it really is.",
+      "on": [
+       "habitat1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "food",
+   "tiles": [
+    {
+     "tiles": [
+      {
+       "icon": "delapouite/grain",
+       "word": {
+        "id": "eat1",
+        "word": "food2",
+        "from": "seeds",
+        "to": "seeds"
+       }
+      },
+      {
+       "icon": "delapouite/raspberry",
+       "word": {
+        "id": "eat2",
+        "word": "food2",
+        "from": "berries",
+        "to": "berries"
+       }
+      }
+     ],
+     "tiles_note": "The two words are an 1899 book’s."
+    },
+    {
+     "line": {
+      "id": "food1",
+      "say": "Later in the year the writer of an 1899 book saw old and young birds feeding on the berries of the rowan tree, the dog-rose, the hawthorn and others.",
+      "on": [
+       "food2"
+      ]
+     },
+     "more": {
+      "id": "food1b",
+      "say": "The seeds of weeds are largely eaten too, the book says: dock, thistle, ragweed, groundsel, chickweed and plantain among them.",
+      "on": [
+       "food2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "food2",
+      "say": "In the autumn, and early in winter, ash and hawthorn are its favourites.",
+      "on": [
+       "wp:Food_and_feeding/p1/s3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "food3",
+      "say": "Grown birds will bring their chicks invertebrates to eat.",
+      "on": [
+       "wp:Food_and_feeding/p1/s5"
+      ]
+     },
+     "more": {
+      "id": "food3b",
+      "say": "An 1899 book says the young are fed partly on insects and their larvae, and partly on seeds that the parent has softened.",
+      "on": [
+       "food2"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "nesting",
+   "tiles": [
+    {
+     "figs": [
+      {
+       "kicker": "Eggs in a clutch",
+       "stat": {
+        "id": "clutch",
+        "fig": "4–7",
+        "unit": "eggs",
+        "as": "four to seven pale blue eggs",
+        "on": [
+         "wp:Breeding/p1/s1"
+        ]
+       }
+      },
+      {
+       "kicker": "Broods in a season",
+       "stat": {
+        "id": "broods",
+        "fig": "2–3",
+        "unit": "broods",
+        "as": "two or three broods",
+        "on": [
+         "wp:Breeding/p1/s3"
+        ]
+       }
+      },
+      {
+       "kicker": "Days the eggs are sat on",
+       "stat": {
+        "id": "incub",
+        "wd": "P7770"
+       },
+       "whose": "Wikidata’s figure."
+      }
+     ]
+    },
+    {
+     "line": {
+      "id": "nest1",
+      "say": "The nest is built in a bush, in a mature stand of scrub or in a tree. For a bush, it prefers one over four metres tall and as wide.",
+      "on": [
+       "wp:Breeding/p1/s1"
+      ]
+     },
+     "more": {
+      "id": "nest1b",
+      "say": "An 1899 book calls the nest unmistakable: a platform of fine twigs of birch, beech, fir and the like, topped with fine roots and a little hair that are woven into a shallow cup for the eggs.",
+      "on": [
+       "nest1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "eggs1",
+      "say": "Its eggs are pale blue with red-brown mottling.",
+      "on": [
+       "wp:Breeding/p1/s1"
+      ]
+     },
+     "more": {
+      "id": "eggs1b",
+      "say": "The broods are raised between early May and the middle of July.",
+      "on": [
+       "wp:Breeding/p1/s3"
+      ]
+     }
+    },
+    {
+     "card": {
+      "id": "card-nest",
+      "card": "nest"
+     },
+     "label": "On the game card, the nest is:"
+    }
+   ]
+  },
+  {
+   "part": "behaviour",
+   "title": "Behaviour and voice",
+   "tiles": [
+    {
+     "line": {
+      "id": "beh1",
+      "say": "Outside the breeding season it does not gather in large flocks. Usually one sees a pair or a family group.",
+      "on": [
+       "wp:Behaviour_and_ecology/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "voice1",
+      "say": "The call it usually gives is a low, quiet, melancholy whistle that sounds like peeu or pew.",
+      "on": [
+       "wp:Description/p1/s6"
+      ]
+     },
+     "more": {
+      "id": "voice1b",
+      "say": "An 1899 book writes the call-note as a soft “wheou”.",
+      "on": [
+       "voice1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "song1",
+      "say": "Its song is a weak, scratchy warble that takes turns with soft whistles. You can hear it only from close by.",
+      "on": [
+       "wp:Description/p1/s8",
+       "wp:Description/p1/s7"
+      ]
+     },
+     "more": {
+      "id": "song1b",
+      "say": "There are fluted whistles in the song, and people often describe it as mournful.",
+      "on": [
+       "wp:Description/p1/s5"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "range",
+   "map": {
+    "fills": [
+     {
+      "area": [
+       "su-ENG",
+       "su-WLS",
+       "su-SCT"
+      ],
+      "kind": "lives",
+      "word": {
+       "id": "map1",
+       "word": "range1",
+       "from": "Throughout suitable localities in England and Wales",
+       "to": "rather more local in Scotland"
+      }
+     },
+     {
+      "area": [
+       "IRL",
+       "su-NIR"
+      ],
+      "kind": "lives",
+      "word": {
+       "id": "map2",
+       "word": "range2",
+       "from": "In Ireland it is common",
+       "to": "In Ireland it is common"
+      }
+     },
+     {
+      "area": "su-RUA",
+      "kind": "lives",
+      "word": {
+       "id": "map4",
+       "word": "range3",
+       "from": "in Siberia",
+       "to": "in Siberia"
+      },
+      "why": {
+       "id": "map4w",
+       "say": "the book’s word is “Siberia”; the map fills Russia in Asia whole for it, as the map’s owner ruled on 7 Dec 2026",
+       "on": [
+        "range3"
+       ]
+      }
+     },
+     {
+      "area": "su-ITX",
+      "kind": "lives",
+      "word": {
+       "id": "map5",
+       "word": "range3",
+       "from": "in Italy",
+       "to": "in Italy"
+      }
+     }
+    ],
+    "not_drawn": [
+     {
+      "word": {
+       "id": "nd1",
+       "word": "range1",
+       "from": "some of the Hebrides",
+       "to": "a rare visitor"
+      },
+      "why": "no area of the map’s set has any of these names; to the Orkneys and Shetlands the book has the bird come only as a rare visitor"
+     },
+     {
+      "word": {
+       "id": "nd6",
+       "word": "range3",
+       "from": "In Northern and Eastern Europe",
+       "to": "In Northern and Eastern Europe"
+      },
+      "why": "two parts of a continent, told by directions; the book does not name the lands it means by them"
+     },
+     {
+      "word": {
+       "id": "nd2",
+       "word": "range3",
+       "from": "has been taken in Yorkshire",
+       "to": "has been taken in Yorkshire"
+      },
+      "why": "no area of the map’s set has that name; the book says only that the large race, freely imported, has been taken there"
+     },
+     {
+      "word": {
+       "id": "nd3",
+       "word": "range3",
+       "from": "the countries south of the Baltic and west of Central Russia",
+       "to": "the northern portions of the Spanish Peninsula"
+      },
+      "why": "directions and a limit (“south of”, “west of”, “as far as”): the book names these countries only by where they lie, and the Spanish Peninsula only as the far end of the range"
+     },
+     {
+      "word": {
+       "id": "nd4",
+       "word": "range3",
+       "from": "Naples and Sicily",
+       "to": "Naples and Sicily"
+      },
+      "why": "limits (“reaches”): the book says how far the bird goes in Italy; Naples is a city, and Sicily is named only as a far end"
+     },
+     {
+      "word": {
+       "id": "nd5",
+       "word": "range3",
+       "from": "wandering occasionally to several islands in the Mediterranean, and even to Algeria",
+       "to": "wandering occasionally to several islands in the Mediterranean, and even to Algeria"
+      },
+      "why": "the book has the bird only wander there occasionally: a straggler’s places are not filled"
+     }
+    ]
+   },
+   "which": {
+    "id": "which",
+    "say": "Scotland is filled whole, though the book calls the bird rather more local there. Russia in Asia is filled for the large race that the book finds in Siberia. Northern and Eastern Europe, where the book finds that race too, and the countries south of the Baltic and west of Central Russia, where it puts “our smaller bird”, are not drawn.",
+    "on": [
+     "range1",
+     "range3"
+    ]
+   },
+   "map_note": {
+    "text": "The map is filled from a book of 1899 alone. Each land is filled whole though the book says less: only suitable places in England and Wales, a more local bird in Scotland, and in Ireland not the treeless districts. Italy is drawn as its main part; the book says only how far the bird reaches there, and Sicily, a far end of that reach, is left plain. Russia in Asia stands for the book’s “Siberia”, by a ruling of the map’s owner. The book’s Northern and Eastern Europe, and its countries south of the Baltic and west of Central Russia, are named in the last two lines below and are not drawn. The first line below is Wikipedia’s; the map does not fill Europe or Asia for it.",
+    "of": [
+     "map1",
+     "map2",
+     "map4",
+     "map4w",
+     "map5",
+     "nd6",
+     "nd3",
+     "nd4",
+     "rng1",
+     "rng2",
+     "rng2b"
+    ]
+   },
+   "tiles": [
+    {
+     "line": {
+      "id": "rng1",
+      "say": "Most of Europe is its breeding ground, and so are the temperate parts of Asia.",
+      "on": [
+       "wp:Distribution_and_habitat/p1/s1"
+      ]
+     },
+     "more": {
+      "id": "rng1b",
+      "say": "It mainly stays in the same area all year, but many birds of the north fly further south for the winter.",
+      "on": [
+       "wp:Distribution_and_habitat/p1/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "rng2",
+      "say": "An 1899 book says a large and brilliant race is found in Northern and Eastern Europe and in Siberia, and migrates southward in winter.",
+      "on": [
+       "range3"
+      ]
+     },
+     "more": {
+      "id": "rng2b",
+      "say": "“Our smaller bird”, the book goes on, lives in the countries south of the Baltic and west of Central Russia, and in Italy reaches Naples and Sicily.",
+      "on": [
+       "range3"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "conservation",
+   "tiles": [
+    {
+     "status": {
+      "id": "status",
+      "wd": "P141"
+     }
+    },
+    {
+     "line": {
+      "id": "con1",
+      "say": "Since the 1970s there have been fewer bullfinches in the UK, because orchards and woodlands have been lost.",
+      "on": [
+       "wp:Food_and_feeding/p1/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "con2",
+      "say": "An 1899 book says that it was then increasing in the south of Ireland, and had of late years spread to some of the Hebrides.",
+      "on": [
+       "range2",
+       "range1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "fun",
+   "facts": [
+    {
+     "head": {
+      "id": "ff1",
+      "say": "People can teach a tamed bullfinch to repeat a particular melody.",
+      "on": [
+       "wp:Description/p1/s9"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff2",
+      "say": "In Shropshire, in England, it has a name of its own: the plum bird.",
+      "on": [
+       "wp:lead/p1/s2"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff3",
+      "say": "An 1899 book says that a charge of shot fired into the tender branches of a fruit tree does far more damage than the bird itself.",
+      "on": [
+       "food3"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "names",
+   "tiles": [
+    {
+     "line": {
+      "id": "nam1",
+      "say": "Its fuller names are Eurasian bullfinch and common bullfinch. In English-speaking Europe it is simply the bullfinch, for it was the first bird to carry that name.",
+      "on": [
+       "wp:lead/p1/s1",
+       "wp:lead/p1/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam2",
+      "say": "Linnaeus described it in 1758 under the name Loxia pyrrhula. Today its genus is Pyrrhula, which the French zoologist Brisson set up in 1760.",
+      "on": [
+       "wp:Taxonomy_and_systematics/p1/s1",
+       "wp:Taxonomy_and_systematics/p1/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam3",
+      "say": "Pyrrhula is Latin and goes back to a Greek name for a flame-coloured bird, made from the Greek word for fire. Aristotle mentions that bird as one that eats worms.",
+      "on": [
+       "wp:Taxonomy_and_systematics/p1/s3"
+      ]
+     },
+     "more": {
+      "id": "nam3b",
+      "say": "Conrad Gessner, a Swiss naturalist, used pyrrhula as the bullfinch’s Latin name as early as 1555.",
+      "on": [
+       "wp:Taxonomy_and_systematics/p1/s4"
+      ]
+     }
+    }
+   ]
+  }
+ ],
+ "candidates": [
+  {
+   "say": "Its moult falls between July and October, and the males do not turn duller for the autumn as some other finches do.",
+   "on": [
+    "wp:Description/p1/s4"
+   ],
+   "why": "a detail of the plumage; the page stood at 60 statements"
+  },
+  {
+   "say": "A nest is more and more likely to succeed as the season goes on, from April and May through June and July to August.",
+   "on": [
+    "wp:Breeding/p1/s4"
+   ],
+   "why": "dry for a child of ten, and its months do not match the span the article gives for the broods; told in the doubts"
+  },
+  {
+   "say": "Its sperm cells have a shape that is unusual among perching birds.",
+   "on": [
+    "wp:Breeding/p1/s2"
+   ],
+   "why": "not for a child of ten, and its terms cannot be explained from the sources"
+  },
+  {
+   "say": "Ten subspecies are counted. The bullfinch of the Azores, once held to be one more, now stands as a species of its own.",
+   "on": [
+    "wp:Subspecies/p1/s1",
+    "wp:Subspecies/p2/s1"
+   ],
+   "why": "needs “subspecies” explained; and the page would name a land, the Azores, where this bird does not live"
+  },
+  {
+   "say": "Where people plant cover for wild birds with the bullfinch in mind, kale, quinoa and millet suit it best, set beside tall hedges or woodland.",
+   "on": [
+    "wp:Food_and_feeding/p1/s4"
+   ],
+   "why": "about what people plant more than about the bird; Food has four tiles"
+  },
+  {
+   "say": "An 1899 book finds it in England and Wales especially on dry, sandy soils, and common in Ireland except in treeless districts.",
+   "on": [
+    "range1",
+    "range2"
+   ],
+   "why": "the map’s legend shows the book’s own words for England, Wales and Ireland; Range keeps two lines under the map"
+  },
+  {
+   "say": "An 1899 book calls it a rare visitor to the Orkneys and Shetlands, and names the south-eastern part of Skye as a place it had lately reached.",
+   "on": [
+    "range1"
+   ],
+   "why": "small islands that the map cannot show by themselves; the words stand behind “About this map”"
+  },
+  {
+   "say": "An 1899 book says the large race had been freely imported, and had been taken in Yorkshire.",
+   "on": [
+    "range3"
+   ],
+   "why": "a note on cage birds of the 1890s, not on where the bird lives"
+  },
+  {
+   "say": "An 1899 book has it wander now and then to several islands of the Mediterranean, and even to Algeria.",
+   "on": [
+    "range3"
+   ],
+   "why": "stray visits; the page would name lands the map does not fill"
+  },
+  {
+   "say": "An 1899 book has the smaller bird’s range run as far as the northern portions of the Spanish Peninsula.",
+   "on": [
+    "range3"
+   ],
+   "why": "an end of the range that the map does not draw; the line under the map is long already"
+  },
+  {
+   "say": "An 1899 book, too, calls it simply the Bullfinch.",
+   "on": [
+    "habitat1"
+   ],
+   "why": "the book’s heading cannot be cited (see the doubts), and the line said little; it made room for a clearer legend of the map"
+  },
+  {
+   "say": "Wikidata says it is active by day.",
+   "on": [
+    "wd:P9566"
+   ],
+   "why": "the statement’s source is given only as an item number; true of nearly every small bird"
+  }
+ ],
+ "not_found": [],
+ "doubts": [
+  "The length: the article’s sentences give no measure of the bird. The 1899 book’s 6 inches (15.2 cm) stands on the face as the book’s, with its wing of 3·25 inches (8.3 cm) on the same ruler. The passage names no sex and no age for the two measures, so the page names none.",
+  "“Wing”: the book’s word, and by its size the measure of one wing, not of the two spread. The page keeps the book’s word and does not explain it, for the passage does not.",
+  "The wingspan: Wikidata’s 0.26 metre (its source is a paper on flight speeds) is shown as Wikidata’s. The game card prints 24 cm; the card’s figure is not shown.",
+  "The weight: Wikidata has two masses. The one marked “adult weight” (31 gram) is shown; the one marked “birth weight” (2.41 gram) is not.",
+  "The clutch: the article’s four to seven stands as the figure. Wikidata’s “litter size” is 4.5, a number with a fraction, by its look a mean; a page may not show it as a count.",
+  "Days on the eggs: the article gives none. Wikidata’s 15 days (its source: the British Trust for Ornithology) is shown and named as Wikidata’s.",
+  "The season: one sentence of the article puts the two or three broods between early May and mid-July, another speaks of nests from April–May to August. The page shows the first; the second is among the candidates.",
+  "The call: the article writes it peeu or pew, the 1899 book wheou. Both are shown, each as its source’s.",
+  "The colours: the article’s sentence on the upper parts is broken (a stray “has” stands in its list of what is black). It is read as: flight feathers and bill black, cap and face black in adults.",
+  "The book’s heading (H:s) is not cited anywhere. Its scientific name holds the letter ǽ, which no font of the build holds; a line that rests on the heading shows the heading in its box, and the generator then refuses the page. So the page does not tell the heading’s English name as the book’s; a request for the letter was written.",
+  "The two races: the 1899 book sets a large and brilliant race of the north and east (which one writer had named apart) beside “our smaller bird”. The article counts one species with ten subspecies. The page tells the book’s two birds as the book’s; the map fills for each what the rule of names and the second readers let it fill.",
+  "The map, Europe and Asia: the article’s sentence names most of Europe and the temperate part of Asia as the breeding range. The two continents are not filled for it, as on the batch’s other pages a continent that a sentence names is not (a map may show less than the lines say, with its line under the map). The generator would refuse both fills besides: a sentence’s fill may not paint over the whole of a fill of the book’s, and Ireland, Italy’s main part and Russia in Asia are such fills.",
+  "The map, the British lands: England, Wales and Scotland are filled for the book’s words that name them (Scotland whole, though the bird was more local there). For the book’s Ireland of 1899, the whole island, both Ireland and Northern Ireland are filled.",
+  "The map, the large race: for the book’s “Siberia” Russia in Asia is filled, by a ruling of the map’s owner of 7 Dec 2026. Northern Europe and Eastern Europe are areas of the map’s set, and by the rule of names both were filled at first; a second reader read the first false (the set’s Northern Europe holds Britain, Ireland, Iceland and the Faroe Islands, and the book sets Britain’s bird apart) and doubted the second, so the two are listed as not drawn.",
+  "The map, the Spanish Peninsula: the book names its northern portions after “as far as”, as the end of the smaller bird’s range. By the rule of names a limit is not filled, and the two lands would stand apart from every other fill. The ruling of 7 Dec 2026 on these words says which lands are drawn for them where they are filled (Spain and Portugal, main parts); it was not taken to turn a limit into a fill. Named in the hand-back as a case between the rule and the ruling.",
+  "The map, Italy: filled as its main part (ruling 1 of 7 Dec 2026). A second reader doubted the fill for the book’s whole clause, which is worded as a reach, and passed it for the words “in Italy”. Sicily is an area of the set; the book names it after “reaches”, as a far end, and it is not filled. Algeria is an area of the set too; the book has the bird only wander there occasionally, and it is not filled.",
+  "The status: Wikidata’s Least Concern is of the Red List’s edition 2021.3. No sentence of the article speaks of a status; one speaks of a decline in the UK, which stands as a line of Conservation.",
+  "Not used from Wikidata: the range map image (no source, and a page reads nothing from a map of someone else’s) and “diel cycle: diurnality”, whose source is given only as an item number.",
+  "Length: 60 statements and about 1,230 words on the face, above the guide’s aim. The map’s legend in the book’s own words, the line beside it and the line under it take about 250 of them; the lines cut for length are among the candidates.",
+  "The picture’s description and credit were written from the figure itself (the one picture file opened); no reader of pictures has held them against it yet, and the checker’s test of the picture’s lines is red until one has."
+ ],
+ "status_read": []
+}

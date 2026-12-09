@@ -1,0 +1,901 @@
+{
+ "bird": "Corvus corax",
+ "slug": "common-raven",
+ "name": "Common Raven",
+ "sources": {
+  "wikipedia": "Common_raven",
+  "wikidata": "Q25357"
+ },
+ "why": [
+  "The lead is the raven’s wits: the article gives them a long section with experiments, and a child can retell the meat on the string and the pretended hiding places. The 1899 book, a manual of Britain’s birds, carries the eggs, the voice and the old story of a bird that farmers hated.",
+  "Where the sources give numbers they are drawn: length, spread wings and bill on one ruler, two heights in the mountains, three life spans. The map is the 1899 book’s for Europe and America, with three places from Wikipedia; the book’s Asia stays as words under the map, by a ruling. The article is very long, so most of it is left to the article."
+ ],
+ "hero": {
+  "figure": "saunders1899-leaf429",
+  "alt": "An old black-and-white engraving of a large dark bird standing on a pale, rough mound. It is seen from the side with its head turned back over its shoulder, and it has a stout bill and long curved claws.",
+  "credit": "From Saunders, 1899, p. 241, in the upper part of the page. No maker’s name was read on the picture."
+ },
+ "parts": [
+  {
+   "part": "lead",
+   "title": "The problem-solver",
+   "tiles": [
+    {
+     "line": {
+      "id": "lead1",
+      "say": "The common raven is a large bird, black all over. Some of its notable problem-solving feats give evidence of an unusual intelligence.",
+      "on": [
+       "wp:lead/p1/s1",
+       "wp:lead/p2/s3"
+      ]
+     },
+     "big": true
+    },
+    {
+     "line": {
+      "id": "lead2",
+      "say": "In one experiment meat hung on a string under a perch. A raven had to pull the string up bit by bit and hold each loop down with its foot. Four out of five managed it in the end.",
+      "on": [
+       "wp:Intelligence/p3/s1",
+       "wp:Intelligence/p3/s2",
+       "wp:Intelligence/p3/s3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "lead3",
+      "say": "Ravens watch where other ravens bury food, remember the places and rob them. Some have been seen only pretending to hide food, presumably to confuse the watchers.",
+      "on": [
+       "wp:Intelligence/p5/s3",
+       "wp:Intelligence/p5/s5"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "size",
+   "title": "Size and look",
+   "tiles": [
+    {
+     "figs": [
+      {
+       "kicker": "How long",
+       "stat": {
+        "id": "len",
+        "fig": "54–71",
+        "unit": "cm",
+        "as": "between 54 and 71 cm",
+        "on": [
+         "wp:Description/p1/s1"
+        ],
+        "others": [
+         {
+          "id": "len-book",
+          "number": "number1"
+         }
+        ]
+       }
+      },
+      {
+       "kicker": "Wings spread",
+       "stat": {
+        "id": "span",
+        "fig": "116–153",
+        "unit": "cm",
+        "as": "116 to 153 cm",
+        "on": [
+         "wp:Description/p1/s1"
+        ]
+       }
+      },
+      {
+       "kicker": "Weights on record",
+       "stat": {
+        "id": "weight",
+        "fig": "0.69–2.25",
+        "unit": "kg",
+        "as": "0.69 to 2.250 kg",
+        "on": [
+         "wp:Description/p1/s2"
+        ]
+       }
+      }
+     ]
+    },
+    {
+     "ruler": {
+      "rows": [
+       {
+        "of": "len",
+        "label": "Its length"
+       },
+       {
+        "of": "span",
+        "label": "Its wings, spread",
+        "kind": "span"
+       },
+       {
+        "label": "Its bill (the culmen)",
+        "stat": {
+         "id": "bill",
+         "fig": "5.7–8.5",
+         "unit": "cm",
+         "as": "5.7 to 8.5 cm",
+         "on": [
+          "wp:Description/p1/s5"
+         ]
+        }
+       }
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "look1",
+      "say": "Its plumage is mostly a shimmering, iridescent black; an 1899 book sees a purplish-blue gloss on the upper parts and on the feathers of the throat. Next to the crows related to it the raven is bigger, with a larger, heavier beak, shaggy throat feathers and a wedge-shaped tail.",
+      "on": [
+       "wp:Description/p1/s6",
+       "size1",
+       "wp:Description/p2/s1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "habitat",
+   "tiles": [
+    {
+     "line": {
+      "id": "hab1",
+      "say": "In Europe an 1899 book finds the raven most of all in wooded and mountainous districts and along the sea-coast.",
+      "on": [
+       "habitat1"
+      ]
+     }
+    },
+    {
+     "ruler": {
+      "rows": [
+       {
+        "label": "Recorded in Tibet",
+        "stat": {
+         "id": "alt-tibet",
+         "fig": "5,000",
+         "unit": "m",
+         "as": "up to 5,000 m",
+         "on": [
+          "wp:Distribution_and_habitat/p1/s4"
+         ],
+         "q": "up to"
+        }
+       },
+       {
+        "label": "On Mount Everest",
+        "other": true,
+        "stat": {
+         "id": "alt-everest",
+         "fig": "6,350",
+         "unit": "m",
+         "as": "as high as 6,350 m",
+         "on": [
+          "wp:Distribution_and_habitat/p1/s4"
+         ],
+         "q": "up to"
+        }
+       }
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "food",
+   "tiles": [
+    {
+     "tiles": [
+      {
+       "icon": "delapouite/grain",
+       "word": {
+        "id": "eat1",
+        "wpw": "wp:Feeding/p2/s4",
+        "from": "grains"
+       }
+      },
+      {
+       "icon": "lorc/blackcurrant",
+       "word": {
+        "id": "eat2",
+        "wpw": "wp:Feeding/p2/s4",
+        "from": "berries"
+       }
+      },
+      {
+       "icon": "delapouite/rat",
+       "word": {
+        "id": "eat3",
+        "wpw": "wp:Feeding/p2/s5",
+        "from": "small mammals"
+       }
+      }
+     ],
+     "tiles_note": "A rat stands for “small mammals”."
+    },
+    {
+     "line": {
+      "id": "food1",
+      "say": "The raven is omnivorous, an 1899 book says: it eats plants and animals alike. What it eats may vary widely with the place, the season and plain luck.",
+      "on": [
+       "food1",
+       "wp:Feeding/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "food2",
+      "say": "In some places ravens are mainly scavengers: they eat carrion (dead animals) and the maggots and carrion beetles on it. They also hunt small animals, and regularly rob birds’ nests of eggs and nestlings.",
+      "on": [
+       "wp:Feeding/p2/s1",
+       "wp:Feeding/p2/s5",
+       "wp:Feeding/p2/s10"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "nesting",
+   "tiles": [
+    {
+     "figs": [
+      {
+       "kicker": "Eggs in a clutch",
+       "stat": {
+        "id": "clutch",
+        "wpw": "wp:Breeding/p3/s1",
+        "from": "usually lay four to six (rarely two to seven)"
+       },
+       "also": {
+        "label": "An 1899 book says:",
+        "stat": {
+         "id": "clutch-book",
+         "word": "nest3",
+         "from": "3–5, rarely 6 or 7",
+         "to": "3–5, rarely 6 or 7"
+        }
+       }
+      },
+      {
+       "kicker": "Days the eggs are sat on",
+       "stat": {
+        "id": "incub",
+        "fig": "18–21",
+        "unit": "days",
+        "as": "about 18 to 21 days",
+        "on": [
+         "wp:Breeding/p3/s2"
+        ],
+        "q": "about"
+       }
+      },
+      {
+       "kicker": "Age at fledging",
+       "stat": {
+        "id": "fledge",
+        "fig": "35–49",
+        "unit": "days",
+        "as": "35 to 49 days",
+        "on": [
+         "wp:Breeding/p3/s4"
+        ]
+       }
+      }
+     ]
+    },
+    {
+     "line": {
+      "id": "eggs1",
+      "say": "An 1899 book describes the eggs as bluish-green, flecked with olive-brown. Only the female sits on them.",
+      "on": [
+       "nest3",
+       "wp:Breeding/p3/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nest1",
+      "say": "The nest is a bowl, and a deep one, of large sticks and twigs with a softer lining such as deer fur. It usually sits in a big tree or on a ledge of a cliff.",
+      "on": [
+       "wp:Breeding/p2/s3",
+       "wp:Breeding/p2/s4"
+      ]
+     }
+    },
+    {
+     "card": {
+      "id": "card-nest",
+      "card": "nest"
+     },
+     "label": "On the game card, the nest is:"
+    }
+   ]
+  },
+  {
+   "part": "behaviour",
+   "title": "Behaviour and voice",
+   "tiles": [
+    {
+     "line": {
+      "id": "beh1",
+      "say": "Ravens mostly go about in mated pairs, and a pair tends to go on nesting together as long as both live. The young may gather in flocks.",
+      "on": [
+       "wp:Behaviour/p1/s1",
+       "wp:Breeding/p1/s3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "voice1",
+      "say": "Its usual call is a deep croak. An 1899 book writes its harsh, defiant bark as “whow, whow”, a sound never forgotten once heard.",
+      "on": [
+       "wp:Description/p2/s5",
+       "nest4"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "beh4",
+      "say": "Ravens often follow wolves in winter to scavenge from their kills. They have also been seen leading hunting packs to possible prey that the ravens alone could see, from the air.",
+      "on": [
+       "wp:Feeding/p2/s9"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "range",
+   "map": {
+    "fills": [
+     {
+      "area": "con-europe",
+      "kind": "lives",
+      "word": {
+       "id": "map1",
+       "word": "habitat1",
+       "from": "it is distributed all over Europe",
+       "to": "it is distributed all over Europe"
+      }
+     },
+     {
+      "area": [
+       "CAN",
+       "su-USB"
+      ],
+      "kind": "lives",
+      "word": {
+       "id": "map2",
+       "word": "range5",
+       "from": "In America the Raven is found across the continent",
+       "to": "In America the Raven is found across the continent"
+      },
+      "why": {
+       "id": "map2w",
+       "say": "the book’s “In America … across the continent”; and a ruling of the map’s owner (7 Dec 2026): for a book’s words that name North America as a whole, Canada and the main part of the United States are filled, each whole",
+       "on": [
+        "range5"
+       ]
+      }
+     }
+    ],
+    "not_drawn": [
+     {
+      "word": {
+       "id": "nd1",
+       "word": "range7",
+       "from": "It very rarely visits Heligoland",
+       "to": "It very rarely visits Heligoland"
+      },
+      "why": "the book says it very rarely visits there, and no area of the map’s set has that name"
+     },
+     {
+      "word": {
+       "id": "nd2",
+       "word": "range3",
+       "from": "the northern half of Asia down to the Himalayas",
+       "to": "the northern half of Asia down to the Himalayas"
+      },
+      "why": "half of a continent, told by a direction, with a limit (“down to”); no area of the map’s set has that name"
+     },
+     {
+      "word": {
+       "id": "nd3",
+       "word": "range3",
+       "from": "between Palestine and the Cape Verde Islands",
+       "to": "between Palestine and the Cape Verde Islands"
+      },
+      "why": "the book gives these lands to two other ravens, which take this bird’s place there"
+     },
+     {
+      "word": {
+       "id": "nd4",
+       "word": "range5",
+       "from": "from the Pacific to Greenland",
+       "to": "southward to Guatemala"
+      },
+      "why": "limits of the range (“from … to”, “southward to”), which the rule for a book does not fill"
+     }
+    ]
+   },
+   "which": {
+    "id": "which",
+    "say": "Europe is filled whole for the book’s “all over Europe”; for its words on America, Canada and the main part of the United States are filled, each whole.",
+    "on": [
+     "habitat1",
+     "range5",
+     "range3",
+     "range7"
+    ]
+   },
+   "map_wikipedia": [
+    {
+     "area": "US-AK",
+     "kind": "lives",
+     "rule": "named",
+     "word": {
+      "id": "mapw1",
+      "wpw": "wp:Distribution_and_habitat/p1/s8",
+      "from": "Alaska"
+     }
+    },
+    {
+     "area": "CN-XZ",
+     "kind": "lives",
+     "rule": "named",
+     "word": {
+      "id": "mapw3",
+      "wpw": "wp:Distribution_and_habitat/p1/s4",
+      "from": "Tibet"
+     }
+    },
+    {
+     "area": "PAK",
+     "kind": "lives",
+     "rule": "part",
+     "word": {
+      "id": "mapw4",
+      "wpw": "wp:Distribution_and_habitat/p1/s5",
+      "from": "Pakistan"
+     }
+    }
+   ],
+   "map_note": {
+    "text": "The fills are from a book of 1899; Alaska, Tibet and Pakistan are added for sentences of Wikipedia’s. Of Spitsbergen the book has one sighting only, by hearsay; the map does not mark it apart from Europe. Not drawn: the book’s “northern half of Asia down to the Himalayas”, its limits in America (“from the Pacific to Greenland, and southward to Guatemala”), and the North Africa of the first line below. Pakistan is filled whole for a sentence that names Sindh; the north-west of India, named beside it, is left plain.",
+    "of": [
+     "map1",
+     "map2",
+     "mapw1",
+     "mapw3",
+     "mapw4",
+     "nd2",
+     "nd4",
+     "rng1"
+    ]
+   },
+   "tiles": [
+    {
+     "line": {
+      "id": "rng1",
+      "say": "No other bird of the crow family is spread so widely: it lives right round the Northern Hemisphere, from the Arctic to North Africa’s deserts.",
+      "on": [
+       "wp:lead/p1/s2",
+       "wp:Distribution_and_habitat/p1/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "rng2",
+      "say": "Ravens generally stay in their range the whole year, in Alaska and Arctic Canada too. Young birds may move about locally.",
+      "on": [
+       "wp:Distribution_and_habitat/p1/s6",
+       "wp:Distribution_and_habitat/p1/s8",
+       "wp:Distribution_and_habitat/p1/s9"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "conservation",
+   "title": "Conservation and life span",
+   "tiles": [
+    {
+     "status": {
+      "id": "status",
+      "wd": "P141"
+     }
+    },
+    {
+     "line": {
+      "id": "con1",
+      "say": "An 1899 book calls it a diminishing species in the British Islands, hated by sheep-farmers and easily trapped. Today its range in the United Kingdom is growing, now that the law protects it better.",
+      "on": [
+       "range6",
+       "wp:Distribution_and_habitat/p2/s1"
+      ]
+     }
+    },
+    {
+     "ruler": {
+      "rows": [
+       {
+        "label": "Life in the wild",
+        "stat": {
+         "id": "life",
+         "fig": "10–15",
+         "unit": "years",
+         "as": "typically 10 to 15 years",
+         "on": [
+          "wp:Breeding/p5/s2"
+         ],
+         "q": "usually"
+        }
+       },
+       {
+        "label": "A wild raven can live",
+        "other": true,
+        "stat": {
+         "id": "oldest",
+         "fig": "23",
+         "unit": "years",
+         "as": "more than 23 years",
+         "on": [
+          "wp:lead/p1/s5"
+         ],
+         "q": "over"
+        }
+       },
+       {
+        "label": "Some ravens at London’s Tower",
+        "stat": {
+         "id": "tower",
+         "fig": "40",
+         "unit": "years",
+         "as": "more than 40 years",
+         "on": [
+          "wp:Breeding/p5/s1"
+         ],
+         "q": "over"
+        }
+       }
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "fun",
+   "facts": [
+    {
+     "head": {
+      "id": "ff1",
+      "say": "When a possible predator comes near their nest, ravens have been seen to drop stones on it.",
+      "on": [
+       "wp:Breeding/p4/s5"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff2",
+      "say": "Young ravens rank with the most playful of birds: they have been seen sliding down banks of snow, apparently just for fun.",
+      "on": [
+       "wp:Play/p1/s2",
+       "wp:Play/p1/s3"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff3",
+      "say": "The Faroe Islands once had “pied ravens”, a colour form of this bird beside the ordinary black one. An 1899 book calls pied birds rather frequent there; today the form is extinct.",
+      "on": [
+       "range7",
+       "wp:Description/p3/s1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "names",
+   "title": "Names and stories",
+   "tiles": [
+    {
+     "line": {
+      "id": "nam2",
+      "say": "A group of ravens may be called an “unkindness” or a “conspiracy”.",
+      "on": [
+       "wp:Etymology/p2/s3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam3",
+      "say": "In Norse myth two ravens, Huginn (“thought”) and Muninn (“memory” or “mind”), fly all over the human world and carry news to the god Odin. An 1899 book calls the raven “the bird formerly sacred to Odin”.",
+      "on": [
+       "wp:Mythology/p2/s1",
+       "habitat1"
+      ]
+     }
+    }
+   ]
+  }
+ ],
+ "candidates": [
+  {
+   "say": "At four months old a raven does about as well as a grown chimpanzee or orangutan in tests of reasoning about causes, of learning from others and more: so the first large study of ravens’ thinking suggests.",
+   "on": [
+    "wp:Intelligence/p7/s1"
+   ],
+   "why": "read true by a second reader, then cut for length: a hedged finding in abstract words, where the string and the hiding places are things a child can picture"
+  },
+  {
+   "say": "Carl Linnaeus described the bird in 1758 as Corvus corax, and it bears that name still. An 1899 book heads its account “The Raven”.",
+   "on": [
+    "wp:Taxonomy/p1/s1",
+    "H:s"
+   ],
+   "why": "read true by a second reader, then cut for length: Names and stories keeps the group names and Odin’s ravens"
+  },
+  {
+   "say": "Its brain is one of the largest that any kind of bird has.",
+   "on": [
+    "wp:Intelligence/p1/s1"
+   ],
+   "why": "the page ran long; the experiments say more to a child than the size of a brain"
+  },
+  {
+   "say": "Theft from hiding places is so regular that a raven will fly an extra distance to find a better place for its food; it hides spare food, fatty food above all.",
+   "on": [
+    "wp:Intelligence/p5/s4",
+    "wp:Feeding/p2/s7"
+   ],
+   "why": "the page ran long; the lead keeps the watching and the pretending"
+  },
+  {
+   "say": "Ravens can tell an unfair trade from a fair one and remember for a long time who dealt unfairly with them.",
+   "on": [
+    "wp:Intelligence/p4/s1"
+   ],
+   "why": "one experiment more; the lead keeps the two a child can picture"
+  },
+  {
+   "say": "Ravens have been seen calling wolves to a dead animal; the wolves open it, and the scraps are easier for the birds to reach. A large carcass they cannot tear into as well as vultures can.",
+   "on": [
+    "wp:Intelligence/p5/s1",
+    "wp:Intelligence/p5/s2",
+    "wp:Feeding/p2/s2"
+   ],
+   "why": "the page ran long; the line on wolves keeps to the ravens that follow packs and lead them"
+  },
+  {
+   "say": "They steal shiny things, golf balls, pebbles and bits of metal among them, and hide them.",
+   "on": [
+    "wp:Intelligence/p6/s1"
+   ],
+   "why": "the page ran long; the article gives two rival reasons and settles on neither"
+  },
+  {
+   "say": "A raven that has lost its mate copies the lost partner’s calls, to bring it back.",
+   "on": [
+    "wp:Description/p5/s4"
+   ],
+   "why": "three fun facts are the most; the pied ravens of the Faroes join the book and the article"
+  },
+  {
+   "say": "It can copy sounds it hears around it, human speech among them; an 1899 book says its powers of imitation and of speech in captivity are well known, and that it has softer, more musical notes besides its bark.",
+   "on": [
+    "wp:Description/p5/s1",
+    "voice1"
+   ],
+   "why": "Behaviour and voice has four tiles already"
+  },
+  {
+   "say": "Fifteen to thirty kinds of call have been recorded, most of them used between ravens.",
+   "on": [
+    "wp:Description/p4/s3"
+   ],
+   "why": "the article counts categories, which is no unit a figure can carry; the voice line keeps the croak and the book’s bark"
+  },
+  {
+   "say": "Ravens of colder regions, the Himalayas and Greenland for example, are generally larger than those of warmer ones; birds weighed in California averaged 0.784 kg, in Alaska 1.135 kg, in Nova Scotia 1.230 kg.",
+   "on": [
+    "wp:Description/p1/s3",
+    "wp:Description/p1/s4"
+   ],
+   "why": "Size and look has four tiles; three weights under 2 kg make bars too short to read on the ruler’s scale"
+  },
+  {
+   "say": "Its tail measures from 20 cm up to 26.3 cm, and its lower leg from 6 cm up to 7.2 cm.",
+   "on": [
+    "wp:Description/p1/s6",
+    "wp:Description/p1/s8"
+   ],
+   "why": "the ruler keeps length, wings and bill; more rows would crowd it"
+  },
+  {
+   "say": "An 1899 book gives the wing as 17 inches, and says the female is slightly smaller than the male and less glossy, like the young.",
+   "on": [
+    "number2",
+    "size3"
+   ],
+   "why": "the page ran long; the book’s length stands behind the “i” of the length"
+  },
+  {
+   "say": "Most ravens prefer wooded country with wide open land near it, or the coast, for nesting and feeding; on coasts they prefer sea cliffs as nest sites. An 1899 book: in Scotland it is by no means uncommon where there are cliffs fit to protect it.",
+   "on": [
+    "wp:Distribution_and_habitat/p3/s1",
+    "wp:Distribution_and_habitat/p3/s3",
+    "range1"
+   ],
+   "why": "the 1899 book says nearly the same of Europe in fewer words, and its words stand first"
+  },
+  {
+   "say": "Ravens feeding on the tundra of northern Alaska got about half of their energy from scavenging and half from hunting, mostly rodents.",
+   "on": [
+    "wp:Feeding/p1/s2"
+   ],
+   "why": "one study in one place; the page ran long"
+  },
+  {
+   "say": "Both parents feed the young, which stay with them for six months more after they fledge.",
+   "on": [
+    "wp:Breeding/p3/s4",
+    "wp:Breeding/p3/s5"
+   ],
+   "why": "the page ran long; Nesting keeps the eggs, the nest and three figures"
+  },
+  {
+   "say": "An 1899 book: on a crag the nest is generally bulky, in a tree smaller and more compact; it is often built or mended early in February. The article: over most of the range the first eggs come late in January or in February; in colder climates sometimes not before April.",
+   "on": [
+    "nest2",
+    "wp:Breeding/p4/s1"
+   ],
+   "why": "the page ran long; the nest has one line, from the article, which tells what it is made of"
+  },
+  {
+   "say": "An 1899 book: the eggs measure on average 1·9 by 1·32 in., and a few are reddish-white with rufous-brown blotches.",
+   "on": [
+    "nest3"
+   ],
+   "why": "a measure in inches that the book gives as no figure of its own; the line on the eggs is long enough"
+  },
+  {
+   "say": "An 1899 book: where it is persecuted it is shy, elsewhere very tame; in Majorca the author saw pairs following the peasants at the plough, like rooks.",
+   "on": [
+    "food1"
+   ],
+   "why": "the page ran long; a traveller’s note of one island"
+  },
+  {
+   "say": "An 1899 book: in the south of England its numbers depended somewhat on the prices paid for young birds, and it had grown rare in the eastern counties and the interior; in Ireland it was still resident in the wilder parts, in the Faroes stationary.",
+   "on": [
+    "nest1",
+    "habits1",
+    "range2",
+    "range7"
+   ],
+   "why": "Conservation keeps one line of the book’s on Britain in 1899 and one of the article’s on Britain today"
+  },
+  {
+   "say": "In the west of the Mojave Desert the raven population is estimated to have grown 16-fold in 25 years, and the ravens prey on young desert tortoises.",
+   "on": [
+    "wp:Conservation_and_management/p2/s1",
+    "wp:Conservation_and_management/p2/s5"
+   ],
+   "why": "the page ran long; it needs the tortoise’s own story to be understood"
+  },
+  {
+   "say": "A legend says England will not fall to an invader while ravens live in London’s Tower; the Tower’s own historian believes the Victorians made it up.",
+   "on": [
+    "wp:Mythology/p4/s1"
+   ],
+   "why": "about people more than about the bird; the Tower’s ravens stand on the ruler of life spans"
+  },
+  {
+   "say": "Ravens are known for showy aerobatics, loops for example. An 1899 book finds a bold sweep in the raven’s flight that no other bird of the crow kind can rival, and has it turn frequent somersaults in the air.",
+   "on": [
+    "wp:Play/p2/s1",
+    "habits2",
+    "voice1"
+   ],
+   "why": "the page ran long; Behaviour and voice keeps the pair, the voice and the wolves"
+  },
+  {
+   "say": "Ravens are among the few wild animals that make toys: they have been seen breaking twigs off to play with in company.",
+   "on": [
+    "wp:Play/p3/s1",
+    "wp:Play/p3/s2"
+   ],
+   "why": "a reader could not tell from the two sentences whether young ravens or all ravens are meant; dropped rather than argued"
+  },
+  {
+   "say": "An 1899 book calls the raven very bold in defence of its nest, attacking even an eagle.",
+   "on": [
+    "nest4"
+   ],
+   "why": "the page ran long; the fun fact keeps the stones, which say the same more strangely"
+  },
+  {
+   "say": "In many areas of the United Kingdom gamekeepers still persecute the raven against the law.",
+   "on": [
+    "wp:Distribution_and_habitat/p2/s1"
+   ],
+   "why": "the page ran long; the line keeps the 1899 book’s decline and the growth of today"
+  },
+  {
+   "say": "It is also found on islands of the Pacific, and the nest’s sticks are bound inside with a layer of bark, mud and roots; the eggs’ flecks, an 1899 book says, are at times so thick that an egg looks almost ash-brown.",
+   "on": [
+    "wp:Distribution_and_habitat/p1/s2",
+    "wp:Breeding/p2/s3",
+    "nest3"
+   ],
+   "why": "details cut from three lines to keep the page to its length"
+  },
+  {
+   "say": "Corvus is Latin for a raven; corax is the Latin form of a Greek word for a raven or a crow. An old Scottish word for the bird is corby or corbie.",
+   "on": [
+    "wp:Etymology/p1/s1",
+    "wp:Etymology/p1/s2",
+    "wp:Etymology/p2/s2"
+   ],
+   "why": "the page ran long; Names and stories keeps the group names and Odin’s ravens"
+  }
+ ],
+ "not_found": [],
+ "doubts": [
+  "The length: the article’s Description gives 54 to 71 cm, its opening an average of 63 cm; the 1899 book’s about 25 inches is 63.5 cm. They agree; the span stands on the face, the book’s figure behind the “i”.",
+  "The weight: the article’s Description has recorded weights of 0.69 kg at the least and 2.250 kg at the most; its opening says an average of 1.47 kg and up to 2 kg in the heaviest birds. The article does not settle the two upper figures; the page shows the Description’s span under the name “Weights on record”. Wikidata’s masses (689 to 1,625 g from one source, 800 g to 1.5 kg from another) are not shown.",
+  "The wingspan: the article’s 116 to 153 cm stands alone. Wikidata has 120 to 150 cm from a website and 1.21 m from a paper; the card prints 135. None of these is shown.",
+  "The clutch: the article has usually four to six eggs, with two and seven as the rare ends; the 1899 book 3–5, rarely 6 or 7. Both are shown, the article’s in its own words because the figure gate cannot hold the rarer numbers.",
+  "The life span: the opening says a wild raven may pass 23 years; the Breeding section gives 23 years and 3 months for the oldest ringed wild bird, 10 to 15 years as typical, and more than 40 years for the ravens of London’s Tower. The ruler shows the opening’s “more than 23”, since a figure cannot carry the months.",
+  "Britain then and now: the 1899 book calls the raven a diminishing species in the British Islands; the article has its range in the United Kingdom growing today. Both stand in one line of Conservation, each named for its time; the article’s further words on gamekeepers are among the candidates.",
+  "The pied ravens: the 1899 book calls pied birds rather frequent in the Faroes; the article says that colour form is now extinct. The fun fact tells both, and says of the form only that it stood beside the ordinary black one; neither source describes the pattern.",
+  "The book’s bark “whow, whow” stands in the sentence on the defence of the nest; the page does not say when the bird gives it.",
+  "“Acuminate” (the book’s word for the throat feathers) is not on the page: the line on the gloss names those feathers without it. “Culmen” is kept in the name of the ruler’s row, since the page has no source that explains it. “Omnivorous” (the book) is explained as eating plants and animals alike.",
+  "The other ravens in the book’s passage on Asia: it gives the lands between Palestine and the Cape Verde Islands to a smaller raven it calls Brown-necked (C. umbrinus) and to C. affinis. The packet does not say which birds of today these are, so no line names them; their lands are listed as not drawn, as theirs.",
+  "The map, Europe: the book’s “it is distributed all over Europe” fills the map’s continent of Europe (the table of the rulings of 7 Dec 2026: “Throughout Europe …” is drawn as Europe). The set’s Europe holds Svalbard (with Norway); the book has only “it is said to have been observed once in Spitsbergen”. The line under the map names that one sighting and says the map does not mark Spitsbergen apart; a first wording, that Europe’s fill takes in Svalbard, was doubted by a reader who was not shown what the fill holds. “In Iceland and Scandinavia … abundant” has no fill of its own: both lie inside the filled Europe with the same word, so the table’s row for “Scandinavia” (Norway’s main part and Sweden) decides nothing here.",
+  "The map, America: the book’s “In America the Raven is found across the continent from the Pacific to Greenland, and southward to Guatemala” names no area of the set. It is drawn as the table of the rulings of 7 Dec 2026 draws a book’s region of North America named as a whole (“Eastern N. Am.”, “Temperate N. Am.”: Canada and the United States): Canada and the main part of the United States, with the ruling as the fill’s ground. Whether words for the whole continent are of that kind is this writer’s reading and a case for a decision; by the rule of names alone nothing would be filled for them, or the whole continent down to Panama. The limits (“from the Pacific to Greenland”, “southward to Guatemala”) are not drawn; “local and not common to the east of the Mississippi Valley” lies inside the filled lands (rare is not a straggler) and is not listed.",
+  "The map, Asia: the book’s “the northern half of Asia down to the Himalayas” is not drawn (the table’s row “Asia down to the Himalayas”: not drawn, with the line under the map). Tibet and Pakistan are filled for sentences of the article.",
+  "The map, the British Islands and the far north: the book’s British places (the British Islands, Scotland, Wales, the counties from Kent to Cornwall, Essex) lie inside the filled Europe as “Lives” and have no fills of their own; counties are no areas of the set and are not listed as not drawn. The book calls the bird “still resident” in Ireland and “stationary in the Færoes”: a first draft marked both “All year”; they were taken back to the “Lives” of Europe to keep the legend to one word and the page to its length, so the map says less there than the book. Majorca, where the author watched ravens, lies inside the filled Europe (the Balearic Islands).",
+  "The map, Greenland: it was filled as “Lives” for the article’s sentence that names it as a cold region whose ravens are larger (clause “named”). The second reader of round 601 doubted it: the sentence is about size and names the land only in passing. The fill was taken out and not tried again with another sentence; the book’s “to Greenland” is a limit of the range and is listed as not drawn. So Greenland is plain, though the book and the article both have the bird there.",
+  "The map, Wikipedia’s places, each “Lives”: Alaska (named beside Arctic Canada as a land where the bird is found the year round), Tibet (the set’s area Xizang) and Pakistan (clause “part”: the sentence names Sindh). Canada is filled whole for the book already; the sentence’s Arctic Canada is a part the set lacks. India is left plain: the sentence names only regions of its north-west next to Sindh, small beside the land; the line under the map says so. North Africa and the islands of the Pacific are regions without an area of that name; the Canary Islands are named for an isolated population and are not filled.",
+  "The status: Wikidata’s Least Concern is of the Red List’s edition 2021.3. No sentence of the article’s running text states the raven’s own status; the three sentences that carry a status word speak of a condor, a tortoise and a duck.",
+  "Not used from Wikidata: the range map image (no source of its own, and a page reads nothing from a map of someone else’s); seven statements “endemic to” single reserves in India, which cannot be true of a bird of the whole Northern Hemisphere; “diel cycle: diurnality”, whose source is given only as an item number; lengths of 60 to 69 cm, which lie inside the article’s span.",
+  "Length: 50 statements and about 1,030 words on the face, a little above the guide’s 900 to 1,000 for a page with a map. The map takes about 255 of them: its legend carries the ruling’s ground for the fill of America (some 40 words) and the line under it must name what the rulings leave undrawn (Asia, the limits in America, Spitsbergen, the north-west of India). The first build had 60 statements and 1,545 words; what was cut is among the candidates.",
+  "The food pictures: the three pairs (grain under “grains”, blackcurrant under “berries”, rat under “small mammals”) were read by a reader of pictures before this page; none is new. Carrion, the food the article dwells on most, has no picture in the build and is said in a line."
+ ],
+ "status_read": [
+  {
+   "on": "wp:Feeding/p2/s11",
+   "why": "the status word there belongs to the California condor, whose eggs ravens take; nothing is said of the raven’s own status"
+  },
+  {
+   "on": "wp:Conservation_and_management/p2/s4",
+   "why": "the threatened animal named there is the desert tortoise, not the raven"
+  },
+  {
+   "on": "wp:Conservation_and_management/p2/s8",
+   "why": "“vulnerable” is said there of Steller’s eider, a duck; of the raven the sentence says only that some were culled in Alaska"
+  }
+ ]
+}

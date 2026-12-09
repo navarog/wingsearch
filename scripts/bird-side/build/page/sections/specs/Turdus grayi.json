@@ -1,0 +1,544 @@
+{
+ "bird": "Turdus grayi",
+ "slug": "clay-colored-thrush",
+ "name": "Clay-Colored Thrush",
+ "sources": {
+  "wikipedia": "Clay-colored_thrush",
+  "wikidata": "Q551736"
+ },
+ "why": [
+  "What the article tells most of is one thing: a plain brown thrush that a whole country picked as its bird, for a song that comes with the rains. So the lead is Costa Rica’s choice, with the year, the song and the reason people knew the bird so well.",
+  "The bird has no book and no picture: the page rests on a short article, the item’s status and the card’s nest. The article gives four figures: length, weight and eggs stand as figures, and the share of the birds that throw out a cowbird’s egg is drawn as a bar against the whole; habitat is one sentence and stands with the range; the map is filled only for a sentence that names a land outright as a place of the bird."
+ ],
+ "parts": [
+  {
+   "part": "lead",
+   "title": "Costa Rica’s national bird",
+   "tiles": [
+    {
+     "line": {
+      "id": "lead1",
+      "say": "Costa Rica has made this brownish thrush its national bird.",
+      "on": [
+       "wp:Call/p2/s2",
+       "wp:Culture/p1/s1",
+       "wp:lead/p1/s1",
+       "wp:Description/p1/s3"
+      ]
+     },
+     "big": true
+    },
+    {
+     "line": {
+      "id": "lead2",
+      "say": "In 1977 the people of Costa Rica picked it as a symbol of their nation, for its strong and tuneful song.",
+      "on": [
+       "wp:Culture/p1/s1"
+      ]
+     },
+     "more": {
+      "id": "lead2b",
+      "say": "The song always comes as the rainy season starts. Local people say that it calls the rains.",
+      "on": [
+       "wp:Culture/p1/s1",
+       "wp:Call/p2/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "lead3",
+      "say": "It was chosen over many birds of the country that are far more colourful.",
+      "on": [
+       "wp:Culture/p1/s1"
+      ]
+     },
+     "more": {
+      "id": "lead3b",
+      "say": "It tends to live close to houses and settlements, unlike many forest songbirds of Costa Rica. That is why most people there have known it from early in the country’s history.",
+      "on": [
+       "wp:Culture/p1/s2"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "size",
+   "title": "Size and look",
+   "tiles": [
+    {
+     "figs": [
+      {
+       "kicker": "How long",
+       "stat": {
+        "id": "len",
+        "fig": "23–27",
+        "unit": "cm",
+        "as": "23–27 cm",
+        "on": [
+         "wp:Description/p1/s2"
+        ]
+       }
+      },
+      {
+       "kicker": "How heavy, on average",
+       "stat": {
+        "id": "weight",
+        "fig": "74–76",
+        "unit": "g",
+        "as": "74–76 g",
+        "on": [
+         "wp:Description/p1/s2"
+        ]
+       }
+      }
+     ]
+    },
+    {
+     "line": {
+      "id": "look3",
+      "say": "In looks and habits it is like other thrushes of its genus, the American robin among them.",
+      "on": [
+       "wp:Description/p1/s1"
+      ]
+     },
+     "more": {
+      "id": "sz1",
+      "say": "It is about as long as that robin, or a little shorter.",
+      "on": [
+       "wp:Description/p1/s1",
+       "wp:Description/p1/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "look1",
+      "say": "It is a brownish bird. Its underside is somewhat paler than its back, and its flanks are palest.",
+      "on": [
+       "wp:Description/p1/s3"
+      ]
+     },
+     "more": {
+      "id": "look1b",
+      "say": "Where the land is humid, the birds are darker than in dry regions.",
+      "on": [
+       "wp:Description/p1/s4"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "look2",
+      "say": "Three marks help to tell it: a greenish-yellow bill that is dark at the base, reddish eyes, and legs that are pinkish or flesh-coloured.",
+      "on": [
+       "wp:Description/p1/s7"
+      ]
+     },
+     "more": {
+      "id": "look2b",
+      "say": "Its throat has faint streaks. Young birds are faintly mottled on the back and underneath.",
+      "on": [
+       "wp:Description/p1/s5",
+       "wp:Description/p1/s6"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "food",
+   "tiles": [
+    {
+     "tiles": [
+      {
+       "icon": "delapouite/cherry",
+       "word": {
+        "id": "eat1",
+        "wpw": "wp:Diet/p1/s1",
+        "from": "fruit"
+       }
+      },
+      {
+       "icon": "delapouite/flying-beetle",
+       "word": {
+        "id": "eat2",
+        "wpw": "wp:Diet/p1/s1",
+        "from": "invertebrates"
+       }
+      }
+     ],
+     "tiles_note": "A cherry stands for fruit of any kind, a beetle for invertebrates."
+    },
+    {
+     "line": {
+      "id": "food1",
+      "say": "It usually looks for its food on the ground or close to it, alone or two together.",
+      "on": [
+       "wp:Diet/p1/s1"
+      ]
+     },
+     "more": {
+      "id": "food1b",
+      "say": "Flocks, though, may feed high up in trees that bear fruit.",
+      "on": [
+       "wp:Diet/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "food2",
+      "say": "It will follow behind army ants and eat the small prey that the marching ants stir up.",
+      "on": [
+       "wp:Diet/p1/s2"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "nesting",
+   "tiles": [
+    {
+     "figs": [
+      {
+       "kicker": "Eggs in a clutch",
+       "stat": {
+        "id": "clutch",
+        "fig": "2–4",
+        "unit": "eggs",
+        "as": "2 to 4 pale blue eggs",
+        "on": [
+         "wp:Breeding/p1/s2"
+        ]
+       }
+      }
+     ]
+    },
+    {
+     "line": {
+      "id": "nest1",
+      "say": "The nest is a heavy cup built of mud, leaves, feathers, moss and grass.",
+      "on": [
+       "wp:Breeding/p1/s1"
+      ]
+     },
+     "more": {
+      "id": "nest1b",
+      "say": "It rests on something firm, up off the ground. That may be a thing people have built, such as a windowsill.",
+      "on": [
+       "wp:Breeding/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "eggs1",
+      "say": "The eggs are pale blue, marked with red-brown and grey. They are laid from March to July.",
+      "on": [
+       "wp:Breeding/p1/s2"
+      ]
+     },
+     "more": {
+      "id": "eggs1b",
+      "say": "The bird may raise two broods.",
+      "on": [
+       "wp:Breeding/p1/s2"
+      ]
+     }
+    },
+    {
+     "ruler": {
+      "rows": [
+       {
+        "label": "Thrushes that throw a bronzed cowbird’s egg out of the nest",
+        "stat": {
+         "id": "eject",
+         "fig": "25",
+         "unit": "%",
+         "as": "about 25%",
+         "on": [
+          "wp:Breeding/p1/s4"
+         ],
+         "q": "about"
+        }
+       }
+      ],
+      "note": "Very few kinds of bird are split like this, with some throwing such eggs out and others not."
+     }
+    },
+    {
+     "card": {
+      "id": "card-nest",
+      "card": "nest"
+     },
+     "label": "On the game card, the nest is:"
+    }
+   ]
+  },
+  {
+   "part": "behaviour",
+   "tiles": [
+    {
+     "line": {
+      "id": "beh1",
+      "say": "Its song is rather low and keeps a slow, even pace. It strings together many musical, slurred phrases and often repeats them in no regular order.",
+      "on": [
+       "wp:Call/p1/s1"
+      ]
+     },
+     "more": {
+      "id": "beh1b",
+      "say": "The naturalist Alexander Skutch described it as a long carolling of phrases that vary, mostly rich and tuneful, with short trills, warbles and whistles and, at times, notes that are dry and piercing.",
+      "on": [
+       "wp:Call/p2/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "beh2",
+      "say": "In flight it calls “tock”, like an American robin but more harshly.",
+      "on": [
+       "wp:Call/p1/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "beh3",
+      "say": "It guards its nest fiercely. Apart from that it is not especially territorial.",
+      "on": [
+       "wp:Breeding/p1/s3"
+      ]
+     },
+     "more": {
+      "id": "beh3b",
+      "say": "Its fierce defence against birds that lay eggs in other birds’ nests may be why the species never evolved to recognise their eggs completely.",
+      "on": [
+       "wp:Breeding/p1/s4"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "range",
+   "title": "Where it lives",
+   "map_wikipedia": [
+    {
+     "area": "CRI",
+     "kind": "lives",
+     "rule": "named",
+     "word": {
+      "id": "mapw1",
+      "wpw": "wp:Culture/p1/s2",
+      "from": "Costa Rica"
+     }
+    }
+   ],
+   "which": {
+    "id": "which",
+    "say": "Costa Rica is filled whole: a sentence has the bird living close to people’s homes there, and names no part of the land.",
+    "on": [
+     "wp:Culture/p1/s2"
+    ]
+   },
+   "map_note": {
+    "text": "Filled only for a sentence of Wikipedia’s, and only Costa Rica; the lines below name more lands than that. Texas and Colombia are not filled: the sentence names them only as the two ends of the range, and of each only a part, the south of Texas and the north of Colombia. Mexico is not filled either: it is named only for the group around Oaxaca City, which probably comes from escaped cage birds. The Isthmus of Tehuantepec, in the second line below, and Middle America, named under Conservation, have no fill of their own.",
+    "of": [
+     "mapw1",
+     "rng1",
+     "rng2",
+     "rng2b",
+     "con1"
+    ]
+   },
+   "tiles": [
+    {
+     "line": {
+      "id": "rng1",
+      "say": "Its range runs from the south of Texas down to the north of Colombia.",
+      "on": [
+       "wp:Distribution_and_habitat/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "rng2",
+      "say": "Beyond the Isthmus of Tehuantepec, to its north and west, it is found only on the Atlantic slope.",
+      "on": [
+       "wp:Distribution_and_habitat/p1/s2"
+      ]
+     },
+     "more": {
+      "id": "rng2b",
+      "say": "The one exception is a group around Oaxaca City, in Mexico, which probably comes from cage birds that escaped.",
+      "on": [
+       "wp:Distribution_and_habitat/p1/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "hab1",
+      "say": "It is a familiar garden and yard bird across much of the range.",
+      "on": [
+       "wp:Distribution_and_habitat/p1/s3"
+      ]
+     },
+     "more": {
+      "id": "hab1b",
+      "say": "Song thrushes, Eurasian blackbirds and American robins are garden birds in the same way.",
+      "on": [
+       "wp:Distribution_and_habitat/p1/s3"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "conservation",
+   "tiles": [
+    {
+     "status": {
+      "id": "status",
+      "wd": "P141"
+     }
+    },
+    {
+     "line": {
+      "id": "con1",
+      "say": "It is a common bird in Middle America.",
+      "on": [
+       "wp:lead/p1/s1"
+      ]
+     },
+     "more": {
+      "id": "con1b",
+      "say": "In South Texas its range is growing fast.",
+      "on": [
+       "wp:Distribution_and_habitat/p1/s1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "fun",
+   "facts": [
+    {
+     "head": {
+      "id": "ff1",
+      "say": "To defend its nest, it has been known to mob birds of prey, even ones as big as golden eagles.",
+      "on": [
+       "wp:Breeding/p1/s3"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff2",
+      "say": "Its mating call of the dry season changes from region to region. A few hundred miles on, it already sounds noticeably different.",
+      "on": [
+       "wp:Call/p1/s3"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "names",
+   "tiles": [
+    {
+     "line": {
+      "id": "nam1",
+      "say": "Yigüirro is the name under which Costa Ricans chose it as a national symbol.",
+      "on": [
+       "wp:Culture/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam2",
+      "say": "Clay-colored robin is another of its common names.",
+      "on": [
+       "wp:lead/p1/s3"
+      ]
+     },
+     "more": {
+      "id": "nam2b",
+      "say": "Scientists call it Turdus grayi and place it in the thrush family, the Turdidae.",
+      "on": [
+       "wp:lead/p1/s1"
+      ]
+     }
+    }
+   ]
+  }
+ ],
+ "candidates": [
+  {
+   "say": "Wikidata has a weight of 7.05 g, marked as a birth weight.",
+   "on": [
+    "wd:P2067"
+   ],
+   "why": "the item does not say whether an egg or a chick was weighed, and a page cannot say which; the grown bird’s weight is the article’s"
+  },
+  {
+   "say": "The naturalist’s own words on the song, as the article quotes them from his guide to Costa Rica’s birds.",
+   "on": [
+    "wp:Call/p2/s1"
+   ],
+   "why": "a block of them would take most of the 29 words of Wikipedia’s that this page may show; the figures come first, and the description is told in our words"
+  },
+  {
+   "say": "The song is what earned the bird its place as the national bird.",
+   "on": [
+    "wp:Call/p2/s2"
+   ],
+   "why": "the lead says the same from the sentence on the choice of 1977; of this sentence the page keeps what local people say of the rains"
+  },
+  {
+   "say": "It was described by Bonaparte in 1838.",
+   "on": [
+    "wp:lead/p1/s1"
+   ],
+   "why": "only the article’s box says so, and a page cites sentences alone; no sentence names who described the bird or when"
+  }
+ ],
+ "not_found": [
+  {
+   "id": "nf-span",
+   "what": "wingspan",
+   "none": "a wingspan.",
+   "looked": "Wikipedia, “Clay-colored thrush”, the revision of 2 April 2026: no sentence gives one, and neither does its box, a list or a caption. Wikidata, item Q551736, as it stood on 14 November 2026: no wingspan."
+  },
+  {
+   "id": "nf-threat",
+   "what": "threats",
+   "none": "a threat to the bird.",
+   "looked": "Wikipedia, “Clay-colored thrush”, the revision of 2 April 2026: no sentence names a threat; one calls the bird common, and one has its range growing fast in South Texas, which this page tells. Wikidata, item Q551736, as it stood on 14 November 2026: the status alone."
+  }
+ ],
+ "doubts": [
+  "The name: the card writes Clay-Colored Thrush, the article clay-colored thrush, and it gives clay-colored robin as another common name; the page’s head is the card’s, and Its names tells the other two. The article’s second sentence, which says that the bird is well known in Costa Rica by its local name, cannot be cited: the pinned copy gives it with an emptied bracket, and the checker holds no line on it. So the page does not say “well known”; the local name and the national bird rest on the sentence on the choice of 1977 and on the one about the rains.",
+  "The weight: the article gives a span of 74 to 76 g and calls it an average. The figure stands as written, under a name that says it is the average (a second reader in round 601 would not pass the figure with the average told only in a small line under it). Wikidata’s only mass (7.05 gram, marked “birth weight”) is not shown.",
+  "The clutch: the article’s 2 to 4 eggs stand as the figure. Wikidata’s “litter size” of 2.4 is no whole number and is not shown.",
+  "Wikidata’s range map image has no source, and a page reads nothing from a map of someone else’s: not used.",
+  "The status is of the Red List’s edition 2021.3, as Wikidata holds it. No sentence of the article names a status; its box does (the same one), and a box is not cited.",
+  "The saying about the rains: in the article the sentence stands right after a quotation from a naturalist’s book, and the quotation mark closes only after it, so it is not clear whose words it is. The page tells it as what local people say, which the sentence itself says.",
+  "The eyes: the article says the irises are reddish; the page says reddish eyes.",
+  "“A few hundred miles” is kept in miles: it is no figure that could be turned into kilometres.",
+  "The cowbird: the article’s words are that about 25% of individuals eject the eggs; the page says in plain words what a brood parasite is (a bird that lays its eggs in other birds’ nests), which the article takes as known. The share stood first as a fun fact; the checker asks for a bar on a page that shows figures, so it now stands under Nesting as a ruler of one row, a share drawn against the whole, and Fun facts keeps two facts.",
+  "The ruler has one row. The article has no two figures of one unit. The item has one that could stand beside the grown bird’s weight, a mass of 7.05 gram marked “birth weight”; it is not shown, as on the earlier pages that met such a statement: the item does not say whether an egg or a chick was weighed.",
+  "The map rests on one sentence. Filled: Costa Rica (lives, named), for the sentence in the part Culture that has the bird living close to people’s homes and familiar to the country’s people; the article’s second sentence names the land too, but cannot be cited. Not filled: Texas and Colombia. One sentence gives them as the two ends of the range, and of each only a part (the south of Texas, the north of Colombia); neither joins Costa Rica on the map (Mexico and four more lands lie between Texas and Costa Rica, Panama between Costa Rica and Colombia), and by the rule an end that would stand apart is not filled. Mexico and its state Oaxaca: named only for a group around Oaxaca City that is cut off and hedged (it probably began with escaped birds). The Isthmus of Tehuantepec, the Atlantic slope and Middle America are no areas of the set. Panama, Guatemala and Honduras stand only in captions, which a page does not cite. So the map shows far less than the range the page tells; the line under the map says so. That line was written anew after rounds 601 and 602: a second reader would not pass that no sentence names the lands between the two ends (Costa Rica and Mexico are named), nor that the ends would stand apart and that the Oaxaca group is cut off, which the reader’s grounds do not say in those words; the line now keeps to what the sentences say of each land.",
+  "The food pictures: a cherry under the article’s word for fruit and a beetle under its word for invertebrates are both stand-ins, and the note under them says so. A reader of pictures has yet to hold them against their words. The army ants are not a food: the bird follows them for the prey they stir up, so no ant is shown.",
+  "Habitat has one sentence of its own (yards and gardens) and stands with the range under one title. Conservation has the status and one line: the article says nothing of threats."
+ ],
+ "status_read": []
+}

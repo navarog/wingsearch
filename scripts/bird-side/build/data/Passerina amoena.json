@@ -1,0 +1,861 @@
+{
+ "schema": "bird-side/1",
+ "scientific": "Passerina amoena",
+ "common": "Lazuli Bunting",
+ "card": {
+  "id": 159,
+  "common": "Lazuli Bunting",
+  "set": "core",
+  "points": 4.0,
+  "wingspan_cm": 23,
+  "egg_limit": 4.0,
+  "nest": "bowl",
+  "habitats": [
+   "grassland"
+  ],
+  "food": {
+   "invertebrate": 1,
+   "seed": 1,
+   "fruit": 1
+  },
+  "food_or": false,
+  "food_alt": false,
+  "continents": [
+   "North America",
+   "Central America"
+  ],
+  "fact_line": "The Latin name amoena means “beautiful” or “charming.”",
+  "power": "All players lay 1 [egg] on any 1 [bowl] bird. You may lay 1 [egg] on 1 additional [bowl] bird.",
+  "color": "brown",
+  "predator": false,
+  "from": "the site’s repository (github.com/navarog/wingsearch), src/assets/data/master.json at commit a9ccdc7 of its master branch (4 Dec 2026, 18:32 UTC)"
+ },
+ "names": [],
+ "headings": [
+  {
+   "id": "s",
+   "volume": "audubon1840-3",
+   "leaf": 228,
+   "page": "100",
+   "lines": [
+    [
+     228,
+     11
+    ],
+    [
+     228,
+     13
+    ]
+   ],
+   "parts": [
+    {
+     "leaf": 228,
+     "page": "100",
+     "text_layer": "LAZULI FINCH. SrizA AMa@na, Say. PLATE CLXXI.—Mate ann FemMate.",
+     "text": "LAZULI FINCH. Spiza Amœna, Say. PLATE CLXXI.—Male and Female.",
+     "differences": [
+      {
+       "text_layer": "SrizA AMa@na",
+       "scan": "Spiza Amœna"
+      },
+      {
+       "text_layer": "Mate ann FemMate",
+       "scan": "Male and Female"
+      }
+     ]
+    }
+   ],
+   "level": "species",
+   "speaks_of": "“Lazuli Finch”, Spiza amœna, Say: the card's bird under its older name",
+   "scan": "https://archive.org/details/birdsofamericafr03audu/page/n167/mode/1up",
+   "page_from": "read on the picture",
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 2 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  }
+ ],
+ "items": [
+  {
+   "id": "habitat1",
+   "kind": "quotation",
+   "volume": "audubon1840-3",
+   "leaf": 228,
+   "page": "100",
+   "lines": [
+    [
+     228,
+     18
+    ],
+    [
+     228,
+     21
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 228,
+     "page": "100",
+     "text_layer": "It has been my good fortune to procure a fine pair from Mr. TownsEnp, who shot them on the Columbia river, on the 3d of June, 1836, so that I have been enabled to represent the female, which has not hitherto been figured, as well as the male.",
+     "text": "It has been my good fortune to procure a fine pair from Mr. Townsend, who shot them on the Columbia river, on the 3d of June, 1836, so that I have been enabled to represent the female, which has not hitherto been figured, as well as the male.",
+     "differences": [
+      {
+       "text_layer": "TownsEnp",
+       "scan": "Townsend"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/birdsofamericafr03audu/page/n167/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/birdsofamericafr03audu/page/n167/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "size1",
+   "kind": "quotation",
+   "volume": "audubon1840-3",
+   "leaf": 233,
+   "page": "101",
+   "lines": [
+    [
+     233,
+     2
+    ],
+    [
+     233,
+     4
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 233,
+     "page": "101",
+     "text_layer": "It is funnel-shaped, six inches in length, three inches in breadth externally at the mouth, from which it gradually tapers.",
+     "text": "It is funnel-shaped, six inches in length, three inches in breadth externally at the mouth, from which it gradually tapers.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/birdsofamericafr03audu/page/n170/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/birdsofamericafr03audu/page/n170/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "size2",
+   "kind": "quotation",
+   "volume": "audubon1840-3",
+   "leaf": 233,
+   "page": "101",
+   "lines": [
+    [
+     233,
+     4
+    ],
+    [
+     233,
+     5
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 233,
+     "page": "101",
+     "text_layer": "Internally its diameter at the mouth is two inches, and its depth three.",
+     "text": "Internally its diameter at the mouth is two inches, and its depth three.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/birdsofamericafr03audu/page/n170/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/birdsofamericafr03audu/page/n170/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "habitat3",
+   "kind": "quotation",
+   "volume": "audubon1840-3",
+   "leaf": 233,
+   "page": "101",
+   "lines": [
+    [
+     233,
+     5
+    ],
+    [
+     233,
+     6
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 233,
+     "page": "101",
+     "text_layer": "It is composed of fibrous lichens, mosses, decayed leaves and grasses, of coarse texture and rudely interwoven.",
+     "text": "It is composed of fibrous lichens, mosses, decayed leaves and grasses, of coarse texture and rudely interwoven.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/birdsofamericafr03audu/page/n170/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/birdsofamericafr03audu/page/n170/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "habitat4",
+   "kind": "quotation",
+   "volume": "audubon1840-3",
+   "leaf": 233,
+   "page": "101",
+   "lines": [
+    [
+     233,
+     8
+    ],
+    [
+     233,
+     8
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 233,
+     "page": "101",
+     "text_layer": "From the Arkansas to the Columbia river.",
+     "text": "From the Arkansas to the Columbia river.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/birdsofamericafr03audu/page/n170/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/birdsofamericafr03audu/page/n170/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "range1",
+   "kind": "quotation",
+   "volume": "audubon1840-3",
+   "leaf": 233,
+   "page": "101",
+   "lines": [
+    [
+     233,
+     8
+    ],
+    [
+     233,
+     9
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 233,
+     "page": "101",
+     "text_layer": "Never seen near the Atlantic coast.",
+     "text": "Never seen near the Atlantic coast.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/birdsofamericafr03audu/page/n170/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/birdsofamericafr03audu/page/n170/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "lining1",
+   "kind": "quotation",
+   "volume": "audubon1840-3",
+   "leaf": 233,
+   "page": "101",
+   "lines": [
+    [
+     233,
+     6
+    ],
+    [
+     233,
+     7
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 233,
+     "page": "101",
+     "text_layer": "It is lined with finer fibres and a few horse-hairs.",
+     "text": "It is lined with finer fibres and a few horse-hairs.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/birdsofamericafr03audu/page/n170/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/birdsofamericafr03audu/page/n170/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "common1",
+   "kind": "quotation",
+   "volume": "audubon1840-3",
+   "leaf": 233,
+   "page": "101",
+   "lines": [
+    [
+     233,
+     9
+    ],
+    [
+     233,
+     9
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 233,
+     "page": "101",
+     "text_layer": "Plentiful. Migratory.",
+     "text": "Plentiful. Migratory.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/birdsofamericafr03audu/page/n170/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/birdsofamericafr03audu/page/n170/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "male1",
+   "kind": "quotation",
+   "volume": "audubon1840-3",
+   "leaf": 233,
+   "page": "101",
+   "lines": [
+    [
+     233,
+     33
+    ],
+    [
+     233,
+     38
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 233,
+     "page": "101",
+     "text_layer": "The head and neck all round are of a beautiful greenish-blue, as are the hind part of the back and rump; the loral space black; the fore part of the back, the scapulars, the wings and tail are brownish-black, all the feathers margined with blue; the wing crossed by a conspicuous white band formed by the first row of small coverts, and an obscure band of bluish-white formed by the tips of the secondary coverts.",
+     "text": "The head and neck all round are of a beautiful greenish-blue, as are the hind part of the back and rump; the loral space black; the fore part of the back, the scapulars, the wings and tail are brownish-black, all the feathers margined with blue; the wing crossed by a conspicuous white band formed by the first row of small coverts, and an obscure band of bluish-white formed by the tips of the secondary coverts.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/birdsofamericafr03audu/page/n170/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/birdsofamericafr03audu/page/n170/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "female1",
+   "kind": "quotation",
+   "volume": "audubon1840-3",
+   "leaf": 234,
+   "page": "102",
+   "lines": [
+    [
+     234,
+     5
+    ],
+    [
+     234,
+     13
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 234,
+     "page": "102",
+     "text_layer": "Adult Female. The female has the bill and feet like those of the male; the upper parts light greyish-brown, the hind part of the back and the rump greenish-blue, but of a faint tint; the cheeks and throat pale reddish-grey; the lower part of the neck, and the fore part of the breast light greyish-red; the sides, lower wing-coverts, and tibial feathers light brownish-grey, the rest of the lower parts white. The wings and tail are blackish-brown, the feathers slightly edged with blue; the transverse bar on the wing narrower than in the male, and brownish-white.",
+     "text": "Adult Female. The female has the bill and feet like those of the male; the upper parts light greyish-brown, the hind part of the back and the rump greenish-blue, but of a faint tint; the cheeks and throat pale reddish-grey; the lower part of the neck, and the fore part of the breast light greyish-red; the sides, lower wing-coverts, and tibial feathers light brownish-grey, the rest of the lower parts white. The wings and tail are blackish-brown, the feathers slightly edged with blue; the transverse bar on the wing narrower than in the male, and brownish-white.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/birdsofamericafr03audu/page/n171/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/birdsofamericafr03audu/page/n171/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "cut_from": "read on the picture",
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "say1",
+   "kind": "quotation",
+   "volume": "audubon1840-3",
+   "leaf": 228,
+   "page": "100",
+   "lines": [
+    [
+     228,
+     14
+    ],
+    [
+     228,
+     16
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 228,
+     "page": "100",
+     "text_layer": "The Lazuli Finch, one of the handsomest of its tribe, was added to our Fauna by Tuomas Say, who procured it in the course of Lone’s expedition already mentioned.",
+     "text": "The Lazuli Finch, one of the handsomest of its tribe, was added to our Fauna by Thomas Say, who procured it in the course of Long’s expedition already mentioned.",
+     "differences": [
+      {
+       "text_layer": "Tuomas Say",
+       "scan": "Thomas Say"
+      },
+      {
+       "text_layer": "Lone’s",
+       "scan": "Long’s"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/birdsofamericafr03audu/page/n167/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/birdsofamericafr03audu/page/n167/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 2 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "nest9",
+   "kind": "quotation",
+   "volume": "audubon1840-3",
+   "leaf": 228,
+   "page": "100",
+   "lines": [
+    [
+     228,
+     29
+    ],
+    [
+     228,
+     29
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 228,
+     "page": "100",
+     "text_layer": "A nest of this species presented to me by Mr. Nurraut, who found it on",
+     "text": "A nest of this species presented to me by Mr. Nuttall, who found it on",
+     "differences": [
+      {
+       "text_layer": "Nurraut",
+       "scan": "Nuttall"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/birdsofamericafr03audu/page/n167/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/birdsofamericafr03audu/page/n167/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": true
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "breast1",
+   "kind": "quotation",
+   "volume": "audubon1840-3",
+   "leaf": 233,
+   "page": "101",
+   "lines": [
+    [
+     233,
+     39
+    ],
+    [
+     234,
+     2
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 233,
+     "page": "101",
+     "text_layer": "On the fore part of the breast is a broad band of light brownish-red; the Wor. IT. 17",
+     "text": "On the fore part of the breast is a broad band of light brownish-red; the",
+     "differences": [
+      {
+       "text_layer": "the Wor. IT. 17",
+       "scan": "the"
+      }
+     ]
+    },
+    {
+     "leaf": 234,
+     "page": "101",
+     "text_layer": "sides, lower wing-coverts, and tibial feathers are bluish-grey; the rest of the lower parts white.",
+     "text": "sides, lower wing-coverts, and tibial feathers are bluish-grey; the rest of the lower parts white.",
+     "differences": [],
+     "joins": "continues"
+    }
+   ],
+   "scan": "https://archive.org/details/birdsofamericafr03audu/page/n170/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/birdsofamericafr03audu/page/n170/mode/1up",
+    "https://archive.org/details/birdsofamericafr03audu/page/n171/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "nest10",
+   "kind": "quotation",
+   "volume": "audubon1840-3",
+   "leaf": 233,
+   "page": "101",
+   "lines": [
+    [
+     233,
+     1
+    ],
+    [
+     233,
+     2
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 233,
+     "page": "101",
+     "text_layer": "the Columbia river, is fastened between the stem and two branches of a large fern, round which many of the fibres are woven.",
+     "text": "the Columbia river, is fastened between the stem and two branches of a large fern, round which many of the fibres are woven.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/birdsofamericafr03audu/page/n170/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/birdsofamericafr03audu/page/n170/mode/1up"
+   ],
+   "cut": {
+    "start": true,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  }
+ ],
+ "page": {
+  "new_layout": {
+   "all": {
+    "items": [
+     "habitat1",
+     "size1",
+     "size2",
+     "habitat3",
+     "habitat4",
+     "range1",
+     "lining1",
+     "common1",
+     "male1",
+     "female1",
+     "say1",
+     "nest9",
+     "breast1",
+     "nest10"
+    ]
+   }
+  }
+ },
+ "left_out": [],
+ "dropped": [
+  {
+   "item": "habits1",
+   "leaf": 228,
+   "parts": [
+    [
+     "That enterprising naturalist",
+     "rarely seen."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "voice1",
+   "leaf": 228,
+   "parts": [
+    [
+     "It possesses lively",
+     "moderatesized trees."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "nest1",
+   "leaf": 228,
+   "parts": [
+    [
+     "Its nest, which",
+     "found it on"
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "habitat2",
+   "leaf": 233,
+   "parts": [
+    [
+     "the Columbia river,",
+     "are woven."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "name1",
+   "leaf": 233,
+   "parts": [
+    "Biog., vol. v. p. 64, and p. 230."
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "size3",
+   "leaf": 233,
+   "parts": [
+    [
+     "Feet of ordinary",
+     "the first."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "size4",
+   "leaf": 233,
+   "parts": [
+    [
+     "Wings of ordinary",
+     "obtuse feathers."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "size5",
+   "leaf": 233,
+   "parts": [
+    "Bill and feet brownish-black."
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "number1",
+   "leaf": 234,
+   "parts": [
+    "tail 5 inches"
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "size8",
+   "leaf": 234,
+   "parts": [
+    [
+     "Length to end",
+     "Spanisu Correr."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "name2",
+   "leaf": 234,
+   "parts": [
+    [
+     "Amer., vol. i.",
+     "Linn.—Lecuciminosa, Juss."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "habitat5",
+   "leaf": 234,
+   "parts": [
+    [
+     "It flowers through",
+     "Southern States."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "size6",
+   "leaf": 234,
+   "parts": [
+    "Length, to end of tail 5 inches"
+   ],
+   "why": "proposed by the chooser and not kept"
+  }
+ ],
+ "uses": [
+  "habitat1",
+  "size1",
+  "size2",
+  "habitat3",
+  "habitat4",
+  "range1",
+  "lining1",
+  "common1",
+  "male1",
+  "female1",
+  "say1",
+  "nest9",
+  "breast1",
+  "nest10"
+ ]
+}

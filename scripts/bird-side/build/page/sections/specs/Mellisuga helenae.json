@@ -1,0 +1,640 @@
+{
+ "bird": "Mellisuga helenae",
+ "slug": "bee-hummingbird",
+ "name": "Bee Hummingbird",
+ "sources": {
+  "wikipedia": "Bee_hummingbird",
+  "wikidata": "Q213036"
+ },
+ "why": [
+  "The article opens with it and says it twice: no bird known is smaller. So the lead is its size, with a female’s length and weight beside it; under Size and look the two sexes stand on two rulers, one of centimetres and one of grams.",
+  "The bird has no book and no picture: the page rests on the article, the item’s status and clutch, and the card’s nest. Its map is one fill, Cuba, for the sentence that names the island. Where the article gives numbers the page draws them (the days from the egg to the grown chick on one ruler); what no unit of the build can carry (the wing beats, the flowers of one day) is said in lines."
+ ],
+ "parts": [
+  {
+   "part": "lead",
+   "title": "The smallest living bird",
+   "tiles": [
+    {
+     "line": {
+      "id": "lead1",
+      "say": "No living bird is smaller. It is the smallest bird known.",
+      "on": [
+       "wp:Description/p1/s1",
+       "wp:lead/p1/s2"
+      ]
+     },
+     "big": true
+    },
+    {
+     "figs": [
+      {
+       "kicker": "A female’s length",
+       "stat": {
+        "id": "len-f",
+        "fig": "6.1",
+        "unit": "cm",
+        "as": "6.1 cm",
+        "on": [
+         "wp:Description/p1/s2"
+        ]
+       }
+      },
+      {
+       "kicker": "A female’s weight",
+       "stat": {
+        "id": "w-f",
+        "fig": "2.6",
+        "unit": "g",
+        "as": "2.6 g",
+        "on": [
+         "wp:Description/p1/s2"
+        ]
+       }
+      }
+     ]
+    },
+    {
+     "line": {
+      "id": "lead2",
+      "say": "The male is a little smaller than the female.",
+      "on": [
+       "wp:Description/p1/s2"
+      ]
+     },
+     "more": {
+      "id": "lead2b",
+      "say": "It looks round and plump; other small hummingbirds often look slender.",
+      "on": [
+       "wp:Description/p2/s2"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "size",
+   "title": "Size and look",
+   "tiles": [
+    {
+     "ruler": {
+      "rows": [
+       {
+        "of": "len-f",
+        "label": "A female’s length"
+       },
+       {
+        "label": "A male’s length, on average",
+        "other": true,
+        "stat": {
+         "id": "len-m",
+         "fig": "5.5",
+         "unit": "cm",
+         "as": "5.5 cm",
+         "on": [
+          "wp:Description/p1/s2"
+         ]
+        }
+       }
+      ]
+     }
+    },
+    {
+     "ruler": {
+      "rows": [
+       {
+        "of": "w-f",
+        "label": "A female’s weight"
+       },
+       {
+        "label": "A male’s weight, on average",
+        "other": true,
+        "stat": {
+         "id": "w-m",
+         "fig": "1.95",
+         "unit": "g",
+         "as": "1.95 g",
+         "on": [
+          "wp:Description/p1/s2"
+         ]
+        }
+       }
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "look1",
+      "say": "A male has a bright red throat, and the top of his head is green. His upper parts are bluish; the rest of his underside is mostly greyish white.",
+      "on": [
+       "wp:Description/p2/s1"
+      ]
+     },
+     "more": {
+      "id": "look1b",
+      "say": "At mating time, a male’s throat, chin and head are reddish to pink.",
+      "on": [
+       "wp:Description/p3/s3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "look2",
+      "say": "A female is bluish green, and pale grey underneath. White spots mark the tips of her tail feathers.",
+      "on": [
+       "wp:Description/p3/s1",
+       "wp:Description/p3/s2"
+      ]
+     },
+     "more": {
+      "id": "look2b",
+      "say": "The feathers shimmer, but the colours do not always show: it depends on the angle you look from.",
+      "on": [
+       "wp:Description/p4/s1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "food",
+   "tiles": [
+    {
+     "line": {
+      "id": "food1",
+      "say": "Nectar is its main food. It drinks by flicking its tongue quickly in and out.",
+      "on": [
+       "wp:Description/p4/s3"
+      ]
+     },
+     "more": {
+      "id": "food1b",
+      "say": "The bill is thin and pointed: a shape suited to reaching deep inside a flower.",
+      "on": [
+       "wp:Description/p4/s2"
+      ]
+     }
+    },
+    {
+     "tiles": [
+      {
+       "icon": "delapouite/flying-beetle",
+       "word": {
+        "id": "eat1",
+        "wpw": "wp:Diet/p2/s1",
+        "from": "insects"
+       }
+      }
+     ],
+     "tiles_note": "A beetle stands for “insects”. The bird eats insects and spiders only now and then."
+    },
+    {
+     "figs": [
+      {
+       "kicker": "Plants it is reported to visit",
+       "stat": {
+        "id": "plants",
+        "fig": "10",
+        "unit": "species",
+        "as": "ten plant species",
+        "on": [
+         "wp:Diet/p1/s1"
+        ]
+       },
+       "whose": "Nine of the ten are Cuban natives."
+      }
+     ]
+    },
+    {
+     "line": {
+      "id": "food4",
+      "say": "The flowers it often feeds at have no smell. They are brightly coloured, with a long, narrow tube, and their nectar is thin.",
+      "on": [
+       "wp:Coevolution_with_flowers/p1/s2"
+      ]
+     },
+     "more": {
+      "id": "food4b",
+      "say": "While it feeds, pollen gets onto its bill and head, and the bird carries it to the next flower. That makes it important for the plants’ reproduction.",
+      "on": [
+       "wp:Description/p4/s4",
+       "wp:Description/p4/s5",
+       "wp:Description/p4/s6"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "nesting",
+   "tiles": [
+    {
+     "figs": [
+      {
+       "kicker": "Eggs in a clutch",
+       "stat": {
+        "id": "clutch",
+        "fig": "1–2",
+        "unit": "eggs",
+        "as": "one or two eggs",
+        "on": [
+         "wp:Breeding/p1/s2"
+        ]
+       },
+       "whose": "The breeding season runs from March to June.",
+       "also": {
+        "label": "Wikidata has:",
+        "stat": {
+         "id": "clutch-wd",
+         "wd": "P7725"
+        }
+       }
+      },
+      {
+       "kicker": "The nest’s width",
+       "stat": {
+        "id": "nest-w",
+        "fig": "2.5",
+        "unit": "cm",
+        "as": "about 2.5 cm",
+        "on": [
+         "wp:Breeding/p2/s1"
+        ],
+        "q": "about"
+       }
+      }
+     ]
+    },
+    {
+     "ruler": {
+      "rows": [
+       {
+        "label": "Sitting on the eggs",
+        "stat": {
+         "id": "incub",
+         "fig": "21",
+         "unit": "days",
+         "as": "21 days",
+         "on": [
+          "wp:Breeding/p2/s4"
+         ]
+        }
+       },
+       {
+        "label": "Hatching",
+        "stat": {
+         "id": "hatch",
+         "fig": "2",
+         "unit": "days",
+         "as": "2 days",
+         "on": [
+          "wp:Breeding/p2/s4"
+         ]
+        }
+       },
+       {
+        "label": "The mother’s care",
+        "stat": {
+         "id": "care",
+         "fig": "18",
+         "unit": "days",
+         "as": "18 days",
+         "on": [
+          "wp:Breeding/p2/s4"
+         ]
+        }
+       }
+      ],
+      "note": "The three stages follow one another in this order."
+     }
+    },
+    {
+     "line": {
+      "id": "nest1",
+      "say": "The female builds a nest shaped like a cup out of cobweb strands, bark and lichen, and lines it with soft plant wool.",
+      "on": [
+       "wp:Breeding/p2/s1",
+       "wp:Breeding/p2/s2"
+      ]
+     },
+     "more": {
+      "id": "nest1b",
+      "say": "It sits 3 to 5 m above the ground, often on a branch of a full-grown, leafy jucaro tree or a young ocuje. A nest is used only once.",
+      "on": [
+       "wp:Breeding/p2/s1",
+       "wp:Breeding/p2/s3",
+       "wp:Breeding/p2/s7"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "eggs1",
+      "say": "Each egg is about as big as a coffee bean. Only the female sits on the eggs.",
+      "on": [
+       "wp:Description/p3/s4",
+       "wp:Breeding/p2/s4"
+      ]
+     },
+     "more": {
+      "id": "eggs1b",
+      "say": "While she cares for the chicks, the mother goes off to hunt small insects and leaves them alone in the nest. In the last 4 to 5 days of her care, the young practise flying.",
+      "on": [
+       "wp:Breeding/p2/s5",
+       "wp:Breeding/p2/s6"
+      ]
+     }
+    },
+    {
+     "card": {
+      "id": "card-nest",
+      "card": "nest"
+     },
+     "label": "On the game card, the nest is:"
+    }
+   ]
+  },
+  {
+   "part": "behaviour",
+   "tiles": [
+    {
+     "figs": [
+      {
+       "kicker": "How fast it can fly",
+       "stat": {
+        "id": "speed",
+        "fig": "40–48",
+        "unit": "km/h",
+        "as": "40–48 km/h",
+        "on": [
+         "wp:Description/p4/s8"
+        ]
+       }
+      }
+     ]
+    },
+    {
+     "line": {
+      "id": "beh1",
+      "say": "Its wings beat 80 to 200 times every second. So it can stay in one spot in the air while it feeds at a flower.",
+      "on": [
+       "wp:Description/p4/s8"
+      ]
+     },
+     "more": {
+      "id": "beh1b",
+      "say": "It is active by day and, like all hummingbirds, a swift and strong flier.",
+      "on": [
+       "wp:Description/p4/s8",
+       "wp:Description/p1/s3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "beh2",
+      "say": "In his territory, a male often sings from the top of the tallest tree.",
+      "on": [
+       "wp:Description/p6/s2"
+      ]
+     },
+     "more": {
+      "id": "beh2b",
+      "say": "People describe its call as a twitter, high-pitched and jumbled.",
+      "on": [
+       "wp:Description/p6/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "beh3",
+      "say": "It can breed from the age of one year. A wild bird lives seven years at most, a captive one ten.",
+      "on": [
+       "wp:Breeding/p1/s1",
+       "wp:Description/p4/s9"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "range",
+   "title": "Where it lives",
+   "map_wikipedia": [
+    {
+     "area": "CUB",
+     "kind": "lives",
+     "rule": "named",
+     "word": {
+      "id": "mapw1",
+      "wpw": "wp:lead/p1/s1",
+      "from": "Cuba"
+     }
+    }
+   ],
+   "which": {
+    "id": "which",
+    "say": "Cuba is filled whole, as the one area the map’s set has for it. The sentence names the island of Cuba; another says the bird belongs to the whole Cuban archipelago, Isla de la Juventud included.",
+    "on": [
+     "wp:lead/p1/s1",
+     "wp:Habitat_and_distribution/p1/s1"
+    ]
+   },
+   "map_note": {
+    "text": "Filled only for a sentence of Wikipedia’s, which names Cuba. The whole of Cuba is filled, though the second line below names only some parts of it: Pinar del Río, the Zapata Swamp and the east are no areas of the map’s set.",
+    "of": [
+     "mapw1",
+     "rng1",
+     "rng2"
+    ]
+   },
+   "tiles": [
+    {
+     "line": {
+      "id": "rng1",
+      "say": "It lives nowhere in the world but the Cuban archipelago: both Cuba’s main island and Isla de la Juventud are its home.",
+      "on": [
+       "wp:Habitat_and_distribution/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "rng2",
+      "say": "The Zapata Swamp and the east of Cuba are where it is more commonly found; it also lives in the mogote areas of Pinar del Río.",
+      "on": [
+       "wp:Habitat_and_distribution/p1/s3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "hab1",
+      "say": "There it generally lives where plants grow thick, among lianas and epiphytes.",
+      "on": [
+       "wp:Habitat_and_distribution/p1/s2"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "conservation",
+   "tiles": [
+    {
+     "status": {
+      "id": "status",
+      "wd": "P141"
+     }
+    },
+    {
+     "line": {
+      "id": "con1",
+      "say": "Its population is broken up: the birds live in separate patches.",
+      "on": [
+       "wp:Habitat_and_distribution/p1/s3"
+      ]
+     },
+     "more": {
+      "id": "con1b",
+      "say": "Places where it is known to live include the Baitiquirí Ecological Reserve and Alexander Humboldt National Park.",
+      "on": [
+       "wp:Habitat_and_distribution/p1/s3"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "fun",
+   "facts": [
+    {
+     "head": {
+      "id": "ff1",
+      "say": "People have even described it as the smallest dinosaur known.",
+      "on": [
+       "wp:Description/p5/s1"
+      ]
+     },
+     "more": {
+      "id": "ff1b",
+      "say": "Birds count as living dinosaurs, and among fossils nobody has found a bird or any other dinosaur that was smaller.",
+      "on": [
+       "wp:Description/p5/s2"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff2",
+      "say": "A single bird may visit 1,500 flowers in a day.",
+      "on": [
+       "wp:Description/p4/s7"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff3",
+      "say": "On a typical day it eats food weighing up to half as much as itself.",
+      "on": [
+       "wp:Diet/p2/s2"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "names",
+   "tiles": [
+    {
+     "line": {
+      "id": "nam1",
+      "say": "It is also called the zunzuncito, or the Helena hummingbird.",
+      "on": [
+       "wp:lead/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam2",
+      "say": "The vervain hummingbird is its closest relative, and the only other bird in its genus.",
+      "on": [
+       "wp:Taxonomy/p1/s1"
+      ]
+     },
+     "more": {
+      "id": "nam2b",
+      "say": "The vervain hummingbird lives on Hispaniola and Jamaica, the islands next to Cuba.",
+      "on": [
+       "wp:Taxonomy/p1/s2"
+      ]
+     }
+    }
+   ]
+  }
+ ],
+ "candidates": [
+  {
+   "say": "In sunlight a male’s throat patch shines scarlet, and long plumes stand at its sides.",
+   "on": [
+    "wp:Description/p2/s1"
+   ],
+   "why": "the line on the male already tells of his red throat; a second line on the same patch was left out for length"
+  },
+  {
+   "say": "The bird and the flowers that feed it are a well-known case of a bird and plants that changed together over time.",
+   "on": [
+    "wp:Coevolution_with_flowers/p1/s1"
+   ],
+   "why": "the sentence gives the name of the thing and no more, in a word a child of ten would need explained; what the flowers are like is shown instead"
+  },
+  {
+   "say": "Two more places it is known from are Gibara and Sierra Cristal, in Holguín Province.",
+   "on": [
+    "wp:Habitat_and_distribution/p1/s3"
+   ],
+   "why": "a list of places; Conservation names two of the four"
+  },
+  {
+   "say": "At one laying she has two eggs and no more.",
+   "on": [
+    "wp:Description/p3/s4"
+   ],
+   "why": "the clutch stands as a figure from the sentence on breeding (one or two), with Wikidata’s 2 under it; a line that says “only two” beside it would set the page against itself, so the line on the eggs keeps to their size"
+  }
+ ],
+ "not_found": [
+  {
+   "id": "nf-span",
+   "what": "wingspan",
+   "none": "a wingspan.",
+   "looked": "Wikipedia, “Bee hummingbird”, the revision of 7 December 2026: no sentence, list, table, caption or box gives one. Wikidata, item Q213036, as it stood on 13 November 2026: no wingspan."
+  },
+  {
+   "id": "nf-threats",
+   "what": "threats",
+   "none": "a threat to the bird, or whether its numbers rise or fall.",
+   "looked": "Wikipedia, “Bee hummingbird”, the revision of 7 December 2026: no sentence speaks of either; one says only that the population is fragmented. Wikidata, item Q213036, as it stood on 13 November 2026: the status, and nothing on either."
+  }
+ ],
+ "doubts": [
+  "“Smallest”: the opening says the smallest bird known, the part on its look the smallest bird living. The first line says both.",
+  "The male’s figures: one sentence gives the female’s weight and length plainly and the male’s after the word “average”, which stands before his weight and is read here as meant of his length too. Both rows of the male say “on average”.",
+  "The clutch: the article has it twice and not alike. The sentence on breeding says one or two eggs; a sentence on the bird’s look says she lays only two at a time. The figure is the first (1–2), and Wikidata’s 2 stands under it, from a study of clutch sizes; the second sentence is cited only for the size of an egg.",
+  "The days on the eggs: Wikidata’s 21 days cite the Handbook of the Birds of the World, a work this site links and never copies, and are not shown. The article’s sentence gives the same 21 days and is what the ruler rests on.",
+  "Wikidata’s “endemic to Cuba” names no source and is not shown; its range map is a file of someone else’s and is not read.",
+  "How long it lives: the sentence puts “up to” before its figure for wild birds (seven years) and gives the one for captive birds (ten) after a comma. The line reads the hedge over both; the two are no figures, because the hedge stands far before the second.",
+  "The wing beats (80 to 200 a second) and the 1,500 flowers of a day are lines, not figures: the build has no unit for either.",
+  "“Pileum” is said as the top of the head.",
+  "The status: no sentence of the article names a status. Its box has the same one as Wikidata (near threatened) and a listing in a trade treaty’s second appendix; a box is no sentence, and neither is shown from the article. The status is Wikidata’s, from the Red List’s edition 2021.3.",
+  "The map rests on one sentence. Filled: Cuba (“Cuba”, lives, named: the opening sentence calls the bird native to the island). The set has Cuba as one area and no province, swamp or smaller island of it, so the fill is the whole country, also where another sentence says the population is in patches and names Pinar del Río, the Zapata Swamp and the east. Not filled: the Caribbean (the sentence says where Cuba lies, not that the bird lives across that region); Jamaica, and Hispaniola’s two countries (named for another bird, the vervain hummingbird); the West Indies, Isla de la Juventud and the provinces (no area of the set).",
+  "The food pictures: the build holds no picture of nectar or of a flower, the bird’s main food; nectar is said in the first line of Food. The one picture is a beetle for “insects”, a pair a reader has already held as a stand-in.",
+  "The card prints no nest type for this bird (“none”); the line beside Nesting shows that word as the card’s.",
+  "The ten plants are listed by name in a table of the article, which the page does not cite; the figure is the sentence’s."
+ ],
+ "status_read": []
+}

@@ -1,0 +1,107 @@
+{
+ "about": "answers of the second reading, one per part (item id, then the number of the part), each with the words that were given",
+ "entries": {
+  "s-1": {
+   "same": false,
+   "differences": [
+    {
+     "words_have": "cœ́lebs",
+     "picture_has": "cœlebs",
+     "class": "accent"
+    }
+   ],
+   "note": "The second line is set in small capitals as FRINGÍLLA CŒLEBS, Linnæus. The stress mark over the Í of FRINGÍLLA is plain; over the Œ of CŒLEBS I see no stress mark at the size the cut-out shows. A very faint mark lost in the scan cannot be ruled out, but none is readable. All else agrees: THE CHAFFINCH. in capitals with its full stop, the comma, Linnæus with the æ ligature and full stop.",
+   "words": "THE CHAFFINCH. Fringílla cœ́lebs, Linnæus.",
+   "then": "kept: written by the builder's hand, after the place was looked at on the page's picture enlarged to 1000 % (the word alone, nothing else done to it): a short slanting stroke stands above the Œ of CŒLEBS, over the join of its two halves, of the same slant and weight as the stroke over the Í of FRINGÍLLA; it is the stress mark, and the first reading stands"
+  },
+  "nest1-1": {
+   "same": true,
+   "words": "The Chaffinch is a common and generally distributed species throughout the cultivated or wooded portions of the British Islands, especially in the north of England; it may even be found nesting in low bushes in some of the treeless Outer Hebrides, as well as the Orkneys, and also at a considerable elevation on the mountains of Scotland, where it is undoubtedly increasing."
+  },
+  "habits1-1": {
+   "same": true,
+   "words": "At that season large flocks arrive from the Continent on our east coast, while other bands, from the north of our island, spread themselves over the inland provinces."
+  },
+  "name2-1": {
+   "same": true,
+   "note": "The italic ligature in the name reads as œ (round first half); italic œ and æ are close in this face, so that one letter is read with slight reserve. Linnæus in upright type is plainly æ.",
+   "words": "Owing to a partial and temporary separation of the sexes at this time, the name cœlebs, or bachelor, was used by Linnæus in reference to the deserted males."
+  },
+  "nest3-1": {
+   "same": true,
+   "words": "As a wanderer the Chaffinch has been obtained in the Færoes, and in summer it occurs, in comparatively small numbers, nearly up to the North Cape; while south of the Arctic circle it is generally"
+  },
+  "nest3-2": {
+   "same": true,
+   "words": "distributed during the breeding-season throughout the temperate regions of Europe down to the Mediterranean."
+  },
+  "nest4-1": {
+   "same": true,
+   "words": "Colonel Irby found it breeding near Gibraltar, but in the south of Spain it must be very local in summer, though common in winter."
+  },
+  "range1-1": {
+   "same": true,
+   "words": "At that season it visits Egypt as well as the coast of Morocco, Algeria and Tunisia, but inland, the representative species is F. spodiogenys, the male of which has a bluish-grey head and nape, greenish back, and under parts of a vinaceous white, while the female is much greyer than our bird."
+  },
+  "habitat1-1": {
+   "same": true,
+   "words": "Our Chaffinch breeds on Hermon, Lebanon, and in the forest region of Persia; and has been found as far east as Omsk in Siberia."
+  },
+  "nest5-1": {
+   "same": true,
+   "words": "About the middle of April, the nest, almost too well known to need description, may be found at a moderate height from the ground, in a fork of the lower branches of a tree or in a bush, and is artfully composed of wool, green moss, lichens and other substances felted together, with a lining of hair and feathers."
+  },
+  "nest6-1": {
+   "same": true,
+   "note": "Between 4 and 6 stands a short dash, a little longer than the hyphens of the same lines. The points before 8 and before 57 are raised points, as the words have them. The hyphen after reddish and the colon after blue are there.",
+   "words": "The eggs, 4–6 in number, are usually of a pale greenish-blue, clouded with reddish- and spotted with purplish-brown, but occasionally they are unspotted blue: measurements ·8 by ·57 in."
+  },
+  "nest7-1": {
+   "same": true,
+   "note": "A small stray dot stands at mid-height directly after the word the; it looks like a speck of the scan, not a printed mark.",
+   "words": "Two broods are generally reared in the season."
+  },
+  "voice1-1": {
+   "same": true,
+   "words": "The call-note is chissick."
+  },
+  "voice2-1": {
+   "same": true,
+   "note": "alarm-note and pretty-little are each divided at a line end (alarm- / note, pretty- / little), so the hyphen of each cannot be told apart from a line-end hyphen. The acute accents on dé-ár are plain.",
+   "words": "The alarm-note or challenge is the familiar spink, spink, spink, to which the bird owes one of its many local names; the song varies much in different localities, one of the commonest renderings being toll-toll, pretty-little dé-ár."
+  },
+  "food1-1": {
+   "same": true,
+   "note": "The apostrophe in gardener's is printed curly, as the words have it.",
+   "words": "Both young and old feed largely on insects and the seeds of weeds, so that in spite of pilfering of fruit, vegetables and newly-sown seeds, the Chaffinch may be considered as one of the gardener’s best friends."
+  },
+  "habits2-1": {
+   "same": true,
+   "note": "bluish-grey, wing-coverts and bluish-lead are each divided at a line end after the hyphen, so those three hyphens cannot be told apart from line-end hyphens.",
+   "words": "Adult male in spring: forehead black; crown and nape bluish-grey; back reddish-brown; rump yellowish-green; upper wing-coverts white, greater coverts black, tipped with yellowish-white, forming two conspicuous bars; quills dull brown, slightly fringed with greenish-white; central tail-feathers dark grey, the rest black, with broad white patches on the two exterior pairs; cheeks, throat and under parts rich reddish-brown, paler on the belly; bill bluish-lead; legs dull brown."
+  },
+  "size1-1": {
+   "same": true,
+   "note": "The point in 3·4 is a raised point. The print has a space before the semicolon.",
+   "words": "Length 6 in.; wing 3·4 in."
+  },
+  "number1-1": {
+   "same": true,
+   "words": "Length 6 in."
+  },
+  "number2-1": {
+   "same": true,
+   "note": "The point in 3·4 is a raised point.",
+   "words": "wing 3·4 in."
+  },
+  "size2-1": {
+   "same": true,
+   "words": "Female: head and back light yellowish-brown; breast pale yellowish-grey."
+  },
+  "size3-1": {
+   "same": true,
+   "note": "however is divided at a line end (how- / ever).",
+   "words": "Young: similar to the female, but with paler tints at first; the males, however, begin to show brighter colours within a fortnight."
+  }
+ }
+}

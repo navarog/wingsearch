@@ -1,0 +1,406 @@
+{
+ "schema": "bird-side/1",
+ "scientific": "Aramus guarauna",
+ "common": "Limpkin",
+ "card": {
+  "id": 643,
+  "common": "Limpkin",
+  "set": "americas",
+  "points": 6.0,
+  "wingspan_cm": 104,
+  "egg_limit": 5.0,
+  "nest": "platform",
+  "habitats": [
+   "wetland"
+  ],
+  "food": {
+   "invertebrate": 3
+  },
+  "food_or": false,
+  "food_alt": false,
+  "continents": [
+   "North America",
+   "Central America",
+   "South America"
+  ],
+  "fact_line": "This bird’s bill is twisted at the tip, an adaptation that helps it extract snails from their shells.",
+  "power": "Discard 1 [card] with [invertebrate] in its food cost from the bird tray or your hand. If you do, cache 1 [invertebrate] from the supply on this bird.",
+  "color": "brown",
+  "predator": true,
+  "from": "the site’s repository (github.com/navarog/wingsearch), src/assets/data/master.json at commit a9ccdc7 of its master branch (4 Dec 2026, 18:32 UTC)"
+ },
+ "names": [],
+ "headings": [
+  {
+   "id": "s",
+   "volume": "coues1903-2",
+   "leaf": 329,
+   "page": "849",
+   "lines": [
+    [
+     329,
+     35
+    ],
+    [
+     329,
+     37
+    ]
+   ],
+   "parts": [
+    {
+     "leaf": 329,
+     "page": "849",
+     "text_layer": "A. gigan'teus. (Lat. giganteus, gigantic. The bird would be a giant if it were a Rail, but is a pygniy among Cranes.) Greater Courlan or Courliri. CrviN(i-hiri». Cluck- ING-HEN. Carau. Limpkin.",
+     "text": "A. gigan'teus. (Lat. giganteus, gigantic. The bird would be a giant if it were a Rail, but is a pygmy among Cranes.) Greater Courlan or Courliri. Crying-bird. Clucking-hen. Carau. Limpkin.",
+     "differences": [
+      {
+       "text_layer": "pygniy",
+       "scan": "pygmy"
+      },
+      {
+       "text_layer": "CrviN(i-hiri».",
+       "scan": "Crying-bird."
+      },
+      {
+       "text_layer": "Cluck- ING-HEN.",
+       "scan": "Clucking-hen."
+      }
+     ]
+    }
+   ],
+   "level": "species",
+   "speaks_of": "A. giganteus, “Limpkin”: the card's bird under an older name",
+   "scan": "https://archive.org/details/keytonorthameric02coue/page/n328/mode/1up",
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 3 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  }
+ ],
+ "items": [
+  {
+   "id": "size1",
+   "kind": "quotation",
+   "volume": "coues1903-2",
+   "leaf": 329,
+   "page": "849",
+   "lines": [
+    [
+     329,
+     39
+    ],
+    [
+     329,
+     40
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 329,
+     "page": "849",
+     "text_layer": "Length 24.00-28.00; extent 40.00-44. (K»; wing 12.00-14.00; tail 6.00-7.00; bill and tarsus, eadi, 3.50-5.00.",
+     "text": "Length 24.00–28.00; extent 40.00–44.00; wing 12.00–14.00; tail 6.00–7.00; bill and tarsus, each, 3.50–5.00.",
+     "differences": [
+      {
+       "text_layer": "40.00-44. (K»;",
+       "scan": "40.00-44.00;"
+      },
+      {
+       "text_layer": "eadi,",
+       "scan": "each,"
+      },
+      {
+       "text_layer": "24.00-28.00",
+       "scan": "24.00–28.00"
+      },
+      {
+       "text_layer": "40.00-44.00",
+       "scan": "40.00–44.00"
+      },
+      {
+       "text_layer": "12.00-14.00",
+       "scan": "12.00–14.00"
+      },
+      {
+       "text_layer": "6.00-7.00",
+       "scan": "6.00–7.00"
+      },
+      {
+       "text_layer": "3.50-5.00.",
+       "scan": "3.50–5.00."
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric02coue/page/n328/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric02coue/page/n328/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 7 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "nest1",
+   "kind": "quotation",
+   "volume": "coues1903-2",
+   "leaf": 329,
+   "page": "849",
+   "lines": [
+    [
+     329,
+     41
+    ],
+    [
+     329,
+     45
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 329,
+     "page": "849",
+     "text_layer": "This remarkable bird lives in marshes like a Hail, and is noted for its hoarse vociferati<m; tlie nest is built on the ground or near it. in inassis of reeds, grassy hummocks, or low thick bushes; the eggs are indefinitely numerous, like tliose of some Rails, about a dozen, subelliptical, 2.30 X 1-70 on an averaee but varyinu' mncli, drab or bufTy, s])otted and S[dashed with brown and neutral tints.",
+     "text": "This remarkable bird lives in marshes like a Rail, and is noted for its hoarse vociferation; the nest is built on the ground or near it, in masses of reeds, grassy hummocks, or low thick bushes; the eggs are indefinitely numerous, like those of some Rails, about a dozen, subelliptical, 2.30 × 1.70 on an average but varying much, drab or buffy, spotted and splashed with brown and neutral tints.",
+     "differences": [
+      {
+       "text_layer": "a Hail,",
+       "scan": "a Rail,"
+      },
+      {
+       "text_layer": "vociferati<m; tlie",
+       "scan": "vociferation; the"
+      },
+      {
+       "text_layer": "near it. in inassis of",
+       "scan": "near it, in masses of"
+      },
+      {
+       "text_layer": "like tliose",
+       "scan": "like those"
+      },
+      {
+       "text_layer": "2.30 X 1-70",
+       "scan": "2.30 × 1.70"
+      },
+      {
+       "text_layer": "averaee",
+       "scan": "average"
+      },
+      {
+       "text_layer": "varyinu' mncli,",
+       "scan": "varying much,"
+      },
+      {
+       "text_layer": "bufTy, s])otted and S[dashed",
+       "scan": "buffy, spotted and splashed"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric02coue/page/n328/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric02coue/page/n328/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 8 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "range1",
+   "kind": "quotation",
+   "volume": "coues1903-2",
+   "leaf": 329,
+   "page": "849",
+   "lines": [
+    [
+     329,
+     40
+    ],
+    [
+     329,
+     41
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 329,
+     "page": "849",
+     "text_layer": "Florida, some of the West Indies, and S. to Central America.",
+     "text": "Florida, some of the West Indies, and S. to Central America.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric02coue/page/n328/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric02coue/page/n328/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "len",
+   "kind": "number",
+   "volume": "coues1903-2",
+   "leaf": 329,
+   "page": "849",
+   "lines": [
+    [
+     329,
+     39
+    ],
+    [
+     329,
+     39
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 329,
+     "page": "849",
+     "text_layer": "Length 24.00-28.00",
+     "text": "Length 24.00–28.00",
+     "differences": [
+      {
+       "text_layer": "24.00-28.00",
+       "scan": "24.00–28.00"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric02coue/page/n328/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric02coue/page/n328/mode/1up"
+   ],
+   "label": "Length",
+   "value": "24.00–28.00",
+   "unit": "inches",
+   "conversion": {
+    "unit": "cm",
+    "factor": 2.54,
+    "decimals": 1,
+    "value": "61.0–71.1",
+    "how": "1 inch = 2.54 cm"
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "ext",
+   "kind": "number",
+   "volume": "coues1903-2",
+   "leaf": 329,
+   "page": "849",
+   "lines": [
+    [
+     329,
+     39
+    ],
+    [
+     329,
+     39
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 329,
+     "page": "849",
+     "text_layer": "extent 40.00-44. (K»",
+     "text": "extent 40.00–44.00",
+     "differences": [
+      {
+       "text_layer": "40.00-44. (K»",
+       "scan": "40.00-44.00"
+      },
+      {
+       "text_layer": "40.00-44.00",
+       "scan": "40.00–44.00"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric02coue/page/n328/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric02coue/page/n328/mode/1up"
+   ],
+   "label": "Extent",
+   "value": "40.00–44.00",
+   "unit": "inches",
+   "conversion": {
+    "unit": "cm",
+    "factor": 2.54,
+    "decimals": 1,
+    "value": "101.6–111.8",
+    "how": "1 inch = 2.54 cm"
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 2 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  }
+ ],
+ "page": {
+  "new_layout": {
+   "all": {
+    "items": [
+     "size1",
+     "nest1",
+     "range1",
+     "len",
+     "ext"
+    ]
+   }
+  }
+ },
+ "left_out": [],
+ "dropped": [
+  {
+   "item": "range1",
+   "leaf": 329,
+   "parts": [
+    [
+     "Aramus scolopaceus, of",
+     "American bird."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  "size2"
+ ],
+ "uses": [
+  "size1",
+  "nest1",
+  "range1",
+  "len",
+  "ext"
+ ]
+}

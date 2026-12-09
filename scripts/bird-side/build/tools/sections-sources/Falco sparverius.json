@@ -1,0 +1,26 @@
+{
+ "bird": "Falco sparverius",
+ "files": {
+  "sections/wikipedia/American_kestrel.html": {
+   "url": "https://en.wikipedia.org/wiki/American_kestrel",
+   "fetched": "2026-12-07T12:28:34Z",
+   "bytes": 475425,
+   "sha256": "13b964da9c859ce6838dc6250e7aaa2995af21f1f9b856990abb8979e0e335aa",
+   "licence": "CC BY-SA 4.0"
+  },
+  "sections/wikidata/Q651545.json": {
+   "url": "https://www.wikidata.org/wiki/Special:EntityData/Q651545.json",
+   "fetched": "2026-12-05T02:35:23Z",
+   "bytes": 169892,
+   "sha256": "d2d452f2b3250815e22eedb15787f9a8be5069a007453ed48dceff688d37dff1",
+   "licence": "CC0 1.0"
+  },
+  "sections/wikidata/Q651545.html": {
+   "url": "https://www.wikidata.org/wiki/Q651545",
+   "fetched": "2026-12-07T12:28:50Z",
+   "bytes": 621687,
+   "sha256": "679ab4b49d5fe4bd78fb85cc3e3d45e7a13dffa85d4fc5463d50dcb936649f4b",
+   "licence": "CC0 1.0"
+  }
+ }
+}

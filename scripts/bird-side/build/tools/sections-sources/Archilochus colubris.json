@@ -1,0 +1,26 @@
+{
+ "bird": "Archilochus colubris",
+ "files": {
+  "sections/wikipedia/Ruby-throated_hummingbird.html": {
+   "url": "https://en.wikipedia.org/wiki/Ruby-throated_hummingbird",
+   "fetched": "2026-12-07T12:34:47Z",
+   "bytes": 305177,
+   "sha256": "c4788f7bbe035cf087f212207461ecdb1f25b3f6ea1f734cd0b4022d47782732",
+   "licence": "CC BY-SA 4.0"
+  },
+  "sections/wikidata/Q834843.json": {
+   "url": "https://www.wikidata.org/wiki/Special:EntityData/Q834843.json",
+   "fetched": "2026-12-05T02:46:27Z",
+   "bytes": 151625,
+   "sha256": "f8ed58c9c6ba2220a9505b5724021c0cc01fd82a3824b802de9eb5ce80bab93f",
+   "licence": "CC0 1.0"
+  },
+  "sections/wikidata/Q834843.html": {
+   "url": "https://www.wikidata.org/wiki/Q834843",
+   "fetched": "2026-12-07T12:35:03Z",
+   "bytes": 551560,
+   "sha256": "851e7ae76a0b4f74b6e567b0a17cb1072ce6dc4906af22cbf85fd99760d46f83",
+   "licence": "CC0 1.0"
+  }
+ }
+}

@@ -1,0 +1,921 @@
+{
+ "schema": "bird-side/1",
+ "scientific": "Cardinalis sinuatus",
+ "common": "Pyrrhuloxia",
+ "card": {
+  "id": 592,
+  "common": "Pyrrhuloxia",
+  "set": "promoUS",
+  "points": 1.0,
+  "wingspan_cm": 28,
+  "egg_limit": 2.0,
+  "nest": "bowl",
+  "habitats": [
+   "grassland"
+  ],
+  "food": {
+   "invertebrate": 1,
+   "seed": 1,
+   "fruit": 1
+  },
+  "food_or": true,
+  "food_alt": false,
+  "continents": [
+   "North America",
+   "Central America"
+  ],
+  "fact_line": "Also called the desert cardinal, this songbird eats grass seeds, cactus fruit, and insects.",
+  "power": "Reset the birdfeeder and gain all [seed], if available. For each [die] remaining in the birdfeeder, tuck 1 [card] from the deck behind this bird.",
+  "color": "white",
+  "predator": false,
+  "from": "the site’s repository (github.com/navarog/wingsearch), src/assets/data/master.json at commit a9ccdc7 of its master branch (4 Dec 2026, 18:32 UTC)"
+ },
+ "names": [],
+ "headings": [
+  {
+   "id": "s",
+   "volume": "cassin1856",
+   "leaf": 388,
+   "page": "204",
+   "lines": [
+    [
+     388,
+     0
+    ],
+    [
+     388,
+     2
+    ]
+   ],
+   "parts": [
+    {
+     "leaf": 388,
+     "page": "204",
+     "text_layer": "CAEDINALIS SINUATUS. — Bonaparte. The Texan Cardinal Bird. PLATE XXXIII. Male and Female.",
+     "text": "CARDINALIS SINUATUS. — Bonaparte. The Texan Cardinal Bird. PLATE XXXIII. Male and Female.",
+     "differences": [
+      {
+       "text_layer": "CAEDINALIS",
+       "scan": "CARDINALIS"
+      }
+     ]
+    }
+   ],
+   "level": "species",
+   "speaks_of": "Cardinalis sinuatus, “The Texan Cardinal Bird”: the card's bird under its older English name",
+   "scan": "https://archive.org/details/illustrationsofb00cass/page/n281/mode/1up",
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  }
+ ],
+ "items": [
+  {
+   "id": "range16",
+   "kind": "quotation",
+   "volume": "cassin1856",
+   "leaf": 388,
+   "page": "204",
+   "lines": [
+    [
+     388,
+     3
+    ],
+    [
+     388,
+     6
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 388,
+     "page": "204",
+     "text_layer": "one of the most delicately colored of the many fine-pluraaged birds ■which inhabit the southwestern countries of this Republic, and it is another of the birds of Mexico whose range of locality northwardly extends to within the limits of the United States.",
+     "text": "one of the most delicately colored of the many fine-plumaged birds which inhabit the southwestern countries of this Republic, and it is another of the birds of Mexico whose range of locality northwardly extends to within the limits of the United States.",
+     "differences": [
+      {
+       "text_layer": "fine-pluraaged",
+       "scan": "fine-plumaged"
+      },
+      {
+       "text_layer": "■which",
+       "scan": "which"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/illustrationsofb00cass/page/n281/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustrationsofb00cass/page/n281/mode/1up"
+   ],
+   "cut": {
+    "start": true,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 2 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "range2",
+   "kind": "quotation",
+   "volume": "cassin1856",
+   "leaf": 388,
+   "page": "204",
+   "lines": [
+    [
+     388,
+     6
+    ],
+    [
+     388,
+     8
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 388,
+     "page": "204",
+     "text_layer": "Our bird is, however, resident in Texas, or of but limited migration during the coldest season.",
+     "text": "Our bird is, however, resident in Texas, or of but limited migration during the coldest season.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/illustrationsofb00cass/page/n281/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustrationsofb00cass/page/n281/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "habits1",
+   "kind": "quotation",
+   "volume": "cassin1856",
+   "leaf": 388,
+   "page": "204",
+   "lines": [
+    [
+     388,
+     11
+    ],
+    [
+     388,
+     16
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 388,
+     "page": "204",
+     "text_layer": "Though not very closely resembling the beautiful Cardinal bird of the Northern States [Cardinalis virginianui), its general form, particularly its lengthened and handsome crest and long tail, are strictly similar, and its habits are of the same general character. The bill, however, in the present species will be found to be singularly different from that of any other bird of this genus.",
+     "text": "Though not very closely resembling the beautiful Cardinal bird of the Northern States (Cardinalis virginianus), its general form, particularly its lengthened and handsome crest and long tail, are strictly similar, and its habits are of the same general character. The bill, however, in the present species will be found to be singularly different from that of any other bird of this genus.",
+     "differences": [
+      {
+       "text_layer": "[Cardinalis virginianui)",
+       "scan": "(Cardinalis virginianus)"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/illustrationsofb00cass/page/n281/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustrationsofb00cass/page/n281/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "range6",
+   "kind": "quotation",
+   "volume": "cassin1856",
+   "leaf": 388,
+   "page": "204",
+   "lines": [
+    [
+     388,
+     35
+    ],
+    [
+     388,
+     37
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 388,
+     "page": "204",
+     "text_layer": "The bird now before the reader was originally described as a bird of Mexico, in the Proceedings of the Zoological Society of London, by Charles Lucian Bonaparte, Prince of Canino",
+     "text": "The bird now before the reader was originally described as a bird of Mexico, in the Proceedings of the Zoological Society of London, by Charles Lucian Bonaparte, Prince of Canino",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/illustrationsofb00cass/page/n281/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustrationsofb00cass/page/n281/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": true
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "range7",
+   "kind": "quotation",
+   "volume": "cassin1856",
+   "leaf": 393,
+   "page": "205",
+   "lines": [
+    [
+     393,
+     1
+    ],
+    [
+     393,
+     2
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 393,
+     "page": "205",
+     "text_layer": "His specimens were obtained near the city of Mexico.",
+     "text": "His specimens were obtained near the city of Mexico.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/illustrationsofb00cass/page/n284/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustrationsofb00cass/page/n284/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "range8",
+   "kind": "quotation",
+   "volume": "cassin1856",
+   "leaf": 393,
+   "page": "205",
+   "lines": [
+    [
+     393,
+     3
+    ],
+    [
+     393,
+     4
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 393,
+     "page": "205",
+     "text_layer": "Within the limits of the United States, this species was first observed by Capt. J. P. McCown, of the United States Army, at Ringgold Barracks, in Texas.",
+     "text": "Within the limits of the United States, this species was first observed by Capt. J. P. McCown, of the United States Army, at Ringgold Barracks, in Texas.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/illustrationsofb00cass/page/n284/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustrationsofb00cass/page/n284/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "habitat2",
+   "kind": "quotation",
+   "volume": "cassin1856",
+   "leaf": 393,
+   "page": "205",
+   "lines": [
+    [
+     393,
+     27
+    ],
+    [
+     393,
+     30
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 393,
+     "page": "205",
+     "text_layer": "we observed the first specimen of this bird but little beyond the crossing of the San Pedro river.",
+     "text": "we observed the first specimen of this bird but little beyond the crossing of the San Pedro river.",
+     "differences": []
+    },
+    {
+     "leaf": 393,
+     "page": "205",
+     "text_layer": "perched on a bush, and seemed weary and lost, and was probably a wanderer, as no more were observed until we reached El Paso.",
+     "text": "perched on a bush, and seemed weary and lost, and was probably a wanderer, as no more were observed until we reached El Paso.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/illustrationsofb00cass/page/n284/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustrationsofb00cass/page/n284/mode/1up"
+   ],
+   "by": "Dr A. L. Heermann, in his Journal, as Cassin transcribes him",
+   "cut": {
+    "start": true,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "habits3",
+   "kind": "quotation",
+   "volume": "cassin1856",
+   "leaf": 393,
+   "page": "205",
+   "lines": [
+    [
+     393,
+     30
+    ],
+    [
+     393,
+     33
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 393,
+     "page": "205",
+     "text_layer": "At this place, in the vicinity of the habitations of man, we found it quite common, frequenting the hedges and trees, and continued to see it occasionally on our road until we left civilization behind us.",
+     "text": "At this place, in the vicinity of the habitations of man, we found it quite common, frequenting the hedges and trees, and continued to see it occasionally on our road until we left civilization behind us.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/illustrationsofb00cass/page/n284/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustrationsofb00cass/page/n284/mode/1up"
+   ],
+   "by": "Dr A. L. Heermann, in his Journal, as Cassin transcribes him",
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "food1",
+   "kind": "quotation",
+   "volume": "cassin1856",
+   "leaf": 393,
+   "page": "205",
+   "lines": [
+    [
+     393,
+     33
+    ],
+    [
+     393,
+     35
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 393,
+     "page": "205",
+     "text_layer": "Raising its crest erect as it moves actively about in search of food, it emits at intervals a clear, plaintive whistle, varied by a few detached notes.",
+     "text": "Raising its crest erect as it moves actively about in search of food, it emits at intervals a clear, plaintive whistle, varied by a few detached notes.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/illustrationsofb00cass/page/n284/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustrationsofb00cass/page/n284/mode/1up"
+   ],
+   "by": "Dr A. L. Heermann, in his Journal, as Cassin transcribes him",
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "habitat4",
+   "kind": "quotation",
+   "volume": "cassin1856",
+   "leaf": 393,
+   "page": "205",
+   "lines": [
+    [
+     393,
+     35
+    ],
+    [
+     393,
+     36
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 393,
+     "page": "205",
+     "text_layer": "It is said to be quite common on the Rio Grande river and in Mexico.",
+     "text": "It is said to be quite common on the Rio Grande river and in Mexico.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/illustrationsofb00cass/page/n284/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustrationsofb00cass/page/n284/mode/1up"
+   ],
+   "by": "Dr A. L. Heermann, in his Journal, as Cassin transcribes him",
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "range12",
+   "kind": "quotation",
+   "volume": "cassin1856",
+   "leaf": 393,
+   "page": "205",
+   "lines": [
+    [
+     393,
+     37
+    ],
+    [
+     393,
+     40
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 393,
+     "page": "205",
+     "text_layer": "This species was also found in Texas by Mr. John H. Clark, zoologist, attached to the Mexican boundary surveying party. In Mexico, particularly in the States of Tamaulipas and Nueva Leon, Lieut. Couch observed it in considerable numbers.",
+     "text": "This species was also found in Texas by Mr. John H. Clark, zoologist, attached to the Mexican boundary surveying party. In Mexico, particularly in the States of Tamaulipas and Nueva Leon, Lieut. Couch observed it in considerable numbers.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/illustrationsofb00cass/page/n284/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustrationsofb00cass/page/n284/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "number1",
+   "kind": "number",
+   "volume": "cassin1856",
+   "leaf": 394,
+   "page": "206",
+   "lines": [
+    [
+     394,
+     16
+    ],
+    [
+     394,
+     16
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 394,
+     "page": "206",
+     "text_layer": "Total length of skin, about 8 inches",
+     "text": "Total length of skin, about 8 inches",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/illustrationsofb00cass/page/n285/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/illustrationsofb00cass/page/n285/mode/1up"
+   ],
+   "label": "Total length of skin",
+   "value": "8",
+   "unit": "inches",
+   "qualifier": "about",
+   "conversion": {
+    "unit": "cm",
+    "factor": 2.54,
+    "decimals": 1,
+    "value": "20.3",
+    "how": "1 inch = 2.54 cm"
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "name1",
+   "kind": "quotation",
+   "volume": "cassin1856",
+   "leaf": 394,
+   "page": "206",
+   "lines": [
+    [
+     394,
+     31
+    ],
+    [
+     394,
+     35
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 394,
+     "page": "206",
+     "text_layer": "This beautiful species, though in general form and appearance presenting the characters of Cardinalis, is quite different in the form of the bill, and has been placed by the distinguished and accomplished naturalist who first described it (the Prince of Canino) in a subdivision which he names Pyrrhuloxia",
+     "text": "This beautiful species, though in general form and appearance presenting the characters of Cardinalis, is quite different in the form of the bill, and has been placed by the distinguished and accomplished naturalist who first described it (the Prince of Canino) in a subdivision which he names Pyrrhuloxia",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/illustrationsofb00cass/page/n285/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/illustrationsofb00cass/page/n285/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": true
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "range15",
+   "kind": "quotation",
+   "volume": "cassin1856",
+   "leaf": 394,
+   "page": "206",
+   "lines": [
+    [
+     394,
+     36
+    ],
+    [
+     394,
+     38
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 394,
+     "page": "206",
+     "text_layer": "It appears to be restricted to Mexico and the southern part of Texas, though its northern range may yet be ascertained to extend farther than at present known.",
+     "text": "It appears to be restricted to Mexico and the southern part of Texas, though its northern range may yet be ascertained to extend farther than at present known.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/illustrationsofb00cass/page/n285/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/illustrationsofb00cass/page/n285/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  }
+ ],
+ "page": {
+  "new_layout": {
+   "all": {
+    "items": [
+     "range16",
+     "range2",
+     "habits1",
+     "range6",
+     "range7",
+     "range8",
+     "habitat2",
+     "habits3",
+     "food1",
+     "habitat4",
+     "range12",
+     "number1",
+     "name1",
+     "range15"
+    ]
+   }
+  }
+ },
+ "left_out": [],
+ "dropped": [
+  {
+   "item": "voice1",
+   "leaf": 388,
+   "parts": [
+    [
+     "The bill, however,",
+     "this genus."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "range3",
+   "leaf": 388,
+   "parts": [
+    [
+     "The group of",
+     "Central America."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "voice2",
+   "leaf": 388,
+   "parts": [
+    [
+     "In addition to",
+     "as songsters."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "range4",
+   "leaf": 388,
+   "parts": [
+    [
+     "The Cardinal bird,",
+     "the Atlantic."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "habitat1",
+   "leaf": 388,
+   "parts": [
+    [
+     "It inhabits, for",
+     "of water-courses."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "habits2",
+   "leaf": 388,
+   "parts": [
+    [
+     "The male, on",
+     "handsome bird."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "range5",
+   "leaf": 388,
+   "parts": [
+    [
+     "The colors of",
+     "throat black."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "voice3",
+   "leaf": 388,
+   "parts": [
+    [
+     "In Mexico, there",
+     "black throat."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "range9",
+   "leaf": 393,
+   "parts": [
+    [
+     "J. P. McCown,",
+     "in Texas."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "voice4",
+   "leaf": 393,
+   "parts": [
+    [
+     "To Captain McCown",
+     "the river."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "range11",
+   "leaf": 393,
+   "parts": [
+    [
+     "I cannot speak",
+     "very limited."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "voice5",
+   "leaf": 393,
+   "parts": [
+    [
+     "It is a gay,",
+     "easily approached."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "voice6",
+   "leaf": 393,
+   "parts": [
+    [
+     "Its voice and",
+     "Northern States."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "nest1",
+   "leaf": 393,
+   "parts": [
+    [
+     "I never saw its",
+     "in Texas.\""
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "habitat3",
+   "leaf": 393,
+   "parts": [
+    [
+     "It was in a dry",
+     "El Paso."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "range13",
+   "leaf": 393,
+   "parts": [
+    [
+     "In Mexico, particularly",
+     "Leon, Lieut."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "range14",
+   "leaf": 394,
+   "parts": [
+    [
+     "About the size",
+     "erectile feathers."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "size1",
+   "leaf": 394,
+   "parts": [
+    [
+     "Total length of",
+     "4J inches."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "range10",
+   "leaf": 393,
+   "parts": [
+    [
+     "Since that period,",
+     "of Texas."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  }
+ ],
+ "uses": [
+  "range16",
+  "range2",
+  "habits1",
+  "range6",
+  "range7",
+  "range8",
+  "habitat2",
+  "habits3",
+  "food1",
+  "habitat4",
+  "range12",
+  "number1",
+  "name1",
+  "range15"
+ ]
+}

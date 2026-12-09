@@ -1,0 +1,33 @@
+{
+ "bird": "Melopsittacus undulatus",
+ "fills": [
+  {
+   "area": "AUS",
+   "kind": "lives",
+   "words": "In all probability it is generally dispersed over the central parts of Australia; in the whole of the southern portion it is migratory",
+   "fact": "map1"
+  }
+ ],
+ "not_drawn": [
+  {
+   "words": "Brezi, to the north of the Liverpool Plains",
+   "why": "a place and some plains; no area of the map’s set has either name",
+   "fact": "nd1"
+  },
+  {
+   "words": "the Mokai; and on crossing the plains between that river and the Peel, in the direction of the Turi Mountain",
+   "why": "two rivers, the plains between them and a mountain; no area of the map’s set has any of these names",
+   "fact": "nd2"
+  },
+  {
+   "words": "to more northern latitudes",
+   "why": "a direction, not a land",
+   "fact": "nd3"
+  },
+  {
+   "words": "the numbers of this bird in England",
+   "why": "a land across the sea from Australia, named for birds that ships brought there, not for wild ones",
+   "fact": "nd4"
+  }
+ ]
+}

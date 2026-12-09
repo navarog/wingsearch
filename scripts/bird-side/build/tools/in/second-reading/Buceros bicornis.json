@@ -1,0 +1,74 @@
+{
+ "about": "answers of the second reading, one per part (item id, then the number of the part), each with the words that were given",
+ "entries": {
+  "s-1": {
+   "same": true,
+   "words": "1051. Dichoceros bicornis. The Great Hornbill."
+  },
+  "size2-1": {
+   "same": true,
+   "note": "Raised points in 2·9 and 10·5 as in the words; the print spaces before its semicolons (width of spaces not counted).",
+   "words": "Length about 52 inches; tail 15; wing 20; tarsus 2·9; bill from gape to point in a straight line 10·5."
+  },
+  "number1-1": {
+   "same": true,
+   "words": "Length about 52 inches"
+  },
+  "size3-1": {
+   "same": true,
+   "words": "Females rather less, wing 18; bill from gape 9."
+  },
+  "size4-1": {
+   "same": true,
+   "note": "Acute accents on Sahyádri and Gháts are in the print; dots of several i are worn off (Comorin, this bird is, Indian) but the letters are certain.",
+   "words": "Along the Sahyádri or Western Gháts from the neighbourhood of Bombay to Cape Comorin; this bird is unknown elsewhere in the Indian Peninsula, and is wanting in Ceylon, but is found throughout the Himalayas as far west as Kumaun, up to about 5000 feet; and is generally distributed in Assam, Cachar, Tipperah, and other countries between Assam and Burma, throughout Burma, the Malay Peninsula, and Sumatra."
+  },
+  "habitat1-1": {
+   "same": false,
+   "differences": [
+    {
+     "words_have": "high trees, it appears",
+     "picture_has": "high trees , it appears (a comma-shaped mark standing off from 'trees' by a space, the way this print sets a semicolon; no upper dot visible)",
+     "class": "punctuation"
+    }
+   ],
+   "note": "Not certain. The mark after 'trees' shows only the lower, comma-shaped part, but it stands a full space away from the word, whereas the commas of the same lines sit tight against their words and the semicolons of this page are set off by a space. The dots of the i in the same line (Indian, it, is) are worn away, so the upper dot of a semicolon may have been lost in the same way. It looks like 'trees ;' with the dot gone; I cannot confirm the comma of the words. All letters agree.",
+   "words": "Like the other large Indian and Burmese Hornbills this is a forest bird, and generally keeps to high trees, it appears never to descend to the ground.",
+   "then": "corrected: looked at the place on the picture of the page, enlarged: the mark after “trees” is comma-shaped and stands a space off the word, as this page sets its semicolons, and the scan has lost the dots of the line’s i’s; which mark the print has cannot be told, so the passage now ends before the mark and begins again after it, and no fix stands on it; read again after the correction: the same",
+   "read_again": {
+    "same": true,
+    "note": "Print reads 'Like the other large Indian and Burmese Hornbills this is a forest bird, and generally keeps to high trees'. The second i of 'Indian' is printed without its dot (worn type, looks like a dotless i); the stem is an i and nothing else. After 'trees' the print has a space and a mark that looks like a comma (possibly a semicolon whose upper point did not print); it stands after the last word given and was not compared.",
+    "words": "Like the other large Indian and Burmese Hornbills this is a forest bird, and generally keeps to high trees"
+   }
+  },
+  "habits1-1": {
+   "same": true,
+   "note": "Dots of several i are worn off (wings, sailing, motionless, flapping, predominates); letters certain.",
+   "words": "Its flight is an alternation of a series of flappings of the wings and of sailing along with the wings motionless, but the flapping predominates and the flight is less undulating than in many Hornbills."
+  },
+  "habits2-1": {
+   "same": true,
+   "note": "'Some-times' is divided at the line end in the print; one word.",
+   "words": "Sometimes this bird is found in pairs, more often in flocks of from five to twenty or more."
+  },
+  "food1-1": {
+   "same": true,
+   "note": "Curly apostrophe in bird’s as in the words; dots of i worn off in Tickell, with, Hornbills, air, letters certain.",
+   "words": "The food consists mainly of fruit, but insects and lizards are also eaten, as Tickell has shown; the fruit or other food, as with many other Hornbills, is tossed in the air and allowed to fall into the bird’s throat."
+  },
+  "nest1-1": {
+   "same": true,
+   "note": "Raised points in 2·62 and 1·88 as in the words.",
+   "words": "The eggs, usually two or three in number, are laid about April in the Himalayas, but in February in Tenasserim, Kanara, and Travancore, and measure about 2·62 by 1·88."
+  },
+  "voice1-1": {
+   "same": true,
+   "words": "Wherever it is found, it makes its presence known by the great noise produced by its wings in flying, a sound that may be often heard a mile away."
+  },
+  "habitat1-2": {
+   "same": true,
+   "note": "Print reads 'it appears never to descend to the ground.' The i of the first word 'it' is printed without its dot (worn type, looks like a dotless i); the stem is an i and nothing else. The full stop after 'ground' is clear.",
+   "words": "it appears never to descend to the ground."
+  }
+ }
+}

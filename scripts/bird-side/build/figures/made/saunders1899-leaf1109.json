@@ -1,0 +1,51 @@
+{
+ "id": "saunders1899-leaf1109",
+ "volume": "saunders1899",
+ "leaf": 1109,
+ "page": "741",
+ "page_from": "the scan data",
+ "source": "illustratedmanua00saun/n1106_w1200.jpg",
+ "source_sha256": "42149472f2adb3686c84daa1e21e59c741d745598dc19e804553ea8421fae7ac",
+ "source_size": [
+  1843,
+  3116
+ ],
+ "box_set_by_eye": [
+  41,
+  227,
+  1605,
+  1256
+ ],
+ "cut": [
+  41,
+  227,
+  1605,
+  1256
+ ],
+ "cut_out": [],
+ "edge_check": {
+  "where": "inside the cut",
+  "dark_share": {
+   "left": 0.0,
+   "right": 0.0,
+   "top": 0.0,
+   "bottom": 0.0
+  },
+  "limit": 0.0015,
+  "result": "paper on all four sides"
+ },
+ "file": "saunders1899-leaf1109.webp",
+ "size": [
+  640,
+  421
+ ],
+ "bytes": 41100,
+ "scan": "https://archive.org/details/illustratedmanua00saun/page/n1106/mode/1up",
+ "lettering": "none read",
+ "ground": {
+  "holds": true,
+  "says": "published in London in 1899; the maker is not named (not named in the book; no name was read on the cut)",
+  "makers": [],
+  "published": 1899
+ }
+}

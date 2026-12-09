@@ -1,0 +1,63 @@
+{
+ "about": "answers of the second reading, one per part (item id, then the number of the part), each with the words that were given",
+ "entries": {
+  "s-1": {
+   "same": true,
+   "words": "54. PAROARIA CUCULLATA (Lath.). (CARDINAL FINCH.)"
+  },
+  "size1-1": {
+   "same": true,
+   "note": "The three decimal points (8·0, 4·0, 3·5) are raised points in the print, as in the words. The picture runs on with 'Female' after the last word given.",
+   "words": "Description.—Above grey; wing- and tail-feathers blackish grey; head all round, crest, and throat brilliant scarlet, the scarlet extending downwards to the chest; below white, the white colour extending up the sides of the neck; nape spotted with white: total length 8·0 inches, wing 4·0, tail 3·5."
+  },
+  "number1-1": {
+   "same": true,
+   "note": "Raised point in 8·0 in the print, as in the words.",
+   "words": "total length 8·0 inches"
+  },
+  "voice1-1": {
+   "same": true,
+   "note": "The apostrophe in 'listener’s' is a curly one in the print, as in the words.",
+   "words": "The song has little variety, but is remarkably loud, and has that cheerful ring which most people admire in their caged pets, possibly because it produces the idea in the listener’s mind that the songster is glad to be a prisoner."
+  },
+  "habits1-1": {
+   "same": true,
+   "words": "This large supply of caged birds comes from South Brazil, Paraguay, and the north-eastern part of the Argentine country, where the Cardinals are most abundant and unite in large flocks."
+  },
+  "nest1-1": {
+   "same": true,
+   "words": "Probably they are not snared, but taken when young from the nest, as most of the birds exposed for sale are in immature plumage."
+  },
+  "range1-1": {
+   "same": true,
+   "words": "The Cardinal in a wild state is found as far south as the province of Buenos Ayres, but it is there a scarce bird."
+  },
+  "nest2-1": {
+   "same": true,
+   "note": "The print divides 'vine-' / 'tendrils' at a line end, so the picture cannot show whether the hyphen belongs to the word (vine-tendrils, as the words have it) or only to the line division (vinetendrils). 'horse-hair' has its hyphen within the line.",
+   "words": "It breeds, Mr. Gibson writes, at the end of October, and makes a shallow nest of twigs, vine-tendrils, and horse-hair."
+  },
+  "nest3-1": {
+   "same": true,
+   "words": "The eggs are four; ground-colour white or tinged with faint brown or greenish, and spotted with brown, more densely at the large end."
+  },
+  "range2-1": {
+   "same": true,
+   "note": "The print has the italic 'Hab.' before the words given.",
+   "words": "Bolivia, Paraguay, and Argentina."
+  },
+  "habits2-1": {
+   "same": true,
+   "words": "This well-known species is perhaps the finest Finch the Argentines have."
+  },
+  "size2-1": {
+   "same": true,
+   "words": "The entire upper plumage is clear grey, the under surface pure white; but its chief glory is its crest, which, with the anterior part of the head and the throat, is of the most vivid scarlet."
+  },
+  "habits3-1": {
+   "same": true,
+   "note": "The acute accent of 'ménage' (italic in the print) is there, as in the words.",
+   "words": "As a cage-bird this Finch enjoys an extraordinary popularity; and a stranger in Buenos Ayres, seeing the numbers that are exposed for sale by the bird-dealers in the markets of that city, might fancy that a Cardinal in a cage is considered a necessary part of the ménage of every house in the country."
+  }
+ }
+}

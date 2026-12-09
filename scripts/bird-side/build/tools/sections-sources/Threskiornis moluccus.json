@@ -1,0 +1,40 @@
+{
+ "bird": "Threskiornis moluccus",
+ "files": {
+  "sections/wikipedia/Australian_white_ibis.html": {
+   "url": "https://en.wikipedia.org/wiki/Australian_white_ibis",
+   "fetched": "2026-12-07T14:02:19Z",
+   "bytes": 322173,
+   "sha256": "b30ad57734bbc7f97bc8f86c6498debfac9e9af680c3f0feca9db115e8c136b2",
+   "licence": "CC BY-SA 4.0"
+  },
+  "sections/wikidata/Q667540.json": {
+   "url": "https://www.wikidata.org/wiki/Special:EntityData/Q667540.json",
+   "fetched": "2026-12-05T03:11:42Z",
+   "bytes": 123146,
+   "sha256": "2c0489925793667a89c12e6500d092f6dd95d9d3d9f072322d9640940305c3e7",
+   "licence": "CC0 1.0"
+  },
+  "sections/wikidata/Q667540.html": {
+   "url": "https://www.wikidata.org/wiki/Q667540",
+   "fetched": "2026-12-07T14:02:29Z",
+   "bytes": 446921,
+   "sha256": "b49d5b1e3ce6be2a4c589f85cd05873ff98c1d720e3a7a32802542d7ffe1d7d7",
+   "licence": "CC0 1.0"
+  },
+  "sections/wikidata/Q55111899.json": {
+   "url": "https://www.wikidata.org/wiki/Special:EntityData/Q55111899.json",
+   "fetched": "2026-12-05T02:59:11Z",
+   "bytes": 22962,
+   "sha256": "a88f917003b36c1fb41597321fd02f1f69d5985ba70e8c7af6475275168d9932",
+   "licence": "CC0 1.0"
+  },
+  "sections/wikidata/Q55111899.html": {
+   "url": "https://www.wikidata.org/wiki/Q55111899",
+   "fetched": "2026-12-07T14:02:24Z",
+   "bytes": 128827,
+   "sha256": "53f9fe7fe472c3b1559d07260391fb6705d879c8eba7657f194d9d3e28686d4b",
+   "licence": "CC0 1.0"
+  }
+ }
+}

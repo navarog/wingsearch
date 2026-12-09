@@ -1,0 +1,872 @@
+{
+ "about": "A second reader’s verdict on every line, note, title and name of a page in sections. Each reading is held to the very words read: “key_sha256” is the SHA-256 of the line, then “ ⟵ ”, then the words it rests on joined by “ ¦ ” (sections.reading_key); the generator makes those words anew from the pinned sources and looks the hash up. “rests_on” names where those words stand. The grounds themselves are not kept (they may be sentences of Wikipedia’s); a reader’s note is kept with any row of five words or more of such a sentence cut short. Written by tools/sections_readings.py.",
+ "readings": [
+  {
+   "bird": "Melopsittacus undulatus",
+   "fact": "lead1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "This small parrot with a long tail is native to Australia. Around the world people keep it as a pet, and it can copy human speech.",
+   "key_sha256": "d8cc972afe38b1be5a5c3a5611f5f337194d67f09562fbf18ef8cde593074491",
+   "note": "Matches \"a small, long […]\" and \"popular pets around […]\".",
+   "rests_on": [
+    "wp:lead/p1/s1",
+    "wp:lead/p3/s2"
+   ]
+  },
+  {
+   "bird": "Melopsittacus undulatus",
+   "fact": "len",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "A wild bird’s length, on average: 18 cm",
+   "key_sha256": "24e90d77de643ca9873772ce6cd1bfb56b49f4e2fc41f10148464905cc2b02dd",
+   "note": "\"Wild budgerigars average […]\"; the line keeps the number, the unit and the hedge \"on average\".",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Melopsittacus undulatus",
+   "fact": "span",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "A wild bird’s wings, spread: 30 cm",
+   "key_sha256": "f8f7af01399e90a2933dc8e1f4f0bf9149190bbbb784995b561e3e577a7a2d38",
+   "note": "The sentence reads \"Wild budgerigars average […]\", so \"average\" seems to govern the wingspan too. The line drops that hedge, though the length line keeps it.",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Melopsittacus undulatus",
+   "fact": "pet1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Among the world’s pets it comes third for popularity: only dogs and cats are ahead of it.",
+   "key_sha256": "64446ee9b74a94391c8f311ce611a7af99818ec73e2f7ad651327cb1b55aed7d",
+   "note": "\"the third most […]\".",
+   "rests_on": [
+    "wp:lead/p3/s3"
+   ]
+  },
+  {
+   "bird": "Melopsittacus undulatus",
+   "fact": "pet1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Kept birds live 7.8 years on average. Some are reported to have reached 15–21 years.",
+   "key_sha256": "e49bc118d088770a3cf02d53c567bac3062fcb33d065e518875dcc28caa8cfb7",
+   "note": "\"In captivity, budgerigars […]\"; the hedge \"reported\" is kept.",
+   "rests_on": [
+    "wp:Aviculture/p5/s4"
+   ]
+  },
+  {
+   "bird": "Melopsittacus undulatus",
+   "fact": "wild1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In the wild it is a nomad. Flocks move on when conditions change, going where there is food and water.",
+   "key_sha256": "32cb26e6c86a62db67d83587d369509c8fda047131bd6b181e736577101acd3a",
+   "note": "\"nomadic and flocks […]\" and \"nomadic movement of […]\".",
+   "rests_on": [
+    "wp:Ecology/p1/s1",
+    "wp:Ecology/p1/s4"
+   ]
+  },
+  {
+   "bird": "Melopsittacus undulatus",
+   "fact": "w",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "How heavy, a wild bird: 30–40 g",
+   "key_sha256": "4798bf72b58cd418dbdfb9947977c5a57b31e1317909eeadccdd04889a8c09ce",
+   "note": "\"weigh 30–40 grams\" is said of wild budgerigars; the number, the unit and the span match.",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Melopsittacus undulatus",
+   "fact": "look1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wild birds are green and yellow. Black markings shaped like scallops cover the nape, the back and the wings.",
+   "key_sha256": "3f915f44d8039bafae308442a72e151aa7cafcc3c1589e3cf7e96436f0b48cc9",
+   "note": "\"Naturally, the species […]\".",
+   "rests_on": [
+    "wp:lead/p1/s2"
+   ]
+  },
+  {
+   "bird": "Melopsittacus undulatus",
+   "fact": "look1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1865 book adds a patch of rich blue on each cheek, and three round spots of bluish black below it.",
+   "key_sha256": "c70c459be3cd6dfa0847c50d0e9ee9b8d11a6cc021710cea0d6733edcbc586e5",
+   "note": "Gould's Handbook, 1865, is a book: \"on each cheek with a patch of rich blue, below which are three circular drops or spots of bluish black\".",
+   "rests_on": [
+    "look2"
+   ]
+  },
+  {
+   "bird": "Melopsittacus undulatus",
+   "fact": "sex1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Grown males and females differ in the cere, the patch that holds the nostrils. A male’s is usually blue; a breeding female’s is brown.",
+   "key_sha256": "c6a2f9b3efe925f8090bf14baf14020e9ff81b41b357b7758fcfc8391b12ee01",
+   "note": "\"cere (the area […]\", \"brown (breeding) in females\"; the line keeps \"usually\".",
+   "rests_on": [
+    "wp:Description/p4/s1",
+    "wp:Description/p5/s1"
+   ]
+  },
+  {
+   "bird": "Melopsittacus undulatus",
+   "fact": "size1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Birds kept by people have been bred in other colours too, such as blue, white, yellow and grey.",
+   "key_sha256": "a8ff791fb279d8c1ce1149449f7007935a16f21e251d976c019dbdbf54497d47",
+   "note": "The grounds say budgies 'are bred […]'. The line keeps this and leaves out the crests.",
+   "rests_on": [
+    "wp:lead/p1/s3"
+   ]
+  },
+  {
+   "bird": "Melopsittacus undulatus",
+   "fact": "hab1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It lives in open country: mainly scrubland, open woodland and grassland.",
+   "key_sha256": "3b38d44f28e2e4de853f9b7da4a696e4e87fce7304611c78597e6c403ff42e12",
+   "note": "The grounds say 'found in open […]'. 'Mainly' keeps the hedge 'primarily'.",
+   "rests_on": [
+    "wp:Ecology/p1/s2"
+   ]
+  },
+  {
+   "bird": "Melopsittacus undulatus",
+   "fact": "hab2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The seeds it eats hold little water, so it depends on fresh water being at hand.",
+   "key_sha256": "2fccc3a44eec900e9264a6480b2abb2eee5860e06f4ef9aeb94bf54aa3dc5f6b",
+   "note": "The grounds say 'Due to the […]'. The line says the same in plainer words.",
+   "rests_on": [
+    "wp:Ecology/p2/s5"
+   ]
+  },
+  {
+   "bird": "Melopsittacus undulatus",
+   "fact": "food1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Grass seeds are its main food. Spinifex seeds are eaten too, and now and then wheat as it ripens.",
+   "key_sha256": "f4ac8ae91c93eb338cfcecdc26e9950a86256a264ab4450f64aa3cd71254a463",
+   "note": "The grounds say 'feed primarily on […]' and 'seeds of spinifex […]'. 'Main' and 'now and then' keep the hedges.",
+   "rests_on": [
+    "wp:Ecology/p2/s3",
+    "wp:Ecology/p2/s2"
+   ]
+  },
+  {
+   "bird": "Melopsittacus undulatus",
+   "fact": "food1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1865 book says wild birds eat nothing but grass seeds, and that their crops are always found crammed with them.",
+   "key_sha256": "4dbf42206d9b417f6bb7f816e0c9b3e8d33fd5fb9523cfd800a2e5b4d7c82c37",
+   "note": "Gould's 1865 Handbook says 'In a state of nature they feed exclusively upon grass-seeds, with which their crops are always found crammed'. The source kind and year match.",
+   "rests_on": [
+    "food2"
+   ]
+  },
+  {
+   "bird": "Melopsittacus undulatus",
+   "fact": "clutch",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Eggs in a clutch: 4–6 eggs",
+   "key_sha256": "28fc212d8b2bb1c31f7dc08e3309c4b54f527b1b19a46599fe83991fead82e27",
+   "note": "The grounds say 'the four to […]', which is the clutch, and the figure is 4–6.",
+   "rests_on": [
+    "wp:Breeding/p1/s6"
+   ]
+  },
+  {
+   "bird": "Melopsittacus undulatus",
+   "fact": "incub",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Days the eggs are sat on: 18–21 days",
+   "key_sha256": "91779c9094e7125b3f6023a8fa02c0ca331eb6951081af39b2dda7ee14eba4e3",
+   "note": "The grounds say 'incubated for 18 […]', and the figure is 18–21 days.",
+   "rests_on": [
+    "wp:Breeding/p1/s6"
+   ]
+  },
+  {
+   "bird": "Melopsittacus undulatus",
+   "fact": "nest1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "For a nest it uses a hole: in a tree, a fence post, or a log on the ground.",
+   "key_sha256": "b6a89d136f08c659b3ab322d818348c8d78416edd4159eea3cbd04cdb95ccddb",
+   "note": "The grounds say 'Nests are made […]'.",
+   "rests_on": [
+    "wp:Breeding/p1/s6"
+   ]
+  },
+  {
+   "bird": "Melopsittacus undulatus",
+   "fact": "nest1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1865 book says the eggs lie in holes and spouts of gum trees, with no nest made at all.",
+   "key_sha256": "0d74674d21c235aed12d32672463e2704be1bdb478e38d03d1a903275a418fa4",
+   "note": "Gould's 1865 Handbook says the eggs 'are deposited in the holes and spouts of the gum-trees without any nests'.",
+   "rests_on": [
+    "nest3"
+   ]
+  },
+  {
+   "bird": "Melopsittacus undulatus",
+   "fact": "eggs1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A fertile egg is pearl white, with no other colour. Typically an egg measures one to two centimetres in length.",
+   "key_sha256": "e9ce99c5386e982ed7af3f1a5d24547987904d2b60d11464a305eeaa92ab9e44",
+   "note": "The grounds say the eggs are […]'. The line keeps both the hedge and the condition.",
+   "rests_on": [
+    "wp:Breeding/p2/s1"
+   ]
+  },
+  {
+   "bird": "Melopsittacus undulatus",
+   "fact": "season1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "Wild birds generally breed from June to September in the north of Australia and from August to January in the south. But rain can set them off too: it brings the most grass seed.",
+   "key_sha256": "c0790c84c065cd5279987abe607bc98571188dd76819057faa46198edd89843a",
+   "note": "The source says the birds 'respond to rains […]'. The line's 'it brings the most grass seed' makes rain the cause of the seed glut, a causal link the sentence does not state outright.",
+   "rests_on": [
+    "wp:Breeding/p1/s1"
+   ]
+  },
+  {
+   "bird": "Melopsittacus undulatus",
+   "fact": "season1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "About 30 days after they hatch, the young leave the nest.",
+   "key_sha256": "3f2f3819511f2b7b1df8dded5416c78f72344ff23b60d90b1094ec93dfdec1a7",
+   "note": "Matches 'the young fledging […]', and keeps the hedge 'about'.",
+   "rests_on": [
+    "wp:Breeding/p1/s6"
+   ]
+  },
+  {
+   "bird": "Melopsittacus undulatus",
+   "fact": "beh1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Normally it goes about in small flocks. When conditions are good, the flocks can grow very large.",
+   "key_sha256": "c8e5d4b96d8a38b3d9d1e97ef126ee7e1328e8c90b11ffc7898105bd89ab2ec8",
+   "note": "Matches 'normally found in […]'.",
+   "rests_on": [
+    "wp:Ecology/p1/s3"
+   ]
+  },
+  {
+   "bird": "Melopsittacus undulatus",
+   "fact": "beh1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Crossing some plains, the writer of an 1865 book saw them in flocks of thousands.",
+   "key_sha256": "b02117ff9c285e6e201abe3f1449f3f2591ef5f7a56fab2105c697c726589fa5",
+   "note": "Matches 'on crossing the plains between that river and the Peel … I saw them in flocks of thousands', from Gould's 1865 Handbook.",
+   "rests_on": [
+    "nest1"
+   ]
+  },
+  {
+   "bird": "Melopsittacus undulatus",
+   "fact": "beh2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Each bird has one mate, and pairs breed side by side in big colonies.",
+   "key_sha256": "de5bf37641022d6dfebe94bb0738b4b1a98d7f2c24ef146ad3930a53e92bc5ab",
+   "note": "'Monogamous' supports one mate and 'breed in […]' supports big colonies. 'Side by side' only restates what a colony is.",
+   "rests_on": [
+    "wp:Breeding/p1/s2"
+   ]
+  },
+  {
+   "bird": "Melopsittacus undulatus",
+   "fact": "beh2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Flockmates show fondness by preening each other, or by bringing up seeds they have eaten into another’s mouth.",
+   "key_sha256": "8dc6bebaeea786e98864d5a3553517bbc77fef172e2041a979fc553e4e1ab7c6",
+   "note": "Matches 'show signs of affection … by preening or […]' and 'eating the seeds […]'.",
+   "rests_on": [
+    "wp:Breeding/p1/s3",
+    "wp:Breeding/p1/s4"
+   ]
+  },
+  {
+   "bird": "Melopsittacus undulatus",
+   "fact": "beh3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1865 book calls its flight remarkably straight and rapid, and says a screeching noise generally goes with it.",
+   "key_sha256": "09561cbd0cacff65138853bebd33e9f45092660ee30510c149fdddf17c4b8fdf",
+   "note": "Matches 'remarkably straight and rapid, and is generally accompanied by a screeching noise', from Gould, 1865, and keeps 'generally'.",
+   "rests_on": [
+    "habits1"
+   ]
+  },
+  {
+   "bird": "Melopsittacus undulatus",
+   "fact": "beh4",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book also tells of flocks that sit motionless among the leaves of gum trees in the heat of the day, and are then hard to detect.",
+   "key_sha256": "35edebe025c32693d844d5c086aaac0ecb5dc164660195fb25b456bf6a50b5c1",
+   "note": "Matches 'During the heat of the day, when flocks of them are sitting motionless among the leaves of the gum-trees, they are with difficulty detected'.",
+   "rests_on": [
+    "habits2"
+   ]
+  },
+  {
+   "bird": "Melopsittacus undulatus",
+   "fact": "which",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Australia is filled whole, though the book speaks of its southern portion and, with “in all probability”, of its central parts. The places of the writer’s journey, and England, where the birds came by ship, are not drawn.",
+   "key_sha256": "d6110879e2f7ec8a2cf52e2ae9fc7c0feaa2317a74364e0216f5db4644456217",
+   "note": "The map grounds show Lives: Australia, with the book's words naming 'the central parts' (hedged 'In all probability') and 'the whole of the southern portion'. The journey places and England ('nearly every ship coming direct from the southern parts of Australia') are listed as named but not drawn.",
+   "rests_on": [
+    "habitat2",
+    "nest1",
+    "range3"
+   ]
+  },
+  {
+   "bird": "Melopsittacus undulatus",
+   "fact": "rng1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wild birds are found all through Australia’s drier parts.",
+   "key_sha256": "1fce80b163a9651b9d607e793227ac0634434de2f53de90ff90256b440269850",
+   "note": "Matches 'found wild throughout […]'.",
+   "rests_on": [
+    "wp:lead/p4/s1"
+   ]
+  },
+  {
+   "bird": "Melopsittacus undulatus",
+   "fact": "rng1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1865 book has it coming to the whole south in large flocks in spring, when grass seeds are plentiful, and going back north once breeding is over.",
+   "key_sha256": "a7b66887faed7d2dc56bed035d7b81bac30b10914711970afd7dfb6941d652dd",
+   "note": "Gould 1865: 'in the whole of the southern portion it is migratory, appearing in large flocks in spring, when the grass-seeds are plentiful, and retiring again after the breeding-season is over to more northern latitudes.' The line drops the 'in all probability' hedge, but that hedge belongs to the clause about central Australia, which the line does not repeat.",
+   "rests_on": [
+    "habitat2"
+   ]
+  },
+  {
+   "bird": "Melopsittacus undulatus",
+   "fact": "rng2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Near St. Petersburg in Florida, a feral population lived for over 50 years. It died out in 2014.",
+   "key_sha256": "9b778204cccaeb51b16a179f89c0ec04fad03403c4cab208703e8c1ebb20dfc3",
+   "note": "'present near St […].'",
+   "rests_on": [
+    "wp:Ecology/p3/s1",
+    "wp:Ecology/p3/s2"
+   ]
+  },
+  {
+   "bird": "Melopsittacus undulatus",
+   "fact": "rng3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Pet birds that have escaped are still commonly seen all over North America.",
+   "key_sha256": "3f132bd5481f3ebe13eb9b9cdb7bb7d8698900e7f92373d6198085ab8386bba0",
+   "note": "'Escaped pet budgerigars […].'",
+   "rests_on": [
+    "wp:Ecology/p3/s3"
+   ]
+  },
+  {
+   "bird": "Melopsittacus undulatus",
+   "fact": "rng3b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1865 book says nearly every ship that came straight from southern Australia added to the number of these birds in England.",
+   "key_sha256": "0137ddfcacf78d82994b277efe64795490793d1b70b082f947a024c253e1c13d",
+   "note": "Gould 1865, p. 83: 'nearly every ship coming direct from the southern parts of Australia has added to the numbers of this bird in England.'",
+   "rests_on": [
+    "range3"
+   ]
+  },
+  {
+   "bird": "Melopsittacus undulatus",
+   "fact": "con1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In some areas its numbers have grown, because farms have made more water available.",
+   "key_sha256": "ee5cdee2d810c12203f7f49101254cf18e2269c99b528a7f6170c6eebd4da213",
+   "note": "'Populations in some […].' The line keeps the 'some areas' hedge.",
+   "rests_on": [
+    "wp:Breeding/p1/s5"
+   ]
+  },
+  {
+   "bird": "Melopsittacus undulatus",
+   "fact": "con2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It has lived through the harsh conditions of inland Australia for more than five million years. Its wandering, and breeding on its travels, are given as reasons for that success.",
+   "key_sha256": "d691c3f3a23b9519e099c28de80a8a2914e03c12af5e60abe5395aa458631586",
+   "note": "'survived harsh inland […]' and 'Their success can […].'",
+   "rests_on": [
+    "wp:lead/p4/s1",
+    "wp:lead/p4/s2"
+   ]
+  },
+  {
+   "bird": "Melopsittacus undulatus",
+   "fact": "ff1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The world record for a bird’s vocabulary stands at 1,728 words. Its holder is Puck, a male of this species that an American owned.",
+   "key_sha256": "24076ae592d9040342f776472069db0ddf1ae7b023195e0026e6bcd19fa2c6af",
+   "note": "'Puck, a male […].'",
+   "rests_on": [
+    "wp:Mimicry/p1/s2"
+   ]
+  },
+  {
+   "bird": "Melopsittacus undulatus",
+   "fact": "ff1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A male can easily pick up anything between a few dozen words and a hundred. A female rarely copies more than a dozen.",
+   "key_sha256": "18791f403d08689984b305b82c8d09bee3d22b968577e05a05b1827af3ca36e6",
+   "note": "'Males can easily […]' and 'Females rarely learn […].'",
+   "rests_on": [
+    "wp:Aviculture/p4/s4",
+    "wp:Aviculture/p4/s3"
+   ]
+  },
+  {
+   "bird": "Melopsittacus undulatus",
+   "fact": "ff2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Under ultraviolet light its feathers glow. That may have to do with courting and choosing a mate.",
+   "key_sha256": "bebe0b5dbc221292064be5afc71ac4921e5827336f81b395b349eddc767ff251",
+   "note": "'plumage fluoresces under […].' The line keeps the hedge as 'may'.",
+   "rests_on": [
+    "wp:Description/p3/s4"
+   ]
+  },
+  {
+   "bird": "Melopsittacus undulatus",
+   "fact": "ff3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The writer of an 1865 book more than once saw two thousand of them at a time in one small room, at a dealer’s in Wapping.",
+   "key_sha256": "bd919bc78060f592e6c12f2daed6f2bf62b4c7c5f9b7a55563cfd13a78f3b522",
+   "note": "Gould 1865, p. 83: 'I have more than once seen two thousand at a time in a small room at a dealer’s in Wapping.'",
+   "rests_on": [
+    "range3"
+   ]
+  },
+  {
+   "bird": "Melopsittacus undulatus",
+   "fact": "nam1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Nobody is sure where the name budgerigar comes from. It may be a changed or mispronounced form of gidjirrigaa, a word of the Gamilaraay language.",
+   "key_sha256": "77b5cba1aa26b5dc4ccb9d35a21a34a0da23c7167b71fdf6682bedd4e845eef4",
+   "note": "The grounds say \"The origin of […]\" and \"may be a […]\". The line keeps the hedge, and leaving out the Yuwaalaraay form is an allowed omission.",
+   "rests_on": [
+    "wp:lead/p3/s1",
+    "wp:Etymology/p1/s2"
+   ]
+  },
+  {
+   "bird": "Melopsittacus undulatus",
+   "fact": "nam2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Melopsittacus means “melodious parrot” and was made up from Ancient Greek. The Latin word undulatus means “wave-patterned”.",
+   "key_sha256": "e06081b21c05f715cc34fa71d4ad915b36e4fc5fe138357b3f4b698e02fb1d17",
+   "note": "The grounds say \"coined from Ancient […]'\" and \"Latin for 'undulated […]'\". The line matches both.",
+   "rests_on": [
+    "wp:Etymology/p4/s1",
+    "wp:Etymology/p4/s2"
+   ]
+  },
+  {
+   "bird": "Melopsittacus undulatus",
+   "fact": "nam3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "George Shaw was the first to describe it, in 1805. Its present scientific name came from John Gould in 1840.",
+   "key_sha256": "4c6729d9412b7be77cd9b13e4dde28d8ffd78167fb59b9815b65b8e481a42a60",
+   "note": "The grounds say \"first described by […].\"",
+   "rests_on": [
+    "wp:Taxonomy/p1/s1"
+   ]
+  },
+  {
+   "bird": "Melopsittacus undulatus",
+   "fact": "nam4",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1865 book heads its account “Warbling Grass-Parrakeet”. It gives “Canary Parrot” as the colonists’ name in New South Wales, and “Betcherrygah” as the name used by the natives of the Liverpool Plains.",
+   "key_sha256": "a28a1241450b031f0f7de695c832ed5c81375dbf548ccc8edbb300a797858543",
+   "note": "Gould's Handbook, 1865, p. 81 has \"Warbling Grass-Parrakeet\" as the heading, \"Canary Parrot of the Colonists of New South Wales\" and \"Betcherrygah of the Natives of the Liverpool Plains\". The line names the right kind of source and year.",
+   "rests_on": [
+    "H:s",
+    "range1",
+    "habitat1"
+   ]
+  },
+  {
+   "bird": "Melopsittacus undulatus",
+   "fact": "note-1",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "A cherry stands for “fruits”.",
+   "key_sha256": "065591fa6d69deec54949211b31b91f59c854e720d703d9a9e0112a7d0384dbf",
+   "note": "The picture under \"fruits\" is three cherries, and it is judged a \"stand-in\" for the word. The line says exactly that.",
+   "rests_on": [
+    "wp:Diet/p1/s3",
+    "wp:Diet/p1/s3",
+    "wp:Diet/p1/s3"
+   ]
+  },
+  {
+   "bird": "Melopsittacus undulatus",
+   "fact": "note-2",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “Brezi, to the north of the Liverpool Plains”, and the map does not draw it: a place and some plains; no area of the map’s set has either name.",
+   "key_sha256": "188e4cf270f05cbf5449cbd2d07deef66bb36904fc80ac3c049f8b527907e226",
+   "note": "In the grounds, \"Brezi\" is a place the book arrives at and \"the Liverpool Plains\" are plains. Neither is a land the map draws, and the map's description lists the phrase as \"Named in the book, not drawn\".",
+   "rests_on": [
+    "nest1"
+   ]
+  },
+  {
+   "bird": "Melopsittacus undulatus",
+   "fact": "note-3",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “the Mokai; and on crossing the plains between that river and the Peel, in the direction of the Turi Mountain”, and the map does not draw it: two rivers, the plains between them and a mountain; no area of the map’s set has any of these names.",
+   "key_sha256": "bf057cb127cd1bf2f3c4ca4edc46d518d7b27c8930133533219a612d9f60d156",
+   "note": "The book's words \"bordering the Mokai… between that river and the Peel… the Turi Mountain\" give two rivers, the plains between them and a mountain. None of these is a land the map draws.",
+   "rests_on": [
+    "nest1"
+   ]
+  },
+  {
+   "bird": "Melopsittacus undulatus",
+   "fact": "note-4",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “to more northern latitudes”, and the map does not draw it: a direction, not a land.",
+   "key_sha256": "5f58c2a7378fb6660789bb65151e30f3107912dfbfa39deb44fb182ad7de643f",
+   "note": "In \"retiring… to more northern latitudes\" the words name a direction, not a land.",
+   "rests_on": [
+    "habitat2"
+   ]
+  },
+  {
+   "bird": "Melopsittacus undulatus",
+   "fact": "note-5",
+   "kind": "note",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "The book names “the numbers of this bird in England”, and the map does not draw it: a far land that only the old book names, and there for birds that ships brought, not for wild ones.",
+   "key_sha256": "ad3a1da3063f56fa6f18748c8aa5c8503876431f7e2261fd64f94e35947cdfae",
+   "note": "The book does say ships \"added to the numbers of this bird in England\", and the birds were seen at \"a dealer's in Wapping\", so they were brought birds, not wild ones. But the grounds give only the book, so they cannot carry the claim that \"only the old book names\" England.",
+   "rests_on": [
+    "range3"
+   ]
+  },
+  {
+   "bird": "Melopsittacus undulatus",
+   "fact": "note-6",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The map is filled from a book of 1865 and shows Australia alone, filled whole. Florida, where the feral birds died out in 2014, and North America, where the birds seen are escaped pets, are not filled. Nor is England, where the book’s birds came by ship.",
+   "key_sha256": "c9790f89c47be7211c1b9dcea27eba4d8351e6edfa29a07e65bae25f280e2fb5",
+   "note": "The map's description reads \"Lives: Australia\", and the picture shows Australia, filled from the 1865 book's \"dispersed over the central parts of Australia\". That the book means only a part of Australia is allowed by the rule. Florida's feral population \"died out […]\", North America has \"escaped pet budgerigars\", and England's birds came by ship; none of these is filled.",
+   "rests_on": [
+    "habitat2",
+    "wp:Ecology/p3/s1",
+    "wp:Ecology/p3/s2",
+    "wp:Ecology/p3/s3",
+    "range3"
+   ]
+  },
+  {
+   "bird": "Melopsittacus undulatus",
+   "fact": "map-1",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Australia” (a country of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “In all probability it is generally dispersed over the central parts of Australia; in the whole of the southern portion it is migratory”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "a43f20e42fed7330b46606b5502331f02ad4f2bed3325061f6bcda7d92051920",
+   "note": "The book hedges the central parts ('In all probability it is generally dispersed'), but it plainly says the bird is in the southern portion ('appearing in large flocks in spring'). So it is found in Australia and 'Lives' holds. The book means only parts of the land, which the rule allows.",
+   "rests_on": [
+    "habitat2"
+   ]
+  },
+  {
+   "bird": "Melopsittacus undulatus",
+   "fact": "label-1",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "A wild parrot, and a pet around the world",
+   "key_sha256": "d896d2ac4894027f69f26fdc0720162b6e5cc04a5ce37c9bc5ed01f3567609e3",
+   "note": "The grounds say 'parrot native to Australia', 'popular pets around […]' and 'In the wild it is a nomad'. These carry both 'wild parrot' and 'pet around the world'.",
+   "rests_on": [
+    "wp:lead/p1/s1",
+    "wp:lead/p3/s2",
+    "wp:Description/p1/s1",
+    "wp:Description/p1/s1",
+    "wp:lead/p3/s3",
+    "wp:Aviculture/p5/s4",
+    "wp:Ecology/p1/s1",
+    "wp:Ecology/p1/s4"
+   ]
+  },
+  {
+   "bird": "Melopsittacus undulatus",
+   "fact": "label-2",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Size and look",
+   "key_sha256": "e804bcad047b8ba058212e52d6bbb84e1b918fbe1df1271d791bf1f77cacf57d",
+   "note": "What stands under the title gives weight ('30–40 g'), colours and markings, the cere and bred colours. Both size and look are covered, and the title claims nothing beyond them.",
+   "rests_on": [
+    "wp:Description/p1/s1",
+    "wp:lead/p1/s2",
+    "look2",
+    "wp:Description/p4/s1",
+    "wp:Description/p5/s1",
+    "wp:lead/p1/s3"
+   ]
+  },
+  {
+   "bird": "Melopsittacus undulatus",
+   "fact": "label-3",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1865 book says:",
+   "key_sha256": "cbbe42e710ad5db80d8cc057756ef9a54ad7747d54e93d74c5ebc2e6290190f5",
+   "note": "The quoted words 'three or four in number' are from John Gould, Handbook to the Birds of Australia, vol. 2, 1865. The kind of source (a book) and the year are right.",
+   "rests_on": [
+    "nest3"
+   ]
+  },
+  {
+   "bird": "Melopsittacus undulatus",
+   "fact": "label-4",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the game card, the nest is:",
+   "key_sha256": "ab247ea35f3b4496bdfdaa891b8f27a7c4b64e6c1a4f7c075638a52eb3e58d19",
+   "note": "The game card prints 'nest: cavity', and the label introduces exactly that.",
+   "rests_on": [
+    "card:nest"
+   ]
+  },
+  {
+   "bird": "Melopsittacus undulatus",
+   "fact": "span",
+   "kind": "fig",
+   "round": "602",
+   "verdict": "doubt",
+   "line": "A wild bird’s wings spread, on average: 30 cm",
+   "key_sha256": "effd665e94d12b5904e4062904a4c2e29dcf39f14928377bdab068fa150affcc",
+   "note": "The sentence reads \"average 18 cm […]\". \"Average\" plainly governs the length, but the verb \"weigh\" stands between it and the wingspan, so it is unclear whether \"on average\" carries over to the 30 cm wingspan.",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Melopsittacus undulatus",
+   "fact": "season1",
+   "kind": "say",
+   "round": "602",
+   "verdict": "true",
+   "line": "Wild birds generally breed from June to September in the north of Australia and from August to January in the south. But they take their chances as they come, and answer to rains, when grass seed is at its most plentiful.",
+   "key_sha256": "53de0fd57a90057da55e0fff67cd3f8c47398685b46c4cf52d272311be8f8e86",
+   "note": "The line follows \"generally takes place […]\" and \"opportunistic breeders and […]\". It keeps the hedge \"generally\" and rewords \"opportunistic\" plainly.",
+   "rests_on": [
+    "wp:Breeding/p1/s1"
+   ]
+  },
+  {
+   "bird": "Melopsittacus undulatus",
+   "fact": "note-5",
+   "kind": "note",
+   "round": "602",
+   "verdict": "true",
+   "line": "The book names “the numbers of this bird in England”, and the map does not draw it: a land across the sea from Australia, named for birds that ships brought there, not for wild ones.",
+   "key_sha256": "f280efea27f7719d3b885d4e0b06e3683228e3341c913dc3e7d9b58ff12496d0",
+   "note": "Gould says \"nearly every ship coming direct from the southern parts of Australia has added to the numbers of this bird in England\" and speaks of thousands at a dealer's in Wapping. So the numbers in England are of birds brought by ship, as the note says.",
+   "rests_on": [
+    "range3"
+   ]
+  },
+  {
+   "bird": "Melopsittacus undulatus",
+   "fact": "span",
+   "kind": "fig",
+   "round": "603",
+   "verdict": "true",
+   "line": "A wild bird’s wingspan, listed with its average length: 30 cm",
+   "key_sha256": "cc7607a99bfa9c6eaf95b2a3923be3e7b3f4d5b14cfd6c0ff4cc9ba53ae47dfe",
+   "note": "The sentence says \"Wild budgerigars average […]\". The line gives 30 cm as the wild bird's wingspan, with the same number and unit and no hedge lost. It only says the figure is listed with the average length, not that the wingspan is itself an average, which matches the sentence.",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Melopsittacus undulatus",
+   "fact": "note-6",
+   "kind": "note",
+   "round": "604",
+   "verdict": "true",
+   "line": "The map is filled from a book of 1865 and shows Australia alone, filled whole, though the first line below has the wild birds in its drier parts. Florida, where the feral birds died out in 2014, and North America, where the birds seen are escaped pets, are not filled. Nor is England, where the book’s birds came by ship.",
+   "key_sha256": "d2379e1d6e06299689b10514693a6f6ad02676c4cace52f13a0c05abf86fd490",
+   "note": "The map rule lists only 'Lives: Australia' from Gould's 1865 Handbook, and it shows Australia whole. The note itself points to the line 'found wild throughout […]', and does not claim the book's hedged words ('In all probability… central parts') cover the whole land. Florida ('this population died […]'), North America ('Escaped pet budgerigars […]') and England ('nearly every ship coming direct from the southern parts of Australia has added to the numbers of this bird in England') all match their grounds and are unfilled.",
+   "rests_on": [
+    "habitat2",
+    "wp:lead/p4/s1",
+    "wp:Ecology/p3/s1",
+    "wp:Ecology/p3/s2",
+    "wp:Ecology/p3/s3",
+    "range3"
+   ]
+  },
+  {
+   "bird": "Melopsittacus undulatus",
+   "fact": "lead1",
+   "kind": "say",
+   "round": "623",
+   "verdict": "true",
+   "line": "This small parrot lives wild across Australia’s drier country. Around the world people keep it as a pet, and it can copy human speech.",
+   "key_sha256": "811cf099a139723bec8546c6add15fd95028f3f7b8c72c2c50ea70e39d0c1e9f",
+   "note": "The grounds give \"found wild throughout […]\". The line adds nothing to these.",
+   "rests_on": [
+    "wp:lead/p4/s1",
+    "wp:lead/p3/s2",
+    "wp:Mimicry/p1/s1"
+   ]
+  },
+  {
+   "bird": "Melopsittacus undulatus",
+   "fact": "nam1",
+   "kind": "say",
+   "round": "623",
+   "verdict": "true",
+   "line": "Nobody is sure where the name budgerigar comes from. One idea is that it joins two words in a changed form: boojery or budgery, a slang word of Australian English meaning “good”, and gar, meaning “cockatoo”.",
+   "key_sha256": "552348f06d8ddf6b9c61af8981a3a3c15a914b1a07bd978c6dad8026f188c27c",
+   "note": "The grounds give \"The origin of […]\" and \"Another possible origin […]\")\". The line keeps the hedge as \"One idea\".",
+   "rests_on": [
+    "wp:lead/p3/s1",
+    "wp:Etymology/p1/s3"
+   ]
+  },
+  {
+   "bird": "Melopsittacus undulatus",
+   "fact": "label-1",
+   "kind": "label",
+   "round": "623",
+   "verdict": "true",
+   "line": "A wild parrot, and a pet around the world",
+   "key_sha256": "a244893851ed7e786783fae2f4c056befed4c8a6a50b880414f01fbb1f35abd3",
+   "note": "The title rests on \"found wild throughout […]\" and \"like many other […]\". It claims nothing beyond what stands under it.",
+   "rests_on": [
+    "wp:lead/p4/s1",
+    "wp:lead/p3/s2",
+    "wp:Mimicry/p1/s1",
+    "wp:Description/p1/s1",
+    "wp:Description/p1/s1",
+    "wp:lead/p3/s3",
+    "wp:Aviculture/p5/s4",
+    "wp:Ecology/p1/s1",
+    "wp:Ecology/p1/s4"
+   ]
+  }
+ ]
+}

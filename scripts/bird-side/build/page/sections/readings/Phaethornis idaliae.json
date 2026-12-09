@@ -1,0 +1,603 @@
+{
+ "about": "A second reader’s verdict on every line, note, title and name of a page in sections. Each reading is held to the very words read: “key_sha256” is the SHA-256 of the line, then “ ⟵ ”, then the words it rests on joined by “ ¦ ” (sections.reading_key); the generator makes those words anew from the pinned sources and looks the hash up. “rests_on” names where those words stand. The grounds themselves are not kept (they may be sentences of Wikipedia’s); a reader’s note is kept with any row of five words or more of such a sentence cut short. Written by tools/sections_readings.py.",
+ "readings": [
+  {
+   "bird": "Phaethornis idaliae",
+   "fact": "lead1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "This tiny hummingbird is among the smallest birds in the whole world.",
+   "key_sha256": "0fc78b71d93cfe1b7cdef82540ff2e40be89e056db812907d6f77f03c61fe265",
+   "note": "The grounds say \"one of the […]\" and \"a tiny species […]\". \"Among the smallest in the whole world\" says the same.",
+   "rests_on": [
+    "wp:Description/p1/s1",
+    "wp:lead/p1/s1"
+   ]
+  },
+  {
+   "bird": "Phaethornis idaliae",
+   "fact": "len",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "How long: 8.4–9.2 cm",
+   "key_sha256": "e88d7400bc610c42df1a380c5083c579a94b530568037dc298a78b8f45734dad",
+   "note": "The grounds give \"8.4 to 9.2 cm ... long\". The number, unit, span and name all match.",
+   "rests_on": [
+    "wp:Description/p1/s2"
+   ]
+  },
+  {
+   "bird": "Phaethornis idaliae",
+   "fact": "weight",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "How heavy: 1.8–2.7 g",
+   "key_sha256": "c685364909123cb197843ee949dbb6253a923420d432e3bea981688e478586a4",
+   "note": "The grounds give \"weighs 1.8 to […]\". The number, unit, span and name all match.",
+   "rests_on": [
+    "wp:Description/p1/s2"
+   ]
+  },
+  {
+   "bird": "Phaethornis idaliae",
+   "fact": "look1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The male is a dark, shimmering green on top, and his throat is dark brown.",
+   "key_sha256": "d3cc8168488fec315331375eedb16764cadd20902475037f7b3783bfbfe4a767",
+   "note": "The grounds say \"The male has […]\". \"Shimmering\" is a plain word for iridescent.",
+   "rests_on": [
+    "wp:Description/p1/s3"
+   ]
+  },
+  {
+   "bird": "Phaethornis idaliae",
+   "fact": "look2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The female is reddish orange underneath.",
+   "key_sha256": "4fdece2ff5cb49b6e7aeb64d6202f0756582058f52a2be7a4cc8efbb2afef736",
+   "note": "The grounds say \"The female's underparts […]\".",
+   "rests_on": [
+    "wp:Description/p1/s4"
+   ]
+  },
+  {
+   "bird": "Phaethornis idaliae",
+   "fact": "look3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Male and female both wear a black “mask”. Both also have a pale stripe over the eye (the supercilium) and a pale malar stripe, on the cheek.",
+   "key_sha256": "f03456a17eb302f30f7b95815be15206966643e364e5071810c709f6e48564d6",
+   "note": "The grounds say \"Both sexes have […]\". The glosses for supercilium and malar stripe add no claim.",
+   "rests_on": [
+    "wp:Description/p1/s5"
+   ]
+  },
+  {
+   "bird": "Phaethornis idaliae",
+   "fact": "hab1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It lives low down in the forest, in the understory. The forest may be primary forest or forest that is only lightly disturbed, and the bird uses the edges of such forest too.",
+   "key_sha256": "e635cd5f85a8e2acf169a94fb1459bd4e23f4c3f7b57e44206893f56fc0ae957",
+   "note": "The grounds say \"understory of primary […]\". The line keeps the \"or\" and does not widen it.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s2"
+   ]
+  },
+  {
+   "bird": "Phaethornis idaliae",
+   "fact": "hab1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Forested islands are home to it too, and so is secondary forest that is mature.",
+   "key_sha256": "c2b9e0bc79f825616eebe6a297a0649b0371d93a889e31ab350aad2055f16ce7",
+   "note": "The grounds say \"also mature secondary […]\".",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s2"
+   ]
+  },
+  {
+   "bird": "Phaethornis idaliae",
+   "fact": "hab2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "People have recorded it in Eucalyptus plantations too, where these lie near the habitat it prefers.",
+   "key_sha256": "4aa5cf65ac0480e724590a48b0d8645f29e89916371cc108a63ed3af3a5a4d93",
+   "note": "The grounds say \"It has been […]\". The line keeps \"recorded\" and \"near\".",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s3"
+   ]
+  },
+  {
+   "bird": "Phaethornis idaliae",
+   "fact": "hab3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It lives between the level of the sea and a height of 500 m.",
+   "key_sha256": "c76823e279dd56fd869e802c8d791fcdb7496d2b9840a2e698b323ad6133c77a",
+   "note": "The grounds say \"In elevation it […]\".",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s4"
+   ]
+  },
+  {
+   "bird": "Phaethornis idaliae",
+   "fact": "food1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It feeds on nectar, which it gets from flowering plants.",
+   "key_sha256": "710143b3ea9968868dd1e69a59a86f6db8a7c35163b393c1a51df27d67da825a",
+   "note": "Grounds: \"visiting a circuit […]\". The line leaves out the trap-line detail and adds nothing.",
+   "rests_on": [
+    "wp:Feeding/p1/s1"
+   ]
+  },
+  {
+   "bird": "Phaethornis idaliae",
+   "fact": "food2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It also eats small arthropods.",
+   "key_sha256": "d4987116f8c931f9bcac4f2b387542ef07d14e2244cc2180e10e91920e8e7847",
+   "note": "Grounds: \"It also consumes […].\"",
+   "rests_on": [
+    "wp:Feeding/p1/s2"
+   ]
+  },
+  {
+   "bird": "Phaethornis idaliae",
+   "fact": "clutch",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Eggs in a clutch: 2 eggs",
+   "key_sha256": "306927e666115aa8612720684df2a0d43af461b44bb58fd207737a1736dd5f92",
+   "note": "Grounds: \"The clutch of […]\". The number and the name of the figure match.",
+   "rests_on": [
+    "wp:Breeding/p1/s4"
+   ]
+  },
+  {
+   "bird": "Phaethornis idaliae",
+   "fact": "eggs1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Only the female sits on the eggs.",
+   "key_sha256": "bd73d2179c7f35034f925004ea2e6608398d0c718cb9fdbf34b028f75299b0a1",
+   "note": "\"incubated solely by […]\" carries \"Only the female sits on the eggs.\"",
+   "rests_on": [
+    "wp:Breeding/p1/s4"
+   ]
+  },
+  {
+   "bird": "Phaethornis idaliae",
+   "fact": "nest1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its nest has the shape of an open cup. It hangs beneath a leaf that droops.",
+   "key_sha256": "53113056453858308d991b517a35b724cd73b68322660138030595ab483bceb8",
+   "note": "Grounds: \"an open cup […]\". The line uses plainer words for the same thing.",
+   "rests_on": [
+    "wp:Breeding/p1/s3"
+   ]
+  },
+  {
+   "bird": "Phaethornis idaliae",
+   "fact": "breed1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The breeding season begins in October and lasts until February.",
+   "key_sha256": "bbb30b42a48bfd1092f05b82f20d213c9de2695af4aa29ff2c56b0eec7b55555",
+   "note": "Grounds: \"breeding season spans […]\".",
+   "rests_on": [
+    "wp:Breeding/p1/s1"
+   ]
+  },
+  {
+   "bird": "Phaethornis idaliae",
+   "fact": "beh1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its song begins with a high note, given three or four times. Then comes a warble that speeds up and goes down.",
+   "key_sha256": "005a3301e7535d264db9551db7544ef7a31177bdd0410e1fc851d1dfabbbd6cd",
+   "note": "Grounds: \"a high-pitched […]\". The plain wording keeps the count and the order.",
+   "rests_on": [
+    "wp:Vocalization/p1/s1"
+   ]
+  },
+  {
+   "bird": "Phaethornis idaliae",
+   "fact": "beh1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The perch it sings from is low.",
+   "key_sha256": "f5e2e02681511b7c361606fb068050a2331f1ea67d6a748bce05505fa761be94",
+   "note": "Grounds: \"sung from a […]\".",
+   "rests_on": [
+    "wp:Vocalization/p1/s1"
+   ]
+  },
+  {
+   "bird": "Phaethornis idaliae",
+   "fact": "beh2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "People assume that it is sedentary, which means that it does not migrate.",
+   "key_sha256": "e00ebc26afd58e416601a6beb37e5633eb40ce459f083d902a1f6c82f876cbeb",
+   "note": "Grounds: \"is assumed to […]\". The hedge is kept, and \"does not migrate\" only explains the word sedentary.",
+   "rests_on": [
+    "wp:Movement/p1/s1"
+   ]
+  },
+  {
+   "bird": "Phaethornis idaliae",
+   "fact": "which",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Bahia and Rio de Janeiro are each filled whole, though the sentence names them only as the two ends of the range, and the northern end only roughly. Nothing else of Brazil is filled.",
+   "key_sha256": "4629ee765d5e43a749bb19a81e24bd6b5952e7541b044abbac09e1e751beb1d3",
+   "note": "The map fills only Bahia and Rio de Janeiro, and the sentence names them as ends of the range (\"from approximately Bahia […]\"). The line describes this correctly, including the hedge on the northern end.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s1"
+   ]
+  },
+  {
+   "bird": "Phaethornis idaliae",
+   "fact": "rng1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Brazil is the only country where it lives.",
+   "key_sha256": "8932f5d02b12b3b3dd61d21e16abefd1d7ee23c179850076d46cfa9bbb4330a4",
+   "note": "\"It is endemic […]\" carries that Brazil is the only country where it lives.",
+   "rests_on": [
+    "wp:lead/p1/s2"
+   ]
+  },
+  {
+   "bird": "Phaethornis idaliae",
+   "fact": "rng2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its home is the south-east of Brazil. The range begins at about Bahia in the north and ends at Rio de Janeiro state in the south.",
+   "key_sha256": "329ab30ea6e664152563896054e97b09b1982dff37e2de58a03312a7b7d58e9a",
+   "note": "\"southeastern Brazil from […]\": the line keeps the hedge on Bahia, where the source puts it.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s1"
+   ]
+  },
+  {
+   "bird": "Phaethornis idaliae",
+   "fact": "rng3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its range is very small and lies in the Atlantic Forest.",
+   "key_sha256": "b35d0ca12a54e4e9b0fa7895fe1dd77b3dafc4442e2cc5917c89978a487f0445",
+   "note": "\"a very restricted […]\" is rendered faithfully as a very small range in the […].",
+   "rests_on": [
+    "wp:Status/p1/s2"
+   ]
+  },
+  {
+   "bird": "Phaethornis idaliae",
+   "fact": "con1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Nobody knows how many of these birds there are. Their number is believed to be going down.",
+   "key_sha256": "e9b8a21e45afa8fb4a16d23d41fbe1da8d4b05f360dea14ae8ec31281a9c335c",
+   "note": "\"its population size […]\": the line keeps both the unknown size and the hedge \"believed\".",
+   "rests_on": [
+    "wp:Status/p1/s1"
+   ]
+  },
+  {
+   "bird": "Phaethornis idaliae",
+   "fact": "con2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Almost all of the Atlantic Forest, its habitat, has been cleared.",
+   "key_sha256": "c13ee23773f2c01b5ffc8373d169c996daf27e23009aabead14510eb23c6156c",
+   "note": "\"a habitat that […]\" matches \"almost all ... has been cleared\".",
+   "rests_on": [
+    "wp:Status/p1/s2"
+   ]
+  },
+  {
+   "bird": "Phaethornis idaliae",
+   "fact": "con3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A few protected areas do have the bird.",
+   "key_sha256": "81fccd05624dc16247813c97377503f281fea08fb108362fb8f87557fda0cb7a",
+   "note": "\"It does occur […]\" is restated with the same \"a few\".",
+   "rests_on": [
+    "wp:Status/p1/s3"
+   ]
+  },
+  {
+   "bird": "Phaethornis idaliae",
+   "fact": "ff1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It feeds along a “trap-line”, as other hermit hummingbirds do: it flies a circuit from one flowering plant to the next.",
+   "key_sha256": "f2ed090a610435f803f237a0fff15ff6a13d6d4f8c9b130a8b19943a6cd7d453",
+   "note": "\"a 'trap-line […]\": the line leaves out nectar, which is no fault.",
+   "rests_on": [
+    "wp:Feeding/p1/s1"
+   ]
+  },
+  {
+   "bird": "Phaethornis idaliae",
+   "fact": "ff2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The males display to the females at leks, which are their display grounds.",
+   "key_sha256": "7fa4dc22273bfef9ee1a322ec811e544a7d0e5e64c655b2cd5182205f3ca7d25",
+   "note": "\"Males display to […]\": the gloss of leks as display grounds adds no new claim.",
+   "rests_on": [
+    "wp:Breeding/p1/s2"
+   ]
+  },
+  {
+   "bird": "Phaethornis idaliae",
+   "fact": "nam1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its scientific name is Phaethornis idaliae. Its family is that of the hummingbirds, the Trochilidae.",
+   "key_sha256": "5632dc33857de3742e3cef95efe554240640f5e48471e7cf972bece792c83640",
+   "note": "\"The minute hermit […]\" gives both the name and the family.",
+   "rests_on": [
+    "wp:lead/p1/s1"
+   ]
+  },
+  {
+   "bird": "Phaethornis idaliae",
+   "fact": "nam2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "For a time it was counted as one and the same species as the little hermit.",
+   "key_sha256": "dff629f13486a6cae947eaed6de883c08b4c5f175e71ec7e39b2fa5ed44cdd74",
+   "note": "\"was for a […]\" matches the line.",
+   "rests_on": [
+    "wp:Taxonomy_and_systematics/p1/s1"
+   ]
+  },
+  {
+   "bird": "Phaethornis idaliae",
+   "fact": "nam2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Now the two are treated together as a superspecies.",
+   "key_sha256": "f8cb7731c0bc92ac8444057d9e0bc7cb43b08ebd3adb5574419e33d45014faef",
+   "note": "The ground says it \"now is treated […]\", meaning with the little hermit. The line says the same.",
+   "rests_on": [
+    "wp:Taxonomy_and_systematics/p1/s1"
+   ]
+  },
+  {
+   "bird": "Phaethornis idaliae",
+   "fact": "nam3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It is monotypic: a species that is not split into subspecies.",
+   "key_sha256": "1a8bce8d6c5d9393cc65cf14fbb64f791ad3390ea7eaafd6bc12cfd1735feab3",
+   "note": "\"It is monotypic.\" The line adds only a plain gloss of the word, not a new claim.",
+   "rests_on": [
+    "wp:Taxonomy_and_systematics/p1/s2"
+   ]
+  },
+  {
+   "bird": "Phaethornis idaliae",
+   "fact": "nf-span",
+   "kind": "none",
+   "round": "601",
+   "verdict": "true",
+   "line": "Looked for, and not found: a wingspan. Read for it: Wikipedia, “Minute hermit”, the revision of 16 October 2026: nothing in the article gives one. Wikidata, item Q1270116, as it stood on 21 August 2026: no wingspan.",
+   "key_sha256": "fb457c723f425d41919344c44092fcd1986c641f74c4cfec5cca4d66e56b6d21",
+   "note": "No sentence, list or box row of the article gives a wingspan. Wikidata has no P2050 statement, only P141, P7725 and P181."
+  },
+  {
+   "bird": "Phaethornis idaliae",
+   "fact": "note-1",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The map is filled only for one sentence of Wikipedia’s, which gives the two ends of the range: roughly Bahia in the north, Rio de Janeiro state in the south. The two states are filled, each whole. Brazil is filled in these parts only: whatever lies between the two states stays plain, because no sentence names it. The Atlantic Forest of the last line below is a forest, not an area of the map, and is not drawn.",
+   "key_sha256": "b72188ece578d7163ee916414cd6df624ab9b9a5a1545dbac47b53f8dc670cb8",
+   "note": "\"from approximately Bahia […]\" gives the two ends, and \"roughly\" keeps the hedge. It is true that no sentence names the states between them. The Atlantic Forest is named only as a habitat.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:lead/p1/s2",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Status/p1/s2"
+   ]
+  },
+  {
+   "bird": "Phaethornis idaliae",
+   "fact": "map-1",
+   "kind": "map",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "On the map the area “Bahia” is filled and listed under “Lives”, for these words of Wikipedia’s: “Bahia”. The page fills it by this clause of its rule: the sentence names the land as an end of the bird’s range, and on the map it joins the other fills.",
+   "key_sha256": "8ac94db61fee9506b1a79d5ccaac4e851b70744645a789593b0c24fc0f030fe5",
+   "note": "The sentence names Bahia as the northern end, but with \"approximately\". It is unclear whether the bird is said to live in Bahia itself or only near it.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s1"
+   ]
+  },
+  {
+   "bird": "Phaethornis idaliae",
+   "fact": "map-2",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Rio de Janeiro” is filled and listed under “Lives”, for these words of Wikipedia’s: “Rio de Janeiro state”. The page fills it by this clause of its rule: the sentence names the land as an end of the bird’s range, and on the map it joins the other fills.",
+   "key_sha256": "2a3298f049ffc1f5e79b5e4790b0ef23ccdeab2b694a14d093f8ba447a040e2c",
+   "note": "\"found in southeastern […]\" names Rio de Janeiro state as the southern end of where the bird is found.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s1"
+   ]
+  },
+  {
+   "bird": "Phaethornis idaliae",
+   "fact": "status-read-1",
+   "kind": "status",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wikidata gives this bird the Red List status “least concern” (from the Red List’s edition of 2021). The sentence of Wikipedia’s given as the ground states no other Red List status of the bird, and no newer year for its Red List status: the page need not show it beside Wikidata’s.",
+   "key_sha256": "0e55e525ff0398f4b31d6db9120ba7902e7ef8cfcc72afc9e82fd556fbc0cd74",
+   "note": "The sentence says only \"assessed ... as being of […]\" and gives no year. That matches Wikidata's status.",
+   "rests_on": [
+    "wp:Status/p1/s1"
+   ]
+  },
+  {
+   "bird": "Phaethornis idaliae",
+   "fact": "label-1",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Among the smallest birds on Earth",
+   "key_sha256": "221cbaa00aeab1df65452fce291e6d85503d9a88ed092b75ca2973b1d2e39f31",
+   "note": "\"The minute hermit […].\" carries \"Among the smallest birds on Earth\".",
+   "rests_on": [
+    "wp:Description/p1/s1",
+    "wp:lead/p1/s1",
+    "wp:Description/p1/s2",
+    "wp:Description/p1/s2"
+   ]
+  },
+  {
+   "bird": "Phaethornis idaliae",
+   "fact": "label-2",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "How it looks",
+   "key_sha256": "bc16caecc2e3aff707696ebfec8a293c5f9b0d7fb02ab8089be2bb7c5bc07cf0",
+   "note": "The lines under the title are all about plumage: upperparts, throat, underparts, mask and stripes. That fits \"How it looks\".",
+   "rests_on": [
+    "wp:Description/p1/s3",
+    "wp:Description/p1/s4",
+    "wp:Description/p1/s5"
+   ]
+  },
+  {
+   "bird": "Phaethornis idaliae",
+   "fact": "label-3",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the game card, the nest is:",
+   "key_sha256": "7c898c1255a350f6cd7d997a6327e4a4e6ba263f20230c077e2a8f5872644889",
+   "note": "\"The game card: nest: none.\" The label only introduces what the card prints.",
+   "rests_on": [
+    "card:nest"
+   ]
+  },
+  {
+   "bird": "Phaethornis idaliae",
+   "fact": "label-4",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its name and its kin",
+   "key_sha256": "29724bd31347ffe6de1b2f2ef9baf8faa99f1203554f3ab2d9a534cd68208a06",
+   "note": "The title \"Its name and its kin\" fits what stands under it: the scientific name Phaethornis idaliae, the family Trochilidae, the former conspecific treatment with the little hermit and the superspecies, and \"It is monotypic\". It claims nothing beyond these grounds.",
+   "rests_on": [
+    "wp:lead/p1/s1",
+    "wp:Taxonomy_and_systematics/p1/s1",
+    "wp:Taxonomy_and_systematics/p1/s1",
+    "wp:Taxonomy_and_systematics/p1/s2"
+   ]
+  },
+  {
+   "bird": "Phaethornis idaliae",
+   "fact": "which",
+   "kind": "say",
+   "round": "602",
+   "verdict": "true",
+   "line": "Rio de Janeiro state is filled whole, though the sentence names it only as the southern end of the range. Bahia, which the sentence names only approximately as the other end, is not filled, and nothing else of Brazil is.",
+   "key_sha256": "3159070c3f222528d2eabd6e724ebf9628c3b1f20507a47416ad13e1f53421a0",
+   "note": "The sentence reads \"from approximately Bahia […]\", and the map shows only \"Lives: Rio de Janeiro\". So Rio is the filled southern end, Bahia carries the hedge and is not filled, and no other part of Brazil is filled.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s1"
+   ]
+  },
+  {
+   "bird": "Phaethornis idaliae",
+   "fact": "note-1",
+   "kind": "note",
+   "round": "602",
+   "verdict": "true",
+   "line": "The map is filled only for one sentence of Wikipedia’s, which gives the two ends of the range. Rio de Janeiro state, the southern end, is filled whole. Bahia, the northern end, stays plain: the sentence names it only roughly. Whatever lies between the two stays plain as well, because no sentence names it. So Brazil is filled in one part only, and the map shows less land than the second line below tells of. The Atlantic Forest of the last line is a forest, not an area of the map, and is not drawn.",
+   "key_sha256": "8e93b28bb20e2cf25e646703ccbc01839e565b9925776fbe96013c690f9c7c4a",
+   "note": "This matches the sentence \"from approximately Bahia […]\" and the map, which shows only Rio de Janeiro. The page's line \"Its home is the south-east of Brazil\" does tell of more land than is filled, and \"Atlantic Forest\" is a habitat, not an area of the map. The claim that no sentence names the land in between rests on the sentences given here, which name none.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:lead/p1/s2",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Status/p1/s2"
+   ]
+  },
+  {
+   "bird": "Phaethornis idaliae",
+   "fact": "map-1",
+   "kind": "map",
+   "round": "602",
+   "verdict": "true",
+   "line": "On the map the area “Rio de Janeiro” is filled and listed under “Lives”, for these words of Wikipedia’s: “Rio de Janeiro state”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "f66305fa9a47a2ebb525980933b7a85aa064b0c93c36912d5f2cec24f19b582d",
+   "note": "\"found ... from approximately Bahia […]\" names Rio de Janeiro state as part of where the bird is found, the southern end of its range. The hedge \"approximately\" stands on Bahia, not on Rio, so filling it under \"Lives\" is carried.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s1"
+   ]
+  },
+  {
+   "bird": "Phaethornis idaliae",
+   "fact": "label-1",
+   "kind": "label",
+   "round": "610",
+   "verdict": "true",
+   "line": "Its length",
+   "key_sha256": "00217548d588618a0ed23d98bc4855fee5d5f7ea7ffbf9a82a685a550f22c6e5",
+   "note": "The sentence says \"It is 8.4 […] ... long\", so the row name \"Its length\" fits the figure 8.4–9.2 cm and claims nothing more.",
+   "rests_on": [
+    "wp:Description/p1/s2"
+   ]
+  }
+ ]
+}

@@ -1777,6 +1777,20 @@ class ThePieceOfAPage(unittest.TestCase):
 
 # ---------------------------------------------------------------- the names of a bird's files
 
+# The pages of the site that are not named as slug_of names a bird's files. The build that makes the pages has a
+# rule of its own for a page's name: it makes a hyphen of a letter with a mark, where slug_of leaves the letter
+# without its mark. A page keeps the name the site gives it, and names_of lets that name win, so the bird's map
+# is named as its page is. Each entry is the page's name and the name slug_of gives. An entry that the site's
+# index no longer bears out fails, so that it goes on the day the two rules are one.
+NAMED_BY_ITS_PAGE = {'Callaeas wilsoni': ('north-island-k-kako', 'north-island-kokako')}
+
+
+def named_by_the_pages_build(bird):
+    """The name the pages' build gives a bird's page: an apostrophe goes, and a hyphen stands for every run of what
+    is no plain small letter and no figure, a letter with a mark among them ("North Island Kōkako": north-island-k-kako)."""
+    return re.sub(r'[^a-z0-9]+', '-', re.sub(r"[’']", '', bird.lower())).strip('-')
+
+
 class TheNames(unittest.TestCase):
     def test_a_birds_files_are_named_as_the_sites_pages_are(self):
         for bird, name in (("Swainson's Hawk", 'swainsons-hawk'), ('Sprague’s Pipit', 'spragues-pipit'), ('Kākāpō', 'kakapo'), ('Tūī', 'tui'),
@@ -1796,9 +1810,19 @@ class TheNames(unittest.TestCase):
         site = sightings.names_of_the_site(index)
         self.assertGreaterEqual(len(site), 20)
         by_scientific = {c['scientific']: c for c in cards}
-        for scientific, name in site.items():                                   # every page the site has is named by the same rule
-            self.assertEqual(names[by_scientific[scientific]['card']], name, scientific)
+        with_the_site = sightings.names_of(cards, site)
+        for scientific, name in site.items():                                   # every page the site has is named by the same rule,
+            ruled = names[by_scientific[scientific]['card']]
+            if scientific in NAMED_BY_ITS_PAGE:                                 # but for the pages named above, each still as it says
+                self.assertEqual((name, ruled), NAMED_BY_ITS_PAGE[scientific], scientific)
+            else:
+                self.assertEqual(ruled, name, scientific)
+            self.assertEqual(with_the_site[by_scientific[scientific]['card']], name, scientific)   # and the page's name is the map's
             self.assertTrue(os.path.isfile(os.path.join(PAGES, name + '.json')), name)
+        self.assertEqual(sorted(set(NAMED_BY_ITS_PAGE) - set(site)), [])        # an entry is of a page the site has
+        for scientific, (name, ruled) in NAMED_BY_ITS_PAGE.items():             # and of a name that the pages' rule gives and this one does not
+            self.assertNotEqual(name, ruled, scientific)
+            self.assertEqual(named_by_the_pages_build(by_scientific[scientific]['name']), name, scientific)
 
     def test_the_sites_own_name_for_a_page_wins_and_is_read_as_a_name_only(self):
         folder = scratch()

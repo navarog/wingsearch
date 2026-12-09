@@ -1,0 +1,85 @@
+{
+ "about": "answers of the second reading, one per part (item id, then the number of the part), each with the words that were given",
+ "entries": {
+  "s-1": {
+   "same": true,
+   "note": "The second line is set in small capitals with larger initials (MANED GOOSE.), taken as type style; the first line is in full capitals as in the words.",
+   "words": "Sp. 580. CHLAMYDOCHEN JUBATA. Maned Goose."
+  },
+  "habitat1-1": {
+   "same": true,
+   "words": "Wood Duck, Colonists of New South Wales and Swan River."
+  },
+  "habitat2-1": {
+   "same": true,
+   "note": "No comma stands after 'River' or after 'South Australia' in the print, as in the words. Three small flaws, taken as wear or dirt and not as print: the o of 'or' (Tasmania or any) is broken at the top and looks a little like u; a speck stands over the e of 'the' before 'birds'; a small speck on the baseline after 'across'.",
+   "words": "During the period I had the privilege of observing the birds of Australia in a state of nature, no one of the natatorial forms interested me more than the present species. The result of my observations enables me to state that it seldom, if ever, visits Tasmania or any of the islands in Bass’s Straits; but that on the continent of Australia it is met with at Swan River in South Australia and on the east coast generally, and that its probable range extends across the country between the 25th and 30th degrees of south latitude."
+  },
+  "range2-1": {
+   "same": true,
+   "words": "In South Australia it is one of the commonest of the water birds, frequenting the brooks of the interior."
+  },
+  "range3-1": {
+   "same": true,
+   "words": "No specimen has yet been procured at Port Essington, nor, as far as I am aware, on any part of the north coast."
+  },
+  "nest1-1": {
+   "same": true,
+   "words": "It presents a very pleasing appearance while flying up and down the brooks in flocks of from six to thirty in number, and is equally interesting when perched in small companies on the branches of fallen trees which have found a resting-place in the beds of the rivers and water-holes, or when sitting on the topmost branches of the high gum-trees in the midst of the woods."
+  },
+  "voice1-1": {
+   "same": true,
+   "words": "It frequently utters a loud barking note so unlike the voice of any other goose, as at once to excite the attention of any person who may be traversing the parts of the country it inhabits."
+  },
+  "habitat4-1": {
+   "same": true,
+   "words": "It usually breeds in the hollow parts of large trees, those chosen for the purpose being often situated in the bush far away from water."
+  },
+  "food1-1": {
+   "same": true,
+   "words": "The food consists of grasses and aquatic plants, snails, and insects."
+  },
+  "size1-1": {
+   "same": true,
+   "note": "'length-ened' is divided at a line end; the signature mark '2 A 2' below the last line is not part of the words.",
+   "words": "The male has the head and neck rich brown; the lengthened plumes down the back of the neck black; back, lesser wing-coverts, tertiaries and scapularies brownish grey; the scapularies very broadly margined on their external webs, and very narrowly on their internal webs, with deep velvety black; lower part of the back, rump, upper tail-coverts and tail deep"
+  },
+  "size1-2": {
+   "same": true,
+   "note": "'breast-feathers' and 'silver-grey' are both divided at a line end exactly at their hyphen, so the picture cannot show whether the hyphen belongs to the word or only to the line break; the words keep the hyphen in both.",
+   "words": "black; greater wing-coverts dark grey largely tipped with pure white, the two colours separated by a narrow line of black; spurious wing and primaries very dark brown, the latter deepening into black at their extremities; outer webs of the secondaries or speculum rich glossy green broadly margined with white, their inner webs grey; the last two have their outer webs entirely glossy green and their inner webs grey, with the exception of a narrow margin of white; breast-feathers buffy white, each feather crossed by two irregular bands of brown, the margin between the bands freckled with brown, and a spot of black at each end of the band nearest the tip, giving the whole a mottled appearance; flanks silver-grey, delicately pencilled with fine wavy lines of black; centre of the abdomen and under tail-coverts deep glossy black; bill olive-brown; irides very dark brown; legs and feet dark brown."
+  },
+  "early1-1": {
+   "same": true,
+   "note": "A thin hand-drawn stroke crosses the a of 'was'; the word is still plainly 'was'.",
+   "words": "During the early days of the colony of New South Wales, it was very"
+  },
+  "early1-2": {
+   "same": true,
+   "words": "common on the rivers near Sydney, particularly on the Hawkesbury; at the present time it is sometimes seen there, and is still numerous on the Hunter and other rivers towards the interior limits of the colony."
+  },
+  "flesh1-1": {
+   "same": true,
+   "note": "'unfre-quently' is divided at a line end.",
+   "words": "Its flesh is excellent, and not unfrequently forms an acceptable repast for the settled colonist and the weary traveller."
+  },
+  "tame1-1": {
+   "same": true,
+   "note": "'nu-merous' is divided at a line end.",
+   "words": "I found it to be tolerably tame in disposition, which circumstance enabled me to procure numerous examples without difficulty."
+  },
+  "sexes1-1": {
+   "same": true,
+   "words": "The sexes vary considerably in size and in the beauty of their plumage, the male far exceeding the female in both respects."
+  },
+  "female1-1": {
+   "same": true,
+   "note": "'abdo-men' is divided at a line end.",
+   "words": "The female has the head and neck pale brown, speckled with white on the sides of the face; all the upper surface and wings greyish brown; the scapularies stained with black on their outer webs; lower part of the back black; primaries brown; secondaries and greater coverts tipped with white, the former with a trace of the glossy green so conspicuous in the male, at the base of the outer webs; the markings of the breast are similar to those of the male, but they are larger and paler, and the feathers are destitute of the minute freckles on the margins of the feathers; flanks light brown, crossed with bars of white freckled with brown; centre of the abdomen and under tail-coverts white."
+  },
+  "goose1-1": {
+   "same": true,
+   "words": "Although I have applied the trivial name of goose to this bird it has but little relationship to the typical member of the genus Anser, none of which, as stated in the introduction, exist in Australia, nor, so far as I am aware, in any of the Polynesian Islands."
+  }
+ }
+}

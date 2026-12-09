@@ -1,0 +1,25 @@
+{
+ "bird": "Gulosus aristotelis",
+ "readings": [
+  {
+   "figure": "saunders1899-leaf591",
+   "kind": "alt",
+   "text": "An old black-and-white engraving of a dark bird standing upright on a rock by the sea, seen from the side, with a long neck, a long thin bill hooked at the tip and webbed feet. Behind it waves break on rocks and three small birds swim on the water.",
+   "agrees": true,
+   "remark": "The figure is a black-line engraving on cream paper of a dark cormorant-like bird in side view on a flat rock at the shore, with a long curved neck, a long slender bill hooked at the tip and large webbed feet; surf breaks over a rock at the left and three small birds swim on the water at the right, all as the line says. 'Upright' holds for the raised neck and fore-body, though the body itself slopes at about forty-five degrees and one foot is set forward as in a step. Left out: the bird faces right, has a pale stripe along the base of the bill below a round pale eye, scale-patterned wing feathers and a short rounded tail; there is a dark rock in the right foreground, a distant sail on the horizon and a tiny flying bird in the sky at the left, and the scene is an unframed oval vignette.",
+   "reader": "a second reader in a fresh context, who saw the picture as the page shows it, the page of the book around it, the top of that page, its quarters enlarged, and these words; nothing else of the work",
+   "on": "2026-12-07",
+   "round": "604"
+  },
+  {
+   "figure": "saunders1899-leaf591",
+   "kind": "credit",
+   "text": "From Saunders, 1899, p. 363, in the upper part of the page. No maker’s name was read on the picture.",
+   "agrees": true,
+   "remark": "The top of the page carries the running head PELECANIDAE (with the AE ligature) and the printed page number 363, and the figure sits in the upper part of the page, above the heading THE SHAG, OR GREEN CORMORANT, so number and place are right. I searched all four enlarged quarters and found no name, initials, monogram or title on the figure; the short strokes along the lower right edge below the dark rock read as hatching for water and weed, not as letters. The author Saunders and the year 1899 cannot be seen on these pictures (the page shows neither), so that part is not judged.",
+   "reader": "a second reader in a fresh context, who saw the picture as the page shows it, the page of the book around it, the top of that page, its quarters enlarged, and these words; nothing else of the work",
+   "on": "2026-12-07",
+   "round": "604"
+  }
+ ]
+}

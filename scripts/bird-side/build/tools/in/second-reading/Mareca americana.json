@@ -1,0 +1,51 @@
+{
+ "about": "answers of the second reading, one per part (item id, then the number of the part), each with the words that were given",
+ "entries": {
+  "s-1": {
+   "same": true,
+   "note": "First line in capitals: THE AMERICAN WIGEON. Second line in capitals and small capitals as type style: Mareca americána, with a clear acute stress mark on the third a, then (J. F. Gmelin).",
+   "words": "THE AMERICAN WIGEON. Mareca americána (J. F. Gmelin)."
+  },
+  "food1-1": {
+   "same": true,
+   "words": "In North America this Wigeon is found in summer from Alaska eastward throughout the Fur-countries to Hudson Bay; and on migration it occurs over the greater part of that continent, being numerous on the Chesapeake, where, like the Canvas-back, it feeds on the Vallisneria."
+  },
+  "name1-1": {
+   "same": true,
+   "note": "juici-ness is divided at a line end; curly double quotation marks round Zinzin. with the full stop inside, as in the words.",
+   "words": "Audubon says that it is abundant during winter at New Orleans, where it is much esteemed on account of the juiciness of its flesh, and is best known by the name of “Zinzin.”"
+  },
+  "voice1-1": {
+   "same": true,
+   "note": "Curly double quotation marks round the Bald Pate. with the full stop inside, as in the words.",
+   "words": "In the West and in most parts of the Eastern and Middle States it is called “the Bald Pate.”"
+  },
+  "habitat2-1": {
+   "same": true,
+   "words": "It frequents the rice-fields of the South, wanders to the Bermudas, and is an annual winter-visitor to Mexico, the West India Islands and Central America."
+  },
+  "size1-1": {
+   "same": true,
+   "note": "Print has 7–10 with a short dash (longer than the hyphen of ivory-white), and raised points in 2·1 and 1·5, as in the words.",
+   "words": "The nest of this species is stated by Kennicott to be always on high dry ground, among trees or bushes, at a considerable distance from water; it is a comparatively small depression among the dead leaves, lined with down, and contains from 7–10 ivory-white eggs, measuring 2·1 by 1·5 in."
+  },
+  "voice2-1": {
+   "same": true,
+   "words": "The note is a soft, gentle whistle."
+  },
+  "size3-1": {
+   "same": true,
+   "note": "Print: Length 19 in. ; wing 10·5 in. with a raised point in 10·5; the space before the semicolon is only spacing.",
+   "words": "Length 19 in.; wing 10·5 in."
+  },
+  "number1-1": {
+   "same": true,
+   "words": "Length 19 in."
+  },
+  "number2-1": {
+   "same": true,
+   "note": "Raised point in 10·5, as in the words.",
+   "words": "wing 10·5 in."
+  }
+ }
+}

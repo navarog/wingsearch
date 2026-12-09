@@ -1,0 +1,14 @@
+{
+ "bird": "Leptoptilos dubius",
+ "readings": [
+  {
+   "icon": "lorc/frog",
+   "word": "frogs",
+   "where": "a picture under a food word",
+   "seen_before_the_word": "a frog sitting, seen from the front: two bulging eyes on top of a wide head, round belly, bent hind legs at the sides, webbed feet (could also be: a toad; frog is likelier)",
+   "verdict": "fits",
+   "note": "The picture is a sitting frog seen from the front, exactly the thing the word names.",
+   "round": "batch-12b"
+  }
+ ]
+}

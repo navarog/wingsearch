@@ -1,0 +1,25 @@
+{
+ "bird": "Phylloscopus collybita",
+ "readings": [
+  {
+   "figure": "saunders1899-leaf193",
+   "kind": "alt",
+   "text": "An old engraving in black ink of one small bird, seen from the side, standing on a rough, knobbly branch. Its head is lifted and its thin bill is a little open; it has a pale stripe over a dark eye, a darker back and wings, and pale underparts.",
+   "agrees": true,
+   "remark": "The figure is a black line engraving on cream paper of a single small bird in profile, standing on a rough, gnarled branch; its head is raised, the thin bill is slightly parted, a pale stripe runs over the dark eye, the back and wings are darker and the throat, breast and belly are pale. Everything the line says can be seen and it says nothing that is not there. It leaves out that the bird faces right, that a dark line runs through the eye under the pale stripe, that the tail slants down to the left and the legs are long and thin with long claws, and that a small bare twig forks off the right end of the branch.",
+   "reader": "a second reader in a fresh context, who saw the picture as the page shows it, the page of the book around it, the top of that page, its quarters enlarged, and these words; nothing else of the work",
+   "on": "2026-12-07",
+   "round": "picture-12a-1"
+  },
+  {
+   "figure": "saunders1899-leaf193",
+   "kind": "credit",
+   "text": "From Saunders, 1899, p. 67, in the upper part of the page. No maker’s name was read on the picture.",
+   "agrees": true,
+   "remark": "The top of the page carries the printed number 67 at the right, beside the running head SYLVIINAE, and the figure stands in the upper part of the page, above the heading THE CHIFFCHAFF and the text. I searched all four quarters and found no name, initials, monogram or title on the figure; the only marks that could be taken for letters are loose engraving strokes at the cut left end of the branch and a curled twig tip at the lower right, and neither is readable as lettering. The author Saunders and the year 1899 cannot be seen on these pictures, so that part is not judged.",
+   "reader": "a second reader in a fresh context, who saw the picture as the page shows it, the page of the book around it, the top of that page, its quarters enlarged, and these words; nothing else of the work",
+   "on": "2026-12-07",
+   "round": "picture-12a-1"
+  }
+ ]
+}

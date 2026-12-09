@@ -1,0 +1,914 @@
+{
+ "about": "A second reader’s verdict on every line, note, title and name of a page in sections. Each reading is held to the very words read: “key_sha256” is the SHA-256 of the line, then “ ⟵ ”, then the words it rests on joined by “ ¦ ” (sections.reading_key); the generator makes those words anew from the pinned sources and looks the hash up. “rests_on” names where those words stand. The grounds themselves are not kept (they may be sentences of Wikipedia’s); a reader’s note is kept with any row of five words or more of such a sentence cut short. Written by tools/sections_readings.py.",
+ "readings": [
+  {
+   "bird": "Dicrurus macrocercus",
+   "fact": "lead1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Aggressive and fearless: though only 28 cm long, it will attack far bigger birds that come into the territory where it nests, birds of prey and crows among them.",
+   "key_sha256": "fa2484e29f344d685bcc935aba10ad2da0296ff9fe57a2b7c5dc78c518b3cf50",
+   "note": "The grounds say \"aggressive and fearless\", \"only 28 cm\" and \"attack much larger […]\". The line says the same.",
+   "rests_on": [
+    "wp:Description/p2/s1"
+   ]
+  },
+  {
+   "bird": "Dicrurus macrocercus",
+   "fact": "lead1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It is so aggressive that, while mobbing a large bird of prey, it may sometimes land on it and peck it.",
+   "key_sha256": "a2eb972fd5d53cf11cc2914e958c8148e8d8fa6a05c898e733dae76f84eca105",
+   "note": "The grounds say \"may sometimes land […]\". The line keeps both \"may\" and \"sometimes\".",
+   "rests_on": [
+    "wp:Growth_and_development/p2/s1"
+   ]
+  },
+  {
+   "bird": "Dicrurus macrocercus",
+   "fact": "len",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its length: 28 cm",
+   "key_sha256": "9e9789c65d74514b27e1c9aa604833625654297e6144c5ed0e5409eb6a806ff6",
+   "note": "The grounds say \"measures 28 cm […]\". Number, unit and name match.",
+   "rests_on": [
+    "wp:lead/p1/s3"
+   ]
+  },
+  {
+   "bird": "Dicrurus macrocercus",
+   "fact": "lead2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "For that, people have called it the king crow: an informal name.",
+   "key_sha256": "79c6189918296347a5ae4e0838c55006e6c4c7e85cfa7700e01817e238fa63f2",
+   "note": "The grounds say \"This behaviour earns […]\". The line keeps both the cause and \"informal\".",
+   "rests_on": [
+    "wp:lead/p2/s2"
+   ]
+  },
+  {
+   "bird": "Dicrurus macrocercus",
+   "fact": "lead3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Smaller birds often nest close to a nesting drongo, in the neighbourhood it guards so well.",
+   "key_sha256": "d3cfca1cb09db640c76dcf834afc430121787a6116b0319d024afcb7dad3f8c4",
+   "note": "The grounds say \"Smaller birds often […]\". The line keeps \"often\", and \"guards so well\" restates \"well-guarded\".",
+   "rests_on": [
+    "wp:lead/p2/s3"
+   ]
+  },
+  {
+   "bird": "Dicrurus macrocercus",
+   "fact": "look1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The whole bird is glossy black, and its tail ends in a wide fork.",
+   "key_sha256": "f7547e1e65359581969ae1409827b05e318b5b7dc6788973b01ffdece1db8c2b",
+   "note": "The grounds say \"This bird is […]\". \"The whole bird\" is a plain reading of \"this bird is […]\".",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Dicrurus macrocercus",
+   "fact": "races",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Not all are the same size: birds of northern India are larger than those of Sri Lanka, and those of peninsular India come in between.",
+   "key_sha256": "319c9970f0022f14b84bcb5ab3c2463233e02197bb44f8d1f5e463cd165ef01c",
+   "note": "The grounds say northern India birds \"are larger than […]\" and peninsular ones \"are intermediate in size\". The line drops the subspecies names, which is allowed.",
+   "rests_on": [
+    "wp:Taxonomy_and_systematics/p2/s2"
+   ]
+  },
+  {
+   "bird": "Dicrurus macrocercus",
+   "fact": "size-book",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1880 book on the birds of Sri Lanka gives these measures of the grown male and female:",
+   "key_sha256": "ce1058ec06b6febcb76b41256dca9c0a215a633a91527b29609abd5636b9bf16",
+   "note": "The grounds cite \"A History of the Birds of Ceylon, vol. 1, 1880\", which is a book on Sri Lanka's birds dated 1880, with measures of \"Adult male and female\".",
+   "rests_on": [
+    "size10"
+   ]
+  },
+  {
+   "bird": "Dicrurus macrocercus",
+   "fact": "span",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wikidata gives the spread of its wings as 0.384 metre (38.4 cm), from a study of the risk of birds colliding at a wind farm in India’s Western Ghats.",
+   "key_sha256": "411aa8cdc11b672b9500eddc3784d50e24a9cfa76aa5cfc78547612f754ff2c4",
+   "note": "Wikidata gives \"wingspan: 0.384 metre\" stated in \"Avian collision threat assessment at 'Bhambarwadi Wind Farm Plateau' in northern Western Ghats, India\". The line matches the figure and fairly describes the source.",
+   "rests_on": [
+    "wd:P2050"
+   ]
+  },
+  {
+   "bird": "Dicrurus macrocercus",
+   "fact": "hab1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It is found mostly in open country, and can be found in fields, on savanna and in towns and cities.",
+   "key_sha256": "ab158c870b75312ad23668cbe360b31296697ac06c49c0c649d77f55ee708fee",
+   "note": "The grounds say \"found predominantly in […]\". \"Mostly\" keeps the hedge, and \"towns and cities\" restates \"urban\".",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s5"
+   ]
+  },
+  {
+   "bird": "Dicrurus macrocercus",
+   "fact": "hab1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "With its short legs it sits upright: on an electricity wire, on a bare perch, on a thorny bush.",
+   "key_sha256": "087fb97300f109cd2e1717a7ae50e17ea7d66035f4d8c533cb9fb3e653d23930",
+   "note": "The ground says \"With short legs […]\"; the line only changes the order.",
+   "rests_on": [
+    "wp:Description/p2/s4"
+   ]
+  },
+  {
+   "bird": "Dicrurus macrocercus",
+   "fact": "hab2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In Sri Lanka, an 1880 book found it on open land, tobacco fields and pastures, bushy plains and scattered thorny jungle.",
+   "key_sha256": "db4b945ca31d02af7bfd67d8b17f5f4f87ee244e3f5eeb302b672e481b054e99",
+   "note": "Legge 1880 says \"In Ceylon this Drongo frequents open lands, tobacco- and pasture-fields, bushy plains, and scattered thorny jungle\". Ceylon is Sri Lanka, and leaving out \"on the outskirts\" is an omission, not an addition.",
+   "rests_on": [
+    "food1"
+   ]
+  },
+  {
+   "bird": "Dicrurus macrocercus",
+   "fact": "hab2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The same book says it is often to be seen sitting quietly on the backs of cattle, or on fence tops near the bungalows of Jaffna.",
+   "key_sha256": "1f607c74fb00daaea971b3434fd2bf75b620d07283ddc0656955d7b751f92a3e",
+   "note": "The book says \"frequently to be seen sitting quietly on the backs of cattle or on the tops of fences near the bungalows in Jaffna\". \"Often\" keeps the hedge of \"frequently\".",
+   "rests_on": [
+    "food1"
+   ]
+  },
+  {
+   "bird": "Dicrurus macrocercus",
+   "fact": "food1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It feeds mainly on insects. Beetles, moths, ants, bees, wasps, termites, cicadas, grasshoppers and dragonflies are among those named.",
+   "key_sha256": "6de1a1a9004cde4e38114608cc178c875b10e56603efe6efa4146ea9d2e8ed43",
+   "note": "The ground says \"feed mainly on […]\". The line keeps \"mainly\", and \"among those named\" keeps the list as examples.",
+   "rests_on": [
+    "wp:Food_and_foraging/p1/s2"
+   ]
+  },
+  {
+   "bird": "Dicrurus macrocercus",
+   "fact": "food1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1880 book gives its principal food as beetles (the book says Coleoptera), grasshoppers, winged termites, and ticks, which it takes from cattle.",
+   "key_sha256": "5ad0c27622cd4cf25d99b72254dd10b70987d4c3ad0549a7885714c1526473ee",
+   "note": "The book says \"Its principal food consists of Coleoptera, grasshoppers, winged termites ... and ticks, which latter it takes from cattle\", and the line flags its gloss of Coleoptera as beetles.",
+   "rests_on": [
+    "food2"
+   ]
+  },
+  {
+   "bird": "Dicrurus macrocercus",
+   "fact": "food2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It is mostly a hunter of insects in the air, but it also picks food off plants or from the ground.",
+   "key_sha256": "363e1827f3de3f951275c6170291b6ef1fc81b1468f22eb4dc66300c727097cf",
+   "note": "The ground says \"mostly aerial predators […]\"; the line keeps \"mostly\".",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s2"
+   ]
+  },
+  {
+   "bird": "Dicrurus macrocercus",
+   "fact": "food2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Where a field is being ploughed they gather for the caterpillars and beetle grubs laid bare: as many as 35 of them have been seen.",
+   "key_sha256": "1b8fbef1242685957e07ef066d3da5051a341cbe68caa9c205bee2c0a42d260f",
+   "note": "The grounds say \"congregate in fields […]\" and \"As many as […]\". The line keeps \"as many as\".",
+   "rests_on": [
+    "wp:Food_and_foraging/p1/s4",
+    "wp:Food_and_foraging/p1/s5"
+   ]
+  },
+  {
+   "bird": "Dicrurus macrocercus",
+   "fact": "incub",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Sitting on the eggs: 14–15 days",
+   "key_sha256": "cf2dc39d7e79654d0c44b3dd685c724c73edee2d9a74630ad368f8c2e5021a00",
+   "note": "The ground says \"incubated by both […]\"; the figure, unit and span match.",
+   "rests_on": [
+    "wp:Nesting_and_breeding/p1/s11"
+   ]
+  },
+  {
+   "bird": "Dicrurus macrocercus",
+   "fact": "fledge",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Young in the nest: about 16–20 days",
+   "key_sha256": "2f3f4658507fc80796b5a440225569dedc9ce62ba0fda8cf50a75feabfc09a53",
+   "note": "The ground says \"The young leave […]\"; the line keeps the span and the hedge \"about\".",
+   "rests_on": [
+    "wp:Growth_and_development/p1/s5"
+   ]
+  },
+  {
+   "bird": "Dicrurus macrocercus",
+   "fact": "nest1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The nest is a thin cup of sticks, set where an outer branch of a tree forks. The pair builds it together, in a week.",
+   "key_sha256": "a7003b6df494d43a7b7d114ebf609f5e0daaf85c1623c6192463760f81006cc7",
+   "note": "The grounds give \"a cup made […]\" and \"placed in the […]\", which carry every part of the line.",
+   "rests_on": [
+    "wp:Nesting_and_breeding/p1/s6",
+    "wp:Nesting_and_breeding/p1/s8"
+   ]
+  },
+  {
+   "bird": "Dicrurus macrocercus",
+   "fact": "eggs1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The eggs range from a pale cream to red, marked and spotted. One egg is 26 mm in length and 19 mm across. An 1880 book gives the size in inches:",
+   "key_sha256": "db29fedb9b97e0b3a0b1d3f7798692b52aa3fef2c4aca55abbe0fb80ccb8e1c0",
+   "note": "\"pale cream to […]\" carries the line. The 1880 book (Legge, Birds of Ceylon) does give the size in inches (\"1·01 by 0·75 inch\").",
+   "rests_on": [
+    "wp:Nesting_and_breeding/p1/s10",
+    "size9"
+   ]
+  },
+  {
+   "bird": "Dicrurus macrocercus",
+   "fact": "day",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It is astir at dawn, very early, and many other birds have gone to roost before it does.",
+   "key_sha256": "a3839865bc4d9dab772579c4d395a2c2b9e713de3ed74773eca9120f9ffc364c",
+   "note": "\"become active very […]\" says the same as the line.",
+   "rests_on": [
+    "wp:Food_and_foraging/p1/s1"
+   ]
+  },
+  {
+   "bird": "Dicrurus macrocercus",
+   "fact": "court",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Courtship can include chases full of aerobatics. A pair may lock beaks and wings together, and sometimes the two fall to the ground.",
+   "key_sha256": "13d4ba972b331d8e0d8517ffab7aec360e6beec6ec662147c423b77518d21c76",
+   "note": "\"Courtship can include […]\" keeps the \"can\", \"may\" and \"sometimes\" hedges.",
+   "rests_on": [
+    "wp:Nesting_and_breeding/p1/s3"
+   ]
+  },
+  {
+   "bird": "Dicrurus macrocercus",
+   "fact": "which",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Sri Lanka is filled whole, though the book confines the bird to the Jaffna peninsula and the north-west coast of the island. Java, which the book also names, is filled for a sentence of Wikipedia’s.",
+   "key_sha256": "52ffefad3dcd686ebb9d8a81d39ab0ee77039791929c227411d7b7a83761d0dc",
+   "note": "The map fills Sri Lanka under the book's \"a very singular distribution in Ceylon\", while the book says \"confined to the Jaffna peninsula and the north-west coast\". Java is filled under Wikipedia's \"Java and Bali\", and the book also names Java (\"thence across to Java\").",
+   "rests_on": [
+    "voice2",
+    "range3",
+    "range13"
+   ]
+  },
+  {
+   "bird": "Dicrurus macrocercus",
+   "fact": "rng1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "It is common, staying all year and breeding, in much of the tropical south of Asia: from Iran by way of Pakistan, India, Sri Lanka and Bangladesh to Indonesia and southern China. Japan gets it only as an accidental visitor.",
+   "key_sha256": "dc84255650d44e9e39b890b0f1da188b1e2615c54898dc45fa2c4453b74ee106",
+   "note": "The ground says \"from southwest Iran\"; the line says only \"from Iran\", which can be read as a wider range. The rest (\"common resident breeder\", \"accidental visitor of Japan\") matches.",
+   "rests_on": [
+    "wp:lead/p1/s2"
+   ]
+  },
+  {
+   "bird": "Dicrurus macrocercus",
+   "fact": "rng2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Northern Pakistan and north-eastern Afghanistan have it as a summer visitor; the drongos of Korea are known to migrate.",
+   "key_sha256": "8da9653852af24950116728f6de213b5ded9e157c723bdbe2a9b98353c04106d",
+   "note": "\"summer visitors to […]\" and \"populations in Korea […]\" carry the line.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s3",
+    "wp:Distribution_and_habitat/p1/s4"
+   ]
+  },
+  {
+   "bird": "Dicrurus macrocercus",
+   "fact": "rng3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1880 book on the birds of Sri Lanka has it confined there to the Jaffna peninsula and the north-west coast, as far south as Puttalam, with perhaps a straggler about Colombo.",
+   "key_sha256": "2d61ad79c92ec490f6334a6d9fbc7687305f47eca64c31ca950e2ef151424c49",
+   "note": "Legge 1880, Birds of Ceylon: \"confined to the Jaffna peninsula and the north-west coast, down as far south as Puttalam, perhaps occurring as a straggler about Colombo\"; the line keeps the \"perhaps\".",
+   "rests_on": [
+    "range3"
+   ]
+  },
+  {
+   "bird": "Dicrurus macrocercus",
+   "fact": "rng4",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Just ahead of the Second World War, people brought drongos from Taiwan to Rota, an island, so that they would keep insects down. In the 1950s they are believed to have spread across the sea to Guam; today no bird there is more abundant.",
+   "key_sha256": "e3ade1b18e9cd4164cd93177d22d963e89c2393acfb1262f5f728bb7372037b9",
+   "note": "\"introduced just before […] ... to Guam in the […]\" and \"today the most […]\" carry every part of the line.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p2/s1",
+    "wp:Distribution_and_habitat/p2/s2",
+    "wp:Distribution_and_habitat/p2/s3"
+   ]
+  },
+  {
+   "bird": "Dicrurus macrocercus",
+   "fact": "con1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "On some islands of the Pacific, where it was introduced, it has thrived and grown abundant, so much that it threatens native birds there and birds found nowhere else, and has caused extinctions among them.",
+   "key_sha256": "bf054e6cfd8271bda38692617b1e42243a67e469889a136625e18baf166c8452",
+   "note": "\"introduced to some […]\" carries the line.",
+   "rests_on": [
+    "wp:lead/p3/s2"
+   ]
+  },
+  {
+   "bird": "Dicrurus macrocercus",
+   "fact": "con1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Being hunted by drongos, and having to compete with them, have been suggested as causes of the decline of birds found nowhere else, such as the Guam flycatcher and the bridled white-eye of Rota.",
+   "key_sha256": "89ff1403910969f56cc25c14ae731b02acbc8f07ed079f0f9b59c60849ebb88c",
+   "note": "\"Predation by and […]\" carries the line, hedge kept.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p2/s4"
+   ]
+  },
+  {
+   "bird": "Dicrurus macrocercus",
+   "fact": "con2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Beekeepers find it a nuisance, because it preys on bees. Farmers, though, set up perches in their fields to attract it, so that it will eat pest insects.",
+   "key_sha256": "530b473458ddd1981db90baf486a6b5d8a0a50b80bc9de646c1c91e5baf37df4",
+   "note": "Matches \"a nuisance to beekeepers\" because of \"preying on bees\", and \"farmers attract them […]\".",
+   "rests_on": [
+    "wp:Relationship_to_humans/p1/s1"
+   ]
+  },
+  {
+   "bird": "Dicrurus macrocercus",
+   "fact": "ff1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A trick it is said to play on mynas: it copies the call of a shikra, the mynas take flight, and the drongo steals their prey.",
+   "key_sha256": "2a7f33383816d32e24df62cfb582d6fe191c7dbab06c8822ba94effac6f0ae33",
+   "note": "The hedge \"It is said\" is kept. The line matches \"imitate the call […]\"; \"their prey\" is the plain reading of that sentence.",
+   "rests_on": [
+    "wp:Food_and_foraging/p1/s11"
+   ]
+  },
+  {
+   "bird": "Dicrurus macrocercus",
+   "fact": "ff2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Drongos have been seen at play: a bird lets a leaf fall and catches it again in mid-air. Such games may possibly help a young bird learn its aerobatic skills.",
+   "key_sha256": "96cfc57e49bc26c91ae3cf459afd63faa6f60a4f2e8f2974386d37a98215293a",
+   "note": "Matches \"dropping a leaf […] keeps the hedge \"may possibly help […]\".",
+   "rests_on": [
+    "wp:Growth_and_development/p3/s1"
+   ]
+  },
+  {
+   "bird": "Dicrurus macrocercus",
+   "fact": "ff3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1880 book on the birds of Sri Lanka says the drongo’s odd range there leaves an impression: that the bird reached the island long ago, did not like it, and decided to explore little further.",
+   "key_sha256": "32792c4afe0d8bdc74209f43c8efe59079d77aa86927a090297828d414c2f94f",
+   "note": "Legge's 1880 History of the Birds of Ceylon says \"a very singular distribution\" that \"leaves the impression\" the bird came \"at some remote period\", was \"not liking it\" and chose \"not to continue its explorations much beyond\". The line says the same.",
+   "rests_on": [
+    "voice2"
+   ]
+  },
+  {
+   "bird": "Dicrurus macrocercus",
+   "fact": "nam1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The fork-tailed drongo of Africa is a close relative. Once the black drongo was counted as a subspecies of that bird; now the two are held to be distinct species.",
+   "key_sha256": "a48206c33b583a32c0dcc37573dafd69f1975fe985db8c3d77bc9a62affdcbb7",
+   "note": "The grounds say \"once considered a […] … a close relative\", \"now considered distinct species\", and that the fork-tailed drongo is \"restricted to Africa\".",
+   "rests_on": [
+    "wp:Taxonomy_and_systematics/p1/s1",
+    "wp:Taxonomy_and_systematics/p1/s2"
+   ]
+  },
+  {
+   "bird": "Dicrurus macrocercus",
+   "fact": "nam2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1880 book heads its account “Buchanga atra”. Buchanga is an older name of the genus, derived from Bhujanga, a Hindi name.",
+   "key_sha256": "c2cd5865346c398fd3454ee12fa0945079a4fcb5e3adad18b17585f414f70a90",
+   "note": "The 1880 heading is \"BUCHANGA ATRA\", and the grounds say \"The older genus […]\".",
+   "rests_on": [
+    "H:s",
+    "wp:In_culture/p1/s2"
+   ]
+  },
+  {
+   "bird": "Dicrurus macrocercus",
+   "fact": "nam3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Local names with a meaning: Kotwal, in Hindi, is a policeman; in Malayalam it is Aanaranji, the elephant snatcher; in Tamil Kari kuruvi, the charcoal bird, or Erettai valan, which means two tail.",
+   "key_sha256": "4bf5b5554b5940ecdd4e5befa7bec6e2a014463357c1249e7359bdfa6c8582c3",
+   "note": "Each name and meaning matches the list: \"Kotwal (policeman) in Hindi\", \"Kari kuruvi (charcoal […]\" and \"Aanaranji (elephant snatcher […]\".",
+   "rests_on": [
+    "wp:In_culture/p1/s3"
+   ]
+  },
+  {
+   "bird": "Dicrurus macrocercus",
+   "fact": "nam3b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1880 book has Kotwal from the Deccan, Kari kuruvi from the Tamils of Sri Lanka, and “King-Crow” from Europeans on the island.",
+   "key_sha256": "4ae181b682d5429a9e2ba69434e5721208650afe555492971bf0b8ae584dc999",
+   "note": "The 1880 book gives \"Kotwal, Natives in Deccan\", \"Kari kuruvi, Tamils in Ceylon\" and \"King-Crow … Europeans in Ceylon\".",
+   "rests_on": [
+    "name5",
+    "range1",
+    "name4"
+   ]
+  },
+  {
+   "bird": "Dicrurus macrocercus",
+   "fact": "note-1",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The words under the pictures are Wikipedia’s. A scarab beetle stands for “beetles”.",
+   "key_sha256": "f7455d5f9418eef6706678cb31df3fea4bdaf0c215c11e362dfb7e40970e38ec",
+   "note": "The words \"grasshoppers\", \"beetles\" and \"ants\" are in the Wikipedia sentence. The beetle picture, which looks like an Egyptian scarab, is judged a \"stand-in\" for \"beetles\". The note claims nothing about the unread grasshopper picture.",
+   "rests_on": [
+    "wp:Food_and_foraging/p1/s2",
+    "wp:Food_and_foraging/p1/s2",
+    "wp:Food_and_foraging/p1/s2"
+   ]
+  },
+  {
+   "bird": "Dicrurus macrocercus",
+   "fact": "note-2",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "Filled from a book of 1880, but for the places marked “Wikipedia”. A land is filled whole where its source names a part: Sri Lanka (the north), Iran (the south-west), Afghanistan (the north-east) and China (the south, by the first line below; the book says all of it). Of Indonesia only Java and Bali are filled. Japan, with accidental visitors, and Rota and Guam, with introduced birds, are not filled.",
+   "key_sha256": "bcdf470b1a1e51353332e26810f6c409ea9fa41365597d0633189e3d82915c17",
+   "note": "The book fills Sri Lanka (only Jaffna and the north-west), India, Myanmar (\"Burmah\"), all of China (\"throughout it\"), Taiwan (\"Formosa\") and Thailand (\"Siam\"); Wikipedia fills \"southwest Iran\", \"northeastern Afghanistan\", Pakistan, Bangladesh, Hong Kong and Korea, both Koreas by the ruling. The map lists only the Java provinces and Bali for Indonesia, and does not list Japan (\"accidental visitor\"), Rota or Guam (introduced).",
+   "rests_on": [
+    "voice2",
+    "range14",
+    "range13",
+    "range13",
+    "wp:lead/p1/s2",
+    "wp:lead/p1/s2",
+    "wp:lead/p1/s2",
+    "wp:Distribution_and_habitat/p1/s3",
+    "wp:Taxonomy_and_systematics/p2/s3",
+    "wp:Distribution_and_habitat/p1/s4",
+    "wp:Taxonomy_and_systematics/p2/s6",
+    "wp:lead/p1/s2",
+    "wp:Distribution_and_habitat/p1/s3",
+    "wp:Distribution_and_habitat/p1/s4",
+    "range3",
+    "wp:Distribution_and_habitat/p2/s1",
+    "wp:Distribution_and_habitat/p2/s2",
+    "wp:Distribution_and_habitat/p2/s3"
+   ]
+  },
+  {
+   "bird": "Dicrurus macrocercus",
+   "fact": "map-1",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Sri Lanka” (a country of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “a very singular distribution in Ceylon”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "14e4cf2e8a21ad101bec7bccfa7df355f0565fb21723210e41d3d651dd604b0d",
+   "note": "The book says the bird has \"a very singular distribution in Ceylon\", so it is found there. Ceylon is the older name of Sri Lanka. The book means only a part of the island, which the rule allows.",
+   "rests_on": [
+    "voice2"
+   ]
+  },
+  {
+   "bird": "Dicrurus macrocercus",
+   "fact": "map-2",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “India” (a country of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “throughout the whole of India, extending through Assam and Burmah”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "2c3699178a1cef38ebad14d4bd6f09c2b8236137a7739209ad75984713af5e41",
+   "note": "The book says it \"is found ... throughout the whole of India\", which carries \"Lives\" for India.",
+   "rests_on": [
+    "range14"
+   ]
+  },
+  {
+   "bird": "Dicrurus macrocercus",
+   "fact": "map-3",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Myanmar” (a country of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “throughout the whole of India, extending through Assam and Burmah”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "6bc483351ace3138022eb01fea3e1a5a10f230bf5af649a8c497a5f1e132b6a3",
+   "note": "The book says it is found \"extending through Assam and Burmah into China\". Burmah is the older name of Myanmar, and \"through\" says the bird is found there.",
+   "rests_on": [
+    "range14"
+   ]
+  },
+  {
+   "bird": "Dicrurus macrocercus",
+   "fact": "map-4",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “People's Republic of China” (a country of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “namely China, Mr. Swinhoe writes (P. Z. S. 1871) that it is found throughout it”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "47f99e22765d2aa325f7eacb10f819c1eaed37de73158820a22076126e3e1c5b",
+   "note": "The book says of China that \"it is found throughout it\", which carries \"Lives\".",
+   "rests_on": [
+    "range13"
+   ]
+  },
+  {
+   "bird": "Dicrurus macrocercus",
+   "fact": "map-5",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Taiwan” (a country of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “the island of Formosa; southward it extends into Siam”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "95214c40c1074918826823234114a627c85a0259419611570a90fce8243712d9",
+   "note": "The book says it \"is found throughout it, including ... the island of Formosa\". Formosa is the older name of Taiwan.",
+   "rests_on": [
+    "range13"
+   ]
+  },
+  {
+   "bird": "Dicrurus macrocercus",
+   "fact": "map-6",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Thailand” (a country of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “the island of Formosa; southward it extends into Siam”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "d3055f0d4192a06f18be333fbf2829b2c6ff980f27dafffb9d1f76a83974ef9e",
+   "note": "The book says \"southward it extends into Siam\", so the range reaches into Siam (Thailand). This is presence in part of the land, which the rule allows, not a bare limit.",
+   "rests_on": [
+    "range13"
+   ]
+  },
+  {
+   "bird": "Dicrurus macrocercus",
+   "fact": "map-7",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Iran” is filled and listed under “Lives”, for these words of Wikipedia’s: “Iran”. The page fills it by this clause of its rule: the sentence names the land as an end of the bird’s range, and on the map it joins the other fills.",
+   "key_sha256": "0d465145a4e866499a6ddc2521383ab75a84afa1e3d7e4160829ad3837ee2b94",
+   "note": "The sentence says it is \"a […] ... from southwest Iran\", so the range starts in, and includes, southwest Iran. Only a part of Iran is meant.",
+   "rests_on": [
+    "wp:lead/p1/s2"
+   ]
+  },
+  {
+   "bird": "Dicrurus macrocercus",
+   "fact": "map-8",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Pakistan” is filled and listed under “Lives”, for these words of Wikipedia’s: “Pakistan”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "498e00fd0260ce71f494aad823ecc64b2e4d0132d12235534c9249555a7246fb",
+   "note": "The sentence says it is \"a […] ... through Pakistan\", with no hedge on that land.",
+   "rests_on": [
+    "wp:lead/p1/s2"
+   ]
+  },
+  {
+   "bird": "Dicrurus macrocercus",
+   "fact": "map-9",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Bangladesh” is filled and listed under “Lives”, for these words of Wikipedia’s: “Bangladesh”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "c5824734f73a2a591bf2124b3a296d340bd838f4258e19752be75d0ef5e802df",
+   "note": "The sentence says it is \"a […] ... Bangladesh\", with no hedge on that land.",
+   "rests_on": [
+    "wp:lead/p1/s2"
+   ]
+  },
+  {
+   "bird": "Dicrurus macrocercus",
+   "fact": "map-10",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Afghanistan” is filled and listed under “Lives”, for these words of Wikipedia’s: “Afghanistan”. The page fills it by this clause of its rule: the sentence names a part of the land; a part fills the land whole, as a book’s part does.",
+   "key_sha256": "ccb479e2d26fb752fbca53c891b8f08676be88f05b53a12b2ad7b09f73c5912b",
+   "note": "The sentence says they \"are found […]\". Being found there carries the general \"Lives\" fill, and the sentence names only part of the land, which the page's rule allows.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s3"
+   ]
+  },
+  {
+   "bird": "Dicrurus macrocercus",
+   "fact": "map-11",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Hong Kong” is filled and listed under “Lives”, for these words of Wikipedia’s: “Hong Kong”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "295f591608ceac49ddc071930fd2b7242f6f4243ef4a75d4b28fba6807a846a9",
+   "note": "\"Race cathoecus is […]\" names Hong Kong as a place where the bird is found, with no hedge.",
+   "rests_on": [
+    "wp:Taxonomy_and_systematics/p2/s3"
+   ]
+  },
+  {
+   "bird": "Dicrurus macrocercus",
+   "fact": "map-12",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the areas “North Korea” and “South Korea” are filled and listed under “Lives”, for these words of Wikipedia’s: “Korea”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "c9f22a59e7f62e422e3a1003fed7cfda7f993ce35a16dafcbeafed701c570255",
+   "note": "\"populations in Korea […]\" states that populations live in Korea, without a hedge. Under the 6 Dec 2026 ruling the name \"Korea\" fills both North Korea and South Korea.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s4"
+   ]
+  },
+  {
+   "bird": "Dicrurus macrocercus",
+   "fact": "map-13",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the areas “Banten”, “Jakarta Raya”, “Jawa Barat”, “Jawa Tengah”, “Yogyakarta”, “Jawa Timur” and “Bali” are filled and listed under “Lives”, for these words of Wikipedia’s: “Java and Bali”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "17404bacf4e8cb543d3aaaa19d0a6d85fba74c8e255f4e94fbae27f2559f09d7",
+   "note": "\"Race javanus is […]\" names Java and Bali as places of the bird. The listed provinces all lie on Java, and Bali is named itself.",
+   "rests_on": [
+    "wp:Taxonomy_and_systematics/p2/s6"
+   ]
+  },
+  {
+   "bird": "Dicrurus macrocercus",
+   "fact": "status-read-1",
+   "kind": "status",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wikidata gives this bird the Red List status “least concern” (from the Red List’s edition of 2021). The sentence of Wikipedia’s given as the ground states no other Red List status of the bird, and no newer year for its Red List status: the page need not show it beside Wikidata’s.",
+   "key_sha256": "a8035fe99d9f16b96d469165ca8b0c5fe5d7c551af4bc71363a1eba180e6a91d",
+   "note": "The sentence states only \"least concern\" on the IUCN […] and gives no year, so it states no other status and no newer year.",
+   "rests_on": [
+    "wp:lead/p3/s1"
+   ]
+  },
+  {
+   "bird": "Dicrurus macrocercus",
+   "fact": "label-1",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "The king crow",
+   "key_sha256": "afd95c7eda4ba9204378003b21b0d4cd149a85d750b871eb005efb9ac48b0170",
+   "note": "\"This behaviour earns […]\": the title names what the part goes on to explain.",
+   "rests_on": [
+    "wp:Description/p2/s1",
+    "wp:Growth_and_development/p2/s1",
+    "wp:lead/p1/s3",
+    "wp:lead/p2/s2",
+    "wp:lead/p2/s3"
+   ]
+  },
+  {
+   "bird": "Dicrurus macrocercus",
+   "fact": "label-2",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Size and look",
+   "key_sha256": "9e162de15fab98c64665fc5e0b1bd2599b45933c0ebf6837e4a0a0655c01621c",
+   "note": "The part gives the bird's look (\"glossy black with […]\") and its size (the measures and the wingspan), and the title claims nothing more.",
+   "rests_on": [
+    "wp:Description/p1/s1",
+    "wp:Taxonomy_and_systematics/p2/s2",
+    "size10",
+    "size10",
+    "wd:P2050"
+   ]
+  },
+  {
+   "bird": "Dicrurus macrocercus",
+   "fact": "label-3",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Eggs in a clutch, usually",
+   "key_sha256": "0a4d4594a98d248aececd861a9001eeabda73a4114d566d1936f602f58c3816b",
+   "note": "\"The usual clutch […]\": the label keeps the hedge \"usually\".",
+   "rests_on": [
+    "wp:Nesting_and_breeding/p1/s8"
+   ]
+  },
+  {
+   "bird": "Dicrurus macrocercus",
+   "fact": "label-4",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the game card, the nest is:",
+   "key_sha256": "8014e804355ab4ce8bb53d256a0ee133fa4ed4fafc17e5fcff0ecdfb0d6853fc",
+   "note": "The game card prints \"nest: bowl\", which matches the label.",
+   "rests_on": [
+    "card:nest"
+   ]
+  },
+  {
+   "bird": "Dicrurus macrocercus",
+   "fact": "label-5",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its calls, in Wikipedia’s words",
+   "key_sha256": "692aa6d125d3cefd276b6cabf84a4f9a831ec1e1210633a135e77e3f5bc896e8",
+   "note": "The block quotes Wikipedia's sentence on its calls (\"a wide range […]\").",
+   "rests_on": [
+    "wp:Description/p3/s1"
+   ]
+  },
+  {
+   "bird": "Dicrurus macrocercus",
+   "fact": "rng1",
+   "kind": "say",
+   "round": "602",
+   "verdict": "true",
+   "line": "It is common, staying all year and breeding, in much of the tropical south of Asia: from south-west Iran by way of Pakistan, India, Sri Lanka and Bangladesh to Indonesia and southern China. Japan gets it only as an accidental visitor.",
+   "key_sha256": "bde74ae35b5acb9c05f00a70650dff0e283a9d719bd3ca8d677caa61abab3c1b",
+   "note": "The grounds say \"common resident breeder […]\". The line restates this faithfully, and \"only as an accidental visitor\" matches \"accidental visitor of Japan\".",
+   "rests_on": [
+    "wp:lead/p1/s2"
+   ]
+  },
+  {
+   "bird": "Dicrurus macrocercus",
+   "fact": "note-2",
+   "kind": "note",
+   "round": "602",
+   "verdict": "true",
+   "line": "Filled from a book of 1880, but for the places marked “Wikipedia”. A land is filled whole where its source names a part: Sri Lanka (the north), Iran (the south-west), Afghanistan (the north-east) and China (the south, by the first line below; the book says all of it). Of Indonesia only Java and Bali are filled. Japan, with accidental visitors, and Rota and Guam, with introduced birds, are not filled.",
+   "key_sha256": "9810d3c809f825f3a4552b1ca9f9e4530968d7db57fe653a8433a42d3e6c6b71",
+   "note": "Each claim matches the grounds. Sri Lanka's north is in the 1880 book (\"confined to the Jaffna peninsula and the north-west coast\"), south-west Iran and north-east Afghanistan are in Wikipedia, and China is \"southern China\" in the range line but \"found throughout it\" in the book. Java and Bali (\"Race javanus is […]\") are the only Indonesian areas the map fills, and Japan, Rota and Guam are absent from its Lives list.",
+   "rests_on": [
+    "voice2",
+    "range14",
+    "range13",
+    "range13",
+    "wp:lead/p1/s2",
+    "wp:lead/p1/s2",
+    "wp:lead/p1/s2",
+    "wp:Distribution_and_habitat/p1/s3",
+    "wp:Taxonomy_and_systematics/p2/s3",
+    "wp:Distribution_and_habitat/p1/s4",
+    "wp:Taxonomy_and_systematics/p2/s6",
+    "wp:lead/p1/s2",
+    "wp:Distribution_and_habitat/p1/s3",
+    "wp:Distribution_and_habitat/p1/s4",
+    "range3",
+    "wp:Distribution_and_habitat/p2/s1",
+    "wp:Distribution_and_habitat/p2/s2",
+    "wp:Distribution_and_habitat/p2/s3"
+   ]
+  },
+  {
+   "bird": "Dicrurus macrocercus",
+   "fact": "hab1",
+   "kind": "say",
+   "round": "604",
+   "verdict": "true",
+   "line": "It lives mostly in open country, and can be found in fields, on savanna and in towns and cities.",
+   "key_sha256": "33c4b15b6115732e09c5b3ae855e82b7b28f1bdc83da0d8efb837e67d82eb221",
+   "note": "\"found predominantly in […]\" carries \"mostly\", and \"savanna, fields, and […]\" carries fields, savanna and towns and cities.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s5"
+   ]
+  },
+  {
+   "bird": "Dicrurus macrocercus",
+   "fact": "day",
+   "kind": "say",
+   "round": "604",
+   "verdict": "true",
+   "line": "It is up and about at dawn, very early, and many other birds have gone to roost before it does.",
+   "key_sha256": "94b28aa897e67023c45bd8e42de935bef313cd4863a7ffd39425ce070f26f8c9",
+   "note": "\"become active very […]\" matches the line, and the hedge \"many\" is kept.",
+   "rests_on": [
+    "wp:Food_and_foraging/p1/s1"
+   ]
+  },
+  {
+   "bird": "Dicrurus macrocercus",
+   "fact": "label-1",
+   "kind": "label",
+   "round": "604",
+   "verdict": "true",
+   "line": "The king crow",
+   "key_sha256": "c0e01147fe1e1953925f21020040c80356a84ca163f4224db572de081f290341",
+   "note": "\"This behaviour earns […]\" carries the title, and the text under it calls the name informal.",
+   "rests_on": [
+    "wp:Description/p2/s1",
+    "wp:Growth_and_development/p2/s1",
+    "wp:lead/p2/s2",
+    "wp:lead/p1/s3",
+    "wp:lead/p2/s3"
+   ]
+  },
+  {
+   "bird": "Dicrurus macrocercus",
+   "fact": "note-1",
+   "kind": "note",
+   "round": "620",
+   "verdict": "true",
+   "line": "The words under the pictures are Wikipedia’s. A scarab beetle stands for “beetles”.",
+   "key_sha256": "cef521662771bfbef10bd267c92b9065311d136cfa658d06117c847fe4794650",
+   "note": "The words \"grasshoppers\", \"beetles\" and \"ants\" all appear in Wikipedia's sentence \"They feed mainly […].\" The picture under \"beetles\" is described as a scarab-like beetle and marked a stand-in, so the note's \"A scarab beetle stands for 'beetles'\" matches it.",
+   "rests_on": [
+    "wp:Food_and_foraging/p1/s2",
+    "wp:Food_and_foraging/p1/s2",
+    "wp:Food_and_foraging/p1/s2"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,911 @@
+{
+ "about": "A second reader’s verdict on every line, note, title and name of a page in sections. Each reading is held to the very words read: “key_sha256” is the SHA-256 of the line, then “ ⟵ ”, then the words it rests on joined by “ ¦ ” (sections.reading_key); the generator makes those words anew from the pinned sources and looks the hash up. “rests_on” names where those words stand. The grounds themselves are not kept (they may be sentences of Wikipedia’s); a reader’s note is kept with any row of five words or more of such a sentence cut short. Written by tools/sections_readings.py.",
+ "readings": [
+  {
+   "bird": "Pedionomus torquatus",
+   "fact": "lead1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "No other bird shares a family with the plains-wanderer. It is so unusual a bird that it has a whole family, Pedionomidae, all to itself.",
+   "key_sha256": "a22001c3117d6048a049f6418af2fbbf6a18fd046cae6b28cb2a881be5f043b5",
+   "note": "The grounds say it is \"the only representative […]\". The line says no more than that.",
+   "rests_on": [
+    "wp:lead/p1/s1",
+    "wp:Description/p1/s2"
+   ]
+  },
+  {
+   "bird": "Pedionomus torquatus",
+   "fact": "lead2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It looks like a quail and lives on the ground. Yet it is counted as a wading bird, though an atypical one.",
+   "key_sha256": "d40a8388062e46737c72988c68595e6d280a41f08158801ca4341590b3dfca38",
+   "note": "The grounds say \"a quail-like […]\" and \"an atypical species […] line matches both.",
+   "rests_on": [
+    "wp:lead/p1/s1",
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Pedionomus torquatus",
+   "fact": "lead2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Two kinds of study, RAG-1 sequence data and DNA–DNA hybridization, place it among the waders, as a relative of the jacanas.",
+   "key_sha256": "3ddcd02bdb9bfcb1ae365b9ab4d2632588a5f72f8abfc254881737e9696fce8f",
+   "note": "The grounds say \"DNA–DNA hybridization […]\". The line is faithful to it.",
+   "rests_on": [
+    "wp:Taxonomy/p1/s2"
+   ]
+  },
+  {
+   "bird": "Pedionomus torquatus",
+   "fact": "lead3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It was once believed to be a relative of the buttonquails. So it was put in Galliformes, the order of the gamebirds, or in Gruiformes, beside the cranes and rails.",
+   "key_sha256": "56327636aa2b7ff154daf211887dc3258895914b69bea9d59884d92cba290beb",
+   "note": "The grounds say \"formerly believed to […]\". The line matches.",
+   "rests_on": [
+    "wp:Taxonomy/p1/s1"
+   ]
+  },
+  {
+   "bird": "Pedionomus torquatus",
+   "fact": "lead4",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1865 book says its general outline suggests a very small bustard.",
+   "key_sha256": "c403d02dd8c99fa3471850401a7ce16f5ef1f441519cff4b952e1e4e3284d37a",
+   "note": "Gould's Handbook, 1865, p. 188 says \"Its general contour suggests the idea of a diminutive Bustard\". The line names the right kind of source and year.",
+   "rests_on": [
+    "size6"
+   ]
+  },
+  {
+   "bird": "Pedionomus torquatus",
+   "fact": "len",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "Its length: 15–19 cm",
+   "key_sha256": "cc44586c678ae0f992b41210f61dbeae9f38261b13b3931aa95d9467dc3b093b",
+   "note": "The sentence says only \"measuring 15–19 cm\" and does not say which measure this is. The figure and unit match, but the name \"length\" is not stated by the sentence.",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Pedionomus torquatus",
+   "fact": "look1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Of the grown birds the female is the larger, and substantially so. A black collar spotted with white marks her out.",
+   "key_sha256": "e49411250a6155ac213ce42bf07369c7580584cc83b332ee327c2bdd3d3b1ed1",
+   "note": "The grounds say \"The adult female […]\". The line matches.",
+   "rests_on": [
+    "wp:Description/p1/s4"
+   ]
+  },
+  {
+   "bird": "Pedionomus torquatus",
+   "fact": "look1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1865 book calls the female by far the largest of the two sexes and the richest in colour. Round her neck it describes a broad band of white, thickly spotted with black.",
+   "key_sha256": "fcc8f3be8eca0987b8ca6397f5a024f374dcb4114508b623d0f308caa10a6d81",
+   "note": "Gould 1865 says \"the female being by far the largest and richest in colour\" and \"neck surrounded by a broad band of white, thickly spotted with black\". The line keeps the book's wording and its attribution.",
+   "rests_on": [
+    "size6",
+    "size4"
+   ]
+  },
+  {
+   "bird": "Pedionomus torquatus",
+   "fact": "look2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A grown male is light brown on top. His underparts are fawn-white, with black crescents.",
+   "key_sha256": "dc28f6ed984e00e4e5c08ac9a3f1744f412252aa47c8435d66e9676d83aa48b7",
+   "note": "The grounds say \"The adult male […]\". The line matches.",
+   "rests_on": [
+    "wp:Description/p1/s3"
+   ]
+  },
+  {
+   "bird": "Pedionomus torquatus",
+   "fact": "look2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In the 1865 book the irises of the female’s eyes are straw-yellow and her feet greenish yellow; her bill is yellow, turning black at the point.",
+   "key_sha256": "a376af1265f8659c63bba7ae4644c850422cb18778c3e06514854824eb443a86",
+   "note": "Gould 1865, p. 189 says of the female \"irides straw-yellow; bill yellow, passing into black at the point; feet greenish yellow\". The line matches.",
+   "rests_on": [
+    "size4"
+   ]
+  },
+  {
+   "bird": "Pedionomus torquatus",
+   "fact": "hab1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It needs grassland where some of the plant cover is open and some is denser. In such grassland it forages and roosts.",
+   "key_sha256": "89f8eb595ddc8830fcccdf604689721e3d5b5ae6e22d314ba3c919fd780e23dd",
+   "note": "\"They require grasslands […]\" carries both sentences.",
+   "rests_on": [
+    "wp:Status_and_conservation/p2/s2"
+   ]
+  },
+  {
+   "bird": "Pedionomus torquatus",
+   "fact": "hab1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wikipedia’s article calls that essential if the bird is to survive and recover.",
+   "key_sha256": "a4d009cf6291737ce75e23432229bbf77cad30f7c7d195fa15dd52d9e1f6a8f0",
+   "note": "\"which is essential […]\" is the article's own wording.",
+   "rests_on": [
+    "wp:Status_and_conservation/p2/s2"
+   ]
+  },
+  {
+   "bird": "Pedionomus torquatus",
+   "fact": "hab2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1865 book finds its build admirably suited to living on the wide, dry plains of central Australia.",
+   "key_sha256": "9000aea60291e76ed2bd51494779b680e027db679bed4f0d9e4a335c6c4b0077",
+   "note": "Gould 1865: \"structure ... admirably adapted for inhabiting those extensive and arid plains which characterize the central portions of Australia\".",
+   "rests_on": [
+    "voice1"
+   ]
+  },
+  {
+   "bird": "Pedionomus torquatus",
+   "fact": "clutch",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Eggs in a clutch: 4 eggs",
+   "key_sha256": "4d6372a8a31d2d07c96513e3a480036c9a399b375569a3f3c129f27572c5a5c6",
+   "note": "\"Females lay four eggs\" gives the number of eggs laid. The page calls that a clutch, which the plain sense of the sentence carries.",
+   "rests_on": [
+    "wp:Description/p1/s7"
+   ]
+  },
+  {
+   "bird": "Pedionomus torquatus",
+   "fact": "eggs1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The female lays the eggs. Then it is the male who sits on them.",
+   "key_sha256": "4dc827222bd0a79bd7991a091c34e5948ac4348e6f13ee4533a837fc17475d52",
+   "note": "\"Females lay four […].\"",
+   "rests_on": [
+    "wp:Description/p1/s7"
+   ]
+  },
+  {
+   "bird": "Pedionomus torquatus",
+   "fact": "nest1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It is a ground-nesting bird: its nest is on the ground.",
+   "key_sha256": "6f1d7fec0bd312b90ebedb091d680f0af1eee91c004a2f05812e93ceca0b5dce",
+   "note": "\"the species' ground […]\" carries that it nests on the ground.",
+   "rests_on": [
+    "wp:Status_and_conservation/p1/s1"
+   ]
+  },
+  {
+   "bird": "Pedionomus torquatus",
+   "fact": "egg1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1865 book describes one fully formed egg, taken from inside a female: stone-white, sprinkled with small blotches of umber-brown and vinous grey, most of them at the larger end.",
+   "key_sha256": "d44e122907a2d76c56bde7d9d9fd9ebac6bb3c921715c76a766ca68e394a2dc5",
+   "note": "Gould 1865: \"a fully developed egg ... took from the ovarium of a female ... stone-white sprinkled with small blotches of umber-brown and vinous grey ... predominating at the larger end\".",
+   "rests_on": [
+    "size1"
+   ]
+  },
+  {
+   "bird": "Pedionomus torquatus",
+   "fact": "beh1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It is very well camouflaged. When anything disturbs it, the first thing it does is hide.",
+   "key_sha256": "ebaf0f52e456e965c12fdb6b017c8df47a664c574aa2d2fc995488bfbd68a0a9",
+   "note": "\"They have excellent […].\"",
+   "rests_on": [
+    "wp:Description/p1/s5"
+   ]
+  },
+  {
+   "bird": "Pedionomus torquatus",
+   "fact": "beh1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "If something comes too near, it runs instead of flying. At flying it is very poor.",
+   "key_sha256": "772b74aee0cc0c054c3db8763a257e03f701313289faafe9f2077d9343104995",
+   "note": "\"If approached too […].\"",
+   "rests_on": [
+    "wp:Description/p1/s6"
+   ]
+  },
+  {
+   "bird": "Pedionomus torquatus",
+   "fact": "beh2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1865 book says its long legs, like those of a courser, suit it admirably for running, while its short, round, hollow wings are little fitted for flying far.",
+   "key_sha256": "19d9fbc77b6e28b245ad4dce5ebf58ede7a07bbcf95be8ec4ec97a5cd1ed0869",
+   "note": "Gould 1865: \"lengthened and courser-like legs ... admirably suited for running, while its short, round and concave wings are as little adapted for extensive flight\".",
+   "rests_on": [
+    "voice1"
+   ]
+  },
+  {
+   "bird": "Pedionomus torquatus",
+   "fact": "beh2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "When it does take wing, the writer adds, its flight is more contracted than that of any bird he knew.",
+   "key_sha256": "a386b52010840d795b40463cd081776685b1beb8f8ac0f21c4b9f6e6feecbcab",
+   "note": "Gould's words are \"when it does take wing its flight is more contracted than that of any bird with which I am acquainted.\" The line is a faithful paraphrase.",
+   "rests_on": [
+    "voice2"
+   ]
+  },
+  {
+   "bird": "Pedionomus torquatus",
+   "fact": "which",
+   "kind": "say",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "Each of the four states is filled whole, though the sentences name only a part of each: the Riverina in New South Wales, the west of Queensland, the north of Victoria and the north-east of South Australia. Australia is filled in these states only. An 1865 book speaks of the plains of “the central portions of Australia”: a part of the land, for which nothing is filled.",
+   "key_sha256": "617fbafcf0e9abc0ff776e4ad4f38b484f38b0beed99e4f65b9d6831af5e46ce",
+   "note": "The line says the sentences name only a part of each state. But the historic-range sentence names Victoria, New South Wales and South Australia whole (\"including Victoria, New […]\"), though only for the past. Only Queensland is named in part alone (\"western Queensland\"). The 1865 \"central portions of Australia\" is rightly treated as unfilled.",
+   "rests_on": [
+    "wp:lead/p1/s3",
+    "wp:Status_and_conservation/p1/s2",
+    "voice1"
+   ]
+  },
+  {
+   "bird": "Pedionomus torquatus",
+   "fact": "rng1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It lives in Australia and nowhere else.",
+   "key_sha256": "61b10e6becbe7f97959ab860db584bfd483adef1ccfd06d127fca48d1493e389",
+   "note": "The ground says \"It is endemic […].\"",
+   "rests_on": [
+    "wp:lead/p1/s2"
+   ]
+  },
+  {
+   "bird": "Pedionomus torquatus",
+   "fact": "rng1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In the past its range took in a large part of eastern Australia, including the Northern Territory, South Australia, Victoria and New South Wales.",
+   "key_sha256": "ec790a4c98b8f89873270d258a3a56f58774b4ef60688b645a7d92e2021f890e",
+   "note": "The ground says \"Its historic range […].\" \"A large part\" renders \"much of\".",
+   "rests_on": [
+    "wp:lead/p1/s3"
+   ]
+  },
+  {
+   "bird": "Pedionomus torquatus",
+   "fact": "rng2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In recent years the populations known to remain have been concentrated in western Queensland and in New South Wales, in its Riverina region.",
+   "key_sha256": "7bc71c398e0d417c067e717480907c182654365876a0cccb8398f6d45e38abad",
+   "note": "The ground says \"in recent years... remaining known populations […].\"",
+   "rests_on": [
+    "wp:lead/p1/s3"
+   ]
+  },
+  {
+   "bird": "Pedionomus torquatus",
+   "fact": "rng3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "BirdLife International has picked out places that matter for conserving the bird: the Riverina Plains of New South Wales, the Patho Plains in the north of Victoria, the Astrebla and Diamantina Grasslands of western Queensland, and three stations in the north-east of South Australia.",
+   "key_sha256": "16988637b4cade7d2d5949821884c6f58c21711a251bfec1380c05d75482546e",
+   "note": "The sites the line lists match the BirdLife sentence: the three named Stations in north […].",
+   "rests_on": [
+    "wp:Status_and_conservation/p1/s2"
+   ]
+  },
+  {
+   "bird": "Pedionomus torquatus",
+   "fact": "status-wp",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the IUCN Red List of 2022 the bird is Endangered. Australia’s own EPBC Act, a law of 1999, lists it as critically endangered.",
+   "key_sha256": "9eeffa626a19e47338d00441a18d1512bb71ed1b2c41f7a661f8680463810e94",
+   "note": "The grounds say \"listed as Endangered […]\" and \"critically endangered under the... EPBC Act\" 1999. Both are kept apart rightly.",
+   "rests_on": [
+    "wp:International/p1/s1",
+    "wp:Australia/p1/s1"
+   ]
+  },
+  {
+   "bird": "Pedionomus torquatus",
+   "fact": "con1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its numbers have fallen for two reasons: native grassland has been turned into cultivated land, and the fox, an animal that was introduced, preys on it intensively.",
+   "key_sha256": "b7b7cf0f070561c341c6c10cbb3ee0027184dacbdd3c6e5f258389c363f1d110",
+   "note": "The ground says \"conversion of native […].\" These are the two causes named.",
+   "rests_on": [
+    "wp:Status_and_conservation/p1/s1"
+   ]
+  },
+  {
+   "bird": "Pedionomus torquatus",
+   "fact": "con1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The bird nests on the ground, flies poorly and tends to run from a predator instead of flying. All that makes it easy for a fox to catch.",
+   "key_sha256": "caa7b2b7b098ed19d4b674ce408e86b3252a1e7e34a7e22e546fc9955b7be3ef",
+   "note": "The ground says \"ground-nesting habits […].\"",
+   "rests_on": [
+    "wp:Status_and_conservation/p1/s1"
+   ]
+  },
+  {
+   "bird": "Pedionomus torquatus",
+   "fact": "con2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Late in 2018 a captive population was set up in Dubbo. The Taronga Western Plains Zoo there houses it in a place built for the purpose, which holds 30 aviaries.",
+   "key_sha256": "a415464f61ec395c6feeab4d0f23c6e279f0577815be86947c837aaab7380c85",
+   "note": "The ground says \"established in late […].\"",
+   "rests_on": [
+    "wp:Conservation_efforts/p1/s1"
+   ]
+  },
+  {
+   "bird": "Pedionomus torquatus",
+   "fact": "con2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "These birds are to be an insurance population. They belong to a programme of breeding birds and releasing them to support the wild ones, under the national plan for conserving the species.",
+   "key_sha256": "1c2a6905001d35730bbe3af261d7e93519290d3715d141854fe6512b32bd677e",
+   "note": "The line follows \"will form an […]\" and adds nothing.",
+   "rests_on": [
+    "wp:Conservation_efforts/p1/s2"
+   ]
+  },
+  {
+   "bird": "Pedionomus torquatus",
+   "fact": "con3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A study of 2018 listed the birds of Australia most likely to die out. The plains-wanderer came sixth.",
+   "key_sha256": "8165862c64f96d34ee540d0a9c703d0ab8ff6836e5f7e7fc4bc1de049d46be07",
+   "note": "\"A 2018 study […]\" carries the year, the rank and the list.",
+   "rests_on": [
+    "wp:Australia/p2/s1"
+   ]
+  },
+  {
+   "bird": "Pedionomus torquatus",
+   "fact": "ff1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It will hide in the thin plants, or keep quite still on bare ground, and not rise until someone has nearly trodden on it, an 1865 book says.",
+   "key_sha256": "76a293b65d25ffc2231bce354d18d7e02264cade6e9ef59238c0a129a81bfa51",
+   "note": "This renders \"secreting itself among the scanty herbage or of remaining quiet on the bare ground until it is nearly trodden upon before it will rise\". The grounds give Gould's Handbook, 1865, p. 188, so \"an 1865 book\" is right.",
+   "rests_on": [
+    "voice2"
+   ]
+  },
+  {
+   "bird": "Pedionomus torquatus",
+   "fact": "ff2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1865 book supposed that other species of this form would be discovered whenever the vast interior of Australia was explored.",
+   "key_sha256": "9db99298923a28fb98b37d0c312b55b6dd2963bcbdbe5125c0e527ab908b312f",
+   "note": "\"we may reasonably suppose, that whenever the vast interior of that country shall be explored, other species of this form will be discovered\" carries the line. \"Supposed\" keeps the hedge, and the 1865 book is correctly named.",
+   "rests_on": [
+    "voice1"
+   ]
+  },
+  {
+   "bird": "Pedionomus torquatus",
+   "fact": "ff2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wikipedia’s article has it as the only member of its genus.",
+   "key_sha256": "6faa885fe87ab632e2e1520dcb9160dec13ae4727950ceb7d040645cf3656808",
+   "note": "The article says \"the only representative […]\".",
+   "rests_on": [
+    "wp:lead/p1/s1"
+   ]
+  },
+  {
+   "bird": "Pedionomus torquatus",
+   "fact": "ff3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Perhaps its body has simply kept a very old form. That would mean that the seedsnipes, the painted snipe and the jacanas, birds with very different ways of life, all came from birds much like the plains-wanderer of today.",
+   "key_sha256": "f753aad94290913e5ecfa5be5e791d4a8329837274e5f03bcfddb638beaae423",
+   "note": "The line rests on \"perhaps it is […]\" and \"In the latter […]\". \"Perhaps\" and \"would\" keep the hedge.",
+   "rests_on": [
+    "wp:Taxonomy/p1/s3",
+    "wp:Taxonomy/p1/s4"
+   ]
+  },
+  {
+   "bird": "Pedionomus torquatus",
+   "fact": "nam1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1865 book heads its account “Collared Plain-Wanderer”.",
+   "key_sha256": "57fdd04c8e848a0dc0d0b80b9ae8dfd982939fe4ab7633ddba630c2e10ffc6cc",
+   "note": "The heading reads \"Sp. 485. PEDIONOMUS TORQUATUS, Gould. Collared Plain-Wanderer.\" and the grounds date it 1865.",
+   "rests_on": [
+    "H:s"
+   ]
+  },
+  {
+   "bird": "Pedionomus torquatus",
+   "fact": "nam1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The scientific name in that heading, Pedionomus torquatus, is the one Wikipedia’s article gives too.",
+   "key_sha256": "834f9d78d39e404977389e48e9e85f946e5b4818b6171c80179503e80b8fc9d7",
+   "note": "The book's \"PEDIONOMUS TORQUATUS\" matches the article's \"(Pedionomus torquatus)\".",
+   "rests_on": [
+    "H:s",
+    "wp:lead/p1/s1"
+   ]
+  },
+  {
+   "bird": "Pedionomus torquatus",
+   "fact": "nam2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Pedionomus, its genus, holds no other bird. Neither does its family, Pedionomidae.",
+   "key_sha256": "7d02877ced77138444fe120e753b754a2e16d670796197e34406b3dbca83efbf",
+   "note": "\"the only representative […]\" carries both claims.",
+   "rests_on": [
+    "wp:lead/p1/s1"
+   ]
+  },
+  {
+   "bird": "Pedionomus torquatus",
+   "fact": "nf-span",
+   "kind": "none",
+   "round": "601",
+   "verdict": "true",
+   "line": "Looked for, and not found: a wingspan in the article or in the 1865 book. Read for it: Wikipedia, “Plains-wanderer”, the revision of 24 July 2026: no sentence, list, table or caption gives one. Gould, 1865, vol. 2, pp. 187–189: none. Wikidata, item Q665606, as it stood on 15 November 2026, does give a wingspan: 97 centimetre, stated in a handbook. This page does not show that figure.",
+   "key_sha256": "de141dc88445ca6c81921d921c2ef7f3b0998ac63d5721bb11c9c3f26f80cdb5",
+   "note": "No sentence, list, table or box row of the article gives a wingspan. The book passages give only \"wing 3¼\" and \"wing 3⅝\", which are wing lengths, though the file holds passages rather than whole pp. 187–189, so the book's whole pages cannot be checked. Wikidata P2050 does say \"wingspan: 97 centimetre\", stated in Handbook of the Birds of the World, as the line reports."
+  },
+  {
+   "bird": "Pedionomus torquatus",
+   "fact": "note-1",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The two lower rows are an 1865 book’s measures, given there in inches. The shorter of them lies below Wikipedia’s span.",
+   "key_sha256": "e5ac0200ef7d42e643923760b1eaeee98e90d2e011607e68edd0ec62e5b72296",
+   "note": "Gould gives 'Total length 4½ inches' (11.4 cm) and '7 inches' (17.8 cm). The shorter, 11.4 cm, lies below Wikipedia's '15–19 cm'.",
+   "rests_on": [
+    "wp:Description/p1/s1",
+    "number1",
+    "number2"
+   ]
+  },
+  {
+   "bird": "Pedionomus torquatus",
+   "fact": "note-2",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "All three weights are Wikidata’s: one at birth, one for a grown male, one for a grown female.",
+   "key_sha256": "54fd77ef2140c9f0f11e8dfd33abde8892969c675c1061b2dabea13f4a9bf167",
+   "note": "Wikidata gives 10 g with role 'birth weight', 54 g 'male organism' 'adult weight' and 72.4 g 'female organism' 'adult weight'. The line matches all three.",
+   "rests_on": [
+    "wd:P2067:1",
+    "wd:P2067:2",
+    "wd:P2067:3"
+   ]
+  },
+  {
+   "bird": "Pedionomus torquatus",
+   "fact": "note-3",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The map is filled from two sentences of Wikipedia’s. Each of the four states is filled whole, though the lines below name only a part of each. The Northern Territory, which a line below names only for the range of the past, is left plain.",
+   "key_sha256": "70e5e3f1e17ca1aa1d2f0c7a6690201b2509deff378cb25f07ad60e5a09f32bb",
+   "note": "The note describes the map correctly. Two sentences are used, each names only part of each state ('Riverina region of', 'western', 'northern', 'north-eastern'), and the Northern Territory appears only under 'historic range' and is left unfilled.",
+   "rests_on": [
+    "wp:lead/p1/s3",
+    "wp:lead/p1/s3",
+    "wp:Status_and_conservation/p1/s2",
+    "wp:Status_and_conservation/p1/s2",
+    "wp:lead/p1/s3",
+    "wp:lead/p1/s3",
+    "wp:Status_and_conservation/p1/s2"
+   ]
+  },
+  {
+   "bird": "Pedionomus torquatus",
+   "fact": "map-1",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “New South Wales” is filled and listed under “Lives”, for these words of Wikipedia’s: “New South Wales”. The page fills it by this clause of its rule: the sentence names a part of the land; a part fills the land whole, as a book’s part does.",
+   "key_sha256": "8b37fb062fbc2f809511f44442b22c53d3b555c5d6d09d9f58676a3a5c1ef540",
+   "note": "'remaining known populations […]' says the bird lives in a part of NSW. Under the rule a part fills the whole state.",
+   "rests_on": [
+    "wp:lead/p1/s3"
+   ]
+  },
+  {
+   "bird": "Pedionomus torquatus",
+   "fact": "map-2",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Queensland” is filled and listed under “Lives”, for these words of Wikipedia’s: “Queensland”. The page fills it by this clause of its rule: the sentence names a part of the land; a part fills the land whole, as a book’s part does.",
+   "key_sha256": "d29cd79fe23664e5baf907f65a3e3597f18a060145a4e46af05043b26570802f",
+   "note": "'remaining known populations […] ... western Queensland' says the bird lives in part of Queensland. Under the rule a part fills the whole state.",
+   "rests_on": [
+    "wp:lead/p1/s3"
+   ]
+  },
+  {
+   "bird": "Pedionomus torquatus",
+   "fact": "map-3",
+   "kind": "map",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "On the map the area “Victoria” is filled and listed under “Lives”, for these words of Wikipedia’s: “Victoria”. The page fills it by this clause of its rule: the sentence names a part of the land; a part fills the land whole, as a book’s part does.",
+   "key_sha256": "0738b7343d112b184dc719a5fb4174718dab431c8072560dbf1e74cb2f15dd0e",
+   "note": "The sentence only says 'Patho Plains in […]' is a site 'identified ... as being important […]'. It does not plainly say the bird lives there, and the other sentence places Victoria only in the 'historic range'.",
+   "rests_on": [
+    "wp:Status_and_conservation/p1/s2"
+   ]
+  },
+  {
+   "bird": "Pedionomus torquatus",
+   "fact": "map-4",
+   "kind": "map",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "On the map the area “South Australia” is filled and listed under “Lives”, for these words of Wikipedia’s: “South Australia”. The page fills it by this clause of its rule: the sentence names a part of the land; a part fills the land whole, as a book’s part does.",
+   "key_sha256": "b1c8f4504977d9c244ed0a6a761eea7d205ac6318a2f6985081a106006b12cb1",
+   "note": "The sentence only says stations 'in north […]' are 'important for plains […]'. It does not plainly say the bird lives there, and South Australia is otherwise named only in the 'historic range'.",
+   "rests_on": [
+    "wp:Status_and_conservation/p1/s2"
+   ]
+  },
+  {
+   "bird": "Pedionomus torquatus",
+   "fact": "status-read-1",
+   "kind": "status",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wikidata gives this bird the Red List status “endangered” (from the Red List’s edition of 2021). The sentence of Wikipedia’s given as the ground states no other Red List status of the bird, and no newer year for its Red List status: the page need not show it beside Wikidata’s.",
+   "key_sha256": "b9da123674677abe192357fbb99dfe4c18bcdcb64ae6918ae4057b7674ec963a",
+   "note": "'Their conservation status […]' names no Red List status and no year.",
+   "rests_on": [
+    "wp:Australia/p1/s2"
+   ]
+  },
+  {
+   "bird": "Pedionomus torquatus",
+   "fact": "status-read-2",
+   "kind": "status",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wikidata gives this bird the Red List status “endangered” (from the Red List’s edition of 2021). The sentence of Wikipedia’s given as the ground states no other Red List status of the bird, and no newer year for its Red List status: the page need not show it beside Wikidata’s.",
+   "key_sha256": "3c2b1e7665bed4c8801baab8113dfeeb9824285b58dfbf4276ff972989e813c0",
+   "note": "'it has become endangered' states no Red List status other than endangered and gives no year.",
+   "rests_on": [
+    "wp:lead/p1/s3"
+   ]
+  },
+  {
+   "bird": "Pedionomus torquatus",
+   "fact": "label-1",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "A family of one",
+   "key_sha256": "27a7a9bf94fec8b1d0ceceea14b825253bbbabccb1589ab833ccdbc22a85096e",
+   "note": "'the only representative […]' carry 'A family of one'.",
+   "rests_on": [
+    "wp:lead/p1/s1",
+    "wp:Description/p1/s2",
+    "wp:lead/p1/s1",
+    "wp:Description/p1/s1",
+    "wp:Taxonomy/p1/s2",
+    "wp:Taxonomy/p1/s1",
+    "size6"
+   ]
+  },
+  {
+   "bird": "Pedionomus torquatus",
+   "fact": "label-2",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "A total length in an 1865 book",
+   "key_sha256": "0c4277cda8105fb43550df7ec6ded90bf619df7e583d9a40e8fe11a3252c3923",
+   "note": "Gould's Handbook, vol. 2, 1865, p. 189 gives 'Total length 4½ inches', which is 11.4 cm.",
+   "rests_on": [
+    "number1"
+   ]
+  },
+  {
+   "bird": "Pedionomus torquatus",
+   "fact": "label-3",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Another total length in that book",
+   "key_sha256": "f32f33ab2e609791c17e55456e1a5ef1af2b98cfdc6b44940ea27f98efe07724",
+   "note": "The same 1865 book, p. 189, gives 'Total length 7 inches', which is 17.8 cm; 'Another … in that book' fits.",
+   "rests_on": [
+    "number2"
+   ]
+  },
+  {
+   "bird": "Pedionomus torquatus",
+   "fact": "label-4",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Weight at birth",
+   "key_sha256": "dc9902ab7ca02fdbf7f75fbf6000267457d7f61b9e421c7b6cbd5a1b0d2a0186",
+   "note": "Wikidata gives 'mass: 10 gram' with the role 'birth weight'.",
+   "rests_on": [
+    "wd:P2067:1"
+   ]
+  },
+  {
+   "bird": "Pedionomus torquatus",
+   "fact": "label-5",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "A grown male’s weight",
+   "key_sha256": "c687d47237b761c22e33b04bfe568f1848836c47cae134c6141ddbc34d9a6a54",
+   "note": "Wikidata gives 'mass: 54 gram', marked male organism, with the role 'adult weight'.",
+   "rests_on": [
+    "wd:P2067:2"
+   ]
+  },
+  {
+   "bird": "Pedionomus torquatus",
+   "fact": "label-6",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "A grown female’s weight",
+   "key_sha256": "829ddc625f5de1f3f8817292110f773bfe4c8fc38a28aae63a90e50ca39167ec",
+   "note": "Wikidata gives 'mass: 72.4 gram', marked female organism, with the role 'adult weight'.",
+   "rests_on": [
+    "wd:P2067:3"
+   ]
+  },
+  {
+   "bird": "Pedionomus torquatus",
+   "fact": "label-7",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Size and look",
+   "key_sha256": "76ffcd664b4008af69b44aa9b20057792b41ad6b6e695b5575d7cc33817a1291",
+   "note": "Everything under the title is a size, a weight or plumage and colour of bill, eyes and feet, so 'Size and look' claims nothing more.",
+   "rests_on": [
+    "wp:Description/p1/s1",
+    "number1",
+    "number2",
+    "wd:P2067:1",
+    "wd:P2067:2",
+    "wd:P2067:3",
+    "wp:Description/p1/s4",
+    "size6",
+    "size4",
+    "wp:Description/p1/s3",
+    "size4"
+   ]
+  },
+  {
+   "bird": "Pedionomus torquatus",
+   "fact": "label-8",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Days the eggs are sat on",
+   "key_sha256": "ce4d3aec2dcb3e3408524ddda690ff1a2d7b1a9cac20e47daafe3177b21c0691",
+   "note": "Wikidata's 'egg incubation period: 23 day' is the number of days the eggs are sat on.",
+   "rests_on": [
+    "wd:P7770"
+   ]
+  },
+  {
+   "bird": "Pedionomus torquatus",
+   "fact": "label-9",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wikidata’s figure.",
+   "key_sha256": "4bf846c17974e358ba274fbafb252c00beefa311c311dda280c0e7a69c295065",
+   "note": "The 23 days comes from Wikidata's item Q665606.",
+   "rests_on": [
+    "wd:P7770"
+   ]
+  },
+  {
+   "bird": "Pedionomus torquatus",
+   "fact": "label-10",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the game card, the nest is:",
+   "key_sha256": "19f3a8ba3a7a2b020a456259400214430df6aa798abd50db80fc9d96e3c66471",
+   "note": "The game card prints 'nest: ground'.",
+   "rests_on": [
+    "card:nest"
+   ]
+  },
+  {
+   "bird": "Pedionomus torquatus",
+   "fact": "len",
+   "kind": "fig",
+   "round": "602",
+   "verdict": "true",
+   "line": "It measures: 15–19 cm",
+   "key_sha256": "3a3d345414e027155ac45259b02fcfbcbca6db69161477e27eb919f4162c4f3a",
+   "note": "The sentence says \"measuring 15–19 cm\". The line gives the same number, unit and span, and names it as the bird's size.",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Pedionomus torquatus",
+   "fact": "which",
+   "kind": "say",
+   "round": "602",
+   "verdict": "true",
+   "line": "New South Wales and Queensland are filled whole, though the sentence places the populations known to remain in a part of each: the Riverina region of the one, the west of the other. Australia is filled in these two states only. An 1865 book speaks of the plains of “the central portions of Australia”: a part of the land, for which nothing is filled.",
+   "key_sha256": "823216bfa8e5def67b80fd24e9c184178aff889d9fa5ee2c2d1df2adb4c5d941",
+   "note": "The sentence places \"remaining known populations […]\", and the map fills only these two states, whole. Gould's \"the central portions of Australia\" is rightly called a part of the land for which nothing is filled.",
+   "rests_on": [
+    "wp:lead/p1/s3",
+    "voice1"
+   ]
+  },
+  {
+   "bird": "Pedionomus torquatus",
+   "fact": "note-1",
+   "kind": "note",
+   "round": "602",
+   "verdict": "true",
+   "line": "The two lower rows are an 1865 book’s measures, given there in inches. The shorter of them lies below Wikipedia’s span.",
+   "key_sha256": "d58f8a8ecece06de434a2d962f50466e77666f11365add7ed7baa7ab4f978818",
+   "note": "Gould gives \"Total length 4½ inches\" and \"Total length 7 inches\", which are 11.4 cm and 17.8 cm. The 11.4 cm lies below Wikipedia's \"15–19 cm\".",
+   "rests_on": [
+    "wp:Description/p1/s1",
+    "number1",
+    "number2"
+   ]
+  },
+  {
+   "bird": "Pedionomus torquatus",
+   "fact": "note-3",
+   "kind": "note",
+   "round": "602",
+   "verdict": "true",
+   "line": "The map is filled from one sentence of Wikipedia’s, for the two states where it places the populations known to remain. Victoria and South Australia, where a line below names places that matter for conserving the bird, are left plain. So is the Northern Territory, which a line below names with them for the range of the past.",
+   "key_sha256": "bb1c13c35989277d4e2f97d03a81b5e9d2b5fe61d8b67d4076bdccb7eb017aa0",
+   "note": "The map fills only New South Wales and Queensland, where the sentence places \"remaining known populations\". BirdLife's sites include \"Patho Plains in […] is named only for the \"historic range\"; all three are left plain.",
+   "rests_on": [
+    "wp:lead/p1/s3",
+    "wp:lead/p1/s3",
+    "wp:lead/p1/s3",
+    "wp:lead/p1/s3",
+    "wp:Status_and_conservation/p1/s2"
+   ]
+  },
+  {
+   "bird": "Pedionomus torquatus",
+   "fact": "label-2",
+   "kind": "label",
+   "round": "603",
+   "verdict": "true",
+   "line": "Total length in an 1865 book",
+   "key_sha256": "1322827405ef7cd4cc6d4070745af39974f8f3cda3af943b418a160183dddffc",
+   "note": "The ground reads \"Total length 4½ inches\" from Gould's Handbook to the Birds of Australia, 1865, p. 189, which matches the title's \"total length\" and \"1865 book\". The ground does not say which sex the figure is for, and the title does not claim one.",
+   "rests_on": [
+    "number1"
+   ]
+  },
+  {
+   "bird": "Pedionomus torquatus",
+   "fact": "label-3",
+   "kind": "label",
+   "round": "603",
+   "verdict": "true",
+   "line": "An 1865 book also has:",
+   "key_sha256": "9bc23ffad3eaad14189c353c76b8e5a657b0209e0ad7ed7eb54226dd8d28bb76",
+   "note": "The ground reads \"Total length 7 inches\" from the same 1865 Gould Handbook, p. 189. So \"An 1865 book also has:\" is correct for a second figure from that book.",
+   "rests_on": [
+    "number2"
+   ]
+  },
+  {
+   "bird": "Pedionomus torquatus",
+   "fact": "label-7",
+   "kind": "label",
+   "round": "603",
+   "verdict": "true",
+   "line": "Size and look",
+   "key_sha256": "b706f4866bc36d5f07a997cc33855d0a36c4a91879d9b287bfb16d0132b03b90",
+   "note": "Under the title stand lengths (15–19 cm, 4½ and 7 inches), masses (10, 54 and 72.4 g) and plumage, bill, iris and feet descriptions. All of these are size or look, so \"Size and look\" claims nothing beyond them.",
+   "rests_on": [
+    "wp:Description/p1/s1",
+    "number1",
+    "number2",
+    "wd:P2067:1",
+    "wd:P2067:2",
+    "wd:P2067:3",
+    "wp:Description/p1/s4",
+    "size6",
+    "size4",
+    "wp:Description/p1/s3",
+    "size4"
+   ]
+  }
+ ]
+}

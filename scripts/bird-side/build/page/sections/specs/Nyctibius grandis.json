@@ -1,0 +1,704 @@
+{
+ "bird": "Nyctibius grandis",
+ "slug": "great-potoo",
+ "name": "Great Potoo",
+ "sources": {
+  "wikipedia": "Great_potoo",
+  "wikidata": "Q1262284"
+ },
+ "why": [
+  "The article itself names the thing this bird is known for best: the growl it makes in the night. So the lead is the voice and the night; the stump it copies by day stands under Behaviour, and the heights the sentences give (the day perch, the nest, the low perch after dark) are drawn on one ruler under Habitat.",
+  "The bird has no book and no picture: the page rests on the article, the item’s status and the card’s nest. No sentence of the article gives a length, a wingspan or the weight of a grown bird (a list under Description does, and a page cites sentences alone), so Size and look is told in lines. The map is filled only for the four lands a sentence names for the range, each with its clause."
+ ],
+ "parts": [
+  {
+   "part": "lead",
+   "title": "The growl in the night",
+   "tiles": [
+    {
+     "line": {
+      "id": "lead1",
+      "say": "A moaning growl in the dark: that sound, all its own, is what this bird is best known for. It echoes through the night of the American tropics.",
+      "on": [
+       "wp:lead/p3/s1"
+      ]
+     },
+     "big": true
+    },
+    {
+     "line": {
+      "id": "lead2",
+      "say": "It is awake and busy at night, much as owls are.",
+      "on": [
+       "wp:lead/p2/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "lead3",
+      "say": "It hunts from high perches, flying out to seize large insects and small animals with a backbone.",
+      "on": [
+       "wp:lead/p2/s2"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "size",
+   "title": "Size and look",
+   "tiles": [
+    {
+     "line": {
+      "id": "big1",
+      "say": "No other kind of potoo is as big.",
+      "on": [
+       "wp:lead/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "look1",
+      "say": "Its head is large for its body. The eyes are big and dark brown; the beak is short but wide.",
+      "on": [
+       "wp:Description/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "look2",
+      "say": "It has oval wings and a long tail. Its feathers are black, grey, white and burgundy.",
+      "on": [
+       "wp:Description/p1/s2"
+      ]
+     },
+     "more": {
+      "id": "look2b",
+      "say": "White bars run across the tail. Otherwise the tail has the same colours as the rest of the bird.",
+      "on": [
+       "wp:Description/p1/s3"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "habitat",
+   "tiles": [
+    {
+     "line": {
+      "id": "hab1",
+      "say": "In general its home is forested country, humid or semi-humid.",
+      "on": [
+       "wp:Distribution_and_habitat/p2/s1"
+      ]
+     },
+     "more": {
+      "id": "hab1b",
+      "say": "It is mostly found in thick lowland forest, at the edges of forests and in clearings.",
+      "on": [
+       "wp:Distribution_and_habitat/p2/s3"
+      ]
+     }
+    },
+    {
+     "figs": [
+      {
+       "kicker": "It may live in foothills, up to",
+       "stat": {
+        "id": "elev",
+        "fig": "1,500",
+        "unit": "m",
+        "as": "up to about 1,500 m",
+        "on": [
+         "wp:Distribution_and_habitat/p2/s4"
+        ],
+        "q": "about"
+       }
+      },
+      {
+       "kicker": "How thick its perch branch is",
+       "stat": {
+        "id": "branch",
+        "fig": "20–30",
+        "unit": "cm",
+        "as": "usually 20 to 30 centimeters",
+        "on": [
+         "wp:Distribution_and_habitat/p3/s2"
+        ],
+        "q": "usually"
+       }
+      }
+     ]
+    },
+    {
+     "ruler": {
+      "rows": [
+       {
+        "label": "By day, higher than",
+        "stat": {
+         "id": "h-day",
+         "fig": "12",
+         "unit": "m",
+         "as": "usually higher than 12 meters",
+         "on": [
+          "wp:Distribution_and_habitat/p3/s1"
+         ],
+         "q": "usually"
+        }
+       },
+       {
+        "label": "The nest, at least",
+        "stat": {
+         "id": "h-nest",
+         "fig": "10",
+         "unit": "m",
+         "as": "at least 10 m",
+         "on": [
+          "wp:Breeding/p1/s2"
+         ]
+        }
+       },
+       {
+        "label": "After dark it may come down to",
+        "other": true,
+        "stat": {
+         "id": "h-night",
+         "fig": "1.5",
+         "unit": "m",
+         "as": "1.5 meters",
+         "on": [
+          "wp:Distribution_and_habitat/p3/s3"
+         ]
+        }
+       }
+      ],
+      "note": "Heights above the ground. By day it normally perches or nests in big trees; at night it may move to a lower perch and hunt from there."
+     }
+    },
+    {
+     "line": {
+      "id": "hab2",
+      "say": "It may also live in forest that has grown back and in open woodland, plantations among them, and is sometimes seen near meadows.",
+      "on": [
+       "wp:Distribution_and_habitat/p2/s4"
+      ]
+     },
+     "more": {
+      "id": "hab2b",
+      "say": "But it always needs trees or the like, to have a perch that it can blend into.",
+      "on": [
+       "wp:Distribution_and_habitat/p2/s4"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "food",
+   "tiles": [
+    {
+     "line": {
+      "id": "food1",
+      "say": "Mostly it eats big insects that fly. Above all: large beetles, katydids, and the group of insects that holds crickets and grasshoppers.",
+      "on": [
+       "wp:Feeding/p1/s1"
+      ]
+     }
+    },
+    {
+     "tiles": [
+      {
+       "icon": "delapouite/flying-beetle",
+       "word": {
+        "id": "eat1",
+        "wpw": "wp:Feeding/p1/s1",
+        "from": "beetles"
+       }
+      },
+      {
+       "icon": "delapouite/cricket",
+       "word": {
+        "id": "eat2",
+        "wpw": "wp:Feeding/p1/s1",
+        "from": "crickets"
+       }
+      }
+     ],
+     "tiles_note": "Two insects the article names among its prey. The pictures are stand-ins: a flying beetle for “beetles”, one cricket for “crickets”."
+    },
+    {
+     "line": {
+      "id": "food2",
+      "say": "Birds and bats are also caught, now and then.",
+      "on": [
+       "wp:Feeding/p1/s2"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "nesting",
+   "tiles": [
+    {
+     "figs": [
+      {
+       "kicker": "Eggs in a clutch",
+       "stat": {
+        "id": "clutch",
+        "wpw": "wp:Breeding/p1/s2",
+        "from": "a single white (slightly spotted) egg"
+       }
+      },
+      {
+       "kicker": "One young chick weighed",
+       "stat": {
+        "id": "chick",
+        "fig": "220",
+        "unit": "g",
+        "as": "220 g",
+        "on": [
+         "wp:Breeding/p1/s4"
+        ]
+       },
+       "whose": "It had hatched a few days before."
+      }
+     ]
+    },
+    {
+     "line": {
+      "id": "nest1",
+      "say": "For its nest it uses a shallow dip on a thick branch of a tree.",
+      "on": [
+       "wp:Breeding/p1/s2"
+      ]
+     },
+     "more": {
+      "id": "season1",
+      "say": "Nesting has typically been noted from February to August. Yet in one part of its range or another, breeding birds may be met nearly all year.",
+      "on": [
+       "wp:Breeding/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "eggs1",
+      "say": "The egg is white and lightly spotted. It measures about 5.2 cm by 3.8 cm.",
+      "on": [
+       "wp:Breeding/p1/s2"
+      ]
+     },
+     "more": {
+      "id": "young1",
+      "say": "About a month passes before the young one is seen at the nest on its own. Not much is known of how it is brooded.",
+      "on": [
+       "wp:Breeding/p1/s3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "young2",
+      "say": "After about 5 weeks, a young bird in the nest looks like a grown one at two-thirds the size, though more lightly built and paler, with a shorter tail and a smaller bill.",
+      "on": [
+       "wp:Breeding/p1/s5"
+      ]
+     },
+     "more": {
+      "id": "fledge1",
+      "say": "The time it needs before it can fly must be 2 months or more. Once that time is over, the young do not come back to the nesting place.",
+      "on": [
+       "wp:Breeding/p1/s6",
+       "wp:Breeding/p1/s7"
+      ]
+     }
+    },
+    {
+     "card": {
+      "id": "card-nest",
+      "card": "nest"
+     },
+     "label": "On the game card, the nest is:"
+    }
+   ]
+  },
+  {
+   "part": "behaviour",
+   "tiles": [
+    {
+     "line": {
+      "id": "beh1",
+      "say": "By day it normally perches on a tree stump, holding itself upright. It gets overlooked, because it looks like a piece of the stump.",
+      "on": [
+       "wp:Behavior/p1/s3"
+      ]
+     },
+     "more": {
+      "id": "beh1b",
+      "say": "This camouflage comes not from its colours alone, but from the place where it sits.",
+      "on": [
+       "wp:Behavior/p1/s3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "hunt1",
+      "say": "When it is out for food, it is usually seen on a perch far above the ground. It waits there for prey to fly past, darts out at it, and comes back to the branch with its catch.",
+      "on": [
+       "wp:Behavior/p1/s1",
+       "wp:Feeding/p1/s3"
+      ]
+     },
+     "more": {
+      "id": "hunt1b",
+      "say": "After the pounce it nearly always goes back to the perch it left.",
+      "on": [
+       "wp:Behavior/p1/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "beh3",
+      "say": "These birds are shy and keep to themselves.",
+      "on": [
+       "wp:Behavior/p1/s5"
+      ]
+     },
+     "more": {
+      "id": "guard1",
+      "say": "All day long the grown birds stay close to the nest. They count on their camouflage to keep the young safe.",
+      "on": [
+       "wp:Breeding/p2/s2"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "range",
+   "map_wikipedia": [
+    {
+     "area": "MEX",
+     "kind": "lives",
+     "rule": "part",
+     "word": {
+      "id": "mapw1",
+      "wpw": "wp:Distribution_and_habitat/p1/s1",
+      "from": "southern Mexico"
+     }
+    },
+    {
+     "area": "GTM",
+     "kind": "lives",
+     "rule": "part",
+     "word": {
+      "id": "mapw2",
+      "wpw": "wp:Distribution_and_habitat/p1/s1",
+      "from": "northeastern Guatemala"
+     }
+    },
+    {
+     "area": "BRA",
+     "kind": "lives",
+     "rule": "part",
+     "word": {
+      "id": "mapw3",
+      "wpw": "wp:Distribution_and_habitat/p1/s1",
+      "from": "southeastern Brazil"
+     }
+    },
+    {
+     "area": "BOL",
+     "kind": "lives",
+     "rule": "end",
+     "word": {
+      "id": "mapw4",
+      "wpw": "wp:Distribution_and_habitat/p1/s1",
+      "from": "Bolivia"
+     }
+    }
+   ],
+   "which": {
+    "id": "which",
+    "say": "Mexico, Guatemala and Brazil are filled whole, though the sentence names only the south of Mexico, the north-east of Guatemala and the south-east of Brazil.",
+    "on": [
+     "wp:Distribution_and_habitat/p1/s1"
+    ]
+   },
+   "map_note": {
+    "text": "Filled only for sentences of Wikipedia’s: the four lands that a sentence names for the range, which are Mexico, Guatemala, Brazil and Bolivia. Central America and South America, named in the lines below, are not filled whole, and the lands between the four stay plain. Costa Rica is not filled either: the sentence that names it is about the animals that may rob nests there, not about the range.",
+    "of": [
+     "mapw1",
+     "mapw2",
+     "mapw3",
+     "mapw4",
+     "rng1",
+     "rng2",
+     "pred2"
+    ]
+   },
+   "tiles": [
+    {
+     "line": {
+      "id": "rng1",
+      "say": "It is found widely in Central America and in South America.",
+      "on": [
+       "wp:lead/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "rng2",
+      "say": "Its range starts in southern Mexico, passes through north-eastern Guatemala and takes in most of Central America. Going down through South America, it reaches Bolivia and south-eastern Brazil and no further.",
+      "on": [
+       "wp:Distribution_and_habitat/p1/s1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "conservation",
+   "tiles": [
+    {
+     "status": {
+      "id": "status",
+      "wd": "P141"
+     }
+    },
+    {
+     "line": {
+      "id": "con1",
+      "say": "Only one threat to this bird is known: the clearing of forests.",
+      "on": [
+       "wp:Conservation/p1/s3"
+      ]
+     },
+     "more": {
+      "id": "con1b",
+      "say": "It is normally called uncommon. Yet where forests are less disturbed it turns up often, and near the limits of its range it often proves to be rare.",
+      "on": [
+       "wp:Conservation/p1/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "con2",
+      "say": "In country districts of Brazil, people sometimes eat potoos, though only a little: the birds have not much meat on them and are hard to find.",
+      "on": [
+       "wp:Conservation/p2/s1"
+      ]
+     },
+     "more": {
+      "id": "con2b",
+      "say": "People there believe that the feathers hold powers. So the birds are hunted for parts of their bodies, which are used in ceremonies.",
+      "on": [
+       "wp:Conservation/p2/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "pred1",
+      "say": "A grown potoo probably has few natural enemies. But its eggs, its nestlings and its newly fledged young are, it seems, not rarely eaten by other animals.",
+      "on": [
+       "wp:Breeding/p2/s1"
+      ]
+     },
+     "more": {
+      "id": "pred2",
+      "say": "In Costa Rica the animals thought to rob its nests include collared forest falcons, tayras and monkeys. None of this is confirmed.",
+      "on": [
+       "wp:Breeding/p2/s3"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "fun",
+   "facts": [
+    {
+     "head": {
+      "id": "ff1",
+      "say": "At night its eyes can give it away: they shine back the light, and so the bird can be found as it sits upright on a post, a roost or a slanting tree trunk.",
+      "on": [
+       "wp:Behavior/p1/s4"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff2",
+      "say": "Very often a bird comes back night after night to hunt from the same perch.",
+      "on": [
+       "wp:Feeding/p1/s4"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff3",
+      "say": "The name of its genus, Nyctibius, is from an Ancient Greek word that means night-living: nux for night, bios for life.",
+      "on": [
+       "wp:Taxonomy/p1/s4"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "names",
+   "tiles": [
+    {
+     "line": {
+      "id": "nam1",
+      "say": "It is also called the grand potoo.",
+      "on": [
+       "wp:lead/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam2",
+      "say": "Johann Friedrich Gmelin, a naturalist from Germany, described it formally in 1789. He counted it among the birds that are like nightjars and called it Caprimulgus grandis.",
+      "on": [
+       "wp:Taxonomy/p1/s1",
+       "wp:Taxonomy/p1/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam3",
+      "say": "Louis Pierre Vieillot, a French ornithologist, set up the genus Nyctibius in 1816. Today this bird is one of seven potoos placed in it.",
+      "on": [
+       "wp:Taxonomy/p1/s3"
+      ]
+     }
+    }
+   ]
+  }
+ ],
+ "candidates": [
+  {
+   "say": "The birds have started to perch on things people made, plastic bottles for one.",
+   "on": [
+    "wp:Behavior/p1/s6"
+   ],
+   "why": "a bare claim: the article does not say who saw it or where, and follows it with an opinion; a child would repeat it as certain"
+  },
+  {
+   "say": "This shows how people go on changing wild animals and wild places.",
+   "on": [
+    "wp:Behavior/p1/s7"
+   ],
+   "why": "an opinion of the article’s, not a fact about the bird"
+  },
+  {
+   "say": "Because they are hunted, potoos are afraid of most of the people who live near them.",
+   "on": [
+    "wp:Conservation/p2/s4"
+   ],
+   "why": "a claim about what the birds feel, with nothing behind it in the article; Conservation tells the hunting itself"
+  },
+  {
+   "say": "What the article says of the powers people believe in: the feathers are held to bring chastity, and parts of the body to keep seduction away.",
+   "on": [
+    "wp:Conservation/p2/s2",
+    "wp:Conservation/p2/s3"
+   ],
+   "why": "not a thing to explain on a page for a child of ten; the page says only that the feathers are believed to hold powers"
+  },
+  {
+   "say": "The monkeys suspected in Costa Rica are mantled howlers, spider monkeys and capuchins.",
+   "on": [
+    "wp:Breeding/p2/s3"
+   ],
+   "why": "left out for length; the line says monkeys"
+  },
+  {
+   "say": "The five-week-old bird also has fewer bristles beside its bill than a grown one.",
+   "on": [
+    "wp:Breeding/p1/s5"
+   ],
+   "why": "the sentence’s word for those bristles is one a child does not know, and the line is long already"
+  },
+  {
+   "say": "The IUCN gives the bird’s large range as its reason.",
+   "on": [
+    "wp:Conservation/p1/s1"
+   ],
+   "why": "the status and what stands with it are Wikidata’s alone on this site; the sentence is named in status_read"
+  },
+  {
+   "say": "In 1789 Gmelin described it in his own enlarged edition of a work by Linnaeus.",
+   "on": [
+    "wp:Taxonomy/p1/s1"
+   ],
+   "why": "a book’s title is not worth a child’s while; Its names gives the year and the man"
+  },
+  {
+   "say": "It lives over a wide area, yet its looks, such as size and plumage, vary little or not at all.",
+   "on": [
+    "wp:Distribution_and_habitat/p2/s2"
+   ],
+   "why": "true of the bird, but nothing a child would ask; cut to keep the page under sixty statements"
+  },
+  {
+   "say": "Scientists recognise no subspecies of it.",
+   "on": [
+    "wp:Taxonomy/p1/s5"
+   ],
+   "why": "a word a child of ten does not know; Its names has three lines without it"
+  }
+ ],
+ "not_found": [
+  {
+   "id": "nf-span",
+   "what": "wingspan",
+   "stands": true,
+   "none": "a wingspan.",
+   "looked": "Wikipedia, “Great potoo”, the revision of 14 November 2026, gives it only in a list under “Description”, which this page does not cite: no sentence of the article gives one. Wikidata, item Q1262284, revision 2543485816: no wingspan."
+  },
+  {
+   "id": "nf-weight",
+   "what": "weight",
+   "stands": true,
+   "none": "the weight of a grown bird.",
+   "looked": "Wikipedia, “Great potoo”, the revision of 14 November 2026, gives weights only in a list under “Description”, which this page does not cite; the one weight in a sentence is a chick’s, and the page shows it. Wikidata, item Q1262284, revision 2543485816: no weight."
+  }
+ ],
+ "doubts": [
+  "The nest: the game card prints “cavity”; the article describes a slight hollow on a thick branch, high up, and no hole. The page shows both, each as its source’s.",
+  "The size: no sentence of the article gives a length, a wingspan or the weight of a grown bird; the generator finds a wingspan and a weight in a list under Description, which a page does not cite, and the sources say “Not shown” for both. The one weight in a sentence is a chick’s (220 g, a few days old), shown as that. The card prints a wingspan of 75 cm, but only the card’s nest may stand on a page. So Size and look has no figure.",
+  "“Best known for”: the article says so of the growl and does not write the sound out; the page has no block of Wikipedia’s words.",
+  "“The American tropics” stands for the article’s one word for the region whose night the growl fills; the word itself is not one a child knows.",
+  "The seven potoos: the sentence counts seven in the genus Nyctibius and does not say that these are all the potoos there are; the page says “seven potoos placed in it” and no more.",
+  "The eggs and young that predators take: the article’s list ends with a word that seems to be meant for fledglings; the page says fledglings.",
+  "The grasshopper group: the article names the order by its scientific name and gives crickets and grasshoppers as members; katydids, which it lists beside the order, belong to it too. The page keeps the article’s list and does not correct it.",
+  "The hunting in Brazil: both sentences speak of potoos in general, not of this species by name; the lines say potoos and “the birds”. What the feathers are believed to do is left unsaid (see candidates).",
+  "The predators in Costa Rica are not confirmed, as the article says; the line keeps that.",
+  "The status is of the Red List’s edition 2021.3, as Wikidata holds it; the article says least concern too, in one sentence, and names no year.",
+  "The map rests on sentences alone. Filled: Mexico (the sentence names its south; clause part), Guatemala (its north-east; part), Brazil (its south-east; part: the sentence also makes it the far end of the range), Bolivia (the far end, which joins Brazil; clause end), all four as lands where it lives. Costa Rica was filled at first as a breeding land, for the sentence on the animals that may rob nests there; a second reader in round 601 doubted it, since that sentence names the land while speaking of something else, and the fill was taken out. The line under the map names Costa Rica as left out.",
+  "Central America and South America are named as wholes in two sentences, one of them with “most of” before Central America. By the ruling of 6 Dec 2026 a land of which sentences name parts that the set has is filled in those parts and not whole: so neither is filled whole, and Colombia, Peru, Panama and the other lands between, which no sentence names, stay plain. The map therefore shows less than the lines say; the line under the map says so, and by the rulings of 7 Dec 2026 such a map stays. Filling South America whole would also have painted lands beyond the end the sentence gives. Not settled by the writer: whether a region of the Americas named as a whole is of a kind with the regions of North America and of Europe that the rows of 7 Dec 2026 fill; the guide was followed, and the hand-back puts it as a question.",
+  "The food pictures: both pairs are stand-ins by the readings in hand (a flying beetle for “beetles”, a cricket for “crickets”), and the note under them says so; the sentence’s beetles are large ones, which the line above the pictures says. Bats and birds have no picture and are said in a line.",
+  "The height in the foothills: the sentence hedges it three times over (the bird may range there; up to; about). The figure shows “about”, the name over it carries “may” and “up to”."
+ ],
+ "status_read": [
+  {
+   "on": "wp:Conservation/p1/s1",
+   "why": "the same status as Wikidata’s (least concern); the sentence names no year"
+  }
+ ]
+}

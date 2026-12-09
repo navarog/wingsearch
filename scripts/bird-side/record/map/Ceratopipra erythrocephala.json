@@ -1,0 +1,55 @@
+{
+ "bird": "Ceratopipra erythrocephala",
+ "fills": [
+  {
+   "area": "PAN",
+   "kind": "lives",
+   "words": "Panama",
+   "fact": "mapw1",
+   "source": "wikipedia"
+  },
+  {
+   "area": "COL",
+   "kind": "lives",
+   "words": "Colombia",
+   "fact": "mapw2",
+   "source": "wikipedia"
+  },
+  {
+   "area": "GUY",
+   "kind": "lives",
+   "words": "Guianas",
+   "fact": "mapw3",
+   "source": "wikipedia"
+  },
+  {
+   "area": "SUR",
+   "kind": "lives",
+   "words": "Guianas",
+   "fact": "mapw3",
+   "source": "wikipedia"
+  },
+  {
+   "area": "su-GUF",
+   "kind": "lives",
+   "words": "Guianas",
+   "fact": "mapw3",
+   "source": "wikipedia"
+  },
+  {
+   "area": "BRA",
+   "kind": "lives",
+   "words": "Brazil",
+   "fact": "mapw4",
+   "source": "wikipedia"
+  },
+  {
+   "area": "PER",
+   "kind": "lives",
+   "words": "Peru",
+   "fact": "mapw5",
+   "source": "wikipedia"
+  }
+ ],
+ "not_drawn": []
+}

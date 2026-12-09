@@ -1,0 +1,935 @@
+{
+ "about": "A second reader’s verdict on every line, note, title and name of a page in sections. Each reading is held to the very words read: “key_sha256” is the SHA-256 of the line, then “ ⟵ ”, then the words it rests on joined by “ ¦ ” (sections.reading_key); the generator makes those words anew from the pinned sources and looks the hash up. “rests_on” names where those words stand. The grounds themselves are not kept (they may be sentences of Wikipedia’s); a reader’s note is kept with any row of five words or more of such a sentence cut short. Written by tools/sections_readings.py.",
+ "readings": [
+  {
+   "bird": "Leptoptilos dubius",
+   "fact": "lead1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "This huge stork is named for its walk. On the ground it marches stiffly, like a soldier: hence the English name adjutant.",
+   "key_sha256": "e2a5d5d0b5944b90478e3b8f4abc139d24fa5957cbf31ef39b754e6688756a2a",
+   "note": "Grounds: \"a huge bird\", \"a member of […]\" and \"a stiff marching […]\" (\"stiff 'military' gait\"). The line adds nothing to these.",
+   "rests_on": [
+    "wp:lead/p1/s8",
+    "wp:Taxonomy/p5/s2",
+    "wp:Description/p1/s1",
+    "wp:lead/p1/s1"
+   ]
+  },
+  {
+   "bird": "Leptoptilos dubius",
+   "fact": "tall",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "How tall it stands: 145–150 cm",
+   "key_sha256": "0c01b6f0634ffc33be8544a29cb8d7c385c4883fd1b0fed5ec0eded4e65af21c",
+   "note": "Grounds: \"standing tall at […]\". The number, unit, span and name all match.",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Leptoptilos dubius",
+   "fact": "span",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wings, tip to tip, on average: 250 cm",
+   "key_sha256": "97d560d6189eb5b24c2120716c673a852801d3c49dabd480b4f8c02a342696c0",
+   "note": "Grounds: \"average wingspan is […]\". The figure is an average wingspan, as the line names it.",
+   "rests_on": [
+    "wp:Description/p1/s2"
+   ]
+  },
+  {
+   "bird": "Leptoptilos dubius",
+   "fact": "lead2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "By day it soars on rising warm air together with vultures, and like them it is a scavenger.",
+   "key_sha256": "f08b179408b84af5d2eb0583c3877963751ec50db486c8af4659dbae88a10182",
+   "note": "Grounds: \"During the day […].\" \"Rising warm air\" is a plain word for thermals.",
+   "rests_on": [
+    "wp:lead/p1/s6"
+   ]
+  },
+  {
+   "bird": "Leptoptilos dubius",
+   "fact": "lead2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It has a bare head, a pouch on its neck and a massive bill shaped like a wedge.",
+   "key_sha256": "766e6848e14d57ec7ca9c11303ff20c4a66fb70834cae643b3a7e0f5e7f1d9de",
+   "note": "Grounds: \"a massive wedge […]\". The line restates these.",
+   "rests_on": [
+    "wp:lead/p1/s5"
+   ]
+  },
+  {
+   "bird": "Leptoptilos dubius",
+   "fact": "len",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Length, on average: 136 cm",
+   "key_sha256": "b48e635387c550d07d91afcdb7395f9831139f2306a3d3f1aebee0a40062415c",
+   "note": "Grounds: \"The average length […]\". This matches the line.",
+   "rests_on": [
+    "wp:Description/p1/s2"
+   ]
+  },
+  {
+   "bird": "Leptoptilos dubius",
+   "fact": "bill",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its bill, on average: 32.2 cm",
+   "key_sha256": "303fc565f7e9a2a538784ad3531083ba5434fac85dfb6080c0e1b8a4579eb87d",
+   "note": "Grounds: \"The huge bill […]\". The average and the unit match the line.",
+   "rests_on": [
+    "wp:Description/p1/s7"
+   ]
+  },
+  {
+   "bird": "Leptoptilos dubius",
+   "fact": "weight",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Weight of young captive birds: 8–11 kg",
+   "key_sha256": "c456453fceed1442ea812aaa8c0416c7118dc7c9bc410224871adffde9e653f8",
+   "note": "Grounds: \"Juvenile greater adjutant […]\". The figure is correctly given for young captive birds only.",
+   "rests_on": [
+    "wp:Description/p1/s4"
+   ]
+  },
+  {
+   "bird": "Leptoptilos dubius",
+   "fact": "look1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A grown bird’s wings are dark, with light grey feathers that stand out against them; its underside is whitish. A white ruff circles the bottom of its bare neck, whose skin is yellow to red.",
+   "key_sha256": "dca608395ff9302f869936cfb8ad03c4ab43bd297a7de80664a10ab487377a9d",
+   "note": "Grounds: \"Adults have a […]\". Nothing is added.",
+   "rests_on": [
+    "wp:Description/p1/s12",
+    "wp:Description/p1/s13",
+    "wp:Description/p1/s10"
+   ]
+  },
+  {
+   "bird": "Leptoptilos dubius",
+   "fact": "look1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "When it breeds, its neck and pouch go bright orange, and the tops of the grey legs redden.",
+   "key_sha256": "a201b80d7a8842a4ec3b725b3d6f9697922aa590a4cd7dff4df6b6e40b7b8fab",
+   "note": "Grounds: \"In the breeding […].\" \"Tops of the grey legs\" is a plainer word for the upper thighs.",
+   "rests_on": [
+    "wp:Description/p1/s11"
+   ]
+  },
+  {
+   "bird": "Leptoptilos dubius",
+   "fact": "hab1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Look for it in shallow lakes, on lake beds that are drying out, and on rubbish dumps. It usually goes about alone or in a small group.",
+   "key_sha256": "088050a41f1c6d1e02541bf26267db68d796c0cf832becc8645796942754d504",
+   "note": "The grounds say 'usually seen singly […]'. The line keeps the 'usually' and names the same places.",
+   "rests_on": [
+    "wp:Behaviour_and_ecology/p1/s1"
+   ]
+  },
+  {
+   "bird": "Leptoptilos dubius",
+   "fact": "hab2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In the 1800s it was extremely common in Calcutta in summer and the rainy season. Great numbers were seen at rubbish sites, and standing on the tops of buildings.",
+   "key_sha256": "91d06acb4060d76de3870ae79a002130df7e627a2ed6ff9f600fa49306e87699",
+   "note": "The grounds say 'extremely common within […]' in the 1800s, and that 'large numbers could […]'. The second sentence is in the past tense and fits the same period.",
+   "rests_on": [
+    "wp:Distribution/p2/s4",
+    "wp:In_culture/p1/s4"
+   ]
+  },
+  {
+   "bird": "Leptoptilos dubius",
+   "fact": "hab2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "Those gatherings shrank and, by early in the 1900s, were gone altogether. Better sanitation may be why, it has been suggested.",
+   "key_sha256": "ff6404a810b241df57cb50eece96be92baa62d5b9a497f0f499f2d33acc8cc8c",
+   "note": "The grounds speak of 'these aggregations along […]' declining and vanishing 'by the early […]'. The line's 'those gatherings' points back to the rubbish sites and building tops, which the grounds do not say are the Ghats aggregations. The sanitation hedge ('has been suggested') is kept.",
+   "rests_on": [
+    "wp:Distribution/p2/s5",
+    "wp:Distribution/p2/s6"
+   ]
+  },
+  {
+   "bird": "Leptoptilos dubius",
+   "fact": "food1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its main food is carrion: animals that are already dead. Its bare head and neck are an adaptation, like those of the vultures.",
+   "key_sha256": "0bef108f3a62d745c6fa3d19f088e220bb80c1392f2f1eb3885aed4b7dfc1bfc",
+   "note": "The grounds say 'Their main diet […].' The line matches.",
+   "rests_on": [
+    "wp:Feeding/p1/s4"
+   ]
+  },
+  {
+   "bird": "Leptoptilos dubius",
+   "fact": "food1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It is often found on rubbish dumps, and it will eat the droppings of animals and people.",
+   "key_sha256": "72e42e1a7167d330e1776c9e08dbec8dfba8475dd9b83fcc39b2213aef522ea1",
+   "note": "The grounds say 'often found on […].' The line keeps 'often'.",
+   "rests_on": [
+    "wp:Feeding/p1/s5"
+   ]
+  },
+  {
+   "bird": "Leptoptilos dubius",
+   "fact": "fish",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Kinds of fish found as its prey in Assam: 36 species",
+   "key_sha256": "53cec50c220728d699ec889f3cae2f107d3123989732cdd6838ebec0b23f64c1",
+   "note": "The grounds say '36 fish prey […]'. The number, the place and the name of the figure all match.",
+   "rests_on": [
+    "wp:Feeding/p1/s3"
+   ]
+  },
+  {
+   "bird": "Leptoptilos dubius",
+   "fact": "fishkg",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Many of those fish weighed: about 2–3 kg",
+   "key_sha256": "fdc3f24c7bcc40c7b1d52838fdfea3d29f3ab35d0fcc5da122bcebee76f7f10c",
+   "note": "The grounds say 'many fish taken […]'. The line keeps both 'many' and 'about'.",
+   "rests_on": [
+    "wp:Feeding/p1/s3"
+   ]
+  },
+  {
+   "bird": "Leptoptilos dubius",
+   "fact": "food2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It also takes birds. Wild ducks that came within its reach are known to have been attacked and swallowed whole.",
+   "key_sha256": "3e722d01cd6cf6380f197b3c520414dbb10956e910ff7daca4cc9205141431a4",
+   "note": "The grounds say 'will also take birds' and 'has been known […].'",
+   "rests_on": [
+    "wp:Feeding/p1/s1",
+    "wp:Feeding/p1/s2"
+   ]
+  },
+  {
+   "bird": "Leptoptilos dubius",
+   "fact": "clutch",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Eggs in a clutch: usually 3–4 eggs",
+   "key_sha256": "8a2b95b23b3bd00df173f5ded57e245d31f468e45c182466f2edc512d1a2af2b",
+   "note": "The grounds say 'The clutch, usually […]'. The line keeps the 'usually'.",
+   "rests_on": [
+    "wp:Breeding/p1/s12"
+   ]
+  },
+  {
+   "bird": "Leptoptilos dubius",
+   "fact": "incub",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Days from laying to hatching: about 35 days",
+   "key_sha256": "a97c734505f0639d1b4abb21f1f724cbd7912d1e28c6dccc72b3f7a26f06a015",
+   "note": "The grounds say the eggs hatch 'each taking about […]'. The name of the figure and the hedge match.",
+   "rests_on": [
+    "wp:Breeding/p1/s13"
+   ]
+  },
+  {
+   "bird": "Leptoptilos dubius",
+   "fact": "nest1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "For a nest it builds a big platform of twigs, out at the tip of an almost level branch in a tall tree.",
+   "key_sha256": "eeaf2572e9976d7b887e7e04e68ca3ac3564958038685a08db11adfed6b6c84f",
+   "note": "Matches 'a large platform […]'.",
+   "rests_on": [
+    "wp:Breeding/p1/s2"
+   ]
+  },
+  {
+   "bird": "Leptoptilos dubius",
+   "fact": "nest1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It is rarely set in a fork near the middle of the tree, so the birds can fly in and out with ease.",
+   "key_sha256": "7e8a8153d1e8eb7896006d64faae009aca582e79701c07d47820d48bb26ed6ee",
+   "note": "Follows 'Nests are rarely […]', including the source's link between the two clauses.",
+   "rests_on": [
+    "wp:Breeding/p1/s3"
+   ]
+  },
+  {
+   "bird": "Leptoptilos dubius",
+   "fact": "eggs1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The white eggs come one or two days apart. Both parents sit on them, from the first egg on.",
+   "key_sha256": "f9b38d5f8a958721589e791ec16ca93204f71343805720a2f82797a3f18450de",
+   "note": "'laid at intervals […]' and 'Both parents incubate' carry the line. Leaving out the clutch size is not a fault.",
+   "rests_on": [
+    "wp:Breeding/p1/s12",
+    "wp:Breeding/p1/s13"
+   ]
+  },
+  {
+   "bird": "Leptoptilos dubius",
+   "fact": "eggs1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It breeds in winter, in colonies that other big water birds may share: the spot-billed pelican, for one.",
+   "key_sha256": "782b95d0731d4d8aefd2f63cf6e9519320533b5652410621d432c4ace7d4b82f",
+   "note": "'breeds during winter […]'. The hedge 'may' is kept.",
+   "rests_on": [
+    "wp:Breeding/p1/s1"
+   ]
+  },
+  {
+   "bird": "Leptoptilos dubius",
+   "fact": "fed",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Time a chick is fed at the nest: about 5 months",
+   "key_sha256": "5a19e03aea1781442071b07e4dc7d6ca1916b7275e2e57037fd3b9a87734cbc8",
+   "note": "'fed at the […]'. The figure, the unit and the hedge 'about' match.",
+   "rests_on": [
+    "wp:Breeding/p1/s16"
+   ]
+  },
+  {
+   "bird": "Leptoptilos dubius",
+   "fact": "fly",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Age at leaving the nest: about 4 months",
+   "key_sha256": "3e44c8638d770c27c2da45a8b0e9f86fcec7efd852ec8c80017dbfdef42d62c2",
+   "note": "'leave the nest […]'. The figure and the hedge match.",
+   "rests_on": [
+    "wp:Breeding/p1/s20"
+   ]
+  },
+  {
+   "bird": "Leptoptilos dubius",
+   "fact": "beh1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It makes sound mainly by clattering its bill, held high. At nesting time above all, it also grunts low, moos or roars.",
+   "key_sha256": "dfea41a9d9394164be388a25b27212b1ec9d24ddd3572469e13986ad468524a0",
+   "note": "'produces sound mainly […]' and 'the bill raised high' carry the line.",
+   "rests_on": [
+    "wp:Description/p2/s1",
+    "wp:Description/p2/s2"
+   ]
+  },
+  {
+   "bird": "Leptoptilos dubius",
+   "fact": "beh2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Most storks fly with the neck stretched out. This bird and the two other storks of its genus draw the neck in, as herons do: possibly because of the heavy bill.",
+   "key_sha256": "7e22d5b8ceff3716223f9d6f09680e4bb960de09c6dc7eca6033be55e7b975aa",
+   "note": "'Most storks fly […]'. The genus is shown to hold three species, and the hedge 'possibly' is kept.",
+   "rests_on": [
+    "wp:Taxonomy/p5/s1",
+    "wp:Taxonomy/p3/s1"
+   ]
+  },
+  {
+   "bird": "Leptoptilos dubius",
+   "fact": "beh3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It will sometimes sit hunched and still for a long while. It may also hold its wings spread wide, presumably to control its temperature.",
+   "key_sha256": "82f4ee7998b6068dff58f86be21f83ea20299f882cc0c61b2e605dec99b9f932",
+   "note": "'will sometimes sit […]' and 'may also hold […]'. The hedges are kept.",
+   "rests_on": [
+    "wp:Behaviour_and_ecology/p1/s2",
+    "wp:Behaviour_and_ecology/p1/s3"
+   ]
+  },
+  {
+   "bird": "Leptoptilos dubius",
+   "fact": "beh4",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A male marks out his nesting place and chases other birds away. When a female perches near, he plucks fresh twigs and lays them before her.",
+   "key_sha256": "19af9a05103c6189d09ca4a9d1ee62284e4071d7fc0ee74b3754f9f67efc05ba",
+   "note": "'male birds mark […]'.",
+   "rests_on": [
+    "wp:Breeding/p1/s6",
+    "wp:Breeding/p1/s8"
+   ]
+  },
+  {
+   "bird": "Leptoptilos dubius",
+   "fact": "which",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Assam and Cambodia are filled whole, though the sentence speaks only of a breeding population in each.",
+   "key_sha256": "b31cde49cc40ce5d9eb05afdc2f37173ec3a97d0297c4bfdaeab4941bc854841",
+   "note": "The sentence names \"one in the […]\", and the legend fills both as Breeds. The line describes this correctly.",
+   "rests_on": [
+    "wp:lead/p1/s3"
+   ]
+  },
+  {
+   "bird": "Leptoptilos dubius",
+   "fact": "rng1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Once it lived widely over southern Asia. Today only three breeding populations are left: one in Cambodia and two in India, the larger in the state of Assam and the other round Bhagalpur.",
+   "key_sha256": "f4d0700fc2e961788ea343130285bf3b720828a65f5c4366a13a6416976403dd",
+   "note": "\"Once found widely […]… in Cambodia\". \"Smaller one\" carries \"the larger in Assam\", and leaving out mainland southeast Asia is only an omission.",
+   "rests_on": [
+    "wp:lead/p1/s3"
+   ]
+  },
+  {
+   "bird": "Leptoptilos dubius",
+   "fact": "rng1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It is probably gone from Pakistan, Nepal, Bangladesh, Myanmar, Thailand, Laos and Vietnam.",
+   "key_sha256": "0468a458c21e026a59658aa05ef511c0cc679c6d1a869f28566c453f69303b60",
+   "note": "\"probably extinct in […]\". The line keeps the hedge \"probably\" and names the same seven countries.",
+   "rests_on": [
+    "wp:Distribution/p1/s10"
+   ]
+  },
+  {
+   "bird": "Leptoptilos dubius",
+   "fact": "rng2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "When they are not breeding, the storks of the Indian region spread out widely, mainly over the plains of the Ganges.",
+   "key_sha256": "88bbd04e9b372a74d50f947f26c38398fd0196033b9d00ddc687d7bd81371ef6",
+   "note": "\"During the non […]\". The line keeps \"mainly\".",
+   "rests_on": [
+    "wp:Distribution/p2/s1"
+   ]
+  },
+  {
+   "bird": "Leptoptilos dubius",
+   "fact": "status-wp",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Near Threatened is the listing it gives too. Yet one sentence still calls the bird endangered, and another speaks of endangerment.",
+   "key_sha256": "1751e0c2008b8e81df16e0a5e811ed05d36dc26b80aa64a2b7bff3495be3edd4",
+   "note": "\"listed as Near […]\", \"the endangered Greater adjutant\" and \"to the point […]\" carry all three claims. The \"too\" points to something outside these grounds and claims nothing new of them.",
+   "rests_on": [
+    "wp:Status_and_conservation/p1/s3",
+    "wp:Status_and_conservation/p4/s1",
+    "wp:lead/p1/s9"
+   ]
+  },
+  {
+   "bird": "Leptoptilos dubius",
+   "fact": "pop",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Grown birds in the world, 2023 estimate: 1,360–1,510 birds",
+   "key_sha256": "6bf19f6fee80b5d6558fa1a9b64cb85915cacdb4464e93ed584fd7dc4f8ea3dd",
+   "note": "\"The world population […]\". \"Grown birds\" stands for mature individuals, and the hedge and year are kept.",
+   "rests_on": [
+    "wp:Status_and_conservation/p1/s2"
+   ]
+  },
+  {
+   "bird": "Leptoptilos dubius",
+   "fact": "falls",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Chicks lost to falls from the nest: nearly 15%",
+   "key_sha256": "47b00494665967caf57540c3d14fcb932f1f5f3bf6eb36ed2416ccdf1345e55d",
+   "note": "\"Nearly 15% of […]\". The figure and the hedge \"nearly\" match.",
+   "rests_on": [
+    "wp:Status_and_conservation/p2/s2"
+   ]
+  },
+  {
+   "bird": "Leptoptilos dubius",
+   "fact": "nests06",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Nests when found, in 2006: about 35 nests",
+   "key_sha256": "fec5c68ed93c467e51cf6c5776414d982d09f6d52ed4d9c54fec85586bd56f50",
+   "note": "\"A small colony […]\". The hedge \"about\", the figure and the year match.",
+   "rests_on": [
+    "wp:Distribution/p1/s7"
+   ]
+  },
+  {
+   "bird": "Leptoptilos dubius",
+   "fact": "nests14",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Nests in 2014: 75 nests",
+   "key_sha256": "31d97ad513045dc84a7d6b327199b2fb67d6a9b07069cbe1e3a367c6849fc5b8",
+   "note": "\"The number increased […]\". The figure and the year match.",
+   "rests_on": [
+    "wp:Distribution/p1/s8"
+   ]
+  },
+  {
+   "bird": "Leptoptilos dubius",
+   "fact": "con1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Drained wetlands, pollution and other disturbance cost it places to nest and feed. With hunting and egg-taking in the past, that brought its numbers far down.",
+   "key_sha256": "9a0ef2576c71d4bf870fa58bcd10e17b4753cd9ff28970fd7b8b1d58754d74c5",
+   "note": "\"Loss of nesting […]\". The line keeps \"in the past\" on hunting and egg collection.",
+   "rests_on": [
+    "wp:Status_and_conservation/p1/s1"
+   ]
+  },
+  {
+   "bird": "Leptoptilos dubius",
+   "fact": "con1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Some helpers hang nets under the nests, so that falling chicks are not hurt. The fallen chicks are raised in pens for about five months, then set free.",
+   "key_sha256": "de22e6ea372f3b33d0b247245db99d3d00a23f34498ddb22d8f5983e973e1e62",
+   "note": "The grounds say \"some conservationists have […]\" and the fallen birds are \"raised in enclosures […]\". The line keeps the hedges \"some\" and \"about\".",
+   "rests_on": [
+    "wp:Status_and_conservation/p2/s2",
+    "wp:Status_and_conservation/p2/s3"
+   ]
+  },
+  {
+   "bird": "Leptoptilos dubius",
+   "fact": "ff1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Some people used to think its neck pouch stored food. It does not: in 1825 Dr. John Adam cut a specimen open and found that the pouch held mainly air.",
+   "key_sha256": "915ae2de948d86056ad8bb076e69320302e35b5524458c9f34f409d6ebafa019",
+   "note": "\"Not involved in […]\" carries \"some people used to think\". \"Established in 1825 […]\" carries the rest.",
+   "rests_on": [
+    "wp:Description/p1/s16",
+    "wp:Description/p1/s17"
+   ]
+  },
+  {
+   "bird": "Leptoptilos dubius",
+   "fact": "ff2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In Calcutta the storks were thought good scavengers, and a law was made to protect them. Hurting or killing one cost a fine of fifty rupees.",
+   "key_sha256": "9e4bce39ae07ce186419ddd02ad36d833bb6d8105192c12659c0a0641ee64392",
+   "note": "\"Considered to be […]\" and \"Anyone who injured […]\" carry the line.",
+   "rests_on": [
+    "wp:In_culture/p1/s9",
+    "wp:In_culture/p1/s10"
+   ]
+  },
+  {
+   "bird": "Leptoptilos dubius",
+   "fact": "ff3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Local people in the Kamrup district of Assam once took the storks for pests. Now they are proud to guard the birds and the trees they breed in.",
+   "key_sha256": "571cdc38abd7336c50204813869d81975edfa25381005b8d6b66034a96b77a7d",
+   "note": "The grounds name \"Kamrup district, Assam\" and say \"The locals, who […].\"",
+   "rests_on": [
+    "wp:Status_and_conservation/p3/s1",
+    "wp:Status_and_conservation/p3/s2"
+   ]
+  },
+  {
+   "bird": "Leptoptilos dubius",
+   "fact": "ff3b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Their hymns now hold prayers for the storks’ safety, and their traditional weaving shows stork designs.",
+   "key_sha256": "aa91cd27831a649c03e7dcdcba1f1078e3fc16770791f1b8b7e690c113a5e746",
+   "note": "\"Added prayers for […]\" carries the line.",
+   "rests_on": [
+    "wp:Status_and_conservation/p3/s3"
+   ]
+  },
+  {
+   "bird": "Leptoptilos dubius",
+   "fact": "nam1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In Bengal and Assam it is called hargila, a name said to mean bone-swallower.",
+   "key_sha256": "ce389812f114d74f9dbfc3ed0265d123922d4bc0ce8e0ff04a125defc4f42ad4",
+   "note": "The grounds say \"Its name hargila […]\" roots and \"describes the […]'\". The line's \"said to mean\" keeps a hedge and claims no more.",
+   "rests_on": [
+    "wp:In_culture/p1/s6"
+   ]
+  },
+  {
+   "bird": "Leptoptilos dubius",
+   "fact": "nam1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "One sentence of the article takes the name from Assamese words, another from Sanskrit roots.",
+   "key_sha256": "9881789d99757128abfcb9ea3a41c4ffa196b437c2fba9de22d9ad875a47f55b",
+   "note": "One sentence says \"derived from the […] … and gila\" and the other says \"derived from the […] … and gila\".",
+   "rests_on": [
+    "wp:lead/p1/s12",
+    "wp:In_culture/p1/s6"
+   ]
+  },
+  {
+   "bird": "Leptoptilos dubius",
+   "fact": "nam2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "John Latham, an English bird scientist, described it in 1785. His book calls it the giant crane.",
+   "key_sha256": "c1121f9e29059d8e265cfd73986802846c876c31dec59b0444e2b2ee3859d671",
+   "note": "\"Described in 1785 […]\" carries the line.",
+   "rests_on": [
+    "wp:Taxonomy/p1/s1"
+   ]
+  },
+  {
+   "bird": "Leptoptilos dubius",
+   "fact": "nam2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In 1789 Johann Friedrich Gmelin, a naturalist from Germany, gave it the scientific name Ardea dubia.",
+   "key_sha256": "248f6244951a5872a924e98e332acf9637bfc3b3e21f9960cb869cf32b2b7f70",
+   "note": "\"In 1789 the […]\" carries the line.",
+   "rests_on": [
+    "wp:Taxonomy/p1/s5"
+   ]
+  },
+  {
+   "bird": "Leptoptilos dubius",
+   "fact": "nam3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Victorians first knew it as the gigantic crane; the name Asiatic marabou came later.",
+   "key_sha256": "76ea7e8474ac4bb09978f72bfa22ec097caa0d5f55ef45ee84e19c1003fbe138",
+   "note": "\"In Victorian times […]\" carries the line. Its \"first\" only restates that order.",
+   "rests_on": [
+    "wp:In_culture/p1/s3"
+   ]
+  },
+  {
+   "bird": "Leptoptilos dubius",
+   "fact": "nam3b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In Calcutta, where it was especially common in the 1800s, it was called the Calcutta adjutant and stood on the city’s coat of arms.",
+   "key_sha256": "a8d9c3cc0d103f407e4047ac80687df91eb2b510b29f75e51592a6f1a1723db3",
+   "note": "The ground says 'In the 19 […].' The line matches it.",
+   "rests_on": [
+    "wp:lead/p1/s11"
+   ]
+  },
+  {
+   "bird": "Leptoptilos dubius",
+   "fact": "note-1",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "A beetle stands for “large insects”, a snake for “reptiles” and a rat for “rodents”.",
+   "key_sha256": "7bf8bc7b18b1ceba971bd1155c6845bae7333376097a0cceca141c59291e98aa",
+   "note": "The pictures are flying-beetle, snake and rat, and each is held as a stand-in under 'large insects', 'reptiles' and 'rodents'. The line names each picture rightly.",
+   "rests_on": [
+    "wp:Feeding/p1/s1",
+    "wp:Feeding/p1/s1",
+    "wp:Feeding/p1/s1",
+    "wp:Feeding/p1/s1"
+   ]
+  },
+  {
+   "bird": "Leptoptilos dubius",
+   "fact": "note-2",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The young that have left still get food from their parents now and then.",
+   "key_sha256": "6fde41f941cf2f7d838376979d1ae7671bca1479ddeba1933dcea3f4d819efd3",
+   "note": "The ground says the young 'leave the nest… when about four […]'. 'Now and then' keeps the hedge 'occasionally'.",
+   "rests_on": [
+    "wp:Breeding/p1/s16",
+    "wp:Breeding/p1/s20"
+   ]
+  },
+  {
+   "bird": "Leptoptilos dubius",
+   "fact": "note-3",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "Filled only for sentences of Wikipedia’s. Of India, Assam alone is filled: the sentence names that state. The colony round Bhagalpur and the plains of the Ganges have no fill of their own. Pakistan, Nepal, Bangladesh, Myanmar, Thailand, Laos and Vietnam, where the bird is probably gone, are left unfilled, like the rest of southern Asia.",
+   "key_sha256": "3241b21e2f9396c65fb0eb067c48ef6555b5c5c64c9e82bc7b6a91795d5c80d2",
+   "note": "The map shows only 'Breeds: Assam, Cambodia', so Bhagalpur and the Gangetic Plains have no fill. 'Probably gone' keeps the IUCN's 'probably extinct' for the seven lands named.",
+   "rests_on": [
+    "wp:lead/p1/s3",
+    "wp:lead/p1/s3",
+    "wp:lead/p1/s3",
+    "wp:Distribution/p1/s10",
+    "wp:Distribution/p2/s1"
+   ]
+  },
+  {
+   "bird": "Leptoptilos dubius",
+   "fact": "note-4",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "A small colony near Bhagalpur, found in 2006, had grown by 2014.",
+   "key_sha256": "0a16247ee1fd72dbc67706e453b32cc754a93a67324960823089e1b0886ba377",
+   "note": "The grounds give 'about 35 nests… near Bhagalpur in 2006' and 'increased to 75 […]'. That carries 'small colony… had grown by 2014'.",
+   "rests_on": [
+    "wp:Distribution/p1/s7",
+    "wp:Distribution/p1/s8"
+   ]
+  },
+  {
+   "bird": "Leptoptilos dubius",
+   "fact": "map-1",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Assam” is filled and listed under “Breeds”, for these words of Wikipedia’s: “Assam”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "99ec321ce7efde4774713680b8e423f7530e375a2fa922e244a869676f430917",
+   "note": "The sentence names 'one in the […]' as one of 'only three breeding populations', with no hedge.",
+   "rests_on": [
+    "wp:lead/p1/s3"
+   ]
+  },
+  {
+   "bird": "Leptoptilos dubius",
+   "fact": "map-2",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Cambodia” is filled and listed under “Breeds”, for these words of Wikipedia’s: “Cambodia”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "f677ac3f15ad52234702145a2d96251bea0709cf7af815ac76b7d15ce7f55912",
+   "note": "The sentence names 'another breeding population […]' with no hedge.",
+   "rests_on": [
+    "wp:lead/p1/s3"
+   ]
+  },
+  {
+   "bird": "Leptoptilos dubius",
+   "fact": "status-read-1",
+   "kind": "status",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wikidata gives this bird the Red List status “near threatened” (from the Red List’s edition of 2025). The sentence of Wikipedia’s given as the ground states no other Red List status of the bird, and no newer year for its Red List status: the page need not show it beside Wikidata’s.",
+   "key_sha256": "1217a99b942208b7e72e16483ddef639ab3d8397e734e2dc2114b970bda63c2a",
+   "note": "The sentence speaks only of the IUCN's extant range and of lands where the bird is 'probably extinct'. It states no Red List category and no year.",
+   "rests_on": [
+    "wp:Distribution/p1/s10"
+   ]
+  },
+  {
+   "bird": "Leptoptilos dubius",
+   "fact": "label-1",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "The marching stork",
+   "key_sha256": "6d408c1d3a558d03eb671bcbe9b3823116aaefdadc80974df724df0f14dbfcad",
+   "note": "The grounds say 'it has a […]' and that it is 'a member […]'.",
+   "rests_on": [
+    "wp:lead/p1/s8",
+    "wp:Taxonomy/p5/s2",
+    "wp:Description/p1/s1",
+    "wp:lead/p1/s1",
+    "wp:Description/p1/s1",
+    "wp:Description/p1/s2",
+    "wp:lead/p1/s6",
+    "wp:lead/p1/s5"
+   ]
+  },
+  {
+   "bird": "Leptoptilos dubius",
+   "fact": "label-2",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Standing height",
+   "key_sha256": "a06846f4f12ea4b07e1a198a39da133e1542258b65d87041ea138f3dd6a76235",
+   "note": "The ground says 'standing tall at […]', so 'Standing height' names that figure rightly.",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Leptoptilos dubius",
+   "fact": "label-3",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Length (average)",
+   "key_sha256": "1e31136ea419278209cca64bd271c5ca9d11ef9289ea5b22fc13a2435bf62c2c",
+   "note": "The ground says \"The average length […]\", so the row name \"Length (average)\" fits the figure.",
+   "rests_on": [
+    "wp:Description/p1/s2"
+   ]
+  },
+  {
+   "bird": "Leptoptilos dubius",
+   "fact": "label-4",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wingspan (average)",
+   "key_sha256": "c3a10d7d50554e81dfc02f79b9f35c72227fa7d04c201d7bc85ba04a29ddd54b",
+   "note": "The ground says \"average wingspan is […]\", so \"Wingspan (average)\" names the figure rightly and keeps it apart from the length.",
+   "rests_on": [
+    "wp:Description/p1/s2"
+   ]
+  },
+  {
+   "bird": "Leptoptilos dubius",
+   "fact": "label-5",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Bill (average)",
+   "key_sha256": "cee1279385f70cbbf62b52980a31ec3bb7cf4cae907215786e8ce2cef7875eec",
+   "note": "The ground says \"The huge bill […]\", which matches \"Bill (average)\".",
+   "rests_on": [
+    "wp:Description/p1/s7"
+   ]
+  },
+  {
+   "bird": "Leptoptilos dubius",
+   "fact": "label-6",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Size and look",
+   "key_sha256": "88b63aec5c278f4c8897d3b7ff2ffcc5d08c772765849e653d58d721d56e7f4a",
+   "note": "The title \"Size and look\" claims nothing beyond the size figures and plumage lines under it. The 8–11 kg weight is of \"Juvenile greater adjutant […]\"; that bears on the figure's own name, not on this general title.",
+   "rests_on": [
+    "wp:Description/p1/s2",
+    "wp:Description/p1/s7",
+    "wp:Description/p1/s4",
+    "wp:Description/p1/s12",
+    "wp:Description/p1/s13",
+    "wp:Description/p1/s10",
+    "wp:Description/p1/s11"
+   ]
+  },
+  {
+   "bird": "Leptoptilos dubius",
+   "fact": "label-7",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the game card, the nest is:",
+   "key_sha256": "dc6d69fc33b5a0e66cc8506d72ef0e126b0579e03ea4458895a737579b16c1cf",
+   "note": "The game card prints \"nest: platform\", and the words before it only say this is the card's nest.",
+   "rests_on": [
+    "card:nest"
+   ]
+  },
+  {
+   "bird": "Leptoptilos dubius",
+   "fact": "label-8",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "This small population seems to be growing.",
+   "key_sha256": "c33bb42e9d4e94311297229a61d7445466d12c9488f750a37ac1adaa3822cd5e",
+   "note": "\"this small population […]\" is carried by \"seems to be growing\", and the hedge \"appears\" is kept as \"seems\".",
+   "rests_on": [
+    "wp:Status_and_conservation/p1/s2"
+   ]
+  },
+  {
+   "bird": "Leptoptilos dubius",
+   "fact": "hab2b",
+   "kind": "say",
+   "round": "602",
+   "verdict": "true",
+   "line": "On the Ghats of Calcutta the gatherings shrank and, by early in the 1900s, were gone altogether. Better sanitation may be why, it has been suggested.",
+   "key_sha256": "4578b921e0e42819862769823dcf0745283fb928fd4556b24def9b5c18b18dfb",
+   "note": "The grounds say the gatherings 'declined and vanished […]' and that 'improved sanitation has […]'. The line keeps both the date and the hedge ('may be why, it has been suggested').",
+   "rests_on": [
+    "wp:Distribution/p2/s5",
+    "wp:Distribution/p2/s6"
+   ]
+  },
+  {
+   "bird": "Leptoptilos dubius",
+   "fact": "note-1",
+   "kind": "note",
+   "round": "611",
+   "verdict": "true",
+   "line": "A beetle stands for “large insects”, a snake for “reptiles” and a rat for “rodents”.",
+   "key_sha256": "31ca46fd6d64fad11e96076266dc5e6c65be3491907b1902fdc0bcdad82adfc6",
+   "note": "The pictures under “large insects”, “reptiles” and “rodents” are a beetle, a snake and a rat (delapouite/flying-beetle, lorc/snake, delapouite/rat), each marked a stand-in for its word, so “stands for” is right. The reader thought the rat could also be a mouse, but the picture is named a rat, and the words match the article's sentence.",
+   "rests_on": [
+    "wp:Feeding/p1/s1",
+    "wp:Feeding/p1/s1",
+    "wp:Feeding/p1/s1",
+    "wp:Feeding/p1/s1"
+   ]
+  }
+ ]
+}

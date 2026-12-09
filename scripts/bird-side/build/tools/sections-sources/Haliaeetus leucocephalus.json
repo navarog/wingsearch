@@ -1,0 +1,26 @@
+{
+ "bird": "Haliaeetus leucocephalus",
+ "files": {
+  "sections/wikipedia/Bald_eagle.html": {
+   "url": "https://en.wikipedia.org/wiki/Bald_eagle",
+   "fetched": "2026-12-07T12:26:35Z",
+   "bytes": 1094133,
+   "sha256": "da48979dc12dd96398cd8be2763d9e53ebae3391631f4e97b1d9e155d7784a4e",
+   "licence": "CC BY-SA 4.0"
+  },
+  "sections/wikidata/Q127216.json": {
+   "url": "https://www.wikidata.org/wiki/Special:EntityData/Q127216.json",
+   "fetched": "2026-12-05T02:36:23Z",
+   "bytes": 228235,
+   "sha256": "8fb086b30aab1e132f0a5900f52df8a5db8e4fe690dfd8d78054549f554186f1",
+   "licence": "CC0 1.0"
+  },
+  "sections/wikidata/Q127216.html": {
+   "url": "https://www.wikidata.org/wiki/Q127216",
+   "fetched": "2026-12-07T12:26:46Z",
+   "bytes": 816109,
+   "sha256": "002d48189321f821c4c008ff4946e3864d7ae21590efd0dfb99ee4cec61fb5a9",
+   "licence": "CC0 1.0"
+  }
+ }
+}

@@ -1,0 +1,26 @@
+{
+ "bird": "Sturnella magna",
+ "files": {
+  "sections/wikipedia/Eastern_meadowlark.html": {
+   "url": "https://en.wikipedia.org/wiki/Eastern_meadowlark",
+   "fetched": "2026-12-07T14:21:43Z",
+   "bytes": 216774,
+   "sha256": "8dbc07a0b6fe7c3371f9d157d9ebeff863ff6841ef732a6818a94d5dbd917ea7",
+   "licence": "CC BY-SA 4.0"
+  },
+  "sections/wikidata/Q1589550.json": {
+   "url": "https://www.wikidata.org/wiki/Special:EntityData/Q1589550.json",
+   "fetched": "2026-12-05T05:44:49Z",
+   "bytes": 153761,
+   "sha256": "f51f8ff15476d7585b8369b4178c687be538fb7503074501a7ff42cc57663b66",
+   "licence": "CC0 1.0"
+  },
+  "sections/wikidata/Q1589550.html": {
+   "url": "https://www.wikidata.org/wiki/Q1589550",
+   "fetched": "2026-12-07T14:21:48Z",
+   "bytes": 561741,
+   "sha256": "7f4422c22655d66655b63bdc0ef2d4881cbf6e92fd46113cfdd86630af859620",
+   "licence": "CC0 1.0"
+  }
+ }
+}

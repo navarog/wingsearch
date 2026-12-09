@@ -1,0 +1,26 @@
+{
+ "bird": "Poliocephalus rufopectus",
+ "files": {
+  "sections/wikipedia/New_Zealand_dabchick.html": {
+   "url": "https://en.wikipedia.org/wiki/New_Zealand_dabchick",
+   "fetched": "2026-12-07T14:23:21Z",
+   "bytes": 216070,
+   "sha256": "bf651194382f5626fc64f57cfafddb370bef21d9c4e67ebacd20ea6994bb92f9",
+   "licence": "CC BY-SA 4.0"
+  },
+  "sections/wikidata/Q1080950.json": {
+   "url": "https://www.wikidata.org/wiki/Special:EntityData/Q1080950.json",
+   "fetched": "2026-12-05T05:48:51Z",
+   "bytes": 132755,
+   "sha256": "9613316a22d0231abce2b2b8a521fdcb1ff65b6b74765be4c4c0849906f112fc",
+   "licence": "CC0 1.0"
+  },
+  "sections/wikidata/Q1080950.html": {
+   "url": "https://www.wikidata.org/wiki/Q1080950",
+   "fetched": "2026-12-07T14:23:27Z",
+   "bytes": 472528,
+   "sha256": "f6eb0ad4c41304be0a0faea02db99758a85ac922db9797026e30d6a73c8a8fcd",
+   "licence": "CC0 1.0"
+  }
+ }
+}

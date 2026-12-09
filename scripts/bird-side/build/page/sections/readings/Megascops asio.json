@@ -1,0 +1,864 @@
+{
+ "about": "A second reader’s verdict on every line, note, title and name of a page in sections. Each reading is held to the very words read: “key_sha256” is the SHA-256 of the line, then “ ⟵ ”, then the words it rests on joined by “ ¦ ” (sections.reading_key); the generator makes those words anew from the pinned sources and looks the hash up. “rests_on” names where those words stand. The grounds themselves are not kept (they may be sentences of Wikipedia’s); a reader’s note is kept with any row of five words or more of such a sentence cut short. Written by tools/sections_readings.py.",
+ "readings": [
+  {
+   "bird": "Megascops asio",
+   "fact": "lead1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "This owl is known for being able to live close to people. It often does, yet it frequently goes unnoticed, because it is active strictly at night.",
+   "key_sha256": "3392b800e0277b20455e35109a67c426a47f6f54b8970d4cb7de412b20b9f96a",
+   "note": "Matches 'known for their […]' and 'often lives in […]'; the hedges 'often' and 'frequently' are kept.",
+   "rests_on": [
+    "wp:Urban/suburban_vs._rural_behavior/p1/s1",
+    "wp:lead/p1/s3"
+   ]
+  },
+  {
+   "bird": "Megascops asio",
+   "fact": "lead1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A 1903 book calls it “the best known and most familiar of its uncanny tribe”.",
+   "key_sha256": "598a94fd651972887afce769fd4c76ebe952d79d5f1bbb6865349cee258647c6",
+   "note": "The quote is exact, and the ground names Coues, Key to North American Birds, vol. 2, 1903, a book of 1903.",
+   "rests_on": [
+    "voice2"
+   ]
+  },
+  {
+   "bird": "Megascops asio",
+   "fact": "lead2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It is quite a common bird, often to be found where people have their homes. Because it is small and camouflaged, though, it is heard far more often than it is actually seen.",
+   "key_sha256": "26db6d88dac6b519b0b955ecd2b7bf7edd08a41916f7fa4a3aac584cc9c196b9",
+   "note": "'quite common and […]' and 'much more frequently […]' due to 'small size and camouflage' are rendered faithfully.",
+   "rests_on": [
+    "wp:Behavior/p1/s2",
+    "wp:Behavior/p1/s3"
+   ]
+  },
+  {
+   "bird": "Megascops asio",
+   "fact": "lead3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Some of these owls are gray and some red. Against hardwood bark the gray ones are remarkably well camouflaged; the red may find safety in certain pines and among the colourful leaves of deciduous trees that are changing.",
+   "key_sha256": "e7029ec935d40a4635fe492931a3821d6e3410881c68e1f1213656eb6db284fa",
+   "note": "The 'red or rufous' and 'gray' morphs, 'remarkably effective camouflage […]', and 'may find security […]' are kept with the hedge 'may'.",
+   "rests_on": [
+    "wp:Description/p2/s1",
+    "wp:Description/p2/s3"
+   ]
+  },
+  {
+   "bird": "Megascops asio",
+   "fact": "len",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "How long: 16–25 cm",
+   "key_sha256": "784640f4c01233bf49322c811955b22479634ff4341ed10484620a8b0a09400a",
+   "note": "'Adults range from […]… in length' gives the same span and unit for length.",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Megascops asio",
+   "fact": "span",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wings spread: 46–61 cm",
+   "key_sha256": "00c0027fbf8aa9b21377e32140ef883667583c58cea715ff115a5e5b93ed0099",
+   "note": "'The wingspan can […]' is the wingspan, and the span and unit match.",
+   "rests_on": [
+    "wp:Description/p1/s3"
+   ]
+  },
+  {
+   "bird": "Megascops asio",
+   "fact": "weight",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Weight: 121–244 g",
+   "key_sha256": "6ed0058ee2927e53a39594c0c5f287e64653cb4a9e90b9f61939581d0caee3ef",
+   "note": "'weigh 121–244 g' is said of adults, and the figure matches.",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Megascops asio",
+   "fact": "w-m",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Males in Ohio, on average: 166 g",
+   "key_sha256": "2a6966042ed36f3040d95a171c544d75c6f28edf9107e8b95578b960ca152016",
+   "note": "'In Ohio, male […]' matches.",
+   "rests_on": [
+    "wp:Description/p1/s4"
+   ]
+  },
+  {
+   "bird": "Megascops asio",
+   "fact": "w-f",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Females in Ohio, on average: 194 g",
+   "key_sha256": "bdd4297e221ba26f028f98dfa76e4332888ff625e4dcb72ec7e820037a86097f",
+   "note": "'In Ohio… females 194 g' is the Ohio female average.",
+   "rests_on": [
+    "wp:Description/p1/s4"
+   ]
+  },
+  {
+   "bird": "Megascops asio",
+   "fact": "look1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It is a stocky owl with a short tail and broad wings. Its big round head carries ear tufts that stand out; the eyes are yellow and the beak yellowish.",
+   "key_sha256": "ef72bd7157e36300f2b9123f7c5e961095cfd0496b3db05a3c55ee47439e90b8",
+   "note": "'stocky, short-tailed… and broad-winged' and 'large, round head […]' are rendered faithfully.",
+   "rests_on": [
+    "wp:Description/p1/s6",
+    "wp:Description/p1/s7"
+   ]
+  },
+  {
+   "bird": "Megascops asio",
+   "fact": "look2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its plumage is finely patterned, dark gray in some birds and rusty in others, with streaks on the underside. Rusty birds are commoner in the range’s southern parts.",
+   "key_sha256": "6b8be89dac7fff867a67ac9c059ff8140daa4df04734ec9941c0a10cd0d43442",
+   "note": "The grounds say 'either rusty or […]' and 'Rusty birds are […]'. The line says no more than that.",
+   "rests_on": [
+    "wp:Description/p1/s5",
+    "wp:Description/p2/s2"
+   ]
+  },
+  {
+   "bird": "Megascops asio",
+   "fact": "hab1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It lives in most kinds of woodland across its range. Compared with other owls it adapts fairly well to towns and built-up land.",
+   "key_sha256": "66e32be6a2d7238e66cc040c0ea21c44822639cf7b4fcef5165b20ad1abf8894",
+   "note": "The grounds say it 'resides in most […]'. 'Fairly well' keeps the hedge of 'relatively'.",
+   "rests_on": [
+    "wp:lead/p1/s2"
+   ]
+  },
+  {
+   "bird": "Megascops asio",
+   "fact": "hab2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "East of the Rockies, no other owl is at home in so wide a range of habitats.",
+   "key_sha256": "a5a75e3306b8e00ab8a2cfe5377d0858f4bca25485e7273663085c9fafac25ca",
+   "note": "The grounds say it occupies 'the greatest range […]'. The line restates this plainly.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s9"
+   ]
+  },
+  {
+   "bird": "Megascops asio",
+   "fact": "hab3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "For a roost it mainly picks a natural hole in a big tree. In suburbs and in the country it may roost in places people made, such as a boxcar, a water tank or the space behind a loose board on a building.",
+   "key_sha256": "f7995e9ac13fad2a87748f2bd46999d976ce72f2a97b0af945e582fb18ade628",
+   "note": "The grounds say it roosts 'mainly in natural […]' and 'may roost in […]'. The line keeps both 'mainly' and 'may'.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s10",
+    "wp:Distribution_and_habitat/p1/s11"
+   ]
+  },
+  {
+   "bird": "Megascops asio",
+   "fact": "food1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It is a hunter that takes what chance offers. In the breeding season it favours large insects, and animals without a backbone often make up more than half of what it eats.",
+   "key_sha256": "56fa5b6add9ac904470dc9ea0d2b0216ea0bb178fbaf8279ed9658451e56a958",
+   "note": "The grounds say it is an 'opportunistic hunter', that 'large insects are […] the breeding season, and that invertebrates are 'often composing more […] its diet. The line keeps the hedge 'often'.",
+   "rests_on": [
+    "wp:Feeding_habits/p1/s1",
+    "wp:Feeding_habits/p2/s1"
+   ]
+  },
+  {
+   "bird": "Megascops asio",
+   "fact": "food1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In winter its main food almost always becomes small mammals, anything from a shrew to a young rabbit in size.",
+   "key_sha256": "ef6b591a36f74c3ffcfad9dd6ab718f4a02ab00007e9d57e40e6a5ba4e141112",
+   "note": "The grounds say small mammals, 'ranging […]'. The line keeps 'almost always'.",
+   "rests_on": [
+    "wp:Feeding_habits/p2/s4"
+   ]
+  },
+  {
+   "bird": "Megascops asio",
+   "fact": "birds100",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Kinds of bird it has hunted: over 100 species",
+   "key_sha256": "78e106ea23d8536e42e7a44aa397124b970c265efc3b5f7e0dc9b0b3f8b5c35b",
+   "note": "The grounds say 'more than 100 […]'. The figure and its name match.",
+   "rests_on": [
+    "wp:Feeding_habits/p2/s11"
+   ]
+  },
+  {
+   "bird": "Megascops asio",
+   "fact": "hunt1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It hunts from dusk until dawn, mainly from a perch, from which it drops onto its prey.",
+   "key_sha256": "ba064d5ce4075d72ea24c52199efa758276a5ade176daa7e428d9d66303f1983",
+   "note": "The grounds say it hunts 'from dusk to dawn' and 'mainly from perches […]'. The line leaves out the first four […], which is allowed.",
+   "rests_on": [
+    "wp:Feeding_habits/p1/s5",
+    "wp:Feeding_habits/p1/s7"
+   ]
+  },
+  {
+   "bird": "Megascops asio",
+   "fact": "hunt1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Small prey it usually swallows whole right where it caught it. Larger prey it takes to a perch in its bill, and tears it to pieces there.",
+   "key_sha256": "c7196cf48a3701c94927b6968a975a1d8fc4b2b3cdc20fe9e3f58aa1b195115f",
+   "note": "The grounds say 'Small prey usually […]'. The line keeps 'usually'.",
+   "rests_on": [
+    "wp:Feeding_habits/p1/s11"
+   ]
+  },
+  {
+   "bird": "Megascops asio",
+   "fact": "clutch",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Eggs in a clutch: 1–6 eggs",
+   "key_sha256": "e3f9ab40e64bb0ab7a88bc75cca2e107a1609a877b0bc83aaceb0c12e3a88e72",
+   "note": "The grounds say 'From one to […]'. The 1–6 span is the recorded range of clutch size, so the name fits the figure.",
+   "rests_on": [
+    "wp:Breeding/p2/s4"
+   ]
+  },
+  {
+   "bird": "Megascops asio",
+   "fact": "incub",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Days the eggs are sat on: about 26 days",
+   "key_sha256": "18bdf7c60ac189f9da5755102b8d72a3f5e08f6440cdf36ff8bf44a76e0cca40",
+   "note": "\"The incubation period […]\": the figure, the unit and the hedge \"about\" are all kept, and the name fits the figure.",
+   "rests_on": [
+    "wp:Breeding/p2/s5"
+   ]
+  },
+  {
+   "bird": "Megascops asio",
+   "fact": "nest1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Like all owls it builds no nest. The female lays her eggs straight onto the hole’s bare floor, or onto fur and feathers left from earlier meals.",
+   "key_sha256": "835b779d4828564e56ef8600310ebcbc39f2d34601dbe20e9f47334a76a1a983",
+   "note": "\"do not actually […]\" carries the line.",
+   "rests_on": [
+    "wp:Breeding/p1/s10"
+   ]
+  },
+  {
+   "bird": "Megascops asio",
+   "fact": "hole1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The hole is in a tree, a natural one or one a woodpecker dug; nest boxes that people put up are used too. Usually it fits only into holes made by northern flickers or pileated woodpeckers.",
+   "key_sha256": "77dd3e1697b53e1aba578649c3f4efcd7a2e4cf1a22829e4b5921875a9344e8d",
+   "note": "\"nest in a […]\" and \"Usually, they fit […] ... or pileated woodpeckers\" carry it, with the hedge \"usually\" kept.",
+   "rests_on": [
+    "wp:Breeding/p1/s2",
+    "wp:Breeding/p1/s6",
+    "wp:Breeding/p1/s4"
+   ]
+  },
+  {
+   "bird": "Megascops asio",
+   "fact": "eggs1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The eggs are laid two days apart, the first at some time in April almost all over the range. A 1903 book calls them white.",
+   "key_sha256": "c3971e8bb0ab436e8bdf21a2e53c1918f97bdf8ba60392f71cce28dac4687510",
+   "note": "\"Eggs are laid […]\" carry the first sentence. Coues, Key to North American Birds, 1903, gives the eggs as \"white\".",
+   "rests_on": [
+    "wp:Breeding/p2/s2",
+    "wp:Breeding/p2/s1",
+    "food1"
+   ]
+  },
+  {
+   "bird": "Megascops asio",
+   "fact": "care1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The female does most of the sitting and brooding, and the male brings most of the food.",
+   "key_sha256": "c4723792c9eb0c19be0dd16701540771715e557200008fd2f87d3d37f7ba1677",
+   "note": "\"Females do most […]\" and \"the male provides […]\" carry the line.",
+   "rests_on": [
+    "wp:Breeding/p2/s6",
+    "wp:Breeding/p2/s7"
+   ]
+  },
+  {
+   "bird": "Megascops asio",
+   "fact": "care1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "She guards the nest too. Even people may be attacked fiercely, and sometimes a passer-by is left bleeding on head and shoulders.",
+   "key_sha256": "c636a5db543606935a30600d131467f0cfe7626ec72ce72f99ac3c73f81a11a3",
+   "note": "\"takes on the […]\": the hedges \"may\" and \"sometimes\" are kept.",
+   "rests_on": [
+    "wp:Breeding/p2/s11"
+   ]
+  },
+  {
+   "bird": "Megascops asio",
+   "fact": "beh1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It is active strictly at night. By day it roosts in a hole or right beside a tree trunk.",
+   "key_sha256": "6f9cd4fa80e02c887de297f952a354f85c7cdcdd6b7a3adc0329df8e201b2cec",
+   "note": "\"strictly nocturnal, roosting […]\" carries the line.",
+   "rests_on": [
+    "wp:Behavior/p1/s1"
+   ]
+  },
+  {
+   "bird": "Megascops asio",
+   "fact": "beh1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A 1903 book: it “can see quite well by day, but seldom flies abroad except at night”.",
+   "key_sha256": "b7306586b7c128d007bdbe1bff7d202e74695d989d32edb1aae2019260f57c10",
+   "note": "The quote matches Coues 1903, p. 634, word for word, and the source is named as a 1903 book.",
+   "rests_on": [
+    "habits3"
+   ]
+  },
+  {
+   "bird": "Megascops asio",
+   "fact": "beh2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "For all its name it does not truly screech. Its call is a trembling, falling sound, something like the whinny of a very small horse. It also gives a purring trill on one note, 3 to 5 seconds long.",
+   "key_sha256": "d6526a61b4c3a6654f67fa3dd0e7990921a5478b0b053624f81bf4a17bebe20f",
+   "note": "\"do not truly screech\", \"a tremolo with […]\" and \"a monotone purring […]\" carry the line.",
+   "rests_on": [
+    "wp:Behavior/p1/s5",
+    "wp:Behavior/p1/s6",
+    "wp:Behavior/p1/s7"
+   ]
+  },
+  {
+   "bird": "Megascops asio",
+   "fact": "beh3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It hears so well that it can find a mammal even under snow or thick plants.",
+   "key_sha256": "fc0affe1b368378c071834fd692a4a028d69c1595fc2254da59c72f7cb32c6ea",
+   "note": "\"hearing is so […]\" carries the line; \"thick plants\" is a plainer word for \"heavy vegetation\".",
+   "rests_on": [
+    "wp:Feeding_habits/p1/s13"
+   ]
+  },
+  {
+   "bird": "Megascops asio",
+   "fact": "life",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "It has lived in captivity for: over 20 years",
+   "key_sha256": "ad3363ad2c47b0c96ba0eb0c90664145b043be992bccad7fe313edd1837d8ae3",
+   "note": "The ground says \"have lived for […]\". The figure, its hedge \"over\" and its name match.",
+   "rests_on": [
+    "wp:Mortality/p1/s1"
+   ]
+  },
+  {
+   "bird": "Megascops asio",
+   "fact": "which",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The United States (without Alaska and Hawaii) and Canada are filled whole, though the book says “Eastern” and ends the range in the west at the Great Plains. The book also takes out the range of another form of the owl, M. a. floridanus; it names no land for that, and none is left plain.",
+   "key_sha256": "6f5a9894968917dd150b3bbb31c8b4d2a966cf32ab87de1d7fcf37432758aeec",
+   "note": "The book says \"Eastern U. S. and Canada (except the range of M. a. floridanus), W. to the Great Plains\". The line openly says the map fills the US main part and Canada whole despite these limits, and that the exception names no land, as the map's own words show.",
+   "rests_on": [
+    "food1"
+   ]
+  },
+  {
+   "bird": "Megascops asio",
+   "fact": "rng1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In the east of North America it is fairly common, from Mexico all the way north to Canada.",
+   "key_sha256": "209dadeccee9419fbccd76455ef92c4fa3cae8cb548f9b3027d263ad8f05b098",
+   "note": "\"relatively common in […]\": \"fairly common\" keeps the hedge of \"relatively\".",
+   "rests_on": [
+    "wp:lead/p1/s1"
+   ]
+  },
+  {
+   "bird": "Megascops asio",
+   "fact": "rng2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The range largely matches that of the deciduous woods of the east. It probably stops at the Rocky Mountains to the west and in the north of Mexico, because other screech owls fill a similar place there, and where true boreal forest begins, because other small owls do.",
+   "key_sha256": "8ac8cbeec4dc8cb63098f85d65554268a476d1e33a83cf4bb7ec04a9a2caf602",
+   "note": "The line keeps \"largely concurrent\" and \"probably discontinuing at […] ... northern Mexico\", with the reasons of similar niches held by other screech […] by other small owls at true boreal forest.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s13"
+   ]
+  },
+  {
+   "bird": "Megascops asio",
+   "fact": "con1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "Death comes early for many: of the nestlings and young owls as many as 70% may die. Among grown birds the losses are usually much lower.",
+   "key_sha256": "e7b5ef3dfe15f75ef6d0e9baec82ec2a091b8d5cbd14fc3a13bb5d269ff20f4d",
+   "note": "The ground says mortality \"may be as […]%\". The opening \"Death comes early for many\" states as fact what the source gives only as a possible upper figure; the rest keeps \"may\" and \"usually significantly less\".",
+   "rests_on": [
+    "wp:Mortality/p1/s2"
+   ]
+  },
+  {
+   "bird": "Megascops asio",
+   "fact": "con1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Many are lost to predators. Of the birds that hunt it, the great horned owl takes by far the most: as much as 78% of the screech owls of one place can fall to it.",
+   "key_sha256": "014de4c871e5d3e90f9f5ebaf3f4f314a0fd8856dbd0dd2814c64adda1d8b137",
+   "note": "\"Many losses are […]\" and \"Most prolific by […]\". Both the hedge and the local scope are kept.",
+   "rests_on": [
+    "wp:Mortality/p1/s3",
+    "wp:Mortality/p1/s9"
+   ]
+  },
+  {
+   "bird": "Megascops asio",
+   "fact": "con2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Crashes with cars, trains and window panes kill many of them.",
+   "key_sha256": "18c2258715e0a0f388bc1fca0b5a58a97c91029d2c51cc52b2c0fc41d35fddc6",
+   "note": "\"Collisions with cars […] line leaves out the detail about road-side feeding, which is allowed.",
+   "rests_on": [
+    "wp:Mortality/p1/s15"
+   ]
+  },
+  {
+   "bird": "Megascops asio",
+   "fact": "con3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Town and suburb populations are denser and more productive than those of the countryside.",
+   "key_sha256": "d45edadf3bace853fd14e85ca22c18ed23982a3dfb203f3bb2a5e6b6a93b99d5",
+   "note": "\"Urban and suburban populations ... are more dense […].\"",
+   "rests_on": [
+    "wp:Urban/suburban_vs._rural_behavior/p2/s6"
+   ]
+  },
+  {
+   "bird": "Megascops asio",
+   "fact": "ff1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In New England a barred owl was once shot and examined. Its stomach held a long-eared owl, whose own stomach held an eastern screech owl.",
+   "key_sha256": "fcc3ccf5ece17b10357bfbb07ce96b2120f8ea7d1ec8739664fe0d704bc2b8b3",
+   "note": "\"a barred owl […].\"",
+   "rests_on": [
+    "wp:Mortality/p1/s10"
+   ]
+  },
+  {
+   "bird": "Megascops asio",
+   "fact": "ff2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It has even been watched hunting for fish in winter, at fishing holes that people made or at cracks in the ice.",
+   "key_sha256": "643ba1c5c29d2416c84b4b1b5928f553d93c24d13dc4cec679876e9474c014c1",
+   "note": "\"They have even […].\"",
+   "rests_on": [
+    "wp:Feeding_habits/p2/s13"
+   ]
+  },
+  {
+   "bird": "Megascops asio",
+   "fact": "ff3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Reports tell of owls that lived and nested at a busy highway’s edge, and atop a street light at the heart of a town’s busy square.",
+   "key_sha256": "b5a766af3c3e698bef9eb427c2be4ea9f01aa00c7cbebf9dc748a486ed5871d1",
+   "note": "The grounds say owls were \"reported living and nesting\" along \"the border […]\". The line keeps the reporting and adds nothing.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s5"
+   ]
+  },
+  {
+   "bird": "Megascops asio",
+   "fact": "nam1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Carl Linnaeus, a Swedish naturalist, formally described it in 1758. He named it Strix asio: every other owl stood in that genus, Strix, as well.",
+   "key_sha256": "04340da14fde2d372bdb86c176ca797c25440d4969985dfd661a1f38a3a69c7b",
+   "note": "The grounds give \"formally described in […]\". They also say \"He placed it […]\", which carries the line's \"every other owl\".",
+   "rests_on": [
+    "wp:Taxonomy/p1/s1",
+    "wp:Taxonomy/p1/s2"
+   ]
+  },
+  {
+   "bird": "Megascops asio",
+   "fact": "nam2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A 1903 book explains asio as Latin for a kind of horned owl. Among its names for the bird are Little Horned Owl, Mottled Owl, Gray Owl, Red Owl and American Dukelet.",
+   "key_sha256": "b2d3e26fd9200da2083f53217562f835e8da65e8664986fa577155d776c4fae7",
+   "note": "The citation shows a 1903 book (Coues, Key to North American Birds, vol. 2). It gives \"Lat. asio, a kind of horned owl\" and lists Little Horned Owl, Mottled Owl, Gray Owl, Red Owl and American Dukelet among the names.",
+   "rests_on": [
+    "H:s"
+   ]
+  },
+  {
+   "bird": "Megascops asio",
+   "fact": "nam2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Early writers nicknamed these owls “feathered wildcats”, for their fierce and versatile way of hunting.",
+   "key_sha256": "f9198b040d8fa970b03a503bddcab25aac4d75ea260e3f71af8dd6de05f6cd63",
+   "note": "The grounds say \"Due to the […]'\". The line says the same.",
+   "rests_on": [
+    "wp:Feeding_habits/p1/s2"
+   ]
+  },
+  {
+   "bird": "Megascops asio",
+   "fact": "note-1",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "In central Texas the averages are 157 g for males and 185 g for females: there too the female is the heavier.",
+   "key_sha256": "14792cdb6fa74c570efea11d779180f0dcc154c34c73c200f95550bf0e04da09",
+   "note": "The sentence gives \"in central Texas […] ... and 185 g ..., respectively\", males then females. On those figures the female is the heavier in Texas, as she is in Ohio (166 g against 194 g).",
+   "rests_on": [
+    "wp:Description/p1/s4",
+    "wp:Description/p1/s4"
+   ]
+  },
+  {
+   "bird": "Megascops asio",
+   "fact": "note-2",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The words under the pictures are Wikipedia’s. A rat stands for “rodents”, a beetle for “large insects”.",
+   "key_sha256": "cd3f83e532b59b9462389cf37ba2b486cd8be5ecbdf9e32f4ae0d495713906e2",
+   "note": "\"rodents\" and \"large insects\" are words of Wikipedia's sentences, and both pictures are marked as stand-ins. The rodent sentence names rats among the rodents taken, and a beetle fairly stands for large insects.",
+   "rests_on": [
+    "wp:Feeding_habits/p2/s5",
+    "wp:Feeding_habits/p2/s1"
+   ]
+  },
+  {
+   "bird": "Megascops asio",
+   "fact": "note-3",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “except the range of M. a. floridanus”, and the map does not draw it: the book leaves this out of the bird’s range; it tells it by the name of another form of the owl, and names no land for it.",
+   "key_sha256": "2d642207bd61db7790d5ba98abc237617f9e7190d42de5b2152be40e650e78b2",
+   "note": "The book says \"Eastern U. S. and Canada (except the range of M. a. floridanus)\". That sets the area apart by the name of another form of the owl and names no land for it.",
+   "rests_on": [
+    "food1"
+   ]
+  },
+  {
+   "bird": "Megascops asio",
+   "fact": "note-4",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “W. to the Great Plains”, and the map does not draw it: a limit (“W. to”); no area of the map’s set is named the Great Plains.",
+   "key_sha256": "0415dee4fc553f77619cce849757e71faece88986c2c09e9ca64efd21d022471",
+   "note": "\"W. to the Great Plains\" is a limit in the book's words, and the Great Plains is not an area of the map's set, so leaving it undrawn is right.",
+   "rests_on": [
+    "food1"
+   ]
+  },
+  {
+   "bird": "Megascops asio",
+   "fact": "note-5",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "From a 1903 book: the United States (without Alaska and Hawaii) and Canada, each filled whole, though the book says “Eastern”. Mexico is filled whole for a sentence of Wikipedia’s that names it as an end of the range. That is more land than the lines below give the bird: by the second, the range probably stops at the Rockies, in the north of Mexico and where the boreal forest begins.",
+   "key_sha256": "fa2765e14343ac8eed1b047342a94352405ed7d3a2602ec69108194f42714371",
+   "note": "The map fills \"United States (main part), Canada\" for the book's \"Eastern U. S. and Canada\", and fills Mexico for Wikipedia's \"from Mexico to Canada\". The note rightly says this is more land than the article's sentence gives, which says the range is \"probably discontinuing at […] northern Mexico ... at the start […]\".",
+   "rests_on": [
+    "food1",
+    "wp:lead/p1/s1",
+    "wp:lead/p1/s1",
+    "wp:Distribution_and_habitat/p1/s13"
+   ]
+  },
+  {
+   "bird": "Megascops asio",
+   "fact": "map-1",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “United States (main part)” (a subunit of the map’s set) is filled whole and listed under “All year”, for these words of the book: “Eastern U. S. and Canada”. The legend’s word rests on: “resident”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "88d421ec05226ad659f71e96b97fd18ffb314c20dd68122dece29047ed6137c1",
+   "note": "\"Eastern U. S.\" names the United States and says the bird is found there, and \"resident\" carries \"All year\". The book means only the eastern part, less the range of floridanus, which it sets apart; under the rule that is no fault.",
+   "rests_on": [
+    "food1"
+   ]
+  },
+  {
+   "bird": "Megascops asio",
+   "fact": "map-2",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Canada” (a country of the map’s set) is filled whole and listed under “All year”, for these words of the book: “Eastern U. S. and Canada”. The legend’s word rests on: “resident”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "a7f5fe487ba2cb288c24590e370cee53f44010d3a315d7a03a085980c616be49",
+   "note": "The book says \"Eastern U. S. and Canada … resident\", which names Canada, says the bird is found there and that it stays all year. The book means only eastern Canada, which the rule allows.",
+   "rests_on": [
+    "food1"
+   ]
+  },
+  {
+   "bird": "Megascops asio",
+   "fact": "map-3",
+   "kind": "map",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "On the map the area “Mexico” is filled and listed under “Lives”, for these words of Wikipedia’s: “Mexico”. The page fills it by this clause of its rule: the sentence names the land as an end of the bird’s range, and on the map it joins the other fills.",
+   "key_sha256": "54aa884edeb749d2ce3c301aa6daff5e83cf96393273d4ccb04184c415e7b09a",
+   "note": "\"Relatively common in […]\" names Mexico only as an end of a span, which reads like a limit. It is unclear whether the sentence says the bird lives in Mexico itself.",
+   "rests_on": [
+    "wp:lead/p1/s1"
+   ]
+  },
+  {
+   "bird": "Megascops asio",
+   "fact": "label-1",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "A well-hidden neighbour",
+   "key_sha256": "bc10e184eb23d3bc7015318017f0d4018bd297203365a9925669bd98e689278f",
+   "note": "The grounds carry the title: it lives \"in close […]\", \"frequently avoids detection\", \"much more frequently […]\", and has effective camouflage.",
+   "rests_on": [
+    "wp:Urban/suburban_vs._rural_behavior/p1/s1",
+    "wp:lead/p1/s3",
+    "voice2",
+    "wp:Behavior/p1/s2",
+    "wp:Behavior/p1/s3",
+    "wp:Description/p2/s1",
+    "wp:Description/p2/s3",
+    "cap435"
+   ]
+  },
+  {
+   "bird": "Megascops asio",
+   "fact": "label-2",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its length",
+   "key_sha256": "aa2d315229f959984ed156a54355f0b4f16a429eb091aa9d81f42457505cb7c6",
+   "note": "\"Adults range from […] … in length\" is the figure's length.",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Megascops asio",
+   "fact": "label-3",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its wings, spread",
+   "key_sha256": "4377df433688ac4089add8e3889473078963e1b17ac82df36f29dde673d6ec8a",
+   "note": "\"The wingspan can […]\" matches \"Its wings, spread\".",
+   "rests_on": [
+    "wp:Description/p1/s3"
+   ]
+  },
+  {
+   "bird": "Megascops asio",
+   "fact": "label-4",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Size and look",
+   "key_sha256": "b9cbab20524acef835fc104056b29b4d8c127f1dc9c272310942271988cf5431",
+   "note": "The part gives length, wingspan, weights, build and plumage, all of which are size and look.",
+   "rests_on": [
+    "wp:Description/p1/s1",
+    "wp:Description/p1/s3",
+    "wp:Description/p1/s1",
+    "wp:Description/p1/s4",
+    "wp:Description/p1/s4",
+    "wp:Description/p1/s6",
+    "wp:Description/p1/s7",
+    "wp:Description/p1/s5",
+    "wp:Description/p2/s2"
+   ]
+  },
+  {
+   "bird": "Megascops asio",
+   "fact": "label-5",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "A 1903 book says:",
+   "key_sha256": "7996e0b0195a5637aaf29883889125c8fad31a380868f236c4c6d30c7dcaef98",
+   "note": "The quotation is from Coues, Key to North American Birds, vol. 2, 1903, a book of that year, and it gives \"eggs ordinarily 5 or 6, but from 4 to 7, 8, or 9\".",
+   "rests_on": [
+    "food1"
+   ]
+  },
+  {
+   "bird": "Megascops asio",
+   "fact": "label-6",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the game card, the nest is:",
+   "key_sha256": "ab247ea35f3b4496bdfdaa891b8f27a7c4b64e6c1a4f7c075638a52eb3e58d19",
+   "note": "The game card prints \"nest: cavity\".",
+   "rests_on": [
+    "card:nest"
+   ]
+  },
+  {
+   "bird": "Megascops asio",
+   "fact": "label-7",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "In the wild it seldom, if ever, grows so old.",
+   "key_sha256": "9ae34fde15ad398b5a760741ca426fca017a185a196b2b47a6ad62653b01ad8f",
+   "note": "The source says \"wild birds seldom […]\", and the hedge is kept.",
+   "rests_on": [
+    "wp:Mortality/p1/s1"
+   ]
+  },
+  {
+   "bird": "Megascops asio",
+   "fact": "which",
+   "kind": "say",
+   "round": "602",
+   "verdict": "true",
+   "line": "The United States (without Alaska and Hawaii) and Canada are filled whole, though the book says “Eastern” and ends the range in the west at the Great Plains. The book also takes out the range of another form of the owl, M. a. floridanus; it names no land for that, and none is left plain.",
+   "key_sha256": "e0eda7aa21c657902d5caeb4ec8d225359b7f155e9aa735c26c52abde1367526",
+   "note": "The map grounds show United States (main part) and Canada filled under All year, with \"except the range of M. a. floridanus; W. to the Great Plains\" named but not drawn. The line honestly says the fill is wider than the book's \"Eastern U. S. and Canada … W. to the Great Plains\".",
+   "rests_on": [
+    "food1"
+   ]
+  },
+  {
+   "bird": "Megascops asio",
+   "fact": "con1",
+   "kind": "say",
+   "round": "602",
+   "verdict": "true",
+   "line": "Of the nestlings and young owls as many as 70% may die. Among grown birds the losses are usually much lower.",
+   "key_sha256": "548c141daffe3319c7f04af701ffbca3a350d3cde32e4e75b1358ad2c4b53f06",
+   "note": "\"may be as […]%\" and \"usually significantly less […]\" are kept, both hedges included, as \"as many as 70% may die\" and \"usually much lower\".",
+   "rests_on": [
+    "wp:Mortality/p1/s2"
+   ]
+  },
+  {
+   "bird": "Megascops asio",
+   "fact": "note-5",
+   "kind": "note",
+   "round": "602",
+   "verdict": "true",
+   "line": "From a 1903 book: the United States (without Alaska and Hawaii) and Canada, each filled whole, though the book says “Eastern”. Mexico is filled whole for a sentence of Wikipedia’s that names it as an end of the range. That is more land than the lines below give the bird: by the second, the range probably stops at the Rockies, in the north of Mexico and where the boreal forest begins.",
+   "key_sha256": "b6dc796eea6f266cd7359c661f9516ea22feeb33dc05e1d4cc0d03a909234768",
+   "note": "The 1903 Coues book and its \"Eastern U. S. and Canada\" are named rightly, and Mexico is filled for \"from Mexico to Canada\". The second page line does say the range \"probably\" stops at the Rocky […] northern Mexico and at the start […].",
+   "rests_on": [
+    "food1",
+    "wp:lead/p1/s1",
+    "wp:lead/p1/s1",
+    "wp:Distribution_and_habitat/p1/s13"
+   ]
+  },
+  {
+   "bird": "Megascops asio",
+   "fact": "map-3",
+   "kind": "map",
+   "round": "602",
+   "verdict": "true",
+   "line": "On the map the area “Mexico” is filled and listed under “Lives”, for these words of Wikipedia’s: “from Mexico”. The page fills it by this clause of its rule: the sentence names the land as an end of the bird’s range, and on the map it joins the other fills.",
+   "key_sha256": "600bf68d1f7d1e2cd5cefaf032929a1d6866e6530b67fba8e24379750310a065",
+   "note": "\"relatively common in […]\" names Mexico as one end of the range where the bird lives, which carries \"Lives\" under the stated clause. The sentence itself says the range stops in northern Mexico, so the bird is in only part of it.",
+   "rests_on": [
+    "wp:lead/p1/s1"
+   ]
+  }
+ ]
+}

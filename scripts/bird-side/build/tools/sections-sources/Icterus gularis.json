@@ -1,0 +1,26 @@
+{
+ "bird": "Icterus gularis",
+ "files": {
+  "sections/wikipedia/Altamira_oriole.html": {
+   "url": "https://en.wikipedia.org/wiki/Altamira_oriole",
+   "fetched": "2026-12-07T12:39:38Z",
+   "bytes": 140994,
+   "sha256": "d2594206a0c745a3d48d0e0b8dacbf3e1874c6ed35443ab11e5b910ac3ad151f",
+   "licence": "CC BY-SA 4.0"
+  },
+  "sections/wikidata/Q1300686.json": {
+   "url": "https://www.wikidata.org/wiki/Special:EntityData/Q1300686.json",
+   "fetched": "2026-12-05T05:29:17Z",
+   "bytes": 124713,
+   "sha256": "54d2da5e484795e5bccb5246f3fdca3ba0c807a1d37574a830f2b9666f0572c8",
+   "licence": "CC0 1.0"
+  },
+  "sections/wikidata/Q1300686.html": {
+   "url": "https://www.wikidata.org/wiki/Q1300686",
+   "fetched": "2026-12-07T12:40:24Z",
+   "bytes": 454022,
+   "sha256": "f3bdeadf284cde7dc26cef60b296b2e92b43ac3303407c5aceca8d53cf6f7b5a",
+   "licence": "CC0 1.0"
+  }
+ }
+}

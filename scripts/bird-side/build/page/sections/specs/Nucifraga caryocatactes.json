@@ -1,0 +1,829 @@
+{
+ "bird": "Nucifraga caryocatactes",
+ "slug": "eurasian-nutcracker",
+ "name": "Eurasian Nutcracker",
+ "sources": {
+  "wikipedia": "Northern_nutcracker",
+  "wikidata": "Q184820"
+ },
+ "why": [
+  "The lead is the seed store: the article says the bird always puts spare seed by and so sows its favourite pines, the Swiss pine of the Alps among them, and the 1899 book has it carrying a dozen hazel-nuts. A child can picture a bird that plants trees.",
+  "The book has no figure for this bird, so the page opens with its lead and has its ruler under Size and look. The map is the 1899 book’s alone and takes many statements (five fills, three grounds, eight places not drawn), so the other parts are kept short; what was cut for length is among the candidates."
+ ],
+ "parts": [
+  {
+   "part": "lead",
+   "title": "The bird that sows pine trees",
+   "tiles": [
+    {
+     "line": {
+      "id": "lead1",
+      "say": "This bird always stores the seed it has to spare, to use later. And it is the one that sows new trees of its favourite pines.",
+      "on": [
+       "wp:Feeding/p3/s1"
+      ]
+     },
+     "big": true
+    },
+    {
+     "line": {
+      "id": "lead2",
+      "say": "Over wide stretches of the Alps, in central Europe, the Swiss pine had been cleared: people had cut too much of it. The nutcracker’s sowing brought the tree back there.",
+      "on": [
+       "wp:Feeding/p3/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "lead3",
+      "say": "An 1899 book says the bird can carry a dozen hazel-nuts in its pouch, which can stretch, and its gullet.",
+      "on": [
+       "food1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "lead4",
+      "say": "For many months the young follow their parents, to learn the food-storing skills they need to survive in a harsh home.",
+      "on": [
+       "wp:Breeding/p1/s5"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "size",
+   "title": "Size and look",
+   "tiles": [
+    {
+     "figs": [
+      {
+       "kicker": "How long",
+       "stat": {
+        "id": "len",
+        "fig": "32–38",
+        "unit": "cm",
+        "as": "32 to 38 cm",
+        "on": [
+         "wp:Description/p1/s1"
+        ],
+        "others": [
+         {
+          "id": "len-book",
+          "number": "number2"
+         }
+        ]
+       }
+      },
+      {
+       "kicker": "Wings spread",
+       "stat": {
+        "id": "span",
+        "fig": "49–53",
+        "unit": "cm",
+        "as": "49 to 53 cm",
+        "on": [
+         "wp:Description/p1/s1"
+        ],
+        "others": [
+         {
+          "id": "span-wd",
+          "wd": "P2050"
+         }
+        ]
+       }
+      }
+     ]
+    },
+    {
+     "ruler": {
+      "rows": [
+       {
+        "of": "len",
+        "label": "Its length"
+       },
+       {
+        "of": "span",
+        "label": "Its wings, spread",
+        "kind": "span"
+       }
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "look1",
+      "say": "Its body feathers are mostly chocolate brown, with clear white spots and patches. The wings and the top of the tail are black, glossed with greenish blue.",
+      "on": [
+       "wp:lead/p1/s3",
+       "wp:lead/p1/s4"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "look2",
+      "say": "The Eurasian jay is slightly bigger. But the nutcracker has the far larger bill, and a head that looks slimmer and wears no crest.",
+      "on": [
+       "wp:lead/p1/s2"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "food",
+   "tiles": [
+    {
+     "tiles": [
+      {
+       "icon": "delapouite/grain",
+       "word": {
+        "id": "eat1",
+        "word": "food1",
+        "from": "seeds",
+        "to": "seeds"
+       }
+      },
+      {
+       "icon": "delapouite/flying-beetle",
+       "word": {
+        "id": "eat2",
+        "wpw": "wp:Feeding/p4/s1",
+        "from": "insects"
+       }
+      }
+     ],
+     "tiles_note": "A beetle stands for “insects”. “Seeds” is an 1899 book’s word, “insects” is Wikipedia’s."
+    },
+    {
+     "line": {
+      "id": "food1",
+      "say": "Its most important food is pine seeds, known as pine nuts: chiefly those of cold-climate pines with large seeds, such as the Swiss pine, the Siberian pine and the Korean pine.",
+      "on": [
+       "wp:Feeding/p1/s1"
+      ]
+     },
+     "more": {
+      "id": "food1b",
+      "say": "In some regions these pines are all missing; there, hazel nuts and spruce seeds are an important food too.",
+      "on": [
+       "wp:Feeding/p1/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "food2",
+      "say": "When a shell proves too hard, the bird holds the nut with its feet. Then it hacks away with the bill, as with a chisel.",
+      "on": [
+       "wp:Feeding/p1/s4"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "food3",
+      "say": "It also takes various insects, small rodents, and small birds with their eggs and nestlings. Carrion is eaten too, roadkill for example.",
+      "on": [
+       "wp:Feeding/p4/s1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "nesting",
+   "tiles": [
+    {
+     "figs": [
+      {
+       "kicker": "Eggs in a clutch",
+       "stat": {
+        "id": "clutch",
+        "wpw": "wp:Breeding/p1/s4",
+        "from": "normally 2-4 eggs"
+       },
+       "also": {
+        "label": "An 1899 book says:",
+        "stat": {
+         "id": "clutch-book",
+         "word": "nest2",
+         "from": "only two eggs, but 3 are usual",
+         "to": "only two eggs, but 3 are usual"
+        }
+       }
+      },
+      {
+       "kicker": "Days the eggs are sat on",
+       "stat": {
+        "id": "incub",
+        "fig": "18",
+        "unit": "days",
+        "as": "18 days",
+        "on": [
+         "wp:Breeding/p1/s4"
+        ]
+       }
+      },
+      {
+       "kicker": "Days until the young usually fledge",
+       "stat": {
+        "id": "fledge",
+        "fig": "23",
+        "unit": "days",
+        "as": "usually fledged by about 23 days",
+        "on": [
+         "wp:Breeding/p1/s5"
+        ],
+        "q": "about"
+       }
+      }
+     ]
+    },
+    {
+     "line": {
+      "id": "nest1",
+      "say": "Usually the nest sits high up in a conifer, and the sunny side is the usual choice. Sometimes a broadleaved tree is used.",
+      "on": [
+       "wp:Breeding/p1/s3"
+      ]
+     },
+     "more": {
+      "id": "nest1b",
+      "say": "An 1899 book: a rather bulky nest of twigs, fifteen to thirty feet up a spruce fir, close to the stem.",
+      "on": [
+       "size1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "eggs1",
+      "say": "An 1899 book calls the eggs pale bluish-green, spotted with ash-brown.",
+      "on": [
+       "nest2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "early1",
+      "say": "Everywhere in its range it always nests early. That way the best use is made of the pine nuts stored the autumn before.",
+      "on": [
+       "wp:Breeding/p1/s2"
+      ]
+     }
+    },
+    {
+     "card": {
+      "id": "card-nest",
+      "card": "nest"
+     },
+     "label": "On the game card, the nest is:"
+    }
+   ]
+  },
+  {
+   "part": "behaviour",
+   "title": "Behaviour and voice",
+   "tiles": [
+    {
+     "line": {
+      "id": "pair1",
+      "say": "A pair of nutcrackers stays together for life.",
+      "on": [
+       "wp:Breeding/p1/s1"
+      ]
+     }
+    },
+    {
+     "figs": [
+      {
+       "kicker": "A pair’s territory",
+       "stat": {
+        "id": "terr",
+        "fig": "20–30",
+        "unit": "ha",
+        "as": "between 20 and 30 hectares",
+        "on": [
+         "wp:Breeding/p1/s1"
+        ]
+       }
+      }
+     ]
+    },
+    {
+     "line": {
+      "id": "voice2",
+      "say": "An 1899 book writes one note as “gurre, gurre” and likens another to a rattle being sprung. Before nesting begins, it says, the birds turn silent and very wary.",
+      "on": [
+       "nest3"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "range",
+   "title": "Where it lives",
+   "map": {
+    "fills": [
+     {
+      "area": [
+       "su-NOR",
+       "SWE"
+      ],
+      "kind": "breeds",
+      "word": {
+       "id": "map1",
+       "word": "habitat1",
+       "from": "Scandinavia",
+       "to": "Scandinavia"
+      },
+      "why": {
+       "id": "map1w",
+       "say": "the book has the bird breeding “south of lat. 67° in Scandinavia”; and a ruling of the map’s owner (7 Dec 2026): for a book’s “Scandinavia” the main part of Norway and Sweden are filled, each whole",
+       "on": [
+        "habitat1"
+       ]
+      }
+     },
+     {
+      "area": "su-RUE",
+      "kind": "breeds",
+      "word": {
+       "id": "map2",
+       "word": "habitat1",
+       "from": "West Russia",
+       "to": "West Russia"
+      },
+      "why": {
+       "id": "map2w",
+       "say": "the book has the bird breeding in “West Russia”; and a ruling of the map’s owner (7 Dec 2026): such a region of Russia, like a book’s “Southern Russia”, is drawn as Russia in Europe, filled whole",
+       "on": [
+        "habitat1"
+       ]
+      }
+     },
+     {
+      "area": [
+       "su-DNB",
+       "DEU",
+       "CHE"
+      ],
+      "kind": "breeds",
+      "word": {
+       "id": "map3",
+       "word": "nest1",
+       "from": "taken on the island of Bornholm",
+       "to": "Germany, Switzerland"
+      },
+      "why": {
+       "id": "map3w",
+       "say": "the book tells here of the bird’s eggs: first “obtained in the French Alps”, then “some specimens taken on the island of Bornholm, followed by others from Germany, Switzerland, &c.”",
+       "on": [
+        "nest1"
+       ]
+      }
+     },
+     {
+      "area": "su-RUA",
+      "kind": "lives",
+      "word": {
+       "id": "map4",
+       "word": "range6",
+       "from": "In Siberia",
+       "to": "In Siberia"
+      }
+     },
+     {
+      "area": [
+       "PRK",
+       "KOR",
+       "JPN"
+      ],
+      "kind": "lives",
+      "word": {
+       "id": "map5",
+       "word": "range6",
+       "from": "in birds from Manchuria, Corea, Japan",
+       "to": "in birds from Manchuria, Corea, Japan"
+      }
+     }
+    ],
+    "not_drawn": [
+     {
+      "word": {
+       "id": "nd1",
+       "word": "range1",
+       "from": "an irregular visitor to England and Wales",
+       "to": "an irregular visitor to England and Wales"
+      },
+      "why": "the book calls it an irregular visitor there, with about thirty occurrences on record: a straggler, not a bird that lives there"
+     },
+     {
+      "word": {
+       "id": "nd2",
+       "word": "range5",
+       "from": "In Scotland one was shot",
+       "to": "the bird has visited Ireland"
+      },
+      "why": "single birds on record in Scotland, which makes it a straggler there; and the book has no evidence of it in Ireland"
+     },
+     {
+      "word": {
+       "id": "nd3",
+       "word": "habitat1",
+       "from": "some of the islands of the Baltic",
+       "to": "some of the islands of the Baltic"
+      },
+      "why": "the book names no island here, and no area of the map’s set has that name; Bornholm is filled for another passage, which names it"
+     },
+     {
+      "word": {
+       "id": "nd4",
+       "word": "habitat1",
+       "from": "East Prussia",
+       "to": "to Transylvania"
+      },
+      "why": "an old province that no area of the map’s set matches, ranges of mountains, a forest, and a limit told by a direction (“eastward … to”); France and Italy are not filled for their Alps alone"
+     },
+     {
+      "word": {
+       "id": "nd5",
+       "word": "range6",
+       "from": "from the Ob and the Yenesei eastward",
+       "to": "portions of China"
+      },
+      "why": "two rivers and a direction, and a limit that the book tells with “perhaps”"
+     },
+     {
+      "word": {
+       "id": "nd6",
+       "word": "range6",
+       "from": "Manchuria",
+       "to": "the Kuril Islands"
+      },
+      "why": "Manchuria and the Kuril Islands are names that no area of the map’s set has; Corea and Japan, named between them, are filled"
+     },
+     {
+      "word": {
+       "id": "nd7",
+       "word": "range3",
+       "from": "the chief visitor to Western Europe, including Great Britain",
+       "to": "the chief visitor to Western Europe, including Great Britain"
+      },
+      "why": "a wanderer that comes at irregular intervals, not a bird that lives there; and “Western Europe” is a part of a continent told by a direction"
+     },
+     {
+      "word": {
+       "id": "nd8",
+       "word": "range4",
+       "from": "occurs in the Pyrenees",
+       "to": "or the Caucasus"
+      },
+      "why": "a range of mountains; then places where the book says only that the bird “has been observed” (Estremadura) or “has also been found” (Sicily and Sardinia): a bird met with, not one that lives there; then lands where it has not been found"
+     }
+    ]
+   },
+   "which": {
+    "id": "which",
+    "say": "Each land is filled whole, though the book has the bird only south of latitude 67° in Scandinavia and, in Siberia, from the Ob and the Yenesei eastward. “About this map” lists the places the book names that are not drawn.",
+    "on": [
+     "habitat1",
+     "range6"
+    ]
+   },
+   "map_note": {
+    "text": "The map is filled from a book of 1899: Sweden and the main part of Norway for its “Scandinavia”, Russia in Europe for “West Russia”, Russia in Asia for “Siberia”. France and Italy, of which the book names only the Alps, stay plain. So do the Balkan mountains and the Carpathians of the second line below, and the northern lands that no source names one by one.",
+    "of": [
+     "map1",
+     "map2",
+     "map3",
+     "map4",
+     "map5",
+     "nd4",
+     "rng1",
+     "rng2"
+    ]
+   },
+   "tiles": [
+    {
+     "line": {
+      "id": "rng1",
+      "say": "Its range is a broad band running east to west: from Scandinavia across northern Europe and across Siberia to eastern Asia, Japan included. There it lives in the huge conifer forests of the taiga.",
+      "on": [
+       "wp:Distribution/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "rng2",
+      "say": "Farther south, populations cut off from the rest live in mountain forests of conifers: in the Carpathians, the Alps and the mountains of the Balkan Peninsula.",
+      "on": [
+       "wp:Distribution/p2/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "rng3",
+      "say": "Nutcrackers do not migrate. But when the cone crop fails and food runs short they break out of their range; the eastern race, which has a thin bill, is the likeliest to do so.",
+      "on": [
+       "wp:Distribution/p4/s1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "conservation",
+   "tiles": [
+    {
+     "status": {
+      "id": "status",
+      "wd": "P141"
+     }
+    },
+    {
+     "figs": [
+      {
+       "kicker": "Nutcrackers in Europe, an estimate",
+       "stat": {
+        "id": "pop",
+        "fig": "800,000–1,700,000",
+        "unit": "birds",
+        "as": "between 800,000 and 1,700,000 individuals",
+        "on": [
+         "wp:Distribution/p3/s2"
+        ]
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "part": "fun",
+   "facts": [
+    {
+     "head": {
+      "id": "ff1",
+      "say": "The tip of its tongue is forked into two long points with nail-like surfaces. People think this helps it to handle conifer seeds and to shell them.",
+      "on": [
+       "wp:Feeding/p2/s1",
+       "wp:Feeding/p2/s2",
+       "wp:Feeding/p2/s3"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff2",
+      "say": "In 1968 more than 300 nutcrackers came to Britain, part of a bigger wave into western Europe; the likely cause was a spell of cold weather that came early in Siberia.",
+      "on": [
+       "wp:Distribution/p4/s2"
+      ]
+     },
+     "more": {
+      "id": "ff2b",
+      "say": "An 1899 book had about thirty fairly well-attested visits to England and Wales on record, all of them in autumn so far as was known.",
+      "on": [
+       "range1"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff3",
+      "say": "It eagerly digs out the nests of bumble bees and of wasps to reach the grubs.",
+      "on": [
+       "wp:Feeding/p4/s2"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "names",
+   "tiles": [
+    {
+     "line": {
+      "id": "nam1",
+      "say": "The English name “nutcracker” first turns up in 1693, when a travel guide was translated from German. It copies the German name; the first record of the bird in Britain is only from 1753.",
+      "on": [
+       "wp:Taxonomy/p1/s4"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam4",
+      "say": "Wikipedia’s article calls it the northern nutcracker; Eurasian nutcracker and spotted nutcracker are earlier names, it says. An 1899 book heads its account simply “The Nutcracker”.",
+      "on": [
+       "wp:lead/p1/s1",
+       "H:s"
+      ]
+     }
+    }
+   ]
+  }
+ ],
+ "candidates": [
+  {
+   "say": "An 1899 book: the adult male is umber-brown with drop-shaped white marks, thick on back and breast and fewer on the throat; the female generally shows browner quills.",
+   "on": [
+    "size3",
+    "size4"
+   ],
+   "why": "the article’s line on the colours says nearly as much; the page ran long"
+  },
+  {
+   "say": "An 1899 book: the fledgling wears hair-brown, thread-like feathers streaked with white, and soon after grows brown feathers spotted with white like the adult’s.",
+   "on": [
+    "size5"
+   ],
+   "why": "the page ran long; Size and look keeps to the grown bird"
+  },
+  {
+   "say": "The bill is black, rather long and sharply pointed; it may be slender or stout, and its size differs from race to race.",
+   "on": [
+    "wp:Description/p1/s6"
+   ],
+   "why": "the page ran long; the range line names the thin-billed race"
+  },
+  {
+   "say": "Hazel-nut eaters among its forms have a thicker bill, with a special ridge inside the edge, close to the base.",
+   "on": [
+    "wp:Feeding/p1/s3"
+   ],
+   "why": "the page ran long; the line on the bill as a chisel stayed"
+  },
+  {
+   "say": "An 1899 book adds that it freely eats scraps of meat and refuse.",
+   "on": [
+    "food1"
+   ],
+   "why": "the line on its other foods has carrion already"
+  },
+  {
+   "say": "It has a loud, harsh voice, rather like the Eurasian jay’s, but pitched slightly lower and kept more to one tone.",
+   "on": [
+    "wp:Description/p2/s1"
+   ],
+   "why": "the page ran long, and a likeness to a jay’s voice tells a child of ten little; the book’s notes stand (a second reader had read the line true)"
+  },
+  {
+   "say": "Its scientific name says one thing twice. Nucifraga is built from Latin words for “nut” and “to shatter”, and caryocatactes from Greek words that mean the same.",
+   "on": [
+    "wp:Taxonomy/p1/s3"
+   ],
+   "why": "the page ran long; Its names keeps the English names (a second reader had read the line true)"
+  },
+  {
+   "say": "Wikipedia’s article spells the call with one syllable, “kraak”, four times over.",
+   "on": [
+    "wp:Description/p2/s2"
+   ],
+   "why": "the book’s “gurre, gurre” stands; one written call is enough"
+  },
+  {
+   "say": "Its flight is undulating, the article says; an 1899 book calls it dipping.",
+   "on": [
+    "wp:Description/p1/s5",
+    "habits1"
+   ],
+   "why": "Behaviour and voice had four tiles already"
+  },
+  {
+   "say": "An 1899 book has it often start to breed early in March, with snow still making the forests hard to reach.",
+   "on": [
+    "nest1"
+   ],
+   "why": "the line on early nesting says why it nests early; the page ran long"
+  },
+  {
+   "say": "The eggs measure “1·3 by ·95 in.” in the 1899 book.",
+   "on": [
+    "nest2"
+   ],
+   "why": "the page ran long; the eggs’ colour stayed"
+  },
+  {
+   "say": "The 1899 book’s own measure of the wing is 7·3 inches (18.5 cm).",
+   "on": [
+    "number1"
+   ],
+   "why": "the book’s “wing” is not the spread of the wings, and a third bar beside the two would puzzle"
+  },
+  {
+   "say": "Carl Linnaeus described it in 1758 as Corvus caryocatactes; Mathurin Jacques Brisson set up the genus Nucifraga in 1760.",
+   "on": [
+    "wp:Taxonomy/p1/s1",
+    "wp:Taxonomy/p1/s2"
+   ],
+   "why": "the page ran long; Its names keeps the English names"
+  },
+  {
+   "say": "Two birds once counted as kinds of this one, the Kashmir nutcracker and the southern nutcracker, are species of their own today.",
+   "on": [
+    "wp:lead/p2/s1",
+    "wp:lead/p2/s2"
+   ],
+   "why": "needs “subspecies” explained; not for a child of ten"
+  },
+  {
+   "say": "Clark’s nutcracker, the most distinct of the four nutcracker species, is a bird of western North America.",
+   "on": [
+    "wp:lead/p2/s4"
+   ],
+   "why": "about another bird"
+  },
+  {
+   "say": "An 1899 book tells of a Siberian form with a slender bill that wanders westward in autumn, at irregular intervals and sometimes in large numbers.",
+   "on": [
+    "range3"
+   ],
+   "why": "the range line on break-outs and the fun fact of 1968 tell it from the article; the page ran long"
+  },
+  {
+   "say": "An 1899 book says an earlier writer was mistaken about the nutcrackers on the Yenesei: they vanished in June because it was time to moult, not to breed.",
+   "on": [
+    "habits2"
+   ],
+   "why": "a quarrel between two old writers; not for a child of ten"
+  },
+  {
+   "say": "The nutcracker has a large range, and its numbers over the whole world are large too.",
+   "on": [
+    "wp:Distribution/p3/s1",
+    "wp:Distribution/p3/s2"
+   ],
+   "why": "the figure for Europe shows it; the page ran long"
+  },
+  {
+   "say": "The article lists more marks of the plumage: a large white spot on the lores, a white ring round the eye and a blackish-brown cap.",
+   "on": [
+    "wp:Description/p1/s4"
+   ],
+   "why": "a list of small marks; the page ran long"
+  },
+  {
+   "say": "Four other Germanic languages have names related to the German one.",
+   "on": [
+    "wp:Taxonomy/p1/s5"
+   ],
+   "why": "a list of words in four languages"
+  },
+  {
+   "say": "The article counts four subspecies.",
+   "on": [
+    "wp:Subspecies/p1/s1"
+   ],
+   "why": "their list is not in a sentence, and the word needs explaining"
+  },
+  {
+   "say": "A rat could stand under Wikipedia’s word “rodents” as a third food picture.",
+   "on": [
+    "wp:Feeding/p4/s1"
+   ],
+   "why": "rodents are a side food; the line names them"
+  }
+ ],
+ "not_found": [
+  {
+   "id": "nf-weight",
+   "what": "weight",
+   "none": "how much it weighs.",
+   "looked": "Wikipedia, “Northern nutcracker”, the revision of 18 November 2026: no sentence gives a weight. Wikidata, item Q184820, revision 2575299856: no mass. Saunders, 1899, pp. 233–234: none."
+  }
+ ],
+ "doubts": [
+  "The length: Wikipedia gives 32 to 38 cm, the 1899 book 12·5 inches, which is 31.8 cm and lies just under Wikipedia’s span. Wikipedia’s stands on the face (the newer source wins a figure of the living bird); the book’s is behind the “i”.",
+  "The wingspan: Wikipedia has 49 to 53 cm; Wikidata has 0.58 metre, from a paper on flight speeds, which lies above that span; the game card prints 55. Wikipedia’s stands on the face, Wikidata’s behind the “i”. The book’s “wing 7·3 in.” is no wingspan and is not shown.",
+  "The clutch: Wikipedia’s words (normally 2-4) stand as the figure, the 1899 book’s (sometimes only two, but 3 usual) right under it; they agree. Wikidata’s “litter size” is 3.5, a number with a fraction, and is not shown.",
+  "Days on the eggs: Wikipedia’s 18 days stands. Wikidata’s 17 days rests on a work this site only links, and is not shown.",
+  "The size of the range: the article gives a figure of ten million with the unit of a length where an area is meant; the page shows no such figure.",
+  "The book’s two forms: it has a stout-billed form breeding in Europe and a slender-billed form in Siberia, and birds of the far east with a moderate bill. The article speaks of a thin-billed eastern race. The page does not say that the book’s Siberian form is that race; it tells each as its source does, and the book’s line on the wandering Siberian form is among the candidates.",
+  "The book spells “developement” so in the passage on Siberia; the word is the print’s own and stands only in the box of the map.",
+  "The map, Scandinavia (the table of the rulings of 7 Dec 2026, row “Scandinavia”): the book’s words are “breeds in the coniferous forests south of lat. 67° in Scandinavia”; the map fills the main part of Norway (map question 1: a land of Europe as its main part) and Sweden, each whole, as “Breeds”, and the fill names the ruling as its ground.",
+  "The map, West Russia (the table’s row “Southern Russia”, words of the same kind: a region of Russia named as a whole): the book’s words are “West Russia”; the map fills Russia in Europe whole as “Breeds”, and the fill names the ruling.",
+  "The map, Siberia (the table’s row “Siberia”): the book’s words are “In Siberia, from the Ob and the Yenesei eastward”; the map fills Russia in Asia whole as “Lives”. The rivers and the hedged limit towards China are listed as not drawn.",
+  "The map, Germany, Switzerland and Bornholm: filled as “Breeds” for the passage on the eggs, which names the three as places where eggs were taken. The book’s list of breeding places names Germany and Switzerland only by mountains and a forest (the Hartz, the Black Forest, the Swiss Alps), which the rule of names does not fill.",
+  "The map, France and Italy: the book names only their Alps (“the French, Swiss and Italian Alps”, and eggs “obtained in the French Alps”). A range of mountains is not filled, and the Alps are a small part of each land (note 5 of the rulings lets such a land stay plain), so both stay plain and the line under the map says so. Transylvania is named as the end of a line eastward along the Carpathians and is not filled either.",
+  "The map, Britain and Ireland: the book calls the bird an irregular visitor to England and Wales with about thirty occurrences on record, has three single birds for Scotland and none for Ireland; the article speaks of very rare strays in Britain. Nothing is filled there. This is not the table’s row of a land the book calls rare: the book’s words make the bird a straggler.",
+  "The map, Sicily, Sardinia and Estremadura: the book says only that the bird “has also been found” or “has been observed” there. Taken as words for a bird met with, like “has occurred”, and not filled; no sentence of the article names these places. Estremadura is a name of a district in Spain and of one in Portugal; the book does not say which.",
+  "The map, Korea and Japan: the book speaks of “birds from Manchuria, Corea, Japan and the Kuril Islands”. Corea fills North Korea and South Korea, Japan is filled whole; both lie in the eastern Asia that the article names, so map question 2 (a far land only the old book names) does not touch them. Manchuria and the Kuril Islands are names no area of the set has; the Kurils lie inside the filled Russia in Asia.",
+  "The map shows less than the range line says (ruling B): the article has the bird right across the north of Europe, in the Balkan mountains and in the Carpathians; only lands that the book names are filled, and the line under the map says what is plain. No fill rests on a sentence of the article: it names Japan (already filled for the book) and Britain (strays only).",
+  "The legend’s word: the book says the stout-billed form “is said to be resident”. That is a hedge, so its lands are drawn as “Breeds”, not “All year”.",
+  "The status: Wikidata’s Least Concern is of the Red List’s edition 2021.3. No sentence of the article names a status.",
+  "The food pictures: grain stands under the book’s word “seeds” (a pair a reader of pictures has held), though this bird’s seeds are pine nuts; the lines say so. Hazel nuts have no picture and are told in a line.",
+  "The lead: the seed store and the sowing of pines are taken as what the bird is known for; its cracking of nuts, which gave it its name, stands under Food and Its names.",
+  "Length: the map with its legend, its three grounds and its two lines takes about a third of the words on the face, which is why the page stands above the guide’s 800 to 1000 words with fewer than 60 statements. Two lines that had been read true (the voice likened to a jay’s, the meaning of the scientific name) were moved to the candidates for length."
+ ]
+}

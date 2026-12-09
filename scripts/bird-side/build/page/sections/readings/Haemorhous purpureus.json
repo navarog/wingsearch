@@ -1,0 +1,833 @@
+{
+ "about": "A second reader’s verdict on every line, note, title and name of a page in sections. Each reading is held to the very words read: “key_sha256” is the SHA-256 of the line, then “ ⟵ ”, then the words it rests on joined by “ ¦ ” (sections.reading_key); the generator makes those words anew from the pinned sources and looks the hash up. “rests_on” names where those words stand. The grounds themselves are not kept (they may be sentences of Wikipedia’s); a reader’s note is kept with any row of five words or more of such a sentence cut short. Written by tools/sections_readings.py.",
+ "readings": [
+  {
+   "bird": "Haemorhous purpureus",
+   "fact": "lead1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A grown male is the red of a raspberry on his head and breast, his back and his rump.",
+   "key_sha256": "973cb04bf7144e294efc58770a8054c8e4bd9c286c223a0caa0c18c5901345b1",
+   "note": "Grounds: \"Adult males are […].\" The line leaves out the streaked back, which is allowed.",
+   "rests_on": [
+    "wp:Description/p1/s3"
+   ]
+  },
+  {
+   "bird": "Haemorhous purpureus",
+   "fact": "lead1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A 1903 book finds the shade of red very variable, and “almost anything but purplish”.",
+   "key_sha256": "6f03d47c1e00559fd755d72ee83cb7db1b84a2f849458325843577f4028c6fdb",
+   "note": "Coues 1903, p. 381: \"The shade of red is very variable, almost anything but purplish.\" The line leaves out the reasons (season, age, vigor) and adds nothing.",
+   "rests_on": [
+    "plumage2"
+   ]
+  },
+  {
+   "bird": "Haemorhous purpureus",
+   "fact": "lead2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A 1903 book gives its name as Purple Finch and adds: “better Crimson Finch”.",
+   "key_sha256": "05faf85228019e039bcb6b6e81ec3778bebc88e5aed0e3f5c1299616c3a13f90",
+   "note": "Coues 1903, p. 381: \"Purple Finch (better Crimson Finch).\"",
+   "rests_on": [
+    "H:s"
+   ]
+  },
+  {
+   "bird": "Haemorhous purpureus",
+   "fact": "lead3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The same book of 1903 calls it “An engaging bird, of bright colors, sweet song, and many amiable traits”.",
+   "key_sha256": "2ea3e2fc2cac3a135e03bb12c62408db22b1f6621db7312c7b34a0e53310027a",
+   "note": "Coues 1903, p. 382, quoted word for word: \"An engaging bird, of bright colors, sweet song, and many amiable traits.\"",
+   "rests_on": [
+    "nest2"
+   ]
+  },
+  {
+   "bird": "Haemorhous purpureus",
+   "fact": "len",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "How long: 12–16 cm",
+   "key_sha256": "a4ace65b4ab982e8fa6426582f016c9ac25d9f973315544e76ae68b38d373f9d",
+   "note": "\"12–16 cm […]\" matches the number, unit, span and name.",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Haemorhous purpureus",
+   "fact": "weight",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Weight: 19.8–28.4 g",
+   "key_sha256": "0d502542d577ceac743ef152114190a896bc63784c4ae564133f50a3c9b24cd0",
+   "note": "\"ranging from 19.8 […]\" matches the span given as the weight.",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Haemorhous purpureus",
+   "fact": "w-mean",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Mean weight: 23.3 g",
+   "key_sha256": "8310c5ceafb434d360ccf5ac2544ad9381c8a4224929131e00e4c15401906f9a",
+   "note": "\"weighs a mean […]\" matches the figure and its name.",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Haemorhous purpureus",
+   "fact": "look-f",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The grown female is light brown above and white below, with dark brown streaks all over. A white line runs across her face, above the eye.",
+   "key_sha256": "e8a73bd31d7cd94afdb2bfd93470b13b4401b9b4979a5a30b74b9282559db40c",
+   "note": "Grounds: \"light brown upperparts […].\"",
+   "rests_on": [
+    "wp:Description/p1/s4"
+   ]
+  },
+  {
+   "bird": "Haemorhous purpureus",
+   "fact": "look-tail",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The tail is short, forked and brown, and the wings are brown too.",
+   "key_sha256": "45dc400920d08a74c087895854669b74d436b8c367159b5b714c9900502f910f",
+   "note": "Grounds: \"It has a […].\"",
+   "rests_on": [
+    "wp:Description/p1/s2"
+   ]
+  },
+  {
+   "bird": "Haemorhous purpureus",
+   "fact": "look-book",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A 1903 book has the grown male rose-red: paler below, crimson on the crown, and darker and more brownish-red on the back, with dark brown streaks there.",
+   "key_sha256": "d473699a3e188ad1979eaca97cb0833d192db6bd2a5eb57015ff31ce8692c991",
+   "note": "Coues 1903: \"Rose-red, paler below, ... intensified to crimson on crown, darker and more brownish-red on back, where also streaked with dark brown.\"",
+   "rests_on": [
+    "plumage1"
+   ]
+  },
+  {
+   "bird": "Haemorhous purpureus",
+   "fact": "sub1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Two subspecies are told apart. One, californicus, has a longer tail, shorter wings and a longer bill than the other; its males and females are darker, and its females more greenish.",
+   "key_sha256": "7aa4a8118e6ed1d32886e9191a3252e41ac7b40ee3b9d9a0e9b027f76f23b366",
+   "note": "The grounds say californicus has a 'longer tail […]', both sexes are 'darker' and the females 'more greenish'. 'Two subspecies are recognised' carries 'two are told apart'.",
+   "rests_on": [
+    "wp:Taxonomy/p2/s1",
+    "wp:Description/p2/s1",
+    "wp:Description/p2/s2",
+    "wp:Description/p2/s3"
+   ]
+  },
+  {
+   "bird": "Haemorhous purpureus",
+   "fact": "hab1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "For nesting it likes lowland forest best, of conifers or of mixed trees. It keeps away from the more crowded towns, but is sometimes found in the countryside.",
+   "key_sha256": "5250402f205e25a5b0cd516e3adb55e4dbcecf0f12565feb09746d61f77b65dc",
+   "note": "'prefers nesting in […]' is rendered faithfully, with 'more' and 'sometimes' kept.",
+   "rests_on": [
+    "wp:Breeding/p1/s1"
+   ]
+  },
+  {
+   "bird": "Haemorhous purpureus",
+   "fact": "hab2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A 1903 book tells of its “fondness for the society of man”: it “comes fearlessly about our houses to build its own”.",
+   "key_sha256": "c0582786c637f028aa39a09489267e2930d610641bfbf47fc95e97abcdf2668e",
+   "note": "Both quotations stand word for word in Coues, Key to North American Birds, 1903, p. 382, so '1903 book' is right.",
+   "rests_on": [
+    "nest2"
+   ]
+  },
+  {
+   "bird": "Haemorhous purpureus",
+   "fact": "food1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its main foods are insects, berries and seeds. It also eats beetles, caterpillars and the buds of trees.",
+   "key_sha256": "649273ed341242afae344e9a370c031d1f369b6b5baeea3070a867229dc85bef",
+   "note": "'They mainly eat […].' Only the order of the list is changed.",
+   "rests_on": [
+    "wp:Food_and_feeding/p1/s2",
+    "wp:Food_and_feeding/p1/s3"
+   ]
+  },
+  {
+   "bird": "Haemorhous purpureus",
+   "fact": "food2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It looks for food in bushes and trees, and sometimes among plants on the ground.",
+   "key_sha256": "23e995495618d38296fc11b1c3f2f71862e7111daf68f479a683412aec0e2d37",
+   "note": "'forage in trees […]' is kept, hedge included.",
+   "rests_on": [
+    "wp:Food_and_feeding/p1/s1"
+   ]
+  },
+  {
+   "bird": "Haemorhous purpureus",
+   "fact": "food3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A 1903 book feared that in spring the birds harm the blossoms of fruit trees.",
+   "key_sha256": "11f3cb4f45fea2ef17f871d75cb32b5ee7c1a4a1d01d6beb832f601f879b5a80",
+   "note": "'it is to be feared they damage in spring the blossoms of fruit-trees' (Coues, 1903) carries 'feared that in spring the birds harm the blossoms'.",
+   "rests_on": [
+    "food1"
+   ]
+  },
+  {
+   "bird": "Haemorhous purpureus",
+   "fact": "clutch",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "Eggs in a clutch: 3–6 eggs",
+   "key_sha256": "1469b26545cbc692bff9323124f9424d74dbadd734500ea08e8e63ccac5a7544",
+   "note": "The ground says only 'Three to six […].' The figure '3–6 eggs' drops 'common' and can be read as the full span of a clutch.",
+   "rests_on": [
+    "wp:Breeding/p1/s4"
+   ]
+  },
+  {
+   "bird": "Haemorhous purpureus",
+   "fact": "fledge",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Weeks in the nest after hatching: 2–3 weeks",
+   "key_sha256": "43ff8cfda3164e0bb10782418b2e6d710f5fcf7600fc8f538e74ca24ed63ef87",
+   "note": "'leave the nest […]' gives 2–3 weeks in the nest after hatching.",
+   "rests_on": [
+    "wp:Breeding/p1/s5"
+   ]
+  },
+  {
+   "bird": "Haemorhous purpureus",
+   "fact": "nest1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "It is usually the female that builds the nest: on a level branch of a conifer, out from the trunk, or occasionally in the fork of a tree.",
+   "key_sha256": "e24ecec240c30043156477b6dc5637639815ea66b0605a290bbed31402079098",
+   "note": "In 'The female usually […]', 'usually' can qualify where the nest is built, not who builds it. The line moves the hedge to the builder and states the branch site without one.",
+   "rests_on": [
+    "wp:Breeding/p1/s2"
+   ]
+  },
+  {
+   "bird": "Haemorhous purpureus",
+   "fact": "nest1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A 1903 book has it “generally situated on a horizontal bough or fork”.",
+   "key_sha256": "d60c773562d8591aa68b801ebc9d6632f5ee8cb9779f6c9f8c9f3a7993a35683",
+   "note": "The quotation 'generally situated on a horizontal bough or fork' is exact, from Coues, 1903.",
+   "rests_on": [
+    "nest2"
+   ]
+  },
+  {
+   "bird": "Haemorhous purpureus",
+   "fact": "nest2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It is an open cup made of twigs, weeds and rootlets, with a lining of moss, grass and hair.",
+   "key_sha256": "e2863af93b701f435ae559f1107d7e6821f2843b14402c5ef967d472361ba45d",
+   "note": "The line matches \"open cup, made […]\"; only the order of the words differs.",
+   "rests_on": [
+    "wp:Breeding/p1/s3"
+   ]
+  },
+  {
+   "bird": "Haemorhous purpureus",
+   "fact": "eggs1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A 1903 book describes the eggs as pale dull greenish or almost whitish, thinly sprinkled and scratched with blackish marks and lilac spots.",
+   "key_sha256": "922b1844f3e8743112c6f516ae4567bf94886c958717d73e8e60a719fbbdb6b4",
+   "note": "The grounds say \"pale dull greenish, or almost whitish, sparsely sprinkled and scratched with blackish surface-markings and lilac shell-spots\" (Coues, Key to North American Birds, 1903). \"Thinly\" is a plain word for \"sparsely\", and the kind of source and the year are right.",
+   "rests_on": [
+    "nest3"
+   ]
+  },
+  {
+   "bird": "Haemorhous purpureus",
+   "fact": "eggs1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The same book says that two broods are often reared.",
+   "key_sha256": "007f3c3ed65ed8ecd2180b04a1061921a897d917d6c8e69b6748ba9704708e35",
+   "note": "The same 1903 Coues passage says \"two broods are often reared\", and the line keeps the hedge \"often\".",
+   "rests_on": [
+    "nest3"
+   ]
+  },
+  {
+   "bird": "Haemorhous purpureus",
+   "fact": "beh1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Males sing several kinds of musical song. One is a dense warble that goes on and on, as many kinds of finch have; another is a quick string of musical notes, low and high.",
+   "key_sha256": "2619cb9525277007f81bcd3c76926b5b0384eb32c2d92cb1fcb44cd9bc04ac13",
+   "note": "The grounds say \"several types of […]\". The line's \"goes on and on\" is a plain word for \"continuous\".",
+   "rests_on": [
+    "wp:Song/p1/s1"
+   ]
+  },
+  {
+   "bird": "Haemorhous purpureus",
+   "fact": "beh1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The quick one is used in a flock, to announce a territory or to draw a mate.",
+   "key_sha256": "c86663f7b0fae74ba155466cb222a55614a45e0d4838c3924b8c488c000183fb",
+   "note": "The grounds say the rapid string is \"used when flocking […]\".",
+   "rests_on": [
+    "wp:Song/p1/s1"
+   ]
+  },
+  {
+   "bird": "Haemorhous purpureus",
+   "fact": "beh2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The long warble rises and falls, on notes of several kinds. Females that are nesting have songs of their own.",
+   "key_sha256": "ad2dbe0522e6d6d4310f23f01acc62d5b785b919d51cb801d1bb2358e41a3b11",
+   "note": "The grounds say \"The continuous song […]\" and \"Nesting females have […].\"",
+   "rests_on": [
+    "wp:Song/p1/s2",
+    "wp:Song/p1/s3"
+   ]
+  },
+  {
+   "bird": "Haemorhous purpureus",
+   "fact": "beh3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A 1903 book: when not breeding, the birds “are generally found in flocks”.",
+   "key_sha256": "c8be9890332ba4aec5e7cdb991cd6cc3e9f8ca4bff725252b7a414c23308b153",
+   "note": "The 1903 Coues book says \"When not breeding the birds are generally found in flocks\"; the quote is exact and keeps \"generally\".",
+   "rests_on": [
+    "food1"
+   ]
+  },
+  {
+   "bird": "Haemorhous purpureus",
+   "fact": "which",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "For the book’s “U. S.” the United States is filled whole, without Alaska and Hawaii, though the book has the bird only from the Atlantic to the Great Plains. The land is filled once, as “Lives”: the book’s words on where it breeds and where it winters there are not drawn, and neither are its northern limits, Labrador, Hudson’s Bay and the Saskatchewan.",
+   "key_sha256": "8a9201db1fa762c31f021868d20d1d0e1b0b2a1d1fdefde3189a1449cdeb7a03",
+   "note": "The legend shows Lives: \"U. S.\" filled as \"United States (main part)\", and the book's words \"from Atlantic to the Great Plains\" are listed as named but not drawn. The breeding and wintering words and the limits \"N. to Labrador, Hudson's Bay, and the Saskatchewan\" are also listed as not drawn, so the line describes the map correctly.",
+   "rests_on": [
+    "habitat2",
+    "range1"
+   ]
+  },
+  {
+   "bird": "Haemorhous purpureus",
+   "fact": "rng1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It breeds in the south of Canada, in the north of the United States and along North America’s west coast.",
+   "key_sha256": "361969924c86f0401b7f70fbed365f76b389818225e24bec23f4ffd505189eaa",
+   "note": "The grounds say \"It breeds in […].\"",
+   "rests_on": [
+    "wp:lead/p1/s2"
+   ]
+  },
+  {
+   "bird": "Haemorhous purpureus",
+   "fact": "rng2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Birds from Canada’s north fly to the south and the Midwest of the United States. Others stay in one place all year.",
+   "key_sha256": "f69f1e60e180ee3838eb74722ffeb06a5899c6e96f0f89c6d50d2bd934c817f8",
+   "note": "The grounds say \"Birds from northern […].\" \"Stay in one place all year\" is a plain rendering of \"permanent residents\".",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p2/s1"
+   ]
+  },
+  {
+   "bird": "Haemorhous purpureus",
+   "fact": "rng3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A 1903 book runs its range north to Labrador, Hudson’s Bay and the Saskatchewan. It has the bird breed from the Middle States, Minnesota and North Dakota northward, and winter in most of the United States.",
+   "key_sha256": "962b52fd9f1455a664a869518f231df11d35dca21ad58ab0b208da5bd48d2dbc",
+   "note": "Coues 1903: \"N. to Labrador, Hudson’s Bay, and the Saskatchewan\" and \"Breeds from the Middle States, Minnesota and N. Dakota northward; winters in most of the U. S.\" The line leaves out \"particularly the Middle and S. States\", which is allowed.",
+   "rests_on": [
+    "habitat2",
+    "range1"
+   ]
+  },
+  {
+   "bird": "Haemorhous purpureus",
+   "fact": "con1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In the east of the United States it has been pushed out of some places where it lived in the breeding season, after the house finch was introduced.",
+   "key_sha256": "01f884e117d51d3f2ac1ff7d58e62e3d70d0496599b8e048b25e6d15e6db4ae2",
+   "note": "\"displaced from some […]\". The line keeps \"some\" and adds nothing.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p3/s1"
+   ]
+  },
+  {
+   "bird": "Haemorhous purpureus",
+   "fact": "con1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The two species fill a similar place in nature, and in summer the house finch often gets the better of it.",
+   "key_sha256": "8e3ca8d6ae25ef2259f537c81bcb9e02dfae46937d14a892551d49290b1f38c9",
+   "note": "\"share a similar […]\". The hedge \"often\" and the time \"summer\" are kept.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p3/s2"
+   ]
+  },
+  {
+   "bird": "Haemorhous purpureus",
+   "fact": "ff1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In 1957 New Hampshire chose it as state bird. A breed of chicken named New Hampshire red hen was proposed as well, and not chosen.",
+   "key_sha256": "6a6a199435aa264cd453fd57043c38f51e391423e91d30f61707e23b9fa8a744",
+   "note": "\"In 1957 ... designated as the […]\" and \"The New Hampshire […]\".",
+   "rests_on": [
+    "wp:Cultural_depictions/p1/s1",
+    "wp:Cultural_depictions/p1/s2"
+   ]
+  },
+  {
+   "bird": "Haemorhous purpureus",
+   "fact": "ff2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "“Chiantototl”, the chia seed bird: under that name Richard Brookes described the female in 1763.",
+   "key_sha256": "11e56c3d83b3b39b40ef50da424ebf66ec7461d3f5b4e245c47f3e1f31259fca",
+   "note": "\"In 1763, Richard […])\". The line leaves out \"in Mexico\", which is allowed.",
+   "rests_on": [
+    "wp:Cultural_depictions/p1/s3"
+   ]
+  },
+  {
+   "bird": "Haemorhous purpureus",
+   "fact": "nam1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Johann Friedrich Gmelin, a German naturalist, formally described it in 1789 and named it Fringilla purpurea. He gave Carolina as its locality.",
+   "key_sha256": "43a7cde1baa3bf435f227eb3bb97e4adccb6265a90c69314b2c47a69a554b446",
+   "note": "\"formally described in […]\" and \"specified the locality […]\".",
+   "rests_on": [
+    "wp:Taxonomy/p1/s1",
+    "wp:Taxonomy/p1/s2",
+    "wp:Taxonomy/p1/s3"
+   ]
+  },
+  {
+   "bird": "Haemorhous purpureus",
+   "fact": "nam1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "He worked from the “purple finch” that Mark Catesby, an English naturalist, had described and pictured in a book.",
+   "key_sha256": "6b18d286059acb8a465cec45d1b7dabfa31ac4d1b51afa3ed3339ceee8b71f9a",
+   "note": "\"based his account […]\".",
+   "rests_on": [
+    "wp:Taxonomy/p1/s4"
+   ]
+  },
+  {
+   "bird": "Haemorhous purpureus",
+   "fact": "nam2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Today it is one of three finches in the genus Haemorhous, which William Swainson, an English naturalist, set up in 1837.",
+   "key_sha256": "fa36bf79fbce9a8f62fb20d495e5e0c63cffc657f99ff7e0e70a19abab205a24",
+   "note": "\"now one of […]\".",
+   "rests_on": [
+    "wp:Taxonomy/p1/s5"
+   ]
+  },
+  {
+   "bird": "Haemorhous purpureus",
+   "fact": "nam2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It and the other two once stood in the genus Carpodacus, alongside Eurasia’s rosefinches. The three are not close relatives of those Old World birds, and so were moved.",
+   "key_sha256": "ce692a50dd492616e70e5fa5c811244604a2d9c688a4d73e2d78616bf8367dc7",
+   "note": "\"formerly included with […]\".",
+   "rests_on": [
+    "wp:Taxonomy/p3/s1"
+   ]
+  },
+  {
+   "bird": "Haemorhous purpureus",
+   "fact": "nam3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A 1903 book writes it C. purpureus, explains purpureus as Latin for purple, and adds the names Purple Linnet and Red Linnet.",
+   "key_sha256": "e7e2556052ee8a3a64fbe88fda3366810015a4639699d20ce48c9e67f15aadb1",
+   "note": "Coues 1903: \"C. purpu'reus. (Lat. purpureus, purple ...) ... Purple Linnet. Red Linnet.\"",
+   "rests_on": [
+    "H:s"
+   ]
+  },
+  {
+   "bird": "Haemorhous purpureus",
+   "fact": "nf-span",
+   "kind": "none",
+   "round": "601",
+   "verdict": "true",
+   "line": "Looked for, and not found: a wingspan with its unit. Read for it: Wikipedia, “Purple finch”, the revision of 17 October 2026: no sentence, list, table or caption gives one. Wikidata, item Q27075782, as it stood on 31 October 2026: no wingspan. Coues, 1903, vol. 1, p. 381: “extent 10.00–10.60”, in a row of measures that names no unit, so this page does not show it.",
+   "key_sha256": "8ef6a55b2812cad1193809f24dc56bdef0c5f5aaaa71420f41f54a5617ea8fd1",
+   "note": "The article has no wingspan in any sentence, list, table, caption or box, and Wikidata lists only a mass and a litter size. Coues p. 381 gives “extent 10.00–10.60” in a row with no unit, as the line says."
+  },
+  {
+   "bird": "Haemorhous purpureus",
+   "fact": "note-1",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The words under the pictures are Wikipedia’s. A beetle stands for “insects”.",
+   "key_sha256": "5dc90e6cf51202c266f25c83e81979e42c36561d9cdd51c1c49ad04b6c021c60",
+   "note": "The words under the pictures (seeds, berries, insects, caterpillars) are Wikipedia’s. The picture under “insects” is a scarab beetle, judged a stand-in, so “a beetle stands for insects” is right.",
+   "rests_on": [
+    "wp:Food_and_feeding/p1/s2",
+    "wp:Food_and_feeding/p1/s2",
+    "wp:Food_and_feeding/p1/s2",
+    "wp:Food_and_feeding/p1/s3"
+   ]
+  },
+  {
+   "bird": "Haemorhous purpureus",
+   "fact": "note-2",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “from Atlantic to the Great Plains”, and the map does not draw it: the two ends of a stretch (“from … to …”), an ocean and plains: limits, and no area of the map’s set has either name.",
+   "key_sha256": "14aa47e2b86ba601638f6acfd543c97d7b2b959a9adde342094cdb12a54b1786",
+   "note": "“from Atlantic to the Great Plains” gives the two ends of a stretch, an ocean and plains. These are limits, not areas of the map’s set.",
+   "rests_on": [
+    "habitat2"
+   ]
+  },
+  {
+   "bird": "Haemorhous purpureus",
+   "fact": "note-3",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “N. to Labrador, Hudson’s Bay, and the Saskatchewan”, and the map does not draw it: a limit (“N. to”): the three names say how far north the range reaches; they are ends of the range, not places of their own.",
+   "key_sha256": "1036af7b1a8e17ad0094e98f70da4945f10a5c52f977acd3a78eff93d5cc670f",
+   "note": "“N. to Labrador, Hudson’s Bay, and the Saskatchewan” is a northward limit of the range, not a statement that the bird is found in those places.",
+   "rests_on": [
+    "habitat2"
+   ]
+  },
+  {
+   "bird": "Haemorhous purpureus",
+   "fact": "note-4",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “Breeds from the Middle States, Minnesota and N. Dakota northward”, and the map does not draw it: a limit and a direction (“from … northward”): the book says from where northward it breeds, not that it breeds all through those states; and no area of the map’s set is named the Middle States.",
+   "key_sha256": "49fe2141483f63e9f54845e25cbf9b065e3cbbdfaf61ddb7dfdc46bf63ed66c7",
+   "note": "“Breeds from the Middle States, Minnesota and N. Dakota northward” is a starting line and a direction, not breeding throughout those states. The “Middle States” is not an area name of the map’s set.",
+   "rests_on": [
+    "range1"
+   ]
+  },
+  {
+   "bird": "Haemorhous purpureus",
+   "fact": "note-5",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “winters in most of the U. S., particularly the Middle and S. States”, and the map does not draw it: the United States is already filled, as “Lives”, for the book’s words on the whole range; “the Middle and S. States” are groups of states that the map’s set does not have under those names.",
+   "key_sha256": "8a486e41dda994b40e26f66977852408aa9f98585684264a7cb297bd56d8b349",
+   "note": "The map lists “Lives: United States (main part)” from the book’s range words. “the Middle and S. States” are groups of states, not areas of the set.",
+   "rests_on": [
+    "range1"
+   ]
+  },
+  {
+   "bird": "Haemorhous purpureus",
+   "fact": "note-6",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The United States (without Alaska and Hawaii) is filled from a 1903 book, whole, though the book ends the range at the Great Plains. Canada is filled whole, as “Breeds”, for a sentence of Wikipedia’s. That is more land than the first line below gives the bird: it names only the south of Canada, the north of the United States and the west coast.",
+   "key_sha256": "791278989012f3349d33cac20451e20c6131385c270da6e31502b1b1136d2879",
+   "note": "The map fills United States (main part) as Lives from “U. S.”, though the book bounds it at the Great Plains. It fills Canada whole as Breeds from the habitat sentence. The lead line names only “northern United States […]”, so the map gives more land.",
+   "rests_on": [
+    "habitat2",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:lead/p1/s2"
+   ]
+  },
+  {
+   "bird": "Haemorhous purpureus",
+   "fact": "map-1",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “United States (main part)” (a subunit of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “U. S.”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "a50c00356a3218422cfa7c5905ac54ee280d79bb0e3354b5eddebac2d9ee2df0",
+   "note": "“U. S. from Atlantic to the Great Plains” says the bird is found in the U.S., which fits “Lives”. The book means only the part east of the Great Plains, which the rule allows.",
+   "rests_on": [
+    "habitat2"
+   ]
+  },
+  {
+   "bird": "Haemorhous purpureus",
+   "fact": "map-2",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Canada” is filled and listed under “Breeds”, for these words of Wikipedia’s: “Canada”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "1753a3552fd355f1f328febf387aaa3ac3af982dc3d7564537468024a1aacefe",
+   "note": "“Their breeding habitat […]” names Canada as a breeding place with no hedge, so “Breeds” fits.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s1"
+   ]
+  },
+  {
+   "bird": "Haemorhous purpureus",
+   "fact": "label-1",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "The male’s raspberry red",
+   "key_sha256": "5c2b49a6bc75a0376f3bb1428981bbca85198bd64177df46ea51494e3efb5838",
+   "note": "“Adult males are […]” carries the title. The other lines under it, on the variable shade and the name “Crimson Finch”, do not go against it.",
+   "rests_on": [
+    "wp:Description/p1/s3",
+    "plumage2",
+    "H:s",
+    "nest2",
+    "cap242"
+   ]
+  },
+  {
+   "bird": "Haemorhous purpureus",
+   "fact": "label-2",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Size and look",
+   "key_sha256": "3a5f0c696552ddb4c6f045ea580f6d14174f9e7cb99f8315f465bf5defa7e9db",
+   "note": "The title stands over length (12–16 cm), weight (mean 23.3 g, 19.8 to 28.4 g), plumage of the female, tail and wings, the 1903 description of the male, and how californicus differs. All of these are size and look.",
+   "rests_on": [
+    "wp:Description/p1/s1",
+    "wp:Description/p1/s1",
+    "wp:Description/p1/s1",
+    "wp:Description/p1/s4",
+    "wp:Description/p1/s2",
+    "plumage1",
+    "wp:Taxonomy/p2/s1",
+    "wp:Description/p2/s1",
+    "wp:Description/p2/s2",
+    "wp:Description/p2/s3"
+   ]
+  },
+  {
+   "bird": "Haemorhous purpureus",
+   "fact": "label-3",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "The article calls these numbers common.",
+   "key_sha256": "8a5c68a27f96e76c0e1c681a49bef2f14917ffad9b9047b907733522af980ed7",
+   "note": "The article says \"Three to six […].\" The line keeps that word \"common\".",
+   "rests_on": [
+    "wp:Breeding/p1/s4"
+   ]
+  },
+  {
+   "bird": "Haemorhous purpureus",
+   "fact": "label-4",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "A 1903 book says:",
+   "key_sha256": "92d645454cb77f1e243778e44dc727a4ab7d1208107085ce4e7a2f36abd9e630",
+   "note": "The ground is Elliott Coues, Key to North American Birds, vol. 1, 1903, which is a book of 1903 and says \"to the number of 4 or 5\".",
+   "rests_on": [
+    "nest3"
+   ]
+  },
+  {
+   "bird": "Haemorhous purpureus",
+   "fact": "label-5",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Mother and father both feed the nestlings.",
+   "key_sha256": "b90e84531755b162821755f9ac3d43eaa15ba307b20af6ac1aa4746f07ec14f6",
+   "note": "The article says \"Both females and […]\", so mother and father both feed them.",
+   "rests_on": [
+    "wp:Breeding/p1/s5"
+   ]
+  },
+  {
+   "bird": "Haemorhous purpureus",
+   "fact": "label-6",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the game card, the nest is:",
+   "key_sha256": "8014e804355ab4ce8bb53d256a0ee133fa4ed4fafc17e5fcff0ecdfb0d6853fc",
+   "note": "The game card prints \"nest: bowl\", and the label only says that what follows is the card's nest.",
+   "rests_on": [
+    "card:nest"
+   ]
+  },
+  {
+   "bird": "Haemorhous purpureus",
+   "fact": "nest1",
+   "kind": "say",
+   "round": "602",
+   "verdict": "true",
+   "line": "The female usually builds the nest on a level branch of a conifer, out from the trunk. Occasionally it is in a fork of a tree.",
+   "key_sha256": "6087dacab75704ba2c6e6d021e110aa526b09237e1b2a41bbed55b02ca75f5b2",
+   "note": "The grounds say \"usually builds a […].\" The line keeps both hedges, and \"level\" and \"out from the trunk\" are plainer words for the same things.",
+   "rests_on": [
+    "wp:Breeding/p1/s2"
+   ]
+  },
+  {
+   "bird": "Haemorhous purpureus",
+   "fact": "eggs0",
+   "kind": "say",
+   "round": "602",
+   "verdict": "true",
+   "line": "Commonly there are three to six eggs.",
+   "key_sha256": "553452855ce48ba4857e027e191c6969c3498c296ead3ff29e3e9f7ce55226c2",
+   "note": "\"Three to six […]\" is given faithfully as \"Commonly there are three to six eggs\", with the hedge kept.",
+   "rests_on": [
+    "wp:Breeding/p1/s4"
+   ]
+  },
+  {
+   "bird": "Haemorhous purpureus",
+   "fact": "label-3",
+   "kind": "label",
+   "round": "602",
+   "verdict": "true",
+   "line": "Eggs in a clutch",
+   "key_sha256": "a996f6985345e580456b9a9fe0579a3480fa8c67304c15d53e8f972821359891",
+   "note": "The book says \"the eggs, to the number of 4 or 5\", which is the number of eggs laid in the nest, so the title \"Eggs in a clutch\" claims nothing more.",
+   "rests_on": [
+    "nest3"
+   ]
+  },
+  {
+   "bird": "Haemorhous purpureus",
+   "fact": "label-4",
+   "kind": "label",
+   "round": "602",
+   "verdict": "true",
+   "line": "A 1903 book’s words. It adds that two broods are often reared.",
+   "key_sha256": "d94b4c9aca3c4ab7340d006aa3034597c806c9fe3fc9e30355a052af026316f4",
+   "note": "The grounds cite \"Elliott Coues, Key to North American Birds, vol. 1, 1903\", which is a 1903 book. Its words \"two broods are often reared\" are kept with the hedge \"often\".",
+   "rests_on": [
+    "nest3"
+   ]
+  },
+  {
+   "bird": "Haemorhous purpureus",
+   "fact": "note-6",
+   "kind": "note",
+   "round": "603",
+   "verdict": "true",
+   "line": "The United States (without Alaska and Hawaii) is filled from a 1903 book, whole, though the book ends the range at the Great Plains. Canada is filled whole, as “Breeds”, for a sentence of Wikipedia’s. That is more land than the first line below gives the bird: it names only the south of Canada, the north of the United States and the west coast. Where the bird winters, which the second and third lines tell, is not marked on the map.",
+   "key_sha256": "ae1aeaca9bea8bd501a2e6358c2c959aae61e53f45428a8741eea218750f48ae",
+   "note": "The map reads 'Lives: United States (main part). Breeds: Canada' and has no winter fill, matching Coues 1903 'U. S. from Atlantic to the Great Plains' and the Wikipedia sentence 'breeding habitat is ... in Canada'. The first line names only 'the south of Canada, the north of the United States and ... the west coast', and the wintering words ('migrate to the […]'; 'winters in most of the U. S.') stand in the second and third lines.",
+   "rests_on": [
+    "habitat2",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:lead/p1/s2",
+    "wp:Distribution_and_habitat/p2/s1",
+    "habitat2",
+    "range1"
+   ]
+  },
+  {
+   "bird": "Haemorhous purpureus",
+   "fact": "label-2",
+   "kind": "label",
+   "round": "623",
+   "verdict": "true",
+   "line": "Size and look",
+   "key_sha256": "d0cf058ef37abb6956bdc5a89c48722d091e7a2f20ca4dd99f28cfcc47357b85",
+   "note": "The title 'Size and look' stands over the length 12–16 cm, the weights 19.8–28.4 g and mean 23.3 g, and the lines on the female's plumage, the tail, the wings and the male's colour, all from the given sentences and the 1903 Coues text. It claims nothing beyond size and appearance.",
+   "rests_on": [
+    "wp:Description/p1/s1",
+    "wp:Description/p1/s1",
+    "wp:Description/p1/s1",
+    "wp:Description/p1/s4",
+    "wp:Description/p1/s2",
+    "plumage1"
+   ]
+  }
+ ]
+}

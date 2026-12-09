@@ -1,0 +1,26 @@
+{
+ "bird": "Megascops asio",
+ "files": {
+  "sections/wikipedia/Eastern_screech_owl.html": {
+   "url": "https://en.wikipedia.org/wiki/Eastern_screech_owl",
+   "fetched": "2026-12-07T12:34:16Z",
+   "bytes": 353254,
+   "sha256": "9a5232b63ab00c38f6445b6d3dd0c68bbad45ec195d16aa035691b1a32172c24",
+   "licence": "CC BY-SA 4.0"
+  },
+  "sections/wikidata/Q251939.json": {
+   "url": "https://www.wikidata.org/wiki/Special:EntityData/Q251939.json",
+   "fetched": "2026-12-05T02:41:18Z",
+   "bytes": 132046,
+   "sha256": "f003db857855d762b861784bbaf1116d55508b93a80e75ef15469fb138f5a474",
+   "licence": "CC0 1.0"
+  },
+  "sections/wikidata/Q251939.html": {
+   "url": "https://www.wikidata.org/wiki/Q251939",
+   "fetched": "2026-12-07T12:34:32Z",
+   "bytes": 482685,
+   "sha256": "460390e4adf1de26d27f3562ddbe287f50bdb9fcef982cfe2cc1e9faec183872",
+   "licence": "CC0 1.0"
+  }
+ }
+}

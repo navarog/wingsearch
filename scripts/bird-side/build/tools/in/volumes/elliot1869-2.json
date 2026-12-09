@@ -1,0 +1,38 @@
+{
+ "book": {
+  "item": "newheretoforeun2elli",
+  "server": "ia600403.us.archive.org",
+  "dir": "/15/items/newheretoforeun2elli",
+  "work": "elliot1869",
+  "volume": "vol. 2",
+  "text_file": "newheretoforeun2elli/newheretoforeun2elli_djvu.xml",
+  "scandata_file": "newheretoforeun2elli/newheretoforeun2elli_scandata.xml",
+  "record_file": "newheretoforeun2elli/record.json"
+ },
+ "files": {
+  "newheretoforeun2elli/newheretoforeun2elli_djvu.xml": {
+   "url": "https://ia600403.us.archive.org/15/items/newheretoforeun2elli/newheretoforeun2elli_djvu.xml",
+   "sha256": "b7e36c35e551cbe2ace90113544cf2d5a77ce693224c00b4d2a00fd4be5495b3",
+   "bytes": 1596524,
+   "fetched": "2026-12-04T17:43:14Z",
+   "kind": "text layer",
+   "log": "fetch-log line 3881 of an earlier log; taken from the fetch tool’s cache"
+  },
+  "newheretoforeun2elli/newheretoforeun2elli_scandata.xml": {
+   "url": "https://ia600403.us.archive.org/15/items/newheretoforeun2elli/newheretoforeun2elli_scandata.xml",
+   "sha256": "d25eddeb7dea0d81bfb27ff3f3c59fda8cf75fc897cead51c743444a9b5f0794",
+   "bytes": 92361,
+   "fetched": "2026-12-04T17:43:18Z",
+   "kind": "scan data",
+   "log": "fetch-log line 3883 of an earlier log; taken from the fetch tool’s cache"
+  },
+  "newheretoforeun2elli/record.json": {
+   "url": "https://archive.org/metadata/newheretoforeun2elli",
+   "sha256": "efb775f048835350257b9e68edc7ee6cfba86c336057bf7773fe18857622465d",
+   "bytes": 6908,
+   "fetched": "2026-12-04T17:43:07Z",
+   "kind": "record",
+   "log": "fetch-log line 3878 of an earlier log; taken from the fetch tool’s cache"
+  }
+ }
+}

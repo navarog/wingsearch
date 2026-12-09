@@ -1,0 +1,1094 @@
+{
+ "about": "A second reader’s verdict on every line, note, title and name of a page in sections. Each reading is held to the very words read: “key_sha256” is the SHA-256 of the line, then “ ⟵ ”, then the words it rests on joined by “ ¦ ” (sections.reading_key); the generator makes those words anew from the pinned sources and looks the hash up. “rests_on” names where those words stand. The grounds themselves are not kept (they may be sentences of Wikipedia’s); a reader’s note is kept with any row of five words or more of such a sentence cut short. Written by tools/sections_readings.py.",
+ "readings": [
+  {
+   "bird": "Pandion haliaetus",
+   "fact": "fish1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The Osprey is a bird of prey, active by day, that lives on fish and on almost nothing else.",
+   "key_sha256": "3ebc8bd5e8db1570796358baffc8c64e09168dfd2792daf18f0b5b07b25fd977",
+   "note": "The grounds say \"a diurnal, fish […]\" whose prey \"consists almost exclusively […]\"; the line keeps the hedge \"almost\".",
+   "rests_on": [
+    "wp:lead/p1/s1",
+    "wp:lead/p2/s3"
+   ]
+  },
+  {
+   "bird": "Pandion haliaetus",
+   "fact": "fish1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A 1903 book on North American birds calls the bird there an “industrious fisherman”, and says few birds are better known.",
+   "key_sha256": "cf4dec05001a99d65abce643b4a94975c7a5759f8448917e82382b022898d245",
+   "note": "The grounds give Coues, Key to North American Birds, 1903: \"Few birds are better known than this industrious fisherman\". The source kind and year match.",
+   "rests_on": [
+    "food1"
+   ]
+  },
+  {
+   "bird": "Pandion haliaetus",
+   "fact": "fishshare",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Fish, of all it eats: 99%",
+   "key_sha256": "47bb19f4894f57b6a93365ad1899aca767db66849f3e2860875c9ced09a8ce1c",
+   "note": "The grounds say \"fish making up […]\", which is the same figure for the same thing.",
+   "rests_on": [
+    "wp:Diet/p1/s1"
+   ]
+  },
+  {
+   "bird": "Pandion haliaetus",
+   "fact": "sight",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "It first sights a fish from this high above the water: 10–40 m",
+   "key_sha256": "c3a5b25ce9c137b50462ad90850b7e6db20c2b76e2097863d4cfb815009ebc91",
+   "note": "The grounds say \"Prey is first […] ... above the water\", with the same number, unit and span.",
+   "rests_on": [
+    "wp:Diet/p2/s2"
+   ]
+  },
+  {
+   "bird": "Pandion haliaetus",
+   "fact": "dive1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It hovers for a moment, then plunges into the water feet first. Often its whole body goes under.",
+   "key_sha256": "cd07a2b305cf2eba39b4805e717d44750377666af074369bddafba368f0b16ce",
+   "note": "The grounds say it \"hovers momentarily […]\" and \"oftentimes completely submerging […]\"; the line keeps the hedge \"often\".",
+   "rests_on": [
+    "wp:Diet/p2/s2",
+    "wp:Diet/p2/s3"
+   ]
+  },
+  {
+   "bird": "Pandion haliaetus",
+   "fact": "dive1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "During the dive it corrects its flight angle for refraction, which distorts the image of the fish.",
+   "key_sha256": "ae54a974073bab786bc3deb6f7210952cdfa5bf7ed6f940a138e37d93987658e",
+   "note": "The grounds say \"adjusts the angle […]\".",
+   "rests_on": [
+    "wp:Diet/p2/s4"
+   ]
+  },
+  {
+   "bird": "Pandion haliaetus",
+   "fact": "toes1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its outer toes can be turned round: two toes then grip a slippery fish from the front, two from behind. Among raptors, only owls have such toes as well.",
+   "key_sha256": "5ce791ec9b02cf36dec12201128945131239b1b4ddd5a10abb7ed60617d12ad8",
+   "note": "The grounds say \"The osprey and […]\", and that this is \"particularly […]\".",
+   "rests_on": [
+    "wp:Description/p1/s3",
+    "wp:Description/p1/s4"
+   ]
+  },
+  {
+   "bird": "Pandion haliaetus",
+   "fact": "len",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "How long: 50–66 cm",
+   "key_sha256": "4c3e6e81018a28d25e68e53939ac6cc39e9b2ec2ae50e8621bd20b399403486e",
+   "note": "The grounds give \"50–66 cm […]\".",
+   "rests_on": [
+    "wp:Description/p1/s5"
+   ]
+  },
+  {
+   "bird": "Pandion haliaetus",
+   "fact": "span",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wings spread: 127–180 cm",
+   "key_sha256": "a67a2bfe70a12974eeae157c5d52f1ccc832e476797363a030804a441ab290d8",
+   "note": "The grounds give \"a 127–180 […]\", and the line's name \"Wings spread\" means the wingspan.",
+   "rests_on": [
+    "wp:Description/p1/s5"
+   ]
+  },
+  {
+   "bird": "Pandion haliaetus",
+   "fact": "weight",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "How heavy: 0.9–2.1 kg",
+   "key_sha256": "9b6998833159de4c80fba7bb5f8f89685d885cca6e9df2451099404adbaafb4d",
+   "note": "The grounds give \"0.9–2.1 kg […]\".",
+   "rests_on": [
+    "wp:Description/p1/s5"
+   ]
+  },
+  {
+   "bird": "Pandion haliaetus",
+   "fact": "look1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Above it is a deep, glossy brown. Its underparts are pure white, and its white head has a dark mask that crosses the eyes and reaches the neck’s sides.",
+   "key_sha256": "2104a21def0bd79a39b985f8d862f0ab1442b8c684f7bfef9dd0c9754dac999a",
+   "note": "The grounds say \"upperparts are a […]\", \"underparts are pure white\" and \"head is white […]\". Leaving out the streaked breast is no fault.",
+   "rests_on": [
+    "wp:Description/p2/s1",
+    "wp:Description/p2/s2"
+   ]
+  },
+  {
+   "bird": "Pandion haliaetus",
+   "fact": "hab1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It lives in many kinds of places, and nests near water that holds food enough: lakes and rivers of fresh water, and sometimes brackish water on the coast.",
+   "key_sha256": "a49f27532340258c1e06dbaf75822521b95be5722887a0b236b8e18f4372f458",
+   "note": "The grounds say \"wide variety of habitats\", \"near a body […]\" and \"freshwater lakes and […]\". The hedge \"sometimes\" is kept.",
+   "rests_on": [
+    "wp:lead/p2/s2",
+    "wp:Reproduction/p1/s1"
+   ]
+  },
+  {
+   "bird": "Pandion haliaetus",
+   "fact": "hab2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A 1903 book on North American birds has the bird there “over inland waters and especially along sea-coasts”.",
+   "key_sha256": "177792c6c6abf25a18760df0984232137542784c64d7d61574990657b64ef0e6",
+   "note": "Coues, Key to North American Birds, 1903: \"Entire temperate North America, over inland waters and especially along sea-coasts\". The quote, the kind of book and the year all match.",
+   "rests_on": [
+    "range1"
+   ]
+  },
+  {
+   "bird": "Pandion haliaetus",
+   "fact": "fishw",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "A typical catch weighs: 150–300 g",
+   "key_sha256": "b7fb58c2b9e8d9fe1ce890bd48273d29c8d888597a7350663b35d555a9c2877a",
+   "note": "The sentence says \"It typically takes […]\". The number, the unit and the 'typical' hedge are kept.",
+   "rests_on": [
+    "wp:Diet/p1/s2"
+   ]
+  },
+  {
+   "bird": "Pandion haliaetus",
+   "fact": "food1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Yet it can take fish of nearly any kind, as light as 50 g or as heavy as 2 kg.",
+   "key_sha256": "e4e6474f72d6c6f1425b7b0e2732ff9ea3472b282aff9680bf8e4e5a79177704",
+   "note": "The sentence says \"virtually any type […]\". \"Nearly any kind\" keeps the hedge, and the range is the same.",
+   "rests_on": [
+    "wp:Diet/p1/s2"
+   ]
+  },
+  {
+   "bird": "Pandion haliaetus",
+   "fact": "food2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Now and then it may also prey on other animals: rabbits, rodents, snakes, frogs, birds, even small alligators.",
+   "key_sha256": "850eb35ebf001dd2673ad9514aa94704a24a83f1eb14f9cdd53d03a778323f67",
+   "note": "The sentence says \"Occasionally, the osprey […], ... snakes, ... small alligators, frogs, birds\". The hedge is kept and every animal named is in the source's list.",
+   "rests_on": [
+    "wp:Diet/p3/s1"
+   ]
+  },
+  {
+   "bird": "Pandion haliaetus",
+   "fact": "clutch",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Eggs in a clutch: 2–4 eggs",
+   "key_sha256": "c7b6847ae553cd00b62d0b99125c73abc685b8fd333f33fbe39ac84b0cd371ef",
+   "note": "The sentence says \"The female lays […]\".",
+   "rests_on": [
+    "wp:Reproduction/p3/s5"
+   ]
+  },
+  {
+   "bird": "Pandion haliaetus",
+   "fact": "incub",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Days the eggs are sat on: about 35–43 days",
+   "key_sha256": "17fbb2de93f72ee1b0fd78fd19abc5ebd01b1b88a3b876bcc1f56e21462b130c",
+   "note": "The sentence says \"The eggs are […]\". The hedge \"about\" is kept.",
+   "rests_on": [
+    "wp:Reproduction/p3/s7"
+   ]
+  },
+  {
+   "bird": "Pandion haliaetus",
+   "fact": "nest1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "Sticks, seaweed, turf and driftwood are heaped up into a big nest. It may sit in the fork of a tree, on a rock, on an islet off the shore, on a utility pole or on a platform that people built.",
+   "key_sha256": "bd62b4910b30623e75f7d0956322fe1fbcb1fb4eb1bb70e209d11275b67648e5",
+   "note": "The source says \"a large heap […]\", which is an alternative list. The line's \"Sticks, seaweed, turf and driftwood are heaped up\" can be read to say every nest holds all four. The places named match the source.",
+   "rests_on": [
+    "wp:Reproduction/p1/s4"
+   ]
+  },
+  {
+   "bird": "Pandion haliaetus",
+   "fact": "nest1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A 1903 book on North American birds: the nest there is bulky and at last grows to an enormous size through yearly repairs and additions; it is usually in a tree or stout bush, sometimes on rocks or the ground.",
+   "key_sha256": "804c43c793f11b59fd2380802db53dd238462e56ec98cf01825bd77cf58065b0",
+   "note": "Coues 1903 says \"nest bulky, finally acquiring enormous dimensions by yearly repairs and additions, placed usually in a tree or stout bush, sometimes on rocks or the ground\". The line follows this faithfully and keeps the hedges.",
+   "rests_on": [
+    "nest1"
+   ]
+  },
+  {
+   "bird": "Pandion haliaetus",
+   "fact": "nestw",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "A large nest on a pole: as wide as […]",
+   "key_sha256": "dbb559cc0d85fd21084e2a1338d8442684beff7e3d430dfb3e80a06e1031de25",
+   "note": "\"As wide as […]\" is said of \"large nests on […]\"; the line keeps the figure, the unit and the \"as wide as\" wording.",
+   "rests_on": [
+    "wp:Reproduction/p1/s5"
+   ]
+  },
+  {
+   "bird": "Pandion haliaetus",
+   "fact": "nestkg",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "A large nest on a pole weighs: about 135 kg",
+   "key_sha256": "dbe10201371c25aa1ee546c0892c0bee91185aafd5bd3314cdd8ab7587ff8218",
+   "note": "\"weighing about 135 kg\" is said of large nests on […]; the line keeps the \"about\".",
+   "rests_on": [
+    "wp:Reproduction/p1/s5"
+   ]
+  },
+  {
+   "bird": "Pandion haliaetus",
+   "fact": "eggs1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Whitish eggs with bold reddish-brown blotches: each measures about 6.2 by 4.5 cm and weighs about 65 g.",
+   "key_sha256": "24d8db1b4141c4a00cccfa94a0dc7e471433d0974195386758113641319f5cba",
+   "note": "\"whitish with bold […]\" are all carried, hedges included.",
+   "rests_on": [
+    "wp:Reproduction/p3/s6"
+   ]
+  },
+  {
+   "bird": "Pandion haliaetus",
+   "fact": "pair1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A pair usually stays together for life.",
+   "key_sha256": "9103ee8a6bcc3c68bbea668bf8c4883c37eec7fe54d4e5d61fd1ce10f593b543",
+   "note": "\"Ospreys usually mate […]\"; the line keeps \"usually\".",
+   "rests_on": [
+    "wp:Reproduction/p3/s1"
+   ]
+  },
+  {
+   "bird": "Pandion haliaetus",
+   "fact": "mig-avg",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "A day’s flight on migration, on average: 260 […]",
+   "key_sha256": "6c008eb2a20a072aba3b23dc7be7e99b4f1d0709338b008126563906aab6510c",
+   "note": "\"cover on average […] ... per day\" matches the figure, the span and the \"on average\".",
+   "rests_on": [
+    "wp:Migration/p2/s4"
+   ]
+  },
+  {
+   "bird": "Pandion haliaetus",
+   "fact": "mig-max",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "The most in one day: 431 km",
+   "key_sha256": "76f012da2ec4c7b4e49b4a9300c4e6240d4f94f0da48acfd2db59f7afdca0352",
+   "note": "\"with a maximum […] ... per day\" matches the figure and its name.",
+   "rests_on": [
+    "wp:Migration/p2/s4"
+   ]
+  },
+  {
+   "bird": "Pandion haliaetus",
+   "fact": "which",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book says “Entire temperate North America”, and that the bird breeds anywhere in its range. For those words the map fills Canada and the main part of the United States, each whole. Alaska and every place outside North America rest on sentences of Wikipedia’s.",
+   "key_sha256": "ac7c21108a4919ae65a99d1efec3ab983272bb6218fab7698f6f94462c4fed40",
+   "note": "The line describes the page as its legend shows it: the book's words \"Entire temperate North America\" and \"Breeds anywhere in its range\" give Canada and the United States (main part), and Alaska and all lands outside North America rest on Wikipedia's words. Whether \"temperate\" covers all of Canada bears on the map's fill, not on this account of the page.",
+   "rests_on": [
+    "range1",
+    "nest1"
+   ]
+  },
+  {
+   "bird": "Pandion haliaetus",
+   "fact": "rng1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It is found on every continent except Antarctica. Of all birds of prey, only the Peregrine Falcon is spread more widely.",
+   "key_sha256": "428272f81f632f64418370b124023c3ad5b3415059efb29744f1e88357fa5f0c",
+   "note": "\"distributed on all […]\" and \"the second-most […]\" carry both sentences.",
+   "rests_on": [
+    "wp:lead/p2/s1",
+    "wp:Distribution_and_habitat/p1/s1"
+   ]
+  },
+  {
+   "bird": "Pandion haliaetus",
+   "fact": "rng2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its North American breeding range runs from Newfoundland and Alaska down to Florida and the Gulf Coast. Breeders of Canada and the United States winter in South America, though some stay in the most southern states, such as California and Florida.",
+   "key_sha256": "1e3d051639c33d25edb437b878cefe424bc50fddf5edc588a792341f2b70b480",
+   "note": "\"breeds from Alaska […]\" and \"American and Canadian […]\" carry the line.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s3",
+    "wp:Migration/p1/s2"
+   ]
+  },
+  {
+   "bird": "Pandion haliaetus",
+   "fact": "rng2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Across Europe it is a bird of summer, north as far as Ireland, Great Britain, Scandinavia and Finland, though not in Iceland. Birds that breed in Europe go to Africa for the winter.",
+   "key_sha256": "cc619f25b5542b0bcac1341c6fa2ff10312588513d91c49145710fab6ad39cb7",
+   "note": "\"found in summer […]\" carry the line.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s4",
+    "wp:Migration/p1/s1"
+   ]
+  },
+  {
+   "bird": "Pandion haliaetus",
+   "fact": "rng3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In Australia it mostly stays put, found here and there round the coast; to Tasmania and the east of Victoria it comes as a visitor that does not breed there.",
+   "key_sha256": "c6249859d3eae43bc6293a3ee915e493da417e50bc2a64381c80a9952a03018e",
+   "note": "The line matches \"mainly sedentary and […]\". \"Mostly\" keeps the hedge \"mainly\".",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s5"
+   ]
+  },
+  {
+   "bird": "Pandion haliaetus",
+   "fact": "rng3b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Southeast Asia and South Asia have it as a winter visitor. Out in the Pacific it lives on the Solomon Islands, on New Caledonia and on the Bismarck Islands.",
+   "key_sha256": "95600237a22f30dbddc5c288099f648de18e6fff8462ef2c347ee301fa04e05f",
+   "note": "The line rests on \"winter visitor to […]\". Leaving out \"uncommon to fairly common\" and the Tonga fossils is an omission, not an added claim.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p2/s4",
+    "wp:Distribution_and_habitat/p2/s2"
+   ]
+  },
+  {
+   "bird": "Pandion haliaetus",
+   "fact": "pop",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Ospreys in the world, by an estimate: 460,000 birds",
+   "key_sha256": "f7d141734480813ae2d5fff3eea6b13b66cc6614a13ccc651062aa40bad30a8e",
+   "note": "The figure is the sentence's \"global population estimated […]\", and the line keeps \"by an estimate\".",
+   "rests_on": [
+    "wp:Conservation/p1/s1"
+   ]
+  },
+  {
+   "bird": "Pandion haliaetus",
+   "fact": "con1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "During the 1950s and the 1960s its numbers fell drastically in many areas. Part of the reason, it appeared, was DDT and insecticides like it, which are toxic and harmed breeding.",
+   "key_sha256": "88536aebf4be669a2904d46d6993a2c1a8418822f58c6c8afce160204800790b",
+   "note": "The line matches \"declined drastically in […]\". The hedges \"appeared\" and \"in part\" are kept.",
+   "rests_on": [
+    "wp:Conservation/p2/s1"
+   ]
+  },
+  {
+   "bird": "Pandion haliaetus",
+   "fact": "con1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The poison upset how the bird’s body uses calcium: eggs had thin shells and broke easily, or were infertile.",
+   "key_sha256": "efd9f76f180ed3c5b5c1ed7f9ea24f82adafdc6acb2d7296cd34b2bf8c79e1e9",
+   "note": "The line matches \"interfered with the […]\".",
+   "rests_on": [
+    "wp:Conservation/p2/s2"
+   ]
+  },
+  {
+   "bird": "Pandion haliaetus",
+   "fact": "con2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Early in the 1970s many countries banned DDT. Possibly because of that, and because it was persecuted less, the Osprey has recovered strongly.",
+   "key_sha256": "c6b3515993e7dec5e5c1d9993a3566c542f319896106179a1d4174b5fd58993c",
+   "note": "The line matches \"Possibly because of […]… have made significant recoveries\". The hedge \"possibly\" is kept.",
+   "rests_on": [
+    "wp:Conservation/p2/s3"
+   ]
+  },
+  {
+   "bird": "Pandion haliaetus",
+   "fact": "con2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In some regions it is still under threat, mainly from overfishing and from poisoning by lead and mercury.",
+   "key_sha256": "06edb290ff666f4974789712da5658de2728b99e07bfbe0320d291c80a25d3f2",
+   "note": "The line matches \"Ospreys in specific […]\" and \"Overfishing and lead […]\".",
+   "rests_on": [
+    "wp:Conservation/p3/s1",
+    "wp:Conservation/p3/s2"
+   ]
+  },
+  {
+   "bird": "Pandion haliaetus",
+   "fact": "ff1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A 1903 book on North American birds says some nests there grow to be 6 or 8 feet across and as deep, and that smaller birds, such as grackles, often build their own nests in the gaps, left in peace by the bird of prey.",
+   "key_sha256": "3cfd50dda0262f095c03b6168e1999b7f305acb914709b58677eb032cad4d2bf",
+   "note": "The book is Coues, Key to North American Birds, 1903. The line matches \"Some nests grow to be 6 or 8 feet in diameter, and as much in depth\" and \"Grackles, frequently build theirs in the interstices… without molestation\".",
+   "rests_on": [
+    "size3"
+   ]
+  },
+  {
+   "bird": "Pandion haliaetus",
+   "fact": "ff2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "“Osprey” plumes mattered greatly in the feather trade of the late 1800s and were worn on hats, even on the hats of army uniforms. Yet they came from egrets, not from Ospreys.",
+   "key_sha256": "c39e27973389d654adc9fe1bf30bec46c9bdb128df5f805629f0b7c2d684f355",
+   "note": "The line matches \"an important item […]\" and \"actually obtained from egrets\".",
+   "rests_on": [
+    "wp:Other/p1/s1",
+    "wp:Other/p1/s2"
+   ]
+  },
+  {
+   "bird": "Pandion haliaetus",
+   "fact": "ff3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Farmers found that building nest sites for Ospreys helped both sides: the Ospreys chased away red-tailed hawks, which had preyed on the farmers’ chickens.",
+   "key_sha256": "955e2494db0dfa3e5ce901594f2b0424302b6ae8cdfa367f9e6b81ed6089dff8",
+   "note": "The line matches \"building artificial nesting […]\". Leaving out the habitat-loss part is an omission only.",
+   "rests_on": [
+    "wp:Conservation/p2/s5"
+   ]
+  },
+  {
+   "bird": "Pandion haliaetus",
+   "fact": "nam1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Older names for it are river hawk, fish hawk, water hawk and sea hawk.",
+   "key_sha256": "82e747f3c56b8a6f518bca3dfc4cae7b887259512f28342545e1aa7cada32e91",
+   "note": "The source says \"historically known as […]\". \"Older names\" carries \"historically\", and the order of the names does not matter.",
+   "rests_on": [
+    "wp:lead/p1/s1"
+   ]
+  },
+  {
+   "bird": "Pandion haliaetus",
+   "fact": "nam1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A 1903 book on North American birds heads its account “American Osprey. Fish Hawk.”",
+   "key_sha256": "c916cd691e51b7ff65e71fb83c6fcf48852d68a42207858d44166b2496838899",
+   "note": "The ground is Coues, Key to North American Birds, 1903, p. 699, which reads \"P. haliaë'tus carolinensis. ... American Osprey. Fish Hawk.\" The line quotes the English heading words and gives the right kind of source and year.",
+   "rests_on": [
+    "H:s"
+   ]
+  },
+  {
+   "bird": "Pandion haliaetus",
+   "fact": "nam2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Carl Linnaeus described it in 1758 and named it Falco haliaetus.",
+   "key_sha256": "77ca16382647ab09c32e1cd58ea3f03f0e38775da2706a248511fed7160495eb",
+   "note": "The source says \"described in 1758 […]\".",
+   "rests_on": [
+    "wp:Taxonomy/p1/s1"
+   ]
+  },
+  {
+   "bird": "Pandion haliaetus",
+   "fact": "note-1",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "It migrates mainly by day, but sometimes flies in the dark hours too, above all when crossing water.",
+   "key_sha256": "32518188a458bc86cb08fa29c84ecc12bb1724c1862e9cae7c5e330bec651110",
+   "note": "The source says \"migrating predominantly during […]\". The line keeps every hedge: \"mainly\", \"sometimes\", \"above all\".",
+   "rests_on": [
+    "wp:Migration/p2/s4",
+    "wp:Migration/p2/s4"
+   ]
+  },
+  {
+   "bird": "Pandion haliaetus",
+   "fact": "note-2",
+   "kind": "note",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "Canada and the main part of the United States are filled from a 1903 book on North American birds; every other place rests on a sentence of Wikipedia’s. Europe is filled whole, Iceland too, though the bird is not found there. Of Africa only the north is filled, for a sentence that names North Africa. Florida and California, where some birds stay for the winter, lie inside the land filled as “Breeds”, and Victoria, whose east has the bird as a visitor, inside the Australian mainland filled as “All year”. Not filled: the lands between the United States and South America, of which the lines below name none; the south of China, which the sentence on Southeast Asia names too; and the Bismarck Islands, for which the map has no area.",
+   "key_sha256": "4cf316876c446e98c85f40a7ca3971275ebc392ea2d7a0d668c814e68bdf4008",
+   "note": "Most claims match the map line and the sentences: Canada and the US main part come from the book, Northern Africa from \"winters in North Africa\", and Florida, California and Victoria lie inside filled areas. The grounds do not show whether the map's \"Europe\" area includes Iceland, so \"Iceland too\" cannot be checked, nor can \"the map has no area\" for the Bismarck Islands.",
+   "rests_on": [
+    "range1",
+    "wp:Distribution_and_habitat/p1/s3",
+    "wp:Migration/p1/s1",
+    "wp:Migration/p1/s2",
+    "wp:Distribution_and_habitat/p1/s4",
+    "wp:Distribution_and_habitat/p2/s4",
+    "wp:Distribution_and_habitat/p1/s5",
+    "wp:Distribution_and_habitat/p1/s5",
+    "wp:Distribution_and_habitat/p2/s2",
+    "wp:Distribution_and_habitat/p1/s3",
+    "wp:Migration/p1/s2",
+    "wp:Distribution_and_habitat/p1/s4",
+    "wp:Migration/p1/s1",
+    "wp:Distribution_and_habitat/p1/s5",
+    "wp:Distribution_and_habitat/p2/s4",
+    "wp:Distribution_and_habitat/p2/s2"
+   ]
+  },
+  {
+   "bird": "Pandion haliaetus",
+   "fact": "map-1",
+   "kind": "map",
+   "round": "601",
+   "verdict": "false",
+   "line": "On the map the area “Canada” (a country of the map’s set) is filled whole and listed under “Breeds”, for these words of the book: “Entire temperate North America”. The legend’s word rests on: “Breeds anywhere in its range”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "0c909cfb7b7ae7dcf8abf1b154dacfcfd5658ff5864cae21e560ebfefb13f7d4",
+   "note": "The book's words are \"Entire temperate North America\". North America is a larger land, not Canada's name or an older or shorter name for it, so the book does not name this area as the rule requires.",
+   "rests_on": [
+    "range1"
+   ]
+  },
+  {
+   "bird": "Pandion haliaetus",
+   "fact": "map-2",
+   "kind": "map",
+   "round": "601",
+   "verdict": "false",
+   "line": "On the map the area “United States (main part)” (a subunit of the map’s set) is filled whole and listed under “Breeds”, for these words of the book: “Entire temperate North America”. The legend’s word rests on: “Breeds anywhere in its range”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "6936a96cd7e2401eb7afd07d77f8bfffacb73dc1dee77c9bea33546716262288",
+   "note": "The book's words are \"Entire temperate North America\". These name a continent, not the United States by its name or an older or shorter name of the same land, so they do not carry the fill of this area.",
+   "rests_on": [
+    "range1"
+   ]
+  },
+  {
+   "bird": "Pandion haliaetus",
+   "fact": "map-3",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Alaska” is filled and listed under “Breeds”, for these words of Wikipedia’s: “Alaska”. The page fills it by this clause of its rule: the sentence names the land as an end of the bird’s range, and on the map it joins the other fills.",
+   "key_sha256": "340c50d21f1bd768d8aaa470f2aaa496c9673218b1d4e5ec5599c469d794142a",
+   "note": "The sentence says \"it breeds from […]\". Alaska is the starting end of the breeding range and is included in it, so \"Breeds\" is carried.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s3"
+   ]
+  },
+  {
+   "bird": "Pandion haliaetus",
+   "fact": "map-4",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Europe” is filled and listed under “Breeds”, for these words of Wikipedia’s: “European breeders”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "1e5c676fa6c500d500eb782397281bfe3659e655ad6508fed577eb492fb6b878",
+   "note": "\"European breeders winter […]\" states that the bird breeds in Europe, which carries \"Breeds\" for Europe. This sentence says nothing of exceptions such as Iceland.",
+   "rests_on": [
+    "wp:Migration/p1/s1"
+   ]
+  },
+  {
+   "bird": "Pandion haliaetus",
+   "fact": "map-5",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “South America” is filled and listed under “Winters”, for these words of Wikipedia’s: “South America”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "c24d7651e2f0b3917cbeb3031979495ce7461b0ec57b6ab55635287e42de215a",
+   "note": "The sentence says \"American and Canadian […]\". It names South America directly as a wintering place.",
+   "rests_on": [
+    "wp:Migration/p1/s2"
+   ]
+  },
+  {
+   "bird": "Pandion haliaetus",
+   "fact": "map-6",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Northern Africa” is filled and listed under “Winters”, for these words of Wikipedia’s: “North Africa”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "900952d2020f26688c343f5596deabe7bfff76cc65a37fc452222a5b42a277ce",
+   "note": "The sentence says it \"winters in North Africa\" with no hedge, which carries the Winters fill for Northern Africa.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s4"
+   ]
+  },
+  {
+   "bird": "Pandion haliaetus",
+   "fact": "map-7",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the areas “Southern Asia” and “South-Eastern Asia” are filled and listed under “Winters”, for these words of Wikipedia’s: “South Asia, and Southeast Asia”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "f55db7f179374f9a65e00e3e4ddd1f5df2542873f4aebda3f97dfeb073b874ce",
+   "note": "\"a winter visitor to […]\" carries Winters for both areas. \"Uncommon to fairly common\" speaks of how many birds come, not whether they come.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p2/s4"
+   ]
+  },
+  {
+   "bird": "Pandion haliaetus",
+   "fact": "map-8",
+   "kind": "map",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "On the map the area “Australia (main part)” is filled and listed under “All year”, for these words of Wikipedia’s: “Australia”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "12ebcd98cf30f3885f9a176609a942b63249bacad718acaa4a7cf33e9804cf1c",
+   "note": "\"Mainly sedentary\" and […]\" are hedges, so the claim that no hedge is meant is wrong. The sentence also makes eastern Victoria, part of the main area, a \"nonbreeding visitor\" place, so an unqualified All year fill says more than the sentence.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s5"
+   ]
+  },
+  {
+   "bird": "Pandion haliaetus",
+   "fact": "map-9",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Tasmania” is filled and listed under “Lives”, for these words of Wikipedia’s: “Tasmania”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "deda4749a4933f2658c4ee1577a6ee0dc2b8b25c9b96fea52adcaa2332cc6d7f",
+   "note": "\"a nonbreeding visitor to … Tasmania\" says the bird is found there, which carries Lives and claims no breeding or year-round stay.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s5"
+   ]
+  },
+  {
+   "bird": "Pandion haliaetus",
+   "fact": "map-10",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the areas “Solomon Islands” and “New Caledonia” are filled and listed under “Lives”, for these words of Wikipedia’s: “Solomon Islands, and New Caledonia”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "3755ed3be9038036aaab1cc72a062dea0e29e15fe428be6c2ed725568ce8b043",
+   "note": "\"it is found […]\" names both lands as places where it is found, with no hedge.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p2/s2"
+   ]
+  },
+  {
+   "bird": "Pandion haliaetus",
+   "fact": "status-read-1",
+   "kind": "status",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wikidata gives this bird the Red List status “least concern” (from the Red List’s edition of 2021). The sentence of Wikipedia’s given as the ground states no other Red List status of the bird, and no newer year for its Red List status: the page need not show it beside Wikidata’s.",
+   "key_sha256": "869ba39c3b394eb9a0626414b95ba5089cf2c9cea77df4bbad46d86b1540ee8f",
+   "note": "The sentence states \"evaluated as least concern\" and gives no year, so it states no other or newer Red List status.",
+   "rests_on": [
+    "wp:Conservation/p1/s2"
+   ]
+  },
+  {
+   "bird": "Pandion haliaetus",
+   "fact": "status-read-2",
+   "kind": "status",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wikidata gives this bird the Red List status “least concern” (from the Red List’s edition of 2021). The sentence of Wikipedia’s given as the ground states no other Red List status of the bird, and no newer year for its Red List status: the page need not show it beside Wikidata’s.",
+   "key_sha256": "fb8938d54d7379a0942984de6d5ebe85fabaab64970765e34b642ee3cfa553b4",
+   "note": "\"Illinois have them […]\" is a state listing, not a Red List status.",
+   "rests_on": [
+    "wp:Conservation/p4/s1"
+   ]
+  },
+  {
+   "bird": "Pandion haliaetus",
+   "fact": "status-read-3",
+   "kind": "status",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wikidata gives this bird the Red List status “least concern” (from the Red List’s edition of 2021). The sentence of Wikipedia’s given as the ground states no other Red List status of the bird, and no newer year for its Red List status: the page need not show it beside Wikidata’s.",
+   "key_sha256": "ff18ec977b555b37657eca602eb5469d415d4f44fe1b9e82513561f60b7c1095",
+   "note": "Florida's threatened species list and its Imperiled Species […] are state lists, not the IUCN Red List.",
+   "rests_on": [
+    "wp:Conservation/p4/s2"
+   ]
+  },
+  {
+   "bird": "Pandion haliaetus",
+   "fact": "label-1",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "The fishing dive",
+   "key_sha256": "e032e6c149d48c2b498fa35069aacbf1652c460945e19965a34fdb4bb618ae64",
+   "note": "The part describes the dive (sighting from 10–40 m, hovering, plunging feet first, correcting for refraction, reversible toes for gripping fish) and the fish diet. \"The fishing dive\" claims nothing beyond these.",
+   "rests_on": [
+    "wp:lead/p1/s1",
+    "wp:lead/p2/s3",
+    "food1",
+    "wp:Diet/p1/s1",
+    "wp:Diet/p2/s2",
+    "wp:Diet/p2/s2",
+    "wp:Diet/p2/s3",
+    "wp:Diet/p2/s4",
+    "wp:Description/p1/s3",
+    "wp:Description/p1/s4"
+   ]
+  },
+  {
+   "bird": "Pandion haliaetus",
+   "fact": "label-2",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its length",
+   "key_sha256": "c4b2edcbc2a1aec8318e8ffceae088f3024716a33818715560ee42189dc8b934",
+   "note": "The figure 50–66 cm is the sentence's figure \"in length\", so the row name \"Its length\" fits it.",
+   "rests_on": [
+    "wp:Description/p1/s5"
+   ]
+  },
+  {
+   "bird": "Pandion haliaetus",
+   "fact": "label-3",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its wings, spread",
+   "key_sha256": "d7a18e919e1e657cfd3859c7c5f4e7e13b707a944e12e5c5c4e29a78b1832f30",
+   "note": "The row name means the wingspan, and the sentence gives \"a 127–180 […]\", which is the figure shown.",
+   "rests_on": [
+    "wp:Description/p1/s5"
+   ]
+  },
+  {
+   "bird": "Pandion haliaetus",
+   "fact": "label-4",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Size and look",
+   "key_sha256": "e78e480bfeac1b010a8d6a0d0c2f4cc734d8c11fccac615a1785fe8e291b1f37",
+   "note": "The title stands over length, wingspan and weight from \"0.9–2.1 kg … 50–66 cm … in length with […] … wingspan\". It also stands over plumage that matches \"deep, glossy brown\", \"underparts are pure white\" and \"white with a […]\".",
+   "rests_on": [
+    "wp:Description/p1/s5",
+    "wp:Description/p1/s5",
+    "wp:Description/p1/s5",
+    "wp:Description/p2/s1",
+    "wp:Description/p2/s2"
+   ]
+  },
+  {
+   "bird": "Pandion haliaetus",
+   "fact": "label-5",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the game card, the nest is:",
+   "key_sha256": "dc6d69fc33b5a0e66cc8506d72ef0e126b0579e03ea4458895a737579b16c1cf",
+   "note": "The label only introduces what the card prints, \"nest: platform\", and claims nothing more.",
+   "rests_on": [
+    "card:nest"
+   ]
+  },
+  {
+   "bird": "Pandion haliaetus",
+   "fact": "nest1",
+   "kind": "say",
+   "round": "602",
+   "verdict": "true",
+   "line": "A big nest is heaped up from sticks, driftwood, seaweed or turf. It may sit in the fork of a tree, on a rock, on an islet off the shore, on a utility pole or on a platform that people built.",
+   "key_sha256": "c78361efd608ece8739ce2befc800bbe76f76ded4f0da8dd888f7f584ebde1d3",
+   "note": "The ground says \"large heap of […]\". The line says only that, in plainer words.",
+   "rests_on": [
+    "wp:Reproduction/p1/s4"
+   ]
+  },
+  {
+   "bird": "Pandion haliaetus",
+   "fact": "which",
+   "kind": "say",
+   "round": "602",
+   "verdict": "doubt",
+   "line": "The 1903 book’s words, “Entire temperate North America”, name a part of a continent and are not drawn. Every place on the map is filled whole for a sentence of Wikipedia’s, though the sentence may mean less: Australia’s mainland for a bird found round its coast, and whole regions of Asia and Africa.",
+   "key_sha256": "a3de4dfe26b6f581c373bfca408a46a4b2e9593578d71761d2bea242048dd859",
+   "note": "The Australia case is carried by \"found patchily around […]\". But the claim that the sentences may mean less than the whole regions of Asia and Africa is unclear: the Asia sentence says \"all parts of […] the Africa sentence names \"North Africa\" as such.",
+   "rests_on": [
+    "range1",
+    "wp:Distribution_and_habitat/p1/s5",
+    "wp:Distribution_and_habitat/p2/s4",
+    "wp:Distribution_and_habitat/p1/s4"
+   ]
+  },
+  {
+   "bird": "Pandion haliaetus",
+   "fact": "note-2",
+   "kind": "note",
+   "round": "602",
+   "verdict": "true",
+   "line": "The book names “Entire temperate North America”, and the map does not draw it: a part of a continent, for which the map’s set has no area.",
+   "key_sha256": "89e8b4a615192477b975cb0fac4bb363ccbbbd4926d043ecf5428947061e8664",
+   "note": "The book says \"Entire temperate North America\", and the map lists it as \"Named in the book, not drawn\". That is a part of a continent, not one of the areas the map fills.",
+   "rests_on": [
+    "range1"
+   ]
+  },
+  {
+   "bird": "Pandion haliaetus",
+   "fact": "note-3",
+   "kind": "note",
+   "round": "602",
+   "verdict": "true",
+   "line": "Every place is filled for a sentence of Wikipedia’s. A 1903 book on North American birds gives the bird there “Entire temperate North America”: a part of a continent, which is not drawn. Europe is filled as one whole area with nothing taken out, though a line below says the bird is not found in Iceland. Of Africa only the north is filled, for a sentence that names North Africa. Australia’s mainland is filled whole, though the bird is found round its coast. Florida and California, where some birds stay for the winter, lie inside the land filled as “Breeds”. Not filled: the lands between the United States and South America, of which the lines below name none; the south of China, which the sentence on Southeast Asia names too; and the Bismarck Islands.",
+   "key_sha256": "fc279bd2fb162a1812259eba4616278eefdb6e83063132fa703c6580ca7b40c3",
+   "note": "Each claim matches the grounds: the map fills Europe whole while the line says \"though not in Iceland\"; Africa is filled only for \"North Africa\"; Australia rests on \"patchily around the coastline\"; Florida and California lie inside the US \"Breeds\" fill. Southern China and the Bismarck Islands, both named in the sentences, are absent from the map, and the page's lines name no land between the US and South America.",
+   "rests_on": [
+    "range1",
+    "wp:Migration/p1/s2",
+    "wp:Distribution_and_habitat/p1/s3",
+    "wp:Migration/p1/s1",
+    "wp:Migration/p1/s2",
+    "wp:Distribution_and_habitat/p1/s4",
+    "wp:Distribution_and_habitat/p2/s4",
+    "wp:Distribution_and_habitat/p1/s5",
+    "wp:Distribution_and_habitat/p1/s5",
+    "wp:Distribution_and_habitat/p2/s2",
+    "wp:Distribution_and_habitat/p1/s3",
+    "wp:Migration/p1/s2",
+    "wp:Distribution_and_habitat/p1/s4",
+    "wp:Migration/p1/s1",
+    "wp:Distribution_and_habitat/p1/s5",
+    "wp:Distribution_and_habitat/p2/s4",
+    "wp:Distribution_and_habitat/p2/s2"
+   ]
+  },
+  {
+   "bird": "Pandion haliaetus",
+   "fact": "map-1",
+   "kind": "map",
+   "round": "602",
+   "verdict": "true",
+   "line": "On the map the areas “United States (main part)” and “Canada” are filled and listed under “Breeds”, for these words of Wikipedia’s: “American and Canadian breeders”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "551045cad2ade35fe0ff7f5c1e7829484b8d4bb66cd1e56d1b4066b1c668281f",
+   "note": "\"American and Canadian breeders\" names the US and Canada as places where the bird breeds, with no hedge on that point. The hedge \"some stay\" applies only to wintering.",
+   "rests_on": [
+    "wp:Migration/p1/s2"
+   ]
+  },
+  {
+   "bird": "Pandion haliaetus",
+   "fact": "map-7",
+   "kind": "map",
+   "round": "602",
+   "verdict": "true",
+   "line": "On the map the area “Australia (main part)” is filled and listed under “Lives”, for these words of Wikipedia’s: “Australia”. The page fills it by this clause of its rule: the sentence names a part of the land; a part fills the land whole, as a book’s part does.",
+   "key_sha256": "a3953bbc9719b4e7a1d733fe9100a1d2295f14234a991306a90051444401ac6e",
+   "note": "\"In Australia, it […]\" says the bird lives there. The sentence means only the coast, a part, which the stated rule allows to fill the land whole.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s5"
+   ]
+  },
+  {
+   "bird": "Pandion haliaetus",
+   "fact": "which",
+   "kind": "say",
+   "round": "603",
+   "verdict": "true",
+   "line": "The 1903 book’s words, “Entire temperate North America”, name a part of a continent and are not drawn. Every place on the map is filled whole for a sentence of Wikipedia’s; Australia’s mainland is filled whole, though its sentence has the bird round the coast.",
+   "key_sha256": "5cce67ed47e3f122a41aff7b4ab8d1c8fcd02e77d8b8af122d4e20fec54aa132",
+   "note": "The map lists \"Named in the book, not drawn: Entire temperate North America\" from Coues's 1903 Key, and every legend entry cites \"Wikipedia's words\". The Australia sentence says \"found patchily around […]\" while the map fills \"Australia (main part)\". The line leaves out \"patchily\" but claims nothing beyond the grounds.",
+   "rests_on": [
+    "range1",
+    "wp:Distribution_and_habitat/p1/s5"
+   ]
+  },
+  {
+   "bird": "Pandion haliaetus",
+   "fact": "fish1",
+   "kind": "say",
+   "round": "623",
+   "verdict": "true",
+   "line": "The Osprey is a bird of prey, active by day, that lives on fish and on almost nothing else.",
+   "key_sha256": "c372f063275022573276761bb4898abf94017c85d9f3b4793bb0da1b82b91906",
+   "note": "\"other diurnal birds […]\" carries \"a bird of prey, active by day\", and \"prey, which consists […]\" carries \"lives on fish and on almost nothing else\"; the hedge is kept.",
+   "rests_on": [
+    "wp:Description/p1/s1",
+    "wp:lead/p2/s3"
+   ]
+  },
+  {
+   "bird": "Pandion haliaetus",
+   "fact": "which",
+   "kind": "say",
+   "round": "623",
+   "verdict": "true",
+   "line": "The 1903 book’s words, “Entire temperate North America”, name a part of a continent and are not drawn. Every place on the map is filled whole for a sentence of Wikipedia’s; Australia’s mainland is filled whole, though its sentence has the bird round the coast.",
+   "key_sha256": "db23b935b4961ca1b279a24e95692abd72d5bbc52b3d800a823612f18466a399",
+   "note": "The legend gives every filled area under Wikipedia's words, and none under the 1903 book's \"Entire temperate North America\". \"Australia (main part)\" is filled whole as Lives, while its sentence says \"found patchily around […]\"; the line states both.",
+   "rests_on": [
+    "range1",
+    "wp:Distribution_and_habitat/p1/s5"
+   ]
+  },
+  {
+   "bird": "Pandion haliaetus",
+   "fact": "rng4",
+   "kind": "say",
+   "round": "623",
+   "verdict": "true",
+   "line": "A 1903 book on North American birds gives the bird’s home there as “Entire temperate North America”.",
+   "key_sha256": "794599e07887094255acccd3c15fb03bf14a9d4744cbbbabf9fe22c58ef1c336",
+   "note": "The ground is Coues, \"Key to North American Birds\", 1903, which reads \"Entire temperate North America, over inland waters...\". The kind of source, the year and the quoted words all match.",
+   "rests_on": [
+    "range1"
+   ]
+  },
+  {
+   "bird": "Pandion haliaetus",
+   "fact": "note-2",
+   "kind": "note",
+   "round": "623",
+   "verdict": "true",
+   "line": "Every place is filled for a sentence of Wikipedia’s. A 1903 book on North American birds gives the bird there “Entire temperate North America”: a part of a continent, which is not drawn. Europe is filled as one whole area with nothing taken out, though a line below says the bird is not found in Iceland. Of Africa only the north is filled, for a sentence that names North Africa. Australia’s mainland is filled whole, though the bird is found round its coast. Florida and California, where some birds stay for the winter, lie inside the land filled as “Breeds”. Not filled: the lands between the United States and South America, of which the lines below name none; the south of China, which the sentence on Southeast Asia names too; and the Bismarck Islands.",
+   "key_sha256": "03fd0af19d271fd99511a00e6d462af23a819bef5bfe97e607a19f2059a082f8",
+   "note": "Each claim matches the map and the sentences. Europe is filled whole, and the page line says \"though not in Iceland\". Of Africa only Northern Africa is filled, for \"winters in North Africa\". \"Australia (main part)\" is filled whole, though the bird is \"around the coastline\". Florida and California lie inside United States (main part) under Breeds. Southern China (\"southern China\") and the Bismarck Islands are named in the sentences but not filled. The page lines name no land between the United States and South America.",
+   "rests_on": [
+    "wp:Migration/p1/s2",
+    "wp:Distribution_and_habitat/p1/s3",
+    "wp:Migration/p1/s1",
+    "wp:Migration/p1/s2",
+    "wp:Distribution_and_habitat/p1/s4",
+    "wp:Distribution_and_habitat/p2/s4",
+    "wp:Distribution_and_habitat/p1/s5",
+    "wp:Distribution_and_habitat/p1/s5",
+    "wp:Distribution_and_habitat/p2/s2",
+    "wp:Distribution_and_habitat/p1/s3",
+    "wp:Migration/p1/s2",
+    "wp:Distribution_and_habitat/p1/s4",
+    "wp:Migration/p1/s1",
+    "wp:Distribution_and_habitat/p1/s5",
+    "wp:Distribution_and_habitat/p2/s4",
+    "wp:Distribution_and_habitat/p2/s2"
+   ]
+  },
+  {
+   "bird": "Pandion haliaetus",
+   "fact": "label-1",
+   "kind": "label",
+   "round": "623",
+   "verdict": "true",
+   "line": "The fishing dive",
+   "key_sha256": "daf8f637516551ae2489ea971a9e3627f379833fb76fa08a0b478602e21c3b37",
+   "note": "The lines under the title describe the dive: \"plunges feet first […]\" and \"adjusts the angle […]... refraction\". The title claims nothing beyond these; that it does not cover the diet lines is only a leaving-out.",
+   "rests_on": [
+    "wp:Description/p1/s1",
+    "wp:lead/p2/s3",
+    "food1",
+    "wp:Diet/p1/s1",
+    "wp:Diet/p2/s2",
+    "wp:Diet/p2/s2",
+    "wp:Diet/p2/s3",
+    "wp:Diet/p2/s4",
+    "wp:Description/p1/s3",
+    "wp:Description/p1/s4"
+   ]
+  },
+  {
+   "bird": "Pandion haliaetus",
+   "fact": "mig1",
+   "kind": "say",
+   "round": "627",
+   "verdict": "true",
+   "line": "Studies of ospreys from Sweden found that the females tend to leave for Africa before the males. On migration the birds cover 260–280 km a day on average, and 431 km at the most.",
+   "key_sha256": "bdb8f781dc9052906f84099b197c4350a695c3c40dca2ca032717776a71f598c",
+   "note": "'Studies of Swedish […]' keeps its hedge 'tend to'. The figures match the source's 'on average 260 […] … per day'.",
+   "rests_on": [
+    "wp:Migration/p2/s1",
+    "wp:Migration/p2/s4"
+   ]
+  },
+  {
+   "bird": "Pandion haliaetus",
+   "fact": "mig1b",
+   "kind": "say",
+   "round": "627",
+   "verdict": "true",
+   "line": "They travel mainly by day, but now and then in the hours of darkness too, above all when crossing water.",
+   "key_sha256": "444fa6cb12c9a35ba66b5a544473b1194e631ea2d0eea71854c564abd9c60bc0",
+   "note": "The line keeps each of the source's hedges: 'predominantly during the day' as 'mainly by day', 'sometimes fly in […]' as 'now and then', and 'particularly in crossings […]' as 'above all when crossing water'.",
+   "rests_on": [
+    "wp:Migration/p2/s4"
+   ]
+  }
+ ]
+}

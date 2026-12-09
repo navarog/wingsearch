@@ -2307,7 +2307,9 @@ On every bird's page,
 at both sizes,
 every statement must have exactly the words of its lines in `record/facts/<bird>.tsv` and every line must be shown,
 every other marked text (a passage, where it stands, a figure behind a number, a picture's lines, what the map says of a place) must be a line of `record/texts/<bird>.tsv`,
-the parts must come in their order with the row of their names above them and the sources at the end,
+the parts must be the parts its record has statements of (most pages have the ten, some nine, a few eight or seven),
+in their order,
+with the row of their names above them and the sources at the end,
 every small "i" must be named after its statement and so must the box it opens,
 every button that opens a box must be what lies at its own middle and must open its own box and no other,
 whole inside the window and with words in it,
@@ -2330,9 +2332,10 @@ and are pinned by name** (`KNOWN_TO_SCROLL`):
 the box behind the wingspan on the Red Crossbill's page and on the Bearded Reedling's,
 and on the pages of birds that came later.
 It holds the address that Wikidata names as its source, a word with no place to break, which is 3 or 2px wider than the box at 390px.
-The Eurasian Wryneck's box also holds the address of an archived copy of that source,
-which is 316px wider than the box at 390px and 124px wider in a window 1280px wide:
-it is the one box that is pinned for the wide window too (`KNOWN_TO_SCROLL_IN_A_WIDE_WINDOW`).
+The Eurasian Wryneck's box and the Willow Tit's also hold the address of an archived copy of that source,
+which is 316 and 327px wider than the box at 390px and 124 and 135px wider in a window 1280px wide:
+they are the boxes that are pinned for the wide window too (`KNOWN_TO_SCROLL_IN_A_WIDE_WINDOW`).
+One pinned box is behind another statement, a habitat of Wikidata's on the Pheasant Coucal's page: its source is an address of the IUCN Red List, which is 47px wider than the box at 390px.
 That is how the pages were passed: the pages' own browser tests look at the width of a page and not of a box, and a page is mended where it is made.
 A pin whose box no longer scrolls fails, so it goes with the correction, and a box of another page that scrolls sideways fails until it is mended or pinned.
 Two tests plant what those looks are there for and require each to be named:
@@ -2422,16 +2425,16 @@ the pictures of every map were the same,
 byte for byte,
 taken either way.
 The measure's floors, which say that enough pixels were compared for the count to mean anything, hold for the maps of each test together, which asks more than the maps of all the birds together did.
-Of the 193 maps of 8 December 2026 five are under a floor alone at the desktop's size (a map of a coast and a few islands has next to nothing to compare),
-and of the tests the one that comes nearest has 1.34 times what its floor asks.
+Of the 392 maps of 8 December 2026 twenty-five are under a floor alone at the desktop's size (a map of a coast and a few islands has next to nothing to compare),
+and of the tests the one that comes nearest has 1.28 times what its floor asks.
 The tests follow the index, so a bird that gets the part moves the birds after it from test to test.
 **A test that falls under a floor with no pixel wrong has small maps that came to stand together, and says nothing against a map.**
-Of the orders those birds could stand in, about one in seventeen has such a test at the desktop's size, and none at the phone's, where a map has five times the pixels.
-More maps a test make that rarer and every such test longer: with seven or eight a test it is two orders in a thousand.
+Of the orders those birds could stand in, about one in nine has such a test at the desktop's size, and none at the phone's, where a map has five times the pixels.
+More maps a test make that rarer and every such test longer: with seven a test it is one order in a hundred, and with eight three in a thousand.
 The maps are dealt evenly so that no test is what the fives leave over.
 Cut into plain fives, the last test held the last one, two or three maps of the index, and the index ends with the Silvereye's map, which has a third of a floor alone.
 With 193 birds that test had 1.10 times what its floor asks, and with any one bird but the Silvereye taken out of the list it was two maps under a floor, with no pixel wrong.
-Dealt evenly, no list with one of the 193 birds taken out has a test under a floor.
+Dealt evenly, no list with one of the 392 birds taken out has a test under a floor.
 A test of its own gives the land of one map a shade off its colour to see the measure say so; it draws no line to try it, because a map with a border is drawn nowhere.
 Another gives an area of a map a stroke that is as clear as glass, to see the look at the map's lines find it: it is asked of the styles alone, with nothing drawn.
 In another language of the site the page above the part must speak that language,
@@ -2707,11 +2710,12 @@ Run it when a shard has become slow, after a pull request that adds a test with 
 ### In CI: shards, side by side
 
 In CI the tests run in a job of their own, `browser-tests`, once the build job has passed.
-The job runs as several copies at the same time, the shards (the `shard` list of the job in `.github/workflows/ci.yml` says how many: nineteen since 7 Dec 2026, six before).
+The job runs as several copies at the same time,
+the shards (the `shard` list of the job in `.github/workflows/ci.yml` says how many: thirty-eight since 8 Dec 2026, nineteen from 7 Dec 2026 and six before).
 Each copy downloads the site the build job built and checked (the `wingsearch-site` artifact) into `dist/wingsearch` and runs its part of the tests on it, served as above:
 
 ```bash
-npm run test:e2e -- --shard=2/19   # the second of nineteen parts, as the second copy runs it
+npm run test:e2e -- --shard=2/38   # the second of thirty-eight parts, as the second copy runs it
 ```
 
 Playwright cuts the list of tests into parts of about the same number of tests, so every test is in exactly one shard; a shard runs its tests two at a time, as the whole suite did.
@@ -2721,9 +2725,9 @@ A red shard does not stop the others, and uploads its report as `playwright-repo
 To see that the shards together are the whole suite, list the tests of each and compare with the list of all (after a build; the lists are made from it):
 
 ```bash
-npx playwright test --list | grep ' › ' | sort > /tmp/all.txt
-for i in $(seq 19); do npx playwright test --list --shard=$i/19; done | grep ' › ' | sort > /tmp/shards.txt
-cmp /tmp/all.txt /tmp/shards.txt && echo "$(wc -l < /tmp/all.txt) tests, each in one shard"
+npx playwright test --list | grep ' › ' | sort > all.txt
+for i in $(seq 38); do npx playwright test --list --shard=$i/38; done | grep ' › ' | sort > shards.txt
+cmp all.txt shards.txt && echo "$(wc -l < all.txt) tests, each in one shard"; rm all.txt shards.txt
 ```
 
 The parts are about equal in the number of their tests, not in time: the tests of one file on one screen stand together in the list, so a file of slow tests makes its shard the slowest.
@@ -2756,30 +2760,35 @@ and that of twelve to 10.
 GitHub's machines differ as well: the same tests took between two thirds and four thirds of the time from one of the two runs to the other.
 Every number of that reckoning is of the list with the part about the bird on twenty birds.
 The tests of `bird-side.spec.ts` grow with the birds that have the part, none of them long, and the list with them.
-No run of the workflow has timed the list with 110 birds or the list with 193, so what follows is one machine's times.
+No run of the workflow had timed the list with 110 birds or the list with 193 when they were reckoned, so what follows is one machine's times.
 With 110 birds the tests of `bird-side.spec.ts` were five and a half times as many as with twenty, and the list was a quarter longer and took a quarter more time in all.
 One machine's times of 8 Dec 2026,
 laid on both lists and played the same way,
 gave the slowest shard 5.6 minutes of tests where the list with twenty birds had 4.4:
 a quarter more,
 which would be about 9 minutes where the reckoning above has a little over 7.
-With 193 birds the list is a fifth longer than with 110 and takes a quarter more time in all.
+With 193 birds the list was a fifth longer than with 110 and took a quarter more time in all.
 One machine's times of a run of each list on 8 Dec 2026,
 each laid on its own list and played the same way,
-give the slowest shard 7.8 minutes of tests where the list with 110 birds has 5.1:
+gave the slowest of nineteen shards 7.8 minutes of tests where the list with 110 birds had 5.1:
 half as much again on that machine.
-That shard holds short tests of `bird-side.spec.ts` and nothing else.
+That shard held short tests of `bird-side.spec.ts` and nothing else.
 Brought to the workflow's speed by the most its machines were measured to take (twice as long as the machine a test was measured on,
 by "How long a test may take" above,
 and 1.3 to 1.6 times as long over the tests of the maps and of the late credit,
 by the comments above those tests),
 it would take about 11 minutes of tests,
 where the slowest shard of the list with 110 birds would take about 9.
+The workflow's own run of the list with 193 birds was that most:
+on 8 Dec 2026 the three slowest of the nineteen jobs took 12 min 14 s,
+12 min 6 s and 11 min 22 s,
+each with about a minute's set-up in it,
+and the fastest 3 min 4 s.
 Cut plainly into the other numbers of shards named above,
 from six to twenty-four,
-the same times make the slowest shard of the list with 193 between 1.1 and 1.6 times as long as that of the list with 110,
-as the cuts fall.
-Four shards take 5.4 to 7.8 minutes on that machine and no other as much as 4:
+the same times made the slowest shard of the list with 193 between 1.1 and 1.6 times as long as that of the list with 110,
+as the cuts fell.
+Four of the nineteen shards took 5.4 to 7.8 minutes on that machine and no other as much as 4:
 the second,
 with tests of `bird-side.spec.ts` on the desktop and nothing else,
 the twelfth and the thirteenth,
@@ -2787,6 +2796,36 @@ with its tests on the phone and nothing else,
 and the eighth,
 with the desktop tests of `plate-large.spec.ts` and of `plates.spec.ts`.
 A shard that holds only this file's tests is slow by their number and not by a long test, so it gets shorter with more shards, as a shard of the plates' tests does not.
+With 392 birds the list is a third longer than with 193.
+One machine's times of a run of that list on 8 Dec 2026,
+laid on it and played the same way,
+made the slowest of nineteen shards 12.5 minutes of tests on that machine,
+and about 19 by the most the workflow's machines were measured to take.
+So the shards are thirty-eight since: by the same times the slowest of them took 8.9 minutes of tests on that machine and about 12 and a half by that most, with four more shards over 10 by it.
+The list of 9 Dec 2026 is about a tenth longer again, by the tests that other changes brought, and a test added anywhere moves every cut after it.
+In that list one of the thirty-eight shards holds every test of the maps on the phone and another every test of the maps on the desktop,
+where the cuts of the day before had dealt each screen's over two shards.
+One machine's times of a run of that list,
+played the same way,
+make the first of the two the slowest:
+12.8 minutes of tests on that machine and about 17 by that most,
+with three more shards over 10 by it.
+No run of the workflow has timed either list.
+Three of those four hold tests of `bird-side.spec.ts` and nothing else,
+the tests of the maps on the phone,
+the tests of the maps on the desktop and the tests of the late credit in a language on the phone:
+short tests that stand together in the list by the hundred.
+The fourth holds the desktop tests of `plate-large.spec.ts` and of the files beside it in the list.
+More shards make a shard of the first kind shorter only as the cuts fall:
+by the same times the slowest of forty-four takes about 13 and a half minutes by that most,
+of forty-eight 15,
+of fifty-two 11 and a half,
+of sixty 10 and a half and of seventy just under 10.
+Those tests standing apart in the list,
+a few among the tests a bird,
+would do more than more shards:
+by the same times the slowest of thirty-eight would then take about 13 minutes by that most,
+of forty-eight 11 and of sixty 9 and a half.
 The job's limit is for a stuck run and is set well above all of that; the comment above the job has the numbers and says when to add shards.
 `test/ci-browser-shards.test.mjs` holds the workflow to the numbers (the shards are 1 to their number with none left out,
 the deploy needs them all,

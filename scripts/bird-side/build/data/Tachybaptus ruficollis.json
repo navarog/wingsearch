@@ -1,0 +1,675 @@
+{
+ "schema": "bird-side/1",
+ "scientific": "Tachybaptus ruficollis",
+ "common": "Little Grebe",
+ "card": {
+  "id": 407,
+  "common": "Little Grebe",
+  "set": "asia",
+  "points": 4.0,
+  "wingspan_cm": 42,
+  "egg_limit": 5.0,
+  "nest": "wild",
+  "habitats": [
+   "wetland"
+  ],
+  "food": {
+   "invertebrate": 2,
+   "fish": 1
+  },
+  "food_or": false,
+  "food_alt": false,
+  "continents": [
+   "Europe",
+   "Asia",
+   "Africa",
+   "Oceania"
+  ],
+  "fact_line": "Grebes are quick divers – their scientific name comes from takhus, “fast,” and bapto, “to sink.”",
+  "power": "For each bird in this column with an [egg] on it, draw 1 [card]. Keep 1 and discard the rest.",
+  "color": "brown",
+  "predator": false,
+  "from": "the site’s repository (github.com/navarog/wingsearch), src/assets/data/master.json at commit a9ccdc7 of its master branch (4 Dec 2026, 18:32 UTC)"
+ },
+ "names": [],
+ "headings": [
+  {
+   "id": "s",
+   "volume": "saunders1899",
+   "leaf": 1089,
+   "page": "725",
+   "lines": [
+    [
+     1089,
+     2
+    ],
+    [
+     1089,
+     3
+    ]
+   ],
+   "parts": [
+    {
+     "leaf": 1089,
+     "page": "725",
+     "text_layer": "THE LITTLE GREBE. PoDiciPES FLUviATiLis (Tunstall).",
+     "text": "THE LITTLE GREBE. Podicipes fluviátilis (Tunstall).",
+     "differences": [
+      {
+       "text_layer": "PoDiciPES FLUviATiLis (Tunstall)",
+       "scan": "Podicipes fluviátilis (Tunstall)"
+      }
+     ]
+    }
+   ],
+   "level": "species",
+   "speaks_of": "“The Little Grebe”, Podicipes fluviatilis (Tunstall): the card's bird under an older name",
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n1086/mode/1up",
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  }
+ ],
+ "items": [
+  {
+   "id": "nest1",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 1089,
+   "page": "725",
+   "lines": [
+    [
+     1089,
+     4
+    ],
+    [
+     1089,
+     7
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 1089,
+     "page": "725",
+     "text_layer": "This species — familiarly known as the Dabchick — is resident and generally distributed on the reedy streams, lakes and ponds of England; it may even be found nesting on some of the ornamental waters of London, notably in St. James's Park.",
+     "text": "This species—familiarly known as the Dabchick—is resident and generally distributed on the reedy streams, lakes and ponds of England; it may even be found nesting on some of the ornamental waters of London, notably in St. James’s Park.",
+     "differences": [
+      {
+       "text_layer": "species — familiarly known as the Dabchick — is",
+       "scan": "species—familiarly known as the Dabchick—is"
+      },
+      {
+       "text_layer": "James's",
+       "scan": "James’s"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n1086/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n1086/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 2 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "size1",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 1089,
+   "page": "725",
+   "lines": [
+    [
+     1089,
+     7
+    ],
+    [
+     1089,
+     13
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 1089,
+     "page": "725",
+     "text_layer": "In Scotland it is less plentiful, though found northward to the Shetlands, and westward it nests in the Outer Hebrides, while it breeds up to an elevation of 2,000 feet or even more in the Highlands; it is however more frequently noticed in winter, when there is less chance of concealment and the freezing of the inland waters drives it to the coast.",
+     "text": "In Scotland it is less plentiful, though found northward to the Shetlands, and westward it nests in the Outer Hebrides, while it breeds up to an elevation of 2,000 feet or even more in the Highlands; it is however more frequently noticed in winter, when there is less chance of concealment and the freezing of the inland waters drives it to the coast.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n1086/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n1086/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "range1",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 1089,
+   "page": "725",
+   "lines": [
+    [
+     1089,
+     13
+    ],
+    [
+     1089,
+     13
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 1089,
+     "page": "725",
+     "text_layer": "In Ireland it is common, and breeds in every county.",
+     "text": "In Ireland it is common, and breeds in every county.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n1086/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n1086/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "range2",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 1089,
+   "page": "725",
+   "lines": [
+    [
+     1089,
+     14
+    ],
+    [
+     1089,
+     16
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 1089,
+     "page": "725",
+     "text_layer": "The Little Grebe is seldom met with in the Faeroes and has not yet been recorded from Iceland; while in Norway its range seldom extends beyond lat. 62°.",
+     "text": "The Little Grebe is seldom met with in the Færoes and has not yet been recorded from Iceland; while in Norway its range seldom extends beyond lat. 62°.",
+     "differences": [
+      {
+       "text_layer": "Faeroes",
+       "scan": "Færoes"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n1086/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n1086/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "range3",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 1089,
+   "page": "725",
+   "lines": [
+    [
+     1089,
+     16
+    ],
+    [
+     1089,
+     19
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 1089,
+     "page": "725",
+     "text_layer": "On both sides of the Baltic it is rare, even in summer; but it is of tolerably general distribution over the rest of the Continent, and is resident in the south; as it is in temperate Asia as far east as Japan, and also in North Africa.",
+     "text": "On both sides of the Baltic it is rare, even in summer; but it is of tolerably general distribution over the rest of the Continent, and is resident in the south; as it is in temperate Asia as far east as Japan, and also in North Africa.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n1086/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n1086/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "range4",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 1089,
+   "page": "725",
+   "lines": [
+    [
+     1089,
+     19
+    ],
+    [
+     1089,
+     22
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 1089,
+     "page": "725",
+     "text_layer": "Very closelyallied forms are its representatives in South Africa, Madagascar, Southern Asia, the Malay archipelago, Northern Australia, New Zealand, and North America.",
+     "text": "Very closely-allied forms are its representatives in South Africa, Madagascar, Southern Asia, the Malay archipelago, Northern Australia, New Zealand, and North America.",
+     "differences": [
+      {
+       "text_layer": "closelyallied",
+       "scan": "closely-allied"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n1086/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n1086/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "nest2",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 1089,
+   "page": "725",
+   "lines": [
+    [
+     1089,
+     23
+    ],
+    [
+     1090,
+     2
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 1089,
+     "page": "725",
+     "text_layer": "The nest — which is somewhat large for the size of the bird — is composed of and moored to aquatic plants, or shrubs; and in it",
+     "text": "The nest—which is somewhat large for the size of the bird—is composed of and moored to aquatic plants, or shrubs; and in it",
+     "differences": [
+      {
+       "text_layer": "nest — which",
+       "scan": "nest—which"
+      },
+      {
+       "text_layer": "bird — is",
+       "scan": "bird—is"
+      }
+     ]
+    },
+    {
+     "leaf": 1090,
+     "page": "726",
+     "text_layer": "from 4-6 eggs, rather pointed at both ends, are deposited between April and August; two clutches being often produced in the season.",
+     "text": "from 4–6 eggs, rather pointed at both ends, are deposited between April and August; two clutches being often produced in the season.",
+     "differences": [
+      {
+       "text_layer": "4-6",
+       "scan": "4–6"
+      }
+     ],
+     "joins": "continues"
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n1086/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n1086/mode/1up",
+    "https://archive.org/details/illustratedmanua00saun/page/n1087/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 3 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "nest3",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 1090,
+   "page": "726",
+   "lines": [
+    [
+     1090,
+     4
+    ],
+    [
+     1090,
+     6
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 1090,
+     "page": "726",
+     "text_layer": "The sitting bird, on leaving the nest, almost always covers them with weeds, which are plucked by the bill with astonishing rapidity.",
+     "text": "The sitting bird, on leaving the nest, almost always covers them with weeds, which are plucked by the bill with astonishing rapidity.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n1087/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n1087/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "food1",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 1090,
+   "page": "726",
+   "lines": [
+    [
+     1090,
+     7
+    ],
+    [
+     1090,
+     8
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 1090,
+     "page": "726",
+     "text_layer": "The food is usually small fish, insects and vegetable matter, but in winter marine animals are often consumed.",
+     "text": "The food is usually small fish, insects and vegetable matter, but in winter marine animals are often consumed.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n1087/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n1087/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "voice1",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 1090,
+   "page": "726",
+   "lines": [
+    [
+     1090,
+     15
+    ],
+    [
+     1090,
+     15
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 1090,
+     "page": "726",
+     "text_layer": "The note of the old bird is a whit, zvhit.",
+     "text": "The note of the old bird is a whit, whit.",
+     "differences": [
+      {
+       "text_layer": "zvhit",
+       "scan": "whit"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n1087/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n1087/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "size2",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 1090,
+   "page": "726",
+   "lines": [
+    [
+     1090,
+     21
+    ],
+    [
+     1090,
+     21
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 1090,
+     "page": "726",
+     "text_layer": "Length 9*5; wing nearly 4 in.",
+     "text": "Length 9·5; wing nearly 4 in.",
+     "differences": [
+      {
+       "text_layer": "9*5",
+       "scan": "9·5"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n1087/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n1087/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "number1",
+   "kind": "number",
+   "volume": "saunders1899",
+   "leaf": 1090,
+   "page": "726",
+   "lines": [
+    [
+     1090,
+     21
+    ],
+    [
+     1090,
+     21
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 1090,
+     "page": "726",
+     "text_layer": "wing nearly 4 in.",
+     "text": "wing nearly 4 in.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n1087/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n1087/mode/1up"
+   ],
+   "label": "Wing",
+   "value": "4",
+   "unit": "inches",
+   "qualifier": "nearly",
+   "conversion": {
+    "unit": "cm",
+    "factor": 2.54,
+    "decimals": 1,
+    "value": "10.2",
+    "how": "1 inch = 2.54 cm"
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  }
+ ],
+ "page": {
+  "new_layout": {
+   "all": {
+    "items": [
+     "nest1",
+     "size1",
+     "range1",
+     "range2",
+     "range3",
+     "range4",
+     "nest2",
+     "nest3",
+     "food1",
+     "voice1",
+     "size2",
+     "number1"
+    ]
+   }
+  }
+ },
+ "left_out": [],
+ "dropped": [
+  {
+   "item": "range5",
+   "leaf": 1090,
+   "parts": [
+    [
+     "In winter the",
+     "being paler."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "voice2",
+   "leaf": 1090,
+   "parts": [
+    [
+     "In ' Research",
+     "some others."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  }
+ ],
+ "uses": [
+  "nest1",
+  "size1",
+  "range1",
+  "range2",
+  "range3",
+  "range4",
+  "nest2",
+  "nest3",
+  "food1",
+  "voice1",
+  "size2",
+  "number1"
+ ]
+}

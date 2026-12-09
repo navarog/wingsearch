@@ -1,0 +1,536 @@
+{
+ "bird": "Passerina leclancherii",
+ "slug": "orange-breasted-bunting",
+ "name": "Orange-Breasted Bunting",
+ "sources": {
+  "wikipedia": "Orange-breasted_bunting",
+  "wikidata": "Q1049605"
+ },
+ "why": [
+  "A short article (23 sentences), a status on Wikidata, the card’s nest, no book and no picture. What the article is best on is the bird’s colours, and the bird is named for one of them: so the lead is the male’s golden-orange breast with his other colours, and the female’s stand under Size and look.",
+  "The article’s three figures stand as figures (the length, the height it lives up to, the clutch); no two share a unit, so the one ruler has one row. The map is filled in Mexico’s parts only, state by state, for the one sentence that names them. Food has no pictures: what the bird eats in the wild has not been studied, and the foods the article lists are those of caged birds."
+ ],
+ "parts": [
+  {
+   "part": "lead",
+   "title": "The male’s golden-orange breast",
+   "tiles": [
+    {
+     "line": {
+      "id": "lead1",
+      "say": "The grown male is canary yellow below, and his breast is a deeper golden orange.",
+      "on": [
+       "wp:Description/p1/s2",
+       "wp:Description/p1/s3"
+      ]
+     },
+     "big": true
+    },
+    {
+     "line": {
+      "id": "lead2",
+      "say": "His crown is pale green and his tail turquoise. The nape and the upper parts are turquoise blue, often with a green tinge.",
+      "on": [
+       "wp:Description/p1/s2"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "size",
+   "title": "Size and look",
+   "tiles": [
+    {
+     "figs": [
+      {
+       "kicker": "How long",
+       "stat": {
+        "id": "len",
+        "fig": "12.5",
+        "unit": "cm",
+        "as": "about 12.5 cm",
+        "on": [
+         "wp:Description/p1/s1"
+        ],
+        "q": "about"
+       }
+      }
+     ]
+    },
+    {
+     "ruler": {
+      "rows": [
+       {
+        "of": "len",
+        "label": "Its length"
+       }
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "size1",
+      "say": "A bird that lives in the same places, the rose-bellied bunting, is a little bigger.",
+      "on": [
+       "wp:Description/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "look1",
+      "say": "The grown female is greyish green above and yellow below.",
+      "on": [
+       "wp:Description/p1/s4"
+      ]
+     },
+     "more": {
+      "id": "look2",
+      "say": "Eyes are dark brown; the beak is grey, and so are the legs.",
+      "on": [
+       "wp:Description/p1/s5"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "habitat",
+   "tiles": [
+    {
+     "line": {
+      "id": "hab1",
+      "say": "Dry tropical forest and dry scrubland are its home.",
+      "on": [
+       "wp:Distribution_and_habitat/p1/s3"
+      ]
+     },
+     "more": {
+      "id": "hab2",
+      "say": "It also lives in thorny thickets, in bushy woods that drop their leaves, in clearings and at the edges of woodland.",
+      "on": [
+       "wp:Distribution_and_habitat/p1/s3"
+      ]
+     }
+    },
+    {
+     "figs": [
+      {
+       "kicker": "Lives up to a height of",
+       "stat": {
+        "id": "alt",
+        "fig": "900",
+        "unit": "m",
+        "as": "up to about 900 m",
+        "on": [
+         "wp:Distribution_and_habitat/p1/s3"
+        ],
+        "q": "about"
+       }
+      }
+     ]
+    },
+    {
+     "line": {
+      "id": "hab3",
+      "say": "Its range is patchy: in some places that look right for it, the bird is missing.",
+      "on": [
+       "wp:Distribution_and_habitat/p1/s4"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "food",
+   "tiles": [
+    {
+     "line": {
+      "id": "food1",
+      "say": "Nobody has studied what this bird eats.",
+      "on": [
+       "wp:Ecology/p1/s2"
+      ]
+     },
+     "more": {
+      "id": "food1b",
+      "say": "As a rule, buntings of its genus are seed-eaters; they eat some fruit and invertebrates as well.",
+      "on": [
+       "wp:Ecology/p1/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "food2",
+      "say": "Birds kept in captivity will eat seeds: thistle seed, hemp seed and white millet.",
+      "on": [
+       "wp:Ecology/p1/s3"
+      ]
+     },
+     "more": {
+      "id": "food2b",
+      "say": "Birds in captivity also take mealworms, ant cocoons, and apples that are hard and sweet.",
+      "on": [
+       "wp:Ecology/p1/s3"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "nesting",
+   "tiles": [
+    {
+     "figs": [
+      {
+       "kicker": "Eggs in a clutch",
+       "stat": {
+        "id": "clutch",
+        "wpw": "wp:Ecology/p1/s6",
+        "from": "three or four"
+       }
+      }
+     ]
+    },
+    {
+     "line": {
+      "id": "eggs1",
+      "say": "The eggs are greenish white, or bluish white.",
+      "on": [
+       "wp:Ecology/p1/s6"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nest1",
+      "say": "For a nest it makes a cup of dry leaves, grasses and rootlets, lined with something softer.",
+      "on": [
+       "wp:Ecology/p1/s5"
+      ]
+     },
+     "more": {
+      "id": "nest1b",
+      "say": "The cup is built in thick scrub or in a low bush.",
+      "on": [
+       "wp:Ecology/p1/s5"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "breed1",
+      "say": "They breed in May and June; that is the rainy season.",
+      "on": [
+       "wp:Ecology/p1/s4"
+      ]
+     }
+    },
+    {
+     "card": {
+      "id": "card-nest",
+      "card": "nest"
+     },
+     "label": "On the game card, the nest is:"
+    }
+   ]
+  },
+  {
+   "part": "behaviour",
+   "title": "Behaviour and voice",
+   "tiles": [
+    {
+     "line": {
+      "id": "beh1",
+      "say": "When they look for food, these birds gather in small groups; they may also go about in pairs.",
+      "on": [
+       "wp:Ecology/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "beh2",
+      "say": "Its song is a warble with a rather sad sound.",
+      "on": [
+       "wp:Description/p1/s6"
+      ]
+     },
+     "more": {
+      "id": "beh2b",
+      "say": "Other birds of its genus sing somewhat faster and draw their songs out more.",
+      "on": [
+       "wp:Description/p1/s6"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "range",
+   "map_wikipedia": [
+    {
+     "area": "MX-NAY",
+     "kind": "lives",
+     "rule": "part",
+     "word": {
+      "id": "mapw1",
+      "wpw": "wp:Distribution_and_habitat/p1/s2",
+      "from": "southern Nayarit"
+     }
+    },
+    {
+     "area": "MX-JAL",
+     "kind": "lives",
+     "rule": "named",
+     "word": {
+      "id": "mapw2",
+      "wpw": "wp:Distribution_and_habitat/p1/s2",
+      "from": "Jalisco"
+     }
+    },
+    {
+     "area": "MX-MIC",
+     "kind": "lives",
+     "rule": "named",
+     "word": {
+      "id": "mapw3",
+      "wpw": "wp:Distribution_and_habitat/p1/s2",
+      "from": "Michoacán"
+     }
+    },
+    {
+     "area": "MX-GRO",
+     "kind": "lives",
+     "rule": "named",
+     "word": {
+      "id": "mapw4",
+      "wpw": "wp:Distribution_and_habitat/p1/s2",
+      "from": "Guerrero"
+     }
+    },
+    {
+     "area": "MX-PUE",
+     "kind": "lives",
+     "rule": "part",
+     "word": {
+      "id": "mapw5",
+      "wpw": "wp:Distribution_and_habitat/p1/s2",
+      "from": "western part of Puebla"
+     }
+    }
+   ],
+   "which": {
+    "id": "which",
+    "say": "Nayarit and Puebla are filled whole, though the sentence names only the south of the one and the west of the other. Jalisco, Michoacán and Guerrero are filled whole as well.",
+    "on": [
+     "wp:Distribution_and_habitat/p1/s2"
+    ]
+   },
+   "map_note": {
+    "text": "Filled only for a sentence of Wikipedia’s. Mexico, the bird’s one country, is filled in its parts only: the five states the legend lists. Two of them are filled whole for a part that the sentence names, Nayarit for its south and Puebla for its west. Chiapas, where the second line below ends the range, is not filled.",
+    "of": [
+     "mapw1",
+     "mapw2",
+     "mapw3",
+     "mapw4",
+     "mapw5",
+     "rng1",
+     "rng2",
+     "rng2b"
+    ]
+   },
+   "tiles": [
+    {
+     "line": {
+      "id": "rng1",
+      "say": "It lives in Mexico and nowhere else.",
+      "on": [
+       "wp:Distribution_and_habitat/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "rng2",
+      "say": "On the Pacific coast its range takes in the south of Nayarit, then Jalisco, Michoacán and Guerrero, and goes on to the west of Chiapas.",
+      "on": [
+       "wp:Distribution_and_habitat/p1/s2"
+      ]
+     },
+     "more": {
+      "id": "rng2b",
+      "say": "Away from the sea, it reaches as far as the west of Puebla.",
+      "on": [
+       "wp:Distribution_and_habitat/p1/s2"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "conservation",
+   "tiles": [
+    {
+     "status": {
+      "id": "status",
+      "wd": "P141"
+     }
+    },
+    {
+     "line": {
+      "id": "con1",
+      "say": "Its range is wide, and there are many of these birds in all.",
+      "on": [
+       "wp:Status/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "con2",
+      "say": "No special threat to it has been found, and its numbers seem to be steady.",
+      "on": [
+       "wp:Status/p1/s2"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "fun",
+   "facts": [
+    {
+     "head": {
+      "id": "ff1",
+      "say": "In 1941 the bird was brought to Oahu, one of the islands of Hawaii.",
+      "on": [
+       "wp:Distribution_and_habitat/p1/s6"
+      ]
+     },
+     "more": {
+      "id": "ff1b",
+      "say": "It never settled there, and by 1952 it had died out on the island.",
+      "on": [
+       "wp:Distribution_and_habitat/p1/s6"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff2",
+      "say": "It is more common where the forest has grown back than in forest that was never disturbed.",
+      "on": [
+       "wp:Distribution_and_habitat/p1/s5"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "names",
+   "tiles": [
+    {
+     "line": {
+      "id": "nam1",
+      "say": "Its scientific name is Passerina leclancherii.",
+      "on": [
+       "wp:lead/p1/s1"
+      ]
+     },
+     "more": {
+      "id": "nam1b",
+      "say": "Scientists put it in the family Cardinalidae, among the passerine birds.",
+      "on": [
+       "wp:lead/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam2",
+      "say": "The rose-bellied bunting shares the first half of that name: it is Passerina rositae.",
+      "on": [
+       "wp:lead/p1/s1",
+       "wp:Description/p1/s1"
+      ]
+     }
+    }
+   ]
+  }
+ ],
+ "candidates": [
+  {
+   "say": "The range covers about 276,000 of a unit that the article writes as km.",
+   "on": [
+    "wp:Distribution_and_habitat/p1/s2"
+   ],
+   "why": "the sentence calls the number an area and gives it a unit of length; a figure stands on a page only as its sentence writes it, and “276,000 km” would be wrong as an area"
+  },
+  {
+   "say": "Its natural habitats are dry forest and dry shrubland, tropical or subtropical.",
+   "on": [
+    "wp:lead/p1/s2"
+   ],
+   "why": "the opening’s list of habitats says the same as the fuller sentence under Distribution and habitat, which Habitat rests on; that one says tropical only"
+  },
+  {
+   "say": "The Red List’s body gives its wide range and its large numbers as the grounds of the status.",
+   "on": [
+    "wp:lead/p1/s3",
+    "wp:Status/p1/s2"
+   ],
+   "why": "the status is Wikidata’s alone on a page; the range and the numbers stand as lines of Conservation"
+  },
+  {
+   "say": "Nobody has studied what this bird eats.",
+   "on": [
+    "wp:Ecology/p1/s2"
+   ],
+   "why": "weighed as a fun fact; it stands in Food, where the lines after it need it, and a fun fact is not said twice"
+  }
+ ],
+ "not_found": [
+  {
+   "id": "nf-weight",
+   "what": "weight",
+   "none": "a weight that this page may show.",
+   "looked": "Wikipedia, “Orange-breasted bunting”, the revision of 17 October 2026: no sentence, list, table, caption or box gives one. Wikidata, item Q1049605, as it stood on 30 November 2026: one mass, 13.5 gram, whose only source is a work that this site links and never copies; so this page does not show it."
+  },
+  {
+   "id": "nf-span",
+   "what": "wingspan",
+   "none": "a wingspan.",
+   "looked": "Wikipedia, “Orange-breasted bunting”, the revision of 17 October 2026: no sentence, list, table, caption or box gives one. Wikidata, item Q1049605, as it stood on 30 November 2026: no wingspan."
+  }
+ ],
+ "doubts": [
+  "Whose colours: the sentence on the yellow underparts and the golden-orange breast names no sex. It follows the sentence on the adult male and comes before the one on the adult female, so the page tells it of the male and cites both sentences.",
+  "The height: the sentence hedges twice (up to, and about). The figure shows “about 900 m” under a name that says “up to”; the box behind it gives the words as the sentence has them.",
+  "The clutch: the article writes it in words, and the stretch from the number to the word for the eggs is longer than a figure’s box may hold; so it stands as Wikipedia’s own three words. Wikidata’s “litter size” of 3 and its mass of 13.5 gram both cite the Handbook of the Birds of the World, a work this site links and never copies; neither is shown.",
+  "The area of the range: the article gives about 276,000 with the unit km, where square kilometres must be meant. Not shown.",
+  "The habitat: the opening has dry forest and dry shrubland of the tropics or the subtropics; the part on distribution has dry forest of the tropics and arid scrubland. The page follows the second.",
+  "The map rests on one sentence. Filled, each as “lives”: Nayarit (the sentence names its south; clause part), Jalisco, Michoacán and Guerrero (named), Puebla (the sentence names its western part, as the inland end of the range; clause part; it joins Guerrero on the map). Mexico is not filled whole, though two sentences call the bird endemic to it: where a sentence names parts that the map’s set has, the parts are filled.",
+  "Not filled: Chiapas. The sentence names its west as the far end of the range; Oaxaca, which lies between Guerrero and Chiapas, is not named, so Chiapas would stand apart from the other fills, and an end of a range that stands apart is not filled. Oaxaca is not filled either: no sentence names it. The line under the map says that Chiapas is not filled and does not say why: a second reader in round 601 would not pass the reason, which the sentence itself does not give. Hawaii is not filled: the birds taken to Oahu in 1941 never settled and were gone by 1952.",
+  "The food: the article says nobody has studied what this species eats, tells what its genus eats in general and what caged birds accept. The page says each as what it is and shows no food pictures, which would read as the wild bird’s food.",
+  "The status is of the Red List’s edition 2021.3, as Wikidata holds it; the article says least concern too, in two sentences, and names no year.",
+  "The card: it prints a bowl for the nest, and the article describes a cup; the two agree. The card’s continents (Central America, South America) do not fit a bird found only in Mexico; the page shows the card’s nest alone.",
+  "The song: the article compares it with the songs of the other birds of the genus (slower, less drawn out); the page turns the comparison round."
+ ],
+ "status_read": [
+  {
+   "on": "wp:lead/p1/s3",
+   "why": "the same status as Wikidata’s (least concern); the sentence names no year"
+  },
+  {
+   "on": "wp:Status/p1/s2",
+   "why": "the same status as Wikidata’s (least concern); the sentence names no year"
+  },
+  {
+   "on": "wp:Distribution_and_habitat/p1/s6",
+   "why": "no Red List status: the sentence tells of birds taken to an island of Hawaii in 1941 that were gone from it by 1952; it names no category of the Red List and no year of a listing"
+  }
+ ]
+}

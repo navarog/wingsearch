@@ -1,0 +1,26 @@
+{
+ "bird": "Ceratopipra erythrocephala",
+ "files": {
+  "sections/wikipedia/Golden-headed_manakin.html": {
+   "url": "https://en.wikipedia.org/wiki/Golden-headed_manakin",
+   "fetched": "2026-12-07T12:49:39Z",
+   "bytes": 140554,
+   "sha256": "b2c773b23aedb74b0ffbd5a7b8d164688b1441b87130842078685a025eb05361",
+   "licence": "CC BY-SA 4.0"
+  },
+  "sections/wikidata/Q27075189.json": {
+   "url": "https://www.wikidata.org/wiki/Special:EntityData/Q27075189.json",
+   "fetched": "2026-12-05T05:31:36Z",
+   "bytes": 115504,
+   "sha256": "d913c0bc3b56610ae84eec4a5b47446523f7a911e1379985450e736c01ebff38",
+   "licence": "CC0 1.0"
+  },
+  "sections/wikidata/Q27075189.html": {
+   "url": "https://www.wikidata.org/wiki/Q27075189",
+   "fetched": "2026-12-07T12:50:06Z",
+   "bytes": 417860,
+   "sha256": "b64064f21217c09823fa297da9750c12f0bdfdec519b3d14675b12657554818d",
+   "licence": "CC0 1.0"
+  }
+ }
+}

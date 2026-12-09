@@ -1,0 +1,679 @@
+{
+ "bird": "Leucopsar rothschildi",
+ "slug": "bali-starling",
+ "name": "Bali Starling",
+ "sources": {
+  "wikipedia": "Bali_starling",
+  "wikidata": "Q756868"
+ },
+ "why": [
+  "The article’s plainest claim for the bird is that Bali has no other backboned animal of its own, and most of its length tells how few are left and what people do about it. So the lead is Bali’s own bird, with the emblem, the coin and the count of 2020, and Conservation sets the three numbers of Nusa Penida on one ruler.",
+  "The bird has no book and no picture: the page rests on the article, on the item’s status, its habitats and its island, and on the card’s nest. Its map is filled for one sentence that names the north-west of Bali, by the clause of a part; the small islands off Bali have no area in the map’s set."
+ ],
+ "parts": [
+  {
+   "part": "lead",
+   "title": "Bali’s own bird",
+   "tiles": [
+    {
+     "line": {
+      "id": "lead1",
+      "say": "Bali, an island of Indonesia, has just one animal with a backbone that lives nowhere else: this starling.",
+      "on": [
+       "wp:Distribution_and_habitat/p1/s1"
+      ]
+     },
+     "big": true
+    },
+    {
+     "line": {
+      "id": "lead2",
+      "say": "In 1991 it was made Bali’s animal emblem.",
+      "on": [
+       "wp:Distribution_and_habitat/p1/s2"
+      ]
+     },
+     "more": {
+      "id": "lead2b",
+      "say": "It appears on Indonesia’s 200-rupiah coin.",
+      "on": [
+       "wp:Distribution_and_habitat/p1/s3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "lead3",
+      "say": "In 2020 it was assumed that fewer than 50 grown birds lived in the wild.",
+      "on": [
+       "wp:lead/p1/s5"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "size",
+   "title": "Size and look",
+   "tiles": [
+    {
+     "figs": [
+      {
+       "kicker": "How long",
+       "stat": {
+        "id": "len",
+        "fig": "25",
+        "unit": "cm",
+        "as": "around 25 centimetres",
+        "on": [
+         "wp:Description/p1/s1"
+        ],
+        "q": "about"
+       },
+       "whose": "Medium-large, as starlings go."
+      }
+     ]
+    },
+    {
+     "line": {
+      "id": "look1",
+      "say": "Nearly all of it is white; the tips of its wings and of its tail are black.",
+      "on": [
+       "wp:Description/p1/s2"
+      ]
+     },
+     "more": {
+      "id": "look1b",
+      "say": "It has a long crest that droops.",
+      "on": [
+       "wp:Description/p1/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "look2",
+      "say": "The bare skin round its eyes is blue, its bill brown and yellow, its legs greyish.",
+      "on": [
+       "wp:lead/p1/s3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "look3",
+      "say": "Male and female look much alike, but his crest is longer than hers.",
+      "on": [
+       "wp:Description/p1/s4"
+      ]
+     },
+     "more": {
+      "id": "look3b",
+      "say": "A bird that looks like it, the black-winged myna, has a shorter crest, far more black on its wings and tail, and a yellow ring of bare skin round the eye.",
+      "on": [
+       "wp:Description/p1/s5"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "habitat",
+   "tiles": [
+    {
+     "line": {
+      "id": "hab1",
+      "say": "Wikidata lists three kinds of home for it: forest, savanna and shrubland.",
+      "on": [
+       "wd:P2974:1",
+       "wd:P2974:2",
+       "wd:P2974:3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "hab2",
+      "say": "Where it lives wild it is hard to notice: it uses the treetops as cover.",
+      "on": [
+       "wp:Behaviour_and_ecology/p1/s1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "food",
+   "tiles": [
+    {
+     "line": {
+      "id": "food1",
+      "say": "Its food includes insects and worms as well as seeds and fruit.",
+      "on": [
+       "wp:Behaviour_and_ecology/p2/s1"
+      ]
+     }
+    },
+    {
+     "tiles": [
+      {
+       "icon": "delapouite/cherry",
+       "word": {
+        "id": "eat1",
+        "wpw": "wp:Behaviour_and_ecology/p2/s1",
+        "from": "fruit"
+       }
+      },
+      {
+       "icon": "delapouite/grain",
+       "word": {
+        "id": "eat2",
+        "wpw": "wp:Behaviour_and_ecology/p2/s1",
+        "from": "seeds"
+       }
+      },
+      {
+       "icon": "delapouite/flying-beetle",
+       "word": {
+        "id": "eat3",
+        "wpw": "wp:Behaviour_and_ecology/p2/s1",
+        "from": "insects"
+       }
+      }
+     ],
+     "tiles_note": "A flying beetle stands for “insects”."
+    },
+    {
+     "line": {
+      "id": "food2",
+      "say": "After one release, the freed birds plainly have new places to find fruit, and many kinds of insects, close by: a healthy, full diet for them and their young.",
+      "on": [
+       "wp:Sibang,_Central_Bali/p2/s5",
+       "wp:Sibang,_Central_Bali/p2/s6"
+      ]
+     },
+     "more": {
+      "id": "food2b",
+      "say": "They often go back to the site where the birds are bred, and get food and water there.",
+      "on": [
+       "wp:Sibang,_Central_Bali/p2/s5"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "nesting",
+   "tiles": [
+    {
+     "figs": [
+      {
+       "kicker": "Eggs in a clutch",
+       "stat": {
+        "id": "clutch",
+        "fig": "2–3",
+        "unit": "eggs",
+        "as": "two or three eggs",
+        "on": [
+         "wp:Breeding/p1/s2"
+        ]
+       }
+      }
+     ]
+    },
+    {
+     "line": {
+      "id": "court1",
+      "say": "The breeding season is Bali’s rainy season. Then the males call loudly and bob up and down to draw a female to them.",
+      "on": [
+       "wp:Breeding/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nest1",
+      "say": "The nest is in a hole in a tree.",
+      "on": [
+       "wp:Breeding/p1/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "eggs1",
+      "say": "The female lays the eggs, and it is she who sits on them.",
+      "on": [
+       "wp:Breeding/p1/s2"
+      ]
+     },
+     "more": {
+      "id": "eggs1b",
+      "say": "Once the chicks have hatched, father and mother alike bring them food at the nest.",
+      "on": [
+       "wp:Breeding/p1/s3"
+      ]
+     }
+    },
+    {
+     "card": {
+      "id": "card-nest",
+      "card": "nest"
+     },
+     "label": "On the game card, the nest is:"
+    }
+   ]
+  },
+  {
+   "part": "behaviour",
+   "tiles": [
+    {
+     "line": {
+      "id": "beh1",
+      "say": "Unlike other starlings, it usually comes down to the ground only for a drink or for things to build its nest with.",
+      "on": [
+       "wp:Behaviour_and_ecology/p1/s1"
+      ]
+     },
+     "more": {
+      "id": "beh1b",
+      "say": "That seems to be its answer to a danger: out in the open, predators notice it easily.",
+      "on": [
+       "wp:Behaviour_and_ecology/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "beh2",
+      "say": "Young birds often gather in groups. That helps them to find food and to keep watch for predators.",
+      "on": [
+       "wp:Behaviour_and_ecology/p1/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "beh3",
+      "say": "It chatters sharply in a variety of calls and also gives an emphatic tweet.",
+      "on": [
+       "wp:Behaviour_and_ecology/p1/s3"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "range",
+   "map_wikipedia": [
+    {
+     "area": "ID-BA",
+     "kind": "lives",
+     "rule": "part",
+     "word": {
+      "id": "mapw1",
+      "wpw": "wp:Distribution_and_habitat/p1/s1",
+      "from": "northwest Bali"
+     }
+    }
+   ],
+   "which": {
+    "id": "which",
+    "say": "Bali is filled whole, though the sentence names only its north-west and the islands off its shore.",
+    "on": [
+     "wp:Distribution_and_habitat/p1/s1"
+    ]
+   },
+   "map_note": {
+    "text": "Filled only for a sentence of Wikipedia’s. Of Indonesia, Bali alone is filled, and it is filled whole: the sentence names the north-west of the island. Nusa Penida, Nusa Ceningan and Nusa Lembongan, named in the lines below, have no fill of their own.",
+    "of": [
+     "mapw1",
+     "rng1",
+     "rng2",
+     "rng3",
+     "rng3b"
+    ]
+   },
+   "tiles": [
+    {
+     "line": {
+      "id": "rng1",
+      "say": "It lives only in the north-west of Bali and on the islands off Bali’s shore.",
+      "on": [
+       "wp:Distribution_and_habitat/p1/s1",
+       "wd:P183"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "rng2",
+      "say": "In 2018 wild birds lived at three places on Bali: West Bali National Park; Nusa Penida, a small island of Bali’s; and the Begawan Foundation’s site at Melinggih Kelod in Payangan, where birds are bred and set free.",
+      "on": [
+       "wp:Status_and_conservation/p2/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "rng3",
+      "say": "A population now lives on Nusa Penida and on Nusa Ceningan and Nusa Lembongan, its sister islands. They lie 14 km from Bali’s south-east coast.",
+      "on": [
+       "wp:Nusa_Penida_island/p1/s1"
+      ]
+     },
+     "more": {
+      "id": "rng3b",
+      "say": "By 2009, watching the birds set free there suggested that they had spread over Penida; on Lembongan and Ceningan, too, a few were breeding.",
+      "on": [
+       "wp:Nusa_Penida_island/p2/s3"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "conservation",
+   "tiles": [
+    {
+     "status": {
+      "id": "status",
+      "wd": "P141"
+     },
+     "also": {
+      "id": "status-wp",
+      "say": "CITES has the bird in its Appendix I.",
+      "on": [
+       "wp:Status_and_conservation/p1/s3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "con1",
+      "say": "The wild birds have been near to dying out since 1994 at least.",
+      "on": [
+       "wp:Status_and_conservation/p1/s1"
+      ]
+     },
+     "more": {
+      "id": "con1b",
+      "say": "For 2015, fewer than 100 grown birds were assumed to be wild; about 1,000 were believed to be alive in captivity.",
+      "on": [
+       "wp:Status_and_conservation/p1/s2"
+      ]
+     }
+    },
+    {
+     "ruler": {
+      "rows": [
+       {
+        "label": "Set free on Nusa Penida, 2006–2007",
+        "stat": {
+         "id": "np-freed",
+         "fig": "64",
+         "unit": "birds",
+         "as": "64 individuals",
+         "on": [
+          "wp:Nusa_Penida_island/p2/s2"
+         ]
+        }
+       },
+       {
+        "label": "Reckoned to be there by 2015, at least",
+        "stat": {
+         "id": "np-due",
+         "fig": "200",
+         "unit": "birds",
+         "as": "at least 200 birds",
+         "on": [
+          "wp:Nusa_Penida_island/p3/s2"
+         ]
+        }
+       },
+       {
+        "label": "Seen wild on Penida and Lembongan, early 2015",
+        "other": true,
+        "stat": {
+         "id": "np-seen",
+         "fig": "15",
+         "unit": "birds",
+         "as": "less than 15 birds",
+         "on": [
+          "wp:Nusa_Penida_island/p3/s1"
+         ],
+         "q": "under"
+        }
+       }
+      ],
+      "note": "Set free and seen are counts; the middle row is a reckoning of how many there should have been, allowing for natural deaths. The article takes the gap as a sign that illegal trade in wildlife hits these birds hard."
+     }
+    },
+    {
+     "line": {
+      "id": "con2",
+      "say": "Trade is strictly controlled, even in birds bred in captivity. Yet captive birds that came from the black market are reckoned at double the number that the captive breeding programmes got by lawful means.",
+      "on": [
+       "wp:Status_and_conservation/p1/s4",
+       "wp:Status_and_conservation/p1/s6"
+      ]
+     },
+     "more": {
+      "id": "con2b",
+      "say": "With two pairs, the Begawan Foundation started breeding the bird in 1999; in 2005 it had 97.",
+      "on": [
+       "wp:Nusa_Penida_island/p2/s1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "fun",
+   "facts": [
+    {
+     "head": {
+      "id": "ff1",
+      "say": "On a “breeding loan”, twelve breeders each got 15 males and 15 females. Each had to pledge a cow, in case every bird died.",
+      "on": [
+       "wp:Bali_starling_breeding_program/p1/s1",
+       "wp:Bali_starling_breeding_program/p1/s2"
+      ]
+     },
+     "more": {
+      "id": "ff1b",
+      "say": "A tenth of the young must be set free in West Bali National Park. The breeder may sell the others.",
+      "on": [
+       "wp:Bali_starling_breeding_program/p1/s3"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff2",
+      "say": "For many years a group called FNPF worked with the 40 or more villages on Nusa Penida and on its two sister islands. Every village was won over to pass a traditional rule that protects birds, which in effect removed the threat of poachers.",
+      "on": [
+       "wp:Nusa_Penida_island/p1/s1",
+       "wp:Nusa_Penida_island/p1/s2",
+       "wp:Nusa_Penida_island/p1/s3"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff3",
+      "say": "In June 2014 Dr. Jane Goodall, who was visiting Bali, helped to set two of these starlings free.",
+      "on": [
+       "wp:Sibang,_Central_Bali/p3/s3",
+       "wp:Sibang,_Central_Bali/p3/s1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "names",
+   "tiles": [
+    {
+     "line": {
+      "id": "nam1",
+      "say": "Other names for it are Bali myna, Bali mynah and Rothschild’s mynah. Local people call it jalak Bali.",
+      "on": [
+       "wp:lead/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam2",
+      "say": "Erwin Stresemann, a German bird scientist, described it for science in 1912, from a female bird collected on Bali.",
+      "on": [
+       "wp:Taxonomy_and_systematics/p1/s1"
+      ]
+     },
+     "more": {
+      "id": "nam2b",
+      "say": "The name rothschildi honours Walter Rothschild, who had let Stresemann study birds in his museum at Tring in England.",
+      "on": [
+       "wp:Taxonomy_and_systematics/p1/s4",
+       "wp:Taxonomy_and_systematics/p1/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam3",
+      "say": "He made a new genus for it, Leucopsar: Ancient Greek leukos, “white”, joined to psar, “starling”. It is still the only species in that genus.",
+      "on": [
+       "wp:Taxonomy_and_systematics/p1/s2",
+       "wp:Taxonomy_and_systematics/p1/s3",
+       "wp:Taxonomy_and_systematics/p1/s5"
+      ]
+     }
+    }
+   ]
+  }
+ ],
+ "candidates": [
+  {
+   "say": "In November 2018 a village made it a local law that nobody may shoot, trap or hunt the bird there; whoever is caught pays 10,000,000 rupiah.",
+   "on": [
+    "wp:Melinggih_Kelod,_Payangan/p1/s4",
+    "wp:Melinggih_Kelod,_Payangan/p1/s5",
+    "wp:Melinggih_Kelod,_Payangan/p1/s6"
+   ],
+   "why": "much like the fun fact on the villages of Nusa Penida; three fun facts are the most a page holds"
+  },
+  {
+   "say": "By 2009 the birds set free on Nusa Penida seemed to have grown to a hundred or more.",
+   "on": [
+    "wp:Nusa_Penida_island/p2/s3"
+   ],
+   "why": "the article writes the number with a plus sign before it, which is no clear figure; the ruler keeps the three numbers that are plain"
+  },
+  {
+   "say": "In 2011 the breeding programme was given 23 birds: three by a bird park, twenty by zoos of Europe, to bring in new blood.",
+   "on": [
+    "wp:Sibang,_Central_Bali/p1/s3",
+    "wp:Sibang,_Central_Bali/p1/s4"
+   ],
+   "why": "a detail of one programme; Conservation has its four tiles"
+  },
+  {
+   "say": "In November 2012 four pairs were set free at Sibang, each bird with a ring to know it by.",
+   "on": [
+    "wp:Sibang,_Central_Bali/p2/s1",
+    "wp:Sibang,_Central_Bali/p2/s4"
+   ],
+   "why": "left out for length; Food tells what the birds of that release found to eat, without the place"
+  },
+  {
+   "say": "The foundation expects to set about ten birds free each year, taken from different breeders so that the wild birds are not all close kin.",
+   "on": [
+    "wp:Nusa_Penida_island/p2/s5",
+    "wp:Nusa_Penida_island/p2/s6"
+   ],
+   "why": "a plan, not a count; and the sentence stands before the move of 2010 away from the island"
+  },
+  {
+   "say": "Pittsburgh’s National Aviary keeps one pair, as part of a breeding plan for zoos.",
+   "on": [
+    "wp:Bali_starling_breeding_program/p1/s4"
+   ],
+   "why": "two captive birds far from Bali; nothing a child would ask first"
+  },
+  {
+   "say": "Its nearest relatives seem to be the starlings of the genus Sturnia, the brahminy starling among them.",
+   "on": [
+    "wp:Taxonomy_and_systematics/p1/s6"
+   ],
+   "why": "a sentence on how genera were split, hard to say plainly"
+  },
+  {
+   "say": "Private people cannot as a rule get the bird lawfully, but skilled bird keepers may join a breeding programme and so keep it.",
+   "on": [
+    "wp:Status_and_conservation/p1/s4",
+    "wp:Status_and_conservation/p1/s5"
+   ],
+   "why": "left out for length; the line on trade says that it is strictly controlled"
+  },
+  {
+   "say": "Since late 2017 a village at Payangan has had a programme in which its people breed the birds and are to guard them in the wild.",
+   "on": [
+    "wp:Melinggih_Kelod,_Payangan/p1/s2",
+    "wp:Melinggih_Kelod,_Payangan/p1/s3"
+   ],
+   "why": "told in the article as a plan and a hope; the Range names the place"
+  },
+  {
+   "say": "It is a stocky bird.",
+   "on": [
+    "wp:lead/p1/s1"
+   ],
+   "why": "Size and look has its four tiles"
+  }
+ ],
+ "not_found": [
+  {
+   "id": "nf-weight",
+   "what": "weight",
+   "none": "a weight.",
+   "looked": "Wikipedia, “Bali starling”, the revision of 31 October 2026: no sentence gives one, and no list, table, caption or box of the article does. Wikidata, item Q756868, as it stood on 15 November 2026: no mass."
+  },
+  {
+   "id": "nf-span",
+   "what": "wingspan",
+   "none": "a wingspan.",
+   "looked": "Wikipedia, “Bali starling”, the revision of 31 October 2026: no sentence gives one, and no list, table, caption or box of the article does. Wikidata, item Q756868, as it stood on 15 November 2026: no wingspan."
+  }
+ ],
+ "doubts": [
+  "The length: the article’s opening has the bird up to 25 cm long, its part on the look around 25 centimetres. The figure on the page is the second, with its “about”.",
+  "The legs: the opening calls them greyish; the sentence on the look can be read to put blue bare skin on the legs as well as round the eyes. The page follows the opening.",
+  "Where it lives: two sentences keep the bird to the north-west of Bali with the islands off it, and Wikidata has it as a bird of Bali Island alone; the three wild places of 2018 take in Nusa Penida, which lies to Bali’s south-east, and a release site at Payangan. The page tells both, each with its sentence.",
+  "The counts of wild birds: fewer than 50 adults for 2020 in the opening, fewer than 100 for 2015 (with about 1,000 in captivity) further down. Both are shown, each with its year. They are lines and not figures: the sentences count adults, which is no unit word a figure may carry.",
+  "Nusa Penida: 64 set free in 2006 and 2007, a number written with a plus sign for 2009 (not shown), fewer than 15 seen in early 2015 on that island and Nusa Lembongan together (the row’s name says both islands), and a reckoning of at least 200 that should have been there. The three plain numbers stand on one ruler; “at least” is kept in the row’s name.",
+  "The status is the Red List’s of edition 2021.3, as Wikidata holds it (critically endangered). The article says the same twice and names no year of a listing; its listing of another kind, the appendix of CITES, stands in the status tile’s second line.",
+  "The habitats are Wikidata’s three (forest, savanna, shrubland), each with the Red List’s edition 2023.1 as its source; the article has no sentence on the kind of country, only the treetops. The card prints forest and grassland; a page shows only the card’s nest.",
+  "The map rests on one sentence. Filled: Bali (the province of the map’s set), under Lives, by the clause of a part, for the words that name its north-west. Indonesia is not filled whole: the sentences name a part of it that the set has. Nusa Penida, Nusa Ceningan and Nusa Lembongan are no areas of the set.",
+  "Not filled: West Java, named as the seat of an association that lent birds to breeders; Pennsylvania, named for one captive pair; England and Europe, named for a museum and for zoos. None is a place of the bird in the wild.",
+  "The food pictures: the build holds no picture of a worm; worms are said in the line. The cherries under “fruit” have yet to be held against that word by a reader of pictures (the same picture was read as a stand-in under “Fruit” and “fruits”); if they are a stand-in here too, the line under the pictures should name them.",
+  "The line of Food on what freed birds find to eat first named Sibang, the place of the release. A second reader (round 603) would not pass the place: the sentence on the diet names none, and only the sentences between tie it to that release. The line now says “one release” and rests on the two neighbouring sentences.",
+  "The article’s name in Balinese script and its two Greek words in Greek letters are not shown; the Greek words stand in Latin letters, as the article also writes them.",
+  "The card prints a wingspan of 28 cm; neither the article nor the item gives a wingspan or a weight."
+ ],
+ "status_read": [
+  {
+   "on": "wp:lead/p1/s5",
+   "why": "the same status as Wikidata’s (critically endangered); the year it names, 2020, is that of a count of wild birds, not of a listing"
+  },
+  {
+   "on": "wp:Status_and_conservation/p1/s1",
+   "why": "the same status as Wikidata’s (critically endangered); 1994 says since when the wild birds have been near their end, not when the bird was listed"
+  },
+  {
+   "on": "wp:Sibang,_Central_Bali/p1/s4",
+   "why": "the status word is part of the name of a programme of Europe’s zoos; the sentence states no status of this bird"
+  }
+ ]
+}

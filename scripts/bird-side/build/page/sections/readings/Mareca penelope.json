@@ -1,0 +1,1106 @@
+{
+ "about": "A second reader’s verdict on every line, note, title and name of a page in sections. Each reading is held to the very words read: “key_sha256” is the SHA-256 of the line, then “ ⟵ ”, then the words it rests on joined by “ ¦ ” (sections.reading_key); the generator makes those words anew from the pinned sources and looks the hash up. “rests_on” names where those words stand. The grounds themselves are not kept (they may be sentences of Wikipedia’s); a reader’s note is kept with any row of five words or more of such a sentence cut short. Written by tools/sections_readings.py.",
+ "readings": [
+  {
+   "bird": "Mareca penelope",
+   "fact": "lead1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The male wigeon whistles. An 1899 book writes his call “whēē-yoŭ” and calls it shrill; the female, it says, utters a low purr or croak.",
+   "key_sha256": "d56dcc353c8605627a11b9e7cd3df66cb87bdc345ca621ed59fe0b3f30a8a288",
+   "note": "The book says \"The call-note of the male is a shrill whistling whēē-yoŭ\" and \"the female utters a low purr or croak\". It is an 1899 book, as the line says.",
+   "rests_on": [
+    "voice1"
+   ]
+  },
+  {
+   "bird": "Mareca penelope",
+   "fact": "lead1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "From that call, the book says, come two local names: “Whew Duck” and “Whewer”.",
+   "key_sha256": "72b22e04e4127630ce5d9cfdd5b66cbdbeda01145a3d151bbf10b424d94a5f61",
+   "note": "The book says \"whence the local names “Whew Duck” and “Whewer”\", so both names come from the call.",
+   "rests_on": [
+    "voice1"
+   ]
+  },
+  {
+   "bird": "Mareca penelope",
+   "fact": "lead2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It is a vocal species. The male’s whistle is distinctive and sounds something like “pjiew pjiew”; the female’s low growl can be written “rawr”.",
+   "key_sha256": "b9c4aa2fe0a54f80d6f2b86406ca80d71fce72138dea724b5e0a0c961ab06be8",
+   "note": "The sentence says \"vocal species\", \"distinctive whistle that […]\\\"\" and \"low growling sound […]\\\"\". The line keeps the hedges.",
+   "rests_on": [
+    "wp:Behaviour_and_habitat/p1/s6"
+   ]
+  },
+  {
+   "bird": "Mareca penelope",
+   "fact": "len",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "How long: 42–52 cm",
+   "key_sha256": "6e0e0894edbc74d7f6e7bfae3f178ebd2e4ccc3d27819c93b2f311ba70bb41d1",
+   "note": "The sentence says \"42–52 cm […]\".",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Mareca penelope",
+   "fact": "span",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wings spread: 71–80 cm",
+   "key_sha256": "9bb706b648bdba57ecdf74060bcb2fa60dd3a4f8380062fc0f5a487c904a92ce",
+   "note": "The sentence says \"71–80 cm […]\", so the figure is the wingspan.",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Mareca penelope",
+   "fact": "weight",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "How heavy: 500–1,073 g",
+   "key_sha256": "1832a9a36c6ec648a9118777edb2c4366e02c7bea5e8253343cd70dd7b47c662",
+   "note": "The sentence says \"a weight of […]\".",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Mareca penelope",
+   "fact": "look1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The breeding male’s head is chestnut with a creamy crown, his breast pink, his belly white. Back and flanks are grey, the rear end black, and a bright white patch shows on the upper wings.",
+   "key_sha256": "8c77867ac8d374af1d0b0f86cff72c84bfb17cb9a4bb4bec07685ee6107f13ac",
+   "note": "The grounds give \"grey flanks and […]\" and \"pink breast, white […]\".",
+   "rests_on": [
+    "wp:Description/p1/s2",
+    "wp:Description/p1/s3"
+   ]
+  },
+  {
+   "bird": "Mareca penelope",
+   "fact": "look1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In eclipse, his non-breeding plumage, the male is more like the female. An 1899 book dates the change to early July.",
+   "key_sha256": "758031e74dfde0280974909976ba590c3aa63a14ccb47d9bf0ab0a6a72bdd68b",
+   "note": "The article says \"In non-breeding […]\". The 1899 book says \"Early in July a plumage like that of the female is assumed\".",
+   "rests_on": [
+    "wp:Description/p1/s4",
+    "size3"
+   ]
+  },
+  {
+   "bird": "Mareca penelope",
+   "fact": "look2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Light brown is the female’s colour; her plumage is similar to a female American wigeon’s.",
+   "key_sha256": "f8516e7b76a78079425f88a222d814d1e165443618bd22412313f52eb10fe241",
+   "note": "The sentence says \"The female is […]\".",
+   "rests_on": [
+    "wp:Description/p1/s5"
+   ]
+  },
+  {
+   "bird": "Mareca penelope",
+   "fact": "look2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1899 book finds her smaller, mottled with greyish-brown above and buffish-white below.",
+   "key_sha256": "0f0597604983423762c03c5b6e2a2bc314235b3bd1f13f1f02bed453cf45f5cb",
+   "note": "The 1899 book says \"The female is smaller; the upper parts are mottled with greyish-brown\" and \"the under parts are buffish-white\".",
+   "rests_on": [
+    "size4"
+   ]
+  },
+  {
+   "bird": "Mareca penelope",
+   "fact": "hab1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Open wetlands are its home: wet grassland, for example, or marsh where some taller plants grow.",
+   "key_sha256": "eec0e84b2646ed29bb897521eb3b841bec420c19d6b5525ab7ff8be68152dbc6",
+   "note": "Matches \"a bird of […]\"; the examples stay examples.",
+   "rests_on": [
+    "wp:Behaviour_and_habitat/p1/s1"
+   ]
+  },
+  {
+   "bird": "Mareca penelope",
+   "fact": "hab2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1899 book on British birds has the bulk arriving on the coasts from the middle of October onwards, and immense numbers often in sheltered bays and tidal waters until the end of February.",
+   "key_sha256": "2de7c82f64eff9238c0d9b5d3f0fcc78da634b32ae3ce975805b594adf1c5722",
+   "note": "Follows \"the bulk of the immigrants arrive from the middle of October onwards, and immense numbers are often to be found in sheltered bays and tidal waters until the end of February\", and keeps the hedge \"often\". The source and year (Saunders, 1899) are right.",
+   "rests_on": [
+    "range1"
+   ]
+  },
+  {
+   "bird": "Mareca penelope",
+   "fact": "food1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its usual way to feed is to dabble for plants or to graze, and it grazes very readily.",
+   "key_sha256": "f3908735515d85b88cfda5f043148ff65a2f44bab478f27218d78bf32930b656",
+   "note": "Restates \"It usually feeds […]\" and keeps \"usually\".",
+   "rests_on": [
+    "wp:Behaviour_and_habitat/p1/s2"
+   ]
+  },
+  {
+   "bird": "Mareca penelope",
+   "fact": "food2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1899 book: birds that have just arrived, if left undisturbed, feed by day on water plants and grass. After November they turn nocturnal and live largely on what the book names Zostera marina.",
+   "key_sha256": "32b20cec1161c1e86ee4f1f97f35b491762f93a981638489a1388d28e66bb371",
+   "note": "Follows \"On their arrival the birds, when undisturbed, feed by day on aquatic plants and grass, but after November they become nocturnal, and subsist largely upon Zostera marina\"; the hedge \"largely\" is kept.",
+   "rests_on": [
+    "food1"
+   ]
+  },
+  {
+   "bird": "Mareca penelope",
+   "fact": "eggs1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1899 book gives the eggs’ measurements as “2·3 by 1·5 in.”, that is, in inches.",
+   "key_sha256": "495026d174e0adf66f33a0cae12c13bb0c57aebbce1177b92b0a990d3b5d653d",
+   "note": "Quotes \"measurements 2·3 by 1·5 in.\" exactly, from the 1899 Saunders book.",
+   "rests_on": [
+    "nest4"
+   ]
+  },
+  {
+   "bird": "Mareca penelope",
+   "fact": "nest1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The nest is on the ground, under cover and near water.",
+   "key_sha256": "6cced7500a10d90704dcdf0efba22346b28a4419c44a32241457ade77e4a724a",
+   "note": "Matches \"It nests on […].\"",
+   "rests_on": [
+    "wp:Behaviour_and_habitat/p1/s3"
+   ]
+  },
+  {
+   "bird": "Mareca penelope",
+   "fact": "nest1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1899 book has it placed in a tuft of rushes, coarse herbage or heather, and warmly lined with down.",
+   "key_sha256": "7eb16cee8d825ee527f1b61ceb07b570353ebf674b59a1641245903ea637f30c",
+   "note": "Matches \"placed in a tuft of rushes, coarse herbage or heather, is warmly lined with down\" (Saunders, 1899).",
+   "rests_on": [
+    "nest4"
+   ]
+  },
+  {
+   "bird": "Mareca penelope",
+   "fact": "beh1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Outside the breeding season it is highly sociable and gathers in large flocks.",
+   "key_sha256": "9405c8564fe2f37a071bc438e2351054beaddbd243d620bc498abcf6bf7ce33b",
+   "note": "Matches \"highly gregarious outside […]\".",
+   "rests_on": [
+    "wp:Behaviour_and_habitat/p1/s4"
+   ]
+  },
+  {
+   "bird": "Mareca penelope",
+   "fact": "beh2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In the United States it will join flocks of American wigeon, and the two will also hybridize.",
+   "key_sha256": "f5330ef561ed1a1320f827084f8fe435a23e06bf0ded71a97da8e16537849372",
+   "note": "Matches \"They will join […]\".",
+   "rests_on": [
+    "wp:Behaviour_and_habitat/p1/s5"
+   ]
+  },
+  {
+   "bird": "Mareca penelope",
+   "fact": "map2w",
+   "kind": "say",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "the book’s words are “Scandinavia and Finland”; a ruling of the map’s owner (7 Dec 2026): for a book’s “Scandinavia” the main part of Norway and Sweden are filled, each whole",
+   "key_sha256": "af08fcf13d04e45914df55a9300c7147a3d5f840640c07c000ef399521347cfe",
+   "note": "The quote \"Scandinavia and Finland\" is right, and the book says the bird is \"very abundant\" there. But the grounds do not show the claimed 7 Dec 2026 ruling about filling Norway and Sweden, so that part cannot be checked.",
+   "rests_on": [
+    "range3"
+   ]
+  },
+  {
+   "bird": "Mareca penelope",
+   "fact": "map3w",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "the book’s word is “Siberia”; a ruling of the map’s owner (7 Dec 2026): for a book’s “Siberia” Russia in Asia is filled whole",
+   "key_sha256": "4f3c4f7876aa7b697bda7d21df002742c41ff20ab94bcd78e12720e543b671f0",
+   "note": "The book's words are \"From Siberia we trace this species\", so its word is \"Siberia\". The line states the owner's ruling for filling Russia in Asia, which the grounds do not contradict.",
+   "rests_on": [
+    "range5"
+   ]
+  },
+  {
+   "bird": "Mareca penelope",
+   "fact": "map7w",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "the book’s word is “summer-visitor”; a ruling of the map’s owner (7 Dec 2026): a land that a book gives the bird as a visitor of a season is filled, with that season as the legend’s word; for summer this page takes “Breeds”",
+   "key_sha256": "1f0b2762d65f6321f7260c5980fbd825faf5da22dc51f54ecdae6de69c7181c8",
+   "note": "The book says \"This Duck is a summer-visitor to the Færoes and Iceland\", so the word \"summer-visitor\" is the book's. The line only reports the owner's ruling on how such a word is filled.",
+   "rests_on": [
+    "range2"
+   ]
+  },
+  {
+   "bird": "Mareca penelope",
+   "fact": "map8w",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "the book names Russia, Denmark and Holland among lands of Europe; a ruling of the map’s owner (7 Dec 2026): a land of Europe is drawn as its main part where the source speaks of the bird in Europe",
+   "key_sha256": "b80ed2619507273df2daec8a9ad1b1ed19fedd22a38f5b384305fe3facb54f29",
+   "note": "The book says \"it breeds in Russia as far south as Ekaterinburg; and sparingly in Denmark, Holland, and Northern Germany\", naming Russia, Denmark and Holland. The ruling is stated as the owner's.",
+   "rests_on": [
+    "range3",
+    "range4"
+   ]
+  },
+  {
+   "bird": "Mareca penelope",
+   "fact": "which",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Each area is filled whole, though the book often means less: Russia in Europe only as far south as Ekaterinburg, Germany for its north, California for its coast, the main part of the United States for their east portion. Europe is filled for birds on passage.",
+   "key_sha256": "4a7c25442aa32834d28135a102ecec15e2fd9c23f6d3957f265ea2fd50f75ee6",
+   "note": "The book's limits match the line: \"Russia as far south as Ekaterinburg\", \"Northern Germany\", \"the coast of California\" and \"the east portion of the United States\". The legend fills Europe for \"On passage it visits the rest of Europe\".",
+   "rests_on": [
+    "range3",
+    "range4",
+    "range5"
+   ]
+  },
+  {
+   "bird": "Mareca penelope",
+   "fact": "rng1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its breeding grounds lie in the northernmost parts of Europe and of the Palearctic. It is a strong migrant that winters farther south than it breeds; its migration takes it to Africa and to southern Asia.",
+   "key_sha256": "19d3e3401983cdc9520b735b65a9d9f8412b9e6b70036b7994faccdd5a88b4a9",
+   "note": "This matches \"breeds in the […]\" and \"migrates to southern […]\".",
+   "rests_on": [
+    "wp:Distribution/p1/s1",
+    "wp:Distribution/p1/s3",
+    "wp:Distribution/p1/s4"
+   ]
+  },
+  {
+   "bird": "Mareca penelope",
+   "fact": "rng2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Ireland and Great Britain have it as a common winter visitor. As a breeding bird it is scarce there: Scotland, the Pennines, the Lake District and, occasionally, places farther south; Ireland has only a handful of pairs that breed.",
+   "key_sha256": "1f5565052c33eee63c125eb9e1207db111119d072f39cfa15d459245ffd2db52",
+   "note": "This matches \"common as a […]\".",
+   "rests_on": [
+    "wp:Distribution/p1/s5"
+   ]
+  },
+  {
+   "bird": "Mareca penelope",
+   "fact": "rng3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the Pacific and mid-Atlantic coasts of the United States it can be found in winter, as an uncommon visitor; nearly everywhere else in that country it is a rare one.",
+   "key_sha256": "7875f13f45ef97088580337f2206d2d4435b34ad716e680f47eb9a6203ba94b4",
+   "note": "This matches \"uncommon winter visitor ... on the mid […]\". \"Nearly everywhere else\" stands for \"the rest of […]\", and leaving out the named exceptions is allowed.",
+   "rests_on": [
+    "wp:Distribution/p1/s6",
+    "wp:Distribution/p1/s7"
+   ]
+  },
+  {
+   "bird": "Mareca penelope",
+   "fact": "con1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Across its Palearctic range it is a common bird and a widespread one.",
+   "key_sha256": "9d8fc5237f675b73c100d6eff845a4af5b12b34dd308ea74e7fd905cc0a3e10c",
+   "note": "This matches \"It is common […]\".",
+   "rests_on": [
+    "wp:lead/p1/s2"
+   ]
+  },
+  {
+   "bird": "Mareca penelope",
+   "fact": "con2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In 1899 a book on British birds wrote that no other species offered such attractions to the punt-gunner, and that large numbers were taken in decoys near the sea.",
+   "key_sha256": "c40b9cd5b8a28675e6e274202a0d4dd1ac66894dcc140047bbd5d2bef54dd9bb",
+   "note": "Saunders 1899, \"An Illustrated Manual of British Birds\", says \"No other species offers such attractions to the punt-gunner\" and that it is \"taken in large numbers in those of our decoys which ... are situated near the sea\".",
+   "rests_on": [
+    "habits1"
+   ]
+  },
+  {
+   "bird": "Mareca penelope",
+   "fact": "ff1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1899 book calls it a surface-feeder that does not dive for food. Yet when wounded and chased, it says, the wigeon can go under easily and turn rapidly under water.",
+   "key_sha256": "e0e9157f64d4d77fc2a414e6a9cfbc3d4cdcf82b583ecdbe1ed2bf03ae19e2ae",
+   "note": "Saunders 1899 says \"surface-feeder and does not dive for food\" and that it \"can submerge itself easily and turn rapidly under water when wounded and pursued\".",
+   "rests_on": [
+    "food2"
+   ]
+  },
+  {
+   "bird": "Mareca penelope",
+   "fact": "ff2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1899 book says the female occasionally takes on nearly full male plumage.",
+   "key_sha256": "23a7ae4f0a05db8d22b38cc33431e37cd592ad5ff90936cb25a99a7eee247eda",
+   "note": "Saunders 1899: \"the latter [the female] occasionally assumes nearly full male plumage\"; the line keeps the hedge \"occasionally\" and \"nearly\".",
+   "rests_on": [
+    "size4"
+   ]
+  },
+  {
+   "bird": "Mareca penelope",
+   "fact": "ff3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "One specimen, an 1899 book reports, was even obtained in the Marshall group, which it places in Polynesia.",
+   "key_sha256": "bf2d393cf86a7e27d83fe26e511a76ba421c2b8548155dac4b43cf58ed469e73",
+   "note": "Saunders 1899: \"a specimen has even been obtained in the Marshall group, Polynesia\"; the line matches.",
+   "rests_on": [
+    "habitat1"
+   ]
+  },
+  {
+   "bird": "Mareca penelope",
+   "fact": "nam1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Other names for it are European wigeon, widgeon, or simply wigeon. It is one of three living wigeon species in the genus Mareca.",
+   "key_sha256": "5079ca4d321142f14afb33f90b6d4f4e8a0ecd408cc80e6c85f3d990f2015981",
+   "note": "\"or European wigeon ... also known as […]\"; the line matches.",
+   "rests_on": [
+    "wp:lead/p1/s1"
+   ]
+  },
+  {
+   "bird": "Mareca penelope",
+   "fact": "nam2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Carl Linnaeus described it formally in 1758 as Anas penelope. After a study of 2009 it was moved to the genus Mareca, which was brought back into use.",
+   "key_sha256": "8449bebf17483c92cc4508f09ac52df183756cf7655b2c6398d27c5ea10a10ae",
+   "note": "\"formally described by […] ... 1758 ... Anas penelope\" and \"Following a study […]\"; the line is carried.",
+   "rests_on": [
+    "wp:Taxonomy/p1/s1",
+    "wp:Taxonomy/p1/s4"
+   ]
+  },
+  {
+   "bird": "Mareca penelope",
+   "fact": "nam3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Penelope was cast into the sea, and a duck is said to have rescued her: the name penelope points to that duck.",
+   "key_sha256": "e3038779b2dd14b238d66f71821ccf7f5dac347bcfee8710f5dfb3b8512b9a58",
+   "note": "\"penelope refers to […]\"; the line keeps \"said to\".",
+   "rests_on": [
+    "wp:Taxonomy/p1/s2"
+   ]
+  },
+  {
+   "bird": "Mareca penelope",
+   "fact": "note-1",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “In 1897 a nest was found near Scarborough, and there is presumptive evidence that the bird has bred exceptionally in the very south of England”, and the map does not draw it: one nest, and a presumption that the bird has bred exceptionally: too little to fill England as a breeding land, and no area of the map’s set is named Scarborough.",
+   "key_sha256": "aebb7b793f1d1b1cc4f9e932c677e49fe9d4aaf444acac4a65c4cdc28dce656c",
+   "note": "The book's words are quoted exactly. \"a nest was found\" and \"presumptive evidence ... bred exceptionally\" support the reading that this is too little to fill England as a breeding land.",
+   "rests_on": [
+    "nest2"
+   ]
+  },
+  {
+   "bird": "Mareca penelope",
+   "fact": "note-2",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “it seems possible that a few pairs may nest in cos. Fermanagh and Tyrone”, and the map does not draw it: only a possibility, and of two counties that no area of the map’s set names.",
+   "key_sha256": "98d05d4982206914e3e2b524349df899ceadb8c3ea4299666d28b319a8080b2f",
+   "note": "\"it seems possible that a few pairs may nest in cos. Fermanagh and Tyrone\" is a possibility only, and it names counties; the note is accurate.",
+   "rests_on": [
+    "nest3"
+   ]
+  },
+  {
+   "bird": "Mareca penelope",
+   "fact": "note-3",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “occasionally wandering to Greenland”, and the map does not draw it: the book has it only wandering there now and then.",
+   "key_sha256": "838eecb410aab94b5ff3d39b14ca4d0926f5077153f6656d013fd34e1c7b206f",
+   "note": "\"occasionally wandering to Greenland\" names only an occasional wanderer, as the note says.",
+   "rests_on": [
+    "range2"
+   ]
+  },
+  {
+   "bird": "Mareca penelope",
+   "fact": "note-4",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “Kolguev and Waigats (70° N.) are about its limits”, and the map does not draw it: limits of the range, and no area of the map’s set has either name.",
+   "key_sha256": "6a31decee814cf8e4af44a89c3ba48329280a53b06b4372303da8a8f3cbf64a3",
+   "note": "\"Kolguev and Waigats (70° N.) are about its limits\" is a range limit, as the note says. The map's set is not among the grounds, but these are not usual area names.",
+   "rests_on": [
+    "range3"
+   ]
+  },
+  {
+   "bird": "Mareca penelope",
+   "fact": "note-5",
+   "kind": "note",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "The book names “going as far west as the Azores; and in Africa it is found down to Abyssinia”, and the map does not draw it: limits (“as far west as”, “down to”); Africa is named only with its limit, and by a ruling of the map’s owner (7 Dec 2026) a continent named so is not filled: the line under the map says it.",
+   "key_sha256": "0e5dcf81a7f946f297984fa193216c317595901f53201480712e282855db2ad5",
+   "note": "The book says \"On passage it visits the rest of Europe, going as far west as the Azores\", so the Azores are visited, not merely a limit. The cited ruling of 7 Dec 2026 and \"the line under the map says it\" cannot be checked against the grounds.",
+   "rests_on": [
+    "range4"
+   ]
+  },
+  {
+   "bird": "Mareca penelope",
+   "fact": "note-6",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “In Asia its range extends from about 71° N. to Mongolia in summer, and in winter over the rest of that continent and its islands down to Borneo; a specimen has even been obtained in the Marshall group, Polynesia”, and the map does not draw it: Asia is named only with limits (a line of latitude, Mongolia, Borneo), and by a ruling of the map’s owner (7 Dec 2026) a continent named so is not filled: the line under the map says it; the Marshall group is named for a single specimen.",
+   "key_sha256": "09086d5aa55a1617d07cbd4ebcd2fc8a6610b9c4606dd1abb5d7a6569f359174",
+   "note": "The book gives Asia's range by limits (\"from about 71° N. to Mongolia\", \"down to Borneo\"), and the Marshall group stands for \"a specimen has even been obtained\". The 7 Dec 2026 ruling on continents is taken as stated in the item.",
+   "rests_on": [
+    "habitat1"
+   ]
+  },
+  {
+   "bird": "Mareca penelope",
+   "fact": "note-7",
+   "kind": "note",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "The book names “across Bering Sea, by way of the Aleutian Islands, to Alaska”, and the map does not draw it: a way across a sea and a chain of islands; Alaska is named as the end of that way (“to”), and the rule fills no end.",
+   "key_sha256": "b7cccc882b15c890b9b9d67dd82a428879527e0ddcecf49640fda7b804f2bf53",
+   "note": "\"From Siberia we trace this species across Bering Sea ... to Alaska\" can be read as saying the bird is found in Alaska, not only as a limit. The rule names limits like \"north to …\", so it is unclear that \"the rule fills no end\" covers this.",
+   "rests_on": [
+    "range5"
+   ]
+  },
+  {
+   "bird": "Mareca penelope",
+   "fact": "note-8",
+   "kind": "note",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "The fills are from a book of 1899, but for England and Wales, which are marked “Winters” for a sentence of Wikipedia’s. Norway, Denmark and the Netherlands are drawn as their main parts, Russia in two parts. The book also has the bird in Africa “down to Abyssinia” and over Asia “down to Borneo”: neither continent is filled, though the first line below names both.",
+   "key_sha256": "b1f7c635a08dac50771a79d3f993f8733744f4fe00977ca9cae4526efec23b21",
+   "note": "The map lists Ireland under \"Winters\". The only Winters ground for Ireland shown is Wikipedia's \"In Great Britain […]\", and the book's Ireland words (Fermanagh and Tyrone) are listed as not drawn, so \"but for England and Wales\" may be incomplete. The main parts, the two parts of Russia and the Africa/Asia remarks match the map line.",
+   "rests_on": [
+    "range4",
+    "range3",
+    "range5",
+    "range3",
+    "wp:Distribution/p1/s5",
+    "range4",
+    "habitat1",
+    "wp:Distribution/p1/s1",
+    "wp:Distribution/p1/s3",
+    "wp:Distribution/p1/s4"
+   ]
+  },
+  {
+   "bird": "Mareca penelope",
+   "fact": "map-1",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Europe” (a continent of the map’s set; it holds: Albania, Åland, Andorra, Austria, Belgium, Bulgaria, Bosnia and Herzegovina, Belarus, Switzerland, Czech Republic, Germany, Denmark, Balearic Islands, Spain (main part), Estonia, Finland, Corsica, France (main part), Faroe Islands, United Kingdom, Guernsey, Greece, Croatia, Hungary, Isle of Man, Ireland, Iceland, Italy, Jersey, Liechtenstein, Lithuania, Luxembourg, Latvia, Monaco, Moldova, North Macedonia, Malta, Montenegro, Netherlands (main part), Norway, Poland, Portugal (main part), Romania, Russia (in Europe), Kaliningrad, San Marino, Serbia, Slovakia, Slovenia, Sweden, Ukraine, Vatican City) is filled whole and listed under “Lives”, for these words of the book: “On passage it visits the rest of Europe”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "d2c96c5286a189d84fc7f0008daa542029a5eb2eb17303111c22878112460eb2",
+   "note": "\"On passage it visits the rest of Europe\" says the bird is found across Europe. The parts already treated are set apart by \"the rest\", and whole-area filling is allowed by the rule.",
+   "rests_on": [
+    "range4"
+   ]
+  },
+  {
+   "bird": "Mareca penelope",
+   "fact": "map-2",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Norway (main part)” (a subunit of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “It is very abundant in Scandinavia and Finland”. The legend’s word rests on: the book’s words are “Scandinavia and Finland”; a ruling of the map’s owner (7 Dec 2026): for a book’s “Scandinavia” the main part of Norway and Sweden are filled, each whole. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "9ed15e60be8bafef9bfccd367ae4388b2a3bb6cb5cce9ecfb727ed36bf892534",
+   "note": "\"It is very abundant in Scandinavia\" says the bird is found there. The ruling maps \"Scandinavia\" to the main part of Norway.",
+   "rests_on": [
+    "range3"
+   ]
+  },
+  {
+   "bird": "Mareca penelope",
+   "fact": "map-3",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Sweden” (a country of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “It is very abundant in Scandinavia and Finland”. The legend’s word rests on: the book’s words are “Scandinavia and Finland”; a ruling of the map’s owner (7 Dec 2026): for a book’s “Scandinavia” the main part of Norway and Sweden are filled, each whole. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "e9ab11d1278e0da77ab27727fcefdbb170b1e9faaa9a14f482b7358c3decba5e",
+   "note": "\"It is very abundant in Scandinavia\" says the bird is found there. The ruling maps \"Scandinavia\" to Sweden.",
+   "rests_on": [
+    "range3"
+   ]
+  },
+  {
+   "bird": "Mareca penelope",
+   "fact": "map-4",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Finland” (a country of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “It is very abundant in Scandinavia and Finland”. The legend’s word rests on: the book’s words are “Scandinavia and Finland”; a ruling of the map’s owner (7 Dec 2026): for a book’s “Scandinavia” the main part of Norway and Sweden are filled, each whole. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "70f535d4c6b71635c275bff2f72496a9be1a3c56f3fb906449acc5f0fcf99d68",
+   "note": "\"very abundant in Scandinavia and Finland\" names Finland directly as a place the bird is found.",
+   "rests_on": [
+    "range3"
+   ]
+  },
+  {
+   "bird": "Mareca penelope",
+   "fact": "map-5",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Russia (in Asia)” (a subunit of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “From Siberia we trace this species”. The legend’s word rests on: the book’s word is “Siberia”; a ruling of the map’s owner (7 Dec 2026): for a book’s “Siberia” Russia in Asia is filled whole. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "f8f0856df88a9587a63481319d7f4294973f28dda8f1db7a055e2f0571a5f830",
+   "note": "\"From Siberia we trace this species\" places the bird in Siberia. The ruling fills Russia (in Asia) for \"Siberia\"; the book likely means only a part of it, which the rule allows.",
+   "rests_on": [
+    "range5"
+   ]
+  },
+  {
+   "bird": "Mareca penelope",
+   "fact": "map-6",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “California” (a state of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “it is not infrequent on the coast of California”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "4390c627c00aa0cea8aadd5fd9201a40eb0425c5db461d527cb2395d31363000",
+   "note": "\"it is not infrequent on the coast of California\" says the bird is found there. The book means only the coast, which is allowed under the rule.",
+   "rests_on": [
+    "range5"
+   ]
+  },
+  {
+   "bird": "Mareca penelope",
+   "fact": "map-7",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Scotland” (a subunit of the map’s set) is filled whole and listed under “Breeds”, for these words of the book: “In Scotland the Wigeon has long been known as a partially resident species, breeding in some numbers”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "bf33e72e751d86ba964957c85b0dbaaaec5f1733067027f6879a904716cd3242",
+   "note": "\"In Scotland ... breeding in some numbers over the greater part of Sutherland\" says the bird nests in Scotland. The book means only parts of it, which is allowed.",
+   "rests_on": [
+    "nest1"
+   ]
+  },
+  {
+   "bird": "Mareca penelope",
+   "fact": "map-8",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Faroe Islands” (a country of the map’s set) is filled whole and listed under “Breeds”, for these words of the book: “This Duck is a summer-visitor to the Færoes and Iceland”. The legend’s word rests on: the book’s word is “summer-visitor”; a ruling of the map’s owner (7 Dec 2026): a land that a book gives the bird as a visitor of a season is filled, with that season as the legend’s word; for summer this page takes “Breeds”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "d658c0d75c88dbc35fb84a8d419426d202ecbcec9e1c5ec25e28b25e53907daf",
+   "note": "The book says \"a summer-visitor to the Færoes\". It does not say the bird nests there, but the owner's ruling of 7 Dec 2026 takes a summer visitor as \"Breeds\".",
+   "rests_on": [
+    "range2"
+   ]
+  },
+  {
+   "bird": "Mareca penelope",
+   "fact": "map-9",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Iceland” (a country of the map’s set) is filled whole and listed under “Breeds”, for these words of the book: “This Duck is a summer-visitor to the Færoes and Iceland”. The legend’s word rests on: the book’s word is “summer-visitor”; a ruling of the map’s owner (7 Dec 2026): a land that a book gives the bird as a visitor of a season is filled, with that season as the legend’s word; for summer this page takes “Breeds”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "216e2384260f27bace08747a345b31d1b089607ab32ba2f0fcdc500e8491cc2e",
+   "note": "The book says \"a summer-visitor to the Færoes and Iceland\". By the ruling of 7 Dec 2026, summer is shown as \"Breeds\".",
+   "rests_on": [
+    "range2"
+   ]
+  },
+  {
+   "bird": "Mareca penelope",
+   "fact": "map-10",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Russia (in Europe)” (a subunit of the map’s set) is filled whole and listed under “Breeds”, for these words of the book: “it breeds in Russia as far south as Ekaterinburg; and sparingly in Denmark, Holland, and Northern Germany”. The legend’s word rests on: the book names Russia, Denmark and Holland among lands of Europe; a ruling of the map’s owner (7 Dec 2026): a land of Europe is drawn as its main part where the source speaks of the bird in Europe. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "b7756d586de80bc893f7fee62d5b166a5406f6bb75f5df177d52da06ca02d786",
+   "note": "The book says \"it breeds in Russia as far south as Ekaterinburg\", which names Russia as a breeding land. Ekaterinburg is only the southern limit, and the book may mean just part of European Russia, which the rule allows.",
+   "rests_on": [
+    "range3"
+   ]
+  },
+  {
+   "bird": "Mareca penelope",
+   "fact": "map-11",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Denmark (main part)” (a subunit of the map’s set) is filled whole and listed under “Breeds”, for these words of the book: “it breeds in Russia as far south as Ekaterinburg; and sparingly in Denmark, Holland, and Northern Germany”. The legend’s word rests on: the book names Russia, Denmark and Holland among lands of Europe; a ruling of the map’s owner (7 Dec 2026): a land of Europe is drawn as its main part where the source speaks of the bird in Europe. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "0f17b0683ca9d94f5ad9749c2a5b0561c4d71aab9c32c2a5304a2a9d7754ec5e",
+   "note": "The book says it breeds \"sparingly in Denmark\". \"Sparingly\" is a hedge on numbers, not on breeding itself.",
+   "rests_on": [
+    "range3"
+   ]
+  },
+  {
+   "bird": "Mareca penelope",
+   "fact": "map-12",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Netherlands (main part)” (a subunit of the map’s set) is filled whole and listed under “Breeds”, for these words of the book: “it breeds in Russia as far south as Ekaterinburg; and sparingly in Denmark, Holland, and Northern Germany”. The legend’s word rests on: the book names Russia, Denmark and Holland among lands of Europe; a ruling of the map’s owner (7 Dec 2026): a land of Europe is drawn as its main part where the source speaks of the bird in Europe. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "43cb4b2a55dcbd75c5a01881e42e2a55c7d16eea95e41acb253c0f1d8c823fd8",
+   "note": "The book says it breeds \"sparingly in ... Holland\", the older, shorter name for the Netherlands.",
+   "rests_on": [
+    "range3"
+   ]
+  },
+  {
+   "bird": "Mareca penelope",
+   "fact": "map-13",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Germany” (a country of the map’s set) is filled whole and listed under “Breeds”, for these words of the book: “it breeds in Russia as far south as Ekaterinburg; and sparingly in Denmark, Holland, and Northern Germany”. The legend’s word rests on: the book names Russia, Denmark and Holland among lands of Europe; a ruling of the map’s owner (7 Dec 2026): a land of Europe is drawn as its main part where the source speaks of the bird in Europe. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "9c00679a02f870d34c8c23b97a545a51d2e0ebf35073f53224c7dd128c7aa7b5",
+   "note": "The book says it breeds \"sparingly in ... Northern Germany\". That is only part of Germany, which the rule allows to fill the whole area.",
+   "rests_on": [
+    "range3"
+   ]
+  },
+  {
+   "bird": "Mareca penelope",
+   "fact": "map-14",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Ireland” (a country of the map’s set) is filled whole and listed under “Winters”, for these words of the book: “In Ireland it is common during the colder part of the year”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "7e322a351daeb3807a488b85b08e2154e3ec61509b25767f84a096a15a63d5dc",
+   "note": "The book says \"In Ireland it is common during the colder part of the year\", which carries \"Winters\". The book's Ireland covers the whole island, including Fermanagh and Tyrone, so the area is covered.",
+   "rests_on": [
+    "nest3"
+   ]
+  },
+  {
+   "bird": "Mareca penelope",
+   "fact": "map-15",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “United States (main part)” (a subunit of the map’s set) is filled whole and listed under “Winters”, for these words of the book: “in the east portion of the United States it occurs almost every winter”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "64dcf41927735bf4f996a9498aba624f5f8ee272cf0ed58ac44414423aea6c01",
+   "note": "The book says \"in the east portion of the United States it occurs almost every winter\". That is a part of the area in winter, which the rule allows; \"almost every winter\" is a mild hedge, not a straggler note.",
+   "rests_on": [
+    "range5"
+   ]
+  },
+  {
+   "bird": "Mareca penelope",
+   "fact": "map-16",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the areas “England” and “Wales” are filled and listed under “Winters”, for these words of Wikipedia’s: “Great Britain”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "19665a9d3cf9ed9c9d0319e03b35428de683d0d38904062b8f33932d2145781f",
+   "note": "The sentence says \"In Great Britain […]\", with no hedge. Great Britain holds England and Wales.",
+   "rests_on": [
+    "wp:Distribution/p1/s5"
+   ]
+  },
+  {
+   "bird": "Mareca penelope",
+   "fact": "status-read-1",
+   "kind": "status",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wikidata gives this bird the Red List status “least concern” (from the Red List’s edition of 2021). The sentence of Wikipedia’s given as the ground states no other Red List status of the bird, and no newer year for its Red List status: the page need not show it beside Wikidata’s.",
+   "key_sha256": "5769106617e8bbc0fbc727a490f630efb0e0e99aa4894122b842eed9ad4816c6",
+   "note": "The sentence says only \"Its conservation status […]\". It gives no other status and no year.",
+   "rests_on": [
+    "wp:Behaviour_and_habitat/p2/s2"
+   ]
+  },
+  {
+   "bird": "Mareca penelope",
+   "fact": "label-1",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "The whistle",
+   "key_sha256": "d9b81676f15abcad1053ea362b36056a3a84baf3bc4be5b71f2ef26af948a8ca",
+   "note": "The part under the title is about calls: \"the male producing […]\" and Saunders's \"shrill whistling whēē-yoŭ\". The title claims no more than that.",
+   "rests_on": [
+    "voice1",
+    "voice1",
+    "wp:Behaviour_and_habitat/p1/s6"
+   ]
+  },
+  {
+   "bird": "Mareca penelope",
+   "fact": "label-2",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its length",
+   "key_sha256": "83d63fe9b928d29943215e79f4e44316e6f41f2801994bea8384bb6b7d988c0c",
+   "note": "\"42–52 cm […]\" is the bird's length, which is what the row's name says.",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Mareca penelope",
+   "fact": "label-3",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its wings, spread",
+   "key_sha256": "7bd92f1fad416b9cfceec217889811a1fa96afd49a2794a8cbea368a70dedf0e",
+   "note": "\"71–80 cm […]\" is the span of the spread wings, as the row's name says.",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Mareca penelope",
+   "fact": "label-4",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "The wing, in an 1899 book",
+   "key_sha256": "2ff13bc47b7b2e5acb8d6716f6c5722cebbba14c96b281690e8fcb758109bc13",
+   "note": "Saunders 1899 gives \"wing 10·5 in.\" (about 26.7 cm). The row names it as the wing, not the wingspan, and names the right book and year.",
+   "rests_on": [
+    "number2"
+   ]
+  },
+  {
+   "bird": "Mareca penelope",
+   "fact": "label-5",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Size and look",
+   "key_sha256": "d4cd76581aee48ac1bd90cbad8ffa3a621a292d36f6bf441387373d9ce18c6ac",
+   "note": "Under the title stand length, wingspan, weight and wing figures, and plumage of the male, the eclipse male and the female. \"Size and look\" covers these and claims nothing more.",
+   "rests_on": [
+    "wp:Description/p1/s1",
+    "wp:Description/p1/s1",
+    "wp:Description/p1/s1",
+    "number2",
+    "wp:Description/p1/s2",
+    "wp:Description/p1/s3",
+    "wp:Description/p1/s4",
+    "size3",
+    "wp:Description/p1/s5",
+    "size4"
+   ]
+  },
+  {
+   "bird": "Mareca penelope",
+   "fact": "label-6",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Eggs in a clutch",
+   "key_sha256": "0849e377fe16dee56bb9f22aec390007dd13c2c0f3668aa7139cff465dba1fbf",
+   "note": "\"The nest ... may contain from 7–10 cream-coloured eggs\" is a count of eggs in one nest, which is a clutch. The figure under the name keeps the hedge \"may\".",
+   "rests_on": [
+    "nest4"
+   ]
+  },
+  {
+   "bird": "Mareca penelope",
+   "fact": "label-7",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1899 book’s words.",
+   "key_sha256": "d90e17f5b31aa06201a6f21646c053b5c2d0cf30d880f9e9c54512bad8016ae5",
+   "note": "The figure quotes Saunders, An Illustrated Manual of British Birds, 1899, p. 438 word for word, so \"An 1899 book's words\" is right in kind and year.",
+   "rests_on": [
+    "nest4"
+   ]
+  },
+  {
+   "bird": "Mareca penelope",
+   "fact": "label-8",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the game card, the nest is:",
+   "key_sha256": "19f3a8ba3a7a2b020a456259400214430df6aa798abd50db80fc9d96e3c66471",
+   "note": "The game card prints \"nest: ground\", and the line only introduces that.",
+   "rests_on": [
+    "card:nest"
+   ]
+  },
+  {
+   "bird": "Mareca penelope",
+   "fact": "map2w",
+   "kind": "say",
+   "round": "602",
+   "verdict": "true",
+   "line": "the book’s word is “Scandinavia”; a ruling of the map’s owner (7 Dec 2026): for a book’s “Scandinavia” the main part of Norway and Sweden are filled, each whole; Finland is filled for its own name",
+   "key_sha256": "69a1254c35f63b019c18c0ddbcccf6dd68173c7518a82673f0d8fab16cebd08f",
+   "note": "The book says \"very abundant in Scandinavia and Finland\", so its word is \"Scandinavia\". The line gives the owner's ruling of 7 Dec 2026 as it stands, and Finland is named in the book in its own right.",
+   "rests_on": [
+    "range3"
+   ]
+  },
+  {
+   "bird": "Mareca penelope",
+   "fact": "which",
+   "kind": "say",
+   "round": "602",
+   "verdict": "true",
+   "line": "Each area is filled whole, though the book often means less: Russia in Europe only as far south as Ekaterinburg, Germany for its north, California for its coast, the main part of the United States for their east portion. Europe is filled for birds on passage.",
+   "key_sha256": "20571dfefe2cdf76da106e70777d7afc000594680b947096c060136f9a138aa5",
+   "note": "The book's words carry each narrowing the line gives: \"in Russia as far south as Ekaterinburg\", \"Northern Germany\", \"on the coast of California\" and \"in the east portion of the United States\". Europe is filled for \"On passage it visits the rest of Europe\", as the legend shows.",
+   "rests_on": [
+    "range3",
+    "range4",
+    "range5"
+   ]
+  },
+  {
+   "bird": "Mareca penelope",
+   "fact": "note-5",
+   "kind": "note",
+   "round": "602",
+   "verdict": "true",
+   "line": "The book names “going as far west as the Azores; and in Africa it is found down to Abyssinia”, and the map does not draw it: this page’s rule fills no limit: the Azores are named with “as far west as”, Abyssinia with “down to”; and Africa, which the book names only with that limit, is not filled either.",
+   "key_sha256": "a6dfe3c48b2d5092ede186b3c126b53d61a3b4c19128c78557e601234b6f57e6",
+   "note": "The book's words are \"going as far west as the Azores\" and \"in Africa it is found down to Abyssinia\", which are both limits. Africa appears only in that limited clause, and the legend does not fill Africa, the Azores or Abyssinia.",
+   "rests_on": [
+    "range4"
+   ]
+  },
+  {
+   "bird": "Mareca penelope",
+   "fact": "note-7",
+   "kind": "note",
+   "round": "602",
+   "verdict": "true",
+   "line": "The fills are from a book of 1899, but for England and Wales, which are marked “Winters” for a sentence of Wikipedia’s. Norway, Denmark and the Netherlands are drawn as their main parts, Russia in two parts. The book also has the bird in Africa “down to Abyssinia” and over Asia “down to Borneo”: neither continent is filled, though the first line below names both.",
+   "key_sha256": "fcad6663df8d8528f9fa02b4caf32641e6a5b5f14e316f6cc787293048a7983b",
+   "note": "Only England and Wales rest on Wikipedia's \"Great Britain … common as a […]\", and the map gives Norway, Denmark and the Netherlands as main parts and Russia in two parts. The first line below names \"Africa\" and \"southern Asia\". \"Neither continent is filled\" holds for the continents as wholes, though Russia (in Asia) is filled.",
+   "rests_on": [
+    "range4",
+    "range3",
+    "range5",
+    "range5",
+    "range5",
+    "nest1",
+    "range2",
+    "range3",
+    "nest3",
+    "range5",
+    "wp:Distribution/p1/s5",
+    "range4",
+    "habitat1",
+    "wp:Distribution/p1/s1",
+    "wp:Distribution/p1/s3",
+    "wp:Distribution/p1/s4"
+   ]
+  },
+  {
+   "bird": "Mareca penelope",
+   "fact": "map-2",
+   "kind": "map",
+   "round": "602",
+   "verdict": "true",
+   "line": "On the map the area “Norway (main part)” (a subunit of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “It is very abundant in Scandinavia and Finland”. The legend’s word rests on: the book’s word is “Scandinavia”; a ruling of the map’s owner (7 Dec 2026): for a book’s “Scandinavia” the main part of Norway and Sweden are filled, each whole; Finland is filled for its own name. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "370a1bf056f955bc03c9bbfee19c9ab9af7e7a3872c7003cb0f75720415608db",
+   "note": "\"It is very abundant in Scandinavia\" says the bird is found there, which carries \"Lives\". The owner's ruling of 7 Dec 2026 sets \"Scandinavia\" to the main part of Norway. The book means only a part of that area, which the rule allows.",
+   "rests_on": [
+    "range3"
+   ]
+  },
+  {
+   "bird": "Mareca penelope",
+   "fact": "map-3",
+   "kind": "map",
+   "round": "602",
+   "verdict": "true",
+   "line": "On the map the area “Sweden” (a country of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “It is very abundant in Scandinavia and Finland”. The legend’s word rests on: the book’s word is “Scandinavia”; a ruling of the map’s owner (7 Dec 2026): for a book’s “Scandinavia” the main part of Norway and Sweden are filled, each whole; Finland is filled for its own name. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "c974c070873278d3ed6da1bcef00d00f527cb36875c7a5c27801ddd72402f6c9",
+   "note": "\"Very abundant in Scandinavia\" carries \"Lives\", and the 7 Dec 2026 ruling fills Sweden whole for \"Scandinavia\".",
+   "rests_on": [
+    "range3"
+   ]
+  },
+  {
+   "bird": "Mareca penelope",
+   "fact": "map-4",
+   "kind": "map",
+   "round": "602",
+   "verdict": "true",
+   "line": "On the map the area “Finland” (a country of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “It is very abundant in Scandinavia and Finland”. The legend’s word rests on: the book’s word is “Scandinavia”; a ruling of the map’s owner (7 Dec 2026): for a book’s “Scandinavia” the main part of Norway and Sweden are filled, each whole; Finland is filled for its own name. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "19460f09b2ea88c57dc49570004887d5fb940ff33fe5b36227cac8862554a38c",
+   "note": "\"Very abundant in … Finland\" names Finland by its own name and says the bird is found there, which carries \"Lives\".",
+   "rests_on": [
+    "range3"
+   ]
+  },
+  {
+   "bird": "Mareca penelope",
+   "fact": "map-6",
+   "kind": "map",
+   "round": "602",
+   "verdict": "doubt",
+   "line": "On the map the area “Alaska” (a state of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “we trace this species across Bering Sea, by way of the Aleutian Islands, to Alaska”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "4115e8aee669ff0eb30204afeeb68cb8ea57a5b08e60f1c1ff7481a1d674d873",
+   "note": "\"We trace this species across Bering Sea, by way of the Aleutian Islands, to Alaska\" can be read as the end of a route, like the rule's \"as far as …\" limits. It does not plainly say the bird is found or lives in Alaska.",
+   "rests_on": [
+    "range5"
+   ]
+  },
+  {
+   "bird": "Mareca penelope",
+   "fact": "note-7",
+   "kind": "note",
+   "round": "603",
+   "verdict": "true",
+   "line": "The book names “across Bering Sea, by way of the Aleutian Islands, to Alaska”, and the map does not draw it: the words can be read as the end of a way, and not plainly as a place where the bird is found; an area is filled only where the book plainly has the bird there.",
+   "key_sha256": "216a93cc4351721f009d82f35c68a367430f6af32bbf6cc75f2f3879d36c663c",
+   "note": "The book says only \"we trace this species across Bering Sea, by way of the Aleutian Islands, to Alaska\", which is a route and does not plainly say the bird is found in Alaska. The map lists these words under \"Named in the book, not drawn\", as the note says.",
+   "rests_on": [
+    "range5"
+   ]
+  },
+  {
+   "bird": "Mareca penelope",
+   "fact": "note-8",
+   "kind": "note",
+   "round": "603",
+   "verdict": "doubt",
+   "line": "The fills are from a book of 1899, but for England and Wales, which are marked “Winters” for a sentence of Wikipedia’s. Norway, Denmark and the Netherlands are drawn as their main parts, Russia in two parts. The book also has the bird in Africa “down to Abyssinia” and over Asia “down to Borneo”: neither continent is filled, though the first line below names both.",
+   "key_sha256": "f0841e54631c6a1a87ce6b23de0b4a7ad5fe76c54c9d074aac75efd7d8e04f85",
+   "note": "Most of the note matches the map: England and Wales are Winters on the Wikipedia sentence \"common as a […]\", Norway, Denmark and the Netherlands are main parts, and Russia is in two parts. But \"neither continent is filled\" is unclear for Asia, since the map fills \"Russia (in Asia)\" under Lives, and \"the first line below\" cannot be checked against the grounds, though the Wikipedia line \"its migration takes it to Africa and to southern Asia\" does name both.",
+   "rests_on": [
+    "range4",
+    "range3",
+    "range5",
+    "range5",
+    "nest1",
+    "range2",
+    "range3",
+    "nest3",
+    "range5",
+    "wp:Distribution/p1/s5",
+    "range4",
+    "habitat1",
+    "wp:Distribution/p1/s1",
+    "wp:Distribution/p1/s3",
+    "wp:Distribution/p1/s4"
+   ]
+  },
+  {
+   "bird": "Mareca penelope",
+   "fact": "note-8",
+   "kind": "note",
+   "round": "604",
+   "verdict": "true",
+   "line": "The fills are from a book of 1899, but for England and Wales, which are marked “Winters” for a sentence of Wikipedia’s. Norway, Denmark and the Netherlands are drawn as their main parts, Russia in two parts. The book also has the bird in Africa “down to Abyssinia” and over Asia “down to Borneo”: Africa is not filled, and of Asia only the part of Russia that lies in it, though a line below has the bird migrating to Africa and southern Asia.",
+   "key_sha256": "9da9d6d08c74f3668f54a17e01c2af492c3db614ca8ebc7589ec8a74acd4bfb3",
+   "note": "The map's words show the book of 1899 for the fills, with England and Wales under Winters on the sentence \"common as a […]\" in Great Britain. Norway, Denmark and the Netherlands are drawn as main parts, Russia in Europe and in Asia, and Africa is not filled. The quotes \"down to Abyssinia\" and \"down to Borneo\" and the line \"migrates to southern […]\" match the grounds; the note leaves out the United States (main part), which is an omission, not a fault.",
+   "rests_on": [
+    "range4",
+    "range3",
+    "range5",
+    "range5",
+    "nest1",
+    "range2",
+    "range3",
+    "nest3",
+    "range5",
+    "wp:Distribution/p1/s5",
+    "range4",
+    "habitat1",
+    "wp:Distribution/p1/s1",
+    "wp:Distribution/p1/s3",
+    "wp:Distribution/p1/s4"
+   ]
+  }
+ ]
+}

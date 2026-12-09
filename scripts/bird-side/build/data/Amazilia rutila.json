@@ -1,0 +1,46 @@
+{
+ "schema": "bird-side/1",
+ "scientific": "Amazilia rutila",
+ "common": "Cinnamon Hummingbird",
+ "card": {
+  "id": 2016,
+  "common": "Cinnamon Hummingbird",
+  "set": "americas",
+  "points": 0,
+  "wingspan_cm": 0,
+  "egg_limit": 0,
+  "nest": "none",
+  "habitats": [
+   "forest",
+   "grassland",
+   "wetland"
+  ],
+  "food": {},
+  "food_or": false,
+  "food_alt": false,
+  "continents": [],
+  "fact_line": null,
+  "power": null,
+  "color": "white",
+  "predator": false,
+  "card_type": "Hummingbird",
+  "from": "the site’s repository (github.com/navarog/wingsearch), src/assets/data/hummingbirds.json at commit a9ccdc7 of its master branch (4 Dec 2026, 18:32 UTC)"
+ },
+ "names": [],
+ "headings": [],
+ "items": [],
+ "book": "none",
+ "look": {
+  "file": "look/Amazilia rutila.json",
+  "result": "a line set as a heading carries the name: read the leaf",
+  "volumes_searched": 98,
+  "volumes_not_searched": 0,
+  "headings_found": 20,
+  "lines_to_read": 34,
+  "read_by_a_person": "Read on the text layer, 7 Dec 2026: every line the look prints, and the leaf of each line that carries the bird’s own genus, its name or its group name. The headings with the species word under another genus are other birds’: a sheldrake (Tadorna or Casarca rutila: Gould’s Birds of Europe, vol. 5, leaf 63; Gould’s Birds of Great Britain, vol. 1, leaf 142, and vol. 5, leaf 57; the British Museum’s Catalogue, vol. 27, leaves 199 and 204; Hume and Marshall, vol. 3, leaf 165), a trogon (Harpactes rutilus: Gould’s Birds of Asia, vol. 1, leaf 297), a sparrow, a bunting and a towhee (the Catalogue, vol. 12, leaves 349, 534, 775 and 847; the Biologia, Aves vol. 1, leaf 459; Ridgway’s volume of 1901, leaf 463), a plant-cutter (the Catalogue, vol. 14, leaf 431; Sclater and Hudson, vol. 1, leaves 208 and 209) and a spinetail (Gray’s Genera, vol. 3, leaf 483); ten lines stand in lists. “Hummingbird.” (Coues’s Key, vol. 2, leaf 30, line 33) is the end of the English name of a North American hummingbird, Allen’s. One heading is this bird’s, under an older name: “1. Amazilia cinnamomea.”, with “Ornismya rutila, Delattre” among its older names, in the Biologia Centrali-Americana, Aves vol. 2, leaves 302 and 303, printed pages 293 and 294. Under it: the older names with where each was printed; a Latin diagnosis with measures in inches; a long line of where it was found, from Mazatlan in Mexico to Costa Rica; where it has been traced along both coasts; and three sentences of how it lives (fairly common at about 3000 feet at San Gerónimo; many birds feeding from the flowers of a cactus in open ground near Comayagua, as G. C. Taylor is given; the blossoms of orange-trees usually frequented by it in Guatemala). The volume (the Internet Archive’s item cu31924000110480, “Godman, Biologia centrali-americana, 1879” in the list of held books; its leaf 330 carries the sheet’s mark “BIOL. CENTR.-AMER., Aves, Vol. II., July 1892”) is a held text and no volume of the build, and the list of held books marks it as a catalogue: it is not this half’s to bring in. The bird is written without a book."
+ },
+ "page": {},
+ "left_out": [],
+ "dropped": [],
+ "uses": []
+}

@@ -1,0 +1,14 @@
+{
+ "bird": "Terpsiphone paradisi",
+ "readings": [
+  {
+   "icon": "delapouite/cricket",
+   "word": "grasshoppers",
+   "where": "a picture under a food word",
+   "seen_before_the_word": "a grasshopper seen from the side, head to the right: long angled hind leg standing up at the back, folded wings along the back, head with an eye, short front legs; drawn in thin, busy lines (could also be: a cricket or locust; grasshopper is likelier)",
+   "verdict": "fits",
+   "note": "The picture shows a grasshopper from the side with the long angled hind leg and folded wings, which is the insect the word names, though the thin lines make it a little busy.",
+   "round": "620"
+  }
+ ]
+}

@@ -1,0 +1,13 @@
+{
+ "bird": "Ocyphaps lophotes",
+ "fills": [
+  {
+   "area": "su-AUS",
+   "kind": "lives",
+   "words": "mainland Australia",
+   "fact": "mapw1",
+   "source": "wikipedia"
+  }
+ ],
+ "not_drawn": []
+}

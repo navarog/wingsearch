@@ -1,0 +1,807 @@
+{
+ "bird": "Anser caerulescens atlanticus",
+ "slug": "greater-snow-goose",
+ "name": "Greater Snow Goose",
+ "sources": {
+  "wikipedia": "Snow_goose",
+  "wikidata": "Q27074540"
+ },
+ "why": [
+  "The lead is the size: this is the larger of the two snow geese, and the article sets the two side by side in kilograms. The book’s entry has no cut of this goose, so the page has no picture and opens with a ruler of three weights.",
+  "Lines that rest on a sentence about snow geese in general say “snow geese”; only the sentences that name the greater snow goose carry lines about it. The map is filled from the 1903 book (the continent, and the United States for the winter) and from the one sentence that says where this goose nests."
+ ],
+ "parts": [
+  {
+   "part": "lead",
+   "title": "The larger snow goose",
+   "tiles": [
+    {
+     "line": {
+      "id": "lead1",
+      "say": "Snow geese come as two subspecies, set apart by size and by where they live. The larger one is the greater snow goose.",
+      "on": [
+       "wp:Description/p3/s1",
+       "wp:Description/p3/s3",
+       "wp:Description/p3/s5"
+      ]
+     },
+     "big": true
+    },
+    {
+     "ruler": {
+      "rows": [
+       {
+        "label": "Its own average weight",
+        "stat": {
+         "id": "w-avg",
+         "fig": "3.2",
+         "unit": "kg",
+         "as": "about 3.2 kg",
+         "on": [
+          "wp:Description/p3/s6"
+         ],
+         "q": "about"
+        }
+       },
+       {
+        "label": "The most it can weigh",
+        "stat": {
+         "id": "w-max",
+         "fig": "4.5",
+         "unit": "kg",
+         "as": "up to 4.5 kg",
+         "on": [
+          "wp:Description/p3/s6"
+         ],
+         "q": "up to"
+        }
+       },
+       {
+        "label": "A lesser snow goose’s weight",
+        "other": true,
+        "stat": {
+         "id": "w-lesser",
+         "fig": "2.05–2.70",
+         "unit": "kg",
+         "as": "2.05 to 2.70 kg",
+         "on": [
+          "wp:Description/p3/s4"
+         ]
+        }
+       }
+      ],
+      "note": "The average in the top row lies above the whole span given for the lesser snow goose."
+     }
+    },
+    {
+     "line": {
+      "id": "lead3",
+      "say": "The greater is slightly larger than the other subspecies. Their sizes overlap, which has led some to question the split.",
+      "on": [
+       "wp:Taxonomy/p3/s1",
+       "wp:Description/p3/s1",
+       "wp:Description/p3/s2"
+      ]
+     },
+     "more": {
+      "id": "lead3b",
+      "say": "The greater is also the less numerous of the two.",
+      "on": [
+       "wp:Migration/p2/s1",
+       "wp:Migration/p2/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "lead4",
+      "say": "A 1903 book calls this goose “Large” and gives its weight in pounds:",
+      "on": [
+       "size3",
+       "weight1"
+      ]
+     },
+     "more": {
+      "id": "w-book",
+      "quote": "weight1"
+     }
+    }
+   ]
+  },
+  {
+   "part": "size",
+   "title": "Size and look",
+   "tiles": [
+    {
+     "figs": [
+      {
+       "kicker": "Wings spread",
+       "stat": {
+        "id": "span",
+        "fig": "135–165",
+        "unit": "cm",
+        "as": "135 to 165 cm",
+        "on": [
+         "wp:Description/p3/s7"
+        ]
+       },
+       "whose": "The article gives one span for both subspecies."
+      }
+     ]
+    },
+    {
+     "line": {
+      "id": "size1",
+      "say": "On average a greater snow goose measures about 79 cm. A 1903 book prints the bird’s length and then its “extent”, without naming a unit:",
+      "on": [
+       "wp:Description/p3/s5",
+       "wp:Description/p3/s6",
+       "size3"
+      ]
+     },
+     "more": {
+      "id": "len-book",
+      "quote": "size3",
+      "from": "Length 27.00–31.00 or more",
+      "to": "extent 57.00–62.00"
+     }
+    },
+    {
+     "line": {
+      "id": "look1",
+      "say": "A white snow goose is white all over, apart from black tips to its wings. Legs and feet are rose-red; the bill is pink, and its black cutting edges make a black “grin patch”.",
+      "on": [
+       "wp:Description/p1/s2",
+       "wp:Description/p1/s4"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "look2",
+      "say": "Snow geese come in two colours: white, and a bluish grey that is called “blue”. Among greater snow geese the blue colour is rarely seen.",
+      "on": [
+       "wp:Description/p1/s1",
+       "wp:Description/p1/s2",
+       "wp:Taxonomy/p3/s4"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "habitat",
+   "tiles": [
+    {
+     "line": {
+      "id": "hab1",
+      "say": "Snow geese nest on tundra in the Arctic, north of the timberline. They have wintering grounds on salt marshes.",
+      "on": [
+       "wp:Ecology/p2/s2",
+       "wp:lead/p2/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "hab2",
+      "say": "On migration snow geese travel in big flocks. Often they stop at traditional resting places, in spectacular numbers.",
+      "on": [
+       "wp:Ecology/p1/s2",
+       "wp:Ecology/p1/s3"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "food",
+   "tiles": [
+    {
+     "tiles": [
+      {
+       "icon": "lorc/wheat",
+       "word": {
+        "id": "eat1",
+        "wpw": "wp:Ecology/p1/s2",
+        "from": "grain"
+       }
+      }
+     ],
+     "tiles_note": "“Grain” is Wikipedia’s word for what snow geese eat in winter."
+    },
+    {
+     "line": {
+      "id": "food1",
+      "say": "Grain left over in fields is what snow geese eat in winter.",
+      "on": [
+       "wp:Ecology/p1/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "food2",
+      "say": "When they are not nesting, snow geese usually eat together, in flocks.",
+      "on": [
+       "wp:Ecology/p1/s1",
+       "wp:Ecology/p1/s2"
+      ]
+     },
+     "more": {
+      "id": "food2b",
+      "say": "Snow geese frequently keep company with greater white-fronted geese, on the move and at their food. The two tend to steer clear of Canada geese, a kind that is often heavier.",
+      "on": [
+       "wp:Ecology/p1/s4"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "nesting",
+   "tiles": [
+    {
+     "figs": [
+      {
+       "kicker": "Eggs in a clutch",
+       "stat": {
+        "id": "clutch",
+        "fig": "3–5",
+        "unit": "eggs",
+        "as": "three to five eggs",
+        "on": [
+         "wp:Breeding/p2/s5"
+        ]
+       }
+      },
+      {
+       "kicker": "Days the eggs are sat on",
+       "stat": {
+        "id": "incub",
+        "fig": "22–25",
+        "unit": "days",
+        "as": "22 to 25 days",
+        "on": [
+         "wp:Breeding/p2/s7"
+        ]
+       }
+      },
+      {
+       "kicker": "Weight at birth",
+       "stat": {
+        "id": "w-birth",
+        "wd": "P2067:1"
+       },
+       "whose": "Wikidata’s figure."
+      }
+     ]
+    },
+    {
+     "line": {
+      "id": "nest1",
+      "say": "The female picks the spot, on a piece of high ground, and builds the nest there. It is a shallow hollow with a lining of plant material, and it may be used again in another year.",
+      "on": [
+       "wp:Breeding/p2/s3",
+       "wp:Breeding/p2/s4"
+      ]
+     },
+     "more": {
+      "id": "nest1b",
+      "say": "Snow geese often nest together, in colonies. Depending on the snow, nesting usually begins between May’s end and June’s first few days.",
+      "on": [
+       "wp:Breeding/p2/s1",
+       "wp:Breeding/p2/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "eggs1",
+      "say": "When her first egg is laid, the female adds down to the lining of the nest. It is the female that sits on the eggs.",
+      "on": [
+       "wp:Breeding/p2/s5",
+       "wp:Breeding/p2/s7"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "young1",
+      "say": "The young birds are out of the nest a few hours after they hatch, or sooner. They find their own food, and both parents guard them.",
+      "on": [
+       "wp:Breeding/p2/s7",
+       "wp:Breeding/p3/s1"
+      ]
+     },
+     "more": {
+      "id": "young1b",
+      "say": "They can fly once 42 to 50 days have passed. The family keeps together until the young reach an age of 2 to 3 years.",
+      "on": [
+       "wp:Breeding/p3/s2"
+      ]
+     }
+    },
+    {
+     "card": {
+      "id": "card-nest",
+      "card": "nest"
+     },
+     "label": "On the game card, the nest is:"
+    }
+   ]
+  },
+  {
+   "part": "behaviour",
+   "tiles": [
+    {
+     "line": {
+      "id": "beh1",
+      "say": "Snow geese call a great deal: they are very vocal birds, whose voices often carry more than a mile.",
+      "on": [
+       "wp:Description/p1/s1",
+       "wp:Description/p1/s8"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "beh2",
+      "say": "On the spring journey snow geese travel in big flocks, very high up and many together, along narrow corridors. From the places where they traditionally winter, the tundra lies more than 4,800 km away.",
+      "on": [
+       "wp:Migration/p1/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "beh3",
+      "say": "Pairs usually form in a bird’s second year and last a long time. Breeding does not usually begin before the third year.",
+      "on": [
+       "wp:Breeding/p1/s1"
+      ]
+     },
+     "more": {
+      "id": "beh3b",
+      "say": "Females are strongly attached to the place where they hatched: they go back there to breed.",
+      "on": [
+       "wp:Breeding/p1/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "beh4",
+      "say": "Arctic foxes and skuas are among the major predators at the nest. They threaten the eggs and the young chicks; adults are generally safe.",
+      "on": [
+       "wp:Ecology/p3/s1",
+       "wp:Ecology/p3/s3"
+      ]
+     },
+     "more": {
+      "id": "beh4b",
+      "say": "Outside the nesting season few predators regularly go after snow geese. Bald eagles, though, readily attack geese in winter.",
+      "on": [
+       "wp:Ecology/p3/s8"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "range",
+   "map": {
+    "fills": [
+     {
+      "area": "con-north-america",
+      "kind": "lives",
+      "word": {
+       "id": "map1",
+       "word": "range2",
+       "from": "North America",
+       "to": "North America"
+      }
+     },
+     {
+      "area": "su-USB",
+      "kind": "winters",
+      "word": {
+       "id": "map2",
+       "word": "range2",
+       "from": "migrating and wintering in the U. S.",
+       "to": "migrating and wintering in the U. S."
+      }
+     }
+    ],
+    "not_drawn": [
+     {
+      "word": {
+       "id": "nd1",
+       "word": "range2",
+       "from": "breeds in high latitudes",
+       "to": "breeds in high latitudes"
+      },
+      "why": "a direction, the far north, and not a land; no area of the map’s set has that name"
+     },
+     {
+      "word": {
+       "id": "nd2",
+       "word": "range2",
+       "from": "S. to Cuba",
+       "to": "S. to Cuba"
+      },
+      "why": "a limit (“S. to”): the book says how far south the bird goes, so Cuba gets no mark of its own"
+     },
+     {
+      "word": {
+       "id": "nd3",
+       "word": "range2",
+       "from": "chiefly along the Atlantic coast",
+       "to": "chiefly along the Atlantic coast"
+      },
+      "why": "a coast, not a land; no area of the map’s set has that name"
+     }
+    ]
+   },
+   "which": {
+    "id": "which",
+    "say": "North America is filled whole, though the book goes on with narrower words: wintering in the United States, south to Cuba, chiefly along the Atlantic coast. For the winter the main part of the United States is filled. Canada is filled whole for a sentence that names only its north-east.",
+    "on": [
+     "range2",
+     "wp:Description/p3/s5"
+    ]
+   },
+   "map_wikipedia": [
+    {
+     "area": "CAN",
+     "kind": "breeds",
+     "rule": "part",
+     "word": {
+      "id": "mapw1",
+      "wpw": "wp:Description/p3/s5",
+      "from": "northeastern Canada"
+     }
+    }
+   ],
+   "map_note": {
+    "text": "North America and, for the winter, the United States without Alaska and Hawaii are filled from a book of 1903. Canada is marked “Breeds” for a sentence of Wikipedia’s, which names only its north-east. The lines below name less land than the map fills: the north-east of Canada and the plain along the Atlantic coast.",
+    "of": [
+     "map1",
+     "map2",
+     "mapw1",
+     "rng1",
+     "rng2"
+    ]
+   },
+   "tiles": [
+    {
+     "line": {
+      "id": "rng1",
+      "say": "The greater snow goose nests in the north-east of Canada: farther north and farther east than the other subspecies.",
+      "on": [
+       "wp:Description/p3/s5",
+       "wp:Taxonomy/p3/s1",
+       "wp:Taxonomy/p3/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "rng2",
+      "say": "It migrates along the Atlantic Flyway. For the winter it keeps to the coastal plain of the Atlantic, and its range there is relatively more restricted.",
+      "on": [
+       "wp:Migration/p2/s2"
+      ]
+     },
+     "more": {
+      "id": "rng2b",
+      "say": "A 1903 book has the greater snow goose breeding in high latitudes and wintering in the United States, chiefly along the Atlantic coast and south as far as Cuba.",
+      "on": [
+       "H:s",
+       "range2"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "conservation",
+   "tiles": [
+    {
+     "status": {
+      "id": "status",
+      "wd": "P141"
+     }
+    },
+    {
+     "line": {
+      "id": "con1",
+      "say": "Greater snow geese were growing fewer when the 20th century began. Their numbers have since recovered to sustainable levels.",
+      "on": [
+       "wp:Ecology/p2/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "con2",
+      "say": "North America’s snow geese have grown so many that the Arctic tundra they breed on and the salt marshes they winter on are both being badly damaged. That affects other species living there too.",
+      "on": [
+       "wp:Ecology/p2/s2"
+      ]
+     },
+     "more": {
+      "id": "con2b",
+      "say": "Hunters have been allowed more geese, longer seasons and new methods. This has not brought down the overall number of North America’s snow geese.",
+      "on": [
+       "wp:Population/p2/s3"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "fun",
+   "facts": [
+    {
+     "head": {
+      "id": "ff1",
+      "say": "People have seen snow geese nest close to the nests of snowy owls: likely a way to keep predators off.",
+      "on": [
+       "wp:Ecology/p3/s4",
+       "wp:Ecology/p3/s6",
+       "wp:Ecology/p3/s8"
+      ]
+     },
+     "more": {
+      "id": "ff1b",
+      "say": "With no snowy owls around, far fewer of their nests did well. Scientists believe the owls, being hunters themselves, could keep rival predators off the nests.",
+      "on": [
+       "wp:Ecology/p3/s5"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff2",
+      "say": "Where snow geese feed, the soil holds minerals that can stain their heads rusty brown.",
+      "on": [
+       "wp:Description/p1/s1",
+       "wp:Description/p1/s7"
+      ]
+     },
+     "more": {
+      "id": "ff2b",
+      "say": "A 1903 book says the head is usually found washed or stained with rusty-brown, like a swan’s.",
+      "on": [
+       "plum1"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff3",
+      "say": "Snow geese spend more than half of every year travelling between their nesting areas and warmer places for the winter.",
+      "on": [
+       "wp:Migration/p1/s1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "names",
+   "tiles": [
+    {
+     "line": {
+      "id": "nam1",
+      "say": "The snow goose gets its name from its plumage, which is typically white.",
+      "on": [
+       "wp:lead/p1/s1",
+       "wp:lead/p1/s3"
+      ]
+     },
+     "more": {
+      "id": "nam1b",
+      "say": "There are dark snow geese too. They are often known as blue geese.",
+      "on": [
+       "wp:lead/p1/s1",
+       "wp:lead/p1/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam2",
+      "say": "In 1750 the English naturalist George Edwards pictured the snow goose in a book of his, and described it. His English name for it was “the blue-winged goose”.",
+      "on": [
+       "wp:Taxonomy/p1/s1",
+       "wp:Taxonomy/p1/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam3",
+      "say": "The scientific name of the snow goose is built from Latin words for “goose” and “bluish”.",
+      "on": [
+       "wp:Taxonomy/p1/s6",
+       "wp:Taxonomy/p1/s7"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam4",
+      "say": "A 1903 book lists it as the Greater Snow Goose and adds four more names: Red Goose, White Brant, Yellow Wavey and Common Wavey.",
+      "on": [
+       "H:s"
+      ]
+     }
+    }
+   ]
+  }
+ ],
+ "candidates": [
+  {
+   "say": "Standing, a lesser snow goose is between 64 and 79 cm tall.",
+   "on": [
+    "wp:Description/p3/s4"
+   ],
+   "why": "a figure of the other subspecies; the page compares the two by weight, where the article gives each a figure of the same kind"
+  },
+  {
+   "say": "Wikidata gives an adult weight of 2.63 kg.",
+   "on": [
+    "wd:P2067:2"
+   ],
+   "why": "it lies below the article’s average for this goose and inside the article’s span for the lesser; beside them it would read as a third weight of the same bird"
+  },
+  {
+   "say": "An egg is 7.9–8.3 cm long and 5.1–5.5 cm across.",
+   "on": [
+    "wp:Breeding/p2/s6"
+   ],
+   "why": "the page ran long; Nesting keeps the clutch, the days and the weight at birth"
+  },
+  {
+   "say": "A 1903 book describes the plumage as pure white, with black ends to the primaries.",
+   "on": [
+    "plum1"
+   ],
+   "why": "the article’s line on the look says as much; the book’s rusty head stands among the fun facts"
+  },
+  {
+   "say": "Breeding lasts from late May until mid-August.",
+   "on": [
+    "wp:Migration/p1/s1"
+   ],
+   "why": "the page ran long; the fun fact keeps the half year of travelling"
+  },
+  {
+   "say": "All snow geese taken together breed in Alaska, Canada and Greenland and at Siberia’s north-eastern tip; their winter lands run from the south-west of British Columbia to Mexico.",
+   "on": [
+    "wp:lead/p2/s1"
+   ],
+   "why": "the sentence is about every snow goose, and most of that range is the lesser’s; Range keeps to what the article says of the greater"
+  },
+  {
+   "say": "Edwards drew a preserved bird; James Isham had carried it to London from Canada’s Hudson Bay region.",
+   "on": [
+    "wp:Taxonomy/p1/s3"
+   ],
+   "why": "a detail of the name’s history; Its names has four tiles"
+  },
+  {
+   "say": "Linnaeus gave the snow goose its first scientific name in 1758 and put it with the ducks.",
+   "on": [
+    "wp:Taxonomy/p1/s4",
+    "wp:Taxonomy/p1/s5"
+   ],
+   "why": "the page ran long; Its names keeps the English names and what the Latin means"
+  },
+  {
+   "say": "Its nearest relative is Ross’s goose; where both nest side by side the two hybridize now and then, and the hybrids are fertile.",
+   "on": [
+    "wp:Taxonomy/p1/s8",
+    "wp:Breeding/p4/s1"
+   ],
+   "why": "as much about another goose as about this one"
+  },
+  {
+   "say": "One dominant gene makes a snow goose dark.",
+   "on": [
+    "wp:Description/p2/s4"
+   ],
+   "why": "hard for a child of ten, and this goose is seldom dark"
+  },
+  {
+   "say": "White and blue snow geese breed with each other, and a young bird mostly picks a mate coloured like its parents.",
+   "on": [
+    "wp:Description/p2/s1",
+    "wp:Description/p2/s5"
+   ],
+   "why": "good facts, left out for length: this goose is seldom blue"
+  },
+  {
+   "say": "In March 2015 avian cholera killed 2,000 snow geese in the north of Idaho, on their way to Canada.",
+   "on": [
+    "wp:Migration/p3/s1"
+   ],
+   "why": "one event, far from this goose’s Atlantic route"
+  },
+  {
+   "say": "Stray snow geese reach Europe, and a few once landed on O’ahu.",
+   "on": [
+    "wp:Vagrancy/p1/s1",
+    "wp:Vagrancy/p2/s1"
+   ],
+   "why": "stray birds, and not said of the greater snow goose"
+  },
+  {
+   "say": "More than 5 million lesser snow geese breed.",
+   "on": [
+    "wp:Population/p1/s1"
+   ],
+   "why": "a count of the other subspecies; the article gives none for the greater"
+  },
+  {
+   "say": "A 1903 book calls it a mistake to suppose that these large white geese are confined to the east of North America.",
+   "on": [
+    "range3"
+   ],
+   "why": "at odds with the article, which has this goose on the Atlantic side; told in the doubts"
+  },
+  {
+   "say": "The 1903 book also measures the wing, the tail, the bill and the tarsus.",
+   "on": [
+    "size3"
+   ],
+   "why": "measures of a bird in the hand, with no unit named"
+  },
+  {
+   "say": "Lesser snow geese traditionally wintered in marshes by the coast and dug there for grass roots.",
+   "on": [
+    "wp:Migration/p2/s3"
+   ],
+   "why": "said of the other subspecies"
+  },
+  {
+   "say": "Wolves, coyotes and bears have reportedly been predators at the nest too.",
+   "on": [
+    "wp:Ecology/p3/s7"
+   ],
+   "why": "a hedged report; the line on foxes and skuas is the firmer one"
+  },
+  {
+   "say": "The 1903 book’s Latin name for the bird ends in nivalis, which the book explains as like snow, snowy.",
+   "on": [
+    "H:s"
+   ],
+   "why": "an older scientific name would need explaining; the heading’s English names are shown"
+  }
+ ],
+ "not_found": [],
+ "doubts": [
+  "The card names a subspecies, and the article tells of all snow geese. A line that rests on a sentence about snow geese in general says “snow geese” or “the snow goose”; the lines that say “greater snow goose” rest on the sentences that name it (its size, where it nests, its flyway and winter range, its numbers, its colour).",
+  "Sentences that begin with “It” or “They”: the weights of the ruler and the 79 cm rest on a sentence that begins “It”, and the sentence before it names the greater snow goose. A figure may cite one sentence only, so the two rows are named “its own” and “it”, which claim no more than the sentence. Where a line names snow geese on a sentence that says “they”, a sentence that names the bird is cited beside it.",
+  "The 79 cm: the article does not say whether it is a length or a standing height (the lesser’s figure, one sentence earlier, is a height). The page says “measures”. It stands in a line and not as a figure: the sentence’s “about” stands before the weight, far from the 79 cm, and a figure would lose it.",
+  "Weights: the article gives the greater snow goose about 3.2 kg on average and up to 4.5 kg. The 1903 book says “5 or 6 lbs.”, about 2.3 to 2.7 kg, which lies inside the article’s span for the lesser. Both are shown as what they are; the book’s stays in pounds, in its own words. Wikidata’s adult weight of 2.63 kg is not shown (candidates). Wikidata’s weight at birth, 127 g, is shown under Nesting and named as Wikidata’s.",
+  "The book’s measures are quotations in the data and name no unit; by the book’s habit they are inches. Its length of 27 to 31 or more would be 69 to 79 cm and more, its extent of 57 to 62 about 145 to 157 cm: both agree with the article’s 79 cm and its wingspan of 135 to 165 cm. The page shows the book’s own figures without a unit and says that none is named.",
+  "Wingspan: the article’s 135 to 165 cm is said of both subspecies, and the small line under the figure says so. Wikidata’s 148.5 cm cites a work this site links and never copies and is not shown; the card prints 150.",
+  "Clutch: the article’s three to five. Wikidata’s “litter size” of 4.5 is no whole number and may not be shown.",
+  "The map, the continent: the book’s range begins with the two words “North America” and then narrows them: breeding in high latitudes, wintering in the United States, south to Cuba, chiefly along the Atlantic coast. The guide fills a continent where the book names the continent, so North America is filled whole under “Lives”, with Greenland, Mexico, Central America and the Caribbean: far more land than the book’s narrowing words leave. The rows of the ruling of 7 Dec 2026 for regions of North America named as a whole (“Eastern N. Am.”, “Temperate N. Am.”, “North America east of the Rocky Mountains”: Canada and the United States) were read and not applied. The book names the continent with no word that makes it a region, and in a later sentence it denies that the bird is confined to the east. I was not sure that these words are of the rows’ kind, so the map is drawn as the guide says; the nearest row is the one for a continent named as a whole (“Throughout Europe …”: the continent). Should the owner want Canada and the United States for this book’s “North America”, it needs a ruling: the frozen list of ruled words has no entry for it, and a second reader judges the fill by the rule of names.",
+  "The map, the United States: “migrating and wintering in the U. S.” fills the United States (main part), without Alaska and Hawaii, under “Winters”. The guide says to take the whole land where the book does not name the far parts by themselves, and this entry names neither. Against that: every map of the first twenty that rests on this book draws its “U. S.” as the main part, the row “Western U. S.: the United States” does not say which of the two areas is meant, and the entry itself puts the winter chiefly along the Atlantic coast. I took the main part. The map then shows less than the whole land, which is no fault by the rulings; the line under the legend says “the main part”, and the line under the map names Alaska and Hawaii as left out. A case between the guide’s sentence and the practice: for a decision.",
+  "The map, Cuba: “S. to Cuba” is a limit and gets no fill of its own (a name after “to” is an end of the range, not a place). Cuba lies inside the filled continent all the same. The second ruling of 7 Dec 2026 (a far land that only an old book names) does not bear: Cuba is not filled for its name, and it lies in the continent the article names.",
+  "The map, the far north and the coast: “breeds in high latitudes” is a direction and “the Atlantic coast” a coast; neither is an area of the set, and both stay in “About this map” as named and not drawn.",
+  "The map, Canada: filled whole under “Breeds” for the article’s sentence on where the greater snow goose nests, which names the north-east of Canada (clause “part”). The set has regions and provinces of Canada, none of that name. By the answer of 7 Dec 2026 on a part that the set lacks, the land is filled whole and the line under the map says which part the sentence names. The part is not small beside the land, so it was not left plain.",
+  "The map, lands not taken: the article’s opening names lands for snow geese as a species (Greenland, Alaska, Siberia’s north-eastern tip, British Columbia, the United States, Mexico). They are not places of this map: the sentence is about every snow goose, and the article gives the greater snow goose a range of its own. No line of the page names them. All but Siberia lie inside the book’s continent.",
+  "The 1903 book calls it a mistake to think these geese confined to eastern North America; the article has the greater snow goose on the Atlantic Flyway and, in winter, on the plain along that coast. The book’s remark is kept in candidates and not shown.",
+  "The status: Wikidata’s Least Concern is of the Red List’s edition 2021.3. The generator finds no sentence of the article that speaks of a Red List status, and I found none by reading.",
+  "Numbers of birds: the article’s counts (over 5 million breeding birds, a rise of more than 300%) are the lesser snow goose’s. Of the greater it says only that it is the less numerous, and that it declined and recovered; the page says no more.",
+  "Food: one picture, wheat under Wikipedia’s word “grain”, a pair that a reader of pictures has held (“fits”). The card’s food is seed.",
+  "Not used from Wikidata: the range map image, a file of someone else’s whose only source is the project it was imported from.",
+  "Length: 58 statements and about 1,200 words on the face, above the guide’s aim; the map’s legend with its two lines, the ruler and the fixed lines of the status tile are among them. The cuts made for length are among the candidates."
+ ],
+ "status_read": []
+}
