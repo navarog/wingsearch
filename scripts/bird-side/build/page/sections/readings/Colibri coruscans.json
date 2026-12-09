@@ -1,0 +1,888 @@
+{
+ "about": "A second reader’s verdict on every line, note, title and name of a page in sections. Each reading is held to the very words read: “key_sha256” is the SHA-256 of the line, then “ ⟵ ”, then the words it rests on joined by “ ¦ ” (sections.reading_key); the generator makes those words anew from the pinned sources and looks the hash up. “rests_on” names where those words stand. The grounds themselves are not kept (they may be sentences of Wikipedia’s); a reader’s note is kept with any row of five words or more of such a sentence cut short. Written by tools/sections_readings.py.",
+ "readings": [
+  {
+   "bird": "Colibri coruscans",
+   "fact": "lead1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "This hummingbird is a bird of the highlands. It is widespread in those of South America’s north and west.",
+   "key_sha256": "1ca7b960a60392dbc849686f05b88b094761c14d7df525aa1275cda414643452",
+   "note": "The ground says 'widespread in highlands […]'; the line says the same.",
+   "rests_on": [
+    "wp:lead/p1/s1"
+   ]
+  },
+  {
+   "bird": "Colibri coruscans",
+   "fact": "elev",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Mostly lives at heights of: 1,000–4,500 m",
+   "key_sha256": "b041c46eb781fe49802d33ad8666ccd9c7243da30cac92692bfbcd928a8d7cd1",
+   "note": "The ground says 'mostly ranges from […]'. The hedge 'mostly', the span and the unit are all kept.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s5"
+   ]
+  },
+  {
+   "bird": "Colibri coruscans",
+   "fact": "lead2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "When it is cold high up, the bird saves energy at night by going into an extreme torpor. Its body then cools to as low as 8 °C.",
+   "key_sha256": "7e648ddd433c2b66d07ea631f2e4d014673ef6c64c6f06dc04f1094254b0d622",
+   "note": "The ground says 'extreme level of […]' and 'as low as […])'. The hedge 'as low as' is kept.",
+   "rests_on": [
+    "wp:Physiology/p1/s1"
+   ]
+  },
+  {
+   "bird": "Colibri coruscans",
+   "fact": "lead2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In the daytime its body temperature is 36 °C.",
+   "key_sha256": "9404dcf0f3ab23a924d04d5d0f5d7d13c98564f2811ed5a27f15dabb265e92b9",
+   "note": "The ground says 'its daytime body […])'.",
+   "rests_on": [
+    "wp:Physiology/p1/s1"
+   ]
+  },
+  {
+   "bird": "Colibri coruscans",
+   "fact": "len",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "How long: 13–14 cm",
+   "key_sha256": "69956f2c55457edb425754b6ce0fd73e2af0321b23523ef57160f830cbfd29c3",
+   "note": "The ground says '13 to 14 […]'. The figure is the length, as the name says.",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Colibri coruscans",
+   "fact": "w-m",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "A male’s weight: 5.8–8.5 g",
+   "key_sha256": "71adcee29e1bc51fb78dbe77f46f990e280e59752a381aecb9fe61bc6eb9ce83",
+   "note": "The ground says 'Male birds weigh […]'.",
+   "rests_on": [
+    "wp:Description/p1/s2"
+   ]
+  },
+  {
+   "bird": "Colibri coruscans",
+   "fact": "w-f",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "A female’s weight: 6–7.5 g",
+   "key_sha256": "3cbaa9dbe281faf52a2d435e2b17a2f8584a8b8e9d1b19117690a209def8d709",
+   "note": "The ground says 'females 6 to […]'.",
+   "rests_on": [
+    "wp:Description/p1/s2"
+   ]
+  },
+  {
+   "bird": "Colibri coruscans",
+   "fact": "look1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A male of the subspecies C. c. coruscans is metallic bluish green above. His chin is bluish violet and his belly blue; the rest of his underside is green.",
+   "key_sha256": "15d4af7f23cbc808fa65c4ca2d647c5aaf3a1f49d5df8ecb92c55ec927c16bad",
+   "note": "The ground says 'The nominate male's […]', and the second ground names the nominate as C. c. coruscans.",
+   "rests_on": [
+    "wp:Description/p1/s3",
+    "wp:Taxonomy_and_systematics/p1/s1"
+   ]
+  },
+  {
+   "bird": "Colibri coruscans",
+   "fact": "look1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Over the ears lie long plumes of bluish violet, which the bird can raise.",
+   "key_sha256": "3d83d2bb68e091965ab076bc7d202afc8b9fd73531cc5216d67d7ac1af6fe3b0",
+   "note": "The ground says 'Long erectile bluish […]'. 'Which the bird can raise' is a plain rendering of 'erectile'.",
+   "rests_on": [
+    "wp:Description/p1/s4"
+   ]
+  },
+  {
+   "bird": "Colibri coruscans",
+   "fact": "look2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A female looks like a male but is smaller. Behind her eye there is often a white spot.",
+   "key_sha256": "ad1ed158c560480a5d32163ee6a2ae7d3087311780b3b429edd608799ad87520",
+   "note": "The ground says 'Females are similar […]'. The hedge 'often' is kept.",
+   "rests_on": [
+    "wp:Description/p1/s6"
+   ]
+  },
+  {
+   "bird": "Colibri coruscans",
+   "fact": "look2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Near the end of the metallic green tail runs a band of steely blue.",
+   "key_sha256": "ff085dcbd95f31a7d07da86a4caae68f0b80798807586e3a928c88b6c57dde8d",
+   "note": "The grounds say 'The tail is […]'; the line says the same.",
+   "rests_on": [
+    "wp:Description/p1/s5"
+   ]
+  },
+  {
+   "bird": "Colibri coruscans",
+   "fact": "hab1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It lives in many kinds of half-open country.",
+   "key_sha256": "60378f000d72900c3ffd6500670f1c7436d7fde77c123c2b728f367f9f618249",
+   "note": "'A wide range […]' is fairly put as 'many kinds of half-open country'.",
+   "rests_on": [
+    "wp:lead/p1/s2"
+   ]
+  },
+  {
+   "bird": "Colibri coruscans",
+   "fact": "hab1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Among the open landscapes it lives in are páramo, city parks, gardens, woodland, and the edges of forest, both subtropical and temperate.",
+   "key_sha256": "478c2076c5509767ae6e6114219f3b2b95c2c65dbd1cb247c0fda3a9e0d35fe6",
+   "note": "The line lists the same open landscapes as the grounds: edges of subtropical […], páramo.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s4"
+   ]
+  },
+  {
+   "bird": "Colibri coruscans",
+   "fact": "hab2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Even big cities have it, Quito for one: it lives in their gardens and parks.",
+   "key_sha256": "7a0936b8f08c937ee9028315f6e0fed664266a2228b069dff5177900e71bc4ea",
+   "note": "The grounds say 'even in gardens […]'; the line keeps Quito as one example and adds nothing.",
+   "rests_on": [
+    "wp:lead/p1/s2"
+   ]
+  },
+  {
+   "bird": "Colibri coruscans",
+   "fact": "low",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Páramo birds, dry season: as low as […]",
+   "key_sha256": "b6ba734c20d51f417a0a952f6af7658337c53d0231df3a96c0886d0143fed3b5",
+   "note": "The grounds say 'The páramo populations ... move to as […] ... in the dry season'. The name, the hedge 'as low as', the number and the unit all match.",
+   "rests_on": [
+    "wp:Movement/p1/s1"
+   ]
+  },
+  {
+   "bird": "Colibri coruscans",
+   "fact": "food1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It looks for nectar at flowering plants of many kinds.",
+   "key_sha256": "e39b1f68796a731faacb660fa4ea6b4c85ef6fa421611dbe16b2abef2c47e0c5",
+   "note": "'Forages for nectar […]' is fairly put as nectar at flowering plants of many kinds.",
+   "rests_on": [
+    "wp:Feeding/p1/s1"
+   ]
+  },
+  {
+   "bird": "Colibri coruscans",
+   "fact": "food1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It feeds at every level of a forest: down on the ground, up in the canopy, and in between.",
+   "key_sha256": "b6a56617519a737dc96bde4fb7dfa5c001149311b18e80f6a0e5f2f4a3bd8d62",
+   "note": "The grounds say 'at all levels […]'; the line says the same.",
+   "rests_on": [
+    "wp:Feeding/p1/s1"
+   ]
+  },
+  {
+   "bird": "Colibri coruscans",
+   "fact": "food2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It also catches insects in flight.",
+   "key_sha256": "cce0351e84d7728110b55bbe1f79aa123b14e485ba970ec4d84ee7e6416e2317",
+   "note": "'Captures insects on […]' means it catches insects in flight.",
+   "rests_on": [
+    "wp:Feeding/p1/s2"
+   ]
+  },
+  {
+   "bird": "Colibri coruscans",
+   "fact": "clutch",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Eggs in a clutch: 2 eggs",
+   "key_sha256": "e3328b0c93d3dd195f3ff2f21573a0d5f35a8fab82987e26495152c1affc3a6d",
+   "note": "The grounds say 'The clutch size […]'.",
+   "rests_on": [
+    "wp:Breeding/p1/s4"
+   ]
+  },
+  {
+   "bird": "Colibri coruscans",
+   "fact": "incub",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Days the eggs are sat on: 17–18 days",
+   "key_sha256": "f23b4f0922cbf8d90e4e34b8e4d7d63f2beb65f857880e76aef96679d5bc0c31",
+   "note": "The grounds say 'The incubation time […]'. The name 'days the eggs are sat on' is incubation, and the figure and span match.",
+   "rests_on": [
+    "wp:Breeding/p1/s5"
+   ]
+  },
+  {
+   "bird": "Colibri coruscans",
+   "fact": "nest1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The nest is cup-shaped. Soft plant material goes into it, and lichens decorate its outer side.",
+   "key_sha256": "49519cae6ea8f387fdbe83bb7240bc53a20ed86adcd2c91f419b5ea3f611f0d9",
+   "note": "Matches \"a cup made […].\"",
+   "rests_on": [
+    "wp:Breeding/p1/s2"
+   ]
+  },
+  {
+   "bird": "Colibri coruscans",
+   "fact": "nest1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It sits on a level branch or is fixed to a drooping twig; sometimes it is in a crack in rocks.",
+   "key_sha256": "fcdf410d6138674359074252773b4c5f4d0106f4a203b4a8cd3abed915187a0e",
+   "note": "Matches \"placed on a […]\". The \"sometimes\" is kept for the rock cleft.",
+   "rests_on": [
+    "wp:Breeding/p1/s3"
+   ]
+  },
+  {
+   "bird": "Colibri coruscans",
+   "fact": "eggs1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Once the eggs have hatched, the young take 20 to 22 days to fledge.",
+   "key_sha256": "1fe6775cacc92913ef93e20ccfce66419db32fd5856f2c3ebfa6216b81764278",
+   "note": "Matches \"fledging 20 to […]\".",
+   "rests_on": [
+    "wp:Breeding/p1/s5"
+   ]
+  },
+  {
+   "bird": "Colibri coruscans",
+   "fact": "eggs1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "There are reports that males take some care of the young, but this is not confirmed.",
+   "key_sha256": "264052f7a6d3b758abea9f08772f588e3c6ae576598d85942c9c99739f665f37",
+   "note": "Matches \"some care of […].\"",
+   "rests_on": [
+    "wp:Breeding/p1/s6"
+   ]
+  },
+  {
+   "bird": "Colibri coruscans",
+   "fact": "nest2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "When it breeds depends on the place: July to October in Venezuela, December to February in Argentina.",
+   "key_sha256": "e5e6b2d00fbc291ec60c48c87c7d24182f44cde9c79fe66f5dccf96c9a4c2fa3",
+   "note": "Matches \"breeding seasons vary […].\"",
+   "rests_on": [
+    "wp:Breeding/p1/s1"
+   ]
+  },
+  {
+   "bird": "Colibri coruscans",
+   "fact": "beh1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It is a very vocal bird, and a territorial one.",
+   "key_sha256": "2a4bbc66e291a3f8a361557a960a83e1cb971803b72f060d76566c1814f51d29",
+   "note": "Matches \"It is highly […].\"",
+   "rests_on": [
+    "wp:lead/p1/s3",
+    "wp:Vocalization/p1/s1"
+   ]
+  },
+  {
+   "bird": "Colibri coruscans",
+   "fact": "beh2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its main song is a long string of metallic chips, each of one syllable.",
+   "key_sha256": "ed1bc70cbda68b91eac04847353fdc4b3017d6cd7b644f2a051735b2180067c3",
+   "note": "\"Principal song\" is given as main song, and \"a long series […]\" is rendered faithfully.",
+   "rests_on": [
+    "wp:Vocalization/p1/s2"
+   ]
+  },
+  {
+   "bird": "Colibri coruscans",
+   "fact": "beh2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "While it displays in the air it sings something else as well: squeals and chips, short warbles and gurgling sounds, all mixed.",
+   "key_sha256": "585a5486ba17a7275b5b8e3ee3bed5ec197f95baf57ca8e87a9a3221d1056baf",
+   "note": "Matches \"also sings 'a […]\".",
+   "rests_on": [
+    "wp:Vocalization/p1/s3"
+   ]
+  },
+  {
+   "bird": "Colibri coruscans",
+   "fact": "beh3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "When it calls, it repeats a rattle that is dry and short.",
+   "key_sha256": "cceeb104425e0dc4ce2f29ac95b2111ee94bb2624f345f3bb7aebd6f77994ae8",
+   "note": "Matches \"a repeated short […]\".",
+   "rests_on": [
+    "wp:Vocalization/p1/s4"
+   ]
+  },
+  {
+   "bird": "Colibri coruscans",
+   "fact": "which",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Eight countries are filled whole, though the sentences place the bird only in mountains there: in the Andes, in two sierras and on the tepuis. Of Chile they name the north, of Argentina the north-west, of Guyana the west. Of Brazil the state of Roraima alone is filled.",
+   "key_sha256": "26516ffe9eb0cc1d08fb1100c9e1cfa4f403d5a6f6cf1a84c067f1795977eecd",
+   "note": "The legend fills eight countries plus Roraima. The sentences place the bird only in the Sierra de Perijá, the Sierra Nevada de […], the Andes and the tepuis, with \"northern Chile\", \"northwestern Argentina\", \"western Guyana\" and […]\".",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s2",
+    "wp:Distribution_and_habitat/p1/s3"
+   ]
+  },
+  {
+   "bird": "Colibri coruscans",
+   "fact": "rng1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It lives in the Andes of seven countries: Venezuela, Colombia, Ecuador and Peru, then Bolivia, and on into the north of Chile and the north-west of Argentina.",
+   "key_sha256": "8329228ee26c7372d884507392e2b0bbd3b263a8a93c3013a5df733296e9db8a",
+   "note": "The grounds say 'the Andes from […]'. That is seven countries, so the count and the north and north-west parts match.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s2"
+   ]
+  },
+  {
+   "bird": "Colibri coruscans",
+   "fact": "rng1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It is found, too, in the Sierra de Perijá of Venezuela and in Colombia’s Sierra Nevada of Santa Marta.",
+   "key_sha256": "0d8d37b6a0baec2f2e17f340ae68fc3c1240b70aec40a56e5c5c4732a4058b3f",
+   "note": "The grounds say 'It is found […]'.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s2"
+   ]
+  },
+  {
+   "bird": "Colibri coruscans",
+   "fact": "rng2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The subspecies C. c. germanus lives on the tepuis: in southern Venezuela, in western Guyana and, next to them, in Roraima, a state of Brazil.",
+   "key_sha256": "fadb1ac2cba6f6a3ed4a2450944df25329e9afa22f4980bd1c97e3e146c02883",
+   "note": "The grounds say 'C. c. germanus […]'.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s3"
+   ]
+  },
+  {
+   "bird": "Colibri coruscans",
+   "fact": "rng2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The Venezuelan Coastal Range is one more of the highlands where it is widespread.",
+   "key_sha256": "d390a78cf546a1757b98198cd91532b5527e6ce2bbbc391d0764ea537e97df39",
+   "note": "The grounds say it is 'widespread in highlands … including … the Venezuelan Coastal Range'.",
+   "rests_on": [
+    "wp:lead/p1/s1"
+   ]
+  },
+  {
+   "bird": "Colibri coruscans",
+   "fact": "rng3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Birds that live below the páramo generally stay all year, though they may move a short way.",
+   "key_sha256": "b55e7b2c3935e82dbc77e114f8e6a90ae5d58a49152bf454033ddaf1b1570574",
+   "note": "The grounds say 'Populations below the […]'. Both hedges are kept.",
+   "rests_on": [
+    "wp:Movement/p1/s2"
+   ]
+  },
+  {
+   "bird": "Colibri coruscans",
+   "fact": "con1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Nobody knows how many there are, or whether their numbers are going up or down.",
+   "key_sha256": "7ace1544db97080f9ef2c51c841f93b6537f32667a1f2f1a69d547bd718b6002",
+   "note": "The grounds say 'its population size […]'. The line leaves out the Least Concern status, which is allowed.",
+   "rests_on": [
+    "wp:Conservation_status/p1/s1"
+   ]
+  },
+  {
+   "bird": "Colibri coruscans",
+   "fact": "con2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It is common in each of its kinds of habitat. That includes ones made by people, such as gardens and plantations.",
+   "key_sha256": "b2a28ae4393ff3932806365e37cf2f57ad7469f27b3378b4f1c1be9a7b05801f",
+   "note": "The grounds say 'common in its […]'.",
+   "rests_on": [
+    "wp:Conservation_status/p1/s2"
+   ]
+  },
+  {
+   "bird": "Colibri coruscans",
+   "fact": "con2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Across its range it is often the commonest of the hummingbirds.",
+   "key_sha256": "59cc9f93e35d0039af3a75b1d0d65eff1c06f0a6df3c604883c94a47c8ef9fab",
+   "note": "The grounds say 'is often the […]'. The hedge 'often' is kept.",
+   "rests_on": [
+    "wp:lead/p1/s2"
+   ]
+  },
+  {
+   "bird": "Colibri coruscans",
+   "fact": "ff1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "One study says that in this bird the barrier between blood and air is thinner, on average, than in any other bird: 0.183 micrometres.",
+   "key_sha256": "29273cb4d57e5f120bd1b6233bc054cfc8a2ea9c54782e7e0dded40fc2070f91",
+   "note": "The grounds say 'According to one […]) … in birds'. The source, the mean, the figure and the unit all match.",
+   "rests_on": [
+    "wp:Physiology/p2/s1"
+   ]
+  },
+  {
+   "bird": "Colibri coruscans",
+   "fact": "ff1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The same study gives it the largest breathing surface for its body weight among birds.",
+   "key_sha256": "409fe227adcbb0e094cb0f9c61abca7e04d9f41d70f92c6942acbd7373e72909",
+   "note": "The grounds say 'the highest mass […]', from the same study. 'For its body weight' is a plain rendering of 'mass-specific'.",
+   "rests_on": [
+    "wp:Physiology/p2/s1"
+   ]
+  },
+  {
+   "bird": "Colibri coruscans",
+   "fact": "ff2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In most habitats it is very aggressive: while it defends flowering trees, it dominates all the other hummingbirds.",
+   "key_sha256": "dac40219187eb3522d609946df728b0925dbe1a76bd24ca7981776e7bf3028e8",
+   "note": "The ground says \"very aggressive in […]\". The line keeps \"most\" and adds nothing.",
+   "rests_on": [
+    "wp:Feeding/p1/s3"
+   ]
+  },
+  {
+   "bird": "Colibri coruscans",
+   "fact": "ff2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In the páramo, though, nobody has seen such aggression.",
+   "key_sha256": "a4ca3f8283c381791a8451f9366d79498c84daa4a83cffc73ef9c1a2f4ccebec",
+   "note": "\"aggression has not […]\" is the same claim as \"nobody has seen such aggression\" there.",
+   "rests_on": [
+    "wp:Feeding/p1/s3"
+   ]
+  },
+  {
+   "bird": "Colibri coruscans",
+   "fact": "nam1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "There are two subspecies of this bird: C. c. germanus and C. c. coruscans.",
+   "key_sha256": "04c57a7244013f273da66e15218cc7c9a334b6247c8352f799fedc7447145de8",
+   "note": "\"two subspecies, the […]\". Same two names, same count.",
+   "rests_on": [
+    "wp:Taxonomy_and_systematics/p1/s1"
+   ]
+  },
+  {
+   "bird": "Colibri coruscans",
+   "fact": "nam1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "People have proposed further subspecies, split off from these two, but that view is not widely accepted.",
+   "key_sha256": "9718df863c039753b55b1b77bed8945f00938401232de4f39ba171dfb70ca53a",
+   "note": "\"Other subspecies have […]\". The line keeps both the proposal and the hedge.",
+   "rests_on": [
+    "wp:Taxonomy_and_systematics/p1/s2"
+   ]
+  },
+  {
+   "bird": "Colibri coruscans",
+   "fact": "nam2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "C. c. germanus looks essentially like the other subspecies, but is somewhat bluer on the forehead, the underside and the tail.",
+   "key_sha256": "59f0c9e4cd342d7d2fa228ff19e45bdb466e526612fb1017a41df8f64ab882bb",
+   "note": "\"essentially the same […]\". With only two subspecies, \"the other\" is the nominate, and \"somewhat\" is kept.",
+   "rests_on": [
+    "wp:Description/p1/s7",
+    "wp:Taxonomy_and_systematics/p1/s1"
+   ]
+  },
+  {
+   "bird": "Colibri coruscans",
+   "fact": "nam3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its scientific name is Colibri coruscans.",
+   "key_sha256": "50bdbc7c874d540a499a0dec848dfbf7261791eaf8ef5521edeff6690f67ef85",
+   "note": "\"The sparkling violetear […])\".",
+   "rests_on": [
+    "wp:lead/p1/s1"
+   ]
+  },
+  {
+   "bird": "Colibri coruscans",
+   "fact": "nf-span",
+   "kind": "none",
+   "round": "601",
+   "verdict": "true",
+   "line": "Looked for, and not found: a wingspan. Read for it: Wikipedia, “Sparkling violetear”, the revision of 11 October 2026: no sentence, list, table or caption gives one. Wikidata, item Q929489, as it stood on 29 September 2026: no wingspan.",
+   "key_sha256": "8b7e1c038216573f6d3ffd604078556b4e0f4d345e37936ce6afb537967fa097",
+   "note": "No sentence, list, caption or box row of the article gives a wingspan; the only measures are a length of 13 to 14 cm and weights. Wikidata's statements are P141, P7770, P7725, P2067 (birth weight) and P181, with no P2050."
+  },
+  {
+   "bird": "Colibri coruscans",
+   "fact": "note-1",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "When the dry season comes, the birds of the páramo move lower.",
+   "key_sha256": "20a316718740e1a8cfe126ae045cea689cc44e276da7aa9808f32ee8931906c2",
+   "note": "\"The páramo populations ... move to as […] ... in the dry season\" carries \"move lower\" in the dry season, against the page's 1,000–4,500 m range.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s5",
+    "wp:Movement/p1/s1"
+   ]
+  },
+  {
+   "bird": "Colibri coruscans",
+   "fact": "note-2",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The map is filled only from two sentences of Wikipedia’s. Venezuela, Colombia, Ecuador, Peru, Bolivia, Chile, Argentina and Guyana are filled whole, though the bird is placed in their mountains: the Andes, two sierras and the tepuis are no areas of the map. So the map shows more land than the lines below tell of: of Chile the sentence names only the north, of Argentina the north-west, of Guyana the west. Brazil is filled in one part only, its state of Roraima. The Venezuelan Coastal Range, named below, has no fill of its own.",
+   "key_sha256": "4585bb52c3414c1ab8a407bf364465359daf41cd9404a6f5d91e643e565bb72c",
+   "note": "The filled lands all come from the Distribution s2 sentence (Sierra de Perijá, Santa Marta, \"the Andes ... into northern Chile […]\") and s3 (\"tepuis of southern […]\"). The note states the Chile, Argentina, Guyana and Roraima limits correctly, and the Coastal Range is named only in the lead.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s2",
+    "wp:Distribution_and_habitat/p1/s2",
+    "wp:Distribution_and_habitat/p1/s2",
+    "wp:Distribution_and_habitat/p1/s2",
+    "wp:Distribution_and_habitat/p1/s2",
+    "wp:Distribution_and_habitat/p1/s2",
+    "wp:Distribution_and_habitat/p1/s2",
+    "wp:Distribution_and_habitat/p1/s3",
+    "wp:Distribution_and_habitat/p1/s3",
+    "wp:Distribution_and_habitat/p1/s2",
+    "wp:Distribution_and_habitat/p1/s2",
+    "wp:Distribution_and_habitat/p1/s3",
+    "wp:lead/p1/s1"
+   ]
+  },
+  {
+   "bird": "Colibri coruscans",
+   "fact": "map-1",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Venezuela” is filled and listed under “Lives”, for these words of Wikipedia’s: “Venezuela”. The page fills it by this clause of its rule: the sentence names a part of the land; a part fills the land whole, as a book’s part does.",
+   "key_sha256": "c17ef2f9a1c7dd71e9943d91a33db0a01fbe34331f3c7372df518f7a83e012d6",
+   "note": "\"found in Venezuela's […]\" says the bird lives in Venezuela. It names only parts of the land, which the page's rule fills whole and note-2 discloses.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s2"
+   ]
+  },
+  {
+   "bird": "Colibri coruscans",
+   "fact": "map-2",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Colombia” is filled and listed under “Lives”, for these words of Wikipedia’s: “Colombia”. The page fills it by this clause of its rule: the sentence names a part of the land; a part fills the land whole, as a book’s part does.",
+   "key_sha256": "40aebe0092c34097494b8925a2de573956e08a3ee50d4b41fca169401c3f628f",
+   "note": "The sentence names \"Colombia's Sierra Nevada […]\" as places where \"it is found\", which carries a fill under Lives.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s2"
+   ]
+  },
+  {
+   "bird": "Colibri coruscans",
+   "fact": "map-3",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Ecuador” is filled and listed under “Lives”, for these words of Wikipedia’s: “Ecuador”. The page fills it by this clause of its rule: the sentence names a part of the land; a part fills the land whole, as a book’s part does.",
+   "key_sha256": "51816f2d84bd4fa750e3d80b25744e66584c017ac78eca4b5499d7fcb4718aed",
+   "note": "\"the Andes ... through Colombia, Ecuador\" is given as a place where \"it is found\", which carries a fill under Lives.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s2"
+   ]
+  },
+  {
+   "bird": "Colibri coruscans",
+   "fact": "map-4",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Peru” is filled and listed under “Lives”, for these words of Wikipedia’s: “Peru”. The page fills it by this clause of its rule: the sentence names a part of the land; a part fills the land whole, as a book’s part does.",
+   "key_sha256": "d43614fd88434e8413980313aa4c63f6dbec4c89cf850bf566e0435bfe71041a",
+   "note": "\"the Andes ... through ... Peru\" is given as a place where \"it is found\", which carries a fill under Lives.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s2"
+   ]
+  },
+  {
+   "bird": "Colibri coruscans",
+   "fact": "map-5",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Bolivia” is filled and listed under “Lives”, for these words of Wikipedia’s: “Bolivia”. The page fills it by this clause of its rule: the sentence names a part of the land; a part fills the land whole, as a book’s part does.",
+   "key_sha256": "16dae5dd3410a316272a287954abf3f6f44004cb6334e8812a73148803eda600",
+   "note": "\"the Andes ... through ... Bolivia\" is given as a place where \"it is found\", which carries a fill under Lives.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s2"
+   ]
+  },
+  {
+   "bird": "Colibri coruscans",
+   "fact": "map-6",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Chile” is filled and listed under “Lives”, for these words of Wikipedia’s: “Chile”. The page fills it by this clause of its rule: the sentence names a part of the land; a part fills the land whole, as a book’s part does.",
+   "key_sha256": "82881d6b5e1764430b55923e0756e30e2fb7229767904385218ba67cae0b719b",
+   "note": "The sentence says the bird is found \"into northern Chile\". That is only a part of Chile, which the page's rule lets fill the whole land under Lives.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s2"
+   ]
+  },
+  {
+   "bird": "Colibri coruscans",
+   "fact": "map-7",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Argentina” is filled and listed under “Lives”, for these words of Wikipedia’s: “Argentina”. The page fills it by this clause of its rule: the sentence names a part of the land; a part fills the land whole, as a book’s part does.",
+   "key_sha256": "6116e6a37565d40c0e6e5bd964a52f51a581508f3f9ea70b0d0617216c2493c3",
+   "note": "The sentence says the bird is found \"into ... northwestern Argentina\". That is only a part of Argentina, which the page's rule lets fill the whole land under Lives.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s2"
+   ]
+  },
+  {
+   "bird": "Colibri coruscans",
+   "fact": "map-8",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Guyana” is filled and listed under “Lives”, for these words of Wikipedia’s: “Guyana”. The page fills it by this clause of its rule: the sentence names a part of the land; a part fills the land whole, as a book’s part does.",
+   "key_sha256": "f2ad7d982982b60cf425d91f3f4566cb2de0ad332dfc50677b35ebfa311527e3",
+   "note": "\"C. c. germanus […] ... western Guyana\": a subspecies of this bird is found there, which carries Lives. The sentence names only the west of Guyana, which the rule allows.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s3"
+   ]
+  },
+  {
+   "bird": "Colibri coruscans",
+   "fact": "map-9",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Roraima” is filled and listed under “Lives”, for these words of Wikipedia’s: “Roraima”. The page fills it by this clause of its rule: the sentence names a part of the land; a part fills the land whole, as a book’s part does.",
+   "key_sha256": "4b26207fcbd4a583c0707e6a0dc2db1e766cb1d759dc93ca2e3c3ee176abad30",
+   "note": "\"C. c. germanus […]\" names Roraima as a place where a subspecies of this bird lives.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s3"
+   ]
+  },
+  {
+   "bird": "Colibri coruscans",
+   "fact": "status-read-1",
+   "kind": "status",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wikidata gives this bird the Red List status “least concern” (from the Red List’s edition of 2021). The sentence of Wikipedia’s given as the ground states no other Red List status of the bird, and no newer year for its Red List status: the page need not show it beside Wikidata’s.",
+   "key_sha256": "496555c6b8aae08f610ec90976449c57a29487f9b0af2619e7120a1e7e021311",
+   "note": "The sentence \"The IUCN has […]\" states the same status and gives no year, so it states no other or newer Red List status.",
+   "rests_on": [
+    "wp:Conservation_status/p1/s1"
+   ]
+  },
+  {
+   "bird": "Colibri coruscans",
+   "fact": "label-1",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Life up high",
+   "key_sha256": "b27d34f051ab832864701fb643a03fbb651a48637b3baf563bf25c6d7cbb15ae",
+   "note": "The title is borne out by what stands under it: \"widespread in highlands\", \"In elevation it […]\" and torpor \"during cold temperatures […]\".",
+   "rests_on": [
+    "wp:lead/p1/s1",
+    "wp:Distribution_and_habitat/p1/s5",
+    "wp:Physiology/p1/s1",
+    "wp:Physiology/p1/s1"
+   ]
+  },
+  {
+   "bird": "Colibri coruscans",
+   "fact": "label-2",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "No other violetear is as large.",
+   "key_sha256": "e4e201a635de8871b130e2c8a070f81b99016fb34562a782830eb62ebb52cdc2",
+   "note": "The grounds say \"the largest violetear […]\". \"No other violetear is as large\" says the same and no more.",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Colibri coruscans",
+   "fact": "label-3",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its weight at birth",
+   "key_sha256": "d7881a547fffe06641392d8df2f43593b5fdaf8f8793ba8e35eae24dbe620eda",
+   "note": "Wikidata gives \"mass: 0.75 gram\" with the role \"birth weight\". The name \"Its weight at birth\" claims nothing beyond that role.",
+   "rests_on": [
+    "wd:P2067"
+   ]
+  },
+  {
+   "bird": "Colibri coruscans",
+   "fact": "label-4",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wikidata’s figure, marked there as a birth weight.",
+   "key_sha256": "0edaba33334278f1bacce735d839eec363800436c8fef33d1d857d505c58867f",
+   "note": "The line names Wikidata as the source and says the figure is marked there as a birth weight, which matches \"object of statement has role: birth weight\".",
+   "rests_on": [
+    "wd:P2067"
+   ]
+  },
+  {
+   "bird": "Colibri coruscans",
+   "fact": "label-5",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Size and look",
+   "key_sha256": "911d0792930c2f24ecab25b556b8433391d3e810f8b31a7b50e9874b59ff3ce6",
+   "note": "Everything under the title is length, weight or plumage (colours, ear plumes, tail band, female's white spot). \"Size and look\" covers all of it and claims nothing more.",
+   "rests_on": [
+    "wp:Description/p1/s1",
+    "wd:P2067",
+    "wp:Description/p1/s2",
+    "wp:Description/p1/s2",
+    "wp:Description/p1/s3",
+    "wp:Taxonomy_and_systematics/p1/s1",
+    "wp:Description/p1/s4",
+    "wp:Description/p1/s6",
+    "wp:Description/p1/s5"
+   ]
+  },
+  {
+   "bird": "Colibri coruscans",
+   "fact": "label-6",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Where it mostly lives",
+   "key_sha256": "ce807e9747539ed4ae3e60c6efb3fdabad940e96def0d6be1c7767a9f96018d3",
+   "note": "The row stands beside the elevation figure \"1,000–4,500 m\", and the source says \"In elevation it […]\". The label keeps the hedge \"mostly\" and speaks only of that elevation span.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s5"
+   ]
+  },
+  {
+   "bird": "Colibri coruscans",
+   "fact": "label-7",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the game card, the nest is:",
+   "key_sha256": "7c898c1255a350f6cd7d997a6327e4a4e6ba263f20230c077e2a8f5872644889",
+   "note": "The words only introduce what the card prints, and the card prints \"nest: none\".",
+   "rests_on": [
+    "card:nest"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,34 @@
+{
+ "about": "answers of the second reading, one per part (item id, then the number of the part), each with the words that were given",
+ "entries": {
+  "s-1": {
+   "same": true,
+   "note": "Heading in capitals: MIRO ALBIFRONS. and (SOUTH-ISLAND ROBIN.).",
+   "words": "MIRO ALBIFRONS. (SOUTH-ISLAND ROBIN.)"
+  },
+  "look1-1": {
+   "same": true,
+   "note": "A small speck stands above the word 'upper' in the second line (over the first p); it is a blemish on the paper, the letters are clear. The print goes on with a semicolon after 'yellowish white'; not compared.",
+   "words": "Adult male. Head, neck, sides of the body, and all the upper surface dark sooty grey, the base of the feathers plumbeous; at the root of the upper mandible a small spot of yellowish white"
+  },
+  "size2-1": {
+   "same": true,
+   "note": "Raised points in the print (7·25, ·65, ·85, 1·5, 1·05, ·9), as in the words.",
+   "words": "Total length 7·25 inches; wing, from flexure, 4; tail 3; bill, along the ridge ·65, along the edge of lower mandible ·85; tarsus 1·5; middle toe and claw 1·05; hind toe and claw ·9."
+  },
+  "number1-1": {
+   "same": true,
+   "words": "Total length 7·25 inches"
+  },
+  "look2-1": {
+   "same": true,
+   "note": "The print has the italic 'Obs.' before the first word given; not compared. 'yellowish-white' has its hyphen here.",
+   "words": "This species may readily be distinguished from M. longipes by its appreciably larger size, its darker coloration, and the more defined patch of yellowish-white on the under surface."
+  },
+  "habits1-1": {
+   "same": true,
+   "note": "The first word is set as a capital T with small capitals (THE) as opening type style; read as 'The'.",
+   "words": "The habits of this bird differ in no respect from those of its near congener Miro longipes; and the account given in the foregoing pages may be considered equally applicable to both species."
+  }
+ }
+}

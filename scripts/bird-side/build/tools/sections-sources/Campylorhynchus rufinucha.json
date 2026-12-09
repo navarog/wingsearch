@@ -1,0 +1,26 @@
+{
+ "bird": "Campylorhynchus rufinucha",
+ "files": {
+  "sections/wikipedia/Veracruz_wren.html": {
+   "url": "https://en.wikipedia.org/wiki/Veracruz_wren",
+   "fetched": "2026-12-07T12:56:30Z",
+   "bytes": 117292,
+   "sha256": "9f579295dcc5a6ae7a3c13858419df89579a77e09570bff98d8a70e91ee1dfaa",
+   "licence": "CC BY-SA 4.0"
+  },
+  "sections/wikidata/Q63911.json": {
+   "url": "https://www.wikidata.org/wiki/Special:EntityData/Q63911.json",
+   "fetched": "2026-12-05T05:35:07Z",
+   "bytes": 113352,
+   "sha256": "6a8a8055790422e1a3bf0c22f8aa15442949e3ddce7f2c098d40bdb9799ddd3d",
+   "licence": "CC0 1.0"
+  },
+  "sections/wikidata/Q63911.html": {
+   "url": "https://www.wikidata.org/wiki/Q63911",
+   "fetched": "2026-12-07T12:57:07Z",
+   "bytes": 409776,
+   "sha256": "4d3228178a7ab873144ea2746dfcc91e0096d9f1c436bb5d813d22f445abeede",
+   "licence": "CC0 1.0"
+  }
+ }
+}

@@ -1,0 +1,13 @@
+{
+ "bird": "Augastes scutatus",
+ "fills": [
+  {
+   "area": "BR-MG",
+   "kind": "lives",
+   "words": "Minas Gerais",
+   "fact": "mapw1",
+   "source": "wikipedia"
+  }
+ ],
+ "not_drawn": []
+}

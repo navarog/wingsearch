@@ -5168,12 +5168,6 @@
     "Every visit is counted without cookies by GoatCounter: the site you came from and your country.": {
       "Translated": "\u041a\u043e\u0436\u0435\u043d \u0432\u0456\u0437\u0438\u0442 \u0440\u0430\u0445\u0443\u0454\u0442\u044c\u0441\u044f \u0431\u0435\u0437 cookie \u0441\u0435\u0440\u0432\u0456\u0441\u043e\u043c GoatCounter: \u0441\u0430\u0439\u0442, \u0437 \u044f\u043a\u043e\u0433\u043e \u0432\u0438 \u043f\u0440\u0438\u0439\u0448\u043b\u0438, \u0456 \u0432\u0430\u0448\u0430 \u043a\u0440\u0430\u0457\u043d\u0430."
     },
-    "It also counts the kind of page you open and each {name} game started and finished.": {
-      "Translated": "\u0422\u0430\u043a\u043e\u0436 \u0440\u0430\u0445\u0443\u0454\u0442\u044c\u0441\u044f \u0442\u0438\u043f \u0441\u0442\u043e\u0440\u0456\u043d\u043a\u0438, \u044f\u043a\u0443 \u0432\u0438 \u0432\u0456\u0434\u043a\u0440\u0438\u0432\u0430\u0454\u0442\u0435, \u0456 \u043a\u043e\u0436\u043d\u0430 \u0440\u043e\u0437\u043f\u043e\u0447\u0430\u0442\u0430 \u0439 \u0437\u0430\u0432\u0435\u0440\u0448\u0435\u043d\u0430 \u0433\u0440\u0430 {name}."
-    },
-    "Every game is counted without cookies at its start and its end, with the puzzle's number alone.": {
-      "Translated": null
-    },
     "Edited for Wingsearch: {what}": {
       "Translated": null
     },
@@ -5805,6 +5799,72 @@
       "Translated": null
     },
     "\u00b0": {
+      "Translated": null
+    },
+    "Sightings": {
+      "Translated": null
+    },
+    "Range (books)": {
+      "Translated": null
+    },
+    "Previous map": {
+      "Translated": null
+    },
+    "Next map": {
+      "Translated": null
+    },
+    "Map": {
+      "Translated": null
+    },
+    "Map shown: {view}": {
+      "Translated": null
+    },
+    "Recorded sightings since 2000": {
+      "Translated": null
+    },
+    "This map shows where the bird has been reported since 2000. It is not a range map: empty land can simply mean that nobody reported a sighting there.": {
+      "Translated": null
+    },
+    "The darker a hexagon, the more records it holds.": {
+      "Translated": null
+    },
+    "Records in a hexagon": {
+      "Translated": null
+    },
+    "1 to 9": {
+      "Translated": null
+    },
+    "10 to 99": {
+      "Translated": null
+    },
+    "100 to 999": {
+      "Translated": null
+    },
+    "1,000 to 9,999": {
+      "Translated": null
+    },
+    "10,000 or more": {
+      "Translated": null
+    },
+    "A hexagon is drawn when one place in it has reports from at least two different years, or when it touches a hexagon that is drawn. So a single report far from all others does not show.": {
+      "Translated": null
+    },
+    "This site uses the counts for no commercial purpose.": {
+      "Translated": null
+    },
+    "Counted by half-degree square.": {
+      "Translated": null
+    },
+    "Coast: Natural Earth, public domain.": {
+      "Translated": null
+    },
+    "It also counts the kind of page you open.": {
+      "Translated": null
+    },
+    "A visit to {name}, a game's guesses and how it ends are counted too.": {
+      "Translated": null
+    },
+    "Counted without cookies: a guess's number and result, how a game ended. No bird, nothing typed.": {
       "Translated": null
     }
   },

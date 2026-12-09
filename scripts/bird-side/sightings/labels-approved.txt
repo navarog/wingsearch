@@ -1,0 +1,19 @@
+Sightings
+Range (books)
+Previous map
+Next map
+Map
+Map shown: {view}
+Recorded sightings since 2000
+This map shows where the bird has been reported since 2000. It is not a range map: empty land can simply mean that nobody reported a sighting there.
+The darker a hexagon, the more records it holds.
+Records in a hexagon
+1 to 9
+10 to 99
+100 to 999
+1,000 to 9,999
+10,000 or more
+A hexagon is drawn when one place in it has reports from at least two different years, or when it touches a hexagon that is drawn. So a single report far from all others does not show.
+This site uses the counts for no commercial purpose.
+Counted by half-degree square.
+Coast: Natural Earth, public domain.

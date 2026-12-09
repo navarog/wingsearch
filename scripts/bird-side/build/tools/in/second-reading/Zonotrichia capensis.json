@@ -1,0 +1,91 @@
+{
+ "about": "answers of the second reading, one per part (item id, then the number of the part), each with the words that were given",
+ "entries": {
+  "s-1": {
+   "same": true,
+   "words": "77. ZONOTRICHIA PILEATA (Bodd.). (CHINGOLO SONG-SPARROW.)"
+  },
+  "size1-1": {
+   "same": true,
+   "note": "The three decimal points (5·7, 2·8, 2·2) are raised points in the print, as in the words. In 'on the sides' the e of 'the' is filled and looks like a c; not read for certain. The picture runs on with 'Female similar, but duller in colour and a trifle smaller.' after the last word given.",
+   "words": "Description.—Above dusky grey, striped with blackish brown; the top of the head from the bill to the nape grey; a whitish stripe from the eye to the nape; between the stripe and the grey on the crown black; a narrow chestnut ring round the neck, widening to a large patch on the sides of the chest, the patch bordered with black on its lower part; beneath, throat white; breast and belly ashy white; bill and feet light horn-colour: whole length 5·7 inches, wing 2·8, tail 2·2."
+  },
+  "number1-1": {
+   "same": true,
+   "note": "Raised point in 5·7 in the print, as in the words.",
+   "words": "whole length 5·7 inches"
+  },
+  "range1-1": {
+   "same": true,
+   "note": "The print has the italic 'Hab.' before the words given.",
+   "words": "Central and South America."
+  },
+  "habits1-1": {
+   "same": true,
+   "note": "The print has curly double quotation marks round 'Chingolo.' with the full stop inside the closing mark, as in the words; 'Chingolo' is italic and a space follows the opening mark (not counted).",
+   "words": "The common, familiar, favourite Sparrow over a large portion of the South-American continent is the “Chingolo.”"
+  },
+  "habitat1-1": {
+   "same": true,
+   "words": "As it breeds in the fields on the ground, it can never be equally familiar with man, but in appearance it is like a refined copy of the burly English Sparrow—more delicately tinted, the throat being chestnut instead of black; the head smaller and better proportioned, and with the added distinction of a crest, which it lowers and elevates at all angles to express the various feelings affecting its busy little mind."
+  },
+  "habitat2-1": {
+   "same": true,
+   "note": "A speck stands under the B of 'Buenos'; it is a blemish, not a mark of the type.",
+   "words": "On the treeless desert pampas the Chingolo is rarely seen, but wherever man builds a house and plants a tree there it comes to keep him company, while in cultivated and thickly settled districts it is excessively abundant, and about Buenos Ayres it literally swarms in the fields and plantations."
+  },
+  "food1-1": {
+   "same": true,
+   "words": "They are not, strictly speaking, gregarious, but where food attracts them, or the shelter of a hedge on a cold windy day, thousands are frequently seen congregated in one place; when disturbed, however, these accidental flocks immediately break up, the birds scattering abroad in different directions."
+  },
+  "voice1-1": {
+   "same": true,
+   "note": "A speck stands under the first o of 'continuing'; it is a blemish, not a mark of the type.",
+   "words": "The Chingolo is a very constant singer, his song beginning with the dawn of day in spring, and continuing until evening; it is very short, being composed of a chipping prelude and four long notes, three uttered in a clear thin voice, the last a trill."
+  },
+  "voice3-1": {
+   "same": true,
+   "words": "They also sing frequently at night, and in that dark silent time their little melody sounds strangely sweet and expressive."
+  },
+  "voice4-1": {
+   "same": true,
+   "words": "The song varies greatly in different districts; thus, in Bahia Blanca it is without the long trill at the end, and in other localities I have found it vary in other ways."
+  },
+  "nest1-1": {
+   "same": true,
+   "words": "The nest is made under a thistle or tuft of grass, in a depression in the soil, so that the top of the nest is on a level with the surface of the ground."
+  },
+  "nest2-1": {
+   "same": true,
+   "words": "The nest is mostly made and lined with horse-hair, the eggs four or five, pale blue, and thickly spotted with dull brown."
+  },
+  "size2-1": {
+   "same": true,
+   "words": "Sometimes, though very rarely, a nest is found in a bush or on a stump several feet above the ground."
+  },
+  "nest3-1": {
+   "same": true,
+   "note": "In 'reared in the season' the n of 'in' is weak and looks nearly like a u; not read for certain.",
+   "words": "Two broods are reared in the season, the first in October, the second in February or March."
+  },
+  "nest4-1": {
+   "same": true,
+   "note": "'para-' / 'sitical' is divided at a line end in the print.",
+   "words": "I have known these birds to breed in April and May, and these very late nests escape the infliction of parasitical eggs."
+  },
+  "nest5-1": {
+   "same": true,
+   "note": "A speck under the C of 'Chingolos' makes it look like a cedilla; it is a blemish. 'droop-' / 'ing' is divided at a line end in the print.",
+   "words": "When the nest is approached or taken, the Chingolos utter no sound, but sit in dumb anxiety, with tail expanded and drooping wings."
+  },
+  "size3-1": {
+   "same": true,
+   "note": "In 'similar' a blot lies over the letters 'il'; they are not read for certain, the rest of the word is clear. 'Female' is italic in the print.",
+   "words": "Female similar, but duller in colour and a trifle smaller."
+  },
+  "nest6-1": {
+   "same": true,
+   "words": "The Chingolos pair about the end of September, and at that time their battles are frequent, as they are very pugnacious."
+  }
+ }
+}

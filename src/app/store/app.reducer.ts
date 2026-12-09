@@ -515,7 +515,7 @@ const narrowResults = (
     // A bird card property like the nest or the beak, so bonus cards pass and hummingbirds, which the
     // Fan Art Pack has none of, do not. The beak filter above deliberately keeps reading the regular
     // card's direction whether this is on or not: a player can own a Fan Art card and still be holding
-    // the regular one, and the detail dialog names the 40 birds where the two face different ways.
+    // the regular one, and the detail dialog names the 39 birds where the two face different ways.
     // While the filter is hidden (fan-art-filter.ts) a query that asks for it is not narrowed: the form
     // and the address cannot ask, and this is for whatever way in nobody thought of.
     const fanArtOnly = fanArtFilter() && !!query.fanArt

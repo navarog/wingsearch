@@ -1,0 +1,23 @@
+{
+ "bird": "Aquila fasciata",
+ "readings": [
+  {
+   "icon": "lorc/dove",
+   "word": "pigeons",
+   "where": "a picture under a food word",
+   "seen_before_the_word": "a bird in flight seen from the front or below: both wings spread wide with ragged flight feathers, fanned tail, small head in the middle; the kind of bird cannot be told (pigeon-like or a bird of prey) (could also be: an eagle or hawk, or a dove; in any case a bird)",
+   "verdict": "stand-in",
+   "note": "The picture is plainly a bird in flight, so the kind of food is not mistaken, but nothing in the shape marks it as a pigeon and its ragged spread wings could as easily be taken for an eagle or hawk.",
+   "round": "620"
+  },
+  {
+   "icon": "delapouite/rabbit",
+   "word": "rabbits",
+   "where": "a picture under a food word",
+   "seen_before_the_word": "a rabbit sitting, seen from the side, facing right: two long ears laid back, round eye, rounded back, big hind leg, small tail (could also be: a hare)",
+   "verdict": "fits",
+   "note": "The picture is a clear sitting rabbit seen from the side, with long ears and a small tail.",
+   "round": "620"
+  }
+ ]
+}

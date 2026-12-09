@@ -1,0 +1,61 @@
+{
+ "about": "answers of the second reading, one per part (item id, then the number of the part), each with the words that were given",
+ "entries": {
+  "s-1": {
+   "same": true,
+   "note": "The Latin name is set in capitals and small capitals (type style) with an acute accent on the I of both words, as the words have; 'Linnaeus' has the ae ligature in the print as in the words.",
+   "words": "THE STONECHAT. Pratíncola rubícola (Linnæus)."
+  },
+  "range1-1": {
+   "same": true,
+   "words": "Unlike the preceding migratory species, the Stonechat is a resident in the greater part of our islands, although a partial movement takes place from the colder to the more sheltered situations in winter; at which season there is an influx of visitors from those parts of the Continent where the climate is too severe to allow of a stay."
+  },
+  "range3-1": {
+   "same": true,
+   "words": "It breeds sparingly in the Orkneys, and is only a visitor to the Shetlands, but it is found to the extreme western limits of the Outer Hebrides, for I observed it on St. Kilda in August 1886."
+  },
+  "range4-1": {
+   "same": true,
+   "words": "In Ireland it is common and resident."
+  },
+  "range5-1": {
+   "same": true,
+   "note": "The 't' of 'not' in 'is not nearly' is a broken letter (it looks almost like a colon), but the word reads 'not'.",
+   "words": "The northern range of the Stonechat in Europe is not nearly so extensive as that of the Whinchat, and scarcely reaches to the south of Sweden; while in the north of Germany the bird is uncommon beyond the Elbe and unknown beyond the Weser, as well as of irregular distribution."
+  },
+  "nest1-1": {
+   "same": true,
+   "words": "In Central Europe it is unaccountably local; but in the south it is common, breeding in Spain even in the hot plains below Seville."
+  },
+  "habitat1-1": {
+   "same": true,
+   "words": "Migrants from the north go down in winter to the shores and islands of the Mediterranean, North Africa, Asia Minor, and Palestine; and examples have been obtained to the south of Senegal."
+  },
+  "nest2-1": {
+   "same": true,
+   "words": "The nest, constructed very early in April, is concealed amongst the herbage on broken ground, or at the foot of some thick furze or other bush, and is composed of dry grass and moss with a lining of bents, hair, and feathers."
+  },
+  "nest3-1": {
+   "same": true,
+   "note": "Figures 5, 6, .7 and .58 agree; both decimal points are raised points in the print, as in the words.",
+   "words": "The 5 or 6 eggs are of a bluish-green (greener than those of the Whinchat), spotted and zoned with pale reddish-brown: average measurements ·7 by ·58 in."
+  },
+  "nest5-1": {
+   "same": true,
+   "words": "Two broods are produced during the season."
+  },
+  "voice1-1": {
+   "same": true,
+   "note": "'furze-covered' is divided at a line end after the hyphen (furze- / covered), so the print cannot show whether the hyphen belongs to the word; the words keep it. Both long dashes are in the print.",
+   "words": "The song, commenced early in the spring, continues until the latter part of June, and, although short, is rather pleasing; but the scolding note, h-weet, jur, jur, uttered by the male as—conspicuous by his black head, white neck, and ruddy breast—he darts from spray to spray on some furze-covered moor, is the most familiar indication of the presence of this sprightly bird."
+  },
+  "food1-1": {
+   "same": true,
+   "words": "The insect-prey of the Stonechat, including small moths and butterflies, is often taken on the wing; grubs, worms and beetles forming its principal diet, with the addition of a few seeds."
+  },
+  "number1-1": {
+   "same": true,
+   "words": "Length 5 in."
+  }
+ }
+}

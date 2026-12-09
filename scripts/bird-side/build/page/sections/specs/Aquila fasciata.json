@@ -1,0 +1,944 @@
+{
+ "bird": "Aquila fasciata",
+ "slug": "bonellis-eagle",
+ "name": "Bonelli's Eagle",
+ "sources": {
+  "wikipedia": "Bonelli%27s_eagle",
+  "wikidata": "Q234722"
+ },
+ "why": [
+  "Both sources know it as a bold hunter: the article has it called bold and rapacious, the 1880 book bold and daring, and the book gives a Hindi name that means peacock-killer. So the lead is the bold hunter, with the bird’s length and the wings of male and female on one ruler; the page has no picture, because the packet names no figure of the book.",
+  "The book is one of the birds of Sri Lanka, where the eagle had been procured once: the page tells that as the book’s, gives the book’s measures of a male in the book’s own inches, and fills the map from the book’s words for India and Spain and, for the other lands, from the article’s sentences. The article is very long (431 sentences), so the page is a choice."
+ ],
+ "parts": [
+  {
+   "part": "lead",
+   "title": "The bold hunter",
+   "tiles": [
+    {
+     "line": {
+      "id": "lead1",
+      "say": "This eagle is a powerful hunter. One description of it is rather bold and rapacious; an 1880 book calls it bold and daring.",
+      "on": [
+       "wp:Behaviour_and_ecology/p1/s3",
+       "habitat3"
+      ]
+     },
+     "big": true
+    },
+    {
+     "ruler": {
+      "rows": [
+       {
+        "label": "Its length",
+        "stat": {
+         "id": "len",
+         "fig": "55–74",
+         "unit": "cm",
+         "as": "55 to 74 cm",
+         "on": [
+          "wp:Size_and_form/p2/s1"
+         ]
+        }
+       },
+       {
+        "label": "A male’s wings, spread",
+        "kind": "span",
+        "stat": {
+         "id": "span-m",
+         "fig": "143–163",
+         "unit": "cm",
+         "as": "143 to 163 cm",
+         "on": [
+          "wp:Size_and_form/p2/s2"
+         ]
+        }
+       },
+       {
+        "label": "A female’s wings, spread",
+        "kind": "span",
+        "other": true,
+        "stat": {
+         "id": "span-f",
+         "fig": "156–180",
+         "unit": "cm",
+         "as": "156 to 180 cm",
+         "on": [
+          "wp:Size_and_form/p2/s2"
+         ]
+        }
+       }
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "lead2",
+      "say": "Its commonest way to hunt is to sit and watch, often from a hidden perch in a tree or from a high point among rocks. When prey shows, it often dashes out fast, to catch a bird as it flies up or a mammal running for cover.",
+      "on": [
+       "wp:Behaviour_and_ecology/p1/s5",
+       "wp:Behaviour_and_ecology/p1/s6"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "lead3",
+      "say": "A pair that keeps together for life quite commonly hunts as a team. One bird tends to fly right above its mate, and in several cases one scattered a flock of birds so that the other could quickly pick one out.",
+      "on": [
+       "wp:Behaviour_and_ecology/p2/s5",
+       "wp:Behaviour_and_ecology/p2/s6"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "size",
+   "title": "Size and look",
+   "tiles": [
+    {
+     "ruler": {
+      "rows": [
+       {
+        "label": "Weight of 91 males, western Europe",
+        "stat": {
+         "id": "w-m",
+         "fig": "1.4–2.24",
+         "unit": "kg",
+         "as": "1.4 to 2.24 kg",
+         "on": [
+          "wp:Size_and_form/p2/s4"
+         ]
+        }
+       },
+       {
+        "label": "Weight of 87 females",
+        "other": true,
+        "stat": {
+         "id": "w-f",
+         "fig": "2.1–3.03",
+         "unit": "kg",
+         "as": "2.1 to 3.03 kg",
+         "on": [
+          "wp:Size_and_form/p2/s4"
+         ]
+        }
+       }
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "size1",
+      "say": "As in most birds of prey, and unlike most other kinds of bird, the female is the bigger: on average she may be about 10% larger.",
+      "on": [
+       "wp:Size_and_form/p1/s4"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "look1",
+      "say": "A grown bird is dark brown above. On its mantle it has a white patch of irregular shape, nearly absent on some birds and quite large on others. Its underside is cream, with dark streaks or drop-shaped marks that are sparse and vary in number.",
+      "on": [
+       "wp:Colouring_and_identification/p1/s1",
+       "wp:Colouring_and_identification/p1/s3",
+       "wp:Colouring_and_identification/p1/s6"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "size-book",
+      "say": "An 1880 book gives these measures of a grown male, in inches:",
+      "on": [
+       "size11"
+      ]
+     },
+     "more": {
+      "id": "size-book-q",
+      "quote": "size11",
+      "from": "Length to front of cere",
+      "to": "expanse 62·0"
+     }
+    }
+   ]
+  },
+  {
+   "part": "habitat",
+   "tiles": [
+    {
+     "line": {
+      "id": "hab1",
+      "say": "Hills and mountains with crags or walls of rock are often its home, from sea level up to 1,500 m. An 1880 book gives its home as rocky wooded hills, mountainous jungles, and forests near high land.",
+      "on": [
+       "wp:lead/p2/s1",
+       "habitat3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "hab2",
+      "say": "In winter it lives lower down and in more open country, semi-desert and plains. It often prefers wetter places, such as marshes, lakes and the mouths of big rivers, where prey is likelier to gather.",
+      "on": [
+       "wp:Habitat/p2/s1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "food",
+   "tiles": [
+    {
+     "tiles": [
+      {
+       "icon": "delapouite/rabbit",
+       "word": {
+        "id": "eat1",
+        "wpw": "wp:Behaviour_and_ecology/p3/s6",
+        "from": "rabbits"
+       }
+      },
+      {
+       "icon": "lorc/dove",
+       "word": {
+        "id": "eat2",
+        "wpw": "wp:Behaviour_and_ecology/p3/s6",
+        "from": "pigeons"
+       }
+      }
+     ],
+     "tiles_note": "The words under the pictures are Wikipedia’s."
+    },
+    {
+     "line": {
+      "id": "food1",
+      "say": "It hunts mainly birds and mammals. Reptiles and other kinds of prey it takes more locally, and from time to time.",
+      "on": [
+       "wp:Behaviour_and_ecology/p3/s5"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "food2",
+      "say": "In western Europe it counts as something of a specialist on rabbits and partridges. Pigeons, gulls and birds of the crow family are sometimes taken as often or more, depending on how the local prey numbers stand.",
+      "on": [
+       "wp:Behaviour_and_ecology/p3/s6"
+      ]
+     },
+     "more": {
+      "id": "food2b",
+      "say": "An 1880 book has it preying largely on various birds, such as junglefowl, partridges, ducks and herons, and known to kill hares and the smaller kinds of game with ease.",
+      "on": [
+       "food2",
+       "size5"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "nesting",
+   "tiles": [
+    {
+     "figs": [
+      {
+       "kicker": "Eggs in a clutch",
+       "stat": {
+        "id": "clutch",
+        "wpw": "wp:Development_of_young/p1/s1",
+        "from": "usually 2"
+       }
+      }
+     ]
+    },
+    {
+     "line": {
+      "id": "nest1",
+      "say": "Its nest is a huge pile of sticks and branches, often high on the ledge of a cliff, or else in a big tree, 5 to 40 m above the ground. It may be lined with greenery, though that is rarer and thinner than in the nests of many another bird of prey.",
+      "on": [
+       "wp:Nests/p1/s3",
+       "wp:Nests/p2/s1",
+       "wp:Nests/p1/s8"
+      ]
+     },
+     "more": {
+      "id": "nest1b",
+      "say": "An 1880 book calls it a huge platform of sticks with a layer of fresh green leaves in the middle, on which the eggs are laid; one nest it tells of was five feet across.",
+      "on": [
+       "nest5",
+       "size6"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "eggs1",
+      "say": "The eggs are mostly white, often with a few spots and streaks of brown. Usually there are two, though a single egg is laid not infrequently. An 1880 book gives their average size in inches:",
+      "on": [
+       "wp:Development_of_young/p1/s3",
+       "wp:Development_of_young/p1/s1",
+       "size10"
+      ]
+     },
+     "more": {
+      "id": "eggs-book-q",
+      "quote": "size10",
+      "from": "They average in size",
+      "to": "2·1 inches"
+     }
+    },
+    {
+     "line": {
+      "id": "days",
+      "say": "In Europe the sitting on the eggs takes 37–41 days. The young fly when 56–65 days old, or in rare cases not until 70.",
+      "on": [
+       "wp:Development_of_young/p1/s6",
+       "wp:Development_of_young/p1/s11"
+      ]
+     }
+    },
+    {
+     "card": {
+      "id": "card-nest",
+      "card": "nest"
+     },
+     "label": "On the game card, the nest is:"
+    }
+   ]
+  },
+  {
+   "part": "behaviour",
+   "tiles": [
+    {
+     "line": {
+      "id": "beh1",
+      "say": "It holds its territory by displays in the air, most often a sky-dance near the nest: one of the pair dives head first from high up, wings nearly shut, then pulls up, circles back to where it began and dives again. The whole sequence may be repeated as many as 5–10 times.",
+      "on": [
+       "wp:Pair_formation_and_nest_distribution/p1/s3",
+       "wp:Pair_formation_and_nest_distribution/p1/s4",
+       "wp:Pair_formation_and_nest_distribution/p1/s5"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "beh2",
+      "say": "Outside the breeding season it is largely silent, and even when breeding it calls rather seldom. Its main call, given in courtship display and sometimes at the nest, is a loud, shrill scream that carries rather far. An 1880 book has its note described as a “shrill croaking cry”.",
+      "on": [
+       "wp:Vocalizations/p1/s1",
+       "wp:Vocalizations/p1/s3",
+       "wp:Vocalizations/p1/s4",
+       "voice3"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "range",
+   "map": {
+    "fills": [
+     {
+      "area": "IND",
+      "kind": "lives",
+      "word": {
+       "id": "map1",
+       "word": "range1",
+       "from": "so well known in Southern Europe and Northern India",
+       "to": "so well known in Southern Europe and Northern India"
+      }
+     },
+     {
+      "area": "su-ESX",
+      "kind": "lives",
+      "word": {
+       "id": "map2",
+       "word": "range5",
+       "from": "speak of its common occurrence in Spain",
+       "to": "speak of its common occurrence in Spain"
+      }
+     }
+    ],
+    "not_drawn": [
+     {
+      "word": {
+       "id": "nd1",
+       "word": "range1",
+       "from": "has been once procured in Ceylon",
+       "to": "has been once procured in Ceylon"
+      },
+      "why": "the book says only that it has been procured there once"
+     },
+     {
+      "word": {
+       "id": "nd2",
+       "word": "habitat2",
+       "from": "has met with it in Sardinia",
+       "to": "has met with it in Sardinia"
+      },
+      "why": "the book says only that one man, Mr. Brooke, has met with it there"
+     }
+    ]
+   },
+   "which": {
+    "id": "which",
+    "say": "India is filled whole, though the book has the bird chiefly in the northern part of the Indian peninsula. The book’s Southern Europe is not drawn as a region: of Europe the map fills only lands that a source names, each as its main part, Spain for the book and France for Wikipedia. Not drawn for the book’s words: Sardinia, where it says only that one man has met with the bird; the northern coasts of Africa, where it names no land; Palestine; and Sri Lanka, to which the book calls the bird only a straggler, once procured.",
+    "on": [
+     "range1",
+     "range2",
+     "range3",
+     "range5",
+     "habitat2",
+     "range8"
+    ]
+   },
+   "map_wikipedia": [
+    {
+     "area": "su-FXX",
+     "kind": "lives",
+     "rule": "part",
+     "word": {
+      "id": "mapw1",
+      "wpw": "wp:Distribution_and_habitat/p2/s1",
+      "from": "France"
+     }
+    },
+    {
+     "area": [
+      "MAR",
+      "DZA",
+      "TUN"
+     ],
+     "kind": "lives",
+     "rule": "part",
+     "word": {
+      "id": "mapw2",
+      "wpw": "wp:Distribution_and_habitat/p1/s2",
+      "from": "Morocco",
+      "to": "northern Tunisia"
+     }
+    },
+    {
+     "area": "TUR",
+     "kind": "lives",
+     "rule": "part",
+     "word": {
+      "id": "mapw3",
+      "wpw": "wp:Distribution_and_habitat/p3/s1",
+      "from": "Turkey"
+     }
+    },
+    {
+     "area": [
+      "CYP",
+      "LBN",
+      "ISR",
+      "JOR"
+     ],
+     "kind": "lives",
+     "rule": "named",
+     "word": {
+      "id": "mapw4",
+      "wpw": "wp:Distribution_and_habitat/p3/s1",
+      "from": "Cyprus",
+      "to": "Jordan"
+     }
+    },
+    {
+     "area": [
+      "IRQ",
+      "IRN"
+     ],
+     "kind": "lives",
+     "rule": "part",
+     "word": {
+      "id": "mapw6",
+      "wpw": "wp:Distribution_and_habitat/p3/s2",
+      "from": "Iraq",
+      "to": "Iran"
+     }
+    },
+    {
+     "area": [
+      "AFG",
+      "PAK"
+     ],
+     "kind": "lives",
+     "rule": "part",
+     "word": {
+      "id": "mapw7",
+      "wpw": "wp:Distribution_and_habitat/p4/s1",
+      "from": "Afghanistan",
+      "to": "Pakistan"
+     }
+    },
+    {
+     "area": "MMR",
+     "kind": "lives",
+     "rule": "part",
+     "word": {
+      "id": "mapw8",
+      "wpw": "wp:Distribution_and_habitat/p4/s4",
+      "from": "Myanmar"
+     }
+    },
+    {
+     "area": [
+      "THA",
+      "LAO"
+     ],
+     "kind": "lives",
+     "rule": "part",
+     "word": {
+      "id": "mapw9",
+      "wpw": "wp:Distribution_and_habitat/p4/s4",
+      "from": "Thailand",
+      "to": "Laos"
+     }
+    },
+    {
+     "area": [
+      "CN-YN",
+      "CN-GX",
+      "CN-GD"
+     ],
+     "kind": "all-year",
+     "rule": "named",
+     "word": {
+      "id": "mapw10",
+      "wpw": "wp:Distribution_and_habitat/p4/s5",
+      "from": "Yunnan",
+      "to": "Guangdong"
+     }
+    }
+   ],
+   "map_note": {
+    "text": "Filled from a book of 1880, but for the places marked “Wikipedia”. For southern Europe the map shows less than the lines below say: only Spain and France are filled, each as its main part. Portugal stays plain, and so does Italy with Sardinia and Sicily, the two islands where, by a line below, the bird now seems to breed. A land is filled whole where its source names a part: India (the north), France (the south), Morocco (the Anti-Atlas), Algeria and Tunisia (the north), Turkey (the west and south), Jordan (the west), Iraq (the east), Iran (the west, south and north-east), Afghanistan (the east), Myanmar (the centre), Thailand (the north-west) and Laos (the north). Of China only Yunnan, Guangxi and Guangdong are filled; of the Indian subcontinent, which the first line below names whole, only India and Pakistan. Not filled: Indonesia, with a population cut off on the Lesser Sunda Islands; Sri Lanka, which the bird reaches only as a straggler; and the lands of Arabia in the block of Wikipedia’s words below, which follow hedged words on Saudi Arabia.",
+    "of": [
+     "map1",
+     "map2",
+     "nd1",
+     "nd2",
+     "mapw1",
+     "mapw2",
+     "mapw3",
+     "mapw4",
+     "mapw6",
+     "mapw7",
+     "mapw8",
+     "mapw9",
+     "mapw10",
+     "rng1",
+     "rng2",
+     "rng3",
+     "arabia"
+    ]
+   },
+   "tiles": [
+    {
+     "line": {
+      "id": "rng1",
+      "say": "It breeds in southern Europe, in Africa on the mountainous edge of the Sahara, and through the Indian subcontinent, as far as Indonesia, where an isolated population lives on the Lesser Sunda Islands. It is usually a bird that stays all year where it breeds.",
+      "on": [
+       "wp:lead/p1/s6",
+       "wp:lead/p1/s8",
+       "wp:Distribution_and_habitat/p4/s6"
+      ]
+     },
+     "more": {
+      "id": "rng2",
+      "say": "From west to east in Europe and Asia it may be found from Portugal to south-eastern China and Thailand. Its range today is patchy and thin; in Italy it now seems to be left as a breeding bird only on Sardinia and Sicily.",
+      "on": [
+       "wp:lead/p1/s7",
+       "wp:Distribution_and_habitat/p1/s1",
+       "wp:Distribution_and_habitat/p2/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "rng3",
+      "say": "An 1880 book on the birds of Sri Lanka says the eagle had been procured on the island once, and counts it a straggler there. In Sri Lanka it occurs only as a vagrant.",
+      "on": [
+       "range1",
+       "range2",
+       "wp:Distribution_and_habitat/p4/s2"
+      ]
+     }
+    },
+    {
+     "wp": {
+      "id": "arabia",
+      "wpq": "wp:Distribution_and_habitat/p3/s1",
+      "from": "elsewhere in the Arabian Peninsula",
+      "to": "United Arab Emirates"
+     },
+     "lead_in": "Of Arabia: after Saudi Arabia, named as possible but not certain, Wikipedia’s sentence adds"
+    }
+   ]
+  },
+  {
+   "part": "conservation",
+   "tiles": [
+    {
+     "status": {
+      "id": "status",
+      "wd": "P141"
+     },
+     "also": {
+      "id": "status-wp",
+      "say": "in Europe its pairs were put at 1500 by the 2000s, at least 30% fewer than in the 1950s; that qualified the species there for a local status of critically endangered.",
+      "on": [
+       "wp:Conservation_and_rehabilitation/p1/s4"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "con1",
+      "say": "It still holds on across a large range, but in various parts of it its numbers have fallen steeply, in almost all of its range in Europe among them, and it may possibly die out in places.",
+      "on": [
+       "wp:lead/p2/s5"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "con2",
+      "say": "The causes of its decline: its habitat is destroyed far and wide, birds are killed by the current of electricity pylons, and people keep persecuting it.",
+      "on": [
+       "wp:lead/p2/s6"
+      ]
+     },
+     "more": {
+      "id": "con2b",
+      "say": "Of 424 recorded dead in Spain from 1990 to 1996, 55% had died by electrocution and 26% by poison or shooting.",
+      "on": [
+       "wp:Conservation_and_rehabilitation/p4/s5"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "con3",
+      "say": "Research indicated that if just 27% of all pylons where the eagles live were changed, 99% of the bird deaths would be taken away.",
+      "on": [
+       "wp:Conservation_efforts/p1/s3"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "fun",
+   "facts": [
+    {
+     "head": {
+      "id": "ff1",
+      "say": "Research published in 2024 indicates that the eagle came late to Europe and the lands round the Mediterranean: it spread there about 50,000 years ago, helped by humans.",
+      "on": [
+       "wp:Distribution_and_habitat/p5/s1"
+      ]
+     },
+     "more": {
+      "id": "ff1b",
+      "say": "The study’s idea: golden eagles, the stronger rival, put up with people less well. When the first modern humans reached Europe, golden eagles left some territories nearest to their settlements, and Bonelli’s eagles, coming from the Middle East, began to take them over.",
+      "on": [
+       "wp:Distribution_and_habitat/p6/s2",
+       "wp:Distribution_and_habitat/p6/s3",
+       "wp:Distribution_and_habitat/p6/s4"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff2",
+      "say": "Its rear toe bears the long talon that almost all birds of its family kill with. On this eagle that talon is longer than the eastern imperial eagle’s, though that bird is much larger.",
+      "on": [
+       "wp:Size_and_form/p4/s3",
+       "wp:lead/p1/s4"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff3",
+      "say": "In Europe it is counted a “super predator”, as are goshawks, golden eagles and eagle-owls, because it habitually hunts other predators. At least once it has taken even a grown Eurasian eagle-owl.",
+      "on": [
+       "wp:Interspecies_predatory_relationships/p4/s1",
+       "wp:Interspecies_predatory_relationships/p4/s5"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "names",
+   "tiles": [
+    {
+     "line": {
+      "id": "nam1",
+      "say": "Its name remembers Franco Andrea Bonelli, an Italian ornithologist and collector. The credit for collecting the type specimen goes to him; it was most likely gathered on an exploration of Sardinia.",
+      "on": [
+       "wp:lead/p1/s2",
+       "wp:lead/p1/s3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam2",
+      "say": "An 1880 book heads its account “Nisaetus fasciatus” and lists other names: the Crestless Hawk-Eagle, the Genoese Eagle, and Mhorungi, marked “Hind.”, which it gives as, literally, “Peacock-killer”.",
+      "on": [
+       "H:s",
+       "name6",
+       "name8"
+      ]
+     },
+     "more": {
+      "id": "nam2b",
+      "say": "The same book quotes a writer who has it prey on “even Peafowl”. At times it has killed even grown Indian peafowl, which may weigh up to 6 kg.",
+      "on": [
+       "food2",
+       "wp:Gamebirds_and_pigeons/p1/s8"
+      ]
+     }
+    }
+   ]
+  }
+ ],
+ "status_read": [
+  {
+   "on": "wp:lead/p2/s5",
+   "why": "the same status as Wikidata’s (least concern); the sentence names no year"
+  },
+  {
+   "on": "wp:Distribution_and_habitat/p1/s3",
+   "why": "it names the Red List for a mapped winter range in West Africa, not for a status"
+  },
+  {
+   "on": "wp:Distribution_and_habitat/p3/s1",
+   "why": "it says the bird is most likely gone from Syria; no Red List status, no year"
+  },
+  {
+   "on": "wp:Conservation_and_rehabilitation/p1/s7",
+   "why": "it names the Red List for the range it gives (Bosnia and Herzegovina as a breeding land), not for a status"
+  },
+  {
+   "on": "wp:Conservation_and_rehabilitation/p2/s5",
+   "why": "a ranking among the raptors of one region of Spain (Murcia), not a Red List status"
+  },
+  {
+   "on": "wp:Conservation_and_rehabilitation/p3/s6",
+   "why": "it says the Red List has not moved the bird up to a graver status; it names no other status and no year"
+  }
+ ],
+ "candidates": [
+  {
+   "say": "Spanish studies found, it seems, that a pair hunting together had no better success and caught no bigger prey; the shared hunt was thought to matter more for the bond between the two.",
+   "on": [
+    "wp:Behaviour_and_ecology/p2/s7",
+    "wp:Behaviour_and_ecology/p2/s8"
+   ],
+   "why": "left out for length; the lead says that a pair hunts as a team"
+  },
+  {
+   "say": "The article writes the main call out in syllables.",
+   "on": [
+    "wp:Vocalizations/p1/s4"
+   ],
+   "why": "it stood for one round as the page’s block; the block is now the article’s words on Arabia, and a page has one block"
+  },
+  {
+   "say": "Wikidata has a “litter size” of 12.",
+   "on": [
+    "wd:P7725"
+   ],
+   "why": "twelve is far from the two eggs that the article and the 1880 book both give as usual; plainly not this bird’s clutch, so it is not set beside the article’s words"
+  },
+  {
+   "say": "Wikidata has a weight of 112 gram, marked as a birth weight.",
+   "on": [
+    "wd:P2067"
+   ],
+   "why": "the article gives no weight at hatching to set beside it"
+  },
+  {
+   "say": "In the Himalayas it lives at 1,200 to 2,000 m, in Bhutan up to 3,750 m, in the Atlas Mountains at 2,000 m.",
+   "on": [
+    "wp:Habitat/p1/s1"
+   ],
+   "why": "left out for length; Bhutan is named there only for a height, and the map does not fill it"
+  },
+  {
+   "say": "A nest can be on average as much as 1.8 m across and 60 cm deep, and with long use reach 2 m either way.",
+   "on": [
+    "wp:Nests/p1/s5"
+   ],
+   "why": "the sentence hedges twice before its figures, so none could stand as a figure; the book’s five feet stand in the line on the nest"
+  },
+  {
+   "say": "The eagles of the Lesser Sunda Islands are a subspecies of their own, smaller and more boldly barred; people of long ago, perhaps falconers, may have had a part in bringing the bird there.",
+   "on": [
+    "wp:Taxonomy/p3/s1",
+    "wp:Taxonomy/p3/s2",
+    "wp:Taxonomy/p3/s4"
+   ],
+   "why": "left out for length; the first line of Range says that a population cut off from the rest lives on those islands"
+  },
+  {
+   "say": "Most accounts, up to roughly the 1990s, counted the African hawk-eagle as the same species.",
+   "on": [
+    "wp:Taxonomy/p1/s4"
+   ],
+   "why": "left out for length; no kept passage of the 1880 book names a land south of the Sahara, so nothing on the page rests on the older, wider species"
+  },
+  {
+   "say": "After they fly, the young depend on their parents for some 8 to 11 weeks more.",
+   "on": [
+    "wp:Development_of_young/p2/s10"
+   ],
+   "why": "left out for length"
+  },
+  {
+   "say": "The eldest nestling may attack the younger one and often kills it; in about a fifth of nests the second chick lives.",
+   "on": [
+    "wp:Breeding_success_and_causes_of_failures/p1/s6",
+    "wp:Breeding_success_and_causes_of_failures/p1/s7"
+   ],
+   "why": "left out for length"
+  },
+  {
+   "say": "In the Indian subcontinent the eggs are thought to be sat on for 40 to 45 days.",
+   "on": [
+    "wp:Development_of_young/p1/s6"
+   ],
+   "why": "an estimate; the line on the days gives Europe’s span, which the same sentence states plainly"
+  },
+  {
+   "say": "The female does about nine tenths of the sitting, while the male mainly catches the food.",
+   "on": [
+    "wp:Development_of_young/p1/s7"
+   ],
+   "why": "left out for length"
+  },
+  {
+   "say": "In the middle of the 1990s all Europe was reckoned to hold 938 to 1039 pairs, three quarters or more of them in Spain.",
+   "on": [
+    "wp:Conservation_and_rehabilitation/p1/s3"
+   ],
+   "why": "the line under the status gives the later estimate for Europe; two counts made in different ways would read as a rise"
+  },
+  {
+   "say": "A Spanish study put its hunting success at about 28.5%.",
+   "on": [
+    "wp:Behaviour_and_ecology/p4/s6"
+   ],
+   "why": "one study’s figure"
+  },
+  {
+   "say": "In Catalonia rabbits were 22.54% of 2254 prey animals; in Provence 16.4% of 2742.",
+   "on": [
+    "wp:Rabbits_and_other_lagomorphs/p1/s2"
+   ],
+   "why": "figures of single studies; the line on food names rabbits and partridges in words"
+  },
+  {
+   "say": "Disease has cut the wild rabbits of western Europe by an estimated 50 to 70%; in south-west Portugal pigeons have overtaken rabbits as the chief prey.",
+   "on": [
+    "wp:Rabbits_and_other_lagomorphs/p2/s7",
+    "wp:Gamebirds_and_pigeons/p2/s3"
+   ],
+   "why": "left out for length"
+  },
+  {
+   "say": "The 1880 book has it breeding in December and January in the plains of India, and from April until June in the Himalayas and Kumaon.",
+   "on": [
+    "habitat4"
+   ],
+   "why": "left out for length; the article’s peak months for the Indian subcontinent take in the book’s December and January"
+  },
+  {
+   "say": "The 1880 book calls it very destructive among fowls and pigeons, and tells of a pair that did great damage among pigeon-houses in the Nilghiris.",
+   "on": [
+    "food6"
+   ],
+   "why": "left out for length; a tale of the book’s time"
+  },
+  {
+   "say": "The 1880 book has more names: Perdicero and Aguila blanca in Spanish, Rajali in Tamil.",
+   "on": [
+    "name7",
+    "name8"
+   ],
+   "why": "names given without their meaning are no line for a child"
+  },
+  {
+   "say": "The 1880 book says the bird covers its eggs with the green leaves of the nest when it leaves them.",
+   "on": [
+    "nest5"
+   ],
+   "why": "left out for length; the line on the nest tells of the leaves as the book’s"
+  },
+  {
+   "say": "Once an eagle was seen to fly under a jackdaw and seize it from beneath; in one park of India they follow harriers and other eagles to catch the water birds those put up; a nest of the Gir forest served, on and off, for 30 years.",
+   "on": [
+    "wp:Behaviour_and_ecology/p2/s4",
+    "wp:Behaviour_and_ecology/p2/s11",
+    "wp:Nests/p1/s7"
+   ],
+   "why": "weighed as fun facts; three others were chosen"
+  },
+  {
+   "say": "A young bird is warm buff or light rufous below with very few black streaks, and wears adult plumage at four to five years of age.",
+   "on": [
+    "wp:Colouring_and_identification/p2/s7",
+    "wp:Colouring_and_identification/p2/s11"
+   ],
+   "why": "left out for length"
+  },
+  {
+   "say": "Aquila is the Latin word for an eagle, and fasciata goes back to a Late Latin word for a band or stripe; Louis Pierre Vieillot described the bird in 1822.",
+   "on": [
+    "wp:Etymology/p1/s1",
+    "wp:Taxonomy/p1/s1"
+   ],
+   "why": "cut to keep the page within 58 statements; the old names of the book and the man the bird is named for tell more to a child"
+  }
+ ],
+ "not_found": [],
+ "doubts": [
+  "The picture: the packet names no figure of the book, so the page has no hero and opens with its lead and a ruler.",
+  "The lead: no sentence says outright what the bird is best known for. The article has it called bold and rapacious and the 1880 book bold and daring, and the book’s Hindi name means peacock-killer; the lead is built on that. A reader may hold that the rabbit hunter of western Europe would be the truer lead.",
+  "The map, the book’s fills (Legge, 1880; “Lives”): India, for the words that it is well known in Southern Europe and Northern India, and Spain as its main part (ruling 1), for the words that two men speak of its common occurrence there. India is filled whole though the book has the bird chiefly in the north of the peninsula (the set’s region “North (India)” is not used: the book names India itself elsewhere). The fill of all India shows more than the article does: it says the bird is missing from the east of India. The line under the map says that the book names the north; no line of the page tells of the east.",
+  "Southern Europe: the book’s region is not drawn. A first form of the map filled the set’s region of that name; that painted the Canary Islands, the Azores and Madeira, and lands the article gives the bird only with a hedge or not at all. Two tries of mine to leave the islands plain were not read true (rounds 601 and 606). On the builder’s decision after the review the region went: ruling 1, and the narrower ruling holds where two meet. Of Europe the map now fills only the main parts of Spain (for the book) and of France (for a sentence of the article). Portugal, Sardinia, Sicily and Greece, where the article has the bird, stay plain: the page stands at 79 of the 80 words of Wikipedia’s it may show, so no place from a sentence was added. The line under the map says that the map shows less here (ruling B).",
+  "The map, not drawn for the book: Sri Lanka (procured once; the book calls it a straggler to the island); Sardinia (the book says only that one man has met with the bird there; listed under the map; by this half’s practice a place where one man met or procured the bird is not filled); Palestine (the row of ruling 3; told in the line under the legend and not listed: a reader doubted the listed reason, since the passage itself carries none); the northern coasts of Africa (coasts of a continent, no land named; told in the line under the legend, not listed, to hold the page within 58 statements; Morocco, Algeria and Tunisia are filled for a sentence of the article). Bengal, the Nilghiris, Kumaon and the Himalayas are places inside India or mountains.",
+  "The map, the places from sentences: France as its main part (the south; ruling 1), clause part; Morocco, Algeria and Tunisia as one place, clause part (the Anti-Atlas, the north); Turkey, part; Cyprus, Lebanon, Israel and Jordan as one place, clause named (of Jordan the west); Iraq and Iran, part; Afghanistan and Pakistan, part; Myanmar, part; Thailand and Laos, part; Yunnan, Guangxi and Guangdong under “All year” (the sentence speaks of the resident range), named. Lands of one sentence stand as one place to hold the number of statements down; the legend then shows the sentence’s words from the first land to the last.",
+  "The sentence on the Middle East begins with “may be found in”. It is read here as a plain statement of where the bird is found, not as a hedge; its own hedges (for Syria, for Egypt’s Sinai, for Saudi Arabia) stand at single lands. The reader of the places agreed for Turkey, Cyprus, Lebanon, Israel and Jordan.",
+  "The Emirates, Oman and Yemen are not filled: the sentence names them after its hedged words on Saudi Arabia, as how far the bird goes in the rest of Arabia. A first place for the three was doubted by its reader (the hedge may reach them, and the words may be a limit) and taken out. The article’s own words on them now stand in Range as the page’s one block, with a small line over it that says what goes before; the line under the map says they are not filled.",
+  "Thailand and Laos, between the rulings: the sentence has the bird range into both and adds that it is possibly only a visitor there and no breeder. They are filled as “Lives” (found there), which the hedge on breeding does not touch.",
+  "Not filled, though a sentence names them: Libya (probably formerly); Syria (most likely gone); Egypt (only the north-east, and rarely in the north of Sinai); Saudi Arabia (possibly, not certainly); Turkmenistan (the range reaches somewhat into one mountain range: a small part beside the land); Hong Kong (rarely); Sri Lanka and Bangladesh (vagrant); Somalia (vagrant); Western Sahara, Mauritania, Senegal and Mali (a winter range mapped as semi-regular, of which the article says little is known); Bulgaria (possibly); Bhutan (named only for a height); Nepal (the bird is commoner near it, not said to be in it); Georgia (named only in studies of food); Germany, Slovenia, Kazakhstan, Korea, Malaysia and Vietnam (wanderers). Croatia, North Macedonia, Albania and Kosovo are named with a hedge. Portugal, Sardinia, Sicily and Greece with Crete are left plain for another reason: see the note on Southern Europe.",
+  "Indonesia is not filled: the opening names it as the far end of the range, where it would stand apart, and the population of the Lesser Sunda Islands is called isolated; the islands named (Sumbawa, Timor, Wetar, Luang, Flores) are no areas of the set by those names. The line under the map says so.",
+  "China: the article names south-eastern China as the eastern end and, in another sentence, three provinces of the resident range; by the rule of parts only Yunnan, Guangxi and Guangdong are filled.",
+  "The Indian subcontinent, which the opening names whole, holds India (the book’s fill) and cannot be a place from a sentence; only India and Pakistan are filled, and the line under the map says so (ruling B).",
+  "Ruling C: the African hawk-eagle was long counted the same species, but no kept passage of the book names a land south of the Sahara, so no fill of the book’s rests on the wider species. Ruling 2: no far land rests on the book alone.",
+  "Wingspan: the article gives 143 to 163 cm for males and 156 to 180 cm for females; the game card prints 160 cm; the 1880 book’s male has an expanse of 62·0 inches, which by my reckoning is about 157 cm. They agree. The book’s stands in its own inches in the quotation.",
+  "Length: the article has 55 to 74 cm; the book’s male measures 25·0 to 26·5 inches to the front of the cere, its female 26·0 to 27·0: inside the article’s span by my reckoning. The passage does not say whose birds were measured; the bird was procured only once in Sri Lanka, so the page calls them the book’s measures and not the island’s.",
+  "Weight: the ruler shows the spans of one large sample of western Europe (91 males, 87 females). The article also gives an older, narrower claim for the species, the means of that sample, and means for the Indian subcontinent whose sample size is unknown; Wikidata’s two adult weights cite a work this site links and never copies. None of those is shown.",
+  "Clutch: the article gives two as usual and one egg as not infrequent; the book says the same. Wikidata’s 12 is plainly wrong for this bird and is not shown.",
+  "Egg size: the article’s average of 120 eggs is 69 by 54 mm; the book’s 2·78 by 2·1 inches agrees with it by my reckoning. The book’s stands as a quotation in inches.",
+  "The nest’s lining: the book describes a layer of fresh green leaves in the middle of the nest; the article says a lining of greenery may be there, less often and more thinly than with many other raptors. Both are on the page, each as its source’s.",
+  "The mantle: the article puts the adult’s patch of white on the mantle and sets that apart from the back; the page keeps the word and does not explain it.",
+  "The article’s figures for home ranges and densities are written as lengths in km with square miles in brackets: the unit is plainly garbled, and none is used.",
+  "The count of dead birds in Spain (424, from 1990 to 1996) is told in a line that names place and years, not as a ruler of shares.",
+  "S3: seven sentences of the article speak of a status. One (Europe’s pairs by the 2000s qualifying the species for a local status of critically endangered) states another status than Wikidata’s, though a local one, and stands under the status as the article’s. The other six are named in status_read: the opening (the same status, no year), two that name the Red List for its range maps, one on Syria, one on a region of Spain, and one saying the Red List has not moved the bird up.",
+  "Food pictures: “rabbits” under the rabbit and “pigeons” under the dove are new pairs for this page, to be read by the reader of pictures. Partridges, the other main prey of western Europe, have no picture in the build and are named in a line.",
+  "Length of the page: 59 statements and about 1,730 words on the face, above the 900 to 1,000 a page with a map usually has: the legend lists eleven places with their words and two more as named and not drawn, and the line under the map names thirteen lands filled whole for a part. The page shows 79 of the 80 words of Wikipedia’s it may show: 42 in the legend, 12 in the block, the rest as figures and under the food pictures.",
+  "The checker and two records of round 601: a place for Morocco, Algeria and Tunisia was split in two after round 601, and the place for the three lands of Arabia was taken out; the records of both readings then held a row of the article’s words that the page no longer showed, and a readings file may not be changed by hand (the tool’s keep leaves the line of a place as it was read). So the first place stands again as it was read, with 16 words of the article in the legend, and the words on Arabia are shown as the block. For that the call, written out in syllables, which stood as the block for one round, was taken off the page, and the days on the eggs are told in a line and not as a figure."
+ ]
+}

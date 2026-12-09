@@ -1,0 +1,1272 @@
+{
+ "about": "A second reader’s verdict on every line, note, title and name of a page in sections. Each reading is held to the very words read: “key_sha256” is the SHA-256 of the line, then “ ⟵ ”, then the words it rests on joined by “ ¦ ” (sections.reading_key); the generator makes those words anew from the pinned sources and looks the hash up. “rests_on” names where those words stand. The grounds themselves are not kept (they may be sentences of Wikipedia’s); a reader’s note is kept with any row of five words or more of such a sentence cut short. Written by tools/sections_readings.py.",
+ "readings": [
+  {
+   "bird": "Egretta caerulea",
+   "fact": "lead1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A young Little Blue Heron is almost completely white. A grown one is dark: blue on the body, purple-maroon on the head.",
+   "key_sha256": "279a51a7f2073066b7ba5dc5a7e72c823d144da6673da16ab2788c58b6a42d8a",
+   "note": "The grounds say \"Juveniles are almost […]\" and \"The adults are […].\" The line matches both.",
+   "rests_on": [
+    "wp:Description/p1/s6",
+    "wp:Description/p1/s2"
+   ]
+  },
+  {
+   "bird": "Egretta caerulea",
+   "fact": "len",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "The bird, male or female: about 56–74 cm",
+   "key_sha256": "9a978667ae416b30a760285ed4a07bf97ee34db38dfec46cf13c90aa3388e7d3",
+   "note": "The ground says \"Both sexes are […]\". The line keeps the hedge \"about\", the span and the unit, and applies it to both sexes.",
+   "rests_on": [
+    "wp:Description/p1/s9"
+   ]
+  },
+  {
+   "bird": "Egretta caerulea",
+   "fact": "span",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its wings, spread: 100–105 cm",
+   "key_sha256": "787f6d5da7581d3cb8192503181a51706f53264b328bdb5c8b336b7de519a244",
+   "note": "The ground says \"with a wingspan […]\". The line gives the same span and unit as the spread wings.",
+   "rests_on": [
+    "wp:Description/p1/s9"
+   ]
+  },
+  {
+   "bird": "Egretta caerulea",
+   "fact": "lead2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A young one looks very much like a snowy egret, a bird of the same genus. The two may be close relatives.",
+   "key_sha256": "8496def7647787dd7f8e2dddfa3d5c1ce133aa019e63e3425ff7f56591154379",
+   "note": "The grounds say \"which it greatly […]\" and \"It may be […]\". The line keeps the hedge \"may\".",
+   "rests_on": [
+    "wp:lead/p1/s3",
+    "wp:Taxonomy/p1/s4"
+   ]
+  },
+  {
+   "bird": "Egretta caerulea",
+   "fact": "lead3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A young bird begins to lose its white feathers in its second year of life.",
+   "key_sha256": "1714b39d5798ea5f74346ea8fe9c71fac8e8d41789dab3cbd423ffa37e2cfc01",
+   "note": "The ground says \"It is in […].\" The line says the same.",
+   "rests_on": [
+    "wp:Nesting/p3/s5"
+   ]
+  },
+  {
+   "bird": "Egretta caerulea",
+   "fact": "lead3b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A bird that is changing from young to grown has light feathers and dark feathers mixed.",
+   "key_sha256": "ed5d1615feabf2b96cf12d81192237c91727c2d7bb1caecb174086d9e6b75b88",
+   "note": "The ground says \"Immature birds transitioning […].\" The line says the same.",
+   "rests_on": [
+    "wp:Description/p1/s8"
+   ]
+  },
+  {
+   "bird": "Egretta caerulea",
+   "fact": "weight",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its weight, in Wikipedia’s article: about 397 g",
+   "key_sha256": "824d81729c8318136241ea8d3515457cc09e1dc363098f1301425b6caa2444da",
+   "note": "The ground says \"They weigh about […].\" The line keeps the hedge and the unit.",
+   "rests_on": [
+    "wp:Description/p1/s10"
+   ]
+  },
+  {
+   "bird": "Egretta caerulea",
+   "fact": "look1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The bill has two tones: its base is light blue and its tip black. The eyes are yellow, the legs greenish, and male and female are coloured alike.",
+   "key_sha256": "a36a57b24056f061eda07a5dd105a33a40f40e3469b3979feab0198edae7a36d",
+   "note": "The grounds give \"two-toned bills […]\" and \"Males and females […]\". The line matches all three.",
+   "rests_on": [
+    "wp:Description/p1/s4",
+    "wp:Description/p1/s5",
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Egretta caerulea",
+   "fact": "look2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "For the breeding season a grown bird changes: its head turns dark red and its legs and feet black, and long plumes grow on its crest and back.",
+   "key_sha256": "cfdc9030e04187939fa94c58447f628d3c8690367239425f26a8075f1acedbd6",
+   "note": "The grounds say \"During the breeding […]\" and \"develop long plumes […]\". The line leaves out the lores, which is allowed.",
+   "rests_on": [
+    "wp:lead/p1/s4",
+    "wp:Description/p1/s3",
+    "wp:Description/p2/s1",
+    "wp:Description/p2/s2",
+    "wp:Description/p2/s3"
+   ]
+  },
+  {
+   "bird": "Egretta caerulea",
+   "fact": "meas1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A 1903 book gives its length as about 24.00 and its “extent” as 40.00–42.00. The passage names no unit.",
+   "key_sha256": "f06233472bf164f93613a2e506487417eabbc9f5806a3a57d7ed30af00cb70f1",
+   "note": "The ground is Coues, Key to North American Birds, 1903, which reads \"Length about 24.00; extent 40.00–42.00\" and names no unit. The line gives the right kind of source and year.",
+   "rests_on": [
+    "size2"
+   ]
+  },
+  {
+   "bird": "Egretta caerulea",
+   "fact": "hab1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It can be found by fresh water and by the sea: in mangrove forests, swamps and bogs, salt marshes, estuaries and tidal flats, by streams and on flooded fields.",
+   "key_sha256": "9dd97044ba8bb406bb426582f2567b15b2a660a590e4965cdf517e763fbe67bd",
+   "note": "Matches \"can be found […]\" and the list \"mangrove forests, bogs […].\"",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p4/s1",
+    "wp:Distribution_and_habitat/p4/s2"
+   ]
+  },
+  {
+   "bird": "Egretta caerulea",
+   "fact": "hab2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Which of the two it likes better depends on the place. In North America it tends to favour fresh water; in the Caribbean it is more often found by salt water.",
+   "key_sha256": "9233c84df173ee5b07232805f564fb2fbe9436a70b012f2598e5743887bace92",
+   "note": "Matches \"Their preference for […]\" and \"In North America […]\", with the hedges kept.",
+   "rests_on": [
+    "wp:lead/p2/s4",
+    "wp:Distribution_and_habitat/p5/s1"
+   ]
+  },
+  {
+   "bird": "Egretta caerulea",
+   "fact": "high",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Seen as high up as this, in the Andes: 3,700 m",
+   "key_sha256": "57a7af1789823fc9c68b1b20ed90c4625dfc56899f515483e2658790afd3bc0e",
+   "note": "\"can be seen […]\": the number, unit and place match. The label claims only that the bird is seen that high, not that this is the highest.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p4/s3"
+   ]
+  },
+  {
+   "bird": "Egretta caerulea",
+   "fact": "food1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The grown birds hunt small animals, fish and crabs among them.",
+   "key_sha256": "8222250e679ae3396914e067d531207e1fcf58bdb66e2538e73b72751e22244b",
+   "note": "\"Adults hunt fish […]\" carries the line, and \"grown birds\" means adults.",
+   "rests_on": [
+    "wp:lead/p3/s6"
+   ]
+  },
+  {
+   "bird": "Egretta caerulea",
+   "fact": "food2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the east coast of North America it feeds mainly on fish. Across its range, though, its diet differs a great deal.",
+   "key_sha256": "9e4f86bb3f6bea5979f83cc455da2328c252fd7041e8eab01c9ec31b16be59ba",
+   "note": "\"primarily feed on fish\" is kept as \"mainly\", and \"their diet varies […]\" is kept as \"differs a great deal\".",
+   "rests_on": [
+    "wp:Prey/p1/s1"
+   ]
+  },
+  {
+   "bird": "Egretta caerulea",
+   "fact": "crab80",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "Crabs in its food, breeding season, mangroves of south-eastern Brazil: 80%",
+   "key_sha256": "6d89598a6fb54c77c4a2b76e3c82930e09ca759492255ce6a1fc3c9f10671aa0",
+   "note": "The figure, the season and the place match, but the grounds say \"In a study […]\". The label drops that this was one study and can read as a general fact for the region.",
+   "rests_on": [
+    "wp:Prey/p1/s2"
+   ]
+  },
+  {
+   "bird": "Egretta caerulea",
+   "fact": "food3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Fiddler crabs turned out to be its whole diet in one mangrove forest, in the south-west of Puerto Rico.",
+   "key_sha256": "080a76a53a4663f4aadb3ceca426c5f5dbd0b3b2b4c9d665c19bf89931e8c2cf",
+   "note": "\"In another mangrove […]\": the line keeps it to one forest and to what was found.",
+   "rests_on": [
+    "wp:Prey/p1/s5"
+   ]
+  },
+  {
+   "bird": "Egretta caerulea",
+   "fact": "clutch",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Eggs in a clutch in Trinidad: usually 2–5 eggs",
+   "key_sha256": "32e6aa2a2dc59388c8b604dc62682e4aebfb59a53715b8b1327a35e30014f77b",
+   "note": "\"In Trinidad, there […]\": the place, the span and the hedge \"usually\" are all kept.",
+   "rests_on": [
+    "wp:Nesting/p2/s6"
+   ]
+  },
+  {
+   "bird": "Egretta caerulea",
+   "fact": "nest1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The nest is typically in a tree, in a colony where other kinds of birds nest too. The male brings twigs and the female builds with them.",
+   "key_sha256": "efc6504190b683b5f103760c6ef4267ad9f99c2cf702c7a4312d5edf30b2941e",
+   "note": "Matches \"typically nest in trees\", \"in […]\" and \"males bring twigs […].\"",
+   "rests_on": [
+    "wp:Nesting/p1/s1",
+    "wp:Nesting/p1/s2",
+    "wp:lead/p3/s2",
+    "wp:Nesting/p2/s1"
+   ]
+  },
+  {
+   "bird": "Egretta caerulea",
+   "fact": "eggs1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Typically an egg is light blue, smooth and without marks. Male and female both help to sit on the clutch.",
+   "key_sha256": "3897126cfa208071aedf92c6c7580a4f59fb576bd026ef9a32993d3e83830446",
+   "note": "Matches \"The eggs are […]\" with \"typically\" kept, and \"Both males and […].\"",
+   "rests_on": [
+    "wp:Description/p2/s4",
+    "wp:Nesting/p2/s2"
+   ]
+  },
+  {
+   "bird": "Egretta caerulea",
+   "fact": "eggs1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The number of eggs differs a good deal from place to place: only 2 to 4 on average in Costa Rica, and in Florida, Georgia and south-eastern Brazil generally no more than three.",
+   "key_sha256": "d4f0c01215443500993da8cba8756242fc63ea911a08bf1ad80cf572e1f0e958",
+   "note": "Matches \"vary significantly throughout […]\" and \"southeastern Brazil and […]\".",
+   "rests_on": [
+    "wp:lead/p3/s3",
+    "wp:Nesting/p2/s5",
+    "wp:Nesting/p2/s6",
+    "wp:Nesting/p2/s8"
+   ]
+  },
+  {
+   "bird": "Egretta caerulea",
+   "fact": "age-climb",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Age when the young can start climbing by the nest: 15 days",
+   "key_sha256": "932c8d9776fd85b39d92f873e7441cdaef3bcca8d62086f9bb0d0f7a448f35f2",
+   "note": "\"able to start […]\". The figure and its name match.",
+   "rests_on": [
+    "wp:Nesting/p3/s1"
+   ]
+  },
+  {
+   "bird": "Egretta caerulea",
+   "fact": "age-own",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "From this age on, parents are needed only for feeding: 19 days",
+   "key_sha256": "a166eecd9a98ff1c6a09daf8979b377fe7db8dd92fd332d3810a8ed81dbddf39",
+   "note": "\"do not rely […]\". The figure and its name match.",
+   "rests_on": [
+    "wp:Nesting/p3/s2"
+   ]
+  },
+  {
+   "bird": "Egretta caerulea",
+   "fact": "age-fly",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Age when they can fly a short way: about 30 days",
+   "key_sha256": "085e1bd8eaa8fb8b45f77b6d5791cef6bc6d83d5462d5f30b68a15310987a9a9",
+   "note": "\"can fly short […]\". The hedge \"around\" is kept as \"about\"; leaving out \"some take 35–38\" is an omission, not a fault.",
+   "rests_on": [
+    "wp:Nesting/p3/s4"
+   ]
+  },
+  {
+   "bird": "Egretta caerulea",
+   "fact": "beh1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "When it hunts, it would rather stand still and wait than chase after its prey.",
+   "key_sha256": "41ed179d6a7a7cdf5c2c46d53b1168760c4bc1f55de7621fc25484851fbc52c0",
+   "note": "Restates \"prefer to stand […]\".",
+   "rests_on": [
+    "wp:Behavior_and_ecology/p1/s1"
+   ]
+  },
+  {
+   "bird": "Egretta caerulea",
+   "fact": "beh2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It tends to move more slowly than other species related to it, which can help in telling it apart.",
+   "key_sha256": "2caf663256bb2f3b7710d03291f86f0e41d20a0a35a2256c0a417791e07cf6eb",
+   "note": "Restates \"tend to move […]\".",
+   "rests_on": [
+    "wp:Behavior_and_ecology/p1/s3"
+   ]
+  },
+  {
+   "bird": "Egretta caerulea",
+   "fact": "beh3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Usually you will not find many of them at one water. Now and then, though, they join other herons, above all where they come upon a school of fish caught in shallow water.",
+   "key_sha256": "2ac8af75386f89d501059975a7f6ceaac900bd55cb9ca842e190e6e876057234",
+   "note": "Restates \"not usually found […]\" and \"Occasionally... gather with other […]\".",
+   "rests_on": [
+    "wp:Behavior_and_ecology/p1/s4",
+    "wp:Behavior_and_ecology/p1/s5"
+   ]
+  },
+  {
+   "bird": "Egretta caerulea",
+   "fact": "beh4",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In courtship, male and female both go in for bill-nibbling. The male also stretches his neck to attract a mate.",
+   "key_sha256": "b5ac154f1e65c2d654f6a420fd87501086b26c4b120c1c015ada0545197cd1b9",
+   "note": "Restates \"both males and […]\" and \"Males also use […]\".",
+   "rests_on": [
+    "wp:Reproduction_and_life_cycle/p1/s1",
+    "wp:Reproduction_and_life_cycle/p1/s2"
+   ]
+  },
+  {
+   "bird": "Egretta caerulea",
+   "fact": "which",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The Caribbean is filled for the book’s “West Indies”, and for its “Central America” the seven lands from Belize and Guatemala to Panama. What else the book names is not drawn; “About this map” lists it.",
+   "key_sha256": "6dd50052c416eb1d486f2c554bcfd0399a48dc05cea5680b57e51cf40f28d33a",
+   "note": "The legend fills Caribbean, Belize, Guatemala, Honduras, El Salvador, Nicaragua, Costa Rica and Panama for \"S. through West Indies and Central America\", and the map lists the rest of the book's words as \"Named in the book, not drawn\". The grounds do not show the title \"About this map\", but the list it names is there.",
+   "rests_on": [
+    "range1"
+   ]
+  },
+  {
+   "bird": "Egretta caerulea",
+   "fact": "rng1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It is found regularly in Mexico, the United States and Central America; in the north of South America, Colombia, Venezuela and Peru included; and on many islands of the Caribbean, such as Jamaica, Cuba and Hispaniola.",
+   "key_sha256": "c3f9fcf9f7c6f6e2c50b5359887cd9d0cfd2980740abc794791edb7c7cd5cbba",
+   "note": "Restates \"can be found […])\".",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s1"
+   ]
+  },
+  {
+   "bird": "Egretta caerulea",
+   "fact": "rng1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its range in the United States goes from Missouri to Virginia and to Florida, where the peninsula has more of the birds than the panhandle.",
+   "key_sha256": "8dbef5712df8c905e1397fd28bbfb86756a9f1a9c80140b11d8fdbd38d2e9e1a",
+   "note": "Grounds: \"found from Missouri […]\" and \"more common in […]\"; the line says the same in plainer words.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s4",
+    "wp:Distribution_and_habitat/p1/s5"
+   ]
+  },
+  {
+   "bird": "Egretta caerulea",
+   "fact": "rng2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Some populations migrate. From central Alabama the birds tend to go towards the Caribbean and South America.",
+   "key_sha256": "81bccc5d3e63db9a3cf885596e6623c65acf302726aabd6861d64eb68e6623b4",
+   "note": "Grounds: \"Some populations are migratory\" and \"Individuals in central […]\"; the hedge \"tend to\" is kept.",
+   "rests_on": [
+    "wp:lead/p2/s2",
+    "wp:Distribution_and_habitat/p2/s1"
+   ]
+  },
+  {
+   "bird": "Egretta caerulea",
+   "fact": "rng2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In Brazil, near the southern end of its range, it lives almost only along the coast and rarely goes inland at all.",
+   "key_sha256": "d0c18040b5172a8d353fbcfd74a48830636793b28ff0c47263e222c502e37c74",
+   "note": "Grounds: \"Towards the southern […]\"; the hedges \"almost\" and \"rarely\" are kept.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p5/s2"
+   ]
+  },
+  {
+   "bird": "Egretta caerulea",
+   "fact": "rng3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A 1903 book calls it resident and abundant in the South Atlantic and Gulf States.",
+   "key_sha256": "9b0db0ab2702b8fbee567d9cebeb0a8c974579c3d18f68d992a625d3521ad61d",
+   "note": "Grounds: Coues, Key to North American Birds, 1903, says \"S. Atlantic and Gulf States, resident, abundant\"; the source is rightly named as a 1903 book.",
+   "rests_on": [
+    "range1"
+   ]
+  },
+  {
+   "bird": "Egretta caerulea",
+   "fact": "con1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its numbers are going down, and many possible reasons have been put forward.",
+   "key_sha256": "d82f94e8d32227e36610872e98116bd8d4e07ee90425a50afb4af81597edd0ff",
+   "note": "Grounds: \"its numbers are decreasing\" and \"Many possible reasons […].\"",
+   "rests_on": [
+    "wp:Conservation/p1/s1",
+    "wp:lead/p4/s1",
+    "wp:lead/p4/s2"
+   ]
+  },
+  {
+   "bird": "Egretta caerulea",
+   "fact": "con1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The dangers it faces are not well studied. They could include building along coasts, disturbance of its habitat, predators, pesticides and parasites.",
+   "key_sha256": "c816a6c7a6319b99cf8462129a09248838163e83e3905cf436cc25aa91a15f9f",
+   "note": "Grounds: \"not well researched\" and \"could include development […]\"; the hedge \"could\" is kept.",
+   "rests_on": [
+    "wp:Conservation/p2/s1",
+    "wp:Conservation/p2/s2"
+   ]
+  },
+  {
+   "bird": "Egretta caerulea",
+   "fact": "con2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In places that have cattle egrets, the herons were found to spend less time nesting, and fewer of their young lived to be adults.",
+   "key_sha256": "8076ea419bd581235630b6d2143af06a3caa3974b53e0c87a71b7e07c921eec6",
+   "note": "Grounds: \"In areas with […].\"",
+   "rests_on": [
+    "wp:Conservation/p3/s1"
+   ]
+  },
+  {
+   "bird": "Egretta caerulea",
+   "fact": "con2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Cattle egrets have been seen stealing twigs from the herons’ nests. Sometimes the young then fall out, or the egrets remove them.",
+   "key_sha256": "05d2a7010e9116a905122a067bdf8672c6e84919f7407cdc284adecf4c8c40c8",
+   "note": "Grounds: \"has been observed […]\" and \"sometimes leads to […]\"; \"sometimes\" is kept.",
+   "rests_on": [
+    "wp:Conservation/p3/s2",
+    "wp:Conservation/p3/s3",
+    "wp:Conservation/p3/s4"
+   ]
+  },
+  {
+   "bird": "Egretta caerulea",
+   "fact": "con3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In the past it was hunted for its feathers less than other kinds of heron, because it lacks plumes that are attractive to look at.",
+   "key_sha256": "de48e6926eabe2067341b6eadd415faf2dbe97a5e4f945fd482b62ab585b50d0",
+   "note": "Grounds: \"Historically, they were […].\"",
+   "rests_on": [
+    "wp:Conservation/p1/s2"
+   ]
+  },
+  {
+   "bird": "Egretta caerulea",
+   "fact": "ff1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "South Africa, Portugal and Greenland have each had it turn up as a vagrant: a bird that appears far from where its kind normally lives.",
+   "key_sha256": "e0f56b7f841aabab4b868c18f410a754e07010567c2b1fc233c3ef02238a99bb",
+   "note": "Grounds: \"recorded as a […]\"; the line names the same three lands and gives the same meaning of vagrant.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s2"
+   ]
+  },
+  {
+   "bird": "Egretta caerulea",
+   "fact": "ff2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "It may be eaten, in Florida, by snakes that have invaded the state: pythons, boa constrictors and anacondas of several kinds.",
+   "key_sha256": "08fe85d29885cabdbbbe7dc4cd169c5c507063a742b176505a0df61c5d169c27",
+   "note": "The grounds say the herons may be […]\". The line drops that limit and speaks of the snakes without it, so it can be read to say more.",
+   "rests_on": [
+    "wp:Predation/p2/s1"
+   ]
+  },
+  {
+   "bird": "Egretta caerulea",
+   "fact": "ff3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "One study looked at seven kinds of migratory wading birds. This heron spread out the farthest on average: 1,148 kilometres.",
+   "key_sha256": "f880ce7966f1404f5f8bae519133874c8e93b123cd2242b884169ef8418abc44",
+   "note": "The grounds say \"of seven migratory […]\". \"Farthest on average\" plainly restates \"greatest mean dispersal distance\".",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p2/s2"
+   ]
+  },
+  {
+   "bird": "Egretta caerulea",
+   "fact": "nam1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Carl Linnaeus described it first, as Ardea caerulea, in the 10th edition of his Systema Naturae. Now it belongs to the genus Egretta.",
+   "key_sha256": "fc8e7e85b680083d38c1583d232e947881874ad3d36d33204352259d073fe778",
+   "note": "The grounds say \"first described as […]\" and \"now a member […]\"; the line matches both.",
+   "rests_on": [
+    "wp:Taxonomy/p1/s2",
+    "wp:Taxonomy/p1/s3"
+   ]
+  },
+  {
+   "bird": "Egretta caerulea",
+   "fact": "nam3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A 1903 book explains the name: cœrulea is Latin for blue. It calls the bird Little Blue Heron and also Little White Heron, which, it warns, is not to be confused with the Little White Egret.",
+   "key_sha256": "b2750b7604e5b7b8068a9b8fd0bd835dbc0437daec95728da02ee688b636b4d5",
+   "note": "Coues, Key to North American Birds, 1903, says \"(Lat. cœrulea, blue.) Little Blue Heron. Little White Heron (not to be confused with Little White Egret)\". The kind of source and the year are right.",
+   "rests_on": [
+    "H:s"
+   ]
+  },
+  {
+   "bird": "Egretta caerulea",
+   "fact": "nam3b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A 1903 book tells of “another phase” of the bird: entirely white, though generally with traces of blue here and there.",
+   "key_sha256": "b1c7afd39e0aa5874b223f22a46a08ac57871734df8e5e72b594eae6372d7507",
+   "note": "The 1903 book says \"In another phase, entirely white; but generally showing traces of blue here and there\". The line keeps the hedge \"generally\".",
+   "rests_on": [
+    "look1"
+   ]
+  },
+  {
+   "bird": "Egretta caerulea",
+   "fact": "note-1",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The two sources do not agree: Wikipedia’s one weight is above both of Wikidata’s.",
+   "key_sha256": "8fe1d83f3534a505ddaac5479ae1326a51859ccfc63a3a7ad9f1facf4f1ba542",
+   "note": "Wikipedia's \"about 397 grams\" is above both of Wikidata's figures, 364 g for the male and 315 g for the female.",
+   "rests_on": [
+    "wp:Description/p1/s10",
+    "wd:P2067:2",
+    "wd:P2067:3"
+   ]
+  },
+  {
+   "bird": "Egretta caerulea",
+   "fact": "note-2",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "Some need 35 to 38 days before they can fly, and they still depend on grown birds for about two weeks afterwards.",
+   "key_sha256": "9da5b2ff2494e09c3a19d1454462f32079385a0559745236aa0664a3922ad8aa",
+   "note": "The grounds say \"They can fly […]\". The line keeps \"some\" and \"about\", and it stands beside the row \"fly a short way\".",
+   "rests_on": [
+    "wp:Nesting/p3/s1",
+    "wp:Nesting/p3/s2",
+    "wp:Nesting/p3/s4"
+   ]
+  },
+  {
+   "bird": "Egretta caerulea",
+   "fact": "note-3",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “S. Atlantic and Gulf States, resident, abundant”, and the map does not draw it: two groups of states of the United States; no area of the map’s set has either name.",
+   "key_sha256": "ba10b5e9ae4592dbca6a6bad0ee0e417639701f39c44933c16911e1cb2269798",
+   "note": "\"S. Atlantic and Gulf States\" names groups of United States states, not countries or provinces. The map's set of names is not among the grounds, so I could not check it directly; nothing in the grounds goes against the line.",
+   "rests_on": [
+    "range1"
+   ]
+  },
+  {
+   "bird": "Egretta caerulea",
+   "fact": "note-4",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “N. in summer often to the Middle States, casually to New England and Nova Scotia; W. to Kansas and Nebraska”, and the map does not draw it: limits (“N. … to”, “W. to”): the book says how far north and how far west it goes, and that it reaches New England and Nova Scotia only casually.",
+   "key_sha256": "0b07dfa839b5be4f520888a7cc02f6886171eb46d2420b0478d375ce59a6700a",
+   "note": "\"N. in summer often to the Middle States, casually to New England and Nova Scotia; W. to Kansas and Nebraska\" gives limits of direction and a casual reach, as the line says.",
+   "rests_on": [
+    "range1"
+   ]
+  },
+  {
+   "bird": "Egretta caerulea",
+   "fact": "note-5",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “to South America”, and the map does not draw it: a limit (“to”): the book names the continent as the end of the range southward, not as a land it fills.",
+   "key_sha256": "38a19143aeb04437a1388f3218a3a8c5a6f0094023a287dd0b9d5f57774296cf",
+   "note": "In \"S. through West Indies and Central America to South America\", South America stands as the end point of the range southward.",
+   "rests_on": [
+    "range1"
+   ]
+  },
+  {
+   "bird": "Egretta caerulea",
+   "fact": "note-6",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "From a 1903 book: the Caribbean and the seven lands of Central America. All other places are filled for sentences of Wikipedia’s, each land whole: Brazil too, though the bird keeps almost entirely to its coast. Of the United States only Florida, Georgia and Alabama are filled, the states a sentence names as a place of the bird; Missouri and Virginia, ends of its range there, would stand apart and are left plain. Not drawn either: the book’s South Atlantic and Gulf States, and South Africa, Portugal and Greenland, where it was recorded as a vagrant. North and South America, named as wholes in lines of this page, are filled only in the lands listed beside the map; the Andes are mountains and have no fill of their own.",
+   "key_sha256": "5cfcd45ce91b4436c4fcdfafcc5d85a64e9f02b4f2df787fa693d6d9e6975993",
+   "note": "The note matches the map: Caribbean and seven Central American countries from the book; Mexico, Venezuela, Colombia, Peru, Brazil and Alabama from Wikipedia, Florida and Georgia from 'where no more […]' backs the Brazil remark, Missouri and Virginia are only ends in 'from Missouri to […]', and the vagrant lands are left out.",
+   "rests_on": [
+    "range1",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p5/s2",
+    "wp:Nesting/p2/s8",
+    "wp:Distribution_and_habitat/p2/s1",
+    "range1",
+    "range1",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s4",
+    "wp:Distribution_and_habitat/p1/s5",
+    "wp:lead/p2/s2",
+    "wp:Distribution_and_habitat/p2/s1",
+    "wp:Distribution_and_habitat/p5/s2",
+    "range1",
+    "wp:Distribution_and_habitat/p1/s2",
+    "wp:lead/p2/s4",
+    "wp:Distribution_and_habitat/p5/s1",
+    "wp:Distribution_and_habitat/p4/s3",
+    "wp:Prey/p1/s1"
+   ]
+  },
+  {
+   "bird": "Egretta caerulea",
+   "fact": "map-1",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Caribbean” (a subregion of the map’s set; it holds: Aruba, Anguilla, Antigua and Barbuda, The Bahamas, Saint Barthélemy, Barbados, Cuba, Curaçao, Cayman Islands, Dominica, Dominican Republic, Martinique, Guadeloupe, Grenada, Haiti, Jamaica, Saint Kitts and Nevis, Saint Lucia, Saint Martin, Montserrat, Caribbean Netherlands, Puerto Rico, Sint Maarten, Turks and Caicos Islands, Trinidad and Tobago, Saint Vincent and the Grenadines, British Virgin Islands, United States Virgin Islands) is filled whole and listed under “Lives”, for these words of the book: “S. through West Indies and Central America”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "ffa0897c41b9c7b5cd1b70a684427c5d1260cfaeae63e57a51a07a9642d262c6",
+   "note": "'S. through West Indies and Central America to South America' places the bird's range through the West Indies, an older name for the Caribbean. That carries 'Lives'; the book's 'resident, abundant' is said only of the Gulf States, so only 'Lives' is claimed here.",
+   "rests_on": [
+    "range1"
+   ]
+  },
+  {
+   "bird": "Egretta caerulea",
+   "fact": "map-2",
+   "kind": "map",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "On the map the area “Belize” (a country of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “S. through West Indies and Central America”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "da85a50a5005902cf6cc4f2a59c7cbbedd92a15456ebef330f67687542923bf0",
+   "note": "The book says only 'Central America', a region and not a name of Belize. The rule asks the book's words to name the area itself, and the item names no ruling that lets a wider region fill each country in it.",
+   "rests_on": [
+    "range1"
+   ]
+  },
+  {
+   "bird": "Egretta caerulea",
+   "fact": "map-3",
+   "kind": "map",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "On the map the area “Guatemala” (a country of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “S. through West Indies and Central America”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "bcf31998315ffbeed184b6e37e8e3567a9f781c0626ddf0b067773488c5c9e74",
+   "note": "The book says only 'Central America', not Guatemala. Whether a regional name may fill each country within it is not covered by the rule as given, and no ruling is named.",
+   "rests_on": [
+    "range1"
+   ]
+  },
+  {
+   "bird": "Egretta caerulea",
+   "fact": "map-4",
+   "kind": "map",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "On the map the area “Honduras” (a country of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “S. through West Indies and Central America”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "be42a1518d7f14237967d04934551031886fd82aa6cba78cb98f4297fc005289",
+   "note": "The book says only 'Central America', not Honduras. The book's words do not name this area itself.",
+   "rests_on": [
+    "range1"
+   ]
+  },
+  {
+   "bird": "Egretta caerulea",
+   "fact": "map-5",
+   "kind": "map",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "On the map the area “El Salvador” (a country of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “S. through West Indies and Central America”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "cd6c406c6c0b968deb9512ce7e13266dd941379b252af9fea24435a34cd67c7b",
+   "note": "The book says only 'Central America', not El Salvador. The book's words do not name this area itself.",
+   "rests_on": [
+    "range1"
+   ]
+  },
+  {
+   "bird": "Egretta caerulea",
+   "fact": "map-6",
+   "kind": "map",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "On the map the area “Nicaragua” (a country of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “S. through West Indies and Central America”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "da42cc89ca7724dffec64c9cc167baf5e63b4d3390add1ed138991ca2f8cd9ec",
+   "note": "The book says only 'Central America', not Nicaragua. The book's words do not name this area itself.",
+   "rests_on": [
+    "range1"
+   ]
+  },
+  {
+   "bird": "Egretta caerulea",
+   "fact": "map-7",
+   "kind": "map",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "On the map the area “Costa Rica” (a country of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “S. through West Indies and Central America”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "1251b213d742775ca772f3de63aabb84cb022ae708d9b4da6605217010f8d4ae",
+   "note": "The book says only 'Central America', not Costa Rica. The book's words do not name this area itself.",
+   "rests_on": [
+    "range1"
+   ]
+  },
+  {
+   "bird": "Egretta caerulea",
+   "fact": "map-8",
+   "kind": "map",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "On the map the area “Panama” (a country of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “S. through West Indies and Central America”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "eaef3f7ec9d1c548e15c7013c040ce230e7cf949e7b61488fdcbb9b89ff91ef8",
+   "note": "The book says only 'Central America', not Panama. The book's words do not name this area itself, and Panama is sometimes counted apart from that region.",
+   "rests_on": [
+    "range1"
+   ]
+  },
+  {
+   "bird": "Egretta caerulea",
+   "fact": "map-9",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Mexico” is filled and listed under “Lives”, for these words of Wikipedia’s: “Mexico”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "941a16dcde9c5548f82cce4313cbf24d3dfd86bc3ee87132fe78914110f19515",
+   "note": "'Egretta caerulea can […], ...' names Mexico as a place of the bird, with no hedge.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s1"
+   ]
+  },
+  {
+   "bird": "Egretta caerulea",
+   "fact": "map-10",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the areas “Venezuela”, “Colombia” and “Peru” are filled and listed under “Lives”, for these words of Wikipedia’s: “Venezuela, Colombia, and Peru”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "7713c200c59efafdfb70ae435bb51a673107ec9cbd9f269aa79be8d7d79c73ea",
+   "note": "The sentence says the bird \"can be found […]\", with no hedge, so it carries \"Lives\" for each.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s1"
+   ]
+  },
+  {
+   "bird": "Egretta caerulea",
+   "fact": "map-11",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Brazil” is filled and listed under “Lives”, for these words of Wikipedia’s: “Brazil”. The page fills it by this clause of its rule: the sentence names a part of the land; a part fills the land whole, as a book’s part does.",
+   "key_sha256": "643e69eca53147578355bec108fa3a6707ffee2fc367f5e9a578d77b04531d45",
+   "note": "\"In Brazil, they […]\" says the bird is found in Brazil. It means only the coastal part, which the part clause allows.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p5/s2"
+   ]
+  },
+  {
+   "bird": "Egretta caerulea",
+   "fact": "map-12",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the areas “Florida” and “Georgia” are filled and listed under “Breeds”, for these words of Wikipedia’s: “Florida and Georgia”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "8cbcd18a3c100b6f747e0c5a3d13f37d3d4c90a6a11b954484bc4e7f183cce83",
+   "note": "\"In ... the US states […]\" says eggs are laid there, so the bird nests in both states. That carries \"Breeds\"; the hedge \"generally\" bears only on the clutch size.",
+   "rests_on": [
+    "wp:Nesting/p2/s8"
+   ]
+  },
+  {
+   "bird": "Egretta caerulea",
+   "fact": "map-13",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Alabama” is filled and listed under “Lives”, for these words of Wikipedia’s: “Alabama”. The page fills it by this clause of its rule: the sentence names a part of the land; a part fills the land whole, as a book’s part does.",
+   "key_sha256": "523cf62b624985e173f15dfe94580512a879ed22283657065ad2b39a95294999",
+   "note": "\"Individuals in central […]...\" places the bird in central Alabama, which is a part of the land, so the part clause applies. The sentence speaks of migration from there, but it does name the land as a place of the bird.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p2/s1"
+   ]
+  },
+  {
+   "bird": "Egretta caerulea",
+   "fact": "status-read-1",
+   "kind": "status",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wikidata gives this bird the Red List status “least concern” (from the Red List’s edition of 2021). The sentence of Wikipedia’s given as the ground states no other Red List status of the bird, and no newer year for its Red List status: the page need not show it beside Wikidata’s.",
+   "key_sha256": "b92286755cfcec7ebc6774c028f6bea7e9b0f0ae4499e0abda8b34be5bcb4f38",
+   "note": "The sentence says \"listed as a […]\" and gives no year, so it states no other Red List status and no newer year.",
+   "rests_on": [
+    "wp:Conservation/p1/s1"
+   ]
+  },
+  {
+   "bird": "Egretta caerulea",
+   "fact": "label-1",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "White first, blue later",
+   "key_sha256": "494e57bce30c897fec10963cefb88a15c2d4a470bd1c1b77c075cbe938971917",
+   "note": "\"Juveniles are almost […]\" and adults have \"blue bodies\" with purple-maroon heads, so \"White first, blue later\" claims nothing beyond the grounds.",
+   "rests_on": [
+    "wp:Description/p1/s6",
+    "wp:Description/p1/s2",
+    "wp:Description/p1/s9",
+    "wp:Description/p1/s9",
+    "wp:lead/p1/s3",
+    "wp:Taxonomy/p1/s4",
+    "wp:Nesting/p3/s5",
+    "wp:Description/p1/s8"
+   ]
+  },
+  {
+   "bird": "Egretta caerulea",
+   "fact": "label-2",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "A grown male, on Wikidata",
+   "key_sha256": "35a439f7bb5a55476211fae85f47ea7d70e9f796abc14bc3718422359a8a6a5b",
+   "note": "Wikidata marks the 364 gram mass as \"male organism\" with the role \"adult weight\", which matches \"A grown male, on Wikidata\".",
+   "rests_on": [
+    "wd:P2067:2"
+   ]
+  },
+  {
+   "bird": "Egretta caerulea",
+   "fact": "label-3",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "A grown female, on Wikidata",
+   "key_sha256": "ec94e2e6aa7aa19cdbc77911bd1ac80281d5b9b9e003fe31fccf8027db69bac1",
+   "note": "Wikidata marks the 315 gram mass as \"female organism\" with the role \"adult weight\", which matches \"A grown female, on Wikidata\".",
+   "rests_on": [
+    "wd:P2067:3"
+   ]
+  },
+  {
+   "bird": "Egretta caerulea",
+   "fact": "label-4",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Size and look",
+   "key_sha256": "5d0e70f8b956a2409fac9a661ca08f27c11eb72c88e773fd0780007b177325eb",
+   "note": "What stands under the title is weights, measures, bill, eye and leg colour and breeding plumage, so \"Size and look\" claims nothing more than that.",
+   "rests_on": [
+    "wp:Description/p1/s10",
+    "wd:P2067:2",
+    "wd:P2067:3",
+    "wp:Description/p1/s4",
+    "wp:Description/p1/s5",
+    "wp:Description/p1/s1",
+    "wp:lead/p1/s4",
+    "wp:Description/p1/s3",
+    "wp:Description/p2/s1",
+    "wp:Description/p2/s2",
+    "wp:Description/p2/s3",
+    "size2"
+   ]
+  },
+  {
+   "bird": "Egretta caerulea",
+   "fact": "label-5",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Usually it is found on low ground.",
+   "key_sha256": "3603efcdd10e1ac536ade2df6743bef6269160ba4b0f7bf24ad0d53f50d52eaf",
+   "note": "The grounds say \"They are usually […]\", and the line keeps the hedge \"usually\".",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p4/s3"
+   ]
+  },
+  {
+   "bird": "Egretta caerulea",
+   "fact": "label-6",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Found in one study.",
+   "key_sha256": "1e8eaa9ab0da0ba4426f860e1e5d29cdae5423180e5dbed78c715d92b8e9a638",
+   "note": "The ground says \"In a study […]\" found 80% of the breeding-season diet was crabs. \"Found in one study\" claims no more than that single study.",
+   "rests_on": [
+    "wp:Prey/p1/s2"
+   ]
+  },
+  {
+   "bird": "Egretta caerulea",
+   "fact": "label-7",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Eggs in a clutch, in a 1903 book",
+   "key_sha256": "e5ad6814650a8cb56227035ce7e7229294c0987623761df626b5b28fef4604a8",
+   "note": "Coues, Key to North American Birds, 1903, says \"Nesting as usual; eggs 3–4\". Given in the nesting context, that is the clutch, and the source is a book of 1903 as the label says.",
+   "rests_on": [
+    "nest2"
+   ]
+  },
+  {
+   "bird": "Egretta caerulea",
+   "fact": "label-8",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the game card, the nest is:",
+   "key_sha256": "dc6d69fc33b5a0e66cc8506d72ef0e126b0579e03ea4458895a737579b16c1cf",
+   "note": "The game card prints \"nest: platform\", which matches the label and the value shown.",
+   "rests_on": [
+    "card:nest"
+   ]
+  },
+  {
+   "bird": "Egretta caerulea",
+   "fact": "crab80",
+   "kind": "fig",
+   "round": "602",
+   "verdict": "true",
+   "line": "Crabs in its food in one study: breeding season, mangroves of south-eastern Brazil: 80%",
+   "key_sha256": "f961fa2b77844fb6bb32a6d0d4e7dc858fda8174f4d4b45dff8b83ae29d73a87",
+   "note": "The line keeps the grounds' details: a study in mangrove forests […] found 80% of the diet during the […] crabs.",
+   "rests_on": [
+    "wp:Prey/p1/s2"
+   ]
+  },
+  {
+   "bird": "Egretta caerulea",
+   "fact": "which",
+   "kind": "say",
+   "round": "602",
+   "verdict": "true",
+   "line": "For the book’s “West Indies” the Caribbean is filled. The seven lands of Central America, from Belize and Guatemala to Panama, are filled for a sentence of Wikipedia’s, not for the book. What else the book names is not drawn; “About this map” lists it.",
+   "key_sha256": "47c093570ebe296d82d9a35235b7def6491bf2b72c5e5e819c2a8b4cb92d2431",
+   "note": "The legend fills the Caribbean for the book's 'S. through West Indies'. It fills the seven lands from Belize to Panama for Wikipedia's 'Mexico, Central America'. The book's other places are listed as 'Named in the book, not drawn'.",
+   "rests_on": [
+    "range1"
+   ]
+  },
+  {
+   "bird": "Egretta caerulea",
+   "fact": "con1",
+   "kind": "say",
+   "round": "602",
+   "verdict": "true",
+   "line": "Its numbers are going down. The dangers it faces are not well studied; they could include building along coasts, disturbance of its habitat, predators, pesticides and parasites.",
+   "key_sha256": "64e7244e146935c7083c9cae5a74e4b0f3dc4105eb1cda57ec771edebb38222d",
+   "note": "'its numbers are decreasing' / 'population ... is declining' and 'not well researched' match. 'They could include […]' keeps its hedge 'could'.",
+   "rests_on": [
+    "wp:Conservation/p1/s1",
+    "wp:lead/p4/s1",
+    "wp:Conservation/p2/s1",
+    "wp:Conservation/p2/s2"
+   ]
+  },
+  {
+   "bird": "Egretta caerulea",
+   "fact": "ff2",
+   "kind": "say",
+   "round": "602",
+   "verdict": "true",
+   "line": "In Florida it may be eaten by invading snakes at some stage of their growth: pythons, boa constrictors and anacondas of several kinds.",
+   "key_sha256": "ccba54d206267b1406979fa53cfcd304e04da1ebb36fe2e274d5434f90036ba3",
+   "note": "'may be eaten […]' keeps both hedges. The grounds list several pythons, boa constrictors and four kinds of anaconda.",
+   "rests_on": [
+    "wp:Predation/p2/s1"
+   ]
+  },
+  {
+   "bird": "Egretta caerulea",
+   "fact": "note-5",
+   "kind": "note",
+   "round": "602",
+   "verdict": "doubt",
+   "line": "The book names “and Central America”, and the map does not draw it: the set’s one area of this name holds Mexico too, which the book does not name; the seven lands from Belize to Panama are filled for a sentence of Wikipedia’s instead.",
+   "key_sha256": "0f67e26fba390c5ca56f3fe67ea3d5bf09f9973065e8e16aa1d6619f3c9af740",
+   "note": "The book does say 'and Central America' and does not name Mexico. Nothing in the grounds shows that the map set's area of that name holds Mexico, so the stated reason for not drawing it is not carried.",
+   "rests_on": [
+    "range1"
+   ]
+  },
+  {
+   "bird": "Egretta caerulea",
+   "fact": "note-7",
+   "kind": "note",
+   "round": "602",
+   "verdict": "true",
+   "line": "The Caribbean is filled from a 1903 book. All other places are filled for sentences of Wikipedia’s, each land whole: Central America as its seven lands, and Brazil too, though the bird keeps almost entirely to its coast. Of the United States only Florida, Georgia and Alabama are filled, the states a sentence names as a place of the bird; Missouri and Virginia, ends of its range there, would stand apart and are left plain. Not drawn either: the book’s South Atlantic and Gulf States, and South Africa, Portugal and Greenland, where it was recorded as a vagrant. North and South America, named as wholes in lines of this page, are filled only in the lands listed beside the map; the Andes are mountains and have no fill of their own.",
+   "key_sha256": "7c98e9e3e754d1c8343cd833a09073bb0d1d9df46bc702df7f1a852ebb78a254",
+   "note": "Each claim matches its grounds: Caribbean from Coues 1903; Brazil 'almost exclusively along […]'; Florida, Georgia and Alabama named in sentences; 'from Missouri to […]' as range ends; vagrant records in Greenland, Portugal […]; the Andes named only for elevation.",
+   "rests_on": [
+    "range1",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p5/s2",
+    "wp:Nesting/p2/s8",
+    "wp:Distribution_and_habitat/p2/s1",
+    "range1",
+    "range1",
+    "range1",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s4",
+    "wp:Distribution_and_habitat/p1/s5",
+    "wp:lead/p2/s2",
+    "wp:Distribution_and_habitat/p2/s1",
+    "wp:Distribution_and_habitat/p5/s2",
+    "range1",
+    "wp:Distribution_and_habitat/p1/s2",
+    "wp:lead/p2/s4",
+    "wp:Distribution_and_habitat/p5/s1",
+    "wp:Distribution_and_habitat/p4/s3",
+    "wp:Prey/p1/s1"
+   ]
+  },
+  {
+   "bird": "Egretta caerulea",
+   "fact": "map-1",
+   "kind": "map",
+   "round": "602",
+   "verdict": "true",
+   "line": "On the map the area “Caribbean” (a subregion of the map’s set; it holds: Aruba, Anguilla, Antigua and Barbuda, The Bahamas, Saint Barthélemy, Barbados, Cuba, Curaçao, Cayman Islands, Dominica, Dominican Republic, Martinique, Guadeloupe, Grenada, Haiti, Jamaica, Saint Kitts and Nevis, Saint Lucia, Saint Martin, Montserrat, Caribbean Netherlands, Puerto Rico, Sint Maarten, Turks and Caicos Islands, Trinidad and Tobago, Saint Vincent and the Grenadines, British Virgin Islands, United States Virgin Islands) is filled whole and listed under “Lives”, for these words of the book: “S. through West Indies”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "0505599df70e105554983a488dc99a04b22d9eda9fe0ac0461310eb9873422a8",
+   "note": "'S. through West Indies ... to South America' gives the range as running through the West Indies, an older name for the Caribbean islands. The book thus says the bird is found there, which carries 'Lives'.",
+   "rests_on": [
+    "range1"
+   ]
+  },
+  {
+   "bird": "Egretta caerulea",
+   "fact": "map-2",
+   "kind": "map",
+   "round": "602",
+   "verdict": "true",
+   "line": "On the map the areas “Mexico”, “Belize”, “Guatemala”, “Honduras”, “El Salvador”, “Nicaragua”, “Costa Rica” and “Panama” are filled and listed under “Lives”, for these words of Wikipedia’s: “Mexico, Central America”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "2ae95e05f893ec6d0850f8f1c2f6f6d8614dbb76a644348b9bf5635dc380a6f2",
+   "note": "'can be found […]' names both without hedge. Mexico is listed apart, so Central America is the seven lands.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s1"
+   ]
+  },
+  {
+   "bird": "Egretta caerulea",
+   "fact": "note-5",
+   "kind": "note",
+   "round": "603",
+   "verdict": "true",
+   "line": "The book names “and Central America”, and the map does not draw it: a region named as a whole: the book names none of its lands by itself.",
+   "key_sha256": "42482535439b9465e38089ff1f15bb75627c41730fa0dae3ecf6351580473478",
+   "note": "The book's words are \"S. through West Indies and Central America to South America\": they name Central America only as a whole and name none of its countries, so the note's account holds.",
+   "rests_on": [
+    "range1"
+   ]
+  },
+  {
+   "bird": "Egretta caerulea",
+   "fact": "note-7",
+   "kind": "note",
+   "round": "605",
+   "verdict": "true",
+   "line": "The Caribbean is filled from a 1903 book. All other places are filled for sentences of Wikipedia’s, each land whole: Central America as its seven lands; Brazil, though the bird keeps almost entirely to its coast; Alabama, though its sentence speaks of the centre of the state. Of the United States only Florida, Georgia and Alabama are filled, the states a sentence names as a place of the bird; Missouri and Virginia, ends of its range there, would stand apart and are left plain. Not drawn either: the book’s South Atlantic and Gulf States, and South Africa, Portugal and Greenland, where it was recorded as a vagrant. North and South America, named as wholes in lines of this page, are filled only in the lands listed beside the map; the Andes are mountains and have no fill of their own.",
+   "key_sha256": "ef77e05a3e4ce86ef8eba5410283043738714441450737d73ae538085b19d149",
+   "note": "The note matches the map line. Caribbean is filled under the book's 'S. through West Indies'. Central America is filled as seven lands. Brazil's sentence says 'almost exclusively along […]' and Alabama's says 'central Alabama'. Florida, Georgia and Alabama are the only US states filled. Missouri and Virginia appear only as limits ('from Missouri to […]'). The book's S. Atlantic and Gulf States and the vagrant lands Greenland, Portugal and […] are not drawn.",
+   "rests_on": [
+    "range1",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p5/s2",
+    "wp:Nesting/p2/s8",
+    "wp:Distribution_and_habitat/p2/s1",
+    "range1",
+    "range1",
+    "range1",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s4",
+    "wp:Distribution_and_habitat/p1/s5",
+    "wp:lead/p2/s2",
+    "wp:Distribution_and_habitat/p2/s1",
+    "wp:Distribution_and_habitat/p5/s2",
+    "range1",
+    "wp:Distribution_and_habitat/p1/s2",
+    "wp:lead/p2/s4",
+    "wp:Distribution_and_habitat/p5/s1",
+    "wp:Distribution_and_habitat/p4/s3",
+    "wp:Prey/p1/s1"
+   ]
+  },
+  {
+   "bird": "Egretta caerulea",
+   "fact": "label-4",
+   "kind": "label",
+   "round": "801",
+   "verdict": "true",
+   "line": "The bird, male or female",
+   "key_sha256": "8ed6f1599189c35ae1ea13f421d53e8c0573a3517880894641b1ae7054581cac",
+   "note": "The ground says 'Both sexes are […]', so a row named for the bird, male or female, carries the figure 'about 56–74 cm'.",
+   "rests_on": [
+    "wp:Description/p1/s9"
+   ]
+  },
+  {
+   "bird": "Egretta caerulea",
+   "fact": "label-5",
+   "kind": "label",
+   "round": "801",
+   "verdict": "true",
+   "line": "Its length in a 1903 book",
+   "key_sha256": "30e5c77ed3f50f53a2bdf5fce5275d18b9b24d2c9c4be7292a008cb3c1a60c99",
+   "note": "Coues, Key to North American Birds, 1903, gives 'Length about 24.00'. 24 in is about 61.0 cm, so the row name, the book's kind and its year all hold.",
+   "rests_on": [
+    "len"
+   ]
+  },
+  {
+   "bird": "Egretta caerulea",
+   "fact": "label-6",
+   "kind": "label",
+   "round": "801",
+   "verdict": "true",
+   "line": "Its wings, spread",
+   "key_sha256": "48a2ee0c5a2642def852eb50420d09581b9739e4c55f1422fa74d583d5e79235",
+   "note": "The sentence gives 'a wingspan of […]', which matches 'Its wings, spread' over 100–105 cm.",
+   "rests_on": [
+    "wp:Description/p1/s9"
+   ]
+  },
+  {
+   "bird": "Egretta caerulea",
+   "fact": "label-7",
+   "kind": "label",
+   "round": "801",
+   "verdict": "true",
+   "line": "Its wings, spread, in a 1903 book",
+   "key_sha256": "c10337e59cb5408ac787f462f489599205a990981af20862e932fc432b9f48b8",
+   "note": "Coues 1903 gives 'extent 40.00–42.00', which is the spread of the wings. 40–42 in is 101.6–106.7 cm, so the row name and the year match.",
+   "rests_on": [
+    "ext"
+   ]
+  },
+  {
+   "bird": "Egretta caerulea",
+   "fact": "label-8",
+   "kind": "label",
+   "round": "801",
+   "verdict": "true",
+   "line": "Size and look",
+   "key_sha256": "21b72f772bd73097a2e92f18a3afa50f67d4b6d74f0210a458fd3b2a1c3aa039",
+   "note": "Everything under the title is size (the weights, the 1903 length and extent) or look (bill, eyes, legs, breeding colours and plumes). 'Size and look' claims nothing more than these.",
+   "rests_on": [
+    "wp:Description/p1/s10",
+    "wd:P2067:2",
+    "wd:P2067:3",
+    "wp:Description/p1/s4",
+    "wp:Description/p1/s5",
+    "wp:Description/p1/s1",
+    "wp:lead/p1/s4",
+    "wp:Description/p1/s3",
+    "wp:Description/p2/s1",
+    "wp:Description/p2/s2",
+    "wp:Description/p2/s3",
+    "len",
+    "ext"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,591 @@
+{
+ "schema": "bird-side/1",
+ "scientific": "Haemorhous purpureus",
+ "common": "Purple Finch",
+ "card": {
+  "id": 591,
+  "common": "Purple Finch",
+  "set": "promoUS",
+  "points": 5.0,
+  "wingspan_cm": 25,
+  "egg_limit": 3.0,
+  "nest": "bowl",
+  "habitats": [
+   "forest",
+   "grassland",
+   "wetland"
+  ],
+  "food": {
+   "invertebrate": 1,
+   "seed": 1,
+   "fruit": 1
+  },
+  "food_or": false,
+  "food_alt": false,
+  "continents": [
+   "North America",
+   "Central America"
+  ],
+  "fact_line": "The more prolific house finch often displaces the purple finch where their habitats overlap.",
+  "power": "Draw 1 [card] from the deck, then tuck 1 [card] from your hand behind this bird.",
+  "color": "brown",
+  "predator": false,
+  "from": "the site’s repository (github.com/navarog/wingsearch), src/assets/data/master.json at commit a9ccdc7 of its master branch (4 Dec 2026, 18:32 UTC)"
+ },
+ "names": [],
+ "headings": [
+  {
+   "id": "s",
+   "volume": "coues1903-1",
+   "leaf": 437,
+   "page": "381",
+   "lines": [
+    [
+     437,
+     41
+    ],
+    [
+     437,
+     42
+    ]
+   ],
+   "parts": [
+    {
+     "leaf": 437,
+     "page": "381",
+     "text_layer": "C. purpu'reus. (\\^i\\l. imrpurens, \\)\\w\\Ao. Figs. 241, 242.) Purple Finch (better Crimson Fixcu). Purple Linnet. Red Linnet.",
+     "text": "C. purpu'reus. (Lat. purpureus, purple. Figs. 241, 242.) Purple Finch (better Crimson Finch). Purple Linnet. Red Linnet.",
+     "differences": [
+      {
+       "text_layer": "(\\^i\\l.",
+       "scan": "(Lat."
+      },
+      {
+       "text_layer": "imrpurens,",
+       "scan": "purpureus,"
+      },
+      {
+       "text_layer": "\\)\\w\\Ao.",
+       "scan": "purple."
+      },
+      {
+       "text_layer": "Fixcu",
+       "scan": "Finch"
+      }
+     ]
+    }
+   ],
+   "level": "species",
+   "speaks_of": "C. purpureus, of the genus Carpodacus, “Purple Finch”, “Purple Linnet”, “Red Linnet”: the card's bird under its older name",
+   "scan": "https://archive.org/details/keytonorthameric01coue/page/n434/mode/1up",
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 4 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  }
+ ],
+ "items": [
+  {
+   "id": "size2",
+   "kind": "quotation",
+   "volume": "coues1903-1",
+   "leaf": 437,
+   "page": "381",
+   "lines": [
+    [
+     437,
+     46
+    ],
+    [
+     437,
+     47
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 437,
+     "page": "381",
+     "text_layer": "Length G.00-6.25; extent 10.00- 10.60; wing 8.00-3.25; tail 2.25-2.50; tarsus 0.62; middle toe and claw 0.87; bill under 0.50.",
+     "text": "Length 6.00–6.25; extent 10.00–10.60; wing 3.00–3.25; tail 2.25–2.50; tarsus 0.62; middle toe and claw 0.87; bill under 0.50.",
+     "differences": [
+      {
+       "text_layer": "Length G.00",
+       "scan": "Length 6.00"
+      },
+      {
+       "text_layer": "10.00- 10.60",
+       "scan": "10.00–10.60"
+      },
+      {
+       "text_layer": "wing 8.00",
+       "scan": "wing 3.00"
+      },
+      {
+       "text_layer": "6.00-6.25",
+       "scan": "6.00–6.25"
+      },
+      {
+       "text_layer": "3.00-3.25",
+       "scan": "3.00–3.25"
+      },
+      {
+       "text_layer": "2.25-2.50",
+       "scan": "2.25–2.50"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric01coue/page/n434/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric01coue/page/n434/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 6 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "habitat2",
+   "kind": "quotation",
+   "volume": "coues1903-1",
+   "leaf": 438,
+   "page": "382",
+   "lines": [
+    [
+     438,
+     17
+    ],
+    [
+     438,
+     19
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 438,
+     "page": "382",
+     "text_layer": "U. S- from Atlantic to the Great Plains; N. to Labrador, Hudson's Bay, and the Saskatchewan.",
+     "text": "U. S. from Atlantic to the Great Plains; N. to Labrador, Hudson’s Bay, and the Saskatchewan.",
+     "differences": [
+      {
+       "text_layer": "U. S- from",
+       "scan": "U. S. from"
+      },
+      {
+       "text_layer": "Hudson's",
+       "scan": "Hudson’s"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric01coue/page/n435/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric01coue/page/n435/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 2 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "range1",
+   "kind": "quotation",
+   "volume": "coues1903-1",
+   "leaf": 438,
+   "page": "382",
+   "lines": [
+    [
+     438,
+     19
+    ],
+    [
+     438,
+     21
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 438,
+     "page": "382",
+     "text_layer": "Breeds from the Middle States, Minnesota and N. Dakota northward; winters in most of the U. S., rticularly the Middle and S. States.",
+     "text": "Breeds from the Middle States, Minnesota and N. Dakota northward; winters in most of the U. S., particularly the Middle and S. States.",
+     "differences": [
+      {
+       "text_layer": "rticularly",
+       "scan": "particularly"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric01coue/page/n435/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric01coue/page/n435/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "food1",
+   "kind": "quotation",
+   "volume": "coues1903-1",
+   "leaf": 438,
+   "page": "382",
+   "lines": [
+    [
+     438,
+     29
+    ],
+    [
+     438,
+     31
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 438,
+     "page": "382",
+     "text_layer": "When not breeding the birds are generally found in flocks, and it is to be feared they damage in spring the blossoms of fruit-trees.",
+     "text": "When not breeding the birds are generally found in flocks, and it is to be feared they damage in spring the blossoms of fruit-trees.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric01coue/page/n435/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric01coue/page/n435/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "plumage1",
+   "kind": "quotation",
+   "volume": "coues1903-1",
+   "leaf": 437,
+   "page": "381",
+   "lines": [
+    [
+     437,
+     42
+    ],
+    [
+     437,
+     44
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 437,
+     "page": "381",
+     "text_layer": "Adult J': Rose-red, paler below, insensibly whitening on belly and crissum, brightest anteriorly, intensified to crimson on crown, darker and more brownish -red on back, where also streaked with dark brown.",
+     "text": "Adult ♂: Rose-red, paler below, insensibly whitening on belly and crissum, brightest anteriorly, intensified to crimson on crown, darker and more brownish-red on back, where also streaked with dark brown.",
+     "differences": [
+      {
+       "text_layer": "Adult J':",
+       "scan": "Adult ♂:"
+      },
+      {
+       "text_layer": "brownish -red",
+       "scan": "brownish-red"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric01coue/page/n434/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric01coue/page/n434/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 2 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "plumage2",
+   "kind": "quotation",
+   "volume": "coues1903-1",
+   "leaf": 437,
+   "page": "381",
+   "lines": [
+    [
+     437,
+     48
+    ],
+    [
+     437,
+     49
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 437,
+     "page": "381",
+     "text_layer": "The shade of red is very variable, almost anything but purplish — according to season, and age and vigor of the individual.",
+     "text": "The shade of red is very variable, almost anything but purplish — according to season, and age and vigor of the individual.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric01coue/page/n434/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric01coue/page/n434/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "nest2",
+   "kind": "quotation",
+   "volume": "coues1903-1",
+   "leaf": 438,
+   "page": "382",
+   "lines": [
+    [
+     438,
+     21
+    ],
+    [
+     438,
+     25
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 438,
+     "page": "382",
+     "text_layer": "An engaging l)u-d, of bright colors, sweet song, and many amiable traits, among them its fondness for the society of man; it comes fearlessly about our houses to build its own, which is generally situated on a horizontal bough or fork",
+     "text": "An engaging bird, of bright colors, sweet song, and many amiable traits, among them its fondness for the society of man; it comes fearlessly about our houses to build its own, which is generally situated on a horizontal bough or fork",
+     "differences": [
+      {
+       "text_layer": "l)u-d,",
+       "scan": "bird,"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric01coue/page/n435/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric01coue/page/n435/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": true
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "nest3",
+   "kind": "quotation",
+   "volume": "coues1903-1",
+   "leaf": 438,
+   "page": "382",
+   "lines": [
+    [
+     438,
+     27
+    ],
+    [
+     438,
+     29
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 438,
+     "page": "382",
+     "text_layer": "it is usually lined with hair, and the eggs, to the number of 4 or 5, are pale dull greenish, or almost whitish, sparsely sprinkled and scratched with blackish surface-markings and lilac shell-spots; size about 0.85 X 0.65; two broods are often reare<l.",
+     "text": "it is usually lined with hair, and the eggs, to the number of 4 or 5, are pale dull greenish, or almost whitish, sparsely sprinkled and scratched with blackish surface-markings and lilac shell-spots; size about 0.85 × 0.65; two broods are often reared.",
+     "differences": [
+      {
+       "text_layer": "0.85 X 0.65",
+       "scan": "0.85 × 0.65"
+      },
+      {
+       "text_layer": "reare<l.",
+       "scan": "reared."
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric01coue/page/n435/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric01coue/page/n435/mode/1up"
+   ],
+   "cut": {
+    "start": true,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 2 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "cap242",
+   "kind": "quotation",
+   "volume": "coues1903-1",
+   "leaf": 438,
+   "page": "382",
+   "lines": [
+    [
+     438,
+     3
+    ],
+    [
+     438,
+     4
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 438,
+     "page": "382",
+     "text_layer": "Fig. 242. — Purple Fiucli, (f, reduced. (Sheppard del. Nichols, sc.)",
+     "text": "Fig. 242. — Purple Finch, ♂, reduced. (Sheppard del. Nichols, sc.)",
+     "differences": [
+      {
+       "text_layer": "Fig. 242. — Purple Fiucli, (f, reduced. (Sheppard del. Nichols, sc.)",
+       "scan": "Fig. 242. — Purple Finch, ♂, reduced. (Sheppard del. Nichols, sc.)"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric01coue/page/n435/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric01coue/page/n435/mode/1up"
+   ],
+   "role": "caption",
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  }
+ ],
+ "page": {
+  "new_layout": {
+   "all": {
+    "items": [
+     "size2",
+     "habitat2",
+     "range1",
+     "food1",
+     "plumage1",
+     "plumage2",
+     "nest2",
+     "nest3",
+     "cap242"
+    ]
+   }
+  }
+ },
+ "left_out": [],
+ "dropped": [
+  {
+   "item": "size1",
+   "leaf": 437,
+   "parts": [
+    "Bill and feet brown; under mandible rather paler."
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "habitat1",
+   "leaf": 438,
+   "parts": [
+    "Wings and tail as in ^, but the edgings plain brown."
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "size3",
+   "leaf": 438,
+   "parts": [
+    "Length 5.70-5.90; extent 9.50-10.00; wing about 3.00."
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "nest1",
+   "leaf": 438,
+   "parts": [
+    [
+     "An engaging l)u-d,",
+     "often reare<l."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "name1",
+   "leaf": 437,
+   "parts": [
+    [
+     "Purple Linnet.",
+     "Red Linnet."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  }
+ ],
+ "uses": [
+  "size2",
+  "habitat2",
+  "range1",
+  "food1",
+  "plumage1",
+  "plumage2",
+  "nest2",
+  "nest3",
+  "cap242"
+ ]
+}

@@ -1,0 +1,576 @@
+{
+ "about": "A second reader’s verdict on every line, note, title and name of a page in sections. Each reading is held to the very words read: “key_sha256” is the SHA-256 of the line, then “ ⟵ ”, then the words it rests on joined by “ ¦ ” (sections.reading_key); the generator makes those words anew from the pinned sources and looks the hash up. “rests_on” names where those words stand. The grounds themselves are not kept (they may be sentences of Wikipedia’s); a reader’s note is kept with any row of five words or more of such a sentence cut short. Written by tools/sections_readings.py.",
+ "readings": [
+  {
+   "bird": "Ramphodon naevius",
+   "fact": "lead1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its bill is notched like a saw. Male and female both have these notches, on the mandible.",
+   "key_sha256": "7cc277033ad881bd23b7c6d0464a5b35e25d44fbde6aa397e1e58a99b002b87a",
+   "note": "Grounds: 'Both sexes have […].' The line says the same in plainer words.",
+   "rests_on": [
+    "wp:Description/p1/s3",
+    "wp:Description/p1/s4"
+   ]
+  },
+  {
+   "bird": "Ramphodon naevius",
+   "fact": "lead2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The male’s bill also has a hook at its tip.",
+   "key_sha256": "4c0592022f49a25275328f98eada4dae2b46424f893cfcb751f93997d27cec48",
+   "note": "Grounds: 'the male's bill […].'",
+   "rests_on": [
+    "wp:Description/p1/s3"
+   ]
+  },
+  {
+   "bird": "Ramphodon naevius",
+   "fact": "len",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "How long: 14–16 cm",
+   "key_sha256": "b83ca0ab52f1eb2b57e95910dd991b6af2381a54bb57dff2de988358c4b98a70",
+   "note": "Grounds: 'is 14 to […] ... long'. The number, unit and span match, and the figure is the bird's length.",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Ramphodon naevius",
+   "fact": "weight",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "How heavy: 5.3–9 g",
+   "key_sha256": "a19e08b2ac4fe4da9007baf8e3a55dcb8b6f6426448f2a310186ef0ae590306c",
+   "note": "Grounds: 'weighs 5.3 to […]'. The number, unit and span match.",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Ramphodon naevius",
+   "fact": "heavy1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It ranks among the three heaviest of all hermits. A male weighs more than a female.",
+   "key_sha256": "a019aad4e741bd54342d6e87fd4aaca2da715929a0d7d166fc40ac81b6f9f309",
+   "note": "Grounds: 'one of the […].' The line keeps 'among the three' and adds nothing.",
+   "rests_on": [
+    "wp:Description/p1/s2"
+   ]
+  },
+  {
+   "bird": "Ramphodon naevius",
+   "fact": "look1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Both the male and the female are scaly brown above. Below they are striped, dark and pale.",
+   "key_sha256": "640f1dda2aab725d37e15d46b136a9802305717f1fd0a7322fe3b1ff5ec2303a",
+   "note": "Grounds: 'Both sexes have […].'",
+   "rests_on": [
+    "wp:Description/p1/s5"
+   ]
+  },
+  {
+   "bird": "Ramphodon naevius",
+   "fact": "look1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The throat is reddish ochre. Through the eye runs a dark patch, and there is a white eyebrow stripe (the supercilium).",
+   "key_sha256": "b6ddba2354f52c31ac585f97b7c988b19521431465fb2b69f5d872ccfc61e5ac",
+   "note": "Grounds: 'a reddish ochre […].'",
+   "rests_on": [
+    "wp:Description/p1/s6"
+   ]
+  },
+  {
+   "bird": "Ramphodon naevius",
+   "fact": "look2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "From above, the tail looks purplish black. Underneath, the feather ends have more and more buff, out to the outer pair.",
+   "key_sha256": "d3afd6890368f789a95d34f31ec9839c4a443d1398fe1cd0844571f6ef871c52",
+   "note": "Grounds: 'The upper side […].' The line restates this faithfully.",
+   "rests_on": [
+    "wp:Description/p1/s7"
+   ]
+  },
+  {
+   "bird": "Ramphodon naevius",
+   "fact": "hab1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It lives low down in the forest, in the understory. Its forest is the Atlantic Forest, which is humid and lies along the coast.",
+   "key_sha256": "cbb95b705ec1328629de852404cecffeb7d995eed6f24e14c6f419f76720d24f",
+   "note": "Grounds: 'inhabits the understory […]'. 'Low down' plainly glosses understory, and leaving out the elevation is allowed.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s2"
+   ]
+  },
+  {
+   "bird": "Ramphodon naevius",
+   "fact": "elev",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Elevation it lives at: up to 500 m",
+   "key_sha256": "57f5a7687ac36fb4441dfa82a4c2079effc62dfc3f956e3bf9071eff605a0e27",
+   "note": "Grounds: 'up to an […]'. The hedge 'up to', the number and the unit are kept.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s2"
+   ]
+  },
+  {
+   "bird": "Ramphodon naevius",
+   "fact": "food1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its food is nectar. It takes it from many kinds of flowering plants, native ones and introduced ones.",
+   "key_sha256": "ced4e3b5f76d00fba763de9b2052c0c027bef00167b020b729ff5489d6bb388a",
+   "note": "Grounds: 'feeds on the […]'. The line says no 'only'; other foods are given in food2.",
+   "rests_on": [
+    "wp:Feeding/p1/s1"
+   ]
+  },
+  {
+   "bird": "Ramphodon naevius",
+   "fact": "food1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Most of these plants have blossoms shaped like tubes.",
+   "key_sha256": "a06c2a8624e9d8f94bd862066420e777bcf51bbf6499b3fd5ecc4345e6eb29e4",
+   "note": "Grounds: 'most share the […]'. The hedge 'most' is kept.",
+   "rests_on": [
+    "wp:Feeding/p1/s1"
+   ]
+  },
+  {
+   "bird": "Ramphodon naevius",
+   "fact": "food2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It also eats small arthropods, which it picks off plants.",
+   "key_sha256": "d4ee53c2dbbf1e5e0c8d9295fed895e852615d1b8b372ac8afa98b0c8897c54c",
+   "note": "Grounds: 'In addition to […]'. 'Picks off plants' is a plain word for 'gleaned from vegetation'.",
+   "rests_on": [
+    "wp:Feeding/p1/s5"
+   ]
+  },
+  {
+   "bird": "Ramphodon naevius",
+   "fact": "food3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "As a rule it feeds no more than about 6 m above the ground. But it has been noted up to 15 m high.",
+   "key_sha256": "09614de7e0862318ccaf9c0463e384a1263f89546cdb6dbd82fdcc08b26e4d7e",
+   "note": "Grounds: 'typically feeds within […]'. 'As a rule' keeps 'typically', and 'about' and both figures are kept.",
+   "rests_on": [
+    "wp:Feeding/p1/s2"
+   ]
+  },
+  {
+   "bird": "Ramphodon naevius",
+   "fact": "clutch",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Eggs in a clutch: 2 eggs",
+   "key_sha256": "6d353035a4b966d448c367da3b3cd2b84df882a5736a787da54143f687717d4c",
+   "note": "Grounds: 'Its clutch is […].' The number and the name of the figure match.",
+   "rests_on": [
+    "wp:Breeding/p1/s3"
+   ]
+  },
+  {
+   "bird": "Ramphodon naevius",
+   "fact": "nest1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its nest is a cup shaped like a cone. The bird builds it of plant material and cobwebs, beneath a long leaf that droops, right at the tip.",
+   "key_sha256": "65b60afbd50da153c642868eb345037c9d2e442f62bfcbf9ed952bbcab7fac28",
+   "note": "Grounds: 'cone-shaped cup […]'. The line restates this faithfully.",
+   "rests_on": [
+    "wp:Breeding/p1/s2"
+   ]
+  },
+  {
+   "bird": "Ramphodon naevius",
+   "fact": "eggs1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Two eggs make up its clutch.",
+   "key_sha256": "23c7b701e8b5491bca6782963d264a0255dd0838473fdfd039cfec09eaa045ef",
+   "note": "Grounds: 'Its clutch is […].'",
+   "rests_on": [
+    "wp:Breeding/p1/s3"
+   ]
+  },
+  {
+   "bird": "Ramphodon naevius",
+   "fact": "breed1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its breeding season is not fully pinned down. It seems to take in July to September.",
+   "key_sha256": "7cf7b86365d5857a64bbe2ec63ed9f225b3d85205a6e55ca4be5476233364e76",
+   "note": "Grounds: 'has not been […]'. The hedges are kept, and 'take in' means 'include'.",
+   "rests_on": [
+    "wp:Breeding/p1/s1"
+   ]
+  },
+  {
+   "bird": "Ramphodon naevius",
+   "fact": "beh1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It is what is called a “trap-line” feeder, as other hermit hummingbirds are: it visits flowering plants on a circuit.",
+   "key_sha256": "c2d045c84e3fb4453fe40a15bd4344065aeeb833a201213b2959ca4578ba933d",
+   "note": "Grounds: 'Like other hermit […].'",
+   "rests_on": [
+    "wp:Feeding/p1/s3"
+   ]
+  },
+  {
+   "bird": "Ramphodon naevius",
+   "fact": "beh2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its song is a twitter that chatters and is very high.",
+   "key_sha256": "6b7ead1841ab4e4f1d85fe15cdabdfef13ccb2e67bd608bada95d658bc5bb2c8",
+   "note": "Grounds: 'song is a […]\"'. The line rewords this without adding anything.",
+   "rests_on": [
+    "wp:Vocalization/p1/s1"
+   ]
+  },
+  {
+   "bird": "Ramphodon naevius",
+   "fact": "beh3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "One of its calls is a long, fast run of “bic” notes, all very high. Another is a run of “seee” notes that goes down.",
+   "key_sha256": "a9b0992d02078e695ba0966055814c867ccd6a0b0378983b19e0369e66466bb9",
+   "note": "Grounds: \"a sustained, rapid […]\". The line keeps both calls and adds nothing.",
+   "rests_on": [
+    "wp:Vocalization/p1/s2"
+   ]
+  },
+  {
+   "bird": "Ramphodon naevius",
+   "fact": "beh3b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It seems to use the calls while it defends its trap-line.",
+   "key_sha256": "f24b7d749ea411b39832aa5bce55654d45dad7edec9722e07ba4e50aaba4554e",
+   "note": "\"Apparently used while […]\" is rendered as \"seems to use\", so the hedge is kept.",
+   "rests_on": [
+    "wp:Vocalization/p1/s3"
+   ]
+  },
+  {
+   "bird": "Ramphodon naevius",
+   "fact": "beh4",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "People presume that it is sedentary, which means that it does not migrate. Some guess, though, that it does move about over short distances.",
+   "key_sha256": "ecb9b10d0570ddd78e6875057d24817a89ff6af0a404d41173c1f93192896a9b",
+   "note": "\"Presumed to be sedentary\" and \"speculation that it […]\" are kept with their hedges. The gloss of sedentary as not migrating is a plain rewording.",
+   "rests_on": [
+    "wp:Movement/p1/s1"
+   ]
+  },
+  {
+   "bird": "Ramphodon naevius",
+   "fact": "which",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Espírito Santo and Minas Gerais are each filled whole, though the sentence has only a narrow band begin in them. Rio Grande do Sul and Santa Catarina, which the sentence names as the southern end of that band, are not filled, and nothing else of Brazil is.",
+   "key_sha256": "df804733e771a3a0d239029779065f30cb7e6e5ccbb294203f641684dea3bdc4",
+   "note": "The map fills only Minas Gerais and […] under Lives. The sentence names these as where the narrow band begins and Santa Catarina and Rio Grande do Sul as where it ends, so the line describes the page correctly.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s1"
+   ]
+  },
+  {
+   "bird": "Ramphodon naevius",
+   "fact": "rng1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Brazil is the only country where it lives.",
+   "key_sha256": "8932f5d02b12b3b3dd61d21e16abefd1d7ee23c179850076d46cfa9bbb4330a4",
+   "note": "\"It is endemic […]\" carries \"Brazil is the only country where it lives\".",
+   "rests_on": [
+    "wp:lead/p1/s2"
+   ]
+  },
+  {
+   "bird": "Ramphodon naevius",
+   "fact": "rng2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its home is a narrow band in the south-east of Brazil.",
+   "key_sha256": "a3d29f88baa5561373d6bda42eea03aff449f58fdce464cd523567133ee803a0",
+   "note": "\"Found in a […]\" matches the line.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s1"
+   ]
+  },
+  {
+   "bird": "Ramphodon naevius",
+   "fact": "rng2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In the north the band begins in two states, Espírito Santo and Minas Gerais. In the south it ends in the east of Santa Catarina and the very north of Rio Grande do Sul.",
+   "key_sha256": "862232ad8258f552d5740666ed1d9958dad63806e96662ce9ccb87fd926a4d51",
+   "note": "\"From the states […]\" matches the line's two ends of the band.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s1"
+   ]
+  },
+  {
+   "bird": "Ramphodon naevius",
+   "fact": "con1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "This bird is suspected to be getting fewer, at a moderately fast rate. The cause named is the loss of its habitat.",
+   "key_sha256": "6d877266966e5db152566e687b9a1cd3a4cddb992606eb2c4ad3edbca3b56a19",
+   "note": "\"Suspected to be […]\" is kept with its hedge, its rate and its cause.",
+   "rests_on": [
+    "wp:Status/p1/s2"
+   ]
+  },
+  {
+   "bird": "Ramphodon naevius",
+   "fact": "ff1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Only one other hummingbird has a bill with a saw edge: the tooth-billed hummingbird. The two birds are not related.",
+   "key_sha256": "8f445ff8be3fc5a20fa2ae043e466d1f155d15f8378991b2f198453b4a8daa88",
+   "note": "\"The unrelated tooth […]\" carries both the \"only other\" and the \"not related\".",
+   "rests_on": [
+    "wp:Description/p1/s4"
+   ]
+  },
+  {
+   "bird": "Ramphodon naevius",
+   "fact": "ff2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It defends its feeding route, which many other trap-line feeders do not do. It is aggressive towards hummingbirds of its own species and towards other hummingbirds.",
+   "key_sha256": "fc9c91288eb70343a90620550778dcfa6e1e31cf4862f00dc1bd79bcbb091f13",
+   "note": "\"Unlike many other […]\" keeps \"many\" and adds nothing.",
+   "rests_on": [
+    "wp:Feeding/p1/s4",
+    "wp:Feeding/p1/s3"
+   ]
+  },
+  {
+   "bird": "Ramphodon naevius",
+   "fact": "nam1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its scientific name is Ramphodon naevius. Its family is that of the hummingbirds, the Trochilidae.",
+   "key_sha256": "a97e8909867cf37c0ee457bf7f298a22d0535db2fe18d9ee375de9d2d8b6287c",
+   "note": "The ground reads \"The saw-billed […]\", which carries both the name and the family.",
+   "rests_on": [
+    "wp:lead/p1/s1"
+   ]
+  },
+  {
+   "bird": "Ramphodon naevius",
+   "fact": "nam2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "No other species shares its genus, and it has no subspecies.",
+   "key_sha256": "4f77bc4555c7fe415a310314a7883fda7a6cab19ef96de08647d8c4d1039eaa9",
+   "note": "The ground reads \"It is the […]\", which is the line in other words.",
+   "rests_on": [
+    "wp:Taxonomy_and_systematics/p1/s2"
+   ]
+  },
+  {
+   "bird": "Ramphodon naevius",
+   "fact": "nam3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It is placed among the hermits, the subfamily Phaethornithinae. Of all the hermits it is the one most like the typical hummingbirds, the Trochilinae.",
+   "key_sha256": "6d9ce1a6480f4e2c316453147cf731f5c581902217a378e2b2953047ae8e9276",
+   "note": "The ground reads \"placed in the […]\", which matches the line.",
+   "rests_on": [
+    "wp:Taxonomy_and_systematics/p1/s1"
+   ]
+  },
+  {
+   "bird": "Ramphodon naevius",
+   "fact": "nf-span",
+   "kind": "none",
+   "round": "601",
+   "verdict": "true",
+   "line": "Looked for, and not found: a wingspan. Read for it: Wikipedia, “Saw-billed hermit”, the revision of 12 October 2026: nothing in the article gives one. Wikidata, item Q836998, as it stood on 15 November 2026: no wingspan.",
+   "key_sha256": "dd85a5eff90d959c93f93d28ce476aadca8b1e6d1cce77393b7052a69783bf48",
+   "note": "No sentence, box row or list item of the article gives a wingspan. Wikidata's statements are P141, P183, P7725 and P181 only, so there is no P2050 wingspan."
+  },
+  {
+   "bird": "Ramphodon naevius",
+   "fact": "note-1",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The map is filled only for one sentence of Wikipedia’s, the one behind the second line below. Brazil is filled in its parts only: Espírito Santo and Minas Gerais, the two states where the band begins, each of them whole. Rio Grande do Sul and Santa Catarina stay plain: they are named as the far end of the range, and on the map they would stand apart from the two filled states, since no sentence names the states between. So the map shows only the northern end of the band, and there more land than a narrow band.",
+   "key_sha256": "1262b82ada2093cedb88aeefe4af03200b52f03f0a4111e94f087f6f1b38a396",
+   "note": "The sentence runs \"from the states […]\" and names no state in between. The map's own words are \"Lives: Minas Gerais, Espírito Santo\". The note's account of what is filled and left plain, and its caveat that this is more land than a narrow band, agree with these grounds.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:lead/p1/s2",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s1"
+   ]
+  },
+  {
+   "bird": "Ramphodon naevius",
+   "fact": "map-1",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Minas Gerais” is filled and listed under “Lives”, for these words of Wikipedia’s: “Minas Gerais”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "762456545d9a3bc6042ec09ced9fd66effc1d6c139c16cd7d82904450a229072",
+   "note": "\"found in a […]\" names Minas Gerais as part of the range, with no hedge. The sentence means only part of the state (a narrow band), not all of it.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s1"
+   ]
+  },
+  {
+   "bird": "Ramphodon naevius",
+   "fact": "map-2",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Espírito Santo” is filled and listed under “Lives”, for these words of Wikipedia’s: “Espírito Santo”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "e42549ac565ee8435b7b239d0eca3a4b18736ecc085e913162d6c03003a01fd0",
+   "note": "The same words, \"from the states […]\", name Espírito Santo as part of the range, with no hedge. Only part of the state is meant.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s1"
+   ]
+  },
+  {
+   "bird": "Ramphodon naevius",
+   "fact": "status-read-1",
+   "kind": "status",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wikidata gives this bird the Red List status “least concern” (from the Red List’s edition of 2021). The sentence of Wikipedia’s given as the ground states no other Red List status of the bird, and no newer year for its Red List status: the page need not show it beside Wikidata’s.",
+   "key_sha256": "ee9082835fa1123f0f2fb3d1bde3282579f56071f94e8da5893a0da0929f07b1",
+   "note": "The ground sentence is \"The IUCN has […]\". It states no other Red List status and no year, so it gives nothing newer than Wikidata's 2021.3.",
+   "rests_on": [
+    "wp:Status/p1/s1"
+   ]
+  },
+  {
+   "bird": "Ramphodon naevius",
+   "fact": "label-1",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "The saw bill",
+   "key_sha256": "52165cb73fac13a15e9bc17969e69e9f4c9725dda73be4898d1782e0a51dee10",
+   "note": "The title stands over \"saw-like serrations […] \"hooked tip\". \"The saw bill\" claims nothing beyond these.",
+   "rests_on": [
+    "wp:Description/p1/s3",
+    "wp:Description/p1/s4",
+    "wp:Description/p1/s3"
+   ]
+  },
+  {
+   "bird": "Ramphodon naevius",
+   "fact": "label-2",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Size and look",
+   "key_sha256": "cee660052a9d252e27e3ca8684950d89ef48ef76a56b4ddfddee8d4485ff3323",
+   "note": "Under the title stand the length (14 to 16 cm), the weight (5.3 to 9 g), the rank among the heaviest hermits and the plumage sentences. \"Size and look\" fits these and claims nothing more.",
+   "rests_on": [
+    "wp:Description/p1/s1",
+    "wp:Description/p1/s1",
+    "wp:Description/p1/s2",
+    "wp:Description/p1/s5",
+    "wp:Description/p1/s6",
+    "wp:Description/p1/s7"
+   ]
+  },
+  {
+   "bird": "Ramphodon naevius",
+   "fact": "label-3",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the game card, the nest is:",
+   "key_sha256": "7c898c1255a350f6cd7d997a6327e4a4e6ba263f20230c077e2a8f5872644889",
+   "note": "The label only introduces what the card prints, and the card prints \"nest: none\". The page shows that same \"none\", so the label claims nothing more.",
+   "rests_on": [
+    "card:nest"
+   ]
+  },
+  {
+   "bird": "Ramphodon naevius",
+   "fact": "label-4",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its name and its kin",
+   "key_sha256": "73cda955276e75cf218b0859ac083b7ecbf1014322c4fb7b7cabacfd6449bbd7",
+   "note": "The title stands over the scientific name, the family Trochilidae, the lone genus with no subspecies, and its place among the hermits, the Phaethornithinae. These are all its name and its kin, and the title claims nothing the grounds do not carry.",
+   "rests_on": [
+    "wp:lead/p1/s1",
+    "wp:Taxonomy_and_systematics/p1/s2",
+    "wp:Taxonomy_and_systematics/p1/s1"
+   ]
+  },
+  {
+   "bird": "Ramphodon naevius",
+   "fact": "label-3",
+   "kind": "label",
+   "round": "610",
+   "verdict": "true",
+   "line": "The highest ground it lives on",
+   "key_sha256": "f0b27307309df7db8a035dbcc995f15781c9bd008fc18374f12b767b2489b47c",
+   "note": "The sentence says it inhabits the Atlantic Forest understory \"up to an […]\". That gives the upper limit of the elevation where it lives, which is what the row name \"The highest ground it lives on\" claims over \"up to 500 m\".",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s2"
+   ]
+  }
+ ]
+}

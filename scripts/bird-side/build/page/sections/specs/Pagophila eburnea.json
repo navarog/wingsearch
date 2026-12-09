@@ -1,0 +1,860 @@
+{
+ "bird": "Pagophila eburnea",
+ "slug": "ivory-gull",
+ "name": "Ivory Gull",
+ "sources": {
+  "wikipedia": "Ivory_gull",
+  "wikidata": "Q723064"
+ },
+ "why": [
+  "The lead is the all-white gull that lives by the sea ice: the article’s description, its line on breeding near ice and the meaning of both scientific names say the same thing. The page has no picture (the book’s leaves hold no figure of this bird), so the lead carries a ruler of the length against the spread wings.",
+  "The 1903 book is short on this bird; what it gives is told as the book’s: its bare measures, its clutch, its eggs, its cliffs and its range. The map is filled from the article’s sentences alone, since the book names no land that the rule fills; Russia is left unfilled and the line under the map says why."
+ ],
+ "parts": [
+  {
+   "part": "lead",
+   "title": "The white gull of the sea ice",
+   "tiles": [
+    {
+     "line": {
+      "id": "lead1",
+      "say": "A grown ivory gull is pure white all over. It has none of the grey that other gulls wear on the back.",
+      "on": [
+       "wp:Description/p2/s3"
+      ]
+     },
+     "big": true
+    },
+    {
+     "ruler": {
+      "rows": [
+       {
+        "label": "Its length",
+        "stat": {
+         "id": "len",
+         "fig": "40–43",
+         "unit": "cm",
+         "as": "40–43 cm",
+         "on": [
+          "wp:Description/p1/s1"
+         ]
+        }
+       },
+       {
+        "label": "Its wings, spread",
+        "kind": "span",
+        "stat": {
+         "id": "span",
+         "fig": "108–120",
+         "unit": "cm",
+         "as": "108–120 cm",
+         "on": [
+          "wp:Description/p1/s1"
+         ]
+        }
+       }
+      ],
+      "note": "Spread out, its wings measure more than twice its length."
+     }
+    },
+    {
+     "line": {
+      "id": "lead2",
+      "say": "It breeds in the high Arctic, near sea ice.",
+      "on": [
+       "wp:lead/p1/s2",
+       "wp:Status/p2/s2"
+      ]
+     },
+     "more": {
+      "id": "lead2b",
+      "say": "Its scientific name speaks of ice and of colour: Pagophila is built from Greek words for “sea-ice” and “loving”, and eburnea means “ivory-coloured” in Latin.",
+      "on": [
+       "wp:Taxonomy/p1/s4"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "size",
+   "title": "Size and look",
+   "tiles": [
+    {
+     "figs": [
+      {
+       "kicker": "A male weighs",
+       "stat": {
+        "id": "w-m",
+        "fig": "500–687",
+        "unit": "g",
+        "as": "500–687 g",
+        "on": [
+         "wp:Description/p1/s1"
+        ]
+       }
+      },
+      {
+       "kicker": "A female weighs",
+       "stat": {
+        "id": "w-f",
+        "fig": "448–583",
+        "unit": "g",
+        "as": "448–583 g",
+        "on": [
+         "wp:Description/p1/s1"
+        ]
+       }
+      }
+     ]
+    },
+    {
+     "ruler": {
+      "rows": [
+       {
+        "of": "w-m",
+        "label": "A male’s weight"
+       },
+       {
+        "of": "w-f",
+        "label": "A female’s weight",
+        "other": true
+       }
+      ],
+      "note": "The two spans overlap: a heavy female can weigh more than a light male."
+     }
+    },
+    {
+     "ruler": {
+      "rows": [
+       {
+        "of": "len",
+        "label": "Its length"
+       },
+       {
+        "label": "Its length in a 1903 book",
+        "other": true,
+        "stat": {
+         "id": "len-book",
+         "number": "len"
+        }
+       },
+       {
+        "of": "span",
+        "label": "Its wings, spread",
+        "kind": "span"
+       },
+       {
+        "label": "Its wings, spread, in a 1903 book",
+        "kind": "span",
+        "stat": {
+         "id": "ext-book",
+         "number": "ext"
+        }
+       },
+       {
+        "label": "One wing in a 1903 book",
+        "other": true,
+        "stat": {
+         "id": "wing-book",
+         "number": "wing"
+        }
+       }
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "look1",
+      "say": "It is shaped more like a pigeon than the Larus gulls are, and its short legs add to that look.",
+      "on": [
+       "wp:Description/p2/s2"
+      ]
+     },
+     "more": {
+      "id": "look1b",
+      "say": "Its thick bill is blue and yellow-tipped; a 1903 book calls it greenish-gray, yellow at the tip and along the cutting edges.",
+      "on": [
+       "wp:Description/p2/s4",
+       "size1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "habitat",
+   "tiles": [
+    {
+     "line": {
+      "id": "hab1",
+      "say": "In winter it lives near polynyas: large stretches of open water with sea ice all around.",
+      "on": [
+       "wp:Distribution_and_habitat/p2/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "hab2",
+      "say": "It breeds on the coasts and cliffs of the Arctic.",
+      "on": [
+       "wp:Reproduction/p1/s1"
+      ]
+     },
+     "more": {
+      "id": "hab2b",
+      "say": "A 1903 book says the bird abounds in summer at its Arctic breeding places.",
+      "on": [
+       "nest2"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "food",
+   "tiles": [
+    {
+     "tiles": [
+      {
+       "icon": "delapouite/shrimp",
+       "word": {
+        "id": "eat1",
+        "wpw": "wp:Diet/p1/s1",
+        "from": "crustaceans"
+       }
+      },
+      {
+       "icon": "lorc/egg-clutch",
+       "word": {
+        "id": "eat2",
+        "wpw": "wp:Diet/p1/s1",
+        "from": "eggs"
+       }
+      }
+     ],
+     "tiles_note": "A shrimp stands for “crustaceans”. The words under the two pictures are Wikipedia’s."
+    },
+    {
+     "line": {
+      "id": "food1",
+      "say": "It feeds on fish, on crustaceans, and on eggs and small chicks.",
+      "on": [
+       "wp:Diet/p1/s1"
+      ]
+     },
+     "more": {
+      "id": "food1b",
+      "say": "It scavenges too when it gets the chance, and is often found at a dead seal or porpoise.",
+      "on": [
+       "wp:Diet/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "food2",
+      "say": "It also eats the droppings of polar bears and seals, and the afterbirth of seals.",
+      "on": [
+       "wp:Diet/p1/s2"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "nesting",
+   "tiles": [
+    {
+     "figs": [
+      {
+       "kicker": "Eggs in a clutch",
+       "stat": {
+        "id": "clutch",
+        "fig": "1–3",
+        "unit": "eggs",
+        "as": "one to three olive eggs",
+        "on": [
+         "wp:Reproduction/p1/s1"
+        ]
+       },
+       "also": {
+        "label": "A 1903 book says:",
+        "stat": {
+         "id": "clutch-book",
+         "word": "nest3",
+         "from": "Eggs 2–4",
+         "to": "Eggs 2–4"
+        }
+       }
+      },
+      {
+       "kicker": "Pairs in most colonies",
+       "stat": {
+        "id": "pairs",
+        "fig": "5–60",
+        "unit": "pairs",
+        "as": "5–60 pairs",
+        "on": [
+         "wp:Reproduction/p1/s3"
+        ]
+       }
+      }
+     ]
+    },
+    {
+     "line": {
+      "id": "nest1",
+      "say": "The nest is on the ground, with a lining of moss, lichens or seaweed.",
+      "on": [
+       "wp:Reproduction/p1/s1"
+      ]
+     },
+     "more": {
+      "id": "nest1b",
+      "say": "A 1903 book says it usually nests on cliffs, like a Kittiwake, and sometimes on low ground.",
+      "on": [
+       "nest2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "eggs1",
+      "say": "The eggs are olive. They are laid late in June or early in July, and the chicks fledge in August.",
+      "on": [
+       "wp:Reproduction/p1/s1",
+       "wp:Reproduction/p1/s2"
+      ]
+     },
+     "more": {
+      "id": "eggs1b",
+      "say": "A 1903 book calls them olivaceous-buff, marked with shades of brown and gray, and has them laid late in June and in July.",
+      "on": [
+       "nest3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "young1",
+      "say": "A young bird’s face is dusky, and black flecks mark its wings and tail. It needs two years to grow an adult’s full plumage.",
+      "on": [
+       "wp:Description/p2/s6"
+      ]
+     }
+    },
+    {
+     "card": {
+      "id": "card-nest",
+      "card": "nest"
+     },
+     "label": "On the game card, the nest is:"
+    }
+   ]
+  },
+  {
+   "part": "behaviour",
+   "title": "Behaviour and voice",
+   "tiles": [
+    {
+     "line": {
+      "id": "beh1",
+      "say": "In autumn it migrates only a short way south. Most winter in northern latitudes, where the pack ice ends, though some reach more temperate parts.",
+      "on": [
+       "wp:Ecology_and_behaviour/p1/s1"
+      ]
+     },
+     "more": {
+      "id": "beh1b",
+      "say": "The young tend to roam farther from the Arctic than grown birds do.",
+      "on": [
+       "wp:Distribution_and_habitat/p2/s7"
+      ]
+     }
+    },
+    {
+     "wp": {
+      "id": "call",
+      "wpq": "wp:Description/p2/s8",
+      "from": "a harsh",
+      "to": "keeeer"
+     },
+     "lead_in": "Its call in flight, in Wikipedia’s words"
+    },
+    {
+     "line": {
+      "id": "voice2",
+      "say": "It has many more calls. A warbling “fox-call” tells of a possible predator near a nest, for instance an arctic fox, a polar bear, a glaucous gull or a human.",
+      "on": [
+       "wp:Description/p2/s9"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "range",
+   "which": {
+    "id": "which",
+    "say": "Nunavut is filled whole for Seymour Island, the one island that the sentence places in it. Newfoundland and Labrador is filled whole, though the sentence speaks of its eastern coasts.",
+    "on": [
+     "wp:Distribution_and_habitat/p1/s3",
+     "wp:Distribution_and_habitat/p2/s3"
+    ]
+   },
+   "map_wikipedia": [
+    {
+     "area": "GRL",
+     "kind": "lives",
+     "rule": "named",
+     "word": {
+      "id": "mapw1",
+      "wpw": "wp:lead/p1/s2",
+      "from": "Greenland"
+     }
+    },
+    {
+     "area": "su-NSV",
+     "kind": "breeds",
+     "rule": "named",
+     "word": {
+      "id": "mapw2",
+      "wpw": "wp:Distribution_and_habitat/p1/s1",
+      "from": "Svalbard"
+     }
+    },
+    {
+     "area": "CA-NU",
+     "kind": "breeds",
+     "rule": "part",
+     "word": {
+      "id": "mapw3",
+      "wpw": "wp:Distribution_and_habitat/p1/s3",
+      "from": "Nunavut"
+     }
+    },
+    {
+     "area": "CA-NL",
+     "kind": "winters",
+     "rule": "part",
+     "word": {
+      "id": "mapw4",
+      "wpw": "wp:Distribution_and_habitat/p2/s3",
+      "from": "Newfoundland and Labrador"
+     }
+    }
+   ],
+   "map_note": {
+    "text": "Filled from sentences of Wikipedia’s alone; nothing is filled for the 1903 book’s words. Nunavut is filled whole for a colony on one island, Newfoundland and Labrador for its eastern coasts; the rest of Canada is not filled. Russia is left unfilled: within it the lines name only the Arctic coast and some islands. The United States and New Brunswick, where the book has the bird rarely or casually, are not filled; nor are North America, Europe and Eurasia as wholes, the Arctic as such, or the seas and the ice.",
+    "of": [
+     "mapw1",
+     "mapw2",
+     "mapw3",
+     "mapw4",
+     "rng1",
+     "rng1b",
+     "rng2",
+     "rng2b",
+     "rng3",
+     "rng3b",
+     "con1",
+     "con1b"
+    ]
+   },
+   "tiles": [
+    {
+     "line": {
+      "id": "rng1",
+      "say": "Its range runs right round the pole: through Greenland, the far north of North America, and Eurasia.",
+      "on": [
+       "wp:lead/p1/s2"
+      ]
+     },
+     "more": {
+      "id": "rng1b",
+      "say": "A 1903 book says it breeds only in very high latitudes, goes south to the United States rarely, in winter, and reaches New Brunswick “casually”.",
+      "on": [
+       "nest1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "rng2",
+      "say": "Svalbard is one place where it breeds; the groups of islands north of Russia are another. In North America it breeds nowhere but the Canadian Arctic.",
+      "on": [
+       "wp:Distribution_and_habitat/p1/s1",
+       "wp:Distribution_and_habitat/p1/s2"
+      ]
+     },
+     "more": {
+      "id": "rng2b",
+      "say": "The largest breeding colony that is known is on Seymour Island, in Nunavut.",
+      "on": [
+       "wp:Distribution_and_habitat/p1/s3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "rng3",
+      "say": "The birds of North America, and some of Greenland’s and Europe’s, spend the winter along an edge of ice 2000 km long between the Labrador Sea and Davis Strait.",
+      "on": [
+       "wp:Distribution_and_habitat/p2/s2"
+      ]
+     },
+     "more": {
+      "id": "rng3b",
+      "say": "People often see wintering gulls on the coasts in the east of Newfoundland and Labrador.",
+      "on": [
+       "wp:Distribution_and_habitat/p2/s3"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "conservation",
+   "tiles": [
+    {
+     "status": {
+      "id": "status",
+      "wd": "P141"
+     }
+    },
+    {
+     "ruler": {
+      "rows": [
+       {
+        "label": "All ivory gulls, estimated in 2012",
+        "stat": {
+         "id": "pop",
+         "fig": "19,000–27,000",
+         "unit": "birds",
+         "as": "between 19,000 and 27,000 individuals",
+         "on": [
+          "wp:Status/p1/s1"
+         ]
+        }
+       },
+       {
+        "label": "Ivory gulls in Greenland, an estimate",
+        "other": true,
+        "stat": {
+         "id": "pop-grl",
+         "fig": "4,000",
+         "unit": "birds",
+         "as": "around 4,000 individuals",
+         "on": [
+          "wp:Status/p1/s3"
+         ],
+         "q": "about"
+        }
+       }
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "con1",
+      "say": "Most of the gulls in that 2012 estimate were in Russia: on its Arctic coast, on Victoria Island, on the islands of Severnaya Zemlya and on Franz Josef Land.",
+      "on": [
+       "wp:Status/p1/s1",
+       "wp:Status/p1/s2"
+      ]
+     },
+     "more": {
+      "id": "con1b",
+      "say": "In Canada, 500 to 700 were recorded in 2002–03. Its numbers there are falling fast: the count of the early 2000s was about 80% below that of the 1980s.",
+      "on": [
+       "wp:Status/p1/s3",
+       "wp:Status/p1/s5",
+       "wp:Status/p1/s6"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "con3",
+      "say": "The main cause of its decline across the world is the loss of sea ice as people warm the climate. With less ice near where they breed, the gulls find it hard to get enough food for their chicks.",
+      "on": [
+       "wp:Status/p2/s1",
+       "wp:Status/p2/s2"
+      ]
+     },
+     "more": {
+      "id": "con4",
+      "say": "The risk is high that it could be the first animal with a backbone to die out because of global warming caused by people.",
+      "on": [
+       "wp:Status/p2/s3"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "fun",
+   "facts": [
+    {
+     "head": {
+      "id": "ff1",
+      "say": "It often trails after polar bears to feed on what is left of their kills.",
+      "on": [
+       "wp:Diet/p1/s2"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff2",
+      "say": "It is often unwilling to land on water during the Arctic winter: the drops might freeze onto its feathers.",
+      "on": [
+       "wp:Ecology_and_behaviour/p1/s2"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff3",
+      "say": "Off Greenland, people have found some colonies breeding on floes of floating ice that were covered with gravel.",
+      "on": [
+       "wp:Reproduction/p1/s4"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "names",
+   "tiles": [
+    {
+     "line": {
+      "id": "nam1",
+      "say": "Constantine Phipps first described it. That was in 1774; the name he used was Larus eburneus, and his specimen had been collected on his expedition of 1773 towards the North Pole.",
+      "on": [
+       "wp:Taxonomy/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam2",
+      "say": "In 1829 Johann Jakob Kaup, who noted its unique traits, gave it a genus to itself: Pagophila. It is the only species there.",
+      "on": [
+       "wp:Taxonomy/p1/s2",
+       "wp:lead/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam3",
+      "say": "People in Newfoundland have called it the slob gull (“slob” is what drift ice is called there) and the ice partridge, as it looks vaguely like a ptarmigan.",
+      "on": [
+       "wp:Taxonomy/p3/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam4",
+      "say": "A 1903 book heads its account “P. alba”, gives alba as Latin for white, and calls the bird Ivory Gull or Snow Gull.",
+      "on": [
+       "H:s"
+      ]
+     }
+    }
+   ]
+  }
+ ],
+ "candidates": [
+  {
+   "say": "In flight its wings look long and broad at the base, and they beat strongly, in a way that recalls the skuas.",
+   "on": [
+    "wp:Description/p2/s7"
+   ],
+   "why": "the page was long; Behaviour and voice keeps the winter journey and the calls"
+  },
+  {
+   "say": "Wikidata gives 617 g for a grown male and 507 g for a grown female.",
+   "on": [
+    "wd:P2067:1",
+    "wd:P2067:2"
+   ],
+   "why": "both lie inside the article’s spans for the sexes, which stand as the figures; the page was near 60 statements"
+  },
+  {
+   "say": "A 1903 book: feet black, eyes brown, edges of the eyelids red.",
+   "on": [
+    "size1"
+   ],
+   "why": "the line on the look has the book’s bill; the article gives black legs and dark eyes with a dark red ring, which agrees"
+  },
+  {
+   "say": "A 1903 book gives the eggs as 2.25–2.45 × about 1.70, with no unit.",
+   "on": [
+    "nest3"
+   ],
+   "why": "a second row of bare numbers; the book’s length and extent are shown under Size and look"
+  },
+  {
+   "say": "A 1903 book also measures the bill, the tarsus and the middle toe with its claw.",
+   "on": [
+    "size2"
+   ],
+   "why": "small measures with no unit named; the first three of the row are shown"
+  },
+  {
+   "say": "Others spend the months from October to June in the Chukchi and Bering Seas; the Bering Sea, with its pack ice and its open water, is where the bird is most widespread.",
+   "on": [
+    "wp:Distribution_and_habitat/p2/s4",
+    "wp:Distribution_and_habitat/p2/s5"
+   ],
+   "why": "the page was over 60 statements; Habitat keeps the polynyas and Range the Atlantic ice edge"
+  },
+  {
+   "say": "Strays turn up along Canada’s coasts and in the north-east of the United States; single birds are on record from California and Georgia, far to the south, and from the British Isles. Most records fall between late November and early March.",
+   "on": [
+    "wp:Distribution_and_habitat/p2/s6"
+   ],
+   "why": "a list of lands for stray birds, none of which the map may fill; the book’s line on the United States and New Brunswick tells the same in fewer words"
+  },
+  {
+   "say": "Nobody has recorded it breeding in Alaska.",
+   "on": [
+    "wp:Distribution_and_habitat/p1/s5"
+   ],
+   "why": "a land where the bird is missing, which the map leaves plain anyway"
+  },
+  {
+   "say": "Colonies are also known on the islands Ellesmere, Devon and Cornwallis, and in the north of Baffin Island.",
+   "on": [
+    "wp:Distribution_and_habitat/p1/s3"
+   ],
+   "why": "four island names for a child of ten; the sentence does not say that they lie in Nunavut, which the map fills"
+  },
+  {
+   "say": "Small colonies of fewer than six birds are believed to exist that nobody has found yet.",
+   "on": [
+    "wp:Distribution_and_habitat/p1/s4"
+   ],
+   "why": "a belief, and Range is full"
+  },
+  {
+   "say": "Rarely, a colony has more than 100 pairs.",
+   "on": [
+    "wp:Reproduction/p1/s3"
+   ],
+   "why": "the figure of 5–60 pairs says what most colonies are like"
+  },
+  {
+   "say": "Counts made from an icebreaker that sailed between Greenland and Svalbard from 1988 to 2014 show seven times fewer ivory gulls after 2007.",
+   "on": [
+    "wp:Status/p1/s4"
+   ],
+   "why": "Conservation has four tiles already; the decline is told for Canada and for the world"
+  },
+  {
+   "say": "Hunting against the law may be one cause of the decline in Canada.",
+   "on": [
+    "wp:Status/p2/s1"
+   ],
+   "why": "the line keeps to the main cause the sentence names for the whole world"
+  },
+  {
+   "say": "Outside Canada its numbers are poorly known.",
+   "on": [
+    "wp:Status/p1/s5"
+   ],
+   "why": "the page shows the estimate of 2012, and the two would need a line to explain them side by side"
+  },
+  {
+   "say": "A study of mtDNA makes Sabine’s gull its closest relative, with the kittiwakes next.",
+   "on": [
+    "wp:Taxonomy/p2/s3"
+   ],
+   "why": "needs the names of other gulls and a word on genes; not for a child of ten"
+  },
+  {
+   "say": "A few authors would put it back into Larus; most have not done so. It has no subspecies.",
+   "on": [
+    "wp:Taxonomy/p1/s5",
+    "wp:Taxonomy/p1/s6",
+    "wp:Taxonomy/p1/s7"
+   ],
+   "why": "a matter of classification; Its names keeps to who named it and what people call it"
+  },
+  {
+   "say": "Johan Ernst Gunnerus gave it the species name alba, which the 1903 book still uses.",
+   "on": [
+    "wp:Taxonomy/p1/s3",
+    "H:s"
+   ],
+   "why": "the page was over 60 statements; the book’s name is told in the last line of Its names"
+  },
+  {
+   "say": "Phipps’s specimen came from Spitsbergen.",
+   "on": [
+    "wp:Taxonomy/p1/s1"
+   ],
+   "why": "the island is named for one collected bird, and the map’s set has no area of that name; the line gives the expedition and its year"
+  },
+  {
+   "say": "In breeding time it shows off to others of its kind with a “long-call”, and in courtship the female begs from the male with a plaintive call and tosses her head.",
+   "on": [
+    "wp:Description/p2/s9"
+   ],
+   "why": "Behaviour and voice has four tiles; the fox-call is the one a child would repeat"
+  },
+  {
+   "say": "Dark eyes, each with a thin dark red ring round it.",
+   "on": [
+    "wp:Description/p2/s5"
+   ],
+   "why": "a detail; the look has the shape and the bill"
+  },
+  {
+   "say": "A carved ivory gull is at the heart of Seabird, a children’s book by Holling C. Holling that won a Newbery honour.",
+   "on": [
+    "wp:Literary_appearances/p1/s1"
+   ],
+   "why": "about a book, not about the bird; the three fun facts are things the bird does"
+  },
+  {
+   "say": "The game card calls it a scavenger that eats carrion, droppings and the afterbirth of seals.",
+   "on": [
+    "card:fact_line"
+   ],
+   "why": "a page shows only the nest from the card; the article says the same and is cited under Food"
+  }
+ ],
+ "not_found": [],
+ "doubts": [
+  "The book’s measures: Coues gives “Length 16.00–19.00; extent 41.00; wing 13.25”. The passage names no unit; the book says once, in its opening part, that its measurements are all in English inches and decimals (the build’s shared data holds that sentence), and the proved data holds the three numbers in inches, as on the Limpkin’s page. They stand on a ruler under the article’s figures: the book’s length is 40.6–48.3 cm and reaches above the article’s 40–43 cm, its extent of 104.1 cm lies just under the article’s 108–120 cm, and one wing is 33.7 cm. The book’s “extent” is shown as the spread wings, as on the earlier pages.",
+  "The clutch: the article has one to three eggs, the 1903 book 2–4. The article’s stands as the figure (the newer source wins a figure of the living bird), the book’s right under it.",
+  "The nest: the article has a nest on the ground, and breeding on coasts and cliffs; the 1903 book has it usually on cliffs, sometimes on low ground; the card prints “ground”. All three are shown, each as its source’s.",
+  "The eggs: olive in the article, olivaceous-buff with brown and gray marks in the book; the article’s laying time is the end of June or the start of July, the book’s late in June and in July. Both are told.",
+  "The bill: blue and yellow-tipped in the article, greenish-gray with yellow at the tip and along the edges in the book. One line gives both.",
+  "The weight: the article’s spans for males and females stand as the figures. Wikidata’s 617 g (male) and 507 g (female), from a paper on avian body sizes, lie inside them and are among the candidates. The card’s wingspan of 114 cm lies inside the article’s span; Wikidata’s wingspan of 111 names a handbook that this site links and never copies, and is not shown.",
+  "The 2012 estimate: the article gives 19,000–27,000 birds in all, and then counts for Russia that add up to 14,500–22,000 and about 4,000 for Greenland. The page shows the total and Greenland on one ruler and tells Russia’s counts in a line; it does not add them up. The count for Canada is of 2002–03, an earlier time, and the line says so.",
+  "The map, the book: Coues names no land that the rule of names fills. “Circumpolar regions” is no area; “S. rarely to the U. S. in winter” is read as a limit (south to), not as a land the book calls rare for the bird, so the ruling on rare lands is not used and the United States are not filled; “New Brunswick casually” is read as a chance visitor’s place. A first form of the spec listed the two named lands as not drawn, with no fill of the book’s beside them; the checker refuses a map box that speaks of a book where no book fills a place, so the page has no list of the book’s places: the book’s words stand in a line of Range and in the line under the map.",
+  "The map, from the article: Greenland as “Lives” for the opening sentence that runs the range through it; Svalbard as “Breeds”, named by itself, so the far part is filled and not Norway; Nunavut as “Breeds” for the colony on Seymour Island (clause “part”); Newfoundland and Labrador as “Winters” for the wintering birds on its eastern coasts (clause “part”). Canada is filled in these two parts only, though one sentence names Canada alone for a count.",
+  "The map, Russia: one sentence puts most of the 2012 birds in Russia and then names where: the Arctic coast and three island groups, none of which the map’s set has. By the ruling of 7 Dec 2026 on a land of which only a small part is named, Russia is left unfilled, and the line under the map says which parts the lines name. Filled whole it would colour the largest land of the map for a bird of its northern edge. This is the writer’s choice inside the ruling; the other reading (Russia whole, clause “part”) is open to the owner.",
+  "The map, not filled: the lands of stray birds (coastal Canada, the north-east of the United States, California, Georgia, the British Isles) and Alaska, where no breeding is on record, are named in no line of the page. Labrador and south-western Greenland are named in the article only as the shores of the winter ice edge. Spitsbergen is where the first specimen was collected. Eurasia and North America are named in a line as the sweep of the range; no continent is filled.",
+  "The status: Wikidata’s Near Threatened is of the Red List’s edition 2021.3; the article says the same and names no year.",
+  "“Animal with a backbone” stands for the article’s word vertebrate, as its plain meaning.",
+  "The food pictures: “crustaceans” under the shrimp and “eggs” under the clutch of eggs are new pairs, still to be read by a reader of pictures. The build has no picture of a fish, a chick or a seal; those foods are said in lines.",
+  "The call: the article writes the flight call out, and the page shows those few words as Wikipedia’s own, in a marked block.",
+  "Not used from Wikidata: the range map image (no source, and a page reads nothing from a map of someone else’s).",
+  "Length: 57 statements and about 1,190 words on the face, above the guide’s aim. Three rulers with their fixed lines, the legend and the line under the map (which the map rulings of 7 Dec 2026 ask to name every land left out) take over 300 of them. One line was cut for length before any reading (the look of the bird in flight) and is among the candidates.",
+  "The map’s frame is the whole world, for four fills that all lie in the far north; the frame is the rule’s choice, not the spec’s."
+ ],
+ "status_read": [
+  {
+   "on": "wp:Status/p3/s1",
+   "why": "the same status as Wikidata’s (near threatened); the sentence names no year"
+  }
+ ]
+}

@@ -1,0 +1,76 @@
+{
+ "bird": "Tachybaptus ruficollis",
+ "fills": [
+  {
+   "area": "su-ENG",
+   "kind": "all-year",
+   "words": "resident and generally distributed on the reedy streams, lakes and ponds of England",
+   "fact": "map1"
+  },
+  {
+   "area": "su-SCT",
+   "kind": "lives",
+   "words": "In Scotland it is less plentiful",
+   "fact": "map2"
+  },
+  {
+   "area": "IRL",
+   "kind": "breeds",
+   "words": "In Ireland it is common, and breeds in every county",
+   "fact": "map3"
+  },
+  {
+   "area": "su-NIR",
+   "kind": "breeds",
+   "words": "In Ireland it is common, and breeds in every county",
+   "fact": "map3"
+  },
+  {
+   "area": "su-NOR",
+   "kind": "lives",
+   "words": "in Norway its range seldom extends beyond lat. 62°",
+   "fact": "map4"
+  },
+  {
+   "area": "con-africa",
+   "kind": "breeds",
+   "words": "most of Africa",
+   "fact": "mapw2",
+   "source": "wikipedia"
+  },
+  {
+   "area": "IND",
+   "kind": "breeds",
+   "words": "India",
+   "fact": "mapw1",
+   "source": "wikipedia"
+  }
+ ],
+ "not_drawn": [
+  {
+   "words": "the ornamental waters of London, notably in St. James’s Park",
+   "why": "a city and a park in it; no area of the map’s set has either name",
+   "fact": "nd1"
+  },
+  {
+   "words": "northward to the Shetlands, and westward it nests in the Outer Hebrides, while it breeds up to an elevation of 2,000 feet or even more in the Highlands",
+   "why": "no area of the map’s set has any of these three names, and the first is given as a limit (“northward to”)",
+   "fact": "nd2"
+  },
+  {
+   "words": "seldom met with in the Færoes and has not yet been recorded from Iceland",
+   "why": "the book has not found the bird in Iceland, and of the Færoes it says only that the bird is seldom met with there, which this page reads as a bird that strays there",
+   "fact": "nd3"
+  },
+  {
+   "words": "On both sides of the Baltic it is rare, even in summer; but it is of tolerably general distribution over the rest of the Continent, and is resident in the south; as it is in temperate Asia as far east as Japan, and also in North Africa",
+   "why": "the two sides of a sea, the rest of a mainland and its south, a part of Asia told by its climate and a part of Africa told by a direction: the book does not name the lands it means by them; Japan is named only as the far end eastward (“as far east as”)",
+   "fact": "nd4"
+  },
+  {
+   "words": "South Africa, Madagascar, Southern Asia, the Malay archipelago, Northern Australia, New Zealand, and North America",
+   "why": "the book puts very closely allied forms in these lands, which stand for the bird there; it does not say the bird itself is found in them",
+   "fact": "nd5"
+  }
+ ]
+}

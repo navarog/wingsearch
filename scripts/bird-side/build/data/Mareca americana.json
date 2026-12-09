@@ -1,0 +1,547 @@
+{
+ "schema": "bird-side/1",
+ "scientific": "Mareca americana",
+ "common": "American Wigeon",
+ "card": {
+  "id": 575,
+  "common": "American Wigeon",
+  "set": "promoUS",
+  "points": 5.0,
+  "wingspan_cm": 88,
+  "egg_limit": 4.0,
+  "nest": "ground",
+  "habitats": [
+   "forest",
+   "grassland",
+   "wetland"
+  ],
+  "food": {
+   "seed": 2
+  },
+  "food_or": false,
+  "food_alt": false,
+  "continents": [
+   "North America",
+   "Central America",
+   "South America"
+  ],
+  "fact_line": "Wigeons are sociable ducks that feed on plants both by dabbling and grazing.",
+  "power": "All players may tuck 1 [card] from their hand behind a bird in their [wetland]. If you do, also tuck 1 [card] from the deck behind this bird.",
+  "color": "brown",
+  "predator": false,
+  "from": "the site’s repository (github.com/navarog/wingsearch), src/assets/data/master.json at commit a9ccdc7 of its master branch (4 Dec 2026, 18:32 UTC)"
+ },
+ "names": [],
+ "headings": [
+  {
+   "id": "s",
+   "volume": "saunders1899",
+   "leaf": 699,
+   "page": "439",
+   "lines": [
+    [
+     699,
+     2
+    ],
+    [
+     699,
+     3
+    ]
+   ],
+   "parts": [
+    {
+     "leaf": 699,
+     "page": "439",
+     "text_layer": "THE AMERICAN WIGEON. Mareca AMERICANA (J. F. Gmelin).",
+     "text": "THE AMERICAN WIGEON. Mareca americána (J. F. Gmelin).",
+     "differences": [
+      {
+       "text_layer": "Mareca AMERICANA (J. F. Gmelin)",
+       "scan": "Mareca americána (J. F. Gmelin)"
+      }
+     ]
+    }
+   ],
+   "level": "species",
+   "speaks_of": "“The American Wigeon”, Mareca americana (J. F. Gmelin)",
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n698/mode/1up",
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  }
+ ],
+ "items": [
+  {
+   "id": "food1",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 700,
+   "page": "440",
+   "lines": [
+    [
+     700,
+     9
+    ],
+    [
+     700,
+     13
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 700,
+     "page": "440",
+     "text_layer": "Li North America this Wigeon is found in summer from Alaska eastward throughout the Fur-countries to Hudson Bay; and on migration it occurs over the greater part of that continent, being numerous on the Chesapeake, where, like the Canvas-back, it feeds on the Vallisneria.",
+     "text": "In North America this Wigeon is found in summer from Alaska eastward throughout the Fur-countries to Hudson Bay; and on migration it occurs over the greater part of that continent, being numerous on the Chesapeake, where, like the Canvas-back, it feeds on the Vallisneria.",
+     "differences": [
+      {
+       "text_layer": "Li North",
+       "scan": "In North"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n699/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n699/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "name1",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 700,
+   "page": "440",
+   "lines": [
+    [
+     700,
+     13
+    ],
+    [
+     700,
+     15
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 700,
+     "page": "440",
+     "text_layer": "Audubon says that it is abundant during winter at New Orleans, where it is much esteemed on account of the juiciness of its flesh, and is best known by the name of \"Zinzin.\"",
+     "text": "Audubon says that it is abundant during winter at New Orleans, where it is much esteemed on account of the juiciness of its flesh, and is best known by the name of “Zinzin.”",
+     "differences": [
+      {
+       "text_layer": "\"Zinzin.\"",
+       "scan": "“Zinzin.”"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n699/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n699/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "voice1",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 700,
+   "page": "440",
+   "lines": [
+    [
+     700,
+     15
+    ],
+    [
+     700,
+     17
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 700,
+     "page": "440",
+     "text_layer": "In the West and in most parts of the Eastern and Middle States it is called \"the Bald Pate.\"",
+     "text": "In the West and in most parts of the Eastern and Middle States it is called “the Bald Pate.”",
+     "differences": [
+      {
+       "text_layer": "\"the Bald Pate.\"",
+       "scan": "“the Bald Pate.”"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n699/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n699/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "habitat2",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 700,
+   "page": "440",
+   "lines": [
+    [
+     700,
+     17
+    ],
+    [
+     700,
+     19
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 700,
+     "page": "440",
+     "text_layer": "It frequents the rice-fields of the South, wanders to the Bermudas, and is an annual winter-visitor to Mexico, the West India Islands and Central America.",
+     "text": "It frequents the rice-fields of the South, wanders to the Bermudas, and is an annual winter-visitor to Mexico, the West India Islands and Central America.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n699/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n699/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "size1",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 700,
+   "page": "440",
+   "lines": [
+    [
+     700,
+     20
+    ],
+    [
+     700,
+     24
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 700,
+     "page": "440",
+     "text_layer": "The nest of this species is stated by Kennicott to be always on high dry ground, among trees or bushes, at a considerable distance from water; it is a comparatively small depression among the dead leaves, lined with down, and contains from 7-10 ivory-white eggs, measuring 2\"i by i -5 in.",
+     "text": "The nest of this species is stated by Kennicott to be always on high dry ground, among trees or bushes, at a considerable distance from water; it is a comparatively small depression among the dead leaves, lined with down, and contains from 7–10 ivory-white eggs, measuring 2·1 by 1·5 in.",
+     "differences": [
+      {
+       "text_layer": "7-10",
+       "scan": "7–10"
+      },
+      {
+       "text_layer": "2\"i by i -5 in.",
+       "scan": "2·1 by 1·5 in."
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n699/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n699/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 2 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "voice2",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 700,
+   "page": "440",
+   "lines": [
+    [
+     700,
+     24
+    ],
+    [
+     700,
+     24
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 700,
+     "page": "440",
+     "text_layer": "The note is a soft, gentle whistle.",
+     "text": "The note is a soft, gentle whistle.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n699/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n699/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "size3",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 700,
+   "page": "440",
+   "lines": [
+    [
+     700,
+     33
+    ],
+    [
+     700,
+     33
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 700,
+     "page": "440",
+     "text_layer": "Length 19 in.; wing 10 \"5 in.",
+     "text": "Length 19 in.; wing 10·5 in.",
+     "differences": [
+      {
+       "text_layer": "10 \"5",
+       "scan": "10·5"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n699/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n699/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "number1",
+   "kind": "number",
+   "volume": "saunders1899",
+   "leaf": 700,
+   "page": "440",
+   "lines": [
+    [
+     700,
+     33
+    ],
+    [
+     700,
+     33
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 700,
+     "page": "440",
+     "text_layer": "Length 19 in.",
+     "text": "Length 19 in.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n699/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n699/mode/1up"
+   ],
+   "label": "Length",
+   "value": "19",
+   "unit": "inches",
+   "conversion": {
+    "unit": "cm",
+    "factor": 2.54,
+    "decimals": 1,
+    "value": "48.3",
+    "how": "1 inch = 2.54 cm"
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "number2",
+   "kind": "number",
+   "volume": "saunders1899",
+   "leaf": 700,
+   "page": "440",
+   "lines": [
+    [
+     700,
+     33
+    ],
+    [
+     700,
+     33
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 700,
+     "page": "440",
+     "text_layer": "wing 10 \"5 in.",
+     "text": "wing 10·5 in.",
+     "differences": [
+      {
+       "text_layer": "10 \"5",
+       "scan": "10·5"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n699/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n699/mode/1up"
+   ],
+   "label": "Wing",
+   "value": "10·5",
+   "unit": "inches",
+   "conversion": {
+    "unit": "cm",
+    "factor": 2.54,
+    "decimals": 1,
+    "value": "26.7",
+    "how": "1 inch = 2.54 cm"
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  }
+ ],
+ "page": {
+  "new_layout": {
+   "all": {
+    "items": [
+     "food1",
+     "name1",
+     "voice1",
+     "habitat2",
+     "size1",
+     "voice2",
+     "size3",
+     "number1",
+     "number2"
+    ]
+   }
+  }
+ },
+ "left_out": [],
+ "dropped": [
+  {
+   "item": "habitat1",
+   "leaf": 699,
+   "parts": [
+    [
+     "The occurrence of",
+     "Mr. Bartlett."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "range1",
+   "leaf": 700,
+   "parts": [
+    [
+     "Dr. L. Stejneger",
+     "ist 1883."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "size2",
+   "leaf": 700,
+   "parts": [
+    [
+     "The adult male",
+     "feet bluish."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  }
+ ],
+ "uses": [
+  "food1",
+  "name1",
+  "voice1",
+  "habitat2",
+  "size1",
+  "voice2",
+  "size3",
+  "number1",
+  "number2"
+ ]
+}

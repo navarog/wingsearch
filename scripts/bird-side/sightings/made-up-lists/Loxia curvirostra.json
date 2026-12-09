@@ -1,0 +1,23 @@
+{
+ "bird": "Loxia curvirostra",
+ "fills": [
+  {
+   "area": "con-north-america"
+  },
+  {
+   "area": "su-USB"
+  },
+  {
+   "area": "US-ME"
+  },
+  {
+   "area": "MEX"
+  },
+  {
+   "area": "con-europe"
+  },
+  {
+   "area": "con-asia"
+  }
+ ]
+}

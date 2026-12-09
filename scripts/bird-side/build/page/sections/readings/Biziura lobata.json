@@ -1,0 +1,974 @@
+{
+ "about": "A second reader’s verdict on every line, note, title and name of a page in sections. Each reading is held to the very words read: “key_sha256” is the SHA-256 of the line, then “ ⟵ ”, then the words it rests on joined by “ ¦ ” (sections.reading_key); the generator makes those words anew from the pinned sources and looks the hash up. “rests_on” names where those words stand. The grounds themselves are not kept (they may be sentences of Wikipedia’s); a reader’s note is kept with any row of five words or more of such a sentence cut short. Written by tools/sections_readings.py.",
+ "readings": [
+  {
+   "bird": "Biziura lobata",
+   "fact": "lead1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "This duck is named for its smell. In the breeding season it gives off a musky odour.",
+   "key_sha256": "039205f0311dccded3249b6c471a50f667e753837c24e00957d015c4e219e3ea",
+   "note": "Grounds: 'derives its common […]'.",
+   "rests_on": [
+    "wp:lead/p2/s1",
+    "wp:Reproduction/p1/s3"
+   ]
+  },
+  {
+   "bird": "Biziura lobata",
+   "fact": "lead2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1865 book calls the odour strong, and says it can often be noticed long before the bird itself is seen.",
+   "key_sha256": "61d580b6e9eaa374f457bb7190a99cc26e862d75e5a6b30914a6ffd331349500",
+   "note": "Gould's Handbook, 1865, is a book of that year. It says 'a strong musky odour, which is often perceptible long before it can be seen'.",
+   "rests_on": [
+    "nest2"
+   ]
+  },
+  {
+   "bird": "Biziura lobata",
+   "fact": "lead2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Skins of birds killed in that season kept the smell for years afterwards, the same book says.",
+   "key_sha256": "74a51a5e9bf1a446225080432924b05001986205cfe0338f460b1f21bc36f878",
+   "note": "The same book says 'this odour is retained for years afterwards in the skins of specimens killed during that particular season'.",
+   "rests_on": [
+    "nest2"
+   ]
+  },
+  {
+   "bird": "Biziura lobata",
+   "fact": "lobe1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A grown male carries a big, leathery lobe beneath his bill. In the breeding season it swells.",
+   "key_sha256": "750c5661767b2264f47cec35b95dc61844c80cbef4fa8ae2a17971c50b6d1ce5",
+   "note": "Grounds: 'Adult males ... have a distinctive […]'.",
+   "rests_on": [
+    "wp:Description/p1/s1",
+    "wp:Reproduction/p1/s6"
+   ]
+  },
+  {
+   "bird": "Biziura lobata",
+   "fact": "lobe1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It is not joined to his vocal cavities; it appears to be there purely to be looked at.",
+   "key_sha256": "90e778cb750afe8778b9e645acc79a0c3d8540cc92781ac6e1f20c8f23cdc97a",
+   "note": "Grounds: 'it is not […]'.",
+   "rests_on": [
+    "wp:Reproduction/p1/s6"
+   ]
+  },
+  {
+   "bird": "Biziura lobata",
+   "fact": "len-m",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Length of an adult male: 60–70 cm",
+   "key_sha256": "0d5dd3252c4f101d3dda3b205dc0683a9ca19a3b4e27a7a7222443bb2a97c9a8",
+   "note": "Grounds: 'Adult males are […] ... long'.",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Biziura lobata",
+   "fact": "len-f",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Length of a female: 47–55 cm",
+   "key_sha256": "298e601f82b06f1e55c890dfdd2711e9494cd35a531555bbc44a5121bdffd02a",
+   "note": "Grounds: 'females are 47 […] ... long'.",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Biziura lobata",
+   "fact": "w-m",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "A male’s weight, on average: 2,398 g",
+   "key_sha256": "77cb869b0faaae8138856d633595b303cb2ab72a49deb8003c332ea2fdb3f1e5",
+   "note": "Grounds: 'weighs an average […] ... in males'.",
+   "rests_on": [
+    "wp:Description/p1/s3"
+   ]
+  },
+  {
+   "bird": "Biziura lobata",
+   "fact": "w-f",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "A female’s weight, on average: 1,551 g",
+   "key_sha256": "835714012046e84def52e8b1b8109d390282d248ba70f46313b191581d3d144d",
+   "note": "Grounds: '1,551 g ... in females', said as an average.",
+   "rests_on": [
+    "wp:Description/p1/s3"
+   ]
+  },
+  {
+   "bird": "Biziura lobata",
+   "fact": "w-mmax",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "The largest males weigh: up to 3,170 g",
+   "key_sha256": "94a18cdd6fb13d287d744a9f3ec91f64e2385029fe1f57ec7fe355205b1368c5",
+   "note": "Grounds: 'the largest males […]'.",
+   "rests_on": [
+    "wp:Description/p1/s3"
+   ]
+  },
+  {
+   "bird": "Biziura lobata",
+   "fact": "w-fmin",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "The smallest females weigh: 993 g",
+   "key_sha256": "f8b6accc2cf69df6796f8e35b223a951a797810a5a0ec712b4f318dbaa2287e1",
+   "note": "The ground says \"the smallest females […]\". The number, the unit and the name of the figure all match.",
+   "rests_on": [
+    "wp:Description/p1/s3"
+   ]
+  },
+  {
+   "bird": "Biziura lobata",
+   "fact": "heavy1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "By average weight it is the world’s second-heaviest diving duck: only the common eider comes before it. Male musk ducks are even slightly heavier than male eiders; among the females, the eiders are rather the larger.",
+   "key_sha256": "2fe8d3bd3c19d3ece1034ca9316cd5b6225f2e6aa7048282c8849a34cf4d1bb2",
+   "note": "The ground says \"On average… second-heaviest diving […]\", that males are \"slightly heavier than […]\" and that \"female eiders being […]\". The line leaves out the reason, which is allowed.",
+   "rests_on": [
+    "wp:Description/p1/s4"
+   ]
+  },
+  {
+   "bird": "Biziura lobata",
+   "fact": "heavy1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1865 book found the female’s bulk and measurements not more than half the male’s. Only he has the wattle under the throat; the writer could not find out its use.",
+   "key_sha256": "038b6e137059b2cd90ddd0374af7653d390f12e85b21c3bd4c76ca887b42343f",
+   "note": "Gould's Handbook, 1865, says \"the bulk and admeasurements of the female being not more than half of those of the male, who alone possesses the wattle… the use of which I could not detect.\" The kind of source and the year are right.",
+   "rests_on": [
+    "size3"
+   ]
+  },
+  {
+   "bird": "Biziura lobata",
+   "fact": "look1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Male and female wear the same plumage: drab, dark grey-brown and slightly pin-striped, so that it draws little notice.",
+   "key_sha256": "6ee6692aa6f68d8c5fc65dbadeaf6ecd87441d4d50c22937d663151584d62946",
+   "note": "The ground says \"drab dark grey […]\". \"Draws little notice\" is a plain rendering of \"inconspicuous\".",
+   "rests_on": [
+    "wp:Description/p1/s2"
+   ]
+  },
+  {
+   "bird": "Biziura lobata",
+   "fact": "look1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the water it floats very low, almost as a cormorant does. Its large webbed feet sit far back on its body.",
+   "key_sha256": "63080f77af1815ab4e1d0cf5e2f679075ce59da0c35dcd5f0b8c48990d433cfe",
+   "note": "The ground says \"float very low […].\"",
+   "rests_on": [
+    "wp:Description/p1/s5"
+   ]
+  },
+  {
+   "bird": "Biziura lobata",
+   "fact": "hab1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The waters it likes best are lakes and wetlands that are deep and still, with open water as well as reed beds. An 1865 book also has it on deep bays and inlets of the sea, the upper part of rivers, and secluded pools.",
+   "key_sha256": "5627d5eb01d36560b983fe2ca652ba25b0307667b80d9801903f9698ca16e2ed",
+   "note": "Wikipedia says \"prefers deep, still […]\". Gould 1865 says \"deep bays and inlets of the sea, the upper part of rivers, lakes, and secluded pools\". The line leaves out \"lakes\" from Gould's list, which is allowed.",
+   "rests_on": [
+    "wp:Ecology_and_status/p1/s1",
+    "habitat1"
+   ]
+  },
+  {
+   "bird": "Biziura lobata",
+   "fact": "hab2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It seldom leaves the water, and on dry land it is awkward. At night, too, it stays afloat: it sleeps far out from the shore, with its head tucked under a wing or into its body.",
+   "key_sha256": "214e0143583ed1adcf6ab539a0d21bfa49fcb9f763b95ed7487767d7e7db4756",
+   "note": "The grounds say \"seldom emerge from […]\" and \"stay on the […].\"",
+   "rests_on": [
+    "wp:Ecology_and_status/p1/s2",
+    "wp:Ecology_and_status/p2/s3"
+   ]
+  },
+  {
+   "bird": "Biziura lobata",
+   "fact": "hab3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "When they are not breeding, adults generally live alone. An 1865 book often found a single bird settled on some favourite pool, living there in complete seclusion.",
+   "key_sha256": "cc849b09b41bb2467b48ef6859d7b8af65bd59f44c0c07df2c9da60769655ef6",
+   "note": "Wikipedia says \"When not breeding […]\". Gould 1865 says \"often a solitary individual takes up its abode in some favourite pool, where it lives a life of complete seclusion\". The hedge \"often\" is kept.",
+   "rests_on": [
+    "wp:Ecology_and_status/p4/s1",
+    "food1"
+   ]
+  },
+  {
+   "bird": "Biziura lobata",
+   "fact": "hab3b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Adult males hold territories and defend them: they keep other males out and, quite often, the females too. Younger birds, juveniles and adults with no mate, gather in flocks on larger waters at some times of the year.",
+   "key_sha256": "ee1815b42f4683e8e83434a853fe9675867bbd3b024177e24dea7b77a175c18c",
+   "note": "The grounds say \"excluding other males […]\" and \"juveniles and unmated […]\". Both hedges are kept.",
+   "rests_on": [
+    "wp:Ecology_and_status/p4/s2",
+    "wp:Ecology_and_status/p4/s3"
+   ]
+  },
+  {
+   "bird": "Biziura lobata",
+   "fact": "food1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its main foods are yabbies, freshwater snails, shellfish, water beetles and the like. To these it adds a few fish and a variety of plants that grow in water.",
+   "key_sha256": "d1589887cd956fb1c57cc4be65824e35acff4df4acfc6acf6acfa8d744c03f91",
+   "note": "The ground says \"primary diet items […].\"",
+   "rests_on": [
+    "wp:Ecology_and_status/p3/s4"
+   ]
+  },
+  {
+   "bird": "Biziura lobata",
+   "fact": "depth",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "How deep it can dive, at least: 6 m",
+   "key_sha256": "89c8a5b5fa2163286a1ccb1d399dc7faea514d89774c354238d2edc01aadbe55",
+   "note": "The grounds say \"can descend to […]\". The figure, the unit and the hedge \"at least\" all match.",
+   "rests_on": [
+    "wp:Ecology_and_status/p3/s3"
+   ]
+  },
+  {
+   "bird": "Biziura lobata",
+   "fact": "dive1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Under water it is very much at home. It slips under head first with hardly a ripple and stays down for up to a minute. Often it is back up for just a few moments before the next dive.",
+   "key_sha256": "c24f427a9249a4e5ce3ce4f47c9c2d91ab0dd6557171f4812d6f4bfbfff1a265",
+   "note": "The grounds say \"very much at […]\" and \"often resurfacing only […]\". The line keeps the hedge \"often\", and \"up to a minute\" fairly renders \"as long as […]\".",
+   "rests_on": [
+    "wp:Ecology_and_status/p3/s1"
+   ]
+  },
+  {
+   "bird": "Biziura lobata",
+   "fact": "dive1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "It dives to look for food, typically where the water is fairly deep, and to escape from predators or from company it does not want. An 1865 book says it depends on its diving, rather than its flying, both for food and for safety from danger.",
+   "key_sha256": "d88398b41459884c4cd6b922e334686d94203cb03d7f26ddf0e959524b1dc666",
+   "note": "The Wikipedia part matches \"to escape predators […]\". The 1865 book, however, says the dependence on diving of \"often a solitary individual\" living in seclusion in a pool. The line states it of the bird in general and loses that framing.",
+   "rests_on": [
+    "wp:Ecology_and_status/p3/s2",
+    "food1"
+   ]
+  },
+  {
+   "bird": "Biziura lobata",
+   "fact": "clutch",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Eggs in a clutch, considered more likely: 3–4 eggs",
+   "key_sha256": "00515dc6dcccbb33806ffca9a3bf0d819aef42cc4939f1b50a764e8c46020083",
+   "note": "The grounds say \"three or four […]\". The figure and its hedge match.",
+   "rests_on": [
+    "wp:Reproduction/p4/s1"
+   ]
+  },
+  {
+   "bird": "Biziura lobata",
+   "fact": "max10",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Eggs counted in one nest: up to 10 eggs",
+   "key_sha256": "1163a1e3ab0ce878f180505e1f2f59b95b49d6321d072e10717a34fedc73fe2b",
+   "note": "The grounds say \"as many as […]\". \"Up to 10 eggs\" counted in one nest matches.",
+   "rests_on": [
+    "wp:Reproduction/p4/s1"
+   ]
+  },
+  {
+   "bird": "Biziura lobata",
+   "fact": "eggs1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "How many eggs make a clutch is not known. Where a nest holds up to 10 eggs, dump nesting seems likely to be the cause.",
+   "key_sha256": "202d669470dc979a766a5bef6919e5abd4e6760662834131fd4e8860f881a809",
+   "note": "The grounds say \"as many as […]\" and that this is likely \"the result of […]\". The line's \"where a nest holds up to 10 eggs\" can be read to put dump nesting behind any nest with up to 10 eggs, smaller counts included, which the grounds do not say.",
+   "rests_on": [
+    "wp:Reproduction/p4/s1"
+   ]
+  },
+  {
+   "bird": "Biziura lobata",
+   "fact": "eggs1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "When it breeds changes with the rain and the level of the water. Typically it is between July and January, and September or October, the southern spring, sees the most clutches laid. An 1865 book gives September and October as the pairing and breeding season.",
+   "key_sha256": "8eebad136715b37a314a020da01f27c496af3c87984aa078b7d246f4a3afb7dd",
+   "note": "Wikipedia gives \"varies with rainfall […]\" and \"greatest number of […]\". Gould's 1865 Handbook says \"pairing- and breeding-season, which is in the months of September and October\".",
+   "rests_on": [
+    "wp:Reproduction/p1/s1",
+    "nest2"
+   ]
+  },
+  {
+   "bird": "Biziura lobata",
+   "fact": "nest1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The nest is a plain platform of plants trampled down, slightly cupped. Its lining is fine plant matter, and plenty of down is added once the eggs are laid.",
+   "key_sha256": "b55ba15ac06d21391a092f91856fcd5b45303d2fe968d6e262888159eb292c69",
+   "note": "The grounds say \"simple platform of […]\". The line matches.",
+   "rests_on": [
+    "wp:Reproduction/p3/s2"
+   ]
+  },
+  {
+   "bird": "Biziura lobata",
+   "fact": "nest1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The female seems not to be able to carry material for the nest, so she must make do with what is within reach. When the nest is finished she draws the reeds overhead down to form a canopy that hides it.",
+   "key_sha256": "7e12f73b787c60079b660dbc26be19b3a0090bea5647e8c74fe0b139c83b6a88",
+   "note": "The grounds say \"seems to be […]\" and \"pulls reeds down […]\". The line keeps the hedge \"seems\".",
+   "rests_on": [
+    "wp:Reproduction/p3/s3",
+    "wp:Reproduction/p3/s4"
+   ]
+  },
+  {
+   "bird": "Biziura lobata",
+   "fact": "site1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The male takes no part in making the nest or in raising the young. The female picks a secluded place, usually in tall reeds a good way from land, where deep water protects it, or under overhanging shrubbery.",
+   "key_sha256": "3c4512cc9b9f5ca885385676a498c50c524175f3f3417955e3d9b28161d51f88",
+   "note": "The grounds say \"male plays no […]\" and \"usually in tall […]\". The line keeps \"usually\"; leaving out the \"sometimes\" places is allowed.",
+   "rests_on": [
+    "wp:Reproduction/p2/s2",
+    "wp:Reproduction/p3/s1"
+   ]
+  },
+  {
+   "bird": "Biziura lobata",
+   "fact": "young1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In most cases a single duckling survives; sometimes two do. The young keep close to their mother for at least several months, and until they are nearly full-grown she goes on providing most of what they eat.",
+   "key_sha256": "62076f5bf976e6c206f356e02074503e9c71e961d8ec90edec3693d131af435a",
+   "note": "Matches \"In most cases […]\", \"several months at least\" and \"the bulk of […]\".",
+   "rests_on": [
+    "wp:Reproduction/p4/s2",
+    "wp:Reproduction/p4/s4",
+    "wp:Reproduction/p4/s5"
+   ]
+  },
+  {
+   "bird": "Biziura lobata",
+   "fact": "voice1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In the breeding season the male advertises himself loudly, with the same sequence of sounds over and over.",
+   "key_sha256": "009cc241b847bcb7b8ddbb8906d842456d6375358bc86c97305256dd23c5ec67",
+   "note": "Matches \"in the season […]\". The line's singular male is a generic use and adds nothing.",
+   "rests_on": [
+    "wp:Reproduction/p1/s3",
+    "wp:Reproduction/p1/s4"
+   ]
+  },
+  {
+   "bird": "Biziura lobata",
+   "fact": "voice1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "He may start at any hour of the day or night, with a visual display or without one, and repeat the sequence once in 4 or 5 seconds. He may keep on for up to half an hour.",
+   "key_sha256": "76abd577d1ae4df763111e2c23cc44c7c3eed027fbd5d5f4dc30dda9de64247d",
+   "note": "Matches \"can be started […]\". The line keeps the \"may\" and \"up to\" hedges.",
+   "rests_on": [
+    "wp:Reproduction/p1/s5"
+   ]
+  },
+  {
+   "bird": "Biziura lobata",
+   "fact": "note1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1865 book calls its note extremely singular: like the sound of a large drop of water falling into a deep well. The book adds that suddenly opening the lips imitates it.",
+   "key_sha256": "0b718fc6eb2a06588ac3b5eff0d3cf1eeb4f27198e259651e1173d6f6a1e8b01",
+   "note": "Matches \"extremely singular, resembling the sound caused by a large drop of water falling into a deep well; or it may be imitated by the sudden opening of the lips\". The source is Gould's Handbook, 1865, which is a book of that year.",
+   "rests_on": [
+    "voice2"
+   ]
+  },
+  {
+   "bird": "Biziura lobata",
+   "fact": "fly1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It rarely flies. Taking off is difficult for it, and it lands clumsily at a low angle, making no attempt to put its feet down. Yet at need it flies fast and far, with shallow, rapid beats of its wings.",
+   "key_sha256": "af92261ea672b89021192fd4ca91a33bb8b75764be035c6436657f8260da4139",
+   "note": "Matches \"rarely fly: take […]\" and \"at need ... fly swiftly and […]\".",
+   "rests_on": [
+    "wp:Ecology_and_status/p1/s3",
+    "wp:Ecology_and_status/p1/s4"
+   ]
+  },
+  {
+   "bird": "Biziura lobata",
+   "fact": "fly1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1865 book’s writer came upon the bird suddenly many times, yet could never force it to take wing: it dived at once and stayed under for a great length of time, rising only at long intervals to breathe.",
+   "key_sha256": "1982b9509f4160ea44f65d562dcb5015e93b421b5536aa1133857afca8ce6bd4",
+   "note": "Matches \"many times come suddenly upon this bird I could never force it to take wing ... immediately dive and remain submerged for a great length of time, merely rising to the surface at long intervals for the purpose of breathing\". The source is Gould, 1865.",
+   "rests_on": [
+    "nest1"
+   ]
+  },
+  {
+   "bird": "Biziura lobata",
+   "fact": "which",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The mainland of Australia is filled whole, though the book speaks of its southern countries. Tasmania is filled for the book’s own word. The smaller islands in Bass’s Straits, which the book also names, are not drawn.",
+   "key_sha256": "211c68a8c348fe0b8a72cc189a4887293244f589343f62b5d1c9ba496e7c7856",
+   "note": "The line describes the map as the grounds give it. The legend fills Australia (main part) for \"the whole of the southern countries of Australia\" and Tasmania for \"including Tasmania\", and it lists \"the smaller islands in Bass's Straits\" as named in the book but not drawn.",
+   "rests_on": [
+    "voice1"
+   ]
+  },
+  {
+   "bird": "Biziura lobata",
+   "fact": "rng1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its home is southern Australia. It is moderately common across the basins of the Murray-Darling and of Cooper Creek, and in fertile, wetter country in the continent’s south: Victoria, Tasmania and the south-west corner of Western Australia.",
+   "key_sha256": "93ecdd56c80c3393bb1bdea60a4bf813a8b8dcf59173654372bfdccac0648c66",
+   "note": "Matches \"native to southern Australia\" and \"moderately common through […]\".",
+   "rests_on": [
+    "wp:lead/p1/s1",
+    "wp:lead/p2/s2"
+   ]
+  },
+  {
+   "bird": "Biziura lobata",
+   "fact": "rng2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Two subspecies are recognised. The eastern musk duck is found from South Australia, across most of Victoria and New South Wales, up into Queensland’s southern reaches and down to Tasmania. The western musk duck lives in Western Australia, in its south-west.",
+   "key_sha256": "7b77368856fe0447cfe9d82b45fcc36166c3a79dac51360a07dde98620afc19f",
+   "note": "Matches \"two recognized subspecies\" and the eastern range \"from South […]\". The western range matches \"the south-west […]\".",
+   "rests_on": [
+    "wp:Subspecies/p1/s1",
+    "wp:Subspecies/p1/s2",
+    "wp:Subspecies/p1/s3",
+    "wp:Subspecies/p1/s4"
+   ]
+  },
+  {
+   "bird": "Biziura lobata",
+   "fact": "rng2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The writer of an 1865 book had specimens from the far west, south and east of the continent. He found no differences marked enough to make a second species of them.",
+   "key_sha256": "5c144d9eafbfd9ac45f216075e0665f0b05d600b6a1446b3fdd3a572f4afec55",
+   "note": "Matches \"specimens in my collection from the extreme western, southern and eastern portions of the continent, which present no differences sufficiently marked to establish a second species\". The source is Gould, 1865.",
+   "rests_on": [
+    "range2"
+   ]
+  },
+  {
+   "bird": "Biziura lobata",
+   "fact": "con1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wetlands have been cleared and drained wholesale, and the salt in Australia’s waters has risen widely; both have affected its numbers. Even so, the species is not at present thought to be in danger.",
+   "key_sha256": "5002d81cff5776b224a687d8dc6531a13ef6162f19ef174931a3eca64d3f2664",
+   "note": "The line matches 'Wholesale clearing and […].'",
+   "rests_on": [
+    "wp:Conservation_status/p1/s2"
+   ]
+  },
+  {
+   "bird": "Biziura lobata",
+   "fact": "con2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Hunters sometimes shoot it, but they prize it little: it is not thought to be good eating.",
+   "key_sha256": "4c4843ec7caad58a15bf4c9a8de8a9d63984d66b6ca6cc43976dad76cc267563",
+   "note": "The line matches 'sometimes shot by […]', and keeps 'sometimes'.",
+   "rests_on": [
+    "wp:Conservation_status/p1/s1"
+   ]
+  },
+  {
+   "bird": "Biziura lobata",
+   "fact": "con3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It is a long-lived bird: at the age of 20 years, or more, it can still breed.",
+   "key_sha256": "690c60b0af8f792308440953016a643337cd1b5f697c9740b991637000131003",
+   "note": "The line matches 'a long-lived […].'",
+   "rests_on": [
+    "wp:Ecology_and_status/p4/s5"
+   ]
+  },
+  {
+   "bird": "Biziura lobata",
+   "fact": "ff1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In 1987 a musk duck called Ripper was taped at Tidbinbilla Nature Reserve (Australian Capital Territory). No duck before him, it seems, had been recorded copying human speech.",
+   "key_sha256": "b88f6eaab84743aa8cf8aa0b65b0001347c8ef4e0ba5e3918583779a0c3c78b6",
+   "note": "The grounds give 'recorded in 1987 […]'. The line's 'it seems' keeps the hedge of 'appeared'.",
+   "rests_on": [
+    "wp:1987_speech_mimicry_tape_rediscovered/p1/s1"
+   ]
+  },
+  {
+   "bird": "Biziura lobata",
+   "fact": "ff1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The tape was rediscovered, and reports about it went round in September 2021. By those reports, it has him say “you bloody fool”, which is possibly a catchphrase taken from one of the reserve’s caretakers. No other species of duck is reported to be able to do this.",
+   "key_sha256": "508915069548c574c55051c9e78dc7d8b34056355127d3ceeec75e84c7386182",
+   "note": "The grounds give 'In September 2021 […]', 'Reportedly ... \"you bloody fool […]' and 'no other duck […]'. The line keeps the hedges 'reportedly' and 'possibly'.",
+   "rests_on": [
+    "wp:1987_speech_mimicry_tape_rediscovered/p1/s1",
+    "wp:1987_speech_mimicry_tape_rediscovered/p1/s2",
+    "wp:1987_speech_mimicry_tape_rediscovered/p1/s3"
+   ]
+  },
+  {
+   "bird": "Biziura lobata",
+   "fact": "ff2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "When young birds are chased on the water, an 1865 book says, they climb onto their parent’s back, and the parent dives with them at once to a place of safety, just as grebes do. Wikipedia’s article, too, has the young sometimes riding on their mother’s back at first.",
+   "key_sha256": "7a007a9a2df3848d69fd57817eec6ff22ee840cef28fcaf0b7996ad7ee33efb1",
+   "note": "Gould 1865 says 'if pursued while on the water mount on the back of their parent, who immediately dives with them to a place of safety; just as Grebes do'. Wikipedia says 'sometimes riding on […]'. The book's year and kind are right.",
+   "rests_on": [
+    "habits1",
+    "wp:Reproduction/p4/s4"
+   ]
+  },
+  {
+   "bird": "Biziura lobata",
+   "fact": "ff3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Sometimes the nest is somewhere inventive: in a hollow log, for example, on a stump, or even under a boat turned upside down.",
+   "key_sha256": "37042dbf5ab7b2bba07ad9fbf06766b0ec6c1f30a920fa5707f349e6b9dbfa33",
+   "note": "The grounds say 'but sometimes in […].' The line keeps 'sometimes'.",
+   "rests_on": [
+    "wp:Reproduction/p3/s1"
+   ]
+  },
+  {
+   "bird": "Biziura lobata",
+   "fact": "nam1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1865 book already heads its account Biziura lobata, the scientific name still in use, and calls the bird the Musk-Duck.",
+   "key_sha256": "6a8912760a37f1fa2f0e2412ce12e14f5b0517d04dff642b29ad41aa88031010",
+   "note": "Gould 1865 heads the account 'Sp. 595. BIZIURA LOBATA. Musk-Duck.', and Wikipedia uses the same name: 'The musk duck […])'.",
+   "rests_on": [
+    "H:s",
+    "wp:lead/p1/s1"
+   ]
+  },
+  {
+   "bird": "Biziura lobata",
+   "fact": "nam2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1865 book gives Go-da-ra as its name among the Aborigines of Western Australia.",
+   "key_sha256": "dbc7c719c8f37c8071a72e7e6f5cb814c02fc3c2d9b346a9f5e6dd4b9d5dac8b",
+   "note": "Gould 1865 gives 'Go-da-ra, Aborigines of Western Australia.'",
+   "rests_on": [
+    "range1"
+   ]
+  },
+  {
+   "bird": "Biziura lobata",
+   "fact": "nam3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its genus, Biziura, has no other living member.",
+   "key_sha256": "e3264d14857eadc944ad5fa75673372fa69a10e53191791ee8f6e72afffef034",
+   "note": "The grounds say 'It is the […].'",
+   "rests_on": [
+    "wp:lead/p1/s2"
+   ]
+  },
+  {
+   "bird": "Biziura lobata",
+   "fact": "nam3b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It had a relative in New Zealand, now extinct: de Lautour’s duck, or New Zealand musk duck. That bird is known only from prehistoric subfossil bones. In length it beat the living species by about 8%, and its head was particularly large.",
+   "key_sha256": "a7262529e63e1a6706a1b835569c75b4b27d6a25740435d728c7bb2a1da98e2b",
+   "note": "The grounds say \"An extinct relative ... once occurred on […]\" and \"about 8% longer […]\". The line keeps the hedge \"about\" and adds nothing.",
+   "rests_on": [
+    "wp:lead/p1/s3",
+    "wp:lead/p1/s4"
+   ]
+  },
+  {
+   "bird": "Biziura lobata",
+   "fact": "nf-span",
+   "kind": "none",
+   "round": "601",
+   "verdict": "true",
+   "line": "Looked for, and not found: a wingspan in the article or in the 1865 book. Read for it: Wikipedia, “Musk duck”, the revision of 25 October 2026: no sentence, list, table or caption gives one. Gould, 1865, vol. 2, pp. 381–383: none. Wikidata, item Q917356, as it stood on 14 November 2026: none.",
+   "key_sha256": "8f5ef0514e5ac26e0d9f7b16f7ea166b1a1a8f81efa44e964686967aa3cc3db2",
+   "note": "No sentence, box row or caption of the article gives a wingspan, and Wikidata has no P2050 statement. None of the Gould passages read gives one either, though these are only the passages taken in, not the whole pages."
+  },
+  {
+   "bird": "Biziura lobata",
+   "fact": "note-1",
+   "kind": "note",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "A beetle stands for “water beetles”, which are Wikipedia’s words.",
+   "key_sha256": "d89d52625fdb1969bd97ff58814c88c9fe81a02d1679845fa29fe80ccf5f0c95",
+   "note": "\"water beetles\" are Wikipedia's words (\"The primary diet […]...\"). But the reader who saw the picture first wrote nothing (\"\"), so it is not shown that the picture reads as a beetle.",
+   "rests_on": [
+    "wp:Ecology_and_status/p3/s4"
+   ]
+  },
+  {
+   "bird": "Biziura lobata",
+   "fact": "note-2",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “the smaller islands in Bass’s Straits”, and the map does not draw it: islands named only by the strait they lie in; no area of the map’s set has that name.",
+   "key_sha256": "e035a827dc18ef5d37571586cd9f98ed8ec86b85a4af7b3a10ba8326a3bd8832",
+   "note": "Gould names \"the smaller islands in Bass's Straits\" only by the strait they lie in, and no area of the map's set bears that name, so leaving them undrawn is right.",
+   "rests_on": [
+    "voice1"
+   ]
+  },
+  {
+   "bird": "Biziura lobata",
+   "fact": "note-3",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “the extreme western, southern and eastern portions of the continent”, and the map does not draw it: portions of the continent told only by a direction; no area of the map’s set has such a name.",
+   "key_sha256": "320dbe43685c7f08b7766af056cc542e110d4f70befa68ac089707a66f422609",
+   "note": "\"the extreme western, southern and eastern portions of the continent\" is given only by direction, which the rule does not fill.",
+   "rests_on": [
+    "range2"
+   ]
+  },
+  {
+   "bird": "Biziura lobata",
+   "fact": "note-4",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The mainland of Australia and Tasmania are filled from a book of 1865. The mainland is filled whole, its north too, though the book speaks of the southern countries and the first line below places the bird in the south.",
+   "key_sha256": "1e0a635ababc572d44f5f95257a84a4cba91de1d0cbbba8ece7d240beed59778",
+   "note": "The map fills \"Australia (main part)\" and \"Tasmania\" from the 1865 book. The note says plainly that the mainland is filled whole, north too, although the book says \"southern countries of Australia\" and the page's line says \"Its home is southern Australia\".",
+   "rests_on": [
+    "voice1",
+    "voice1",
+    "wp:lead/p1/s1",
+    "wp:lead/p2/s2"
+   ]
+  },
+  {
+   "bird": "Biziura lobata",
+   "fact": "map-1",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Australia (main part)” (a subunit of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “widely and very generally distributed over the whole of the southern countries of Australia”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "529da96941c932b23135592757116964cf98bddbd26d9dff84d6950d94b35ac5",
+   "note": "The book says the bird is \"widely and very generally distributed over the whole of the southern countries of Australia\": it names Australia and says the bird is found there. The book means only the southern part of the mainland, which the rule allows.",
+   "rests_on": [
+    "voice1"
+   ]
+  },
+  {
+   "bird": "Biziura lobata",
+   "fact": "map-2",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Tasmania” (a state of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “including Tasmania”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "1ed19fa873938ce9d61e80215b3e1a4ac86ccaac4543afbaea6493292f1277ef",
+   "note": "\"distributed ... including Tasmania\" names Tasmania as a place where the bird is found, which carries \"Lives\".",
+   "rests_on": [
+    "voice1"
+   ]
+  },
+  {
+   "bird": "Biziura lobata",
+   "fact": "label-1",
+   "kind": "label",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "The smell of musk",
+   "key_sha256": "ffe94377f9ddce6426cf7953782301d843a3e98791b3dfbf35a1a1575f8228b9",
+   "note": "The title fits the lines on the name and the odour (\"derives its common […]\"). But the part also holds the lines on the male's bill lobe, which has nothing to do with smell, so the title is not true of all that stands under it.",
+   "rests_on": [
+    "wp:lead/p2/s1",
+    "wp:Reproduction/p1/s3",
+    "nest2",
+    "nest2",
+    "wp:Description/p1/s1",
+    "wp:Reproduction/p1/s6",
+    "wp:Reproduction/p1/s6"
+   ]
+  },
+  {
+   "bird": "Biziura lobata",
+   "fact": "label-2",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Size and look",
+   "key_sha256": "cb30a9858b2de5bfd3dc4d45e9016314338574e750166d54805444f89d6ba3f7",
+   "note": "The lines under it are about size and appearance: lengths (60–70 cm, 47–55 cm), weights, Gould's comparison of the sexes, the plumage, and how low the bird floats with its feet set back. The title claims nothing beyond them.",
+   "rests_on": [
+    "wp:Description/p1/s1",
+    "wp:Description/p1/s1",
+    "wp:Description/p1/s3",
+    "wp:Description/p1/s3",
+    "wp:Description/p1/s3",
+    "wp:Description/p1/s3",
+    "wp:Description/p1/s4",
+    "size3",
+    "wp:Description/p1/s2",
+    "wp:Description/p1/s5"
+   ]
+  },
+  {
+   "bird": "Biziura lobata",
+   "fact": "label-3",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the game card, the nest is:",
+   "key_sha256": "19f3a8ba3a7a2b020a456259400214430df6aa798abd50db80fc9d96e3c66471",
+   "note": "The title only introduces what the card prints, \"nest: ground\", and claims nothing beyond it.",
+   "rests_on": [
+    "card:nest"
+   ]
+  },
+  {
+   "bird": "Biziura lobata",
+   "fact": "label-4",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Behaviour and voice",
+   "key_sha256": "fca5e0449e88abca4006a89c33c5d865da7e645af5065bc66f2a9ffa6b89cbe1",
+   "note": "The part holds the male's call sequence, the 1865 book's account of the note, and how it flies and dives (\"They rarely fly\", \"would immediately dive\"). These are voice and behaviour, so the title claims nothing more.",
+   "rests_on": [
+    "wp:Reproduction/p1/s3",
+    "wp:Reproduction/p1/s4",
+    "wp:Reproduction/p1/s5",
+    "wp:Reproduction/p1/s4",
+    "voice2",
+    "wp:Ecology_and_status/p1/s3",
+    "wp:Ecology_and_status/p1/s4",
+    "nest1"
+   ]
+  },
+  {
+   "bird": "Biziura lobata",
+   "fact": "label-5",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Conservation and long life",
+   "key_sha256": "335164022b74b7af07bea847d0855babf99a28e86b36774571b767946c689c4a",
+   "note": "The part holds the Red List status \"least concern\", the threats and hunting, which are conservation, and \"a long-lived species… still capable of […]\", which is long life. The title fits what stands under it.",
+   "rests_on": [
+    "wd:P141",
+    "wp:Conservation_status/p1/s2",
+    "wp:Conservation_status/p1/s1",
+    "wp:Ecology_and_status/p4/s5"
+   ]
+  },
+  {
+   "bird": "Biziura lobata",
+   "fact": "dive1b",
+   "kind": "say",
+   "round": "602",
+   "verdict": "true",
+   "line": "It dives to look for food, typically where the water is fairly deep, and to escape from predators or from company it does not want. An 1865 book says of a solitary bird on its favourite pool that it depends on its diving, rather than its flying, both for food and for safety from danger.",
+   "key_sha256": "fa98bc0a90423bc3f93e29852a8a85c1e1737cb74aa5aebf30caaa923029798c",
+   "note": "Wikipedia gives 'dive to escape […]'. Gould 1865 says a solitary bird in 'some favourite pool' depends 'for its food and for its preservation from danger upon its powers of diving rather than upon those of flying'. Calling it 'a solitary bird' does not lose Gould's 'often', since the line does not say all birds do this.",
+   "rests_on": [
+    "wp:Ecology_and_status/p3/s2",
+    "food1"
+   ]
+  },
+  {
+   "bird": "Biziura lobata",
+   "fact": "eggs1",
+   "kind": "say",
+   "round": "602",
+   "verdict": "true",
+   "line": "How many eggs make a clutch is not known. As many as 10 have been counted in one nest, but so high a count seems likely to come from dump nesting.",
+   "key_sha256": "05f81490721243a8591803cf6d8ddba08275122bfa9bfc70992a60298d8f9dc2",
+   "note": "The source says 'Clutch size is […]'. The hedge 'seems likely' is kept, and leaving out 'three or four' is no fault.",
+   "rests_on": [
+    "wp:Reproduction/p4/s1"
+   ]
+  },
+  {
+   "bird": "Biziura lobata",
+   "fact": "note-1",
+   "kind": "note",
+   "round": "602",
+   "verdict": "true",
+   "line": "A scarab beetle stands for “beetles”, a word of Wikipedia’s sentence, which names water beetles.",
+   "key_sha256": "97724363eaaf9a462219ed46e9f218e3624c2805aa00976e344f9f3433945927",
+   "note": "The sentence names 'water beetles', and the note itself says the scarab picture is a stand-in for the word 'beetles', not a water beetle.",
+   "rests_on": [
+    "wp:Ecology_and_status/p3/s4"
+   ]
+  },
+  {
+   "bird": "Biziura lobata",
+   "fact": "label-1",
+   "kind": "label",
+   "round": "602",
+   "verdict": "true",
+   "line": "A musky smell and a leathery lobe",
+   "key_sha256": "455e4becede26809692d797505099f139f075feb560d655092e22bb9d10d91f1",
+   "note": "The grounds give 'peculiar musky odour', 'strong musky odour' and 'a distinctive large […]', which carry both parts of the title.",
+   "rests_on": [
+    "wp:lead/p2/s1",
+    "wp:Reproduction/p1/s3",
+    "nest2",
+    "nest2",
+    "wp:Description/p1/s1",
+    "wp:Reproduction/p1/s6",
+    "wp:Reproduction/p1/s6"
+   ]
+  },
+  {
+   "bird": "Biziura lobata",
+   "fact": "ff1b",
+   "kind": "say",
+   "round": "603",
+   "verdict": "doubt",
+   "line": "The tape was rediscovered, and reports about it went round in September 2021. By those reports, it has him saying a short phrase, possibly a catchphrase repeated from one of the reserve’s caretakers. No other species of duck is reported to be able to do this.",
+   "key_sha256": "4823d5f72645935fd2909ea3c25aad934416e1f63787047961573622900b7f1d",
+   "note": "The grounds carry the September 2021 reports of a rediscovered tape, the hedges 'Reportedly' and 'possibly repeating a […]', and 'no other duck […]'. But 'him' makes the duck male, and the grounds give only the name 'Ripper' and 'who', not its sex.",
+   "rests_on": [
+    "wp:1987_speech_mimicry_tape_rediscovered/p1/s1",
+    "wp:1987_speech_mimicry_tape_rediscovered/p1/s2",
+    "wp:1987_speech_mimicry_tape_rediscovered/p1/s3"
+   ]
+  },
+  {
+   "bird": "Biziura lobata",
+   "fact": "ff1",
+   "kind": "say",
+   "round": "604",
+   "verdict": "true",
+   "line": "In 1987 a musk duck called Ripper was taped at Tidbinbilla Nature Reserve (Australian Capital Territory). No duck before Ripper, it seems, had been recorded copying human speech.",
+   "key_sha256": "d11677f11bbd1e75555ff85c2da3537cdf30a294d8ae22d4230b59233b6a90f5",
+   "note": "The grounds say a tape 'recorded in 1987 […]'. The line's 'it seems' keeps the hedge of 'appeared to be'.",
+   "rests_on": [
+    "wp:1987_speech_mimicry_tape_rediscovered/p1/s1"
+   ]
+  },
+  {
+   "bird": "Biziura lobata",
+   "fact": "ff1b",
+   "kind": "say",
+   "round": "604",
+   "verdict": "true",
+   "line": "The tape was rediscovered, and reports about it went round in September 2021. By those reports, it has the duck saying a short phrase, possibly a catchphrase repeated from one of the reserve’s caretakers. No other species of duck is reported to be able to do this.",
+   "key_sha256": "cd64f72bbca8e582d6d7ad0c0da264f94c465fa34336360b2da973eae5356428",
+   "note": "The grounds say 'In September 2021 […]' and 'Reportedly, the recording […]'. They also say 'no other duck […]'. The line keeps both hedges ('reportedly' and 'possibly') and the 'reported' of the last claim.",
+   "rests_on": [
+    "wp:1987_speech_mimicry_tape_rediscovered/p1/s1",
+    "wp:1987_speech_mimicry_tape_rediscovered/p1/s2",
+    "wp:1987_speech_mimicry_tape_rediscovered/p1/s3"
+   ]
+  }
+ ]
+}

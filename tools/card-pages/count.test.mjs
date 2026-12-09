@@ -7,8 +7,8 @@
 // The site counts visits with one request the app makes itself (src/app/count.service.ts), to an
 // address it reads from two lines of the page it was loaded with:
 //
-//   <meta name="count-visits" content="…">   empty switches the whole count off
-//   <meta name="count-views" content="…">    empty: no page views and no games of Birdle are counted
+//   <meta name="count-visits" content="…">   empty switches the whole count off, Birdle's with it
+//   <meta name="count-views" content="…">    empty: no page views by kind are counted
 //
 // The build serves many pages: index.html, 404.html, a page for every card, the rules question
 // page and Birdle's. A visit can begin on any of them, so each has to carry the same two lines

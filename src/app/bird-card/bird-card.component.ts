@@ -180,14 +180,12 @@ export class BirdCardComponent implements OnInit {
     return this.card['Swift Start'] ? iconMap[this.card.Set] || '' : ''
   }
 
+  /**
+   * The beak icon of a card on its page while it shows no plate: the icons every other place draws
+   * for the card's mark. A table of its own here had no line for `LL`, which counts as facing left.
+   */
   getBeakDirectionIcon(): string {
-    const beakMap = {
-      L: '[beak_pointing_left]',
-      R: '[beak_pointing_right]',
-      LR: '[beak_pointing_left][beak_pointing_right]',
-      N: ''
-    }
-    return beakMap[this.card['Beak direction']] || ''
+    return beakDirectionIcons(this.card['Beak direction'])
   }
 
   isPromo(): boolean {

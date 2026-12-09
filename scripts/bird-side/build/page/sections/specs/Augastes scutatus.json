@@ -1,0 +1,702 @@
+{
+ "bird": "Augastes scutatus",
+ "slug": "hyacinth-visorbearer",
+ "name": "Hyacinth Visorbearer",
+ "sources": {
+  "wikipedia": "Hyacinth_visorbearer",
+  "wikidata": "Q1039427"
+ },
+ "why": [
+  "The article’s longest part is the description, and what it sets apart is the male’s colours: a golden green forehead and throat, a deep blue belly, a ruff at the neck. So the lead is the colours, the male’s and then the female’s; the two sexes stand on two rulers under Size and look, with the two other subspecies.",
+  "The bird has no book and no picture: the page rests on a short article, the item’s status and clutch, and the card’s nest. The article allows 33 of Wikipedia’s own words. They go to the figures (length and weight of each sex, the clutch, the days on the eggs and to fledging, the count of subspecies), to the one name in the map’s legend and to one word under a food picture; the heights above the sea, the height of the nest and the song are said in lines."
+ ],
+ "parts": [
+  {
+   "part": "lead",
+   "title": "Shiny green, deep blue",
+   "tiles": [
+    {
+     "line": {
+      "id": "lead1",
+      "say": "In the subspecies scutatus, a male’s forehead and throat are a shiny golden green and his belly is deep blue.",
+      "on": [
+       "wp:Description/p1/s5",
+       "wp:Description/p1/s6",
+       "wp:Taxonomy_and_systematics/p1/s2"
+      ]
+     },
+     "big": true
+    },
+    {
+     "line": {
+      "id": "lead2",
+      "say": "A male of scutatus has a purplish-blue “ruff” on each side of his neck.",
+      "on": [
+       "wp:Description/p1/s5",
+       "wp:Description/p1/s7",
+       "wp:Taxonomy_and_systematics/p1/s2"
+      ]
+     },
+     "more": {
+      "id": "lead2b",
+      "say": "Between his green throat and his blue belly, a band of creamy white to pink crosses the chest.",
+      "on": [
+       "wp:Description/p1/s5",
+       "wp:Description/p1/s6"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "lead3",
+      "say": "Apart from the forehead, his upper side is bronze-green, and so is his tail.",
+      "on": [
+       "wp:Description/p1/s5"
+      ]
+     },
+     "more": {
+      "id": "lead3b",
+      "say": "His green throat has a black edge.",
+      "on": [
+       "wp:Description/p1/s5",
+       "wp:Description/p1/s6"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "lead4",
+      "say": "A female’s green throat has no black edge. Gray and blue-green mottle her blue belly, and the outer feathers of her tail are tipped gray.",
+      "on": [
+       "wp:Description/p1/s8"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "size",
+   "title": "Size and look",
+   "tiles": [
+    {
+     "ruler": {
+      "rows": [
+       {
+        "label": "A male’s length",
+        "stat": {
+         "id": "len-m",
+         "fig": "8.1–9.9",
+         "unit": "cm",
+         "as": "8.1 to 9.9 cm",
+         "on": [
+          "wp:Description/p1/s1"
+         ]
+        }
+       },
+       {
+        "label": "A female’s length",
+        "other": true,
+        "stat": {
+         "id": "len-f",
+         "fig": "8–9.7",
+         "unit": "cm",
+         "as": "8 to 9.7 cm",
+         "on": [
+          "wp:Description/p1/s2"
+         ]
+        }
+       }
+      ]
+     }
+    },
+    {
+     "ruler": {
+      "rows": [
+       {
+        "label": "A male’s weight",
+        "stat": {
+         "id": "w-m",
+         "fig": "3–4",
+         "unit": "g",
+         "as": "3 to 4 g",
+         "on": [
+          "wp:Description/p1/s1"
+         ]
+        }
+       },
+       {
+        "label": "A female’s weight",
+        "other": true,
+        "stat": {
+         "id": "w-f",
+         "fig": "2.7–3.8",
+         "unit": "g",
+         "as": "2.7 to 3.8 g",
+         "on": [
+          "wp:Description/p1/s2"
+         ]
+        }
+       }
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "size1",
+      "say": "Males are longer and heavier than females. Their wings and tails are longer too.",
+      "on": [
+       "wp:Description/p1/s3"
+      ]
+     },
+     "more": {
+      "id": "size1b",
+      "say": "The bill is short in both sexes, and longer in the male.",
+      "on": [
+       "wp:Description/p1/s4"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "look1",
+      "say": "In the subspecies ilseae the ruffs are dark violet and the belly violet-blue; the tail is bluish green underneath.",
+      "on": [
+       "wp:Description/p1/s9"
+      ]
+     },
+     "more": {
+      "id": "look1b",
+      "say": "The subspecies soaresi is the largest. In its feathers it differs from scutatus in one thing only: on the head, a line of blue runs between the violet part and the green.",
+      "on": [
+       "wp:Description/p1/s10",
+       "wp:Taxonomy_and_systematics/p1/s2"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "habitat",
+   "tiles": [
+    {
+     "line": {
+      "id": "hab1",
+      "say": "The subspecies scutatus typically lives in dry, rocky places where the plants are low. Such places are called campos rupestres.",
+      "on": [
+       "wp:Distribution_and_habitat/p1/s2",
+       "wp:Distribution_and_habitat/p1/s3",
+       "wp:Taxonomy_and_systematics/p1/s2"
+      ]
+     },
+     "more": {
+      "id": "hab1b",
+      "say": "It lives between roughly 1,000 and 2,000 m above the sea.",
+      "on": [
+       "wp:Distribution_and_habitat/p1/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "hab2",
+      "say": "Gallery forest and bushy places are the usual home of the subspecies ilseae.",
+      "on": [
+       "wp:Distribution_and_habitat/p1/s4",
+       "wp:Distribution_and_habitat/p1/s5"
+      ]
+     },
+     "more": {
+      "id": "hab2b",
+      "say": "It lives between roughly 900 and 1,200 m above the sea.",
+      "on": [
+       "wp:Distribution_and_habitat/p1/s4"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "hab3",
+      "say": "The subspecies soaresi lives in ravines in mountain forest, at roughly 1,000 to 1,600 m.",
+      "on": [
+       "wp:Distribution_and_habitat/p1/s6",
+       "wp:Distribution_and_habitat/p1/s7"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "food",
+   "tiles": [
+    {
+     "line": {
+      "id": "food1",
+      "say": "It drinks nectar from many kinds of flowering plants. Cacti are among them, and bromeliads that grow on the ground.",
+      "on": [
+       "wp:Feeding/p1/s1"
+      ]
+     },
+     "more": {
+      "id": "food1b",
+      "say": "When it feeds it is usually 2 to 3 m above the ground.",
+      "on": [
+       "wp:Feeding/p1/s1"
+      ]
+     }
+    },
+    {
+     "tiles": [
+      {
+       "icon": "delapouite/flying-beetle",
+       "word": {
+        "id": "eat1",
+        "wpw": "wp:Feeding/p1/s2",
+        "from": "insects"
+       }
+      }
+     ],
+     "tiles_note": "A beetle stands for “insects”; those the bird takes are small."
+    },
+    {
+     "line": {
+      "id": "food2",
+      "say": "It eats small insects too. It flies out from a perch to catch one, and then goes back to the perch.",
+      "on": [
+       "wp:Feeding/p1/s2"
+      ]
+     },
+     "more": {
+      "id": "food2b",
+      "say": "Sometimes it also picks them up while it stays perched.",
+      "on": [
+       "wp:Feeding/p1/s2"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "nesting",
+   "tiles": [
+    {
+     "figs": [
+      {
+       "kicker": "Eggs in a clutch",
+       "stat": {
+        "id": "clutch",
+        "fig": "2",
+        "unit": "eggs",
+        "as": "two white eggs",
+        "on": [
+         "wp:Breeding/p1/s5"
+        ]
+       },
+       "also": {
+        "label": "Wikidata has:",
+        "stat": {
+         "id": "clutch-wd",
+         "wd": "P7725"
+        }
+       }
+      }
+     ]
+    },
+    {
+     "ruler": {
+      "rows": [
+       {
+        "label": "Sitting on the eggs",
+        "stat": {
+         "id": "incub",
+         "fig": "15–16",
+         "unit": "days",
+         "as": "15 to 16 days",
+         "on": [
+          "wp:Breeding/p1/s6"
+         ]
+        }
+       },
+       {
+        "label": "From hatching to fledging",
+        "other": true,
+        "stat": {
+         "id": "fledge",
+         "fig": "19–25",
+         "unit": "days",
+         "as": "19 to 25 days",
+         "on": [
+          "wp:Breeding/p1/s6"
+         ]
+        }
+       }
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "eggs1",
+      "say": "The eggs are white, and the female alone sits on them.",
+      "on": [
+       "wp:Breeding/p1/s5",
+       "wp:Breeding/p1/s6"
+      ]
+     },
+     "more": {
+      "id": "eggs1b",
+      "say": "It seems to nest in any month of the year.",
+      "on": [
+       "wp:Breeding/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nest1",
+      "say": "Its nest is a little cup. It is made of Compositae seeds, the “wool” of cacti and other fibers.",
+      "on": [
+       "wp:Breeding/p1/s2"
+      ]
+     },
+     "more": {
+      "id": "nest1b",
+      "say": "Typically it is set where branches fork upright, between 0.6 and 2 m off the ground.",
+      "on": [
+       "wp:Breeding/p1/s4"
+      ]
+     }
+    },
+    {
+     "card": {
+      "id": "card-nest",
+      "card": "nest"
+     },
+     "label": "On the game card, the nest is:"
+    }
+   ]
+  },
+  {
+   "part": "behaviour",
+   "tiles": [
+    {
+     "line": {
+      "id": "beh1",
+      "say": "Only the males sing. A male usually has two or three perches in his territory to sing from.",
+      "on": [
+       "wp:Vocalization/p1/s2"
+      ]
+     },
+     "more": {
+      "id": "beh1b",
+      "say": "The song is made up of notes that are high and dry.",
+      "on": [
+       "wp:Vocalization/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "beh2",
+      "say": "Males defend the places where they feed, above all where flowering plants grow in groups.",
+      "on": [
+       "wp:Feeding/p1/s3"
+      ]
+     },
+     "more": {
+      "id": "beh2b",
+      "say": "Females do no defending. They tend to feed where the flowers are more thinly spread.",
+      "on": [
+       "wp:Feeding/p1/s3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "beh3",
+      "say": "When something threatens them, males and females alike give calls of various kinds.",
+      "on": [
+       "wp:Vocalization/p1/s3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "beh4",
+      "say": "It is sedentary: it stays where it lives.",
+      "on": [
+       "wp:Movement/p1/s1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "range",
+   "map_wikipedia": [
+    {
+     "area": "BR-MG",
+     "kind": "lives",
+     "rule": "named",
+     "word": {
+      "id": "mapw1",
+      "wpw": "wp:Distribution_and_habitat/p1/s1",
+      "from": "Minas Gerais"
+     }
+    }
+   ],
+   "which": {
+    "id": "which",
+    "say": "Minas Gerais is filled whole, though other sentences place the subspecies in the state’s central, eastern and south-central parts. Brazil is filled in this one state only, not whole.",
+    "on": [
+     "wp:Distribution_and_habitat/p1/s1",
+     "wp:Distribution_and_habitat/p1/s2",
+     "wp:Distribution_and_habitat/p1/s6",
+     "wp:lead/p1/s2"
+    ]
+   },
+   "map_note": {
+    "text": "The map is filled only for a sentence of Wikipedia’s that names the state of Minas Gerais. The state is filled whole, though the lines below place the subspecies in its middle, its east and its south-centre. Brazil is filled in this one part only: the bird is found in no other state.",
+    "of": [
+     "mapw1",
+     "rng1",
+     "rng2",
+     "rng3"
+    ]
+   },
+   "tiles": [
+    {
+     "line": {
+      "id": "rng1",
+      "say": "It lives in Brazil and in no other country. There, the state of Minas Gerais is its only home.",
+      "on": [
+       "wp:lead/p1/s2",
+       "wp:Distribution_and_habitat/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "rng2",
+      "say": "The subspecies scutatus lives in the middle and the east of the state. The subspecies ilseae has much the same range.",
+      "on": [
+       "wp:Distribution_and_habitat/p1/s2",
+       "wp:Distribution_and_habitat/p1/s4",
+       "wp:Taxonomy_and_systematics/p1/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "rng3",
+      "say": "The subspecies soaresi lives nowhere but the south-centre of Minas Gerais, in the upper part of the Piracicaba River’s basin.",
+      "on": [
+       "wp:Distribution_and_habitat/p1/s6"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "conservation",
+   "tiles": [
+    {
+     "status": {
+      "id": "status",
+      "wd": "P141"
+     },
+     "also": {
+      "id": "status-wp",
+      "say": "The IUCN first judged the bird Threatened. It changed that to Near Threatened in 2004 and to Least Concern in 2018.",
+      "on": [
+       "wp:Status/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "con1",
+      "say": "Nobody knows how many of these birds there are, but their number is believed to be steady.",
+      "on": [
+       "wp:Status/p1/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "con2",
+      "say": "The land it lives on is mostly no good for farming. So mining seems to be the only threat it may face soon.",
+      "on": [
+       "wp:Status/p1/s3"
+      ]
+     },
+     "more": {
+      "id": "con2b",
+      "say": "Its range is a restricted one.",
+      "on": [
+       "wp:Status/p1/s3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "con3",
+      "say": "Several protected areas have it, and in places it is common.",
+      "on": [
+       "wp:Status/p1/s4"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "fun",
+   "facts": [
+    {
+     "head": {
+      "id": "ff1",
+      "say": "Spider web holds bits of leaf and moss on the outside of its nest.",
+      "on": [
+       "wp:Breeding/p1/s3"
+      ]
+     },
+     "more": {
+      "id": "ff1b",
+      "say": "Inside, the nest is lined with something softer.",
+      "on": [
+       "wp:Breeding/p1/s3"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff2",
+      "say": "Written down, some notes of its song read “tjic”, “whi” and “zuzu”.",
+      "on": [
+       "wp:Vocalization/p1/s1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "names",
+   "title": "Its names and its kin",
+   "tiles": [
+    {
+     "line": {
+      "id": "nam1",
+      "say": "Its scientific name is Augastes scutatus. It is a hummingbird, of the family Trochilidae.",
+      "on": [
+       "wp:lead/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam2",
+      "say": "Just two birds make up its genus: this one and the hooded visorbearer.",
+      "on": [
+       "wp:Taxonomy_and_systematics/p1/s1"
+      ]
+     }
+    },
+    {
+     "figs": [
+      {
+       "kicker": "Its subspecies",
+       "stat": {
+        "id": "subsp",
+        "fig": "3",
+        "unit": "subspecies",
+        "as": "three subspecies",
+        "on": [
+         "wp:Taxonomy_and_systematics/p1/s2"
+        ]
+       }
+      }
+     ]
+    },
+    {
+     "line": {
+      "id": "nam3",
+      "say": "The three are named scutatus, ilseae and soaresi.",
+      "on": [
+       "wp:Taxonomy_and_systematics/p1/s2"
+      ]
+     },
+     "more": {
+      "id": "nam3b",
+      "say": "They are very similar. The species might better be treated as monotypic, the article says: as a bird with no subspecies at all.",
+      "on": [
+       "wp:Taxonomy_and_systematics/p1/s3"
+      ]
+     }
+    }
+   ]
+  }
+ ],
+ "candidates": [
+  {
+   "say": "The heights above the sea at which the three subspecies live, as one ruler of three rows.",
+   "on": [
+    "wp:Distribution_and_habitat/p1/s2",
+    "wp:Distribution_and_habitat/p1/s4",
+    "wp:Distribution_and_habitat/p1/s7"
+   ],
+   "why": "three figures with their hedges would take fifteen of the page’s 33 words of Wikipedia’s; the measures of the bird itself and of its nesting come first, and the heights are said in lines of Habitat"
+  },
+  {
+   "say": "It usually feeds 2 to 3 m up, as a figure of its own.",
+   "on": [
+    "wp:Feeding/p1/s1"
+   ],
+   "why": "the figure with its hedge is six words of Wikipedia’s, more than the page has left; said in a line under the nectar"
+  },
+  {
+   "say": "The nest sits 0.6 to 2 m up, as a figure of its own.",
+   "on": [
+    "wp:Breeding/p1/s4"
+   ],
+   "why": "the sentence’s hedge stands far before the numbers, and the page’s allowance is spent; said in a line under the nest"
+  },
+  {
+   "say": "The song, in the article’s own quoted words, as a marked block.",
+   "on": [
+    "wp:Vocalization/p1/s1"
+   ],
+   "why": "a block of a dozen words would take the place of three figures; the song is told in a line of Behaviour, and three of its written notes are a fun fact"
+  },
+  {
+   "say": "The other bird of its genus is written A. lumachella in science.",
+   "on": [
+    "wp:Taxonomy_and_systematics/p1/s1"
+   ],
+   "why": "the sentence shortens the genus to a letter; the English name is enough for a child"
+  }
+ ],
+ "not_found": [
+  {
+   "id": "nf-span",
+   "what": "wingspan",
+   "none": "a wingspan.",
+   "looked": "Wikipedia, “Hyacinth visorbearer”, the revision of 15 November 2026: nothing in the article gives one; it says only that males have longer wings than females. Wikidata, item Q1039427, as it stood on 21 August 2026: no wingspan."
+  }
+ ],
+ "doubts": [
+  "The name: the card and the article agree (Hyacinth Visorbearer).",
+  "Wikipedia’s own words: the article is short (39 sentences, 678 words), so the page may show 33 of them. It shows 32: the two lengths and the two weights (four words each), the clutch (three), the days on the eggs and the days to fledging (four each), the count of subspecies (two), the one name in the map’s legend (two) and the word under the food picture (one). The heights above the sea, the height at which it feeds, the height of the nest and the song are said in lines: as figures or as a block they would take the page past the 33.",
+  "The colours of the lead are those the article gives for the nominate subspecies’ males. The page calls that subspecies scutatus, as the sentence that lists the three does, and cites that sentence with each such line. The sentences on the throat, the belly, the chest band and the ruff follow the one on those males and name no sex; the page reads them as part of the same description.",
+  "The female’s colours: the sentence names no subspecies, and the page names none.",
+  "Which subspecies a sentence means: in the article’s part on where the bird lives, a sentence that begins with “It” follows a sentence on one subspecies each time. The page reads the dry rocky ground as that of scutatus, the gallery forest as that of ilseae and the ravines as those of soaresi, and cites both sentences each time.",
+  "The heights of soaresi: the article joins “between” with “to” for this span; the page says roughly 1,000 to 1,600 m.",
+  "The clutch: the article and Wikidata agree on two. The article’s stands on the face, Wikidata’s whole number under it, named as Wikidata’s; its reference is a paper on clutch sizes of the world’s birds.",
+  "Wikidata’s mass (3.4 g) and its days on the eggs (15) cite the Handbook of the Birds of the World, a work this site links and never copies: not shown. The weights and the days are the article’s. Wikidata’s range map image has no source and is a file of someone else’s: not used.",
+  "The status: Wikidata has least concern from the Red List’s edition 2021.3. The article tells the history: Threatened at first, Near Threatened in 2004, Least Concern in 2018. The last agrees with Wikidata; the year 2018 is older than the edition Wikidata names. Because the sentence names earlier statuses and years, it stands beside the status as the article’s (status-wp), in the page’s own words.",
+  "The map rests on one sentence, which has the bird in one Brazilian state alone. Filled: Minas Gerais (lives, clause “named”). Brazil is not filled whole, though the opening sentence names the country alone: by the ruling on parts and whole lands a land whose state a sentence names is filled in that state only, and the line under the map says so. The Piracicaba River basin is no area of the map’s set. The state is filled whole though the subspecies are placed in its central, eastern and south-central parts.",
+  "The kind of the fill is “lives”, the word its sentence carries; the article also calls the bird sedentary, which Behaviour tells.",
+  "Brazil stands once in the map’s set (no main part beside the whole), so the ruling on lands of the Americas that the set has twice decides nothing here.",
+  "The card’s nest reads “none” (the hummingbirds’ cards carry no nest type), while the article describes a cup nest. The page shows both, each as its source’s.",
+  "The food picture: a beetle under “insects” is a stand-in that a reader of pictures has held; the note names it. Nectar has no picture in the build and is said in a line.",
+  "Plain words for terms of the article: “upper side” for the upperparts, “feathers” for plumage, “mountain forest” for montane forest, “above the sea” for elevation, “bromeliads that grow on the ground” for terrestrial ones, “picks them up” for gleaning, “steady” for stable, “farming” for agriculture. “Sedentary”, “monotypic”, “Compositae” and “campos rupestres” keep their names."
+ ],
+ "status_read": []
+}

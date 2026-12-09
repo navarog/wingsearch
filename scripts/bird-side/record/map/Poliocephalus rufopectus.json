@@ -1,0 +1,44 @@
+{
+ "bird": "Poliocephalus rufopectus",
+ "fills": [
+  {
+   "area": "su-NZS",
+   "kind": "lives",
+   "words": "very abundant in all the freshwater lakes and lagoons of the South Island",
+   "fact": "map1"
+  },
+  {
+   "area": "su-NZN",
+   "kind": "lives",
+   "words": "the southern portions of the North Island",
+   "fact": "map2"
+  }
+ ],
+ "not_drawn": [
+  {
+   "words": "the far north",
+   "why": "a direction, not a land of the map’s set, and the book says the bird is rarely or never met with there",
+   "fact": "nd1"
+  },
+  {
+   "words": "the district north of Auckland",
+   "why": "a district told by a direction from Auckland, and the book knew of the bird there only once; Auckland itself is named only as the point it lies north of",
+   "fact": "nd2"
+  },
+  {
+   "words": "the Hurupaki lake (Whangarei)",
+   "why": "a lake where the book tells of one pair shot in 1852, the only case it knew of in that district; no area of the map’s set has either name",
+   "fact": "nd3"
+  },
+  {
+   "words": "New Zealand",
+   "why": "the book also names the South Island and the North Island as the bird’s places, and the map fills those two, the parts that the book names, and not the whole land",
+   "fact": "nd4"
+  },
+  {
+   "words": "Australia",
+   "why": "Australia is named as the land of another bird, to which the book likens this one; the book does not place this bird there",
+   "fact": "nd5"
+  }
+ ]
+}

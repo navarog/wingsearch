@@ -1,0 +1,94 @@
+{
+ "bird": "Euphagus carolinus",
+ "fills": [
+  {
+   "area": "su-USB",
+   "kind": "winters",
+   "words": "in winter, more or less dispersed in the U. S.",
+   "fact": "map1"
+  },
+  {
+   "area": "CAN",
+   "kind": "breeds",
+   "words": "Canada, New England, the Upper Peninsula of Michigan, the Adirondack Mountains in New York and Alaska",
+   "fact": "mapw1",
+   "source": "wikipedia"
+  },
+  {
+   "area": "US-AK",
+   "kind": "breeds",
+   "words": "Canada, New England, the Upper Peninsula of Michigan, the Adirondack Mountains in New York and Alaska",
+   "fact": "mapw1",
+   "source": "wikipedia"
+  },
+  {
+   "area": "US-ME",
+   "kind": "breeds",
+   "words": "New England",
+   "fact": "mapw2",
+   "source": "wikipedia"
+  },
+  {
+   "area": "US-NH",
+   "kind": "breeds",
+   "words": "New England",
+   "fact": "mapw2",
+   "source": "wikipedia"
+  },
+  {
+   "area": "US-VT",
+   "kind": "breeds",
+   "words": "New England",
+   "fact": "mapw2",
+   "source": "wikipedia"
+  },
+  {
+   "area": "US-MA",
+   "kind": "breeds",
+   "words": "New England",
+   "fact": "mapw2",
+   "source": "wikipedia"
+  },
+  {
+   "area": "US-RI",
+   "kind": "breeds",
+   "words": "New England",
+   "fact": "mapw2",
+   "source": "wikipedia"
+  },
+  {
+   "area": "US-CT",
+   "kind": "breeds",
+   "words": "New England",
+   "fact": "mapw2",
+   "source": "wikipedia"
+  }
+ ],
+ "not_drawn": [
+  {
+   "words": "E. N. Am.",
+   "why": "the eastern part of a continent, named as a whole; these words name no land by itself",
+   "fact": "nd1"
+  },
+  {
+   "words": "N. to Labrador and the Hudson Bay region, thence N. W. to Alaska and Behring Sea",
+   "why": "limits (“N. to”, “N. W. to”): the book says how far north and north-west the range runs, and these words by themselves fill no land; a bay and a sea are no lands",
+   "fact": "nd2"
+  },
+  {
+   "words": "extending W. regularly to the Dakotas, Nebraska, Indian Territory, and Texas, sparingly to the Rocky Mts.",
+   "why": "limits (“W. … to”): the book says how far west the bird goes inside the United States; the last of them is a range of mountains",
+   "fact": "nd3"
+  },
+  {
+   "words": "accidental in Greenland and Lower California",
+   "why": "the book calls the bird accidental there: a straggler, not a bird that lives there",
+   "fact": "nd4"
+  },
+  {
+   "words": "breeding from N. New England, New York, and Michigan northward",
+   "why": "a limit (“from … northward”): the book says from where northward it breeds, not that it breeds all through those states",
+   "fact": "nd5"
+  }
+ ]
+}

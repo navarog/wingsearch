@@ -1,0 +1,25 @@
+{
+ "bird": "Dacelo novaeguineae",
+ "fills": [
+  {
+   "area": "AU-NSW",
+   "kind": "lives",
+   "words": "every resident and traveller in New South Wales",
+   "fact": "map1"
+  },
+  {
+   "area": "AU-QLD",
+   "kind": "lives",
+   "words": "eastern Queensland",
+   "fact": "mapw1",
+   "source": "wikipedia"
+  }
+ ],
+ "not_drawn": [
+  {
+   "words": "many examples have been brought alive to England; and several are now living in the Gardens of the Zoological Society of London",
+   "why": "these are birds carried there alive and kept in a society’s gardens; the book does not say the bird lives wild there",
+   "fact": "nd1"
+  }
+ ]
+}

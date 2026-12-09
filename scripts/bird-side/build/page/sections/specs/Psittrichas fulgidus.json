@@ -1,0 +1,552 @@
+{
+ "bird": "Psittrichas fulgidus",
+ "slug": "pesquets-parrot",
+ "name": "Pesquet's Parrot",
+ "sources": {
+  "wikipedia": "Pesquet%27s_parrot",
+  "wikidata": "Q80736"
+ },
+ "why": [
+  "The article’s description ends on the bird’s outline: a head that looks small, a bare black face and a hooked bill, which give it the look of a vulture and its other names. So the lead is that look, with the article’s guess at why the head is bare; the colours and the two measures stand under Size and look, the weight as the page’s one bar.",
+  "The bird has no book and no picture: the page rests on a short article, the item’s status and the card’s nest. Its map is filled for the one sentence that names New Guinea, as three areas of the map’s set. The story of the name takes up a third of the article; two of its sentences cannot be held by the checker, so Its names tells what the other sentences carry."
+ ],
+ "parts": [
+  {
+   "part": "lead",
+   "title": "The vulture look",
+   "tiles": [
+    {
+     "line": {
+      "id": "lead1",
+      "say": "Beside most other parrots, its head looks unusually small.",
+      "on": [
+       "wp:Description/p1/s5"
+      ]
+     },
+     "big": true,
+     "more": {
+      "id": "lead1b",
+      "say": "Part of the reason is the bare black skin of its face, together with its long, hooked bill.",
+      "on": [
+       "wp:Description/p1/s5"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "lead2",
+      "say": "Its outline is like a vulture’s, and that is where its other common names come from.",
+      "on": [
+       "wp:Description/p1/s6",
+       "wp:Description/p1/s5"
+      ]
+     },
+     "more": {
+      "id": "lead2b",
+      "say": "Those names are bare-headed parrot and vulturine parrot.",
+      "on": [
+       "wp:lead/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "lead3",
+      "say": "Presumably part of its head is bare so that sticky fruit does not mat its feathers.",
+      "on": [
+       "wp:Behaviour/p1/s4"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "size",
+   "title": "Size and look",
+   "tiles": [
+    {
+     "figs": [
+      {
+       "kicker": "How long",
+       "stat": {
+        "id": "len",
+        "fig": "46",
+        "unit": "cm",
+        "as": "approximately 46 cm",
+        "on": [
+         "wp:Description/p1/s1"
+        ],
+        "q": "about"
+       }
+      }
+     ]
+    },
+    {
+     "ruler": {
+      "rows": [
+       {
+        "label": "How heavy",
+        "stat": {
+         "id": "weight",
+         "fig": "680–800",
+         "unit": "g",
+         "as": "680–800 g",
+         "on": [
+          "wp:Description/p1/s1"
+         ]
+        }
+       }
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "look1",
+      "say": "It is a large parrot. Its feathers are black, with a greyish, scaly pattern on the chest.",
+      "on": [
+       "wp:Description/p1/s1",
+       "wp:Description/p1/s2"
+      ]
+     },
+     "more": {
+      "id": "look1b",
+      "say": "The belly is bright red. So are panels on the wings, and the feathers that cover the base of the tail from above (the uppertail coverts).",
+      "on": [
+       "wp:Description/p1/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "look2",
+      "say": "Behind the eye of a grown male sits a little spot of dull red. Females have no such spot.",
+      "on": [
+       "wp:Description/p1/s3"
+      ]
+     },
+     "more": {
+      "id": "look2b",
+      "say": "On birds that are not yet grown, the red is less bright.",
+      "on": [
+       "wp:Description/p1/s4"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "habitat",
+   "tiles": [
+    {
+     "line": {
+      "id": "hab1",
+      "say": "Its home is rainforest on hills and mountains.",
+      "on": [
+       "wp:lead/p1/s3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "hab2",
+      "say": "In parts of the land where it lives, it roams with the seasons, as fruit comes and goes.",
+      "on": [
+       "wp:Behaviour/p1/s3"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "food",
+   "tiles": [
+    {
+     "line": {
+      "id": "food1",
+      "say": "It is a very specialised fruit-eater. Almost all it feeds on is figs, and only a few kinds of them.",
+      "on": [
+       "wp:Behaviour/p1/s1"
+      ]
+     },
+     "more": {
+      "id": "food1b",
+      "say": "Other fruit is eaten too, mangos for one.",
+      "on": [
+       "wp:Behaviour/p1/s1"
+      ]
+     }
+    },
+    {
+     "tiles": [
+      {
+       "icon": "delapouite/cherry",
+       "word": {
+        "id": "eat1",
+        "wpw": "wp:Behaviour/p1/s1",
+        "from": "fruit"
+       }
+      }
+     ],
+     "tiles_note": "The cherries stand in for fruit in general. It feeds almost only on figs; mangos are named as another fruit."
+    },
+    {
+     "line": {
+      "id": "food2",
+      "say": "Flowers and nectar are on its menu as well.",
+      "on": [
+       "wp:Behaviour/p1/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "food3",
+      "say": "The bill, long and hooked, is suited to a diet of fruit.",
+      "on": [
+       "wp:Description/p1/s5"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "nesting",
+   "tiles": [
+    {
+     "figs": [
+      {
+       "kicker": "Eggs in a clutch",
+       "stat": {
+        "id": "clutch",
+        "fig": "2",
+        "unit": "eggs",
+        "as": "Typically, it lays two eggs",
+        "on": [
+         "wp:Behaviour/p2/s2"
+        ],
+        "q": "usually"
+       }
+      }
+     ]
+    },
+    {
+     "line": {
+      "id": "nest1",
+      "say": "Typically the nest lies in a tree hollow, a large one.",
+      "on": [
+       "wp:Behaviour/p2/s2"
+      ]
+     },
+     "more": {
+      "id": "eggs1",
+      "say": "That, typically, is where the eggs are laid.",
+      "on": [
+       "wp:Behaviour/p2/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "breed1",
+      "say": "People know little of how it breeds in the wild.",
+      "on": [
+       "wp:Behaviour/p2/s1"
+      ]
+     },
+     "more": {
+      "id": "breed1b",
+      "say": "Birds ready to breed have been reported from February to May, and fledged young have been seen in December.",
+      "on": [
+       "wp:Behaviour/p2/s3"
+      ]
+     }
+    },
+    {
+     "card": {
+      "id": "card-nest",
+      "card": "nest"
+     },
+     "label": "On the game card, the nest is:"
+    }
+   ]
+  },
+  {
+   "part": "behaviour",
+   "tiles": [
+    {
+     "figs": [
+      {
+       "kicker": "Birds in a group",
+       "stat": {
+        "id": "group",
+        "fig": "20",
+        "unit": "birds",
+        "as": "up to 20 individuals",
+        "on": [
+         "wp:Behaviour/p3/s1"
+        ],
+        "q": "up to"
+       }
+      }
+     ]
+    },
+    {
+     "line": {
+      "id": "beh1",
+      "say": "Typically one sees two of them together, or a group.",
+      "on": [
+       "wp:Behaviour/p3/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "beh2",
+      "say": "It flies by turns: quick flapping, then a short glide, and so on.",
+      "on": [
+       "wp:Behaviour/p3/s2"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "range",
+   "map_wikipedia": [
+    {
+     "area": [
+      "su-PNX",
+      "ID-PA",
+      "ID-PB"
+     ],
+     "kind": "lives",
+     "rule": "named",
+     "word": {
+      "id": "mapw1",
+      "wpw": "wp:lead/p1/s3",
+      "from": "New Guinea"
+     }
+    }
+   ],
+   "which": {
+    "id": "which",
+    "say": "“New Guinea” is drawn as three areas of the map: the main part of Papua New Guinea, Papua and Papua Barat. Each is filled whole, though the sentence puts the bird only in rainforest on hills and mountains.",
+    "on": [
+     "wp:lead/p1/s3"
+    ]
+   },
+   "map_note": {
+    "text": "The map is filled for one sentence of Wikipedia’s, which names New Guinea. The three areas that stand for it are filled whole, though the bird’s home there is only rainforest on hills and mountains. South America, which a fun fact names, is the home of another species and is not filled.",
+    "of": [
+     "mapw1",
+     "rng1",
+     "hab1",
+     "ff3"
+    ]
+   },
+   "tiles": [
+    {
+     "line": {
+      "id": "rng1",
+      "say": "New Guinea is the only place in the world where it lives.",
+      "on": [
+       "wp:lead/p1/s3"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "conservation",
+   "tiles": [
+    {
+     "status": {
+      "id": "status",
+      "wd": "P141"
+     },
+     "also": {
+      "id": "status-wp",
+      "say": "CITES has the bird in its Appendix II.",
+      "on": [
+       "wp:Status/p1/s5"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "con1",
+      "say": "People prize its feathers highly, and those who keep birds pay high prices for it. Together, this has led to overhunting.",
+      "on": [
+       "wp:Status/p1/s1",
+       "wp:Status/p1/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "con2",
+      "say": "Another lasting problem is the loss of its habitat.",
+      "on": [
+       "wp:Status/p1/s3"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "fun",
+   "facts": [
+    {
+     "head": {
+      "id": "ff3",
+      "say": "Say “vulturine parrot” and people usually mean another species: Pyrilia vulturina of South America.",
+      "on": [
+       "wp:lead/p1/s1"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff2",
+      "say": "In 1879 a writer called Salvadori listed synonyms for it, no fewer than twelve of them: other names given to the same bird.",
+      "on": [
+       "wp:Naming/p1/s3",
+       "wp:Naming/p1/s1",
+       "wp:Naming/p1/s2"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "names",
+   "tiles": [
+    {
+     "line": {
+      "id": "nam1",
+      "say": "Its first scientific name, Banksianus fulgidus, was given by Lesson in 1830.",
+      "on": [
+       "wp:Naming/p1/s1"
+      ]
+     },
+     "more": {
+      "id": "nam1b",
+      "say": "He also used three other names for it: two in 1831 and one in 1838.",
+      "on": [
+       "wp:Naming/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam2",
+      "say": "By one account, a man named Pecquet got the bird on a voyage round the world aboard the French ship L’Astrolabe.",
+      "on": [
+       "wp:Naming/p2/s2",
+       "wp:Naming/p3/s1"
+      ]
+     },
+     "more": {
+      "id": "nam2b",
+      "say": "Pierre-Adolphe, a brother of Lesson’s, was on that voyage too.",
+      "on": [
+       "wp:Naming/p2/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam3",
+      "say": "A writer in 2004, Watkins, claims it is more likely that no such man existed: Lesson got the specimen straight from his brother, and renamed the bird in honour of Jean Pecquet, a French anatomist.",
+      "on": [
+       "wp:Naming/p3/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam4",
+      "say": "The genus Psittrichas holds this one species and no other.",
+      "on": [
+       "wp:lead/p1/s2"
+      ]
+     },
+     "more": {
+      "id": "nam4b",
+      "say": "Its family, Psittaculidae, is that of the Old World parrots.",
+      "on": [
+       "wp:lead/p1/s1"
+      ]
+     }
+    }
+   ]
+  }
+ ],
+ "candidates": [
+  {
+   "say": "One story has the bird take its name from a certain M. Pecquet; he handed the type specimen to Lesson and said it was from Patagonia; Lesson later judged that it had more likely come from New Guinea.",
+   "on": [
+    "wp:Naming/p2/s1"
+   ],
+   "why": "it stood on the page as a fun fact and as the first line of the name’s story, and was read true in round 601. Taken out because the checker cannot find this sentence in the pinned bytes as plain words: the article sets “M.” as an abbreviation, and the checker’s reading of the bytes breaks on that markup. A page may not rest on a sentence the checker cannot hold"
+  },
+  {
+   "say": "The first name of that M. Pecquet is not known, and the spelling of his surname is unsure: Pequet, Peçquet and Pescquiet are found as well.",
+   "on": [
+    "wp:Naming/p2/s3"
+   ],
+   "why": "the same: it stood under Its names and was read true in round 601; the checker cannot find the sentence as plain words, for the same abbreviation"
+  },
+  {
+   "say": "In 1836 Selby used yet another name, Dasyptilus pequeti.",
+   "on": [
+    "wp:Naming/p1/s2"
+   ],
+   "why": "one more name in a row of names; the fun fact gives the count of twelve"
+  },
+  {
+   "say": "Gould copied Salvadori’s list in 1888, when he pictured the bird as Dasyptilus pesqueti.",
+   "on": [
+    "wp:Naming/p1/s3"
+   ],
+   "why": "a detail of the history of books, not of the bird; left out for a child"
+  },
+  {
+   "say": "The three later names of Lesson’s were Psittacus pecquetii, Psittacus pesquetii and Psittrichas pesqueti.",
+   "on": [
+    "wp:Naming/p1/s1"
+   ],
+   "why": "three Latin names that differ by a letter or two; the line gives their number and years"
+  }
+ ],
+ "not_found": [
+  {
+   "id": "nf-span",
+   "what": "wingspan",
+   "none": "a wingspan.",
+   "looked": "Wikipedia, “Pesquet’s parrot”, the revision of 20 October 2026: no sentence gives one, and no list, table, caption or box of the article does. Wikidata, item Q80736, as it stood on 13 November 2026: no wingspan."
+  }
+ ],
+ "doubts": [
+  "The name: the card and the article call the bird Pesquet’s parrot, while the man of the naming story is spelt Pecquet, and the article itself says that the spelling of his name is unsure. The page keeps each spelling as the article has it and does not explain the difference.",
+  "Two stories of the name stand in the article, and it decides for neither: a M. Pecquet who handed over the specimen and after whom the bird was named, and a claim of 2004 that there was more likely no such man and that the name honours an anatomist. The page tells the first only as far as two sentences carry it that the checker can hold (a Pecquet got the bird on a voyage; Lesson’s brother was aboard), and words it as one account; the second is told as a claim. That the bird was named after the first Pecquet, that he gave the specimen with a report of Patagonia, and that his first name and spelling are unsure, stand in two sentences that the checker cannot find as plain words; they are in the candidates, and a request is written.",
+  "The people of the naming story (Lesson, Selby, Salvadori, Gould, Watkins) are given by surname alone in the article; the page adds no first names and does not say who they were.",
+  "The map rests on one sentence, the third of the opening, which calls the bird endemic to New Guinea. No area of the map’s set has that name; it is drawn as one place of three areas (the main part of Papua New Guinea and the provinces Papua and Papua Barat), by the ruling of 6 Dec 2026 on a name that holds several areas, as two landed pages of other halves draw the same name. The clause is “named”: the sentence names the land outright; what it adds is a kind of forest, not a part of the land that the set has. The line under the map says that the bird’s home there is only rainforest on hills and mountains.",
+  "The three areas hold more than the island: the main part of Papua New Guinea takes in that country’s other islands except Bougainville, and the two provinces their offshore islands. No source in hand puts the bird there: a question for the builder.",
+  "A caption of the article places a photograph in the Arfak Mountains, West Papua, Indonesia. A page cites sentences alone, so the caption is no ground of the map; Indonesia is named in no sentence.",
+  "South America is named on the page only as the home of another species that shares one of the bird’s names; the line under the map says that it is not filled. Patagonia, of the story that is left out, is no longer on the page.",
+  "The wingspan: the card prints 74 cm, which a page does not show. The article has none anywhere and the item has none; a note in the sources says so.",
+  "The weight and the length are the article’s alone; the item has neither. No two figures of the article share a unit, and the checker asks for a bar on a page that shows figures: the weight, the one figure with two ends, stands on a ruler of one row.",
+  "The clutch: the sentence hedges (“typically”), and the sentence before it says that little is known of breeding in the wild. The figure carries “usually”; the two lines on the nest and the eggs carry “typically” since a second reader asked for it in round 601.",
+  "The group: the sentence’s “typically” belongs to how the birds are met with (two together, or a group), its “up to” to the 20. The figure carries “up to”, the line beside it “typically”.",
+  "The food: the card prints fruit and nectar; the article has figs above all, other fruit with mangos, flowers and nectar. The build has no picture of a fig, so figs are said in a line; a cherry stands for the article’s word “fruit”, with a note under it. A reader of pictures has yet to hold that pair.",
+  "The status is of the Red List’s edition 2021.3, as Wikidata holds it. The article says vulnerable too, in one sentence without a year, and its box says the same. The CITES appendix is shown under the status as the article’s, as other pages of this batch show such a listing; the article does not say what the appendix means, and neither does the page.",
+  "“Uppertail coverts” is said as the feathers that cover the base of the tail from above, with the article’s term in brackets; “immatures” as birds that are not yet grown; “aviculture” as those who keep birds."
+ ],
+ "status_read": [
+  {
+   "on": "wp:Status/p1/s4",
+   "why": "the same status as Wikidata’s (vulnerable); the sentence names no year"
+  }
+ ]
+}

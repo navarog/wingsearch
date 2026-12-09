@@ -1,0 +1,817 @@
+{
+ "about": "A second reader’s verdict on every line, note, title and name of a page in sections. Each reading is held to the very words read: “key_sha256” is the SHA-256 of the line, then “ ⟵ ”, then the words it rests on joined by “ ¦ ” (sections.reading_key); the generator makes those words anew from the pinned sources and looks the hash up. “rests_on” names where those words stand. The grounds themselves are not kept (they may be sentences of Wikipedia’s); a reader’s note is kept with any row of five words or more of such a sentence cut short. Written by tools/sections_readings.py.",
+ "readings": [
+  {
+   "bird": "Microchera albocoronata",
+   "fact": "lead1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A grown male of this hummingbird has a white forehead and a white crown. That holds for both subspecies.",
+   "key_sha256": "c89839749724b32d5ac2694ce17648f70b220181df3d0dd6bdbb45c297252a9b",
+   "note": "The grounds say \"Adult males of […]\", and the species is called a hummingbird.",
+   "rests_on": [
+    "wp:lead/p1/s1",
+    "wp:Description/p1/s3"
+   ]
+  },
+  {
+   "bird": "Microchera albocoronata",
+   "fact": "lead2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its English name and its scientific name both come from that white.",
+   "key_sha256": "a8cf7dfa6e7f137eb50978702aa0841f785cf338dd377da86c33327fb44bd6da",
+   "note": "The grounds say the white forehead […].\"",
+   "rests_on": [
+    "wp:Description/p1/s3"
+   ]
+  },
+  {
+   "bird": "Microchera albocoronata",
+   "fact": "len",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "How long: 6.5–7 cm",
+   "key_sha256": "b72ff5fc49178d8fdfb89ab4c4dd87ad48a530dd80fb1398dfec52fc715651ee",
+   "note": "The grounds say \"6.5 to 7 cm ... long\"; the number, unit, span and name all match.",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Microchera albocoronata",
+   "fact": "weight",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "How heavy: about 2.7 g",
+   "key_sha256": "c3217be16e16a59450e69121051655eef7e46eaf2c83e06e0a4eec1998843ebd",
+   "note": "The grounds say \"weighs about 2.7 g\"; the hedge \"about\" is kept.",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Microchera albocoronata",
+   "fact": "look-m",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In the subspecies albocoronata the male is dark purple above; his nape is purplish black. A reddish gloss lies on his back and rump. Face and underside are black, glossed with reddish purple.",
+   "key_sha256": "a2a62ea21d7c1f4b2e880a80664c933365017936606862876fede493708b7891",
+   "note": "The grounds say the nominate males have \"dark purple […]\" and \"face and underparts […]\". Leaving out the uppertail coverts is no fault.",
+   "rests_on": [
+    "wp:Taxonomy_and_systematics/p1/s1",
+    "wp:Description/p1/s4",
+    "wp:Description/p1/s5"
+   ]
+  },
+  {
+   "bird": "Microchera albocoronata",
+   "fact": "look-m-b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In the subspecies parvirostris a male’s tail feathers show less white. His gloss is brighter: a coppery purple, above and below.",
+   "key_sha256": "768fb2461223abc8b8d2c22c87d714a07b8334f5b21f24bf180c57cd44431ac9",
+   "note": "The grounds say parvirostris males have \"less white on […].\"",
+   "rests_on": [
+    "wp:Description/p1/s7"
+   ]
+  },
+  {
+   "bird": "Microchera albocoronata",
+   "fact": "look-f",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In both subspecies a grown female’s back is metallic green. Underneath she is a pale grayish white.",
+   "key_sha256": "10bdf2dd34a80e1f17ea3222cafb57b9c83c065c0afdfbad73bd6c89059c15b9",
+   "note": "The grounds say \"Adult females of […]\" and \"underparts are pale […]\". Leaving out the bronze uppertail coverts is no fault.",
+   "rests_on": [
+    "wp:Description/p1/s8",
+    "wp:Description/p1/s9"
+   ]
+  },
+  {
+   "bird": "Microchera albocoronata",
+   "fact": "look-f-b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Bronze are the middle feathers of her tail. The outer ones are black for the most part, with white tips and white at the base.",
+   "key_sha256": "4a3629a238588d5bcae0d4a7a9916f0b125bc3e5f2a23bd92e655a77a5c954ac",
+   "note": "The grounds say \"central tail feathers […]\"; \"for the most part\" keeps the hedge \"mostly\".",
+   "rests_on": [
+    "wp:Description/p1/s10"
+   ]
+  },
+  {
+   "bird": "Microchera albocoronata",
+   "fact": "bill",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Males and females alike have black legs and a black bill, which is short.",
+   "key_sha256": "6dfa2cf729af3d2432d18f7c23f13539c3b28ad53c56d16f30a705a76137feec",
+   "note": "The grounds say \"Both sexes of […].\"",
+   "rests_on": [
+    "wp:Description/p1/s2"
+   ]
+  },
+  {
+   "bird": "Microchera albocoronata",
+   "fact": "hab1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It lives in humid forest of the lowlands and the mountains, in half-open woodland, and in forest that has grown back.",
+   "key_sha256": "0b92265ac0d6e0b7c045283f016047a569613f6dd28e290412277f081abf07f3",
+   "note": "The grounds say it \"inhabits humid lowland […]\"; the line only uses plainer words.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s4"
+   ]
+  },
+  {
+   "bird": "Microchera albocoronata",
+   "fact": "hab1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Deep inside the forest it is less common than at gaps in it, or in opener country such as plantations.",
+   "key_sha256": "307388673081d6a97b57edb48add9111d404e39d1718f01e2d036ae63a3298a7",
+   "note": "The line restates \"more common at […]\" without adding anything.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s5"
+   ]
+  },
+  {
+   "bird": "Microchera albocoronata",
+   "fact": "alt-cri",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Costa Rica: breeds mostly: 300–800 m",
+   "key_sha256": "880bd1a0bd17c1578e627abfb3d8fd34ec53c0eb49555e56868c055003fe2a5c",
+   "note": "It keeps the hedge, number and unit of \"breeds mostly at […]\".",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s6"
+   ]
+  },
+  {
+   "bird": "Microchera albocoronata",
+   "fact": "alt-cri-top",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Costa Rica: breeds locally: up to 1,000 m",
+   "key_sha256": "05c8a179343039e905aa23ad8fc08dd466462bde0a27b0fd8b75dd6770c80350",
+   "note": "\"locally as high […]\" carries \"breeds locally: up to 1,000 m\".",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s6"
+   ]
+  },
+  {
+   "bird": "Microchera albocoronata",
+   "fact": "alt-wander",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Costa Rica: a few wander: about 1,400 m",
+   "key_sha256": "638586f44f523fb0485a3a5f5709b3260557fd76099b4ca82e81e5cd830882a5",
+   "note": "It keeps both \"a few individuals\" and \"to about 1,400 m\".",
+   "rests_on": [
+    "wp:Movement/p1/s1"
+   ]
+  },
+  {
+   "bird": "Microchera albocoronata",
+   "fact": "alt-pan",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Found in Panama: 600–1,650 m",
+   "key_sha256": "43b9c3a6833a2a373a0246d2b40c65ed4b6cd9464894ebc1a1f27ec543c3adbe",
+   "note": "This matches \"In Panama it […]\".",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s7"
+   ]
+  },
+  {
+   "bird": "Microchera albocoronata",
+   "fact": "hab3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "When breeding is over, Costa Rica’s snowcaps mostly move down to lower ground.",
+   "key_sha256": "4cbeaf79ac0018c73746e5936ecbd5ccb9d1e9e886f14e7cf1b28f58fee3ce36",
+   "note": "\"snowcaps mostly descend […]\" keeps its hedge \"mostly\".",
+   "rests_on": [
+    "wp:Movement/p1/s1"
+   ]
+  },
+  {
+   "bird": "Microchera albocoronata",
+   "fact": "food1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It looks for nectar at every height of its home, down in the understory and up in the canopy.",
+   "key_sha256": "56229f9634c9b8af6c8be34aa6190f1ca12d44cb5e76a557d96e002a675f3e19",
+   "note": "This matches \"forage for nectar […]\".",
+   "rests_on": [
+    "wp:Feeding/p1/s1"
+   ]
+  },
+  {
+   "bird": "Microchera albocoronata",
+   "fact": "food1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It typically takes the nectar from small flowers: those of trees, vines, shrubs and epiphytes.",
+   "key_sha256": "a3b1929fe83806ef4a7792b89b71424d792727e2368a60b50900cb23a12a0667",
+   "note": "It keeps \"typically\" and lists the same four plant kinds as \"small flowers of […]\".",
+   "rests_on": [
+    "wp:Feeding/p1/s3"
+   ]
+  },
+  {
+   "bird": "Microchera albocoronata",
+   "fact": "food2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Besides nectar, it picks arthropods off leaves.",
+   "key_sha256": "6e12579b1a0099ebef5916c5a8818421b21c4079c33848689556da9fa778d3f4",
+   "note": "\"glean arthropods from foliage\" carries \"picks arthropods off leaves\"; leaving out the males' hawking is not a fault.",
+   "rests_on": [
+    "wp:Feeding/p1/s4"
+   ]
+  },
+  {
+   "bird": "Microchera albocoronata",
+   "fact": "food2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Males catch small insects as well, by hawking: they start from a perch.",
+   "key_sha256": "d9fa4f969da25a6defa9e70871924dbcc1fe7045b45377bf3da887bb1f13c055",
+   "note": "This matches \"males take small […]\".",
+   "rests_on": [
+    "wp:Feeding/p1/s4"
+   ]
+  },
+  {
+   "bird": "Microchera albocoronata",
+   "fact": "clutch",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Eggs in a clutch: 2 eggs",
+   "key_sha256": "fe9bced6ae61a0eb00f5491c8528473f6b22423c65dd80b6dc5e924326c60627",
+   "note": "\"The clutch size […]\" gives the figure and its name.",
+   "rests_on": [
+    "wp:Breeding/p1/s5"
+   ]
+  },
+  {
+   "bird": "Microchera albocoronata",
+   "fact": "nest1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The female builds the nest: a small cup of plant down and scales of tree ferns, with some lichen and moss on its outside.",
+   "key_sha256": "634db457d856a65ce444635128168f7e826ae649352e706c476d221dbdf8a86a",
+   "note": "\"Females build a […]\" carries it. Leaving out the spiderweb is no fault.",
+   "rests_on": [
+    "wp:Breeding/p1/s3"
+   ]
+  },
+  {
+   "bird": "Microchera albocoronata",
+   "fact": "nest1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its place is typically 1.7 to 3 m up from the ground: a twig, or a vine that dangles.",
+   "key_sha256": "897523b5338088a7260431f56ef6c4036c3faacfea4f2ca1c69aacda130d5861",
+   "note": "\"typically placed on […] ... above the ground\" matches, and the hedge \"typically\" is kept.",
+   "rests_on": [
+    "wp:Breeding/p1/s4"
+   ]
+  },
+  {
+   "bird": "Microchera albocoronata",
+   "fact": "eggs1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "How long the eggs are sat on is not known, nor how long the young take to fledge.",
+   "key_sha256": "975d678eb6efac46df2604593b9536693868c6978f0789aeebdbf8b9a7248378",
+   "note": "\"the incubation period […]\" says the same.",
+   "rests_on": [
+    "wp:Breeding/p1/s5"
+   ]
+  },
+  {
+   "bird": "Microchera albocoronata",
+   "fact": "season",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "January to May is its breeding season in Costa Rica. For other lands the season has not been worked out.",
+   "key_sha256": "e0c4bc8dac92fe6083f16173b401f5c87b7de20055e9de76772ec43914e515a2",
+   "note": "\"In Costa Rica […]\" matches.",
+   "rests_on": [
+    "wp:Breeding/p1/s1"
+   ]
+  },
+  {
+   "bird": "Microchera albocoronata",
+   "fact": "beh1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "To court females, males gather at leks, up to six in a loose group.",
+   "key_sha256": "2831580d605534fc9bc82c08a70616c381604bd545556745defa37bfd1eb8070",
+   "note": "\"Males court females […]\" carries it, and \"up to\" is kept.",
+   "rests_on": [
+    "wp:Breeding/p1/s2"
+   ]
+  },
+  {
+   "bird": "Microchera albocoronata",
+   "fact": "beh1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "At the lek a male sings from his perch and chases other males.",
+   "key_sha256": "91f2e4119eb9c935d01b23c960807f0cfd654357bf3d4789b35074d3227f389d",
+   "note": "\"singing from a […]\" is said of the courting males at leks.",
+   "rests_on": [
+    "wp:Breeding/p1/s2"
+   ]
+  },
+  {
+   "bird": "Microchera albocoronata",
+   "fact": "beh2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The male’s song is a soft melody that sputters and warbles.",
+   "key_sha256": "76d93ef8f492d0a029f402223e4cc30499344885190c74b14d23c9a3b0734960",
+   "note": "\"a soft, sputtering […]\" is said of the male snowcap's song.",
+   "rests_on": [
+    "wp:Vocalization/p1/s1"
+   ]
+  },
+  {
+   "bird": "Microchera albocoronata",
+   "fact": "beh2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "One of its calls is a dry tsip, soft and high-pitched. In aggressive meetings it gives buzzy notes and chatters.",
+   "key_sha256": "234f2cc9a44ca7ee5ac49f6079a692a80a497e762f5c4b2bf8acd0972ec3044d",
+   "note": "\"One call is […]\" match.",
+   "rests_on": [
+    "wp:Vocalization/p1/s2"
+   ]
+  },
+  {
+   "bird": "Microchera albocoronata",
+   "fact": "which",
+   "kind": "say",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "All four lands are filled whole. Other sentences say less of two of them: they name southern Honduras and western Panama.",
+   "key_sha256": "29f493ef1a46fdb1f6a7a39f5ed9c606bd8c5e969babced066497acb49fe0ef4",
+   "note": "The four lands are filled whole by \"found in Costa […]\", and southern Honduras and western Panama are named. But the range sentence also limits Nicaragua (and Costa Rica, apart from a local Pacific slope) to \"the Caribbean slope\", so \"less of two of them\" may undercount. The line also does not show that western Panama comes with \"possibly\" in one of its sentences.",
+   "rests_on": [
+    "wp:lead/p1/s2",
+    "wp:Distribution_and_habitat/p1/s2",
+    "wp:Distribution_and_habitat/p1/s3"
+   ]
+  },
+  {
+   "bird": "Microchera albocoronata",
+   "fact": "rng0",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It is a bird of four lands: Honduras, Nicaragua, Costa Rica and Panama.",
+   "key_sha256": "16d0012770facd05fdf2c849baef3cd471d8a156406a11332037d742f13167b1",
+   "note": "\"It is found […]\" names exactly these four lands.",
+   "rests_on": [
+    "wp:lead/p1/s2"
+   ]
+  },
+  {
+   "bird": "Microchera albocoronata",
+   "fact": "rng1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The subspecies parvirostris lives further north than the other, and more widely. Its home is Central America’s Caribbean slope, from the south of Honduras by way of Nicaragua to Costa Rica; possibly it reaches the west of Panama too.",
+   "key_sha256": "bc358846c4b23b5b997afdb1d6810597e254bf18b608c0c2f6d874a30555e9ff",
+   "note": "\"more northerly and […]\" and \"from southern Honduras […]\" are kept, with the hedge \"possibly\".",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s2"
+   ]
+  },
+  {
+   "bird": "Microchera albocoronata",
+   "fact": "rng1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Here and there it also lives on the Pacific slope of Costa Rica.",
+   "key_sha256": "833b26c601d8b3f53905b6211c4c59bf412e8641774f04305a6f402d0d00e37b",
+   "note": "\"it also occurs […]\": \"here and there\" renders \"locally\".",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s2"
+   ]
+  },
+  {
+   "bird": "Microchera albocoronata",
+   "fact": "rng2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The other subspecies, albocoronata, lives in the west of Panama, on the Caribbean slope and on the Pacific one.",
+   "key_sha256": "08a755bcb617307b9685898fb005ccec5ca7451abbdd5c112017a90d93ef9007",
+   "note": "\"found on the […]\" matches the line.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s3"
+   ]
+  },
+  {
+   "bird": "Microchera albocoronata",
+   "fact": "con1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Nobody knows how many snowcaps there are. Their number is believed to be going down.",
+   "key_sha256": "224b06e2c7e4c4aceea0e53399e0f1607e70070940954e219d09e6c32080bc13",
+   "note": "\"population size is […]\" is kept, with the hedge \"believed\".",
+   "rests_on": [
+    "wp:Status/p1/s1"
+   ]
+  },
+  {
+   "bird": "Microchera albocoronata",
+   "fact": "con1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "No threat that is pressing right now has been identified.",
+   "key_sha256": "17c7d6bd3636ecb7dab3bcc3afd8d9594344367de15b1de91b5f851f2fabe8dc",
+   "note": "The ground says \"No immediate threats […]\". The line drops \"by the IUCN\" and so can read as a general claim, which sits uneasily beside the quoted \"severe deforestation threatens […]\".",
+   "rests_on": [
+    "wp:Status/p1/s2"
+   ]
+  },
+  {
+   "bird": "Microchera albocoronata",
+   "fact": "con2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It is common in places in Costa Rica. But severe loss of forest is a threat in many parts of the bird’s range.",
+   "key_sha256": "e78c0320a4b9c8147a83e0c6786f4eeff9d2c30ae87c00ff9ad7c758c1c5b5a0",
+   "note": "\"locally common\" and \"severe deforestation threatens […]\" are rendered faithfully.",
+   "rests_on": [
+    "wp:Status/p1/s3"
+   ]
+  },
+  {
+   "bird": "Microchera albocoronata",
+   "fact": "ff1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Spiderweb holds the nest together.",
+   "key_sha256": "a4833d5e0a865c7d9d86a0ba42f3280c238edb9c16c3c9ea492dd01803f7f5af",
+   "note": "\"bound with spiderweb\": the line leaves out the other materials, which is allowed.",
+   "rests_on": [
+    "wp:Breeding/p1/s3"
+   ]
+  },
+  {
+   "bird": "Microchera albocoronata",
+   "fact": "ff2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A male defends the places where he feeds against other snowcaps. But he gives way to larger hummingbirds.",
+   "key_sha256": "c73737e6b6b37ada611add764313834209d1684bb335006ca679b999b97d2efe",
+   "note": "\"Males defend feeding […]\" matches the line.",
+   "rests_on": [
+    "wp:Feeding/p1/s2"
+   ]
+  },
+  {
+   "bird": "Microchera albocoronata",
+   "fact": "ff3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A young male looks like a grown female, but has a thin white line over his eye as well. Bit by bit, his whitish underside turns purplish black.",
+   "key_sha256": "0b11233beabcaeb7dd173cd80cc2c36976dbe795cc0f6617db9c993fbb9756bf",
+   "note": "\"like the adult […]\" matches the line.",
+   "rests_on": [
+    "wp:Description/p1/s11"
+   ]
+  },
+  {
+   "bird": "Microchera albocoronata",
+   "fact": "nam1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It is one of the hummingbirds known as the “emeralds”.",
+   "key_sha256": "1fffd911df8ac7a9b8fc90f9f2e64bc9648254360800f1080647b8083c20ebd3",
+   "note": "The ground says it is \"a species […]\"\", which the line restates.",
+   "rests_on": [
+    "wp:lead/p1/s1"
+   ]
+  },
+  {
+   "bird": "Microchera albocoronata",
+   "fact": "nam2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "There are two subspecies: albocoronata and parvirostris.",
+   "key_sha256": "f7668fd7b529177a8cb035afd41c3aba0f1c2f59f047b05a1e686996d3673753",
+   "note": "The ground says \"two subspecies, the […]\".",
+   "rests_on": [
+    "wp:Taxonomy_and_systematics/p1/s1"
+   ]
+  },
+  {
+   "bird": "Microchera albocoronata",
+   "fact": "nam2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "When first described, albocoronata was named Mellisuga albo-coronata, and parvirostris was named Panychlora parvirostris.",
+   "key_sha256": "0f82d8b3d5b7c9d1b7c17498e95c6d1c8bb06c18dbe9593d624188cab2e9bbc5",
+   "note": "The ground says \"The nominate was […]\".",
+   "rests_on": [
+    "wp:Taxonomy_and_systematics/p1/s1",
+    "wp:Taxonomy_and_systematics/p1/s2"
+   ]
+  },
+  {
+   "bird": "Microchera albocoronata",
+   "fact": "nf-span",
+   "kind": "none",
+   "round": "601",
+   "verdict": "true",
+   "line": "Looked for, and not found: a wingspan. Read for it: Wikipedia, “Snowcap”, the revision of 5 October 2025: no sentence, list, table or caption gives one. Wikidata, item Q524681, as it stood on 14 November 2026: no wingspan.",
+   "key_sha256": "673401cc46014be1ac08377e6245704c331c9611988ef37ba355271e205898cf",
+   "note": "No sentence, list, box row or caption of the article gives a wingspan; the article gives only length (6.5 to 7 cm) and weight. Wikidata has no P2050 statement, only status, litter size, mass and a range map."
+  },
+  {
+   "bird": "Microchera albocoronata",
+   "fact": "note-1",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "Three rows are from Costa Rica. Its wanderers are a few birds that climb above the zone where they breed, once breeding is over.",
+   "key_sha256": "f43b7ac0ce0d2d597f8213284853645e41f7b0e5b94932ba8a3d466ad1485f74",
+   "note": "Three of the four rows are Costa Rica's. The Movement sentence says that after breeding \"a few individuals […]\", which the line follows.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s6",
+    "wp:Distribution_and_habitat/p1/s6",
+    "wp:Movement/p1/s1",
+    "wp:Distribution_and_habitat/p1/s7"
+   ]
+  },
+  {
+   "bird": "Microchera albocoronata",
+   "fact": "note-2",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "Filled only for sentences of Wikipedia’s: the four lands of the first line below, each filled whole. The other lines place the bird in parts of them: the south of Honduras, the west of Panama and, for one subspecies, the Caribbean slope. Central America is filled in these four lands only.",
+   "key_sha256": "17d2d17009a47606b2f30465ed0edb63ca6e3c5063f62e3a72f94cd93d15ae0e",
+   "note": "The lead sentence names the four lands with no hedge. The distribution sentences name \"southern Honduras\", \"western Panama\" and, for parvirostris, \"the Caribbean slope […]\"; the note may leave out that albocoronata also uses both slopes of western Panama. Only the four lands are filled.",
+   "rests_on": [
+    "wp:lead/p1/s2",
+    "wp:lead/p1/s2",
+    "wp:lead/p1/s2",
+    "wp:lead/p1/s2",
+    "wp:lead/p1/s2",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s2",
+    "wp:Distribution_and_habitat/p1/s2",
+    "wp:Distribution_and_habitat/p1/s3"
+   ]
+  },
+  {
+   "bird": "Microchera albocoronata",
+   "fact": "map-1",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Honduras” is filled and listed under “Lives”, for these words of Wikipedia’s: “Honduras”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "67e9c04069d97395378ba972499360e87ece542e7247a3d00c4c5fdfbc50b859",
+   "note": "\"It is found […]\" names Honduras as a place of the bird, without a hedge.",
+   "rests_on": [
+    "wp:lead/p1/s2"
+   ]
+  },
+  {
+   "bird": "Microchera albocoronata",
+   "fact": "map-2",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Nicaragua” is filled and listed under “Lives”, for these words of Wikipedia’s: “Nicaragua”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "3d2ef84f253eed8b03fe2ebc4aa2d266ee0837a8c68695ada7fc0b22a46944d3",
+   "note": "\"It is found […]\" names Nicaragua as a place of the bird, without a hedge.",
+   "rests_on": [
+    "wp:lead/p1/s2"
+   ]
+  },
+  {
+   "bird": "Microchera albocoronata",
+   "fact": "map-3",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Costa Rica” is filled and listed under “Lives”, for these words of Wikipedia’s: “Costa Rica”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "a50f3fcc25c2a1a524e53db539082a00fbea2a62a837b8bb7a8d5ed0d8b3799a",
+   "note": "\"It is found […]\" names Costa Rica as a place of the bird, without a hedge.",
+   "rests_on": [
+    "wp:lead/p1/s2"
+   ]
+  },
+  {
+   "bird": "Microchera albocoronata",
+   "fact": "map-4",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Panama” is filled and listed under “Lives”, for these words of Wikipedia’s: “Panama”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "917ca9e4df355f8011858e86307f3726fb562930c633e05aa308c9dbd38d78be",
+   "note": "\"It is found […]\" names Panama as a place of the bird, without a hedge.",
+   "rests_on": [
+    "wp:lead/p1/s2"
+   ]
+  },
+  {
+   "bird": "Microchera albocoronata",
+   "fact": "status-read-1",
+   "kind": "status",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wikidata gives this bird the Red List status “least concern” (from the Red List’s edition of 2021). The sentence of Wikipedia’s given as the ground states no other Red List status of the bird, and no newer year for its Red List status: the page need not show it beside Wikidata’s.",
+   "key_sha256": "10d1b070a9c7b728d417270fe62a2e7da941810b9a84c74c13b8c926e2d030e3",
+   "note": "The sentence says the IUCN assessed it as \"of Least Concern\" and gives no year. No other or newer Red List status is stated.",
+   "rests_on": [
+    "wp:Status/p1/s1"
+   ]
+  },
+  {
+   "bird": "Microchera albocoronata",
+   "fact": "status-read-2",
+   "kind": "status",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wikidata gives this bird the Red List status “least concern” (from the Red List’s edition of 2021). The sentence of Wikipedia’s given as the ground states no other Red List status of the bird, and no newer year for its Red List status: the page need not show it beside Wikidata’s.",
+   "key_sha256": "2a85e267f47bb885ae04aa10ff2c92d097bf3f3be5a37312815f12708681bbd8",
+   "note": "\"No immediate threats […]\" states no Red List status and no year, so it states none other than Wikidata's.",
+   "rests_on": [
+    "wp:Status/p1/s2"
+   ]
+  },
+  {
+   "bird": "Microchera albocoronata",
+   "fact": "label-1",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "The white cap",
+   "key_sha256": "9f71ab27a15927924f454fd2c157373d4b5faee4e219dcf6da9f312d6e2f2eaf",
+   "note": "\"Adult males of […]\" carries a title about the white cap.",
+   "rests_on": [
+    "wp:lead/p1/s1",
+    "wp:Description/p1/s3",
+    "wp:Description/p1/s3"
+   ]
+  },
+  {
+   "bird": "Microchera albocoronata",
+   "fact": "label-2",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Size and look",
+   "key_sha256": "b0d94a8bcb1e6d8f92ec77757d718d88291e3a4693ca96d6e3889b4ff8a777f1",
+   "note": "What stands under the title is the length (6.5 to 7 cm), the weight (about 2.7 g) and the plumage, bill and legs of both sexes, all from the given sentences. \"Size and look\" claims nothing more.",
+   "rests_on": [
+    "wp:Description/p1/s1",
+    "wp:Description/p1/s1",
+    "wp:Taxonomy_and_systematics/p1/s1",
+    "wp:Description/p1/s4",
+    "wp:Description/p1/s5",
+    "wp:Description/p1/s7",
+    "wp:Description/p1/s8",
+    "wp:Description/p1/s9",
+    "wp:Description/p1/s10",
+    "wp:Description/p1/s2"
+   ]
+  },
+  {
+   "bird": "Microchera albocoronata",
+   "fact": "label-3",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the game card, the nest is:",
+   "key_sha256": "7c898c1255a350f6cd7d997a6327e4a4e6ba263f20230c077e2a8f5872644889",
+   "note": "The game card prints \"nest: none\", and the label only introduces that.",
+   "rests_on": [
+    "card:nest"
+   ]
+  },
+  {
+   "bird": "Microchera albocoronata",
+   "fact": "label-4",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "From the male’s song, in Wikipedia’s letters",
+   "key_sha256": "b35600e8a58d6f556c6049b638403adf9103247f8517d1884cc95ff5fd5e0638",
+   "note": "\"tsitsup tsitsup tsitsup\" stands word for word in the article's rendering of \"The male snowcap's song\". So \"From the male's song\" is right.",
+   "rests_on": [
+    "wp:Vocalization/p1/s1"
+   ]
+  },
+  {
+   "bird": "Microchera albocoronata",
+   "fact": "which",
+   "kind": "say",
+   "round": "602",
+   "verdict": "doubt",
+   "line": "All four lands are filled whole, though other sentences say less of each. For one subspecies they name the Caribbean slope, from Honduras’s south through Nicaragua to Costa Rica, some places on the Pacific slope of Costa Rica and, with a “possibly”, Panama’s west. For the other they name western Panama.",
+   "key_sha256": "dee5eaca7fe7a43283fbdd153a65b7791aeaff3617cbc4e5b0554c439557897b",
+   "note": "The sentence 'It is found […]' names no subspecies. Only the nominate is named ('Caribbean and Pacific […]'), so the grounds do not carry the line's 'for one subspecies'. The rest matches: the four lands filled, 'possibly', and 'locally' rendered as 'some places'.",
+   "rests_on": [
+    "wp:lead/p1/s2",
+    "wp:Distribution_and_habitat/p1/s2",
+    "wp:Distribution_and_habitat/p1/s3"
+   ]
+  },
+  {
+   "bird": "Microchera albocoronata",
+   "fact": "con1b",
+   "kind": "say",
+   "round": "602",
+   "verdict": "true",
+   "line": "The IUCN has identified no threat that is pressing right now.",
+   "key_sha256": "c50aae42e487d20ba8b111899f7949e2e4621e79394f132a54e76a4acf38c5b0",
+   "note": "'No immediate threats […]' is restated faithfully.",
+   "rests_on": [
+    "wp:Status/p1/s2"
+   ]
+  },
+  {
+   "bird": "Microchera albocoronata",
+   "fact": "which",
+   "kind": "say",
+   "round": "603",
+   "verdict": "true",
+   "line": "All four lands are filled whole, though other sentences say less of each. For the subspecies parvirostris they name the Caribbean slope, from Honduras’s south through Nicaragua to Costa Rica, some places on the Pacific slope of Costa Rica and, with a “possibly”, Panama’s west. For the subspecies albocoronata they name western Panama.",
+   "key_sha256": "b8acc7a4bc7db60921df644cabd19a0991983c80bfce3c2be814074245955124",
+   "note": "The map fills all four lands, as the legend shows and as \"It is found […]\" states. The line matches the subspecies sentences: \"Caribbean slope … from southern Honduras […]\" (rendered as \"some places\") and \"slopes of western Panama\", with the hedge \"possibly\" kept.",
+   "rests_on": [
+    "wp:lead/p1/s2",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s2",
+    "wp:Distribution_and_habitat/p1/s3"
+   ]
+  },
+  {
+   "bird": "Microchera albocoronata",
+   "fact": "beh2b",
+   "kind": "say",
+   "round": "620",
+   "verdict": "true",
+   "line": "One of its calls is soft, high-pitched and dry. In aggressive meetings it chatters and gives buzzy notes.",
+   "key_sha256": "fda6b368d5230ffec3133332326bcdaa8abfdc6edc8e5410fd974bc09581d5e5",
+   "note": "The grounds say: one call is […]\". The line keeps \"one\" as \"one of its calls\", drops only the word \"tsip\", and calls the interactions \"meetings\", which adds nothing.",
+   "rests_on": [
+    "wp:Vocalization/p1/s2"
+   ]
+  }
+ ]
+}

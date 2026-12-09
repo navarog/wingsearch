@@ -1,0 +1,65 @@
+{
+ "bird": "Anthus correndera",
+ "fills": [
+  {
+   "area": "ARG",
+   "kind": "lives",
+   "words": "Argentina",
+   "fact": "map1"
+  },
+  {
+   "area": "CHL",
+   "kind": "lives",
+   "words": "Chili",
+   "fact": "map2"
+  },
+  {
+   "area": "PRY",
+   "kind": "lives",
+   "words": "Paraguay",
+   "fact": "map3"
+  },
+  {
+   "area": "BOL",
+   "kind": "lives",
+   "words": "Bolivia",
+   "fact": "mapw1",
+   "source": "wikipedia"
+  },
+  {
+   "area": "BRA",
+   "kind": "lives",
+   "words": "Brazil",
+   "fact": "mapw2",
+   "source": "wikipedia"
+  },
+  {
+   "area": "FLK",
+   "kind": "lives",
+   "words": "Falkland Islands",
+   "fact": "mapw3",
+   "source": "wikipedia"
+  },
+  {
+   "area": "PER",
+   "kind": "lives",
+   "words": "Peru",
+   "fact": "mapw4",
+   "source": "wikipedia"
+  },
+  {
+   "area": "URY",
+   "kind": "lives",
+   "words": "Uruguay",
+   "fact": "mapw5",
+   "source": "wikipedia"
+  }
+ ],
+ "not_drawn": [
+  {
+   "words": "Patagonia",
+   "why": "the name of a region, not of a country; the book lists it beside Argentina and Chili",
+   "fact": "nd1"
+  }
+ ]
+}

@@ -211,6 +211,19 @@ need ImageMagick, `cwebp` and OpenCV, and are the least load-bearing thing here.
 | `index-extra-assets.sh` | regenerate `extra-assets.json` (every pack the site has) and `src/ai-pack/pictures.json` (the pack only a local build has) from the `.webp` files; checked in CI by `test/extra-assets.test.mjs` |
 | `ai-bird-art/` | made the AI-generated pictures in `src/assets/cards/birds-diffusion/`, which the public site does not have (a local build does: `npm run start:ai-pack`); has its own `requirements.txt` |
 
+One tool here is of another kind. `pwa-icons.mjs` makes the icons of the installed app (the
+manifest's four and the `apple-touch-icon` for iOS) from the logo file,
+`src/assets/icons/pwa/original.png`, by plain compositing on the manifest's `background_color`.
+It needs Node and `pngjs` and nothing else, and gives the same bytes on every machine:
+
+```bash
+node scripts/images/pwa-icons.mjs           # writes the five files into src/assets/icons/pwa/
+node scripts/images/pwa-icons.mjs --check   # writes nothing; names a file that is not what it makes
+```
+
+Run it after a change of the logo file, of the manifest's `background_color` or of the table at
+its top, and commit the files; `test/pwa-icons.test.mjs` holds them to what it makes.
+
 ## [plates/](plates/) — the historical plates
 
 The art pack behind "Historical plates" in the "Bird display" select: public-domain plates from
@@ -311,6 +324,16 @@ browser tests on pictures of each map. `with-sources.py` needs the pinned source
 and so is `add-labels.py`, which adds the fixed words of the pages to the translation workbooks and
 needs the spreadsheet packages. **Every statement needs its record**:
 [bird-side/README.md](bird-side/README.md) has the rule, the checks and where each runs.
+
+[bird-side/sightings/](bird-side/sightings/) is the map of recorded sightings that a bird's page can
+show in one frame with its range map: `sightings.py` draws every bird's map from one download of GBIF's
+counts, which the site's owner makes (no program here asks GBIF for anything), and
+`sightings_take_in.py <run>` is the one way the maps come into the repository
+(`bird-side/sightings/record/`, `src/assets/data/bird-sightings/`). The tool's tests, the way in's and
+`sightings_check.py` run in CI, inside `npm run test:data` (`test/bird-sightings.test.mjs`), in plain
+Python on made-up counts, which never come in. No bird has a map yet.
+[bird-side/sightings/README.md](bird-side/sightings/README.md) is the guide, and `RULES.md` beside it
+says what a map rests on.
 
 ## [bird-art/](bird-art/) — pictures players sent
 

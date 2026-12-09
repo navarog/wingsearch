@@ -1,0 +1,48 @@
+{
+ "schema": "bird-side/1",
+ "scientific": "Ketupa blakistoni",
+ "common": "Giant Fish Owl",
+ "card": {
+  "id": 457,
+  "common": "Giant Fish Owl",
+  "set": "promoAsia",
+  "points": 8.0,
+  "wingspan_cm": 180,
+  "egg_limit": 2.0,
+  "nest": "cavity",
+  "habitats": [
+   "forest",
+   "wetland"
+  ],
+  "food": {
+   "fish": 3
+  },
+  "food_or": false,
+  "food_alt": false,
+  "continents": [
+   "Asia"
+  ],
+  "fact_line": "Also called Blakiston’s fish owl, this endangered species is the largest of all extant owls.",
+  "power": "Draw 1 new bonus card. You may discard 1 bonus card to cache 3 [fish] from the supply on this bird.",
+  "color": "white",
+  "predator": false,
+  "from": "the site’s repository (github.com/navarog/wingsearch), src/assets/data/master.json at commit a9ccdc7 of its master branch (4 Dec 2026, 18:32 UTC)"
+ },
+ "names": [],
+ "headings": [],
+ "items": [],
+ "book": "none",
+ "look": {
+  "file": "look/Ketupa blakistoni.json",
+  "result": "a line set as a heading carries the name: read the leaf",
+  "volumes_searched": 42,
+  "volumes_not_searched": 0,
+  "headings_found": 5,
+  "lines_to_read": 15,
+  "read_by_a_person": "The look names no heading of the bird. The leaves it names carry other fish-owls: Blanford 1895, leaves 292 to 294 (“1164. Ketupa zeylonensis. The Brown Fish-Owl.”, “1165. Ketupa flavipes. The Tawny Fish-Owl.”, “1166. Ketupa javanensis. The Malay Fish-Owl.”), Legge 1880, volume 1, leaf 193 (“KETUPA CEYLONENSIS. (THE BROWN FISH-OWL.)”); the group's heading “OWLS.” (mcgregor1909, leaf 271); headings of the genera Ketupa and Bubo over other birds. No account of the bird in a held book."
+ },
+ "page": {},
+ "left_out": [],
+ "dropped": [],
+ "uses": []
+}

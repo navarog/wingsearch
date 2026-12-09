@@ -1,0 +1,26 @@
+{
+ "bird": "Petroica australis",
+ "files": {
+  "sections/wikipedia/South_Island_robin.html": {
+   "url": "https://en.wikipedia.org/wiki/South_Island_robin",
+   "fetched": "2026-12-07T12:43:26Z",
+   "bytes": 250139,
+   "sha256": "922b1f5019652bf973e28a07c1f98a3c2832b4b34c1ddf782b098dd1a9d0eda1",
+   "licence": "CC BY-SA 4.0"
+  },
+  "sections/wikidata/Q1051396.json": {
+   "url": "https://www.wikidata.org/wiki/Special:EntityData/Q1051396.json",
+   "fetched": "2026-12-05T03:06:19Z",
+   "bytes": 120930,
+   "sha256": "f7e6dae6a8f2f4e4a65d98db44c33754850164b78cb85b1c3d8ae990fa4f1c1c",
+   "licence": "CC0 1.0"
+  },
+  "sections/wikidata/Q1051396.html": {
+   "url": "https://www.wikidata.org/wiki/Q1051396",
+   "fetched": "2026-12-07T12:44:02Z",
+   "bytes": 439480,
+   "sha256": "2238ecd8bf2543cb3c3ab15b57ee677568a9ce12db0857e53a1fc92dce23d960",
+   "licence": "CC0 1.0"
+  }
+ }
+}

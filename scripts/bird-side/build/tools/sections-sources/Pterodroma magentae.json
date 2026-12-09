@@ -1,0 +1,26 @@
+{
+ "bird": "Pterodroma magentae",
+ "files": {
+  "sections/wikipedia/Magenta_petrel.html": {
+   "url": "https://en.wikipedia.org/wiki/Magenta_petrel",
+   "fetched": "2026-12-07T12:45:51Z",
+   "bytes": 138498,
+   "sha256": "1bb628e8eb3fddfc5ab547e34ee3d53c320ea1995c23bdef01db6337d90ef585",
+   "licence": "CC BY-SA 4.0"
+  },
+  "sections/wikidata/Q1266122.json": {
+   "url": "https://www.wikidata.org/wiki/Special:EntityData/Q1266122.json",
+   "fetched": "2026-12-05T05:48:10Z",
+   "bytes": 129105,
+   "sha256": "6f2209ffed1f01799611fb31f05ad254cb5d72f54caf00bc5a7a2f3a535b801d",
+   "licence": "CC0 1.0"
+  },
+  "sections/wikidata/Q1266122.html": {
+   "url": "https://www.wikidata.org/wiki/Q1266122",
+   "fetched": "2026-12-07T12:46:17Z",
+   "bytes": 467735,
+   "sha256": "1cb7cfcda280a76cd30e311466ea3b9cadbede820270371daec5bae60e1de42b",
+   "licence": "CC0 1.0"
+  }
+ }
+}

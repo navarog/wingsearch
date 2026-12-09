@@ -22,9 +22,9 @@ describe('Fan Art Pack', () => {
     })
   })
 
-  // 41 birds have a different code in the two columns; the 41st is the Great Crested Grebe, below.
-  it('turns the beak another way on 40 birds', () => {
-    expect(birds.filter(fanArtBeakDiffers).length).toBe(40)
+  // 40 birds have a different code in the two columns; the 40th is the Great Crested Grebe, below.
+  it('turns the beak another way on 39 birds', () => {
+    expect(birds.filter(fanArtBeakDiffers).length).toBe(39)
   })
 
   it("knows Abbott's Booby faces left on its regular card and right on its Fan Art card", () => {

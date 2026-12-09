@@ -1,0 +1,707 @@
+{
+ "bird": "Actitis hypoleucos",
+ "slug": "common-sandpiper",
+ "name": "Common Sandpiper",
+ "sources": {
+  "wikipedia": "Common_sandpiper",
+  "wikidata": "Q18850"
+ },
+ "why": [
+  "The article marks the bird out by how it moves: a flight on stiff wings low over water, and a tail that pumps while it feeds. So the lead is those two movements, with the sister species beside them; the page has no picture, because the packet names no figure of the book.",
+  "The article is short (29 sentences), so the page is thin and has no part on habitat. The 1865 book is an account of the bird as its writer knew it in Australia; he had come to believe it the same as Europe’s Common Sandpiper, and his words are told as his. The map takes Europe, Africa, China, Japan and the British Islands from the book, and two winter lands from the article."
+ ],
+ "parts": [
+  {
+   "part": "lead",
+   "title": "Stiff wings and a pumping tail",
+   "tiles": [
+    {
+     "line": {
+      "id": "lead1",
+      "say": "It flies low over the water on stiff wings: a flight that marks this bird out.",
+      "on": [
+       "wp:Behaviour_and_ecology/p1/s3"
+      ]
+     },
+     "big": true
+    },
+    {
+     "line": {
+      "id": "lead2",
+      "say": "As it looks for food it pumps its tail and thrusts its head. Such movements are typical of both birds of its genus, Actitis.",
+      "on": [
+       "wp:Relationship_to_humans/p1/s3",
+       "wp:lead/p1/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "lead3",
+      "say": "It is a small wader. Its genus, Actitis, holds just two birds: this one and its sister species from America, the Spotted Sandpiper.",
+      "on": [
+       "wp:lead/p1/s1",
+       "wp:lead/p1/s2"
+      ]
+     },
+     "more": {
+      "id": "lead3b",
+      "say": "Each of the two takes the other’s place in its own part of the world.",
+      "on": [
+       "wp:lead/p1/s3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "lead4",
+      "say": "Out of breeding plumage it looks very much like that sister, which is slightly larger. Its legs and feet are darker, and the pattern on its wing, seen in flight, is crisper: that tends to give it away.",
+      "on": [
+       "wp:Description/p2/s1",
+       "wp:Description/p2/s2"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "size",
+   "title": "Size and look",
+   "tiles": [
+    {
+     "ruler": {
+      "rows": [
+       {
+        "label": "Length of an adult",
+        "stat": {
+         "id": "len",
+         "fig": "18–20",
+         "unit": "cm",
+         "as": "18–20 cm",
+         "on": [
+          "wp:Description/p1/s1"
+         ]
+        }
+       },
+       {
+        "label": "Its wings, spread",
+        "kind": "span",
+        "stat": {
+         "id": "span",
+         "fig": "32–35",
+         "unit": "cm",
+         "as": "32–35 cm",
+         "on": [
+          "wp:Description/p1/s1"
+         ]
+        }
+       }
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "span-wd",
+      "say": "Wikidata gives a smaller wingspan: 0.273 metre.",
+      "on": [
+       "wd:P2050",
+       "wp:Description/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "look1",
+      "say": "Its upper side is greyish-brown and its underside white. The bill is pale at the base and dark at the tip; the short legs and feet are dark yellowish.",
+      "on": [
+       "wp:Description/p1/s2"
+      ]
+     },
+     "more": {
+      "id": "look1b",
+      "say": "An 1865 book calls the grown bird’s upper side pale glossy or bronzy brown, with irregular dark brown bars across each feather.",
+      "on": [
+       "look1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "look2",
+      "say": "In winter plumage it is duller, and the bars on its wings show more, though still only from close by. Young birds are barred more heavily above, and their wing feathers have buff edges.",
+      "on": [
+       "wp:Description/p1/s3",
+       "wp:Description/p1/s4"
+      ]
+     },
+     "more": {
+      "id": "look2b",
+      "say": "The 1865 book says male and female are exactly alike in colour and differ little in size; it has the young barred or freckled with darker brown above.",
+      "on": [
+       "look2"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "food",
+   "tiles": [
+    {
+     "tiles": [
+      {
+       "icon": "delapouite/flying-beetle",
+       "word": {
+        "id": "eat1",
+        "wpw": "wp:Feeding/p1/s1",
+        "from": "insects"
+       }
+      },
+      {
+       "icon": "delapouite/shrimp",
+       "word": {
+        "id": "eat2",
+        "wpw": "wp:Feeding/p1/s1",
+        "from": "crustaceans"
+       }
+      }
+     ],
+     "tiles_note": "A flying beetle stands for “insects”, a shrimp for “crustaceans”."
+    },
+    {
+     "line": {
+      "id": "food1",
+      "say": "It hunts by sight, in shallow water or on the ground. What it picks up is small: insects and crustaceans, for example, and other invertebrates.",
+      "on": [
+       "wp:Feeding/p1/s1"
+      ]
+     },
+     "more": {
+      "id": "food1b",
+      "say": "Insects may even be caught on the wing.",
+      "on": [
+       "wp:Feeding/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "food2",
+      "say": "An 1865 book names aquatic insects and molluscs with very small shells as its food.",
+      "on": [
+       "food2"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "nesting",
+   "tiles": [
+    {
+     "figs": [
+      {
+       "kicker": "Eggs in a clutch",
+       "stat": {
+        "id": "clutch",
+        "word": "nest1",
+        "from": "four",
+        "to": "four"
+       },
+       "whose": "An 1865 book’s word, for the bird in Europe."
+      }
+     ]
+    },
+    {
+     "line": {
+      "id": "nest1",
+      "say": "The nest is on the ground, close to fresh water.",
+      "on": [
+       "wp:Breeding/p1/s1"
+      ]
+     },
+     "more": {
+      "id": "nest1b",
+      "say": "In Europe, says an 1865 book, it makes a slight nest in a tuft of rushes at the edge of a stream.",
+      "on": [
+       "nest1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "eggs1",
+      "say": "The 1865 book calls the eggs large and pointed.",
+      "on": [
+       "nest1"
+      ]
+     }
+    },
+    {
+     "card": {
+      "id": "card-nest",
+      "card": "nest"
+     },
+     "label": "On the game card, the nest is:"
+    }
+   ]
+  },
+  {
+   "part": "behaviour",
+   "tiles": [
+    {
+     "line": {
+      "id": "beh1",
+      "say": "It is usually met alone, and now and then in a small group. Around migration, or at roosts in the breeding season, bigger flocks sometimes come together.",
+      "on": [
+       "wp:Behaviour_and_ecology/p1/s1"
+      ]
+     },
+     "more": {
+      "id": "beh1b",
+      "say": "Only seldom does it join a flock of mixed species.",
+      "on": [
+       "wp:Behaviour_and_ecology/p1/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "beh3",
+      "say": "Birds that have stopped in the Palau region leave for their breeding grounds around April’s last week to May’s first.",
+      "on": [
+       "wp:Distribution_and_migration/p1/s2",
+       "wp:Distribution_and_migration/p1/s3"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "range",
+   "map": {
+    "fills": [
+     {
+      "area": "con-europe",
+      "kind": "breeds",
+      "word": {
+       "id": "map1",
+       "word": "nest1",
+       "from": "In Europe this species makes its slight nest",
+       "to": "In Europe this species makes its slight nest"
+      }
+     },
+     {
+      "area": [
+       "GBR",
+       "IRL"
+      ],
+      "kind": "lives",
+      "word": {
+       "id": "map2",
+       "word": "range3",
+       "from": "those killed in the British Islands",
+       "to": "those killed in the British Islands"
+      }
+     },
+     {
+      "area": "con-africa",
+      "kind": "lives",
+      "word": {
+       "id": "map3",
+       "word": "range3",
+       "from": "very generally distributed over Africa from north to south",
+       "to": "very generally distributed over Africa from north to south"
+      }
+     },
+     {
+      "area": [
+       "CHN",
+       "JPN"
+      ],
+      "kind": "lives",
+      "word": {
+       "id": "map4",
+       "word": "range3",
+       "from": "specimens from China, Japan",
+       "to": "specimens from China, Japan"
+      }
+     }
+    ],
+    "not_drawn": [
+     {
+      "word": {
+       "id": "nd1",
+       "word": "range3",
+       "from": "the Indian Islands",
+       "to": "the Indian Islands"
+      },
+      "why": "a group of islands named as a whole; no area of the map’s set has that name"
+     },
+     {
+      "word": {
+       "id": "nd2",
+       "word": "range4",
+       "from": "appears to be almost universally distributed over the Old World",
+       "to": "appears to be almost universally distributed over the Old World"
+      },
+      "why": "the book says only that it appears so, and “almost”; and the Old World is no area of the map’s set"
+     },
+     {
+      "word": {
+       "id": "nd3",
+       "word": "range2",
+       "from": "if so, the species is an inhabitant of nearly every country of the world",
+       "to": "if so, the species is an inhabitant of nearly every country of the world"
+      },
+      "why": "said under an “if so” and with a “nearly”; the words name no country"
+     },
+     {
+      "word": {
+       "id": "nd4",
+       "word": "range1",
+       "from": "every colony, with the exception of that on the north coast",
+       "to": "every colony, with the exception of that on the north coast"
+      },
+      "why": "colonies that the words do not name; no area of the map’s set has such a name"
+     },
+     {
+      "word": {
+       "id": "nd5",
+       "word": "habitat1",
+       "from": "at Swan River and at Port Essington",
+       "to": "at Swan River and at Port Essington"
+      },
+      "why": "two places where one man observed the bird, by their names a river and a port; no area of the map’s set has either name"
+     }
+    ]
+   },
+   "which": {
+    "id": "which",
+    "say": "Europe and Africa are each filled whole. The British Islands lie in Europe and are marked “Lives”, since the book’s words on them say no more; China and Japan are filled for specimens its writer compared. The book also names the Indian Islands, the Old World, the colonies, Swan River and Port Essington: no fill is made for these words.",
+    "on": [
+     "nest1",
+     "range3",
+     "range4",
+     "range2",
+     "range1",
+     "habitat1"
+    ]
+   },
+   "map_wikipedia": [
+    {
+     "area": "sub-southern-asia",
+     "kind": "winters",
+     "rule": "named",
+     "word": {
+      "id": "mapw1",
+      "wpw": "wp:Distribution_and_migration/p1/s1",
+      "from": "southern Asia"
+     }
+    },
+    {
+     "area": "AUS",
+     "kind": "winters",
+     "rule": "named",
+     "word": {
+      "id": "mapw2",
+      "wpw": "wp:Distribution_and_migration/p1/s1",
+      "from": "Australia"
+     }
+    }
+   ],
+   "map_note": {
+    "text": "Europe, the British Islands, Africa, China and Japan are filled from a book of 1865; Southern Asia and Australia, as “Winters”, for a sentence of Wikipedia’s. The first line below has the bird breed in most of Asia’s temperate and subtropical parts too, and has it in Africa in winter: of Asia only China, Japan and Southern Asia are filled, and Africa is marked “Lives”, as the book has it. Palau is not filled.",
+    "of": [
+     "map1",
+     "map2",
+     "map3",
+     "map4",
+     "mapw1",
+     "mapw2",
+     "rng1",
+     "rng1b"
+    ]
+   },
+   "tiles": [
+    {
+     "line": {
+      "id": "rng1",
+      "say": "It breeds across most of the temperate and subtropical parts of Asia and Europe. For the winter it moves to Australia, Africa and the south of Asia.",
+      "on": [
+       "wp:Distribution_and_migration/p1/s1"
+      ]
+     },
+     "more": {
+      "id": "rng1b",
+      "say": "Palau, in Micronesia, lies on the eastern edge of the route it takes; there hundreds may gather for a rest on the way.",
+      "on": [
+       "wp:Distribution_and_migration/p1/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "rng2",
+      "say": "A book of 1865 on the birds of Australia says it is spread very generally over Africa, from north to south, and that specimens from China, Japan and the Indian Islands are exactly like those killed in the British Islands.",
+      "on": [
+       "range3"
+      ]
+     },
+     "more": {
+      "id": "rng2b",
+      "say": "To its writer the bird appeared to be found almost everywhere in the Old World. If it is the same as Europe’s Common Sandpiper, as he had come to believe, then it lives in nearly every country of the world, he wrote.",
+      "on": [
+       "range4",
+       "range2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "rng3",
+      "say": "The writer of the book on Australia’s birds had seen specimens from every colony except the one on the north coast, but could not say in which the bird was most plentiful.",
+      "on": [
+       "range1"
+      ]
+     },
+     "more": {
+      "id": "rng3b",
+      "say": "He never met it himself on his travels. Gilbert, he writes, observed it at Swan River and at Port Essington.",
+      "on": [
+       "habitat1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "conservation",
+   "tiles": [
+    {
+     "status": {
+      "id": "status",
+      "wd": "P141"
+     }
+    },
+    {
+     "line": {
+      "id": "con1",
+      "say": "The bird is common and widespread. That is the reason for its rank of least concern, says Wikipedia’s article.",
+      "on": [
+       "wp:Conservation/p1/s1"
+      ]
+     },
+     "more": {
+      "id": "con1b",
+      "say": "Some Australian states, though, count it as a vulnerable species.",
+      "on": [
+       "wp:Conservation/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "con2",
+      "say": "It is one of the birds covered by AEWA, an agreement to conserve the migratory waterbirds of Africa and Eurasia.",
+      "on": [
+       "wp:Conservation/p1/s2"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "fun",
+   "facts": [
+    {
+     "head": {
+      "id": "ff1",
+      "say": "A young bird in danger may hold on to a parent’s body, and the parent flies it off to safety.",
+      "on": [
+       "wp:Breeding/p1/s2"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff2",
+      "say": "In Nukumanu, the language of Papua New Guinea’s Nukumanu Islands, it is usually called tiritavoi. Another name for it there is thought somewhat taboo, and is not used when women and children are around.",
+      "on": [
+       "wp:Relationship_to_humans/p1/s1",
+       "wp:Relationship_to_humans/p1/s2"
+      ]
+     },
+     "more": {
+      "id": "ff2b",
+      "say": "That other name, matakakoni, points at the way the bird pumps its tail and thrusts its head while it feeds.",
+      "on": [
+       "wp:Relationship_to_humans/p1/s2",
+       "wp:Relationship_to_humans/p1/s3"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff3",
+      "say": "A stray bird may settle down among breeding Spotted Sandpipers and hybridise with them. A stray Spotted Sandpiper may do the same among these birds.",
+      "on": [
+       "wp:lead/p1/s2",
+       "wp:lead/p1/s3"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "names",
+   "tiles": [
+    {
+     "line": {
+      "id": "nam1",
+      "say": "Carl Linnaeus, a Swedish naturalist, formally described it in 1758 and named it Tringa hypoleucos.",
+      "on": [
+       "wp:Taxonomy/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam2",
+      "say": "Actitis comes from an Ancient Greek word for “coast-dweller”. The second word, hypoleucos, joins the Greek for “beneath” and “white”.",
+      "on": [
+       "wp:Taxonomy/p1/s3",
+       "wp:Taxonomy/p1/s4"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam3",
+      "say": "An 1865 book on the birds of Australia calls it the well-known Summer Snipe, and gives “Green Sandpiper” as its name among the colonists of Port Essington.",
+      "on": [
+       "range4",
+       "name5"
+      ]
+     },
+     "more": {
+      "id": "nam3b",
+      "say": "Its writer had formerly regarded the bird he describes as distinct from the Common Sandpiper of Europe; a more careful comparison led him to believe it identical.",
+      "on": [
+       "range2"
+      ]
+     }
+    }
+   ]
+  }
+ ],
+ "status_read": [
+  {
+   "on": "wp:Conservation/p1/s1",
+   "why": "the same status as Wikidata’s (least concern), and no year; what the sentence adds, a listing by some Australian states, is told in a line of the part as theirs"
+  }
+ ],
+ "candidates": [
+  {
+   "say": "A German zoologist, Illiger, introduced the genus Actitis in 1811; the bird now stands in it.",
+   "on": [
+    "wp:Taxonomy/p1/s2"
+   ],
+   "why": "left out for length: a date of naming, not a thing a child would repeat"
+  },
+  {
+   "say": "It has no subspecies.",
+   "on": [
+    "wp:Taxonomy/p1/s5"
+   ],
+   "why": "left out for length"
+  },
+  {
+   "say": "Crosses with the Green Sandpiper, a bird of the related genus Tringa, have been reported as well.",
+   "on": [
+    "wp:lead/p1/s4"
+   ],
+   "why": "left out for length; and the 1865 book gives “Green Sandpiper” as a colonists’ name for this very bird, which would confuse beside it"
+  },
+  {
+   "say": "The second Nukumanu name means, roughly, that the bird takes a few steps and then mates.",
+   "on": [
+    "wp:Relationship_to_humans/p1/s3"
+   ],
+   "why": "the page says what the name points at (the pumping tail, the thrusting head) and that it counts as somewhat taboo; the literal meaning is left out of a page that children read"
+  },
+  {
+   "say": "It is only seldom found where its sister species is.",
+   "on": [
+    "wp:Description/p2/s2"
+   ],
+   "why": "the lead already says that each of the two takes the other’s place"
+  },
+  {
+   "say": "The 1865 book says the young are met with in greater abundance than the adults.",
+   "on": [
+    "look2"
+   ],
+   "why": "said of the specimens its writer knew; the passage does not say where or when, and it is no fact a child would repeat"
+  },
+  {
+   "say": "The work in which Linnaeus described it was the tenth edition of Systema Naturae.",
+   "on": [
+    "wp:Taxonomy/p1/s1"
+   ],
+   "why": "left out for length; the year and the first name stand under Its names"
+  },
+  {
+   "say": "The 1865 book gives measures in inches: total length six and a quarter, bill one and an eighth, wing four and an eighth, tail two and a quarter, tarsi one.",
+   "on": [
+    "size2"
+   ],
+   "why": "cannot be shown: the passage holds a fraction sign (one eighth) that no font file of the page carries, and the box of a line that rests on the passage would show it; a request is written"
+  },
+  {
+   "say": "Wikipedia’s article calls it a Palearctic wader.",
+   "on": [
+    "wp:lead/p1/s1"
+   ],
+   "why": "the article does not explain the word, and the page explains nothing without a source; Range says where the bird breeds"
+  },
+  {
+   "say": "The 1865 book’s writer could not name a colony where the bird might be looked for at a given time with the certainty of finding it.",
+   "on": [
+    "range1"
+   ],
+   "why": "the line of Range on the colonies already says he could not tell where it was most plentiful"
+  }
+ ],
+ "not_found": [
+  {
+   "id": "nf-weight",
+   "what": "weight",
+   "none": "a weight.",
+   "looked": "Wikipedia, “Common sandpiper”, the revision of 18 November 2026: no sentence, list, table or caption gives one. Wikidata, item Q18850, as it stood on 13 November 2026: no mass. Gould, 1865, vol. 2, pp. 263–264: lengths only."
+  }
+ ],
+ "doubts": [
+  "The picture: the packet names no figure of the book, so the page has no hero and opens with its lead.",
+  "What the book is an account of: Gould (1865) writes of the bird as he knew it from Australia, under the heading “Actitis hypoleucos. Common Sandpiper.”, and says that he now believes it identical with the Common Sandpiper of Europe. Every line that rests on the book is told as the book’s, with its year; what it says of Europe (the nest, the four eggs) is told as said of Europe, and its two widest statements keep their hedges (“appears to be”, “if so”).",
+  "The map, Europe: filled whole as “Breeds” for the book’s words on the nest in Europe: the book names the continent as a place where the bird nests (words of the kind of the row “Throughout Europe …” of the rulings of 7 Dec 2026). The article’s sentence says the same of Europe, of most of its temperate and subtropical parts, so no place rests on that sentence there.",
+  "The map, the British Islands: filled as the United Kingdom and Ireland, as “Lives”, for the book’s “those killed in the British Islands” (a name that holds two areas fills both; the legend’s word is what the book says of them). They lie inside the Europe that is filled as “Breeds”, and the finer fill shows on the map; the line under the legend says so. The map’s set has no main part for either land, so the ruling on the main parts of European lands decides nothing here.",
+  "The map, Africa: filled whole as “Lives” for the book’s “very generally distributed over Africa from north to south”. The article names Africa too, as a winter land, so by the ruling of 7 Dec 2026 on far lands that only an old book names the fill is made as the guide says. The article’s “winters” is not drawn over it: a sentence adds a fill and does not paint over the whole of a book’s. The line under the map says that the article has the bird there in winter.",
+  "The map, China and Japan: filled as “Lives” for the book’s “specimens from China, Japan”. Both lie inside Asia, which the article names as a breeding land, so by the same ruling they are filled as the guide says, each as the whole land (the book names no far part of either by itself).",
+  "The map, Asia: the article has the bird breed in most of Asia’s temperate and subtropical parts. By the ruling of 7 Dec 2026 on a part that the set lacks, Asia would be filled whole by the clause “part”. The generator refused that place: Wikipedia’s fill of Asia would paint over the whole of a fill of the book’s (China and Japan), and the book’s fill stands. So Asia is not filled as a continent; the line under the map says which part the sentence names and that of Asia only China, Japan and Southern Asia are filled. A reader may rule the other way: the book’s China and Japan under “not drawn”, and Asia whole as “Breeds” for the sentence.",
+  "The map, Southern Asia and Australia: filled as “Winters” for the article’s sentence. Its “southern Asia” is drawn as the set’s region “Southern Asia”, the smallest area that holds the name (the Osprey’s page draws “South Asia” so); the sentence may mean the south of the continent more widely. Australia is filled as the whole land: no source names Tasmania for the bird, so by this half’s own rule on Australia and Tasmania (the builder’s; not a ruling of the owner’s) it is filled as the guide says. The book names no area of Australia: it speaks of “every colony” and names none, and of Swan River and Port Essington, after which no area is named.",
+  "The map, not drawn: “the Indian Islands” (no area of that name); “almost universally distributed over the Old World” and “nearly every country of the world” (the book hedges both, with “appears to be” and “if so”: a hedge is no fill, and the whole world is not filled for them); the colonies, Swan River and Port Essington. Palau is not filled: its sentence names it as a stop on the eastern edge of the route, an end that would stand far apart from the other fills, and names Micronesia only to say where Palau lies. Papua New Guinea is named only for the names the bird has in one language there: named in passing, no place of the map.",
+  "Wingspan: Wikipedia has 32–35 cm; Wikidata 0.273 metre (27.3 cm), citing a study of collision risk at a wind farm in India; the game card 40 cm. Wikipedia’s stands on the ruler and Wikidata’s in a line under it; the card’s is not shown (of the card only the nest is).",
+  "Length: Wikipedia has 18–20 cm for an adult; the 1865 book gives a total length of six and a quarter inches, about 15.9 cm. The book’s measure is not shown: its passage holds a fraction sign (one eighth) that no font file of the page carries, and the generator refuses the character in the passage’s box. A request is written.",
+  "The clutch: only the book gives one (“four”, said of the bird in Europe); the article gives none, and Wikidata none. It stands as the book’s word, with a small line under it that says whose it is.",
+  "Weight: none in the article, in the item or in the book; said once under “Looked for, and not found”.",
+  "S3: one sentence of the article speaks of a status. It states the same status as Wikidata’s and no year, and adds that some Australian states count the bird as vulnerable: that is told in a line of Conservation as the states’, and the sentence is named in status_read.",
+  "Food pictures: “insects” under the flying beetle was read before (a stand-in); “crustaceans” under the shrimp is a new pair, to be read by the reader of pictures. The book’s foods (aquatic insects, very small-shelled mollusks) stand in a line: the build has no picture of a mollusc.",
+  "No part on habitat: the article has no sentence on habitat by itself. That the nest is near fresh water stands under Nesting; where the bird looks for its food (shallow water, the ground) stands under Food.",
+  "Names: the 1865 book gives “Green Sandpiper” as the name the colonists of Port Essington had for this bird. The article’s green sandpiper is another species, of the genus Tringa, with which crosses are reported. The page gives the colonists’ name as the book’s and leaves the crosses among the candidates, so that the two do not stand side by side.",
+  "The Nukumanu names: the page says that one of the two counts as somewhat taboo, and what it points at; its literal meaning is among the candidates.",
+  "The book’s writer had seen specimens “from every colony, with the exception of that on the north coast”, and says in the next sentence that Gilbert observed the bird at Port Essington. The page gives both as the book has them and does not say where Port Essington lies: no source in hand says it.",
+  "Wikidata’s range map image names no source and is a file of someone else’s; nothing is read from it.",
+  "Length: 56 statements and about 1,130 words on the face, above the 500 to 800 words aimed at; the map with its legend of six places, its two lines and the three tiles of Range takes some 400 of them. The article is short, so every one of its sentences is drawn on; ten further facts stand among the candidates."
+ ]
+}

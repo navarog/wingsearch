@@ -1,0 +1,114 @@
+{
+ "about": "answers of the second reading, one per part (item id, then the number of the part), each with the words that were given",
+ "entries": {
+  "s-1": {
+   "same": true,
+   "note": "Second line is set in capitals and small capitals; compared as capitals.",
+   "words": "CICONIA ALBA. (THE WHITE STORK.)"
+  },
+  "range1-1": {
+   "same": true,
+   "words": "Distribution.—Until very recently the Stork has never been noticed in Ceylon; and up to the present time, so far as I am aware, no specimens have actually been procured in the island."
+  },
+  "range2-1": {
+   "same": true,
+   "note": "The mark over the a of Yāla is very small in the cut-out; it looks like a short level stroke (a macron), as the words have it, but at this size another accent cannot be wholly excluded.",
+   "words": "I have, however, received undoubted evidence of its occurrence in the south-east of the island, where Mr. Bligh met with it near Yāla at the beginning of last year; and I accordingly include the species in the avifauna of Ceylon."
+  },
+  "nest2-1": {
+   "same": true,
+   "words": "Dr. Scully found it common in the plains of Kashgharia from April to August, breeding there, and the young remaining until October."
+  },
+  "food2-1": {
+   "same": true,
+   "note": "The print divides north-ward at a line end; read as one word.",
+   "words": "It is found in Persia and Palestine, passing northward in April through the latter country in such vast flocks that the entire country (rocky hills, oliveyards, sandy plains, and even the dunghills in villages) is covered with them; they remain, moving north a few miles a day, till they have cleared off all the snakes, lizards, frogs, or fish, and they then disappear."
+  },
+  "range4-1": {
+   "same": true,
+   "words": "In Southern Africa it winters in abundance, being found in Cape Colony and in Damara Land, and is said by Layard, on reliable evidence, to breed in the former region."
+  },
+  "range5-1": {
+   "same": true,
+   "note": "The print divides con-tinent at a line end; read as one word.",
+   "words": "It is found on the west coast, and in the northern parts of the continent is very abundant, especially on passage northwards to Europe, in many countries of which it breeds."
+  },
+  "nest4-1": {
+   "same": true,
+   "note": "The print divides north-ward at a line end; read as one word. 'Low countries' has a small c in the print, as in the words.",
+   "words": "About January vast numbers of Storks pass through Morocco and over the Straits of Gibraltar, spreading over portions of Spain (in the south of which they commence to lay as early as the latter half of March), and extending northward through France to the Low countries, and eastward thence into Denmark, where it used to be very abundant prior to the draining of the extensive marshes and morasses of the country."
+  },
+  "range7-1": {
+   "same": true,
+   "words": "Further north still it strays in small numbers into Norway, and perhaps more numerously into Sweden."
+  },
+  "range8-1": {
+   "same": true,
+   "words": "On its way northward it has from time to time visited the British Isles, having been met with or killed in Hampshire, Wiltshire, Oxfordshire, Suffolk, Norfolk, and Yorkshire, and very rarely in Scotland, having once been shot as far north as Shetland."
+  },
+  "range9-1": {
+   "same": true,
+   "words": "Eastward in Europe the migratory stream of Storks seems to be less powerful; but though they pass through Italy in small numbers, visiting the Mediterranean isles on their way over from Africa, yet they muster in considerable force in Germany."
+  },
+  "range10-1": {
+   "same": true,
+   "words": "Further east again it is more numerous, migrating abundantly from Egypt into Greece, and passing northward into Southern Russia; in Northern Russia it is rare, though it occurs in the Governments of Moscow and Jaroslaf, and further west, in Poland, is very common."
+  },
+  "habits2-1": {
+   "same": true,
+   "words": "Habits.—This Stork is the most sociable of its family, migrating in large flocks, the members of which keep together throughout their journey and fly at an immense altitude."
+  },
+  "food3-1": {
+   "same": true,
+   "words": "When a halt is made in districts where they perceive that food abounds they are very useful in clearing the country of reptiles, locusts, and small vermin, not frequenting the vicinity of water, but spreading themselves over the plains and fields, each bird keeping a little apart from its neighbour."
+  },
+  "voice1-1": {
+   "same": true,
+   "words": "Storks are said to utter no note."
+  },
+  "habits4-1": {
+   "same": true,
+   "words": "They have a habit, when under the influence of any emotion, of clattering their bills, throwing back their heads always while so doing, and violently snapping their mandibles together."
+  },
+  "nest7-1": {
+   "same": true,
+   "note": "The apostrophe in Stork's is a curly one in the print, as in the words.",
+   "words": "In Europe it is strictly preserved, and its annual return to the towns and villages where its nests are situated is looked for with great interest by the inhabitants, many of whom consider it a very lucky circumstance to have a Stork’s nest built on their chimneys."
+  },
+  "nest8-1": {
+   "same": true,
+   "words": "In Denmark it is the subject of many legends and nursery tales; and the fact of a dead young one or an addled egg being often thrown out of the nest has given rise to the superstition among the peasantry that the bird throws them down to pay its rent."
+  },
+  "nest9-1": {
+   "same": true,
+   "words": "Nidification.—The Stork either nests on trees or on the roofs of buildings; the former are often chosen in Africa and also in Asia; but in European towns the nests are placed nearly always on buildings."
+  },
+  "nest10-1": {
+   "same": true,
+   "words": "The nest is a very large structure of sticks, which is added to year after year until the walls become very high and the fabric so massive that occasionally part of it has to be removed during the winter to relieve the roof of the house from the weight."
+  },
+  "size8-1": {
+   "same": true,
+   "note": "The four decimal points (2·8, 3·2, 2·0, 2·2) read as raised points; the type is very small in the cut-out.",
+   "words": "The number of eggs laid varies from three to five; they are pure white, and measure about 2·8 to 3·2 inches in length by 2·0 to 2·2 in breadth."
+  },
+  "name2-1": {
+   "same": true,
+   "note": "Very small italic type in this cut-out. No accent or length mark is visible on Lag-lag or Haji; a very fine mark could not be seen at this size.",
+   "words": "La Cigogne, Buff. Ois. viii. p. 117; Cegonha, Portuguese. Lag-lag, Haji lag-lag, Hind."
+  },
+  "size9-1": {
+   "same": true,
+   "note": "All decimal points read as raised points (51·75, 24·0, 77·5, 9·75, 8·5, 7·75, 7·10); the type is small.",
+   "words": "Adult female (Furreedpore). Length 51·75 inches; wing 24·0, expanse 77·5; tail 9·75; tarsus 8·5; bill from gape 7·75, at front 7·10 (Cripps)."
+  },
+  "range11-1": {
+   "same": true,
+   "words": "In India the Stork is a common cold-weather visitant, being tolerably frequent in the Deccan, distributed throughout the region between there and Calcutta, near which place it occurs occasionally, as also in Furreedpore, further east; but beyond the confines of Bengal it does not extend."
+  },
+  "habits5-1": {
+   "same": true,
+   "words": "They are held sacred in Mohammedan countries, and are consequently excessively tame; Col. Irby was informed on credible authority that in some towns in Morocco there is a Stork hospital, where birds that fall from a nest, or get injured in any other way, are sent and cared for!"
+  }
+ }
+}

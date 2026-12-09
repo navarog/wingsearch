@@ -1,0 +1,930 @@
+{
+ "about": "A second reader’s verdict on every line, note, title and name of a page in sections. Each reading is held to the very words read: “key_sha256” is the SHA-256 of the line, then “ ⟵ ”, then the words it rests on joined by “ ¦ ” (sections.reading_key); the generator makes those words anew from the pinned sources and looks the hash up. “rests_on” names where those words stand. The grounds themselves are not kept (they may be sentences of Wikipedia’s); a reader’s note is kept with any row of five words or more of such a sentence cut short. Written by tools/sections_readings.py.",
+ "readings": [
+  {
+   "bird": "Vanellus indicus",
+   "fact": "lead1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its loud alarm calls tell that a person or an animal is on the move. People have put the sound into words in various ways, such as “pity to do it” or “did he do it”, and from these words comes its colloquial name.",
+   "key_sha256": "da580bc3592d3d456f608a8d0d1826c7ac641911d3cc88ecbba3d70986e05ce2",
+   "note": "The grounds say the loud alarm calls […] were 'variously rendered as […]'. The line does not name the colloquial name, which is an allowed omission.",
+   "rests_on": [
+    "wp:lead/p1/s3"
+   ]
+  },
+  {
+   "bird": "Vanellus indicus",
+   "fact": "lead1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Watchful by day as by night, it sounds its alarm when it notices an intruder. Hunters counted that as a nuisance.",
+   "key_sha256": "e8eea718461a0a41fb7a5779bb398e4d73987039e480e4379315cdba534565f5",
+   "note": "The grounds say 'vigilant both by […]'. The line follows this faithfully.",
+   "rests_on": [
+    "wp:Description/p4/s6"
+   ]
+  },
+  {
+   "bird": "Vanellus indicus",
+   "fact": "len",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its length: about 35 cm",
+   "key_sha256": "b7bc50ae11b4ddf85e89f0a06d5e00f5bf1eddebcd1eda602a42c3b0e9451bf7",
+   "note": "The grounds say 'about 35 cm […]'. The figure, the unit and the hedge 'about' are all kept.",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Vanellus indicus",
+   "fact": "lead2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1880 book on the birds of Sri Lanka calls its notes harsh and rather amusing, uttered constantly on the wing or when it is approached on the ground, particularly at night: a shrill cry, then others that resemble the words",
+   "key_sha256": "f85f6a5a58579fbce459b5c2f554163cd1641809cf19fe3852a1912327544811",
+   "note": "The source is Legge, A History of the Birds of Ceylon, 1880 (Ceylon = Sri Lanka). It says the bird is 'on the wing or when approached while on the ground, particularly at night… constantly uttering its harsh and rather amusing notes… a shrill cry, followed by others resembling the words'.",
+   "rests_on": [
+    "voice3"
+   ]
+  },
+  {
+   "bird": "Vanellus indicus",
+   "fact": "look1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its back and wings are of a light brown that shines purple to green. Black are the head and a bib over the front and the back of the neck. Between the two colours runs a clear white patch, from tail and belly along the neck’s sides up to the sides of the crown.",
+   "key_sha256": "8187579bb47f62a6a11c280bcdd1526410ddfce2c88f21c1913b270a6fef3d4f",
+   "note": "The grounds say 'light brown with […]', that the head and a bib on […], and that a white patch runs 'from belly and […]'.",
+   "rests_on": [
+    "wp:Description/p1/s2",
+    "wp:Description/p1/s3"
+   ]
+  },
+  {
+   "bird": "Vanellus indicus",
+   "fact": "look2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A fleshy red wattle sits ahead of each eye. The bill is red and tipped with black; the legs are long and yellow.",
+   "key_sha256": "24f41d9813466074e93c706fabda29be24e683356cf17094264bbd30a2d69f6b",
+   "note": "The grounds say 'A red fleshy […].'",
+   "rests_on": [
+    "wp:Description/p1/s5"
+   ]
+  },
+  {
+   "bird": "Vanellus indicus",
+   "fact": "len-mm",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "The bird’s length: 320–350 mm",
+   "key_sha256": "9f65aff2433e18fb3f1a421e3f051e49f1ad4f05c86eb2ff01625bbb3eedbf58",
+   "note": "The grounds say 'The length of […]'. The span and unit match.",
+   "rests_on": [
+    "wp:Description/p3/s2"
+   ]
+  },
+  {
+   "bird": "Vanellus indicus",
+   "fact": "wing-mm",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "One wing: 208–247 mm",
+   "key_sha256": "11f3ddf9d94da81aa4b2a66a359cef0cdd476d7618114bd1ae23761f8ebb2d0a",
+   "note": "The grounds say 'wing of 208 […]'. This is a wing length, not a wingspan, and the name 'One wing' fits it.",
+   "rests_on": [
+    "wp:Description/p3/s2"
+   ]
+  },
+  {
+   "bird": "Vanellus indicus",
+   "fact": "size-book",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1880 book on the birds of Sri Lanka gives these measures of the island’s grown male and female:",
+   "key_sha256": "8505948c9c32fffd4b1b9ac64947b2264eeefba0579b9788450911b6b331199b",
+   "note": "The source, Legge's Birds of Ceylon (1880), gives the measures under 'Adult male and female (Ceylon)'.",
+   "rests_on": [
+    "size11"
+   ]
+  },
+  {
+   "bird": "Vanellus indicus",
+   "fact": "span",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wikidata gives its wingspan as 0.683 metre (68.3 cm), from a study of the risk of birds colliding at a wind farm in India’s northern Western Ghats.",
+   "key_sha256": "2b64f13282e0fb7c2da3d27618d9db5ca7460a1037c288225c686b3889d90b5b",
+   "note": "Wikidata states 'wingspan: 0.683 metre', and the line's metric conversion is correct. The stated source is 'Avian collision threat assessment at Bhambarwadi Wind Farm Plateau in northern Western Ghats, India', which matches the line's description.",
+   "rests_on": [
+    "wd:P2050"
+   ]
+  },
+  {
+   "bird": "Vanellus indicus",
+   "fact": "hab1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It usually goes about in pairs or threes. Its places are grazing land and ploughed fields, open country with plenty of water, and the edges and dry beds of puddles and tanks. Forest clearings have it too, around hollows that rain has filled.",
+   "key_sha256": "e64c597015f0fd491a2556b11c9bc845869a83588970bfe2858e4158105b4bcb",
+   "note": "Matches \"usually keeps in […]\" and \"also found in […]\". The hedge \"usually\" is kept.",
+   "rests_on": [
+    "wp:Description/p4/s1",
+    "wp:Description/p4/s3"
+   ]
+  },
+  {
+   "bird": "Vanellus indicus",
+   "fact": "hab2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Usually it is seen not far from water. Like other lapwings it is a bird of the ground and is not able to perch.",
+   "key_sha256": "1eaa92b207b650109e97061a5746d48a4265b3e9b94bfb6a391d5e2d372bbe38",
+   "note": "Matches \"Usually seen ... not far from water\" with the hedge kept, and \"Like other lapwings […].\"",
+   "rests_on": [
+    "wp:lead/p1/s4",
+    "wp:lead/p1/s2"
+   ]
+  },
+  {
+   "bird": "Vanellus indicus",
+   "fact": "hab3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1880 book on the birds of Sri Lanka has it widely spread through the low country, though somewhat choosy about its places. It says the bird may not seldom be found in newly burnt clearings in the low-country jungles, searching the charred soil for larvae.",
+   "key_sha256": "3ba657fbda7c557b691026e7075be5966614bd879717bb839acade517214a610",
+   "note": "The ground is Legge's 1880 A History of the Birds of Ceylon (Ceylon is Sri Lanka). The line follows \"widely distributed throughout the low country, is somewhat partial in its choice of locality\" and \"may not unfrequently be found in newly-burnt clearings ... searching for larvæ &c. in the charred and blackened soil\".",
+   "rests_on": [
+    "range3",
+    "food1"
+   ]
+  },
+  {
+   "bird": "Vanellus indicus",
+   "fact": "food1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Snails, insects of many kinds and other invertebrates are among its food; most of it is picked up off the ground. It may eat some grains as well.",
+   "key_sha256": "c32b291d7087dab20a5df3a171fa2f4f97c440884f648449ed5d6c2b4f0c6434",
+   "note": "Matches \"a range of […]\" and \"They may also […]\", with \"mostly\" and \"may\" kept.",
+   "rests_on": [
+    "wp:Diet/p1/s1",
+    "wp:Diet/p1/s2"
+   ]
+  },
+  {
+   "bird": "Vanellus indicus",
+   "fact": "food1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1880 book lists worms, crickets, beetles and water insects (“aqueous insects”, it says), and notes a record of corn found in its stomach.",
+   "key_sha256": "db9c2ad6111cb35c1cfd47d7b3b6a5385b56e220a596f4b00f59d78bbc983636",
+   "note": "Legge 1880, p. 964: \"worms, crickets, beetles, and aqueous insects\" and \"Col. Sykes records the finding of corn in its stomach\". The line says only that the book notes a record, which is what it does.",
+   "rests_on": [
+    "food1",
+    "food2"
+   ]
+  },
+  {
+   "bird": "Vanellus indicus",
+   "fact": "food2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "To feed it makes short runs, then tips forward at a slant, legs unbent, and picks the food up: the typical manner of a plover. At times it may stir insects out of soft soil with its legs.",
+   "key_sha256": "7b2171777737c547113f56f72400fd764dd47aff2292b6879a432b7665a2bf6e",
+   "note": "Matches \"runs about in […]) ... typical plover manner\" and \"may sometimes make […]\".",
+   "rests_on": [
+    "wp:Description/p4/s4",
+    "wp:Diet/p1/s4"
+   ]
+  },
+  {
+   "bird": "Vanellus indicus",
+   "fact": "food3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Most of its feeding is done by day, though it may feed at night as well. It is said to feed by night and to be especially lively around the time of the full moon.",
+   "key_sha256": "1cf67e79fc7683a0d726a590bb5dc08484cce4e1c14624e703caf63acbd7488b",
+   "note": "Matches \"feed mainly during […]\" and \"said to feed […]\". The hedges \"mainly\", \"may\" and \"said to\" are kept.",
+   "rests_on": [
+    "wp:Diet/p1/s3",
+    "wp:Description/p4/s5"
+   ]
+  },
+  {
+   "bird": "Vanellus indicus",
+   "fact": "clutch",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Eggs in a clutch: about 3–4 eggs",
+   "key_sha256": "5d3da6e193897d100f08ca5f646709d7d8828eef8b1940500c4fcabfc3a53480",
+   "note": "\"About 3–4 ... eggs\" has the same number, span and hedge.",
+   "rests_on": [
+    "wp:Behaviour_and_ecology/p1/s6"
+   ]
+  },
+  {
+   "bird": "Vanellus indicus",
+   "fact": "incub",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Days to hatch: 28–30 days",
+   "key_sha256": "9e9931c86ca9de2fe7533fc9d9bc34b3912ca669254a44744338d735c72ef10e",
+   "note": "\"The eggs hatch […].\"",
+   "rests_on": [
+    "wp:Behaviour_and_ecology/p1/s14"
+   ]
+  },
+  {
+   "bird": "Vanellus indicus",
+   "fact": "nest1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It breeds mainly from March to August. The nest is a scrape or hollow in the ground; sometimes pebbles, or the droppings of goats or hares, lie round its edge.",
+   "key_sha256": "99fabfc29dd00a5a96257f31bcceb2c9babe8d3cc92a47bd6b1cb9e0225475dd",
+   "note": "Matches \"breeding season is […]\" and \"ground scrape or […]\". The hedges \"mainly\" and \"sometimes\" are kept.",
+   "rests_on": [
+    "wp:Behaviour_and_ecology/p1/s1",
+    "wp:Behaviour_and_ecology/p1/s5",
+    "wp:lead/p1/s5"
+   ]
+  },
+  {
+   "bird": "Vanellus indicus",
+   "fact": "nest1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1880 book on the birds of Sri Lanka has it choose a raised spot in a meadow, a bund in a paddy field, or a dry place in a marsh or weedy tank. There it scrapes a hollow in the soil, sometimes lined with little round pellets of mud that look as if the bird had made them with its bill.",
+   "key_sha256": "d7c6ba5085079ae9df28fa1e74fb01dbb92ef58cb7db9d27e58af248e1bd2a5c",
+   "note": "Follows Legge 1880, p. 964: 'elevated spot in a meadow, a bund in a paddy-field, or a dry place in a marsh or weedy tank … sometimes lined with little rounded pellets of mud … made by the bird with its bill'. The 'sometimes' hedge is kept.",
+   "rests_on": [
+    "habitat7"
+   ]
+  },
+  {
+   "bird": "Vanellus indicus",
+   "fact": "eggs1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The eggs are buff with black blotches, in shape a little like a peg-top, and 42 by 30 mm on average. Their colours hide them and usually match the ground, so a nest is hard to find. An 1880 book found the eggs generally three in number and gives the size of a small series in inches:",
+   "key_sha256": "29ce04e2f8afee53b439d9d8d3f6e974c03cba1817e02c62f28583a71320a07a",
+   "note": "'black-blotched buff eggs … peg-top … 42x30 […]', and Legge's 'generally three in number' and 'small series … in inches' are all carried. Leaving out the clutch size of 3–4 is no fault.",
+   "rests_on": [
+    "wp:Behaviour_and_ecology/p1/s6",
+    "wp:Behaviour_and_ecology/p1/s7",
+    "nest4",
+    "size7"
+   ]
+  },
+  {
+   "bird": "Vanellus indicus",
+   "fact": "par1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Male and female both sit on the eggs; the male seems to take his turn above all towards the hot hours of noon. The chicks, patterned to hide, go after their parents to feed as soon as they have hatched, and when danger threatens they hide, flat on the ground or down in the grass.",
+   "key_sha256": "cecafa7b148a1b34e73b000e9a3894d6675262268f39b2ec0f2e5c0b22b6b29c",
+   "note": "'Both the male […]', and 'hatch and immediately […]' carry every part of the line.",
+   "rests_on": [
+    "wp:Behaviour_and_ecology/p1/s12",
+    "wp:Behaviour_and_ecology/p1/s13",
+    "wp:lead/p1/s7"
+   ]
+  },
+  {
+   "bird": "Vanellus indicus",
+   "fact": "beh1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Near the nest, the grown birds fly around, dive at possible predators and call noisily, or try to distract them with a display. At plant-eaters that threaten the nest they flash their wings.",
+   "key_sha256": "574b79d949dadd924ac052199d441c015c7d07135ba09c242e41b56cb24503b2",
+   "note": "'fly around, diving […]', and 'flash their wings […]' carry the line.",
+   "rests_on": [
+    "wp:lead/p1/s6",
+    "wp:Behaviour_and_ecology/p1/s11",
+    "wp:Behaviour_and_ecology/p1/s12"
+   ]
+  },
+  {
+   "bird": "Vanellus indicus",
+   "fact": "beh1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1880 book says that a parent frightened from her eggs leaves the nest stealthily, flies a little way off, settles and runs to and fro; but when young are hidden in the grass the old birds are very noisy and fly round and round with loud cries.",
+   "key_sha256": "486ea0e5c5f2c5cca2531f2e3c9e4ade4f22f08ae6eb7180a047c23fc97dfaf0",
+   "note": "This is a close paraphrase of Legge 1880: 'stealthily leaves the nest and flies to a little distance, alighting and running to and fro … very noisy, flying round and round with loud cries'.",
+   "rests_on": [
+    "nest5"
+   ]
+  },
+  {
+   "bird": "Vanellus indicus",
+   "fact": "beh2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "When it defends its nest, or when a hawk hunts it, it can fly with remarkable agility. Otherwise it flies rather slowly, with deliberate flaps.",
+   "key_sha256": "ca0cb613f4a223bbd213cc8b22232f00938b1f082a235629c3d6d2d58bfc011d",
+   "note": "'Flight rather slow […].'",
+   "rests_on": [
+    "wp:Description/p4/s7"
+   ]
+  },
+  {
+   "bird": "Vanellus indicus",
+   "fact": "beh2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Healthy grown birds have few predators. Hugh B. Cott made the claim that their flesh is unpleasant to eat; his evidence was what a geologist from India had noted: a tiger cub, though hungry, refused to eat the meat.",
+   "key_sha256": "2e2474ecdd682aab346742e1340708adafc1235a2677d7870c9be5c5791f39b0",
+   "note": "'Healthy adult birds […] 'Cott claimed … unpalatable based on […]'. The claim is kept as Cott's claim.",
+   "rests_on": [
+    "wp:Behaviour_and_ecology/p4/s1",
+    "wp:Behaviour_and_ecology/p4/s2"
+   ]
+  },
+  {
+   "bird": "Vanellus indicus",
+   "fact": "beh3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Outside the breeding season, in winter, it sometimes gathers in large numbers. Now and then large flocks form, of 26 to 200 birds.",
+   "key_sha256": "50ac106c6ef32a5a7f7d11a0b936fc0ac6231449c4abd25c546335687ab98453",
+   "note": "'sometimes form large […])' and 'occasionally form large […]'. Both hedges are kept.",
+   "rests_on": [
+    "wp:lead/p1/s4",
+    "wp:Description/p4/s2"
+   ]
+  },
+  {
+   "bird": "Vanellus indicus",
+   "fact": "which",
+   "kind": "say",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "Sri Lanka and India are each filled whole, though the book has the bird in the low country of the island. Cutch, Kattiawar, Guzerat, Sindh, the North-west Provinces and Furreedpore, also named in the book, get no fill of their own. Kashmir, the Suliman hills, the island of Henjam, North-east Cachar and Burma are named and not drawn.",
+   "key_sha256": "fbb1aecbbf60505c920730e82b1d470b4acad8b6e27f0be46059baa2f4cb5aab",
+   "note": "The map ground lists 'Named in the book, not drawn: up to Cashmir …'. Yet the map fills Jammu and Kashmir from Wikipedia's 'Kashmir/Nepal', so 'Kashmir … named and not drawn' can be read as saying Kashmir is left unfilled, which the map contradicts. The other parts (Sri Lanka and India filled, book's 'low country', no own fill for Cutch etc.) fit the grounds.",
+   "rests_on": [
+    "habits1",
+    "range3",
+    "size6",
+    "range8",
+    "range10",
+    "range7"
+   ]
+  },
+  {
+   "bird": "Vanellus indicus",
+   "fact": "rng1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its breeding range starts in West Asia, with Iraq, the Persian Gulf and south-west Iran, and runs east over South Asia: Afghanistan, Baluchistan, Pakistan, Sri Lanka and the whole of the Indian subcontinent, as far as Kanyakumari and as high as 1,800 m in Kashmir and Nepal. Southeast Asia, further to the east, has another subspecies. By and large the birds are resident.",
+   "key_sha256": "8e99176b6021c29b46589ad5450f5e156e963c91b5b2b4b7fe407ffd1f1c935a",
+   "note": "'breeds from West […]' and 'by and large […]' carry the line.",
+   "rests_on": [
+    "wp:Distribution/p1/s1",
+    "wp:Distribution/p1/s2"
+   ]
+  },
+  {
+   "bird": "Vanellus indicus",
+   "fact": "rng2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Across this wide range the plumage differs a little, and four subspecies are recognised. One lives all over India. A slightly paler and larger one is found in Afghanistan, Iraq, Iran, Turkey and the valley of the Indus. Sri Lanka’s is smaller and dark. The fourth, of eastern Bangladesh and north-eastern India, has a white cheek that black surrounds.",
+   "key_sha256": "57866ea2ee41bf1cbda86772a36367446e2b93d248f4a6f726f2189c3e6d075e",
+   "note": "Matches 'four recognized subspecies', the nominate 'found all over India', aigneri 'slightly paler and larger … Turkey, Iran, Iraq […]', lankae 'smaller and dark', and atronuchalis 'white cheek surrounded […]'.",
+   "rests_on": [
+    "wp:Taxonomy/p2/s1",
+    "wp:Description/p2/s1",
+    "wp:Description/p2/s2",
+    "wp:Description/p2/s3"
+   ]
+  },
+  {
+   "bird": "Vanellus indicus",
+   "fact": "rng3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1880 book on the birds of Sri Lanka calls it one of the island’s best-known waders. In India, it says, the bird reaches from the far south up to Kashmir and is abundant everywhere in Sindh; further east it grows scarce, and in Burma an allied species replaces it. The book adds that it was procured on Henjam, an island in the Persian Gulf.",
+   "key_sha256": "7969cf1e89848e058019b73e4f9d1456ff196c0cd9365c5849ad167187bbb919",
+   "note": "Legge 1880, A History of the Birds of Ceylon, says 'one of the most well-known Waders in Ceylon', 'from the extreme south up to Cashmir' (quoting Jerdon), 'in Sindh is everywhere abundant', 'further east it becomes scarce … in Burmah it is replaced by the allied species', and 'procured it on the island of Henjam' in the Persian Gulf.",
+   "rests_on": [
+    "habits1",
+    "size6",
+    "range8",
+    "range10",
+    "range7"
+   ]
+  },
+  {
+   "bird": "Vanellus indicus",
+   "fact": "con1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Over much of South Asia it is abundant: almost any wetland within its range has it to show. In the west of the range, though, it is declining.",
+   "key_sha256": "c8207acd24930acb4d4347ff710daf7ed84698a1f2c492547a366c96c7701cb5",
+   "note": "Matches 'declining in its […]'.",
+   "rests_on": [
+    "wp:Distribution/p2/s1"
+   ]
+  },
+  {
+   "bird": "Vanellus indicus",
+   "fact": "con2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Many eggs are lost: mongooses, crows and kites prey on them. Fewer chicks die, and after the first week their chances of living get better.",
+   "key_sha256": "4cf160e6831c78cd190c7e0acd08f6190174e98dce8b41aaca269a829219cf9e",
+   "note": "Matches 'Egg mortality is […]' and 'Chicks have a […]'.",
+   "rests_on": [
+    "wp:Behaviour_and_ecology/p1/s16",
+    "wp:Behaviour_and_ecology/p1/s17"
+   ]
+  },
+  {
+   "bird": "Vanellus indicus",
+   "fact": "con3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Where farm work threatened nests, people have moved them by hand, shifting the eggs little by little.",
+   "key_sha256": "8a4b2e693af08686132c071e72acc38459cc2b8ecda066000216be8095f2d510",
+   "note": "Matches 'Nests that have […]'.",
+   "rests_on": [
+    "wp:Behaviour_and_ecology/p1/s10"
+   ]
+  },
+  {
+   "bird": "Vanellus indicus",
+   "fact": "ff1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In hot weather it soaks its belly feathers to cool the eggs; the wet feathers also bring water to its chicks. Other lapwings do the same.",
+   "key_sha256": "811b4059e0d440b460036e9aa112dff154a1e1ab0f9632f1c28b329968ed3c9e",
+   "note": "Matches 'Like other lapwings […]'.",
+   "rests_on": [
+    "wp:Behaviour_and_ecology/p2/s1"
+   ]
+  },
+  {
+   "bird": "Vanellus indicus",
+   "fact": "ff2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "There are records of nests on a railway track, among the stones that lie between the rails; the grown bird left the nest when a train passed. In residential areas it sometimes takes to roof-tops for nesting.",
+   "key_sha256": "b80dbf9f0896e901682f85e34e4310a5f606861ca7d7753272186c84890b52bf",
+   "note": "Matches 'recorded nesting on […]' and 'sometimes take to […]'.",
+   "rests_on": [
+    "wp:Behaviour_and_ecology/p1/s9",
+    "wp:Behaviour_and_ecology/p1/s8"
+   ]
+  },
+  {
+   "bird": "Vanellus indicus",
+   "fact": "ff3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A local belief in parts of India says that this bird lies on its back to sleep, its legs pointing up. A Hindi saying that goes with the belief asks whether the lapwing can hold up the heavens; it is used of people who take on tasks too great for their ability or strength.",
+   "key_sha256": "1a0ac48c0a483f7bbd1e4f5a71f9125ea02c96da72abe0248bb5745cadc65662",
+   "note": "Matches 'In parts of […] the Hindi metaphor 'can the lapwing […]?' used of 'persons undertaking tasks […]'.",
+   "rests_on": [
+    "wp:In_culture/p1/s1"
+   ]
+  },
+  {
+   "bird": "Vanellus indicus",
+   "fact": "nam2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In Medieval Latin, Vanellus meant a lapwing; the word is a diminutive of Latin vanus, “winnowing” or “fan”. The second part of the scientific name, indicus, is Latin for “India”.",
+   "key_sha256": "72a14c93fc2fa755608c31b6d36410df5198d3bacf35d04dfd26c3ff1aed2895",
+   "note": "Matches 'Vanellus is the […]\"', and 'indicus is the […]\"'.",
+   "rests_on": [
+    "wp:Taxonomy/p1/s6",
+    "wp:Taxonomy/p1/s7",
+    "wp:Taxonomy/p1/s8"
+   ]
+  },
+  {
+   "bird": "Vanellus indicus",
+   "fact": "nam4",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its local names mostly imitate a sound (they are onomatopoeic): titahri in Hindi, titawi in Marathi, titodi in Gujarati, hatatut in Kashmiri. The Tamil name aal-kaati means “human indicator”.",
+   "key_sha256": "0d0548455111083cc4155b960826b711bad9c5be62c3d905ba3310e5a81242a6",
+   "note": "The line keeps the source's hedge, 'mainly onomatopoeic', as 'mostly'. Its four names are among those the source lists: titahri (Hindi), titawi (Marathi), titodi (Gujarati) and hatatut (Kashmiri), and it gives aal-kaati (Tamil) as 'human indicator', as the source does.",
+   "rests_on": [
+    "wp:Description/p7/s1"
+   ]
+  },
+  {
+   "bird": "Vanellus indicus",
+   "fact": "nam4b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1880 book, which heads its account “Lobivanellus indicus”, has the Tamil name from Sri Lanka as Al-kati, literally “Man pointer”, Kiralla and Kibulla from the Sinhalese, and Verklikker from the Dutch of the island. Sportsmen, it says, called the bird “Pity to do it” or “Did you do it?” after its cry.",
+   "key_sha256": "e55219502fd2131c84379271672249dc5355c15d10d5c4f86b4c3c5e021ad148",
+   "note": "The book heads its account “LOBIVANELLUS INDICUS” and gives “Al-kati, Ceylonese Tamils, lit. ‘Man pointer’”, “Kiralla, Kibulla, Sinhalese”, “Verklikker, Dutch in Ceylon” and “‘Pity to do it,’ ‘Did you do it?’ Sportsmen, from their cry.”",
+   "rests_on": [
+    "H:s",
+    "name5",
+    "name6"
+   ]
+  },
+  {
+   "bird": "Vanellus indicus",
+   "fact": "nf-weight",
+   "kind": "none",
+   "round": "601",
+   "verdict": "true",
+   "line": "Looked for, and not found: a weight. Read for it: Wikipedia, “Red-wattled lapwing”, the revision of 20 October 2026: no sentence gives one, nor does its box, a list or a caption. Wikidata, item Q752398, revision 2547924287: no mass. Legge, 1880, vol. 2, pp. 962–964, the passages kept: none.",
+   "key_sha256": "5ba2e8b66c1e58302947fd0cd024d18041f8e55a872b0a15b403585d031adc1b",
+   "note": "No sentence, list, caption or box row of the article gives a weight; it has only lengths and the egg size. Wikidata lists no P2067 (mass), and the book passages give only linear measures."
+  },
+  {
+   "bird": "Vanellus indicus",
+   "fact": "note-1",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The words under the pictures are an 1880 book’s. An insect that could as well be a grasshopper stands for “crickets”, a scarab beetle for “beetles”.",
+   "key_sha256": "85294fd2f2960a6c4291c67ab74a9cc3673b1349c85674ab5c57e8b42dd3f112",
+   "note": "The book says “worms, crickets, beetles”. The reader described the first picture as “like a grasshopper or a cricket” and the second as looking like “an Egyptian scarab”.",
+   "rests_on": [
+    "food1",
+    "food1"
+   ]
+  },
+  {
+   "bird": "Vanellus indicus",
+   "fact": "note-2",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “up to Cashmir, to the west of which, in the Suliman hills”, and the map does not draw it: an end of the range (the book says how far up the bird extends) and, west of it, a range of hills where one observer met with it.",
+   "key_sha256": "61cd0524b41e6251d7a5173a48d266c84d6a4bd09ea2f3c9afb3282c59cf1b33",
+   "note": "The book says “extending from the extreme south up to Cashmir, to the west of which, in the Suliman hills, Mr. Ball met with it”: a limit of the range and a range of hills where one observer met the bird.",
+   "rests_on": [
+    "size6"
+   ]
+  },
+  {
+   "bird": "Vanellus indicus",
+   "fact": "note-3",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “on the island of Henjam”, and the map does not draw it: an island in the Persian Gulf, of which the book says only that the bird was procured there.",
+   "key_sha256": "e51bc8beff5ce18530f103a42113469738b364232224735731b2a8fdffd29605",
+   "note": "The book says “In the Persian Gulf Captain Butler procured it on the island of Henjam”, which gives only the procuring.",
+   "rests_on": [
+    "range7"
+   ]
+  },
+  {
+   "bird": "Vanellus indicus",
+   "fact": "note-4",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “in North-east Cachar it is only a straggler in March and April, and in Burmah it is replaced by the allied species”, and the map does not draw it: a place where the book calls the bird only a straggler, and a land where the book says an allied species takes its place.",
+   "key_sha256": "a3aa17c20369c80207b6115ad978ecb0b4a2294c4ac7c72962b4f2dee8579ee2",
+   "note": "The book says “in North-east Cachar it is only a straggler in March and April, and in Burmah it is replaced by the allied species”.",
+   "rests_on": [
+    "range10"
+   ]
+  },
+  {
+   "bird": "Vanellus indicus",
+   "fact": "note-5",
+   "kind": "note",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "Sri Lanka and India are filled from a book of 1880, the places marked “Wikipedia” from the article. Filled whole, though the source names a part: Sri Lanka (the low country), Bangladesh (the east), Nepal and Kashmir (up to 1,800 m), Iran (the south-west, in the first line below). West Asia, South Asia with the Indian subcontinent, and Southeast Asia, named below as regions, are not filled as regions: only those of their lands that a source names are. So Southeast Asia, where the article has another subspecies and the 1880 book an allied species (in Burma), stays plain. Baluchistan, Sindh, Kanyakumari, the valley of the Indus and the Persian Gulf with its island of Henjam get no fill of their own.",
+   "key_sha256": "20d544407e996223879833972f6c45dc7edda12cd4fef68e5dc51ce92f82c959",
+   "note": "Most parts hold: eastern Bangladesh, “up to 1800 […]”, “SW Iran”, the other subspecies in Southeast Asia, and the allied species in Burmah. But “Sri Lanka (the low country)” rests on no ground given here, since the book's sentence says only “well-known Waders in Ceylon” and the article names Sri Lanka whole.",
+   "rests_on": [
+    "habits1",
+    "size6",
+    "size6",
+    "range7",
+    "range10",
+    "wp:Description/p2/s1",
+    "wp:Distribution/p1/s1",
+    "wp:Distribution/p1/s1",
+    "wp:Description/p2/s3",
+    "wp:Distribution/p1/s1",
+    "wp:Distribution/p1/s2",
+    "wp:Taxonomy/p2/s1",
+    "wp:Description/p2/s1",
+    "wp:Description/p2/s2",
+    "wp:Description/p2/s3",
+    "habits1",
+    "size6",
+    "range8",
+    "range10",
+    "range7"
+   ]
+  },
+  {
+   "bird": "Vanellus indicus",
+   "fact": "map-1",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Sri Lanka” (a country of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “one of the most well-known Waders in Ceylon”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "a379630e89cbfe4568c283903401757f06b6e752808e99d44714253df71a7be1",
+   "note": "“One of the most well-known Waders in Ceylon” says the bird is found there, and Ceylon is the older name of Sri Lanka.",
+   "rests_on": [
+    "habits1"
+   ]
+  },
+  {
+   "bird": "Vanellus indicus",
+   "fact": "map-2",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “India” (a country of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “In India it is, writes Dr. Jerdon, one of the best-known birds in the country”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "6328ecf0a3dff632a51829220f4101bd33c0fc78bdfec36cbc5cfa98e55b4649",
+   "note": "“In India it is ... one of the best-known birds in the country” says the bird is found in India.",
+   "rests_on": [
+    "size6"
+   ]
+  },
+  {
+   "bird": "Vanellus indicus",
+   "fact": "map-3",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the areas “Turkey”, “Iran”, “Iraq” and “Afghanistan” are filled and listed under “Lives”, for these words of Wikipedia’s: “Turkey, Iran, Iraq, Afghanistan”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "bf52ae1a3af25a73a391a5172cba81b1b142877ae7d768f5493ea9c9836af42c",
+   "note": "“Race aigneri ... is found in […]” names these lands, without a hedge, as places where a race of the bird is found.",
+   "rests_on": [
+    "wp:Description/p2/s1"
+   ]
+  },
+  {
+   "bird": "Vanellus indicus",
+   "fact": "map-4",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Pakistan” is filled and listed under “Lives”, for these words of Wikipedia’s: “Pakistan”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "afaeedb17542449a1705bace42e54e89efa6dfcc8d3a897129ab814efcf4b253",
+   "note": "The sentence says \"It breeds from […] ... eastwards across South Asia (... Pakistan ...)\" with no hedge. Breeding there carries \"Lives\".",
+   "rests_on": [
+    "wp:Distribution/p1/s1"
+   ]
+  },
+  {
+   "bird": "Vanellus indicus",
+   "fact": "map-5",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the areas “Jammu and Kashmir” and “Nepal” are filled and listed under “Lives”, for these words of Wikipedia’s: “Kashmir/Nepal”. The page fills it by this clause of its rule: the sentence names a part of the land; a part fills the land whole, as a book’s part does.",
+   "key_sha256": "36cdb5ff1756195a79dac408c71558d9d369e3effb856f68b9241cb4e61b2c0b",
+   "note": "\"up to 1800 […]\" names both as places within the breeding range; the 1800m is an altitude limit, not a hedge. Kashmir is taken as a part of Jammu and Kashmir under the part-fills-whole clause.",
+   "rests_on": [
+    "wp:Distribution/p1/s1"
+   ]
+  },
+  {
+   "bird": "Vanellus indicus",
+   "fact": "map-6",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Bangladesh” is filled and listed under “Lives”, for these words of Wikipedia’s: “eastern Bangladesh”. The page fills it by this clause of its rule: the sentence names a part of the land; a part fills the land whole, as a book’s part does.",
+   "key_sha256": "b6d7d69fd6a11145779ccd12e2e31b4b9bbedde0aa99b6a73cfd5f460d8f0bae",
+   "note": "\"atronuchalis the race […]\" names eastern Bangladesh as where a race of the bird lives. Under the rule this part fills Bangladesh as \"Lives\".",
+   "rests_on": [
+    "wp:Description/p2/s3"
+   ]
+  },
+  {
+   "bird": "Vanellus indicus",
+   "fact": "label-1",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "“Did he do it?”",
+   "key_sha256": "d232df4ad804d5382d285b310d477457d444c7b7330ba9c7462bad0ac20c2005",
+   "note": "The grounds render the alarm calls as \"did he […]\", from which comes the name \"did-he-do […]\". The title claims nothing more.",
+   "rests_on": [
+    "wp:lead/p1/s3",
+    "wp:Description/p4/s6",
+    "wp:Description/p1/s1",
+    "voice3",
+    "voice3"
+   ]
+  },
+  {
+   "bird": "Vanellus indicus",
+   "fact": "label-2",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Size and look",
+   "key_sha256": "e72e83f6a85c8c37b7d396110f42ff141aa6314ad60fefbcc405bb25cfbe12e9",
+   "note": "What stands under the title is plumage (\"wings and back […]...\", \"red fleshy wattle\") and measures (\"length ... 320–350 mm\", wing, wingspan). That is size and look.",
+   "rests_on": [
+    "wp:Description/p1/s2",
+    "wp:Description/p1/s3",
+    "wp:Description/p1/s5",
+    "wp:Description/p3/s2",
+    "wp:Description/p3/s2",
+    "size11",
+    "size11",
+    "wd:P2050"
+   ]
+  },
+  {
+   "bird": "Vanellus indicus",
+   "fact": "label-3",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the game card, the nest is:",
+   "key_sha256": "19f3a8ba3a7a2b020a456259400214430df6aa798abd50db80fc9d96e3c66471",
+   "note": "The game card prints \"nest: ground\", and the label only introduces it.",
+   "rests_on": [
+    "card:nest"
+   ]
+  },
+  {
+   "bird": "Vanellus indicus",
+   "fact": "which",
+   "kind": "say",
+   "round": "602",
+   "verdict": "true",
+   "line": "Sri Lanka and India are each filled whole, though the book has the bird in the low country of the island. Cutch, Kattiawar, Guzerat, Sindh, the North-west Provinces and Furreedpore, also named in the book, get no fill of their own. Kashmir, which the book gives as the upper end of the range, is not filled for the book’s words; it is filled for a sentence of Wikipedia’s. The Suliman hills, the island of Henjam, North-east Cachar and Burma are named in the book and not drawn.",
+   "key_sha256": "61a3ed92649eececdedbbdaebbaf57acd866b706debbd0d94862047bcb98e9a2",
+   "note": "The book has the bird \"widely distributed throughout the low country\" of Ceylon and \"extending from the extreme south up to Cashmir\" in India. The legend fills Jammu and Kashmir from Wikipedia's \"Kashmir/Nepal\", and the map lists the Suliman hills, Henjam, North-east Cachar and Burmah as not drawn; Cutch, Kattiawar, Guzerat, Sindh, the North-west Provinces and Furreedpore have no fill of their own.",
+   "rests_on": [
+    "habits1",
+    "range3",
+    "size6",
+    "range8",
+    "range10",
+    "range7"
+   ]
+  },
+  {
+   "bird": "Vanellus indicus",
+   "fact": "note-5",
+   "kind": "note",
+   "round": "602",
+   "verdict": "doubt",
+   "line": "Sri Lanka and India are filled from a book of 1880, the places marked “Wikipedia” from the article. Filled whole, though the source names a part: Bangladesh (the east), Nepal and Kashmir (up to 1,800 m), Iran (the south-west, in the first line below). West Asia, South Asia with the Indian subcontinent, and Southeast Asia, named below as regions, are not filled as regions: only those of their lands that a source names are. So Southeast Asia, where the article has another subspecies and the 1880 book an allied species (in Burma), stays plain. Baluchistan, Sindh, Kanyakumari, the valley of the Indus and the Persian Gulf with its island of Henjam get no fill of their own.",
+   "key_sha256": "40fa562e5f4b28aa59de3940c2b3fc8713ced64625304be9aa68ada61affd6f3",
+   "note": "The legend fills Iran from the aigneri sentence, \"found in Turkey […]\", which names all of Iran. So listing Iran as filled whole \"though the source names a part\" (\"SW Iran\" of the breeding line) points to a line that is not the fill's source. The rest holds: \"eastern Bangladesh\", \"up to 1800 […]\", \"in Burmah it is replaced by the allied species\", and the unfilled Baluchistan, Sindh, Kanyakumari, Indus valley and Henjam.",
+   "rests_on": [
+    "habits1",
+    "size6",
+    "size6",
+    "range7",
+    "range10",
+    "wp:Description/p2/s1",
+    "wp:Distribution/p1/s1",
+    "wp:Distribution/p1/s1",
+    "wp:Description/p2/s3",
+    "wp:Distribution/p1/s1",
+    "wp:Distribution/p1/s2",
+    "wp:Taxonomy/p2/s1",
+    "wp:Description/p2/s1",
+    "wp:Description/p2/s2",
+    "wp:Description/p2/s3",
+    "habits1",
+    "size6",
+    "range8",
+    "range10",
+    "range7"
+   ]
+  },
+  {
+   "bird": "Vanellus indicus",
+   "fact": "note-5",
+   "kind": "note",
+   "round": "603",
+   "verdict": "true",
+   "line": "Sri Lanka and India are filled from a book of 1880, the places marked “Wikipedia” from the article. Filled whole, though the source names a part: Bangladesh (the east), Nepal and Kashmir (up to 1,800 m). Iran is filled whole for a sentence that names it whole; the first line below names only its south-west. West Asia, South Asia with the Indian subcontinent, and Southeast Asia, named below as regions, are not filled as regions: only those of their lands that a source names are. So Southeast Asia, where the article has another subspecies and the 1880 book an allied species (in Burma), stays plain. Baluchistan, Sindh, Kanyakumari, the valley of the Indus and the Persian Gulf with its island of Henjam get no fill of their own.",
+   "key_sha256": "7ba9a5c1a4ce3445099ef8fd40f68701faaacd1a2945fe19a8910f98ec4ad520",
+   "note": "The map's Lives list matches the note. Sri Lanka and India rest on the 1880 book (\"most well-known Waders in Ceylon\", \"In India it is… one of the best-known birds\"). Only parts are named for \"eastern Bangladesh\" and \"up to […]\"; \"SW Iran\" stands in the first line, while the aigneri sentence names Iran whole. Southeast Asia (\"another sub-species\", Burmah's \"allied species\"), Baluchistan, Sindh, Kanyakumari, the Indus valley and Henjam are all absent from the fill, as the note says.",
+   "rests_on": [
+    "habits1",
+    "size6",
+    "size6",
+    "range7",
+    "range10",
+    "wp:Description/p2/s1",
+    "wp:Distribution/p1/s1",
+    "wp:Distribution/p1/s1",
+    "wp:Description/p2/s3",
+    "wp:Distribution/p1/s1",
+    "wp:Distribution/p1/s2",
+    "wp:Taxonomy/p2/s1",
+    "wp:Description/p2/s1",
+    "wp:Description/p2/s2",
+    "wp:Description/p2/s3",
+    "habits1",
+    "size6",
+    "range8",
+    "range10",
+    "range7"
+   ]
+  },
+  {
+   "bird": "Vanellus indicus",
+   "fact": "rng3",
+   "kind": "say",
+   "round": "630",
+   "verdict": "true",
+   "line": "An 1880 book on the birds of Sri Lanka calls it one of the island’s best-known waders. In India, it says, the bird reaches from the far south up to Kashmir and is abundant everywhere in Sindh. In Furreedpore it was found to be a permanent resident; further east than that it grows scarce, and in Burma an allied species replaces it. The book adds that it was procured on Henjam, an island in the Persian Gulf.",
+   "key_sha256": "5b9ed04ce422de1e49596ed7573707158a87d8d09391cc0fcac8c1e4a510463f",
+   "note": "Each clause matches Legge's 1880 Birds of Ceylon, p. 963: 'one of the most well-known Waders in Ceylon', 'extending from the extreme south up to Cashmir', 'in Sindh is everywhere abundant', 'In Furreedpore … a permanent resident; but further east it becomes scarce … in Burmah it is replaced by the allied species', and 'In the Persian Gulf … procured it on the island of Henjam'.",
+   "rests_on": [
+    "habits1",
+    "size6",
+    "range8",
+    "range10",
+    "range7"
+   ]
+  },
+  {
+   "bird": "Vanellus indicus",
+   "fact": "note-5",
+   "kind": "note",
+   "round": "630",
+   "verdict": "true",
+   "line": "Sri Lanka and India are filled from a book of 1880, the places marked “Wikipedia” from the article. Filled whole, though the source names a part: Bangladesh (the east), Nepal and Kashmir (up to 1,800 m). Iran is filled whole for a sentence that names it whole; the first line below names only its south-west. West Asia, South Asia with the Indian subcontinent, and Southeast Asia, named below as regions, are not filled as regions: only those of their lands that a source names are. So Southeast Asia, where the article has another subspecies and the 1880 book an allied species (in Burma), stays plain. Baluchistan, Sindh, Kanyakumari, the valley of the Indus and the Persian Gulf with its island of Henjam get no fill of their own.",
+   "key_sha256": "86f544b0df76608f62f0dc32ab4a7a5bd7f9a2b1ba8ec530e8d8b543227fb9d1",
+   "note": "The map's 'Lives' list fits the note: Sri Lanka and India from the 1880 book, Turkey, Iran, Iraq and Afghanistan from 'Race aigneri … Turkey, Iran, Iraq […] Bangladesh, Nepal and Kashmir filled whole from 'eastern Bangladesh' and 'up to […]'. The breeding sentence does name only 'SW Iran', Southeast Asia has 'another sub-species' and Burmah 'the allied species', and Baluchistan, Sindh, Kanyakumari, the Indus valley and Henjam are not among the filled areas.",
+   "rests_on": [
+    "habits1",
+    "size6",
+    "size6",
+    "range7",
+    "range10",
+    "wp:Description/p2/s1",
+    "wp:Distribution/p1/s1",
+    "wp:Distribution/p1/s1",
+    "wp:Description/p2/s3",
+    "wp:Distribution/p1/s1",
+    "wp:Distribution/p1/s2",
+    "wp:Taxonomy/p2/s1",
+    "wp:Description/p2/s1",
+    "wp:Description/p2/s2",
+    "wp:Description/p2/s3",
+    "habits1",
+    "size6",
+    "range8",
+    "range10",
+    "range7"
+   ]
+  }
+ ]
+}

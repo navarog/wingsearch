@@ -1,0 +1,818 @@
+{
+ "about": "A second reader’s verdict on every line, note, title and name of a page in sections. Each reading is held to the very words read: “key_sha256” is the SHA-256 of the line, then “ ⟵ ”, then the words it rests on joined by “ ¦ ” (sections.reading_key); the generator makes those words anew from the pinned sources and looks the hash up. “rests_on” names where those words stand. The grounds themselves are not kept (they may be sentences of Wikipedia’s); a reader’s note is kept with any row of five words or more of such a sentence cut short. Written by tools/sections_readings.py.",
+ "readings": [
+  {
+   "bird": "Merops orientalis",
+   "fact": "lead1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Like the other bee-eaters of its genus it eats mostly insects, and bees, wasps and ants above all. It darts out from an open perch and catches them in the air.",
+   "key_sha256": "04ebb8212c738e91d1fab891c5ec3deeb342d3a36fce5e42a9ffd52c91e0773e",
+   "note": "The grounds say \"Like other species […]\". \"Mostly\" keeps the hedge of \"predominantly\".",
+   "rests_on": [
+    "wp:Behaviour_and_ecology/p1/s1"
+   ]
+  },
+  {
+   "bird": "Merops orientalis",
+   "fact": "lead1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Before it swallows its catch, a bee-eater beats it on the perch again and again: that takes out the sting and breaks the hard outer shell.",
+   "key_sha256": "5fe761808c91c3df3689ba94f04b06ae1450c78ad21f551942ea6c97ce5c3df0",
+   "note": "The grounds say \"removes stings and […]\" before swallowing. The line says the same in plainer words.",
+   "rests_on": [
+    "wp:Behaviour_and_ecology/p1/s2"
+   ]
+  },
+  {
+   "bird": "Merops orientalis",
+   "fact": "len",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Length, long tail feathers left out: 16–18 cm",
+   "key_sha256": "6acba97f19617dcff046107df690ef1ec1b896d7227e917b94719ab87e847ddb",
+   "note": "The grounds say \"16–18 centimetres ... long excluding the […]\". The number, unit, span and name all match.",
+   "rests_on": [
+    "wp:Description/p1/s2"
+   ]
+  },
+  {
+   "bird": "Merops orientalis",
+   "fact": "tail",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "The long tail feathers add: 7 cm",
+   "key_sha256": "f51029d1f316dfd8c47728161ce581e6d137045a8b209734808d9f40ff070b94",
+   "note": "The grounds say \"elongated central tail […]\". The figure and its name match.",
+   "rests_on": [
+    "wp:Description/p1/s2"
+   ]
+  },
+  {
+   "bird": "Merops orientalis",
+   "fact": "look1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its whole plumage is bright green. A blue tinge shows above all on chin and throat, a golden-rufous one on the upper back and the crown.",
+   "key_sha256": "25f7a3c770d44b6bf317dbe5b94a7e86f686060cca02779691160e1e5b4f7028",
+   "note": "The grounds say \"entire plumage is […]\". The line keeps the hedge \"especially\" as \"above all\".",
+   "rests_on": [
+    "wp:Description/p1/s3"
+   ]
+  },
+  {
+   "bird": "Merops orientalis",
+   "fact": "look1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A thin black stripe runs in front of the eye and on behind it. Below the throat, where the breast begins, lies a slender black crescent.",
+   "key_sha256": "f4f44d7c2c82d392d554fbb02bbd5448ba756ed877cf44f924146d2550bc25e4",
+   "note": "The grounds say \"A fine black […]\". The line follows them.",
+   "rests_on": [
+    "wp:Description/p1/s5"
+   ]
+  },
+  {
+   "bird": "Merops orientalis",
+   "fact": "lead2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wherever it lives it is a familiar bird: abundant, and fairly tame.",
+   "key_sha256": "d4429661d13f74ba9259fe3fecaac4dd26e83a2da9dbf7def0e27cd1bb57a5be",
+   "note": "The grounds say \"an abundant and […]\". The line adds nothing to this.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s1"
+   ]
+  },
+  {
+   "bird": "Merops orientalis",
+   "fact": "lead2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1880 book on the birds of Sri Lanka calls it one of the most charmingly fearless little birds of the island, and on the eastern sea-coast so tame that it may almost be knocked down with a stick.",
+   "key_sha256": "1095360ab5bb79585e598795dd4058f9b63f76ae3c775b3effadaa867e0fd771",
+   "note": "Legge's 1880 \"History of the Birds of Ceylon\" says \"one of the most charmingly fearless little birds in Ceylon\". Of \"the sea-coast of the eastern side of the island\" it says \"so tame that it may be almost knocked down with a stick\". The book kind, the year and Ceylon as Sri Lanka all match.",
+   "rests_on": [
+    "food1",
+    "habitat4"
+   ]
+  },
+  {
+   "bird": "Merops orientalis",
+   "fact": "look2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The iris of the eye is crimson, the bill black, the legs dark grey. Male and female look alike.",
+   "key_sha256": "cb6670484d58eefd6d845ac238c6c409889eeb865f6de970333ffa1df3869855",
+   "note": "The grounds say \"The iris is […]\" and \"The sexes are alike.\"",
+   "rests_on": [
+    "wp:Description/p1/s6",
+    "wp:Description/p1/s11"
+   ]
+  },
+  {
+   "bird": "Merops orientalis",
+   "fact": "size-book",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1880 book on the birds of Sri Lanka gives these measures of the grown male and female:",
+   "key_sha256": "1c54b1f7b54eb45e8bd9152428bd75308725070bf48626090b1df3edb63c5214",
+   "note": "Legge, 1880, p. 309 heads its measures \"Adult male and female\". The line rightly calls these measures of the grown male and female in an 1880 book on Ceylon's birds.",
+   "rests_on": [
+    "size11"
+   ]
+  },
+  {
+   "bird": "Merops orientalis",
+   "fact": "span",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "From wing tip to wing tip, Wikidata gives 0.231 metre (23.1 cm). Its source is a study of the threat of collision for birds at a wind farm in the northern Western Ghats of India.",
+   "key_sha256": "66c923f793183d88933b77cd026a4b5f64093a957ce7b3bb447a4082a86acf63",
+   "note": "Wikidata gives \"wingspan: 0.231 metre\", and its stated source is the Bhambarwadi Wind Farm collision threat assessment in the northern Western Ghats, India.",
+   "rests_on": [
+    "wd:P2050"
+   ]
+  },
+  {
+   "bird": "Merops orientalis",
+   "fact": "hab1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It breeds in open country that has bushes, and is found in forest, thin scrub and grassland. Often it is a good way from water, which sets it apart from some other bee-eaters.",
+   "key_sha256": "30e99ce4ef1a349893d054fa75f47de1618015760853c763052b19fe99156c05",
+   "note": "The grounds say \"breeds in open […]\" and \"Unlike some other […]\"; the line keeps \"often\" and \"some\".",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s2",
+    "wp:lead/p1/s4",
+    "wp:Distribution_and_habitat/p1/s5"
+   ]
+  },
+  {
+   "bird": "Merops orientalis",
+   "fact": "hab2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The plains are where it is mostly seen; yet in the Himalayas it can sometimes be found as high as 2,000 m.",
+   "key_sha256": "9ed2f7bea637ab6966576b5912635ba6b3f70fa52bd5f111b0b43c006c3cd7ba",
+   "note": "The grounds say \"mostly seen in […]\"; the line keeps both hedges and the figure.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p2/s1"
+   ]
+  },
+  {
+   "bird": "Merops orientalis",
+   "fact": "hab3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1880 book on the birds of Sri Lanka found it most abundant on open scrubby land near the sea-coast, round the north of the island and along its south-east and east.",
+   "key_sha256": "40da338bd0742df2dbf2dbd2e8444ba7cac6ce9aa467649ef6c666f1589b3527",
+   "note": "Legge, A History of the Birds of Ceylon, 1880, says \"most abundant about open scrubby land near the sea-coast round the north of the island and along the south-east and eastern sea-boards\"; Ceylon is Sri Lanka.",
+   "rests_on": [
+    "habitat2"
+   ]
+  },
+  {
+   "bird": "Merops orientalis",
+   "fact": "food1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its food is flying insects: bees, wasps and ants above all, as with the other bee-eaters of its genus. The prey it preferred was mostly beetles. Sometimes it is known to take crabs.",
+   "key_sha256": "b4ca72b6ace3d8589befe743a889440af29a26c11b1a36be70a8e7dfe3be3980",
+   "note": "The grounds say \"feed on flying insects\", \"Like other species […]\" and \"sometimes known to […]\". The line leaves out \"followed by hymenopterans\", which is allowed, and keeps the hedges.",
+   "rests_on": [
+    "wp:Behaviour_and_ecology/p4/s1",
+    "wp:Behaviour_and_ecology/p1/s1",
+    "wp:Behaviour_and_ecology/p4/s2",
+    "wp:Behaviour_and_ecology/p4/s4"
+   ]
+  },
+  {
+   "bird": "Merops orientalis",
+   "fact": "food1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1880 book on the birds of Sri Lanka says it usually preys on small flies or on tiny beetles (“minute Coleoptera” in the book), and avoids large dragonflies and other giants among the insects.",
+   "key_sha256": "16c2836618709224742f99d639005300d747e0ffc3b3aeb53693bd41f5bba43f",
+   "note": "Legge, 1880, p. 311: \"usually preys on small flies or minute Coleoptera, avoiding large dragonflies and other giants of the insect kingdom\"; the line keeps \"usually\".",
+   "rests_on": [
+    "food3"
+   ]
+  },
+  {
+   "bird": "Merops orientalis",
+   "fact": "clutch",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Eggs in a clutch: 3–5 eggs",
+   "key_sha256": "0bebcedff779504e3efab2b10a7968318aedf1b90a6d87747a96421978bd7ba2",
+   "note": "The sentence says \"the 3–5 […]\"; the line gives the same number, span and thing.",
+   "rests_on": [
+    "wp:Behaviour_and_ecology/p2/s5"
+   ]
+  },
+  {
+   "bird": "Merops orientalis",
+   "fact": "incub",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Days on the eggs: about 14 days",
+   "key_sha256": "c44a8d8da1e98c4784760b5c3dd35f153a011a2565cfabeec3b53b0b0bf8855c",
+   "note": "The sentence says \"an incubation period […]\"; the line keeps the figure and the hedge \"about\".",
+   "rests_on": [
+    "wp:Behaviour_and_ecology/p2/s9"
+   ]
+  },
+  {
+   "bird": "Merops orientalis",
+   "fact": "nest1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It breeds between March and June, and often a pair nests alone, which many bee-eaters do not. The nest is a tunnel made in a bank of sand, which can be up to 1.5 metres long, or a hollow in an upright bank of mud.",
+   "key_sha256": "1a2b3eace60eba6caee647346b932cfc2c5d46c17646c3f5d9a160c8cf4feed4",
+   "note": "The grounds say \"from March to June\", \"Unlike many bee […]\" and \"hollows in vertical […]\"; the line keeps \"often\" and \"up to\".",
+   "rests_on": [
+    "wp:Behaviour_and_ecology/p2/s1",
+    "wp:Behaviour_and_ecology/p2/s2",
+    "wp:Behaviour_and_ecology/p2/s4",
+    "wp:Behaviour_and_ecology/p2/s5"
+   ]
+  },
+  {
+   "bird": "Merops orientalis",
+   "fact": "nest-book",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1880 book says it cuts the hole with its bill and scrapes the loose earth away with its little feet. How deep, in the book’s words:",
+   "key_sha256": "d389bb88146d7a2658b76ab6ea112931f45426b61f48e79cfddb394812251461",
+   "note": "Legge, 1880, p. 311: \"cuts the hole… with its bill, scraping away the loose earth with its little feet\". The quoted depth that follows the colon is not given here, so only the lead-in is judged.",
+   "rests_on": [
+    "size9"
+   ]
+  },
+  {
+   "bird": "Merops orientalis",
+   "fact": "eggs1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The eggs are glossy white and very round. They lie on the bare ground of a chamber where the tunnel ends, and both parents sit on them.",
+   "key_sha256": "51070e49600b5531ce7569ada37ffd4409c5e1e00a95212e0d580775ea0a543f",
+   "note": "\"very spherical and […]\" and \"Both sexes incubate\" carry each part of the line.",
+   "rests_on": [
+    "wp:Behaviour_and_ecology/p2/s5",
+    "wp:Behaviour_and_ecology/p2/s6",
+    "wp:Behaviour_and_ecology/p2/s8"
+   ]
+  },
+  {
+   "bird": "Merops orientalis",
+   "fact": "young1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "They do not all hatch at once. After 3 to 4 weeks the chicks fledge. Helpers often join a breeding pair.",
+   "key_sha256": "c46c03015bf565bf13e81441eed005ea2d15b0e6e13a7f97487aa8991301997b",
+   "note": "\"hatch asynchronously\", \"fledge in 3 […]\" carry the line, and the hedge \"often\" is kept.",
+   "rests_on": [
+    "wp:Behaviour_and_ecology/p2/s9",
+    "wp:Behaviour_and_ecology/p2/s3"
+   ]
+  },
+  {
+   "bird": "Merops orientalis",
+   "fact": "voice1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The bird usually gives this trill while flying. An 1880 book hears a sweet little chirrup, and says the bird seizes an insect with an audible snap of its bill.",
+   "key_sha256": "53d933b942702b31ee6db9730015afb28e90a5a0703f4822d39986e4feef2ea4",
+   "note": "\"usually given in flight\" is kept. Legge's 1880 book has \"a sweet little chirrup\" and an insect \"which it seizes with an audible snap of its bill\".",
+   "rests_on": [
+    "wp:Description/p2/s1",
+    "voice2"
+   ]
+  },
+  {
+   "bird": "Merops orientalis",
+   "fact": "hunt1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It often hunts from a low perch, perhaps only a metre high or less, and readily uses the wires of fences and electric wires.",
+   "key_sha256": "325eb90ecb6b845261d0c4fd1d4c320674842ddbb895d8fd11c14350a02586cf",
+   "note": "\"often hunts from […]\" and \"readily makes use […]\". The hedges \"often\" and \"maybe\" are kept.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s3",
+    "wp:Distribution_and_habitat/p1/s4"
+   ]
+  },
+  {
+   "bird": "Merops orientalis",
+   "fact": "roost1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Small groups are what one usually sees, and often a large number roost together: 200 to 300. At the roost the birds move about excitedly and call loudly, and often they burst apart before they settle back into the roost tree.",
+   "key_sha256": "23215b1e9174dc3bc9294019a3fb9ff8bb05d4e419a95939880a82691e151933",
+   "note": "\"usually seen in […])\" and \"often explosively dispersing […]\" match, with the hedges kept.",
+   "rests_on": [
+    "wp:Behaviour_and_ecology/p1/s6",
+    "wp:Behaviour_and_ecology/p1/s7"
+   ]
+  },
+  {
+   "bird": "Merops orientalis",
+   "fact": "which",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Sri Lanka is filled whole, though the book has the bird in the dry parts of the low country, and Iran whole for the book’s “Persia”. Beluchistan, Tenasserim and Arrakan, which the book also names, get no fill of their own. Northern Africa with Egypt, Nubia and Abyssinia, and the Indo-Chinese countries, are named in the book and not drawn.",
+   "key_sha256": "41184d70f38481e46dfd7aa8e3e3c54ab4a3ad3c2ae97c80cabf96b122faf61f",
+   "note": "The legend and map list Sri Lanka, India, Myanmar, Iran and Pakistan as filled. The book's \"dry parts of the low country\" and \"Persia\" are as stated, and Northern Africa with Egypt, Nubia and Abyssinia and the Indo-Chinese countries are listed as \"Named in the book, not drawn\". Beluchistan, Tenasserim and Arrakan have no legend entry of their own.",
+   "rests_on": [
+    "range12",
+    "range13",
+    "range14",
+    "range11"
+   ]
+  },
+  {
+   "bird": "Merops orientalis",
+   "fact": "rng1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It is spread widely over Asia: from Iran’s southern coast in the west, across the Indian subcontinent, and as far east as Vietnam. It stays all year, or moves only a short way with the seasons.",
+   "key_sha256": "e8b8dca78e41e28ad7716bc0645bb2e5ad82b9a8ba81eac00cb0fdbb683f9bea",
+   "note": "\"resident or with […]\".",
+   "rests_on": [
+    "wp:lead/p1/s2"
+   ]
+  },
+  {
+   "bird": "Merops orientalis",
+   "fact": "rng1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "South Asia’s lowlands have it all year. Some populations move with the seasons: in the rainy season off to drier regions, and for the winter to warmer ones. The patterns of these moves are not clear. Parts of Pakistan have it as a summer visitor.",
+   "key_sha256": "ae3a36e3794734a685145b037acaa8d30922192a9e0b4bfc424515185246c3eb",
+   "note": "\"resident in the […], warmer in winter) and \"In parts of […]\".",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p2/s2",
+    "wp:Distribution_and_habitat/p2/s3"
+   ]
+  },
+  {
+   "bird": "Merops orientalis",
+   "fact": "rng-book",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1880 book on the birds of Sri Lanka calls it a resident, very numerous in all the dry parts of the low country, and has it breed in sand hills on the island. It has the bird all over India and on into Burma and the Indo-Chinese countries, and westward through “Beluchistan” and Persia to northern Africa, where it says it is not uncommonly found in Egypt, Nubia and Abyssinia.",
+   "key_sha256": "4bc58e6b4cb1d01c40ad5c016ffde2cda6aae32291ba455c89a517ee9d97d624",
+   "note": "Legge's 1880 History of the Birds of Ceylon says \"resident species and very numerous in all the dry parts of the low country\" and \"breeds in the sand hills at Hambantota and other similar localities in Ceylon\". It also says \"spread all over India, extending into Burmah… and the Indo-Chinese countries\" and \"through Beluchistan and Persia to Northern Africa… not uncommonly found in Egypt, Nubia, and Abyssinia\".",
+   "rests_on": [
+    "range13",
+    "range12",
+    "range14",
+    "range11"
+   ]
+  },
+  {
+   "bird": "Merops orientalis",
+   "fact": "rng2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The green bee-eaters of Africa and of the Arabian Peninsula were once counted as this species. Now they are held to be two species of their own: the one is called African green bee-eater, the other Arabian green bee-eater.",
+   "key_sha256": "1903cc7a85066dc6c17df5ba26d0d1fce2fc72ceb9b24880a8264875fa3790b0",
+   "note": "\"Populations in Africa […]\".",
+   "rests_on": [
+    "wp:lead/p1/s3"
+   ]
+  },
+  {
+   "bird": "Merops orientalis",
+   "fact": "con1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It is becoming common in towns and suburbs too, where it has been seen to perch on television antennae.",
+   "key_sha256": "cd77d9fdc29887bc04e5675b2221584257906c4f1889ba035f70c62942e96433",
+   "note": "The ground says it is \"also becoming […]\". Towns and suburbs is a plain rendering of that.",
+   "rests_on": [
+    "wp:Behaviour_and_ecology/p1/s8"
+   ]
+  },
+  {
+   "bird": "Merops orientalis",
+   "fact": "con2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "People who keep bees can sometimes find it a nuisance.",
+   "key_sha256": "51fc814da639b991d859c7f0c87dd2c08398982241595eb2b77df32be05906c4",
+   "note": "The ground says \"can sometimes be […]\", and the line keeps the hedge \"sometimes\".",
+   "rests_on": [
+    "wp:Behaviour_and_ecology/p4/s1"
+   ]
+  },
+  {
+   "bird": "Merops orientalis",
+   "fact": "ff1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "By one study’s suggestion, this bird may be able to read what a human watcher is doing. The birds could predict whether a person standing in a certain spot would be able to see the entrance of the nest, and acted so as not to give away where the nest was.",
+   "key_sha256": "bec47d95af93f1af3f4a06a53e228b2e5836ba0adeb218e6aa20fb14941f286b",
+   "note": "The line keeps the hedges \"A study suggested\" and \"may be capable […]\". It renders \"showed an ability […]\" faithfully.",
+   "rests_on": [
+    "wp:Behaviour_and_ecology/p2/s10",
+    "wp:Behaviour_and_ecology/p2/s11"
+   ]
+  },
+  {
+   "bird": "Merops orientalis",
+   "fact": "ff1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Before, it was believed that only primates could put themselves in another’s place like this.",
+   "key_sha256": "727e3e1842c11129e0876341fa57e360a629cad3e8bf98fb1aeac45d3b1c6589",
+   "note": "The ground says \"was previously believed […]\". The line's \"only\" and \"before\" are the source's own.",
+   "rests_on": [
+    "wp:Behaviour_and_ecology/p2/s12"
+   ]
+  },
+  {
+   "bird": "Merops orientalis",
+   "fact": "ff2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It bathes in sand more often than other bee-eaters do. Sometimes it bathes in water as well, dipping in as it flies.",
+   "key_sha256": "b8505b71de4952f2a24ccc6bd98306c711f7a3759ae0a9b4b5643ed53b03b3ea",
+   "note": "The ground says \"sand-bathe more […]\".",
+   "rests_on": [
+    "wp:Behaviour_and_ecology/p1/s5"
+   ]
+  },
+  {
+   "bird": "Merops orientalis",
+   "fact": "ff3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In the morning it is somewhat sluggish. Well after sunrise the birds may still be found huddled close together on wires, their bills sometimes tucked into their backs.",
+   "key_sha256": "6b424cb2acbd9a72ee3ac725d667e33eea3801ff1ac3d5e08d5f08b38f71f2b8",
+   "note": "The ground says \"somewhat sluggish in […]\". The line keeps both \"may\" and \"sometimes\".",
+   "rests_on": [
+    "wp:Behaviour_and_ecology/p1/s4"
+   ]
+  },
+  {
+   "bird": "Merops orientalis",
+   "fact": "nam1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "John Latham, an English ornithologist, was the first to describe it, in 1801. The scientific name he used is still its name today.",
+   "key_sha256": "92041c46f31eee2cdffbe1f0ae2f474dc5e282cd93c720649555bb45c9860d0c",
+   "note": "The ground says \"first described by […]\".",
+   "rests_on": [
+    "wp:Taxonomy_and_systematics/p1/s1"
+   ]
+  },
+  {
+   "bird": "Merops orientalis",
+   "fact": "nam2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wikipedia’s article calls it Asian green bee-eater, and says it is known too as little green bee-eater or simply as green bee-eater.",
+   "key_sha256": "e1e3830acd4282353b3e3a54e6317f5f6f6fffb3b51e604117cde28fbf1e2ef2",
+   "note": "The ground says \"The Asian green […]\".",
+   "rests_on": [
+    "wp:lead/p1/s1"
+   ]
+  },
+  {
+   "bird": "Merops orientalis",
+   "fact": "nam2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1880 book heads its account “Merops viridis”, the Green Bee-eater, and says that Europeans in India and Sri Lanka called the bird “Flycatcher”.",
+   "key_sha256": "cc393af410142fb9d8ebf2e249b9dd05cfaadcc710be99927bfb27e6c127680d",
+   "note": "The grounds show Legge, A History of the Birds of Ceylon, 1880, headed \"MEROPS VIRIDIS. (THE GREEN BEE-EATER.)\", and \"Flycatcher, Europeans in India and Ceylon\". Ceylon is the older name of Sri Lanka.",
+   "rests_on": [
+    "H:s",
+    "name9"
+   ]
+  },
+  {
+   "bird": "Merops orientalis",
+   "fact": "nam3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The same book lists names people gave the bird, two of them with their meaning:",
+   "key_sha256": "09f1188377cf0902018d4fc1ed9691a6bca0380d8964c67f83482315aec25bfd",
+   "note": "The same 1880 Legge page lists several names. Exactly two are glossed: Bansputtee, lit. \"Bamboo-leaf\", and Chinna passeriki, lit. \"Small green bird\".",
+   "rests_on": [
+    "name9"
+   ]
+  },
+  {
+   "bird": "Merops orientalis",
+   "fact": "note-1",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "Both weights are Wikidata’s, each from the same work on the body sizes of birds.",
+   "key_sha256": "57dd1f275174b7792d14eee0ad4522c21ffd4e48f5fd691b6d93d18bebb5ff2f",
+   "note": "Both Wikidata statements, 18 gram as adult weight and 3.11 gram as birth weight, are 'stated in: AVIAN BODY SIZES IN RELATION TO FECUNDITY, MATING SYSTEM, DISPLAY BEHAVIOR, AND RESOURCE SHARING'.",
+   "rests_on": [
+    "wd:P2067:2",
+    "wd:P2067:1"
+   ]
+  },
+  {
+   "bird": "Merops orientalis",
+   "fact": "note-2",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "“Ants” and “beetles” are Wikipedia’s words, “flies” is an 1880 book’s. The picture of one beetle stands for “beetles”.",
+   "key_sha256": "4413917f6a0be882eeacb289cbb377a848b4ed21c05250259002c3c1e45a9015",
+   "note": "'ants' stands in the Wikipedia sentence 'especially bees, wasps […]', 'beetles' in 'mostly beetles', and 'small flies' in Legge 1880. The beetle picture is judged a 'stand-in', so 'stands for' fits.",
+   "rests_on": [
+    "wp:Behaviour_and_ecology/p1/s1",
+    "wp:Behaviour_and_ecology/p4/s2",
+    "food3"
+   ]
+  },
+  {
+   "bird": "Merops orientalis",
+   "fact": "note-3",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “to Northern Africa, and there is not uncommonly found in Egypt, Nubia, and Abyssinia”, and the map does not draw it: lands of Africa, which the book reaches going westward of India, beyond Persia: another continent than the other lands it names for the bird.",
+   "key_sha256": "65232622a6eded2db1fbe8e9fa271a1af0ba1de77c6eafdd269750bc878bbd3f",
+   "note": "The book says 'Westward of India it extends through Beluchistan and Persia to Northern Africa … Egypt, Nubia, and Abyssinia', and the map lists these words as 'Named in the book, not drawn'. That Africa is another continent than the Asian lands the book names is only a plain description.",
+   "rests_on": [
+    "range11"
+   ]
+  },
+  {
+   "bird": "Merops orientalis",
+   "fact": "note-4",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “the Indo-Chinese countries”, and the map does not draw it: a group of countries, of which the book names none by itself.",
+   "key_sha256": "a2d4a73796faff4577809f5fc74f381ba8a63adca7ec81f4fb749be9a4d14914",
+   "note": "The book has 'Burmah, Tenasserim, Arrakan, and the Indo-Chinese countries', naming those three apart and none of the Indo-Chinese countries by name. The map lists the phrase as not drawn.",
+   "rests_on": [
+    "range14"
+   ]
+  },
+  {
+   "bird": "Merops orientalis",
+   "fact": "note-5",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "Sri Lanka, India, Myanmar and Iran are filled from a book of 1880, Pakistan for a sentence of Wikipedia’s that has the bird as a summer visitor in parts of it. Iran is filled whole, though the first line below names only its southern coast. The Indian subcontinent and South Asia, named below as regions, are not filled as regions: only those of their lands that a source names are. Vietnam, the range’s eastern end, would stand apart from the other fills and is left plain, as are the book’s “Indo-Chinese countries”. Africa is not filled, though the 1880 book has the bird in Egypt, Nubia and Abyssinia: the green bee-eaters of Africa and of Arabia count as species of their own today. The Himalayas, a range of mountains, are not drawn.",
+   "key_sha256": "7a3fb7f27c217413c09684a1421ec01086d58cda3f7aff0ac86baa42008ed092",
+   "note": "The map gives 'Lives: Sri Lanka, India, Myanmar, Iran, Pakistan', the four from Legge 1880 and Pakistan from 'In parts of […]'. 'from coastal southern Iran … to Vietnam' and the African and Arabian split ('now considered to […]') match what the note says, and the picture's eastern edge of 102° E agrees with Vietnam being left plain.",
+   "rests_on": [
+    "range12",
+    "range14",
+    "range11",
+    "wp:Distribution_and_habitat/p2/s3",
+    "range11",
+    "range14",
+    "wp:lead/p1/s2",
+    "wp:Distribution_and_habitat/p2/s2",
+    "wp:Distribution_and_habitat/p2/s3",
+    "range13",
+    "range12",
+    "range14",
+    "range11",
+    "wp:lead/p1/s3",
+    "wp:Distribution_and_habitat/p2/s1"
+   ]
+  },
+  {
+   "bird": "Merops orientalis",
+   "fact": "map-1",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Sri Lanka” (a country of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “breeds in the sand hills at Hambantota and other similar localities in Ceylon”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "1cbdd2ba8dff8a20befde15b468e8536fa7cb14d8e524bfac4c9f077b1682e5a",
+   "note": "'breeds in the sand hills at Hambantota and other similar localities in Ceylon': Ceylon is the older name of Sri Lanka, and breeding there means it is found there. The book means only parts of the island, which the rule allows.",
+   "rests_on": [
+    "range12"
+   ]
+  },
+  {
+   "bird": "Merops orientalis",
+   "fact": "map-2",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “India” (a country of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “spread all over India, extending into Burmah”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "d846a604fe02927e0ae231ad1862deb99b8f1522d952749eb44156c9de843988",
+   "note": "'This species is spread all over India' names India and says the bird is found there.",
+   "rests_on": [
+    "range14"
+   ]
+  },
+  {
+   "bird": "Merops orientalis",
+   "fact": "map-3",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Myanmar” (a country of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “spread all over India, extending into Burmah”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "2f8ab1ca0d9a9141bba2c9e5121bde46f20f00e8f650f02f0646afc67aa48f47",
+   "note": "'extending into Burmah': Burmah is the older name of Myanmar, and the bird is said to extend into it, so it is found there. Possibly only a part is meant, which the rule allows.",
+   "rests_on": [
+    "range14"
+   ]
+  },
+  {
+   "bird": "Merops orientalis",
+   "fact": "map-4",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Iran” (a country of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “it extends through Beluchistan and Persia”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "8fe4d23eb4cb3ee1381cb9b9ad16ab1e9d24b6cb371e43f3eddafb013cb069dd",
+   "note": "'it extends through Beluchistan and Persia': Persia is the older name of Iran, and 'extends through' says the bird is found there, not that Persia is a limit.",
+   "rests_on": [
+    "range11"
+   ]
+  },
+  {
+   "bird": "Merops orientalis",
+   "fact": "map-5",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Pakistan” is filled and listed under “Lives”, for these words of Wikipedia’s: “Pakistan”. The page fills it by this clause of its rule: the sentence names a part of the land; a part fills the land whole, as a book’s part does.",
+   "key_sha256": "39ce47353893f2d98cf291b16be5d76ac082bf1052f6b6dbde610865eb89ae80",
+   "note": "'In parts of […]' says the bird is found in part of Pakistan. Under the stated clause a part fills the land whole, and 'Lives' asks only that it is found there.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p2/s3"
+   ]
+  },
+  {
+   "bird": "Merops orientalis",
+   "fact": "label-1",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "The bee catcher",
+   "key_sha256": "ec3577c9c8ee197c4e88aac36d847c1e06b1e4a97f4d2e4c202627e785b46062",
+   "note": "The article says bee-eaters 'predominantly […]'. A plain title like 'The bee catcher' claims no more than that.",
+   "rests_on": [
+    "wp:Behaviour_and_ecology/p1/s1",
+    "wp:Behaviour_and_ecology/p1/s2",
+    "wp:Description/p1/s2",
+    "wp:Description/p1/s2",
+    "wp:Description/p1/s3",
+    "wp:Description/p1/s5",
+    "wp:Distribution_and_habitat/p1/s1",
+    "food1",
+    "habitat4"
+   ]
+  },
+  {
+   "bird": "Merops orientalis",
+   "fact": "label-2",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "A grown bird’s weight",
+   "key_sha256": "f6ab441d9484333463edae90973884b647aa36118123543ef63c39ba5b3d17eb",
+   "note": "Wikidata gives 'mass: 18 gram' with the role 'adult weight', which matches 'A grown bird’s weight'.",
+   "rests_on": [
+    "wd:P2067:2"
+   ]
+  },
+  {
+   "bird": "Merops orientalis",
+   "fact": "label-3",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its weight at birth",
+   "key_sha256": "564408d0a97a10c78929663f66940ffd3bc98fce45c52f13000c3a28486e514b",
+   "note": "Wikidata gives 'mass: 3.11 gram' with the role 'birth weight'. 'Its weight at birth' says the same.",
+   "rests_on": [
+    "wd:P2067:1"
+   ]
+  },
+  {
+   "bird": "Merops orientalis",
+   "fact": "label-4",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Size and look",
+   "key_sha256": "1308f18d6669e80793f74f22df4144fb9b0f1e04e6b55c42fa493d653081a537",
+   "note": "Under the title stand colour of iris, bill and legs, 'The sexes are alike', weights, the 1880 measures and the wingspan. All are size or look.",
+   "rests_on": [
+    "wp:Description/p1/s6",
+    "wp:Description/p1/s11",
+    "wd:P2067:2",
+    "wd:P2067:1",
+    "size11",
+    "size11",
+    "wd:P2050"
+   ]
+  },
+  {
+   "bird": "Merops orientalis",
+   "fact": "label-5",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1880 book has:",
+   "key_sha256": "7e5c9b20162b688e4a485a2044428a2def18b683e1e67e8707ba277a6e8fb7e7",
+   "note": "The quotation is from Legge, A History of the Birds of Ceylon, vol. 1, 1880, p. 311, so it is an 1880 book.",
+   "rests_on": [
+    "nest5"
+   ]
+  },
+  {
+   "bird": "Merops orientalis",
+   "fact": "label-6",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the game card, the nest is:",
+   "key_sha256": "248b79cfcb03da0417a0a9ea502bf026f058f41350eb4da703d7f8016e7621a5",
+   "note": "The game card prints 'nest: wild', and the label introduces exactly that.",
+   "rests_on": [
+    "card:nest"
+   ]
+  },
+  {
+   "bird": "Merops orientalis",
+   "fact": "label-7",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its call, in Wikipedia’s words",
+   "key_sha256": "768f44689b25068329ddf9bc51c60d14bcfae23b38922f2c9af7e0370a3294ec",
+   "note": "The block is Wikipedia's own wording: 'The calls is […]'. Leaving out 'usually given in flight' is an omission, not a fault.",
+   "rests_on": [
+    "wp:Description/p2/s1"
+   ]
+  },
+  {
+   "bird": "Merops orientalis",
+   "fact": "food1",
+   "kind": "say",
+   "round": "630",
+   "verdict": "true",
+   "line": "Its food is flying insects: bees, wasps and ants above all, as with the other bee-eaters of its genus. One finding was about the prey it preferred: mostly beetles, and after them hymenopterans (the article’s word). Sometimes it is known to take crabs.",
+   "key_sha256": "7cf512f64c6a7f73730f2dcc2ff306e314a0eff64a2c9eb55822b38054083460",
+   "note": "The grounds carry each part: \"feed on flying insects\", \"especially bees […]\" with \"Like other species […]\", and \"sometimes known to […]\". \"One finding\" frames that past-tense sentence as a result without naming a study, so it adds no claim; \"above all\" fairly renders \"especially\".",
+   "rests_on": [
+    "wp:Behaviour_and_ecology/p4/s1",
+    "wp:Behaviour_and_ecology/p1/s1",
+    "wp:Behaviour_and_ecology/p4/s2",
+    "wp:Behaviour_and_ecology/p4/s4"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,637 @@
+{
+ "bird": "Pedionomus torquatus",
+ "slug": "plains-wanderer",
+ "name": "Plains-Wanderer",
+ "sources": {
+  "wikipedia": "Plains-wanderer",
+  "wikidata": "Q665606"
+ },
+ "why": [
+  "The lead is what the article opens with and comes back to: a bird so unlike the others that it has a family to itself, quail-like to look at and yet counted among the waders. The 1865 book’s likeness, a tiny bustard, stands beside it.",
+  "The article is short (24 sentences), so the page leans on the 1865 book for how the bird looks and behaves, and on Wikidata for the weights, the clutch and the days on the eggs. A ruler sets Wikidata’s three weights side by side; the book’s two lengths stand in its own inches beside Wikipedia’s figure. Food is left out, since no source in hand says what the bird eats. The map is filled for one sentence of the article, which names the two states where the known populations remain. The page has no picture: the leaves of the book’s account hold no figure."
+ ],
+ "parts": [
+  {
+   "part": "lead",
+   "title": "A family of one",
+   "tiles": [
+    {
+     "line": {
+      "id": "lead1",
+      "say": "No other bird shares a family with the plains-wanderer. It is so unusual a bird that it has a whole family, Pedionomidae, all to itself.",
+      "on": [
+       "wp:lead/p1/s1",
+       "wp:Description/p1/s2"
+      ]
+     },
+     "big": true
+    },
+    {
+     "line": {
+      "id": "lead2",
+      "say": "It looks like a quail and lives on the ground. Yet it is counted as a wading bird, though an atypical one.",
+      "on": [
+       "wp:lead/p1/s1",
+       "wp:Description/p1/s1"
+      ]
+     },
+     "more": {
+      "id": "lead2b",
+      "say": "Two kinds of study, RAG-1 sequence data and DNA–DNA hybridization, place it among the waders, as a relative of the jacanas.",
+      "on": [
+       "wp:Taxonomy/p1/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "lead3",
+      "say": "It was once believed to be a relative of the buttonquails. So it was put in Galliformes, the order of the gamebirds, or in Gruiformes, beside the cranes and rails.",
+      "on": [
+       "wp:Taxonomy/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "lead4",
+      "say": "An 1865 book says its general outline suggests a very small bustard.",
+      "on": [
+       "size6"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "size",
+   "title": "Size and look",
+   "tiles": [
+    {
+     "figs": [
+      {
+       "kicker": "It measures",
+       "stat": {
+        "id": "len",
+        "fig": "15–19",
+        "unit": "cm",
+        "as": "15–19 cm",
+        "on": [
+         "wp:Description/p1/s1"
+        ],
+        "others": [
+         {
+          "id": "len-book",
+          "number": "number2"
+         }
+        ]
+       }
+      },
+      {
+       "kicker": "Total length in an 1865 book",
+       "stat": {
+        "id": "len-b1",
+        "word": "number1",
+        "from": "4½ inches",
+        "to": "4½ inches"
+       },
+       "also": {
+        "label": "An 1865 book also has:",
+        "stat": {
+         "id": "len-b2",
+         "word": "number2",
+         "from": "7 inches",
+         "to": "7 inches"
+        }
+       }
+      }
+     ]
+    },
+    {
+     "ruler": {
+      "rows": [
+       {
+        "label": "Weight at birth",
+        "stat": {
+         "id": "w-b",
+         "wd": "P2067:1"
+        }
+       },
+       {
+        "label": "A grown male’s weight",
+        "stat": {
+         "id": "w-m",
+         "wd": "P2067:2"
+        }
+       },
+       {
+        "label": "A grown female’s weight",
+        "other": true,
+        "stat": {
+         "id": "w-f",
+         "wd": "P2067:3"
+        }
+       }
+      ],
+      "note": "All three weights are Wikidata’s: one at birth, one for a grown male, one for a grown female."
+     }
+    },
+    {
+     "line": {
+      "id": "look1",
+      "say": "Of the grown birds the female is the larger, and substantially so. A black collar spotted with white marks her out.",
+      "on": [
+       "wp:Description/p1/s4"
+      ]
+     },
+     "more": {
+      "id": "look1b",
+      "say": "An 1865 book calls the female by far the largest of the two sexes and the richest in colour. Round her neck it describes a broad band of white, thickly spotted with black.",
+      "on": [
+       "size6",
+       "size4"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "look2",
+      "say": "A grown male is light brown on top. His underparts are fawn-white, with black crescents.",
+      "on": [
+       "wp:Description/p1/s3"
+      ]
+     },
+     "more": {
+      "id": "look2b",
+      "say": "In the 1865 book the irises of the female’s eyes are straw-yellow and her feet greenish yellow; her bill is yellow, turning black at the point.",
+      "on": [
+       "size4"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "habitat",
+   "tiles": [
+    {
+     "line": {
+      "id": "hab1",
+      "say": "It needs grassland where some of the plant cover is open and some is denser. In such grassland it forages and roosts.",
+      "on": [
+       "wp:Status_and_conservation/p2/s2"
+      ]
+     },
+     "more": {
+      "id": "hab1b",
+      "say": "Wikipedia’s article calls that essential if the bird is to survive and recover.",
+      "on": [
+       "wp:Status_and_conservation/p2/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "hab2",
+      "say": "An 1865 book finds its build admirably suited to living on the wide, dry plains of central Australia.",
+      "on": [
+       "voice1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "nesting",
+   "tiles": [
+    {
+     "figs": [
+      {
+       "kicker": "Eggs in a clutch",
+       "stat": {
+        "id": "clutch",
+        "fig": "4",
+        "unit": "eggs",
+        "as": "four eggs",
+        "on": [
+         "wp:Description/p1/s7"
+        ],
+        "others": [
+         {
+          "id": "clutch-wd",
+          "wd": "P7725"
+         }
+        ]
+       }
+      },
+      {
+       "kicker": "Days the eggs are sat on",
+       "stat": {
+        "id": "incub",
+        "wd": "P7770"
+       },
+       "whose": "Wikidata’s figure."
+      }
+     ]
+    },
+    {
+     "line": {
+      "id": "eggs1",
+      "say": "The female lays the eggs. Then it is the male who sits on them.",
+      "on": [
+       "wp:Description/p1/s7"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nest1",
+      "say": "It is a ground-nesting bird: its nest is on the ground.",
+      "on": [
+       "wp:Status_and_conservation/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "egg1",
+      "say": "An 1865 book describes one fully formed egg, taken from inside a female: stone-white, sprinkled with small blotches of umber-brown and vinous grey, most of them at the larger end.",
+      "on": [
+       "size1"
+      ]
+     },
+     "more": {
+      "id": "egg1q",
+      "quote": "size1",
+      "from": "the length of the egg",
+      "to": "seven-eighths in breadth"
+     }
+    },
+    {
+     "card": {
+      "id": "card-nest",
+      "card": "nest"
+     },
+     "label": "On the game card, the nest is:"
+    }
+   ]
+  },
+  {
+   "part": "behaviour",
+   "tiles": [
+    {
+     "line": {
+      "id": "beh1",
+      "say": "It is very well camouflaged. When anything disturbs it, the first thing it does is hide.",
+      "on": [
+       "wp:Description/p1/s5"
+      ]
+     },
+     "more": {
+      "id": "beh1b",
+      "say": "If something comes too near, it runs instead of flying. At flying it is very poor.",
+      "on": [
+       "wp:Description/p1/s6"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "beh2",
+      "say": "An 1865 book says its long legs, like those of a courser, suit it admirably for running, while its short, round, hollow wings are little fitted for flying far.",
+      "on": [
+       "voice1"
+      ]
+     },
+     "more": {
+      "id": "beh2b",
+      "say": "When it does take wing, the writer adds, its flight is more contracted than that of any bird he knew.",
+      "on": [
+       "voice2"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "range",
+   "map_wikipedia": [
+    {
+     "area": "AU-NSW",
+     "kind": "lives",
+     "rule": "part",
+     "word": {
+      "id": "mapw1",
+      "wpw": "wp:lead/p1/s3",
+      "from": "New South Wales"
+     }
+    },
+    {
+     "area": "AU-QLD",
+     "kind": "lives",
+     "rule": "part",
+     "word": {
+      "id": "mapw2",
+      "wpw": "wp:lead/p1/s3",
+      "from": "Queensland"
+     }
+    }
+   ],
+   "which": {
+    "id": "which",
+    "say": "New South Wales and Queensland are filled whole, though the sentence places the populations known to remain in a part of each: the Riverina region of the one, the west of the other. Australia is filled in these two states only. An 1865 book speaks of the plains of “the central portions of Australia”: a part of the land, for which nothing is filled.",
+    "on": [
+     "wp:lead/p1/s3",
+     "voice1"
+    ]
+   },
+   "map_note": {
+    "text": "The map is filled from one sentence of Wikipedia’s, for the two states where it places the populations known to remain. Victoria and South Australia, where a line below names places that matter for conserving the bird, are left plain. So is the Northern Territory, which a line below names with them for the range of the past.",
+    "of": [
+     "mapw1",
+     "mapw2",
+     "rng1b",
+     "rng2",
+     "rng3"
+    ]
+   },
+   "tiles": [
+    {
+     "line": {
+      "id": "rng1",
+      "say": "It lives in Australia and nowhere else.",
+      "on": [
+       "wp:lead/p1/s2"
+      ]
+     },
+     "more": {
+      "id": "rng1b",
+      "say": "In the past its range took in a large part of eastern Australia, including the Northern Territory, South Australia, Victoria and New South Wales.",
+      "on": [
+       "wp:lead/p1/s3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "rng2",
+      "say": "In recent years the populations known to remain have been concentrated in western Queensland and in New South Wales, in its Riverina region.",
+      "on": [
+       "wp:lead/p1/s3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "rng3",
+      "say": "BirdLife International has picked out places that matter for conserving the bird: the Riverina Plains of New South Wales, the Patho Plains in the north of Victoria, the Astrebla and Diamantina Grasslands of western Queensland, and three stations in the north-east of South Australia.",
+      "on": [
+       "wp:Status_and_conservation/p1/s2"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "conservation",
+   "tiles": [
+    {
+     "status": {
+      "id": "status",
+      "wd": "P141"
+     },
+     "also": {
+      "id": "status-wp",
+      "say": "On the IUCN Red List of 2022 the bird is Endangered. Australia’s own EPBC Act, a law of 1999, lists it as critically endangered.",
+      "on": [
+       "wp:International/p1/s1",
+       "wp:Australia/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "con1",
+      "say": "Its numbers have fallen for two reasons: native grassland has been turned into cultivated land, and the fox, an animal that was introduced, preys on it intensively.",
+      "on": [
+       "wp:Status_and_conservation/p1/s1"
+      ]
+     },
+     "more": {
+      "id": "con1b",
+      "say": "The bird nests on the ground, flies poorly and tends to run from a predator instead of flying. All that makes it easy for a fox to catch.",
+      "on": [
+       "wp:Status_and_conservation/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "con2",
+      "say": "Late in 2018 a captive population was set up in Dubbo. The Taronga Western Plains Zoo there houses it in a place built for the purpose, which holds 30 aviaries.",
+      "on": [
+       "wp:Conservation_efforts/p1/s1"
+      ]
+     },
+     "more": {
+      "id": "con2b",
+      "say": "These birds are to be an insurance population. They belong to a programme of breeding birds and releasing them to support the wild ones, under the national plan for conserving the species.",
+      "on": [
+       "wp:Conservation_efforts/p1/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "con3",
+      "say": "A study of 2018 listed the birds of Australia most likely to die out. The plains-wanderer came sixth.",
+      "on": [
+       "wp:Australia/p2/s1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "fun",
+   "facts": [
+    {
+     "head": {
+      "id": "ff1",
+      "say": "It will hide in the thin plants, or keep quite still on bare ground, and not rise until someone has nearly trodden on it, an 1865 book says.",
+      "on": [
+       "voice2"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff2",
+      "say": "An 1865 book supposed that other species of this form would be discovered whenever the vast interior of Australia was explored.",
+      "on": [
+       "voice1"
+      ]
+     },
+     "more": {
+      "id": "ff2b",
+      "say": "Wikipedia’s article has it as the only member of its genus.",
+      "on": [
+       "wp:lead/p1/s1"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff3",
+      "say": "Perhaps its body has simply kept a very old form. That would mean that the seedsnipes, the painted snipe and the jacanas, birds with very different ways of life, all came from birds much like the plains-wanderer of today.",
+      "on": [
+       "wp:Taxonomy/p1/s3",
+       "wp:Taxonomy/p1/s4"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "names",
+   "tiles": [
+    {
+     "line": {
+      "id": "nam1",
+      "say": "An 1865 book heads its account “Collared Plain-Wanderer”.",
+      "on": [
+       "H:s"
+      ]
+     },
+     "more": {
+      "id": "nam1b",
+      "say": "The scientific name in that heading, Pedionomus torquatus, is the one Wikipedia’s article gives too.",
+      "on": [
+       "H:s",
+       "wp:lead/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam2",
+      "say": "Pedionomus, its genus, holds no other bird. Neither does its family, Pedionomidae.",
+      "on": [
+       "wp:lead/p1/s1"
+      ]
+     }
+    }
+   ]
+  }
+ ],
+ "candidates": [
+  {
+   "say": "The other reading the article offers: the likeness is a remarkable case of convergence, a look reached by a separate road.",
+   "on": [
+    "wp:Taxonomy/p1/s3"
+   ],
+   "why": "needs “convergence” explained, and the sentence does not say with which birds; the fun fact keeps to the second reading, with its “perhaps”"
+  },
+  {
+   "say": "The article adds in brackets that the buttonquails turned out to be an early side branch of the waders themselves.",
+   "on": [
+    "wp:Taxonomy/p1/s3"
+   ],
+   "why": "hard for a child of ten; the lead says what the buttonquails were once thought to be to this bird"
+  },
+  {
+   "say": "An 1865 book likens the bird to the “Turnices” twice: the sexes differ as theirs do, and the egg resembles theirs.",
+   "on": [
+    "size6",
+    "size1"
+   ],
+   "why": "the book’s name for another group of birds, which the page cannot explain from its sources"
+  },
+  {
+   "say": "An 1865 book’s other measures, in inches: bill, wing, tail and tarsi.",
+   "on": [
+    "size3",
+    "size5"
+   ],
+   "why": "measures of parts, in fractions of an inch; the two total lengths stand on the ruler"
+  },
+  {
+   "say": "An 1865 book on the rest of the female’s plumage: crown reddish brown speckled with black, upper surface reddish brown with crescent-shaped marks, tail buff with narrow brown bars, breast rufous in the centre.",
+   "on": [
+    "size4"
+   ],
+   "why": "a long list of colours; the band round the neck and the colours of eye, bill and feet are shown"
+  },
+  {
+   "say": "An 1865 book: the egg narrows somewhat suddenly at the smaller end, and its grey looks as if it lay beneath the surface of the shell.",
+   "on": [
+    "size1"
+   ],
+   "why": "the line on the egg is long enough"
+  },
+  {
+   "say": "The article calls the bird’s needs of habitat a crucial side of conserving it.",
+   "on": [
+    "wp:Status_and_conservation/p2/s1"
+   ],
+   "why": "says little by itself; the line on the grassland says what the needs are"
+  },
+  {
+   "say": "The article says that each Australian state rates the bird in its own way.",
+   "on": [
+    "wp:Australia/p1/s2"
+   ],
+   "why": "the sentence leads into a list of states that is not among the article’s sentences, so no state’s rating can be cited"
+  },
+  {
+   "say": "The three stations in South Australia: Kalkaroo, Bindarrah and Boolcoomatta.",
+   "on": [
+    "wp:Status_and_conservation/p1/s2"
+   ],
+   "why": "three names of places; the line says there are three and where they lie"
+  },
+  {
+   "say": "The game card gives the bird a wingspan of 32 cm, grassland as its habitat, and invertebrates and seeds as its food.",
+   "on": [
+    "card:wingspan_cm"
+   ],
+   "why": "of the card a page shows only the nest, named as the card’s"
+  }
+ ],
+ "not_found": [
+  {
+   "id": "nf-span",
+   "what": "wingspan",
+   "none": "a wingspan in the article or in the 1865 book.",
+   "looked": "Wikipedia, “Plains-wanderer”, the revision of 24 July 2026: no sentence, list, table or caption gives one. Gould, 1865, vol. 2, pp. 187–189: none. Wikidata, item Q665606, as it stood on 15 November 2026, does give a wingspan: 97 centimetre, stated in a handbook. This page does not show that figure."
+  }
+ ],
+ "doubts": [
+  "The length: Wikipedia’s sentence says only that the bird measures 15–19 cm and does not say of what; a second reader doubted the name “Its length”, so the figure is named “It measures”. The 1865 book gives two total lengths, 4½ inches (11.4 cm, below Wikipedia’s span) and 7 inches (17.8 cm, inside it); the data file names the first the male’s and the second the female’s. They were first set on one ruler with Wikipedia’s span, as the book’s two numbers. The checker cannot reckon a book’s number written with a fraction sign (it ended in an error on “4½”), so the two stand beside Wikipedia’s figure in the book’s own words and inches, and the second, which the checker can reckon, is also in the box behind Wikipedia’s figure in centimetres. Neither is named “male” or “female” on the face: the passages of the two measures do not name a sex, and a second reader is given the passage alone. The ruler of weights and the line on the female say which sex is the larger.",
+  "The collar: Wikipedia has a black collar spotted with white; the 1865 book has a broad band of white round the female’s neck, thickly spotted with black. Both are shown, each as its source’s.",
+  "The clutch: Wikipedia says four eggs; Wikidata’s “litter size” is 4, from a paper on clutch sizes. They agree; Wikipedia’s stands on the face and Wikidata’s in the box behind it.",
+  "Days on the eggs: the article gives no figure. Wikidata’s 23 days (its source: the Species Profile and Threats Database) is shown and named as Wikidata’s.",
+  "The weights are Wikidata’s alone (a paper on body sizes of birds): 10 g marked as birth weight, 54 g for a grown male, 72.4 g for a grown female. The article gives no weight.",
+  "The wingspan: Wikidata’s 97 cm rests on a printed handbook that this site links and never copies, so it is not shown; the card prints 32. Neither the article nor the 1865 book gives one; the book has the folded wing only (3¼ and 3⅝ inches). The note in the sources says what was read and that Wikidata’s figure is not shown.",
+  "The status: Wikidata’s Endangered is of the Red List’s edition 2021.3. The article names the Red List of 2022 with the same status, a newer year, so the line under the status says it; the same line gives the listing under Australia’s law of 1999, critically endangered, as a country’s own listing that stands. The opening’s third sentence says only that the bird has become endangered, with no list and no year. The card’s own line calls the bird critically endangered; it is not shown.",
+  "“Nowhere else”: Wikidata’s “endemic to: Australia” names no source and may not be shown; the line rests on the article’s sentence.",
+  "Food: the article has no sentence on what the bird eats (only that it forages in grassland), the kept passages of the book have none, and of the card a page shows only the nest. The part is left out; there is no kind of note for it.",
+  "The map, the book: the book’s only words that name a land are “the central portions of Australia”, said of the plains the bird’s build suits. By the rule of names for a book they would fill Australia whole (the book does not name Tasmania apart). By the rule of 6 Dec, where sentences name parts that the map’s set has, the parts are filled and not the whole land, also where another source names the land alone. The two meet here; the narrower was taken: the states from the article, and no fill for the book. The book’s words stand in the line under the legend and not in a list of places not drawn: the notes of an earlier page of this half say that the checker lets the box of a map without a book’s fill hold no such list. I was not sure which of the two rules holds here.",
+  "The map, the sentences: New South Wales and Queensland are filled as “Lives” for the opening’s third sentence, which has the populations known to remain gathered in the Riverina of the one and in the west of the other (clause “part”). Victoria and South Australia were first filled as “Lives” too, by the clause “part”, for the sentence on the sites BirdLife International names, which lie in the north of Victoria and in the north-east of South Australia. A second reader doubted both in round 601: a site that matters for conserving the bird is not plainly a place where it lives, and the opening names the two states only for the range of the past. The reader’s words on Victoria: the sentence “does not plainly say the bird lives there”. The two fills were taken out; the map shows less than the lines say, and the line under it names the two states.",
+  "The map, not filled: Victoria and South Australia (see the line before); the Northern Territory, which the article names only as part of the historic range; the line under the map names all three. Australia as a whole (the article’s second sentence, and the book’s words) is not filled, since the land is filled in its states. Dubbo and the zoo are no areas of the map’s set and tell of captive birds.",
+  "The lead: the family of its own is taken as what the bird is known for; the female that is larger and brighter than the male stands under Size and look, the habit of running and hiding under Behaviour.",
+  "“Two kinds of study” in the lead stands for the two methods the article names; the page does not explain them, and the second reader holds the names against the sentence.",
+  "The fun fact on the old form keeps to the second of the two readings the article offers, with its “perhaps”; the first, convergence, is among the candidates.",
+  "The 1865 book’s year and pages are the packet’s: Gould, Handbook to the Birds of Australia, vol. 2, 1865, pp. 187–189."
+ ],
+ "status_read": [
+  {
+   "on": "wp:Australia/p1/s2",
+   "why": "it says only that the rating differs from one Australian state to the next: lists of states, not the Red List, and it names no category and no year"
+  },
+  {
+   "on": "wp:lead/p1/s3",
+   "why": "it says the bird has become endangered, which is Wikidata’s status; it names no list and no year"
+  }
+ ]
+}

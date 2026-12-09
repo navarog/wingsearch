@@ -1,0 +1,26 @@
+{
+ "bird": "Chrysolampis mosquitus",
+ "files": {
+  "sections/wikipedia/Ruby-topaz_hummingbird.html": {
+   "url": "https://en.wikipedia.org/wiki/Ruby-topaz_hummingbird",
+   "fetched": "2026-12-07T13:58:55Z",
+   "bytes": 241456,
+   "sha256": "12e71bc5ab346f9cd46ffea538160ac781b8b78fe974110228bb39567a3ef12a",
+   "licence": "CC BY-SA 4.0"
+  },
+  "sections/wikidata/Q1072367.json": {
+   "url": "https://www.wikidata.org/wiki/Special:EntityData/Q1072367.json",
+   "fetched": "2026-12-05T05:39:55Z",
+   "bytes": 132758,
+   "sha256": "7960489f4292b179e6d2d349b9b330d775e65bca527d3cad0a2e1b2b66cbb5e9",
+   "licence": "CC0 1.0"
+  },
+  "sections/wikidata/Q1072367.html": {
+   "url": "https://www.wikidata.org/wiki/Q1072367",
+   "fetched": "2026-12-07T13:59:00Z",
+   "bytes": 477055,
+   "sha256": "3bbe5771ffbbb3fe43b84ef5efac2ce70a107a448051a189d2ed19341b052e8e",
+   "licence": "CC0 1.0"
+  }
+ }
+}

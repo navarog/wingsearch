@@ -1,0 +1,13 @@
+{
+ "bird": "Astrapia stephaniae",
+ "fills": [
+  {
+   "area": "PNG",
+   "kind": "lives",
+   "words": "Papua New Guinea",
+   "fact": "mapw1",
+   "source": "wikipedia"
+  }
+ ],
+ "not_drawn": []
+}

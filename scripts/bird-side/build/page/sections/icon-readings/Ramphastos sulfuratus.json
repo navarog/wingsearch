@@ -1,0 +1,14 @@
+{
+ "bird": "Ramphastos sulfuratus",
+ "readings": [
+  {
+   "icon": "lorc/snake",
+   "word": "snakes",
+   "where": "a picture under a food word",
+   "seen_before_the_word": "a snake seen from the side, body bent in an S, head at the top right with an eye and an open mouth, tail tip at the lower left (could also be: the letter S at a first glance; a worm or an eel is much less likely because of the head with the open jaws)",
+   "verdict": "fits",
+   "note": "The picture plainly shows a snake bent in an S with head and open mouth, which is the thing the word names.",
+   "round": "608"
+  }
+ ]
+}

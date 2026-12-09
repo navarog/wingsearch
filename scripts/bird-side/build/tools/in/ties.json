@@ -1,0 +1,2507 @@
+{
+ "about": "The list of ties: for each of the 44 birds whose Wikidata item is odd, what its page takes from where. Made by tools/ties.py make from the two files named under “from”; never typed. tools/ties.py says what each field is.",
+ "from": {
+  "lists/THE-44.tsv": "5a3a311ff39539c2b4f4bcd94c6a91296ba8d96a463cd06207313b16552376b4",
+  "lists/THE-44-ANSWERS.md": "06cb25d5590de833cf809be0892aadfa4c9ca2652c5ef690f7290d9229d29519"
+ },
+ "birds": {
+  "Ichthyaetus audouinii": {
+   "card": "18",
+   "name": "Audouin's Gull",
+   "kind": "STATUS",
+   "card_item": "Q519583",
+   "other_item": "Q25676648",
+   "through_item": "",
+   "status_item": "Q25676648",
+   "status_statement": "Q25676648$99B2120F-0036-4929-8D79-49A73A768B04",
+   "status": "vulnerable",
+   "status_id": "Q278113",
+   "status_year": "2021",
+   "status_year_is": "edition",
+   "status_held_under_the_name": "Larus audouinii",
+   "article_item": "Q519583",
+   "article": "Audouin's gull",
+   "article_held_under_the_name": "Ichthyaetus audouinii",
+   "article_link_is": "an article",
+   "tie": "direct, no reference",
+   "tie_statements": [
+    {
+     "statement": "Q519583$81ec76a9-44fb-5666-7ca8-86f86b661632",
+     "on": "Q519583",
+     "property": "P1403",
+     "names": "Q25676648",
+     "reference": false
+    },
+    {
+     "statement": "Q25676648$89BB6D27-EBB4-4BF9-B228-A54F2932594D",
+     "on": "Q25676648",
+     "property": "P12765",
+     "names": "Q519583",
+     "reference": false
+    }
+   ],
+   "items": {
+    "Q519583": {
+     "is": "the card’s own item",
+     "revision": 2569068337,
+     "taxon_names": [
+      "Ichthyaetus audouinii"
+     ],
+     "rank": "species",
+     "english_link": "Audouin's gull",
+     "english_link_is": "an article"
+    },
+    "Q25676648": {
+     "is": "the other item",
+     "revision": 2533962145,
+     "taxon_names": [
+      "Larus audouinii"
+     ],
+     "rank": "species",
+     "english_link": "",
+     "english_link_is": ""
+    }
+   },
+   "says": [
+    "status-name"
+   ],
+   "by": "the line’s recommendation"
+  },
+  "Himantopus mexicanus": {
+   "card": "39",
+   "name": "Black-Necked Stilt",
+   "kind": "NONE",
+   "card_item": "Q280358",
+   "other_item": "",
+   "through_item": "",
+   "status_item": "",
+   "status_statement": "",
+   "status": "",
+   "status_id": "",
+   "status_year": "",
+   "status_year_is": "",
+   "status_held_under_the_name": "",
+   "article_item": "Q280358",
+   "article": "Black-necked stilt",
+   "article_held_under_the_name": "Himantopus mexicanus",
+   "article_link_is": "an article",
+   "tie": "",
+   "tie_statements": [],
+   "items": {
+    "Q280358": {
+     "is": "the card’s own item",
+     "revision": 2568975091,
+     "taxon_names": [
+      "Himantopus mexicanus"
+     ],
+     "rank": "species",
+     "english_link": "Black-necked stilt",
+     "english_link_is": "an article"
+    }
+   },
+   "says": [],
+   "by": "the line’s recommendation"
+  },
+  "Gavia arctica": {
+   "card": "41",
+   "name": "Black-Throated Diver",
+   "kind": "NONE",
+   "card_item": "Q184432",
+   "other_item": "",
+   "through_item": "",
+   "status_item": "",
+   "status_statement": "",
+   "status": "",
+   "status_id": "",
+   "status_year": "",
+   "status_year_is": "",
+   "status_held_under_the_name": "",
+   "article_item": "Q184432",
+   "article": "Black-throated loon",
+   "article_held_under_the_name": "Gavia arctica",
+   "article_link_is": "an article",
+   "tie": "",
+   "tie_statements": [],
+   "items": {
+    "Q184432": {
+     "is": "the card’s own item",
+     "revision": 2568640648,
+     "taxon_names": [
+      "Gavia arctica"
+     ],
+     "rank": "species",
+     "english_link": "Black-throated loon",
+     "english_link_is": "an article"
+    }
+   },
+   "says": [],
+   "by": "the line’s recommendation"
+  },
+  "Luscinia svecica": {
+   "card": "46",
+   "name": "Bluethroat",
+   "kind": "NONE",
+   "card_item": "Q26578",
+   "other_item": "",
+   "through_item": "",
+   "status_item": "",
+   "status_statement": "",
+   "status": "",
+   "status_id": "",
+   "status_year": "",
+   "status_year_is": "",
+   "status_held_under_the_name": "",
+   "article_item": "Q26578",
+   "article": "Bluethroat",
+   "article_held_under_the_name": "Luscinia svecica",
+   "article_link_is": "an article",
+   "tie": "",
+   "tie_statements": [],
+   "items": {
+    "Q26578": {
+     "is": "the card’s own item",
+     "revision": 2577179307,
+     "taxon_names": [
+      "Luscinia svecica"
+     ],
+     "rank": "species",
+     "english_link": "Bluethroat",
+     "english_link_is": "an article"
+    }
+   },
+   "says": [],
+   "by": "the line’s recommendation"
+  },
+  "Ixobrychus minutus": {
+   "card": "85",
+   "name": "Common Little Bittern",
+   "kind": "BOTH",
+   "card_item": "Q26129",
+   "other_item": "Q25587867",
+   "through_item": "",
+   "status_item": "Q25587867",
+   "status_statement": "Q25587867$33D58B44-C5A3-4F4B-B4BB-C6F8FE945F80",
+   "status": "least concern",
+   "status_id": "Q211005",
+   "status_year": "2021",
+   "status_year_is": "edition",
+   "status_held_under_the_name": "Botaurus minutus",
+   "article_item": "Q25587867",
+   "article": "Little bittern",
+   "article_held_under_the_name": "Botaurus minutus",
+   "article_link_is": "an article",
+   "tie": "direct, with a reference",
+   "tie_statements": [
+    {
+     "statement": "Q26129$d7233385-41c2-a9ce-024d-5daa18cf1a80",
+     "on": "Q26129",
+     "property": "P12763",
+     "names": "Q25587867",
+     "reference": true
+    },
+    {
+     "statement": "Q25587867$3d067a9e-4871-f9d7-07df-99ade48e690a",
+     "on": "Q25587867",
+     "property": "P12763",
+     "names": "Q26129",
+     "reference": false
+    },
+    {
+     "statement": "Q25587867$7eaeb961-461d-1e79-bbf4-ad91fe093439",
+     "on": "Q25587867",
+     "property": "P1420",
+     "names": "Q26129",
+     "reference": false
+    }
+   ],
+   "items": {
+    "Q26129": {
+     "is": "the card’s own item",
+     "revision": 2572476823,
+     "taxon_names": [
+      "Ixobrychus minutus"
+     ],
+     "rank": "species",
+     "english_link": "",
+     "english_link_is": ""
+    },
+    "Q25587867": {
+     "is": "the other item",
+     "revision": 2572476694,
+     "taxon_names": [
+      "Botaurus minutus"
+     ],
+     "rank": "species",
+     "english_link": "Little bittern",
+     "english_link_is": "an article"
+    }
+   },
+   "says": [
+    "status-name",
+    "article-name"
+   ],
+   "by": "the line’s recommendation"
+  },
+  "Phalacrocorax auritus": {
+   "card": "99",
+   "name": "Double-Crested Cormorant",
+   "kind": "NO-ARTICLE",
+   "card_item": "Q725289",
+   "other_item": "Q82961164",
+   "through_item": "Q82960923",
+   "status_item": "Q82961164",
+   "status_statement": "Q82961164$FE0F15FF-62C7-432F-B9BE-53ADAB10840D",
+   "status": "least concern",
+   "status_id": "Q211005",
+   "status_year": "2021",
+   "status_year_is": "edition",
+   "status_held_under_the_name": "Nannopterum auritus",
+   "article_item": "Q725289",
+   "article": "Phalacrocorax auritus",
+   "article_held_under_the_name": "Phalacrocorax auritus",
+   "article_link_is": "a redirect",
+   "tie": "two steps, through Q82960923",
+   "tie_statements": [
+    {
+     "statement": "Q725289$885d1c5e-4479-d89d-2994-dc518d3eaaf4",
+     "on": "Q725289",
+     "property": "P1403",
+     "names": "Q82960923",
+     "reference": false
+    },
+    {
+     "statement": "Q82960923$FFCC2B95-D61B-4156-98BE-D6029393725D",
+     "on": "Q82960923",
+     "property": "P12765",
+     "names": "Q725289",
+     "reference": false
+    },
+    {
+     "statement": "Q82961164$681720c3-4670-ccfa-8252-6c0af50653fe",
+     "on": "Q82961164",
+     "property": "P1403",
+     "names": "Q82960923",
+     "reference": false
+    },
+    {
+     "statement": "Q82960923$3FE70B51-243A-4AD1-AFF0-BE94F78BEEA8",
+     "on": "Q82960923",
+     "property": "P12765",
+     "names": "Q82961164",
+     "reference": false
+    }
+   ],
+   "items": {
+    "Q725289": {
+     "is": "the card’s own item",
+     "revision": 2577182288,
+     "taxon_names": [
+      "Phalacrocorax auritus"
+     ],
+     "rank": "species",
+     "english_link": "Phalacrocorax auritus",
+     "english_link_is": "a redirect"
+    },
+    "Q82960923": {
+     "is": "the item the tie goes through",
+     "revision": 2533959817,
+     "taxon_names": [
+      "Carbo auritus"
+     ],
+     "rank": "",
+     "english_link": "",
+     "english_link_is": ""
+    },
+    "Q82961164": {
+     "is": "the other item",
+     "revision": 2533957416,
+     "taxon_names": [
+      "Nannopterum auritus"
+     ],
+     "rank": "species",
+     "english_link": "",
+     "english_link_is": ""
+    }
+   },
+   "says": [
+    "status-name",
+    "title"
+   ],
+   "by": "the note’s change to the line of card 99: the link is taken as it stands, the status of the tied item is kept"
+  },
+  "Picoides pubescens": {
+   "card": "100",
+   "name": "Downy Woodpecker",
+   "kind": "BOTH",
+   "card_item": "Q1265625",
+   "other_item": "Q27074911",
+   "through_item": "",
+   "status_item": "Q27074911",
+   "status_statement": "Q27074911$643F4DAC-A85B-4E12-A372-DB9CE4C40773",
+   "status": "least concern",
+   "status_id": "Q211005",
+   "status_year": "2021",
+   "status_year_is": "edition",
+   "status_held_under_the_name": "Dryobates pubescens",
+   "article_item": "Q27074911",
+   "article": "Downy woodpecker",
+   "article_held_under_the_name": "Dryobates pubescens",
+   "article_link_is": "an article",
+   "tie": "direct, no reference",
+   "tie_statements": [
+    {
+     "statement": "Q27074911$59030508-46da-ff53-cc36-154a43c7c023",
+     "on": "Q27074911",
+     "property": "P1420",
+     "names": "Q1265625",
+     "reference": false
+    }
+   ],
+   "items": {
+    "Q1265625": {
+     "is": "the card’s own item",
+     "revision": 2534002903,
+     "taxon_names": [
+      "Picoides pubescens"
+     ],
+     "rank": "species",
+     "english_link": "",
+     "english_link_is": ""
+    },
+    "Q27074911": {
+     "is": "the other item",
+     "revision": 2577576998,
+     "taxon_names": [
+      "Dryobates pubescens"
+     ],
+     "rank": "species",
+     "english_link": "Downy woodpecker",
+     "english_link_is": "an article"
+    }
+   },
+   "says": [
+    "status-name",
+    "article-name"
+   ],
+   "by": "the line’s recommendation"
+  },
+  "Leucophaeus pipixcan": {
+   "card": "127",
+   "name": "Franklin's Gull",
+   "kind": "STATUS",
+   "card_item": "Q756795",
+   "other_item": "Q25264608",
+   "through_item": "",
+   "status_item": "Q25264608",
+   "status_statement": "Q25264608$18FE3663-5D3A-4225-8927-461F1D8DBA7A",
+   "status": "least concern",
+   "status_id": "Q211005",
+   "status_year": "2021",
+   "status_year_is": "edition",
+   "status_held_under_the_name": "Larus pipixcan",
+   "article_item": "Q756795",
+   "article": "Franklin's gull",
+   "article_held_under_the_name": "Leucophaeus pipixcan",
+   "article_link_is": "an article",
+   "tie": "direct, no reference",
+   "tie_statements": [
+    {
+     "statement": "Q756795$f97938a7-4132-ab4d-cfef-1d8dbcf0d56a",
+     "on": "Q756795",
+     "property": "P1403",
+     "names": "Q25264608",
+     "reference": false
+    },
+    {
+     "statement": "Q25264608$E636DEA2-BBBF-4A5C-A782-2F055370BF90",
+     "on": "Q25264608",
+     "property": "P12765",
+     "names": "Q756795",
+     "reference": false
+    }
+   ],
+   "items": {
+    "Q756795": {
+     "is": "the card’s own item",
+     "revision": 2569341375,
+     "taxon_names": [
+      "Leucophaeus pipixcan"
+     ],
+     "rank": "species",
+     "english_link": "Franklin's gull",
+     "english_link_is": "an article"
+    },
+    "Q25264608": {
+     "is": "the other item",
+     "revision": 2533962105,
+     "taxon_names": [
+      "Larus pipixcan"
+     ],
+     "rank": "species",
+     "english_link": "",
+     "english_link_is": ""
+    }
+   },
+   "says": [
+    "status-name"
+   ],
+   "by": "the line’s recommendation"
+  },
+  "Butorides virescens": {
+   "card": "141",
+   "name": "Green Heron",
+   "kind": "NONE",
+   "card_item": "Q498228",
+   "other_item": "",
+   "through_item": "",
+   "status_item": "",
+   "status_statement": "",
+   "status": "",
+   "status_id": "",
+   "status_year": "",
+   "status_year_is": "",
+   "status_held_under_the_name": "",
+   "article_item": "Q498228",
+   "article": "Green heron",
+   "article_held_under_the_name": "Butorides virescens",
+   "article_link_is": "an article",
+   "tie": "",
+   "tie_statements": [],
+   "items": {
+    "Q498228": {
+     "is": "the card’s own item",
+     "revision": 2574786014,
+     "taxon_names": [
+      "Butorides virescens"
+     ],
+     "rank": "species",
+     "english_link": "Green heron",
+     "english_link_is": "an article"
+    }
+   },
+   "says": [],
+   "by": "the line’s recommendation"
+  },
+  "Corvus cornix": {
+   "card": "147",
+   "name": "Hooded Crow",
+   "kind": "NONE",
+   "card_item": "Q25405",
+   "other_item": "",
+   "through_item": "",
+   "status_item": "",
+   "status_statement": "",
+   "status": "",
+   "status_id": "",
+   "status_year": "",
+   "status_year_is": "",
+   "status_held_under_the_name": "",
+   "article_item": "Q25405",
+   "article": "Hooded crow",
+   "article_held_under_the_name": "Corvus cornix",
+   "article_link_is": "an article",
+   "tie": "",
+   "tie_statements": [],
+   "items": {
+    "Q25405": {
+     "is": "the card’s own item",
+     "revision": 2568917352,
+     "taxon_names": [
+      "Corvus cornix"
+     ],
+     "rank": "species",
+     "english_link": "Hooded crow",
+     "english_link_is": "an article"
+    }
+   },
+   "says": [],
+   "by": "the line’s recommendation"
+  },
+  "Sylvia curruca": {
+   "card": "160",
+   "name": "Lesser Whitethroat",
+   "kind": "BOTH",
+   "card_item": "Q206089",
+   "other_item": "Q110257504",
+   "through_item": "",
+   "status_item": "Q110257504",
+   "status_statement": "Q110257504$4317BC1D-6F44-4988-B6E8-517296BD27BD",
+   "status": "least concern",
+   "status_id": "Q211005",
+   "status_year": "2021",
+   "status_year_is": "edition",
+   "status_held_under_the_name": "Curruca curruca",
+   "article_item": "Q110257504",
+   "article": "Lesser whitethroat",
+   "article_held_under_the_name": "Curruca curruca",
+   "article_link_is": "an article",
+   "tie": "direct, with a reference",
+   "tie_statements": [
+    {
+     "statement": "Q206089$50cb77ee-48a2-cb38-27b9-05e7bfa563d3",
+     "on": "Q206089",
+     "property": "P12763",
+     "names": "Q110257504",
+     "reference": true
+    },
+    {
+     "statement": "Q110257504$7d51e962-4f61-4bf9-5acf-6224fa195daa",
+     "on": "Q110257504",
+     "property": "P1420",
+     "names": "Q206089",
+     "reference": true
+    }
+   ],
+   "items": {
+    "Q206089": {
+     "is": "the card’s own item",
+     "revision": 2577161133,
+     "taxon_names": [
+      "Sylvia curruca"
+     ],
+     "rank": "species",
+     "english_link": "",
+     "english_link_is": ""
+    },
+    "Q110257504": {
+     "is": "the other item",
+     "revision": 2573316856,
+     "taxon_names": [
+      "Curruca curruca"
+     ],
+     "rank": "species",
+     "english_link": "Lesser whitethroat",
+     "english_link_is": "an article"
+    }
+   },
+   "says": [
+    "status-name",
+    "article-name"
+   ],
+   "by": "the line’s recommendation"
+  },
+  "Sylvia subalpina": {
+   "card": "168",
+   "name": "Moltoni's Warbler",
+   "kind": "BOTH",
+   "card_item": "Q16635925",
+   "other_item": "Q110257513",
+   "through_item": "",
+   "status_item": "Q110257513",
+   "status_statement": "Q110257513$7630ebec-4c0c-83fe-eae6-0021c5ffa634",
+   "status": "least concern",
+   "status_id": "Q211005",
+   "status_year": "2023",
+   "status_year_is": "retrieved",
+   "status_held_under_the_name": "Curruca subalpina",
+   "article_item": "Q110257513",
+   "article": "Moltoni's warbler",
+   "article_held_under_the_name": "Curruca subalpina",
+   "article_link_is": "an article",
+   "tie": "direct, with a reference",
+   "tie_statements": [
+    {
+     "statement": "Q16635925$6380eb5d-4e77-10c4-bc60-87d13b50022a",
+     "on": "Q16635925",
+     "property": "P12765",
+     "names": "Q110257513",
+     "reference": true
+    },
+    {
+     "statement": "Q110257513$B142B707-E5CF-44E2-A382-2241FE0EBE85",
+     "on": "Q110257513",
+     "property": "P1403",
+     "names": "Q16635925",
+     "reference": false
+    }
+   ],
+   "items": {
+    "Q16635925": {
+     "is": "the card’s own item",
+     "revision": 2534026279,
+     "taxon_names": [
+      "Sylvia subalpina"
+     ],
+     "rank": "species",
+     "english_link": "",
+     "english_link_is": ""
+    },
+    "Q110257513": {
+     "is": "the other item",
+     "revision": 2561065600,
+     "taxon_names": [
+      "Curruca subalpina"
+     ],
+     "rank": "species",
+     "english_link": "Moltoni's warbler",
+     "english_link_is": "an article"
+    }
+   },
+   "says": [
+    "status-name",
+    "article-name"
+   ],
+   "by": "the line’s recommendation"
+  },
+  "Accipiter gentilis": {
+   "card": "178",
+   "name": "Northern Goshawk",
+   "kind": "ARTICLE",
+   "card_item": "Q25353",
+   "other_item": "Q137474876",
+   "through_item": "",
+   "status_item": "Q25353",
+   "status_statement": "q25353$6A17DCFB-96B9-460D-BC6B-32FD6AC1AD0F",
+   "status": "least concern",
+   "status_id": "Q211005",
+   "status_year": "2021",
+   "status_year_is": "edition",
+   "status_held_under_the_name": "Accipiter gentilis",
+   "article_item": "Q137474876",
+   "article": "Eurasian goshawk",
+   "article_held_under_the_name": "Astur gentilis",
+   "article_link_is": "an article",
+   "tie": "direct, no reference",
+   "tie_statements": [
+    {
+     "statement": "Q137474876$53a8cab6-44f0-69fe-7dbc-f2c72bc14ab5",
+     "on": "Q137474876",
+     "property": "P1420",
+     "names": "Q25353",
+     "reference": false
+    }
+   ],
+   "items": {
+    "Q25353": {
+     "is": "the card’s own item",
+     "revision": 2568899534,
+     "taxon_names": [
+      "Accipiter gentilis"
+     ],
+     "rank": "species",
+     "english_link": "",
+     "english_link_is": ""
+    },
+    "Q137474876": {
+     "is": "the other item",
+     "revision": 2577686776,
+     "taxon_names": [
+      "Astur gentilis"
+     ],
+     "rank": "species",
+     "english_link": "Eurasian goshawk",
+     "english_link_is": "an article"
+    }
+   },
+   "says": [
+    "status-name",
+    "article-name"
+   ],
+   "by": "the line’s recommendation"
+  },
+  "Dryocopus pileatus": {
+   "card": "188",
+   "name": "Pileated Woodpecker",
+   "kind": "STATUS",
+   "card_item": "Q930712",
+   "other_item": "Q28065561",
+   "through_item": "Q28065662",
+   "status_item": "Q28065561",
+   "status_statement": "Q28065561$4C952A4B-41FB-4C89-822A-AA5E1706D9A0",
+   "status": "least concern",
+   "status_id": "Q211005",
+   "status_year": "2021",
+   "status_year_is": "edition",
+   "status_held_under_the_name": "Hylatomus pileatus",
+   "article_item": "Q930712",
+   "article": "Pileated woodpecker",
+   "article_held_under_the_name": "Dryocopus pileatus",
+   "article_link_is": "an article",
+   "tie": "two steps, through Q28065662",
+   "tie_statements": [
+    {
+     "statement": "Q930712$ba287700-4ad3-b9dc-b8d0-8c2b4b80df8c",
+     "on": "Q930712",
+     "property": "P1403",
+     "names": "Q28065662",
+     "reference": false
+    },
+    {
+     "statement": "Q28065662$09FBE366-FEE5-43BE-B4CE-A8D06CF96669",
+     "on": "Q28065662",
+     "property": "P12765",
+     "names": "Q930712",
+     "reference": false
+    },
+    {
+     "statement": "Q28065561$d9e8759d-4607-baf0-3f1a-0438122511ff",
+     "on": "Q28065561",
+     "property": "P1403",
+     "names": "Q28065662",
+     "reference": false
+    },
+    {
+     "statement": "Q28065662$F0D7176A-2824-4D25-8F37-690685DBD009",
+     "on": "Q28065662",
+     "property": "P12765",
+     "names": "Q28065561",
+     "reference": false
+    }
+   ],
+   "items": {
+    "Q930712": {
+     "is": "the card’s own item",
+     "revision": 2574337817,
+     "taxon_names": [
+      "Dryocopus pileatus"
+     ],
+     "rank": "species",
+     "english_link": "Pileated woodpecker",
+     "english_link_is": "an article"
+    },
+    "Q28065662": {
+     "is": "the item the tie goes through",
+     "revision": 2533994807,
+     "taxon_names": [
+      "Picus pileatus"
+     ],
+     "rank": "",
+     "english_link": "",
+     "english_link_is": ""
+    },
+    "Q28065561": {
+     "is": "the other item",
+     "revision": 2533994494,
+     "taxon_names": [
+      "Hylatomus pileatus"
+     ],
+     "rank": "species",
+     "english_link": "",
+     "english_link_is": ""
+    }
+   },
+   "says": [
+    "status-name"
+   ],
+   "by": "the line’s recommendation"
+  },
+  "Porphyrio martinicus": {
+   "card": "191",
+   "name": "Purple Gallinule",
+   "kind": "ARTICLE",
+   "card_item": "Q81901597",
+   "other_item": "Q27074644",
+   "through_item": "",
+   "status_item": "Q81901597",
+   "status_statement": "Q81901597$65A6A54A-53A6-4DD9-A10D-7E4C69FA0E13",
+   "status": "least concern",
+   "status_id": "Q211005",
+   "status_year": "2021",
+   "status_year_is": "edition",
+   "status_held_under_the_name": "Porphyrio martinicus",
+   "article_item": "Q27074644",
+   "article": "American purple gallinule",
+   "article_held_under_the_name": "Porphyrio martinica",
+   "article_link_is": "an article",
+   "tie": "direct, with a reference",
+   "tie_statements": [
+    {
+     "statement": "Q81901597$43554A1B-3421-41E5-A443-4777AEA32E87",
+     "on": "Q81901597",
+     "property": "P12764",
+     "names": "Q27074644",
+     "reference": true
+    },
+    {
+     "statement": "Q27074644$5c57ff93-4476-5e0c-4c08-df5c7f86e998",
+     "on": "Q27074644",
+     "property": "P694",
+     "names": "Q81901597",
+     "reference": true
+    }
+   ],
+   "items": {
+    "Q81901597": {
+     "is": "the card’s own item",
+     "revision": 2533956274,
+     "taxon_names": [
+      "Porphyrio martinicus"
+     ],
+     "rank": "species",
+     "english_link": "",
+     "english_link_is": ""
+    },
+    "Q27074644": {
+     "is": "the other item",
+     "revision": 2533956210,
+     "taxon_names": [
+      "Porphyrio martinica"
+     ],
+     "rank": "species",
+     "english_link": "American purple gallinule",
+     "english_link_is": "an article"
+    }
+   },
+   "says": [
+    "status-name",
+    "article-name"
+   ],
+   "by": "the line’s recommendation"
+  },
+  "Milvus milvus": {
+   "card": "195",
+   "name": "Red Kite",
+   "kind": "NONE",
+   "card_item": "Q156250",
+   "other_item": "",
+   "through_item": "",
+   "status_item": "",
+   "status_statement": "",
+   "status": "",
+   "status_id": "",
+   "status_year": "",
+   "status_year_is": "",
+   "status_held_under_the_name": "",
+   "article_item": "Q156250",
+   "article": "Red kite",
+   "article_held_under_the_name": "Milvus milvus",
+   "article_link_is": "an article",
+   "tie": "",
+   "tie_statements": [],
+   "items": {
+    "Q156250": {
+     "is": "the card’s own item",
+     "revision": 2568891825,
+     "taxon_names": [
+      "Milvus milvus"
+     ],
+     "rank": "species",
+     "english_link": "Red kite",
+     "english_link_is": "an article"
+    }
+   },
+   "says": [],
+   "by": "the line’s recommendation"
+  },
+  "Picoides borealis": {
+   "card": "201",
+   "name": "Red-Cockaded Woodpecker",
+   "kind": "BOTH",
+   "card_item": "Q575963",
+   "other_item": "Q27074917",
+   "through_item": "",
+   "status_item": "Q27074917",
+   "status_statement": "Q27074917$BD4579F8-AC92-4323-9F1B-0D317D535124",
+   "status": "near threatened",
+   "status_id": "Q719675",
+   "status_year": "2021",
+   "status_year_is": "edition",
+   "status_held_under_the_name": "Leuconotopicus borealis",
+   "article_item": "Q27074917",
+   "article": "Red-cockaded woodpecker",
+   "article_held_under_the_name": "Leuconotopicus borealis",
+   "article_link_is": "an article",
+   "tie": "direct, no reference",
+   "tie_statements": [
+    {
+     "statement": "Q27074917$e8dad490-4715-9517-6b55-30817e103bfd",
+     "on": "Q27074917",
+     "property": "P1420",
+     "names": "Q575963",
+     "reference": false
+    }
+   ],
+   "items": {
+    "Q575963": {
+     "is": "the card’s own item",
+     "revision": 2577181627,
+     "taxon_names": [
+      "Picoides borealis"
+     ],
+     "rank": "species",
+     "english_link": "",
+     "english_link_is": ""
+    },
+    "Q27074917": {
+     "is": "the other item",
+     "revision": 2556889403,
+     "taxon_names": [
+      "Leuconotopicus borealis"
+     ],
+     "rank": "species",
+     "english_link": "Red-cockaded woodpecker",
+     "english_link_is": "an article"
+    }
+   },
+   "says": [
+    "status-name",
+    "article-name"
+   ],
+   "by": "the line’s recommendation"
+  },
+  "Regulus calendula": {
+   "card": "211",
+   "name": "Ruby-Crowned Kinglet",
+   "kind": "UNTIED",
+   "card_item": "Q576050",
+   "other_item": "Q117266977",
+   "through_item": "",
+   "status_item": "Q576050",
+   "status_statement": "q576050$2593C243-9061-41AD-BE0C-534768A72502",
+   "status": "least concern",
+   "status_id": "Q211005",
+   "status_year": "2021",
+   "status_year_is": "edition",
+   "status_held_under_the_name": "Regulus calendula",
+   "article_item": "Q117266977",
+   "article": "Ruby-crowned kinglet",
+   "article_held_under_the_name": "Corthylio calendula",
+   "article_link_is": "an article",
+   "tie": "the site’s own species link",
+   "tie_statements": [],
+   "items": {
+    "Q576050": {
+     "is": "the card’s own item",
+     "revision": 2568900476,
+     "taxon_names": [
+      "Regulus calendula"
+     ],
+     "rank": "species",
+     "english_link": "",
+     "english_link_is": ""
+    },
+    "Q117266977": {
+     "is": "the other item",
+     "revision": 2538775849,
+     "taxon_names": [
+      "Corthylio calendula"
+     ],
+     "rank": "species",
+     "english_link": "Ruby-crowned kinglet",
+     "english_link_is": "an article"
+    }
+   },
+   "says": [
+    "status-name",
+    "article-name",
+    "site-link"
+   ],
+   "by": "the note’s change to the lines of kind UNTIED: no longer held back, the site’s own species link is tie enough"
+  },
+  "Antigone canadensis": {
+   "card": "215",
+   "name": "Sandhill Crane",
+   "kind": "BOTH",
+   "card_item": "Q28114133",
+   "other_item": "Q503804",
+   "through_item": "",
+   "status_item": "Q503804",
+   "status_statement": "Q503804$74FD9F12-9C61-4A66-8B13-B3B79E3DD5B1",
+   "status": "least concern",
+   "status_id": "Q211005",
+   "status_year": "2021",
+   "status_year_is": "edition",
+   "status_held_under_the_name": "Grus canadensis",
+   "article_item": "Q503804",
+   "article": "Sandhill crane",
+   "article_held_under_the_name": "Grus canadensis",
+   "article_link_is": "an article",
+   "tie": "direct, no reference",
+   "tie_statements": [
+    {
+     "statement": "Q28114133$cbb20de7-4f83-a952-d6e2-a956a7baba86",
+     "on": "Q28114133",
+     "property": "P1420",
+     "names": "Q503804",
+     "reference": false
+    }
+   ],
+   "items": {
+    "Q28114133": {
+     "is": "the card’s own item",
+     "revision": 2567628280,
+     "taxon_names": [
+      "Antigone canadensis"
+     ],
+     "rank": "species",
+     "english_link": "",
+     "english_link_is": ""
+    },
+    "Q503804": {
+     "is": "the other item",
+     "revision": 2549044176,
+     "taxon_names": [
+      "Grus canadensis"
+     ],
+     "rank": "species",
+     "english_link": "Sandhill crane",
+     "english_link_is": "an article"
+    }
+   },
+   "says": [
+    "status-name",
+    "article-name"
+   ],
+   "by": "the line’s recommendation"
+  },
+  "Threskiornis moluccus": {
+   "card": "266",
+   "name": "Australian Ibis",
+   "kind": "BOTH",
+   "card_item": "Q55111899",
+   "other_item": "Q667540",
+   "through_item": "",
+   "status_item": "Q667540",
+   "status_statement": "Q667540$8BC04C50-216F-4E84-8D9C-04AFC517ECDC",
+   "status": "least concern",
+   "status_id": "Q211005",
+   "status_year": "2023",
+   "status_year_is": "edition",
+   "status_held_under_the_name": "Threskiornis molucca",
+   "article_item": "Q667540",
+   "article": "Australian white ibis",
+   "article_held_under_the_name": "Threskiornis molucca",
+   "article_link_is": "an article",
+   "tie": "direct, no reference",
+   "tie_statements": [
+    {
+     "statement": "Q55111899$8874432b-4d53-f872-3607-6fddc3e04de3",
+     "on": "Q55111899",
+     "property": "P1420",
+     "names": "Q667540",
+     "reference": false
+    },
+    {
+     "statement": "Q667540$fc93e9cf-441b-de56-e572-6b6ef3436395",
+     "on": "Q667540",
+     "property": "P1420",
+     "names": "Q55111899",
+     "reference": false
+    }
+   ],
+   "items": {
+    "Q55111899": {
+     "is": "the card’s own item",
+     "revision": 2562823549,
+     "taxon_names": [
+      "Threskiornis moluccus"
+     ],
+     "rank": "species",
+     "english_link": "",
+     "english_link_is": ""
+    },
+    "Q667540": {
+     "is": "the other item",
+     "revision": 2569578060,
+     "taxon_names": [
+      "Threskiornis molucca"
+     ],
+     "rank": "species",
+     "english_link": "Australian white ibis",
+     "english_link_is": "an article"
+    }
+   },
+   "says": [
+    "status-name",
+    "article-name"
+   ],
+   "by": "the line’s recommendation"
+  },
+  "Antigone rubicunda": {
+   "card": "277",
+   "name": "Brolga",
+   "kind": "BOTH",
+   "card_item": "Q28114148",
+   "other_item": "Q926178",
+   "through_item": "",
+   "status_item": "Q926178",
+   "status_statement": "Q926178$61D2D809-61BA-4888-AA70-73F70E8B2DBB",
+   "status": "least concern",
+   "status_id": "Q211005",
+   "status_year": "2021",
+   "status_year_is": "edition",
+   "status_held_under_the_name": "Grus rubicunda",
+   "article_item": "Q926178",
+   "article": "Brolga",
+   "article_held_under_the_name": "Grus rubicunda",
+   "article_link_is": "an article",
+   "tie": "direct, no reference",
+   "tie_statements": [
+    {
+     "statement": "Q926178$878f3316-40e9-c0bc-03e8-bda8c31f5a5b",
+     "on": "Q926178",
+     "property": "P1420",
+     "names": "Q28114148",
+     "reference": false
+    }
+   ],
+   "items": {
+    "Q28114148": {
+     "is": "the card’s own item",
+     "revision": 2563870291,
+     "taxon_names": [
+      "Antigone rubicunda"
+     ],
+     "rank": "species",
+     "english_link": "",
+     "english_link_is": ""
+    },
+    "Q926178": {
+     "is": "the other item",
+     "revision": 2539002450,
+     "taxon_names": [
+      "Grus rubicunda"
+     ],
+     "rank": "species",
+     "english_link": "Brolga",
+     "english_link_is": "an article"
+    }
+   },
+   "says": [
+    "status-name",
+    "article-name"
+   ],
+   "by": "the line’s recommendation"
+  },
+  "Erythrura gouldiae": {
+   "card": "289",
+   "name": "Gould's Finch",
+   "kind": "BOTH",
+   "card_item": "Q21973758",
+   "other_item": "Q752146",
+   "through_item": "",
+   "status_item": "Q752146",
+   "status_statement": "Q752146$317EAC40-D177-4E9A-9DCC-CED064504EC2",
+   "status": "least concern",
+   "status_id": "Q211005",
+   "status_year": "2021",
+   "status_year_is": "edition",
+   "status_held_under_the_name": "Chloebia gouldiae",
+   "article_item": "Q752146",
+   "article": "Gouldian finch",
+   "article_held_under_the_name": "Chloebia gouldiae",
+   "article_link_is": "an article",
+   "tie": "direct, no reference",
+   "tie_statements": [
+    {
+     "statement": "Q21973758$e6284394-4ea2-070a-e27a-627663852dd3",
+     "on": "Q21973758",
+     "property": "P1420",
+     "names": "Q752146",
+     "reference": false
+    },
+    {
+     "statement": "Q752146$8c71d8c8-410c-cddd-b47d-b74ae61f684a",
+     "on": "Q752146",
+     "property": "P1420",
+     "names": "Q21973758",
+     "reference": false
+    }
+   ],
+   "items": {
+    "Q21973758": {
+     "is": "the card’s own item",
+     "revision": 2577182261,
+     "taxon_names": [
+      "Erythrura gouldiae"
+     ],
+     "rank": "species",
+     "english_link": "",
+     "english_link_is": ""
+    },
+    "Q752146": {
+     "is": "the other item",
+     "revision": 2576341305,
+     "taxon_names": [
+      "Chloebia gouldiae"
+     ],
+     "rank": "species",
+     "english_link": "Gouldian finch",
+     "english_link_is": "an article"
+    }
+   },
+   "says": [
+    "status-name",
+    "article-name"
+   ],
+   "by": "the line’s recommendation"
+  },
+  "Chrysococcyx basalis": {
+   "card": "296",
+   "name": "Horsfield's Bronze-Cuckoo",
+   "kind": "BOTH",
+   "card_item": "Q765837",
+   "other_item": "Q28108874",
+   "through_item": "",
+   "status_item": "Q28108874",
+   "status_statement": "Q28108874$A6DB344F-D5E1-43C8-BC4B-067B1097F133",
+   "status": "least concern",
+   "status_id": "Q211005",
+   "status_year": "2021",
+   "status_year_is": "edition",
+   "status_held_under_the_name": "Chalcites basalis",
+   "article_item": "Q28108874",
+   "article": "Horsfield's bronze cuckoo",
+   "article_held_under_the_name": "Chalcites basalis",
+   "article_link_is": "an article",
+   "tie": "direct, with a reference",
+   "tie_statements": [
+    {
+     "statement": "Q765837$51832088-4905-539a-a014-8af4e017b3c3",
+     "on": "Q765837",
+     "property": "P12763",
+     "names": "Q28108874",
+     "reference": true
+    },
+    {
+     "statement": "Q28108874$56fec2f0-4771-6602-e4f1-f5f2b8d1f8f8",
+     "on": "Q28108874",
+     "property": "P1420",
+     "names": "Q765837",
+     "reference": true
+    }
+   ],
+   "items": {
+    "Q765837": {
+     "is": "the card’s own item",
+     "revision": 2533968629,
+     "taxon_names": [
+      "Chrysococcyx basalis"
+     ],
+     "rank": "species",
+     "english_link": "",
+     "english_link_is": ""
+    },
+    "Q28108874": {
+     "is": "the other item",
+     "revision": 2568211762,
+     "taxon_names": [
+      "Chalcites basalis"
+     ],
+     "rank": "species",
+     "english_link": "Horsfield's bronze cuckoo",
+     "english_link_is": "an article"
+    }
+   },
+   "says": [
+    "status-name",
+    "article-name"
+   ],
+   "by": "the line’s recommendation"
+  },
+  "Lophochroa leadbeateri": {
+   "card": "309",
+   "name": "Major Mitchell's Cockatoo",
+   "kind": "BOTH",
+   "card_item": "Q27074953",
+   "other_item": "Q644135",
+   "through_item": "",
+   "status_item": "Q644135",
+   "status_statement": "q644135$5CC86D76-D9F3-4496-8B4E-A7565615D0B6",
+   "status": "least concern",
+   "status_id": "Q211005",
+   "status_year": "2021",
+   "status_year_is": "edition",
+   "status_held_under_the_name": "Cacatua leadbeateri",
+   "article_item": "Q644135",
+   "article": "Pink cockatoo",
+   "article_held_under_the_name": "Cacatua leadbeateri",
+   "article_link_is": "an article",
+   "tie": "direct, with a reference",
+   "tie_statements": [
+    {
+     "statement": "Q644135$36233578-4b19-0c7a-98be-7358ebb4c24b",
+     "on": "Q644135",
+     "property": "P1420",
+     "names": "Q27074953",
+     "reference": true
+    }
+   ],
+   "items": {
+    "Q27074953": {
+     "is": "the card’s own item",
+     "revision": 2536560593,
+     "taxon_names": [
+      "Lophochroa leadbeateri"
+     ],
+     "rank": "species",
+     "english_link": "",
+     "english_link_is": ""
+    },
+    "Q644135": {
+     "is": "the other item",
+     "revision": 2571205933,
+     "taxon_names": [
+      "Cacatua leadbeateri"
+     ],
+     "rank": "species",
+     "english_link": "Pink cockatoo",
+     "english_link_is": "an article"
+    }
+   },
+   "says": [
+    "status-name",
+    "article-name"
+   ],
+   "by": "the line’s recommendation"
+  },
+  "Porphyrio melanotus": {
+   "card": "327",
+   "name": "Pūkeko",
+   "kind": "NONE",
+   "card_item": "Q27074640",
+   "other_item": "",
+   "through_item": "",
+   "status_item": "",
+   "status_statement": "",
+   "status": "",
+   "status_id": "",
+   "status_year": "",
+   "status_year_is": "",
+   "status_held_under_the_name": "",
+   "article_item": "Q27074640",
+   "article": "Australasian swamphen",
+   "article_held_under_the_name": "Porphyrio melanotus",
+   "article_link_is": "an article",
+   "tie": "",
+   "tie_statements": [],
+   "items": {
+    "Q27074640": {
+     "is": "the card’s own item",
+     "revision": 2577730106,
+     "taxon_names": [
+      "Porphyrio melanotus"
+     ],
+     "rank": "species",
+     "english_link": "Australasian swamphen",
+     "english_link_is": "an article"
+    }
+   },
+   "says": [],
+   "by": "the line’s recommendation"
+  },
+  "Artamus leucoryn": {
+   "card": "354",
+   "name": "White-Breasted Woodswallow",
+   "kind": "BOTH",
+   "card_item": "Q81901938",
+   "other_item": "Q795046",
+   "through_item": "",
+   "status_item": "Q795046",
+   "status_statement": "Q795046$CDDB7488-0AF8-4E04-BC46-5F7976EA1830",
+   "status": "least concern",
+   "status_id": "Q211005",
+   "status_year": "2023",
+   "status_year_is": "edition",
+   "status_held_under_the_name": "Artamus leucorynchus",
+   "article_item": "Q795046",
+   "article": "White-breasted woodswallow",
+   "article_held_under_the_name": "Artamus leucorynchus",
+   "article_link_is": "an article",
+   "tie": "direct, no reference",
+   "tie_statements": [
+    {
+     "statement": "Q81901938$88520c18-4381-d9e8-2594-af2a858ab4f8",
+     "on": "Q81901938",
+     "property": "P1420",
+     "names": "Q795046",
+     "reference": false
+    }
+   ],
+   "items": {
+    "Q81901938": {
+     "is": "the card’s own item",
+     "revision": 2533993900,
+     "taxon_names": [
+      "Artamus leucoryn"
+     ],
+     "rank": "species",
+     "english_link": "",
+     "english_link_is": ""
+    },
+    "Q795046": {
+     "is": "the other item",
+     "revision": 2569383825,
+     "taxon_names": [
+      "Artamus leucorynchus"
+     ],
+     "rank": "species",
+     "english_link": "White-breasted woodswallow",
+     "english_link_is": "an article"
+    }
+   },
+   "says": [
+    "status-name",
+    "article-name"
+   ],
+   "by": "the line’s recommendation"
+  },
+  "Phasianus colchicus versicolor": {
+   "card": "399",
+   "name": "Green Pheasant",
+   "kind": "UNTIED",
+   "card_item": "",
+   "other_item": "Q425900",
+   "through_item": "",
+   "status_item": "Q425900",
+   "status_statement": "q425900$12C794CD-11D6-474D-B4B0-64B9FB84E878",
+   "status": "least concern",
+   "status_id": "Q211005",
+   "status_year": "2021",
+   "status_year_is": "edition",
+   "status_held_under_the_name": "Phasianus versicolor",
+   "article_item": "Q425900",
+   "article": "Green pheasant",
+   "article_held_under_the_name": "Phasianus versicolor",
+   "article_link_is": "an article",
+   "tie": "the site’s own species link",
+   "tie_statements": [],
+   "items": {
+    "Q425900": {
+     "is": "the other item",
+     "revision": 2569161320,
+     "taxon_names": [
+      "Phasianus versicolor"
+     ],
+     "rank": "species",
+     "english_link": "Green pheasant",
+     "english_link_is": "an article"
+    }
+   },
+   "says": [
+    "status-name",
+    "article-name",
+    "site-link",
+    "subspecies-held"
+   ],
+   "by": "the note’s change to the lines of kind UNTIED: no longer held back, the site’s own species link is tie enough"
+  },
+  "Antigone antigone": {
+   "card": "427",
+   "name": "Sarus Crane",
+   "kind": "STATUS",
+   "card_item": "Q28114126",
+   "other_item": "Q333166",
+   "through_item": "",
+   "status_item": "Q333166",
+   "status_statement": "Q333166$31A0C443-5D03-456F-8064-C3D8198AFA0F",
+   "status": "vulnerable",
+   "status_id": "Q278113",
+   "status_year": "2021",
+   "status_year_is": "edition",
+   "status_held_under_the_name": "Grus antigone",
+   "article_item": "Q28114126",
+   "article": "Sarus crane",
+   "article_held_under_the_name": "Antigone antigone",
+   "article_link_is": "an article",
+   "tie": "direct, no reference",
+   "tie_statements": [
+    {
+     "statement": "Q28114126$fdd68b65-4479-94af-62bd-067e5093fecc",
+     "on": "Q28114126",
+     "property": "P1420",
+     "names": "Q333166",
+     "reference": false
+    },
+    {
+     "statement": "Q333166$5e0aac4c-41ad-ed1e-484f-dcd6bb37e90b",
+     "on": "Q333166",
+     "property": "P1420",
+     "names": "Q28114126",
+     "reference": false
+    }
+   ],
+   "items": {
+    "Q28114126": {
+     "is": "the card’s own item",
+     "revision": 2552147872,
+     "taxon_names": [
+      "Antigone antigone"
+     ],
+     "rank": "species",
+     "english_link": "Sarus crane",
+     "english_link_is": "an article"
+    },
+    "Q333166": {
+     "is": "the other item",
+     "revision": 2538982789,
+     "taxon_names": [
+      "Grus antigone"
+     ],
+     "rank": "species",
+     "english_link": "",
+     "english_link_is": ""
+    }
+   },
+   "says": [
+    "status-name"
+   ],
+   "by": "the line’s recommendation"
+  },
+  "Streptopelia chinensis": {
+   "card": "433",
+   "name": "Spotted Dove",
+   "kind": "BOTH",
+   "card_item": "Q10821950",
+   "other_item": "Q116686",
+   "through_item": "",
+   "status_item": "Q116686",
+   "status_statement": "q116686$2883871E-C230-4C6F-A397-BF570299309A",
+   "status": "least concern",
+   "status_id": "Q211005",
+   "status_year": "2021",
+   "status_year_is": "edition",
+   "status_held_under_the_name": "Spilopelia chinensis",
+   "article_item": "Q116686",
+   "article": "Spotted dove",
+   "article_held_under_the_name": "Spilopelia chinensis",
+   "article_link_is": "an article",
+   "tie": "direct, with a reference",
+   "tie_statements": [
+    {
+     "statement": "Q10821950$e84e07eb-45c0-6736-2bcd-c76bbc0e3a77",
+     "on": "Q10821950",
+     "property": "P12763",
+     "names": "Q116686",
+     "reference": true
+    },
+    {
+     "statement": "Q116686$2ab58392-4c7b-91ec-d37b-455a0c53886c",
+     "on": "Q116686",
+     "property": "P1420",
+     "names": "Q10821950",
+     "reference": true
+    }
+   ],
+   "items": {
+    "Q10821950": {
+     "is": "the card’s own item",
+     "revision": 2533965227,
+     "taxon_names": [
+      "Streptopelia chinensis"
+     ],
+     "rank": "species",
+     "english_link": "",
+     "english_link_is": ""
+    },
+    "Q116686": {
+     "is": "the other item",
+     "revision": 2576640382,
+     "taxon_names": [
+      "Spilopelia chinensis"
+     ],
+     "rank": "species",
+     "english_link": "Spotted dove",
+     "english_link_is": "an article"
+    }
+   },
+   "says": [
+    "status-name",
+    "article-name"
+   ],
+   "by": "the line’s recommendation"
+  },
+  "Coloeus dauuricus": {
+   "card": "455",
+   "name": "Daurian Jackdaw",
+   "kind": "BOTH",
+   "card_item": "Q27075327",
+   "other_item": "Q201461",
+   "through_item": "",
+   "status_item": "Q201461",
+   "status_statement": "q201461$73334FD5-4A3F-4903-8426-4CDF6F105E66",
+   "status": "least concern",
+   "status_id": "Q211005",
+   "status_year": "2021",
+   "status_year_is": "edition",
+   "status_held_under_the_name": "Corvus dauuricus",
+   "article_item": "Q201461",
+   "article": "Daurian jackdaw",
+   "article_held_under_the_name": "Corvus dauuricus",
+   "article_link_is": "an article",
+   "tie": "direct, with a reference",
+   "tie_statements": [
+    {
+     "statement": "Q27075327$938D07EC-8558-40E9-82E0-2D2754433442",
+     "on": "Q27075327",
+     "property": "P1403",
+     "names": "Q201461",
+     "reference": true
+    },
+    {
+     "statement": "Q201461$616FD489-D20F-46E5-9AB8-1458EF919D1E",
+     "on": "Q201461",
+     "property": "P12765",
+     "names": "Q27075327",
+     "reference": false
+    }
+   ],
+   "items": {
+    "Q27075327": {
+     "is": "the card’s own item",
+     "revision": 2574266536,
+     "taxon_names": [
+      "Coloeus dauuricus"
+     ],
+     "rank": "species",
+     "english_link": "",
+     "english_link_is": ""
+    },
+    "Q201461": {
+     "is": "the other item",
+     "revision": 2574266525,
+     "taxon_names": [
+      "Corvus dauuricus"
+     ],
+     "rank": "species",
+     "english_link": "Daurian jackdaw",
+     "english_link_is": "an article"
+    }
+   },
+   "says": [
+    "status-name",
+    "article-name"
+   ],
+   "by": "the line’s recommendation"
+  },
+  "Grus virgo": {
+   "card": "456",
+   "name": "Demoiselle Crane",
+   "kind": "BOTH",
+   "card_item": "Q23759614",
+   "other_item": "Q191683",
+   "through_item": "",
+   "status_item": "Q191683",
+   "status_statement": "q191683$478E561C-80DA-4696-A0CF-499CF042ED3E",
+   "status": "least concern",
+   "status_id": "Q211005",
+   "status_year": "2021",
+   "status_year_is": "edition",
+   "status_held_under_the_name": "Anthropoides virgo",
+   "article_item": "Q191683",
+   "article": "Demoiselle crane",
+   "article_held_under_the_name": "Anthropoides virgo",
+   "article_link_is": "an article",
+   "tie": "direct, with a reference",
+   "tie_statements": [
+    {
+     "statement": "Q23759614$225455c4-4f3d-f127-6fc6-c390f9515653",
+     "on": "Q23759614",
+     "property": "P1420",
+     "names": "Q191683",
+     "reference": false
+    },
+    {
+     "statement": "Q191683$0d893df9-426c-3c3f-80f6-465da4bdb041",
+     "on": "Q191683",
+     "property": "P12763",
+     "names": "Q23759614",
+     "reference": true
+    }
+   ],
+   "items": {
+    "Q23759614": {
+     "is": "the card’s own item",
+     "revision": 2564599251,
+     "taxon_names": [
+      "Grus virgo"
+     ],
+     "rank": "species",
+     "english_link": "",
+     "english_link_is": ""
+    },
+    "Q191683": {
+     "is": "the other item",
+     "revision": 2568703879,
+     "taxon_names": [
+      "Anthropoides virgo"
+     ],
+     "rank": "species",
+     "english_link": "Demoiselle crane",
+     "english_link_is": "an article"
+    }
+   },
+   "says": [
+    "status-name",
+    "article-name"
+   ],
+   "by": "the line’s recommendation"
+  },
+  "Ketupa blakistoni": {
+   "card": "457",
+   "name": "Giant Fish Owl",
+   "kind": "BOTH",
+   "card_item": "Q25654576",
+   "other_item": "Q1137288",
+   "through_item": "",
+   "status_item": "Q1137288",
+   "status_statement": "Q1137288$C38B29CE-9252-4DAA-A3E3-41A10BE378F6",
+   "status": "vulnerable",
+   "status_id": "Q278113",
+   "status_year": "2025",
+   "status_year_is": "edition",
+   "status_held_under_the_name": "Bubo blakistoni",
+   "article_item": "Q1137288",
+   "article": "Blakiston's fish owl",
+   "article_held_under_the_name": "Bubo blakistoni",
+   "article_link_is": "an article",
+   "tie": "direct, no reference",
+   "tie_statements": [
+    {
+     "statement": "Q25654576$c6c460ff-4a22-38df-dc5c-66e456922dcc",
+     "on": "Q25654576",
+     "property": "P1403",
+     "names": "Q1137288",
+     "reference": false
+    },
+    {
+     "statement": "Q1137288$B8702C1D-D099-4BD3-9ABB-CF0F2421C71B",
+     "on": "Q1137288",
+     "property": "P12765",
+     "names": "Q25654576",
+     "reference": false
+    }
+   ],
+   "items": {
+    "Q25654576": {
+     "is": "the card’s own item",
+     "revision": 2533967813,
+     "taxon_names": [
+      "Ketupa blakistoni"
+     ],
+     "rank": "species",
+     "english_link": "",
+     "english_link_is": ""
+    },
+    "Q1137288": {
+     "is": "the other item",
+     "revision": 2563898813,
+     "taxon_names": [
+      "Bubo blakistoni"
+     ],
+     "rank": "species",
+     "english_link": "Blakiston's fish owl",
+     "english_link_is": "an article"
+    }
+   },
+   "says": [
+    "status-name",
+    "article-name"
+   ],
+   "by": "the line’s recommendation"
+  },
+  "Anser caerulescens atlanticus": {
+   "card": "481",
+   "name": "Greater Snow Goose",
+   "kind": "SPECIES",
+   "card_item": "Q21661383",
+   "other_item": "Q27074540",
+   "through_item": "",
+   "status_item": "Q27074540",
+   "status_statement": "Q27074540$432D9E41-B797-46DF-8179-803FA411B91B",
+   "status": "least concern",
+   "status_id": "Q211005",
+   "status_year": "2021",
+   "status_year_is": "edition",
+   "status_held_under_the_name": "Anser caerulescens",
+   "article_item": "Q27074540",
+   "article": "Snow goose",
+   "article_held_under_the_name": "Anser caerulescens",
+   "article_link_is": "an article",
+   "tie": "direct, with a reference",
+   "tie_statements": [
+    {
+     "statement": "Q21661383$C1642F38-BB09-4944-B1E3-DC8DFD6F13A1",
+     "on": "Q21661383",
+     "property": "P171",
+     "names": "Q27074540",
+     "reference": true
+    }
+   ],
+   "items": {
+    "Q21661383": {
+     "is": "the card’s own item",
+     "revision": 2536173665,
+     "taxon_names": [
+      "Anser caerulescens atlanticus"
+     ],
+     "rank": "subspecies",
+     "english_link": "",
+     "english_link_is": ""
+    },
+    "Q27074540": {
+     "is": "the other item",
+     "revision": 2549238152,
+     "taxon_names": [
+      "Anser caerulescens"
+     ],
+     "rank": "species",
+     "english_link": "Snow goose",
+     "english_link_is": "an article"
+    }
+   },
+   "says": [
+    "status-name",
+    "article-name",
+    "subspecies"
+   ],
+   "by": "the line’s recommendation"
+  },
+  "Apteryx maxima": {
+   "card": "526",
+   "name": "Great Spotted Kiwi",
+   "kind": "BOTH",
+   "card_item": "Q21365526",
+   "other_item": "Q730091",
+   "through_item": "",
+   "status_item": "Q730091",
+   "status_statement": "q730091$00D49829-1C74-4F01-8D04-028A9A1AED7F",
+   "status": "vulnerable",
+   "status_id": "Q278113",
+   "status_year": "2021",
+   "status_year_is": "edition",
+   "status_held_under_the_name": "Apteryx haastii",
+   "article_item": "Q730091",
+   "article": "Great spotted kiwi",
+   "article_held_under_the_name": "Apteryx haastii",
+   "article_link_is": "an article",
+   "tie": "direct, no reference",
+   "tie_statements": [
+    {
+     "statement": "Q21365526$DE7E6431-C781-4CCE-9145-6831E0C74C1C",
+     "on": "Q21365526",
+     "property": "P12763",
+     "names": "Q730091",
+     "reference": false
+    },
+    {
+     "statement": "Q730091$d42d13b3-5ec7-49a6-ae80-f304238210e8",
+     "on": "Q730091",
+     "property": "P1420",
+     "names": "Q21365526",
+     "reference": false
+    }
+   ],
+   "items": {
+    "Q21365526": {
+     "is": "the card’s own item",
+     "revision": 2533955469,
+     "taxon_names": [
+      "Apteryx maxima"
+     ],
+     "rank": "species",
+     "english_link": "",
+     "english_link_is": ""
+    },
+    "Q730091": {
+     "is": "the other item",
+     "revision": 2563822489,
+     "taxon_names": [
+      "Apteryx haastii"
+     ],
+     "rank": "species",
+     "english_link": "Great spotted kiwi",
+     "english_link_is": "an article"
+    }
+   },
+   "says": [
+    "status-name",
+    "article-name"
+   ],
+   "by": "the line’s recommendation"
+  },
+  "Sternula nereis davisae": {
+   "card": "530",
+   "name": "New Zealand Fairy Tern",
+   "kind": "SPECIES",
+   "card_item": "Q7015357",
+   "other_item": "Q76328",
+   "through_item": "",
+   "status_item": "Q76328",
+   "status_statement": "q76328$845947A7-2D99-484E-A8EF-73829B3C5A6E",
+   "status": "vulnerable",
+   "status_id": "Q278113",
+   "status_year": "2021",
+   "status_year_is": "edition",
+   "status_held_under_the_name": "Sternula nereis",
+   "article_item": "Q7015357",
+   "article": "New Zealand fairy tern",
+   "article_held_under_the_name": "Sternula nereis davisae",
+   "article_link_is": "an article",
+   "tie": "direct, with a reference",
+   "tie_statements": [
+    {
+     "statement": "Q7015357$38F4AEBE-1EE0-45F2-B4BE-B746F77249B8",
+     "on": "Q7015357",
+     "property": "P171",
+     "names": "Q76328",
+     "reference": true
+    }
+   ],
+   "items": {
+    "Q7015357": {
+     "is": "the card’s own item",
+     "revision": 2499450346,
+     "taxon_names": [
+      "Sternula nereis davisae"
+     ],
+     "rank": "subspecies",
+     "english_link": "New Zealand fairy tern",
+     "english_link_is": "an article"
+    },
+    "Q76328": {
+     "is": "the other item",
+     "revision": 2568959612,
+     "taxon_names": [
+      "Sternula nereis"
+     ],
+     "rank": "species",
+     "english_link": "Fairy tern",
+     "english_link_is": "an article"
+    }
+   },
+   "says": [
+    "status-name",
+    "subspecies"
+   ],
+   "by": "the line’s recommendation"
+  },
+  "Thinornis novaeseelandiae": {
+   "card": "538",
+   "name": "Shore Plover",
+   "kind": "BOTH",
+   "card_item": "Q472850",
+   "other_item": "Q11842208",
+   "through_item": "",
+   "status_item": "Q11842208",
+   "status_statement": "Q11842208$6b71e44c-4699-157c-c4d9-43d8721512f7",
+   "status": "endangered",
+   "status_id": "Q96377276",
+   "status_year": "2025",
+   "status_year_is": "retrieved",
+   "status_held_under_the_name": "Charadrius novaeseelandiae",
+   "article_item": "Q11842208",
+   "article": "Shore plover",
+   "article_held_under_the_name": "Charadrius novaeseelandiae",
+   "article_link_is": "an article",
+   "tie": "direct, with a reference",
+   "tie_statements": [
+    {
+     "statement": "Q472850$4C6F15C3-3B7F-41E1-BA45-CF0FB5CB5F7A",
+     "on": "Q472850",
+     "property": "P1403",
+     "names": "Q11842208",
+     "reference": true
+    },
+    {
+     "statement": "Q11842208$F6312285-CBD6-4938-A60F-CB894D6A3EC1",
+     "on": "Q11842208",
+     "property": "P12765",
+     "names": "Q472850",
+     "reference": false
+    }
+   ],
+   "items": {
+    "Q472850": {
+     "is": "the card’s own item",
+     "revision": 2569005853,
+     "taxon_names": [
+      "Thinornis novaeseelandiae"
+     ],
+     "rank": "species",
+     "english_link": "",
+     "english_link_is": ""
+    },
+    "Q11842208": {
+     "is": "the other item",
+     "revision": 2555243948,
+     "taxon_names": [
+      "Charadrius novaeseelandiae"
+     ],
+     "rank": "species",
+     "english_link": "Shore plover",
+     "english_link_is": "an article"
+    }
+   },
+   "says": [
+    "status-name",
+    "article-name"
+   ],
+   "by": "the line’s recommendation"
+  },
+  "Saxicola rubicola": {
+   "card": "556",
+   "name": "European Stonechat",
+   "kind": "NONE",
+   "card_item": "Q838665",
+   "other_item": "",
+   "through_item": "",
+   "status_item": "",
+   "status_statement": "",
+   "status": "",
+   "status_id": "",
+   "status_year": "",
+   "status_year_is": "",
+   "status_held_under_the_name": "",
+   "article_item": "Q838665",
+   "article": "European stonechat",
+   "article_held_under_the_name": "Saxicola rubicola",
+   "article_link_is": "an article",
+   "tie": "",
+   "tie_statements": [],
+   "items": {
+    "Q838665": {
+     "is": "the card’s own item",
+     "revision": 2569326301,
+     "taxon_names": [
+      "Saxicola rubicola"
+     ],
+     "rank": "species",
+     "english_link": "European stonechat",
+     "english_link_is": "an article"
+    }
+   },
+   "says": [],
+   "by": "the line’s recommendation"
+  },
+  "Coloeus monedula": {
+   "card": "569",
+   "name": "Western Jackdaw",
+   "kind": "STATUS",
+   "card_item": "Q25345384",
+   "other_item": "Q25394",
+   "through_item": "",
+   "status_item": "Q25394",
+   "status_statement": "q25394$B1A91C70-A6D1-4C56-8D70-129635819C6D",
+   "status": "least concern",
+   "status_id": "Q211005",
+   "status_year": "2021",
+   "status_year_is": "edition",
+   "status_held_under_the_name": "Corvus monedula",
+   "article_item": "Q25345384",
+   "article": "Western jackdaw",
+   "article_held_under_the_name": "Coloeus monedula",
+   "article_link_is": "an article",
+   "tie": "direct, no reference",
+   "tie_statements": [
+    {
+     "statement": "Q25345384$44e905c2-4d12-42fb-38ec-81b7aba2c7a9",
+     "on": "Q25345384",
+     "property": "P1403",
+     "names": "Q25394",
+     "reference": false
+    },
+    {
+     "statement": "Q25394$2D21A986-56FA-4A71-BCA2-31F5EB91E0E4",
+     "on": "Q25394",
+     "property": "P12765",
+     "names": "Q25345384",
+     "reference": false
+    }
+   ],
+   "items": {
+    "Q25345384": {
+     "is": "the card’s own item",
+     "revision": 2547789529,
+     "taxon_names": [
+      "Coloeus monedula"
+     ],
+     "rank": "species",
+     "english_link": "Western jackdaw",
+     "english_link_is": "an article"
+    },
+    "Q25394": {
+     "is": "the other item",
+     "revision": 2568917330,
+     "taxon_names": [
+      "Corvus monedula"
+     ],
+     "rank": "species",
+     "english_link": "",
+     "english_link_is": ""
+    }
+   },
+   "says": [
+    "status-name"
+   ],
+   "by": "the line’s recommendation"
+  },
+  "Leucophaeus atricilla": {
+   "card": "586",
+   "name": "Laughing Gull",
+   "kind": "STATUS",
+   "card_item": "Q528764",
+   "other_item": "Q25674579",
+   "through_item": "",
+   "status_item": "Q25674579",
+   "status_statement": "Q25674579$2B047227-E3E5-459C-9CC0-5C026D30CEAE",
+   "status": "least concern",
+   "status_id": "Q211005",
+   "status_year": "2021",
+   "status_year_is": "edition",
+   "status_held_under_the_name": "Larus atricilla",
+   "article_item": "Q528764",
+   "article": "Laughing gull",
+   "article_held_under_the_name": "Leucophaeus atricilla",
+   "article_link_is": "an article",
+   "tie": "direct, no reference",
+   "tie_statements": [
+    {
+     "statement": "Q528764$0339963d-47dd-e5a6-0617-ba5320c281a7",
+     "on": "Q528764",
+     "property": "P1403",
+     "names": "Q25674579",
+     "reference": false
+    },
+    {
+     "statement": "Q25674579$FD4A4C21-029D-4AA9-8631-E7B9E798DD8B",
+     "on": "Q25674579",
+     "property": "P12765",
+     "names": "Q528764",
+     "reference": false
+    }
+   ],
+   "items": {
+    "Q528764": {
+     "is": "the card’s own item",
+     "revision": 2574495452,
+     "taxon_names": [
+      "Leucophaeus atricilla"
+     ],
+     "rank": "species",
+     "english_link": "Laughing gull",
+     "english_link_is": "an article"
+    },
+    "Q25674579": {
+     "is": "the other item",
+     "revision": 2533962139,
+     "taxon_names": [
+      "Larus atricilla"
+     ],
+     "rank": "species",
+     "english_link": "",
+     "english_link_is": ""
+    }
+   },
+   "says": [
+    "status-name"
+   ],
+   "by": "the line’s recommendation"
+  },
+  "Thraupis episcopus": {
+   "card": "612",
+   "name": "Blue-Grey Tanager",
+   "kind": "STATUS",
+   "card_item": "Q883102",
+   "other_item": "Q28920876",
+   "through_item": "",
+   "status_item": "Q28920876",
+   "status_statement": "Q28920876$7CAC4F45-3C63-4D1C-B7BA-0F36E0BB95C3",
+   "status": "least concern",
+   "status_id": "Q211005",
+   "status_year": "2021",
+   "status_year_is": "edition",
+   "status_held_under_the_name": "Tangara episcopus",
+   "article_item": "Q883102",
+   "article": "Blue-gray tanager",
+   "article_held_under_the_name": "Thraupis episcopus",
+   "article_link_is": "an article",
+   "tie": "direct, no reference",
+   "tie_statements": [
+    {
+     "statement": "Q883102$cd429172-446f-82ec-b13e-9543c3d01394",
+     "on": "Q883102",
+     "property": "P1403",
+     "names": "Q28920876",
+     "reference": false
+    },
+    {
+     "statement": "Q28920876$01D7FAC3-C985-44BC-956A-037A89A90737",
+     "on": "Q28920876",
+     "property": "P12765",
+     "names": "Q883102",
+     "reference": false
+    }
+   ],
+   "items": {
+    "Q883102": {
+     "is": "the card’s own item",
+     "revision": 2569282587,
+     "taxon_names": [
+      "Thraupis episcopus"
+     ],
+     "rank": "species",
+     "english_link": "Blue-gray tanager",
+     "english_link_is": "an article"
+    },
+    "Q28920876": {
+     "is": "the other item",
+     "revision": 2533995702,
+     "taxon_names": [
+      "Tangara episcopus"
+     ],
+     "rank": "species",
+     "english_link": "",
+     "english_link_is": ""
+    }
+   },
+   "says": [
+    "status-name"
+   ],
+   "by": "the line’s recommendation"
+  },
+  "Dryocopus lineatus": {
+   "card": "644",
+   "name": "Lineated Woodpecker",
+   "kind": "STATUS",
+   "card_item": "Q1269603",
+   "other_item": "Q55111959",
+   "through_item": "",
+   "status_item": "Q55111959",
+   "status_statement": "Q55111959$FE0BAD82-519D-4DEA-90EC-C09D990FCCED",
+   "status": "least concern",
+   "status_id": "Q211005",
+   "status_year": "2021",
+   "status_year_is": "edition",
+   "status_held_under_the_name": "Hylatomus lineatus",
+   "article_item": "Q1269603",
+   "article": "Lineated woodpecker",
+   "article_held_under_the_name": "Dryocopus lineatus",
+   "article_link_is": "an article",
+   "tie": "direct, no reference",
+   "tie_statements": [
+    {
+     "statement": "Q55111959$6ae2c886-45c2-9cde-e3ca-42a65775af83",
+     "on": "Q55111959",
+     "property": "P1420",
+     "names": "Q1269603",
+     "reference": false
+    }
+   ],
+   "items": {
+    "Q1269603": {
+     "is": "the card’s own item",
+     "revision": 2577064421,
+     "taxon_names": [
+      "Dryocopus lineatus"
+     ],
+     "rank": "species",
+     "english_link": "Lineated woodpecker",
+     "english_link_is": "an article"
+    },
+    "Q55111959": {
+     "is": "the other item",
+     "revision": 2533994607,
+     "taxon_names": [
+      "Hylatomus lineatus"
+     ],
+     "rank": "species",
+     "english_link": "",
+     "english_link_is": ""
+    }
+   },
+   "says": [
+    "status-name"
+   ],
+   "by": "the line’s recommendation"
+  },
+  "Leistes militaris": {
+   "card": "662",
+   "name": "Red-Breasted Meadowlark",
+   "kind": "ARTICLE",
+   "card_item": "Q28919173",
+   "other_item": "Q283013",
+   "through_item": "Q28919177",
+   "status_item": "Q28919173",
+   "status_statement": "Q28919173$934A9DD8-2217-458A-B6F7-2CA92E0016B5",
+   "status": "least concern",
+   "status_id": "Q211005",
+   "status_year": "2021",
+   "status_year_is": "edition",
+   "status_held_under_the_name": "Leistes militaris",
+   "article_item": "Q283013",
+   "article": "Red-breasted meadowlark",
+   "article_held_under_the_name": "Sturnella militaris",
+   "article_link_is": "an article",
+   "tie": "two steps, through Q28919177",
+   "tie_statements": [
+    {
+     "statement": "Q28919173$ec88add9-4f5a-a5a6-8644-0af232fe2cd5",
+     "on": "Q28919173",
+     "property": "P1403",
+     "names": "Q28919177",
+     "reference": false
+    },
+    {
+     "statement": "Q28919177$75AF0F5B-4707-402B-83AE-82CD62324369",
+     "on": "Q28919177",
+     "property": "P12765",
+     "names": "Q28919173",
+     "reference": false
+    },
+    {
+     "statement": "Q283013$d72d41a4-4986-e3d5-b0de-ac5187343c3f",
+     "on": "Q283013",
+     "property": "P1403",
+     "names": "Q28919177",
+     "reference": false
+    },
+    {
+     "statement": "Q28919177$538B3967-DB72-4B02-A02F-447580E75E93",
+     "on": "Q28919177",
+     "property": "P12765",
+     "names": "Q283013",
+     "reference": false
+    }
+   ],
+   "items": {
+    "Q28919173": {
+     "is": "the card’s own item",
+     "revision": 2548029091,
+     "taxon_names": [
+      "Leistes militaris"
+     ],
+     "rank": "species",
+     "english_link": "",
+     "english_link_is": ""
+    },
+    "Q28919177": {
+     "is": "the item the tie goes through",
+     "revision": 2533983103,
+     "taxon_names": [
+      "Emberiza militaris"
+     ],
+     "rank": "",
+     "english_link": "",
+     "english_link_is": ""
+    },
+    "Q283013": {
+     "is": "the other item",
+     "revision": 2568968278,
+     "taxon_names": [
+      "Sturnella militaris"
+     ],
+     "rank": "species",
+     "english_link": "Red-breasted meadowlark",
+     "english_link_is": "an article"
+    }
+   },
+   "says": [
+    "status-name",
+    "article-name"
+   ],
+   "by": "the line’s recommendation"
+  },
+  "Bucco tamatia": {
+   "card": "685",
+   "name": "Spotted Puffbird",
+   "kind": "STATUS",
+   "card_item": "Q1276054",
+   "other_item": "Q28107354",
+   "through_item": "",
+   "status_item": "Q28107354",
+   "status_statement": "Q28107354$E62E981D-85B8-43AF-A539-639079B34512",
+   "status": "least concern",
+   "status_id": "Q211005",
+   "status_year": "2021",
+   "status_year_is": "edition",
+   "status_held_under_the_name": "Nystactes tamatia",
+   "article_item": "Q1276054",
+   "article": "Spotted puffbird",
+   "article_held_under_the_name": "Bucco tamatia",
+   "article_link_is": "an article",
+   "tie": "direct, no reference",
+   "tie_statements": [
+    {
+     "statement": "Q1276054$84E5D108-E4AB-4BEF-B044-39F53BD168A1",
+     "on": "Q1276054",
+     "property": "P12765",
+     "names": "Q28107354",
+     "reference": false
+    },
+    {
+     "statement": "Q28107354$905dee1f-4e69-f165-5a6c-bda68391952c",
+     "on": "Q28107354",
+     "property": "P1403",
+     "names": "Q1276054",
+     "reference": false
+    }
+   ],
+   "items": {
+    "Q1276054": {
+     "is": "the card’s own item",
+     "revision": 2577545649,
+     "taxon_names": [
+      "Bucco tamatia"
+     ],
+     "rank": "species",
+     "english_link": "Spotted puffbird",
+     "english_link_is": "an article"
+    },
+    "Q28107354": {
+     "is": "the other item",
+     "revision": 2534000373,
+     "taxon_names": [
+      "Nystactes tamatia"
+     ],
+     "rank": "species",
+     "english_link": "",
+     "english_link_is": ""
+    }
+   },
+   "says": [
+    "status-name"
+   ],
+   "by": "the line’s recommendation"
+  },
+  "Daptrius chimachima": {
+   "card": "708",
+   "name": "Yellow-Headed Caracara",
+   "kind": "UNTIED",
+   "card_item": "Q136805153",
+   "other_item": "Q28484",
+   "through_item": "",
+   "status_item": "Q28484",
+   "status_statement": "q28484$BB5DD5CC-A947-4E5B-9EED-508961BE2CB5",
+   "status": "least concern",
+   "status_id": "Q211005",
+   "status_year": "2021",
+   "status_year_is": "edition",
+   "status_held_under_the_name": "Milvago chimachima",
+   "article_item": "Q28484",
+   "article": "Yellow-headed caracara",
+   "article_held_under_the_name": "Milvago chimachima",
+   "article_link_is": "an article",
+   "tie": "the site’s own species link",
+   "tie_statements": [],
+   "items": {
+    "Q136805153": {
+     "is": "the card’s own item",
+     "revision": 2562684148,
+     "taxon_names": [
+      "Daptrius chimachima"
+     ],
+     "rank": "species",
+     "english_link": "",
+     "english_link_is": ""
+    },
+    "Q28484": {
+     "is": "the other item",
+     "revision": 2569113095,
+     "taxon_names": [
+      "Milvago chimachima"
+     ],
+     "rank": "species",
+     "english_link": "Yellow-headed caracara",
+     "english_link_is": "an article"
+    }
+   },
+   "says": [
+    "status-name",
+    "article-name",
+    "site-link"
+   ],
+   "by": "the note’s change to the lines of kind UNTIED: no longer held back, the site’s own species link is tie enough"
+  }
+ }
+}

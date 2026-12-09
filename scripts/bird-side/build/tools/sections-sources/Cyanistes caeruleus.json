@@ -1,0 +1,26 @@
+{
+ "bird": "Cyanistes caeruleus",
+ "files": {
+  "sections/wikipedia/Eurasian_blue_tit.html": {
+   "url": "https://en.wikipedia.org/wiki/Eurasian_blue_tit",
+   "fetched": "2026-12-07T12:28:14Z",
+   "bytes": 345000,
+   "sha256": "7d086537ced322d4103a4b3bb93194788c9d95b8ceb2dc4ec3e40a1c175b3052",
+   "licence": "CC BY-SA 4.0"
+  },
+  "sections/wikidata/Q25404.json": {
+   "url": "https://www.wikidata.org/wiki/Special:EntityData/Q25404.json",
+   "fetched": "2026-12-05T05:45:05Z",
+   "bytes": 182955,
+   "sha256": "0b0d05205eb292b4baa03355fde53eecfa4015ec674af36709dc22bc621ca3e5",
+   "licence": "CC0 1.0"
+  },
+  "sections/wikidata/Q25404.html": {
+   "url": "https://www.wikidata.org/wiki/Q25404",
+   "fetched": "2026-12-07T12:28:29Z",
+   "bytes": 645473,
+   "sha256": "6e59d32b3498e371419aa961a26c4614bea6a54bca20a41ba0d16021d509efc5",
+   "licence": "CC0 1.0"
+  }
+ }
+}

@@ -1,0 +1,25 @@
+{
+ "about": "answers of the second reading, one per part (item id, then the number of the part), each with the words that were given",
+ "entries": {
+  "s-1": {
+   "same": true,
+   "note": "One line of capitals with a full stop, clear.",
+   "words": "CINCLOSOMA LEUCOLOPHUM."
+  },
+  "voice1-1": {
+   "same": true,
+   "note": "Clear print. The two native names are italic: the first reads 'Rawil-Khuy' (hyphen, K-h-u-y), the second 'Rawil Kuhy' (no hyphen, K-u-h-y); then a semicolon and a long dash at the line end. 'Laughing Crow' italic with two capitals.",
+   "words": "General Hardwicke informs us that it is known in India by the name of Rawil-Khuy, or Rawil Kuhy;— by the English residents it is called the Laughing Crow, from the circumstance of these birds assembling in numbers of twenty to fifty, and making a noise closely resembling many persons laughing together."
+  },
+  "food1-1": {
+   "same": true,
+   "note": "Clear print; 'Hurdwar' and 'Sireenagur' read letter for letter.",
+   "words": "It is common in the forests between Hurdwar and Sireenagur, and feeds on the fruits there met with."
+  },
+  "number1-1": {
+   "same": true,
+   "note": "Clear print: 'Total length, 11 inches' and then a semicolon and the other measures (wings, beak, tarsi, tail, in fractions), which are beyond the words given and not compared.",
+   "words": "Total length, 11 inches"
+  }
+ }
+}

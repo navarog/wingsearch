@@ -1,0 +1,26 @@
+{
+ "bird": "Vanellus indicus",
+ "files": {
+  "sections/wikipedia/Red-wattled_lapwing.html": {
+   "url": "https://en.wikipedia.org/wiki/Red-wattled_lapwing",
+   "fetched": "2026-12-07T12:56:51Z",
+   "bytes": 282765,
+   "sha256": "af01be2fcdb1472cf09e464f0f42f1863060b2e0d450d644d7a64d653caa81e3",
+   "licence": "CC BY-SA 4.0"
+  },
+  "sections/wikidata/Q752398.json": {
+   "url": "https://www.wikidata.org/wiki/Special:EntityData/Q752398.json",
+   "fetched": "2026-12-05T05:27:03Z",
+   "bytes": 156091,
+   "sha256": "ec35c70d23e14c2fe98afb97175fcdd2ae7925b3e2a2c275e5e11ca3290b85b2",
+   "licence": "CC0 1.0"
+  },
+  "sections/wikidata/Q752398.html": {
+   "url": "https://www.wikidata.org/wiki/Q752398",
+   "fetched": "2026-12-07T12:57:27Z",
+   "bytes": 533667,
+   "sha256": "7688c7d408fb8b8fd2b85fb51f2657f5c47328a29349471c8bf0c87a54ba337b",
+   "licence": "CC0 1.0"
+  }
+ }
+}

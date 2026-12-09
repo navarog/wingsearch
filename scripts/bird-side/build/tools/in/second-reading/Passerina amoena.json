@@ -1,0 +1,78 @@
+{
+ "about": "answers of the second reading, one per part (item id, then the number of the part), each with the words that were given",
+ "entries": {
+  "s-1": {
+   "same": true,
+   "note": "Line 1 in full capitals. Line 2 'SPIZA AMŒNA' in capitals and small capitals with large S and A and the ligature Œ as one sort, then 'Say.' in italics. Line 3 'PLATE CLXXI.' in full capitals, then 'MALE AND FEMALE.' in capitals and small capitals. A faint cross-shaped mark (pencil or show-through, not type) stands before 'SPIZA'.",
+   "words": "LAZULI FINCH. Spiza Amœna, Say. PLATE CLXXI.—Male and Female."
+  },
+  "habitat1-1": {
+   "same": true,
+   "note": "'TOWNSEND' is printed in capitals and small capitals (type style). '3d' and '1836' read clearly. 'MUSIGNANO.' stands before the first word given.",
+   "words": "It has been my good fortune to procure a fine pair from Mr. Townsend, who shot them on the Columbia river, on the 3d of June, 1836, so that I have been enabled to represent the female, which has not hitherto been figured, as well as the male."
+  },
+  "size1-1": {
+   "same": true,
+   "words": "It is funnel-shaped, six inches in length, three inches in breadth externally at the mouth, from which it gradually tapers."
+  },
+  "size2-1": {
+   "same": true,
+   "words": "Internally its diameter at the mouth is two inches, and its depth three."
+  },
+  "habitat3-1": {
+   "same": true,
+   "words": "It is composed of fibrous lichens, mosses, decayed leaves and grasses, of coarse texture and rudely interwoven."
+  },
+  "habitat4-1": {
+   "same": true,
+   "words": "From the Arkansas to the Columbia river."
+  },
+  "range1-1": {
+   "same": true,
+   "words": "Never seen near the Atlantic coast."
+  },
+  "lining1-1": {
+   "same": true,
+   "words": "It is lined with finer fibres and a few horse-hairs."
+  },
+  "common1-1": {
+   "same": true,
+   "note": "'coast.' stands before the first word given.",
+   "words": "Plentiful. Migratory."
+  },
+  "male1-1": {
+   "same": true,
+   "note": "'Bill and feet brownish-black.' stands before the first word given. All four semicolons and the hyphens in 'greenish-blue', 'brownish-black', 'bluish-white' agree.",
+   "words": "The head and neck all round are of a beautiful greenish-blue, as are the hind part of the back and rump; the loral space black; the fore part of the back, the scapulars, the wings and tail are brownish-black, all the feathers margined with blue; the wing crossed by a conspicuous white band formed by the first row of small coverts, and an obscure band of bluish-white formed by the tips of the secondary coverts."
+  },
+  "female1-1": {
+   "same": true,
+   "note": "'Adult Female.' stands on a line of its own. Spelling 'grey' throughout, hyphens and semicolons agree.",
+   "words": "Adult Female. The female has the bill and feet like those of the male; the upper parts light greyish-brown, the hind part of the back and the rump greenish-blue, but of a faint tint; the cheeks and throat pale reddish-grey; the lower part of the neck, and the fore part of the breast light greyish-red; the sides, lower wing-coverts, and tibial feathers light brownish-grey, the rest of the lower parts white. The wings and tail are blackish-brown, the feathers slightly edged with blue; the transverse bar on the wing narrower than in the male, and brownish-white."
+  },
+  "say1-1": {
+   "same": true,
+   "note": "'THOMAS SAY' and 'LONG' are printed in capitals and small capitals (type style); the apostrophe in 'Long's' is the curved printer's apostrophe, as in the words.",
+   "words": "The Lazuli Finch, one of the handsomest of its tribe, was added to our Fauna by Thomas Say, who procured it in the course of Long’s expedition already mentioned."
+  },
+  "nest9-1": {
+   "same": true,
+   "note": "'NUTTALL' is printed in capitals and small capitals (type style).",
+   "words": "A nest of this species presented to me by Mr. Nuttall, who found it on"
+  },
+  "breast1-1": {
+   "same": true,
+   "note": "Below the line the cut-out shows the signature line 'VOL. III.' and '17' at the foot of the page; it lies after the last word given.",
+   "words": "On the fore part of the breast is a broad band of light brownish-red; the"
+  },
+  "breast1-2": {
+   "same": true,
+   "note": "Words agree. Outside the comparison: the list gives printed page 101 for this cut-out, but the first half (breast1-1) is the last line of its page (the signature line stands under it) and this cut-out shows, mirrored through the paper, the words 'large fern, round which many of the fibres are woven. It' of page 101; so these two lines seem to stand at the head of the next page (102). The page number itself is not in the picture.",
+   "words": "sides, lower wing-coverts, and tibial feathers are bluish-grey; the rest of the lower parts white."
+  },
+  "nest10-1": {
+   "same": true,
+   "words": "the Columbia river, is fastened between the stem and two branches of a large fern, round which many of the fibres are woven."
+  }
+ }
+}

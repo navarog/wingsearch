@@ -1,0 +1,26 @@
+{
+ "bird": "Caloenas nicobarica",
+ "files": {
+  "sections/wikipedia/Nicobar_pigeon.html": {
+   "url": "https://en.wikipedia.org/wiki/Nicobar_pigeon",
+   "fetched": "2026-12-07T14:12:03Z",
+   "bytes": 290194,
+   "sha256": "504a7dc4d88be62f69fe845c1f3a9f311474b20166d9a3e3df285475e6faedae",
+   "licence": "CC BY-SA 4.0"
+  },
+  "sections/wikidata/Q605804.json": {
+   "url": "https://www.wikidata.org/wiki/Special:EntityData/Q605804.json",
+   "fetched": "2026-12-05T05:49:17Z",
+   "bytes": 143752,
+   "sha256": "e66d66f20760f3a829d9f0df1bbe5e790c780ee326ec6632a67a2bccd3932bf6",
+   "licence": "CC0 1.0"
+  },
+  "sections/wikidata/Q605804.html": {
+   "url": "https://www.wikidata.org/wiki/Q605804",
+   "fetched": "2026-12-07T14:12:08Z",
+   "bytes": 507755,
+   "sha256": "8f701fd47625b0ba4223f6b80a5a2d622c7cc1275a133bb89528f3a91ea45a5c",
+   "licence": "CC0 1.0"
+  }
+ }
+}

@@ -1,0 +1,47 @@
+{
+ "about": "answers of the second reading, one per part (item id, then the number of the part), each with the words that were given",
+ "entries": {
+  "s-1": {
+   "same": true,
+   "note": "Letters, figures and punctuation agree; the names are set in capitals and small capitals (type style), the 'e' of 'eyed' after the hyphen being a small capital. The stress mark after 'oliva' is printed as a slanted prime-like stroke (′); the words give it as a straight apostrophe ('). The mark stands in the same place and was not counted as a difference.",
+   "words": "V. oliva'ceus. (Lat. olivaceus, olive-colored. Fig. 219.) Red-eyed Greenlet. The Preacher."
+  },
+  "size1-1": {
+   "same": true,
+   "words": "Above, olive-green; crown ash, edged on each side with a blackish line, below this a white superciliary line, below this again a dusky stripe through eye; under parts white, faintly shaded with greenish-yellow along sides, and tinged with the same on under wing- and tail-coverts; wings and tail dusky, the feathers edged with olive outside, with whitish inside; bill dusky above, pale below; feet leaden-blue; eyes red: no dusky maxillary streaks; no apparent spurious quill."
+  },
+  "age-1": {
+   "same": true,
+   "words": "Little different with age, sex, or season; young and fall birds the"
+  },
+  "age-2": {
+   "same": true,
+   "words": "brightest colored, especially on sides, crissum, and lining of wings."
+  },
+  "len-1": {
+   "same": true,
+   "words": "length 5.75–6.25"
+  },
+  "ext-1": {
+   "same": true,
+   "words": "extent 9.75–10.75"
+  },
+  "range1-1": {
+   "same": true,
+   "note": "The apostrophe in 'Hudson’s' is curly in print as in the words; 'Greenland' is divided at a line end and read as one word.",
+   "words": "Eastern N. Am.; N. to Hudson’s Bay and even Greenland; W. sometimes to Utah, Washington, and British Columbia; breeds throughout its N. Am. range, and winters from the Gulf States southward to northern"
+  },
+  "range1-2": {
+   "same": true,
+   "words": "S. Am."
+  },
+  "voice1-1": {
+   "same": true,
+   "words": "In most places the most abundant species of the genus, in woodland; a voluble, tireless songster."
+  },
+  "nest1-1": {
+   "same": true,
+   "words": "Eggs 0.80 × 0.55; nest often in a sapling."
+  }
+ }
+}

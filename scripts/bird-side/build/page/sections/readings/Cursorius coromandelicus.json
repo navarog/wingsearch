@@ -1,0 +1,843 @@
+{
+ "about": "A second reader’s verdict on every line, note, title and name of a page in sections. Each reading is held to the very words read: “key_sha256” is the SHA-256 of the line, then “ ⟵ ”, then the words it rests on joined by “ ¦ ” (sections.reading_key); the generator makes those words anew from the pinned sources and looks the hash up. “rests_on” names where those words stand. The grounds themselves are not kept (they may be sentences of Wikipedia’s); a reader’s note is kept with any row of five words or more of such a sentence cut short. Written by tools/sections_readings.py.",
+ "readings": [
+  {
+   "bird": "Cursorius coromandelicus",
+   "fact": "lead1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A bird of the ground: it runs in spurts across dry, open, half-desert country.",
+   "key_sha256": "225736c5d57514841291e6145ce7b6b068571d0edda1c333905037579d8928c8",
+   "note": "The line joins 'a ground bird … in dry open […]' with 'They run in […]'. Leaving out 'small groups' and 'insects' is an omission, not a fault.",
+   "rests_on": [
+    "wp:lead/p1/s2",
+    "wp:Behaviour_and_ecology/p1/s4"
+   ]
+  },
+  {
+   "bird": "Cursorius coromandelicus",
+   "fact": "lead1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Cursorius, its genus name, is from the Latin cursor, a word that means “runner”.",
+   "key_sha256": "9b2d70c4299d2d55bca69f32b8511af7f901f7c33b5ae104ebd064cb6bfb6461",
+   "note": "The source says 'The genus name […]\"', and the line says the same.",
+   "rests_on": [
+    "wp:Taxonomy/p1/s6"
+   ]
+  },
+  {
+   "bird": "Cursorius coromandelicus",
+   "fact": "lead2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It flies low and, once landed, begins to run.",
+   "key_sha256": "6c8d5560ee25ef9925ae5f1fd9adbad91fc12d8e7201ecb2d63e16ce1bcaf4ca",
+   "note": "The source says 'They fly low […]', and the line says the same.",
+   "rests_on": [
+    "wp:Behaviour_and_ecology/p1/s6"
+   ]
+  },
+  {
+   "bird": "Cursorius coromandelicus",
+   "fact": "lead3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its long legs are whitish. Like other coursers it has only three toes on each foot, and all three point forward.",
+   "key_sha256": "126caf7993a15005a3c9709bf681bbad68332a21b25a9bbe4f204cde5333266a",
+   "note": "The source says 'The long legs […]', which carries both sentences of the line.",
+   "rests_on": [
+    "wp:Description/p2/s1"
+   ]
+  },
+  {
+   "bird": "Cursorius coromandelicus",
+   "fact": "look1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its crown is chestnut, its breast rufous. A black stripe through the eye starts where the beak begins.",
+   "key_sha256": "69cb886c0569ffb7dc7e8baa39912188aad563f5250a7b4c1cad13b0050e1709",
+   "note": "The source says 'The crown is […]' and that the 'black eye-stripe … begins at the […]'. The line drops 'broader', which is an omission, not a fault.",
+   "rests_on": [
+    "wp:Description/p1/s2",
+    "wp:Description/p1/s3"
+   ]
+  },
+  {
+   "bird": "Cursorius coromandelicus",
+   "fact": "look1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Long feathers form a white stripe; where they meet, on the nape, sits a dark black patch.",
+   "key_sha256": "c389088b5217db1e10b78ddba461671c3deb6acc1cab38be4efa67e8652e017c",
+   "note": "The source says 'The nape has […]', and the line says the same.",
+   "rests_on": [
+    "wp:Description/p1/s4"
+   ]
+  },
+  {
+   "bird": "Cursorius coromandelicus",
+   "fact": "look2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It looks similar to the cream-coloured courser, but is brighter in colour and has the broader eye-stripe. In flight its rump looks white, and its wing tips are not as starkly black as that bird’s.",
+   "key_sha256": "720ac97c0413092e02d45dff374743a955e438c13720ee2e532e5be36e6c174b",
+   "note": "The sources say 'similar looking cream […]', 'brighter coloured … broader black eye-stripe' and 'rump appears white […]'. 'Starkly' renders 'contrastingly' fairly.",
+   "rests_on": [
+    "wp:Description/p1/s1",
+    "wp:Description/p1/s2",
+    "wp:Description/p1/s5"
+   ]
+  },
+  {
+   "bird": "Cursorius coromandelicus",
+   "fact": "look2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1880 book says the Cream-coloured Courser is larger in the bill and stouter in the leg than this bird.",
+   "key_sha256": "deb081740dcb8a12a12e2e5d1ce97a4670adb223921ee9bf4a148235d052c1b8",
+   "note": "The source is Legge's 1880 book, which says the Cream-coloured Courser 'is larger in the bill and stouter in the leg than our bird'. The kind of source and the year are right.",
+   "rests_on": [
+    "voice1"
+   ]
+  },
+  {
+   "bird": "Cursorius coromandelicus",
+   "fact": "look3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Male and female look the same.",
+   "key_sha256": "bcdf51b901953d2fdfc39ec1160586744e4beefbce8b6d7b00091a7bad3fb972",
+   "note": "The source says 'The sexes are alike', and the line says the same.",
+   "rests_on": [
+    "wp:Description/p1/s6"
+   ]
+  },
+  {
+   "bird": "Cursorius coromandelicus",
+   "fact": "size-book",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1880 book on the birds of Sri Lanka gives these measures of grown males and females of the island:",
+   "key_sha256": "d50a1988ef74fd6ea865ef5dac203e0c21b58999eb476bd998bf268817d94d53",
+   "note": "The book is Legge's A History of the Birds of Ceylon (1880), and the measures are headed 'Adult male and female (Ceylon)'. Ceylon is Sri Lanka, so 'grown males and females of the island' is right.",
+   "rests_on": [
+    "size10"
+   ]
+  },
+  {
+   "bird": "Cursorius coromandelicus",
+   "fact": "hab1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its country is dry and stony, scrubby or rocky; it is rarely found on sandy ground, and it avoids the zones of wet forest.",
+   "key_sha256": "fdf9f13d4fee2768f5a6c44e9bae63b01aac73d60fd31e88e87e6cfc9a06f485",
+   "note": "The grounds say 'occurs in dry […]' and 'The wet forest […].' The line keeps the 'rarely'.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s3"
+   ]
+  },
+  {
+   "bird": "Cursorius coromandelicus",
+   "fact": "hab1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Tall grass would block its view: usually it is found where the grass stands no taller than the bird itself.",
+   "key_sha256": "9bfb50def8e47feae5da6d124015ae2b98f0006ef5535ef5519b24e9ac8b51d3",
+   "note": "The grounds say 'usually found where […].' The line keeps both the hedge and the reason.",
+   "rests_on": [
+    "wp:Behaviour_and_ecology/p1/s2"
+   ]
+  },
+  {
+   "bird": "Cursorius coromandelicus",
+   "fact": "hab2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In Sri Lanka, an 1880 book found it on bare pasture, on sandy plains dotted with herbage and bushes, and on dried-up paddy fields near the sea shore.",
+   "key_sha256": "5953981815141f852f1dcaf05636fdac33f70d38e35b7a23ebf6f2112fe759ab",
+   "note": "Legge 1880 says 'In Ceylon … frequents bare pasturage, sandy plains dotted with herbage and bushes, dried-up paddy-fields near the sea-shore.' Ceylon is Sri Lanka, and the source is an 1880 book.",
+   "rests_on": [
+    "habitat7"
+   ]
+  },
+  {
+   "bird": "Cursorius coromandelicus",
+   "fact": "food1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Insects are its food: in the main grasshoppers and crickets, beetles and termites, picked off the ground in stubble fields or on land that is not farmed.",
+   "key_sha256": "f8b89b48edd34aec0eb41a26e1a28199e06646db4bc045aef756c4c12bd4ba41",
+   "note": "The grounds say 'feed on insects […].' The line's 'in the main' keeps 'mainly'.",
+   "rests_on": [
+    "wp:Behaviour_and_ecology/p1/s3"
+   ]
+  },
+  {
+   "bird": "Cursorius coromandelicus",
+   "fact": "food1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1880 book names grasshoppers, beetles (it says Coleoptera) and various insects. Some that its writer shot at Aripu had stomachs filled with a large, flat insect that looked like a tick.",
+   "key_sha256": "00bd7c4d75d3328efa8eead61ed89e5f696dbb6f8e1d8dc5378a3f4b48450aeb",
+   "note": "Legge 1880 says 'grasshoppers, Coleoptera, and various insects; the stomachs of some I shot at Aripu were filled with a large, flat, tick-like insect.' The line matches.",
+   "rests_on": [
+    "food1"
+   ]
+  },
+  {
+   "bird": "Cursorius coromandelicus",
+   "fact": "clutch",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Eggs in a clutch: 2–3 eggs",
+   "key_sha256": "1ad67e9ed43b9f467013752dc30620dc241a041ade6b8978cf37c91a08e02f14",
+   "note": "The grounds say 'laying 2 or 3 … eggs', which matches 2–3 eggs for a clutch.",
+   "rests_on": [
+    "wp:Behaviour_and_ecology/p2/s3"
+   ]
+  },
+  {
+   "bird": "Cursorius coromandelicus",
+   "fact": "nest1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "Its nest is just a scrape in the ground, where the ground is bare and stony.",
+   "key_sha256": "1b1a714b372290daeace4bc4e3c3a2ae86f44168f61a692164b5daf4e1f097a1",
+   "note": "The grounds say only 'They nest in […].' The line's 'just a scrape' can be read to say there is no added material, which the grounds do not state.",
+   "rests_on": [
+    "wp:Behaviour_and_ecology/p2/s3"
+   ]
+  },
+  {
+   "bird": "Cursorius coromandelicus",
+   "fact": "nest1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The eggs are speckled, well camouflaged and very round, like a ball.",
+   "key_sha256": "7c6583c55b35917953d5baf967020fb8e1bc7f227d374967f1d525146f6ff8ae",
+   "note": "The grounds say 'speckled and well […].' 'Very round, like a ball' restates 'very spherical'.",
+   "rests_on": [
+    "wp:Behaviour_and_ecology/p2/s3"
+   ]
+  },
+  {
+   "bird": "Cursorius coromandelicus",
+   "fact": "months",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Most of its breeding falls between March and August.",
+   "key_sha256": "8f567fedbda38146ddcd37184b73f566b2bfa29e04bc8b6319e6bad21ff6332e",
+   "note": "The grounds say 'They breed mainly […].' 'Most of its breeding' keeps the hedge 'mainly'.",
+   "rests_on": [
+    "wp:Behaviour_and_ecology/p2/s1"
+   ]
+  },
+  {
+   "bird": "Cursorius coromandelicus",
+   "fact": "months-b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1880 book has it stated to lay in India, as a rule, from March until July.",
+   "key_sha256": "c741ec0e6c74e6def90412215a5a14d90768a1f1ff25173e65517ae4be08dfcc",
+   "note": "Legge 1880 says 'In India it is stated to lay, as a rule, from March until July.' The line keeps both 'stated' and 'as a rule'.",
+   "rests_on": [
+    "nest2"
+   ]
+  },
+  {
+   "bird": "Cursorius coromandelicus",
+   "fact": "beh1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Usually one sees them in small flocks, out looking for insects.",
+   "key_sha256": "db2daba229bb330ccc6340081d248901065d41504807618151390730d81458d5",
+   "note": "\"usually seen in […]\" and \"found in small […]\" carry the line, hedge kept.",
+   "rests_on": [
+    "wp:Behaviour_and_ecology/p1/s1",
+    "wp:lead/p1/s2"
+   ]
+  },
+  {
+   "bird": "Cursorius coromandelicus",
+   "fact": "fly1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the wing it is strong, with rapid beats of its wings.",
+   "key_sha256": "2dcdd377f4955b8e2564f435985019dffed35ec2c4bf5ea32ad3e9065d7b7d5d",
+   "note": "\"The flight is […].\"",
+   "rests_on": [
+    "wp:Behaviour_and_ecology/p1/s5"
+   ]
+  },
+  {
+   "bird": "Cursorius coromandelicus",
+   "fact": "fly1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1880 book describes a rolling flight with rather slow flaps, something like a roller’s; sometimes, it says, the bird mounts high in the air and comes down to the ground with outstretched wings.",
+   "key_sha256": "1b0cc9307b6488f99320f2cb765bb27435584447c66c865021423dc7504f0b67",
+   "note": "Legge 1880: \"flies with a rolling movement, something like the Roller, taking rather slow flaps, and sometimes it mounts high in the air and descends to the ground with outstretched wings.\"",
+   "rests_on": [
+    "habits1"
+   ]
+  },
+  {
+   "bird": "Cursorius coromandelicus",
+   "fact": "chick1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A chick’s colours protect it. At an alarm it crouches and keeps still, and is then extremely hard to spot.",
+   "key_sha256": "85fdf093cb9161ebd4ac24baa08872909dae55450b1f819e8679293360d389d3",
+   "note": "\"protectively coloured and […].\"",
+   "rests_on": [
+    "wp:Behaviour_and_ecology/p2/s4"
+   ]
+  },
+  {
+   "bird": "Cursorius coromandelicus",
+   "fact": "which",
+   "kind": "say",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "India and Sri Lanka are each filled whole, though the book says less: in India more the northern parts of the peninsula than the southern, and in Sri Lanka only the Jaffna peninsula and the north-west coast. The far north-west, which the book says the bird does not seem to reach, the Malabar coast, where it is said to be unknown, and the plains of Guzerat, where the book has it in the cold weather only, are not drawn as places of their own.",
+   "key_sha256": "08e842700e81eba8064bf5a47442920b416777bdf5bf3a207e9cc5f58f8ebfc0",
+   "note": "The book's \"would appear to inhabit the northern parts of the peninsula more than the southern\" loses its hedge in \"in India more the northern parts\". \"in the cold weather only\" also goes slightly beyond \"apparently migratory, as it is not found there during the hot weather\". The rest matches the legend and the book.",
+   "rests_on": [
+    "range5",
+    "range3",
+    "habitat6",
+    "habitat4"
+   ]
+  },
+  {
+   "bird": "Cursorius coromandelicus",
+   "fact": "rng1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Mainland South Asia is its home, mainly the plains that the river systems of the Indus and the Ganges bound.",
+   "key_sha256": "29cd82d266e16de2b932ce562ca8d36da77f231f2d8ee4847a02354086724959",
+   "note": "\"found in mainland […]\"; the hedge \"mainly\" is kept.",
+   "rests_on": [
+    "wp:lead/p1/s1"
+   ]
+  },
+  {
+   "bird": "Cursorius coromandelicus",
+   "fact": "rng1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The range starts at the valley of the Indus, runs east but stops short of Bangladesh, and in the south reaches the tip of India’s peninsula. Sri Lanka has it sometimes: in the island’s north, in the dry zone.",
+   "key_sha256": "f2516133162586c20ad0b5185ce98633a2546777306a88f60ba5111344550ca9",
+   "note": "\"from the Indus […]\" and \"sometimes occurs in […]\".",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s2"
+   ]
+  },
+  {
+   "bird": "Cursorius coromandelicus",
+   "fact": "rng2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It is not uncommon on the drier east coast of southern India, the Coromandel region, and is commonly seen on the plateau of the Deccan and in the arid parts of India’s north-west, in Gujarat and Rajasthan.",
+   "key_sha256": "78d99e0012509333098ff8046b62b1b548e16987770508ed0640ceb7f2bb03ac",
+   "note": "\"the drier zone […]\" and \"commonly seen include […]\".",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s4",
+    "wp:Distribution_and_habitat/p1/s6"
+   ]
+  },
+  {
+   "bird": "Cursorius coromandelicus",
+   "fact": "rng2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Elsewhere in the peninsula it is found in patches. In some areas it stays all year, but it makes local movements.",
+   "key_sha256": "4b86c7e711edfc65eb047ef62e18cc254aaff2678d7371b41cd55470a54a68fb",
+   "note": "\"found patchily distributed […]\" and \"resident in some […]\".",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s5",
+    "wp:Distribution_and_habitat/p1/s7"
+   ]
+  },
+  {
+   "bird": "Cursorius coromandelicus",
+   "fact": "rng3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1880 book on the birds of Sri Lanka gives it a very limited range there: the Jaffna peninsula and the north-west coast, with the island of Manaar, as far south as Pomp-Aripu. One observer saw it about Aripu in almost every month of the year.",
+   "key_sha256": "c08c63bc6fa68c02da5f4cf2b50bc130a4e98191edca88ef9d01c78aa3f114c5",
+   "note": "Legge 1880 on Ceylon: \"very limited range ... confined to the Jaffna peninsula and the north-west coast (including the island of Manaar) as far south as Pomp-Aripu\" and Holdsworth \"saw it in almost every month in the year about Aripu\".",
+   "rests_on": [
+    "range3",
+    "habitat1"
+   ]
+  },
+  {
+   "bird": "Cursorius coromandelicus",
+   "fact": "rng3b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Of India the same book says that it seems to live more in the northern parts of the peninsula than the southern, and does not seem to reach the far north-west. It quotes an observer who found the bird common on the plains of Guzerat in the cold weather, and not there in the hot.",
+   "key_sha256": "aeabce7bd44d8d5e621cf5b4417a99512d923155abfb1e4c80a5cbc81aa1b132",
+   "note": "Legge 1880 says 'it would appear to inhabit the northern parts of the peninsula more than the southern' and 'does not seem to extend into the far north-west'. It quotes Captain Butler: 'common all over the plains of Guzerat in the cold weather … not found there during the hot weather'. The line keeps these hedges.",
+   "rests_on": [
+    "range5",
+    "habitat4"
+   ]
+  },
+  {
+   "bird": "Cursorius coromandelicus",
+   "fact": "con1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The dry, open places it uses are threatened by what people do, such as building and farming.",
+   "key_sha256": "3b41aab9cc04f2ad2d1536c6d71326a2969fe89978f757e78634690a47b215a9",
+   "note": "'arid and open habitats … threatened by human […]' is matched closely.",
+   "rests_on": [
+    "wp:Threats/p1/s1"
+   ]
+  },
+  {
+   "bird": "Cursorius coromandelicus",
+   "fact": "con1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In some areas, vehicles and industry have destroyed habitat where it used to occur.",
+   "key_sha256": "6fdfa4e0a04d0b19fd0baeeebbcd8074c52ff5538e9cd0fceef161e840da5366",
+   "note": "'In some areas […]' is matched, hedge kept.",
+   "rests_on": [
+    "wp:Threats/p1/s3"
+   ]
+  },
+  {
+   "bird": "Cursorius coromandelicus",
+   "fact": "con2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Parts of Gujarat once had it as a very common bird of open and fallow land under short grass; from many areas there it has vanished.",
+   "key_sha256": "b4eb62efa5f466faa97ed2e408fd5438c243a3cf93845f353cdbdc13e21e2c7a",
+   "note": "'In parts of Gujarat … very common in […]' is matched, with 'parts' and 'many' kept.",
+   "rests_on": [
+    "wp:Threats/p1/s2"
+   ]
+  },
+  {
+   "bird": "Cursorius coromandelicus",
+   "fact": "ff1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1880 book passes on what a writer named Jerdon noted: the bird nods its head when it stops running.",
+   "key_sha256": "2081bae5fd6f7460731a4811d6eb9207f0a682233c9d4192e724b81fe172de50",
+   "note": "The ground is Legge's 1880 book: 'Jerdon writes that it nods the head when it stops running'.",
+   "rests_on": [
+    "habits2"
+   ]
+  },
+  {
+   "bird": "Cursorius coromandelicus",
+   "fact": "ff2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A chick can move about as soon as it hatches. At first its parents feed it; after a week it begins to find food on its own.",
+   "key_sha256": "02df90d0f33e25ce5a3a92dd7b65701be4fad90ddd0a2bd82f9864b204511a83",
+   "note": "'able to move […]' is matched.",
+   "rests_on": [
+    "wp:Behaviour_and_ecology/p2/s6"
+   ]
+  },
+  {
+   "bird": "Cursorius coromandelicus",
+   "fact": "ff3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "If the nest or the chicks are approached, the grown birds stay quiet: they neither call nor display.",
+   "key_sha256": "be68b3d3fef1b6fb77c3a5674119962ca613226514aaed352e03982f9aae8ced",
+   "note": "'Adults do not […]' is matched.",
+   "rests_on": [
+    "wp:Behaviour_and_ecology/p2/s5"
+   ]
+  },
+  {
+   "bird": "Cursorius coromandelicus",
+   "fact": "nam1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "India’s Coromandel Coast is the type locality of the species, and from it comes coromandelicus, the second half of its scientific name.",
+   "key_sha256": "7b6de6945207c9e2e8e29fecec217ae174653b96c87e31c845b3861240ddd748",
+   "note": "'The specific epithet […]' carries the line. The binomial Cursorius coromandelicus shows that coromandelicus is the second part.",
+   "rests_on": [
+    "wp:Taxonomy/p1/s7",
+    "wp:lead/p1/s1"
+   ]
+  },
+  {
+   "bird": "Cursorius coromandelicus",
+   "fact": "nam2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Johann Friedrich Gmelin, a naturalist from Germany, formally described it in 1789. He counted it among the plovers and gave it the name Charadrius coromandelicus.",
+   "key_sha256": "3f97bb248ef7319bb452dcc48b9274a97ce4dd2299658600d0095adaf73a0068",
+   "note": "'formally described in […]' and 'placed it with […]' carry the line.",
+   "rests_on": [
+    "wp:Taxonomy/p1/s1",
+    "wp:Taxonomy/p1/s2"
+   ]
+  },
+  {
+   "bird": "Cursorius coromandelicus",
+   "fact": "nam2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "For his description he went by John Latham’s “Coromandel plover”: Latham, an English ornithologist, had described that bird in 1785, and had himself gone by a hand-coloured print, one that went with a work of the Comte de Buffon.",
+   "key_sha256": "06d9224a92ea742fca2d92c2368a3a8be7b0e4c041e088c3ac10a3bd9f13d5f2",
+   "note": "'based his description […]' and 'based his own […]' carry the line.",
+   "rests_on": [
+    "wp:Taxonomy/p1/s3",
+    "wp:Taxonomy/p1/s4"
+   ]
+  },
+  {
+   "bird": "Cursorius coromandelicus",
+   "fact": "nam3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Today its genus is Cursorius, which Latham introduced in 1790. It has no recognised subspecies.",
+   "key_sha256": "7437604fbfadd7c66cd2714e420cbc18a0a1c27edef6506d3262070bda3e8301",
+   "note": "The grounds say \"now placed in […]\" and \"monotypic: no subspecies […]\".",
+   "rests_on": [
+    "wp:Taxonomy/p1/s5",
+    "wp:Taxonomy/p1/s8"
+   ]
+  },
+  {
+   "bird": "Cursorius coromandelicus",
+   "fact": "nam4",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The heading of an 1880 book’s account calls it “The Indian Courier”. Among the names the book lists are Coromandel Plover, from Latham; The Indian Courier-Plover; Nukri, marked “Hind.”; and Yerra chitawa, a Telugu name.",
+   "key_sha256": "16018c00e3c4f9ebf704eb6f8753a33fde68a57d13d27bf00035d03e145f28c5",
+   "note": "The heading reads \"(THE INDIAN COURIER.)\", and the 1880 name list gives \"Coromandel Plover, Latham; ... The Indian Courier-Plover. Nukri, Hind.; Yerra chitawa, Telugu\", all as the line has them.",
+   "rests_on": [
+    "H:s",
+    "name5"
+   ]
+  },
+  {
+   "bird": "Cursorius coromandelicus",
+   "fact": "nf-weight",
+   "kind": "none",
+   "round": "601",
+   "verdict": "true",
+   "line": "Looked for, and not found: a weight. Read for it: Wikipedia, “Indian courser”, the revision of 13 November 2026: no sentence gives one, nor does its box, a list or a caption. Wikidata, item Q546548, revision 2568605192: no mass. Legge, 1880, vol. 2, pp. 977–979, the passages kept: none.",
+   "key_sha256": "2948a9bb095672fe16b516727e43569f2744c23ad6004357001e2df782abf48f",
+   "note": "No sentence, box row, caption or list of the article gives a weight. Wikidata has no P2067 (mass), only wingspan and litter size, and the book's kept passages give only lengths and egg sizes."
+  },
+  {
+   "bird": "Cursorius coromandelicus",
+   "fact": "note-1",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The words under the pictures are Wikipedia’s. A scarab beetle stands for “beetles”; a jumping insect that could as well be a grasshopper stands for “crickets”.",
+   "key_sha256": "6a8017380b11b917ec9cebecaafbee260da1a6cac0db64741e202e638714b864",
+   "note": "\"beetles\" and \"crickets\" are the words of the sentence \"They feed on […]\". The readers' descriptions back \"scarab\" for the beetle picture and a jumping insect \"like a grasshopper or a cricket\" for the crickets picture, and both pictures are held as stand-ins.",
+   "rests_on": [
+    "wp:Behaviour_and_ecology/p1/s3",
+    "wp:Behaviour_and_ecology/p1/s3"
+   ]
+  },
+  {
+   "bird": "Cursorius coromandelicus",
+   "fact": "note-2",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “it does not seem to extend into the far north-west”, and the map does not draw it: a direction, and the book says the bird does not seem to reach it.",
+   "key_sha256": "fc293aff620d515bff4e70aad41b785ed9585393593e2bb72ada006575164c91",
+   "note": "The book says \"it does not seem to extend into the far north-west\": a direction, given with the hedge \"does not seem\", which the line keeps.",
+   "rests_on": [
+    "range5"
+   ]
+  },
+  {
+   "bird": "Cursorius coromandelicus",
+   "fact": "note-3",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “it is unknown on the Malabar coast”, and the map does not draw it: a coast, and the book has it from another writer that the bird is unknown there.",
+   "key_sha256": "ef2ca74266c02d3c355ed8861ef1cab28a00e7dbac5c77741e1af9a1da244dd7",
+   "note": "The book says \"Jerdon states that it is unknown on the Malabar coast\", so it has this from another writer, as the line says.",
+   "rests_on": [
+    "habitat6"
+   ]
+  },
+  {
+   "bird": "Cursorius coromandelicus",
+   "fact": "note-4",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “the plains of Guzerat in the cold weather”, and the map does not draw it: plains named for one season: by the observer the book quotes, the bird is not found there during the hot weather.",
+   "key_sha256": "7860f8f6f81bfbbb579c4bda975e8be56c36a5ea0e74e743e13d3e4b5437fe46",
+   "note": "The book has \"Captain Butler writes that it is common all over the plains of Guzerat in the cold weather ... as it is not found there during the hot weather\", which matches the line.",
+   "rests_on": [
+    "habitat4"
+   ]
+  },
+  {
+   "bird": "Cursorius coromandelicus",
+   "fact": "note-5",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The map is filled from a book of 1880 and shows India and Sri Lanka, each whole. South Asia, which the first line below names whole, is not filled as a region: the map shows only the two lands the book names. The valley of the Indus is a river’s valley and is not drawn. Bangladesh stays plain: the range stops short of it. In Sri Lanka a line below has the bird only sometimes, in the dry north. Gujarat and Rajasthan lie inside India.",
+   "key_sha256": "d7c8e3639b78d0d723bbe54604e42484cb09cc7bbcb4b6183acaf1ff9264aca5",
+   "note": "The map lists \"Lives: India, Sri Lanka\", the two lands the book names (India, Ceylon). The other points rest on Wikipedia's words: \"from the Indus […]\" and \"northwestern India in […]\". The first line speaks of \"mainland South Asia\", a small looseness against \"names whole\".",
+   "rests_on": [
+    "range5",
+    "range3",
+    "wp:lead/p1/s1",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s2",
+    "wp:Distribution_and_habitat/p1/s4",
+    "wp:Distribution_and_habitat/p1/s6",
+    "range3",
+    "habitat1"
+   ]
+  },
+  {
+   "bird": "Cursorius coromandelicus",
+   "fact": "map-1",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “India” (a country of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “In India it would appear to inhabit the northern parts of the peninsula more than the southern”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "b7b1845a067c1d3314667029e700a1aaee0af8ed5f06685507ec88f6e3d753c9",
+   "note": "The book says \"In India it would appear to inhabit the northern parts of the peninsula\", which names India and places the bird there. It means only part of India, which the rule allows.",
+   "rests_on": [
+    "range5"
+   ]
+  },
+  {
+   "bird": "Cursorius coromandelicus",
+   "fact": "map-2",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Sri Lanka” (a country of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “a very limited range in Ceylon”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "8549507c61834487a0d7619bad8a3e8994c73e0534d0e648bea068fa9513e1f0",
+   "note": "\"Ceylon\" is the older name of Sri Lanka, and the book gives the bird \"a very limited range in Ceylon\" confined to the Jaffna peninsula and the north-west coast. That is only part of the island, which the rule allows.",
+   "rests_on": [
+    "range3"
+   ]
+  },
+  {
+   "bird": "Cursorius coromandelicus",
+   "fact": "label-1",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "The runner",
+   "key_sha256": "26fad0bf1dfc0a8b67033d9e3220e959ea0bbe67ae5d4deef2b022a359e99b6a",
+   "note": "The grounds say the bird \"run[s] in spurts on […]\" and \"begin[s] to run after landing\", and that the genus name […]\". The title claims no more than this.",
+   "rests_on": [
+    "wp:lead/p1/s2",
+    "wp:Behaviour_and_ecology/p1/s4",
+    "wp:Taxonomy/p1/s6",
+    "wp:Behaviour_and_ecology/p1/s6",
+    "wp:Description/p2/s1"
+   ]
+  },
+  {
+   "bird": "Cursorius coromandelicus",
+   "fact": "label-2",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Size and look",
+   "key_sha256": "22b1c5102df4b37bfd2cb80f4448c96bfb44a4232cb86e87b1ae6a0a8b549aba",
+   "note": "Under the title stand the plumage features, the comparison with the cream-coloured […] the 1880 book's measures (\"Length 8·8 to 9·5 inches\"). These cover both size and look, so the title claims nothing beyond them.",
+   "rests_on": [
+    "wp:Description/p1/s2",
+    "wp:Description/p1/s3",
+    "wp:Description/p1/s4",
+    "wp:Description/p1/s1",
+    "wp:Description/p1/s2",
+    "wp:Description/p1/s5",
+    "voice1",
+    "wp:Description/p1/s6",
+    "size10",
+    "size10"
+   ]
+  },
+  {
+   "bird": "Cursorius coromandelicus",
+   "fact": "label-3",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Eggs in one nest",
+   "key_sha256": "621e085d8583aac4c4f6a98c9d71a9d020b4f2ec7307102c229a9d631f6d4a4a",
+   "note": "\"They nest in […] ... eggs\" gives the number of eggs laid in one nest, which matches the row name and the figure \"2–3 eggs\".",
+   "rests_on": [
+    "wp:Behaviour_and_ecology/p2/s3"
+   ]
+  },
+  {
+   "bird": "Cursorius coromandelicus",
+   "fact": "label-4",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the game card, the nest is:",
+   "key_sha256": "19f3a8ba3a7a2b020a456259400214430df6aa798abd50db80fc9d96e3c66471",
+   "note": "The game card prints \"nest: ground\", and the label only introduces that word.",
+   "rests_on": [
+    "card:nest"
+   ]
+  },
+  {
+   "bird": "Cursorius coromandelicus",
+   "fact": "label-5",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its call as it flies up, in Wikipedia’s words",
+   "key_sha256": "4997c833fc5a7260f33dfcd9924ba7eb30a16acd13056dadde41f9ecb23744a9",
+   "note": "\"take to flight […]\" is quoted verbatim, and it is the call given as the bird takes to flight, which matches \"as it flies up\".",
+   "rests_on": [
+    "wp:Behaviour_and_ecology/p1/s4"
+   ]
+  },
+  {
+   "bird": "Cursorius coromandelicus",
+   "fact": "nest1",
+   "kind": "say",
+   "round": "602",
+   "verdict": "true",
+   "line": "Its nest is a scrape in the ground, where the ground is bare and stony.",
+   "key_sha256": "79fe08c44ecaddc8d249dad9e8ca56b4841d8ac9e09c11df9ce05c60ed36cfe8",
+   "note": "The source says \"They nest in […]\", and the line says no more than that.",
+   "rests_on": [
+    "wp:Behaviour_and_ecology/p2/s3"
+   ]
+  },
+  {
+   "bird": "Cursorius coromandelicus",
+   "fact": "which",
+   "kind": "say",
+   "round": "602",
+   "verdict": "true",
+   "line": "India and Sri Lanka are each filled whole, though the book says less: in India the bird would appear to live in the northern parts of the peninsula more than the southern, and in Sri Lanka it is confined to the Jaffna peninsula and the north-west coast. The far north-west, which the book says the bird does not seem to reach, the Malabar coast, where it is said to be unknown, and the plains of Guzerat, where an observer found it in the cold weather and not in the hot, are not drawn as places of their own.",
+   "key_sha256": "c320e0b5ebd219f0e57ff93f85c66ef478dc432688cf6ffc4440acdcd8e192de",
+   "note": "The line keeps the book's hedges: \"would appear to inhabit the northern parts … more than the southern\", \"does not seem to extend into the far north-west\" and \"Jerdon states that it is unknown on the Malabar coast\". It matches \"confined to the Jaffna peninsula and the north-west coast\" and Butler's report that the bird is common on the plains of Guzerat in the cold weather and not found there in the hot, and it agrees with the map's \"Lives: India, Sri Lanka\" and the places named but not drawn.",
+   "rests_on": [
+    "range5",
+    "range3",
+    "habitat6",
+    "habitat4"
+   ]
+  },
+  {
+   "bird": "Cursorius coromandelicus",
+   "fact": "note-5",
+   "kind": "note",
+   "round": "604",
+   "verdict": "doubt",
+   "line": "The map is filled from a book of 1880 and shows India and Sri Lanka, each whole. The lines below end the range short of Bangladesh, so the map may show more of India’s east than they give the bird; Bangladesh itself stays plain. In Sri Lanka a line below has the bird only sometimes, in the dry north. South Asia, which the first line below names whole, is not filled as a region: the map shows only the two lands the book names. The valley of the Indus is a river’s valley and is not drawn. Gujarat and Rajasthan lie inside India.",
+   "key_sha256": "5d65cecf6a4da6552ad630bf8ea8b97420220efe2199d83c7175349533d7b193",
+   "note": "Most of the note matches its grounds: the map rule lists 'Lives: India, Sri Lanka' from Legge's 1880 book, the range stops 'short of Bangladesh', Sri Lanka has it 'sometimes … in the dry […]', and Rajasthan and Gujarat are in 'northwestern India'. But the note says 'the first line below' names South Asia, and in the grounds as given the first page line is 'In India it would appear to inhabit the northern parts…'; 'Mainland South Asia is its home' comes third, so the pointer may be wrong.",
+   "rests_on": [
+    "range5",
+    "range3",
+    "wp:lead/p1/s1",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s2",
+    "wp:Distribution_and_habitat/p1/s4",
+    "wp:Distribution_and_habitat/p1/s6",
+    "range3",
+    "habitat1"
+   ]
+  },
+  {
+   "bird": "Cursorius coromandelicus",
+   "fact": "note-5",
+   "kind": "note",
+   "round": "605",
+   "verdict": "true",
+   "line": "The map is filled from a book of 1880 and shows India and Sri Lanka, each whole. The lines below end the range short of Bangladesh, so the map may show more of India’s east than they give the bird; Bangladesh itself stays plain. In Sri Lanka a line below has the bird only sometimes, in the dry north. South Asia, which a line below names whole, is not filled as a region: the map shows only the two lands the book names. The valley of the Indus is a river’s valley and is not drawn. Gujarat and Rajasthan lie inside India.",
+   "key_sha256": "6a726d6840cd4a76f09fce6bf589ad52a6485886ce0d900db9438451cd0c16fa",
+   "note": "The map's rule gives \"Lives: India, Sri Lanka\" from Legge's 1880 book, which names India and Ceylon, so the note's account of the fill is right. Its other remarks are carried by the grounds: \"east short of Bangladesh\", \"sometimes occurs in […]\", \"mainland South Asia\", the Indus valley, and \"northwestern India in […]\".",
+   "rests_on": [
+    "range5",
+    "range3",
+    "wp:lead/p1/s1",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s2",
+    "wp:Distribution_and_habitat/p1/s4",
+    "wp:Distribution_and_habitat/p1/s6",
+    "range3",
+    "habitat1"
+   ]
+  },
+  {
+   "bird": "Cursorius coromandelicus",
+   "fact": "fly1b",
+   "kind": "say",
+   "round": "630",
+   "verdict": "true",
+   "line": "An 1880 book does not agree on the wingbeats: it describes a rolling flight with rather slow flaps, something like a roller’s; sometimes, it says, the bird mounts high in the air and comes down to the ground with outstretched wings.",
+   "key_sha256": "3f70fc9e62d9b9ad872f387e2b03ec16f17767fda5b94fca0d78ef83ab9005f4",
+   "note": "Legge's 1880 book says \"flies with a rolling movement, something like the Roller, taking rather slow flaps, and sometimes it mounts high in the air and descends to the ground with outstretched wings\". \"Does not agree\" fairly sets this against the article's \"rapid wing beats\".",
+   "rests_on": [
+    "habits1",
+    "wp:Behaviour_and_ecology/p1/s5"
+   ]
+  }
+ ]
+}

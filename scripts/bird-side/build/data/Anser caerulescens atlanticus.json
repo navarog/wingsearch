@@ -1,0 +1,346 @@
+{
+ "schema": "bird-side/1",
+ "scientific": "Anser caerulescens atlanticus",
+ "common": "Greater Snow Goose",
+ "card": {
+  "id": 481,
+  "common": "Greater Snow Goose",
+  "set": "promoCA",
+  "points": 9.0,
+  "wingspan_cm": 150,
+  "egg_limit": 2.0,
+  "nest": "ground",
+  "habitats": [
+   "grassland",
+   "wetland"
+  ],
+  "food": {
+   "seed": 3
+  },
+  "food_or": false,
+  "food_alt": false,
+  "continents": [
+   "North America"
+  ],
+  "fact_line": "Many large ground-nesting birds roll or carry their eggs among nests to increase survival rates.",
+  "power": "Move up to 4 [egg] total from any bird(s) to any other bird(s).",
+  "color": "teal",
+  "predator": false,
+  "from": "the site’s repository (github.com/navarog/wingsearch), src/assets/data/master.json at commit a9ccdc7 of its master branch (4 Dec 2026, 18:32 UTC)"
+ },
+ "names": [],
+ "headings": [
+  {
+   "id": "s",
+   "volume": "coues1903-2",
+   "leaf": 380,
+   "page": "900",
+   "lines": [
+    [
+     380,
+     12
+    ],
+    [
+     380,
+     13
+    ]
+   ],
+   "parts": [
+    {
+     "leaf": 380,
+     "page": "900",
+     "text_layer": "C. h. niva'lis. (Lat. nivalis, like snow, snowy, relating to nivis, snow.) Greater Snow Goose. Red Goose. White Brant. Yellow Wavey. Common Wavey.",
+     "text": "C. h. niva'lis. (Lat. nivalis, like snow, snowy, relating to nivis, snow.) Greater Snow Goose. Red Goose. White Brant. Yellow Wavey. Common Wavey.",
+     "differences": []
+    }
+   ],
+   "level": "species",
+   "speaks_of": "C. h. nivalis, “Greater Snow Goose”: the card’s bird, the larger form of the Snow Goose, under an older name",
+   "scan": "https://archive.org/details/keytonorthameric02coue/page/n379/mode/1up",
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  }
+ ],
+ "items": [
+  {
+   "id": "size3",
+   "kind": "quotation",
+   "volume": "coues1903-2",
+   "leaf": 380,
+   "page": "900",
+   "lines": [
+    [
+     380,
+     25
+    ],
+    [
+     380,
+     27
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 380,
+     "page": "900",
+     "text_layer": "Large: Length 27.00-31.00 or more; extent 57.00-62.00; wing 17.00 or more; tail 6.50; bill 2.35-2.65; tai-sus 3.00-3.50; middle toe and claw the same.",
+     "text": "Large: Length 27.00–31.00 or more; extent 57.00–62.00; wing 17.00 or more; tail 6.50; bill 2.35–2.65; tarsus 3.00–3.50; middle toe and claw the same.",
+     "differences": [
+      {
+       "text_layer": "27.00-31.00",
+       "scan": "27.00–31.00"
+      },
+      {
+       "text_layer": "57.00-62.00",
+       "scan": "57.00–62.00"
+      },
+      {
+       "text_layer": "2.35-2.65",
+       "scan": "2.35–2.65"
+      },
+      {
+       "text_layer": "tai-sus 3.00-3.50",
+       "scan": "tarsus 3.00–3.50"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric02coue/page/n379/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric02coue/page/n379/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 4 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "range2",
+   "kind": "quotation",
+   "volume": "coues1903-2",
+   "leaf": 381,
+   "page": "901",
+   "lines": [
+    [
+     381,
+     3
+    ],
+    [
+     381,
+     4
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 381,
+     "page": "901",
+     "text_layer": "North America; breeds in high latitudes, migrating and wintering in the U. S.; S. to Cuba; chiefly along the Atlantic coast.",
+     "text": "North America; breeds in high latitudes, migrating and wintering in the U. S.; S. to Cuba; chiefly along the Atlantic coast.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric02coue/page/n380/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric02coue/page/n380/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "range3",
+   "kind": "quotation",
+   "volume": "coues1903-2",
+   "leaf": 381,
+   "page": "901",
+   "lines": [
+    [
+     381,
+     4
+    ],
+    [
+     381,
+     5
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 381,
+     "page": "901",
+     "text_layer": "It is a mistake to suppose that these large white Brant are confined to \"eastern\" North America.",
+     "text": "It is a mistake to suppose that these large white Brant are confined to “eastern” North America.",
+     "differences": [
+      {
+       "text_layer": "\"eastern\"",
+       "scan": "“eastern”"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric02coue/page/n380/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric02coue/page/n380/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "plum1",
+   "kind": "quotation",
+   "volume": "coues1903-2",
+   "leaf": 380,
+   "page": "900",
+   "lines": [
+    [
+     380,
+     19
+    ],
+    [
+     380,
+     21
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 380,
+     "page": "900",
+     "text_layer": "Plumage pure white, the head usually found washed or stained with rusty-brown, like a Swan's; ends of primaries black, their bases gray, like their coverts and spurious quills of thumb.",
+     "text": "Plumage pure white, the head usually found washed or stained with rusty-brown, like a Swan’s; ends of primaries black, their bases gray, like their coverts and spurious quills of thumb.",
+     "differences": [
+      {
+       "text_layer": "Swan's",
+       "scan": "Swan’s"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric02coue/page/n379/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric02coue/page/n379/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "weight1",
+   "kind": "quotation",
+   "volume": "coues1903-2",
+   "leaf": 380,
+   "page": "900",
+   "lines": [
+    [
+     380,
+     27
+    ],
+    [
+     380,
+     27
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 380,
+     "page": "900",
+     "text_layer": "Weight 5 or 6 lbs.",
+     "text": "Weight 5 or 6 lbs.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric02coue/page/n379/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric02coue/page/n379/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  }
+ ],
+ "page": {
+  "new_layout": {
+   "all": {
+    "items": [
+     "size3",
+     "range2",
+     "range3",
+     "plum1",
+     "weight1"
+    ]
+   }
+  }
+ },
+ "left_out": [],
+ "dropped": [
+  {
+   "item": "range1",
+   "leaf": 380,
+   "parts": [
+    "(From \" Wild Fowl of North America,\" by D. G. Elliot.)"
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "size1",
+   "leaf": 380,
+   "parts": [
+    "Feet dull lake-red; claws blackish."
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "size2",
+   "leaf": 380,
+   "parts": [
+    [
+     "Young: Resembling C",
+     "feet dark."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  }
+ ],
+ "uses": [
+  "size3",
+  "range2",
+  "range3",
+  "plum1",
+  "weight1"
+ ]
+}

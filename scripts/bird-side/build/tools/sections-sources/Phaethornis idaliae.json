@@ -1,0 +1,26 @@
+{
+ "bird": "Phaethornis idaliae",
+ "files": {
+  "sections/wikipedia/Minute_hermit.html": {
+   "url": "https://en.wikipedia.org/wiki/Minute_hermit",
+   "fetched": "2026-12-07T13:59:36Z",
+   "bytes": 137056,
+   "sha256": "398fe9d53cef8f188598021ff72d7a420ab0eca4f9b201ead9b49cbf275de65f",
+   "licence": "CC BY-SA 4.0"
+  },
+  "sections/wikidata/Q1270116.json": {
+   "url": "https://www.wikidata.org/wiki/Special:EntityData/Q1270116.json",
+   "fetched": "2026-12-05T05:39:29Z",
+   "bytes": 114797,
+   "sha256": "754593e59c5847d7d3e009c2807e451a92cb4232dc21115301d9e5c70e8d24f8",
+   "licence": "CC0 1.0"
+  },
+  "sections/wikidata/Q1270116.html": {
+   "url": "https://www.wikidata.org/wiki/Q1270116",
+   "fetched": "2026-12-07T13:59:41Z",
+   "bytes": 414492,
+   "sha256": "ab992fd382fc09e5921b071c1ed0ac642512d9512aabb53cf887954e0d7e2351",
+   "licence": "CC0 1.0"
+  }
+ }
+}

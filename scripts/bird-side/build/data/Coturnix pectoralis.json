@@ -1,0 +1,632 @@
+{
+ "schema": "bird-side/1",
+ "scientific": "Coturnix pectoralis",
+ "common": "Stubble Quail",
+ "card": {
+  "id": 346,
+  "common": "Stubble Quail",
+  "set": "oceania",
+  "points": 4.0,
+  "wingspan_cm": 29,
+  "egg_limit": 6.0,
+  "nest": "ground",
+  "habitats": [
+   "grassland"
+  ],
+  "food": {
+   "invertebrate": 1,
+   "seed": 1
+  },
+  "food_or": true,
+  "food_alt": false,
+  "continents": [
+   "Oceania"
+  ],
+  "fact_line": "This common quail’s kidneys are adapted to need very little water.",
+  "power": "Discard up to 6 [wild]. Lay 1 [egg] on this bird for each discarded food.",
+  "color": "white",
+  "predator": false,
+  "from": "the site’s repository (github.com/navarog/wingsearch), src/assets/data/master.json at commit a9ccdc7 of its master branch (4 Dec 2026, 18:32 UTC)"
+ },
+ "names": [],
+ "headings": [
+  {
+   "id": "s",
+   "volume": "gould1865-2",
+   "leaf": 202,
+   "page": "190",
+   "lines": [
+    [
+     202,
+     9
+    ],
+    [
+     202,
+     10
+    ]
+   ],
+   "parts": [
+    {
+     "leaf": 202,
+     "page": "190",
+     "text_layer": "Sp. 486. COTURNIX PECTORALIS, Gould. PECTORAL QUAIL.",
+     "text": "Sp. 486. COTURNIX PECTORALIS, Gould. Pectoral Quail.",
+     "differences": [
+      {
+       "text_layer": "PECTORAL QUAIL.",
+       "scan": "Pectoral Quail."
+      }
+     ]
+    }
+   ],
+   "level": "species",
+   "speaks_of": "“Coturnix pectoralis, Gould”, “Pectoral Quail”: the card’s bird under the card’s own scientific name; the line below the heading gives the card’s English name (“Stubble Quail of the Colonists of Tasmania”)",
+   "scan": "https://archive.org/details/handbooktobirdso02gou/page/n201/mode/1up",
+   "note": "The print sets the English name in capitals and small capitals; it is set here with small letters after the first of each word.",
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  }
+ ],
+ "items": [
+  {
+   "id": "name2",
+   "kind": "quotation",
+   "volume": "gould1865-2",
+   "leaf": 202,
+   "page": "190",
+   "lines": [
+    [
+     202,
+     12
+    ],
+    [
+     202,
+     12
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 202,
+     "page": "190",
+     "text_layer": "Stubble Quail of the Colonists of Tasmania.",
+     "text": "Stubble Quail of the Colonists of Tasmania.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/handbooktobirdso02gou/page/n201/mode/1up",
+   "scans": [
+    "https://archive.org/details/handbooktobirdso02gou/page/n201/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "voice1",
+   "kind": "quotation",
+   "volume": "gould1865-2",
+   "leaf": 202,
+   "page": "190",
+   "lines": [
+    [
+     202,
+     14
+    ],
+    [
+     202,
+     20
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 202,
+     "page": "190",
+     "text_layer": "The present species is very abundant in Tasmania, South Australia, and New South Wales; I have also received specimens from Western Australia and a single example from the north coast, from both of which localities the specimens are smaller, and have a more buffy tint pervading the under surface; I am not, however, prepared to affirm that they are specifically distinct.",
+     "text": "The present species is very abundant in Tasmania, South Australia, and New South Wales; I have also received specimens from Western Australia and a single example from the north coast, from both of which localities the specimens are smaller, and have a more buffy tint pervading the under surface; I am not, however, prepared to affirm that they are specifically distinct.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/handbooktobirdso02gou/page/n201/mode/1up",
+   "scans": [
+    "https://archive.org/details/handbooktobirdso02gou/page/n201/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "habitat1",
+   "kind": "quotation",
+   "volume": "gould1865-2",
+   "leaf": 202,
+   "page": "190",
+   "lines": [
+    [
+     202,
+     20
+    ],
+    [
+     202,
+     25
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 202,
+     "page": "190",
+     "text_layer": "Open grassy plains, extensive grass flats, and the parts of the country under cultivation, are situations favourable to the habits of the bird; mits economy and mode of life, im fact, it so closely resembles the Quail of Europe (Coturnix communis) that a description of one is equally descriptive of the other.",
+     "text": "Open grassy plains, extensive grass flats, and the parts of the country under cultivation, are situations favourable to the habits of the bird; in its economy and mode of life, in fact, it so closely resembles the Quail of Europe (Coturnix communis) that a description of one is equally descriptive of the other.",
+     "differences": [
+      {
+       "text_layer": "the bird; mits economy",
+       "scan": "the bird; in its economy"
+      },
+      {
+       "text_layer": "of life, im fact,",
+       "scan": "of life, in fact,"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/handbooktobirdso02gou/page/n201/mode/1up",
+   "scans": [
+    "https://archive.org/details/handbooktobirdso02gou/page/n201/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 2 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "habitat2",
+   "kind": "quotation",
+   "volume": "gould1865-2",
+   "leaf": 202,
+   "page": "190",
+   "lines": [
+    [
+     202,
+     26
+    ],
+    [
+     202,
+     29
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 202,
+     "page": "190",
+     "text_layer": "when flushed, it wings its way with arrow-like swiftness to a distant part of the plain; it lies well to a pointer, and has from the first settlement of the colony always afforded considerable amusement to the sportsman.",
+     "text": "when flushed, it wings its way with arrow-like swiftness to a distant part of the plain; it lies well to a pointer, and has from the first settlement of the colony always afforded considerable amusement to the sportsman.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/handbooktobirdso02gou/page/n201/mode/1up",
+   "scans": [
+    "https://archive.org/details/handbooktobirdso02gou/page/n201/mode/1up"
+   ],
+   "cut": {
+    "start": true,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "nest1",
+   "kind": "quotation",
+   "volume": "gould1865-2",
+   "leaf": 203,
+   "page": "191",
+   "lines": [
+    [
+     203,
+     1
+    ],
+    [
+     203,
+     8
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 203,
+     "page": "191",
+     "text_layer": "During my rambles in the districts resorted to by this bird, I frequently found its nest and eggs; they bear a strong resemblance to those of our own Quail; but much variation exists in their colouring, some being largely blotched all over with brown on a straw-white ground, while from this to a finely spotted marking every variety occurs; the number of eggs in each nest varies from eleven to fourteen.",
+     "text": "During my rambles in the districts resorted to by this bird, I frequently found its nest and eggs; they bear a strong resemblance to those of our own Quail; but much variation exists in their colouring, some being largely blotched all over with brown on a straw-white ground, while from this to a finely spotted marking every variety occurs; the number of eggs in each nest varies from eleven to fourteen.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/handbooktobirdso02gou/page/n202/mode/1up",
+   "scans": [
+    "https://archive.org/details/handbooktobirdso02gou/page/n202/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "nest2",
+   "kind": "quotation",
+   "volume": "gould1865-2",
+   "leaf": 203,
+   "page": "191",
+   "lines": [
+    [
+     203,
+     8
+    ],
+    [
+     203,
+     11
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 203,
+     "page": "191",
+     "text_layer": "The situations chosen for the nest are much diversified; sometimes it is placed among the thick grass of the luxuriant flats, while at others it is artfully concealed by a tuft of herbage on the open plais.",
+     "text": "The situations chosen for the nest are much diversified; sometimes it is placed among the thick grass of the luxuriant flats, while at others it is artfully concealed by a tuft of herbage on the open plains.",
+     "differences": [
+      {
+       "text_layer": "the open plais.",
+       "scan": "the open plains."
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/handbooktobirdso02gou/page/n202/mode/1up",
+   "scans": [
+    "https://archive.org/details/handbooktobirdso02gou/page/n202/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "food1",
+   "kind": "quotation",
+   "volume": "gould1865-2",
+   "leaf": 203,
+   "page": "191",
+   "lines": [
+    [
+     203,
+     11
+    ],
+    [
+     203,
+     16
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 203,
+     "page": "191",
+     "text_layer": "The chief food of this species is grain, seeds and insects, the grain, as a matter of course, being only procured in cultivated districts; and hence the name of Stubble Quail has been given to it by the colonists of ‘Tasmania, from the great numbers that visit the fields after the harvest is over.",
+     "text": "The chief food of this species is grain, seeds and insects, the grain, as a matter of course, being only procured in cultivated districts; and hence the name of Stubble Quail has been given to it by the colonists of Tasmania, from the great numbers that visit the fields after the harvest is over.",
+     "differences": [
+      {
+       "text_layer": "of ‘Tasmania,",
+       "scan": "of Tasmania,"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/handbooktobirdso02gou/page/n202/mode/1up",
+   "scans": [
+    "https://archive.org/details/handbooktobirdso02gou/page/n202/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "nest3",
+   "kind": "quotation",
+   "volume": "gould1865-2",
+   "leaf": 203,
+   "page": "191",
+   "lines": [
+    [
+     203,
+     17
+    ],
+    [
+     203,
+     19
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 203,
+     "page": "191",
+     "text_layer": "September and the three following months constitute the breeding-season; but it is somewhat later in Tasmania than im South Australia and New South Wales.",
+     "text": "September and the three following months constitute the breeding-season; but it is somewhat later in Tasmania than in South Australia and New South Wales.",
+     "differences": [
+      {
+       "text_layer": "than im South",
+       "scan": "than in South"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/handbooktobirdso02gou/page/n202/mode/1up",
+   "scans": [
+    "https://archive.org/details/handbooktobirdso02gou/page/n202/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "size1",
+   "kind": "quotation",
+   "volume": "gould1865-2",
+   "leaf": 203,
+   "page": "191",
+   "lines": [
+    [
+     203,
+     20
+    ],
+    [
+     203,
+     24
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 203,
+     "page": "191",
+     "text_layer": "The average weight of the male is four ounces and a half; the female, which rarely equals the male in size, may at all times be distinguished by the total absence of the black markings on the chest, and by the throat being white instead of buff.",
+     "text": "The average weight of the male is four ounces and a half; the female, which rarely equals the male in size, may at all times be distinguished by the total absence of the black markings on the chest, and by the throat being white instead of buff.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/handbooktobirdso02gou/page/n202/mode/1up",
+   "scans": [
+    "https://archive.org/details/handbooktobirdso02gou/page/n202/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "size3",
+   "kind": "quotation",
+   "volume": "gould1865-2",
+   "leaf": 204,
+   "page": "192",
+   "lines": [
+    [
+     204,
+     5
+    ],
+    [
+     204,
+     5
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 204,
+     "page": "192",
+     "text_layer": "Total length 62 inches; bill}; wing 3%; tarsi {.",
+     "text": "Total length 6¾ inches; bill ½; wing 3⅞; tarsi ⅞.",
+     "differences": [
+      {
+       "text_layer": "length 62 inches",
+       "scan": "length 6¾ inches"
+      },
+      {
+       "text_layer": "bill};",
+       "scan": "bill ½;"
+      },
+      {
+       "text_layer": "wing 3%;",
+       "scan": "wing 3⅞;"
+      },
+      {
+       "text_layer": "tarsi {.",
+       "scan": "tarsi ⅞."
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/handbooktobirdso02gou/page/n203/mode/1up",
+   "scans": [
+    "https://archive.org/details/handbooktobirdso02gou/page/n203/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 4 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "number1",
+   "kind": "number",
+   "volume": "gould1865-2",
+   "leaf": 204,
+   "page": "192",
+   "lines": [
+    [
+     204,
+     5
+    ],
+    [
+     204,
+     5
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 204,
+     "page": "192",
+     "text_layer": "Total length 62 inches",
+     "text": "Total length 6¾ inches",
+     "differences": [
+      {
+       "text_layer": "length 62 inches",
+       "scan": "length 6¾ inches"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/handbooktobirdso02gou/page/n203/mode/1up",
+   "scans": [
+    "https://archive.org/details/handbooktobirdso02gou/page/n203/mode/1up"
+   ],
+   "label": "Total length, male",
+   "value": "6¾",
+   "unit": "inches",
+   "conversion": {
+    "unit": "cm",
+    "factor": 2.54,
+    "decimals": 1,
+    "value": "17.1",
+    "how": "1 inch = 2.54 cm"
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  }
+ ],
+ "page": {
+  "new_layout": {
+   "all": {
+    "items": [
+     "name2",
+     "voice1",
+     "habitat1",
+     "habitat2",
+     "nest1",
+     "nest2",
+     "food1",
+     "nest3",
+     "size1",
+     "size3",
+     "number1"
+    ]
+   }
+  }
+ },
+ "left_out": [],
+ "dropped": [
+  {
+   "item": "name1",
+   "leaf": 202,
+   "parts": [
+    [
+     "Coturnix pectoralis, Gould,",
+     "v. pl. 88."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "size2",
+   "leaf": 203,
+   "parts": [
+    [
+     "The male has",
+     "sides of the chest"
+    ],
+    {
+     "leaf": 204,
+     "p": [
+      "brown; abdomen white,",
+      "vinous white."
+     ],
+     "joins": "continues"
+    }
+   ],
+   "why": "proposed by the chooser and not kept"
+  }
+ ],
+ "uses": [
+  "name2",
+  "voice1",
+  "habitat1",
+  "habitat2",
+  "nest1",
+  "nest2",
+  "food1",
+  "nest3",
+  "size1",
+  "size3",
+  "number1"
+ ]
+}

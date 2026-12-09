@@ -39,10 +39,12 @@ const table = (file: string) => {
   const columns = head.split('\t')
   return lines.map(line => Object.fromEntries(line.split('\t').map((cell, k) => [columns[k], cell])))
 }
-const CARDS: { id: number, 'Common name': string, 'Scientific name': string }[] = JSON.parse(repo('src/assets/data/master.json'))
+// A bird of the part is a bird card or a hummingbird card: the two kinds are two files of the card data.
+const CARDS: { id: number, 'Common name': string, 'Scientific name': string, hummingbird: boolean }[] = ['master.json', 'hummingbirds.json']
+  .flatMap(file => JSON.parse(repo(`src/assets/data/${file}`)).map((card: object) => ({ ...card, hummingbird: file === 'hummingbirds.json' })))
 const BIRDS = Object.entries(JSON.parse(repo('src/assets/data/bird-side/index.json')).birds as Record<string, string>).map(([bird, slug]) => {
   const card = CARDS.find(c => c['Scientific name'] === bird)
-  return { bird, slug, id: card.id, name: card['Common name'] }
+  return { bird, slug, id: card.id, name: card['Common name'], hummingbird: card.hummingbird }
 })
 const the = (slug: string) => BIRDS.find(bird => bird.slug === slug)
 const THREE = [the('trumpeter-swan'), the('red-junglefowl'), the('sri-lanka-frogmouth')]
@@ -50,6 +52,10 @@ const PLATES: Record<string, unknown> = JSON.parse(repo('src/assets/data/plates.
 // Every bird that has the part and a historical plate, read from the two files the build ships: a plate that is
 // added to the pack, or held back, changes this list and no line of this file.
 const WITH_PLATE = BIRDS.filter(bird => bird.id in PLATES)
+// The room a page that goes on under its plate holds for the plate's credit below 1200px, as the page's stylesheet
+// writes it: the room of the narrowest column a plate has on a bird's page.
+const ROOM_UNDER_A_PLATE = Number(repo('src/app/bird-card/bird-card-detail/bird-card-detail.component.scss')
+  .match(/\.with-plate \.sheet:has\(> \.bird-side\) > \.hero \{\s*--caption-room: (\d+)px;/)[1])
 const OTHER_LANGUAGES = readdirSync(join(ROOT, 'src/assets/data/i18n')).map(file => file.replace(/\.json$/, ''))
 /**
  * The marks of a text that is a line of the record without being a statement: a passage and where it stands,
@@ -69,6 +75,23 @@ async function open(page: Page, id: number) {
   // A page holds back what its sheet holds until its symbols and its fonts are here.
   await expect(page.locator('.card-page.arriving')).toHaveCount(0)
   await page.evaluate(() => document.fonts.ready)
+  await rangeFirst(page)
+}
+
+/**
+ * The part as it was passed: its range map shown. A bird that has a map of recorded sightings too shows the
+ * two in one frame and opens with the sightings (e2e/map-two-views.spec.ts holds the frame). The tests of this
+ * file are about the range map, so they go to it first, by the frame's own chip, whichever bird it is. A bird
+ * without sightings has no frame, and nothing is pressed. The chip is pressed where it stands, without bringing
+ * it into the window: a test that opens a page has it at its top, where nothing of the part has come near.
+ */
+async function rangeFirst(page: Page) {
+  const toRange = side(page).locator('.map-frame .mf-chip').nth(1)
+  if (!await toRange.count() || await toRange.getAttribute('aria-pressed') === 'true') return
+  await toRange.dispatchEvent('click')
+  await expect(toRange).toHaveAttribute('aria-pressed', 'true')
+  // The view slides the last of its way: the map is measured where it stays.
+  await expect(side(page).locator('.map-frame .from-left, .map-frame .from-right')).toHaveCount(0)
 }
 
 /** The page of a card opened over the list that is there, as a press on the card's tile opens it. */
@@ -81,6 +104,7 @@ async function openFromList(page: Page, path: string) {
   await expect(side(page).locator('#sources')).toBeAttached()
   await expect(page.locator('.card-page.arriving')).toHaveCount(0)
   await page.evaluate(() => document.fonts.ready)
+  await rangeFirst(page)
 }
 
 /** Every picture of the part and the lands of its map, without scrolling to them: as for paper. */
@@ -269,9 +293,11 @@ async function picturesLost(page: Page) {
  * the wingspan, which holds the address Wikidata names as its source (https://app.bto.org/birdfacts/results/…),
  * a word with no place to break that is wider than the box's line. On other pages it runs through the box's
  * padding to the box's edge; on these it is 2 or 3px wider than the box, which then scrolls sideways.
- * The Eurasian Wryneck's box also holds the address of an archived copy of that page, a longer word than any
- * box is wide: it scrolls sideways by 316px on the phone, and by 124px in a window 1280px wide, where it is the
- * one box that does (`KNOWN_TO_SCROLL_IN_A_WIDE_WINDOW`).
+ * The Eurasian Wryneck's box and the Willow Tit's also hold the address of an archived copy of that page, a
+ * longer word than any box is wide: they scroll sideways by 316 and 327px on the phone, and by 124 and 135px in
+ * a window 1280px wide, where they are the boxes that do (`KNOWN_TO_SCROLL_IN_A_WIDE_WINDOW`).
+ * One box is behind another statement: the Pheasant Coucal's behind a habitat of Wikidata's, whose source is an
+ * address of the IUCN Red List with a comma after it; it scrolls sideways by 47px on the phone.
  * The pages' own browser tests look at the width of a page and not of a box. Pinned and not mended here: a page
  * is changed where it is made. A pin whose box no longer scrolls fails, so it goes with the correction.
  */
@@ -282,9 +308,12 @@ const KNOWN_TO_SCROLL: Record<string, string[]> = {
   'dartford-warbler': ['p-dartford-warbler-span'],
   'garden-warbler': ['p-garden-warbler-span'],
   'eurasian-wryneck': ['p-eurasian-wryneck-span'],
+  'willow-tit': ['p-willow-tit-span'],
+  'pheasant-coucal': ['p-pheasant-coucal-hab4'],
 }
 const KNOWN_TO_SCROLL_IN_A_WIDE_WINDOW: Record<string, string[]> = {
   'eurasian-wryneck': ['p-eurasian-wryneck-span'],
+  'willow-tit': ['p-willow-tit-span'],
 }
 
 /**
@@ -453,11 +482,11 @@ for (const [index, { slug, id, name }] of BIRDS.entries()) {
     await expect(page.locator('.card-page .sheet .card-content .title'), where).toHaveText(card('common'))
     expect(card('scientific'), where).toBe(the(slug).bird)
 
-    // The parts in their order (a bird of which the sources say nothing for one part has nine of the ten), the
-    // row of their names at the top, the sources at the end; one map.
-    const parts = PARTS.filter(part => on.tops.includes(part))
-    expect(parts.length, `${where}: parts`).toBeGreaterThanOrEqual(PARTS.length - 1)
-    expect(on.tops, where).toEqual(['bird', ...parts, 'sources'])
+    // The parts in their order, the row of their names at the top, the sources at the end; one map. A page has the
+    // parts its record has statements of, and no other: the build leaves out a part of which the bird's sources
+    // say nothing and puts no line in its place, so most pages have the ten, some nine, and a few seven or eight.
+    const parts = PARTS.filter(part => lines.some(row => row.part === part))
+    expect(on.tops, `${where}: the parts the record has statements of, in the page’s order`).toEqual(['bird', ...parts, 'sources'])
     expect(on.jumps, `${where}: the row of names leads to the parts`).toEqual(parts)
     expect(on.maps, where).toBe(1)
     expect(on.last, `${where}: the part is the last of the sheet`).toBe(true)
@@ -928,7 +957,7 @@ test('a picture and the lands of the map are asked for when their place comes ne
     // The page is at its top, where the card is: of the part only its style sheet has been asked for.
     expect(asked().filter(file => file !== 'part.css'), `${name}: asked for before the page was scrolled`).toEqual([])
 
-    const places = side(page).locator('img[data-figure], svg.rangemap')
+    const places = side(page).locator('img[data-figure], svg.rangemap:not(.seenmap)')
     const count = await places.count()
     expect(count, `${name}: pictures and the map`).toBeGreaterThan(0)
     for (let k = 0; k < count; k++) {
@@ -961,7 +990,8 @@ test('a picture and the lands of the map are asked for when their place comes ne
   await expect(birdTile(page, next.name)).toHaveCount(1)
   await birdTile(page, next.name).click()
   await expect(side(page).locator('#sources')).toBeAttached()
-  const map = side(page).locator('svg.rangemap')
+  await rangeFirst(page)
+  const map = side(page).locator('svg.rangemap:not(.seenmap)')
   await map.scrollIntoViewIfNeeded()
   await expect.poll(() => map.locator('g.rm-b path').count(), `${next.name}: the lands of the map`).toBeGreaterThan(100)
   expect(guard.requests.filter(url => /\/assets\/data\/bird-side\//.test(url)).map(url => url.split('/').pop()), 'the bird’s own file')
@@ -980,7 +1010,7 @@ test('a map whose lands come late shows its places meanwhile, and nothing moves 
   })
   const { id } = THREE[1]
   await open(page, id)
-  const map = side(page).locator('svg.rangemap')
+  const map = side(page).locator('svg.rangemap:not(.seenmap)')
   await map.scrollIntoViewIfNeeded()
   await expect.poll(() => held, 'the lands were asked for').toBe(true)
   await twoFrames(page)
@@ -1021,7 +1051,7 @@ test('a map whose lands come late shows its places meanwhile, and nothing moves 
  */
 async function mapPicture(page: Page, folder: string, name: string) {
   const scale = await page.evaluate(() => devicePixelRatio)
-  const map = await side(page).locator('svg.rangemap').evaluate((svg, scale) => {
+  const map = await side(page).locator('svg.rangemap:not(.seenmap)').evaluate((svg, scale) => {
     svg.scrollIntoView({ block: 'center', behavior: 'instant' })
     const box = svg.getBoundingClientRect()
     const style = getComputedStyle(svg) as unknown as Record<string, string>
@@ -1091,7 +1121,7 @@ async function tallWindow(page: Page) {
 }
 
 /** What the map of the open page draws with a line, as the browser has worked it out. */
-const mapLines = (page: Page) => side(page).locator('svg.rangemap').evaluate(svg => {
+const mapLines = (page: Page) => side(page).locator('svg.rangemap:not(.seenmap)').evaluate(svg => {
   const stroked = (el: Element) => { const style = getComputedStyle(el); return style.stroke !== 'none' && parseFloat(style.strokeWidth) > 0 }
   const paths = Array.from(svg.querySelectorAll('g.rm-b path'))
   const areas = paths.filter(path => !path.closest('.coast'))
@@ -1124,13 +1154,13 @@ const mapLines = (page: Page) => side(page).locator('svg.rangemap').evaluate(svg
 // last one, two or three maps of the index, and the last of the index is the Silvereye's, which has a
 // third of a floor alone at the desktop's size: with 193 birds that test had 1.10 times what its floor
 // asks, and with any one bird but the Silvereye taken out it was two maps, the Silvereye's and the
-// one before it, under a floor with no pixel wrong (8 Dec 2026). Of the 193 maps of that day five are
-// under a floor alone at the desktop's size (a map of a coast and a few islands has next to nothing to
-// compare), and of the tests the one that comes nearest has 1.34 times what its floor asks; with any
-// one bird taken out no test is under a floor. The tests follow the index, so a bird that gets the
-// part moves the birds after it from test to test: of the orders those birds could stand in, about
-// one in seventeen has a test under a floor at the desktop's size, and none at the phone's, where a
-// map has five times the pixels. A test that falls under a floor with no pixel wrong has small maps
+// one before it, under a floor with no pixel wrong (8 Dec 2026). Of the 392 maps the list has since,
+// twenty-five are under a floor alone at the desktop's size (a map of a coast and a few islands has
+// next to nothing to compare), and of the tests the one that comes nearest has 1.28 times what its
+// floor asks; with any one bird taken out no test is under a floor. The tests follow the index, so a
+// bird that gets the part moves the birds after it from test to test: of the orders those birds could
+// stand in, about one in nine has a test under a floor at the desktop's size, and none at the phone's,
+// where a map has five times the pixels. A test that falls under a floor with no pixel wrong has small maps
 // that came to stand together; it says nothing against a map.
 //
 // A test loads its first bird from the card's address, and the page then goes on to each next bird
@@ -1157,9 +1187,10 @@ for (let k = 0; k < MAPS_TESTS; k++) {
         await goOnTo(page, id)
         await expect(side(page).locator(`svg[id="map-${slug}"]`), `${name}: the part is this bird's`).toBeAttached()
         await expect(side(page).locator('#sources')).toBeAttached()
+        await rangeFirst(page)
       } else await open(page, id)
       await allArrives(page)
-      await side(page).locator('svg.rangemap').scrollIntoViewIfNeeded()
+      await side(page).locator('svg.rangemap:not(.seenmap)').scrollIntoViewIfNeeded()
       const lines = await mapLines(page)
       expect(lines.paths, `${name}: the paths of the map`).toBe(coast + areas)
       expect(lines.coast, `${name}: the coast is drawn with its line`).toBe(coast)
@@ -1195,7 +1226,7 @@ test('the measure of the map’s seams says so when the land of a map is a shade
   const { id, slug } = THREE[0]
   await open(page, id)
   await allArrives(page)
-  await side(page).locator('svg.rangemap').evaluate((svg: SVGElement) => svg.style.setProperty('--map-land', '#e4e1d4'))
+  await side(page).locator('svg.rangemap:not(.seenmap)').evaluate((svg: SVGElement) => svg.style.setProperty('--map-land', '#e4e1d4'))
   await twoFrames(page)
   const shots = mkdtempSync(join(tmpdir(), 'bird-side-maps-'))
   await mapPicture(page, shots, `${slug}.off`)
@@ -1212,7 +1243,7 @@ test('the look at the map’s lines finds an area that is given a stroke', async
   await open(page, THREE[0].id)
   await allArrives(page)
   expect((await mapLines(page)).others).toEqual([])
-  await side(page).locator('svg.rangemap g.rm-b path:not(.coast path)').first()
+  await side(page).locator('svg.rangemap:not(.seenmap) g.rm-b path:not(.coast path)').first()
     .evaluate((area: SVGElement) => { area.style.stroke = 'transparent'; area.style.strokeWidth = '1px' })
   expect((await mapLines(page)).others.length, 'areas with a stroke').toBe(1)
 })
@@ -1275,7 +1306,7 @@ test('on a device that asks for a dark page the part is as light as the page aro
     const of = (selector: string) => getComputedStyle(document.querySelector(selector))
     return {
       sheet: of('.card-page .sheet').backgroundColor, text: of('app-bird-side [data-fact]').color,
-      sea: of('app-bird-side svg.rangemap').backgroundColor, land: of('app-bird-side svg.rangemap .coast path').fill,
+      sea: of('app-bird-side svg.rangemap:not(.seenmap)').backgroundColor, land: of('app-bird-side svg.rangemap:not(.seenmap) .coast path').fill,
     }
   })
   const light = await drawn(page, 'app-bird-side main.bird')
@@ -1376,7 +1407,9 @@ async function deviceFonts(page: Page, context: BrowserContext) {
     }
     return ways.size
   })
-  expect(ways, 'the ways the part sets text').toBeGreaterThan(5)
+  // Five ways are on every page: the small capitals over a part, the plain text, a heading, the small "i" and a
+  // statement. A page with a figure, a word set apart, a book's title or a book's words has more, and most do.
+  expect(ways, 'the ways the part sets text').toBeGreaterThanOrEqual(5)
   // A probe can ask for a file of signs that nothing laid out has asked for yet: a box that was never opened holds such a sign.
   await twoFrames(page)
   await page.evaluate(() => document.fonts.ready)
@@ -1484,8 +1517,8 @@ test('with the cookie question answered with Accept, the part tells analytics no
   await expect(openBoxes(page)).toHaveCount(1)
   await page.keyboard.press('Escape')
   await side(page).locator('.sx-jump a').nth(6).click()
-  await side(page).locator('svg.rangemap').scrollIntoViewIfNeeded()
-  await expect.poll(() => side(page).locator('svg.rangemap g.rm-b path').count()).toBeGreaterThan(100)
+  await side(page).locator('svg.rangemap:not(.seenmap)').scrollIntoViewIfNeeded()
+  await expect.poll(() => side(page).locator('svg.rangemap:not(.seenmap) g.rm-b path').count()).toBeGreaterThan(100)
   await side(page).locator('#sources').scrollIntoViewIfNeeded()
 
   expect(await said(), 'no command was given to the tag for any of it').toBe(before)
@@ -1544,7 +1577,7 @@ test('on paper a page with the part runs over as many sheets as it needs, with e
   await page.evaluate(() => window.dispatchEvent(new Event('beforeprint')))
   const arrived = (all: HTMLImageElement[]) => all.every(picture => picture.complete && picture.naturalWidth > 0)
   await expect.poll(() => pictures.evaluateAll(arrived)).toBe(true)
-  await expect.poll(() => side(page).locator('svg.rangemap g.rm-b path').count()).toBeGreaterThan(100)
+  await expect.poll(() => side(page).locator('svg.rangemap:not(.seenmap) g.rm-b path').count()).toBeGreaterThan(100)
   expect(await page.locator('.card-page').evaluate(scroller => scroller.scrollTop), 'the page was not scrolled for it').toBe(0)
 
   // And nothing is left to scroll: the page is as tall as all of it, so a printer has all of it.
@@ -1658,7 +1691,7 @@ const WIDTHS = {
   desktop: [[761, 800], [900, 800], [1199, 800], [1200, 800], [1280, 800], [1440, 800]],
   phone: [[320, 640], [390, 844], [760, 900]],
 }
-for (const [n, { id, name }] of WITH_PLATE.entries()) {
+for (const [n, { id, name, hummingbird }] of WITH_PLATE.entries()) {
   const moves = `nothing under the plate of a bird’s page moves when the plate’s credit arrives (${name})`
   test(`with the historical plates chosen, ${moves}`, async ({ page, context, baseURL, isMobile }) => {
     const widths = isMobile ? WIDTHS.phone : WIDTHS.desktop
@@ -1701,7 +1734,12 @@ for (const [n, { id, name }] of WITH_PLATE.entries()) {
       expect(after.get(width).partWide, `${at}: the part is no wider than a passed page’s`).toBeLessThanOrEqual(1064)
       if (width < 1200) {
         // What makes that room enough for every credit: it is the narrowest column's, and the credit is no narrower here.
-        expect(after.get(width).room, `${at}: the room held is the room of the plate's narrowest column`).toBe(column.room)
+        // A hummingbird's page holds less in that column than a bird's, its credit having no sentence about a beak, and
+        // under 1200px the one rule for a page that goes on under its plate holds the bird's room on it too.
+        if (hummingbird) {
+          expect(after.get(width).room, `${at}: the room held is the room of the narrowest column of a bird’s plate`).toBe(ROOM_UNDER_A_PLATE)
+          expect(column.room, `${at}: which is no less than the room of the plate’s own narrowest column`).toBeLessThanOrEqual(ROOM_UNDER_A_PLATE)
+        } else expect(after.get(width).room, `${at}: the room held is the room of the plate's narrowest column`).toBe(column.room)
         expect(after.get(width).wide, `${at}: the credit is at least as wide as in that column`).toBeGreaterThanOrEqual(column.wide)
       }
     }

@@ -1,0 +1,68 @@
+{
+ "bird": "Vanellus miles",
+ "fills": [
+  {
+   "area": "su-AUS",
+   "kind": "lives",
+   "words": "inhabit Australia, one the northern and the other the southern parts of the country",
+   "fact": "map1"
+  },
+  {
+   "area": "NZL",
+   "kind": "lives",
+   "words": "New Zealand",
+   "fact": "mapw1",
+   "source": "wikipedia"
+  },
+  {
+   "area": "su-PNX",
+   "kind": "lives",
+   "words": "New Guinea",
+   "fact": "mapw2",
+   "source": "wikipedia"
+  },
+  {
+   "area": "ID-PA",
+   "kind": "lives",
+   "words": "New Guinea",
+   "fact": "mapw2",
+   "source": "wikipedia"
+  },
+  {
+   "area": "ID-PB",
+   "kind": "lives",
+   "words": "New Guinea",
+   "fact": "mapw2",
+   "source": "wikipedia"
+  },
+  {
+   "area": "AU-TAS",
+   "kind": "lives",
+   "words": "Australia",
+   "fact": "mapw3",
+   "source": "wikipedia"
+  }
+ ],
+ "not_drawn": [
+  {
+   "words": "I did not observe it in Tasmania",
+   "why": "the book says this of the form novaehollandiae, which its writer did not see there; he only thought it not improbable that it would be found there later",
+   "fact": "nd1"
+  },
+  {
+   "words": "some of the islands in Bass’s Straits, particularly on Green Island",
+   "why": "the islands of a strait, one of them by name; no area of the map’s set has these names",
+   "fact": "nd2"
+  },
+  {
+   "words": "in the Cobourg Peninsula",
+   "why": "no area of the map’s set has that name",
+   "fact": "nd3"
+  },
+  {
+   "words": "at Breaker Inlet",
+   "why": "an inlet; no area of the map’s set has that name",
+   "fact": "nd4"
+  }
+ ]
+}

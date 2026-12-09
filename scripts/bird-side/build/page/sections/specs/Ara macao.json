@@ -1,0 +1,826 @@
+{
+ "bird": "Ara macao",
+ "slug": "scarlet-macaw",
+ "name": "Scarlet Macaw",
+ "sources": {
+  "wikipedia": "Scarlet_macaw",
+  "wikidata": "Q243761"
+ },
+ "why": [
+  "The article opens with the bird’s colours, and two of its other names are made of colours too: so the lead is the red, yellow and blue of its feathers, with the country that has it as national bird beside them. The two lengths the article gives stand on one ruler under Size and look.",
+  "The bird has no book and no picture: the page rests on the article, on Wikidata’s status and its days on the eggs, and on the card’s nest. The map is filled land by land for sentences that name a land of the map’s set, each with its clause; Mexico and Panama are left plain, and the line under the map says why."
+ ],
+ "parts": [
+  {
+   "part": "lead",
+   "title": "Red, yellow and blue",
+   "tiles": [
+    {
+     "line": {
+      "id": "lead1",
+      "say": "A large parrot of the Americas, dressed in red, yellow, blue and green.",
+      "on": [
+       "wp:lead/p1/s1"
+      ]
+     },
+     "big": true
+    },
+    {
+     "line": {
+      "id": "lead2",
+      "say": "Most of its feathers are scarlet. The rump is light blue, there are yellow feathers on the upper wing, and the wing’s flight feathers are dark blue on top.",
+      "on": [
+       "wp:Description/p1/s3"
+      ]
+     },
+     "more": {
+      "id": "lead2b",
+      "say": "Underneath, wing and tail have dark red flight feathers with a golden metallic shine.",
+      "on": [
+       "wp:Description/p1/s3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "lead3",
+      "say": "Honduras has it as its national bird.",
+      "on": [
+       "wp:lead/p1/s5"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "size",
+   "title": "Size and look",
+   "tiles": [
+    {
+     "figs": [
+      {
+       "kicker": "How long",
+       "stat": {
+        "id": "len",
+        "fig": "84",
+        "unit": "cm",
+        "as": "about 84 centimeters",
+        "on": [
+         "wp:Description/p1/s1"
+        ],
+        "q": "about"
+       }
+      },
+      {
+       "kicker": "Average weight",
+       "stat": {
+        "id": "weight",
+        "fig": "1",
+        "unit": "kg",
+        "as": "about 1 kilogram",
+        "on": [
+         "wp:Description/p1/s2"
+        ],
+        "q": "about"
+       }
+      }
+     ]
+    },
+    {
+     "ruler": {
+      "rows": [
+       {
+        "of": "len",
+        "label": "Its length"
+       },
+       {
+        "label": "Central American birds, on average",
+        "other": true,
+        "stat": {
+         "id": "len-ca",
+         "fig": "89",
+         "unit": "cm",
+         "as": "averages 89 cm",
+         "on": [
+          "wp:Description/p1/s5"
+         ]
+        }
+       }
+      ],
+      "note": "Birds of the subspecies in Central America are larger."
+     }
+    },
+    {
+     "line": {
+      "id": "tail1",
+      "say": "More than half of that length is the pointed tail. Among the large macaws, none has so much tail for its size.",
+      "on": [
+       "wp:Description/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "look1",
+      "say": "The face is bare white skin from around the eye to the bill, with tiny white feathers on it. The bill’s upper half is mostly pale, the colour of horn; the lower half is black.",
+      "on": [
+       "wp:Description/p2/s1",
+       "wp:Description/p2/s2",
+       "wp:Description/p2/s3"
+      ]
+     },
+     "more": {
+      "id": "look1b",
+      "say": "People often take it for the green-winged macaw, which is slightly larger. That bird has clearer red lines on its face, and its wing has no yellow.",
+      "on": [
+       "wp:Description/p3/s1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "habitat",
+   "tiles": [
+    {
+     "line": {
+      "id": "hab1",
+      "say": "It lives mainly in savannas, along river edges, in open woodlands and in humid lowland rain forest of the subtropics.",
+      "on": [
+       "wp:Distribution_and_habitat/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "hab2",
+      "say": "In Costa Rica, people who watched these macaws found them almost always high up in the canopy of the forest, and rarely on the ground or close to it.",
+      "on": [
+       "wp:Behavior/p1/s2"
+      ]
+     }
+    },
+    {
+     "figs": [
+      {
+       "kicker": "Usual height above ground",
+       "stat": {
+        "id": "canopy",
+        "fig": "10",
+        "unit": "m",
+        "as": "usually more than 10 m",
+        "on": [
+         "wp:Behavior/p1/s2"
+        ],
+        "q": "over"
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "part": "food",
+   "tiles": [
+    {
+     "tiles": [
+      {
+       "icon": "delapouite/cherry",
+       "word": {
+        "id": "eat1",
+        "wpw": "wp:Feeding/p1/s1",
+        "from": "fruits"
+       }
+      },
+      {
+       "icon": "delapouite/grain",
+       "word": {
+        "id": "eat2",
+        "wpw": "wp:Feeding/p1/s1",
+        "from": "seeds"
+       }
+      }
+     ],
+     "tiles_note": "Cherries stand for “fruits”."
+    },
+    {
+     "line": {
+      "id": "food1",
+      "say": "In the wild it also eats nuts, flowers and nectar.",
+      "on": [
+       "wp:Feeding/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "food2",
+      "say": "On Costa Rica’s central Pacific side they have learned to eat from teak trees, which people brought in, and from almond beach trees.",
+      "on": [
+       "wp:Feeding/p3/s1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "nesting",
+   "tiles": [
+    {
+     "figs": [
+      {
+       "kicker": "Eggs in a clutch",
+       "stat": {
+        "id": "clutch",
+        "fig": "2–3",
+        "unit": "eggs",
+        "as": "two or three white eggs",
+        "on": [
+         "wp:Mating/p1/s3"
+        ]
+       }
+      },
+      {
+       "kicker": "How long the eggs are sat on",
+       "stat": {
+        "id": "incub",
+        "fig": "5",
+        "unit": "weeks",
+        "as": "about five weeks",
+        "on": [
+         "wp:Mating/p1/s4"
+        ],
+        "q": "about"
+       },
+       "also": {
+        "label": "Wikidata has:",
+        "stat": {
+         "id": "incub-wd",
+         "wd": "P7770"
+        }
+       }
+      }
+     ]
+    },
+    {
+     "line": {
+      "id": "eggs1",
+      "say": "The eggs are white. The female sits on them, and the chicks leave the nest when they are about 90 days old.",
+      "on": [
+       "wp:Mating/p1/s3",
+       "wp:Mating/p1/s4"
+      ]
+     },
+     "more": {
+      "id": "eggs1b",
+      "say": "The young stay with their parents for about another year.",
+      "on": [
+       "wp:Mating/p1/s4"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nest1",
+      "say": "The nest is a large hollow in a tree.",
+      "on": [
+       "wp:Mating/p1/s3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "mate1",
+      "say": "A scarlet macaw keeps one partner for the whole of its life.",
+      "on": [
+       "wp:Mating/p1/s2"
+      ]
+     },
+     "more": {
+      "id": "mate1b",
+      "say": "A young bird is five years old before it is sexually mature.",
+      "on": [
+       "wp:Mating/p1/s5"
+      ]
+     }
+    },
+    {
+     "card": {
+      "id": "card-nest",
+      "card": "nest"
+     },
+     "label": "On the game card, the nest is:"
+    }
+   ]
+  },
+  {
+   "part": "behaviour",
+   "tiles": [
+    {
+     "line": {
+      "id": "beh1",
+      "say": "What people typically see is one bird, or a pair of them, in flight over the treetops; in some areas there are flocks.",
+      "on": [
+       "wp:Behavior/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "beh2",
+      "say": "Its squawks, squeaks and screams are very loud, and are made to carry for many kilometres, to call its group.",
+      "on": [
+       "wp:Description/p4/s1"
+      ]
+     },
+     "more": {
+      "id": "beh2b",
+      "say": "Mostly they talk to each other in harsh honks. In captivity, macaws are known as skilled mimics of human speech.",
+      "on": [
+       "wp:Behavior/p1/s4"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "beh3",
+      "say": "For most of the year these macaws are fairly gentle. In the breeding season they may turn fiercely aggressive.",
+      "on": [
+       "wp:Mating/p1/s1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "range",
+   "map_wikipedia": [
+    {
+     "area": "BLZ",
+     "kind": "lives",
+     "rule": "end",
+     "word": {
+      "id": "mapw1",
+      "wpw": "wp:Distribution_and_habitat/p2/s1",
+      "from": "Belize"
+     }
+    },
+    {
+     "area": [
+      "GTM",
+      "SLV",
+      "HND",
+      "NIC"
+     ],
+     "kind": "lives",
+     "rule": "named",
+     "word": {
+      "id": "mapw2",
+      "wpw": "wp:Distribution_and_habitat/p2/s1",
+      "from": "Guatemala",
+      "to": "Nicaragua"
+     }
+    },
+    {
+     "area": "CRI",
+     "kind": "lives",
+     "rule": "part",
+     "word": {
+      "id": "mapw3",
+      "wpw": "wp:Feeding/p3/s1",
+      "from": "Costa Rica"
+     }
+    },
+    {
+     "area": [
+      "VEN",
+      "COL",
+      "ECU",
+      "PER",
+      "BOL"
+     ],
+     "kind": "lives",
+     "rule": "end",
+     "word": {
+      "id": "mapw5",
+      "wpw": "wp:lead/p1/s2",
+      "from": "Peru",
+      "to": "Venezuela"
+     }
+    },
+    {
+     "area": "BRA",
+     "kind": "lives",
+     "rule": "end",
+     "word": {
+      "id": "mapw6",
+      "wpw": "wp:lead/p1/s2",
+      "from": "Brazil"
+     }
+    },
+    {
+     "area": "su-TTD",
+     "kind": "lives",
+     "rule": "named",
+     "word": {
+      "id": "mapw7",
+      "wpw": "wp:lead/p1/s2",
+      "from": "Trinidad"
+     }
+    }
+   ],
+   "which": {
+    "id": "which",
+    "say": "Every land is filled whole, though the range is said to lie in lowlands. Costa Rica is named for its Central Pacific and for separate regions of its Pacific coast.",
+    "on": [
+     "wp:lead/p1/s2",
+     "wp:Feeding/p3/s1",
+     "wp:Distribution_and_habitat/p2/s3"
+    ]
+   },
+   "map_note": {
+    "text": "Filled only for sentences of Wikipedia’s, each land whole. Mexico is left plain: the lines below name its south-east, a part of the land. Panama is left plain too: a line below has the bird seldom seen on its mainland. Tamaulipas, its home in former times, and the island of Coiba have no fill. In South America only the lands of the first line below are filled; Peru whole, though another line has the bird east of the Andes there.",
+    "of": [
+     "mapw1",
+     "mapw2",
+     "mapw3",
+     "mapw5",
+     "mapw6",
+     "mapw7",
+     "rng1",
+     "rng1b",
+     "rng2",
+     "rng3",
+     "rng3b"
+    ]
+   },
+   "tiles": [
+    {
+     "line": {
+      "id": "rng1",
+      "say": "Its range reaches from south-eastern Mexico to Brazil, Bolivia and Peru. Ecuador, Colombia, Venezuela and Honduras belong to it too, as do two islands: Trinidad in the Caribbean and Coiba in the Pacific.",
+      "on": [
+       "wp:lead/p1/s2"
+      ]
+     },
+     "more": {
+      "id": "rng1b",
+      "say": "In former times the northern end of the range took in southern Tamaulipas.",
+      "on": [
+       "wp:lead/p1/s3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "rng2",
+      "say": "In South America the range is wide. It takes in much of the rainforest in the continent’s northern half and of the basin of the Amazon, and goes south as far as Bolivia and, east of the Andes, Peru.",
+      "on": [
+       "wp:Distribution_and_habitat/p1/s3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "rng3",
+      "say": "In Central America and the south of North America, the range begins on the Yucatán Peninsula (Belize and the far south-east of Mexico) and runs south through Guatemala, Honduras, El Salvador and Nicaragua.",
+      "on": [
+       "wp:Distribution_and_habitat/p2/s1"
+      ]
+     },
+     "more": {
+      "id": "rng3b",
+      "say": "On the mainland of Panama it is seldom seen. Costa Rica has it in separate regions on its Pacific coast, chiefly near Carara National Park, Peninsula de Osa and the Nicoya Peninsula.",
+      "on": [
+       "wp:Distribution_and_habitat/p2/s3"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "conservation",
+   "tiles": [
+    {
+     "status": {
+      "id": "status",
+      "wd": "P141"
+     },
+     "also": {
+      "id": "status-wp",
+      "say": "The USFWS lists A. m. cyanopterus, the subspecies of the north, as endangered.",
+      "on": [
+       "wp:Conservation_status/p3/s1"
+      ]
+     }
+    },
+    {
+     "figs": [
+      {
+       "kicker": "Wild birds, estimated",
+       "stat": {
+        "id": "pop",
+        "fig": "50,000–499,999",
+        "unit": "birds",
+        "as": "between 50,000 and 499,999 individuals",
+        "on": [
+         "wp:Conservation_status/p1/s4"
+        ]
+       }
+      },
+      {
+       "kicker": "Northern subspecies, estimated",
+       "stat": {
+        "id": "pop-n",
+        "fig": "2,000–3,000",
+        "unit": "birds",
+        "as": "2,000–3,000 birds",
+        "on": [
+         "wp:Conservation_status/p3/s2"
+        ]
+       }
+      }
+     ]
+    },
+    {
+     "line": {
+      "id": "con1",
+      "say": "Where its habitat was destroyed, or where birds were caught for the parrot trade, it has died out in some areas; elsewhere it is still fairly common.",
+      "on": [
+       "wp:lead/p1/s4"
+      ]
+     },
+     "more": {
+      "id": "con1b",
+      "say": "Trading it between countries for profit is banned: because of poaching for the trade in pets, it stands on Appendix I of CITES.",
+      "on": [
+       "wp:Conservation_status/p2/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "con2",
+      "say": "Its habitat is broken into pieces. In Middle America the bird lives mostly in tiny populations scattered through its old range; over most of its old range in South America there are still large numbers.",
+      "on": [
+       "wp:Conservation_status/p1/s2",
+       "wp:Conservation_status/p1/s3"
+      ]
+     },
+     "more": {
+      "id": "con2b",
+      "say": "In Costa Rica, people who protect the macaws found that many grown birds kill their own chicks, because food and nest sites are short. Researchers now watch nests, take out chicks in danger, raise them by hand and set them free.",
+      "on": [
+       "wp:Chick_Rescue_Efforts/p1/s1",
+       "wp:Chick_Rescue_Efforts/p1/s2"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "fun",
+   "facts": [
+    {
+     "head": {
+      "id": "ff1",
+      "say": "In some regions this parrot is known to eat minerals: from time to time it visits natural mineral deposits, called licks, and eats from them.",
+      "on": [
+       "wp:Distribution_and_habitat/p1/s2"
+      ]
+     },
+     "more": {
+      "id": "ff1b",
+      "say": "The minerals serve its digestion and give it vital nutrients such as sodium and calcium. Often the birds gather at clay licks.",
+      "on": [
+       "wp:Distribution_and_habitat/p1/s2",
+       "wp:Behavior/p1/s3"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff2",
+      "say": "Kept by people, one of these birds may live as long as 75 years, or even 90. A more usual life lasts 40 to 50 years.",
+      "on": [
+       "wp:Description/p5/s1"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff3",
+      "say": "Scarlet macaws were bred in captivity during the 11th century, at Paquime in northern Mexico. Bones, perches, breeding pens and bits of eggshell have been uncovered.",
+      "on": [
+       "wp:Aviculture/p1/s1",
+       "wp:Aviculture/p1/s2",
+       "wp:Aviculture/p1/s3"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "names",
+   "tiles": [
+    {
+     "line": {
+      "id": "nam1",
+      "say": "The same bird also goes by three other names: red-and-blue macaw, red-breasted macaw and red-and-yellow macaw.",
+      "on": [
+       "wp:lead/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam2",
+      "say": "Carl Linnaeus, a naturalist from Sweden, described it formally in 1758. That was in his Systema Naturae, tenth edition, under the name Psittacus macao.",
+      "on": [
+       "wp:Taxonomy/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam3",
+      "say": "Its genus today is Ara; Central and South America have six genera of macaws. There are two subspecies, which differ in size and in details of colour in the wing feathers.",
+      "on": [
+       "wp:Taxonomy/p1/s2",
+       "wp:Taxonomy/p2/s1"
+      ]
+     }
+    }
+   ]
+  }
+ ],
+ "candidates": [
+  {
+   "say": "Insects, larvae and snails have been reported as food too, though for macaws that seems to be rare.",
+   "on": [
+    "wp:Feeding/p2/s1"
+   ],
+   "why": "a hedged report of something rare; left out for length"
+  },
+  {
+   "say": "Its striking feathers make it a popular bird to keep; in captivity only two other macaws, the red-and-green and the blue-and-yellow, are commoner.",
+   "on": [
+    "wp:lead/p1/s6",
+    "wp:lead/p1/s7"
+   ],
+   "why": "about birds kept by people, not about the wild bird; left out for length"
+  },
+  {
+   "say": "Lately it has grown much rarer and dearer in captivity, since the laws became stricter.",
+   "on": [
+    "wp:lead/p1/s8"
+   ],
+   "why": "about the trade in pets; a child gains little by it"
+  },
+  {
+   "say": "Young birds have dark eyes, grown birds light yellow ones; some birds may show green in the wings.",
+   "on": [
+    "wp:Description/p2/s4",
+    "wp:Description/p1/s4"
+   ],
+   "why": "left out for length: Size and look has its four tiles"
+  },
+  {
+   "say": "The range lies in lowlands, at 500 m and, at least in former times, up to 1,000 m.",
+   "on": [
+    "wp:lead/p1/s2"
+   ],
+   "why": "the two heights of that sentence can be read in more than one way; the line under the legend says only that the range lies in lowlands"
+  },
+  {
+   "say": "Staying high in the trees is likely safer from predators, and most of what the birds eat is up there.",
+   "on": [
+    "wp:Behavior/p1/s2"
+   ],
+   "why": "left out for length; the figure and the line on the canopy stand"
+  },
+  {
+   "say": "Nestlings are believed to get most of their protein from the seeds of two plants, Schizolobium and Cnidoscolus.",
+   "on": [
+    "wp:Feeding/p2/s2"
+   ],
+   "why": "two plant names a child will not know; left out for length"
+  },
+  {
+   "say": "Local groups planted hundreds of teak and almond trees along a stretch of the Costa Rican coast, which helped the macaws there to grow much more numerous.",
+   "on": [
+    "wp:Feeding/p3/s2"
+   ],
+   "why": "left out for length; the line on the trees they learned to eat from stands"
+  },
+  {
+   "say": "Monkeys, snakes and other small hunters that live in trees may take young from the nest; big cats such as jaguars, eagles and hawks may take fledglings and grown birds.",
+   "on": [
+    "wp:Predation/p1/s1",
+    "wp:Predation/p1/s2"
+   ],
+   "why": "left out for length; both sentences are hedged and name no place or number"
+  },
+  {
+   "say": "Wikidata gives a clutch of 2.",
+   "on": [
+    "wd:P7725"
+   ],
+   "why": "it lies inside the article’s two or three; nothing gained by a second figure"
+  },
+  {
+   "say": "Wikidata calls it active by day.",
+   "on": [
+    "wd:P9566"
+   ],
+   "why": "nothing a reader would repeat"
+  },
+  {
+   "say": "A reserve of Bolivia called Aquicuana, in the north-east of the Beni Department, has it quite commonly.",
+   "on": [
+    "wp:Distribution_and_habitat/p1/s4"
+   ],
+   "why": "one reserve; left out for length. Bolivia is filled for the opening’s sentence"
+  },
+  {
+   "say": "In the north of Guatemala, parks of the Maya Biosphere Reserve are lowlands where the remaining wild birds nest.",
+   "on": [
+    "wp:Distribution_and_habitat/p2/s2"
+   ],
+   "why": "a long sentence about how the nesting grounds are watched; left out for length"
+  },
+  {
+   "say": "People have brought the bird to Puerto Rico. In Florida escaped or released macaws fly about, with no evidence that they breed there. Since about 2010 a small flock lives at Kirkby Stephen in Cumbria; the birds fly free and come back to a conservation centre in the evening.",
+   "on": [
+    "wp:Distribution_and_habitat/p3/s1",
+    "wp:Distribution_and_habitat/p3/s3",
+    "wp:Distribution_and_habitat/p4/s1",
+    "wp:Distribution_and_habitat/p4/s2"
+   ],
+   "why": "birds that people brought or let go, far outside the range; the map fills none of the three lands, and the page had to be cut to sixty statements"
+  },
+  {
+   "say": "In May 2013 a team at Texas A&M University announced that it had read the bird’s whole genome.",
+   "on": [
+    "wp:Genetics/p1/s1"
+   ],
+   "why": "about a laboratory, not about the bird’s life"
+  },
+  {
+   "say": "Where macaws are few, chicks that would otherwise die as nestlings can be raised by hand and set free, as the Tambopata Macaw Project has done.",
+   "on": [
+    "wp:Aviculture/p2/s2"
+   ],
+   "why": "the rescue of chicks in Costa Rica, which stands under Conservation, tells the same kind of work"
+  },
+  {
+   "say": "Feathers of this bird in a tomb near Pachacamac show that people traded across the Andes about 1000 to 1470 CE.",
+   "on": [
+    "wp:Aviculture/p3/s1"
+   ],
+   "why": "three fun facts are the most a page holds, and the breeding pens of the 11th century tell of the same old trade"
+  },
+  {
+   "say": "No other bird of the genus Ara is thought to range over so many degrees of latitude.",
+   "on": [
+    "wp:Conservation_status/p1/s1"
+   ],
+   "why": "the sentence gives the size of the range as a length in km where an area is meant: a slip, so its figure is not shown, and the claim leans on it"
+  }
+ ],
+ "not_found": [
+  {
+   "id": "nf-span",
+   "what": "wingspan",
+   "none": "a wingspan.",
+   "looked": "Wikipedia, “Scarlet macaw”, the revision of 6 December 2026: no sentence, list, caption or box gives one. Wikidata, item Q243761, as it stood on 25 November 2026: no wingspan."
+  }
+ ],
+ "doubts": [
+  "The length: the article gives about 84 cm for the bird and an average of 89 cm for the Central American subspecies, which it calls larger. Both stand on one ruler. The card prints a wingspan of 116 cm; no source in hand gives a wingspan, and the page shows none.",
+  "The days on the eggs: the article has the female sit for about five weeks; Wikidata gives 26 days, from a paper on ageing in birds. The two do not agree. The article’s figure stands on the face and Wikidata’s right under it.",
+  "The clutch: the article’s two or three eggs stand; Wikidata’s 2 lies inside that and is not shown.",
+  "The status is Wikidata’s, least concern, of the Red List’s edition 2021.3. One sentence of the article gives the same status without a year (status_read). Another gives a listing of the northern subspecies as endangered by a body it names only by the letters USFWS: that listing is no Red List status and is of a subspecies; it stands beside the status as the article’s, in the letters the article uses, since no source in hand spells them out.",
+  "The numbers: the article estimates the wild birds at 50,000 to 499,999 and gives the USFWS’s estimate of 2,000 to 3,000 for the northern subspecies. No sentence names a year for either. They are shown as two figures and not on a ruler: a ruler that ends at 500,000 needs more room for its numbers than the style sheet has.",
+  "The subspecies: one sentence calls the larger one Central American, another calls A. m. cyanopterus the northern one, and only a list of the article (not a sentence, so not cited) says that the two are the same. The page uses each sentence’s own word and does not join them.",
+  "The size of the range: one sentence gives it as 6,700,000 km, a length where an area is meant. Not shown.",
+  "The heights in the opening’s sentence on the range (500 m; in former times, at the least, 1,000 m) can be read in more than one way; the page says only, under the legend, that the range lies in lowlands.",
+  "The map rests on sentences alone; six places, thirteen areas, all as “Lives”. Belize (clause “end”: the sentence starts the range on the Yucatán Peninsula and gives Belize as a part of it; it joins Guatemala). Guatemala, Honduras, El Salvador and Nicaragua (clause “named”: the range runs through them). Costa Rica (clause “part”, for the sentence on the trees of its Central Pacific). Peru, Ecuador, Colombia, Bolivia and Venezuela, and Brazil (clause “end”: the opening has the range reach from Mexico to them; they join one another). Trinidad, as the island alone (clause “named”). GUIDE3 says at most about six areas; thirteen are drawn because the sentences name each as a place of the bird and any six would be a choice of the writer’s.",
+  "The map, Mexico: left plain. The sentences name only its south-east, once with the word extreme, a part the set lacks and small beside the land; by the answer of 7 Dec 2026 such a land may stay unfilled, with the line under the map saying which part is named. The Yucatán Peninsula is named as the place the range starts from; the set has a state of that name, which is smaller than the peninsula, and as an end of the range it would stand apart from the other fills (two states lie between it and Belize). Not filled. Put to the builder as a decision.",
+  "The map, Costa Rica: the sentence on the range knows the bird there from regions it calls cut off from one another, on the Pacific coast, and the rule does not fill a land named for a cut-off population. Three other sentences place wild birds in the land without a hedge (what they feed on, where they keep in the forest, the rescue of chicks), and the land joins Nicaragua, which is filled. It is filled for the sentence on feeding, by the clause “part”, and the line under the legend tells of the separate regions. Put to the builder as a decision.",
+  "The map, Panama: left plain. The sentence has the bird seldom seen on the mainland. By the ruling of 7 Dec 2026 a land that a book calls rare for the bird is filled (rare is not a straggler), and the first build filled Panama by the clause “part”, taking the sentence’s words as words of that kind. In round 601 the second reader, who is not given that ruling, read them as a hedge and would not pass the fill. A reader’s doubt is not argued with: the fill was taken out, and the line under the map says why the land is plain. Coiba, which two sentences name as an island of the range, is no area of the set, and no sentence in hand says to which land it belongs. Put to the builder as a decision.",
+  "The map, Ecuador: filled as the whole land, which in the set holds its far islands too; the set also has the main part alone. The guide takes the whole land unless the source names the far parts by themselves, and the ruling on main parts speaks of lands of Europe. Not widened; put to the builder as a decision.",
+  "The map, not filled: Tamaulipas (the bird is said to have been there formerly; it would stand far from the other fills). Florida (escaped birds, with a hedge: no evidence that they breed). Puerto Rico (an introduced population on an island far from the range: taken as cut off from the rest; put to the builder as a decision). Cumbria (no area of the set has that name; a small flock brought there). South America and Central America as wholes (the sentences name the lands inside them, and by the ruling of 6 Dec 2026 a land is filled in the parts that sentences name). Northern Mexico and New Mexico (named for birds that people bred in the eleventh century, not for the wild bird). Honduras is filled once, for the sentence on Central America; the opening names it too, between lands of South America.",
+  "The food pictures: both pairs (cherries under “fruits”, grain under “seeds”) have been held by a reader of pictures before; no new pair. Nuts, flowers and nectar have no picture that plainly shows them and are said in a line.",
+  "Not used from Wikidata: the range map image (no source of its own, and a file of someone else’s) and the five main foods (no source).",
+  "The second readings: in round 601 three items were doubted. The first fun fact opened by saying without a limit that the bird eats minerals, where the sentence speaks of some regions: worded anew. Panama’s fill: taken out, as said above. The line under the map said that Coiba has no fill while Panama was filled whole: worded anew with Panama plain. In round 602 that line was doubted once more, for counting the lines below it in a way that could be read two ways: it now names them without numbers but the first. In round 604 the same line, read again because the map’s words had changed, was doubted for saying that the lines place the bird only in the far south-east of Mexico, where one line says south-eastern and another names Tamaulipas: it now says that the lines name the south-east, a part of the land.",
+  "The order of the areas: the place of five lands lists its areas from north to south (Venezuela, Colombia, Ecuador, Peru, Bolivia) and not as the sentence does. The map’s words for a screen reader are made of that list, and in the sentence’s order they shared a row of five words with the article, which the checker refuses. The legend’s quoted words are the sentence’s, as before.",
+  "Length: 58 statements and about 1,160 words on the face, more than the guide aims at. The legend with its six places and the two lines of the map take about 190 of them; one statement was cut for length before the first round (the reports of insects and snails as food), and Panama’s place went with its fill."
+ ],
+ "status_read": [
+  {
+   "on": "wp:Conservation_status/p1/s3",
+   "why": "the same status as Wikidata’s (least concern); the sentence names no year"
+  }
+ ]
+}

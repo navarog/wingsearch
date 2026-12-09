@@ -1,0 +1,748 @@
+card_id	name	scientific_name	set	wikidata_item	gbif_taxon_id_on_wikidata	note
+2	Acorn Woodpecker	Melanerpes formicivorus	core	Q368657	2478133	
+3	American Avocet	Recurvirostra americana	core	Q469992	2480258	
+4	American Bittern	Botaurus lentiginosus	core	Q743017	2480911	
+5	American Coot	Fulica americana	core	Q470016	2474393	
+6	American Crow	Corvus brachyrhynchos	core	Q267735	2482507	
+7	American Goldfinch	Spinus tristis	core	Q27075861	5231640	
+8	American Kestrel	Falco sparverius	core	Q651545	2481022	
+9	American Oystercatcher	Haematopus palliatus	core	Q692644	2480273	
+10	American Redstart	Setophaga ruticilla	core	Q922772	2489985	
+11	American Robin	Turdus migratorius	core	Q460967	9510564	
+12	American White Pelican	Pelecanus erythrorhynchos	core	Q735190	5229155	
+13	American Woodcock	Scolopax minor	core	Q694319	2481695	
+14	Anhinga	Anhinga anhinga	core	Q469940	2482082	
+15	Anna's Hummingbird	Calypte anna	core	Q564265	2476674	
+16	Ash-Throated Flycatcher	Myiarchus cinerascens	core	Q650369	2483600	
+17	Atlantic Puffin	Fratercula arctica	core	Q26685	2481353	
+18	Audouin's Gull	Ichthyaetus audouinii	european	Q519583	7406504	
+19	Baird's Sparrow	Ammodramus bairdii	core	Q1593784	2491122	
+20	Bald Eagle	Haliaeetus leucocephalus	core	Q127216	2480446	
+21	Baltimore Oriole	Icterus galbula	core	Q805774	2484340	
+22	Barn Owl	Tyto alba	core	Q25317	2497921	
+23	Barn Swallow	Hirundo rustica	core	Q25429	9515886	
+24	Barred Owl	Strix varia	core	Q630457	2497541	
+25	Barrow's Goldeneye	Bucephala islandica	core	Q369767	2498325	
+26	Bell's Vireo	Vireo bellii	core	Q1303897	2487441	
+27	Belted Kingfisher	Megaceryle alcyon	core	Q736052	2475472	
+28	Bewick's Wren	Thryomanes bewickii	core	Q997457	2493843	
+29	Black Redstart	Phoenicurus ochruros	european	Q26755	5739315	
+30	Black Skimmer	Rynchops niger	core	Q516662	2481209	
+31	Black Tern	Chlidonias niger	core	Q27215	2481119	
+32	Black Vulture	Coragyps atratus	core	Q213366	2481942	
+33	Black Woodpecker	Dryocopus martius	european	Q143284	2477872	
+34	Black-Bellied Whistling-Duck	Dendrocygna autumnalis	core	Q752461	2498393	
+35	Black-Billed Magpie	Pica hudsonia	core	Q254057	5229487	
+36	Black-Chinned Hummingbird	Archilochus alexandri	core	Q973463	5228513	
+37	Black-Crowned Night-Heron	Nycticorax nycticorax	core	Q126216	2480863	
+38	Black-Headed Gull	Chroicocephalus ridibundus	european	Q25634	6065824	
+39	Black-Necked Stilt	Himantopus mexicanus	core	Q280358	5229128	
+40	Black-Tailed Godwit	Limosa limosa	european	Q18841	2481685	
+41	Black-Throated Diver	Gavia arctica	european	Q184432	2481959	
+42	Blue Grosbeak	Passerina caerulea	core	Q794337	5230862	
+43	Blue Jay	Cyanocitta cristata	core	Q199758	2482593	
+44	Blue-Gray Gnatcatcher	Polioptila caerulea	core	Q883006	2487596	
+45	Blue-Winged Warbler	Vermivora cyanoptera	core	Q25679108	6093846	
+46	Bluethroat	Luscinia svecica	european	Q26578	4408732	
+47	Bobolink	Dolichonyx oryzivorus	core	Q591831	2484417	
+48	Bonelli's Eagle	Aquila fasciata	european	Q234722	5844449	
+49	Brant	Branta bernicla	core	Q27050	5232446	
+50	Brewer's Blackbird	Euphagus cyanocephalus	core	Q339139	2484183	
+51	Broad-Winged Hawk	Buteo platypterus	core	Q1075004	2480538	
+52	Bronzed Cowbird	Molothrus aeneus	core	Q1190592	2484404	
+53	Brown Pelican	Pelecanus occidentalis	core	Q208714	5229158	
+54	Brown-Headed Cowbird	Molothrus ater	core	Q901568	2484391	
+55	Bullfinch	Pyrrhula pyrrhula	european	Q25382	2494543	
+56	Burrowing Owl	Athene cunicularia	core	Q467068	2497240	
+57	Bushtit	Psaltriparus minimus	core	Q2746307	2494988	
+58	California Condor	Gymnogyps californianus	core	Q194314	2481920	
+59	California Quail	Callipepla californica	core	Q830385	5228080	
+60	Canada Goose	Branta canadensis	core	Q26733	5232437	
+61	Canvasback	Aythya valisineria	core	Q378533	2498256	
+62	Carolina Chickadee	Poecile carolinensis	core	Q1079441	2487844	
+63	Carolina Wren	Thryothorus ludovicianus	core	Q1585636	2493801	
+64	Carrion Crow	Corvus corone	european	Q26198	9409796	
+65	Cassin's Finch	Haemorhous cassinii	core	Q27075783	8255548	
+66	Cassin's Sparrow	Peucaea cassinii	core	Q2229803	6091692	
+67	Cedar Waxwing	Bombycilla cedrorum	core	Q184314	2484609	
+68	Cerulean Warbler	Setophaga cerulea	core	Q25066647	6093350	
+69	Cetti's Warbler	Cettia cetti	european	Q650114	2493012	
+70	Chestnut-Collared Longspur	Calcarius ornatus	core	Q927367	2491677	
+71	Chihuahuan Raven	Corvus cryptoleucus	core	Q997604	2482500	
+72	Chimney Swift	Chaetura pelagica	core	Q912863	4409023	
+73	Chipping Sparrow	Spizella passerina	core	Q645203	2492109	
+74	Clark's Grebe	Aechmophorus clarkii	core	Q432327	2482032	
+75	Clark's Nutcracker	Nucifraga columbiana	core	Q1142785	2482614	
+76	Coal Tit	Periparus ater	european	Q191096	2487871	
+77	Common Blackbird	Turdus merula	european	Q25234	2490719	
+78	Common Buzzard	Buteo buteo	european	Q25385	2480537	
+79	Common Chaffinch	Fringilla coelebs	european	Q25383	2494422	
+80	Common Chiffchaff	Phylloscopus collybita	european	Q185784	2493091	
+81	Common Cuckoo	Cuculus canorus	european	Q18845	5231918	
+82	Common Goldeneye	Bucephala clangula	european	Q29865	2498326	
+83	Common Grackle	Quiscalus quiscula	core	Q1424486	2484155	
+84	Common Kingfisher	Alcedo atthis	european	Q79915	2475532	
+85	Common Little Bittern	Ixobrychus minutus	european	Q25587867	2480850	
+86	Common Loon	Gavia immer	core	Q190342	2481962	
+87	Common Merganser	Mergus merganser	core	Q180991	9537647	
+88	Common Moorhen	Gallinula chloropus	european	Q18847	5228199	
+89	Common Nighthawk	Chordeiles minor	core	Q943329	2497035	
+90	Common Nightingale	Luscinia megarhynchos	european	Q25393	7660710	
+91	Common Raven	Corvus corax	core	Q25357	2482492	
+92	Common Starling	Sturnus vulgaris	european	Q25469	9809229	
+93	Common Swift	Apus apus	european	Q25377	5228676	
+94	Common Yellowthroat	Geothlypis trichas	core	Q281555	2489670	
+95	Cooper's Hawk	Accipiter cooperii	core	Q862896	2480621	
+96	Corsican Nuthatch	Sitta whiteheadi	european	Q180051	2484886	
+97	Dark-Eyed Junco	Junco hyemalis	core	Q525818	2492010	
+98	Dickcissel	Spiza americana	core	Q1210224	2490363	
+99	Double-Crested Cormorant	Phalacrocorax auritus	core	Q725289	2481875	
+100	Downy Woodpecker	Picoides pubescens	core	Q27074911	9149595	
+101	Dunnock	Prunella modularis	european	Q26698	5231763	
+102	Eastern Bluebird	Sialia sialis	core	Q600880	2490941	
+103	Eastern Imperial Eagle	Aquila heliaca	european	Q168976	2480500	
+104	Eastern Kingbird	Tyrannus tyrannus	core	Q1071571	5229688	
+105	Eastern Phoebe	Sayornis phoebe	core	Q748192	2483606	
+106	Eastern Screech-Owl	Megascops asio	core	Q251939	2497415	
+107	Eleonora's Falcon	Falco eleonorae	european	Q212243	2481037	
+108	Eurasian Collared-Dove	Streptopelia decaocto	european	Q54696	2495696	
+109	Eurasian Golden Oriole	Oriolus oriolus	european	Q25388	2488949	
+110	Eurasian Green Woodpecker	Picus viridis	european	Q166171	2478523	
+111	Eurasian Hobby	Falco subbuteo	european	Q25876	2481035	
+112	Eurasian Jay	Garrulus glandarius	european	Q25354	5229493	
+113	Eurasian Magpie	Pica pica	european	Q25307	5229490	
+114	Eurasian Nutcracker	Nucifraga caryocatactes	european	Q184820	2482613	
+115	Eurasian Nuthatch	Sitta europaea	european	Q156767	2484916	
+116	Eurasian Sparrowhawk	Accipiter nisus	european	Q25380	2480637	
+117	Eurasian Tree Sparrow	Passer montanus	european	Q25968	5231198	
+118	European Bee-Eater	Merops apiaster	european	Q170718	2475443	
+119	European Goldfinch	Carduelis carduelis	european	Q25418	2494686	
+120	European Honey Buzzard	Pernis apivorus	european	Q170466	2480420	
+121	European Robin	Erithacus rubecula	european	Q25334	2492462	
+122	European Roller	Coracias garrulus	european	Q179367	2475365	
+123	European Turtle Dove	Streptopelia turtur	european	Q168514	2495708	
+124	Ferruginous Hawk	Buteo regalis	core	Q1072109	2480566	
+125	Fish Crow	Corvus ossifragus	core	Q1420315	2482481	
+126	Forster's Tern	Sterna forsteri	core	Q430529	5229247	
+127	Franklin's Gull	Leucophaeus pipixcan	core	Q756795	5846430	
+128	Goldcrest	Regulus regulus	european	Q26657	2484596	
+129	Golden Eagle	Aquila chrysaetos	core	Q41181	2480506	
+130	Grasshopper Sparrow	Ammodramus savannarum	core	Q1588210	2491123	
+131	Gray Catbird	Dumetella carolinensis	core	Q831597	2494936	
+132	Great Blue Heron	Ardea herodias	core	Q333796	9630752	
+133	Great Crested Flycatcher	Myiarchus crinitus	core	Q1052057	2483597	
+134	Great Crested Grebe	Podiceps cristatus	european	Q25422	2482054	
+135	Great Egret	Ardea alba	core	Q130730	9752617	
+136	Great Horned Owl	Bubo virginianus	core	Q81515	5959118	
+137	Great Tit	Parus major	european	Q25485	9705453	
+138	Greater Flamingo	Phoenicopterus roseus	european	Q179863	4352332	
+139	Greater Prairie-Chicken	Tympanuchus cupido	core	Q19630	2473510	
+140	Greater Roadrunner	Geococcyx californianus	core	Q634804	2496459	
+141	Green Heron	Butorides virescens	core	Q498228	9539567	
+142	Grey Heron	Ardea cinerea	european	Q25273	9797180	
+143	Greylag Goose	Anser anser	european	Q25882	2498036	
+144	Griffon Vulture	Gyps fulvus	european	Q177856	2480389	
+145	Hawfinch	Coccothraustes coccothraustes	european	Q174088	2494329	
+146	Hermit Thrush	Catharus guttatus	core	Q846350	2490810	
+147	Hooded Crow	Corvus cornix	european	Q25405	2482515	
+148	Hooded Merganser	Lophodytes cucullatus	core	Q241349	2498408	
+149	Hooded Warbler	Setophaga citrina	core	Q27075904	6093374	
+150	Horned Lark	Eremophila alpestris	core	Q207249	9415596	
+151	House Finch	Haemorhous mexicanus	core	Q25170208	8323485	
+152	House Sparrow	Passer domesticus	european	Q14683	5231190	
+153	House Wren	Troglodytes aedon	core	Q524799	5231459	
+154	Inca Dove	Columbina inca	core	Q680708	2495863	
+155	Indigo Bunting	Passerina cyanea	core	Q1049642	2490327	
+156	Juniper Titmouse	Baeolophus ridgwayi	core	Q2224815	2487898	
+157	Killdeer	Charadrius vociferus	core	Q755737	2480320	
+158	King Rail	Rallus elegans	core	Q1265381	2474797	
+159	Lazuli Bunting	Passerina amoena	core	Q786964	5230861	
+160	Lesser Whitethroat	Sylvia curruca	european	Q110257504	11034996	
+161	Lincoln's Sparrow	Melospiza lincolnii	core	Q692323	2492192	
+162	Little Bustard	Tetrax tetrax	european	Q188601	5228228	
+163	Little Owl	Athene noctua	european	Q129958	2497266	
+164	Loggerhead Shrike	Lanius ludovicianus	core	Q430863	2492870	
+165	Long-Tailed Tit	Aegithalos caudatus	european	Q170831	2495000	
+166	Mallard	Anas platyrhynchos	core	Q25348	9761484	
+167	Mississippi Kite	Ictinia mississippiensis	core	Q1262840	2480719	
+168	Moltoni's Warbler	Sylvia subalpina	european	Q110257513	9478399	
+169	Montagu's Harrier	Circus pygargus	european	Q26574	2480495	
+170	Mountain Bluebird	Sialia currucoides	core	Q819825	2490935	
+171	Mountain Chickadee	Poecile gambeli	core	Q973320	2487825	
+172	Mourning Dove	Zenaida macroura	core	Q750027	2495347	
+173	Mute Swan	Cygnus olor	european	Q25402	2498343	
+174	Northern Bobwhite	Colinus virginianus	core	Q142651	5228091	
+175	Northern Cardinal	Cardinalis cardinalis	core	Q726389	2490384	
+176	Northern Flicker	Colaptes auratus	core	Q16819	2478259	
+177	Northern Gannet	Morus bassanus	european	Q26675	2480964	
+178	Northern Goshawk	Accipiter gentilis	european	Q137474876		no GBIF taxon ID on the item
+179	Northern Harrier	Circus hudsonius	core	Q2603050	6101217	
+180	Northern Mockingbird	Mimus polyglottos	core	Q829683	5231677	
+181	Northern Shoveler	Spatula clypeata	core	Q28106731	8332393	
+182	Osprey	Pandion haliaetus	core	Q25332	2480726	
+183	Painted Bunting	Passerina ciris	core	Q932970	5230852	
+184	Painted Whitestart	Myioborus pictus	core	Q251316	2489850	
+185	Parrot Crossbill	Loxia pytyopsittacus	european	Q645055	2494154	
+186	Peregrine Falcon	Falco peregrinus	core	Q30535	2481047	
+187	Pied-Billed Grebe	Podilymbus podiceps	core	Q579718	2482077	
+188	Pileated Woodpecker	Dryocopus pileatus	core	Q930712	5228824	
+189	Pine Siskin	Spinus pinus	core	Q26847063	5231635	
+190	Prothonotary Warbler	Protonotaria citrea	core	Q206535	2489871	
+191	Purple Gallinule	Porphyrio martinicus	core	Q27074644	5228136	
+192	Purple Martin	Progne subis	core	Q1062485	2489129	
+193	Pygmy Nuthatch	Sitta pygmaea	core	Q244199	2484907	
+194	Red Crossbill	Loxia curvirostra	core	Q26552	9629160	
+195	Red Kite	Milvus milvus	european	Q156250	5229168	
+196	Red Knot	Calidris canutus	european	Q27124	2481765	
+197	Red-Backed Shrike	Lanius collurio	european	Q26671	7745240	
+198	Red-Bellied Woodpecker	Melanerpes carolinus	core	Q569535	2478106	
+199	Red-Breasted Merganser	Mergus serrator	core	Q189609	2498375	
+200	Red-Breasted Nuthatch	Sitta canadensis	core	Q597684	2484879	
+201	Red-Cockaded Woodpecker	Picoides borealis	core	Q27074917	10742338	
+202	Red-Eyed Vireo	Vireo olivaceus	core	Q582976	2487430	
+203	Red-Headed Woodpecker	Melanerpes erythrocephalus	core	Q578174	2478130	
+204	Red-Legged Partridge	Alectoris rufa	european	Q754863	2474051	
+205	Red-Shouldered Hawk	Buteo lineatus	core	Q1052043	2480529	
+206	Red-Tailed Hawk	Buteo jamaicensis	core	Q457471	2480542	
+207	Red-Winged Blackbird	Agelaius phoeniceus	core	Q754043	2484452	
+208	Ring-Billed Gull	Larus delawarensis	core	Q754885	2481134	
+209	Rose-Breasted Grosbeak	Pheucticus ludovicianus	core	Q839834	2490494	
+210	Roseate Spoonbill	Platalea ajaja	core	Q389664	2480803	
+211	Ruby-Crowned Kinglet	Regulus calendula	core	Q117266977	11261360	
+212	Ruby-Throated Hummingbird	Archilochus colubris	core	Q834843	5228514	
+213	Ruddy Duck	Oxyura jamaicensis	core	Q647461	2498305	
+214	Ruff	Calidris pugnax	european	Q28122714	8250742	
+215	Sandhill Crane	Antigone canadensis	core	Q503804	2474953	
+216	Savannah Sparrow	Passerculus sandwichensis	core	Q287893	5231142	
+217	Savi's Warbler	Locustella luscinioides	european	Q321272	2493551	
+218	Say's Phoebe	Sayornis saya	core	Q204055	2483607	
+219	Scaled Quail	Callipepla squamata	core	Q786840	5228075	
+220	Scissor-Tailed Flycatcher	Tyrannus forficatus	core	Q1189983	5229687	
+221	Short-Toed Treecreeper	Certhia brachydactyla	european	Q125895	7806848	
+222	Snow Bunting	Plectrophenax nivalis	european	Q26416	2491719	
+223	Snowy Egret	Egretta thula	core	Q59785	2480873	
+224	Snowy Owl	Bubo scandiacus	european	Q170177	5959143	
+225	Song Sparrow	Melospiza melodia	core	Q842599	2492196	
+226	Spotted Owl	Strix occidentalis	core	Q748921	2497487	
+227	Spotted Sandpiper	Actitis macularius	core	Q389691	2481798|6098965	
+228	Spotted Towhee	Pipilo maculatus	core	Q1586862	2491210	
+229	Sprague's Pipit	Anthus spragueii	core	Q1588724	2490268	
+230	Squacco Heron	Ardeola ralloides	european	Q191394	2480906	
+231	Steller's Jay	Cyanocitta stelleri	core	Q838749	2482598	
+232	Swainson's Hawk	Buteo swainsoni	core	Q833963	2480562	
+233	Thekla's Lark	Galerida theklae	european	Q851570	9330514	
+234	Tree Swallow	Tachycineta bicolor	core	Q922192	2489181	
+235	Trumpeter Swan	Cygnus buccinator	core	Q733375	2498345	
+236	Tufted Titmouse	Baeolophus bicolor	core	Q738534	2487887	
+237	Turkey Vulture	Cathartes aura	core	Q245181	2481930	
+238	Vaux's Swift	Chaetura vauxi	core	Q1262078	5228612	
+239	Violet-Green Swallow	Tachycineta thalassina	core	Q1059968	5230754	
+240	Western Meadowlark	Sturnella neglecta	core	Q1368136	2484277	
+241	Western Tanager	Piranga ludoviciana	core	Q384342	2488484	
+242	White Stork	Ciconia ciconia	european	Q25352	2481912	
+243	White Wagtail	Motacilla alba	european	Q25399	9687165	
+244	White-Backed Woodpecker	Dendrocopos leucotos	european	Q207290	2477927	
+245	White-Breasted Nuthatch	Sitta carolinensis	core	Q379240	2484892	
+246	White-Crowned Sparrow	Zonotrichia leucophrys	core	Q686673	5231132	
+247	White-Faced Ibis	Plegadis chihi	core	Q746696	2480775	
+248	White-Throated Dipper	Cinclus cinclus	european	Q201831	2495093	
+249	White-Throated Swift	Aeronautes saxatalis	core	Q606956	2477108	
+250	Whooping Crane	Grus americana	core	Q457477	2474941	
+251	Wild Turkey	Meleagris gallopavo	core	Q26844	9606290	
+252	Willet	Tringa semipalmata	core	Q831611	5789298	
+253	Wilson's Snipe	Gallinago delicata	core	Q64927	2481817	
+254	Wilson's Storm Petrel	Oceanites oceanicus	european	Q607024	5229419	
+255	Wood Duck	Aix sponsa	core	Q322159	2498387	
+256	Wood Stork	Mycteria americana	core	Q990175	2481937	
+257	Yellow-Bellied Sapsucker	Sphyrapicus varius	core	Q934735	2478605	
+258	Yellow-Billed Cuckoo	Coccyzus americanus	core	Q852265	2496287	
+259	Yellow-Breasted Chat	Icteria virens	core	Q787047	2489989	
+260	Yellow-Headed Blackbird	Xanthocephalus xanthocephalus	core	Q527750	2484195	
+261	Yellow-Rumped Warbler	Setophaga coronata	core	Q18390024	7341805	
+262	Yellowhammer	Emberiza citrinella	european	Q26205	2491534	
+263	Abbott's Booby	Papasula abbotti	oceania	Q839854	2480983	
+264	Australasian Pipit	Anthus novaeseelandiae	oceania	Q782023	2490273	
+265	Australasian Shoveler	Spatula rhynchotis	oceania	Q28106912	9288935	
+266	Australian Ibis	Threskiornis moluccus	oceania	Q667540	2480765	
+267	Australian Magpie	Gymnorhina tibicen	oceania	Q1140949	2489450	
+268	Australian Owlet-Nightjar	Aegotheles cristatus	oceania	Q781928	2496782	
+269	Australian Raven	Corvus coronoides	oceania	Q1584072	2482524	
+270	Australian Reed Warbler	Acrocephalus australis	oceania	Q1258056	5231325	
+271	Australian Shelduck	Tadorna tadornoides	oceania	Q761809	2498007	
+272	Australian Zebra Finch	Taeniopygia castanotis	oceania	Q55111699	4845808	
+273	Black Noddy	Anous minutus	oceania	Q1273772	2481115	
+274	Black Swan	Cygnus atratus	oceania	Q131044	2498344	
+275	Black-Shouldered Kite	Elanus axillaris	oceania	Q594328	2480369	
+276	Blyth's Hornbill	Rhyticeros plicatus	oceania	Q1193728	2475908	
+277	Brolga	Antigone rubicunda	oceania	Q28114148	9295466	
+278	Brown Falcon	Falco berigora	oceania	Q605547	2481059	
+279	Budgerigar	Melopsittacus undulatus	oceania	Q121221	2479798	
+280	Cockatiel	Nymphicus hollandicus	oceania	Q514809	2479977	
+281	Count Raggi's Bird-of-Paradise	Paradisaea raggiana	oceania	Q749577	2494861	
+282	Crested Pigeon	Ocyphaps lophotes	oceania	Q167857	2495190	
+283	Crimson Chat	Epthianura tricolor	oceania	Q1059525	2487109	
+284	Eastern Rosella	Platycercus eximius	oceania	Q827866	2479329	
+285	Eastern Whipbird	Psophodes olivaceus	oceania	Q898027	2495057	
+286	Emu	Dromaius novaehollandiae	oceania	Q93208	2495134	
+287	Galah	Eolophus roseicapilla	oceania	Q1253755	2479598	
+288	Golden-Headed Cisticola	Cisticola exilis	oceania	Q795503	2492836	
+289	Gould's Finch	Erythrura gouldiae	oceania	Q752146	2493720	
+290	Green Pygmy-Goose	Nettapus pulchellus	oceania	Q783165	2498309	
+291	Grey Butcherbird	Cracticus torquatus	oceania	Q974220	2489440	
+292	Grey Shrikethrush	Colluricincla harmonica	oceania	Q605763	2482357	
+293	Grey Teal	Anas gracilis	oceania	Q783125	2498095	
+294	Grey Warbler	Gerygone igata	oceania	Q313390	2486551	
+295	Grey-Headed Mannikin	Lonchura caniceps	oceania	Q1300919	2493603	
+296	Horsfield's Bronze-Cuckoo	Chrysococcyx basalis	oceania	Q28108874	5817171	
+297	Horsfield's Bushlark	Mirafra javanica	oceania	Q1083050	2490585	
+298	Kea	Nestor notabilis	oceania	Q193337	2479593	
+299	Kelp Gull	Larus dominicanus	oceania	Q1127687	2481173	
+300	Kererū	Hemiphaga novaeseelandiae	oceania	Q1145127	2495905	
+301	Korimako	Anthornis melanura	oceania	Q394708	2487200	
+302	Kākāpō	Strigops habroptila	oceania	Q179959	2479237	
+303	Laughing Kookaburra	Dacelo novaeguineae	oceania	Q824974	2475648	
+304	Lesser Frigatebird	Fregata ariel	oceania	Q870775	2480186	
+305	Lewin's Honeyeater	Meliphaga lewinii	oceania	Q657063	2486847	
+306	Little Penguin	Eudyptula minor	oceania	Q203628	2481646	
+307	Little Pied Cormorant	Microcarbo melanoleucos	oceania	Q783177	6066513	
+308	Magpie-Lark	Grallina cyanoleuca	oceania	Q1190650	2486655	
+309	Major Mitchell's Cockatoo	Lophochroa leadbeateri	oceania	Q644135	2479878	
+310	Malleefowl	Leipoa ocellata	oceania	Q901228	2482152	
+311	Maned Duck	Chenonetta jubata	oceania	Q837402	2498046	
+312	Many-Colored Fruit-Dove	Ptilinopus perousii	oceania	Q540195	2495510	
+313	Masked Lapwing	Vanellus miles	oceania	Q839366	5229134	
+314	Mistletoebird	Dicaeum hirundinaceum	oceania	Q538383	2484700	
+315	Musk Duck	Biziura lobata	oceania	Q917356	2498187	
+316	New Holland Honeyeater	Phylidonyris novaehollandiae	oceania	Q380225	2487015	
+317	Noisy Miner	Manorina melanocephala	oceania	Q998616	2487365	
+318	North Island Brown Kiwi	Apteryx mantelli	oceania	Q734829	2495144	
+319	Orange-Footed Scrubfowl	Megapodius reinwardt	oceania	Q1047217	2482118	
+320	Pacific Black Duck	Anas superciliosa	oceania	Q757271	2498084	
+321	Peaceful Dove	Geopelia placida	oceania	Q650277	2495495	
+322	Pesquet's Parrot	Psittrichas fulgidus	oceania	Q80736	2479860	
+323	Pheasant Coucal	Centropus phasianinus	oceania	Q369680	5231941	
+324	Pink-Eared Duck	Malacorhynchus membranaceus	oceania	Q917578	5232435	
+325	Plains-Wanderer	Pedionomus torquatus	oceania	Q665606	5229423	
+326	Princess Stephanie's Astrapia	Astrapia stephaniae	oceania	Q2214265	2494867	
+327	Pūkeko	Porphyrio melanotus	oceania	Q27074640	5817288	
+328	Rainbow Lorikeet	Trichoglossus moluccanus	oceania	Q1809222	2479694	
+329	Red Wattlebird	Anthochaera carunculata	oceania	Q607540	2487144	
+330	Red-Backed Fairywren	Malurus melanocephalus	oceania	Q420379	2487524	
+331	Red-Capped Robin	Petroica goodenovii	oceania	Q1083073	2489322	
+332	Red-Necked Avocet	Recurvirostra novaehollandiae	oceania	Q691946	2480257	
+333	Red-Winged Parrot	Aprosmictus erythropterus	oceania	Q934646	2479862	
+334	Regent Bowerbird	Sericulus chrysocephalus	oceania	Q853470	2494814	
+335	Royal Spoonbill	Platalea regia	oceania	Q722981	2480799	
+336	Rufous Night-Heron	Nycticorax caledonicus	oceania	Q372383	2480857	
+337	Rufous Owl	Ninox rufa	oceania	Q373033	2497792	
+338	Rufous-Banded Honeyeater	Conopophila albogularis	oceania	Q915993	2486946	
+339	Sacred Kingfisher	Todiramphus sanctus	oceania	Q31998	2475802	
+340	Silvereye	Zosterops lateralis	oceania	Q313394	2489396	
+341	South Island Robin	Petroica australis	oceania	Q1051396	2489323	
+342	Southern Cassowary	Casuarius casuarius	oceania	Q375790	5231783	
+343	Spangled Drongo	Dicrurus bracteatus	oceania	Q1002070	2493965	
+344	Splendid Fairywren	Malurus splendens	oceania	Q850528	2487511	
+345	Spotless Crake	Zapornia tabuensis	oceania	Q28122937	9334462	
+346	Stubble Quail	Coturnix pectoralis	oceania	Q739982	2474127	
+347	Sulphur-Crested Cockatoo	Cacatua galerita	oceania	Q207107	2479888	
+348	Superb Lyrebird	Menura novaehollandiae	oceania	Q757013	2488980	
+349	Tawny Frogmouth	Podargus strigoides	oceania	Q788512	2497109	
+350	Tūī	Prosthemadera novaeseelandiae	oceania	Q125142	2487029	
+351	Wedge-Tailed Eagle	Aquila audax	oceania	Q752465	5229181	
+352	Welcome Swallow	Hirundo neoxena	oceania	Q938692	5230789	
+353	White-Bellied Sea-Eagle	Haliaeetus leucogaster	oceania	Q45974	2480455	
+354	White-Breasted Woodswallow	Artamus leucoryn	oceania	Q795046	5230389	
+355	White-Faced Heron	Egretta novaehollandiae	oceania	Q392236	2480897	
+356	Willie-Wagtail	Rhipidura leucophrys	oceania	Q642235	5231722	
+357	Wrybill	Anarhynchus frontalis	oceania	Q901136	5229153	
+358	Asian Emerald Dove	Chalcophaps indica	asia	Q795565	2495840	
+359	Asian Koel	Eudynamys scolopaceus	asia	Q798401	2496347	
+360	Azure Tit	Cyanistes cyanus	asia	Q499283	2487877	
+361	Baya Weaver	Ploceus philippinus	asia	Q1319774	2494056	
+362	Bearded Reedling	Panurus biarmicus	asia	Q192817	2493367	
+363	Black Drongo	Dicrurus macrocercus	asia	Q46435	2493970	
+364	Black Stork	Ciconia nigra	asia	Q25398	2481909	
+365	Black-Naped Oriole	Oriolus chinensis	asia	Q74092	2488962	
+366	Blue Rock-Thrush	Monticola solitarius	asia	Q152144	2490955	
+367	Brahminy Kite	Haliastur indus	asia	Q645755	2480437	
+368	Brambling	Fringilla montifringilla	asia	Q188877	2494441	
+369	Brown Shrike	Lanius cristatus	asia	Q790616	2492846	
+370	Common Green Magpie	Cissa chinensis	asia	Q795552	2482587	
+371	Common Iora	Aegithina tiphia	asia	Q26537	2484096	
+372	Common Myna	Acridotheres tristis	asia	Q116667	2489005	
+373	Common Sandpiper	Actitis hypoleucos	asia	Q18850	2481800	
+374	Common Tailorbird	Orthotomus sutorius	asia	Q795556	2493028	
+375	Common Teal	Anas crecca	asia	Q25700	8214667	
+376	Coppersmith Barbet	Psilopogon haemacephalus	asia	Q27074872	7691806	
+377	Crested Ibis	Nipponia nippon	asia	Q493173	2480810	
+378	Crested Lark	Galerida cristata	asia	Q26982	2490669	
+379	Desert Finch	Rhodospiza obsoleta	asia	Q900715	2494787	
+380	Desert Wheatear	Oenanthe deserti	asia	Q769934	5231244	
+381	Eurasian Coot	Fulica atra	asia	Q25376	2474377	
+382	Eurasian Eagle-Owl	Bubo bubo	asia	Q130933	5959092	
+383	Eurasian Hoopoe	Upupa epops	asia	Q25247	2498415	
+384	Eurasian Kestrel	Falco tinnunculus	asia	Q26490	9616058	
+385	Eurasian Marsh-Harrier	Circus aeruginosus	asia	Q26431	2480482	
+386	Eurasian Treecreeper	Certhia familiaris	asia	Q193593	2487603	
+387	Fire-Fronted Serin	Serinus pusillus	asia	Q621833	2494194	
+388	Forest Owlet	Athene blewitti	asia	Q62566317	2497465	
+389	Golden Pheasant	Chrysolophus pictus	asia	Q335113	5228034	
+390	Graceful Prinia	Prinia gracilis	asia	Q248603	2492748	
+391	Grandala	Grandala coelicolor	asia	Q2342558	2492673	
+392	Gray Wagtail	Motacilla cinerea	asia	Q201316	2490310	
+393	Great Cormorant	Phalacrocorax carbo	asia	Q25440	2481890	
+394	Great Hornbill	Buceros bicornis	asia	Q232768	2476012	
+395	Great Indian Bustard	Ardeotis nigriceps	asia	Q864359	2474902	
+396	Great Spotted Woodpecker	Dendrocopos major	asia	Q26209	2477968	
+397	Greater Adjutant	Leptoptilos dubius	asia	Q644012	2481945	
+398	Green Bee-Eater	Merops orientalis	asia	Q420840	2475410	
+399	Green Pheasant	Phasianus colchicus versicolor	asia			no item
+400	Himalayan Monal	Lophophorus impejanus	asia	Q742818	5227747	
+401	House Crow	Corvus splendens	asia	Q507383	2482499	
+402	Ibisbill	Ibidorhyncha struthersii	asia	Q217704	2480336	
+403	Indian Peafowl	Pavo cristatus	asia	Q61865	9451184	
+404	Indian Vulture	Gyps indicus	asia	Q248086	2480385	
+405	Large-Billed Crow	Corvus macrorhynchos	asia	Q111674	2482487	
+406	Little Egret	Egretta garzetta	asia	Q131709	2480876	
+407	Little Grebe	Tachybaptus ruficollis	asia	Q25421	2482048	
+408	Little Ringed Plover	Charadrius dubius	asia	Q18851	7937336	
+409	Mandarin Duck	Aix galericulata	asia	Q200339	2498388	
+410	Olive-Backed Sunbird	Cinnyris jugularis	asia	Q766717	7340578	
+411	Oriental Bay-Owl	Phodilus badius	asia	Q770529	2497972	
+412	Oriental Magpie-Robin	Copsychus saularis	asia	Q266761	2492680	
+413	Philippine Eagle	Pithecophaga jefferyi	asia	Q185213	2480381	
+414	Plumbeous Redstart	Phoenicurus fuliginosus	asia	Q27075686	7340992	
+415	Purple Heron	Ardea purpurea	asia	Q160488	2480934	
+416	Red Avadavat	Amandava amandava	asia	Q73741	2493698	
+417	Red Junglefowl	Gallus gallus	asia	Q184774	9326020	
+418	Red-Crowned Crane	Grus japonensis	asia	Q232906	2474944	
+419	Red-Vented Bulbul	Pycnonotus cafer	asia	Q509455	2486131	
+420	Red-Wattled Lapwing	Vanellus indicus	asia	Q752398	5229131	
+421	Rhinoceros Auklet	Cerorhinca monocerata	asia	Q903229	2481324	
+422	Rock Pigeon	Columba livia	asia	Q42326	2495414	
+423	Rook	Corvus frugilegus	asia	Q25386	2482513	
+424	Rose-Ringed Parakeet	Psittacula krameri	asia	Q208060	2479226	
+425	Rosy Starling	Pastor roseus	asia	Q20823352	5845386	
+426	Ruddy Shelduck	Tadorna ferruginea	asia	Q170723	2498015	
+427	Sarus Crane	Antigone antigone	asia	Q28114126	9606460	
+428	Satyr Tragopan	Tragopan satyra	asia	Q685399	2473539	
+429	Scaly-Breasted Munia	Lonchura punctulata	asia	Q36197	2493598	
+430	Small Minivet	Pericrocotus cinnamomeus	asia	Q244251	2486822	
+431	Smew	Mergellus albellus	asia	Q200646	2498285	
+432	Spoon-Billed Sandpiper	Calidris pygmaea	asia	Q28065684	10658506	
+433	Spotted Dove	Streptopelia chinensis	asia	Q116686	6101224	
+434	Sri Lanka Blue-Magpie	Urocissa ornata	asia	Q1315428	2482420	
+435	Sri Lanka Frogmouth	Batrachostomus moniliger	asia	Q1267780	2497135	
+436	Stork-Billed Kingfisher	Pelargopsis capensis	asia	Q862819	5228417	
+437	Trumpeter Finch	Bucanetes githagineus	asia	Q559883	2494394	
+438	Twite	Linaria flavirostris	asia	Q10965357	7668711	
+439	Verditer Flycatcher	Eumyias thalassinus	asia	Q1591254	7341536	
+440	Violet Cuckoo	Chrysococcyx xanthorhynchus	asia	Q470370	2496321	
+441	White-Browed Tit-Warbler	Leptopoecile sophiae	asia	Q1590939	2493436	
+442	White-Crested Laughingthrush	Garrulax leucolophus	asia	Q862812	2493447	
+443	White-Headed Duck	Oxyura leucocephala	asia	Q241399	2498302	
+444	White-Throated Kingfisher	Halcyon smyrnensis	asia	Q735158	5228328	
+445	Willow Tit	Poecile montanus	asia	Q215211	2487866	
+446	Yellow Bittern	Ixobrychus sinensis	asia	Q888536	2480848	
+447	Zebra Dove	Geopelia striata	asia	Q288485	2495486	
+448	Bali Starling	Leucopsar rothschildi	promoAsia	Q756868	2489068	
+449	Bengal Florican	Houbaropsis bengalensis	promoAsia	Q809610	2474855	
+450	Black-and-Yellow Broadbill	Eurylaimus ochromalus	promoAsia	Q1060483	2484548	
+451	Blood Pheasant	Ithaginis cruentus	promoAsia	Q839539	2474060	
+452	Brahminy Starling	Sturnia pagodarum	promoAsia	Q1076571	6100941	
+453	Chinese Copper Pheasant	Chrysolophus amherstiae	promoAsia	Q385750	5228033	
+454	Crimson-Bellied Tragopan	Tragopan temminckii	promoAsia	Q827262	2473544	
+455	Daurian Jackdaw	Coloeus dauuricus	promoAsia	Q201461	2482483	
+456	Demoiselle Crane	Grus virgo	promoAsia	Q191683	2474936	
+457	Giant Fish Owl	Ketupa blakistoni	promoAsia	Q25654576	5232226	
+458	Great Argus	Argusianus argus	promoAsia	Q652266	5227762	
+459	Great Eared Nightjar	Lyncornis macrotis	promoAsia	Q1263584	6101186	
+460	Greater Racket-Tailed Drongo	Dicrurus paradiseus	promoAsia	Q856531	2493969	
+461	Greater Spotted Eagle	Clanga clanga	promoAsia	Q21090684	7477624	
+462	Indian Courser	Cursorius coromandelicus	promoAsia	Q546548	2480743	
+463	Indian Paradise Flycatcher	Terpsiphone paradisi	promoAsia	Q568512	2486687	
+464	Luzon Bleeding-Heart	Gallicolumba luzonica	promoAsia	Q1049295	2495239	
+465	Nicobar Pigeon	Caloenas nicobarica	promoAsia	Q605804	5231891	
+466	Pacific Sea-Eagle	Haliaeetus pelagicus	promoAsia	Q269896	2480445	
+467	Pinktail	Urocynchramus pylzowi	promoAsia	Q1585404	2494599	
+468	Purple Sunbird	Cinnyris asiaticus	promoAsia	Q1797393	7340608	
+469	Steppe Eagle	Aquila nipalensis	promoAsia	Q179359	2480513	
+470	Sulu Hornbill	Anthracoceros montani	promoAsia	Q570664	2475990	
+471	Taiwan Blue-Magpie	Urocissa caerulea	promoAsia	Q94533	2482421	
+472	Whiskered Treeswift	Hemiprocne comata	promoAsia	Q1006422	2477440	
+473	Black-Capped Chickadee	Poecile atricapillus	promoCA	Q282687	2487805	
+474	Blackpoll Warbler	Setophaga striata	promoCA	Q27075924	6092935	
+475	Canada Jay	Perisoreus canadensis	promoCA	Q80858	2482436	
+476	Canada Warbler	Cardellina canadensis	promoCA	Q27076004	6091946	
+477	Dovekie	Alle alle	promoCA	Q26470	2481299	
+478	Evening Grosbeak	Hesperiphona vespertina	promoCA	Q25167830	2494324	
+479	Great Grey Owl	Strix nebulosa	promoCA	Q200724	2497522	
+480	Greater Scaup	Aythya marila	promoCA	Q26635	2498265	
+481	Greater Snow Goose	Anser caerulescens atlanticus	promoCA	Q27074540	2498167	
+482	Gyrfalcon	Falco rusticolus	promoCA	Q177688	8069880	
+483	Harlequin Duck	Histrionicus histrionicus	promoCA	Q331179	2498224	
+484	Ivory Gull	Pagophila eburnea	promoCA	Q723064	2481202	
+485	King Eider	Somateria spectabilis	promoCA	Q207846	2498350	
+486	Northern Pintail	Anas acuta	promoCA	Q25450	2498112	
+487	Northern Saw-Whet Owl	Aegolius acadicus	promoCA	Q638019	5232207	
+488	Ovenbird	Seiurus aurocapilla	promoCA	Q796672	2489590	
+489	Pine Grosbeak	Pinicola enucleator	promoCA	Q214571	2494771	
+490	Piping Plover	Charadrius melodus	promoCA	Q1351070	2480283	
+491	Qupanuaq	Zonotrichia querula	promoCA	Q1034120	5231139	
+492	Rock Ptarmigan	Lagopus muta	promoCA	Q205930	5227679	
+493	Rufous Hummingbird	Selasphorus rufus	promoCA	Q1190038	2476855	
+494	Rusty Blackbird	Euphagus carolinus	promoCA	Q1314688	2484184	
+495	Sharp-Tailed Grouse	Tympanuchus phasianellus	promoCA	Q19068	2473514	
+496	Tufted Puffin	Fratercula cirrhata	promoCA	Q838607	2481357	
+497	Varied Thrush	Ixoreus naevius	promoCA	Q26656	2490926	
+498	Alpine Swift	Tachymarptis melba	promoEurope	Q321267	2477411	
+499	Black-Necked Grebe	Podiceps nigricollis	promoEurope	Q185183	2482065	
+500	Common Crane	Grus grus	promoEurope	Q4764	2474950	
+501	Common Eider	Somateria mollissima	promoEurope	Q26696	2498352	
+502	Common Murre	Uria aalge	promoEurope	Q21062	2481342	
+503	Common Pheasant	Phasianus colchicus	promoEurope	Q25432	9752149	
+504	Common Snipe	Gallinago gallinago	promoEurope	Q25692	2481819	
+505	Common Tern	Sterna hirundo	promoEurope	Q18875	9367409	
+506	Common Wood Pigeon	Columba palumbus	promoEurope	Q26026	2495455	
+507	Crested Tit	Lophophanes cristatus	promoEurope	Q207831	2487883	
+508	Eurasian Curlew	Numenius arquata	promoEurope	Q18854	2481792	
+509	Eurasian Siskin	Spinus spinus	promoEurope	Q27075864	6092830	
+510	Eurasian Wren	Troglodytes troglodytes	promoEurope	Q25740	5231438	
+511	Eurasian Wryneck	Jynx torquilla	promoEurope	Q25678	8012314	
+512	European Herring Gull	Larus argentatus	promoEurope	Q28236	2481139	
+513	European Serin	Serinus serinus	promoEurope	Q271807	2494200	
+514	Iberian Magpie	Cyanopica cooki	promoEurope	Q12256020	5844936	
+515	Italian Sparrow	Passer italiae	promoEurope	Q937933	8426551	
+516	Marsh Tit	Poecile palustris	promoEurope	Q207838	2487843	
+517	Mediterranean Shearwater	Puffinus yelkouan	promoEurope	Q511566	5229377	
+518	Merlin	Falco columbarius	promoEurope	Q131918	9813242	
+519	Red-Footed Falcon	Falco vespertinus	promoEurope	Q179625	2481062	
+520	Spotless Starling	Sturnus unicolor	promoEurope	Q836833	2489104	
+521	Tree Pipit	Anthus trivialis	promoEurope	Q143313	2490246	
+522	Western House Martin	Delichon urbicum	promoEurope	Q26055	2489214	
+523	Black Robin	Petroica traversi	promoNZ	Q218448	2489317	
+524	Blue Duck	Hymenolaimus malacorhynchos	promoNZ	Q420499	2498332	
+525	Fernbird	Poodytes punctatus	promoNZ	Q25245251	10316353	
+526	Great Spotted Kiwi	Apteryx maxima	promoNZ	Q730091	2495139	
+527	Long-Tailed Cuckoo	Urodynamis taitensis	promoNZ	Q1269217	2496499	
+528	Magenta Petrel	Pterodroma magentae	promoNZ	Q1266122	2481476	
+529	New Zealand Dabchick	Poliocephalus rufopectus	promoNZ	Q1080950	2482035	
+530	New Zealand Fairy Tern	Sternula nereis davisae	promoNZ	Q76328	5846423	
+531	New Zealand Falcon	Falco novaeseelandiae	promoNZ	Q756643	2481003	
+532	New Zealand Rock Wren	Xenicus gilviventris	promoNZ	Q135589	2484583	
+533	New Zealand Scaup	Aythya novaeseelandiae	promoNZ	Q646096	2498262	
+534	North Island Kōkako	Callaeas wilsoni	promoNZ	Q12255595	5817136	
+535	Paradise Shelduck	Tadorna variegata	promoNZ	Q747813	2498011	
+536	Red-Crowned Parakeet	Cyanoramphus novaezelandiae	promoNZ	Q198837	5229110	
+537	Rifleman	Acanthisitta chloris	promoNZ	Q646366	5229954	
+538	Shore Plover	Thinornis novaeseelandiae	promoNZ	Q472850	2480340	
+539	South Island Saddleback	Philesturnus carunculatus	promoNZ	Q760674	2484494	
+540	South Island Takahē	Porphyrio hochstetteri	promoNZ	Q212302	5228153	
+541	Spotted Shag	Phalacrocorax punctatus	promoNZ	Q27074616	2481859	
+542	Stitchbird	Notiomystis cincta	promoNZ	Q939459	2486950	
+543	Tomtit	Petroica macrocephala	promoNZ	Q139526	2489318	
+544	Variable Oystercatcher	Haematopus unicolor	promoNZ	Q974671	2480266	
+545	Weka	Gallirallus australis	promoNZ	Q756714	2474535	
+546	Yellow-Eyed Penguin	Megadyptes antipodes	promoNZ	Q206654	2481632	
+547	Yellowhead	Mohoua ochrocephala	promoNZ	Q1066503	2482622	
+548	Dartford Warbler	Curruca undata	promoUK	Q110257524	10355796	
+549	Eurasian Blackcap	Sylvia atricapilla	promoUK	Q188446	2492956	
+550	Eurasian Blue Tit	Cyanistes caeruleus	promoUK	Q25404	2487879	
+551	Eurasian Skylark	Alauda arvensis	promoUK	Q25961	8077224	
+552	Eurasian Wigeon	Mareca penelope	promoUK	Q28106837	8000602	
+553	European Golden Plover	Pluvialis apricaria	promoUK	Q21148	2480332	
+554	European Greenfinch	Chloris chloris	promoUK	Q27075785	5845582	
+555	European Shag	Gulosus aristotelis	promoUK	Q83020448	10943800	
+556	European Stonechat	Saxicola rubicola	promoUK	Q838665	4408759	
+557	Garden Warbler	Sylvia borin	promoUK	Q202478	2492942	
+558	Lesser Spotted Woodpecker	Dryobates minor	promoUK	Q184518	9015784|2477950	
+559	Manx Shearwater	Puffinus puffinus	promoUK	Q208405	5229380	
+560	Marsh Warbler	Acrocephalus palustris	promoUK	Q210422	2493136	
+561	Meadow Pipit	Anthus pratensis	promoUK	Q26956	2490266	
+562	Ruddy Turnstone	Arenaria interpres	promoUK	Q26892	2481776	
+563	Sand Martin	Riparia riparia	promoUK	Q25909	2489160	
+564	Sandwich Tern	Thalasseus sandvicensis	promoUK	Q27547	2481240	
+565	Song Thrush	Turdus philomelos	promoUK	Q26349	7901064	
+566	Tawny Owl	Strix aluco	promoUK	Q25756	9282206	
+567	Tundra Swan	Cygnus columbianus	promoUK	Q26603	2498338	
+568	Western Capercaillie	Tetrao urogallus	promoUK	Q129059	2473577	
+569	Western Jackdaw	Coloeus monedula	promoUK	Q25345384	6100954	
+570	Western Yellow Wagtail	Motacilla flava	promoUK	Q25984	9701857	
+571	Whooper Swan	Cygnus cygnus	promoUK	Q25612	2498347	
+572	Willow Warbler	Phylloscopus trochilus	promoUK	Q27239	2493052	
+573	Acadian Flycatcher	Empidonax virescens	promoUS	Q252175	2482802	
+574	American Cliff Swallow	Petrochelidon pyrrhonota	promoUS	Q1591775	2489169	
+575	American Wigeon	Mareca americana	promoUS	Q28106685	2498155	
+576	Black Rosy Finch	Leucosticte atrata	promoUS	Q1305251	2494372	
+577	Black-and-White Warbler	Mniotilta varia	promoUS	Q669888	2489613	
+578	Blue-Winged Teal	Spatula discors	promoUS	Q28106778	9422220	
+579	Boat-Tailed Grackle	Quiscalus major	promoUS	Q1589368	2484133	
+580	Brown Creeper	Certhia americana	promoUS	Q490294	9581157	
+581	Brown Thrasher	Toxostoma rufum	promoUS	Q928134	5231694	
+582	Cactus Wren	Campylorhynchus brunneicapillus	promoUS	Q969006	5231474	
+583	California Scrub-Jay	Aphelocoma californica	promoUS	Q848772	2482414	
+584	Eastern Meadowlark	Sturnella magna	promoUS	Q1589550	2484254	
+585	Eastern Whip-Poor-Will	Antrostomus vociferus	promoUS	Q1268205	6101178	
+586	Laughing Gull	Leucophaeus atricilla	promoUS	Q528764	6065844	
+587	Lesser Prairie-Chicken	Tympanuchus pallidicinctus	promoUS	Q19551	2473529	
+588	Mountain Quail	Oreortyx pictus	promoUS	Q594810	2474320	
+589	Phainopepla	Phainopepla nitens	promoUS	Q1188364	2492885	
+590	Prairie Falcon	Falco mexicanus	promoUS	Q844234	2481000	
+591	Purple Finch	Haemorhous purpureus	promoUS	Q27075782	7804446	
+592	Pyrrhuloxia	Cardinalis sinuatus	promoUS	Q166985	2490405	
+593	Scarlet Tanager	Piranga olivacea	promoUS	Q1193366	2488517	
+594	Surfbird	Calidris virgata	promoUS	Q28070835	7964835	
+595	Virginia Rail	Rallus limicola	promoUS	Q747837	2474825	
+596	Western Screech-Owl	Megascops kennicottii	promoUS	Q1264818	2497341	
+597	Yellow-Billed Magpie	Pica nuttallii	promoUS	Q1144421	5229489	
+598	Altamira Oriole	Icterus gularis	americas	Q1300686	5229893	
+599	Amazon Kingfisher	Chloroceryle amazona	americas	Q456421	2475482	
+600	Amazonian Parrotlet	Nannopsittaca dachilleae	americas	Q1269126	2479405	
+601	American Flamingo	Phoenicopterus ruber	americas	Q208004	9691034	
+602	American Golden-Plover	Pluvialis dominica	americas	Q216836	2480328	
+603	Andean Cock-of-the-Rock	Rupicola peruvianus	americas	Q490393	5230374	
+604	Andean Condor	Vultur gryphus	americas	Q170598	2481907	
+605	Antioquia Brushfinch	Atlapetes blancae	americas	Q580894	5788834	
+606	Bananaquit	Coereba flaveola	americas	Q228125	2493744	
+607	Barred Antshrike	Thamnophilus doliatus	americas	Q863581	5959208	
+608	Bat Falcon	Falco rufigularis	americas	Q844220	2481033	
+609	Black Rail	Laterallus jamaicensis	americas	Q1268977	2474590	
+610	Blue-Black Grassquit	Volatinia jacarina	americas	Q1099397	2491741	
+611	Blue-Footed Booby	Sula nebouxii	americas	Q457267	2480978	
+612	Blue-Grey Tanager	Thraupis episcopus	americas	Q883102	2488602	
+613	Blue-Headed Parrot	Pionus menstruus	americas	Q641947	2479902	
+614	Blue-and-Yellow Macaw	Ara ararauna	americas	Q205477	5959231	
+615	Boat-Billed Heron	Cochlearius cochlearius	americas	Q210341	2480833	
+616	Brazilian Merganser	Mergus octosetaceus	americas	Q907237	5232480	
+617	Brazilian Teal	Amazonetta brasiliensis	americas	Q456423	2498411	
+618	Chiloé Wigeon	Mareca sibilatrix	americas	Q28106921	9508460	
+619	Clay-Colored Thrush	Turdus grayi	americas	Q551736	2490716	
+620	Cocoi Heron	Ardea cocoi	americas	Q911449	2480951	
+621	Common Pauraque	Nyctidromus albicollis	americas	Q1122212	2496990	
+622	Correndera Pipit	Anthus correndera	americas	Q1589993	2490261	
+623	Crested Oropendola	Psarocolius decumanus	americas	Q906518	2484217	
+624	Elegant Trogon	Trogon elegans	americas	Q632823	2496637	
+625	Ferruginous Pygmy-Owl	Glaucidium brasilianum	americas	Q518608	5232118	
+626	Firewood-Gatherer	Anumbius annumbi	americas	Q1082127	2485086	
+627	Golden-Headed Manakin	Ceratopipra erythrocephala	americas	Q27075189	8381098	
+628	Grassland Sparrow	Ammodramus humeralis	americas	Q3314713	2491303	
+629	Great Curassow	Crax rubra	americas	Q572638	2482168	
+630	Great Kiskadee	Pitangus sulphuratus	americas	Q202804	2482755	
+631	Great Potoo	Nyctibius grandis	americas	Q1262284	2496801	
+632	Great-Tailed Grackle	Quiscalus mexicanus	americas	Q1234856	2484142	
+633	Greater Rhea	Rhea americana	americas	Q192044	2495165	
+634	Harpy Eagle	Harpia harpyja	americas	Q53745	2480516	
+635	Hoatzin	Opisthocomus hoazin	americas	Q188660	2496202	
+636	Hooded Siskin	Spinus magellanicus	americas	Q27075872	7341745	
+637	Horned Guan	Oreophasis derbianus	americas	Q147327	2482289	
+638	Inca Tern	Larosterna inca	americas	Q839862	2481125	
+639	Jabiru	Jabiru mycteria	americas	Q17970	2481953	
+640	Keel-Billed Toucan	Ramphastos sulfuratus	americas	Q47501	2478771	
+641	King Vulture	Sarcoramphus papa	americas	Q192705	2481923	
+642	Least Seedsnipe	Thinocorus rumicivorus	americas	Q1259564	2480961	
+643	Limpkin	Aramus guarauna	americas	Q725276	2474337	
+644	Lineated Woodpecker	Dryocopus lineatus	americas	Q1269603	5228831	
+645	Little Blue Heron	Egretta caerulea	americas	Q371028	2480894	
+646	Little Tinamou	Crypturellus soui	americas	Q609761	2477507	
+647	Long-Wattled Umbrellabird	Cephalopterus penduliger	americas	Q908238	5959195	
+648	Magnificent Frigatebird	Fregata magnificens	americas	Q647512	2480189	
+649	Marsh Seedeater	Sporophila palustris	americas	Q2669208	2491342	
+650	Monk Parakeet	Myiopsitta monachus	americas	Q724987	2479407	
+651	Muscovy Duck	Cairina moschata	americas	Q242851	2498283	
+652	Nanday Parakeet	Aratinga nenday	americas	Q27074973	8257325	
+653	Neotropic Cormorant	Nannopterum brasilianum	americas	Q117254632		no GBIF taxon ID on the item
+654	Ocellated Turkey	Meleagris ocellata	americas	Q94601	5227755	
+655	Oilbird	Steatornis caripensis	americas	Q213785	2497150	
+656	Orange-Breasted Bunting	Passerina leclancherii	americas	Q1049605	5230870	
+657	Orinoco Goose	Neochen jubata	americas	Q905268	2498320	
+658	Paradise Tanager	Tangara chilensis	americas	Q1543890	2488217	
+659	Peruvian Sierra-Finch	Phrygilus punensis	americas	Q843305	5231100	
+660	Plain Chachalaca	Ortalis vetula	americas	Q772929	5229429	
+661	Red-Billed Scythebill	Campylorhamphus trochilirostris	americas	Q1078618	2485917	
+662	Red-Breasted Meadowlark	Leistes militaris	americas	Q28919173	4846744	
+663	Red-Crested Cardinal	Paroaria coronata	americas	Q720526	2492081	
+664	Red-Headed Barbet	Eubucco bourcierii	americas	Q490209	2478979	
+665	Red-Legged Seriema	Cariama cristata	americas	Q903662	5228133	
+666	Resplendent Quetzal	Pharomachrus mocinno	americas	Q459267	2496723	
+667	Roadside Hawk	Rupornis magnirostris	americas	Q426708	5844398	
+668	Ruddy Ground Dove	Columbina talpacoti	americas	Q1386698	2495858	
+669	Rufescent Tiger-Heron	Tigrisoma lineatum	americas	Q333239	2480869	
+670	Rufous Hornero	Furnarius rufus	americas	Q852731	2485821	
+671	Rufous-Collared Sparrow	Zonotrichia capensis	americas	Q587505	5231103	
+672	Rufous-Naped Wren	Campylorhynchus rufinucha	americas	Q63911	5231482	
+673	Savanna Hawk	Buteogallus meridionalis	americas	Q600791	2480655	
+674	Scarlet Ibis	Eudocimus ruber	americas	Q467996	5229204	
+675	Scarlet Macaw	Ara macao	americas	Q243761	5959227	
+676	Screaming Piha	Lipaugus vociferans	americas	Q1067401	2486506	
+677	Shiny Cowbird	Molothrus bonariensis	americas	Q1586890	2484396	
+678	Smooth-Billed Ani	Crotophaga ani	americas	Q256046	2496209	
+679	Snowy Albatross	Diomedea exulans	americas	Q208682	5229302	
+680	Southern Lapwing	Vanellus chilensis	americas	Q855348	5229146	
+681	Southern Rough-Winged Swallow	Stelgidopteryx ruficollis	americas	Q2718656	2489203	
+682	Southern Screamer	Chauna torquata	americas	Q602961	5959222	
+683	Spectacled Owl	Pulsatrix perspicillata	americas	Q911908	2497878	
+684	Spotted Nothura	Nothura maculosa	americas	Q847190	2477600	
+685	Spotted Puffbird	Bucco tamatia	americas	Q1276054	5228270	
+686	Squirrel Cuckoo	Piaya cayana	americas	Q1270495	2496432	
+687	Strange-Tailed Tyrant	Alectrurus risora	americas	Q1272664	2483239	
+688	Sun Parakeet	Aratinga solstitialis	americas	Q225039	2479158	
+689	Sunbittern	Eurypyga helias	americas	Q601107	2474332	
+690	Sungrebe	Heliornis fulica	americas	Q1086846	2474343	
+691	Titicaca Grebe	Rollandia microptera	americas	Q933705	5229425	
+692	Toco Toucan	Ramphastos toco	americas	Q376038	2478765	
+693	Tropical Kingbird	Tyrannus melancholicus	americas	Q1273578	5229662	
+694	Tropical Parula	Setophaga pitiayumi	americas	Q27075912	7341895	
+695	Tropical Royal Flycatcher	Onychorhynchus coronatus	americas	Q81901857	2483680	
+696	Turquoise-Browed Motmot	Eumomota superciliosa	americas	Q922754	2475276	
+697	Ultramarine Grosbeak	Cyanoloxia brissonii	americas	Q28837198	9555348	
+698	Vampire Ground-Finch	Geospiza septentrionalis	americas	Q55118761	9029445	
+699	Variable Seedeater	Sporophila corvina	americas	Q3121257	2491356	
+700	Verdin	Auriparus flaviceps	americas	Q1300274	2487397	
+701	Vermilion Flycatcher	Pyrocephalus rubinus	americas	Q572657	2483647	
+702	Wattled Jacana	Jacana jacana	americas	Q856201	2481846	
+703	Western Rockhopper Penguin	Eudyptes chrysocome	americas	Q688641	2481635	
+704	White-Browed Tit-Spinetail	Leptasthenura xenothorax	americas	Q1270671	2485155	
+705	White-Throated Magpie-Jay	Cyanocorax formosus	americas	Q28823117	10936638	
+706	White-Tipped Dove	Leptotila verreauxi	americas	Q1066498	2496060	
+707	Yellow Warbler	Setophaga petechia	americas	Q21962227	7341834	
+708	Yellow-Headed Caracara	Daptrius chimachima	americas	Q28484	2481066	
+2000	Amethyst Woodstar	Calliphlox amethystina	americas	Q694749	2476373	
+2001	Bee Hummingbird	Mellisuga helenae	americas	Q213036	5228500	
+2002	Blue-Tufted Starthroat	Heliomaster furcifer	americas	Q591388	2476998	
+2003	Fiery-Throated Hummingbird	Panterpe insignis	americas	Q963376	2476164	
+2004	Oasis Hummingbird	Rhodopis vesper	americas	Q593018	5228589	
+2005	Short-Tailed Woodstar	Myrmia micrura	americas	Q678454	2476987	
+2006	Stripe-Breasted Starthroat	Heliomaster squamosus	americas	Q839013	2476993	
+2007	White-Bellied Woodstar	Chaetocercus mulsant	americas	Q1265206	5788533	
+2008	Long-Tailed Sylph	Aglaiocercus kingii	americas	Q432073	2476388	
+2009	Marvelous Spatuletail	Loddigesia mirabilis	americas	Q544000	5228461	
+2010	Red-Tailed Comet	Sappho sparganurus	americas	Q589093	2476104	
+2011	Rufous-Crested Coquette	Lophornis delattrei	americas	Q199087	2477005	
+2012	Shining Sunbeam	Aglaeactis cupripennis	americas	Q1271890	2476308	
+2013	Speckled Hummingbird	Adelomyia melanogenys	americas	Q503619	2476168	
+2014	Sword-Billed Hummingbird	Ensifera ensifera	americas	Q385548	2476884	
+2015	White-Booted Racket-Tail	Ocreatus underwoodii	americas	Q1077059	2476351	
+2016	Cinnamon Hummingbird	Amazilia rutila	americas	Q204066	2476417	
+2017	Crowned Woodnymph	Thalurania colombica	americas	Q15707884	2476528	
+2018	Gilded Hummingbird	Hylocharis chrysura	americas	Q1273179	5228562	
+2019	Purple-Crowned Plovercrest	Stephanoxis loddigesii	americas	Q17630679	8414477	
+2020	Rufous-Tailed Hummingbird	Amazilia tzacatl	americas	Q901824	2476441	
+2021	Snowcap	Microchera albocoronata	americas	Q524681	5228586	
+2022	Swallow-Tailed Hummingbird	Eupetomena macroura	americas	Q906894	2476667	
+2023	Violet Sabrewing	Campylopterus hemileucurus	americas	Q1130092	2476133	
+2024	Black-Eared Fairy	Heliothryx auritus	americas	Q521821	2476220	
+2025	Black-Throated Mango	Anthracothorax nigricollis	americas	Q998729	2476718	
+2026	Horned Sungem	Heliactin bilophus	americas	Q774363	2476794	
+2027	Hyacinth Visorbearer	Augastes scutatus	americas	Q1039427	2476272	
+2028	Jamaican Mango	Anthracothorax mango	americas	Q549247	2476713	
+2029	Purple-Throated Carib	Eulampis jugularis	americas	Q784919	2476398	
+2030	Ruby-Topaz Hummingbird	Chrysolampis mosquitus	americas	Q1072367	2476346	
+2031	Sparkling Violetear	Colibri coruscans	americas	Q929489	5228474	
+2032	Crimson Topaz	Topaza pella	americas	Q1074470	5228596	
+2033	Long-Billed Hermit	Phaethornis longirostris	americas	Q1055821	2476621	
+2034	Minute Hermit	Phaethornis idaliae	americas	Q1270116	2476606	
+2035	Rufous-Breasted Hermit	Glaucis hirsutus	americas	Q1266303	2476892	
+2036	Saw-Billed Hermit	Ramphodon naevius	americas	Q836998	2476217	
+2037	Stripe-Throated Hermit	Phaethornis striigularis	americas	Q875964	2476600	
+2038	White-Necked Jacobin	Florisuga mellivora	americas	Q1084570	2476195	
+2039	White-Tipped Sicklebill	Eutoxeres aquila	americas	Q358469	2476380	

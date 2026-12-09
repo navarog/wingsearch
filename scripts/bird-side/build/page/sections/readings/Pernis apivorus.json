@@ -1,0 +1,1091 @@
+{
+ "about": "A second reader’s verdict on every line, note, title and name of a page in sections. Each reading is held to the very words read: “key_sha256” is the SHA-256 of the line, then “ ⟵ ”, then the words it rests on joined by “ ¦ ” (sections.reading_key); the generator makes those words anew from the pinned sources and looks the hash up. “rests_on” names where those words stand. The grounds themselves are not kept (they may be sentences of Wikipedia’s); a reader’s note is kept with any row of five words or more of such a sentence cut short. Written by tools/sections_readings.py.",
+ "readings": [
+  {
+   "bird": "Pernis apivorus",
+   "fact": "lead1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "This bird of prey is a specialist. It lives mainly on wasps and hornets: on their larvae and on their nests.",
+   "key_sha256": "0e77936ac21d9125ff06eb30639ae28caf4b4c04286d050ce1c9fba4ee17aec0",
+   "note": "Grounds: 'specialist feeder, living […]' and 'insectivorous bird of prey'. The hedge 'mainly' is kept, and leaving out the other prey is allowed.",
+   "rests_on": [
+    "wp:Feeding/p1/s1",
+    "wp:lead/p1/s1"
+   ]
+  },
+  {
+   "bird": "Pernis apivorus",
+   "fact": "lead2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A great deal of its time is passed on the forest floor, digging out wasp nests.",
+   "key_sha256": "9e249a92223436e8164dbd5f6961d3921664bc272e86f00e50af750792e9b801",
+   "note": "'Spends large amounts […]' is fairly put as 'a great deal of its time ... digging out wasp nests'.",
+   "rests_on": [
+    "wp:Feeding/p1/s3"
+   ]
+  },
+  {
+   "bird": "Pernis apivorus",
+   "fact": "lead2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its toes and its claws are long, and suited to raking and to digging.",
+   "key_sha256": "f9cace833896766d1b67a08515aaa73dc002ce543a0743009af064683ab3d453",
+   "note": "Grounds: 'long toes and […]'.",
+   "rests_on": [
+    "wp:Feeding/p1/s4"
+   ]
+  },
+  {
+   "bird": "Pernis apivorus",
+   "fact": "lead3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The feathers on its head are like scales, and are thought to protect it when its prey stings.",
+   "key_sha256": "8c9917bfcb200f82abcc1a3f6310ca43f3e0abec828c039e43f0dd07e8f075ce",
+   "note": "Grounds: 'scale-like feathering […]'. The hedge 'thought to' is kept.",
+   "rests_on": [
+    "wp:Feeding/p1/s4"
+   ]
+  },
+  {
+   "bird": "Pernis apivorus",
+   "fact": "lead3b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A chemical in the feathers of honey buzzards is thought to keep wasps from attacking them.",
+   "key_sha256": "545bc6473ea7d80a91c4c1537c27e8ad1e6dfd2fd54a66109fe2b5b8536e59fb",
+   "note": "Grounds: 'thought to have […]'. The hedge is kept and the sense is the same.",
+   "rests_on": [
+    "wp:Feeding/p1/s5"
+   ]
+  },
+  {
+   "bird": "Pernis apivorus",
+   "fact": "len",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "How long: 52–60 cm",
+   "key_sha256": "bef7435688dc3bb98a4f9f7bede312387ed5f4a677d5eebb7e1bc8c07da79fdb",
+   "note": "Grounds: '52–60 cm […]'. The number, unit and name match.",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Pernis apivorus",
+   "fact": "span",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wings spread: 130–150 cm",
+   "key_sha256": "80e6d1ccf039e59d76ad21fcf7a0af5192b161a503522e96886c367f6444e2b4",
+   "note": "Grounds: 'a 130–150 […]'. 'Wings spread' names the wingspan.",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Pernis apivorus",
+   "fact": "weight",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "How heavy: 440–1,050 g",
+   "key_sha256": "d27630ae73aba06f40c38f12b05c69ca05cd2ec7791546755a7bd2500f5ef7e9",
+   "note": "Grounds: 'at 440–1050 g'. The span and unit match.",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Pernis apivorus",
+   "fact": "sex1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Male and female differ in their feathers, and among big birds of prey that is unusual. His head is blue-grey, hers is brown.",
+   "key_sha256": "9f9e528a55dc14026468e1bc2a557f9e7c5fb3af8210bf5cbb4405a648647611",
+   "note": "Grounds: 'sexes can be […]'.",
+   "rests_on": [
+    "wp:Description/p1/s4"
+   ]
+  },
+  {
+   "bird": "Pernis apivorus",
+   "fact": "sex1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "She is a little bigger than he is, and darker.",
+   "key_sha256": "a7b2224a7fbdc8e181276f877a9c122c159fc3c36fbaf1397c6433ac80392a57",
+   "note": "Grounds: 'The female is […]'.",
+   "rests_on": [
+    "wp:Description/p1/s5"
+   ]
+  },
+  {
+   "bird": "Pernis apivorus",
+   "fact": "food1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1899 book: in summer its chief food is wasps, wild bees and their larvae. Other insects are eaten too, and now and then birds, mice and other small mammals, slugs, worms and caterpillars.",
+   "key_sha256": "b04f79152b5ab39976fa9029e550e33fad4305427cf908888bd3af2ad4368bff",
+   "note": "Matches 'Wasps, wild bees and their larvæ form the principal food of this species in summer… occasionally, birds, mice and other small mammals, slugs, worms and caterpillars'. Saunders 1899 is correctly named.",
+   "rests_on": [
+    "food5"
+   ]
+  },
+  {
+   "bird": "Pernis apivorus",
+   "fact": "hornet1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "No other predator in Europe is known to take the Asian hornet, an invasive hornet.",
+   "key_sha256": "092ea1681876e63d6bf8307dc5102d31437c03758da83b80ad9fb8b79bd4737d",
+   "note": "Rewords 'the only known […]' and keeps the 'known' hedge.",
+   "rests_on": [
+    "wp:Feeding/p1/s2"
+   ]
+  },
+  {
+   "bird": "Pernis apivorus",
+   "fact": "clutch",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Eggs in a clutch: usually 2 eggs",
+   "key_sha256": "b4fcf2d458a142b6b91248c4b972c05633257da1405cc76d5fdacb490ea5ad17",
+   "note": "'usually 2' matches 'typically consists of […]'. Leaving out 'less often one […]' is an omission, not a fault.",
+   "rests_on": [
+    "wp:Breeding/p1/s3"
+   ]
+  },
+  {
+   "bird": "Pernis apivorus",
+   "fact": "eggs1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1899 book: the eggs are round and glossy, creamy-white, blotched and often deeply stained with rich brown or red. They are laid in June.",
+   "key_sha256": "192f943b3907dacbc163f9f68a2bd0ed0ff123895464548cd04b018d7d44d143",
+   "note": "Matches 'round and glossy… laid in June… creamy-white, blotched and often deeply suffused with rich brown or red'. 'Stained' is a plain word for 'suffused', and the hedge 'often' is kept.",
+   "rests_on": [
+    "nest4"
+   ]
+  },
+  {
+   "bird": "Pernis apivorus",
+   "fact": "nest1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1899 book: the nest usually rests on what is left of some other large bird’s old one, often in the main fork of an oak or a beech. It is well lined with fresh beech twigs and leaves.",
+   "key_sha256": "321114ca46e2fc9fe73bebbd0ee3a71a1fb861f7d290075bde25a80eda334021",
+   "note": "'usually placed upon the remains of the former abode of some other large bird, and often in the main fork of an oak or a beech, is well lined… with fresh twigs and leaves of the latter'. 'The latter' is the beech, so 'beech twigs' is carried.",
+   "rests_on": [
+    "nest3"
+   ]
+  },
+  {
+   "bird": "Pernis apivorus",
+   "fact": "fly1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its neck looks long and its head small, and it soars on flat wings.",
+   "key_sha256": "e251f1a02fc80963383572e69d31228922a8bfb05e07e68f6d90bde4d383de4e",
+   "note": "Same as 'appears long-necked […]'. The line keeps 'looks' for 'appears'.",
+   "rests_on": [
+    "wp:Description/p1/s2"
+   ]
+  },
+  {
+   "bird": "Pernis apivorus",
+   "fact": "disp1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It is easily overlooked, but not in spring: its mating display then includes clapping of the wings.",
+   "key_sha256": "dc46de44184a3ae110bdeb8a94e7a3096ef2fa75fcdee8dde8e333b636d50ca4",
+   "note": "'inconspicuous except in […]' is fairly rendered.",
+   "rests_on": [
+    "wp:Breeding/p1/s1"
+   ]
+  },
+  {
+   "bird": "Pernis apivorus",
+   "fact": "voice1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1899 book: the cry, a shrill “kee”, is seldom heard except from the young.",
+   "key_sha256": "eefdde366589d6fce5b106e153dc94ba565c739df914fc9995eb620ac99216d4",
+   "note": "Matches 'The cry, seldom uttered except by the young, is a shrill kee'.",
+   "rests_on": [
+    "voice1"
+   ]
+  },
+  {
+   "bird": "Pernis apivorus",
+   "fact": "map4w",
+   "kind": "say",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "a ruling of the map’s owner (7 Dec 2026): a land that a book calls rare for the bird is filled; rare is not a straggler",
+   "key_sha256": "26cbca29df73b0dea6da5408bf20dd2caa0b43e111b101dfd7758e0cebf53c32",
+   "note": "The grounds give only the book's words 'where it becomes rare, as it is also in China and Japan'. They do not carry the claimed 7 Dec 2026 ruling of the map's owner, which is also not among the rulings I was given, so the line states a rule its grounds do not show.",
+   "rests_on": [
+    "range5"
+   ]
+  },
+  {
+   "bird": "Pernis apivorus",
+   "fact": "which",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Europe is filled whole, though the book makes the bird a summer visitor to its wooded districts between 43° N. and about the Arctic circle. Russia in Asia is filled whole for the book’s “Eastern Siberia”.",
+   "key_sha256": "d97a5bf94e5f8114c07523eabe84ae94404f3aa309d07a58bd065fc395eeecdc",
+   "note": "The note matches the map line 'Lives: Europe… Russia (in Asia)' and the legend's 'Eastern Siberia'. The book's 'annual summer-visitor to those wooded districts of Europe which lie between 43° N. lat. and the Arctic circle' and 'even a little beyond, the Arctic circle' carry 'about the Arctic circle'.",
+   "rests_on": [
+    "food1",
+    "food2",
+    "habitat1",
+    "range5"
+   ]
+  },
+  {
+   "bird": "Pernis apivorus",
+   "fact": "rng1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It breeds in Europe and in the west of Asia, and it winters in Africa. Its vast range takes in most of Europe, western Russia, the south-west of Siberia, Kazakhstan, and Africa south of the Sahara.",
+   "key_sha256": "f339f619c8bb49220d32bf0772622bbd5896b58c7e446b38c6d9dc766bf7b313",
+   "note": "Matches 'breeding in Europe […]' and the range 'including most of […]'. The estimated area figure is left out, and 'vast' is the source's own word.",
+   "rests_on": [
+    "wp:lead/p1/s1",
+    "wp:Distribution_and_habitat/p1/s1"
+   ]
+  },
+  {
+   "bird": "Pernis apivorus",
+   "fact": "rng1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Just where it ends in the east is not yet known; near Tomsk, Novosibirsk and Barnaul, it is thought.",
+   "key_sha256": "86127883b3937e847566ce91bcab5ab00c7ea162002519b94934d3be55d72570",
+   "note": "Matches 'not yet known […]'. The hedge 'it is thought' is kept.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s3"
+   ]
+  },
+  {
+   "bird": "Pernis apivorus",
+   "fact": "mig1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It keeps away from wide stretches of water that it cannot soar over. So great numbers cross the Mediterranean Sea where it is narrowest, as at the Strait of Gibraltar and the Bosphorus.",
+   "key_sha256": "2599695feb0f7607075ef9ba2e6ce9e945b23e19f562a340a9435d9b94b72609",
+   "note": "Matches 'avoids large expanses […]' and 'crossing the Mediterranean […] Bosphorus'. Naming only some of the examples, with 'as at', is fine.",
+   "rests_on": [
+    "wp:Movements/p1/s2",
+    "wp:Movements/p1/s3"
+   ]
+  },
+  {
+   "bird": "Pernis apivorus",
+   "fact": "hab1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It turns up in many kinds of country, but as a rule likes woodland best, plantations of foreign trees included.",
+   "key_sha256": "23e1201559cd0184d275c0606a775cedf491e05d4f914d0f16346bb3246f145c",
+   "note": "Matches 'seen in a […]'. 'As a rule' keeps the 'generally'.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s4"
+   ]
+  },
+  {
+   "bird": "Pernis apivorus",
+   "fact": "con1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In the United Kingdom it is scarce, though its numbers are going up. It is secretive while breeding, and so hard to count; a survey was made in 2020 and 2021.",
+   "key_sha256": "dc00e9151c0c9645164d8115b0f7d25a6428ea48cb97ba0b44f0153c750c9a5f",
+   "note": "Matches 'scarce in the […]' and 'secretive behaviour while […]'.",
+   "rests_on": [
+    "wp:Status_in_Britain/p1/s1",
+    "wp:Status_in_Britain/p1/s2"
+   ]
+  },
+  {
+   "bird": "Pernis apivorus",
+   "fact": "found",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Breeding pairs the survey found: 109 pairs",
+   "key_sha256": "31e8dec38164bd03df7e5eaa25c81251e5de7f91a3154c521132c3d4e6471377",
+   "note": "Matches 'a dedicated survey […]'.",
+   "rests_on": [
+    "wp:Status_in_Britain/p1/s2"
+   ]
+  },
+  {
+   "bird": "Pernis apivorus",
+   "fact": "all",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Pairs expected in all, roughly: 130–150 pairs",
+   "key_sha256": "b4b0c3cb3cea373589fa3ad3398764bd0aed1b125f45d4c5e8d125b26f5528ea",
+   "note": "Matches 'the expected total […]'. The words 'expected' and 'roughly' keep the hedge.",
+   "rests_on": [
+    "wp:Status_in_Britain/p1/s2"
+   ]
+  },
+  {
+   "bird": "Pernis apivorus",
+   "fact": "law1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A law of 1981 protects it there. The authorities generally keep its nests secret, to guard against disturbance and egg thieves.",
+   "key_sha256": "1402c8376e99572487955956fba8485208285460ef816500fa7d041bc5065927",
+   "note": "Matches 'protected as a […]'. 'There' points to the United Kingdom, which the grounds name.",
+   "rests_on": [
+    "wp:Status_in_Britain/p1/s4",
+    "wp:Status_in_Britain/p1/s1"
+   ]
+  },
+  {
+   "bird": "Pernis apivorus",
+   "fact": "ff1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It migrates a long way. Going south, it finds the way by magnetic orientation; grown birds also go by landmarks they remember, such as rivers and mountain ranges.",
+   "key_sha256": "ee1b002846f60c4811d142263e8df47df35e44124740315083b509abbb8c4e40",
+   "note": "Matches 'long-distance migrant, relies on magnetic […] ... mountain ranges and rivers'.",
+   "rests_on": [
+    "wp:Movements/p1/s1"
+   ]
+  },
+  {
+   "bird": "Pernis apivorus",
+   "fact": "ff2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A young honey buzzard’s plumage is like a common buzzard’s. The likeness may have come about as partial protection from goshawks, which are probably warier of attacking the common buzzard: its bill and talons are stronger.",
+   "key_sha256": "8ee2969eb8c72cf85afcb10747b59f2eadf0bf4989fe078eadb20236945ec4d0",
+   "note": "Matches 'may have arisen […]' and 'likely to be […]'. Both hedges are kept.",
+   "rests_on": [
+    "wp:Mimicry/p1/s1",
+    "wp:Mimicry/p1/s2",
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Pernis apivorus",
+   "fact": "ff3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1899 book: about 1860 it became known that several pairs came to the New Forest every year. Collectors would soon pay £5 for a couple of well-marked eggs, and nearly £40 for a pair of old birds with their nestlings.",
+   "key_sha256": "f2e6d043f90caa0bfe03a592d2ad387c1edc261ce92eebf6f07586f9e22afd69",
+   "note": "The 1899 Saunders text says \"About 1860 … several pairs annually resorted to the New Forest\", that £5 \"soon became the standard price\" collectors would pay for \"a couple of well-marked eggs\", and that \"nearly £40 were given for a pair of old birds with their nestlings\".",
+   "rests_on": [
+    "nest2"
+   ]
+  },
+  {
+   "bird": "Pernis apivorus",
+   "fact": "ff3b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "By about 1870, the book says, most of the birds had been killed.",
+   "key_sha256": "1e51c632ae3305c4f5e11d053263e464a421f03659bc3b2dff49d1bbe50fb9be",
+   "note": "The book says \"By about 1870 most of the birds had been killed\"; the line keeps the hedge \"about\" and the word \"most\".",
+   "rests_on": [
+    "range3"
+   ]
+  },
+  {
+   "bird": "Pernis apivorus",
+   "fact": "nam1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Apivorus, in its scientific name, is Latin for “bee-eating”. Pernis goes back to pernes, a word Aristotle used of a bird of prey.",
+   "key_sha256": "ccec8986695802f6fd78a00df5dacf3029dd3bbb2ec7177e499932d2c7a2e952",
+   "note": "The article says the name comes from \"Ancient Greek […]'\".",
+   "rests_on": [
+    "wp:Etymology/p1/s1"
+   ]
+  },
+  {
+   "bird": "Pernis apivorus",
+   "fact": "nam2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "“Pern” and “common pern” were names sometimes given to it in the 1800s. They were made from its scientific name.",
+   "key_sha256": "8108dfa0fd20a1de812c204f2db3a1175bb2b09702f028504589ac900ff0afad",
+   "note": "The article says \"In the 19 […]\".",
+   "rests_on": [
+    "wp:Etymology/p2/s1"
+   ]
+  },
+  {
+   "bird": "Pernis apivorus",
+   "fact": "nam4",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The true buzzards, of the genus Buteo, are not its nearest relatives: its own genus, Pernis, is closer kin to certain kites.",
+   "key_sha256": "a107bfae713b9564216c7d81e9718f8cabde92999d1a208eb111bddd66699820",
+   "note": "The article says \"The genus is […]\"; \"certain kites\" is a plainer way of saying this.",
+   "rests_on": [
+    "wp:Taxonomy/p2/s3",
+    "wp:Taxonomy/p2/s1"
+   ]
+  },
+  {
+   "bird": "Pernis apivorus",
+   "fact": "note-1",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "Beside a common buzzard it is longer, and longer in the wing, yet not so heavy in the body.",
+   "key_sha256": "26160b61213f4987b9019b8dff05088b98d083f842e4fa00e19893e9418288ad",
+   "note": "Compared with the common buzzard, the article calls it \"longer and longer winged … but … not as heavy […]\".",
+   "rests_on": [
+    "wp:Description/p1/s1",
+    "number1",
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Pernis apivorus",
+   "fact": "note-2",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "A beetle stands for “insects”, and a rat for “small mammals”. All four words are an 1899 book’s.",
+   "key_sha256": "6ba933f6a02d61887d71f111ff20326e9dc0cb619a5188e0468e4ec69551c02d",
+   "note": "The pictures are a flying beetle under \"insects\" and a rat under \"small mammals\". The words larvæ, insects, small mammals and caterpillars all stand in Saunders 1899, p. 340.",
+   "rests_on": [
+    "food5",
+    "food5",
+    "food5",
+    "food5"
+   ]
+  },
+  {
+   "bird": "Pernis apivorus",
+   "fact": "note-3",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “between 43° N. lat. and the Arctic circle”, and the map does not draw it: limits told by a line of latitude and by the Arctic circle; the map draws whole areas and no such line.",
+   "key_sha256": "c810d9adeae941170883ce62bd0c7478d2f474b8d7a733da9da288cdbbe05486",
+   "note": "The book's words \"between 43° N. lat. and the Arctic circle\" are a limit given by a line of latitude and the Arctic circle, not a named area.",
+   "rests_on": [
+    "food1"
+   ]
+  },
+  {
+   "bird": "Pernis apivorus",
+   "fact": "note-4",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “to Bulgaria, Italy as far as the Adriatic, the Pyrenees, and the mountain forests of Northern Spain”, and the map does not draw it: limits (“to”, “as far as”): the book says how far south the bird is spread in summer.",
+   "key_sha256": "dd3c815221626f3f4d7fe9f5be69d628cd3be2a0abae137af41509c8f8c0d1f9",
+   "note": "The book's words \"Southward … distributed throughout Europe during the summer, to Bulgaria, Italy as far as the Adriatic …\" give limits of how far south the bird spreads in summer.",
+   "rests_on": [
+    "habitat1"
+   ]
+  },
+  {
+   "bird": "Pernis apivorus",
+   "fact": "note-5",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “throughout the Mediterranean basin”, and the map does not draw it: the basin of a sea, not an area of the map’s set; the book knows the bird there mainly on passage.",
+   "key_sha256": "eed03d013c13562e0d62b2523e5f6b6bcb94d2368d3296a1cc674f7c351291f7",
+   "note": "The book says \"throughout the Mediterranean basin, it is principally known on passage\"; \"mainly\" keeps the hedge \"principally\", and the basin of a sea is not an area of the map's set.",
+   "rests_on": [
+    "habitat1"
+   ]
+  },
+  {
+   "bird": "Pernis apivorus",
+   "fact": "note-6",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “traversing the Straits of Gibraltar from Morocco”, and the map does not draw it: a strait, and a direction (“from”): the book tells where the flocks cross on passage.",
+   "key_sha256": "0e22e7e587b367663c0a435d208334322315b71931f0eba689d1451eaa9cb138",
+   "note": "The book has 'traversing the Straits of Gibraltar from Morocco early in May and repassing in September'. That is a strait and a direction, and it says where flocks cross on passage.",
+   "rests_on": [
+    "habits1"
+   ]
+  },
+  {
+   "bird": "Pernis apivorus",
+   "fact": "note-7",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “through Turkestan”, and the map does not draw it: a direction (“eastward … through”), and no area of the map’s set has that name.",
+   "key_sha256": "f3d758872aeed900c8a804d9ce92ea506be7b8e562787f1ded99d06e1d96c40d",
+   "note": "'Eastward it can be traced through Turkestan to Eastern Siberia': this is a direction, and Turkestan is not a name in the map's set.",
+   "rests_on": [
+    "range5"
+   ]
+  },
+  {
+   "bird": "Pernis apivorus",
+   "fact": "note-8",
+   "kind": "note",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "The fills are from a book of 1899, but for Kazakhstan, which a sentence of Wikipedia’s names. The book calls the bird rare in Eastern Siberia, China and Japan; of these the lines below name only the south-west of Siberia. The first line below has the bird wintering in Africa; as winter lands the map fills only South Africa and Madagascar, which the book names.",
+   "key_sha256": "1d020e6f6fad04cdf438108342183ac03a72e87dbb2660ef2b592130aec6cac1",
+   "note": "Kazakhstan does come from the Wikipedia sentence, and the winter fills of South Africa and Madagascar match 'visits South Africa and Madagascar in winter'. But 'of these the lines below name only the south-west of Siberia' treats Wikipedia's 'southwestern Siberia' as one of the lands the book calls rare, and the book's land is 'Eastern Siberia', not the south-west.",
+   "rests_on": [
+    "habitat1",
+    "habits1",
+    "food4",
+    "range5",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:lead/p1/s1",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s3"
+   ]
+  },
+  {
+   "bird": "Pernis apivorus",
+   "fact": "map-1",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Europe” (a continent of the map’s set; it holds: Albania, Åland, Andorra, Austria, Belgium, Bulgaria, Bosnia and Herzegovina, Belarus, Switzerland, Czech Republic, Germany, Denmark, Balearic Islands, Spain (main part), Estonia, Finland, Corsica, France (main part), Faroe Islands, United Kingdom, Guernsey, Greece, Croatia, Hungary, Isle of Man, Ireland, Iceland, Italy, Jersey, Liechtenstein, Lithuania, Luxembourg, Latvia, Monaco, Moldova, North Macedonia, Malta, Montenegro, Netherlands (main part), Norway, Poland, Portugal (main part), Romania, Russia (in Europe), Kaliningrad, San Marino, Serbia, Slovakia, Slovenia, Sweden, Ukraine, Vatican City) is filled whole and listed under “Lives”, for these words of the book: “distributed throughout Europe during the summer”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "3b7d2e97cf9fe8b3434efabda54f33eee2482e213f6a61502a1ae69b00bfcb69",
+   "note": "'distributed throughout Europe during the summer' says the bird is found in Europe. Under the rule the whole area is filled even though the book says it is 'principally known on passage' in the Peninsula and the Mediterranean basin.",
+   "rests_on": [
+    "habitat1"
+   ]
+  },
+  {
+   "bird": "Pernis apivorus",
+   "fact": "map-2",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Tunisia” (a country of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “a regular migrant in Tunisia, less frequent in Egypt”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "dc6748341dee680b97f519f77eabdba9a2cc7c0e72b2432873f08643880844e1",
+   "note": "'the species is a regular migrant in Tunisia' says the bird is found there, which carries 'Lives'.",
+   "rests_on": [
+    "habits1"
+   ]
+  },
+  {
+   "bird": "Pernis apivorus",
+   "fact": "map-3",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Egypt” (a country of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “a regular migrant in Tunisia, less frequent in Egypt”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "11faf315da1dee9462b9fa8b0af458adc7d7fa6de978d385880532ccfaa67c82",
+   "note": "'less frequent in Egypt' still makes the bird a migrant found in Egypt, and the book does not call it a straggler there.",
+   "rests_on": [
+    "habits1"
+   ]
+  },
+  {
+   "bird": "Pernis apivorus",
+   "fact": "map-4",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Russia (in Asia)” (a subunit of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “Eastern Siberia, where it becomes rare, as it is also in China and Japan”. The legend’s word rests on: a ruling of the map’s owner (7 Dec 2026): a land that a book calls rare for the bird is filled; rare is not a straggler. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "6a2fb2c87f9d980f781ec11c5ec853aa578bf4271ee4dcb38acc8c4728d181c1",
+   "note": "'to Eastern Siberia, where it becomes rare' puts the bird in part of Russia in Asia. By the ruling of 7 Dec 2026 rare is filled, and the book means only the eastern part, which the rule allows.",
+   "rests_on": [
+    "range5"
+   ]
+  },
+  {
+   "bird": "Pernis apivorus",
+   "fact": "map-5",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “People's Republic of China” (a country of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “Eastern Siberia, where it becomes rare, as it is also in China and Japan”. The legend’s word rests on: a ruling of the map’s owner (7 Dec 2026): a land that a book calls rare for the bird is filled; rare is not a straggler. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "0ae6191ee35b4f38cd4d8ce5e6af4e9ffd8deab5928dfbe8d57e26d993e6312a",
+   "note": "'as it is also in China' calls the bird rare in China. The ruling of 7 Dec 2026 fills a land the book calls rare.",
+   "rests_on": [
+    "range5"
+   ]
+  },
+  {
+   "bird": "Pernis apivorus",
+   "fact": "map-6",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Japan” (a country of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “Eastern Siberia, where it becomes rare, as it is also in China and Japan”. The legend’s word rests on: a ruling of the map’s owner (7 Dec 2026): a land that a book calls rare for the bird is filled; rare is not a straggler. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "3d030a41595c57b888b185e1654ec01d4c5d45dfaf4ecf1a3704c3a63d06e296",
+   "note": "'as it is also in China and Japan' calls the bird rare in Japan, which the ruling of 7 Dec 2026 fills.",
+   "rests_on": [
+    "range5"
+   ]
+  },
+  {
+   "bird": "Pernis apivorus",
+   "fact": "map-7",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “South Africa” (a country of the map’s set) is filled whole and listed under “Winters”, for these words of the book: “visits South Africa and Madagascar in winter”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "cb4e1c27fcd8d1ea782ebf3d7b4af18d93d2acbef5cee0e8330c8d91615bd7c5",
+   "note": "'visits South Africa and Madagascar in winter' carries 'Winters'. In 1899 'South Africa' likely meant the wider southern region, which covers the country, so the area holds nothing the book's words leave out.",
+   "rests_on": [
+    "food4"
+   ]
+  },
+  {
+   "bird": "Pernis apivorus",
+   "fact": "map-8",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Madagascar” (a country of the map’s set) is filled whole and listed under “Winters”, for these words of the book: “visits South Africa and Madagascar in winter”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "7ee2f507a1cc7793b03a0f58ab14cc7140ae57a95b82b0758ebd489235432c01",
+   "note": "The 1899 book says the bird \"visits South Africa and Madagascar in winter\". That names Madagascar as a place where it spends the winter, which carries the \"Winters\" fill.",
+   "rests_on": [
+    "food4"
+   ]
+  },
+  {
+   "bird": "Pernis apivorus",
+   "fact": "map-9",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Kazakhstan” is filled and listed under “Lives”, for these words of Wikipedia’s: “Kazakhstan”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "6077e7258adf63fec41eba419ae4f72cf1d640d7b27e9a5ee6b67157051ebb71",
+   "note": "The sentence lists Kazakhstan, with no hedge, among the places its range includes (\"including ... and Kazakhstan\"). That carries \"Lives\".",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s1"
+   ]
+  },
+  {
+   "bird": "Pernis apivorus",
+   "fact": "label-1",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "The wasp-nest digger",
+   "key_sha256": "4abb02bab6496233f254d3ef1b1872911baaa171a0c2f5a42742c3bb5fa753bb",
+   "note": "The grounds say it spends \"large […]\" and has claws \"adapted to […]\". The title claims no more than that.",
+   "rests_on": [
+    "wp:Feeding/p1/s1",
+    "wp:lead/p1/s1",
+    "wp:Feeding/p1/s3",
+    "wp:Feeding/p1/s4",
+    "wp:Feeding/p1/s4",
+    "wp:Feeding/p1/s5"
+   ]
+  },
+  {
+   "bird": "Pernis apivorus",
+   "fact": "label-2",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1899 book says:",
+   "key_sha256": "c937940129d2d00f14cc2fb5102f3b53fc0de5515cea8d116a396bac386901fb",
+   "note": "The quoted length \"from 22 to 25 in.\" comes from Saunders, An Illustrated Manual of British Birds, 1899, which is a book of that year.",
+   "rests_on": [
+    "number2"
+   ]
+  },
+  {
+   "bird": "Pernis apivorus",
+   "fact": "label-3",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its length",
+   "key_sha256": "7610511e03fd06582c1472ad8c922c3c23745881a5293e6e63c2353075a4aa14",
+   "note": "The sentence says the bird \"is 52–60 cm ... long\", so the row name \"Its length\" fits the figure.",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Pernis apivorus",
+   "fact": "label-4",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its wing, in an 1899 book",
+   "key_sha256": "7e859a9039267c438b0b370592f921dc3f2fb533ef07a6f32684bc9808f4c2ee",
+   "note": "The 1899 book gives \"wing 17–18 in.\", which is 43.2–45.7 cm. The figure is of the wing, as the row name says.",
+   "rests_on": [
+    "number1"
+   ]
+  },
+  {
+   "bird": "Pernis apivorus",
+   "fact": "label-5",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its wings, spread",
+   "key_sha256": "0384c378ce3d411e183764f80c4954e71377bbd85bbcbca36be5732228867010",
+   "note": "The sentence gives \"a 130–150 cm ... wingspan\", which matches the row name \"Its wings, spread\".",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Pernis apivorus",
+   "fact": "label-6",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Size and look",
+   "key_sha256": "2d8273e1bf7f1fc00f5fa5f43f2d5217f7a53b41f810932bebcb14c546e581e0",
+   "note": "Everything under the title is length, wingspan, weight, wing length and plumage differences between the sexes, all of which are size and look.",
+   "rests_on": [
+    "wp:Description/p1/s1",
+    "number2",
+    "wp:Description/p1/s1",
+    "wp:Description/p1/s1",
+    "number1",
+    "wp:Description/p1/s4",
+    "wp:Description/p1/s5"
+   ]
+  },
+  {
+   "bird": "Pernis apivorus",
+   "fact": "label-7",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1899 book says:",
+   "key_sha256": "caf47f7f15dd381f6935f705b17a9b0bf83f358201aa8c8dc813580502409ec7",
+   "note": "The clutch quotation \"generally 2, sometimes 3, and exceptionally 4\" is from Saunders' 1899 book, as the label says.",
+   "rests_on": [
+    "nest4"
+   ]
+  },
+  {
+   "bird": "Pernis apivorus",
+   "fact": "label-8",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Days the eggs are sat on",
+   "key_sha256": "85827318ca696ceb2955829ccba202482b3ad83347cedf5d5131b0837f49ecf8",
+   "note": "Wikidata gives \"egg incubation period: 32 day\". The incubation period is the time the eggs are sat on, so the name fits the figure.",
+   "rests_on": [
+    "wd:P7770"
+   ]
+  },
+  {
+   "bird": "Pernis apivorus",
+   "fact": "label-9",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wikidata’s figure.",
+   "key_sha256": "0f2cd740ab2547dfd48c89951900e46cb6841464b858355c7b59a830e727bb7e",
+   "note": "The 32 days shown comes from Wikidata's statement \"egg incubation period: 32 day\", so calling it Wikidata's figure is right.",
+   "rests_on": [
+    "wd:P7770"
+   ]
+  },
+  {
+   "bird": "Pernis apivorus",
+   "fact": "label-10",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the game card, the nest is:",
+   "key_sha256": "dc6d69fc33b5a0e66cc8506d72ef0e126b0579e03ea4458895a737579b16c1cf",
+   "note": "The game card prints \"nest: platform\", and the page shows \"platform\" after this lead-in.",
+   "rests_on": [
+    "card:nest"
+   ]
+  },
+  {
+   "bird": "Pernis apivorus",
+   "fact": "label-11",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Behaviour and voice",
+   "key_sha256": "8898cbe559d28d49815895af5b7a52bce74b0d085ff8fa114aefabd7367b1e71",
+   "note": "The lines under the title are about soaring on flat wings, the spring display with wing-clapping, and the cry, a shrill \"kee\" (Saunders 1899). All are behaviour or voice, so the title claims nothing more.",
+   "rests_on": [
+    "wp:Description/p1/s2",
+    "wp:Breeding/p1/s1",
+    "voice1"
+   ]
+  },
+  {
+   "bird": "Pernis apivorus",
+   "fact": "label-12",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Where it lives",
+   "key_sha256": "e450faf7b5529958b2416072d7283daa7a31d906db33c849ebc7833963bfd65d",
+   "note": "Everything under the title is about range: \"breeding in Europe […]\", the vast range, the eastern limit, the crossing places, the habitat, and the 1899 book's distribution. The title \"Where it lives\" claims no more than these grounds give.",
+   "rests_on": [
+    "habitat1",
+    "habits1",
+    "range5",
+    "range5",
+    "wp:Distribution_and_habitat/p1/s1",
+    "food4",
+    "food1",
+    "habitat1",
+    "habitat1",
+    "habits1",
+    "range5",
+    "food1",
+    "food2",
+    "habitat1",
+    "range5",
+    "wp:lead/p1/s1",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s3",
+    "wp:Movements/p1/s2",
+    "wp:Movements/p1/s3",
+    "wp:Distribution_and_habitat/p1/s4"
+   ]
+  },
+  {
+   "bird": "Pernis apivorus",
+   "fact": "map4w",
+   "kind": "say",
+   "round": "602",
+   "verdict": "true",
+   "line": "the book calls the bird rare in these lands: found there, though seldom",
+   "key_sha256": "05e0ec33701212a42c4fcc7124e00f6d6b973838430c5e96c1e30c4cfaf1d291",
+   "note": "The book says it \"can be traced ... to Eastern Siberia, where it becomes rare, as it is also in China and Japan\". Being rare in a land means it is found there, though seldom.",
+   "rests_on": [
+    "range5"
+   ]
+  },
+  {
+   "bird": "Pernis apivorus",
+   "fact": "note-8",
+   "kind": "note",
+   "round": "602",
+   "verdict": "true",
+   "line": "The fills are from a book of 1899, but for Kazakhstan, which a sentence of Wikipedia’s names. The book calls the bird rare in Eastern Siberia, China and Japan; the lines below name none of the three, only the south-west of Siberia. The first line below has the bird wintering in Africa; as winter lands the map fills only South Africa and Madagascar, which the book names.",
+   "key_sha256": "d68302e078fa34eecf7cacda3b991d1df0492b68993ebeef18f8703401155465",
+   "note": "The map's fills come from the 1899 book, apart from Kazakhstan, which Wikipedia's range sentence names. The book calls it rare in Eastern Siberia, China and Japan, and the Wikipedia lines name none of the three, only \"southwestern Siberia\" and Tomsk, Novosibirsk and Barnaul. The only winter fills are South Africa and Madagascar, which the book names, while Wikipedia says \"wintering in Africa\".",
+   "rests_on": [
+    "habitat1",
+    "habits1",
+    "food4",
+    "range5",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:lead/p1/s1",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s3"
+   ]
+  },
+  {
+   "bird": "Pernis apivorus",
+   "fact": "map-4",
+   "kind": "map",
+   "round": "602",
+   "verdict": "true",
+   "line": "On the map the area “Russia (in Asia)” (a subunit of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “Eastern Siberia, where it becomes rare, as it is also in China and Japan”. The legend’s word rests on: the book calls the bird rare in these lands: found there, though seldom. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "6ed88f089b0d54181fa3fcea197dfb775521478d690b833f95ff10a408e1776a",
+   "note": "\"traced ... to Eastern Siberia, where it becomes rare\" says the bird is found there, and rare is not a straggler. Eastern Siberia is only a part of Russia in Asia, which the rule allows.",
+   "rests_on": [
+    "range5"
+   ]
+  },
+  {
+   "bird": "Pernis apivorus",
+   "fact": "map-5",
+   "kind": "map",
+   "round": "602",
+   "verdict": "true",
+   "line": "On the map the area “People's Republic of China” (a country of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “Eastern Siberia, where it becomes rare, as it is also in China and Japan”. The legend’s word rests on: the book calls the bird rare in these lands: found there, though seldom. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "92fd7557df876e8f6fd8799b4d32a4c807e0ef9bd559a2de17200534edac970e",
+   "note": "\"as it is also in China\" says the bird is found in China, though rarely. The book's China is the same land as the map's People's Republic of China.",
+   "rests_on": [
+    "range5"
+   ]
+  },
+  {
+   "bird": "Pernis apivorus",
+   "fact": "map-6",
+   "kind": "map",
+   "round": "602",
+   "verdict": "true",
+   "line": "On the map the area “Japan” (a country of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “Eastern Siberia, where it becomes rare, as it is also in China and Japan”. The legend’s word rests on: the book calls the bird rare in these lands: found there, though seldom. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "c2a573229553366a055db0de0518c29607dc2caec978d4dff8bd8e91cf44db88",
+   "note": "\"as it is also in ... Japan\" says the bird is found in Japan, though rarely, which supports the \"Lives\" fill.",
+   "rests_on": [
+    "range5"
+   ]
+  },
+  {
+   "bird": "Pernis apivorus",
+   "fact": "label-12",
+   "kind": "label",
+   "round": "602",
+   "verdict": "true",
+   "line": "Where it lives",
+   "key_sha256": "8b1c1c55d975983c2180c917efb8874c55a2258bd62548dd5afe949813aa413b",
+   "note": "The title stands over the bird's range as given by the book and Wikipedia: summer and breeding lands, winter lands, passage routes and habitat. \"Where it lives\" claims nothing beyond the range those lines describe.",
+   "rests_on": [
+    "habitat1",
+    "habits1",
+    "range5",
+    "range5",
+    "wp:Distribution_and_habitat/p1/s1",
+    "food4",
+    "food1",
+    "habitat1",
+    "habitat1",
+    "habits1",
+    "range5",
+    "food1",
+    "food2",
+    "habitat1",
+    "range5",
+    "wp:lead/p1/s1",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s3",
+    "wp:Movements/p1/s2",
+    "wp:Movements/p1/s3",
+    "wp:Distribution_and_habitat/p1/s4"
+   ]
+  },
+  {
+   "bird": "Pernis apivorus",
+   "fact": "food1",
+   "kind": "say",
+   "round": "603",
+   "verdict": "true",
+   "line": "An 1899 book: in summer its chief food is wasps, wild bees and their larvae. Other insects are eaten too, and now and then birds, mice, slugs, worms and caterpillars.",
+   "key_sha256": "a098a33ab6dc0f10f64a6010747700871be8713b033d61fd140474d7fe9287be",
+   "note": "The 1899 Saunders manual says wasps, wild bees and their larvæ 'form the principal food of this species in summer', other insects 'are also eaten', and 'occasionally' birds, mice, slugs, worms and caterpillars. The line keeps the hedge and only leaves out 'other small mammals'.",
+   "rests_on": [
+    "food5"
+   ]
+  },
+  {
+   "bird": "Pernis apivorus",
+   "fact": "hab1",
+   "kind": "say",
+   "round": "603",
+   "verdict": "true",
+   "line": "It turns up in many kinds of country, but as a rule likes woodland best.",
+   "key_sha256": "c385a3aa9c9c84a996fef80447b28f0d3150f48e0418ad88d0d39b2c719a16e2",
+   "note": "'Seen in a […]' is carried by 'many kinds of country, but as a rule likes woodland best'. The hedge 'generally' is kept as 'as a rule'.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s4"
+   ]
+  },
+  {
+   "bird": "Pernis apivorus",
+   "fact": "label-6",
+   "kind": "label",
+   "round": "603",
+   "verdict": "true",
+   "line": "Size and look",
+   "key_sha256": "c0e51f3a40a6bac8fed494ba963c11ce54753ba4286cae588a47ecaef1dbd6bf",
+   "note": "The title stands over length, wingspan, weight, wing length (17–18 in = 43.2–45.7 cm) and the plumage difference of the sexes. All of these are size and appearance, so the title claims nothing beyond them.",
+   "rests_on": [
+    "wp:Description/p1/s1",
+    "number2",
+    "wp:Description/p1/s1",
+    "wp:Description/p1/s1",
+    "number1",
+    "wp:Description/p1/s4"
+   ]
+  },
+  {
+   "bird": "Pernis apivorus",
+   "fact": "label-12",
+   "kind": "label",
+   "round": "603",
+   "verdict": "true",
+   "line": "Where it lives",
+   "key_sha256": "14c3a66669cc11354e68338e16ba254fe85f596e795d27a15b33c2bd9c211799",
+   "note": "The title is a plain heading over the bird's range, breeding area, passage routes, wintering lands and habitat, as given by the 1899 book and the article. It claims no more than these. Whether passage lands such as Tunisia and Egypt should be filled as 'Lives' is a matter for the map items, not this title.",
+   "rests_on": [
+    "habitat1",
+    "habits1",
+    "range5",
+    "range5",
+    "wp:Distribution_and_habitat/p1/s1",
+    "food4",
+    "food1",
+    "habitat1",
+    "habitat1",
+    "habits1",
+    "range5",
+    "food1",
+    "food2",
+    "habitat1",
+    "range5",
+    "wp:lead/p1/s1",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s3",
+    "wp:Movements/p1/s2",
+    "wp:Movements/p1/s3",
+    "wp:Distribution_and_habitat/p1/s4"
+   ]
+  },
+  {
+   "bird": "Pernis apivorus",
+   "fact": "note-2",
+   "kind": "note",
+   "round": "703",
+   "verdict": "true",
+   "line": "A beetle stands for “insects”, and a rat for “small mammals”. All four words are an 1899 book’s.",
+   "key_sha256": "d93f7460d78064210977febe3b27296aff5f2d535ae6ff2d37f0128c5dc2ee25",
+   "note": "The 1899 Saunders sentence contains all four words: \"larvæ\", \"other insects\", \"other small mammals\" and \"caterpillars\". The pictures under \"insects\" (a scarab beetle) and \"small mammals\" (a rat or mouse) are marked as stand-ins, which matches \"a beetle stands for\" and \"a rat for\".",
+   "rests_on": [
+    "food5",
+    "food5",
+    "food5",
+    "food5"
+   ]
+  }
+ ]
+}

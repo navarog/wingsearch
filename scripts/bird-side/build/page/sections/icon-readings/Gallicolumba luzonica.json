@@ -1,0 +1,14 @@
+{
+ "bird": "Gallicolumba luzonica",
+ "readings": [
+  {
+   "icon": "lorc/maggot",
+   "word": "grubs",
+   "where": "a picture under a food word",
+   "seen_before_the_word": "hard to read: a thick lumpy band bent into a C like a cloud or a curly leaf, with a row of short stubs on its inner side at the top and an egg-shaped knob at the right end; on a closer look most likely a fat grub (beetle larva) lying curled, seen from the side: lumpy ringed back, short legs near the front, a round head with jaws at the right (could also be: a plant: a head of broccoli, cauliflower or curly lettuce, a tree crown or bush, or a lobed leaf curled round a nut or bud; at a glance the plant reading comes first, on a closer look the grub is likelier)",
+   "verdict": "stand-in",
+   "note": "On a closer look the shape is most likely a curled grub (lumpy ringed back, short legs, round head), so the subject is right, but before I saw the word I took it at a glance for a bush or a head of broccoli and rated it unclear, so I cannot give it a plain fits; the lower grade is for poor legibility, not for a wrong subject.",
+   "round": "batch-12b"
+  }
+ ]
+}

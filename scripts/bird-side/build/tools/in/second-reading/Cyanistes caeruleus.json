@@ -1,0 +1,98 @@
+{
+ "about": "answers of the second reading, one per part (item id, then the number of the part), each with the words that were given",
+ "entries": {
+  "s-1": {
+   "same": true,
+   "note": "First line in capitals with its full stop; second line set in small capitals with a large P, the ligature Æ and the acute on the U are printed, and the ligature in Linnæus.",
+   "words": "THE BLUE TITMOUSE. Parus cærúleus, Linnæus."
+  },
+  "range5-1": {
+   "same": true,
+   "words": "The Blue Titmouse is one of the best known of British birds, and is generally distributed throughout the greater part of our islands."
+  },
+  "range1-1": {
+   "same": true,
+   "words": "In Scotland, however, it does not appear to reach the Outer Hebrides, though found in Jura, Mull, &c.; while it is very local in the north-west, resident in Sutherland and Caithness, and only a wanderer to the Orkneys and Shetlands."
+  },
+  "range6-1": {
+   "same": true,
+   "words": "In Ireland it is the commonest of the genus."
+  },
+  "habits1-1": {
+   "same": true,
+   "words": "In autumn considerable numbers of Blue and Great Tits arrive on our east coast; and still larger flocks pass by Heligoland."
+  },
+  "habitat1-1": {
+   "same": true,
+   "note": "A speck stands below the t of 'but' at the end of the first line; it is not a mark of punctuation.",
+   "words": "In Norway the Blue Titmouse breeds as far north as lat. 64°, but further east its range does not extend beyond 61° N., nor is the bird found in Russia beyond the Ural Mountains."
+  },
+  "range2-1": {
+   "same": true,
+   "note": "The words end at 'Asia Minor'; the print goes on with a semicolon and 'but in Persia'.",
+   "words": "It is generally distributed over the remainder of Europe, except in some of the Greek islands, and is common in Asia Minor"
+  },
+  "nest1-1": {
+   "same": true,
+   "words": "The Blue Titmouse makes its nest in April, and generally selects a hole in a wall or a tree; but, exceptionally, curious sites, too numerous to mention, have been recorded."
+  },
+  "name1-1": {
+   "same": true,
+   "note": "Curly double quotation marks in the print, opening and closing, as in the words; the full stop stands inside the closing mark.",
+   "words": "The bird defends its dwelling with great pertinacity, hissing like a snake, and pecking at the fingers of the intruder in a way which has gained for it the name of “Billy-biter.”"
+  },
+  "nest2-1": {
+   "same": true,
+   "words": "The nest is composed of wool and moss, with feathers and hair in varying proportions."
+  },
+  "nest3-1": {
+   "same": true,
+   "note": "En dash in 7–8, long dash after 'red', raised points before 58 and 45 with no figure in front, as in the words.",
+   "words": "The eggs, usually 7–8 (though as many as 18 are on record), are white, spotted with light red—more minutely than those of our other Tits: measurements ·58 by ·45 in."
+  },
+  "nest4-1": {
+   "same": true,
+   "note": "'nesting-' stands at a line end with 'boxes' on the next line, so the print cannot show for certain whether the hyphen belongs to the word (nesting-boxes) or only divides it.",
+   "words": "This species and the Great Titmouse may be encouraged to almost any extent by hanging up suitable nesting-boxes."
+  },
+  "food1-1": {
+   "same": true,
+   "note": "'oak-' stands at a line end with 'galls' on the next line, so the print cannot show for certain whether the hyphen belongs to the word (oak-galls) or only divides it. The hanging hyphen after 'gooseberry' is printed. Aphides in italics with a capital.",
+   "words": "The young are fed largely with larvæ of the gooseberry- and winter-moths, Aphides and other insects; while the parents also prey on the grubs of wood-boring beetles, the maggots from oak-galls, spiders, &c."
+  },
+  "food2-1": {
+   "same": true,
+   "note": "The second m of 'summer' is worn and looks like 'ni'; read as 'summer'.",
+   "words": "In summer and autumn the Blue Titmouse may perhaps damage fruit to a small extent; in winter a meat-bone hung up will always prove an attraction."
+  },
+  "voice1-1": {
+   "same": true,
+   "note": "chee, chee, chee in italics, the third on the next line.",
+   "words": "The note is a harsh chee, chee, chee."
+  },
+  "size1-1": {
+   "same": true,
+   "note": "The hyphen in the second 'bluish-black' is short and faint and the y of 'sulphur-yellow' is a little broken; both read as given.",
+   "words": "Adult male: forehead, and a line which runs backward over each eye and encircles the crown, white; crown, cobalt-blue; a blue-black stripe runs through the eye to the nape, where it meets a dark blue band which crosses the nape, encircles the white cheeks, and joins the bluish-black throat; mantle and rump yellowish-green; tail and wings blue, the coverts and inner secondaries of the latter tipped with white; breast and abdomen sulphur-yellow, with a bluish-black streak down the middle; bill blackish; legs and feet bluish-grey."
+  },
+  "size2-1": {
+   "same": true,
+   "note": "Raised points in 4·3 and 2·4; a long dash between 3rd and 4th, as in the words.",
+   "words": "Length 4·3 in.; wing to the tips of 3rd—4th and longest quills 2·4 in."
+  },
+  "number1-1": {
+   "same": true,
+   "note": "Raised point in 4·3.",
+   "words": "Length 4·3 in."
+  },
+  "number2-1": {
+   "same": true,
+   "note": "Long dash between 3rd and 4th; raised point in 2·4.",
+   "words": "wing to the tips of 3rd—4th and longest quills 2·4 in."
+  },
+  "size3-1": {
+   "same": true,
+   "words": "The female is somewhat duller in colour. The young exhibit less blue and more yellow in their comparatively dingy plumage."
+  }
+ }
+}

@@ -1,0 +1,13 @@
+{
+ "bird": "Phaethornis idaliae",
+ "fills": [
+  {
+   "area": "BR-RJ",
+   "kind": "lives",
+   "words": "Rio de Janeiro state",
+   "fact": "mapw1",
+   "source": "wikipedia"
+  }
+ ],
+ "not_drawn": []
+}

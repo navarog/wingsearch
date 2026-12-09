@@ -1,0 +1,26 @@
+{
+ "bird": "Eolophus roseicapilla",
+ "files": {
+  "sections/wikipedia/Galah.html": {
+   "url": "https://en.wikipedia.org/wiki/Galah",
+   "fetched": "2026-12-07T12:31:35Z",
+   "bytes": 280039,
+   "sha256": "cc8d8b85fc998f2bed30a903a335b73267c3dfcb7d29e5af589f219e4cf2820c",
+   "licence": "CC BY-SA 4.0"
+  },
+  "sections/wikidata/Q1253755.json": {
+   "url": "https://www.wikidata.org/wiki/Special:EntityData/Q1253755.json",
+   "fetched": "2026-12-05T03:01:57Z",
+   "bytes": 155913,
+   "sha256": "2f8e02c42bbd9fb844783808ba8f611c5ff14a12384209c0cf54cc42bfb109fe",
+   "licence": "CC0 1.0"
+  },
+  "sections/wikidata/Q1253755.html": {
+   "url": "https://www.wikidata.org/wiki/Q1253755",
+   "fetched": "2026-12-07T12:31:51Z",
+   "bytes": 557147,
+   "sha256": "43e9608ee8d1cc8aca06f2b941e21d7e3d3e3dcd35de4f613d4a4671d9057e3a",
+   "licence": "CC0 1.0"
+  }
+ }
+}

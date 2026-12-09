@@ -1,0 +1,26 @@
+{
+ "bird": "Terpsiphone paradisi",
+ "files": {
+  "sections/wikipedia/Indian_paradise_flycatcher.html": {
+   "url": "https://en.wikipedia.org/wiki/Indian_paradise_flycatcher",
+   "fetched": "2026-12-07T12:48:42Z",
+   "bytes": 217831,
+   "sha256": "a3453050bdc2cd6d79538d33ac26f82a14c3712e4eab907b189115bcc67ae1a0",
+   "licence": "CC BY-SA 4.0"
+  },
+  "sections/wikidata/Q568512.json": {
+   "url": "https://www.wikidata.org/wiki/Special:EntityData/Q568512.json",
+   "fetched": "2026-12-05T05:47:24Z",
+   "bytes": 133568,
+   "sha256": "01a0df1bcf16ba73a641d5c14093e5a1e4754c1b90a5c09fc5362aaf71571e7b",
+   "licence": "CC0 1.0"
+  },
+  "sections/wikidata/Q568512.html": {
+   "url": "https://www.wikidata.org/wiki/Q568512",
+   "fetched": "2026-12-07T12:49:08Z",
+   "bytes": 470262,
+   "sha256": "fd124ddbc353a18b273810fa09c2734341ae0a41b5737db86de29fb53bfe6452",
+   "licence": "CC0 1.0"
+  }
+ }
+}

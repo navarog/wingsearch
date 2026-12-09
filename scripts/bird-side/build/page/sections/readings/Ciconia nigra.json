@@ -1,0 +1,1043 @@
+{
+ "about": "A second reader’s verdict on every line, note, title and name of a page in sections. Each reading is held to the very words read: “key_sha256” is the SHA-256 of the line, then “ ⟵ ”, then the words it rests on joined by “ ¦ ” (sections.reading_key); the generator makes those words anew from the pinned sources and looks the hash up. “rests_on” names where those words stand. The grounds themselves are not kept (they may be sentences of Wikipedia’s); a reader’s note is kept with any row of five words or more of such a sentence cut short. Written by tools/sections_readings.py.",
+ "readings": [
+  {
+   "bird": "Ciconia nigra",
+   "fact": "lead1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The White Stork lives in the company of people. Not so the Black Stork, an 1899 book says: it breeds in the most secluded spots, generally in marshy woods, and builds its nest in high trees.",
+   "key_sha256": "39b89dc0fb4c50628d31b4f8ab3b2bdc9bfb5a1ed11b85860ada21db20bda29e",
+   "note": "The grounds say 'Unlike the White Stork, which frequents the society of man, the Black Stork has its breeding-haunts in the most secluded spots, and generally in marshy woods, where it builds its nest in high trees.' The source is Saunders, 1899, and 'generally' is kept.",
+   "rests_on": [
+    "nest2"
+   ]
+  },
+  {
+   "bird": "Ciconia nigra",
+   "fact": "lead2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It is wary and shy, and it keeps away from people.",
+   "key_sha256": "11e8648506265dea90b53d90271d00cae489edb4475c12dc21c69890e5ad5b85",
+   "note": "The grounds say 'a shy and […]' and 'avoids contact with people'. The line says no more than that.",
+   "rests_on": [
+    "wp:lead/p2/s1",
+    "wp:Behaviour/p1/s1"
+   ]
+  },
+  {
+   "bird": "Ciconia nigra",
+   "fact": "lead3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book says its illustration was taken from a bird that lived for about thirty years in the gardens of the Zoological Society, in the Regent’s Park.",
+   "key_sha256": "20f32851ad25aad0a4c2e1c3b37902c2febfd1efa254ff59cde177422d1e89e6",
+   "note": "The grounds say 'The illustration was taken from a bird which lived in the gardens of the Zoological Society in the Regent’s Park for about thirty years'. The hedge 'about' is kept.",
+   "rests_on": [
+    "habits2"
+   ]
+  },
+  {
+   "bird": "Ciconia nigra",
+   "fact": "len",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "How long: 95–100 cm",
+   "key_sha256": "b656f2fd33e4fd042486a636f225cebac2de3400f4c8df692a6d0ad15a27354d",
+   "note": "The sentence says 'measuring between 95 […] ... in length'. The number, unit, span and name all match.",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Ciconia nigra",
+   "fact": "span",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wings spread: 145–155 cm",
+   "key_sha256": "67a45b7ca177b513da613868bf6a16bb4b22c8a94d18cfd623c021bd34c1a1e2",
+   "note": "The sentence says 'a 145-to […] ... wingspan'. 'Wings spread' names the wingspan correctly.",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Ciconia nigra",
+   "fact": "weight",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "How heavy: about 3 kg",
+   "key_sha256": "570aa10ec032b7f30d4e85be0ebbd6f88a988a3edbf4c591d408974609cf7d21",
+   "note": "The sentence says 'weighing around 3 kg'. The line's 'about' keeps that hedge.",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Ciconia nigra",
+   "fact": "look1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1899 book describes the grown bird: head, neck, upper breast and mantle glossy black, shot with blue, purple, copper and green; white below the breast; bill, legs and feet coral-red.",
+   "key_sha256": "b8b1d28a4769c49535889f61607cfa033713a0c5cd9600e6cc92aa8bff6c9788",
+   "note": "The grounds say 'The adult has the head, neck, upper breast and mantle glossy black, with blue, purple, copper-coloured and green reflexions; under parts below the breast white; bill... legs and feet coral-red'. The line only leaves out the orbits and pouch.",
+   "rests_on": [
+    "size2"
+   ]
+  },
+  {
+   "bird": "Ciconia nigra",
+   "fact": "hab1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It prefers country with more woods than the white stork does. It breeds where big marshy wetlands are broken up by woods, and it also lives in hills and mountains that have enough creeks.",
+   "key_sha256": "be4cdfedf81ef7c74a7558cd0834220ef6923013cf3ebf8469e2a8cad51e8e93",
+   "note": "The grounds say 'prefers more wooded […]... woodlands' and 'also inhabits hills […]'. The line uses plainer words for the same things.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p3/s1"
+   ]
+  },
+  {
+   "bird": "Ciconia nigra",
+   "fact": "hab2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Usually it is found at rivers, ponds, estuaries, lake edges and other wetlands of fresh water.",
+   "key_sha256": "76da9f07122cec1bf18aea8d22434a2878c3e05f34037d852c5fcf6254fb7c1e",
+   "note": "The grounds say 'It usually inhabits […]'. The hedge 'usually' is kept.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p3/s2"
+   ]
+  },
+  {
+   "bird": "Ciconia nigra",
+   "fact": "food1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its food is largely fish, an 1899 book says; frogs, reptiles, small mammals and water insects are eaten as well.",
+   "key_sha256": "cd55050207eb6dff8fa9dfba0d2be1c139f32ee8858dea6a2d4c9a87a89c6dd0",
+   "note": "The grounds say 'Its food consists largely of fish; but frogs, reptiles, small mammals, and aquatic insects are also eaten'. 'Largely' is kept, and the source is the 1899 book.",
+   "rests_on": [
+    "food1"
+   ]
+  },
+  {
+   "bird": "Ciconia nigra",
+   "fact": "food2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It looks for food mostly in fresh water, wading slowly and with patience through the shallows, often alone.",
+   "key_sha256": "a8376aeffad643c7c02c292e81428e2712baaf14087c60de18141b0e0e36acbe",
+   "note": "Grounds: \"Foraging for food […]\" and \"wades patiently and […]\". Leaving out the small group is an omission, not a fault.",
+   "rests_on": [
+    "wp:Feeding/p2/s1",
+    "wp:Feeding/p2/s2"
+   ]
+  },
+  {
+   "bird": "Ciconia nigra",
+   "fact": "incub",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Days the eggs are sat on: 32–38 days",
+   "key_sha256": "4580e2f22522c2b9cfcb72b664f3f07b218cea2872480c035bfa971b4a929b9a",
+   "note": "Grounds: \"Incubation takes 32 […]\". The span and unit match, and the name fits.",
+   "rests_on": [
+    "wp:Breeding/p4/s5"
+   ]
+  },
+  {
+   "bird": "Ciconia nigra",
+   "fact": "fledge",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Days the young take to fledge: 60–71 days",
+   "key_sha256": "f723af08cef3a02509e646846e1958be11aed05d175f3201854e1a7cd2cfb0fa",
+   "note": "Grounds: \"Fledging takes 60 […]\". The span and unit match.",
+   "rests_on": [
+    "wp:Breeding/p4/s7"
+   ]
+  },
+  {
+   "bird": "Ciconia nigra",
+   "fact": "nest1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1899 book tells of a nest in Jutland: a large, heavy mass of sticks, lined with tufts of green moss, about thirty-five feet from the ground in a good-sized beech.",
+   "key_sha256": "c0226e2f9300d1c9b1eafb28361d20b2bd43bb26d459e5c5f08e60a0b7ee89fd",
+   "note": "Saunders 1899 reports Elwes's nest in Jutland as \"a large and heavy mass of sticks, lined with tufts of green moss, and situated about thirty-five feet from the ground, in a good-sized beech\". The book and year are right, and \"about\" is kept.",
+   "rests_on": [
+    "size1"
+   ]
+  },
+  {
+   "bird": "Ciconia nigra",
+   "fact": "eggs1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The eggs, the book says, are coarse in texture and dull greyish-white, about 2·6 by 2 inches.",
+   "key_sha256": "1589d31ef60b52ac0efaa96efce8f22d69d42d5db13b83bc0d84a26c185dccda",
+   "note": "Grounds: \"coarse in texture and of a dull greyish-white colour\" and \"about 2·6 by 2 in.\". The hedge and figures are kept.",
+   "rests_on": [
+    "nest3"
+   ]
+  },
+  {
+   "bird": "Ciconia nigra",
+   "fact": "care1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "While the female sits, the male stands by her, the book says, and the birds show little fear of intruders.",
+   "key_sha256": "c9d097d5e979f95b3f9424586f4a4845de19b687b41849a2b7d432c229d74cf3",
+   "note": "Grounds: \"The male stands by the female whilst she is sitting, and little fear of intruders is shown.\"",
+   "rests_on": [
+    "habits1"
+   ]
+  },
+  {
+   "bird": "Ciconia nigra",
+   "fact": "voice1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1899 book says the young utter a peculiar guttural note, while the grown birds merely make a clattering noise with their bills.",
+   "key_sha256": "31e49d28f23da1e99a9c41016534c0b925bf46734489e1f5d6009214d2262940",
+   "note": "Grounds: \"The young utter a peculiar guttural note; the adults, however, merely make a clattering noise with their bills.\" The book is Saunders, 1899.",
+   "rests_on": [
+    "voice1"
+   ]
+  },
+  {
+   "bird": "Ciconia nigra",
+   "fact": "voice1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wikipedia’s article says grown birds seldom clatter their bills together when they meet at the nest.",
+   "key_sha256": "86e3f7e79924347338b2fe90579f2fca35921699a13a957be94f83ee7dc283eb",
+   "note": "Grounds: \"It rarely indulges […].\" \"Seldom\" keeps \"rarely\".",
+   "rests_on": [
+    "wp:Behaviour/p2/s4"
+   ]
+  },
+  {
+   "bird": "Ciconia nigra",
+   "fact": "map3w",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "the book traces the bird through “Siberia up to 55° N. lat.”; and a ruling of the map’s owner (7 Dec 2026): for a book’s “Siberia” Russia in Asia is filled, whole",
+   "key_sha256": "df48e2970308b1737d155f3c056587759c770dba6a206cb6601007a4db8f80ed",
+   "note": "The quote \"Siberia up to 55° N. lat.\" is the book's, in \"can be traced—through ... Siberia\". The 7 Dec 2026 ruling is not among the grounds; I judge by it as the line names it, and the book covers only part of Russia in Asia.",
+   "rests_on": [
+    "nest1"
+   ]
+  },
+  {
+   "bird": "Ciconia nigra",
+   "fact": "which",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Sweden, Germany, Russia in Europe, Russia in Asia, China and India are filled whole, though the book speaks of less than the whole of each. Denmark and Spain are drawn as their main parts. Turkestan and the Danubian Provinces have no area on the map.",
+   "key_sha256": "46a2bfa44d315c321b82446178d2171025499de3baa49e7deb59669b3c37dd52",
+   "note": "Each area named is filled less than the book covers: Sweden (\"south of Sweden\"), Germany (\"some other parts\"), Russia in Europe (\"Central and Southern Russia\"), Russia in Asia (\"Siberia up to 55° N.\"), China (\"near Pekin\") and India (\"as far south as the Deccan\"). The legend shows Denmark and Spain as \"(main part)\", and neither Turkestan nor the Danubian Provinces appears among the drawn areas.",
+   "rests_on": [
+    "habitat1",
+    "nest1"
+   ]
+  },
+  {
+   "bird": "Ciconia nigra",
+   "fact": "rng1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It breeds in scattered places across Europe, above all in Spain and Portugal and in the centre and east. Across Siberia it is found patchily, as far as the Pacific Ocean.",
+   "key_sha256": "743ded24fefac93740708ae8da0d6b8074f667ba145b2077ae6240edf21c25b1",
+   "note": "The grounds say it 'breeds in […] is 'patchily found ... across Siberia to […]'. The line only leaves out the habitat and latitude detail.",
+   "rests_on": [
+    "wp:lead/p1/s4",
+    "wp:Distribution_and_habitat/p4/s9"
+   ]
+  },
+  {
+   "bird": "Ciconia nigra",
+   "fact": "rng2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Most storks of Europe fly to tropical Africa, south of the Sahara, for the winter: birds from western Germany and farther west by way of the Iberian Peninsula, the rest by way of Turkey and the Levant. Asia’s storks winter on the Indian subcontinent. A cut-off population in Southern Africa does not migrate.",
+   "key_sha256": "cd9e066857af16250c9a648cabad38cf5ac49b25a9ecf2a48aa85be595f3d0e8",
+   "note": "'Most of the […]', by the routes given, with 'European populations […]' matches the last sentence.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p2/s1",
+    "wp:lead/p1/s5",
+    "wp:lead/p1/s7"
+   ]
+  },
+  {
+   "bird": "Ciconia nigra",
+   "fact": "west",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "The trip, western route: about 5,667 km",
+   "key_sha256": "61d3161be16aec4cf495542909db52f7c7812a0bbc2e5d051cdca11cffd69d51",
+   "note": "'The trip is […] ... via the western route'. 'About' keeps the hedge, and the unit and name match.",
+   "rests_on": [
+    "wp:Migration/p1/s5"
+   ]
+  },
+  {
+   "bird": "Ciconia nigra",
+   "fact": "east",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "false",
+   "line": "The trip, eastern route: 7,000 km",
+   "key_sha256": "e6abe7cb808294aaae7ecdc49330840b0dfd00d67fbc62c559429164bc13fa36",
+   "note": "'The trip is […] ... and 7,000 km ... via the eastern route'. The hedge 'around' covers both figures, but the line gives a bare 7,000 km.",
+   "rests_on": [
+    "wp:Migration/p1/s5"
+   ]
+  },
+  {
+   "bird": "Ciconia nigra",
+   "fact": "rng3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It no longer breeds on the north-western edge of its range. Sweden and Denmark, for example, once had a few breeding birds; after the 1950s none has been verified.",
+   "key_sha256": "3c7f5d5a72fa75e98b2e50edc6e40c30c7876c9679a28cc925b4d61bfa690de6",
+   "note": "'extirpated as a […]'.",
+   "rests_on": [
+    "wp:Status_and_conservation/p1/s4"
+   ]
+  },
+  {
+   "bird": "Ciconia nigra",
+   "fact": "status-wp",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "on the Red List it has been rated Least Concern since 1998. The IUCN’s Green Status of Species has classed it as Moderately Depleted since October 2021.",
+   "key_sha256": "7e1ee3ab9523a61697c5fdea778802736ddf5c35c4486f3ec864a768916b8812",
+   "note": "'Since 1998 ... least concern on […]' and 'Since October 2021 ... Moderately Depleted by […]'.",
+   "rests_on": [
+    "wp:Status_and_conservation/p1/s1",
+    "wp:Status_and_conservation/p3/s1"
+   ]
+  },
+  {
+   "bird": "Ciconia nigra",
+   "fact": "con1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It is widespread, yet nowhere is it abundant, and how the population as a whole is doing is unclear.",
+   "key_sha256": "76be6fbdbc9575e74db49f54577e711248756121226d84ffbce9789efae6e38f",
+   "note": "'the state of […]'.",
+   "rests_on": [
+    "wp:Status_and_conservation/p1/s3"
+   ]
+  },
+  {
+   "bird": "Ciconia nigra",
+   "fact": "con1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its numbers appear to be rising on the Iberian Peninsula and falling in China, in India and in parts of western Europe.",
+   "key_sha256": "7df8897c1d5066f765a91ab7e2fbe29fca0472eb4fed792a89bc8a49639012f6",
+   "note": "'it appears to […]'. The line keeps 'appear' over both trends.",
+   "rests_on": [
+    "wp:lead/p3/s2"
+   ]
+  },
+  {
+   "bird": "Ciconia nigra",
+   "fact": "ff1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Hold the shell of a Black Stork’s egg up to the light, an 1899 book says, and the skin lining it shows green. In a White Stork’s egg it shows yellowish.",
+   "key_sha256": "5eb71e630c07caa0e5e233b735c0d904af550267de3ea429f087e472301b9c9a",
+   "note": "Saunders, An Illustrated Manual of British Birds, 1899: 'when the shell is held up to the light the lining membrane shows green, whereas it is yellowish in the egg of the White Stork'.",
+   "rests_on": [
+    "nest3"
+   ]
+  },
+  {
+   "bird": "Ciconia nigra",
+   "fact": "ff2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It has been watched hunting with its wings held so that they shade the water.",
+   "key_sha256": "8e32dbcc092dd53a5a30c8ce13407a4643d2dff31279dd85270d7f64709be566",
+   "note": "'It has been […]'.",
+   "rests_on": [
+    "wp:Feeding/p2/s3"
+   ]
+  },
+  {
+   "bird": "Ciconia nigra",
+   "fact": "ff3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "One Black Stork’s nest, the 1899 book says, was on an old nest of the White-tailed Eagle.",
+   "key_sha256": "ea71bb3d747c0b0767a142810ac120b271adef9074145c4d48e1a02b8143536b",
+   "note": "The 1899 Saunders book, quoting Elwes, says \"another was on an old nest of the White-tailed Eagle\".",
+   "rests_on": [
+    "size1"
+   ]
+  },
+  {
+   "bird": "Ciconia nigra",
+   "fact": "nam1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Francis Willughby, an English naturalist of the 17th century, wrote about the bird after seeing one in Frankfurt. The name he gave it was Ciconia nigra: in Latin, “stork” and “black”.",
+   "key_sha256": "b323489f2cf73a568388a4a171d304a3fc8290a6723f76dbae1d6d9075d719c1",
+   "note": "The grounds give Willughby as an English naturalist of the 17th century who saw one in Frankfurt. They also say he named it […] for \"stork\" and \"black\".",
+   "rests_on": [
+    "wp:Taxonomy_and_etymology/p1/s1",
+    "wp:Taxonomy_and_etymology/p1/s2"
+   ]
+  },
+  {
+   "bird": "Ciconia nigra",
+   "fact": "nam2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Carl Linnaeus described it in 1758 as Ardea nigra. Two years later Mathurin Jacques Brisson, a zoologist from France, moved it to a new genus, Ciconia.",
+   "key_sha256": "e3a8c1847e1a7897c44d32adc6eebba9669cd8ce3aced21f9a2c1068ed69a129",
+   "note": "The grounds say Linnaeus described it in 1758 as Ardea nigra, and the French zoologist Brisson moved it to the new […] \"two years later\".",
+   "rests_on": [
+    "wp:Taxonomy_and_etymology/p1/s3",
+    "wp:Taxonomy_and_etymology/p1/s4"
+   ]
+  },
+  {
+   "bird": "Ciconia nigra",
+   "fact": "note-1",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "A snake stands for “reptiles”, a rat for “small mammals”. The three words are an 1899 book’s.",
+   "key_sha256": "8de445a66c057973161dc9d502ef651bc8a28782cab738ffe6f8873910dc6a1a",
+   "note": "The pictures are lorc/snake under \"reptiles\" and delapouite/rat under \"small mammals\". The book's line \"frogs, reptiles, small mammals\" gives all three words.",
+   "rests_on": [
+    "food1",
+    "food1",
+    "food1"
+   ]
+  },
+  {
+   "bird": "Ciconia nigra",
+   "fact": "note-2",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “a far rarer visitor to England than its congener, and there is no authentic record of its occurrence in Scotland or Ireland”, and the map does not draw it: the book has it in England only as a rare visitor, not as a bird that lives or breeds there, and it has no sure record from Scotland or Ireland.",
+   "key_sha256": "66532d7704ce0848caeef4df7c6221114001bae077382b9ccf8e7abd7566e4a5",
+   "note": "The book says \"a far rarer visitor to England\" and \"no authentic record of its occurrence in Scotland or Ireland\". It says nothing of living or breeding there.",
+   "rests_on": [
+    "range1"
+   ]
+  },
+  {
+   "bird": "Ciconia nigra",
+   "fact": "note-3",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “only a straggler to Norway”, and the map does not draw it: the book calls it only a straggler there.",
+   "key_sha256": "d2100cbdb3af94616dbd9ff7f0c1a5dbca06f38b57b340df1412484c6d135ccc",
+   "note": "The book says \"This species is only a straggler to Norway\".",
+   "rests_on": [
+    "habitat1"
+   ]
+  },
+  {
+   "bird": "Ciconia nigra",
+   "fact": "note-4",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “In the rest of Europe it occurs as a migrant, and is even said to visit Madeira”, and the map does not draw it: a migrant passes through, and the legend has no word for that; “the rest of Europe” is no one area of the map’s set; and the visit to Madeira is hearsay (“is even said”).",
+   "key_sha256": "a614142ec31882beb872aa13d4412ee84825a84c46d7ae6fa189586fe1d177d6",
+   "note": "The book says \"occurs as a migrant\" for \"the rest of Europe\", and \"is even said to visit Madeira\", which is a hedged report.",
+   "rests_on": [
+    "range2"
+   ]
+  },
+  {
+   "bird": "Ciconia nigra",
+   "fact": "note-5",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “Eastward it breeds in Palestine”, and the map does not draw it: an old name of a region: no one area of today’s map is the Palestine of an 1899 book, and the map’s owner has ruled (7 Dec 2026) that the word is not drawn.",
+   "key_sha256": "23738a9ab80a4ed81b9bc9d690a7f7a41023f14a4e3d295f233104100779b248",
+   "note": "The book says \"Eastward it breeds in Palestine\". The line names the owner's ruling of 7 Dec 2026, and I judged by that ruling as the line gives it.",
+   "rests_on": [
+    "nest1"
+   ]
+  },
+  {
+   "bird": "Ciconia nigra",
+   "fact": "note-6",
+   "kind": "note",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "The book names “from Morocco to Egypt, Nubia and Abyssinia; and appears to be generally distributed during our cold season down to Cape Colony”, and the map does not draw it: ends of the range, told with “from … to” and “down to”; the filled Northern Africa holds Morocco and Egypt, and no land between it and the Cape is named.",
+   "key_sha256": "fa163f3c1c8b510f6088da5c66b9bb0a2c8acf1be803016c74c54e97c5eebc91",
+   "note": "Northern Africa is filled and holds Morocco and Egypt. But the book does name lands south of Northern Africa (\"Nubia and Abyssinia\"), so \"no land between it and the Cape is named\" is unclear at best.",
+   "rests_on": [
+    "range3"
+   ]
+  },
+  {
+   "bird": "Ciconia nigra",
+   "fact": "note-7",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The fills are from a book of 1899, but for Portugal (its main part), which a sentence of Wikipedia’s adds. Sweden and Denmark are filled as the book has them, though the last line below says the bird no longer breeds there. No land is filled for the winter south of the Sahara or for the cut-off population of Southern Africa, both named below.",
+   "key_sha256": "ba168b0e5869950c879d10e4e2c8cd6691d08cc4739dbd2bd94b8e2e84ec1844",
+   "note": "Portugal comes from Wikipedia (\"predominantly in Portugal […] the other fills match the book's lands. Sweden and Denmark are filled from \"breeds sparingly in ... Sweden, Denmark\" against \"none verified after […]\". The map lists no Sub-Saharan or Southern African fill.",
+   "rests_on": [
+    "habitat1",
+    "wp:lead/p1/s4",
+    "wp:Distribution_and_habitat/p2/s1",
+    "wp:lead/p1/s5",
+    "wp:lead/p1/s7",
+    "wp:Status_and_conservation/p1/s4"
+   ]
+  },
+  {
+   "bird": "Ciconia nigra",
+   "fact": "note-8",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "Storks followed by satellite took 37 days on average by the western route and 80 by the eastern.",
+   "key_sha256": "fee9bc31ca36f414ddd067920b0379b0aee54389c6268240d414bb06e6057bfd",
+   "note": "The grounds say \"satellite tracking yielding […]\" for the western and eastern routes. The line keeps \"on average\" and gives the same figures for the same routes.",
+   "rests_on": [
+    "wp:Migration/p1/s5",
+    "wp:Migration/p1/s5"
+   ]
+  },
+  {
+   "bird": "Ciconia nigra",
+   "fact": "map-1",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Sweden” (a country of the map’s set) is filled whole and listed under “Breeds”, for these words of the book: “it breeds sparingly in the forests of the south of Sweden, Denmark, Brunswick, Hanover, Pomerania, East Prussia and some other parts of Germany; also in Poland, Central and Southern Russia, the Danubian Provinces, Turkey and Spain”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "1fd3782d921fc09eddb72b095ef63fd05e82092488dee21dfb6be909319cc336",
+   "note": "\"it breeds sparingly in the forests of the south of Sweden\" names Sweden as a place where the bird nests. The book means only the south, which the rule allows.",
+   "rests_on": [
+    "habitat1"
+   ]
+  },
+  {
+   "bird": "Ciconia nigra",
+   "fact": "map-2",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Denmark (main part)” (a subunit of the map’s set) is filled whole and listed under “Breeds”, for these words of the book: “it breeds sparingly in the forests of the south of Sweden, Denmark, Brunswick, Hanover, Pomerania, East Prussia and some other parts of Germany; also in Poland, Central and Southern Russia, the Danubian Provinces, Turkey and Spain”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "1754a7140e5ad238ab0ea5441a2efa236459fe5ea8570d75e9f4b35f2aa8adeb",
+   "note": "\"breeds sparingly in the forests of ... Denmark\" names Denmark as a breeding land. It is unclear whether \"the south of\" also bears on Denmark, but either way a part is enough under the rule.",
+   "rests_on": [
+    "habitat1"
+   ]
+  },
+  {
+   "bird": "Ciconia nigra",
+   "fact": "map-3",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Germany” (a country of the map’s set) is filled whole and listed under “Breeds”, for these words of the book: “it breeds sparingly in the forests of the south of Sweden, Denmark, Brunswick, Hanover, Pomerania, East Prussia and some other parts of Germany; also in Poland, Central and Southern Russia, the Danubian Provinces, Turkey and Spain”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "be9b83313a64cc39a53a74a75ed9e03fd530a878ac389857af0f2742567270f1",
+   "note": "\"Brunswick, Hanover, Pomerania, East Prussia and some other parts of Germany\" says the bird breeds in parts of Germany. That is enough under the rule, though East Prussia lies outside today's Germany.",
+   "rests_on": [
+    "habitat1"
+   ]
+  },
+  {
+   "bird": "Ciconia nigra",
+   "fact": "map-4",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Poland” (a country of the map’s set) is filled whole and listed under “Breeds”, for these words of the book: “it breeds sparingly in the forests of the south of Sweden, Denmark, Brunswick, Hanover, Pomerania, East Prussia and some other parts of Germany; also in Poland, Central and Southern Russia, the Danubian Provinces, Turkey and Spain”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "0e42f109041e32499fae7e5021c67254654421692208d5907b25f3484210d786",
+   "note": "\"also in Poland\" falls under \"it breeds sparingly\". The 1899 Poland is broadly the same land as the map's area, perhaps only a part of it.",
+   "rests_on": [
+    "habitat1"
+   ]
+  },
+  {
+   "bird": "Ciconia nigra",
+   "fact": "map-5",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Russia (in Europe)” (a subunit of the map’s set) is filled whole and listed under “Breeds”, for these words of the book: “it breeds sparingly in the forests of the south of Sweden, Denmark, Brunswick, Hanover, Pomerania, East Prussia and some other parts of Germany; also in Poland, Central and Southern Russia, the Danubian Provinces, Turkey and Spain”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "a9942c0b67ff4ce4e9013e31efec6115c21ed0630967b59a6424bacaff150965",
+   "note": "\"Central and Southern Russia\" is said to be a breeding place. Central Russia lies within Russia in Europe, and the book meaning only a part is no fault under the rule.",
+   "rests_on": [
+    "habitat1"
+   ]
+  },
+  {
+   "bird": "Ciconia nigra",
+   "fact": "map-6",
+   "kind": "map",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "On the map the area “Turkey” (a country of the map’s set) is filled whole and listed under “Breeds”, for these words of the book: “it breeds sparingly in the forests of the south of Sweden, Denmark, Brunswick, Hanover, Pomerania, East Prussia and some other parts of Germany; also in Poland, Central and Southern Russia, the Danubian Provinces, Turkey and Spain”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "359492de7dc599656e962aa26086417195b1be9fa3b1015364fd88bc72ad658f",
+   "note": "\"Turkey\" in an 1899 list of European breeding lands, next to \"the Danubian Provinces\", most likely means the Ottoman lands in Europe. That is not plainly the same land as today's Turkey, most of which is in Asia.",
+   "rests_on": [
+    "habitat1"
+   ]
+  },
+  {
+   "bird": "Ciconia nigra",
+   "fact": "map-7",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Spain (main part)” (a subunit of the map’s set) is filled whole and listed under “Breeds”, for these words of the book: “it breeds sparingly in the forests of the south of Sweden, Denmark, Brunswick, Hanover, Pomerania, East Prussia and some other parts of Germany; also in Poland, Central and Southern Russia, the Danubian Provinces, Turkey and Spain”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "c73445479c5fa353de73fd847cd0ac9488945755523a47f699ac38ead1a3c34f",
+   "note": "\"also in ... Spain\" falls under \"it breeds sparingly\", so the Breeds fill is carried.",
+   "rests_on": [
+    "habitat1"
+   ]
+  },
+  {
+   "bird": "Ciconia nigra",
+   "fact": "map-8",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Northern Africa” (a subregion of the map’s set; it holds: Algeria, Egypt, Libya, Morocco, Western Sahara, Sudan, Tunisia) is filled whole and listed under “Lives”, for these words of the book: “It is found throughout Northern Africa”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "d820f2f06173dbedc2773e67975c93cace8d64d1d1a937a381c5ad4bc065a32b",
+   "note": "\"It is found throughout Northern Africa, from Morocco to Egypt, Nubia\" carries Lives for the whole subregion, including Sudan through Nubia. \"during our cold season\" belongs to the range south \"down to Cape Colony\", not to this clause.",
+   "rests_on": [
+    "range3"
+   ]
+  },
+  {
+   "bird": "Ciconia nigra",
+   "fact": "map-9",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Iran” (a country of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “can be traced—through Persia, Turkestan, Siberia up to 55° N. lat., and Mongolia”. The legend’s word rests on: the book traces the bird through “Siberia up to 55° N. lat.”; and a ruling of the map’s owner (7 Dec 2026): for a book’s “Siberia” Russia in Asia is filled, whole. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "72fdd03ac17fccfa2ee3cedccd8957072a32efa46363d53bc6d1a0bc5396996a",
+   "note": "\"can be traced—through Persia\" names Iran by its older name and says the bird is found there, which carries Lives. The line's stated basis, the Siberia ruling, has nothing to do with Iran, but the fill itself is carried.",
+   "rests_on": [
+    "nest1"
+   ]
+  },
+  {
+   "bird": "Ciconia nigra",
+   "fact": "map-10",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Russia (in Asia)” (a subunit of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “can be traced—through Persia, Turkestan, Siberia up to 55° N. lat., and Mongolia”. The legend’s word rests on: the book traces the bird through “Siberia up to 55° N. lat.”; and a ruling of the map’s owner (7 Dec 2026): for a book’s “Siberia” Russia in Asia is filled, whole. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "885f7803b61b766fc95cfe91e27c5788d65078a0bc82422d9ad8a41f78f795d3",
+   "note": "The book traces the bird \"through ... Siberia up to 55° N. lat.\", and the 7 Dec 2026 ruling fills Russia in Asia whole for a book's \"Siberia\". The book means only the part south of 55° N, which the rule allows.",
+   "rests_on": [
+    "nest1"
+   ]
+  },
+  {
+   "bird": "Ciconia nigra",
+   "fact": "map-11",
+   "kind": "map",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "On the map the area “Mongolia” (a country of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “can be traced—through Persia, Turkestan, Siberia up to 55° N. lat., and Mongolia”. The legend’s word rests on: the book traces the bird through “Siberia up to 55° N. lat.”; and a ruling of the map’s owner (7 Dec 2026): for a book’s “Siberia” Russia in Asia is filled, whole. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "4d090d0d0675027d2dc1da08933750470c45eae72cb3bbbad03a3d72713b13be",
+   "note": "The book does trace the bird \"through ... and Mongolia\", which carries the Lives fill. But the line says the legend's word rests on \"Siberia up to 55° N. lat.\" and the Siberia ruling, which speak of another land, not Mongolia.",
+   "rests_on": [
+    "nest1"
+   ]
+  },
+  {
+   "bird": "Ciconia nigra",
+   "fact": "map-12",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “People's Republic of China” (a country of the map’s set) is filled whole and listed under “Breeds”, for these words of the book: “China, where it nests on cliffs in the mountains near Pekin”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "2ab6212628628f02ad42d6295a58b7c50523f77faefcac278554c2e2a54dbee6",
+   "note": "\"China, where it nests on cliffs in the mountains near Pekin\" says it breeds there. The book means only the part near Pekin, which the rule allows.",
+   "rests_on": [
+    "nest1"
+   ]
+  },
+  {
+   "bird": "Ciconia nigra",
+   "fact": "map-13",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “India” (a country of the map’s set) is filled whole and listed under “Winters”, for these words of the book: “flocks winter in India”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "f61cea3a7871d719ca1abbfd5795d999763d49ba3af0250855e790e05fdf0804",
+   "note": "\"flocks winter in India as far south as the Deccan\" says it winters there. \"as far south as the Deccan\" only limits the part meant, which the rule allows.",
+   "rests_on": [
+    "nest1"
+   ]
+  },
+  {
+   "bird": "Ciconia nigra",
+   "fact": "map-14",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Portugal (main part)” is filled and listed under “Breeds”, for these words of Wikipedia’s: “Portugal”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "c14b14c6cffbe8af2ef56d2aadfe016bf9f035fd4cd60c6ecdff8e63571fb9b7",
+   "note": "\"it breeds in […] ...)\" names Portugal as a breeding place, with no hedge on it.",
+   "rests_on": [
+    "wp:lead/p1/s4"
+   ]
+  },
+  {
+   "bird": "Ciconia nigra",
+   "fact": "status-read-1",
+   "kind": "status",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wikidata gives this bird the Red List status “least concern” (from the Red List’s edition of 2021). The sentence of Wikipedia’s given as the ground states no other Red List status of the bird, and no newer year for its Red List status: the page need not show it beside Wikidata’s.",
+   "key_sha256": "b65a297d652140ad1e7122c895dd6949900314c80a1a51e4d9ad1df0c15f3f28",
+   "note": "The sentence states only \"least concern\" from the IUCN and gives no year. \"actual status is uncertain\" is not another Red List status.",
+   "rests_on": [
+    "wp:lead/p3/s1"
+   ]
+  },
+  {
+   "bird": "Ciconia nigra",
+   "fact": "status-read-2",
+   "kind": "status",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wikidata gives this bird the Red List status “least concern” (from the Red List’s edition of 2021). The sentence of Wikipedia’s given as the ground states no other Red List status of the bird, and no newer year for its Red List status: the page need not show it beside Wikidata’s.",
+   "key_sha256": "f6037f25327c18cdee7644169195374d97959e791237411f91b41afe141318e7",
+   "note": "Protection under AEWA and CITES is not a Red List status, and the sentence states no Red List status or year.",
+   "rests_on": [
+    "wp:lead/p3/s4"
+   ]
+  },
+  {
+   "bird": "Ciconia nigra",
+   "fact": "status-read-3",
+   "kind": "status",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wikidata gives this bird the Red List status “least concern” (from the Red List’s edition of 2021). The sentence of Wikipedia’s given as the ground states no other Red List status of the bird, and no newer year for its Red List status: the page need not show it beside Wikidata’s.",
+   "key_sha256": "3b23723dc5c7750447a09992d593a69163e62a5d8062e0dd6bc4cb5a67bf6426",
+   "note": "The sentence speaks of decline and extirpation in western Europe, not of any Red List status or year.",
+   "rests_on": [
+    "wp:Status_and_conservation/p1/s4"
+   ]
+  },
+  {
+   "bird": "Ciconia nigra",
+   "fact": "status-read-4",
+   "kind": "status",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wikidata gives this bird the Red List status “least concern” (from the Red List’s edition of 2021). The sentence of Wikipedia’s given as the ground states no other Red List status of the bird, and no newer year for its Red List status: the page need not show it beside Wikidata’s.",
+   "key_sha256": "e347a976167f5542ad59f8b1bed36a6a157fdf5dcc31c8df5ec21ef5269d69d4",
+   "note": "The sentence names only AEWA and CITES protection, which are not Red List statuses.",
+   "rests_on": [
+    "wp:Status_and_conservation/p1/s9"
+   ]
+  },
+  {
+   "bird": "Ciconia nigra",
+   "fact": "label-1",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "The shy stork",
+   "key_sha256": "77d8b5dc246c60dd5a68184b07d9703d12db37a16ba329628423e40ae90d5721",
+   "note": "\"the black stork […]\" and \"avoids contact with people\" carry the title \"The shy stork\".",
+   "rests_on": [
+    "nest2",
+    "wp:lead/p2/s1",
+    "wp:Behaviour/p1/s1",
+    "habits2"
+   ]
+  },
+  {
+   "bird": "Ciconia nigra",
+   "fact": "label-2",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its length",
+   "key_sha256": "f9eea4d33ec092bb87b0087a60b3e3bd69a4a3f5c106b4c19644d85c628ed77a",
+   "note": "The sentence gives 'between 95 and […] ... in length', so 'Its length' names the figure 95–100 cm correctly.",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Ciconia nigra",
+   "fact": "label-3",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its wings, spread",
+   "key_sha256": "b0f1cfdaf2f10e85c7476e85e60685e499ef9892ec8ea9af138f85542ab19194",
+   "note": "The sentence gives 'a 145-to […] ... wingspan', and 'Its wings, spread' is a plain way to say wingspan.",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Ciconia nigra",
+   "fact": "label-4",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "The wing, in an 1899 book",
+   "key_sha256": "cf6d52713bdf8c1df9691d002dab39aa4c2956cbdcb83ce4e09d8a1b08f258fd",
+   "note": "Saunders's 1899 Manual gives 'wing 21 in.', which is about 53.3 cm. The row names the wing, not the wingspan, and the right kind of source and year.",
+   "rests_on": [
+    "number2"
+   ]
+  },
+  {
+   "bird": "Ciconia nigra",
+   "fact": "label-5",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Size and look",
+   "key_sha256": "a39ce6dc3441cd7a653b2dd84f59a4115725666e6e42097e91c270f9833d2046",
+   "note": "The title stands over length, wingspan, weight, the 1899 wing figure and the 1899 description of the adult's plumage and bare parts. All of these are size or look.",
+   "rests_on": [
+    "wp:Description/p1/s1",
+    "wp:Description/p1/s1",
+    "wp:Description/p1/s1",
+    "number2",
+    "size2"
+   ]
+  },
+  {
+   "bird": "Ciconia nigra",
+   "fact": "label-6",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Eggs in a clutch",
+   "key_sha256": "c46bdc6abf1bbb50672856fd953b607927c12f321d20b7de7e6d44ad2f947b81",
+   "note": "The words are 'In a clutch […] ... eggs', so the name over the figure matches.",
+   "rests_on": [
+    "wp:Breeding/p4/s1"
+   ]
+  },
+  {
+   "bird": "Ciconia nigra",
+   "fact": "label-7",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1899 book says:",
+   "key_sha256": "b8143b10b35707cdeb1757dc06710d1e30c61bf017edccdcc505b3c1a04a0ea5",
+   "note": "The quote is from Saunders, An Illustrated Manual of British Birds, 1899: 'The 4–5 eggs are...'. The source is a book and the year 1899 matches.",
+   "rests_on": [
+    "nest3"
+   ]
+  },
+  {
+   "bird": "Ciconia nigra",
+   "fact": "label-8",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the game card, the nest is:",
+   "key_sha256": "dc6d69fc33b5a0e66cc8506d72ef0e126b0579e03ea4458895a737579b16c1cf",
+   "note": "The game card prints 'nest: platform'.",
+   "rests_on": [
+    "card:nest"
+   ]
+  },
+  {
+   "bird": "Ciconia nigra",
+   "fact": "label-9",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its main call, in Wikipedia’s words",
+   "key_sha256": "a038827aeeb7b989f554b41ccf20ca9989e153f3b3bb6a2a8a198f2b7138b1b5",
+   "note": "Wikipedia's sentence reads 'its main call […]', and the block quotes it word for word.",
+   "rests_on": [
+    "wp:Behaviour/p2/s1"
+   ]
+  },
+  {
+   "bird": "Ciconia nigra",
+   "fact": "label-10",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its voice",
+   "key_sha256": "d76bb9353138a40b82657d5dfaeda9a33a8662aa2c15cb31004e2b5a4acf3c8a",
+   "note": "The part holds the young's guttural note, the adults' bill-clattering (1899) and the 'chee leee' main call. All are the bird's sounds, and each is credited to its own source.",
+   "rests_on": [
+    "voice1",
+    "wp:Behaviour/p2/s4",
+    "wp:Behaviour/p2/s1"
+   ]
+  },
+  {
+   "bird": "Ciconia nigra",
+   "fact": "which",
+   "kind": "say",
+   "round": "602",
+   "verdict": "true",
+   "line": "Sweden, Germany, Russia in Europe, Russia in Asia, China and India are filled whole, though the book speaks of less than the whole of each. Denmark and Spain are drawn as their main parts. Turkestan and the Danubian Provinces have no area on the map.",
+   "key_sha256": "5ac4649cb24e9bc16c7b7f1f9638f853b78311323b2638e47b01f9f3afc5c448",
+   "note": "The book names only parts of each filled land: \"south of Sweden\", \"some other parts of Germany\", \"Central and Southern Russia\", \"Siberia up to 55° N. lat.\", China \"near Pekin\" and India \"as far south as the Deccan\". The legend draws Denmark and Spain as \"(main part)\", and Turkestan and the Danubian Provinces get no area, though the grounds do not list the map's set.",
+   "rests_on": [
+    "habitat1",
+    "nest1"
+   ]
+  },
+  {
+   "bird": "Ciconia nigra",
+   "fact": "east",
+   "kind": "fig",
+   "round": "602",
+   "verdict": "true",
+   "line": "The trip, eastern route, about: 7,000 km",
+   "key_sha256": "75f4cda8a46346098e23a48e585808bd81b64a99b935ee564f97e425ccb6289c",
+   "note": "\"around ... 7,000 km (4,300 […]\": the number, the unit and the hedge \"about\" all match.",
+   "rests_on": [
+    "wp:Migration/p1/s5"
+   ]
+  },
+  {
+   "bird": "Ciconia nigra",
+   "fact": "note-6",
+   "kind": "note",
+   "round": "602",
+   "verdict": "true",
+   "line": "The book names “from Morocco to Egypt, Nubia and Abyssinia; and appears to be generally distributed during our cold season down to Cape Colony”, and the map does not draw it: ends of the range, told with “from … to” and “down to”; the filled Northern Africa holds Morocco and Egypt.",
+   "key_sha256": "73a9521645d8f7638ca1a0ef5d03d9480b17d091369561df99447df7d5bad1fd",
+   "note": "\"It is found throughout Northern Africa, from Morocco to Egypt, Nubia and Abyssinia; ... down to Cape Colony\": these are limits of the range, and Northern Africa is filled under Lives.",
+   "rests_on": [
+    "range3"
+   ]
+  },
+  {
+   "bird": "Ciconia nigra",
+   "fact": "note-7",
+   "kind": "note",
+   "round": "602",
+   "verdict": "true",
+   "line": "The book names “the Danubian Provinces, Turkey”, and the map does not draw it: no area of the map’s set is named the Danubian Provinces, and the Turkey of 1899, named here among lands of Europe, is not plainly the land the map calls Turkey today.",
+   "key_sha256": "5616d41673529a985ebfd30e837361b482a2ec496da50a666296fc219d53c0b5",
+   "note": "\"the Danubian Provinces, Turkey\" stand among European lands in the book. The map's list \"Named in the book, not drawn\" includes them.",
+   "rests_on": [
+    "habitat1"
+   ]
+  },
+  {
+   "bird": "Ciconia nigra",
+   "fact": "note-8",
+   "kind": "note",
+   "round": "602",
+   "verdict": "true",
+   "line": "The fills are from a book of 1899, but for Portugal (its main part) and Mongolia, added for sentences of Wikipedia’s; the article has the bird breed in Mongolia’s north. The book’s “Turkey” is left out: the Turkey of 1899 is not plainly today’s. Sweden and Denmark stay filled, though the last line below says the bird no longer breeds there. Nothing is filled for the winter south of the Sahara or for the cut-off population of Southern Africa, both named below.",
+   "key_sha256": "669c8c2f7ee7487ec994c29dd0902d54857315fb226325a05a13f0a33af8a36b",
+   "note": "Portugal rests on \"predominantly in Portugal […] Mongolia's north on \"northern Mongolia south […]\". On Sweden and Denmark the article says \"none verified after […]\". The map fills nothing for \"tropical Sub-Saharan Africa\" or \"An isolated non […]\".",
+   "rests_on": [
+    "habitat1",
+    "wp:lead/p1/s4",
+    "wp:Distribution_and_habitat/p4/s10",
+    "habitat1",
+    "wp:Distribution_and_habitat/p2/s1",
+    "wp:lead/p1/s5",
+    "wp:lead/p1/s7",
+    "wp:Status_and_conservation/p1/s4"
+   ]
+  },
+  {
+   "bird": "Ciconia nigra",
+   "fact": "note-9",
+   "kind": "note",
+   "round": "602",
+   "verdict": "true",
+   "line": "Storks followed by satellite took 37 days on average by the western route and 80 by the eastern.",
+   "key_sha256": "4c9732f7c2a304f5cf4f531c4498c67b4d8ffb7f150ad23345e201606c90d489",
+   "note": "\"satellite tracking yielding […]\", for the western and eastern routes.",
+   "rests_on": [
+    "wp:Migration/p1/s5",
+    "wp:Migration/p1/s5"
+   ]
+  },
+  {
+   "bird": "Ciconia nigra",
+   "fact": "map-13",
+   "kind": "map",
+   "round": "602",
+   "verdict": "true",
+   "line": "On the map the area “Mongolia” is filled and listed under “Breeds”, for these words of Wikipedia’s: “Mongolia”. The page fills it by this clause of its rule: the sentence names a part of the land; a part fills the land whole, as a book’s part does.",
+   "key_sha256": "005714d1e4fc1ac7bc571dde932b5b81916b7c6e10b58f05ea6c0c8c2d4917ac",
+   "note": "\"it breeds in ... northern Mongolia south […]\": the sentence says the bird breeds in a part of Mongolia, which the rule lets fill the whole land.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p4/s10"
+   ]
+  },
+  {
+   "bird": "Ciconia nigra",
+   "fact": "note-1",
+   "kind": "note",
+   "round": "703",
+   "verdict": "true",
+   "line": "A snake stands for “reptiles”, a rat for “small mammals”. The three words are an 1899 book’s.",
+   "key_sha256": "b49704437b09be31c0f6a3fd6d70da5f451ec46c6f949daa102eb84c2c8fea49",
+   "note": "Saunders 1899, p. 390 lists 'frogs, reptiles, small mammals' among the foods, so the three words are an 1899 book's. The pictures are a snake (lorc/snake) and a rat (delapouite/rat), both marked as stand-ins, as the line says.",
+   "rests_on": [
+    "food1",
+    "food1",
+    "food1"
+   ]
+  }
+ ]
+}

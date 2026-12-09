@@ -1,0 +1,82 @@
+{
+ "bird": "Actitis hypoleucos",
+ "fills": [
+  {
+   "area": "con-europe",
+   "kind": "breeds",
+   "words": "In Europe this species makes its slight nest",
+   "fact": "map1"
+  },
+  {
+   "area": "GBR",
+   "kind": "lives",
+   "words": "those killed in the British Islands",
+   "fact": "map2"
+  },
+  {
+   "area": "IRL",
+   "kind": "lives",
+   "words": "those killed in the British Islands",
+   "fact": "map2"
+  },
+  {
+   "area": "con-africa",
+   "kind": "lives",
+   "words": "very generally distributed over Africa from north to south",
+   "fact": "map3"
+  },
+  {
+   "area": "CHN",
+   "kind": "lives",
+   "words": "specimens from China, Japan",
+   "fact": "map4"
+  },
+  {
+   "area": "JPN",
+   "kind": "lives",
+   "words": "specimens from China, Japan",
+   "fact": "map4"
+  },
+  {
+   "area": "sub-southern-asia",
+   "kind": "winters",
+   "words": "southern Asia",
+   "fact": "mapw1",
+   "source": "wikipedia"
+  },
+  {
+   "area": "AUS",
+   "kind": "winters",
+   "words": "Australia",
+   "fact": "mapw2",
+   "source": "wikipedia"
+  }
+ ],
+ "not_drawn": [
+  {
+   "words": "the Indian Islands",
+   "why": "a group of islands named as a whole; no area of the map’s set has that name",
+   "fact": "nd1"
+  },
+  {
+   "words": "appears to be almost universally distributed over the Old World",
+   "why": "the book says only that it appears so, and “almost”; and the Old World is no area of the map’s set",
+   "fact": "nd2"
+  },
+  {
+   "words": "if so, the species is an inhabitant of nearly every country of the world",
+   "why": "said under an “if so” and with a “nearly”; the words name no country",
+   "fact": "nd3"
+  },
+  {
+   "words": "every colony, with the exception of that on the north coast",
+   "why": "colonies that the words do not name; no area of the map’s set has such a name",
+   "fact": "nd4"
+  },
+  {
+   "words": "at Swan River and at Port Essington",
+   "why": "two places where one man observed the bird, by their names a river and a port; no area of the map’s set has either name",
+   "fact": "nd5"
+  }
+ ]
+}

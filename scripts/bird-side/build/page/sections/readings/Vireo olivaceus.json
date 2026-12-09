@@ -1,0 +1,922 @@
+{
+ "about": "A second reader’s verdict on every line, note, title and name of a page in sections. Each reading is held to the very words read: “key_sha256” is the SHA-256 of the line, then “ ⟵ ”, then the words it rests on joined by “ ¦ ” (sections.reading_key); the generator makes those words anew from the pinned sources and looks the hash up. “rests_on” names where those words stand. The grounds themselves are not kept (they may be sentences of Wikipedia’s); a reader’s note is kept with any row of five words or more of such a sentence cut short. Written by tools/sections_readings.py.",
+ "readings": [
+  {
+   "bird": "Vireo olivaceus",
+   "fact": "lead1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "This small American songbird is among the birds that sing the most in all the bird world.",
+   "key_sha256": "ebe7538e46ce904086cd21f68588ee02cb83b78fc29c5501e6cba7e5a095ffee",
+   "note": "Grounds: \"a small American songbird\" and \"one of the […]\". \"Among the birds that sing the most\" is a plain rendering of \"one of the […]\".",
+   "rests_on": [
+    "wp:lead/p1/s1",
+    "wp:Song/p1/s1"
+   ]
+  },
+  {
+   "bird": "Vireo olivaceus",
+   "fact": "lead1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A 1903 book calls it “a voluble, tireless songster”: a talkative singer that does not tire.",
+   "key_sha256": "3952e44b291e244ebd398b100f63d28133621346a33ba788fdba91cea758201c",
+   "note": "Coues, Key to North American Birds, 1903, p. 364 has \"a voluble, tireless songster\". The gloss \"talkative singer that does not tire\" adds nothing to those words.",
+   "rests_on": [
+    "voice1"
+   ]
+  },
+  {
+   "bird": "Vireo olivaceus",
+   "fact": "songs",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "A record day of singing: over 20,000 songs",
+   "key_sha256": "ef19247a20f894651f6d33734ba64e0ddc497419c9808c660e6f5f9ae7c4ea40",
+   "note": "The grounds say the species \"holds the […]\". The figure, the unit and the \"over\" hedge all match.",
+   "rests_on": [
+    "wp:Song/p1/s3"
+   ]
+  },
+  {
+   "bird": "Vireo olivaceus",
+   "fact": "lead2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "No other kind of bird is on record with so many songs in one day.",
+   "key_sha256": "3eff65a3a8af5af0bfa0b3426052924730f91f1edbfd9342d22cd4b264d520cb",
+   "note": "\"holds the record […]\" carries the line that no other kind is on record with so many.",
+   "rests_on": [
+    "wp:Song/p1/s3"
+   ]
+  },
+  {
+   "bird": "Vireo olivaceus",
+   "fact": "lead3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It usually sings from high in the trees and keeps on for a long time, in a rhythm like a question and its answer.",
+   "key_sha256": "c5676e4054e0aa771314505d873f9d47bdb6ac60f0016e500dcb0b44da310f2a",
+   "note": "\"usually sing high […]\". The line keeps \"usually\" and adds nothing.",
+   "rests_on": [
+    "wp:Song/p1/s2"
+   ]
+  },
+  {
+   "bird": "Vireo olivaceus",
+   "fact": "look1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A grown bird is mainly olive-green above and white below. Its crown is grey with a black edge, and the iris of its eye is red.",
+   "key_sha256": "a5ea41425e690040f3bf2039dff4e209388e1b42ee26f7cad97b34ff21dfd2b3",
+   "note": "\"Adults are mainly […]\". The line keeps the hedge \"mainly\".",
+   "rests_on": [
+    "wp:Description_and_systematics/p1/s1"
+   ]
+  },
+  {
+   "bird": "Vireo olivaceus",
+   "fact": "look1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Through the eye runs a dark, blackish line, and just over it lies a broad stripe of white.",
+   "key_sha256": "464dbe5c9d2c6c3f6e830f10102a5d783b5d4279c47550b2e8a1c7028dc6b6e4",
+   "note": "\"a dark blackish […]\". \"Broad\" is a plain word for \"wide\".",
+   "rests_on": [
+    "wp:Description_and_systematics/p1/s2"
+   ]
+  },
+  {
+   "bird": "Vireo olivaceus",
+   "fact": "look2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its legs are thick and blue-grey, and its bill is stout. The flanks and the feathers under the tail are yellowish, though only faintly in some populations.",
+   "key_sha256": "abc18192b96278ce63c10171e9a51441548172d05afa72123bf6ffe39ce1273b",
+   "note": "\"thick blue-grey […]\" and \"yellowish on the […])\". \"Feathers under the tail\" renders undertail coverts, and the line keeps the hedge.",
+   "rests_on": [
+    "wp:Description_and_systematics/p1/s3",
+    "wp:Description_and_systematics/p1/s4"
+   ]
+  },
+  {
+   "bird": "Vireo olivaceus",
+   "fact": "look2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A 1903 book finds it little different with age, sex or season; young birds and birds in fall are the brightest coloured.",
+   "key_sha256": "73521b39252b1777ca333229aa6d11081dfde847b93f2fdcd9471443a13c5c3a",
+   "note": "Coues 1903, p. 363: \"Little different with age, sex, or season; young and fall birds the brightest colored\". The line leaves out the \"especially on sides…\" detail, which is not a fault.",
+   "rests_on": [
+    "age"
+   ]
+  },
+  {
+   "bird": "Vireo olivaceus",
+   "fact": "hab1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its breeding places are open wooded areas.",
+   "key_sha256": "daaa6db9805cd381abaf8510c04eec560194eec5fb41e2e3e5dafd4b131dc90f",
+   "note": "\"The breeding habitat […]\". The line leaves the places out, which is allowed.",
+   "rests_on": [
+    "wp:Ecology/p1/s1"
+   ]
+  },
+  {
+   "bird": "Vireo olivaceus",
+   "fact": "hab2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A 1903 book finds it in woodland, and in most places the most abundant bird of its genus.",
+   "key_sha256": "202e6e3159376dba758a6026467b6f120c5a9b7e97303f4d60abba9ba9e7ba44",
+   "note": "The book says \"In most places the most abundant species of the genus, in woodland\", and the line keeps both the hedge and the habitat.",
+   "rests_on": [
+    "voice1"
+   ]
+  },
+  {
+   "bird": "Vireo olivaceus",
+   "fact": "food1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In its summer range it eats mainly insects. That diet, rich in protein, feeds its young and builds up fat for the later journey south.",
+   "key_sha256": "a7ceaf96f5a1b16696435a79ee84fef7bacbff4b464e9b7d91749c2b4acd04e6",
+   "note": "\"In their summer […]\" matches the line, with \"primarily\" kept as \"mainly\".",
+   "rests_on": [
+    "wp:Ecology/p3/s1"
+   ]
+  },
+  {
+   "bird": "Vireo olivaceus",
+   "fact": "food2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It picks insects off the leaves of trees, and sometimes snatches them while hovering. It mainly favours aphids, beetles and caterpillars.",
+   "key_sha256": "3c7fc7a5e9675651597c1ed4764d3e6d15b9e4555b318e6b6017f0d6198382fa",
+   "note": "\"glean insects from […]\": the line keeps both \"primarily\" and \"sometimes\".",
+   "rests_on": [
+    "wp:Ecology/p3/s2"
+   ]
+  },
+  {
+   "bird": "Vireo olivaceus",
+   "fact": "food3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In its winter quarters it lives almost wholly on fruit. Trees in fruit, such as the tamanqueiro or the gumbo-limbo, draw it into parks and gardens.",
+   "key_sha256": "0613f194c39897d93d9535bb3fc8a46038357f3b83cdfcea58c7d8fc21865a75",
+   "note": "\"almost exclusively frugivores\" and \"trees bearing fruit […] ... or gumbo-limbo ... will attract them […]\" are rendered faithfully.",
+   "rests_on": [
+    "wp:Ecology/p4/s1"
+   ]
+  },
+  {
+   "bird": "Vireo olivaceus",
+   "fact": "nest1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its cup-shaped nest sits in the fork of a branch of a tree.",
+   "key_sha256": "ad4f8e759d1f394faeb96cc4db66e73846e43cc3fd798a1fa21cb8e075a5dc35",
+   "note": "\"The nest is […].\"",
+   "rests_on": [
+    "wp:Ecology/p5/s1"
+   ]
+  },
+  {
+   "bird": "Vireo olivaceus",
+   "fact": "nest1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A 1903 book: the nest is often in a sapling, a young tree.",
+   "key_sha256": "48995e2a8f9494cbd3b5f011d765c6173339c21a351adf7e01d58051210ca329",
+   "note": "The book says \"nest often in a sapling\"; \"often\" is kept and \"a young tree\" is only a plain gloss of sapling.",
+   "rests_on": [
+    "nest1"
+   ]
+  },
+  {
+   "bird": "Vireo olivaceus",
+   "fact": "eggs1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A 1903 book measures the eggs as “0.80 × 0.55”. It prints no unit beside the two numbers.",
+   "key_sha256": "5703d566119f5baff41aaa8bcad9422caa9676c70b4e565e11385be3ae3e0f73",
+   "note": "The book prints \"Eggs 0.80 × 0.55\" with no unit, so the line's remark on the missing unit holds as far as the ground shows.",
+   "rests_on": [
+    "nest1"
+   ]
+  },
+  {
+   "bird": "Vireo olivaceus",
+   "fact": "cow1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The brown-headed cowbird is a nest parasite of this vireo, which is among the hosts it uses most commonly.",
+   "key_sha256": "396020a5d1df08e7d077ff24dbf3932a94739615518ee4e3088b5a7198e53cee",
+   "note": "\"suffers from nest […]\" matches the line.",
+   "rests_on": [
+    "wp:Ecology/p5/s2"
+   ]
+  },
+  {
+   "bird": "Vireo olivaceus",
+   "fact": "beh1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It has a large repertoire: a big store of different song types.",
+   "key_sha256": "c214c2ffaecfc3699bd32d884b07d759795583868f45e3fcd59f3cc7ce23da65",
+   "note": "\"Red-eyed vireos […]\" of \"song types\"; the line adds nothing beyond that.",
+   "rests_on": [
+    "wp:Song/p2/s3"
+   ]
+  },
+  {
+   "bird": "Vireo olivaceus",
+   "fact": "types-avg",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "On average, one bird’s song types: 31.4 types",
+   "key_sha256": "5e373245738167647bdc6ed422e321aa04e6ab31db3554b4f9ad75d20277b1dd",
+   "note": "The sentence gives 31.4 as what \"one study\" found, but the figure's name drops that hedge and reads as a general average.",
+   "rests_on": [
+    "wp:Song/p2/s3"
+   ]
+  },
+  {
+   "bird": "Vireo olivaceus",
+   "fact": "types-one",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "One bird in the study sang: 73 types",
+   "key_sha256": "a6131b569aecd00228335c56bff7ccd372b0d3930a1221bd622a32e06b2bc28c",
+   "note": "The grounds say \"one individual singing […]\" in the study, which matches the line.",
+   "rests_on": [
+    "wp:Song/p2/s3"
+   ]
+  },
+  {
+   "bird": "Vireo olivaceus",
+   "fact": "voice2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its songs usually come 0.8 to 1 second apart, though at times the rate may be slower or faster.",
+   "key_sha256": "6e4cf716165db170c3381e904c189b1c389be42f33164a3bbe77809d73ca2da5",
+   "note": "The line keeps \"usually spaced 0.8 […]\" and the hedge \"at times they […]\".",
+   "rests_on": [
+    "wp:Song/p2/s2"
+   ]
+  },
+  {
+   "bird": "Vireo olivaceus",
+   "fact": "map1w",
+   "kind": "say",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "the book says it “breeds throughout its N. Am. range”; and a ruling of the map’s owner (7 Dec 2026): for a book’s “Eastern N. Am.” Canada and the main part of the United States are filled, each whole",
+   "key_sha256": "8ba937de8505e2d4d3066b4c1bbdd5fad4c92820615895f189ce7dd54ba1ee78",
+   "note": "The quote \"breeds throughout its N. Am. range\" is the book's own words (Coues, 1903). Nothing in the grounds shows the 7 Dec 2026 ruling of the map's owner, so I cannot confirm that \"Eastern N. Am.\" fills Canada and the main United States, each whole.",
+   "rests_on": [
+    "range1"
+   ]
+  },
+  {
+   "bird": "Vireo olivaceus",
+   "fact": "which",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The two lands are filled whole, which is more land than the book means: “Eastern N. Am.” is the east of North America. The limits the book names to the north, to the west and for the winter are not drawn; “About this map” lists them.",
+   "key_sha256": "4120d8fefd30e85c54126e57ca04e3345cccb8f4367a517ae313803d934c30cb",
+   "note": "The legend fills Canada and the United States (main part) for the book's \"Eastern N. Am.\", which is more land than the book means. The map's words list the north, west and winter limits as \"Named in the book, not drawn\". The heading \"About this map\" is not itself shown in the grounds.",
+   "rests_on": [
+    "range1"
+   ]
+  },
+  {
+   "bird": "Vireo olivaceus",
+   "fact": "rng1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It breeds across Canada, and in the east and north-west of the United States. To some western states, California above all, it comes as a visitor.",
+   "key_sha256": "7d94321e9f1d0b15f435633fa452a0d43c9edbf23a6f24c907cae8b7621c464e",
+   "note": "The grounds give breeding \"across Canada and […]\" and \"a visitor to […]\".",
+   "rests_on": [
+    "wp:Ecology/p1/s1",
+    "wp:Vagrancy/p1/s1"
+   ]
+  },
+  {
+   "bird": "Vireo olivaceus",
+   "fact": "rng1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A 1903 book has it north to Hudson’s Bay “and even Greenland”, and west sometimes as far as Utah, Washington and British Columbia.",
+   "key_sha256": "14ff331d4031c8948321cbb616c4b71e7fea1454531cbe157b4499cb11909bbc",
+   "note": "The book says \"N. to Hudson's Bay and even Greenland; W. sometimes to Utah, Washington, and British Columbia\". The grounds show it as Coues, 1903, which matches \"A 1903 book\".",
+   "rests_on": [
+    "range1"
+   ]
+  },
+  {
+   "bird": "Vireo olivaceus",
+   "fact": "rng2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "For the winter it migrates to South America.",
+   "key_sha256": "66b9c02e9c4884cda2ed410cadcac238c256227234603d4d4ae8e0e686c28a97",
+   "note": "The grounds say \"These birds migrate […].\"",
+   "rests_on": [
+    "wp:Ecology/p1/s2"
+   ]
+  },
+  {
+   "bird": "Vireo olivaceus",
+   "fact": "rng2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The 1903 book has it winter from the Gulf States southward to northern South America.",
+   "key_sha256": "6ae53287e59bb5c4674e478528aedf14662b98e371301dccea7ec0bfb88f52c3",
+   "note": "The 1903 book says it \"winters from the Gulf States southward to northern S. Am.\"",
+   "rests_on": [
+    "range1"
+   ]
+  },
+  {
+   "bird": "Vireo olivaceus",
+   "fact": "rng3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Mexico and Latin America are important stops on its migration. No population lives there permanently: the species is wholly migratory.",
+   "key_sha256": "990fd408521d95da65d1e3e9dfc1f4f614aa010ba3f304eac398728e55536eb6",
+   "note": "The grounds say \"important migratory stopovers […]\" and \"an exclusively migratory species\".",
+   "rests_on": [
+    "wp:Ecology/p1/s3"
+   ]
+  },
+  {
+   "bird": "Vireo olivaceus",
+   "fact": "rng3b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It migrates mainly in May and in September.",
+   "key_sha256": "93de9e03fb3de22d16993895e7367529ec7f83d2d344faa66f568ce4959d9f1d",
+   "note": "The grounds say \"Migration primarily occurs […]\", and the line's \"mainly\" keeps that hedge.",
+   "rests_on": [
+    "wp:Ecology/p1/s4"
+   ]
+  },
+  {
+   "bird": "Vireo olivaceus",
+   "fact": "con1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It is a common bird throughout its vast range.",
+   "key_sha256": "30beb41bf28c1ef1a591f168d2d4e8916e0b76cb609beaaa66dd02a348496b99",
+   "note": "The grounds say \"Common across its […]\"; the line drops the IUCN clause, which it may leave out.",
+   "rests_on": [
+    "wp:lead/p1/s3"
+   ]
+  },
+  {
+   "bird": "Vireo olivaceus",
+   "fact": "con2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "As with other kinds of birds, climate change has made it shift the timing of its migration forward.",
+   "key_sha256": "c4ab0027a122bd8af2cc99aaf216b12e735bb7f45030a5254b6a7a0c7c0129ab",
+   "note": "The grounds say \"Following a trend […]\", and the line says just that.",
+   "rests_on": [
+    "wp:Ecology/p2/s1"
+   ]
+  },
+  {
+   "bird": "Vireo olivaceus",
+   "fact": "con2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Whether this affects how well it breeds is unclear.",
+   "key_sha256": "e096cd7527fc534da0cf4eb61c8ea324cbe69325c339cf81476cb2fd624d00eb",
+   "note": "The grounds say \"It is unclear […]\"; the line keeps the uncertainty.",
+   "rests_on": [
+    "wp:Ecology/p2/s2"
+   ]
+  },
+  {
+   "bird": "Vireo olivaceus",
+   "fact": "ff1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It is often quite an acrobat when it reaches for fruit, and will even hang upside down to get at particular berries.",
+   "key_sha256": "68c0bd5e1c7f1f600fb5622fd87b0ff3ef51fd2ed79d40a6dc6df6a697eac1b5",
+   "note": "The grounds say \"often quite acrobatic […]\"; the hedge \"often\" is kept.",
+   "rests_on": [
+    "wp:Ecology/p4/s2"
+   ]
+  },
+  {
+   "bird": "Vireo olivaceus",
+   "fact": "ff2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Birds that breed in the boreal forest of the north-west first fly east, and only afterwards start their journey south.",
+   "key_sha256": "8996822316cda02a7cf9db17f4a8f8fc2bcb278af69d61ee1aa08c65eba36161",
+   "note": "The grounds say \"populations that breed […]\"; leaving out the months is no fault.",
+   "rests_on": [
+    "wp:Ecology/p1/s4"
+   ]
+  },
+  {
+   "bird": "Vireo olivaceus",
+   "fact": "ff3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Of the American passerines that stray to Europe, it is among the more frequent. There are more than a hundred records, chiefly from Great Britain and Ireland.",
+   "key_sha256": "a30f5a712b0010e691fcd0f0406bc730b895ba7792800d9d05aa88fb2f64a979",
+   "note": "The grounds say \"one of the […]\"; \"chiefly\" keeps the hedge \"mainly\".",
+   "rests_on": [
+    "wp:Vagrancy/p1/s2"
+   ]
+  },
+  {
+   "bird": "Vireo olivaceus",
+   "fact": "nam1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The word “vireo” is Latin. It named some green bird that migrates: possibly the European greenfinch, or perhaps the female of the golden oriole.",
+   "key_sha256": "e3852c2faa51357a131402e4643216747e6b47b1ee6516a8b936f1c425e94a4e",
+   "note": "The grounds say \"a Latin word […]\"; both hedges are kept and only the order is swapped.",
+   "rests_on": [
+    "wp:lead/p2/s1"
+   ]
+  },
+  {
+   "bird": "Vireo olivaceus",
+   "fact": "nam1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "“Olivaceus” is Neo-Latin and means olive-green; it comes from oliva, the Latin word for olive.",
+   "key_sha256": "a510aad666f3474098b3a0a16aa95eeb4259a44f47ec73e69c0895efba03dee2",
+   "note": "The grounds say \"Neo-Latin for […]')\", which the line matches.",
+   "rests_on": [
+    "wp:lead/p2/s2"
+   ]
+  },
+  {
+   "bird": "Vireo olivaceus",
+   "fact": "nam2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A 1903 book calls it the Red-eyed Greenlet, and also The Preacher.",
+   "key_sha256": "18b16a731f3b70f6aae00562d5327bbeec5140c0c4c2f481f8fae8e545ecccee",
+   "note": "The grounds are Coues, Key to North American Birds, 1903, which gives \"Red-eyed Greenlet. The Preacher.\"; the kind of source and the year match.",
+   "rests_on": [
+    "H:s"
+   ]
+  },
+  {
+   "bird": "Vireo olivaceus",
+   "fact": "nam3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It looks somewhat like a warbler, but it is no close relative of the New World warblers.",
+   "key_sha256": "b6505d43a671b213d5b5ad8be490a47b9ad187ac3b7dc9eda4e355a05452d474",
+   "note": "The grounds say \"somewhat warbler-like […])\", which the line matches.",
+   "rests_on": [
+    "wp:lead/p1/s2"
+   ]
+  },
+  {
+   "bird": "Vireo olivaceus",
+   "fact": "nam4",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Three other vireos were once counted as one species with it: the Noronha vireo, the chivi vireo and the yellow-green vireo. Of the three, the chivi was the last to be split off.",
+   "key_sha256": "6118168b89c7108faa52e63208336925763c050e5e5b1b42c478e9f4a7d607aa",
+   "note": "The ground names the yellow-green, chivi and Noronha vireos as once 'considered to be conspecific' and says 'the chivi vireo […]'. The line says no more than that.",
+   "rests_on": [
+    "wp:Description_and_systematics/p2/s1"
+   ]
+  },
+  {
+   "bird": "Vireo olivaceus",
+   "fact": "nf-clutch",
+   "kind": "none",
+   "round": "601",
+   "verdict": "true",
+   "line": "Looked for, and not found: how many eggs it lays in a clutch. Read for it: Wikipedia, “Red-eyed vireo”, the revision of 28 November 2026: no sentence, list or caption gives a number of eggs. Coues, 1903, vol. 1, pp. 363–364: the size of the eggs only, no number of them. Wikidata, item Q582976, as it stood on 14 November 2026: a “litter size” of 3.9, which is no whole number; by its look it is a mean, the item does not say so, and so this page does not show it as a count.",
+   "key_sha256": "e473925b4b0b83e05513407c78fd0395a02f3c009769dfeeb6fd51018dc21675",
+   "note": "No sentence, list, caption or box row of the article gives a number of eggs. Coues gives only 'Eggs 0.80 × 0.55'. The line rightly reports Wikidata's 'litter size: 3.9' and says why it is not shown as a count."
+  },
+  {
+   "bird": "Vireo olivaceus",
+   "fact": "nf-weight",
+   "kind": "none",
+   "round": "601",
+   "verdict": "true",
+   "line": "Not shown: how much it weighs. Wikipedia has a weight only in a list of measurements, and this page cites sentences alone. Read for it: Wikipedia, “Red-eyed vireo”, the revision of 28 November 2026: its section “Description and systematics” has a weight in a list of measurements, not in a sentence, so the figure is not shown. Coues, 1903, vol. 1, pp. 363–364: none. Wikidata, item Q582976, as it stood on 14 November 2026: no mass.",
+   "key_sha256": "c2da0d6c287978ccaa0f3db5b6a03155e004bd9c0c73921c6e2f128723ca3def",
+   "note": "The weight stands only in a list under 'Description and systematics' ('Weight: 0.4–0.9 oz (12–26 g)'), not in a sentence. Coues has no weight and Wikidata has no mass, as the line says."
+  },
+  {
+   "bird": "Vireo olivaceus",
+   "fact": "note-1",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "A flying beetle stands for “beetles”.",
+   "key_sha256": "bc5cab36744a0559b0b01c1c27943d6f6a9fa6f1d3d6337d6c10a60fd55cf843",
+   "note": "The picture under 'beetles' is delapouite/flying-beetle, judged a 'stand-in' for the word. The word rests on 'caterpillars, beetles, and aphids'.",
+   "rests_on": [
+    "wp:Ecology/p3/s2",
+    "wp:Ecology/p3/s2",
+    "wp:Ecology/p4/s2"
+   ]
+  },
+  {
+   "bird": "Vireo olivaceus",
+   "fact": "note-2",
+   "kind": "note",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "Both numbers are from one study.",
+   "key_sha256": "bd55f7e5167fb0ba83fc2e6e14bf5a7127c96013698dc4cf046742d42bd39874",
+   "note": "The sentence says 'one study finding […]'. It is not plain that the 73-type bird belongs to that same study, so 'Both numbers are from one study' may say more than the grounds.",
+   "rests_on": [
+    "wp:Song/p2/s3",
+    "wp:Song/p2/s3"
+   ]
+  },
+  {
+   "bird": "Vireo olivaceus",
+   "fact": "note-3",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “N. to Hudson’s Bay and even Greenland”, and the map does not draw it: a limit (“N. to”): the book says how far north the range reaches; Hudson’s Bay is a bay of the sea, and Greenland is named only as the farthest end.",
+   "key_sha256": "73527f4ef62d6b0bfbbc1389257b5f58e4a0bc2776a00abb5f1efe9355622162",
+   "note": "'N. to Hudson’s Bay and even Greenland' is a limit of the range northward, with Greenland its farthest end. The line describes it rightly as not drawn.",
+   "rests_on": [
+    "range1"
+   ]
+  },
+  {
+   "bird": "Vireo olivaceus",
+   "fact": "note-4",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “W. sometimes to Utah, Washington, and British Columbia”, and the map does not draw it: a limit (“W. … to”) that the book hedges with “sometimes”: how far west the bird now and then reaches.",
+   "key_sha256": "72a00519057ced1213d4212c0bf0ab748788ea8c82a90faea63c31632017ba0f",
+   "note": "'W. sometimes to Utah, Washington, and British Columbia' is a western limit hedged by 'sometimes'. The note keeps the hedge.",
+   "rests_on": [
+    "range1"
+   ]
+  },
+  {
+   "bird": "Vireo olivaceus",
+   "fact": "note-5",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “winters from the Gulf States southward to northern S. Am.”, and the map does not draw it: the two ends of the winter range (“from … southward to”); no area of the map’s set is named the Gulf States, and northern S. Am. is a part of a continent told by a direction.",
+   "key_sha256": "ff07b4da2305c06177a3fabdd396f90e8875bbf26afb47ba53c79ee77ce2ee96",
+   "note": "'winters from the Gulf States southward to northern S. Am.' gives the two ends of the winter range. Neither the Gulf States nor 'northern S. Am.' is an area of the map's set.",
+   "rests_on": [
+    "range1"
+   ]
+  },
+  {
+   "bird": "Vireo olivaceus",
+   "fact": "note-6",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The breeding lands are filled from a book of 1903, each whole, though the first line below has the bird breed only in the east and north-west of the United States. South America is filled whole for a sentence of Wikipedia’s; the book ends the winter range in northern South America. Mexico, named below as a stop on migration, is not filled.",
+   "key_sha256": "12007d61e6d684b81b2996d653b0c15e44f48f435ceca441a3e60bed6bfe90c6",
+   "note": "The map lists 'Breeds: Canada, United States (main part)' and 'Winters: South America', resting on 'migrate to South […]'. The book has 'northern S. Am.' and Wikipedia has 'east and north-west'. Mexico, a 'migratory stopover', is not filled, matching the map.",
+   "rests_on": [
+    "range1",
+    "wp:Ecology/p1/s2",
+    "wp:Ecology/p1/s1",
+    "wp:Vagrancy/p1/s1",
+    "wp:Ecology/p1/s2",
+    "range1",
+    "wp:Ecology/p1/s3"
+   ]
+  },
+  {
+   "bird": "Vireo olivaceus",
+   "fact": "map-1",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Canada” (a country of the map’s set) is filled whole and listed under “Breeds”, for these words of the book: “Eastern N. Am.”. The legend’s word rests on: the book says it “breeds throughout its N. Am. range”; and a ruling of the map’s owner (7 Dec 2026): for a book’s “Eastern N. Am.” Canada and the main part of the United States are filled, each whole. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "5412603e5de733be3a0dc95d98d760ad8d99b830c34ea2fe296bd9d7298bae1b",
+   "note": "The book's 'Eastern N. Am.' together with 'breeds throughout its N. Am. range' supports 'Breeds' under the named ruling of 7 Dec 2026, which fills Canada whole for 'Eastern N. Am.'. Under the page's rule it is no fault that the book means only the eastern part of Canada.",
+   "rests_on": [
+    "range1"
+   ]
+  },
+  {
+   "bird": "Vireo olivaceus",
+   "fact": "map-2",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “United States (main part)” (a subunit of the map’s set) is filled whole and listed under “Breeds”, for these words of the book: “Eastern N. Am.”. The legend’s word rests on: the book says it “breeds throughout its N. Am. range”; and a ruling of the map’s owner (7 Dec 2026): for a book’s “Eastern N. Am.” Canada and the main part of the United States are filled, each whole. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "cbc9c91bc631986411cd0a1981c7380ca4657eccbc143f814bf3148e9611b3f3",
+   "note": "The book says \"Eastern N. Am.\" and \"breeds throughout its N. Am. range\", and the ruling of 7 Dec 2026 fills the main part of the United States whole for \"Eastern N. Am.\". The book means only the eastern part, which the rule allows.",
+   "rests_on": [
+    "range1"
+   ]
+  },
+  {
+   "bird": "Vireo olivaceus",
+   "fact": "map-3",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “South America” is filled and listed under “Winters”, for these words of Wikipedia’s: “South America”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "92b9c5ac0c475112abcc9e84803352fe5dc1fc339cfb24f307f4e84955cac81a",
+   "note": "\"These birds migrate […]\" names South America as a wintering place, with no hedge.",
+   "rests_on": [
+    "wp:Ecology/p1/s2"
+   ]
+  },
+  {
+   "bird": "Vireo olivaceus",
+   "fact": "status-read-1",
+   "kind": "status",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wikidata gives this bird the Red List status “least concern” (from the Red List’s edition of 2021). The sentence of Wikipedia’s given as the ground states no other Red List status of the bird, and no newer year for its Red List status: the page need not show it beside Wikidata’s.",
+   "key_sha256": "a946ff130fc9023829e735f309f4287e0c1f8a760243c4002ef5376a668af0e4",
+   "note": "\"not considered threatened […]\" states no other Red List status and no newer year; it agrees with least concern.",
+   "rests_on": [
+    "wp:lead/p1/s3"
+   ]
+  },
+  {
+   "bird": "Vireo olivaceus",
+   "fact": "label-1",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "The tireless singer",
+   "key_sha256": "17e9db383db3b0b361ca2343d8f7809914472990f687725cdad18453f853e3f2",
+   "note": "The book's words \"a voluble, tireless songster\" and the record of \"more than 20,000 […]\" carry the title.",
+   "rests_on": [
+    "wp:lead/p1/s1",
+    "wp:Song/p1/s1",
+    "voice1",
+    "wp:Song/p1/s3",
+    "wp:Song/p1/s3",
+    "wp:Song/p1/s2"
+   ]
+  },
+  {
+   "bird": "Vireo olivaceus",
+   "fact": "label-2",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "How long",
+   "key_sha256": "ffab9d334b78f8e7c7c02ecbec251b906e7325a2c3db0d8c7ea6fe939a7620cb",
+   "note": "The book's \"length 5.75–6.25\" is a length, so \"How long\" fits. 14.6–15.9 cm matches the span if it is read in inches, though the ground prints no unit.",
+   "rests_on": [
+    "len"
+   ]
+  },
+  {
+   "bird": "Vireo olivaceus",
+   "fact": "label-3",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "From a 1903 book.",
+   "key_sha256": "aef98da5ce5e4619d7d2771b7269b07f65c033de0b96d7df2dbcc46cab850dd7",
+   "note": "The figure comes from Coues, Key to North American Birds, 1903, p. 364: a 1903 book.",
+   "rests_on": [
+    "len"
+   ]
+  },
+  {
+   "bird": "Vireo olivaceus",
+   "fact": "label-4",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wings spread",
+   "key_sha256": "c75393a87f81d04fd0a598de57c9ba460d97a5450bc24fb5ccc361e5fc547869",
+   "note": "The book's \"extent 9.75–10.75\" is the spread of the wings, and 24.8–27.3 cm matches the span in inches.",
+   "rests_on": [
+    "ext"
+   ]
+  },
+  {
+   "bird": "Vireo olivaceus",
+   "fact": "label-5",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "From the same book.",
+   "key_sha256": "0cb76e3d3de8fd6c56568de8a1f2e11763c952320af4dc34c17b098b98fe2ab0",
+   "note": "The extent figure is from the same 1903 Coues book as the length figure.",
+   "rests_on": [
+    "ext"
+   ]
+  },
+  {
+   "bird": "Vireo olivaceus",
+   "fact": "label-6",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its length",
+   "key_sha256": "cd325a2957c07521568a5befa47925d539e2c10464558637a91ad54cf04b6a84",
+   "note": "\"length 5.75–6.25\" is the bird's length, which the row name says.",
+   "rests_on": [
+    "len"
+   ]
+  },
+  {
+   "bird": "Vireo olivaceus",
+   "fact": "label-7",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its wings, spread",
+   "key_sha256": "4432f37e659c450b921862a9d1ec989d1572a887c53deda8b006de262300f0ab",
+   "note": "\"extent 9.75–10.75\" is the wing spread, which the row name says.",
+   "rests_on": [
+    "ext"
+   ]
+  },
+  {
+   "bird": "Vireo olivaceus",
+   "fact": "label-8",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Size and look",
+   "key_sha256": "3ffc6480f4efd06d5ff0f1857e7027091c6766cedd3537e44e3329b410fcf85a",
+   "note": "The title stands over the length (5.75–6.25 in ≈ 14.6–15.9 cm), the extent (9.75–10.75 in ≈ 24.8–27.3 cm) and the plumage, leg and bill descriptions, which are all size and look.",
+   "rests_on": [
+    "len",
+    "ext",
+    "wp:Description_and_systematics/p1/s1",
+    "wp:Description_and_systematics/p1/s2",
+    "wp:Description_and_systematics/p1/s3",
+    "wp:Description_and_systematics/p1/s4",
+    "age"
+   ]
+  },
+  {
+   "bird": "Vireo olivaceus",
+   "fact": "label-9",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the game card, the nest is:",
+   "key_sha256": "248b79cfcb03da0417a0a9ea502bf026f058f41350eb4da703d7f8016e7621a5",
+   "note": "The game card prints \"nest: wild\", and the words stand only over that.",
+   "rests_on": [
+    "card:nest"
+   ]
+  },
+  {
+   "bird": "Vireo olivaceus",
+   "fact": "label-10",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Behaviour and voice",
+   "key_sha256": "b60d72c23deecbbd033fd34e4c08ba21dce152f74296947d1e9457e44cb25cda",
+   "note": "The title stands over the song repertoire (31.4 and 73 song types) and the song spacing (\"usually spaced 0.8 […]\"), which are voice and singing behaviour. It claims nothing beyond them.",
+   "rests_on": [
+    "wp:Song/p2/s3",
+    "wp:Song/p2/s3",
+    "wp:Song/p2/s3",
+    "wp:Song/p2/s2"
+   ]
+  },
+  {
+   "bird": "Vireo olivaceus",
+   "fact": "types-avg",
+   "kind": "fig",
+   "round": "602",
+   "verdict": "true",
+   "line": "One study’s average per bird: 31.4 types",
+   "key_sha256": "a46c2622862c1f2f983e1600b5bade972182f4fbc956f30cc7cc08853e464bab",
+   "note": "The ground says \"one study finding […]\". The number, the unit and the 'one study' hedge are all kept.",
+   "rests_on": [
+    "wp:Song/p2/s3"
+   ]
+  },
+  {
+   "bird": "Vireo olivaceus",
+   "fact": "types-one",
+   "kind": "fig",
+   "round": "602",
+   "verdict": "true",
+   "line": "One single bird sang: 73 types",
+   "key_sha256": "f943f41a38466f9b8fbf54f4a1b8ba428cd9a0ead174ef47da4880b3fe0d31cc",
+   "note": "The ground says \"one individual singing […]\". The line matches it.",
+   "rests_on": [
+    "wp:Song/p2/s3"
+   ]
+  },
+  {
+   "bird": "Vireo olivaceus",
+   "fact": "map1w",
+   "kind": "say",
+   "round": "602",
+   "verdict": "true",
+   "line": "the book says it “breeds throughout its N. Am. range”. The page’s rule here is a ruling of the map’s owner (7 Dec 2026): for a book’s “Eastern N. Am.” Canada and the main part of the United States are filled, each whole",
+   "key_sha256": "1f1381ce9778759dd8e3f851466894e6183e7ec3d443641c5459c6d359e9b791",
+   "note": "The book's words hold \"breeds throughout its N. Am. range\", quoted rightly. The ruling of 7 Dec 2026 is named as the page's rule.",
+   "rests_on": [
+    "range1"
+   ]
+  },
+  {
+   "bird": "Vireo olivaceus",
+   "fact": "map-1",
+   "kind": "map",
+   "round": "602",
+   "verdict": "true",
+   "line": "On the map the area “Canada” (a country of the map’s set) is filled whole and listed under “Breeds”, for these words of the book: “Eastern N. Am.”. The legend’s word rests on: the book says it “breeds throughout its N. Am. range”. The page’s rule here is a ruling of the map’s owner (7 Dec 2026): for a book’s “Eastern N. Am.” Canada and the main part of the United States are filled, each whole. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "9d96b22624a866ce065e179190d997556a6ca908c680b240ec55a496efa0fb9f",
+   "note": "Judged by the 7 Dec 2026 ruling, under which the book's \"Eastern N. Am.\" fills Canada whole. \"breeds throughout its N. Am. range\" carries 'Breeds'. The book means only the eastern part, which is no fault under the rule.",
+   "rests_on": [
+    "range1"
+   ]
+  },
+  {
+   "bird": "Vireo olivaceus",
+   "fact": "map-2",
+   "kind": "map",
+   "round": "602",
+   "verdict": "true",
+   "line": "On the map the area “United States (main part)” (a subunit of the map’s set) is filled whole and listed under “Breeds”, for these words of the book: “Eastern N. Am.”. The legend’s word rests on: the book says it “breeds throughout its N. Am. range”. The page’s rule here is a ruling of the map’s owner (7 Dec 2026): for a book’s “Eastern N. Am.” Canada and the main part of the United States are filled, each whole. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "5688f785ce627de01eac4bd2dee8bbdde0e0827c4e8c6a4de070ee64c2d5eae5",
+   "note": "Judged by the 7 Dec 2026 ruling, under which \"Eastern N. Am.\" fills the main part of the United States whole. \"breeds throughout its N. Am. range\" carries 'Breeds'. The book means only the eastern part, which is no fault under the rule.",
+   "rests_on": [
+    "range1"
+   ]
+  },
+  {
+   "bird": "Vireo olivaceus",
+   "fact": "label-5",
+   "kind": "label",
+   "round": "603",
+   "verdict": "true",
+   "line": "From the same book, which calls it the “extent”.",
+   "key_sha256": "89c028a151e9c5c3ea17a50a8b49ebb42e113ee0c4aa1d2f98078ae41023b2a4",
+   "note": "The ground is Coues, Key to North American Birds (1903), and it does print \"extent 9.75–10.75\". Read as inches, that matches 24.8–27.3 cm. The grounds do not show which book the earlier figure came from, so \"the same book\" can only be judged as far as this one source goes.",
+   "rests_on": [
+    "ext"
+   ]
+  }
+ ]
+}

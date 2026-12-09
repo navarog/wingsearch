@@ -1,0 +1,1595 @@
+{
+ "about": "A second reader’s verdict on every line, note, title and name of a page in sections. Each reading is held to the very words read: “key_sha256” is the SHA-256 of the line, then “ ⟵ ”, then the words it rests on joined by “ ¦ ” (sections.reading_key); the generator makes those words anew from the pinned sources and looks the hash up. “rests_on” names where those words stand. The grounds themselves are not kept (they may be sentences of Wikipedia’s); a reader’s note is kept with any row of five words or more of such a sentence cut short. Written by tools/sections_readings.py.",
+ "readings": [
+  {
+   "bird": "Numenius arquata",
+   "fact": "lead1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its bill is very long and curved. Within its range it is the largest of the wading birds.",
+   "key_sha256": "20cc7651865c583a8e8e1e85ba5b7c7739111cd27ef176311dca24faaa24eda0",
+   "note": "The grounds say 'a very long […]' and 'the largest wading […]'; the line says no more.",
+   "rests_on": [
+    "wp:Description/p1/s3",
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Numenius arquata",
+   "fact": "lead3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Male and female look the same, but the adult female has the longest bill. An 1899 book calls her the larger bird, too.",
+   "key_sha256": "27a1a9e6b9ad524078e968063bcdbdd9d10be350a136cdf67df8d8e837f5eed6",
+   "note": "The grounds say 'look identical, but […]', and Saunders, 1899, says 'The female is the larger bird'. The kind of source and the year match.",
+   "rests_on": [
+    "wp:Description/p1/s4",
+    "size2"
+   ]
+  },
+  {
+   "bird": "Numenius arquata",
+   "fact": "len",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "How long: 50–60 cm",
+   "key_sha256": "23a27462d24ad4a268c687ed975252655af131438999078c2a6e549bf7258013",
+   "note": "The grounds say 'It is 50 […] ... long'. Number, unit and span match.",
+   "rests_on": [
+    "wp:Description/p1/s2"
+   ]
+  },
+  {
+   "bird": "Numenius arquata",
+   "fact": "span",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wings spread: 89–106 cm",
+   "key_sha256": "29e8755d3ebb9f38fc7a2f12ba57d0dace27f670978170639710eceb06e2c264",
+   "note": "The grounds say 'a wingspan of […]', so the figure is the wingspan, not the wing.",
+   "rests_on": [
+    "wp:Description/p1/s2"
+   ]
+  },
+  {
+   "bird": "Numenius arquata",
+   "fact": "weight",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "How heavy: 410–1,360 g",
+   "key_sha256": "506ec0eca42cd9068d22bd454801b5b0998302e358164eedd8155fb1c3a601f0",
+   "note": "The grounds say 'weighs 410–1,360 g'. The figure matches.",
+   "rests_on": [
+    "wp:Description/p1/s2"
+   ]
+  },
+  {
+   "bird": "Numenius arquata",
+   "fact": "look1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its feathers are mainly greyish brown. The back is white and the legs are greyish blue.",
+   "key_sha256": "b65a4ab921a82748578ca10991b7c6022dd1d50a370bcb068d7a5f96d3125a60",
+   "note": "The grounds say 'mainly greyish brown […]'. The hedge 'mainly' is kept.",
+   "rests_on": [
+    "wp:Description/p1/s3"
+   ]
+  },
+  {
+   "bird": "Numenius arquata",
+   "fact": "feed1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It probes soft mud to find small invertebrates: animals without a backbone. Given the chance, it also takes earthworms and small crabs from the surface.",
+   "key_sha256": "9e711c78b2c20e90d2c0ca485e6128add2b3638aa395b292b1ddb47834a9877c",
+   "note": "The grounds say 'probing soft mud […]'. 'Given the chance' keeps that hedge, and the gloss of invertebrates is plain wording.",
+   "rests_on": [
+    "wp:Food_and_feeding/p1/s1"
+   ]
+  },
+  {
+   "bird": "Numenius arquata",
+   "fact": "feed2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1899 book: on moors and pastures the birds eat berries, worms, snails, spiders and insects; on the sea-shore, crustaceans and marine animals.",
+   "key_sha256": "e6fa263601ea6755204e940d1f65309ce6d70b5e5eaa93f2c73a3e24f1830eac",
+   "note": "Saunders, 1899, says 'on the moors and pastures their diet consists of berries, worms, snails, spiders, insects &c.' and that on 'the sea-shore' they 'fed on crustaceans and marine animals'.",
+   "rests_on": [
+    "food1"
+   ]
+  },
+  {
+   "bird": "Numenius arquata",
+   "fact": "clutch",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Eggs in a clutch: 4 eggs",
+   "key_sha256": "5d6937221bbd193ab761957b1664edef2d5caf54d7eb292664eb1b456a835964",
+   "note": "The grounds say 'Curlews lay four eggs'.",
+   "rests_on": [
+    "wp:Breeding/p1/s2"
+   ]
+  },
+  {
+   "bird": "Numenius arquata",
+   "fact": "incub",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Weeks the eggs are sat on: 4 weeks",
+   "key_sha256": "4861b2d6f3826bcceb9602b4d2d54e42d33ebfd4ef2e7041ad6f463f0f3e2b73",
+   "note": "The grounds say 'both adults incubate […]'.",
+   "rests_on": [
+    "wp:Breeding/p1/s2"
+   ]
+  },
+  {
+   "bird": "Numenius arquata",
+   "fact": "eggs1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The eggs are laid in April or in May. Both adults sit on them until they start to hatch.",
+   "key_sha256": "5c0d626ceece952fc4fdbc79d433cf2bf451a496185a2f695561f899e1aa442c",
+   "note": "The ground says \"lay four eggs […]\". The line only leaves out the count and the four weeks.",
+   "rests_on": [
+    "wp:Breeding/p1/s2"
+   ]
+  },
+  {
+   "bird": "Numenius arquata",
+   "fact": "nestw",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its nest is nothing but a scrape, left bare, in a meadow or a place like one.",
+   "key_sha256": "6edbe9e92225db02f52045c8531574c061a3d9ebeb673deebd071fd8adea170d",
+   "note": "The ground says \"a bare scrape […]\". The line rephrases this plainly.",
+   "rests_on": [
+    "wp:Breeding/p1/s1"
+   ]
+  },
+  {
+   "bird": "Numenius arquata",
+   "fact": "nestb",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1899 book: the shallow nest is on bare ground, in grass-pasture, or among bog-myrtle and heather; the 4 large, pear-shaped eggs are olive-green, blotched with brown.",
+   "key_sha256": "873e4cae8271a822b92986a5dca914323387ae59af448ac147b5f16b186e85ef",
+   "note": "Saunders 1899 says \"shallow nest is on bare ground or in grass-pasture, or among the stems of bog-myrtle and heather\" and \"4 large pear-shaped eggs, which are olive-green blotched with brown\". The source and year are right.",
+   "rests_on": [
+    "nest2"
+   ]
+  },
+  {
+   "bird": "Numenius arquata",
+   "fact": "beh1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It is a wary bird, as a rule.",
+   "key_sha256": "c5869df8150a58a689af096f130a19a190650d85126e93080bbc5298566f5190",
+   "note": "\"Generally wary\" is carried by \"wary, as a rule\"; the hedge is kept.",
+   "rests_on": [
+    "wp:Behaviour_and_ecology/p1/s1"
+   ]
+  },
+  {
+   "bird": "Numenius arquata",
+   "fact": "beh1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1899 book calls it remarkably wary: it seems to take pleasure in alarming every living creature that hears its shrill “cour-lie”.",
+   "key_sha256": "e5e96ce5d6b5d2f6852b182974a39f49004033db85ea6716c184716a1661acbb",
+   "note": "Saunders 1899 says \"remarkably wary, but seems to take pleasure in alarming every living creature within hearing of its shrill cour-lie\". The \"seems\" is kept.",
+   "rests_on": [
+    "voice1"
+   ]
+  },
+  {
+   "bird": "Numenius arquata",
+   "fact": "call1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Loud and familiar, its call sounds like “curloo-oo”.",
+   "key_sha256": "348c2aa1177ee3294666111c7af38b52220fd0030cbec70c64c41db93f11e40e",
+   "note": "The ground says \"The familiar call […].\"",
+   "rests_on": [
+    "wp:Description/p1/s7"
+   ]
+  },
+  {
+   "bird": "Numenius arquata",
+   "fact": "beh2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Except in the breeding season, curlews are highly gregarious birds: they keep in company.",
+   "key_sha256": "595bc000289b7e569cab05c0dd072d68c1b722d7aa5b38b673e42ef94fec2fba",
+   "note": "The ground says \"highly gregarious outside […]\". \"Keep in company\" is a plain gloss of gregarious.",
+   "rests_on": [
+    "wp:Behaviour_and_ecology/p1/s2"
+   ]
+  },
+  {
+   "bird": "Numenius arquata",
+   "fact": "beh2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1899 book: its flight is rapid, flocks form a wedge, and it has often been seen to perch on tall trees.",
+   "key_sha256": "ee90c1ac4d93a8439e5519241e81cf61aa7f071eb2a6ed2c90b58cf9679fb07c",
+   "note": "Saunders 1899 says \"often been seen to perch on tall trees; its flight is rapid, and a wedge-shaped formation is assumed by flocks\".",
+   "rests_on": [
+    "habits2"
+   ]
+  },
+  {
+   "bird": "Numenius arquata",
+   "fact": "old1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The oldest on record is a female, ringed in 1992 on Brownsea Island. She was seen alive early in March 2026, aged 33 years and 8 or 9 months.",
+   "key_sha256": "97c8151995820edc11a02b569020e0b45a1bdf0dda2df99cdc54dd2d1bb49d82",
+   "note": "The ground says \"female 33 years […]\". The line leaves out the New Forest breeding.",
+   "rests_on": [
+    "wp:Behaviour_and_ecology/p2/s1"
+   ]
+  },
+  {
+   "bird": "Numenius arquata",
+   "fact": "map4w",
+   "kind": "say",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "a ruling of the map’s owner (7 Dec 2026): for a book’s “Scandinavia” the main part of Norway and Sweden are filled, each whole; and Russia is drawn as its part in Europe, for the book speaks of Asia by itself",
+   "key_sha256": "acc9347f235e89b897ef00b5f2b43c0628b9bf4a514c5a90dd28596325816336",
+   "note": "The grounds show the book's \"breeds … in Scandinavia, Russia\" and that it speaks of Asia separately (\"As regards Asia …\"). That part of the line's reasoning stands, but nothing among the grounds shows the owner's ruling of 7 Dec 2026 or its terms for filling Norway and Sweden whole.",
+   "rests_on": [
+    "range2",
+    "habitat1"
+   ]
+  },
+  {
+   "bird": "Numenius arquata",
+   "fact": "which",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Each area is filled whole, though the book often means less, as in Scotland, Germany and Africa. Denmark and Holland are drawn as their main parts. What the book names that has no area is listed under “About this map”.",
+   "key_sha256": "664fc03495b3cf983f8eaad3b027b3e74073383fe2513eb4d3848bcbac997d77",
+   "note": "The map fills Scotland, Germany and Africa whole, while the book says \"mainland of Scotland\", \"North Germany\" and \"Africa from the Mediterranean to Damara-land and Natal\". Denmark and the Netherlands are drawn as \"(main part)\", and the book's undrawn names are listed (\"Named in the book, not drawn\"). The grounds do not show the heading \"About this map\" itself.",
+   "rests_on": [
+    "range1",
+    "nest1",
+    "range5",
+    "range2",
+    "habits1",
+    "habitat1"
+   ]
+  },
+  {
+   "bird": "Numenius arquata",
+   "fact": "rng1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It breeds across Europe and Asia, in their temperate parts, and is among the most widespread curlews.",
+   "key_sha256": "b5b0f99543f0e47e1edbf6bec4f91add4820cefb63a5b59c774445140c76adee",
+   "note": "\"one of the […]\".",
+   "rests_on": [
+    "wp:lead/p1/s2"
+   ]
+  },
+  {
+   "bird": "Numenius arquata",
+   "fact": "rng2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Over most of this range it migrates, to winter in Africa, southern Europe or southern Asia. In milder places, such as Ireland, the United Kingdom and the coasts of Europe next to them, it stays all year.",
+   "key_sha256": "88e55ec4482be74b12e2dc260deddc08986cc6e16aa2fb7ad63cdd80972fcd7b",
+   "note": "\"migratory species over […]\".",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s3"
+   ]
+  },
+  {
+   "bird": "Numenius arquata",
+   "fact": "hab1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1899 book finds it all year where the falling tide bares sand, mud-flats or seaweed-covered rocks: when the adults go inland in spring, a few birds not yet adult stay for the summer.",
+   "key_sha256": "1620707bef3fd39d228c7c85c5b4c45dd7ec15842107a016ee611b2260a42cc2",
+   "note": "Saunders 1899: \"found during the whole year wherever sand and mud-flats or rocks covered with sea-weed are left exposed by the receding tide\"; \"a few immature birds which remain during the summer\".",
+   "rests_on": [
+    "habitat2"
+   ]
+  },
+  {
+   "bird": "Numenius arquata",
+   "fact": "status-wp",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The bird was once listed as Least Concern and was moved to Near Threatened in 2008. Late in 2015 the United Kingdom put it on its own Red List of most endangered birds.",
+   "key_sha256": "9dbceb161942c52a01d3b24f93ae33ebbc4205e356b258614d85f779fe45609e",
+   "note": "\"formerly listed as […]\".",
+   "rests_on": [
+    "wp:Status/p1/s1",
+    "wp:Status/p1/s3",
+    "wp:Status/p1/s6"
+   ]
+  },
+  {
+   "bird": "Numenius arquata",
+   "fact": "fall-es",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "England and Scotland: over 50%",
+   "key_sha256": "9d156d9b951fae7a2ae8f120c103f2f80f1abe31bd32359d78d4c5a1caa9b701",
+   "note": "The sentence says \"is estimated to […] figure keeps \"over\" but loses the hedge \"estimated\", and its name does not say it is a decline or give the span.",
+   "rests_on": [
+    "wp:Status/p1/s5"
+   ]
+  },
+  {
+   "bird": "Numenius arquata",
+   "fact": "fall-w",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "Wales: over 80%",
+   "key_sha256": "59460f17121ff62099943f777c0bb19100e6a56b41dd863c2e18935928965631",
+   "note": "The sentence says \"estimated to have […] 80% in Wales\". The figure loses the hedge \"estimated\" and does not name the 1996–2016 decline.",
+   "rests_on": [
+    "wp:Status/p1/s5"
+   ]
+  },
+  {
+   "bird": "Numenius arquata",
+   "fact": "fall-i",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "Ireland: over 90%",
+   "key_sha256": "c3d7aaf4efed72008aa2e47c94c24dcdad9449ef233a12e5e29f099e2ad041b1",
+   "note": "The sentence says \"estimated to have […] 90% in Ireland\". The figure loses the hedge \"estimated\" and does not name the 1996–2016 decline.",
+   "rests_on": [
+    "wp:Status/p1/s5"
+   ]
+  },
+  {
+   "bird": "Numenius arquata",
+   "fact": "con1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It is still common, but its numbers are noticeably falling, most of all in Ireland and in the United Kingdom, which together hold roughly a quarter of all the world’s curlews.",
+   "key_sha256": "f7a6edbdc3f0041a1fa51ef923cea7d5719602318bf59f84131e9c22c6266a1d",
+   "note": "\"a common bird […]\".",
+   "rests_on": [
+    "wp:Status/p1/s4"
+   ]
+  },
+  {
+   "bird": "Numenius arquata",
+   "fact": "ff1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Even sheep prey on curlew eggs: Springwatch, a BBC nature series, recorded them at it.",
+   "key_sha256": "5ca019145cc3092bde47eed28d3455ffd116bcf965cdd4015ad4700f35df5492",
+   "note": "\"sheep have been […]\".",
+   "rests_on": [
+    "wp:Predation/p1/s2"
+   ]
+  },
+  {
+   "bird": "Numenius arquata",
+   "fact": "ff2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It tends to nest near a common kestrel’s nest. That can protect it from other predators, corvids for one, though kestrels, too, prey on curlew nests.",
+   "key_sha256": "c48006d66babca8a9d3cc3944079c6de1712d496df3db45805ca5a52c6099189",
+   "note": "The ground says curlews 'tend to […]'. The line keeps 'tend' and 'can' and adds nothing.",
+   "rests_on": [
+    "wp:Breeding/p1/s3"
+   ]
+  },
+  {
+   "bird": "Numenius arquata",
+   "fact": "nam1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "“Curlew” imitates the bird’s call, though an Old French word, corliu, “messenger”, may have shaped it too. Its oldest record is in Piers Plowman, by Langland, from 1377.",
+   "key_sha256": "db5ed6bb9023295d48515453fd1daba41dee77b85273b14e165367570ee4542e",
+   "note": "The ground says the name 'is imitative' of the call but 'may […]\"', and was 'first recorded […]'. The line keeps the 'may'.",
+   "rests_on": [
+    "wp:Taxonomy/p2/s1",
+    "wp:Taxonomy/p2/s2"
+   ]
+  },
+  {
+   "bird": "Numenius arquata",
+   "fact": "nam2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In Europe it is often just “the curlew”; its Scots name, in Scotland, is “whaup”. An 1899 book heads its account “The Common Curlew”.",
+   "key_sha256": "ee7941db656e0ed7ad9077792e4c1ec62196f35a5e521c6f62c7b7a52d374360",
+   "note": "The ground says that in Europe it is 'often referred […] that in Scotland it is 'known as the […]'. The 1899 Saunders book heads its account 'THE COMMON CURLEW'.",
+   "rests_on": [
+    "wp:lead/p1/s3",
+    "H:s"
+   ]
+  },
+  {
+   "bird": "Numenius arquata",
+   "fact": "nam3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Linnaeus named it Scolopax arquata in 1758. Arquata goes back to a Latin word for “bow-shaped”, and Numenius, its genus today, seems to be made of words for “new” and “moon”: both point at the curve of the bill.",
+   "key_sha256": "8bc92d9cd323d1840e88b9c34ddedff7b0e96f76eb297d636ec6a46edb1c68e4",
+   "note": "The grounds give 'Scolopax arquata' from Linnaeus in 1758, with arquata 'derived from Latin […]\"'. They say Numenius 'appears to be […]\"', both referring to the bill's shape, and that the bird is 'now placed' in that genus.",
+   "rests_on": [
+    "wp:Taxonomy/p1/s1",
+    "wp:Taxonomy/p1/s2",
+    "wp:Taxonomy/p1/s3",
+    "wp:Taxonomy/p1/s4",
+    "wp:Taxonomy/p1/s5"
+   ]
+  },
+  {
+   "bird": "Numenius arquata",
+   "fact": "note-1",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The 1899 book’s length is the greater of the two.",
+   "key_sha256": "82ba7d620410fd518d5e27d338af98ac6fba43b5ef0fc0ef58a5d867737aa3ce",
+   "note": "The book's 'Length 21–26 in.' is 53.3–66.0 cm, which is greater at both ends than Wikipedia's '50–60 cm'.",
+   "rests_on": [
+    "wp:Description/p1/s2",
+    "number1",
+    "wp:Description/p1/s2"
+   ]
+  },
+  {
+   "bird": "Numenius arquata",
+   "fact": "note-2",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "A beetle stands for “insects”. “Berries” and “insects” are an 1899 book’s words; “small crabs” is Wikipedia’s.",
+   "key_sha256": "aab16da05e94bb3a316dd7d63946bfecfce3d2639112466c5cbc5b2217f9b16e",
+   "note": "The beetle picture is judged a 'stand-in' for insects. 'Berries' and 'insects' are in the 1899 book's diet list, and 'small crabs' is in Wikipedia's sentence.",
+   "rests_on": [
+    "food1",
+    "food1",
+    "wp:Food_and_feeding/p1/s1"
+   ]
+  },
+  {
+   "bird": "Numenius arquata",
+   "fact": "note-3",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “the moors of Cornwall, Devon and Somerset, sparingly in Dorset, Wilts and Hants”, and the map does not draw it: counties of England; the map’s set has no area for a county.",
+   "key_sha256": "3d2410b4ba0d9f8de7023c6b22219fe26cee1ea3fc886e410aa0974ac711e86c",
+   "note": "The book names 'the moors of Cornwall, Devon and Somerset, sparingly in Dorset, Wilts and Hants'. These are English counties, so calling them counties outside the map's set is fair.",
+   "rests_on": [
+    "range1"
+   ]
+  },
+  {
+   "bird": "Numenius arquata",
+   "fact": "note-4",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “as far as the Border; also on low-lying heaths, such as Thorne Waste in South Yorkshire”, and the map does not draw it: a limit (“as far as”), then a heath in a county of England; the map’s set has no area for either.",
+   "key_sha256": "96332a5a21c1b30891d6c5d0aed50bd0a50e85ff957a5a76e05778cc330875f4",
+   "note": "'As far as the Border' is only a limit, and 'Thorne Waste in South Yorkshire' is a heath in an English county. Neither is a map area.",
+   "rests_on": [
+    "range1"
+   ]
+  },
+  {
+   "bird": "Numenius arquata",
+   "fact": "note-5",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “as well as in the Orkneys and Shetlands, but is not positively known to nest in the Outer Hebrides, though it occurs there in autumn and winter”, and the map does not draw it: island groups of Scotland; the map’s set has no area for them.",
+   "key_sha256": "b8decc2cebbcf1530048493aa843c59d678c914c64da5aa869a807ac351bca01",
+   "note": "The Orkneys, Shetlands and Outer Hebrides are island groups of Scotland. The book's words here also say it 'is not positively known to nest' in the Outer Hebrides.",
+   "rests_on": [
+    "nest1"
+   ]
+  },
+  {
+   "bird": "Numenius arquata",
+   "fact": "note-6",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “only a straggler to the Færoes, and is almost unknown in Iceland”, and the map does not draw it: the book calls the bird only a straggler in the one and almost unknown in the other.",
+   "key_sha256": "a12c7f76315d09851ee880dac1014f5df4dc0db0a7ee2cbe76199f6aeae2d0d8",
+   "note": "The book says the bird is 'only a straggler to the Færoes, and is almost unknown in Iceland', which matches the line's reason for leaving both undrawn.",
+   "rests_on": [
+    "range2"
+   ]
+  },
+  {
+   "bird": "Numenius arquata",
+   "fact": "note-7",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “some of the wastes of Brittany”, and the map does not draw it: a district of France; the map’s set has no area of that name.",
+   "key_sha256": "fa9005505ef14ec7e5304e75a6f4b3bc13e90f81ef55954c720daec66338b26b",
+   "note": "The book says it breeds \"on some of the wastes of Brittany\", and the map's list puts that phrase under \"Named in the book, not drawn\". Calling Brittany \"a district of France\" is a plain gloss explaining why it is not drawn.",
+   "rests_on": [
+    "range2"
+   ]
+  },
+  {
+   "bird": "Numenius arquata",
+   "fact": "note-8",
+   "kind": "note",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "The book names “Immense flights cross Heligoland on migration”, and the map does not draw it: a small island that the flights pass over; the map’s set has no area of that name.",
+   "key_sha256": "5b201cfa29c67896358e40c26daf79d7a95f8ab8408d968133562c9d3ea44aaa",
+   "note": "The book says only \"Immense flights cross Heligoland on migration\", and the map's list shows it as not drawn. The word \"small\" in \"a small island\" is not in the grounds.",
+   "rests_on": [
+    "habits1"
+   ]
+  },
+  {
+   "bird": "Numenius arquata",
+   "fact": "note-9",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “the birds found between the Caspian and Lake Baikal exhibit more white on the rump and axillaries than our western form, though they intergrade with it; and these visit the Indian region in winter”, and the map does not draw it: a stretch of Asia between a sea and a lake, and a region, not a land; the map’s set has no area of either name.",
+   "key_sha256": "eabbcef42f866a25729f6557bdb183daf3cb017976151a06b12f1ddc2d20c5c5",
+   "note": "The book says \"As regards Asia, the birds found between the Caspian and Lake Baikal … visit the Indian region in winter\". The map's list puts these words under not drawn, and no Asian area is filled.",
+   "rests_on": [
+    "habitat1"
+   ]
+  },
+  {
+   "bird": "Numenius arquata",
+   "fact": "note-10",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "Filled from a book of 1899; the United Kingdom is added for a sentence of Wikipedia’s, and inside it Scotland and Wales keep the book’s words. Southern Europe is filled for birds on passage. Asia, named in the first two lines below, is not drawn.",
+   "key_sha256": "47525717489ff652a9de866021928cae05579e3c66736105229e208e12967f25",
+   "note": "The map fills Southern Europe from \"well known on passage throughout Central and Southern Europe\" and adds the United Kingdom from Wikipedia's \"Ireland and the […]\" sentence. Both lines below name Asia (\"Europe and Asia\", \"southern Asia\"), and no Asian area is filled; Russia is drawn in Europe only.",
+   "rests_on": [
+    "range1",
+    "nest1",
+    "range5",
+    "range2",
+    "habits1",
+    "habits1",
+    "wp:Distribution_and_habitat/p1/s3",
+    "wp:lead/p1/s2",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s3"
+   ]
+  },
+  {
+   "bird": "Numenius arquata",
+   "fact": "note-11",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "Estimated falls in the number of curlews from 1996 to 2016.",
+   "key_sha256": "d77a74a5a7a57e7ef4d63f157b439b72495013232b581e90fe0fbe723c5fa7d5",
+   "note": "The grounds say \"Between 1996 and […]\" the listed percentages; the note keeps both the hedge \"estimated\" and the span of years.",
+   "rests_on": [
+    "wp:Status/p1/s5",
+    "wp:Status/p1/s5",
+    "wp:Status/p1/s5"
+   ]
+  },
+  {
+   "bird": "Numenius arquata",
+   "fact": "map-1",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Wales” (a subunit of the map’s set) is filled whole and listed under “Breeds”, for these words of the book: “freely in Wales and the neighbouring counties, and on the high ground northwards (including the Isle of Man)”. The legend’s word rests on: “The Curlew still breeds”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "55e4676dec3dc8f7d5f1344c41c8342d328be68ff3cd711028d0f5c551d29a04",
+   "note": "The book says \"The Curlew still breeds … freely in Wales\", which names Wales as a breeding place.",
+   "rests_on": [
+    "range1"
+   ]
+  },
+  {
+   "bird": "Numenius arquata",
+   "fact": "map-2",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Isle of Man” (a country of the map’s set) is filled whole and listed under “Breeds”, for these words of the book: “freely in Wales and the neighbouring counties, and on the high ground northwards (including the Isle of Man)”. The legend’s word rests on: “The Curlew still breeds”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "64a17a5719639ed92ee4aaec29094632b44b511b836890065e9978946fea8eeb",
+   "note": "The book says it \"still breeds … on the high ground northwards (including the Isle of Man)\", which names the Isle of Man as a breeding place.",
+   "rests_on": [
+    "range1"
+   ]
+  },
+  {
+   "bird": "Numenius arquata",
+   "fact": "map-3",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Scotland” (a subunit of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “generally distributed over the mainland of Scotland”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "7845509f4cbf14c19a25da4d44c97d0d33a1607b809f1c5fb67ab5816e6af7a5",
+   "note": "The book says it is \"generally distributed over the mainland of Scotland\" and also occurs in the Outer Hebrides \"in autumn and winter\". So it is found in Scotland, which carries Lives for the whole area.",
+   "rests_on": [
+    "nest1"
+   ]
+  },
+  {
+   "bird": "Numenius arquata",
+   "fact": "map-4",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Ireland” (a country of the map’s set) is filled whole and listed under “All year”, for these words of the book: “In Ireland it is common throughout the year”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "81110c1ef8aabef62c1ffa97f374cbcc5f9773e8e5adf43ffc0b228c2bebd8ec",
+   "note": "The book says \"In Ireland it is common throughout the year\", which carries All year; the book's Ireland covers the whole area named.",
+   "rests_on": [
+    "range5"
+   ]
+  },
+  {
+   "bird": "Numenius arquata",
+   "fact": "map-5",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Norway (main part)” (a subunit of the map’s set) is filled whole and listed under “Breeds”, for these words of the book: “it breeds more or less plentifully in Scandinavia, Russia, Poland, North Germany, Denmark, Holland and Flanders”. The legend’s word rests on: a ruling of the map’s owner (7 Dec 2026): for a book’s “Scandinavia” the main part of Norway and Sweden are filled, each whole; and Russia is drawn as its part in Europe, for the book speaks of Asia by itself. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "c2b1bc7eac5ac7ef83f1eccb27878cee8d5f25dce2c1cf5d8ea5874806e28848",
+   "note": "The book says \"it breeds more or less plentifully in Scandinavia\". By the 7 Dec 2026 ruling, a book's Scandinavia fills the main part of Norway, so Breeds holds.",
+   "rests_on": [
+    "range2"
+   ]
+  },
+  {
+   "bird": "Numenius arquata",
+   "fact": "map-6",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Sweden” (a country of the map’s set) is filled whole and listed under “Breeds”, for these words of the book: “it breeds more or less plentifully in Scandinavia, Russia, Poland, North Germany, Denmark, Holland and Flanders”. The legend’s word rests on: a ruling of the map’s owner (7 Dec 2026): for a book’s “Scandinavia” the main part of Norway and Sweden are filled, each whole; and Russia is drawn as its part in Europe, for the book speaks of Asia by itself. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "322952831ac107d5b7464630a6c07eb74ffd639231c3f28d1cf7680aea4247ae",
+   "note": "The book says \"it breeds more or less plentifully in Scandinavia\", and the 7 Dec 2026 ruling fills Sweden whole for the book's \"Scandinavia\".",
+   "rests_on": [
+    "range2"
+   ]
+  },
+  {
+   "bird": "Numenius arquata",
+   "fact": "map-7",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Russia (in Europe)” (a subunit of the map’s set) is filled whole and listed under “Breeds”, for these words of the book: “it breeds more or less plentifully in Scandinavia, Russia, Poland, North Germany, Denmark, Holland and Flanders”. The legend’s word rests on: a ruling of the map’s owner (7 Dec 2026): for a book’s “Scandinavia” the main part of Norway and Sweden are filled, each whole; and Russia is drawn as its part in Europe, for the book speaks of Asia by itself. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "fbf6aa984d98e6dad77bb4b0898f85ce67a0400fb52ad581096c4f2e8f4e3b5e",
+   "note": "The book says it \"breeds more or less plentifully in ... Russia\", and the ruling draws Russia as its European part.",
+   "rests_on": [
+    "range2"
+   ]
+  },
+  {
+   "bird": "Numenius arquata",
+   "fact": "map-8",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Poland” (a country of the map’s set) is filled whole and listed under “Breeds”, for these words of the book: “it breeds more or less plentifully in Scandinavia, Russia, Poland, North Germany, Denmark, Holland and Flanders”. The legend’s word rests on: a ruling of the map’s owner (7 Dec 2026): for a book’s “Scandinavia” the main part of Norway and Sweden are filled, each whole; and Russia is drawn as its part in Europe, for the book speaks of Asia by itself. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "1975e0f53cd3d83d225d01c242f9a710ff3f6b4fcb4dbfeb24c0a566c146ae47",
+   "note": "The book says it \"breeds more or less plentifully in ... Poland\". The Poland of 1899 is only part of today's area, which the rule allows.",
+   "rests_on": [
+    "range2"
+   ]
+  },
+  {
+   "bird": "Numenius arquata",
+   "fact": "map-9",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Germany” (a country of the map’s set) is filled whole and listed under “Breeds”, for these words of the book: “it breeds more or less plentifully in Scandinavia, Russia, Poland, North Germany, Denmark, Holland and Flanders”. The legend’s word rests on: a ruling of the map’s owner (7 Dec 2026): for a book’s “Scandinavia” the main part of Norway and Sweden are filled, each whole; and Russia is drawn as its part in Europe, for the book speaks of Asia by itself. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "21141664743bfa29cd28d29d916277f0be2d741fa0b726f0fd531a1595013664",
+   "note": "The book says \"breeds ... in ... North Germany\". \"North Germany\" names a part of the land, not a limit, so filling Germany whole is allowed under the part rule; the book means only the north.",
+   "rests_on": [
+    "range2"
+   ]
+  },
+  {
+   "bird": "Numenius arquata",
+   "fact": "map-10",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Denmark (main part)” (a subunit of the map’s set) is filled whole and listed under “Breeds”, for these words of the book: “it breeds more or less plentifully in Scandinavia, Russia, Poland, North Germany, Denmark, Holland and Flanders”. The legend’s word rests on: a ruling of the map’s owner (7 Dec 2026): for a book’s “Scandinavia” the main part of Norway and Sweden are filled, each whole; and Russia is drawn as its part in Europe, for the book speaks of Asia by itself. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "42b85cb88e8bc282bcf6271d6115a103b39c360900c12936a2edd27e02538124",
+   "note": "The book says it \"breeds more or less plentifully in ... Denmark\".",
+   "rests_on": [
+    "range2"
+   ]
+  },
+  {
+   "bird": "Numenius arquata",
+   "fact": "map-11",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Netherlands (main part)” (a subunit of the map’s set) is filled whole and listed under “Breeds”, for these words of the book: “it breeds more or less plentifully in Scandinavia, Russia, Poland, North Germany, Denmark, Holland and Flanders”. The legend’s word rests on: a ruling of the map’s owner (7 Dec 2026): for a book’s “Scandinavia” the main part of Norway and Sweden are filled, each whole; and Russia is drawn as its part in Europe, for the book speaks of Asia by itself. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "e18ddf979c790652090d22a22ab85d334c91358985082fc5d7f487aeefa106ef",
+   "note": "The book says it \"breeds ... in ... Holland\". \"Holland\" is a common shorter name for the Netherlands; if read strictly as the province, it is still a part of the area, which the rule allows.",
+   "rests_on": [
+    "range2"
+   ]
+  },
+  {
+   "bird": "Numenius arquata",
+   "fact": "map-12",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Flemish Region” (a subunit of the map’s set) is filled whole and listed under “Breeds”, for these words of the book: “it breeds more or less plentifully in Scandinavia, Russia, Poland, North Germany, Denmark, Holland and Flanders”. The legend’s word rests on: a ruling of the map’s owner (7 Dec 2026): for a book’s “Scandinavia” the main part of Norway and Sweden are filled, each whole; and Russia is drawn as its part in Europe, for the book speaks of Asia by itself. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "883c7a6543cd6ea912ef2b41cc850ce66219e92e4109166eb93e6893a36089ca",
+   "note": "The book says it \"breeds ... in ... Flanders\", and the Flemish Region is the land called Flanders. Any mismatch with historical Flanders is a matter of part, which the rule allows.",
+   "rests_on": [
+    "range2"
+   ]
+  },
+  {
+   "bird": "Numenius arquata",
+   "fact": "map-13",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Southern Europe” (a subregion of the map’s set; it holds: Albania, Andorra, Bosnia and Herzegovina, Spain, Corsica, Greece, Croatia, Italy, North Macedonia, Malta, Montenegro, Portugal, San Marino, Serbia, Slovenia, Vatican City) is filled whole and listed under “Lives”, for these words of the book: “well known on passage throughout Central and Southern Europe, ranging as far west as the Canaries and Azores”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "b86153b6c6febecc92fe72b78822d014715178b8686fe4816f9ca5d6b570bb1d",
+   "note": "The book says the species is \"well known on passage throughout Central and Southern Europe\", so it is found there, which is what \"Lives\" means. \"Throughout\" covers the whole subregion; \"as far west as the Canaries and Azores\" is a limit and is not used.",
+   "rests_on": [
+    "habits1"
+   ]
+  },
+  {
+   "bird": "Numenius arquata",
+   "fact": "map-14",
+   "kind": "map",
+   "round": "601",
+   "verdict": "false",
+   "line": "On the map the area “Africa” (a continent of the map’s set; it holds: Angola, Ilemi Triangle, Burundi, Benin, Burkina Faso, Botswana, Central African Republic, Ivory Coast, Cameroon, Democratic Republic of the Congo, Republic of the Congo, Comoros, Cape Verde, Djibouti, Algeria, Egypt, Eritrea, Canary Islands, Ethiopia, Mayotte, Gabon, Ghana, Guinea, The Gambia, Guinea-Bissau, Equatorial Guinea, Kenya, Liberia, Libya, Lesotho, Morocco, Madagascar, Mali, Mozambique, Mauritania, Malawi, Namibia, Niger, Nigeria, Madeira, Rwanda, Western Sahara, Sudan, South Sudan, Senegal, Sierra Leone, Somalia, São Tomé and Príncipe, Eswatini, Chad, Togo, Tunisia, Tanzania, Uganda, South Africa (main part), Zambia, Zimbabwe) is filled whole and listed under “Winters”, for these words of the book: “it winters in Africa from the Mediterranean to Damara-land and Natal, and visits Madagascar”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "05e12366db4aa660a7a031558c25d22ec99dd6c3cf5fc2c63e719a9b9c6a12c3",
+   "note": "The book says \"winters in Africa from the Mediterranean to Damara-land and Natal, and visits Madagascar\". It sets Madagascar apart as only visited, yet the area as given holds Madagascar and fills it under \"Winters\"; the words \"to Damara-land and Natal\" are also limits.",
+   "rests_on": [
+    "habits1"
+   ]
+  },
+  {
+   "bird": "Numenius arquata",
+   "fact": "map-15",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “United Kingdom” is filled and listed under “All year”, for these words of Wikipedia’s: “United Kingdom”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "4cc4ca9ce090cc25ee415068a43c3f1e67c1f5deb58a7f7c770af7c2e8250438",
+   "note": "The sentence says \"It is present […]\", with no hedge on the land.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s3"
+   ]
+  },
+  {
+   "bird": "Numenius arquata",
+   "fact": "label-1",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Length in an 1899 book",
+   "key_sha256": "823731693da76dd14c5c83eab709f199f9aba7c213898096ceebf58e34ca1404",
+   "note": "The 1899 book (Saunders) gives \"Length 21–26 in.\", which is 53.3–66.0 cm, so the row name matches its source, year and figure.",
+   "rests_on": [
+    "number1"
+   ]
+  },
+  {
+   "bird": "Numenius arquata",
+   "fact": "label-2",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "The long curved bill",
+   "key_sha256": "54a1b02017a5c1798110208d6e6c10a1b35d17ab1a8741ab1ce881e8ed3d956f",
+   "note": "The grounds say it has \"a very long […]\" and that \"the bill is […]\". The title claims nothing more, though it names only one of the things the part covers.",
+   "rests_on": [
+    "wp:Description/p1/s3",
+    "wp:Description/p1/s1",
+    "wp:Description/p1/s4",
+    "size2",
+    "wp:Description/p1/s2",
+    "number1",
+    "wp:Description/p1/s2"
+   ]
+  },
+  {
+   "bird": "Numenius arquata",
+   "fact": "label-3",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "An adult male, by Wikidata",
+   "key_sha256": "b22482808ca509bdfdbe8e289dfca0a3301fe4913e9817ac86e3810b32a572d3",
+   "note": "Wikidata gives \"mass: 742 gram; sex or gender: male organism; role: adult weight\", so \"An adult male, by Wikidata\" fits the figure.",
+   "rests_on": [
+    "wd:P2067:2"
+   ]
+  },
+  {
+   "bird": "Numenius arquata",
+   "fact": "label-4",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "An adult female, by Wikidata",
+   "key_sha256": "70f307e5bfeebade6c0de643de1a4eeaf40ee82a28587342fbae4523c1709830",
+   "note": "Wikidata gives \"mass: 869 gram; sex or gender: female organism; role: adult weight\", so \"An adult female, by Wikidata\" fits the figure.",
+   "rests_on": [
+    "wd:P2067:3"
+   ]
+  },
+  {
+   "bird": "Numenius arquata",
+   "fact": "label-5",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Measured in an 1899 book",
+   "key_sha256": "2b87c5d7915d57d00115ad863f62b9857e431cadac95a5118e503762430a58df",
+   "note": "The figures are Saunders' 1899 \"Length 21–26 in. (bill 4·7 to 6), wing 11·5 to 12·25 in.\", which are measurements from an 1899 book.",
+   "rests_on": [
+    "size1"
+   ]
+  },
+  {
+   "bird": "Numenius arquata",
+   "fact": "label-6",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Size and look",
+   "key_sha256": "609105834fa9fac8e3c12d786f2e1e63c2d65978a7e52761669b9020380135ac",
+   "note": "The part holds length, wingspan, weights and the colours (\"mainly greyish brown […]\"), so \"Size and look\" fits.",
+   "rests_on": [
+    "wp:Description/p1/s2",
+    "wd:P2067:2",
+    "wd:P2067:3",
+    "size1",
+    "wp:Description/p1/s3"
+   ]
+  },
+  {
+   "bird": "Numenius arquata",
+   "fact": "label-7",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the game card, the nest is:",
+   "key_sha256": "19f3a8ba3a7a2b020a456259400214430df6aa798abd50db80fc9d96e3c66471",
+   "note": "The card prints \"nest: ground\", and the page shows \"ground\" after the words.",
+   "rests_on": [
+    "card:nest"
+   ]
+  },
+  {
+   "bird": "Numenius arquata",
+   "fact": "label-8",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Behaviour and voice",
+   "key_sha256": "5b83c8f7b2cf40863a6e6a0ec9fe1184e45b1d3613ed7030a653d74992a93422",
+   "note": "The part covers wariness, the call \"curloo-oo\", gregariousness and flight, which fit \"Behaviour and voice\". The longevity record is extra, but the title does not claim anything false of it.",
+   "rests_on": [
+    "wp:Behaviour_and_ecology/p1/s1",
+    "voice1",
+    "wp:Description/p1/s7",
+    "wp:Behaviour_and_ecology/p1/s2",
+    "habits2",
+    "wp:Behaviour_and_ecology/p2/s1"
+   ]
+  },
+  {
+   "bird": "Numenius arquata",
+   "fact": "label-9",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Where it lives",
+   "key_sha256": "1ffc111f617d19679de966edd6ae2664767d30bc9c8369c4045ea3ab485d21b5",
+   "note": "The part gives the range from Wikipedia and the 1899 book, with breeding, wintering, passage and all-year areas, so \"Where it lives\" is a fair section title. The doubtful map fill (\"on passage\" drawn as Lives for Southern Europe) is a matter for the map, not this title.",
+   "rests_on": [
+    "nest1",
+    "habits1",
+    "range1",
+    "range1",
+    "range2",
+    "range2",
+    "habitat1",
+    "habits1",
+    "range5",
+    "wp:Distribution_and_habitat/p1/s3",
+    "range1",
+    "range1",
+    "nest1",
+    "range2",
+    "range2",
+    "habits1",
+    "habitat1",
+    "range1",
+    "nest1",
+    "range5",
+    "range2",
+    "habits1",
+    "habitat1",
+    "wp:lead/p1/s2",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s3",
+    "habitat2"
+   ]
+  },
+  {
+   "bird": "Numenius arquata",
+   "fact": "map4w",
+   "kind": "say",
+   "round": "602",
+   "verdict": "true",
+   "line": "the book has the bird where “it breeds more or less plentifully”; and a ruling of the map’s owner (7 Dec 2026): for a book’s “Scandinavia” the main part of Norway and Sweden are filled, each whole. Russia is drawn as its part in Europe, for the book speaks of Asia by itself",
+   "key_sha256": "7b64814c88ac4480ebb6afcf0701ca9c86b04c1ff3157694a23f736d84c89e77",
+   "note": "The book says \"it breeds more or less plentifully in Scandinavia, Russia…\", and treats Asia in a separate sentence (\"As regards Asia…\"). That bears out drawing only Russia in Europe. The fill for Scandinavia rests on the cited ruling of 7 Dec 2026.",
+   "rests_on": [
+    "range2",
+    "habitat1"
+   ]
+  },
+  {
+   "bird": "Numenius arquata",
+   "fact": "which",
+   "kind": "say",
+   "round": "602",
+   "verdict": "doubt",
+   "line": "Each area is filled whole, though the book often means less, as in Scotland and Germany. Denmark and Holland are drawn as their main parts. What the book names and the map does not draw is listed under “About this map”.",
+   "key_sha256": "9b6e5ea634ba7ad9be68335bcc9a3be304e43a33c89f3b53515f0d4691cc26e4",
+   "note": "\"Mainland of Scotland\" and \"North Germany\" do mean less than the whole area, and Denmark and the Netherlands are drawn as main parts. But the book also names Central Europe, the Canaries and the Azores, which are not drawn and not in the \"not drawn\" list. The grounds also never show a heading \"About this map\".",
+   "rests_on": [
+    "range1",
+    "nest1",
+    "range5",
+    "range2",
+    "habits1",
+    "habitat1"
+   ]
+  },
+  {
+   "bird": "Numenius arquata",
+   "fact": "fall-es",
+   "kind": "fig",
+   "round": "602",
+   "verdict": "true",
+   "line": "Estimated decline 1996–2016: England, Scotland: over 50%",
+   "key_sha256": "5464e988aafcd9907c256923c7f7dc241e93d1fe27b90714001c99d5fe070a3d",
+   "note": "The source says \"estimated to have […]\" between 1996 and 2016.",
+   "rests_on": [
+    "wp:Status/p1/s5"
+   ]
+  },
+  {
+   "bird": "Numenius arquata",
+   "fact": "fall-w",
+   "kind": "fig",
+   "round": "602",
+   "verdict": "true",
+   "line": "Estimated decline 1996–2016: Wales: over 80%",
+   "key_sha256": "3d169066784cd61338a72471f0315b413b54666c17dca91fb65684eb01fbd655",
+   "note": "The source says \"over 80% in Wales\" for 1996–2016, as an estimate.",
+   "rests_on": [
+    "wp:Status/p1/s5"
+   ]
+  },
+  {
+   "bird": "Numenius arquata",
+   "fact": "fall-i",
+   "kind": "fig",
+   "round": "602",
+   "verdict": "true",
+   "line": "Estimated decline 1996–2016: Ireland: over 90%",
+   "key_sha256": "0eb09574f95febf42f7a1e439b53dd2abaaeaf3f17d54043b6125e719dfc5461",
+   "note": "The source says \"over 90% in Ireland\" for 1996–2016, as an estimate.",
+   "rests_on": [
+    "wp:Status/p1/s5"
+   ]
+  },
+  {
+   "bird": "Numenius arquata",
+   "fact": "note-8",
+   "kind": "note",
+   "round": "602",
+   "verdict": "doubt",
+   "line": "The book names “Immense flights cross Heligoland on migration”, and the map does not draw it: a place the flights cross on migration; the map’s set has no area of that name.",
+   "key_sha256": "d914bbd0b7f9a3c5b4bbc871f241677d2e0314766aa8680f7ac3184a496223b5",
+   "note": "\"Immense flights cross Heligoland on migration\" does describe passage only. Whether the map's set has no area of that name cannot be checked, because the set is not among the grounds.",
+   "rests_on": [
+    "habits1"
+   ]
+  },
+  {
+   "bird": "Numenius arquata",
+   "fact": "note-9",
+   "kind": "note",
+   "round": "602",
+   "verdict": "true",
+   "line": "The book names “it winters in Africa from the Mediterranean to Damara-land and Natal”, and the map does not draw it: the continent is named only between two ends (“from … to”), and Africa whole would be more than the book says.",
+   "key_sha256": "38eb0da8f9873e9feed22eee66ca129aa83ed1bb182a1264e928eb445209c692",
+   "note": "\"Winters in Africa from the Mediterranean to Damara-land and Natal\" names Africa only between two limits, so filling all of Africa would say more than the book.",
+   "rests_on": [
+    "habits1"
+   ]
+  },
+  {
+   "bird": "Numenius arquata",
+   "fact": "note-11",
+   "kind": "note",
+   "round": "602",
+   "verdict": "true",
+   "line": "Filled from a book of 1899; the United Kingdom is added for a sentence of Wikipedia’s, and inside it Scotland and Wales keep the book’s words. Southern Europe is filled for birds on passage. Of Africa, where the second line below has the bird in winter, only Madagascar is filled. Asia, named in the first two lines below, is not drawn.",
+   "key_sha256": "b22a3cd5c1dd54aa3bcd94553686df908029eb778aece38e42e48e64c01c7a94",
+   "note": "The map lists Southern Europe under Lives, from \"well known on passage\". The United Kingdom comes from Wikipedia's \"present all year round… Ireland and the […]\", and Madagascar is the only African area filled. Asia (\"Europe and Asia\", \"southern Asia\" in the first two lines) is not drawn.",
+   "rests_on": [
+    "range1",
+    "nest1",
+    "range5",
+    "range2",
+    "habits1",
+    "habits1",
+    "wp:Distribution_and_habitat/p1/s3",
+    "wp:lead/p1/s2",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s3"
+   ]
+  },
+  {
+   "bird": "Numenius arquata",
+   "fact": "note-12",
+   "kind": "note",
+   "round": "602",
+   "verdict": "true",
+   "line": "Estimated falls in the number of curlews from 1996 to 2016.",
+   "key_sha256": "bc7f9fbf4758c2b846e6730cd908274a0f5061c8fe318b4cc6554ddee551f5cc",
+   "note": "The source has \"Between 1996 and […]…\", which matches estimated falls over that span.",
+   "rests_on": [
+    "wp:Status/p1/s5",
+    "wp:Status/p1/s5",
+    "wp:Status/p1/s5"
+   ]
+  },
+  {
+   "bird": "Numenius arquata",
+   "fact": "map-5",
+   "kind": "map",
+   "round": "602",
+   "verdict": "true",
+   "line": "On the map the area “Norway (main part)” (a subunit of the map’s set) is filled whole and listed under “Breeds”, for these words of the book: “it breeds more or less plentifully in Scandinavia, Russia, Poland, North Germany, Denmark, Holland and Flanders”. The legend’s word rests on: the book has the bird where “it breeds more or less plentifully”; and a ruling of the map’s owner (7 Dec 2026): for a book’s “Scandinavia” the main part of Norway and Sweden are filled, each whole. Russia is drawn as its part in Europe, for the book speaks of Asia by itself. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "933e7d5353a0ef70cd6c47fc0f4f8ab9adf7d15f05db927537836cbb07e58315",
+   "note": "The book says \"it breeds more or less plentifully in Scandinavia\", and the ruling of 7 Dec 2026 fills the main part of Norway for \"Scandinavia\". The book may mean only part of Norway, which is no fault under the rule.",
+   "rests_on": [
+    "range2"
+   ]
+  },
+  {
+   "bird": "Numenius arquata",
+   "fact": "map-6",
+   "kind": "map",
+   "round": "602",
+   "verdict": "true",
+   "line": "On the map the area “Sweden” (a country of the map’s set) is filled whole and listed under “Breeds”, for these words of the book: “it breeds more or less plentifully in Scandinavia, Russia, Poland, North Germany, Denmark, Holland and Flanders”. The legend’s word rests on: the book has the bird where “it breeds more or less plentifully”; and a ruling of the map’s owner (7 Dec 2026): for a book’s “Scandinavia” the main part of Norway and Sweden are filled, each whole. Russia is drawn as its part in Europe, for the book speaks of Asia by itself. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "74e84869676d1937dbdb922a0914564a29ae16d7087f9fc1956787dbda615fb5",
+   "note": "The book says \"it breeds more or less plentifully in Scandinavia\". The 7 Dec 2026 ruling fills Sweden whole for a book's \"Scandinavia\", so the Breeds fill is carried.",
+   "rests_on": [
+    "range2"
+   ]
+  },
+  {
+   "bird": "Numenius arquata",
+   "fact": "map-7",
+   "kind": "map",
+   "round": "602",
+   "verdict": "true",
+   "line": "On the map the area “Russia (in Europe)” (a subunit of the map’s set) is filled whole and listed under “Breeds”, for these words of the book: “it breeds more or less plentifully in Scandinavia, Russia, Poland, North Germany, Denmark, Holland and Flanders”. The legend’s word rests on: the book has the bird where “it breeds more or less plentifully”; and a ruling of the map’s owner (7 Dec 2026): for a book’s “Scandinavia” the main part of Norway and Sweden are filled, each whole. Russia is drawn as its part in Europe, for the book speaks of Asia by itself. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "56560ff10e7b3ef39a5309814930df79d70cae26a0d8b36c9259dc4d146b6a77",
+   "note": "\"breeds more or less plentifully in ... Russia\" names Russia as a breeding land. Drawing only its European part is no fault, since the book treats Asia by itself (\"As regards Asia ...\").",
+   "rests_on": [
+    "range2"
+   ]
+  },
+  {
+   "bird": "Numenius arquata",
+   "fact": "map-8",
+   "kind": "map",
+   "round": "602",
+   "verdict": "true",
+   "line": "On the map the area “Poland” (a country of the map’s set) is filled whole and listed under “Breeds”, for these words of the book: “it breeds more or less plentifully in Scandinavia, Russia, Poland, North Germany, Denmark, Holland and Flanders”. The legend’s word rests on: the book has the bird where “it breeds more or less plentifully”; and a ruling of the map’s owner (7 Dec 2026): for a book’s “Scandinavia” the main part of Norway and Sweden are filled, each whole. Russia is drawn as its part in Europe, for the book speaks of Asia by itself. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "032ee75d3b850014908879fdafe8cf64178197effe82b7aeaf6d97f0cda748ca",
+   "note": "\"breeds more or less plentifully in ... Poland\" names the area and says the bird breeds there. The book's 1899 Poland may be only a part of the area drawn, which the rule allows.",
+   "rests_on": [
+    "range2"
+   ]
+  },
+  {
+   "bird": "Numenius arquata",
+   "fact": "map-9",
+   "kind": "map",
+   "round": "602",
+   "verdict": "true",
+   "line": "On the map the area “Germany” (a country of the map’s set) is filled whole and listed under “Breeds”, for these words of the book: “it breeds more or less plentifully in Scandinavia, Russia, Poland, North Germany, Denmark, Holland and Flanders”. The legend’s word rests on: the book has the bird where “it breeds more or less plentifully”; and a ruling of the map’s owner (7 Dec 2026): for a book’s “Scandinavia” the main part of Norway and Sweden are filled, each whole. Russia is drawn as its part in Europe, for the book speaks of Asia by itself. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "7375715493e0adb29fde1c8870973abe37605efc69a38adf70b34f6646cb30dd",
+   "note": "\"North Germany\" holds the name Germany and the bird breeds there. The book means only the north, a part of the area, which is no fault under the rule.",
+   "rests_on": [
+    "range2"
+   ]
+  },
+  {
+   "bird": "Numenius arquata",
+   "fact": "map-10",
+   "kind": "map",
+   "round": "602",
+   "verdict": "true",
+   "line": "On the map the area “Denmark (main part)” (a subunit of the map’s set) is filled whole and listed under “Breeds”, for these words of the book: “it breeds more or less plentifully in Scandinavia, Russia, Poland, North Germany, Denmark, Holland and Flanders”. The legend’s word rests on: the book has the bird where “it breeds more or less plentifully”; and a ruling of the map’s owner (7 Dec 2026): for a book’s “Scandinavia” the main part of Norway and Sweden are filled, each whole. Russia is drawn as its part in Europe, for the book speaks of Asia by itself. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "66ad8471d7becaa93f3872c048e2f5f5dd6c9c85628b292f2ca97e088792980b",
+   "note": "\"breeds more or less plentifully in ... Denmark\" carries the Breeds fill for the main part of Denmark.",
+   "rests_on": [
+    "range2"
+   ]
+  },
+  {
+   "bird": "Numenius arquata",
+   "fact": "map-11",
+   "kind": "map",
+   "round": "602",
+   "verdict": "true",
+   "line": "On the map the area “Netherlands (main part)” (a subunit of the map’s set) is filled whole and listed under “Breeds”, for these words of the book: “it breeds more or less plentifully in Scandinavia, Russia, Poland, North Germany, Denmark, Holland and Flanders”. The legend’s word rests on: the book has the bird where “it breeds more or less plentifully”; and a ruling of the map’s owner (7 Dec 2026): for a book’s “Scandinavia” the main part of Norway and Sweden are filled, each whole. Russia is drawn as its part in Europe, for the book speaks of Asia by itself. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "0969134aca1544710f6150d0f2ec4a57c988700cf4c2aeef5e646b4988ecdde4",
+   "note": "\"Holland\" is an older, shorter name for the Netherlands, and the book says the bird breeds there. If the book means only the Holland provinces, that is a part of the area, which the rule allows.",
+   "rests_on": [
+    "range2"
+   ]
+  },
+  {
+   "bird": "Numenius arquata",
+   "fact": "map-12",
+   "kind": "map",
+   "round": "602",
+   "verdict": "doubt",
+   "line": "On the map the area “Flemish Region” (a subunit of the map’s set) is filled whole and listed under “Breeds”, for these words of the book: “it breeds more or less plentifully in Scandinavia, Russia, Poland, North Germany, Denmark, Holland and Flanders”. The legend’s word rests on: the book has the bird where “it breeds more or less plentifully”; and a ruling of the map’s owner (7 Dec 2026): for a book’s “Scandinavia” the main part of Norway and Sweden are filled, each whole. Russia is drawn as its part in Europe, for the book speaks of Asia by itself. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "3f4f0b45e82e95fded584b911a61b02cddf7fb1d24bda4f54ff792199563c884",
+   "note": "The book's \"Flanders\" (1899) is the historic county, now East and West Flanders plus French and Zeeland parts. The Flemish Region as given also holds Antwerp, Limburg and Flemish Brabant, which the book's word may not cover, so it is unclear the name means this area.",
+   "rests_on": [
+    "range2"
+   ]
+  },
+  {
+   "bird": "Numenius arquata",
+   "fact": "map-14",
+   "kind": "map",
+   "round": "602",
+   "verdict": "true",
+   "line": "On the map the area “Madagascar” (a country of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “visits Madagascar”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "f8824b3c953f650c77767d6588bb066c364090807fd777a93c3d6f03f9e4be04",
+   "note": "\"and visits Madagascar\" names the island and says the bird is found there. It is not called a straggler, so Lives (\"it is found there\") is carried.",
+   "rests_on": [
+    "habits1"
+   ]
+  },
+  {
+   "bird": "Numenius arquata",
+   "fact": "label-9",
+   "kind": "label",
+   "round": "602",
+   "verdict": "true",
+   "line": "Where it lives",
+   "key_sha256": "3ccab71cf07a105440e29f6af02918914234d9e54c32d0585bce9b86f9d57231",
+   "note": "The title stands over the book's and Wikipedia's words on where the bird breeds, winters, passes and stays all year, e.g. \"breeding across temperate […]\". As a heading for range it claims nothing more than those grounds.",
+   "rests_on": [
+    "nest1",
+    "habits1",
+    "habits1",
+    "range1",
+    "range1",
+    "range2",
+    "range2",
+    "habitat1",
+    "range5",
+    "wp:Distribution_and_habitat/p1/s3",
+    "range1",
+    "range1",
+    "nest1",
+    "range2",
+    "range2",
+    "habits1",
+    "habits1",
+    "habitat1",
+    "range1",
+    "nest1",
+    "range5",
+    "range2",
+    "habits1",
+    "habitat1",
+    "wp:lead/p1/s2",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s3",
+    "habitat2"
+   ]
+  },
+  {
+   "bird": "Numenius arquata",
+   "fact": "which",
+   "kind": "say",
+   "round": "603",
+   "verdict": "true",
+   "line": "Each area is filled whole, though the book often means less, as in Scotland and Germany. Denmark and Holland are drawn as their main parts. Of “Central and Southern Europe” only Southern Europe is filled.",
+   "key_sha256": "bd0ec4dc862b708579c5627c7e46e467f4608d16c6cdd15c61f995e8cc3a6659",
+   "note": "The book says \"mainland of Scotland\" and \"North Germany\", yet the map fills Scotland and Germany whole. The map gives \"Denmark (main part)\" and \"Netherlands (main part)\", and for \"Central and Southern Europe\" it fills only \"Southern Europe\", so all three statements match the grounds.",
+   "rests_on": [
+    "range1",
+    "nest1",
+    "range5",
+    "range2",
+    "habits1",
+    "habitat1"
+   ]
+  },
+  {
+   "bird": "Numenius arquata",
+   "fact": "note-8",
+   "kind": "note",
+   "round": "603",
+   "verdict": "doubt",
+   "line": "The book names “Flanders”, and the map does not draw it: it is not certain which land of today the book’s Flanders is.",
+   "key_sha256": "6ab24ab4ae6bb471c8a7c1231f87dfdbc59591c01f10f29dc4ec4c247872a567",
+   "note": "The book says only that it \"breeds more or less plentifully in ... Holland and Flanders\". Nothing in the grounds says it is uncertain which land of today Flanders is, so the reason the note gives for leaving it undrawn is not carried by them.",
+   "rests_on": [
+    "range2"
+   ]
+  },
+  {
+   "bird": "Numenius arquata",
+   "fact": "note-9",
+   "kind": "note",
+   "round": "603",
+   "verdict": "true",
+   "line": "The book names “Immense flights cross Heligoland on migration”, and the map does not draw it: the book says only that flights cross it on migration.",
+   "key_sha256": "8e2b40347ba037147ef1f4ad39494b319360434570e888d2bff8f7dd26b8df2d",
+   "note": "The book says only \"Immense flights cross Heligoland on migration\" and says nothing else of the place. Dropping \"immense\" leaves out a detail but adds nothing.",
+   "rests_on": [
+    "habits1"
+   ]
+  },
+  {
+   "bird": "Numenius arquata",
+   "fact": "note-12",
+   "kind": "note",
+   "round": "603",
+   "verdict": "true",
+   "line": "Filled from a book of 1899; the United Kingdom is added for a sentence of Wikipedia’s, and inside it Scotland and Wales keep the book’s words. Southern Europe is filled for birds on passage, and Flanders, one of the book’s breeding lands, is not drawn. Of Africa, where the second line below has the bird in winter, only Madagascar is filled. Asia, named in the first two lines below, is not drawn.",
+   "key_sha256": "f47863c2f88af03023d8594b2bcdf0b67da0df50a771d4c7b12044ffd968c3c6",
+   "note": "The legend keeps the book's words for Scotland (Lives) and Wales (Breeds), and the United Kingdom rests on Wikipedia's \"present all year round ... Ireland and the […]\". Southern Europe rests on \"well known on passage\", and Flanders stands under \"not drawn\". Of Africa only Madagascar is filled, though the second line says \"winter in Africa\". Asia is named in both lines below (\"Europe and Asia\", \"southern Asia\") and is not filled.",
+   "rests_on": [
+    "range1",
+    "nest1",
+    "range5",
+    "range2",
+    "habits1",
+    "habits1",
+    "wp:Distribution_and_habitat/p1/s3",
+    "wp:lead/p1/s2",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s3"
+   ]
+  },
+  {
+   "bird": "Numenius arquata",
+   "fact": "label-9",
+   "kind": "label",
+   "round": "603",
+   "verdict": "true",
+   "line": "Where it lives",
+   "key_sha256": "43352143f2f2738fc0c080dc4fd57fd698fdd830c2d1e8416238b449f68255c6",
+   "note": "The title \"Where it lives\" stands over the bird's range: breeding (\"breeds more or less plentifully\"), wintering (\"winters in Africa\"), all-year presence (\"common throughout the year\") and the map. It claims nothing more than these grounds say.",
+   "rests_on": [
+    "nest1",
+    "habits1",
+    "habits1",
+    "range1",
+    "range1",
+    "range2",
+    "range2",
+    "habitat1",
+    "range5",
+    "wp:Distribution_and_habitat/p1/s3",
+    "range1",
+    "range1",
+    "nest1",
+    "range2",
+    "range2",
+    "range2",
+    "habits1",
+    "habits1",
+    "habitat1",
+    "range1",
+    "nest1",
+    "range5",
+    "range2",
+    "habits1",
+    "habitat1",
+    "wp:lead/p1/s2",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s3",
+    "habitat2"
+   ]
+  },
+  {
+   "bird": "Numenius arquata",
+   "fact": "which",
+   "kind": "say",
+   "round": "604",
+   "verdict": "true",
+   "line": "Each area is filled whole, though the book often means less, as in Scotland and Germany. Denmark and Holland are drawn as their main parts. Of “Central and Southern Europe” only Southern Europe is filled.",
+   "key_sha256": "21936872140d65493115106f1a1fa7cc57d4d84a7c85079dcc6da0ff036c0a0b",
+   "note": "The book says \"mainland of Scotland\" and \"North Germany\", so it means less than the whole areas that are filled. The legend draws Denmark (main part) and Netherlands (main part), and for \"Central and Southern Europe\" it fills only Southern Europe, as the line says.",
+   "rests_on": [
+    "range1",
+    "nest1",
+    "range5",
+    "range2",
+    "habits1",
+    "habitat1"
+   ]
+  },
+  {
+   "bird": "Numenius arquata",
+   "fact": "note-7",
+   "kind": "note",
+   "round": "604",
+   "verdict": "doubt",
+   "line": "The book names “Flanders, as well as on some of the wastes of Brittany”, and the map does not draw it: two districts, not lands; the map’s set has no area of either name.",
+   "key_sha256": "e2ea8fd2abb88ab67944d5c60802dc985be6253eb51a4c51f55886b32474a865",
+   "note": "The book does name \"Flanders, as well as on some of the wastes of Brittany\", and the map lists them as not drawn. But the map's set of area names is not among the grounds, so I cannot check that it has no area of either name.",
+   "rests_on": [
+    "range2"
+   ]
+  },
+  {
+   "bird": "Numenius arquata",
+   "fact": "note-11",
+   "kind": "note",
+   "round": "604",
+   "verdict": "true",
+   "line": "Filled from a book of 1899; the United Kingdom is added for a sentence of Wikipedia’s, and inside it Scotland and Wales keep the book’s words. Southern Europe is filled for birds on passage, and Flanders, one of the book’s breeding lands, is not drawn. Of Africa, where the second line below has the bird in winter, only Madagascar is filled. Asia, named in the first two lines below, is not drawn.",
+   "key_sha256": "03cbebcb761c82b3ea768a760510831db98327ebb37884ce520ee6b6153c113b",
+   "note": "The legend fills the United Kingdom for Wikipedia's \"Ireland and the […]\", and Scotland and Wales keep the book's words. Southern Europe is filled for \"well known on passage\", and Flanders is not drawn. Of Africa only Madagascar is filled, which matches the second line's \"winter in Africa\". Asia is named in both lines (\"Europe and Asia\", \"southern Asia\"), and Russia is drawn only as its part in Europe.",
+   "rests_on": [
+    "range1",
+    "nest1",
+    "range5",
+    "range2",
+    "habits1",
+    "habits1",
+    "wp:Distribution_and_habitat/p1/s3",
+    "wp:lead/p1/s2",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s3"
+   ]
+  },
+  {
+   "bird": "Numenius arquata",
+   "fact": "label-9",
+   "kind": "label",
+   "round": "604",
+   "verdict": "true",
+   "line": "Where it lives",
+   "key_sha256": "c20d77d06a12b8094a59c2d5973d570c3a2f0e7bb86176f052c255a7a540320a",
+   "note": "\"Where it lives\" stands over the map and the lines on where it breeds, lives, winters and stays all year. It claims nothing beyond those grounds.",
+   "rests_on": [
+    "nest1",
+    "habits1",
+    "habits1",
+    "range1",
+    "range1",
+    "range2",
+    "range2",
+    "habitat1",
+    "range5",
+    "wp:Distribution_and_habitat/p1/s3",
+    "range1",
+    "range1",
+    "nest1",
+    "range2",
+    "range2",
+    "habits1",
+    "habits1",
+    "habitat1",
+    "range1",
+    "nest1",
+    "range5",
+    "range2",
+    "habits1",
+    "habitat1",
+    "wp:lead/p1/s2",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s3",
+    "habitat2"
+   ]
+  },
+  {
+   "bird": "Numenius arquata",
+   "fact": "note-8",
+   "kind": "note",
+   "round": "605",
+   "verdict": "true",
+   "line": "The book names “Flanders”, and the map does not draw it: the book does not say which land of today its Flanders is.",
+   "key_sha256": "23b5e561d67166351f43920ed6f173b6f4909d38fc8eddc1e95fecad2f1f9c5b",
+   "note": "Saunders (1899, p. 627) does name \"Flanders\" among the lands where the Curlew \"breeds more or less plentifully\". The quoted words do not say which land of today (Belgium, France, the Netherlands) is meant, so the note's reason holds.",
+   "rests_on": [
+    "range2"
+   ]
+  },
+  {
+   "bird": "Numenius arquata",
+   "fact": "hab1",
+   "kind": "say",
+   "round": "606",
+   "verdict": "true",
+   "line": "An 1899 book finds it all year where the falling tide bares sand, mud-flats or seaweed-covered rocks.",
+   "key_sha256": "506f94fc703a5f1a629070bb55dd092e903a2208e727edf5a30a299372d6f053",
+   "note": "The 1899 book (Saunders, 1899) says it is 'to be found during the whole year wherever sand and mud-flats or rocks covered with sea-weed are left exposed by the receding tide'. The line restates this faithfully.",
+   "rests_on": [
+    "habitat2"
+   ]
+  },
+  {
+   "bird": "Numenius arquata",
+   "fact": "nam3",
+   "kind": "say",
+   "round": "606",
+   "verdict": "true",
+   "line": "Arquata goes back to a Latin word for “bow-shaped”, and Numenius, its genus today, seems to be made of words for “new” and “moon”: both point at the curve of the bill.",
+   "key_sha256": "99419cdccecf6aefebe28b67b48092401792af0b21297e9f5efc976289734993",
+   "note": "The grounds say arquata is 'derived from Latin […] that Numenius 'appears to be […]\"'. Both refer to the shape […], and the line keeps the hedge with 'seems'.",
+   "rests_on": [
+    "wp:Taxonomy/p1/s2",
+    "wp:Taxonomy/p1/s3",
+    "wp:Taxonomy/p1/s4",
+    "wp:Taxonomy/p1/s5"
+   ]
+  },
+  {
+   "bird": "Numenius arquata",
+   "fact": "label-8",
+   "kind": "label",
+   "round": "606",
+   "verdict": "doubt",
+   "line": "Behaviour and voice",
+   "key_sha256": "83148731a8bd7f2fdb9bcd3bacd76d943bd3ae3fcafdca0cbaabeb7fe891d779",
+   "note": "The wariness, the calls ('curloo-oo', 'cour-lie') and 'highly gregarious outside […]' fit 'Behaviour and voice'. The record of the oldest ringed female (33 years […]) is longevity, not behaviour or voice, so the title does not fully fit what stands under it.",
+   "rests_on": [
+    "voice1",
+    "wp:Description/p1/s7",
+    "wp:Behaviour_and_ecology/p1/s2",
+    "wp:Behaviour_and_ecology/p2/s1"
+   ]
+  },
+  {
+   "bird": "Numenius arquata",
+   "fact": "label-9",
+   "kind": "label",
+   "round": "606",
+   "verdict": "true",
+   "line": "Where it lives",
+   "key_sha256": "4ddb8ef1d187fb8f6155ccb9cd2d397b4e2ba1e5bac794f72ac10717f23fc977",
+   "note": "Everything under the title concerns range and occurrence: breeding areas, passage, wintering in Africa, the Ireland and UK residents, and the shore habitat. 'Where it lives' claims nothing beyond these grounds.",
+   "rests_on": [
+    "nest1",
+    "habits1",
+    "habits1",
+    "range1",
+    "range1",
+    "range2",
+    "range2",
+    "habitat1",
+    "range5",
+    "wp:Distribution_and_habitat/p1/s3",
+    "range1",
+    "range1",
+    "nest1",
+    "range2",
+    "range2",
+    "range2",
+    "habits1",
+    "habits1",
+    "habitat1",
+    "range1",
+    "nest1",
+    "range5",
+    "range2",
+    "habits1",
+    "habitat1",
+    "wp:lead/p1/s2",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s3",
+    "habitat2"
+   ]
+  },
+  {
+   "bird": "Numenius arquata",
+   "fact": "label-8",
+   "kind": "label",
+   "round": "607",
+   "verdict": "true",
+   "line": "Behaviour and voice",
+   "key_sha256": "4a632e1b98bb650e8e1404e5a64f1baef735e8c1b8b04fd14ce64ce0b5f5bd94",
+   "note": "The title fits what stands under it and claims nothing more. 'Remarkably wary' and 'highly gregarious outside […]' are behaviour, and 'the familiar call […]' and the 'shrill cour-lie' are voice.",
+   "rests_on": [
+    "voice1",
+    "wp:Description/p1/s7",
+    "wp:Behaviour_and_ecology/p1/s2"
+   ]
+  },
+  {
+   "bird": "Numenius arquata",
+   "fact": "note-1",
+   "kind": "note",
+   "round": "703",
+   "verdict": "true",
+   "line": "A beetle stands for “insects”. “Berries” and “insects” are an 1899 book’s words; “small crabs” is Wikipedia’s.",
+   "key_sha256": "b5b3b8076d464e89c6af69fc930796601be513a43be8694d22d0367d20a97dd9",
+   "note": "Saunders' 1899 Manual lists \"berries, worms, snails, spiders, insects\", and Wikipedia says the bird \"will also pick […]\", so the attributions and year are right. The insects picture is a scarab beetle, marked a stand-in, so \"A beetle stands for insects\" is accurate. The book's limit \"on the moors and pastures\" is left out, but the note only names whose words these are.",
+   "rests_on": [
+    "food1",
+    "food1",
+    "wp:Food_and_feeding/p1/s1"
+   ]
+  }
+ ]
+}

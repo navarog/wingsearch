@@ -1,0 +1,123 @@
+{
+ "bird": "Locustella luscinioides",
+ "fills": [
+  {
+   "area": "su-NLD",
+   "kind": "lives",
+   "words": "In Holland, Savi’s Warbler has become rarer",
+   "fact": "map1"
+  },
+  {
+   "area": "su-ESX",
+   "kind": "lives",
+   "words": "in some parts of Andalucía in Spain",
+   "fact": "map2"
+  },
+  {
+   "area": "AUT",
+   "kind": "lives",
+   "words": "Austria-Hungary",
+   "fact": "map3"
+  },
+  {
+   "area": "HUN",
+   "kind": "lives",
+   "words": "Austria-Hungary",
+   "fact": "map3"
+  },
+  {
+   "area": "su-RUE",
+   "kind": "lives",
+   "words": "Southern Russia as far as the Caspian",
+   "fact": "map4",
+   "why": "the book has the bird “in summer” in “Southern Russia”; and a ruling of the map’s owner (7 Dec 2026): for a book’s “Southern Russia” Russia in Europe is filled whole",
+   "why_fact": "map4w"
+  },
+  {
+   "area": "DZA",
+   "kind": "breeds",
+   "words": "in Algeria, Mr. Salvin met with it breeding",
+   "fact": "map5"
+  },
+  {
+   "area": "su-FXX",
+   "kind": "breeds",
+   "words": "France",
+   "fact": "mapw1",
+   "source": "wikipedia"
+  },
+  {
+   "area": "su-ITX",
+   "kind": "breeds",
+   "words": "Italy",
+   "fact": "mapw2",
+   "source": "wikipedia"
+  },
+  {
+   "area": "SDN",
+   "kind": "winters",
+   "words": "Sudan and Ethiopia",
+   "fact": "mapw3",
+   "source": "wikipedia"
+  },
+  {
+   "area": "ETH",
+   "kind": "winters",
+   "words": "Sudan and Ethiopia",
+   "fact": "mapw3",
+   "source": "wikipedia"
+  }
+ ],
+ "not_drawn": [
+  {
+   "words": "a regular (though never a very abundant) summer-visitant to England, until the drainage of the fens and meres of the Eastern Counties",
+   "why": "told as a thing of the past: the book has the bird in England only until the fens were drained",
+   "fact": "nd1"
+  },
+  {
+   "words": "the Camargue, at the mouth of the Rhone",
+   "why": "a district and the mouth of a river; no area of the map’s set has that name",
+   "fact": "nd2"
+  },
+  {
+   "words": "the swamps of Massaciuccoli in Tuscany",
+   "why": "swamps in a district; no area of the map’s set has either name",
+   "fact": "nd3"
+  },
+  {
+   "words": "the Balkan States",
+   "why": "a group of lands that the book does not name one by one; no area of the map’s set has that name",
+   "fact": "nd4"
+  },
+  {
+   "words": "Western Turkestan",
+   "why": "the western part of a region; no area of the map’s set has that name",
+   "fact": "nd5"
+  },
+  {
+   "words": "It has been obtained in Cyprus, and once in Palestine",
+   "why": "the book’s words are “has been obtained” and “once”: birds that were taken there, not a bird that lives there",
+   "fact": "nd6"
+  },
+  {
+   "words": "it appears to pass the winter in Egypt",
+   "why": "the book hedges the season: the bird only “appears to” pass the winter there, and the map’s word “Winters” would say more",
+   "fact": "nd10"
+  },
+  {
+   "words": "in the oases of the Sahara as far south as 32° N. lat.",
+   "why": "oases of a desert, and a limit told by a line of latitude; no area of the map’s set has that name",
+   "fact": "nd7"
+  },
+  {
+   "words": "it has occurred in Morocco",
+   "why": "the book’s words are “has occurred”: a straggler’s words, not those for a bird that lives there",
+   "fact": "nd8"
+  },
+  {
+   "words": "In the islands of the Mediterranean it appears to be rare",
+   "why": "the islands of a sea, not named one by one; no area of the map’s set has that name",
+   "fact": "nd9"
+  }
+ ]
+}

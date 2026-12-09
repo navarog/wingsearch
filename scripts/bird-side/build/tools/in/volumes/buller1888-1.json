@@ -1,0 +1,38 @@
+{
+ "book": {
+  "item": "historybirdsnew1bull",
+  "server": "ia801501.us.archive.org",
+  "dir": "/27/items/historybirdsnew1bull",
+  "work": "buller1888i",
+  "volume": "vol. 1",
+  "text_file": "historybirdsnew1bull/historybirdsnew1bull_djvu.xml",
+  "scandata_file": "historybirdsnew1bull/historybirdsnew1bull_scandata.xml",
+  "record_file": "historybirdsnew1bull/record.json"
+ },
+ "files": {
+  "historybirdsnew1bull/historybirdsnew1bull_djvu.xml": {
+   "url": "https://ia801501.us.archive.org/27/items/historybirdsnew1bull/historybirdsnew1bull_djvu.xml",
+   "sha256": "c3b6cb4fcdba204b3bfe1e07c3e2c2f7db8e7328d985bc7a290106421c4061e2",
+   "bytes": 12637868,
+   "fetched": "2026-12-04T17:49:22Z",
+   "kind": "text layer",
+   "log": "fetch-log line 4019 of an earlier log; taken from the fetch tool’s cache"
+  },
+  "historybirdsnew1bull/historybirdsnew1bull_scandata.xml": {
+   "url": "https://ia801501.us.archive.org/27/items/historybirdsnew1bull/historybirdsnew1bull_scandata.xml",
+   "sha256": "33796f070059c29f4a3f8bc40c3799fabfa37c2e62aa0b6977b3979a3226630c",
+   "bytes": 241295,
+   "fetched": "2026-12-04T17:49:25Z",
+   "kind": "scan data",
+   "log": "fetch-log line 4021 of an earlier log; taken from the fetch tool’s cache"
+  },
+  "historybirdsnew1bull/record.json": {
+   "url": "https://archive.org/metadata/historybirdsnew1bull",
+   "sha256": "271629069504248aca618047f80dfda8bbcfeca9e63c57591dec475df843ba3a",
+   "bytes": 6020,
+   "fetched": "2026-12-04T17:49:14Z",
+   "kind": "record",
+   "log": "fetch-log line 4015 of an earlier log; taken from the fetch tool’s cache"
+  }
+ }
+}

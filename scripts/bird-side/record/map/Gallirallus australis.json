@@ -1,0 +1,35 @@
+{
+ "bird": "Gallirallus australis",
+ "fills": [
+  {
+   "area": "su-NZS",
+   "kind": "lives",
+   "words": "spread all over the South Island",
+   "fact": "map1"
+  },
+  {
+   "area": "NZ-NTL",
+   "kind": "lives",
+   "words": "Northland",
+   "fact": "mapw1",
+   "source": "wikipedia"
+  }
+ ],
+ "not_drawn": [
+  {
+   "words": "the North-Island Woodhen",
+   "why": "the name of another bird of the book, which it treats apart; the book places the present bird on the South Island",
+   "fact": "nd1"
+  },
+  {
+   "words": "on all the high mountains of the Otago Province",
+   "why": "the mountains of a province, where the book tells of a pale variety of the bird; mountains get no fill",
+   "fact": "nd2"
+  },
+  {
+   "words": "on the Black Peak",
+   "why": "a mountain peak, not a land",
+   "fact": "nd3"
+  }
+ ]
+}

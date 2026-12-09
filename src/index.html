@@ -19,10 +19,10 @@
   <!-- Where visits are counted without cookies (CountService; no script of the counter's is loaded).
   These two lines are the only place the addresses stand. Each is a switch, and changing the line
   is the whole change: what the pages say follows it, and so does every test.
-  count-visits: empty switches the whole count off, and the pages then say nothing about it.
-  count-views: page views by kind and Birdle's games, at an address that several sites share.
-  Empty switches those off and nothing else; the pages speak of kinds of pages and of Birdle's
-  games only while it is set. -->
+  count-visits: visits, Birdle on a line of its own and a game's guesses and end. Empty switches
+  the whole count off, and the pages then say nothing about it.
+  count-views: page views by kind, at an address that several sites share. Empty switches those
+  off and nothing else; the pages speak of kinds of pages only while it is set. -->
   <meta name="count-visits" content="https://navarog-wingsearch.goatcounter.com/count">
   <meta name="count-views" content="https://navarog.goatcounter.com/count">
   <link rel="icon" type="image/x-icon" href="favicon.ico">
@@ -33,7 +33,8 @@
   the browser downloaded Cardenio and ThirstyRough twice and SiliciBold (307 kB) once for
   nothing. -->
   <link rel="manifest" href="manifest.webmanifest">
-  <meta name="theme-color" content="#1976d2">
+  <link rel="apple-touch-icon" sizes="180x180" href="assets/icons/pwa/180-apple-touch-icon.png">
+  <meta name="theme-color" content="#936e39">
 </head>
 
 <body class="mat-typography">

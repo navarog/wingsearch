@@ -1,0 +1,25 @@
+{
+ "bird": "Cygnus cygnus",
+ "readings": [
+  {
+   "figure": "saunders1899-leaf661",
+   "kind": "alt",
+   "text": "An old black-and-white engraving of the head and long neck of a white swan, seen from the side and facing right. Its bill is pale near the eye and dark towards the tip; low bushes and a cloudy sky are drawn behind it.",
+   "agrees": true,
+   "remark": "The figure is a borderless engraved vignette, black ink on a cream page, of the head and long upper neck of a white swan in profile facing right, with a round dark eye. The bill is pale and only lightly hatched from the eye forward, and black along the ridge and at the tip; behind the bird are a sky of ruled lines with darker streaks of cloud and low bushes on both sides of the neck, so everything the line says can be seen. It leaves out that the body is not shown (the neck fades out at the bottom edge), that a small tree stands above the bushes on the right, and that low distant hills and a flat stretch of water or shore lie behind them.",
+   "reader": "a second reader in a fresh context, who saw the picture as the page shows it, the page of the book around it, the top of that page, its quarters enlarged, and these words; nothing else of the work",
+   "on": "2026-12-07",
+   "round": "701"
+  },
+  {
+   "figure": "saunders1899-leaf661",
+   "kind": "credit",
+   "text": "From Saunders, 1899, p. 413, in the upper part of the page. No maker’s name was read on the picture.",
+   "agrees": true,
+   "remark": "The top of the page carries the running head 'ANATIDAE.' (printed with the AE ligature) and the page number 413, and the figure stands in the upper part of the page, above the heading 'THE WHOOPER SWAN.' and the text. I searched all four quarters and read no name, initials, monogram or title on the figure: the small marks among the bushes at the lower left and under the cut-off neck are hatching strokes, and the faint grey in the left margin is print showing through from the other side of the leaf. The author Saunders and the year 1899 cannot be seen on these pictures, so that part is not judged.",
+   "reader": "a second reader in a fresh context, who saw the picture as the page shows it, the page of the book around it, the top of that page, its quarters enlarged, and these words; nothing else of the work",
+   "on": "2026-12-07",
+   "round": "701"
+  }
+ ]
+}

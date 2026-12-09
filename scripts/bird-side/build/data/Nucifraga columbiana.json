@@ -1,0 +1,560 @@
+{
+ "schema": "bird-side/1",
+ "scientific": "Nucifraga columbiana",
+ "common": "Clark's Nutcracker",
+ "card": {
+  "id": 75,
+  "common": "Clark's Nutcracker",
+  "set": "core",
+  "points": 5.0,
+  "wingspan_cm": 61,
+  "egg_limit": 2.0,
+  "nest": "platform",
+  "habitats": [
+   "forest"
+  ],
+  "food": {
+   "seed": 2,
+   "wild": 1
+  },
+  "food_or": false,
+  "food_alt": false,
+  "continents": [
+   "North America"
+  ],
+  "fact_line": "These birds are omnivorous but cache thousands of pine seeds for the winter.",
+  "power": "Gain 1 [seed] from the birdfeeder, if available. You may cache it on this bird.",
+  "color": "brown",
+  "predator": false,
+  "from": "the site’s repository (github.com/navarog/wingsearch), src/assets/data/master.json at commit a9ccdc7 of its master branch (4 Dec 2026, 18:32 UTC)"
+ },
+ "names": [],
+ "headings": [
+  {
+   "id": "s",
+   "volume": "coues1903-1",
+   "leaf": 546,
+   "page": "490",
+   "lines": [
+    [
+     546,
+     42
+    ],
+    [
+     546,
+     43
+    ]
+   ],
+   "parts": [
+    {
+     "leaf": 546,
+     "page": "490",
+     "text_layer": "P. columbia'nus. (Of the Columbia River. Fig. 331.) Clark's Crow. Clark's Nutcracker.",
+     "text": "P. columbia'nus. (Of the Columbia River. Fig. 331.) Clark’s Crow. Clark’s Nutcracker.",
+     "differences": [
+      {
+       "text_layer": "Clark's",
+       "scan": "Clark’s"
+      },
+      {
+       "text_layer": "Clark's",
+       "scan": "Clark’s"
+      }
+     ]
+    }
+   ],
+   "level": "species",
+   "speaks_of": "P. columbianus, “Clark’s Crow”, “Clark’s Nutcracker”: the card’s bird under the genus the book puts it in (Picicorvus, whose heading stands above it on the page)",
+   "scan": "https://archive.org/details/keytonorthameric01coue/page/n543/mode/1up",
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 2 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  }
+ ],
+ "items": [
+  {
+   "id": "size1",
+   "kind": "quotation",
+   "volume": "coues1903-1",
+   "leaf": 546,
+   "page": "490",
+   "lines": [
+    [
+     546,
+     46
+    ],
+    [
+     546,
+     47
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 546,
+     "page": "490",
+     "text_layer": "extent 22.00: wing 7.00-8.00; tail 4.00-5.00; tarsus 1.35; bill averaging 1.67; feet from 1.25-1.75.",
+     "text": "extent 22.00; wing 7.00–8.00; tail 4.00–5.00; tarsus 1.35; bill averaging 1.67; feet from 1.25–1.75.",
+     "differences": [
+      {
+       "text_layer": "22.00:",
+       "scan": "22.00;"
+      },
+      {
+       "text_layer": "7.00-8.00",
+       "scan": "7.00–8.00"
+      },
+      {
+       "text_layer": "4.00-5.00",
+       "scan": "4.00–5.00"
+      },
+      {
+       "text_layer": "1.25-1.75.",
+       "scan": "1.25–1.75."
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric01coue/page/n543/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric01coue/page/n543/mode/1up"
+   ],
+   "cut": {
+    "start": true,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 4 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "habits1",
+   "kind": "quotation",
+   "volume": "coues1903-1",
+   "leaf": 546,
+   "page": "490",
+   "lines": [
+    [
+     546,
+     50
+    ],
+    [
+     547,
+     5
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 546,
+     "page": "490",
+     "text_layer": "Coniferous belt of the West, N. to northern Alaska, within the Arctic circle, S. to Mexico and Lower California, W. to the Coast Ranges, E. regularly to the eastern si)urs and foot-",
+     "text": "Coniferous belt of the West, N. to northern Alaska, within the Arctic circle, S. to Mexico and Lower California, W. to the Coast Ranges, E. regularly to the eastern spurs and foot-",
+     "differences": [
+      {
+       "text_layer": "si)urs",
+       "scan": "spurs"
+      }
+     ]
+    },
+    {
+     "leaf": 547,
+     "page": "491",
+     "text_layer": "liills of the Rocky Mts., as the Black Hills of S. Dakota, and casually to Kansas, Nebraska, Missouri, and Arkansas; the only American representative of tlie European Nutcracker, N. caryocatactes; abundant, imperfectly gregarious.",
+     "text": "hills of the Rocky Mts., as the Black Hills of S. Dakota, and casually to Kansas, Nebraska, Missouri, and Arkansas; the only American representative of the European Nutcracker, N. caryocatactes; abundant, imperfectly gregarious.",
+     "differences": [
+      {
+       "text_layer": "liills",
+       "scan": "hills"
+      },
+      {
+       "text_layer": "tlie European",
+       "scan": "the European"
+      }
+     ],
+     "joins": "continues; the word is divided between the pages"
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric01coue/page/n543/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric01coue/page/n543/mode/1up",
+    "https://archive.org/details/keytonorthameric01coue/page/n544/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 3 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "food1",
+   "kind": "quotation",
+   "volume": "coues1903-1",
+   "leaf": 547,
+   "page": "491",
+   "lines": [
+    [
+     547,
+     5
+    ],
+    [
+     547,
+     7
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 547,
+     "page": "491",
+     "text_layer": "A remarkable bird, wild, restless, and noisy, sometimes congregating by thousands in the pineries of the West",
+     "text": "A remarkable bird, wild, restless, and noisy, sometimes congregating by thousands in the pineries of the West,",
+     "differences": [
+      {
+       "text_layer": "of the West",
+       "scan": "of the West,"
+      }
+     ]
+    },
+    {
+     "leaf": 547,
+     "page": "491",
+     "text_layer": "roving in search of",
+     "text": "roving in search of",
+     "differences": [],
+     "joins": "runs on; the text layer has the lines out of order"
+    },
+    {
+     "leaf": 547,
+     "page": "491",
+     "text_layer": "food.",
+     "text": "food.",
+     "differences": [],
+     "joins": "runs on; the text layer has other lines between"
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric01coue/page/n544/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric01coue/page/n544/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "nest1",
+   "kind": "quotation",
+   "volume": "coues1903-1",
+   "leaf": 547,
+   "page": "491",
+   "lines": [
+    [
+     547,
+     7
+    ],
+    [
+     547,
+     17
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 547,
+     "page": "491",
+     "text_layer": "Breeds in pines, usually on a iiorizontal bough at no great elevation, in alpine and northerly localities; the comparatively few nests thus far known liave been taken in Colorado and Oregon, containing eggs in April and May; nest of sticks as a basis, on which bark -strips, grasses, and other fibrous substances are well matted together.",
+     "text": "Breeds in pines, usually on a horizontal bough at no great elevation, in alpine and northerly localities; the comparatively few nests thus far known have been taken in Colorado and Oregon, containing eggs in April and May; nest of sticks as a basis, on which bark-strips, grasses, and other fibrous substances are well matted together.",
+     "differences": [
+      {
+       "text_layer": "iiorizontal",
+       "scan": "horizontal"
+      },
+      {
+       "text_layer": "liave",
+       "scan": "have"
+      },
+      {
+       "text_layer": "bark -strips",
+       "scan": "bark-strips"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric01coue/page/n544/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric01coue/page/n544/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 3 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "nest2",
+   "kind": "quotation",
+   "volume": "coues1903-1",
+   "leaf": 547,
+   "page": "491",
+   "lines": [
+    [
+     547,
+     18
+    ],
+    [
+     547,
+     22
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 547,
+     "page": "491",
+     "text_layer": "Eggs 2-3, 1.35 X 0.90^ light grayish-green, speckled and blotched with brown and lilac,",
+     "text": "Eggs 2–3, 1.35 × 0.90, light grayish-green, speckled and blotched with brown and lilac,",
+     "differences": [
+      {
+       "text_layer": "1.35 X 0.90^",
+       "scan": "1.35 × 0.90,"
+      },
+      {
+       "text_layer": "2-3",
+       "scan": "2–3"
+      }
+     ]
+    },
+    {
+     "leaf": 547,
+     "page": "491",
+     "text_layer": "especially about the larger end, but often quite evenly over the whole surface; the general effect is of a lighter colored egg than usual in this family.",
+     "text": "especially about the larger end, but often quite evenly over the whole surface; the general effect is of a lighter colored egg than usual in this family.",
+     "differences": [],
+     "joins": "runs on; the text layer has other lines between"
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric01coue/page/n544/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric01coue/page/n544/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 2 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "habitat1",
+   "kind": "quotation",
+   "volume": "coues1903-1",
+   "leaf": 547,
+   "page": "491",
+   "lines": [
+    [
+     547,
+     22
+    ],
+    [
+     547,
+     26
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 547,
+     "page": "491",
+     "text_layer": "I have observed this bird in many parts of the AVest, from Arizona to the Black Hills of S. Dakota, the National Yellowstone Park in Wyoming, the Bitter Root valley of Montana, and the Salmon River region of Idaho, and always found it a striking object, with something in its flight and other actions to remind one of a Woodpecker.",
+     "text": "I have observed this bird in many parts of the West, from Arizona to the Black Hills of S. Dakota, the National Yellowstone Park in Wyoming, the Bitter Root valley of Montana, and the Salmon River region of Idaho, and always found it a striking object, with something in its flight and other actions to remind one of a Woodpecker.",
+     "differences": [
+      {
+       "text_layer": "AVest",
+       "scan": "West"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric01coue/page/n544/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric01coue/page/n544/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "habitat2",
+   "kind": "quotation",
+   "volume": "coues1903-1",
+   "leaf": 547,
+   "page": "491",
+   "lines": [
+    [
+     547,
+     26
+    ],
+    [
+     547,
+     29
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 547,
+     "page": "491",
+     "text_layer": "I have more than once known it to be mistaken for the Rocky Mountain Jay, Perisoreus canadensis capitalis, whence probably the reas<jn why it shares with the latter the names of \" Moose-bird,\" \" Meat-bird,\" and \" Camp-robber,\" which are stated to be ai^plied to it by Major Beudire in his biography of the bird.",
+     "text": "I have more than once known it to be mistaken for the Rocky Mountain Jay, Perisoreus canadensis capitalis, whence probably the reason why it shares with the latter the names of “Moose-bird,” “Meat-bird,” and “Camp-robber,” which are stated to be applied to it by Major Bendire in his biography of the bird.",
+     "differences": [
+      {
+       "text_layer": "reas<jn",
+       "scan": "reason"
+      },
+      {
+       "text_layer": "\" Moose-bird,\" \" Meat-bird,\" and \" Camp-robber,\"",
+       "scan": "“Moose-bird,” “Meat-bird,” and “Camp-robber,”"
+      },
+      {
+       "text_layer": "ai^plied",
+       "scan": "applied"
+      },
+      {
+       "text_layer": "Beudire",
+       "scan": "Bendire"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric01coue/page/n544/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric01coue/page/n544/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 4 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "found1",
+   "kind": "quotation",
+   "volume": "coues1903-1",
+   "leaf": 547,
+   "page": "491",
+   "lines": [
+    [
+     547,
+     30
+    ],
+    [
+     547,
+     31
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 547,
+     "page": "491",
+     "text_layer": "The species was discovered by Capt. AVra. Clark near the site of Salmon City, Idaho, Aug. 22, 180.5: see my History of the Lewis and Clark Expedition, ii, 1893, p. 530.",
+     "text": "The species was discovered by Capt. Wm. Clark near the site of Salmon City, Idaho, Aug. 22, 1805: see my History of the Lewis and Clark Expedition, ii, 1893, p. 530.",
+     "differences": [
+      {
+       "text_layer": "AVra.",
+       "scan": "Wm."
+      },
+      {
+       "text_layer": "180.5",
+       "scan": "1805"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric01coue/page/n544/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric01coue/page/n544/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 2 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  }
+ ],
+ "page": {
+  "new_layout": {
+   "all": {
+    "items": [
+     "size1",
+     "habits1",
+     "food1",
+     "nest1",
+     "nest2",
+     "habitat1",
+     "habitat2",
+     "found1"
+    ]
+   }
+  }
+ },
+ "left_out": [],
+ "dropped": [
+  {
+   "item": "nest3",
+   "leaf": 547,
+   "parts": [
+    [
+     "Nichols sc.) especially",
+     "this family."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  }
+ ],
+ "uses": [
+  "size1",
+  "habits1",
+  "food1",
+  "nest1",
+  "nest2",
+  "habitat1",
+  "habitat2",
+  "found1"
+ ]
+}

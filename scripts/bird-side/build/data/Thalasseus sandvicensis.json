@@ -1,0 +1,759 @@
+{
+ "schema": "bird-side/1",
+ "scientific": "Thalasseus sandvicensis",
+ "common": "Sandwich Tern",
+ "card": {
+  "id": 564,
+  "common": "Sandwich Tern",
+  "set": "promoUK",
+  "points": 6.0,
+  "wingspan_cm": 99,
+  "egg_limit": 2.0,
+  "nest": "ground",
+  "habitats": [
+   "wetland"
+  ],
+  "food": {
+   "fish": 2
+  },
+  "food_or": false,
+  "food_alt": false,
+  "continents": [
+   "North America",
+   "Central America",
+   "South America",
+   "Europe",
+   "Asia",
+   "Africa"
+  ],
+  "fact_line": "Male Sandwich terns offer fish to potential mates as part of their courtship display.",
+  "power": "Give 1 [fish] from your supply to another player. If you do, tuck 1 [card] from the deck behind this bird and lay 1 [egg] on this bird.",
+  "color": "brown",
+  "predator": false,
+  "from": "the site’s repository (github.com/navarog/wingsearch), src/assets/data/master.json at commit a9ccdc7 of its master branch (4 Dec 2026, 18:32 UTC)"
+ },
+ "names": [],
+ "headings": [
+  {
+   "id": "s",
+   "volume": "saunders1899",
+   "leaf": 967,
+   "page": "643",
+   "lines": [
+    [
+     967,
+     2
+    ],
+    [
+     967,
+     3
+    ]
+   ],
+   "parts": [
+    {
+     "leaf": 967,
+     "page": "643",
+     "text_layer": "THE SANDWICH TERN. Sterna cantiaca, J. F. Gmelin.",
+     "text": "THE SANDWICH TERN. Sterna cantíaca, J. F. Gmelin.",
+     "differences": [
+      {
+       "text_layer": "cantiaca",
+       "scan": "cantíaca"
+      }
+     ]
+    }
+   ],
+   "level": "species",
+   "speaks_of": "“The Sandwich Tern”, Sterna cantiaca, J. F. Gmelin: the card's bird under an older name",
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n966/mode/1up",
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  }
+ ],
+ "items": [
+  {
+   "id": "range1",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 967,
+   "page": "643",
+   "lines": [
+    [
+     967,
+     4
+    ],
+    [
+     967,
+     8
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 967,
+     "page": "643",
+     "text_layer": "The Sandwich Tern, which derives its name from the place where it was first observed in 1784, is a regular visitor to the British Islands; arriving in some localities towards the end of March, though on the east coast usually about the middle of April, and leaving for the south early in autumn.",
+     "text": "The Sandwich Tern, which derives its name from the place where it was first observed in 1784, is a regular visitor to the British Islands; arriving in some localities towards the end of March, though on the east coast usually about the middle of April, and leaving for the south early in autumn.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n966/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n966/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "nest3",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 968,
+   "page": "644",
+   "lines": [
+    [
+     968,
+     3
+    ],
+    [
+     968,
+     6
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 968,
+     "page": "644",
+     "text_layer": "On migration it visits the shores of France, and in 1898 several pairs bred on an islet near Guernsey; while it is common on passage in Spain, where some remain to nest, as they do in Sardinia, and perhaps in Sicily.",
+     "text": "On migration it visits the shores of France, and in 1898 several pairs bred on an islet near Guernsey; while it is common on passage in Spain, where some remain to nest, as they do in Sardinia, and perhaps in Sicily.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n967/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n967/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "nest4",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 968,
+   "page": "644",
+   "lines": [
+    [
+     968,
+     9
+    ],
+    [
+     968,
+     11
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 968,
+     "page": "644",
+     "text_layer": "It nests in the Canaries, and frequents the northern waters of Africa, going down the west coast in winter as far as Cape Colony, and reaching Natal on the east.",
+     "text": "It nests in the Canaries, and frequents the northern waters of Africa, going down the west coast in winter as far as Cape Colony, and reaching Natal on the east.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n967/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n967/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "nest6",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 968,
+   "page": "644",
+   "lines": [
+    [
+     968,
+     17
+    ],
+    [
+     968,
+     19
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 968,
+     "page": "644",
+     "text_layer": "The nests are frequently mere shallow holes scratched in the sand among sea-campion or other plants, but on Walney Island and elsewhere tolerably solid structures of bents have been noticed.",
+     "text": "The nests are frequently mere shallow holes scratched in the sand among sea-campion or other plants, but on Walney Island and elsewhere tolerably solid structures of bents have been noticed.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n967/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n967/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "nest7",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 968,
+   "page": "644",
+   "lines": [
+    [
+     968,
+     20
+    ],
+    [
+     968,
+     23
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 968,
+     "page": "644",
+     "text_layer": "The eggs are usually 2 and rarely 3 in number, and while many are of a warm stone-colour, thickly scrolled and spotted with ash-grey, black or deep reddish-brown, in others the ground-colour is creamywhite: measurements 2 in. by i\"5 in.",
+     "text": "The eggs are usually 2 and rarely 3 in number, and while many are of a warm stone-colour, thickly scrolled and spotted with ash-grey, black or deep reddish-brown, in others the ground-colour is creamy-white: measurements 2 in. by 1·5 in.",
+     "differences": [
+      {
+       "text_layer": "creamywhite",
+       "scan": "creamy-white"
+      },
+      {
+       "text_layer": "i\"5",
+       "scan": "1·5"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n967/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n967/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 2 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "name2",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 968,
+   "page": "644",
+   "lines": [
+    [
+     968,
+     23
+    ],
+    [
+     968,
+     25
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 968,
+     "page": "644",
+     "text_layer": "By fishermen this species is distinguished as ' the Tern,' and other species pass under the general name of ' Sea-Swallows.'",
+     "text": "By fishermen this species is distinguished as ‘the Tern,’ and other species pass under the general name of ‘Sea-Swallows.’",
+     "differences": [
+      {
+       "text_layer": "' the Tern,'",
+       "scan": "‘the Tern,’"
+      },
+      {
+       "text_layer": "' Sea-Swallows.'",
+       "scan": "‘Sea-Swallows.’"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n967/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n967/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 2 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "food1",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 968,
+   "page": "644",
+   "lines": [
+    [
+     968,
+     25
+    ],
+    [
+     968,
+     26
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 968,
+     "page": "644",
+     "text_layer": "It subsists chiefly upon fish, especially the sand-lance and young gar-fish.",
+     "text": "It subsists chiefly upon fish, especially the sand-lance and young gar-fish.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n967/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n967/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "voice1",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 968,
+   "page": "644",
+   "lines": [
+    [
+     968,
+     26
+    ],
+    [
+     968,
+     30
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 968,
+     "page": "644",
+     "text_layer": "Its flight is strong and rapid, the bird making a great advance at each stroke of the pinions; and, except when engaged in incubation, it is usually on the wing, uttering at intervals a hoarse and grating cry, kirhitf, kirhitt, audible at a long distance.",
+     "text": "Its flight is strong and rapid, the bird making a great advance at each stroke of the pinions; and, except when engaged in incubation, it is usually on the wing, uttering at intervals a hoarse and grating cry, kirhitt, kirhitt, audible at a long distance.",
+     "differences": [
+      {
+       "text_layer": "kirhitf,",
+       "scan": "kirhitt,"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n967/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n967/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "range2",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 968,
+   "page": "644",
+   "lines": [
+    [
+     968,
+     37
+    ],
+    [
+     968,
+     39
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 968,
+     "page": "644",
+     "text_layer": "In June the black on the forehead begins to diminish, and much of it has disappeared by the end of August, but the nape remains mottled throughout the winter.",
+     "text": "In June the black on the forehead begins to diminish, and much of it has disappeared by the end of August, but the nape remains mottled throughout the winter.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n967/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n967/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "size2",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 968,
+   "page": "644",
+   "lines": [
+    [
+     968,
+     39
+    ],
+    [
+     968,
+     40
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 968,
+     "page": "644",
+     "text_layer": "Length 16 in. (bill 2-5 in.), wing 12 in.",
+     "text": "Length 16 in. (bill 2·5 in.), wing 12 in.",
+     "differences": [
+      {
+       "text_layer": "2-5",
+       "scan": "2·5"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n967/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n967/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "number1",
+   "kind": "number",
+   "volume": "saunders1899",
+   "leaf": 968,
+   "page": "644",
+   "lines": [
+    [
+     968,
+     39
+    ],
+    [
+     968,
+     39
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 968,
+     "page": "644",
+     "text_layer": "Length 16 in.",
+     "text": "Length 16 in.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n967/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n967/mode/1up"
+   ],
+   "label": "Length",
+   "value": "16",
+   "unit": "inches",
+   "conversion": {
+    "unit": "cm",
+    "factor": 2.54,
+    "decimals": 1,
+    "value": "40.6",
+    "how": "1 inch = 2.54 cm"
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "number2",
+   "kind": "number",
+   "volume": "saunders1899",
+   "leaf": 968,
+   "page": "644",
+   "lines": [
+    [
+     968,
+     39
+    ],
+    [
+     968,
+     39
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 968,
+     "page": "644",
+     "text_layer": "bill 2-5 in.",
+     "text": "bill 2·5 in.",
+     "differences": [
+      {
+       "text_layer": "2-5",
+       "scan": "2·5"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n967/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n967/mode/1up"
+   ],
+   "label": "Bill",
+   "value": "2·5",
+   "unit": "inches",
+   "conversion": {
+    "unit": "cm",
+    "factor": 2.54,
+    "decimals": 1,
+    "value": "6.3",
+    "how": "1 inch = 2.54 cm"
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "number3",
+   "kind": "number",
+   "volume": "saunders1899",
+   "leaf": 968,
+   "page": "644",
+   "lines": [
+    [
+     968,
+     39
+    ],
+    [
+     968,
+     40
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 968,
+     "page": "644",
+     "text_layer": "wing 12 in.",
+     "text": "wing 12 in.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n967/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n967/mode/1up"
+   ],
+   "label": "Wing",
+   "value": "12",
+   "unit": "inches",
+   "conversion": {
+    "unit": "cm",
+    "factor": 2.54,
+    "decimals": 1,
+    "value": "30.5",
+    "how": "1 inch = 2.54 cm"
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  }
+ ],
+ "page": {
+  "new_layout": {
+   "all": {
+    "items": [
+     "range1",
+     "nest3",
+     "nest4",
+     "nest6",
+     "nest7",
+     "name2",
+     "food1",
+     "voice1",
+     "range2",
+     "size2",
+     "number1",
+     "number2",
+     "number3"
+    ]
+   }
+  }
+ },
+ "left_out": [],
+ "dropped": [
+  {
+   "item": "nest1",
+   "leaf": 967,
+   "parts": [
+    [
+     "It not unfrequently",
+     "in Cumberland."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "habits1",
+   "leaf": 967,
+   "parts": [
+    [
+     "Beyond the Solway",
+     "Ronaldshay, Orkneys."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "name1",
+   "leaf": 967,
+   "parts": [
+    "R. Warren (Zool. 1877, p. loi), and another may exist."
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "nest2",
+   "leaf": 967,
+   "parts": [
+    [
+     "This species has",
+     "Copen- 3 D 2"
+    ],
+    {
+     "leaf": 968,
+     "p": [
+      "hagen in the",
+      "the Netherlands."
+     ],
+     "joins": "continues"
+    }
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "nest5",
+   "leaf": 968,
+   "parts": [
+    [
+     "In America this",
+     "Cartagena, Colombia."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "size1",
+   "leaf": 968,
+   "parts": [
+    [
+     "The adult in",
+     "feet black."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  }
+ ],
+ "uses": [
+  "range1",
+  "nest3",
+  "nest4",
+  "nest6",
+  "nest7",
+  "name2",
+  "food1",
+  "voice1",
+  "range2",
+  "size2",
+  "number1",
+  "number2",
+  "number3"
+ ]
+}

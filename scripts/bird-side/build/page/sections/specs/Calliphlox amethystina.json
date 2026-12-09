@@ -1,0 +1,716 @@
+{
+ "bird": "Calliphlox amethystina",
+ "slug": "amethyst-woodstar",
+ "name": "Amethyst Woodstar",
+ "sources": {
+  "wikipedia": "Amethyst_woodstar",
+  "wikidata": "Q694749"
+ },
+ "why": [
+  "What the article carries most plainly about this bird is what its names carry: the breeding male’s shimmering gorget in the colour of amethyst, under a genus name that means a beautiful blaze. So the lead is the gorget with the two halves of the scientific name; size, plumage and the two sexes follow under Size and look.",
+  "The bird has no book and no picture: the page rests on the article, on the item’s status, clutch and birth weight, and on the card. The map is filled for the one sentence that traces the range from land to land; Argentina, of which that sentence gives only a far corner, is left plain. The call is told in the page’s own words and not in a block, because the article sets it inside quotation marks, as another writer’s."
+ ],
+ "parts": [
+  {
+   "part": "lead",
+   "title": "The amethyst gorget",
+   "tiles": [
+    {
+     "line": {
+      "id": "lead1",
+      "say": "A male in breeding plumage wears a gorget that shimmers in the colour of amethyst.",
+      "on": [
+       "wp:Description/p1/s5"
+      ]
+     },
+     "big": true,
+     "more": {
+      "id": "lead1b",
+      "say": "Right under it lies a whitish band.",
+      "on": [
+       "wp:Description/p1/s5"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "lead2",
+      "say": "Its scientific name is Calliphlox amethystina. The first word goes back to the Ancient Greek kalliphlox, which means “beautifully blazing”; the second is Latin for “amethyst-coloured”.",
+      "on": [
+       "wp:lead/p1/s1",
+       "wp:Taxonomy_and_systematics/p2/s6",
+       "wp:Taxonomy_and_systematics/p2/s7"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "lead3",
+      "say": "Outside breeding, in what is called eclipse plumage, a male’s throat is pale, with some shimmering discs on it.",
+      "on": [
+       "wp:Description/p1/s8"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "size",
+   "title": "Size and look",
+   "tiles": [
+    {
+     "figs": [
+      {
+       "kicker": "How long",
+       "stat": {
+        "id": "len",
+        "fig": "6–8.4",
+        "unit": "cm",
+        "as": "6 to 8.4 cm",
+        "on": [
+         "wp:Description/p1/s1"
+        ]
+       }
+      },
+      {
+       "kicker": "How heavy",
+       "stat": {
+        "id": "weight",
+        "fig": "3.2–2.5",
+        "unit": "g",
+        "as": "3.2 to 2.5 g",
+        "on": [
+         "wp:Description/p1/s1"
+        ]
+       },
+       "whose": "The article puts the larger number first."
+      }
+     ]
+    },
+    {
+     "ruler": {
+      "rows": [
+       {
+        "of": "len",
+        "label": "Its length"
+       }
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "look1",
+      "say": "Male and female share a straight black bill of medium length. Above, they are a dark bronzy green, with a big white spot on each side of the rump.",
+      "on": [
+       "wp:Description/p1/s2",
+       "wp:Description/p1/s3"
+      ]
+     },
+     "more": {
+      "id": "look1b",
+      "say": "The mark behind the eye differs between the sexes: a little white spot on a male, a narrow white stripe on a female.",
+      "on": [
+       "wp:Description/p1/s4"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "look2",
+      "say": "Below the gorget and its band, a breeding male is greenish; his lower flanks are brownish. His tail is deeply forked and purplish black; its feathers have green tips.",
+      "on": [
+       "wp:Description/p1/s5",
+       "wp:Description/p1/s6",
+       "wp:Description/p1/s7"
+      ]
+     },
+     "more": {
+      "id": "look2b",
+      "say": "A female is whitish below. A few green spangles dot her throat, and her flanks and the feathers under her tail are rufous. Her short tail is dull green; a black band runs close to its end, and the feather tips are pale.",
+      "on": [
+       "wp:Description/p1/s9",
+       "wp:Description/p1/s10"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "habitat",
+   "tiles": [
+    {
+     "line": {
+      "id": "hab1",
+      "say": "It lives in many kinds of open and half-open country, among them savanna, scrubby woodland, clearings in forest and the edges of humid forest.",
+      "on": [
+       "wp:Distribution_and_habitat/p1/s2"
+      ]
+     },
+     "more": {
+      "id": "hab1b",
+      "say": "The inside of closed forest it avoids.",
+      "on": [
+       "wp:Distribution_and_habitat/p1/s3"
+      ]
+     }
+    },
+    {
+     "figs": [
+      {
+       "kicker": "How high up it goes",
+       "stat": {
+        "id": "alt",
+        "fig": "1,500",
+        "unit": "m",
+        "as": "1,500 m",
+        "on": [
+         "wp:Distribution_and_habitat/p1/s4"
+        ]
+       },
+       "whose": "The lowest places it lives in are at sea level."
+      }
+     ]
+    },
+    {
+     "line": {
+      "id": "hab2",
+      "say": "It readily takes to places that people have reshaped, gardens and parks among them.",
+      "on": [
+       "wp:Status/p1/s3"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "food",
+   "tiles": [
+    {
+     "line": {
+      "id": "food1",
+      "say": "It gathers nectar from a great many kinds of flowering plants, and forages on small trees and in low bushes.",
+      "on": [
+       "wp:Feeding/p1/s1"
+      ]
+     },
+     "more": {
+      "id": "food1b",
+      "say": "More than 30 genera of plants are known to be on its menu.",
+      "on": [
+       "wp:Feeding/p1/s2"
+      ]
+     }
+    },
+    {
+     "tiles": [
+      {
+       "icon": "delapouite/flying-beetle",
+       "word": {
+        "id": "eat1",
+        "wpw": "wp:Feeding/p1/s3",
+        "from": "insects"
+       }
+      }
+     ],
+     "tiles_note": "A beetle stands for “insects”."
+    },
+    {
+     "line": {
+      "id": "food2",
+      "say": "Besides nectar it eats insects, which it sets off from a perch to catch.",
+      "on": [
+       "wp:Feeding/p1/s3"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "nesting",
+   "tiles": [
+    {
+     "figs": [
+      {
+       "kicker": "Eggs in a clutch",
+       "stat": {
+        "id": "clutch",
+        "fig": "2",
+        "unit": "eggs",
+        "as": "two eggs",
+        "on": [
+         "wp:Breeding/p1/s4"
+        ]
+       },
+       "also": {
+        "label": "Wikidata has:",
+        "stat": {
+         "id": "clutch-wd",
+         "wd": "P7725"
+        }
+       }
+      },
+      {
+       "kicker": "Days the female sits on the eggs",
+       "stat": {
+        "id": "incub",
+        "fig": "13–14",
+        "unit": "days",
+        "as": "13 to 14 days",
+        "on": [
+         "wp:Breeding/p1/s4"
+        ]
+       }
+      }
+     ]
+    },
+    {
+     "ruler": {
+      "rows": [
+       {
+        "of": "incub",
+        "label": "On the eggs"
+       },
+       {
+        "label": "From hatching to fledging",
+        "other": true,
+        "stat": {
+         "id": "fledge",
+         "fig": "20–22",
+         "unit": "days",
+         "as": "20 to 22 days",
+         "on": [
+          "wp:Breeding/p1/s4"
+         ]
+        }
+       }
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nest1",
+      "say": "The nest is the female’s work: a cup made of soft bits of plants, its outside decorated with lichen.",
+      "on": [
+       "wp:Breeding/p1/s2"
+      ]
+     },
+     "more": {
+      "id": "nest1b",
+      "say": "As a rule it sits on a horizontal branch, with vegetation around it.",
+      "on": [
+       "wp:Breeding/p1/s3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "eggs1",
+      "say": "It is the female that keeps the eggs warm until they hatch.",
+      "on": [
+       "wp:Breeding/p1/s4"
+      ]
+     },
+     "more": {
+      "id": "eggs1b",
+      "say": "Its breeding season runs from November to April in the east of Brazil. For other places nobody has defined it.",
+      "on": [
+       "wp:Breeding/p1/s1"
+      ]
+     }
+    },
+    {
+     "card": {
+      "id": "card-nest",
+      "card": "nest"
+     },
+     "label": "On the game card, the nest is:"
+    }
+   ]
+  },
+  {
+   "part": "behaviour",
+   "tiles": [
+    {
+     "line": {
+      "id": "call1",
+      "say": "“Trr”: that is roughly how its call goes, a rattle that is very sharp and low.",
+      "on": [
+       "wp:Vocalization/p1/s3"
+      ]
+     },
+     "more": {
+      "id": "call1b",
+      "say": "Nobody has described its song, and very few recordings of its voice are known.",
+      "on": [
+       "wp:Vocalization/p1/s2",
+       "wp:Vocalization/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "move1",
+      "say": "It is thought to stay in one area for the most part. But how it moves about is very poorly understood.",
+      "on": [
+       "wp:Movement/p1/s2",
+       "wp:Movement/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "move2",
+      "say": "In the Chapada Diamantina, in Brazil’s state of Bahia, it is known only from January to July.",
+      "on": [
+       "wp:Movement/p1/s3"
+      ]
+     },
+     "more": {
+      "id": "move2b",
+      "say": "In Venezuela there are parts where every record falls between August and January.",
+      "on": [
+       "wp:Movement/p1/s3"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "range",
+   "map_wikipedia": [
+    {
+     "area": "COL",
+     "kind": "lives",
+     "rule": "part",
+     "word": {
+      "id": "mapw1",
+      "wpw": "wp:Distribution_and_habitat/p1/s1",
+      "from": "eastern Colombia"
+     }
+    },
+    {
+     "area": "VEN",
+     "kind": "lives",
+     "rule": "named",
+     "word": {
+      "id": "mapw2",
+      "wpw": "wp:Distribution_and_habitat/p1/s1",
+      "from": "Venezuela"
+     }
+    },
+    {
+     "area": [
+      "GUY",
+      "SUR",
+      "su-GUF"
+     ],
+     "kind": "lives",
+     "rule": "named",
+     "word": {
+      "id": "mapw3",
+      "wpw": "wp:Distribution_and_habitat/p1/s1",
+      "from": "the Guianas"
+     }
+    },
+    {
+     "area": "BRA",
+     "kind": "lives",
+     "rule": "part",
+     "word": {
+      "id": "mapw4",
+      "wpw": "wp:Distribution_and_habitat/p1/s1",
+      "from": "most of Brazil"
+     }
+    },
+    {
+     "area": "PRY",
+     "kind": "lives",
+     "rule": "named",
+     "word": {
+      "id": "mapw5",
+      "wpw": "wp:Distribution_and_habitat/p1/s1",
+      "from": "Paraguay"
+     }
+    },
+    {
+     "area": [
+      "BOL",
+      "PER",
+      "ECU"
+     ],
+     "kind": "lives",
+     "rule": "named",
+     "word": {
+      "id": "mapw6",
+      "wpw": "wp:Distribution_and_habitat/p1/s1",
+      "from": "Bolivia, Peru, and Ecuador"
+     }
+    }
+   ],
+   "which": {
+    "id": "which",
+    "say": "Colombia and Brazil are filled whole, though the sentence gives only the east and a little of the south of Colombia, and most of Brazil without the main Amazon basin. “The Guianas” are drawn as Guyana, Suriname and French Guiana.",
+    "on": [
+     "wp:Distribution_and_habitat/p1/s1"
+    ]
+   },
+   "map_note": {
+    "text": "Filled only for one sentence of Wikipedia’s, which follows the range from land to land. Argentina is left plain, though that sentence has the range end in the land’s extreme north-east. Trinidad is not filled either: the bird is on record there as a vagrant. So the map shows less than the first line below, which counts every mainland country but Chile and Uruguay.",
+    "of": [
+     "mapw1",
+     "mapw2",
+     "mapw3",
+     "mapw4",
+     "mapw5",
+     "mapw6",
+     "rng1",
+     "rng1b",
+     "rng2",
+     "rng2b"
+    ]
+   },
+   "tiles": [
+    {
+     "line": {
+      "id": "rng1",
+      "say": "It lives in every country of mainland South America but two, Chile and Uruguay.",
+      "on": [
+       "wp:lead/p1/s2"
+      ]
+     },
+     "more": {
+      "id": "rng1b",
+      "say": "Trinidad has it on record as well, though as a vagrant.",
+      "on": [
+       "wp:lead/p1/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "rng2",
+      "say": "The Guianas, Venezuela and eastern Colombia have it, and so does most of Brazil, but not the main basin of the Amazon.",
+      "on": [
+       "wp:Distribution_and_habitat/p1/s1"
+      ]
+     },
+     "more": {
+      "id": "rng2b",
+      "say": "Southward the range ends in the far north-east of Argentina. From there it turns north and west: Paraguay comes first, then Bolivia, Peru and Ecuador, and at last a little of southern Colombia.",
+      "on": [
+       "wp:Distribution_and_habitat/p1/s1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "conservation",
+   "tiles": [
+    {
+     "status": {
+      "id": "status",
+      "wd": "P141"
+     }
+    },
+    {
+     "line": {
+      "id": "con1",
+      "say": "Nobody knows how many of these birds there are. Their number is believed to be going down.",
+      "on": [
+       "wp:Status/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "con2",
+      "say": "Over much of its range it is a common bird. Round the edges, as in Peru, Venezuela and Colombia, it is uncommon to rare.",
+      "on": [
+       "wp:Status/p1/s2"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "fun",
+   "facts": [
+    {
+     "head": {
+      "id": "ff1",
+      "say": "A hummingbird once described under a name of its own, Calliphlox iridescens, is now thought to be a hybrid. Its parents would be the glittering-bellied emerald and the amethyst woodstar.",
+      "on": [
+       "wp:Taxonomy_and_systematics/p4/s1"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff2",
+      "say": "Wikidata gives the bird a birth weight of 0.47 g. That is less than half a gram.",
+      "on": [
+       "wd:P2067"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff3",
+      "say": "Most other hummingbirds get the better of it: they dominate it.",
+      "on": [
+       "wp:Feeding/p1/s4"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "names",
+   "tiles": [
+    {
+     "line": {
+      "id": "nam1",
+      "say": "The Comte de Buffon, Georges-Louis Leclerc, a French polymath, described the bird in 1781. The work was the Histoire Naturelle des Oiseaux.",
+      "on": [
+       "wp:Taxonomy_and_systematics/p2/s1"
+      ]
+     },
+     "more": {
+      "id": "nam1b",
+      "say": "To go with Buffon’s text, François-Nicolas Martinet engraved a plate of the bird, which was coloured by hand.",
+      "on": [
+       "wp:Taxonomy_and_systematics/p2/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam2",
+      "say": "Neither Buffon nor the caption of the plate gave a scientific name. In 1783 Pieter Boddaert, a Dutch naturalist, coined one: Trochilus amethystinus.",
+      "on": [
+       "wp:Taxonomy_and_systematics/p2/s3"
+      ]
+     },
+     "more": {
+      "id": "nam2b",
+      "say": "Its genus today is Calliphlox, a name that Friedrich Boie, a German zoologist, introduced in 1831.",
+      "on": [
+       "wp:Taxonomy_and_systematics/p2/s5"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam3",
+      "say": "Three of the four bird lists the article names treat it as the only member of that genus.",
+      "on": [
+       "wp:Taxonomy_and_systematics/p1/s1",
+       "wp:Taxonomy_and_systematics/p1/s2",
+       "wp:Taxonomy_and_systematics/p1/s3"
+      ]
+     },
+     "more": {
+      "id": "nam3b",
+      "say": "The fourth, BirdLife International’s, adds two more woodstars: the purple-throated and the magenta-throated.",
+      "on": [
+       "wp:Taxonomy_and_systematics/p1/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam4",
+      "say": "It is one of the “bee hummingbirds”, as its group among the hummingbirds is known.",
+      "on": [
+       "wp:lead/p1/s1"
+      ]
+     }
+    }
+   ]
+  }
+ ],
+ "candidates": [
+  {
+   "say": "Cayenne, in French Guiana, is the bird’s type locality.",
+   "on": [
+    "wp:Taxonomy_and_systematics/p2/s4"
+   ],
+   "why": "a term a child does not know, and the article gives no words to explain it with"
+  },
+  {
+   "say": "Studies of 2014 and 2017 found that the old genus Calliphlox was no natural group. Four other woodstars that once stood in it now have two revived genera.",
+   "on": [
+    "wp:Taxonomy_and_systematics/p3/s1",
+    "wp:Taxonomy_and_systematics/p3/s2",
+    "wp:Taxonomy_and_systematics/p3/s3",
+    "wp:Taxonomy_and_systematics/p3/s4",
+    "wp:Taxonomy_and_systematics/p3/s5"
+   ],
+   "why": "the story of other birds’ names; Its names has its four tiles"
+  },
+  {
+   "say": "The species has no subspecies.",
+   "on": [
+    "wp:Taxonomy_and_systematics/p1/s4"
+   ],
+   "why": "the sentence says it in one learned word, which the page could only explain with words the article does not give"
+  },
+  {
+   "say": "Edme-Louis Daubenton oversaw the making of the plates.",
+   "on": [
+    "wp:Taxonomy_and_systematics/p2/s2"
+   ],
+   "why": "a third person’s name in one small line; left out for length"
+  },
+  {
+   "say": "The hybrid was later renamed Smaragdochrysis iridescens.",
+   "on": [
+    "wp:Taxonomy_and_systematics/p4/s1"
+   ],
+   "why": "a second long name in a fun fact; one is enough"
+  },
+  {
+   "say": "Its call, in the very words the article gives.",
+   "on": [
+    "wp:Vocalization/p1/s3"
+   ],
+   "why": "weighed as a block of Wikipedia’s own words: the article sets the words inside quotation marks, so they are another writer’s and not Wikipedia’s to license; the call is told in a line"
+  }
+ ],
+ "not_found": [
+  {
+   "id": "nf-span",
+   "what": "wingspan",
+   "none": "a wingspan.",
+   "looked": "Wikipedia, “Amethyst woodstar”, the revision of 8 October 2026: no sentence gives one. Wikidata, item Q694749, as it stood on 15 November 2026: no wingspan."
+  }
+ ],
+ "doubts": [
+  "The card is one of the game’s hummingbird cards: its data gives “none” for the nest and 0 for the wingspan. The article describes a cup nest on a branch. The page shows the card’s “none” as the card’s, beside the article’s nest.",
+  "The weight: the article writes the span from the larger number to the smaller. The generator holds a figure to the order of its sentence, so the figure stands as the article has it, with a small line that says so; it is on no ruler, where a span is drawn from the lesser end.",
+  "Wikidata’s mass of 0.47 g is marked there as a birth weight, with a paper on bird body sizes as its reference. The item does not say what a birth weight is for a bird (the egg, or the chick at hatching). The page tells it as Wikidata’s, in Wikidata’s own word, as a fun fact.",
+  "The clutch: the article says two eggs, and Wikidata’s “litter size” is 2, with a paper on clutch sizes as its reference. Both are shown; they agree.",
+  "Wikidata’s 13 days on the eggs cite the printed handbook (HBW) that came before one of the Cornell Lab’s sites, a work this site links and never copies, and are not shown. The article’s span begins at 13.",
+  "The status is of the Red List’s edition 2021.3, as Wikidata holds it; the article says least concern too and names no year. The article’s box also has a line on CITES; a box is no sentence, cannot be cited, and the line is not shown.",
+  "The gorget: the article does not say where on the bird it sits. Its sentence on males outside breeding speaks of the throat, and the page says no more than that. The lead’s title uses the article’s word, which a child may not know; the first line says what it looks like.",
+  "Whose tail: the sentence on the forked tail begins with “Its” and follows two sentences on the breeding male; the sentence on the short tail follows the one on females. The page tells the first as the male’s and the second as the female’s, and cites the neighbouring sentences.",
+  "The call stands in the article inside quotation marks, as words taken from some other writer. A block marked as Wikipedia’s would put them under Wikipedia’s licence, so the page has no block and tells the call in its own words, with the one syllable.",
+  "The “bee hummingbirds”: the opening sentence sets the words after a tribe and a subfamily and does not say which of the two they name. The page says only that the bird’s group is so called.",
+  "The fourth list is named in the article by the title of a handbook. That title holds words the checker allows only inside the links, so the page names the list by its publisher, BirdLife International, as the sentence does too.",
+  "The map rests on one sentence, the first of the article’s part on distribution. Filled, each whole and as “lives”: Colombia (“eastern Colombia”, clause part), Venezuela (named), Guyana, Suriname and French Guiana as one place (“the Guianas”, named), Brazil (“most of Brazil”, clause part), Paraguay (named), and Bolivia, Peru and Ecuador as one place (named). Ten areas in six places. GUIDE3 says at most about six areas; ten are drawn because one sentence names them one after the other and any six would be a choice of the writer’s.",
+  "Brazil is filled whole for the sentence that gives most of the land, by the answer of 7 Dec 2026 on a part the set does not have. Another sentence names a state the set has, Bahia, but only for the months in which the bird is known in one upland there. Read to the letter, the ruling of 6 Dec 2026 on parts and whole lands would then fill Bahia and leave the rest of Brazil plain, against the sentence on the range. Bahia has no fill of its own; it lies inside Brazil. Put to the builder as a decision.",
+  "Argentina is not filled. The sentence names only its extreme north-east, as the southern end of the range. By the rule of 6 Dec 2026 an end that joins the other fills may be filled, and a part fills a land whole; the answer of 7 Dec 2026 lets a writer leave a land plain where the part is small beside it, with the line under the map saying which part. Argentina whole would paint the land down to its southern tip for a corner in the north. In round 601 a second reader doubted the line under the map where it gave the small part as the reason, beside a Colombia filled whole for its east; the line now says what is drawn and which part the sentence names, without a reason. Put to the builder as a decision.",
+  "Ecuador is filled as the whole land (ECU), which in the set holds the Galapagos Islands too; the set also has the main part alone. The guide takes the whole land unless the source names the far parts by themselves, and the ruling of 7 Dec 2026 on main parts speaks of lands of Europe. The opening sentence does say “mainland”. On this page nothing of it shows: the picture’s frame ends at 84° W, east of the islands, and a second reader in round 601 would not pass a line under the legend that spoke of them, so the line was taken out. Put to the builder as a decision.",
+  "“The Guianas” is one name for three areas of the set (Guyana, Suriname, French Guiana). It is filled as the ruling of 6 Dec 2026 fills “Korea”: one place whose area lists them. The article’s sentence on the type locality names French Guiana by itself as well.",
+  "Colombia, Venezuela and Peru are filled though one sentence calls the bird uncommon to rare at the edges of its range, with these three as examples: by the ruling of 7 Dec 2026 a land called rare for the bird is filled (rare is not a straggler). The line in Conservation says it.",
+  "Not filled: Trinidad (a vagrant: a hedge). Chile and Uruguay, which the opening sentence takes out, are simply left plain: on a page without a book the generator has no place marked “not here”. The continent is not filled: the opening sentence names no land, only “every mainland country” but two, and the continent whole would paint Chile and Uruguay against it. The main Amazon basin, which the range sentence takes out of Brazil, is no area of the set (the state Amazonas is another thing) and stays filled with Brazil; the line under the legend says so.",
+  "The opening sentence and the range sentence agree, but the map shows less than the first: Argentina is plain, and the map’s line says why."
+ ],
+ "status_read": [
+  {
+   "on": "wp:Status/p1/s1",
+   "why": "the same status as Wikidata’s (least concern); the sentence names no year"
+  }
+ ]
+}

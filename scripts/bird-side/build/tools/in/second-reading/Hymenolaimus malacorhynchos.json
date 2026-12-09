@@ -1,0 +1,71 @@
+{
+ "about": "answers of the second reading, one per part (item id, then the number of the part), each with the words that were given",
+ "entries": {
+  "s-1": {
+   "same": true,
+   "note": "Heading in capitals with the ligature Æ: HYMENOLÆMUS MALACORHYNCHUS. and (BLUE DUCK.).",
+   "words": "HYMENOLÆMUS MALACORHYNCHUS. (BLUE DUCK.)"
+  },
+  "name3-1": {
+   "same": true,
+   "words": "Native name.—Wio."
+  },
+  "size2-1": {
+   "same": true,
+   "note": "Raised points in the print (9·5, 4·5, 1·75, 2·75), as in the words.",
+   "words": "Length 22 inches; extent of wings 29; wing, from flexure, 9·5; tail 4·5; bill, along the ridge 2, along the edge of lower mandible 1·75; tarsus 2; middle toe and claw 2·75."
+  },
+  "number1-1": {
+   "same": true,
+   "words": "Length 22 inches"
+  },
+  "number2-1": {
+   "same": true,
+   "words": "Length 22 inches; extent of wings 29"
+  },
+  "voice1-1": {
+   "same": true,
+   "note": "The first word is set as a capital F with small capitals (FAR) as opening type style; 'impetu-ously' is divided at a line end.",
+   "words": "Far up the mountain-gorge, where the foaming torrent, walled in on both sides, rushes impetuously over its shingle bed, surging around the huge water-worn boulders that obstruct its course, and forming alternately shallow rapids and pools of deep water, there the Blue Duck is perfectly at home; and its peculiar whistling or sibilant note may be readily distinguished amidst the noise of the rushing waters; indeed, as Mr. Travers has already suggested, the bird appears to have been specially endowed with this singular note in consequence of its frequenting such localities."
+  },
+  "size4-1": {
+   "same": true,
+   "words": "It is a very tame or stupid bird, often remaining perfectly quiet on a projecting boulder till you approach within a few feet of it; then, sidling off into the water, it swims into the nearest rapid and allows itself to be hurried down by the current."
+  },
+  "habits2-1": {
+   "same": true,
+   "note": "A long dash joins 'pivot' and 'a' with no spaces, as in the words.",
+   "words": "It has the faculty of turning itself round in the water, and without losing ground, however rapid the stream, as though its body were worked on a pivot—a performance, no doubt, aided by the peculiar lengthened shape of its tail."
+  },
+  "habits1-1": {
+   "same": true,
+   "words": "It climbs the slippery face of the rocks with facility, assisting itself in the ascent by its wings, which are armed at the flexure with a hard protuberance or knob."
+  },
+  "voice2-1": {
+   "same": true,
+   "words": "As already mentioned, it utters a peculiar whistling note, from which it derives its native name."
+  },
+  "habitat2-1": {
+   "same": true,
+   "words": "I believe this Duck is to be found at the sources of all our mountain-streams; for although I never succeeded in getting a specimen at the far north, its name was perfectly familiar to the natives of that part of the country."
+  },
+  "range2-1": {
+   "same": true,
+   "words": "It does not, however, occur out of New Zealand, nor has it any known ally."
+  },
+  "food1-1": {
+   "same": true,
+   "note": "The semicolon stands inside the closing quotation mark in the print (caddis-worm;”), as in the words; the marks are curly double marks.",
+   "words": "The crops of those I opened were filled with a species of “caddis-worm;” on turning out the contents, I discovered the nest of this insect, consisting of a tough integument, shielded by small angular stones firmly glued over the entire surface."
+  },
+  "size5-1": {
+   "same": true,
+   "words": "This insect appears to exist abundantly in all our shingle-rivers; and as we may assume that it forms the chief if not only the food of the Blue Duck, the troublesome task of dislodging the animal from its stone-covered cell appears to explain at once the use of the fleshy membrane which fringes the bill of this bird."
+  },
+  "size7-1": {
+   "same": true,
+   "note": "The T of 'They' (end of the first line) is weakly printed, its cross-bar broken so that it looks like 'I'hey; it reads as T. 'pro-cess' is divided at a line end. Raised points in 2·6 and 1·7; the apostrophe in bird’s is curly.",
+   "words": "There are several specimens of the egg of this bird in the Canterbury Museum. They are narrower or more elliptical in form than those of most other Ducks, measuring 2·6 inches in length by 1·7 in breadth; they are of a pale cream-colour, slightly tinged with green, and some of them much stained on the surface, probably from contact with the bird’s feet during the process of incubation."
+  }
+ }
+}

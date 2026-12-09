@@ -1,0 +1,913 @@
+{
+ "bird": "Corvus frugilegus",
+ "slug": "rook",
+ "name": "Rook",
+ "sources": {
+  "wikipedia": "Rook_(bird)",
+  "wikidata": "Q25386"
+ },
+ "why": [
+  "The lead is the rookery. The article opens with rooks nesting together high in trees, near farms and villages, and the 1899 book says the bird is known for its noisy flocks and for breeding close to houses. A child can see and hear a rookery from the road.",
+  "The map takes much of the page, because the 1899 book names many lands and the rulings of 7 Dec 2026 decide how its words are drawn. To keep the page near the guide’s length the other parts are short: Behaviour keeps to flocks and voice, the tests with tools stand among the fun facts, and Wikidata’s two weights, which do not agree with Wikipedia’s, stand behind the “i” of the weight."
+ ],
+ "hero": {
+  "figure": "saunders1899-leaf437",
+  "alt": "An old black-and-white engraving of a large dark bird standing on bare ground, seen from the side and facing right. It has a long, stout, pointed bill with a pale patch around its base, and grasses and broad-leaved plants grow behind it.",
+  "credit": "From Saunders, 1899, p. 247, in the upper part of the page. No maker’s name was read on the picture."
+ },
+ "parts": [
+  {
+   "part": "lead",
+   "title": "The rookery",
+   "tiles": [
+    {
+     "line": {
+      "id": "lead1",
+      "say": "Rooks nest together in the crowns of tall trees, often near a farm or a village. Such a group of nests is called a rookery.",
+      "on": [
+       "wp:lead/p1/s4"
+      ]
+     },
+     "big": true
+    },
+    {
+     "line": {
+      "id": "lead2",
+      "say": "An 1899 book: the rook is well known for living in noisy flocks all year, and for tending to breed close to people’s homes.",
+      "on": [
+       "nest1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "lead3",
+      "say": "A male and a female pair for life and keep together within the flock.",
+      "on": [
+       "wp:Behaviour_and_ecology/p1/s2"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "size",
+   "title": "Size and look",
+   "tiles": [
+    {
+     "ruler": {
+      "rows": [
+       {
+        "label": "Its length",
+        "stat": {
+         "id": "len",
+         "fig": "44–46",
+         "unit": "cm",
+         "as": "44 to 46 cm",
+         "on": [
+          "wp:Description/p1/s1"
+         ],
+         "others": [
+          {
+           "id": "len-book",
+           "number": "number1"
+          }
+         ]
+        }
+       },
+       {
+        "label": "Its wings, spread",
+        "kind": "span",
+        "stat": {
+         "id": "span",
+         "fig": "81–99",
+         "unit": "cm",
+         "as": "81 to 99 cm",
+         "on": [
+          "wp:Description/p1/s1"
+         ]
+        }
+       }
+      ]
+     }
+    },
+    {
+     "figs": [
+      {
+       "kicker": "How heavy",
+       "stat": {
+        "id": "weight",
+        "fig": "280–340",
+        "unit": "g",
+        "as": "280 to 340 g",
+        "on": [
+         "wp:Description/p1/s1"
+        ],
+        "others": [
+         {
+          "id": "w-m",
+          "wd": "P2067:1"
+         },
+         {
+          "id": "w-f",
+          "wd": "P2067:2"
+         }
+        ]
+       }
+      }
+     ]
+    },
+    {
+     "line": {
+      "id": "look1",
+      "say": "The feathers are black, and in bright sunlight often shine blue or bluish-purple. A grown rook has bare, whitish skin round the base of its bill, which sets it apart from the rest of the crow family.",
+      "on": [
+       "wp:Description/p1/s2",
+       "wp:Description/p1/s5"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "habitat",
+   "tiles": [
+    {
+     "line": {
+      "id": "hab1",
+      "say": "Rooks choose open farmland with pasture or crops, so long as tall trees fit for nesting stand there. They generally keep away from moorland, heaths, marshes, swamps and forests.",
+      "on": [
+       "wp:Distribution_and_habitat/p1/s2",
+       "wp:Distribution_and_habitat/p1/s3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "hab3",
+      "say": "They often live near people, nesting by villages, farms and open towns, though not in big, heavily built-up places.",
+      "on": [
+       "wp:Distribution_and_habitat/p1/s5"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "food",
+   "tiles": [
+    {
+     "tiles": [
+      {
+       "icon": "lorc/maggot",
+       "word": {
+        "id": "eat1",
+        "wpw": "wp:Diet_and_feeding/p1/s2",
+        "from": "insect larvae"
+       }
+      },
+      {
+       "icon": "lorc/wheat",
+       "word": {
+        "id": "eat2",
+        "wpw": "wp:Diet_and_feeding/p1/s2",
+        "from": "seeds"
+       }
+      },
+      {
+       "icon": "lorc/acorn",
+       "word": {
+        "id": "eat3",
+        "wpw": "wp:Diet_and_feeding/p1/s2",
+        "from": "acorns"
+       }
+      }
+     ]
+    },
+    {
+     "figs": [
+      {
+       "kicker": "Share of plants in its food",
+       "stat": {
+        "id": "plants",
+        "fig": "60",
+        "unit": "%",
+        "as": "about 60%",
+        "on": [
+         "wp:Diet_and_feeding/p1/s1"
+        ],
+        "q": "about"
+       }
+      }
+     ]
+    },
+    {
+     "line": {
+      "id": "food1",
+      "say": "Its plant food includes seeds, berries, acorns, fruit, roots, potatoes and cereals. The animal part is mostly earthworms and insect grubs, which the rook finds by pushing its strong bill into the ground.",
+      "on": [
+       "wp:Diet_and_feeding/p1/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "food2",
+      "say": "An 1899 book: it eats chiefly insects and their grubs, but in practice anything; when other food fails, it steals eggs.",
+      "on": [
+       "food4",
+       "food1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "nesting",
+   "tiles": [
+    {
+     "figs": [
+      {
+       "kicker": "Eggs in a clutch",
+       "stat": {
+        "id": "clutch",
+        "wpw": "wp:Breeding/p2/s1",
+        "from": "usually three to five"
+       }
+      },
+      {
+       "kicker": "Days the eggs are sat on",
+       "stat": {
+        "id": "incub",
+        "fig": "16–18",
+        "unit": "days",
+        "as": "16–18 days",
+        "on": [
+         "wp:Breeding/p2/s4"
+        ]
+       }
+      }
+     ]
+    },
+    {
+     "line": {
+      "id": "eggs1",
+      "say": "An 1899 book counts 3–5 eggs, bluish-green and blotched and streaked with olive-brown.",
+      "on": [
+       "nest6"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nest1",
+      "say": "The nest is a cup of sticks, made firm with earth; its lining is straw, dead leaves, roots, moss and grasses.",
+      "on": [
+       "wp:Breeding/p1/s4"
+      ]
+     },
+     "more": {
+      "id": "nest1b",
+      "say": "An 1899 book: usually built about the middle of March, generally in tall trees, occasionally on chimney-tops or church spires.",
+      "on": [
+       "nest5"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "care1",
+      "say": "The female does nearly all the sitting on the eggs, and the male feeds her.",
+      "on": [
+       "wp:Breeding/p2/s4"
+      ]
+     }
+    },
+    {
+     "card": {
+      "id": "card-nest",
+      "card": "nest"
+     },
+     "label": "On the game card, the nest is:"
+    }
+   ]
+  },
+  {
+   "part": "behaviour",
+   "title": "Flocks and voice",
+   "tiles": [
+    {
+     "line": {
+      "id": "beh1",
+      "say": "Rooks are very sociable: one generally sees them in flocks. In autumn the flocks grow, and at dusk the birds gather before roosting, often a great many, with jackdaws for company.",
+      "on": [
+       "wp:Behaviour_and_ecology/p1/s1",
+       "wp:Behaviour_and_ecology/p1/s4"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "voice1",
+      "say": "Its call is usually given as caw or kaah: somewhat like a carrion crow’s call, though less harsh.",
+      "on": [
+       "wp:Voice/p1/s1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "range",
+   "map": {
+    "fills": [
+     {
+      "area": [
+       "su-ENG",
+       "su-WLS"
+      ],
+      "kind": "lives",
+      "word": {
+       "id": "map1",
+       "word": "range1",
+       "from": "generally distributed throughout England and Wales",
+       "to": "generally distributed throughout England and Wales"
+      }
+     },
+     {
+      "area": "su-SCT",
+      "kind": "lives",
+      "word": {
+       "id": "map2",
+       "word": "nest2",
+       "from": "In Scotland",
+       "to": "increasing in numbers"
+      }
+     },
+     {
+      "area": "IRL",
+      "kind": "lives",
+      "word": {
+       "id": "map3",
+       "word": "range4",
+       "from": "In Ireland it is common",
+       "to": "In Ireland it is common"
+      }
+     },
+     {
+      "area": [
+       "su-NOR",
+       "SWE"
+      ],
+      "kind": "breeds",
+      "word": {
+       "id": "map4",
+       "word": "nest3",
+       "from": "In Scandinavia",
+       "to": "it breeds below the line of the fells"
+      },
+      "why": {
+       "id": "map4w",
+       "say": "the book has it breeding in Scandinavia; and a ruling of the map’s owner (7 Dec 2026): for a book’s “Scandinavia” the main part of Norway and Sweden are filled, each whole",
+       "on": [
+        "nest3"
+       ]
+      }
+     },
+     {
+      "area": "FIN",
+      "kind": "breeds",
+      "word": {
+       "id": "map8",
+       "word": "nest3",
+       "from": "it also nests in Finland",
+       "to": "it also nests in Finland"
+      }
+     },
+     {
+      "area": [
+       "su-ESX",
+       "su-PRX"
+      ],
+      "kind": "winters",
+      "word": {
+       "id": "map5",
+       "word": "food2",
+       "from": "only known as a winter-visitor to the Iberian Peninsula",
+       "to": "only known as a winter-visitor to the Iberian Peninsula"
+      },
+      "why": {
+       "id": "map5w",
+       "say": "the book has it as a winter visitor to the peninsula; and a ruling of the map’s owner (7 Dec 2026): for a book’s name of the peninsula, the main parts of Spain and Portugal are filled, each whole",
+       "on": [
+        "food2"
+       ]
+      }
+     },
+     {
+      "area": [
+       "IRN",
+       "su-RUA"
+      ],
+      "kind": "breeds",
+      "word": {
+       "id": "map6",
+       "word": "nest4",
+       "from": "It nests in the wooded districts of Northern Persia, Turkestan, and Siberia",
+       "to": "It nests in the wooded districts of Northern Persia, Turkestan, and Siberia"
+      }
+     },
+     {
+      "area": [
+       "AFG",
+       "IN-JK",
+       "EGY"
+      ],
+      "kind": "winters",
+      "word": {
+       "id": "map7",
+       "word": "nest4",
+       "from": "visiting Afghanistan, Kashmir",
+       "to": "found in Egypt"
+      }
+     }
+    ],
+    "not_drawn": [
+     {
+      "word": {
+       "id": "nd1",
+       "word": "habits1",
+       "from": "Flocks of Rooks made their appearance",
+       "to": "sometimes visited"
+      },
+      "why": "the book has one coming of flocks to Iceland, in November 1880, and says the Færoes are sometimes visited: visits now and then, not places where the bird lives"
+     },
+     {
+      "word": {
+       "id": "nd2",
+       "word": "nest3",
+       "from": "on the frontier of the St. Petersburg district",
+       "to": "as far as Archangel"
+      },
+      "why": "a frontier, a direction and a limit (“as far as”): the book says where in Finland it nests and how far east; Finland itself is filled"
+     },
+     {
+      "word": {
+       "id": "nd3",
+       "word": "food2",
+       "from": "throughout the rest of Northern and Central Europe",
+       "to": "throughout the rest of Northern and Central Europe"
+      },
+      "why": "two parts of a continent, told by directions; no area of the map’s set is “Northern and Central Europe”"
+     },
+     {
+      "word": {
+       "id": "nd4",
+       "word": "food2",
+       "from": "nesting southward down to",
+       "to": "and the Crimea"
+      },
+      "why": "a limit (“down to”): the book says how far south it nests, by naming places at the edge"
+     },
+     {
+      "word": {
+       "id": "nd5",
+       "word": "nest4",
+       "from": "Turkestan",
+       "to": "Turkestan"
+      },
+      "why": "no area of the map’s set has that name"
+     },
+     {
+      "word": {
+       "id": "nd6",
+       "word": "nest4",
+       "from": "North-western India",
+       "to": "North-western India"
+      },
+      "why": "a part of India told by a direction"
+     },
+     {
+      "word": {
+       "id": "nd8",
+       "word": "nest4",
+       "from": "Palestine",
+       "to": "Palestine"
+      },
+      "why": "the book of 1899 names Palestine without saying what land it means by the name; the map draws no area for it"
+     },
+     {
+      "word": {
+       "id": "nd7",
+       "word": "nest4",
+       "from": "occasionally in Algeria",
+       "to": "occasionally in Algeria"
+      },
+      "why": "the book finds it there only occasionally, not as a rule"
+     }
+    ]
+   },
+   "which": {
+    "id": "which",
+    "say": "Finland, Persia, Siberia and Egypt are filled whole, though the book means only a part of each, and Scotland with the Shetlands, where the book has the rook only as a visitor. Northern Ireland stays plain.",
+    "on": [
+     "nest3",
+     "nest4",
+     "range2",
+     "range4"
+    ]
+   },
+   "map_wikipedia": [
+    {
+     "area": "RUS",
+     "kind": "breeds",
+     "rule": "named",
+     "word": {
+      "id": "mapw1",
+      "wpw": "wp:Breeding/p2/s1",
+      "from": "Russia"
+     }
+    }
+   ],
+   "map_note": {
+    "text": "Most fills rest on a book of 1899. Norway, Spain and Portugal are drawn as their main parts. Not filled, though the book or a line below has rooks there: the rest of northern and central Europe, “Turkestan”, “North-western India”, “Palestine” and New Zealand.",
+    "of": [
+     "map1",
+     "map2",
+     "map3",
+     "map4",
+     "map5",
+     "map6",
+     "map7",
+     "map8",
+     "mapw1",
+     "rng1",
+     "rng3"
+    ]
+   },
+   "tiles": [
+    {
+     "line": {
+      "id": "rng1",
+      "say": "The rook’s range runs from western Europe and Scandinavia to eastern Siberia. In Britain, Ireland and much of central and northern Europe western rooks stay all year; in parts of Scandinavia, and in Iceland, they are vagrants.",
+      "on": [
+       "wp:lead/p1/s2",
+       "wp:Distribution_and_habitat/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "rng3",
+      "say": "Several hundred rooks were set free in New Zealand from 1862 to 1874; they now count there as an invasive pest.",
+      "on": [
+       "wp:Distribution_and_habitat/p2/s1",
+       "wp:Distribution_and_habitat/p2/s2"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "conservation",
+   "tiles": [
+    {
+     "status": {
+      "id": "status",
+      "wd": "P141"
+     }
+    },
+    {
+     "line": {
+      "id": "con1",
+      "say": "Rooks live over a wide range in large numbers. The numbers may be going down slightly, but not fast enough to cause worry.",
+      "on": [
+       "wp:Relationship_with_humans/p4/s1",
+       "wp:Relationship_with_humans/p4/s3"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "fun",
+   "facts": [
+    {
+     "head": {
+      "id": "ff1",
+      "say": "Wild rooks have not been seen to use tools, but captive ones have: they worked out how to make a hook by bending a wire, to reach an item.",
+      "on": [
+       "wp:Intelligence/p1/s1",
+       "wp:Intelligence/p2/s1",
+       "wp:Intelligence/p2/s4"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff2",
+      "say": "In France, rooks at a theme park have even been taught to collect litter.",
+      "on": [
+       "wp:Diet_and_feeding/p2/s3"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff3",
+      "say": "In 1532 Henry VIII brought in a Vermin Act to destroy rooks, crows and jackdaws and protect the grain. Naturalists later saw that rooks, eating pests in the ground, did more good than harm.",
+      "on": [
+       "wp:Relationship_with_humans/p1/s2",
+       "wp:Relationship_with_humans/p2/s3"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "names",
+   "tiles": [
+    {
+     "line": {
+      "id": "nam1",
+      "say": "The English name “rook” goes back, in the end, to the bird’s harsh call. A group of rooks can be called a storytelling, a clamour, a parliament or a building.",
+      "on": [
+       "wp:Taxonomy_and_etymology/p1/s4",
+       "wp:Taxonomy_and_etymology/p1/s6"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam2",
+      "say": "Carl Linnaeus, a Swedish naturalist, gave the rook its scientific name in 1758. The words are Latin: frugilegus stands for “fruit-gathering” and Corvus for “raven”.",
+      "on": [
+       "wp:Taxonomy_and_etymology/p1/s1",
+       "wp:Taxonomy_and_etymology/p1/s2"
+      ]
+     }
+    }
+   ]
+  }
+ ],
+ "candidates": [
+  {
+   "say": "A young rook’s face is still feathered, like a young crow’s; about six months on, those feathers are gone.",
+   "on": [
+    "wp:Description/p2/s2"
+   ],
+   "why": "left out for length; the look has one line"
+  },
+  {
+   "say": "Most rookeries lie below 120 m; where the feeding is good, breeding may happen at 300 m or even higher.",
+   "on": [
+    "wp:Distribution_and_habitat/p1/s4"
+   ],
+   "why": "left out for length; Habitat keeps to farmland and people"
+  },
+  {
+   "say": "On average a rook lives six years.",
+   "on": [
+    "wp:Description/p1/s9"
+   ],
+   "why": "one bare sentence of the article; left out for length"
+  },
+  {
+   "say": "Egg size: 40.0 by 28.3 mm on average in the article; 1·6 by 1·15 in. in the 1899 book.",
+   "on": [
+    "wp:Breeding/p2/s3",
+    "nest6"
+   ],
+   "why": "two numbers in one figure; Nesting is full"
+  },
+  {
+   "say": "Now and then a clutch has six eggs, and seven have been found; by the article the shell is greenish, from bluish to greyish, under heavy blotches of grey and brown.",
+   "on": [
+    "wp:Breeding/p2/s1",
+    "wp:Breeding/p2/s2"
+   ],
+   "why": "the 1899 book’s line on the eggs stands; left out for length"
+  },
+  {
+   "say": "Laying may begin at March’s end or in early April in the two British islands; farther east, in Russia, a clutch may not be complete before early May.",
+   "on": [
+    "wp:Breeding/p2/s1"
+   ],
+   "why": "left out for length; the sentence is the ground of Russia’s fill on the map"
+  },
+  {
+   "say": "The young fly at 32 or 33 days old, and the parents go on feeding them for a while.",
+   "on": [
+    "wp:Breeding/p2/s7"
+   ],
+   "why": "left out for length"
+  },
+  {
+   "say": "Both sexes build, the male bringing most of the material; a rook is as likely to steal a twig from a neighbour’s nest as to break one off a tree.",
+   "on": [
+    "wp:Breeding/p1/s3",
+    "wp:Breeding/p1/s5"
+   ],
+   "why": "a good fun fact; three stand on the page, and Nesting is full"
+  },
+  {
+   "say": "In autumn a flock sometimes puts on a show in the air, with dives, tumbles and rolls.",
+   "on": [
+    "wp:Behaviour_and_ecology/p3/s3"
+   ],
+   "why": "left out for length"
+  },
+  {
+   "say": "In flight a rook usually calls one caw at a time, a carrion crow three or four together.",
+   "on": [
+    "wp:Voice/p1/s4"
+   ],
+   "why": "left out for length; the voice has two lines"
+  },
+  {
+   "say": "A rook on its own now and then “sings”, seemingly to itself, with clicks, wheezes and notes like a human voice.",
+   "on": [
+    "wp:Voice/p1/s6"
+   ],
+   "why": "a good fun fact; three stand on the page"
+  },
+  {
+   "say": "Handed stones and a water-filled tube with a reward afloat, captive rooks grasped that stones were needed, and which stone was best.",
+   "on": [
+    "wp:Intelligence/p2/s6"
+   ],
+   "why": "the article does not say what the rooks did with the stones; the hook of wire is plainer"
+  },
+  {
+   "say": "Young rooks, called branchers, were once shot before they could fly, and went into rook and rabbit pie.",
+   "on": [
+    "wp:Relationship_with_humans/p3/s1",
+    "wp:Relationship_with_humans/p3/s2"
+   ],
+   "why": "about people’s food more than about the bird"
+  },
+  {
+   "say": "A second law, of 1566 under Elizabeth I, was pressed harder, and many birds were culled.",
+   "on": [
+    "wp:Relationship_with_humans/p1/s3"
+   ],
+   "why": "the fun fact keeps to the first law"
+  },
+  {
+   "say": "In towns it takes people’s food scraps from streets and dumps, usually early in the day or at dusk.",
+   "on": [
+    "wp:Diet_and_feeding/p2/s1"
+   ],
+   "why": "left out for length"
+  },
+  {
+   "say": "It also eats snails, slugs, millipedes, spiders and beetles, small mammals, small birds with eggs and chicks, and now and then carrion.",
+   "on": [
+    "wp:Diet_and_feeding/p1/s3"
+   ],
+   "why": "a long list; left out for length"
+  },
+  {
+   "say": "At evening the flock often meets at the rookery first and then moves to a shared roost, usually in woodland or plantations.",
+   "on": [
+    "wp:Behaviour_and_ecology/p1/s3",
+    "wp:Behaviour_and_ecology/p1/s5"
+   ],
+   "why": "left out for length"
+  },
+  {
+   "say": "Two subspecies: a western one, east to southern Russia and China’s far north-west, and an eastern one from northern Mongolia and central Siberia on through Asia.",
+   "on": [
+    "wp:Taxonomy_and_etymology/p1/s5"
+   ],
+   "why": "left out for length; with it the line under the map would have to name two more lands that are not filled"
+  },
+  {
+   "say": "In New Zealand the bigger breeding colonies have been wiped out by control, and the small groups left are warier.",
+   "on": [
+    "wp:Distribution_and_habitat/p2/s3"
+   ],
+   "why": "left out for length; the line on New Zealand says that it counts as a pest there"
+  },
+  {
+   "say": "An 1899 book: round the Mediterranean the rook was known only in winter; in summer the soil there is usually too hard to be bored for grubs.",
+   "on": [
+    "food2"
+   ],
+   "why": "a good line, left out for length; the map shows the winter fill of Spain and Portugal"
+  },
+  {
+   "say": "An 1899 book: in Scotland its increase was not regarded with favour; in Renfrewshire, a small area, it was held responsible for 6,000 eggs in one year.",
+   "on": [
+    "food1"
+   ],
+   "why": "the book does not say whose eggs or who counted; the line under Food keeps to the stealing of eggs"
+  },
+  {
+   "say": "An 1899 book: few rookeries were left in London or in other spreading cities.",
+   "on": [
+    "range1"
+   ],
+   "why": "left out for length; the line before it already has the bird keeping out of big built-up places"
+  },
+  {
+   "say": "An 1899 book calls its note “the well-known caw”.",
+   "on": [
+    "voice1"
+   ],
+   "why": "adds little to the line on the call; left out for length"
+  },
+  {
+   "say": "The rooks farthest north may fly south from the hardest winter weather.",
+   "on": [
+    "wp:lead/p2/s1"
+   ],
+   "why": "left out for length; Range is the longest part"
+  },
+  {
+   "say": "What threatens rooks most: shooting, pesticides and dressed seed, and farmland being used in new ways.",
+   "on": [
+    "wp:Relationship_with_humans/p4/s2"
+   ],
+   "why": "left out for length; Conservation keeps the status and the line on numbers"
+  },
+  {
+   "say": "In the morning the flock scatters, as far as 10 km.",
+   "on": [
+    "wp:Behaviour_and_ecology/p1/s6"
+   ],
+   "why": "a figure with a long name over it; left out for length"
+  },
+  {
+   "say": "An 1899 book has numbers coming over from the Continent in October and November, and going back early in spring.",
+   "on": [
+    "range3"
+   ],
+   "why": "names no land of the map; left out for length"
+  },
+  {
+   "say": "An 1899 book: until its second moult a young rook’s bill is bristly at its base.",
+   "on": [
+    "size3"
+   ],
+   "why": "the passage compares the young bird with another bird under the book’s own name for it; left out"
+  },
+  {
+   "say": "An 1899 book measures the wing at 12·65 in.",
+   "on": [
+    "number2"
+   ],
+   "why": "the book does not say how the wing is measured; beside a wingspan it would mislead"
+  },
+  {
+   "say": "Wikidata: a wingspan of 0.93 metre, and 16 days on the eggs.",
+   "on": [
+    "wd:P2050",
+    "wd:P7770"
+   ],
+   "why": "both lie inside Wikipedia’s spans, which stand on the page"
+  }
+ ],
+ "not_found": [],
+ "doubts": [
+  "The length: Wikipedia gives 44 to 46 cm; the 1899 book 19 in., which is 48.3 cm and lies above that span. Wikipedia’s stands on the face, the book’s behind the “i”.",
+  "The weight: Wikipedia gives 280 to 340 g. Wikidata has 489 g for a male and 418 g for a female (its source: The Birds of Africa), well above that span. Wikipedia’s stands on the face; Wikidata’s two stand behind the “i” of the weight. The page cannot say which is right.",
+  "The wingspan: Wikipedia’s 81 to 99 cm stands alone. Wikidata’s 0.93 metre lies inside it and is not shown; the card prints 90.",
+  "Days on the eggs: Wikipedia’s 16–18 stands; Wikidata’s 16 (its source: the British Trust for Ornithology) lies inside it and is not shown.",
+  "The clutch: the article writes it in words, with two rarer numbers in brackets, so it stands as Wikipedia’s own words (“usually three to five”). The 1899 book’s 3–5 agrees and stands in the line on the eggs. Wikidata’s “litter size” of 3.7 has a fraction and is not shown.",
+  "The nest: the card prints “platform”; the article calls the nest cup-shaped. Both stand on the page, the card’s named as the card’s.",
+  "The book’s passage on the food (food4) ends in the middle of the book’s sentence, as the packet gives it; the page uses only its first two clauses (chiefly insects and their larvæ; will eat anything). That it steals eggs when other food fails rests on the other passage (food1: “in default of other food it undoubtedly pilfers eggs”), which is whole.",
+  "Renfrewshire: the book holds the rooks of that “small area” responsible for 6,000 eggs in one year, without saying whose eggs or who counted. The number is not on the page; it stands among the candidates.",
+  "The Vermin Act: the article quotes the Act in its old spelling and glosses its choughs as jackdaws; the page says jackdaws.",
+  "Tools: the article says that wild rooks have shown no tool use and, in another paragraph, that rooks in captivity use and alter tools. The fun fact says both.",
+  "Scandinavia: the 1899 book has the rook breeding there below the line of the fells and leaving in winter; the article has it as a vagrant in parts of Scandinavia and gives a line of latitude (60°) south of which it typically lives; that clause can be read of Scandinavia or of the whole range, and the page does not give it. The map fills the main part of Norway and Sweden whole as “Breeds” for the book; the first line under the map gives the article’s vagrants.",
+  "Map, ruling of 7 Dec 2026, question 1: Norway is drawn as its main part for the book’s “Scandinavia”, Spain and Portugal as their main parts for “the Iberian Peninsula”; the book speaks of the bird in Europe and names no far part of those lands. The line under the map says so.",
+  "Map, the table’s row “Scandinavia”: the book’s “In Scandinavia … it breeds below the line of the fells” fills Norway (main part) and Sweden as “Breeds”, with the ruling as the fill’s ground. The two areas were read true in rounds 601 and 602. The ground itself, in the standard wording alone, was doubted in round 601 (the reader: the book’s words do not show the ruling); with the book’s words put first (“the book has it breeding in Scandinavia; and a ruling …”) it was read true in round 602.",
+  "Map, Finland: filled whole as “Breeds”, a fill of its own, for “it also nests in Finland”; the book names only its frontier with the St. Petersburg district, and the line under the legend says that a part is meant. Between rounds 601 and 602 the land was once left plain, as a land named for one district (the guide fills none); the reader doubted that reason, since the rule it is given fills a whole area where the book means a part, so the fill came back and was read true in round 602. A case for a decision: whether such a frontier is a part (which fills the whole land) or one district (which fills nothing).",
+  "Map, the table’s rows “the Spanish Peninsula” and “a visitor of a season”: the book’s “only known as a winter-visitor to the Iberian Peninsula” is taken as words of the same kind (the same peninsula under its other name) and fills the main parts of Spain and Portugal as “Winters”, with the ruling as the ground. The two areas were read true in rounds 601 and 602; the ground, doubted in round 601 as the one for Scandinavia was, was read true in round 602 with the book’s words put first. “The countries in the Mediterranean basin”, in the same clause, name no land and are not drawn; the list of “About this map” does not hold them.",
+  "Map, the table’s row “Siberia”: the book’s “Siberia as far as the valley of the Irtish” fills Russia in Asia whole as “Breeds”, in one fill with Iran (“Northern Persia”). The fill carries no ground of its own: the name is plain. Wikipedia’s sentence on laying dates names Russia, and the whole land is filled for it (clause “named”), which adds Russia in Europe to the book’s Asian part.",
+  "Map, the table’s row “Palestine”: not drawn, and the line under the map names it. The reason in the box “About this map” could not name the ruling: a reason that named it was doubted twice (rounds 601 and 603: the ruling is not among the grounds), and one that spoke of the map’s set once (round 602). The reason that was read true (round 604) says that the book of 1899 does not say what land it means by the name. The ruling is why the word is not drawn; the box does not say so.",
+  "Map, “North-western India”: not drawn. The book names only the north-west of the India of 1899, a part the set does not have. By the answer of 7 Dec 2026 on such parts a writer may leave the land unfilled, and the page does: a whole India filled as winter ground would say far more than the book. The line under the map names the words.",
+  "Map, the table’s row “Throughout Europe …” was not used for the book’s “throughout the rest of Northern and Central Europe”: the book itself takes the south of Europe out (a winter visitor only), so the words are not surely of that row’s kind, and the ruling is not widened. The set has an area “Northern Europe”, a region of today that holds Iceland, where the book has one visit; it is not used either. So the middle of Europe stays plain, the line under the map says so, and by ruling B the map stays. A case for a decision.",
+  "Map, question 2 (a far land that only the old book names): Egypt is filled as “Winters” for “at which season it is also found in Egypt as far south as Memphis” (the row of a visitor of a season). Egypt lies in Africa, where the article names no land, so question 2 could take it out; but it borders Asia, and the article places the bird in the Palearctic, a region that reaches into North Africa. That lies between the ruling’s two cases, so it is drawn as the guide says: a case for a decision. Recommendation: keep it if “the Palearctic” counts as a region the article names; else move Egypt to the words not drawn. Iran, Afghanistan and Kashmir lie in Asia, where the article names Siberia, Mongolia and China for the bird: filled as the guide says.",
+  "Map, Algeria: “occasionally in Algeria” is not filled: the book has the bird there only now and then, and the land lies in Africa, where only the old book names it. Not taken as a land the book calls rare (the row “rare is not a straggler”): “occasionally” tells how often it comes, not how many.",
+  "Map, the Færoes: “the Færoes are sometimes visited” is a visit without a season, which is not ruled; drawn as the rule of names has it: not filled. Iceland: one coming of flocks in 1880 in the book, a vagrant in the article: not filled.",
+  "Map, Ireland: the book’s “In Ireland it is common” fills the area Ireland. Northern Ireland is a separate area of the set and is left plain: the guide does not fill an island that two lands share beyond the land that has the name. The line under the legend says that it stays plain. A case for a decision.",
+  "Map, Scotland: filled as “Lives” for “In Scotland it has for some years been increasing in numbers”, though the same sentence has it breeding in Caithness, Sutherland, the Outer Hebrides, the Orkneys and Skye: “Lives” says less and needs no longer quotation. The Shetlands, where the book has only a visitor, lie inside the filled Scotland; the set has no area for them, and the line under the legend says so.",
+  "Map, limits not drawn: “as far as Archangel” (the set has an area of that name, but the words are an end of the range), and “down to the vicinity of Biarritz in France, Modena and Venetia in Italy, the Dobrudscha, and the Crimea” (ends of the range in the south). France, Italy and the Crimea are therefore not filled.",
+  "Map, Kashmir: filled as the set’s state “Jammu and Kashmir”, the smallest area that holds the name; the set also has a larger area of the same name.",
+  "Map, Turkestan: no area of the set has the name; not drawn, and the line under the map names it.",
+  "Map, lands of the article that are not filled: New Zealand (an introduced bird with a very small range there, a cut-off population; the line under the map names it); Iceland (a vagrant); Mongolia and China, of which the sentence on the subspecies names only the north and the far north-west, parts the set does not have (left out together with that sentence, which no line of the page uses); France, named only for a theme park.",
+  "The picture: the figure’s file was opened once to write the description; the credit follows the packet’s line of the figure (p. 247, the upper part of the page, no maker’s name read).",
+  "Icons: the three food pictures are pairs that a reader of pictures has already held (larvae, seeds, acorns). Of the main foods, earthworms have no picture in the build, and the wheat picture has not been held against the word “cereals”; both foods stand in the line, and no new pair is asked for.",
+  "Length: 56 statements and 987 words on the face; the map with its legend and the lines about it takes about 355 of them, which is why the other parts are short. The cuts made for length are among the candidates.",
+  "The line under the legend first began “Each land is filled whole”; the reader of round 603 doubted that against the legend, which draws Norway, Spain and Portugal as main parts. It now names the four lands that are filled whole for a part, and was read true in round 604.",
+  "The ruler: length and wingspan stand as rows of one ruler (both in cm, both Wikipedia’s); the weight stands beside it as a figure. The book’s length (48.3 cm) is behind the “i” of the length’s row, not a row of its own."
+ ],
+ "status_read": [
+  {
+   "on": "wp:Relationship_with_humans/p4/s3",
+   "why": "the same status as Wikidata’s (least concern); the sentence names no year"
+  }
+ ]
+}

@@ -1,0 +1,115 @@
+{
+ "about": "answers of the second reading, one per part (item id, then the number of the part), each with the words that were given",
+ "entries": {
+  "s-1": {
+   "same": true,
+   "note": "First line in capitals: THE WIGEON. Second line: the name is set in a capital M followed by small capitals (MARÉCA PENÉLOPE), read as type style for Maréca penélope; both acute accents (on the E of -RÉ- and of -NÉ-) are in the print; (Linnæus). has the æ ligature and the full stop after the bracket.",
+   "words": "THE WIGEON. Maréca penélope (Linnæus)."
+  },
+  "range1-1": {
+   "same": true,
+   "words": "Small parties of Wigeon begin to make their appearance on our coasts about the end of August, but the bulk of the immigrants arrive from the middle of October onwards, and immense numbers are often to be found in sheltered bays and tidal waters until the end of February, while in March and April the return migration from the south sets in."
+  },
+  "nest1-1": {
+   "same": true,
+   "words": "In Scotland the Wigeon has long been known as a partially resident species, breeding in some numbers over the greater part of Sutherland, and sparingly in Caithness, Ross and Cromarty, while eggs have been taken in the Orkneys and Shetlands, and of late Perthshire and Selkirkshire have been added to its nesting-area."
+  },
+  "nest2-1": {
+   "same": true,
+   "words": "In 1897 a nest was found near Scarborough, and there is presumptive evidence that the bird has bred exceptionally in the very south of England."
+  },
+  "nest3-1": {
+   "same": true,
+   "note": "Fermanagh is divided Fer-/managh at a line end in the print.",
+   "words": "In Ireland it is common during the colder part of the year, and it seems possible that a few pairs may nest in cos. Fermanagh and Tyrone (Ussher)."
+  },
+  "range2-1": {
+   "same": false,
+   "differences": [
+    {
+     "words_have": "occasionally wandering",
+     "picture_has": "occa- / onally wandering (the letters si at the start of the second line are cut off by the left edge of the cut-out)",
+     "class": "missing from the picture"
+    }
+   ],
+   "note": "The second line of the cut-out begins at its left edge with onally; the two letters si that should follow occa- are outside the picture and could not be compared. Everything else that is in the picture agrees with the words, including the æ ligature in Færoes, the hyphen in summer-visitor and the full stop after Greenland.",
+   "words": "This Duck is a summer-visitor to the Færoes and Iceland, occasionally wandering to Greenland.",
+   "then": "kept: written by the builder's hand, after the place was looked at on the page's picture: the reader's cut-out lacks the first letters of its second line. On a band of the page at its full width (leaf 697) one line ends “to the Færoes and Iceland, occa-” and the next begins “sionally wandering to Greenland.”: “occasionally” is whole in the print, and the first reading stands"
+  },
+  "range3-1": {
+   "same": true,
+   "note": "Scandinavia is divided Scan-/dinavia at a line end. The degree sign after 70 and the full stop after N are in the print; the semicolons stand after a thin space.",
+   "words": "It is very abundant in Scandinavia and Finland, but Kolguev and Waigats (70° N.) are about its limits; while it breeds in Russia as far south as Ekaterinburg; and sparingly in Denmark, Holland, and Northern Germany."
+  },
+  "range4-1": {
+   "same": true,
+   "note": "The single word On stands at the end of the line shown.",
+   "words": "On"
+  },
+  "range4-2": {
+   "same": true,
+   "words": "passage it visits the rest of Europe, going as far west as the Azores; and in Africa it is found down to Abyssinia."
+  },
+  "habitat1-1": {
+   "same": true,
+   "note": "Polynesia is divided Poly-/nesia at a line end.",
+   "words": "In Asia its range extends from about 71° N. to Mongolia in summer, and in winter over the rest of that continent and its islands down to Borneo; a specimen has even been obtained in the Marshall group, Polynesia."
+  },
+  "range5-1": {
+   "same": true,
+   "note": "A faint speck stands low in the space between almost and every; it looks like a stain on the paper, not a printed full stop, and is not taken as punctuation.",
+   "words": "From Siberia we trace this species across Bering Sea, by way of the Aleutian Islands, to Alaska; and it is not infrequent on the coast of California, while in the east portion of the United States it occurs almost every winter, especially between Virginia and the Carolinas."
+  },
+  "nest4-1": {
+   "same": true,
+   "note": "The decimal points in 2·3 and 1·5 are raised points in the print. The mark between 7 and 10 is a short rule, read as an en dash; it looks a little longer than the hyphens of the same lines but the picture is too small to be certain. cream-coloured is divided cream-/coloured at a line end, so the print cannot show whether the hyphen belongs to the word.",
+   "words": "The nest, placed in a tuft of rushes, coarse herbage or heather, is warmly lined with down, and may contain from 7–10 cream-coloured eggs: measurements 2·3 by 1·5 in."
+  },
+  "food1-1": {
+   "same": true,
+   "words": "On their arrival the birds, when undisturbed, feed by day on aquatic plants and grass, but after November they become nocturnal, and subsist largely upon Zostera marina."
+  },
+  "voice1-1": {
+   "same": true,
+   "note": "In the italic call-note the print has a bar (macron) over the two e's, which looks like one stroke across both letters, and a small curved mark open upward (breve) over the u; the marks are small in the picture but read as given. The quotation marks are curly double marks in the print, set off by thin spaces.",
+   "words": "The call-note of the male is a shrill whistling whēē-yoŭ, whence the local names “Whew Duck” and “Whewer”; but the female utters a low purr or croak; while both sexes rise in silence."
+  },
+  "food2-1": {
+   "same": true,
+   "words": "Although it is a surface-feeder and does not dive for food, the Wigeon can submerge itself easily and turn rapidly under water when wounded and pursued."
+  },
+  "habits1-1": {
+   "same": true,
+   "note": "Pembrokeshire is divided Pem-/brokeshire at a line end.",
+   "words": "No other species offers such attractions to the punt-gunner; and it is taken in large numbers in those of our decoys which, as in Essex and in Pembrokeshire, are situated near the sea, though flocks sometimes resort to waters as much as 30 miles inland."
+  },
+  "size2-1": {
+   "same": true,
+   "words": "The adult male has the forehead and crown buff; cheeks and hind-neck chestnut, minutely spotted with bottle-green; chin black; throat and upper neck chestnut; breast white passing into grey on the under parts, the flanks being pencilled with dark grey; mantle chiefly of a finely vermiculated grey; shoulder white with a terminal bar of black, followed by a green wing-patch tipped with black below; quills and tail dark brown; bill bluish-lead colour; legs and toes dark brown."
+  },
+  "size3-1": {
+   "same": true,
+   "words": "Early in July a plumage like that of the female is assumed, but the tints of the drake are always the brighter."
+  },
+  "size1-1": {
+   "same": true,
+   "note": "Length ends one line and 18·5 in. begins the next; both decimal points are raised points in the print.",
+   "words": "Length 18·5 in.; wing 10·5 in."
+  },
+  "number1-1": {
+   "same": true,
+   "note": "Length ends the first line, 18·5 in. begins the second; raised point in the print.",
+   "words": "Length 18·5 in."
+  },
+  "number2-1": {
+   "same": true,
+   "note": "Raised point in 10·5 in the print.",
+   "words": "wing 10·5 in."
+  },
+  "size4-1": {
+   "same": true,
+   "note": "buffish-white is divided buffish-/white at a line end, so the print cannot show whether the hyphen belongs to the word.",
+   "words": "The female is smaller; the upper parts are mottled with greyish-brown, and the shoulders nearly white; the wing-patch is greyish-green, and the under parts are buffish-white. As usual, the young bird resembles the female; the latter occasionally assumes nearly full male plumage."
+  }
+ }
+}

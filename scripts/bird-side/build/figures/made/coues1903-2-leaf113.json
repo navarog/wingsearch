@@ -1,0 +1,51 @@
+{
+ "id": "coues1903-2-leaf113",
+ "volume": "coues1903-2",
+ "leaf": 113,
+ "page": "633",
+ "page_from": "the scan data",
+ "source": "keytonorthameric02coue/n112_w1200.jpg",
+ "source_sha256": "a131d91698f4f99fc97961451b3b0ac73e46641bec81225a046d0137ff7d74ae",
+ "source_size": [
+  2230,
+  3657
+ ],
+ "box_set_by_eye": [
+  1240,
+  1168,
+  2022,
+  2460
+ ],
+ "cut": [
+  1240,
+  1168,
+  2021,
+  2460
+ ],
+ "cut_out": [],
+ "edge_check": {
+  "where": "inside the cut",
+  "dark_share": {
+   "left": 0.0,
+   "right": 0.0,
+   "top": 0.0,
+   "bottom": 0.0
+  },
+  "limit": 0.0015,
+  "result": "paper on all four sides"
+ },
+ "file": "coues1903-2-leaf113.webp",
+ "size": [
+  640,
+  1059
+ ],
+ "bytes": 51418,
+ "scan": "https://archive.org/details/keytonorthameric02coue/page/n112/mode/1up",
+ "lettering": "none read",
+ "ground": {
+  "holds": true,
+  "says": "published in Boston in 1903; the maker is not named (the legend under the cut names no maker, and no name or initials were read on the cut)",
+  "makers": [],
+  "published": 1903
+ }
+}

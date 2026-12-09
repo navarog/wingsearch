@@ -1,0 +1,14 @@
+{
+ "bird": "Caloenas nicobarica",
+ "readings": [
+  {
+   "icon": "delapouite/cherry",
+   "word": "fruit",
+   "where": "a picture under a food word",
+   "seen_before_the_word": "three cherries hanging on long stalks that join at the top, with one leaf at the joining point, seen from the side (could also be: other small stalked fruits or berries, less likely)",
+   "verdict": "fits",
+   "note": "The picture shows cherries on their stalks with a leaf, a plain example of fruit.",
+   "round": "icons-12a-1"
+  }
+ ]
+}

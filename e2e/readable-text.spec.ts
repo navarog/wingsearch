@@ -18,9 +18,10 @@ import { QUESTION, SAYS } from './count-lines'
 //
 // Not held to the line here: the faces of the cards, which follow the printed cards, and text on a
 // picture. One place on a picture is held all the same, by the pixels under its letters: the cookie
-// question. The footer's text is on a picture too and is not looked at. Two things on a picture are
-// known to be under 3 to 1 and are left as they are: the site's name over the background, and the
-// white cross that closes a bonus card.
+// question. The footer's text is on a picture too and is not looked at. One thing on a picture is
+// known to be under 3 to 1 and is left as it is: the site's name over the background. The cross
+// that closes a bonus card was the other, white at half strength over the dimmed list; it stands on
+// a disc of its own now and is read here like any symbol (bonus-card-cross.spec.ts holds the disc).
 
 const say = (text: PaintedText) => `${text.where} "${text.text}": ${text.color} on ${text.ground} is `
   + `${text.ratio.toFixed(2)} to 1, and ${text.size}px${text.icon ? ' of the icon font' : ''} needs ${text.line}`
@@ -173,7 +174,7 @@ test('the list as it opens, the cookie question, a search that finds nothing', a
   // The question stands on a picture: its heading, the line about the count without cookies (on a
   // build that counts visits), its words and its two buttons are held to the pixels under them.
   const question = at(opened, 'app-consent')
-  expect(question.length, 'texts of the cookie question').toBe(SAYS.line ? 5 : 4)
+  expect(question.length, 'texts of the cookie question').toBe(4 + SAYS.sentences.length)
   expect(question.map(text => text.ground), 'the question is on a picture').toEqual(question.map(() => null))
   await onPictures(page, opened, text => question.includes(text))
   expect(question.map(text => text.ratio), 'the picture was measured under each').not.toContain(null)
@@ -205,6 +206,10 @@ test('an opened bonus card, its note and its rulings', async ({ page, baseURL })
   const texts = await paintedTexts(page, { root: '.cdk-overlay-container' })
   expect(at(texts, 'div.ruling').length, 'texts of the rulings').toBeGreaterThan(5)
   expect(at(texts, 'div.note').length, 'texts of the note').toBeGreaterThan(0)
+  // The cross that closes the card is among them, on a ground that can be read: its own disc.
+  const cross = symbol(texts, 'close')
+  expect(cross, 'the cross that closes the card').toHaveLength(1)
+  expect(cross[0].ratio, 'the cross on its ground').not.toBeNull()
   expect(faint(texts)).toEqual([])
 })
 

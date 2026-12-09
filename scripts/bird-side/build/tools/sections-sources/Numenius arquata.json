@@ -1,0 +1,26 @@
+{
+ "bird": "Numenius arquata",
+ "files": {
+  "sections/wikipedia/Eurasian_curlew.html": {
+   "url": "https://en.wikipedia.org/wiki/Eurasian_curlew",
+   "fetched": "2026-12-07T12:27:32Z",
+   "bytes": 241080,
+   "sha256": "5a5ac913c5f412f7b854bb115235b1dd3ea2e979ff3664f665a7ce52e6a888e6",
+   "licence": "CC BY-SA 4.0"
+  },
+  "sections/wikidata/Q18854.json": {
+   "url": "https://www.wikidata.org/wiki/Special:EntityData/Q18854.json",
+   "fetched": "2026-12-07T12:27:58Z",
+   "bytes": 208600,
+   "sha256": "15b878fec59b10876e2afee17f852576166f79a9ab9401bfeb6d49be51973c2a",
+   "licence": "CC0 1.0"
+  },
+  "sections/wikidata/Q18854.html": {
+   "url": "https://www.wikidata.org/wiki/Q18854",
+   "fetched": "2026-12-07T12:27:43Z",
+   "bytes": 733625,
+   "sha256": "38d81f83fbee66a8646cbb5cf14d1507c313d043698b87a9f9ce3040beb9f5b0",
+   "licence": "CC0 1.0"
+  }
+ }
+}

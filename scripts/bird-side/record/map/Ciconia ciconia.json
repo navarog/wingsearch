@@ -1,0 +1,165 @@
+{
+ "bird": "Ciconia ciconia",
+ "fills": [
+  {
+   "area": "su-ESX",
+   "kind": "breeds",
+   "words": "spreading over portions of Spain (in the south of which they commence to lay as early as the latter half of March)",
+   "fact": "map1"
+  },
+  {
+   "area": "MAR",
+   "kind": "lives",
+   "words": "vast numbers of Storks pass through Morocco",
+   "fact": "map2"
+  },
+  {
+   "area": "su-FXX",
+   "kind": "lives",
+   "words": "extending northward through France to the Low countries, and eastward thence into Denmark",
+   "fact": "map3"
+  },
+  {
+   "area": "su-DNK",
+   "kind": "lives",
+   "words": "extending northward through France to the Low countries, and eastward thence into Denmark",
+   "fact": "map3"
+  },
+  {
+   "area": "su-ITX",
+   "kind": "lives",
+   "words": "they pass through Italy in small numbers, visiting the Mediterranean isles on their way over from Africa, yet they muster in considerable force in Germany",
+   "fact": "map4"
+  },
+  {
+   "area": "DEU",
+   "kind": "lives",
+   "words": "they pass through Italy in small numbers, visiting the Mediterranean isles on their way over from Africa, yet they muster in considerable force in Germany",
+   "fact": "map4"
+  },
+  {
+   "area": "EGY",
+   "kind": "lives",
+   "words": "migrating abundantly from Egypt into Greece, and passing northward into Southern Russia; in Northern Russia it is rare, though it occurs in the Governments of Moscow and Jaroslaf, and further west, in Poland, is very common",
+   "fact": "map5"
+  },
+  {
+   "area": "GRC",
+   "kind": "lives",
+   "words": "migrating abundantly from Egypt into Greece, and passing northward into Southern Russia; in Northern Russia it is rare, though it occurs in the Governments of Moscow and Jaroslaf, and further west, in Poland, is very common",
+   "fact": "map5"
+  },
+  {
+   "area": "su-RUE",
+   "kind": "lives",
+   "words": "migrating abundantly from Egypt into Greece, and passing northward into Southern Russia; in Northern Russia it is rare, though it occurs in the Governments of Moscow and Jaroslaf, and further west, in Poland, is very common",
+   "fact": "map5"
+  },
+  {
+   "area": "POL",
+   "kind": "lives",
+   "words": "migrating abundantly from Egypt into Greece, and passing northward into Southern Russia; in Northern Russia it is rare, though it occurs in the Governments of Moscow and Jaroslaf, and further west, in Poland, is very common",
+   "fact": "map5"
+  },
+  {
+   "area": "IRN",
+   "kind": "lives",
+   "words": "It is found in Persia",
+   "fact": "map6"
+  },
+  {
+   "area": "IND",
+   "kind": "winters",
+   "words": "In India the Stork is a common cold-weather visitant",
+   "fact": "map7"
+  },
+  {
+   "area": "sub-southern-africa",
+   "kind": "winters",
+   "words": "In Southern Africa it winters in abundance",
+   "fact": "map8"
+  },
+  {
+   "area": "su-PRX",
+   "kind": "breeds",
+   "words": "Portugal",
+   "fact": "mapw1",
+   "source": "wikipedia"
+  },
+  {
+   "area": "su-UKR",
+   "kind": "breeds",
+   "words": "central (Poland, Ukraine and Germany) and southern Europe (Spain and Turkey)",
+   "fact": "mapw2",
+   "source": "wikipedia"
+  },
+  {
+   "area": "TUR",
+   "kind": "breeds",
+   "words": "central (Poland, Ukraine and Germany) and southern Europe (Spain and Turkey)",
+   "fact": "mapw2",
+   "source": "wikipedia"
+  },
+  {
+   "area": "BLR",
+   "kind": "breeds",
+   "words": "Belarus, 13,000 pairs in Lithuania (the highest known density of this species in the world), 10,700 pairs in Latvia",
+   "fact": "mapw3",
+   "source": "wikipedia"
+  },
+  {
+   "area": "LTU",
+   "kind": "breeds",
+   "words": "Belarus, 13,000 pairs in Lithuania (the highest known density of this species in the world), 10,700 pairs in Latvia",
+   "fact": "mapw3",
+   "source": "wikipedia"
+  },
+  {
+   "area": "LVA",
+   "kind": "breeds",
+   "words": "Belarus, 13,000 pairs in Lithuania (the highest known density of this species in the world), 10,700 pairs in Latvia",
+   "fact": "mapw3",
+   "source": "wikipedia"
+  },
+  {
+   "area": "EST",
+   "kind": "breeds",
+   "words": "Estonia",
+   "fact": "mapw5",
+   "source": "wikipedia"
+  },
+  {
+   "area": "su-NLD",
+   "kind": "breeds",
+   "words": "Netherlands, Belgium, Switzerland",
+   "fact": "mapw4",
+   "source": "wikipedia"
+  },
+  {
+   "area": "BEL",
+   "kind": "breeds",
+   "words": "Netherlands, Belgium, Switzerland",
+   "fact": "mapw4",
+   "source": "wikipedia"
+  },
+  {
+   "area": "CHE",
+   "kind": "breeds",
+   "words": "Netherlands, Belgium, Switzerland",
+   "fact": "mapw4",
+   "source": "wikipedia"
+  }
+ ],
+ "not_drawn": [
+  {
+   "words": "Until very recently the Stork has never been noticed in Ceylon; and up to the present time, so far as I am aware, no specimens have actually been procured in the island",
+   "why": "by the book it was never noticed there until very recently, and no specimen had been procured",
+   "fact": "nd1"
+  },
+  {
+   "words": "Palestine, passing northward in April through the latter country",
+   "why": "the book has the flocks pass northward through it in April, staying only until the food is cleared off; they then disappear",
+   "fact": "nd2"
+  }
+ ]
+}

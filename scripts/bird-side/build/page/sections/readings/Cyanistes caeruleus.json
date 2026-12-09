@@ -1,0 +1,1138 @@
+{
+ "about": "A second reader’s verdict on every line, note, title and name of a page in sections. Each reading is held to the very words read: “key_sha256” is the SHA-256 of the line, then “ ⟵ ”, then the words it rests on joined by “ ¦ ” (sections.reading_key); the generator makes those words anew from the pinned sources and looks the hash up. “rests_on” names where those words stand. The grounds themselves are not kept (they may be sentences of Wikipedia’s); a reader’s note is kept with any row of five words or more of such a sentence cut short. Written by tools/sections_readings.py.",
+ "readings": [
+  {
+   "bird": "Cyanistes caeruleus",
+   "fact": "lead1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The blue tit is known as an acrobat. It can cling upside down to the outermost branches of a tree or a shrub as it looks for food.",
+   "key_sha256": "ab09463cb6e4f729ca88de8b0f132448a63db2bb741830d71b8f5d565c63d084",
+   "note": "Matches \"known for their […].\"",
+   "rests_on": [
+    "wp:lead/p3/s3"
+   ]
+  },
+  {
+   "bird": "Cyanistes caeruleus",
+   "fact": "lead2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In Europe it is a common garden bird, and a popular one, for the perky acrobatics it shows at bird feeders. It swings below a feeder and calls “tee, tee, tee”, or scolds with a “churr”.",
+   "key_sha256": "8bbbd83e48f72be463115e1edb957f06f5a3ed479e0ef503b707a94f5fc344ca",
+   "note": "Matches \"a common and […]\" and \"swings beneath the […]\".\"",
+   "rests_on": [
+    "wp:Behaviour_and_ecology/p2/s1",
+    "wp:Behaviour_and_ecology/p2/s2"
+   ]
+  },
+  {
+   "bird": "Cyanistes caeruleus",
+   "fact": "lead3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1899 book calls it one of the best known of British birds.",
+   "key_sha256": "3392e5dfc32b458b0f99b3db10e3c48465a457bb7b0c41ca2fe7054d7dc1f165",
+   "note": "Saunders' 1899 Manual says \"one of the best known of British birds\"; the line names the right kind of source and year.",
+   "rests_on": [
+    "range5"
+   ]
+  },
+  {
+   "bird": "Cyanistes caeruleus",
+   "fact": "len",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "How long: usually 10.5–12 cm",
+   "key_sha256": "79245c2f96ddc1d11298162116fd869bac9638eba84fe3343509bcf3f68a76f0",
+   "note": "The sentence says \"usually 10.5–12 cm ... long\"; the number, unit, span and the hedge \"usually\" are all kept.",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Cyanistes caeruleus",
+   "fact": "span",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wings spread: 17.5–20 cm",
+   "key_sha256": "d28d02b6508570634a5b477dd52b98d3dfaf397be5e1b8de97d0766af49ef6b7",
+   "note": "The sentence says \"a wingspan of […] ... for both sexes\", and the line gives it as the wings spread.",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Cyanistes caeruleus",
+   "fact": "weight",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "How heavy: about 11 g",
+   "key_sha256": "7b1b53f42a359148c24dc7468ef70e709ba13d5ee4e8c1328cb407cefe6245df",
+   "note": "The sentence says \"weighs about 11 g\"; the hedge \"about\" is kept.",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Cyanistes caeruleus",
+   "fact": "look1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1899 book describes the grown male: a cobalt-blue crown ringed with white, white cheeks, blue wings and tail, and a sulphur-yellow breast and belly with a bluish-black streak down the middle.",
+   "key_sha256": "050121ccc106d17783b64bf852eb06f4aa8fa30b850e846de802f17801cd4f53",
+   "note": "The 1899 book gives a white line that \"encircles the crown\", \"crown, cobalt-blue\", \"white cheeks\", \"tail and wings blue\" and \"breast and abdomen sulphur-yellow, with a bluish-black streak down the middle\" for the adult male.",
+   "rests_on": [
+    "size1"
+   ]
+  },
+  {
+   "bird": "Cyanistes caeruleus",
+   "fact": "fd1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Mostly it eats spiders, insects and other small invertebrates. When it is not breeding, seeds and fruits are eaten too.",
+   "key_sha256": "034ad1b128030551b5784eb8fff2dce23ee999013694269f5c7ef4920e615635",
+   "note": "\"Consists mainly of […]\"; the hedge \"mainly\" is kept as \"mostly\".",
+   "rests_on": [
+    "wp:Food_and_feeding/p1/s1"
+   ]
+  },
+  {
+   "bird": "Cyanistes caeruleus",
+   "fact": "fd1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1899 book says the young are fed largely on the larvae of gooseberry moths and winter moths, on aphids and on other insects.",
+   "key_sha256": "2dd6f40a1af00297df260af29958c6986dbcdfdb3ed602bad0b1547a8dd67fed",
+   "note": "The 1899 book says \"The young are fed largely with larvæ of the gooseberry- and winter-moths, Aphides and other insects\"; \"largely\" is kept.",
+   "rests_on": [
+    "food1"
+   ]
+  },
+  {
+   "bird": "Cyanistes caeruleus",
+   "fact": "fd2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "At a bird table it takes seeds of many kinds, sunflower seeds above all, and also fat, cheese and bread.",
+   "key_sha256": "08fa7bd4abc94f6d23d40b4ae3958923ce6362ed87fdfb05dd951d60161287be",
+   "note": "Matches \"visits bird tables […]\".",
+   "rests_on": [
+    "wp:Food_and_feeding/p1/s6"
+   ]
+  },
+  {
+   "bird": "Cyanistes caeruleus",
+   "fact": "clutch",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "false",
+   "line": "Eggs in a clutch: 7–8 eggs",
+   "key_sha256": "e86027c26fb784f0b9592d48e4c390ed72e3c56450edb8f4808e20016701200d",
+   "note": "The source says \"the number in […]\". The figure drops the hedge \"normal\" and gives 7–8 as the clutch size outright.",
+   "rests_on": [
+    "wp:Breeding/p5/s2"
+   ]
+  },
+  {
+   "bird": "Cyanistes caeruleus",
+   "fact": "nst1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Any hole that suits it will do for a nest: in a tree, a stump or a wall, or a nest box.",
+   "key_sha256": "c2f8d582595fc85a50148444b43d4d7c8e1959dfd8bff735fe9d2f47d8815e53",
+   "note": "\"Will nest in […]\" carries the line.",
+   "rests_on": [
+    "wp:Breeding/p1/s1"
+   ]
+  },
+  {
+   "bird": "Cyanistes caeruleus",
+   "fact": "nst1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1899 book: the nest is made in April, of wool and moss with feathers and hair; the eggs are white, spotted with light red.",
+   "key_sha256": "5117c3b088a416638b5c336b08f31a713090b2558cac55db6d8bb6ebf704c32b",
+   "note": "Saunders 1899 says it \"makes its nest in April\", that the nest is \"composed of wool and moss, with feathers and hair\", and that the eggs \"are white, spotted with light red\". The year and the kind of source match.",
+   "rests_on": [
+    "nest1",
+    "nest2",
+    "nest3"
+   ]
+  },
+  {
+   "bird": "Cyanistes caeruleus",
+   "fact": "egg1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "All the eggs of one clutch together can weigh 1.5 times as much as the female bird.",
+   "key_sha256": "da02f1a746e69d28679bc73eec9208081a5c1036678d5fa8a0f39c0d43b5bb16",
+   "note": "\"The clutch's total […]\"; the hedge \"can\" is kept.",
+   "rests_on": [
+    "wp:Breeding/p3/s3"
+   ]
+  },
+  {
+   "bird": "Cyanistes caeruleus",
+   "fact": "beh1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In winter it joins flocks with great tits and other kinds of tit.",
+   "key_sha256": "ed0f8a640cb541b13200f5f3206b5fcf7470a2093e43fd4e9809045520ca995f",
+   "note": "\"Eurasian blue tits […]\" carry both parts.",
+   "rests_on": [
+    "wp:Behaviour_and_ecology/p1/s1",
+    "wp:Breeding/p5/s6"
+   ]
+  },
+  {
+   "bird": "Cyanistes caeruleus",
+   "fact": "voice1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It sings and calls all year. Most singing is in late winter and in spring, to defend its territory or to attract a mate.",
+   "key_sha256": "2e76d0f997b91c92bcfca61ffd995c22ef13089f1bd839ea1259f9f9736628e0",
+   "note": "\"Use songs and […]\" and \"Songs are mostly […]\"; the hedge \"mostly\" is kept as \"most\".",
+   "rests_on": [
+    "wp:Voice/p1/s1",
+    "wp:Voice/p1/s2"
+   ]
+  },
+  {
+   "bird": "Cyanistes caeruleus",
+   "fact": "voice1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1899 book writes its note as a harsh “chee, chee, chee”.",
+   "key_sha256": "a25168d82b8e033e3c8e42b437d95265b555f21901f5d5ac043c43cbc129f935",
+   "note": "Saunders 1899: \"The note is a harsh chee, chee, chee.\"",
+   "rests_on": [
+    "voice1"
+   ]
+  },
+  {
+   "bird": "Cyanistes caeruleus",
+   "fact": "which",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Europe is filled whole but for Iceland; the book takes out some of the Greek islands, and Ireland, which it names, lies inside. Scotland is filled whole, the Outer Hebrides too; Turkey stands for “Asia Minor”; Norway is drawn as its main part.",
+   "key_sha256": "350b9334d640730bc3832f20e3fec3c1280c5b3c3e0a6a6b83a423de6a2c0711",
+   "note": "The legend and the map text show Lives: Europe (except Iceland), Scotland and Turkey for \"Asia Minor\", and Breeds: Norway (main part). The Greek islands and the Outer Hebrides are \"named in the book, not drawn\", and Ireland is named in the book; the line describes this faithfully and does not claim the bird reaches the Outer Hebrides.",
+   "rests_on": [
+    "range2",
+    "range1",
+    "range6",
+    "habitat1"
+   ]
+  },
+  {
+   "bird": "Cyanistes caeruleus",
+   "fact": "rng1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It is common and widespread in the temperate and subarctic parts of Europe and in parts of western Asia. It breeds there and usually does not migrate.",
+   "key_sha256": "caee292444e533d8f3cbdc15b5fb95e30cd6cdb2be411791da51ff6969ca491a",
+   "note": "\"A widespread and […]\" and \"usually non-migratory\"; the hedge is kept.",
+   "rests_on": [
+    "wp:lead/p2/s1",
+    "wp:lead/p2/s2"
+   ]
+  },
+  {
+   "bird": "Cyanistes caeruleus",
+   "fact": "hab1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "Its home is deciduous or mixed woodland, often with a large share of oaks. In Great Britain its typical places are such woods, gardens, parks, and even the middle of towns.",
+   "key_sha256": "28ac595d736f6082ade4e520d8950d94188572830c1e745ddd8c0e08101f579f",
+   "note": "For Great Britain the source names only \"deciduous woodland\". The line's \"such woods\" points back to \"deciduous or mixed woodland, often with … oaks\", which says more than the source does for Britain.",
+   "rests_on": [
+    "wp:lead/p2/s2",
+    "wp:Distribution_and_habitat/p3/s1"
+   ]
+  },
+  {
+   "bird": "Cyanistes caeruleus",
+   "fact": "rng2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1899 book: in autumn Blue and Great Tits arrive on “our east coast” in considerable numbers, and still larger flocks pass by Heligoland.",
+   "key_sha256": "dddfb35177f200a129b79642d8a8d721165eb690a7518b2c70042bfd20a01070",
+   "note": "The book line is Saunders 1899: \"In autumn considerable numbers of Blue and Great Tits arrive on our east coast; and still larger flocks pass by Heligoland.\" The kind of source and the year match.",
+   "rests_on": [
+    "habits1"
+   ]
+  },
+  {
+   "bird": "Cyanistes caeruleus",
+   "fact": "status-wp",
+   "kind": "say",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "the same status on the Red List; and in the United Kingdom, since 1996, “Green Status” with a royal society for protecting birds.",
+   "key_sha256": "3d18280eeb15aa70869d19b322d46943c8887956a9d0d553ce221f4879e79b1e",
+   "note": "The grounds give \"least concern\" on the Red list and RSPB \"Green Status species […]\" in the UK. \"The same status\" points to a line not given here, so it cannot be checked against \"least concern\".",
+   "rests_on": [
+    "wp:Status_and_conservation/p1/s4"
+   ]
+  },
+  {
+   "bird": "Cyanistes caeruleus",
+   "fact": "con1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Europe now has around 20 million to 44 million pairs. From 1980 to 2016 the numbers there grew by 30 per cent.",
+   "key_sha256": "2125f56e55e129bd5167b46f8614ac4a2b77ae77bcc16d57e44b96334b76c891",
+   "note": "\"currently around 20 […]\" and \"increasing by 30 […]\" are kept with their hedge and span.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Status_and_conservation/p1/s1"
+   ]
+  },
+  {
+   "bird": "Cyanistes caeruleus",
+   "fact": "surv-young",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Young birds that survive their first year: 38%",
+   "key_sha256": "0a637e6d515e9052795335b73a9a0ceb11821aa87d6048efcea451e7fa3c4a04",
+   "note": "\"the survival rate […]%\". The figure is the same; the page leaves out that the analysis is of British ring recoveries, which is allowed.",
+   "rests_on": [
+    "wp:Breeding/p6/s1"
+   ]
+  },
+  {
+   "bird": "Cyanistes caeruleus",
+   "fact": "surv-adult",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Adults that survive a year: 53%",
+   "key_sha256": "9b0ead0b76cf256cbbb5fe01b49bbc83b62ba4390340d96eca3a0f6660104386",
+   "note": "\"an annual survival […]\" matches the figure and its name.",
+   "rests_on": [
+    "wp:Breeding/p6/s1"
+   ]
+  },
+  {
+   "bird": "Cyanistes caeruleus",
+   "fact": "life1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The survival rates suggest that a bird which reaches breeding age typically has a life expectancy of three years.",
+   "key_sha256": "9e7bc8ff9321e15a90be79ce22a646345e8456252a57e82e6bd43ce80cbdadad",
+   "note": "\"This suggests that […]\" keeps the hedge \"suggests\".",
+   "rests_on": [
+    "wp:Breeding/p6/s1",
+    "wp:Breeding/p6/s2"
+   ]
+  },
+  {
+   "bird": "Cyanistes caeruleus",
+   "fact": "ff1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Blue tits taught one another to open the foil tops of British milk bottles and get at the cream below. It dates from the 1920s and has slowly been pushed back since.",
+   "key_sha256": "568a8035d90ef356ac27f3570d258dbbb52ea555fdf33678d6989229ea3e9558",
+   "note": "\"dating from the […]\" and \"since been gradually suppressed\" match. The line only leaves out the reason.",
+   "rests_on": [
+    "wp:Learned_behaviour/p1/s1",
+    "wp:Learned_behaviour/p1/s2"
+   ]
+  },
+  {
+   "bird": "Cyanistes caeruleus",
+   "fact": "ff2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The strength of the yellow on its underparts is a sign of how many yellow-green caterpillars a bird has eaten, owing to the high level of carotene pigments in its food.",
+   "key_sha256": "4d594a8a880c6c907627b30711cf6e9fbc1b8cc410573b05c201956c47685d4e",
+   "note": "\"the intensity of […]\" matches.",
+   "rests_on": [
+    "wp:Description/p1/s5"
+   ]
+  },
+  {
+   "bird": "Cyanistes caeruleus",
+   "fact": "ff3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Blue tits can see ultraviolet light. To the human eye male and female often look the same, but in ultraviolet light the male’s crown is a brighter blue.",
+   "key_sha256": "851cc7358e43eff56fc25b4ae5c160ae5a00e36793a7ccad872bdd7cfe014dce",
+   "note": "\"can also see […]\" and \"similar and often […]\" are kept with the hedge \"often\".",
+   "rests_on": [
+    "wp:Description/p2/s1",
+    "wp:Description/p1/s7"
+   ]
+  },
+  {
+   "bird": "Cyanistes caeruleus",
+   "fact": "nam1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "Carl Linnaeus first described the bird, in 1758, and named it Parus caeruleus. In classical Latin Parus means a tit; caeruleus means dark blue, or caerulean.",
+   "key_sha256": "eae0e835b9a1699fc2912c1516767269f3d5d1c645b500f386ebc95580852f71",
+   "note": "The grounds say \"Parus is the […]\" but only \"caeruleus is the […]\". The line's \"In classical Latin\" can be read as covering caeruleus too.",
+   "rests_on": [
+    "wp:Taxonomy/p1/s1",
+    "wp:Taxonomy/p1/s2"
+   ]
+  },
+  {
+   "bird": "Cyanistes caeruleus",
+   "fact": "nam1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1899 book heads its account “The Blue Titmouse” and uses the scientific name Parus cæruleus.",
+   "key_sha256": "dff66da2f1e92fe3c4e5f7d17cbc201fb1e17947e3c865c023b43b1df5c48ed9",
+   "note": "The ground heads the account \"THE BLUE TITMOUSE. Parus cærúleus\" and is dated 1899; dropping the accent changes nothing.",
+   "rests_on": [
+    "H:s"
+   ]
+  },
+  {
+   "bird": "Cyanistes caeruleus",
+   "fact": "nam2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "On its nest a blue tit hisses and bites at any finger that intrudes. In England’s southwest that earned it the nickname “Billy Biter”, or “Little Billy Biter”.",
+   "key_sha256": "3901f580c2a93652c1f6e71edfa20e0c4f73a15a4baa2f96c5a351b47e78ec4c",
+   "note": "The grounds say \"hissing and biting […]\" and \"In the southwest […]'\", which the line follows.",
+   "rests_on": [
+    "wp:Breeding/p4/s1",
+    "wp:Breeding/p4/s2"
+   ]
+  },
+  {
+   "bird": "Cyanistes caeruleus",
+   "fact": "nam2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1899 book writes the name “Billy-biter”, won by hissing like a snake and pecking at an intruder’s fingers.",
+   "key_sha256": "9a43ab4be98716b310aded1018be14fdc23aa79a62862e6d2eecaf057cde92bf",
+   "note": "The 1899 book has \"hissing like a snake, and pecking at the fingers of the intruder in a way which has gained for it the name of 'Billy-biter.'\"",
+   "rests_on": [
+    "name1"
+   ]
+  },
+  {
+   "bird": "Cyanistes caeruleus",
+   "fact": "note-1",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "A flying beetle stands for “insects”, a word of an 1899 book. “Caterpillars” and “seeds” are Wikipedia’s words.",
+   "key_sha256": "7bd3c5eaa7dcbdb17fbba6794e2401a92430b86307f11f4c88d35b89eccb28f0",
+   "note": "\"Aphides and other insects\" are the 1899 book's words, and the picture is a winged beetle used as a stand-in. \"Caterpillars\" and \"seeds\" stand in the Wikipedia sentences given.",
+   "rests_on": [
+    "wp:Predators_and_natural_threats/p2/s2",
+    "food1",
+    "wp:Food_and_feeding/p1/s1"
+   ]
+  },
+  {
+   "bird": "Cyanistes caeruleus",
+   "fact": "note-2",
+   "kind": "note",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "The book names “does not appear to reach the Outer Hebrides”, and the map does not draw it: the book says the bird is missing there, and no area of the map’s set has that name.",
+   "key_sha256": "675cbb50c8e0ccafa185bce024ab0711e384224f4b00287b54ccbd8c1350dae2",
+   "note": "The book hedges: it \"does not appear to reach the Outer Hebrides\". The line's \"the book says the bird is missing there\" drops the \"does not appear\".",
+   "rests_on": [
+    "range1"
+   ]
+  },
+  {
+   "bird": "Cyanistes caeruleus",
+   "fact": "note-3",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “only a wanderer to the Orkneys and Shetlands”, and the map does not draw it: only a wanderer there, by the book’s words, and no area of the map’s set has those names.",
+   "key_sha256": "ed015956f651001e5dcae83470a4be9670ab8f412e61d23f7ecf46a6f48628d5",
+   "note": "The book says \"only a wanderer to the Orkneys and Shetlands\", and the line keeps that reason.",
+   "rests_on": [
+    "range1"
+   ]
+  },
+  {
+   "bird": "Cyanistes caeruleus",
+   "fact": "note-4",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “as far north as lat. 64°, but further east its range does not extend beyond 61° N., nor is the bird found in Russia beyond the Ural Mountains”, and the map does not draw it: limits of the range: two lines of latitude, and a range of mountains beyond which the book says the bird is missing.",
+   "key_sha256": "a1d1ec60056f30393efd1057faad298006397d28e2f7a9daba3a63acc9979c7a",
+   "note": "The book gives lat. 64° and 61° N as limits, and says \"nor is the bird found in Russia beyond the Ural Mountains\"; the line describes these correctly.",
+   "rests_on": [
+    "habitat1"
+   ]
+  },
+  {
+   "bird": "Cyanistes caeruleus",
+   "fact": "note-5",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “except in some of the Greek islands”, and the map does not draw it: the book says the bird is missing there, and the map’s set has no area for those islands.",
+   "key_sha256": "f40fe30ef38eed3e18e23b987b947f39b22d704e6a9e0bb5c43da5f918a6797b",
+   "note": "The book has \"except in some of the Greek islands\"; the line's \"missing there\" refers to those same islands.",
+   "rests_on": [
+    "range2"
+   ]
+  },
+  {
+   "bird": "Cyanistes caeruleus",
+   "fact": "note-6",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “still larger flocks pass by Heligoland”, and the map does not draw it: flocks that pass by, and no area of the map’s set has that name.",
+   "key_sha256": "5a8b585b388566fba66bc8d792325f24d33c59c16ab03dbee40f84b387b7bb7b",
+   "note": "The book has \"still larger flocks pass by Heligoland\", which the line rightly calls flocks passing by, not living there.",
+   "rests_on": [
+    "habits1"
+   ]
+  },
+  {
+   "bird": "Cyanistes caeruleus",
+   "fact": "note-7",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The fills are from a book of 1899; a sentence of Wikipedia’s adds Syria, Iraq, Iran, Georgia, Azerbaijan and Armenia and leaves Iceland plain. Not drawn, though that sentence names them: Kazakhstan, Lebanon, Jordan and Libya. Malta, where it calls the bird a vagrant, and the Greek islands that the book excepts stay filled.",
+   "key_sha256": "d4139380535d74861f1b2f6e2d6c4b0e7c6ffa86f97a0d2fa68dd84d54675211",
+   "note": "The map's Lives list adds Syria, Georgia, Iran, Iraq, Armenia and Azerbaijan from the Wikipedia sentence and puts Iceland under \"Not here\". Kazakhstan, Lebanon, Jordan and Libya are named in that sentence but not drawn. Malta (\"considered vagrants\") and the Greek islands fall within the filled \"Europe\".",
+   "rests_on": [
+    "range2",
+    "range1",
+    "range2",
+    "habitat1",
+    "wp:Distribution_and_habitat/p2/s2",
+    "wp:Distribution_and_habitat/p2/s2",
+    "wp:Distribution_and_habitat/p2/s2",
+    "wp:Distribution_and_habitat/p2/s2",
+    "wp:lead/p2/s1",
+    "wp:lead/p2/s2"
+   ]
+  },
+  {
+   "bird": "Cyanistes caeruleus",
+   "fact": "note-8",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "Both rates come from ringed birds recovered in Britain.",
+   "key_sha256": "c9ea36f44b4775cdcb921735a4084905af8f528151275887f8415f462b05ebbc",
+   "note": "Both figures come from \"An analysis of […]\": 38% for first-year juveniles and 53% annual survival for adults.",
+   "rests_on": [
+    "wp:Breeding/p6/s1",
+    "wp:Breeding/p6/s1"
+   ]
+  },
+  {
+   "bird": "Cyanistes caeruleus",
+   "fact": "map-1",
+   "kind": "map",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "On the map the area “Europe” (a continent of the map’s set; it holds: Albania, Åland, Andorra, Austria, Belgium, Bulgaria, Bosnia and Herzegovina, Belarus, Switzerland, Czech Republic, Germany, Denmark, Balearic Islands, Spain (main part), Estonia, Finland, Corsica, France (main part), Faroe Islands, United Kingdom, Guernsey, Greece, Croatia, Hungary, Isle of Man, Ireland, Iceland, Italy, Jersey, Liechtenstein, Lithuania, Luxembourg, Latvia, Monaco, Moldova, North Macedonia, Malta, Montenegro, Netherlands (main part), Norway, Poland, Portugal (main part), Romania, Russia (in Europe), Kaliningrad, San Marino, Serbia, Slovakia, Slovenia, Sweden, Ukraine, Vatican City) is filled whole and listed under “Lives”, for these words of the book: “generally distributed over the remainder of Europe”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "ea45c045f01bab7cba8892da34bd4d75fcb82549205514f03f20821c7447c578",
+   "note": "\"Generally distributed over the remainder of Europe\" leaves out some land the grounds do not name. The Europe area as given still holds the United Kingdom, Ireland, Iceland and the Faroes, which these words may set apart or do not clearly cover.",
+   "rests_on": [
+    "range2"
+   ]
+  },
+  {
+   "bird": "Cyanistes caeruleus",
+   "fact": "map-2",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Scotland” (a subunit of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “In Scotland”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "45fed2a78245351e104e32fc76e2cb45f6f50b15c73141e92fbf6cea0f04c176",
+   "note": "\"In Scotland … found in Jura, Mull, &c.; … resident in Sutherland and Caithness\" says the bird is found in Scotland. The book means only part of it, since it is missing from the Outer Hebrides and only a wanderer to Orkney and Shetland; under the rule that is no fault.",
+   "rests_on": [
+    "range1"
+   ]
+  },
+  {
+   "bird": "Cyanistes caeruleus",
+   "fact": "map-3",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Turkey” (a country of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “common in Asia Minor”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "9c3cf471e6361cbda6123bd8f4008b41fae70aaed1d330f3004a07edd63c3064",
+   "note": "\"is common in Asia Minor\" says the bird is found in Asia Minor, an older name for the Asian part of Turkey. The book means only a part of the area (European Turkey falls under its Europe words), which is no fault under the rule.",
+   "rests_on": [
+    "range2"
+   ]
+  },
+  {
+   "bird": "Cyanistes caeruleus",
+   "fact": "map-4",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Norway (main part)” (a subunit of the map’s set) is filled whole and listed under “Breeds”, for these words of the book: “In Norway the Blue Titmouse breeds”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "be27eb72d3ac8ff62a22292eb583a54d07dc04ca65f38cdf70d966799ff8aeb7",
+   "note": "\"In Norway the Blue Titmouse breeds as far north as lat. 64°\" says it nests in Norway. The book means only the part south of 64°, which is no fault under the rule.",
+   "rests_on": [
+    "habitat1"
+   ]
+  },
+  {
+   "bird": "Cyanistes caeruleus",
+   "fact": "map-5",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Syria” is filled and listed under “Lives”, for these words of Wikipedia’s: “Syria”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "3683400cc1ce66d1fd2649172e255046618ddec0e1cf7445c24c1791f603115d",
+   "note": "Syria is named without hedge in the list \"These areas include … Syria\". The sentence does not show what \"these areas\" are, but they read as the bird's range.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p2/s2"
+   ]
+  },
+  {
+   "bird": "Cyanistes caeruleus",
+   "fact": "map-6",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the areas “Georgia”, “Iran” and “Iraq” are filled and listed under “Lives”, for these words of Wikipedia’s: “Georgia, Iran, Iraq”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "b73dc9d81c0bc5788f3d58ec2ab24f33a62205859c559ec361ab55c914ad9758",
+   "note": "\"Georgia, Iran, Iraq\" are named plainly in the list of areas \"These areas include … plus …\", with no hedge.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p2/s2"
+   ]
+  },
+  {
+   "bird": "Cyanistes caeruleus",
+   "fact": "map-7",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the areas “Armenia” and “Azerbaijan” are filled and listed under “Lives”, for these words of Wikipedia’s: “Armenia, Azerbaijan”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "ad4a97457aa700d5eaae4f3987e259514e3701e87033cc3af20e1ad2a43a38ee",
+   "note": "\"Armenia, Azerbaijan\" are named plainly in the list of areas, with no hedge.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p2/s2"
+   ]
+  },
+  {
+   "bird": "Cyanistes caeruleus",
+   "fact": "map-8",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Iceland” is left unfilled and listed under “Not here” (the bird is missing there), for these words of Wikipedia’s: “Iceland”.",
+   "key_sha256": "ff36b02b516bc5babf8082f0eca559f505a542a19b96dc3550609c1060886703",
+   "note": "\"Iceland, where they […]\" says the bird is missing there.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p2/s2"
+   ]
+  },
+  {
+   "bird": "Cyanistes caeruleus",
+   "fact": "label-1",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "The acrobat",
+   "key_sha256": "cf11a4f06552f96f1f008d48d6b5f98f77a75031ed586d91947f5cb612c1b13d",
+   "note": "\"These birds are […]\" and \"perky acrobatic performances\" carry the title \"The acrobat\".",
+   "rests_on": [
+    "wp:lead/p3/s3",
+    "wp:Behaviour_and_ecology/p2/s1",
+    "wp:Behaviour_and_ecology/p2/s2",
+    "range5"
+   ]
+  },
+  {
+   "bird": "Cyanistes caeruleus",
+   "fact": "label-2",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its length",
+   "key_sha256": "16da81d2b6beafbd4ff3b83bdbce564ae27d534e3ab062959a8abc6e8bfe50ba",
+   "note": "The sentence gives \"usually 10.5–12 […]\", so the row name \"Its length\" fits the figure beside it.",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Cyanistes caeruleus",
+   "fact": "label-3",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its wings, spread",
+   "key_sha256": "dcbe359b244f0582a4549ca9aad97e47b051f9ebd342736a79838e9ee5562940",
+   "note": "The sentence gives \"a wingspan of […]\", so \"Its wings, spread\" names the wingspan, not the wing.",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Cyanistes caeruleus",
+   "fact": "label-4",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Size and look",
+   "key_sha256": "813cd7ac7fc76a71af2a34f056a56d96a46890a883a35a4737392e02bd36b159",
+   "note": "Under the title stand the length, the wingspan, the weight (\"about 11 g\") and the 1899 description of the adult male's plumage. That is size and look.",
+   "rests_on": [
+    "wp:Description/p1/s1",
+    "wp:Description/p1/s1",
+    "wp:Description/p1/s1",
+    "size1"
+   ]
+  },
+  {
+   "bird": "Cyanistes caeruleus",
+   "fact": "label-5",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1899 book says:",
+   "key_sha256": "a8edc80f40e41e921e7a313e1a91b3ad7ecafc4060b9f9d55e0456640881459f",
+   "note": "The quoted words on eggs \"usually 7–8 (though as many as 18 are on record)\" come from Saunders, An Illustrated Manual of British Birds, 1899. It is a book of 1899.",
+   "rests_on": [
+    "nest3"
+   ]
+  },
+  {
+   "bird": "Cyanistes caeruleus",
+   "fact": "label-6",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Days the eggs are sat on",
+   "key_sha256": "47373ef1807ad9788ca997712688901745386757f5ad8ee1cd57e9cf702cb5e2",
+   "note": "Wikidata gives \"egg incubation period: 14 day\". \"Days the eggs are sat on\" is a plain wording of the incubation period.",
+   "rests_on": [
+    "wd:P7770"
+   ]
+  },
+  {
+   "bird": "Cyanistes caeruleus",
+   "fact": "label-7",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wikidata’s figure.",
+   "key_sha256": "7a36d5e36370bed69556df6a55c9446a5880ca3c630049ce6e38a19f48d37140",
+   "note": "The 14 days comes from Wikidata's item Q25404, which cites the British Trust for Ornithology. Calling it \"Wikidata's figure\" is right.",
+   "rests_on": [
+    "wd:P7770"
+   ]
+  },
+  {
+   "bird": "Cyanistes caeruleus",
+   "fact": "label-8",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the game card, the nest is:",
+   "key_sha256": "ab247ea35f3b4496bdfdaa891b8f27a7c4b64e6c1a4f7c075638a52eb3e58d19",
+   "note": "The game card prints \"nest: cavity\", which is what stands after the words.",
+   "rests_on": [
+    "card:nest"
+   ]
+  },
+  {
+   "bird": "Cyanistes caeruleus",
+   "fact": "label-9",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Behaviour and voice",
+   "key_sha256": "b6319f2a0bb1a831575d6305e43a47665d6b7e1531159d64a357ed39a71bc360",
+   "note": "Under the title stand mixed winter flocks, \"use songs and […]\", singing to defend territory or attract mates, and the 1899 note \"chee, chee, chee\". These are behaviour and voice.",
+   "rests_on": [
+    "wp:Behaviour_and_ecology/p1/s1",
+    "wp:Breeding/p5/s6",
+    "wp:Voice/p1/s1",
+    "wp:Voice/p1/s2",
+    "voice1"
+   ]
+  },
+  {
+   "bird": "Cyanistes caeruleus",
+   "fact": "label-10",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Where it lives",
+   "key_sha256": "d026a118d73224f52294613df513c0eaa1c0b2a45a2e6f4297e0d6691ac43c87",
+   "note": "Under the title stand range (Europe, Asia Minor, the listed countries, absence from Iceland), habitat (\"deciduous or mixed woodlands\") and residence and movement. These fit \"Where it lives\". The label is judged here, not the map's fill of the Outer Hebrides.",
+   "rests_on": [
+    "range2",
+    "range1",
+    "range2",
+    "wp:Distribution_and_habitat/p2/s2",
+    "wp:Distribution_and_habitat/p2/s2",
+    "wp:Distribution_and_habitat/p2/s2",
+    "habitat1",
+    "range1",
+    "range1",
+    "habitat1",
+    "range2",
+    "habits1",
+    "range2",
+    "range1",
+    "range6",
+    "habitat1",
+    "wp:Distribution_and_habitat/p2/s2",
+    "wp:lead/p2/s1",
+    "wp:lead/p2/s2",
+    "wp:lead/p2/s2",
+    "wp:Distribution_and_habitat/p3/s1",
+    "habits1"
+   ]
+  },
+  {
+   "bird": "Cyanistes caeruleus",
+   "fact": "label-11",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Conservation and life span",
+   "key_sha256": "a8f239131ec548c40567d4e7ad292aaf2f3742d3adc68a7c466b61d5f92a0e68",
+   "note": "Under the title stand the Red List and RSPB statuses, the European population and its trend, survival rates of 38% and 53%, and \"typical life expectancy… three years\". These are conservation and life span.",
+   "rests_on": [
+    "wd:P141",
+    "wp:Status_and_conservation/p1/s4",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Status_and_conservation/p1/s1",
+    "wp:Breeding/p6/s1",
+    "wp:Breeding/p6/s1",
+    "wp:Breeding/p6/s1",
+    "wp:Breeding/p6/s2"
+   ]
+  },
+  {
+   "bird": "Cyanistes caeruleus",
+   "fact": "which",
+   "kind": "say",
+   "round": "602",
+   "verdict": "true",
+   "line": "Scotland is filled whole, the Outer Hebrides too; Turkey stands for “Asia Minor”; Norway is drawn as its main part. The book’s “remainder of Europe” is not drawn, and Ireland, which the book names too, is filled for Wikipedia’s word.",
+   "key_sha256": "4a00f842b9b288691099e52f197026491b1ad664a21b0bb372ab2acbf16f4d3a",
+   "note": "The legend fills Scotland, not a main part of it, though the book says it \"does not appear to reach the Outer Hebrides\". The legend also gives Turkey for \"common in Asia Minor\", Norway (main part) and Ireland as \"Wikipedia's words\", and \"remainder of Europe\" is listed as not drawn. The line describes all of this as it stands.",
+   "rests_on": [
+    "range1",
+    "range2",
+    "habitat1",
+    "range6"
+   ]
+  },
+  {
+   "bird": "Cyanistes caeruleus",
+   "fact": "hab1",
+   "kind": "say",
+   "round": "602",
+   "verdict": "true",
+   "line": "Its home is deciduous or mixed woodland, often with a large share of oaks. In Great Britain its typical places are deciduous woodland, gardens, parks, and even the middle of towns.",
+   "key_sha256": "338eb68efc8fbde6abcedc87600b2148e1a642ef36034bf6a890b22093bb3e10",
+   "note": "\"deciduous or mixed […]\" keeps its hedge as \"often\". \"typically found in […]\" is said of Great Britain, as in the line.",
+   "rests_on": [
+    "wp:lead/p2/s2",
+    "wp:Distribution_and_habitat/p3/s1"
+   ]
+  },
+  {
+   "bird": "Cyanistes caeruleus",
+   "fact": "status-wp",
+   "kind": "say",
+   "round": "602",
+   "verdict": "true",
+   "line": "least concern on the Red List; and in the United Kingdom, since 1996, “Green Status” with a royal society for protecting birds.",
+   "key_sha256": "cec1de6891f6d8198408a3db94ba84cae448e837f7c02e91a0992d53c5201d91",
+   "note": "\"least concern in […]\" and \"Green Status species […]\". The line puts the society's name in plainer words.",
+   "rests_on": [
+    "wp:Status_and_conservation/p1/s4"
+   ]
+  },
+  {
+   "bird": "Cyanistes caeruleus",
+   "fact": "nam1",
+   "kind": "say",
+   "round": "602",
+   "verdict": "true",
+   "line": "Carl Linnaeus first described the bird, in 1758, and named it Parus caeruleus. Parus was the classical Latin word for a tit; caeruleus means dark blue, or caerulean, in Latin.",
+   "key_sha256": "4ec51f6bc05c9ee7cf72987a1cf7ed71ab31e7d01e0199bc59c027df8f324b20",
+   "note": "\"first described by […] … Parus caeruleus\" and \"Parus is the […]\".",
+   "rests_on": [
+    "wp:Taxonomy/p1/s1",
+    "wp:Taxonomy/p1/s2"
+   ]
+  },
+  {
+   "bird": "Cyanistes caeruleus",
+   "fact": "note-2",
+   "kind": "note",
+   "round": "602",
+   "verdict": "true",
+   "line": "The book names “does not appear to reach the Outer Hebrides”, and the map does not draw it: by the book the bird does not appear to reach them, and no area of the map’s set has that name.",
+   "key_sha256": "6653bf36bb66f8be5ef197fa0b7a84d1f5dcb95dcc0ac1f0d93444182bea1e6e",
+   "note": "The book says \"it does not appear to reach the Outer Hebrides\", and the page lists those words as not drawn.",
+   "rests_on": [
+    "range1"
+   ]
+  },
+  {
+   "bird": "Cyanistes caeruleus",
+   "fact": "note-7",
+   "kind": "note",
+   "round": "602",
+   "verdict": "true",
+   "line": "The book names “generally distributed over the remainder of Europe”, and the map does not draw it: “the remainder of Europe” is no area of the map’s set: the set’s Europe also holds lands that these words leave out.",
+   "key_sha256": "4759f32ef381b9ca1942c1daefa619c9f3ed34cb27b88e39858b0c8f466cbd96",
+   "note": "\"the remainder of Europe, except in some of the Greek islands\" leaves out Britain and some Greek islands, so it is not one area of the set.",
+   "rests_on": [
+    "range2"
+   ]
+  },
+  {
+   "bird": "Cyanistes caeruleus",
+   "fact": "note-8",
+   "kind": "note",
+   "round": "602",
+   "verdict": "true",
+   "line": "The fills are from a book of 1899; England, Wales, Northern Ireland, Ireland, Syria, Georgia, Iran and Iraq are added for a sentence of Wikipedia’s. The book has the bird over most of Europe, and the first line below in its temperate and subarctic parts, but only lands that a source names one by one are filled. That sentence names many more lands, Russia, Ukraine and Kazakhstan among them, which are not drawn.",
+   "key_sha256": "93c18a8d7398b22d1e00f51979363c14bba0ad42adcb9c817e8077d14a096ca2",
+   "note": "The 1899 book gives Scotland, Asia Minor and Norway. The Wikipedia sentence gives Ireland, the United Kingdom, Georgia, Iran, Iraq and Syria, and it also names Russia, Kazakhstan and Ukraine, which the map does not draw. \"generally distributed over the remainder of Europe\" carries \"most of Europe\".",
+   "rests_on": [
+    "range1",
+    "range2",
+    "habitat1",
+    "wp:Distribution_and_habitat/p2/s2",
+    "wp:Distribution_and_habitat/p2/s2",
+    "wp:Distribution_and_habitat/p2/s2",
+    "wp:Distribution_and_habitat/p2/s2",
+    "wp:lead/p2/s1",
+    "wp:lead/p2/s2"
+   ]
+  },
+  {
+   "bird": "Cyanistes caeruleus",
+   "fact": "map-6",
+   "kind": "map",
+   "round": "602",
+   "verdict": "true",
+   "line": "On the map the area “Ireland” is filled and listed under “Lives”, for these words of Wikipedia’s: “Ireland”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "ab64de65b0455c89105378794053acad4e9aa7d5dffb75d06e9ff069f4a2ae26",
+   "note": "\"These areas include Ireland …\" names Ireland as a land of the bird's range, with no hedge on it.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p2/s2"
+   ]
+  },
+  {
+   "bird": "Cyanistes caeruleus",
+   "fact": "map-7",
+   "kind": "map",
+   "round": "602",
+   "verdict": "true",
+   "line": "On the map the areas “England”, “Wales” and “Northern Ireland” are filled and listed under “Lives”, for these words of Wikipedia’s: “the United Kingdom”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "51e5b0e7276613f0205fcff084fc32530e657cf11ae92f835b9cd7cd506b5878",
+   "note": "\"These areas include … the United Kingdom\" names the land without a hedge. By the ruling, the name fills its areas England, Wales and Northern Ireland.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p2/s2"
+   ]
+  },
+  {
+   "bird": "Cyanistes caeruleus",
+   "fact": "label-5",
+   "kind": "label",
+   "round": "602",
+   "verdict": "true",
+   "line": "Eggs in a clutch",
+   "key_sha256": "b8b9213c2abad45ba2566002ed0944fe28a4f807be8428f74191bde296ac7726",
+   "note": "The label stands over \"seven or eight […]\", which is a clutch size, and it claims nothing more.",
+   "rests_on": [
+    "wp:Breeding/p5/s2"
+   ]
+  },
+  {
+   "bird": "Cyanistes caeruleus",
+   "fact": "label-11",
+   "kind": "label",
+   "round": "602",
+   "verdict": "true",
+   "line": "Where it lives",
+   "key_sha256": "24005d4f7797c94216a54edf2e57266df3a4de164ced8e4de1d7ee4611761a0f",
+   "note": "Everything under the title is about range, distribution and habitat: \"resident breeder throughout […]\", the book's \"In Scotland\" and \"common in Asia Minor\", and Wikipedia's country list. The autumn flocks passing Heligoland are a movement rather than a home, but they still belong to a part on where the bird is found, so the title claims nothing beyond its grounds.",
+   "rests_on": [
+    "range1",
+    "range2",
+    "wp:Distribution_and_habitat/p2/s2",
+    "wp:Distribution_and_habitat/p2/s2",
+    "wp:Distribution_and_habitat/p2/s2",
+    "wp:Distribution_and_habitat/p2/s2",
+    "habitat1",
+    "range1",
+    "range1",
+    "habitat1",
+    "range2",
+    "habits1",
+    "range2",
+    "range1",
+    "range2",
+    "habitat1",
+    "range6",
+    "wp:lead/p2/s1",
+    "wp:lead/p2/s2",
+    "wp:lead/p2/s2",
+    "wp:Distribution_and_habitat/p3/s1",
+    "habits1"
+   ]
+  },
+  {
+   "bird": "Cyanistes caeruleus",
+   "fact": "label-12",
+   "kind": "label",
+   "round": "602",
+   "verdict": "true",
+   "line": "Conservation and life span",
+   "key_sha256": "f680d8a8e53a70732fa67e8e86184128f18f27ff41011c8ac6ad3653fb3358c5",
+   "note": "The title stands over the Red List status \"least concern\" (Wikidata, IUCN 2021.3), the RSPB \"Green Status\", the European population figures and trend, and the survival rates of 38% and 53%. It also covers \"the typical life […]\", which carries \"life span\".",
+   "rests_on": [
+    "wd:P141",
+    "wp:Status_and_conservation/p1/s4",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Status_and_conservation/p1/s1",
+    "wp:Breeding/p6/s1",
+    "wp:Breeding/p6/s1",
+    "wp:Breeding/p6/s1",
+    "wp:Breeding/p6/s2"
+   ]
+  },
+  {
+   "bird": "Cyanistes caeruleus",
+   "fact": "fd1b",
+   "kind": "say",
+   "round": "604",
+   "verdict": "true",
+   "line": "An 1899 book: the young are fed largely on larvae of gooseberry and winter moths, on aphids and on other insects.",
+   "key_sha256": "790cb527a0a1dbaf01f35e1c3a1da9c05afbe1c9706a7e6c97401cfdc2ad5aad",
+   "note": "Saunders 1899 says \"The young are fed largely with larvæ of the gooseberry- and winter-moths, Aphides and other insects\". The line keeps \"largely\" and names the right year and kind of source.",
+   "rests_on": [
+    "food1"
+   ]
+  },
+  {
+   "bird": "Cyanistes caeruleus",
+   "fact": "egg1",
+   "kind": "say",
+   "round": "604",
+   "verdict": "true",
+   "line": "One clutch of eggs can weigh 1.5 times as much as the female bird.",
+   "key_sha256": "fd0020b9e935b66338d4670c8e5da5954059ecc9e56988da8ca2f71dfe44ce29",
+   "note": "The ground says \"The clutch's total […]\". The line keeps the figure and the hedge \"can\".",
+   "rests_on": [
+    "wp:Breeding/p3/s3"
+   ]
+  },
+  {
+   "bird": "Cyanistes caeruleus",
+   "fact": "nam2",
+   "kind": "say",
+   "round": "604",
+   "verdict": "true",
+   "line": "In England’s southwest it has the nickname “Billy Biter”, or “Little Billy Biter”, for hissing and biting at fingers that intrude on its nest.",
+   "key_sha256": "e94adf5f8c9eb7eda14ac79cc4337bfd69cd8e6f2554c91b9678af77c2de0d85",
+   "note": "The grounds give \"hissing and biting […]\" on their nests and the nickname \"Little Billy […], earned by this behaviour.",
+   "rests_on": [
+    "wp:Breeding/p4/s1",
+    "wp:Breeding/p4/s2"
+   ]
+  },
+  {
+   "bird": "Cyanistes caeruleus",
+   "fact": "note-1",
+   "kind": "note",
+   "round": "604",
+   "verdict": "true",
+   "line": "A flying beetle stands for “insects”, an 1899 book’s word; “caterpillars” and “seeds” are Wikipedia’s.",
+   "key_sha256": "039b96e4ef812d7dcee2636bccd7eccef288aa0bfa5e2f1caaec6a3bc9b7a367",
+   "note": "\"insects\" is the 1899 book's word (\"Aphides and other insects\"), and its picture is a beetle, marked a stand-in. \"caterpillars\" and \"seeds\" stand in the Wikipedia sentences given.",
+   "rests_on": [
+    "wp:Predators_and_natural_threats/p2/s2",
+    "food1",
+    "wp:Food_and_feeding/p1/s1"
+   ]
+  },
+  {
+   "bird": "Cyanistes caeruleus",
+   "fact": "note-8",
+   "kind": "note",
+   "round": "604",
+   "verdict": "true",
+   "line": "The fills are from a book of 1899; the lands marked “Wikipedia” are added for one sentence of the article. The book has the bird over most of Europe, and the first line below in its temperate and subarctic parts, but only lands that a source names one by one are filled. That sentence names many more lands, Russia and Ukraine among them, which are not drawn.",
+   "key_sha256": "28a3fa427de70cbd22139b222f227b53eb5d67415cbbee0f5f80a8c94cd2a140",
+   "note": "Scotland, Asia Minor and Norway come from Saunders 1899, and \"generally distributed over the remainder of Europe\" carries \"most of Europe\". The Wikipedia sentence names Russia and Ukraine, which the map's text does not list as filled.",
+   "rests_on": [
+    "range1",
+    "range2",
+    "habitat1",
+    "wp:Distribution_and_habitat/p2/s2",
+    "wp:Distribution_and_habitat/p2/s2",
+    "wp:Distribution_and_habitat/p2/s2",
+    "wp:Distribution_and_habitat/p2/s2",
+    "wp:lead/p2/s1",
+    "wp:lead/p2/s2"
+   ]
+  },
+  {
+   "bird": "Cyanistes caeruleus",
+   "fact": "note-9",
+   "kind": "note",
+   "round": "604",
+   "verdict": "true",
+   "line": "Both are from ringed birds recovered in Britain.",
+   "key_sha256": "272eca61eeed5e89d1d6c6c11c7c6b099ee0b8b8e4fd503d545061e80306ffe9",
+   "note": "Both figures come from \"An analysis of […]\" (38% for juveniles, 53% for adults).",
+   "rests_on": [
+    "wp:Breeding/p6/s1",
+    "wp:Breeding/p6/s1"
+   ]
+  }
+ ]
+}

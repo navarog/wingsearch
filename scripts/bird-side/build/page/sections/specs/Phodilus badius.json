@@ -1,0 +1,786 @@
+{
+ "bird": "Phodilus badius",
+ "slug": "oriental-bay-owl",
+ "name": "Oriental Bay-Owl",
+ "sources": {
+  "wikipedia": "Oriental_bay_owl",
+  "wikidata": "Q770529"
+ },
+ "why": [
+  "The lead is the face: the opening of the article picks out its heart shape and the ear-like extensions, and the description adds the black eyes that stand out on it. With the face stands what both sources tell of the bird’s habits: a bird of the night, which an 1895 book calls very rarely seen.",
+  "The bird has a book and no picture: the leaves of its account hold no figure. The book’s account is short (two names, measures without a unit, a range, one line on habits and one on nesting), so most lines rest on the article. Where the article gives numbers they are drawn: the heights the owl lives at stand on one ruler. The map is the book’s three lands, with five more from two sentences of the article."
+ ],
+ "parts": [
+  {
+   "part": "lead",
+   "title": "The heart-shaped face",
+   "tiles": [
+    {
+     "line": {
+      "id": "lead1",
+      "say": "Its face is shaped like a heart, and it has extensions that look like ears.",
+      "on": [
+       "wp:lead/p1/s4"
+      ]
+     },
+     "big": true
+    },
+    {
+     "line": {
+      "id": "lead2",
+      "say": "Its large black eyes are striking. The contrast with the colours of its face makes them stand out.",
+      "on": [
+       "wp:Description/p1/s3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "lead3",
+      "say": "It is a kind of bay owl, and it is active only at night.",
+      "on": [
+       "wp:lead/p1/s1",
+       "wp:lead/p1/s2"
+      ]
+     },
+     "more": {
+      "id": "lead3b",
+      "say": "An 1895 book calls it a very nocturnal bird that lives in forest, and for that reason is very rarely seen.",
+      "on": [
+       "habitat1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "size",
+   "title": "Size and look",
+   "tiles": [
+    {
+     "figs": [
+      {
+       "kicker": "How long",
+       "stat": {
+        "id": "len",
+        "fig": "22.5–29",
+        "unit": "cm",
+        "as": "22.5–29 cm",
+        "on": [
+         "wp:Description/p2/s1"
+        ]
+       }
+      },
+      {
+       "kicker": "Wing length",
+       "stat": {
+        "id": "wing",
+        "fig": "172–237",
+        "unit": "mm",
+        "as": "172–237 mm",
+        "on": [
+         "wp:Description/p2/s1"
+        ]
+       }
+      },
+      {
+       "kicker": "How heavy",
+       "stat": {
+        "id": "weight",
+        "fig": "255–308",
+        "unit": "g",
+        "as": "255–308 g",
+        "on": [
+         "wp:Description/p2/s2"
+        ]
+       }
+      }
+     ]
+    },
+    {
+     "line": {
+      "id": "look1",
+      "say": "The top of its body and the back half are deep chestnut. Underneath, belly included, it is cream and tannish in colour.",
+      "on": [
+       "wp:Description/p1/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "look2",
+      "say": "It is a small owl, and a very angular head is one of the things that mark it out.",
+      "on": [
+       "wp:Description/p1/s1"
+      ]
+     },
+     "more": {
+      "id": "look2b",
+      "say": "Often the female is the larger of the two.",
+      "on": [
+       "wp:Description/p3/s1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "habitat",
+   "tiles": [
+    {
+     "line": {
+      "id": "hab1",
+      "say": "It is most at ease in mangrove swamps, plantations and woodland, at heights of up to 2,200 metres. Another sentence of the article has some owls higher still, at 2,300 metres: the ruler below shows that figure.",
+      "on": [
+       "wp:Distribution/p1/s2",
+       "wp:Habitat_and_ecology/p1/s10"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "hab2",
+      "say": "It is found widely in the moist forests of the tropics.",
+      "on": [
+       "wp:Habitat_and_ecology/p1/s2"
+      ]
+     }
+    },
+    {
+     "ruler": {
+      "rows": [
+       {
+        "label": "Its usual height in the foothills",
+        "stat": {
+         "id": "foot",
+         "fig": "200–1,000",
+         "unit": "m",
+         "as": "200–1,000 m",
+         "on": [
+          "wp:Habitat_and_ecology/p1/s10"
+         ]
+        }
+       },
+       {
+        "label": "The peak some owls reach, in mountain forests",
+        "other": true,
+        "stat": {
+         "id": "peak",
+         "fig": "2,300",
+         "unit": "m",
+         "as": "2,300 m",
+         "on": [
+          "wp:Habitat_and_ecology/p1/s10"
+         ]
+        }
+       }
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "food",
+   "tiles": [
+    {
+     "tiles": [
+      {
+       "icon": "delapouite/rat",
+       "word": {
+        "id": "eat1",
+        "wpw": "wp:Diet/p1/s1",
+        "from": "rodents"
+       }
+      },
+      {
+       "icon": "lorc/frog",
+       "word": {
+        "id": "eat2",
+        "wpw": "wp:Diet/p1/s1",
+        "from": "frogs"
+       }
+      },
+      {
+       "icon": "lorc/snake",
+       "word": {
+        "id": "eat3",
+        "wpw": "wp:Diet/p1/s1",
+        "from": "snakes"
+       }
+      },
+      {
+       "icon": "delapouite/flying-beetle",
+       "word": {
+        "id": "eat4",
+        "wpw": "wp:Diet/p1/s1",
+        "from": "beetles"
+       }
+      }
+     ],
+     "tiles_note": "The words under the pictures are Wikipedia’s. A rat stands for “rodents”, a scarab beetle for “beetles”."
+    },
+    {
+     "line": {
+      "id": "food1",
+      "say": "Bats, birds and lizards are on its list too, and so are grasshoppers, spiders and other large arthropods.",
+      "on": [
+       "wp:Diet/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "food2",
+      "say": "It hunts from a perch, flying through the trees after its prey.",
+      "on": [
+       "wp:Diet/p1/s2"
+      ]
+     },
+     "more": {
+      "id": "food2b",
+      "say": "Its wings are short and rounded. That makes hunting easier, above all near water.",
+      "on": [
+       "wp:Diet/p1/s3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "food3",
+      "say": "The young are fed a mix of rodents, frogs and lizards and, now and then, insects.",
+      "on": [
+       "wp:Breeding_habits/p1/s5",
+       "wp:Diet/p1/s6"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "nesting",
+   "tiles": [
+    {
+     "figs": [
+      {
+       "kicker": "Eggs in a clutch",
+       "stat": {
+        "id": "clutch",
+        "fig": "3–5",
+        "unit": "eggs",
+        "as": "Around 3 to 5 eggs",
+        "on": [
+         "wp:Breeding_habits/p2/s5"
+        ],
+        "q": "about"
+       }
+      },
+      {
+       "kicker": "Days the eggs are sat on",
+       "stat": {
+        "id": "incub",
+        "fig": "36–42",
+        "unit": "days",
+        "as": "approximately 36–42 days",
+        "on": [
+         "wp:Breeding_habits/p1/s2"
+        ],
+        "q": "about"
+       }
+      }
+     ]
+    },
+    {
+     "line": {
+      "id": "nest1",
+      "say": "It tends to nest in a hollowed-out tree trunk, or in whatever other hole it finds.",
+      "on": [
+       "wp:Breeding_habits/p2/s3"
+      ]
+     },
+     "more": {
+      "id": "nest1b",
+      "say": "On Java it is sometimes found nesting in palms.",
+      "on": [
+       "wp:Breeding_habits/p2/s4"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "eggs1",
+      "say": "Its eggs are rather small and white. Laying tends to fall in the months from March to July.",
+      "on": [
+       "wp:Breeding_habits/p2/s5",
+       "wp:Breeding_habits/p2/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "par1",
+      "say": "Only the mother sits on the eggs. The father is the hunter, and brings back food for the young.",
+      "on": [
+       "wp:Breeding_habits/p2/s7",
+       "wp:Breeding_habits/p2/s8"
+      ]
+     },
+     "more": {
+      "id": "par1b",
+      "say": "Father and mother both look after the young and protect them, the young nestlings more than the older chicks.",
+      "on": [
+       "wp:Breeding_habits/p1/s1",
+       "wp:Breeding_habits/p1/s3",
+       "wp:Breeding_habits/p1/s4"
+      ]
+     }
+    },
+    {
+     "card": {
+      "id": "card-nest",
+      "card": "nest"
+     },
+     "label": "On the game card, the nest is:"
+    }
+   ]
+  },
+  {
+   "part": "behaviour",
+   "title": "Behaviour and voice",
+   "tiles": [
+    {
+     "line": {
+      "id": "beh1",
+      "say": "It tends to be active at night, and it keeps to itself.",
+      "on": [
+       "wp:Habitat_and_ecology/p1/s8"
+      ]
+     },
+     "more": {
+      "id": "beh1b",
+      "say": "Small, and typically standing upright, it is very hard to spot.",
+      "on": [
+       "wp:Description/p1/s4"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "voice1",
+      "say": "It does not only hoot. It screams as well, and makes songs of high-pitched whistles.",
+      "on": [
+       "wp:Description/p1/s5"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "voice2",
+      "say": "A song typically has four to seven sad whistles and lasts anywhere from two to eight seconds. Near the end the pitch rises slightly.",
+      "on": [
+       "wp:Description/p1/s6"
+      ]
+     }
+    },
+    {
+     "wp": {
+      "id": "call",
+      "wpq": "wp:Description/p1/s7",
+      "from": "kleet-kleet-kleet",
+      "to": "kleek-kleek-kleek"
+     },
+     "lead_in": "Sometimes, when moving from place to place, it alternates with a shorter whistle:"
+    }
+   ]
+  },
+  {
+   "part": "range",
+   "map": {
+    "fills": [
+     {
+      "area": "IN-AS",
+      "kind": "lives",
+      "word": {
+       "id": "map1",
+       "word": "range1",
+       "from": "Assam",
+       "to": "Assam"
+      }
+     },
+     {
+      "area": "IN-MN",
+      "kind": "lives",
+      "word": {
+       "id": "map2",
+       "word": "range1",
+       "from": "Manipur",
+       "to": "Manipur"
+      }
+     },
+     {
+      "area": "MMR",
+      "kind": "lives",
+      "word": {
+       "id": "map3",
+       "word": "range1",
+       "from": "Burma (where it is rare)",
+       "to": "Burma (where it is rare)"
+      }
+     }
+    ],
+    "not_drawn": [
+     {
+      "word": {
+       "id": "nd1",
+       "word": "range1",
+       "from": "The Eastern Himalayas as far west as Nepal",
+       "to": "Dehra Dún)"
+      },
+      "why": "a range of mountains, told with a limit (“as far west as Nepal”), and beyond it a place the book only supposes (“perhaps”) on one man’s word; the map fills nothing for these words"
+     },
+     {
+      "word": {
+       "id": "nd2",
+       "word": "range1",
+       "from": "Cachar",
+       "to": "Cachar"
+      },
+      "why": "no area of the map’s set has that name"
+     },
+     {
+      "word": {
+       "id": "nd3",
+       "word": "range1",
+       "from": "the Malay countries",
+       "to": "including Java and Borneo"
+      },
+      "why": "a group of lands that the book does not name one by one, and two islands; no area of the map’s set has any of these names"
+     }
+    ]
+   },
+   "which": {
+    "id": "which",
+    "say": "Assam, Manipur and Burma, today’s Myanmar, are each filled whole for an 1895 book, which calls the bird rare in Burma. Nepal is in the book only the western limit of the bird in the Eastern Himalayas; it is filled for a sentence of Wikipedia’s, not for the book. “About this map” lists what else the book names and the map does not draw.",
+    "on": [
+     "range1"
+    ]
+   },
+   "map_wikipedia": [
+    {
+     "area": "NPL",
+     "kind": "lives",
+     "word": {
+      "id": "mapw1",
+      "wpw": "wp:Distribution/p1/s1",
+      "from": "Nepal"
+     }
+    },
+    {
+     "area": "IN-SK",
+     "kind": "lives",
+     "word": {
+      "id": "mapw2",
+      "wpw": "wp:Distribution/p1/s1",
+      "from": "Sikkim"
+     }
+    },
+    {
+     "area": "IN-NL",
+     "kind": "lives",
+     "word": {
+      "id": "mapw3",
+      "wpw": "wp:Distribution/p1/s1",
+      "from": "Nagaland"
+     }
+    },
+    {
+     "area": "THA",
+     "kind": "lives",
+     "word": {
+      "id": "mapw4",
+      "wpw": "wp:Distribution/p1/s1",
+      "from": "Thailand"
+     }
+    },
+    {
+     "area": "SGP",
+     "kind": "lives",
+     "rule": "named",
+     "word": {
+      "id": "mapw5",
+      "wpw": "wp:Distribution/p1/s2",
+      "from": "Singapore"
+     }
+    },
+    {
+     "area": "PHL",
+     "kind": "lives",
+     "rule": "named",
+     "word": {
+      "id": "mapw6",
+      "wpw": "wp:Distribution/p1/s2",
+      "from": "Philippines"
+     }
+    }
+   ],
+   "map_note": {
+    "text": "Assam, Manipur and Myanmar are filled from a book of 1895; Nepal, Sikkim, Nagaland, Thailand, Singapore and the Philippines for two sentences of Wikipedia’s. India, which the third line below names as a whole, is filled only in Assam, Manipur, Sikkim and Nagaland. The Philippines are filled because the third line names them; the small line under it tells of a population on the island of Samar that has apparently died out, and no line says where else in that land the owl lives. Not drawn, though the lines below name them: China, of which only the south is meant; the Malay Peninsula and the Greater Sundas, which the first line gives as the way south and the end of the range; and Kerala, Tamil Nadu and Sri Lanka, the separate home in the south.",
+    "of": [
+     "map1",
+     "map2",
+     "map3",
+     "mapw1",
+     "mapw2",
+     "mapw3",
+     "mapw4",
+     "mapw5",
+     "mapw6",
+     "rng1",
+     "rng2",
+     "rng3",
+     "rng3b"
+    ]
+   },
+   "tiles": [
+    {
+     "line": {
+      "id": "rng1",
+      "say": "Its usual range takes in Thailand, Burma, Manipur, Nagaland, Assam, Sikkim and Nepal. It runs east as far as the south of China, and south by way of the Malay Peninsula as far as the Greater Sundas.",
+      "on": [
+       "wp:Distribution/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "rng2",
+      "say": "In India it has two separate homes. One is in the north, in the foothills of the Himalayas and thereabouts. The other is in the south; it takes in the southern part of the Western Ghats, in Kerala and Tamil Nadu, and some parts of Sri Lanka.",
+      "on": [
+       "wp:Habitat_and_ecology/p1/s7"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "rng3",
+      "say": "It is scattered over Thailand, India, Singapore and the Philippines, and over more of Southeast Asia besides.",
+      "on": [
+       "wp:Distribution/p1/s2"
+      ]
+     },
+     "more": {
+      "id": "rng3b",
+      "say": "On Samar, an island of the Philippines, a population of this owl apparently died out in the 20th century.",
+      "on": [
+       "wp:lead/p2/s1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "conservation",
+   "tiles": [
+    {
+     "status": {
+      "id": "status",
+      "wd": "P141"
+     }
+    },
+    {
+     "line": {
+      "id": "con1",
+      "say": "People have destroyed many of the forests in the foothills. Because of that, some of the owls live higher up, in mountain forests.",
+      "on": [
+       "wp:Habitat_and_ecology/p1/s10"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "con2",
+      "say": "The population is not a big one, and so the owl is not very well known, even in the lands it comes from.",
+      "on": [
+       "wp:Habitat_and_ecology/p1/s6",
+       "wp:Habitat_and_ecology/p1/s1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "fun",
+   "facts": [
+    {
+     "head": {
+      "id": "ff1",
+      "say": "An 1895 book says that this owl’s nesting is not known at all.",
+      "on": [
+       "nest1"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff2",
+      "say": "The owls of Samar Island were only ever known from one specimen. It was lost in 1945, in a bombing raid.",
+      "on": [
+       "wp:lead/p2/s1",
+       "wp:lead/p2/s2"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "names",
+   "tiles": [
+    {
+     "line": {
+      "id": "nam1",
+      "say": "An 1895 book heads its account “The Bay Owl”. It also lists the name “The Bay Screech-Owl”, with the name Jerdon after it.",
+      "on": [
+       "H:s",
+       "name5"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam2",
+      "say": "For want of knowledge, people once classed the Congo bay owl as a subspecies of this bird. It turned out later that the two might not even share a genus.",
+      "on": [
+       "wp:lead/p1/s5"
+      ]
+     }
+    }
+   ]
+  }
+ ],
+ "candidates": [
+  {
+   "say": "The article gives a tail of 168–239 mm.",
+   "on": [
+    "wp:Description/p2/s1"
+   ],
+   "why": "that would make the tail nearly as long as the whole bird; the 1895 book’s figures have a tail of about a third of the length. Not shown; told in the doubts"
+  },
+  {
+   "say": "An 1895 book’s measures: “Length 11·5; tail 3·8; wing 8·75; tarsus 2”.",
+   "on": [
+    "size1"
+   ],
+   "why": "the passage names no unit, so the figures can stand neither as a figure nor on a ruler, and a row of numbers without a unit tells a child of ten nothing"
+  },
+  {
+   "say": "An egg is around 38–40.6 mm the long way; the article’s second measure, about 30–31 mm, it calls a circumference.",
+   "on": [
+    "wp:Breeding_habits/p2/s6"
+   ],
+   "why": "the second measure cannot be a circumference of an egg that long, so the pair is not shown; the page says only that the eggs are rather small"
+  },
+  {
+   "say": "The article speaks of a survival rate of 100 per cent, usually, beside the days on the eggs.",
+   "on": [
+    "wp:Breeding_habits/p1/s2"
+   ],
+   "why": "it says this of the fertilised egg cell, and it is not clear what was counted; left out"
+  },
+  {
+   "say": "Sightings in wet evergreen forest at 1,040–1,050 m, at one place in Tamil Nadu, in the first half of 1998.",
+   "on": [
+    "wp:Habitat_and_ecology/p1/s3",
+    "wp:Habitat_and_ecology/p1/s4"
+   ],
+   "why": "one place and one season; the page tells of the southern home in a line of Range"
+  },
+  {
+   "say": "Breeding is usually in March, April and May.",
+   "on": [
+    "wp:Breeding_habits/p2/s1"
+   ],
+   "why": "the line on the eggs gives the months of laying; Nesting is full"
+  },
+  {
+   "say": "The chicks develop quickly.",
+   "on": [
+    "wp:Breeding_habits/p1/s3"
+   ],
+   "why": "no figure with it; Nesting is full"
+  },
+  {
+   "say": "The article’s list of prey also has magpies.",
+   "on": [
+    "wp:Diet/p1/s1"
+   ],
+   "why": "magpies are birds, which the list names already; the line keeps to birds"
+  },
+  {
+   "say": "The lost owl of Samar was described under a subspecies name of its own, and whether that name is valid is uncertain.",
+   "on": [
+    "wp:lead/p2/s2",
+    "wp:lead/p2/s3"
+   ],
+   "why": "a question of naming that needs three scientific names to tell; not for a child of ten"
+  },
+  {
+   "say": "There are several subspecies; one sentence counts four as recognised.",
+   "on": [
+    "wp:lead/p1/s3",
+    "wp:Taxonomy/p1/s1"
+   ],
+   "why": "the article’s box lists five and its list four; the count is not shown, and the page ran long"
+  },
+  {
+   "say": "The article also gives the heights as running from 200 m up to a peak, with the peak’s figure misprinted.",
+   "on": [
+    "wp:Habitat_and_ecology/p1/s9"
+   ],
+   "why": "the next sentence gives both figures cleanly, and the ruler rests on that one"
+  },
+  {
+   "say": "Where it lives the climate is very humid and tropical, which gives it much food, and trees from which to hunt.",
+   "on": [
+    "wp:Diet/p1/s4",
+    "wp:Diet/p1/s5"
+   ],
+   "why": "the page stood at 62 statements; the forests are told under Habitat"
+  },
+  {
+   "say": "People also considered the bay owl of Sri Lanka a subspecies of it.",
+   "on": [
+    "wp:lead/p1/s5",
+    "wp:lead/p1/s6"
+   ],
+   "why": "cut in the second pass of 7 Dec 2026, when the map gained the Philippines: the third guide asks to cut statements when a page passes 60, and this line told the least"
+  }
+ ],
+ "not_found": [
+  {
+   "id": "nf-span",
+   "what": "wingspan",
+   "none": "a wingspan.",
+   "looked": "Wikipedia, “Oriental bay owl”, the revision of 13 January 2026: no sentence, list, table or caption gives one; one sentence gives the length of a wing, 172–237 mm, which is no span. Blanford, 1895, pp. 268–269: the only measure of a wing is “wing 8·75”; no spread of the wings is given. Wikidata, item Q770529, as it stood on 14 November 2026: no wingspan."
+  }
+ ],
+ "doubts": [
+  "The tail: the article gives 168–239 mm beside a body of 22.5–29 cm, a tail nearly as long as the bird. The 1895 book’s figures (“Length 11·5; tail 3·8”) have a tail of about a third of the length. The page shows the article’s length, wing and weight and not its tail.",
+  "The book’s measures stand in a passage that names no unit (by the look of the figures they are inches; the passage does not say). They are not shown as figures and not converted; they stand among the candidates.",
+  "The heights: one sentence has the bird at ease up to 2,200 metres, another has some owls in mountain forests as high as 2,300 m. The page shows both, the first in a line of Habitat, the second on the ruler, and since the second pass the line says that the two sentences differ.",
+  "The days on the eggs (about 36–42) are the article’s; no other source in hand gives a figure, and the writer could not check it. Wikidata’s only count is a litter size of 4, whose source is a handbook that this site links and never copies: not shown. The clutch is the article’s, about 3 to 5.",
+  "The article says that only the mother sits on the eggs and adds a phrase about a second day that the writer could not read with certainty; the page leaves the phrase out.",
+  "The song: the article’s word for the whistles is a harder word for sad; the page says sad.",
+  "The 1895 book’s line on nesting uses the old word nidification, which means nest-building and nesting. The fun fact first followed the book’s words more closely; the checker takes those words on a page’s face for a line that fills a gap, so the line now says that the nesting “is not known at all”.",
+  "The map, the book: Assam, Manipur and Burma are filled for the book’s list, each whole; the article names all three too, so no fill rests on the old book alone. Burma is filled though the book calls the bird rare there: rare is not a straggler. Assam in 1895 was a larger province than the state the map’s set has under that name; the state is filled. Not filled for the book: the Eastern Himalayas (mountains) with Nepal as their western limit, Dehra Dún (a supposition), Cachar (no area), the Malay countries (no area), Java and Borneo.",
+  "The map, Java and Borneo: the map’s set has no area named Java; it has six provinces that together make up the island, under other names. The page does not fill them, as the Tree Sparrow’s page does not for its book’s Java. Borneo is an island that three lands share and is not filled. The article names Java too, in a line of Nesting; the line under the map does not speak of it, since it speaks of the lines of Range.",
+  "The map, the article: Nepal, Sikkim, Nagaland and Thailand are filled for the sentence that lists them as lands of the range, Singapore for the sentence that has the bird scattered over it. Singapore says its clause (“named”). The other four said the same clause in round 601, and a second reader doubted each: the sentence has the word “typically” before its list, and the clause’s words say that no hedge is meant. These four places now say no clause (the generator asks for one only where the words before the name tell a part, an end or a hedge) and were read true in round 602. India is named alone in the second sentence, but other sentences name four of its states, so India is filled in those states only. Southeast Asia, which the opening of the article names as a whole, is filled only in the lands that sentences name; the map’s set has it as a region, and a page fills a country, a state or an island for a sentence, not a region.",
+  "The map, lands of the article not filled: China (the sentence means its south, a small part of a very large land, and names it as the eastern end); the Malay Peninsula and the Greater Sundas (no area of the set); Kerala, Tamil Nadu and Sri Lanka (the article has them as a home apart from the northern one: a cut-off population). The map therefore shows less than the lines under it say; the line under the map says so. In the second pass the Philippines were filled: one sentence names them in its list of lands, and the batch’s rule has a doubt drawn as the guide says and put before the owner; the line under the map tells of the population that died out on Samar.",
+  "The line under the map was worded three times. A second reader would not take “the one population told of” for the Philippines (the list sentence has the bird scattered there), nor a reason that speaks of the map’s set, which a reader is not given. The line now says of the Philippines what the small line tells, and of the Malay Peninsula and the Greater Sundas how the first line names them; the reason they are not drawn is that the set has no area of either name.",
+  "The southern home and the bay owl of Sri Lanka: the opening of the article says that the bay owl of Sri Lanka, too, was held to be a subspecies of this bird, and its part on habitat still tells of a southern home in the Western Ghats and Sri Lanka as this bird’s. The page tells both, each as the article has it, and fills none of the southern lands. The 1895 book’s range for this bird names no land of the south of India and not Ceylon.",
+  "The status: Wikidata’s Least Concern is of the Red List’s edition 2021.3. The article’s box says the same; no sentence of the article states a status.",
+  "The card prints a wingspan of 71 cm; a page shows only the card’s nest, and the sources say that no wingspan was found.",
+  "The food pictures: a rat for “rodents” and a scarab beetle for “beetles” are pairs a reader of pictures has held (both stand-ins). The frog under “frogs” and the snake under “snakes” are new pairs, to be read by a reader of pictures.",
+  "Wikipedia’s own words: the page may show 48 (5% of a short article). They are spent on seven figures as written, four food words, five lands in the map’s legend and the call written out in a marked block.",
+  "Length: 60 statements and about 1,030 words on the face; the map with its legend and its two lines takes about 250 of them. The cuts made for length are among the candidates."
+ ],
+ "status_read": []
+}

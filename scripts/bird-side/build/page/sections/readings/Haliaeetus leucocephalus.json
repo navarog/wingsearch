@@ -1,0 +1,1000 @@
+{
+ "about": "A second reader’s verdict on every line, note, title and name of a page in sections. Each reading is held to the very words read: “key_sha256” is the SHA-256 of the line, then “ ⟵ ”, then the words it rests on joined by “ ¦ ” (sections.reading_key); the generator makes those words anew from the pinned sources and looks the hash up. “rests_on” names where those words stand. The grounds themselves are not kept (they may be sentences of Wikipedia’s); a reader’s note is kept with any row of five words or more of such a sentence cut short. Written by tools/sections_readings.py.",
+ "readings": [
+  {
+   "bird": "Haliaeetus leucocephalus",
+   "fact": "lead1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The United States has this eagle for its national bird and its symbol, and the country’s seal shows it.",
+   "key_sha256": "0db66ef3229bbb315a0a2f3a249e0dddbca01c698c3af1d41b0a551821b6c88d",
+   "note": "The grounds say \"national bird and […]\"; the line says the same.",
+   "rests_on": [
+    "wp:lead/p4/s1"
+   ]
+  },
+  {
+   "bird": "Haliaeetus leucocephalus",
+   "fact": "lead1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A 1903 book calls it “notorious as the emblem of the republic”.",
+   "key_sha256": "04ccb2782ef24f5fc5348522914b12eb482c84c23ce6116d6c75befa11c232e7",
+   "note": "The ground is Coues, Key to North American Birds, 1903, a book, and it has the exact words \"notorious as the emblem of the republic\".",
+   "rests_on": [
+    "habits1"
+   ]
+  },
+  {
+   "bird": "Haliaeetus leucocephalus",
+   "fact": "lead2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It is not bald. “Bald” once also meant “white-headed”, and from that sense comes its name.",
+   "key_sha256": "cb84bbd9814b9b1f2cf0d220a45f78077753380ea459a76396d13c1af1ac6cf9",
+   "note": "The grounds say \"not bald in […]\" and that the name comes from \"an older […]'\"; \"once also meant\" is a plain rewording of that.",
+   "rests_on": [
+    "wp:lead/p3/s1"
+   ]
+  },
+  {
+   "bird": "Haliaeetus leucocephalus",
+   "fact": "lead3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It became an emblem of the nation in 1782, when the Continental Congress settled on the Great Seal’s design: a bald eagle whose talons hold an olive branch of 13 leaves and 13 arrows.",
+   "key_sha256": "f4906e5fc12244f15fa35fef07b060636467fcee5f44b7ab9e700597545234e4",
+   "note": "The grounds give \"adopted as a […]\" and that the Continental Congress […] Great Seal design on June 20, 1782, \"grasping 13 arrows […]\".",
+   "rests_on": [
+    "wp:National_symbol_of_the_United_States/p1/s2",
+    "wp:National_symbol_of_the_United_States/p2/s2"
+   ]
+  },
+  {
+   "bird": "Haliaeetus leucocephalus",
+   "fact": "lead3b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Long counted as the national bird unofficially, it became so by an act of Congress signed on 23 December 2024.",
+   "key_sha256": "121808495a78de1c5203550fd30312dad9ed02e32ba7a50dd68a96f423a6a33e",
+   "note": "The grounds say it was \"long been considered […]\".",
+   "rests_on": [
+    "wp:National_symbol_of_the_United_States/p1/s3"
+   ]
+  },
+  {
+   "bird": "Haliaeetus leucocephalus",
+   "fact": "lead4",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Some North American cultures hold it sacred, and its feathers are at the heart of many spiritual and religious customs of Native Americans.",
+   "key_sha256": "d17054b8e1b069bad96cd618ca9f1b7ed13d9b0cfed243a90fd8903e837dab61",
+   "note": "The grounds say \"a sacred bird […] that its feathers \"are central to […]\"; leaving out the golden eagle is allowed.",
+   "rests_on": [
+    "wp:Role_in_Native_American_culture/p1/s1"
+   ]
+  },
+  {
+   "bird": "Haliaeetus leucocephalus",
+   "fact": "len",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "How long: 70–102 cm",
+   "key_sha256": "cd9650b85f247b23bec869105bcffcaa2ae65d4192974ccc9c9009aa9742b71c",
+   "note": "The grounds give \"a body length […]\"; the number, unit and span match.",
+   "rests_on": [
+    "wp:Description/p4/s1"
+   ]
+  },
+  {
+   "bird": "Haliaeetus leucocephalus",
+   "fact": "span",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wings spread: usually 1.8–2.3 m",
+   "key_sha256": "2c972fc28ea86c2f7bccfe273352c1130db298b13c114f51c48cbdcc0b87a06e",
+   "note": "The grounds give \"Typical wingspan is […]\"; \"usually\" keeps the hedge of \"typical\".",
+   "rests_on": [
+    "wp:Description/p4/s2"
+   ]
+  },
+  {
+   "bird": "Haliaeetus leucocephalus",
+   "fact": "weight",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its weight, normally: 3–6.3 kg",
+   "key_sha256": "603456740f22fb5390bd7c58dc7d62faf3a6829147aa0b9ee0a0a141df920d8a",
+   "note": "The grounds give \"mass is normally […]\"; the hedge \"normally\" and the figures are kept.",
+   "rests_on": [
+    "wp:Description/p4/s2"
+   ]
+  },
+  {
+   "bird": "Haliaeetus leucocephalus",
+   "fact": "look1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Male and female wear the same plumage, but the female is about 25% bigger. A grown bird is dark brown except for its white head and tail.",
+   "key_sha256": "3efcf6eb6a7a9fb9103611743d8d3f88ca99059e3edb87ffae7fe12946527238",
+   "note": "The grounds say \"identical in plumage […]\" and that an adult is \"evenly dark […]\"; the hedge \"about\" is kept.",
+   "rests_on": [
+    "wp:lead/p3/s3",
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Haliaeetus leucocephalus",
+   "fact": "alaska",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Alaska has the largest: big females there may be heavier than 7 kg, with wings that span 2.44 m.",
+   "key_sha256": "3adfaaf5f4e6d53294ffa02d92a539ac68bbddd2ddb2559c5488fba38ec14be9",
+   "note": "The grounds say \"The largest eagles […] … and span 2.44 m … across the wings\". The line keeps the \"may\" for both the weight and the wingspan.",
+   "rests_on": [
+    "wp:Description/p6/s1"
+   ]
+  },
+  {
+   "bird": "Haliaeetus leucocephalus",
+   "fact": "young1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A young bird is dark brown with untidy white streaks until its fifth year, rarely its fourth and very rarely its third.",
+   "key_sha256": "1efd90b6914741935178d1673479e1af1846092436792a5f720eaeb80f421879",
+   "note": "The grounds say \"dark brown overlaid […]\". The line keeps the years and both hedges.",
+   "rests_on": [
+    "wp:Description/p2/s1"
+   ]
+  },
+  {
+   "bird": "Haliaeetus leucocephalus",
+   "fact": "young1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A 1903 book says three years are needed “to perfect the white head and tail”.",
+   "key_sha256": "0b4feb472673ab66440b36be73161837797e6947bc05be078d682a4fc01b029e",
+   "note": "The grounds are Coues, Key to North American Birds, 1903: \"Three years are required to perfect the white head and tail\". The kind of source, the year and the quote all match.",
+   "rests_on": [
+    "plumage1"
+   ]
+  },
+  {
+   "bird": "Haliaeetus leucocephalus",
+   "fact": "hab1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It is found near big stretches of open water with plenty of food and old trees to nest in.",
+   "key_sha256": "5d76de3b2d74a385ecf6701d0798ec9074ef4ce69be54adbd64eb071c3119864",
+   "note": "The grounds say \"found near large […]\". The line is a plain restatement.",
+   "rests_on": [
+    "wp:lead/p1/s4"
+   ]
+  },
+  {
+   "bird": "Haliaeetus leucocephalus",
+   "fact": "hab2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Most nests found stood within 200 m of open water. The farthest on record, in Florida, was more than 3 km from it.",
+   "key_sha256": "218634b84729d73ed6cb1913133b52a221a598a1d2c7600a900d625dfe62e63f",
+   "note": "The grounds say \"Most nests have […] of open water\" and \"The greatest distance … was over 3 […]\". Both figures, the hedge and the place match.",
+   "rests_on": [
+    "wp:Habitat/p2/s10",
+    "wp:Habitat/p2/s11"
+   ]
+  },
+  {
+   "bird": "Haliaeetus leucocephalus",
+   "fact": "eat-fish",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Fish, of what nesting eagles eat: 56%",
+   "key_sha256": "c57fd13aeb4c62ad431e1fefe9a12196ff94480b9a8ea6ca5a4f814c1757f467",
+   "note": "The grounds say \"fish comprised 56 […]\" (pooled from 20 studies). The name and the figure match.",
+   "rests_on": [
+    "wp:Diet_and_feeding/p1/s3"
+   ]
+  },
+  {
+   "bird": "Haliaeetus leucocephalus",
+   "fact": "eat-birds",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Birds, of what nesting eagles eat: 28%",
+   "key_sha256": "009d4142a6aa6966e75a7418f0ec6a9b7d292f1ef4956d93035fc2301fd53007",
+   "note": "The grounds give \"birds 28%\" of the diet […]. The name and the figure match.",
+   "rests_on": [
+    "wp:Diet_and_feeding/p1/s3"
+   ]
+  },
+  {
+   "bird": "Haliaeetus leucocephalus",
+   "fact": "eat-mammals",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Mammals, of what nesting eagles eat: 14%",
+   "key_sha256": "bb84337c5ea4b5ad5848c67604434954f0f0cb021dd9a9be47b95806c7437a47",
+   "note": "The grounds give \"mammals 14%\" of the diet […]. The name and the figure match.",
+   "rests_on": [
+    "wp:Diet_and_feeding/p1/s3"
+   ]
+  },
+  {
+   "bird": "Haliaeetus leucocephalus",
+   "fact": "food1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It lives mainly on fish. Swooping down, it grabs one from the water in its talons.",
+   "key_sha256": "6faafcbfcd1913a5c6bb3899e3aeed0a8fa8ec74e9ac0ffcc4f6b0aaaf5c4037",
+   "note": "The grounds say \"subsists mainly on […]\". The line keeps \"mainly\".",
+   "rests_on": [
+    "wp:lead/p2/s1"
+   ]
+  },
+  {
+   "bird": "Haliaeetus leucocephalus",
+   "fact": "food2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Much of its food is carrion, or prey that it steals from other predators.",
+   "key_sha256": "9608aeb6dc887455bc1a5fd6fa0a9815d90aa1ceec56f296f8c68f6b51a32ab9",
+   "note": "The grounds say \"obtain much of […]\". The line keeps \"much\".",
+   "rests_on": [
+    "wp:Behavior_2/p2/s1"
+   ]
+  },
+  {
+   "bird": "Haliaeetus leucocephalus",
+   "fact": "food2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its prey takes in over 400 species. Of fish alone, at least 100 kinds have been recorded in what it eats.",
+   "key_sha256": "a1f4666c624e64af41c8ad5342e6bfafa16331114dd40e8e729598bbcd1c0dd9",
+   "note": "\"More than 400 […]\" and \"At least 100 […]\" match \"over 400\" and \"at least 100 kinds\".",
+   "rests_on": [
+    "wp:Diet_and_feeding/p1/s4",
+    "wp:Fish/p1/s3"
+   ]
+  },
+  {
+   "bird": "Haliaeetus leucocephalus",
+   "fact": "nest-deep",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "How deep an old nest may get: up to 4 m",
+   "key_sha256": "165431e654a3b1c993535f8e9991a4c7a2ec4eac61c8b3f1edadfe0a80c16b79",
+   "note": "\"used repeatedly over […]\": \"up to 4 m\" for an old nest keeps the hedge.",
+   "rests_on": [
+    "wp:Reproduction/p3/s3"
+   ]
+  },
+  {
+   "bird": "Haliaeetus leucocephalus",
+   "fact": "rec-deep",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "The largest nest on record: deep: 6.1 m",
+   "key_sha256": "9f9438427e609cc4901842e947467f241bdaf94e1315cd23e6dc1bb8e3e6a2f2",
+   "note": "\"The largest recorded nest... measured at... 6.1 m (20 […]\": the figure, unit and name match.",
+   "rests_on": [
+    "wp:Habitat/p3/s2"
+   ]
+  },
+  {
+   "bird": "Haliaeetus leucocephalus",
+   "fact": "rec-wide",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "The largest nest on record: wide: 2.9 m",
+   "key_sha256": "5534a766953df5840fcb1fe9bc159555f0d4d9880bc9a19619d2695c9e725378",
+   "note": "\"The largest recorded nest... measured at 2.9 […]\": the figure, unit and name match.",
+   "rests_on": [
+    "wp:Habitat/p3/s2"
+   ]
+  },
+  {
+   "bird": "Haliaeetus leucocephalus",
+   "fact": "nest1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "No bird in North America builds a larger nest. Used and added to over many years, it may end up as much as 2.5 m across and a metric ton in weight.",
+   "key_sha256": "5586eda956f1afa9287ac953e9e02fcb38a9b9d98dec34ab34eaede3aa74f3a3",
+   "note": "\"largest of any […]... 2.5 m across and weigh […]\": the hedge is kept.",
+   "rests_on": [
+    "wp:Reproduction/p3/s3"
+   ]
+  },
+  {
+   "bird": "Haliaeetus leucocephalus",
+   "fact": "nest1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A 1903 book: “generally placed high in a tall tree, often also on a cliff, bluff, or cutbank, rarely on level ground”.",
+   "key_sha256": "3488331a288a688476f4bd92600b831683f48aedeee9c5868a4f4520b0a171c5",
+   "note": "The quote matches the words of Coues, Key to North American Birds, 1903, which is a book of that year.",
+   "rests_on": [
+    "nest1"
+   ]
+  },
+  {
+   "bird": "Haliaeetus leucocephalus",
+   "fact": "eggs1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A year brings one to three eggs, typically two. Both parents take turns sitting on them, the female most of the time.",
+   "key_sha256": "2b72769d988f5386a3b32ab90a97587e8219ab5b9e722704ff0384858fd8b7c8",
+   "note": "\"between one and […]\" and \"Both... take turns incubating... the female does […]\" match the line.",
+   "rests_on": [
+    "wp:Reproduction/p4/s6",
+    "wp:Reproduction/p4/s13"
+   ]
+  },
+  {
+   "bird": "Haliaeetus leucocephalus",
+   "fact": "fly",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Speeds it reaches gliding and flapping: 56–70 km/h",
+   "key_sha256": "d869c735a9accbd1b9929cd3a29d772937a65753a5d71cb2e56a9860c5b8de2d",
+   "note": "\"It reaches speeds […]\": the span, unit and name match.",
+   "rests_on": [
+    "wp:Behavior/p1/s2"
+   ]
+  },
+  {
+   "bird": "Haliaeetus leucocephalus",
+   "fact": "dive",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Speed of its dive: 120–160 km/h",
+   "key_sha256": "d52ed063b84143dac302e0e9a5ac942ac69f2fe3d39eca34499d4dde61ee4919",
+   "note": "\"Its dive speed […]\": the span, unit and name match.",
+   "rests_on": [
+    "wp:Behavior/p1/s3"
+   ]
+  },
+  {
+   "bird": "Haliaeetus leucocephalus",
+   "fact": "steal1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Many steal by habit, above all in winter, when fish are less easy to get. Otters, herons and ospreys have all been recorded losing fish to them.",
+   "key_sha256": "347bcc58df629de499d745ee3f62d22b3a44bc59a3f58cde5c809a39b438cfd9",
+   "note": "\"Many bald eagles […]\" and \"recorded stealing fish from... ospreys, herons and […]\" carry the line; \"many\" and \"above all\" keep the hedges.",
+   "rests_on": [
+    "wp:Interspecific_predatory_relationships/p3/s6",
+    "wp:Interspecific_predatory_relationships/p3/s7"
+   ]
+  },
+  {
+   "bird": "Haliaeetus leucocephalus",
+   "fact": "steal1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A 1903 book calls it “a piratical parasite of the Osprey”.",
+   "key_sha256": "69fa7526523c8f69f170ceca3fe8e5c279b2906dddaedcfdf284cd9639f54d83",
+   "note": "The grounds give the words \"a piratical parasite of the Osprey\" from Coues, Key to North American Birds, 1903, p. 698, so the source is a book of 1903 as the line says.",
+   "rests_on": [
+    "habits1"
+   ]
+  },
+  {
+   "bird": "Haliaeetus leucocephalus",
+   "fact": "pair1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A pair is highly faithful: bald eagles generally mate for life.",
+   "key_sha256": "174b60ed588fab9ce35bdb86ed20a7a58db79ba04d8dbdd15e9cf315b7b57d66",
+   "note": "\"Bald eagles have […]\": the line keeps the hedge \"generally\".",
+   "rests_on": [
+    "wp:Reproduction/p1/s3"
+   ]
+  },
+  {
+   "bird": "Haliaeetus leucocephalus",
+   "fact": "pair1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In courtship flights the birds cartwheel: they fly high, lock their talons and fall freely, and let go just before they would hit the ground.",
+   "key_sha256": "58e7f35e76f96b9353d3a2d5dbdd7671146bceacd192acdece8fa7bd3a7d7b9e",
+   "note": "\"The flight includes […]\" carries every step the line gives.",
+   "rests_on": [
+    "wp:Reproduction/p1/s6",
+    "wp:Reproduction/p2/s1"
+   ]
+  },
+  {
+   "bird": "Haliaeetus leucocephalus",
+   "fact": "which",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book’s words name the whole continent, so the whole of North America is filled, as the map’s set draws it. Canada and the United States with Alaska are listed apart, under “Breeds”, for a sentence of Wikipedia’s.",
+   "key_sha256": "09f25bff659eaacf5b8cc2ef5d8320ff204bf87cd062f0e5f19dea4ee1bf3615",
+   "note": "The book's \"North America anywhere, common\" names the whole continent, and the legend shows Lives: North America and Breeds: United States (main part), Alaska, Canada for Wikipedia's \"the United States […]\". The line describes this as shown.",
+   "rests_on": [
+    "range2"
+   ]
+  },
+  {
+   "bird": "Haliaeetus leucocephalus",
+   "fact": "rng1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Most of Canada and of Alaska, the north of Mexico and all the contiguous United States lie within its range.",
+   "key_sha256": "c6e26bd670636d3cb68137bce2297f2baa0adc98147426e09def8b8747bc6106",
+   "note": "\"Its range includes […].\"",
+   "rests_on": [
+    "wp:lead/p1/s3"
+   ]
+  },
+  {
+   "bird": "Haliaeetus leucocephalus",
+   "fact": "rng2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Northern birds migrate. Southern birds stay all year on the territory where they breed.",
+   "key_sha256": "b6b54d5d7e51aac57faf90ca6289d2b7b5680a0aab77f52bc9ce1e92c40db3f8",
+   "note": "\"northern birds are […].\"",
+   "rests_on": [
+    "wp:Range/p1/s3"
+   ]
+  },
+  {
+   "bird": "Haliaeetus leucocephalus",
+   "fact": "rng3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Most of Canada’s live along the coast of British Columbia. One to two thousand spend November to February at Squamish there, drawn by spawning salmon.",
+   "key_sha256": "92dbc9e3fe534f044d449d0a9e7e19f173df7b9d184a92c6764ab7667440baa7",
+   "note": "\"The majority of […].\"",
+   "rests_on": [
+    "wp:Range/p2/s1",
+    "wp:Range/p2/s3",
+    "wp:Range/p2/s5"
+   ]
+  },
+  {
+   "bird": "Haliaeetus leucocephalus",
+   "fact": "pairs-then",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Nesting pairs, 48 contiguous states, 1950s: 412 pairs",
+   "key_sha256": "96c3effeafa081bc85eb6f5fd4a65890d885609c6f1452dd6f947494f7b2e80a",
+   "note": "\"by the 1950 […]\" gives the same number, unit and place; the name of the figure fits.",
+   "rests_on": [
+    "wp:Population_decline_and_recovery/p1/s4"
+   ]
+  },
+  {
+   "bird": "Haliaeetus leucocephalus",
+   "fact": "pairs-2006",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Breeding pairs the states reported, 2006: 9,789 pairs",
+   "key_sha256": "c95637f4d3a49f520904d78cae378e8b3d89464c10b5f35954f07d7fbe0d35fa",
+   "note": "\"The most recent […].\"",
+   "rests_on": [
+    "wp:Population_decline_and_recovery/p3/s5"
+   ]
+  },
+  {
+   "bird": "Haliaeetus leucocephalus",
+   "fact": "con1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "Around the middle of the 20th century several things hit it hard: thin eggshells put down to the pesticide DDT, the loss of places to live, and shooting.",
+   "key_sha256": "377e6040530041335e959a9a84d8aa86e925f6348c33a517086e148a86a35563",
+   "note": "Only DDT eggshell thinning is tied to \"severely affected in […]\". Habitat loss and shooting are only \"other factors in […]\", with no time given, so the line's dating of all three to mid-century goes beyond the grounds.",
+   "rests_on": [
+    "wp:Population_decline_and_recovery/p1/s1",
+    "wp:Population_decline_and_recovery/p1/s4"
+   ]
+  },
+  {
+   "bird": "Haliaeetus leucocephalus",
+   "fact": "con2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The United States banned DDT in 1972, and the eagles came back. Declared endangered there in 1967, the bird became “threatened” in 1995 and left the list in 2007.",
+   "key_sha256": "0139efd73171c0c17741e7a31b2f08b5fe318e007671ecfaa6fe5274a19fadcf",
+   "note": "Grounds: 'in 1972, DDT […]', 'the eagle population rebounded', 'declared an endangered […]', 'upgraded ... to \"threatened\" in […]'.",
+   "rests_on": [
+    "wp:Population_decline_and_recovery/p2/s4",
+    "wp:Population_decline_and_recovery/p3/s1",
+    "wp:Population_decline_and_recovery/p2/s3",
+    "wp:lead/p4/s3"
+   ]
+  },
+  {
+   "bird": "Haliaeetus leucocephalus",
+   "fact": "con2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In a 2022 study over half of the grown eagles in 38 U.S. states had lead poisoning, mainly from carcasses of animals that hunters shot.",
+   "key_sha256": "a1bc99cbe2944eadf5bab2db123bdbb679012d3e8ecbf7e2f8e239c2b9e0adcb",
+   "note": "Grounds: 'A study published […]' and 'The primary cause […]'. 'Mainly' matches 'primary cause'.",
+   "rests_on": [
+    "wp:Population_decline_and_recovery/p1/s9",
+    "wp:Population_decline_and_recovery/p1/s10"
+   ]
+  },
+  {
+   "bird": "Haliaeetus leucocephalus",
+   "fact": "ff1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In films and on television its call is often swapped for a Red-tailed Hawk’s, which is much louder and stronger.",
+   "key_sha256": "18c337a23f2245ce0c7f8ea63735da3a1302d9cdef0454418b2f1fc1159d3eee",
+   "note": "Grounds: 'the call of […]'. The hedge 'often' is kept.",
+   "rests_on": [
+    "wp:Popular_culture/p1/s2"
+   ]
+  },
+  {
+   "bird": "Haliaeetus leucocephalus",
+   "fact": "ff1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its own call is a string of weak, chirping whistles, a little like a gull’s call in rhythm.",
+   "key_sha256": "9d189b14a9240b79389dce5f2dcef500c2c486d120c6102c413d6b69a7389ea7",
+   "note": "Grounds: 'weak staccato, chirping whistles ... somewhat similar in […]'. 'A little like' keeps the hedge 'somewhat'.",
+   "rests_on": [
+    "wp:Description/p7/s1"
+   ]
+  },
+  {
+   "bird": "Haliaeetus leucocephalus",
+   "fact": "ff2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Benjamin Franklin disliked its ways: in 1784 he wrote to his daughter that he wished it had not been chosen to stand for the country, and that its moral character was bad.",
+   "key_sha256": "eff7cfb776d37765a4eab2d2844d4758da0073c95ee7394785eaefe4ff703933",
+   "note": "Grounds: 'letter written to […]' and 'He is a […]'.",
+   "rests_on": [
+    "wp:National_symbol_of_the_United_States/p4/s2",
+    "wp:National_symbol_of_the_United_States/p4/s3",
+    "wp:National_symbol_of_the_United_States/p5/s2",
+    "wp:National_symbol_of_the_United_States/p5/s3"
+   ]
+  },
+  {
+   "bird": "Haliaeetus leucocephalus",
+   "fact": "ff2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A popular legend has him backing the wild turkey instead; nothing shows he ever did so in public.",
+   "key_sha256": "a134ac001f84eab4db15219cba860bd53ae5c289b6a04f2f148fc48a981ad72b",
+   "note": "Grounds: 'Contrary to popular […]'.",
+   "rests_on": [
+    "wp:National_symbol_of_the_United_States/p4/s1"
+   ]
+  },
+  {
+   "bird": "Haliaeetus leucocephalus",
+   "fact": "ff3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It guards its nest fiercely, even from bears: a black bear that tried to climb to the nestlings is on record as knocked out of the tree.",
+   "key_sha256": "6f51ebd461ed0d967144e30244b6460d8d7a2875f9a86daab241d106cfcddace",
+   "note": "Grounds: 'will defend its […]' and 'recorded knocking a […]'.",
+   "rests_on": [
+    "wp:Longevity_and_mortality/p2/s9"
+   ]
+  },
+  {
+   "bird": "Haliaeetus leucocephalus",
+   "fact": "nam1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Carl Linnaeus described it in the 18th century in his work Systema Naturae, and named it Falco leucocephalus.",
+   "key_sha256": "22353c88463348b8a3b6a334b3538823a8ebba767cc4cf51859e67243afc4891",
+   "note": "Grounds: 'originally described by […]'.",
+   "rests_on": [
+    "wp:Taxonomy/p3/s1"
+   ]
+  },
+  {
+   "bird": "Haliaeetus leucocephalus",
+   "fact": "nam2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A 1903 book heads its account “White-headed Sea Eagle”. It adds “Bald Eagle” in quotation marks and, for the young, “Bird of Washington”.",
+   "key_sha256": "9c59464a3a56f69cc155f4b86e860330eeb9a88384b15e6f6b700ecacd125c7f",
+   "note": "Grounds: Coues, Key to North American Birds, 1903, which is a book of that year. It prints 'White-headed Sea Eagle. “Bald Eagle.” “Bird of Washington” (the young)'.",
+   "rests_on": [
+    "H:s"
+   ]
+  },
+  {
+   "bird": "Haliaeetus leucocephalus",
+   "fact": "note-1",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "From 20 studies of what nesting eagles ate, across the range. Other prey made up the last 2%.",
+   "key_sha256": "bf8743410bc8c64d006e122f6d774954e39a2646fc837a8d12ee18bff728a3a5",
+   "note": "Grounds: 'In 20 food […] ... nesting eagles ... other prey 2%'.",
+   "rests_on": [
+    "wp:Diet_and_feeding/p1/s3",
+    "wp:Diet_and_feeding/p1/s3",
+    "wp:Diet_and_feeding/p1/s3"
+   ]
+  },
+  {
+   "bird": "Haliaeetus leucocephalus",
+   "fact": "note-2",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "That record nest was a find of 1963, in Florida.",
+   "key_sha256": "a48da46d560f30361ae1fce691f494b23f3d0da712033c48d807fcfa77c1d7e7",
+   "note": "The grounds say \"The largest recorded […]\", which is exactly what the line states.",
+   "rests_on": [
+    "wp:Reproduction/p3/s3",
+    "wp:Habitat/p3/s2",
+    "wp:Habitat/p3/s2"
+   ]
+  },
+  {
+   "bird": "Haliaeetus leucocephalus",
+   "fact": "note-3",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "A dive is seldom straight down.",
+   "key_sha256": "013c67484d471bf0ab33de37f6e6ef48308ff036267bbc7e1f8105bffce1b587",
+   "note": "\"though it seldom […]\" is carried by \"seldom straight down\", and the hedge \"seldom\" is kept.",
+   "rests_on": [
+    "wp:Behavior/p1/s2",
+    "wp:Behavior/p1/s3"
+   ]
+  },
+  {
+   "bird": "Haliaeetus leucocephalus",
+   "fact": "note-4",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The whole continent is filled from a 1903 book that says “North America anywhere”; Canada and the United States with Alaska are marked “Breeds” for a sentence of Wikipedia’s. The first line below names less land: not all of Canada, of Alaska or of Mexico, and nothing of Greenland, Central America or the Caribbean.",
+   "key_sha256": "c439b06ace7b7f08faec1951cebced6f9cc8f36b549a661f6fc65842a01939e9",
+   "note": "The book's \"North America anywhere\" accounts for the whole-continent fill, and \"nests in every […]\" accounts for Breeds. \"most of Canada […] … northern Mexico\" does name less land and says nothing of Greenland, Central America or the Caribbean.",
+   "rests_on": [
+    "range2",
+    "wp:Range/p1/s5",
+    "wp:lead/p1/s3"
+   ]
+  },
+  {
+   "bird": "Haliaeetus leucocephalus",
+   "fact": "map-1",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “North America” (a continent of the map’s set; it holds: Aruba, Anguilla, Antigua and Barbuda, The Bahamas, Saint Barthélemy, Belize, Bermuda, Barbados, Canada, Costa Rica, Cuba, Curaçao, Cayman Islands, Dominica, Dominican Republic, Martinique, Guadeloupe, Grenada, Greenland, Guatemala, Honduras, Haiti, Jamaica, Saint Kitts and Nevis, Saint Lucia, Saint Martin, Mexico, Montserrat, Nicaragua, Caribbean Netherlands, Panama, Puerto Rico, El Salvador, Saint Pierre and Miquelon, Sint Maarten, Turks and Caicos Islands, Trinidad and Tobago, Alaska, United States (main part), Saint Vincent and the Grenadines, British Virgin Islands, United States Virgin Islands) is filled whole and listed under “Lives”, for these words of the book: “North America anywhere”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "da019bf21bf2d4090c2e126d66eabaa3d93251046114e6ccd810e6ba90785dc7",
+   "note": "Coues (1903) writes \"North America anywhere, common\": this names the area itself and says the bird is found there, which fits the legend word \"Lives\". Under the rule the whole area is filled.",
+   "rests_on": [
+    "range2"
+   ]
+  },
+  {
+   "bird": "Haliaeetus leucocephalus",
+   "fact": "map-2",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the areas “United States (main part)”, “Alaska” and “Canada” are filled and listed under “Breeds”, for these words of Wikipedia’s: “the United States and Canada”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "a9656220253bf20974994751a7eb8743d1852f5b51c0381a27fdda40a7a4c7e4",
+   "note": "\"the species nests […]\" says it breeds there, with no hedge. \"Continental state\" covers both the main part and Alaska. The sentence speaks of Canada's provinces, not its territories, but it does name Canada as a breeding land.",
+   "rests_on": [
+    "wp:Range/p1/s5"
+   ]
+  },
+  {
+   "bird": "Haliaeetus leucocephalus",
+   "fact": "status-read-1",
+   "kind": "status",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wikidata gives this bird the Red List status “least concern” (from the Red List’s edition of 2021). The sentence of Wikipedia’s given as the ground states no other Red List status of the bird, and no newer year for its Red List status: the page need not show it beside Wikidata’s.",
+   "key_sha256": "c6419200f3aa0d0ee3a1035b964aec73b998f839c5491f608a50152234b44c4a",
+   "note": "The sentence states \"least-concern\" on the IUCN […], the same status, and gives no year.",
+   "rests_on": [
+    "wp:Population_decline_and_recovery/p4/s4"
+   ]
+  },
+  {
+   "bird": "Haliaeetus leucocephalus",
+   "fact": "status-read-2",
+   "kind": "status",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wikidata gives this bird the Red List status “least concern” (from the Red List’s edition of 2021). The sentence of Wikipedia’s given as the ground states no other Red List status of the bird, and no newer year for its Red List status: the page need not show it beside Wikidata’s.",
+   "key_sha256": "f783fddfb771a4fb9723da69997c6a168ea49e880258bcb581a48cab5aac432e",
+   "note": "The words \"endangered\", \"threatened\" and \"removed from […]\" refer to the US list, not the IUCN Red List.",
+   "rests_on": [
+    "wp:lead/p4/s3"
+   ]
+  },
+  {
+   "bird": "Haliaeetus leucocephalus",
+   "fact": "status-read-3",
+   "kind": "status",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wikidata gives this bird the Red List status “least concern” (from the Red List’s edition of 2021). The sentence of Wikipedia’s given as the ground states no other Red List status of the bird, and no newer year for its Red List status: the page need not show it beside Wikidata’s.",
+   "key_sha256": "7352c7f0899701f533fa6fb1ea2955cef3211fcdf9ab376b7a5c840a78d8ac90",
+   "note": "\"declared an endangered […]\" is a national status, not a Red List status.",
+   "rests_on": [
+    "wp:Population_decline_and_recovery/p2/s3"
+   ]
+  },
+  {
+   "bird": "Haliaeetus leucocephalus",
+   "fact": "status-read-4",
+   "kind": "status",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wikidata gives this bird the Red List status “least concern” (from the Red List’s edition of 2021). The sentence of Wikipedia’s given as the ground states no other Red List status of the bird, and no newer year for its Red List status: the page need not show it beside Wikidata’s.",
+   "key_sha256": "1dd6985362415f7b62a0ce22eb0eccbefdb4771f5808fb7f0d0b865060a973ab",
+   "note": "The reclassification on \"the U.S […]\" is a national listing, not a Red List status.",
+   "rests_on": [
+    "wp:Population_decline_and_recovery/p4/s1"
+   ]
+  },
+  {
+   "bird": "Haliaeetus leucocephalus",
+   "fact": "status-read-5",
+   "kind": "status",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wikidata gives this bird the Red List status “least concern” (from the Red List’s edition of 2021). The sentence of Wikipedia’s given as the ground states no other Red List status of the bird, and no newer year for its Red List status: the page need not show it beside Wikidata’s.",
+   "key_sha256": "0b6c737ca3ef4ad9c39ab494dadcb70220600338ad1b00a7f2572737d6461541",
+   "note": "The 1999 proposal to remove the bird from the US \"List of Endangered […]\" concerns a national list, not the Red List.",
+   "rests_on": [
+    "wp:Population_decline_and_recovery/p4/s2"
+   ]
+  },
+  {
+   "bird": "Haliaeetus leucocephalus",
+   "fact": "status-read-6",
+   "kind": "status",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wikidata gives this bird the Red List status “least concern” (from the Red List’s edition of 2021). The sentence of Wikipedia’s given as the ground states no other Red List status of the bird, and no newer year for its Red List status: the page need not show it beside Wikidata’s.",
+   "key_sha256": "523ae354a987f9e38094c1819d7ea1e002a7be4822497812b5260caeb1ae0af4",
+   "note": "\"It was de […]\" is a removal from a national list, not a Red List status. The sentence states no other Red List status and no newer year for one.",
+   "rests_on": [
+    "wp:Population_decline_and_recovery/p4/s3"
+   ]
+  },
+  {
+   "bird": "Haliaeetus leucocephalus",
+   "fact": "status-read-7",
+   "kind": "status",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wikidata gives this bird the Red List status “least concern” (from the Red List’s edition of 2021). The sentence of Wikipedia’s given as the ground states no other Red List status of the bird, and no newer year for its Red List status: the page need not show it beside Wikidata’s.",
+   "key_sha256": "2f8081de5fa9501e38c517f25f3217d38fb646dd2a41e04a3b0ab7a10a8d4c36",
+   "note": "The sentence is about Arctic foxes taking nestlings on Amchitka Island. It states no Red List status at all.",
+   "rests_on": [
+    "wp:Longevity_and_mortality/p2/s8"
+   ]
+  },
+  {
+   "bird": "Haliaeetus leucocephalus",
+   "fact": "label-1",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "The white-headed national bird",
+   "key_sha256": "1c3b725b0a00048c9ce3728605c157dc57bf46c8049ed4de713afad785cf7893",
+   "note": "The grounds carry both parts of the title: \"the national bird […] the name deriving from \"white-headed\"; the plumage line gives the adult a \"white head\".",
+   "rests_on": [
+    "wp:lead/p4/s1",
+    "habits1",
+    "wp:lead/p3/s1",
+    "wp:National_symbol_of_the_United_States/p1/s2",
+    "wp:National_symbol_of_the_United_States/p2/s2",
+    "wp:National_symbol_of_the_United_States/p1/s3",
+    "wp:Role_in_Native_American_culture/p1/s1",
+    "cap475"
+   ]
+  },
+  {
+   "bird": "Haliaeetus leucocephalus",
+   "fact": "label-2",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Size and look",
+   "key_sha256": "a25217d4d15083d44ad3d7093df3af516bb9d6bf39446bdd1484ffbaae592656",
+   "note": "Everything under the title is body length, wingspan, mass, plumage and the sexes' sizes, so \"Size and look\" claims nothing beyond them.",
+   "rests_on": [
+    "wp:Description/p4/s1",
+    "wp:Description/p4/s2",
+    "wp:Description/p4/s2",
+    "wp:lead/p3/s3",
+    "wp:Description/p1/s1",
+    "wp:Description/p6/s1",
+    "wp:Description/p2/s1",
+    "plumage1"
+   ]
+  },
+  {
+   "bird": "Haliaeetus leucocephalus",
+   "fact": "label-3",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Eggs in a clutch",
+   "key_sha256": "2ead01349ae8c7805c7777d42b52bffde052a5db589fcf0fd39f81bec579179b",
+   "note": "The figure is \"eggs usually two\", which is the number of eggs laid at a time, so \"Eggs in a clutch\" fits it.",
+   "rests_on": [
+    "nest1"
+   ]
+  },
+  {
+   "bird": "Haliaeetus leucocephalus",
+   "fact": "label-4",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "A 1903 book’s words.",
+   "key_sha256": "d2e259670a58bca647255509178c3ee812d82bc23dec3d2f2f72f7b0a1a9ec2c",
+   "note": "The words \"eggs usually two\" are quoted from Coues, Key to North American Birds, vol. 2, 1903, p. 698, so \"A 1903 book's words\" names the right kind of source and year.",
+   "rests_on": [
+    "nest1"
+   ]
+  },
+  {
+   "bird": "Haliaeetus leucocephalus",
+   "fact": "label-5",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the game card, the nest is:",
+   "key_sha256": "dc6d69fc33b5a0e66cc8506d72ef0e126b0579e03ea4458895a737579b16c1cf",
+   "note": "The game card prints \"nest: platform\", and the page shows \"platform\" under these words.",
+   "rests_on": [
+    "card:nest"
+   ]
+  },
+  {
+   "bird": "Haliaeetus leucocephalus",
+   "fact": "con1",
+   "kind": "say",
+   "round": "602",
+   "verdict": "true",
+   "line": "Around the middle of the 20th century several things hit it hard, among them thin eggshells put down to the pesticide DDT. The loss of places to live and shooting also cut its numbers.",
+   "key_sha256": "7bea741a7efa4e8fbdd4bedd7e74921a8856d58717dfdee8731cd3b5897a89d1",
+   "note": "The grounds carry each part of the line. 'Severely affected in […]' covers the first sentence, and 'other factors ... were a widespread […]' covers the second, which adds no time or cause.",
+   "rests_on": [
+    "wp:Population_decline_and_recovery/p1/s1",
+    "wp:Population_decline_and_recovery/p1/s4"
+   ]
+  },
+  {
+   "bird": "Haliaeetus leucocephalus",
+   "fact": "note-4",
+   "kind": "note",
+   "round": "603",
+   "verdict": "true",
+   "line": "The whole continent is filled from a 1903 book that says “North America anywhere”; Canada and the United States with Alaska are marked “Breeds” for a sentence of Wikipedia’s. The first line below names less land: only most of Canada and of Alaska, of Mexico only the north, and nothing of Greenland, Central America or the Caribbean.",
+   "key_sha256": "1e21705f751bc51b4ae7b1b78930f960992a502947770acd29121098e74c195c",
+   "note": "Coues's 1903 Key to North American Birds says “North America anywhere”, which matches the Lives fill. “Nests in every […]” matches the Breeds marks for Canada, Alaska and the main United States, and the range sentence (“most of Canada […]”) does name less land, with no Greenland, Central America or Caribbean.",
+   "rests_on": [
+    "range2",
+    "wp:Range/p1/s5",
+    "wp:lead/p1/s3"
+   ]
+  },
+  {
+   "bird": "Haliaeetus leucocephalus",
+   "fact": "lead3",
+   "kind": "say",
+   "round": "623",
+   "verdict": "true",
+   "line": "As the country’s symbol it stands out on seals and logos, on coins and on postage stamps, and on other things of the federal government.",
+   "key_sha256": "5a2a2b15fbe9dbb6c7cf8c9977b848abaaf1c8236843ae0ca1546f7b01cd5469",
+   "note": "The grounds say that \"as the national […], [it] is prominent in […]\"; the line keeps all of this and adds nothing.",
+   "rests_on": [
+    "wp:Cultural_significance/p1/s1"
+   ]
+  },
+  {
+   "bird": "Haliaeetus leucocephalus",
+   "fact": "ff2",
+   "kind": "say",
+   "round": "623",
+   "verdict": "doubt",
+   "line": "The arms of the Philippines show it as well, from the time when that country was a territory under the United States; the eagle is not a native bird there.",
+   "key_sha256": "54faeb69419550ffae0d423fd6b9093fb1318ff64f4cfa4a99280b4a029605d0",
+   "note": "The source says the eagle in the arms \"represents its former […]\". The line's \"from the time when\" can be read as a time claim, that the arms have shown it since that period, which the grounds do not state. \"Not native\" is carried.",
+   "rests_on": [
+    "wp:Cultural_significance/p2/s1"
+   ]
+  },
+  {
+   "bird": "Haliaeetus leucocephalus",
+   "fact": "label-1",
+   "kind": "label",
+   "round": "623",
+   "verdict": "true",
+   "line": "The white-headed national bird",
+   "key_sha256": "21cac3324de15caf17aeac2cf5aa9913fcc1ab5449fc93909c6b44c7733390b0",
+   "note": "The grounds say it \"is the national […] that its name \"derives from […]'\". The 1903 book's caption \"White-headed Eagle\" also supports \"white-headed\".",
+   "rests_on": [
+    "wp:lead/p4/s1",
+    "habits1",
+    "wp:lead/p3/s1",
+    "wp:Cultural_significance/p1/s1",
+    "wp:Role_in_Native_American_culture/p1/s1",
+    "cap475"
+   ]
+  },
+  {
+   "bird": "Haliaeetus leucocephalus",
+   "fact": "ff2",
+   "kind": "say",
+   "round": "624",
+   "verdict": "true",
+   "line": "The arms of the Philippines show it as well: there it stands for that country’s past as a territory under the United States. The eagle is not a native bird there.",
+   "key_sha256": "d692b112d40ee07de6ed5b57ca4c7cbf2d06af45e230048552dbe436bcb08744",
+   "note": "The grounds say \"displayed in the […].\" The line says the same and adds nothing.",
+   "rests_on": [
+    "wp:Cultural_significance/p2/s1"
+   ]
+  }
+ ]
+}

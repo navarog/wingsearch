@@ -1,0 +1,889 @@
+{
+ "about": "A second reader’s verdict on every line, note, title and name of a page in sections. Each reading is held to the very words read: “key_sha256” is the SHA-256 of the line, then “ ⟵ ”, then the words it rests on joined by “ ¦ ” (sections.reading_key); the generator makes those words anew from the pinned sources and looks the hash up. “rests_on” names where those words stand. The grounds themselves are not kept (they may be sentences of Wikipedia’s); a reader’s note is kept with any row of five words or more of such a sentence cut short. Written by tools/sections_readings.py.",
+ "readings": [
+  {
+   "bird": "Progne subis",
+   "fact": "lead1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In many places people put up houses for purple martins, or hang up hollow gourds. In the east the birds depend on such homes almost entirely.",
+   "key_sha256": "4c2ecdc61d489b2e97eae15ca192c4e0b4dad288621593dd3ffdd076601d68a3",
+   "note": "The source says \"In many places […].\" The line keeps the \"almost entirely\" hedge and ties it to the east.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s4"
+   ]
+  },
+  {
+   "bird": "Progne subis",
+   "fact": "lead1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A 1903 book has it breed in the East usually “in boxes provided for its accommodation”, in the West “in holes in trees”.",
+   "key_sha256": "82c2b18cd08197083dc47b6a82539597f0d5455837940d2e3469c4ab63a78f51",
+   "note": "Coues 1903, p. 356: \"usually in the East in boxes provided for its accommodation, in the West in holes in trees\". The year, the kind of source, the quotes and the \"usually\" all match.",
+   "rests_on": [
+    "nest2"
+   ]
+  },
+  {
+   "bird": "Progne subis",
+   "fact": "lead3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Before colonial times the Cherokee were known to hang hollowed gourds on posts and wooden snags, so that the birds would nest there and feed their young on insects that would otherwise eat the crops.",
+   "key_sha256": "4317ebcd9ea4ab20c8a784ba56eae646889d354be234abb26e56e7cc480bb0c6",
+   "note": "The sources say the Cherokee \"hollowed out gourds […]\", so that the birds would nest and \"feed thousands of […]\". The line only leaves out the number.",
+   "rests_on": [
+    "wp:Relationship_with_humans/p2/s1",
+    "wp:Relationship_with_humans/p2/s2"
+   ]
+  },
+  {
+   "bird": "Progne subis",
+   "fact": "len",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "How long, on average: 20 cm",
+   "key_sha256": "87bf4d5f5e45abbe48bc5aa68377c76b3161e89044548148eb3109333367d969",
+   "note": "The sentence gives \"an average length […]\", and the name \"How long, on average\" matches it.",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Progne subis",
+   "fact": "span",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wings spread: up to 38 cm",
+   "key_sha256": "5499507153cc202abf11b508d5ece2a41f9533244708796720ff1e553dbd97d1",
+   "note": "The sentence gives \"a wingspan of […]\". The figure, the unit and the \"up to\" are all kept, and it is the wingspan.",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Progne subis",
+   "fact": "size1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It is North America’s largest swallow.",
+   "key_sha256": "a1f179b99eedc20f11742703db581a04720aaa31d1aaf403506286953a37273d",
+   "note": "The source says \"It is the […].\"",
+   "rests_on": [
+    "wp:lead/p1/s2"
+   ]
+  },
+  {
+   "bird": "Progne subis",
+   "fact": "look1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The grown male is black all over with a steel-blue gloss; no other swallow of North America is coloured so. The female is dark above, with some of that gloss, and paler below.",
+   "key_sha256": "8066ae35166f909f24ab65d17c8606752ab213b74a92fae5a6d4ccb0793223d3",
+   "note": "The sources say \"Adult males are […]\" and \"Adult females are […].\" The line says the same.",
+   "rests_on": [
+    "wp:Description/p3/s2",
+    "wp:Description/p3/s3"
+   ]
+  },
+  {
+   "bird": "Progne subis",
+   "fact": "look1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A 1903 book calls the male “intense lustrous steel-blue”, and the female dark greyish-brown, glossed with steel-blue on the back and head.",
+   "key_sha256": "e5065cc0edb35d39e1ef2b8dccdb3fbd6cff96dcd4ac808ac31ab6e431659b9c",
+   "note": "Coues 1903 has the male as \"Intense lustrous steel-blue\" and the female as \"Dark grayish-brown, glossed on back and head with steel-blue\". The line matches both.",
+   "rests_on": [
+    "look",
+    "hen"
+   ]
+  },
+  {
+   "bird": "Progne subis",
+   "fact": "hab1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "It breeds in open country. In the east it typically breeds in colonies close to people, even inside towns and cities.",
+   "key_sha256": "313f6a489c5d2d081780d7c8e56546992a91145c5beb5b9b699fe29576167de3",
+   "note": "The grounds say \"this subspecies typically […]\", but they never name which subspecies is meant. They only follow a sentence about the east, so it is unclear that \"In the east it\" is carried. The \"open areas\" part is fine.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s2",
+    "wp:Distribution_and_habitat/p1/s4",
+    "wp:Distribution_and_habitat/p1/s5"
+   ]
+  },
+  {
+   "bird": "Progne subis",
+   "fact": "hab1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Where nobody offers a place to nest, it is usually missing.",
+   "key_sha256": "dbc0c49098b883f09a01c01a8295425a36a4d2fa0d3dad3df1aff4890d67d328",
+   "note": "The source says \"they are usually […]\", and the line keeps the \"usually\" hedge.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s6"
+   ]
+  },
+  {
+   "bird": "Progne subis",
+   "fact": "hab2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Birds of the west often use natural hollows, such as an old woodpecker hole in a tree or in a saguaro cactus.",
+   "key_sha256": "78d0e65021bb6b826769f214bdb0e158602863fbbba75e62dbef9caaac521c1d",
+   "note": "The source says 'Western birds often […]'. The line keeps 'often' and the examples.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s7"
+   ]
+  },
+  {
+   "bird": "Progne subis",
+   "fact": "food1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It feeds mainly by “hawking”: it catches insects in the air as it flies.",
+   "key_sha256": "397eace31a62c52611b630ff709c6d25bd3b0525af03ccb311510831dd1675cf",
+   "note": "The source says it is 'primarily feed by […]'. 'Mainly' keeps 'primarily'.",
+   "rests_on": [
+    "wp:Food_and_feeding/p1/s1"
+   ]
+  },
+  {
+   "bird": "Progne subis",
+   "fact": "food2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Many people think it eats lots of mosquitoes. But it usually flies fairly high, so they are no large part of its food.",
+   "key_sha256": "c8c31cd27219e9e86e40c41b46b1a41fd8c712d2a92a3d28e140979112a9526b",
+   "note": "The source says 'usually fly relatively […]'. The line keeps 'usually' and the popular-opinion contrast.",
+   "rests_on": [
+    "wp:Food_and_feeding/p1/s4"
+   ]
+  },
+  {
+   "bird": "Progne subis",
+   "fact": "food2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A study published in 2015 points to another food: invasive fire ants, which may be a significant share of what it eats.",
+   "key_sha256": "2f7b891d6fcc9974a38421cbdda1061ba417f2a960f9eb518e88d410c622b508",
+   "note": "The source says 'Research published in 2015 ... does indicate that […]'. The line keeps the year and the 'may'. 'A study' for 'research' is a plain rendering.",
+   "rests_on": [
+    "wp:Food_and_feeding/p1/s5"
+   ]
+  },
+  {
+   "bird": "Progne subis",
+   "fact": "clutch",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "Eggs in a clutch: 4–6 eggs",
+   "key_sha256": "319e4782a7ea63fd168296fde2ccd1e9c673f7048d895335b458372ae1dcafcf",
+   "note": "The source says 'The average clutch […]'. The figure drops 'average', so it can be read as the full range of clutch sizes.",
+   "rests_on": [
+    "wp:Breeding/p2/s2"
+   ]
+  },
+  {
+   "bird": "Progne subis",
+   "fact": "incub",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Days the eggs are sat on: 15–16 days",
+   "key_sha256": "d645002f03e1bf95086b84cfee9f3a50dcc809c284edc3227e5278cad2d949eb",
+   "note": "The source says 'Incubation lasts 15 […]'. The figure and unit match, and the name fits incubation.",
+   "rests_on": [
+    "wp:Breeding/p2/s4"
+   ]
+  },
+  {
+   "bird": "Progne subis",
+   "fact": "fledge",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Days in the nest after hatching: 26–32 days",
+   "key_sha256": "7ff12f5e24a7dae1f0f09389c310d9eaa08f662600f8e59ea4658b691470d551",
+   "note": "The source says 'Fledging, when the […]'. That is the time in the nest after hatching, so the name and figure match.",
+   "rests_on": [
+    "wp:Breeding/p2/s6"
+   ]
+  },
+  {
+   "bird": "Progne subis",
+   "fact": "eggs1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The female lays an egg a day. Sitting starts once the last egg but one is laid; she does most of it, and the male helps some.",
+   "key_sha256": "bab73e8d095b9857b6348fcecea6b0a2eaf8aae1a6b76df7cccfd0a24cf50189",
+   "note": "The sources say 'one egg a day', 'incubation begins when […] ... egg is laid' and 'female is the […]'. The line follows all three faithfully.",
+   "rests_on": [
+    "wp:Breeding/p2/s3",
+    "wp:Breeding/p2/s4"
+   ]
+  },
+  {
+   "bird": "Progne subis",
+   "fact": "nest1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The nest lies inside the hole and looks rather flat. It has three main layers: a base, usually of mud, twigs and small pebbles; then grasses and finer twigs; and a small hollow for the eggs, usually lined with green leaves.",
+   "key_sha256": "ea6dd30f5ce688fd072146538dda27535fb1f85d6402441a594d9fc3478ed036",
+   "note": "The sources say 'somewhat flat appearance' and 'primarily three levels'. They give a foundation 'usually made up […]', then 'grasses, finer smaller twigs', then a 'small compression […]'. The line keeps the hedges and adds nothing.",
+   "rests_on": [
+    "wp:Breeding/p1/s5",
+    "wp:Breeding/p1/s6"
+   ]
+  },
+  {
+   "bird": "Progne subis",
+   "fact": "care1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It is generally known to raise just one brood. Both parents go on caring for the young for up to one month after these leave the nest.",
+   "key_sha256": "c99f6159fe912eafeb4a99096cfa49826472feac3410ccd1644faed7bbdbaecc",
+   "note": "The sources say 'generally known to […]' and 'care from both […]'. The line keeps 'generally' and 'up to'.",
+   "rests_on": [
+    "wp:Breeding/p2/s1",
+    "wp:Breeding/p2/s7"
+   ]
+  },
+  {
+   "bird": "Progne subis",
+   "fact": "fly1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It is known for speed and agility, and for its way of flying: quick flapping mixed with glides.",
+   "key_sha256": "3886d8d65c8cea9195a9a068b4265552c9c65cd605d028286dd3c9a72803fe9e",
+   "note": "The line matches \"known for their […]\".",
+   "rests_on": [
+    "wp:lead/p2/s1"
+   ]
+  },
+  {
+   "bird": "Progne subis",
+   "fact": "voice1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It is quite a vocal bird, known to croak, rattle, chortle and chirp.",
+   "key_sha256": "ac50663504943e3f612305c0f798863de171aa34b1a7610bea25aaee3a3f3574",
+   "note": "The line matches \"quite vocal\" and \"known to chirp […]\".",
+   "rests_on": [
+    "wp:Description/p4/s1",
+    "wp:Description/p4/s2"
+   ]
+  },
+  {
+   "bird": "Progne subis",
+   "fact": "flock1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Outside the breeding time martins gather in large flocks, and great numbers roost in one place.",
+   "key_sha256": "76767d3293d92487806e7dba9a44423f84c82ce3960e0ffdaf9bbe67584f2114",
+   "note": "\"When not breeding […]\" carries this. \"In one place\" is a plain reading of \"roost together\".",
+   "rests_on": [
+    "wp:Migration/p3/s4"
+   ]
+  },
+  {
+   "bird": "Progne subis",
+   "fact": "which",
+   "kind": "say",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "The United States is filled without Alaska and Hawaii, and “British Provinces” is drawn as Canada: the site’s own match of an old name. The book does not say where in South America the bird winters; the continent is filled whole.",
+   "key_sha256": "a6b6331406e864ffdc25285bc8c6253a91a9ad405436dd991e316c2218748383",
+   "note": "The grounds say only \"United States (main part)\" and never say that Alaska and Hawaii are left out, so \"without Alaska and Hawaii\" may say more than they show. The rest is carried: \"British Provinces\" is matched to Canada, and the book's \"winters extralimital, in S. Am.\" is filled as South America whole.",
+   "rests_on": [
+    "nest2"
+   ]
+  },
+  {
+   "bird": "Progne subis",
+   "fact": "rng1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It breeds in south-eastern Canada and across the east of the United States, and also in New Mexico, Arizona, Baja California and the coastal part of the Pacific Northwest.",
+   "key_sha256": "e634974eb1a0deb819dfa169cbd4fad8e5fcd0dd153613a2ff28fdaa8e9c6076",
+   "note": "The line matches \"eastern United States […]\".",
+   "rests_on": [
+    "wp:lead/p1/s3"
+   ]
+  },
+  {
+   "bird": "Progne subis",
+   "fact": "rng2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "For the winter it flies to South America: to the Amazon basin, to Bolivia, Brazil and parts of Peru. Its winter range reaches into Ecuador.",
+   "key_sha256": "0f33a9c123df7461fa852d97107dad43ff1e54f651e154e4d0f5db1ec1ebc501",
+   "note": "The line rests on \"Amazon basin in winter\", \"Wintering in Brazil […]\" and \"winter range extends […]\". \"South America\" only sums up the places named, and the hedge \"parts of Peru\" is kept.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s8",
+    "wp:Migration/p1/s1",
+    "wp:Distribution_and_habitat/p1/s9"
+   ]
+  },
+  {
+   "bird": "Progne subis",
+   "fact": "rng3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "It comes north in stages. Southern places such as Texas and Florida see arrivals in January. The north of the United States follows in April; Canada’s birds can be as late as May.",
+   "key_sha256": "67e54ecaca35b2cd1440a2e8c8347004435ec58a009b11c69fa4b559a44d6f67",
+   "note": "The source says \"somewhat staggered\". \"It comes north in stages\" drops the hedge \"somewhat\". The dates and places match.",
+   "rests_on": [
+    "wp:Migration/p1/s2"
+   ]
+  },
+  {
+   "bird": "Progne subis",
+   "fact": "con1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In the twentieth century its numbers crashed badly. The crash is widely linked to the European starling, which was released in North America and spread there.",
+   "key_sha256": "73dd9a19454fce9531191b9991bd1eaea6357fe24cc2e2ffd9ccee132df3ff9f",
+   "note": "The line matches \"severe population crash […]\", and the hedge \"widely linked\" is kept.",
+   "rests_on": [
+    "wp:Conservation_status/p1/s1"
+   ]
+  },
+  {
+   "bird": "Progne subis",
+   "fact": "con1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A 1903 book could still call it “abundant and generally distributed”.",
+   "key_sha256": "467779c8083d60b26a34e904f367decfe907efbf231c0738027f8cfa8e10d0a8",
+   "note": "The ground is Coues, Key to North American Birds, 1903, p. 356, which says \"abundant and generally distributed\". The source is rightly named as a 1903 book.",
+   "rests_on": [
+    "nest2"
+   ]
+  },
+  {
+   "bird": "Progne subis",
+   "fact": "con2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "House sparrows and starlings nest in holes too. They rival martins for nest holes, and a martin house that nobody watches is often taken over by these more aggressive birds.",
+   "key_sha256": "623235b76546b62edba3a6a88e1fb27b6b6a315014babc60d39bb92207e44684",
+   "note": "The line rests on \"European starlings and […]\" and \"unmonitored purple martin […]\". The hedge \"often\" is kept.",
+   "rests_on": [
+    "wp:Relationship_with_humans/p3/s1",
+    "wp:Relationship_with_humans/p3/s2",
+    "wp:Conservation_status/p1/s2"
+   ]
+  },
+  {
+   "bird": "Progne subis",
+   "fact": "con3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Nearly all the martins of the east nest only in man-made gourds and ‘condo’ units that human “landlords” put up, and this practice is in steady decline.",
+   "key_sha256": "1dcc0c2e8f534361b0843f447c0e2c1d1c633047eeaa115383c603f3546a436f",
+   "note": "Matches 'Nearly all eastern […]'.",
+   "rests_on": [
+    "wp:Conservation_status/p2/s2"
+   ]
+  },
+  {
+   "bird": "Progne subis",
+   "fact": "con3b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In one study almost 90% of the landlords were aged 50 or more; younger people had neither the same enthusiasm nor the means to house martins.",
+   "key_sha256": "c423586a19214a093de4495c3b5c7a9e7cf425d08fef0a601cb7929d37975775",
+   "note": "Matches 'One study found […] lacked 'the same enthusiasm […]'.",
+   "rests_on": [
+    "wp:Conservation_status/p2/s3"
+   ]
+  },
+  {
+   "bird": "Progne subis",
+   "fact": "ff1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The flocks can be so huge that weather radar picks them up: as the birds leave a roost to feed, they show on Doppler radar as rings.",
+   "key_sha256": "fda830b8e4f61028cc856ee6c354f3252fe7ca9f1ed485da68a053f00da5eec9",
+   "note": "Matches 'flocks can be […]'.",
+   "rests_on": [
+    "wp:Migration/p4/s1"
+   ]
+  },
+  {
+   "bird": "Progne subis",
+   "fact": "ff1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A “roost ring” begins small and gets bigger as the birds spread out, until it disappears.",
+   "key_sha256": "7cfa37ff6f1206b562a2f801f1f67e53486f8472b9881b26147eca7bb959f2c3",
+   "note": "Matches 'Referred to as […]'.",
+   "rests_on": [
+    "wp:Migration/p4/s2"
+   ]
+  },
+  {
+   "bird": "Progne subis",
+   "fact": "ff2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Coming in to its nest site, a purple martin will dive out of the sky at great speed with wings tucked, much as a peregrine falcon does when it hunts smaller birds.",
+   "key_sha256": "b02e0bce79dfde729faa65c884f2b1bfad183ddfc0e2d709da038eacdd1eed53",
+   "note": "Matches 'dive from the […]'.",
+   "rests_on": [
+    "wp:lead/p2/s2"
+   ]
+  },
+  {
+   "bird": "Progne subis",
+   "fact": "ff3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Recordings of its song are sold, to draw martins to bird houses that have only just been set up.",
+   "key_sha256": "209563ab4d29dbc24ddc0dc960429cecac6602da850a26f6835371fb17ae7c20",
+   "note": "Matches 'Recordings of purple […]'.",
+   "rests_on": [
+    "wp:Description/p4/s5"
+   ]
+  },
+  {
+   "bird": "Progne subis",
+   "fact": "nam1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In 1750 George Edwards, an English naturalist, pictured and described the bird in a book and called it “The Great American Martin”.",
+   "key_sha256": "c0676e52e49441832f551c174706f7ca843c8fd833c2c340a452938aec998f29",
+   "note": "Matches 'In 1750 the […]' in his A Natural […], and 'The Great American Martin'.",
+   "rests_on": [
+    "wp:Taxonomy/p1/s1",
+    "wp:Taxonomy/p1/s2"
+   ]
+  },
+  {
+   "bird": "Progne subis",
+   "fact": "nam3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Progne is a name from Greek myth: Progne, or Procne, a king’s daughter, was changed into a swallow.",
+   "key_sha256": "54ab46b6246794cef8d84c198d298cd6357e67dc8315219909e3519bbf97cf40",
+   "note": "Matches 'Progne is from […]' and 'Progne or Procne […]'.",
+   "rests_on": [
+    "wp:Taxonomy/p2/s2",
+    "wp:Taxonomy/p2/s3"
+   ]
+  },
+  {
+   "bird": "Progne subis",
+   "fact": "nam4",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Subis is Latin. Nigidius Figulus, a Roman author, wrote of a bird so named that could break the eggs of eagles. This bird may have got the name because it is aggressive to birds of prey when nesting.",
+   "key_sha256": "eebcd12bf849634b83e864fea470b3aebe4257954af6607e063968d928aba8e6",
+   "note": "Matches 'subis is Latin […]'; the hedge 'may have been applied' is kept.",
+   "rests_on": [
+    "wp:Taxonomy/p2/s4",
+    "wp:Taxonomy/p2/s5"
+   ]
+  },
+  {
+   "bird": "Progne subis",
+   "fact": "nam4b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A 1903 book gives less: subis is Latin, the “name of an unknown bird”.",
+   "key_sha256": "897a0e85866617ef143332c0260433ffd7fc7124958885a62c8ed7abcd925c6e",
+   "note": "Coues, Key to North American Birds, vol. 1, 1903, is a book of 1903 and gives 'Lat. subis, name of an unknown bird'.",
+   "rests_on": [
+    "H:s"
+   ]
+  },
+  {
+   "bird": "Progne subis",
+   "fact": "note-1",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "A flying beetle stands for “insects”.",
+   "key_sha256": "7060794a9e0042aae10a47e52fc1db236c30cb1c865ff2ae45a60ec3955d2678",
+   "note": "The picture under “insects” is judged a “stand-in”, and it shows a winged scarab beetle, so a flying beetle standing for “insects” matches the grounds.",
+   "rests_on": [
+    "wp:Food_and_feeding/p1/s1",
+    "wp:Food_and_feeding/p1/s5"
+   ]
+  },
+  {
+   "bird": "Progne subis",
+   "fact": "note-2",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “in the East in boxes provided for its accommodation, in the West”, and the map does not draw it: “the East” and “the West” are sides of the range, told by directions, not areas of the map’s set; both lie inside the lands already filled.",
+   "key_sha256": "544ae9e19058e61794f6b8c3f7fcbb8fd96776fed8a617786d4cf84cb5b22467",
+   "note": "“in the East … in the West” only tells where in its range the bird uses boxes or tree holes, so these are directions. They fall inside the “U. S. and British Provinces” that the map already fills.",
+   "rests_on": [
+    "nest2"
+   ]
+  },
+  {
+   "bird": "Progne subis",
+   "fact": "note-3",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "This map is filled from a book of 1903, each land whole: more land than the lines below name. Both states of Baja California are filled for a sentence of Wikipedia’s.",
+   "key_sha256": "1ed63f45db4ffd3a3422202142c5646231f41e2e6ddbac909780abc435b5b584",
+   "note": "The map fills the whole United States (main part), Canada and South America from the 1903 book, which is more than the lines name (Brazil, Bolivia, parts of Peru, Ecuador). Both Baja California states are filled for the sentence “breed … Baja California”.",
+   "rests_on": [
+    "nest2",
+    "nest2",
+    "wp:lead/p1/s3",
+    "wp:lead/p1/s3",
+    "wp:Distribution_and_habitat/p1/s8",
+    "wp:Migration/p1/s1",
+    "wp:Distribution_and_habitat/p1/s9"
+   ]
+  },
+  {
+   "bird": "Progne subis",
+   "fact": "map-1",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “United States (main part)” (a subunit of the map’s set) is filled whole and listed under “Breeds”, for these words of the book: “U. S. and British Provinces”. The legend’s word rests on: “breeds throughout its range”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "aa6a1602690a65c7f3a8d5b57e266ea86e55f405aae5a4900dea6ca9624f9216",
+   "note": "“U. S.” names the United States, and “breeds throughout its range” carries “Breeds”. The book may mean less than the whole area, which the rule allows.",
+   "rests_on": [
+    "nest2"
+   ]
+  },
+  {
+   "bird": "Progne subis",
+   "fact": "map-2",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Canada” (a country of the map’s set) is filled whole and listed under “Breeds”, for these words of the book: “U. S. and British Provinces”. The legend’s word rests on: “breeds throughout its range”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "d5d844399d8b84b7054034dd617d712d9725f98f1279d8c5ef23fbd49670d423",
+   "note": "“British Provinces” is an older name for British North America, that is Canada, and “breeds throughout its range” carries “Breeds”. The book may not mean every part of present Canada, which the rule allows.",
+   "rests_on": [
+    "nest2"
+   ]
+  },
+  {
+   "bird": "Progne subis",
+   "fact": "map-3",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “South America” (a continent of the map’s set; it holds: Argentina, Bolivia, Brazil, Chile (main part), Colombia, Ecuador, Falkland Islands (Malvinas), French Guiana, Guyana, Peru, Paraguay, Suriname, Uruguay, Venezuela) is filled whole and listed under “Winters”, for these words of the book: “winters extralimital, in S. Am.”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "d8d9e17f4e58c00742d799827f9e40965f4f076370db16af7112a4b179a76ddd",
+   "note": "“winters extralimital, in S. Am.” names South America as where the bird winters. The book need not mean all of it, which the rule allows.",
+   "rests_on": [
+    "nest2"
+   ]
+  },
+  {
+   "bird": "Progne subis",
+   "fact": "map-4",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the areas “Baja California” and “Baja California Sur” are filled and listed under “Breeds”, for these words of Wikipedia’s: “Baja California”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "3404e2e34424687d29e24c07e750a7338802969f2a69d9638fdcff3af0514917",
+   "note": "“They breed across … Baja California” names the land as a breeding place without a hedge. By the ruling of 6 Dec 2026, a name holding two areas of the set fills both Baja California and Baja California Sur.",
+   "rests_on": [
+    "wp:lead/p1/s3"
+   ]
+  },
+  {
+   "bird": "Progne subis",
+   "fact": "status-read-1",
+   "kind": "status",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wikidata gives this bird the Red List status “least concern” (from the Red List’s edition of 2021). The sentence of Wikipedia’s given as the ground states no other Red List status of the bird, and no newer year for its Red List status: the page need not show it beside Wikidata’s.",
+   "key_sha256": "be0bb83b2aa87991c46c8739c72d620f823a2fb3e278c477dd1e2cb03f1337c5",
+   "note": "The sentence says only “classified as being […]”, with no other status and no year.",
+   "rests_on": [
+    "wp:Conservation_status/p2/s1"
+   ]
+  },
+  {
+   "bird": "Progne subis",
+   "fact": "label-1",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "The martin house",
+   "key_sha256": "83643bd0ded7ca1aa67fac086a6f2b44b694d316ec559e3bfbedf1a6995f67b5",
+   "note": "Everything under the title is about houses, gourds and boxes put up for the martins to nest in (“houses for martins”, “boxes provided for its accommodation”, hollowed gourds), so “The martin house” claims nothing more.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s4",
+    "nest2",
+    "wp:Relationship_with_humans/p2/s1",
+    "wp:Relationship_with_humans/p2/s2"
+   ]
+  },
+  {
+   "bird": "Progne subis",
+   "fact": "label-2",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "How heavy",
+   "key_sha256": "b194177633ae9f8dd9cc61ab4eed77677cde6ef0a56a99ce55ab41c479153225",
+   "note": "Wikidata gives “mass: 48 gram” with the role “adult weight”, so “How heavy” fits the figure.",
+   "rests_on": [
+    "wd:P2067"
+   ]
+  },
+  {
+   "bird": "Progne subis",
+   "fact": "label-3",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wikidata’s figure.",
+   "key_sha256": "5bf9304374b76f675e87a05b75ce53a6d68380be8501cf60d87ae19608e3c097",
+   "note": "Wikidata gives 'mass: 48 gram' with the role 'adult weight', so the page's 48 g is Wikidata's figure.",
+   "rests_on": [
+    "wd:P2067"
+   ]
+  },
+  {
+   "bird": "Progne subis",
+   "fact": "label-4",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its length, on average",
+   "key_sha256": "fda8fb1e47c15df6ff7b6813063d3f18eb8cdfcb99fbda0fe1efafc93df66ffe",
+   "note": "The sentence says 'With an average […]', which matches the row name and the figure.",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Progne subis",
+   "fact": "label-5",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its wings, spread",
+   "key_sha256": "23a2096e3fa161916e2afd7137f947196615c60fe2640460ca0103b72211037a",
+   "note": "The sentence gives 'a wingspan of […]'. 'Its wings, spread' names the wingspan, and the figure keeps the 'up to'.",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Progne subis",
+   "fact": "label-6",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Size and look",
+   "key_sha256": "d4421da6827f33905cca11a1239c7a4d79e100b5ea9dee54f1a23a71445da0ce",
+   "note": "Under the title stand the length, the wingspan, the mass, 'largest swallow in […]' and the colouring of male and female. All of these are size or look.",
+   "rests_on": [
+    "wp:Description/p1/s1",
+    "wp:Description/p1/s1",
+    "wd:P2067",
+    "wp:lead/p1/s2",
+    "wp:Description/p3/s2",
+    "wp:Description/p3/s3",
+    "look",
+    "hen"
+   ]
+  },
+  {
+   "bird": "Progne subis",
+   "fact": "label-7",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "The article gives this as the average.",
+   "key_sha256": "c5540a19034f975d8df5aa3d1d885780f77bd36d0a621e3e15fb4bdfcec86580",
+   "note": "The article says 'The average clutch […]', which matches 4–6 eggs as the average.",
+   "rests_on": [
+    "wp:Breeding/p2/s2"
+   ]
+  },
+  {
+   "bird": "Progne subis",
+   "fact": "label-8",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "A 1903 book says:",
+   "key_sha256": "47fa84e3d205abc9043e8b98f8d7f439eaf3348f6bba8fe37e66718b1661fc43",
+   "note": "The ground is Elliott Coues, Key to North American Birds, vol. 1, 1903, p. 356, so it is a book of 1903, saying 'Eggs 3–5'.",
+   "rests_on": [
+    "nest1"
+   ]
+  },
+  {
+   "bird": "Progne subis",
+   "fact": "label-9",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the game card, the nest is:",
+   "key_sha256": "ab247ea35f3b4496bdfdaa891b8f27a7c4b64e6c1a4f7c075638a52eb3e58d19",
+   "note": "The game card prints 'nest: cavity'.",
+   "rests_on": [
+    "card:nest"
+   ]
+  },
+  {
+   "bird": "Progne subis",
+   "fact": "label-10",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its calls, in Wikipedia’s words",
+   "key_sha256": "7ffc4e7cc16c10354b5e3371ab69047e9a59705d1b247260d3000f98ef8928e0",
+   "note": "The shown words 'can be rendered […]' are the article's own sentence and speak of 'Their various calls'.",
+   "rests_on": [
+    "wp:Description/p4/s3"
+   ]
+  },
+  {
+   "bird": "Progne subis",
+   "fact": "label-11",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Behaviour and voice",
+   "key_sha256": "ba55b627401f9a00e1cb4cb32d7cec9376bb0f3c3be9d2dfcf92a23d337cf6bf",
+   "note": "Under the title stand the flight ('speed, agility ... gliding flight patterns'), the calls, 'quite vocal' with chirp, chortle, rattle […], and the flocking and roosting. These are behaviour and voice.",
+   "rests_on": [
+    "wp:lead/p2/s1",
+    "wp:Description/p4/s3",
+    "wp:Description/p4/s1",
+    "wp:Description/p4/s2",
+    "wp:Migration/p3/s4"
+   ]
+  },
+  {
+   "bird": "Progne subis",
+   "fact": "hab1",
+   "kind": "say",
+   "round": "602",
+   "verdict": "true",
+   "line": "It breeds in open country. Because of the houses people put up, one form of the bird typically breeds in colonies close to people, even inside towns and cities.",
+   "key_sha256": "87de6f39128b0ac17b821dc68e75ae38e1e1b358097074159a1f497e4c257d12",
+   "note": "The grounds say breeding habitat is […]'. Because humans put up gourds or martin houses, 'this subspecies typically […]', and the line keeps 'typically'.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s2",
+    "wp:Distribution_and_habitat/p1/s4",
+    "wp:Distribution_and_habitat/p1/s5"
+   ]
+  },
+  {
+   "bird": "Progne subis",
+   "fact": "which",
+   "kind": "say",
+   "round": "602",
+   "verdict": "true",
+   "line": "The United States is filled as its main part, and “British Provinces” is drawn as Canada: the site’s own match of an old name. The book does not say where in South America the bird winters; the continent is filled whole.",
+   "key_sha256": "060471ff6e6790e5f63d72209d0726280370461e64150c5238cecb23a067f9d9",
+   "note": "The legend gives 'U. S. and British Provinces' drawn as 'United States (main part), Canada', and 'winters extralimital, in S. Am.' drawn as 'South America'. The book's words name no part of South America, so the line describes the map correctly.",
+   "rests_on": [
+    "nest2"
+   ]
+  },
+  {
+   "bird": "Progne subis",
+   "fact": "rng3",
+   "kind": "say",
+   "round": "602",
+   "verdict": "true",
+   "line": "It comes north somewhat in stages. Southern places such as Texas and Florida see arrivals in January. The north of the United States follows in April; Canada’s birds can be as late as May.",
+   "key_sha256": "bef0dab4a5356113801f4793b11379dff61bf7d9cbcb7d458c16f47530be1ff4",
+   "note": "This matches 'somewhat staggered, with […]', with the hedges kept.",
+   "rests_on": [
+    "wp:Migration/p1/s2"
+   ]
+  },
+  {
+   "bird": "Progne subis",
+   "fact": "label-7",
+   "kind": "label",
+   "round": "602",
+   "verdict": "true",
+   "line": "Eggs in a clutch",
+   "key_sha256": "9c17c5fab4bccb42be4c7ca0fef75f1a2ab7eabbf195d1e214166b405611d77e",
+   "note": "The label names the figure 'average clutch size […]' that stands under it. It adds no claim, and the figure itself keeps 'average'.",
+   "rests_on": [
+    "wp:Breeding/p2/s2"
+   ]
+  },
+  {
+   "bird": "Progne subis",
+   "fact": "which",
+   "kind": "say",
+   "round": "603",
+   "verdict": "true",
+   "line": "“British Provinces” is drawn as Canada: the site’s own match of an old name. The book does not say where in South America the bird winters; the continent is filled whole.",
+   "key_sha256": "1c476928920324332446733f5d121ef9cfb98fc080e01a04f56c62da8b764736",
+   "note": "The legend shows the book's \"U. S. and British Provinces\" drawn as Canada and the United States. It also shows \"winters extralimital, in S. Am.\" drawn as South America whole. The book names no part of South America, so the line describes the page's own matches correctly.",
+   "rests_on": [
+    "nest2"
+   ]
+  },
+  {
+   "bird": "Progne subis",
+   "fact": "con3b",
+   "kind": "say",
+   "round": "603",
+   "verdict": "true",
+   "line": "In one study almost 90% of the landlords were aged 50 or more.",
+   "key_sha256": "361134ea114dccc3aafaa5c7383fd2a2cd0b2d6b0e9d08ad9c3179cc0091132a",
+   "note": "The source says \"nearly 90% of […]\" in \"one study\". \"Almost 90%\" and \"aged 50 or more\" keep both the hedge and the figure.",
+   "rests_on": [
+    "wp:Conservation_status/p2/s3"
+   ]
+  }
+ ]
+}

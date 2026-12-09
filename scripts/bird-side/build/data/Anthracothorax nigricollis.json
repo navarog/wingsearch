@@ -1,0 +1,46 @@
+{
+ "schema": "bird-side/1",
+ "scientific": "Anthracothorax nigricollis",
+ "common": "Black-Throated Mango",
+ "card": {
+  "id": 2025,
+  "common": "Black-Throated Mango",
+  "set": "americas",
+  "points": 0,
+  "wingspan_cm": 0,
+  "egg_limit": 0,
+  "nest": "none",
+  "habitats": [
+   "forest",
+   "grassland",
+   "wetland"
+  ],
+  "food": {},
+  "food_or": false,
+  "food_alt": false,
+  "continents": [],
+  "fact_line": null,
+  "power": null,
+  "color": "white",
+  "predator": false,
+  "card_type": "Hummingbird",
+  "from": "the site’s repository (github.com/navarog/wingsearch), src/assets/data/hummingbirds.json at commit a9ccdc7 of its master branch (4 Dec 2026, 18:32 UTC)"
+ },
+ "names": [],
+ "headings": [],
+ "items": [],
+ "book": "none",
+ "look": {
+  "file": "look/Anthracothorax nigricollis.json",
+  "result": "a heading carries the species word under another genus: read the leaf",
+  "volumes_searched": 98,
+  "volumes_not_searched": 0,
+  "headings_found": 13,
+  "lines_to_read": 25,
+  "read_by_a_person": "Read on the text layer, 7 Dec 2026: every line the look prints, and the leaf of each line that carries the bird’s own genus, its name or its group name. No line is this bird’s. Every heading carries the species word under another genus: a stilt (Audubon, vol. 6, leaf 54), grebes (Gould’s Birds of Great Britain, vol. 5, leaf 173; the British Museum’s Catalogue, vol. 26, leaves 556 and 681; Irby, leaf 364), a hawk (the Catalogue, vol. 1, leaf 229; the Biologia, Aves vol. 3, leaf 94), a cotinga and a button-quail (the Catalogue, vol. 14, leaves 391 and 392, and vol. 22, leaf 573), a tanager and the Black-necked Swan (Sclater and Hudson, vol. 1, leaf 73, and vol. 2, leaves 165 and 167); twelve lines stand in lists. One heading carries the group name: “THE MANGO HUMMING-BIRD”, the first bird of Audubon’s genus Trochilus (vol. 4, leaf 352). Which mango Audubon had cannot be told from the held files, so that account is not taken for this bird. No heading and no account of the Black-throated Mango was found under the names the look knows. The bird is written without a book."
+ },
+ "page": {},
+ "left_out": [],
+ "dropped": [],
+ "uses": []
+}

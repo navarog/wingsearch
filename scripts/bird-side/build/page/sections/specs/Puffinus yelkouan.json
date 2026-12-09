@@ -1,0 +1,529 @@
+{
+ "bird": "Puffinus yelkouan",
+ "slug": "mediterranean-shearwater",
+ "name": "Mediterranean Shearwater",
+ "sources": {
+  "wikipedia": "Yelkouan_shearwater",
+  "wikidata": "Q511566"
+ },
+ "why": [
+  "The article is short, and what it tells best is how the bird looks on the wing: a cross low over the sea that shows dark, then white. So the lead is the flight, with the span of the wings beside it; the body and the wings stand on one ruler under Size and look.",
+  "The bird has no book and no picture: the page rests on the article, the item’s status and the card’s nest. Habitat stands with Range as one part, since the article gives one sentence for both. The build holds no picture of a fish or a mollusc, so the food is said in lines. The article names no clutch, so Nesting has a note in the sources and no figure."
+ ],
+ "parts": [
+  {
+   "part": "lead",
+   "title": "The flying cross",
+   "tiles": [
+    {
+     "line": {
+      "id": "lead1",
+      "say": "In the air it has the shape of a flying cross: its wings are held at a right angle to its body.",
+      "on": [
+       "wp:Description/p1/s3"
+      ]
+     },
+     "big": true
+    },
+    {
+     "figs": [
+      {
+       "kicker": "Wings, tip to tip",
+       "stat": {
+        "id": "span",
+        "fig": "70–84",
+        "unit": "cm",
+        "as": "70–84 cm",
+        "on": [
+         "wp:Description/p1/s1"
+        ]
+       }
+      }
+     ]
+    },
+    {
+     "line": {
+      "id": "lead2",
+      "say": "As it flies low over the sea it shows its dark upper side and its paler underside in turn, so the bird seems to change between white and a very dark brown.",
+      "on": [
+       "wp:Description/p1/s3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "lead3",
+      "say": "Its flight is the “shearing” kind typical of its genus: it dips to one side, then the other, on stiff wings, beats them little, and the wingtips nearly touch the water.",
+      "on": [
+       "wp:Description/p1/s2"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "size",
+   "title": "Size and look",
+   "tiles": [
+    {
+     "figs": [
+      {
+       "kicker": "How long",
+       "stat": {
+        "id": "len",
+        "fig": "30–35",
+        "unit": "cm",
+        "as": "30–35 cm",
+        "on": [
+         "wp:Description/p1/s1"
+        ]
+       }
+      }
+     ]
+    },
+    {
+     "ruler": {
+      "rows": [
+       {
+        "of": "len",
+        "label": "Its length"
+       },
+       {
+        "of": "span",
+        "label": "Its spread wings",
+        "other": true
+       }
+      ],
+      "note": "Spread out, the wings span at least twice the bird’s length."
+     }
+    },
+    {
+     "line": {
+      "id": "size1",
+      "say": "It is a seabird, a shearwater of middling size. Its family is called Procellariidae.",
+      "on": [
+       "wp:lead/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "look1",
+      "say": "It looks very much like the Manx shearwater, a black-and-white bird of the Atlantic. A stray that has left its usual range is very hard to name for certain.",
+      "on": [
+       "wp:Description/p3/s2"
+      ]
+     },
+     "more": {
+      "id": "look1b",
+      "say": "Its dark and light parts contrast more than the Balearic shearwater’s: that bird is brown on top and a dirty white underneath.",
+      "on": [
+       "wp:Description/p3/s1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "food",
+   "tiles": [
+    {
+     "line": {
+      "id": "food1",
+      "say": "Molluscs and fish are what it eats.",
+      "on": [
+       "wp:Behaviour_and_ecology/p2/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "food2",
+      "say": "Where fishing ships are throwing out offal, the bird follows them.",
+      "on": [
+       "wp:Behaviour_and_ecology/p2/s3"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "nesting",
+   "tiles": [
+    {
+     "line": {
+      "id": "nest1",
+      "say": "Its nest is in a burrow.",
+      "on": [
+       "wp:Behaviour_and_ecology/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nest2",
+      "say": "The burrows get visits only by night, so that large gulls do not prey on the birds.",
+      "on": [
+       "wp:Behaviour_and_ecology/p1/s1"
+      ]
+     }
+    },
+    {
+     "card": {
+      "id": "card-nest",
+      "card": "nest"
+     },
+     "label": "On the game card, the nest is:"
+    }
+   ]
+  },
+  {
+   "part": "behaviour",
+   "tiles": [
+    {
+     "line": {
+      "id": "beh1",
+      "say": "Out at sea it keeps silent. But at night its breeding colonies are full of harsh, cackling calls.",
+      "on": [
+       "wp:Description/p2/s1"
+      ]
+     },
+     "more": {
+      "id": "beh1b",
+      "say": "Next to a Manx shearwater’s, the calls are longer drawn and higher in pitch.",
+      "on": [
+       "wp:Description/p2/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "beh2",
+      "say": "It is a sociable bird that keeps company with its own kind.",
+      "on": [
+       "wp:Behaviour_and_ecology/p2/s1"
+      ]
+     },
+     "more": {
+      "id": "beh2b",
+      "say": "From a boat or a headland, people can watch large numbers of them, above all in autumn.",
+      "on": [
+       "wp:Behaviour_and_ecology/p2/s1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "range",
+   "title": "Where it lives",
+   "map_wikipedia": [
+    {
+     "area": "su-ESI",
+     "kind": "breeds",
+     "rule": "part",
+     "word": {
+      "id": "mapw1",
+      "wpw": "wp:Description/p4/s1",
+      "from": "Menorca"
+     }
+    }
+   ],
+   "which": {
+    "id": "which",
+    "say": "The Balearic Islands are filled whole, though the sentence names only one of them, Menorca.",
+    "on": [
+     "wp:Description/p4/s1"
+    ]
+   },
+   "map_note": {
+    "text": "Filled only for one sentence of Wikipedia’s, so the map shows much less than the lines below say. The Balearic Islands are filled whole because at least one colony is on Menorca, one of those islands. The Mediterranean and the Atlantic are seas and have no fill. Turkey, named under Its names as the land where the first specimens were collected, is not filled: that sentence does not say the bird lives there. Le Levant Island, named under Conservation, is not drawn either.",
+    "of": [
+     "mapw1",
+     "rng1",
+     "rng2",
+     "rng2b",
+     "rng3",
+     "nam2",
+     "con2"
+    ]
+   },
+   "tiles": [
+    {
+     "line": {
+      "id": "rng1",
+      "say": "It breeds in the east and the middle of the Mediterranean Sea, on islands and on cliffs by the coast.",
+      "on": [
+       "wp:Distribution_and_habitat/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "rng2",
+      "say": "Most spend the winter in the Mediterranean too.",
+      "on": [
+       "wp:Distribution_and_habitat/p1/s1",
+       "wp:Distribution_and_habitat/p1/s2"
+      ]
+     },
+     "more": {
+      "id": "rng2b",
+      "say": "In late summer, small numbers go out into the Atlantic.",
+      "on": [
+       "wp:Distribution_and_habitat/p1/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "rng3",
+      "say": "On Menorca there is at least one colony where it breeds side by side with the Balearic shearwater.",
+      "on": [
+       "wp:Description/p4/s1"
+      ]
+     },
+     "more": {
+      "id": "rng3b",
+      "say": "Its winter range and the Balearic shearwater’s overlap.",
+      "on": [
+       "wp:Description/p3/s1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "conservation",
+   "tiles": [
+    {
+     "status": {
+      "id": "status",
+      "wd": "P141"
+     },
+     "also": {
+      "id": "status-wp",
+      "say": "the IUCN once counted the bird as least concern; it was moved up to near threatened in 2008 and to vulnerable in 2012.",
+      "on": [
+       "wp:Status_and_conservation/p3/s1",
+       "wp:Status_and_conservation/p3/s3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "con1",
+      "say": "Holiday resorts built near the places where it breeds put it under some threat.",
+      "on": [
+       "wp:Status_and_conservation/p1/s1"
+      ]
+     },
+     "more": {
+      "id": "con1b",
+      "say": "So do animals like cats and rats.",
+      "on": [
+       "wp:Status_and_conservation/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "con2",
+      "say": "Thousands of these birds are killed by cats each year on Le Levant Island, which is among its most important breeding places.",
+      "on": [
+       "wp:Status_and_conservation/p1/s2"
+      ]
+     },
+     "more": {
+      "id": "con2b",
+      "say": "By one estimate, the birds of that island may die out within several decades because of this.",
+      "on": [
+       "wp:Status_and_conservation/p1/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "con3",
+      "say": "Newer research found the bird to be rarer than people had believed.",
+      "on": [
+       "wp:Status_and_conservation/p3/s2"
+      ]
+     },
+     "more": {
+      "id": "con4",
+      "say": "A study of the colony on Menorca found very little variety in the genes of these westernmost birds. That suggests the species may once have dropped sharply in numbers.",
+      "on": [
+       "wp:Status_and_conservation/p2/s1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "fun",
+   "facts": [
+    {
+     "head": {
+      "id": "ff1",
+      "say": "The word yelkouan in its scientific name is Turkish. It is a name for a shearwater and means “wind chaser”.",
+      "on": [
+       "wp:Taxonomy/p1/s5"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff2",
+      "say": "A study from 2021 found hardly any difference between its genes and the Balearic shearwater’s.",
+      "on": [
+       "wp:Taxonomy/p3/s1"
+      ]
+     },
+     "more": {
+      "id": "ff2b",
+      "say": "Those who wrote it proposed that it might be better to count the pair as subspecies of a single species.",
+      "on": [
+       "wp:Taxonomy/p3/s2"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff3",
+      "say": "One study advised that, at least for science, it takes both the features of a bird’s body and its DNA to tell which of the two species it belongs to.",
+      "on": [
+       "wp:Description/p4/s1",
+       "wp:Description/p4/s2"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "names",
+   "tiles": [
+    {
+     "line": {
+      "id": "nam1",
+      "say": "It goes by three names: yelkouan shearwater, Levantine shearwater and Mediterranean shearwater.",
+      "on": [
+       "wp:lead/p1/s1"
+      ]
+     },
+     "more": {
+      "id": "nam1b",
+      "say": "It is held to have no subspecies.",
+      "on": [
+       "wp:Taxonomy/p1/s6"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam2",
+      "say": "Giuseppe Acerbi, an Italian naturalist, was the first to describe it for science, in 1827. His specimens had been collected in the Bosphorus, in Turkey.",
+      "on": [
+       "wp:Taxonomy/p1/s1"
+      ]
+     },
+     "more": {
+      "id": "nam2b",
+      "say": "The name he gave it was Procellaria yelkouan; Procellaria was the genus he chose for it.",
+      "on": [
+       "wp:Taxonomy/p1/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam3",
+      "say": "In the past, people counted it as one of the Manx shearwater’s subspecies.",
+      "on": [
+       "wp:lead/p1/s2",
+       "wp:Taxonomy/p2/s1"
+      ]
+     },
+     "more": {
+      "id": "nam3b",
+      "say": "For nearly ten years after that first split it belonged to a species called the “Mediterranean shearwater”, together with the Balearic form. Now the Balearic shearwater is a species of its own.",
+      "on": [
+       "wp:Taxonomy/p2/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam4",
+      "say": "Puffinus, the name of its genus, is Neo-Latin (new Latin) made from the English word “puffin”.",
+      "on": [
+       "wp:Taxonomy/p1/s4"
+      ]
+     },
+     "more": {
+      "id": "nam4b",
+      "say": "Mathurin Jacques Brisson, a French zoologist, set up that genus in 1760.",
+      "on": [
+       "wp:Taxonomy/p1/s3"
+      ]
+     }
+    }
+   ]
+  }
+ ],
+ "candidates": [
+  {
+   "say": "The two Mediterranean lines of shearwater that are alive today probably split before the Pliocene ended, about 2 million years ago.",
+   "on": [
+    "wp:Taxonomy/p4/s2"
+   ],
+   "why": "a date of the earth’s history that rests on a fossil of another bird; three fun facts are the most a page holds"
+  },
+  {
+   "say": "It seems to be one of a set of shearwaters from the Mediterranean and the Atlantic next to it; the Balearic shearwater is another, and so are up to three forms that died out long ago.",
+   "on": [
+    "wp:Taxonomy/p4/s1"
+   ],
+   "why": "a list of relatives a child does not know; the sentence itself is unsure of their number"
+  },
+  {
+   "say": "The Menorca study held that, going by its numbers alone, the bird was not in danger, but that inbreeding could harm it.",
+   "on": [
+    "wp:Status_and_conservation/p2/s1"
+   ],
+   "why": "the study’s own judgement of the danger does not sit beside the status the page shows; the finding on the genes is told, the judgement is not"
+  }
+ ],
+ "not_found": [
+  {
+   "id": "nf-weight",
+   "what": "weight",
+   "none": "a weight.",
+   "looked": "Wikipedia, “Yelkouan shearwater”, the revision of 6 October 2025: no sentence, list, table or caption gives one. Wikidata, item Q511566, revision 2569023202: no weight among its statements."
+  },
+  {
+   "id": "nf-clutch",
+   "what": "clutch",
+   "none": "the number of eggs in a clutch.",
+   "looked": "Wikipedia, “Yelkouan shearwater”, the revision of 6 October 2025: no sentence, list, table or caption gives a number of eggs. Wikidata, item Q511566, revision 2569023202: its one figure for it names as its source a handbook that this site may link but never copies, so the figure is not shown."
+  }
+ ],
+ "doubts": [
+  "The name: the card calls the bird Mediterranean Shearwater, the article yelkouan shearwater. The article gives the card’s name as one of three, and also tells that for nearly ten years it was the name of a wider species that held the Balearic form too. The page’s head is the card’s, and Its names tells all of it.",
+  "The wingspan: the article has 70 to 84 cm and the page shows that. The card prints 88 cm; Wikidata’s 84.5 cm cites the Handbook of the Birds of the World, a work this site links and never copies, and is not shown.",
+  "The clutch and the days on the eggs: Wikidata has a litter size of 1 and 50 days, both citing the same Handbook; neither is shown. No sentence of the article speaks of eggs; a second reader in round 604 found that one caption of a picture names an egg, without a number. Nesting therefore has no figure and no line on the eggs, and the sources carry the note.",
+  "The status is of the Red List’s edition 2021.3, as Wikidata holds it (vulnerable). The article tells the same status with its history: least concern before, near threatened in 2008, vulnerable in 2012. That stands beside the status as the article’s. One more sentence gives a study’s view that by its numbers alone the bird is not in danger; the page does not show that view.",
+  "The article’s sentence on the genus (Taxonomy, first paragraph, third sentence) runs two clauses into one. It is read as: Brisson set up the genus Puffinus in 1760, and the bird stands in that genus today.",
+  "The map rests on one sentence and has one fill. The Balearic Islands (breeds, a part): the sentence names a mixed colony on Menorca, an island of that group. Not filled: Turkey (see the next note); Le Levant Island (no area of the set; the article does not name its country); the Mediterranean and the Atlantic (seas); Ibiza, named for a fossil of another bird.",
+  "Turkey: the sentence on the first description says where the specimens came from, the Bosphorus in Turkey. It was filled at first, as a land where the bird was found (lives, a part). In round 601 a second reader read that place false: the land is named in passing, in a sentence about the naming, and the sentence does not say the bird lives there. The fill was taken out, and the line under the map says so.",
+  "Whether Menorca’s colony is a cut-off flock: another sentence calls these birds the westernmost, and the breeding range is given as the east and the middle of the sea. The article does not call the colony cut off, so the islands are filled.",
+  "The food pictures: the build holds no picture of a fish or of a mollusc, so the page has no food pictures; both foods are said in a line.",
+  "The note under the ruler is reckoned from the two spans: the smallest wingspan (70 cm) is twice the greatest length (35 cm)."
+ ],
+ "status_read": [
+  {
+   "on": "wp:Status_and_conservation/p2/s1",
+   "why": "a study’s view of the danger from the bird’s numbers and its genes; it names no Red List category for the bird and no year"
+  }
+ ]
+}

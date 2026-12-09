@@ -1,0 +1,747 @@
+{
+ "bird": "Sturnella neglecta",
+ "slug": "western-meadowlark",
+ "name": "Western Meadowlark",
+ "sources": {
+  "wikipedia": "Western_meadowlark",
+  "wikidata": "Q1368136"
+ },
+ "why": [
+  "The lead is the song: the article has a warbled song like a flute, and calls that set the bird apart from the Eastern Meadowlark; the 1903 book tells how the notes surprised Audubon and three companions on the Missouri in 1843.",
+  "The book gives no measures for this bird. Its strength here is the range in its own words (the map and a line under it), the days on the eggs, and the young that run before they can fly. The article gives no clutch, so a note says it was looked for, and the days of the nest stand on one ruler. The page has no picture, because the packet names no figure."
+ ],
+ "parts": [
+  {
+   "part": "lead",
+   "title": "A song like a flute",
+   "tiles": [
+    {
+     "line": {
+      "id": "lead1",
+      "say": "The Western Meadowlark sings a warbling song that sounds like a flute. Its calls have been described as flute-like too, or as watery.",
+      "on": [
+       "wp:Description/p3/s1",
+       "wp:lead/p1/s7"
+      ]
+     },
+     "big": true
+    },
+    {
+     "line": {
+      "id": "lead2",
+      "say": "By its calls it can be told from a close relative, the Eastern Meadowlark, which has a simple, whistled call.",
+      "on": [
+       "wp:lead/p1/s7",
+       "wp:Description/p3/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "lead3",
+      "say": "A 1903 book calls the song a fine melody and says numberless hearers have told of its peculiarities.",
+      "on": [
+       "voice1"
+      ]
+     },
+     "more": {
+      "id": "lead3b",
+      "say": "The first hearers it names are Audubon, Sprague, Harris and Bell: the notes surprised them as they went up the Missouri together in 1843.",
+      "on": [
+       "voice1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "size",
+   "title": "Size and look",
+   "tiles": [
+    {
+     "figs": [
+      {
+       "kicker": "How long",
+       "stat": {
+        "id": "len",
+        "fig": "20",
+        "unit": "cm",
+        "as": "about 20 cm",
+        "on": [
+         "wp:lead/p1/s1"
+        ],
+        "q": "about"
+       }
+      }
+     ]
+    },
+    {
+     "ruler": {
+      "rows": [
+       {
+        "label": "A grown male’s weight, on Wikidata",
+        "stat": {
+         "id": "w-m",
+         "wd": "P2067:2"
+        }
+       },
+       {
+        "label": "A grown female’s weight, on Wikidata",
+        "other": true,
+        "stat": {
+         "id": "w-f",
+         "wd": "P2067:3"
+        }
+       }
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "look1",
+      "say": "Underneath, a grown bird is yellow, and its breast bears a black V. The flanks are white, streaked with black.",
+      "on": [
+       "wp:Description/p1/s1"
+      ]
+     },
+     "more": {
+      "id": "look1b",
+      "say": "Above it is mostly brown, with black streaks as well. The bill is long and pointed, and bands of light brown and black stripe the head.",
+      "on": [
+       "wp:Description/p1/s2",
+       "wp:Description/p1/s3"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "habitat",
+   "tiles": [
+    {
+     "line": {
+      "id": "hab1",
+      "say": "Its breeding grounds include grassland and prairie, pastures, and abandoned fields. Open grassland and shrubland are where it nests, on the ground.",
+      "on": [
+       "wp:Distribution_and_habitat/p1/s1",
+       "wp:lead/p1/s5"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "hab3",
+      "say": "In regions that it shares with the Eastern Meadowlark, the western bird prefers plant cover that is thinner and drier.",
+      "on": [
+       "wp:Distribution_and_habitat/p1/s2",
+       "wp:lead/p1/s7"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "food",
+   "tiles": [
+    {
+     "tiles": [
+      {
+       "icon": "delapouite/flying-beetle",
+       "word": {
+        "id": "eat1",
+        "wpw": "wp:Food_and_feeding/p1/s3",
+        "from": "insects"
+       }
+      },
+      {
+       "icon": "delapouite/grain",
+       "word": {
+        "id": "eat2",
+        "wpw": "wp:Food_and_feeding/p1/s3",
+        "from": "seeds"
+       }
+      },
+      {
+       "icon": "delapouite/raspberry",
+       "word": {
+        "id": "eat3",
+        "wpw": "wp:Food_and_feeding/p1/s3",
+        "from": "berries"
+       }
+      }
+     ],
+     "tiles_note": "A beetle stands for “insects”. The words under the pictures are Wikipedia’s."
+    },
+    {
+     "line": {
+      "id": "food1",
+      "say": "Insects are its main food, though it will eat seeds and berries too. Nestlings are fed almost nothing but insects.",
+      "on": [
+       "wp:Food_and_feeding/p1/s3",
+       "wp:Breeding/p1/s10"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "food2",
+      "say": "It looks for food on the ground, or among low to semi-low plants, and sometimes probes with its bill. In winter it often feeds in flocks.",
+      "on": [
+       "wp:Food_and_feeding/p1/s1",
+       "wp:Food_and_feeding/p1/s2",
+       "wp:Food_and_feeding/p1/s4"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "nesting",
+   "tiles": [
+    {
+     "figs": [
+      {
+       "kicker": "Days the eggs are sat on",
+       "stat": {
+        "id": "incub",
+        "fig": "13–15",
+        "unit": "days",
+        "as": "13–15 days",
+        "on": [
+         "wp:Breeding/p1/s7"
+        ]
+       },
+       "also": {
+        "label": "A 1903 book says:",
+        "stat": {
+         "id": "incub-book",
+         "word": "nest2",
+         "from": "15 or 16 days",
+         "to": "15 or 16 days"
+        }
+       }
+      },
+      {
+       "kicker": "The young fledge at",
+       "stat": {
+        "id": "fledge",
+        "fig": "10–12",
+        "unit": "days",
+        "as": "10–12 days",
+        "on": [
+         "wp:Breeding/p1/s12"
+        ]
+       },
+       "also": {
+        "label": "A 1903 book has them leave the nest",
+        "stat": {
+         "id": "fledge-book",
+         "word": "nest2",
+         "from": "in two weeks or less",
+         "to": "in two weeks or less"
+        }
+       }
+      },
+      {
+       "kicker": "Able to keep flying at",
+       "stat": {
+        "id": "fly",
+        "fig": "21",
+        "unit": "days",
+        "as": "around 21 days",
+        "on": [
+         "wp:Breeding/p1/s12"
+        ],
+        "q": "about"
+       }
+      }
+     ]
+    },
+    {
+     "ruler": {
+      "rows": [
+       {
+        "of": "incub",
+        "label": "On the eggs"
+       },
+       {
+        "of": "fledge",
+        "label": "Age at fledging",
+        "other": true
+       },
+       {
+        "of": "fly",
+        "label": "Age at sustained flight",
+        "other": true
+       }
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nest1",
+      "say": "The female builds the nest soon after she reaches the breeding grounds, in a hidden spot on the ground.",
+      "on": [
+       "wp:Breeding/p1/s1",
+       "wp:Breeding/p1/s2"
+      ]
+     },
+     "more": {
+      "id": "nest1b",
+      "say": "Nests vary in form: one may be a simple cup, another partly roofed, with a runway that leads away from its entrance.",
+      "on": [
+       "wp:Breeding/p1/s3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "eggs1",
+      "say": "One egg is laid each day, and sitting starts only once the last egg is there. The eggs then hatch over one or two days.",
+      "on": [
+       "wp:Breeding/p1/s4",
+       "wp:Breeding/p1/s5",
+       "wp:Breeding/p1/s7"
+      ]
+     },
+     "more": {
+      "id": "eggs1b",
+      "say": "An egg is white, with spots and blotches of a brownish colour. On average it measures 28 mm by 21 mm.",
+      "on": [
+       "wp:Breeding/p1/s6"
+      ]
+     }
+    },
+    {
+     "card": {
+      "id": "card-nest",
+      "card": "nest"
+     },
+     "label": "On the game card, the nest is:"
+    }
+   ]
+  },
+  {
+   "part": "behaviour",
+   "tiles": [
+    {
+     "line": {
+      "id": "beh1",
+      "say": "The female sits on the eggs, and only she broods the chicks. Food is brought to the nest by the male; usually the female then feeds it to the chicks.",
+      "on": [
+       "wp:Breeding/p1/s7",
+       "wp:Breeding/p1/s9",
+       "wp:Breeding/p1/s11"
+      ]
+     },
+     "more": {
+      "id": "beh1b",
+      "say": "A 1903 book has both sexes share the labours of building the nest and sitting on the eggs, and calls the pair affectionate and faithful mates.",
+      "on": [
+       "nest2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "young1",
+      "say": "The chicks hatch nearly naked. Not before the fourth day do their eyes open.",
+      "on": [
+       "wp:Breeding/p1/s8"
+      ]
+     },
+     "more": {
+      "id": "young2",
+      "say": "Once fledged, the young still get about two weeks of care from their parents. The birds try for a second brood too.",
+      "on": [
+       "wp:Breeding/p1/s13",
+       "wp:Breeding/p1/s14"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "east1",
+      "say": "Where both meadowlarks live, each defends its territory against the other, and the two generally do not interbreed.",
+      "on": [
+       "wp:Distribution_and_habitat/p1/s2",
+       "wp:lead/p1/s7"
+      ]
+     },
+     "more": {
+      "id": "terr1",
+      "say": "In one male’s territory, more than a single female may nest.",
+      "on": [
+       "wp:Distribution_and_habitat/p1/s4"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "range",
+   "map": {
+    "fills": [
+     {
+      "area": "su-USB",
+      "kind": "lives",
+      "word": {
+       "id": "map1",
+       "word": "habitat2",
+       "from": "Western U. S.",
+       "to": "Western U. S."
+      },
+      "why": {
+       "id": "map1w",
+       "say": "the book’s words are “Western U. S.”; for them this map fills the main part of the United States whole, which is the map’s own rule (its owner’s ruling of 7 Dec 2026) and not something the book says",
+       "on": [
+        "habitat2"
+       ]
+      }
+     },
+     {
+      "area": "CAN",
+      "kind": "lives",
+      "word": {
+       "id": "map2",
+       "word": "habitat2",
+       "from": "British Provinces",
+       "to": "British Provinces"
+      }
+     },
+     {
+      "area": "MEX",
+      "kind": "lives",
+      "word": {
+       "id": "map3",
+       "word": "habitat2",
+       "from": "in Lower California and some parts of Mexico",
+       "to": "in Lower California and some parts of Mexico"
+      }
+     }
+    ],
+    "not_drawn": [
+     {
+      "word": {
+       "id": "nd1",
+       "word": "habitat2",
+       "from": "N. to Manitoba, Assiniboia, Saskatchewan, Alberta, and British Columbia",
+       "to": "N. to Manitoba, Assiniboia, Saskatchewan, Alberta, and British Columbia"
+      },
+      "why": "a limit (“N. to”): the book says how far north the bird goes, and adds that it is chiefly in the southern portions of these provinces"
+     },
+     {
+      "word": {
+       "id": "nd2",
+       "word": "habitat2",
+       "from": "E. regularly to the edge of the Great Plains",
+       "to": "E. regularly to the edge of the Great Plains"
+      },
+      "why": "a limit (“E. … to”): the book says how far east the bird regularly goes; no area of the map’s set has that name"
+     },
+     {
+      "word": {
+       "id": "nd3",
+       "word": "habitat2",
+       "from": "in the Upper Mississippi valley at large",
+       "to": "in the Upper Mississippi valley at large"
+      },
+      "why": "a river valley, not a land; no area of the map’s set has that name"
+     }
+    ]
+   },
+   "which": {
+    "id": "which",
+    "say": "Each of the three lands is filled whole, more than the book means: it has the bird north to five provinces, chiefly in their southern portions, east regularly to the edge of the Great Plains, and in some parts of Mexico. “About this map” lists what the book names that is not drawn.",
+    "on": [
+     "habitat2"
+    ]
+   },
+   "map_note": {
+    "text": "The map is filled from a book of 1903. For its “Western U. S.” a ruling of the map’s owner fills the main part of the United States whole. Canada and Mexico are filled whole as well; the first line below names the west of Canada and the north of Mexico. Hawaii, where a line below has the bird on one island, Kauai, is left unfilled.",
+    "of": [
+     "map1",
+     "map1w",
+     "map2",
+     "map3",
+     "rng1",
+     "rng3"
+    ]
+   },
+   "tiles": [
+    {
+     "line": {
+      "id": "rng1",
+      "say": "It is found across the west and the middle of North America. It breeds in the west of Canada, in the north of Mexico, and in the west of the United States, westward of the Great Lakes.",
+      "on": [
+       "wp:lead/p1/s2"
+      ]
+     },
+     "more": {
+      "id": "rng1b",
+      "say": "A 1903 book has it go north to Manitoba, Assiniboia, Saskatchewan, Alberta and British Columbia, chiefly in the southern portions of these provinces, and east regularly to the edge of the Great Plains.",
+      "on": [
+       "habitat2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "rng2",
+      "say": "It is a partial migrant. Birds that breed in the range’s northern half fly south for the winter; those farther south stay all year.",
+      "on": [
+       "wp:lead/p1/s2",
+       "wp:lead/p1/s3"
+      ]
+     },
+     "more": {
+      "id": "rng2b",
+      "say": "In winter the range grows: southward and to the south-east it then reaches central Mexico, and eastward the west of Florida.",
+      "on": [
+       "wp:lead/p1/s4"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "rng3",
+      "say": "To control insects, people brought it to Hawaii as well; it now lives on Kauai, one of the islands.",
+      "on": [
+       "wp:Distribution_and_habitat/p3/s1",
+       "wp:Distribution_and_habitat/p3/s2"
+      ]
+     },
+     "more": {
+      "id": "rng3b",
+      "say": "On other islands the attempts failed, likely because the small Indian mongoose lives there, an animal that Kauai does not have.",
+      "on": [
+       "wp:Distribution_and_habitat/p3/s2"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "conservation",
+   "tiles": [
+    {
+     "status": {
+      "id": "status",
+      "wd": "P141"
+     }
+    },
+    {
+     "line": {
+      "id": "con1",
+      "say": "Mowing sometimes destroys nests, with the eggs and young still in them.",
+      "on": [
+       "wp:Distribution_and_habitat/p1/s5"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "con2",
+      "say": "Brown-headed cowbirds are parasites of its nests.",
+      "on": [
+       "wp:Breeding/p2/s1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "fun",
+   "facts": [
+    {
+     "head": {
+      "id": "ff1",
+      "say": "Six states have it as their state bird: Wyoming, Oregon, North Dakota, Nebraska, Montana and Kansas.",
+      "on": [
+       "wp:Relationship_to_humans/p1/s1"
+      ]
+     },
+     "more": {
+      "id": "ff1b",
+      "say": "Just one bird has more states than that: the northern cardinal, which stands for seven.",
+      "on": [
+       "wp:Relationship_to_humans/p1/s2"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff2",
+      "say": "In 2017 the Oregon Legislature had a short-lived dispute over whether the state bird should be the meadowlark or the osprey. One member, Rich Vial, played the meadowlark’s song from his smartphone into the House microphone.",
+      "on": [
+       "wp:Relationship_to_humans/p2/s1",
+       "wp:Relationship_to_humans/p2/s2"
+      ]
+     },
+     "more": {
+      "id": "ff2b",
+      "say": "The compromise, passed on the session’s final day: the osprey is the state raptor, and the meadowlark the state songbird.",
+      "on": [
+       "wp:Relationship_to_humans/p2/s3"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff3",
+      "say": "A 1903 book says the young run about before they can fly, like young quails.",
+      "on": [
+       "nest2"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "names",
+   "tiles": [
+    {
+     "line": {
+      "id": "nam1",
+      "say": "John James Audubon, an American ornithologist, formally described the bird in 1844. The scientific name he gave it, Sturnella neglecta, is still in use.",
+      "on": [
+       "wp:Taxonomy/p1/s1"
+      ]
+     },
+     "more": {
+      "id": "nam1b",
+      "say": "Neglecta comes from a Latin word for overlooked or ignored. Audubon explained that the expedition of Lewis and Clark, in 1803–1806, had told of yellow larks in its account, but that nobody had formally described them.",
+      "on": [
+       "wp:Taxonomy/p1/s2",
+       "wp:Taxonomy/p1/s3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam2",
+      "say": "A 1903 book explains neglecta as Latin for not selected, overlooked, “as the variety long was”, and writes the bird’s name as Western Meadow Lark.",
+      "on": [
+       "H:s"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam3",
+      "say": "These birds have “lark” in their name because of their melodic song. True larks they are not: their family is that of the New World blackbirds.",
+      "on": [
+       "wp:Taxonomy/p2/s1"
+      ]
+     }
+    }
+   ]
+  }
+ ],
+ "candidates": [
+  {
+   "say": "Now and then the two do hybridize where their ranges overlap, but only when mates are scarce. The young of such pairs seem to be of low fertility.",
+   "on": [
+    "wp:Taxonomy/p4/s1",
+    "wp:Taxonomy/p4/s2",
+    "wp:Taxonomy/p4/s3"
+   ],
+   "why": "the page ran long; the line before it says that the two generally do not interbreed"
+  },
+  {
+   "say": "A 1903 book says its habits in general are the same as the eastern bird’s, though in life it looks quite different.",
+   "on": [
+    "voice1"
+   ],
+   "why": "the page ran long; the lead keeps to the song"
+  },
+  {
+   "say": "A 1903 book finds the nest and eggs indistinguishable from those of “magna”, though on average slightly larger and slightly less spotted.",
+   "on": [
+    "nest1"
+   ],
+   "why": "the passages in hand do not say which bird the book means by “magna”, and a child cannot know it"
+  },
+  {
+   "say": "Wikidata lists the bird as active by day.",
+   "on": [
+    "wd:P9566"
+   ],
+   "why": "its source is given only as an item number, and the fact tells a child little"
+  },
+  {
+   "say": "The first specimen described came from Old Fort Union in North Dakota.",
+   "on": [
+    "wp:Taxonomy/p1/s4"
+   ],
+   "why": "a matter for specialists, not for a child of ten"
+  },
+  {
+   "say": "Two subspecies are counted.",
+   "on": [
+    "wp:Taxonomy/p3/s1"
+   ],
+   "why": "needs the word subspecies explained; the article names them only in a list"
+  },
+  {
+   "say": "Over much of its range it stays the whole year; northern birds may move to the south of the range, and some go eastward across the south of the United States.",
+   "on": [
+    "wp:Distribution_and_habitat/p2/s1",
+    "wp:Distribution_and_habitat/p2/s2"
+   ],
+   "why": "the two lines on migration under the map say as much"
+  },
+  {
+   "say": "The nest has a roof woven of grass.",
+   "on": [
+    "wp:Distribution_and_habitat/p1/s3"
+   ],
+   "why": "another sentence has the nest only partly roofed at most; the line on the nest’s forms keeps to that one"
+  },
+  {
+   "say": "It is a medium-sized bird of the icterid family.",
+   "on": [
+    "wp:lead/p1/s1"
+   ],
+   "why": "the family is told under Its names, in plainer words"
+  }
+ ],
+ "not_found": [
+  {
+   "id": "nf-clutch",
+   "what": "clutch",
+   "none": "the number of eggs in a clutch.",
+   "looked": "Wikipedia, “Western meadowlark”, the revision of 26 July 2026: no sentence, list, table or caption gives a number of eggs. Wikidata, item Q1368136, as it stood on 5 October 2026: one figure of the kind, 4.2, a number with a fraction and by its look a mean, which the item does not say; a page may not show it as a count. Coues, 1903, vol. 1, pp. 472–474, the passages held for this bird: the nest and eggs are said to be indistinguishable from those of “magna”, and no number of eggs is given."
+  },
+  {
+   "id": "nf-span",
+   "what": "wingspan",
+   "none": "a wingspan. Wikipedia gives it only in a list of measurements, which this page does not cite.",
+   "looked": "Wikipedia, “Western meadowlark”, the revision of 26 July 2026: its section Description gives a wingspan in a list of measurements, not in a sentence; this page cites sentences alone, so the figure is not shown. Wikidata, item Q1368136, as it stood on 5 October 2026: no wingspan. Coues, 1903, vol. 1, pp. 472–474, the passages held for this bird: none.",
+   "stands": true
+  }
+ ],
+ "doubts": [
+  "The length: Wikipedia’s sentence gives about 20 cm. A list of measurements in the same article gives a span, 16–26 cm, which this page does not cite (a page cites sentences alone). The 1903 book gives no measure of this bird in the passages held.",
+  "The weight: the page shows Wikidata’s two weights, 106 g for a grown male and 89.4 g for a grown female, each with a reference of its own (a paper on the body sizes of birds). Wikipedia has a weight only in its list of measurements, 89–115 g; Wikidata’s two lie inside that span. Wikidata’s third mass, 6.2 g, is marked “birth weight” and is not shown.",
+  "The wingspan: the article has one only in its list of measurements (41 cm); the card prints 38 cm. Neither is shown, and a note in the sources says where the article has it.",
+  "The clutch: no source in hand gives one that a page may show. Wikidata’s “litter size” is 4.2, a number with a fraction; the article gives none, and the 1903 book none in the passages held. The card’s egg limit is the game’s. Nesting has no figure “Eggs in a clutch”, and a note in the sources says what was read.",
+  "Who builds and who sits: the article has the female build the nest, sit on the eggs and brood the chicks; the 1903 book has both sexes share the building and the sitting. Both are shown, each as its source’s: the article’s under Nesting and first under Behaviour, the book’s in the small line under it.",
+  "Days on the eggs: the article gives 13–15 days, the 1903 book 15 or 16. Both are shown, the book’s words under the article’s figure.",
+  "Leaving the nest: the article gives 10–12 days as the age at which the young fledge, the book has them leave the nest in two weeks or less, and the two agree. The name over the figure keeps the article’s word “fledge”, which the page cannot explain from its sources; the book’s words right under it say what happens.",
+  "The roof of the nest: one sentence of the article gives every nest a woven roof of grass, another lets the form vary between a plain cup and a nest with part of a roof. The page keeps to the second, which is the fuller; the first is among the candidates.",
+  "“Semi-low” is the article’s own word for the plants the bird feeds among; the page keeps it, since a plainer word might say more or less than the article does.",
+  "The status: Wikidata’s Least Concern is of the Red List’s edition 2021.3. No sentence of the article speaks of a status; its box names the same status and no year.",
+  "The map, the United States: the book’s “Western U. S.” is drawn as the main part of the United States, whole, by the ruling of 7 Dec 2026 on these very words. The map’s set has a region “West” of the United States; it holds Alaska and Hawaii and leaves out the Great Plains, and the ruling decides in any case. The ground of the fill names the ruling. Its first wording was doubted in round 601, because the book’s passage cannot show a ruling; it now says that filling the whole land is the map’s own rule and not something the book says, and was read true in round 602 together with the place.",
+  "The map, Canada: “British Provinces” is read as the book’s name for the lands of Canada, as on the Eastern Meadowlark’s page, and fills Canada whole by the rule of names. Book and article both mean the west: the book names five provinces after “N. to”, as the northern limit, chiefly in their southern portions; they are listed as not drawn and lie inside the fill. Weighed and not done: marking the set’s region “Western Canada” as “Breeds” for the article’s sentence. It would show breeding in Canada alone, though the same sentence has the bird breed in the west of the United States and the north of Mexico too, for which the set has no fitting area.",
+  "The map, the states the book names: the two Dakotas, Nebraska, Kansas, Indian Territory and Texas stand after “E. regularly to the edge of the Great Plains, as in”, to say where that limit runs. Minnesota, Iowa, Missouri, Wisconsin and Illinois are states where the book has the bird less regularly or more sparingly; by the ruling of 7 Dec 2026 a land that a book calls scarce for the bird is filled. All eleven lie inside the filled United States under the same word of the legend, so none has a fill of its own and none is listed as not drawn. Named in the hand-back.",
+  "The map, Mexico: filled whole for the book’s “some parts of Mexico”; the article names its north as a breeding land and its middle as the far end of the winter range, so the land is not one that an old book alone names. Lower California, the book’s name for the peninsula of Baja California, lies inside the fill and has no fill of its own.",
+  "The map, Hawaii: left unfilled. The article has the bird brought there and found today on one island, Kauai, while the attempts on other islands failed: a small population cut off from the rest of the range, on a part of the land for which the map’s set has no area (the ruling of 7 Dec 2026 on a small part allows leaving such a land plain). The line under the map says so. It first said “is not drawn”; a reader doubted that in round 602, since the map’s frame takes in Hawaii, and passed “is left unfilled” in round 603.",
+  "The map, Florida: the article names its west as the eastern end of the winter range. Florida lies inside the filled United States; a fill “Winters” for it alone would suggest that the bird winters there and nowhere else, so none was added.",
+  "The six states of the first fun fact, and Oregon in the second, are named for a state’s emblem, not as places of the bird; all of them lie inside the filled United States.",
+  "The book’s “magna”: one passage compares nest and eggs with those of “magna”, others speak of “the eastern bird” and “the eastern species”. The passages in hand do not say that these are one bird, so the line on nest and eggs is among the candidates.",
+  "Not used from Wikidata: the range map image (no source of its own, and a page reads nothing from a map of someone else’s). “Diel cycle: diurnality” is among the candidates.",
+  "Length: 60 statements and about 1,200 words on the face, above the guide’s aim; the Range with its map, its legend and the two lines about the map takes over 300 of them. The cuts made for length are among the candidates."
+ ],
+ "status_read": []
+}

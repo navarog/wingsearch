@@ -1,0 +1,26 @@
+{
+ "bird": "Dacelo novaeguineae",
+ "files": {
+  "sections/wikipedia/Laughing_kookaburra.html": {
+   "url": "https://en.wikipedia.org/wiki/Laughing_kookaburra",
+   "fetched": "2026-12-07T14:19:37Z",
+   "bytes": 364936,
+   "sha256": "6569ff1967c5503c5a3386349d940c2a135e369d10301153b6d31950ca9a5cd1",
+   "licence": "CC BY-SA 4.0"
+  },
+  "sections/wikidata/Q824974.json": {
+   "url": "https://www.wikidata.org/wiki/Special:EntityData/Q824974.json",
+   "fetched": "2026-12-05T03:03:19Z",
+   "bytes": 148895,
+   "sha256": "986400cd676216242e7d324fdec70699cc6992e91f4873576b6a79760b3e801e",
+   "licence": "CC0 1.0"
+  },
+  "sections/wikidata/Q824974.html": {
+   "url": "https://www.wikidata.org/wiki/Q824974",
+   "fetched": "2026-12-07T14:19:43Z",
+   "bytes": 536277,
+   "sha256": "97ffdc5993d27cccef4e791c5ae725ea340604fbcd5d73f4b06b7348f881b621",
+   "licence": "CC0 1.0"
+  }
+ }
+}

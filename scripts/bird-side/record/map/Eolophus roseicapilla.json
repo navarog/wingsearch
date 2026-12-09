@@ -1,0 +1,40 @@
+{
+ "bird": "Eolophus roseicapilla",
+ "fills": [
+  {
+   "area": "su-AUS",
+   "kind": "lives",
+   "words": "abundantly dispersed over a great part of the interior of Australia",
+   "fact": "map1"
+  },
+  {
+   "area": "AU-TAS",
+   "kind": "lives",
+   "words": "Tasmania",
+   "fact": "mapw1",
+   "source": "wikipedia"
+  }
+ ],
+ "not_drawn": [
+  {
+   "words": "the country to the north-west of the Blue Mountains",
+   "why": "a direction from a range of mountains, not a land; no area of the map’s set has that name",
+   "fact": "nd1"
+  },
+  {
+   "words": "the plains bordering the river Namoi, particularly under the Nundewar range",
+   "why": "plains named by a river and a range of mountains; no area of the map’s set has either name",
+   "fact": "nd2"
+  },
+  {
+   "words": "the north coast",
+   "why": "a coast named by its direction; no area of the map’s set has that name",
+   "fact": "nd3"
+  },
+  {
+   "words": "to be shipped to England; and as the bird is very hardy, bears cold and confinement extremely well, and is perfectly contented in a cage, there are, perhaps, more of this species living in Europe at the present time",
+   "why": "lands across the sea from Australia; the book names them for birds shipped from Sydney and for a bird that is contented in a cage",
+   "fact": "nd4"
+  }
+ ]
+}

@@ -16,6 +16,14 @@ the map: each is tied to what it rests on, and a visitor finds that behind the s
   are the book's own, proved letter for letter against the scan.
 - **The card** gives what the game prints.
 
+A bird's page can also show a **map of recorded sightings**, in one frame with the range map of this
+part. That map rests on a fifth kind of source, counts of records that GBIF gives out as a download, and
+it is not made with the pages: it has a tool, a way in, a check, a record and rules of its own, in
+[sightings/](sightings/README.md). Its record keeps the DOI of the download, its date, its licence, the
+SHA-256 of the file of counts and the bird's key at GBIF; the licence to expect is non-commercial, the
+credit under a map says that this site uses the counts for no commercial purpose, and that has to stay
+true ([sightings/RULES.md](sightings/RULES.md)). No bird has such a map yet.
+
 A test fails on a statement without a line of the record, a line without a statement, a changed word,
 a text that is neither, and a line that no second reader has read on the words it has today.
 
@@ -72,7 +80,7 @@ where neither list speaks, and requires each refusal.
 | `with-sources.py` | the checks that need the pinned sources; run by hand where they are (below) |
 | `site-maps.py` | the build's measure of a map's pixels, on pictures the site's browser test takes of the site's own page; it answers the measure's one costly question, which paths hold a point, sooner than the build's tool and the same |
 | `test_site_maps.py` | holds that answer of `site-maps.py` to the build's own |
-| `add-labels.py` | adds the fixed words of the pages to the translation workbooks and makes the language files again |
+| `add-labels.py` | adds the fixed words of the pages, and of the maps of recorded sightings, to the translation workbooks and makes the language files again |
 | `game-icons-license.txt` | the licence file of the collection the food icons are from, as it was fetched |
 | `record/facts/<bird>.tsv` | **the record**: every statement of the bird's page, one line for each thing it rests on |
 | `record/texts/<bird>.tsv` | every other text of the page that is not a fixed word, with what it is made from |
@@ -81,7 +89,8 @@ where neither list speaks, and requires each refusal.
 | `map/` | the map base (`base.svg`), its areas and frames, and the rule of the map (`RULE.md`) |
 | `borders.json` | how the base fills each place where maps of the world differ |
 | `RULES-SECTIONS.md` | the rule of a page in sections, in full |
-| `build/` | the build as handed over: generator, checker, planted faults, specs, second readings, the approved fixed words, icons, the pictures cut from the books, the proved passages, the tools. `build/README-SECTIONS.md` says what is where |
+| `sightings/` | the map of recorded sightings: the tool that draws it from a download of GBIF's counts, its way in (`sightings_take_in.py`), its check, its records and its rules. **Not a folder of `take-in.py`'s**: that tool neither writes nor takes out a file of it, or of `src/assets/data/bird-sightings/`, which the site serves from it |
+| `build/` | the build as handed over: generator, checker, planted faults, specs, second readings, the approved fixed words, icons, the pictures cut from the books, the proved passages, the books and volumes that later birds brought, the list of ties with the two files it is made from, the tools. `build/README-SECTIONS.md` says what is where |
 
 What the site serves is made from these and committed: `src/assets/data/bird-side/<bird>.json` (the
 part's markup and its boxes, fetched when the bird's page is opened), `index.json` beside it (which
@@ -93,19 +102,19 @@ sheet (`part.css`) and the lands of the map (`map-base.svg`, one file for every 
 
 | | runs | needs |
 |---|---|---|
-| `check.py`: the files, the page from its pieces, the texts against the record, the readings, the sources' marks, the map's drawing and strokes, the markup, the order | `npm run test:data`, in the workflow | `python3` |
+| `check.py`: the files, the page from its pieces, the texts against the record, the readings, the sources' marks, the map's drawing and strokes, the markup, the order | `npm run test:data`; in the workflow, the job `bird-pages` | `python3` |
 | the build's own `test_map.py`, `test_page_maps.py`, `test_borders.py` (but for its one test that reads Natural Earth's layers) | inside `check.py` | `python3` |
-| `test_check.py`: every planted fault is named, by a finding of its kind that names its statement, its text or its file where it changes one | `npm run test:data`, in the workflow | `python3` |
-| `test_take_in.py`: the way in takes the repository's own pages as they are, names what a changed hand-over changes and refuses what it must | `npm run test:data`, in the workflow | `python3` |
-| `test_site_maps.py`: which paths hold a point, as `site-maps.py` answers it, is what the build's own tool answers, on rings made up for the test and on the base's own, and the build's function finds the same edges with either | `npm run test:data`, in the workflow | `python3` |
-| `test/bird-side.test.mjs`: the four above, and the site's frame (the app's lists are the check's, a map's style among them, the break points, the fonts, the fixed words, the service worker's lists) | `npm run test:data`, in the workflow | |
+| `test_check.py`: every planted fault is named, by a finding of its kind that names its statement, its text or its file where it changes one | `npm run test:data`; in the workflow, the job `bird-pages` | `python3` |
+| `test_take_in.py`: the way in takes the repository's own pages as they are, names what a changed hand-over changes and refuses what it must | `npm run test:data`; in the workflow, the job `bird-pages` | `python3` |
+| `test_site_maps.py`: which paths hold a point, as `site-maps.py` answers it, is what the build's own tool answers, on rings made up for the test and on the base's own, and the build's function finds the same edges with either | `npm run test:data`; in the workflow, the job `bird-pages` | `python3` |
+| `test/bird-side.test.mjs`: the four above, and the site's frame (the app's lists are the check's, a map's style among them, the break points, the fonts, the fixed words, the service worker's lists) | `npm run test:data`; in the workflow the four run in the job `bird-pages` and the frame's checks with the other data tests | |
 | `tools/card-pages/bird-side.test.mjs`: the build serves the repository's files and fetches none ahead of time | `npm run test:pages`, in the workflow | a build |
 | `e2e/bird-side.spec.ts`: the part as a browser draws it, against the record and against the handed-over page; `site-maps.py` on pictures of every bird's map | `npm run test:e2e`, in the workflow | a build, `python3` |
 | `with-sources.py`: the generator makes the same files from the pinned sources; the build's checker reads every line against the sentence it rests on; nothing of Wikipedia's whole in what is about to be committed (`--scrub <git ref>`); the build's planted faults (`--red`) | by hand, and in `npm run test:data` where `BIRD_SIDE_SOURCES` is set | the pinned sources |
 | the one test of `test_borders.py` that reads Natural Earth's layers | by hand: `NATURAL_EARTH_DIR=<folder>` with either of the two above | the layers (49 MB) |
 
 ```bash
-npm run test:data                                                    # what the workflow runs
+npm run test:data                                                    # what the workflow runs, in two jobs
 BIRD_SIDE_SOURCES=<folder> NATURAL_EARTH_DIR=<folder> python3 -I scripts/bird-side/with-sources.py --scrub origin/master
 ```
 
@@ -134,8 +143,9 @@ stroke but the coast's and the rings round small areas.
 ## The fixed words
 
 The site's own words in a part (a section's name, "Close", "About this map") are the lines of
-`build/page/sections/labels-approved.txt`. Each is a row of the `Other` sheet of every translation
-workbook and of every language file:
+`build/page/sections/labels-approved.txt`. The words of the maps of recorded sightings, and of the frame
+a page shows a bird's two maps in, are the lines of a second list, `sightings/labels-approved.txt`. Each
+line of either is a row of the `Other` sheet of every translation workbook and of every language file:
 
 ```bash
 python scripts/bird-side/add-labels.py           # adds the rows the workbooks lack, makes the language files again
@@ -160,13 +170,20 @@ reads everything that is about to be committed beside the pinned articles.
 - **Wikipedia's words**, in the marked blocks of a page and nowhere else: CC BY-SA 4.0, credited on the
   page with the article, its revision and the licence's address.
 - **Wikidata**: CC0.
-- **The books** and the pictures cut from their pages are in the public domain; `build/tools/works.json`
-  and `build/figures/figures-made.json` give the ground for each, and a page says it in its sources.
+- **The books** and the pictures cut from their pages are in the public domain; `build/tools/works.json`,
+  the records of `build/tools/in/works/` (one file a book, for books that `works.json` does not hold;
+  not every one of them is quoted by a page) and
+  `build/figures/figures-made.json` give the ground for each, and a page says it in its sources.
+  The front README names every book a page quotes, and `test/bird-side-books.test.mjs` holds its list
+  to the pages' own Sources and each book to its record.
 - **The food icons** are from the game-icons collection, by Delapouite and Lorc, under CC BY 3.0.
   `build/page/icons.json` names each icon's author and address, `game-icons-license.txt` is the
   collection's own licence file as it was fetched, and a page draws each icon's path unchanged and
   credits it in its sources.
 - **The map base** is made from Natural Earth, which is in the public domain.
+- **The counts of recorded sightings** are GBIF's, under the licence GBIF states for the download they
+  come from, which every map's credit names with the download's DOI and date
+  ([sightings/RULES.md](sightings/RULES.md)). No map of them is in the repository yet.
 - **The signs' fonts** are made from Source Code Pro and Cantarell, under the SIL Open Font License
   (`src/assets/fonts/README.md`).
 

@@ -1,0 +1,26 @@
+{
+ "bird": "Acridotheres tristis",
+ "files": {
+  "sections/wikipedia/Common_myna.html": {
+   "url": "https://en.wikipedia.org/wiki/Common_myna",
+   "fetched": "2026-12-07T12:54:21Z",
+   "bytes": 487363,
+   "sha256": "ba6eff07174e9bd702a4b5cc4b780bc7c306ad4f9b793a5a1cf2d6d72cec067b",
+   "licence": "CC BY-SA 4.0"
+  },
+  "sections/wikidata/Q116667.json": {
+   "url": "https://www.wikidata.org/wiki/Special:EntityData/Q116667.json",
+   "fetched": "2026-12-05T05:23:11Z",
+   "bytes": 224572,
+   "sha256": "aa2f1acd3cf05fefa3558ba99b239625753a139fb804c3c813a85056313ed4e0",
+   "licence": "CC0 1.0"
+  },
+  "sections/wikidata/Q116667.html": {
+   "url": "https://www.wikidata.org/wiki/Q116667",
+   "fetched": "2026-12-07T12:54:57Z",
+   "bytes": 800982,
+   "sha256": "56da066f2d3dc385db8349c126c19e0d5867119fcbc0b50f290c4bdce0c4b0da",
+   "licence": "CC0 1.0"
+  }
+ }
+}

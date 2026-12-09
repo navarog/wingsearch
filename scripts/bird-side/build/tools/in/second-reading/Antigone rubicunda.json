@@ -1,0 +1,39 @@
+{
+ "about": "answers of the second reading, one per part (item id, then the number of the part), each with the words that were given",
+ "entries": {
+  "s-1": {
+   "same": true,
+   "note": "'AUSTRALIAN CRANE.' is set in capitals and small capitals (type style); the Latin name is in full capitals as in the words.",
+   "words": "Sp. 543. GRUS AUSTRALASIANUS, Gould. Australian Crane. Native Companion of the Colonists."
+  },
+  "habitat1-1": {
+   "same": true,
+   "words": "The Grus australasianus is abundantly distributed over the greater portion of Australia from New South Wales on the south to Port Essington on the north; but although it is thus widely diffused, it has not yet been observed in the colony of Swan River, and it does not inhabit Tasmania."
+  },
+  "voice1-1": {
+   "same": true,
+   "words": "In these localities it might then have been seen at almost every season of the year, sometimes singly or in pairs, and at others in flocks of from thirty to forty in number."
+  },
+  "food1-1": {
+   "same": true,
+   "note": "Read line by line, all 22 lines agree. 'M' is followed by a turned comma (M, turned comma, Arthur) as in the words. A small dot stands after 'tame' in 'the tame birds being aroused'; it is lighter than the full stops and stands where no stop belongs, so it looks like a speck on the page. The 'o' of 'of' in 'a pair of wild birds' is a damaged letter but reads 'o'.",
+   "words": "It is not unfrequently captured, and is very easily tamed: when at Paramatta I saw a remarkably fine example walking about the streets in the midst of the inhabitants perfectly at its ease; and Mr. James M‘Arthur informed me that a pair which he had kept in the immediate neighbourhood of his house at Camden, and which had become perfectly domesticated, so far attracted the notice of a pair of wild birds as to induce them to settle and feed near the house, and becoming still tamer, to approach the yard, feed from his hand, and even to follow the domesticated birds into the kitchen, until unfortunately a servant imprudently seizing at one of the wild birds and tearing a handful of feathers from its back, the wildness of its disposition was roused, and darting forth followed by its companion it mounted in the air soaring higher and higher at every circle, at the same time uttering its hoarse call, which was responded to by the tame birds below; for several days did they return and perform the same evolutions without alighting, until the dormant impulses of the tame birds being aroused they also winged their way to some far distant part of the country, and never returned to the home where they had been so long fostered."
+  },
+  "voice2-1": {
+   "same": true,
+   "words": "When near the ground the action of the wings is very laboured; but when soaring in a series of circles at such a height in the air as to be almost imperceptible to human vision, it appears to be altogether as easy and graceful; it is while performing these gyrations that it frequently utters its hoarse croaking cry."
+  },
+  "nest1-1": {
+   "same": true,
+   "words": "It breeds on the ground, usually depositing its two eggs in a slight depression on the bare plains; but occasionally the low swampy lands in the vicinity of the coast are resorted to for that purpose."
+  },
+  "food2-1": {
+   "same": true,
+   "words": "Its food consists of insects, lizards, bulbous roots and various other vegetable substances, in search of which it tears up the earth with great facility with its powerful bill."
+  },
+  "number1-1": {
+   "same": true,
+   "words": "Total length 48 inches"
+  }
+ }
+}

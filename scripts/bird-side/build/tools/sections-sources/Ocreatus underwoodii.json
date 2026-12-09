@@ -1,0 +1,26 @@
+{
+ "bird": "Ocreatus underwoodii",
+ "files": {
+  "sections/wikipedia/White-booted_racket-tail.html": {
+   "url": "https://en.wikipedia.org/wiki/White-booted_racket-tail",
+   "fetched": "2026-12-07T13:56:39Z",
+   "bytes": 145091,
+   "sha256": "c26e89269ac51b0087bb71373f494486bead9169a767e715f21eaa01aa11656c",
+   "licence": "CC BY-SA 4.0"
+  },
+  "sections/wikidata/Q1077059.json": {
+   "url": "https://www.wikidata.org/wiki/Special:EntityData/Q1077059.json",
+   "fetched": "2026-12-05T05:41:17Z",
+   "bytes": 116932,
+   "sha256": "e9b4a2f7a4d07bc06425ddbfefefe3cf3e1be17ccad8e78c57987880462e94a6",
+   "licence": "CC0 1.0"
+  },
+  "sections/wikidata/Q1077059.html": {
+   "url": "https://www.wikidata.org/wiki/Q1077059",
+   "fetched": "2026-12-07T13:56:45Z",
+   "bytes": 432348,
+   "sha256": "78bb9545031580e71dd03085e8d89ce3e627e1ee7dd045edde6ff460d63e40c6",
+   "licence": "CC0 1.0"
+  }
+ }
+}

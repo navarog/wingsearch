@@ -1,0 +1,26 @@
+{
+ "bird": "Sturnella neglecta",
+ "files": {
+  "sections/wikipedia/Western_meadowlark.html": {
+   "url": "https://en.wikipedia.org/wiki/Western_meadowlark",
+   "fetched": "2026-12-07T14:25:05Z",
+   "bytes": 210007,
+   "sha256": "cba31c5a94df30d7bb9153548c3f6a9b6a8d179c6b8d3cbec4711bc0e67ce71c",
+   "licence": "CC BY-SA 4.0"
+  },
+  "sections/wikidata/Q1368136.json": {
+   "url": "https://www.wikidata.org/wiki/Special:EntityData/Q1368136.json",
+   "fetched": "2026-12-05T02:48:11Z",
+   "bytes": 141205,
+   "sha256": "456eaf48ed8f18a8070c136a05230039eb1973f4a05ed0849044372841713ddd",
+   "licence": "CC0 1.0"
+  },
+  "sections/wikidata/Q1368136.html": {
+   "url": "https://www.wikidata.org/wiki/Q1368136",
+   "fetched": "2026-12-07T14:25:10Z",
+   "bytes": 525165,
+   "sha256": "7fa60b0f9733145cac0db5d4346bb4deb363264e3ce798c34f40456484cb3f27",
+   "licence": "CC0 1.0"
+  }
+ }
+}

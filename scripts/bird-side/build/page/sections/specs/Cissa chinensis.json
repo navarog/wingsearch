@@ -1,0 +1,680 @@
+{
+ "bird": "Cissa chinensis",
+ "slug": "common-green-magpie",
+ "name": "Common Green Magpie",
+ "sources": {
+  "wikipedia": "Common_green_magpie",
+  "wikidata": "Q795552"
+ },
+ "why": [
+  "The lead is the colour, because both sources dwell on it: a bright green bird that does not keep its green. The article says that kept or badly fed birds often go turquoise; the book of 1850–83 saw emerald-green turn to “glaucous blue”. The book’s older name for the bird is said there, where the page first quotes the book.",
+  "The article is short (22 sentences) and gives no measure but the clutch, so the page’s one ruler has one row, under Nesting; the packet names no figure, so it has no picture. The book’s words carry the look, the voice and the old range, and the map is filled from the book and from one sentence of the article."
+ ],
+ "parts": [
+  {
+   "part": "lead",
+   "title": "The green that fades",
+   "tiles": [
+    {
+     "line": {
+      "id": "lead1",
+      "say": "Wild birds are usually a bright, lush green. Kept in captivity or poorly fed, a bird often fades to turquoise.",
+      "on": [
+       "wp:lead/p1/s2"
+      ]
+     },
+     "big": true,
+     "more": {
+      "id": "lead1b",
+      "say": "The reason, says Wikipedia’s article: the pigment behind the colour is based on carotenoids.",
+      "on": [
+       "wp:lead/p1/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "old1",
+      "say": "A book of 1850–83 calls this bird by an older name, the Hunting Cissa. It says the colours of its feathers seem to fade very easily:",
+      "on": [
+       "H:s",
+       "size2"
+      ]
+     },
+     "more": {
+      "id": "old1q",
+      "quote": "size2",
+      "from": "the beautiful emerald-green",
+      "to": "exposure to light"
+     }
+    },
+    {
+     "line": {
+      "id": "old2",
+      "say": "In plainer words: a bird with fresh feathers has an emerald-green body. That green gives way to blue, and the chestnut-red of the long wing feathers (the primaries) to brown when light falls on them.",
+      "on": [
+       "size2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "plate",
+      "say": "The book’s plate shows two birds: a male with freshly moulted feathers, and one in the faded colours.",
+      "on": [
+       "size3"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "size",
+   "title": "Size and look",
+   "tiles": [
+    {
+     "line": {
+      "id": "size1",
+      "say": "It belongs to the family of the crows. It is roughly as big as a Eurasian jay, or a little smaller.",
+      "on": [
+       "wp:lead/p1/s1"
+      ]
+     },
+     "more": {
+      "id": "tail",
+      "say": "Its tail is tipped with white, and quite long next to the tails of the other birds in its genus.",
+      "on": [
+       "wp:lead/p1/s3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "look0",
+      "say": "Underneath, its green is slightly lighter. The book of 1850–83 describes the body so:",
+      "on": [
+       "wp:lead/p1/s2",
+       "size1"
+      ]
+     },
+     "more": {
+      "id": "look0q",
+      "quote": "size1",
+      "from": "pale grass-green",
+      "to": "yellow on the forehead"
+     }
+    },
+    {
+     "line": {
+      "id": "look1",
+      "say": "A thick stripe of black crosses each eye. It starts at the bill and ends at the nape, the back of the neck.",
+      "on": [
+       "wp:lead/p1/s2"
+      ]
+     },
+     "more": {
+      "id": "look1b",
+      "say": "In the old book the jet-black stripe begins at the nostrils, goes round the eye and joins up at the back of the head.",
+      "on": [
+       "size1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "look2",
+      "say": "Its bill, its legs and the fleshy rims round its eyes are red. The wings are a reddish maroon.",
+      "on": [
+       "wp:lead/p1/s4",
+       "wp:lead/p1/s5"
+      ]
+     },
+     "more": {
+      "id": "look2b",
+      "say": "The old book calls the red of the wings “rich chestnut-red” and that of the legs, the feet and the skin round the eye “fine red”; the irises of its eyes are crimson.",
+      "on": [
+       "size1",
+       "size4"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "habitat",
+   "tiles": [
+    {
+     "line": {
+      "id": "hab1",
+      "say": "Its home is evergreen forest, bamboo forest included, along with clearings and scrub.",
+      "on": [
+       "wp:lead/p2/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "hab2",
+      "say": "It looks for food at two levels: down on the ground, and up in the treetops.",
+      "on": [
+       "wp:lead/p3/s1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "food",
+   "tiles": [
+    {
+     "tiles": [
+      {
+       "icon": "delapouite/flying-beetle",
+       "word": {
+        "id": "eat1",
+        "wpw": "wp:lead/p3/s1",
+        "from": "invertebrates"
+       }
+      },
+      {
+       "icon": "lorc/snake",
+       "word": {
+        "id": "eat2",
+        "wpw": "wp:lead/p3/s1",
+        "from": "reptiles"
+       }
+      },
+      {
+       "icon": "delapouite/rat",
+       "word": {
+        "id": "eat3",
+        "wpw": "wp:lead/p3/s1",
+        "from": "mammals"
+       }
+      }
+     ],
+     "tiles_note": "A snake stands for “reptiles”."
+    },
+    {
+     "line": {
+      "id": "food1",
+      "say": "A very large share of its food is animal prey: eggs and young birds, mammals, small reptiles and invertebrates without number.",
+      "on": [
+       "wp:lead/p3/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "food2",
+      "say": "Meat from a freshly killed animal is taken too.",
+      "on": [
+       "wp:lead/p3/s2"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "nesting",
+   "tiles": [
+    {
+     "figs": [
+      {
+       "kicker": "Eggs in a clutch",
+       "stat": {
+        "id": "clutch",
+        "fig": "4–6",
+        "unit": "eggs",
+        "as": "usually 4–6 eggs",
+        "on": [
+         "wp:lead/p4/s2"
+        ],
+        "q": "usually"
+       }
+      }
+     ]
+    },
+    {
+     "ruler": {
+      "rows": [
+       {
+        "of": "clutch",
+        "label": "A usual clutch"
+       }
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nest1",
+      "say": "Often the nest sits among tangled climbing vines; other nests are built in trees or in big shrubs.",
+      "on": [
+       "wp:lead/p4/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "eggs1",
+      "say": "Usually four to six eggs are laid.",
+      "on": [
+       "wp:lead/p4/s2"
+      ]
+     },
+     "more": {
+      "id": "young1",
+      "say": "The newborns are usually the first to be fed.",
+      "on": [
+       "wp:lead/p3/s3"
+      ]
+     }
+    },
+    {
+     "card": {
+      "id": "card-nest",
+      "card": "nest"
+     },
+     "label": "On the game card, the nest is:"
+    }
+   ]
+  },
+  {
+   "part": "behaviour",
+   "tiles": [
+    {
+     "wp": {
+      "id": "call",
+      "wpq": "wp:lead/p5/s1",
+      "from": "quite varied",
+      "to": "peep-peep"
+     },
+     "lead_in": "Its voice, in Wikipedia’s words"
+    },
+    {
+     "line": {
+      "id": "voice1",
+      "say": "It often whistles and chatters as well.",
+      "on": [
+       "wp:lead/p5/s2"
+      ]
+     },
+     "more": {
+      "id": "voice-bk",
+      "say": "A Dr. Hamilton, a book of 1850–83 reports, likened its chatter to that of a jay or a magpie, and said it has a pleasant note besides.",
+      "on": [
+       "voice2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "tame",
+      "say": "The same Dr. Hamilton reported that the bird becomes very tame.",
+      "on": [
+       "voice2"
+      ]
+     },
+     "more": {
+      "id": "tame-b",
+      "say": "The old book adds that it bears being kept as well as any other bird of the crow kind.",
+      "on": [
+       "range1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "range",
+   "map": {
+    "fills": [
+     {
+      "area": "NPL",
+      "kind": "lives",
+      "word": {
+       "id": "map1",
+       "word": "range2",
+       "from": "Nepaul",
+       "to": "Nepaul"
+      }
+     },
+     {
+      "area": "IN-TR",
+      "kind": "lives",
+      "word": {
+       "id": "map3",
+       "word": "voice2",
+       "from": "the hills of Tipperah",
+       "to": "the hills of Tipperah"
+      }
+     }
+    ],
+    "not_drawn": [
+     {
+      "word": {
+       "id": "nd1",
+       "word": "range2",
+       "from": "the south-eastern parts of the Himalayas",
+       "to": "the south-eastern parts of the Himalayas"
+      },
+      "why": "a range of mountains, and a part of it at that; no area of the map’s set has that name"
+     },
+     {
+      "word": {
+       "id": "nd2",
+       "word": "range2",
+       "from": "Arakan and Tenasserim",
+       "to": "Arakan and Tenasserim"
+      },
+      "why": "the book gives these two only on report (“said to be found”), not as its own finding"
+     }
+    ]
+   },
+   "which": {
+    "id": "which",
+    "say": "Nepal and Tripura are filled whole for the book’s “Nepaul” and “Tipperah”. Assam is filled for Wikipedia’s sentence and not for the book, which only says that the bird is said to be found there. The Himalayas, Arakan, Tenasserim and Sylhet, which the book names too, are not drawn.",
+    "on": [
+     "range2",
+     "voice2"
+    ]
+   },
+   "map_wikipedia": [
+    {
+     "area": [
+      "IN-AS",
+      "IN-ML",
+      "IN-MN",
+      "IN-MZ",
+      "IN-NL"
+     ],
+     "kind": "lives",
+     "rule": "part",
+     "word": {
+      "id": "mapw0",
+      "wpw": "wp:lead/p2/s1",
+      "from": "north eastern India"
+     }
+    },
+    {
+     "area": "THA",
+     "kind": "lives",
+     "rule": "part",
+     "word": {
+      "id": "mapw1",
+      "wpw": "wp:lead/p2/s1",
+      "from": "central Thailand"
+     }
+    },
+    {
+     "area": "MYS",
+     "kind": "lives",
+     "rule": "named",
+     "word": {
+      "id": "mapw2",
+      "wpw": "wp:lead/p2/s1",
+      "from": "Malaysia"
+     }
+    },
+    {
+     "area": [
+      "ID-AC",
+      "ID-SU",
+      "ID-SB",
+      "ID-RI",
+      "ID-JA",
+      "ID-SS",
+      "ID-BE",
+      "ID-LA"
+     ],
+     "kind": "lives",
+     "rule": "named",
+     "word": {
+      "id": "mapw3",
+      "wpw": "wp:lead/p2/s1",
+      "from": "Sumatra"
+     }
+    }
+   ],
+   "map_note": {
+    "text": "The map is filled from a book of 1850–83 and from a sentence of Wikipedia’s. For the sentence’s north-eastern India five states are filled (Assam, Meghalaya, Manipur, Mizoram and Nagaland), and not the whole of India. Thailand is filled whole, though the sentence names only its central part. Sumatra is filled in the eight provinces that lie on the island. Of Borneo only what belongs to Malaysia is filled. China is left plain: only its far south is named.",
+    "of": [
+     "map1",
+     "map3",
+     "mapw0",
+     "mapw1",
+     "mapw2",
+     "mapw3",
+     "rng1",
+     "rng3"
+    ]
+   },
+   "tiles": [
+    {
+     "line": {
+      "id": "rng1",
+      "say": "Its home is a broad band of land running south-east. It begins in the lower Himalayas of north-eastern India and reaches down into Borneo’s north-west, Sumatra, Malaysia and central Thailand.",
+      "on": [
+       "wp:lead/p2/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "rng2",
+      "say": "A book of 1850–83 gives its home as Nepal and the south-eastern Himalayas, and adds that it is said to be found in Assam, Arakan and Tenasserim too.",
+      "on": [
+       "range2"
+      ]
+     },
+     "more": {
+      "id": "rng2b",
+      "say": "A Dr. Hamilton told its writer that the bird lives in the hills of Tipperah and Sylhet.",
+      "on": [
+       "voice2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "rng3",
+      "say": "In China it is found only in the far south.",
+      "on": [
+       "wp:Taxonomy/p1/s4"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "conservation",
+   "tiles": [
+    {
+     "status": {
+      "id": "status",
+      "wd": "P141"
+     }
+    },
+    {
+     "line": {
+      "id": "con1",
+      "say": "A book of 1850–83 calls it one of the most beautiful birds that could be chosen for an aviary, and is sorry that it was not sent to Europe more often.",
+      "on": [
+       "range1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "fun",
+   "facts": [
+    {
+     "head": {
+      "id": "ff1",
+      "say": "People were said to train this bird to hunt like a hawk and catch small birds.",
+      "on": [
+       "voice2"
+      ]
+     },
+     "more": {
+      "id": "ff1b",
+      "say": "A book of 1850–83 passes this on from a Dr. Hamilton, as something that was said.",
+      "on": [
+       "voice2"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff2",
+      "say": "One of these birds lived for a considerable time in the gardens of the Zoological Society of London.",
+      "on": [
+       "range1"
+      ]
+     },
+     "more": {
+      "id": "ff2b",
+      "say": "The old book calls it “a most attractive object” there.",
+      "on": [
+       "range1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "names",
+   "tiles": [
+    {
+     "line": {
+      "id": "nam1",
+      "say": "The Comte de Buffon, a Frenchman, described the bird in 1775, in his book on the natural history of birds. He gave it no scientific name.",
+      "on": [
+       "wp:Taxonomy/p1/s1",
+       "wp:Taxonomy/p1/s3"
+      ]
+     },
+     "more": {
+      "id": "nam1b",
+      "say": "François-Nicolas Martinet engraved a plate of the bird to go with Buffon’s text; it was coloured by hand.",
+      "on": [
+       "wp:Taxonomy/p1/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam2",
+      "say": "In 1783 Pieter Boddaert, a Dutch naturalist, named it Coracias chinensis. He picked chinensis because he wrongly thought the bird in Martinet’s plate was from China.",
+      "on": [
+       "wp:Taxonomy/p1/s3",
+       "wp:Taxonomy/p2/s3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam3",
+      "say": "Its genus, Cissa, was set up in 1826 by Friedrich Boie, a German zoologist. The name is taken from kissa, Ancient Greek for a jay or a magpie.",
+      "on": [
+       "wp:Taxonomy/p2/s1",
+       "wp:Taxonomy/p2/s2"
+      ]
+     },
+     "more": {
+      "id": "nam3b",
+      "say": "Today the genus holds four species; of this one, five subspecies are recognised.",
+      "on": [
+       "wp:Taxonomy/p2/s1",
+       "wp:Taxonomy/p3/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam4",
+      "say": "In the book of 1850–83 its scientific name is Cissa venatoria.",
+      "on": [
+       "H:s"
+      ]
+     }
+    }
+   ]
+  }
+ ],
+ "candidates": [
+  {
+   "say": "Erwin Stresemann, a German ornithologist, fixed anew in 1952 the place the species is named from: Mergui, in Myanmar’s Tanintharyi Region.",
+   "on": [
+    "wp:Taxonomy/p1/s5"
+   ],
+   "why": "a matter of naming that a child of ten has no use for; it is no statement of where the bird lives, and fills nothing on the map"
+  },
+  {
+   "say": "Boie set up the genus with this bird as its type species.",
+   "on": [
+    "wp:Taxonomy/p2/s1"
+   ],
+   "why": "a term of the trade; the line on the genus says who set it up and when"
+  },
+  {
+   "say": "The plates for Buffon’s work were made under the eye of Edme-Louis Daubenton.",
+   "on": [
+    "wp:Taxonomy/p1/s2"
+   ],
+   "why": "a third name in one small line; the engraver is enough"
+  },
+  {
+   "say": "The old book has the middle tail feathers light grass-green, fading into grey at the tip, and the side ones bluish-grey in their outer half, crossed by a broad black band near the tip.",
+   "on": [
+    "size1"
+   ],
+   "why": "long, and it does not sit easily beside the article’s white-tipped tail; the difference is noted under doubts"
+  },
+  {
+   "say": "The old book says a fine specimen was a most attractive object in the Zoological Society’s gardens because it bears confinement so well.",
+   "on": [
+    "range1"
+   ],
+   "why": "the book does not join the two as cause and effect; each is told by itself"
+  }
+ ],
+ "not_found": [
+  {
+   "id": "nf-span",
+   "what": "wingspan",
+   "none": "a wingspan.",
+   "looked": "Wikipedia, “Common green magpie”, the revision of 15 November 2025: no sentence gives one, and no list, caption or box of the article does. Wikidata, item Q795552, as it stood on 15 November 2026: it has no statement of a wingspan. Gould, 1850–83, vol. 5, the unnumbered page of the “Hunting Cissa”: the passages held give no measure of the bird."
+  },
+  {
+   "id": "nf-weight",
+   "what": "weight",
+   "none": "a weight.",
+   "looked": "Wikipedia, “Common green magpie”, the revision of 15 November 2025: no sentence gives one, and no list, caption or box of the article does. Wikidata, item Q795552, as it stood on 15 November 2026: it has no statement of a mass. Gould, 1850–83, vol. 5, the unnumbered page of the “Hunting Cissa”: the passages held give no measure of the bird."
+  },
+  {
+   "id": "nf-threat",
+   "what": "threats",
+   "none": "a threat to the bird, or whether its numbers rise or fall.",
+   "looked": "Wikipedia, “Common green magpie”, the revision of 15 November 2025: no sentence speaks of either. Wikidata, item Q795552, as it stood on 15 November 2026: the status alone. Gould, 1850–83, vol. 5, the unnumbered page of the “Hunting Cissa”: nothing on either in the passages held."
+  }
+ ],
+ "doubts": [
+  "The picture: the packet names no figure of the book, so the page has no hero. The article gives no measure of the bird (only that it is about the size of a Eurasian jay), the book’s passages give none, and the one figure in hand is the clutch. The checker asks for a bar on a page that shows a figure, so the clutch also stands on a ruler of one row, under Nesting; no second figure of the same unit exists to set beside it.",
+  "The older name: Gould’s account is headed “Cissa venatoria. Hunting Cissa.” The English name is said once in the lead, where the page first quotes the book; the Latin one stands under Its names. The page does not say why the book calls it “Hunting”: the passages do not say so, though one of them passes on that the bird was said to be trained to hunt.",
+  "The book’s year: the works list has The Birds of Asia as 1850–83 (it came out in parts), so the page says “a book of 1850–83”.",
+  "The fading colour: the article ties it to captivity or poor food and to the pigment; the book ties it to light and has the green go to “glaucous blue” and the chestnut-red of the primaries to brown. Both are shown, each as its source’s. Whether the book’s “on exposure to light” is meant of both colours or of the red alone cannot be told from the passage; the plain line keeps the book’s order of words.",
+  "The tail: the article calls it white-tipped; the book has the tail feathers end in grey or bluish-grey, the side ones with a black band near the tip. The article’s stands on the page; the book’s is under candidates.",
+  "The wings: reddish maroon in the article, “rich chestnut-red” in the book (which has the coverts green). Both are shown.",
+  "The map, the book’s part: “Nepaul” fills Nepal and “the hills of Tipperah” fills Tripura (Tipperah is the older English name of Tripura; the book means its hills). “It is also said to be found in Assam, Arakan and Tenasserim” is hearsay in the book’s own words. Assam was first filled for it, since the rule of names leaves out a land where the book calls the bird missing or a straggler and says nothing of a report; the second reader of round 601 doubted that fill, and it was taken out. Arakan and Tenasserim (old names of two coasts of Myanmar) and the Himalayas are listed as not drawn, each with its reason. Sylhet (in Bangladesh) is not drawn either: no area of the set has the name. Its reason was doubted twice by the second readers, who are given neither the set nor a source for where Sylhet lies, so it has no entry of its own in the list of places not drawn; the line under the legend says that it is not drawn.",
+  "The map, the article’s part: one sentence gives the range as a band from north-eastern India down into four lands. India is filled in its part and not whole: the set has a region “Northeast (India)” of six states, but that fill would paint over the book’s Tripura, which the generator refuses, so the place lists the other five states (Assam, Meghalaya, Manipur, Mizoram, Nagaland). Thailand is filled whole by the clause “part” (the sentence says central Thailand, a part the set does not have); Malaysia is filled as named. Sumatra is filled in the eight provinces of the set that lie on the island (Aceh, Sumatera Utara, Sumatera Barat, Riau, Jambi, Sumatera Selatan, Bengkulu, Lampung): a name that holds several areas of the set is filled in each of them, as New Guinea is on three other pages of this half. (Changed in the second pass of 7 Dec 2026, after the second reading; before it the island was not drawn, because the set has it only as provinces under other names.) Borneo is an island shared by three lands, of which Malaysia’s part is filled with Malaysia. China is left unfilled: the article says the bird lives there only in the far south, a small part beside the land.",
+  "Myanmar lies between the map’s two groups of fills and is not filled. No sentence names it as a place of the bird (one names it for the place the species is named from, a matter of taxonomy), and the book names only two of its coasts. The article’s list of subspecies, which a page does not cite, names Myanmar, Indochina and south China; nothing is drawn from a list.",
+  "Wikidata gives 29 statements “endemic to”, each naming one place in India (a park, a reserve, a sanctuary, a village). Nearly all cite eBird, a Cornell work this site links and never copies; and a bird found from India to Borneo is endemic to none of them. None is shown.",
+  "The status is Wikidata’s (least concern, the Red List’s edition 2021.3). No sentence of the article speaks of a status; its box gives the same status, without a year.",
+  "Food pictures: “reptiles” under the snake was read before (a stand-in). “invertebrates” under the beetle and “mammals” under the rat are new pairs for the reader of pictures. The line under the pictures names only the snake: the second reader of round 601 would not pass a line that says what two unread pictures show. If the reader of pictures calls the beetle and the rat stand-ins too, that line has to name them as well.",
+  "What Dr. Hamilton reports in the book (trained to hunt like a hawk; very tame; the hills of Tipperah and Sylhet) is told as his report; the hunting is hearsay even in his words and stands as a fun fact marked so.",
+  "One sentence of the article says that the newborns are usually the first to get food from “them”; it does not say who gives it, nor before whom. The page keeps to that in a small line under Nesting.",
+  "Conservation: the article says nothing of threats or numbers (a note says so). The one line beside the status is the old book’s wish that more of these birds were sent to Europe for aviaries: it is the only thing a source in hand says of people and the bird’s keeping, and it is told as the book’s."
+ ]
+}

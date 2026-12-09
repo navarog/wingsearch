@@ -1,0 +1,14 @@
+{
+ "bird": "Egretta caerulea",
+ "readings": [
+  {
+   "icon": "lorc/crab",
+   "word": "crabs",
+   "where": "a picture under a food word",
+   "seen_before_the_word": "a crab seen from the front: a domed round shell above, two dot eyes, and two big pincer claws held in front; no walking legs drawn (could also be: a clam or mussel shell with a face, or a hermit crab; a crab is much likelier)",
+   "verdict": "fits",
+   "note": "The picture reads as a crab seen from the front, with a domed shell, two eyes and two big pincers, which is the animal the word names.",
+   "round": "701"
+  }
+ ]
+}
