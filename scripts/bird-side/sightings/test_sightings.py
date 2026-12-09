@@ -17,6 +17,7 @@ drawn again. (A bird's map was: with the lists of the day, one bird's counts cam
 
 red_run.py plants a fault for each test here and shows the test red.
 """
+import argparse
 import contextlib
 import hashlib
 import io
@@ -805,13 +806,17 @@ class TheReader(unittest.TestCase):
             ([ok, '2478133\tMelanerpes formicivorus\t76\t-243'], None, 'line 3 has 4 columns; 7 are needed'),
             ([ok, '2478133\tMelanerpes formicivorus\t76.5\t-243\t1\t1\t1'], None, "line 3: lat_cell is '76.5', which is not a whole number"),
             ([ok, '2478133\tMelanerpes formicivorus\t76\t-243\tmany\t1\t1'], None, "line 3: records is 'many', which is not a whole number"),
-            ([ok, 'key\tMelanerpes formicivorus\t76\t-243\t1\t1\t1'], None, "line 3: specieskey is 'key', which is not a whole number"),
             ([ok, '2478133\tMelanerpes formicivorus\t76\t-243\t0\t1\t1'], None, 'line 3: records is 0; a line stands for at least one record'),
             ([ok, '2478133\tMelanerpes formicivorus\t76\t-243\t2\t3\t1'], None, 'line 3: years is 3 with 2 records'),
             ([ok, '2478133\tMelanerpes formicivorus\t76\t-243\t2\t1\t5'], None, 'line 3: datasets is 5 with 2 records'),
             ([ok, '2478133\tMelanerpes formicivorus\t181\t-243\t2\t1\t1'], None, 'line 3: the square lat_cell 181, lon_cell -243 lies outside the world'),
             ([ok, '2478133\tMelanerpes formicivorus\t76\t-361\t2\t1\t1'], None, 'line 3: the square lat_cell 76, lon_cell -361 lies outside the world'),
-            ([ok, '2478133\tMelanerpes formicivorus\t76\t-244\t5\t1\t1'], None, 'line 3: the square lat_cell 76, lon_cell -244 stands twice for the key 2478133'),
+            ([ok, '2478133\tMelanerpes formicivorus\t76\t-244\t5\t1\t1'], None,
+             'line 3: the square lat_cell 76, lon_cell -244 stands twice for the key 2478133 under the name Melanerpes formicivorus'),
+            (['2478133\tx\t76\t-244\t12\t3\t2', '2478133\tx\t76\t-244\t5\t1\t1'], None, 'stands twice for the key 2478133 under the name x'),
+            (['2478133\t\t76\t-244\t12\t3\t2', '2478133\t\t76\t-244\t5\t1\t1'], None, 'line 3: the square lat_cell 76, lon_cell -244 stands twice for the key 2478133'),
+            (['\tMelanerpes formicivorus\t76\t-244\t12\t3\t2', '\tMelanerpes formicivorus\t76\t-244\t5\t1\t1'], None,
+             'stands twice for the species Melanerpes formicivorus'),
             (['2478133\tMelanerpes formicivorus\t76\t-244\t12'], '', 'the first line is no header and has 5 columns'),
             ([ok], 'specieskey\tspecies\tlat_cell\tlon_cell\tyears\tdatasets\textra', 'the table has no column records'),
             (['2478133\tx\t76\t12\t3\t2'], 'specieskey\tspecies\tlat_cell\trecords\tyears\tdatasets', 'the table has neither lat_cell and lon_cell nor cell'),
@@ -866,7 +871,8 @@ class TheReader(unittest.TestCase):
         run = subprocess.run([sys.executable, '-I', os.path.join(HERE, 'sightings.py'), bad, '--keys', KEYS, '--map', MAP, '--out', out],
                              stdout=subprocess.PIPE, stderr=subprocess.PIPE, universal_newlines=True)
         self.assertEqual(run.returncode, 2)
-        self.assertEqual(run.stderr.strip(), 'sightings: the file was refused. line 3: the square lat_cell 76, lon_cell -244 stands twice for the key 2478133')
+        self.assertEqual(run.stderr.strip(), 'sightings: the file was refused. line 3: the square lat_cell 76, lon_cell -244 stands twice '
+                                             'for the key 2478133 under the name Melanerpes formicivorus')
         self.assertFalse(os.path.exists(out))
 
     def test_every_line_is_joined_to_a_card_or_counted(self):
@@ -889,8 +895,13 @@ class TheReader(unittest.TestCase):
         self.assertEqual(sorted(got['rows'][227].squares()), [(80, -200, 12, 4), (81, -200, 1, 1)])
         self.assertEqual(got['merged'], {227: 1, 2: 1})
         self.assertEqual(sorted(got['rows'][178].squares()), [(100, 20, 4, 2), (100, 21, 6, 3)])
-        self.assertEqual(got['joined_by_name'], {178: 2})
-        self.assertEqual(got['no_card'], {5555: ['Avis ignota', 2, 7]})
+        # how each line found its card: by its name where the table of names has it, by its key alone where it has not
+        self.assertEqual(got['joined'][178], {('Astur gentilis', '2480520'): [1, 4, 'name'], ('Accipiter gentilis', None): [1, 6, 'name']})
+        self.assertEqual(got['joined'][227], {('Actitis macularius', '2481798'): [1, 5, 'name'], ('Actitis macularia', '6098965'): [2, 8, 'key']})
+        self.assertEqual(got['joined'][2], {('Melanerpes formicivorus', '2478133'): [4, 21, 'name']})
+        self.assertEqual(got['no_card'], {('5555', 'Avis ignota'): [2, 7]})
+        self.assertEqual((got['apart'], got['key_of_another']), ({}, {}))
+        self.assertEqual(got['key_forms'], {'code': 0, 'number': 10, 'none': 1})
         self.assertEqual(sorted(got['rows'][2].squares()), [(76, -360, 7, 2), (76, -244, 12, 3), (179, -244, 2, 1)])
         self.assertEqual(got['folded'], 2)
         # two lines on the edge for one square, and no other line of the bird: one square
@@ -900,7 +911,7 @@ class TheReader(unittest.TestCase):
         # the same line of the edge twice is refused like any other
         with self.assertRaises(Broken) as caught:
             read(table(['5229153\tAnarhynchus frontalis\t180\t10\t2\t1\t1', '5229153\tAnarhynchus frontalis\t180\t10\t3\t2\t1']), KEYS)
-        self.assertIn('line 3: the square lat_cell 180, lon_cell 10 stands twice for the key 5229153', str(caught.exception))
+        self.assertIn('line 3: the square lat_cell 180, lon_cell 10 stands twice for the key 5229153 under the name Anarhynchus frontalis', str(caught.exception))
         self.assertEqual(len(got['cards']), 747)
         self.assertEqual(sum(len(c['keys']) for c in got['cards']), 746)
         self.assertEqual(sorted(c['card'] for c in got['cards'] if not c['keys']), [178, 399, 653])
@@ -989,7 +1000,7 @@ class TheReader(unittest.TestCase):
         commas = table(['2478133,"Melanerpes formicivorus (Swainson, 1827)",76,-244,12,3,2', '5555,"Avis ignota, of no card",10,10,3,1,1'],
                        header='specieskey,species,lat_cell,lon_cell,records,years,datasets')
         got = read(commas, KEYS)
-        self.assertEqual((got['rows'][2].squares(), got['no_card']), ([(76, -244, 12, 3)], {5555: ['Avis ignota, of no card', 1, 3]}))
+        self.assertEqual((got['rows'][2].squares(), got['no_card']), ([(76, -244, 12, 3)], {('5555', 'Avis ignota, of no card'): [1, 3]}))
         # the command: none of these, and no slip of its own options, ends in a trace
         for file, more, said in ((table([ok, '2478133\tx\t77\t-244\t10000000000000000000\t3\t2']), (), 'no square holds so many'),
                                  (table([]), (), 'holds no line of counts'),
@@ -1049,7 +1060,7 @@ class TheReport(unittest.TestCase):
         ran = run_the_command(a_small_file('made-up-small.tsv'), out, '--cards', '2,357,3')
         self.assertEqual(ran.returncode, 0, ran.stderr)
         self.assertEqual(sorted(os.listdir(out)), ['REPORT.md', 'acorn-woodpecker.html', 'acorn-woodpecker.json', 'acorn-woodpecker.svg',
-                                                   'birds.tsv', 'no-card.tsv', 'seen.css'])
+                                                   'birds.tsv', 'joined.tsv', 'no-card.tsv', 'seen.css'])
         # birds.tsv: a line for each of the 747 cards, and what became of it
         with open(os.path.join(out, 'birds.tsv'), encoding='utf-8') as f:
             rows = [l.rstrip('\n').split('\t') for l in f]
@@ -1064,7 +1075,7 @@ class TheReport(unittest.TestCase):
         w = birds[2]
         self.assertEqual((w['name'], w['squares'], w['records'], w['joined_by'], w['outcome'], w['why'], w['hexagon_width'], w['records_drawn'],
                           w['hexagons_left_out'], w['records_left_out'], w['hexagons_beyond'], w['far_groups_hexagons']),
-                         ('Acorn Woodpecker', '65', '641', 'key', 'map', '', '10', '640', '1', '1', '0', ''))
+                         ('Acorn Woodpecker', '65', '641', 'name', 'map', '', '10', '640', '1', '1', '0', ''))
         self.assertEqual(int(w['hexagons_drawn']), len(sightings_rule.plan([(a, b, 10, 2) for a in range(72, 80) for b in range(-244, -236)], LAND)['drawn']))
         b = birds[357]
         self.assertEqual((b['name'], b['squares'], b['records'], b['outcome'], b['why'], b['frame'], b['hexagons_drawn'], b['records_drawn']),
@@ -1074,6 +1085,11 @@ class TheReport(unittest.TestCase):
         self.assertEqual({r[-1] for r in rows[1:]}, {'made-up counts, not data'})
         with open(os.path.join(out, 'no-card.tsv'), encoding='utf-8') as f:
             self.assertEqual(f.read(), 'specieskey\tspecies\tlines\trecords\tcounts\n98000000\tAvis ignota\t3\t30\tmade-up counts, not data\n')
+        # joined.tsv: the name and the key every card's lines came under
+        with open(os.path.join(out, 'joined.tsv'), encoding='utf-8') as f:
+            self.assertEqual(f.read(), '\t'.join(sightings.JOINED_COLUMNS) + '\n'
+                             '2\tAcorn Woodpecker\tMelanerpes formicivorus\tcard\t2478133\tname\t65\t641\tmade-up counts, not data\n'
+                             '357\tWrybill\tAnarhynchus frontalis\tcard\t5229153\tname\t1\t4\tmade-up counts, not data\n')
         # REPORT.md
         with open(os.path.join(out, 'REPORT.md'), encoding='utf-8') as f:
             report = f.read()
@@ -1081,7 +1097,15 @@ class TheReport(unittest.TestCase):
                      '- Table: `made-up-small.tsv`, 69 lines after a header.',
                      '- Form: the first (lat_cell and lon_cell).',
                      '- Cards in the table of keys: 747. With lines in the file: 2. Without: 745.',
-                     '- Lines of keys that belong to no card: 3, under 1 key (`no-card.tsv`).',
+                     '- What stands in the column `specieskey`: a code on 0 lines, a whole number on 69 lines, nothing on 0 lines.',
+                     '- Different names in the column `species`: 3. Lines without a name: 0.',
+                     '- Lines joined to a card by their name (`species`, through the table of names): 66. By their key alone (a number of the '
+                     'table of keys; the name is no card\'s, or the table has no column `species`): 0, for 0 cards.',
+                     '- Cards found under another name than their own: none.',
+                     '- Names that came under two keys: none.',
+                     '- Cards whose lines came under two names: none.',
+                     '- Lines that belong to no card (their name is no card\'s, and their key is no number of the table of keys): 3, '
+                     'under 1 pair of a key and a name (`no-card.tsv`).',
                      '- Birds that would get a map of sightings: 1. Birds with lines that fall back to their filled map: 1.',
                      '  - fewer than 8 hexagons are drawn: 1.',
                      '- Records in hexagons that the rule leaves out: 1 of 645 (0.16%).',
@@ -1096,7 +1120,7 @@ class TheReport(unittest.TestCase):
         out = os.path.join(scratch(), 'out')
         ran = run_the_command(a_small_file('counts.tsv'), out, '--cards', '2', '--date', '7 December 2026', '--doi', '10.15468/dl.abc123', '--licence', 'CC0 1.0')
         self.assertEqual(ran.returncode, 0, ran.stderr)
-        for name in ('birds.tsv', 'no-card.tsv', 'REPORT.md'):
+        for name in ('birds.tsv', 'joined.tsv', 'no-card.tsv', 'REPORT.md'):
             with open(os.path.join(out, name), encoding='utf-8') as f:
                 text = f.read()
             self.assertNotIn('ade-up', text, name)
@@ -1152,7 +1176,7 @@ class ThePicture(unittest.TestCase):
         self.assertEqual(self.ran.returncode, 0, self.ran.stderr)
         self.assertEqual(sorted(self.svgs), ['acorn-woodpecker', 'red-crossbill', 'sri-lanka-frogmouth', 'swainsons-hawk'])
         self.assertEqual(sorted(os.listdir(self.out)), sorted(
-            ['REPORT.md', 'birds.tsv', 'no-card.tsv', 'seen.css'] + [b + e for b in self.svgs for e in ('.svg', '.html', '.json')]))
+            ['REPORT.md', 'birds.tsv', 'joined.tsv', 'no-card.tsv', 'seen.css'] + [b + e for b in self.svgs for e in ('.svg', '.html', '.json')]))
         with open(os.path.join(self.out, 'REPORT.md'), encoding='utf-8') as f:
             report = f.read()
         self.assertIn('Card 357, Wrybill: no map. Only 3 hexagons would be drawn; a map needs 8.', report)
@@ -1168,14 +1192,14 @@ class ThePicture(unittest.TestCase):
         # a file in which no bird gets a map, into the same folder: no piece of the first run is left beside its report
         ran = run_the_command(table(['2478133\tMelanerpes formicivorus\t76\t-244\t12\t3\t2'], name='made-up-one-line.tsv'), out)
         self.assertEqual(ran.returncode, 0, ran.stderr)
-        self.assertEqual(sorted(os.listdir(out)), ['REPORT.md', 'birds.tsv', 'no-card.tsv', 'seen.css'])
+        self.assertEqual(sorted(os.listdir(out)), ['REPORT.md', 'birds.tsv', 'joined.tsv', 'no-card.tsv', 'seen.css'])
         with open(os.path.join(out, 'REPORT.md'), encoding='utf-8') as f:
             self.assertIn('- Card 2, Acorn Woodpecker: no map.', f.read())
         # and a download without its credit (no map is drawn) takes the pieces of an earlier run away too
         self.assertEqual(run_the_command(five(), out).returncode, 0)
         self.assertEqual(sorted(os.listdir(out)), first)
         self.assertEqual(run_the_command(a_download(), out).returncode, 3)
-        self.assertEqual(sorted(os.listdir(out)), ['REPORT.md', 'birds.tsv', 'no-card.tsv'])
+        self.assertEqual(sorted(os.listdir(out)), ['REPORT.md', 'birds.tsv', 'joined.tsv', 'no-card.tsv'])
         # a folder that holds anything else is refused, and nothing in it is touched
         self.assertEqual(run_the_command(five(), out).returncode, 0)
         for name, what in (('notes.txt', 'a note'), ('other.json', '{"slug": "other"}'), ('stray.svg', '<svg/>')):
@@ -1309,7 +1333,7 @@ class ThePicture(unittest.TestCase):
         run = run_the_command(a_download(), out)
         self.assertEqual(run.returncode, 3)
         self.assertIn('no map was drawn. A map from a download carries its credit', run.stderr)
-        self.assertEqual(sorted(os.listdir(out)), ['REPORT.md', 'birds.tsv', 'no-card.tsv'])
+        self.assertEqual(sorted(os.listdir(out)), ['REPORT.md', 'birds.tsv', 'joined.tsv', 'no-card.tsv'])
         with open(os.path.join(out, 'REPORT.md'), encoding='utf-8') as f:
             self.assertNotIn('ade-up', f.read())
         out = os.path.join(scratch(), 'out')
@@ -1576,12 +1600,14 @@ class TheDownload(unittest.TestCase):
         for slug, card in (('acorn-woodpecker', 2), ('sri-lanka-frogmouth', 435)):
             with open(os.path.join(out, slug + '.json'), encoding='utf-8') as f:
                 numbers = json.load(f)
-            # the download by its DOI, its date, its licence and its key; the file of counts by its SHA-256; the bird by its keys
+            # the download by its DOI, its date, its licence and its key; the file of counts by its SHA-256; the bird by the keys
+            # the file gave for its lines, as text, and by the names they came under
             self.assertEqual((numbers['doi'], numbers['date'], numbers['licence'], numbers['licence_address'], numbers['download_key']),
                              ('10.15468/dl.abc123', '08 December 2026', 'CC BY-NC 4.0', 'http://creativecommons.org/licenses/by-nc/4.0/legalcode', KEY))
             self.assertEqual(numbers['file_sha256'], sightings_read.sha256_of(counts))
-            self.assertEqual(numbers['keys'], by_card[card]['keys'])
-            self.assertTrue(numbers['keys'] and all(isinstance(k, int) for k in numbers['keys']))
+            self.assertEqual(numbers['keys'], [str(k) for k in by_card[card]['keys']])
+            self.assertEqual(numbers['names'], [by_card[card]['scientific']])
+            self.assertTrue(all(k not in numbers for k in ('also', 'lines_from', 'filed_under')))        # one file, and no name of a region
             self.assertIs(numbers['made_up'], False)
             self.assertIn('https://doi.org/%s' % numbers['doi'], numbers['words']['credit'])
             self.assertIn('Licence: %s (%s).' % (numbers['licence'], numbers['licence_address']), numbers['words']['credit'])
@@ -1910,6 +1936,725 @@ class TheMadeUpCounts(unittest.TestCase):
         with self.assertRaises(SystemExit), contextlib.redirect_stderr(said):
             made_up.main(['five', os.path.join(scratch(), 'counts.zip'), '--keys', KEYS, '--map', MAP, '--lists', MADE_UP_LISTS])
         self.assertIn('must hold "made-up"', said.getvalue())
+
+
+# ---------------------------------------------------------------- the join by name, and the table of names
+
+NAMES = sightings_read.names_beside(KEYS)
+REGION = 'mainland Australia and Tasmania'
+# The request the tool's first download was made from, as that download's own record holds it, with made-up
+# numbers in the place of its keys: the tool's request is this text with two changes.
+RUN_REQUEST = (
+    'SELECT specieskey, species, FLOOR(decimallatitude * 2) AS lat_cell, FLOOR(decimallongitude * 2) AS lon_cell, COUNT(*) AS records, '
+    'COUNT(DISTINCT "year") AS years, COUNT(DISTINCT datasetkey) AS datasets FROM occurrence WHERE occurrencestatus = \'PRESENT\' '
+    'AND hascoordinate = TRUE AND hasgeospatialissues = FALSE AND basisofrecord IN (\'HUMAN_OBSERVATION\', \'MACHINE_OBSERVATION\', \'OBSERVATION\') '
+    'AND license IN (\'CC0_1_0\', \'CC_BY_4_0\', \'CC_BY_NC_4_0\') AND "year" >= 2000 AND (coordinateuncertaintyinmeters IS NULL OR '
+    'coordinateuncertaintyinmeters <= 30000) AND ( specieskey IN (1111111, 2222222, 3333333) OR species IN (\'Accipiter gentilis\', '
+    '\'Astur gentilis\', \'Nannopterum brasilianum\', \'Nannopterum brasilianus\', \'Phalacrocorax brasilianus\', \'Phasianus versicolor\') ) '
+    'GROUP BY specieskey, species, FLOOR(decimallatitude * 2), FLOOR(decimallongitude * 2)')
+
+
+def made(what, *more):
+    """A made-up file in one of a download's own shapes (made_up.py: codes, follow-up, probe, names-list), made once."""
+    if (what,) + more not in _made:
+        path = os.path.join(scratch(), 'made-up-%s.zip' % '-'.join((what,) + tuple(m.strip('-') for m in more)))
+        with contextlib.redirect_stdout(io.StringIO()):
+            made_up.main([what, path, '--keys', KEYS, '--map', MAP, '--lists', MADE_UP_LISTS] + list(more))
+        _made[(what,) + more] = path
+    return _made[(what,) + more]
+
+
+def codes_read():
+    if 'codes-read' not in _made:
+        _made['codes-read'] = read(made('codes'), KEYS)
+    return _made['codes-read']
+
+
+def codes_run():
+    """A run of the command on the made-up file with codes, for every card."""
+    if 'codes-run' not in _made:
+        out = os.path.join(scratch(), 'out')
+        ran = run_the_command(made('codes'), out, '--cards', 'all')
+        assert ran.returncode == 0, ran.stderr
+        _made['codes-run'] = out
+    return _made['codes-run']
+
+
+def names_rows():
+    with open(NAMES, encoding='utf-8') as f:
+        return [line.rstrip('\n').split('\t') for line in f]
+
+
+def a_names_table(change):
+    """A copy of the table of names whose rows (lists of cells, the header first) a function has changed; gives its path."""
+    rows = names_rows()
+    change(rows)
+    path = os.path.join(scratch(), 'names.tsv')
+    with open(path, 'w', encoding='utf-8', newline='') as f:
+        f.write(''.join('\t'.join(row) + '\n' for row in rows))
+    return path
+
+
+def under(got, card, name):
+    """What a card's lines under one name came to: {key: [lines, records, how]}."""
+    return {key: v for (said, key), v in got['joined'].get(card, {}).items() if said == name}
+
+
+class TheTableOfNames(unittest.TestCase):
+    def test_it_gives_every_card_its_own_name_and_a_name_to_one_card(self):
+        cards, _ = sightings_read.read_keys(KEYS)
+        by_name = sightings_read.read_names(NAMES, cards)
+        rows = names_rows()
+        self.assertEqual(rows[0], ['card_id', 'scientific_name', 'name', 'kind', 'asked', 'joined', 'region', 'source'])
+        self.assertEqual(len(by_name), len(rows) - 1)                      # no name twice, in any case of its letters
+        for c in cards:
+            own = [n for n in c['names'] if n['kind'] == 'card']
+            self.assertEqual([(n['name'], n['request'], n['joined'], n['region']) for n in own], [(c['scientific'], 'yes', True, None)], c['card'])
+        for row in rows[1:]:
+            self.assertEqual(len(row), 8, row)
+            self.assertIn(row[3], sightings_read.KINDS)
+            self.assertTrue(row[7].strip(), row)                           # every row says where its name comes from
+        # the full request asks every card's own name and the six names of the tool's first request beside them
+        asked = sorted(row[2] for row in rows[1:] if row[4] == 'yes')
+        beside = sorted(row[2] for row in rows[1:] if row[4] == 'yes' and row[3] != 'card')
+        self.assertEqual(len(asked), len(cards) + 6)
+        self.assertEqual(beside, ['Anser caerulescens', 'Astur gentilis', 'Nannopterum brasilianus', 'Phalacrocorax brasilianus',
+                                  'Phasianus versicolor', 'Sternula nereis'])
+        self.assertEqual(sorted(row[2] for row in rows[1:] if row[3] == 'earlier-request'),
+                         ['Astur gentilis', 'Nannopterum brasilianus', 'Phalacrocorax brasilianus', 'Phasianus versicolor'])
+        # a card whose name is a race's: the species is asked and never joined, and the species is never another card's name here
+        for card, species in ((481, 'Anser caerulescens'), (530, 'Sternula nereis')):
+            entry = by_name[species.lower()]
+            self.assertEqual((entry['card'], entry['kind'], entry['request'], entry['joined'], entry['apart']), (card, 'species-of-race', 'yes', False, 'species'))
+        # card 399's name of three words is asked by two, and the species it is a race of is another card's own name
+        self.assertEqual((by_name['phasianus versicolor']['card'], by_name['phasianus versicolor']['request']), (399, 'yes'))
+        self.assertEqual((by_name['phasianus colchicus']['card'], by_name['phasianus colchicus']['kind']), (503, 'card'))
+        # a name of Wikidata's that GBIF's list holds is asked by a request that follows the full one, and joined
+        entry = by_name['dryobates pubescens']
+        self.assertEqual((entry['card'], entry['kind'], entry['request'], entry['joined'], entry['region']), (100, 'wikidata-taxon-name', 'follow-up', True, None))
+        # a name tied by GBIF's list alone is joined by a person's yes; one is joined for a region alone
+        for card, name in ((95, 'Astur cooperii'), (99, 'Nannopterum auritum'), (353, 'Icthyophaga leucogaster'), (414, 'Rhyacornis fuliginosa'),
+                           (525, 'Megalurus punctatus'), (597, 'Pica nutallii'), (697, 'Cyanocompsa brissonii'), (272, 'Taeniopygia guttata')):
+            entry = by_name[name.lower()]
+            self.assertEqual((entry['card'], entry['kind'], entry['request'], entry['joined'], entry['region']),
+                             (card, 'gbif-list', 'follow-up', True, REGION if card == 272 else None), name)
+            row = next(row for row in rows if row[2] == name)
+            self.assertEqual(row[5], 'confirmed on 2026-12-09')
+            self.assertIn('the name GBIF\'s list files the bird under', row[7])
+            self.assertIn('confirmed by a person on 9 Dec 2026', row[7])
+        self.assertEqual(sorted(row[2] for row in rows[1:] if row[6]), ['Taeniopygia guttata'])
+        # a name that only eBird's taxonomy ties to its card waits for a person's yes
+        entry = by_name['tyto furcata']
+        self.assertEqual((entry['card'], entry['kind'], entry['request'], entry['joined'], entry['apart']), (22, 'ebird', 'no', False, 'to be confirmed'))
+        for row in rows[1:]:
+            if row[3] in sightings_read.BY_A_YES:
+                self.assertTrue(row[5] == 'to be confirmed' or row[5].startswith('confirmed on '), row)
+        # no row holds a count, a key or a DOI of a download
+        for row in rows[1:]:
+            self.assertIsNone(re.search(r'10\.\d{4,9}/|\b\d{7}-\d{15}\b|\brecords\b', row[7]), row)
+
+    def test_a_table_that_breaks_its_rules_is_refused_in_one_sentence(self):
+        def add(*cells):
+            return lambda rows: rows.append(list(cells))
+
+        def cell(name, column, value):
+            def change(rows):
+                row = next(row for row in rows if row[2] == name)
+                row[rows[0].index(column)] = value
+            return change
+
+        def without(name):
+            return lambda rows: rows.remove(next(row for row in rows if row[2] == name))
+
+        cases = (
+            # a name belongs to one card: a second card for a name is refused, and both cards are named
+            (add('3', 'Recurvirostra americana', 'Melanerpes formicivorus', 'wikidata-alias', 'no', 'yes', '', 'made up for this test'),
+             'the table of names gives the name Melanerpes formicivorus to two cards (2 and 3): a name belongs to one card'),
+            (add('3', 'Recurvirostra americana', 'melanerpes Formicivorus', 'wikidata-alias', 'no', 'yes', '', 'made up for this test'),
+             'is not two or three words of plain letters'),
+            (add('2', 'Melanerpes formicivorus', 'Dryobates pubescens', 'wikidata-alias', 'no', 'yes', '', 'made up for this test'),
+             'gives the name Dryobates pubescens to two cards (100 and 2)'),
+            (add('2', 'Melanerpes formicivorus', 'Picus formicivorus', 'wikidata-alias', 'no', 'yes', '', ''),
+             'does not say where the name Picus formicivorus (card 2) comes from (`source`)'),
+            (add('2', 'Melanerpes formicivorus', 'Picus formicivorus', 'hearsay', 'no', 'yes', '', 'made up for this test'),
+             'gives the name Picus formicivorus (card 2) the kind "hearsay"'),
+            (add('2', 'Melanerpes formicivorus', 'Picus formicivorus', 'wikidata-alias', 'maybe', 'yes', '', 'made up for this test'),
+             'says "maybe" of whether the name Picus formicivorus is asked; it is yes, follow-up, no'),
+            (add('2', 'Melanerpes formicivorus', 'Picus formicivorus', 'wikidata-alias', 'no', 'perhaps', '', 'made up for this test'),
+             'says "perhaps" of whether the name Picus formicivorus (card 2) is joined'),
+            (add('2', 'Melanerpes formicivorus', 'Picus formicivorus', 'gbif-list', 'follow-up', 'yes', '', 'made up for this test'),
+             'a name of the kind gbif-list is joined by a person\'s yes alone'),
+            (add('2', 'Melanerpes formicivorus', 'Picus formicivorus', 'ebird', 'no', 'confirmed on 2026-02-30', '', 'made up for this test'),
+             'a name of the kind ebird is joined by a person\'s yes alone'),
+            (add('2', 'Melanerpes formicivorus', 'Picus formicivorus', 'wikidata-alias', 'no', 'yes', 'the Moon', 'made up for this test'),
+             'joins the name Picus formicivorus for the region "the Moon", which is none this tool knows'),
+            (add('2', 'Melanerpes formicivorus', 'Picus formicivorus', 'gbif-list', 'no', 'to be confirmed', REGION, 'made up for this test'),
+             'names a region for the name Picus formicivorus, which is not joined'),
+            (add('2', 'Melanerpes formicivorus', 'Picus formicivorus', 'species-of-race', 'yes', 'no', '', 'made up for this test'),
+             'says Picus formicivorus is the species of card 2, whose name Melanerpes formicivorus is not a race of it'),
+            (add('9999', 'Avis ignota', 'Avis ignota', 'card', 'yes', 'yes', '', 'made up for this test'), 'names the card 9999, which is no card of the table of keys'),
+            (add('2', 'Picus formicivorus', 'Picus formicivorus', 'wikidata-alias', 'no', 'yes', '', 'made up for this test'),
+             'calls card 2 Picus formicivorus, and the table of keys calls it Melanerpes formicivorus'),
+            (cell('Anser caerulescens', 'joined', 'yes'), 'a name of the kind species-of-race is the whole species of a race and is never joined'),
+            (cell('Melanerpes formicivorus', 'asked', 'no'), 'the own name of card 2 is asked by the full request and joined everywhere'),
+            (cell('Melanerpes formicivorus', 'joined', 'to be confirmed'), 'is joined; the cell says "yes"'),
+            (without('Melanerpes formicivorus'), 'the table of names has no row of the kind card for card 2'),
+            (lambda rows: rows.__setitem__(0, rows[0][:5] + rows[0][6:]), 'the table of names does not have the columns'),
+        )
+        for change, said in cases:
+            with self.assertRaises(Broken) as caught:
+                read(five(), KEYS, names_path=a_names_table(change))
+            self.assertIn(said, str(caught.exception))
+        with self.assertRaises(Broken) as caught:
+            read(five(), KEYS, names_path=os.path.join(scratch(), 'names.tsv'))
+        self.assertEqual(str(caught.exception), 'there is no table of names names.tsv')
+        # and the command says the sentence, writes nothing, and ends with 2
+        out = os.path.join(scratch(), 'out')
+        ran = run_the_command(five(), out, '--names', a_names_table(cases[0][0]))
+        self.assertEqual((ran.returncode, ran.stderr.strip()), (2, 'sightings: the file was refused. ' + cases[0][1]))
+        self.assertFalse(os.path.exists(out))
+
+    def test_one_changed_cell_turns_a_name_to_be_confirmed_into_a_joined_one(self):
+        got = codes_read()
+        # as the table stands: the lines under the name are read, counted apart under the card it is proposed for, and give it no square
+        code = next(key for (name, key) in got['apart'][22])
+        self.assertEqual(got['apart'][22], {('Tyto furcata', code): [2, 13, 'to be confirmed']})
+        self.assertNotIn(22, got['rows'])
+        self.assertNotIn(22, got['joined'])
+
+        def yes(rows):
+            row = next(row for row in rows if row[2] == 'Tyto furcata')
+            self.assertEqual(row[5], 'to be confirmed')
+            row[5] = 'confirmed on 2026-12-10'
+
+        changed = a_names_table(yes)
+        with open(changed, encoding='utf-8') as f:
+            after = [line.rstrip('\n').split('\t') for line in f]
+        differ = [(a, b) for old, new in zip(names_rows(), after) for a, b in zip(old, new) if a != b]
+        self.assertEqual(differ, [('to be confirmed', 'confirmed on 2026-12-10')])          # one cell, and no other
+        now = read(made('codes'), KEYS, names_path=changed)
+        self.assertEqual(sorted(now['rows'][22].squares()), [(60, -200, 9, 3), (61, -200, 4, 2)])
+        self.assertEqual(now['joined'][22], {('Tyto furcata', code): [2, 13, 'name']})
+        self.assertNotIn(22, now['apart'])
+        # nothing else of the reading changed
+        for what in ('lines', 'no_card', 'merged', 'key_forms'):
+            self.assertEqual(now[what], got[what], what)
+        self.assertEqual({card: rows.squares() for card, rows in now['rows'].items() if card != 22}, {card: rows.squares() for card, rows in got['rows'].items()})
+
+
+class TheJoinByName(unittest.TestCase):
+    def test_a_file_whose_keys_are_codes_is_read_and_every_line_is_joined_by_its_name(self):
+        got = codes_read()
+        n_five = read(five(), KEYS)['lines']
+        # every key is a code, and no key's form stopped the reading
+        self.assertEqual(got['key_forms'], {'code': n_five + 637, 'number': 0, 'none': 0})
+        self.assertEqual((got['lines'], got['form'], got['names'], got['without_name']), (n_five + 637, 'squares', 19, 0))
+        with zipfile.ZipFile(made('codes')) as z:
+            table_inside = z.read(made_up.TABLE_AS_A_DOWNLOADS).decode('utf-8').splitlines()
+        self.assertEqual(table_inside[0], 'specieskey\tspecies\tlat_cell\tlon_cell\trecords\tyears\tdatasets')
+        keys = {line.split('\t')[0] for line in table_inside[1:]}
+        self.assertEqual(len(keys), 21)
+        self.assertTrue(all(re.fullmatch(r'[0-9A-Z]{4,5}', key) and not key.isdigit() for key in keys), keys)
+        # the five birds: square for square what the file with the numbers of the table of keys gives them
+        numbers = read(five(), KEYS)
+        for card in made_up.FIVE:
+            self.assertEqual(sorted(got['rows'][card].squares()), sorted(numbers['rows'][card].squares()), card)
+            (name, key), (lines, records, how) = next(iter(got['joined'][card].items()))
+            self.assertEqual((len(got['joined'][card]), how, lines), (1, 'name', len(numbers['rows'][card])), card)
+        # a card under another name of the table of names
+        self.assertEqual(list(under(got, 100, 'Dryobates pubescens').values()), [[3, 15, 'name']])
+        self.assertEqual(sorted(got['rows'][100].squares()), [(84, -180, 9, 3), (84, -179, 4, 2), (85, -180, 2, 1)])
+        # a name under two keys: both are the card's, and the square both gave is one
+        self.assertEqual(sorted(under(got, 227, 'Actitis macularius').values()), [[2, 7, 'name'], [2, 8, 'name']])
+        self.assertEqual(sorted(got['rows'][227].squares()), [(80, -200, 12, 4), (81, -200, 2, 1), (82, -200, 1, 1)])
+        # a card under two names in one square
+        self.assertEqual((list(under(got, 178, 'Accipiter gentilis').values()), list(under(got, 178, 'Astur gentilis').values())),
+                         ([[2, 10, 'name']], [[1, 3, 'name']]))
+        self.assertEqual(sorted(got['rows'][178].squares()), [(100, 20, 7, 2), (100, 21, 6, 3)])
+        self.assertEqual(got['merged'], {227: 1, 178: 1})
+        # the species of a card that is one race of it: counted apart, and no square of the card's
+        self.assertEqual([(card, sorted(v for v in got['apart'][card].values())) for card in (481, 530)],
+                         [(481, [[3, 49, 'species']]), (530, [[2, 10, 'species']])])
+        self.assertTrue(all(card not in got['rows'] and card not in got['joined'] for card in (481, 530)))
+        # a card whose name of three words is asked by two; the species it is a race of is another card's, and stays that card's
+        self.assertEqual(list(under(got, 399, 'Phasianus versicolor').values()), [[2, 16, 'name']])
+        self.assertEqual(list(under(got, 503, 'Phasianus colchicus').values()), [[2, 20, 'name']])
+        # a name in double quotes
+        self.assertEqual(list(under(got, 91, 'Corvus corax').values()), [[2, 19, 'name']])
+        # the names no card has: by key and name
+        self.assertEqual(sorted((name, v) for (key, name), v in got['no_card'].items()),
+                         [('Avis ignota', [2, 6]), ('Avis ignota', [3, 9]), ('Avis incognita', [1, 6])])
+        self.assertEqual(sum(v[0] for card in got['joined'].values() for v in card.values()), n_five + 618)
+        self.assertEqual(sum(v[0] for card in got['apart'].values() for v in card.values()), 13)
+        self.assertEqual(got['key_of_another'], {})
+
+    def test_a_line_whose_name_is_no_cards_goes_by_a_number_of_the_table_of_keys(self):
+        # the name decides where the table of names has it; a number of the table of keys decides where it has not
+        got = read(table(['2478133\tAvis ignota\t76\t-244\t12\t3\t2',              # no card's name, a number of card 2: by the key
+                          'ZZ9Z\tAvis ignota\t77\t-244\t5\t1\t1',                  # no card's name, a code: no card
+                          '2478133\tAnarhynchus frontalis\t-88\t340\t4\t2\t1',     # card 357's name, a number of card 2: the name decides
+                          '12.0\tAvis ignota\t78\t-244\t1\t1\t1',                  # a number written with a point is the number
+                          '\\N\t\t79\t-244\t1\t1\t1']), KEYS)                      # neither a key nor a name
+        self.assertEqual(got['joined'], {2: {('Avis ignota', '2478133'): [1, 12, 'key']}, 357: {('Anarhynchus frontalis', '2478133'): [1, 4, 'name']}})
+        self.assertEqual(got['key_of_another'], {('Anarhynchus frontalis', '2478133'): 1})
+        self.assertEqual(got['no_card'], {('ZZ9Z', 'Avis ignota'): [1, 5], ('12', 'Avis ignota'): [1, 1], (None, ''): [1, 1]})
+        self.assertEqual(got['key_forms'], {'code': 1, 'number': 3, 'none': 1})
+        self.assertEqual((got['names'], got['without_name']), (2, 1))
+        # a table without the column species: every line by its key, as before the table of names
+        only_keys = read(table(['2478133\t76\t-244\t12\t3\t2', 'ZZ9Z\t77\t-244\t5\t1\t1'], header='specieskey\tlat_cell\tlon_cell\trecords\tyears\tdatasets'), KEYS)
+        self.assertEqual((only_keys['joined'], only_keys['no_card'], only_keys['has_species']),
+                         ({2: {('', '2478133'): [1, 12, 'key']}}, {('ZZ9Z', ''): [1, 5]}, False))
+
+    def test_the_report_and_the_tables_say_how_every_line_found_its_card(self):
+        out = codes_run()
+        n = sightings_words.number
+        n_five = read(five(), KEYS)['lines']
+        with open(os.path.join(out, 'REPORT.md'), encoding='utf-8') as f:
+            report = f.read()
+        _, codes = made_up.codes_lines(argparse.Namespace(seed=made_up.SEED, map=MAP, keys=KEYS, lists=MADE_UP_LISTS))
+        for said in (
+                '- Table: `made-up-counts.csv`, %s lines after a header.' % n(n_five + 637),
+                '- What stands in the column `specieskey`: a code on %s lines, a whole number on 0 lines, nothing on 0 lines.' % n(n_five + 637),
+                '- Different names in the column `species`: 19. Lines without a name: 0.',
+                '- Cards in the table of keys: 747. With lines in the file: 13. Without: 731. With no line but lines that are counted apart (below): 3.',
+                '- Lines joined to a card by their name (`species`, through the table of names): %s. By their key alone (a number of the table '
+                'of keys; the name is no card\'s, or the table has no column `species`): 0, for 0 cards.' % n(n_five + 618),
+                '- Cards found under another name than their own: Downy Woodpecker (card 100, under Dryobates pubescens, 3 lines); Northern Goshawk '
+                '(card 178, under Astur gentilis, 1 line); Australian Zebra Finch (card 272, under Taeniopygia guttata, 402 lines); Green Pheasant '
+                '(card 399, under Phasianus versicolor, 2 lines).',
+                '- Names that came under two keys: Actitis macularius (card 227: %s); Avis ignota (no card: %s).'
+                % (', '.join(sorted(codes[(227, 'Actitis macularius')])), ', '.join(sorted(codes[(None, 'Avis ignota')]))),
+                '- Cards whose lines came under two names: Northern Goshawk (card 178: Accipiter gentilis, Astur gentilis).',
+                '- Lines of the whole species of a card that is one race of it: Greater Snow Goose (card 481, under Anser caerulescens, 3 lines with '
+                '49 records); New Zealand Fairy Tern (card 530, under Sternula nereis, 2 lines with 10 records). They are counted apart',
+                '- Lines under a name that waits for a person\'s yes (`to be confirmed` in the table of names): Barn Owl (card 22, under Tyto furcata, '
+                '2 lines with 13 records). They are counted apart under the card the name is proposed for and give it no square',
+                '- Australian Zebra Finch (card 272) is joined to the name Taeniopygia guttata within the region "mainland Australia and Tasmania" '
+                'alone. Inside the region: 402 squares with 2,013 records. Outside the card\'s region: 6 squares with 124 records; they are counted '
+                'apart, and are never drawn or added to the card\'s numbers.',
+                '- Squares that stood twice for one card (under two keys or two names of the card, or on a line of the world\'s last edge) were made '
+                'one: Northern Goshawk (card 178, 1 squares), Spotted Sandpiper (card 227, 1 squares).',
+                '- Lines that belong to no card (their name is no card\'s, and their key is no number of the table of keys): 6, under 3 pairs of a '
+                'key and a name (`no-card.tsv`).'):
+            self.assertIn(said, report)
+        # birds.tsv: a card whose only lines are counted apart has no square of its own and no map
+        with open(os.path.join(out, 'birds.tsv'), encoding='utf-8') as f:
+            birds = {int(r[0]): r for r in (l.rstrip('\n').split('\t') for l in list(f)[1:])}
+        self.assertEqual(birds[481][3:8], ['3', '49', 'species of its race', 'no map', 'lines of the whole species'])
+        self.assertEqual(birds[22][3:8], ['2', '13', 'name to be confirmed', 'no map', 'lines under a name that waits for a yes'])
+        self.assertEqual((birds[272][3:7], birds[100][3:7]), (['402', '2013', 'other name', 'map'], ['3', '15', 'other name', 'falls back']))
+        self.assertEqual((birds[178][5], birds[2][5], birds[3][5]), ('name and other name', 'name', ''))
+        # joined.tsv: every name and key a card's lines came under; no-card.tsv: the others
+        with open(os.path.join(out, 'joined.tsv'), encoding='utf-8') as f:
+            joined = [l.rstrip('\n').split('\t') for l in f]
+        self.assertEqual(tuple(joined[0]), sightings.JOINED_COLUMNS)
+        self.assertEqual([r[2:] for r in joined if r[0] in ('272', '481', '22', '399')], [
+            ['Tyto furcata', 'ebird', codes_of(22), 'name, counted apart: to be confirmed', '2', '13', 'made-up counts, not data'],
+            ['Taeniopygia guttata', 'gbif-list', codes_of(272), 'name', '402', '2013', 'made-up counts, not data'],
+            ['Taeniopygia guttata', 'gbif-list', codes_of(272), 'name, counted apart: outside the card\'s region', '6', '124', 'made-up counts, not data'],
+            ['Phasianus versicolor', 'earlier-request', codes_of(399), 'name', '2', '16', 'made-up counts, not data'],
+            ['Anser caerulescens', 'species-of-race', codes_of(481), 'name, counted apart: the whole species of a race', '3', '49', 'made-up counts, not data']])
+        with open(os.path.join(out, 'no-card.tsv'), encoding='utf-8') as f:
+            no_card = [l.rstrip('\n').split('\t') for l in f]
+        self.assertEqual(sorted(r[1:] for r in no_card[1:]), [['Avis ignota', '2', '6', 'made-up counts, not data'], ['Avis ignota', '3', '9', 'made-up counts, not data'],
+                                                             ['Avis incognita', '1', '6', 'made-up counts, not data']])
+        self.assertTrue(all(re.fullmatch(r'[0-9A-Z]{4,5}', r[0]) for r in no_card[1:]))
+        # a bird's record keeps the keys the file gave for its lines, as text, and the names they came under
+        with open(os.path.join(out, 'acorn-woodpecker.json'), encoding='utf-8') as f:
+            record = json.load(f)
+        self.assertEqual((record['keys'], record['names']), ([codes_of(2)], ['Melanerpes formicivorus']))
+
+    def test_a_table_without_squares_is_read_for_its_names_and_draws_nothing(self):
+        got = read(made('probe'), KEYS)
+        lines = made_up.probe_lines(argparse.Namespace(seed=made_up.SEED))
+        by_name = {name: [l for l in lines if l[1] == name] for _, name in made_up.PROBE_NAMES}
+        self.assertEqual((got['form'], got['lines'], got['rows']), ('none', len(lines), {}))
+        self.assertEqual(list(under(got, 2, 'Melanerpes formicivorus').values()),
+                         [[len(by_name['Melanerpes formicivorus']), sum(l[-1] for l in by_name['Melanerpes formicivorus']), 'name']])
+        self.assertEqual(list(under(got, 178, 'Astur gentilis').values()), [[len(by_name['Astur gentilis']), sum(l[-1] for l in by_name['Astur gentilis']), 'name']])
+        self.assertEqual([v for v in got['no_card'].values()], [[len(by_name['Avis ignota']), sum(l[-1] for l in by_name['Avis ignota'])]])
+        # the records by what stands in each column that says how a record was made
+        for column, at in (('license', 2), ('basisofrecord', 3), ('occurrencestatus', 4), ('hascoordinate', 5), ('hasgeospatialissues', 6)):
+            want = {}
+            for l in lines:
+                v = want.setdefault(l[at], [0, 0])
+                v[0] += 1
+                v[1] += l[-1]
+            self.assertEqual(got['tallies'][column], want, column)
+        # the command writes the report and the three tables, and no map
+        out = os.path.join(scratch(), 'out')
+        ran = run_the_command(made('probe'), out, '--cards', 'all')
+        self.assertEqual(ran.returncode, 0, ran.stderr)
+        self.assertEqual(sorted(os.listdir(out)), ['REPORT.md', 'birds.tsv', 'joined.tsv', 'no-card.tsv'])
+        self.assertIn('the table has no squares: the report and the tables were written, and no map can be drawn from such a table', ran.stdout)
+        with open(os.path.join(out, 'REPORT.md'), encoding='utf-8') as f:
+            report = f.read()
+        for said in ('- Form: a table without squares (no lat_cell and lon_cell, no cell): it is read for its names and counts.',
+                     '## The records by licence and by kind', '### By status (`occurrencestatus`)',
+                     '| `DETECTED` | %d | %s |' % (got['tallies']['occurrencestatus']['DETECTED'][0], sightings_words.number(got['tallies']['occurrencestatus']['DETECTED'][1])),
+                     'None: the table has no squares, so nothing can be planned or drawn from it.'):
+            self.assertIn(said, report)
+        with open(os.path.join(out, 'birds.tsv'), encoding='utf-8') as f:
+            birds = {int(r[0]): r for r in (l.rstrip('\n').split('\t') for l in list(f)[1:])}
+        self.assertEqual((birds[2][5:7], birds[178][5:7], birds[3][6]), (['name', 'no squares'], ['other name', 'no squares'], 'no lines'))
+
+
+def codes_of(card):
+    """The one code the made-up file gives a card's lines (a card with one name and one code)."""
+    got = codes_read()
+    keys = {key for (_, key) in list(got['joined'].get(card, {})) + list(got['apart'].get(card, {}))}
+    assert len(keys) == 1, (card, keys)
+    return keys.pop()
+
+
+class TwoFilesAsOne(unittest.TestCase):
+    def test_the_file_of_a_request_that_follows_the_full_one_is_read_with_it(self):
+        both = read([made('codes'), made('follow-up')], KEYS)
+        first = codes_read()
+        self.assertEqual(both['lines'], first['lines'] + 401)
+        self.assertEqual([(f['file'], f['lines']) for f in both['files']], [('made-up-codes.zip', first['lines']), ('made-up-follow-up.zip', 401)])
+        self.assertEqual((both['file'], both['sha256']), (first['file'], first['sha256']))
+        # a card with lines in both files: its own name in the first, another in the second; the squares both gave are one, their records added
+        self.assertEqual((list(under(both, 201, 'Picoides borealis').values()), list(under(both, 201, 'Leuconotopicus borealis').values())),
+                         ([[200, 800, 'name']], [[200, 600, 'name']]))
+        squares = {(lat, lon): records for lat, lon, records, _ in both['rows'][201].squares()}
+        self.assertEqual((len(squares), sum(squares.values()), both['merged'][201]), (360, 1400, 40))
+        self.assertEqual((squares[(60, -180)], squares[(68, -180)], squares[(69, -161)], squares[(77, -161)]), (4, 7, 7, 3))
+        # a card whose lines lie in the second file alone, and the cards of the first
+        self.assertEqual((both['from_files'][201], both['from_files'][95], both['from_files'][2], both['from_files'][272]), ([0, 1], [1], [0], [0]))
+        self.assertEqual((len(both['rows'][95]), both['rows'][95].total()), (200, 1200))
+        self.assertEqual(both['no_card'][(next(k for k, name in both['no_card'] if name == 'Avis secunda'), 'Avis secunda')], [1, 2])
+        # every other card is what the first file alone gives it
+        for card, rows in first['rows'].items():
+            if card != 201:
+                self.assertEqual(rows.squares(), both['rows'][card].squares(), card)
+        # the same two files in the other order give the same squares
+        other = read([made('follow-up'), made('codes')], KEYS)
+        self.assertEqual({card: sorted(rows.squares()) for card, rows in other['rows'].items()}, {card: sorted(rows.squares()) for card, rows in both['rows'].items()})
+
+    def test_a_name_with_lines_in_two_files_is_refused_and_named(self):
+        with self.assertRaises(Broken) as caught:
+            read([made('codes'), made('follow-up', '--clash')], KEYS)
+        self.assertEqual(str(caught.exception), 'the name Dryobates pubescens has lines in two files (made-up-codes.zip and made-up-follow-up-clash.zip): '
+                         'a square\'s records of one name would be counted twice. A name\'s lines are read from one file')
+        # the same file twice, and two files of two shapes
+        with self.assertRaises(Broken) as caught:
+            read([made('follow-up'), made('follow-up')], KEYS)
+        self.assertIn('has lines in two files (made-up-follow-up.zip and made-up-follow-up.zip), and so have 2 more names', str(caught.exception))
+        with self.assertRaises(Broken) as caught:
+            read([made('codes'), five('cell')], KEYS)
+        self.assertIn('are not of one shape (the same columns for the square): they cannot be read as one', str(caught.exception))
+        with self.assertRaises(Broken) as caught:
+            read([made('codes'), table(['ZZ9Z\tAvis tertia\t1\t1\t1\t1\t1'])], KEYS)
+        self.assertIn('are not of one shape (counts of a download in both, or made-up counts in both)', str(caught.exception))
+        # a file given twice whose lines carry no name
+        nameless = table(['2478133\t76\t-244\t12\t3\t2'], header='specieskey\tlat_cell\tlon_cell\trecords\tyears\tdatasets')
+        with self.assertRaises(Broken) as caught:
+            read([nameless, nameless], KEYS)
+        self.assertEqual(str(caught.exception), 'the file counts.tsv was given twice')
+        # a slip in the second file is said with the file's name
+        with self.assertRaises(Broken) as caught:
+            read([made('codes'), table(['ZZ9Z\tAvis tertia\t1\t1\t0\t1\t1'], name='made-up-second.tsv')], KEYS)
+        self.assertEqual(str(caught.exception), 'made-up-second.tsv: line 2: records is 0; a line stands for at least one record')
+        # and the command refuses, writes nothing, and ends with 2
+        out = os.path.join(scratch(), 'out')
+        ran = subprocess.run([sys.executable, '-I', os.path.join(HERE, 'sightings.py'), made('codes'), made('follow-up', '--clash'), '--keys', KEYS,
+                              '--map', MAP, '--out', out], stdout=subprocess.PIPE, stderr=subprocess.PIPE, universal_newlines=True)
+        self.assertEqual(ran.returncode, 2)
+        self.assertIn('sightings: the file was refused. the name Dryobates pubescens has lines in two files', ran.stderr)
+        self.assertFalse(os.path.exists(out))
+
+    def test_a_birds_record_and_credit_name_every_download_its_lines_came_from(self):
+        # two downloads: the made-up tables under names that do not say so, each with its own record
+        first, second = a_download_of(made('codes'), '0001234-261208123456789', '10.15468/dl.abc123', 'http://creativecommons.org/licenses/by-nc/4.0/legalcode'), \
+            a_download_of(made('follow-up'), '0005678-261209123456789', '10.15468/dl.xyz789', 'http://creativecommons.org/licenses/by/4.0/legalcode',
+                          created='2026-12-09T08:00:00.000+00:00')
+        out = os.path.join(scratch(), 'out')
+        ran = subprocess.run([sys.executable, '-I', os.path.join(HERE, 'sightings.py'), first, second, '--keys', KEYS, '--map', MAP, '--out', out,
+                              '--cards', '2,95,201'], stdout=subprocess.PIPE, stderr=subprocess.PIPE, universal_newlines=True)
+        self.assertEqual(ran.returncode, 0, ran.stderr)
+        one = 'Sightings: GBIF.org (08 December 2026) GBIF Occurrence Download https://doi.org/10.15468/dl.abc123. Licence: CC BY-NC 4.0 (http://creativecommons.org/licenses/by-nc/4.0/legalcode).'
+        two = 'Sightings: GBIF.org (09 December 2026) GBIF Occurrence Download https://doi.org/10.15468/dl.xyz789. Licence: CC BY 4.0 (http://creativecommons.org/licenses/by/4.0/legalcode).'
+        also = [{'file_sha256': sightings_read.sha256_of(second), 'doi': '10.15468/dl.xyz789', 'date': '09 December 2026', 'licence': 'CC BY 4.0',
+                 'licence_address': 'http://creativecommons.org/licenses/by/4.0/legalcode', 'download_key': '0005678-261209123456789'}]
+        for slug, lines_from, credits in (('acorn-woodpecker', [0], [one]), ('coopers-hawk', [1], [two]), ('red-cockaded-woodpecker', [0, 1], [one, two])):
+            with open(os.path.join(out, slug + '.json'), encoding='utf-8') as f:
+                record = json.load(f)
+            self.assertEqual((record['file_sha256'], record['doi'], record['download_key']), (sightings_read.sha256_of(first), '10.15468/dl.abc123', '0001234-261208123456789'))
+            self.assertEqual((record['also'], record['lines_from']), (also, lines_from), slug)
+            self.assertEqual([text for kind, text in record['words']['parts']['credit'] if kind == 'credit'], credits, slug)
+            with open(os.path.join(out, slug + '.html'), encoding='utf-8') as f:
+                piece = f.read()
+            self.assertEqual(re.findall(r'<span data-seen="credit">([^<]*)</span>', piece), credits, slug)
+            self.assertEqual(sightings.again(record, LAND)[1], piece)
+        with open(os.path.join(out, 'REPORT.md'), encoding='utf-8') as f:
+            report = f.read()
+        for said in ('2 files of one shape, read as one:', '## The download of file 1', '## The download of file 2',
+                     '- Citation: GBIF.org (09 December 2026) GBIF Occurrence Download https://doi.org/10.15468/dl.xyz789'):
+            self.assertIn(said, report)
+        # every file has its own record: one record for two files, and the three options beside two files, stop the command
+        for more, said in ((['--meta', sightings_download.meta_beside(first)], 'Every file of counts has its own record of its download: 2 files were given and 1 records'),
+                           (['--date', '9 December 2026', '--doi', '10.15468/dl.abc123', '--licence', 'CC0 1.0'], '--date, --doi and --licence state one download, and 2 files were given')):
+            out = os.path.join(scratch(), 'out')
+            ran = subprocess.run([sys.executable, '-I', os.path.join(HERE, 'sightings.py'), first if more[0] == '--meta' else a_download(),
+                                  second if more[0] == '--meta' else table(['ZZ9Z\tAvis tertia\t1\t1\t1\t1\t1']), '--keys', KEYS, '--map', MAP, '--out', out] + more,
+                                 stdout=subprocess.PIPE, stderr=subprocess.PIPE, universal_newlines=True)
+            self.assertEqual(ran.returncode, 2, ran.stderr)
+            self.assertIn(said, ran.stderr)
+            self.assertFalse(os.path.exists(out))
+
+
+def a_download_of(made_up_zip, key, doi, licence, created='2026-12-08T10:15:30.123+00:00'):
+    """A download's two files around the table of a made-up file, under names that do not say that it is made up:
+    for the tests of what a map from a download is. (Still made up; nothing is drawn from it outside these tests.)"""
+    d = scratch()
+    counts = os.path.join(d, 'gbif-%s.zip' % key)
+    with zipfile.ZipFile(made_up_zip) as z:
+        text = z.read(z.namelist()[0])
+    with zipfile.ZipFile(counts, 'w', zipfile.ZIP_DEFLATED) as z:
+        z.writestr('%s.csv' % key, text)
+    with open(os.path.join(d, 'gbif-%s.meta.json' % key), 'w', encoding='utf-8') as f:
+        json.dump(dict(META, key=key, doi=doi, license=licence, created=created), f)
+    return counts
+
+
+class TheRegion(unittest.TestCase):
+    # (the place, its latitude and longitude to a hundredth of a degree, and the area of the map base that the middle
+    # of the place's square lies in, or None where that middle lies in the sea). The latitudes and longitudes are
+    # written from memory; the base's answer for a square's middle is what ties each to its place.
+    IN = (('the tip of Cape York', -10.69, 142.53, None), ('Darwin', -12.46, 130.84, None), ('Broome', -17.96, 122.24, 'AU-WA'),
+          ('Perth', -31.95, 115.86, 'AU-WA'), ('Adelaide', -34.93, 138.60, 'AU-SA'), ('Melbourne', -37.81, 144.96, 'AU-VIC'),
+          ('Sydney', -33.87, 151.21, 'AU-NSW'), ('Brisbane', -27.47, 153.03, None), ('Hobart', -42.88, 147.33, 'AU-TAS'),
+          # an island close to the coast lies in the squares of the coast's own boxes
+          ('Kangaroo Island', -35.80, 137.20, 'AU-SA'), ('Melville Island', -11.55, 130.90, 'AU-NT'), ('K\'gari', -25.25, 153.15, 'AU-QLD'))
+    OUT = (('Kupang, on Timor', -10.18, 123.58, 'ID-NT'), ('Dili, on Timor', -8.56, 125.57, 'su-TLX'), ('Rote', -10.75, 123.10, 'ID-NT'),
+           ('Sumba', -9.70, 120.00, 'ID-NT'), ('Merauke, on the south coast of New Guinea', -8.47, 140.33, 'ID-PA'),
+           ('Lord Howe Island', -31.55, 159.08, None), ('Norfolk Island', -29.03, 167.95, None), ('Auckland', -36.85, 174.76, None),
+           ('Lisbon, in Portugal', 38.72, -9.14, 'su-PRX'), ('San Juan, in Puerto Rico', 18.47, -66.11, 'PRI'),
+           # the islands of the strait between the mainland and Tasmania lie between the two boxes' rows
+           ('King Island', -39.87, 143.98, None), ('Flinders Island', -40.00, 148.05, None))
+
+    @staticmethod
+    def square(lat, lon):
+        return int(math.floor(lat * 2)), int(math.floor(lon * 2))
+
+    def test_the_named_places_are_in_and_out(self):
+        import sightings_region
+        self.assertEqual(sorted(sightings_region.REGIONS), [REGION])
+        self.assertEqual(sightings_region.short_of(REGION), 'Australia')
+        for places, where in ((self.IN, True), (self.OUT, False)):
+            for name, lat, lon, area in places:
+                sq = self.square(lat, lon)
+                self.assertIs(sightings_region.inside(REGION, *sq), where, name)
+                self.assertEqual(LAND.area_of_square(*sq), area, name)
+        # the squares on the two sides of an edge: the last row inside the north edge at 11.0 south, and the first beyond it
+        self.assertEqual([sightings_region.inside(REGION, lat, 262) for lat in (-23, -22)], [True, False])
+        self.assertEqual([sightings_region.inside(REGION, -60, lon) for lon in (224, 225, 307, 308)], [False, True, True, False])
+        self.assertEqual([sightings_region.inside(REGION, lat, 290) for lat in (-89, -88, -82, -81, -80, -79)], [False, True, True, False, False, True])
+
+    def test_the_boxes_stand_on_whole_and_half_degrees_and_on_no_border_of_a_state(self):
+        import sightings_region
+        short, boxes = sightings_region.REGIONS[REGION]
+        self.assertEqual(len(boxes), 5)
+        for south, north, west, east, what, why in boxes:
+            for edge in (south, north, west, east):
+                self.assertEqual(edge * 2, int(edge * 2), what)
+            self.assertTrue(south < north and west < east, what)
+            self.assertEqual(sorted(why), ['east', 'north', 'south', 'west'], what)          # every edge has its reason
+            self.assertTrue(all(reason.strip() for reason in why.values()), what)
+            # the meridians and the parallels that states of Australia end on: no edge lies on one
+            self.assertFalse({west, east} & {129.0, 138.0, 141.0}, what)
+            self.assertFalse({south, north} & {-26.0, -29.0}, what)
+        self.assertEqual(len(sightings_region.squares_of(REGION)), sum((n - s) * (e - w) for s, n, w, e in sightings_region.boxes_of(REGION)))   # no two boxes share a square
+        # nothing of a region is drawn: no program that draws reads it
+        for name in ('sightings_draw.py', 'sightings_rule.py', 'sightings_grid.py', 'sightings_land.py'):
+            with open(os.path.join(HERE, name), encoding='utf-8') as f:
+                self.assertNotIn('sightings_region', f.read(), name)
+
+    def test_the_boxes_hold_what_the_map_base_draws_of_the_mainland_and_tasmania_and_no_other_land(self):
+        import sightings_region
+        squares = sightings_region.squares_of(REGION)
+        # every square whose middle the base gives Australia lies in a box, and no square of a box has its middle in another country
+        self.assertEqual(LAND.squares_of('AUS') - squares, set())
+        others = {LAND.country_of(LAND.area_of_square(*sq)) for sq in squares if LAND.area_of_square(*sq)}
+        self.assertEqual(others, {'AUS'})
+        # the outline's own numbers, which the reasons of the edges state: the two largest rings of Australia's coast
+        rings = sorted((ring for ring, _ in LAND.paths['a-AUS'][1]), key=len, reverse=True)[:2]
+        points = [[(P.lat(y), x / P.units + P.central) for x, y in ring] for ring in rings]
+        mainland, tasmania = points
+
+        def north(west, east):
+            return max(lat for lat, lon in mainland if west <= lon < east)
+
+        got = (min(lon for _, lon in mainland), max(lon for _, lon in mainland), min(lat for lat, _ in mainland),
+               north(112.5, 127.5), north(127.5, 142.0), north(142.0, 144.0), north(144.0, 154.0),
+               min(lon for _, lon in tasmania), max(lon for _, lon in tasmania), min(lat for lat, _ in tasmania), max(lat for lat, _ in tasmania))
+        want = (113.18, 153.60, -39.14, -13.74, -11.18, -10.71, -14.24, 144.65, 148.34, -43.61, -40.67)
+        for a, b in zip(got, want):
+            self.assertAlmostEqual(a, b, delta=0.006)
+        said = ' '.join(reason for box in sightings_region.REGIONS[REGION][1] for reason in box[5].values())
+        for number in ('113.18', '153.60', '39.14', '13.74', '11.18', '10.71', '14.24', '144.65', '148.34', '43.61', '40.67'):
+            self.assertIn(number, said)
+
+    def test_a_name_joined_for_a_region_gives_the_card_its_squares_inside_and_counts_the_others_apart(self):
+        got = codes_read()
+        code = codes_of(272)
+        inside = set((lat, lon, records, years) for lat, lon, records, years in made_up.REGION_INSIDE + made_up.REGION_EDGE_IN)
+        self.assertEqual(set(got['rows'][272].squares()), inside)
+        self.assertEqual((len(inside), sum(s[2] for s in inside)), (402, 2013))
+        self.assertEqual(got['joined'][272], {('Taeniopygia guttata', code): [402, 2013, 'name']})
+        outside = made_up.REGION_EDGE_OUT + made_up.REGION_OUT
+        self.assertEqual(got['apart'][272], {('Taeniopygia guttata', code): [len(outside), sum(s[2] for s in outside), 'outside the card\'s region']})
+        self.assertEqual((len(outside), sum(s[2] for s in outside)), (6, 124))
+        # without the region in the table the name is joined everywhere: the eight squares more are the card's
+        everywhere = read(made('codes'), KEYS, names_path=a_names_table(lambda rows: next(row for row in rows if row[2] == 'Taeniopygia guttata').__setitem__(6, '')))
+        self.assertEqual((len(everywhere['rows'][272]), everywhere['rows'][272].total(), 272 in everywhere['apart']), (408, 2137, False))
+        # a table without squares cannot say where a line lies: the lines of such a name are counted apart
+        probe = read(table(['ZZ9Z\tTaeniopygia guttata\tCC0_1_0\t7'], header='specieskey\tspecies\tlicense\trecords'), KEYS)
+        self.assertEqual((probe['apart'], probe['joined']),
+                         ({272: {('Taeniopygia guttata', 'ZZ9Z'): [1, 7, 'no square to say whether it lies in the card\'s region']}}, {}))
+
+    def test_the_legend_of_such_a_map_says_under_which_name_the_records_are_filed(self):
+        out = codes_run()
+        line = 'records filed under T. guttata, Australia only'
+        self.assertEqual(sightings_words.filed_under_line('Taeniopygia guttata', REGION), line)
+        with open(os.path.join(out, 'australian-zebra-finch.json'), encoding='utf-8') as f:
+            record = json.load(f)
+        self.assertEqual((record['filed_under'], record['words']['filed_under'], record['names']),
+                         ([{'name': 'Taeniopygia guttata', 'region': REGION}], [line], ['Taeniopygia guttata']))
+        self.assertEqual((record['hexagons'] > 8, record['records']), (True, 2013))
+        with open(os.path.join(out, 'australian-zebra-finch.html'), encoding='utf-8') as f:
+            piece = f.read()
+        # one more line of the legend, under its title and before its steps
+        self.assertIn('data-label>Records in a hexagon</p><p class="seen-key-title" data-label>%s</p><ul class="seen-key"' % line, piece)
+        self.assertEqual(piece.count(line), 1)
+        self.assertEqual(sightings.again(record, LAND)[1], piece)
+        # the hexagons hold the squares inside the region and no record from outside it
+        self.assertEqual(sum(h[2] for h in record['drawn']) + record['records_left_out'] + record['records_beyond'], 2013)
+        # no other bird's piece or record has such a line
+        for name in sorted(os.listdir(out)):
+            if name.endswith(('.html', '.json')) and not name.startswith('australian-zebra-finch'):
+                with open(os.path.join(out, name), encoding='utf-8') as f:
+                    self.assertNotIn('filed', f.read(), name)
+        # the line is a fixed word of the approved list, and the list has such a line for exactly the names the table joins for a region
+        with open(os.path.join(HERE, 'labels-approved.txt'), encoding='utf-8') as f:
+            approved = f.read().split('\n')
+        want = sorted(sightings_words.filed_under_line(row[2], row[6]) for row in names_rows()[1:] if row[6])
+        self.assertEqual(sorted(l for l in approved if l.startswith('records filed under ')), want)
+        self.assertEqual(want, [line])
+
+
+class TheRequest(unittest.TestCase):
+    def run_it(self, *args):
+        return subprocess.run([sys.executable, '-I', '-B', os.path.join(HERE, 'sightings_request.py')] + list(args),
+                              stdout=subprocess.PIPE, stderr=subprocess.PIPE, universal_newlines=True)
+
+    def test_the_full_request_is_the_first_downloads_with_two_changes(self):
+        import sightings_request
+        ran = self.run_it()
+        self.assertEqual(ran.returncode, 0, ran.stderr)
+        sql = ran.stdout
+        self.assertTrue(sql.endswith('\n') and '\n' not in sql[:-1])
+        names = sorted(row[2] for row in names_rows()[1:] if row[4] == 'yes')
+        # the first download's request, word for word, with exactly two changes: the status, and the birds by name alone
+        want = RUN_REQUEST.replace("occurrencestatus = 'PRESENT'", "occurrencestatus = 'DETECTED'")
+        bracket = re.search(r"\( specieskey IN \([^()]*\) OR species IN \([^()]*\) \)", want)
+        want = want[:bracket.start()] + 'species IN (%s)' % ', '.join("'%s'" % name for name in names) + want[bracket.end():]
+        self.assertEqual(sql[:-1], want)
+        self.assertEqual((len(names), len(set(names)), sql.count("'PRESENT'"), sql.count('specieskey IN')), (753, 753, 0, 0))
+        self.assertEqual(re.findall(r"species IN \(('.*?')\)", sql)[0].split(', '), ["'%s'" % name for name in names])
+        # what the maps say rests on it: it counts from 2000 on and leaves eBird in
+        self.assertEqual(sightings_download.held_to(sql, True)[:2], ['The request does not leave eBird\'s dataset out: eBird\'s records are counted, and no map says otherwise.',
+                                                                    'The request counts from the year 2000 on, as the maps\' heading says.'])
+        self.assertEqual(sightings_request.sql_of(names), sql[:-1])
+        # never a species that a card is one race of where that species is another card's bird
+        self.assertIn("'Phasianus versicolor'", sql)
+        self.assertEqual(sql.count("'Phasianus colchicus'"), 1)                          # card 503's own name, once
+        # the file a person sends
+        sent = json.loads(self.run_it('--json').stdout)
+        self.assertEqual((list(sent), sent['sql'], sent['format'], sent['sendNotification'], sent['notificationAddresses']),
+                         (['sendNotification', 'notificationAddresses', 'format', 'sql'], sql[:-1], 'SQL_TSV_ZIP', True, ['<the e-mail address of the GBIF account>']))
+
+    def test_a_request_that_follows_it_names_only_the_given_cards_and_no_name_the_full_one_asks(self):
+        rows = names_rows()[1:]
+        full = {row[2] for row in rows if row[4] == 'yes'}
+        later = {row[2] for row in rows if row[4] == 'follow-up'}
+        self.assertFalse(full & later)
+
+        def names_in(sql):
+            return re.findall(r"species IN \(('.*?')\)", sql)[0].replace("'", '').split(', ')
+
+        # the given cards alone, with the names a follow-up asks: card 95 and card 100 have one each
+        ran = self.run_it('--cards', '95,100', '--other-names')
+        self.assertEqual((ran.returncode, names_in(ran.stdout)), (0, ['Astur cooperii', 'Dryobates pubescens']))
+        # without the flag: the same cards' names of the full request
+        ran = self.run_it('--cards', '95,100,178')
+        self.assertEqual(names_in(ran.stdout), ['Accipiter cooperii', 'Accipiter gentilis', 'Astur gentilis', 'Picoides pubescens'])
+        # every further name, for every card
+        ran = self.run_it('--other-names')
+        self.assertEqual(names_in(ran.stdout), sorted(later))
+        self.assertTrue(set(names_in(ran.stdout)).isdisjoint(full))
+        # around the names the text is the full request's
+        whole = self.run_it().stdout
+        cut = lambda sql: re.sub(r"species IN \('.*?'\)", 'species IN ()', sql)
+        self.assertEqual(cut(ran.stdout), cut(whole))
+        # a card with no further name, a card that is none, and a word that is no number: one sentence, and nothing printed
+        for args, said in ((('--cards', '2', '--other-names'), 'the table of names has no name that a request that follows the full one asks for these cards.'),
+                           (('--cards', '2,9999'), 'there is no card 9999 in the table of keys.'),
+                           (('--cards', 'two'), '--cards takes the numbers of cards divided by commas; it was given "two".')):
+            ran = self.run_it(*args)
+            self.assertEqual((ran.returncode, ran.stdout, ran.stderr.strip()), (2, '', 'sightings_request: nothing was written. ' + said))
+
+
+class TheNamesOfGbifsList(unittest.TestCase):
+    def test_it_proposes_names_for_the_cards_without_a_line_and_joins_nothing(self):
+        with open(NAMES, 'rb') as f:
+            before = f.read()
+        out = os.path.join(scratch(), 'proposal.tsv')
+        ran = subprocess.run([sys.executable, '-I', '-B', os.path.join(HERE, 'sightings_names.py'), made('names-list'), '--run', codes_run(), '--out', out],
+                             stdout=subprocess.PIPE, stderr=subprocess.PIPE, universal_newlines=True)
+        self.assertEqual(ran.returncode, 0, ran.stderr)
+        listed = {name: (code, family, records) for code, name, _, family, records in made_up.names_lines(argparse.Namespace(seed=made_up.SEED))}
+        with open(out, encoding='utf-8') as f:
+            rows = [l.rstrip('\n').split('\t') for l in f]
+        import sightings_names
+        self.assertEqual(tuple(rows[0]), sightings_names.COLUMNS)
+        by_card = {}
+        for row in rows[1:]:
+            by_card.setdefault(int(row[0]), []).append(row[3:])
+
+        def line(what, name, kind='', asked='', joined=''):
+            code, family, records = listed[name]
+            return [what, name, code, family, str(records), kind, asked, joined]
+
+        # a card without a line whose own name the list holds, and a name of no card in its genus
+        self.assertEqual(by_card[3], [['no lines'] + line('a name of the card\'s own', 'Recurvirostra americana', 'card', 'yes', 'yes'),
+                                      ['no lines'] + line('a name in the card\'s genus', 'Recurvirostra ficta')])
+        # a card whose only lines wait for a yes: the name that no request asks for, with what the table says of it
+        self.assertEqual(by_card[22], [['no map'] + line('a name of the card\'s own', 'Tyto furcata', 'ebird', 'no', 'no (to be confirmed)')])
+        # a card the list has a name for that a request following the full one asks, and that is joined
+        self.assertEqual(by_card[95], [['no lines'] + line('a name of the card\'s own', 'Astur cooperii', 'gbif-list', 'follow-up', 'yes')])
+        # a card the list holds nothing for
+        self.assertEqual(by_card[4], [['no lines', 'nothing in the list', '', '', '', '', '', '', '']])
+        # a card with lines of its own is not in the table, though the list holds its name and a name in its genus
+        self.assertNotIn(2, by_card)
+        self.assertNotIn('Melanerpes formicivorus', {row[5] for row in rows[1:]})
+        # a name of no card's genus is proposed for no card
+        self.assertNotIn('Avis ignota', {row[5] for row in rows[1:]})
+        self.assertIn('the list holds 10 lines and 10 names (0 lines without a name; 0 names under two keys)', ran.stdout)
+        self.assertIn('A proposal: nothing is joined by it.', ran.stdout)
+        # nothing was joined: the table of names is what it was
+        with open(NAMES, 'rb') as f:
+            self.assertEqual(f.read(), before)
+        # a folder that is no run, and a file that is no list
+        for args, said in (((made('names-list'), '--run', scratch(), '--out', out), 'holds no birds.tsv'),
+                           ((made('probe'), '--run', codes_run(), '--out', os.path.join(scratch(), 'p.tsv')), None)):
+            ran = subprocess.run([sys.executable, '-I', '-B', os.path.join(HERE, 'sightings_names.py')] + list(args),
+                                 stdout=subprocess.PIPE, stderr=subprocess.PIPE, universal_newlines=True)
+            if said:
+                self.assertEqual(ran.returncode, 2)
+                self.assertIn(said, ran.stderr)
+            self.assertNotIn('Traceback', ran.stderr)
 
 
 # ---------------------------------------------------------------- the files themselves

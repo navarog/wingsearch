@@ -14,11 +14,15 @@ import re
 
 from sightings_rule import MIN_HEXAGONS, MIN_RECORDS, MIN_RECORDS_WITHOUT_YEARS, MIN_YEARS, NORTH, PERIOD, STEPS
 from sightings_grid import Grid
+from sightings_region import short_of
 
 SINCE = 2000
 HEADING = 'Recorded sightings since %d' % SINCE
 MADE_UP = 'Made-up counts, not data'
 LEGEND_TITLE = 'Records in a hexagon'
+# The legend's line under a map whose records came under a name that is the bird's in one region alone: the
+# name with its first word cut to a letter, and the region's short word.
+FILED_UNDER = 'records filed under %s, %s only'
 # What the line under the map always says.
 # ("has been reported", not "people have reported": the counts hold what machines recorded too.)
 NOT_A_RANGE = ('This map shows where the bird has been reported since %d. It is not a range map: '
@@ -181,13 +185,24 @@ def sightings_credit(download=None):
         d.get('date') or '<date of the download>', d.get('doi') or '<DOI>', licence)
 
 
+def filed_under_line(name, region):
+    """The legend's line for a name that is joined for a region alone: "records filed under T. guttata, Australia only"."""
+    words = name.split()
+    return FILED_UNDER % ('%s. %s' % (words[0][0], ' '.join(words[1:])), short_of(region))
+
+
 def credit(download=None):
     """The credit under the map, whole."""
     return '%s %s %s %s' % (sightings_credit(download), NON_COMMERCIAL, COUNTED_BY, BASE_CREDIT)
 
 
-def words(plan, land, squares, made_up=False, download=None, ebird_included=True, has_years=True):
-    """Everything a page says with the map. squares: the bird's squares, as the plan was made from."""
+def words(plan, land, squares, made_up=False, download=None, ebird_included=True, has_years=True, filed_under=()):
+    """Everything a page says with the map. squares: the bird's squares, as the plan was made from.
+    download: the download the bird's lines came from, or a list of them where they came from several files (each
+    has its own sentence of the credit). filed_under: [(name, region)] of the names the lines came under that are
+    the bird's in one region alone (each has its line of the legend)."""
+    downloads = download if isinstance(download, (list, tuple)) else [download]
+    filed = [filed_under_line(name, region) for name, region in filed_under]
     heading = HEADING + (' (%s)' % MADE_UP.lower() if made_up else '')
     lie = where_words(plan, land, squares)
     alt = ['Map of recorded sightings since %d%s.' % (SINCE, ', drawn from made-up counts, not data' if made_up else ''),
@@ -205,11 +220,11 @@ def words(plan, land, squares, made_up=False, download=None, ebird_included=True
                  ('beyond', beyond_words(plan)),
                  ('hexagon', 'A hexagon is about %s km wide in the middle of the map.' % number(hexagon_km(plan)))]
                 + ([] if ebird_included else [('label', WITHOUT_EBIRD)]),
-        'credit': [('credit', sightings_credit(download)), ('label', NON_COMMERCIAL), ('label', COUNTED_BY), ('label', BASE_CREDIT)],
+        'credit': [('credit', sightings_credit(d)) for d in downloads] + [('label', NON_COMMERCIAL), ('label', COUNTED_BY), ('label', BASE_CREDIT)],
     }
     parts = {name: [(kind, text) for kind, text in pieces if text] for name, pieces in parts.items()}
     said = {name: ' '.join(text for _, text in pieces) for name, pieces in parts.items()}
-    return {
+    out = {
         'heading': said['heading'],
         'line': said['line'],
         'legend_title': LEGEND_TITLE,
@@ -221,6 +236,9 @@ def words(plan, land, squares, made_up=False, download=None, ebird_included=True
         'stamp': MADE_UP if made_up else None,
         'parts': parts,
     }
+    if filed:                                            # only such a map has the field: every other map's words are as they were
+        out['filed_under'] = filed
+    return out
 
 
 def fallback_words(plan):
