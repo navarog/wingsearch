@@ -114,6 +114,6 @@
 
 <!-- The dialog does not close itself: its cross asks to leave the card, as Escape and a click beside
      the card do, and the address that ends at closes it (WayBackService). -->
-<button mat-icon-button type="button" appLabel="Close" (keydown)="onKey($event)" (click)="leave($event)">
+<button mat-icon-button type="button" class="close" appLabel="Close" (keydown)="onKey($event)" (click)="leave($event)">
   <mat-icon>close</mat-icon>
 </button>

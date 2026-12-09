@@ -163,17 +163,70 @@
     }
 }
 
-button {
+// The cross that closes the card stands on what lies behind the dialog: the dimmed list, which is
+// nearly white in one place and nearly black in the next, a card's coloured band, the site's
+// background, and on a desktop the corner of the carousel's title. No one colour stands out from
+// all of those, and the cross used to be white at half strength: 1.5 to 1 on a phone, over the
+// dimmed search panel. So the cross is white on a dark disc of its own, which is the button, and is
+// 15 to 1 on it whatever is behind. The disc has a white rim, because a dark disc is lost on a dark
+// ground: where the ground is light the disc's face stands out from it by 3 to 1 or more, and where
+// it is dark the rim does. The face must stay this dark for that, a luminance of 0.066 at the most,
+// and the rim white. Material lays a white layer over the face under the pointer, the keyboard and a
+// press: the strengths below are 14% together at their most, which leaves the face at 0.058.
+// The rim is a border and not a shadow: a forced-colours mode keeps a border and paints no
+// background of the page's own.
+$disc: #2a2622;
+$rim: 2px;
+
+// `button.close` and not `.close` alone: the theme sizes an icon button by a rule of two classes,
+// which a rule of one class here would only beat by standing later in the page.
+button.close {
     position: absolute;
     top: 6px;
     right: 6px;
+    // Above the card, which is 1000: on a screen narrower than about 360px the disc reaches a few
+    // pixels into the card's rounded corner, and on a phone up to 390px wide, at the least, the
+    // card's edge passes under it once the card is scrolled. The disc is whole over both.
+    z-index: 1001;
     pointer-events: auto;
+    box-sizing: border-box;
+    // Material's 48px, less the rim, around an icon of 24px.
+    padding: 12px - $rim;
+    border: $rim solid #fff;
+    background-color: $disc;
+    --mat-icon-button-icon-color: #fff;
+    --mat-icon-button-state-layer-color: #fff;
+    --mat-icon-button-hover-state-layer-opacity: 0.06;
+    --mat-icon-button-focus-state-layer-opacity: 0.1;
+    --mat-icon-button-pressed-state-layer-opacity: 0.1;
+    --mat-icon-button-ripple-color: rgba(255, 255, 255, 0.04);
+
+    // The keyboard is shown by a rim more than twice as thick, drawn inside the disc: white on the
+    // disc's own face, so it shows on every ground, and nothing of it can be cut off by the pane,
+    // which the disc stands 2px from on a phone. The outline lies over the rim and not beside it:
+    // beside it, a hairline of the face showed between the two.
+    &:focus-visible {
+        outline: ($rim + 3px) solid #fff;
+        outline-offset: -($rim + 3px);
+    }
 
     mat-icon {
-        font-size: 36px;
-        width: 36px;
-        color: white;
-        opacity: 0.5;
+        color: #fff;
+    }
+}
+
+// On a phone the card is as wide as the pane was, so the pane spans the window (styles.scss, at the
+// same width) and the disc stands in the corner that the gutter beside the card and the card's own
+// top margin leave. It is 44px there, the least a finger's target should be: the gutter is 39px
+// wide at 390px.
+@media screen and (max-width: 599px) {
+    button.close {
+        top: 2px;
+        right: 2px;
+        --mat-icon-button-state-layer-size: 44px;
+        width: 44px;
+        height: 44px;
+        padding: 10px - $rim;
     }
 }
 

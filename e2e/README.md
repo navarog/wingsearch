@@ -1030,7 +1030,41 @@ so it does not see a ground that something else darkens:
 the layer Material lays over a chip while the keyboard is on it,
 or the shadow of an open list on what lies beside it.
 The faces of the cards are left out, because they follow the printed cards.
-Two places are known to be under 3 to 1 and are not in the test: the site's name over the background, and the white cross that closes a bonus card.
+One place is known to be under 3 to 1 and is not in the test: the site's name over the background.
+The cross that closes a bonus card was the other; it stands on a disc of its own now, and the test of the bonus card reads it like any symbol.
+
+[bonus-card-cross.spec.ts](bonus-card-cross.spec.ts) holds that cross, from the pixels a browser paints.
+A bonus card's dialog has no surface of its own, so the cross stands on whatever lies behind the dialog, and it was white at half strength: 1.54 to 1 over the dimmed search panel at 390x844.
+It is white on a dark disc with a white rim.
+The test puts the list behind the open card at its top,
+at a card's coloured band and at the background between two rows of cards (it opens the card over the list as it stands, the way Forward does),
+and requires the cross to be 3 to 1 on its disc and every pixel of the three CSS pixels round the disc to be 3 to 1 from the disc's face or from its rim;
+it also works out that no grey from black to white is a ground on which both are lost.
+A second test puts the keyboard on the cross:
+the rim is thicker,
+by the pixels just inside it,
+and the cross and the disc keep their lines under the layer Material lays over a button that has the keyboard.
+A third puts the mouse's pointer on the cross and then holds a press on it:
+under each the disc's face is lighter,
+by the layer Material lays over it,
+and the cross and the disc keep their lines;
+let go,
+the press leaves the card.
+A fourth,
+on a first visit at 1280x800,
+1000x800 and 390x844,
+holds the cross to one button named "Close",
+42px or more each way,
+that takes a press at its middle and at the corners of a square about it;
+the press leaves the card and answers nothing of the cookie question.
+A fifth is about the card under the disc,
+on a phone 320,
+360 and 390px wide:
+the disc reaches into the card's corner on a narrow phone,
+and over the card's edge on each of the three once the card is scrolled under it.
+As the card opens and with the card scrolled by 40px, every point of the disc takes the press, every pixel of the rim's ring is white and every pixel of the ring just inside it is the disc's face.
+The last measures the two other crosses that close a dialog, the rules question page's and a bird's page's, against every pixel under them.
+[way-back.spec.ts](way-back.spec.ts) holds where the cross leads.
 
 [plates.spec.ts](plates.spec.ts) covers the historical plates,
 which are the last option of the "Bird display" select;
@@ -1270,7 +1304,11 @@ after the line about the scan and before the ground,
 the line "Edited for Wingsearch:" with what was done,
 which is what the build's file of credits says of that plate;
 the line lies inside the credit,
-and the card and the plate's place are painted with the pack's file of that bird.
+and the card and the plate's place are painted with the pack's file of that bird;
+on the phone,
+which has three device pixels to a CSS pixel,
+the plate's place has the larger picture of the same edit where the build's file of credits says the plate has one,
+and the card still has the pack's file.
 The three plates that were looked at with them and left as they are have no such line.
 The credits list has the line in the rows of those seven,
 in as many rows as the build's file of credits has edited plates and in none of the three,
@@ -1282,8 +1320,10 @@ The spec types no list of all edited plates, so a plate that is edited later cha
 In German, Polish and Japanese the line reads as the language file has it, under the plate and in the list, which is in English until a translator has the rows.
 With the silhouettes chosen,
 the page of an edited plate shows the edited picture in the plate's place with the line that says what was done,
+on the phone the larger picture of the same edit where the build's file of credits says the plate has one,
 its card stays the silhouette,
-and of the pack's pictures only that page's own is asked for.
+and of the pack's pictures each page asks for one,
+the file its plate is drawn from.
 That every line of such a credit takes a press at its middle on a first visit (at 1280, 1000 and 390px),
 that nothing moves when the credit arrives late,
 and that the room held for a credit is enough for the longest one,
@@ -1432,7 +1472,8 @@ for a screen with more device pixels than CSS pixels).
 It opens plates of each kind, picked from the build's own credits: with a larger picture from the scan, with one an upscaler enlarged, and without one.
 The pack has no plate that an upscaler enlarged,
 so the spec makes some up:
-it serves the build's file of credits with the mark `upscaled` on every plate whose scan is small enough for an upscaler and that has a larger picture of its scan's own pixels,
+it serves the build's file of credits with the mark `upscaled` on every plate whose scan is small enough for an upscaler,
+that was not edited after the cut and that has a larger picture of its scan's own pixels,
 which is all the page knows of an upscaler,
 and changes nothing else;
 once the pack has such a plate,
@@ -1503,6 +1544,27 @@ so a language is no test of its own:
 a test is the English pass and then four languages at the most,
 so that a language more makes no test longer than that.
 A language is one load, and the page then goes on from card to card and to the other column as the tests of the longest credits do ([open-page.ts](open-page.ts)).
+A plate that was edited after the cut has the larger picture of its edit, which the edit's tool makes and the page is told of in the same word.
+The lists above reach such a plate only by chance,
+so the spec opens some itself,
+picked from the build's credits:
+the first plate with a larger picture of each thing a credit says was done ("background removed",
+"edges softened" alone,
+"recut, edges softened" and so on,
+as far as the pack has each with a larger picture),
+and the first edited plate without a larger picture.
+On a phone with three device pixels each of the first is drawn from `large/<id>.webp`,
+at the size its record pins,
+asked for once and not before the plate is in view;
+with one device pixel it is drawn from the card's picture and no larger one is asked for;
+on both the credit's line "Edited for Wingsearch" says what it said and nothing is said of an upscaler.
+The plate without one is drawn from the card's picture on both.
+With the larger picture held back and then let go nothing in the page may move.
+With the card's picture then drawn in its place,
+as the page drew the plate before it had a larger picture,
+every element must have the same box,
+the bird's own box must be the same within a twentieth of a pixel,
+and the credit must be the same to the word.
 And `ngsw.json` must name no larger picture in a list, the data group of the plates must have room for both files of every plate, and `index.html` and a card's page must name none.
 The browsers with other device pixels are contexts the tests open themselves, which refuse every request that leaves the site as the fixture does.
 

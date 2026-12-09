@@ -11,7 +11,7 @@ import { IconizePipe } from '../iconize.pipe'
 import { RulingSourcePipe } from '../ruling-source.pipe'
 import { SafePipe } from '../safe.pipe'
 import { initialState } from '../store/app.reducer'
-import { AppState, BirdCard } from '../store/app.interfaces'
+import { AppState, BirdCard, isBirdCard } from '../store/app.interfaces'
 import { DEFAULT_ASSET_PACK, PLATES, SILHOUETTES } from '../store/asset-packs'
 import { TranslatePipe } from '../translate.pipe'
 import { WORDS } from '../words.directive'
@@ -1708,6 +1708,42 @@ describe('historical plates', () => {
 
       expect(beak(el)).toEqual(['beak_pointing_right'])
       expect(el.querySelector('.beak').classList).not.toContain('printed')
+    })
+
+    // The card data marks one card `LL`, which counts as facing left and only left. The icon of a
+    // page's card came from a table of its own that had no line for that mark, so this card's page
+    // drew none.
+    it('draws the beak icon of a card with two birds facing left on its page while the plates are off', () => {
+      const grebe = card('Great Crested Grebe')
+      expect(grebe['Beak direction']).toBe('LL')
+      const { el } = render(BirdCardComponent, grebe, SILHOUETTES, { showBeakDirection: true })
+
+      expect(beak(el)).toEqual(['beak_pointing_left'])
+      expect(el.querySelector('.beak').classList).not.toContain('printed')
+    })
+
+    // Every bird card, drawn as its page draws it for a visitor who has not chosen the plates. The
+    // icons are written out mark by mark and not taken from the function that draws them, so a mark
+    // the data gains later fails here until somebody has said what its card draws.
+    it('draws on a card\'s page the beak icon of every bird\'s mark, and none for a bird that faces neither way', () => {
+      const ICONS: Record<string, string[]> = {
+        L: ['beak_pointing_left'],
+        LL: ['beak_pointing_left'],
+        LR: ['beak_pointing_left', 'beak_pointing_right'],
+        N: [],
+        R: ['beak_pointing_right'],
+      }
+      const birds = initialState.birdCards.filter(isBirdCard)
+      const { el, fixture } = render(BirdCardComponent, birds[0], SILHOUETTES, { showBeakDirection: true })
+      const drawnWrongly = birds.filter(bird => {
+        fixture.componentRef.setInput('card', bird)
+        fixture.detectChanges()
+        return JSON.stringify(beak(el)) !== JSON.stringify(ICONS[bird['Beak direction']])
+      })
+
+      expect(drawnWrongly.map(bird => `${bird['Common name']} (${bird['Beak direction']})`)).toEqual([])
+      // Every line of the table was tried on a card: the data has a bird of each mark.
+      expect([...new Set(birds.map(bird => bird['Beak direction'] as string))].sort()).toEqual(Object.keys(ICONS))
     })
 
     it('gives a hummingbird card the printed direction too, which it otherwise never shows', () => {

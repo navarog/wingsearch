@@ -285,6 +285,8 @@ the sentence about the beak on a bird's page and not on a hummingbird's),
 the credits list,
 whose rows say the same,
 the printed beak direction on a card that shows a plate,
+the beak icon of a page's card that shows none,
+for every bird and so for every mark the card data has,
 and that a card subscribes to the chosen pack once;
 `search.component.spec.ts` covers the "Bird display" select that offers them,
 and `src/app/search/asset-pack-dialog/asset-pack-dialog.component.spec.ts` the note that opens when a pack is chosen there.
@@ -386,7 +388,7 @@ and it holds the table of `i18n/README.md` that tells translators where the rows
 and the language file made from it,
 to having each key once and every row the chips of a sentence read (see "Internationalization").
 `test/data-corrections.test.mjs` holds the points of the bonus cards that were read on a printed card to that card,
-and the points of one bird to a number that was read on no printed card,
+and five birds to a value that was read on no printed card (the points of one, and a habitat, a food cost or a facing of four others),
 and says in its comments where each was read.
 Photographer pays 6 points for 6+ birds:
 the data said 7 from 2020 to December 2026,
@@ -405,7 +407,7 @@ The German and the Lithuanian Photographer said 4 and 7 points until December 20
 and the test holds each to the 3 and 6 it says since:
 a script wrote the English card's numbers into the two lines,
 and no printed German or Lithuanian card was read (see "Internationalization").
-The bird is Horsfield's Bushlark (card 297),
+The bird with the points is Horsfield's Bushlark (card 297),
 which the test holds to 3 points:
 a visitor reported 3 where the data said 2,
 the Wingspan Wiki's page for the card says 3,
@@ -414,6 +416,16 @@ from January to October 2025,
 until a spreadsheet that was brought in whole put the 2 back,
 which stood until December 2026.
 The printed card itself was not read, and the test's comment says so.
+The four others are held to the value the data had until that spreadsheet came,
+which is also the value on the Wingspan Wiki's page for each card:
+the Green Bee-Eater (card 398) lives in forest and grassland and not in wetland,
+the Eurasian Hobby (card 111) costs one food,
+an invertebrate or a rodent,
+and not one of each,
+the Purple Martin (card 192) faces left,
+and Gould's Finch (card 289) faces right.
+The data said the other value of each from October 2025 to December 2026.
+No printed card was read for any of the four, and the test's comments say so.
 `test/aligned-with-english.test.mjs` holds the record of the translated lines whose numbers a script set to the English card's,
 `i18n/aligned-with-english.json` (see "Internationalization"):
 the record names exactly the lines that are aligned,
@@ -524,11 +536,20 @@ a picture that is not the one pinned,
 a scale above 1,
 an upscaler that is not named whole or is past its bounds,
 a plate that is held back,
-and a plate that was edited after the cut under another plate's larger picture.
-No plate that was edited after the cut has a larger picture, in the records, in the pack or in the credits.
+an edited plate with the larger picture of its edit,
+which passes,
+and one whose larger picture names an upscaler.
+It also shows what the import cannot hold:
+other bytes of the right size under an edited plate's name pass it,
+because it reads no scan,
+and the edit tool's check is what holds such a picture to its edit.
+The larger picture of a plate that was edited after the cut is pinned like any other, comes from the scan alone, and is in the credits.
+It names the edited plates whose larger picture a look kept out, fails on a larger picture of one of them, and holds the folder's README to the same plates.
 It names the 49 plates of which an enlarged picture was made and kept out by a look, and fails on an enlarged picture of one of them.
 With `PLATES_FETCHED=<folder>` it runs the cutter's check on a larger picture that is not the cut of its scan,
-on an edited plate's record that names one,
+on an edited plate's record that pins the cutter's own cut-out,
+which is the plate before its edit,
+or names an upscaler,
 and on a stand-in for an enlarged one that it makes itself (a cut-out enlarged plainly under an upscaler's name):
 past its bound,
 under numbers that are not its own,
@@ -549,7 +570,10 @@ a credit under a licence names one the site owner allowed,
 the address of its text and whom the page says to name,
 a person whom a record's own quotes name as the maker of the picture,
 with life dates,
-is counted in its ground,
+has a year of death in that record,
+the line about the artist ground names who died last of those the credit says drew the plate,
+in the records and in the site's file,
+and this file names the one plate whose record has a later year for someone that line does not count,
 a plate from a book that prints neither name of its card has a line that says what ties it to the bird,
 and quotes the name where the line says so,
 a file of Wikimedia Commons that was found later by the bird's name quotes the words of its own page that give the card's scientific name,
@@ -568,6 +592,7 @@ a painted scene whose cut waits is not in the pack and a record of its leaf is h
 what was kept of the first import is unchanged,
 no plate the review dropped is shipped and a bird it dropped has a record only for another scan that the review names,
 the cutter asks no server for anything and mirrors nothing,
+a script that the folder's README starts by its path has its `#!` line and its executable bit,
 the numbers the folder's README and this file give for the pack are the records',
 what the two say of the Emu's page is what the held list quotes of it,
 and the feature's strings are in every language file.
@@ -575,6 +600,8 @@ It also runs `scripts/plates/import-plates.py`,
 which is the rule:
 on the committed record,
 on records changed so that each rule in turn is broken (the message has to name the field),
+on the Southern Rough-Winged Swallow's record with the author of its book in the line about the ground,
+which is refused,
 on a record whose credit is changed to "artist not named",
 which is refused without the quoted lettering of its plate and beside the ground that rests on the artist and taken otherwise,
 on a record of a book whose only ground would be the words "No Known Copyright Issues",
@@ -624,6 +651,8 @@ in its plate's row of the folder's README,
 a plate with an edge that fades has the bird's mask,
 the tool is plain code that loads the cutter and names no model outside the mask step,
 its folder holds no weights,
+the tool's tests start their child processes with `-B` and the README's commands set `PYTHONDONTWRITEBYTECODE`,
+so that neither leaves a `__pycache__` beside the tool,
 every note a file of the tool names is a file of the repository,
 the tool,
 the import and the site have the same words in the same order,
@@ -636,8 +665,17 @@ the edited plates from Wikimedia Commons from which a background was taken away.
 With `PLATES_FETCHED=<folder>` and the cutter's three packages it runs `scripts/plates/style/plate_style.py check`,
 which makes every edited picture again from its scan,
 its record and its masks and compares the bytes,
+and every larger picture of an edited plate with it,
 and then on a copy with a changed operation,
-a changed mask and another file in the pack's place.
+a changed mask and another file in the pack's place,
+and on a copy of a few plates with each fault of a larger picture:
+other bytes in its file,
+no file,
+the cutter's own cut-out pinned,
+another hash under the right size,
+an upscaler's name,
+a file that no record pins,
+and a larger picture pinned for a plate whose scan gives none worth its file.
 
 `test/bird-side.test.mjs` holds the bird side of a card's page to its record (see "The bird side of a bird's page"):
 it runs `scripts/bird-side/check.py` on the repository,
@@ -849,12 +887,15 @@ which shows the plate with the licence's line under it beside a card that stays 
 on the six that were edited first and on the first that was only cut again:
 the line that says so and what was done,
 under the page's plate after the line where the scan is from and in the bird's row of the credits list,
-with the edited picture drawn on the card and in the plate's place;
+with the edited picture drawn on the card and in the plate's place,
+which on a screen with more device pixels is the larger picture of the same edit where the build has one;
 no such line for the three plates that were looked at and left;
 as many rows of the list with the line as the build's file of credits has edited plates;
 the list's first paragraph;
 the line following the language file under the plate and in the list;
 and for a visitor who has not chosen the plates the edited plate on the bird's page,
+which on a screen with more device pixels is the larger picture of the same edit where the build has one,
+asked for as that page's one file of the pack,
 with the line that says what was done,
 beside a card that stays the silhouette.
 `e2e/display-and-plate.spec.ts` holds the plate of a bird's page for the visitors who have not chosen the plates (see "The historical plates"):
@@ -1089,8 +1130,15 @@ the list of credits and the daily puzzle ask for the card's pictures only,
 at three device pixels;
 that the line "Upscaled for Wingsearch" and everything else of such a credit take a tap at their middle on a first visit;
 that the room held for a credit is enough with that line;
+that the page of a plate that was edited after the cut draws the larger picture of its edit on a phone with three device pixels,
+asked for once and not before the plate is in view,
+and the card's picture alone with one device pixel,
+on a plate of each thing an edit does that the pack has with a larger picture,
+with nothing moving when it arrives,
+the bird where the card's picture has it and the credit the same to the word,
+and that an edited plate without one is drawn from the card's picture on both;
 and that the service worker's lists and the first page name no larger picture.
-The pack has no plate that an upscaler enlarged, so for that line the spec serves the build's credits with the plates of small scans marked as upscaled.
+The pack has no plate that an upscaler enlarged, so for that line the spec serves the build's credits with the plates of small scans marked as upscaled, and never an edited plate.
 `e2e/bird-side.spec.ts` holds "The bird" as a browser draws it (see "The bird side of a bird's page"):
 on every bird that has the part,
 in a test a bird,
@@ -1146,6 +1194,25 @@ the way Back and Forward go on to it,
 and the same page in a window made another size.
 Its head says what was measured to be the same on that road as on a page loaded for every look, and a test takes it for nothing else.
 `e2e/readable-text.spec.ts` holds the page's own text to 4.5 to 1 against its ground (see "Grey text, and what switched off looks like").
+`e2e/bonus-card-cross.spec.ts` holds the cross that closes a bonus card,
+from the pixels a browser paints (the same section):
+the cross to 3 to 1 on its disc,
+and the disc,
+by its face or by its rim,
+to 3 to 1 on every pixel round it,
+with the list behind it at its top,
+at a card's coloured band and at the background between two rows of cards;
+what the keyboard shows on it;
+the cross and the disc held to the same 3 to 1 under the pointer and under a press;
+its size and its name;
+a press at its middle on a first visit at 1280,
+1000 and 390px;
+the disc whole above the card on a phone 320,
+360 and 390px wide,
+as the card opens and with the card scrolled under the disc,
+by its pixels and by what every point of it takes of a press;
+and the two other crosses that close a dialog,
+each on a ground of its own.
 `e2e/fan-art-filter.spec.ts` reads the flag of the Fan Art Pack filter and holds the build to the state it says (see "The Fan Art Pack").
 Hidden:
 the open panel has no switch,
@@ -3771,7 +3838,7 @@ A bonus card keeps its dialog.
   no power reached past its band,
   and the smallest letters were 10px (Japanese and Portuguese, on a phone 320px wide).
   `e2e/every-card.spec.ts` holds every bird's row to saying what its drawn card says.
-- **Under the fold, 40 birds have a line about another beak** (`app-pack-beak`, [src/app/bird-card/pack-beak/](src/app/bird-card/pack-beak/)).
+- **Under the fold, 39 birds have a line about another beak** (`app-pack-beak`, [src/app/bird-card/pack-beak/](src/app/bird-card/pack-beak/)).
   The Fan Art Pack's card of those birds has a beak that counts another way than the card's own (see "The Fan Art Pack"),
   and the page says so where it tells the card's facts:
   "Beak direction",
@@ -3798,7 +3865,10 @@ A bonus card keeps its dialog.
   The bar closes nothing: it tells the page that the cross was pressed (`left`), and the page leaves the card (see "Leaving a card").
   The cross is a box of 48px above 760px and of 44px up to there, where the bar is 48px tall, and takes touches over Material's 48px either way.
   Its middle is where the close icon had its middle at every width, and the bar is as tall as it was with two controls (52px, and 48px up to 760px).
-  `styles.scss` trims the corner button of the bonus card's dialog to 40px below 600px and leaves the page's bar out of that rule (`:not(.card-page-panel)`): it used to trim the bar's button too.
+  The cross in the corner of a bonus card's dialog is sized by that dialog's own stylesheet (see "Grey text, and what switched off looks like"):
+  `styles.scss` used to trim every icon button of a card's dialog to 40px below 600px,
+  the bar's too at first,
+  and has no such rule now.
   The bar had a way back in words at its left end ("All cards", "Back to the question", "Back to Birdle"); it is gone, and the card's name, when the bar shows it, begins at the bar's left edge.
   `Back to the question` is still a row of the `Other` sheets, and no page shows it.
 - **The bar names the card only while the page's heading is out of view.**
@@ -3898,7 +3968,7 @@ A bonus card keeps its dialog.
     The plate is at its widest, 400px, on a screen of about 432 to 760px (a large phone, a phone held sideways), and there it is two thirds more.
     The card's own picture, on the page and in the list, is the card component's and is drawn as before.
   - **A screen with more device pixels than CSS pixels is given a larger picture**,
-    where the plate has one (354 of the 509; see "The larger picture" under "The historical plates"):
+    where the plate has one (391 of the 509; see "The larger picture" under "The historical plates"):
     `assets/cards/birds-plates/large/<id>.webp`,
     the bird's box alone,
     with up to twice the pixels a phone 390px wide draws of the bird.
@@ -5043,7 +5113,46 @@ So:
   the cookie question.
   The power in words on a bird's page is on no picture: it is the last row under the fold, on the tiles' paper whatever its kind, and is held to the line like any other text.
   The footer's text is not looked at.
-  Two places are known to be under 3 to 1 and are left as they are: the site's name over the background, and the white cross that closes a bonus card.
+  One place is known to be under 3 to 1 and is left as it is: the site's name over the background.
+- **The cross that closes a bonus card has a ground of its own, because the dialog has none.**
+  A bonus card's dialog has no surface,
+  so its cross stands on whatever lies behind the dialog:
+  the dimmed list,
+  a card's coloured band,
+  the site's background,
+  and on a desktop the corner of the carousel's title.
+  It was white at half strength: 1.54 to 1 over the dimmed search panel on a phone, and 1.04 to 1 where it lay over the carousel's title.
+  What can lie there runs from black to that title's paper with every brightness between, so no one colour is 3 to 1 on all of it.
+  The cross is white on a dark disc, which is the button itself (15 to 1, whatever is behind), and the disc has a white rim of 2px.
+  Where the ground is light the disc's face stands out from it by 3 to 1 or more,
+  and where it is dark the rim does;
+  the face alone on a dark ground is under 3 to 1,
+  and so is the rim alone on a light one.
+  That covers a ground of any brightness for as long as the face's luminance is 0.066 or less,
+  so the dialog's stylesheet also sets how strong the layer is that Material lays over a button under the pointer,
+  the keyboard and a press.
+  Under a press, the strongest of the three, the cross is 9.8 to 1 on the face and the disc 3.15 to 1 on the grey that suits it least.
+  The disc is 48px where it was,
+  and 44px below 600px,
+  2px from the window's corner,
+  where the box was 40px;
+  it is above the card (`z-index`),
+  which it reaches a few pixels into on a screen narrower than about 360px,
+  and whose edge passes under it once the card is scrolled,
+  on every phone from 320 to 390px wide (7px of the disc at 390px).
+  The keyboard shows on it as a rim of 5px, drawn inside the disc, so that the pane cannot cut it off.
+  `e2e/bonus-card-cross.spec.ts` reads these from the pixels:
+  the cross on its disc and the disc on what lies round it,
+  left alone,
+  under the pointer,
+  under a press and with the keyboard on it,
+  and the disc whole above the card.
+  Of its size it holds 42px or more each way, inside the window.
+  Of the site's other dialogs two draw a cross,
+  each on a ground of its own:
+  the rules question page (the same symbol, `#666666` on the page's paper, 5.3 to 1) and a bird's page (a character in the page's ink on its bar, 9.2 to 1);
+  the others close with the word "Close",
+  and the same spec holds the two.
 - **The reader follows a text's ancestors only.**
   A ground that something else darkens (the layer Material lays over a chip with the keyboard on it, the shadow of an open list) is not seen; for such a place look at the pixels.
 
@@ -5957,7 +6066,7 @@ Helpers are in [src/app/store/fan-art.ts](src/app/store/fan-art.ts).
 - The filter (`query.fanArt`) narrows to those birds and is a bird property like the nest: bonus cards pass, hummingbirds do not.
   Unlike the sets it is **not** kept in a cookie, because it narrows rather than describing a collection, and Reset clears it.
   `displayedStats.fanArtCards` is the count on its toggle.
-- A bird's page shows both beak directions where they score differently: 40 birds, judged by left/right the way the beak filter reads a card, so the Great Crested Grebe's `LL` → `L` does not count.
+- A bird's page shows both beak directions where they score differently: 39 birds, judged by left/right the way the beak filter reads a card, so the Great Crested Grebe's `LL` → `L` does not count.
   The line stands with the card's facts, under the fold (see "A bird's page").
   **The page shows nothing else of the pack's card.**
   Until 6 December 2026 its "Fan art" part had a small heading "Fan Art Pack" with the card's flavour text under it,
@@ -6277,9 +6386,9 @@ One more asset pack, `plates`: "Historical plates", the last option of the publi
 14.6 MB,
 listed in `extra-assets.json` like the other packs (`test/plates.test.mjs` holds these numbers to the records):
 a plate for 509 of the 747 bird and hummingbird cards (68.1%).
-354 of the 509 plates have a larger picture for a card's page as well,
+391 of the 509 plates have a larger picture for a card's page as well,
 in `assets/cards/birds-plates/large/<id>.webp`,
-29.6 MB,
+31.6 MB,
 which no list names and only that page asks for ("The larger picture" below).
 423 are files of Wikimedia Commons and 86 are leaves of books at the Internet Archive ("A plate from a book at the Internet Archive" below).
 The scans of 35 of them are under a licence that asks for credit, which their credits name ("A licence that asks for credit" below).
@@ -6416,7 +6525,9 @@ tooling in [scripts/plates/](scripts/plates/README.md).
     After the artist,
     the work and the year the credit says why this plate is in the public domain:
     one of five sentences (`GROUND_TEXT`),
-    with the artist who died last and the year after the `artist` ground.
+    with the one who died last of those who drew the plate,
+    and the year,
+    after the `artist` ground.
     Three things can be true of a plate that a reader of its ground should be told,
     and each is then a sentence of its own after the ground,
     under the plate and in the list (`groundFacts()` in `plates.service.ts`, from fields of the credit):
@@ -6472,12 +6583,11 @@ tooling in [scripts/plates/](scripts/plates/README.md).
   and the credit under the page's plate says so in words.
   **That sentence of the credit was written for a visitor who has chosen the plates, and the page's plate is shown to every visitor.**
   The card of a visitor who has not chosen them shows no plate, so it has the beak icon a card on its page always had, under the eggs, and that icon is drawn for a beak that faces left, right or both.
-  On the pages of 22 birds that have a plate the card then draws no beak icon (counted on 8 Dec 2026:
-  the 21 whose beak faces neither way,
-  and the Great Crested Grebe,
-  whose `LL` that icon's function does not know),
+  On the pages of 21 birds that have a plate the card then draws no beak icon (counted on 8 Dec 2026: the birds with a plate whose beak faces neither way),
   and the credit's "The beak icon shows the printed direction." speaks of an icon that is not there;
   the direction is under the fold "The card in words".
+  The Great Crested Grebe's page is not one of them: its mark, `LL`, counts as facing left and only left (`LeftBeakDirections`), and its card draws the icon that faces left.
+  It was a twenty-second until that icon's function, `getBeakDirectionIcon()`, gave what `beakDirectionIcons()` gives everywhere else: it read a table of its own, which had no `LL`.
   The sentence is a row of the translators' sheets and was left as it is: what it should say is for the site's owner to rule.
   `e2e/display-and-plate.spec.ts` holds what the page does meanwhile.
   It is not under the eggs,
@@ -6604,7 +6714,7 @@ tooling in [scripts/plates/](scripts/plates/README.md).
   The Archive's page of that volume says "Plates illustrated by C.W. Wyatt" and gives his life dates,
   and the text of the volume's scan has his initials before "del" at the plate's caption,
   as a machine read them.
-  So the credit names Claude W. Wyatt, and the ground counts him and Sharpe, who died last and is named in the ground's line.
+  So the credit names Claude W. Wyatt, and so does the line about the ground; the record keeps Sharpe's year as it was read.
   Nobody has looked at the leaf itself.
   23 of the birds the review left out have a record after all,
   of another scan or another plate,
@@ -6836,13 +6946,13 @@ tooling in [scripts/plates/](scripts/plates/README.md).
   from a file that has at most 355 pixels for it,
   on a screen with two or three device pixels to a CSS pixel.
   So a plate can have a second file, `src/assets/cards/birds-plates/large/<id>.webp`, which the page's plate draws on such a screen (see "A bird's page") and nothing else ever asks for.
-  354 of the 509 plates have a larger picture: 354 from the scan's own pixels and none enlarged by an upscaler.
-  155 keep the card's picture:
+  391 of the 509 plates have a larger picture: 391 from the scan's own pixels and none enlarged by an upscaler.
+  118 keep the card's picture:
   9 whose scans have hardly more of the bird than the card's picture,
   and of which an enlarged picture did not pass what is below,
-  and the 140 that were edited after the cut.
+  and 103 that were edited after the cut and have no larger picture of their edit.
   The other 6 came into the pack after the larger pictures were made and have none yet (cards 65, 99, 627, 656, 665 and 673): their pages draw the card's picture on every screen.
-  Together they are 29.6 MB, 84 kB a plate and 220 kB at the most.
+  Together they are 31.6 MB, 81 kB a plate and 220 kB at the most.
   - **It is the bird's box alone**,
     without the card-shaped canvas:
     the cutter's cut-out,
@@ -6853,13 +6963,44 @@ tooling in [scripts/plates/](scripts/plates/README.md).
     no sharpening.
     A plate has one only where it is at least a quarter wider than the bird is in the card's picture (`WORTH`).
     A plate whose painted scene the cutter left out is cut with the same settings for both files, so its larger picture leaves the scene out too: the ten such plates of the pack have one.
-  - **A plate that was edited after the cut has none.**
+  - **A plate that was edited after the cut has the larger picture of its edit, where a look passed it.**
     What its card shows is the edit's picture (`edit.picture`), and the cutter's cut-out alone is the plate as it was before the edit: with its painted scene, its frame or the hard edge of its perch.
-    So the page of such a plate draws the card's picture on every screen, and the import and `cut-plate.py --check` refuse a `large` beside an `edit`.
-    The edit is made at the scan's size and only its last step scales it to the card (`to_card()` in `style/plate_style.py`),
-    so a larger picture of an edited plate would be that tool's to write,
-    with a look of its own at what the larger size shows of a mask's edge;
-    it writes none today.
+    So the larger picture of such a plate is written by the tool that made the edit (`plate_style.py large`, in `scripts/plates/style/`):
+    from the same scan,
+    with the same operations and the same pinned masks,
+    as one edit at the scan's size whose last step scales a part of the plate to the page's size where `to_card()` scales it to the card.
+    No model runs, and nothing is sharpened or painted.
+    **It holds exactly the part of the plate that the card's picture shows**,
+    which is the box `plate-boxes.json` has for the card,
+    because that box is where the page lays it:
+    made as small as the card's picture and laid there,
+    no such picture is more than 0.229 of a card's pixel from the card's own at an edge.
+    A picture of everything the edit keeps of the scan, which can be some rows more where the end of a fade leaves no pixel in the card's picture, would have lain up to 3.497 pixels of the card off.
+    Its size and its quality are the pack's rule, and the record pins it under `large`, beside the `edit`.
+    `plate_style.py check` makes every one again byte for byte, and with `--green` it measures the picture's colours and its opacity at its own size against the scan's.
+    The import holds the file to its entry and refuses an upscaler's name on it; it reads no scan, so it cannot tell whether the pinned picture is the edit's.
+    `cut-plate.py --check` cuts no such picture and fails on an entry that pins the cutter's own cut-out.
+    37 of the 140 plates that were edited after the cut have the larger picture of their edit.
+    7 have a scan that gives none worth its file.
+    **Each of the other 133 was looked at before it came in**,
+    because a larger picture shows a fault of a mask's edge two to three times as large as the card does:
+    as a phone with three device pixels draws it,
+    on white and on a dark ground,
+    beside the card's picture and the scan,
+    and closer at the outermost points,
+    along the prompt boxes,
+    at the seams between two masks and at every foot,
+    by a reader who had not made it (a fresh run of a language model that was given the pictures and the questions and nothing else).
+    One with a fault that shows on white at that size is not in the pack,
+    also where the card's picture has the same fault smaller:
+    the look kept 96 out,
+    and their pages draw the card's picture on every screen.
+    A piece of the scene,
+    or what is left of a part of the bird that the cut took for paper,
+    that stands free on white beside what shows of the bird is such a fault,
+    also in a picture that every look passed.
+    `test/plates-large.test.mjs` names them and fails on a larger picture of one of them, so such a picture comes back only with a new look.
+    **A new edit, or a changed one, gets its larger picture made, looked at and pinned again** (`plate_style.py large --pin`), or taken out (`--take-out`).
   - **It is written at the WebP quality of its kind** (`quality()` in `cut-plate.py`),
     where the card's pictures are written at 80:
     45 where it was made smaller than the bird is in the scan (`LARGE_QUALITY`),
@@ -7206,6 +7347,7 @@ tooling in [scripts/plates/](scripts/plates/README.md).
     A plate that is held back for a painted scene or a pale bird may come in this way.
     A swimming bird may not: it has no underside, and the owner's word on such cuts is "fully remove sky somehow or avoid" (rule 7 of `RULES.md`).
   - **After an edit:**
+    the larger picture of the edit (`plate_style.py large`: made, looked at, and pinned or taken out; see "The larger picture" above),
     the import,
     then `node scripts/plates/plate-boxes.mjs` (an edited picture has another box),
     and a look at the room the page holds for a credit,
@@ -7216,16 +7358,37 @@ tooling in [scripts/plates/](scripts/plates/README.md).
     its two rows of the fetch table and its credit are that file's,
     and the folder's README has a section on it.
 - **The grounds say what must be true, the record says where it was read.**
-  `artist`: everyone the source names as an artist died more than 100 years ago (1925 or earlier), not only the artist the credit prints.
-  **What is accounted for is the page's Artist field**,
+  `artist`: those who drew the plate died more than 100 years ago (1925 or earlier).
+  **The credit's line about this ground names the one who drew the plate.**
+  Where a record says who drew the plate, the line counts those who drew it, the names of the credit's first line, and names the one of them who died last, with the year.
+  Someone else a record has a year of death for,
+  the author of the plate's book where the scan's page names him as its author,
+  is counted only where the record names no one who drew the plate:
+  a credit that ends "and others" (the four plates of *Nederlandsche Vogelen*),
+  where the line counts everyone.
+  The line used to count everyone on every plate.
+  Under the Southern Rough-Winged Swallow's plate (card 681) it then named the author of the book,
+  "(Richard Bowdler Sharpe, 1909)",
+  where it now names the one who drew the plate,
+  "(Claude W. Wyatt, 1900)".
+  No other plate's line changed with the rule,
+  and `test/plates.test.mjs` names card 681 as the one plate whose record has a later year for someone the line does not count,
+  so that a second is looked at.
+  **A year that is too late still keeps a plate off this ground,
+  whoever's it is**:
+  the import refuses a record where anyone it has a year of death for died after 1925,
+  counted in the line or not,
+  so that nothing comes onto the ground by being left out of the line.
+  No record has such a year today; whether a plate may stand on this ground when only the author of its book died less than 100 years ago is the site owner's to rule on when it comes up.
+  **What a record accounts for is the page's Artist field**,
   and beyond it whoever the hand review names:
-  a person named elsewhere on the page (the author of the book in the Description of card 310) is not counted by the record itself.
+  a person named elsewhere on the page (the author of the book in the Description of card 310) has no year in the record itself.
   One such person mattered:
   the Toco Toucan's page (card 692) names John Gould in its Artist field and says in its Description that the illustration is by Edward Lear,
-  so the review credits Lear and counts both.
+  so the review credits Lear and the record has a year for both.
   `test/plates.test.mjs` now fails on a record whose own quotes name a maker of the picture,
   with life dates,
-  who is not counted;
+  and that has no year of death for them;
   it reads only what a record quotes,
   so a page that names an illustrator in words no record quotes is still for a reader to find.
   A page can also name no illustrator at all where its book has one, and no test can see that.

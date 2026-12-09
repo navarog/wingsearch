@@ -117,6 +117,17 @@ of a foot, paper inside a neck's loop): the whole scan with the masks' outlines 
 are, and `plate_view.py pair` draws each foot and each such loop enlarged. Under a kept patch of
 ground a part outside the mask shows only in the panel with the outlines.
 
+**The larger picture of an edited plate** (`plate_style.py large`, for a card's page on a screen with
+more device pixels) is the same edit at more pixels, so the plate has passed the checks above and
+they are not run on it a second time. Three things are measured on the larger picture itself, at
+its own size: that its size is the pack's rule's for the part of the plate its card shows; *bird's
+colours*; and *nothing painted*, both against the scan scaled to that size, with the limits above.
+What the larger size can show of a mask's edge is left to the eye, and the look is asked for by
+name: is the bird whole, is there a rim of the scene that was taken away, a stair or a straight
+line along the mask, a see-through crack, paper of the scan left in a gap, or anything the card's
+picture does not show. `plate_view.py large` draws what is looked at. A plate whose larger picture
+shows such a thing has none; no mask and no operation is changed for it.
+
 ## Where the numbers come from
 
 The numbers were set on nine plates that the site's owner had judged one by one (three as they
