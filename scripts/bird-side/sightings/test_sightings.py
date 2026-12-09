@@ -1439,11 +1439,11 @@ class TheDownload(unittest.TestCase):
             self.stopped({k: v for k, v in META.items() if k != key}, 'has no `%s`: a map\'s credit cannot be written without it.' % key)
             self.stopped(dict(META, **{key: ''}), 'has no `%s`' % key)
             self.stopped(dict(META, **{key: 7}), 'has 7 as its `%s`, which is no text.' % key)
-        # what a credit does not need may be missing: the two numbers, and the request
-        counts, record = a_gbif_download({k: META[k] for k in sightings_download.NEEDED})
+        # what a credit does not need may be missing: the two numbers. The request may not: the next test but two
+        counts, record = a_gbif_download({k: META[k] for k in sightings_download.NEEDED + ('request',)})
         d = sightings_download.read_meta(record, counts)
         self.assertEqual((d['total_records'], d['datasets']), (None, None))
-        self.assertEqual(d['request'], ['The record does not hold the request (`request.sql`): nothing of the request was held.'])
+        self.assertEqual(len(d['request']), 3)
         # a file that is no record at all
         counts, record = a_gbif_download()
         for text in ('', '[1, 2]', '{"key": '):
@@ -1506,6 +1506,40 @@ class TheDownload(unittest.TestCase):
         # however the service writes the request back
         for sql in ('select * from occurrence where year >= 2000', 'SELECT 1 WHERE "YEAR">=2000 AND x'):
             self.assertEqual(len(sightings_download.held_to(sql, True)), 3)
+
+    def test_a_record_has_to_hold_its_request(self):
+        # two sentences of every map rest on the request: a record without it stops the command, and says the other door
+        for request in (None, {}, {'format': 'SQL_TSV_ZIP'}, {'sql': '  '}, {'sql': 7}, 'SELECT 1 WHERE "year" >= 2000'):
+            meta = {k: v for k, v in META.items() if k != 'request'}
+            if request is not None:
+                meta['request'] = request
+            self.stopped(meta, 'does not hold the request (`request.sql`), so the maps\' heading ("since 2000") and what they say of eBird\'s '
+                               'records cannot be held to it: a run without the record states the download with --date, --doi and --licence.')
+
+    def test_ebirds_dataset_is_left_out_where_the_request_says_so_and_by_no_other_mention(self):
+        sql, key = META['request']['sql'], sightings_download.EBIRD
+        other = '50c9509d-22c7-4a22-a47d-8c48425ef4a7'
+        for form in (" AND datasetkey <> '%s'", " AND datasetkey != '%s'", ' AND "datasetkey"<>\'%s\'', " AND NOT datasetkey = '%s'",
+                     " AND NOT (datasetkey = '%s')", " AND datasetkey NOT IN ('%s')", " AND datasetkey NOT IN ('" + other + "', '%s')"):
+            for written in (key, key.upper()):
+                self.assertEqual(sightings_download.held_to(sql + form % written, False)[0],
+                                 'The request leaves eBird\'s dataset out, and the maps say so.', form)
+                with self.assertRaises(Broken, msg=form) as stop:
+                    sightings_download.held_to(sql + form % written, True)
+                self.assertIn('holds a request that leaves eBird\'s dataset out', str(stop.exception))
+        # another dataset left out says nothing of eBird's
+        self.assertIn('does not leave eBird\'s dataset out', sightings_download.held_to(sql + " AND datasetkey <> '%s'" % other, True)[0])
+        # a request for eBird's records alone names the dataset too. No mention but the forms above is read as
+        # leaving it out, whatever the maps would say: the command stops
+        for form in (" AND datasetkey = '%s'", " AND datasetkey IN ('%s')", " AND datasetkey <> '%s' OR datasetkey = '%s'", ' -- %s',
+                     " AND datasetkey NOT IN ('%s', '%s')"):
+            for counted in (True, False):
+                with self.assertRaises(Broken, msg=form) as stop:
+                    sightings_download.held_to(sql + form.replace('%s', key), counted)
+                self.assertIn('names eBird\'s dataset (%s) in a way that is not read as leaving it out' % key, str(stop.exception))
+        alone = dict(META, request={'sql': sql + " AND datasetkey = '%s'" % key})
+        self.stopped(alone, 'in a way that is not read as leaving it out')
+        self.stopped(alone, 'in a way that is not read as leaving it out', more=('--without-ebird',))
 
     def test_the_three_options_do_without_the_record_and_never_beside_it(self):
         counts, record = a_gbif_download()

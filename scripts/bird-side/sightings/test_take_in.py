@@ -358,6 +358,29 @@ class TheWayIn(unittest.TestCase):
         change(run, 'sri-lanka-frogmouth', lambda r: r.update(records=r['records'] + 1))
         self.refused(run, 'sri-lanka-frogmouth: the record\'s hexagons hold ')
 
+    def test_a_bird_has_the_view_from_fifty_records_on(self):
+        # the other half of the fallback, through the tool and the way in: nine hexagons that hold 49 records give no view
+        self.assertEqual(sightings_rule.MIN_RECORDS, 50)
+        lines = ['2478133\tMelanerpes formicivorus\t%d\t%d\t%d\t%d\t1' % s for s in T.row_of_hexagons(8, records=6) + [(0, 38, 2, 1)]]
+        lines += ['5229153\tAnarhynchus frontalis\t%d\t%d\t%d\t%d\t1' % s for s in T.row_of_hexagons(8, records=6) + [(0, 38, 1, 1)]]
+        run = os.path.join(T.scratch(), 'run')
+        said = run_the_tool(a_download_of(lines), run)
+        self.assertIn('both views, Sightings first: 1; Range only: 192; Sightings alone: 0; neither: 554', said)
+        into = taken_in(run)
+        self.assertEqual(json.loads(files_in(into)[INDEX].decode('utf-8'))['birds'], {'Melanerpes formicivorus': 'acorn-woodpecker'})
+        record = json.loads(files_in(into)[RECORDS + '/acorn-woodpecker.json'].decode('utf-8'))
+        self.assertEqual((record['records'], sum(h[2] for h in record['drawn'])), (50, 50))
+        self.assertGreaterEqual(len(record['drawn']), sightings_rule.MIN_HEXAGONS)
+        # a record of 49, as an earlier tool could have written it, is not taken
+        run = a_copy(run)
+
+        def one_less(r):
+            most = max(r['drawn'], key=lambda h: h[2])
+            most[2] -= 1
+            r.update(records=49)
+        change(run, 'acorn-woodpecker', one_less)
+        self.refused(run, 'acorn-woodpecker: the record\'s hexagons hold 49 records and it says 49; a map needs 50')
+
     def test_it_writes_its_own_files_and_stops_at_one_it_did_not_write(self):
         into = taken_in()
         before = files_in(into)
@@ -753,6 +776,37 @@ class TheMadeUpSite(unittest.TestCase):
         code, said = the_command('made_up_site.py', os.path.join(ROOT, *SERVED.split('/')))
         self.assertEqual(code, 2, said)
         self.assertIn('made_up_site: nothing was written.', said)
+
+    def test_it_empties_no_folder_that_holds_what_it_did_not_write(self):
+        # `site/` and `run/` are emptied before they are written again: only of what an earlier run of the program left
+        for rel, text in (('site/notes.txt', 'somebody\'s own'), ('site/list.json', '{"birds": {}}'), ('site/index.json', 'not json'),
+                          ('site/made-up.json', '[{"made_up": true}]'), ('site/kept/file.json', '{"made_up": true}'), ('run/notes.txt', 'somebody\'s own')):
+            folder = os.path.join(T.scratch(), 'made-up')
+            path = os.path.join(folder, *rel.split('/'))
+            os.makedirs(os.path.dirname(path))
+            with open(path, 'w', encoding='utf-8') as f:
+                f.write(text)
+            said, wrong = io.StringIO(), io.StringIO()
+            with contextlib.redirect_stdout(said), contextlib.redirect_stderr(wrong):
+                code = made_up_site.main([folder])
+            self.assertEqual(code, 2, rel)
+            self.assertEqual(wrong.getvalue(), 'made_up_site: nothing was written. The folder holds what this program did not write (%s): '
+                                               'give it a folder of its own.\n' % '/'.join(rel.split('/')[:2]), rel)
+            with open(path, encoding='utf-8') as f:
+                self.assertEqual(f.read(), text, rel)
+            self.assertEqual(os.listdir(folder), [rel.split('/')[0]], rel)                # no counts, no run, no list of the birds
+        self.assertEqual(made_up_site.not_ours(os.path.join(T.scratch(), 'no-such-folder')), [])
+        # what an earlier run of its own left goes, as it did: a piece of a bird that the next run does not draw
+        folder, _ = a_made_up_site()
+        before = sorted(os.listdir(os.path.join(folder, 'site')))
+        stale = os.path.join(folder, 'site', 'a-bird-of-an-earlier-run.json')
+        with open(stale, 'w', encoding='utf-8') as f:
+            f.write('{"made_up": true, "piece": ""}')
+        said, wrong = io.StringIO(), io.StringIO()
+        with contextlib.redirect_stdout(said), contextlib.redirect_stderr(wrong):
+            code = made_up_site.main([folder])
+        self.assertEqual(code, 0, wrong.getvalue())
+        self.assertEqual(sorted(os.listdir(os.path.join(folder, 'site'))), before)
 
     def test_neither_the_way_in_nor_the_check_takes_what_it_wrote(self):
         folder, _ = a_made_up_site()

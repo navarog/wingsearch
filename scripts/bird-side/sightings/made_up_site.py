@@ -35,6 +35,10 @@ when the folder, or a folder above it, is a checkout (`.git`), holds an `angular
 (`ngsw.json`, `index.html`). `sightings_check.py` names a made-up piece that is put into the repository's data
 all the same, and the build's own test fails on a build that holds one.
 
+The folder is the program's own. `site/` and `run/` are emptied of what an earlier run left before they are
+written again, and only of that: the program stops before it writes anything when `site/` holds anything but
+`.json` files that say `made_up`, or `run/` anything but the files of an earlier run of the tool.
+
 Standard library only. No request.
 """
 import contextlib
@@ -77,6 +81,29 @@ def not_here(folder):
         at = above
 
 
+def not_ours(served):
+    """What the folder of the served files holds that no run of this program wrote. Its own files are regular
+    `.json` files that say `made_up`; the folder is emptied of those, and of nothing else."""
+    if not os.path.lexists(served):
+        return []
+    if os.path.islink(served) or not os.path.isdir(served):
+        return ['']
+    foreign = []
+    for name in sorted(os.listdir(served)):
+        path = os.path.join(served, name)
+        mine = False
+        if name.endswith('.json') and os.path.isfile(path) and not os.path.islink(path):
+            try:
+                with open(path, encoding='utf-8') as f:
+                    doc = json.load(f)
+                mine = isinstance(doc, dict) and doc.get('made_up') is True
+            except (OSError, ValueError):
+                mine = False
+        if not mine:
+            foreign.append(name)
+    return foreign
+
+
 def lines(land, by_card, lists):
     """The lines of the made-up counts: the five as made_up.py makes them, the card alone, the two rows."""
     out = []
@@ -107,14 +134,19 @@ def main(argv):
     if why:
         sys.stderr.write('made_up_site: nothing was written. %s\n' % why)
         return 2
+    counts = os.path.join(folder, 'counts', 'made-up-counts-site.zip')
+    run = os.path.join(folder, 'run')
+    served = os.path.join(folder, 'site')
+    foreign = ['/'.join(('site', name)).rstrip('/') for name in not_ours(served)] + ['run/' + name for name in sightings.earlier_run(run)[1]]
+    if foreign:
+        sys.stderr.write('made_up_site: nothing was written. The folder holds what this program did not write (%s%s): give it a folder of its own.\n'
+                         % (', '.join(foreign[:5]), ', …' if len(foreign) > 5 else ''))
+        return 2
     site = sightings_site.Site()
     land = site.land
     keys = os.path.join(HERE, 'keys.tsv')
     cards, _, _ = read_keys(keys)
     by_card = {c['card']: c for c in cards}
-    counts = os.path.join(folder, 'counts', 'made-up-counts-site.zip')
-    run = os.path.join(folder, 'run')
-    served = os.path.join(folder, 'site')
     for made in (os.path.dirname(counts), served):
         os.makedirs(made, exist_ok=True)
     made_up._write(counts, made_up._shuffled(random.Random(made_up.SEED), lines(land, by_card, os.path.join(HERE, 'made-up-lists'))), 'squares')

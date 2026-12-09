@@ -8,7 +8,8 @@
 // those maps come into the repository by one command (scripts/bird-side/sightings/sightings_take_in.py),
 // and what was taken in is what is served: the build has the repository's files, byte for byte, and no
 // other. Made-up counts, which the tests and the pictures of the frame are made with, are in no file of
-// a build. No page of the build names a file of the sightings or holds a piece of the frame: a page gets
+// a build, and no file outside the sightings' own folder holds a map of sightings at all, with the words
+// of made-up counts or without. No page of the build names a file of the sightings or holds a piece of the frame: a page gets
 // its frame when it is open and the list names its bird. And the service worker lists none of the files
 // and fetches none by itself.
 //
@@ -57,6 +58,25 @@ test('no file of the build holds a made-up map, or says a word of made-up counts
   // And no file of the sightings is there under another name or in another folder.
   const elsewhere = under(dist).map(file => file.slice(dist.length + 1)).filter(file => /sightings|seenmap/.test(file) && !file.startsWith(DATA + '/'))
   assert.deepEqual(elsewhere, [])
+})
+
+// A made-up file can lose its words: the mark of its file, the note in its heading, its picture's
+// description. What is left is still a map of sightings, and it is known by its markup: the class of its
+// picture and the named texts and numbers of its piece. The site's own maps are the files of the one
+// folder, which the first test holds to the repository byte for byte, and the repository's check holds
+// each of those to its record. So no other file of the build may hold such markup, whatever it says of
+// its counts. A script or a style sheet may name the class: it holds no piece.
+const A_MAP = /seenmap|data-seen=|data-hexagon=/
+
+test('no file of the build outside the folder of the sightings holds a map of sightings, whatever it says of its counts', () => {
+  const data = under(dist).map(file => file.slice(dist.length + 1))
+    .filter(file => /\.(?:json|html|svg|txt|webmanifest|xml)$/.test(file) && !file.startsWith(DATA + '/'))
+  assert.ok(data.length > 1000, `${data.length} files`)
+  assert.deepEqual(data.filter(file => A_MAP.test(readFileSync(join(dist, file), 'utf8'))), [])
+  // The look is alive: it finds a piece as the tool writes one, and as a file of the site holds it.
+  const picture = '<svg id="map-a-bird-seen" class="rangemap seenmap" viewBox="0 0 1000 500" role="img" data-frame="world" data-hexagon="10">'
+  for (const piece of [picture, JSON.stringify({ piece: picture }), '<p class="seen-credit"><span data-seen="credit">Sightings: …</span></p>'])
+    assert.match(piece, A_MAP)
 })
 
 test('no page of the build names a file of the sightings or holds a chip, an arrow or a second map', () => {

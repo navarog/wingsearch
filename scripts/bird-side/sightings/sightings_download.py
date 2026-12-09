@@ -43,6 +43,16 @@ LICENCES = (
 NEEDED = ('key', 'doi', 'license', 'created', 'status')
 # eBird's dataset at GBIF: a request that leaves eBird out names it.
 EBIRD = '4fa7b334-ce0d-4e88-aaae-2e0c138d049e'
+# The ways a request is read to leave that dataset out. The request this tool was made for writes the first
+# (`AND datasetkey <> '<the key>'`); the others say the same. Any other mention of the key (`datasetkey = `,
+# `datasetkey IN (`) is not read as leaving it out: it could be a request for eBird's records alone.
+_KEY_NAMED = r'"?datasetkey"?'
+_EBIRD_NAMED = r"'%s'" % EBIRD
+LEFT_OUT = tuple(re.compile(form, re.I) for form in (
+    r'%s\s*(?:<>|!=)\s*%s' % (_KEY_NAMED, _EBIRD_NAMED),
+    r'\bNOT\s*\(?\s*%s\s*=\s*%s' % (_KEY_NAMED, _EBIRD_NAMED),
+    r"%s\s+NOT\s+IN\s*\((?:\s*'[0-9a-f-]+'\s*,)*\s*%s" % (_KEY_NAMED, _EBIRD_NAMED),
+))
 # The first year the request counts, which the maps' heading says (sightings_words.SINCE).
 SINCE = 2000
 
@@ -121,14 +131,23 @@ def held_to(sql, ebird_counted):
     """What the record's own request is held to, and what was read of it for the report.
 
     Two sentences on a page rest on the request: the heading says the sightings are "since 2000", and the line
-    on eBird's records says they are not counted (or, by saying nothing, that they are). So where the record
-    holds the request, the request has to count from that year on, and has to leave eBird's dataset out exactly
-    when the words say so. Nothing else of the request is held: the reader of the counts checks the columns
-    itself, and the licence is the one the record states, not the ones the request names.
+    on eBird's records says they are not counted (or, by saying nothing, that they are). So the request has to
+    count from that year on, and has to leave eBird's dataset out exactly when the words say so. It leaves the
+    dataset out where every mention of the dataset's key is one of the forms of LEFT_OUT; a request that names
+    the key in any other way is not read at all, and stops the command. Nothing else of the request is held:
+    the reader of the counts checks the columns itself, and the licence is the one the record states, not the
+    ones the request names. The request is text and is read as text: no reader of SQL is here, so a condition
+    that is written and then undone elsewhere in the request (an `OR` beside it) is not seen.
 
     Gives [a line for the report, ...]; raises Broken where the words would be untrue."""
     said = []
-    without_ebird = EBIRD in sql.lower()
+    named = len(re.findall(re.escape(EBIRD), sql, re.I))
+    left_out = sum(len(form.findall(sql)) for form in LEFT_OUT)
+    if named != left_out:
+        raise Broken('The download\'s own record holds a request that names eBird\'s dataset (%s) in a way that is not read as '
+                     'leaving it out (it is read where the request says `datasetkey <> \'…\'`, `!=`, `NOT datasetkey = \'…\'` or '
+                     '`datasetkey NOT IN (…)`): whether eBird\'s records are counted cannot be said of it.' % EBIRD)
+    without_ebird = named > 0
     if without_ebird and ebird_counted:
         raise Broken('The download\'s own record holds a request that leaves eBird\'s dataset out (%s), and the maps\' words '
                      'would count eBird\'s records: run with --without-ebird, or take the download of the request without that line.' % EBIRD)
@@ -192,10 +211,11 @@ def read_meta(path, counts=None, ebird_counted=True):
                      % (name, _show(doc['license']), the_names()))
     request = doc.get('request')
     sql = request.get('sql') if isinstance(request, dict) else None
-    if isinstance(sql, str) and sql.strip():
-        asked = held_to(sql, ebird_counted)
-    else:
-        asked = ['The record does not hold the request (`request.sql`): nothing of the request was held.']
+    if not isinstance(sql, str) or not sql.strip():
+        raise Broken('The download\'s own record (%s) does not hold the request (`request.sql`), so the maps\' heading ("since %d") '
+                     'and what they say of eBird\'s records cannot be held to it: a run without the record states the download '
+                     'with --date, --doi and --licence.' % (name, SINCE))
+    asked = held_to(sql, ebird_counted)
     return {'key': key, 'doi': doi, 'date': date, 'created': doc['created'].strip(), 'licence': licence[0], 'licence_address': licence[1],
             'total_records': doc.get('totalRecords'), 'datasets': doc.get('numberDatasets'), 'request': asked}
 

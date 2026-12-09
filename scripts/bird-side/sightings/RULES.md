@@ -18,7 +18,8 @@ is red (`sightings_check.py`, which `npm run test:data` runs), **T** a test of t
   place finer than the square, and no picture comes with it, and none is shown.
 - **Whose records count** is what the download's request says. eBird's records are counted. A download
   whose request left them out says so on every map, and the tool refuses a record of the download whose
-  request and whose words do not agree. (T)
+  request and whose words do not agree, a record that does not hold its request, and a request that names
+  eBird's dataset in a way it does not read as leaving it out. (T)
 
 ## 2. What the record keeps
 

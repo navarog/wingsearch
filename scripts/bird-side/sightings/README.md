@@ -48,14 +48,24 @@ of the line), and on a record of the download
 - whose `key` is not the key in the name of the file of counts;
 - whose licence is none the tool has a name for (`LICENCES` there: CC0 1.0, CC BY 4.0 and CC BY-NC 4.0,
   the three the request asks records under);
-- whose own request (`request.sql`, where the record holds it) does not count from 2000 on, or leaves
-  eBird's dataset out while the maps' words count it. Nothing else of the request is held.
+- that does not hold its own request (`request.sql`): two sentences of every map rest on the request, the
+  heading's "since 2000" and what is said of eBird's records, and they are held to it;
+- whose request does not count from 2000 on, or leaves eBird's dataset out while the maps' words count it
+  (or the other way round);
+- whose request names eBird's dataset in a way that is not read as leaving it out. It is read as left out
+  where the request says `datasetkey <> '<the key>'` (as the request the tool was made for does), `!=`,
+  `NOT datasetkey = '<the key>'` or `datasetkey NOT IN (…)`, and by no other mention: a request for
+  eBird's records alone names the dataset too.
+
+Nothing else of the request is held. It is read as text, by no reader of SQL: a condition that is written
+and undone elsewhere in the request is not seen.
 
 eBird's records are counted. For a download whose request left them out there is `--without-ebird`, and
 every map then says "eBird's records are not counted."; that sentence is not on the approved list, so
 such a run is not taken in until the list has it.
 Without `--meta` the three values are given as `--date`, `--doi` and `--licence`; a download with none of
-them gets its report and no map, because a map carries its credit.
+them gets its report and no map, because a map carries its credit. Such a run holds nothing of the record:
+not the key, not the status, not the request.
 
 **2. Take the run in:**
 
@@ -113,7 +123,8 @@ They are for the tests and for pictures, and never reach the site.
   `tools/card-pages/bird-sightings.test.mjs` fails on a build that holds one.
 - `made_up_site.py <folder>` makes the files the browser tests answer a page with (eight birds: both
   maps, the range alone, the sightings alone, and eight and seven hexagons). It writes only into a folder
-  outside every repository and every build, and refuses any other. The band is a rectangle and a line of
+  outside every repository and every build, and refuses any other; the folder is its own, and it stops
+  before it writes anything where `site/` or `run/` holds a file that no run of its own wrote. The band is a rectangle and a line of
   text inside the picture, which no page of the site can hold, so those files have the piece without it
   and the tests lay the words over every such map themselves (`e2e/made-up-sightings.ts`).
 
@@ -134,11 +145,29 @@ They are for the tests and for pictures, and never reach the site.
 | `sightings_check.py` | holds the repository to what the way in wrote |
 | `labels-approved.txt` | the fixed words: the frame's own first, then every word the tool writes under a map; each is a row of the translation workbooks (`../add-labels.py` adds them) |
 | `taken-in.json`, `record/` | what was taken in: every file with its SHA-256, and each bird's record |
-| `keys.tsv` | the 747 cards with their keys at GBIF (a copy of the table the request was made from) |
+| `keys.tsv` | the 747 cards with their keys at GBIF (a copy of the table the request was made from; see "Where the keys are from") |
 | `made_up.py`, `made_up_site.py`, `made-up-lists/` | made-up counts, for tests and pictures |
 | `test_sightings.py`, `test_take_in.py` | the tests of the tool, and of the way in and the check |
 | `red_run.py` | shows every test of the two files red, each with a fault planted for it |
 | `sample/` | puts a piece into a copy of a handed-over page, and takes pictures of local pages, to look at |
+
+## Where the keys are from
+
+`keys.tsv` is, byte for byte, the table the request for the download was made from. A key
+(`gbif_taxon_id_on_wikidata`) is the statement "GBIF taxon ID" of the bird's item at Wikidata
+(`wikidata_item`; Wikidata's statements are CC0). It was read from Wikidata and not from GBIF: from copies
+of the items that were at hand when the request was written, and no request was made for the table.
+**The day those copies were fetched and the query they came from are written down nowhere in this
+repository** (`scripts/species/wikidata.json`, which holds other statements of the cards' species at
+Wikidata, says both of its own data and holds no such id).
+
+Of the 747 cards 742 have one key, two have two (the Spotted Sandpiper and the Lesser Spotted Woodpecker;
+both keys are asked for, and a square under both is added up) and three have none (the Northern Goshawk and
+the Neotropic Cormorant, whose items have no such statement, and the Green Pheasant, which has no item);
+the request asks for those three by name, and the tool finds them by name.
+**No key was checked against GBIF**: whether it is the key GBIF files the species' records under. A key that
+GBIF treats as a synonym brings no lines, and that bird has no map; the run's report lists the cards
+without a line.
 
 ## The tests
 
