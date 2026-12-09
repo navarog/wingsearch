@@ -50,6 +50,28 @@ the `setLanguage`/`resetLanguage` round trip,
 what a language change does to an active bonus filter,
 and the rulings view (~91% statement coverage of the store).
 `src/app/store/carousel-bonuses.spec.ts` pins the detail dialogs' bonus carousels.
+`src/app/store/cards-search.spec.ts` holds the text search in every script (see "The index reads the letters of every script"):
+a Cyrillic word that is not searched as the Latin letter o,
+in any language,
+the site's own Ukrainian and Japanese files (a whole name,
+its start,
+letters inside it,
+a word of a text,
+a name with a stress mark typed with the mark and without,
+and every run of one to four letters of every Japanese text against the cards that have it),
+made-up cards in Thai,
+Simplified Chinese,
+Korean,
+Arabic,
+Hebrew,
+Greek,
+Devanagari and Bengali,
+each with what the marks of its script do,
+and what the search found before it read those scripts (`cards-search.controls.json`):
+English card for card and in the same order,
+the rulings view,
+and five queries in every other language,
+where a list that is no longer the old one is named with why.
 `src/app/store/app.effects.spec.ts` constructs `AppEffects` for real against `HttpTestingController`;
 it exists because the one effect is a class field initialized from a constructor parameter property,
 which a compiler-flag default silently broke during the Angular 22 upgrade (see below).
@@ -1126,6 +1148,18 @@ Shown: the switch with its count, the address and the typed phrase.
 the mark on what is English inside another language and none on the English site,
 a link with `lang=jp` and a cookie `language=dk` showing Japanese and Danish from the files under their codes of today,
 and a Turkish name in Turkish capitals beside an English one in English capitals.
+`e2e/search-scripts.spec.ts` types what the cards print in Ukrainian and in Japanese and reads the three figures of the stats bar and the tiles:
+the first word of three Ukrainian names,
+the second word of one of them,
+which used to list 692 birds,
+letters inside it and both words,
+a Japanese name whole,
+by its start and by letters inside it,
+three characters that many Japanese texts have,
+an English word,
+which lists the cards it listed before in their order,
+and a Cyrillic word on the English site,
+which lists nothing.
 `e2e/translated-rulings.spec.ts` holds a language's translated rulings (see "The translation memory, and the files built from it"),
 with a language that is made up,
 built by the repository's builder when the test runs and answered in the place of German's files:
@@ -1640,9 +1674,12 @@ a frozen snapshot — never regenerate it to make the spec pass;
 when a change of a card's text moves one,
 because the index is of words,
 that one entry is changed by hand in the commit that changes the text,
-and the file's note says so),
+and the file's note says so;
+one entry was changed with the index,
+`fr:œuf`,
+when `œ` became a letter to it),
 and the hit rate on 1152 generated misspellings (`typo-search.fixture.json`, from `scripts/search/typo-fixture.mjs`) must not fall.
-An exact name match (an English name on a translated site, any Japanese name, which the text search does not find at all) is shown without the note.
+An exact name match (an English name on a translated site) is shown without the note.
 
 Pagination is manual: `SLICE_WINDOW = 18`.
 Results are split into `displayedCards` (rendered) and `displayedCardsHidden` (rest);
@@ -1666,6 +1703,61 @@ Two details make it work:
 
 Measured in headless Chrome at 1400×1000, first card in the DOM went 199–206 ms → 159–171 ms with no change to FCP.
 A language change replaces both wrappers with cold ones, and because `setLanguage`/`resetLanguage` re-run the stored query through them, an empty query re-arms the idle warm-up there too.
+
+### The index reads the letters of every script
+
+`searchWords` in [src/app/store/cards-search.ts](src/app/store/cards-search.ts) is the one reading of a text,
+for the index and for the query:
+small letters,
+one form for each letter (NFKC: a letter and its mark as the one letter they make, a full-width digit as the digit),
+the Latin letters without their accents (`removeDiacritics`, as before),
+and a space wherever something stands that is neither a letter,
+a mark nor a digit of any script.
+The index used to cut a text at `/\W+/`, which knows the letters a to z and no others.
+A Japanese name was found only when it was typed whole, as an exact name, and a part of a name or a word of a Japanese text was not found at all.
+A Ukrainian word did worse:
+the table of accents had the Cyrillic `о` among the forms of the Latin `o` (since a commit of January 2021, "Add о̄ to searchable character map"),
+every other Cyrillic letter was a gap,
+and so a word with an `о` in it was searched as the letter `o`.
+`чорновола` listed 692 of the 707 birds, 38 of the 40 hummingbirds and 60 of the 61 bonus cards on the Ukrainian site, and 625 to 699 birds in every other language.
+The table has the pair `о̄` (U+043E U+0304) now, which is how one card's French name is written, and not the letter alone.
+
+- **The tokenizers and their scores are FlexSearch's own, as they were**: `full` for a name (every part of a word) and `reverse` for a text (the start and the end of a word).
+  What changed is the reading before them (`encode`) and that the words are cut at the spaces of that reading (`split: ' '`).
+  A tokenizer of the site's own cannot give the library's scores,
+  because the library scores what such a function hands it as whole words:
+  tried for the texts,
+  it changed the cards of three of the twenty-five English queries that `cards-search.spec.ts` holds and the order of three more.
+  **English has to find the same cards in the same order**, and that spec, `typo-search.spec.ts` and `sentence-search.eval.spec.ts` hold it there.
+- **A text is found by the end of a word only where the word stands early in it**, in every language, as it always was in English.
+  FlexSearch scores the end of a word lower than its start, lower the later the word stands, keeps the first score a card has for a string and leaves out what scores under the field's threshold.
+  So `eaver` finds Baya Weaver by its name, and `ucked` finds four of the eight English texts that have a word with that end.
+- **A mark is left out where people leave it out when they type, and kept where it is part of the letter.**
+  Left out:
+  the marks that belong to no one script (the accents,
+  the stress mark that some Ukrainian names are printed with,
+  the vowel points Arabic shares with other scripts) and the points and signs of Hebrew and Arabic.
+  Kept: the marks of every other script, the vowel signs and tone marks of Thai, Devanagari and Bengali among them, without which a word is another word.
+  Greek loses its accents, and its final sigma is the sigma, because a word in capitals has neither.
+  `й` and `ї` are letters of their own, and NFKC makes one character of each before the marks are looked at.
+- **A script that is written without spaces is indexed in pairs of letters.**
+  A sentence in Japanese, Chinese or Thai is one run of letters, of which `reverse` would hold the two ends.
+  So a text's run is handed to the index as every pair of neighbouring letters (`searchPieces`),
+  the query is cut the same way,
+  and a query longer than a pair is then held to the text itself (in `lazyIndex`),
+  because the pairs of a query need not stand together in a text that has them all.
+  Pairs were the cheapest of what was tried: triples and every part of a run find the same cards and take more memory.
+  **The pairs of a run are given from its end to its start.**
+  Given from the start,
+  a letter that was first seen as the end of a pair late in a text scored under the threshold,
+  and was then not found as the start of the next pair either:
+  three characters that 57 Japanese texts have found 50 of them.
+  A name is indexed whole, in every script.
+- **Not done.**
+  `œ` is a letter and is not `oe`, so `oeuf` does not find `œuf`.
+  Hiragana and katakana are not read as each other, and neither are the forms of the Arabic alef.
+  The sentence reader (`sentence-search.ts`) still leaves out every mark of every script, which makes another word of a Thai or a Hindi word; no language of the site is written in such a script.
+  The name suggestions and the daily puzzle's guess box fold a name with `removeDiacritics` alone, as before.
 
 ### Reading a search as a sentence
 
