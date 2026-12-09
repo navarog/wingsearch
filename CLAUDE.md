@@ -1160,7 +1160,7 @@ the mark on what is English inside another language and none on the English site
 a link with `lang=jp` and a cookie `language=dk` showing Japanese and Danish from the files under their codes of today,
 and a Turkish name in Turkish capitals beside an English one in English capitals.
 `e2e/search-scripts.spec.ts` types what the cards print in Ukrainian and in Japanese and reads the three figures of the stats bar and the tiles:
-the first word of three Ukrainian names,
+the first word of several Ukrainian names,
 the second word of one of them,
 which used to list 692 birds,
 letters inside it and both words,

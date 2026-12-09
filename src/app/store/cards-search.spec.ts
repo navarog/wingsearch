@@ -142,15 +142,28 @@ describe('the text search in every script', () => {
     })
 
     describe('in Ukrainian, with the site\'s own file', () => {
-        const withName = (part: string) =>
-            sorted(cardsOf('uk').filter(card => nameOf(card).toLowerCase().includes(part)).map(card => card.id))
+        // What is expected is read from the language file: the cards whose name has every part. Three
+        // birds are a Гіла today and one is the Гіла чорновола; a name that a translator adds is found too.
+        const withName = (...parts: string[]) =>
+            sorted(cardsOf('uk').filter(card => parts.every(part => nameOf(card).toLowerCase().includes(part))).map(card => card.id))
+        const ACORN_WOODPECKER = 'Гіла чорновола'
 
         it('finds the birds whose name starts with a word', () => {
-            expect(names(searchIn('uk', 'Гіла'))).toEqual(['Гіла каролінська', 'Гіла червоноголова', 'Гіла чорновола'])
+            const found = searchIn('uk', 'Гіла')
+
+            expect(sorted(resultIds(found))).toEqual(withName('гіла'))
+            expect(names(found)).toContain(ACORN_WOODPECKER)
+            expect(resultIds(found).length).toBeGreaterThan(1)
         })
 
         it('finds the one bird by the second word of its name', () => {
-            expect(names(searchIn('uk', 'чорновола'))).toEqual(['Гіла чорновола'])
+            // The word has three о in it. Searched as the Latin letter o it listed 790 cards.
+            const found = searchIn('uk', 'чорновола')
+
+            expect(sorted(resultIds(found))).toEqual(withName('чорновола'))
+            expect(names(found)).toContain(ACORN_WOODPECKER)
+            expect(resultIds(found).length).toBeLessThan(10)
+            expect(found.suggestionsFor).toBeNull()
         })
 
         it('finds the birds that have four letters inside a word of their name, and no other', () => {
@@ -162,8 +175,13 @@ describe('the text search in every script', () => {
         })
 
         it('finds the one bird by both words of its name', () => {
-            expect(names(searchIn('uk', 'Гіла чорновола'))).toEqual(['Гіла чорновола'])
-            expect(names(searchIn('uk', 'чорновола гіла'))).toEqual(['Гіла чорновола'])
+            ['Гіла чорновола', 'чорновола гіла'].forEach(query => {
+                const found = searchIn('uk', query)
+
+                expect(sorted(resultIds(found))).withContext(query).toEqual(withName('гіла', 'чорновола'))
+                expect(names(found)).withContext(query).toContain(ACORN_WOODPECKER)
+                expect(resultIds(found).length).withContext(query).toBeLessThan(10)
+            })
         })
 
         it('finds a word of a card\'s text', () => {
@@ -220,8 +238,9 @@ describe('the text search in every script', () => {
                 expect(names(found)).withContext(query).toContain(BAYA_WEAVER)
                 expect(found.suggestionsFor).withContext(query).toBeNull()
             })
-            expect(names(searchIn('ja', 'キムネ'))).toEqual([BAYA_WEAVER])
-            expect(names(searchIn('ja', 'コウヨウ'))).toEqual([BAYA_WEAVER])
+            // One bird today; another name with these letters would be found with it.
+            expect(resultIds(searchIn('ja', 'キムネ')).length).toBeLessThan(10)
+            expect(resultIds(searchIn('ja', 'コウヨウ')).length).toBeLessThan(10)
         })
 
         it('finds the cards whose text holds three characters, and no other', () => {

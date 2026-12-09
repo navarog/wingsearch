@@ -1545,15 +1545,13 @@ In Ukrainian it types the first word of three names,
 the second word of one of them,
 four letters from inside that word and both words,
 and after each reads the three figures of the stats bar and the names of the tiles:
-three birds,
-the one bird,
-the birds whose name has the letters,
-the one bird.
+the birds whose name has what was typed,
+and no other card.
 The second word has the Cyrillic о in it, which the search used to take for the Latin letter o: it listed 692 birds, 38 of the 40 hummingbirds and every bonus card but one.
 In Japanese it types a name whole,
 its first three letters,
 four letters from inside it and three of those,
-which each list the one bird,
+which each list the birds whose name or text has them,
 and three characters that many texts have,
 which list as many birds as the language file has texts with them.
 What it expects is read from the build's own language files, so a name that a translator adds changes no test.

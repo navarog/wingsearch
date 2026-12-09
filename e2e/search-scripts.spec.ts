@@ -14,13 +14,24 @@ const data = (file: string) => JSON.parse(readFileSync(`${SITE}/assets/data/${fi
 
 type Translated = { [id: string]: { [field: string]: string } }
 
-/** The names a language's file has for the birds. */
-const birdNames = (language: string): string[] =>
-  Object.values(data(`i18n/${language}.json`).birds as Translated).map(bird => (bird['Common name'] || '').trim()).filter(Boolean)
+/** The birds a language's file has a name for, each with its name and its text. */
+const birds = (language: string): { name: string, text: string }[] =>
+  Object.values(data(`i18n/${language}.json`).birds as Translated)
+    .map(bird => ({ name: (bird['Common name'] || '').trim(), text: bird['Power text'] || '' })).filter(bird => bird.name)
 
-/** The names that have every one of these parts in them. */
+/**
+ * The names that have every one of these parts in them. What a test expects is read from the build's
+ * language file with this, so a name that a translator adds is expected with the others.
+ */
 const namesWith = (language: string, ...parts: string[]): string[] =>
-  birdNames(language).filter(name => parts.every(part => name.toLowerCase().includes(part.toLowerCase()))).sort()
+  birds(language).map(bird => bird.name).filter(name => parts.every(part => name.toLowerCase().includes(part.toLowerCase()))).sort()
+
+/** The names of the birds whose name or text has these characters, for a script that is written without spaces. */
+const namesOfBirdsWith = (language: string, part: string): string[] =>
+  birds(language).filter(bird => bird.name.includes(part) || bird.text.includes(part)).map(bird => bird.name).sort()
+
+/** The most cards a test expects of a query whose cards it reads from the tiles: the first screen of the list. */
+const FIRST_SCREEN = 18
 
 const box = (page: Page) => page.locator('mat-expansion-panel-header input')
 const note = (page: Page) => page.locator('.suggestion-note')
@@ -66,48 +77,60 @@ async function ask(page: Page, query: string, figures: { birds: number, hummingb
 test('a Ukrainian word finds the birds that have it, not every card with an o', async ({ page, baseURL }) => {
   await openIn(page, baseURL, 'uk')
 
-  // The first word of three names.
+  const ACORN_WOODPECKER = 'Гіла чорновола'
+
+  // The first word of several names (three, when this was written).
   const first = namesWith('uk', 'Гіла')
-  expect(first).toEqual(['Гіла каролінська', 'Гіла червоноголова', 'Гіла чорновола'])
-  await ask(page, 'Гіла', { birds: 3, hummingbirds: 0, bonus: 0 })
+  expect(first).toContain(ACORN_WOODPECKER)
+  expect(first.length).toBeGreaterThan(1)
+  expect(first.length).toBeLessThanOrEqual(FIRST_SCREEN)
+  await ask(page, 'Гіла', { birds: first.length, hummingbirds: 0, bonus: 0 })
   expect((await shown(page)).sort()).toEqual(first)
 
   // The second word of one of them. It has three о in it, and was searched as the letter o:
-  // the list was 692 birds, 38 hummingbirds and 60 bonus cards.
-  await ask(page, 'чорновола', { birds: 1, hummingbirds: 0, bonus: 0 })
-  expect(await shown(page)).toEqual(['Гіла чорновола'])
+  // the list was 692 birds, 38 hummingbirds and 60 bonus cards. Now it is the birds with the word
+  // in their name (one, when this was written).
+  const second = namesWith('uk', 'чорновола')
+  expect(second).toContain(ACORN_WOODPECKER)
+  expect(second.length).toBeLessThan(first.length)
+  await ask(page, 'чорновола', { birds: second.length, hummingbirds: 0, bonus: 0 })
+  expect((await shown(page)).sort()).toEqual(second)
 
   // Four letters from inside that word, which other names have too.
   const inside = namesWith('uk', 'орно')
-  expect(inside.length).toBeGreaterThan(1)
-  expect(inside.length).toBeLessThanOrEqual(18)
+  expect(inside.length).toBeGreaterThan(second.length)
+  expect(inside.length).toBeLessThanOrEqual(FIRST_SCREEN)
   await ask(page, 'орно', { birds: inside.length, hummingbirds: 0, bonus: 0 })
   expect((await shown(page)).sort()).toEqual(inside)
 
   // Both words.
-  await ask(page, 'Гіла чорновола', { birds: 1, hummingbirds: 0, bonus: 0 })
-  expect(await shown(page)).toEqual(['Гіла чорновола'])
+  const both = namesWith('uk', 'Гіла', 'чорновола')
+  expect(both).toContain(ACORN_WOODPECKER)
+  await ask(page, 'Гіла чорновола', { birds: both.length, hummingbirds: 0, bonus: 0 })
+  expect((await shown(page)).sort()).toEqual(both)
 })
 
 test('a Japanese name is found by its start and by letters inside it, and a text by three characters', async ({ page, baseURL }) => {
   const BAYA_WEAVER = 'キムネコウヨウジャク'
   await openIn(page, baseURL, 'ja')
 
-  // The whole name, its first three letters, four from inside it and three of those.
+  // The whole name, its first three letters, four from inside it and three of those: each lists the
+  // birds whose name or text has the characters (the one bird, when this was written).
   for (const query of [BAYA_WEAVER, 'キムネ', 'コウヨウ', 'コウヨ']) {
-    expect(namesWith('ja', query), query).toEqual([BAYA_WEAVER])
-    await ask(page, query, { birds: 1, hummingbirds: 0, bonus: 0 })
-    expect(await shown(page), query).toEqual([BAYA_WEAVER])
+    const holders = namesOfBirdsWith('ja', query)
+    expect(holders, query).toContain(BAYA_WEAVER)
+    expect(holders.length, query).toBeLessThanOrEqual(FIRST_SCREEN)
+    await ask(page, query, { birds: holders.length, hummingbirds: 0, bonus: 0 })
+    expect((await shown(page)).sort(), query).toEqual(holders)
   }
 
   // Three characters that many texts have ("this bird"). A Japanese sentence has no spaces, so they
   // stand in the middle of what the index used to take for nothing at all.
-  const texts = Object.values(data('i18n/ja.json').birds as Translated).filter(bird => (bird['Power text'] || '').includes('この鳥'))
-  expect(texts.length).toBeGreaterThan(18)
-  await ask(page, 'この鳥', { birds: texts.length, hummingbirds: 0, bonus: 0 })
+  const names = namesOfBirdsWith('ja', 'この鳥')
+  expect(names.length).toBeGreaterThan(FIRST_SCREEN)
+  await ask(page, 'この鳥', { birds: names.length, hummingbirds: 0, bonus: 0 })
   const listed = await shown(page)
-  expect(listed.length).toBe(18)
-  const names = texts.map(bird => (bird['Common name'] || '').trim())
+  expect(listed.length).toBe(FIRST_SCREEN)
   expect(listed.filter(name => !names.includes(name)), 'cards on screen whose text does not have the characters').toEqual([])
 })
 
