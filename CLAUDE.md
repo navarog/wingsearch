@@ -188,6 +188,7 @@ and what it tells after a page loaded again,
 results cleared,
 storage refused,
 midnight with the page open and a game that another tab played on.
+It also holds the button of a sheet and the button of a hint to handing the count their names, and the sheet a newcomer is shown and a guess to handing it none.
 The sentence search (see "Reading a search as a sentence") has three:
 `sentence-search.spec.ts` for the parser as plain functions,
 `sentence-search.reducer.spec.ts` for what the reducer does with a reading,
