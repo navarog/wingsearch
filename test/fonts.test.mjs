@@ -345,6 +345,17 @@ const RANGES = {
   symbols: { ranges: 128, codePoints: 3960, sha256: '0c318ed246f35e37' },
   vietnamese: { ranges: 13, codePoints: 111, sha256: 'd29b7c05eec1739c' },
 };
+// Not Google's, by two code points: the range of Jost's two `latin` faces is Google's without
+// U+0304 (the bar over a long vowel) and U+0308 (the two dots). The `latin` file has no ā. With the
+// bar in its range a browser drew ā with the file's a and the file's bar, and Jost's files do not
+// place a mark over a letter: the bar stood over the letter after the a ("Maōri"). The test after
+// this one holds the rule that came of it, and e2e/marks-over-letters.spec.ts measures the marks
+// as a browser draws them. Open Sans and Pangolin have the two marks in their `latin` ranges as
+// Google gave them: their files place a mark over its letter (measured by that spec).
+const OWN_RANGES = {
+  Jost: { latin: { ranges: 17, codePoints: 385, sha256: 'd0eecba8f092354c' } },
+};
+const NOT_IN_JOST_LATIN = [0x0304, 0x0308];
 const fingerprint = ranges => ({
   ranges: ranges.length,
   codePoints: ranges.reduce((n, [a, b]) => n + b - a + 1, 0),
@@ -356,9 +367,63 @@ test('every subset has the unicode-range Google\'s stylesheet gave it', () => {
   for (const [family, { subsets }] of Object.entries(SUBSETS)) {
     for (const face of faces.filter(f => f.family === family)) {
       const subset = subsets.find(s => path.basename(face.file).includes(`-${s}-`));
-      assert.deepEqual(face.ranges && fingerprint(face.ranges), RANGES[subset],
+      assert.deepEqual(face.ranges && fingerprint(face.ranges), OWN_RANGES[family]?.[subset] || RANGES[subset],
         `${rel(face.file)}: the unicode-range of the ${subset} subset has changed; compare it with the other ${subset} faces in src/_fonts.scss`);
     }
+  }
+  // Jost's own `latin` range is Google's, which Open Sans and Pangolin still have, less exactly the two marks.
+  const inRanges = face => new Set(face.ranges.flatMap(([a, b]) => Array.from({ length: b - a + 1 }, (_, i) => a + i)));
+  const latin = family => faces.filter(f => f.family === family && path.basename(f.file).includes('-latin-') && !path.basename(f.file).includes('-ext-'));
+  const googles = inRanges(latin('Open Sans')[0]);
+  assert.deepEqual(fingerprint(latin('Open Sans')[0].ranges), RANGES.latin);
+  assert.equal(latin('Jost').length, 2, 'the upright and the italic `latin` face of Jost');
+  for (const face of latin('Jost')) {
+    const mine = inRanges(face);
+    assert.deepEqual([...googles].filter(c => !mine.has(c)), NOT_IN_JOST_LATIN, `${rel(face.file)}: what its range leaves out of Google's`);
+    assert.deepEqual([...mine].filter(c => !googles.has(c)), [], `${rel(face.file)}: what its range adds to Google's`);
+  }
+});
+
+// A browser's shaper draws a letter that a face has no glyph for in parts, where the face has
+// the parts: the letter's last mark, and before it the rest of the letter as one character,
+// parted again in the same way where the face lacks that too. A face has a character when its
+// unicode-range holds it and its file has a glyph for it.
+function inParts(face, c) {
+  const has = x => face.ranges.some(([a, b]) => x >= a && x <= b) && codePoints(face.file).has(x);
+  if (has(c)) return [c];
+  const parts = [...String.fromCodePoint(c).normalize('NFD')];
+  if (parts.length < 2) return null;
+  const rest = [...parts.slice(0, -1).join('').normalize('NFC')];
+  const mark = parts.at(-1).codePointAt(0);
+  if (rest.length !== 1 || !has(mark)) return null;
+  const before = inParts(face, rest[0].codePointAt(0));
+  return before && [...before, mark];
+}
+
+// Jost's files do not place a mark over a letter: a mark's glyph is drawn after the pen, which
+// after a letter is where the next letter begins. So a letter that Jost draws in parts has its
+// mark over the next letter. The faces of a family are asked last rule first, and a face that can
+// draw a letter in parts is not passed over for a later one that has it whole. So no face of Jost
+// may be able to draw in parts a letter that another face of Jost holds as one glyph: that is why
+// U+0304 and U+0308 are out of the `latin` range. (A letter that no face of Jost holds whole is
+// not this rule's: with the two marks gone the `latin` face cannot draw such a letter at all, and
+// a browser takes it from a font of the device. The site's texts hold none.)
+test('no face of Jost can draw in parts a letter that another face of Jost has whole', () => {
+  const faces = fontFaces();
+  for (const style of SUBSETS.Jost.styles) {
+    const mine = faces.filter(f => f.family === 'Jost' && f.style === style);
+    const apart = [];
+    for (const face of mine) {
+      const whole = new Set(mine.filter(other => other !== face).flatMap(other =>
+        [...codePoints(other.file)].filter(c => other.ranges.some(([a, b]) => c >= a && c <= b))));
+      for (const c of [...whole].sort((a, b) => a - b)) {
+        const parts = inParts(face, c);
+        if (parts && parts.length > 1) {
+          apart.push(`${String.fromCodePoint(c)} by ${path.basename(face.file)} as ${parts.map(x => 'U+' + x.toString(16).toUpperCase().padStart(4, '0')).join(' and ')}`);
+        }
+      }
+    }
+    assert.deepEqual(apart, [], `Jost ${style}: letters a face would draw in parts, with the mark over the next letter, where another face has them whole`);
   }
 });
 
