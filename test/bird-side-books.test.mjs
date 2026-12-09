@@ -9,15 +9,19 @@
 // went on listing the books it had.
 //
 // 1. Every book a served page quotes is in the front README's list. An item of the list (they are
-//    divided by semicolons) has the writer, the town and the years as the pages give them, and the
-//    title in italics: whole, or up to a comma or a colon of it (the list says "Argentine
-//    Ornithology" for a title that goes on after a colon, and names a second edition by its year).
-// 2. The list names no book that no page quotes.
+//    divided by semicolons) has the writer as the pages give him, and the title in italics: whole,
+//    or up to a comma or a colon of it (the list says "Argentine Ornithology" for a title that goes
+//    on after a colon). The bracket that follows a title is that title's own town and years, as the
+//    pages give them: an item that names two books holds each to its own, so that the years of one
+//    do not pass for the other's. A later edition is named after its title, by its words and its
+//    years ("and its second edition (1888)"), and is the book whose title goes on with those words.
+// 2. The list names no book, and no edition of one, that no page quotes.
 // 3. Every book a page quotes has its record in the build, in `build/tools/works.json` or as a file
 //    of `build/tools/in/works/`, with the writer and the title the pages give, and the guide names
 //    both places.
 // 4. The reading is tried on the README as it is without each of its titles in turn, with a book
-//    more, and on a line of Sources that it cannot read.
+//    more, with the years of two books of one item exchanged, on a made-up item of two books, and
+//    on a line of Sources that it cannot read.
 //
 // It reads files of the repository and nothing else: no script is run and no request is made.
 import { test } from 'node:test'
@@ -79,41 +83,82 @@ function quoted() {
   return { books: [...byKey.values()], unread, pages: files.length }
 }
 
-/** The items of the front README's list, each with its titles in italics. */
+/** Years as a line of Sources and the list write them: one year, or a span of years. */
+const YEARS = /^\d{4}(?:–\d{2,4})?$/
+
+/**
+ * What an item of the list says of its books, title by title. After a title in italics, and before
+ * the next one, the first bracket is that title's own: its town and its years ("(London, 1848)";
+ * more may follow after a second comma). A later bracket is a later edition of the same title,
+ * which the words before it name ("and its second edition (1888)"), in the title's town unless it
+ * names one. A title without a bracket, and a bracket that is neither, are given back as unread.
+ */
+function placesOf(text) {
+  const places = []
+  const unread = []
+  for (const [, title, tail] of text.matchAll(/\*([^*]+)\*([^*]*)/g)) {
+    let own = null
+    let from = 0
+    for (const bracket of tail.matchAll(/\(([^()]*)\)/g)) {
+      const parts = bracket[1].split(', ')
+      const town = YEARS.test(parts[0]) ? null : parts[0]
+      const years = (town === null ? parts[0] : parts[1]) ?? ''
+      const edition = tail.slice(from, bracket.index).match(/\b([a-z]+ edition) $/)?.[1] ?? null
+      from = bracket.index + bracket[0].length
+      if (!YEARS.test(years) || (own ? !edition : town === null)) unread.push(bracket[0])
+      else if (!own) places.push(own = { title, edition: null, town, years })
+      else places.push({ title, edition, town: town ?? own.town, years })
+    }
+    if (!own) unread.push(`*${title}*, which no bracket with a town and years follows`)
+  }
+  return { places, unread }
+}
+
+/** The items of the front README's list, each with what it says of its books. */
 function listOf(readme) {
   const from = readme.indexOf(LEAD)
   assert.ok(from >= 0, `${FRONT} must have the sentence that lists the books ("… ${LEAD.trim()}")`)
   const rest = readme.slice(from + LEAD.length)
   const end = rest.search(/\)\.(?= [A-Z]|\n|$)/)
   assert.ok(end >= 0, `the list of books in ${FRONT} must end with a bracket and a full stop`)
-  return rest.slice(0, end + 1).split('; ').map(text => ({
-    text,
-    titles: [...text.matchAll(/\*([^*]+)\*/g)].map(found => found[1]),
-  }))
+  return rest.slice(0, end + 1).split('; ').map(text => ({ text, ...placesOf(text) }))
 }
 
 /** Whether a title of the list is a book's title: whole, or up to a comma or a colon of it. */
 const names = (listed, title) => title === listed || title.startsWith(`${listed},`) || title.startsWith(`${listed}:`)
 
-/** Whether an item of the list names a book. */
-const lists = (item, book) => item.text.includes(book.writer) && item.text.includes(book.town) &&
-  item.text.includes(book.years) && item.titles.some(listed => names(listed, book.title))
+/**
+ * Whether a place of an item names a book: the item has the book's writer, and the place the book's
+ * title with that title's own town and years. A place that names an edition is the book whose title
+ * goes on with the edition's words, and a place that names none is no book whose title names one.
+ */
+const lists = (item, place, book) => item.text.includes(book.writer) && place.town === book.town && place.years === book.years &&
+  (place.edition
+    ? book.title === `${place.title}, ${place.edition}` || book.title.startsWith(`${place.title}, ${place.edition},`)
+    : names(place.title, book.title) && !/\bedition\b/.test(book.title.slice(place.title.length)))
+
+/** Whether an item of the list names a book in one of its places. */
+const listsIt = (item, book) => item.places.some(place => lists(item, place, book))
+
+/** A place as a fault names it. */
+const placed = place => `"${place.title}"${place.edition ? `, ${place.edition}` : ''} (${place.town}, ${place.years})`
 
 /** What is wrong between the books the pages quote and the front README's list, in sentences. */
 function faults(books, readme) {
   const list = listOf(readme)
   const said = []
   for (const book of books) {
-    if (!list.some(item => lists(item, book))) {
+    if (!list.some(item => listsIt(item, book))) {
       said.push(`${FRONT} does not list ${book.writer}, "${book.title}" (${book.town}, ${book.years}), ` +
         `which ${book.pages.length} of the pages quote (${book.key}; the first is ${book.pages[0]})`)
     }
   }
   for (const item of list) {
-    if (!item.titles.length) said.push(`an item of the list in ${FRONT} names no title in italics: "${item.text}"`)
-    for (const listed of item.titles) {
-      if (!books.some(book => lists(item, book) && names(listed, book.title))) {
-        said.push(`${FRONT} lists "${listed}", which no page quotes with the writer, the town and the years of its item`)
+    if (!item.places.length && !item.unread.length) said.push(`an item of the list in ${FRONT} names no title in italics: "${item.text}"`)
+    for (const what of item.unread) said.push(`an item of the list in ${FRONT} has a place this test cannot read: ${what} in "${item.text}"`)
+    for (const place of item.places) {
+      if (!books.some(book => lists(item, place, book))) {
+        said.push(`${FRONT} lists ${placed(place)}, which no page quotes under the writer of its item, in that town and in those years`)
       }
     }
   }
@@ -152,15 +197,15 @@ test('every book a page quotes has its record in the build, and the guide names 
   }
 })
 
-test('the reading finds a book that is left out of the list, a book too many and a line it cannot read', () => {
+test('the reading finds a book that is left out of the list, a book too many, two books of one item with each other’s years, and a line it cannot read', () => {
   const list = listOf(front)
   assert.ok(list.length > 1, 'the list must have items')
   // Without each title in turn: the book or books that title names are missed, and nothing else is.
   for (const item of list) {
-    for (const listed of item.titles) {
+    for (const listed of new Set(item.places.map(place => place.title))) {
       const without = front.replace(`*${listed}*`, '*A Book That Is Not Here*')
       const said = faults(books, without)
-      const gone = books.filter(book => lists(item, book) && names(listed, book.title))
+      const gone = books.filter(book => item.places.some(place => place.title === listed && lists(item, place, book)))
       assert.ok(gone.length > 0, `"${listed}" must be a book of the pages`)
       for (const book of gone) {
         assert.ok(said.some(line => line.includes(`"${book.title}"`) && line.includes('does not list')),
@@ -175,15 +220,51 @@ test('the reading finds a book that is left out of the list, a book too many and
   // A book more, whole, at the head of the list.
   const more = front.replace(LEAD, `${LEAD}Nobody Atall, *A Book of No Bird* (Nowhere, 1801); `)
   assert.deepEqual(faults(books, more),
-    [`${FRONT} lists "A Book of No Bird", which no page quotes with the writer, the town and the years of its item`])
+    [`${FRONT} lists "A Book of No Bird" (Nowhere, 1801), which no page quotes under the writer of its item, in that town and in those years`])
   // The right title under another writer, in another town or in other years is not the book.
   const one = books.find(book => book.pages.length === Math.max(...books.map(each => each.pages.length)))
   for (const field of ['writer', 'town', 'years']) {
-    const item = list.find(each => lists(each, one))
+    const item = list.find(each => listsIt(each, one))
     const changed = front.replace(item.text, item.text.replaceAll(one[field], 'Xxxx'))
     assert.ok(faults(books, changed).some(line => line.includes(`"${one.title}"`) && line.includes('does not list')),
       `a list that gives ${one.key} another ${field} must be told that the book is missing`)
   }
+  // An item that names two books holds each to its own years: with the two exchanged, in the list as
+  // it is, every book of the two places is missed, and the places are named as books no page quotes.
+  for (const item of list.filter(each => each.places.length > 1)) {
+    const [first, second] = item.places
+    assert.notEqual(first.years, second.years, `the two places of "${item.text}" must differ in their years for this to be tried`)
+    const exchanged = item.text.replace(first.years, '\u0000').replace(second.years, first.years).replace('\u0000', second.years)
+    const said = faults(books, front.replace(item.text, exchanged))
+    const theirs = books.filter(book => lists(item, first, book) || lists(item, second, book))
+    assert.ok(theirs.length > 1, `"${item.text}" must name two books of the pages`)
+    for (const book of theirs) {
+      assert.ok(said.some(line => line.includes(`"${book.title}"`) && line.includes('does not list')),
+        `with the years of the two books of "${item.text}" exchanged, ${book.key} must be missed`)
+    }
+    assert.equal(said.filter(line => line.includes('which no page quotes')).length, 2,
+      `with the years of the two books of "${item.text}" exchanged, both places must be named`)
+  }
+  // The same on a list of one made-up item: two titles, and a later edition of the second.
+  const two = [
+    { key: 'nobody1801', writer: 'Nobody Atall', title: 'A Book of No Bird', town: 'Nowhere', years: '1801', pages: ['made-up.json'] },
+    { key: 'nobody1802', writer: 'Nobody Atall', title: 'More Birds of Nowhere: with plates', town: 'Elsewhere', years: '1802–03', pages: ['made-up.json'] },
+    { key: 'nobody1810', writer: 'Nobody Atall', title: 'More Birds of Nowhere, third edition, vol. 1', town: 'Elsewhere', years: '1810', pages: ['made-up.json'] },
+  ]
+  const madeUp = brackets => `Words before the list, ${LEAD}Nobody Atall, *A Book of No Bird* (${brackets[0]}), with a plate by nobody, and ` +
+    `*More Birds of Nowhere* (${brackets[1]}) and its third edition (${brackets[2]}). Words after it.`
+  const missed = said => two.filter(book => said.some(line => line.includes(`(${book.key};`))).map(book => book.key)
+  assert.deepEqual(faults(two, madeUp(['Nowhere, 1801', 'Elsewhere, 1802–03', '1810'])), [])
+  assert.deepEqual(missed(faults(two, madeUp(['Nowhere, 1802–03', 'Elsewhere, 1801', '1810']))), ['nobody1801', 'nobody1802'], 'the years exchanged')
+  assert.deepEqual(missed(faults(two, madeUp(['Elsewhere, 1801', 'Nowhere, 1802–03', '1810']))), ['nobody1801', 'nobody1802', 'nobody1810'],
+    'the towns exchanged: the edition is in its title’s town')
+  assert.deepEqual(missed(faults(two, madeUp(['Nowhere, 1801', 'Elsewhere, 1810', '1802–03']))), ['nobody1802', 'nobody1810'],
+    'the years of a title and of its later edition exchanged')
+  assert.deepEqual(missed(faults(two, madeUp(['Nowhere, 1801', 'Elsewhere, 1802–03', 'Nowhere, 1810']))), ['nobody1810'], 'an edition in another town')
+  assert.deepEqual(faults(two, madeUp(['Nowhere, 1801', 'Elsewhere, 1802–03', 'the year 1810'])).filter(line => line.includes('cannot read')).length, 1,
+    'a bracket that holds no years is named')
+  assert.deepEqual(faults(two.slice(0, 2), madeUp(['Nowhere, 1801', 'Elsewhere, 1802–03', '1810'])),
+    [`${FRONT} lists "More Birds of Nowhere", third edition (Elsewhere, 1810), which no page quotes under the writer of its item, in that town and in those years`])
   // A title that only begins like a book's is not that book.
   assert.equal(names('The Birds of Australia', 'Handbook to the Birds of Australia'), false)
   assert.equal(names('The Birds', 'The Birds of Australia'), false)

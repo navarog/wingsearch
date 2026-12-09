@@ -723,13 +723,17 @@ the workflow has no pinned source and never runs it.
 every book that a served page names in its Sources is in the front README's list,
 with its writer,
 its title,
-its town and its years,
+and its own town and years in the bracket that follows its title,
+so that in an item of the list that names two books the years of one do not pass for the other's,
+a later edition is named after its title by its words and its years,
 the list names no book that no page quotes,
 every such book has its record in the build,
 in `build/tools/works.json` or as a file of `build/tools/in/works/`,
 and the guide of `scripts/bird-side` names both places;
 it tries its reading on the list without each of its titles,
-with a book more and on a line of Sources that it cannot read.
+with a book more,
+with the years of two books of one item exchanged,
+on a made-up item of two books and on a line of Sources that it cannot read.
 `tools/card-pages/bird-side.test.mjs`,
 part of `npm run test:pages`,
 holds the build to serving the repository's files of the part byte for byte,
