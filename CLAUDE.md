@@ -2979,7 +2979,7 @@ So every ruling, in every place the site shows one, has a small mark after its s
   with the keyboard on it and no box:
   14 of the 62 marks that Shift+Tab stopped on up a bird's page at 1000×600,
   and the mark of a hummingbird's page that ends before the part about the bird,
-  in a window from 1424px wide and 705 to 746px tall,
+  in a window from 1424px wide and 705 to 746px tall (measured on such a page with a plate; on one without, at 730 and 746px and not at 705px),
   where Tab comes to it from the links under the card.
   Such a page ends soon after those links, so the scroll for them stops at the page's end and leaves the mark half under the bar.
   A page that goes on with the part about the bird is tall enough for the browser to put the links in the window's middle.
