@@ -78,9 +78,8 @@ export class SearchComponent implements OnInit {
     { value: 'americas', display: phrase('Americas expansion') },
   ]
 
-  // The "Bird display" select, which the form shows only while the search text is `images`. The
-  // template says each name with `appWords`, which follows a language file that arrives after the
-  // select is drawn (a page opened at `?find=images` draws it before the file is there).
+  // The "Bird display" select at the foot of the open panel. The template says each name with
+  // `appWords`, which follows a language file that arrives after the select is drawn.
   readonly assetPacks = [
     { value: SILHOUETTES, display: phrase('Silhouettes') },
     { value: 'robbie', display: phrase('Robbie\'s birds') },
@@ -554,6 +553,10 @@ export class SearchComponent implements OnInit {
   // Remembered like the language: only a choice that differs from the default is stored, so the
   // default can change later for everyone who never chose. Every pack but the silhouettes says
   // what it is in a dialog.
+  // A choice is stored when it is not what a visitor who chose nothing sees, the silhouettes among
+  // them, and once the cookie question is answered; choosing that default again takes the stored
+  // choice away. The pack's note opens for a pack that is neither the default nor the silhouettes:
+  // the display every visitor starts with is no pack somebody "just selected".
   assetPackChange(assetPack: string) {
     this.assetPack = assetPack
     if (assetPack === DEFAULT_ASSET_PACK)
@@ -561,8 +564,10 @@ export class SearchComponent implements OnInit {
     else
       this.cookies.setCookie('assetPack', assetPack, 180)
     this.store.dispatch(changeAssetPack({ assetPack }))
-    if (assetPack !== SILHOUETTES)
-      this.dialog.open(AssetPackDialogComponent, { closeOnNavigation: true, maxWidth: 'min(700px, 80vw)', data: {assetPack} })
+    if (assetPack !== SILHOUETTES && assetPack !== DEFAULT_ASSET_PACK)
+      this.dialog.open(AssetPackDialogComponent, {
+        closeOnNavigation: true, maxWidth: 'min(700px, 80vw)', data: { assetPack, name: this.currentAssetPackDisplay() },
+      })
   }
 
   /** A text of the interface as a plain string, for a binding that takes one. */

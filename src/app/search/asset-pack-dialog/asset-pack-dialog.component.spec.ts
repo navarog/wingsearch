@@ -12,8 +12,10 @@ import { WORDS } from '../../words.directive'
 import ExtraAssets from '../../../assets/data/extra-assets.json'
 import PlatesFile from '../../../assets/data/plates.json'
 
-// The dialog that opens when a pack other than the silhouettes is chosen in the "Bird display"
-// select. The other packs keep their texts; the historical plates get theirs.
+// The dialog that opens when a pack is chosen in the "Bird display" select that is neither the
+// silhouettes nor the display every visitor starts with. The other packs keep their texts; the
+// historical plates have theirs, which no visitor is shown while the plates are that display: it is
+// drawn here as it would be with another one, so that the default stays one constant.
 describe('AssetPackDialogComponent', () => {
   let fixture: ComponentFixture<AssetPackDialogComponent>
   let dialog: jasmine.SpyObj<MatDialog>
@@ -24,6 +26,10 @@ describe('AssetPackDialogComponent', () => {
   const paragraphs = () => Array.from(fixture.nativeElement.querySelectorAll('p') as NodeListOf<HTMLElement>)
     .map(p => p.textContent.replace(/\s+/g, ' ').trim())
 
+  // The name the "Bird display" select has for each pack, which the form hands over with the pack.
+  const NAMES: { [pack: string]: string } = { plates: 'Historical plates', robbie: 'Robbie\'s birds', sketches: 'Sketches (local)' }
+  const title = () => fixture.nativeElement.querySelector('h2') as HTMLElement
+
   const open = (assetPack: DialogData['assetPack'], app: Partial<AppState> = {}) => {
     dialog = jasmine.createSpyObj('MatDialog', ['open'])
     TestBed.configureTestingModule({
@@ -31,7 +37,7 @@ describe('AssetPackDialogComponent', () => {
       providers: [
         provideMockStore({ initialState: { app: { ...initialState, ...app } } }),
         { provide: MatDialog, useValue: dialog },
-        { provide: MAT_DIALOG_DATA, useValue: { assetPack } },
+        { provide: MAT_DIALOG_DATA, useValue: { assetPack, name: NAMES[assetPack] } },
         // The lookup the dialog's texts go through.
         TranslatePipe,
       ],
@@ -95,7 +101,32 @@ describe('AssetPackDialogComponent', () => {
       open('plates')
 
       expect(fixture.nativeElement.querySelector('h3').textContent.trim()).toBe(OFFICIAL)
-      expect(text().startsWith('You just selected a hidden asset pack!')).toBe(true)
+    })
+  })
+
+  // The note was headed "You just selected a hidden asset pack!" for every pack. The list of packs
+  // is in plain sight in the filter panel now, so the note is headed by the pack that was chosen.
+  describe('its heading', () => {
+    it('is the name of the chosen pack, and says nothing of a hidden pack', () => {
+      for (const pack of ['robbie', 'plates']) {
+        open(pack)
+
+        expect(title().textContent.trim()).withContext(pack).toBe(NAMES[pack])
+        expect(text().startsWith(NAMES[pack])).withContext(pack).toBe(true)
+        expect(text()).withContext(pack).not.toMatch(/hidden|just selected|🥚/)
+        TestBed.resetTestingModule()
+      }
+    })
+
+    it('is the name in the visitor\'s language where the language has one, and says that it is English where not', () => {
+      open('plates', { language: 'de', translatedContent: { 'Historical plates': { Translated: 'Historische Bildtafeln' } } })
+      expect(title().textContent.trim()).toBe('Historische Bildtafeln')
+      expect(title().hasAttribute('lang')).toBe(false)
+      TestBed.resetTestingModule()
+
+      open('robbie', { language: 'de', translatedContent: { 'Historical plates': { Translated: 'Historische Bildtafeln' } } })
+      expect(title().textContent.trim()).toBe('Robbie\'s birds')
+      expect([title().getAttribute('lang'), title().getAttribute('dir')]).toEqual(['en', 'ltr'])
     })
   })
 
@@ -121,6 +152,7 @@ describe('AssetPackDialogComponent', () => {
       try {
         open('sketches')
 
+        expect(title().textContent.trim()).toBe('Sketches (local)')
         expect(paragraphs()).toEqual(['These sketches are in this build only. How they were made'])
         expect(fixture.nativeElement.querySelector('h3').textContent.trim()).toBe(OFFICIAL)
         expect(fixture.nativeElement.querySelector('button.credits')).toBeNull()

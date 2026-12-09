@@ -486,52 +486,77 @@ describe('SearchComponent', () => {
       ])
     })
 
-    it('is on the silhouettes for a visitor who has chosen nothing', () => {
+    it('is on the historical plates for a visitor who has chosen nothing', () => {
+      open()
+
+      expect(component.assetPack).toBe('plates')
+      expect(component.currentAssetPackDisplay()).toBe('Historical plates')
+    })
+
+    // The display a visitor starts with is nothing they did: nothing opens, nothing is stored.
+    it('opens no dialog and writes nothing for a visitor who has chosen nothing', () => {
+      open()
+
+      expect(dialog.open).not.toHaveBeenCalled()
+      expect(packs()).toEqual([])
+      expect(cookies.setCookie).not.toHaveBeenCalled()
+      expect(cookies.deleteCookie).not.toHaveBeenCalled()
+    })
+
+    // The silhouettes are a choice like any other now: the plates are what is not stored.
+    it('shows the silhouettes when they are chosen, and remembers the choice on the device', () => {
+      open()
+      component.assetPackChange('silhouette')
+
+      expect(component.assetPack).toBe('silhouette')
+      expect(component.currentAssetPackDisplay()).toBe('Silhouettes')
+      expect(packs()).toEqual(['silhouette'])
+      expect(cookies.setCookie).toHaveBeenCalledOnceWith('assetPack', 'silhouette', 180)
+      expect(cookies.deleteCookie).not.toHaveBeenCalled()
+    })
+
+    // The note is about a pack somebody picked. The silhouettes never had one, and the plates are
+    // what every visitor starts with.
+    it('opens no dialog for the silhouettes and none for the plates', () => {
+      open()
+      component.assetPackChange('silhouette')
+      component.assetPackChange('plates')
+
+      expect(dialog.open).not.toHaveBeenCalled()
+    })
+
+    it('goes back to the plates when they are chosen again, and forgets the choice', () => {
+      open()
+      component.assetPackChange('silhouette')
+      component.assetPackChange('plates')
+
+      expect(component.assetPack).toBe('plates')
+      expect(packs()).toEqual(['silhouette', 'plates'])
+      expect(cookies.deleteCookie).toHaveBeenCalledOnceWith('assetPack')
+    })
+
+    it('comes back with the silhouettes for a visitor who chose them before', () => {
+      cookieJar = { assetPack: 'silhouette' }
       open()
 
       expect(component.assetPack).toBe('silhouette')
       expect(component.currentAssetPackDisplay()).toBe('Silhouettes')
+      expect(cookies.deleteCookie).not.toHaveBeenCalled()
     })
 
-    it('shows the plates when they are chosen, and remembers the choice on the device', () => {
-      open()
-      component.assetPackChange('plates')
-
-      expect(component.assetPack).toBe('plates')
-      expect(component.currentAssetPackDisplay()).toBe('Historical plates')
-      expect(packs()).toEqual(['plates'])
-      expect(cookies.setCookie).toHaveBeenCalledOnceWith('assetPack', 'plates', 180)
-    })
-
-    // Like the two other packs: the dialog says what the pictures are and that they are not the game's art.
-    it('opens the pack\'s dialog for the plates', () => {
-      open()
-      component.assetPackChange('plates')
-
-      expect(dialog.open).toHaveBeenCalledTimes(1)
-      expect(dialog.open.calls.mostRecent().args[0]).toBe(AssetPackDialogComponent)
-      expect(dialog.open.calls.mostRecent().args[1].data).toEqual({ assetPack: 'plates' })
-    })
-
-    it('goes back to the silhouettes when they are chosen again, forgets the choice and opens no dialog', () => {
-      open()
-      component.assetPackChange('plates')
-      component.assetPackChange('silhouette')
-
-      expect(component.assetPack).toBe('silhouette')
-      expect(packs()).toEqual(['plates', 'silhouette'])
-      expect(cookies.deleteCookie).toHaveBeenCalledOnceWith('assetPack')
-      expect(dialog.open).toHaveBeenCalledTimes(1)
-    })
-
-    it('comes back with the plates for a visitor who chose them before', () => {
+    // A choice of the plates that was stored while the silhouettes were what everyone started with:
+    // it is honoured and left where it is, to run out by itself.
+    it('comes back with the plates for a visitor who chose them before, and leaves that choice stored', () => {
       cookieJar = { assetPack: 'plates' }
       open()
 
       expect(component.assetPack).toBe('plates')
+      expect(cookies.deleteCookie).not.toHaveBeenCalled()
+      expect(cookies.setCookie).not.toHaveBeenCalled()
+      expect(packs()).toEqual([])
     })
 
-    it('leaves the two other packs as they were: stored, dispatched, and announced', () => {
+    it('leaves Robbie\'s birds as they were: stored, dispatched, and announced', () => {
       open()
       component.assetPackChange('robbie')
 
@@ -539,34 +564,36 @@ describe('SearchComponent', () => {
       expect(cookies.setCookie).toHaveBeenCalledOnceWith('assetPack', 'robbie', 180)
       expect(dialog.open).toHaveBeenCalledTimes(1)
       expect(dialog.open.calls.mostRecent().args[0]).toBe(AssetPackDialogComponent)
-      expect(dialog.open.calls.mostRecent().args[1].data).toEqual({ assetPack: 'robbie' })
+      // The note is headed by the pack's name, as the list says it.
+      expect(dialog.open.calls.mostRecent().args[1].data).toEqual({ assetPack: 'robbie', name: 'Robbie\'s birds' })
 
-      component.assetPackChange('silhouette')
-      expect(packs()).toEqual(['robbie', 'silhouette'])
+      component.assetPackChange('plates')
+      expect(packs()).toEqual(['robbie', 'plates'])
       expect(cookies.deleteCookie).toHaveBeenCalledOnceWith('assetPack')
       expect(dialog.open).toHaveBeenCalledTimes(1)
     })
 
-    it('is one choice: the plates replace another pack rather than adding to it', () => {
+    it('is one choice: the silhouettes replace another pack rather than adding to it', () => {
       open()
       component.assetPackChange('robbie')
-      component.assetPackChange('plates')
       component.assetPackChange('silhouette')
+      component.assetPackChange('plates')
 
-      expect(packs()).toEqual(['robbie', 'plates', 'silhouette'])
-      expect(cookies.setCookie.calls.allArgs()).toEqual([['assetPack', 'robbie', 180], ['assetPack', 'plates', 180]])
+      expect(packs()).toEqual(['robbie', 'silhouette', 'plates'])
+      expect(cookies.setCookie.calls.allArgs()).toEqual([['assetPack', 'robbie', 180], ['assetPack', 'silhouette', 180]])
+      expect(cookies.deleteCookie).toHaveBeenCalledOnceWith('assetPack')
     })
 
     it('is not a filter: it changes no search, and Reset leaves it alone', () => {
       open()
       const searches = () => (store.dispatch as jasmine.Spy).calls.allArgs().filter(args => args[0].type === search.type).length
       const before = searches()
-      component.assetPackChange('plates')
+      component.assetPackChange('silhouette')
       expect(searches()).toBe(before)
 
       component.clearFilter()
-      expect(component.assetPack).toBe('plates')
-      expect(packs()).toEqual(['plates'])
+      expect(component.assetPack).toBe('silhouette')
+      expect(packs()).toEqual(['silhouette'])
       expect(cookies.deleteCookie).not.toHaveBeenCalled()
     })
   })
@@ -769,11 +796,12 @@ describe('SearchComponent template', () => {
       expect(event.defaultPrevented).toBe(true)
     })
 
-    it('stands between the promo packs and Reset, and is a stop for Tab', () => {
+    it('stands between the promo packs and the "Bird display" select, which Reset follows, and is a stop for Tab', () => {
       const wrapper: HTMLElement = fixture.nativeElement.querySelector('.fan-art-wrapper')
 
       expect(wrapper.previousElementSibling.querySelector('[aria-label="Birds of U.S.A. promo pack"]')).not.toBeNull()
-      expect(wrapper.nextElementSibling.getAttribute('aria-label')).toBe('Reset all filters')
+      expect(wrapper.nextElementSibling.classList).toContain('assetPack-wrapper')
+      expect(wrapper.nextElementSibling.nextElementSibling.getAttribute('aria-label')).toBe('Reset all filters')
       expect(toggle.tabIndex).toBe(0)
     })
 
@@ -824,11 +852,13 @@ describe('SearchComponent template', () => {
       expect(form().textContent).not.toContain('255')
     })
 
-    it('has Reset right after the promo packs, with no stop for Tab between them', () => {
+    // The "Bird display" select is the one thing between them: where the switch stood there is nothing.
+    it('has the "Bird display" select and then Reset after the promo packs, and nothing else', () => {
       const packs: HTMLElement = form().querySelector('[aria-label="Birds of U.S.A. promo pack"]').closest('div')
       const reset: HTMLElement = form().querySelector('button[aria-label="Reset all filters"]')
 
-      expect(packs.nextElementSibling).toBe(reset)
+      expect(packs.nextElementSibling.classList).toContain('assetPack-wrapper')
+      expect(packs.nextElementSibling.nextElementSibling).toBe(reset)
       // The six packs are buttons, each a stop for Tab. Their row holds no other stop.
       const stops = Array.from(packs.querySelectorAll('[tabindex], button, a, input, select'))
       expect(stops.map(stop => stop.getAttribute('aria-label'))).toEqual([
@@ -837,20 +867,26 @@ describe('SearchComponent template', () => {
       ])
     })
 
-    it('keeps the "Bird display" select between the promo packs and Reset when the search text is "images"', () => {
+    // The select used to be drawn only while the search text was `images`. That word is a search
+    // like any other now, and the select stands where it stood with it.
+    it('keeps the "Bird display" select between the promo packs and Reset whatever the search text is', () => {
+      const between = () => {
+        const packs: HTMLElement = form().querySelector('[aria-label="Birds of U.S.A. promo pack"]').closest('div')
+        return [packs.nextElementSibling.className, packs.nextElementSibling.nextElementSibling.getAttribute('aria-label')]
+      }
       const input: HTMLInputElement = form().querySelector('mat-panel-title input')
-      input.value = 'images'
-      input.dispatchEvent(new Event('input'))
-      fixture.detectChanges()
-      const packs: HTMLElement = form().querySelector('[aria-label="Birds of U.S.A. promo pack"]').closest('div')
 
-      expect(packs.nextElementSibling.classList).toContain('assetPack-wrapper')
-      expect(packs.nextElementSibling.nextElementSibling.getAttribute('aria-label')).toBe('Reset all filters')
+      for (const typed of ['images', 'heron', '']) {
+        input.value = typed
+        input.dispatchEvent(new Event('input'))
+        fixture.detectChanges()
+        expect(between()).withContext(`"${typed}"`).toEqual(['assetPack-wrapper', 'Reset all filters'])
+      }
     })
   })
 
   // The plates have no control of their own in the panel. They are a value of the "Bird display"
-  // select, which is only there while the search text is `images`.
+  // select, which is always there, and the value a visitor who chose nothing finds in it.
   describe('the bird display select', () => {
     const select = () => fixture.nativeElement.querySelector('.assetPack-select') as HTMLElement
     const type = (text: string) => {
@@ -882,32 +918,40 @@ describe('SearchComponent template', () => {
       fixture.detectChanges()
     }
 
-    it('leaves the panel without a switch or a credits button for the plates', () => {
-      expect(fixture.nativeElement.querySelector('.plates-toggle, .plates-credits, .plates-wrapper')).toBeNull()
-      expect(fixture.nativeElement.textContent).not.toMatch(/historical plates|(picture|plate) credits/i)
-    })
-
-    it('is not there until the search text is "images"', () => {
-      expect(select()).toBeNull()
-
-      type('images')
-      expect(select()).not.toBeNull()
-
-      type('image')
-      expect(select()).toBeNull()
-    })
-
-    it('lists the silhouettes first and the historical plates last', async () => {
-      type('images')
+    it('leaves the panel without a switch or a credits button for the plates', async () => {
       await settle()
 
-      expect(fieldName()).toBe('Silhouettes')
+      expect(fixture.nativeElement.querySelector('.plates-toggle, .plates-credits, .plates-wrapper')).toBeNull()
+      expect(fixture.nativeElement.textContent).not.toMatch(/(picture|plate) credits/i)
+      // The plates are named once, in the closed field of the select.
+      expect(Array.from(fixture.nativeElement.querySelectorAll('*') as NodeListOf<HTMLElement>)
+        .filter(element => element.children.length === 0 && /historical plates/i.test(element.textContent))
+        .map(element => element.tagName.toLowerCase())).toEqual(['mat-select-trigger'])
+    })
+
+    // It was drawn only while the search text was `images`: a visitor had to know that word.
+    it('is there with nothing typed, and whatever is typed', async () => {
+      expect(select()).not.toBeNull()
+      await settle()
+      expect(fieldName()).toBe('Historical plates')
+
+      for (const typed of ['images', 'image', 'heron', '']) {
+        type(typed)
+        expect(select()).withContext(`"${typed}"`).not.toBeNull()
+      }
+      expect(fixture.nativeElement.querySelectorAll('.assetPack-select').length).toBe(1)
+    })
+
+    it('lists the silhouettes first and the historical plates last, and is on the plates', async () => {
+      await settle()
+
+      expect(fieldName()).toBe('Historical plates')
       expect(await optionNames()).toEqual(['Silhouettes', 'Robbie\'s birds', 'Historical plates'])
+      expect(options().map(option => option.getAttribute('aria-selected'))).toEqual(['false', 'false', 'true'])
     })
 
     it('names the plates in the site\'s language, and leaves the other names as they are', async () => {
       languageFile({ 'Historical plates': { Translated: 'Historische Bildtafeln' } })
-      type('images')
       await settle()
 
       expect(await optionNames()).toEqual(['Silhouettes', 'Robbie\'s birds', 'Historische Bildtafeln'])
@@ -916,7 +960,6 @@ describe('SearchComponent template', () => {
     // A name the language has is the language's; a name it lacks is shown in English and says so.
     it('marks a name as English where the language has none for it, and only there', async () => {
       languageFile({ 'Historical plates': { Translated: 'Historische Bildtafeln' } }, 'de')
-      type('images')
       await settle()
       await optionNames()
 
@@ -930,7 +973,6 @@ describe('SearchComponent template', () => {
     // so it stands in the trigger with no element round it, and the trigger carries the mark.
     it('writes the closed field\'s name as the trigger\'s own text, and marks it there where it is English', async () => {
       languageFile({ 'Historical plates': { Translated: 'Historische Bildtafeln' } }, 'de')
-      type('images')
       await settle()
       const trigger = () => select().querySelector('mat-select-trigger')
 
@@ -953,15 +995,10 @@ describe('SearchComponent template', () => {
       expect([trigger().getAttribute('lang'), trigger().getAttribute('dir')]).toEqual([null, null])
     })
 
-    // The select can be on screen before the language file is there (a page opened at
-    // `?find=images` draws it at once) and while the language is changed in the same panel. A
-    // name that went through the pure `translate` pipe stayed as it was drawn.
+    // The select is on screen before the language file is there (the panel can be opened at once)
+    // and while the language is changed in the same panel. A name that went through the pure
+    // `translate` pipe stayed as it was drawn.
     it('follows the language while it is on screen, in the closed field and in the list', async () => {
-      type('images')
-      await settle()
-      await optionNames()
-      options()[2].click()
-      fixture.detectChanges()
       await settle()
       expect(fieldName()).toBe('Historical plates')
 
