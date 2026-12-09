@@ -1,0 +1,856 @@
+{
+ "about": "A second reader’s verdict on every line, note, title and name of a page in sections. Each reading is held to the very words read: “key_sha256” is the SHA-256 of the line, then “ ⟵ ”, then the words it rests on joined by “ ¦ ” (sections.reading_key); the generator makes those words anew from the pinned sources and looks the hash up. “rests_on” names where those words stand. The grounds themselves are not kept (they may be sentences of Wikipedia’s); a reader’s note is kept with any row of five words or more of such a sentence cut short. Written by tools/sections_readings.py.",
+ "readings": [
+  {
+   "bird": "Glaucis hirsutus",
+   "fact": "lead1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "This hummingbird is very choosy about the flowers it feeds at.",
+   "key_sha256": "c1867c262a679761931683245e196bc9e667d9a9faf2696d4dc80837b8e66fa5",
+   "note": "\"very discriminating feeding habits\" carries \"very choosy about the flowers it feeds at\".",
+   "rests_on": [
+    "wp:Food_and_feeding/p1/s1",
+    "wp:Food_and_feeding/p1/s2"
+   ]
+  },
+  {
+   "bird": "Glaucis hirsutus",
+   "fact": "lead2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A flower gets a visit only if its corolla is exactly as long as the bird’s bill, and curved exactly like it.",
+   "key_sha256": "b46123f73572abc14bf4ac9ca4171a8194ef35d74f4f27e2d89a7b03a109ec69",
+   "note": "\"will only visit […]\" matches the line.",
+   "rests_on": [
+    "wp:Food_and_feeding/p1/s2"
+   ]
+  },
+  {
+   "bird": "Glaucis hirsutus",
+   "fact": "lead2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Most hummingbirds of other kinds are much more flexible.",
+   "key_sha256": "52caf4abfac9c782f0d08dd695a259d0ec82b049629ed71bd4940b63bd1cbcb3",
+   "note": "\"most other hummingbirds […]\" keeps the hedge \"most\".",
+   "rests_on": [
+    "wp:Food_and_feeding/p1/s2"
+   ]
+  },
+  {
+   "bird": "Glaucis hirsutus",
+   "fact": "len",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "The whole bird: 10.7 cm",
+   "key_sha256": "024e66fe0eba1c31fd08add9accc5bfd66a44ddd970cbd90d69ec28b83ba9664",
+   "note": "The sentence says \"10.7 cm (4.2 […]\". \"On average\" may govern the length as well, and the line drops it.",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Glaucis hirsutus",
+   "fact": "bill",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its bill: about 3.3 cm",
+   "key_sha256": "203a59c49a76cd26b1b26c69eb2ed1e1415e670cb64246b74dc5d3997fde98ef",
+   "note": "\"The bill measures […]\": the figure, the unit and the hedge (\"about\") are kept, and the name is right.",
+   "rests_on": [
+    "wp:Description/p1/s2"
+   ]
+  },
+  {
+   "bird": "Glaucis hirsutus",
+   "fact": "lead3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It even passes by plants of the same genus if their flowers differ slightly in length and curve.",
+   "key_sha256": "3abf33ffff08f5408aef1137a2a3b612ee19e66dd7d259a99a6cea882fcac35d",
+   "note": "\"Even congeneric plants […]\" carries \"plants of the same genus\" and \"passes by\".",
+   "rests_on": [
+    "wp:Food_and_feeding/p1/s6"
+   ]
+  },
+  {
+   "bird": "Glaucis hirsutus",
+   "fact": "weight",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "How heavy, on average: 7 g",
+   "key_sha256": "5c81ec38adc086d7ace37bc75a3ad05e3f66280b799dd541ff8af4432e47c6bf",
+   "note": "\"weighs 7 g […]\": the figure, the unit and \"on average\" all match.",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Glaucis hirsutus",
+   "fact": "look1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its head is brownish. Above it is bronze-green, and underneath rufous.",
+   "key_sha256": "ea89eb345f4281c059de4ec2a68311fb8c8d692bcef5091b4c3315c3b1449955",
+   "note": "\"a brownish head […]\" matches the line.",
+   "rests_on": [
+    "wp:Description/p1/s3"
+   ]
+  },
+  {
+   "bird": "Glaucis hirsutus",
+   "fact": "look1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In the tail, the middle feathers are green and the outer ones rufous. All of them have white tips.",
+   "key_sha256": "72392f2c6b73117119314d50f0611aa852e5def16920a5b96a1d6748d0edf9bb",
+   "note": "\"green central feathers […]\" matches the line.",
+   "rests_on": [
+    "wp:Description/p1/s4"
+   ]
+  },
+  {
+   "bird": "Glaucis hirsutus",
+   "fact": "look2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its bill is long and thin and bends strongly downward. Yet next to other hummingbirds’ bills it is fairly sturdy.",
+   "key_sha256": "3e4a0fa47974f60c26ef2281d94c53896bdd1de8970ff4bc8f742d41fc9d56dd",
+   "note": "\"strongly decurved, long […]\" matches \"fairly sturdy\".",
+   "rests_on": [
+    "wp:Description/p1/s2"
+   ]
+  },
+  {
+   "bird": "Glaucis hirsutus",
+   "fact": "look2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The upper half of the bill is black, the lower half yellow.",
+   "key_sha256": "0e0999687fd6bbce384a601dcbb44cb939c6e5388c6cd4eff0f05d5a956b140c",
+   "note": "The grounds say 'a yellow lower […]'. The upper and lower halves of the bill are plainer words for the mandibles.",
+   "rests_on": [
+    "wp:Description/p1/s5"
+   ]
+  },
+  {
+   "bird": "Glaucis hirsutus",
+   "fact": "look3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Males and females look much alike. A male has yellow streaks on the upper half of his bill, and a female’s plumage may be a little duller.",
+   "key_sha256": "f38fc12f1a5fdffecf394f662b7059f10eda524398886c8d5182dcf8f6fdb076",
+   "note": "This follows 'Sexes are similar […]'. The hedge 'may' is kept.",
+   "rests_on": [
+    "wp:Description/p1/s6"
+   ]
+  },
+  {
+   "bird": "Glaucis hirsutus",
+   "fact": "look3b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "For her size, a female’s bill is a bit shorter too, which can hardly be seen. It is also more curved, and that shows quite clearly when the two are compared directly.",
+   "key_sha256": "2208b132936c1c3483c25d7260cae93595cc84b86cfad8019f3690626248a431",
+   "note": "This follows 'proportionally a bit […])'. 'For her size' renders 'proportionally'.",
+   "rests_on": [
+    "wp:Description/p1/s7"
+   ]
+  },
+  {
+   "bird": "Glaucis hirsutus",
+   "fact": "food1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It feeds on nectar, which it takes from understory flowers of various kinds, and on some small invertebrates.",
+   "key_sha256": "6d83b01d99e775f0db9a3aadcd45b03daceded3ca918858e2450c9cc63d6d20d",
+   "note": "This matches 'food is nectar […]'. 'Some' is kept.",
+   "rests_on": [
+    "wp:Behavior_and_ecology/p1/s2"
+   ]
+  },
+  {
+   "bird": "Glaucis hirsutus",
+   "fact": "food1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its food plants come from nearly the whole variety of flowering plants (angiosperms).",
+   "key_sha256": "5162da699287b1f2a3ffbe66f27db3fc74f2ec5a1d7ffa761a9a2dd20dbc3cff",
+   "note": "This matches 'found across almost […]'. 'Nearly' keeps 'almost'.",
+   "rests_on": [
+    "wp:Food_and_feeding/p1/s3"
+   ]
+  },
+  {
+   "bird": "Glaucis hirsutus",
+   "fact": "food2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The Zingiberales are great favourites of this bird: Costus scaber, for example, or Heliconia stricta and Heliconia standleyi.",
+   "key_sha256": "9b3116154e1382fc081d5847889e3ada88813aee21444f5f2fd412ef4fbbd5f0",
+   "note": "This matches 'Very popular with […]'. The species are given as examples, as in the source.",
+   "rests_on": [
+    "wp:Food_and_feeding/p1/s4"
+   ]
+  },
+  {
+   "bird": "Glaucis hirsutus",
+   "fact": "food2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It is also fond of Cuphea melvilla, Sanchezia peruviana and Duroia hirsuta, among other plants.",
+   "key_sha256": "bfebc8ed98567aaf038bd2a32c87fb7e4441c7b19c028578122e6c70031fe6a7",
+   "note": "Cuphea melvilla, Sanchezia peruviana and Duroia hirsuta are all named among the 'well-liked foodplants'. 'Among other plants' allows for the others the source lists.",
+   "rests_on": [
+    "wp:Food_and_feeding/p1/s5"
+   ]
+  },
+  {
+   "bird": "Glaucis hirsutus",
+   "fact": "food3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "For some plants this bird seems to matter crucially as a pollinator: for Cuphea melvilla, for one, and for two kinds of Psychotria.",
+   "key_sha256": "5b3e761115e0aecfa4a1751e6dbf628f51bfba77ca3f20b473a7c22352faaab1",
+   "note": "This matches 'for some (such […]'. The two kinds of Psychotria are bahiensis and platypoda, and 'seems' is kept.",
+   "rests_on": [
+    "wp:Food_and_feeding/p2/s4"
+   ]
+  },
+  {
+   "bird": "Glaucis hirsutus",
+   "fact": "food3b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Most of the plants it goes to have other pollinators too, species that are less choosy.",
+   "key_sha256": "fed0abb9c6d9f9c0b2e88d2c1701bcf0d66179eb6f3277acbb3a1f44314bfc60",
+   "note": "This matches 'Most plants visited […]'.",
+   "rests_on": [
+    "wp:Food_and_feeding/p2/s3"
+   ]
+  },
+  {
+   "bird": "Glaucis hirsutus",
+   "fact": "food4",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It looks likely that males and females, whose bills curve differently, go to different plants and so do not compete for the same food. This has been studied little in depth.",
+   "key_sha256": "5460f47932593656884c4e3b1401a8d685baceccf646f33f8b99dcbd58bf20e4",
+   "note": "This matches 'it seems likely […]'. The hedge 'seems likely' is kept.",
+   "rests_on": [
+    "wp:Food_and_feeding/p2/s1"
+   ]
+  },
+  {
+   "bird": "Glaucis hirsutus",
+   "fact": "clutch",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Eggs in a clutch: 2 eggs",
+   "key_sha256": "f88c30d51f5d47aed1b2719dd8f3a4e0784e59f4c8f4709f16ad0c0fa30f1c83",
+   "note": "The ground says \"lays two eggs\", and the figure gives 2 eggs as the clutch.",
+   "rests_on": [
+    "wp:Breeding/p1/s1"
+   ]
+  },
+  {
+   "bird": "Glaucis hirsutus",
+   "fact": "incub",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Days on the eggs: 17 days",
+   "key_sha256": "3e69df48dab01da0f5a8294b00d362728a6bb63a0fe64e075c9d9461b9eafd53",
+   "note": "The ground says \"Incubation is 17 days\", which matches 17 days on the eggs.",
+   "rests_on": [
+    "wp:Breeding/p1/s6"
+   ]
+  },
+  {
+   "bird": "Glaucis hirsutus",
+   "fact": "eggs1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A clutch is always two eggs: never one more, never one fewer.",
+   "key_sha256": "b5bfa3dd5b5b0c955795bb9cb4a9219df7dbd1d15cb6d65d8c91a242e3ad72de",
+   "note": "The ground says \"The eggs are […]\", and the line restates exactly that.",
+   "rests_on": [
+    "wp:Breeding/p1/s2"
+   ]
+  },
+  {
+   "bird": "Glaucis hirsutus",
+   "fact": "eggs1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Each egg weighs 0.3 grams.",
+   "key_sha256": "f696737f64abc6c9c1990bbd2c9b2739ebe0d1a78e36d570b7defc15e412e744",
+   "note": "The ground says \"The weight of […]\"; the figure and unit are the same.",
+   "rests_on": [
+    "wp:Breeding/p1/s3"
+   ]
+  },
+  {
+   "bird": "Glaucis hirsutus",
+   "fact": "nest1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The nest is a small cup of rootlets with a tail. It is fixed under a leaf of a Heliconia, a fern or a palm, a metre or two above the ground or so.",
+   "key_sha256": "51b24e75e068b7cb817333bb877700880e48bb159682de561ccc56b12b9dcfb8",
+   "note": "The ground has \"small cup nest […]\" and \"one or two meters ... above ground or so\". The line keeps the hedge \"or so\".",
+   "rests_on": [
+    "wp:Breeding/p1/s1"
+   ]
+  },
+  {
+   "bird": "Glaucis hirsutus",
+   "fact": "nest1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "Finding a nest is surprisingly easy. Often it is beside a roadside, a waterfall or a stream.",
+   "key_sha256": "343a5f5df0ac65af67fa0fa9bac215f02efefe7c928235a89f6f843462d6505f",
+   "note": "The ground says nests are \"often […]\". The line says \"beside\", which can be read as right next to, a closer place than \"near\". \"Surprisingly easy to find\" is carried.",
+   "rests_on": [
+    "wp:Breeding/p1/s5"
+   ]
+  },
+  {
+   "bird": "Glaucis hirsutus",
+   "fact": "young1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "After the 17 days on the eggs, the young need 23 more until they fledge.",
+   "key_sha256": "c3bf41750e15764a04eb19602c47f956be19f183f2b17b907d8bca45e9294421",
+   "note": "The ground says \"Incubation is 17 […] the line says the same.",
+   "rests_on": [
+    "wp:Breeding/p1/s6"
+   ]
+  },
+  {
+   "bird": "Glaucis hirsutus",
+   "fact": "male1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The male does not sit on the eggs. But he helps with building the nest and with defending it.",
+   "key_sha256": "908db057a3e53f2003e6848904df3572eb09cd599a45a17d00f65af68406cf5a",
+   "note": "The ground says the male \"helps to build […]\", and the line says the same.",
+   "rests_on": [
+    "wp:Breeding/p1/s7"
+   ]
+  },
+  {
+   "bird": "Glaucis hirsutus",
+   "fact": "beh1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "This hummingbird is aggressive, and it is inquisitive too.",
+   "key_sha256": "7be29da0617032d1a966adac5bff52be549b047e0e4303c069cfc8bd3fd39b95",
+   "note": "The ground calls it \"this aggressive and […]\", which the line repeats.",
+   "rests_on": [
+    "wp:Breeding/p1/s7"
+   ]
+  },
+  {
+   "bird": "Glaucis hirsutus",
+   "fact": "call1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It calls with a “sweet” that is high in pitch.",
+   "key_sha256": "ae8f4662d882870d10958e494ac2de4a5a2cb627fa46c29c6ff76c0524838c6f",
+   "note": "The ground says \"The call of […]\", which the line restates.",
+   "rests_on": [
+    "wp:Description/p3/s1"
+   ]
+  },
+  {
+   "bird": "Glaucis hirsutus",
+   "fact": "which",
+   "kind": "say",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "Panama, Colombia and Grenada are each filled whole, and Trinidad and Tobago as one country. Bolivia, the southern end of the range, would stand apart from the other fills and is not filled. Nor is Brazil: its north-east is named only as the type locality.",
+   "key_sha256": "2c85a0709757dbbc5e26cbc88eb94d7970e0e2b9a6f62bba592e4b63cac28779",
+   "note": "The legend backs the fills of Panama, Colombia (\"e.g. in […]\"), Trinidad and Tobago, and Grenada, and Brazil is named only in \"The type locality […].\" But the reason that Bolivia \"would stand apart from the other fills\" is not carried by the grounds, which say only \"from Panama south […].\"",
+   "rests_on": [
+    "wp:lead/p1/s1",
+    "wp:Breeding/p1/s8",
+    "wp:Taxonomy/p1/s7"
+   ]
+  },
+  {
+   "bird": "Glaucis hirsutus",
+   "fact": "rng1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its breeding range begins in Panama and reaches south to Bolivia. It breeds on Grenada, Tobago and Trinidad as well.",
+   "key_sha256": "e099e861b23acb992306fcdd7af2ae8a4601f6979eff0033d4ef3a765d0cac74",
+   "note": "\"breeds from Panama […].\"",
+   "rests_on": [
+    "wp:lead/p1/s1"
+   ]
+  },
+  {
+   "bird": "Glaucis hirsutus",
+   "fact": "rng1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "At least in some regions, Colombia for example, it breeds the whole year through.",
+   "key_sha256": "77eb1cfc4595bf2989e52be43da183181953093c90f29e81d8e06dbea49906f2",
+   "note": "\"At least regionally […]\": the hedge and the example are both kept.",
+   "rests_on": [
+    "wp:Breeding/p1/s8"
+   ]
+  },
+  {
+   "bird": "Glaucis hirsutus",
+   "fact": "hab1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It lives in the undergrowth of forests, and often close to running water.",
+   "key_sha256": "dd127bd2f3d8e31d95580c43ea1a48fa4f47474600318eb6b54ed31658605143",
+   "note": "\"inhabits forest undergrowth […]\": the hedge \"often\" is kept.",
+   "rests_on": [
+    "wp:Behavior_and_ecology/p1/s1"
+   ]
+  },
+  {
+   "bird": "Glaucis hirsutus",
+   "fact": "con1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The species is widespread, and in general it is common.",
+   "key_sha256": "71d4308478ef81dbe193fa81e78b9c0cb8bf6ec3b4cb3d6178bc1d82ef01902a",
+   "note": "\"a widespread and […]\": \"in general\" keeps the hedge \"generally\".",
+   "rests_on": [
+    "wp:lead/p1/s2"
+   ]
+  },
+  {
+   "bird": "Glaucis hirsutus",
+   "fact": "con2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In marginal habitat, though, the numbers of a local population may change, and the birds may vanish from there altogether.",
+   "key_sha256": "790e975102c74c4c61b5bd0f3f2403b778ccc38c36f3d9c40692a7fe8c5739c0",
+   "note": "\"local populations may […]\": the hedge \"may\" is kept.",
+   "rests_on": [
+    "wp:lead/p1/s2"
+   ]
+  },
+  {
+   "bird": "Glaucis hirsutus",
+   "fact": "ff1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Both eggs fit inside a man’s wedding ring. The photographer Jan Lindblad documented it.",
+   "key_sha256": "48be224b28c25a6b4dce3009811201d439fc3d53dfb2767b6ae8c43610bc7f46",
+   "note": "\"They both fit […]\", and \"The eggs are […]\" supports \"Both eggs\".",
+   "rests_on": [
+    "wp:Breeding/p1/s4",
+    "wp:Breeding/p1/s2"
+   ]
+  },
+  {
+   "bird": "Glaucis hirsutus",
+   "fact": "ff2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In one season it may nest as many as four times.",
+   "key_sha256": "69402e268d9978bd02f29c1fba62329385397e3e5c810dc70f10866f6de2df64",
+   "note": "\"may nest up […]\": \"may\" and \"as many as\" are kept.",
+   "rests_on": [
+    "wp:Breeding/p1/s6"
+   ]
+  },
+  {
+   "bird": "Glaucis hirsutus",
+   "fact": "nam1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Another name for it is the hairy hermit. In its scientific name, hirsutus is Latin and means “hairy” or “bristled”.",
+   "key_sha256": "8405f500f9b47124b05d09fecfbc78508388eac6e439e32f73c9c0bc1590516a",
+   "note": "\"rufous-breasted hermit […]\" and \"hirsutus is Latin […]\".\"",
+   "rests_on": [
+    "wp:lead/p1/s1",
+    "wp:Taxonomy/p1/s6"
+   ]
+  },
+  {
+   "bird": "Glaucis hirsutus",
+   "fact": "nam1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Glaucis, the name of its genus, goes back to glaukos, an Ancient Greek word for “pale green”, “glaucous” or “blue-grey”.",
+   "key_sha256": "ff6b4344536d9b932b0c82ec6f297e8b27946d9bb8babadbc3652960c000085a",
+   "note": "\"The genus name […]\"\": the order of the meanings differs, which is no fault.",
+   "rests_on": [
+    "wp:Taxonomy/p1/s5",
+    "wp:Taxonomy/p1/s4"
+   ]
+  },
+  {
+   "bird": "Glaucis hirsutus",
+   "fact": "nam2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Johann Friedrich Gmelin, a German naturalist, formally described the bird in 1788. For him it belonged, like every other hummingbird, to the genus Trochilus; the name he coined was Trochilus hirsutus.",
+   "key_sha256": "04edf17b401240b0161b39d6dfb4b1de9737bad46c1acf7362c9c7b7558ad654",
+   "note": "The grounds give 1788, Gmelin as a German naturalist, his placing it \"with all […] the name \"Trochilus hirsutus\".",
+   "rests_on": [
+    "wp:Taxonomy/p1/s1",
+    "wp:Taxonomy/p1/s2"
+   ]
+  },
+  {
+   "bird": "Glaucis hirsutus",
+   "fact": "nam2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "He worked from an older description: Georg Marcgrave’s, in the Historia Naturalis Brasiliae of 1648, 140 years before.",
+   "key_sha256": "c603b3873dd5fe4e49d5154f7071faf002a392fc8ca3e5c80eda63f171922807",
+   "note": "The grounds say the description was \"based […]\".",
+   "rests_on": [
+    "wp:Taxonomy/p1/s3"
+   ]
+  },
+  {
+   "bird": "Glaucis hirsutus",
+   "fact": "nam3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Today its genus is Glaucis, which it shares with two other species. Friedrich Boie, a German zoologist, introduced that genus in 1831.",
+   "key_sha256": "e72a225faa5e6f2e9df0765d8d9f38c51bbbb3fd98f1429b2401c9803dc25ff0",
+   "note": "The grounds say it is \"now placed […]\".",
+   "rests_on": [
+    "wp:Taxonomy/p1/s4"
+   ]
+  },
+  {
+   "bird": "Glaucis hirsutus",
+   "fact": "nam3b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Two subspecies of it are recognised.",
+   "key_sha256": "f053c805468ad2daf55af44965aa7acff91d3b93f821f8fec1ee28dc738fb59c",
+   "note": "The grounds say \"Two subspecies are recognised\".",
+   "rests_on": [
+    "wp:Taxonomy/p2/s1"
+   ]
+  },
+  {
+   "bird": "Glaucis hirsutus",
+   "fact": "nf-span",
+   "kind": "none",
+   "round": "601",
+   "verdict": "true",
+   "line": "Looked for, and not found: a wingspan. Read for it: Wikipedia, “Rufous-breasted hermit”, the revision of 19 April 2026: no sentence, list, table or caption gives one. Wikidata, item Q1266303, as it stood on 2 October 2026: no wingspan.",
+   "key_sha256": "25f7b80d2724ab8047a4c3c35347b8679b3bbdfbdd0a2f91d94710875bf44dd6",
+   "note": "No sentence, list, box row or caption of the article gives a wingspan; it gives only length (10.7 cm), weight and bill length. Wikidata lists no P2050 statement."
+  },
+  {
+   "bird": "Glaucis hirsutus",
+   "fact": "nf-threats",
+   "kind": "none",
+   "round": "601",
+   "verdict": "true",
+   "line": "Looked for, and not found: a threat to the bird. Read for it: Wikipedia, “Rufous-breasted hermit”, the revision of 19 April 2026: no sentence names a threat; one says that local numbers may change and that the bird may vanish from marginal habitat. Wikidata, item Q1266303, as it stood on 2 October 2026: no statement on a threat.",
+   "key_sha256": "2397e8dadcc83bdbc53525905b68a80a8e92edeab0817e2b763f5fafba0c8ff7",
+   "note": "No part of the article names a threat; lead/p1/s2 says \"local populations may […]\", which the line renders with its hedge kept. The CITES Appendix II row is a listing, not a threat, and Wikidata has no threat statement."
+  },
+  {
+   "bird": "Glaucis hirsutus",
+   "fact": "note-1",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The bill is nearly a third as long as the whole bird.",
+   "key_sha256": "d2221330e4d7f6dcf06b6301ba68ea3f52f247290ea92c2aad30cf8bbce550e2",
+   "note": "The page's \"about 3.3 cm\" and 10.7 cm give about 0.31 of the length, which is fairly \"nearly a third\"; the bill's \"around\" is kept by \"nearly\".",
+   "rests_on": [
+    "wp:Description/p1/s1",
+    "wp:Description/p1/s2"
+   ]
+  },
+  {
+   "bird": "Glaucis hirsutus",
+   "fact": "note-2",
+   "kind": "note",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "Filled only for two sentences of Wikipedia’s: the one behind the first line below, and the one behind the small line under it. Panama, where the breeding range begins, touches Colombia and is filled. Bolivia, where it ends, would stand apart from the other fills and is left plain; so are the lands between, which neither sentence names. Trinidad and Tobago are filled as one country.",
+   "key_sha256": "4d3c9033a3ab831a24447db86add351783f6729082f5e3be766400fcf60575ec",
+   "note": "\"So are the lands between, which neither sentence names\" can be read to say that every land between Panama and Bolivia is left plain, yet Colombia lies between them and is filled and named. The note also leaves Grenada's fill unmentioned, which is no fault in itself.",
+   "rests_on": [
+    "wp:lead/p1/s1",
+    "wp:Breeding/p1/s8",
+    "wp:lead/p1/s1",
+    "wp:lead/p1/s1",
+    "wp:lead/p1/s1",
+    "wp:Breeding/p1/s8"
+   ]
+  },
+  {
+   "bird": "Glaucis hirsutus",
+   "fact": "map-1",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Panama” is filled and listed under “Breeds”, for these words of Wikipedia’s: “Panama”. The page fills it by this clause of its rule: the sentence names the land as an end of the bird’s range, and on the map it joins the other fills.",
+   "key_sha256": "815bc5819beb98ee87d004d987f5de496fbd719f8cea18dc1045d9a85194a9bd",
+   "note": "\"breeds from Panama […]\" names Panama as the start of the breeding range, so the bird breeds there.",
+   "rests_on": [
+    "wp:lead/p1/s1"
+   ]
+  },
+  {
+   "bird": "Glaucis hirsutus",
+   "fact": "map-2",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Colombia” is filled and listed under “Breeds”, for these words of Wikipedia’s: “Colombia”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "22225c57cab1f85574c23aeccf9801b91f0e12d6ef1c90e752d24e50f0090211",
+   "note": "\"At least regionally […]\" says the bird breeds in Colombia. The hedge \"at least regionally\" bears on all-year breeding, not on breeding in Colombia, and \"Breeds\" claims no more than that.",
+   "rests_on": [
+    "wp:Breeding/p1/s8"
+   ]
+  },
+  {
+   "bird": "Glaucis hirsutus",
+   "fact": "map-3",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Trinidad and Tobago” is filled and listed under “Breeds”, for these words of Wikipedia’s: “Trinidad, Tobago”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "579fcdd6fafa11812803286d44689cee89ba9446463d02cdb7e4b5c91bdde99c",
+   "note": "The sentence says the bird \"breeds ... on Trinidad, Tobago […]\". Naming both islands carries the breeding fill for the one country, Trinidad and Tobago, with no hedge.",
+   "rests_on": [
+    "wp:lead/p1/s1"
+   ]
+  },
+  {
+   "bird": "Glaucis hirsutus",
+   "fact": "map-4",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Grenada” is filled and listed under “Breeds”, for these words of Wikipedia’s: “Grenada”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "9786f9eee2bb9caa7e49b6ff2aceeecb0027edce4de2299f441dfe23c21d63d3",
+   "note": "The same sentence says it \"breeds ... on ... Grenada\", plainly and without a hedge.",
+   "rests_on": [
+    "wp:lead/p1/s1"
+   ]
+  },
+  {
+   "bird": "Glaucis hirsutus",
+   "fact": "label-1",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Flowers that fit the bill",
+   "key_sha256": "e1613c5aac668322ae5d5d90adfc878bcf5e3809ea97fbadbc95990f22b894d0",
+   "note": "The title fits what stands under it: \"It will only […]\". It claims nothing more.",
+   "rests_on": [
+    "wp:Food_and_feeding/p1/s1",
+    "wp:Food_and_feeding/p1/s2",
+    "wp:Food_and_feeding/p1/s2",
+    "wp:Food_and_feeding/p1/s2",
+    "wp:Description/p1/s1",
+    "wp:Description/p1/s2",
+    "wp:Food_and_feeding/p1/s6"
+   ]
+  },
+  {
+   "bird": "Glaucis hirsutus",
+   "fact": "label-2",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Size and look",
+   "key_sha256": "0d166fc3145ab5418e4a7fc08a295c380dcfceaa08176a372abb61b8c2e23464",
+   "note": "What stands under it gives the weight (7 g) and a description of plumage, bill and sex differences. \"Size and look\" claims nothing beyond these.",
+   "rests_on": [
+    "wp:Description/p1/s1",
+    "wp:Description/p1/s3",
+    "wp:Description/p1/s4",
+    "wp:Description/p1/s2",
+    "wp:Description/p1/s5",
+    "wp:Description/p1/s6",
+    "wp:Description/p1/s7"
+   ]
+  },
+  {
+   "bird": "Glaucis hirsutus",
+   "fact": "label-3",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the game card, the nest is:",
+   "key_sha256": "7c898c1255a350f6cd7d997a6327e4a4e6ba263f20230c077e2a8f5872644889",
+   "note": "These are only the lead-in words before the card's printed \"nest: none\". They claim nothing of their own.",
+   "rests_on": [
+    "card:nest"
+   ]
+  },
+  {
+   "bird": "Glaucis hirsutus",
+   "fact": "label-4",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Where it lives",
+   "key_sha256": "a367910acd7b1ce0bb9a8f3e3c2fb5c085c079e758beef446e7957abcfc95b8f",
+   "note": "Under it stand the breeding range (\"breeds from Panama […]\") and the habitat (\"inhabits forest undergrowth\"). \"Where it lives\" claims nothing beyond these.",
+   "rests_on": [
+    "wp:lead/p1/s1",
+    "wp:Breeding/p1/s8",
+    "wp:lead/p1/s1",
+    "wp:lead/p1/s1",
+    "wp:lead/p1/s1",
+    "wp:Breeding/p1/s8",
+    "wp:Taxonomy/p1/s7",
+    "wp:lead/p1/s1",
+    "wp:Breeding/p1/s8",
+    "wp:Behavior_and_ecology/p1/s1"
+   ]
+  },
+  {
+   "bird": "Glaucis hirsutus",
+   "fact": "len",
+   "kind": "fig",
+   "round": "602",
+   "verdict": "true",
+   "line": "The whole bird, on average: 10.7 cm",
+   "key_sha256": "8dcfb7a24744530b33f85239f7a4f58b9e52eeb099646b5afad0e9372d9d861c",
+   "note": "The source gives \"10.7 cm (4.2 […] ... on average\". The line keeps the same figure, unit and hedge, and calls it the whole bird's length.",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Glaucis hirsutus",
+   "fact": "nest1b",
+   "kind": "say",
+   "round": "602",
+   "verdict": "true",
+   "line": "Finding a nest is surprisingly easy. Often it is near a roadside, a waterfall or a stream.",
+   "key_sha256": "bfd0e3685b665759ecf6124c2268323882ab7619834a135fc22a12fa5c8f396b",
+   "note": "The source says \"often near a […]\". The line keeps \"often\" and only changes the order.",
+   "rests_on": [
+    "wp:Breeding/p1/s5"
+   ]
+  },
+  {
+   "bird": "Glaucis hirsutus",
+   "fact": "which",
+   "kind": "say",
+   "round": "602",
+   "verdict": "true",
+   "line": "Panama, Colombia and Grenada are each filled whole, and Trinidad and Tobago as one country. Bolivia is named only as the southern end of the range and is not filled. Nor is Brazil: its north-east is named only as the type locality.",
+   "key_sha256": "c6c60e3604a17bad22e3edd47e5561dd992556ede9a57914df6ccc4a52142050",
+   "note": "The legend fills Panama, Colombia, Trinidad and Tobago, and Grenada, and nothing else. Bolivia appears only in \"south to Bolivia\", and the grounds name Brazil only in \"The type locality […]\".",
+   "rests_on": [
+    "wp:lead/p1/s1",
+    "wp:Breeding/p1/s8",
+    "wp:Taxonomy/p1/s7"
+   ]
+  },
+  {
+   "bird": "Glaucis hirsutus",
+   "fact": "note-1",
+   "kind": "note",
+   "round": "602",
+   "verdict": "true",
+   "line": "The bill is nearly a third as long as the whole bird.",
+   "key_sha256": "c8b7575b43a8c60beddc6b6e8c628d393027a0ce4007200c52c6a5dfd30c56b2",
+   "note": "The bill is \"around 3.3 cm\" and the bird is \"10.7 cm ... on average\". 3.3 is about 0.31 of 10.7, so \"nearly a third\" holds.",
+   "rests_on": [
+    "wp:Description/p1/s1",
+    "wp:Description/p1/s2"
+   ]
+  },
+  {
+   "bird": "Glaucis hirsutus",
+   "fact": "note-2",
+   "kind": "note",
+   "round": "602",
+   "verdict": "true",
+   "line": "Filled only for two sentences of Wikipedia’s: the one behind the first line below, and the one behind the small line under it. Panama, where the breeding range begins, touches Colombia and is filled. Bolivia, where it ends, would stand apart from the other fills and is left plain; so is every land between Colombia and Bolivia, for neither sentence names one. Grenada is filled, and Trinidad and Tobago as one country.",
+   "key_sha256": "7889e11889345ea1361972bb7b53d0ab8eaf64177c5e932bc0e19b897914cf54",
+   "note": "The fills rest on two sentences: \"breeds from Panama […]\" and \"(e.g. in […]\". Neither names any land between Colombia and Bolivia, and the map lists only Panama, Colombia, Trinidad and Tobago, and Grenada.",
+   "rests_on": [
+    "wp:lead/p1/s1",
+    "wp:Breeding/p1/s8",
+    "wp:lead/p1/s1",
+    "wp:lead/p1/s1",
+    "wp:lead/p1/s1",
+    "wp:Breeding/p1/s8"
+   ]
+  },
+  {
+   "bird": "Glaucis hirsutus",
+   "fact": "label-4",
+   "kind": "label",
+   "round": "602",
+   "verdict": "true",
+   "line": "Where it lives",
+   "key_sha256": "30da5618136981dbdfaf5e15e44326aed5cb7fdc3e8a8854e4ddd3186357899f",
+   "note": "The title stands over the breeding range (\"breeds from Panama […] the habitat (\"inhabits forest undergrowth […]\"). Both say where the bird lives.",
+   "rests_on": [
+    "wp:lead/p1/s1",
+    "wp:Breeding/p1/s8",
+    "wp:lead/p1/s1",
+    "wp:lead/p1/s1",
+    "wp:lead/p1/s1",
+    "wp:Breeding/p1/s8",
+    "wp:Taxonomy/p1/s7",
+    "wp:lead/p1/s1",
+    "wp:Breeding/p1/s8",
+    "wp:Behavior_and_ecology/p1/s1"
+   ]
+  }
+ ]
+}

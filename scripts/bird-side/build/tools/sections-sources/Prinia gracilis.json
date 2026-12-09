@@ -1,0 +1,26 @@
+{
+ "bird": "Prinia gracilis",
+ "files": {
+  "sections/wikipedia/Graceful_prinia.html": {
+   "url": "https://en.wikipedia.org/wiki/Graceful_prinia",
+   "fetched": "2026-12-07T12:33:35Z",
+   "bytes": 118095,
+   "sha256": "b0099ed3cf9839a999699c5f9c30782523a6b83df2a9c1c1431861ac543567ab",
+   "licence": "CC BY-SA 4.0"
+  },
+  "sections/wikidata/Q248603.json": {
+   "url": "https://www.wikidata.org/wiki/Special:EntityData/Q248603.json",
+   "fetched": "2026-12-05T05:24:44Z",
+   "bytes": 138483,
+   "sha256": "60ca7f53a44815f095808cfdf0e73029c8f31279e4b8d374fe9109d35ac477a1",
+   "licence": "CC0 1.0"
+  },
+  "sections/wikidata/Q248603.html": {
+   "url": "https://www.wikidata.org/wiki/Q248603",
+   "fetched": "2026-12-07T12:33:50Z",
+   "bytes": 492759,
+   "sha256": "42562488b7c6dfd3131c632b4eff9cefb7ba97f9797eec6dd3779599cf4005ae",
+   "licence": "CC0 1.0"
+  }
+ }
+}

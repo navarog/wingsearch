@@ -1,0 +1,995 @@
+{
+ "bird": "Egretta caerulea",
+ "slug": "little-blue-heron",
+ "name": "Little Blue Heron",
+ "sources": {
+  "wikipedia": "Little_blue_heron",
+  "wikidata": "Q371028"
+ },
+ "why": [
+  "The lead is the change of colour: the young are white and the grown birds blue, which the article tells in several places and a 1903 book knew as “another phase”. The book’s leaves hold no figure of the bird, so the page opens with the lead and a ruler of the bird against its spread wings.",
+  "Numbers are drawn where the sources give them: three weights from two sources that do not agree, the ages of the young in days, the share of crabs in one study. The map fills the lands and states that the book or a sentence names one by one, so the United States is filled in three states only; the line under the map says what is left out."
+ ],
+ "parts": [
+  {
+   "part": "lead",
+   "title": "White first, blue later",
+   "tiles": [
+    {
+     "line": {
+      "id": "lead1",
+      "say": "A young Little Blue Heron is almost completely white. A grown one is dark: blue on the body, purple-maroon on the head.",
+      "on": [
+       "wp:Description/p1/s6",
+       "wp:Description/p1/s2"
+      ]
+     },
+     "big": true
+    },
+    {
+     "ruler": {
+      "rows": [
+       {
+        "label": "The bird, male or female",
+        "stat": {
+         "id": "len",
+         "fig": "56–74",
+         "unit": "cm",
+         "as": "about 56–74 centimetres",
+         "on": [
+          "wp:Description/p1/s9"
+         ],
+         "q": "about"
+        }
+       },
+       {
+        "label": "Its wings, spread",
+        "kind": "span",
+        "stat": {
+         "id": "span",
+         "fig": "100–105",
+         "unit": "cm",
+         "as": "100–105 centimetres",
+         "on": [
+          "wp:Description/p1/s9"
+         ]
+        }
+       }
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "lead2",
+      "say": "A young one looks very much like a snowy egret, a bird of the same genus. The two may be close relatives.",
+      "on": [
+       "wp:lead/p1/s3",
+       "wp:Taxonomy/p1/s4"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "lead3",
+      "say": "A young bird begins to lose its white feathers in its second year of life.",
+      "on": [
+       "wp:Nesting/p3/s5"
+      ]
+     },
+     "more": {
+      "id": "lead3b",
+      "say": "A bird that is changing from young to grown has light feathers and dark feathers mixed.",
+      "on": [
+       "wp:Description/p1/s8"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "size",
+   "title": "Size and look",
+   "tiles": [
+    {
+     "ruler": {
+      "rows": [
+       {
+        "label": "Its weight, in Wikipedia’s article",
+        "stat": {
+         "id": "weight",
+         "fig": "397",
+         "unit": "g",
+         "as": "about 397 grams",
+         "on": [
+          "wp:Description/p1/s10"
+         ],
+         "q": "about"
+        }
+       },
+       {
+        "label": "A grown male, on Wikidata",
+        "stat": {
+         "id": "w-m",
+         "wd": "P2067:2"
+        }
+       },
+       {
+        "label": "A grown female, on Wikidata",
+        "other": true,
+        "stat": {
+         "id": "w-f",
+         "wd": "P2067:3"
+        }
+       }
+      ],
+      "note": "The two sources do not agree: Wikipedia’s one weight is above both of Wikidata’s."
+     }
+    },
+    {
+     "line": {
+      "id": "look1",
+      "say": "The bill has two tones: its base is light blue and its tip black. The eyes are yellow, the legs greenish, and male and female are coloured alike.",
+      "on": [
+       "wp:Description/p1/s4",
+       "wp:Description/p1/s5",
+       "wp:Description/p1/s1"
+      ]
+     },
+     "more": {
+      "id": "look2",
+      "say": "For the breeding season a grown bird changes: its head turns dark red and its legs and feet black, and long plumes grow on its crest and back.",
+      "on": [
+       "wp:lead/p1/s4",
+       "wp:Description/p1/s3",
+       "wp:Description/p2/s1",
+       "wp:Description/p2/s2",
+       "wp:Description/p2/s3"
+      ]
+     }
+    },
+    {
+     "ruler": {
+      "rows": [
+       {
+        "of": "len",
+        "label": "The bird, male or female"
+       },
+       {
+        "label": "Its length in a 1903 book",
+        "other": true,
+        "stat": {
+         "id": "len-book",
+         "number": "len"
+        }
+       },
+       {
+        "of": "span",
+        "label": "Its wings, spread",
+        "kind": "span"
+       },
+       {
+        "label": "Its wings, spread, in a 1903 book",
+        "kind": "span",
+        "stat": {
+         "id": "ext-book",
+         "number": "ext"
+        }
+       }
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "habitat",
+   "tiles": [
+    {
+     "line": {
+      "id": "hab1",
+      "say": "It can be found by fresh water and by the sea: in mangrove forests, swamps and bogs, salt marshes, estuaries and tidal flats, by streams and on flooded fields.",
+      "on": [
+       "wp:Distribution_and_habitat/p4/s1",
+       "wp:Distribution_and_habitat/p4/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "hab2",
+      "say": "Which of the two it likes better depends on the place. In North America it tends to favour fresh water; in the Caribbean it is more often found by salt water.",
+      "on": [
+       "wp:lead/p2/s4",
+       "wp:Distribution_and_habitat/p5/s1"
+      ]
+     }
+    },
+    {
+     "figs": [
+      {
+       "kicker": "Seen as high up as this, in the Andes",
+       "stat": {
+        "id": "high",
+        "fig": "3,700",
+        "unit": "m",
+        "as": "3,700 metres",
+        "on": [
+         "wp:Distribution_and_habitat/p4/s3"
+        ]
+       },
+       "whose": "Usually it is found on low ground."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "part": "food",
+   "tiles": [
+    {
+     "tiles": [
+      {
+       "icon": "lorc/crab",
+       "word": {
+        "id": "eat1",
+        "wpw": "wp:lead/p3/s6",
+        "from": "crabs"
+       }
+      }
+     ]
+    },
+    {
+     "line": {
+      "id": "food1",
+      "say": "The grown birds hunt small animals, fish and crabs among them.",
+      "on": [
+       "wp:lead/p3/s6"
+      ]
+     },
+     "more": {
+      "id": "food2",
+      "say": "On the east coast of North America it feeds mainly on fish. Across its range, though, its diet differs a great deal.",
+      "on": [
+       "wp:Prey/p1/s1"
+      ]
+     }
+    },
+    {
+     "figs": [
+      {
+       "kicker": "Crabs in its food in one study: breeding season, mangroves of south-eastern Brazil",
+       "stat": {
+        "id": "crab80",
+        "fig": "80",
+        "unit": "%",
+        "as": "80%",
+        "on": [
+         "wp:Prey/p1/s2"
+        ]
+       }
+      }
+     ]
+    },
+    {
+     "line": {
+      "id": "food3",
+      "say": "Fiddler crabs turned out to be its whole diet in one mangrove forest, in the south-west of Puerto Rico.",
+      "on": [
+       "wp:Prey/p1/s5"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "nesting",
+   "tiles": [
+    {
+     "figs": [
+      {
+       "kicker": "Eggs in a clutch in Trinidad",
+       "stat": {
+        "id": "clutch",
+        "fig": "2–5",
+        "unit": "eggs",
+        "as": "usually 2–5 eggs",
+        "on": [
+         "wp:Nesting/p2/s6"
+        ],
+        "q": "usually"
+       }
+      },
+      {
+       "kicker": "Eggs in a clutch, in a 1903 book",
+       "stat": {
+        "id": "clutch-book",
+        "word": "nest2",
+        "from": "eggs 3–4",
+        "to": "eggs 3–4"
+       }
+      }
+     ]
+    },
+    {
+     "line": {
+      "id": "nest1",
+      "say": "The nest is typically in a tree, in a colony where other kinds of birds nest too. The male brings twigs and the female builds with them.",
+      "on": [
+       "wp:Nesting/p1/s1",
+       "wp:Nesting/p1/s2",
+       "wp:lead/p3/s2",
+       "wp:Nesting/p2/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "eggs1",
+      "say": "Typically an egg is light blue, smooth and without marks. Male and female both help to sit on the clutch.",
+      "on": [
+       "wp:Description/p2/s4",
+       "wp:Nesting/p2/s2"
+      ]
+     },
+     "more": {
+      "id": "eggs1b",
+      "say": "The number of eggs differs a good deal from place to place: only 2 to 4 on average in Costa Rica, and in Florida, Georgia and south-eastern Brazil generally no more than three.",
+      "on": [
+       "wp:lead/p3/s3",
+       "wp:Nesting/p2/s5",
+       "wp:Nesting/p2/s6",
+       "wp:Nesting/p2/s8"
+      ]
+     }
+    },
+    {
+     "ruler": {
+      "rows": [
+       {
+        "label": "Age when the young can start climbing by the nest",
+        "stat": {
+         "id": "age-climb",
+         "fig": "15",
+         "unit": "days",
+         "as": "15 days",
+         "on": [
+          "wp:Nesting/p3/s1"
+         ]
+        }
+       },
+       {
+        "label": "From this age on, parents are needed only for feeding",
+        "stat": {
+         "id": "age-own",
+         "fig": "19",
+         "unit": "days",
+         "as": "19 days",
+         "on": [
+          "wp:Nesting/p3/s2"
+         ]
+        }
+       },
+       {
+        "label": "Age when they can fly a short way",
+        "other": true,
+        "stat": {
+         "id": "age-fly",
+         "fig": "30",
+         "unit": "days",
+         "as": "around 30 days",
+         "on": [
+          "wp:Nesting/p3/s4"
+         ],
+         "q": "about"
+        }
+       }
+      ],
+      "note": "Some need 35 to 38 days before they can fly, and they still depend on grown birds for about two weeks afterwards."
+     }
+    },
+    {
+     "card": {
+      "id": "card-nest",
+      "card": "nest"
+     },
+     "label": "On the game card, the nest is:"
+    }
+   ]
+  },
+  {
+   "part": "behaviour",
+   "tiles": [
+    {
+     "line": {
+      "id": "beh1",
+      "say": "When it hunts, it would rather stand still and wait than chase after its prey.",
+      "on": [
+       "wp:Behavior_and_ecology/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "beh2",
+      "say": "It tends to move more slowly than other species related to it, which can help in telling it apart.",
+      "on": [
+       "wp:Behavior_and_ecology/p1/s3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "beh3",
+      "say": "Usually you will not find many of them at one water. Now and then, though, they join other herons, above all where they come upon a school of fish caught in shallow water.",
+      "on": [
+       "wp:Behavior_and_ecology/p1/s4",
+       "wp:Behavior_and_ecology/p1/s5"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "beh4",
+      "say": "In courtship, male and female both go in for bill-nibbling. The male also stretches his neck to attract a mate.",
+      "on": [
+       "wp:Reproduction_and_life_cycle/p1/s1",
+       "wp:Reproduction_and_life_cycle/p1/s2"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "range",
+   "map": {
+    "fills": [
+     {
+      "area": "sub-caribbean",
+      "kind": "lives",
+      "word": {
+       "id": "map1",
+       "word": "range1",
+       "from": "S. through West Indies",
+       "to": "S. through West Indies"
+      }
+     }
+    ],
+    "not_drawn": [
+     {
+      "word": {
+       "id": "nd1",
+       "word": "range1",
+       "from": "S. Atlantic and Gulf States, resident, abundant",
+       "to": "S. Atlantic and Gulf States, resident, abundant"
+      },
+      "why": "two groups of states of the United States; no area of the map’s set has either name"
+     },
+     {
+      "word": {
+       "id": "nd2",
+       "word": "range1",
+       "from": "N. in summer often to the Middle States",
+       "to": "W. to Kansas and Nebraska"
+      },
+      "why": "limits (“N. … to”, “W. to”): the book says how far north and how far west it goes, and that it reaches New England and Nova Scotia only casually"
+     },
+     {
+      "word": {
+       "id": "nd4",
+       "word": "range1",
+       "from": "and Central America",
+       "to": "and Central America"
+      },
+      "why": "a region named as a whole: the book names none of its lands by itself"
+     },
+     {
+      "word": {
+       "id": "nd3",
+       "word": "range1",
+       "from": "to South America",
+       "to": "to South America"
+      },
+      "why": "a limit (“to”): the book names the continent as the end of the range southward, not as a land it fills"
+     }
+    ]
+   },
+   "which": {
+    "id": "which",
+    "say": "For the book’s “West Indies” the Caribbean is filled. The seven lands of Central America, from Belize and Guatemala to Panama, are filled for a sentence of Wikipedia’s, not for the book. What else the book names is not drawn; “About this map” lists it.",
+    "on": [
+     "range1"
+    ]
+   },
+   "map_wikipedia": [
+    {
+     "area": [
+      "MEX",
+      "BLZ",
+      "GTM",
+      "HND",
+      "SLV",
+      "NIC",
+      "CRI",
+      "PAN"
+     ],
+     "kind": "lives",
+     "rule": "named",
+     "word": {
+      "id": "mapw1",
+      "wpw": "wp:Distribution_and_habitat/p1/s1",
+      "from": "Mexico, Central America"
+     }
+    },
+    {
+     "area": [
+      "VEN",
+      "COL",
+      "PER"
+     ],
+     "kind": "lives",
+     "rule": "named",
+     "word": {
+      "id": "mapw2",
+      "wpw": "wp:Distribution_and_habitat/p1/s1",
+      "from": "Venezuela, Colombia, and Peru"
+     }
+    },
+    {
+     "area": "BRA",
+     "kind": "lives",
+     "rule": "part",
+     "word": {
+      "id": "mapw3",
+      "wpw": "wp:Distribution_and_habitat/p5/s2",
+      "from": "Brazil"
+     }
+    },
+    {
+     "area": [
+      "US-FL",
+      "US-GA"
+     ],
+     "kind": "breeds",
+     "rule": "named",
+     "word": {
+      "id": "mapw4",
+      "wpw": "wp:Nesting/p2/s8",
+      "from": "Florida and Georgia"
+     }
+    },
+    {
+     "area": "US-AL",
+     "kind": "lives",
+     "rule": "part",
+     "word": {
+      "id": "mapw5",
+      "wpw": "wp:Distribution_and_habitat/p2/s1",
+      "from": "Alabama"
+     }
+    }
+   ],
+   "map_note": {
+    "text": "The Caribbean is filled from a 1903 book. All other places are filled for sentences of Wikipedia’s, each land whole: Central America as its seven lands; Brazil, though the bird keeps almost entirely to its coast; Alabama, though its sentence speaks of the centre of the state. Of the United States only Florida, Georgia and Alabama are filled, the states a sentence names as a place of the bird; Missouri and Virginia, ends of its range there, would stand apart and are left plain. Not drawn either: the book’s South Atlantic and Gulf States, and South Africa, Portugal and Greenland, where it was recorded as a vagrant. North and South America, named as wholes in lines of this page, are filled only in the lands listed beside the map; the Andes are mountains and have no fill of their own.",
+    "of": [
+     "map1",
+     "mapw1",
+     "mapw2",
+     "mapw3",
+     "mapw4",
+     "mapw5",
+     "nd1",
+     "nd3",
+     "nd4",
+     "rng1",
+     "rng1b",
+     "rng2",
+     "rng2b",
+     "rng3",
+     "ff1",
+     "hab2",
+     "high",
+     "food2"
+    ]
+   },
+   "tiles": [
+    {
+     "line": {
+      "id": "rng1",
+      "say": "It is found regularly in Mexico, the United States and Central America; in the north of South America, Colombia, Venezuela and Peru included; and on many islands of the Caribbean, such as Jamaica, Cuba and Hispaniola.",
+      "on": [
+       "wp:Distribution_and_habitat/p1/s1"
+      ]
+     },
+     "more": {
+      "id": "rng1b",
+      "say": "Its range in the United States goes from Missouri to Virginia and to Florida, where the peninsula has more of the birds than the panhandle.",
+      "on": [
+       "wp:Distribution_and_habitat/p1/s4",
+       "wp:Distribution_and_habitat/p1/s5"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "rng2",
+      "say": "Some populations migrate. From central Alabama the birds tend to go towards the Caribbean and South America.",
+      "on": [
+       "wp:lead/p2/s2",
+       "wp:Distribution_and_habitat/p2/s1"
+      ]
+     },
+     "more": {
+      "id": "rng2b",
+      "say": "In Brazil, near the southern end of its range, it lives almost only along the coast and rarely goes inland at all.",
+      "on": [
+       "wp:Distribution_and_habitat/p5/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "rng3",
+      "say": "A 1903 book calls it resident and abundant in the South Atlantic and Gulf States.",
+      "on": [
+       "range1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "conservation",
+   "tiles": [
+    {
+     "status": {
+      "id": "status",
+      "wd": "P141"
+     }
+    },
+    {
+     "line": {
+      "id": "con1",
+      "say": "Its numbers are going down. The dangers it faces are not well studied; they could include building along coasts, disturbance of its habitat, predators, pesticides and parasites.",
+      "on": [
+       "wp:Conservation/p1/s1",
+       "wp:lead/p4/s1",
+       "wp:Conservation/p2/s1",
+       "wp:Conservation/p2/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "con2",
+      "say": "In places that have cattle egrets, the herons were found to spend less time nesting, and fewer of their young lived to be adults.",
+      "on": [
+       "wp:Conservation/p3/s1"
+      ]
+     },
+     "more": {
+      "id": "con2b",
+      "say": "Cattle egrets have been seen stealing twigs from the herons’ nests. Sometimes the young then fall out, or the egrets remove them.",
+      "on": [
+       "wp:Conservation/p3/s2",
+       "wp:Conservation/p3/s3",
+       "wp:Conservation/p3/s4"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "con3",
+      "say": "In the past it was hunted for its feathers less than other kinds of heron, because it lacks plumes that are attractive to look at.",
+      "on": [
+       "wp:Conservation/p1/s2"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "fun",
+   "facts": [
+    {
+     "head": {
+      "id": "ff1",
+      "say": "South Africa, Portugal and Greenland have each had it turn up as a vagrant: a bird that appears far from where its kind normally lives.",
+      "on": [
+       "wp:Distribution_and_habitat/p1/s2"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff2",
+      "say": "In Florida it may be eaten by invading snakes at some stage of their growth: pythons, boa constrictors and anacondas of several kinds.",
+      "on": [
+       "wp:Predation/p2/s1"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff3",
+      "say": "One study looked at seven kinds of migratory wading birds. This heron spread out the farthest on average: 1,148 kilometres.",
+      "on": [
+       "wp:Distribution_and_habitat/p2/s2"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "names",
+   "tiles": [
+    {
+     "line": {
+      "id": "nam1",
+      "say": "Carl Linnaeus described it first, as Ardea caerulea, in the 10th edition of his Systema Naturae. Now it belongs to the genus Egretta.",
+      "on": [
+       "wp:Taxonomy/p1/s2",
+       "wp:Taxonomy/p1/s3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam3",
+      "say": "A 1903 book explains the name: cœrulea is Latin for blue. It calls the bird Little Blue Heron and also Little White Heron, which, it warns, is not to be confused with the Little White Egret.",
+      "on": [
+       "H:s"
+      ]
+     },
+     "more": {
+      "id": "nam3b",
+      "say": "A 1903 book tells of “another phase” of the bird: entirely white, though generally with traces of blue here and there.",
+      "on": [
+       "look1"
+      ]
+     }
+    }
+   ]
+  }
+ ],
+ "candidates": [
+  {
+   "say": "Two metals have been found to harm young birds: cadmium slows their growth, and lead raises their death rate.",
+   "on": [
+    "wp:Conservation/p2/s3",
+    "wp:lead/p4/s3"
+   ],
+   "why": "Conservation has its four tiles; the cattle egrets and the old hunt for feathers are easier for a child than metals"
+  },
+  {
+   "say": "Herons of one bay in the state of Rio de Janeiro were found to carry rather high levels of metals in liver and kidneys.",
+   "on": [
+    "wp:Conservation/p2/s4"
+   ],
+   "why": "one study at one bay"
+  },
+  {
+   "say": "A warmer climate is expected to widen its range: by 2080 the summer range could be 87% larger, with only 1% of today’s range lost.",
+   "on": [
+    "wp:Distribution_and_habitat/p3/s1",
+    "wp:Distribution_and_habitat/p3/s2",
+    "wp:Distribution_and_habitat/p3/s3"
+   ],
+   "why": "a forecast under an “if”, not a fact of the bird today; the page was at 60 statements"
+  },
+  {
+   "say": "That growth would carry its summer range into states farther north and into the south of Canada.",
+   "on": [
+    "wp:Distribution_and_habitat/p3/s4"
+   ],
+   "why": "a forecast; it names lands where the bird is not said to live today, which the map could not fill"
+  },
+  {
+   "say": "Young found in North Dakota, in a nest of this heron at a place full of cattle egrets, showed traits of both birds and are believed to be hybrids.",
+   "on": [
+    "wp:Taxonomy/p2/s1"
+   ],
+   "why": "one nest, far from the range the page gives, and hard to tell in one short line"
+  },
+  {
+   "say": "It is known to hybridize with other birds too: the snowy egret, the tricolored heron, the night heron with the black crown, and the little egret.",
+   "on": [
+    "wp:Taxonomy/p2/s2",
+    "wp:Taxonomy/p2/s3"
+   ],
+   "why": "Its names keeps to the names; the page was at 60 statements"
+  },
+  {
+   "say": "Its family is the Ardeidae, whose members are found through much of the world.",
+   "on": [
+    "wp:Taxonomy/p1/s1"
+   ],
+   "why": "says little of this bird"
+  },
+  {
+   "say": "Its scientific name has had other forms: Hydranassa caerulea, Florida caerulea, Ardea coerulea.",
+   "on": [
+    "wp:Taxonomy/p1/s5"
+   ],
+   "why": "a list of Latin names; the page was at 60 statements"
+  },
+  {
+   "say": "In South Florida 33 of 35 herons that were examined carried parasitic worms, of 24 species in all.",
+   "on": [
+    "wp:Parasites/p1/s1"
+   ],
+   "why": "countable, but not what a child needs to know of the bird; the three fun facts are about where it goes and what eats it"
+  },
+  {
+   "say": "Grown birds have been seen to drive a yellow-headed caracara from their nests; before a Harris’s hawk they fled.",
+   "on": [
+    "wp:Predation/p1/s2",
+    "wp:Predation/p1/s3"
+   ],
+   "why": "Behaviour has its four tiles; the page was at 60 statements"
+  },
+  {
+   "say": "There are signs, but no proof, that crab-eating raccoons take nestlings, and so do young night herons of the black-crowned kind.",
+   "on": [
+    "wp:Predation/p1/s1"
+   ],
+   "why": "the article itself calls the evidence circumstantial"
+  },
+  {
+   "say": "The parents start to sit once two eggs are laid, so later eggs hatch later; the late chicks tend to get less food, which holds back their growth.",
+   "on": [
+    "wp:Nesting/p2/s3",
+    "wp:Nesting/p2/s4"
+   ],
+   "why": "Nesting is full: four tiles and the card’s line"
+  },
+  {
+   "say": "For North America the article gives a mean clutch of 2.67–4.4.",
+   "on": [
+    "wp:Nesting/p2/s7"
+   ],
+   "why": "a span of means is hard for a child, and the sentence has no unit word, so the figure could not stand as a figure"
+  },
+  {
+   "say": "An egg measures about 31.7–43.2 mm and weighs around 23.1 g.",
+   "on": [
+    "wp:Description/p2/s4"
+   ],
+   "why": "Nesting is full; the sentence gives one span for the size and does not say which way the egg is measured"
+  },
+  {
+   "say": "The breeding plumes can reach 20–30 cm past the tail.",
+   "on": [
+    "wp:Description/p2/s2"
+   ],
+   "why": "the line on the breeding dress names the plumes; one figure more would pass 60 statements"
+  },
+  {
+   "say": "The lores, usually a dull green, turn turquoise for the breeding season.",
+   "on": [
+    "wp:Description/p2/s1"
+   ],
+   "why": "“lores” would need explaining; the breeding line keeps to head, legs and plumes"
+  },
+  {
+   "say": "At San Blas in Nayarit, Mexico, the young have a chestnut crown and much darker wing tips; first thought to be hybrids, they were then judged to be, most probably, a variation of nature.",
+   "on": [
+    "wp:Regional_variations/p1/s1",
+    "wp:Regional_variations/p1/s2",
+    "wp:Regional_variations/p1/s3"
+   ],
+   "why": "the birds of one town, and three sentences for a child to hold"
+  },
+  {
+   "say": "Birds from the Mississippi River westward go to Central America and to Mexico.",
+   "on": [
+    "wp:Distribution_and_habitat/p2/s1"
+   ],
+   "why": "the line on migration keeps to the birds of central Alabama; a river more would have to be named under the map"
+  },
+  {
+   "say": "Once in a while it roams north as far as Canada.",
+   "on": [
+    "wp:Distribution_and_habitat/p1/s6"
+   ],
+   "why": "the page was at 60 statements; Canada is a land of stray visits, and the map leaves it plain"
+  },
+  {
+   "say": "Sometimes it also feeds in fields of grass.",
+   "on": [
+    "wp:Behavior_and_ecology/p1/s6"
+   ],
+   "why": "the page was at 60 statements"
+  },
+  {
+   "say": "It walks slowly, looking for fish or other prey, and flies to another spot if it has to.",
+   "on": [
+    "wp:Behavior_and_ecology/p1/s2"
+   ],
+   "why": "the line before it says that the bird prefers to stand and wait"
+  },
+  {
+   "say": "It hunts by sight, the scarlet ibis by touch; in one study the heron took crabs that live in trees, the ibis crabs that burrow.",
+   "on": [
+    "wp:Prey/p1/s3",
+    "wp:Prey/p1/s4"
+   ],
+   "why": "a comparison of two birds in one study; too long for a line of Food"
+  },
+  {
+   "say": "Neighbours in the colony may be the scarlet ibis, two night herons, the great egret and the snowy egret.",
+   "on": [
+    "wp:Nesting/p1/s3"
+   ],
+   "why": "a list of five birds; the line on the nest says that other kinds nest there too"
+  },
+  {
+   "say": "At 20 to 25 days the young can climb to the top of the nest tree, and may even reach other trees.",
+   "on": [
+    "wp:Nesting/p3/s3"
+   ],
+   "why": "the ruler of ages has three rows; a fourth would pass 60 statements"
+  },
+  {
+   "say": "Whether its range is shrinking is not known.",
+   "on": [
+    "wp:Distribution_and_habitat/p1/s3"
+   ],
+   "why": "Conservation says that its numbers go down; “range” and “numbers” side by side would puzzle a child"
+  },
+  {
+   "say": "A 1903 book: in summer it often goes north to the Middle States, casually to New England and Nova Scotia, and west to Kansas and Nebraska.",
+   "on": [
+    "range1"
+   ],
+   "why": "limits of the range in 1903; every land named in a line would have to be named again under the map, which draws none of these. The words stand behind “About this map”"
+  },
+  {
+   "say": "A 1903 book gives more measures: wing about 10.50, tail 4.25, bill 3.00–3.40, tarsus the same or rather more, bare tibiæ 2.00.",
+   "on": [
+    "size2"
+   ],
+   "why": "the passage names no unit; the length and the extent are enough for a child"
+  },
+  {
+   "say": "A 1903 book gives the egg as 1.75 × 1.25, of usual shape and colour, and of the nest says only “Nesting as usual”.",
+   "on": [
+    "nest2"
+   ],
+   "why": "no unit in the passage, and “as usual” points to other herons of the book, which this page does not hold"
+  },
+  {
+   "say": "Wikidata has a mass of 25 g, marked as the weight at birth.",
+   "on": [
+    "wd:P2067:1"
+   ],
+   "why": "the article gives an egg of about 23.1 g; a chick heavier than its egg would need a word that no source in hand gives"
+  }
+ ],
+ "not_found": [],
+ "doubts": [
+  "The size: Wikipedia’s sentence gives both sexes as about 56–74 cm and does not say of which dimension; the row is named “The bird, male or female”, not “length”. The 1903 book’s “Length about 24.00” names no unit in its passage; the book says once, in its opening part, that its measurements are all in English inches and decimals (the build’s shared data holds that sentence), and the proved data holds the number in inches, as on the Limpkin’s page. It stands on a ruler under the article’s figure: about 61.0 cm, inside the article’s span.",
+  "The wings: Wikipedia’s 100–105 cm stands on the face. The book’s “extent 40.00–42.00” is in inches like its length and stands on the ruler as 101.6–106.7 cm, shown as the spread wings, as on the earlier pages. Wikidata’s 100.5 rests on the Handbook of the Birds of the World, a link-only work, and is not shown; the card prints 103.",
+  "The weight: Wikipedia has about 397 g; Wikidata, from a paper on the body sizes of birds, 364 g for a grown male and 315 g for a grown female. They cannot be ranked, so all three stand on one ruler and the note says they do not agree. Wikidata’s 25 g “birth weight” is not shown.",
+  "The clutch: Wikipedia gives it place by place (Trinidad usually 2–5, Costa Rica 2–4 on average, a span of means for North America, at most three as a rule in Florida, Georgia and south-eastern Brazil); the 1903 book says 3–4. The figure is Trinidad’s and is named so; the book’s words stand beside it.",
+  "The plumes: one sentence has the bird hunted less for want of attractive plumes, another has long plumes grow on crest and back for the breeding season. Both are on the page (Conservation, Size and look) as the article has them; the sources do not say how the two fit.",
+  "The book’s white birds: the 1903 book speaks of “another phase”, entirely white, and does not say that these are the young. The page tells it as the book’s, under Its names beside the book’s second name, “Little White Heron”.",
+  "The map, the book’s United States: “S. Atlantic and Gulf States” is not drawn. These are two groups of states, and no area of the map’s set has either name. It was weighed whether the words follow the ruling of 7 Dec 2026 for a region of North America named as a whole (which would fill the main part of the United States, as for “Western U. S.”); not being sure that they are of that kind, the page draws what the guide says, and the case is named in the hand-back.",
+  "The map, the United States from sentences: one sentence names the land among the bird’s lands, another says where in it the bird is found (between Missouri, Virginia and Florida). By the ruling of 6 Dec 2026 on parts the land is filled in the states that sentences name as a place of the bird: Florida and Georgia (the sentence on small clutches, kind “Breeds”) and Alabama (the birds of central Alabama, clause “part”). Missouri and Virginia are ends of the range that would stand apart from these and are not filled. North Dakota (one nest with hybrid young) and Michigan and Minnesota (a forecast) are not places of the bird on this page.",
+  "The map, Mexico and Brazil: both are filled whole, for sentences that name them among the bird’s lands. One sentence names a town in the state of Nayarit (young of an odd colour), another a bay in the state of Rio de Janeiro (metals in the birds). Each was read as one site in a sentence about another thing, not as the part of the land where the bird lives; read strictly, the ruling of 6 Dec 2026 on parts would fill those two states alone. Brazil is filled by the clause “part” (its sentence has the bird almost only on the coast); the ruling of 7 Dec 2026 on a small part would also have let it stay unfilled. The line under the map says that the bird keeps to the coast there.",
+  "The map, Central America: the book’s “Central America” was first filled as the seven lands from Belize to Panama; the second reader doubted each of the seven (the book’s words name a region, not the land). The set’s own area of that name holds Mexico too, which the book does not name. So the seven lands are filled, with Mexico, for the article’s sentence that names Mexico and Central America one after the other, and the book’s words are listed as not drawn.",
+  "The map, New England and Nova Scotia: Nova Scotia is an area of the set and is not filled. The book has the bird come so far north “casually”, after “N. … to”: read as a limit and as stray visits, not as “rare” (which the ruling of 7 Dec 2026 fills).",
+  "The map, South America: the book’s “to South America” is a limit and is not drawn. Venezuela, Colombia and Peru (named as examples of the north of the continent) and Brazil are filled for sentences; the other lands of the north are not named and stay plain.",
+  "The map’s kinds: Florida and Georgia are “Breeds” because the sentence that names them speaks of eggs laid there; every other place is “Lives”. The bird nests in other lands too (the article gives clutches for Trinidad and Costa Rica), which lie inside places already filled as “Lives”; no second kind was drawn over them.",
+  "The status: Wikidata’s Least Concern is of the Red List’s edition 2021.3. The article’s sentence states the same status, names no year, and adds that the numbers go down, which a line of Conservation tells.",
+  "The food picture: the build holds no picture of a fish, so only “crabs” stands under a picture and the fish are told in a line. The pair of crab and “crabs” was read for another bird’s page only and waits for the reader of pictures.",
+  "No picture: the packet names no figure on the leaf of the book’s account, so the page has none and opens with the lead and a ruler.",
+  "The line on the book’s range writes “South Atlantic” for the book’s “S. Atlantic”.",
+  "Not used from Wikidata: the range map image (a file, with no source of its own) and the wingspan (its source is a link-only work).",
+  "Length: 60 statements and about 1,300 words on the face, above the guide’s 900 to 1,000. The map takes about 390 of them: its legend, the line under the legend, and the line under the map, which has to name every land a line of the page names and the map leaves out."
+ ],
+ "status_read": [
+  {
+   "on": "wp:Conservation/p1/s1",
+   "why": "the same status as Wikidata’s (Least Concern); the sentence names no year"
+  }
+ ]
+}

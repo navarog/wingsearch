@@ -1,0 +1,756 @@
+{
+ "bird": "Archilochus alexandri",
+ "slug": "black-chinned-hummingbird",
+ "name": "Black-Chinned Hummingbird",
+ "sources": {
+  "wikipedia": "Black-chinned_hummingbird",
+  "wikidata": "Q973463"
+ },
+ "why": [
+  "The bird is called black-chinned, and the article says that the grown male’s face and chin are black; a book of the 1850s names it for the purple of his throat instead, and the article says that this purple shows in certain light alone. So the lead sets the black chin beside the purple band and tells which birds the females are taken for. The packet names no figure of the book, so the page has no picture.",
+  "The article is short (52 sentences), so its own words are spent on eight figures as written and on two names in the map’s legend. The courtship dive comes with numbers and stands as a ruler under Behaviour. The book tells what one collector found in California and Mexico; the map joins those two lands with the lands where a sentence of the article says the bird is found."
+ ],
+ "parts": [
+  {
+   "part": "lead",
+   "title": "Black chin, purple band",
+   "tiles": [
+    {
+     "line": {
+      "id": "lead1",
+      "say": "The grown male’s face is black, and so is his chin. On his neck is a faint, iridescent purple band, which can be seen only in certain light.",
+      "on": [
+       "wp:Description/p1/s4",
+       "wp:lead/p1/s4",
+       "wp:Taxonomy/p1/s1"
+      ]
+     },
+     "big": true
+    },
+    {
+     "line": {
+      "id": "lead2",
+      "say": "When the sunlight falls on it just right, the band is a glossy purple. A book of the 1850s calls the bird the Purple-throated Humming Bird.",
+      "on": [
+       "wp:Description/p1/s4",
+       "wp:lead/p1/s4",
+       "wp:Taxonomy/p1/s1",
+       "H:s"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "lead3",
+      "say": "The female has no patch on her throat. Females look much like the ruby-throated hummingbird, and so the two species are hard to tell apart; often, though, the black-chinned females are larger.",
+      "on": [
+       "wp:Description/p1/s5",
+       "wp:lead/p1/s5"
+      ]
+     },
+     "more": {
+      "id": "lead3b",
+      "say": "A book of the 1850s says that this bird is about the size of the ruby-throated Humming Bird, or slightly larger.",
+      "on": [
+       "range23"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "lead4",
+      "say": "People frequently take the females for Anna’s hummingbirds. A larger beak, body and head set them apart.",
+      "on": [
+       "wp:Taxonomy/p1/s2"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "size",
+   "title": "Size and look",
+   "tiles": [
+    {
+     "figs": [
+      {
+       "kicker": "How long",
+       "stat": {
+        "id": "len",
+        "fig": "8.25",
+        "unit": "cm",
+        "as": "8.25 cm",
+        "on": [
+         "wp:Description/p1/s1"
+        ]
+       }
+      },
+      {
+       "kicker": "Weight at birth",
+       "stat": {
+        "id": "w-birth",
+        "wd": "P2067"
+       },
+       "whose": "Wikidata’s figure."
+      }
+     ]
+    },
+    {
+     "line": {
+      "id": "size-book",
+      "say": "A book of the 1850s gives the measures of a skin: “Total length of skin, about 3¼ inches; wing, 2 1⁄10; tail, 1 inch.”",
+      "on": [
+       "size5"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "look1",
+      "say": "Grown birds are metallic green on top and white-grey underneath, and their flanks are green. The bill is slender, straight and long. A grown male’s tail is dark and forked; a female’s is dark and rounded, and has white tips.",
+      "on": [
+       "wp:Description/p1/s2",
+       "wp:Description/p1/s3",
+       "wp:Description/p1/s4",
+       "wp:Description/p1/s5"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "young1",
+      "say": "Young birds are feathered much like grown females, except that the feathers of the back have buff edges, and their tail is not forked. A young male may have purple feathers on his throat as well.",
+      "on": [
+       "wp:Description/p1/s6",
+       "wp:Description/p1/s7",
+       "wp:Description/p1/s8"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "habitat",
+   "tiles": [
+    {
+     "line": {
+      "id": "hab1",
+      "say": "It lives in many kinds of places: deserts, mountains and mountain forests, woodlands, meadows, orchards and chaparral. It can be found in some built-up areas too.",
+      "on": [
+       "wp:lead/p1/s2",
+       "wp:Distribution_and_habitat/p1/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "hab2",
+      "say": "For breeding it takes open, semi-arid country, usually near water.",
+      "on": [
+       "wp:Distribution_and_habitat/p1/s3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "hab3",
+      "say": "Males and females do not use the same habitats for their breeding territories.",
+      "on": [
+       "wp:Distribution_and_habitat/p1/s5"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "food",
+   "tiles": [
+    {
+     "line": {
+      "id": "food1",
+      "say": "It commonly feeds at plants that give nectar, and on spiders and smaller insects as well. In the regions where it lives it is an important pollinator.",
+      "on": [
+       "wp:Feeding/p1/s2",
+       "wp:Feeding/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "food2",
+      "say": "It can be seen at flowers at any height, from ground level up into the trees. To catch insects it flies through a swarm, or it picks prey off a spider’s web.",
+      "on": [
+       "wp:Feeding/p1/s3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "food3",
+      "say": "Capillary action carries nectar from its tongue to its mouth. The tongue has small grooves, and through them the nectar passes into the bill as the tongue is drawn back.",
+      "on": [
+       "wp:Feeding/p1/s4",
+       "wp:Feeding/p1/s5"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "food4",
+      "say": "The mother feeds her young on insects and nectar that she brings up again, with her bill pushed deep into their throats.",
+      "on": [
+       "wp:Nesting/p1/s5"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "nesting",
+   "tiles": [
+    {
+     "figs": [
+      {
+       "kicker": "Eggs in a clutch",
+       "stat": {
+        "id": "clutch",
+        "fig": "2",
+        "unit": "eggs",
+        "as": "two white eggs",
+        "on": [
+         "wp:Nesting/p1/s4"
+        ]
+       }
+      },
+      {
+       "kicker": "Height it prefers for a nest",
+       "stat": {
+        "id": "nesth",
+        "fig": "1.8–3.7",
+        "unit": "m",
+        "as": "1.8–3.7 m",
+        "on": [
+         "wp:Nesting/p1/s2"
+        ]
+       }
+      }
+     ]
+    },
+    {
+     "ruler": {
+      "rows": [
+       {
+        "label": "Days the eggs are sat on",
+        "stat": {
+         "id": "incub",
+         "fig": "13–16",
+         "unit": "days",
+         "as": "13–16 days",
+         "on": [
+          "wp:Nesting/p1/s4"
+         ]
+        }
+       },
+       {
+        "label": "Age at fledging",
+        "other": true,
+        "stat": {
+         "id": "fledge",
+         "fig": "20–21",
+         "unit": "days",
+         "as": "about 20–21 days",
+         "on": [
+          "wp:Nesting/p1/s6"
+         ],
+         "q": "about"
+        }
+       }
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nest1",
+      "say": "The female builds the nest, well hidden, in a sheltered spot in a tree or shrub, often on an exposed level branch below the canopy. She makes it of plant fibres, spider silk, lichens and downy feathers.",
+      "on": [
+       "wp:Nesting/p1/s1",
+       "wp:Nesting/p1/s2"
+      ]
+     },
+     "more": {
+      "id": "nest1b",
+      "say": "Words that a book of the 1850s prints: “composed of fine mosses, lined with the feathery down of various seeds, and containing two white eggs”.",
+      "on": [
+       "food8"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "eggs1",
+      "say": "At a time she lays two eggs, both white and each about 8 mm across, and she may breed two or three times in a year.",
+      "on": [
+       "wp:Nesting/p1/s4"
+      ]
+     },
+     "more": {
+      "id": "eggs1b",
+      "say": "The young are almost bare of feathers when they hatch. Within three weeks they have grown a full set.",
+      "on": [
+       "wp:Description/p2/s1"
+      ]
+     }
+    },
+    {
+     "card": {
+      "id": "card-nest",
+      "card": "nest"
+     },
+     "label": "On the game card, the nest is:"
+    }
+   ]
+  },
+  {
+   "part": "behaviour",
+   "tiles": [
+    {
+     "ruler": {
+      "rows": [
+       {
+        "label": "Males climb, to start courtship",
+        "stat": {
+         "id": "climb",
+         "fig": "10–15",
+         "unit": "m",
+         "as": "10-15 m",
+         "on": [
+          "wp:Breeding/p1/s2"
+         ]
+        }
+       },
+       {
+        "label": "Arcs they then dive in",
+        "other": true,
+        "stat": {
+         "id": "arcs",
+         "fig": "15–20",
+         "unit": "m",
+         "as": "15-20 m",
+         "on": [
+          "wp:Breeding/p1/s2"
+         ]
+        }
+       }
+      ],
+      "note": "About 20 seconds pass while he repeats them."
+     }
+    },
+    {
+     "line": {
+      "id": "dive1",
+      "say": "A male follows a female till she perches, and then makes a string of display dives to catch her attention. As he comes near her at the bottom of a dive, he fans his tail out and shuts it, and his outer tail feathers sound a high trill.",
+      "on": [
+       "wp:Breeding/p1/s1",
+       "wp:Breeding/p1/s3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "calls1",
+      "say": "Like the other hummingbirds of its genus, it communicates in runs of high chirps. It calls while foraging, in mating and to its young. A louder, higher chirp warns of a predator nearby or defends a territory.",
+      "on": [
+       "wp:Vocalization/p1/s1",
+       "wp:Vocalization/p1/s2",
+       "wp:Vocalization/p1/s3"
+      ]
+     },
+     "more": {
+      "id": "calls1b",
+      "say": "Hovering, it gives a faint, low hum. The trills of the courtship dives come from tail and wing feathers, not from the syrinx.",
+      "on": [
+       "wp:lead/p1/s6",
+       "wp:Vocalization/p1/s4",
+       "wp:Vocalization/p1/s5"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "terr1",
+      "say": "It can be territorial at feeders and at other small feeding places, and grows more defensive in the breeding season. Where there are many birds in an area and several sources of food, it is less territorial.",
+      "on": [
+       "wp:Breeding/p1/s6",
+       "wp:Breeding/p1/s7"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "range",
+   "map": {
+    "fills": [
+     {
+      "area": [
+       "US-CA",
+       "MEX"
+      ],
+      "kind": "lives",
+      "word": {
+       "id": "map1",
+       "word": "range25",
+       "from": "Hab. California and Mexico.",
+       "to": "Hab. California and Mexico."
+      }
+     }
+    ],
+    "not_drawn": [
+     {
+      "word": {
+       "id": "nd1",
+       "word": "range20",
+       "from": "Within the limits of the United States",
+       "to": "Within the limits of the United States"
+      },
+      "why": "a land named for one district: the book says that there only one man has noticed the bird, and that his collection was made in California"
+     },
+     {
+      "word": {
+       "id": "nd2",
+       "word": "range24",
+       "from": "the burying-ground at Sacramento city",
+       "to": "the burying-ground at Sacramento city"
+      },
+      "why": "a burying-ground in a town, where one man detected the bird; no area of the map’s set has that name"
+     },
+     {
+      "word": {
+       "id": "nd3",
+       "word": "range21",
+       "from": "at Guaymas",
+       "to": "at Guaymas"
+      },
+      "why": "a single place where the bird was seen, not a land; no area of the map’s set has that name"
+     },
+     {
+      "word": {
+       "id": "nd4",
+       "word": "range23",
+       "from": "of North America",
+       "to": "of North America"
+      },
+      "why": "said of another bird, the ruby-throated Humming Bird, with which the book compares this one in size"
+     }
+    ]
+   },
+   "which": {
+    "id": "which",
+    "say": "California and Mexico are each filled whole for the book’s “Hab. California and Mexico.” The book says that within the United States only one man had noticed the bird, in California; so for the book’s words that state is filled, and the rest of the United States, without Alaska and Hawaii, is filled for a sentence of Wikipedia’s. The burying-ground at Sacramento city and Guaymas, single places, are not drawn; nor is North America, which the book says of another bird.",
+    "on": [
+     "range25",
+     "range20",
+     "range24",
+     "range21",
+     "range23",
+     "wp:Distribution_and_habitat/p1/s1"
+    ]
+   },
+   "map_wikipedia": [
+    {
+     "area": "su-USB",
+     "kind": "lives",
+     "rule": "part",
+     "word": {
+      "id": "mapw1",
+      "wpw": "wp:Distribution_and_habitat/p1/s1",
+      "from": "most of the western United States"
+     }
+    },
+    {
+     "area": "CA-BC",
+     "kind": "lives",
+     "rule": "end",
+     "word": {
+      "id": "mapw2",
+      "wpw": "wp:Distribution_and_habitat/p1/s1",
+      "from": "British Columbia"
+     }
+    }
+   ],
+   "map_note": {
+    "text": "California and Mexico are filled from a book of the 1850s. The United States without Alaska and Hawaii, and British Columbia, are filled for a sentence of Wikipedia’s: each whole, though the first line below gives the bird only most of the west of the United States, and British Columbia as the northern end of its range. Canada is filled in British Columbia only. Every place is marked “Lives”: the map does not tell the breeding grounds from the rest. Mexico is filled whole, though the lines below have the bird breed only in its north. Oklahoma, where the first line ends the range to the east, has no mark of its own: it lies inside the United States.",
+    "of": [
+     "map1",
+     "mapw1",
+     "mapw2",
+     "rng1",
+     "rng1b",
+     "rng3"
+    ]
+   },
+   "tiles": [
+    {
+     "line": {
+      "id": "rng1",
+      "say": "Most of the west of the United States is home to it. Northward the range reaches into British Columbia, eastward to Oklahoma, and southward as far as Mexico.",
+      "on": [
+       "wp:Distribution_and_habitat/p1/s1"
+      ]
+     },
+     "more": {
+      "id": "rng1b",
+      "say": "Its breeding grounds lie in the west of the United States, in the north of Mexico and in the south of British Columbia. Once the breeding season has ended, most of the birds of the north migrate down to southern regions.",
+      "on": [
+       "wp:Distribution_and_habitat/p1/s3",
+       "wp:lead/p1/s3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "rng3",
+      "say": "A book of the 1850s gives its home as California and Mexico. Within the United States, it says, only one man had noticed the bird, and in one locality only; he saw it at Guaymas, in Mexico, too.",
+      "on": [
+       "range25",
+       "range20",
+       "range24",
+       "range21"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "conservation",
+   "tiles": [
+    {
+     "status": {
+      "id": "status",
+      "wd": "P141"
+     }
+    },
+    {
+     "figs": [
+      {
+       "kicker": "Population growth, per decade",
+       "stat": {
+        "id": "growth",
+        "fig": "14.6",
+        "unit": "%",
+        "as": "14.6% increase per decade",
+        "on": [
+         "wp:Status/p1/s1"
+        ]
+       }
+      }
+     ]
+    },
+    {
+     "line": {
+      "id": "con1",
+      "say": "The label “least concern” was given because its range is broad and its population is considerable in size and growing.",
+      "on": [
+       "wp:Status/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "con2",
+      "say": "From 2009 to 2021 its population stayed fairly stable on trend maps, though the late years brought some decline.",
+      "on": [
+       "wp:Status/p1/s2"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "fun",
+   "facts": [
+    {
+     "head": {
+      "id": "ff1",
+      "say": "Research suggests it may choose on purpose to build close to where larger, predatory birds have active nests. Those big predators do not hunt the hummingbird, and their presence puts off birds of other kinds, which might want its eggs or its new chicks.",
+      "on": [
+       "wp:Nesting/p1/s3"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff2",
+      "say": "A book of the 1850s tells of a collector who detected this bird in one locality only: the burying-ground at Sacramento city.",
+      "on": [
+       "range20",
+       "range24"
+      ]
+     },
+     "more": {
+      "id": "ff2b",
+      "say": "Several pairs stayed there through the season of incubation and reared their young, finding suitable food and protection among the flowering plants.",
+      "on": [
+       "range24",
+       "food7"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff3",
+      "say": "It is known to cross-breed with four other kinds of hummingbird: Costa’s, Anna’s, the Lucifer and the broad-tailed.",
+      "on": [
+       "wp:Taxonomy/p1/s4"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "names",
+   "tiles": [
+    {
+     "line": {
+      "id": "nam1",
+      "say": "Its scientific name is Archilochus alexandri. It belongs to the family Trochilidae.",
+      "on": [
+       "wp:lead/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam2",
+      "say": "A book of the 1850s heads its account Trochilus alexandri, with the names Bourcier and Mulsant set after it.",
+      "on": [
+       "H:s"
+      ]
+     }
+    }
+   ]
+  }
+ ],
+ "status_read": [
+  {
+   "on": "wp:Status/p1/s1",
+   "why": "the same status as Wikidata’s (least concern); the sentence names no year"
+  }
+ ],
+ "candidates": [
+  {
+   "say": "They start to change their feathers in November, once they have migrated for the winter, and wear a wholly new set before they are one year old.",
+   "on": [
+    "wp:Description/p2/s2",
+    "wp:Description/p2/s3"
+   ],
+   "why": "left out for length; the line on the young tells their look"
+  },
+  {
+   "say": "It may live in moist places too, such as shaded canyons, orchards and woods along rivers.",
+   "on": [
+    "wp:Distribution_and_habitat/p1/s4"
+   ],
+   "why": "left out for length, and the article gives it with a “may”; the first line of Habitat already names orchards"
+  },
+  {
+   "say": "Courting males also perform a “pendulum” display: they fly to and fro in arcs shaped like a wide U, and each dive makes a whirring sound.",
+   "on": [
+    "wp:Breeding/p1/s5"
+   ],
+   "why": "a second display, close to the dive that the ruler and the line tell; left out for length"
+  },
+  {
+   "say": "The book knew of not more than five species of Humming Birds discovered in the United States as yet, with this one among them.",
+   "on": [
+    "range16"
+   ],
+   "why": "a count of the species known in the 1850s, more about the book’s day than about this bird; left out for length"
+  },
+  {
+   "say": "Its hybrid with Anna’s hummingbird has a name of its own: “Trochilus” violajugulum.",
+   "on": [
+    "wp:Taxonomy/p1/s3"
+   ],
+   "why": "a name for a specialist; the fun fact tells that the bird cross-breeds"
+  },
+  {
+   "say": "Seven other hummingbirds are listed as similar: the broad-tailed, the rufous, the calliope, Allen’s, the Lucifer, Anna’s and Costa’s.",
+   "on": [
+    "wp:Description/p3/s1"
+   ],
+   "why": "a list of names; the lead tells the two birds the females are taken for"
+  },
+  {
+   "say": "Its mating displays and those of Anna’s hummingbird are called homologous: both fly close round the female and trill with the tail feathers.",
+   "on": [
+    "wp:Breeding/p1/s4"
+   ],
+   "why": "a word for a specialist; the dive and its trill are told under Behaviour"
+  },
+  {
+   "say": "The article puts a figure on the range, 236,000, with a unit of length.",
+   "on": [
+    "wp:Status/p1/s1"
+   ],
+   "why": "a range is an area, and the sentence writes kilometres, not square kilometres; a figure whose unit cannot be right is not shown"
+  },
+  {
+   "say": "The article calls the sounds of the courtship dives sonations.",
+   "on": [
+    "wp:Vocalization/p1/s4"
+   ],
+   "why": "a word for a specialist; the page says where the trills come from"
+  },
+  {
+   "say": "The book’s heading says that its plate, numbered XXII, shows adult males.",
+   "on": [
+    "H:s"
+   ],
+   "why": "the plate is not held, and a page does not speak of a picture it cannot show"
+  },
+  {
+   "say": "Wikidata gives the bird’s diel cycle as diurnality: it is active by day.",
+   "on": [
+    "wd:P9566"
+   ],
+   "why": "true of nearly every hummingbird, and not worth a child’s while"
+  }
+ ],
+ "not_found": [
+  {
+   "id": "nf-weight",
+   "what": "weight",
+   "none": "the weight of a grown bird.",
+   "looked": "Wikipedia, “Black-chinned hummingbird”, the revision of 24 November 2026: no sentence, list, table or caption gives a weight. Wikidata, item Q973463, as it stood on 22 September 2026: one mass, 0.48 gram, marked “birth weight”, which the page shows; none of a grown bird. Cassin, 1853–55, pp. 141–148: none in the passages held, which give only the measures of a skin."
+  },
+  {
+   "id": "nf-span",
+   "what": "wingspan",
+   "none": "a wingspan.",
+   "looked": "Wikipedia, “Black-chinned hummingbird”, the revision of 24 November 2026: no sentence, list, table or caption gives one. Wikidata, item Q973463, as it stood on 22 September 2026: no wingspan. Cassin, 1853–55, pp. 141–148: none in the passages held, which give a skin’s wing only (“wing, 2 1⁄10”)."
+  }
+ ],
+ "doubts": [
+  "The picture: the packet names no figure of the book for this bird (the book’s plate of it stands on a leaf of its own and is not held), so the page has no hero and opens with its lead.",
+  "“A book of the 1850s” is Cassin’s Illustrations, 1853–55, named as the build’s Acorn Woodpecker page and the Pyrrhuloxia’s page name the same book.",
+  "Whose words: the passages held are the book’s own account of what one collector, Dr Heermann, found; the book names him in one passage and says “He” in the others. The page speaks of “one man” or “a collector” and tells the finds as the book’s report. One passage begins in the middle of a sentence, after the words in which the book says that the collector describes the nest; the passage as held names neither him nor the nest, so the line gives it as words that the book prints, under the line on the nest, and not as the book’s own judgement.",
+  "The length: the article gives 8.25 cm; the book gives the total length of a skin as about 3¼ inches, which is about the same. The book’s passage is a quotation and no figure of the data, so it stands in a line in the book’s own words and units, not on a ruler. The book writes the wing as “2 1⁄10” without a unit of its own; the line quotes it as it stands.",
+  "The size beside the ruby-throated hummingbird: the article says the females of this bird are often larger; the book says the bird is about that bird’s size or slightly larger. Both are told, each as its source’s.",
+  "The clutch: the article gives a clutch of two white eggs, and the words the book prints have two white eggs as well. The figure is the article’s.",
+  "Days on the eggs: the article gives a span of 13 to 16 days, which stands. Wikidata has a period whose only source is a handbook that this site may link to and may not copy; it is not shown.",
+  "The weight: no source in hand gives the weight of a grown bird. Wikidata’s one mass, 0.48 gram, is marked as a birth weight and names a source of its own; it is shown under that name, as Wikidata’s.",
+  "The dive: the article gives the climb and the arcs in metres in one sentence, and a time of about 20 seconds, for which the build has no unit; the time stands in the note under the ruler. The game card’s line on the dive is no source of the page.",
+  "The map, the book’s fills (Cassin, 1853–55). California and Mexico are filled as “Lives” for the book’s “Hab. California and Mexico.”, as one place with two areas. The book’s other words name single places (the burying-ground at Sacramento city; Guaymas, where Mexico is named only to place the town) and are not drawn; “of North America” is said of the ruby-throated Humming Bird in a comparison.",
+  "The map, the United States in the book: one passage counts the bird among the humming birds discovered in the United States; another says that within the limits of the United States only one man had noticed it, whose collection was made in California, and a third that he detected it in one locality. A land named for one district is not filled: the book’s words fill California, the smallest area that holds the place. The words of the second passage stand among the places not drawn; the first passage, a count of species, is not shown on the page and stands under candidates.",
+  "The map, the United States from the article: three sentences give the bird the western United States (found in most of it; breeding there; ranging there). By the ruling of 7 Dec 2026 on such words (“Western U. S.”: a region of the United States named as a whole) the main part of the United States is filled, without Alaska and Hawaii, by the clause “part”. The map’s set has an area named West (United States of America), which holds Alaska and Hawaii; the ruling’s row was followed and that area was not used. The fill first rested on the sentence on the breeding habitat, as “Breeds”; the second reader doubted it, since the whole land filled under “Breeds” can be read as breeding in the east too. It now rests on the sentence that says where the bird is found, as “Lives”, and was read true. California lies inside the fill and has the same mark from the book.",
+  "The map, Canada: the sentences name British Columbia, a province the map’s set has. Where a sentence names parts the set has, the parts are filled and not the land whole: British Columbia is filled, Canada is not, and the line under the map says so. The province was first filled as “Breeds” for the words on its south in the sentence on the breeding habitat (clause “part”); the second reader doubted that as well. It is now filled as “Lives” for the sentence that has the range reach north into it, by the clause “end”: on the map it joins the fill of the United States. The line under the map calls the province the northern end of the range, and says that the map does not tell the breeding grounds from the rest.",
+  "The map, Mexico: the article gives the bird the north of Mexico for breeding, and Mexico as the southern end of its range. Mexico is filled whole from the book, as “Lives”; a sentence does not name a book’s fill again, and the line under the map says which part the sentences name.",
+  "The map, Oklahoma: one sentence names it as the eastern end of the range. It lies inside the United States, which is filled; it has no place of its own in the legend, and the line under the map says so.",
+  "The map, the kinds: every place is marked “Lives”. The article says where the bird breeds (the western United States, the north of Mexico, the south of British Columbia) and that most northern birds go south once breeding is over; it names no land for the winter. So no place is marked “Winters”, and after the second reader’s doubt none is marked “Breeds”: the line under the map says that the map does not tell the breeding grounds from the rest, and a line of Range names them.",
+  "S3: one sentence of the article says the bird has been labeled least concern, with no year: the same status as Wikidata’s, named under status_read. Nothing is added to the status tile. The same sentence gives the grounds, which the page tells in a line, and a growth of 14.6% a decade, shown as a figure. It also writes the size of the range with a unit of length; that figure is not shown.",
+  "Wikidata: the status and the birth weight are shown. The incubation period has for its only source a handbook that this site may link to and may not copy; the range map image has no source of its own and is a file of someone else’s; the diel cycle stands under candidates. The game card’s wingspan is not a source of the page: a wingspan was looked for and not found.",
+  "Food pictures: none. The main food is nectar, for which the build has no picture, and it has none of a spider; a flying beetle alone under “insects” would show the smallest part of the diet as if it were the whole. The foods are told in lines.",
+  "The hybrid’s name: the article writes the genus in quotation marks (“Trochilus”), and a line would keep them; no shown line names the hybrid now (the fact stands under candidates). The book of the 1850s has the bird itself in Trochilus."
+ ]
+}

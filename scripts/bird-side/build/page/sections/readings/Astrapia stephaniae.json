@@ -1,0 +1,784 @@
+{
+ "about": "A second reader’s verdict on every line, note, title and name of a page in sections. Each reading is held to the very words read: “key_sha256” is the SHA-256 of the line, then “ ⟵ ”, then the words it rests on joined by “ ¦ ” (sections.reading_key); the generator makes those words anew from the pinned sources and looks the hash up. “rests_on” names where those words stand. The grounds themselves are not kept (they may be sentences of Wikipedia’s); a reader’s note is kept with any row of five words or more of such a sentence cut short. Written by tools/sections_readings.py.",
+ "readings": [
+  {
+   "bird": "Astrapia stephaniae",
+   "fact": "lead1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "What marks this bird-of-paradise out most is the male’s tail: its middle feathers are extremely long.",
+   "key_sha256": "a6378bb31657e155ca28377f6ab94fc377b84b6e55f254dfbf4e056f67e6d8a2",
+   "note": "The ground names \"the most distinctive […]\", and the second ground gives these as the males' \"long ... central tail feathers\".",
+   "rests_on": [
+    "wp:Description/p1/s8",
+    "wp:Description/p1/s2",
+    "wp:lead/p1/s1"
+   ]
+  },
+  {
+   "bird": "Astrapia stephaniae",
+   "fact": "len",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "A male’s length: about 84 cm",
+   "key_sha256": "26d3c7f3427d1d954d5d1a206ca4fdc133d64ea4769c97cb8354eeb27d0f912f",
+   "note": "\"The males of […]\": the line keeps the hedge as \"about\" and names the figure as the male's length.",
+   "rests_on": [
+    "wp:Description/p1/s2"
+   ]
+  },
+  {
+   "bird": "Astrapia stephaniae",
+   "fact": "tail",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "His middle tail feathers: 47 cm",
+   "key_sha256": "14f92497891dd4f31d7cbfe0906759425276181a9f2ea7243591ddbee1225e98",
+   "note": "\"the long, 47 […]\" are said of the males, so \"His middle tail feathers: 47 cm\" matches.",
+   "rests_on": [
+    "wp:Description/p1/s2"
+   ]
+  },
+  {
+   "bird": "Astrapia stephaniae",
+   "fact": "lead2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The long feathers are black all over. Their gloss is purple, and the shaft that runs down the middle of each is white.",
+   "key_sha256": "3b6ca7d7dfb9c8cd8654b845a398fcd16eed7081d52b88f66616884b649ecded",
+   "note": "\"wholly black with […]\": the line renders rachides plainly as the shaft down the middle.",
+   "rests_on": [
+    "wp:Description/p1/s8"
+   ]
+  },
+  {
+   "bird": "Astrapia stephaniae",
+   "fact": "lead2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The male ribbon-tailed astrapia has exaggerated white tail feathers, and these black ones nearly rival them.",
+   "key_sha256": "4d7bbe7803ecd273fd9bfbbfbed7fc94f6767e86eafcf8d432a0486e36c736fb",
+   "note": "\"which almost compete […]\": \"nearly rival\" keeps the hedge \"almost\".",
+   "rests_on": [
+    "wp:Description/p1/s2"
+   ]
+  },
+  {
+   "bird": "Astrapia stephaniae",
+   "fact": "lead3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The female has a blackish tail, and a reasonably long one.",
+   "key_sha256": "3a7c035239b98f2e05f171b7b55a60a642046d6ada843a37ae1b7e84445267be",
+   "note": "\"a reasonably long […]\" is said of the female.",
+   "rests_on": [
+    "wp:Description/p1/s11",
+    "wp:Description/p1/s10"
+   ]
+  },
+  {
+   "bird": "Astrapia stephaniae",
+   "fact": "look1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "On top, a male’s head shines greenish-blue; towards the back it turns indigo blue.",
+   "key_sha256": "01df7ffab553cbd68fe4e833e64a4abbf555f041b490966b89da0a75821f116b",
+   "note": "\"The upper head […].\"",
+   "rests_on": [
+    "wp:Description/p1/s3"
+   ]
+  },
+  {
+   "bird": "Astrapia stephaniae",
+   "fact": "look1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The throat usually looks dark, depending on the angle; otherwise he shines aqua to greenish-blue from chin to upper breast.",
+   "key_sha256": "3d181da43b7b7d8f616117d011bc09c026099fe32166d22f4fe5ffacaabd101a",
+   "note": "\"the chin to […]\": the line keeps \"usually\".",
+   "rests_on": [
+    "wp:Description/p1/s3"
+   ]
+  },
+  {
+   "bird": "Astrapia stephaniae",
+   "fact": "look2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Under that shining patch come dense black feathers, and under those a narrow, shining band of coppery-red to orange-red.",
+   "key_sha256": "4d731aed428b3615d137ef76af5a2b9c77070763be13e80ec3728cb98c8cc1b7",
+   "note": "\"Below the iridescent […].\"",
+   "rests_on": [
+    "wp:Description/p1/s4",
+    "wp:Description/p1/s3"
+   ]
+  },
+  {
+   "bird": "Astrapia stephaniae",
+   "fact": "look2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Dull light green is the colour of the back, though from some sides it may look brownish or black.",
+   "key_sha256": "10ad8bc1aef6f67fc9796c9dbc4a078db05ad67dc3c6b6f7722eedd1224af278",
+   "note": "\"the mantle (or […]\": the line keeps the hedge \"may\".",
+   "rests_on": [
+    "wp:Description/p1/s6"
+   ]
+  },
+  {
+   "bird": "Astrapia stephaniae",
+   "fact": "look3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The female looks very different from the male: dark brown for the most part, and blackish-blue on the head and upper breast.",
+   "key_sha256": "48a99e92d7dc9cc66ada319107cad28b27bd86e55b4415ef18442c82bb45d6f3",
+   "note": "The line matches \"drastically different from […]\" and \"mostly dark brown […]\".",
+   "rests_on": [
+    "wp:Description/p1/s10",
+    "wp:Description/p1/s11"
+   ]
+  },
+  {
+   "bird": "Astrapia stephaniae",
+   "fact": "look3b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Her underside is cinnamon-brown with black bars.",
+   "key_sha256": "6cd0a6d78cc32dfe547825c84c0d2b440aeb595faea02e8bc3bde07c2d45b9df",
+   "note": "The line matches \"black-barred, cinnamon […]\".",
+   "rests_on": [
+    "wp:Description/p1/s11"
+   ]
+  },
+  {
+   "bird": "Astrapia stephaniae",
+   "fact": "food1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Like most of its relatives, it eats mainly fruit. Its favourites belong to the genus Heptapleurum.",
+   "key_sha256": "16cd71e2bf582d89d9e9bc5e7c4b321bdb672e5ca8c7636a57668b15183df2ce",
+   "note": "The line matches \"like a majority […]\".",
+   "rests_on": [
+    "wp:Feeding/p1/s1"
+   ]
+  },
+  {
+   "bird": "Astrapia stephaniae",
+   "fact": "food1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Animals it catches make up the rest of its food.",
+   "key_sha256": "0085e57a27b1b9f5b804b8e5064835434e4019caa34e7c3562de88e374ea6b24",
+   "note": "The line matches \"Animal prey takes […].\"",
+   "rests_on": [
+    "wp:Feeding/p1/s2"
+   ]
+  },
+  {
+   "bird": "Astrapia stephaniae",
+   "fact": "food2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Spiders and some kinds of skink have been recorded as its prey too.",
+   "key_sha256": "2cadd9c46ba7693fdbfe2bc81c016738c64e2c001ca4dc07edcfe0ab1b0438ec",
+   "note": "\"Recorded prey includes ... spiders, and some […]\"; the line keeps the hedge \"some\" and simply leaves out the frogs and insects.",
+   "rests_on": [
+    "wp:Feeding/p1/s3"
+   ]
+  },
+  {
+   "bird": "Astrapia stephaniae",
+   "fact": "food3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It usually feeds alone.",
+   "key_sha256": "6d794a5e44455bfb35eac5379cafc51306e6199bdf3915441e1490920979d4bb",
+   "note": "\"typically feed alone\" is rendered as \"usually feeds alone\".",
+   "rests_on": [
+    "wp:Feeding/p1/s4"
+   ]
+  },
+  {
+   "bird": "Astrapia stephaniae",
+   "fact": "food3b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Now and then it keeps company with other birds-of-paradise, the brown sicklebill for one, and with birds of other kinds.",
+   "key_sha256": "d35f33d7a5436e1651624b2632eb907c065f9810d3cc22665db2d7f8a38ac381",
+   "note": "\"occasionally associating with […]\"; the grounds also say Paradisaeidae are birds-of-paradise.",
+   "rests_on": [
+    "wp:Feeding/p1/s4",
+    "wp:lead/p1/s1"
+   ]
+  },
+  {
+   "bird": "Astrapia stephaniae",
+   "fact": "nest1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Nest and chicks are the female’s work alone, as with most other kinds of birds-of-paradise.",
+   "key_sha256": "e7d5fee476d2ad390467c8a6cc68fccaf93d7691b84399e292da2e63248ca01f",
+   "note": "The line matches \"The female tends […].\"",
+   "rests_on": [
+    "wp:Courtship_and_breeding/p1/s5"
+   ]
+  },
+  {
+   "bird": "Astrapia stephaniae",
+   "fact": "nest2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Breeding usually falls somewhere between May and July, though it can happen at any time of year.",
+   "key_sha256": "714e879f19d9da0065205ae7cfadaabbb5f67cef79c7aa94f1dfa9ce1978bd40",
+   "note": "The line matches \"typically occurs anywhere […]\".",
+   "rests_on": [
+    "wp:Courtship_and_breeding/p1/s1"
+   ]
+  },
+  {
+   "bird": "Astrapia stephaniae",
+   "fact": "beh1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Males call to draw females to the perches where they display.",
+   "key_sha256": "7e28af0891661985d7f080f526a410703dbdfe65245afae444daf6e820b81772",
+   "note": "The line matches \"the males call […]\".",
+   "rests_on": [
+    "wp:Courtship_and_breeding/p1/s2"
+   ]
+  },
+  {
+   "bird": "Astrapia stephaniae",
+   "fact": "beh1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The males are polygynous, and the way they display is known as lekking.",
+   "key_sha256": "9bd2238f2ea396c03a66017c8cafd238da34731cdafb2e2be4f882de9b5998d4",
+   "note": "The source says \"Male Stephanie's astrapias […]\", which the line carries.",
+   "rests_on": [
+    "wp:Courtship_and_breeding/p1/s2"
+   ]
+  },
+  {
+   "bird": "Astrapia stephaniae",
+   "fact": "lekn",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Birds displaying: up to 5 birds",
+   "key_sha256": "bd5fb1418e405684c3a779ca4817f29def07a51521964b6c1d687509b5d0ec04",
+   "note": "\"There may be […]\" is rightly given as up to 5 birds displaying. Leaving out \"three is more typical\" is no fault.",
+   "rests_on": [
+    "wp:Courtship_and_breeding/p1/s3"
+   ]
+  },
+  {
+   "bird": "Astrapia stephaniae",
+   "fact": "beh2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In the display, the males hop between one another’s perches and swap places.",
+   "key_sha256": "f0853725f020b330e87c7a1f83e9c15b86f94daaeaaa3c92d05a7c4f87f694dc",
+   "note": "This matches \"the males hopping […]\".",
+   "rests_on": [
+    "wp:Courtship_and_breeding/p1/s4"
+   ]
+  },
+  {
+   "bird": "Astrapia stephaniae",
+   "fact": "beh2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "They also chase the female, one perch after the next.",
+   "key_sha256": "8a526a71110360b6854ad3682c86c6ff5637c95c8bbafe9b98d0da826e7dffc4",
+   "note": "This matches \"chasing the female […]\".",
+   "rests_on": [
+    "wp:Courtship_and_breeding/p1/s4"
+   ]
+  },
+  {
+   "bird": "Astrapia stephaniae",
+   "fact": "which",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Papua New Guinea is filled whole, though the sentence names only one part of it, the Bird’s Tail Peninsula.",
+   "key_sha256": "17ccd639e83f49cad741fb9d2a9b0dd8d6c8630488793c11d669c72e4cc49297",
+   "note": "The sentence gives \"native to the […])\", naming PNG only as the land the peninsula lies in. The map fills Papua New Guinea whole, as the line says.",
+   "rests_on": [
+    "wp:lead/p1/s1"
+   ]
+  },
+  {
+   "bird": "Astrapia stephaniae",
+   "fact": "rng1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It is native to Papua New Guinea: to the part called the Bird’s Tail Peninsula.",
+   "key_sha256": "66af305ef1f4482d5d8b77ee1c5c5ffa79e5ba3fee8120084b146cffaa7279a7",
+   "note": "The source says \"native to the […])\". The line renders the parenthesis plainly.",
+   "rests_on": [
+    "wp:lead/p1/s1"
+   ]
+  },
+  {
+   "bird": "Astrapia stephaniae",
+   "fact": "rng2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In one small area its range overlaps with that of the ribbon-tailed astrapia.",
+   "key_sha256": "b35e2d933771b6e4a9a1dc5e90a301a7bd9741ff8a8e83415bd5ee71d2ee834d",
+   "note": "The source says \"in the small […]\".",
+   "rests_on": [
+    "wp:lead/p3/s1"
+   ]
+  },
+  {
+   "bird": "Astrapia stephaniae",
+   "fact": "con1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wherever it lives, it is a common bird.",
+   "key_sha256": "e3ccb631dbc6a3c13253f603e30d3ee6d787aaacf131e3e370ae99b13d725242",
+   "note": "The source says \"A common species […]\".",
+   "rests_on": [
+    "wp:Status_and_conservation/p1/s1"
+   ]
+  },
+  {
+   "bird": "Astrapia stephaniae",
+   "fact": "con2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "CITES names it in its Appendix II.",
+   "key_sha256": "2d008fd5a453ef18861798c9596ead803160036cb8ae640a1b819472d81fa55a",
+   "note": "The source says \"It is listed […]\".",
+   "rests_on": [
+    "wp:Status_and_conservation/p1/s2"
+   ]
+  },
+  {
+   "bird": "Astrapia stephaniae",
+   "fact": "ff1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Where both live, it quite often breeds with another bird, the ribbon-tailed astrapia. The young of such pairs have a name of their own: Barnes’s astrapia.",
+   "key_sha256": "3680fc5fbc6a0e20b22f34e9135e8e287043138b6dee69c970665a2163a90838",
+   "note": "\"Where they are sympatric ... rather frequently hybridizes\" and \"The hybrid offspring […]'\" carry the line. \"Quite often\" keeps the weight of \"rather frequently\".",
+   "rests_on": [
+    "wp:Hybridization/p1/s1",
+    "wp:Hybridization/p1/s2",
+    "wp:lead/p3/s1"
+   ]
+  },
+  {
+   "bird": "Astrapia stephaniae",
+   "fact": "ff1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Such a bird has extremely long middle tail feathers, black and white in shares that vary. Sometimes they show a strange, spiky shape near the tail’s end.",
+   "key_sha256": "0dd01a5ffa51cfbcedfab6c2254e92284aa5253cc8867e31777e175e4f28f3b8",
+   "note": "The grounds say \"extremely long central […] that they are \"sometimes seen […]\". The line keeps \"sometimes\" and only uses plainer words.",
+   "rests_on": [
+    "wp:Hybridization/p1/s3"
+   ]
+  },
+  {
+   "bird": "Astrapia stephaniae",
+   "fact": "ff2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "When the bird was discovered, its genus had another name. That name means “Queen of Stars”, as the moon is nicknamed, or “Star chief”.",
+   "key_sha256": "0441bf7cdb7883c46afa3426a731e7c97afc048cb590470e37311d77ad7cf254",
+   "note": "The grounds say \"Upon discovery, its […]'\". The line matches this.",
+   "rests_on": [
+    "wp:Etymology/p1/s4"
+   ]
+  },
+  {
+   "bird": "Astrapia stephaniae",
+   "fact": "ff3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Princess Stephanie’s husband Rudolf, the Crown Prince of Austria, was honoured too: by rudolphi, in the scientific name of the blue bird-of-paradise.",
+   "key_sha256": "d56861186040817b6a11ac41a9ab4931336f752fe27c3fdb1aa0705916cad8b7",
+   "note": "The grounds say Stephanie was \"the wife of […]\".",
+   "rests_on": [
+    "wp:Etymology/p1/s3"
+   ]
+  },
+  {
+   "bird": "Astrapia stephaniae",
+   "fact": "nam1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Another name for it is Stephanie’s astrapia, without the Princess.",
+   "key_sha256": "1e007b9ae080a9bfe72869df8107063d8c1e939a6f288aaf1f1994053eacb5ab",
+   "note": "The grounds give both \"Stephanie's astrapia\" and \"also known as […]\", so the shorter form is carried as another name.",
+   "rests_on": [
+    "wp:lead/p1/s1"
+   ]
+  },
+  {
+   "bird": "Astrapia stephaniae",
+   "fact": "nam1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The stephaniae in its scientific name honours Princess Stephanie of Belgium.",
+   "key_sha256": "46782a20410a302925f961f7aed53fe6e720731875e99a819ff2794c6471d3a7",
+   "note": "The grounds say \"Its specific name […]\".",
+   "rests_on": [
+    "wp:Etymology/p1/s3",
+    "wp:Etymology/p1/s1"
+   ]
+  },
+  {
+   "bird": "Astrapia stephaniae",
+   "fact": "nam2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Astrapia, the name of its genus, means “flash of lightning”.",
+   "key_sha256": "be254e06a2d05996469787d0ceaecfa93d65525c4d250ff15f16930b9f00964f",
+   "note": "The grounds say \"Its genus name […]'\".",
+   "rests_on": [
+    "wp:Etymology/p1/s2"
+   ]
+  },
+  {
+   "bird": "Astrapia stephaniae",
+   "fact": "nam2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "That points to the brilliant, shimmering feathers which every astrapia has in some form.",
+   "key_sha256": "d7cb3ce98fe8230d6fdfb1236f4d5256c3879440daee0ad5dcefd835debe5447",
+   "note": "The grounds say \"referring to the […]\". The line keeps \"in some form\" and \"all\".",
+   "rests_on": [
+    "wp:Etymology/p1/s2"
+   ]
+  },
+  {
+   "bird": "Astrapia stephaniae",
+   "fact": "nam3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its closest relative is the ribbon-tailed astrapia. The two are very much alike, but this bird lacks the eye-catching bobble of feathers that the ribbon-tailed has.",
+   "key_sha256": "1cea78dcbcbc2d378a3e3a049f86184e009017debe3599ef443fe7094273fce1",
+   "note": "The grounds say it is \"most closely […]\", and Stephanie's \"lacks the […]\".",
+   "rests_on": [
+    "wp:Subspecies_and_taxonomy/p1/s1"
+   ]
+  },
+  {
+   "bird": "Astrapia stephaniae",
+   "fact": "nam4",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Two subspecies are recognised at present.",
+   "key_sha256": "c1e0a88737cd15533aa025191a4e451e0f48e282852341640426a0a4c1f54e46",
+   "note": "The grounds say \"There are currently […]\".",
+   "rests_on": [
+    "wp:Subspecies_and_taxonomy/p1/s4"
+   ]
+  },
+  {
+   "bird": "Astrapia stephaniae",
+   "fact": "nam4b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A third, ducalis, has been counted as well, but it is now treated as the same as the subspecies that carries the species’ own name.",
+   "key_sha256": "9c4ce233e53376f65bd3bc305e1ab7ba2b979737946c603d123533bdc7d64029",
+   "note": "The grounds say it \"has been considered […]\". The nominate is the subspecies that carries the species' own name.",
+   "rests_on": [
+    "wp:Subspecies_and_taxonomy/p1/s3"
+   ]
+  },
+  {
+   "bird": "Astrapia stephaniae",
+   "fact": "nf-clutch",
+   "kind": "none",
+   "round": "601",
+   "verdict": "true",
+   "line": "Looked for, and not found: the number of eggs in a clutch. Read for it: Wikipedia, “Stephanie’s astrapia”, the revision of 15 October 2026: no sentence gives one, and no list, caption or box of the article does; its part on breeding tells the season, the display and who cares for nest and chicks. Wikidata, item Q2214265, as it stood on 21 August 2026: no statement of a clutch.",
+   "key_sha256": "123dc595b8864d236f149e299b42ab83b765d25ab733f03c3497e461ce06d230",
+   "note": "No sentence, list, caption or box of the article gives a number of eggs. The breeding part gives only the season (May to July), the lek display and that 'the female tends […]'. Wikidata has no litter-size statement."
+  },
+  {
+   "bird": "Astrapia stephaniae",
+   "fact": "nf-span",
+   "kind": "none",
+   "round": "601",
+   "verdict": "true",
+   "line": "Looked for, and not found: a wingspan. Read for it: Wikipedia, “Stephanie’s astrapia”, the revision of 15 October 2026: no sentence gives one, and no list, caption or box of the article does. Wikidata, item Q2214265, as it stood on 21 August 2026: no wingspan.",
+   "key_sha256": "b1b2bd65100e7aebc86681e2f694b9bec627a5f67b5b76560727e31a9828c4c6",
+   "note": "The article gives only the male's length (about 84 cm) and the central tail feathers (47 cm). No wingspan stands anywhere in it, and Wikidata has no P2050."
+  },
+  {
+   "bird": "Astrapia stephaniae",
+   "fact": "nf-threats",
+   "kind": "none",
+   "round": "601",
+   "verdict": "true",
+   "line": "Looked for, and not found: a threat to the bird, or whether its numbers rise or fall. Read for it: Wikipedia, “Stephanie’s astrapia”, the revision of 15 October 2026: no sentence speaks of either; the article calls the bird common and names its place with CITES. Wikidata, item Q2214265, as it stood on 21 August 2026: nothing on either beside the status.",
+   "key_sha256": "6090430fd0c7d47d7b4e4e468c05c29278c94ba1b5190315de400b8da9132b4b",
+   "note": "The article says only 'A common species […]', Least Concern, and 'listed on Appendix […]'. It names no threat and no rise or fall in numbers, and Wikidata holds nothing beyond P141."
+  },
+  {
+   "bird": "Astrapia stephaniae",
+   "fact": "note-1",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "These feathers make up a big share of a male’s length.",
+   "key_sha256": "d1662a47475fa7a7b3ec9f0e9919df046469a7f2078b0539af8ecbd672d27832",
+   "note": "'a considerable portion […] … central tail feathers' carries 'a big share of a male's length'.",
+   "rests_on": [
+    "wp:Description/p1/s2",
+    "wp:Description/p1/s2"
+   ]
+  },
+  {
+   "bird": "Astrapia stephaniae",
+   "fact": "note-2",
+   "kind": "note",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "A beetle stands for “insects”. Both are prey recorded for this bird.",
+   "key_sha256": "8ec7ac39279d7cfd13984195c07f3d8ba76fefa4341d79a784a37ec99c6c066f",
+   "note": "'Recorded prey includes […] …' carries frogs and insects. But 'Both' follows only 'beetle' and 'insects', so it can be read as saying beetles are recorded prey, and the source names insects only.",
+   "rests_on": [
+    "wp:Feeding/p1/s3",
+    "wp:Feeding/p1/s3"
+   ]
+  },
+  {
+   "bird": "Astrapia stephaniae",
+   "fact": "note-3",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "Filled only for one sentence of Wikipedia’s. All of Papua New Guinea is coloured, though that sentence and the first line below name just one part of it, the Bird’s Tail Peninsula; the map does not draw the peninsula by itself. Belgium and Austria are named further down only for a princess and a prince, not as places of the bird; they stay plain.",
+   "key_sha256": "e240ca5197648c1dd609c68bacc573fbfb941b8b9a65e571451f2089965369e5",
+   "note": "The lead says 'native to the […])'. Belgium and Austria appear only in 'Princess Stephanie of […]', not as places of the bird.",
+   "rests_on": [
+    "wp:lead/p1/s1",
+    "wp:lead/p1/s1",
+    "wp:Etymology/p1/s3",
+    "wp:Etymology/p1/s3",
+    "wp:Etymology/p1/s1"
+   ]
+  },
+  {
+   "bird": "Astrapia stephaniae",
+   "fact": "map-1",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Papua New Guinea” is filled and listed under “Lives”, for these words of Wikipedia’s: “Papua New Guinea”. The page fills it by this clause of its rule: the sentence names a part of the land; a part fills the land whole, as a book’s part does.",
+   "key_sha256": "933055f20a1f2f6ccd5d7f7399fc450019ded77ec499809a45c2cc7db6b27629",
+   "note": "'native to the […])' says the bird lives in a part of Papua New Guinea. The rule's clause lets that part fill the whole land, though the sentence means only the peninsula.",
+   "rests_on": [
+    "wp:lead/p1/s1"
+   ]
+  },
+  {
+   "bird": "Astrapia stephaniae",
+   "fact": "status-read-1",
+   "kind": "status",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wikidata gives this bird the Red List status “least concern” (from the Red List’s edition of 2021). The sentence of Wikipedia’s given as the ground states no other Red List status of the bird, and no newer year for its Red List status: the page need not show it beside Wikidata’s.",
+   "key_sha256": "06ad0884861d381ee3487acb57ed347017f36f580743985685a1b7f1e7824f52",
+   "note": "'listed as Least […]' states the same status, with no year, so no newer one.",
+   "rests_on": [
+    "wp:lead/p2/s1"
+   ]
+  },
+  {
+   "bird": "Astrapia stephaniae",
+   "fact": "label-1",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "The long black tail",
+   "key_sha256": "68b9bfd98f1f13b52f635cb925eb1be45890e1599a0fdd7ba31d4d2bebd97155",
+   "note": "'the extremely exaggerated […]' and 'the long, 47 cm … glossy, black central […]' carry 'The long black tail' as the bird's mark. The female's 'reasonably long, blackish tail' does not contradict it.",
+   "rests_on": [
+    "wp:Description/p1/s8",
+    "wp:Description/p1/s2",
+    "wp:lead/p1/s1",
+    "wp:Description/p1/s2",
+    "wp:Description/p1/s2",
+    "wp:Description/p1/s8",
+    "wp:Description/p1/s2",
+    "wp:Description/p1/s11",
+    "wp:Description/p1/s10"
+   ]
+  },
+  {
+   "bird": "Astrapia stephaniae",
+   "fact": "label-2",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "A grown male’s weight",
+   "key_sha256": "a318480a1629da8b89982540fb393e5a6c4ababe1c7e9773287ee63ae12b4d1e",
+   "note": "Wikidata gives mass 150 gram, marked male organism, role adult weight; \"A grown male's weight\" says no more than that.",
+   "rests_on": [
+    "wd:P2067:1"
+   ]
+  },
+  {
+   "bird": "Astrapia stephaniae",
+   "fact": "label-3",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "A grown female’s weight",
+   "key_sha256": "fbcea44481f768e71b3116c3b8a99d85c46ac211051530438155b492d42b7c37",
+   "note": "Wikidata gives mass 134 gram, marked female organism, role adult weight; the row name matches.",
+   "rests_on": [
+    "wd:P2067:2"
+   ]
+  },
+  {
+   "bird": "Astrapia stephaniae",
+   "fact": "label-4",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Size and look",
+   "key_sha256": "ca0bcabb316796fc4517b952aa91f64cda77392f8779fa9d21e0d6884e9f886a",
+   "note": "The part holds the adult weights (size) and the plumage descriptions of male and female (look); the title claims nothing beyond them.",
+   "rests_on": [
+    "wd:P2067:1",
+    "wd:P2067:2",
+    "wp:Description/p1/s3",
+    "wp:Description/p1/s3",
+    "wp:Description/p1/s4",
+    "wp:Description/p1/s3",
+    "wp:Description/p1/s6",
+    "wp:Description/p1/s10",
+    "wp:Description/p1/s11",
+    "wp:Description/p1/s11"
+   ]
+  },
+  {
+   "bird": "Astrapia stephaniae",
+   "fact": "label-5",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the game card, the nest is:",
+   "key_sha256": "dc6d69fc33b5a0e66cc8506d72ef0e126b0579e03ea4458895a737579b16c1cf",
+   "note": "The game card prints \"nest: platform\"; the words before it only name that.",
+   "rests_on": [
+    "card:nest"
+   ]
+  },
+  {
+   "bird": "Astrapia stephaniae",
+   "fact": "label-6",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Three is more usual.",
+   "key_sha256": "61f997da187e6b3a2ad2a4143591143c227be1d7e30c08049a35c0e5987e921a",
+   "note": "The source says \"as many as […]\"; \"Three is more usual\" keeps that.",
+   "rests_on": [
+    "wp:Courtship_and_breeding/p1/s3"
+   ]
+  },
+  {
+   "bird": "Astrapia stephaniae",
+   "fact": "note-2",
+   "kind": "note",
+   "round": "602",
+   "verdict": "true",
+   "line": "The beetle is a stand-in for “insects”. Frogs and insects are among the prey recorded for this bird.",
+   "key_sha256": "12bb90ae057cef42065df5a7462bcae94d077000c58b28708340aa6175259f99",
+   "note": "The source sentence 'Recorded prey includes […]' carries 'among the prey recorded', and the beetle picture is held as a 'stand-in' for insects. The line makes no claim about the frog picture, which was unread.",
+   "rests_on": [
+    "wp:Feeding/p1/s3",
+    "wp:Feeding/p1/s3"
+   ]
+  },
+  {
+   "bird": "Astrapia stephaniae",
+   "fact": "note-2",
+   "kind": "note",
+   "round": "611",
+   "verdict": "true",
+   "line": "The beetle is a stand-in for “insects”. Frogs and insects are among the prey recorded for this bird.",
+   "key_sha256": "7e801853547b04e22472882840c7b1dad63b017347d0dbf64e6d57643da2b266",
+   "note": "Grounds: \"Recorded prey includes […]\" carries \"Frogs and insects are among the prey recorded\". The picture under \"insects\" was judged a \"stand-in\", so calling the beetle a stand-in is right.",
+   "rests_on": [
+    "wp:Feeding/p1/s3",
+    "wp:Feeding/p1/s3"
+   ]
+  },
+  {
+   "bird": "Astrapia stephaniae",
+   "fact": "beh1b",
+   "kind": "say",
+   "round": "621",
+   "verdict": "doubt",
+   "line": "A male takes more than one mate. This way of displaying to females is called lekking.",
+   "key_sha256": "2d5c62bed706562887497dd99ad405475d62813af8e5618074d45b403e69c879",
+   "note": "'Polygynous' carries 'takes more than one mate', and the grounds do say 'exhibiting lekking behavior'. But 'this way of displaying' has nothing before it to point to except taking several mates, so it reads as if polygyny were the display called lekking. The grounds name no display beyond 'males call to […]', and they do not define lekking.",
+   "rests_on": [
+    "wp:Courtship_and_breeding/p1/s2"
+   ]
+  },
+  {
+   "bird": "Astrapia stephaniae",
+   "fact": "beh1b",
+   "kind": "say",
+   "round": "622",
+   "verdict": "true",
+   "line": "A male takes more than one mate. The way the males display is known as lekking.",
+   "key_sha256": "9b4a980fd20c783b224b94c8604946f7f45bd43f4e7b209bcce4bdebe9662fa5",
+   "note": "\"Polygynous\" carries \"a male takes more than one mate\". \"Exhibiting lekking behavior\", with the males calling females \"to their […]\", carries calling the males' display lekking in plainer words.",
+   "rests_on": [
+    "wp:Courtship_and_breeding/p1/s2"
+   ]
+  }
+ ]
+}

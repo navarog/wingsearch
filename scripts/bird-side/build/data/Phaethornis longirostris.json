@@ -1,0 +1,46 @@
+{
+ "schema": "bird-side/1",
+ "scientific": "Phaethornis longirostris",
+ "common": "Long-Billed Hermit",
+ "card": {
+  "id": 2033,
+  "common": "Long-Billed Hermit",
+  "set": "americas",
+  "points": 0,
+  "wingspan_cm": 0,
+  "egg_limit": 0,
+  "nest": "none",
+  "habitats": [
+   "forest",
+   "grassland",
+   "wetland"
+  ],
+  "food": {},
+  "food_or": false,
+  "food_alt": false,
+  "continents": [],
+  "fact_line": null,
+  "power": null,
+  "color": "white",
+  "predator": false,
+  "card_type": "Hummingbird",
+  "from": "the site’s repository (github.com/navarog/wingsearch), src/assets/data/hummingbirds.json at commit a9ccdc7 of its master branch (4 Dec 2026, 18:32 UTC)"
+ },
+ "names": [],
+ "headings": [],
+ "items": [],
+ "book": "none",
+ "look": {
+  "file": "look/Phaethornis longirostris.json",
+  "result": "a line set as a heading carries the name: read the leaf",
+  "volumes_searched": 98,
+  "volumes_not_searched": 0,
+  "headings_found": 34,
+  "lines_to_read": 48,
+  "read_by_a_person": "Read on the text layer, 7 Dec 2026: every line the look prints, and the leaf of each line that carries the bird’s own genus, its name or its group name. One heading is this bird’s: “2. Phaethornis longirostris.” in the Biologia Centrali-Americana, Aves vol. 2, leaves 327 and 328, printed pages 318 and 319. Under it: the older names with where each was printed; a Latin diagnosis with measures in inches; where it was found, from Mexico to Panama, northern Colombia and western Ecuador; how rare or common it is in each country (fairly abundant in the heavily forested country of northern Vera Paz at about 1200 feet); and the history of its names. It tells nothing of how the bird feeds, nests or behaves: a catalogue’s entry, which by the ruling of 6 Dec 2026 is no account. The volume (the Internet Archive’s item cu31924000110480, “Godman, Biologia centrali-americana, 1879” in the list of held books; its leaf 330 carries the sheet’s mark “BIOL. CENTR.-AMER., Aves, Vol. II., July 1892”) is a held text and no volume of the build, and the list of held books marks it as a catalogue: it is not this half’s to bring in. The other lines with “P. longirostris” are of other genera (Gould’s Birds of Australia, vol. 1, leaf 57: two birds from Norfolk Island; the British Museum’s Catalogue, vol. 26, leaf 490: a type of Hume’s; Legge, vol. 1, leaf 559: a bird of Blyth’s from Cashmere). “Hermit.” (Coues’s Key, vol. 1, leaf 310, line 30) ends a sentence about a thrush (“Nest and eggs as in the common Hermit.”). The bird is written without a book."
+ },
+ "page": {},
+ "left_out": [],
+ "dropped": [],
+ "uses": []
+}

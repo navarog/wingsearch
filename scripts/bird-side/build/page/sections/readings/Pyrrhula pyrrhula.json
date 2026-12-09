@@ -1,0 +1,1089 @@
+{
+ "about": "A second reader’s verdict on every line, note, title and name of a page in sections. Each reading is held to the very words read: “key_sha256” is the SHA-256 of the line, then “ ⟵ ”, then the words it rests on joined by “ ¦ ” (sections.reading_key); the generator makes those words anew from the pinned sources and looks the hash up. “rests_on” names where those words stand. The grounds themselves are not kept (they may be sentences of Wikipedia’s); a reader’s note is kept with any row of five words or more of such a sentence cut short. Written by tools/sections_readings.py.",
+ "readings": [
+  {
+   "bird": "Pyrrhula pyrrhula",
+   "fact": "lead1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Seeds are its main food, and so are the buds of fruit trees. In an orchard that can make a pest of it.",
+   "key_sha256": "c795e5045a6ca8d48e9149342141e6aee72a10cd8eb16f38a358c3f144821693",
+   "note": "\"The food is […]\" carries both sentences. The hedge \"mainly\" is kept as \"main food\" and \"can\" is kept.",
+   "rests_on": [
+    "wp:Food_and_feeding/p1/s1"
+   ]
+  },
+  {
+   "bird": "Pyrrhula pyrrhula",
+   "fact": "lead2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In England, for hundreds of years, each parish paid a reward for every bullfinch that was killed.",
+   "key_sha256": "df49ee48ff0d86c936e9f554000c1577ebd85162a56ad108a8b08891c5ac8db0",
+   "note": "\"in England, for […]\": \"hundreds of years\" and \"reward\" are plainer words for the same thing.",
+   "rests_on": [
+    "wp:Food_and_feeding/p1/s1"
+   ]
+  },
+  {
+   "bird": "Pyrrhula pyrrhula",
+   "fact": "lead3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1899 book says that in spring it often catches the gardener’s eye by visiting his fruit trees. The damage to the young buds “may sometimes be over-estimated”, it adds, yet there is “apparent ground for complaint”.",
+   "key_sha256": "bdb08dd5ec667a719d922c691677bb9a5f348e43efc4bef821bc8f2d7b73aef3",
+   "note": "The 1899 Saunders manual says \"In spring … it frequently attracts the attention of the gardener by its visits to his fruit-trees\". The quoted phrases \"may sometimes be over-estimated\" and \"apparent ground for complaint\" are its own words.",
+   "rests_on": [
+    "food1"
+   ]
+  },
+  {
+   "bird": "Pyrrhula pyrrhula",
+   "fact": "lead3b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book even thinks it open to doubt whether the bird is not really searching the buds for hidden insects.",
+   "key_sha256": "85708ef05446e2fccaffb5a2b5217ab27dd7a557e349f764cbbfa1a9cc57bb8b",
+   "note": "\"It is open to doubt whether the Bullfinch's destructiveness to buds in spring may not originate in a search for concealed insects\" is rendered with its doubt kept. \"Hidden\" stands for \"concealed\".",
+   "rests_on": [
+    "food3"
+   ]
+  },
+  {
+   "bird": "Pyrrhula pyrrhula",
+   "fact": "look1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "This small bird of the finch family is bulky and bull-headed. It is grey above, with black flight feathers and a short, stocky black bill.",
+   "key_sha256": "3e8d7c9659d98deafaed0eaae7a4017a878e5a9e492f11e74c7b8a8476fa91f5",
+   "note": "The grounds say \"a small passerine […]\" and \"upper parts … grey; the flight […]\".",
+   "rests_on": [
+    "wp:lead/p1/s1",
+    "wp:Description/p1/s1",
+    "wp:Description/p1/s2"
+   ]
+  },
+  {
+   "bird": "Pyrrhula pyrrhula",
+   "fact": "look1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Grown birds have a black cap and face; in young birds these are greyish-brown. The white rump and the bars on the wings stand out in flight.",
+   "key_sha256": "109b75039a71ce5f727606738f8123994c89cd09c54b78ab32994e1c7dd829f7",
+   "note": "\"as are the […]\" carries the line.",
+   "rests_on": [
+    "wp:Description/p1/s2"
+   ]
+  },
+  {
+   "bird": "Pyrrhula pyrrhula",
+   "fact": "look2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A grown male is rich red on the chest and underparts. On a female or a young bird the same feathers are grey-buff.",
+   "key_sha256": "74d428c93e9e18b22009b33e552ae9a7ed6c4e4c0d6b7aa3e10558319ad47fe8",
+   "note": "\"The adult male […].\"",
+   "rests_on": [
+    "wp:Description/p1/s3"
+   ]
+  },
+  {
+   "bird": "Pyrrhula pyrrhula",
+   "fact": "hab1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "For breeding it favours woodland of mixed trees with some conifers among them; parkland and gardens count too.",
+   "key_sha256": "8ae6ea68854f9ae144a5ab88c9ab45003d95a05d2d588496d3d47a977b003340",
+   "note": "\"Mixed woodland with […].\"",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s3"
+   ]
+  },
+  {
+   "bird": "Pyrrhula pyrrhula",
+   "fact": "hab2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1899 book says it frequents wooded districts for the greater part of the year.",
+   "key_sha256": "d95fe973f620ba41f1ea07d5d18535f4b80570abef4f010959221cf097bcf9fa",
+   "note": "The 1899 Saunders manual says \"During the greater portion of the year the Bullfinch is a frequenter of wooded districts\".",
+   "rests_on": [
+    "habitat1"
+   ]
+  },
+  {
+   "bird": "Pyrrhula pyrrhula",
+   "fact": "hab2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "There, the book says, it may often escape notice unless its white rump and, in the male, the bright colour of the breast catch the eye; so it may be thought rarer than it really is.",
+   "key_sha256": "68e1b87593df90e9f42570d6a86a65f6ea9753cb8b46505685d0eeb2a159ab61",
+   "note": "\"unless the white rump and—in the male—the bright colour of the breast should catch the eye, the bird may often escape notice, and thus be considered rarer than is really the case\" carries the line. The hedge \"may often\" is kept.",
+   "rests_on": [
+    "habitat1"
+   ]
+  },
+  {
+   "bird": "Pyrrhula pyrrhula",
+   "fact": "food1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Later in the year the writer of an 1899 book saw old and young birds feeding on the berries of the rowan tree, the dog-rose, the hawthorn and others.",
+   "key_sha256": "9446a06867e2f250e2ca98f4554cd36f08835dffcd20b20abd2da712e4a0fb28",
+   "note": "The 1899 Saunders manual says 'later in the year I have seen both old and young birds feeding upon the berries of the rowan-tree, dog-rose, hawthorn &c.', and 'and others' renders '&c.'",
+   "rests_on": [
+    "food2"
+   ]
+  },
+  {
+   "bird": "Pyrrhula pyrrhula",
+   "fact": "food1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The seeds of weeds are largely eaten too, the book says: dock, thistle, ragweed, groundsel, chickweed and plantain among them.",
+   "key_sha256": "65a61669862e75fd356b8b2c416d4fe86df82252a722acf7c831776aaee25bd2",
+   "note": "The book says 'the seeds of such weeds as the dock, thistle, ragweed, groundsel, chickweed and plantain, are largely consumed'; the line keeps 'largely' and the list.",
+   "rests_on": [
+    "food2"
+   ]
+  },
+  {
+   "bird": "Pyrrhula pyrrhula",
+   "fact": "food2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In the autumn, and early in winter, ash and hawthorn are its favourites.",
+   "key_sha256": "91f830cd8e560b1e5213ddbcaf1158c2d003d5ce8f57ed60977b38d4b69d91c5",
+   "note": "The sentence says 'Ash and hawthorn […]'; 'its favourites' says no more than 'favoured'.",
+   "rests_on": [
+    "wp:Food_and_feeding/p1/s3"
+   ]
+  },
+  {
+   "bird": "Pyrrhula pyrrhula",
+   "fact": "food3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Grown birds will bring their chicks invertebrates to eat.",
+   "key_sha256": "f03a116c973249fa7f9e9178dc1060999187fd94da3718bd1420586d4a770c4e",
+   "note": "The sentence says 'Adults will feed […].'",
+   "rests_on": [
+    "wp:Food_and_feeding/p1/s5"
+   ]
+  },
+  {
+   "bird": "Pyrrhula pyrrhula",
+   "fact": "food3b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1899 book says the young are fed partly on insects and their larvae, and partly on seeds that the parent has softened.",
+   "key_sha256": "fab22467c04f4bce9d544cbb5d660857255570eb042c8a54074363a7367e211d",
+   "note": "The 1899 book says 'The young are fed partly on insects and their larvæ, and partly on seeds softened by the parent'; the line keeps both 'partly's and names the right year.",
+   "rests_on": [
+    "food2"
+   ]
+  },
+  {
+   "bird": "Pyrrhula pyrrhula",
+   "fact": "clutch",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Eggs in a clutch: 4–7 eggs",
+   "key_sha256": "54abd636709aff05d5adb4decff119507f80616f0b2ad508983bcf497b4d03e5",
+   "note": "The sentence says 'laying four to […] matches 4–7 eggs.",
+   "rests_on": [
+    "wp:Breeding/p1/s1"
+   ]
+  },
+  {
+   "bird": "Pyrrhula pyrrhula",
+   "fact": "broods",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Broods in a season: 2–3 broods",
+   "key_sha256": "f49c6cd3aa1c7b68099cfc868ce043e872caf4999881727f1613f84d681661b8",
+   "note": "The sentence says 'produces two or […]'.",
+   "rests_on": [
+    "wp:Breeding/p1/s3"
+   ]
+  },
+  {
+   "bird": "Pyrrhula pyrrhula",
+   "fact": "nest1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The nest is built in a bush, in a mature stand of scrub or in a tree. For a bush, it prefers one over four metres tall and as wide.",
+   "key_sha256": "e62ae4a4efffb14a15003787473f96278840dd1145a74b0f84fe194901f1528e",
+   "note": "The sentence says 'in a bush […]'. The line keeps 'preferably' as 'prefers' and ties it to the bush.",
+   "rests_on": [
+    "wp:Breeding/p1/s1"
+   ]
+  },
+  {
+   "bird": "Pyrrhula pyrrhula",
+   "fact": "nest1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1899 book calls the nest unmistakable: a platform of fine twigs of birch, beech, fir and the like, topped with fine roots and a little hair that are woven into a shallow cup for the eggs.",
+   "key_sha256": "e8f69c56803014e27f398e42b76af77efe94050a873110ec63180795ad94acef",
+   "note": "The 1899 book says 'The unmistakable nest ... is a platform of fine twigs of the birch, beech, fir &c., surmounted by fine roots and a little hair woven into a shallow cup for the eggs.'",
+   "rests_on": [
+    "nest1"
+   ]
+  },
+  {
+   "bird": "Pyrrhula pyrrhula",
+   "fact": "eggs1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its eggs are pale blue with red-brown mottling.",
+   "key_sha256": "796f90258a5183d9525a3631ea4646dc628b36a40cd791398d0b7236c8201033",
+   "note": "The sentence says 'pale blue eggs […]'.",
+   "rests_on": [
+    "wp:Breeding/p1/s1"
+   ]
+  },
+  {
+   "bird": "Pyrrhula pyrrhula",
+   "fact": "eggs1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The broods are raised between early May and the middle of July.",
+   "key_sha256": "58f4486d07b295695bc893da92334bbd3be4bcbdcb216661aff6137d2a3e339a",
+   "note": "The grounds say \"two or three […]\". The line keeps that span and adds nothing.",
+   "rests_on": [
+    "wp:Breeding/p1/s3"
+   ]
+  },
+  {
+   "bird": "Pyrrhula pyrrhula",
+   "fact": "beh1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Outside the breeding season it does not gather in large flocks. Usually one sees a pair or a family group.",
+   "key_sha256": "bf9b878ebbabc5e07f06623fe0960303c27749098a9fb09f4246b529d299d7df",
+   "note": "The grounds say it \"does not form […]\". The hedge \"usually\" is kept.",
+   "rests_on": [
+    "wp:Behaviour_and_ecology/p1/s1"
+   ]
+  },
+  {
+   "bird": "Pyrrhula pyrrhula",
+   "fact": "voice1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The call it usually gives is a low, quiet, melancholy whistle that sounds like peeu or pew.",
+   "key_sha256": "cb39aa037e2e47477dec74aa482c9ac5810123ed53707b74787c2567fa010f9a",
+   "note": "The grounds say its \"usual call is […]\". The line says the same, with \"usual\" kept.",
+   "rests_on": [
+    "wp:Description/p1/s6"
+   ]
+  },
+  {
+   "bird": "Pyrrhula pyrrhula",
+   "fact": "voice1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1899 book writes the call-note as a soft “wheou”.",
+   "key_sha256": "c4f99332ea1bbca4b67f4e0921ea5c60e8275d938727269539a93cc6b6f72ca3",
+   "note": "Saunders, An Illustrated Manual of British Birds, 1899, says \"The call-note is a soft wheou\". The kind of source and the year are right.",
+   "rests_on": [
+    "voice1"
+   ]
+  },
+  {
+   "bird": "Pyrrhula pyrrhula",
+   "fact": "song1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its song is a weak, scratchy warble that takes turns with soft whistles. You can hear it only from close by.",
+   "key_sha256": "fe703ff81a8f00627040c8f5ac2e0fe6248c2ee97c0c7f76c0db378e68cfb19a",
+   "note": "The grounds say \"weak, scratchy warbling […]\" and \"audible only at […]\". The \"only\" is the source's own.",
+   "rests_on": [
+    "wp:Description/p1/s8",
+    "wp:Description/p1/s7"
+   ]
+  },
+  {
+   "bird": "Pyrrhula pyrrhula",
+   "fact": "song1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "There are fluted whistles in the song, and people often describe it as mournful.",
+   "key_sha256": "cc2610aac56494870ef9c830180f546b34229ba715fd8210c50b063a57dcf14a",
+   "note": "The grounds say the song \"contains fluted whistles […]\\\"\". The hedge \"often\" is kept.",
+   "rests_on": [
+    "wp:Description/p1/s5"
+   ]
+  },
+  {
+   "bird": "Pyrrhula pyrrhula",
+   "fact": "map4w",
+   "kind": "say",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "a ruling of the map’s owner (7 Dec 2026): for a book’s “Siberia” Russia in Asia is filled, whole",
+   "key_sha256": "8cc983aed50e7b034bf459d1a179f490a10a5225d2a5c4ecf6ea0fd27aaf3a4c",
+   "note": "The grounds give only the book's words \"in Siberia\", said of a large race \"migrating southward in winter\". They do not show the ruling of 7 Dec 2026, so they cannot carry it, and Siberia is not plainly the whole of Russia in Asia.",
+   "rests_on": [
+    "range3"
+   ]
+  },
+  {
+   "bird": "Pyrrhula pyrrhula",
+   "fact": "which",
+   "kind": "say",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "Scotland is filled whole, though the book calls the bird rather more local there. Northern Europe, Eastern Europe and Russia in Asia are filled whole for the large race that the book tells apart from “our smaller bird”. The countries south of the Baltic and west of Central Russia, where the book puts that smaller bird, are named only by where they lie and are not drawn; “About this map” lists every place the book names that the map leaves out.",
+   "key_sha256": "7412949ab0672f2d70a752bc39d7cf7e5b0b89171a6e2cde8f0e806138629187",
+   "note": "Scotland (\"rather more local\"), the large race in Northern Europe, Eastern Europe and Russia in Asia, and the countries south of the Baltic being undrawn all match the legend and the \"not drawn\" list. But the grounds do not show a section called \"About this map\". Also, a filled Eastern Europe may already hold some countries south of the Baltic, so \"not drawn\" is unclear.",
+   "rests_on": [
+    "range1",
+    "range3"
+   ]
+  },
+  {
+   "bird": "Pyrrhula pyrrhula",
+   "fact": "rng1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Most of Europe is its breeding ground, and so are the temperate parts of Asia.",
+   "key_sha256": "9a539c995b1aa8351e821d03e7307d0acaa18bc698dd2af6cc2a8a73ed129b7f",
+   "note": "The grounds say it \"breeds across most […]\". The line says the same.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s1"
+   ]
+  },
+  {
+   "bird": "Pyrrhula pyrrhula",
+   "fact": "rng1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It mainly stays in the same area all year, but many birds of the north fly further south for the winter.",
+   "key_sha256": "941bc96d8a5b7f48a916b29649360ebda4914d54a8c0563ffdba487b8f55979b",
+   "note": "The grounds say it \"is mainly […]\". The hedges \"mainly\" and \"many\" are kept.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s2"
+   ]
+  },
+  {
+   "bird": "Pyrrhula pyrrhula",
+   "fact": "rng2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1899 book says a large and brilliant race is found in Northern and Eastern Europe and in Siberia, and migrates southward in winter.",
+   "key_sha256": "90aded4e55251e97143e4bcfa76846a4ee91dd03a4959e8c8523dfaaaa2612b4",
+   "note": "The book (Saunders, 1899) says 'In Northern and Eastern Europe and in Siberia, migrating southward in winter, is found a large and brilliant race'. The line keeps this faithfully.",
+   "rests_on": [
+    "range3"
+   ]
+  },
+  {
+   "bird": "Pyrrhula pyrrhula",
+   "fact": "rng2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "“Our smaller bird”, the book goes on, lives in the countries south of the Baltic and west of Central Russia, and in Italy reaches Naples and Sicily.",
+   "key_sha256": "0eff0a5ebc06de170fdd3cd5932d135e41eff16b2d0ebafe9a764d0cab86499a",
+   "note": "The book says 'our smaller bird inhabits the countries south of the Baltic and west of Central Russia ... while in Italy it reaches Naples and Sicily'. Leaving out the Spanish limit is no fault.",
+   "rests_on": [
+    "range3"
+   ]
+  },
+  {
+   "bird": "Pyrrhula pyrrhula",
+   "fact": "con1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Since the 1970s there have been fewer bullfinches in the UK, because orchards and woodlands have been lost.",
+   "key_sha256": "15e46c2a7386bed85b7796366e4e6a512129552f373b9c03b0bc5f50b226e201",
+   "note": "'Populations in the […]' carries both the decline and the reason.",
+   "rests_on": [
+    "wp:Food_and_feeding/p1/s2"
+   ]
+  },
+  {
+   "bird": "Pyrrhula pyrrhula",
+   "fact": "con2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1899 book says that it was then increasing in the south of Ireland, and had of late years spread to some of the Hebrides.",
+   "key_sha256": "1e287bfffc3eb5b86dfddc9d5f6f6a5b974cb78d3f7f938ce44ee345dbe26c1b",
+   "note": "The book says 'in the south is increasing' of Ireland, and 'it has of late years spread to some of the Hebrides'. The year 1899 matches the source.",
+   "rests_on": [
+    "range2",
+    "range1"
+   ]
+  },
+  {
+   "bird": "Pyrrhula pyrrhula",
+   "fact": "ff1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "People can teach a tamed bullfinch to repeat a particular melody.",
+   "key_sha256": "f5cb813b91a83b2895ef772f0893b3d1f88eb5c267ba79ae5d68423f293106a3",
+   "note": "'Tamed bullfinches can […].' Saying 'a particular melody' is plainer wording that adds nothing.",
+   "rests_on": [
+    "wp:Description/p1/s9"
+   ]
+  },
+  {
+   "bird": "Pyrrhula pyrrhula",
+   "fact": "ff2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In Shropshire, in England, it has a name of its own: the plum bird.",
+   "key_sha256": "a9d041fae975e6fd0bd10067fdc42ee43f09c6546900e0786e2628099c4c5568",
+   "note": "'(English regional, Shropshire […])' gives the regional English name. The line's 'in England' follows from 'English regional'.",
+   "rests_on": [
+    "wp:lead/p1/s2"
+   ]
+  },
+  {
+   "bird": "Pyrrhula pyrrhula",
+   "fact": "ff3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1899 book says that a charge of shot fired into the tender branches of a fruit tree does far more damage than the bird itself.",
+   "key_sha256": "faea283ddf159fce527f386c00e2679b230eee7d9c1201bbb716c5ffdde66805",
+   "note": "The book says 'a charge of shot fired into the tender branches of a fruit-tree does far more damage than the depredations of the bird'. The line drops only the 'in any case' framing.",
+   "rests_on": [
+    "food3"
+   ]
+  },
+  {
+   "bird": "Pyrrhula pyrrhula",
+   "fact": "nam1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its fuller names are Eurasian bullfinch and common bullfinch. In English-speaking Europe it is simply the bullfinch, for it was the first bird to carry that name.",
+   "key_sha256": "55c998b6baed6f81d87729bf96a429b2a69f6405356bc169a8498abe9478874d",
+   "note": "The grounds give 'The Eurasian bullfinch […]' and 'known simply as […]'. 'First' is a plain word for 'original'.",
+   "rests_on": [
+    "wp:lead/p1/s1",
+    "wp:lead/p1/s2"
+   ]
+  },
+  {
+   "bird": "Pyrrhula pyrrhula",
+   "fact": "nam2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Linnaeus described it in 1758 under the name Loxia pyrrhula. Today its genus is Pyrrhula, which the French zoologist Brisson set up in 1760.",
+   "key_sha256": "4810ce85dc8ae165ce95ce18d1ba7978b304680e56d08ce88cf4834c4769a850",
+   "note": "The grounds say 'described in 1758 […] ... Loxia pyrrhula' and 'genus Pyrrhula that […]'.",
+   "rests_on": [
+    "wp:Taxonomy_and_systematics/p1/s1",
+    "wp:Taxonomy_and_systematics/p1/s2"
+   ]
+  },
+  {
+   "bird": "Pyrrhula pyrrhula",
+   "fact": "nam3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Pyrrhula is Latin and goes back to a Greek name for a flame-coloured bird, made from the Greek word for fire. Aristotle mentions that bird as one that eats worms.",
+   "key_sha256": "ceeb96a75f3489fcdefe2372f83a8425e4f87099afdac7d5857047aab0216705",
+   "note": "The grounds say the Latin pyrrhula 'comes from […]', a 'worm eating bird' mentioned by Aristotle. The line compresses the chain through 'flame-coloured' to 'fire' but adds nothing.",
+   "rests_on": [
+    "wp:Taxonomy_and_systematics/p1/s3"
+   ]
+  },
+  {
+   "bird": "Pyrrhula pyrrhula",
+   "fact": "nam3b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Conrad Gessner, a Swiss naturalist, used pyrrhula as the bullfinch’s Latin name as early as 1555.",
+   "key_sha256": "1ffda6accd2ec8ff99d68bf5b091d922fa2da848566e7b6c0c97f0358a957e33",
+   "note": "Grounds: \"had been used […]\". \"As early as 1555\" only stresses that date and does not claim it was the first use.",
+   "rests_on": [
+    "wp:Taxonomy_and_systematics/p1/s4"
+   ]
+  },
+  {
+   "bird": "Pyrrhula pyrrhula",
+   "fact": "note-1",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "Both are an 1899 book’s measures, given there in inches.",
+   "key_sha256": "e0e186e588ae786b60619bc66bfae6fa5767ffaa59207c03abb6e19e9ff7727e",
+   "note": "The book gives \"Length 6 in.\" and \"wing 3·25 in.\" (Saunders, 1899). These convert to 15.2 cm and 8.3 cm, so both are the book's measures, given in inches.",
+   "rests_on": [
+    "number1",
+    "number2"
+   ]
+  },
+  {
+   "bird": "Pyrrhula pyrrhula",
+   "fact": "note-2",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The two words are an 1899 book’s.",
+   "key_sha256": "032e8f22f1f0c1026772b72d355a6beebae33e144ddfc572c6f61b380823cd3c",
+   "note": "Both words stand in the 1899 book's text: \"seeds softened by the parent … the seeds of such weeds\" and \"the berries of the rowan-tree, dog-rose, hawthorn\".",
+   "rests_on": [
+    "food2",
+    "food2"
+   ]
+  },
+  {
+   "bird": "Pyrrhula pyrrhula",
+   "fact": "note-3",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “some of the Hebrides—especially to the south-eastern part of Skye, but to the Orkneys and Shetlands it is a rare visitor”, and the map does not draw it: no area of the map’s set has any of these names; to the Orkneys and Shetlands the book has the bird come only as a rare visitor.",
+   "key_sha256": "f4c1a594fda1b3a68464f9a9f6160d797218972394bcc0b65ef09c061669d139",
+   "note": "Hebrides, Skye, Orkneys and Shetlands are island groups or islands, not names of map areas as the page lists them. The book says \"to the Orkneys and Shetlands it is a rare visitor\".",
+   "rests_on": [
+    "range1"
+   ]
+  },
+  {
+   "bird": "Pyrrhula pyrrhula",
+   "fact": "note-4",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “has been taken in Yorkshire”, and the map does not draw it: no area of the map’s set has that name; the book says only that the large race, freely imported, has been taken there.",
+   "key_sha256": "63c2ed123ef8baf29d6aef54c8edb9178fac8a9820dd8ee266b525dd81442f62",
+   "note": "The book says the large race \"has been freely imported and has been taken in Yorkshire\". Yorkshire is not a map area.",
+   "rests_on": [
+    "range3"
+   ]
+  },
+  {
+   "bird": "Pyrrhula pyrrhula",
+   "fact": "note-5",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “the countries south of the Baltic and west of Central Russia, as far as the northern portions of the Spanish Peninsula”, and the map does not draw it: directions and a limit (“south of”, “west of”, “as far as”): the book names these countries only by where they lie, and the Spanish Peninsula only as the far end of the range.",
+   "key_sha256": "cc96c5dde82b839633e6c4ed4d53d505bc173376d42fbf25a927afc910f2bbf9",
+   "note": "The words \"south of the Baltic and west of Central Russia, as far as the northern portions of the Spanish Peninsula\" are directions and a limit, so no area is named to be filled.",
+   "rests_on": [
+    "range3"
+   ]
+  },
+  {
+   "bird": "Pyrrhula pyrrhula",
+   "fact": "note-6",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “Naples and Sicily”, and the map does not draw it: limits (“reaches”): the book says how far the bird goes in Italy; Naples is a city, and Sicily is named only as a far end.",
+   "key_sha256": "5bde0ae2e6730a0b762ade6fd9903dbdb2c6593a06353db489ff00494ad433c0",
+   "note": "\"In Italy it reaches Naples and Sicily\" is a limit (\"reaches\"). Naples is a city and Sicily is named as the far end.",
+   "rests_on": [
+    "range3"
+   ]
+  },
+  {
+   "bird": "Pyrrhula pyrrhula",
+   "fact": "note-7",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “wandering occasionally to several islands in the Mediterranean, and even to Algeria”, and the map does not draw it: the book has the bird only wander there occasionally: a straggler’s places are not filled.",
+   "key_sha256": "1eb340f7ff283f60b0126e948ad48508485a006ecd73ab2231f42bb3065fe7ef",
+   "note": "The book says \"wandering occasionally to several islands in the Mediterranean, and even to Algeria\", which describes a straggler, so these places are not filled.",
+   "rests_on": [
+    "range3"
+   ]
+  },
+  {
+   "bird": "Pyrrhula pyrrhula",
+   "fact": "note-8",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The map is filled from a book of 1899 alone. Italy is drawn as its main part; Sicily, which the book names as a far end of the range there, is left plain. Russia in Asia stands for the book’s “Siberia”, by a ruling of the map’s owner. The first line below is Wikipedia’s; the map does not fill Europe or Asia for it. Of Europe it shows only the lands filled for the book’s words, and of Asia only Russia’s part. The countries south of the Baltic and west of Central Russia, named in the last line below, are not drawn.",
+   "key_sha256": "1607d017f101103cf101760fc3af324033c790b154b9b586b9bfddb228b8cbed",
+   "note": "The map's Lives list (England, Wales, Scotland, Ireland, Northern Ireland, Northern Europe, Eastern Europe, Russia in Asia, Italy main part) matches the book's lines and the 7 Dec 2026 Siberia ruling. Wikipedia's \"most of Europe […]\" is not filled, and the countries south of the Baltic are left undrawn, as the note says.",
+   "rests_on": [
+    "range1",
+    "range2",
+    "range3",
+    "range3",
+    "range3",
+    "range3",
+    "range3",
+    "range3",
+    "wp:Distribution_and_habitat/p1/s1",
+    "range3",
+    "range3"
+   ]
+  },
+  {
+   "bird": "Pyrrhula pyrrhula",
+   "fact": "map-1",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “England” (a subunit of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “Throughout suitable localities in England and Wales the Bullfinch is generally distributed, especially on dry, sandy soils; and, although rather more local in Scotland”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "ee960a55b3fd271abc67a614b1d59c5e5812ed6e0d54130503a33de04694837d",
+   "note": "The book says \"Throughout suitable localities in England and Wales the Bullfinch is generally distributed\". This names England as a place where the bird is found, which carries the fill under Lives.",
+   "rests_on": [
+    "range1"
+   ]
+  },
+  {
+   "bird": "Pyrrhula pyrrhula",
+   "fact": "map-2",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Wales” (a subunit of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “Throughout suitable localities in England and Wales the Bullfinch is generally distributed, especially on dry, sandy soils; and, although rather more local in Scotland”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "513b7dfa668bfa8ed9ffd10b9b2c61ea407c9f02daf428848f5ebec4d4fd45e5",
+   "note": "The book says \"Throughout suitable localities in England and Wales the Bullfinch is generally distributed\", so the bird is found in Wales.",
+   "rests_on": [
+    "range1"
+   ]
+  },
+  {
+   "bird": "Pyrrhula pyrrhula",
+   "fact": "map-3",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Scotland” (a subunit of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “Throughout suitable localities in England and Wales the Bullfinch is generally distributed, especially on dry, sandy soils; and, although rather more local in Scotland”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "bf3ac78ba089ed004abc42d134d4be2f72a2a5123f02c1ee2eea30f6b906015f",
+   "note": "\"Although rather more local in Scotland\", and it has spread to the Hebrides: the bird is present in Scotland, though more local. Scotland is named.",
+   "rests_on": [
+    "range1"
+   ]
+  },
+  {
+   "bird": "Pyrrhula pyrrhula",
+   "fact": "map-4",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Ireland” (a country of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “In Ireland it is common”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "717d221c8f5f2975bb45c107ebb40730f99f3dd88113c8fcf03f3c7b86ca87c4",
+   "note": "\"In Ireland it is common, except in treeless districts\". The book's Ireland is the whole island, which holds the country Ireland.",
+   "rests_on": [
+    "range2"
+   ]
+  },
+  {
+   "bird": "Pyrrhula pyrrhula",
+   "fact": "map-5",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Northern Ireland” (a subunit of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “In Ireland it is common”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "5814caf8813f6ca118f9b57b7479849a8b8b15eb5a662290e55c761dd67f663c",
+   "note": "In 1899 \"Ireland\" names the whole island, which holds Northern Ireland, and the book says it is common there. The book does not single out the north, so only part of the area is meant, which the rule allows.",
+   "rests_on": [
+    "range2"
+   ]
+  },
+  {
+   "bird": "Pyrrhula pyrrhula",
+   "fact": "map-6",
+   "kind": "map",
+   "round": "601",
+   "verdict": "false",
+   "line": "On the map the area “Northern Europe” (a subregion of the map’s set; it holds: Åland, Denmark, Estonia, Finland, Faroe Islands, United Kingdom, Guernsey, Isle of Man, Ireland, Iceland, Jersey, Lithuania, Latvia, Norway, Sweden) is filled whole and listed under “Lives”, for these words of the book: “In Northern and Eastern Europe and in Siberia, migrating southward in winter, is found a large and brilliant race”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "536d32230b04699b6318d26a9a56c7c1eb137cc1bffe2f2744bec0f00a9d6105",
+   "note": "The area holds the United Kingdom, Ireland, Iceland and the Faroes. The book sets Britain apart (\"our smaller bird\"; the large race only \"taken in Yorkshire\"), and its \"Northern Europe\" does not plainly cover Iceland or the Faroes.",
+   "rests_on": [
+    "range3"
+   ]
+  },
+  {
+   "bird": "Pyrrhula pyrrhula",
+   "fact": "map-7",
+   "kind": "map",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "On the map the area “Eastern Europe” (a subregion of the map’s set; it holds: Bulgaria, Belarus, Czech Republic, Hungary, Moldova, Poland, Romania, Russia (in Europe), Kaliningrad, Slovakia, Ukraine) is filled whole and listed under “Lives”, for these words of the book: “In Northern and Eastern Europe and in Siberia, migrating southward in winter, is found a large and brilliant race”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "68b2ee016c8b939a6f6834bc70401017007841a472598e99c48dc02850df3b4f",
+   "note": "\"In Northern and Eastern Europe ... is found a large and brilliant race\". It is unclear whether the book's \"Eastern Europe\" covers every land of the area, such as Bulgaria, Hungary or the Czech Republic.",
+   "rests_on": [
+    "range3"
+   ]
+  },
+  {
+   "bird": "Pyrrhula pyrrhula",
+   "fact": "map-8",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Russia (in Asia)” (a subunit of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “in Siberia”. The legend’s word rests on: a ruling of the map’s owner (7 Dec 2026): for a book’s “Siberia” Russia in Asia is filled, whole. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "05e1bef3c6f18486dee2a16fdc81ed330090173905dee17744cdaf03b81533f5",
+   "note": "The book says the race \"is found\" \"in Siberia\", and the ruling of 7 Dec 2026 fills Russia (in Asia) whole for a book's \"Siberia\".",
+   "rests_on": [
+    "range3"
+   ]
+  },
+  {
+   "bird": "Pyrrhula pyrrhula",
+   "fact": "map-9",
+   "kind": "map",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "On the map the area “Italy (main part)” (a subunit of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “in Italy it reaches Naples and Sicily”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "52441c588d6b18945941aa99f1abba43953e662f94e594e9a7fd8f1d0f3f9008",
+   "note": "\"While in Italy it reaches Naples and Sicily\" implies the bird is in Italy, but it is worded as a limit (\"reaches\"), and the page's rule does not fill a limit.",
+   "rests_on": [
+    "range3"
+   ]
+  },
+  {
+   "bird": "Pyrrhula pyrrhula",
+   "fact": "label-1",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "The bud eater",
+   "key_sha256": "ef47c2eee03722e2eda6cc3a9c3dd0fec6757ca4dd09ca60254d67eb782d9364",
+   "note": "The page says \"Seeds are its main food, and so are the buds of fruit trees\", and the 1899 book tells of damage to young buds. \"Bud eater\" claims no more than that.",
+   "rests_on": [
+    "wp:Food_and_feeding/p1/s1",
+    "wp:Food_and_feeding/p1/s1",
+    "food1",
+    "food3"
+   ]
+  },
+  {
+   "bird": "Pyrrhula pyrrhula",
+   "fact": "label-2",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "How long, in an 1899 book",
+   "key_sha256": "423d29d712c15230d5c09495a9a6a07d320066229de213b042d782cb279704ea",
+   "note": "\"Length 6 in.\" comes from Saunders, An Illustrated Manual of British Birds, 1899. 6 in is 15.24 cm, so 15.2 cm matches.",
+   "rests_on": [
+    "number1"
+   ]
+  },
+  {
+   "bird": "Pyrrhula pyrrhula",
+   "fact": "label-3",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wings spread",
+   "key_sha256": "4fcd91f1a7731b37897b7e52111970f50aadec6a43f6cac05759d4dada4999b8",
+   "note": "Wikidata gives 'wingspan: 0.26 metre', and 'Wings spread' names that wingspan plainly.",
+   "rests_on": [
+    "wd:P2050"
+   ]
+  },
+  {
+   "bird": "Pyrrhula pyrrhula",
+   "fact": "label-4",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wikidata’s figure.",
+   "key_sha256": "6ca2135505ae42663532641ea7c90b23bb605da302cb1840ccae811ce75683ea",
+   "note": "The 0.26 m is stated in Wikidata's item Q25382, so 'Wikidata’s figure' is right.",
+   "rests_on": [
+    "wd:P2050"
+   ]
+  },
+  {
+   "bird": "Pyrrhula pyrrhula",
+   "fact": "label-5",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "How heavy, a grown bird",
+   "key_sha256": "ea3f2a17882d7f827042bc63ff2e65396c3993e325b25ae2a06b9b5b902003d0",
+   "note": "Wikidata marks the 31 gram mass with the role 'adult weight', which 'a grown bird' carries.",
+   "rests_on": [
+    "wd:P2067:2"
+   ]
+  },
+  {
+   "bird": "Pyrrhula pyrrhula",
+   "fact": "label-6",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wikidata’s figure.",
+   "key_sha256": "298446594ad9ebe636468628c2413b34f3e754a429a8acaee7a0dd4c15ea6550",
+   "note": "The 31 g is Wikidata's statement 'mass: 31 gram'.",
+   "rests_on": [
+    "wd:P2067:2"
+   ]
+  },
+  {
+   "bird": "Pyrrhula pyrrhula",
+   "fact": "label-7",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its length",
+   "key_sha256": "c5e2d4bec103e494facd12b5c32db0b99c3d39bd04ac902c6e28c4e0272ce0c4",
+   "note": "Saunders 1899 gives 'Length 6 in.', which is 15.24 cm, shown as 15.2 cm; 'Its length' names it rightly.",
+   "rests_on": [
+    "number1"
+   ]
+  },
+  {
+   "bird": "Pyrrhula pyrrhula",
+   "fact": "label-8",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its wing",
+   "key_sha256": "b11452055b74d0b9b25aba25d4e675b7b92c0b9ecd43831f836b50804a3467fc",
+   "note": "Saunders gives 'wing 3·25 in.', which is about 8.26 cm, shown as 8.3 cm; 'Its wing' names the wing, not the wingspan.",
+   "rests_on": [
+    "number2"
+   ]
+  },
+  {
+   "bird": "Pyrrhula pyrrhula",
+   "fact": "label-9",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Size and look",
+   "key_sha256": "83e0887de66851e7e3cb7342950383c4fadd849b66ac01561adf76eccdd9017b",
+   "note": "Under the title stand the length, wingspan, weight and wing figures and the lines on plumage and bill, so 'Size and look' covers what is there.",
+   "rests_on": [
+    "number1",
+    "wd:P2050",
+    "wd:P2067:2",
+    "number2",
+    "wp:lead/p1/s1",
+    "wp:Description/p1/s1",
+    "wp:Description/p1/s2",
+    "wp:Description/p1/s2",
+    "wp:Description/p1/s3"
+   ]
+  },
+  {
+   "bird": "Pyrrhula pyrrhula",
+   "fact": "label-10",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Days the eggs are sat on",
+   "key_sha256": "8e25c2b617192f518de12d75506d8e1d5b9e0d41a2af175b288f2d4522c36bb5",
+   "note": "Wikidata gives 'egg incubation period: 15 day', and 'Days the eggs are sat on' is a plain wording of incubation.",
+   "rests_on": [
+    "wd:P7770"
+   ]
+  },
+  {
+   "bird": "Pyrrhula pyrrhula",
+   "fact": "label-11",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wikidata’s figure.",
+   "key_sha256": "526667b3f3f58a8c28b3257804adcbd1e7f237773f86c230d2ed0fb297b929fb",
+   "note": "The 15 days is Wikidata's statement, with the British Trust for Ornithology as its source.",
+   "rests_on": [
+    "wd:P7770"
+   ]
+  },
+  {
+   "bird": "Pyrrhula pyrrhula",
+   "fact": "label-12",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the game card, the nest is:",
+   "key_sha256": "8014e804355ab4ce8bb53d256a0ee133fa4ed4fafc17e5fcff0ecdfb0d6853fc",
+   "note": "The game card prints 'nest: bowl', and the label introduces exactly that.",
+   "rests_on": [
+    "card:nest"
+   ]
+  },
+  {
+   "bird": "Pyrrhula pyrrhula",
+   "fact": "label-13",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Behaviour and voice",
+   "key_sha256": "83db892b70738ed9d35a1485e98249ca70dd78b7510a66d0accddc336748e51b",
+   "note": "The title stands over the flocking sentence (\"does not form […]\"), which is behaviour, and over the call and song sentences (\"melancholy whistled peeu […]\", \"soft wheou\", \"weak, scratchy warbling\", \"fluted whistles\"), which are voice. It claims nothing more than these grounds.",
+   "rests_on": [
+    "wp:Behaviour_and_ecology/p1/s1",
+    "wp:Description/p1/s6",
+    "voice1",
+    "wp:Description/p1/s8",
+    "wp:Description/p1/s7",
+    "wp:Description/p1/s5"
+   ]
+  },
+  {
+   "bird": "Pyrrhula pyrrhula",
+   "fact": "map4w",
+   "kind": "say",
+   "round": "602",
+   "verdict": "true",
+   "line": "the book’s word is “Siberia”; the map fills Russia in Asia whole for it, as the map’s owner ruled on 7 Dec 2026",
+   "key_sha256": "43921b6894b01be5259bf3154ac02b0e96a07ef30ba7ef5671b9a718b2f67624",
+   "note": "The book's words are \"in Siberia … is found a large and brilliant race\", so its word is indeed \"Siberia\". The grounds do not show the owner's ruling of 7 Dec 2026, so that part is taken as the page's own rule and not a claim of the source.",
+   "rests_on": [
+    "range3"
+   ]
+  },
+  {
+   "bird": "Pyrrhula pyrrhula",
+   "fact": "which",
+   "kind": "say",
+   "round": "602",
+   "verdict": "true",
+   "line": "Scotland is filled whole, though the book calls the bird rather more local there. Russia in Asia is filled for the large race that the book finds in Siberia. Northern and Eastern Europe, where the book finds that race too, and the countries south of the Baltic and west of Central Russia, where it puts “our smaller bird”, are not drawn.",
+   "key_sha256": "2c51e117ad1c039a960cc756dde3c933e6946868d444e8bda71a3f4e4bfede05",
+   "note": "The legend fills Scotland on \"although rather more local in Scotland\" and fills Russia (in Asia) on \"in Siberia\", where the book puts the large race. The map lists \"In Northern and Eastern Europe\" and \"the countries south of the Baltic and west of Central Russia\" (where \"our smaller bird inhabits\") as named but not drawn.",
+   "rests_on": [
+    "range1",
+    "range3"
+   ]
+  },
+  {
+   "bird": "Pyrrhula pyrrhula",
+   "fact": "note-4",
+   "kind": "note",
+   "round": "602",
+   "verdict": "true",
+   "line": "The book names “In Northern and Eastern Europe”, and the map does not draw it: two parts of a continent, told by directions; the book does not name the lands it means by them.",
+   "key_sha256": "6733e816161a0572b6b50c0abcdcdaa2929a4c9450f98730f4e1fb8e3b45f501",
+   "note": "The book says only \"In Northern and Eastern Europe\", which are parts of a continent given by direction, and names no lands within them. The map lists it as \"Named in the book, not drawn\".",
+   "rests_on": [
+    "range3"
+   ]
+  },
+  {
+   "bird": "Pyrrhula pyrrhula",
+   "fact": "note-9",
+   "kind": "note",
+   "round": "602",
+   "verdict": "true",
+   "line": "The map is filled from a book of 1899 alone. Russia in Asia stands for the book’s “Siberia”, by a ruling of the map’s owner. Italy is drawn as its main part; Sicily, which the book names as a far end of the range there, is left plain. The book’s Northern and Eastern Europe, and its countries south of the Baltic and west of Central Russia, are named in the last two lines below and are not drawn. The first line below is Wikipedia’s; the map does not fill Europe or Asia for it.",
+   "key_sha256": "7d108893c523db0f2f1a10f1932394013be3380b2b8f1d625ba1d4de3bbc1c3c",
+   "note": "Every filled area (England, Wales, Scotland, Ireland, Northern Ireland, Russia in Asia, Italy main part) rests on the 1899 book. \"In Italy it reaches Naples and Sicily\" makes Sicily a far end, and it is listed as not drawn. The last two lines below are the book's lines on Northern and Eastern Europe and on the countries south of the Baltic, and the first line, \"breeds across most […]\", is Wikipedia's and fills nothing.",
+   "rests_on": [
+    "range1",
+    "range2",
+    "range3",
+    "range3",
+    "range3",
+    "range3",
+    "range3",
+    "range3",
+    "wp:Distribution_and_habitat/p1/s1",
+    "range3",
+    "range3"
+   ]
+  },
+  {
+   "bird": "Pyrrhula pyrrhula",
+   "fact": "map-6",
+   "kind": "map",
+   "round": "602",
+   "verdict": "true",
+   "line": "On the map the area “Russia (in Asia)” (a subunit of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “in Siberia”. The legend’s word rests on: the book’s word is “Siberia”; the map fills Russia in Asia whole for it, as the map’s owner ruled on 7 Dec 2026. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "d6a5a74a2b8c748b20dc1163963c5e4cf90a1d5e90272c2c14f7101603b35507",
+   "note": "The book says that \"in Siberia … is found a large and brilliant race\", so it places the bird there. Siberia is not itself the name of Russia in Asia, but by the stated ruling of 7 Dec 2026 it fills that area whole; the book means only a part of it, which is no fault under the rule.",
+   "rests_on": [
+    "range3"
+   ]
+  },
+  {
+   "bird": "Pyrrhula pyrrhula",
+   "fact": "map-7",
+   "kind": "map",
+   "round": "602",
+   "verdict": "true",
+   "line": "On the map the area “Italy (main part)” (a subunit of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “in Italy”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "2557fe3e74b86d068e051be6e88d146493457035897f4ad8a897bdfa46b49861",
+   "note": "\"while in Italy it reaches Naples and Sicily\" says the smaller bird is found in Italy as far south as Naples, which carries \"Lives\" for Italy. The book may mean only part of the main part, which is no fault under the rule. Naples and Sicily are limits and are rightly not used as fill.",
+   "rests_on": [
+    "range3"
+   ]
+  },
+  {
+   "bird": "Pyrrhula pyrrhula",
+   "fact": "note-1",
+   "kind": "note",
+   "round": "603",
+   "verdict": "true",
+   "line": "Both are an 1899 book’s measures. In its own units: length 6 inches, wing 3·25 inches.",
+   "key_sha256": "d9dfe13a2078d488bfb514d02981d9c491c07c5f807183dde5068ad88a3cbe94",
+   "note": "The book gives \"Length 6 in.\" and \"wing 3·25 in.\" (Saunders, 1899, p. 196). These convert to the page's 15.2 cm and 8.3 cm, and both come from the same 1899 book.",
+   "rests_on": [
+    "number1",
+    "number2"
+   ]
+  },
+  {
+   "bird": "Pyrrhula pyrrhula",
+   "fact": "note-9",
+   "kind": "note",
+   "round": "603",
+   "verdict": "true",
+   "line": "The map is filled from a book of 1899 alone. Each land is filled whole though the book says less: only suitable places in England and Wales, a more local bird in Scotland, and in Ireland not the treeless districts. Italy is drawn as its main part; the book says only how far the bird reaches there, and Sicily, a far end of that reach, is left plain. Russia in Asia stands for the book’s “Siberia”, by a ruling of the map’s owner. The book’s Northern and Eastern Europe, and its countries south of the Baltic and west of Central Russia, are named in the last two lines below and are not drawn. The first line below is Wikipedia’s; the map does not fill Europe or Asia for it.",
+   "key_sha256": "a34facec66536f4d9fe1bdefcf64b0c8fab6bfc73d650946213472613e1e3bfe",
+   "note": "The map fills only from Saunders 1899. The note's limits match the book: \"Throughout suitable localities in England and Wales\", \"rather more local in Scotland\", \"common, except in treeless districts\" and \"in Italy it reaches Naples and Sicily\". Sicily, Northern and Eastern Europe and the countries south of the Baltic are listed as not drawn, \"Siberia\" is filled as Russia in Asia by the ruling of 7 Dec 2026, and Wikipedia's \"most of Europe […]\" is not filled.",
+   "rests_on": [
+    "range1",
+    "range2",
+    "range3",
+    "range3",
+    "range3",
+    "range3",
+    "range3",
+    "range3",
+    "wp:Distribution_and_habitat/p1/s1",
+    "range3",
+    "range3"
+   ]
+  }
+ ]
+}

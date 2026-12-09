@@ -1,0 +1,26 @@
+{
+ "bird": "Serinus serinus",
+ "files": {
+  "sections/wikipedia/European_serin.html": {
+   "url": "https://en.wikipedia.org/wiki/European_serin",
+   "fetched": "2026-12-07T12:43:16Z",
+   "bytes": 144010,
+   "sha256": "f30f9d3c09c70de2d7dd66cba932583e6c5200c7cdaf0875d5caa739f59182f7",
+   "licence": "CC BY-SA 4.0"
+  },
+  "sections/wikidata/Q271807.json": {
+   "url": "https://www.wikidata.org/wiki/Special:EntityData/Q271807.json",
+   "fetched": "2026-12-05T05:45:56Z",
+   "bytes": 182455,
+   "sha256": "5dcf979558ab237dcbac6b43d8693331f23de1f4411b69187ea54afb21b28422",
+   "licence": "CC0 1.0"
+  },
+  "sections/wikidata/Q271807.html": {
+   "url": "https://www.wikidata.org/wiki/Q271807",
+   "fetched": "2026-12-07T12:43:57Z",
+   "bytes": 660204,
+   "sha256": "36cf1bbd547f6b5c3184f41ce10f99bedfcd019005b15f208210625b1df6ac0b",
+   "licence": "CC0 1.0"
+  }
+ }
+}

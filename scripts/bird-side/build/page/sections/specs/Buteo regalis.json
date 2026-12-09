@@ -1,0 +1,1013 @@
+{
+ "bird": "Buteo regalis",
+ "slug": "ferruginous-hawk",
+ "name": "Ferruginous Hawk",
+ "sources": {
+  "wikipedia": "Ferruginous_hawk",
+  "wikidata": "Q1072109"
+ },
+ "why": [
+  "The article opens its description with the bird’s size: no buteo of North America is larger, and people often take it for an eagle. So the lead is that mistake, with the length and the wings on one ruler; the book of 1853–55 says the same of its size in its first words.",
+  "The book has no picture and no measure that can stand as a figure, so the numbers are the article’s: the weights of the two sexes and three counts of pairs, each on a ruler. The book gives the page what a doctor saw in California around 1851: the long watch from a stone, the mice, and a nest hidden in mistletoe."
+ ],
+ "parts": [
+  {
+   "part": "lead",
+   "title": "The hawk taken for an eagle",
+   "tiles": [
+    {
+     "line": {
+      "id": "lead1",
+      "say": "This is North America’s largest buteo hawk. People often take it for an eagle, for its size, build and behaviour.",
+      "on": [
+       "wp:Description/p1/s1",
+       "wp:lead/p1/s1"
+      ]
+     },
+     "big": true,
+     "more": {
+      "id": "lead1b",
+      "say": "A book of 1853–55 counts it among North America’s largest and most handsomely plumaged birds of prey.",
+      "on": [
+       "habits1"
+      ]
+     }
+    },
+    {
+     "figs": [
+      {
+       "kicker": "How long",
+       "stat": {
+        "id": "len",
+        "fig": "51–71",
+        "unit": "cm",
+        "as": "51 to 71 cm",
+        "on": [
+         "wp:Description/p1/s5"
+        ]
+       }
+      },
+      {
+       "kicker": "Wings spread",
+       "stat": {
+        "id": "span",
+        "fig": "122–158",
+        "unit": "cm",
+        "as": "122 to 158 cm",
+        "on": [
+         "wp:Description/p1/s5"
+        ]
+       }
+      },
+      {
+       "kicker": "How heavy",
+       "stat": {
+        "id": "weight",
+        "fig": "907–2,268",
+        "unit": "g",
+        "as": "907 to 2,268 g",
+        "on": [
+         "wp:Description/p1/s5"
+        ]
+       }
+      }
+     ]
+    },
+    {
+     "ruler": {
+      "rows": [
+       {
+        "of": "len",
+        "label": "Its length"
+       },
+       {
+        "of": "span",
+        "label": "Its wings, spread",
+        "kind": "span"
+       }
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "size",
+   "title": "Size and look",
+   "tiles": [
+    {
+     "ruler": {
+      "rows": [
+       {
+        "label": "Males in the north, on average",
+        "stat": {
+         "id": "w-mn",
+         "fig": "1,163",
+         "unit": "g",
+         "as": "1,163 g",
+         "on": [
+          "wp:Description/p1/s8"
+         ]
+        }
+       },
+       {
+        "label": "Females in the north, on average",
+        "other": true,
+        "stat": {
+         "id": "w-fn",
+         "fig": "1,776",
+         "unit": "g",
+         "as": "1,776 g",
+         "on": [
+          "wp:Description/p1/s8"
+         ]
+        }
+       }
+      ],
+      "note": "North: the north of its breeding range."
+     }
+    },
+    {
+     "line": {
+      "id": "look1",
+      "say": "Perched, it shows a white breast, dark legs and a white head with a dark streak behind the eye. Its back is rusty brown.",
+      "on": [
+       "wp:Identification/p1/s3",
+       "wp:Identification/p1/s4",
+       "wp:Identification/p1/s5"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "look2",
+      "say": "Its legs are feathered down to the toes. Only one other hawk has that, the rough-legged hawk; so has the golden eagle.",
+      "on": [
+       "wp:Identification/p2/s10",
+       "wp:Identification/p2/s11",
+       "wp:Description/p2/s2",
+       "wp:lead/p1/s2"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "habitat",
+   "tiles": [
+    {
+     "line": {
+      "id": "hab1",
+      "say": "It likes dry or half-dry grassland best: open prairie, and foothills or plateaus with hardly a tree.",
+      "on": [
+       "wp:Habitat/p1/s1",
+       "wp:Habitat/p1/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "hab3b",
+      "say": "A book of 1853–55 tells how it sits patiently for hours on the ground, on a tuft of grass or on a stone, watching for prey.",
+      "on": [
+       "food1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "food",
+   "tiles": [
+    {
+     "tiles": [
+      {
+       "icon": "delapouite/rabbit",
+       "word": {
+        "id": "eat1",
+        "wpw": "wp:Prey_species/p1/s1",
+        "from": "rabbits and hares"
+       }
+      },
+      {
+       "icon": "delapouite/squirrel",
+       "word": {
+        "id": "eat2",
+        "wpw": "wp:Prey_species/p1/s1",
+        "from": "ground squirrels"
+       }
+      }
+     ],
+     "tiles_note": "A squirrel with a big bushy tail stands for “ground squirrels”. Both pictured foods are major ones where they share the hawk’s range; so are pocket gophers."
+    },
+    {
+     "figs": [
+      {
+       "kicker": "How much of its prey is mammals",
+       "stat": {
+        "id": "mammals",
+        "fig": "80–90",
+        "unit": "%",
+        "as": "generally comprise 80–90%",
+        "on": [
+         "wp:Dietary_biology/p1/s2"
+        ],
+        "q": "usually"
+       }
+      }
+     ]
+    },
+    {
+     "line": {
+      "id": "food1",
+      "say": "Its main prey is small to middle-sized mammals; reptiles, birds and some insects are taken too.",
+      "on": [
+       "wp:Dietary_biology/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "food2",
+      "say": "In birds cut open, a book of 1853–55 reports, the food was almost only small four-footed animals: chiefly mice, and once a ground-squirrel.",
+      "on": [
+       "food2"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "nesting",
+   "tiles": [
+    {
+     "figs": [
+      {
+       "kicker": "Eggs in a clutch",
+       "stat": {
+        "id": "clutch",
+        "wpw": "wp:Reproduction_and_life_history/p6/s1",
+        "from": "one to eight"
+       },
+       "also": {
+        "label": "On average:",
+        "stat": {
+         "id": "clutch-avg",
+         "fig": "3–4",
+         "unit": "eggs",
+         "as": "three to four eggs",
+         "on": [
+          "wp:Reproduction_and_life_history/p6/s2"
+         ]
+        }
+       }
+      },
+      {
+       "kicker": "Days the eggs are sat on, on average",
+       "stat": {
+        "id": "incub",
+        "fig": "32",
+        "unit": "days",
+        "as": "32-day",
+        "on": [
+         "wp:Reproduction_and_life_history/p1/s6"
+        ]
+       }
+      }
+     ]
+    },
+    {
+     "line": {
+      "id": "nest1",
+      "say": "Few birds of prey are as adaptable about where they nest: in a tree, on a ledge, the ground, a haystack, a power pole or a nest platform.",
+      "on": [
+       "wp:Reproduction_and_life_history/p4/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "eggs1",
+      "say": "The eggs are whitish with reddish-brown spots and blotches. How many are laid probably depends on the food supply.",
+      "on": [
+       "wp:Reproduction_and_life_history/p6/s3",
+       "wp:Reproduction_and_life_history/p6/s1"
+      ]
+     }
+    },
+    {
+     "card": {
+      "id": "card-nest",
+      "card": "nest"
+     },
+     "label": "On the game card, the nest is:"
+    }
+   ]
+  },
+  {
+   "part": "behaviour",
+   "tiles": [
+    {
+     "line": {
+      "id": "beh1",
+      "say": "It looks for prey from a perch, or flying over open country. It may also lie in wait outside its prey’s burrow.",
+      "on": [
+       "wp:Method_of_predation/p1/s1",
+       "wp:Method_of_predation/p1/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "beh2",
+      "say": "In flight its wing beats are slow, much as a small eagle’s are.",
+      "on": [
+       "wp:Behavior/p1/s1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "range",
+   "title": "Where it lives",
+   "map": {
+    "fills": [
+     {
+      "area": "US-CA",
+      "kind": "lives",
+      "word": {
+       "id": "map1",
+       "word": "range7",
+       "from": "only been observed in California",
+       "to": "only been observed in California"
+      }
+     }
+    ],
+    "not_drawn": [
+     {
+      "word": {
+       "id": "nd1",
+       "word": "range7",
+       "from": "the northern regions of this continent",
+       "to": "the northern regions of this continent"
+      },
+      "why": "a guess of the book’s about a part of the continent told by a direction: it says the bird had not yet been seen there"
+     },
+     {
+      "word": {
+       "id": "nd2",
+       "word": "habits1",
+       "from": "Rapacious birds of North America",
+       "to": "Rapacious birds of North America"
+      },
+      "why": "the book names the continent for all the birds of prey it ranks this one among; these words do not say where this bird was seen"
+     },
+     {
+      "word": {
+       "id": "nd3",
+       "word": "western1",
+       "from": "exclusively a Western species",
+       "to": "exclusively a Western species"
+      },
+      "why": "a direction, not a land"
+     },
+     {
+      "word": {
+       "id": "nd4",
+       "word": "abundant1",
+       "from": "valley of the Sacramento river",
+       "to": "valley of the Sacramento river"
+      },
+      "why": "a river’s valley, not a land"
+     },
+     {
+      "word": {
+       "id": "nd5",
+       "word": "abundant1",
+       "from": "about sixty miles east of San Diego",
+       "to": "about sixty miles east of San Diego"
+      },
+      "why": "a distance from a town; no area of the map’s set has that name"
+     },
+     {
+      "word": {
+       "id": "nd6",
+       "word": "nest5",
+       "from": "on the Consumnes river",
+       "to": "on the Consumnes river"
+      },
+      "why": "a river, not a land"
+     }
+    ]
+   },
+   "which": {
+    "id": "which",
+    "say": "California is filled whole, though the book saw the bird in parts of it. Its rivers, its directions and the north it only guesses at are not drawn.",
+    "on": [
+     "range7",
+     "abundant1",
+     "nest5",
+     "western1"
+    ]
+   },
+   "map_wikipedia": [
+    {
+     "area": "US-AZ",
+     "kind": "breeds",
+     "rule": "named",
+     "word": {
+      "id": "mapw1",
+      "wpw": "wp:Description/p1/s7",
+      "from": "Arizona"
+     }
+    },
+    {
+     "area": "US-NM",
+     "kind": "breeds",
+     "rule": "named",
+     "word": {
+      "id": "mapw2",
+      "wpw": "wp:Description/p1/s7",
+      "from": "New Mexico"
+     }
+    },
+    {
+     "area": "US-UT",
+     "kind": "breeds",
+     "rule": "named",
+     "word": {
+      "id": "mapw3",
+      "wpw": "wp:Description/p1/s7",
+      "from": "Utah"
+     }
+    },
+    {
+     "area": "US-WA",
+     "kind": "breeds",
+     "rule": "named",
+     "word": {
+      "id": "mapw4",
+      "wpw": "wp:Description/p1/s8",
+      "from": "Washington"
+     }
+    },
+    {
+     "area": "US-ID",
+     "kind": "breeds",
+     "rule": "named",
+     "word": {
+      "id": "mapw5",
+      "wpw": "wp:Description/p1/s8",
+      "from": "Idaho"
+     }
+    },
+    {
+     "area": "US-ND",
+     "kind": "breeds",
+     "rule": "named",
+     "word": {
+      "id": "mapw6",
+      "wpw": "wp:Description/p1/s8",
+      "from": "North Dakota"
+     }
+    },
+    {
+     "area": [
+      "CA-AB",
+      "CA-SK"
+     ],
+     "kind": "lives",
+     "rule": "part",
+     "word": {
+      "id": "mapw7",
+      "wpw": "wp:Prey_species/p1/s5",
+      "from": "Alberta and Saskatchewan"
+     }
+    },
+    {
+     "area": "US-SD",
+     "kind": "lives",
+     "rule": "named",
+     "word": {
+      "id": "mapw8",
+      "wpw": "wp:Prey_species/p1/s2",
+      "from": "South Dakota"
+     }
+    },
+    {
+     "area": "US-CO",
+     "kind": "winters",
+     "rule": "named",
+     "word": {
+      "id": "mapw9",
+      "wpw": "wp:Prey_species/p1/s4",
+      "from": "Colorado"
+     }
+    }
+   ],
+   "map_note": {
+    "text": "California is filled from a book of 1853–55, the other places for sentences of Wikipedia’s. North America and Canada, named on this page, are not filled whole: only the states and provinces that sentences name. Alberta and Saskatchewan are filled whole for a sentence on their south; “southern Canada”, in the second line below, is no area of the map. Texas and Oklahoma are not filled, since a line below names only their panhandles.",
+    "of": [
+     "map1",
+     "mapw1",
+     "mapw2",
+     "mapw3",
+     "mapw4",
+     "mapw5",
+     "mapw6",
+     "mapw7",
+     "mapw8",
+     "mapw9",
+     "rng1",
+     "rng1b",
+     "rng3",
+     "lead1",
+     "lead1b",
+     "pairs-can",
+     "pairs-na"
+    ]
+   },
+   "tiles": [
+    {
+     "line": {
+      "id": "rng1",
+      "say": "It is found only in the inner parts of North America.",
+      "on": [
+       "wp:lead/p3/s1"
+      ]
+     },
+     "more": {
+      "id": "rng1b",
+      "say": "The north of its breeding range lies in southern Canada and in North Dakota, Idaho and Washington; the south in Utah, Arizona and New Mexico.",
+      "on": [
+       "wp:Description/p1/s7",
+       "wp:Description/p1/s8"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "rng2",
+      "say": "In winter in Colorado it was seen to catch only black-tailed prairie dogs; other food it found dead or stole.",
+      "on": [
+       "wp:Prey_species/p1/s4"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "rng3",
+      "say": "In the north-west panhandle of Texas, the panhandle of Oklahoma and the north-east of New Mexico, the prey it delivered in 2003 and 2004 was mostly pocket gophers of two kinds.",
+      "on": [
+       "wp:Prey_species/p1/s6"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "conservation",
+   "title": "Conservation and life span",
+   "tiles": [
+    {
+     "status": {
+      "id": "status",
+      "wd": "P141"
+     },
+     "also": {
+      "id": "status-wp",
+      "say": "it was once ranked Near Threatened, then found common and widespread again, and in 2008 moved down to Least Concern.",
+      "on": [
+       "wp:Status_and_conservation/p1/s2",
+       "wp:Status_and_conservation/p1/s3"
+      ]
+     }
+    },
+    {
+     "ruler": {
+      "rows": [
+       {
+        "label": "Estimate for all Canada, as numbers seemed to fall",
+        "stat": {
+         "id": "pairs-can",
+         "fig": "500–1,000",
+         "unit": "pairs",
+         "as": "500 to 1000 pairs",
+         "on": [
+          "wp:Status_and_conservation/p4/s2"
+         ]
+        }
+       },
+       {
+        "label": "Estimate for Alberta alone, by 1987",
+        "stat": {
+         "id": "pairs-ab",
+         "fig": "1,800",
+         "unit": "pairs",
+         "as": "1,800 pairs",
+         "on": [
+          "wp:Status_and_conservation/p4/s3"
+         ]
+        }
+       },
+       {
+        "label": "North America in 1984, an estimate",
+        "other": true,
+        "stat": {
+         "id": "pairs-na",
+         "fig": "3,000–4,000",
+         "unit": "pairs",
+         "as": "between 3,000 and 4,000 pairs",
+         "on": [
+          "wp:Status_and_conservation/p4/s7"
+         ]
+        }
+       }
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "con1",
+      "say": "Where it has declined, the loss of good habitat is mostly to blame. It is also often shot.",
+      "on": [
+       "wp:Status_and_conservation/p2/s1",
+       "wp:Status_and_conservation/p2/s5"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "life1",
+      "say": "Most probably die before they are five years old, yet wild birds are known to have reached 20.",
+      "on": [
+       "wp:Reproduction_and_life_history/p10/s1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "fun",
+   "facts": [
+    {
+     "head": {
+      "id": "ff1",
+      "say": "While bison still roamed its range, it often built their bones, fur and dung into its nest.",
+      "on": [
+       "wp:Reproduction_and_life_history/p5/s6"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff2",
+      "say": "In 1851 someone climbed a tree to look at magpies’ nests. Out of a large bunch of mistletoe flew a hawk: her own nest was hidden there.",
+      "on": [
+       "misletoe1",
+       "nest5"
+      ]
+     },
+     "more": {
+      "id": "ff2b",
+      "say": "A book of 1853–55 tells it. The nest, in the forks of an oak, held two eggs.",
+      "on": [
+       "nest2",
+       "nest5"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff3",
+      "say": "The parents often eat the head of a catch first, and only then bring it to the nest.",
+      "on": [
+       "wp:Method_of_predation/p2/s3"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "names",
+   "tiles": [
+    {
+     "line": {
+      "id": "nam1",
+      "say": "Its name comes from its colour: ferruginous is a word for rusty or reddish brown.",
+      "on": [
+       "wp:lead/p2/s3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam2",
+      "say": "Its scientific name is Buteo regalis: buteo is Latin for a buzzard, and regalis means royal, from rex, king.",
+      "on": [
+       "wp:lead/p1/s1",
+       "wp:lead/p2/s1",
+       "wp:lead/p2/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam4",
+      "say": "A book of 1853–55 heads its account Archibuteo ferrugineus and calls the bird “The Ferruginous Buzzard”.",
+      "on": [
+       "H:s"
+      ]
+     }
+    }
+   ]
+  }
+ ],
+ "candidates": [
+  {
+   "say": "Worldwide there are nearly thirty kinds of buteo. Only one, the upland buzzard, is longer and wider-winged on average.",
+   "on": [
+    "wp:Description/p1/s2"
+   ],
+   "why": "the page ran long; the lead keeps to North America, where the article calls it the largest"
+  },
+  {
+   "say": "The two largest buteos overlap broadly in weight, so which is the heaviest of all is open to debate.",
+   "on": [
+    "wp:Description/p1/s3"
+   ],
+   "why": "the page ran long; the lead keeps the one bird that is longer and wider-winged"
+  },
+  {
+   "say": "In the south of the breeding range the birds are lighter: males 1,050 g on average, females 1,231 g, from fifteen males and four females.",
+   "on": [
+    "wp:Description/p1/s7"
+   ],
+   "why": "the page passed 60 statements; the ruler keeps the two sexes in the north, where far more birds were weighed"
+  },
+  {
+   "say": "Grown birds have broad, long wings and a broad tail that may be white, rusty or grey.",
+   "on": [
+    "wp:Description/p2/s1"
+   ],
+   "why": "the page ran long; the look keeps the perched bird and the feathered legs"
+  },
+  {
+   "say": "It stays away from high ground, from the inside of forests, from narrow canyons and from cliffs.",
+   "on": [
+    "wp:Habitat/p1/s4"
+   ],
+   "why": "the page ran long; Habitat says what it likes and what it needs"
+  },
+  {
+   "say": "While breeding it avoids farmed fields; in winter not always, for stubble left standing holds the small mammals it hunts.",
+   "on": [
+    "wp:Habitat/p2/s3",
+    "wp:Habitat/p3/s2",
+    "wp:Habitat/p3/s3"
+   ],
+   "why": "three sentences for one line, and hard for a child of ten"
+  },
+  {
+   "say": "In the north of Utah and the south of Idaho, black-tailed jackrabbits are the main prey: 83% of the food by weight.",
+   "on": [
+    "wp:Prey_species/p1/s7"
+   ],
+   "why": "one region’s figure, and its name over the figure ran to fourteen words"
+  },
+  {
+   "say": "Reptiles are extra prey: snakes mainly, and lizards as well.",
+   "on": [
+    "wp:Prey_species/p3/s1"
+   ],
+   "why": "the page ran long; the first line of Food names reptiles, and two pictures show the major foods"
+  },
+  {
+   "say": "A pair once managed to kill a big jackrabbit of about 3.63 kg.",
+   "on": [
+    "wp:Prey_species/p1/s10"
+   ],
+   "why": "one event; three fun facts are the most a page holds"
+  },
+  {
+   "say": "The nest is made of sticks, branches and other things picked up from the ground; bark, grass and cow dung line it.",
+   "on": [
+    "wp:Reproduction_and_life_history/p5/s1",
+    "wp:Reproduction_and_life_history/p5/s4"
+   ],
+   "why": "the page ran long; the bison bones among the fun facts tell of the nest’s stuff"
+  },
+  {
+   "say": "Odd things have turned up in nests too: paper, plastic, rubbish, cornstalks, barbed wire and steel cable.",
+   "on": [
+    "wp:Reproduction_and_life_history/p5/s3"
+   ],
+   "why": "the page ran long; the bison bones are the stranger find"
+  },
+  {
+   "say": "Young males fledge 38 to 40 days after hatching, young females as much as ten days later: they need more time to grow.",
+   "on": [
+    "wp:Reproduction_and_life_history/p7/s2"
+   ],
+   "why": "the page ran long; Nesting keeps the clutch and the days on the eggs"
+  },
+  {
+   "say": "Mother and father take turns on the eggs, each for about as many shifts as the other.",
+   "on": [
+    "wp:Reproduction_and_life_history/p1/s6"
+   ],
+   "why": "the page ran long"
+  },
+  {
+   "say": "Young hawks have caught prey of their own only four days after they fledged.",
+   "on": [
+    "wp:Reproduction_and_life_history/p8/s5"
+   ],
+   "why": "the page ran long; needs the word “fledge” explained"
+  },
+  {
+   "say": "Hovering, and cruising low over the ground, are two more of its ways to hunt.",
+   "on": [
+    "wp:Behavior/p1/s3"
+   ],
+   "why": "the page ran long; Behaviour keeps the perch and the burrow"
+  },
+  {
+   "say": "When a bird intrudes on his territory, the male will fly underneath it and see it out.",
+   "on": [
+    "wp:Reproduction_and_life_history/p2/s6"
+   ],
+   "why": "the page passed 60 statements; of the flights the article names, none is told"
+  },
+  {
+   "say": "Bald eagles normally only pester it to rob it of food; the golden eagle is one that can truly endanger it, and may prey on it.",
+   "on": [
+    "wp:Interspecific_interaction/p1/s3"
+   ],
+   "why": "the page ran long; the line on eagles and owls says who can beat it"
+  },
+  {
+   "say": "A doctor quoted in a book of 1853–55 had found it rare in the valley of the Sacramento river and very abundant in the south of the state, where he once had five or six in view at the same moment.",
+   "on": [
+    "abundant1"
+   ],
+   "why": "the page ran long; the line under the map says where the book’s birds were seen"
+  },
+  {
+   "say": "A book of 1853–55 measured the skin of a female: about 22 inches long.",
+   "on": [
+    "size1"
+   ],
+   "why": "one skin, and the measure may stand only in the book’s own words and inches; it lies inside the article’s span"
+  },
+  {
+   "say": "A book of 1853–55 describes the grown bird’s legs as “bright ferruginous”, with cross stripes of brownish black.",
+   "on": [
+    "looks1"
+   ],
+   "why": "the page ran long; Its names has four lines without it"
+  },
+  {
+   "say": "A book of 1853–55 says of the group of hawks it belongs to that their flight is heavy and rather slow, and that they rarely attack anything stronger than a mouse or a ground-squirrel.",
+   "on": [
+    "habits1",
+    "habits2"
+   ],
+   "why": "said of a whole group of birds, not of this one"
+  },
+  {
+   "say": "Nest platforms put up for it have done good.",
+   "on": [
+    "wp:Status_and_conservation/p5/s5"
+   ],
+   "why": "the page ran long"
+  },
+  {
+   "say": "By 1987 its numbers were seen to rise. The likely cause was more food on its winter grounds, so that more birds bred once back in Canada.",
+   "on": [
+    "wp:Status_and_conservation/p4/s3",
+    "wp:Status_and_conservation/p4/s4"
+   ],
+   "why": "the page ran long; the ruler of pairs shows the rise in Alberta"
+  },
+  {
+   "say": "In 1986 the birds that winter north of Mexico were put at 5,500; in 1987 all North America’s at 14,000.",
+   "on": [
+    "wp:Status_and_conservation/p4/s6",
+    "wp:Status_and_conservation/p4/s7"
+   ],
+   "why": "counts of birds beside counts of pairs would need a second ruler; and Mexico is named there only as an edge"
+  },
+  {
+   "say": "On Canada’s prairies it was thought, in 1980, to hold 48% of the range it once had.",
+   "on": [
+    "wp:Status_and_conservation/p4/s1"
+   ],
+   "why": "the page ran long; the pairs tell the same story"
+  },
+  {
+   "say": "A committee of Canada counted it as threatened in 1980.",
+   "on": [
+    "wp:Status_and_conservation/p3/s4"
+   ],
+   "why": "a listing of long ago; the article does not say whether it stands today"
+  },
+  {
+   "say": "About 66% are estimated to die in their first year.",
+   "on": [
+    "wp:Reproduction_and_life_history/p10/s3"
+   ],
+   "why": "the page ran long; the line on the life span says that most die young"
+  },
+  {
+   "say": "It is flown in falconry where it lives wild. For a practised falconer it comes nearest to a hunt with a golden eagle, at far less risk of being hurt.",
+   "on": [
+    "wp:lead/p3/s2",
+    "wp:Use_in_falconry/p1/s2"
+   ],
+   "why": "about people’s sport more than about the bird; three fun facts are the most a page holds"
+  },
+  {
+   "say": "A book of 1853–55 knew the bird from California alone, and thought it very probable that it would be found in the north of the continent as well.",
+   "on": [
+    "range7"
+   ],
+   "why": "the line under the map’s legend says as much, and the page ran long"
+  },
+  {
+   "say": "Because it resembles its close relative the rough-legged hawk, people used to call it the ferrugineous rough-leg.",
+   "on": [
+    "wp:lead/p1/s2"
+   ],
+   "why": "the page passed 60 statements; the feathered legs it shares with that hawk are told under Size and look"
+  },
+  {
+   "say": "Only bigger eagles, and great horned owls of about its size, can regularly beat it among the birds of prey that live around it.",
+   "on": [
+    "wp:Interspecific_interaction/p1/s2"
+   ],
+   "why": "the page ran long; Behaviour keeps how it hunts, flies and calls"
+  },
+  {
+   "say": "Its voice has not been well described.",
+   "on": [
+    "wp:Voice/p1/s1"
+   ],
+   "why": "the page ran long; the one call that is likened to a gull’s is told"
+  },
+  {
+   "say": "It needs perches: poles, fence posts, lone trees, hills, boulders or rocky outcrops.",
+   "on": [
+    "wp:Habitat/p3/s4"
+   ],
+   "why": "the page ran long once the book’s rivers were listed under the map; the book’s line on the long watch from a stone tells of its perches"
+  },
+  {
+   "say": "One alarm call, a harsh kaah, kaah, is like some calls of the herring gull.",
+   "on": [
+    "wp:Voice/p1/s2"
+   ],
+   "why": "the page ran long once the book’s rivers were listed under the map; a child may not know a herring gull’s calls"
+  }
+ ],
+ "not_found": [],
+ "doubts": [
+  "The name: the book of 1853–55 heads its account Archibuteo ferrugineus (Lichtenstein), “The Ferruginous Buzzard”; the card and the article have Buteo regalis. The page tells the old heading as the book’s, under Its names, and says nothing of how the name changed: no source in hand tells it.",
+  "The book’s nest: the doctor whom the book quotes took a nest with two eggs from an oak by the Consumnes river in 1851. The article’s sentences on the breeding range name no California, and it gives three to four eggs as the average. The nest is told as the book’s story, among the fun facts, and not as a figure of the clutch.",
+  "The book’s range: in the 1850s the bird was known to the book from California alone, with a guess about the north. The line under the map’s legend tells this as the book’s, beside the article’s range of today; a line of its own is among the candidates.",
+  "The book’s measure (a female’s skin, about 22 inches, which is about 56 cm) lies inside the article’s 51 to 71 cm. It is no figure the page may draw, and stands among the candidates.",
+  "The wingspan: the article’s 122 to 158 cm stands alone. The card prints 142 cm. Wikidata’s 143 cm cites a handbook that this site links and never copies, and is not shown.",
+  "The weight: the article gives one span for the species and four averages, by sex, for the south and the north of the breeding range. The page shows the span and the two averages of the north (30 males and 37 females weighed); the south’s, from fifteen males and four females, are among the candidates.",
+  "Which buteo is the largest: the article calls this one the largest of North America, says that the upland buzzard averages longer and wider-winged, leaves open which of the two is heavier, and in a later sentence makes the northern females the most massive of all. The page shows the first; the second is among the candidates.",
+  "The other hawk with feathered legs: one sentence calls it the rough-legged buzzard, two others the rough-legged hawk, with the same scientific name. The page uses the second name.",
+  "The two colour forms: the article announces them and gives them in a list, which is no sentence of the pinned text. The page does not tell them.",
+  "The status: Wikidata’s Least Concern is of the Red List’s edition 2021.3. The article says the same status, with the year 2008 for the step down from Near Threatened; that is shown beside it as the article’s. Four more sentences speak of other lists (a bird society’s, a wildlife service’s, single states’, a Canadian committee’s in 1980); they are named in the notes on status and not shown.",
+  "The counts of pairs: the article gives no year for the Canadian estimate in its own sentence (the sentence before it speaks of 1980), so the row’s name says only that numbers then seemed to fall. Alberta lies in Canada, and its 1,800 pairs by 1987 are more than the earlier figure for the whole country: the article tells this as a rise.",
+  "The map, the book: California is filled as “Lives” for the book’s words that the bird had been seen there only. Listed as not drawn: North America (the book names it for the birds of prey among which it ranks this one, and says elsewhere that this bird was seen in California alone), the north of the continent (a guess), “a Western species” (a direction, no land), the valley of the Sacramento, the spot east of San Diego and the river of the nest. A first form left the last four out to save statements; the guide wants each listed, and the box “About this map” says that they are.",
+  "The map, the article: the opening calls the bird a bird of the inner parts of North America alone. By the table of ruled words a region of North America named as a whole would fill Canada and the United States. Here other sentences name states and provinces that the map’s set has, and by the ruling on parts those are filled and the two countries are not filled whole: the narrower ruling holds. Filled: Utah, Arizona, New Mexico, North Dakota, Idaho and Washington as breeding lands (two sentences on the two ends of the breeding range), Alberta and Saskatchewan (their south, in a sentence on the food there), South Dakota (a sentence on the food there) and Colorado (winter). Ten areas in nine places, more than the guide’s about six: a land filled in its parts takes more areas than a land filled whole, and each state is a place of its own so that the legend holds no row of five words of the article.",
+  "The map, left out: Canada whole (only its south and two provinces are named) and the United States whole; Mexico (named only as the southern edge of a winter count, which the page does not show); Texas and Oklahoma (a line of Where it lives names the panhandle of each, a small part beside the land: they are left plain, and since the second pass the line under the map says so; a second sentence, which names a corner of each where the food of another hawk is compared, stays unused). California is the book’s fill; the article names it for a county where the bird was nearly gone in 1916 and for a population that may have grown, a hedge.",
+  "Colorado is marked “Winters” for one sentence about what the bird caught there in winter. The article has no sentence that says where the bird winters as a whole.",
+  "The food pictures: a rabbit under the article’s words for rabbits and hares, a squirrel under its ground squirrels. Both pairs were new for this page. A reader of pictures, who saw them before the words, held that the rabbit fits and that the squirrel is a stand-in: it has the bushy tail of a tree squirrel. The note under the pictures now names the stand-in. A first wording called it a squirrel of the trees; a second reader doubted that, since the grounds handed to it say only that the tail is big and bushy, and the note now says that. The build has no picture of a pocket gopher or a mouse.",
+  "Length: the first build had 76 statements and over 1,500 words on the face. It was cut to 58 statements and 912 words, 925 since the note under the food pictures names the stand-in; what was cut is among the candidates. The map’s legend, with ten places, takes about 100 of the words. In the second pass the line on the panhandles came back from the candidates, into Where it lives, and the line under the map grew by one sentence: 59 statements and 970 words.",
+  "Whose words the book’s are: the packet gives several passages as words of Dr A. L. Heermann that Cassin transcribes. A first wording said “a doctor quoted in a book of 1853–55”; three second readers doubted it, since the passages as they are handed to a reader do not show who speaks. The page now says only that the book tells or reports it.",
+  "The clutch: a first figure showed the article’s three to four eggs under the fixed name “Eggs in a clutch”; a second reader held that it dropped “average”. The figure is now the span of one to eight in the article’s own words, with the average under it."
+ ],
+ "status_read": [
+  {
+   "on": "wp:Status_and_conservation/p1/s1",
+   "why": "it speaks of lists in general on which the bird has stood at times, and of local increases; it names no Red List status and no year"
+  },
+  {
+   "on": "wp:Status_and_conservation/p3/s2",
+   "why": "the list of a bird society in the United States, for the years 1971 to 1986; not the Red List"
+  },
+  {
+   "on": "wp:Status_and_conservation/p3/s3",
+   "why": "a category of a wildlife service of the United States in 1973, and lists of single states; not the Red List"
+  },
+  {
+   "on": "wp:Status_and_conservation/p3/s4",
+   "why": "what a committee of Canada held in 1980; a country’s list of long ago, not the Red List, and the sentence does not say that it stands today"
+  }
+ ]
+}

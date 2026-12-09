@@ -1,0 +1,26 @@
+{
+ "bird": "Leipoa ocellata",
+ "files": {
+  "sections/wikipedia/Malleefowl.html": {
+   "url": "https://en.wikipedia.org/wiki/Malleefowl",
+   "fetched": "2026-12-07T12:39:17Z",
+   "bytes": 228891,
+   "sha256": "cc42a25add5e9a0d54af0353edacfaecbbbe86885aa5ea89187f234c210dc521",
+   "licence": "CC BY-SA 4.0"
+  },
+  "sections/wikidata/Q901228.json": {
+   "url": "https://www.wikidata.org/wiki/Special:EntityData/Q901228.json",
+   "fetched": "2026-12-05T03:03:50Z",
+   "bytes": 130000,
+   "sha256": "e8163e287989cf453a4bb4899300856846b34cd449de43f2a1cc690eb25dd0bc",
+   "licence": "CC0 1.0"
+  },
+  "sections/wikidata/Q901228.html": {
+   "url": "https://www.wikidata.org/wiki/Q901228",
+   "fetched": "2026-12-07T12:40:04Z",
+   "bytes": 471934,
+   "sha256": "dfa09c0921394ff4be59d509c177e2606db3a19b62682c56f96604509f9419cc",
+   "licence": "CC0 1.0"
+  }
+ }
+}

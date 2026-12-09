@@ -1,0 +1,858 @@
+{
+ "about": "A second reader’s verdict on every line, note, title and name of a page in sections. Each reading is held to the very words read: “key_sha256” is the SHA-256 of the line, then “ ⟵ ”, then the words it rests on joined by “ ¦ ” (sections.reading_key); the generator makes those words anew from the pinned sources and looks the hash up. “rests_on” names where those words stand. The grounds themselves are not kept (they may be sentences of Wikipedia’s); a reader’s note is kept with any row of five words or more of such a sentence cut short. Written by tools/sections_readings.py.",
+ "readings": [
+  {
+   "bird": "Antrostomus vociferus",
+   "fact": "song1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "This bird is named after its own song: its name is the sound of the song, put into words.",
+   "key_sha256": "1a5bc752c769ff0b2ac1bc74b900e7699f50e75bd114c33549a0ec4d6edaf85c",
+   "note": "The ground says \"named onomatopoeically after […]\", which the line restates in plain words.",
+   "rests_on": [
+    "wp:lead/p1/s3"
+   ]
+  },
+  {
+   "bird": "Antrostomus vociferus",
+   "fact": "heard1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Where it lives, people commonly hear it. They see it less often, because its camouflage hides it.",
+   "key_sha256": "d20f819fd964bfb0b18ae34ae5fc9f1445901939a0512ee8b45ca85829fea2a7",
+   "note": "The ground says \"commonly heard within […]\". The line keeps the hedges \"commonly\" and \"less often\".",
+   "rests_on": [
+    "wp:lead/p1/s2"
+   ]
+  },
+  {
+   "bird": "Antrostomus vociferus",
+   "fact": "heard1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A 1903 book’s words for it: “A shady character, oftener heard than seen”.",
+   "key_sha256": "021542c58d339cc62f3609b0c2b411649a186a2ef44671476a47e6e821f3356d",
+   "note": "The quote matches the ground's words exactly, and the source is Coues, Key to North American Birds, 1903.",
+   "rests_on": [
+    "habits2"
+   ]
+  },
+  {
+   "bird": "Antrostomus vociferus",
+   "fact": "notes1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In a 1903 book its notes are likened to the phrase that gave the bird its name. They are repeated very fast, with a strong accent on the last syllable.",
+   "key_sha256": "ef2d26be2d54e1be4d3c66074935743bee069290da95c479c3460d0565b57e78",
+   "note": "The ground says \"likened to the phrase which has given the name; they are very rapidly reiterated, with strong accent on the last syllable\". The book is dated 1903.",
+   "rests_on": [
+    "voice1"
+   ]
+  },
+  {
+   "bird": "Antrostomus vociferus",
+   "fact": "notes1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "From very near, the book says, a clicking sound may be heard as well, and sometimes low murmuring tones.",
+   "key_sha256": "76c5c71c8c9d0eb655b20a1f99ba72ffa3c5589c728fb6b3cc02b7f5ed514d72",
+   "note": "The ground says \"when very near, a clicking sound, and sometimes low murmuring tones, may also be heard\". The line keeps both \"may\" and \"sometimes\".",
+   "rests_on": [
+    "voice1"
+   ]
+  },
+  {
+   "bird": "Antrostomus vociferus",
+   "fact": "chuck1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It is sometimes mixed up with a relative, the chuck-will’s-widow, whose call is alike but slower and lower in pitch.",
+   "key_sha256": "134ffd45f0544f08a46b267accee0b38ef8e90d431b92769b9fc47159c9dab6a",
+   "note": "The ground says \"sometimes confused with […]\".",
+   "rests_on": [
+    "wp:Description/p2/s1"
+   ]
+  },
+  {
+   "bird": "Antrostomus vociferus",
+   "fact": "len",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "How long: 22–27 cm",
+   "key_sha256": "cdf119264e20036e0829fd28d320239340e7e7925700de41a0430b19f8870dae",
+   "note": "The ground says \"measures 22–27 cm ... in length\".",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Antrostomus vociferus",
+   "fact": "span",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wings spread: 45–50 cm",
+   "key_sha256": "6a98386d57289cb1a65887bc177f9392fa69c3f612677d474ecfdd7f8ba38bc2",
+   "note": "The ground says \"spans 45–50 cm ... across the wings\", which is the wingspan, not the wing chord.",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Antrostomus vociferus",
+   "fact": "weight",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Weight: 42–69 g",
+   "key_sha256": "8d4e6df879c24f06460df08fe50abe563bfba33c1b8f2b48e3c4086c2ca37213",
+   "note": "The ground says \"weighs 42–69 g\".",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Antrostomus vociferus",
+   "fact": "tail",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its tail: 10.5–12.8 cm",
+   "key_sha256": "2ea9e6fd0cbbafd50ca0b149adac876177f3704e6f5f36bf53d840ee1beab407",
+   "note": "The ground says \"a tail of […]\".",
+   "rests_on": [
+    "wp:Description/p1/s2"
+   ]
+  },
+  {
+   "bird": "Antrostomus vociferus",
+   "fact": "bill",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its bill: 1–1.4 cm",
+   "key_sha256": "104bd78a5c08e3e864007c1145e499865dce0ceba5e911d4f27c0fa5ef846f5b",
+   "note": "The ground gives \"a bill of […]\"; the number, unit, span and name all match.",
+   "rests_on": [
+    "wp:Description/p1/s2"
+   ]
+  },
+  {
+   "bird": "Antrostomus vociferus",
+   "fact": "plum1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Grown birds are mottled: brown, black and grey above, black and grey below.",
+   "key_sha256": "b61ef538a42b1e5b733855bda56bbd23298cfa7bf095cf0f45b1a05e0b5b055a",
+   "note": "\"Adults have mottled […].\" The line keeps all of this and only changes the order.",
+   "rests_on": [
+    "wp:Description/p1/s3"
+   ]
+  },
+  {
+   "bird": "Antrostomus vociferus",
+   "fact": "plum1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A 1903 book has the upper parts “variegated with gray, black, whitish, and tawny”, the main tone gray.",
+   "key_sha256": "153fce06929be340cb42210c475c536f2a59a8ccd91134de78e16681bd03d6e8",
+   "note": "The ground is Coues, Key to North American Birds, 1903: \"Upper parts variegated with gray, black, whitish, and tawny; prevailing tone gray.\" The source kind and year are right.",
+   "rests_on": [
+    "look1"
+   ]
+  },
+  {
+   "bird": "Antrostomus vociferus",
+   "fact": "plum2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its bill is very short and its throat black. The male has white tips to his outer tail feathers and a white patch under the throat; on the female both are light brown.",
+   "key_sha256": "861bdf5ab8ec3031ec0ae0d1fc0f966929ac464f41a1aadc9185ecdf9cd2cb42",
+   "note": "The grounds say \"very short bill […]\" and \"Males have a […].\"",
+   "rests_on": [
+    "wp:Description/p1/s4",
+    "wp:Description/p1/s5"
+   ]
+  },
+  {
+   "bird": "Antrostomus vociferus",
+   "fact": "hab1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It breeds in woods: deciduous woods, or mixed ones.",
+   "key_sha256": "07a816a9409e8b74b7ff7b1c219706c1e154150d596d6f85bdebd455f52fdc13",
+   "note": "\"breed in deciduous […]\". The line leaves out the range, which is allowed.",
+   "rests_on": [
+    "wp:Ecology/p1/s1"
+   ]
+  },
+  {
+   "bird": "Antrostomus vociferus",
+   "fact": "hab2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A 1903 book finds its eggs “in woods”. Unlike the Night-hawk, the book says, it rarely flies by day, unless it is flushed from its “shady retreats”.",
+   "key_sha256": "f950517e7c49d9f9219aaa42bd02921edea4e6e0bebb98e22548138cc666386d",
+   "note": "Coues 1903 says of the eggs \"in woods\" and \"Unlike the Night-hawk, the Whippoorwill rarely flies by day, unless flushed from its shady retreats.\" The hedge \"rarely\" is kept.",
+   "rests_on": [
+    "nest2",
+    "habits1"
+   ]
+  },
+  {
+   "bird": "Antrostomus vociferus",
+   "fact": "food1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Most of what it eats is insects: moths especially, and also mosquitoes, beetles and many other kinds.",
+   "key_sha256": "e79a639ebd28c170525eb9e977262e184456505275fd1aa3ea0e24b0af674936",
+   "note": "\"mostly consists of […]\". The hedge \"mostly\" is kept as \"Most of\".",
+   "rests_on": [
+    "wp:Diet/p1/s1"
+   ]
+  },
+  {
+   "bird": "Antrostomus vociferus",
+   "fact": "food2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Night is when it looks for food: it catches insects in the air.",
+   "key_sha256": "1f409d209e2693095265a9252355f1b2f3fa3bc4a3b1dc53592f61142781c697",
+   "note": "\"These birds forage […].\"",
+   "rests_on": [
+    "wp:Ecology/p1/s2"
+   ]
+  },
+  {
+   "bird": "Antrostomus vociferus",
+   "fact": "clutch",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Eggs in a clutch: usually 2 eggs",
+   "key_sha256": "998df197133b7f6c8d50bb1b96b8124d7a212380c08489295c8db7973dd76bf4",
+   "note": "\"usually lay two […]\". The hedge \"usually\" is kept.",
+   "rests_on": [
+    "wp:Ecology/p1/s3"
+   ]
+  },
+  {
+   "bird": "Antrostomus vociferus",
+   "fact": "nest1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its nest is on the ground: a shaded spot with dead leaves around.",
+   "key_sha256": "39da0c3cff2c8289783dfe4dc2f92d6557d983ec30e429adc8c4454b963f4534",
+   "note": "\"nest on the […]\". \"Dead leaves around\" is a fair plain rendering of \"among dead leaves\".",
+   "rests_on": [
+    "wp:Ecology/p1/s3"
+   ]
+  },
+  {
+   "bird": "Antrostomus vociferus",
+   "fact": "nest1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A 1903 book says “No nest”: the 2 eggs lie on the ground, on dead leaves, or on a log or a stump, in woods.",
+   "key_sha256": "2c660a1dcab2261d3ea197e94f1970cbf70343063f7bcd777b40bced605fb99e",
+   "note": "The 1903 book says “No nest; 2 eggs on ground (dead leaves) or log or stump, in woods”. The line restates this faithfully.",
+   "rests_on": [
+    "nest2"
+   ]
+  },
+  {
+   "bird": "Antrostomus vociferus",
+   "fact": "eggs1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The eggs, by a 1903 book: white or creamy-white, spotted with browns, lilac and neutral tints, and nearly equal at both ends.",
+   "key_sha256": "92b8e42cbce6787133a8658021e43eaecf448100a2ed7197bd0ef0c882971acf",
+   "note": "The book says “nearly equal-ended, white or creamy-white, spotted with browns, lilac and neutral tints”. The line matches, and the source and year are right.",
+   "rests_on": [
+    "nest2"
+   ]
+  },
+  {
+   "bird": "Antrostomus vociferus",
+   "fact": "eggs1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book calls the young “helpless, shapeless, downy masses”.",
+   "key_sha256": "2fd24594b133ea15da5b036dc7690b734510c22bcaf72f025c21f65d702c3856",
+   "note": "The book says “The young are helpless, shapeless, downy masses”. The line quotes it exactly.",
+   "rests_on": [
+    "nest3"
+   ]
+  },
+  {
+   "bird": "Antrostomus vociferus",
+   "fact": "sit1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A bird on the nest commonly stays put until it is almost stepped on.",
+   "key_sha256": "a2ed148ae2c9f3209c26a2fe2b7050e659cae128dc1ff5109dde04335cb51929",
+   "note": "The source says “will commonly remain […]”. The line keeps “commonly” and adds nothing.",
+   "rests_on": [
+    "wp:Ecology/p1/s4"
+   ]
+  },
+  {
+   "bird": "Antrostomus vociferus",
+   "fact": "beh1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "By day it normally sleeps.",
+   "key_sha256": "ee78468aaa0211d2180c8b2ff29b3d9e415ba020f62e8009078d78a07c2d6029",
+   "note": "The source says “normally sleep during […]”. The line keeps the hedge “normally”.",
+   "rests_on": [
+    "wp:Ecology/p1/s2"
+   ]
+  },
+  {
+   "bird": "Antrostomus vociferus",
+   "fact": "beh1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A 1903 book speaks of its “recluse nocturnal habits” and its “perfectly noiseless flight”.",
+   "key_sha256": "4e15430102def9650c4fde4a95b208a5802d14aa32d461de118ac624e1a8a297",
+   "note": "The 1903 book (p. 566) has “of recluse nocturnal habits and perfectly noiseless flight”. Both phrases are quoted exactly.",
+   "rests_on": [
+    "habits2"
+   ]
+  },
+  {
+   "bird": "Antrostomus vociferus",
+   "fact": "beh2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Typically one male pairs with one female.",
+   "key_sha256": "39396d5099e5640ed6e30a2316ca7f147db82869f819f6a5d3bb9da22457b057",
+   "note": "The source says “typically socially monogamous”. “Typically one male pairs with one female” keeps the hedge in plainer words.",
+   "rests_on": [
+    "wp:Ecology/p2/s1"
+   ]
+  },
+  {
+   "bird": "Antrostomus vociferus",
+   "fact": "beh2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Once, though, a male was recorded tending the nests of two females, possibly because the earlier mate of one of them had died not long before.",
+   "key_sha256": "0646d60528ca7ccfba2895c3adc14909548bb3af7cb9991800ff8edc82c36f56",
+   "note": "The source says “once recorded attending […]”. The line keeps “once” and “possibly”.",
+   "rests_on": [
+    "wp:Ecology/p2/s2"
+   ]
+  },
+  {
+   "bird": "Antrostomus vociferus",
+   "fact": "which",
+   "kind": "say",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "The United States (without Alaska and Hawaii) and Canada are filled whole, though the book says “Eastern U. S.” and takes the bird north in Canada only to latitude 54°. Its limits, the Gulf coast and the West Indies, where it calls the bird casual, are not drawn. Mexico and Central America are filled for a sentence of Wikipedia’s.",
+   "key_sha256": "1a75a8bb4b8b693ee922318e71323df3411eda60bbd691d97d673733efbe09b5",
+   "note": "The line can be read as saying the book calls the bird casual on the Gulf coast, but the book says it “winters on our Gulf coast” and is “casual in some of the West Indies”. The Gulf coast is also not one of the book's limits. The rest matches the legend and the not-drawn list.",
+   "rests_on": [
+    "habitat2",
+    "wp:Ecology/p1/s1"
+   ]
+  },
+  {
+   "bird": "Antrostomus vociferus",
+   "fact": "rng1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It breeds across Canada’s centre and south-east and the east of the United States. For the winter it moves to the south-east of the United States, the east of Mexico and Central America.",
+   "key_sha256": "58912fce3533d4d77088c7812c2d14d4310014c4fa041f292877d600bdca6c0f",
+   "note": "Wikipedia says it breeds “across central and […] migrates “to the southeastern […]”. Leaving out the woods is an allowed omission.",
+   "rests_on": [
+    "wp:Ecology/p1/s1"
+   ]
+  },
+  {
+   "bird": "Antrostomus vociferus",
+   "fact": "rng2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A 1903 book takes it north in Canada to latitude 54°, in the region of Lake Winnipeg, and west to Manitoba and Assiniboia, the Dakotas, Nebraska, Kansas, Indian Territory and Texas.",
+   "key_sha256": "057b8dbfe81aea30f66497c63fb90a7c3e549964a0ea1058b51e74a78aad5f95",
+   "note": "Matches the 1903 Coues text: \"N. in Canada to lat. 54° in the region of Lake Winnipeg, W. to Manitoba and Assiniboia, the Dakotas, Nebraska, Kansas, Indian Territory, and Texas\".",
+   "rests_on": [
+    "habitat2"
+   ]
+  },
+  {
+   "bird": "Antrostomus vociferus",
+   "fact": "rng2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "By that book it migrates in nearly all of its North American range, but winters on “our Gulf coast”; in winter it goes south to Guatemala, and it is casual in some of the West Indies.",
+   "key_sha256": "b559871124942e4c001b2e03bf5311aa59bd5c84f85532fd3a0e0a9ba8881b7b",
+   "note": "Matches \"S. in winter to Guatemala; casual in some of the West Indies; migratory in nearly all its N. A. range, but winters on our Gulf coast\", and the hedges \"nearly all\" and \"some\" are kept.",
+   "rests_on": [
+    "habitat2"
+   ]
+  },
+  {
+   "bird": "Antrostomus vociferus",
+   "fact": "rng3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "By the 1903 book it breeds from the Southern States northward, mainly in May and June, and migrates mainly in April and September.",
+   "key_sha256": "bc48a0401d69aa03aac301d949bfa5947c74c0aca8bfdf0c44004a96bbf52641",
+   "note": "Matches \"breeds from the S. States northward, mainly in May and June; migrates mainly in April and Sept.\", with both uses of \"mainly\" kept.",
+   "rests_on": [
+    "habitat2"
+   ]
+  },
+  {
+   "bird": "Antrostomus vociferus",
+   "fact": "status-wp",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In 2017 the Red List moved it up to Near Threatened; before that it stood as Least Concern.",
+   "key_sha256": "80c168f2e582bf7a0d40eb2c657c6584e1133fd6b41147c074c26c139b7346c9",
+   "note": "Matches \"In 2017, the […]\".",
+   "rests_on": [
+    "wp:Conservation/p1/s2"
+   ]
+  },
+  {
+   "bird": "Antrostomus vociferus",
+   "fact": "fall",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Fall in numbers, 1970 to 2014: over 60%",
+   "key_sha256": "c587a670b1004e84d2367cf933c50b9ed01f8be64f2ee5bca45237fef08368bf",
+   "note": "Matches \"a decline in populations ... by over 60 […]\": the figure, the hedge \"over\" and the span are all the sentence's.",
+   "rests_on": [
+    "wp:Conservation/p1/s2"
+   ]
+  },
+  {
+   "bird": "Antrostomus vociferus",
+   "fact": "con1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It is in decline at present, though it is still fairly common.",
+   "key_sha256": "e5d623ca5f56b769bdea8dde3f1f8f4e4cc7b19fd4023a8735b5bf1e1f3d4364",
+   "note": "Matches \"currently in decline […]\".",
+   "rests_on": [
+    "wp:Conservation/p1/s1"
+   ]
+  },
+  {
+   "bird": "Antrostomus vociferus",
+   "fact": "con2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Several causes have been proposed, among them the loss of forest in its early stages of growth (tied to fire suppression and to the destruction of habitat), feral cats and dogs that prey on it, and poisoning by insecticides. The real causes remain unclear.",
+   "key_sha256": "ec8b9f24b24e7db558663ffdb31ac01484c9e6151c75ad73ffd5e97bcf4006da",
+   "note": "A plain rewording of \"loss of early […]\", and \"the actual causes […]\" becomes \"remain unclear\".",
+   "rests_on": [
+    "wp:Conservation/p1/s3"
+   ]
+  },
+  {
+   "bird": "Antrostomus vociferus",
+   "fact": "con3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Pesticides and more intensive farming have brought down the numbers of flying insects, on which it depends.",
+   "key_sha256": "e1d57226aa44dd49b4fcd1ebd9bbcd3d818099ba541be4fffc5ab15071927cf8",
+   "note": "Matches \"Pesticides and intensified […]\".",
+   "rests_on": [
+    "wp:Conservation/p1/s4"
+   ]
+  },
+  {
+   "bird": "Antrostomus vociferus",
+   "fact": "ff1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In New England, legend has it that this bird feels when a soul is leaving, and can catch it as it flees.",
+   "key_sha256": "fe673a33d759941a5626a8e9150b8e945d1bb547306cdf1c6a7e85e56d33a064",
+   "note": "Matches \"A New England […]\"; \"feels\" for \"sense\" is only a plainer word.",
+   "rests_on": [
+    "wp:Cultural_references/p1/s2"
+   ]
+  },
+  {
+   "bird": "Antrostomus vociferus",
+   "fact": "ff2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A 1903 book says that a disturbed parent often carries off both eggs and young in its mouth, “as a cat carries off her kittens”.",
+   "key_sha256": "c15c094260d19fe3e7fe0cda18751f016a7840786c7f1cb168c1e254bdf575d2",
+   "note": "Matches the 1903 Coues text \"both eggs and young are often removed in the parent's mouth if disturbed, as a cat carries off her kittens\", with \"often\" kept and the quote exact.",
+   "rests_on": [
+    "nest3"
+   ]
+  },
+  {
+   "bird": "Antrostomus vociferus",
+   "fact": "ff3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A flute copies its call in Philadelphia Freedom, a 1975 song by Bernie Taupin and Elton John.",
+   "key_sha256": "81141edd35b849a1409da7b81215081c0e31bd9382cb4c6f4b103ab02e01226c",
+   "note": "The grounds say \"Elton John and […].\" The line keeps the song, the year, the writers and the flute.",
+   "rests_on": [
+    "wp:Cultural_references/p9/s1"
+   ]
+  },
+  {
+   "bird": "Antrostomus vociferus",
+   "fact": "nam1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It belongs to the nightjar family. Other forms of its name are whip-o-will and whip o’ will, among more.",
+   "key_sha256": "9d2193783df0ce561154461fedb9a6a3620fe9e7f29ec017ebb02a308a08babe",
+   "note": "The grounds say \"also called 'whip […].\" and \"within the nightjar […]\". The line's \"among more\" renders \"etc.\"",
+   "rests_on": [
+    "wp:lead/p1/s1"
+   ]
+  },
+  {
+   "bird": "Antrostomus vociferus",
+   "fact": "nam1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A 1903 book calls it the Whippoorwill or Night-jar, and gives vociferus as Latin for voice-bearing.",
+   "key_sha256": "3e693189848b4822a53b8d43d6105ae16467ce552f445b9364304a195fec2912",
+   "note": "Coues, Key to North American Birds, 1903, says \"Lat. vociferus, voice-bearing\" and \"Whippoorwill. Night-jar.\" The kind of source and the year match.",
+   "rests_on": [
+    "H:s"
+   ]
+  },
+  {
+   "bird": "Antrostomus vociferus",
+   "fact": "nam2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "What was one species of whip-poor-will is now counted as two. The birds of the east are this one; the separate population of the south-western United States and of Mexico now goes by the name Mexican whip-poor-will.",
+   "key_sha256": "e1a3547854da6c14560ed65a31f504041648ab6cf2e4a2fc75f28f23869f6a68",
+   "note": "The grounds say \"has been split […]\". The line says the same in plainer words.",
+   "rests_on": [
+    "wp:Ecology/p3/s1",
+    "wp:Ecology/p3/s2",
+    "wp:Ecology/p3/s3"
+   ]
+  },
+  {
+   "bird": "Antrostomus vociferus",
+   "fact": "nam2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The split rests on their ranges, their different voices, the different colours of their eggs, and DNA.",
+   "key_sha256": "60f1243d42fa4230c0a33fdcd58ccea7667fa569d03d6a38c37d38b88dd135c0",
+   "note": "The grounds say the populations were \"split […]\". \"DNA\" is a plainer shortening of the last ground.",
+   "rests_on": [
+    "wp:Ecology/p3/s4"
+   ]
+  },
+  {
+   "bird": "Antrostomus vociferus",
+   "fact": "note-1",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "A flying beetle stands for “insects”.",
+   "key_sha256": "b7d29020a2e62cf099f19e3342c48d5c890bb0b6bad0bb42b8f44a8f84a884e4",
+   "note": "The picture is a winged beetle and is marked as a \"stand-in\" for \"insects\". The diet sentence names insects and \"also beetles\", so the note claims nothing beyond the grounds.",
+   "rests_on": [
+    "wp:Diet/p1/s1"
+   ]
+  },
+  {
+   "bird": "Antrostomus vociferus",
+   "fact": "note-2",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “to lat. 54° in the region of Lake Winnipeg, W. to Manitoba and Assiniboia, the Dakotas, Nebraska, Kansas, Indian Territory, and Texas; S. in winter to Guatemala”, and the map does not draw it: limits of the range (“N. … to”, “W. to”, “S. … to”): a line of latitude, a lake, and the names that say how far west and, in winter, how far south the bird goes; they are ends of the range, not places of their own.",
+   "key_sha256": "ac28381610cee6515fc1a49a40a351eff06626e312a5d8c14c8ad01949d3920a",
+   "note": "The book's words are \"N. in Canada to lat. 54° … W. to … S. in winter to Guatemala\", which are limits and directions of the range. The note rightly treats them as ends of the range, not places of their own.",
+   "rests_on": [
+    "habitat2"
+   ]
+  },
+  {
+   "bird": "Antrostomus vociferus",
+   "fact": "note-3",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “casual in some of the West Indies”, and the map does not draw it: the book calls the bird casual there, which is a straggler; and it names none of the islands.",
+   "key_sha256": "116a3a935d94e6e64efb3211ac3235cac4f12a10850ba78ddbe8cc50ddf9f28d",
+   "note": "The book says \"casual in some of the West Indies\", which marks a straggler, and it names no island. Leaving the islands undrawn is correct.",
+   "rests_on": [
+    "habitat2"
+   ]
+  },
+  {
+   "bird": "Antrostomus vociferus",
+   "fact": "note-4",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “winters on our Gulf coast”, and the map does not draw it: a coast, not a land; no area of the map’s set has that name.",
+   "key_sha256": "5604019a60e816c0073a62ba85105e744ef65899205725327bead5d366890908",
+   "note": "The book's words are \"winters on our Gulf coast\". That is a coast and no area name of the map's set, so leaving it undrawn is correct.",
+   "rests_on": [
+    "habitat2"
+   ]
+  },
+  {
+   "bird": "Antrostomus vociferus",
+   "fact": "note-5",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "From a 1903 book: the United States (without Alaska and Hawaii) and Canada, each filled whole, though the first line below gives the bird only the east of the one and the centre and south-east of the other. Mexico and Central America are filled whole for a sentence of Wikipedia’s, which names only the east of Mexico; the book takes the bird south in winter only to Guatemala. The south-east of the United States, where the first line has it winter too, shows as breeding land alone. The West Indies, where the book calls it casual, are not filled.",
+   "key_sha256": "38f4e43259898c5f1c1c756a7089c54a1aff4ab768314b133a0ba2298cb113c2",
+   "note": "The map reads \"Breeds: United States (main part), Canada. Winters: Mexico, Central America\", while the page lines say \"Canada's centre and south-east and the east of the United States\" and \"the east of Mexico\". The book has \"S. in winter to Guatemala\" and \"casual in some of the West Indies\", so each claim of the note matches its grounds; \"the first line below\" is taken to mean the page's line \"It breeds across Canada's centre and south-east…\".",
+   "rests_on": [
+    "habitat2",
+    "wp:Ecology/p1/s1",
+    "wp:Ecology/p1/s1",
+    "habitat2",
+    "habitat2",
+    "wp:Ecology/p1/s1",
+    "habitat2",
+    "habitat2"
+   ]
+  },
+  {
+   "bird": "Antrostomus vociferus",
+   "fact": "map-1",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “United States (main part)” (a subunit of the map’s set) is filled whole and listed under “Breeds”, for these words of the book: “Eastern U. S. and British Provinces, N. in Canada”. The legend’s word rests on: “breeds from the S. States northward”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "5bd45cda326d1870fbf579e11fcff5f8ed1717497502b928f1a638c2efb76c78",
+   "note": "The book's words “Eastern U. S.” name the United States, where it says the bird is found. “breeds from the S. States northward” says it nests there. The book means only the eastern part, which the rule allows.",
+   "rests_on": [
+    "habitat2"
+   ]
+  },
+  {
+   "bird": "Antrostomus vociferus",
+   "fact": "map-2",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Canada” (a country of the map’s set) is filled whole and listed under “Breeds”, for these words of the book: “Eastern U. S. and British Provinces, N. in Canada”. The legend’s word rests on: “breeds from the S. States northward”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "18fc74f376ad82f6ab9ca1d55b2f77a31c5acc0c81cdbe80082ee72ca7c57143",
+   "note": "“British Provinces, N. in Canada” names Canada, by its older name and by its own, as a place where the bird is found. “breeds from the S. States northward” carries breeding there. The book means only southern and central Canada, up to lat. 54°, which the rule allows.",
+   "rests_on": [
+    "habitat2"
+   ]
+  },
+  {
+   "bird": "Antrostomus vociferus",
+   "fact": "map-3",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Mexico” is filled and listed under “Winters”, for these words of Wikipedia’s: “eastern Mexico”. The page fills it by this clause of its rule: the sentence names a part of the land; a part fills the land whole, as a book’s part does.",
+   "key_sha256": "4611205e15487c1b364f40f6559aa1efe3720e4d89fee5b9a82f2026306d8bb1",
+   "note": "The sentence says the bird migrates “to eastern Mexico … for the winter”, a part of Mexico named as a wintering place, which the page's rule allows to fill the land whole.",
+   "rests_on": [
+    "wp:Ecology/p1/s1"
+   ]
+  },
+  {
+   "bird": "Antrostomus vociferus",
+   "fact": "map-4",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Central America” is filled and listed under “Winters”, for these words of Wikipedia’s: “Central America”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "593743a44de560e7ce7dbf8e51bcfb3f7070938e8b0bc1c9391616410241c919",
+   "note": "“migrate … to eastern Mexico […]” names Central America as a wintering place, with no hedge.",
+   "rests_on": [
+    "wp:Ecology/p1/s1"
+   ]
+  },
+  {
+   "bird": "Antrostomus vociferus",
+   "fact": "label-1",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Named after its song",
+   "key_sha256": "033200c206546374b5c9a102c359a5af1c13a72d4f03f6bf4d2da4b1bcf7db06",
+   "note": "“It is named […]” carries the title. The lines beneath on hearing, the notes and the confusion with the chuck-will's-widow are about its song and do not go against it.",
+   "rests_on": [
+    "wp:lead/p1/s3",
+    "wp:lead/p1/s2",
+    "habits2",
+    "voice1",
+    "voice1",
+    "wp:Description/p2/s1"
+   ]
+  },
+  {
+   "bird": "Antrostomus vociferus",
+   "fact": "label-2",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its length",
+   "key_sha256": "87ff56f5a0b7af912a4b17a324ade827a7287b8d1eefc8c96b6ff368091551f2",
+   "note": "“measures 22–27 cm … in length” is the length, as the row's name says.",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Antrostomus vociferus",
+   "fact": "label-3",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its wings, spread",
+   "key_sha256": "85cd8d51cf186a204f31801e5924ed86312dc26fabee187e9927269218e65295",
+   "note": "“spans 45–50 cm … across the wings” is the wingspan, which “Its wings, spread” fairly names.",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Antrostomus vociferus",
+   "fact": "label-4",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Size and look",
+   "key_sha256": "b672d60e5fa4b0d40ea205090f940e4c8409dae8a406e7e1cfb30a2a45b90ca3",
+   "note": "The part holds the measurements (length, wingspan, weight, tail, bill) and the plumage and bill descriptions, so “Size and look” claims nothing more.",
+   "rests_on": [
+    "wp:Description/p1/s1",
+    "wp:Description/p1/s1",
+    "wp:Description/p1/s1",
+    "wp:Description/p1/s2",
+    "wp:Description/p1/s2",
+    "wp:Description/p1/s3",
+    "look1",
+    "wp:Description/p1/s4",
+    "wp:Description/p1/s5"
+   ]
+  },
+  {
+   "bird": "Antrostomus vociferus",
+   "fact": "label-5",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "A 1903 book says:",
+   "key_sha256": "a83a917f02c85b72045646e0d94e5cbe8e53d639cbc3be350932df4f163eb91b",
+   "note": "The quotation with “2 eggs” is from Coues, Key to North American Birds, vol. 2, 1903, p. 567, so “A 1903 book” is the right kind of source and year.",
+   "rests_on": [
+    "nest2"
+   ]
+  },
+  {
+   "bird": "Antrostomus vociferus",
+   "fact": "label-6",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the game card, the nest is:",
+   "key_sha256": "248b79cfcb03da0417a0a9ea502bf026f058f41350eb4da703d7f8016e7621a5",
+   "note": "The game card prints “nest: wild”, which the label introduces as the nest.",
+   "rests_on": [
+    "card:nest"
+   ]
+  },
+  {
+   "bird": "Antrostomus vociferus",
+   "fact": "which",
+   "kind": "say",
+   "round": "602",
+   "verdict": "doubt",
+   "line": "The United States (without Alaska and Hawaii) and Canada are filled whole, though the book says “Eastern U. S.” and takes the bird north in Canada only to latitude 54°. Not drawn are the book’s limits, the Gulf coast, where it has the bird winter, and the West Indies, where it calls the bird casual. Mexico and Central America are filled for a sentence of Wikipedia’s.",
+   "key_sha256": "d086454a5b33ff13420e0479af38ec11468fd30ece8955911e349975a62333d4",
+   "note": "Most of the line matches the grounds: the map fills \"United States (main part), Canada\" and \"Mexico, Central America\", the book says \"Eastern U. S.\", \"N. in Canada to lat. 54°\" and \"winters on our Gulf coast\", and these are listed as not drawn. But the book says \"casual in some of the West Indies\", and the line drops \"some\". Also, \"without Alaska and Hawaii\" reads more into \"main part\" than the grounds spell out.",
+   "rests_on": [
+    "habitat2",
+    "wp:Ecology/p1/s1"
+   ]
+  },
+  {
+   "bird": "Antrostomus vociferus",
+   "fact": "which",
+   "kind": "say",
+   "round": "603",
+   "verdict": "true",
+   "line": "Canada and the main part of the United States are filled whole, though the book says “Eastern U. S.” and takes the bird north in Canada only to latitude 54°. Not drawn are the book’s limits, the Gulf coast, where it has the bird winter, and the West Indies, in some of which it calls the bird casual. Mexico and Central America are filled for a sentence of Wikipedia’s.",
+   "key_sha256": "aa2f8ed727a2cef2f87e12ea88c07da4dd1c1a9153469a84846dc117a69364ad",
+   "note": "The line matches the legend and the map's grounds. Canada and 'United States (main part)' are filled as breeding from the book's 'Eastern U. S. and British Provinces, N. in Canada … to lat. 54°'. The limits, 'winters on our Gulf coast' and 'casual in some of the West Indies' are listed as not drawn, and Mexico and Central America are filled from Wikipedia's 'eastern Mexico and […]'. Leaving out the undrawn 'S. in winter to Guatemala' is an omission, not a fault.",
+   "rests_on": [
+    "habitat2",
+    "wp:Ecology/p1/s1"
+   ]
+  },
+  {
+   "bird": "Antrostomus vociferus",
+   "fact": "note-5",
+   "kind": "note",
+   "round": "627",
+   "verdict": "true",
+   "line": "From a 1903 book: the United States (without Alaska and Hawaii) and Canada, each filled whole, though the first line below gives the bird only the east of the one and the centre and south-east of the other. Mexico and Central America are filled whole for a sentence of Wikipedia’s, which names only the east of Mexico; the book takes the bird south in winter only to Guatemala. The south-east of the United States, where the first line has it winter too, shows as breeding land alone. The West Indies, in some of which the book calls it casual, are not filled.",
+   "key_sha256": "b44887e40eaa7b74f7eb785cc83a0742da0d12ea02c040a4f43f7e4eb219d9b9",
+   "note": "The map fills \"Breeds: United States (main part), Canada\" and \"Winters: Mexico, Central America\", so the south-east US shows as breeding land only. The book's \"Eastern U. S. and British Provinces\", \"S. in winter to Guatemala\" and \"casual in some of the West Indies\" (listed as not drawn) match the note, as do the first line's \"Canada's centre and south-east and the east of the United States\" and the Wikipedia sentence's \"eastern Mexico and […]\".",
+   "rests_on": [
+    "habitat2",
+    "wp:Ecology/p1/s1",
+    "wp:Ecology/p1/s1",
+    "habitat2",
+    "habitat2",
+    "wp:Ecology/p1/s1",
+    "habitat2",
+    "habitat2"
+   ]
+  }
+ ]
+}

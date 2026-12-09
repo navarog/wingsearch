@@ -1,0 +1,52 @@
+{
+ "about": "answers of the second reading, one per part (item id, then the number of the part), each with the words that were given",
+ "entries": {
+  "s-1": {
+   "same": true,
+   "note": "The vernacular names are printed in capitals and small capitals (type style); their large initials agree with the capitals of the words (small b in BLACK-BILLED). 'MAG-/PIE' in the first name is divided at a line end and compared as one word. The apostrophe in Hudson's is curly in the print, as in the words. The first figure of 333 is printed heavier than the other two but reads 3. The stress marks in pi'ca and hudson'ica are printed as slanted prime-like strokes; the words give them as straight apostrophes in the same places (not counted as a difference).",
+   "words": "P. pi'ca hudson'ica. (Of Hudson’s Bay. Fig. 333.) American Magpie. Black-billed Magpie."
+  },
+  "size2-1": {
+   "same": true,
+   "note": "'grad-/uated' is divided at a line end.",
+   "words": "Length 15 or 20 inches, according to development of tail, which is a foot or less long, extremely graduated; extent about 2 feet; wing about 8.00; outer primary short, slender, and falcate; bill 1.25; tarsus 1.67; middle toe and claw 1.50. ♀ rather smaller than ♂, but alike in color."
+  },
+  "number1-1": {
+   "same": true,
+   "words": "extent about 2 feet"
+  },
+  "habitat1-1": {
+   "same": true,
+   "note": "'Califor-/nia' is divided at a line end.",
+   "words": "Western N. Am. from the Great Plains to the Pacific, except most parts of California, common; N. to the Yukon valley"
+  },
+  "range1-1": {
+   "same": true,
+   "note": "'ex-/tremely' is divided at a line end.",
+   "words": "The American Magpie is extremely similar to the notorious bird of Europe, and attempts to establish specific characters have failed."
+  },
+  "nest1-1": {
+   "same": true,
+   "words": "The nest is usually placed in thickets or shrubbery, more rarely high in trees, and is as big as a bushel, bristling with a chevaux-de-frise of sticks outside, with a lateral covered way leading to the nest proper inside, which is built of finer materials and is of ordinary dimensions, with a cavity about 6.00 in diameter by 4 deep."
+  },
+  "nest2-1": {
+   "same": true,
+   "words": "Eggs 6–9, even 10, usually 7; commonly 1.20 to"
+  },
+  "nest2-2": {
+   "same": true,
+   "note": "'usu-/ally' is divided at a line end. The mark in 'April-June' is a dash of the same length as the range dashes of the figures, as in the words.",
+   "words": "1.40 long by 0.85 to 1.00 broad, averaging 1.30 × 0.90, pale drab, sometimes with a greenish tint, heavily dotted, dashed, and blotched with purplish and various brown shades, which usually cover the whole surface and sometimes hide the ground color: laid April–June or even July, in different latitudes."
+  },
+  "habits1-1": {
+   "same": true,
+   "note": "The quotation marks round 'better' are curly double marks in the print, as in the words.",
+   "words": "It is a rather larger and “better” bird, though quite as much of a rascal."
+  },
+  "look1-1": {
+   "same": true,
+   "note": "'Lus-/trous' and 'espe-/cially' are divided at line ends.",
+   "words": "Lustrous black, with green, purple, violet, and even golden iridescence, especially on tail and wings."
+  }
+ }
+}

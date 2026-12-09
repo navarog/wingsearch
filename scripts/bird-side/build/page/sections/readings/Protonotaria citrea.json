@@ -1,0 +1,940 @@
+{
+ "about": "A second reader’s verdict on every line, note, title and name of a page in sections. Each reading is held to the very words read: “key_sha256” is the SHA-256 of the line, then “ ⟵ ”, then the words it rests on joined by “ ¦ ” (sections.reading_key); the generator makes those words anew from the pinned sources and looks the hash up. “rests_on” names where those words stand. The grounds themselves are not kept (they may be sentences of Wikipedia’s); a reader’s note is kept with any row of five words or more of such a sentence cut short. Written by tools/sections_readings.py.",
+ "readings": [
+  {
+   "bird": "Protonotaria citrea",
+   "fact": "lead1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "This small songbird is named for its feathers: they look like the yellow robes that clerks of the Pope, called prothonotaries, once wore.",
+   "key_sha256": "9477c18d13c44e96ffe6199060f98b0884d00c8ccb0ea27488983c5a40b98850",
+   "note": "The grounds say it is 'named […])'. 'Clerks of the Pope' is a plain rewording of 'papal clerks'.",
+   "rests_on": [
+    "wp:lead/p1/s1",
+    "wp:lead/p1/s2"
+   ]
+  },
+  {
+   "bird": "Protonotaria citrea",
+   "fact": "lead2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A 1903 book describes the grown male and female as golden-yellow, paler on the belly. The yellow changes to olive on the back, and then to bluish-ashy on the rump, wings and tail.",
+   "key_sha256": "ceb2febe6d6e0d10d06ba16864eab09a1a574e741b0b4da359024c45cf0efa36",
+   "note": "Coues 1903 says 'Adult ♂ ♀: Golden-yellow, paler on belly, changing to olivaceous on back, thence to bluish-ashy on rump, wings, and tail'. The line keeps the right source and year.",
+   "rests_on": [
+    "size1"
+   ]
+  },
+  {
+   "bird": "Protonotaria citrea",
+   "fact": "lead2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In its finest feathers, the book says, the yellow of the head sometimes becomes orange-red.",
+   "key_sha256": "9a74e7c11007a3834a1c6ce22a177884606828a675446c078b49a03916f4dfc8",
+   "note": "The book says 'In highest feather the yellow of the head sometimes becomes orange-red'. The line keeps 'sometimes', and 'finest feathers' is a plain rewording of 'highest feather'.",
+   "rests_on": [
+    "orange"
+   ]
+  },
+  {
+   "bird": "Protonotaria citrea",
+   "fact": "lead3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The 1903 book calls it a beautiful species, striking in form and colours, with sedate manners.",
+   "key_sha256": "caeda7f3dc4b16c4b4649471ccff1f1017f5375692e131c947f78e0d69dcddba",
+   "note": "The book says 'A beautiful species, of striking form and colors, and sedate manners'.",
+   "rests_on": [
+    "nest1"
+   ]
+  },
+  {
+   "bird": "Protonotaria citrea",
+   "fact": "len",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "How long: 13 cm",
+   "key_sha256": "78b0655cb3480f31e16568961d46212a6dc87bc18a0245142ff9166c956e692e",
+   "note": "The sentence says 'is 13 cm […]'.",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Protonotaria citrea",
+   "fact": "span",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wings spread: 22 cm",
+   "key_sha256": "dbb6b0854e98692acb585d9ab1db6022d37be508b1613ae3c6afed6462d9ad6a",
+   "note": "The sentence says 'has a wingspan […]', so the figure is the wingspan, not the wing.",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Protonotaria citrea",
+   "fact": "weight",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "How heavy, on average: 14.3 g",
+   "key_sha256": "0e75965e976247bb2ba3386b2707bf70292683b0b5f981399fdbe84c0b10690e",
+   "note": "The sentence says 'weighs a mean […]', and 'on average' keeps the mean.",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Protonotaria citrea",
+   "fact": "look1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its back is olive and its wings and tail are blue-grey; underneath it is yellow. The bill is pointed and rather long, and the legs are black.",
+   "key_sha256": "cfab7666ecb77e61a4cb7ea42669e96aba9d71997ac6e30d791e0413e4c61201",
+   "note": "The sentence gives 'olive-coloured back […]'. 'Rather long' keeps the hedge 'relatively'.",
+   "rests_on": [
+    "wp:Description/p1/s2"
+   ]
+  },
+  {
+   "bird": "Protonotaria citrea",
+   "fact": "look2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A grown male’s head is bright orange-yellow. Females and young birds are duller, with a yellow head.",
+   "key_sha256": "45a807900cb1f8eb66cfa8743fb656009c86f07e7642b14a13fc3d9ee0f004dc",
+   "note": "The grounds say 'The adult male […]' and 'Females and immature […]'.",
+   "rests_on": [
+    "wp:Description/p1/s3",
+    "wp:Description/p1/s4"
+   ]
+  },
+  {
+   "bird": "Protonotaria citrea",
+   "fact": "hab1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its breeding places are mostly hardwood swamps.",
+   "key_sha256": "3b51d35ce4366d42e764b8afc5a0daaee034478bf33eb7d352cb1061e335cb1b",
+   "note": "The sentence says it 'mostly breeds in […]', and the line keeps 'mostly'. Leaving out the region is no fault.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s1"
+   ]
+  },
+  {
+   "bird": "Protonotaria citrea",
+   "fact": "hab1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It may also nest beside other water: a pond, a stream, a creek or a swimming pool.",
+   "key_sha256": "ad8409276109a1cc1979b7ee7c4692282c6d475fe7b22ded6142125466c37b07",
+   "note": "The line keeps the source's hedge: \"it may nest […]\".",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s2"
+   ]
+  },
+  {
+   "bird": "Protonotaria citrea",
+   "fact": "hab2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A 1903 book has it living in swamps and thickets.",
+   "key_sha256": "79085dbcfafb8cbb068ff7796e12bd9eff52fca379e768f7555bcc084e7cc86d",
+   "note": "Coues 1903 says \"inhabiting swamps and thickets\", and the ground names the book and the year.",
+   "rests_on": [
+    "nest1"
+   ]
+  },
+  {
+   "bird": "Protonotaria citrea",
+   "fact": "hab3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In winter it lives mainly in mangrove swamps.",
+   "key_sha256": "86386703628bb7b875c3404770ef2e380316d7104686d7a00ba36addf3853e3d",
+   "note": "\"primarily in mangrove swamps\" is rendered as \"mainly\", so the hedge is kept. Leaving out the regions is no fault.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p3/s1"
+   ]
+  },
+  {
+   "bird": "Protonotaria citrea",
+   "fact": "food1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It feeds mainly on insects and snails, and hunts for them busily among low leaves.",
+   "key_sha256": "d12a304bf5363c8949020d505006a1fb155715abfe44863a22ba1b8454e677c3",
+   "note": "\"forages actively in […]\": the hedge \"mainly\" is kept, and \"busily\" is a plain word for \"actively\".",
+   "rests_on": [
+    "wp:Behavior_and_ecology/p2/s1"
+   ]
+  },
+  {
+   "bird": "Protonotaria citrea",
+   "fact": "clutch",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Eggs in a clutch: 3–7 eggs",
+   "key_sha256": "61066408aa0c24df26e57f4474afa9c529d4548f94a32cd902ef2e4972d7948a",
+   "note": "The sentence says \"the female ... lays 3–7 eggs\", and the figure matches in number and span.",
+   "rests_on": [
+    "wp:Behavior_and_ecology/p1/s2"
+   ]
+  },
+  {
+   "bird": "Protonotaria citrea",
+   "fact": "nest1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Among the eastern warblers it alone makes its nest in cavities, natural or artificial. Sometimes it uses an old hole of a downy woodpecker.",
+   "key_sha256": "a9681c3cb76f59def71c0906be26fa029c635664c5382b77e438214fa9b29016",
+   "note": "\"the only eastern […]\": the line keeps the scope, the \"only\" and the \"sometimes\".",
+   "rests_on": [
+    "wp:Behavior_and_ecology/p1/s1"
+   ]
+  },
+  {
+   "bird": "Protonotaria citrea",
+   "fact": "nest1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A 1903 book finds the nest in holes or other sheltered cavities of trees, stumps and logs, built of the most mixed materials.",
+   "key_sha256": "69049d05c704e1f3e96c2ea7fde15b66f50c71ac18bfaaff99238e670376f161",
+   "note": "Coues 1903: \"nest in holes or other sheltered cavities in trees, stumps, and logs, of the most miscellaneous materials\". \"Mixed\" is a plain word for \"miscellaneous\".",
+   "rests_on": [
+    "nest1"
+   ]
+  },
+  {
+   "bird": "Protonotaria citrea",
+   "fact": "eggs1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The eggs, a 1903 book says, are creamy white, thickly speckled with brown and gray.",
+   "key_sha256": "f79b9ae10cfa93430be21cf3815b238110827af9b837672fbf8aeb7daf91dfe9",
+   "note": "Coues 1903: \"creamy white, profusely speckled with brown and gray\". \"Thickly\" is a fair plain word for \"profusely\".",
+   "rests_on": [
+    "nest1"
+   ]
+  },
+  {
+   "bird": "Protonotaria citrea",
+   "fact": "beh1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Spring is when people often see them in wetlands, fetching food or nest material for their mates.",
+   "key_sha256": "ab0025dfe4e585a39fb6d3843046a1b39a80ccb4eec7892c93df835141ff6498",
+   "note": "\"During the spring […]\": the line keeps \"often\".",
+   "rests_on": [
+    "wp:lead/p3/s2"
+   ]
+  },
+  {
+   "bird": "Protonotaria citrea",
+   "fact": "voice1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its song is simple, loud and ringing: “sweet” five times over.",
+   "key_sha256": "d999d1e1d00e64a770508269dc4441144c9214bf21f7dd1fca99bcc5f7867cd7",
+   "note": "\"a simple, loud […]\" has five repetitions, which matches \"five times over\".",
+   "rests_on": [
+    "wp:Behavior_and_ecology/p3/s1"
+   ]
+  },
+  {
+   "bird": "Protonotaria citrea",
+   "fact": "voice2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its call, a dry, loud “chip”, is like the hooded warbler’s. In flight it calls a loud “seeep”.",
+   "key_sha256": "10ae6367206b55b9770600a3e7841ab89cd0124025182b3d10f67a3656ed079c",
+   "note": "The grounds say \"The call is […]\" and \"Its flight call […]\". The line says the same.",
+   "rests_on": [
+    "wp:Behavior_and_ecology/p3/s2",
+    "wp:Behavior_and_ecology/p3/s3"
+   ]
+  },
+  {
+   "bird": "Protonotaria citrea",
+   "fact": "which",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book says “Eastern U. S., southerly”: the east of the United States, chiefly towards the south. For those words the main part of the United States is filled, more land than the book means; the West is left plain again for a sentence of Wikipedia’s. The book’s limits to the north and the west are not drawn.",
+   "key_sha256": "b73ee3b6bdf752464e78af72c35096645c2690ab01fdf987d0e6a63d88efc4aa",
+   "note": "The line matches the legend: \"Lives: 'Eastern U. S., southerly' … United States (main part)\" and \"Not here: 'western United States' … West\". It openly says the fill covers more than the book means, and the listed limits are \"Named in the book, not drawn\".",
+   "rests_on": [
+    "range1"
+   ]
+  },
+  {
+   "bird": "Protonotaria citrea",
+   "fact": "rng1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "It mostly breeds in the eastern United States and in the extreme south-east of Ontario.",
+   "key_sha256": "4b3c8bc275fd2684575faa7c3b99f51be13ee1435ed89ae9da97847d64b2d9ed",
+   "note": "In the source, \"mostly breeds in […]\" puts \"mostly\" on the habitat. The line moves \"mostly\" onto the places, so it can be read to say it also breeds in other places, which the grounds do not say.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s1"
+   ]
+  },
+  {
+   "bird": "Protonotaria citrea",
+   "fact": "rng1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In the western United States it shows up in some parts as a rare vagrant, California most of all.",
+   "key_sha256": "31e685878bf6b44222696fe5534458f45e25f0cf9a8db4de6017ed61e3ae1a73",
+   "note": "The grounds say \"a rare vagrant […]\". The line keeps \"rare\", \"parts\" and \"most notably\".",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p4/s1"
+   ]
+  },
+  {
+   "bird": "Protonotaria citrea",
+   "fact": "rng2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It spends the winter in Central America, the West Indies and the north of South America.",
+   "key_sha256": "9d1daefc7e22e8ce83d13ae3d0e57a3fc991da33ed4e4dad5d434c44990a6a02",
+   "note": "The grounds say \"winter in the […]\". Leaving out \"primarily in mangrove swamps\" is an omission, not a fault.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p3/s1"
+   ]
+  },
+  {
+   "bird": "Protonotaria citrea",
+   "fact": "rng2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "During spring migration they stand out especially in Belize.",
+   "key_sha256": "43a30c1430659165342ada3d5eed463078e07bb26ad80254712e646fbaf345bf",
+   "note": "The grounds say \"particularly prominent in […]\".",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p2/s2"
+   ]
+  },
+  {
+   "bird": "Protonotaria citrea",
+   "fact": "rng3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A 1903 book follows it north to Virginia, southern Michigan and south-eastern Minnesota, and west to Kansas, Nebraska, Indian Territory and Texas.",
+   "key_sha256": "4cfb750a8a9eec37a18d184da80dedee38a97d37eb40eec3ce185f9277f77c1b",
+   "note": "The book's words are \"N. to Virginia, southern Michigan, and S. E. Minnesota … W. to Kansas, Nebraska, Indian Territory, and Texas\". The grounds name it as a book of 1903.",
+   "rests_on": [
+    "range1"
+   ]
+  },
+  {
+   "bird": "Protonotaria citrea",
+   "fact": "rng3b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book adds that it comes “casually” to Maine and Ontario, and that it “winters extra-limital”: beyond the limits, with no land named.",
+   "key_sha256": "83e6f923d96e412d82f8c075eb350c264dcb16b27cc344d86e4634263a994e5e",
+   "note": "The book says \"casually to Maine and Ontario\" and \"winters extra-limital\", and names no wintering land.",
+   "rests_on": [
+    "range1"
+   ]
+  },
+  {
+   "bird": "Protonotaria citrea",
+   "fact": "status-wp",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Canada lists these warblers as endangered.",
+   "key_sha256": "b4f003eaf9d10510f609d2547db970ba48d517899bb993d4ca0e262cc6cf045d",
+   "note": "The grounds say \"listed as endangered […]\".",
+   "rests_on": [
+    "wp:Conservation_status/p1/s3"
+   ]
+  },
+  {
+   "bird": "Protonotaria citrea",
+   "fact": "con1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its numbers are going down, because it is losing the places where it lives.",
+   "key_sha256": "af83074b5c819fa737f7183115303a3707f6e50c7f66bf28b7271fcd8fbb2f3f",
+   "note": "The grounds say \"declining in numbers […]\".",
+   "rests_on": [
+    "wp:Conservation_status/p1/s1"
+   ]
+  },
+  {
+   "bird": "Protonotaria citrea",
+   "fact": "con2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The brown-headed cowbird is a parasite of these warblers, and the house wren does better than they do in the contest for nest sites.",
+   "key_sha256": "61bea979d1efdd715214ddd17f668649ba612057e829849b880dfcd5ca097ba4",
+   "note": "Matches 'experience parasitism by […]'.",
+   "rests_on": [
+    "wp:Conservation_status/p1/s2"
+   ]
+  },
+  {
+   "bird": "Protonotaria citrea",
+   "fact": "ont",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Ontario’s breeding birds, 2008 estimate: about 30 birds",
+   "key_sha256": "6c405f831c7fdd62d26f51944fab84c7fb54d5b590d302d4327b6347da3e417f",
+   "note": "Matches 'approximately 30 individuals […]'. The hedge, figure and year are kept.",
+   "rests_on": [
+    "wp:Conservation_status/p1/s3"
+   ]
+  },
+  {
+   "bird": "Protonotaria citrea",
+   "fact": "pairs",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Pairs in one South Carolina forest: over 2,000 pairs",
+   "key_sha256": "f366bb9b62b85d4c1072f1eb149811ff7583a81f68c453c0a14b3f35a80c728d",
+   "note": "'over 2,000 pairs' matches 'more than 2,000 pairs' in 'South Carolina's Francis […]'. The name fits the figure.",
+   "rests_on": [
+    "wp:Conservation_status/p1/s4"
+   ]
+  },
+  {
+   "bird": "Protonotaria citrea",
+   "fact": "con3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The species holds on in protected places. One is the Francis Beidler Forest in South Carolina, with the densest population known.",
+   "key_sha256": "daaf9dc57f47ac70c40e6803a8db607cae6410fa3e189a6e5f19f9450adbda38",
+   "note": "Matches 'persists in protected […]' and 'the densest known population'.",
+   "rests_on": [
+    "wp:Conservation_status/p1/s4"
+   ]
+  },
+  {
+   "bird": "Protonotaria citrea",
+   "fact": "ff1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A male often makes several nests in his territory and leaves them unfinished and unused. The real nest is the female’s work, and she lays the eggs.",
+   "key_sha256": "5c2f12e88104c2a46045b918ec45e0b5c2fa95df93a2f46fd61809146f7a1377",
+   "note": "Matches 'The male often […]'. The hedge 'often' is kept.",
+   "rests_on": [
+    "wp:Behavior_and_ecology/p1/s2"
+   ]
+  },
+  {
+   "bird": "Protonotaria citrea",
+   "fact": "ff2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "They often move in quick jerks, and they even crawl along sticks or trees upside down.",
+   "key_sha256": "3e5de1fbebe86bc663c4288f6697a11ef9a1768ce4439f0abbfe93300116a806",
+   "note": "Matches 'often move with […]'.",
+   "rests_on": [
+    "wp:lead/p3/s1"
+   ]
+  },
+  {
+   "bird": "Protonotaria citrea",
+   "fact": "ff3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In 1948 Alger Hiss denied, before the House’s committee on un-American activities, that he knew Whittaker Chambers. Chambers then testified that Hiss had once boasted to him of seeing this warbler beside the Potomac River.",
+   "key_sha256": "6ed3c7825beec87b131dd1eecde17a0c17433d923b854cbf6ebb6245c1cc80dd",
+   "note": "Hiss testified two days after August 3, 1948 that 'he did […]', and on August 7, 1948 Chambers testified Hiss 'once bragged … about seeing a […]'. The order and the year match.",
+   "rests_on": [
+    "wp:The_Hiss-Chambers_Hearing/p1/s1",
+    "wp:The_Hiss-Chambers_Hearing/p2/s1",
+    "wp:The_Hiss-Chambers_Hearing/p2/s2",
+    "wp:The_Hiss-Chambers_Hearing/p3/s2",
+    "wp:The_Hiss-Chambers_Hearing/p3/s3"
+   ]
+  },
+  {
+   "bird": "Protonotaria citrea",
+   "fact": "ff3b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Hiss then confirmed that he had spotted one on the Potomac. That convinced many on the committee that the two men knew each other.",
+   "key_sha256": "14f6d3c70c87fbbdf941051670020fd572d141d3007363c25f052a90dffd25c6",
+   "note": "Matches 'he haphazardly confirmed […]'. Leaving out 'haphazardly' is an omission, not an added claim.",
+   "rests_on": [
+    "wp:The_Hiss-Chambers_Hearing/p3/s4"
+   ]
+  },
+  {
+   "bird": "Protonotaria citrea",
+   "fact": "nam1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Buffon, a French scholar, described it in 1779 from a bird collected in Louisiana, and called it “Le figuier protonotaire” in French.",
+   "key_sha256": "dbce77e8473455de5e008afceb613eac8c4afe7159d844aef1c08faae96dc8d2",
+   "note": "Matches 'described by the […] … Buffon in 1779 … from a specimen […]' and 'coined the French […]'.",
+   "rests_on": [
+    "wp:Taxonomy/p1/s1",
+    "wp:Taxonomy/p1/s2"
+   ]
+  },
+  {
+   "bird": "Protonotaria citrea",
+   "fact": "nam2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Today this warbler is the only species of its genus, Protonotaria, which dates from 1858.",
+   "key_sha256": "5a305af796fa945661d56c947ab104b362363ed8322dea64cd4d0fb41e4a0cf7",
+   "note": "Matches 'now the only […]'.",
+   "rests_on": [
+    "wp:Taxonomy/p1/s5"
+   ]
+  },
+  {
+   "bird": "Protonotaria citrea",
+   "fact": "nam3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Protonotaria is from the Late Latin protonotarius: a prothonotary, a notary at the Byzantine court whose robes were golden-yellow. Citrea comes from the Latin citreus, the colour “citrine”.",
+   "key_sha256": "88bb653e26c399075c50511a1cbe109b53a56c2bb8cd0f65142bae8b4869e727",
+   "note": "Matches the grounds: Late Latin protonotarius, a notary at the Byzantine court […], and Latin citreus, the colour \"citrine\".",
+   "rests_on": [
+    "wp:Taxonomy/p2/s1",
+    "wp:Taxonomy/p2/s2"
+   ]
+  },
+  {
+   "bird": "Protonotaria citrea",
+   "fact": "nam3b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A 1903 book explains citrea as “pertaining to the citron; i. e., yellow”.",
+   "key_sha256": "7b25cfc46d9f43cb97c808df2145d972d18a995b36c0f04c6db3643674076ae5",
+   "note": "Coues, Key to North American Birds, 1903, p. 309 reads \"pertaining to the citron; i. e., yellow\". The kind of source and the year are right.",
+   "rests_on": [
+    "H:s"
+   ]
+  },
+  {
+   "bird": "Protonotaria citrea",
+   "fact": "nam4",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An older name for it is “golden swamp warbler”.",
+   "key_sha256": "4fe648c063bac58ed05f9b97e32560c0bff813bc3f37e47ecbac2ceb47963528",
+   "note": "\"It was once […]\" carries \"an older name\".",
+   "rests_on": [
+    "wp:Taxonomy/p2/s3"
+   ]
+  },
+  {
+   "bird": "Protonotaria citrea",
+   "fact": "note-1",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book’s two figures are a little larger. “Extent” is the book’s own word, set here beside the spread wings.",
+   "key_sha256": "aeaeb3916e474dab58a6713ee97c6de44525365ccfffcaa7420e62134019e577",
+   "note": "The book gives \"Length about 5.50\" (about 14.0 cm) and \"extent 9.25\" (23.5 cm). Both are a little larger than Wikipedia's 13 cm and 22 cm, and \"extent\" is the book's own word.",
+   "rests_on": [
+    "wp:Description/p1/s1",
+    "len",
+    "wp:Description/p1/s1",
+    "ext"
+   ]
+  },
+  {
+   "bird": "Protonotaria citrea",
+   "fact": "note-2",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "A flying beetle stands for “insects”.",
+   "key_sha256": "1ae0712833c5f0e4ff001b4bfa66d08099fd467ecaee6466d26bef8a4a8d7cbf",
+   "note": "The picture is a scarab beetle with wings spread, judged a stand-in for the word \"insects\", which the line says.",
+   "rests_on": [
+    "wp:Behavior_and_ecology/p2/s1"
+   ]
+  },
+  {
+   "bird": "Protonotaria citrea",
+   "fact": "note-3",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “N. to Virginia, southern Michigan, and S. E. Minnesota”, and the map does not draw it: a limit (“N. to”): the book says how far north the bird goes.",
+   "key_sha256": "72d6f94440e7696095425a0b1e754882271c4e59178bc99198cc583424959465",
+   "note": "\"N. to Virginia, southern Michigan, and S. E. Minnesota\" is a northern limit of the range, so it is rightly not drawn.",
+   "rests_on": [
+    "range1"
+   ]
+  },
+  {
+   "bird": "Protonotaria citrea",
+   "fact": "note-4",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “casually to Maine and Ontario”, and the map does not draw it: the book has the bird there only casually, and “to” names an end of its range.",
+   "key_sha256": "c16e71d25f35bede6e3e982bc8d21849ba2eee79a6602df7bce629d974bb6fd4",
+   "note": "\"casually to Maine and Ontario\": the book has the bird there only casually, and \"to\" marks an end of the range.",
+   "rests_on": [
+    "range1"
+   ]
+  },
+  {
+   "bird": "Protonotaria citrea",
+   "fact": "note-5",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “W. to Kansas, Nebraska, Indian Territory, and Texas”, and the map does not draw it: a limit (“W. to”): the book says how far west the bird goes.",
+   "key_sha256": "78d3d27185a94d6c8d778862d05ab3e1864b228e37fe3cf79f181498cb8d1791",
+   "note": "\"W. to Kansas, Nebraska, Indian Territory, and Texas\" is a western limit of the range.",
+   "rests_on": [
+    "range1"
+   ]
+  },
+  {
+   "bird": "Protonotaria citrea",
+   "fact": "note-6",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The United States is filled from a 1903 book. For two sentences of Wikipedia’s the West is left plain, and the Caribbean and seven lands of Central America are marked as winter lands. Ontario and South America are not filled: the lines below name only the extreme south-east of the one and the north of the other.",
+   "key_sha256": "a767d925b9d7823b2f151abb18e3056ce84cdca3e32f5c61b9e40d88bfe31724",
+   "note": "The map's own wording shows the United States (main part) filled from the book and the West left plain for the \"rare vagrant\" sentence. The \"winter in the […]\" sentence fills the Caribbean and seven Central American lands (Belize through Panama), while Ontario (\"extreme southeastern\") and South America (\"northern\") are left unfilled, as the line says.",
+   "rests_on": [
+    "range1",
+    "wp:Distribution_and_habitat/p3/s1",
+    "wp:Distribution_and_habitat/p3/s1",
+    "wp:Distribution_and_habitat/p4/s1",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p4/s1",
+    "wp:Distribution_and_habitat/p3/s1"
+   ]
+  },
+  {
+   "bird": "Protonotaria citrea",
+   "fact": "map-1",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “United States (main part)” (a subunit of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “Eastern U. S., southerly”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "2a69bd8c007c3f1cead885ebdd3b855ea801d9581e22f6cb9a0acd49e13622c3",
+   "note": "\"Eastern U. S., southerly\" names the U.S. as where the bird is found, which carries \"Lives\". The book means only the eastern part, which is no fault under the rule, and the West is set apart on the map as its own unfilled area.",
+   "rests_on": [
+    "range1"
+   ]
+  },
+  {
+   "bird": "Protonotaria citrea",
+   "fact": "map-2",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Caribbean” is filled and listed under “Winters”, for these words of Wikipedia’s: “West Indies”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "6923250a5b4636c3761f0c61cda8a38099acb830ebec1d4b3f40bb824831c80e",
+   "note": "\"The warblers winter […]\" names the West Indies as a wintering place without a hedge. \"primarily in mangrove swamps\" speaks of habitat, not of the land.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p3/s1"
+   ]
+  },
+  {
+   "bird": "Protonotaria citrea",
+   "fact": "map-3",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the areas “Belize”, “Guatemala”, “El Salvador”, “Honduras”, “Nicaragua”, “Costa Rica” and “Panama” are filled and listed under “Winters”, for these words of Wikipedia’s: “Central America”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "07c1db0c26e1582eb4dca3908c44087e132d49b4ca525f60331224943ff8c683",
+   "note": "\"winter in the […]\" names Central America as a wintering place without a hedge. The seven areas filled are all Central American lands.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p3/s1"
+   ]
+  },
+  {
+   "bird": "Protonotaria citrea",
+   "fact": "map-4",
+   "kind": "map",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "On the map the area “West (United States of America)” is left unfilled and listed under “Not here” (the bird is missing there), for these words of Wikipedia’s: “western United States”.",
+   "key_sha256": "00beac47399260f0cf1784f4ee53569fad17b82415492aadabbafc9cb9b33df0",
+   "note": "\"It is a […]\" says the bird does turn up there, if rarely. Leaving the area unfilled may be fair, but the sentence does not say the bird is missing from it.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p4/s1"
+   ]
+  },
+  {
+   "bird": "Protonotaria citrea",
+   "fact": "label-1",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "How long, in a 1903 book",
+   "key_sha256": "e58f0fe91d2503e83edf3a247f00cfe3be6fa9020e755707afd9595834147270",
+   "note": "\"Length about 5.50\" is from Coues, Key to North American Birds, 1903. The page keeps \"about\" and gives 14.0 cm, which is 5.50 inches.",
+   "rests_on": [
+    "len"
+   ]
+  },
+  {
+   "bird": "Protonotaria citrea",
+   "fact": "label-2",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "The 1903 book’s “extent”",
+   "key_sha256": "0fe901cf3fd5ef2c5159f65ed5c60a920b14c24738239dd9b6ef0938ea921c82",
+   "note": "\"extent 9.25\" is from the 1903 Coues book. The row is named for the book's own word \"extent\", and 23.5 cm matches 9.25 inches.",
+   "rests_on": [
+    "ext"
+   ]
+  },
+  {
+   "bird": "Protonotaria citrea",
+   "fact": "label-3",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Named for yellow robes",
+   "key_sha256": "b987d32e327fab79a75e5bc21d5897ab6fec7011aa125227e68ecb21f7787b06",
+   "note": "\"It is named […]\" carries the title.",
+   "rests_on": [
+    "wp:lead/p1/s1",
+    "wp:lead/p1/s2",
+    "size1",
+    "orange",
+    "nest1",
+    "wp:Description/p1/s1",
+    "len",
+    "wp:Description/p1/s1",
+    "ext"
+   ]
+  },
+  {
+   "bird": "Protonotaria citrea",
+   "fact": "label-4",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "An adult’s weight, on Wikidata",
+   "key_sha256": "12c2637fe89d6f0c69c565a71309c1001a3ae2793ce0b80540f383fc403f3c6d",
+   "note": "Wikidata gives \"mass: 14.9 gram; marked: object of statement has role: adult weight\", which matches the row's name.",
+   "rests_on": [
+    "wd:P2067"
+   ]
+  },
+  {
+   "bird": "Protonotaria citrea",
+   "fact": "label-5",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Size and look",
+   "key_sha256": "eb095dde7cb561b21b47bae0f56a9ac6c5b9fbd2d0b05c3920c969ff5ade8519",
+   "note": "What stands under the title is size (\"13 cm long, weighs a […]\", Wikidata's 14.9 g) and plumage, bill and legs. \"Size and look\" claims nothing more.",
+   "rests_on": [
+    "wp:Description/p1/s1",
+    "wd:P2067",
+    "wp:Description/p1/s2",
+    "wp:Description/p1/s3",
+    "wp:Description/p1/s4"
+   ]
+  },
+  {
+   "bird": "Protonotaria citrea",
+   "fact": "label-6",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "A 1903 book says:",
+   "key_sha256": "7d944feeccb9834ed574f59d4c70709c6d7a4f2a8214ba7eb22682e639a750fc",
+   "note": "\"eggs usually 4–5, but varying 3–7\" is cited to Coues, 1903, so \"A 1903 book says:\" names the right kind of source and year.",
+   "rests_on": [
+    "eggs"
+   ]
+  },
+  {
+   "bird": "Protonotaria citrea",
+   "fact": "label-7",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the game card, the nest is:",
+   "key_sha256": "ab247ea35f3b4496bdfdaa891b8f27a7c4b64e6c1a4f7c075638a52eb3e58d19",
+   "note": "\"The game card: nest: cavity.\" matches the line.",
+   "rests_on": [
+    "card:nest"
+   ]
+  },
+  {
+   "bird": "Protonotaria citrea",
+   "fact": "label-8",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Behaviour and voice",
+   "key_sha256": "8ddd29befe8b1e2cf7badcbfa195da3871eef656aead1f0ee27d414ffd053c77",
+   "note": "The title fits what stands under it: behaviour (\"often seen in […]\") and voice (the song \"sweet-sweet-sweet […]\", the \"chip\" call and the \"seeep\" flight call). It claims nothing beyond these.",
+   "rests_on": [
+    "wp:lead/p3/s2",
+    "wp:Behavior_and_ecology/p3/s1",
+    "wp:Behavior_and_ecology/p3/s2",
+    "wp:Behavior_and_ecology/p3/s3"
+   ]
+  },
+  {
+   "bird": "Protonotaria citrea",
+   "fact": "which",
+   "kind": "say",
+   "round": "602",
+   "verdict": "true",
+   "line": "The book says “Eastern U. S., southerly”: the east of the United States, chiefly towards the south. For those words the main part of the United States is filled whole, the West too, which is more land than the book means. The book’s limits to the north and the west are not drawn.",
+   "key_sha256": "3bf897b5b0e3ba5314c366be47c175b7d44d38ac484a8ec36e96109c75c440e9",
+   "note": "The book's words are \"Eastern U. S., southerly\", and \"chiefly towards the south\" is a fair plain reading. The map rule fills \"United States (main part)\" whole, and the book's N. and W. limits are listed as \"Named in the book, not drawn\", so the line describes the map as it is and admits the overfill.",
+   "rests_on": [
+    "range1"
+   ]
+  },
+  {
+   "bird": "Protonotaria citrea",
+   "fact": "rng1",
+   "kind": "say",
+   "round": "602",
+   "verdict": "true",
+   "line": "It breeds, mostly in hardwood swamps, in the eastern United States and in the extreme south-east of Ontario.",
+   "key_sha256": "b71520945872a6dc4f5f051ea60d5051f013138e4d3f4187cdceb454fc183786",
+   "note": "The ground says \"mostly breeds in […]\". The line keeps the hedge \"mostly\" and the places.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s1"
+   ]
+  },
+  {
+   "bird": "Protonotaria citrea",
+   "fact": "note-6",
+   "kind": "note",
+   "round": "602",
+   "verdict": "true",
+   "line": "The main part of the United States is filled from a 1903 book, the West with the rest, though a line below has the bird there only as a rare vagrant. The Caribbean and seven lands of Central America are marked as winter lands for a sentence of Wikipedia’s. Ontario and South America are not filled: the lines below name only the extreme south-east of the one and the north of the other.",
+   "key_sha256": "0456601d1c0169a13689d48909ff5e7701d2bc3ca0c7bdf68778f5132e3e34bd",
+   "note": "The book is dated 1903 in its ground (Coues, Key to North American Birds, 1903), and a line below says \"a rare vagrant […]\". Seven Central American lands plus the Caribbean are filled as Winters for \"winter in the […]\". The lines below name only \"extreme southeastern Ontario\" and \"northern South America\", and neither is filled.",
+   "rests_on": [
+    "range1",
+    "wp:Distribution_and_habitat/p3/s1",
+    "wp:Distribution_and_habitat/p3/s1",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p4/s1",
+    "wp:Distribution_and_habitat/p3/s1"
+   ]
+  },
+  {
+   "bird": "Protonotaria citrea",
+   "fact": "lead2",
+   "kind": "say",
+   "round": "604",
+   "verdict": "true",
+   "line": "A 1903 book has the grown male and female golden-yellow, paler on the belly. The yellow turns olive on the back, then bluish-ashy on rump, wings and tail.",
+   "key_sha256": "2e3d3c61e7b782604ea769d3b7293bcb64406a43adcc6a0e96c69d5e4646364c",
+   "note": "Coues 1903 says \"Adult ♂ ♀: Golden-yellow, paler on belly, changing to olivaceous on back, thence to bluish-ashy on rump, wings, and tail\". The line keeps the sexes, the order and the parts, and 'olive' plainly renders 'olivaceous'.",
+   "rests_on": [
+    "size1"
+   ]
+  },
+  {
+   "bird": "Protonotaria citrea",
+   "fact": "which",
+   "kind": "say",
+   "round": "604",
+   "verdict": "true",
+   "line": "For the book’s “Eastern U. S., southerly” (the east of the United States, chiefly towards the south) the whole main part of the United States is filled, the West too: more land than the book means. Its limits to the north and the west are not drawn.",
+   "key_sha256": "802a6115834d15ba47576541c8307b9809f43a51a6c4ce7abe09017d33da733a",
+   "note": "The legend and the map fill \"United States (main part)\" for the book's \"Eastern U. S., southerly\". The book's N. and W. limits appear only under \"Named in the book, not drawn\", so the line's account of more land than the book means, with the limits not drawn, matches its grounds.",
+   "rests_on": [
+    "range1"
+   ]
+  },
+  {
+   "bird": "Protonotaria citrea",
+   "fact": "note-6",
+   "kind": "note",
+   "round": "604",
+   "verdict": "true",
+   "line": "The main part of the United States is filled from a 1903 book, the West too, though a line below has the bird there only as a rare vagrant. The winter lands are marked for a sentence of Wikipedia’s. Ontario and South America are not filled: the lines below name only the extreme south-east of the one and the north of the other.",
+   "key_sha256": "7bb77f7ebfb90e7b2554303c166d1e2faa3b1128f08ba8df4a1abbe41b8d647b",
+   "note": "The map fills the United States (main part) from the book, and the page's line says \"rare vagrant to […]\". The winter lands rest on \"winter in the […]\". Ontario and South America are not among the filled areas, and the lines name only \"extreme southeastern Ontario\" and \"northern South America\".",
+   "rests_on": [
+    "range1",
+    "wp:Distribution_and_habitat/p3/s1",
+    "wp:Distribution_and_habitat/p3/s1",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p4/s1",
+    "wp:Distribution_and_habitat/p3/s1"
+   ]
+  },
+  {
+   "bird": "Protonotaria citrea",
+   "fact": "label-3",
+   "kind": "label",
+   "round": "604",
+   "verdict": "true",
+   "line": "Named for yellow robes",
+   "key_sha256": "8202318217556e3b12ed479ed22f0ac8ff590b27f963fe6d3dc5d749aa5d1f77",
+   "note": "The part's first line says \"It is named […])\". The title claims only that naming, and no ground under it says against it.",
+   "rests_on": [
+    "wp:lead/p1/s1",
+    "wp:lead/p1/s2",
+    "size1",
+    "orange",
+    "nest1",
+    "wp:Description/p1/s1",
+    "len",
+    "wp:Description/p1/s1",
+    "ext"
+   ]
+  }
+ ]
+}

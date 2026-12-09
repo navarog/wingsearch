@@ -1,0 +1,631 @@
+{
+ "bird": "Ocyphaps lophotes",
+ "slug": "crested-pigeon",
+ "name": "Crested Pigeon",
+ "sources": {
+  "wikipedia": "Crested_pigeon",
+  "wikidata": "Q167857"
+ },
+ "why": [
+  "The article names the beating, whistling take-off as the most distinctive thing this bird does, and comes back to it twice: which feather makes the sound, and what the sound may be for. So the lead is the whistling wings, with the 1865 book’s account of the flight beside it. The page has no picture, because the packet names no figure of the book.",
+  "The article is short (36 sentences), so the page is short too. Three of its figures stand as written (the length, the clutch, the days on the eggs) and one food word. The book of 1865 is used where its writer saw the bird himself: the flocks at water, the display on a branch, one nest with its eggs. The map is filled for the article’s first sentence alone."
+ ],
+ "parts": [
+  {
+   "part": "lead",
+   "title": "Wings that whistle",
+   "tiles": [
+    {
+     "line": {
+      "id": "lead1",
+      "say": "At take-off its wings beat and whistle. Of all it does, that sound is the most distinctive.",
+      "on": [
+       "wp:Behaviour/p1/s1"
+      ]
+     },
+     "big": true
+    },
+    {
+     "line": {
+      "id": "lead2",
+      "say": "A startled bird flies up with a whistling “call” that marks it out. The noise can be put down to air rushing over a primary feather of the wings that is modified.",
+      "on": [
+       "wp:Description/p2/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "lead3",
+      "say": "Most likely this sound does two things: it turns predators’ attention to the birds in the air, away from any left on the ground, and for other pigeons it is an alarm call.",
+      "on": [
+       "wp:Behaviour/p1/s1",
+       "wp:Behaviour/p1/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "lead4",
+      "say": "An 1865 book says no member of its group can match its rapid flight: after a few quick flaps it goes skimming off, seemingly with no further movement of its wings.",
+      "on": [
+       "habits1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "size",
+   "title": "Size and look",
+   "tiles": [
+    {
+     "ruler": {
+      "rows": [
+       {
+        "label": "How long",
+        "stat": {
+         "id": "len",
+         "fig": "30–34",
+         "unit": "cm",
+         "as": "30 to 34 cm",
+         "on": [
+          "wp:Description/p1/s1"
+         ]
+        }
+       }
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "look1",
+      "say": "It is a grey bird, tinged with green, pink and brown.",
+      "on": [
+       "wp:Description/p1/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "crest1",
+      "say": "On top of its head stands a slender black spike, which is feathered. The skin round its eyes is bright orange.",
+      "on": [
+       "wp:Description/p1/s3",
+       "wp:Description/p1/s5"
+      ]
+     },
+     "more": {
+      "id": "wings1",
+      "say": "Its wings are bronzed and striped with black; the primary feathers shimmer in places with green, blue, purple and brown.",
+      "on": [
+       "wp:Description/p1/s6"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "sexes1",
+      "say": "Male and female wear the same plumage, so telling one from the other is almost impossible.",
+      "on": [
+       "wp:Description/p1/s9"
+      ]
+     },
+     "more": {
+      "id": "young1",
+      "say": "Young birds are duller in colour, and their wings are not bronzed.",
+      "on": [
+       "wp:Description/p1/s7"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "habitat",
+   "tiles": [
+    {
+     "line": {
+      "id": "hab1",
+      "say": "It lives in grassland with a light cover of trees, in the country and in towns alike.",
+      "on": [
+       "wp:Distribution_and_habitat/p1/s1"
+      ]
+     },
+     "more": {
+      "id": "hab1b",
+      "say": "Other places where it can be seen: golf courses, sports grounds, pastoral land, homestead gardens and watercourses.",
+      "on": [
+       "wp:Distribution_and_habitat/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "hab2",
+      "say": "An 1865 book calls it exclusively a bird of the plains of the interior.",
+      "on": [
+       "habitat1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "food",
+   "tiles": [
+    {
+     "tiles": [
+      {
+       "icon": "delapouite/grain",
+       "word": {
+        "id": "eat1",
+        "wpw": "wp:Distribution_and_habitat/p1/s3",
+        "from": "grains"
+       }
+      }
+     ]
+    },
+    {
+     "line": {
+      "id": "food1",
+      "say": "It forages for grains.",
+      "on": [
+       "wp:Distribution_and_habitat/p1/s3"
+      ]
+     },
+     "more": {
+      "id": "food1b",
+      "say": "A noxious weed, Echium plantagineum, is often among its food.",
+      "on": [
+       "wp:Distribution_and_habitat/p1/s3"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "nesting",
+   "tiles": [
+    {
+     "figs": [
+      {
+       "kicker": "Eggs in a clutch",
+       "stat": {
+        "id": "clutch",
+        "fig": "2",
+        "unit": "eggs",
+        "as": "two oval, white, glossy eggs",
+        "on": [
+         "wp:Breeding/p1/s7"
+        ]
+       },
+       "also": {
+        "label": "One nest in an 1865 book held:",
+        "stat": {
+         "id": "clutch-book",
+         "word": "size1",
+         "from": "two white eggs",
+         "to": "two white eggs"
+        }
+       }
+      },
+      {
+       "kicker": "Days the eggs are sat on",
+       "stat": {
+        "id": "incub",
+        "fig": "15–19",
+        "unit": "days",
+        "as": "around 15 to 19 days",
+        "on": [
+         "wp:Breeding/p1/s9"
+        ],
+        "q": "about"
+       }
+      }
+     ]
+    },
+    {
+     "line": {
+      "id": "eggs1",
+      "say": "The eggs are white, oval and glossy. Both parents sit on them.",
+      "on": [
+       "wp:Breeding/p1/s7",
+       "wp:Breeding/p1/s9"
+      ]
+     },
+     "more": {
+      "id": "eggs1b",
+      "say": "The article also says that hatching usually comes 3 weeks after laying.",
+      "on": [
+       "wp:Breeding/p1/s8"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nest1",
+      "say": "For a nest it usually has a platform of twigs, usually in a shrub or a tree.",
+      "on": [
+       "wp:Breeding/p1/s5",
+       "wp:Breeding/p1/s6"
+      ]
+     },
+     "more": {
+      "id": "nest1b",
+      "say": "It breeds all year round, though more commonly in the warmer months.",
+      "on": [
+       "wp:Breeding/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nestbook",
+      "say": "The writer of an 1865 book met with one nest, on 23 December 1839, in a low tree: a slight structure of small twigs, with the female sitting on two white eggs. He gives the size of the eggs:",
+      "on": [
+       "size1"
+      ]
+     },
+     "more": {
+      "id": "nestbookq",
+      "quote": "size1",
+      "from": "one inch and a quarter long",
+      "to": "nearly an inch broad"
+     }
+    },
+    {
+     "card": {
+      "id": "card-nest",
+      "card": "nest"
+     },
+     "label": "On the game card, the nest is:"
+    }
+   ]
+  },
+  {
+   "part": "behaviour",
+   "tiles": [
+    {
+     "line": {
+      "id": "beh1",
+      "say": "A male courts a female with an elaborate dance. He bobs up and down, and at every bob his wings open and shut like a fan.",
+      "on": [
+       "wp:Breeding/p1/s2"
+      ]
+     },
+     "more": {
+      "id": "beh1b",
+      "say": "A soft hooting goes with the dance, timed to the bobbing.",
+      "on": [
+       "wp:Breeding/p1/s3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "beh2",
+      "say": "It can be very sociable, and tends to appear in flocks of different sizes.",
+      "on": [
+       "wp:Behaviour/p1/s4"
+      ]
+     },
+     "more": {
+      "id": "beh2b",
+      "say": "An 1865 book says it frequently assembles in very large flocks.",
+      "on": [
+       "voice1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "beh3",
+      "say": "It runs with its crest held erect. When it lands, its tail tilts upward.",
+      "on": [
+       "wp:Description/p1/s4",
+       "wp:Behaviour/p1/s3"
+      ]
+     },
+     "more": {
+      "id": "beh3b",
+      "say": "An 1865 book tells more: on alighting on a branch it raises its tail and throws back its head until the two nearly meet, and puts up its crest, showing itself off to the utmost.",
+      "on": [
+       "habits2"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "range",
+   "map": {
+    "fills": []
+   },
+   "which": {
+    "id": "which",
+    "say": "The mainland of Australia is filled whole for a sentence of Wikipedia’s, though that sentence leaves out the tropical areas of the far north. The 1865 book names plains, a valley, the banks of a water and, for one locality by a river, South Australia; none of them is drawn as a place of its own.",
+    "on": [
+     "wp:lead/p1/s1",
+     "habitat1",
+     "habitat2",
+     "habitat3"
+    ]
+   },
+   "map_wikipedia": [
+    {
+     "area": "su-AUS",
+     "kind": "lives",
+     "rule": "named",
+     "word": {
+      "id": "mapw1",
+      "wpw": "wp:lead/p1/s1",
+      "from": "mainland Australia"
+     }
+    }
+   ],
+   "map_note": {
+    "text": "The map is filled for the first sentence of Wikipedia’s article: the mainland of Australia, whole. The tropical areas of the far north, which the first line below leaves out, are not taken out. An 1865 book names South Australia for one locality only; that state has no fill of its own and lies inside the mainland.",
+    "of": [
+     "mapw1",
+     "rng1",
+     "rng2b"
+    ]
+   },
+   "tiles": [
+    {
+     "line": {
+      "id": "rng1",
+      "say": "It lives widely all through mainland Australia. The exception is the tropical areas of the far north.",
+      "on": [
+       "wp:lead/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "rng2",
+      "say": "Earlier it was found only inland and in Western Australia.",
+      "on": [
+       "wp:Distribution_and_habitat/p1/s2"
+      ]
+     },
+     "more": {
+      "id": "rng2b",
+      "say": "The writer of an 1865 book knew no locality nearer the coast-line for it than the country near the bend of the river Murray in South Australia.",
+      "on": [
+       "habitat3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "rng3",
+      "say": "The same book cites Captain Sturt, who mentions it as numerous on the plains of Wellington valley and in the neighbourhood of the Morumbidgee.",
+      "on": [
+       "habitat2"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "conservation",
+   "tiles": [
+    {
+     "status": {
+      "id": "status",
+      "wd": "P141"
+     }
+    },
+    {
+     "line": {
+      "id": "con1",
+      "say": "Its habitat has grown rapidly since settlement produced pastoral lands, and it has adapted to areas where grain is farmed.",
+      "on": [
+       "wp:Distribution_and_habitat/p1/s2",
+       "wp:Distribution_and_habitat/p1/s3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "con2",
+      "say": "An 1865 book has it abounding on the banks of the Namoi, tolerably abundant near the bend of the river Murray, and seen occasionally on the Liverpool Plains.",
+      "on": [
+       "habitat3"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "fun",
+   "facts": [
+    {
+     "head": {
+      "id": "ff1",
+      "say": "The writer of 1865 counted it among the loveliest of its family, and was sorry: a bird that lived only on the inland plains, he wrote, could never become an object of general observation.",
+      "on": [
+       "habitat1"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff2",
+      "say": "In dry seasons, says the 1865 book, a flock that comes to a lagoon or a river-side for water generally picks a single tree, or even one branch, to gather on. Then all fly down at once to drink.",
+      "on": [
+       "voice1"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff3",
+      "say": "Just two pigeons of Australia have a crest that stands erect: this one and the spinifex pigeon. This one is the larger.",
+      "on": [
+       "wp:lead/p1/s2",
+       "wp:lead/p1/s3"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "names",
+   "tiles": [
+    {
+     "line": {
+      "id": "nam1",
+      "say": "Temminck described the species in 1822. In 1842 G. R. Gray set up the genus Ocyphaps, which holds this one species alone.",
+      "on": [
+       "wp:Taxonomy/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam2",
+      "say": "Sometimes people call it a wire-wing, and sometimes they call it a topknot pigeon.",
+      "on": [
+       "wp:lead/p1/s4"
+      ]
+     },
+     "more": {
+      "id": "nam2b",
+      "say": "It shares a common name with Eastern Australia’s Lopholaimus antarcticus, which is reddish and crested.",
+      "on": [
+       "wp:lead/p1/s4"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam3",
+      "say": "Other common names call it a bronzewing or a dove, again marked out by its crest. An 1865 book heads its account “Crested Bronze-wing”.",
+      "on": [
+       "wp:Taxonomy/p2/s2",
+       "H:s"
+      ]
+     },
+     "more": {
+      "id": "nam3b",
+      "say": "The book also gives the name “The Crested Pigeon of the Marshes”, with a reference to Sturt’s two expeditions to the interior of Southern Australia.",
+      "on": [
+       "name1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam4",
+      "say": "It has two recognised subspecies. One occurs across the continent’s south. The other, whitlocki, lives in Western Australia, in regions of its centre and north.",
+      "on": [
+       "wp:Taxonomy/p1/s2"
+      ]
+     },
+     "more": {
+      "id": "nam4b",
+      "say": "The name whitlocki is for F. Lawson Whitlock. In those areas he collected bird specimens, and his collections were important.",
+      "on": [
+       "wp:Taxonomy/p1/s2",
+       "wp:Taxonomy/p1/s3"
+      ]
+     }
+    }
+   ]
+  }
+ ],
+ "status_read": [],
+ "candidates": [
+  {
+   "say": "A bird may look thin or plump: the article speaks of two sizes commonly seen.",
+   "on": [
+    "wp:Description/p1/s8"
+   ],
+   "why": "the sentence does not say what makes the two sizes; too unclear to tell a child"
+  },
+  {
+   "say": "With people about, it is a highly gregarious bird.",
+   "on": [
+    "wp:Behaviour/p1/s5"
+   ],
+   "why": "unclear what is meant; the line on flocks already says that it can be very sociable"
+  },
+  {
+   "say": "Its way of flying is like the spotted turtle dove’s.",
+   "on": [
+    "wp:Behaviour/p1/s3"
+   ],
+   "why": "a likeness to a bird the page does not otherwise name; the 1865 book’s account of the flight stands in the lead"
+  },
+  {
+   "say": "Some have placed it in the genus Geophaps, perhaps as a relative of Geophaps plumifera.",
+   "on": [
+    "wp:Taxonomy/p2/s1"
+   ],
+   "why": "left out for length; Its names has its four tiles"
+  },
+  {
+   "say": "A female that is interested generally stays where she is while the male comes near.",
+   "on": [
+    "wp:Breeding/p1/s4"
+   ],
+   "why": "left out for length; the dance and the hooting stand under Behaviour"
+  },
+  {
+   "say": "An 1865 book gives the head, face, throat, breast and abdomen as grey.",
+   "on": [
+    "look1"
+   ],
+   "why": "the article’s colours stand under Size and look; the book’s list adds only where the grey is"
+  },
+  {
+   "say": "An 1865 book says all the travellers who had crossed the Blue Mountains noticed the bird.",
+   "on": [
+    "habitat2"
+   ],
+   "why": "left out for length; the same passage’s words on Captain Sturt stand under Range"
+  },
+  {
+   "say": "An 1865 book praises its chaste colouring, its extremely elegant form and its graceful crest.",
+   "on": [
+    "habitat1"
+   ],
+   "why": "the first fun fact already has the writer’s praise in one word; the look is told from the article"
+  }
+ ],
+ "not_found": [
+  {
+   "id": "nf-weight",
+   "what": "weight",
+   "none": "a weight.",
+   "looked": "Wikipedia, “Crested pigeon”, the revision of 17 November 2026: no sentence, list, table or caption gives one. Wikidata, item Q167857, as it stood on 13 November 2026: no mass. Gould, 1865, vol. 2, pp. 139–140: none."
+  },
+  {
+   "id": "nf-span",
+   "what": "wingspan",
+   "none": "a wingspan.",
+   "looked": "Wikipedia, “Crested pigeon”, the revision of 17 November 2026: no sentence, list, table or caption gives one. Wikidata, item Q167857, as it stood on 13 November 2026: no wingspan. Gould, 1865, vol. 2, pp. 139–140: none."
+  }
+ ],
+ "doubts": [
+  "The picture: the packet names no figure of the book, so the page has no hero and opens with its lead.",
+  "The map, the mainland: the article’s first sentence names mainland Australia as the bird’s home, which is an area of the map’s set by itself (“Australia (main part)”), and that area is filled whole, by the clause for a land named outright. The sentence excepts the tropical areas of the far north; the set has no area for them, so they are not taken out, and the line under the map says so. No source in hand names Tasmania for the bird, and the island is not filled.",
+  "The map, the book (Gould, 1865): its passages name plains, a valley, the banks of rivers and the plain where one nest was found, which are no lands of the map’s set, and one state, South Australia, as the land in which one locality lies (the country near a bend of the Murray, the nearest to the coast that the writer knew). By the rule of names a land named for one district is not filled, so the state has no fill of its own. The map has no list of places not drawn: no book fills it, and the checker allows no such list then; the line beside the map names the book’s places. The state lies inside the mainland’s fill, so the picture is the same either way. Had the state been filled for the book, the generator would have refused the mainland from the sentence (a sentence’s fill may not cover the whole of a book’s), and the map would have shown one state for a bird of the whole mainland. A reader may rule otherwise. The Blue Mountains are named only for the travellers who crossed them, not as a place of the bird, and a range of mountains is not drawn in any case; no line of the page names them.",
+  "The map, Western Australia: the sentence on the two subspecies gives one of them to parts of that state and the other to the continent’s south, and another sentence says where the bird was found before settlement. The state lies inside the mainland, which the first sentence names outright; a second place for it would change nothing on the map and is not made. The guide’s rule on parts (a land filled in the parts that sentences name, and not whole) is read here so: the mainland is itself the part that a sentence names, and the sentence on subspecies takes in the continent’s south as well as the state.",
+  "The book’s line that cites Sturt’s work on the interior of Southern Australia gives a name the bird has in that work; it is a name, not a place, and stands under Its names only.",
+  "The lead’s line on what the sound may be for rests on two sentences: the second begins with “This”, and only the one before it says that the sound of the wings at take-off is meant.",
+  "Hatching: one sentence has both parents sitting for about 15 to 19 days, the sentence before it has the eggs usually hatching 3 weeks after laying. The two do not quite agree. The span of days stands as the figure and the 3 weeks in a line under the eggs, told as the article’s as well.",
+  "Wikidata has a figure for the days on the eggs whose only source is a handbook that this site may link to and may not copy; it is not shown. Wikidata’s “endemic to: Australia” has no reference, and its range map is a file of someone else’s; neither is shown.",
+  "The clutch: Wikipedia’s two eggs stand as the figure; the one nest of the 1865 book held two as well, and its words stand under the figure, named as one nest’s. The book’s measure of the eggs is in inches and in words, so it stands as a quotation and not as a figure.",
+  "The article gives one length and no other figure in centimetres, no weight and no wingspan: the Size part begins with a ruler of one row for that length (“How long”), because the checker asks for a bar on a page that shows figures, and has no other measure.",
+  "The game card has a wingspan and a habitat of its own; only the card’s nest is shown on a page, so the wingspan stands under “Looked for, and not found”.",
+  "S3: no sentence of the article names a status, the IUCN or a list; nothing is added to the status tile. The article says nothing of threats either; Conservation tells what it does say (the habitat has grown) and what the 1865 book says of the bird’s numbers.",
+  "“Primary feather” is kept as the article’s term in the lead and under Size and look; no plainer word for it is sourced.",
+  "Food picture: “grains” under the sack of grain is a pair that was read before and held to fit.",
+  "Then and now: the 1865 book has the bird on the inland plains alone and regrets that it can never be commonly seen; the article has it in towns, gardens and golf courses, with a habitat that grew after settlement. Both are on the page, each named for its source; the page does not itself say that the old writer was proved wrong.",
+  "Length: 53 statements, the one place of the map among them (the five places not drawn were taken out of the map’s box after the first proof run); the article carries little more. Eight further facts were weighed and stand under candidates."
+ ]
+}

@@ -1,0 +1,891 @@
+{
+ "bird": "Megascops asio",
+ "slug": "eastern-screech-owl",
+ "name": "Eastern Screech-Owl",
+ "sources": {
+  "wikipedia": "Eastern_screech_owl",
+  "wikidata": "Q251939"
+ },
+ "why": [
+  "The lead is what the article says this owl is known for: it can live close to people, and still goes unnoticed, because it is out at night and its colours hide it. The picture is the 1903 book’s own figure of the gray bird.",
+  "The article is long (160 sentences), so the page is a choice of what a child would repeat: rulers for its size and for male and female, the tree hole with no nest in it, the call that is no screech, and a map filled from the book’s “Eastern U. S. and Canada”, with Mexico added for a sentence of Wikipedia’s."
+ ],
+ "hero": {
+  "figure": "coues1903-2-leaf113",
+  "alt": "An old black-and-white picture of a whole owl with two upright ear tufts, perched on a broken stump, with sprigs of long needles beside it. Its breast is pale with dark streaks.",
+  "caption": {
+   "id": "cap",
+   "quote": "cap435"
+  },
+  "credit": "From Coues, 1903, vol. 2, p. 633, in the middle of the page. No maker’s name was read on the picture."
+ },
+ "parts": [
+  {
+   "part": "lead",
+   "title": "A well-hidden neighbour",
+   "tiles": [
+    {
+     "line": {
+      "id": "lead1",
+      "say": "This owl is known for being able to live close to people. It often does, yet it frequently goes unnoticed, because it is active strictly at night.",
+      "on": [
+       "wp:Urban/suburban_vs._rural_behavior/p1/s1",
+       "wp:lead/p1/s3"
+      ]
+     },
+     "big": true,
+     "more": {
+      "id": "lead1b",
+      "say": "A 1903 book calls it “the best known and most familiar of its uncanny tribe”.",
+      "on": [
+       "voice2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "lead2",
+      "say": "It is quite a common bird, often to be found where people have their homes. Because it is small and camouflaged, though, it is heard far more often than it is actually seen.",
+      "on": [
+       "wp:Behavior/p1/s2",
+       "wp:Behavior/p1/s3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "lead3",
+      "say": "Some of these owls are gray and some red. Against hardwood bark the gray ones are remarkably well camouflaged; the red may find safety in certain pines and among the colourful leaves of deciduous trees that are changing.",
+      "on": [
+       "wp:Description/p2/s1",
+       "wp:Description/p2/s3"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "size",
+   "title": "Size and look",
+   "tiles": [
+    {
+     "figs": [
+      {
+       "kicker": "How long",
+       "stat": {
+        "id": "len",
+        "fig": "16–25",
+        "unit": "cm",
+        "as": "16 to 25 cm",
+        "on": [
+         "wp:Description/p1/s1"
+        ]
+       }
+      },
+      {
+       "kicker": "Wings spread",
+       "stat": {
+        "id": "span",
+        "fig": "46–61",
+        "unit": "cm",
+        "as": "46 to 61 cm",
+        "on": [
+         "wp:Description/p1/s3"
+        ]
+       }
+      },
+      {
+       "kicker": "Weight",
+       "stat": {
+        "id": "weight",
+        "fig": "121–244",
+        "unit": "g",
+        "as": "121–244 g",
+        "on": [
+         "wp:Description/p1/s1"
+        ]
+       }
+      }
+     ]
+    },
+    {
+     "ruler": {
+      "rows": [
+       {
+        "of": "len",
+        "label": "Its length"
+       },
+       {
+        "of": "span",
+        "label": "Its wings, spread",
+        "kind": "span"
+       }
+      ]
+     }
+    },
+    {
+     "ruler": {
+      "rows": [
+       {
+        "label": "Males in Ohio, on average",
+        "stat": {
+         "id": "w-m",
+         "fig": "166",
+         "unit": "g",
+         "as": "166 g",
+         "on": [
+          "wp:Description/p1/s4"
+         ]
+        }
+       },
+       {
+        "label": "Females in Ohio, on average",
+        "stat": {
+         "id": "w-f",
+         "fig": "194",
+         "unit": "g",
+         "as": "194 g",
+         "on": [
+          "wp:Description/p1/s4"
+         ]
+        },
+        "other": true
+       }
+      ],
+      "note": "In central Texas the averages are 157 g for males and 185 g for females: there too the female is the heavier."
+     }
+    },
+    {
+     "line": {
+      "id": "look1",
+      "say": "It is a stocky owl with a short tail and broad wings. Its big round head carries ear tufts that stand out; the eyes are yellow and the beak yellowish.",
+      "on": [
+       "wp:Description/p1/s6",
+       "wp:Description/p1/s7"
+      ]
+     },
+     "more": {
+      "id": "look2",
+      "say": "Its plumage is finely patterned, dark gray in some birds and rusty in others, with streaks on the underside. Rusty birds are commoner in the range’s southern parts.",
+      "on": [
+       "wp:Description/p1/s5",
+       "wp:Description/p2/s2"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "habitat",
+   "tiles": [
+    {
+     "line": {
+      "id": "hab1",
+      "say": "It lives in most kinds of woodland across its range. Compared with other owls it adapts fairly well to towns and built-up land.",
+      "on": [
+       "wp:lead/p1/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "hab2",
+      "say": "East of the Rockies, no other owl is at home in so wide a range of habitats.",
+      "on": [
+       "wp:Distribution_and_habitat/p1/s9"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "hab3",
+      "say": "For a roost it mainly picks a natural hole in a big tree. In suburbs and in the country it may roost in places people made, such as a boxcar, a water tank or the space behind a loose board on a building.",
+      "on": [
+       "wp:Distribution_and_habitat/p1/s10",
+       "wp:Distribution_and_habitat/p1/s11"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "food",
+   "tiles": [
+    {
+     "tiles": [
+      {
+       "icon": "delapouite/rat",
+       "word": {
+        "id": "eat1",
+        "wpw": "wp:Feeding_habits/p2/s5",
+        "from": "rodents"
+       }
+      },
+      {
+       "icon": "delapouite/flying-beetle",
+       "word": {
+        "id": "eat2",
+        "wpw": "wp:Feeding_habits/p2/s1",
+        "from": "large insects"
+       }
+      }
+     ],
+     "tiles_note": "The words under the pictures are Wikipedia’s. A rat stands for “rodents”, a beetle for “large insects”."
+    },
+    {
+     "line": {
+      "id": "food1",
+      "say": "It is a hunter that takes what chance offers. In the breeding season it favours large insects, and animals without a backbone often make up more than half of what it eats.",
+      "on": [
+       "wp:Feeding_habits/p1/s1",
+       "wp:Feeding_habits/p2/s1"
+      ]
+     },
+     "more": {
+      "id": "food1b",
+      "say": "In winter its main food almost always becomes small mammals, anything from a shrew to a young rabbit in size.",
+      "on": [
+       "wp:Feeding_habits/p2/s4"
+      ]
+     }
+    },
+    {
+     "figs": [
+      {
+       "kicker": "Kinds of bird it has hunted",
+       "stat": {
+        "id": "birds100",
+        "fig": "100",
+        "unit": "species",
+        "as": "more than 100 species",
+        "on": [
+         "wp:Feeding_habits/p2/s11"
+        ],
+        "q": "over"
+       }
+      }
+     ]
+    },
+    {
+     "line": {
+      "id": "hunt1",
+      "say": "It hunts from dusk until dawn, mainly from a perch, from which it drops onto its prey.",
+      "on": [
+       "wp:Feeding_habits/p1/s5",
+       "wp:Feeding_habits/p1/s7"
+      ]
+     },
+     "more": {
+      "id": "hunt1b",
+      "say": "Small prey it usually swallows whole right where it caught it. Larger prey it takes to a perch in its bill, and tears it to pieces there.",
+      "on": [
+       "wp:Feeding_habits/p1/s11"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "nesting",
+   "tiles": [
+    {
+     "figs": [
+      {
+       "kicker": "Eggs in a clutch",
+       "stat": {
+        "id": "clutch",
+        "fig": "1–6",
+        "unit": "eggs",
+        "as": "one to six eggs",
+        "on": [
+         "wp:Breeding/p2/s4"
+        ]
+       },
+       "also": {
+        "label": "A 1903 book says:",
+        "stat": {
+         "id": "clutch-book",
+         "word": "food1",
+         "from": "ordinarily 5 or 6",
+         "to": "8, or 9"
+        }
+       }
+      },
+      {
+       "kicker": "Days the eggs are sat on",
+       "stat": {
+        "id": "incub",
+        "fig": "26",
+        "unit": "days",
+        "as": "about 26 days",
+        "on": [
+         "wp:Breeding/p2/s5"
+        ],
+        "q": "about"
+       }
+      }
+     ]
+    },
+    {
+     "line": {
+      "id": "nest1",
+      "say": "Like all owls it builds no nest. The female lays her eggs straight onto the hole’s bare floor, or onto fur and feathers left from earlier meals.",
+      "on": [
+       "wp:Breeding/p1/s10"
+      ]
+     },
+     "more": {
+      "id": "hole1",
+      "say": "The hole is in a tree, a natural one or one a woodpecker dug; nest boxes that people put up are used too. Usually it fits only into holes made by northern flickers or pileated woodpeckers.",
+      "on": [
+       "wp:Breeding/p1/s2",
+       "wp:Breeding/p1/s6",
+       "wp:Breeding/p1/s4"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "eggs1",
+      "say": "The eggs are laid two days apart, the first at some time in April almost all over the range. A 1903 book calls them white.",
+      "on": [
+       "wp:Breeding/p2/s2",
+       "wp:Breeding/p2/s1",
+       "food1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "care1",
+      "say": "The female does most of the sitting and brooding, and the male brings most of the food.",
+      "on": [
+       "wp:Breeding/p2/s6",
+       "wp:Breeding/p2/s7"
+      ]
+     },
+     "more": {
+      "id": "care1b",
+      "say": "She guards the nest too. Even people may be attacked fiercely, and sometimes a passer-by is left bleeding on head and shoulders.",
+      "on": [
+       "wp:Breeding/p2/s11"
+      ]
+     }
+    },
+    {
+     "card": {
+      "id": "card-nest",
+      "card": "nest"
+     },
+     "label": "On the game card, the nest is:"
+    }
+   ]
+  },
+  {
+   "part": "behaviour",
+   "tiles": [
+    {
+     "line": {
+      "id": "beh1",
+      "say": "It is active strictly at night. By day it roosts in a hole or right beside a tree trunk.",
+      "on": [
+       "wp:Behavior/p1/s1"
+      ]
+     },
+     "more": {
+      "id": "beh1b",
+      "say": "A 1903 book: it “can see quite well by day, but seldom flies abroad except at night”.",
+      "on": [
+       "habits3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "beh2",
+      "say": "For all its name it does not truly screech. Its call is a trembling, falling sound, something like the whinny of a very small horse. It also gives a purring trill on one note, 3 to 5 seconds long.",
+      "on": [
+       "wp:Behavior/p1/s5",
+       "wp:Behavior/p1/s6",
+       "wp:Behavior/p1/s7"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "beh3",
+      "say": "It hears so well that it can find a mammal even under snow or thick plants.",
+      "on": [
+       "wp:Feeding_habits/p1/s13"
+      ]
+     }
+    },
+    {
+     "figs": [
+      {
+       "kicker": "It has lived in captivity for",
+       "stat": {
+        "id": "life",
+        "fig": "20",
+        "unit": "years",
+        "as": "over 20 years",
+        "on": [
+         "wp:Mortality/p1/s1"
+        ],
+        "q": "over"
+       },
+       "whose": "In the wild it seldom, if ever, grows so old."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "part": "range",
+   "map": {
+    "fills": [
+     {
+      "area": [
+       "su-USB",
+       "CAN"
+      ],
+      "kind": "all-year",
+      "word": {
+       "id": "map1",
+       "word": "food1",
+       "from": "Eastern U. S. and Canada",
+       "to": "Eastern U. S. and Canada"
+      },
+      "why": {
+       "id": "map1w",
+       "quote": "food1",
+       "from": "resident",
+       "to": "resident"
+      }
+     }
+    ],
+    "not_drawn": [
+     {
+      "word": {
+       "id": "nd1",
+       "word": "food1",
+       "from": "except the range of M. a. floridanus",
+       "to": "except the range of M. a. floridanus"
+      },
+      "why": "the book leaves this out of the bird’s range; it tells it by the name of another form of the owl, and names no land for it"
+     },
+     {
+      "word": {
+       "id": "nd2",
+       "word": "food1",
+       "from": "W. to the Great Plains",
+       "to": "W. to the Great Plains"
+      },
+      "why": "a limit (“W. to”); no area of the map’s set is named the Great Plains"
+     }
+    ]
+   },
+   "which": {
+    "id": "which",
+    "say": "The United States (without Alaska and Hawaii) and Canada are filled whole, though the book says “Eastern” and ends the range in the west at the Great Plains. The book also takes out the range of another form of the owl, M. a. floridanus; it names no land for that, and none is left plain.",
+    "on": [
+     "food1"
+    ]
+   },
+   "map_wikipedia": [
+    {
+     "area": "MEX",
+     "kind": "lives",
+     "rule": "end",
+     "word": {
+      "id": "mapw1",
+      "wpw": "wp:lead/p1/s1",
+      "from": "from Mexico"
+     }
+    }
+   ],
+   "map_note": {
+    "text": "From a 1903 book: the United States (without Alaska and Hawaii) and Canada, each filled whole, though the book says “Eastern”. Mexico is filled whole for a sentence of Wikipedia’s that names it as an end of the range. That is more land than the lines below give the bird: by the second, the range probably stops at the Rockies, in the north of Mexico and where the boreal forest begins.",
+    "of": [
+     "map1",
+     "mapw1",
+     "rng1",
+     "rng2"
+    ]
+   },
+   "tiles": [
+    {
+     "line": {
+      "id": "rng1",
+      "say": "In the east of North America it is fairly common, from Mexico all the way north to Canada.",
+      "on": [
+       "wp:lead/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "rng2",
+      "say": "The range largely matches that of the deciduous woods of the east. It probably stops at the Rocky Mountains to the west and in the north of Mexico, because other screech owls fill a similar place there, and where true boreal forest begins, because other small owls do.",
+      "on": [
+       "wp:Distribution_and_habitat/p1/s13"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "conservation",
+   "tiles": [
+    {
+     "status": {
+      "id": "status",
+      "wd": "P141"
+     }
+    },
+    {
+     "line": {
+      "id": "con1",
+      "say": "Of the nestlings and young owls as many as 70% may die. Among grown birds the losses are usually much lower.",
+      "on": [
+       "wp:Mortality/p1/s2"
+      ]
+     },
+     "more": {
+      "id": "con1b",
+      "say": "Many are lost to predators. Of the birds that hunt it, the great horned owl takes by far the most: as much as 78% of the screech owls of one place can fall to it.",
+      "on": [
+       "wp:Mortality/p1/s3",
+       "wp:Mortality/p1/s9"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "con2",
+      "say": "Crashes with cars, trains and window panes kill many of them.",
+      "on": [
+       "wp:Mortality/p1/s15"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "con3",
+      "say": "Town and suburb populations are denser and more productive than those of the countryside.",
+      "on": [
+       "wp:Urban/suburban_vs._rural_behavior/p2/s6"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "fun",
+   "facts": [
+    {
+     "head": {
+      "id": "ff1",
+      "say": "In New England a barred owl was once shot and examined. Its stomach held a long-eared owl, whose own stomach held an eastern screech owl.",
+      "on": [
+       "wp:Mortality/p1/s10"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff2",
+      "say": "It has even been watched hunting for fish in winter, at fishing holes that people made or at cracks in the ice.",
+      "on": [
+       "wp:Feeding_habits/p2/s13"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff3",
+      "say": "Reports tell of owls that lived and nested at a busy highway’s edge, and atop a street light at the heart of a town’s busy square.",
+      "on": [
+       "wp:Distribution_and_habitat/p1/s5"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "names",
+   "tiles": [
+    {
+     "line": {
+      "id": "nam1",
+      "say": "Carl Linnaeus, a Swedish naturalist, formally described it in 1758. He named it Strix asio: every other owl stood in that genus, Strix, as well.",
+      "on": [
+       "wp:Taxonomy/p1/s1",
+       "wp:Taxonomy/p1/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam2",
+      "say": "A 1903 book explains asio as Latin for a kind of horned owl. Among its names for the bird are Little Horned Owl, Mottled Owl, Gray Owl, Red Owl and American Dukelet.",
+      "on": [
+       "H:s"
+      ]
+     },
+     "more": {
+      "id": "nam2b",
+      "say": "Early writers nicknamed these owls “feathered wildcats”, for their fierce and versatile way of hunting.",
+      "on": [
+       "wp:Feeding_habits/p1/s2"
+      ]
+     }
+    }
+   ]
+  }
+ ],
+ "status_read": [],
+ "candidates": [
+  {
+   "say": "A 1903 book calls the gray birds the normal phase and the red ones “Bright rust-red, sometimes even bronzed”.",
+   "on": [
+    "look1",
+    "look2"
+   ],
+   "why": "the two colours stand in the lead and in the look; the page was over its length"
+  },
+  {
+   "say": "A 1903 book has the “mottled owl” pass by insensible degrees, through browns and tawny, into the “red owl”.",
+   "on": [
+    "habitat1"
+   ],
+   "why": "hard words for a child; the look’s line tells the two colours"
+  },
+  {
+   "say": "A 1903 book measures “Length 8.00–10.00; extent about 22.00”.",
+   "on": [
+    "size2"
+   ],
+   "why": "the passage names no unit; Wikipedia’s figures stand, each with its unit"
+  },
+  {
+   "say": "The largest shares of red birds are known from Tennessee (79%) and Illinois (78%).",
+   "on": [
+    "wp:Description/p2/s4"
+   ],
+   "why": "two figures for someone who counts colours; the look’s line says where rusty birds are commoner"
+  },
+  {
+   "say": "A rarer brown form is on record only from the south, in Florida.",
+   "on": [
+    "wp:Description/p2/s5"
+   ],
+   "why": "a third colour would crowd the look, and the article hedges how it comes about"
+  },
+  {
+   "say": "Its close relative, the western screech owl, has no colour forms and is always gray; besides the voice, only the colour of the bill tells the two apart reliably.",
+   "on": [
+    "wp:Confusion_with_other_species/p1/s1",
+    "wp:Confusion_with_other_species/p1/s3"
+   ],
+   "why": "about telling two species apart: for a birdwatcher more than for a child"
+  },
+  {
+   "say": "It may be found as high as 1,400 m in the eastern Rockies and 1,500 m in the east of the Sierra Madre Oriental.",
+   "on": [
+    "wp:Distribution_and_habitat/p1/s14"
+   ],
+   "why": "two heights at the edges of the range; the habitat part had its lines"
+  },
+  {
+   "say": "It tries to keep away from places where larger owls are regularly about, great horned owls above all.",
+   "on": [
+    "wp:Distribution_and_habitat/p1/s2"
+   ],
+   "why": "the great horned owl stands under Conservation; the page was over its length"
+  },
+  {
+   "say": "In towns it often feeds on animals that came with people, such as house sparrows and house mice.",
+   "on": [
+    "wp:Distribution_and_habitat/p1/s7"
+   ],
+   "why": "the page was over its length"
+  },
+  {
+   "say": "In Michigan it ate about 25% of its own weight a day in winter, and 16% in summer.",
+   "on": [
+    "wp:Feeding_habits/p3/s6"
+   ],
+   "why": "one study in one state; a ruler of the two shares was weighed and left out for length"
+  },
+  {
+   "say": "Now and then it catches birds that probably outweigh it, even ruffed grouse and feral pigeons, most likely young ones.",
+   "on": [
+    "wp:Feeding_habits/p2/s10"
+   ],
+   "why": "a good fourth fun fact; three are on the page"
+  },
+  {
+   "say": "Its largest prey, such as grown rats and pigeons or young rabbits, can weigh 350 g or more.",
+   "on": [
+    "wp:Feeding_habits/p3/s8"
+   ],
+   "why": "the sentence hedges twice before the figure, which makes a poor figure; left out for length"
+  },
+  {
+   "say": "Most of its hunting falls in the night’s first four hours.",
+   "on": [
+    "wp:Feeding_habits/p1/s5"
+   ],
+   "why": "weighed as a figure beside the kinds of bird; the page was over its length"
+  },
+  {
+   "say": "It moves into nest boxes that people meant for wood ducks, purple martins and rock doves, and occasionally kills and eats martins or doves as it does so.",
+   "on": [
+    "wp:Breeding/p1/s7"
+   ],
+   "why": "a grim fourth fun fact; three are on the page"
+  },
+  {
+   "say": "Nest holes are on record between 1.5 and 25 m above the ground; the entrance has to be 7 to 20 cm wide.",
+   "on": [
+    "wp:Breeding/p1/s9",
+    "wp:Breeding/p1/s3"
+   ],
+   "why": "two more spans; the nesting part was full"
+  },
+  {
+   "say": "The fledging stage is reached at an age of about 31 days.",
+   "on": [
+    "wp:Breeding/p2/s5"
+   ],
+   "why": "one more figure of days; the page was over its length"
+  },
+  {
+   "say": "A 1903 book: “Nestlings are covered with white down.”",
+   "on": [
+    "nest2"
+   ],
+   "why": "the nesting part was full"
+  },
+  {
+   "say": "A 1903 book describes the nest as “a slight accumulation of rubbish” in the hollow, which is often a woodpecker’s hole, and has the bird breed about buildings too.",
+   "on": [
+    "food1"
+   ],
+   "why": "agrees with Wikipedia’s lines on the hole; the nesting part was full"
+  },
+  {
+   "say": "A 1903 book has the eggs laid “from the latter half of March to early in May, according to latitude”.",
+   "on": [
+    "food1"
+   ],
+   "why": "Wikipedia’s April stands in the line on the eggs; the book’s months are wider and are named in the doubts"
+  },
+  {
+   "say": "One brood a year is the rule; after losing a first clutch it may nest again, above all in the south of its range.",
+   "on": [
+    "wp:Breeding/p2/s9"
+   ],
+   "why": "the nesting part was full"
+  },
+  {
+   "say": "Its ears sit unevenly on its head, and the tips of its flight feathers are saw-toothed, which muffles its wingbeats.",
+   "on": [
+    "wp:Feeding_habits/p1/s14",
+    "wp:Feeding_habits/p1/s15",
+    "wp:Feeding_habits/p1/s16",
+    "wp:Feeding_habits/p1/s17"
+   ],
+   "why": "the article says itself that most owls share both"
+  },
+  {
+   "say": "A 1903 book: “It is easily tamed, and makes an amusing pet.”",
+   "on": [
+    "habits2"
+   ],
+   "why": "an old writer’s view; a child should not read it as advice, and no source in hand says what holds for a wild owl today"
+  },
+  {
+   "say": "On the Great Plains its range has grown, helped by new open woods and strips of farmed land.",
+   "on": [
+    "wp:Distribution_and_habitat/p1/s4"
+   ],
+   "why": "the range had its lines; the page was over its length"
+  },
+  {
+   "say": "A 1903 book has it resident west to the Great Plains, and “on the whole the most abundant Owl”.",
+   "on": [
+    "food1"
+   ],
+   "why": "the map’s legend and its box show the book’s words of range already"
+  },
+  {
+   "say": "Poisoning by biocides has made nests fail by thinning the eggs, seemingly without harm to the species as a whole.",
+   "on": [
+    "wp:Mortality/p1/s14"
+   ],
+   "why": "Conservation had its four tiles"
+  },
+  {
+   "say": "A study found fewer spare nest sites for suburban owls, because people fell trees that have holes, prune them or fill the holes with cement.",
+   "on": [
+    "wp:Urban/suburban_vs._rural_behavior/p2/s2"
+   ],
+   "why": "one study’s finding; Conservation had its four tiles"
+  },
+  {
+   "say": "It has itself been known to prey on an owl smaller still, the northern saw-whet.",
+   "on": [
+    "wp:Mortality/p1/s12"
+   ],
+   "why": "the story of the three owls tells who eats whom; three fun facts are on the page"
+  },
+  {
+   "say": "Linnaeus worked from the “little owl” that Mark Catesby, an English naturalist, had described and pictured in a book.",
+   "on": [
+    "wp:Taxonomy/p1/s3"
+   ],
+   "why": "a point of naming for a grown reader"
+  },
+  {
+   "say": "The genus Megascops, set up by Johann Kaup in 1848, now holds 22 screech owls, this one among them.",
+   "on": [
+    "wp:Taxonomy/p1/s5"
+   ],
+   "why": "a date of naming for a specialist"
+  },
+  {
+   "say": "Five subspecies are typically told apart, though the article calls the sorting muddled.",
+   "on": [
+    "wp:Taxonomy/p2/s1"
+   ],
+   "why": "for a specialist"
+  },
+  {
+   "say": "In Ohio, of hundreds of prey remains 41% were mammals, 18% birds and 41% insects and other small animals without a backbone.",
+   "on": [
+    "wp:Feeding_habits/p3/s1"
+   ],
+   "why": "a ruler of shares was weighed: one study in one state, and the food part was full"
+  }
+ ],
+ "not_found": [],
+ "doubts": [
+  "The clutch: Wikipedia’s sentence has one to six eggs on record in a clutch; the 1903 book says “ordinarily 5 or 6, but from 4 to 7, 8, or 9”. The article’s span stands as the figure (the newer source for a figure of the living bird), and the book’s words stand right under it.",
+  "The book’s measures (“Length 8.00–10.00; extent about 22.00”) name no unit in the passage, so they are not shown; Wikipedia’s length, wingspan and weight stand on the face. The game card prints a wingspan of 51 cm, inside Wikipedia’s span; the card’s nest alone is shown.",
+  "When the eggs are laid: the article has the first egg in April almost all over the range; the 1903 book gives the latter half of March to early in May, by latitude. The line on the eggs gives the article’s month; the book’s months are not shown.",
+  "The weights by sex are averages from Ohio; the same sentence gives central Texas, which the note under the ruler tells. The figure named “Weight” is the article’s span for adults.",
+  "The map: the 1903 book says “Eastern U. S. and Canada (except the range of M. a. floridanus), W. to the Great Plains” and calls the bird resident. By the rule of names the main part of the United States and Canada are filled whole, under “All year” for the word “resident”. The exception is told by another form’s name and names no land, so nothing is left plain for it; the article itself names Florida for the species (a brown form there, and an average clutch). The book lists further forms of the Screech Owl apart, each under its own heading; only the account of the bird itself was read for this page.",
+  "S1: Mexico is added as “Lives” for the article’s opening sentence, which runs the range between Mexico and Canada: an end of the range that joins the map’s other fills (clause “end”). While the legend showed the land’s name alone, a second reader doubted that an end carries the fill; the legend now shows the sentence’s two words “from Mexico”, which tell that the land is named as an end, and the place was then read true. A later sentence has the range probably stop in the north of Mexico; the land is filled whole, and the line under the map says that the second line of Range names only its north.",
+  "The map shows more land than the article gives the bird: the west of the United States and of Canada beyond the Rocky Mountains, and Canada’s north beyond the start of the boreal forest. No sentence names a land of the map’s set as one where the bird is missing, so nothing is taken out; the line under the map says where the lines differ.",
+  "The states the article names for a study or a count (Ohio, Texas, Florida, Tennessee, Illinois, Michigan, Wisconsin) lie inside the book’s fill and are not added as places of their own. New England, in the first fun fact, is no area of the map’s set and lies inside the fill.",
+  "Where the range ends: the sentence has one “probably” before the Rocky Mountains and northern Mexico, and then names the start of the boreal forest. The line keeps the one “probably” before all three.",
+  "The collisions: the sentence adds that “the earlier” happen especially at roadsides, and it is not clear which of the three it means. The line leaves that out.",
+  "The book says the bird is easily tamed and makes an amusing pet. It is kept among the candidates and not shown: an old writer’s view, which a child might read as advice.",
+  "The name asio: the article has it as the Latin word for an eared owl of some type, the 1903 book as a kind of horned owl. The page gives the book’s, as the book’s.",
+  "Wikidata’s only statement beside the status is a range map image, imported from another Wikipedia and without a source of its own: not shown, and nothing was read from it.",
+  "S3: no sentence of the article was found that names a Red List status or a year of listing; nothing stands beside Wikidata’s status.",
+  "The picture is the book’s Fig. 435, whose legend calls it the Screech Owl in gray plumage. The legend names no maker and no name was read on the cut; the credit says so."
+ ]
+}

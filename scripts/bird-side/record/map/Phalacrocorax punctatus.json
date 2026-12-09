@@ -1,0 +1,12 @@
+{
+ "bird": "Phalacrocorax punctatus",
+ "fills": [
+  {
+   "area": "NZL",
+   "kind": "lives",
+   "words": "a native of New Zealand",
+   "fact": "map1"
+  }
+ ],
+ "not_drawn": []
+}

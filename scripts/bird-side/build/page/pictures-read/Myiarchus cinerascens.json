@@ -1,0 +1,25 @@
+{
+ "bird": "Myiarchus cinerascens",
+ "readings": [
+  {
+   "figure": "coues1903-1-leaf576",
+   "kind": "alt",
+   "text": "An old black-and-white engraving: a bird with a slight crest, a long tail and pale bars on its dark wing, perched on a knotty twig among small leaves and seen from the side.",
+   "agrees": true,
+   "remark": "The figure is a black line engraving on cream paper of one bird perched upright on a thick, gnarled, broken stub with sprays of small leaves, seen from its right side with the head in profile. The short ragged crest, the long tail hanging to the lower left and the pale scalloped tips of the covert rows running across the dark wing are all there, and the line says nothing that is not in the picture. It leaves out that the bird faces right with the bill tipped slightly down, the bristles at the base of the bill, the dark patch behind the eye, the pale lengthwise edges of the flight feathers, and the small initials 'E.S' at the bottom edge.",
+   "reader": "a second reader in a fresh context, who saw the picture as the page shows it, the page of the book around it, the top of that page, its quarters enlarged, and these words; nothing else of the work",
+   "on": "2026-12-07",
+   "round": "701"
+  },
+  {
+   "figure": "coues1903-1-leaf576",
+   "kind": "credit",
+   "text": "From Coues, 1903, vol. 1, p. 520. The caption says “Sheppard del. Nichols sc.”: drawn by Sheppard, engraved by Nichols.",
+   "agrees": true,
+   "remark": "The top of the page carries the printed number 520, as the credit says. The caption printed under the figure on the page reads 'Fig. 349. — Ash-throated Flycatcher, reduced. (Sheppard del. Nichols sc.)', so the quoted words and both names stand there as spelled; on the engraving itself I found only the small initials 'E.S' (the first letter could be read as F, its lowest stroke is faint) at the bottom edge between the tail and the branch, which fits Sheppard, and no mark of Nichols. The credit gives no place for the figure on the page (it sits at the left of the lower half, set into the text of the M. cinerascens entry), so there was nothing to judge there. The author Coues, the year 1903 and the volume number cannot be seen on these pictures (the running head reads only 'Systematic Synopsis. — Passeres — Clamatores.') and are left unjudged.",
+   "reader": "a second reader in a fresh context, who saw the picture as the page shows it, the page of the book around it, the top of that page, its quarters enlarged, and these words; nothing else of the work",
+   "on": "2026-12-07",
+   "round": "701"
+  }
+ ]
+}

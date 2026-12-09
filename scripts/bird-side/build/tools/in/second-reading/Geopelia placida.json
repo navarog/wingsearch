@@ -1,0 +1,22 @@
+{
+ "about": "answers of the second reading, one per part (item id, then the number of the part), each with the words that were given",
+ "entries": {
+  "s-1": {
+   "same": true,
+   "note": "First line in capitals: Sp. 473. GEOPELIA PLACIDA, Gould. (Gould. in italics). Second line in capitals and small capitals as type style: Placid Dove. A pencil tick stands under PLACIDA; it is not print.",
+   "words": "Sp. 473. GEOPELIA PLACIDA, Gould. Placid Dove."
+  },
+  "food1-1": {
+   "same": true,
+   "words": "This bird is abundantly and equally distributed over all parts of the Cobourg Peninsula and the neighbouring islands; its favourite haunts being moist meadows or the grassy banks of small streams, and grass-seeds its principal food."
+  },
+  "voice1-1": {
+   "same": true,
+   "words": "It is usually met with in flocks of from twenty to fifty in number, which, when disturbed, generally fly off to the nearest tree; on alighting they jerk the tail very erect, and utter their slowly-repeated and monotonous double note; at other times they coo very faintly, after the manner of the other members of the family."
+  },
+  "size1-1": {
+   "same": true,
+   "words": "The Placid Ground-Dove is nearly one-third less than the G. tranquilla, but is so precisely the same in colouring that a description of it is quite unnecessary."
+  }
+ }
+}

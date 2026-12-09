@@ -24,7 +24,8 @@ What is proved, for every quotation, number and heading of a data file:
     depart from the scan's text layer are the ones the file owns up to (they come from reading the picture
     of the page: the scan wins over its text layer).
  3. PAGE. The printed page number the file gives for the leaf is the one the item's scan data gives
-    (`_scandata.xml`). Where the scan data has no number for the leaf the file must say so
+    (`_scandata.xml`; for an item that has none, the Archive's list of page numbers, `_page_numbers.json`).
+    Where the scan data has no number for the leaf the file must say so
     (`page_from: "read on the picture"`), and the script cannot prove it.
  4. HEADING. The heading recorded for the item stands on its own page in the same way (rules 1 and 2), is
     not below the item, and no other heading that the script can recognise in that book's text layer

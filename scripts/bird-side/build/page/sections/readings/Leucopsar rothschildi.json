@@ -1,0 +1,853 @@
+{
+ "about": "A second reader’s verdict on every line, note, title and name of a page in sections. Each reading is held to the very words read: “key_sha256” is the SHA-256 of the line, then “ ⟵ ”, then the words it rests on joined by “ ¦ ” (sections.reading_key); the generator makes those words anew from the pinned sources and looks the hash up. “rests_on” names where those words stand. The grounds themselves are not kept (they may be sentences of Wikipedia’s); a reader’s note is kept with any row of five words or more of such a sentence cut short. Written by tools/sections_readings.py.",
+ "readings": [
+  {
+   "bird": "Leucopsar rothschildi",
+   "fact": "lead1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Bali, an island of Indonesia, has just one animal with a backbone that lives nowhere else: this starling.",
+   "key_sha256": "df6ceb503e4c4b8c01c6ff096101fd5ef0a2ed656ba5b85fb92713d403dd5cee",
+   "note": "The ground reads \"the island's only […]\". \"Lives nowhere else\" is a plain rendering of endemic.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s1"
+   ]
+  },
+  {
+   "bird": "Leucopsar rothschildi",
+   "fact": "lead2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In 1991 it was made Bali’s animal emblem.",
+   "key_sha256": "6b8a318b3dfb588b8ca9512bde1beec20a395fbf062330b531284475f4f8f6da",
+   "note": "The ground reads \"In 1991, the […].\"",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s2"
+   ]
+  },
+  {
+   "bird": "Leucopsar rothschildi",
+   "fact": "lead2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It appears on Indonesia’s 200-rupiah coin.",
+   "key_sha256": "6591ce75a362e291e4208179b33aeb6e5f789fabfab94436af530af4eb57b068",
+   "note": "The ground reads \"Featured on the […]\".",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s3"
+   ]
+  },
+  {
+   "bird": "Leucopsar rothschildi",
+   "fact": "lead3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In 2020 it was assumed that fewer than 50 grown birds lived in the wild.",
+   "key_sha256": "881dbcb60f1a607e86cf0530baa748aec91054d9fb11b6a7895a2d7bc3f90459",
+   "note": "The ground reads \"in 2020, fewer […]\". The hedge \"assumed\" is kept.",
+   "rests_on": [
+    "wp:lead/p1/s5"
+   ]
+  },
+  {
+   "bird": "Leucopsar rothschildi",
+   "fact": "len",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "How long: about 25 cm",
+   "key_sha256": "899e1ef11f25b7b3a67ad3339218a656e5de060bfd0e1d82547c8c1707c06751",
+   "note": "The ground reads \"around 25 centimetres […]\". \"About\" keeps the hedge, and the unit and the figure match.",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Leucopsar rothschildi",
+   "fact": "look1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Nearly all of it is white; the tips of its wings and of its tail are black.",
+   "key_sha256": "c720f95d0d658b0871950c6c2f64cd18e7dbcecccf2f96388a72f71a5ead57c3",
+   "note": "The ground reads \"almost wholly white ... black wing-tips […]\".",
+   "rests_on": [
+    "wp:Description/p1/s2"
+   ]
+  },
+  {
+   "bird": "Leucopsar rothschildi",
+   "fact": "look1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It has a long crest that droops.",
+   "key_sha256": "72d6a94e42f87be58f8031d5a37d485e8096e3d97ff6eb60631b824742c14b67",
+   "note": "The ground reads \"a long, drooping crest\".",
+   "rests_on": [
+    "wp:Description/p1/s2"
+   ]
+  },
+  {
+   "bird": "Leucopsar rothschildi",
+   "fact": "look2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The bare skin round its eyes is blue, its bill brown and yellow, its legs greyish.",
+   "key_sha256": "7ecd9306faefae24404f4c82f002eb1c9e364dfeb39590281c94cfab7ae80e7d",
+   "note": "The ground reads \"blue bare skin […]\".",
+   "rests_on": [
+    "wp:lead/p1/s3"
+   ]
+  },
+  {
+   "bird": "Leucopsar rothschildi",
+   "fact": "look3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Male and female look much alike, but his crest is longer than hers.",
+   "key_sha256": "f3bd51cd04a6595abca72726591725bfbb7bba1fa6391ab60c7e0f529c572377",
+   "note": "The ground reads \"The sexes are […].\"",
+   "rests_on": [
+    "wp:Description/p1/s4"
+   ]
+  },
+  {
+   "bird": "Leucopsar rothschildi",
+   "fact": "look3b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A bird that looks like it, the black-winged myna, has a shorter crest, far more black on its wings and tail, and a yellow ring of bare skin round the eye.",
+   "key_sha256": "c620b11d07f32197b2244ba8918b34241e9350aa4d7d46b65811a345848bf33f",
+   "note": "The ground reads \"a similar species […])\". The line leaves out the yellow legs, which is allowed.",
+   "rests_on": [
+    "wp:Description/p1/s5"
+   ]
+  },
+  {
+   "bird": "Leucopsar rothschildi",
+   "fact": "hab1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wikidata lists three kinds of home for it: forest, savanna and shrubland.",
+   "key_sha256": "d898090f42ca6421cd20c507e5dc8309dc71c3f4422a75ee0408c944f2856850",
+   "note": "Wikidata gives three habitat statements, forest, savanna and shrubland, each citing the IUCN Red List 2023.1.",
+   "rests_on": [
+    "wd:P2974:1",
+    "wd:P2974:2",
+    "wd:P2974:3"
+   ]
+  },
+  {
+   "bird": "Leucopsar rothschildi",
+   "fact": "hab2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Where it lives wild it is hard to notice: it uses the treetops as cover.",
+   "key_sha256": "3c085599ea9ce331bfb96151f362060acaeb64353de982cf91a8950c9ca85f8e",
+   "note": "The grounds say 'In its natural […]'. The line says no more than that.",
+   "rests_on": [
+    "wp:Behaviour_and_ecology/p1/s1"
+   ]
+  },
+  {
+   "bird": "Leucopsar rothschildi",
+   "fact": "food1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its food includes insects and worms as well as seeds and fruit.",
+   "key_sha256": "258446465c9949a56876836dac884c76f43301f18404ca1be5610abf7e183478",
+   "note": "The grounds say 'diet includes fruit […]'. The line keeps 'includes'.",
+   "rests_on": [
+    "wp:Behaviour_and_ecology/p2/s1"
+   ]
+  },
+  {
+   "bird": "Leucopsar rothschildi",
+   "fact": "food2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Birds set free at Sibang have fruit from new sources and many kinds of insects close by; these plainly give them and their young a healthy, full diet.",
+   "key_sha256": "3e6a6e12f7d72b34f64b4dde622fa0eb652473156d2893191f12fd525809aa24",
+   "note": "The line follows 'it is evident […]'. The release sentence ties these birds to Sibang.",
+   "rests_on": [
+    "wp:Sibang,_Central_Bali/p2/s6",
+    "wp:Sibang,_Central_Bali/p2/s1"
+   ]
+  },
+  {
+   "bird": "Leucopsar rothschildi",
+   "fact": "food2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "They often go back to the site where the birds are bred, and get food and water there.",
+   "key_sha256": "2805b536f5d11bee17d2040c80c9bfd4823c9280999c9f2d9be9baa59edee921",
+   "note": "The grounds say 'the birds often […]'. The line keeps 'often'.",
+   "rests_on": [
+    "wp:Sibang,_Central_Bali/p2/s5"
+   ]
+  },
+  {
+   "bird": "Leucopsar rothschildi",
+   "fact": "clutch",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Eggs in a clutch: 2–3 eggs",
+   "key_sha256": "2e9cd02c81a5e6f584fd49e965962de712d5e66f1c31d844d6d363c82af830bd",
+   "note": "The grounds say 'laying and incubating […]', which matches 2–3 eggs.",
+   "rests_on": [
+    "wp:Breeding/p1/s2"
+   ]
+  },
+  {
+   "bird": "Leucopsar rothschildi",
+   "fact": "court1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The breeding season is Bali’s rainy season. Then the males call loudly and bob up and down to draw a female to them.",
+   "key_sha256": "dcd791db50a5f13387749e27e9ae04bf7dad660128fe02f05fd1839ca95104ea",
+   "note": "The grounds say 'During the breeding […].'",
+   "rests_on": [
+    "wp:Breeding/p1/s1"
+   ]
+  },
+  {
+   "bird": "Leucopsar rothschildi",
+   "fact": "nest1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The nest is in a hole in a tree.",
+   "key_sha256": "80e094ea1dc0e940db11f5c0bf1329f624a5104a0fef7f6b0d4941a64002e8b0",
+   "note": "The grounds say 'The birds nest […]'.",
+   "rests_on": [
+    "wp:Breeding/p1/s2"
+   ]
+  },
+  {
+   "bird": "Leucopsar rothschildi",
+   "fact": "eggs1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The female lays the eggs, and it is she who sits on them.",
+   "key_sha256": "320608e26ac142eb3f4dec7064e071065b411b6c8d0937f9fa4b0d0de853487b",
+   "note": "The grounds say 'with the female […]'.",
+   "rests_on": [
+    "wp:Breeding/p1/s2"
+   ]
+  },
+  {
+   "bird": "Leucopsar rothschildi",
+   "fact": "eggs1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Once the chicks have hatched, father and mother alike bring them food at the nest.",
+   "key_sha256": "905e2855568c215282a90cecd54ab8b8e6f65e898ecddd2b7124490a4576258e",
+   "note": "The grounds say 'Both males and […].'",
+   "rests_on": [
+    "wp:Breeding/p1/s3"
+   ]
+  },
+  {
+   "bird": "Leucopsar rothschildi",
+   "fact": "beh1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Unlike other starlings, it usually comes down to the ground only for a drink or for things to build its nest with.",
+   "key_sha256": "9e2a0c05bb238dc0a161fff6f14a7217e5ce0a8bdd17219909d3c7caaac93e07",
+   "note": "Matches \"unlike other starlings […]\"; the hedge \"usually\" is kept.",
+   "rests_on": [
+    "wp:Behaviour_and_ecology/p1/s1"
+   ]
+  },
+  {
+   "bird": "Leucopsar rothschildi",
+   "fact": "beh1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "That seems to be its answer to a danger: out in the open, predators notice it easily.",
+   "key_sha256": "56938e662a88c529a4e0ea174ca1d8d7cb5d90299c44d33e78f59310f0b8f670",
+   "note": "\"this would seem […]\" is rendered as \"seems to be its answer\", so the hedge is kept.",
+   "rests_on": [
+    "wp:Behaviour_and_ecology/p1/s1"
+   ]
+  },
+  {
+   "bird": "Leucopsar rothschildi",
+   "fact": "beh2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Young birds often gather in groups. That helps them to find food and to keep watch for predators.",
+   "key_sha256": "15b7aaca8caaeb4f9d376d5fa1c7fc8c280075f277f9527ebeb6013a56338bb4",
+   "note": "Matches \"often gathers in […]\"; \"often\" is kept.",
+   "rests_on": [
+    "wp:Behaviour_and_ecology/p1/s2"
+   ]
+  },
+  {
+   "bird": "Leucopsar rothschildi",
+   "fact": "beh3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It chatters sharply in a variety of calls and also gives an emphatic tweet.",
+   "key_sha256": "7f4225f4eeb919d8704dff3b28acb5f4fb72a652e7d330ec48f0042772503c78",
+   "note": "Matches \"a variety of […]\".",
+   "rests_on": [
+    "wp:Behaviour_and_ecology/p1/s3"
+   ]
+  },
+  {
+   "bird": "Leucopsar rothschildi",
+   "fact": "which",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Bali is filled whole, though the sentence names only its north-west and the islands off its shore.",
+   "key_sha256": "e4eb1b49e2afdd45a0921295cbf62d3c19e18d7e03123b821d5cb7d4f3fbd242",
+   "note": "The legend fills Bali for \"northwest Bali\", and the sentence names only \"northwest Bali (and […])\", as the line says.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s1"
+   ]
+  },
+  {
+   "bird": "Leucopsar rothschildi",
+   "fact": "rng1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It lives only in the north-west of Bali and on the islands off Bali’s shore.",
+   "key_sha256": "be714cc3d2f39da75da52c4e80ecbc3108dc438d812e850c250e48cac5bacda3",
+   "note": "\"range is restricted […])\". \"Its\" may mean Bali's or the north-west's, and the line takes a fair reading.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s1",
+    "wd:P183"
+   ]
+  },
+  {
+   "bird": "Leucopsar rothschildi",
+   "fact": "rng2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In 2018 wild birds lived at three places on Bali: West Bali National Park; Nusa Penida, a small island of Bali’s; and the Begawan Foundation’s site at Melinggih Kelod in Payangan, where birds are bred and set free.",
+   "key_sha256": "d28f255a90d9cb009b795c3af08c7ba1e0159ab3363738d81e1c69957e3e3d0e",
+   "note": "Matches \"In 2018, there […]\" and the three places named.",
+   "rests_on": [
+    "wp:Status_and_conservation/p2/s1"
+   ]
+  },
+  {
+   "bird": "Leucopsar rothschildi",
+   "fact": "rng3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A population now lives on Nusa Penida and on Nusa Ceningan and Nusa Lembongan, its sister islands. They lie 14 km from Bali’s south-east coast.",
+   "key_sha256": "7fed6ba072eb78ff22a4169f63af00ab67872fbb756ab81d4dd734d5ebfd3949",
+   "note": "Matches \"now exists on […]\".",
+   "rests_on": [
+    "wp:Nusa_Penida_island/p1/s1"
+   ]
+  },
+  {
+   "bird": "Leucopsar rothschildi",
+   "fact": "rng3b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "By 2009, watching the birds set free there suggested that they had spread over Penida; on Lembongan and Ceningan, too, a few were breeding.",
+   "key_sha256": "12c520fbf6456aad75a5682c27614ace0de6fca5f4b96052b4d2115c333f2e35",
+   "note": "\"Monitoring of the […]\". The hedge is kept, and the line leaves out the figure of +100.",
+   "rests_on": [
+    "wp:Nusa_Penida_island/p2/s3"
+   ]
+  },
+  {
+   "bird": "Leucopsar rothschildi",
+   "fact": "status-wp",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "CITES has the bird in its Appendix I.",
+   "key_sha256": "4fe29f28f77238269e78e8e83e3afd4c8decf140ad5e43616e3df7ecc09c40d3",
+   "note": "Matches \"listed in Appendix […]\".",
+   "rests_on": [
+    "wp:Status_and_conservation/p1/s3"
+   ]
+  },
+  {
+   "bird": "Leucopsar rothschildi",
+   "fact": "con1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The wild birds have been near to dying out since 1994 at least.",
+   "key_sha256": "61a96de10d63c3f683591bf4979ba9e9b9133dd6a0822e55a18748bef59700f0",
+   "note": "The grounds say the wild population […]\", and the line keeps both the date and the \"at least\".",
+   "rests_on": [
+    "wp:Status_and_conservation/p1/s1"
+   ]
+  },
+  {
+   "bird": "Leucopsar rothschildi",
+   "fact": "con1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "For 2015, fewer than 100 grown birds were assumed to be wild; about 1,000 were believed to be alive in captivity.",
+   "key_sha256": "916603cc7caf4d39de2aee94f306f2b5e6a08987a04668c1a4778a8b34e6db68",
+   "note": "The grounds say \"As of 2015 […]\". The line keeps \"assumed\", \"about\" and \"believed\".",
+   "rests_on": [
+    "wp:Status_and_conservation/p1/s2"
+   ]
+  },
+  {
+   "bird": "Leucopsar rothschildi",
+   "fact": "np-freed",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Set free on Nusa Penida, 2006–2007: 64 birds",
+   "key_sha256": "03ef70d045012029e7733a7b019e21b08a3a439b69eb941d844ab6b11ddbe0f6",
+   "note": "The grounds say \"64 individuals were […]\" on Nusa Penida, which matches the line.",
+   "rests_on": [
+    "wp:Nusa_Penida_island/p2/s2"
+   ]
+  },
+  {
+   "bird": "Leucopsar rothschildi",
+   "fact": "np-due",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Reckoned to be there by 2015, at least: 200 birds",
+   "key_sha256": "c93323dcbe6fa36cad5a760d09975d72f4f131d42975251800262c9ef7af43c3",
+   "note": "The grounds say \"Calculations undertaken suggest […]\". \"Reckoned\" keeps that this is an estimate, and \"at least\" is kept.",
+   "rests_on": [
+    "wp:Nusa_Penida_island/p3/s2"
+   ]
+  },
+  {
+   "bird": "Leucopsar rothschildi",
+   "fact": "np-seen",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Seen flying wild there, early 2015: under 15 birds",
+   "key_sha256": "f2be4d164fcc5f34b4a15e86d1518a5064bf666e4789f2119b4aca2df63d5d40",
+   "note": "The grounds say \"less than 15 […]\" in an audit in \"February and […]\". The audit covered both Nusa Penida […], so \"there\" is a little loose, but it claims no more than the grounds.",
+   "rests_on": [
+    "wp:Nusa_Penida_island/p3/s1"
+   ]
+  },
+  {
+   "bird": "Leucopsar rothschildi",
+   "fact": "con2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Trade is strictly controlled, even in birds bred in captivity. Yet captive birds that came from the black market are reckoned at double the number that the captive breeding programmes got by lawful means.",
+   "key_sha256": "e575d13af6effc9b38d681a262f046b05927f9ebbe5d16f07cde45a562ed3284",
+   "note": "The grounds say \"Trade even in […] that black-market birds are \"estimated to be […]\". \"Reckoned\" keeps that it is an estimate.",
+   "rests_on": [
+    "wp:Status_and_conservation/p1/s4",
+    "wp:Status_and_conservation/p1/s6"
+   ]
+  },
+  {
+   "bird": "Leucopsar rothschildi",
+   "fact": "con2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "With two pairs, the Begawan Foundation started breeding the bird in 1999; in 2005 it had 97.",
+   "key_sha256": "d27a4e94479f03cd53e6585639e4f88117eeb43529444d8f025e77e4faf70935",
+   "note": "The grounds say the programme \"began … in 1999 with […]\", which matches the line.",
+   "rests_on": [
+    "wp:Nusa_Penida_island/p2/s1"
+   ]
+  },
+  {
+   "bird": "Leucopsar rothschildi",
+   "fact": "ff1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "On a “breeding loan”, twelve breeders each got 15 males and 15 females. Each had to pledge a cow, in case every bird died.",
+   "key_sha256": "79b3cc6de19a1aa36379e378b1d28f2b4834b19d01050f7451dddf8dbc3569cb",
+   "note": "The grounds say \"12 breeders who […]\" birds, and that \"every breeder must […]\".",
+   "rests_on": [
+    "wp:Bali_starling_breeding_program/p1/s1",
+    "wp:Bali_starling_breeding_program/p1/s2"
+   ]
+  },
+  {
+   "bird": "Leucopsar rothschildi",
+   "fact": "ff1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A tenth of the young must be set free in West Bali National Park. The breeder may sell the others.",
+   "key_sha256": "dce9946a07b1428df712feab688cd14342c5e2e288dddb4e0844b03f55490302",
+   "note": "The grounds say breeders must \"release 10 percent […]\".",
+   "rests_on": [
+    "wp:Bali_starling_breeding_program/p1/s3"
+   ]
+  },
+  {
+   "bird": "Leucopsar rothschildi",
+   "fact": "ff2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "For many years a group called FNPF worked with the 40 or more villages on Nusa Penida and on its two sister islands. Every village was won over to pass a traditional rule that protects birds, which in effect removed the threat of poachers.",
+   "key_sha256": "51180da522189d7ad2bfc266f4209902d19a360b01c94b949b34a9d62831f3e4",
+   "note": "The grounds say FNPF worked \"for many years […]\", which are Nusa Penida and […] Nusa Ceningan and Nusa Lembongan. Every village was persuaded \"to pass a […]\".",
+   "rests_on": [
+    "wp:Nusa_Penida_island/p1/s1",
+    "wp:Nusa_Penida_island/p1/s2",
+    "wp:Nusa_Penida_island/p1/s3"
+   ]
+  },
+  {
+   "bird": "Leucopsar rothschildi",
+   "fact": "ff3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In June 2014 Dr. Jane Goodall, who was visiting Bali, helped to set two of these starlings free.",
+   "key_sha256": "71116d016b1713c39cdfee7203156533c745a3c64032b002f546981417e64a26",
+   "note": "The paragraph opens \"In 2014 there […]\", so its \"In June, Dr […]\" is June 2014.",
+   "rests_on": [
+    "wp:Sibang,_Central_Bali/p3/s3",
+    "wp:Sibang,_Central_Bali/p3/s1"
+   ]
+  },
+  {
+   "bird": "Leucopsar rothschildi",
+   "fact": "nam1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Other names for it are Bali myna, Bali mynah and Rothschild’s mynah. Local people call it jalak Bali.",
+   "key_sha256": "b78e768c088ab4eae1e4c32531f414adad9a666acc6209ffd87fec6118569cfa",
+   "note": "\"also known as […]\": the line gives the same names.",
+   "rests_on": [
+    "wp:lead/p1/s1"
+   ]
+  },
+  {
+   "bird": "Leucopsar rothschildi",
+   "fact": "nam2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Erwin Stresemann, a German bird scientist, described it for science in 1912, from a female bird collected on Bali.",
+   "key_sha256": "73fc0464478b2ab9e61116f0f4394e1f40324649796d49a13143c96e36e0fb5b",
+   "note": "\"formally described in […]\": the line says the same.",
+   "rests_on": [
+    "wp:Taxonomy_and_systematics/p1/s1"
+   ]
+  },
+  {
+   "bird": "Leucopsar rothschildi",
+   "fact": "nam2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The name rothschildi honours Walter Rothschild, who had let Stresemann study birds in his museum at Tring in England.",
+   "key_sha256": "8d796f9711388f11e9c779f946d245d91ec4894d180da87af56d6e649d492fbc",
+   "note": "\"chosen to honour […]\": the line leaves out only Hertfordshire.",
+   "rests_on": [
+    "wp:Taxonomy_and_systematics/p1/s4",
+    "wp:Taxonomy_and_systematics/p1/s2"
+   ]
+  },
+  {
+   "bird": "Leucopsar rothschildi",
+   "fact": "nam3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "He made a new genus for it, Leucopsar: Ancient Greek leukos, “white”, joined to psar, “starling”. It is still the only species in that genus.",
+   "key_sha256": "d26105eab0aaa02b6f9e81df39f03eb5299416f76121df3e9a65372769e23727",
+   "note": "\"introduced a new […]'\" and \"remains the only […]\" carry the line.",
+   "rests_on": [
+    "wp:Taxonomy_and_systematics/p1/s2",
+    "wp:Taxonomy_and_systematics/p1/s3",
+    "wp:Taxonomy_and_systematics/p1/s5"
+   ]
+  },
+  {
+   "bird": "Leucopsar rothschildi",
+   "fact": "nf-weight",
+   "kind": "none",
+   "round": "601",
+   "verdict": "true",
+   "line": "Looked for, and not found: a weight. Read for it: Wikipedia, “Bali starling”, the revision of 31 October 2026: no sentence gives one, and no list, table, caption or box of the article does. Wikidata, item Q756868, as it stood on 15 November 2026: no mass.",
+   "key_sha256": "513abf05737492625866ebad26508f93a8ef9e053b78794ccec5b8ca21922d3e",
+   "note": "No sentence, box row or caption of the article gives a weight, and the Wikidata statements hold no mass (P2067)."
+  },
+  {
+   "bird": "Leucopsar rothschildi",
+   "fact": "nf-span",
+   "kind": "none",
+   "round": "601",
+   "verdict": "true",
+   "line": "Looked for, and not found: a wingspan. Read for it: Wikipedia, “Bali starling”, the revision of 31 October 2026: no sentence gives one, and no list, table, caption or box of the article does. Wikidata, item Q756868, as it stood on 15 November 2026: no wingspan.",
+   "key_sha256": "fc0c2d93c315772a351667f57111015b3db781ed7841b9e5a415d0ead01df8ab",
+   "note": "The article gives only a length (\"up to 25 cm\", \"around 25 centimetres\"), no wingspan anywhere, and Wikidata holds no wingspan (P2050)."
+  },
+  {
+   "bird": "Leucopsar rothschildi",
+   "fact": "note-1",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "A flying beetle stands for “insects”.",
+   "key_sha256": "04b943cbbcd7af596b36ecded0701ed8d1953bea54cd708e9991519cf7490328",
+   "note": "The picture under \"insects\" is a flying beetle judged a \"stand-in\" for the word, and the line says only that it stands for insects. The diet sentence names insects.",
+   "rests_on": [
+    "wp:Behaviour_and_ecology/p2/s1",
+    "wp:Behaviour_and_ecology/p2/s1",
+    "wp:Behaviour_and_ecology/p2/s1"
+   ]
+  },
+  {
+   "bird": "Leucopsar rothschildi",
+   "fact": "note-2",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "Filled only for a sentence of Wikipedia’s. Of Indonesia, Bali alone is filled, and it is filled whole: the sentence names the north-west of the island. Nusa Penida, Nusa Ceningan and Nusa Lembongan, named in the lines below, have no fill of their own.",
+   "key_sha256": "bf0cc46be09521253ff27c55ee98281a57e8198b9f98dddde5ef187fa89f32ce",
+   "note": "The map is \"Lives: Bali\" on the sentence \"restricted to northwest […])\". The note says openly that the whole of Bali is filled though the sentence names only the north-west, and that the named islands get no fill of their own.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wd:P183",
+    "wp:Status_and_conservation/p2/s1",
+    "wp:Nusa_Penida_island/p1/s1",
+    "wp:Nusa_Penida_island/p2/s3"
+   ]
+  },
+  {
+   "bird": "Leucopsar rothschildi",
+   "fact": "note-3",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "Set free and seen are counts; the middle row is a reckoning of how many there should have been, allowing for natural deaths. The article takes the gap as a sign that illegal trade in wildlife hits these birds hard.",
+   "key_sha256": "65924f25f54a94ab733550e44e881c5939230f0aa52f63dbfd82eea80b39e1e3",
+   "note": "\"64 individuals were released\" and \"less than 15 […]\" are counts. \"Calculations ... even taking natural […]\" carries the middle row and the reading of the gap.",
+   "rests_on": [
+    "wp:Nusa_Penida_island/p2/s2",
+    "wp:Nusa_Penida_island/p3/s2",
+    "wp:Nusa_Penida_island/p3/s1"
+   ]
+  },
+  {
+   "bird": "Leucopsar rothschildi",
+   "fact": "map-1",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Bali” is filled and listed under “Lives”, for these words of Wikipedia’s: “northwest Bali”. The page fills it by this clause of its rule: the sentence names a part of the land; a part fills the land whole, as a book’s part does.",
+   "key_sha256": "b2f3e7291d5bbdf983042a87d0dffd33cf3de07d1090b2b27ed5005da7e2d441",
+   "note": "\"range is restricted […]\" says the bird lives in Bali. The sentence names only a part of the island, and the page's rule lets a part fill the land whole.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s1"
+   ]
+  },
+  {
+   "bird": "Leucopsar rothschildi",
+   "fact": "status-read-1",
+   "kind": "status",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wikidata gives this bird the Red List status “critically endangered” (from the Red List’s edition of 2021). The sentence of Wikipedia’s given as the ground states no other Red List status of the bird, and no newer year for its Red List status: the page need not show it beside Wikidata’s.",
+   "key_sha256": "cb2a64948b2a7e0ec4b45019dac2a6d071cd4a46cc4e86e5655d078ae8f2171c",
+   "note": "The sentence says only \"critically endangered\", the same status. \"In 2020\" dates the count of fewer than 50 adults, not the status, and is not newer than 2021 in any case.",
+   "rests_on": [
+    "wp:lead/p1/s5"
+   ]
+  },
+  {
+   "bird": "Leucopsar rothschildi",
+   "fact": "status-read-2",
+   "kind": "status",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wikidata gives this bird the Red List status “critically endangered” (from the Red List’s edition of 2021). The sentence of Wikipedia’s given as the ground states no other Red List status of the bird, and no newer year for its Red List status: the page need not show it beside Wikidata’s.",
+   "key_sha256": "72b552aa3175cb1f561b30977c0a9b67493661828a241b2e6ad890dd62d8b06c",
+   "note": "The sentence says \"critically endangered\", the same status. \"Since at least 1994\" dates how close the wild population is to extinction, not a Red List assessment.",
+   "rests_on": [
+    "wp:Status_and_conservation/p1/s1"
+   ]
+  },
+  {
+   "bird": "Leucopsar rothschildi",
+   "fact": "status-read-3",
+   "kind": "status",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wikidata gives this bird the Red List status “critically endangered” (from the Red List’s edition of 2021). The sentence of Wikipedia’s given as the ground states no other Red List status of the bird, and no newer year for its Red List status: the page need not show it beside Wikidata’s.",
+   "key_sha256": "2b6a6225d4d0df35b5aef38bf173d14982493abf216029d1675980286288562a",
+   "note": "The sentence speaks of birds donated by Jurong […] European zoos in the \"European Endangered […]\". That is a breeding programme, not a Red List status, so no other status is stated.",
+   "rests_on": [
+    "wp:Sibang,_Central_Bali/p1/s4"
+   ]
+  },
+  {
+   "bird": "Leucopsar rothschildi",
+   "fact": "label-1",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Bali’s own bird",
+   "key_sha256": "2a8fd8be1246511b29eee61c5e8faa7a4022aa1724b622c74be4256b4f549aa1",
+   "note": "\"the island's only […]\" and \"designated the faunal […]\" carry \"Bali's own bird\".",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s2",
+    "wp:Distribution_and_habitat/p1/s3",
+    "wp:lead/p1/s5"
+   ]
+  },
+  {
+   "bird": "Leucopsar rothschildi",
+   "fact": "label-2",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Medium-large, as starlings go.",
+   "key_sha256": "e6e86d658fccb54623243d6f7edc72871f2d7c148a87753dfbfb72b45aa128a9",
+   "note": "The source says \"a medium-large starling\", which the line keeps.",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Leucopsar rothschildi",
+   "fact": "label-3",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Size and look",
+   "key_sha256": "11e42b48a54a024a8b1448a1bd388c1f5198aedd0874fe48c139f337b9cfe50a",
+   "note": "Everything under the title is length and appearance: \"around 25 centimetres\", the plumage, the crest, the bare skin, the sexes and the similar black-winged myna.",
+   "rests_on": [
+    "wp:Description/p1/s1",
+    "wp:Description/p1/s2",
+    "wp:Description/p1/s2",
+    "wp:lead/p1/s3",
+    "wp:Description/p1/s4",
+    "wp:Description/p1/s5"
+   ]
+  },
+  {
+   "bird": "Leucopsar rothschildi",
+   "fact": "label-4",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the game card, the nest is:",
+   "key_sha256": "ab247ea35f3b4496bdfdaa891b8f27a7c4b64e6c1a4f7c075638a52eb3e58d19",
+   "note": "The game card prints \"nest: cavity\", which is what the label introduces.",
+   "rests_on": [
+    "card:nest"
+   ]
+  },
+  {
+   "bird": "Leucopsar rothschildi",
+   "fact": "food2",
+   "kind": "say",
+   "round": "603",
+   "verdict": "doubt",
+   "line": "Where birds were set free at Sibang, they plainly have new places to find fruit, and many kinds of insects, close by: a healthy, full diet for them and their young.",
+   "key_sha256": "f7fb3ebdbbca0c09ffbc844f1dacfcc991a3cffce83d3817cc64f0b86118d9e1",
+   "note": "The diet sentence says only \"these birds and […]\" and names no place. Nothing in the grounds shows that \"these birds\" are the four pairs released at Sibang, so the line's \"set free at Sibang\" may join two separate statements.",
+   "rests_on": [
+    "wp:Sibang,_Central_Bali/p2/s6",
+    "wp:Sibang,_Central_Bali/p2/s1"
+   ]
+  },
+  {
+   "bird": "Leucopsar rothschildi",
+   "fact": "np-seen",
+   "kind": "fig",
+   "round": "603",
+   "verdict": "true",
+   "line": "Seen wild on Penida and Lembongan, early 2015: under 15 birds",
+   "key_sha256": "747e476c6d983eb5e75e5304fee2835270d4c43d846e8fac9081698885467b7c",
+   "note": "\"an audit ... on both Nusa […]\" supports the islands, \"early 2015\" and \"under 15 birds\".",
+   "rests_on": [
+    "wp:Nusa_Penida_island/p3/s1"
+   ]
+  },
+  {
+   "bird": "Leucopsar rothschildi",
+   "fact": "note-3",
+   "kind": "note",
+   "round": "603",
+   "verdict": "true",
+   "line": "Set free and seen are counts; the middle row is a reckoning of how many there should have been, allowing for natural deaths. The article takes the gap as a sign that illegal trade in wildlife hits these birds hard.",
+   "key_sha256": "959258096b0483d9aba3186cf30038f8e15e88609f7ba402604827f6b36f477d",
+   "note": "\"64 individuals were released\" and \"less than 15 […]\" are counts. \"Calculations ... even taking natural […]\" is the reckoning, and \"indicating that illegal […]\" carries \"hits these birds hard\".",
+   "rests_on": [
+    "wp:Nusa_Penida_island/p2/s2",
+    "wp:Nusa_Penida_island/p3/s2",
+    "wp:Nusa_Penida_island/p3/s1"
+   ]
+  },
+  {
+   "bird": "Leucopsar rothschildi",
+   "fact": "food2",
+   "kind": "say",
+   "round": "604",
+   "verdict": "true",
+   "line": "After one release, the freed birds plainly have new places to find fruit, and many kinds of insects, close by: a healthy, full diet for them and their young.",
+   "key_sha256": "64a61009ce71420186179d2796aeec0735e795eca88cb24a161d6813e588b874",
+   "note": "The grounds say \"it is evident […],\" about \"this\" soft release. \"Plainly\", \"many kinds\" and \"close by\" are plainer words for the same things, and leaving out that the birds often return to the […] for food is no fault.",
+   "rests_on": [
+    "wp:Sibang,_Central_Bali/p2/s5",
+    "wp:Sibang,_Central_Bali/p2/s6"
+   ]
+  },
+  {
+   "bird": "Leucopsar rothschildi",
+   "fact": "note-1",
+   "kind": "note",
+   "round": "611",
+   "verdict": "true",
+   "line": "A flying beetle stands for “insects”.",
+   "key_sha256": "8f3727b0acf65c75c6f97ace9f0ced5fd39e2dbe91975d7ef98c2dfb431bfc04",
+   "note": "The grounds give \"The Bali starling's […]\", and the picture under \"insects\" is a flying beetle (a scarab) that the reader judged a stand-in. The line only says the beetle stands for insects, which is what the grounds show.",
+   "rests_on": [
+    "wp:Behaviour_and_ecology/p2/s1",
+    "wp:Behaviour_and_ecology/p2/s1",
+    "wp:Behaviour_and_ecology/p2/s1"
+   ]
+  }
+ ]
+}

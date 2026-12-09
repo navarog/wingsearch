@@ -1,0 +1,26 @@
+{
+ "bird": "Paroaria coronata",
+ "files": {
+  "sections/wikipedia/Red-crested_cardinal.html": {
+   "url": "https://en.wikipedia.org/wiki/Red-crested_cardinal",
+   "fetched": "2026-12-07T12:53:08Z",
+   "bytes": 148267,
+   "sha256": "ead362f5bfd8512b39cb7ee5c9967b39fcc59509b74b9bd78ef964e139085614",
+   "licence": "CC BY-SA 4.0"
+  },
+  "sections/wikidata/Q720526.json": {
+   "url": "https://www.wikidata.org/wiki/Special:EntityData/Q720526.json",
+   "fetched": "2026-12-05T05:34:26Z",
+   "bytes": 134774,
+   "sha256": "622f181837bc8b4df0b72b1f1872b09d225bcf9d28032f833c851b5906a84e26",
+   "licence": "CC0 1.0"
+  },
+  "sections/wikidata/Q720526.html": {
+   "url": "https://www.wikidata.org/wiki/Q720526",
+   "fetched": "2026-12-07T12:53:44Z",
+   "bytes": 489369,
+   "sha256": "be2153ad341c6015df1f6a8a3c4ca39c3739feddebf7f53939d3a39a8426be4a",
+   "licence": "CC0 1.0"
+  }
+ }
+}

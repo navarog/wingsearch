@@ -1,0 +1,97 @@
+{
+ "bird": "Ara macao",
+ "fills": [
+  {
+   "area": "BLZ",
+   "kind": "lives",
+   "words": "Belize",
+   "fact": "mapw1",
+   "source": "wikipedia"
+  },
+  {
+   "area": "GTM",
+   "kind": "lives",
+   "words": "Guatemala, El Salvador, Honduras and Nicaragua",
+   "fact": "mapw2",
+   "source": "wikipedia"
+  },
+  {
+   "area": "SLV",
+   "kind": "lives",
+   "words": "Guatemala, El Salvador, Honduras and Nicaragua",
+   "fact": "mapw2",
+   "source": "wikipedia"
+  },
+  {
+   "area": "HND",
+   "kind": "lives",
+   "words": "Guatemala, El Salvador, Honduras and Nicaragua",
+   "fact": "mapw2",
+   "source": "wikipedia"
+  },
+  {
+   "area": "NIC",
+   "kind": "lives",
+   "words": "Guatemala, El Salvador, Honduras and Nicaragua",
+   "fact": "mapw2",
+   "source": "wikipedia"
+  },
+  {
+   "area": "CRI",
+   "kind": "lives",
+   "words": "Costa Rica",
+   "fact": "mapw3",
+   "source": "wikipedia"
+  },
+  {
+   "area": "VEN",
+   "kind": "lives",
+   "words": "Peru, Ecuador, Colombia, Bolivia, Venezuela",
+   "fact": "mapw5",
+   "source": "wikipedia"
+  },
+  {
+   "area": "COL",
+   "kind": "lives",
+   "words": "Peru, Ecuador, Colombia, Bolivia, Venezuela",
+   "fact": "mapw5",
+   "source": "wikipedia"
+  },
+  {
+   "area": "ECU",
+   "kind": "lives",
+   "words": "Peru, Ecuador, Colombia, Bolivia, Venezuela",
+   "fact": "mapw5",
+   "source": "wikipedia"
+  },
+  {
+   "area": "PER",
+   "kind": "lives",
+   "words": "Peru, Ecuador, Colombia, Bolivia, Venezuela",
+   "fact": "mapw5",
+   "source": "wikipedia"
+  },
+  {
+   "area": "BOL",
+   "kind": "lives",
+   "words": "Peru, Ecuador, Colombia, Bolivia, Venezuela",
+   "fact": "mapw5",
+   "source": "wikipedia"
+  },
+  {
+   "area": "BRA",
+   "kind": "lives",
+   "words": "Brazil",
+   "fact": "mapw6",
+   "source": "wikipedia"
+  },
+  {
+   "area": "su-TTD",
+   "kind": "lives",
+   "words": "Trinidad",
+   "fact": "mapw7",
+   "source": "wikipedia"
+  }
+ ],
+ "not_drawn": []
+}

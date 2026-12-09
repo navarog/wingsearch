@@ -1,0 +1,739 @@
+{
+ "bird": "Thalurania colombica",
+ "slug": "crowned-woodnymph",
+ "name": "Crowned Woodnymph",
+ "sources": {
+  "wikipedia": "Crowned_woodnymph",
+  "wikidata": "Q15707884"
+ },
+ "why": [
+  "The article gives the bird a second name, the violet-crowned woodnymph, and spends nearly half of its sentences on colours: the male of one subspecies is violet on the crown, the male of another glittering green there, and for a time the green-crowned birds were counted as a species apart. So the lead is the crown, in its two colours.",
+  "The bird has no book and no picture: the page rests on the article, the item’s status and the card’s nest. The article allows 47 of Wikipedia’s own words. They go to the figures first (the sizes of the two sexes on two rulers, the clutch, the heights at which it breeds in five lands on one ruler), then to the five places of the map. The nest’s height and the height the birds reach after breeding are said in lines."
+ ],
+ "parts": [
+  {
+   "part": "lead",
+   "title": "A crown of violet, or of green",
+   "tiles": [
+    {
+     "line": {
+      "id": "lead1",
+      "say": "A grown male of this hummingbird’s subspecies colombica is violet on forehead and crown, on the upper back and on the belly.",
+      "on": [
+       "wp:lead/p1/s1",
+       "wp:Description/p1/s3"
+      ]
+     },
+     "big": true
+    },
+    {
+     "line": {
+      "id": "lead2",
+      "say": "In the subspecies fannyae the male has glittering green in place of the violet on forehead and crown. Otherwise he looks very similar.",
+      "on": [
+       "wp:Description/p3/s1"
+      ]
+     },
+     "more": {
+      "id": "lead2b",
+      "say": "Fannyae was counted as a species of its own, the green-crowned woodnymph, from about 1992; that ended in 2012 or 2013.",
+      "on": [
+       "wp:Taxonomy_and_systematics/p3/s1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "size",
+   "title": "Size and look",
+   "tiles": [
+    {
+     "ruler": {
+      "rows": [
+       {
+        "label": "A male’s length",
+        "stat": {
+         "id": "len-m",
+         "fig": "9.5–11.5",
+         "unit": "cm",
+         "as": "9.5 to 11.5 cm",
+         "on": [
+          "wp:Description/p1/s1"
+         ]
+        }
+       },
+       {
+        "label": "A female’s length",
+        "other": true,
+        "stat": {
+         "id": "len-f",
+         "fig": "8.5–9.2",
+         "unit": "cm",
+         "as": "8.5 to 9.2 cm",
+         "on": [
+          "wp:Description/p1/s2"
+         ]
+        }
+       }
+      ],
+      "note": "Males are the longer birds."
+     }
+    },
+    {
+     "ruler": {
+      "rows": [
+       {
+        "label": "A male’s weight",
+        "stat": {
+         "id": "w-m",
+         "fig": "4–5.5",
+         "unit": "g",
+         "as": "4 to 5.5 g",
+         "on": [
+          "wp:Description/p1/s1"
+         ]
+        }
+       },
+       {
+        "label": "A female’s weight",
+        "other": true,
+        "stat": {
+         "id": "w-f",
+         "fig": "3.5–4.2",
+         "unit": "g",
+         "as": "3.5 to 4.2 g",
+         "on": [
+          "wp:Description/p1/s2"
+         ]
+        }
+       }
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "look-m",
+      "say": "A grown male of the subspecies colombica has a glittering green throat and chest. His tail is blue-black and deeply forked.",
+      "on": [
+       "wp:Description/p1/s3",
+       "wp:Description/p1/s5",
+       "wp:Description/p1/s6"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "look-f",
+      "say": "A grown female of the subspecies colombica is bright green above. Her throat and chest are pale gray, her belly a darker gray.",
+      "on": [
+       "wp:Description/p1/s3",
+       "wp:Description/p1/s7",
+       "wp:Description/p3/s2"
+      ]
+     },
+     "more": {
+      "id": "look-f-b",
+      "say": "Her blue-black tail has white tips on three pairs of feathers, the outer ones.",
+      "on": [
+       "wp:Description/p1/s7",
+       "wp:Description/p1/s8"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "habitat",
+   "tiles": [
+    {
+     "line": {
+      "id": "hab1",
+      "say": "It lives in humid forest, both primary forest and mature forest that has grown back: inside it, at its edges and in its clearings.",
+      "on": [
+       "wp:Distribution_and_habitat/p2/s1"
+      ]
+     },
+     "more": {
+      "id": "hab1b",
+      "say": "It also lives in half-open country, like plantations of cacao or coffee, and gardens.",
+      "on": [
+       "wp:Distribution_and_habitat/p2/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "hab2",
+      "say": "It avoids open scrubland.",
+      "on": [
+       "wp:Distribution_and_habitat/p2/s2"
+      ]
+     }
+    },
+    {
+     "ruler": {
+      "rows": [
+       {
+        "label": "Breeding in Panama",
+        "stat": {
+         "id": "alt-pan",
+         "fig": "130",
+         "unit": "m",
+         "as": "up to 130 m",
+         "on": [
+          "wp:Movement/p1/s2"
+         ],
+         "q": "up to"
+        }
+       },
+       {
+        "label": "Breeding in Costa Rica",
+        "stat": {
+         "id": "alt-cri",
+         "fig": "900",
+         "unit": "m",
+         "as": "as high as 900 m",
+         "on": [
+          "wp:Movement/p1/s1"
+         ],
+         "q": "up to"
+        }
+       },
+       {
+        "label": "Breeding in Peru",
+        "stat": {
+         "id": "alt-per",
+         "fig": "950",
+         "unit": "m",
+         "as": "as high as 950 m",
+         "on": [
+          "wp:Movement/p1/s2"
+         ],
+         "q": "up to"
+        }
+       },
+       {
+        "label": "Breeding, Colombia and Venezuela",
+        "other": true,
+        "stat": {
+         "id": "alt-col",
+         "fig": "1,600–2,000",
+         "unit": "m",
+         "as": "1,600 and 2,000 m",
+         "on": [
+          "wp:Movement/p1/s2"
+         ]
+        }
+       }
+      ],
+      "note": "Each row is the height at which it breeds in that land. In Costa Rica the span starts at sea level."
+     }
+    },
+    {
+     "line": {
+      "id": "hab3",
+      "say": "After breeding, Costa Rica’s birds move to heights of up to 1,200 m.",
+      "on": [
+       "wp:Movement/p1/s1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "food",
+   "tiles": [
+    {
+     "line": {
+      "id": "food1",
+      "say": "It feeds on nectar, taking it from various flowering plants.",
+      "on": [
+       "wp:Feeding/p1/s1"
+      ]
+     },
+     "more": {
+      "id": "food1b",
+      "say": "Besides nectar it eats small arthropods.",
+      "on": [
+       "wp:Feeding/p2/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "food2",
+      "say": "It looks for food at small trees, shrubs, large herbs and epiphytes, and seldom at large trees.",
+      "on": [
+       "wp:Feeding/p1/s2"
+      ]
+     },
+     "more": {
+      "id": "food2b",
+      "say": "It tends to feed under cover or in half-open places, not in open ones.",
+      "on": [
+       "wp:Feeding/p1/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "food3",
+      "say": "Males and females alike catch arthropods by hawking: they start from a perch, usually along gaps and edges or in the canopy.",
+      "on": [
+       "wp:Feeding/p2/s1",
+       "wp:Feeding/p2/s2"
+      ]
+     },
+     "more": {
+      "id": "food3b",
+      "say": "Each sex also picks prey off leaves; the females do it more than the males.",
+      "on": [
+       "wp:Feeding/p2/s3"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "nesting",
+   "tiles": [
+    {
+     "figs": [
+      {
+       "kicker": "Eggs in a clutch",
+       "stat": {
+        "id": "clutch",
+        "fig": "2",
+        "unit": "eggs",
+        "as": "two eggs",
+        "on": [
+         "wp:Breeding/p1/s4"
+        ]
+       }
+      }
+     ]
+    },
+    {
+     "line": {
+      "id": "nest1",
+      "say": "Spiderweb holds the nest together: a cup built of plant down and treefern scales. On its outside are moss and lichen.",
+      "on": [
+       "wp:Breeding/p1/s2"
+      ]
+     },
+     "more": {
+      "id": "nest1b",
+      "say": "It typically sits under a leaf on a level twig, usually no more than 5 m above the ground, though sometimes higher.",
+      "on": [
+       "wp:Breeding/p1/s2",
+       "wp:Breeding/p1/s3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "eggs1",
+      "say": "It is not known how long the eggs are incubated, nor how long the young take to fledge.",
+      "on": [
+       "wp:Breeding/p1/s5"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "season",
+      "say": "The breeding season differs from place to place. In Costa Rica it is February to June; in Panama, March.",
+      "on": [
+       "wp:Breeding/p1/s1"
+      ]
+     }
+    },
+    {
+     "card": {
+      "id": "card-nest",
+      "card": "nest"
+     },
+     "label": "On the game card, the nest is:"
+    }
+   ]
+  },
+  {
+   "part": "behaviour",
+   "tiles": [
+    {
+     "line": {
+      "id": "beh1",
+      "say": "Males and females both defend rich sources of nectar.",
+      "on": [
+       "wp:Feeding/p1/s4"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "beh2",
+      "say": "What people take for its song is a single chip, squeaky and plaintive, repeated monotonously.",
+      "on": [
+       "wp:Vocalization/p1/s1"
+      ]
+     },
+     "more": {
+      "id": "beh2b",
+      "say": "Its other sounds are short dry chips; at times they come as a dry trill, or as chatter.",
+      "on": [
+       "wp:Vocalization/p1/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "beh3",
+      "say": "While they breed, males tend to look for food in the canopy; females, in the understory. The rest of the year, both do so at all levels.",
+      "on": [
+       "wp:Feeding/p1/s3"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "range",
+   "map_wikipedia": [
+    {
+     "area": "CRI",
+     "kind": "breeds",
+     "rule": "named",
+     "word": {
+      "id": "mapw1",
+      "wpw": "wp:Movement/p1/s1",
+      "from": "Costa Rica"
+     }
+    },
+    {
+     "area": "PAN",
+     "kind": "breeds",
+     "rule": "named",
+     "word": {
+      "id": "mapw2",
+      "wpw": "wp:Movement/p1/s2",
+      "from": "Panama"
+     }
+    },
+    {
+     "area": "COL",
+     "kind": "breeds",
+     "rule": "named",
+     "word": {
+      "id": "mapw3",
+      "wpw": "wp:Movement/p1/s2",
+      "from": "Colombia"
+     }
+    },
+    {
+     "area": "VEN",
+     "kind": "breeds",
+     "rule": "named",
+     "word": {
+      "id": "mapw4",
+      "wpw": "wp:Movement/p1/s2",
+      "from": "Venezuela"
+     }
+    },
+    {
+     "area": "PER",
+     "kind": "breeds",
+     "rule": "named",
+     "word": {
+      "id": "mapw5",
+      "wpw": "wp:Movement/p1/s2",
+      "from": "Peru"
+     }
+    }
+   ],
+   "which": {
+    "id": "which",
+    "say": "Colombia and Peru are filled whole, though sentences name parts of them: one has the bird reach only the far north of Peru. Central America as a region is not filled: the sentence that names it is about forest that has been lost there. Costa Rica and Panama are filled under their own names.",
+    "on": [
+     "wp:lead/p1/s2",
+     "wp:Breeding/p1/s1",
+     "wp:Status/p1/s5"
+    ]
+   },
+   "map_note": {
+    "text": "Filled only for sentences of Wikipedia’s: five lands where a sentence has it breed. Peru is filled whole, though the line on the two ends of the range has the bird only in Peru’s far north. Belize and Guatemala are not filled: that line names them only as the range’s other end. Ecuador is left plain as well: none of these sentences names it.",
+    "of": [
+     "mapw1",
+     "mapw2",
+     "mapw3",
+     "mapw4",
+     "mapw5",
+     "rng1",
+     "rng2"
+    ]
+   },
+   "tiles": [
+    {
+     "line": {
+      "id": "rng1",
+      "say": "Belize and Guatemala are one end of its range; the far north of Peru is the other.",
+      "on": [
+       "wp:lead/p1/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "rng2",
+      "say": "It breeds in Costa Rica and Panama, in Venezuela and Colombia, and in Peru.",
+      "on": [
+       "wp:Movement/p1/s1",
+       "wp:Movement/p1/s2"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "conservation",
+   "tiles": [
+    {
+     "status": {
+      "id": "status",
+      "wd": "P141"
+     }
+    },
+    {
+     "line": {
+      "id": "con1",
+      "say": "Across the greater part of its range it is among the commonest hummingbirds of the forest; in Peru it is uncommon.",
+      "on": [
+       "wp:Status/p1/s4"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "con2",
+      "say": "Its range is very large. How many birds there are is unknown; their number is believed to be going down.",
+      "on": [
+       "wp:Status/p1/s2"
+      ]
+     },
+     "more": {
+      "id": "con2b",
+      "say": "No threat that is pressing right now has been identified.",
+      "on": [
+       "wp:Status/p1/s3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "con3",
+      "say": "In Central America and in northern Colombia, much of its habitat has lost its forest. It seems able, though, to use forest broken into fragments.",
+      "on": [
+       "wp:Status/p1/s5"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "fun",
+   "facts": [
+    {
+     "head": {
+      "id": "ff1",
+      "say": "Females defend their territory more aggressively than the males do.",
+      "on": [
+       "wp:Feeding/p1/s5"
+      ]
+     },
+     "more": {
+      "id": "ff1b",
+      "say": "Territories held by females were also entered by more intruders, and they yielded more nectar on average than those of males.",
+      "on": [
+       "wp:Feeding/p1/s6"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff2",
+      "say": "It follows the flowers: in Costa Rica it also moves about locally to be where plants are flowering.",
+      "on": [
+       "wp:Movement/p1/s1"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff3",
+      "say": "In the southwest of Colombia it breeds at nearly any time of year.",
+      "on": [
+       "wp:Breeding/p1/s1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "names",
+   "tiles": [
+    {
+     "line": {
+      "id": "nam1",
+      "say": "Another name for it is the violet-crowned woodnymph.",
+      "on": [
+       "wp:lead/p1/s1"
+      ]
+     },
+     "more": {
+      "id": "nam1b",
+      "say": "It is one of the hummingbirds called the “emeralds”.",
+      "on": [
+       "wp:lead/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam2",
+      "say": "A French ornithologist, Jules Bourcier, formally described it in 1843. His specimen had been collected in Colombia, and he named the bird Ornismya colombica.",
+      "on": [
+       "wp:Taxonomy_and_systematics/p1/s1",
+       "wp:Taxonomy_and_systematics/p1/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam3",
+      "say": "Its genus today is Thalurania, a genus that John Gould introduced in 1848.",
+      "on": [
+       "wp:Taxonomy_and_systematics/p1/s3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam4",
+      "say": "The subspecies hypochlora, too, was treated by some authors as a bird apart: the emerald-bellied woodnymph.",
+      "on": [
+       "wp:Taxonomy_and_systematics/p3/s2"
+      ]
+     }
+    }
+   ]
+  }
+ ],
+ "candidates": [
+  {
+   "say": "The article counts seven subspecies.",
+   "on": [
+    "wp:Taxonomy_and_systematics/p2/s1"
+   ],
+   "why": "the list that follows that sentence names eight; a count the article itself does not keep to is not shown"
+  },
+  {
+   "say": "A young male is dusky on his crown and throat and underneath; iridescent purple feathers are very few.",
+   "on": [
+    "wp:Description/p1/s9"
+   ],
+   "why": "left out for length: the page had passed sixty statements, and the grown birds’ colours matter more"
+  },
+  {
+   "say": "In the subspecies townsendi the male’s belly is green, with violet at its sides; in verticeps his back is green all over.",
+   "on": [
+    "wp:Description/p2/s1",
+    "wp:Description/p3/s5"
+   ],
+   "why": "the lead tells the two crowns; the smaller differences of six more subspecies are a list of colours a child would not keep"
+  },
+  {
+   "say": "The grown male’s nape is a dark bronzy green, his lower back and rump a dark bluish green.",
+   "on": [
+    "wp:Description/p1/s4"
+   ],
+   "why": "left out for length; the throat, the chest and the forked tail are what a watcher sees first"
+  },
+  {
+   "say": "In Colombia’s northwest it breeds from February to September; in its north and centre from March until August at least.",
+   "on": [
+    "wp:Breeding/p1/s1"
+   ],
+   "why": "four seasons in a row are a table, not a line; two lands and the fun fact on the southwest carry the point"
+  },
+  {
+   "say": "Whether birds outside Costa Rica move after breeding has not been studied.",
+   "on": [
+    "wp:Movement/p1/s3"
+   ],
+   "why": "left out for length; the line on Costa Rica says of which land the movement is known"
+  },
+  {
+   "say": "Studies have shown that the two sexes differ where territory is concerned.",
+   "on": [
+    "wp:Feeding/p1/s4"
+   ],
+   "why": "too vague by itself; the first fun fact says what the difference is"
+  },
+  {
+   "say": "At times, people have counted the Mexican woodnymph among this bird’s subspecies.",
+   "on": [
+    "wp:Taxonomy_and_systematics/p4/s1"
+   ],
+   "why": "a fact about another bird’s place in the books, and Its names already has four tiles"
+  },
+  {
+   "say": "When fannyae was a species, subtropicalis and verticeps were its subspecies.",
+   "on": [
+    "wp:Taxonomy_and_systematics/p3/s1"
+   ],
+   "why": "three Latin names more tell a child nothing"
+  },
+  {
+   "say": "Young females are dull green above and pale gray all over below.",
+   "on": [
+    "wp:Description/p1/s10"
+   ],
+   "why": "left out for length"
+  }
+ ],
+ "not_found": [
+  {
+   "id": "nf-span",
+   "what": "wingspan",
+   "none": "a wingspan.",
+   "looked": "Wikipedia, “Crowned woodnymph”, the revision of 16 August 2026: no sentence, list, table or caption gives one. Wikidata, item Q15707884, as it stood on 20 October 2026: no wingspan."
+  }
+ ],
+ "doubts": [
+  "The subspecies: one sentence of the article says seven are recognised, and the list right under it names eight. The page gives no count; it names colombica, fannyae and hypochlora where it tells of them.",
+  "“The subspecies colombica” is this page’s wording for what the article calls the nominate subspecies; the colours of the grown male and female under Size and look are that subspecies’ too, as the article’s description gives them.",
+  "The lengths and weights of the females stand in a sentence that says only “Females”; it follows the sentence on the males of this bird and is read as this bird’s.",
+  "The clutch: Wikidata’s litter size of 2 cites the Handbook of the Birds of the World, a work this site links and never copies, and is not shown; the article’s two eggs are, and the two agree. Wikidata’s range map is a file of someone else’s without a source and is not shown or read.",
+  "The heights: for Peru the article puts an “only” before the 950 m; the ruler’s row says up to 950 m and leaves that word out. For Costa Rica the span begins at sea level, which the line under the ruler says.",
+  "The song is hedged in the article (people think it is the song, no more), and the line keeps the hedge. The article writes the song out inside quotation marks, as another work’s words; the page shows none of those syllables (a block of them stood here until the second reading of the half).",
+  "Gardens: the article’s sentence can be read to count gardens among its half-open landscapes or beside them; the page’s line keeps the same order and leaves it open.",
+  "“Hawking” is kept as the article’s word; the grounds do not explain it, and a plainer word would add something they do not say.",
+  "The status is of the Red List’s edition 2021.3, as Wikidata holds it; the article states the same status in one sentence and names no year.",
+  "The map rests on sentences alone. Filled as breeding lands, each by the clause “named”: Costa Rica (the sentence on heights there), Panama, Colombia, Venezuela and Peru (one sentence on heights names all four). Five areas in five places.",
+  "Central America is named once, in the sentence on the forest lost from the bird’s habitat. The first build filled it as “lives”: Belize, Guatemala, Honduras, El Salvador and Nicaragua, one place of five areas (Costa Rica and Panama by sentences of their own; not Mexico, which the map’s own area of that name holds too). A second reader in round 601 would not pass it: the sentence speaks of the felling, and names the region only as a whole. A doubt is not argued with; the place was taken out, as a land named in passing in a sentence about another thing, and the line under the legend says so.",
+  "Belize and Guatemala are not filled. The opening has the bird found from those two lands to the far north of Peru: they are one end of the range, and on this map they would stand apart from the other fills, for the three lands that lie between them and Costa Rica are named by no sentence. An end of a range that would stand apart is not filled (the rule of 6 Dec 2026). The page was built so and read so in rounds 601 to 604. The builder of this half then filled both lands (round 605), reading the land after “from” as a place of the bird; the second reading of the half held that against the rule, and the fill was taken out again. Mexico stands in the article only in the name of another bird.",
+  "Peru: the opening has the bird only in Peru’s far north, a part the map’s set does not have; two more sentences name Peru alone (it breeds there, and it is uncommon there). By the ruling of 7 Dec 2026 on such a land Peru is filled whole, and both lines under the map say which part the opening names. A land the article calls uncommon for the bird is filled: by the ruling of the same day, rare is not a straggler.",
+  "Colombia: sentences name its northwest, its north and centre, its southwest and its north, none of them an area of the set, and one sentence names the land alone; it is filled whole. The sentence on the first specimen names Colombia in passing.",
+  "Ecuador is not filled: no sentence names it. The article’s list of subspecies places two of them there and a caption shows a bird there, but lists and captions are not cited, and a map is filled from sentences. The line under the map says so. Honduras and Nicaragua are named in that list too, and in no sentence; they are not filled either.",
+  "No land that the map’s set has twice, whole and as its main part, is filled on this map (Ecuador would be one).",
+  "Food pictures: none. The build holds no picture of nectar, the main food, and none that plainly shows small arthropods; both are said in lines.",
+  "The card of this bird is of the hummingbirds’ kind: its nest reads “none”, and the page shows that as the card’s, beside the article’s cup bound with spiderweb.",
+  "The grown female: her sentence follows the ones on the grown male of the subspecies colombica, and later sentences measure other females against “the nominate”; so the page tells her colours of that subspecies too, and cites the male’s sentence and one of the later ones with hers."
+ ],
+ "status_read": [
+  {
+   "on": "wp:Status/p1/s1",
+   "why": "the same status as Wikidata’s (least concern); the sentence names no year"
+  }
+ ]
+}

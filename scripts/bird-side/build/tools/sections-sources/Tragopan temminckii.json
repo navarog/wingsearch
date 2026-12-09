@@ -1,0 +1,26 @@
+{
+ "bird": "Tragopan temminckii",
+ "files": {
+  "sections/wikipedia/Temminck%27s_tragopan.html": {
+   "url": "https://en.wikipedia.org/wiki/Temminck%27s_tragopan",
+   "fetched": "2026-12-07T12:41:22Z",
+   "bytes": 177376,
+   "sha256": "356cc21c4b5cf9358d29d1d643bdc814971435b6a7c7b7991cbcd579750fa011",
+   "licence": "CC BY-SA 4.0"
+  },
+  "sections/wikidata/Q827262.json": {
+   "url": "https://www.wikidata.org/wiki/Special:EntityData/Q827262.json",
+   "fetched": "2026-12-05T05:44:23Z",
+   "bytes": 133254,
+   "sha256": "9ef0e2bca787e5e71c6a5e3b6cc74aa0452b0bd732e8617efe2a149fb0cfed7c",
+   "licence": "CC0 1.0"
+  },
+  "sections/wikidata/Q827262.html": {
+   "url": "https://www.wikidata.org/wiki/Q827262",
+   "fetched": "2026-12-07T12:41:58Z",
+   "bytes": 471252,
+   "sha256": "60886d7ec13cc5ddf1b0ebabae979ba9cb4dfec4f99da3dd2a88fff77aa0c094",
+   "licence": "CC0 1.0"
+  }
+ }
+}

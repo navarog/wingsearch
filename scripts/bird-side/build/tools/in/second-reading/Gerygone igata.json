@@ -1,0 +1,75 @@
+{
+ "about": "answers of the second reading, one per part (item id, then the number of the part), each with the words that were given",
+ "entries": {
+  "s-1": {
+   "same": true,
+   "note": "Heading in capitals in the print, as in the words; full stops after FLAVIVENTRIS and inside the closing bracket both present.",
+   "words": "GERYGONE FLAVIVENTRIS. (GREY WARBLER.)"
+  },
+  "size1-1": {
+   "same": true,
+   "note": "All decimal points are raised points in the print (4·5, 2·12, ·3, ·75, ·5, ·75), as in the words. The picture is small but every figure reads clearly.",
+   "words": "Total length 4·5 inches; extent of wings 6; wing, from flexure, 2·12; tail 2; culmen ·3; tarsus ·75; middle toe and claw ·5; hind toe and claw ·75."
+  },
+  "nest1-1": {
+   "same": true,
+   "note": "The first word stands as 'THIS' in small capitals after the opening initial (type style, not counted).",
+   "words": "This little bird, of sombre plumage and unobtrusive habits, is an interesting species, whether we regard it merely as the familiar frequenter of our gardens and hedgerows, or, more especially, as the builder of a beautiful pensile nest and the foster-parent of our two parasitical Cuckoos (Eudynamis taitensis and Chrysococcyx lucidus)."
+  },
+  "food2-1": {
+   "same": true,
+   "note": "larvæ with the ligature æ in the print.",
+   "words": "Its food consists of minute flies and insects and their larvæ, in the eager pursuit of which it appears to spend every moment of its waking hours, moving about with great agility and uttering at short intervals a trilling note of much sweetness, though of little variety."
+  },
+  "voice2-1": {
+   "same": true,
+   "words": "Layard compares the note to the creaking sound of a wheel-barrow; and I have sometimes heard it so subdued and regular, as to be scarcely distinguishable from the musical chirping of the pihireinga or native cricket."
+  },
+  "nest2-1": {
+   "same": true,
+   "words": "The Grey Warbler builds a large and remarkably ingenious nest, in which it lays from three to six eggs, and, as I am inclined to think, breeds twice in the season. The construction of the nest, which is of great size as compared with the bird, occupies a considerable time."
+  },
+  "nest4-1": {
+   "same": true,
+   "note": "Long dash after Koheperoa as in the words.",
+   "words": "Selected on account of its unwearied industry, or because of the peculiar fitness of its warm domed nest for the nurture of a semitropical species, this little bird is the willing victim of our two migratory Cuckoos, the Warauroa and Koheperoa—the former of which, at any rate, deposits its egg in the nest of this species, while both of them delegate to this tiny creature the task of rearing their young."
+  },
+  "nest5-1": {
+   "same": true,
+   "note": "The print divides 'foster-' / 'parent' at a line end, so this picture cannot show whether the hyphen belongs to the word; the words give 'foster-parent'. All else agrees.",
+   "words": "I have found the intrusive egg of the former in the nest with those of the Grey Warbler, and I have frequently observed the voracious young Cuckoo being attended and fed by the foster-parent, but I have never seen the young of these birds together."
+  },
+  "nest9-1": {
+   "same": true,
+   "note": "Long dash after 'species' and hyphen in 'pensile-nest' as in the words.",
+   "words": "Instead of being scarce, the Grey Warbler continues to be one of our commonest species—a circumstance owing, no doubt, in some measure, to its being a pensile-nest builder, and thus escaping the ravages of the Norway rat, the great enemy to the increase or perpetuation of our indigenous birds."
+  },
+  "nest10-1": {
+   "same": true,
+   "words": "The young on leaving the nest are extremely nimble and somewhat shy."
+  },
+  "voice3-1": {
+   "same": true,
+   "words": "For several days after quitting their domed cradle they remain in its vicinity, following the old birds about in a restless manner and emitting incessantly a scarcely audible piping note."
+  },
+  "size7-1": {
+   "same": true,
+   "note": "Raised points before 7 and 5 (·7, ·5) as in the words.",
+   "words": "Ordinary specimens measure ·7 of an inch in length by ·5 in breadth."
+  },
+  "nest27-1": {
+   "same": true,
+   "words": "I have remarked that among the highly variable eggs of this species several distinct types may be recognized, and that all the eggs in one nest are invariably alike."
+  },
+  "len-1": {
+   "same": true,
+   "note": "Raised point in 4·5.",
+   "words": "Total length 4·5 inches"
+  },
+  "ext-1": {
+   "same": true,
+   "note": "Raised point in 4·5.",
+   "words": "Total length 4·5 inches; extent of wings 6"
+  }
+ }
+}

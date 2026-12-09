@@ -1,0 +1,49 @@
+{
+ "schema": "bird-side/1",
+ "scientific": "Thamnophilus doliatus",
+ "common": "Barred Antshrike",
+ "card": {
+  "id": 607,
+  "common": "Barred Antshrike",
+  "set": "americas",
+  "points": 3.0,
+  "wingspan_cm": 26,
+  "egg_limit": 3.0,
+  "nest": "bowl",
+  "habitats": [
+   "forest"
+  ],
+  "food": {
+   "invertebrate": 1,
+   "wild": 1
+  },
+  "food_or": false,
+  "food_alt": false,
+  "continents": [
+   "Central America",
+   "South America"
+  ],
+  "fact_line": "These birds eat many kinds of insects, but they will take advantage of army ant swarms when nearby.",
+  "power": "If there is an [invertebrate] in the birdfeeder immediately after another player resets it, gain 1 [invertebrate] from the supply.",
+  "color": "pink",
+  "predator": false,
+  "from": "the site’s repository (github.com/navarog/wingsearch), src/assets/data/master.json at commit a9ccdc7 of its master branch (4 Dec 2026, 18:32 UTC)"
+ },
+ "names": [],
+ "headings": [],
+ "items": [],
+ "book": "none",
+ "look": {
+  "file": "look/Thamnophilus doliatus.json",
+  "result": "a line set as a heading carries the name: read the leaf",
+  "volumes_searched": 32,
+  "volumes_not_searched": 0,
+  "headings_found": 7,
+  "lines_to_read": 18,
+  "read_by_a_person": "Read on the text layer, 7 Dec 2026, the leaves the look names. One heading is this bird’s: “8. Thamnophilus doliatus.” in Salvin and Godman’s Biologia Centrali-Americana, Aves, vol. 2, leaves 211 to 213. What stands under it is a catalogue’s entry: the older names with where each was printed, a Latin diagnosis, the places it was collected, a paragraph on where it is found and up to what height, and a few lines on the brush-wood it keeps to. The held text is marked a catalogue. The other lines are lists of names in Gray’s Genera, vol. 3, and the genus headings open other antshrikes’ entries (the Biologia; Sclater and Hudson, vol. 1, leaves 252 to 254). By the plan’s rule a catalogue’s entry is no account: the bird is written without a book."
+ },
+ "page": {},
+ "left_out": [],
+ "dropped": [],
+ "uses": []
+}

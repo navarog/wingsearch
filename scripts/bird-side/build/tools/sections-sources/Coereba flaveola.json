@@ -1,0 +1,26 @@
+{
+ "bird": "Coereba flaveola",
+ "files": {
+  "sections/wikipedia/Bananaquit.html": {
+   "url": "https://en.wikipedia.org/wiki/Bananaquit",
+   "fetched": "2026-12-07T12:42:55Z",
+   "bytes": 371133,
+   "sha256": "0138de29169b4e1191506de26176043fe803c8216d07718185ba0a86c5385928",
+   "licence": "CC BY-SA 4.0"
+  },
+  "sections/wikidata/Q228125.json": {
+   "url": "https://www.wikidata.org/wiki/Special:EntityData/Q228125.json",
+   "fetched": "2026-12-05T05:29:53Z",
+   "bytes": 142954,
+   "sha256": "7d294e950b41472f0292ac367cba6ac546a58771c1fb142cc015b2a68969166c",
+   "licence": "CC0 1.0"
+  },
+  "sections/wikidata/Q228125.html": {
+   "url": "https://www.wikidata.org/wiki/Q228125",
+   "fetched": "2026-12-07T12:43:41Z",
+   "bytes": 525686,
+   "sha256": "1ea9506613f3a5c0b883ab74f813cfa74098fd3d9d6a205c1d3d0c680cbce0c0",
+   "licence": "CC0 1.0"
+  }
+ }
+}

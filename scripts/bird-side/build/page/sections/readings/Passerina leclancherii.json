@@ -1,0 +1,725 @@
+{
+ "about": "A second reader’s verdict on every line, note, title and name of a page in sections. Each reading is held to the very words read: “key_sha256” is the SHA-256 of the line, then “ ⟵ ”, then the words it rests on joined by “ ¦ ” (sections.reading_key); the generator makes those words anew from the pinned sources and looks the hash up. “rests_on” names where those words stand. The grounds themselves are not kept (they may be sentences of Wikipedia’s); a reader’s note is kept with any row of five words or more of such a sentence cut short. Written by tools/sections_readings.py.",
+ "readings": [
+  {
+   "bird": "Passerina leclancherii",
+   "fact": "lead1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The grown male is canary yellow below, and his breast is a deeper golden orange.",
+   "key_sha256": "dc0ff13fe9c09bfd4e79c9c09b05cfb7d0dbe010a977dc8891970755879d7116",
+   "note": "Grounds: 'underparts are canary […]' of the adult male. Leaving out the lores and eye-ring is allowed.",
+   "rests_on": [
+    "wp:Description/p1/s2",
+    "wp:Description/p1/s3"
+   ]
+  },
+  {
+   "bird": "Passerina leclancherii",
+   "fact": "lead2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "His crown is pale green and his tail turquoise. The nape and the upper parts are turquoise blue, often with a green tinge.",
+   "key_sha256": "5bae46a081b2c147f59ef1b225902ef4c1a30e40ce969827f00e1d9baeb91172",
+   "note": "Grounds: 'pale green crown […]'. The hedge 'often' is kept.",
+   "rests_on": [
+    "wp:Description/p1/s2"
+   ]
+  },
+  {
+   "bird": "Passerina leclancherii",
+   "fact": "lead3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The grown female is greyish green above and yellow below.",
+   "key_sha256": "a2e42c0890984904c1140394526a043bf5d3029f653d317f8e2c75912f8c0926",
+   "note": "Grounds: 'The adult female […].'",
+   "rests_on": [
+    "wp:Description/p1/s4"
+   ]
+  },
+  {
+   "bird": "Passerina leclancherii",
+   "fact": "lead4",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Eyes are dark brown; the beak is grey, and so are the legs.",
+   "key_sha256": "ed9fc37fde719fdefc08f09a88b412d312df5055cf627719e7cd6d3a22e6d9c7",
+   "note": "Grounds: 'The iris is […].'",
+   "rests_on": [
+    "wp:Description/p1/s5"
+   ]
+  },
+  {
+   "bird": "Passerina leclancherii",
+   "fact": "len",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "How long: about 12.5 cm",
+   "key_sha256": "4b1c6d3753cc7176461135c45fdd1367c92e2544ad78fb7d7162a7f994f41f47",
+   "note": "Grounds: 'grows to a […]'. The number, unit and hedge 'about' match, and the figure is the length.",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Passerina leclancherii",
+   "fact": "size1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A bird that lives in the same places, the rose-bellied bunting, is a little bigger.",
+   "key_sha256": "8de4d677706b58edf7a483477f0769024e15dd1bf2a64d0bca4cf6fb47c26a30",
+   "note": "Grounds: 'slightly smaller than […]'. 'Lives in the same places' plainly renders 'shares its range'.",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Passerina leclancherii",
+   "fact": "hab1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Dry tropical forest and dry scrubland are its home.",
+   "key_sha256": "dca867b1bacf97543e7f71576c93e9db72951843019a41c4cde4018b57fd0f6d",
+   "note": "Grounds: 'inhabits tropical dry […]'. 'Dry scrubland' is a plain word for 'arid scrubland', and the next line adds the other habitats.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s3"
+   ]
+  },
+  {
+   "bird": "Passerina leclancherii",
+   "fact": "hab2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It also lives in thorny thickets, in bushy woods that drop their leaves, in clearings and at the edges of woodland.",
+   "key_sha256": "af8694fa015625011a9b7eabfa909e09339b829117037c91f9e899b26722dbef",
+   "note": "Grounds: 'thorny thickets, bushy […]'. 'Bushy woods that drop their leaves' plainly renders 'bushy deciduous woodland'.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s3"
+   ]
+  },
+  {
+   "bird": "Passerina leclancherii",
+   "fact": "alt",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Lives up to a height of: about 900 m",
+   "key_sha256": "9f261a975eeba40380e6fb8cedf0aed82317a933aca71b426742803673e9c804",
+   "note": "Grounds: 'at altitudes up […]'. The 'up to', the 'about' and the unit are kept.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s3"
+   ]
+  },
+  {
+   "bird": "Passerina leclancherii",
+   "fact": "hab3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its range is patchy: in some places that look right for it, the bird is missing.",
+   "key_sha256": "9ba5bb66526e3d5e67b34d41d2feb76ca578891b896ee517fb8461d314c9a926",
+   "note": "Grounds: 'patchy distribution, not […]'. 'Look right for it' keeps the hedge 'apparently'.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s4"
+   ]
+  },
+  {
+   "bird": "Passerina leclancherii",
+   "fact": "food1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Nobody has studied what this bird eats.",
+   "key_sha256": "7f29c3696fef2ee0d64eb724780808b8c91a09ab4b1b57c84f694f85d20c340e",
+   "note": "Grounds: \"The diet of […]\". The line says the same in plainer words.",
+   "rests_on": [
+    "wp:Ecology/p1/s2"
+   ]
+  },
+  {
+   "bird": "Passerina leclancherii",
+   "fact": "food1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "As a rule, buntings of its genus are seed-eaters; they eat some fruit and invertebrates as well.",
+   "key_sha256": "b3c9a9b2b757953fa40823617f68ff74b8f3c6703638e353032f288669ca276b",
+   "note": "\"in general, buntings […]\". \"As a rule\" keeps the hedge \"in general\", and \"some\" is kept.",
+   "rests_on": [
+    "wp:Ecology/p1/s2"
+   ]
+  },
+  {
+   "bird": "Passerina leclancherii",
+   "fact": "food2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Birds kept in captivity will eat seeds: thistle seed, hemp seed and white millet.",
+   "key_sha256": "e778d1b38289cbceecb294af469f5b22a1936810a596151047966f58d095e541",
+   "note": "\"Birds in captivity […]\". The captivity qualifier and all three seeds are kept.",
+   "rests_on": [
+    "wp:Ecology/p1/s3"
+   ]
+  },
+  {
+   "bird": "Passerina leclancherii",
+   "fact": "food2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "They also take mealworms, ant cocoons, and apples that are hard and sweet.",
+   "key_sha256": "39481eb62b41c427290f4209d59ad3734fd6fe8eb78124df25d1b21d11aceb44",
+   "note": "The grounds say this only of \"Birds in captivity\": \"hard sweet apples […]\". The line itself does not say captivity; it relies on \"They also\" pointing back to the previous line, and read alone it could seem to speak of wild birds.",
+   "rests_on": [
+    "wp:Ecology/p1/s3"
+   ]
+  },
+  {
+   "bird": "Passerina leclancherii",
+   "fact": "eggs1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The eggs are greenish white, or bluish white.",
+   "key_sha256": "0b36bc8df6b6cd4b8b0df4c67cd69ce4beddbfd997f44bd91431ea7c438e49c3",
+   "note": "\"bluish-white or […]\". The line gives both colours, joined by \"or\".",
+   "rests_on": [
+    "wp:Ecology/p1/s6"
+   ]
+  },
+  {
+   "bird": "Passerina leclancherii",
+   "fact": "nest1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "For a nest it makes a cup of dry leaves, grasses and rootlets, lined with something softer.",
+   "key_sha256": "dcd95a5bcbe92253f29d6626a9e06e5e158d83f72e46a14a584dcc5b79ed7216",
+   "note": "\"a cup-shaped […]\". The materials and the lining match.",
+   "rests_on": [
+    "wp:Ecology/p1/s5"
+   ]
+  },
+  {
+   "bird": "Passerina leclancherii",
+   "fact": "nest1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The cup is built in thick scrub or in a low bush.",
+   "key_sha256": "9f48224e17b5ca97663ef3b506776465faaed5a48b369bd22686ef47e149c7a0",
+   "note": "\"is built in […]\". The line gives both places, joined by \"or\".",
+   "rests_on": [
+    "wp:Ecology/p1/s5"
+   ]
+  },
+  {
+   "bird": "Passerina leclancherii",
+   "fact": "breed1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "They breed in May and June; that is the rainy season.",
+   "key_sha256": "f0fedcdff2244235210009758b5dd3dd66a73b49c1b2ba106b6c9ab46d5a01ac",
+   "note": "\"Breeding takes place […]\". \"Rainy season\" is a plain rewording of \"wet season\".",
+   "rests_on": [
+    "wp:Ecology/p1/s4"
+   ]
+  },
+  {
+   "bird": "Passerina leclancherii",
+   "fact": "beh1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "When they look for food, these birds gather in small groups; they may also go about in pairs.",
+   "key_sha256": "53dd35f7e3553232895965a0c6d7c6646cc7518b5ba89306ac59f00ac1c56b20",
+   "note": "\"The birds form […]\". The hedge \"may\" is kept, and the pairs are tied to foraging by the line's opening clause.",
+   "rests_on": [
+    "wp:Ecology/p1/s1"
+   ]
+  },
+  {
+   "bird": "Passerina leclancherii",
+   "fact": "beh2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its song is a warble with a rather sad sound.",
+   "key_sha256": "86d2937cd38acda0ffecf0c9321b82ce3cda2ff412fd48100d9e235775d75963",
+   "note": "\"The song is […] sad sound\" keeps \"rather\" and fairly renders \"plaintive\".",
+   "rests_on": [
+    "wp:Description/p1/s6"
+   ]
+  },
+  {
+   "bird": "Passerina leclancherii",
+   "fact": "beh2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Other birds of its genus sing somewhat faster and draw their songs out more.",
+   "key_sha256": "5917ba7235650adf9b420c6a586d7f3805a6520e41aa64969776b83ec35f4ada",
+   "note": "The source says its song is \"rather slower and […]\". The line turns this around correctly: the others are somewhat faster and more drawn out.",
+   "rests_on": [
+    "wp:Description/p1/s6"
+   ]
+  },
+  {
+   "bird": "Passerina leclancherii",
+   "fact": "which",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Nayarit and Puebla are filled whole, though the sentence names only the south of the one and the west of the other. Jalisco, Michoacán and Guerrero are filled whole as well.",
+   "key_sha256": "b9696b4583b188464250e9e014feebcbeac7ca20b5ff0690978e868608642784",
+   "note": "The legend and the map's rule show Nayarit and Puebla filled whole, for \"southern Nayarit\" and \"western part of Puebla\". Jalisco, Michoacán and Guerrero are filled too. The line describes this accurately.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s2"
+   ]
+  },
+  {
+   "bird": "Passerina leclancherii",
+   "fact": "rng1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It lives in Mexico and nowhere else.",
+   "key_sha256": "690275da0d080cef9f0f9490caad2435bace9b51f993c21d9e91abcb7649e95b",
+   "note": "\"endemic to Mexico\" carries the line.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s1"
+   ]
+  },
+  {
+   "bird": "Passerina leclancherii",
+   "fact": "rng2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the Pacific coast its range takes in the south of Nayarit, then Jalisco, Michoacán and Guerrero, and goes on to the west of Chiapas.",
+   "key_sha256": "68a81965bad597332e484806fd585127190cee080588425532676d99831c130b",
+   "note": "\"from the Pacific […]\" carries the line. It keeps \"southern\" and \"western\".",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s2"
+   ]
+  },
+  {
+   "bird": "Passerina leclancherii",
+   "fact": "rng2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Away from the sea, it reaches as far as the west of Puebla.",
+   "key_sha256": "839a5c8d4bd6cccc3001f211a15853d9b4ff83defe4e96b31e791fc3db5cf90f",
+   "note": "\"inland to the […]\" carries the line.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s2"
+   ]
+  },
+  {
+   "bird": "Passerina leclancherii",
+   "fact": "con1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its range is wide, and there are many of these birds in all.",
+   "key_sha256": "6ccc36070d2bf23da34aff8573cbb925fb82c109b5d4c05b5c2f22d9eb4663ad",
+   "note": "\"a wide range […]\" carries the line.",
+   "rests_on": [
+    "wp:Status/p1/s1"
+   ]
+  },
+  {
+   "bird": "Passerina leclancherii",
+   "fact": "con2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "No special threat to it has been found, and its numbers seem to be steady.",
+   "key_sha256": "e11a031f95387ad878663a2a7bfb4aac242c34d1c817fa6cc951b19a174502ec",
+   "note": "\"No particular threats […]\" carries the line, and the hedge \"seems\" is kept.",
+   "rests_on": [
+    "wp:Status/p1/s2"
+   ]
+  },
+  {
+   "bird": "Passerina leclancherii",
+   "fact": "ff1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In 1941 the bird was brought to Oahu, one of the islands of Hawaii.",
+   "key_sha256": "c8813085a8d46cc7c8e41f1b28487a68cdd3fcbacb7d31c8965a1dda403438ec",
+   "note": "\"introduced to the […]\" carries the line.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s6"
+   ]
+  },
+  {
+   "bird": "Passerina leclancherii",
+   "fact": "ff1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It never settled there, and by 1952 it had died out on the island.",
+   "key_sha256": "cf2746cae262f4ea4dd80286fa2ecc4c4f3dc894a261e2cbe3220d0082422e3a",
+   "note": "\"did not become […]\" carries the line.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s6"
+   ]
+  },
+  {
+   "bird": "Passerina leclancherii",
+   "fact": "ff2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It is more common where the forest has grown back than in forest that was never disturbed.",
+   "key_sha256": "643b5428a748bb5cb9102ae98b18a9deae51b39184a12ea69fca10f4da1ea479",
+   "note": "\"more abundant in […]\" carries the line. \"Where the forest has grown back\" is a plain paraphrase of secondary growth.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s5"
+   ]
+  },
+  {
+   "bird": "Passerina leclancherii",
+   "fact": "nam1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its scientific name is Passerina leclancherii.",
+   "key_sha256": "459bee4f0ccbc06cb5c51df87c8b678a6c5562e678709db76a49bab027b06c81",
+   "note": "The grounds say \"The orange-breasted […])\".",
+   "rests_on": [
+    "wp:lead/p1/s1"
+   ]
+  },
+  {
+   "bird": "Passerina leclancherii",
+   "fact": "nam1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Scientists put it in the family Cardinalidae, among the passerine birds.",
+   "key_sha256": "7f3d504dad93f1bf312775abca547de477aa8dfdbaa36393cd605f2a9a01457c",
+   "note": "The grounds say \"a species of […]\".",
+   "rests_on": [
+    "wp:lead/p1/s1"
+   ]
+  },
+  {
+   "bird": "Passerina leclancherii",
+   "fact": "nam2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The rose-bellied bunting shares the first half of that name: it is Passerina rositae.",
+   "key_sha256": "c92fd1b1358800f3df17a3bfd8b826bff6c8d6fd51015b368f58cb60acee6767",
+   "note": "The grounds give \"rose-bellied bunting […])\" and \"Passerina leclancherii\", so the two share the first word, Passerina.",
+   "rests_on": [
+    "wp:lead/p1/s1",
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Passerina leclancherii",
+   "fact": "nf-weight",
+   "kind": "none",
+   "round": "601",
+   "verdict": "true",
+   "line": "Looked for, and not found: a weight that this page may show. Read for it: Wikipedia, “Orange-breasted bunting”, the revision of 17 October 2026: no sentence, list, table, caption or box gives one. Wikidata, item Q1049605, as it stood on 30 November 2026: one mass, 13.5 gram, whose only source is the Handbook of the Birds of the World, a work this site links and never copies; so this page does not show it.",
+   "key_sha256": "fce9407f71aad063c8e1578170429e7a42f26f03d0b431196484a06f6c8f6303",
+   "note": "No sentence, list, table, caption or box of the article gives a weight. Wikidata's P2067 gives 13.5 gram sourced only to the Handbook of the Birds of the World, as the line says."
+  },
+  {
+   "bird": "Passerina leclancherii",
+   "fact": "nf-span",
+   "kind": "none",
+   "round": "601",
+   "verdict": "true",
+   "line": "Looked for, and not found: a wingspan. Read for it: Wikipedia, “Orange-breasted bunting”, the revision of 17 October 2026: no sentence, list, table, caption or box gives one. Wikidata, item Q1049605, as it stood on 30 November 2026: no wingspan.",
+   "key_sha256": "93b484d9c659511422dfb064e35c90db6aff4532caf777e972e3122111324840",
+   "note": "The article gives a length (about 12.5 cm) but no wingspan anywhere. The Wikidata file lists no P2050 statement."
+  },
+  {
+   "bird": "Passerina leclancherii",
+   "fact": "note-1",
+   "kind": "note",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "Filled only for a sentence of Wikipedia’s. Mexico, the bird’s one country, is filled in its parts only: the five states the legend lists. Two of them are filled whole for a part that the sentence names, Nayarit for its south and Puebla for its west. Chiapas, where the range ends, would stand apart from the other states on the map and is left plain.",
+   "key_sha256": "f87714628c4c5b3009fa377054634971338d71b0edfd23420a6c37fd19985a02",
+   "note": "The five listed states, the endemism (\"endemic to Mexico\"), and \"southern Nayarit\" and \"western part of Puebla\" are carried by the grounds. But the reason given for leaving Chiapas plain (that it \"would stand apart from the other states on the map\") is not in the grounds, even though the sentence names \"western Chiapas\" as part of the range.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s2",
+    "wp:Distribution_and_habitat/p1/s2",
+    "wp:Distribution_and_habitat/p1/s2",
+    "wp:Distribution_and_habitat/p1/s2",
+    "wp:Distribution_and_habitat/p1/s2",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s2",
+    "wp:Distribution_and_habitat/p1/s2"
+   ]
+  },
+  {
+   "bird": "Passerina leclancherii",
+   "fact": "map-1",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Nayarit” is filled and listed under “Lives”, for these words of Wikipedia’s: “southern Nayarit”. The page fills it by this clause of its rule: the sentence names a part of the land; a part fills the land whole, as a book’s part does.",
+   "key_sha256": "a24550e0a8c400c40dfb14a02b2f0755b94bea580a8ebf19033340f79a4817d2",
+   "note": "\"Its range extends […]\" says the bird lives there. The sentence means only the south of Nayarit, which the rule allows to fill the land whole.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s2"
+   ]
+  },
+  {
+   "bird": "Passerina leclancherii",
+   "fact": "map-2",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Jalisco” is filled and listed under “Lives”, for these words of Wikipedia’s: “Jalisco”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "a5cb2f24b66255bcb5ec2ec38faf469c0aad2879833523c866910a4a60e751ce",
+   "note": "\"Its range extends […] ... Jalisco\" names Jalisco as part of the range, with no hedge.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s2"
+   ]
+  },
+  {
+   "bird": "Passerina leclancherii",
+   "fact": "map-3",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Michoacán” is filled and listed under “Lives”, for these words of Wikipedia’s: “Michoacán”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "615ff83eff685738a8e995650e4313935d3e7a1c9481f26e1fd404acfb51b271",
+   "note": "\"Its range extends […] ... Michoacán\" names Michoacán as part of the range, with no hedge.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s2"
+   ]
+  },
+  {
+   "bird": "Passerina leclancherii",
+   "fact": "map-4",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Guerrero” is filled and listed under “Lives”, for these words of Wikipedia’s: “Guerrero”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "b1163bab3c0dfc97c591e57da51973b798b1692b0875d9c40c5be0c124e6c1fb",
+   "note": "\"Its range extends […] ... Guerrero\" names Guerrero as part of the range, with no hedge.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s2"
+   ]
+  },
+  {
+   "bird": "Passerina leclancherii",
+   "fact": "map-5",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Puebla” is filled and listed under “Lives”, for these words of Wikipedia’s: “western part of Puebla”. The page fills it by this clause of its rule: the sentence names a part of the land; a part fills the land whole, as a book’s part does.",
+   "key_sha256": "972cb522419d782df7827867a6554a491c9c3a99bb65ab4b72f255894abf38eb",
+   "note": "The sentence puts the range \"inland to the […]\", so the bird lives there. It names only part of Puebla, which the page's stated clause lets fill the whole area.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s2"
+   ]
+  },
+  {
+   "bird": "Passerina leclancherii",
+   "fact": "status-read-1",
+   "kind": "status",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wikidata gives this bird the Red List status “least concern” (from the Red List’s edition of 2021). The sentence of Wikipedia’s given as the ground states no other Red List status of the bird, and no newer year for its Red List status: the page need not show it beside Wikidata’s.",
+   "key_sha256": "f9c133f028c21be2b54defce739cb1e366deb44546d47d35e1ee04635c696e8e",
+   "note": "The sentence states only \"least concern\" from the IUCN and gives no year, so it has no other Red List status and no newer year.",
+   "rests_on": [
+    "wp:lead/p1/s3"
+   ]
+  },
+  {
+   "bird": "Passerina leclancherii",
+   "fact": "status-read-2",
+   "kind": "status",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wikidata gives this bird the Red List status “least concern” (from the Red List’s edition of 2021). The sentence of Wikipedia’s given as the ground states no other Red List status of the bird, and no newer year for its Red List status: the page need not show it beside Wikidata’s.",
+   "key_sha256": "12a1c9fbbc1e27f5c32d7e1e2f563379f36d62386be1b33d88489b3eb9c3736c",
+   "note": "The sentence gives only the IUCN assessment \"least concern\" and no year.",
+   "rests_on": [
+    "wp:Status/p1/s2"
+   ]
+  },
+  {
+   "bird": "Passerina leclancherii",
+   "fact": "status-read-3",
+   "kind": "status",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wikidata gives this bird the Red List status “least concern” (from the Red List’s edition of 2021). The sentence of Wikipedia’s given as the ground states no other Red List status of the bird, and no newer year for its Red List status: the page need not show it beside Wikidata’s.",
+   "key_sha256": "f6aa3c7d607fd18b9c878b3b7ac7ec5153edfe78b742e28203132f31aebdb57a",
+   "note": "The sentence speaks only of the failed introduction to Oahu (1941, extirpated by 1952) and states no Red List status at all, so none other than \"least concern\".",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s6"
+   ]
+  },
+  {
+   "bird": "Passerina leclancherii",
+   "fact": "label-1",
+   "kind": "label",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "The golden-orange breast",
+   "key_sha256": "aaf3b2a0f68cfe8e1ecc17f1dfc5f54689ae4a04791da9be3e5edcf984ce0286",
+   "note": "Only the male is \"deepening to golden […]\"; the part also covers the female, who has \"yellow underparts\". Read as what the bird is known for, the title may claim the orange breast for both sexes.",
+   "rests_on": [
+    "wp:Description/p1/s2",
+    "wp:Description/p1/s3",
+    "wp:Description/p1/s2",
+    "wp:Description/p1/s4",
+    "wp:Description/p1/s5"
+   ]
+  },
+  {
+   "bird": "Passerina leclancherii",
+   "fact": "label-2",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its length",
+   "key_sha256": "d7e52ff74d89b260c42362a92adb75a0b8ba1422107dbfdff31b92a967fad9db",
+   "note": "The row stands over \"grows to a […]\"; the hedge \"about\" is kept on the page.",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Passerina leclancherii",
+   "fact": "label-3",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Eggs in a clutch",
+   "key_sha256": "b6f0e76942c97d89344d0eea4c46ebb27c8c60a90ae700c650bf58c3e2fbf0c1",
+   "note": "\"A clutch of […] ... eggs are laid\" carries the name over \"three or four\".",
+   "rests_on": [
+    "wp:Ecology/p1/s6"
+   ]
+  },
+  {
+   "bird": "Passerina leclancherii",
+   "fact": "label-4",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the game card, the nest is:",
+   "key_sha256": "8014e804355ab4ce8bb53d256a0ee133fa4ed4fafc17e5fcff0ecdfb0d6853fc",
+   "note": "The game card prints \"nest: bowl\", and the words introduce exactly that.",
+   "rests_on": [
+    "card:nest"
+   ]
+  },
+  {
+   "bird": "Passerina leclancherii",
+   "fact": "label-5",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Behaviour and voice",
+   "key_sha256": "ca2be9c18978ceb96c0ea49fc6040e6347e65454a36562eb4f898bc598132f97",
+   "note": "Under the title stand foraging behaviour (\"form small groups […]\") and the song (\"plaintive warble\"), which are behaviour and voice.",
+   "rests_on": [
+    "wp:Ecology/p1/s1",
+    "wp:Description/p1/s6",
+    "wp:Description/p1/s6"
+   ]
+  },
+  {
+   "bird": "Passerina leclancherii",
+   "fact": "food2b",
+   "kind": "say",
+   "round": "602",
+   "verdict": "true",
+   "line": "Birds in captivity also take mealworms, ant cocoons, and apples that are hard and sweet.",
+   "key_sha256": "5d9d298ccb8ee55a13566c951c212bd73a0d3dce099cfdb52dec3d686fdd1cb0",
+   "note": "The source says captive birds eat \"hard sweet apples […]\" \"as well as\" seeds, so \"also\" fits. Leaving out the seeds is no fault.",
+   "rests_on": [
+    "wp:Ecology/p1/s3"
+   ]
+  },
+  {
+   "bird": "Passerina leclancherii",
+   "fact": "note-1",
+   "kind": "note",
+   "round": "602",
+   "verdict": "true",
+   "line": "Filled only for a sentence of Wikipedia’s. Mexico, the bird’s one country, is filled in its parts only: the five states the legend lists. Two of them are filled whole for a part that the sentence names, Nayarit for its south and Puebla for its west. Chiapas, where the second line below ends the range, is not filled.",
+   "key_sha256": "09cd09984ac9f2344457670ad4134ce9d18fe35169250bb01717c152ec93b544",
+   "note": "\"Endemic to Mexico\" carries \"the bird's one country\". \"Southern Nayarit\" and \"the western part […]\" carry the part-fills of those two states, and the map lists exactly the five states. Chiapas is not filled, which matches the note, and the range is said to go \"to western Chiapas\", as the note states.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s2",
+    "wp:Distribution_and_habitat/p1/s2",
+    "wp:Distribution_and_habitat/p1/s2",
+    "wp:Distribution_and_habitat/p1/s2",
+    "wp:Distribution_and_habitat/p1/s2",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s2",
+    "wp:Distribution_and_habitat/p1/s2"
+   ]
+  },
+  {
+   "bird": "Passerina leclancherii",
+   "fact": "label-1",
+   "kind": "label",
+   "round": "602",
+   "verdict": "true",
+   "line": "The male’s golden-orange breast",
+   "key_sha256": "a524fca17dddea4924dca7f8f0979469b7cb9c25020538db13d6fcc5d443dbd5",
+   "note": "\"Underparts are canary […]\" in the adult male carries the title. The title adds nothing beyond that feature.",
+   "rests_on": [
+    "wp:Description/p1/s2",
+    "wp:Description/p1/s3",
+    "wp:Description/p1/s2"
+   ]
+  },
+  {
+   "bird": "Passerina leclancherii",
+   "fact": "label-3",
+   "kind": "label",
+   "round": "602",
+   "verdict": "true",
+   "line": "Size and look",
+   "key_sha256": "2a10a2d73b67a7608ee0a3e0e329174882c96132fbd24cad4aee352b1e5e87d6",
+   "note": "The lines under the title give the length (\"about 12.5 cm\"), a size comparison, plumage, iris, beak and legs. All of that is size and appearance.",
+   "rests_on": [
+    "wp:Description/p1/s1",
+    "wp:Description/p1/s1",
+    "wp:Description/p1/s4",
+    "wp:Description/p1/s5"
+   ]
+  },
+  {
+   "bird": "Passerina leclancherii",
+   "fact": "nf-weight",
+   "kind": "none",
+   "round": "603",
+   "verdict": "true",
+   "line": "Looked for, and not found: a weight that this page may show. Read for it: Wikipedia, “Orange-breasted bunting”, the revision of 17 October 2026: no sentence, list, table, caption or box gives one. Wikidata, item Q1049605, as it stood on 30 November 2026: one mass, 13.5 gram, whose only source is a work that this site links and never copies; so this page does not show it.",
+   "key_sha256": "9f1ac7db901032c90a29b83f351bc4e54df892a72131baf3a54bc0296310dd53",
+   "note": "No sentence, list, caption or box of the article gives a weight; its only figures are the length 'about 12.5 cm', the range area and the altitude. Wikidata's P2067 'mass: 13.5 gram' is cited only to 'Handbook of the Birds of the World', which matches the line. The site's rule of linking that work and never copying it cannot be checked from the grounds."
+  }
+ ]
+}

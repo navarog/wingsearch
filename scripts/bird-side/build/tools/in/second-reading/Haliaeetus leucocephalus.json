@@ -1,0 +1,116 @@
+{
+ "about": "answers of the second reading, one per part (item id, then the number of the part), each with the words that were given",
+ "entries": {
+  "s-1": {
+   "same": false,
+   "differences": [
+    {
+     "words_have": "leucoceph'alus",
+     "picture_has": "leucoceph′alus",
+     "class": "accent"
+    }
+   ],
+   "note": "The stress mark after 'ceph' is printed as a thin slanting stroke (the form of an acute accent or prime), where the words give a straight typewriter apostrophe. The mark stands at the same place; only its form differs. At this size I cannot be fully certain of the shape of the stroke, but it is not a comma-shaped apostrophe. All else agrees: the Greek with its accents, the names set in capitals and small capitals, the curly double quotation marks, and 'WHITE-/HEADED' broken at the line end after its hyphen.",
+   "words": "H. leucoceph'alus. (Gr. λευκός, leucos, white; κεφαλή, kephale, head. Fig. 474.) White-headed Sea Eagle. “Bald Eagle.” “Bird of Washington” (the young).",
+   "then": "kept: enlarged to 400 %, the mark after “leucoceph” is the book’s stress mark, a short slanted stroke after the stressed syllable; it is set as ' here as in every heading of this book, and the first reading stands"
+  },
+  "size1-1": {
+   "same": false,
+   "differences": [
+    {
+     "words_have": "bill, eyes, and feet yellow",
+     "picture_has": "bili, eyes, and feet yellow",
+     "class": "letter"
+    }
+   ],
+   "note": "The fourth letter of the word is plainly shorter than the l before it and looks like an i (a short stem with a dot). It may be a broken l, but I cannot read it as l. In cut-out size3-1 of the same book 'bill black' has two tall l. The signs for male and female stand in the order of the words.",
+   "words": "Adult ♂ ♀: Dark brown; quills black; head and tail white; bill, eyes, and feet yellow.",
+   "then": "corrected: enlarged to 400 %, the fourth letter of “bill” is short, a stem with a dot over it like an i (a broken l, or a wrong letter of the print); the passage now ends before that word; read again after the correction: the same",
+   "read_again": {
+    "same": true,
+    "note": "'Adult' ends the first line of the cut-out, the two sex signs and the colon begin the second. The print goes on with a semicolon after 'white'; not compared.",
+    "words": "Adult ♂ ♀: Dark brown; quills black; head and tail white"
+   }
+  },
+  "size2-1": {
+   "same": true,
+   "note": "'Length' is the last word of the line shown.",
+   "words": "Length"
+  },
+  "size2-2": {
+   "same": true,
+   "words": "about 3 feet (or more); extent 6 or 7 feet; wing 2 feet (♀) or less (♂); tail a foot, more (♀) or less (♂)."
+  },
+  "size3-1": {
+   "same": true,
+   "words": "The first year, the young are “black” Eagles: very dark colored, with fleecy white bases of the feathers showing here and there; bill black; iris brown; feet yellow."
+  },
+  "food1-1": {
+   "same": true,
+   "words": "It sometimes fishes for itself, at others stoops to carrion like a vulture, and also preys upon water fowl and mammals of considerable size."
+  },
+  "nest1-1": {
+   "same": false,
+   "differences": [
+    {
+     "words_have": "The nest is bulky,",
+     "picture_has": "The nest is buiky,",
+     "class": "letter"
+    },
+    {
+     "words_have": "often also on a cliff",
+     "picture_has": "often also ou a cliff",
+     "class": "letter"
+    },
+    {
+     "words_have": "of which one is larger",
+     "picture_has": "of which oue is larger",
+     "class": "letter"
+    }
+   ],
+   "note": "In 'bulky' the third letter is short and looks like an i, not like the tall l of 'finally' on the same line; it may be a broken l. In 'on a cliff' and 'one is larger' the second letter looks open at the top like a u, unlike the n of 'on level' and 'only one' in the same cut-out; the type is small and the hairlines are thin, so these two are less certain than 'buiky' and may be an n with a faint top. Further places not read for certain: the mark after 'two' is small and faint, I read a comma; 'cut-/bank' is divided at the line end, so the cut-out cannot show whether the book means 'cutbank' or 'cut-bank'; the t of 'tall' is heavy but reads t. The decimal points stand on the line and the figures agree.",
+   "words": "The nest is bulky, finally acquiring huge dimension by annual accretions, generally placed high in a tall tree, often also on a cliff, bluff, or cutbank, rarely on level ground; eggs usually two, of which one is larger than the other, probably hatching opposite sexes, sometimes 3, or only one; average size 2.90 × 2.25, with extremes of 3.05 × 2.35 and 2.45 × 2.00; color white, normally unmarked, rarely with a few spots.",
+   "then": "corrected: enlarged to 400 %, the third letter of “bulky” is short, a stem with a dot over it like an i (a broken l, or a wrong letter of the print), and the passage now begins after that word; in “on a cliff” and “one is larger” the letter stands on two feet, each with its own serif, joined at the top by a thin arch that is worn faint: an n in both; read again after the correction: the same",
+   "read_again": {
+    "same": true,
+    "note": "NOT CERTAIN at one mark: after 'eggs usually two' the print shows a comma with a small faint speck close above it; it is smaller and lighter than the semicolons in the same lines and I read a comma, but a semicolon cannot be fully excluded at this size. Also: the print divides 'cut-' / 'bank' at a line end, so the print cannot show whether the word carries a hyphen of its own; taken as one word as the words have it. The decimal points stand on the line, as in the words.",
+    "words": "finally acquiring huge dimension by annual accretions, generally placed high in a tall tree, often also on a cliff, bluff, or cutbank, rarely on level ground; eggs usually two, of which one is larger than the other, probably hatching opposite sexes, sometimes 3, or only one; average size 2.90 × 2.25, with extremes of 3.05 × 2.35 and 2.45 × 2.00; color white, normally unmarked, rarely with a few spots."
+   }
+  },
+  "range1-1": {
+   "same": true,
+   "note": "The type is small; in 'summer' the stems between u and e stand close together. I read 'mm', not for certain.",
+   "words": "They are laid from November all through the winter on our southern border, all through the spring in most latitudes, or not till early summer in the far North."
+  },
+  "plumage1-1": {
+   "same": true,
+   "words": "Three years are required to perfect the white head and tail of the “bald” Eagle."
+  },
+  "range2-1": {
+   "same": true,
+   "words": "North America anywhere, common — for an Eagle"
+  },
+  "habits1-1": {
+   "same": true,
+   "words": "a piratical parasite of the Osprey: otherwise notorious as the emblem of the republic."
+  },
+  "habits2-1": {
+   "same": false,
+   "differences": [
+    {
+     "words_have": "a British lion with",
+     "picture_has": "a British liou with",
+     "class": "letter"
+    }
+   ],
+   "note": "Not certain. The last letter of the word looks open at the top and closed at the foot, like a u; the type is small and the hairlines are thin, so it may be an n whose top is faint. I do not read it in favour of the words. The n of 'making' on the same line has a thin top as well but reads n.",
+   "words": "There is a sort of jingoism about this bird which tickles the fancy of the average American patriot, who imagines that it can be heard around the world when it rumples up its feathers and screeches, making as much noise as a British lion with its tail twisted.",
+   "then": "kept: enlarged to 400 %, the last letter of “lion” stands on two feet, each with its own serif, and its two stems are joined at the top by a thin arch that is worn faint; a u of this type is joined at the foot; it is an n, and the first reading stands"
+  },
+  "cap475-1": {
+   "same": true,
+   "note": "The cut-out is small and soft, but every letter and figure can be read. 'FIG.' is set in capitals and small capitals, taken as type style.",
+   "words": "Fig. 475. — Alaskan White-headed Eagle. (L. A. Fuertes.)"
+  }
+ }
+}

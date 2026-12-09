@@ -1,0 +1,98 @@
+{
+ "about": "answers of the second reading, one per part (item id, then the number of the part), each with the words that were given",
+ "entries": {
+  "s-1": {
+   "same": true,
+   "words": "MUNIA PUNCTULATA. (THE SPOTTED MUNIA.)"
+  },
+  "size1-1": {
+   "same": true,
+   "note": "All decimal points are raised points in print, as in the words.",
+   "words": "Adult male and female. Length 5·1 inches; wing 2·1 to 2·25; tail 1·75; tarsus 0·6; middle toe and claw 0·75; bill at front 0·45."
+  },
+  "range1-1": {
+   "same": true,
+   "note": "Curly double quotation marks round Finch in print, set off by thin spaces.",
+   "words": "Distribution.—The Spotted “ Finch ” is the most numerous of the family of Munias inhabiting Ceylon."
+  },
+  "range2-1": {
+   "same": true,
+   "words": "It is abundant both in the north and south of the island and on the east and west coasts, frequenting the sea-board as much as the interior."
+  },
+  "range5-1": {
+   "same": true,
+   "words": "In India it is very abundant, inhabiting the peninsula throughout in suitable localities, and ranging more towards the east of the continental portion of the empire than the west."
+  },
+  "voice2-1": {
+   "same": true,
+   "words": "It is singular that this species should be so common in Ceylon when it is not abundant on the adjoining mainland."
+  },
+  "range9-1": {
+   "same": true,
+   "words": "From Lower Bengal it extends to the sub-Himalayan district, and appears to be found throughout it from Darjiling to the North-west Himalayas, whence there are specimens in the British Museum."
+  },
+  "habitat3-1": {
+   "same": true,
+   "words": "Habits.—This sociable little Munia chiefly frequents open land, grass- and pasture-fields, gardens and compounds around native villages, paddy-fields, and patna-hills in the Central Province."
+  },
+  "food1-1": {
+   "same": true,
+   "words": "It consorts in large flocks and is almost entirely terrestrial in its habits, feeding in close contact on the ground, and tripping nimbly about among the grass."
+  },
+  "food2-1": {
+   "same": true,
+   "note": "Curly double quotation marks round 'clappers,' in print, the comma inside the closing mark as in the words.",
+   "words": "It is very destructive to the paddy, alighting on the stalk and picking out the grain, in spite of the shouts of watch-boys, the outstretched arms of the many uncouth scarecrows, and loud knockings of the ingenious bamboo “ clappers,” devised by the natives for the protection of their crops."
+  },
+  "habits1-1": {
+   "same": true,
+   "words": "It is at all times very tame, showing no fear of man, and when raised from the ground by his approach flies for a short distance and settles down again."
+  },
+  "habits2-1": {
+   "same": true,
+   "words": "It roosts in companies among the branches of shrubs and low trees, the lime and orange being favourite resorts."
+  },
+  "size6-1": {
+   "same": true,
+   "note": "'grass-stalks' is divided at a line end after the hyphen (grass-/stalks); read as the hyphened compound the words give.",
+   "words": "The nest is built in any umbrageous shrub or tree, at a height varying from 5 to 30 feet from the ground, but for the most part at about 10 feet, and is a massive untidy structure of any shape that its situation may require to give it due support; some are globular, others oval, with the longer axis horizontal or vertical, as the case may be, while many are without any shape whatever; the materials used are grass-stalks and blades, straw, or strips of cane or palm-leaves; the egg-cavity is very large and sometimes lined with feathers, but oftener with fine grass."
+  },
+  "nest4-1": {
+   "same": true,
+   "note": "In print a new paragraph begins at 'Some large nests'; 'constructing' is divided at a line end. No difference in letters or marks.",
+   "words": "Several nests are often placed in the same tree, and frequently there are two compartments in the same structure; but, to my knowledge, they are never both occupied, the second being merely the new nest added to an old one, instead of the latter being repaired, which is very often the case. Some large nests frequently measure more than a foot in diameter, the diligent little architects constructing them in a few days, working without cessation, and flying about with immense straws or grass-stalks in their bills streaming after them in the air."
+  },
+  "nest5-1": {
+   "same": true,
+   "words": "The eggs are from four to six in number, ovals in shape, and pure white, with a considerable gloss on the shell."
+  },
+  "size7-1": {
+   "same": true,
+   "note": "Raised points in 0·66 and 0·46; the second figure stands on the next line.",
+   "words": "They measure on the average about 0·66 by 0·46 inch."
+  },
+  "nest6-1": {
+   "same": true,
+   "words": "Layard speaks of thirty or forty nests being placed in one tree."
+  },
+  "name5-1": {
+   "same": true,
+   "note": "Small italic type. The last letter of 'Sing-bay' is read as y (it has a descender and differs from the z of 'Shubz' on the next line), but at this size y against z cannot be told for certain. The full stop after 'pl' is faint but there.",
+   "words": "Cowry Grosbeak, Edwards, Birds, pl. 40; The Reddish Indian Finch, Kelaart; The Barred Munia of some. Telia Munia, Hind. in North; Sing-bay, Hind., Deccan and Mussoori; Shubz Munia, Bengal.; Kakkara jinuwayi, Telugu (Jerdon)."
+  },
+  "name6-1": {
+   "same": true,
+   "note": "The accent on the e of 'Wé-kurulla' is present and looks acute; it is very small in the cut-out and its direction cannot be read for certain.",
+   "words": "Wé-kurulla, Sinhalese; Tinna kuruvi, Tamils; Pastro de Neli, Portuguese in Ceylon."
+  },
+  "voice9-1": {
+   "same": true,
+   "note": "The print goes on with a comma after 'whistle' (after the last word given, not compared).",
+   "words": "Its ordinary note is a plaintive whistle"
+  },
+  "nest19-1": {
+   "same": true,
+   "words": "Nidification.—These birds breed pretty well all the year round, but the favourite season is perhaps from April to July."
+  }
+ }
+}

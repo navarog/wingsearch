@@ -1,0 +1,139 @@
+{
+ "bird": "Florisuga mellivora",
+ "fills": [
+  {
+   "area": "MX-VER",
+   "kind": "lives",
+   "words": "Veracruz",
+   "fact": "mapw1",
+   "source": "wikipedia"
+  },
+  {
+   "area": "MX-OAX",
+   "kind": "lives",
+   "words": "Oaxaca",
+   "fact": "mapw2",
+   "source": "wikipedia"
+  },
+  {
+   "area": "BLZ",
+   "kind": "lives",
+   "words": "Belize",
+   "fact": "mapw3",
+   "source": "wikipedia"
+  },
+  {
+   "area": "GTM",
+   "kind": "lives",
+   "words": "Guatemala",
+   "fact": "mapw4",
+   "source": "wikipedia"
+  },
+  {
+   "area": "HND",
+   "kind": "lives",
+   "words": "Honduras",
+   "fact": "mapw5",
+   "source": "wikipedia"
+  },
+  {
+   "area": "NIC",
+   "kind": "lives",
+   "words": "Nicaragua",
+   "fact": "mapw6",
+   "source": "wikipedia"
+  },
+  {
+   "area": "CRI",
+   "kind": "lives",
+   "words": "Costa Rica",
+   "fact": "mapw7",
+   "source": "wikipedia"
+  },
+  {
+   "area": "PAN",
+   "kind": "lives",
+   "words": "Panama",
+   "fact": "mapw8",
+   "source": "wikipedia"
+  },
+  {
+   "area": "COL",
+   "kind": "lives",
+   "words": "Colombia",
+   "fact": "mapw9",
+   "source": "wikipedia"
+  },
+  {
+   "area": "ECU",
+   "kind": "lives",
+   "words": "Ecuador",
+   "fact": "mapw10",
+   "source": "wikipedia"
+  },
+  {
+   "area": "PER",
+   "kind": "lives",
+   "words": "Peru",
+   "fact": "mapw11",
+   "source": "wikipedia"
+  },
+  {
+   "area": "BOL",
+   "kind": "lives",
+   "words": "Bolivia",
+   "fact": "mapw12",
+   "source": "wikipedia"
+  },
+  {
+   "area": "VEN",
+   "kind": "lives",
+   "words": "Venezuela",
+   "fact": "mapw13",
+   "source": "wikipedia"
+  },
+  {
+   "area": "GUY",
+   "kind": "lives",
+   "words": "the Guianas",
+   "fact": "mapw14",
+   "source": "wikipedia"
+  },
+  {
+   "area": "SUR",
+   "kind": "lives",
+   "words": "the Guianas",
+   "fact": "mapw14",
+   "source": "wikipedia"
+  },
+  {
+   "area": "su-GUF",
+   "kind": "lives",
+   "words": "the Guianas",
+   "fact": "mapw14",
+   "source": "wikipedia"
+  },
+  {
+   "area": "BRA",
+   "kind": "lives",
+   "words": "Brazil",
+   "fact": "mapw15",
+   "source": "wikipedia"
+  },
+  {
+   "area": "su-TTD",
+   "kind": "lives",
+   "words": "Trinidad",
+   "fact": "mapw16",
+   "source": "wikipedia"
+  },
+  {
+   "area": "su-TTG",
+   "kind": "lives",
+   "words": "Tobago",
+   "fact": "mapw17",
+   "source": "wikipedia"
+  }
+ ],
+ "not_drawn": []
+}

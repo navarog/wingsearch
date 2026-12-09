@@ -1,0 +1,13 @@
+{
+ "bird": "Geospiza septentrionalis",
+ "fills": [
+  {
+   "area": "su-ECG",
+   "kind": "lives",
+   "words": "Galápagos Islands",
+   "fact": "mapw1",
+   "source": "wikipedia"
+  }
+ ],
+ "not_drawn": []
+}

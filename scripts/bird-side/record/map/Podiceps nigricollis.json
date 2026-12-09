@@ -1,0 +1,93 @@
+{
+ "bird": "Podiceps nigricollis",
+ "fills": [
+  {
+   "area": "con-europe",
+   "kind": "breeds",
+   "words": "it breeds in suitable localities throughout the greater part of Europe",
+   "fact": "map1",
+   "why": "the map fills Europe whole for the book’s “the greater part of Europe” and names under it the lands the book sets apart, as the map’s owner ruled on 7 Dec 2026 for a book’s “Throughout Europe …” and words of that kind",
+   "why_fact": "map1w"
+  },
+  {
+   "area": "su-DNK",
+   "kind": "breeds",
+   "words": "in Denmark the nests he saw",
+   "fact": "map2"
+  },
+  {
+   "area": "con-asia",
+   "kind": "breeds",
+   "words": "Asia, eastern and southern Africa",
+   "fact": "mapw1",
+   "source": "wikipedia"
+  },
+  {
+   "area": "sub-eastern-africa",
+   "kind": "breeds",
+   "words": "Asia, eastern and southern Africa",
+   "fact": "mapw1",
+   "source": "wikipedia"
+  },
+  {
+   "area": "sub-southern-africa",
+   "kind": "breeds",
+   "words": "Asia, eastern and southern Africa",
+   "fact": "mapw1",
+   "source": "wikipedia"
+  },
+  {
+   "area": "CAN",
+   "kind": "breeds",
+   "words": "Canada, and the southwest and western United States",
+   "fact": "mapw2",
+   "source": "wikipedia"
+  },
+  {
+   "area": "su-USB",
+   "kind": "breeds",
+   "words": "Canada, and the southwest and western United States",
+   "fact": "mapw2",
+   "source": "wikipedia"
+  },
+  {
+   "area": "MX-BCN",
+   "kind": "winters",
+   "words": "Baja California",
+   "fact": "mapw3",
+   "source": "wikipedia"
+  }
+ ],
+ "not_drawn": [
+  {
+   "words": "as far to the north-west as the British Islands",
+   "why": "a limit (“as far … as”): the book says how far to the north-west the bird’s migrations reach in spring and summer",
+   "fact": "nd1"
+  },
+  {
+   "words": "fairly common on the coast of Northumberland; beyond the Tweed, however, it becomes scarcer, though it can be traced to the Orkneys, but not to the Shetlands",
+   "why": "a county’s coast, a river and two groups of islands: no area of the map’s set has any of these names, and the book says the bird cannot be traced to the Shetlands",
+   "fact": "nd2"
+  },
+  {
+   "words": "merely a wanderer to the southern portions of Scandinavia",
+   "why": "no fill of its own: the book has the bird there merely as a wanderer, and by the page’s rule a straggler’s place fills nothing",
+   "fact": "nd3"
+  },
+  {
+   "words": "the countries bordering the Mediterranean and Black Seas; while it is even more plentiful in North Africa, whence it ranges southward to the Cape",
+   "why": "countries told only by the two seas they lie on, a part of Africa told by a direction, and a limit (“southward to”): the book names none of the lands it means by them",
+   "fact": "nd4"
+  },
+  {
+   "words": "In Asia it is widely distributed over the temperate regions, as far east as the Pacific and down to about 22° N. lat. in winter",
+   "why": "the book means a part of Asia, told by its climate and by limits (“as far east as”, “down to”), and names no land of it; that such words are not drawn and stay as a line under the map is the map’s own rule (a ruling of its owner, 7 Dec 2026), not something the book says",
+   "fact": "nd5"
+  },
+  {
+   "words": "In North America it is represented by the closely-allied P. californicus",
+   "why": "the book puts a closely allied bird there in this one’s place; it does not say that the bird itself is found in North America",
+   "fact": "nd6"
+  }
+ ]
+}

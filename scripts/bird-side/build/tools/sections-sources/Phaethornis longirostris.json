@@ -1,0 +1,26 @@
+{
+ "bird": "Phaethornis longirostris",
+ "files": {
+  "sections/wikipedia/Long-billed_hermit.html": {
+   "url": "https://en.wikipedia.org/wiki/Long-billed_hermit",
+   "fetched": "2026-12-07T13:59:26Z",
+   "bytes": 168049,
+   "sha256": "7bcce73bd2d5ee2eb0843e0990c01589c4b0358aade77632cae3b33ddf1d5a8c",
+   "licence": "CC BY-SA 4.0"
+  },
+  "sections/wikidata/Q1055821.json": {
+   "url": "https://www.wikidata.org/wiki/Special:EntityData/Q1055821.json",
+   "fetched": "2026-12-05T05:39:14Z",
+   "bytes": 119621,
+   "sha256": "9824758e2fd3b362209924b3dd6c8b9e47653a86d1df9ec6b9dadd13a154bd54",
+   "licence": "CC0 1.0"
+  },
+  "sections/wikidata/Q1055821.html": {
+   "url": "https://www.wikidata.org/wiki/Q1055821",
+   "fetched": "2026-12-07T13:59:31Z",
+   "bytes": 434415,
+   "sha256": "d7fd115699bb22f92c0825f573d23d8fe104be6b29cb983bee28fc8bc2dccaad",
+   "licence": "CC0 1.0"
+  }
+ }
+}

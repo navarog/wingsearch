@@ -1,0 +1,59 @@
+{
+ "about": "answers of the second reading, one per part (item id, then the number of the part), each with the words that were given",
+ "entries": {
+  "s-1": {
+   "same": true,
+   "note": "Second line of the heading is set in capitals and small capitals (BLACK SWAN) as type style.",
+   "words": "Sp. 577. CHENOPIS ATRATA. Black Swan."
+  },
+  "range1-1": {
+   "same": true,
+   "words": "Mul-go, Aborigines of New South Wales."
+  },
+  "range3-1": {
+   "same": true,
+   "note": "Print has curly double quotation marks round 'rara avis in terris', as the words have; the last word stands divided 'orna-' at the foot of the page, as given. A pen or pencil stroke crosses the o of 'orna-' and a faint mark stands under the v of 'avis'; neither is print.",
+   "words": "This “rara avis in terris” is not only strictly confined to Australia, of which country it forms one of the most orna-"
+  },
+  "range3-2": {
+   "same": true,
+   "note": "Print divides 'inha-bitant' at the line end.",
+   "words": "mental of its feathered tribes, but is so exclusively an inhabitant of the southern and western districts, that no notice has been recorded of its having been seen in Torres Straits, or on any part of the north coast."
+  },
+  "range4-1": {
+   "same": true,
+   "words": "In 1726 two were brought alive to Batavia, having been procured on the west coast of Australia, near Dirk Hartog’s Bay."
+  },
+  "habitat1-1": {
+   "same": true,
+   "note": "Print divides 'dis-turbed' at a line end; the last word stands divided 'intru-' at the foot of the page, as given. The n of 'in' before 'some instances' is weakly inked at the top and looks nearly like a u; the word reads 'in'.",
+   "words": "I may state that the Black Swan is generally distributed over the whole of the southern portion of Australia, the islands in Bass’s Straits, and the still more southern country of Tasmania, wherever there are rivers, estuaries of the sea, lagoons, and pools of water of any extent; in some instances it occurs in such numbers that flocks of many hundreds may be seen together, particularly on those arms of the sea which, after passing the beach-line of the coast, expand into great sheets of shallow water, on which the birds are seldom disturbed either by the force of boisterous winds or the intru-"
+  },
+  "habitat1-2": {
+   "same": true,
+   "words": "sions of the natives."
+  },
+  "habits3-1": {
+   "same": true,
+   "words": "When flying it forms a most conspicuous object, the white of the wings offering a strong contrast to the black colouring of its body and the green herbage bounding the scene in which it is disporting."
+  },
+  "nest1-1": {
+   "same": true,
+   "words": "The breeding-season commences in October and continues to the middle of January; I procured newly-hatched young clothed in greyish white down at South Port River on the 31st of December, and I took five newly-laid eggs on Flinders’ Island, in Bass’s Straits, on the 13th of January."
+  },
+  "nest2-1": {
+   "same": true,
+   "words": "The nest is of a large size, composed of flags and other herbage, and generally placed on an isolated island."
+  },
+  "size1-1": {
+   "same": true,
+   "note": "A pencil stroke stands in the right margin after 'and'; it is not print.",
+   "words": "The eggs are from five to eight in number, of a pale green, stained all over with buffy brown, four and a half inches long by two inches and three-quarters broad."
+  },
+  "habits2-1": {
+   "same": true,
+   "note": "Print divides 'domesti-cated' at the line end.",
+   "words": "In disposition, unless molested, or its precincts intruded upon, it is as tame, gentle, and harmless as it is graceful and ornamental in appearance, and as it readily becomes domesticated there are few aviaries in Europe which are not adorned with its presence."
+  }
+ }
+}

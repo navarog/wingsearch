@@ -1,0 +1,1136 @@
+{
+ "about": "A second reader’s verdict on every line, note, title and name of a page in sections. Each reading is held to the very words read: “key_sha256” is the SHA-256 of the line, then “ ⟵ ”, then the words it rests on joined by “ ¦ ” (sections.reading_key); the generator makes those words anew from the pinned sources and looks the hash up. “rests_on” names where those words stand. The grounds themselves are not kept (they may be sentences of Wikipedia’s); a reader’s note is kept with any row of five words or more of such a sentence cut short. Written by tools/sections_readings.py.",
+ "readings": [
+  {
+   "bird": "Antigone rubicunda",
+   "fact": "lead1",
+   "kind": "say",
+   "round": "3161",
+   "verdict": "true",
+   "line": "The brolga is a crane, and a well-known dancer. Its mating dances are intricate rituals.",
+   "key_sha256": "c75f2c05d51377b9bc93003fdcd1e0f8648599abfd9968985554c1c78e61a576",
+   "note": "The grounds say \"a bird in […]\" and \"well known for […]\"; the line says no more than that.",
+   "rests_on": [
+    "wp:lead/p1/s1",
+    "wp:Mating_and_breeding/p2/s1"
+   ]
+  },
+  {
+   "bird": "Antigone rubicunda",
+   "fact": "lead2",
+   "kind": "say",
+   "round": "3161",
+   "verdict": "true",
+   "line": "To begin, a dancer plucks up some grass, flings it upward and catches it again with its bill.",
+   "key_sha256": "c286a90458d35edf7d07b9d7c8e0313c83e40fa2e5c3ed61129a26ecbfefcca5",
+   "note": "The grounds say \"begins with a […]\". \"Catches it again\" adds nothing, since the grass was in the bill before it was tossed.",
+   "rests_on": [
+    "wp:Mating_and_breeding/p2/s2"
+   ]
+  },
+  {
+   "bird": "Antigone rubicunda",
+   "fact": "lead2b",
+   "kind": "say",
+   "round": "3161",
+   "verdict": "true",
+   "line": "Next comes a leap of a metre, wings spread wide. After that the dancer bows, struts about, calls, stretches out its neck and bobs its head.",
+   "key_sha256": "33a821d5527c31fab79737fc87717dd0f8a5de12e3b203f1ff5a1b2ebfafad4f",
+   "note": "The grounds say \"jumps a metre […]\". The line lists the same acts in another order but claims no sequence among them.",
+   "rests_on": [
+    "wp:Mating_and_breeding/p2/s3"
+   ]
+  },
+  {
+   "bird": "Antigone rubicunda",
+   "fact": "lead3",
+   "kind": "say",
+   "round": "3161",
+   "verdict": "true",
+   "line": "Often two dance as a pair; sometimes one dances alone for its mate, or about a dozen dance as a group.",
+   "key_sha256": "773fc66a62e9d8c17dcb685ac9f5011b4c7a37770bcdb5fc72e68482a1c16f25",
+   "note": "The line keeps every hedge of the grounds: \"Sometimes, just one […]\".",
+   "rests_on": [
+    "wp:Mating_and_breeding/p2/s4"
+   ]
+  },
+  {
+   "bird": "Antigone rubicunda",
+   "fact": "tall",
+   "kind": "fig",
+   "round": "3161",
+   "verdict": "true",
+   "line": "Height a grown bird can reach: 0.7–1.4 m",
+   "key_sha256": "1915455c6b7394b8907a49c51b1b34d678c2de3a77b5959328f641a2013c1713",
+   "note": "The grounds say \"A fully grown […]\"; the figure, unit, span and the \"can reach\" all match.",
+   "rests_on": [
+    "wp:Description/p1/s12"
+   ]
+  },
+  {
+   "bird": "Antigone rubicunda",
+   "fact": "span",
+   "kind": "fig",
+   "round": "3161",
+   "verdict": "true",
+   "line": "Its wings, spread: 1.7–2.4 m",
+   "key_sha256": "60c52dc116e2e6f3712579adddc8110b36df76d6f84a159d76cffc5d097945ce",
+   "note": "The grounds say \"has a wingspan […]\"; \"its wings, spread\" names the wingspan and not the wing.",
+   "rests_on": [
+    "wp:Description/p1/s12"
+   ]
+  },
+  {
+   "bird": "Antigone rubicunda",
+   "fact": "w-m",
+   "kind": "fig",
+   "round": "3161",
+   "verdict": "true",
+   "line": "Adult males, on average: 6.8 kg",
+   "key_sha256": "0d90d02a14572d7d4070c23e2fdddaa0a679931d3f501f568f8bdcf67769455f",
+   "note": "The grounds say \"Adult males have […]\"; the line matches.",
+   "rests_on": [
+    "wp:Description/p1/s13"
+   ]
+  },
+  {
+   "bird": "Antigone rubicunda",
+   "fact": "w-f",
+   "kind": "fig",
+   "round": "3161",
+   "verdict": "true",
+   "line": "Females, on average: 5.66 kg",
+   "key_sha256": "7407b50290e884dc6e6321a8d108956b7b679803046daf7f3444eaed79ed5123",
+   "note": "The grounds say \"with females averaging […]\"; the line matches.",
+   "rests_on": [
+    "wp:Description/p1/s13"
+   ]
+  },
+  {
+   "bird": "Antigone rubicunda",
+   "fact": "w-range",
+   "kind": "fig",
+   "round": "3161",
+   "verdict": "true",
+   "line": "How far weights can range: 3.6–8.7 kg",
+   "key_sha256": "0e9036d377e058aa18cedb73759b4871c33221a2453e0d44ce7395a183004717",
+   "note": "The grounds say \"The weight can […]\"; the line matches.",
+   "rests_on": [
+    "wp:Description/p1/s14"
+   ]
+  },
+  {
+   "bird": "Antigone rubicunda",
+   "fact": "look1",
+   "kind": "say",
+   "round": "3161",
+   "verdict": "true",
+   "line": "Its feathers are mostly grey and its wing tips black. On its head it wears a band of orange-red.",
+   "key_sha256": "cb38a8dd77aaf9c8fd34c5a434f81de573e64d6f2ac9c8b55153d4fdf19b577c",
+   "note": "The grounds say \"plumage is mainly […]\"; \"mostly\" keeps the hedge of \"mainly\".",
+   "rests_on": [
+    "wp:lead/p2/s3"
+   ]
+  },
+  {
+   "bird": "Antigone rubicunda",
+   "fact": "look2",
+   "kind": "say",
+   "round": "3161",
+   "verdict": "true",
+   "line": "No flying bird regularly found on the mainland of Australia is heavier than the brolga.",
+   "key_sha256": "0f6e9e83771acd9185d9ea09d8a39023324f6b8481197c5d837347d4d724921b",
+   "note": "Grounds: \"the heaviest flying […]\". The line restates this superlative without adding to it; the later \"averaging slightly higher\" only explains the comparison.",
+   "rests_on": [
+    "wp:Description/p1/s16"
+   ]
+  },
+  {
+   "bird": "Antigone rubicunda",
+   "fact": "hab1",
+   "kind": "say",
+   "round": "3161",
+   "verdict": "true",
+   "line": "The brolga is a bird of wetlands, common and fond of company.",
+   "key_sha256": "d9eff94c3e25c78f6a5f0f67090814f7fea5ba496576236bcae0879401a4ca7e",
+   "note": "Grounds: \"a common, gregarious […]\". Leaving out the range is allowed.",
+   "rests_on": [
+    "wp:lead/p2/s1"
+   ]
+  },
+  {
+   "bird": "Antigone rubicunda",
+   "fact": "hab2",
+   "kind": "say",
+   "round": "3161",
+   "verdict": "true",
+   "line": "From December to May, the driest time of year in New South Wales and Victoria, the southern brolgas flock together inland: at upland marshes, lake and reservoir shores, pastures and farmland.",
+   "key_sha256": "205ca82301695fa6ea6a3b6fd1282f3533ca1cf9cd62aa3d98cf7964e53a42f5",
+   "note": "Grounds: \"in Victoria and […]\" and \"southern populations congregate […]\".",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p3/s1",
+    "wp:Distribution_and_habitat/p3/s2"
+   ]
+  },
+  {
+   "bird": "Antigone rubicunda",
+   "fact": "hab2b",
+   "kind": "say",
+   "round": "3161",
+   "verdict": "doubt",
+   "line": "The rains of June and July send them out to the wetlands where they breed.",
+   "key_sha256": "2464c4b0ce655010cdd2887f153551dc412a19129c03ead79ea2070707947da5",
+   "note": "Grounds: \"When rain arrives […] ... wetlands where they breed\". This states only timing; the line's \"send them out\" makes the rain the cause, which the grounds do not say.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p3/s3"
+   ]
+  },
+  {
+   "bird": "Antigone rubicunda",
+   "fact": "flock",
+   "kind": "fig",
+   "round": "3161",
+   "verdict": "true",
+   "line": "Birds in a flock, sometimes: over 1,000 birds",
+   "key_sha256": "1faf2ae14364eb8ddfc93884a304178796bdaad855c4b0a201434729c18fea28",
+   "note": "Grounds: \"sometimes flocks of […]\". The number, the \"over\" and the \"sometimes\" are kept; the line leaves out that this is said of Queensland, which is an omission and not an addition.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p4/s1"
+   ]
+  },
+  {
+   "bird": "Antigone rubicunda",
+   "fact": "food1",
+   "kind": "say",
+   "round": "3161",
+   "verdict": "true",
+   "line": "It eats plants and animals alike, and seeks its food in wetlands, in saltwater marshes and on farmland.",
+   "key_sha256": "89166f7c7dcb7368bbe3f73b0f6652a310f8cbc81841e6c815fa60fd08744e76",
+   "note": "Grounds: \"Brolgas are omnivorous […]\".",
+   "rests_on": [
+    "wp:Diet/p1/s1"
+   ]
+  },
+  {
+   "bird": "Antigone rubicunda",
+   "fact": "food2",
+   "kind": "say",
+   "round": "3161",
+   "verdict": "true",
+   "line": "To reach bulbs and roots that are good to eat, it rips the ground open with its strong beak.",
+   "key_sha256": "52055fb29edfb863f8df8482d0ab771c999f5347ed685ce3f070b090d644c9bb",
+   "note": "Grounds: \"They tear up […]\".",
+   "rests_on": [
+    "wp:Diet/p1/s2"
+   ]
+  },
+  {
+   "bird": "Antigone rubicunda",
+   "fact": "food3",
+   "kind": "say",
+   "round": "3161",
+   "verdict": "true",
+   "line": "Also on its menu: leaves and shoots of plants, seeds and cereal grains, and animals: insects, molluscs, crustaceans, lizards and frogs.",
+   "key_sha256": "eff36dc61eaefaa075b568eb0b10d28fa5f0ec7e0659878ca431538574f89593",
+   "note": "Grounds: \"shoots and leaves […]\". Every item in the line is in this list.",
+   "rests_on": [
+    "wp:Diet/p1/s4"
+   ]
+  },
+  {
+   "bird": "Antigone rubicunda",
+   "fact": "clutch",
+   "kind": "fig",
+   "round": "3161",
+   "verdict": "true",
+   "line": "Eggs in a clutch: usually 2 eggs",
+   "key_sha256": "bd0c8dabdae026f473bd96f7dbf70bca8976dfadfcedb07a35b513d7e99c7701",
+   "note": "Grounds: \"usually two eggs […]\". The hedge \"usually\" is kept.",
+   "rests_on": [
+    "wp:lead/p2/s5"
+   ]
+  },
+  {
+   "bird": "Antigone rubicunda",
+   "fact": "incub",
+   "kind": "fig",
+   "round": "3161",
+   "verdict": "true",
+   "line": "Days the eggs are sat on: about 32 days",
+   "key_sha256": "9f4e3d8cad99d563322e02e9e17e79f2c279b8c5ae0e802747c57b08319929a0",
+   "note": "Grounds: \"occurs after about […]\". The hedge \"about\" and the unit are kept.",
+   "rests_on": [
+    "wp:Mating_and_breeding/p4/s6"
+   ]
+  },
+  {
+   "bird": "Antigone rubicunda",
+   "fact": "nest1",
+   "kind": "say",
+   "round": "3161",
+   "verdict": "true",
+   "line": "Male and female both build the nest: a raised heap of torn-up grass and other plants on a little island in the shallows, or occasionally afloat. Sometimes they just lay on bare ground, or in a swan’s nest no longer in use.",
+   "key_sha256": "f9dc7d930bbf475a8ac1ca3aab533da639dfb6e42318b3c877da1b47af2b309c",
+   "note": "The grounds say 'built by both sexes', a 'raised mound […]', and that birds sometimes 'take over a […]'. The line matches.",
+   "rests_on": [
+    "wp:Mating_and_breeding/p3/s5",
+    "wp:Mating_and_breeding/p3/s6"
+   ]
+  },
+  {
+   "bird": "Antigone rubicunda",
+   "fact": "nest1b",
+   "kind": "say",
+   "round": "3161",
+   "verdict": "true",
+   "line": "An 1865 book says it usually lays in a slight hollow on the bare plains, and occasionally on low swampy land near the coast.",
+   "key_sha256": "0cc94bb097f2272457eab05e58ff9a1f33573515ac93be991152e00be8d59c1f",
+   "note": "Gould 1865 says 'usually depositing its two eggs in a slight depression on the bare plains; but occasionally the low swampy lands in the vicinity of the coast'. The source kind and year match, and both hedges are kept.",
+   "rests_on": [
+    "nest1"
+   ]
+  },
+  {
+   "bird": "Antigone rubicunda",
+   "fact": "eggs1",
+   "kind": "say",
+   "round": "3161",
+   "verdict": "true",
+   "line": "The eggs are dull white, thinly marked with reddish-brown spots or blotches; the marks are denser at the big end.",
+   "key_sha256": "cfbbc555ca9fc87893bd5d8c9c7b2ecaa887f121d667e7dc47019e6c846ead0e",
+   "note": "The grounds say 'dull white eggs […]'. 'Thinly marked' renders 'sparsely spotted' faithfully.",
+   "rests_on": [
+    "wp:Mating_and_breeding/p4/s3"
+   ]
+  },
+  {
+   "bird": "Antigone rubicunda",
+   "fact": "chick1",
+   "kind": "say",
+   "round": "3161",
+   "verdict": "true",
+   "line": "A chick hatches in grey down, and no more than a day or two later it can leave the nest.",
+   "key_sha256": "bfa18cc68f7382efd9fbc1880bdabaa537ad23ea7c0956210894b565cefc1e13",
+   "note": "The grounds say chicks are 'covered […]'. 'No more than a day or two later' matches 'within'.",
+   "rests_on": [
+    "wp:Mating_and_breeding/p4/s7",
+    "wp:Mating_and_breeding/p4/s8"
+   ]
+  },
+  {
+   "bird": "Antigone rubicunda",
+   "fact": "chick1b",
+   "kind": "say",
+   "round": "3161",
+   "verdict": "true",
+   "line": "The young are fed and guarded by both parents, who go on protecting them for as long as 11 months, or close to 2 years when they do not nest again in between.",
+   "key_sha256": "8995d7799cc9de0baed74607a201388baa21fba89b3d67165401c77183c8e861",
+   "note": "The grounds say 'Both parents feed […]' and 'protect the young […]'. The hedges 'up to' and 'nearly' are kept as 'as long as' and 'close to'.",
+   "rests_on": [
+    "wp:Mating_and_breeding/p4/s9",
+    "wp:Mating_and_breeding/p4/s12"
+   ]
+  },
+  {
+   "bird": "Antigone rubicunda",
+   "fact": "pair1",
+   "kind": "say",
+   "round": "3161",
+   "verdict": "true",
+   "line": "A brolga has one mate, and the two usually stay together for life. If one dies, the other may pair again.",
+   "key_sha256": "477e535e51efc8608846d09498c9d38bae9a6cd4510ec76337c9db4a4cc6f1f7",
+   "note": "The grounds say 'monogamous and usually […]'. Both the 'usually' and the 'may' are kept.",
+   "rests_on": [
+    "wp:Mating_and_breeding/p1/s1"
+   ]
+  },
+  {
+   "bird": "Antigone rubicunda",
+   "fact": "duet1",
+   "kind": "say",
+   "round": "3161",
+   "verdict": "true",
+   "line": "A bonded pair calls in time together; usually the female starts. She stands with folded wings and beak pointed skyward, trumpeting a series of calls.",
+   "key_sha256": "aafd1c57cb17adfb11589bd2540c86ce7978df23d654792d01a0e6394dbb122f",
+   "note": "The grounds say 'synchronous calling, which […]' and 'wings folded and […]'. The line matches.",
+   "rests_on": [
+    "wp:Mating_and_breeding/p1/s2",
+    "wp:Mating_and_breeding/p1/s3"
+   ]
+  },
+  {
+   "bird": "Antigone rubicunda",
+   "fact": "duet1b",
+   "kind": "say",
+   "round": "3161",
+   "verdict": "true",
+   "line": "For every two calls of hers, the male beside her gives a single, longer one; his wings are flared.",
+   "key_sha256": "5af748d207a93b9ee9d20356aba19fe93f7a5fb2c55004d7ca00a85370bf5831",
+   "note": "The grounds say 'The male stands alongside... with his wings […]'. The line matches.",
+   "rests_on": [
+    "wp:Mating_and_breeding/p1/s4",
+    "wp:Mating_and_breeding/p1/s5"
+   ]
+  },
+  {
+   "bird": "Antigone rubicunda",
+   "fact": "fly1",
+   "kind": "say",
+   "round": "3161",
+   "verdict": "true",
+   "line": "Taking off, it looks clumsy and flaps a great deal. Once it has speed it flies far more gracefully, and it often climbs very high.",
+   "key_sha256": "d4aaeb1c6485a825dfcf09ac4df103499be64e028ed2074336387af2d0fa7a17",
+   "note": "The grounds say 'flight is ungainly […]'. The line matches.",
+   "rests_on": [
+    "wp:Ecology_and_behaviour/p2/s1",
+    "wp:Ecology_and_behaviour/p2/s2"
+   ]
+  },
+  {
+   "bird": "Antigone rubicunda",
+   "fact": "fly1b",
+   "kind": "say",
+   "round": "3161",
+   "verdict": "true",
+   "line": "An 1865 book tells of it soaring in circles almost too high to be seen, often giving its hoarse, croaking cry.",
+   "key_sha256": "592ebedb0bd30b9cd99823c1e470635bb912b682ca26f715bc4a539d0fbc6f34",
+   "note": "Gould 1865 says 'soaring in a series of circles at such a height... as to be almost imperceptible' and 'while performing these gyrations that it frequently utters its hoarse croaking cry'. The source kind and year match, and 'often' renders 'frequently'.",
+   "rests_on": [
+    "voice2"
+   ]
+  },
+  {
+   "bird": "Antigone rubicunda",
+   "fact": "guard1",
+   "kind": "say",
+   "round": "3161",
+   "verdict": "true",
+   "line": "In danger the chicks hide and keep quiet, while the parents act as if a wing were broken to distract the hunter.",
+   "key_sha256": "76799a285d8802df95b192abf61bcefd57d096974101675ecde4d62a433a36ac",
+   "note": "Grounds: \"When threatened, they […].\" Coming right after the sentence on chicks, \"they\" reads as the chicks, so the line matches.",
+   "rests_on": [
+    "wp:Mating_and_breeding/p4/s10",
+    "wp:Mating_and_breeding/p4/s11"
+   ]
+  },
+  {
+   "bird": "Antigone rubicunda",
+   "fact": "which",
+   "kind": "say",
+   "round": "3161",
+   "verdict": "true",
+   "line": "The mainland of Australia is filled whole, though the book says “the greater portion” and had not yet seen the bird in the colony of Swan River. Tasmania, where the book says it does not live, is left plain.",
+   "key_sha256": "9fdb572afc4fcd01c78c645624a4b3f722d821161cb92eb5bcce1bcb936071f8",
+   "note": "The line reports what the legend and map show: Lives, Australia (main part), Tasmania unfilled. It also keeps the book's \"greater portion\", \"has not yet been observed in the colony of Swan River\" and \"does not inhabit Tasmania\".",
+   "rests_on": [
+    "habitat1"
+   ]
+  },
+  {
+   "bird": "Antigone rubicunda",
+   "fact": "rng1",
+   "kind": "say",
+   "round": "3161",
+   "verdict": "true",
+   "line": "Brolgas are found widely, often in plenty, across Australia’s north and north-east, above all in north-east Queensland; they are common south to Victoria. They also live in southern New Guinea.",
+   "key_sha256": "dff368bd2a887704349602091a41d83600eb0796c161fdfe500050aa652ae299",
+   "note": "Grounds: \"widespread and often […]\" and \"also found in […]\". The hedge \"often\" is kept.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s2"
+   ]
+  },
+  {
+   "bird": "Antigone rubicunda",
+   "fact": "rng2",
+   "kind": "say",
+   "round": "3161",
+   "verdict": "true",
+   "line": "Until 1961 people believed the brolga was Australia’s only crane. Then the sarus crane was found in Queensland as well.",
+   "key_sha256": "6e4f13b049679b4a1a74dbbe2ec1ec90670da17d020f40d9c5e75e16a642b421",
+   "note": "Grounds: \"Until 1961, brolgas […].\"",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s5"
+   ]
+  },
+  {
+   "bird": "Antigone rubicunda",
+   "fact": "rng2b",
+   "kind": "say",
+   "round": "3161",
+   "verdict": "true",
+   "line": "The two are easily confused, but a sarus crane’s red runs partly down its neck and a brolga’s stays on the head.",
+   "key_sha256": "9e65d29b7aef21c3614d120af14a4a8c90b1897156e4eeae2ea57f1f6a9d9be7",
+   "note": "Grounds: \"the latter's red […]\".",
+   "rests_on": [
+    "wp:Description/p2/s1"
+   ]
+  },
+  {
+   "bird": "Antigone rubicunda",
+   "fact": "rng3",
+   "kind": "say",
+   "round": "3161",
+   "verdict": "true",
+   "line": "It breeds throughout its range. Rain, more than the calendar, largely decides when: September to December in the south of Australia, and February to May in the monsoon lands, once the rainy season is over.",
+   "key_sha256": "efc752c1cfd6fc35eacc1c1c7499f138956c9c1fb0ccd2662feafb53f6ca8298",
+   "note": "Grounds: \"breeds throughout its […]\". The hedge \"largely\" is kept.",
+   "rests_on": [
+    "wp:Mating_and_breeding/p3/s1",
+    "wp:Mating_and_breeding/p3/s2"
+   ]
+  },
+  {
+   "bird": "Antigone rubicunda",
+   "fact": "pop-n",
+   "kind": "fig",
+   "round": "3161",
+   "verdict": "true",
+   "line": "Northern Australia, estimated: 20,000–100,000 birds",
+   "key_sha256": "0ab2db49536cb5ca779ae271f0f8e986ba283bdbc9f9f7e6bcb72681f2957ab2",
+   "note": "Grounds: \"The population in […]\".",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s3"
+   ]
+  },
+  {
+   "bird": "Antigone rubicunda",
+   "fact": "pop-s",
+   "kind": "fig",
+   "round": "3161",
+   "verdict": "true",
+   "line": "Southern Australia, estimated: 1,000 birds",
+   "key_sha256": "447210ac568feeca11c60ee7831ed04a14946dc3420fe085fb87355e5b56a9ec",
+   "note": "Grounds: \"...is estimated at ... and in southern […]\". The word \"estimated\" covers both figures.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s3"
+   ]
+  },
+  {
+   "bird": "Antigone rubicunda",
+   "fact": "con1",
+   "kind": "say",
+   "round": "3161",
+   "verdict": "true",
+   "line": "Over most of its range the brolga is not thought to be endangered, but populations show some decline, above all in southern Australia; some areas have local plans to act.",
+   "key_sha256": "992539a04d9e1b222bd581300e60ceabbe6e25a90100e1841fa397502bbc4111",
+   "note": "Grounds: \"not considered endangered […]\".",
+   "rests_on": [
+    "wp:lead/p3/s1"
+   ]
+  },
+  {
+   "bird": "Antigone rubicunda",
+   "fact": "con1b",
+   "kind": "say",
+   "round": "3161",
+   "verdict": "true",
+   "line": "As of 2024 its numbers were judged stable.",
+   "key_sha256": "495d7dca5cf70f05eef022d3e4b01d1183233628502d851d8b07a82f86a925af",
+   "note": "Grounds: \"As of 2024 […].\"",
+   "rests_on": [
+    "wp:Conservation_status/p1/s2"
+   ]
+  },
+  {
+   "bird": "Antigone rubicunda",
+   "fact": "con2",
+   "kind": "say",
+   "round": "3161",
+   "verdict": "true",
+   "line": "Among the suspected chief dangers, mainly in the south of its range: lost habitat, drained wetlands, power lines to crash into, invading species and the taking of eggs. Wind farms are a newer threat.",
+   "key_sha256": "7119921ce6042248f9063cbe5d965540bf8562ffe38da7aabb7aee6b5cf961cf",
+   "note": "The grounds give \"suspected chief threats … particularly in the […]\": habitat destruction, drainage of wetlands […]. They also say \"Wind farms are […]\". \"Mainly\" for \"particularly\" is a close paraphrase, and dropping burning and grazing is only an omission.",
+   "rests_on": [
+    "wp:Conservation_status/p2/s1",
+    "wp:Conservation_status/p2/s3"
+   ]
+  },
+  {
+   "bird": "Antigone rubicunda",
+   "fact": "con2b",
+   "kind": "say",
+   "round": "3161",
+   "verdict": "true",
+   "line": "Australia’s national law for the protection of nature does not list the brolga as threatened. A law of the state of Victoria does.",
+   "key_sha256": "b4648af2789fa251b0321e273cb45a7c02fac91b4351b851e1e41929855c82c7",
+   "note": "The grounds say \"not listed as […]\" and \"listed as threatened […])\".",
+   "rests_on": [
+    "wp:Conservation_status/p1/s3",
+    "wp:Conservation_status/p1/s4",
+    "wp:Conservation_status/p1/s5"
+   ]
+  },
+  {
+   "bird": "Antigone rubicunda",
+   "fact": "ff1",
+   "kind": "say",
+   "round": "3161",
+   "verdict": "true",
+   "line": "In a salt marsh a brolga may drink the salty water. Glands close to its eyes let it get rid of the extra salt.",
+   "key_sha256": "e8e977712d7a1c3ce572f5b26bf5ed36fbe336a88e836c6da3f9a0e397756756",
+   "note": "The grounds say \"In saltwater marshes […]\". The line keeps the hedge \"may\".",
+   "rests_on": [
+    "wp:Diet/p1/s5"
+   ]
+  },
+  {
+   "bird": "Antigone rubicunda",
+   "fact": "ff2",
+   "kind": "say",
+   "round": "3161",
+   "verdict": "true",
+   "line": "Since 1977 Queensland’s coat of arms has shown a brolga. The state formally named it its bird emblem in 1986.",
+   "key_sha256": "6258553b2bcf10a6e734894824a8a46d61c2a75831ed232b887dff8fc4861131",
+   "note": "The grounds say \"featured on the […]\".",
+   "rests_on": [
+    "wp:lead/p3/s2"
+   ]
+  },
+  {
+   "bird": "Antigone rubicunda",
+   "fact": "ff3",
+   "kind": "say",
+   "round": "3161",
+   "verdict": "true",
+   "line": "An 1865 book tells of a wild pair that joined a tame pair at a house, fed from the owner’s hand and even followed the tame birds into the kitchen.",
+   "key_sha256": "e3ea9c51e4b9fd286389b89d8bdbbfa7641f129592cfdad00ed8f188cc1cb608",
+   "note": "Gould's 1865 Handbook tells of a wild pair that came \"to settle and feed near the house\" of a domesticated pair. They went on to \"feed from his hand, and even to follow the domesticated birds into the kitchen\". The source kind and the year match.",
+   "rests_on": [
+    "food1"
+   ]
+  },
+  {
+   "bird": "Antigone rubicunda",
+   "fact": "ff3b",
+   "kind": "say",
+   "round": "3161",
+   "verdict": "true",
+   "line": "A servant tore feathers from one, and the wild pair flew off. For days they came back to circle overhead; then the tame pair flew away too, and never returned.",
+   "key_sha256": "8cfb785c921a5c80f13864d21ff0c500e6bffef7fea691872cab14c4d4da6d9c",
+   "note": "The book tells of \"a servant … tearing a handful of feathers from its back\" and of the pair \"darting forth\". It then says \"for several days did they return and perform the same evolutions without alighting\", and that the tame birds \"also winged their way … and never returned\".",
+   "rests_on": [
+    "food1"
+   ]
+  },
+  {
+   "bird": "Antigone rubicunda",
+   "fact": "nam1",
+   "kind": "say",
+   "round": "3161",
+   "verdict": "true",
+   "line": "“Brolga” is a popular name from the Gamilaraay word burralga. It was made the bird’s official name in 1926 by a union of ornithologists.",
+   "key_sha256": "fff3c63224b45e9e68552cd7bb44fef78848e46d7e2ae8478309b31f318266ea",
+   "note": "The grounds say \"The Royal Australasian […]\".",
+   "rests_on": [
+    "wp:Taxonomy/p1/s6"
+   ]
+  },
+  {
+   "bird": "Antigone rubicunda",
+   "fact": "nam2",
+   "kind": "say",
+   "round": "3161",
+   "verdict": "true",
+   "line": "Its old name was “native companion”. The name Australian crane was coined in 1865 by John Gould, a well-known ornithologist.",
+   "key_sha256": "b999e96dacdf1fa5a873e1cdffae819a88cb76259fe5c6f3b509d7805cd0a475",
+   "note": "The grounds say \"formerly known as […]\" and \"Australian crane, a […]\".",
+   "rests_on": [
+    "wp:lead/p1/s1",
+    "wp:lead/p1/s2"
+   ]
+  },
+  {
+   "bird": "Antigone rubicunda",
+   "fact": "nam2b",
+   "kind": "say",
+   "round": "3161",
+   "verdict": "true",
+   "line": "An 1865 book of Gould’s heads its account with both: “Australian Crane” and “Native Companion of the Colonists”, under the scientific name Grus australasianus.",
+   "key_sha256": "f70c444cac84a9be284bdff7e1d70b8a100a7268801a1661434cef715b2a40ba",
+   "note": "Gould's 1865 Handbook, p. 290, heads the account \"GRUS AUSTRALASIANUS, Gould. Australian Crane. Native Companion of the Colonists.\"",
+   "rests_on": [
+    "H:s"
+   ]
+  },
+  {
+   "bird": "Antigone rubicunda",
+   "fact": "note-1",
+   "kind": "note",
+   "round": "3161",
+   "verdict": "true",
+   "line": "A beetle stands for “insects”, a word of an 1865 book’s. “frogs” and “seeds” are Wikipedia’s words.",
+   "key_sha256": "ab4fb822f1f0fcf89182f73e91860a17c84997ee8a63d23e5b9406d0676fe15c",
+   "note": "\"Insects\" is in Gould's 1865 Handbook (\"Its food consists of insects …\"). \"Frogs\" and \"seeds\" are in the Wikipedia sentence. The beetle picture was judged a stand-in for \"insects\", which the line's \"stands for\" allows.",
+   "rests_on": [
+    "food2",
+    "wp:Diet/p1/s4",
+    "wp:Diet/p1/s4"
+   ]
+  },
+  {
+   "bird": "Antigone rubicunda",
+   "fact": "note-2",
+   "kind": "note",
+   "round": "3161",
+   "verdict": "true",
+   "line": "The book names “from New South Wales on the south to Port Essington on the north”, and the map does not draw it: the two ends of a stretch (“from … to …”): a limit on the south and a limit on the north, not places of their own.",
+   "key_sha256": "b8c3683ab662e7a0d02ccebaab7d3c048da4b74c468af8ce7e85612e94744e7f",
+   "note": "The book's words \"from New South Wales on the south to Port Essington on the north\" mark the two ends of a stretch. They are limits, not places the book says the bird is found.",
+   "rests_on": [
+    "habitat1"
+   ]
+  },
+  {
+   "bird": "Antigone rubicunda",
+   "fact": "note-3",
+   "kind": "note",
+   "round": "3161",
+   "verdict": "true",
+   "line": "The book names “it has not yet been observed in the colony of Swan River”, and the map does not draw it: the book says the bird had not been seen there.",
+   "key_sha256": "efef3c26a4b3a7da46d22521119ceaef6ab6a0c261de2aa12827402594340c2c",
+   "note": "The book says \"it has not yet been observed in the colony of Swan River\", so it is right not to draw it as a place the bird is found.",
+   "rests_on": [
+    "habitat1"
+   ]
+  },
+  {
+   "bird": "Antigone rubicunda",
+   "fact": "note-4",
+   "kind": "note",
+   "round": "3161",
+   "verdict": "true",
+   "line": "The book names “it does not inhabit Tasmania”, and the map does not draw it: the book says the bird does not live there.",
+   "key_sha256": "51f90d35de8177ae3a59a8dd902d707e60ebbb911da1555e0b09fc56d14853d0",
+   "note": "The book says \"it does not inhabit Tasmania\", which the note renders as the bird not living there.",
+   "rests_on": [
+    "habitat1"
+   ]
+  },
+  {
+   "bird": "Antigone rubicunda",
+   "fact": "note-5",
+   "kind": "note",
+   "round": "3161",
+   "verdict": "true",
+   "line": "The map is filled from a book of 1865 and shows the whole mainland of Australia: more than the first line below names. Southern New Guinea, named in that line, is not drawn.",
+   "key_sha256": "7db6149c60e1821e6b8548475974cb7a34af944d9bfc947cdfbcb06ef37f0bb5",
+   "note": "The book says only \"the greater portion of Australia\", and the map fills \"Australia (main part)\" whole, which is more than that. The page line names \"southern New Guinea\", which the map's fills and picture (9° S to 41° S, only Australia filled) do not draw.",
+   "rests_on": [
+    "habitat1",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s2"
+   ]
+  },
+  {
+   "bird": "Antigone rubicunda",
+   "fact": "map-1",
+   "kind": "map",
+   "round": "3161",
+   "verdict": "false",
+   "line": "On the map the area “Australia (main part)” (a subunit of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “abundantly distributed over the greater portion of Australia”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "7889836e22929e72f96ea8ef8f2d598a17088b3f3ac50f0e84ea5e566100ef68",
+   "note": "The book does say the bird is found over \"the greater portion of Australia\", and a part-only meaning would be no fault. But the same sentence sets apart \"the colony of Swan River\" (\"it has not yet been observed\"), which lies within the mainland that is filled whole, so the area holds a land the book's words set apart.",
+   "rests_on": [
+    "habitat1"
+   ]
+  },
+  {
+   "bird": "Antigone rubicunda",
+   "fact": "status-read-1",
+   "kind": "status",
+   "round": "3161",
+   "verdict": "true",
+   "line": "Wikidata gives this bird the Red List status “least concern” (from the Red List’s edition of 2021). The sentence of Wikipedia’s given as the ground states no other Red List status of the bird, and no newer year for its Red List status: the page need not show it beside Wikidata’s.",
+   "key_sha256": "1420fa7792d21c4f6455c00659e37155b786740af65f140ea271ac7b273f9cd4",
+   "note": "\"not considered endangered […]\" names no IUCN Red List category and no year. It speaks of decline and local plans, not of another Red List status.",
+   "rests_on": [
+    "wp:lead/p3/s1"
+   ]
+  },
+  {
+   "bird": "Antigone rubicunda",
+   "fact": "status-read-2",
+   "kind": "status",
+   "round": "3161",
+   "verdict": "true",
+   "line": "Wikidata gives this bird the Red List status “least concern” (from the Red List’s edition of 2021). The sentence of Wikipedia’s given as the ground states no other Red List status of the bird, and no newer year for its Red List status: the page need not show it beside Wikidata’s.",
+   "key_sha256": "eb718bdf7e4564c84bd5eadaf207c4859ee80e35cfbfdce571eb2c91606eeaa3",
+   "note": "The sentence states the IUCN Red List status \"least concern\", the same as Wikidata's, and gives no year.",
+   "rests_on": [
+    "wp:Conservation_status/p1/s1"
+   ]
+  },
+  {
+   "bird": "Antigone rubicunda",
+   "fact": "status-read-3",
+   "kind": "status",
+   "round": "3161",
+   "verdict": "true",
+   "line": "Wikidata gives this bird the Red List status “least concern” (from the Red List’s edition of 2021). The sentence of Wikipedia’s given as the ground states no other Red List status of the bird, and no newer year for its Red List status: the page need not show it beside Wikidata’s.",
+   "key_sha256": "3e483bb9f0a7c17a2fb25d2f49e97c4b2235e2ea49fae7fbe7d81fe488124ac7",
+   "note": "The \"Environment Protection and […]\" is a national law, not the IUCN Red List.",
+   "rests_on": [
+    "wp:Conservation_status/p1/s3"
+   ]
+  },
+  {
+   "bird": "Antigone rubicunda",
+   "fact": "status-read-4",
+   "kind": "status",
+   "round": "3161",
+   "verdict": "true",
+   "line": "Wikidata gives this bird the Red List status “least concern” (from the Red List’s edition of 2021). The sentence of Wikipedia’s given as the ground states no other Red List status of the bird, and no newer year for its Red List status: the page need not show it beside Wikidata’s.",
+   "key_sha256": "5c4bdc2c8d68df8d506b294ca2526b3f8c5f53bfde4f8fdc7a205280a6367243",
+   "note": "\"conservation status varies […]\" speaks of state listings, not of a Red List status.",
+   "rests_on": [
+    "wp:Conservation_status/p1/s4"
+   ]
+  },
+  {
+   "bird": "Antigone rubicunda",
+   "fact": "status-read-5",
+   "kind": "status",
+   "round": "3161",
+   "verdict": "true",
+   "line": "Wikidata gives this bird the Red List status “least concern” (from the Red List’s edition of 2021). The sentence of Wikipedia’s given as the ground states no other Red List status of the bird, and no newer year for its Red List status: the page need not show it beside Wikidata’s.",
+   "key_sha256": "5b422af9405deb65eabad3bd566773851de7009114cf53c0170184feb8c9fb39",
+   "note": "\"listed as threatened […])\" is a state law's listing, not a Red List status.",
+   "rests_on": [
+    "wp:Conservation_status/p1/s5"
+   ]
+  },
+  {
+   "bird": "Antigone rubicunda",
+   "fact": "status-read-6",
+   "kind": "status",
+   "round": "3161",
+   "verdict": "true",
+   "line": "Wikidata gives this bird the Red List status “least concern” (from the Red List’s edition of 2021). The sentence of Wikipedia’s given as the ground states no other Red List status of the bird, and no newer year for its Red List status: the page need not show it beside Wikidata’s.",
+   "key_sha256": "5d5e6b1ea38d9c2504c5d1dccb550b3ec9d765e02c74313934b400f73d1ddf20",
+   "note": "The sentence gives only a listing as vulnerable on the 2007 advisory list for Victoria. That is a state list, not a Red List status, so it states no other Red List status and no newer year.",
+   "rests_on": [
+    "wp:Conservation_status/p1/s7"
+   ]
+  },
+  {
+   "bird": "Antigone rubicunda",
+   "fact": "label-1",
+   "kind": "label",
+   "round": "3161",
+   "verdict": "true",
+   "line": "The dancing crane",
+   "key_sha256": "0106b65640eca70427eb1b6a98d8c065291cf236390c1085be59cd545a27f978",
+   "note": "The grounds say it is 'a bird […]' and is 'well known for […]', so 'The dancing crane' claims nothing more.",
+   "rests_on": [
+    "wp:lead/p1/s1",
+    "wp:Mating_and_breeding/p2/s1",
+    "wp:Mating_and_breeding/p2/s2",
+    "wp:Mating_and_breeding/p2/s3",
+    "wp:Mating_and_breeding/p2/s4",
+    "wp:Description/p1/s12",
+    "wp:Description/p1/s12"
+   ]
+  },
+  {
+   "bird": "Antigone rubicunda",
+   "fact": "label-2",
+   "kind": "label",
+   "round": "3161",
+   "verdict": "true",
+   "line": "Total length, in an 1865 book",
+   "key_sha256": "63b39ecb1c7bb2d6247dc41ff22626842d4ec8abb6af124284a01353fb9abf46",
+   "note": "Gould's Handbook of 1865 gives 'Total length 48 inches', which is 121.9 cm. The kind of source and the year are right.",
+   "rests_on": [
+    "number1"
+   ]
+  },
+  {
+   "bird": "Antigone rubicunda",
+   "fact": "label-3",
+   "kind": "label",
+   "round": "3161",
+   "verdict": "true",
+   "line": "Size and look",
+   "key_sha256": "47760ac175003305ad1455fd9e215029775afac04f47fe886a3e9d4fdb4e54ea",
+   "note": "What stands under it is mass, weight range, length, plumage ('mainly grey, with […]… orange-red band') and 'heaviest flying bird […]'. All of these are size and look.",
+   "rests_on": [
+    "wp:Description/p1/s13",
+    "wp:Description/p1/s13",
+    "wp:Description/p1/s14",
+    "number1",
+    "wp:lead/p2/s3",
+    "wp:Description/p1/s16"
+   ]
+  },
+  {
+   "bird": "Antigone rubicunda",
+   "fact": "label-4",
+   "kind": "label",
+   "round": "3161",
+   "verdict": "true",
+   "line": "An 1865 book tells of flocks",
+   "key_sha256": "1c752dfc099a3c59adc665a16868e36692fdae3b2f8b08d722b5bcb74f4e754f",
+   "note": "Gould's 1865 Handbook says 'at others in flocks of from thirty to forty in number', so the book does tell of flocks.",
+   "rests_on": [
+    "voice1"
+   ]
+  },
+  {
+   "bird": "Antigone rubicunda",
+   "fact": "label-5",
+   "kind": "label",
+   "round": "3161",
+   "verdict": "true",
+   "line": "On the game card, the nest is:",
+   "key_sha256": "19f3a8ba3a7a2b020a456259400214430df6aa798abd50db80fc9d96e3c66471",
+   "note": "The game card prints 'nest: ground'.",
+   "rests_on": [
+    "card:nest"
+   ]
+  },
+  {
+   "bird": "Antigone rubicunda",
+   "fact": "label-6",
+   "kind": "label",
+   "round": "3161",
+   "verdict": "true",
+   "line": "Behaviour and voice",
+   "key_sha256": "99f1c068db3b41e0d6935c2ea3ed88e6b4d6a2a71a88df070409f8f19d25e09f",
+   "note": "Under it stand pair bonding, synchronous trumpeting calls, flight, Gould's 1865 'hoarse croaking cry', and chicks hiding while the parents […]'. All of these are behaviour or voice.",
+   "rests_on": [
+    "wp:Mating_and_breeding/p1/s1",
+    "wp:Mating_and_breeding/p1/s2",
+    "wp:Mating_and_breeding/p1/s3",
+    "wp:Mating_and_breeding/p1/s4",
+    "wp:Mating_and_breeding/p1/s5",
+    "wp:Ecology_and_behaviour/p2/s1",
+    "wp:Ecology_and_behaviour/p2/s2",
+    "voice2",
+    "wp:Mating_and_breeding/p4/s10",
+    "wp:Mating_and_breeding/p4/s11"
+   ]
+  },
+  {
+   "bird": "Antigone rubicunda",
+   "fact": "which",
+   "kind": "say",
+   "round": "3162",
+   "verdict": "false",
+   "line": "Queensland is filled whole, though its sentence speaks of the north-east of the state. Victoria is filled as the southern end of the range. Of Australia, only the five states that the sentences name are filled.",
+   "key_sha256": "9a27aee3d14b1d56ecd5f5ba1fa7d5db1c8720b294422d1c0d4489b98ba7ae75",
+   "note": "The sentences name six areas, not five: the subspecies sentence also names Western Australia ('argentea found in […] grounds also call one of the five 'Northern Territory', not a state, so 'the five states' does not hold.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Taxonomy/p4/s1"
+   ]
+  },
+  {
+   "bird": "Antigone rubicunda",
+   "fact": "rng1",
+   "kind": "say",
+   "round": "3162",
+   "verdict": "true",
+   "line": "Brolgas are found widely, often in plenty, across Australia’s north and north-east, above all in north-east Queensland; they are common south to Victoria. Southern New Guinea has them too. As rare vagrants they reach New Zealand and the north of Western Australia.",
+   "key_sha256": "6b14495b1660ef60b041f89c3a04638832063104a5de78dd8d98d6db55d434ed",
+   "note": "Each part matches the grounds: 'widespread and often […]'.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s2"
+   ]
+  },
+  {
+   "bird": "Antigone rubicunda",
+   "fact": "rngb",
+   "kind": "say",
+   "round": "3162",
+   "verdict": "true",
+   "line": "An 1865 book found it abundant over the greater portion of Australia, from New South Wales in the south to Port Essington in the north, but not yet seen in the colony of Swan River, and absent from Tasmania.",
+   "key_sha256": "6af4ccc832152c19057c970701f0915aa6e8b7b5ac13f86c96604fa01e242536",
+   "note": "Gould's Handbook, 1865, matches 'An 1865 book'. The line follows 'abundantly distributed over the greater portion of Australia from New South Wales on the south to Port Essington on the north', 'not yet been observed in the colony of Swan River' and 'does not inhabit Tasmania'.",
+   "rests_on": [
+    "habitat1"
+   ]
+  },
+  {
+   "bird": "Antigone rubicunda",
+   "fact": "note-2",
+   "kind": "note",
+   "round": "3162",
+   "verdict": "false",
+   "line": "The map is filled only for sentences of Wikipedia’s, and Australia only in the five states they name. Western Australia stays plain: one sentence names it for a suspected subspecies, but the first line below has the bird in its north only as a rare vagrant. Southern New Guinea, named in that line, is not drawn, and New Zealand is not filled.",
+   "key_sha256": "71ab226a75fd50de0a3b6d5b854ab2a65bfd296075a18870878e2870bcf12c87",
+   "note": "'Australia only in the five states they name' is wrong: the sentences also name Western Australia, as the note itself admits, and the Northern Territory is not a state. The rest holds: Western Australia's north is a rare-vagrant place in the line below, and New Guinea and New Zealand are not filled.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Taxonomy/p4/s1",
+    "wp:Taxonomy/p4/s1",
+    "wp:Taxonomy/p4/s1",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s2"
+   ]
+  },
+  {
+   "bird": "Antigone rubicunda",
+   "fact": "map-1",
+   "kind": "map",
+   "round": "3162",
+   "verdict": "doubt",
+   "line": "On the map the area “Queensland” is filled and listed under “Lives”, for these words of Wikipedia’s: “Queensland”. The page fills it by this clause of its rule: the sentence names a part of the land; a part fills the land whole, as a book’s part does.",
+   "key_sha256": "697fd9bf25bd6c3921d5b2a1607467ff909982e6602a6dbccb05ccaef0df3720",
+   "note": "The given sentence names only 'north-east Queensland', a part of the state. The part-fills-whole clause is a rule for books, so it is unclear that these words carry a fill of all Queensland.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s1"
+   ]
+  },
+  {
+   "bird": "Antigone rubicunda",
+   "fact": "map-2",
+   "kind": "map",
+   "round": "3162",
+   "verdict": "true",
+   "line": "On the map the area “Victoria” is filled and listed under “Lives”, for these words of Wikipedia’s: “Victoria”. The page fills it by this clause of its rule: the sentence names the land as an end of the bird’s range, and on the map it joins the other fills.",
+   "key_sha256": "27cf7ef30020995ecb072a6032c2f41341260373d53c0163a6868a2f5124d675",
+   "note": "'are common as […]' says the bird is common in Victoria, at the southern end of its range, which carries 'Lives'.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s1"
+   ]
+  },
+  {
+   "bird": "Antigone rubicunda",
+   "fact": "map-3",
+   "kind": "map",
+   "round": "3162",
+   "verdict": "true",
+   "line": "On the map the area “Northern Territory” is filled and listed under “Lives”, for these words of Wikipedia’s: “Northern Territory”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "280054f0f07a40922db87cd7813734831e2765863a1d2e8131cabc01b510b33e",
+   "note": "The sentence says 'A. r. argentea […] ... the Northern Territory'. 'suspected' hedges the split into subspecies, not where the birds occur, so it carries 'Lives'.",
+   "rests_on": [
+    "wp:Taxonomy/p4/s1"
+   ]
+  },
+  {
+   "bird": "Antigone rubicunda",
+   "fact": "map-4",
+   "kind": "map",
+   "round": "3162",
+   "verdict": "true",
+   "line": "On the map the area “New South Wales” is filled and listed under “Lives”, for these words of Wikipedia’s: “New South Wales”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "755e1e8452d9cd61ff07e7c64a6b8cb03769b6f093c788d4b397033abee8366b",
+   "note": "The sentence says 'A. r. rubicunda […] South Wales'. The hedge 'suspected' is on the subspecies, not on the range.",
+   "rests_on": [
+    "wp:Taxonomy/p4/s1"
+   ]
+  },
+  {
+   "bird": "Antigone rubicunda",
+   "fact": "map-5",
+   "kind": "map",
+   "round": "3162",
+   "verdict": "true",
+   "line": "On the map the area “South Australia” is filled and listed under “Lives”, for these words of Wikipedia’s: “South Australia”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "aadf8aad6a794647f6d368265f6c59f0e43e7291b751637f11312d11b0052413",
+   "note": "The sentence says 'A. r. rubicunda […] ... South Australia'. The hedge 'suspected' is on the subspecies, not on the range.",
+   "rests_on": [
+    "wp:Taxonomy/p4/s1"
+   ]
+  },
+  {
+   "bird": "Antigone rubicunda",
+   "fact": "which",
+   "kind": "say",
+   "round": "3163",
+   "verdict": "doubt",
+   "line": "Victoria is filled whole: its sentence names it as the southern end of the range. Australia is filled only in the five parts listed here, not as a whole.",
+   "key_sha256": "f62d173d116d77d4f6e9d488adb7fbe19f08630f8374c2c91707453138852935",
+   "note": "The grounds say only that brolgas \"are common as […]\". That is a southern limit of where they are common, not plainly the southern end of the range, and a limit word does not clearly carry a whole-area fill. The five filled parts do match the legend.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p4/s1",
+    "wp:Taxonomy/p4/s1"
+   ]
+  },
+  {
+   "bird": "Antigone rubicunda",
+   "fact": "note-2",
+   "kind": "note",
+   "round": "3163",
+   "verdict": "doubt",
+   "line": "The map is filled only for sentences of Wikipedia’s, and Australia only in the five parts the legend lists. Western Australia stays plain: one sentence names it for a suspected subspecies, but the first line below has the bird in its north only as a rare vagrant. Southern New Guinea, named in that line, is not drawn, and New Zealand is not filled.",
+   "key_sha256": "45d5c161e1c78434706110bb09eb830b25d0cb2ad3965aed88ad8b676982e5a1",
+   "note": "\"As rare vagrants in ... the northern part […]\" carries the vagrant point, but \"only\" sits against the subspecies sentence (\"argentea found in […]\"). That same hedged sentence is the ground for filling Northern Territory, New South Wales and South Australia. The grounds give the picture's extent (to 9° S) but do not say whether southern New Guinea is drawn.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p4/s1",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Taxonomy/p4/s1",
+    "wp:Taxonomy/p4/s1",
+    "wp:Taxonomy/p4/s1",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s2"
+   ]
+  },
+  {
+   "bird": "Antigone rubicunda",
+   "fact": "map-1",
+   "kind": "map",
+   "round": "3163",
+   "verdict": "true",
+   "line": "On the map the area “Queensland” is filled and listed under “Lives”, for these words of Wikipedia’s: “Queensland”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "982e2713b3fb379efab07f48f33e2263b24f1630754867a0f05c994a7d111efd",
+   "note": "\"Queensland has the […]\" names Queensland as a place where the bird lives, with no hedge on the land itself.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p4/s1"
+   ]
+  },
+  {
+   "bird": "Antigone rubicunda",
+   "fact": "which",
+   "kind": "say",
+   "round": "3164",
+   "verdict": "true",
+   "line": "Victoria is filled whole: its sentence has the bird common that far south. Australia is filled only in the five parts the legend lists, not as a whole.",
+   "key_sha256": "edab29d27ccac3b49a9fbb21298e09fa4a820ba56d9a28552a9ca8e7a91b9782",
+   "note": "\"Common as far […]\" carries the bird living in Victoria, and the subspecies sentence also has A. r. rubicunda […] ... Victoria\". The legend and map list exactly Queensland, Victoria, Northern Territory, New South Wales and South Australia, so Australia is filled only in those five parts.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p4/s1",
+    "wp:Taxonomy/p4/s1"
+   ]
+  },
+  {
+   "bird": "Antigone rubicunda",
+   "fact": "note-2",
+   "kind": "note",
+   "round": "3164",
+   "verdict": "true",
+   "line": "The map is filled only for sentences of Wikipedia’s, and Australia only in the five parts the legend lists. Western Australia is left plain, though one sentence names it too: the first line below has the bird in its north as a rare vagrant. Southern New Guinea and New Zealand, both named in that line, are not filled.",
+   "key_sha256": "5da40adbdd17a30960bc26b974eadf8c4e8e536eafc1600c5ee11ca35e5ec739",
+   "note": "\"As rare vagrants […]\" matches the first line below, and the map fills only the five listed parts, leaving out Western Australia, New Guinea and New Zealand. The subspecies sentence also names Western Australia (\"argentea found in […]\"), but the note's \"one sentence\" does not claim it is the only one.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p4/s1",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Taxonomy/p4/s1",
+    "wp:Taxonomy/p4/s1",
+    "wp:Taxonomy/p4/s1",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s2"
+   ]
+  },
+  {
+   "bird": "Antigone rubicunda",
+   "fact": "note-1",
+   "kind": "note",
+   "round": "3167",
+   "verdict": "true",
+   "line": "A beetle stands for “insects”, a word of an 1865 book’s. “frogs” and “seeds” are Wikipedia’s words.",
+   "key_sha256": "ab6e35097158efd77204d91cc6859de40ec77ebccfd25dbc24e34077ac6a8c71",
+   "note": "Gould's 1865 Handbook says \"Its food consists of insects\", and the Wikipedia sentence lists \"seeds\" and \"frogs\". The beetle picture is a stand-in for insects, and the line says only that it \"stands for\" them.",
+   "rests_on": [
+    "food2",
+    "wp:Diet/p1/s4",
+    "wp:Diet/p1/s4"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,1386 @@
+{
+ "schema": "bird-side/1",
+ "scientific": "Pavo cristatus",
+ "common": "Indian Peafowl",
+ "card": {
+  "id": 403,
+  "common": "Indian Peafowl",
+  "set": "asia",
+  "points": 7.0,
+  "wingspan_cm": 145,
+  "egg_limit": 3.0,
+  "nest": "ground",
+  "habitats": [
+   "forest",
+   "grassland",
+   "wetland"
+  ],
+  "food": {
+   "invertebrate": 1,
+   "seed": 1,
+   "wild": 1
+  },
+  "food_or": false,
+  "food_alt": false,
+  "continents": [
+   "Asia",
+   "Oceania"
+  ],
+  "fact_line": "This bird was designated the national bird of India in 1963.",
+  "power": "All players draw 2 [card] from the deck. You draw 1 additional [card].",
+  "color": "white",
+  "predator": false,
+  "from": "the site’s repository (github.com/navarog/wingsearch), src/assets/data/master.json at commit a9ccdc7 of its master branch (4 Dec 2026, 18:32 UTC)"
+ },
+ "names": [],
+ "headings": [
+  {
+   "id": "s",
+   "volume": "legge1880-2",
+   "leaf": 109,
+   "page": "731",
+   "lines": [
+    [
+     109,
+     20
+    ],
+    [
+     109,
+     21
+    ]
+   ],
+   "parts": [
+    {
+     "leaf": 109,
+     "page": "731",
+     "text_layer": "PAVO CRISTATUS. (THE PEACOCK.)",
+     "text": "PAVO CRISTATUS. (THE PEACOCK.)",
+     "differences": []
+    }
+   ],
+   "level": "species",
+   "speaks_of": "“The Peacock”, Pavo cristatus: the card’s bird under the name it has today",
+   "scan": "https://archive.org/details/historyofbirdsof02legg/page/n108/mode/1up",
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  }
+ ],
+ "items": [
+  {
+   "id": "size2",
+   "kind": "quotation",
+   "volume": "legge1880-2",
+   "leaf": 110,
+   "page": "732",
+   "lines": [
+    [
+     110,
+     3
+    ],
+    [
+     110,
+     3
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 110,
+     "page": "732",
+     "text_layer": "The “ train” in a fine specimen in the national collection, British gallery, measures about 4 feet 9 inches.",
+     "text": "The “ train” in a fine specimen in the national collection, British gallery, measures about 4 feet 9 inches.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/historyofbirdsof02legg/page/n109/mode/1up",
+   "scans": [
+    "https://archive.org/details/historyofbirdsof02legg/page/n109/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "range1",
+   "kind": "quotation",
+   "volume": "legge1880-2",
+   "leaf": 110,
+   "page": "732",
+   "lines": [
+    [
+     110,
+     40
+    ],
+    [
+     110,
+     40
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 110,
+     "page": "732",
+     "text_layer": "Distribution —The Peacock is essentially a bird of the dry districts of Ceylon.",
+     "text": "Distribution.—The Peacock is essentially a bird of the dry districts of Ceylon.",
+     "differences": [
+      {
+       "text_layer": "Distribution —The",
+       "scan": "Distribution.—The"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/historyofbirdsof02legg/page/n109/mode/1up",
+   "scans": [
+    "https://archive.org/details/historyofbirdsof02legg/page/n109/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "habitat4",
+   "kind": "quotation",
+   "volume": "legge1880-2",
+   "leaf": 111,
+   "page": "733",
+   "lines": [
+    [
+     111,
+     9
+    ],
+    [
+     111,
+     10
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 111,
+     "page": "733",
+     "text_layer": "Jerdon tells us that the Peafowl inhabits the whole of India proper; but it appears to be local in its distribution, keeping to forest and well-wooded districts.",
+     "text": "Jerdon tells us that the Peafowl inhabits the whole of India proper; but it appears to be local in its distribution, keeping to forest and well-wooded districts.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/historyofbirdsof02legg/page/n110/mode/1up",
+   "scans": [
+    "https://archive.org/details/historyofbirdsof02legg/page/n110/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "size5",
+   "kind": "quotation",
+   "volume": "legge1880-2",
+   "leaf": 111,
+   "page": "733",
+   "lines": [
+    [
+     111,
+     10
+    ],
+    [
+     111,
+     11
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 111,
+     "page": "733",
+     "text_layer": "According to him it ascends the Nilghiri and other South-Indian ranges to an altitude of 6000 feet, but not the Himalayas above 2000 feet.",
+     "text": "According to him it ascends the Nilghiri and other South-Indian ranges to an altitude of 6000 feet, but not the Himalayas above 2000 feet.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/historyofbirdsof02legg/page/n110/mode/1up",
+   "scans": [
+    "https://archive.org/details/historyofbirdsof02legg/page/n110/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "range9",
+   "kind": "quotation",
+   "volume": "legge1880-2",
+   "leaf": 111,
+   "page": "733",
+   "lines": [
+    [
+     111,
+     18
+    ],
+    [
+     111,
+     20
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 111,
+     "page": "733",
+     "text_layer": "In the north-west of the empire it is found everywhere in Rajputana and Guzerat where there is cover, for it is held sacred and protected by the natives.",
+     "text": "In the north-west of the empire it is found everywhere in Rajputana and Guzerat where there is cover, for it is held sacred and protected by the natives.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/historyofbirdsof02legg/page/n110/mode/1up",
+   "scans": [
+    "https://archive.org/details/historyofbirdsof02legg/page/n110/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "habits4",
+   "kind": "quotation",
+   "volume": "legge1880-2",
+   "leaf": 111,
+   "page": "733",
+   "lines": [
+    [
+     111,
+     34
+    ],
+    [
+     111,
+     36
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 111,
+     "page": "733",
+     "text_layer": "As an inhabitant of its native wilds it is an extremely wary bird, although, as we have seen, when it is strictly protected and induced thereby to frequent the neighbourhood of villages, it becomes the reverse of shy.",
+     "text": "As an inhabitant of its native wilds it is an extremely wary bird, although, as we have seen, when it is strictly protected and induced thereby to frequent the neighbourhood of villages, it becomes the reverse of shy.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/historyofbirdsof02legg/page/n110/mode/1up",
+   "scans": [
+    "https://archive.org/details/historyofbirdsof02legg/page/n110/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "food2",
+   "kind": "quotation",
+   "volume": "legge1880-2",
+   "leaf": 112,
+   "page": "734",
+   "lines": [
+    [
+     112,
+     1
+    ],
+    [
+     112,
+     3
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 112,
+     "page": "734",
+     "text_layer": "After feeding in forest-districts it is its habit to mount up to the lower limbs of large trees and dry the morning dew from its plumage; and it is a fine sight to see a number of these splendid birds in this elevated position at the edge of a grove.",
+     "text": "After feeding in forest-districts it is its habit to mount up to the lower limbs of large trees and dry the morning dew from its plumage; and it is a fine sight to see a number of these splendid birds in this elevated position at the edge of a grove.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/historyofbirdsof02legg/page/n111/mode/1up",
+   "scans": [
+    "https://archive.org/details/historyofbirdsof02legg/page/n111/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "habitat10",
+   "kind": "quotation",
+   "volume": "legge1880-2",
+   "leaf": 112,
+   "page": "734",
+   "lines": [
+    [
+     112,
+     4
+    ],
+    [
+     112,
+     6
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 112,
+     "page": "734",
+     "text_layer": "Towards evening, I have noticed that they again take to trees, and rest on large limbs, where they can have an outlook on the surrounding thickets and easily apprize themselves of any danger.",
+     "text": "Towards evening, I have noticed that they again take to trees, and rest on large limbs, where they can have an outlook on the surrounding thickets and easily apprize themselves of any danger.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/historyofbirdsof02legg/page/n111/mode/1up",
+   "scans": [
+    "https://archive.org/details/historyofbirdsof02legg/page/n111/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "habitat15",
+   "kind": "quotation",
+   "volume": "legge1880-2",
+   "leaf": 112,
+   "page": "734",
+   "lines": [
+    [
+     112,
+     47
+    ],
+    [
+     112,
+     48
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 112,
+     "page": "734",
+     "text_layer": "Other writers, likewise, tell us that the natives believe tigers always frequent forest where Peacocks abound.",
+     "text": "Other writers, likewise, tell us that the natives believe tigers always frequent forest where Peacocks abound.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/historyofbirdsof02legg/page/n111/mode/1up",
+   "scans": [
+    "https://archive.org/details/historyofbirdsof02legg/page/n111/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "food5",
+   "kind": "quotation",
+   "volume": "legge1880-2",
+   "leaf": 112,
+   "page": "734",
+   "lines": [
+    [
+     112,
+     49
+    ],
+    [
+     112,
+     51
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 112,
+     "page": "734",
+     "text_layer": "In a state of nature the Peacock is chiefly granivorous, feeding on seeds, grain, and buds, but it likewise consumes insects; ma domestic state it is, as we all know, omnivorous, neither fish, flesh, nor fowl, nor any thing that it can get hold of, coming amiss to it.",
+     "text": "In a state of nature the Peacock is chiefly granivorous, feeding on seeds, grain, and buds, but it likewise consumes insects; in a domestic state it is, as we all know, omnivorous, neither fish, flesh, nor fowl, nor any thing that it can get hold of, coming amiss to it.",
+     "differences": [
+      {
+       "text_layer": "ma domestic",
+       "scan": "in a domestic"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/historyofbirdsof02legg/page/n111/mode/1up",
+   "scans": [
+    "https://archive.org/details/historyofbirdsof02legg/page/n111/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "habitat17",
+   "kind": "quotation",
+   "volume": "legge1880-2",
+   "leaf": 113,
+   "page": "735",
+   "lines": [
+    [
+     113,
+     3
+    ],
+    [
+     113,
+     7
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 113,
+     "page": "735",
+     "text_layer": "Notwithstanding the showy manners of a fine Peacock as seen in an English demesne, those who have not seen him in a state of nature during the courting-season can form no idea of his pomp and pride when struttmg about with tail and train erect for the gratification of his partners; and when half a dozen fullplumaged birds are seen occupying a small opening in the forest, holding one of these displays, each vieing with the other in his efforts to exhibit his gorgeous attire",
+     "text": "Notwithstanding the showy manners of a fine Peacock as seen in an English demesne, those who have not seen him in a state of nature during the courting-season can form no idea of his pomp and pride when strutting about with tail and train erect for the gratification of his partners; and when half a dozen full-plumaged birds are seen occupying a small opening in the forest, holding one of these displays, each vieing with the other in his efforts to exhibit his gorgeous attire",
+     "differences": [
+      {
+       "text_layer": "struttmg",
+       "scan": "strutting"
+      },
+      {
+       "text_layer": "fullplumaged",
+       "scan": "full-plumaged"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/historyofbirdsof02legg/page/n112/mode/1up",
+   "scans": [
+    "https://archive.org/details/historyofbirdsof02legg/page/n112/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": true
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 2 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "nest1",
+   "kind": "quotation",
+   "volume": "legge1880-2",
+   "leaf": 113,
+   "page": "735",
+   "lines": [
+    [
+     113,
+     15
+    ],
+    [
+     113,
+     16
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 113,
+     "page": "735",
+     "text_layer": "Aristotle wrote concerning it, and (among other facts of its natural history) stated that it laid twelve eggs.",
+     "text": "Aristotle wrote concerning it, and (among other facts of its natural history) stated that it laid twelve eggs.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/historyofbirdsof02legg/page/n112/mode/1up",
+   "scans": [
+    "https://archive.org/details/historyofbirdsof02legg/page/n112/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "nest2",
+   "kind": "quotation",
+   "volume": "legge1880-2",
+   "leaf": 113,
+   "page": "735",
+   "lines": [
+    [
+     113,
+     23
+    ],
+    [
+     113,
+     24
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 113,
+     "page": "735",
+     "text_layer": "Nidification—In the Hambantota district the Peafowl breeds from January till April; it lays its eggs in a depression in the ground, lined with dry grass and leaves.",
+     "text": "Nidification.—In the Hambantota district the Peafowl breeds from January till April; it lays its eggs in a depression in the ground, lined with dry grass and leaves.",
+     "differences": [
+      {
+       "text_layer": "Nidification—In",
+       "scan": "Nidification.—In"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/historyofbirdsof02legg/page/n112/mode/1up",
+   "scans": [
+    "https://archive.org/details/historyofbirdsof02legg/page/n112/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "size6",
+   "kind": "quotation",
+   "volume": "legge1880-2",
+   "leaf": 113,
+   "page": "735",
+   "lines": [
+    [
+     113,
+     24
+    ],
+    [
+     113,
+     25
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 113,
+     "page": "735",
+     "text_layer": "Two eggs which I have from this part of the island measure 2°66 and 2°74 inches in length, by 2:1 and 2°28 in breadth respectively.",
+     "text": "Two eggs which I have from this part of the island measure 2·66 and 2·74 inches in length, by 2·1 and 2·28 in breadth respectively.",
+     "differences": [
+      {
+       "text_layer": "2°66 and 2°74",
+       "scan": "2·66 and 2·74"
+      },
+      {
+       "text_layer": "2:1 and 2°28",
+       "scan": "2·1 and 2·28"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/historyofbirdsof02legg/page/n112/mode/1up",
+   "scans": [
+    "https://archive.org/details/historyofbirdsof02legg/page/n112/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 2 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "size7",
+   "kind": "quotation",
+   "volume": "legge1880-2",
+   "leaf": 113,
+   "page": "735",
+   "lines": [
+    [
+     113,
+     34
+    ],
+    [
+     113,
+     34
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 113,
+     "page": "735",
+     "text_layer": "The average size of forty eggs measured by Mr. Hume is 2°74 by 2-05 inches.",
+     "text": "The average size of forty eggs measured by Mr. Hume is 2·74 by 2·05 inches.",
+     "differences": [
+      {
+       "text_layer": "2°74 by 2-05",
+       "scan": "2·74 by 2·05"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/historyofbirdsof02legg/page/n112/mode/1up",
+   "scans": [
+    "https://archive.org/details/historyofbirdsof02legg/page/n112/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "name6",
+   "kind": "quotation",
+   "volume": "legge1880-2",
+   "leaf": 109,
+   "page": "731",
+   "lines": [
+    [
+     109,
+     30
+    ],
+    [
+     109,
+     32
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 109,
+     "page": "731",
+     "text_layer": "Le Paon (male), La Paonne (fem.), Buff. Pl. Enl. 433, 434; Peafowl. Mor, Mohr, also Manjur, Hind.; Nimili, Telugu; Myl, Tam.; Mabja, Bhotias; Mong-yung, Lepchas; Mayal, Dutch in Ceylon; Pavaan, Portuguese in Ceylon; Miyil, Tamils.",
+     "text": "Le Paon (male), La Paonne (fem.), Buff. Pl. Enl. 433, 434; Peafowl. Mor, Mohr, also Manjur, Hind.; Nimili, Telugu; Myl, Tam.; Mabja, Bhotias; Mong-yung, Lepchas; Mayal, Dutch in Ceylon; Pavaan, Portuguese in Ceylon; Miyil, Tamils.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/historyofbirdsof02legg/page/n108/mode/1up",
+   "scans": [
+    "https://archive.org/details/historyofbirdsof02legg/page/n108/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "name7",
+   "kind": "quotation",
+   "volume": "legge1880-2",
+   "leaf": 109,
+   "page": "731",
+   "lines": [
+    [
+     109,
+     33
+    ],
+    [
+     109,
+     33
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 109,
+     "page": "731",
+     "text_layer": "Monara, Sinhalese (Layard).",
+     "text": "Monara, Sinhalese (Layard).",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/historyofbirdsof02legg/page/n108/mode/1up",
+   "scans": [
+    "https://archive.org/details/historyofbirdsof02legg/page/n108/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "size8",
+   "kind": "quotation",
+   "volume": "legge1880-2",
+   "leaf": 110,
+   "page": "732",
+   "lines": [
+    [
+     110,
+     1
+    ],
+    [
+     110,
+     2
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 110,
+     "page": "732",
+     "text_layer": "Adult male. Length to end of tail 45:0 to 50-0 inches} wing 18-0 to 22:0; tail about 24-0 inches, “ train” (in old birds) 4 to 5 feet; tarsus 5:5 to 6-0 inches; middle toe 2-9; hind claw 0:5; bill to gape 2:0.",
+     "text": "Adult male. Length to end of tail 45·0 to 50·0 inches; wing 18·0 to 22·0; tail about 24·0 inches, “ train” (in old birds) 4 to 5 feet; tarsus 5·5 to 6·0 inches; middle toe 2·9; hind claw 0·5; bill to gape 2·0.",
+     "differences": [
+      {
+       "text_layer": "45:0 to 50-0 inches}",
+       "scan": "45·0 to 50·0 inches;"
+      },
+      {
+       "text_layer": "18-0 to 22:0",
+       "scan": "18·0 to 22·0"
+      },
+      {
+       "text_layer": "24-0",
+       "scan": "24·0"
+      },
+      {
+       "text_layer": "5:5 to 6-0",
+       "scan": "5·5 to 6·0"
+      },
+      {
+       "text_layer": "toe 2-9",
+       "scan": "toe 2·9"
+      },
+      {
+       "text_layer": "claw 0:5",
+       "scan": "claw 0·5"
+      },
+      {
+       "text_layer": "gape 2:0",
+       "scan": "gape 2·0"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/historyofbirdsof02legg/page/n109/mode/1up",
+   "scans": [
+    "https://archive.org/details/historyofbirdsof02legg/page/n109/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 7 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  }
+ ],
+ "page": {
+  "new_layout": {
+   "all": {
+    "items": [
+     "size2",
+     "range1",
+     "habitat4",
+     "size5",
+     "range9",
+     "habits4",
+     "food2",
+     "habitat10",
+     "habitat15",
+     "food5",
+     "habitat17",
+     "nest1",
+     "nest2",
+     "size6",
+     "size7",
+     "name6",
+     "name7",
+     "size8"
+    ]
+   }
+  }
+ },
+ "left_out": [],
+ "dropped": [
+  {
+   "item": "name1",
+   "leaf": 109,
+   "parts": [
+    "Nat. i. p. 267 (1766); Blyth, Cat."
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "name2",
+   "leaf": 109,
+   "parts": [
+    [
+     "B. p. 239 (1849);",
+     "Ann. & Mag."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "name3",
+   "leaf": 109,
+   "parts": [
+    [
+     "Hist. 1854, xiv.",
+     "879; Holdsw."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "name4",
+   "leaf": 109,
+   "parts": [
+    [
+     "Feath. 1873, p.",
+     "Hume, Str."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "name5",
+   "leaf": 109,
+   "parts": [
+    [
+     "Feath. 1876, p.",
+     "vii. p. 220."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "size3",
+   "leaf": 110,
+   "parts": [
+    [
+     "Crown and in",
+     "abdomen white."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "size4",
+   "leaf": 110,
+   "parts": [
+    [
+     "The crest reaches",
+     "are webbed."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "range2",
+   "leaf": 110,
+   "parts": [
+    [
+     "It is comparatively",
+     "leaving Tangalla."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "range3",
+   "leaf": 110,
+   "parts": [
+    [
+     "In the Hambantota,",
+     "Wellaway Korale."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "habitat1",
+   "leaf": 110,
+   "parts": [
+    [
+     "It is tolerably numerous",
+     "that district."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "habitat2",
+   "leaf": 110,
+   "parts": [
+    [
+     "Northward of this",
+     "Vellai-Plains district."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "habits1",
+   "leaf": 110,
+   "parts": [
+    [
+     "Round Tamblegam Bay,",
+     "a flock."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "range4",
+   "leaf": 110,
+   "parts": [
+    [
+     "Immediately to the",
+     "the town."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "habitat3",
+   "leaf": 110,
+   "parts": [
+    "But",
+    {
+     "leaf": 111,
+     "p": [
+      "beyond Tirai, as",
+      "the Vanni."
+     ],
+     "joins": "continues"
+    }
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "range5",
+   "leaf": 111,
+   "parts": [
+    [
+     "On the opposite",
+     "certain localities."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "range6",
+   "leaf": 111,
+   "parts": [
+    [
+     "It is found,",
+     "hills themselves."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "voice1",
+   "leaf": 111,
+   "parts": [
+    [
+     "It is somewhat",
+     "harbour it."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "range7",
+   "leaf": 111,
+   "parts": [
+    [
+     "Mr. Ball found",
+     "from molestation."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "range8",
+   "leaf": 111,
+   "parts": [
+    [
+     "Feath. 1878, vol.",
+     "and Jaipur."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "voice2",
+   "leaf": 111,
+   "parts": [
+    "Mr. Hume notes it from Raipur in the Central Provinces."
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "habits2",
+   "leaf": 111,
+   "parts": [
+    [
+     "Aboo, and remarks",
+     "its habits."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "range10",
+   "leaf": 111,
+   "parts": [
+    [
+     "Davidson and Wender",
+     "the Rey."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "voice3",
+   "leaf": 111,
+   "parts": [
+    [
+     "Dr. Fairbank, in",
+     "hillsin Travancore."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "habitat5",
+   "leaf": 111,
+   "parts": [
+    [
+     "Anderson, Marshall, and",
+     "that region."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "habits3",
+   "leaf": 111,
+   "parts": [
+    [
+     "The habits of",
+     "that head."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "food1",
+   "leaf": 111,
+   "parts": [
+    [
+     "Mr. Adam bears",
+     "salt lakes."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "habitat6",
+   "leaf": 111,
+   "parts": [
+    [
+     "In these localities",
+     "dry grass."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "habitat7",
+   "leaf": 111,
+   "parts": [
+    [
+     "On taking alarm,",
+     "that morning!"
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "habitat8",
+   "leaf": 111,
+   "parts": [
+    [
+     "I have watched",
+     "stumps and 5B2"
+    ],
+    {
+     "leaf": 112,
+     "p": "branches in its way.",
+     "joins": "continues"
+    }
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "habitat9",
+   "leaf": 112,
+   "parts": [
+    [
+     "They will remain",
+     "beneath them."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "food3",
+   "leaf": 112,
+   "parts": [
+    [
+     "Emerson ‘Tennent, in",
+     "surrounding trees."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "food4",
+   "leaf": 112,
+   "parts": [
+    [
+     "As Jerdon truly",
+     "unfit to eat."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "voice4",
+   "leaf": 112,
+   "parts": [
+    [
+     "There is one",
+     "its wrongs”’!"
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "habitat11",
+   "leaf": 112,
+   "parts": [
+    [
+     "Mr. Elliot, in",
+     "at sunrise."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "habitat12",
+   "leaf": 112,
+   "parts": [
+    [
+     "The Peafowl in",
+     "the horizon."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "habitat13",
+   "leaf": 112,
+   "parts": [
+    [
+     "As the mist rises",
+     "or rice."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "voice5",
+   "leaf": 112,
+   "parts": [
+    [
+     "The cock stands",
+     "the seemul."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "voice6",
+   "leaf": 112,
+   "parts": [
+    [
+     "As the sun rises",
+     "the wood."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "habitat14",
+   "leaf": 112,
+   "parts": [
+    [
+     "There are spots",
+     "selecting them......."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "habitat16",
+   "leaf": 113,
+   "parts": [
+    [
+     "A brother officer,",
+     "excellent shooting."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "voice7",
+   "leaf": 113,
+   "parts": [
+    [
+     "After devoting two",
+     "a thief."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "nest3",
+   "leaf": 113,
+   "parts": [
+    [
+     "In India it breeds",
+     "one bird."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "nest4",
+   "leaf": 113,
+   "parts": [
+    [
+     "The eggs are",
+     "reddish brown."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  }
+ ],
+ "uses": [
+  "size2",
+  "range1",
+  "habitat4",
+  "size5",
+  "range9",
+  "habits4",
+  "food2",
+  "habitat10",
+  "habitat15",
+  "food5",
+  "habitat17",
+  "nest1",
+  "nest2",
+  "size6",
+  "size7",
+  "name6",
+  "name7",
+  "size8"
+ ]
+}

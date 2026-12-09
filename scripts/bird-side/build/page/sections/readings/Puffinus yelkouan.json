@@ -1,0 +1,868 @@
+{
+ "about": "A second reader’s verdict on every line, note, title and name of a page in sections. Each reading is held to the very words read: “key_sha256” is the SHA-256 of the line, then “ ⟵ ”, then the words it rests on joined by “ ¦ ” (sections.reading_key); the generator makes those words anew from the pinned sources and looks the hash up. “rests_on” names where those words stand. The grounds themselves are not kept (they may be sentences of Wikipedia’s); a reader’s note is kept with any row of five words or more of such a sentence cut short. Written by tools/sections_readings.py.",
+ "readings": [
+  {
+   "bird": "Puffinus yelkouan",
+   "fact": "lead1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In the air it has the shape of a flying cross: its wings are held at a right angle to its body.",
+   "key_sha256": "ab4e1ea668bdde421533910321567d5294bc8124c416ff84cd0e15e77c8a6b9f",
+   "note": "The source says \"looks like a […]\"; the line matches it.",
+   "rests_on": [
+    "wp:Description/p1/s3"
+   ]
+  },
+  {
+   "bird": "Puffinus yelkouan",
+   "fact": "span",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wings, tip to tip: 70–84 cm",
+   "key_sha256": "e5ca54aa3e6190b2416edb2ef684741f4bb50479e0d0293153b934b450b1eb93",
+   "note": "The source gives \"a wingspan of […]\"; the number, unit, span and name all match.",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Puffinus yelkouan",
+   "fact": "lead2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "As it flies low over the sea it shows its dark upper side and its paler underside in turn, so the bird seems to change between white and a very dark brown.",
+   "key_sha256": "ee0af30fc5f0abbc5006739ca30ffe33d9add177114ce0cf598d1af44c94cf7c",
+   "note": "The source says \"changes from very […]\"; the line restates this faithfully.",
+   "rests_on": [
+    "wp:Description/p1/s3"
+   ]
+  },
+  {
+   "bird": "Puffinus yelkouan",
+   "fact": "lead3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its flight is the “shearing” kind typical of its genus: it dips to one side, then the other, on stiff wings, beats them little, and the wingtips nearly touch the water.",
+   "key_sha256": "5afa4912585ef877f3a9661392ebb2875d6128f173880c6d587e76419771e8e6",
+   "note": "The source says \"typically 'shearing' flight […]\"; the line keeps \"almost\" as \"nearly\".",
+   "rests_on": [
+    "wp:Description/p1/s2"
+   ]
+  },
+  {
+   "bird": "Puffinus yelkouan",
+   "fact": "len",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "How long: 30–35 cm",
+   "key_sha256": "ef6a3ed66d0dc027269fa424c25a491e89e1ba3f9fbb8377ca0f88853e93374f",
+   "note": "The source says \"30–35 cm […]\"; the figure and its name match.",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Puffinus yelkouan",
+   "fact": "size1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It is a seabird, a shearwater of middling size. Its family is called Procellariidae.",
+   "key_sha256": "ea6a060478f4ddea6a0b49866b068d51ffd748aca4194eacc4ace2c6c42e62e7",
+   "note": "The source says \"a medium-sized […]\"; the line matches.",
+   "rests_on": [
+    "wp:lead/p1/s1"
+   ]
+  },
+  {
+   "bird": "Puffinus yelkouan",
+   "fact": "look1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It looks very much like the Manx shearwater, a black-and-white bird of the Atlantic. A stray that has left its usual range is very hard to name for certain.",
+   "key_sha256": "2a98c468e1584b658576b49bcfe0317db7fac81c9539cd1673a52a00c3c4495b",
+   "note": "The source says \"very similar to […]\"; the line keeps both hedges.",
+   "rests_on": [
+    "wp:Description/p3/s2"
+   ]
+  },
+  {
+   "bird": "Puffinus yelkouan",
+   "fact": "look1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its dark and light parts contrast more than the Balearic shearwater’s: that bird is brown on top and a dirty white underneath.",
+   "key_sha256": "527be53bdec487ffcbb9c61e8a15ffb32bd0a86218608e1f905dd7f270e9c576",
+   "note": "The source says \"more contrasted appearance […]\"; the line only leaves out the winter-range overlap.",
+   "rests_on": [
+    "wp:Description/p3/s1"
+   ]
+  },
+  {
+   "bird": "Puffinus yelkouan",
+   "fact": "food1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Molluscs and fish are what it eats.",
+   "key_sha256": "9cbf7c8fb651172fd55c9a06ee587724b12aceba15e4b4c0dcac557880b8640d",
+   "note": "The source says \"feeds on fish […]\"; the line matches.",
+   "rests_on": [
+    "wp:Behaviour_and_ecology/p2/s2"
+   ]
+  },
+  {
+   "bird": "Puffinus yelkouan",
+   "fact": "food2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Where fishing ships are throwing out offal, the bird follows them.",
+   "key_sha256": "7b84e0d61874cfbc965e4e142a9e463ea655fe6e8d8931afc80e3d85ce2fb9ac",
+   "note": "The source says \"follows fishing ships […]\"; the line matches.",
+   "rests_on": [
+    "wp:Behaviour_and_ecology/p2/s3"
+   ]
+  },
+  {
+   "bird": "Puffinus yelkouan",
+   "fact": "nest1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its nest is in a burrow.",
+   "key_sha256": "cd5f819c5cffd2fa9ceeecb9043cc0eba2278b66c69488ab9336da5abffc32df",
+   "note": "\"This species nests […]\" carries the line.",
+   "rests_on": [
+    "wp:Behaviour_and_ecology/p1/s1"
+   ]
+  },
+  {
+   "bird": "Puffinus yelkouan",
+   "fact": "nest2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The burrows get visits only by night, so that large gulls do not prey on the birds.",
+   "key_sha256": "82cfa843dd6228b9ca3e754a9ab35d0239ab0c1b4f4e6da458245eab63e3a9ed",
+   "note": "\"only visited at […]\" says the same thing in plainer words.",
+   "rests_on": [
+    "wp:Behaviour_and_ecology/p1/s1"
+   ]
+  },
+  {
+   "bird": "Puffinus yelkouan",
+   "fact": "beh1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Out at sea it keeps silent. But at night its breeding colonies are full of harsh, cackling calls.",
+   "key_sha256": "913ed70cfdd65705c5eb3af4590c0b410904a6b3abface57d2c794195c6b7529",
+   "note": "\"It is silent […]\" matches the line.",
+   "rests_on": [
+    "wp:Description/p2/s1"
+   ]
+  },
+  {
+   "bird": "Puffinus yelkouan",
+   "fact": "beh1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Next to a Manx shearwater’s, the calls are longer drawn and higher in pitch.",
+   "key_sha256": "fa6a0517bc04a5f69b0e334029a07f174fc4085edc7e1ea6574634680c63b421",
+   "note": "\"higher pitched and […]\" matches the line.",
+   "rests_on": [
+    "wp:Description/p2/s1"
+   ]
+  },
+  {
+   "bird": "Puffinus yelkouan",
+   "fact": "beh2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It is a sociable bird that keeps company with its own kind.",
+   "key_sha256": "5354bc2352491cfaddf28465b22f71bf097c91ad6e066fca71501f1ae6b26e93",
+   "note": "\"This is a […]\": being sociable and keeping company with its own kind is a plain rendering of gregarious.",
+   "rests_on": [
+    "wp:Behaviour_and_ecology/p2/s1"
+   ]
+  },
+  {
+   "bird": "Puffinus yelkouan",
+   "fact": "beh2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "From a boat or a headland, people can watch large numbers of them, above all in autumn.",
+   "key_sha256": "0c76b7d7076d8d3eec415634cded14c5b8f955a657acc79653d05b9927b40a48",
+   "note": "\"can be seen […]\": the line keeps \"especially\" as \"above all\".",
+   "rests_on": [
+    "wp:Behaviour_and_ecology/p2/s1"
+   ]
+  },
+  {
+   "bird": "Puffinus yelkouan",
+   "fact": "which",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Turkey is filled whole, though the sentence names only the Bosphorus in Turkey. The Balearic Islands are filled whole, though the sentence names only one of them, Menorca.",
+   "key_sha256": "8c3e8c26508b742af86e5b60da07d354ba585eecc75adac23921598aec17a91f",
+   "note": "The legend fills Turkey from \"the Bosphorus, Turkey\" and the Balearic Islands from \"Menorca\". The line rightly says each area is filled whole from a name of only a part of it. The line only describes the map and does not claim the bird lives in Turkey.",
+   "rests_on": [
+    "wp:Taxonomy/p1/s1",
+    "wp:Description/p4/s1"
+   ]
+  },
+  {
+   "bird": "Puffinus yelkouan",
+   "fact": "rng1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It breeds in the east and the middle of the Mediterranean Sea, on islands and on cliffs by the coast.",
+   "key_sha256": "ed70281a1ac9165aa13e6bae9970357a116ca72be08f73c3bcd6b403b601e74a",
+   "note": "\"breed on islands […]\" matches the line.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s1"
+   ]
+  },
+  {
+   "bird": "Puffinus yelkouan",
+   "fact": "rng2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Most spend the winter in the Mediterranean too.",
+   "key_sha256": "2c10931d80beb39d2168128a014ab05948fdc314e0192cdd48148776877f1e5c",
+   "note": "\"Most winter in […]\", where that sea is the Mediterranean of the sentence before; the line keeps \"Most\".",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s2"
+   ]
+  },
+  {
+   "bird": "Puffinus yelkouan",
+   "fact": "rng2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In late summer, small numbers go out into the Atlantic.",
+   "key_sha256": "7fc2c05f6cab2c71442d2012e946e378d0b0f46e1ec10e4400e45967b9d69b25",
+   "note": "\"small numbers enter […]\" matches the line.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s2"
+   ]
+  },
+  {
+   "bird": "Puffinus yelkouan",
+   "fact": "rng3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "On Menorca there is at least one colony where it breeds side by side with the Balearic shearwater.",
+   "key_sha256": "8e40738ea112285ef2a9703b315d0fde73ef25362d67b8df537e3305ae32474d",
+   "note": "The source says \"at least one […]\". The line keeps the \"at least one\".",
+   "rests_on": [
+    "wp:Description/p4/s1"
+   ]
+  },
+  {
+   "bird": "Puffinus yelkouan",
+   "fact": "rng3b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its winter range and the Balearic shearwater’s overlap.",
+   "key_sha256": "cc92bb5c9be8d589719eb568c24cb3ca592f951a2a23fc5e27bdc7e6aa680808",
+   "note": "The source says \"the Balearic shearwater […]\".",
+   "rests_on": [
+    "wp:Description/p3/s1"
+   ]
+  },
+  {
+   "bird": "Puffinus yelkouan",
+   "fact": "status-wp",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "the IUCN once counted the bird as least concern; it was moved up to near threatened in 2008 and to vulnerable in 2012.",
+   "key_sha256": "b9eb6a5ee5fca50828557fad77a730e529670eb90c2e180663fbd45607ed22cc",
+   "note": "The source says \"formerly classified as […]\" and \"uplisted to near […]\". The line matches both sentences.",
+   "rests_on": [
+    "wp:Status_and_conservation/p3/s1",
+    "wp:Status_and_conservation/p3/s3"
+   ]
+  },
+  {
+   "bird": "Puffinus yelkouan",
+   "fact": "con1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Holiday resorts built near the places where it breeds put it under some threat.",
+   "key_sha256": "a5a907e450c700d349cdaf72fc692134b6a31cf976187fd48ea23adb064dbe30",
+   "note": "The source says \"under some threat […]\". The line keeps the hedge \"some\".",
+   "rests_on": [
+    "wp:Status_and_conservation/p1/s1"
+   ]
+  },
+  {
+   "bird": "Puffinus yelkouan",
+   "fact": "con1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "So do animals like cats and rats.",
+   "key_sha256": "a6f10f9d08702f34875e74f991d275e82a379ddb15572a45ad283c17910796e4",
+   "note": "The source says \"also from animals […]\".",
+   "rests_on": [
+    "wp:Status_and_conservation/p1/s1"
+   ]
+  },
+  {
+   "bird": "Puffinus yelkouan",
+   "fact": "con2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Thousands of these birds are killed by cats each year on Le Levant Island, which is among its most important breeding places.",
+   "key_sha256": "80a0994a29d9df00e682940ea8b410dfa85a1dbeb5a2d915c81e9fcd562e820c",
+   "note": "The source says \"On Le Levant […]\". \"Among its most important breeding places\" is a plain rewording of \"one of its […]\".",
+   "rests_on": [
+    "wp:Status_and_conservation/p1/s2"
+   ]
+  },
+  {
+   "bird": "Puffinus yelkouan",
+   "fact": "con2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "By one estimate, the birds of that island may die out within several decades because of this.",
+   "key_sha256": "dfd634ba0def5e9d53f9cf54dea50617fffc0da3ae5d0b18b38d352685ce2357",
+   "note": "The source says \"it is estimated […]\". The line keeps both the estimate and the \"may\".",
+   "rests_on": [
+    "wp:Status_and_conservation/p1/s2"
+   ]
+  },
+  {
+   "bird": "Puffinus yelkouan",
+   "fact": "con3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Newer research found the bird to be rarer than people had believed.",
+   "key_sha256": "6339317441ee790ed22d3c27cc371b4acf58c999e49b96f86bdcb6685492776a",
+   "note": "The source says \"new research has […]\".",
+   "rests_on": [
+    "wp:Status_and_conservation/p3/s2"
+   ]
+  },
+  {
+   "bird": "Puffinus yelkouan",
+   "fact": "con4",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A study of the colony on Menorca found very little variety in the genes of these westernmost birds. That suggests the species may once have dropped sharply in numbers.",
+   "key_sha256": "7883e7ecc18f98000926054f35ace9b542d47ce611f195451c83697dc0cc993e",
+   "note": "The source says \"study of the […]\". The line keeps \"may\" and limits the finding to the westernmost birds.",
+   "rests_on": [
+    "wp:Status_and_conservation/p2/s1"
+   ]
+  },
+  {
+   "bird": "Puffinus yelkouan",
+   "fact": "ff1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The word yelkouan in its scientific name is Turkish. It is a name for a shearwater and means “wind chaser”.",
+   "key_sha256": "a6947aadd3276ced79213dfb4dc763b128ec8e1a60a8d3f683ac61c6e8b4c681",
+   "note": "The source says \"The specific yelkouan […]\". The line says the same.",
+   "rests_on": [
+    "wp:Taxonomy/p1/s5"
+   ]
+  },
+  {
+   "bird": "Puffinus yelkouan",
+   "fact": "ff2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A study from 2021 found hardly any difference between its genes and the Balearic shearwater’s.",
+   "key_sha256": "b0bb0579b73916305621c4e6ec1de0f2304b926b499a1b00f8183500dc04de2d",
+   "note": "The grounds say 'A molecular phylogenetic […]', which the line follows.",
+   "rests_on": [
+    "wp:Taxonomy/p3/s1"
+   ]
+  },
+  {
+   "bird": "Puffinus yelkouan",
+   "fact": "ff2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Those who wrote it proposed that it might be better to count the pair as subspecies of a single species.",
+   "key_sha256": "7f93ddf6381b23fc3fcaad501fd37a873f0c92e2ab1f160e8fa28ac10a09d7f0",
+   "note": "The grounds say 'The authors of […]'. The 'might' is kept.",
+   "rests_on": [
+    "wp:Taxonomy/p3/s2"
+   ]
+  },
+  {
+   "bird": "Puffinus yelkouan",
+   "fact": "ff3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "A study of the Menorca birds advised that, at least for science, it takes both the features of a bird’s body and its DNA to say which of the two species it is.",
+   "key_sha256": "54fbdc9505930b0b4cd49b0bce7c66731f06c63759f259cdd3935012bd8c1aaa",
+   "note": "The grounds say 'A study of […]'. It is unclear whether 'these birds' means the Menorca colony or the two species in general, so 'the Menorca birds' may say more than the grounds.",
+   "rests_on": [
+    "wp:Description/p4/s1",
+    "wp:Description/p4/s2"
+   ]
+  },
+  {
+   "bird": "Puffinus yelkouan",
+   "fact": "nam1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It goes by three names: yelkouan shearwater, Levantine shearwater and Mediterranean shearwater.",
+   "key_sha256": "f21eb3c85aa35a477d76bcd81f6bd0076088c62732ab5af302c5a6b5bae3c818",
+   "note": "The grounds say 'The yelkouan shearwater […]', which are the same three names.",
+   "rests_on": [
+    "wp:lead/p1/s1"
+   ]
+  },
+  {
+   "bird": "Puffinus yelkouan",
+   "fact": "nam1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It is held to have no subspecies.",
+   "key_sha256": "07532bc44ffb1bba784ea72344f06edc33ae437229301d51864df05f730de0dd",
+   "note": "The grounds say 'considered to be […]', which matches 'held to have no subspecies'.",
+   "rests_on": [
+    "wp:Taxonomy/p1/s6"
+   ]
+  },
+  {
+   "bird": "Puffinus yelkouan",
+   "fact": "nam2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Giuseppe Acerbi, a naturalist from Italy, was the first to describe it for science, in 1827. His specimens had been collected in the Bosphorus, in Turkey.",
+   "key_sha256": "8d4d800e9a91301e6aef269d8186e30cb5366b9a75fa2572806c9394b709115a",
+   "note": "The grounds say 'formally described in […]'.",
+   "rests_on": [
+    "wp:Taxonomy/p1/s1"
+   ]
+  },
+  {
+   "bird": "Puffinus yelkouan",
+   "fact": "nam2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The name he gave it was Procellaria yelkouan; Procellaria was the genus he chose for it.",
+   "key_sha256": "e0ee6d4663d99e3c7f07e510dae1166826462f7fb5d4b403ac369b2c83aae122",
+   "note": "The grounds say 'placed the shearwater […]'.",
+   "rests_on": [
+    "wp:Taxonomy/p1/s2"
+   ]
+  },
+  {
+   "bird": "Puffinus yelkouan",
+   "fact": "nam3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In the past, people counted it as one of the Manx shearwater’s subspecies.",
+   "key_sha256": "04fc89868f593df25eefd0135f7bacf3c04408edd35e6170cffd0b1b61ea5754",
+   "note": "The grounds say 'formerly treated as […]'.",
+   "rests_on": [
+    "wp:lead/p1/s2",
+    "wp:Taxonomy/p2/s1"
+   ]
+  },
+  {
+   "bird": "Puffinus yelkouan",
+   "fact": "nam3b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "For nearly ten years after that first split it belonged to a species called the “Mediterranean shearwater”, together with the Balearic form. Now the Balearic shearwater is a species of its own.",
+   "key_sha256": "5e25e2f49fb5bb73d2c7ad84a3e1e8e827a6c59833acd0fe339920040c59faf0",
+   "note": "The grounds say 'nominate subspecies of […]'. The line leaves out 'nominate' but adds nothing.",
+   "rests_on": [
+    "wp:Taxonomy/p2/s2"
+   ]
+  },
+  {
+   "bird": "Puffinus yelkouan",
+   "fact": "nam4",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Puffinus, the name of its genus, is Neo-Latin (new Latin) made from the English word “puffin”.",
+   "key_sha256": "027658791117deaa3e391d9912750b99eef6b9eac5384c425b7c01307e8d4974",
+   "note": "The grounds say 'The genus name […]\"'.",
+   "rests_on": [
+    "wp:Taxonomy/p1/s4"
+   ]
+  },
+  {
+   "bird": "Puffinus yelkouan",
+   "fact": "nam4b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Mathurin Jacques Brisson, a French zoologist, set up that genus in 1760.",
+   "key_sha256": "dc07302aa0f7f048db0aa55c22126209835d49081a9414dd8969055e3b83da28",
+   "note": "The garbled sentence still says the genus Puffinus […]\"; \"set up that genus\" says no more than that.",
+   "rests_on": [
+    "wp:Taxonomy/p1/s3"
+   ]
+  },
+  {
+   "bird": "Puffinus yelkouan",
+   "fact": "nf-weight",
+   "kind": "none",
+   "round": "601",
+   "verdict": "true",
+   "line": "Looked for, and not found: a weight. Read for it: Wikipedia, “Yelkouan shearwater”, the revision of 6 October 2025: no sentence, list, table or caption gives one. Wikidata, item Q511566, revision 2569023202: no weight among its statements.",
+   "key_sha256": "1e874b4fba4157d6abe78b06debc629c527c97bce1c15e9d6c2dd6617646df87",
+   "note": "No sentence, list, caption or box row of the article gives a weight. Wikidata's statements are P141, P2050, P7770 and P7725 only, with no P2067 (mass)."
+  },
+  {
+   "bird": "Puffinus yelkouan",
+   "fact": "nf-clutch",
+   "kind": "none",
+   "round": "601",
+   "verdict": "true",
+   "line": "Looked for, and not found: the number of eggs in a clutch. Read for it: Wikipedia, “Yelkouan shearwater”, the revision of 6 October 2025: no sentence speaks of eggs. Wikidata, item Q511566, revision 2569023202: its one figure for it names as its source the Handbook of the Birds of the World, a work this site links and never copies, and is not shown.",
+   "key_sha256": "3a49c3909bdcb4158e608473c036bf45c212c0828e46bd3289da4ebea4e55805",
+   "note": "No sentence speaks of eggs, and the article gives no clutch number anywhere; the caption \"Egg of the yelkouan shearwater\" names an egg but gives no number. Wikidata's P7725 litter size 1 is indeed sourced to the Handbook of the Birds of the World."
+  },
+  {
+   "bird": "Puffinus yelkouan",
+   "fact": "note-1",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "Spread out, the wings span at least twice the bird’s length.",
+   "key_sha256": "24f0ddbb4e59aa51d7bde4e25e823f4c612a30fa203508df343ddeb73c2617dc",
+   "note": "Length is 30–35 cm and wingspan 70–84 cm; even the smallest wingspan (70 cm) is twice the largest length (35 cm), so \"at least twice\" holds.",
+   "rests_on": [
+    "wp:Description/p1/s1",
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Puffinus yelkouan",
+   "fact": "note-2",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "Filled only for sentences of Wikipedia’s, so the map shows much less than the lines below say. Turkey is filled whole for the Bosphorus, where the first birds described were collected. The Balearic Islands are filled whole for one colony on Menorca. The Mediterranean and the Atlantic are seas and have no fill. Le Levant Island, named under Conservation, is no area of the map’s set and is not drawn.",
+   "key_sha256": "a6f0ce184d18a396a970dafc09b232c160e6dd1c5678f99526b1beb4ca0d1801",
+   "note": "The note says plainly that Turkey is filled only for \"specimens collected in […]\" and the Balearic Islands for the Menorca colony. Le Levant Island stands under Status_and_conservation, and the Mediterranean and the Atlantic are seas; each part matches its grounds and the map's legend.",
+   "rests_on": [
+    "wp:Taxonomy/p1/s1",
+    "wp:Description/p4/s1",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s2",
+    "wp:Distribution_and_habitat/p1/s2",
+    "wp:Description/p4/s1"
+   ]
+  },
+  {
+   "bird": "Puffinus yelkouan",
+   "fact": "map-1",
+   "kind": "map",
+   "round": "601",
+   "verdict": "false",
+   "line": "On the map the area “Turkey” is filled and listed under “Lives”, for these words of Wikipedia’s: “the Bosphorus, Turkey”. The page fills it by this clause of its rule: the sentence names a part of the land; a part fills the land whole, as a book’s part does.",
+   "key_sha256": "54bc66290730bf7437677cd4fdc987e6af9f4662d726b40f183243f5f7930a29",
+   "note": "The sentence names \"the Bosphorus, Turkey\" only as where Acerbi's type specimens were collected, in passing while speaking of the description. It does not say the bird lives there, so it does not carry a \"Lives\" fill.",
+   "rests_on": [
+    "wp:Taxonomy/p1/s1"
+   ]
+  },
+  {
+   "bird": "Puffinus yelkouan",
+   "fact": "map-2",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Balearic Islands” is filled and listed under “Breeds”, for these words of Wikipedia’s: “Menorca”. The page fills it by this clause of its rule: the sentence names a part of the land; a part fills the land whole, as a book’s part does.",
+   "key_sha256": "9d991dfdc2bfe31cd9e44d3d872b0e50da5f48ce95046166361378e1524d897d",
+   "note": "\"at least one […] ... exists on Menorca\" says the bird breeds on Menorca, which is a part of the Balearic Islands. Under the page's clause the part fills the area whole, though the sentence speaks only of Menorca.",
+   "rests_on": [
+    "wp:Description/p4/s1"
+   ]
+  },
+  {
+   "bird": "Puffinus yelkouan",
+   "fact": "status-read-1",
+   "kind": "status",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wikidata gives this bird the Red List status “vulnerable” (from the Red List’s edition of 2021). The sentence of Wikipedia’s given as the ground states no other Red List status of the bird, and no newer year for its Red List status: the page need not show it beside Wikidata’s.",
+   "key_sha256": "aedcf2a5a333f3d5a7623c63f58cddb9f8ce150a866423e229737f19e926ebbe",
+   "note": "\"while not threatened […]\" states no Red List status and no year. \"Vulnerable\" there is plain speech about inbreeding, not an IUCN category.",
+   "rests_on": [
+    "wp:Status_and_conservation/p2/s1"
+   ]
+  },
+  {
+   "bird": "Puffinus yelkouan",
+   "fact": "label-1",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "The flying cross",
+   "key_sha256": "2029f8ad28a03ce4b18d682194f4ff9b5f5c972e72adc76814ac5b45a5628bcd",
+   "note": "The grounds say \"This bird looks […]\"; the title claims nothing more than that.",
+   "rests_on": [
+    "wp:Description/p1/s3",
+    "wp:Description/p1/s1",
+    "wp:Description/p1/s3",
+    "wp:Description/p1/s2"
+   ]
+  },
+  {
+   "bird": "Puffinus yelkouan",
+   "fact": "label-2",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its length",
+   "key_sha256": "7e928f892d64e9857ee7a136af1b45e726eb1469bafca276aa2c4d9cc9094d21",
+   "note": "\"30–35 cm […]\": the row name \"Its length\" is what the figure under it is.",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Puffinus yelkouan",
+   "fact": "label-3",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its spread wings",
+   "key_sha256": "60e6d8a5be31e46bd1e6671be2ef1835a4d85fa7e50743b1c1a61236745088c6",
+   "note": "The row stands beside 70–84 cm, and the sentence gives 'a wingspan of […]', so 'Its spread wings' names that figure rightly.",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Puffinus yelkouan",
+   "fact": "label-4",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Size and look",
+   "key_sha256": "e1cd509b7c573507cb36cbc2cf43cbbb36d778c2a35fbb74a57496939179f643",
+   "note": "Everything under the title is size (30–35 cm in length), family ('medium-sized shearwater […]') or appearance (likeness to the Manx shearwater, contrast with the Balearic shearwater). The grounds carry each line.",
+   "rests_on": [
+    "wp:Description/p1/s1",
+    "wp:lead/p1/s1",
+    "wp:Description/p3/s2",
+    "wp:Description/p3/s1"
+   ]
+  },
+  {
+   "bird": "Puffinus yelkouan",
+   "fact": "label-5",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the game card, the nest is:",
+   "key_sha256": "ab247ea35f3b4496bdfdaa891b8f27a7c4b64e6c1a4f7c075638a52eb3e58d19",
+   "note": "The game card prints 'nest: cavity', and the page shows 'cavity' under these words.",
+   "rests_on": [
+    "card:nest"
+   ]
+  },
+  {
+   "bird": "Puffinus yelkouan",
+   "fact": "label-6",
+   "kind": "label",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "Where it lives",
+   "key_sha256": "c612ed6f42b8d76e892d975e12852fdbe67ea25ccfe59d026e8902053466ffc2",
+   "note": "Most lines under the title rest on 'breed on islands […]' and 'Most winter in […] the legend entry 'Lives: the Bosphorus, Turkey' rests only on 'from specimens collected […]', a type-locality sentence that does not say the bird lives there, so the title claims more than that ground carries.",
+   "rests_on": [
+    "wp:Taxonomy/p1/s1",
+    "wp:Description/p4/s1",
+    "wp:Taxonomy/p1/s1",
+    "wp:Description/p4/s1",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s2",
+    "wp:Distribution_and_habitat/p1/s2",
+    "wp:Description/p4/s1",
+    "wp:Description/p3/s1"
+   ]
+  },
+  {
+   "bird": "Puffinus yelkouan",
+   "fact": "which",
+   "kind": "say",
+   "round": "602",
+   "verdict": "true",
+   "line": "The Balearic Islands are filled whole, though the sentence names only one of them, Menorca.",
+   "key_sha256": "5b48c6b6764a76d47a73b1a461e2e363cc3b401bc43393f21ad3debb3037f0f4",
+   "note": "The sentence names only Menorca (\"at least one […] ... exists on Menorca\"). The legend and map show Breeds: Balearic Islands filled whole, which is what the line says.",
+   "rests_on": [
+    "wp:Description/p4/s1"
+   ]
+  },
+  {
+   "bird": "Puffinus yelkouan",
+   "fact": "ff3",
+   "kind": "say",
+   "round": "602",
+   "verdict": "true",
+   "line": "One study advised that, at least for science, it takes both the features of a bird’s body and its DNA to tell which of the two species it belongs to.",
+   "key_sha256": "96cf7bd7abaa764009bf19312f5fbc4e57a114691ad307d9f3bc5ac27aa76eda",
+   "note": "The line keeps the source's force with \"advised\" for \"recommended\" and \"at least for science\" for \"at least for […]\". \"Both the features of a bird's body and its DNA\" matches \"a combination of […]\".",
+   "rests_on": [
+    "wp:Description/p4/s1",
+    "wp:Description/p4/s2"
+   ]
+  },
+  {
+   "bird": "Puffinus yelkouan",
+   "fact": "note-2",
+   "kind": "note",
+   "round": "602",
+   "verdict": "doubt",
+   "line": "Filled only for one sentence of Wikipedia’s, so the map shows much less than the lines below say. The Balearic Islands are filled whole for one colony on Menorca. The Mediterranean and the Atlantic are seas and have no fill. Turkey, named under Its names as the land where the first specimens were collected, is not filled: that sentence does not say the bird lives there. Le Levant Island, named under Conservation, is no area of the map’s set and is not drawn.",
+   "key_sha256": "889262d9589597effafcdca3c8575ff998e89d0e86d4ad10b640010e3fab2266",
+   "note": "The sentence says \"at least one […] ... exists on Menorca\", but the note says the islands are filled \"for one colony\", which drops the \"at least\". The parts on Turkey (named only as where the specimens were collected in the Bosphorus) and on the seas are borne out; the map's set is not given, so whether Le Levant Island falls outside it cannot be checked.",
+   "rests_on": [
+    "wp:Description/p4/s1",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s2",
+    "wp:Distribution_and_habitat/p1/s2",
+    "wp:Description/p4/s1",
+    "wp:Taxonomy/p1/s1",
+    "wp:Status_and_conservation/p1/s2"
+   ]
+  },
+  {
+   "bird": "Puffinus yelkouan",
+   "fact": "label-6",
+   "kind": "label",
+   "round": "602",
+   "verdict": "true",
+   "line": "Where it lives",
+   "key_sha256": "423eacb9947b890b056f391cccf89c76fc64eb94fe4504f9f1adb6d55f9f0897",
+   "note": "The title stands over lines on where it breeds (\"islands and coastal […]\"), where it winters, the Atlantic visits, the Menorca colony and the map. All of these say where the bird lives, and the title claims no more than that.",
+   "rests_on": [
+    "wp:Description/p4/s1",
+    "wp:Description/p4/s1",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s2",
+    "wp:Distribution_and_habitat/p1/s2",
+    "wp:Description/p4/s1",
+    "wp:Description/p3/s1"
+   ]
+  },
+  {
+   "bird": "Puffinus yelkouan",
+   "fact": "note-2",
+   "kind": "note",
+   "round": "603",
+   "verdict": "true",
+   "line": "Filled only for one sentence of Wikipedia’s, so the map shows much less than the lines below say. The Balearic Islands are filled whole because at least one colony is on Menorca, one of those islands. The Mediterranean and the Atlantic are seas and have no fill. Turkey, named under Its names as the land where the first specimens were collected, is not filled: that sentence does not say the bird lives there. Le Levant Island, named under Conservation, is not drawn either.",
+   "key_sha256": "5c2ee4c572bfa69fb22161df920cc60e0307e8e2f30e7a660b345c9cb1592a13",
+   "note": "The map fills only the Balearic Islands under Breeds, and that rests on 'at least one […] ... exists on Menorca'. Turkey is named only as where the 'specimens [were] collected', and Le Levant Island is not drawn, so the note's claims hold. The section names 'Its names' and 'Conservation' are not shown in the grounds and could not be checked.",
+   "rests_on": [
+    "wp:Description/p4/s1",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s2",
+    "wp:Distribution_and_habitat/p1/s2",
+    "wp:Description/p4/s1",
+    "wp:Taxonomy/p1/s1",
+    "wp:Status_and_conservation/p1/s2"
+   ]
+  },
+  {
+   "bird": "Puffinus yelkouan",
+   "fact": "nf-clutch",
+   "kind": "none",
+   "round": "604",
+   "verdict": "doubt",
+   "line": "Looked for, and not found: the number of eggs in a clutch. Read for it: Wikipedia, “Yelkouan shearwater”, the revision of 6 October 2025: no sentence speaks of eggs. Wikidata, item Q511566, revision 2569023202: its one figure for it names as its source a handbook that this site may link but never copies, so the figure is not shown.",
+   "key_sha256": "eb4fbbcf1484fa7db4f87eb7ed7839fdb3f5fc287754d64829120635e20d8a17",
+   "note": "The core claim holds. No part of the article gives a clutch size, and Wikidata's only figure (P7725 litter size: 1) is \"stated in: Handbook of the Birds of the World\". But \"no sentence speaks of eggs\" can be read as the article saying nothing of eggs, while its caption reads \"Egg of the yelkouan shearwater\"; that caption is not a running-text sentence and gives no number, so the line may say more than the article shows."
+  },
+  {
+   "bird": "Puffinus yelkouan",
+   "fact": "nf-clutch",
+   "kind": "none",
+   "round": "605",
+   "verdict": "true",
+   "line": "Looked for, and not found: the number of eggs in a clutch. Read for it: Wikipedia, “Yelkouan shearwater”, the revision of 6 October 2025: no sentence, list, table or caption gives a number of eggs. Wikidata, item Q511566, revision 2569023202: its one figure for it names as its source a handbook that this site may link but never copies, so the figure is not shown.",
+   "key_sha256": "b5a8af54b92e3d1d74f5670c649cede1cddf90377d060b2319306d07730161b5",
+   "note": "No sentence, list, table or box row of the article gives a clutch size; the caption \"Egg of the yelkouan shearwater\" names an egg but no number in a clutch. Wikidata's one figure for it, P7725 \"litter size: 1\", names only \"Handbook of the Birds of the World\" as its source, as the line says, and the revisions given match the grounds."
+  },
+  {
+   "bird": "Puffinus yelkouan",
+   "fact": "nam2",
+   "kind": "say",
+   "round": "607",
+   "verdict": "true",
+   "line": "Giuseppe Acerbi, an Italian naturalist, was the first to describe it for science, in 1827. His specimens had been collected in the Bosphorus, in Turkey.",
+   "key_sha256": "631c302ccfc825049425e3db5f0ea1d01123e92a221c0e9e219738d3f6638a8c",
+   "note": "The grounds say it was \"formally described […]\"; the line says the same in plainer words.",
+   "rests_on": [
+    "wp:Taxonomy/p1/s1"
+   ]
+  },
+  {
+   "bird": "Puffinus yelkouan",
+   "fact": "note-2",
+   "kind": "note",
+   "round": "607",
+   "verdict": "true",
+   "line": "Filled only for one sentence of Wikipedia’s, so the map shows much less than the lines below say. The Balearic Islands are filled whole because at least one colony is on Menorca, one of those islands. The Mediterranean and the Atlantic are seas and have no fill. Turkey, named under Its names as the land where the first specimens were collected, is not filled: that sentence does not say the bird lives there. Le Levant Island, named under Conservation, is not drawn either.",
+   "key_sha256": "c0257ee84f34da7c831d07cc46a74a3d4b4a20d7b9f4f743f66712c1006cb9c0",
+   "note": "The map fills only the Balearic Islands, as Breeds, for the sentence \"at least one […] ... exists on Menorca\"; Turkey is named only as where the specimens were collected, and Le Levant Island is not among the map's fills. The grounds do not themselves say Menorca is one of the Balearic Islands; the note takes that from the map's rule.",
+   "rests_on": [
+    "wp:Description/p4/s1",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s2",
+    "wp:Distribution_and_habitat/p1/s2",
+    "wp:Description/p4/s1",
+    "wp:Taxonomy/p1/s1",
+    "wp:Status_and_conservation/p1/s2"
+   ]
+  }
+ ]
+}

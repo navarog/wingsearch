@@ -1,0 +1,41 @@
+{
+ "bird": "Thalurania colombica",
+ "fills": [
+  {
+   "area": "CRI",
+   "kind": "breeds",
+   "words": "Costa Rica",
+   "fact": "mapw1",
+   "source": "wikipedia"
+  },
+  {
+   "area": "PAN",
+   "kind": "breeds",
+   "words": "Panama",
+   "fact": "mapw2",
+   "source": "wikipedia"
+  },
+  {
+   "area": "COL",
+   "kind": "breeds",
+   "words": "Colombia",
+   "fact": "mapw3",
+   "source": "wikipedia"
+  },
+  {
+   "area": "VEN",
+   "kind": "breeds",
+   "words": "Venezuela",
+   "fact": "mapw4",
+   "source": "wikipedia"
+  },
+  {
+   "area": "PER",
+   "kind": "breeds",
+   "words": "Peru",
+   "fact": "mapw5",
+   "source": "wikipedia"
+  }
+ ],
+ "not_drawn": []
+}

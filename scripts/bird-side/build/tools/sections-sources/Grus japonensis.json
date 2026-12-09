@@ -1,0 +1,26 @@
+{
+ "bird": "Grus japonensis",
+ "files": {
+  "sections/wikipedia/Red-crowned_crane.html": {
+   "url": "https://en.wikipedia.org/wiki/Red-crowned_crane",
+   "fetched": "2026-12-07T12:34:37Z",
+   "bytes": 476513,
+   "sha256": "ede48770077544ad51a6ad29b9991dc57d1360b31021d1b7f3d022d0037de323",
+   "licence": "CC BY-SA 4.0"
+  },
+  "sections/wikidata/Q232906.json": {
+   "url": "https://www.wikidata.org/wiki/Special:EntityData/Q232906.json",
+   "fetched": "2026-12-05T05:26:53Z",
+   "bytes": 158421,
+   "sha256": "c40dca02d6a0d7d6991f597c557017bcc348008c24c919828011b92e62e47c6b",
+   "licence": "CC0 1.0"
+  },
+  "sections/wikidata/Q232906.html": {
+   "url": "https://www.wikidata.org/wiki/Q232906",
+   "fetched": "2026-12-07T12:34:53Z",
+   "bytes": 557544,
+   "sha256": "118ccdb6f2ff556951a7d37ba41c5c4eded08c519b1c6590c6f80376efb22300",
+   "licence": "CC0 1.0"
+  }
+ }
+}

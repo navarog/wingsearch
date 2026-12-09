@@ -1,0 +1,49 @@
+{
+ "schema": "bird-side/1",
+ "scientific": "Corvus cryptoleucus",
+ "common": "Chihuahuan Raven",
+ "card": {
+  "id": 71,
+  "common": "Chihuahuan Raven",
+  "set": "core",
+  "points": 4.0,
+  "wingspan_cm": 112,
+  "egg_limit": 3.0,
+  "nest": "platform",
+  "habitats": [
+   "grassland"
+  ],
+  "food": {
+   "rodent": 1,
+   "wild": 2
+  },
+  "food_or": false,
+  "food_alt": false,
+  "continents": [
+   "North America",
+   "Central America"
+  ],
+  "fact_line": "This bird is native to the Chihuahuan Desert of the southwest US and northern Mexico.",
+  "power": "Discard 1 [egg] from any of your other birds to gain 2 [wild] from the supply.",
+  "color": "brown",
+  "predator": false,
+  "from": "the site’s repository (github.com/navarog/wingsearch), src/assets/data/master.json at commit a9ccdc7 of its master branch (4 Dec 2026, 18:32 UTC)"
+ },
+ "names": [],
+ "headings": [],
+ "items": [],
+ "book": "none",
+ "look": {
+  "file": "look/Corvus cryptoleucus.json",
+  "result": "a line set as a heading carries the name: read the leaf",
+  "volumes_searched": 49,
+  "volumes_not_searched": 0,
+  "headings_found": 6,
+  "lines_to_read": 21,
+  "read_by_a_person": "Read on the text layer, 7 Dec 2026, every leaf the look names. Three headings are this bird’s, and none stands over an account. “CORVUS CRYPTOLEUCUS.” in the British Museum’s Catalogue of Birds, vol. 3 (leaf 33) is a catalogue’s entry. “2. Corvus cryptoleucus.” in Salvin and Godman’s Biologia Centrali-Americana, Aves, vol. 1 (leaf 537, printed page 488) has the older names, a description in the words of Baird, Brewer and Ridgway, the places it was taken, and the remark that the writers have nothing to add. “63. CORVUS CRYPTOLEUCUS, Couch.—White-necked Crow.” in the tenth volume of the Pacific Railroad Reports (leaf 625) has one line: seen abundantly on the Llano Estacado. The other headings are other birds’ (a storm petrel in the Catalogue, vol. 25; other crows in Audubon 1840, Coues 1903 and the Biologia). The bird is written without a book."
+ },
+ "page": {},
+ "left_out": [],
+ "dropped": [],
+ "uses": []
+}

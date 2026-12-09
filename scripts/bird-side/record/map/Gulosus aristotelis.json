@@ -1,0 +1,164 @@
+{
+ "bird": "Gulosus aristotelis",
+ "fills": [
+  {
+   "area": "su-SCT",
+   "kind": "lives",
+   "words": "the west coast of Scotland",
+   "fact": "map1"
+  },
+  {
+   "area": "IRL",
+   "kind": "lives",
+   "words": "to a great extent along Ireland, as well as in South Wales, and in England",
+   "fact": "map2",
+   "why": "in this book of 1899 Ireland is the whole island, which is two lands on this map, Ireland and Northern Ireland; a name that holds several lands fills each of them",
+   "why_fact": "map2w"
+  },
+  {
+   "area": "su-NIR",
+   "kind": "lives",
+   "words": "to a great extent along Ireland, as well as in South Wales, and in England",
+   "fact": "map2",
+   "why": "in this book of 1899 Ireland is the whole island, which is two lands on this map, Ireland and Northern Ireland; a name that holds several lands fills each of them",
+   "why_fact": "map2w"
+  },
+  {
+   "area": "su-WLS",
+   "kind": "lives",
+   "words": "to a great extent along Ireland, as well as in South Wales, and in England",
+   "fact": "map2",
+   "why": "in this book of 1899 Ireland is the whole island, which is two lands on this map, Ireland and Northern Ireland; a name that holds several lands fills each of them",
+   "why_fact": "map2w"
+  },
+  {
+   "area": "su-ENG",
+   "kind": "lives",
+   "words": "to a great extent along Ireland, as well as in South Wales, and in England",
+   "fact": "map2",
+   "why": "in this book of 1899 Ireland is the whole island, which is two lands on this map, Ireland and Northern Ireland; a name that holds several lands fills each of them",
+   "why_fact": "map2w"
+  },
+  {
+   "area": "FRO",
+   "kind": "lives",
+   "words": "common in the Færoes and on the coast of Norway",
+   "fact": "map3"
+  },
+  {
+   "area": "su-NOR",
+   "kind": "lives",
+   "words": "common in the Færoes and on the coast of Norway",
+   "fact": "map3"
+  },
+  {
+   "area": "DEU",
+   "kind": "lives",
+   "words": "rare on the German shores of the North Sea",
+   "fact": "map4",
+   "why": "rare there, the book says: few, yet found",
+   "why_fact": "map4w"
+  },
+  {
+   "area": "GGY",
+   "kind": "breeds",
+   "words": "It breeds in the Channel Islands, and along the Atlantic coasts of France, Spain, Portugal, and Morocco",
+   "fact": "map5",
+   "why": "the Channel Islands are two lands on this map, Guernsey and Jersey; a name that holds several lands fills each of them",
+   "why_fact": "map5w"
+  },
+  {
+   "area": "JEY",
+   "kind": "breeds",
+   "words": "It breeds in the Channel Islands, and along the Atlantic coasts of France, Spain, Portugal, and Morocco",
+   "fact": "map5",
+   "why": "the Channel Islands are two lands on this map, Guernsey and Jersey; a name that holds several lands fills each of them",
+   "why_fact": "map5w"
+  },
+  {
+   "area": "su-FXX",
+   "kind": "breeds",
+   "words": "It breeds in the Channel Islands, and along the Atlantic coasts of France, Spain, Portugal, and Morocco",
+   "fact": "map5",
+   "why": "the Channel Islands are two lands on this map, Guernsey and Jersey; a name that holds several lands fills each of them",
+   "why_fact": "map5w"
+  },
+  {
+   "area": "su-ESX",
+   "kind": "breeds",
+   "words": "It breeds in the Channel Islands, and along the Atlantic coasts of France, Spain, Portugal, and Morocco",
+   "fact": "map5",
+   "why": "the Channel Islands are two lands on this map, Guernsey and Jersey; a name that holds several lands fills each of them",
+   "why_fact": "map5w"
+  },
+  {
+   "area": "su-PRX",
+   "kind": "breeds",
+   "words": "It breeds in the Channel Islands, and along the Atlantic coasts of France, Spain, Portugal, and Morocco",
+   "fact": "map5",
+   "why": "the Channel Islands are two lands on this map, Guernsey and Jersey; a name that holds several lands fills each of them",
+   "why_fact": "map5w"
+  },
+  {
+   "area": "MAR",
+   "kind": "breeds",
+   "words": "It breeds in the Channel Islands, and along the Atlantic coasts of France, Spain, Portugal, and Morocco",
+   "fact": "map5",
+   "why": "the Channel Islands are two lands on this map, Guernsey and Jersey; a name that holds several lands fills each of them",
+   "why_fact": "map5w"
+  },
+  {
+   "area": "ISL",
+   "kind": "lives",
+   "words": "Iceland",
+   "fact": "mapw1",
+   "source": "wikipedia"
+  },
+  {
+   "area": "su-DNK",
+   "kind": "lives",
+   "words": "Denmark",
+   "fact": "mapw2",
+   "source": "wikipedia"
+  },
+  {
+   "area": "HRV",
+   "kind": "lives",
+   "words": "Dalmatia and Istria, Croatia",
+   "fact": "mapw3",
+   "source": "wikipedia"
+  }
+ ],
+ "not_drawn": [
+  {
+   "words": "its islands up to the Shetlands",
+   "why": "a limit (“up to”): how far north among Scotland’s islands; no area of the map’s set has the name",
+   "fact": "nd1"
+  },
+  {
+   "words": "from the Isle of Wight westward",
+   "why": "a limit and a direction (“from … westward”); England, which the book names with it, is filled",
+   "fact": "nd2"
+  },
+  {
+   "words": "Westward of Iceland the Shag has not yet been found",
+   "why": "a direction, and a place where the book says the bird is missing; the book does not say that it is found in Iceland itself",
+   "fact": "nd3"
+  },
+  {
+   "words": "on the islands along the Murman coast of Russian Lapland",
+   "why": "islands off the coast of one district; no area of the map’s set has the name",
+   "fact": "nd4"
+  },
+  {
+   "words": "it is scarcely known to enter the Baltic",
+   "why": "a sea, and the book says the bird is all but missing from it",
+   "fact": "nd5"
+  },
+  {
+   "words": "found throughout the Mediterranean",
+   "why": "a sea, not a land; no area of the map’s set has the name",
+   "fact": "nd6"
+  }
+ ]
+}

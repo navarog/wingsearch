@@ -1,0 +1,26 @@
+{
+ "bird": "Anas superciliosa",
+ "files": {
+  "sections/wikipedia/Pacific_black_duck.html": {
+   "url": "https://en.wikipedia.org/wiki/Pacific_black_duck",
+   "fetched": "2026-12-07T12:27:17Z",
+   "bytes": 184906,
+   "sha256": "7223d2f32af674a183e086b2983caf57abbb9ce9df2c70764dbf92cba77a8c49",
+   "licence": "CC BY-SA 4.0"
+  },
+  "sections/wikidata/Q757271.json": {
+   "url": "https://www.wikidata.org/wiki/Special:EntityData/Q757271.json",
+   "fetched": "2026-12-05T03:04:36Z",
+   "bytes": 144777,
+   "sha256": "46f32f70eb4fcd95146ae74c4cdca98a2edc034c531fc5486f9ddc1b171a67b0",
+   "licence": "CC0 1.0"
+  },
+  "sections/wikidata/Q757271.html": {
+   "url": "https://www.wikidata.org/wiki/Q757271",
+   "fetched": "2026-12-07T12:27:27Z",
+   "bytes": 519734,
+   "sha256": "08306b8bfeca10c12a46b8552b8aba7ead07c7b960b348a2a5dd4a465e2ec782",
+   "licence": "CC0 1.0"
+  }
+ }
+}

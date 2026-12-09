@@ -1,0 +1,48 @@
+{
+ "schema": "bird-side/1",
+ "scientific": "Volatinia jacarina",
+ "common": "Blue-Black Grassquit",
+ "card": {
+  "id": 610,
+  "common": "Blue-Black Grassquit",
+  "set": "americas",
+  "points": 2.0,
+  "wingspan_cm": 15,
+  "egg_limit": 4.0,
+  "nest": "bowl",
+  "habitats": [
+   "grassland"
+  ],
+  "food": {
+   "seed": 2
+  },
+  "food_or": false,
+  "food_alt": false,
+  "continents": [
+   "Central America",
+   "South America"
+  ],
+  "fact_line": "As a display, male grassquits jump vertically from a perch several times per minute.",
+  "power": "Copy the brown power of a bird in another player’s grassland.",
+  "color": "brown",
+  "predator": false,
+  "from": "the site’s repository (github.com/navarog/wingsearch), src/assets/data/master.json at commit a9ccdc7 of its master branch (4 Dec 2026, 18:32 UTC)"
+ },
+ "names": [],
+ "headings": [],
+ "items": [],
+ "book": "none",
+ "look": {
+  "file": "look/Volatinia jacarina.json",
+  "result": "a line set as a heading carries the name: read the leaf",
+  "volumes_searched": 32,
+  "volumes_not_searched": 0,
+  "headings_found": 15,
+  "lines_to_read": 20,
+  "read_by_a_person": "Read on the text layer, 7 Dec 2026, the leaves the look names. Three entries are this bird’s, and all three are catalogue entries. “1. Volatinia jacarini.” in the British Museum’s Catalogue, vol. 12, leaves 172 and 173: the older names with where each was printed. “1. Volatinia splendens.” in Salvin and Godman’s Biologia Centrali-Americana, Aves, vol. 1, leaves 406 and 407: older names, the places it was collected, where it is found, a few lines on the male springing up from its perch, and Salmon’s nests near Medellin. “Volatinia jacarini splendens (Vieillot). Blue-black Grassquit.” in Ridgway’s Birds of North and Middle America, 1901, leaves 561 to 564: the plumage, the measures, the range and the older names. The lines in Gray’s Genera are lists of names. All three texts are catalogues, and by the plan’s rule a catalogue’s entry is no account: the bird is written without a book."
+ },
+ "page": {},
+ "left_out": [],
+ "dropped": [],
+ "uses": []
+}

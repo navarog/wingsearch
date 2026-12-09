@@ -1,0 +1,35 @@
+{
+ "bird": "Orthotomus sutorius",
+ "fills": [
+  {
+   "area": "LKA",
+   "kind": "lives",
+   "words": "ubiquitous in Ceylon, inhabiting the whole island",
+   "fact": "map1"
+  },
+  {
+   "area": "IND",
+   "kind": "lives",
+   "words": "In India this little bird is spread throughout the whole country",
+   "fact": "map2"
+  },
+  {
+   "area": "MMR",
+   "kind": "lives",
+   "words": "thence into Burmah and Tenasserim",
+   "fact": "map3"
+  }
+ ],
+ "not_drawn": [
+  {
+   "words": "In the Himalayas it breeds up to 4000 feet",
+   "why": "a range of mountains, which is no area of the map’s set",
+   "fact": "nd1"
+  },
+  {
+   "words": "in Sindh it has likewise been procured",
+   "why": "the book says only that the bird has been procured there",
+   "fact": "nd2"
+  }
+ ]
+}

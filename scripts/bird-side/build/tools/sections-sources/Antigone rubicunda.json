@@ -1,0 +1,40 @@
+{
+ "bird": "Antigone rubicunda",
+ "files": {
+  "sections/wikipedia/Brolga.html": {
+   "url": "https://en.wikipedia.org/wiki/Brolga",
+   "fetched": "2026-12-07T20:27:47Z",
+   "bytes": 263751,
+   "sha256": "cccf78f0bee1879d31bbb4a6c376a4a894c03e5689ee15c638ba8898e7e55d6e",
+   "licence": "CC BY-SA 4.0"
+  },
+  "sections/wikidata/Q926178.json": {
+   "url": "https://www.wikidata.org/wiki/Special:EntityData/Q926178.json",
+   "fetched": "2026-12-06T13:17:41Z",
+   "bytes": 81506,
+   "sha256": "6f6ddb9af06d38a0af46abc12b093870307dec56037741ca05980218c2714c42",
+   "licence": "CC0 1.0"
+  },
+  "sections/wikidata/Q926178.html": {
+   "url": "https://www.wikidata.org/wiki/Q926178",
+   "fetched": "2026-12-07T20:28:07Z",
+   "bytes": 320839,
+   "sha256": "4802d537dbac371c79678f19a9103d30831bd610844491b6dc1cb00b53294775",
+   "licence": "CC0 1.0"
+  },
+  "sections/wikidata/Q28114148.json": {
+   "url": "https://www.wikidata.org/wiki/Special:EntityData/Q28114148.json",
+   "fetched": "2026-12-05T03:01:05Z",
+   "bytes": 69889,
+   "sha256": "5e4be5443b515f06c429de2f4a64f9c8c8fb69d9757aa233b1baaf7457b682e9",
+   "licence": "CC0 1.0"
+  },
+  "sections/wikidata/Q28114148.html": {
+   "url": "https://www.wikidata.org/wiki/Q28114148",
+   "fetched": "2026-12-07T20:27:57Z",
+   "bytes": 282797,
+   "sha256": "e69998e2736070a795697d81f26b862aff6dc76bf367738b5406a3ca8dbd6495",
+   "licence": "CC0 1.0"
+  }
+ }
+}

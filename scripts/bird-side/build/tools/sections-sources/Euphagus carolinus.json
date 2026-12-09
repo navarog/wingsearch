@@ -1,0 +1,26 @@
+{
+ "bird": "Euphagus carolinus",
+ "files": {
+  "sections/wikipedia/Rusty_blackbird.html": {
+   "url": "https://en.wikipedia.org/wiki/Rusty_blackbird",
+   "fetched": "2026-12-07T12:44:18Z",
+   "bytes": 174955,
+   "sha256": "58c3c52220f9f698083dd8f457928afbe1622217c1fa290d9fbbcbce45ae61a6",
+   "licence": "CC BY-SA 4.0"
+  },
+  "sections/wikidata/Q1314688.json": {
+   "url": "https://www.wikidata.org/wiki/Special:EntityData/Q1314688.json",
+   "fetched": "2026-12-05T05:51:05Z",
+   "bytes": 146696,
+   "sha256": "b95c2e40da226836449b96e51fc71940f5a72d990c4cb20e95ff9a60bdd7810c",
+   "licence": "CC0 1.0"
+  },
+  "sections/wikidata/Q1314688.html": {
+   "url": "https://www.wikidata.org/wiki/Q1314688",
+   "fetched": "2026-12-07T12:44:54Z",
+   "bytes": 537441,
+   "sha256": "98d650adc9919ef67e9a12b71d6c90e01fe2ec66c45cf3a66b0a00db35b15fa7",
+   "licence": "CC0 1.0"
+  }
+ }
+}

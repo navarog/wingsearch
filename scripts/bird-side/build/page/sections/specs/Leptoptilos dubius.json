@@ -1,0 +1,829 @@
+{
+ "bird": "Leptoptilos dubius",
+ "slug": "greater-adjutant",
+ "name": "Greater Adjutant",
+ "sources": {
+  "wikipedia": "Greater_adjutant",
+  "wikidata": "Q644012"
+ },
+ "why": [
+  "The article tells twice where the English name comes from: the stiff walk of a soldier. So the lead is the march, with the bird’s height and the reach of its wings beside it and its life as a scavenger among vultures; the four measures stand on one ruler under Size and look.",
+  "The bird has no book and no picture: the page rests on the article, the item’s status and the card’s nest. Its map is filled only for the two lands that a sentence names outright as the home of a breeding population (Assam and Cambodia); where the article gives numbers the page draws them (the months at the nest, the nests of one colony in 2006 and in 2014)."
+ ],
+ "parts": [
+  {
+   "part": "lead",
+   "title": "The marching stork",
+   "tiles": [
+    {
+     "line": {
+      "id": "lead1",
+      "say": "This huge stork is named for its walk. On the ground it marches stiffly, like a soldier: hence the English name adjutant.",
+      "on": [
+       "wp:lead/p1/s8",
+       "wp:Taxonomy/p5/s2",
+       "wp:Description/p1/s1",
+       "wp:lead/p1/s1"
+      ]
+     },
+     "big": true
+    },
+    {
+     "figs": [
+      {
+       "kicker": "How tall it stands",
+       "stat": {
+        "id": "tall",
+        "fig": "145–150",
+        "unit": "cm",
+        "as": "145–150 cm",
+        "on": [
+         "wp:Description/p1/s1"
+        ]
+       }
+      },
+      {
+       "kicker": "Wings, tip to tip, on average",
+       "stat": {
+        "id": "span",
+        "fig": "250",
+        "unit": "cm",
+        "as": "250 cm",
+        "on": [
+         "wp:Description/p1/s2"
+        ]
+       }
+      }
+     ]
+    },
+    {
+     "line": {
+      "id": "lead2",
+      "say": "By day it soars on rising warm air together with vultures, and like them it is a scavenger.",
+      "on": [
+       "wp:lead/p1/s6"
+      ]
+     },
+     "more": {
+      "id": "lead2b",
+      "say": "It has a bare head, a pouch on its neck and a massive bill shaped like a wedge.",
+      "on": [
+       "wp:lead/p1/s5"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "size",
+   "title": "Size and look",
+   "tiles": [
+    {
+     "figs": [
+      {
+       "kicker": "Length, on average",
+       "stat": {
+        "id": "len",
+        "fig": "136",
+        "unit": "cm",
+        "as": "136 cm",
+        "on": [
+         "wp:Description/p1/s2"
+        ]
+       }
+      },
+      {
+       "kicker": "Its bill, on average",
+       "stat": {
+        "id": "bill",
+        "fig": "32.2",
+        "unit": "cm",
+        "as": "32.2 cm",
+        "on": [
+         "wp:Description/p1/s7"
+        ]
+       }
+      },
+      {
+       "kicker": "Weight of young captive birds",
+       "stat": {
+        "id": "weight",
+        "fig": "8–11",
+        "unit": "kg",
+        "as": "8 to 11 kg",
+        "on": [
+         "wp:Description/p1/s4"
+        ]
+       }
+      }
+     ]
+    },
+    {
+     "ruler": {
+      "rows": [
+       {
+        "of": "tall",
+        "label": "Standing height"
+       },
+       {
+        "of": "len",
+        "label": "Length (average)"
+       },
+       {
+        "of": "span",
+        "label": "Wingspan (average)"
+       },
+       {
+        "of": "bill",
+        "label": "Bill (average)",
+        "other": true
+       }
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "look1",
+      "say": "A grown bird’s wings are dark, with light grey feathers that stand out against them; its underside is whitish. A white ruff circles the bottom of its bare neck, whose skin is yellow to red.",
+      "on": [
+       "wp:Description/p1/s12",
+       "wp:Description/p1/s13",
+       "wp:Description/p1/s10"
+      ]
+     },
+     "more": {
+      "id": "look1b",
+      "say": "When it breeds, its neck and pouch go bright orange, and the tops of the grey legs redden.",
+      "on": [
+       "wp:Description/p1/s11"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "habitat",
+   "tiles": [
+    {
+     "line": {
+      "id": "hab1",
+      "say": "Look for it in shallow lakes, on lake beds that are drying out, and on rubbish dumps. It usually goes about alone or in a small group.",
+      "on": [
+       "wp:Behaviour_and_ecology/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "hab2",
+      "say": "In the 1800s it was extremely common in Calcutta in summer and the rainy season. Great numbers were seen at rubbish sites, and standing on the tops of buildings.",
+      "on": [
+       "wp:Distribution/p2/s4",
+       "wp:In_culture/p1/s4"
+      ]
+     },
+     "more": {
+      "id": "hab2b",
+      "say": "On the Ghats of Calcutta the gatherings shrank and, by early in the 1900s, were gone altogether. Better sanitation may be why, it has been suggested.",
+      "on": [
+       "wp:Distribution/p2/s5",
+       "wp:Distribution/p2/s6"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "food",
+   "tiles": [
+    {
+     "line": {
+      "id": "food1",
+      "say": "Its main food is carrion: animals that are already dead. Its bare head and neck are an adaptation, like those of the vultures.",
+      "on": [
+       "wp:Feeding/p1/s4"
+      ]
+     },
+     "more": {
+      "id": "food1b",
+      "say": "It is often found on rubbish dumps, and it will eat the droppings of animals and people.",
+      "on": [
+       "wp:Feeding/p1/s5"
+      ]
+     }
+    },
+    {
+     "tiles": [
+      {
+       "icon": "lorc/frog",
+       "word": {
+        "id": "eat1",
+        "wpw": "wp:Feeding/p1/s1",
+        "from": "frogs"
+       }
+      },
+      {
+       "icon": "delapouite/flying-beetle",
+       "word": {
+        "id": "eat2",
+        "wpw": "wp:Feeding/p1/s1",
+        "from": "large insects"
+       }
+      },
+      {
+       "icon": "lorc/snake",
+       "word": {
+        "id": "eat3",
+        "wpw": "wp:Feeding/p1/s1",
+        "from": "reptiles"
+       }
+      },
+      {
+       "icon": "delapouite/rat",
+       "word": {
+        "id": "eat4",
+        "wpw": "wp:Feeding/p1/s1",
+        "from": "rodents"
+       }
+      }
+     ],
+     "tiles_note": "A beetle stands for “large insects”, a snake for “reptiles” and a rat for “rodents”."
+    },
+    {
+     "figs": [
+      {
+       "kicker": "Kinds of fish found as its prey in Assam",
+       "stat": {
+        "id": "fish",
+        "fig": "36",
+        "unit": "species",
+        "as": "36 fish prey species",
+        "on": [
+         "wp:Feeding/p1/s3"
+        ]
+       }
+      },
+      {
+       "kicker": "Many of those fish weighed",
+       "stat": {
+        "id": "fishkg",
+        "fig": "2–3",
+        "unit": "kg",
+        "as": "about 2 to 3 kg",
+        "on": [
+         "wp:Feeding/p1/s3"
+        ],
+        "q": "about"
+       }
+      }
+     ]
+    },
+    {
+     "line": {
+      "id": "food2",
+      "say": "It also takes birds. Wild ducks that came within its reach are known to have been attacked and swallowed whole.",
+      "on": [
+       "wp:Feeding/p1/s1",
+       "wp:Feeding/p1/s2"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "nesting",
+   "tiles": [
+    {
+     "figs": [
+      {
+       "kicker": "Eggs in a clutch",
+       "stat": {
+        "id": "clutch",
+        "fig": "3–4",
+        "unit": "eggs",
+        "as": "usually of three or four white eggs",
+        "on": [
+         "wp:Breeding/p1/s12"
+        ],
+        "q": "usually"
+       }
+      },
+      {
+       "kicker": "Days from laying to hatching",
+       "stat": {
+        "id": "incub",
+        "fig": "35",
+        "unit": "days",
+        "as": "about 35 days",
+        "on": [
+         "wp:Breeding/p1/s13"
+        ],
+        "q": "about"
+       }
+      }
+     ]
+    },
+    {
+     "line": {
+      "id": "nest1",
+      "say": "For a nest it builds a big platform of twigs, out at the tip of an almost level branch in a tall tree.",
+      "on": [
+       "wp:Breeding/p1/s2"
+      ]
+     },
+     "more": {
+      "id": "nest1b",
+      "say": "It is rarely set in a fork near the middle of the tree, so the birds can fly in and out with ease.",
+      "on": [
+       "wp:Breeding/p1/s3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "eggs1",
+      "say": "The white eggs come one or two days apart. Both parents sit on them, from the first egg on.",
+      "on": [
+       "wp:Breeding/p1/s12",
+       "wp:Breeding/p1/s13"
+      ]
+     },
+     "more": {
+      "id": "eggs1b",
+      "say": "It breeds in winter, in colonies that other big water birds may share: the spot-billed pelican, for one.",
+      "on": [
+       "wp:Breeding/p1/s1"
+      ]
+     }
+    },
+    {
+     "ruler": {
+      "rows": [
+       {
+        "label": "Time a chick is fed at the nest",
+        "stat": {
+         "id": "fed",
+         "fig": "5",
+         "unit": "months",
+         "as": "about five months",
+         "on": [
+          "wp:Breeding/p1/s16"
+         ],
+         "q": "about"
+        }
+       },
+       {
+        "label": "Age at leaving the nest",
+        "other": true,
+        "stat": {
+         "id": "fly",
+         "fig": "4",
+         "unit": "months",
+         "as": "about four months",
+         "on": [
+          "wp:Breeding/p1/s20"
+         ],
+         "q": "about"
+        }
+       }
+      ],
+      "note": "The young that have left still get food from their parents now and then."
+     }
+    },
+    {
+     "card": {
+      "id": "card-nest",
+      "card": "nest"
+     },
+     "label": "On the game card, the nest is:"
+    }
+   ]
+  },
+  {
+   "part": "behaviour",
+   "tiles": [
+    {
+     "line": {
+      "id": "beh1",
+      "say": "It makes sound mainly by clattering its bill, held high. At nesting time above all, it also grunts low, moos or roars.",
+      "on": [
+       "wp:Description/p2/s1",
+       "wp:Description/p2/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "beh2",
+      "say": "Most storks fly with the neck stretched out. This bird and the two other storks of its genus draw the neck in, as herons do: possibly because of the heavy bill.",
+      "on": [
+       "wp:Taxonomy/p5/s1",
+       "wp:Taxonomy/p3/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "beh3",
+      "say": "It will sometimes sit hunched and still for a long while. It may also hold its wings spread wide, presumably to control its temperature.",
+      "on": [
+       "wp:Behaviour_and_ecology/p1/s2",
+       "wp:Behaviour_and_ecology/p1/s3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "beh4",
+      "say": "A male marks out his nesting place and chases other birds away. When a female perches near, he plucks fresh twigs and lays them before her.",
+      "on": [
+       "wp:Breeding/p1/s6",
+       "wp:Breeding/p1/s8"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "range",
+   "map_wikipedia": [
+    {
+     "area": "IN-AS",
+     "kind": "breeds",
+     "rule": "named",
+     "word": {
+      "id": "mapw1",
+      "wpw": "wp:lead/p1/s3",
+      "from": "Assam"
+     }
+    },
+    {
+     "area": "KHM",
+     "kind": "breeds",
+     "rule": "named",
+     "word": {
+      "id": "mapw2",
+      "wpw": "wp:lead/p1/s3",
+      "from": "Cambodia"
+     }
+    }
+   ],
+   "which": {
+    "id": "which",
+    "say": "Assam and Cambodia are filled whole, though the sentence speaks only of a breeding population in each.",
+    "on": [
+     "wp:lead/p1/s3"
+    ]
+   },
+   "map_note": {
+    "text": "Filled only for sentences of Wikipedia’s. Of India, Assam alone is filled: the sentence names that state. The colony round Bhagalpur and the plains of the Ganges have no fill of their own. Pakistan, Nepal, Bangladesh, Myanmar, Thailand, Laos and Vietnam, where the bird is probably gone, are left unfilled, like the rest of southern Asia.",
+    "of": [
+     "mapw1",
+     "mapw2",
+     "rng1",
+     "rng1b",
+     "rng2"
+    ]
+   },
+   "tiles": [
+    {
+     "line": {
+      "id": "rng1",
+      "say": "Once it lived widely over southern Asia. Today only three breeding populations are left: one in Cambodia and two in India, the larger in the state of Assam and the other round Bhagalpur.",
+      "on": [
+       "wp:lead/p1/s3"
+      ]
+     },
+     "more": {
+      "id": "rng1b",
+      "say": "It is probably gone from Pakistan, Nepal, Bangladesh, Myanmar, Thailand, Laos and Vietnam.",
+      "on": [
+       "wp:Distribution/p1/s10"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "rng2",
+      "say": "When they are not breeding, the storks of the Indian region spread out widely, mainly over the plains of the Ganges.",
+      "on": [
+       "wp:Distribution/p2/s1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "conservation",
+   "tiles": [
+    {
+     "status": {
+      "id": "status",
+      "wd": "P141"
+     },
+     "also": {
+      "id": "status-wp",
+      "say": "Near Threatened is the listing it gives too. Yet one sentence still calls the bird endangered, and another speaks of endangerment.",
+      "on": [
+       "wp:Status_and_conservation/p1/s3",
+       "wp:Status_and_conservation/p4/s1",
+       "wp:lead/p1/s9"
+      ]
+     }
+    },
+    {
+     "figs": [
+      {
+       "kicker": "Grown birds in the world, 2023 estimate",
+       "stat": {
+        "id": "pop",
+        "fig": "1,360–1,510",
+        "unit": "birds",
+        "as": "1,360–1,510 mature individuals",
+        "on": [
+         "wp:Status_and_conservation/p1/s2"
+        ]
+       },
+       "whose": "This small population seems to be growing."
+      },
+      {
+       "kicker": "Chicks lost to falls from the nest",
+       "stat": {
+        "id": "falls",
+        "fig": "15",
+        "unit": "%",
+        "as": "Nearly 15%",
+        "on": [
+         "wp:Status_and_conservation/p2/s2"
+        ],
+        "q": "nearly"
+       }
+      }
+     ]
+    },
+    {
+     "ruler": {
+      "rows": [
+       {
+        "label": "Nests when found, in 2006",
+        "stat": {
+         "id": "nests06",
+         "fig": "35",
+         "unit": "nests",
+         "as": "about 35 nests",
+         "on": [
+          "wp:Distribution/p1/s7"
+         ],
+         "q": "about"
+        }
+       },
+       {
+        "label": "Nests in 2014",
+        "other": true,
+        "stat": {
+         "id": "nests14",
+         "fig": "75",
+         "unit": "nests",
+         "as": "75 nests",
+         "on": [
+          "wp:Distribution/p1/s8"
+         ]
+        }
+       }
+      ],
+      "note": "A small colony near Bhagalpur, found in 2006, had grown by 2014."
+     }
+    },
+    {
+     "line": {
+      "id": "con1",
+      "say": "Drained wetlands, pollution and other disturbance cost it places to nest and feed. With hunting and egg-taking in the past, that brought its numbers far down.",
+      "on": [
+       "wp:Status_and_conservation/p1/s1"
+      ]
+     },
+     "more": {
+      "id": "con1b",
+      "say": "Some helpers hang nets under the nests, so that falling chicks are not hurt. The fallen chicks are raised in pens for about five months, then set free.",
+      "on": [
+       "wp:Status_and_conservation/p2/s2",
+       "wp:Status_and_conservation/p2/s3"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "fun",
+   "facts": [
+    {
+     "head": {
+      "id": "ff1",
+      "say": "Some people used to think its neck pouch stored food. It does not: in 1825 Dr. John Adam cut a specimen open and found that the pouch held mainly air.",
+      "on": [
+       "wp:Description/p1/s16",
+       "wp:Description/p1/s17"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff2",
+      "say": "In Calcutta the storks were thought good scavengers, and a law was made to protect them. Hurting or killing one cost a fine of fifty rupees.",
+      "on": [
+       "wp:In_culture/p1/s9",
+       "wp:In_culture/p1/s10"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff3",
+      "say": "Local people in the Kamrup district of Assam once took the storks for pests. Now they are proud to guard the birds and the trees they breed in.",
+      "on": [
+       "wp:Status_and_conservation/p3/s1",
+       "wp:Status_and_conservation/p3/s2"
+      ]
+     },
+     "more": {
+      "id": "ff3b",
+      "say": "Their hymns now hold prayers for the storks’ safety, and their traditional weaving shows stork designs.",
+      "on": [
+       "wp:Status_and_conservation/p3/s3"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "names",
+   "tiles": [
+    {
+     "line": {
+      "id": "nam1",
+      "say": "In Bengal and Assam it is called hargila, a name said to mean bone-swallower.",
+      "on": [
+       "wp:In_culture/p1/s6"
+      ]
+     },
+     "more": {
+      "id": "nam1b",
+      "say": "One sentence of the article takes the name from Assamese words, another from Sanskrit roots.",
+      "on": [
+       "wp:lead/p1/s12",
+       "wp:In_culture/p1/s6"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam2",
+      "say": "John Latham, an English bird scientist, described it in 1785. His book calls it the giant crane.",
+      "on": [
+       "wp:Taxonomy/p1/s1"
+      ]
+     },
+     "more": {
+      "id": "nam2b",
+      "say": "In 1789 Johann Friedrich Gmelin, a naturalist from Germany, gave it the scientific name Ardea dubia.",
+      "on": [
+       "wp:Taxonomy/p1/s5"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam3",
+      "say": "Victorians first knew it as the gigantic crane; the name Asiatic marabou came later.",
+      "on": [
+       "wp:In_culture/p1/s3"
+      ]
+     },
+     "more": {
+      "id": "nam3b",
+      "say": "In Calcutta, where it was especially common in the 1800s, it was called the Calcutta adjutant and stood on the city’s coat of arms.",
+      "on": [
+       "wp:lead/p1/s11"
+      ]
+     }
+    }
+   ]
+  }
+ ],
+ "candidates": [
+  {
+   "say": "In 2008 the whole population was put at around a thousand birds.",
+   "on": [
+    "wp:lead/p1/s10"
+   ],
+   "why": "the newer estimate, of 2023, stands as the figure; the older sentence writes its number as a word, which a figure cannot carry"
+  },
+  {
+   "say": "A captive bird lived 43 years, the longest life on record.",
+   "on": [
+    "wp:Parasites,_diseases_and_mortality/p1/s4"
+   ],
+   "why": "a record by itself is no fun fact, and no part had a tile free for it"
+  },
+  {
+   "say": "Within a week a chick is twice the size it was; at a month old it can stand and walk about on the nest.",
+   "on": [
+    "wp:Breeding/p1/s17"
+   ],
+   "why": "Nesting has its four tiles, and three fun facts are the most a page holds"
+  },
+  {
+   "say": "Kites and vultures often keep it company.",
+   "on": [
+    "wp:Behaviour_and_ecology/p1/s2"
+   ],
+   "why": "left out for length; the lead already has it soaring with vultures"
+  },
+  {
+   "say": "Nobody has published the weight of a wild bird; one bird raised in care weighed 8 kg when it was grown.",
+   "on": [
+    "wp:Description/p1/s3",
+    "wp:Description/p1/s5"
+   ],
+   "why": "the page shows the weights of young birds in captivity; one bird’s weight beside them would pass the length"
+  },
+  {
+   "say": "A myth that the emperor Babur wrote down: a stone inside the bird’s skull was said to cure every poison.",
+   "on": [
+    "wp:In_culture/p3/s1"
+   ],
+   "why": "a tale about the bird, not a fact of it; three fun facts are the most"
+  },
+  {
+   "say": "About 250 AD the writer Aelian told of it as a large Indian bird whose crop looks like a bag of leather.",
+   "on": [
+    "wp:In_culture/p1/s1"
+   ],
+   "why": "the sentence gives the old name in Greek letters too, which a page does not show; Its names has its three tiles"
+  },
+  {
+   "say": "Swarms of locusts are said to have been its food in Rajasthan.",
+   "on": [
+    "wp:Feeding/p1/s7"
+   ],
+   "why": "the sentence itself says the report has been questioned"
+  },
+  {
+   "say": "Its feathers from under the tail were sold in London’s plume trade.",
+   "on": [
+    "wp:In_culture/p2/s1"
+   ],
+   "why": "left out for length"
+  },
+  {
+   "say": "In 1989 the breeding birds of Assam were put at 115; for 1994 to 1996 those of the Brahmaputra valley at about 600.",
+   "on": [
+    "wp:Distribution/p1/s6"
+   ],
+   "why": "older counts of parts of the range; the second number has no unit word beside it, and the estimate of 2023 for the world stands"
+  },
+  {
+   "say": "For a long time hardly anyone knew where it bred. In 1877 a very large colony was found in Burma; by the 1930s it had vanished.",
+   "on": [
+    "wp:Distribution/p1/s2",
+    "wp:Distribution/p1/s4"
+   ],
+   "why": "a colony long gone; the Range keeps to where the bird is today, and the map’s line would have one land more to name"
+  },
+  {
+   "say": "A healthy grown bird has no natural enemy; the early deaths on record were all caused by people, directly or not.",
+   "on": [
+    "wp:Parasites,_diseases_and_mortality/p1/s2"
+   ],
+   "why": "left out for length; Conservation tells what made the numbers fall"
+  },
+  {
+   "say": "A paired female lays her bill and head against the male’s breast, and his bill then rests across her neck.",
+   "on": [
+    "wp:Breeding/p1/s10"
+   ],
+   "why": "one line of courtship stands under Behaviour; more would crowd the part"
+  }
+ ],
+ "not_found": [],
+ "doubts": [
+  "The name: the card calls the bird Greater Adjutant, and so does the article; the page’s head is the card’s.",
+  "The status: the item holds two statements. The one of the best rank (near threatened, the Red List’s edition 2025.2) is shown; the older one (endangered, edition 2021.3) has the normal rank and is not. The article agrees with the newer one in one sentence, calls the bird endangered in another, and speaks of endangerment in its opening: all three stand under the status as what the article says. A fourth sentence names the IUCN only for where the bird lives and where it is probably gone.",
+  "The name hargila: the article’s opening takes it from Assamese words, its part on culture from Sanskrit roots. The page says what both agree on (bone-swallower) and names the disagreement in a small line.",
+  "How many there are: about a thousand for 2008 in the opening, 1,360 to 1,510 grown birds for 2023 further down, and older counts for Assam (115 in 1989) and the Brahmaputra valley (about 600 in 1994 to 1996). The page shows the newest as a figure; the others are in the candidates.",
+  "The wingspan: the article’s average is 250 cm; the card prints 261 cm, which a page does not show.",
+  "The weight: the article says no weight of a wild bird has been published. It gives 8 to 11 kg for young birds in captivity (shown, named as that) and, for one bird raised in care, 4.71 kg as a nestling and 8 kg when grown (not shown).",
+  "Wikidata’s “litter size” of 2.8 is no whole number and is not shown; the clutch is the article’s. Its statements “endemic to” name nineteen parks and wetlands, most with a reference to eBird alone: not shown.",
+  "The months at the nest: one sentence gives about five months of feeding at the nest, another has the young leave it at about four months of age and still be fed now and then. Both stand on one ruler as the article has them, with the second sentence’s rest under it.",
+  "The breeding places: the opening counts three populations (Assam, round Bhagalpur, Cambodia); the part on distribution names Kaziranga, Assam, a lake and a wildlife sanctuary without saying in which land the last two lie. The page follows the opening.",
+  "The map rests on sentences alone. Filled: Assam (breeds, named) and Cambodia (breeds, named), both for the opening’s sentence on the three breeding populations. India is filled in Assam only: by the ruling of 6 Dec 2026 a land of which a sentence names a part that the set has is filled in that part and not whole. The second Indian population is placed round a town (Bhagalpur) that is no area of the set, and no sentence says in which state it lies: not drawn.",
+  "Not filled, hedged or gone: Pakistan, Nepal, Bangladesh, Myanmar, Thailand, Laos and Vietnam (probably gone); Myanmar under its older name too (a colony gone since the 1930s); West Bengal (the gatherings in Calcutta ended early in the 1900s; “Bengal” stands only where the local name is told); Vietnam’s north (fossils, with a “possibly”). Rajasthan is named in a sentence about a food report that has been questioned, and is called a land where the bird is extremely rare: not filled, as a land named in passing and with a hedge. The ruling of 7 Dec 2026 on a land that an old book calls rare (filled) was not taken to reach this sentence; the builder may put it as a question. Bihar is named only for a belief about the bird: no place of the bird by that sentence.",
+  "The food pictures: the main food, carrion, has no picture in the build and is said in a line. The four pictures show live prey of one sentence; three are stand-ins that readers have held before (a beetle, a snake, a rat), and the frog under “frogs” has yet to be read against its word."
+ ],
+ "status_read": [
+  {
+   "on": "wp:Distribution/p1/s10",
+   "why": "names the IUCN for where the bird lives today and for seven countries where it is probably gone; no category of the Red List for the bird, and no year"
+  }
+ ]
+}

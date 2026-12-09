@@ -1,0 +1,53 @@
+{
+ "id": "coues1903-2-leaf177",
+ "volume": "coues1903-2",
+ "leaf": 177,
+ "page": "697",
+ "page_from": "the scan data",
+ "source": "keytonorthameric02coue/n176_w1200.jpg",
+ "source_sha256": "38fdb8cadf8e9c657fca54612670d8371cae3f0f5fb88f12c7ee962859d789ab",
+ "source_size": [
+  2230,
+  3657
+ ],
+ "box_set_by_eye": [
+  45,
+  1711,
+  2023,
+  3056
+ ],
+ "cut": [
+  71,
+  1711,
+  2003,
+  3056
+ ],
+ "cut_out": [],
+ "edge_check": {
+  "where": "inside the cut",
+  "dark_share": {
+   "left": 0.0,
+   "right": 0.0,
+   "top": 0.0,
+   "bottom": 0.0
+  },
+  "limit": 0.0015,
+  "result": "paper on all four sides"
+ },
+ "file": "coues1903-2-leaf177.webp",
+ "size": [
+  640,
+  446
+ ],
+ "bytes": 32564,
+ "scan": "https://archive.org/details/keytonorthameric02coue/page/n176/mode/1up",
+ "lettering": "L. A. Fuertes (in the caption); a monogram of joined letters, “LAF”, at the lower left of the cut",
+ "ground": {
+  "holds": true,
+  "says": "published in Boston in 1903; Louis Agassiz Fuertes died in 1927",
+  "makers": [
+   "fuertes"
+  ],
+  "published": 1903
+ }
+}

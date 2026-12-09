@@ -1,0 +1,14 @@
+{
+ "bird": "Ptilinopus perousii",
+ "readings": [
+  {
+   "icon": "delapouite/cherry",
+   "word": "soft fruit",
+   "where": "a picture under a food word",
+   "seen_before_the_word": "three cherries hanging on long stalks that join at the top, with one leaf at the joining point, seen from the side (could also be: other small stalked fruits or berries, less likely)",
+   "verdict": "stand-in",
+   "note": "Cherries are soft fleshy fruit in the everyday sense, so no visitor is misled, but in the stricter gardener's sense soft fruit means berries and currants while cherries count as stone fruit, so this is a close call judged strictly.",
+   "round": "icons-12a-1"
+  }
+ ]
+}

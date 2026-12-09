@@ -1,0 +1,26 @@
+{
+ "bird": "Phodilus badius",
+ "files": {
+  "sections/wikipedia/Oriental_bay_owl.html": {
+   "url": "https://en.wikipedia.org/wiki/Oriental_bay_owl",
+   "fetched": "2026-12-07T12:48:22Z",
+   "bytes": 156207,
+   "sha256": "c5c02702e35d6bc1fdf4e73543c5e5787bec2fc6a765ddf26ace6067e49da140",
+   "licence": "CC BY-SA 4.0"
+  },
+  "sections/wikidata/Q770529.json": {
+   "url": "https://www.wikidata.org/wiki/Special:EntityData/Q770529.json",
+   "fetched": "2026-12-05T05:26:17Z",
+   "bytes": 134573,
+   "sha256": "22c7876f659998792d16c150e06fb559cc30b04eabc26054480fc46bceed8cef",
+   "licence": "CC0 1.0"
+  },
+  "sections/wikidata/Q770529.html": {
+   "url": "https://www.wikidata.org/wiki/Q770529",
+   "fetched": "2026-12-07T12:48:47Z",
+   "bytes": 474212,
+   "sha256": "703fcf63ac3f633760dd515e80bcbd00f0c932f841e76a7ff5d7e0f48964b84f",
+   "licence": "CC0 1.0"
+  }
+ }
+}

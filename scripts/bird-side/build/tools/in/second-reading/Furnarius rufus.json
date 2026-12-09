@@ -1,0 +1,94 @@
+{
+ "about": "answers of the second reading, one per part (item id, then the number of the part), each with the words that were given",
+ "entries": {
+  "s-1": {
+   "same": true,
+   "words": "178. FURNARIUS RUFUS (Gm.). (RED OVEN-BIRD.)"
+  },
+  "number1-1": {
+   "same": true,
+   "note": "The point in 7·8 is a raised point in the print.",
+   "words": "whole length 7·8 inches"
+  },
+  "nest1-1": {
+   "same": true,
+   "words": "The Red Oven-bird is an extremely well-known species in Argentina, and, where found, a great favourite on account of its familiarity with man, its loud, ringing, cheerful voice, and its wonderful mud nest, which it prefers to build near a human habitation, often on a cornice, a projecting beam, or on the roof of the house itself."
+  },
+  "size2-1": {
+   "same": true,
+   "note": "The print has the fraction 8½ as one piece, as in the words.",
+   "words": "It is a stout little bird, about 8½ to 9 inches long, with a slender, slightly-curved beak nearly an inch in length, and strong legs suited to its terrestrial habits."
+  },
+  "voice1-1": {
+   "same": true,
+   "note": "Not certain from the print: 'House-' stands at a line end and 'builder' begins the next line, so the print does not show whether the hyphen of 'House-builder' (as the words have it) belongs to the word or only to the line division. All other letters and marks agree.",
+   "words": "It ranges throughout the Argentine Republic to Bahia Blanca in the south, and is usually named Hornero or Casera (Oven-bird or House-builder), but in Paraguay and Corrientes it is called Alonzo Garsia or Alonzito."
+  },
+  "food1-1": {
+   "same": true,
+   "note": "The ligature æ in larvæ is in the print, as in the words.",
+   "words": "It is resident, pairs for life, and finds its food, which consists of larvæ and worms, exclusively on the ground."
+  },
+  "voice4-1": {
+   "same": true,
+   "note": "Letters and marks agree. Spacing only, not counted under the rule on width of spaces: the print sets the dash close against both words (concert—a), the words have a space on each side of it (concert — a).",
+   "words": "At frequent intervals during the day the male and female meet and express their joy in clear, resonant notes sung in concert — a habit common to a very large number of Dendrocolaptine birds, including, I think, all those species which pair for life."
+  },
+  "voice6-1": {
+   "same": true,
+   "words": "While thus singing they stand facing each other, their necks outstretched, wings hanging, and tails spread, the first bird trembling with its rapid utterances, the second beating on the branch with its wings."
+  },
+  "range1-1": {
+   "same": true,
+   "words": "In favourable seasons the Oven-birds begin building in the autumn, and the work is resumed during the winter whenever there is a spell of mild wet weather."
+  },
+  "nest2-1": {
+   "same": true,
+   "words": "I have frequently seen a bird, engaged in building, first pick up a thread or hair, then repair to a puddle, where it was worked into a pellet of mud about the size of a filbert, then carried to the nest."
+  },
+  "nest6-1": {
+   "same": true,
+   "words": "The interior is lined with dry soft grass, and five white pear-shaped eggs are laid."
+  },
+  "size5-1": {
+   "same": true,
+   "words": "The oven is a foot or more in diameter, and is sometimes very massive, weighing eight or nine pounds, and so strong that, unless loosened by the swaying of the branch, it often remains unharmed for two or three years."
+  },
+  "food4-1": {
+   "same": true,
+   "note": "The print divides prac-tising at a line end; read as one word.",
+   "words": "The young are exceedingly garrulous, and when only half-fledged may be heard practising trills and duets in their secure oven, in shrill tremulous voices, which change to the usual hunger-cry of young birds when the parent enters with food."
+  },
+  "range3-1": {
+   "same": true,
+   "words": "Hab. Argentina, Uruguay, and Paraguay."
+  },
+  "number2-1": {
+   "same": true,
+   "note": "The points in 7·8 and 4·0 are raised points in the print.",
+   "words": "whole length 7·8 inches, wing 4·0"
+  },
+  "habits1-1": {
+   "same": true,
+   "words": "I have frequently been assured by natives that the Hornero is a pious bird, and always suspends its labours on sacred days."
+  },
+  "habitat1-1": {
+   "same": true,
+   "note": "Not certain from the print: 'court-' stands at a line end and 'yards' begins the next line; the words have 'courtyards' as one word without a hyphen, and the print does not show whether the hyphen belongs to the word (court-yards) or only to the line division. All other letters and marks agree.",
+   "words": "It delights in open places, where it can move freely about on the ground; and is partial to courtyards, clean garden-walks, &c., where, with head thrown back and"
+  },
+  "habitat1-2": {
+   "same": true,
+   "words": "bosom prominent, it struts along with an air of great gravity, lifting its foot high at each step, and holding it suspended for a moment in the air before setting it firmly down."
+  },
+  "nest8-1": {
+   "same": true,
+   "words": "The material used is mud, with the addition of horsehair or slender fibrous rootlets, which make the structure harder and prevent it from cracking."
+  },
+  "nest9-1": {
+   "same": true,
+   "note": "The apostrophe in baker's is a curly one in the print, as in the words.",
+   "words": "When finished the structure is shaped outwardly like a baker’s oven, only with a deeper and narrower entrance."
+  }
+ }
+}

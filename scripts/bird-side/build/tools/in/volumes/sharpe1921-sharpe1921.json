@@ -1,0 +1,38 @@
+{
+ "book": {
+  "item": "cu31924022567279",
+  "server": "ia803104.us.archive.org",
+  "dir": "/16/items/cu31924022567279",
+  "work": "sharpe1921",
+  "volume": "sharpe1921",
+  "text_file": "cu31924022567279/cu31924022567279_djvu.xml",
+  "scandata_file": "cu31924022567279/cu31924022567279_scandata.xml",
+  "record_file": "cu31924022567279/record.json"
+ },
+ "files": {
+  "cu31924022567279/cu31924022567279_djvu.xml": {
+   "url": "https://ia803104.us.archive.org/16/items/cu31924022567279/cu31924022567279_djvu.xml",
+   "sha256": "8f569ceb1dfb552581b8eb5d4ee78f70ef0a351a2b837a9b69da5550de054b7f",
+   "bytes": 7893074,
+   "fetched": "2026-12-07T00:03:49Z",
+   "kind": "text layer",
+   "log": "fetch-log line 7675 of an earlier log; taken from the fetch tool’s cache"
+  },
+  "cu31924022567279/cu31924022567279_scandata.xml": {
+   "url": "https://ia803104.us.archive.org/16/items/cu31924022567279/cu31924022567279_scandata.xml",
+   "sha256": "87186daaf5b3d3119198e1a7823b94d7f39088a837d2f94621420c926734496c",
+   "bytes": 150047,
+   "fetched": "2026-12-07T00:03:55Z",
+   "kind": "scan data",
+   "log": "fetch-log line 7676 of an earlier log; taken from the fetch tool’s cache"
+  },
+  "cu31924022567279/record.json": {
+   "url": "https://archive.org/metadata/cu31924022567279",
+   "sha256": "8a68344edae4a583049f51a8013b59dcada153624ded6461fabdc86db8bec421",
+   "bytes": 86033,
+   "fetched": "2026-12-05T18:17:54Z",
+   "kind": "record",
+   "log": "fetch-log line 6560 of an earlier log; taken from the fetch tool’s cache"
+  }
+ }
+}

@@ -1,0 +1,26 @@
+{
+ "bird": "Pavo cristatus",
+ "files": {
+  "sections/wikipedia/Indian_peafowl.html": {
+   "url": "https://en.wikipedia.org/wiki/Indian_peafowl",
+   "fetched": "2026-12-07T12:55:13Z",
+   "bytes": 607024,
+   "sha256": "d5e169d8b437e3ad59f5bb3dbdb6e93ddfa60fd9eab1fe8583db2af3c47e8d9b",
+   "licence": "CC BY-SA 4.0"
+  },
+  "sections/wikidata/Q61865.json": {
+   "url": "https://www.wikidata.org/wiki/Special:EntityData/Q61865.json",
+   "fetched": "2026-12-05T05:25:41Z",
+   "bytes": 192284,
+   "sha256": "d4bbd73585babc5a9943544bcfbc24ceb7002e1a16a7487e3958d2e43df352eb",
+   "licence": "CC0 1.0"
+  },
+  "sections/wikidata/Q61865.html": {
+   "url": "https://www.wikidata.org/wiki/Q61865",
+   "fetched": "2026-12-07T12:55:44Z",
+   "bytes": 687148,
+   "sha256": "f21ed5735cdc47f8c2695193019ebeb0a49af820895d48b4403a9a9e5b424782",
+   "licence": "CC0 1.0"
+  }
+ }
+}

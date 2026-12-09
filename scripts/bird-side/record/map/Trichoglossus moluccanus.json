@@ -1,0 +1,44 @@
+{
+ "bird": "Trichoglossus moluccanus",
+ "fills": [
+  {
+   "area": "AU-NSW",
+   "kind": "lives",
+   "words": "so numerous in New South Wales",
+   "fact": "map1"
+  },
+  {
+   "area": "AU-QLD",
+   "kind": "lives",
+   "words": "northern Queensland",
+   "fact": "mapw1",
+   "source": "wikipedia"
+  },
+  {
+   "area": "AU-VIC",
+   "kind": "lives",
+   "words": "Victoria",
+   "fact": "mapw2",
+   "source": "wikipedia"
+  },
+  {
+   "area": "AU-SA",
+   "kind": "lives",
+   "words": "South Australia",
+   "fact": "mapw3",
+   "source": "wikipedia"
+  }
+ ],
+ "not_drawn": [
+  {
+   "words": "the south-eastern portion of the Australian continent lying between South Australia and Moreton Bay",
+   "why": "a part of the mainland told by a direction and by its two ends, a limit and not a place of its own; the book adds that it never heard of the bird to the west or to the north of them, so the mainland is not filled whole",
+   "fact": "nd1"
+  },
+  {
+   "words": "Van Diemen’s Land",
+   "why": "by the book the bird’s visits to that island do not seem to be regular or frequent: a straggler there",
+   "fact": "nd2"
+  }
+ ]
+}

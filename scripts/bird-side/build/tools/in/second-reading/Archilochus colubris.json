@@ -1,0 +1,37 @@
+{
+ "about": "answers of the second reading, one per part (item id, then the number of the part), each with the words that were given",
+ "entries": {
+  "s-1": {
+   "same": true,
+   "note": "The stress mark after co is printed as a short slanting stroke (a prime); the words give a straight apostrophe in that place, read as the same mark. SCRAP-PER is divided at a line end. Common names are in capitals and small capitals as type style.",
+   "words": "T. co'lubris. (Latinized from the barbarous colibri. Figs. 355, 359, 360.) Ruby-throated Hummingbird. Scrapper."
+  },
+  "size1-1": {
+   "same": true,
+   "words": "Length of ♂ 3.25; extent 5.00; wing 1.75; tail 1.25; bill 0.66."
+  },
+  "habitat1-1": {
+   "same": true,
+   "note": "abun-dant is divided at a line end.",
+   "words": "Eastern N. Am., especially U. S., abundant in summer, generally seen hovering about flowers, sometimes in flocks, extends N. to the Fur Countries, W. to the Great Plains, and in winter S. to Cuba, Mexico, and Veragua; breeds from Florida to Labrador."
+  },
+  "food1-1": {
+   "same": true,
+   "words": "Feeds on insects and sweets of flowers."
+  },
+  "nest1-1": {
+   "same": true,
+   "note": "struc-ture is divided at a line end.",
+   "words": "Nest a beautiful structure, of downy substances, stuccoed with lichens outside; eggs 2, white, 0.50 × 0.33."
+  },
+  "look1-1": {
+   "same": true,
+   "note": "The caption of Fig. 360 stands to the right of the first two lines in the cut-out and is not part of the words; the running text reads on past it without a break.",
+   "words": "♂: Tail forked, its feathers all narrow and pointed; no scales on crown; metallic gorget reflecting ruby-red. Above, golden-green; below, grayish, sides green; wings and tail (except middle feathers) dusky-purplish."
+  },
+  "look2-1": {
+   "same": true,
+   "words": "♀: Throat white, sometimes specked with dusky"
+  }
+ }
+}

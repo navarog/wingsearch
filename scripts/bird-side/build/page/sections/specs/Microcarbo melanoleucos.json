@@ -1,0 +1,820 @@
+{
+ "bird": "Microcarbo melanoleucos",
+ "slug": "little-pied-cormorant",
+ "name": "Little Pied Cormorant",
+ "sources": {
+  "wikipedia": "Little_pied_cormorant",
+  "wikidata": "Q783177"
+ },
+ "why": [
+  "The lead is the bird’s own name: it is little, and it is usually pied. The page has no picture from its book, so it opens on a ruler of the bird’s length against its short bill, and tells at once of the darker form that is the usual one in New Zealand.",
+  "Where the article gives numbers they are drawn: the share of crustaceans in its food stands on a ruler of a whole, the clutch as a figure with the 1865 book’s doubtful six under it. The dive times and the egg’s measure stand in lines, since the build has no unit for seconds and two measures of one egg are no span. The map is the 1865 book’s for Australia and Wikipedia’s for every other land."
+ ],
+ "parts": [
+  {
+   "part": "lead",
+   "title": "A small cormorant in black and white",
+   "tiles": [
+    {
+     "line": {
+      "id": "lead1",
+      "say": "This is a small cormorant with a short yellow bill and a little crest. Usually it is “pied”: black on its upper side and white underneath.",
+      "on": [
+       "wp:lead/p1/s2",
+       "wp:Description/p1/s3"
+      ]
+     },
+     "big": true
+    },
+    {
+     "ruler": {
+      "rows": [
+       {
+        "label": "Its length",
+        "stat": {
+         "id": "len",
+         "fig": "56–58",
+         "unit": "cm",
+         "as": "56–58 cm",
+         "on": [
+          "wp:Description/p1/s1"
+         ]
+        }
+       },
+       {
+        "label": "Its bill",
+        "other": true,
+        "stat": {
+         "id": "bill",
+         "fig": "3",
+         "unit": "cm",
+         "as": "3 cm",
+         "on": [
+          "wp:Description/p1/s1"
+         ]
+        }
+       }
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "lead2",
+      "say": "In New Zealand another form is the usual one: mostly black, with a white throat.",
+      "on": [
+       "wp:lead/p1/s2"
+      ]
+     },
+     "more": {
+      "id": "lead2b",
+      "say": "A pied bird is a rare sight there. It is commonest in Northland, where about one bird in every four is pied.",
+      "on": [
+       "wp:Description/p2/s4"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "size",
+   "title": "How it looks",
+   "tiles": [
+    {
+     "line": {
+      "id": "look1",
+      "say": "A pied bird has a white face, white underparts and white thighs; above, it is glossy black.",
+      "on": [
+       "wp:Description/p2/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "look2",
+      "say": "The dark form is black, tinged with green, everywhere but the sides of its head, its chin, its throat and its upper neck.",
+      "on": [
+       "wp:Description/p1/s4",
+       "wp:Description/p1/s5",
+       "wp:lead/p1/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "look4",
+      "say": "An 1865 book finds male and female exactly alike in colour.",
+      "on": [
+       "sexes1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "habitat",
+   "tiles": [
+    {
+     "line": {
+      "id": "hab1",
+      "say": "It lives near water, such as lagoons and lakes, swamps, estuaries or the sea coast.",
+      "on": [
+       "wp:Distribution_and_habitat/p1/s4"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "hab2",
+      "say": "An 1865 book says it likes deep little arms of the sea, inland rivers and lagoons better than rocky shores.",
+      "on": [
+       "habitat2"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "food",
+   "tiles": [
+    {
+     "line": {
+      "id": "food1",
+      "say": "It catches fish of many kinds. More unusual is the large share of crustaceans in its food.",
+      "on": [
+       "wp:Feeding/p1/s4"
+      ]
+     }
+    },
+    {
+     "ruler": {
+      "rows": [
+       {
+        "label": "Crustaceans in its food: on average, by weight",
+        "stat": {
+         "id": "crust-avg",
+         "fig": "30",
+         "unit": "%",
+         "as": "nearly 30%",
+         "on": [
+          "wp:Feeding/p1/s4"
+         ],
+         "q": "nearly"
+        }
+       },
+       {
+        "label": "In some birds",
+        "other": true,
+        "stat": {
+         "id": "crust-max",
+         "fig": "80",
+         "unit": "%",
+         "as": "up to 80%",
+         "on": [
+          "wp:Feeding/p1/s4"
+         ],
+         "q": "up to"
+        }
+       }
+      ]
+     }
+    },
+    {
+     "tiles": [
+      {
+       "icon": "delapouite/shrimp",
+       "word": {
+        "id": "eat1",
+        "wpw": "wp:Feeding/p1/s4",
+        "from": "crustaceans"
+       }
+      },
+      {
+       "icon": "lorc/maggot",
+       "word": {
+        "id": "eat2",
+        "wpw": "wp:Feeding/p1/s6",
+        "from": "insect larvae"
+       }
+      }
+     ],
+     "tiles_note": "A shrimp stands for “crustaceans”. “Crustaceans” and “insect larvae” are Wikipedia’s words."
+    },
+    {
+     "line": {
+      "id": "food2",
+      "say": "Around New Zealand, people most often see it hunting small flatfish, such as the local flounder.",
+      "on": [
+       "wp:Feeding/p1/s5"
+      ]
+     },
+     "more": {
+      "id": "food2b",
+      "say": "Eels are eaten too, and so are the larvae of insects.",
+      "on": [
+       "wp:Feeding/p1/s6"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "nesting",
+   "tiles": [
+    {
+     "figs": [
+      {
+       "kicker": "Eggs in a clutch",
+       "stat": {
+        "id": "clutch",
+        "fig": "4–5",
+        "unit": "eggs",
+        "as": "Four or five pale blue oval eggs",
+        "on": [
+         "wp:Breeding/p1/s4"
+        ]
+       },
+       "also": {
+        "label": "An 1865 book says:",
+        "stat": {
+         "id": "clutch-book",
+         "word": "nest1",
+         "from": "The eggs are stated to be six in number, but this requires confirmation",
+         "to": "The eggs are stated to be six in number, but this requires confirmation"
+        }
+       }
+      }
+     ]
+    },
+    {
+     "line": {
+      "id": "nest1",
+      "say": "For a nest it builds a platform of sticks and branches, often with green leaves still on them. The nest sits in the fork of a tree, usually a eucalypt that stands in water.",
+      "on": [
+       "wp:Breeding/p1/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "eggs1",
+      "say": "The eggs are oval and pale blue, 46 by 31 mm. A thin coat of lime makes them look matte white.",
+      "on": [
+       "wp:Breeding/p1/s4",
+       "wp:Breeding/p1/s5"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "season",
+      "say": "It breeds once a year. In the south of its range that is in spring or in early summer; in the tropics it comes after the monsoon.",
+      "on": [
+       "wp:Breeding/p1/s1"
+      ]
+     }
+    },
+    {
+     "card": {
+      "id": "card-nest",
+      "card": "nest"
+     },
+     "label": "On the game card, the nest is:"
+    }
+   ]
+  },
+  {
+   "part": "behaviour",
+   "tiles": [
+    {
+     "line": {
+      "id": "beh1",
+      "say": "It feeds alone, taking its prey from the bottom of the sea. It normally dives where the water is fairly shallow, often close to the shore.",
+      "on": [
+       "wp:Feeding/p1/s1",
+       "wp:Feeding/p1/s2"
+      ]
+     },
+     "more": {
+      "id": "beh1b",
+      "say": "A dive is short, roughly 15 to 20 seconds. Unless it has prey to swallow, it then recovers on the surface for 5 to 10 seconds.",
+      "on": [
+       "wp:Feeding/p1/s3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "voice1",
+      "say": "During courtship it makes a low cooing sound.",
+      "on": [
+       "wp:Description/p4/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "shy1",
+      "say": "An 1865 book calls it shy and very hard to approach.",
+      "on": [
+       "habits1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "range",
+   "map": {
+    "fills": [
+     {
+      "area": "su-AUS",
+      "kind": "lives",
+      "word": {
+       "id": "map1",
+       "word": "range2",
+       "from": "dispersed over every part of Australia",
+       "to": "dispersed over every part of Australia"
+      }
+     },
+     {
+      "area": "AU-TAS",
+      "kind": "lives",
+      "word": {
+       "id": "map2",
+       "word": "food1",
+       "from": "Tasmania",
+       "to": "Tasmania"
+      }
+     }
+    ],
+    "not_drawn": [
+     {
+      "word": {
+       "id": "nd1",
+       "word": "nest1",
+       "from": "At Port Essington",
+       "to": "At Port Essington"
+      },
+      "why": "no area of the map’s set has that name"
+     }
+    ]
+   },
+   "which": {
+    "id": "which",
+    "say": "Mainland Australia and Tasmania are filled whole, though the book finds the bird only where a place suits it. Port Essington, which the book also names, is not drawn.",
+    "on": [
+     "range2",
+     "food1",
+     "nest1"
+    ]
+   },
+   "map_wikipedia": [
+    {
+     "area": "NZL",
+     "kind": "lives",
+     "rule": "named",
+     "word": {
+      "id": "mapw1",
+      "wpw": "wp:Distribution_and_habitat/p1/s1",
+      "from": "New Zealand"
+     }
+    },
+    {
+     "area": "PNG",
+     "kind": "lives",
+     "rule": "named",
+     "word": {
+      "id": "mapw2",
+      "wpw": "wp:Distribution_and_habitat/p1/s2",
+      "from": "Papua New Guinea"
+     }
+    },
+    {
+     "area": "PLW",
+     "kind": "lives",
+     "rule": "named",
+     "word": {
+      "id": "mapw3",
+      "wpw": "wp:Distribution_and_habitat/p1/s2",
+      "from": "Palau"
+     }
+    },
+    {
+     "area": "TLS",
+     "kind": "lives",
+     "rule": "named",
+     "word": {
+      "id": "mapw4",
+      "wpw": "wp:Distribution_and_habitat/p1/s2",
+      "from": "Timor-Leste"
+     }
+    },
+    {
+     "area": "SLB",
+     "kind": "lives",
+     "rule": "named",
+     "word": {
+      "id": "mapw5",
+      "wpw": "wp:Distribution_and_habitat/p1/s2",
+      "from": "Solomon Islands"
+     }
+    },
+    {
+     "area": "NCL",
+     "kind": "lives",
+     "rule": "named",
+     "word": {
+      "id": "mapw6",
+      "wpw": "wp:Distribution_and_habitat/p1/s2",
+      "from": "New Caledonia"
+     }
+    },
+    {
+     "area": "VUT",
+     "kind": "lives",
+     "rule": "named",
+     "word": {
+      "id": "mapw7",
+      "wpw": "wp:Distribution_and_habitat/p1/s2",
+      "from": "Vanuatu"
+     }
+    },
+    {
+     "area": [
+      "ID-SA",
+      "ID-GO",
+      "ID-ST",
+      "ID-SR",
+      "ID-SN",
+      "ID-SG"
+     ],
+     "kind": "lives",
+     "rule": "named",
+     "word": {
+      "id": "mapw8",
+      "wpw": "wp:Distribution_and_habitat/p1/s3",
+      "from": "Sulawesi"
+     }
+    },
+    {
+     "area": [
+      "ID-NB",
+      "ID-NT"
+     ],
+     "kind": "lives",
+     "rule": "named",
+     "word": {
+      "id": "mapw9",
+      "wpw": "wp:Distribution_and_habitat/p1/s3",
+      "from": "Lesser Sunda Islands"
+     }
+    },
+    {
+     "area": [
+      "ID-MA",
+      "ID-MU"
+     ],
+     "kind": "lives",
+     "rule": "named",
+     "word": {
+      "id": "mapw10",
+      "wpw": "wp:Distribution_and_habitat/p1/s3",
+      "from": "Maluku Islands"
+     }
+    },
+    {
+     "area": [
+      "ID-PA",
+      "ID-PB"
+     ],
+     "kind": "lives",
+     "rule": "named",
+     "word": {
+      "id": "mapw11",
+      "wpw": "wp:Distribution_and_habitat/p1/s3",
+      "from": "Western New Guinea"
+     }
+    }
+   ],
+   "map_note": {
+    "text": "Mainland Australia and Tasmania are filled from a book of 1865, every other place for a sentence of Wikipedia’s. Indonesia is filled only in the four parts named in the third line below. The dry interior of Australia’s west, which the first line below leaves out, is filled all the same: the map’s set has no area for it.",
+    "of": [
+     "map1",
+     "map2",
+     "mapw1",
+     "mapw2",
+     "mapw3",
+     "mapw4",
+     "mapw5",
+     "mapw6",
+     "mapw7",
+     "mapw8",
+     "mapw9",
+     "mapw10",
+     "mapw11",
+     "rng1",
+     "rng2",
+     "rng3"
+    ]
+   },
+   "tiles": [
+    {
+     "line": {
+      "id": "rng1",
+      "say": "It ranges over mainland Australia and Tasmania, though not the dry interior of Australia’s west, and over New Zealand from Northland down to Stewart Island.",
+      "on": [
+       "wp:Distribution_and_habitat/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "rng2",
+      "say": "It is found as well in New Caledonia, Vanuatu, the Solomon Islands, Palau, Papua New Guinea and Timor-Leste.",
+      "on": [
+       "wp:Distribution_and_habitat/p1/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "rng3",
+      "say": "In the east of Indonesia its range takes in Sulawesi, Western New Guinea, the Lesser Sunda Islands and the Maluku Islands.",
+      "on": [
+       "wp:Distribution_and_habitat/p1/s3"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "conservation",
+   "tiles": [
+    {
+     "status": {
+      "id": "status",
+      "wd": "P141"
+     }
+    },
+    {
+     "line": {
+      "id": "con1",
+      "say": "It is common and widespread.",
+      "on": [
+       "wp:Distribution_and_habitat/p1/s4"
+      ]
+     },
+     "more": {
+      "id": "con1b",
+      "say": "An 1865 book found it in every part of Australia, wherever a place suited it, but nowhere very abundant.",
+      "on": [
+       "range2"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "fun",
+   "facts": [
+    {
+     "head": {
+      "id": "ff1",
+      "say": "It brings its catch up to the surface to swallow it. Sometimes it first lays a fish on the water, so as to turn it round and then swallow it head first.",
+      "on": [
+       "wp:Feeding/p1/s7"
+      ]
+     },
+     "more": {
+      "id": "ff1b",
+      "say": "Red-billed gulls use that habit to rob it of some of its catch.",
+      "on": [
+       "wp:Feeding/p1/s7",
+       "wp:Feeding/p1/s8"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff2",
+      "say": "An 1865 book tells of several feeding on insects and their larvae in a lagoon formed by rain a few days before. The muddy water had so soiled their silvery necks and breasts that they could scarcely be recognised.",
+      "on": [
+       "food2"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "names",
+   "tiles": [
+    {
+     "line": {
+      "id": "nam1",
+      "say": "In Australia its name is the little pied cormorant. New Zealanders say little shag, or kawaupaka, which is its Māori name.",
+      "on": [
+       "wp:Taxonomy/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam3",
+      "say": "An 1865 book has it under an older name, Phalacrocorax melanoleucus, and calls it the Little Cormorant. Colonists of Swan River, it adds, called it the Little Shag.",
+      "on": [
+       "H:s",
+       "habitat1",
+       "wp:Taxonomy/p2/s6"
+      ]
+     }
+    }
+   ]
+  }
+ ],
+ "candidates": [
+  {
+   "say": "The bare skin of its face is yellow like the bill, and both forms have black legs and feet.",
+   "on": [
+    "wp:Description/p2/s2",
+    "wp:Description/p2/s3"
+   ],
+   "why": "the lead already gives the yellow bill; the look keeps to what tells the two forms apart"
+  },
+  {
+   "say": "An 1865 book’s writer suspected that young birds are white below from the day they leave the nest; he had never met one coloured otherwise.",
+   "on": [
+    "sexes1"
+   ],
+   "why": "an old writer’s guess, and the article says otherwise of young birds; told in the doubts"
+  },
+  {
+   "say": "The same writer saw it sitting upright on a favourite snag of a fallen tree in a river bed, or on a leafless eucalyptus branch beside a stream.",
+   "on": [
+    "food1"
+   ],
+   "why": "the page would pass 60 statements; Behaviour keeps the book’s line on its shyness"
+  },
+  {
+   "say": "As the breeding season goes on, droppings stain the eggs and the nest more and more.",
+   "on": [
+    "wp:Breeding/p1/s6"
+   ],
+   "why": "the page would pass 60 statements; the line on the eggs keeps their colour, their size and the coat of lime"
+  },
+  {
+   "say": "Louis Pierre Vieillot, a naturalist from France, described it first, in 1817.",
+   "on": [
+    "wp:Taxonomy/p2/s1"
+   ],
+   "why": "a name and a year; Its names keeps the names people use"
+  },
+  {
+   "say": "In New Zealand the dark form is also called the white-throated shag.",
+   "on": [
+    "wp:Taxonomy/p1/s2"
+   ],
+   "why": "Its names has four tiles"
+  },
+  {
+   "say": "Three subspecies are counted; two of them are known only in the pied form.",
+   "on": [
+    "wp:lead/p1/s3",
+    "wp:Description/p1/s3"
+   ],
+   "why": "needs “subspecies” explained; not for a child of ten"
+  },
+  {
+   "say": "Forms in between the pied and the dark one are found too.",
+   "on": [
+    "wp:Description/p1/s6"
+   ],
+   "why": "adds little to the two forms the page describes"
+  },
+  {
+   "say": "Two birds like it are bigger: the black-faced cormorant a little, the Australian pied cormorant by a good deal.",
+   "on": [
+    "wp:Description/p5/s1"
+   ],
+   "why": "about telling it from other birds; no figure is given for either"
+  },
+  {
+   "say": "In 1931 James Lee Peters first put it into a genus apart with three other small cormorants; later work on molecules showed that this bird and the cormorant called long-tailed split early from the rest.",
+   "on": [
+    "wp:Taxonomy/p2/s2",
+    "wp:Taxonomy/p2/s3"
+   ],
+   "why": "the history of a classification; not for a child of ten"
+  },
+  {
+   "say": "It is found around coasts and islands, on estuaries and on inland waters.",
+   "on": [
+    "wp:lead/p1/s1"
+   ],
+   "why": "Habitat’s first line names the same kinds of water"
+  },
+  {
+   "say": "An 1865 book says its food is generally fish.",
+   "on": [
+    "food2"
+   ],
+   "why": "the article says as much and more; the book’s story of the muddy lagoon stands among the fun facts"
+  },
+  {
+   "say": "The 1865 book describes it: steel-bluish black above, pure white on the sides of the face, the throat and all below, its bill yellow, its legs and feet black.",
+   "on": [
+    "size1"
+   ],
+   "why": "agrees with the article’s pied form, which the page describes"
+  },
+  {
+   "say": "A chick has dark brown down. An immature bird is dull blackish brown, and paler below if it is of the pied form.",
+   "on": [
+    "wp:Description/p3/s1",
+    "wp:Description/p3/s2"
+   ],
+   "why": "the page ran long: the map’s legend alone lists thirteen places; the look keeps to grown birds"
+  },
+  {
+   "say": "Other water birds often nest close by: herons, ibises, spoonbills or other cormorants.",
+   "on": [
+    "wp:Breeding/p1/s3"
+   ],
+   "why": "the page ran long: the map’s legend alone lists thirteen places"
+  },
+  {
+   "say": "The genus name Microcarbo joins two old words: carbo, Latin for “black”, and mikros, Ancient Greek for “small”.",
+   "on": [
+    "wp:Taxonomy/p2/s4",
+    "wp:Taxonomy/p2/s5"
+   ],
+   "why": "the page ran long; Its names keeps the names people call the bird by"
+  },
+  {
+   "say": "Birds that were not breeding have been recorded on Bali and Java, and one time off East Kalimantan’s coast.",
+   "on": [
+    "wp:Distribution_and_habitat/p1/s3"
+   ],
+   "why": "records, not a home of the bird: none of the three is filled on the map, and the page ran long"
+  },
+  {
+   "say": "Its bill is shorter than that of the little black cormorant, and its tail is longer.",
+   "on": [
+    "wp:Description/p1/s1"
+   ],
+   "why": "a comparison with a bird the page does not otherwise speak of; the ruler shows the bill against the bird’s own length"
+  },
+  {
+   "say": "The writer of the 1865 book met it far inland too, in Tasmania, New South Wales and South Australia, wherever there was water enough to feed it: one bird, or at most a pair, in any one district.",
+   "on": [
+    "food1"
+   ],
+   "why": "the page ran long; Habitat keeps the book’s line on the waters it prefers"
+  },
+  {
+   "say": "The 1865 book adds that it is all the harder to approach once a gun has been fired near its haunts.",
+   "on": [
+    "habits1"
+   ],
+   "why": "the page ran long; Behaviour keeps that the book calls it shy"
+  },
+  {
+   "say": "The 1865 book was told that at Port Essington seven or eight pairs nest together in a single tea-tree by a river near the coast, and are very quarrelsome then.",
+   "on": [
+    "nest1"
+   ],
+   "why": "hearsay, as the book itself says; the page ran long, and the book’s own sight of the muddy lagoon is the better story"
+  },
+  {
+   "say": "In Waray, a now-extinct language of North Arnhem Land that was spoken beside the Adelaide River, the bird was called mawa.",
+   "on": [
+    "wp:Taxonomy/p3/s1"
+   ],
+   "why": "the page ran long: the map’s legend alone lists thirteen places; Its names keeps the names in use and the 1865 book’s"
+  }
+ ],
+ "not_found": [
+  {
+   "id": "nf-span",
+   "what": "wingspan",
+   "none": "a wingspan.",
+   "looked": "Wikipedia, “Little pied cormorant”, the revision of 25 July 2026: no sentence gives one, and neither does its box, a list or a caption. Wikidata, item Q783177, revision 2565230306: its one wingspan names as its source a work that this site links and never copies, so it is not shown. Gould, 1865, vol. 2, pp. 493–494: the passages in hand give no spread of the wings."
+  }
+ ],
+ "doubts": [
+  "The name: an 1865 book calls this bird the Little Cormorant, under Phalacrocorax melanoleucus. Today “little cormorant” is the English name of another species, which the article names once as M. niger; the page tells the old name as the book’s and nothing more. The spelling: the card and the article’s title have melanoleucos; the book, and the article’s sentence on older authorities, melanoleucus.",
+  "The clutch: the article has four or five eggs; the 1865 book says the eggs are stated to be six and that this needs confirming. Both are shown, the book’s under the figure in its own words.",
+  "How common: the 1865 book calls it nowhere very abundant, the article common and widespread. Both stand under Conservation, each with its source and the book’s year.",
+  "Young birds: the article has them dull blackish brown, paler below in the pied form; the book’s writer suspected that the underside is white from the day they leave the nest. Neither stands on the face, which keeps to grown birds; both are among the candidates.",
+  "The dark form: the sentence that describes a wholly black plumage begins with “In this form”, right after one on a subspecies in which the dark form is much the commoner. The page reads it as the dark form, as the opening’s white-throated form bears out. That sentence does not say what colour the head’s sides, the chin and the throat are; the page does not say it either.",
+  "The size: the article gives the length and the bill; the book in hand gives no measure. No wingspan: Wikidata’s names a work that this site links and never copies; the card prints 88 cm. No weight of the bird in any source: the article’s one use of the word is for the share of crustaceans in its food, so the generator’s search would find the word and a note of “not found” could not stand; it is said here.",
+  "The dive: the times stand in a line, since the build has no unit word for seconds. The egg’s 46 by 31 mm stands in a line too: two measures of one egg are no span.",
+  "The sea floor: one sentence has the bird take its prey from the bottom of the sea, though it lives on inland waters too; the page says what the sentence says.",
+  "The map, Australia: the book’s words on every part of Australia fill the mainland (the main part of the map’s set), and Tasmania is filled for the passage that names it by itself; New South Wales and South Australia, named in the same passage, lie inside the filled mainland. The article’s sentence leaves out the dry interior of the west; no area of the set is that interior, so the mainland stays filled whole and the line under the map says so. Port Essington, where the book places a nesting tree, is no area of the set. Swan River stands in a line of the book that gives a name, not a place.",
+  "The map, the other lands: New Zealand, Vanuatu, New Caledonia, Palau, the Solomon Islands, Timor-Leste and Papua New Guinea are each named outright by a sentence and filled whole (clause “named”). New Zealand is filled with its far islands; the sentence gives its span between Stewart Island and Northland, which are ends and not places of their own. Indonesia is filled in parts only: the sentence says eastern Indonesia and names four parts, drawn as the provinces of the set: six for Sulawesi (Gorontalo among them, a province of that island); West and East Nusa Tenggara, which is the Indonesian name of the Lesser Sundas; Maluku and North Maluku; Papua and West Papua. Bali, which belongs to the Lesser Sundas too, is left out with Java and East Kalimantan: the sentence has only records of birds that were not breeding there, and the page does not tell of them. Eleven places, nineteen areas: more than the guide’s six, by the ruling of 6 Dec 2026 that a land named as a place of the bird is filled.",
+  "The food pictures: the build has no picture of a fish, its main food; fish stand in the first line of Food. The shrimp under “crustaceans” has yet to be held against that word by a reader of pictures.",
+  "Not used from Wikidata: the range map image (no source of its own, and a page reads nothing from a map of someone else’s) and the wingspan.",
+  "The status: Wikidata’s Least Concern is of the Red List’s edition 2021.3; no sentence of the article speaks of a status.",
+  "Length: 54 statements and 943 words on the face, above the aim of about 900. The map’s legend lists thirteen places and takes about 135 of those words. What was cut for length is among the candidates: the young birds, the nests beside other water birds, the genus name, the Waray name, the records from Java and Bali, the book’s tree at Port Essington."
+ ],
+ "status_read": []
+}

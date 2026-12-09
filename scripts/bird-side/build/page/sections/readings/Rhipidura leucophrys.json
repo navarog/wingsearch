@@ -1,0 +1,805 @@
+{
+ "about": "A second reader’s verdict on every line, note, title and name of a page in sections. Each reading is held to the very words read: “key_sha256” is the SHA-256 of the line, then “ ⟵ ”, then the words it rests on joined by “ ¦ ” (sections.reading_key); the generator makes those words anew from the pinned sources and looks the hash up. “rests_on” names where those words stand. The grounds themselves are not kept (they may be sentences of Wikipedia’s); a reader’s note is kept with any row of five words or more of such a sentence cut short. Written by tools/sections_readings.py.",
+ "readings": [
+  {
+   "bird": "Rhipidura leucophrys",
+   "fact": "lead1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its name comes from a habit: it wags its tail sideways while it looks for food on the ground.",
+   "key_sha256": "5c8eb4762ba0579ede91a87618e3e68568124b97a70336de985336b3e364727a",
+   "note": "The grounds say \"common name is […]\", and the line keeps that.",
+   "rests_on": [
+    "wp:lead/p3/s2"
+   ]
+  },
+  {
+   "bird": "Rhipidura leucophrys",
+   "fact": "len",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "A grown bird’s length: 19–21.5 cm",
+   "key_sha256": "11fec9d98920ff728221d3a22d45a5fdf2849b5a7ad3bfb1423df35730be774b",
+   "note": "\"An adult willie […] ... in length\": the figure, unit and span match, and the label says it is a grown bird's length.",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Rhipidura leucophrys",
+   "fact": "tail",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its tail: 10–11 cm",
+   "key_sha256": "41cba8e46e56d533be44b96ff6a91a532ef9fef3fa194949f81be209adf7a75f",
+   "note": "\"with a tail […] ... long\" matches the figure and the name.",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Rhipidura leucophrys",
+   "fact": "bill",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its bill: 1.64–1.93 cm",
+   "key_sha256": "d65d9fe292e237fff193cf640c72da9ffa399a11973d6b7b82be54290ff9ab7d",
+   "note": "\"The short, slender […]\" matches the figure, unit and name.",
+   "rests_on": [
+    "wp:Description/p1/s2"
+   ]
+  },
+  {
+   "bird": "Rhipidura leucophrys",
+   "fact": "wag1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Nobody knows exactly what the wagging is for. It is thought to scare up insects hiding among plants, which the bird can then catch more easily.",
+   "key_sha256": "c4ae6110c55e7ebd189d6c6fe7ea18ee7c80c2c9c887ef6b98e38a4eeb47ed37",
+   "note": "\"the exact purpose […]\": the line keeps both the unknown and the \"thought to\" hedge.",
+   "rests_on": [
+    "wp:Feeding/p2/s1"
+   ]
+  },
+  {
+   "bird": "Rhipidura leucophrys",
+   "fact": "oldname",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1848 book has the bird under an older name: Rhipidura motacilloïdes, the Black Fantailed Flycatcher.",
+   "key_sha256": "3a87158cb0648076537f545baef0adeefbcd381923c0dde9a254e625ffd69e6e",
+   "note": "Gould's The Birds of Australia, vol. 2, 1848, heads the bird \"RHIPIDURA MOTACILLOÏDES, Vig. and Horsf. Black Fantailed Flycatcher\". Wikipedia lists Rhipidura motacilloides among the \"early scientific names\", so \"older name\" holds.",
+   "rests_on": [
+    "H:s",
+    "wp:Taxonomy_and_etymology/p1/s3"
+   ]
+  },
+  {
+   "bird": "Rhipidura leucophrys",
+   "fact": "wag-book",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The 1848 book likens it to the English Black and White Wagtail, but says the tails move very differently: the European’s up and down, the Australian’s from side to side.",
+   "key_sha256": "e7ce0d8297dc88278555589b608c0978bddcd1361432c1093a6ef2ca07b1b8e1",
+   "note": "The 1848 book says its appearance is \"very similar to that of the English Black and White Wagtail\", but \"the movements of the tails ... very different, that of the European being perpendicular, while that of the Australian is lateral\". \"Up and down\" is a plain rendering of perpendicular.",
+   "rests_on": [
+    "food1"
+   ]
+  },
+  {
+   "bird": "Rhipidura leucophrys",
+   "fact": "weight",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "How heavy: 17–24 g",
+   "key_sha256": "f8ddeb88a284434d3d0bfea70f8b859cfbfba3fdb3a7ca172e10d689ed5ec94f",
+   "note": "\"An adult willie wagtail ... weighs 17–24 g\" matches the figure and the name.",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Rhipidura leucophrys",
+   "fact": "look1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its upper side, wings, tail, head, throat and upper breast are all black. Its underside, its eyebrow and its “whiskers” are white. Male and female look much alike.",
+   "key_sha256": "2984f14ee542a280162f250c01c568fb6e5a0f1178a0b4005722e365736a5f1c",
+   "note": "The grounds say \"male and female […]\", and the line says the same.",
+   "rests_on": [
+    "wp:Description/p2/s1"
+   ]
+  },
+  {
+   "bird": "Rhipidura leucophrys",
+   "fact": "hab1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Many kinds of country suit it, but it avoids thick forest such as rainforest. It likes half-open woodland best, or grassland dotted with trees, often near a wetland or other water.",
+   "key_sha256": "a29e26ab605ed0e4fc592a4ba5cdd9cd4dea55248e1c5ca0ace7d793d507a71f",
+   "note": "The line follows \"wide variety of […]\" and \"prefers semi-open […]\", and it keeps \"often\".",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p2/s1",
+    "wp:Distribution_and_habitat/p2/s2"
+   ]
+  },
+  {
+   "bird": "Rhipidura leucophrys",
+   "fact": "hab3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It has done well where people changed the land: it is a common sight on the lawns and in the parks and gardens of towns.",
+   "key_sha256": "7f13add214c2f6005b0db4465f44de5d4a4a0ccff9ed67018e881afe1b80740a",
+   "note": "\"responded well to […]\". Saying \"of towns\" for \"urban\" is a plainer word, not an addition.",
+   "rests_on": [
+    "wp:lead/p3/s4"
+   ]
+  },
+  {
+   "bird": "Rhipidura leucophrys",
+   "fact": "hab3b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1848 book calls it one of the tamest Australian birds: always about the settlers’ houses, gardens and stock yards, and even coming into the rooms to catch insects.",
+   "key_sha256": "4ef4fe70edcba06d1546f771c64d3aa709833bf52b789c917f0711479bc349ec",
+   "note": "Gould 1848: \"one of the most tame and familiar of the Australian birds\", \"constantly about the houses, gardens and stock yards of the settlers\", \"even entering the rooms to capture its insect prey\". The source kind and year match.",
+   "rests_on": [
+    "food1"
+   ]
+  },
+  {
+   "bird": "Rhipidura leucophrys",
+   "fact": "food1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "From a low branch, a fence or a post it watches the air and the ground for insects and for other small creatures without backbones.",
+   "key_sha256": "4b0bdf2f761122ce79a0bbe791ea34eda2a607751aa01bac7578d7cc36399d4a",
+   "note": "\"perches on low […]\". \"Creatures without backbones\" is a plain rendering of \"invertebrates\".",
+   "rests_on": [
+    "wp:Feeding/p1/s1"
+   ]
+  },
+  {
+   "bird": "Rhipidura leucophrys",
+   "fact": "food2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Usually it hunts flying insects in the air: small moths, flies, gnats and the like. Occasionally it picks food off the ground.",
+   "key_sha256": "b6268f22776280017ec5530e3967f4536242a20aefae3ce13eafb1bcae8515a6",
+   "note": "\"usually hunts by […]\". Both the \"usually\" and the \"occasionally\" hedges are kept.",
+   "rests_on": [
+    "wp:Feeding/p1/s2"
+   ]
+  },
+  {
+   "bird": "Rhipidura leucophrys",
+   "fact": "kill",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It kills its catch by beating it on something hard, or it holds it and pulls off the wings before getting at the soft insides.",
+   "key_sha256": "2bf0da4f6f98e244ca49860df6791296d67ebdba08397edcb9bd10191422b9e0",
+   "note": "\"kills its prey […]\".",
+   "rests_on": [
+    "wp:Feeding/p2/s3"
+   ]
+  },
+  {
+   "bird": "Rhipidura leucophrys",
+   "fact": "food3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It often follows people and animals over grass, hopping and flitting behind horses, sheep or cattle to catch whatever creatures they disturb.",
+   "key_sha256": "0b3f3bf137c54b7c0b46e8e7aada51a58ae0267a2433a3790fcd2fc199193817",
+   "note": "\"will often hop […]\". The \"often\" hedge is kept.",
+   "rests_on": [
+    "wp:Feeding/p1/s3"
+   ]
+  },
+  {
+   "bird": "Rhipidura leucophrys",
+   "fact": "food3b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1848 book: it often runs along the backs of the cattle, and close to their noses, after the insects that the heat of their nostrils draws.",
+   "key_sha256": "a979e6819b6f616f94b23a55a19a0bb5e304b25a43ab336ca69089eaafd30cc0",
+   "note": "Gould 1848: \"often running along the backs and close to the noses of the cattle in order to secure the insects which are roused and attracted by the heat from their nostrils\". The source kind and year match.",
+   "rests_on": [
+    "food1"
+   ]
+  },
+  {
+   "bird": "Rhipidura leucophrys",
+   "fact": "clutch",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Eggs in a clutch: 2–4 eggs",
+   "key_sha256": "7fe998235ff89c0df4693a99aa573855e8ebd1a63d9de1df88b7224cc0dcc6f9",
+   "note": "\"The female lays […]\". The span 2–4 matches.",
+   "rests_on": [
+    "wp:Breeding/p2/s5"
+   ]
+  },
+  {
+   "bird": "Rhipidura leucophrys",
+   "fact": "incub",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Days the eggs are sat on: 14 days",
+   "key_sha256": "3e673ec7d0c44f7c07dbcdb205ff042082191ac11bfc39b1a8cfe1a4dac06985",
+   "note": "\"and incubates them […]\". The figure and unit match.",
+   "rests_on": [
+    "wp:Breeding/p2/s5"
+   ]
+  },
+  {
+   "bird": "Rhipidura leucophrys",
+   "fact": "nest1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Spider web holds the nest together: a cup woven of grass stalks, bark strips and other fibres. It sits less than 5 m up on a branch of a tree, clear of leaves or other cover.",
+   "key_sha256": "22e8165067d7d7eaaf8142781cdb1580970bcce98e4947fb00ec14cfd5191272",
+   "note": "\"grass stems, strips […]\" and \"on a tree […]\".",
+   "rests_on": [
+    "wp:Breeding/p1/s4",
+    "wp:Breeding/p2/s1"
+   ]
+  },
+  {
+   "bird": "Rhipidura leucophrys",
+   "fact": "nest1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1848 book’s usual site: the top of a fallen branch, about three or four feet from the ground. At times, it says, the cobwebs over the nest make it look like a lump of the wood.",
+   "key_sha256": "578246d9c677057895d2b080cda76d2892246c0f9fd7bb09b64e729158005a8d",
+   "note": "The book gives 'the usual and favourite site is the upper side of a fallen branch… at about three or four feet from the ground'. It also says the cobwebs are 'at times so similar… that the entire nest looks like an excrescence of the wood'. The 1848 book is named correctly.",
+   "rests_on": [
+    "size1"
+   ]
+  },
+  {
+   "bird": "Rhipidura leucophrys",
+   "fact": "eggs1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The eggs are small and cream-white, with brownish marks. They measure 16 mm by 21 mm.",
+   "key_sha256": "33f698f93401add380f596e2d4d6b4153293a4d5f32c3e26270325d8a9e842a3",
+   "note": "The sentence gives 'small cream-white […]'. The line matches it.",
+   "rests_on": [
+    "wp:Breeding/p2/s5"
+   ]
+  },
+  {
+   "bird": "Rhipidura leucophrys",
+   "fact": "eggs1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1848 book has them dull greenish white, banded with blackish and chestnut-brown blotches and spots, and gives the medium egg as nine and a half lines long by seven lines broad.",
+   "key_sha256": "5a79d4c016fcd2780ff8c66e6894d80854a77a71ab299006857cb335530ea2f3",
+   "note": "The book gives 'dull greenish white, banded… with blotches and spots of blackish and chestnut-brown' and 'medium length… nine lines and a half by seven lines in breadth'. The line matches it.",
+   "rests_on": [
+    "nest2"
+   ]
+  },
+  {
+   "bird": "Rhipidura leucophrys",
+   "fact": "fam1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A pair usually stays together for life. Both parents feed the young, which spend around 14 days in the nest.",
+   "key_sha256": "867129b7a2f817dd96dcc19bc7cc647ff616c9fb70cd8717158232438c60d293",
+   "note": "The grounds give 'usually pair for life', 'Both parents take […]'. The hedges are kept.",
+   "rests_on": [
+    "wp:Breeding/p1/s1",
+    "wp:Breeding/p3/s2",
+    "wp:Breeding/p3/s3"
+   ]
+  },
+  {
+   "bird": "Rhipidura leucophrys",
+   "fact": "fam1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Between July and December a pair may raise up to four broods. An 1848 book says it starts in September and generally rears two or three.",
+   "key_sha256": "6070f40227a36b34c424b4e7bda44f08a16139b951981a61dc94361f92d51bb8",
+   "note": "The grounds give 'lasts from July […]' and 'Anywhere up to […]'. The book gives 'commences breeding in September and generally rears two or three broods'. The hedges are kept.",
+   "rests_on": [
+    "wp:Breeding/p1/s2",
+    "wp:Breeding/p1/s3",
+    "nest1"
+   ]
+  },
+  {
+   "bird": "Rhipidura leucophrys",
+   "fact": "beh1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "By day it is on the move almost all the time, and it rarely keeps still longer than a few moments.",
+   "key_sha256": "c7e95792cebefc87e6deab14e48b2e2e9a92e2d5d1620aaaffa0aa823a5c8ffd",
+   "note": "The sentence gives 'almost always on […]'. The line matches it.",
+   "rests_on": [
+    "wp:Behaviour/p1/s1"
+   ]
+  },
+  {
+   "bird": "Rhipidura leucophrys",
+   "fact": "beh2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In guarding its territory it can be quite fearless. It harasses small birds and much bigger ones too, such as the wedge-tailed eagle, the laughing kookaburra, the raven and the Australian magpie.",
+   "key_sha256": "a4eca34ecca3117e1afa801fc03d6ce27d272c6439da89667f5d85ca5eba5712",
+   "note": "The sentence gives 'can be quite […] names small birds and much larger ones: magpie, raven, kookaburra and wedge […].",
+   "rests_on": [
+    "wp:Behaviour/p2/s1"
+   ]
+  },
+  {
+   "bird": "Rhipidura leucophrys",
+   "fact": "beh2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It may even go for dogs, cats and people that come too near its nest.",
+   "key_sha256": "05cccdac077194477082f1dee88c176801e50f2a8cbce6a347cf6c15fb1a6ee7",
+   "note": "The sentence gives 'It may even […]'. The hedge is kept.",
+   "rests_on": [
+    "wp:Behaviour/p2/s2"
+   ]
+  },
+  {
+   "bird": "Rhipidura leucophrys",
+   "fact": "terr",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A territory covers 1 to 3 ha. A pair defends it against other pairs with a diving display: one bird stays put while the other dives and loops, then they change places.",
+   "key_sha256": "9833ffeec9923ef598f1595cb04fc13bfc12db8ebc4444a9312eaef67a12c0ec",
+   "note": "The grounds give 'range from 1 […]' and 'One bird remains […]'.",
+   "rests_on": [
+    "wp:Behaviour/p3/s3",
+    "wp:Behaviour/p3/s4",
+    "wp:Behaviour/p3/s5"
+   ]
+  },
+  {
+   "bird": "Rhipidura leucophrys",
+   "fact": "rattle",
+   "kind": "say",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "When someone comes near the nest, an 1848 book says, the birds fly about and hover over his head, all the time keeping up",
+   "key_sha256": "233e3316358eda99fc255b6080a160ba14c2ca0a25cd3e6a5f4329281f1148b0",
+   "note": "The book gives 'fly about and hover over his head… all the time uttering a peculiar cry'. The line breaks off at 'keeping up' and never says what is kept up, so it is unclear […] grounds carry the rest.",
+   "rests_on": [
+    "nest3"
+   ]
+  },
+  {
+   "bird": "Rhipidura leucophrys",
+   "fact": "which",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The mainland of Australia is filled whole, though the 1848 book speaks only of the parts that Europeans had visited by then. Van Diemen’s Land, which the book names as the one exception, is not filled.",
+   "key_sha256": "5f239b298d879ca60f5d66cc14df0437a3650b85b3c75a79f431fa656ed8bcb3",
+   "note": "The map fills 'Australia (main part)' for 'found in every part of Australia yet visited by Europeans' and lists 'With the exception of Van Diemen’s Land' as named but not drawn. The line rightly says the book covers only the parts visited.",
+   "rests_on": [
+    "range1"
+   ]
+  },
+  {
+   "bird": "Rhipidura leucophrys",
+   "fact": "rng1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its home is Australia (most of it), New Guinea, the Bismarck Archipelago, the Solomon Islands and the east of Indonesia. Across most of Australia it does not migrate.",
+   "key_sha256": "d38e4dc5e7d605ff509b263f1596fd5e3cab2521d84364b3f5cb60e414325f3c",
+   "note": "'native to Australia […]' and 'found across most […]' carry the list. 'sedentary across most […]' carries 'does not migrate', with its hedge kept.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:lead/p1/s1",
+    "wp:Distribution_and_habitat/p1/s2"
+   ]
+  },
+  {
+   "bird": "Rhipidura leucophrys",
+   "fact": "rng2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1848 book had found it in every part of Australia that Europeans had yet visited, except Van Diemen’s Land. Wikipedia has it in Tasmania only as a vagrant: a stray.",
+   "key_sha256": "fb537de81667173f91807e6cc0c96b2f9978081933bdadabb2b58dbf9e4804a5",
+   "note": "Gould 1848: 'With the exception of Van Diemen’s Land … every part of Australia yet visited by Europeans'. Wikipedia: 'It is a […]'.",
+   "rests_on": [
+    "range1",
+    "wp:Distribution_and_habitat/p1/s4"
+   ]
+  },
+  {
+   "bird": "Rhipidura leucophrys",
+   "fact": "rng3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Around 1922 it was set free in Hawaii to keep down the insects on farm animals. It did not take hold: the last one was seen there in 1937.",
+   "key_sha256": "39c9411ed5226fa2490407d461f3072dff8c6b43703bdf0239ca15014bc6a6f9",
+   "note": "'released in Hawaii […]'. The hedge 'around' is kept.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s6"
+   ]
+  },
+  {
+   "bird": "Rhipidura leucophrys",
+   "fact": "con1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Over much of its range this bird is common and familiar. Wikipedia calls it widespread and abundant.",
+   "key_sha256": "4b173136d419336a36024aea425d0c587362b3450f4ddb626ff9f5a1a67f2f7d",
+   "note": "'a common and […]' and 'Widespread and abundant'.",
+   "rests_on": [
+    "wp:lead/p1/s2",
+    "wp:Distribution_and_habitat/p1/s1"
+   ]
+  },
+  {
+   "bird": "Rhipidura leucophrys",
+   "fact": "con3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Fiercely as it guards its nest, predators take many eggs and young. About two eggs in three hatch; a third get as far as leaving the nest as fledglings.",
+   "key_sha256": "8dca84780663c353dfcbeb9101b4cbde7058ebb237dd8c2987495285995903ae",
+   "note": "'an aggressive defender […]' and 'About two thirds […]'. The hedge 'About' is kept.",
+   "rests_on": [
+    "wp:Breeding/p6/s1",
+    "wp:Breeding/p6/s2"
+   ]
+  },
+  {
+   "bird": "Rhipidura leucophrys",
+   "fact": "ff1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It pulls ticks off pigs, cattle and other grazing animals, and even off sleeping lions in a zoo.",
+   "key_sha256": "7a68f1a7a877f81c4e5529e9a8fbceeefedb858b646390a2c0457836e16789ac",
+   "note": "'takes ticks from […]'.",
+   "rests_on": [
+    "wp:Feeding/p2/s2"
+   ]
+  },
+  {
+   "bird": "Rhipidura leucophrys",
+   "fact": "ff2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It sings in the dark. An 1848 book says its song, a few rather loud and shrill notes, is poured out all night long, especially by moonlight.",
+   "key_sha256": "6013cffd838d823e7dacb7f0ad476b167d32febf65d1fa1171f7f434b91aa2e9",
+   "note": "Gould 1848: 'a few rather loud and shrill notes, is continually poured forth throughout the entire night, especially if it be moonlight'. The source is rightly named as an 1848 book.",
+   "rests_on": [
+    "voice1"
+   ]
+  },
+  {
+   "bird": "Rhipidura leucophrys",
+   "fact": "ff2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wikipedia: it is mostly males that sing at night, and only in the breeding season; the brighter the moon, the more they sing.",
+   "key_sha256": "d3c9f2e8097a78bf7fcab8f1318dcd56d55cc848b6c6808c3c919251056bf80f",
+   "note": "'Mostly male willie […]' and 'The song rate […]'.",
+   "rests_on": [
+    "wp:Breeding/p6/s5",
+    "wp:Breeding/p6/s6"
+   ]
+  },
+  {
+   "bird": "Rhipidura leucophrys",
+   "fact": "ff3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In a Tinputz tale from Bougainville Island, all the birds compete at flying highest. The Willie Wagtail wins by riding on the eagle’s back.",
+   "key_sha256": "d08ffbc9577a43ae0bf9a408ca6e5fa63a54d1bd80f0a0df08909117552afe44",
+   "note": "'a Tinputz tale […]'.",
+   "rests_on": [
+    "wp:Cultural_depictions/p2/s1"
+   ]
+  },
+  {
+   "bird": "Rhipidura leucophrys",
+   "fact": "nam1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "John Latham, an English ornithologist, was the first to describe it. That was in 1801, and he named it Turdus leucophrys. Leucophrys comes from Ancient Greek words for “white” and “eyebrow”.",
+   "key_sha256": "b908e86198bc997e01a681a339f4643481d40bb3fbfaf24525da2b0d981d083c",
+   "note": "The grounds say 'first described by […]' and derive the epithet from leukos 'white' and […]'.",
+   "rests_on": [
+    "wp:Taxonomy_and_etymology/p1/s1",
+    "wp:Taxonomy_and_etymology/p1/s2"
+   ]
+  },
+  {
+   "bird": "Rhipidura leucophrys",
+   "fact": "nam2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It is no relative of the true wagtails: it is a fantail. Rhipidura, the name of the fantails’ genus, is built from Ancient Greek words for “fan” and “tail”.",
+   "key_sha256": "99a82458781016750e92a13dc9c0cc8eac02068f2a3ed3eb2f68fc8a8ec77b84",
+   "note": "The grounds say 'unrelated to the […] derive the name from rhipis 'fan' and […]'.",
+   "rests_on": [
+    "wp:lead/p2/s2",
+    "wp:Taxonomy_and_etymology/p1/s4"
+   ]
+  },
+  {
+   "bird": "Rhipidura leucophrys",
+   "fact": "nam3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The colonists of Swan River called it the Wagtail Flycatcher, an 1848 book says.",
+   "key_sha256": "9c5a1c571c44fe1b1fa795b95de91bc7823d7b25288120c0f3645ec128e06a63",
+   "note": "The grounds read 'Wagtail Flycatcher, of the Colonists of Swan River', from Gould's The Birds of Australia, vol. 2, 1848, which is a book of 1848.",
+   "rests_on": [
+    "habitat2"
+   ]
+  },
+  {
+   "bird": "Rhipidura leucophrys",
+   "fact": "nam4",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Many Aboriginal names imitate its scolding call. One name, from the Noongar region in the South West of Western Australia, is Djididjidi.",
+   "key_sha256": "19d3882c8f8aeb48144a9af72bed9fae8b11e9e0c22bc67bdf1c50950de5ebfb",
+   "note": "The grounds say 'Many Aboriginal names […]' and 'Djididjidi is a […]'.",
+   "rests_on": [
+    "wp:Taxonomy_and_etymology/p3/s2",
+    "wp:Taxonomy_and_etymology/p3/s3"
+   ]
+  },
+  {
+   "bird": "Rhipidura leucophrys",
+   "fact": "nam4b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In the Pijin of the Solomon Islands it sometimes goes by polis bird (police) or pris bird (priest), for its black-and-white colours.",
+   "key_sha256": "ebf2ff14c00dda903023dd6d4bf2d7be34b76fb8390c479c1784401420aff579",
+   "note": "The grounds say 'sometimes called the […]', and the line keeps the hedge 'sometimes'.",
+   "rests_on": [
+    "wp:Taxonomy_and_etymology/p4/s3"
+   ]
+  },
+  {
+   "bird": "Rhipidura leucophrys",
+   "fact": "nf-span",
+   "kind": "none",
+   "round": "601",
+   "verdict": "true",
+   "line": "Looked for, and not found: a wingspan. Read for it: Wikipedia, “Willie wagtail”, the revision of 26 October 2026: no sentence gives one, and no list, table, caption or box of the article does. Wikidata, item Q642235, as it stood on 14 November 2026: no wingspan.",
+   "key_sha256": "e204ffa7b2c627b1014d630a7c6f6f49b15f6866afbbe8b493ba10b91f8589b5",
+   "note": "The article gives length, weight, tail and bill sizes, and says only 'shorter wings' for picata; no sentence, list, caption or box row gives a wingspan. Wikidata lists no P2050."
+  },
+  {
+   "bird": "Rhipidura leucophrys",
+   "fact": "note-1",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "A flying beetle stands for “insects”, an 1848 book’s word. “Flies” is Wikipedia’s word.",
+   "key_sha256": "7721077b38d8b566e1332ec9f5da2b3feb2b461519a87d27c501ad5f790efb96",
+   "note": "Gould's 'insects of various kinds' and Wikipedia's 'gnats, flies, and […]' carry the two words, and the beetle is rightly a stand-in for 'insects'.",
+   "rests_on": [
+    "food2",
+    "wp:Feeding/p1/s2"
+   ]
+  },
+  {
+   "bird": "Rhipidura leucophrys",
+   "fact": "note-2",
+   "kind": "note",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "The book names “With the exception of Van Diemen’s Land”, and the map does not draw it: the book names it as the one place where the bird had not been found.",
+   "key_sha256": "5237d05c74b9414ae40894813766ba7e86c3099a24ccfe1b26d39a40089da2ed",
+   "note": "The book says 'With the exception of Van Diemen's Land, this bird has been found in every part of Australia yet visited by Europeans'. That makes it the one exception only among the parts visited; 'the one place where the bird had not been found' can be read as more than that.",
+   "rests_on": [
+    "range1"
+   ]
+  },
+  {
+   "bird": "Rhipidura leucophrys",
+   "fact": "note-3",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "Australia’s mainland is filled from a book of 1848; the Solomon Islands, New Guinea and Indonesia for a sentence of Wikipedia’s. Indonesia is filled whole, though the sentence names only its east. The Bismarck Archipelago is not drawn as a place of its own. Tasmania, where the bird only strays, and Hawaii, where it did not last, are left unfilled.",
+   "key_sha256": "8325d1bcdad4f901462269accb5cf679a574f5fd6ae599ddeb334396bb180178",
+   "note": "The map fills Australia (main part) from Gould's 'every part of Australia', and fills New Guinea, the […] and Indonesia from 'native to … New Guinea, the […] Hawaii's 'introduction was unsuccessful' match the unfilled lands.",
+   "rests_on": [
+    "range1",
+    "wp:lead/p1/s1",
+    "wp:lead/p1/s1",
+    "wp:lead/p1/s1",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:lead/p1/s1",
+    "wp:Distribution_and_habitat/p1/s2",
+    "range1",
+    "wp:Distribution_and_habitat/p1/s4",
+    "wp:Distribution_and_habitat/p1/s6"
+   ]
+  },
+  {
+   "bird": "Rhipidura leucophrys",
+   "fact": "map-1",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Australia (main part)” (a subunit of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “found in every part of Australia yet visited by Europeans”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "40764289d8fd12d7a76516351dd621c23b4cd1e9a5a19dba90aa889b47fb0e49",
+   "note": "The book says 'this bird has been found in every part of Australia yet visited by Europeans', which is 'found' and fits Lives. Under the rule it is no fault that it means only the visited parts, and Van Diemen's Land is set apart and lies outside the main part.",
+   "rests_on": [
+    "range1"
+   ]
+  },
+  {
+   "bird": "Rhipidura leucophrys",
+   "fact": "map-2",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the areas “Papua New Guinea (main part)”, “Papua” and “Papua Barat” are filled and listed under “Lives”, for these words of Wikipedia’s: “New Guinea”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "b92b1a20ac05655bc30958af768ec3c1f8e77cf40bdca2d7a04dbf4c8c70d870",
+   "note": "The sentence says the bird is \"native to ... New Guinea\" with no hedge. That name covers Papua New Guinea (main part), Papua and Papua Barat.",
+   "rests_on": [
+    "wp:lead/p1/s1"
+   ]
+  },
+  {
+   "bird": "Rhipidura leucophrys",
+   "fact": "map-3",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Solomon Islands” is filled and listed under “Lives”, for these words of Wikipedia’s: “the Solomon Islands”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "6789cf48810f4df9d769271decabb864c51f7d0c5bbbbbe5ffb12a65b1eb921b",
+   "note": "The sentence names \"the Solomon Islands\" without a hedge among the lands the bird is native to.",
+   "rests_on": [
+    "wp:lead/p1/s1"
+   ]
+  },
+  {
+   "bird": "Rhipidura leucophrys",
+   "fact": "map-4",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Indonesia” is filled and listed under “Lives”, for these words of Wikipedia’s: “Eastern Indonesia”. The page fills it by this clause of its rule: the sentence names a part of the land; a part fills the land whole, as a book’s part does.",
+   "key_sha256": "da0b56db98d2d6b0864823a0cc1827acbd8d19a149d33694f4223b25ca11857c",
+   "note": "The bird is \"native to ... Eastern Indonesia\", which is a part of Indonesia. The page's rule lets a part fill the whole land; the sentence carries only the eastern part.",
+   "rests_on": [
+    "wp:lead/p1/s1"
+   ]
+  },
+  {
+   "bird": "Rhipidura leucophrys",
+   "fact": "label-1",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "The tail that wags sideways",
+   "key_sha256": "803179f2f346cd1d27603ca073e03228e93b809ec9699c2ed48e127b19a8199a",
+   "note": "The parts below say its name comes from \"wagging its tail horizontally\", and Gould contrasts the Australian bird's \"lateral\" tail with the European wagtail's. The title claims nothing more.",
+   "rests_on": [
+    "wp:lead/p3/s2",
+    "wp:Description/p1/s1",
+    "wp:Description/p1/s1",
+    "wp:Description/p1/s2",
+    "wp:Feeding/p2/s1",
+    "H:s",
+    "wp:Taxonomy_and_etymology/p1/s3",
+    "food1"
+   ]
+  },
+  {
+   "bird": "Rhipidura leucophrys",
+   "fact": "label-2",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Size and look",
+   "key_sha256": "e770781ffb92b6b914f349f0a261e98909b4fe28733118087c93779cb5df1acb",
+   "note": "Below this title stand the weight \"17–24 g\" and the plumage description, so it covers size and look and claims nothing more.",
+   "rests_on": [
+    "wp:Description/p1/s1",
+    "wp:Description/p2/s1"
+   ]
+  },
+  {
+   "bird": "Rhipidura leucophrys",
+   "fact": "label-3",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1848 book says:",
+   "key_sha256": "6129e4692a88cc4f8d255c3cfa550e4e023872584b5838e125a22975b2f7fbad",
+   "note": "The quotation \"generally three in number\" is from John Gould, The Birds of Australia, vol. 2, 1848, which is a book of that year.",
+   "rests_on": [
+    "nest2"
+   ]
+  },
+  {
+   "bird": "Rhipidura leucophrys",
+   "fact": "label-4",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the game card, the nest is:",
+   "key_sha256": "8014e804355ab4ce8bb53d256a0ee133fa4ed4fafc17e5fcff0ecdfb0d6853fc",
+   "note": "The game card prints \"nest: bowl\", which matches the label and what stands under it.",
+   "rests_on": [
+    "card:nest"
+   ]
+  },
+  {
+   "bird": "Rhipidura leucophrys",
+   "fact": "rattle",
+   "kind": "say",
+   "round": "602",
+   "verdict": "true",
+   "line": "When someone comes near the nest, an 1848 book says, the birds fly about and hover over his head, and all the time they utter a cry. The book describes the cry so:",
+   "key_sha256": "2bade7468e5e3550964fddf00241956a89ba355cdb50401423d4448002990e04",
+   "note": "The line matches the book's words: \"On an intruder approaching the nest, the birds fly about and hover over his head … all the time uttering a peculiar cry\". The source is Gould's 1848 Birds of Australia, and dropping the part about sitting on the same branch is an allowed omission.",
+   "rests_on": [
+    "nest3"
+   ]
+  },
+  {
+   "bird": "Rhipidura leucophrys",
+   "fact": "note-2",
+   "kind": "note",
+   "round": "602",
+   "verdict": "true",
+   "line": "The book names “With the exception of Van Diemen’s Land”, and the map does not draw it: the book makes it the exception to where the bird had been found.",
+   "key_sha256": "bc1c3b7f8a1441af46e62df8279342c107ada3cc721b4f5a238027400765eab7",
+   "note": "The book says \"With the exception of Van Diemen’s Land, this bird has been found in every part of Australia yet visited by Europeans\". That makes the land the exception, as the note says, so not drawing it is right.",
+   "rests_on": [
+    "range1"
+   ]
+  }
+ ]
+}

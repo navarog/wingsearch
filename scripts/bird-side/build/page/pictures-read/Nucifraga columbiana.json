@@ -1,0 +1,25 @@
+{
+ "bird": "Nucifraga columbiana",
+ "readings": [
+  {
+   "figure": "coues1903-1-leaf547",
+   "kind": "alt",
+   "text": "An old black-and-white engraving: a pale bird with a long pointed bill and dark wings with a white patch, perched on the top of a broken stump and seen from the side.",
+   "agrees": true,
+   "remark": "The figure is a black-ink wood engraving of one bird seen from the side: pale head and body, a long straight pointed dark bill, dark wings with a white patch at the rear edge of the folded near wing, and both feet gripping the broken top of an upright piece of wood. Everything the line says can be seen and it names nothing that is absent. It leaves out that the bird faces left and crouches forward with its body nearly level, that the tail is dark with white outer feathers, and that the perch is a narrow broken-off stub cut by the lower edge of the figure, with a tint of fine horizontal lines behind the bird.",
+   "reader": "a second reader in a fresh context, who saw the picture as the page shows it, the page of the book around it, the top of that page, its quarters enlarged, and these words; nothing else of the work",
+   "on": "2026-12-07",
+   "round": "701"
+  },
+  {
+   "figure": "coues1903-1-leaf547",
+   "kind": "credit",
+   "text": "From Coues, 1903, vol. 1, p. 491. The caption says “Sheppard del. Nichols sc.”: drawn by Sheppard, engraved by Nichols.",
+   "agrees": true,
+   "remark": "The page number printed at the top of the page is 491, beside the running head 'CORVIDÆ — CORVINÆ: CROWS.'. The caption printed under the figure reads 'FIG. 331. — Clark's Crow, reduced. (Sheppard del. Nichols sc.)', so both names stand there as the line spells them; in the four quarters of the figure itself I found no name, initials or monogram, which fits a line that cites the caption and not the figure. The line gives no place for the figure on the page (it is the upper of two figures, set at the right with the text wrapped to its left). The author Coues, the year 1903 and the volume number cannot be seen on these pictures.",
+   "reader": "a second reader in a fresh context, who saw the picture as the page shows it, the page of the book around it, the top of that page, its quarters enlarged, and these words; nothing else of the work",
+   "on": "2026-12-07",
+   "round": "701"
+  }
+ ]
+}

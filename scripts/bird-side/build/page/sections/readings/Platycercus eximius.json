@@ -1,0 +1,808 @@
+{
+ "about": "A second reader’s verdict on every line, note, title and name of a page in sections. Each reading is held to the very words read: “key_sha256” is the SHA-256 of the line, then “ ⟵ ”, then the words it rests on joined by “ ¦ ” (sections.reading_key); the generator makes those words anew from the pinned sources and looks the hash up. “rests_on” names where those words stand. The grounds themselves are not kept (they may be sentences of Wikipedia’s); a reader’s note is kept with any row of five words or more of such a sentence cut short. Written by tools/sections_readings.py.",
+ "readings": [
+  {
+   "bird": "Platycercus eximius",
+   "fact": "lead1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "This parrot has a red head and white cheeks. Its breast is red at the top and yellow lower down, and turns pale green on the belly. Its wings are bluish, its tail dark green.",
+   "key_sha256": "40ae80186fe2de8e891e2f70b23ab125e9126c8e31e83e43b39c96d1f61be3ed",
+   "note": "The line matches 'red-coloured head', 'cheeks are white', 'upper breast is red… lower breast is […]' and 'wings… are bluish, the […]'.",
+   "rests_on": [
+    "wp:lead/p1/s1",
+    "wp:Description/p1/s2",
+    "wp:Description/p1/s4",
+    "wp:Description/p1/s6"
+   ]
+  },
+  {
+   "bird": "Platycercus eximius",
+   "fact": "len",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "How long: 30 cm",
+   "key_sha256": "ccdd676dd3ffbce406353f944801a502ab05f44e5e960e4dc25d0f15758c9b97",
+   "note": "The grounds say 'The eastern rosella […].' The figure, unit and name agree.",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Platycercus eximius",
+   "fact": "lead2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1865 book calls it a beautiful bird. It may be seen in small companies among the branches of acacias, the book says, where the rich scarlet and yellow of the birds’ breasts vie with the blossoms.",
+   "key_sha256": "cd779e4d4c0d1772f3dee620d7dfab576d260b34a3a20781bd48a8385f10aed6",
+   "note": "The book (Gould, 1865) says 'this beautiful bird may be seen in small companies' among branches 'particularly those of the acacias', the scarlet and yellow 'vieing with the lovely blossoms'. Leaving out the banksias and large trees narrows the line but does not add to it.",
+   "rests_on": [
+    "habitat3"
+   ]
+  },
+  {
+   "bird": "Platycercus eximius",
+   "fact": "back1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Black feathers with yellowish and greenish edges give its back and shoulders a scalloped look. That look differs between males and females, and between subspecies.",
+   "key_sha256": "c80af506cb38b58513079572220bb81da01ca5ae8c7515158dd5afec0164ce8d",
+   "note": "The grounds say 'black feathers on […]'.",
+   "rests_on": [
+    "wp:Description/p1/s5"
+   ]
+  },
+  {
+   "bird": "Platycercus eximius",
+   "fact": "sex1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A female is coloured much like a male, though duller overall, and she has a stripe under the wing.",
+   "key_sha256": "5ddbde0e5c9b379e2ae5fc707d34b58364f5c1f675dcd7227a5d93f2c9fef27d",
+   "note": "The grounds say 'similar to the males… plumage is duller […]'.",
+   "rests_on": [
+    "wp:Description/p1/s7"
+   ]
+  },
+  {
+   "bird": "Platycercus eximius",
+   "fact": "sex1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1865 book calls the sexes alike in plumage.",
+   "key_sha256": "94fb67b768f966000731a3c673773ae6f0400949854d751219428dec89d9c2f0",
+   "note": "Gould's Handbook (1865, p. 56) says 'The sexes are alike in plumage'.",
+   "rests_on": [
+    "look2"
+   ]
+  },
+  {
+   "bird": "Platycercus eximius",
+   "fact": "young1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A young bird is duller than a female and has the stripe under its wing too.",
+   "key_sha256": "76c2e7544230334c5595a601b9bec110f82cd79a0300c89ffa0b645b7097c7d2",
+   "note": "The grounds say 'Juveniles are duller […]', and females 'sport an underwing stripe', which carries the 'too'.",
+   "rests_on": [
+    "wp:Description/p1/s8",
+    "wp:Description/p1/s7"
+   ]
+  },
+  {
+   "bird": "Platycercus eximius",
+   "fact": "young1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The 1865 book has the young in bright colours from the nest on, though birds of the year are not so brilliant as adults. Their bill and nostrils, a delicate gamboge-yellow, always tell them apart.",
+   "key_sha256": "3c610094e99f95180771838262f9ba00ffef2f2c68265b58691aaf7be404d99a",
+   "note": "The book says 'the young assume the bright colouring from the nest… not so brilliant as the adult, and may always be distinguished by the bill and nostrils being of a delicate gamboge-yellow'. Here 'may always be distinguished' means 'can always be told apart', so no hedge is lost.",
+   "rests_on": [
+    "look2"
+   ]
+  },
+  {
+   "bird": "Platycercus eximius",
+   "fact": "hab1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It generally prefers the lowlands. In Australia, and in New Zealand, where it was introduced, it favours open country and farmland.",
+   "key_sha256": "d0498c7ae9f7ae326c3669bc38fa11255462ddb5f807286cc8a97f69e797b95b",
+   "note": "The grounds say 'Generally, eastern rosellas […]' and 'Throughout Australia and […]' carries 'where it was introduced'.",
+   "rests_on": [
+    "wp:Habitat/p1/s1",
+    "wp:Habitat/p1/s5",
+    "wp:lead/p1/s2"
+   ]
+  },
+  {
+   "bird": "Platycercus eximius",
+   "fact": "hab2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1865 book puts it in the open parts of the country: grassy hills and plains, studded here and there with large trees or belts of low acacias or banksias. Sandy districts, small plains, open spots among the hills and thinly timbered country where grass abounds are its natural home, the book says.",
+   "key_sha256": "d82e2a750deaafab3ceea85bf29ef484f6348e45c7559c69a4a66415e1e52ab5",
+   "note": "The book says 'resorts to the open parts of the country, undulating grassy hills and plains bordered and studded here and there with large trees or belts of low acacias or banksias', and that 'districts of a sandy nature, small plains, open spots among the hills, and thinly timbered country where grass abounds, constitute the peculiar and natural habitat'.",
+   "rests_on": [
+    "habitat3"
+   ]
+  },
+  {
+   "bird": "Platycercus eximius",
+   "fact": "hab3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It is often seen among crops and in towns as well. In towns it prefers well-kept lawns, as in gardens and on golf courses.",
+   "key_sha256": "e2041cbd0efa3e81548afd58e322ae38b1ebf95b8a9f2a0e821eb9ad93712ac4",
+   "note": "The grounds say \"frequently observed in […]\" and \"prefer to inhabit […]\". \"Often\" keeps the hedge, and dropping \"exotic\" only leaves something out.",
+   "rests_on": [
+    "wp:Habitat/p1/s3",
+    "wp:Habitat/p1/s4"
+   ]
+  },
+  {
+   "bird": "Platycercus eximius",
+   "fact": "plants",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Plant species it is reported to feed on: 50 species",
+   "key_sha256": "294744aa04379faaf54815c1f3caf4d9cb7996f2840f2535b4a24e5d6a380b86",
+   "note": "The sentence has \"reports of them […]\". The number, the unit and the \"reported\" hedge all match.",
+   "rests_on": [
+    "wp:Diet_and_foraging_behaviour/p1/s2"
+   ]
+  },
+  {
+   "bird": "Platycercus eximius",
+   "fact": "animals",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Animal species it is reported to feed on: 15 species",
+   "key_sha256": "9ab2f88dea71f5e10a0baa30ac3573a40720a2d00b73e2dfd6a29a0b48802b99",
+   "note": "The sentence has \"reports of them […] ... 15 species of animals\". The number, the unit and the hedge all match.",
+   "rests_on": [
+    "wp:Diet_and_foraging_behaviour/p1/s2"
+   ]
+  },
+  {
+   "bird": "Platycercus eximius",
+   "fact": "food1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It mostly eats grass seeds, fruits, nectar, flowers and buds, and insects and their larvae as well.",
+   "key_sha256": "ee677ff471da2b41e3c65648604232a5a69cafc9cb9dfec3df76b92ace74fc95",
+   "note": "The grounds say \"mostly feeds on […]\". The line has the same items with the same \"mostly\"; only the order differs.",
+   "rests_on": [
+    "wp:Diet_and_foraging_behaviour/p1/s1"
+   ]
+  },
+  {
+   "bird": "Platycercus eximius",
+   "fact": "food1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1865 book names seeds of various kinds, those of grasses above all, and now and then insects and caterpillars.",
+   "key_sha256": "6317f0b6b42976ddd510fe87920feef3bce797701088a3923bd154cdfd6eb405",
+   "note": "The book's words are \"seeds of various kinds, particularly those of different grasses, and occasionally of insects and caterpillars\". The source is Gould's Handbook of 1865, a book of that year, and \"now and then\" keeps \"occasionally\".",
+   "rests_on": [
+    "food1"
+   ]
+  },
+  {
+   "bird": "Platycercus eximius",
+   "fact": "clutch",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Eggs in a clutch, on average: 5–6 eggs",
+   "key_sha256": "fe8bc57be7851df894b491045e7e141196218cd9f1f1898da3c7f1ed082b859a",
+   "note": "The sentence says \"lay 5 to […]\", which matches the figure, the unit and the \"on average\" hedge.",
+   "rests_on": [
+    "wp:Breeding/p1/s5"
+   ]
+  },
+  {
+   "bird": "Platycercus eximius",
+   "fact": "incub",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Days the eggs are sat on: 18–22 days",
+   "key_sha256": "f2f9afab84cfae784b6bf8ea11be457c0633380c3c115b87ee4d27d3d429836a",
+   "note": "The sentence says \"incubated for 18 […]\". \"Days the eggs are sat on\" is a plain rendering of the incubation time.",
+   "rests_on": [
+    "wp:Breeding/p1/s6"
+   ]
+  },
+  {
+   "bird": "Platycercus eximius",
+   "fact": "nest1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It nests in holes: it builds its nest in a hollow tree or a nest box. Now and then it may nest in something people have built, a hole in a wall for instance.",
+   "key_sha256": "99ae35e919b200b4bca29095f692578798ea91939ec6bb38fcbb096a27c77dd8",
+   "note": "The grounds say \"cavity nesters ... build their nests […]\" and \"may occasionally nest […]\". Both the \"may\" and the \"occasionally\" are kept.",
+   "rests_on": [
+    "wp:Breeding/p1/s2",
+    "wp:Breeding/p1/s3"
+   ]
+  },
+  {
+   "bird": "Platycercus eximius",
+   "fact": "nest1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1865 book has the eggs laid in the hollow of a gum-tree.",
+   "key_sha256": "e533812bfae66c7efed3c373928653dc985f43dda15807005432e1722c55da25",
+   "note": "The book's words are \"lays from seven to ten beautiful white eggs ... in the hollow of a gum-tree\", from Gould's 1865 Handbook.",
+   "rests_on": [
+    "size1"
+   ]
+  },
+  {
+   "bird": "Platycercus eximius",
+   "fact": "eggs1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In Australia it usually breeds from August to February, the southern summer. The eggs usually come in mid-November and in mid-December, each 1 to 3 days after the one before.",
+   "key_sha256": "7d8e152bfcc20e4d25cbffef76e54555d473cdf6c93c357a2aadbcf8dbaabbb1",
+   "note": "The grounds say \"usually breed in […]\". Each \"usually\" is kept, and nothing is added.",
+   "rests_on": [
+    "wp:Breeding/p1/s1",
+    "wp:Breeding/p1/s6",
+    "wp:Breeding/p1/s5"
+   ]
+  },
+  {
+   "bird": "Platycercus eximius",
+   "fact": "eggs1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1865 book gives October and the three months after it, and calls the eggs beautiful and white: one inch and an eighth long by seven-eighths of an inch broad.",
+   "key_sha256": "b5cafb2238439a61abb8889b2f539c16de6ded09953233e63091d04c2a3a4c03",
+   "note": "Gould 1865 says it breeds \"during October and the three following months\" and lays \"beautiful white eggs, one inch and an eighth long by seven-eighths of an inch broad\". The line leaves out the clutch size and that the months are the breeding season, which is not a fault.",
+   "rests_on": [
+    "size1"
+   ]
+  },
+  {
+   "bird": "Platycercus eximius",
+   "fact": "chicks1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The chicks fledge about one month after they hatch. By 40 days from hatching the young are largely on their own, able to feed without their parents.",
+   "key_sha256": "395fae797bb6e345b4dc8ae3ec381a702d583cea1bc3dad9dabe5f83a7dd958a",
+   "note": "\"Approximately one month […]\" becomes \"about one month\", which keeps the hedge. \"By 40 days […]\" is matched closely.",
+   "rests_on": [
+    "wp:Breeding/p1/s7",
+    "wp:Breeding/p1/s8"
+   ]
+  },
+  {
+   "bird": "Platycercus eximius",
+   "fact": "chicks1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In one season it may lay as many as two broods, which give twelve young at the most.",
+   "key_sha256": "33cde23e9f96c4d0f5154f2d543a592e937286af424a8c6fce0a83aabc804942",
+   "note": "\"May lay up […]\" is rendered with both hedges kept, as \"may… as many as two\" and \"twelve… at the most\".",
+   "rests_on": [
+    "wp:Breeding/p1/s9"
+   ]
+  },
+  {
+   "bird": "Platycercus eximius",
+   "fact": "beh1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It can be highly territorial: when others of its own species nest too close to its nest, it may destroy their eggs.",
+   "key_sha256": "1363e0fff391066df5d339f158b0759a4ee6f831775b3f8d08e80c13e66def6e",
+   "note": "\"Can be highly […]\" is kept with \"can\" and \"may\" intact.",
+   "rests_on": [
+    "wp:Breeding/p1/s10"
+   ]
+  },
+  {
+   "bird": "Platycercus eximius",
+   "fact": "beh2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1865 book calls its flight short and undulating: it rarely flies farther than a quarter of a mile at a stretch.",
+   "key_sha256": "ff210513efc3cc77491a05be37ece66c8757e3aae26274857dfd71dddeb40f59",
+   "note": "Gould 1865 says \"flight is short and undulating, and is rarely extended to a greater distance than a quarter of a mile\". The line matches, with \"rarely\" kept.",
+   "rests_on": [
+    "habits1"
+   ]
+  },
+  {
+   "bird": "Platycercus eximius",
+   "fact": "beh2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book’s reason: the bird often alights on a leafless branch, always flying a little below it and rising again just before it settles.",
+   "key_sha256": "441e723acbae2a06c40d0373275e3af3cf0bd95ab20dc18e1d515264f3e4b7b4",
+   "note": "The book gives the reason with \"as the bird frequently alights on a leafless branch, always flying a little below it and rising again\". \"Often\" is a fair rendering of \"frequently\".",
+   "rests_on": [
+    "habits1"
+   ]
+  },
+  {
+   "bird": "Platycercus eximius",
+   "fact": "beh3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The 1865 book calls its note a somewhat pleasing whistling sound, uttered very frequently.",
+   "key_sha256": "3b5170c3f9f059cf776aa1b5ec76a3d45b7cd80c8ad53617bcdd9044e13fe327",
+   "note": "\"Its note is a somewhat pleasing whistling sound, which is very frequently uttered\" is matched, and the 1865 book is named rightly.",
+   "rests_on": [
+    "voice1"
+   ]
+  },
+  {
+   "bird": "Platycercus eximius",
+   "fact": "which",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "New South Wales and Tasmania are each filled whole, though the book calls the bird very local. The Derwent, the district of the Upper Hunter, Paramatta and Rose Hill, which the book also names, are not drawn.",
+   "key_sha256": "28f6bb39c76177dc6d671b5f86ecea3ca90a6d6e976f14932d6c45588b2b6f91",
+   "note": "The map grounds show New South Wales and Tasmania filled under Lives, with \"south side of the Derwent\", \"Upper Hunter\", \"Paramatta\" and \"Rose Hill\" named but not drawn. The book does say \"it is very local\".",
+   "rests_on": [
+    "habitat1",
+    "range4"
+   ]
+  },
+  {
+   "bird": "Platycercus eximius",
+   "fact": "rng1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It is native to south-eastern Australia, and endemic there: by nature it lives nowhere else.",
+   "key_sha256": "61a253420edab6f70743402b88967264992d1ee413d5cee6a53f16ad4f645910",
+   "note": "\"Native and endemic […]\" is what the line says; glossing endemic as living nowhere else by nature adds nothing to the ground.",
+   "rests_on": [
+    "wp:lead/p1/s1"
+   ]
+  },
+  {
+   "bird": "Platycercus eximius",
+   "fact": "rng1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1865 book calls it one of the commonest birds of New South Wales and Tasmania, and yet very local: a river is often the boundary of where it lives.",
+   "key_sha256": "fdae648c48b70bb58dc99c7c9f90efa7e2776c16cecce9cb814a631a29fb279a",
+   "note": "Gould 1865, p. 55, says \"one of the commonest birds of New South Wales and Tasmania, it is very local, a river frequently constituting the boundary of its habitat\". \"Often\" keeps the hedge of \"frequently\".",
+   "rests_on": [
+    "habitat1"
+   ]
+  },
+  {
+   "bird": "Platycercus eximius",
+   "fact": "rng2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "People introduced it to New Zealand. It first came in cages; later, birds were set free on purpose or escaped by accident. Today it is established on the North Island, and on the South Island in the hills round Dunedin.",
+   "key_sha256": "3b20e3a034d1aa8ea12f349b384511d317927fb1064c6aa4d3422cfb5965de94",
+   "note": "Matches 'first introduced to […]' and 'now established in […]'.",
+   "rests_on": [
+    "wp:lead/p1/s2",
+    "wp:lead/p1/s3"
+   ]
+  },
+  {
+   "bird": "Platycercus eximius",
+   "fact": "rng2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The North Island’s populations are spread widely and now live in most of that island. Otago’s population, on the South Island, has stayed fairly small.",
+   "key_sha256": "9079caae3a9ee95541d0e7cab7b8440309844fbb80fcbee9a9e73becd43f203f",
+   "note": "Matches 'Otago… population has remained […]'.",
+   "rests_on": [
+    "wp:Distribution_in_New_Zealand/p2/s4"
+   ]
+  },
+  {
+   "bird": "Platycercus eximius",
+   "fact": "rng3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The writer of the 1865 book never saw the bird on the south side of the Derwent. In the forests of the opposite shore, no more than a quarter or half a mile away, it was very numerous.",
+   "key_sha256": "e4bb9bd3b5ca938152a2b0e4764e8ddc56fa9d58062da870b720952010705f77",
+   "note": "Matches Gould 1865, p. 55: 'I never saw the bird on the south side of the Derwent; while in the forests of the opposite shore, not more than a quarter or half a mile distant, it was very numerous'. The source kind and year are right.",
+   "rests_on": [
+    "habitat1"
+   ]
+  },
+  {
+   "bird": "Platycercus eximius",
+   "fact": "con1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In Otago, on New Zealand’s South Island, sightings of the introduced birds fell from 1950 to the 1970s, and reports spoke of a population in decline. Strychnine poison meant for rabbits was blamed, and so was trapping for the pet trade.",
+   "key_sha256": "9e95880d857f5684dfd4997cd32daa8493d4577b007f057665d3f55134c054c5",
+   "note": "Matches 'from 1950 to […]… in Otago decreased… reported to be […]' and 'attributed to the […]'. Otago is placed in the South Island by the grounds.",
+   "rests_on": [
+    "wp:Distribution_in_Otago/p1/s2",
+    "wp:Distribution_in_Otago/p1/s3",
+    "wp:Distribution_in_New_Zealand/p2/s4",
+    "wp:lead/p1/s2",
+    "wp:lead/p1/s3"
+   ]
+  },
+  {
+   "bird": "Platycercus eximius",
+   "fact": "con1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "From the 1980s on, the birds have been sighted more often: a sign that the population round Dunedin has been recovering.",
+   "key_sha256": "f53da990c2f68f6a5fd555eed7370f81b631b06b7f0a172d3af43847777eac39",
+   "note": "Matches 'Since the 1980 […]'.",
+   "rests_on": [
+    "wp:Distribution_in_Otago/p1/s4"
+   ]
+  },
+  {
+   "bird": "Platycercus eximius",
+   "fact": "con2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "There is some worry that it may outcompete native birds that nest in holes, such as Cyanoramphus parakeets, for suitable places to nest.",
+   "key_sha256": "94f03f8f4c10805a69796c91005b1c978ea91360b088b86fcdc1fafb5aa8130c",
+   "note": "Keeps both hedges, 'some concern' and 'may outcompete', for 'native cavity nesters […]'.",
+   "rests_on": [
+    "wp:Breeding/p1/s4"
+   ]
+  },
+  {
+   "bird": "Platycercus eximius",
+   "fact": "ff1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its first introduction to New Zealand came around 1910. The Customs Department refused entry to a small shipment of the birds, and the ship’s crew released them off Otago Heads before going back to Sydney.",
+   "key_sha256": "036aeb9190d304786040961eb2951d0a5561fa1d4f8a3b7f94fb4c498f5673fc",
+   "note": "Matches 'first introduction occurred […]', 'prohibited entry… by the Customs Department' and 'released off Otago […]'. Leaving out the crimson rosellas is an omission, not a fault.",
+   "rests_on": [
+    "wp:Distribution_in_New_Zealand/p1/s2",
+    "wp:Distribution_in_New_Zealand/p1/s3"
+   ]
+  },
+  {
+   "bird": "Platycercus eximius",
+   "fact": "ff1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Another time, about 12 caged rosellas got away in Dunedin after a gale damaged their cages.",
+   "key_sha256": "93002c27bb01c390dadf101232211995b67f17ed448b440122ac46c30b8a0c87",
+   "note": "Matches 'approximately 12 captive […]'.",
+   "rests_on": [
+    "wp:Distribution_in_New_Zealand/p1/s4"
+   ]
+  },
+  {
+   "bird": "Platycercus eximius",
+   "fact": "ff2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Like the Sparrow in England, says an 1865 book, this beautiful parrakeet may constantly be seen on the public roads.",
+   "key_sha256": "ff1c16793aea96fea0be92fe088fbb80357ecda0a21d164979d2eb9643d25e32",
+   "note": "Matches Gould 1865: 'Like the Sparrow in England, this beautiful Parrakeet may constantly be seen resorting to the public roads'. 'Seen on' is a plainer wording of 'seen resorting to'.",
+   "rests_on": [
+    "habits2"
+   ]
+  },
+  {
+   "bird": "Platycercus eximius",
+   "fact": "nam1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1865 book heads its account “Rose-hill Parrakeet”, and gives that as the name used by the colonists of New South Wales.",
+   "key_sha256": "616515dcbcee37cd3ba5a7ff43d669d91eea8a9ba9530843edb5355b1562e6e7",
+   "note": "Gould 1865, p. 55 heads the species 'Rose-hill Parrakeet' and gives 'Rose-hill Parrakeet, Colonists of New South Wales'.",
+   "rests_on": [
+    "H:s",
+    "range1"
+   ]
+  },
+  {
+   "bird": "Platycercus eximius",
+   "fact": "nam1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book says the name comes from Rose Hill: the bird was formerly very numerous at Paramatta, particularly in that neighbourhood.",
+   "key_sha256": "94eaa0195fb61ce1c720f4787bc44fe30da887329955ab8e57e82d12255fc5a3",
+   "note": "The book says \"formerly very numerous at Paramatta, particularly in the neighbourhood of Rose Hill, whence its name\"; the line keeps \"formerly\" and the source of the name.",
+   "rests_on": [
+    "range4"
+   ]
+  },
+  {
+   "bird": "Platycercus eximius",
+   "fact": "nam2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It has three subspecies.",
+   "key_sha256": "7a12093c4145938471ce65bbeb6972825b7db7ad3e6c131ca28f87dd352ade23",
+   "note": "The article says \"The three subspecies […]:\".",
+   "rests_on": [
+    "wp:Taxonomy/p2/s1"
+   ]
+  },
+  {
+   "bird": "Platycercus eximius",
+   "fact": "nam2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The 1865 book found specimens from Tasmania rather larger than those from New South Wales and altogether less brilliant, with the markings of the upper surface a greener yellow.",
+   "key_sha256": "952cbe0086226f7129e6867a02c2d3024b35f221153f944624eb9d119924b007",
+   "note": "The book says Tasmanian specimens \"are rather larger in size, and have the markings of the upper surface of a greener yellow, and altogether less brilliant than those from New South Wales\"; the line keeps \"rather\" and names the right book and year.",
+   "rests_on": [
+    "range5"
+   ]
+  },
+  {
+   "bird": "Platycercus eximius",
+   "fact": "nf-weight",
+   "kind": "none",
+   "round": "601",
+   "verdict": "true",
+   "line": "Looked for, and not found: a weight. Read for it: Wikipedia, “Eastern rosella”, the revision of 6 October 2026: no sentence, list, table or caption gives one. Wikidata, item Q827866, as it stood on 15 November 2026: no mass. Gould, 1865, vol. 2, pp. 55–57: none.",
+   "key_sha256": "c19f9f2f2867c110d03a4ade3b198be031ee62e5c55f1861453a52e54e81e1d2",
+   "note": "No sentence, list, caption or box row of the article gives a weight. Wikidata has no P2067, and none of the book passages gives one."
+  },
+  {
+   "bird": "Platycercus eximius",
+   "fact": "nf-span",
+   "kind": "none",
+   "round": "601",
+   "verdict": "true",
+   "line": "Looked for, and not found: a wingspan. Read for it: Wikipedia, “Eastern rosella”, the revision of 6 October 2026: no sentence, list, table or caption gives one. Wikidata, item Q827866, as it stood on 15 November 2026: no wingspan. Gould, 1865, vol. 2, pp. 55–57: none.",
+   "key_sha256": "518157e30518ebd372ea05471433c60393f86eff6d71443b90a32af4d3e2be25",
+   "note": "The article gives only a length (\"30 cm (12 […]\") and no wingspan. Wikidata has no P2050, and the book passages give none."
+  },
+  {
+   "bird": "Platycercus eximius",
+   "fact": "note-1",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "A cherry stands for “fruits”, a flying beetle for “insects”. “Fruits” is Wikipedia’s word; the three other words are an 1865 book’s.",
+   "key_sha256": "956a9ae6c950ccb796ebaa38fbfb434cefd9feef41ac078f477fc8ca318597a8",
+   "note": "\"Fruits\" comes from the Wikipedia diet sentence, and seeds, insects and caterpillars come from Gould's 1865 sentence. The cherry and the flying beetle are the stand-ins for fruits and insects.",
+   "rests_on": [
+    "food1",
+    "wp:Diet_and_foraging_behaviour/p1/s1",
+    "food1",
+    "food1"
+   ]
+  },
+  {
+   "bird": "Platycercus eximius",
+   "fact": "note-2",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “on the south side of the Derwent”, and the map does not draw it: one side of a river, not a land; the writer says he never saw the bird there.",
+   "key_sha256": "e4932a9b2495caaa53f7a8d94d7ccb56a52b44b8a6a6f0f6bb65a9f43e338944",
+   "note": "The book says \"I never saw the bird on the south side of the Derwent\", which is one side of a river and not a land.",
+   "rests_on": [
+    "habitat1"
+   ]
+  },
+  {
+   "bird": "Platycercus eximius",
+   "fact": "note-3",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “the district of the Upper Hunter, and was formerly very numerous at Paramatta, particularly in the neighbourhood of Rose Hill”, and the map does not draw it: a district, a place and its neighbourhood; no area of the map’s set has any of these names.",
+   "key_sha256": "2b32f7924172b219dda78676db20399f9f772f4b548a80069bbc429bdc10780a",
+   "note": "The words name \"the district of the Upper Hunter\", \"Paramatta\" and \"the neighbourhood of Rose Hill\": a district, a place and a neighbourhood. None of these is an area name like New South Wales or Tasmania.",
+   "rests_on": [
+    "range4"
+   ]
+  },
+  {
+   "bird": "Platycercus eximius",
+   "fact": "note-4",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The map is filled from a book of 1865: New South Wales and Tasmania, each whole. The first line below names south-eastern Australia, a part of that land; Australia is not filled whole for it. New Zealand, where the lines below say the bird was introduced, is not filled.",
+   "key_sha256": "7133d1b9287e50a6a356358e1f0a80d2a2b8c82e71bc613ee776df4cfbcdc177",
+   "note": "The map's rule gives \"Lives: New South Wales, Tasmania\" from Gould's \"one of the commonest birds of New South Wales and Tasmania\". South-eastern Australia and New Zealand (where \"introduced\") are not filled, as the note says.",
+   "rests_on": [
+    "habitat1",
+    "wp:lead/p1/s1",
+    "wp:lead/p1/s2",
+    "wp:lead/p1/s3",
+    "wp:Distribution_in_New_Zealand/p2/s4"
+   ]
+  },
+  {
+   "bird": "Platycercus eximius",
+   "fact": "map-1",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “New South Wales” (a state of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “one of the commonest birds of New South Wales and Tasmania”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "18cd06fa9f9bdeff67c7011cf5a8dbd9ebf81189495b8eef920ff198aeb4b404",
+   "note": "The book's words \"one of the commonest birds of New South Wales\" name the area and say the bird is found there, which fits the legend's \"Lives\".",
+   "rests_on": [
+    "habitat1"
+   ]
+  },
+  {
+   "bird": "Platycercus eximius",
+   "fact": "map-2",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Tasmania” (a state of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “one of the commonest birds of New South Wales and Tasmania”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "45ee494dfb88c6ab92f841686943f731240bf93b74d226a588de39d42ab4c44e",
+   "note": "The book calls it \"one of the commonest birds of New South Wales and Tasmania\", which says it is found in Tasmania and carries \"Lives\". The book means only part of the area (\"never saw the bird on the south side of the Derwent\"), but under the rule that is no fault.",
+   "rests_on": [
+    "habitat1"
+   ]
+  },
+  {
+   "bird": "Platycercus eximius",
+   "fact": "label-1",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "A parrot of many colours",
+   "key_sha256": "45e3a510e7ea2e687a7f6dd49e2c82374bfbdee954ee75cb524e0a77031e6577",
+   "note": "The parts under the title give a red head, white cheeks, a red and yellow breast, a pale green belly, bluish wings and a dark green tail. The book also speaks of \"the rich scarlet and yellow of their breasts\". \"Many colours\" is a plain summary of these.",
+   "rests_on": [
+    "wp:lead/p1/s1",
+    "wp:Description/p1/s2",
+    "wp:Description/p1/s4",
+    "wp:Description/p1/s6",
+    "wp:Description/p1/s1",
+    "habitat3"
+   ]
+  },
+  {
+   "bird": "Platycercus eximius",
+   "fact": "label-2",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "How it looks",
+   "key_sha256": "296ccd594074e064695dd85d8d32f22513625ab8a40bb7c6ec82551d379ef0a5",
+   "note": "Everything under the title describes plumage: the scalloped back, female and juvenile colouring, and the book's \"sexes are alike in plumage\" and \"gamboge-yellow\" bill. The title claims nothing more.",
+   "rests_on": [
+    "wp:Description/p1/s5",
+    "wp:Description/p1/s7",
+    "look2",
+    "wp:Description/p1/s8",
+    "wp:Description/p1/s7",
+    "look2"
+   ]
+  },
+  {
+   "bird": "Platycercus eximius",
+   "fact": "label-3",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1865 book says:",
+   "key_sha256": "8d68f73415a43eb72a492666498b188cf0a89a3a358aa3ccc72de57bab26ef6b",
+   "note": "The grounds date the book to 1865, and it says \"lays from seven to ten beautiful white eggs\", which matches the page's \"from seven to ten\". The label does not claim the book gives an average.",
+   "rests_on": [
+    "size1"
+   ]
+  },
+  {
+   "bird": "Platycercus eximius",
+   "fact": "label-4",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the game card, the nest is:",
+   "key_sha256": "ab247ea35f3b4496bdfdaa891b8f27a7c4b64e6c1a4f7c075638a52eb3e58d19",
+   "note": "The game card prints \"nest: cavity\", which the label introduces correctly.",
+   "rests_on": [
+    "card:nest"
+   ]
+  },
+  {
+   "bird": "Platycercus eximius",
+   "fact": "eggs1b",
+   "kind": "say",
+   "round": "603",
+   "verdict": "true",
+   "line": "An 1865 book gives October and the three months after it. It calls the eggs beautiful and white, one inch and an eighth long by seven-eighths of an inch broad, and has them laid in the hollow of a gum-tree.",
+   "key_sha256": "940bc7ae2a6aad928a1292e8389f9d167a559b314e900283ee97d49415364eb5",
+   "note": "The book has \"during October and the three following months\", \"beautiful white eggs, one inch and an eighth long by seven-eighths of an inch broad\" and \"in the hollow of a gum-tree\", and is Gould's Handbook of 1865. The line leaves out \"seven to ten\", which is no fault.",
+   "rests_on": [
+    "size1"
+   ]
+  },
+  {
+   "bird": "Platycercus eximius",
+   "fact": "which",
+   "kind": "say",
+   "round": "603",
+   "verdict": "true",
+   "line": "New South Wales and Tasmania are each filled whole, though the book calls the bird very local. The Derwent, the district of the Upper Hunter, Paramatta and Rose Hill, which the book also names, are not drawn.",
+   "key_sha256": "f391222c0b34453226d1ebe9ce4ec83a90535a92b010e2677335aeccf3dc59b4",
+   "note": "The map's grounds list Lives: New South Wales, Tasmania, and as not drawn \"the south side of the Derwent; the district of the Upper Hunter ... Paramatta ... Rose Hill\". The book says \"it is very local\", so the line's account matches its grounds.",
+   "rests_on": [
+    "habitat1",
+    "range4"
+   ]
+  },
+  {
+   "bird": "Platycercus eximius",
+   "fact": "note-4",
+   "kind": "note",
+   "round": "603",
+   "verdict": "true",
+   "line": "New South Wales and Tasmania are filled from a book of 1865, each whole. The North Island of New Zealand is filled for a sentence of Wikipedia’s; people brought the bird there. The South Island is not filled: the sentence names only the hills around Dunedin there. The first line below names south-eastern Australia, a part of that land; Australia is not filled whole for it.",
+   "key_sha256": "d1092bd364d8320ee54fc295e789821a6b9f58120bba922998eae52f4cd793c6",
+   "note": "NSW and Tasmania are filled from Gould 1865, and the North Island from \"now established in […]\" after \"first introduced to […]\". For the South Island the sentence names only \"the hills around Dunedin\", and the map lists only NSW, Tasmania and North Island, so Australia is not filled whole for \"south-eastern Australia\".",
+   "rests_on": [
+    "habitat1",
+    "wp:lead/p1/s3",
+    "wp:lead/p1/s1",
+    "wp:lead/p1/s2",
+    "wp:lead/p1/s3",
+    "wp:Distribution_in_New_Zealand/p2/s4"
+   ]
+  },
+  {
+   "bird": "Platycercus eximius",
+   "fact": "map-3",
+   "kind": "map",
+   "round": "603",
+   "verdict": "true",
+   "line": "On the map the area “North Island” is filled and listed under “Lives”, for these words of Wikipedia’s: “the North Island”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "3d3941f7217188cb056b75c0a770ca1f93817108b96faa102a710719def887f8",
+   "note": "\"it is now […]\" names the land as a place where the bird lives, without a hedge, which carries a fill under Lives.",
+   "rests_on": [
+    "wp:lead/p1/s3"
+   ]
+  }
+ ]
+}

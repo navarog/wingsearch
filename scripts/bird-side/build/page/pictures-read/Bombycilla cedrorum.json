@@ -1,0 +1,25 @@
+{
+ "bird": "Bombycilla cedrorum",
+ "readings": [
+  {
+   "figure": "coues1903-1-leaf416",
+   "kind": "alt",
+   "text": "An old black-and-white drawing of the head of a bird, seen from the side and facing left: a long pointed crest swept back, a black mask around the eye and a short bill.",
+   "agrees": true,
+   "remark": "The figure is an engraved head and upper neck of a crested bird in side view facing left, printed in black on cream paper, with a long pointed crest swept up and back, a black mask running from the forehead through the eye, and a short bill slightly hooked at the tip; everything the description says is there and it says nothing that is not. It leaves out the narrow white line along the upper edge of the mask, the sharp white streak below the mask along the jaw, the white lower eyelid, the black chin, and that the neck is cut off below with no body shown. No lettering stands on the figure.",
+   "reader": "a second reader in a fresh context, who saw the picture as the page shows it, the page of the book around it, the top of that page, its quarters enlarged, and these words; nothing else of the work",
+   "on": "2026-12-07",
+   "round": "701"
+  },
+  {
+   "figure": "coues1903-1-leaf416",
+   "kind": "credit",
+   "text": "From Coues, 1903, vol. 1, p. 360. The caption says “Ad. nat. del. E. C.”: drawn from nature by E. C. These letters match the initials of the book’s writer, Elliott Coues; the caption does not give a name.",
+   "agrees": true,
+   "remark": "The top of the page carries the printed number 360, and the caption under the figure on the page reads 'Fig. 216. - Cedar-bird, nat. size. (Ad. nat. del. E. C.)', so the page number and the quoted letters are as printed, and the caption gives initials only, no name. I searched the four quarters and found no name, initials or monogram on the figure itself, only faint show-through of print from the back of the leaf. The credit gives no place for the figure on the page; it stands at the upper left, set into the text, with the caption beneath it. The author Coues, the year 1903 and the volume number cannot be seen on these pictures (the running head reads only 'Systematic Synopsis. - Passeres - Oscines.'), so that E. C. are the writer's initials could not be checked here.",
+   "reader": "a second reader in a fresh context, who saw the picture as the page shows it, the page of the book around it, the top of that page, its quarters enlarged, and these words; nothing else of the work",
+   "on": "2026-12-07",
+   "round": "701"
+  }
+ ]
+}

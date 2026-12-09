@@ -1,0 +1,901 @@
+{
+ "about": "A second reader’s verdict on every line, note, title and name of a page in sections. Each reading is held to the very words read: “key_sha256” is the SHA-256 of the line, then “ ⟵ ”, then the words it rests on joined by “ ¦ ” (sections.reading_key); the generator makes those words anew from the pinned sources and looks the hash up. “rests_on” names where those words stand. The grounds themselves are not kept (they may be sentences of Wikipedia’s); a reader’s note is kept with any row of five words or more of such a sentence cut short. Written by tools/sections_readings.py.",
+ "readings": [
+  {
+   "bird": "Terpsiphone paradisi",
+   "fact": "lead1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "A grown male’s tail feathers reach up to 24 cm, and the two in the middle go on as long, drooping streamers of up to 30 cm.",
+   "key_sha256": "511fa81185fffce754e032006303b0a0f0418cab0c540a929a0dcd4fb7e6491b",
+   "note": "The ground says \"As adults, they […] long tail feathers…\" but does not show that \"they\" means males. The line pins the figures on \"a grown male\", which the grounds do not clearly carry, though another ground says males have elongated […].",
+   "rests_on": [
+    "wp:Description/p1/s6",
+    "wp:Description/p1/s5",
+    "wp:lead/p2/s2"
+   ]
+  },
+  {
+   "bird": "Terpsiphone paradisi",
+   "fact": "len",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Length, beak to tail: 20–50 cm",
+   "key_sha256": "ba9b6ea60defb586e90851232505f139f6533581ba094bc04e7b4cbfe51922dd",
+   "note": "The ground says \"a length of […] … from beak to tail\"; the number, unit, span and name all match.",
+   "rests_on": [
+    "wp:lead/p2/s1"
+   ]
+  },
+  {
+   "bird": "Terpsiphone paradisi",
+   "fact": "len2",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Grown birds’ length: 19–22 cm",
+   "key_sha256": "8d95e1228b9458d578c0afd44bf260cad9dbec458313b4bdd54963e17d0f925c",
+   "note": "The ground says \"Adult Indian paradise […] … long\"; it matches.",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Terpsiphone paradisi",
+   "fact": "streamers",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "The two tail streamers: up to 30 cm",
+   "key_sha256": "26e21ed4f94bd2fb6c1f2b026c08555be1bfd3941bb749076dfbc33164c762e4",
+   "note": "The ground says \"two central tail […]\"; the hedge \"up to\" is kept.",
+   "rests_on": [
+    "wp:Description/p1/s6"
+   ]
+  },
+  {
+   "bird": "Terpsiphone paradisi",
+   "fact": "lead2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Grown males come in two looks: some are mainly bright rufous above, others mainly white. Some specimens are in between, to some degree.",
+   "key_sha256": "90195e9a9da746f486a48d64cc1d1a6df35e19f07b6bc5beacd2c3e6ae2246de",
+   "note": "The grounds say \"either predominantly bright […]\" and \"Some specimens show […]\". The line keeps the hedges.",
+   "rests_on": [
+    "wp:Description/p2/s3",
+    "wp:Description/p2/s4"
+   ]
+  },
+  {
+   "bird": "Terpsiphone paradisi",
+   "fact": "lead2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1880 book on the birds of Sri Lanka says that in its white plumage it is a conspicuous and beautiful sight against the dark-green leaves, as it darts about whisking its long tail to and fro.",
+   "key_sha256": "bf0991174de8778fe999fc4826d5a35655eed010fcf03aa6fc9bc0e246488717",
+   "note": "The source is Legge, A History of the Birds of Ceylon, 1880: \"darts, whisking its long tail to and fro, and when in the white plumage forms a conspicuous and beautiful object as contrasted to the surrounding dark-green foliage\". Ceylon is Sri Lanka, and the line is a faithful paraphrase.",
+   "rests_on": [
+    "food1"
+   ]
+  },
+  {
+   "bird": "Terpsiphone paradisi",
+   "fact": "size-book",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The same book gives these measures of an old male with the long tail, in inches:",
+   "key_sha256": "a346cd99140de34165cb5658406d8fff749385369c62ae4a7620175dc8762f18",
+   "note": "The ground is Legge 1880, p. 404: \"Old male (with long tail). Length 17·75 to 21·0 inches…\". The same book, the same subject, and the unit is inches.",
+   "rests_on": [
+    "size9"
+   ]
+  },
+  {
+   "bird": "Terpsiphone paradisi",
+   "fact": "look1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The head is glossy black and carries a crest. Bill and eyes are black as well, and the bill is round and sturdy.",
+   "key_sha256": "4d4bbf49f754b61b3b91451450e6bcc4a3d767e30bac0bd3f6ea2439fc901825",
+   "note": "The ground says \"heads are glossy […]\"; the line matches.",
+   "rests_on": [
+    "wp:Description/p1/s2"
+   ]
+  },
+  {
+   "bird": "Terpsiphone paradisi",
+   "fact": "look2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A female is short-tailed. She is rufous on her back and wings, with a black head; her throat and underside are greyish.",
+   "key_sha256": "f71af399a7bdc6bebbe7a260f410c5728475a45aa0821918141895321249ffa3",
+   "note": "The grounds say \"rufous on the […]\" and \"short-tailed with […]\"; the line matches.",
+   "rests_on": [
+    "wp:Description/p1/s3",
+    "wp:lead/p2/s3"
+   ]
+  },
+  {
+   "bird": "Terpsiphone paradisi",
+   "fact": "young",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A young male looks very like a female, but his throat is black and his eyes are ringed with blue. He is rufous and short-tailed at first; the long tail comes in his second or third year.",
+   "key_sha256": "4812720838389fbbcf6f3cbb8e113e48b2ce121f24b66ca46b62fcb79dc9e2b2",
+   "note": "The grounds say \"black throat and […]\" and \"They acquire long […]\"; the line follows them.",
+   "rests_on": [
+    "wp:Description/p1/s5",
+    "wp:Description/p2/s1",
+    "wp:Description/p2/s2"
+   ]
+  },
+  {
+   "bird": "Terpsiphone paradisi",
+   "fact": "hab1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1880 book on the birds of Sri Lanka calls it very fond of the neighbourhood of water: it is always found in shady trees around tanks, swamps and wet paddy fields, or along rivers and streams in the forests.",
+   "key_sha256": "cdd4a67f7c735d35a958fd88ad76ad49238ceb23de64f6e9e84ee261025f134d",
+   "note": "Matches 'very fond of the neighbourhood of water, and is always found in shady trees surrounding tanks, swamps, and wet paddy-fields, or bordering rivers and streams in the forests' (Legge, 1880).",
+   "rests_on": [
+    "habitat4"
+   ]
+  },
+  {
+   "bird": "Terpsiphone paradisi",
+   "fact": "hab2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The same book calls it a very tame bird, without the slightest fear of people. It often makes its home in jack, bread-fruit and other cultivated trees next to cottages.",
+   "key_sha256": "9dc45756937788fe8f0a9418259f2e7a42b015b6137ed21ed5b709bfa4d1f12b",
+   "note": "Matches 'a very tame bird, exhibiting not the slightest fear of man, and often takes up its abode in jack, bread-fruit, and other cultivated trees adjacent to native cottages'. Leaving out 'native' is only an omission.",
+   "rests_on": [
+    "food1"
+   ]
+  },
+  {
+   "bird": "Terpsiphone paradisi",
+   "fact": "food1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It feeds on insects. Flies, praying mantises, butterflies and grasshoppers are among those named.",
+   "key_sha256": "f115d4dc7282bd61492aa7e96f2aef63240ed76f14060eb166c38e4ed9d2853b",
+   "note": "Matches 'feed on insects […]'.",
+   "rests_on": [
+    "wp:lead/p2/s4"
+   ]
+  },
+  {
+   "bird": "Terpsiphone paradisi",
+   "fact": "food2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its prey is typically caught in the air. The bird then beats it on a rock to kill it, and takes out the insides.",
+   "key_sha256": "3a14970080807a8a576fd8338f06ee767c9815d2803cd4a006c548a1ea592ca1",
+   "note": "Matches 'typically captures prey […]'. The hedge 'typically' is kept.",
+   "rests_on": [
+    "wp:lead/p2/s5"
+   ]
+  },
+  {
+   "bird": "Terpsiphone paradisi",
+   "fact": "food2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1880 book on the birds of Sri Lanka says that after taking its prey it does not return to its perch but darts off to another, and so moves about more than is usual with other flycatchers.",
+   "key_sha256": "6c11f514636747b879aea7d82a90e621c8e50cd7622e3077cebeb49dbb91d8a2",
+   "note": "Matches 'does not return to its perch after taking its prey, but darts off to another, and so moves about more than is usual with other Flycatchers' (Legge, 1880).",
+   "rests_on": [
+    "food3"
+   ]
+  },
+  {
+   "bird": "Terpsiphone paradisi",
+   "fact": "clutch",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Eggs in a clutch: up to 4 eggs",
+   "key_sha256": "86c27d0909bd6b2bb42bb9059ebfa5afb4d0031fe12572a1ff362dea68851a5b",
+   "note": "'lays up to […]': the number and the hedge 'up to' match.",
+   "rests_on": [
+    "wp:Behaviour_and_ecology/p1/s5"
+   ]
+  },
+  {
+   "bird": "Terpsiphone paradisi",
+   "fact": "incub",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Sitting on the eggs: 14–16 days",
+   "key_sha256": "cf0bc3213572b309012653024f70f044216cc33586834a2eec9bda89bfacf063",
+   "note": "'The incubation period […]'.",
+   "rests_on": [
+    "wp:Behaviour_and_ecology/p1/s3"
+   ]
+  },
+  {
+   "bird": "Terpsiphone paradisi",
+   "fact": "fledge",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Young in the nest: 9–12 days",
+   "key_sha256": "c9eb1eb74988036a229acda69740e18f71da9789deff0de5bc61d487d146bb07",
+   "note": "'the nestling period […]'.",
+   "rests_on": [
+    "wp:Behaviour_and_ecology/p1/s3"
+   ]
+  },
+  {
+   "bird": "Terpsiphone paradisi",
+   "fact": "nest1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It breeds from May to July. Twigs and spider webs go into the nest, a tidy cup at the tip of a branch low down.",
+   "key_sha256": "7ab936bc7b3ce6811d95cd7c51871ba24a35bc5835b609a3692778962df86719",
+   "note": "Matches 'breeding season lasts […]' and 'a neat cup […]'.",
+   "rests_on": [
+    "wp:Behaviour_and_ecology/p1/s1",
+    "wp:Behaviour_and_ecology/p1/s5"
+   ]
+  },
+  {
+   "bird": "Terpsiphone paradisi",
+   "fact": "nest1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "By an 1880 book it is usually placed on a horizontal branch, often where three or four twigs spring from it, and those twigs are built into its sides. In “Cashmere” (the book’s spelling), it adds, nests were found high up in apple and mulberry trees, made of fine hair-like strips of bark.",
+   "key_sha256": "6cce920f02c900b5ca19a921a65dca86c2c81d1b65841f6e692a3188c8a5b153",
+   "note": "Matches 'usually placed on a horizontal branch, often where three or four twigs spring from it, which ... are incorporated into its sides' and 'In Cashmere ... nests ... in apple- and mulberry-trees, placed high up ... made of fine hair-like strips of bark' (Legge, 1880). The book gives these as the remarks of Captain Hutton and Dr. Henderson, which the line leaves out but does not contradict.",
+   "rests_on": [
+    "nest5",
+    "nest2"
+   ]
+  },
+  {
+   "bird": "Terpsiphone paradisi",
+   "fact": "eggs1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1880 book describes the eggs: the ground colour is pinkish white or salmon-pink, speckled more or less thickly with rather bright brownish-red spots, chiefly at the large end. It gives their average size in inches:",
+   "key_sha256": "ffd9cd5edb1fd9a8d9fa429d2aefc1bf5ce68cce5317b9865bc67773d4fbb226",
+   "note": "Legge 1880 says \"pinkish white or salmon-pink, more or less thickly speckled, chiefly at the large end, with rather bright brownish-red spots\" and \"They average in size 0·81 by 0·6 inch\". The line leaves out the clutch of four, which is allowed.",
+   "rests_on": [
+    "nest3",
+    "size8"
+   ]
+  },
+  {
+   "bird": "Terpsiphone paradisi",
+   "fact": "beh1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A male and a female live as a pair (socially monogamous, the article says) and share the work: both build the nest, sit on the eggs, brood the chicks and feed them.",
+   "key_sha256": "fa9f0a0187ce75d9f8dccffdc2464f379901444ce9f448730b24396f2528b4f5",
+   "note": "The ground says \"Being socially monogamous […]\". The line restates this plainly.",
+   "rests_on": [
+    "wp:Behaviour_and_ecology/p1/s2"
+   ]
+  },
+  {
+   "bird": "Terpsiphone paradisi",
+   "fact": "beh2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1880 book on the birds of Sri Lanka says it can fly much farther than most flycatchers: it often crosses some wide paddy field with ease and speed.",
+   "key_sha256": "2d501aaf0c11f60598225d5a5871010d70e611ffd8b696f0504f0019c07fe8a9",
+   "note": "\"capable of much longer flights than most Flycatchers, frequently compassing the distance across some wide paddy-field with ease and celerity\". \"Often\" fairly renders \"frequently\", and the 1880 Ceylon book is named rightly.",
+   "rests_on": [
+    "habitat7"
+   ]
+  },
+  {
+   "bird": "Terpsiphone paradisi",
+   "fact": "beh3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The same book finds it very lively in the evenings before it roosts, darting at passing insects. Its note is harsh, and the book writes it so:",
+   "key_sha256": "fb365c64892d130144c51fdd34f2dd9a6b4c1dff26c8dee42f5052ecd9bf4914",
+   "note": "\"very lively in the evenings before roosting, uttering its harsh note, tchrēēt, and darting actively on passing insects\". The line matches.",
+   "rests_on": [
+    "food2"
+   ]
+  },
+  {
+   "bird": "Terpsiphone paradisi",
+   "fact": "which",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Sri Lanka is the one land filled from the book, which calls the bird a partial migrant to Ceylon. On the mainland the book gives the range by its ends: from the far south of the peninsula to the Himalayas, and westward to the province of Guzerat. Ends of a range are not drawn; nor is Cashmere, which the book names for nests that were found there.",
+   "key_sha256": "8bfd0e46a40a6d3615e14fbd4d1509a88216bcad6b3a9ec2bc9e7e380198b996",
+   "note": "In the legend, only Sri Lanka is filled from the book (\"a partial migrant to Ceylon\"), and the map lists the Guzerat limit and the Cashmere nests as \"Named in the book, not drawn\". The book gives the range \"from the extreme south of the peninsula to the Himalayas\" and westward \"to the province of Guzerat\".",
+   "rests_on": [
+    "voice1",
+    "range13",
+    "nest2"
+   ]
+  },
+  {
+   "bird": "Terpsiphone paradisi",
+   "fact": "rng1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The Indian subcontinent is its home. Most of India, Bangladesh and Sri Lanka have birds that stay all year and birds that breed, and so do parts of Pakistan, Nepal, Bhutan, Myanmar, China, Afghanistan, Turkmenistan and Tajikistan.",
+   "key_sha256": "54a4bb1dd8e6d6c3f86c1cc1263d51a9f24f5edd1e0efa9229bd1670ac52074d",
+   "note": "\"native to the […]\" the other eight lands. \"Most\" and \"parts\" are both kept.",
+   "rests_on": [
+    "wp:lead/p1/s3"
+   ]
+  },
+  {
+   "bird": "Terpsiphone paradisi",
+   "fact": "rng2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It migrates, and tropical Asia is where it passes the winter.",
+   "key_sha256": "aa5e548845d80c9893d0868a3b6670e229e3328371f870190cad6f58713dc3d8",
+   "note": "\"is a migratory […]\".",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s1"
+   ]
+  },
+  {
+   "bird": "Terpsiphone paradisi",
+   "fact": "rng2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Winter brings two kinds of these birds together in Sri Lanka and in the south of India: those that breed there and migrants on a visit. On the island that is so above all in the highlands and in the west.",
+   "key_sha256": "2591c13d56bfebe253b1f25848902801d785feeda47bd5b989ef41042b13f050",
+   "note": "\"In southern India […]\". \"Above all\" renders \"especially\".",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s2"
+   ]
+  },
+  {
+   "bird": "Terpsiphone paradisi",
+   "fact": "rng3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1880 book on the birds of Sri Lanka calls it a partial migrant to the island, whose movements are perhaps harder to study than any other bird’s there. The adults in red and white plumage, it says, arrive about the last week of October, spread over the whole country, and have not all left again until late in May.",
+   "key_sha256": "92e3f0ce8fee56db4f160b042173c089db9f6ce0e44b5868b564efae824460f4",
+   "note": "The hedge of \"perhaps the most singular and the most difficult to study of any Ceylonese bird\" is kept. \"arrive in the island about the last week in October, spreading over the whole country, and not finally leaving again until the latter end of May\" is matched, with \"about\" kept.",
+   "rests_on": [
+    "voice1",
+    "range4"
+   ]
+  },
+  {
+   "bird": "Terpsiphone paradisi",
+   "fact": "rng3b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the mainland the same book finds it from the far south of the peninsula to the Himalayas, and westward as far as the province of “Guzerat”.",
+   "key_sha256": "ba393559b91c4515f4aacd5f32ffbad7269819184d6ed804ea3565db9eef5eae",
+   "note": "\"found from the extreme south of the peninsula to the Himalayas. To the westward it extends to the province of Guzerat\". The line matches and omits the rest, which is allowed.",
+   "rests_on": [
+    "range13"
+   ]
+  },
+  {
+   "bird": "Terpsiphone paradisi",
+   "fact": "status-wp",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "listed since 2004 as Least Concern.",
+   "key_sha256": "85dbf47c0df1b7ac0e8f95b71331d29f13394a838a5f5923c9a06bb5cfe52304",
+   "note": "The ground says \"it has been […]\", and the line keeps both the status and the year.",
+   "rests_on": [
+    "wp:lead/p1/s2"
+   ]
+  },
+  {
+   "bird": "Terpsiphone paradisi",
+   "fact": "con1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Across the world its numbers are thought to be stable.",
+   "key_sha256": "627e0e0559f10345560b8c5c1afcd92a020777e239e89d7905ff85903fd43ebf",
+   "note": "\"the global population […]\" carries \"Across the world its numbers are thought to be stable\", and \"thought\" keeps the hedge of \"considered\".",
+   "rests_on": [
+    "wp:lead/p1/s2"
+   ]
+  },
+  {
+   "bird": "Terpsiphone paradisi",
+   "fact": "ff1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Sometimes a pair builds its nest close to a nesting pair of drongos. The drongos keep predators away.",
+   "key_sha256": "bbd55f559ccb8351e0e54ce2a167059271090b12f2db57635273f6ea793faf42",
+   "note": "\"The nest is […]\". The line keeps \"sometimes\" and adds nothing.",
+   "rests_on": [
+    "wp:Behaviour_and_ecology/p1/s4"
+   ]
+  },
+  {
+   "bird": "Terpsiphone paradisi",
+   "fact": "ff2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Indian white-eyes, birds of another species, have been noted feeding the chicks of paradise flycatchers: one such case is on record.",
+   "key_sha256": "b36186dc3e1e169fd78c62a9722e3e720e0c37ec6473c5048f2f418a2d760979",
+   "note": "\"A case of […]\" carries a single recorded case, and \"interspecific\" carries \"birds of another species\".",
+   "rests_on": [
+    "wp:Behaviour_and_ecology/p1/s7"
+   ]
+  },
+  {
+   "bird": "Terpsiphone paradisi",
+   "fact": "ff3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "For the two colours of the males several readings are possible. Males may come in a rufous and a white form; the rufous ones may be not quite adult; or two species might even live side by side that differ only in the male.",
+   "key_sha256": "a25e3966ef6cb9960f47d0e6b1bdf147a1b573157160eb9db303931011c022ca",
+   "note": "The line gives the three \"possible interpretations\" (polymorphic rufous and white males, rufous birds as sub-adults, two sympatric species told apart only by the male) and keeps their \"may\" hedges.",
+   "rests_on": [
+    "wp:Description/p4/s1",
+    "wp:Description/p3/s3"
+   ]
+  },
+  {
+   "bird": "Terpsiphone paradisi",
+   "fact": "nam1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1880 book gives its Sinhalese names with their meaning: Ginni hora, “Fire-thief”, for the red bird, and Radde hora, “Rag- or Cotton-thief”, for the white one.",
+   "key_sha256": "8b775987950fd48cd442e67ff83365a7567943958f011d2e391d2e84cd8771c2",
+   "note": "Legge's 1880 book gives \"Ginni hora (Red Bird), lit. 'Fire-thief'\" and \"Radde hora (White Bird), lit. 'Rag- or Cotton-thief'\" as Sinhalese names, so the kind of source, the year and the names are right.",
+   "rests_on": [
+    "name11"
+   ]
+  },
+  {
+   "bird": "Terpsiphone paradisi",
+   "fact": "nam1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book’s explanation: in flight its long tail is stretched out like a piece of rag or cotton, and that odd look has earned it the curious local names it is known by.",
+   "key_sha256": "a8484152fd8981e7e31deb57fb6c405b43f7531cfd7791986236554c54572712",
+   "note": "The line closely restates \"Its peculiar appearance when thus flying, with its long tail extended like a piece of rag or cotton, has acquired for it the curious native appellations\".",
+   "rests_on": [
+    "habits2"
+   ]
+  },
+  {
+   "bird": "Terpsiphone paradisi",
+   "fact": "nam2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The same book heads its account “The Paradise Flycatcher”, and has “Bird of Paradise” as its name among Europeans in Ceylon. A Tamil name it gives, Wāl-kondalati, is translated “Long-tailed Bulbul”.",
+   "key_sha256": "db50dd9e4f2c5b62ac260a305231e4fe132aebdeed6bd35d761a8a5c6e1d67f7",
+   "note": "The book's heading is \"(THE PARADISE FLYCATCHER.)\", it lists \"Bird of Paradise, Europeans in Ceylon\", and it gives \"Wāl-kondalati, Tam., lit. 'Long-tailed Bulbul'\".",
+   "rests_on": [
+    "H:s",
+    "name10"
+   ]
+  },
+  {
+   "bird": "Terpsiphone paradisi",
+   "fact": "nam3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Carl Linnaeus, a naturalist from Sweden, formally described the bird in 1758 and named it Corvus paradisi. Today the genus Terpsiphone holds 17 paradise flycatchers, and this bird is one of them.",
+   "key_sha256": "7a94ea594459a4f6cb26f09247bba2c056d6920e8ff89e8c6bf9f2f9f5451266",
+   "note": "\"formally described in […] ... Corvus paradisi\" and \"now one of […]\" carry the line, which only leaves details out.",
+   "rests_on": [
+    "wp:Taxonomy/p1/s1",
+    "wp:Taxonomy/p1/s2"
+   ]
+  },
+  {
+   "bird": "Terpsiphone paradisi",
+   "fact": "nam3b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Until 2015 it was counted as one species with two others, the Amur paradise flycatcher and Blyth’s; the three together went by the name Asian paradise flycatcher.",
+   "key_sha256": "f086d44eeca9d9bb3affb644a14edfe831a3ea6b6e9ae8f7b9e2cced6e164db0",
+   "note": "\"Until 2015 ... Blyth's paradise flycatcher […]\" carries the line.",
+   "rests_on": [
+    "wp:Taxonomy/p1/s4"
+   ]
+  },
+  {
+   "bird": "Terpsiphone paradisi",
+   "fact": "nam4",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Madhya Pradesh has made it its state bird; there people call it Doodhraj.",
+   "key_sha256": "aba6a2ccaf184ecb8d78aa229554bfa29f367543b8c0a73727e2dd198d14f9dd",
+   "note": "The grounds say \"the state bird […]\". The line says the same in plainer words.",
+   "rests_on": [
+    "wp:In_culture/p1/s1"
+   ]
+  },
+  {
+   "bird": "Terpsiphone paradisi",
+   "fact": "nf-weight",
+   "kind": "none",
+   "round": "601",
+   "verdict": "true",
+   "line": "Looked for, and not found: a weight. Read for it: Wikipedia, “Indian paradise flycatcher”, the revision of 23 November 2026: no sentence gives one, nor does its box, a list or a caption. Wikidata, item Q568512, revision 2553630176: no mass. Legge, 1880, vol. 1, pp. 404–407, the passages kept: no weight.",
+   "key_sha256": "790c479141f160ace4880faa82022143ec39300d6be41087d92435a7ec416349",
+   "note": "No sentence, list, caption or box row of the article gives a weight. Wikidata has no P2067 (mass), and the kept Legge passages give egg sizes and lengths but no weight."
+  },
+  {
+   "bird": "Terpsiphone paradisi",
+   "fact": "nf-span",
+   "kind": "none",
+   "round": "601",
+   "verdict": "true",
+   "line": "Looked for, and not found: a wingspan. Read for it: Wikipedia, “Indian paradise flycatcher”, the revision of 23 November 2026: one sentence gives the length of the wings, none their spread. Wikidata, item Q568512, revision 2553630176: no wingspan. Legge, 1880, vol. 1, p. 404: the old male’s “wing 3·7 to 3·8” is the length of one wing; no spread is given.",
+   "key_sha256": "16be7131edf24ca1bee6324fa359616cc7a60c97085f61a58d2da21911ee59b9",
+   "note": "The article has only \"Their wings are […]\", a wing length. Wikidata has no P2050 (wingspan). Legge p. 404 gives \"wing 3·7 to 3·8\" for the old male, a wing length, and no spread."
+  },
+  {
+   "bird": "Terpsiphone paradisi",
+   "fact": "note-1",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "Both lengths are the article’s, from two places in it; it does not say why they differ.",
+   "key_sha256": "3e582d68160f78e9f2cca3b0f91e7442c6fb275c43c5944b19906b298650735d",
+   "note": "The two lengths stand in two places of the article: 20–50 cm \"from beak to tail\" in the lead and 19–22 cm for adults in Description. Neither sentence explains the difference.",
+   "rests_on": [
+    "wp:lead/p2/s1",
+    "wp:Description/p1/s1",
+    "wp:Description/p1/s6"
+   ]
+  },
+  {
+   "bird": "Terpsiphone paradisi",
+   "fact": "note-2",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The words under the pictures are Wikipedia’s.",
+   "key_sha256": "bd3e1224e9a11bed18a7f46320a5b9c43fb003a7e1f92abb1ba2b6b6eeb744d3",
+   "note": "\"grasshoppers\" and \"flies\" are both words of the article's sentence \"feed on insects […]\".",
+   "rests_on": [
+    "wp:lead/p2/s4",
+    "wp:lead/p2/s4"
+   ]
+  },
+  {
+   "bird": "Terpsiphone paradisi",
+   "fact": "note-3",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “To the westward it extends to the province of Guzerat and the vicinity of Kattiawar”, and the map does not draw it: the western end of the range.",
+   "key_sha256": "404bfe1998f57dca8ab701443c7f31ee2217a25e3576a0fe86b6a7c3c59ecc23",
+   "note": "Legge: \"To the westward it extends to the province of Guzerat\". This gives a limit, the western end of the range, and the map lists it as named but not drawn.",
+   "rests_on": [
+    "range13"
+   ]
+  },
+  {
+   "bird": "Terpsiphone paradisi",
+   "fact": "note-4",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “In Cashmere Dr. Henderson found the nests of these birds”, and the map does not draw it: named for nests that one man found there.",
+   "key_sha256": "64f7a2e7b24042ee53228aa2c331cabcfbecabab5b20dd748cd8c41d2a84bd30",
+   "note": "Legge: \"In Cashmere Dr. Henderson found the nests of these birds\". The place is named for nests one man found, and the map lists it as not drawn.",
+   "rests_on": [
+    "nest2"
+   ]
+  },
+  {
+   "bird": "Terpsiphone paradisi",
+   "fact": "note-5",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "Sri Lanka is filled from a book of 1880. The ten other lands, marked “Wikipedia”, come from one sentence of the article and are filled whole, though it says “most of” for India and Bangladesh and “parts of” for the other eight. The Indian subcontinent is drawn only in the lands the map fills. Tropical Asia, where the bird spends the winter, is not drawn: no land is named for it. Not drawn for the book’s words: its range on the mainland, given by its ends, with Guzerat as the western one, and “Cashmere”, named for nests found there. Madhya Pradesh has no mark of its own.",
+   "key_sha256": "ef632a154ba278074bcd5c26d9c05969076cbb68d9033f41b9aacb70c416cf5b",
+   "note": "The map lists Sri Lanka plus ten lands under Lives. The article's sentence says \"most of Bangladesh […]\" and \"parts of\" the other eight. \"Tropical Asia\" names no land. The book's mainland range runs \"from the extreme south of the peninsula to the Himalayas\" and westward to Guzerat, and Cashmere is named for nests; neither is drawn.",
+   "rests_on": [
+    "voice1",
+    "range13",
+    "nest2",
+    "wp:lead/p1/s3",
+    "wp:lead/p1/s3",
+    "wp:lead/p1/s3",
+    "wp:lead/p1/s3",
+    "wp:lead/p1/s3",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s2",
+    "voice1",
+    "range4",
+    "range13",
+    "nest5",
+    "nest2",
+    "wp:In_culture/p1/s1"
+   ]
+  },
+  {
+   "bird": "Terpsiphone paradisi",
+   "fact": "map-1",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Sri Lanka” (a country of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “a partial migrant to Ceylon”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "f53101f7aabbb16063b3d54100db0c3771a03c7d65159683aaf8b79eeebb686c",
+   "note": "\"Ceylon\" is an older name of Sri Lanka. \"a partial migrant to Ceylon\" says the bird is found there, which fits Lives; the same page adds that the birds spread \"over the whole country\".",
+   "rests_on": [
+    "voice1"
+   ]
+  },
+  {
+   "bird": "Terpsiphone paradisi",
+   "fact": "map-2",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the areas “Bangladesh” and “India” are filled and listed under “Lives”, for these words of Wikipedia’s: “Bangladesh, India”. The page fills it by this clause of its rule: the sentence names a part of the land; a part fills the land whole, as a book’s part does.",
+   "key_sha256": "3f82198ccf4a703af06b19267706d2ad3e0c19a73110d3ac0eb70b8fa2c33f3e",
+   "note": "The sentence gives \"resident and breeding […]\", so the bird lives there. Under the page's stated part-fills-whole clause, \"most of\" fills each land whole.",
+   "rests_on": [
+    "wp:lead/p1/s3"
+   ]
+  },
+  {
+   "bird": "Terpsiphone paradisi",
+   "fact": "map-3",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the areas “Afghanistan”, “Bhutan”, “People's Republic of China” and “Myanmar” are filled and listed under “Lives”, for these words of Wikipedia’s: “Afghanistan, Bhutan, China, Myanmar”. The page fills it by this clause of its rule: the sentence names a part of the land; a part fills the land whole, as a book’s part does.",
+   "key_sha256": "5e5b48c48f05982494c0a4a976247355e08f875fd769854d5b766e71906fe06f",
+   "note": "The sentence gives \"resident and breeding […]\", which carries \"Lives\". Only parts are named, and the page's stated clause fills each land whole; \"China\" is matched to People's Republic of China.",
+   "rests_on": [
+    "wp:lead/p1/s3"
+   ]
+  },
+  {
+   "bird": "Terpsiphone paradisi",
+   "fact": "map-4",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the areas “Nepal” and “Pakistan” are filled and listed under “Lives”, for these words of Wikipedia’s: “Nepal, Pakistan”. The page fills it by this clause of its rule: the sentence names a part of the land; a part fills the land whole, as a book’s part does.",
+   "key_sha256": "725a745258b4b504c2ea86f097f7a86f057459833aeb2834629e86bbe608eaa6",
+   "note": "The sentence gives \"resident and breeding […] ... parts of ... Nepal, Pakistan\". It names only parts, which the page's rule fills whole under \"Lives\".",
+   "rests_on": [
+    "wp:lead/p1/s3"
+   ]
+  },
+  {
+   "bird": "Terpsiphone paradisi",
+   "fact": "map-5",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the areas “Tajikistan” and “Turkmenistan” are filled and listed under “Lives”, for these words of Wikipedia’s: “Tajikistan and Turkmenistan”. The page fills it by this clause of its rule: the sentence names a part of the land; a part fills the land whole, as a book’s part does.",
+   "key_sha256": "74781ae0ea834e1b8099365d82cd130727f09b15d1a87021dcf2f7c98d7630c3",
+   "note": "The sentence gives \"resident and breeding […] ... parts of ... Tajikistan and Turkmenistan\". It names only parts, which the page's rule fills whole under \"Lives\".",
+   "rests_on": [
+    "wp:lead/p1/s3"
+   ]
+  },
+  {
+   "bird": "Terpsiphone paradisi",
+   "fact": "label-1",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "The long tail",
+   "key_sha256": "e594ba5628a2fce39702cbd189e04814371e7884cfebfb1ebab54b163c372ff4",
+   "note": "The grounds under it centre on the tail: \"Males have elongated […]\", the tail feathers \"up to 24 cm\" with streamers \"up to 30 cm\", and the 1880 book's \"whisking its long tail\". The title claims nothing beyond these.",
+   "rests_on": [
+    "wp:Description/p1/s6",
+    "wp:Description/p1/s5",
+    "wp:lead/p2/s2",
+    "wp:lead/p2/s1",
+    "wp:Description/p1/s1",
+    "wp:Description/p1/s6",
+    "wp:Description/p2/s3",
+    "wp:Description/p2/s4",
+    "food1",
+    "size9",
+    "size9"
+   ]
+  },
+  {
+   "bird": "Terpsiphone paradisi",
+   "fact": "label-2",
+   "kind": "label",
+   "round": "601",
+   "verdict": "false",
+   "line": "Size and look",
+   "key_sha256": "dee6f916878a5f495939b662859b0507794d9eebd1dba0ae89f0c695fa69f378",
+   "note": "Everything under this title describes look (head, bill, eyes, female and young male plumage, tail length gained in the second or third year). No figure or statement of size stands under it, so \"Size\" claims more than its grounds.",
+   "rests_on": [
+    "wp:Description/p1/s2",
+    "wp:Description/p1/s3",
+    "wp:lead/p2/s3",
+    "wp:Description/p1/s5",
+    "wp:Description/p2/s1",
+    "wp:Description/p2/s2"
+   ]
+  },
+  {
+   "bird": "Terpsiphone paradisi",
+   "fact": "label-3",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1880 book says:",
+   "key_sha256": "7758e283156537be5ed617e030116ba64e88657fa2ffa7612794acf1b433375e",
+   "note": "The quoted words \"The number of eggs usually laid is four\" come from Legge, A History of the Birds of Ceylon, vol. 1, 1880, p. 407. That is a book, of 1880.",
+   "rests_on": [
+    "nest3"
+   ]
+  },
+  {
+   "bird": "Terpsiphone paradisi",
+   "fact": "label-4",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the game card, the nest is:",
+   "key_sha256": "8014e804355ab4ce8bb53d256a0ee133fa4ed4fafc17e5fcff0ecdfb0d6853fc",
+   "note": "The game card prints \"nest: bowl\", and the page shows \"bowl\" under this label.",
+   "rests_on": [
+    "card:nest"
+   ]
+  },
+  {
+   "bird": "Terpsiphone paradisi",
+   "fact": "lead1",
+   "kind": "say",
+   "round": "602",
+   "verdict": "true",
+   "line": "Males have long middle tail feathers. When a young male is grown, his tail feathers reach up to 24 cm, and the two in the middle go on as long, drooping streamers of up to 30 cm.",
+   "key_sha256": "4026c7decfdbe26d6e459f026cd233c206df289907bd38c653cabea1904e49a3",
+   "note": "Rests on 'Males have elongated […] long drooping streamers'. Here 'they' follows 'Young males', so 'when a young male is grown' fits, and both figures and their 'up to' are kept.",
+   "rests_on": [
+    "wp:lead/p2/s2",
+    "wp:Description/p1/s5",
+    "wp:Description/p1/s6"
+   ]
+  },
+  {
+   "bird": "Terpsiphone paradisi",
+   "fact": "label-1",
+   "kind": "label",
+   "round": "602",
+   "verdict": "true",
+   "line": "The long tail",
+   "key_sha256": "20f994a99ec61c41174b6fb9d47a631426a95190a0a52342a746d9e19d51004f",
+   "note": "Most of what stands under it is about the male's long tail: the 24 cm feathers and 30 cm streamers, 'whisking its long tail', and Legge's 'Old male (with long tail)' measures. The title is only a topic name and claims nothing the grounds do not carry, though the rufous/white plumage lines under it are not about the tail.",
+   "rests_on": [
+    "wp:lead/p2/s2",
+    "wp:Description/p1/s5",
+    "wp:Description/p1/s6",
+    "wp:lead/p2/s1",
+    "wp:Description/p1/s1",
+    "wp:Description/p1/s6",
+    "wp:Description/p2/s3",
+    "wp:Description/p2/s4",
+    "food1",
+    "size9",
+    "size9"
+   ]
+  },
+  {
+   "bird": "Terpsiphone paradisi",
+   "fact": "label-2",
+   "kind": "label",
+   "round": "602",
+   "verdict": "true",
+   "line": "How it looks",
+   "key_sha256": "42120f2abd1d14151f15820bcd38bd1d900f3d432f31a055d7b6adf486311093",
+   "note": "Everything under it describes appearance: the head, bill and eyes ('glossy black ... crest'), the female's colours and short tail, and the young male's look. The title claims no more than that.",
+   "rests_on": [
+    "wp:Description/p1/s2",
+    "wp:Description/p1/s3",
+    "wp:lead/p2/s3",
+    "wp:Description/p1/s5",
+    "wp:Description/p2/s1",
+    "wp:Description/p2/s2"
+   ]
+  },
+  {
+   "bird": "Terpsiphone paradisi",
+   "fact": "which",
+   "kind": "say",
+   "round": "603",
+   "verdict": "true",
+   "line": "Sri Lanka is the one land filled from the book, which calls the bird a partial migrant to Ceylon. On the mainland the book gives the range by its ends: from the far south of the peninsula to the Himalayas, and westward to the province of Guzerat. Ends of a range are not drawn; nor is Cashmere, which the book names for nests that were found there.",
+   "key_sha256": "6329299e27f03afe99570e54607ef20d601d403b6c69bc2a3e846b531a425da5",
+   "note": "The legend fills only Sri Lanka from the book, for \"a partial migrant to Ceylon\". The book gives the mainland range \"from the extreme south of the peninsula to the Himalayas\" and \"To the westward it extends to the province of Guzerat\", and Cashmere is named for the nests Dr. Henderson found; the map lists both as named but not drawn.",
+   "rests_on": [
+    "voice1",
+    "range13",
+    "nest2"
+   ]
+  },
+  {
+   "bird": "Terpsiphone paradisi",
+   "fact": "note-5",
+   "kind": "note",
+   "round": "603",
+   "verdict": "true",
+   "line": "Sri Lanka is filled from a book of 1880. The ten other lands, marked “Wikipedia”, come from one sentence of the article and are filled whole, though it says “most of” for India and Bangladesh and “parts of” for the other eight. The Indian subcontinent is drawn only in the lands the map fills. Tropical Asia, where the bird spends the winter, is not drawn: no land is named for it. Not drawn for the book’s words: its range on the mainland, given by its ends, with Guzerat as the western one, and “Cashmere”, named for nests found there. Madhya Pradesh has no mark of its own.",
+   "key_sha256": "5526673d6b1c96b353d5afa5222213b1dec845a7eda0016cfd295517527b58ae",
+   "note": "The Wikipedia sentence says \"most of Bangladesh […]\" and \"parts of\" eight further lands, which with Bangladesh and India makes the ten filled from it, while Sri Lanka is filled from Legge's 1880 book. \"Spends the winter […]\" names no land, and Guzerat and Cashmere are listed as named in the book but not drawn.",
+   "rests_on": [
+    "voice1",
+    "range13",
+    "nest2",
+    "wp:lead/p1/s3",
+    "wp:lead/p1/s3",
+    "wp:lead/p1/s3",
+    "wp:lead/p1/s3",
+    "wp:lead/p1/s3",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s2",
+    "voice1",
+    "range4",
+    "range13",
+    "nest5",
+    "nest2",
+    "wp:In_culture/p1/s1"
+   ]
+  },
+  {
+   "bird": "Terpsiphone paradisi",
+   "fact": "note-2",
+   "kind": "note",
+   "round": "620",
+   "verdict": "true",
+   "line": "The words under the pictures are Wikipedia’s.",
+   "key_sha256": "745ff84b8d676e546e118833dfd70854cad1c59f6ab94a4f14c3b78cf6986a0a",
+   "note": "The words under the pictures, \"grasshoppers\" and \"flies\", both stand in Wikipedia's sentence \"feed on insects […].\" Each picture was read as fitting its word.",
+   "rests_on": [
+    "wp:lead/p2/s4",
+    "wp:lead/p2/s4"
+   ]
+  }
+ ]
+}

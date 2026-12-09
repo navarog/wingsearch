@@ -1,0 +1,703 @@
+{
+ "about": "A second reader’s verdict on every line, note, title and name of a page in sections. Each reading is held to the very words read: “key_sha256” is the SHA-256 of the line, then “ ⟵ ”, then the words it rests on joined by “ ¦ ” (sections.reading_key); the generator makes those words anew from the pinned sources and looks the hash up. “rests_on” names where those words stand. The grounds themselves are not kept (they may be sentences of Wikipedia’s); a reader’s note is kept with any row of five words or more of such a sentence cut short. Written by tools/sections_readings.py.",
+ "readings": [
+  {
+   "bird": "Leistes militaris",
+   "fact": "lead1",
+   "kind": "say",
+   "round": "3141",
+   "verdict": "true",
+   "line": "The male is mostly black, with bright red on his throat, his belly and the “epaulets” of his wings.",
+   "key_sha256": "3ade250e820902b9acd5bcd86d753a701b5896b7164922de95b8df957ec1e816",
+   "note": "\"mainly black plumage […]\" is carried by \"mostly black, with bright red on his throat, his belly and the epaulets\".",
+   "rests_on": [
+    "wp:Description/p1/s3"
+   ]
+  },
+  {
+   "bird": "Leistes militaris",
+   "fact": "lead2",
+   "kind": "say",
+   "round": "3141",
+   "verdict": "true",
+   "line": "This “redcoat” look is where its species name, militaris, comes from. On Trinidad it has earned the bird the name “soldier bird”.",
+   "key_sha256": "0a34ed5ed5d0bb9a6eda4d4e7b0228dafafafb877404926fc086dc28419d9966",
+   "note": "\"gives rise to […]'\" supports both the species name and the name used on Trinidad.",
+   "rests_on": [
+    "wp:Description/p1/s4"
+   ]
+  },
+  {
+   "bird": "Leistes militaris",
+   "fact": "lead3",
+   "kind": "say",
+   "round": "3141",
+   "verdict": "true",
+   "line": "The female’s feathers are dark brown on her upper side, with buff edges. Underneath she is buff, tinged reddish, and pale streaks run through her crown and eye.",
+   "key_sha256": "cbfc43cd7eed22d05bc733ea5f9dad0754a58baf506823e7db8b9fdf3351ba92",
+   "note": "\"buff edged dark […]\" matches the line.",
+   "rests_on": [
+    "wp:Description/p1/s5"
+   ]
+  },
+  {
+   "bird": "Leistes militaris",
+   "fact": "lead3b",
+   "kind": "say",
+   "round": "3141",
+   "verdict": "true",
+   "line": "Young birds look like her, only paler, and they have no reddish tint underneath.",
+   "key_sha256": "81e2c15287a45078ca01260de36c352508773b48527c3fc7819755c75fce626c",
+   "note": "\"Juveniles resemble the […]\" matches the line.",
+   "rests_on": [
+    "wp:Description/p1/s6"
+   ]
+  },
+  {
+   "bird": "Leistes militaris",
+   "fact": "len",
+   "kind": "fig",
+   "round": "3141",
+   "verdict": "true",
+   "line": "How long: 19 cm",
+   "key_sha256": "54c3e9909b23072567f7f9570d17465c9d401763087d9a0ed6f3ddbe2c46acdd",
+   "note": "\"19 cm (7.5 […]\" gives the same number and unit, and it is the bird's length.",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Leistes militaris",
+   "fact": "weight",
+   "kind": "fig",
+   "round": "3141",
+   "verdict": "true",
+   "line": "How heavy: 40–48 g",
+   "key_sha256": "93d3633bfaeb327e9bdbd64baee9230e727c229d72872ecaa3bd70ca69b33052",
+   "note": "\"weighing 40–48 g\" gives the same span and unit, and it is the bird's weight.",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Leistes militaris",
+   "fact": "size1",
+   "kind": "say",
+   "round": "3141",
+   "verdict": "true",
+   "line": "The males are bigger than the females.",
+   "key_sha256": "c443bdaa8bff2775272e86e5cd425eb1e124dd20d4615c64aa383ab7c8cef690",
+   "note": "\"Males are larger […]\" is restated plainly.",
+   "rests_on": [
+    "wp:Description/p1/s2"
+   ]
+  },
+  {
+   "bird": "Leistes militaris",
+   "fact": "twin1",
+   "kind": "say",
+   "round": "3141",
+   "verdict": "true",
+   "line": "A male white-browed meadowlark is easy to tell from this bird: he has a bright white eyebrow stripe (a supercilium). The two species’ females look almost the same.",
+   "key_sha256": "4c9fbe597128435539548245a480f859cf2ab643d15b7a14ecf090f539a4d2e9",
+   "note": "\"easily distinguished by […]\" carries both sentences.",
+   "rests_on": [
+    "wp:Description/p2/s2"
+   ]
+  },
+  {
+   "bird": "Leistes militaris",
+   "fact": "twin1b",
+   "kind": "say",
+   "round": "3141",
+   "verdict": "true",
+   "line": "Of the two females, the red-breasted is the smaller one. Her bill is longer and her wings are shorter, and underneath she has more red and fewer streaks.",
+   "key_sha256": "4a554c6ef4c84d6066e40988f1530eff5bcdeba1a7821da3c164c18bc88d75eb",
+   "note": "\"longer billed, smaller […]\" matches the line.",
+   "rests_on": [
+    "wp:Description/p2/s3"
+   ]
+  },
+  {
+   "bird": "Leistes militaris",
+   "fact": "hab1",
+   "kind": "say",
+   "round": "3141",
+   "verdict": "true",
+   "line": "It goes with open country, as other meadowlarks do: damp grassland, pasture and farmed land, for example.",
+   "key_sha256": "9a726a40d6e3f23add50562046d30e7d48ce28b96ad17fc488a5a744177836d6",
+   "note": "\"Like other meadowlarks... open country, including […]\" supports the line. \"for example\" keeps the sense of \"including\", and leaving out the songpost detail is allowed.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p2/s1"
+   ]
+  },
+  {
+   "bird": "Leistes militaris",
+   "fact": "hab2",
+   "kind": "say",
+   "round": "3141",
+   "verdict": "true",
+   "line": "It prefers land with a bush or a fence post here and there, which the males use as perches to sing from.",
+   "key_sha256": "a007e694066d5739b5fa7337eec2172ac7bc6d3d1e52d252d5c7ff26d342ff3e",
+   "note": "\"preferably with the […]\" carries the preference, the scattered bush or post, and the males singing from it.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p2/s1"
+   ]
+  },
+  {
+   "bird": "Leistes militaris",
+   "fact": "food1",
+   "kind": "say",
+   "round": "3141",
+   "verdict": "true",
+   "line": "Insects are its main food. It also eats some seeds, and rice is among them.",
+   "key_sha256": "d532f65c9f4b712f923ebf36dde839f1df3fc7340b695d73b973d18a80d4d3cb",
+   "note": "\"feeds mainly on […]\": the line keeps both \"mainly\" and \"some\".",
+   "rests_on": [
+    "wp:Food_and_feeding/p1/s1"
+   ]
+  },
+  {
+   "bird": "Leistes militaris",
+   "fact": "food2",
+   "kind": "say",
+   "round": "3141",
+   "verdict": "true",
+   "line": "It looks for its food on the ground, as a bobolink does.",
+   "key_sha256": "3fe26e8d9866baf852bbb0e8ff0343e766c58ab84c4f35b636d95d1eb3e861c6",
+   "note": "\"forages on the […]\".",
+   "rests_on": [
+    "wp:Food_and_feeding/p1/s1"
+   ]
+  },
+  {
+   "bird": "Leistes militaris",
+   "fact": "clutch",
+   "kind": "fig",
+   "round": "3141",
+   "verdict": "doubt",
+   "line": "Eggs in a clutch: 2–4 eggs",
+   "key_sha256": "70c3814ac988e9d45038c4ce014120c1c7305928479d1b26163a0b94a064aaf7",
+   "note": "The source says \"The normal clutch […]\". The figure drops \"normal\" and so can be read as the full range.",
+   "rests_on": [
+    "wp:Breeding/p1/s4"
+   ]
+  },
+  {
+   "bird": "Leistes militaris",
+   "fact": "eggs1",
+   "kind": "say",
+   "round": "3141",
+   "verdict": "true",
+   "line": "The eggs are cream, blotched with reddish brown.",
+   "key_sha256": "b4fb2e3fab3a26c8f13f7dbac2b6321812c268da39cdc0b97123637bb86ffddf",
+   "note": "\"reddish brown-blotched […]\".",
+   "rests_on": [
+    "wp:Breeding/p1/s4"
+   ]
+  },
+  {
+   "bird": "Leistes militaris",
+   "fact": "nest1",
+   "kind": "say",
+   "round": "3141",
+   "verdict": "true",
+   "line": "The nest is a deep open cup with a lining of grass. It is built on the ground, among tall grasses.",
+   "key_sha256": "4d2c1ee47e11544cb31477699d293cb5dc43aa1d54973db7968e2174b17455c1",
+   "note": "\"builds a deep […]\".",
+   "rests_on": [
+    "wp:Breeding/p1/s3"
+   ]
+  },
+  {
+   "bird": "Leistes militaris",
+   "fact": "nest1b",
+   "kind": "say",
+   "round": "3141",
+   "verdict": "true",
+   "line": "Often several nests stand near one another.",
+   "key_sha256": "319040c65d2ff878e5925a04e950bd97f45c0b6ee6911ef128ed5f184ae56520",
+   "note": "\"with several nests […]\": the line keeps \"often\".",
+   "rests_on": [
+    "wp:Breeding/p1/s3"
+   ]
+  },
+  {
+   "bird": "Leistes militaris",
+   "fact": "beh1",
+   "kind": "say",
+   "round": "3141",
+   "verdict": "true",
+   "line": "In his display flight the male climbs into the air, as high as 10 m. Then he floats down like a parachute, wings folded, and sings a wheezing song as he comes.",
+   "key_sha256": "8e3bd4da2b5033e16f3575b17486c6233f953df3721e17051ebd53bb5b834c74",
+   "note": "\"flies up to […]\".",
+   "rests_on": [
+    "wp:Breeding/p1/s1"
+   ]
+  },
+  {
+   "bird": "Leistes militaris",
+   "fact": "beh2",
+   "kind": "say",
+   "round": "3141",
+   "verdict": "true",
+   "line": "Its call is short: “tsip”.",
+   "key_sha256": "461c55f9c5349aaf8a9121e7a89b214bf300cef950e4bf3d4f214bf3db7ce3b2",
+   "note": "\"The call is […].\"",
+   "rests_on": [
+    "wp:Breeding/p1/s2"
+   ]
+  },
+  {
+   "bird": "Leistes militaris",
+   "fact": "beh3",
+   "kind": "say",
+   "round": "3141",
+   "verdict": "true",
+   "line": "It is a sociable bird (gregarious).",
+   "key_sha256": "438a27c45c7e515731c9cde74b62baa71cbf4c840fd79d167d133e46b8274c8d",
+   "note": "\"This gregarious bird\"; \"sociable\" is a plain gloss of that word.",
+   "rests_on": [
+    "wp:Food_and_feeding/p1/s1"
+   ]
+  },
+  {
+   "bird": "Leistes militaris",
+   "fact": "which",
+   "kind": "say",
+   "round": "3141",
+   "verdict": "true",
+   "line": "Peru and Brazil are filled whole, though the sentence names only the north-east of Peru and the middle of Brazil, as the southern ends of the range.",
+   "key_sha256": "eb12727b9f7ebdd9f84919d90ebcf73c7f26f41bb177e6e736330d29005c15d8",
+   "note": "The map fills all of Peru and Brazil ('Lives: Peru, Brazil'), while the sentence says only 'south to north […]', which are the southern limits. The line describes this gap correctly.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s1"
+   ]
+  },
+  {
+   "bird": "Leistes militaris",
+   "fact": "rng1",
+   "kind": "say",
+   "round": "3141",
+   "verdict": "true",
+   "line": "It is a resident bird, at home from the south-west of Costa Rica and from Trinidad southward to Peru’s north-east and the middle of Brazil.",
+   "key_sha256": "bea58d41d0dd25c28e11a651d0b220ca8079697ce5ad5f68e05841328286b44a",
+   "note": "'resident from south […]' is restated faithfully.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s1"
+   ]
+  },
+  {
+   "bird": "Leistes militaris",
+   "fact": "rng1b",
+   "kind": "say",
+   "round": "3141",
+   "verdict": "true",
+   "line": "Costa Rica is new ground for it: the bird settled there only recently.",
+   "key_sha256": "28c5de9693302067a41af9ff747ab6f6b642032c9602cc295d3b74f8cd2a8616",
+   "note": "'south-western Costa […]' carries 'settled there only recently'.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s1"
+   ]
+  },
+  {
+   "bird": "Leistes militaris",
+   "fact": "rng2",
+   "kind": "say",
+   "round": "3141",
+   "verdict": "true",
+   "line": "In 2008 it was seen in Nicaragua, which was a first for that country.",
+   "key_sha256": "40799a1229daf8b2eded599710810f30fee74d6278314571e3cc6f180f5882a6",
+   "note": "'In 2008, it […].'",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s2"
+   ]
+  },
+  {
+   "bird": "Leistes militaris",
+   "fact": "rng3",
+   "kind": "say",
+   "round": "3141",
+   "verdict": "true",
+   "line": "It has been seen on Tobago too. Nobody is sure whether a small number breed there, or whether the birds strayed over from South America or Trinidad.",
+   "key_sha256": "18c034fd5c69d5a9222e402eb6415d37e1e6442614ae513f8b346abad2b20a1c",
+   "note": "'It is uncertain […]' keeps both the uncertainty and the two possibilities.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p2/s3"
+   ]
+  },
+  {
+   "bird": "Leistes militaris",
+   "fact": "con1",
+   "kind": "say",
+   "round": "3141",
+   "verdict": "true",
+   "line": "Clearing forest and ranching have made more open land, and this bird has gained from it.",
+   "key_sha256": "094b6f53dea20b27994a3e44191c4a7e6be51cfa88d2e4b59cbed8d6772fce31",
+   "note": "'It has benefited […].'",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p2/s2"
+   ]
+  },
+  {
+   "bird": "Leistes militaris",
+   "fact": "con1b",
+   "kind": "say",
+   "round": "3141",
+   "verdict": "true",
+   "line": "Its range is growing.",
+   "key_sha256": "1a9e20d53faec1ddcb078c172b4f9e32e6ffddd53663285c548d664fe0fc87dd",
+   "note": "'and is extending […].'",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p2/s2"
+   ]
+  },
+  {
+   "bird": "Leistes militaris",
+   "fact": "ff1",
+   "kind": "say",
+   "round": "3141",
+   "verdict": "true",
+   "line": "George Edwards, a naturalist from England, drew and described this bird under the name “Greater Bull-Finch”. His account came out in 1747.",
+   "key_sha256": "79935f4e1434d0641d895a8af4bb5d0d6ea62d8b061eb3dc843341b13607a5e4",
+   "note": "'the description and […].'",
+   "rests_on": [
+    "wp:Taxonomy/p1/s3"
+   ]
+  },
+  {
+   "bird": "Leistes militaris",
+   "fact": "ff2",
+   "kind": "say",
+   "round": "3141",
+   "verdict": "true",
+   "line": "Edwards and Linnaeus both wrote about specimens without knowing where they had come from. In 1902 two German ornithologists named Suriname as the “type locality”.",
+   "key_sha256": "01ef47eb3caf3ef470a2ac6bb6e1e6dbc9ac2b0c8370b5c5bdd30e8ba3e9a739",
+   "note": "'Neither Edwards nor […].'",
+   "rests_on": [
+    "wp:Taxonomy/p1/s4"
+   ]
+  },
+  {
+   "bird": "Leistes militaris",
+   "fact": "ff3",
+   "kind": "say",
+   "round": "3141",
+   "verdict": "true",
+   "line": "One of Linnaeus’s sources was a catalogue he himself had made of the curiosities that Adolf Frederick, king of Sweden, kept in his cabinet.",
+   "key_sha256": "bf60b8a17a61beffd55eba0cacc19e6cc5b283202c62e798787f924987c67fe5",
+   "note": "'Linnaeus cited his […].'",
+   "rests_on": [
+    "wp:Taxonomy/p1/s3"
+   ]
+  },
+  {
+   "bird": "Leistes militaris",
+   "fact": "nam1",
+   "kind": "say",
+   "round": "3141",
+   "verdict": "true",
+   "line": "Its older name was red-breasted blackbird, yet it is no close relative of the group of red-winged blackbirds.",
+   "key_sha256": "469f9bb8395ed3907f056dd2278ad33789cccb80bb13dd99b8a8890a1bda304e",
+   "note": "The source says \"formerly named red […]\", and the line says the same.",
+   "rests_on": [
+    "wp:lead/p1/s2"
+   ]
+  },
+  {
+   "bird": "Leistes militaris",
+   "fact": "nam2",
+   "kind": "say",
+   "round": "3141",
+   "verdict": "true",
+   "line": "Carl Linnaeus, a naturalist from Sweden, described it formally in 1758. He did so in his Systema Naturae, in its tenth edition.",
+   "key_sha256": "bd16cf3947b107e6cbd010594448631c193467b901ed36092e8bec055a50df62",
+   "note": "The source says \"formally described in […]\". The line matches it.",
+   "rests_on": [
+    "wp:Taxonomy/p1/s1"
+   ]
+  },
+  {
+   "bird": "Leistes militaris",
+   "fact": "nam2b",
+   "kind": "say",
+   "round": "3141",
+   "verdict": "true",
+   "line": "His name for it was Emberiza militaris, for he counted it among the buntings of the genus Emberiza.",
+   "key_sha256": "cba3c8583a9045db0e3aa5815583ab809781e33cc2909ba2486a139db5a1e4f8",
+   "note": "The source says \"placed it with […]\". The line matches it.",
+   "rests_on": [
+    "wp:Taxonomy/p1/s2"
+   ]
+  },
+  {
+   "bird": "Leistes militaris",
+   "fact": "nam3",
+   "kind": "say",
+   "round": "3141",
+   "verdict": "true",
+   "line": "It belongs to the Icteridae, a family of birds of the New World. Within the species, no subspecies are recognised.",
+   "key_sha256": "c876bcc9c6e3e3a21d2fbdda73dc4ea147b3c8b848ce06fd87532fcd77ab0132",
+   "note": "The sources say \"in the New […]\" and \"monotypic: no subspecies […]\". Both are carried.",
+   "rests_on": [
+    "wp:lead/p1/s1",
+    "wp:Taxonomy/p1/s5"
+   ]
+  },
+  {
+   "bird": "Leistes militaris",
+   "fact": "nam4",
+   "kind": "say",
+   "round": "3141",
+   "verdict": "true",
+   "line": "The white-browed meadowlark, a very close relative that breeds further south, was once counted as a subspecies of this bird.",
+   "key_sha256": "1d82cc37dadc4e9472359e04ab326380695a8605e772267b440ca6e909e5c873",
+   "note": "The source says \"very closely related […]\". The line matches it.",
+   "rests_on": [
+    "wp:Description/p2/s1"
+   ]
+  },
+  {
+   "bird": "Leistes militaris",
+   "fact": "nf-span",
+   "kind": "none",
+   "round": "3141",
+   "verdict": "true",
+   "line": "Looked for, and not found: a wingspan. Read for it: Wikipedia, “Red-breasted meadowlark”, the revision of 23 November 2026: no sentence gives one, and neither does a list, a table, a caption or the box. Wikidata, item Q283013, as it stood on 14 November 2026: no wingspan.",
+   "key_sha256": "0ac6762782f91ad0370bf345262ed525e4edd64843551b51d1e8b269cb0ba3a7",
+   "note": "No sentence, list, caption or box row of the article gives a wingspan; \"shorter winged\" is a comparison, not a figure. The Wikidata statements list no P2050 (wingspan)."
+  },
+  {
+   "bird": "Leistes militaris",
+   "fact": "note-1",
+   "kind": "note",
+   "round": "3141",
+   "verdict": "true",
+   "line": "Wikidata’s male is heavier than the top of Wikipedia’s span; its female lies inside the span.",
+   "key_sha256": "1b23846fe6fd157b147b9a722a81a5a0a3f2751b2358d9aaba9476f4346534c7",
+   "note": "Wikidata's male weight of 54.3 g is above the top of Wikipedia's 40–48 g span. Its female weight of 46 g lies inside that span.",
+   "rests_on": [
+    "wp:Description/p1/s1",
+    "wd:P2067:2",
+    "wd:P2067:3"
+   ]
+  },
+  {
+   "bird": "Leistes militaris",
+   "fact": "note-2",
+   "kind": "note",
+   "round": "3141",
+   "verdict": "true",
+   "line": "A beetle stands for “insects”, its main food. Of seeds it eats some.",
+   "key_sha256": "fbbadeab3d045aa1ff362a8ab5238532ad63ca1bb4d91a0153a53577713cf672",
+   "note": "The source says \"feeds mainly on […]\": the 'main food' and 'some' hedges are both kept. The beetle picture is a stand-in for insects, as the note says.",
+   "rests_on": [
+    "wp:Food_and_feeding/p1/s1",
+    "wp:Food_and_feeding/p1/s1"
+   ]
+  },
+  {
+   "bird": "Leistes militaris",
+   "fact": "note-3",
+   "kind": "note",
+   "round": "3141",
+   "verdict": "true",
+   "line": "Filled only for one sentence of Wikipedia’s, which gives the range by its ends. Peru and Brazil, the southern ends, are each filled whole, though the sentence means the north-east of Peru and the middle of Brazil. Costa Rica and Trinidad, the northern ends in the first line below, are left plain: the sentence names them as ends, and no land between them and Peru or Brazil. Nicaragua and Tobago, in the lines below, are not filled either: one is named for a first sighting, the other for sightings whose meaning is uncertain.",
+   "key_sha256": "21a72f1e9380c6bfb3a822b7b4cc2a53de91bf38838c2793faeb0ab9d9f26503",
+   "note": "The map lists \"Lives: Peru, Brazil\", resting on the one sentence \"resident from south […]\". The note rightly says the sentence means only parts of Peru and Brazil, names no land in between, and gives Nicaragua only for a first sighting and Tobago for uncertain sightings.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s2",
+    "wp:Distribution_and_habitat/p2/s3"
+   ]
+  },
+  {
+   "bird": "Leistes militaris",
+   "fact": "map-1",
+   "kind": "map",
+   "round": "3141",
+   "verdict": "true",
+   "line": "On the map the area “Peru” is filled and listed under “Lives”, for these words of Wikipedia’s: “Peru”. The page fills it by this clause of its rule: the sentence names the land as an end of the bird’s range, and on the map it joins the other fills.",
+   "key_sha256": "89cc3e9ffbac06f91437089d3c35f4c44878f6d54051d17c560eb468dad2b2a5",
+   "note": "\"resident … south to north […]\" says the bird lives in north-eastern Peru, which carries 'Lives'. Only a part of Peru is meant, though the whole land is filled.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s1"
+   ]
+  },
+  {
+   "bird": "Leistes militaris",
+   "fact": "map-2",
+   "kind": "map",
+   "round": "3141",
+   "verdict": "true",
+   "line": "On the map the area “Brazil” is filled and listed under “Lives”, for these words of Wikipedia’s: “Brazil”. The page fills it by this clause of its rule: the sentence names the land as an end of the bird’s range, and on the map it joins the other fills.",
+   "key_sha256": "5cbe6b68e4e4c3162c84297551ab2ca40f724857402ce65b5ecc91d9fb9ae822",
+   "note": "The sentence says the bird is \"resident ... south to north […]\", so it lives in Brazil. The words carry only northern and central Brazil, not the whole land.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s1"
+   ]
+  },
+  {
+   "bird": "Leistes militaris",
+   "fact": "label-1",
+   "kind": "label",
+   "round": "3141",
+   "verdict": "true",
+   "line": "The redcoat",
+   "key_sha256": "2b052079bc86d26a5eb25d27e7cca0cd1ffbe9384ffd302be02e9bd3238af6f6",
+   "note": "The grounds say \"This striking \\\"redcoat […]\"; the title names what the part describes and claims nothing more.",
+   "rests_on": [
+    "wp:Description/p1/s3",
+    "wp:Description/p1/s4",
+    "wp:Description/p1/s5",
+    "wp:Description/p1/s6"
+   ]
+  },
+  {
+   "bird": "Leistes militaris",
+   "fact": "label-2",
+   "kind": "label",
+   "round": "3141",
+   "verdict": "true",
+   "line": "Weight, in Wikipedia’s article",
+   "key_sha256": "b77055ac600296bd07b37a3a2dcd3042cb7b3dd8607309c2876441d4d3c2edac",
+   "note": "The article gives \"weighing 40–48 g\", and the row's name says just that.",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Leistes militaris",
+   "fact": "label-3",
+   "kind": "label",
+   "round": "3141",
+   "verdict": "true",
+   "line": "A grown male, on Wikidata",
+   "key_sha256": "5ace77a726c9bd9ccd061a592558a85e8fc97957ecb0000d96d62edd5e5a2f03",
+   "note": "Wikidata gives \"mass: 54.3 gram; sex or gender: male organism; ... role: adult weight\", which is a grown male's weight.",
+   "rests_on": [
+    "wd:P2067:2"
+   ]
+  },
+  {
+   "bird": "Leistes militaris",
+   "fact": "label-4",
+   "kind": "label",
+   "round": "3141",
+   "verdict": "true",
+   "line": "A grown female, on Wikidata",
+   "key_sha256": "9184662a778e65af1ce928cf742f04793a2d9f153e31716d64052c3b3ce6691b",
+   "note": "Wikidata gives \"mass: 46 gram; sex or gender: female organism; ... role: adult weight\", which is a grown female's weight.",
+   "rests_on": [
+    "wd:P2067:3"
+   ]
+  },
+  {
+   "bird": "Leistes militaris",
+   "fact": "label-5",
+   "kind": "label",
+   "round": "3141",
+   "verdict": "true",
+   "line": "Size and look",
+   "key_sha256": "a8123e7eaa8b3a78dacfd9be3221f1cf4a6d07719b3977e2ee821955604f9553",
+   "note": "What stands under the title is length, weights, \"Males are larger […]\" and plumage differences, which is size and look.",
+   "rests_on": [
+    "wp:Description/p1/s1",
+    "wp:Description/p1/s1",
+    "wd:P2067:2",
+    "wd:P2067:3",
+    "wp:Description/p1/s2",
+    "wp:Description/p2/s2",
+    "wp:Description/p2/s3"
+   ]
+  },
+  {
+   "bird": "Leistes militaris",
+   "fact": "label-6",
+   "kind": "label",
+   "round": "3141",
+   "verdict": "true",
+   "line": "That many is normal.",
+   "key_sha256": "cdeb0a7ce9ff8b4e0026caa19f064ee548736ecc554cc84773b65df0882c2446",
+   "note": "The article says \"The normal clutch […] ... eggs\", so 2–4 being normal is carried.",
+   "rests_on": [
+    "wp:Breeding/p1/s4"
+   ]
+  },
+  {
+   "bird": "Leistes militaris",
+   "fact": "label-7",
+   "kind": "label",
+   "round": "3141",
+   "verdict": "true",
+   "line": "On the game card, the nest is:",
+   "key_sha256": "19f3a8ba3a7a2b020a456259400214430df6aa798abd50db80fc9d96e3c66471",
+   "note": "The game card prints \"nest: ground\".",
+   "rests_on": [
+    "card:nest"
+   ]
+  },
+  {
+   "bird": "Leistes militaris",
+   "fact": "label-8",
+   "kind": "label",
+   "round": "3141",
+   "verdict": "true",
+   "line": "The male’s song in display, in Wikipedia’s words",
+   "key_sha256": "4358f47d174b8ddd64dd35e64384a9c0c81084e2291d02d7a8320fdb18fc6215",
+   "note": "The article says \"In display the male ... singing a wheezing […]\".",
+   "rests_on": [
+    "wp:Breeding/p1/s1"
+   ]
+  },
+  {
+   "bird": "Leistes militaris",
+   "fact": "clutch",
+   "kind": "fig",
+   "round": "3142",
+   "verdict": "true",
+   "line": "Eggs in a clutch, normally: 2–4 eggs",
+   "key_sha256": "2f5084fde1c5a139abf782abec652b0427fcc8c0a62d12dc371246af87ddd9c7",
+   "note": "The sentence says \"The normal clutch […] ... eggs\". The line's \"normally: 2–4 eggs\" keeps the same span and the hedge \"normal\", and it names the clutch as the sentence does.",
+   "rests_on": [
+    "wp:Breeding/p1/s4"
+   ]
+  },
+  {
+   "bird": "Leistes militaris",
+   "fact": "note-3",
+   "kind": "note",
+   "round": "3144",
+   "verdict": "doubt",
+   "line": "Filled only for one sentence of Wikipedia’s, which gives the range by its ends. Peru and Brazil, the southern ends, are each filled whole, though the sentence means the north-east of Peru and the middle of Brazil. The south-west of Costa Rica and the island of Trinidad, the northern ends in the first line below, are left plain: the sentence names them as ends, and no land between them and the two filled lands. Nicaragua and Tobago, in the lines below, are not filled either: one is named for a first sighting, the other for sightings whose meaning is uncertain.",
+   "key_sha256": "20d8e8b383ab45d5ebd84e17a9986f1865caa0e53e87f1826b216164cecb6696",
+   "note": "The facts match the grounds and the map: 'resident from south […]'; Nicaragua 'sighted for the […]'; Tobago 'uncertain whether … breeding population or wanderers'; Lives: Peru, Brazil. But the reason given for leaving Costa Rica and Trinidad plain, that 'the sentence names them as ends', also holds for Peru and Brazil, which are filled, and the sentence does say the bird is resident in Costa Rica ('which […]'), so the note can be read to say more than its grounds carry.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s2",
+    "wp:Distribution_and_habitat/p2/s3"
+   ]
+  },
+  {
+   "bird": "Leistes militaris",
+   "fact": "note-3",
+   "kind": "note",
+   "round": "3145",
+   "verdict": "true",
+   "line": "Filled only for one sentence of Wikipedia’s, which gives the range by its four ends. Only the two southern ends are drawn: Peru and Brazil, each filled whole, though the sentence means the north-east of Peru and the middle of Brazil. The two northern ends in the first line below, the south-west of Costa Rica and the island of Trinidad, are left plain, though the bird lives there too; so is all the land between the ends, which the sentence does not name. Nicaragua and Tobago, in the lines below, are not filled either: one is named for a first sighting, the other for sightings whose meaning is uncertain.",
+   "key_sha256": "9dd154bc3f2859ffe86a4df573f4a2b515722470fdd0d10641946199baec4624",
+   "note": "The note matches the sentence 'resident from south […]' and the map line 'Lives: Peru, Brazil'. It rightly says Peru and Brazil are filled whole though the sentence means only parts of them, and that Costa Rica and Trinidad are unfilled. Nicaragua ('sighted for the […]') and Tobago ('uncertain whether sightings … represent a small […]') are described as their sentences give them.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s2",
+    "wp:Distribution_and_habitat/p2/s3"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,81 @@
+{
+ "about": "answers of the second reading, one per part (item id, then the number of the part), each with the words that were given",
+ "entries": {
+  "s-1": {
+   "same": true,
+   "note": "Three heading lines. First words of line 1 and 'PLATE XXII.' are in full capitals as given; 'Bourcier and Mulsant', 'The Purple-throated Humming Bird' and 'Adult Males' are in small capitals with larger initials (type style).",
+   "words": "TROCHILUS ALEXANDRI.— Bourcier and Mulsant. The Purple-throated Humming Bird. PLATE XXII.— Adult Males."
+  },
+  "range16-1": {
+   "same": true,
+   "words": "In the United States, there have been discovered as yet not more than five species of Humming Birds, including that which is presented to the reader in our present plate."
+  },
+  "range20-1": {
+   "same": true,
+   "words": "Within the limits of the United States, the Humming Bird now before the reader, has been noticed only by Dr. Heermann, whose fine collection made in California contained numerous specimens."
+  },
+  "range24-1": {
+   "same": true,
+   "words": "He detected it in one locality only, which was the burying-ground at Sacramento city."
+  },
+  "food7-1": {
+   "same": true,
+   "words": "There several pairs remained during the season of incubation, and reared their young, finding suitable food and protection amongst the flowering plants, with which, with great feeling and propriety, that last resting-place of the emigrant and stranger has been adorned."
+  },
+  "food8-1": {
+   "same": false,
+   "differences": [
+    {
+     "words_have": "represents the nest as composed",
+     "picture_has": "represents the ncst as composed",
+     "class": "letter"
+    }
+   ],
+   "note": "Not certain: the second letter of 'nest' prints as a 'c' (no cross-bar visible), so the word reads 'ncst' in the cut-out. It is probably a damaged or under-inked 'e', but it cannot be read as an 'e' for certain at this size. Everything else agrees.",
+   "words": "Dr. Heermann represents the nest as composed of fine mosses, lined with the feathery down of various seeds, and containing two white eggs.",
+   "then": "corrected: enlarged to 400 %, the second letter of “nest” has no cross-bar and stands as a c (a damaged e of the print); the passage now begins after that word; read again after the correction: the same",
+   "read_again": {
+    "same": true,
+    "note": "Print reads 'Dr. Heermann represents the nest as composed of fine mosses, lined with / the feathery down of various seeds, and containing two white eggs. He saw'. The words given agree letter for letter, both commas and the final full stop included. All of the words are in the picture and clearly legible.",
+    "words": "as composed of fine mosses, lined with the feathery down of various seeds, and containing two white eggs."
+   }
+  },
+  "range21-1": {
+   "same": true,
+   "words": "He saw this bird also at Guaymas, in Mexico."
+  },
+  "size5-1": {
+   "same": true,
+   "note": "The print sets both fractions as small stacked fractions directly after the whole number, with no space: '3' then one-quarter, '2' then 1 over 10. The words give '3¼' without a space but '2 1⁄10' with a space; figures and punctuation are the same, only the spacing/fraction form differs (not counted).",
+   "words": "Total length of skin, about 3¼ inches; wing, 2 1⁄10; tail, 1 inch."
+  },
+  "range25-1": {
+   "same": true,
+   "note": "'Hab.' is set in small capitals with a larger initial (type style).",
+   "words": "Hab. California and Mexico."
+  },
+  "range23-1": {
+   "same": false,
+   "differences": [
+    {
+     "words_have": "in the general distribution",
+     "picture_has": "in thc general distribution",
+     "class": "letter"
+    },
+    {
+     "words_have": "Those of the throat",
+     "picture_has": "Those òf the throat (a small dark mark stands above the o)",
+     "class": "accent"
+    }
+   ],
+   "note": "Two places not certain. (1) The last letter of 'the' at the start of the third line prints as a 'c' (no cross-bar visible), reading 'thc'; probably a damaged 'e'. (2) Above the 'o' of 'of' in 'Those of the throat' there is a small dark mark like a dot or a short grave stroke; it is most likely a speck of ink or a spot on the paper and not a printed accent, but it cannot be told for certain. 'ruby-' is divided from 'throated' at the line end; the words give 'ruby-throated'. Everything else agrees.",
+   "words": "This bird is about the size of, or slightly larger than the ruby-throated Humming Bird (T. colubris) of North America, and resembles it in the general distribution of its colors. Those of the throat are, however, entirely different.",
+   "then": "corrected: enlarged to 400 %, the last letter of “the” before “general” has no cross-bar and stands as a c (a damaged e of the print), and a small dark speck stands over the o of “of” in the next sentence; the passage now ends before both, at “of North America”; read again after the correction: the same",
+   "read_again": {
+    "same": true,
+    "note": "Print reads 'OBS. This bird is about the size of, or slightly larger than the ruby- / throated Humming Bird (T. colubris) of North America, and resembles it in'. The words given agree letter for letter, capitals, comma, brackets and the point after T. included. One place the picture cannot settle: 'ruby-' stands at the end of the first line and 'throated' begins the second, so the hyphen in 'ruby-throated' coincides with the line break; the print shows a hyphen there, but whether it is the hyphen of the compound or only the line-end division cannot be told from this cut-out. No letter is worn or unreadable.",
+    "words": "This bird is about the size of, or slightly larger than the ruby-throated Humming Bird (T. colubris) of North America"
+   }
+  }
+ }
+}

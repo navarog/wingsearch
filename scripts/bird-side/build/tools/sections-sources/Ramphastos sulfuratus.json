@@ -1,0 +1,26 @@
+{
+ "bird": "Ramphastos sulfuratus",
+ "files": {
+  "sections/wikipedia/Keel-billed_toucan.html": {
+   "url": "https://en.wikipedia.org/wiki/Keel-billed_toucan",
+   "fetched": "2026-12-07T12:54:41Z",
+   "bytes": 257395,
+   "sha256": "527f406fa36437e236d6aed2862c2be608c38c4f763d0314561cdc808f818224",
+   "licence": "CC BY-SA 4.0"
+  },
+  "sections/wikidata/Q47501.json": {
+   "url": "https://www.wikidata.org/wiki/Special:EntityData/Q47501.json",
+   "fetched": "2026-12-07T12:55:54Z",
+   "bytes": 131862,
+   "sha256": "4f378daee2ff540fff7a16517335305df6e3291ebe303ae7590f97c7fa85a605",
+   "licence": "CC0 1.0"
+  },
+  "sections/wikidata/Q47501.html": {
+   "url": "https://www.wikidata.org/wiki/Q47501",
+   "fetched": "2026-12-07T12:55:18Z",
+   "bytes": 471023,
+   "sha256": "190fe2d56c1eafc9a943a1eb007c75efe0e286190f0d4e0388f5c6260fc7837f",
+   "licence": "CC0 1.0"
+  }
+ }
+}

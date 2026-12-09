@@ -1,0 +1,59 @@
+{
+ "about": "answers of the second reading, one per part (item id, then the number of the part), each with the words that were given",
+ "entries": {
+  "s-1": {
+   "same": true,
+   "note": "Three heading lines. 'RUFF-NECKED HUMMING-BIRD.' and 'PLATE CCLIV.' are in full capitals as given; 'Selasphorus rufus' and 'Males and Female' are in small capitals (type style), 'Gmel.' in italics. Two handwritten pencil crosses stand in the left margin; they are not print.",
+   "words": "RUFF-NECKED HUMMING-BIRD. Selasphorus rufus, Gmel. PLATE CCLIV.—Males and Female."
+  },
+  "range1-1": {
+   "same": true,
+   "note": "'Cook' is set in small capitals (type style).",
+   "words": "This charming Humming-bird was discovered by the great navigator, Captain Cook, who found it abundant at Nootka Sound."
+  },
+  "range2-1": {
+   "same": true,
+   "note": "'Richardson' and 'Drummond' are set in small capitals (type style).",
+   "words": "It does not appear to have been seen by Dr. Richardson or Mr. Drummond in the northern parts of America, traversed by those most zealous and highly talented naturalists."
+  },
+  "nest6-1": {
+   "same": true,
+   "note": "'Nuttall' and 'Martin' are set in small capitals (type style).",
+   "words": "Mr. Nuttall having presented me with the nest of this species attached to the twig to which the bird had fastened it, my amiable friend Miss Martin has figured it for me, as well as the plant, about which these lovely creatures are represented."
+  },
+  "size1-1": {
+   "same": true,
+   "words": "The nest, which measures two inches and a quarter in height, and an inch and three quarters in breadth, at the upper part, is composed externally of mosses, lichens, and a few feathers, with slender fibrous roots interwoven, and lined with fine cottony seed-down."
+  },
+  "name1-1": {
+   "same": true,
+   "words": "Cinnamon or Nootka Humming-bird"
+  },
+  "range5-1": {
+   "same": true,
+   "words": "From California along the north-west coast to Nootka Sound. Abundant. Migratory."
+  },
+  "look1-1": {
+   "same": true,
+   "words": "Adult Male."
+  },
+  "look1-2": {
+   "same": true,
+   "words": "The general colour of the upper parts is bright cinnamon or reddish-orange"
+  },
+  "look1-3": {
+   "same": true,
+   "note": "'yellow-ish-red' is divided at a line end after 'yellow'; read as the one word 'yellowish-red'.",
+   "words": "the scale-like feathers of the throat and sides of the neck are splendent fire-red, purplish-red, yellowish-red, greenish-yellow or yellowish-green, according to the light in which they are viewed"
+  },
+  "size7-1": {
+   "same": true,
+   "words": "Adult Male."
+  },
+  "size7-2": {
+   "same": true,
+   "note": "The print sets the fraction as a small stacked 7 over 12 directly after the '3', with no space; the words give '3 7⁄12' with a space. Figures are the same; only the spacing/fraction form differs (not counted).",
+   "words": "Length to end of tail 3 7⁄12 inches"
+  }
+ }
+}

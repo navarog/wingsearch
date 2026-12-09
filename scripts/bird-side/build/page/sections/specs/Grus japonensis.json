@@ -1,0 +1,831 @@
+{
+ "bird": "Grus japonensis",
+ "slug": "red-crowned-crane",
+ "name": "Red-Crowned Crane",
+ "sources": {
+  "wikipedia": "Red-crowned_crane",
+  "wikidata": "Q232906"
+ },
+ "why": [
+  "The article says the bird has its name from the bare red patch on its crown, so the lead is the red crown, with the bird’s height and its wings beside it and what it stands for where it lives. Height, length and wings share one ruler under Size and look.",
+  "The bird has no book and no picture: the page rests on the article, the item’s status and the card’s nest. Its map is filled only for sentences that name a land of the map’s set, each with its clause. The status tile carries a second line, because the article gives another Red List category than Wikidata does."
+ ],
+ "parts": [
+  {
+   "part": "lead",
+   "title": "The red crown",
+   "tiles": [
+    {
+     "line": {
+      "id": "lead1",
+      "say": "A grown crane wears a patch of bare red skin on top of its head. That patch gave the bird its name.",
+      "on": [
+       "wp:Description/p1/s1"
+      ]
+     },
+     "big": true,
+     "more": {
+      "id": "lead1b",
+      "say": "In the mating season the red grows brighter.",
+      "on": [
+       "wp:Description/p1/s1"
+      ]
+     }
+    },
+    {
+     "figs": [
+      {
+       "kicker": "How tall it usually stands",
+       "stat": {
+        "id": "tall",
+        "fig": "150–158",
+        "unit": "cm",
+        "as": "about 150 to 158 cm",
+        "on": [
+         "wp:Description/p2/s5"
+        ],
+        "q": "about"
+       }
+      },
+      {
+       "kicker": "Wings, tip to tip",
+       "stat": {
+        "id": "span",
+        "fig": "220–250",
+        "unit": "cm",
+        "as": "220–250 cm",
+        "on": [
+         "wp:Description/p2/s6"
+        ]
+       }
+      }
+     ]
+    },
+    {
+     "line": {
+      "id": "lead2",
+      "say": "It is a large crane of north-eastern Asia, and one of the rarest cranes on Earth.",
+      "on": [
+       "wp:lead/p1/s1"
+      ]
+     },
+     "more": {
+      "id": "lead2b",
+      "say": "In some places where it lives, people know it as a sign of luck, long life and faithfulness.",
+      "on": [
+       "wp:lead/p1/s2"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "size",
+   "title": "Size and look",
+   "tiles": [
+    {
+     "figs": [
+      {
+       "kicker": "A typical weight",
+       "stat": {
+        "id": "weight",
+        "fig": "4.8–10.5",
+        "unit": "kg",
+        "as": "from 4.8 to 10.5 kg",
+        "on": [
+         "wp:Description/p2/s7"
+        ]
+       }
+      },
+      {
+       "kicker": "Its usual length",
+       "stat": {
+        "id": "len",
+        "fig": "101.2–150",
+        "unit": "cm",
+        "as": "101.2–150 cm",
+        "on": [
+         "wp:Description/p2/s5"
+        ]
+       },
+       "whose": "Measured from the bill to the tip of the tail."
+      }
+     ]
+    },
+    {
+     "ruler": {
+      "rows": [
+       {
+        "of": "tall",
+        "label": "Standing height"
+       },
+       {
+        "of": "len",
+        "label": "Bill to tail tip"
+       },
+       {
+        "of": "span",
+        "label": "Wings spread",
+        "other": true
+       }
+      ],
+      "note": "Its spread wings are wider than the bird is tall."
+     }
+    },
+    {
+     "line": {
+      "id": "heavy1",
+      "say": "On average, no other kind of crane is heavier.",
+      "on": [
+       "wp:Description/p2/s8"
+      ]
+     },
+     "more": {
+      "id": "heavy1b",
+      "say": "But two other cranes can be taller: the sarus crane and the wattled crane.",
+      "on": [
+       "wp:Description/p2/s8"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "look1",
+      "say": "It is mostly snow white, with black on part of each wing. When the bird stands, that black can seem almost to be a black tail; but its real tail is white.",
+      "on": [
+       "wp:Description/p1/s2"
+      ]
+     },
+     "more": {
+      "id": "look1b",
+      "say": "A male’s cheeks, throat and neck are black; on a female they are pearly grey.",
+      "on": [
+       "wp:Description/p1/s3"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "habitat",
+   "tiles": [
+    {
+     "line": {
+      "id": "hab1",
+      "say": "Its nesting places are marshes, rivers and wetlands.",
+      "on": [
+       "wp:Range_and_habitat/p1/s6"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "hab2",
+      "say": "Where it spends the winter it lives mainly on paddy fields, on grassy flats washed by the tide and on mudflats.",
+      "on": [
+       "wp:Range_and_habitat/p1/s7"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "hab3",
+      "say": "It mostly looks for food in wet grassland, on farmed fields, in shallow rivers or along the shores of lakes.",
+      "on": [
+       "wp:Diet/p3/s4"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "food",
+   "tiles": [
+    {
+     "line": {
+      "id": "food1",
+      "say": "It eats a very wide mix of plants and animals. What it likes best has not been fully studied.",
+      "on": [
+       "wp:Diet/p1/s1"
+      ]
+     },
+     "more": {
+      "id": "food1b",
+      "say": "It seems to prefer animal food. But for the cranes that winter in Japan, rice is now needed to survive; grass seeds are important too.",
+      "on": [
+       "wp:Diet/p2/s1"
+      ]
+     }
+    },
+    {
+     "tiles": [
+      {
+       "icon": "lorc/crab",
+       "word": {
+        "id": "eat1",
+        "wpw": "wp:Diet/p1/s3",
+        "from": "crabs"
+       }
+      },
+      {
+       "icon": "delapouite/shrimp",
+       "word": {
+        "id": "eat2",
+        "wpw": "wp:Diet/p1/s3",
+        "from": "shrimp"
+       }
+      },
+      {
+       "icon": "lorc/acorn",
+       "word": {
+        "id": "eat3",
+        "wpw": "wp:Diet/p1/s2",
+        "from": "acorns"
+       }
+      }
+     ]
+    },
+    {
+     "line": {
+      "id": "food2",
+      "say": "Its animal food: small birds, rodents and small reptiles; snails, dragonflies and other insects; amphibians (above all salamanders); and fish such as carp and goldfish.",
+      "on": [
+       "wp:Diet/p1/s3"
+      ]
+     },
+     "more": {
+      "id": "food2b",
+      "say": "Of plants it eats rice, corn, carrots, parsley, buckwheat, acorns, heath berries, grasses, and reeds and other water plants.",
+      "on": [
+       "wp:Diet/p1/s2"
+      ]
+     }
+    },
+    {
+     "figs": [
+      {
+       "kicker": "Food a grown crane needs each day",
+       "stat": {
+        "id": "daily",
+        "fig": "750",
+        "unit": "g",
+        "as": "750 g",
+        "on": [
+         "wp:Diet/p1/s4"
+        ]
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "part": "nesting",
+   "tiles": [
+    {
+     "figs": [
+      {
+       "kicker": "Eggs in a clutch",
+       "stat": {
+        "id": "clutch",
+        "wpw": "wp:Breeding/p2/s7",
+        "from": "two eggs",
+        "to": "recorded"
+       },
+       "whose": "Two is what most nests hold."
+      },
+      {
+       "kicker": "Days on the eggs, at least",
+       "stat": {
+        "id": "incub",
+        "fig": "30",
+        "unit": "days",
+        "as": "at least 30 days",
+        "on": [
+         "wp:Breeding/p3/s1"
+        ]
+       }
+      }
+     ]
+    },
+    {
+     "line": {
+      "id": "nest1",
+      "say": "The female chooses the place and both birds build the nest. It is often set in a small clearing the cranes have made, on wet ground or in shallow water.",
+      "on": [
+       "wp:Breeding/p2/s4"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "eggs1",
+      "say": "Eggs are mostly laid in April and early May. Father and mother both sit on them, and both feed the chicks.",
+      "on": [
+       "wp:Breeding/p1/s3",
+       "wp:Breeding/p3/s1",
+       "wp:Breeding/p3/s2"
+      ]
+     },
+     "more": {
+      "id": "young1",
+      "say": "A chick wears yellow down for its first two weeks. Though the young can fly well, they stay with father and mother for about 9 months.",
+      "on": [
+       "wp:Breeding/p3/s4",
+       "wp:Breeding/p3/s6"
+      ]
+     }
+    },
+    {
+     "figs": [
+      {
+       "kicker": "A new chick weighs",
+       "stat": {
+        "id": "chick-w",
+        "fig": "150",
+        "unit": "g",
+        "as": "about 150 g",
+        "on": [
+         "wp:Breeding/p3/s4"
+        ],
+        "q": "about"
+       }
+      },
+      {
+       "kicker": "Days until a chick has fledged",
+       "stat": {
+        "id": "fledge",
+        "fig": "95",
+        "unit": "days",
+        "as": "about 95 days",
+        "on": [
+         "wp:Breeding/p3/s5"
+        ],
+        "q": "about"
+       }
+      }
+     ]
+    },
+    {
+     "card": {
+      "id": "card-nest",
+      "card": "nest"
+     },
+     "label": "On the game card, the nest is:"
+    }
+   ]
+  },
+  {
+   "part": "behaviour",
+   "tiles": [
+    {
+     "line": {
+      "id": "beh1",
+      "say": "A pair calls in duet. The two move in rhythm until they stand close; then they throw back their heads and give a fluting call together. Often this sets other pairs calling too.",
+      "on": [
+       "wp:Breeding/p1/s4",
+       "wp:Breeding/p1/s6"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "beh2",
+      "say": "It is believed to pair for life: pairs hold together steadily from year to year.",
+      "on": [
+       "wp:Breeding/p1/s1"
+      ]
+     },
+     "more": {
+      "id": "beh2b",
+      "say": "Cranes dance all year round. The dancing is generally taken as a sign of excitement.",
+      "on": [
+       "wp:Breeding/p1/s7",
+       "wp:Breeding/p1/s8"
+      ]
+     }
+    },
+    {
+     "figs": [
+      {
+       "kicker": "Cranes in one winter roost",
+       "stat": {
+        "id": "roost",
+        "fig": "80",
+        "unit": "birds",
+        "as": "up to 80 individuals",
+        "on": [
+         "wp:Sociality/p1/s2"
+        ],
+        "q": "up to"
+       }
+      },
+      {
+       "kicker": "Least space between roosting cranes",
+       "stat": {
+        "id": "gap",
+        "fig": "2–3",
+        "unit": "m",
+        "as": "2 to 3 m",
+        "on": [
+         "wp:Sociality/p1/s4"
+        ]
+       },
+       "whose": "Far enough to be out of the others’ pecking reach."
+      }
+     ]
+    },
+    {
+     "line": {
+      "id": "beh3",
+      "say": "Meat-eating mammals that may be a danger to the chicks are attacked at once. The parents try to jab weasels, foxes, badgers, raccoon dogs or dogs in the flanks until they go away.",
+      "on": [
+       "wp:Interspecies_interactions/p1/s4"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "range",
+   "map_wikipedia": [
+    {
+     "area": "CN-region-northeast-china",
+     "kind": "breeds",
+     "rule": "named",
+     "word": {
+      "id": "mapw2",
+      "wpw": "wp:Range_and_habitat/p1/s1",
+      "from": "Northeast China"
+     }
+    },
+    {
+     "area": "RU-region-far-eastern",
+     "kind": "breeds",
+     "rule": "named",
+     "word": {
+      "id": "mapw1",
+      "wpw": "wp:Range_and_habitat/p1/s1",
+      "from": "far eastern Russia"
+     }
+    },
+    {
+     "area": [
+      "PRK",
+      "KOR"
+     ],
+     "kind": "winters",
+     "rule": "named",
+     "word": {
+      "id": "mapw3",
+      "wpw": "wp:Range_and_habitat/p1/s3",
+      "from": "Korean Peninsula"
+     }
+    },
+    {
+     "area": "CN-JS",
+     "kind": "winters",
+     "rule": "part",
+     "word": {
+      "id": "mapw4",
+      "wpw": "wp:Migration/p5/s2",
+      "from": "Jiangsu"
+     }
+    },
+    {
+     "area": "su-JPK",
+     "kind": "all-year",
+     "rule": "part",
+     "word": {
+      "id": "mapw5",
+      "wpw": "wp:Range_and_habitat/p1/s5",
+      "from": "Hokkaidō"
+     }
+    }
+   ],
+   "which": {
+    "id": "which",
+    "say": "Hokkaido is filled whole for its east, Jiangsu for Yancheng’s wetlands on the coast. “Korean Peninsula” is drawn as North Korea and South Korea. Inner Mongolia is left unfilled: a sentence names only a river basin and some wetlands there among the major breeding areas.",
+    "on": [
+     "wp:Range_and_habitat/p1/s5",
+     "wp:Migration/p5/s2",
+     "wp:Range_and_habitat/p1/s3",
+     "wp:Migration/p4/s2"
+    ]
+   },
+   "map_note": {
+    "text": "Filled only for sentences of Wikipedia’s. Russia, China and Japan are filled only in the parts the legend lists. Mongolia is left unfilled: cranes breed only now and then in its north-east. East-central China is not filled as such: for the winter in China the map shows Jiangsu alone.",
+    "of": [
+     "mapw1",
+     "mapw2",
+     "mapw3",
+     "mapw4",
+     "mapw5",
+     "rng1",
+     "rng2",
+     "rng2b",
+     "rng3"
+    ]
+   },
+   "tiles": [
+    {
+     "line": {
+      "id": "rng1",
+      "say": "Today it lives in five lands only: Japan, South Korea, North Korea, Russia and China.",
+      "on": [
+       "wp:Migration/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "rng2",
+      "say": "The cranes of the mainland are travellers. In spring and summer they breed in the far east of Russia (in Siberia), in Northeast China and now and then in north-eastern Mongolia.",
+      "on": [
+       "wp:Range_and_habitat/p1/s1",
+       "wp:Migration/p3/s1"
+      ]
+     },
+     "more": {
+      "id": "rng2b",
+      "say": "When autumn comes, flocks of them leave for east-central China and the Korean Peninsula and stay the winter there.",
+      "on": [
+       "wp:Range_and_habitat/p1/s3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "rng3",
+      "say": "In eastern Hokkaido, in Japan, a population stays all year; it moves only 150 km to its winter grounds.",
+      "on": [
+       "wp:Range_and_habitat/p1/s5",
+       "wp:Migration/p2/s1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "conservation",
+   "tiles": [
+    {
+     "status": {
+      "id": "status",
+      "wd": "P141"
+     },
+     "also": {
+      "id": "status-wp",
+      "say": "It calls the crane endangered on the IUCN’s Red List, without a year. In South Korea, it says, the crane counts as an endangered species of the first class.",
+      "on": [
+       "wp:Status/p1/s6",
+       "wp:Conservation_in_history/p4/s1",
+       "wp:Status/p3/s1"
+      ]
+     }
+    },
+    {
+     "figs": [
+      {
+       "kicker": "Cranes counted, winter 2020",
+       "stat": {
+        "id": "count",
+        "fig": "3,800",
+        "unit": "birds",
+        "as": "more than 3,800 red-crowned cranes",
+        "on": [
+         "wp:Status/p1/s2"
+        ],
+        "q": "over"
+       },
+       "whose": "Grown birds and young ones together."
+      }
+     ]
+    },
+    {
+     "line": {
+      "id": "con1",
+      "say": "Of these, about 350 were in China, about 1,900 in Japan and over 1,600 in Korea. In all, that points to around 2,300 grown birds.",
+      "on": [
+       "wp:Status/p1/s2",
+       "wp:Status/p1/s3"
+      ]
+     },
+     "more": {
+      "id": "con1b",
+      "say": "The cranes of Japan and those that winter in Korea have grown in number over recent decades. Those that winter in China have dwindled fast.",
+      "on": [
+       "wp:Status/p1/s4"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "con2",
+      "say": "The main threats are that its habitat is lost and broken into pieces. To a smaller degree it also suffers from poaching, from poisoning and from people who disturb it near its nesting grounds.",
+      "on": [
+       "wp:Status/p1/s5"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "fun",
+   "facts": [
+    {
+     "head": {
+      "id": "ff1",
+      "say": "A fierce pair of cranes can drive off even grey wolves and dogs of large breeds.",
+      "on": [
+       "wp:Interspecies_interactions/p1/s6"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff2",
+      "say": "People in Japan say this crane lives for 1,000 years. A pair of cranes was in the design of a 1000-yen banknote.",
+      "on": [
+       "wp:Japan/p1/s1",
+       "wp:Japan/p1/s2"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff3",
+      "say": "China’s forestry office put it forward to become the country’s national animal. The decision was put off because of its scientific name: Grus japonensis, which goes with its other English name, Japanese crane.",
+      "on": [
+       "wp:China/p7/s1",
+       "wp:China/p7/s2",
+       "wp:Name/p1/s1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "names",
+   "tiles": [
+    {
+     "line": {
+      "id": "nam1",
+      "say": "Two other names for it are Japanese crane and Manchurian crane.",
+      "on": [
+       "wp:lead/p1/s1"
+      ]
+     },
+     "more": {
+      "id": "nam1b",
+      "say": "Older writings use the name Manchurian crane, after Manchuria, the heart of its home.",
+      "on": [
+       "wp:Name/p1/s3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam2",
+      "say": "The words “red-crowned crane” translate Chinese and Japanese names of the bird directly. In Japanese, one such name is tanchō.",
+      "on": [
+       "wp:Name/p1/s2"
+      ]
+     },
+     "more": {
+      "id": "nam2b",
+      "say": "In Korea people call it durumi, hak or danjeonghak. In the Ainu language it is sarurun kamuy, the “marsh kamuy”.",
+      "on": [
+       "wp:Korea/p1/s1",
+       "wp:Japan/p1/s3"
+      ]
+     }
+    }
+   ]
+  }
+ ],
+ "candidates": [
+  {
+   "say": "On Hokkaido grown males came to around 8.2 kg on average and females to around 7.3 kg; a Russian study found averages of 10 kg and 8.6 kg.",
+   "on": [
+    "wp:Description/p3/s1"
+   ],
+   "why": "four more weights; the part keeps the typical span of weight and the ruler of height, length and wings"
+  },
+  {
+   "say": "In winter a crane can reach 12 kg; reports of 15 kg were judged doubtful.",
+   "on": [
+    "wp:Description/p3/s3",
+    "wp:Description/p3/s4"
+   ],
+   "why": "records beside the typical weight; left out for length"
+  },
+  {
+   "say": "A young bird’s colours: white with tawny, with a brown like cinnamon, and with rust or grey.",
+   "on": [
+    "wp:Description/p2/s1"
+   ],
+   "why": "left out for length; the look of the grown bird stands"
+  },
+  {
+   "say": "The water at a nest is at most 20 to 50 cm deep.",
+   "on": [
+    "wp:Breeding/p2/s4"
+   ],
+   "why": "left out for length; the line on the nest says shallow water"
+  },
+  {
+   "say": "A nest takes the pair about a week to build, and some stand on frozen water.",
+   "on": [
+    "wp:Breeding/p2/s5",
+    "wp:Breeding/p2/s6"
+   ],
+   "why": "left out for length: the page stood over 60 statements"
+  },
+  {
+   "say": "A wild crane is assumed to reach 20 to 30 years; the oldest wild one on Hokkaido died at 35.",
+   "on": [
+    "wp:Breeding/p3/s8",
+    "wp:Breeding/p3/s9"
+   ],
+   "why": "the article’s ages do not sit well together (see doubts); the saying of 1,000 years is the fun fact"
+  },
+  {
+   "say": "From 1995 to 2005, zoos of the United States gave 150 eggs. They went by air to a Russian reserve, where the young were reared and set free.",
+   "on": [
+    "wp:Status/p2/s1",
+    "wp:Status/p2/s2"
+   ],
+   "why": "three fun facts are the most a page holds, and the programme is on hold"
+  },
+  {
+   "say": "Japan made the crane a Natural Monument in 1935, with its breeding grounds; China had founded 33 nature reserves for it before 2000.",
+   "on": [
+    "wp:Conservation_in_history/p5/s1",
+    "wp:Conservation_in_history/p4/s2"
+   ],
+   "why": "left out for length; Conservation has its four tiles"
+  },
+  {
+   "say": "On Hokkaido in the 1800s the Ainu honoured it as the wetland’s god.",
+   "on": [
+    "wp:Conservation_in_history/p1/s1"
+   ],
+   "why": "left out for length; the Ainu name stands under Its names"
+  },
+  {
+   "say": "It is on a coin of South Korea worth 500 won, and it is the sign of the city of Incheon.",
+   "on": [
+    "wp:Korea/p1/s3"
+   ],
+   "why": "the banknote of Japan is told; one piece of money is enough"
+  },
+  {
+   "say": "It usually feeds with its head low and jabs its beak into the mud; for a fish it shoots its neck out, as a heron does.",
+   "on": [
+    "wp:Diet/p3/s1",
+    "wp:Diet/p3/s2"
+   ],
+   "why": "Food and Behaviour have their four tiles each"
+  },
+  {
+   "say": "Mink brought to Hokkaido from America are among the animals that most often get at eggs and chicks.",
+   "on": [
+    "wp:Interspecies_interactions/p2/s1"
+   ],
+   "why": "left out for length; the defence of the chicks stands under Behaviour"
+  },
+  {
+   "say": "Strays have turned up on Taiwan; Honshu once had cranes and has no lasting population now.",
+   "on": [
+    "wp:Range_and_habitat/p1/s4",
+    "wp:Range_and_habitat/p1/s9"
+   ],
+   "why": "two lands the map may not fill (a stray; a past home); left out of the lines for length"
+  },
+  {
+   "say": "The mainland cranes leave the winter grounds by February and hold territories by April; they leave again in October and November.",
+   "on": [
+    "wp:Migration/p3/s2",
+    "wp:Migration/p3/s3"
+   ],
+   "why": "a calendar; left out for length"
+  }
+ ],
+ "not_found": [],
+ "doubts": [
+  "The status: Wikidata gives vulnerable, from the Red List’s edition 2021.3. The article says endangered, twice, with the IUCN named and no year. Both are shown: Wikidata’s as the status, the article’s in the second line of the tile, where South Korea’s own listing stands too.",
+  "The lands: one sentence gives five lands and says “only”; two others name Mongolia as well, one of them with “occasionally” and only for the north-east. The page tells the five, tells Mongolia with its hedge, and the map leaves Mongolia unfilled.",
+  "The map rests on sentences alone. Filled: the Far Eastern region of Russia (the sentence’s own gloss of Siberia; breeds, named), Northeast China (breeds, named), North Korea with South Korea (one place for the one name of the peninsula; winters, named), Jiangsu (winters, a part: wetlands on the coast at Yancheng), Hokkaido (all year, a part: its east). Six areas.",
+  "Russia, China and Japan are filled in parts only, though sentences also name each land alone: other sentences name parts that the set has, and by the ruling of 6 Dec 2026 the parts are filled. Not filled: Mongolia (hedged, and a small part); Inner Mongolia (a sentence names a river basin and a wetland there among the major breeding areas: small beside that land, left unfilled by the answer of 7 Dec 2026, and the line under the legend says so); Heilongjiang, Jilin and Liaoning as areas of their own (they lie inside Northeast China, which is filled); Taiwan (strays); Honshu (a past home). East-central China, the Yangtze, the lake on the border and the rivers of the routes are no areas of the set.",
+  "Siberia: the ruling of 7 Dec 2026 draws that word of an old book as Russia in Asia. Here the sentence itself says which part it means, the far east of Russia, and the set has a region of that name; the narrower area is filled.",
+  "The size: the typical height is given as 150–158 cm with an “about”, and another sentence speaks of roughly 1.5 m; the page shows the first. The card prints a wingspan of 235 cm, inside the article’s 220 to 250 cm; Wikidata’s 235 cm names the Handbook of the Birds of the World as its source, a work this site links and never copies, and is not shown.",
+  "The weight: the article has a typical span (4.8 to 10.5 kg), averages for two places and both sexes, one more average of 8.9 kg, a winter top of 12 kg and doubted reports of 15 kg. The page shows the typical span alone.",
+  "How long it lives: the article puts a wild bird’s life at an assumed 20–30 years, names a wild bird that died at 35, says up to 65 years in captivity, names the oldest captive bird on record at 46, and in another part says 50 to 60 years. The page shows none of these and tells only the saying of 1,000 years, as a saying.",
+  "The clutch: most nests hold two eggs, and counts of one and of three are on record. A second reader (round 601) would not pass a bare 2 as the figure, so the clutch stands in the article’s own words, marked as Wikipedia’s, with a small line of ours under it.",
+  "Nesting territories are given in the article as 1 to 7 km, a length where an area is meant; not shown.",
+  "The young: one sentence has them follow their parents by about 3 months of age, another has them fledged at some 95 days, and a third keeps them beside their parents for 9 months or so. The page shows the last two.",
+  "The food pictures: the build holds no picture of a fish, of a snail or of rice; these are said in lines. The three pictures (a crab, a shrimp, an acorn) show lesser foods under the article’s own words. A reader of pictures has yet to hold the crab and the shrimp against their words for this page."
+ ],
+ "status_read": []
+}

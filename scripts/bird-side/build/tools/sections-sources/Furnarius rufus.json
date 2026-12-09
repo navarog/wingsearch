@@ -1,0 +1,26 @@
+{
+ "bird": "Furnarius rufus",
+ "files": {
+  "sections/wikipedia/Rufous_hornero.html": {
+   "url": "https://en.wikipedia.org/wiki/Rufous_hornero",
+   "fetched": "2026-12-07T12:51:45Z",
+   "bytes": 210984,
+   "sha256": "8446147309ea87396f01427dab229ea4640e8aa17dc86236938a84ba95f1c03f",
+   "licence": "CC BY-SA 4.0"
+  },
+  "sections/wikidata/Q852731.json": {
+   "url": "https://www.wikidata.org/wiki/Special:EntityData/Q852731.json",
+   "fetched": "2026-12-05T05:34:57Z",
+   "bytes": 127771,
+   "sha256": "1591392176223b0929acd85a2e07c3e96c40e52ee4180447e9624c11f7ef7c40",
+   "licence": "CC0 1.0"
+  },
+  "sections/wikidata/Q852731.html": {
+   "url": "https://www.wikidata.org/wiki/Q852731",
+   "fetched": "2026-12-07T12:52:21Z",
+   "bytes": 461664,
+   "sha256": "d306ecbf721ad6c3604ac086d068529b9f2b64ce2559d1ecadede7ba49786abd",
+   "licence": "CC0 1.0"
+  }
+ }
+}

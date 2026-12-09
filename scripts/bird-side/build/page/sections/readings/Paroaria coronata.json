@@ -1,0 +1,841 @@
+{
+ "about": "A second reader’s verdict on every line, note, title and name of a page in sections. Each reading is held to the very words read: “key_sha256” is the SHA-256 of the line, then “ ⟵ ”, then the words it rests on joined by “ ¦ ” (sections.reading_key); the generator makes those words anew from the pinned sources and looks the hash up. “rests_on” names where those words stand. The grounds themselves are not kept (they may be sentences of Wikipedia’s); a reader’s note is kept with any row of five words or more of such a sentence cut short. Written by tools/sections_readings.py.",
+ "readings": [
+  {
+   "bird": "Paroaria coronata",
+   "fact": "lead1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its head and bib are red, and so is its short crest. The bird lifts the crest when it is excited.",
+   "key_sha256": "b711d6d157fc82bf8e5abd53aedf9011b3b4c4c9eac96ece9d72c2fb062c24d0",
+   "note": "Grounds: 'a red head […].' The line matches.",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Paroaria coronata",
+   "fact": "lead2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A book of 1888–89 calls the crest its chief glory: with the front of the head and the throat, it is “of the most vivid scarlet”.",
+   "key_sha256": "61132a11c060298a0f7f1ec1958b098e6a929858b50b3e6a14ece54d4cfd06b1",
+   "note": "Sclater and Hudson, 1888–89: 'its chief glory is its crest, which, with the anterior part of the head and the throat, is of the most vivid scarlet.' The book and year are named correctly.",
+   "rests_on": [
+    "size2"
+   ]
+  },
+  {
+   "bird": "Paroaria coronata",
+   "fact": "lead3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book of 1888–89 calls the bird well known, and perhaps the finest finch the Argentines have.",
+   "key_sha256": "7e14841e94c369cf4310d4475443e27536f8eb951ab69f08972fbbc18ab883ec",
+   "note": "'This well-known species is perhaps the finest Finch the Argentines have.' The hedge 'perhaps' is kept.",
+   "rests_on": [
+    "habits2"
+   ]
+  },
+  {
+   "bird": "Paroaria coronata",
+   "fact": "look1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It is grey on the back, wings and tail, and white on the belly, the breast and under the tail.",
+   "key_sha256": "f4e68c8b2a9eacb8848d87c6a860836fd2fb008f44b4bb19d0e92f4eccd9e8d3",
+   "note": "'Belly, breast, and […].'",
+   "rests_on": [
+    "wp:Description/p1/s2"
+   ]
+  },
+  {
+   "bird": "Paroaria coronata",
+   "fact": "look1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A book of 1888–89 adds: the white runs up the sides of the neck, and the nape is spotted with white.",
+   "key_sha256": "4b2b3062b98c76d4ae7b1e92da37dab808a10a81aa23bc45b76491af2a71d887",
+   "note": "The 1888–89 book says 'the white colour extending up the sides of the neck; nape spotted with white.'",
+   "rests_on": [
+    "size1"
+   ]
+  },
+  {
+   "bird": "Paroaria coronata",
+   "fact": "look2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A young bird looks much like the grown birds, but its head and bib are a dull brownish orange.",
+   "key_sha256": "4cfa091e580bfce9cc3d9507e2c6a0a11701e666458f1f61fcec6185e670508f",
+   "note": "'Juveniles are similar […].'",
+   "rests_on": [
+    "wp:Description/p1/s4"
+   ]
+  },
+  {
+   "bird": "Paroaria coronata",
+   "fact": "look3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The red-cowled cardinal, a close relative, looks very much like it. It also resembles the yellow-billed cardinal, which has a bright yellow bill, a black throat and darker upper parts.",
+   "key_sha256": "5924b27dd5b62ac5659c024324ec070250892bcf0e1dca4d0af53c3288a1de65",
+   "note": "'very similar to […]' and 'the latter bird […].'",
+   "rests_on": [
+    "wp:Description/p2/s1",
+    "wp:Description/p2/s2"
+   ]
+  },
+  {
+   "bird": "Paroaria coronata",
+   "fact": "hab1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its natural home is dry shrubland of the tropics or subtropics, and former forest that has been heavily degraded.",
+   "key_sha256": "5c4f7918719a1a70bcd32bec200e6acaf64301981d0d7cb501bee21d5816887b",
+   "note": "'Its natural habitats […].'",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p2/s1"
+   ]
+  },
+  {
+   "bird": "Paroaria coronata",
+   "fact": "elev",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Height above sea level: up to 500 m",
+   "key_sha256": "ce262afdd32fb7fc26071cef9b1862a54752685f5306690124261cb508ce8259",
+   "note": "'at an elevation […].' The number, unit and 'up to' match.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p2/s1"
+   ]
+  },
+  {
+   "bird": "Paroaria coronata",
+   "fact": "hab2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It is often found near lakes, marshes and rivers.",
+   "key_sha256": "011d0e3af800af94bc7cb56258e9588ad61bebddf722ea967d761af03c58e195",
+   "note": "'It often occurs […].' The hedge 'often' is kept.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p2/s2"
+   ]
+  },
+  {
+   "bird": "Paroaria coronata",
+   "fact": "food1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It feeds mainly on insects and small arthropods, on seeds and on fruits.",
+   "key_sha256": "25ec3c6ed4edadabebc965a570fd901aee4160247e6e6f1b5d4012055faf0cdb",
+   "note": "The source says \"mainly feeds on seeds …, fruits …, insects, and small arthropods\". The line keeps \"mainly\" over the whole list and only changes the order.",
+   "rests_on": [
+    "wp:Food_and_feeding/p1/s1"
+   ]
+  },
+  {
+   "bird": "Paroaria coronata",
+   "fact": "food1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wikipedia’s article names four plants for the seeds and five for the fruits.",
+   "key_sha256": "9be5e13bff366bae87058d3932fe96b1e160c16c655e7d5e406551d5ab41b139",
+   "note": "Four seed plants are named (Chloris virgata, Eleusine […], Spergula villosa) and five fruit plants (Celtis tala, Grabowskia […], Sapium haematospermum).",
+   "rests_on": [
+    "wp:Food_and_feeding/p1/s1"
+   ]
+  },
+  {
+   "bird": "Paroaria coronata",
+   "fact": "food2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It generally looks for its food on the ground.",
+   "key_sha256": "bf8166e3278d14178ec237dd4e8966470db9283683e78d7fe4259792d45b570e",
+   "note": "The source says \"generally searched for […]\", and the line keeps \"generally\".",
+   "rests_on": [
+    "wp:Food_and_feeding/p1/s1"
+   ]
+  },
+  {
+   "bird": "Paroaria coronata",
+   "fact": "nest1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A book of 1888–89 passes on a Mr. Gibson’s report of the nest: shallow, and made of twigs, vine-tendrils and horse-hair.",
+   "key_sha256": "e17b209e811a7dd3045ebac025df995c022745b5cb9e9ac6a6709e876fc59331",
+   "note": "The book of 1888–89 says \"Mr. Gibson writes … makes a shallow nest of twigs, vine-tendrils, and horse-hair\".",
+   "rests_on": [
+    "nest2"
+   ]
+  },
+  {
+   "bird": "Paroaria coronata",
+   "fact": "nest1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "By the same report it breeds at the end of October.",
+   "key_sha256": "e2a20cbc9be8e7db71645244799268f5041d433a2fc03fecfac10c90f5d27076",
+   "note": "The same report says \"It breeds, Mr. Gibson writes, at the end of October\".",
+   "rests_on": [
+    "nest2"
+   ]
+  },
+  {
+   "bird": "Paroaria coronata",
+   "fact": "eggs1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "By the book of 1888–89 the eggs have a ground colour of white, or are tinged with faint brown or greenish. Their brown spots lie more densely at the large end.",
+   "key_sha256": "fe03f4066157a80d6d270da6073ee04844d8a61a6d9d067c5e46c20b346d4957",
+   "note": "The book says \"ground-colour white or tinged with faint brown or greenish, and spotted with brown, more densely at the large end\". Leaving out the clutch of four is no fault.",
+   "rests_on": [
+    "nest3"
+   ]
+  },
+  {
+   "bird": "Paroaria coronata",
+   "fact": "beh1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "When it looks for food, it generally goes about in small groups or in pairs.",
+   "key_sha256": "af91a99f9266f08f0551e702eb3be94687c147af6662c7cbbb0975c1435493e4",
+   "note": "The source says the food is \"generally searched for […]\".",
+   "rests_on": [
+    "wp:Food_and_feeding/p1/s1"
+   ]
+  },
+  {
+   "bird": "Paroaria coronata",
+   "fact": "beh2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A book of 1888–89 says the cardinals unite in large flocks where they are most abundant.",
+   "key_sha256": "b9272ba4a0f1468384deeac32c9f3b45535ab018fee8c8cb6aaba0ec742ea53a",
+   "note": "The book says \"where the Cardinals are most abundant and unite in large flocks\", meaning South Brazil, Paraguay and north-eastern Argentina. The line keeps the \"where\".",
+   "rests_on": [
+    "habits1"
+   ]
+  },
+  {
+   "bird": "Paroaria coronata",
+   "fact": "beh3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book of 1888–89 finds little variety in the song, but calls it remarkably loud, with a cheerful ring.",
+   "key_sha256": "ee120872f85948cfb1926f376275ff9748e9c81a47dd499aa1a5b3238f671d44",
+   "note": "The book says \"The song has little variety, but is remarkably loud, and has that cheerful ring\".",
+   "rests_on": [
+    "voice1"
+   ]
+  },
+  {
+   "bird": "Paroaria coronata",
+   "fact": "which",
+   "kind": "say",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "Argentina is filled whole. The book finds the bird most abundant in the north-east of that country, and scarce as far south as the province of Buenos Ayres. The book’s “South Brazil” is not drawn: of Brazil the map fills one state, Rio Grande do Sul, for words of Wikipedia’s.",
+   "key_sha256": "2067215dc6facf214d8d4289fe02316857ce77096173ba9f3e44f3d487fa5416",
+   "note": "The book says the bird \"is found as far south as the province of Buenos Ayres, but it is there a scarce bird\". The line's \"scarce as far south as\" can be read as scarce all the way to that limit, not scarce only there. The rest matches the legend: Argentina filled, South Brazil not drawn, Rio Grande do Sul for Wikipedia's words.",
+   "rests_on": [
+    "range2",
+    "habits1",
+    "range1"
+   ]
+  },
+  {
+   "bird": "Paroaria coronata",
+   "fact": "rng1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It is found mainly in Bolivia, Paraguay, Uruguay, the north of Argentina, the south of the Pantanal and, in Brazil, Rio Grande do Sul.",
+   "key_sha256": "826e2a7f50977ae66f72079368249e21d39a35832778ca8c01245500065d4f54",
+   "note": "The grounds say 'can be found […]'. The line keeps 'mainly' and the same places.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s1"
+   ]
+  },
+  {
+   "bird": "Paroaria coronata",
+   "fact": "rng2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Chile, Puerto Rico and Hawaii have it too: it was introduced there.",
+   "key_sha256": "854341d64520202ba15eaf47e352f4d3add5da669410f0c9293ae5578464b73c",
+   "note": "The grounds say 'It has also […]'. The line states the same.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s2"
+   ]
+  },
+  {
+   "bird": "Paroaria coronata",
+   "fact": "rng2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Inside Brazil, too, people have put it in several spots beyond its historical range; one is a park in São Paulo, the Tietê Ecological Park.",
+   "key_sha256": "02a31ea1bbba75313fa7a42c65fc99695801777a3164ef24308bed1135946837",
+   "note": "The grounds say 'introduced to various […]'. 'Several spots' and 'a park' are plainer words for the same thing.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s3"
+   ]
+  },
+  {
+   "bird": "Paroaria coronata",
+   "fact": "rng3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A book of 1888–89 found it wild as far south as the province of Buenos Ayres, but scarce there.",
+   "key_sha256": "e812faea9dec784dcfea95df3acf0c4e6941d4d605ec1042a65df6956a8f1afc",
+   "note": "The book says 'in a wild state is found as far south as the province of Buenos Ayres, but it is there a scarce bird'. The year 1888–89 and the kind of source match the citation.",
+   "rests_on": [
+    "range1"
+   ]
+  },
+  {
+   "bird": "Paroaria coronata",
+   "fact": "trade1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A book of 1888–89 tells of a large supply of caged cardinals, which came from South Brazil, Paraguay and north-eastern Argentina.",
+   "key_sha256": "909f74002fab023e0dfd4acdf800e65cdcd69cd6ae7d84e1685a90aeaf7c03c5",
+   "note": "The book says 'This large supply of caged birds comes from South Brazil, Paraguay, and the north-eastern part of the Argentine country'. The line leaves out the flocks, which is allowed.",
+   "rests_on": [
+    "habits1"
+   ]
+  },
+  {
+   "bird": "Paroaria coronata",
+   "fact": "trade1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book guesses that they were probably not snared but taken young from the nest, since most birds on sale were in immature plumage.",
+   "key_sha256": "c808c56ff340b9910cf916ccfe8146d0ee9d5311852ef7728aa1b3182245f99d",
+   "note": "The book says 'Probably they are not snared, but taken when young from the nest, as most of the birds exposed for sale are in immature plumage'. The hedge and the reason are kept.",
+   "rests_on": [
+    "nest1"
+   ]
+  },
+  {
+   "bird": "Paroaria coronata",
+   "fact": "life",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Average life span: about 3.8 years",
+   "key_sha256": "5ca8803acfb6799ccb0663858db91252fef8e4674ae6b45b8877a967d3226186",
+   "note": "The grounds say 'The average lifespan […]'. The name, the number and 'about' all match.",
+   "rests_on": [
+    "wp:Food_and_feeding/p1/s2"
+   ]
+  },
+  {
+   "bird": "Paroaria coronata",
+   "fact": "ff1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A book of 1888–89 says that a stranger in Buenos Ayres, seeing how many were for sale in the city’s markets, might fancy that every house in the country had to have a cardinal in a cage.",
+   "key_sha256": "fb0d345dcfe2f3ef006141de902e7c743ee2815a2b2cb6c8741ca82b9ad46ee0",
+   "note": "The book says a stranger 'seeing the numbers that are exposed for sale by the bird-dealers in the markets of that city, might fancy that a Cardinal in a cage is considered a necessary part of the ménage of every house'. The line paraphrases this faithfully and keeps 'might fancy'.",
+   "rests_on": [
+    "habits3"
+   ]
+  },
+  {
+   "bird": "Paroaria coronata",
+   "fact": "ff1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "As a cage bird, the book says, it enjoyed an extraordinary popularity.",
+   "key_sha256": "fc6e61e1348ef62205679cae0c0c6d29ad0165751d5f78ede1fb8219321a48db",
+   "note": "The book says 'As a cage-bird this Finch enjoys an extraordinary popularity'.",
+   "rests_on": [
+    "habits3"
+   ]
+  },
+  {
+   "bird": "Paroaria coronata",
+   "fact": "ff2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book of 1888–89 has a guess why most people admire a cheerful ring in the song of a caged pet: possibly it gives the listener the idea that the singer is glad to be a prisoner.",
+   "key_sha256": "1e0d8a206ce45e5307e8bf90face806b89bb782c7e37b9f1bb0f9c0a7460b552",
+   "note": "The book says 'that cheerful ring which most people admire in their caged pets, possibly because it produces the idea in the listener's mind that the songster is glad to be a prisoner'. The line keeps 'possibly'.",
+   "rests_on": [
+    "voice1"
+   ]
+  },
+  {
+   "bird": "Paroaria coronata",
+   "fact": "ff3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "For all its name, the true cardinals are not its close relatives. It belongs to the tanager family.",
+   "key_sha256": "a6622304847f9509e87341f8a34fbd76343fd9e3e5e9538f649b28be153eac30",
+   "note": "The grounds say \"not closely related […]\" and \"in the tanager […]\"; the line says the same.",
+   "rests_on": [
+    "wp:lead/p1/s1",
+    "wp:lead/p1/s2"
+   ]
+  },
+  {
+   "bird": "Paroaria coronata",
+   "fact": "nam1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "John Frederick Miller, an illustrator and an Englishman, showed the bird in 1776 on a plate coloured by hand. He made up the name Loxia coronata for it.",
+   "key_sha256": "3ac4d67832abc06819e9a481ebc76bf9a3480a096e137a8a5f93e9def201fd3c",
+   "note": "The grounds say \"In 1776 the […]\" and \"He coined the […]\"; the line matches both.",
+   "rests_on": [
+    "wp:Taxonomy/p1/s1",
+    "wp:Taxonomy/p1/s2"
+   ]
+  },
+  {
+   "bird": "Paroaria coronata",
+   "fact": "nam1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "“Crowned” is the meaning of coronata, a Latin word.",
+   "key_sha256": "91dc00cd8889441d9a218396d009b2dcd7fbb7c30dafe7762b4c7d190b1c5779",
+   "note": "The grounds say \"coronata is Latin […]'\"; the line says the same.",
+   "rests_on": [
+    "wp:Taxonomy/p1/s7"
+   ]
+  },
+  {
+   "bird": "Paroaria coronata",
+   "fact": "nam2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its genus, Paroaria, holds six species today. Charles Lucien Bonaparte, a French naturalist, introduced it in 1832.",
+   "key_sha256": "7ac5e8d48fe51516e5f51d952766a2e8cfdf1ff3f2ebf70b3b7dac30a7ed224c",
+   "note": "The grounds say \"now one of […]\"; \"today\" stands for \"now\".",
+   "rests_on": [
+    "wp:Taxonomy/p1/s4"
+   ]
+  },
+  {
+   "bird": "Paroaria coronata",
+   "fact": "nam2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The word Paroaria comes from Tupi, an extinct language, where “Tiéguacú paroára” named a small bird of yellow, red and grey.",
+   "key_sha256": "e7744a95868c94357e42e0b48bd3af920f43899c15da64442e1bc0ad8f24390f",
+   "note": "The grounds say the name is \"from […]\"; the line keeps the bird, its colours and the extinct language.",
+   "rests_on": [
+    "wp:Taxonomy/p1/s6"
+   ]
+  },
+  {
+   "bird": "Paroaria coronata",
+   "fact": "nam3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Brazilian cardinal is another name it sometimes goes by.",
+   "key_sha256": "623ae69f09d714ba495dbd553a1c2e7313221fe9aa24947e7feb1dc15e489aae",
+   "note": "The grounds say \"It is sometimes […]\"; the line keeps the hedge \"sometimes\".",
+   "rests_on": [
+    "wp:lead/p1/s3"
+   ]
+  },
+  {
+   "bird": "Paroaria coronata",
+   "fact": "nam4",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A book of 1888–89 heads its account “Paroaria cucullata” and gives the English name Cardinal Finch.",
+   "key_sha256": "9b126c07633942c196e2d8cd7ac5de59119b3070618b49418a7f32258dddb6de",
+   "note": "The book's heading reads \"PAROARIA CUCULLATA (Lath.). (CARDINAL FINCH.)\", and the citation gives \"vol. 1, 1888–89\"; the line names that kind of source and that year.",
+   "rests_on": [
+    "H:s"
+   ]
+  },
+  {
+   "bird": "Paroaria coronata",
+   "fact": "nf-span",
+   "kind": "none",
+   "round": "601",
+   "verdict": "true",
+   "line": "Looked for, and not found: a wingspan. Read for it: Wikipedia, “Red-crested cardinal”, the revision of 16 October 2026: no sentence gives one. Wikidata, item Q720526, as it stood on 15 November 2026: no wingspan. Sclater and Hudson, 1888–89, vol. 1, p. 47: the only measure of a wing is “wing 4·0”; no spread of the wings is given.",
+   "key_sha256": "cee4fd5fcf8c1d5572c9e4dec8e8d0f6d707a211c89bc7e4302704a37afed56e",
+   "note": "No sentence, list, caption or box row of the article gives a wingspan, and Wikidata has no P2050 statement. The book has only \"wing 4·0\", which is not a spread of the wings."
+  },
+  {
+   "bird": "Paroaria coronata",
+   "fact": "nf-threat",
+   "kind": "none",
+   "round": "601",
+   "verdict": "true",
+   "line": "Looked for, and not found: a threat to the bird today, or whether its numbers rise or fall. Read for it: Wikipedia, “Red-crested cardinal”, the revision of 16 October 2026: no sentence speaks of either. Wikidata, item Q720526, as it stood on 15 November 2026: the status, and nothing on either. Sclater and Hudson, 1888–89, vol. 1, p. 47: the trade in caged birds of its own day, which this page tells as the book’s; nothing on today.",
+   "key_sha256": "03f49806ee2adfc65e97309d397f30caa242d6cbaf958e805b49b1ca2c65dc71",
+   "note": "The article states no threat and no trend in numbers; its box has only \"Least Concern (IUCN 3.1)\" and \"CITES Appendix II\", which are listings, and Wikidata has only the status. The book speaks only of the cage-bird trade of its own day."
+  },
+  {
+   "bird": "Paroaria coronata",
+   "fact": "note-1",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "Cherries stand for “fruits”, and a beetle for “insects”.",
+   "key_sha256": "846f4019a1eb920739035844dee48e7ea3ef5ad5088c1f770693f2f5fcf0b745",
+   "note": "The pictures are described as \"three round cherries\" for fruits and \"a scarab beetle\" for insects. Both are held as stand-ins, which \"stand for\" admits.",
+   "rests_on": [
+    "wp:Food_and_feeding/p1/s1",
+    "wp:Food_and_feeding/p1/s1",
+    "wp:Food_and_feeding/p1/s1"
+   ]
+  },
+  {
+   "bird": "Paroaria coronata",
+   "fact": "note-2",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “South Brazil”, and the map does not draw it: a part of Brazil, told by a direction; no area of the map’s set has that name.",
+   "key_sha256": "de32a30f0fcbc6b8caada09d3cf677fb865559778edd9928865e99782b44f89c",
+   "note": "The book says the caged birds come \"from South Brazil\". That is a direction within Brazil, so it fits the rule's \"a direction\" exclusion and is left undrawn.",
+   "rests_on": [
+    "habits1"
+   ]
+  },
+  {
+   "bird": "Paroaria coronata",
+   "fact": "note-3",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “as far south as the province of Buenos Ayres”, and the map does not draw it: a limit (“as far south as”): the book says how far south the bird is found, and calls it scarce there.",
+   "key_sha256": "9b4b4d9f41ee98940921075a4f09fdc2769c3252039e3044edb23f26350e9c0c",
+   "note": "The book says \"found as far south as the province of Buenos Ayres, but it is there a scarce bird\". That is a limit, and the bird is called scarce there, as the note says.",
+   "rests_on": [
+    "range1"
+   ]
+  },
+  {
+   "bird": "Paroaria coronata",
+   "fact": "note-4",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "Bolivia, Paraguay and Argentina are filled from a book of 1888–89; Uruguay and Rio Grande do Sul for a sentence of Wikipedia’s. Of Brazil only that one state is filled: the south of the Pantanal, named in the first line below, is not drawn, nor is the book’s “South Brazil”. Argentina is filled whole, though the sentence names its north. Chile, Hawaii, Puerto Rico and São Paulo, where the bird was introduced, are left plain.",
+   "key_sha256": "317d27cf0d566fef555f169f2813916aad1b0962b3f7cb559d1888d5bf90e780",
+   "note": "The map lists \"Lives: Bolivia, Paraguay, Argentina, Uruguay, Rio Grande do Sul\" and names South Brazil and Buenos Ayres as not drawn. The sentence names \"southern part of […]\", and Hawaii, Puerto Rico, Chile and Tietê Park in São Paulo appear only as places of introduction. The note matches all of this.",
+   "rests_on": [
+    "range2",
+    "range2",
+    "range2",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s1",
+    "habits1",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s2",
+    "wp:Distribution_and_habitat/p1/s3"
+   ]
+  },
+  {
+   "bird": "Paroaria coronata",
+   "fact": "map-1",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Bolivia” (a country of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “Bolivia”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "052cf4aefb5feff2dc3c8e127109c3c8e00e542c709fac69a00f370f0afc2e1c",
+   "note": "The book's range line \"Bolivia, Paraguay, and Argentina\" names Bolivia as a land of the bird. The fragment is bare, but it stands as the book's habitat line.",
+   "rests_on": [
+    "range2"
+   ]
+  },
+  {
+   "bird": "Paroaria coronata",
+   "fact": "map-2",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Paraguay” (a country of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “Paraguay”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "ebecb45a7c5c99ee1a2c327e7746556e7f541200a82b582f4d0a5f6ae114f0e1",
+   "note": "The book's range line \"Bolivia, Paraguay, and Argentina\" names Paraguay as a land of the bird.",
+   "rests_on": [
+    "range2"
+   ]
+  },
+  {
+   "bird": "Paroaria coronata",
+   "fact": "map-3",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Argentina” (a country of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “Argentina”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "0877eedeaffa5bec8dc6499faa687cb956787771d1898a43ba9a7a51bdd02002",
+   "note": "The book's range line \"Bolivia, Paraguay, and Argentina\" names Argentina whole, so filling the whole area fits the rule.",
+   "rests_on": [
+    "range2"
+   ]
+  },
+  {
+   "bird": "Paroaria coronata",
+   "fact": "map-4",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Uruguay” is filled and listed under “Lives”, for these words of Wikipedia’s: “Uruguay”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "05b2b4a1585e2632255e088a06d4e39c3f6f8e2102e683c2b35f5c93031e4e33",
+   "note": "\"This species can […] ... Paraguay, and Uruguay\" names Uruguay as a place of the bird. \"Mainly\" weighs the whole list and does not hedge Uruguay alone.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s1"
+   ]
+  },
+  {
+   "bird": "Paroaria coronata",
+   "fact": "map-5",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Rio Grande do Sul” is filled and listed under “Lives”, for these words of Wikipedia’s: “Rio Grande do Sul”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "aef26fc58068221b48322560ad76fab40167ecba7a188f977ff2570c8b08658a",
+   "note": "\"can be found […]\" names the state as a place of the bird, with no hedge on it in particular.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s1"
+   ]
+  },
+  {
+   "bird": "Paroaria coronata",
+   "fact": "label-1",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "The red crest",
+   "key_sha256": "c374d5f3cf3d251bbb52180c66213cebe35b26b90a262b647bac5ba2ca7bb85d",
+   "note": "The grounds give \"a short red […]\" and \"its chief glory is its crest ... of the most vivid scarlet\". Both carry the title \"The red crest\".",
+   "rests_on": [
+    "wp:Description/p1/s1",
+    "size2",
+    "habits2"
+   ]
+  },
+  {
+   "bird": "Paroaria coronata",
+   "fact": "label-2",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "How long",
+   "key_sha256": "482f2220b4846270b448b01cd7c00aee53fd991a1a92db6b8e961635ecc73ca0",
+   "note": "The book gives \"total length 8·0 inches\", which is about 20.3 cm, and that is a length, so \"How long\" fits.",
+   "rests_on": [
+    "number1"
+   ]
+  },
+  {
+   "bird": "Paroaria coronata",
+   "fact": "label-3",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "From a book of 1888–89.",
+   "key_sha256": "1560ac07aec477c6ac44f60ad5dc0fea884b073515ccb7679cbcbb1b526a5b21",
+   "note": "The 20.3 cm figure is the book's 'total length 8·0 inches', and the source is Sclater and Hudson, Argentine Ornithology, 1888–89.",
+   "rests_on": [
+    "number1"
+   ]
+  },
+  {
+   "bird": "Paroaria coronata",
+   "fact": "label-4",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "How heavy",
+   "key_sha256": "f1e535bdf7e2e38b287e00e8f8a4321f9e921da12af4e14e437343f0722ab876",
+   "note": "Wikidata gives 'mass: 38 gram' in the role 'adult weight', so 'How heavy' names that figure rightly.",
+   "rests_on": [
+    "wd:P2067"
+   ]
+  },
+  {
+   "bird": "Paroaria coronata",
+   "fact": "label-5",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wikidata’s figure.",
+   "key_sha256": "b75d68024c7ff6f79eff1b9785ea411293eb34d742a4133c4b50d27dd9bfb24e",
+   "note": "The 38 g comes from Wikidata's item Q720526 ('mass: 38 gram').",
+   "rests_on": [
+    "wd:P2067"
+   ]
+  },
+  {
+   "bird": "Paroaria coronata",
+   "fact": "label-6",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Size and look",
+   "key_sha256": "a7e5289a2aee513bebb389bc491682d6288e911f1b3f63f854ba9dc08f628c0b",
+   "note": "Everything under the title is size (length, mass) or look: the plumage ('Belly, breast, and […]…'), the juveniles and the similar species. The title claims nothing more.",
+   "rests_on": [
+    "number1",
+    "wd:P2067",
+    "wp:Description/p1/s2",
+    "size1",
+    "wp:Description/p1/s4",
+    "wp:Description/p2/s1",
+    "wp:Description/p2/s2"
+   ]
+  },
+  {
+   "bird": "Paroaria coronata",
+   "fact": "label-7",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Eggs in a clutch",
+   "key_sha256": "1d718ed136d69371c148d447bb913f0f48a9426c32be5e0bf8a74b3b5bfd8e45",
+   "note": "The book's 'The eggs are four' is the number of eggs laid in a nest, which is what 'Eggs in a clutch' names.",
+   "rests_on": [
+    "nest3"
+   ]
+  },
+  {
+   "bird": "Paroaria coronata",
+   "fact": "label-8",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "The word of a book of 1888–89.",
+   "key_sha256": "8a3879f07d1c9370807991314c13b1198620b1cfef72a3761cdec6bd8ab52974",
+   "note": "'four' is the book's own wording ('The eggs are four'), from Argentine Ornithology, 1888–89.",
+   "rests_on": [
+    "nest3"
+   ]
+  },
+  {
+   "bird": "Paroaria coronata",
+   "fact": "label-9",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the game card, the nest is:",
+   "key_sha256": "8014e804355ab4ce8bb53d256a0ee133fa4ed4fafc17e5fcff0ecdfb0d6853fc",
+   "note": "The game card prints 'nest: bowl', and the page shows 'bowl'.",
+   "rests_on": [
+    "card:nest"
+   ]
+  },
+  {
+   "bird": "Paroaria coronata",
+   "fact": "label-10",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Behaviour and voice",
+   "key_sha256": "4406798490490aea39b9d997f7d52686d6422c840a0a1dd45d5592e56a501ca3",
+   "note": "The part holds behaviour ('generally searched for […]', 'unite in large flocks') and voice ('The song has little variety, but is remarkably loud'). The title fits.",
+   "rests_on": [
+    "wp:Food_and_feeding/p1/s1",
+    "habits1",
+    "voice1"
+   ]
+  },
+  {
+   "bird": "Paroaria coronata",
+   "fact": "label-11",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Conservation and life span",
+   "key_sha256": "a14ef61da0cb0ef3e758fa2fd43f95681fd615eb0670d10eaadd8ccc124d30d4",
+   "note": "The part holds the Red List status ('least concern'), the book's lines on taking birds for the cage trade, and the lifespan ('The average lifespan […]'). All fall within conservation and life span.",
+   "rests_on": [
+    "wd:P141",
+    "habits1",
+    "nest1",
+    "wp:Food_and_feeding/p1/s2"
+   ]
+  },
+  {
+   "bird": "Paroaria coronata",
+   "fact": "which",
+   "kind": "say",
+   "round": "602",
+   "verdict": "true",
+   "line": "Argentina is filled whole. The book finds the bird most abundant in the north-east of that country. It finds it as far south as the province of Buenos Ayres, and says it is scarce there. The book’s “South Brazil” is not drawn: of Brazil the map fills one state, Rio Grande do Sul, for words of Wikipedia’s.",
+   "key_sha256": "e27479d76fc83c97d885e2f5a23d8899a52bb2adeb5f39754bb7c1052a0dd9e6",
+   "note": "The legend shows 'Lives: Argentina' and 'Lives: Rio Grande do Sul (Wikipedia's words)', and lists 'South Brazil' as named but not drawn. The book says 'the north-eastern part of the Argentine country, where the Cardinals are most abundant' (the 'where' may also take in South Brazil and Paraguay, but the line claims nothing exclusive) and 'found as far south as the province of Buenos Ayres, but it is there a scarce bird'.",
+   "rests_on": [
+    "range2",
+    "habits1",
+    "range1"
+   ]
+  },
+  {
+   "bird": "Paroaria coronata",
+   "fact": "label-6",
+   "kind": "label",
+   "round": "604",
+   "verdict": "true",
+   "line": "Its length",
+   "key_sha256": "dc5a88f87126ecdd3a7b9ac83c303a4e998c093e7b46d9d04c4f0dc7e15f4a51",
+   "note": "The 1888–89 book gives \"total length 8·0 inches\", which is the 20.3 cm shown, so \"Its length\" names the figure rightly.",
+   "rests_on": [
+    "number1"
+   ]
+  },
+  {
+   "bird": "Paroaria coronata",
+   "fact": "label-7",
+   "kind": "label",
+   "round": "604",
+   "verdict": "true",
+   "line": "Size and look",
+   "key_sha256": "b39cc7d4d9b1957d6e02f191a6d215dcbde3ebe09e445b94896fbeec8a5bdcd2",
+   "note": "Under the title stand the total length, the adult weight (\"mass: 38 gram … adult weight\"), the plumage, the similar birds and the look of the young, all size and look.",
+   "rests_on": [
+    "number1",
+    "wd:P2067",
+    "wp:Description/p1/s2",
+    "size1",
+    "wp:Description/p2/s1",
+    "wp:Description/p2/s2",
+    "wp:Description/p1/s4"
+   ]
+  }
+ ]
+}

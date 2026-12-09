@@ -1,0 +1,716 @@
+{
+ "bird": "Houbaropsis bengalensis",
+ "slug": "bengal-florican",
+ "name": "Bengal Florican",
+ "sources": {
+  "wikipedia": "Bengal_florican",
+  "wikidata": "Q809610"
+ },
+ "why": [
+  "The article’s strongest word on this bird is that no bustard is rarer, so the lead is its rarity: the estimate of 2017 as a big figure, the scraps of grassland it is left with, and how its numbers fell. The two sexes stand on rulers under Size and look, and Nepal’s three parks on a ruler under Conservation.",
+  "The bird has no book and no picture: the page rests on the article, the item’s status and nothing of the card, since the article has no sentence on food, nest or eggs and those two parts are left out. Its map is filled only for sentences that name a land of the map’s set, each with its clause."
+ ],
+ "parts": [
+  {
+   "part": "lead",
+   "title": "The rarest bustard",
+   "tiles": [
+    {
+     "line": {
+      "id": "lead1",
+      "say": "No other bustard in the world is as rare as this one.",
+      "on": [
+       "wp:Status_and_conservation/p1/s1"
+      ]
+     },
+     "big": true
+    },
+    {
+     "figs": [
+      {
+       "kicker": "Estimated alive in 2017: fewer than",
+       "stat": {
+        "id": "alive",
+        "fig": "1,000",
+        "unit": "birds",
+        "as": "fewer than 1,000 individuals",
+        "on": [
+         "wp:lead/p1/s2"
+        ]
+       }
+      }
+     ]
+    },
+    {
+     "line": {
+      "id": "lead2",
+      "say": "It is found only in tiny scraps of grassland, dotted here and there over South Asia and Southeast Asia.",
+      "on": [
+       "wp:Status_and_conservation/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "lead3",
+      "say": "Over the past decades the population has shrunk dramatically.",
+      "on": [
+       "wp:India/p1/s1"
+      ]
+     },
+     "more": {
+      "id": "lead3b",
+      "say": "Nepal’s birds became 30% fewer between 2001 and 2007. In Cambodia the fall sped up early in the 21st century.",
+      "on": [
+       "wp:Nepal/p1/s6",
+       "wp:Cambodia/p1/s1",
+       "wp:Cambodia/p1/s2"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "size",
+   "title": "Size and look",
+   "tiles": [
+    {
+     "ruler": {
+      "rows": [
+       {
+        "label": "Its length",
+        "stat": {
+         "id": "len",
+         "fig": "66–68",
+         "unit": "cm",
+         "as": "66–68 cm",
+         "on": [
+          "wp:Description/p1/s9"
+         ]
+        }
+       },
+       {
+        "label": "Its height, standing",
+        "other": true,
+        "stat": {
+         "id": "tall",
+         "fig": "55",
+         "unit": "cm",
+         "as": "around 55 cm",
+         "on": [
+          "wp:Description/p1/s9"
+         ],
+         "q": "about"
+        }
+       }
+      ],
+      "note": "Both figures are for grown birds."
+     }
+    },
+    {
+     "ruler": {
+      "rows": [
+       {
+        "label": "A female’s weight",
+        "stat": {
+         "id": "w-f",
+         "fig": "1.7–1.9",
+         "unit": "kg",
+         "as": "around 1.7–1.9 kg",
+         "on": [
+          "wp:Description/p1/s10"
+         ],
+         "q": "about"
+        }
+       },
+       {
+        "label": "A male’s weight",
+        "other": true,
+        "stat": {
+         "id": "w-m",
+         "fig": "1.2–1.5",
+         "unit": "kg",
+         "as": "1.2–1.5 kg",
+         "on": [
+          "wp:Description/p1/s10"
+         ]
+        }
+       }
+      ],
+      "note": "The female is the bigger bird."
+     }
+    },
+    {
+     "line": {
+      "id": "look-m",
+      "say": "The male is black on head, neck and underside. The upper side is buff, finely marked with black, and a big white patch stands out on the wing.",
+      "on": [
+       "wp:Description/p1/s1",
+       "wp:Description/p1/s3"
+      ]
+     },
+     "more": {
+      "id": "look-mb",
+      "say": "His head bears a crest, long and lanky, and his neck has long plumes for display.",
+      "on": [
+       "wp:Description/p1/s1",
+       "wp:Description/p1/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "look-f",
+      "say": "A female is buff-brown, much like a male’s back. Her crown is dark brown, and thin dark streaks mark the side of her neck.",
+      "on": [
+       "wp:Description/p1/s6"
+      ]
+     },
+     "more": {
+      "id": "look-fb",
+      "say": "Birds that are not yet grown up look like a female.",
+      "on": [
+       "wp:Description/p1/s8"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "habitat",
+   "tiles": [
+    {
+     "line": {
+      "id": "hab1",
+      "say": "It lives in open country where the grass is tall and bushes stand here and there.",
+      "on": [
+       "wp:Distribution_and_habitat/p2/s1"
+      ]
+     },
+     "more": {
+      "id": "hab1b",
+      "say": "Cogon grass, kans grass and munj grass are among the grasses that matter most to it.",
+      "on": [
+       "wp:Distribution_and_habitat/p2/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "hab2",
+      "say": "Females, coloured so as to be hard to see, prefer high grassland with plenty of sugarcane.",
+      "on": [
+       "wp:Distribution_and_habitat/p2/s4"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "hab3",
+      "say": "Studies suggest that it is not an especially shy bird. It seems to keep away from where people live mainly because it cannot bear land being cleared for farming.",
+      "on": [
+       "wp:Nepal/p2/s2"
+      ]
+     },
+     "more": {
+      "id": "hab3b",
+      "say": "It seems to cope quite well with pastures, and with villagers harvesting tall grass on common land in the traditional way, for building and handicraft.",
+      "on": [
+       "wp:Nepal/p2/s3"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "behaviour",
+   "tiles": [
+    {
+     "line": {
+      "id": "beh1",
+      "say": "As a rule it is silent. When something disturbs it, it gives a metallic call: chik-chik-chik.",
+      "on": [
+       "wp:Description/p2/s1"
+      ]
+     },
+     "more": {
+      "id": "beh1b",
+      "say": "A male that is displaying croaks, and also makes a deep humming sound.",
+      "on": [
+       "wp:Description/p2/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "beh2",
+      "say": "Males are far easier to see than females. That is truest from March to May, the months of their stunning courtship display.",
+      "on": [
+       "wp:Distribution_and_habitat/p2/s4"
+      ]
+     },
+     "more": {
+      "id": "beh2b",
+      "say": "When a male flies, his wings look white all over, apart from the dark primary feathers.",
+      "on": [
+       "wp:Description/p1/s4"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "beh3",
+      "say": "It is usually met with early in the morning and in the evening.",
+      "on": [
+       "wp:Distribution_and_habitat/p2/s3"
+      ]
+     },
+     "more": {
+      "id": "beh3b",
+      "say": "March to August is the breeding season. It is easiest to spot then, and that is when most counts of the birds are made.",
+      "on": [
+       "wp:Distribution_and_habitat/p2/s3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "beh4",
+      "say": "For the most part it stays all year where it breeds. Round Tonlé Sap in Cambodia, though, it breeds on grassland near the lake; when the wet season floods that land, it moves off, away from the water.",
+      "on": [
+       "wp:Distribution_and_habitat/p1/s4"
+      ]
+     },
+     "more": {
+      "id": "beh4b",
+      "say": "In winter the birds of the Terai seem to go to warmer places in the lowlands. These journeys are not long: probably no more than a few dozen kilometres.",
+      "on": [
+       "wp:Distribution_and_habitat/p1/s5",
+       "wp:Distribution_and_habitat/p1/s6"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "range",
+   "map_wikipedia": [
+    {
+     "area": "IN-UP",
+     "kind": "lives",
+     "rule": "end",
+     "word": {
+      "id": "mapw1",
+      "wpw": "wp:Distribution_and_habitat/p1/s2",
+      "from": "Uttar Pradesh"
+     }
+    },
+    {
+     "area": "NPL",
+     "kind": "lives",
+     "rule": "part",
+     "word": {
+      "id": "mapw2",
+      "wpw": "wp:Distribution_and_habitat/p1/s2",
+      "from": "Terai of Nepal"
+     }
+    },
+    {
+     "area": "KHM",
+     "kind": "lives",
+     "rule": "named",
+     "word": {
+      "id": "mapw3",
+      "wpw": "wp:lead/p1/s1",
+      "from": "Cambodia"
+     }
+    }
+   ],
+   "which": {
+    "id": "which",
+    "say": "Nepal is filled whole, though the sentence names only its Terai. Uttar Pradesh and Cambodia are filled whole too.",
+    "on": [
+     "wp:Distribution_and_habitat/p1/s2",
+     "wp:lead/p1/s1"
+    ]
+   },
+   "map_note": {
+    "text": "Filled only for sentences of Wikipedia’s: Uttar Pradesh, Nepal and Cambodia. Nothing else of South Asia, of Southeast Asia or of the Indian subcontinent is filled, and of India only Uttar Pradesh. Assam and Arunachal Pradesh, the far end of the stretch in the second line below, are left plain; so are Bangladesh, which that line gives only for the past, and Vietnam, of whose south the third line says only “perhaps”.",
+    "of": [
+     "mapw1",
+     "mapw2",
+     "mapw3",
+     "lead2",
+     "rng1",
+     "rng2",
+     "rng3"
+    ]
+   },
+   "tiles": [
+    {
+     "line": {
+      "id": "rng1",
+      "say": "Its home is in Cambodia, in Vietnam and on the Indian subcontinent. It lives in two populations, cut off from each other.",
+      "on": [
+       "wp:lead/p1/s1",
+       "wp:Distribution_and_habitat/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "rng2",
+      "say": "One reaches from Uttar Pradesh, by way of Nepal’s Terai, as far as India’s Assam and Arunachal Pradesh. Historically it reached Bangladesh too.",
+      "on": [
+       "wp:Distribution_and_habitat/p1/s2"
+      ]
+     },
+     "more": {
+      "id": "rng2b",
+      "say": "In Nepal it lives almost only inside protected land: the national parks of Chitwan, Bardia and Shuklaphanta.",
+      "on": [
+       "wp:Nepal/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "rng3",
+      "say": "The other lives in Cambodia, and perhaps in the south of Vietnam next to it.",
+      "on": [
+       "wp:Distribution_and_habitat/p1/s3"
+      ]
+     },
+     "more": {
+      "id": "rng3b",
+      "say": "Within Cambodia, Kampong Thom Province has most of them; Siem Reap Province has fewer.",
+      "on": [
+       "wp:Cambodia/p1/s1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "conservation",
+   "tiles": [
+    {
+     "status": {
+      "id": "status",
+      "wd": "P141"
+     },
+     "also": {
+      "id": "status-wp",
+      "say": "The Red List of 2007 moved the bird up to Critically Endangered; until then it was listed as Endangered.",
+      "on": [
+       "wp:India/p1/s3"
+      ]
+     }
+    },
+    {
+     "figs": [
+      {
+       "kicker": "Grown birds left in South Asia",
+       "stat": {
+        "id": "pop-sa",
+        "fig": "350",
+        "unit": "birds",
+        "as": "less than 350 adult birds",
+        "on": [
+         "wp:Status_and_conservation/p1/s3"
+        ],
+        "q": "under"
+       }
+      },
+      {
+       "kicker": "South Asia’s grown birds found in India",
+       "stat": {
+        "id": "share-in",
+        "fig": "85",
+        "unit": "%",
+        "as": "about 85%",
+        "on": [
+         "wp:Status_and_conservation/p1/s3"
+        ],
+        "q": "about"
+       }
+      }
+     ]
+    },
+    {
+     "ruler": {
+      "rows": [
+       {
+        "label": "Shuklaphanta, estimated in 2001",
+        "stat": {
+         "id": "nep-s",
+         "fig": "20–28",
+         "unit": "birds",
+         "as": "20–28 birds",
+         "on": [
+          "wp:Nepal/p1/s3"
+         ]
+        }
+       },
+       {
+        "label": "Bardia, estimated in 2001",
+        "stat": {
+         "id": "nep-b",
+         "fig": "6–10",
+         "unit": "birds",
+         "as": "6–10 birds",
+         "on": [
+          "wp:Nepal/p1/s3"
+         ]
+        }
+       },
+       {
+        "label": "Chitwan, estimated in 2001",
+        "stat": {
+         "id": "nep-c",
+         "fig": "6–22",
+         "unit": "birds",
+         "as": "6–22 birds",
+         "on": [
+          "wp:Nepal/p1/s3"
+         ]
+        }
+       }
+      ],
+      "note": "Three places in Nepal, as estimated in 2001."
+     }
+    },
+    {
+     "line": {
+      "id": "con1",
+      "say": "More and more, the danger is that its land is turned over to intensive farming, above all to grow rice in the dry season.",
+      "on": [
+       "wp:Status_and_conservation/p1/s2"
+      ]
+     },
+     "more": {
+      "id": "con1b",
+      "say": "In Southeast Asia poaching remains a problem.",
+      "on": [
+       "wp:Status_and_conservation/p1/s3"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "fun",
+   "facts": [
+    {
+     "head": {
+      "id": "ff1",
+      "say": "Gathering wood can help this bird. Where people take their firewood and timber from the grassland and not from the forest, the florican can gain from it.",
+      "on": [
+       "wp:Nepal/p3/s3"
+      ]
+     },
+     "more": {
+      "id": "ff1b",
+      "say": "Woody plants that spread into the grassland add to the loss of its home in countries such as India and Nepal. In Nepal, sal and saj are two trees that do so.",
+      "on": [
+       "wp:Nepal/p3/s1",
+       "wp:Nepal/p3/s2"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff2",
+      "say": "In Cambodia, 350 square kilometres have been named as areas where the land is used in ways that also help the florican. A public programme tells schoolchildren about the bird, too.",
+      "on": [
+       "wp:Cambodia/p1/s3",
+       "wp:Cambodia/p1/s4"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff3",
+      "say": "The males’ courtship display was discussed by many naturalists who travelled in British India. Today it draws tourists, and local people earn money from them.",
+      "on": [
+       "wp:Nepal/p2/s1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "names",
+   "title": "Its names, and a look-alike",
+   "tiles": [
+    {
+     "line": {
+      "id": "nam1",
+      "say": "Another name for it is the Bengal bustard.",
+      "on": [
+       "wp:lead/p1/s1"
+      ]
+     },
+     "more": {
+      "id": "nam1b",
+      "say": "Its genus, Houbaropsis, has no other member.",
+      "on": [
+       "wp:lead/p1/s3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam2",
+      "say": "Only one other bird looks even a little like a grown male: the lesser florican.",
+      "on": [
+       "wp:Description/p3/s1"
+      ]
+     },
+     "more": {
+      "id": "nam2b",
+      "say": "The lesser florican is smaller, with a slimmer neck. Its males have plume tufts on the cheeks where this bird has a crest, and a band of white runs between their neck and their back.",
+      "on": [
+       "wp:Description/p3/s1",
+       "wp:Description/p3/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam3",
+      "say": "A young Bengal florican is easy to mistake for a female lesser florican.",
+      "on": [
+       "wp:Description/p3/s3"
+      ]
+     }
+    }
+   ]
+  }
+ ],
+ "candidates": [
+  {
+   "say": "Southeast Asia’s birds may be as many as South Asia’s, but more probably there are near 1,000 grown birds or even fewer.",
+   "on": [
+    "wp:Status_and_conservation/p1/s4"
+   ],
+   "why": "hedged three times over, and hard to set beside the article’s own total of fewer than 1,000 birds in all; the doubts say so"
+  },
+  {
+   "say": "In India the fall may be coming to a stop, and the birds of two national parks and one tiger reserve may be safe, at very low numbers.",
+   "on": [
+    "wp:India/p1/s2"
+   ],
+   "why": "a hope the sentence itself gives only as a maybe; three names of reserves are more than a child needs"
+  },
+  {
+   "say": "In spring 2007 the estimates for Nepal’s three parks were 16 to 18, 2 to 4 and 10 to 14 birds.",
+   "on": [
+    "wp:Nepal/p1/s5"
+   ],
+   "why": "the ruler keeps the three estimates of 2001; six rows are more than a child reads, and the fall by 30% is told in the lead"
+  },
+  {
+   "say": "Two of Nepal’s three park populations seem to have held steady since 1982; the third has fallen.",
+   "on": [
+    "wp:Nepal/p1/s2"
+   ],
+   "why": "it sits badly beside the estimates of 2001 and 2007, which fall in all three parks; left out"
+  },
+  {
+   "say": "It has been missing from one reserve on the Koshi since 1990; in spring 2011 seventeen birds were recorded along that river.",
+   "on": [
+    "wp:Nepal/p1/s4",
+    "wp:Nepal/p1/s7"
+   ],
+   "why": "left out for length: places a child does not know"
+  },
+  {
+   "say": "Yellow legs and feet; a dark bill and a dark iris.",
+   "on": [
+    "wp:Description/p1/s5"
+   ],
+   "why": "Size and look has its four tiles"
+  },
+  {
+   "say": "The female’s wing coverts are paler than her flight feathers, with fine dark bars.",
+   "on": [
+    "wp:Description/p1/s7"
+   ],
+   "why": "words for feathers that a child does not know; the female has her line"
+  },
+  {
+   "say": "The female lesser florican’s wing coverts are almost white.",
+   "on": [
+    "wp:Description/p3/s4"
+   ],
+   "why": "a mark for telling two birds apart in the hand; the look-alike has three lines already"
+  },
+  {
+   "say": "In Cambodia a few may hold on in three more provinces, and in one crane sanctuary; perhaps also in a national park of Vietnam.",
+   "on": [
+    "wp:Cambodia/p1/s1",
+    "wp:Cambodia/p1/s5"
+   ],
+   "why": "all hedged (might, may, perhaps); the Range names the two provinces the sentence is sure of"
+  },
+  {
+   "say": "Where trees press hard into the grassland, burning under control may be needed; done ahead of March, it spares that year’s young.",
+   "on": [
+    "wp:Nepal/p3/s6"
+   ],
+   "why": "advice to land managers; the fun fact on gathering wood tells the same idea more simply"
+  },
+  {
+   "say": "Grass and wood should be cut on changing plots, with some left uncut each year.",
+   "on": [
+    "wp:Nepal/p3/s5",
+    "wp:Nepal/p3/s7"
+   ],
+   "why": "advice to land managers, not a fact about the bird"
+  },
+  {
+   "say": "In one of Nepal’s parks the fall is probably due mostly to trees overgrowing the grass, because too little wood is taken.",
+   "on": [
+    "wp:Nepal/p3/s4"
+   ],
+   "why": "one park’s case; the fun fact gives the general point"
+  }
+ ],
+ "not_found": [
+  {
+   "id": "nf-span",
+   "what": "wingspan",
+   "none": "a wingspan.",
+   "looked": "Wikipedia, “Bengal florican”, the revision of 26 November 2026: no sentence gives one, and no list, caption or box of the article does. Wikidata, item Q809610, as it stood on 10 September 2026: it has no statement of a wingspan."
+  },
+  {
+   "id": "nf-clutch",
+   "what": "clutch",
+   "none": "the number of eggs in a clutch.",
+   "looked": "Wikipedia, “Bengal florican”, the revision of 26 November 2026: no sentence speaks of its eggs or of its nest, and no list, caption or box of the article does. Wikidata, item Q809610, as it stood on 10 September 2026: it has no statement of a clutch."
+  }
+ ],
+ "doubts": [
+  "The name: the card and the article agree (Bengal florican); the article’s second name, Bengal bustard, stands under Its names.",
+  "No Food and no Nesting: the article has no sentence on what the bird eats, on its nest or on its eggs. The card prints a nest on the ground and three kinds of food; a card’s nest is shown only inside Nesting, so it is not on this page. Wikidata’s 26 days on the eggs cite the Handbook of the Birds of the World, a work this site links and never copies, and are not shown. The breeding season stands under Behaviour.",
+  "The weight: the article gives about 1.7 to 1.9 kg for the female and 1.2 to 1.5 kg for the male; its “around” stands before the female’s figure only, and the page hedges that one only. Wikidata’s two weights (1.475 kg for a male, 1.975 kg for a female) cite the same Handbook and are not shown. The ruler ends at 10 kg, the shortest end the build has, so the two bars are short; a request for a shorter end is written.",
+  "The numbers do not sit easily together: fewer than 1,000 birds in all as of 2017 (the opening); under 350 grown birds in South Asia; and for Southeast Asia a sentence that says as many as South Asia, more probably near 1,000 grown birds, or fewer. The page shows the first two and keeps the third among the candidates. No sentence gives a year for the 350.",
+  "“The population has shrunk dramatically”: the sentence stands under the article’s heading India and names no land itself. The lead says it as the sentence does, of “the population”, and does not say whose.",
+  "Nepal: the article writes Shuklaphanta in three sentences and Sukla Phanta in a fourth; the page uses the first. One sentence has two of the three parks steady since 1982, while the estimates of 2001 and 2007 fall in all three; the page shows the estimates of 2001 and the fall by 30%.",
+  "The status is of the Red List’s edition 2021.3, as Wikidata holds it. The article states the same status twice: once with the year 2007, the year the bird was moved up from Endangered, which stands beside Wikidata’s as the article’s; once with 2017, which is the year of the count of birds and not of a listing (status_read).",
+  "The map rests on sentences alone. Filled: Uttar Pradesh (lives, clause “end”: the sentence starts the stretch of one population there, and on the map it touches Nepal), Nepal (lives, clause “part”: the sentence names its Terai, a part the set does not have, and the land is filled whole) and Cambodia (lives, clause “named”, for the opening sentence).",
+  "Not filled, and I was not sure: Assam and Arunachal Pradesh. The one sentence that names them has them as the far end of the same stretch, and on the map they would stand about 150 km east of Nepal, apart from every other fill. The guide leaves such an end unfilled, also since the ruling on parts and whole lands; that ruling by itself would fill them as named parts of India, a land another sentence names outright for most of South Asia’s birds. Drawn as the guide says; a reader may rule otherwise. Two captions of the article name Assam for photographs, but a map is filled from sentences only.",
+  "India is filled in Uttar Pradesh only, since a sentence names parts of it that the set has. Bangladesh is not filled (the sentence gives it for the past). Vietnam is not filled: the opening names it outright, but the two sentences that say where in Vietnam both say “perhaps”. Cambodia’s provinces are no areas of the set and lie inside Cambodia.",
+  "South Asia and Southeast Asia: the map’s set has both as areas (Southern Asia, South-Eastern Asia), and sentences of the article name the two regions for the bird (its scraps of grassland, the poaching, the counts). They are not filled: a sentence fills a country or a state it names outright, the article names the lands inside the two regions where the bird is, and a region filled whole would paint many lands that no sentence names. The line under the map says that nothing else of them is filled.",
+  "Cambodia and the word “disjunct”: the article calls the two populations disjunct, and the rule does not fill a land named for a cut-off population. Cambodia’s is one of the two populations, not a small flock cut off from a main range, and the opening names the land outright; it is filled. A reader may rule otherwise.",
+  "The 350 square kilometres in Cambodia stand in a line, not as a figure: the build knows the unit only as km², and the sentence writes it in words. A request is written.",
+  "A caption of the article names a subspecies; no sentence does, and the page says nothing of subspecies."
+ ],
+ "status_read": [
+  {
+   "on": "wp:lead/p1/s2",
+   "why": "the same status as Wikidata’s (critically endangered); the year it names, 2017, is the year of the count of birds, not of a listing"
+  }
+ ]
+}

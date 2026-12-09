@@ -1,0 +1,886 @@
+{
+ "about": "A second reader’s verdict on every line, note, title and name of a page in sections. Each reading is held to the very words read: “key_sha256” is the SHA-256 of the line, then “ ⟵ ”, then the words it rests on joined by “ ¦ ” (sections.reading_key); the generator makes those words anew from the pinned sources and looks the hash up. “rests_on” names where those words stand. The grounds themselves are not kept (they may be sentences of Wikipedia’s); a reader’s note is kept with any row of five words or more of such a sentence cut short. Written by tools/sections_readings.py.",
+ "readings": [
+  {
+   "bird": "Topaza pella",
+   "fact": "lead1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Of all the hummingbirds, perhaps only the giant hummingbird is larger.",
+   "key_sha256": "e09a3c18081d7337702169cfa7163c8cf3326e877a3f874a655a3483c9984d17",
+   "note": "\"It may be […]\": the line keeps the hedge as \"perhaps\".",
+   "rests_on": [
+    "wp:Description/p1/s3"
+   ]
+  },
+  {
+   "bird": "Topaza pella",
+   "fact": "lead1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The fiery topaz, a cousin of this bird, is the only one that rivals it for second place.",
+   "key_sha256": "85c2745c6c064622fb82420edd3f6d37b7044874006ef12f51aacef968db78e0",
+   "note": "\"rivaled only by […]\" carries this. \"For second place\" only restates the rivalry for the \"second largest\" rank, which the line does not claim as certain.",
+   "rests_on": [
+    "wp:Description/p1/s3"
+   ]
+  },
+  {
+   "bird": "Topaza pella",
+   "fact": "len-m",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "A male’s length: 21–23 cm",
+   "key_sha256": "2f5bab776d22c8c64ad3545a420e9f972dfe4b8f950cfbb86fe976f386d78124",
+   "note": "\"The male crimson […] ... long\": the number, unit and span match.",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Topaza pella",
+   "fact": "w-m",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "A male’s weight: 11–18 g",
+   "key_sha256": "13317491478197c8258da58869ff0ffff5a01531c9d7a7f8620fe649c5fd0952",
+   "note": "\"weighs 11 to […]\" is said of the male: it matches.",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Topaza pella",
+   "fact": "w-f",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "A female’s weight: 9–12.5 g",
+   "key_sha256": "a378aab531f1dd23aacee70d57c85233e7c05b438f651fbed7ab204bbf25d44f",
+   "note": "\"Females ... weigh 9 to […]\": it matches.",
+   "rests_on": [
+    "wp:Description/p1/s2"
+   ]
+  },
+  {
+   "bird": "Topaza pella",
+   "fact": "len-f",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "A female: 13–14 cm",
+   "key_sha256": "e20cb167a2133dbf19400510c93e3293ce93bcdb1c3a8a9340e85aa7d094f049",
+   "note": "The figure matches \"Females are 13 […] ... long\", but the name \"A female\" does not say that the figure is a length, unlike the male's \"length\" row.",
+   "rests_on": [
+    "wp:Description/p1/s2"
+   ]
+  },
+  {
+   "bird": "Topaza pella",
+   "fact": "tail-m",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "A male’s tail: 8.6–12 cm",
+   "key_sha256": "a19544f5ee302debbcc1181799a16c2a0f9bb23a14b743e94af82b64b1754cd2",
+   "note": "\"8.6 to 12 cm ... tail\" is given in the male's sentence: it matches.",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Topaza pella",
+   "fact": "bill-m",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "A male’s bill: 5 cm",
+   "key_sha256": "3cf8f8c7ac4cc272cc4e20e95e8c9ff5b1f46c6d92da3d00f5db5f43e9a9ac04",
+   "note": "\"including the 5 […]\" is given in the male's sentence: it matches.",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Topaza pella",
+   "fact": "look1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A male’s head and face are velvety black, and so are the sides of his neck. Below he is bright red; his throat is golden green, with a black band round it.",
+   "key_sha256": "9de1efa751d17923ff9b280d2acfae1ccc01dc3120b8120ef6f64820cd31bee3",
+   "note": "\"head, face, and […]\" and \"throat is golden […]\": the line restates both faithfully.",
+   "rests_on": [
+    "wp:Description/p2/s3",
+    "wp:Description/p2/s6"
+   ]
+  },
+  {
+   "bird": "Topaza pella",
+   "fact": "look1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "His back shimmers crimson, and on his uppertail coverts the crimson turns to gold. His wings are brown.",
+   "key_sha256": "175ee7308358c1bc10594278ad61673def333262c08799ea6aca8aea0da4f222",
+   "note": "\"Its back is […]\" and \"The wings are brown\": \"shimmers\" is a plain word for iridescent.",
+   "rests_on": [
+    "wp:Description/p2/s3",
+    "wp:Description/p2/s4",
+    "wp:Description/p2/s7"
+   ]
+  },
+  {
+   "bird": "Topaza pella",
+   "fact": "look2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A male’s tail is chestnut at the sides and bronzy green in the middle. Two of the chestnut feathers are lengthened, and they cross.",
+   "key_sha256": "96ce1f26c128a7c3566ce1f7ee6a728fe938624a4c4bcd7aed241dcded427e98",
+   "note": "Matches 'central tail feathers […]'. The tail sentence follows the male's head sentence, which carries 'a male's'.",
+   "rests_on": [
+    "wp:Description/p2/s3",
+    "wp:Description/p2/s5"
+   ]
+  },
+  {
+   "bird": "Topaza pella",
+   "fact": "look2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In both sexes the bill is straight or curves down slightly.",
+   "key_sha256": "97a34da86e4c4ed31460e1c372735f12753f1879c3c899cfa3bf9d7e60f20f52",
+   "note": "'Both have a […]' supports 'in both sexes … straight or curves down slightly'.",
+   "rests_on": [
+    "wp:Description/p2/s1",
+    "wp:Description/p2/s2"
+   ]
+  },
+  {
+   "bird": "Topaza pella",
+   "fact": "look3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A female is dark green on her head and back. Underneath, her green is lighter and has golden green mixed in; her throat is green with some crimson in it.",
+   "key_sha256": "49dafc9045f53a46e35aa785c2f143c16c56ba9c677ad01878204bf2fd9949e5",
+   "note": "Matches 'head and back […]'.",
+   "rests_on": [
+    "wp:Description/p2/s8"
+   ]
+  },
+  {
+   "bird": "Topaza pella",
+   "fact": "look3b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In her tail the central feathers are bronzy, with a violet pair in the middle and a chestnut pair outside. None is lengthened as a male’s are.",
+   "key_sha256": "0aa7eb31a96fd9508a0ba6305973a32352612f9e61859e97acbfdacc77f41786",
+   "note": "Matches 'central tail feathers […]'.",
+   "rests_on": [
+    "wp:Description/p2/s8",
+    "wp:Description/p2/s9"
+   ]
+  },
+  {
+   "bird": "Topaza pella",
+   "fact": "hab1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It lives mainly in inland rainforest, on low ground and in foothills, no higher than 500 m.",
+   "key_sha256": "6d15f39437f5c0823e3b61bff868856e360891a71eb57335a7c909fa0dbc631d",
+   "note": "'mainly inhabits inland […]'. The hedge 'mainly' is kept, and 'no higher than 500 m' renders 'up to 500 m'.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p2/s1"
+   ]
+  },
+  {
+   "bird": "Topaza pella",
+   "fact": "hab2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It often visits granite outcrops, and gallery forest too: forest that lines small waterways.",
+   "key_sha256": "edc6c92aa9bebf797a4593eca131745724a4c79902b6ab44ed6ae663ff8a1978",
+   "note": "'frequents granite outcrops […]'. 'Often visits' is a fair plain word for 'frequents'.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p2/s2"
+   ]
+  },
+  {
+   "bird": "Topaza pella",
+   "fact": "food1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its food is the nectar of trees in flower, mainly high in the forest canopy. Vines and epiphytes give it flowers too.",
+   "key_sha256": "c504eb597130dfad79953e012f18b967a882a17d578ee69ebe48c25f26d3ea38",
+   "note": "'feeds on nectar […]'. 'High' in the canopy adds nothing beyond 'canopy'.",
+   "rests_on": [
+    "wp:Feeding/p1/s2"
+   ]
+  },
+  {
+   "bird": "Topaza pella",
+   "fact": "food1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In Suriname it has been seen at flowering shrubs close to the ground as well.",
+   "key_sha256": "636bd2a27301dbc028b5cf588a916e1f9f5ba51236f73cf82bb8d8b30202cc20",
+   "note": "Matches 'observed feeding in […]'.",
+   "rests_on": [
+    "wp:Feeding/p1/s3"
+   ]
+  },
+  {
+   "bird": "Topaza pella",
+   "fact": "food2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It takes these small insects in flight, high over the canopy or low down along streams.",
+   "key_sha256": "f4543dc94c066e019cfc68889ed0cecf67b41fcdaff6b97557a60f971c0ab26d",
+   "note": "Matches 'captures small insects […]'. 'These' refers back to page context, not to the grounds.",
+   "rests_on": [
+    "wp:Feeding/p1/s4"
+   ]
+  },
+  {
+   "bird": "Topaza pella",
+   "fact": "food3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Males defend the patches where they feed.",
+   "key_sha256": "ccbf60c502ecf1f0e15b2ec26871a1109df004bfbd3fd2a82fb761799d35032d",
+   "note": "Matches 'Male crimson topaz […]'.",
+   "rests_on": [
+    "wp:Feeding/p1/s1"
+   ]
+  },
+  {
+   "bird": "Topaza pella",
+   "fact": "clutch",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Eggs in a clutch: 2 eggs",
+   "key_sha256": "e3328b0c93d3dd195f3ff2f21573a0d5f35a8fab82987e26495152c1affc3a6d",
+   "note": "\"The clutch size […]\" carries the figure, its unit and its name.",
+   "rests_on": [
+    "wp:Breeding/p1/s4"
+   ]
+  },
+  {
+   "bird": "Topaza pella",
+   "fact": "nest1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The nest is a cup that the female builds from spider web and the fibres of Ceiba seeds.",
+   "key_sha256": "e8652d3737df5456f73347ecfb545632d2c539059a671839b8e583b132556b8e",
+   "note": "\"The female builds […]\" says this. The hedged places are left to the next line, not dropped from the page.",
+   "rests_on": [
+    "wp:Breeding/p1/s3"
+   ]
+  },
+  {
+   "bird": "Topaza pella",
+   "fact": "nest1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Often it sits on an upright branch or among vines, and often there is water below it.",
+   "key_sha256": "ec79fbe46269d06bfd98222e8b204d7a8670cece9d366bd68853716630c4fd59",
+   "note": "\"often on vertical […]\": both hedges \"often\" are kept, and \"upright\" and \"water below\" are plainer words for the same things.",
+   "rests_on": [
+    "wp:Breeding/p1/s3"
+   ]
+  },
+  {
+   "bird": "Topaza pella",
+   "fact": "eggs1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Two eggs make up one clutch.",
+   "key_sha256": "427cc3f41bfffb5a0ac3d543bfd5c4016fd0b9c4ecb6f137d41577820cfe880e",
+   "note": "\"The clutch size […].\"",
+   "rests_on": [
+    "wp:Breeding/p1/s4"
+   ]
+  },
+  {
+   "bird": "Topaza pella",
+   "fact": "eggs1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The season for breeding is not the same all over its range. In the Guianas there are two.",
+   "key_sha256": "0eff70f092a03d31f700ef4259ef7bd9abd9c7cec1c74e81f6dc43917d911663",
+   "note": "\"breeding season varies […]\" says both parts of the line.",
+   "rests_on": [
+    "wp:Breeding/p1/s1"
+   ]
+  },
+  {
+   "bird": "Topaza pella",
+   "fact": "beh1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "While it breeds it mostly stays in one place. At other times it seems to wander off in search of plants in flower.",
+   "key_sha256": "b88f8474408e9853e39c30820ee4be73b1a0cbf195b9c448a0f335daedb19eee",
+   "note": "\"mostly sedentary during […]\": the hedges \"mostly\" and \"appears\" are kept as \"mostly\" and \"seems\".",
+   "rests_on": [
+    "wp:Movement/p1/s1"
+   ]
+  },
+  {
+   "bird": "Topaza pella",
+   "fact": "beh2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its song is a chatter of “chip” notes with no steady pattern. It keeps the song up nearly without a stop all through the day, except for breaks to feed.",
+   "key_sha256": "ad48fa068febf90993c724ba657ee716bc9bfd8425f017f7210ad96244004334",
+   "note": "\"irregular series of […]\": \"almost\" is kept as \"nearly\".",
+   "rests_on": [
+    "wp:Vocalization/p1/s1"
+   ]
+  },
+  {
+   "bird": "Topaza pella",
+   "fact": "beh2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It often sings perched in the canopy. Between songs it may make a short flight out and come back to the very same perch.",
+   "key_sha256": "49a8312bb7f5cb8f11b3ff49bf82abbcea9f5ca9a438162e4447955355fc617f",
+   "note": "\"often sings from […]\": the hedges \"often\" and \"may\" are kept.",
+   "rests_on": [
+    "wp:Vocalization/p1/s2"
+   ]
+  },
+  {
+   "bird": "Topaza pella",
+   "fact": "which",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "All five lands are filled whole: the sentence gives each land’s name and says nothing of where in the land the bird lives. “The Guianas”, named in another sentence, has no fill of its own: Guyana, Suriname and French Guiana are filled already.",
+   "key_sha256": "f8166a53ed96d4ac7816577c6f1de9adb8a4a0aca567e4cfb945e721ec21146d",
+   "note": "\"It is found […]\" names each land and says nothing of a part of any of them. \"the Guianas\" stands in the breeding-season sentence, and the legend fills Guyana, Suriname and French Guiana already.",
+   "rests_on": [
+    "wp:lead/p1/s2",
+    "wp:Breeding/p1/s1"
+   ]
+  },
+  {
+   "bird": "Topaza pella",
+   "fact": "rng1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Five lands have it: Venezuela, Guyana, Suriname, French Guiana and Brazil.",
+   "key_sha256": "ee7e97f96ae820ca80e462e0d87f7cacbd155723ff8651a0b3ba989dc322fe16",
+   "note": "\"It is found […]\" names the same five lands.",
+   "rests_on": [
+    "wp:lead/p1/s2"
+   ]
+  },
+  {
+   "bird": "Topaza pella",
+   "fact": "rng2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "People go on finding it in “gaps” of its range.",
+   "key_sha256": "2ced1cddce174eef2b615b9c58c4bc7ff2ed08a334e768effdf7e207035a0ad5",
+   "note": "\"continues to be […]\" carries \"people go on finding it in 'gaps' of its range\".",
+   "rests_on": [
+    "wp:Status/p1/s3"
+   ]
+  },
+  {
+   "bird": "Topaza pella",
+   "fact": "con1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Nobody has counted these birds. Their number is believed to be going down.",
+   "key_sha256": "de27254006eabdf79411ce60b754e8c6f8149bc656a50f20a3f8a401f6b195dd",
+   "note": "\"its population has […]\" carries both sentences. The hedge \"believed\" is kept.",
+   "rests_on": [
+    "wp:Status/p1/s1"
+   ]
+  },
+  {
+   "bird": "Topaza pella",
+   "fact": "con2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It is thought to be rare in some places and common in others. But it may be undercounted, because it keeps to the treetops.",
+   "key_sha256": "1bb640968512e8cf1e8dc1b4618cee75327bd98729201fe3415844f02a81ea25",
+   "note": "\"considered rare to […]\". The line keeps \"thought\" and \"may\", and \"common in others\" renders \"locally common\".",
+   "rests_on": [
+    "wp:Status/p1/s2"
+   ]
+  },
+  {
+   "bird": "Topaza pella",
+   "fact": "con3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Several of the places where it lives are protected areas.",
+   "key_sha256": "0a80cd4836488a6e7b3c84fccd734c249fc114978db04155b7fdc5a5558bbcc4",
+   "note": "\"It occurs in […]\" carries the line.",
+   "rests_on": [
+    "wp:Status/p1/s3"
+   ]
+  },
+  {
+   "bird": "Topaza pella",
+   "fact": "ff1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In 1743 George Edwards, an English naturalist, described the bird and drew it. His name for it, in today’s spelling: the long-tailed red hummingbird.",
+   "key_sha256": "6023197a50c10ef06bccd0b8242453732cdc54b4338a6cdb463bfca60d7832af",
+   "note": "\"described and illustrated […]\" and \"Long-tail'd red […]\" carry the line, which modernises the spelling.",
+   "rests_on": [
+    "wp:Taxonomy_and_systematics/p1/s2"
+   ]
+  },
+  {
+   "bird": "Topaza pella",
+   "fact": "ff1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The bird he worked from came from Suriname and belonged to a duke: Charles Lennox, Duke of Richmond.",
+   "key_sha256": "8c71f3807efcb8a40164d8ec3c615cc93ce6822eb05cf79238f493da8b7aeeda",
+   "note": "\"from a specimen […]\" and \"The specimen had […]\" carry the line.",
+   "rests_on": [
+    "wp:Taxonomy_and_systematics/p1/s2",
+    "wp:Taxonomy_and_systematics/p1/s3"
+   ]
+  },
+  {
+   "bird": "Topaza pella",
+   "fact": "ff2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "When a male shows off in flight, the white feathers on his legs come into view.",
+   "key_sha256": "0e5c9f3791eb072ffa836d3ca532ae25df4b238b5a0638b388da30b47561c36e",
+   "note": "\"Males make display […]\" carries the line.",
+   "rests_on": [
+    "wp:Breeding/p1/s2"
+   ]
+  },
+  {
+   "bird": "Topaza pella",
+   "fact": "nam1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Carl Linnaeus, a Swedish naturalist, described it formally in 1758 and named it Trochilus pella. He did so in his Systema Naturae, in its tenth edition.",
+   "key_sha256": "26dd263151bea02ffd713fc2e345b5beef37c82d8ad5ff45ee165b319f9cf3b4",
+   "note": "\"formally described by […]\" matches the line.",
+   "rests_on": [
+    "wp:Taxonomy_and_systematics/p1/s1"
+   ]
+  },
+  {
+   "bird": "Topaza pella",
+   "fact": "nam1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The word pella goes back to a Latin word, pellus: dark-coloured.",
+   "key_sha256": "3927ce68602d975f47d5c87d5b08ff7f2b96c9dcd2f48cd65e0634799b0c3287",
+   "note": "\"from the Latin […]'\" matches the line.",
+   "rests_on": [
+    "wp:Taxonomy_and_systematics/p1/s4"
+   ]
+  },
+  {
+   "bird": "Topaza pella",
+   "fact": "nam2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Today its genus is Topaza. George Robert Gray set that genus up in 1840, with this bird as its type species.",
+   "key_sha256": "043fcf1f5d6be6da27485eb2944759094b2611ad091b1df6584058c96f6b27b2",
+   "note": "\"now placed in […]\" matches the line.",
+   "rests_on": [
+    "wp:Taxonomy_and_systematics/p1/s5"
+   ]
+  },
+  {
+   "bird": "Topaza pella",
+   "fact": "nam3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It has three recognised subspecies.",
+   "key_sha256": "a8129998b83b905cb6eb2f1c9a0bb045822b63db2f5378cea2abdc63d7d8c705",
+   "note": "The grounds say \"Three subspecies are recognised\", which the line restates.",
+   "rests_on": [
+    "wp:Taxonomy_and_systematics/p2/s1"
+   ]
+  },
+  {
+   "bird": "Topaza pella",
+   "fact": "nam3b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It and the fiery topaz have been counted as a single species. As things stood in 2021, the pair are thought of as a superspecies.",
+   "key_sha256": "fbf070a604c6cdcb0dab9d8de0afdde798279a54bf5178049bf507f0182c27f0",
+   "note": "\"has been treated […]\" and \"currently (2021) the […]\" carry both sentences, year and hedge kept.",
+   "rests_on": [
+    "wp:Taxonomy_and_systematics/p3/s1"
+   ]
+  },
+  {
+   "bird": "Topaza pella",
+   "fact": "nf-span",
+   "kind": "none",
+   "round": "601",
+   "verdict": "true",
+   "line": "Looked for, and not found: a wingspan. Read for it: Wikipedia, “Crimson topaz”, the revision of 18 November 2026: no sentence, list, table or caption gives one. Wikidata, item Q1074470, as it stood on 16 October 2026: no wingspan.",
+   "key_sha256": "4df94005b885047969a869815ef4bd68863f20f4721b5634c609b7cdf2d10d3b",
+   "note": "No sentence, list, table, caption or box row of the article gives a wingspan. Wikidata's statements are only status, litter size and range map, with no P2050."
+  },
+  {
+   "bird": "Topaza pella",
+   "fact": "note-1",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "A male’s length counts in his bill and his tail.",
+   "key_sha256": "d8cec56e97df2d08e47b28a3bae2a2f17d71f791ea83e60ef317cfdb5eca9ff9",
+   "note": "\"21 to 23 […]\" says the male's length includes the bill and the tail.",
+   "rests_on": [
+    "wp:Description/p1/s1",
+    "wp:Description/p1/s2",
+    "wp:Description/p1/s1",
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Topaza pella",
+   "fact": "note-2",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "A beetle stands for “insects”: the bird also catches small ones in the air.",
+   "key_sha256": "15b9cecc1775cccb872f7640e26b49cf62ef8a004b29a1f8de4f2979d9b7ccbe",
+   "note": "\"It also captures […]\" carries the line, and the grounds mark the beetle picture as a stand-in for \"insects\".",
+   "rests_on": [
+    "wp:Feeding/p1/s4"
+   ]
+  },
+  {
+   "bird": "Topaza pella",
+   "fact": "note-3",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "Filled only for one sentence of Wikipedia’s. It names the five lands of the first line below and no part of any of them, so each land is filled whole, Brazil too.",
+   "key_sha256": "67fb7828d7bf8958ea0c4802a36f2a0d702d4f1490b80b2975d828c14693f293",
+   "note": "The one sentence \"It is found […]\" names the five lands whole and no part of them. Parts of Brazil are named only in the subspecies list, not in this sentence.",
+   "rests_on": [
+    "wp:lead/p1/s2",
+    "wp:lead/p1/s2",
+    "wp:lead/p1/s2",
+    "wp:lead/p1/s2",
+    "wp:lead/p1/s2",
+    "wp:lead/p1/s2"
+   ]
+  },
+  {
+   "bird": "Topaza pella",
+   "fact": "map-1",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Venezuela” is filled and listed under “Lives”, for these words of Wikipedia’s: “Venezuela”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "f68c991bb5f11b859d67ca061423bff975db46aa98d88bc202d01b9b5e51cf20",
+   "note": "\"It is found in ... Venezuela\" names the land as where the bird is found, with no hedge.",
+   "rests_on": [
+    "wp:lead/p1/s2"
+   ]
+  },
+  {
+   "bird": "Topaza pella",
+   "fact": "map-2",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Guyana” is filled and listed under “Lives”, for these words of Wikipedia’s: “Guyana”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "ded3fd76d80247cdb94aa31880a6cdce879428d45f0d86643a06fce386ae7032",
+   "note": "\"It is found in ... Guyana\" names the land as where the bird is found, with no hedge.",
+   "rests_on": [
+    "wp:lead/p1/s2"
+   ]
+  },
+  {
+   "bird": "Topaza pella",
+   "fact": "map-3",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Suriname” is filled and listed under “Lives”, for these words of Wikipedia’s: “Suriname”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "fcb98d2993de77960a60abe8c2f02ab10bf7dad59392b3bcfcc46ae53da550ce",
+   "note": "\"It is found in ... Suriname\" names the land as where the bird is found, with no hedge.",
+   "rests_on": [
+    "wp:lead/p1/s2"
+   ]
+  },
+  {
+   "bird": "Topaza pella",
+   "fact": "map-4",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “French Guiana” is filled and listed under “Lives”, for these words of Wikipedia’s: “French Guiana”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "7df57e7bc1cbedd0f7b3d33b98131365e33a4ae0b720f57b19c96601ba0de837",
+   "note": "\"It is found in ... French Guiana\" names the land as where the bird is found, with no hedge.",
+   "rests_on": [
+    "wp:lead/p1/s2"
+   ]
+  },
+  {
+   "bird": "Topaza pella",
+   "fact": "map-5",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Brazil” is filled and listed under “Lives”, for these words of Wikipedia’s: “Brazil”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "105a503670fc41c3f1aec3a3356e234d2ff770c2c4800f761f27d64272fb8930",
+   "note": "\"It is found […]\" names Brazil, without a hedge, as a place where the bird is found.",
+   "rests_on": [
+    "wp:lead/p1/s2"
+   ]
+  },
+  {
+   "bird": "Topaza pella",
+   "fact": "status-read-1",
+   "kind": "status",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wikidata gives this bird the Red List status “least concern” (from the Red List’s edition of 2021). The sentence of Wikipedia’s given as the ground states no other Red List status of the bird, and no newer year for its Red List status: the page need not show it beside Wikidata’s.",
+   "key_sha256": "ecdf6195b0ecbe9630e340bb5ba4aa1ff73d93022836e01dbbf09952fca4ce48",
+   "note": "The sentence states only \"Least Concern\" and gives no year, so it states no other Red List status and no newer year.",
+   "rests_on": [
+    "wp:Status/p1/s1"
+   ]
+  },
+  {
+   "bird": "Topaza pella",
+   "fact": "label-1",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "A male’s weight",
+   "key_sha256": "81fbd71b0f97422c344d30490312b35a00167d9b1d38875251269c3ded40915b",
+   "note": "\"The male crimson topaz ... weighs 11 to […]\": the figure is the male's weight.",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Topaza pella",
+   "fact": "label-2",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Second largest, perhaps",
+   "key_sha256": "ac8591cab6f4adf706c1eafb9374805546c3aec3ff931870b40e1c1b2562774a",
+   "note": "\"It may be […]\": the title keeps the hedge with \"perhaps\".",
+   "rests_on": [
+    "wp:Description/p1/s3",
+    "wp:Description/p1/s3",
+    "wp:Description/p1/s1",
+    "wp:Description/p1/s1",
+    "wp:Description/p1/s2"
+   ]
+  },
+  {
+   "bird": "Topaza pella",
+   "fact": "label-3",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "A male",
+   "key_sha256": "d3f44417c1f6f8f76eb7b9c0d2e398815c00d57a3de0287fc840e4d9211accb4",
+   "note": "\"The male crimson […] ... long\": the row's figure is the male's.",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Topaza pella",
+   "fact": "label-4",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Size and look",
+   "key_sha256": "fc647440cba451f0a9b7a84df32e2a598577474c54d024fcdff92f75d3b064d9",
+   "note": "The part shows lengths of the female, tail and bill, and the plumage of both sexes and their bill shape, all from the sentences given; \"Size and look\" claims nothing more.",
+   "rests_on": [
+    "wp:Description/p1/s2",
+    "wp:Description/p1/s1",
+    "wp:Description/p1/s1",
+    "wp:Description/p2/s3",
+    "wp:Description/p2/s6",
+    "wp:Description/p2/s3",
+    "wp:Description/p2/s4",
+    "wp:Description/p2/s7",
+    "wp:Description/p2/s3",
+    "wp:Description/p2/s5",
+    "wp:Description/p2/s1",
+    "wp:Description/p2/s2",
+    "wp:Description/p2/s8",
+    "wp:Description/p2/s8",
+    "wp:Description/p2/s9"
+   ]
+  },
+  {
+   "bird": "Topaza pella",
+   "fact": "label-5",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wikidata has:",
+   "key_sha256": "32c6e7d953cf8e2271d900ed246e978436f00482ad11deb65f3b2ffb9f1a325e",
+   "note": "Wikidata's item says \"litter size: 2\", which is the second figure shown under \"Eggs in a clutch\".",
+   "rests_on": [
+    "wd:P7725"
+   ]
+  },
+  {
+   "bird": "Topaza pella",
+   "fact": "label-6",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the game card, the nest is:",
+   "key_sha256": "7c898c1255a350f6cd7d997a6327e4a4e6ba263f20230c077e2a8f5872644889",
+   "note": "\"The game card: nest: none.\" The label introduces exactly what the card prints.",
+   "rests_on": [
+    "card:nest"
+   ]
+  },
+  {
+   "bird": "Topaza pella",
+   "fact": "len-f",
+   "kind": "fig",
+   "round": "602",
+   "verdict": "true",
+   "line": "A female’s length: 13–14 cm",
+   "key_sha256": "a660599cf48dc7b124d447b8d7d3571b67aac200ab47e17f3e20fcb6a5d22bb2",
+   "note": "\"Females are 13 […]\": the figure, its unit and its span match, and it is named as the female's length.",
+   "rests_on": [
+    "wp:Description/p1/s2"
+   ]
+  },
+  {
+   "bird": "Topaza pella",
+   "fact": "note-1",
+   "kind": "note",
+   "round": "602",
+   "verdict": "true",
+   "line": "A male’s length counts in his bill and his tail.",
+   "key_sha256": "b8a9dcf2150f219fb4ceb9fda4aca2b3c962fdfc61dbd24bd172db70733caf69",
+   "note": "\"21 to 23 cm ... long including the […]\": the male's length includes his bill and his tail.",
+   "rests_on": [
+    "wp:Description/p1/s1",
+    "wp:Description/p1/s2",
+    "wp:Description/p1/s1",
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Topaza pella",
+   "fact": "label-3",
+   "kind": "label",
+   "round": "602",
+   "verdict": "true",
+   "line": "A male’s length",
+   "key_sha256": "450239145eb24561700fe73d78d94e4ead492d3c923d4e2b7922387105f25ad9",
+   "note": "\"The male crimson […] ... long\": the row's name, \"A male's length\", fits the 21–23 cm figure beneath it and claims no more.",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Topaza pella",
+   "fact": "look3b",
+   "kind": "say",
+   "round": "620",
+   "verdict": "true",
+   "line": "Her tail’s central feathers are bronzy. Violet is the colour of the middle pair, chestnut that of the outer pair. None is lengthened as a male’s are.",
+   "key_sha256": "723c5554b45e7d0af9337d7dfe334bbdfbbc17b6ffce5c36cac5712d817751a6",
+   "note": "The grounds say \"The central tail […].\" The line says the same in plainer words.",
+   "rests_on": [
+    "wp:Description/p2/s8",
+    "wp:Description/p2/s9"
+   ]
+  },
+  {
+   "bird": "Topaza pella",
+   "fact": "beh2",
+   "kind": "say",
+   "round": "620",
+   "verdict": "true",
+   "line": "Its song is a chatter of chipping notes with no steady pattern. It keeps the song up nearly without a stop all through the day, except for breaks to feed.",
+   "key_sha256": "3926fe2345a8acb46eb0563106305a753921351e91dc414c93d974c7a148270f",
+   "note": "The grounds say \"irregular series of […]\". The line keeps the hedge \"almost\" as \"nearly\" and keeps the exception for feeding.",
+   "rests_on": [
+    "wp:Vocalization/p1/s1"
+   ]
+  },
+  {
+   "bird": "Topaza pella",
+   "fact": "label-4",
+   "kind": "label",
+   "round": "620",
+   "verdict": "true",
+   "line": "Size and look",
+   "key_sha256": "1813f64aaeca579dd27c9c975d702792808457b602b95c1a2b8caadea50632e9",
+   "note": "What stands under the title is a length, a tail length, a bill length and plumage descriptions of male and female, all from the article's sentences. \"Size and look\" claims nothing more than these.",
+   "rests_on": [
+    "wp:Description/p1/s2",
+    "wp:Description/p1/s1",
+    "wp:Description/p1/s1",
+    "wp:Description/p2/s3",
+    "wp:Description/p2/s6",
+    "wp:Description/p2/s3",
+    "wp:Description/p2/s4",
+    "wp:Description/p2/s7",
+    "wp:Description/p2/s3",
+    "wp:Description/p2/s5",
+    "wp:Description/p2/s1",
+    "wp:Description/p2/s2",
+    "wp:Description/p2/s8",
+    "wp:Description/p2/s8",
+    "wp:Description/p2/s9"
+   ]
+  }
+ ]
+}

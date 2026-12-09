@@ -1,0 +1,1001 @@
+{
+ "about": "A second reader’s verdict on every line, note, title and name of a page in sections. Each reading is held to the very words read: “key_sha256” is the SHA-256 of the line, then “ ⟵ ”, then the words it rests on joined by “ ¦ ” (sections.reading_key); the generator makes those words anew from the pinned sources and looks the hash up. “rests_on” names where those words stand. The grounds themselves are not kept (they may be sentences of Wikipedia’s); a reader’s note is kept with any row of five words or more of such a sentence cut short. Written by tools/sections_readings.py.",
+ "readings": [
+  {
+   "bird": "Eupetomena macroura",
+   "fact": "lead1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its long tail is deeply forked, a little like a swallow’s.",
+   "key_sha256": "3b904c24b1bc4b4f50486cb6f1f94ce523b23bf1ca4ba3c7c51bc802aa374a86",
+   "note": "The grounds say \"long, deeply forked […]\". \"A little like\" keeps the hedge \"somewhat\".",
+   "rests_on": [
+    "wp:lead/p1/s3"
+   ]
+  },
+  {
+   "bird": "Eupetomena macroura",
+   "fact": "len",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "How long: 15–17 cm",
+   "key_sha256": "cd524551e37695b2fe0981dff9548701e07be13f3faf8574db120d62b5d257b5",
+   "note": "The grounds give \"a total length […]\". The number, unit and span match, and the label \"How long\" fits total length.",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Eupetomena macroura",
+   "fact": "lead2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The bird’s common name speaks of this tail. So does its specific epithet, macroura, which means “large-tailed”.",
+   "key_sha256": "c720508061a60c6cb257ed678a3c90674529ba5df834ee315ff0346fbb40dfea",
+   "note": "The grounds say \"Its common name […] ... tail\", and the epithet is macroura.",
+   "rests_on": [
+    "wp:lead/p1/s3",
+    "wp:Taxonomy/p1/s8"
+   ]
+  },
+  {
+   "bird": "Eupetomena macroura",
+   "fact": "lead2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "For a hummingbird it is relatively large. Across much of the bird’s range, no species of typical hummingbird is larger.",
+   "key_sha256": "078ff93e6d51ad1c2793cc77a554c7e6b04ef0ccdb2c65212252b85dba57e61f",
+   "note": "The grounds say \"this is a […]\" and \"in much of […]\". The line keeps \"much of\" and claims no more.",
+   "rests_on": [
+    "wp:Description/p1/s1",
+    "wp:Description/p1/s2"
+   ]
+  },
+  {
+   "bird": "Eupetomena macroura",
+   "fact": "weight",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "How heavy: up to 9 g",
+   "key_sha256": "cfd6e3d9d70abb3cecf2dbc4033fa45c7d0ac6e5d7ec84b3153befb2e3972468",
+   "note": "The grounds say \"weighing up to […]\". The hedge \"up to\" and the figure are kept.",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Eupetomena macroura",
+   "fact": "wing",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its wings measure: nearly 8 cm",
+   "key_sha256": "3754524cd1b93a7ccbd11c46a6567e8bcfd8c686e800b9e91df0d740bb6c0329",
+   "note": "The grounds say \"Its wings are […]\". The hedge \"nearly\", the figure and the unit are kept, and the figure is said of the wings.",
+   "rests_on": [
+    "wp:Description/p1/s3"
+   ]
+  },
+  {
+   "bird": "Eupetomena macroura",
+   "fact": "bill",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its bill, about: 21 mm",
+   "key_sha256": "9e5c4a0d3c8c8e98439d7aee33f2687f27bee3ac6bcf43cba1f620e83eeae220",
+   "note": "The grounds give the bill as \"c. 21 mm\". \"About\" renders \"c.\" correctly.",
+   "rests_on": [
+    "wp:Description/p1/s3"
+   ]
+  },
+  {
+   "bird": "Eupetomena macroura",
+   "fact": "look1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its feathers are a brilliant, shimmering green. The head, the upper chest, the tail and the vent are blue.",
+   "key_sha256": "b033f93395d18b5e33d82a31a74d4af7df5ad2a4b95d5a2a6597bda8eb93c181",
+   "note": "The grounds say \"brilliant iridescent green […]\". The line names the same parts.",
+   "rests_on": [
+    "wp:Description/p2/s1"
+   ]
+  },
+  {
+   "bird": "Eupetomena macroura",
+   "fact": "sex1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Male and female look very much alike. On average, though, females are about a quarter smaller than males, and a little duller.",
+   "key_sha256": "8ab2bb1b135aa27e118154f7bdc9260197316f3bcdaf25f13154df089a173e94",
+   "note": "The grounds say \"The sexes are […]\". The hedges \"about\" and \"on average\" are kept.",
+   "rests_on": [
+    "wp:Description/p2/s5"
+   ]
+  },
+  {
+   "bird": "Eupetomena macroura",
+   "fact": "hab1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It turns up in almost any half-open country, even in parks and gardens inside big cities; São Paulo and Rio de Janeiro are two.",
+   "key_sha256": "cbdadb614c8360a605179d530c45356118ea8593df32e441e7adb5a6dc3f5ed7",
+   "note": "The grounds say \"virtually any semi […]\". The line keeps \"almost\" and treats the two cities as examples, not a full list.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p3/s1"
+   ]
+  },
+  {
+   "bird": "Eupetomena macroura",
+   "fact": "hab2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It keeps out of the inside of humid forest, though it is found in openings there and along the edge. Where the plants grow as on a savanna it is most common.",
+   "key_sha256": "68ce8137f0b2673700936d7770ba02c68f3d4c0eb4523cf46b966b0e506078c0",
+   "note": "Matches 'avoids the interior […].'",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p3/s2"
+   ]
+  },
+  {
+   "bird": "Eupetomena macroura",
+   "fact": "elev",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Locally found: up to 1,500 m",
+   "key_sha256": "0ddf47cf85ef74273a8499f6de0e42ecf50b13a468c36f4022d2e45ac61070c3",
+   "note": "Matches 'occurs locally up […]'. The label keeps both 'locally' and 'up to'.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p3/s3"
+   ]
+  },
+  {
+   "bird": "Eupetomena macroura",
+   "fact": "food1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its chief food is the nectar of flowers. It takes it particularly from six families of plants.",
+   "key_sha256": "ae53e5d4c51d297091afaf3d7e8b1bf893932b5501fab5c26946267b0b833951",
+   "note": "'chiefly feeds on […]' six families are named: Fabaceae, Gesneriaceae, Malvaceae, Myrtaceae, Rubiaceae and Bromeliaceae.",
+   "rests_on": [
+    "wp:Food_and_feeding/p1/s2"
+   ]
+  },
+  {
+   "bird": "Eupetomena macroura",
+   "fact": "food1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Yet as a feeder it is not very specialised: it has been recorded at plants of other families too.",
+   "key_sha256": "39129569e1974a02d0a9ede21d398d88201ca17c0ad88bd557d735adb0a17177",
+   "note": "Matches 'not a very […]'.",
+   "rests_on": [
+    "wp:Food_and_feeding/p1/s3"
+   ]
+  },
+  {
+   "bird": "Eupetomena macroura",
+   "fact": "food3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It mostly looks for food at middle heights. But a good source of food draws it anywhere, from close to the ground right up into the treetops.",
+   "key_sha256": "0602584ea5cdd015bc72e8990f858fee9450c09ac82cafc6c0fe34f3b5058b91",
+   "note": "Matches 'mainly forages at […]'. 'Mostly' keeps the hedge 'mainly'.",
+   "rests_on": [
+    "wp:Food_and_feeding/p1/s1"
+   ]
+  },
+  {
+   "bird": "Eupetomena macroura",
+   "fact": "food3b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Hummingbird feeders commonly draw it in south-eastern Brazil. There the bird is plentiful, city parks and gardens included.",
+   "key_sha256": "76a987f22a16189f246bbb13b85ff030eb234b16ff615e2cc7b1ab67fdac4da6",
+   "note": "Matches 'In south-eastern […].'",
+   "rests_on": [
+    "wp:Food_and_feeding/p1/s6"
+   ]
+  },
+  {
+   "bird": "Eupetomena macroura",
+   "fact": "clutch",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Eggs in a clutch: 2 eggs",
+   "key_sha256": "cd2eecd11f46adf03f79cab575117aa9f3e446799798254393e2bc350ae65601",
+   "note": "Matches 'The clutch consist […]'.",
+   "rests_on": [
+    "wp:Breeding/p2/s4"
+   ]
+  },
+  {
+   "bird": "Eupetomena macroura",
+   "fact": "firstbreed",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "It first breeds at […]",
+   "key_sha256": "2f967fd8688dca42f41ac0584d10f86ce5b9f8625fd233827b61ea194d4ac13d",
+   "note": "Matches 'first breeds at […]'.",
+   "rests_on": [
+    "wp:Breeding/p3/s6"
+   ]
+  },
+  {
+   "bird": "Eupetomena macroura",
+   "fact": "incub",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "The chicks hatch […]",
+   "key_sha256": "c0038decc39e41434b000c3a693409dc25fd903594b8cab629ec38ff9c860f9f",
+   "note": "Matches 'The chicks hatch […]'.",
+   "rests_on": [
+    "wp:Breeding/p3/s1"
+   ]
+  },
+  {
+   "bird": "Eupetomena macroura",
+   "fact": "fledge",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "The young fledge […]",
+   "key_sha256": "fbfb7c282fb027ed060f8e55782fe7e64051fbeb66b8e941547f21fd65e0c33c",
+   "note": "Matches 'The young fledge […]'.",
+   "rests_on": [
+    "wp:Breeding/p3/s4"
+   ]
+  },
+  {
+   "bird": "Eupetomena macroura",
+   "fact": "nest1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its nest has the shape of a cup. Soft plant fibres line it; lichen and mosses clothe the outside, and spider webs hold it all together.",
+   "key_sha256": "1f4604e5fa53238c4c20d6f98a52009b287d9176eed6b010b39a20be19dafe67",
+   "note": "Matches \"cup-shaped structure […].\"",
+   "rests_on": [
+    "wp:Breeding/p2/s2"
+   ]
+  },
+  {
+   "bird": "Eupetomena macroura",
+   "fact": "nest1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The nest sits on a level twig in a smallish tree. Typically it is less than 3 m above the ground, but occasionally the height reaches 15 m.",
+   "key_sha256": "2360d3804bb75d7e2d0c2d4234edd0b75cf13a834503e4dc9ddee190f151047e",
+   "note": "Matches \"placed on a […] … typically below 3 m … but occasionally as […]\". The hedges \"typically\" and \"occasionally\" are kept.",
+   "rests_on": [
+    "wp:Breeding/p2/s3"
+   ]
+  },
+  {
+   "bird": "Eupetomena macroura",
+   "fact": "eggs1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its two eggs are white. The eggs and the young are cared for by the female alone.",
+   "key_sha256": "02746af15f0f8b5d83050055b7257d9348735826014287cf4a4a0a2ec5fe018e",
+   "note": "Matches \"two white eggs\" and \"Only the female […].\"",
+   "rests_on": [
+    "wp:Breeding/p2/s4",
+    "wp:Breeding/p2/s5"
+   ]
+  },
+  {
+   "bird": "Eupetomena macroura",
+   "fact": "eggs1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "On average the young get a meal once or twice an hour.",
+   "key_sha256": "eff87d65553952388b0abb654faf39f785e0700d035dccbf7056a17d2e84d6e3",
+   "note": "Matches \"The young are […]\".",
+   "rests_on": [
+    "wp:Breeding/p3/s3"
+   ]
+  },
+  {
+   "bird": "Eupetomena macroura",
+   "fact": "beh1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It is an aggressive bird, and defends rich food sources against other nectar-feeders. Thanks to its size it generally dominates the other hummingbird species.",
+   "key_sha256": "791b3641a035efa982a5297316f8c315ee85974ced861ddc7dac3631dc5dfe2f",
+   "note": "Matches \"aggressive and will […]\".",
+   "rests_on": [
+    "wp:Behaviour_and_ecology/p1/s1"
+   ]
+  },
+  {
+   "bird": "Eupetomena macroura",
+   "fact": "beh1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Above all when breeding, it dive-bombs perched birds twice as long as itself or longer, until they have had enough and go. Campo flickers, smooth-billed anis and curl-crested jays are examples.",
+   "key_sha256": "41269556f52510ae2b8e56c78343e25210b46c853b46c98995ce56ced7ed858c",
+   "note": "Matches \"particularly when breeding … 'dive-bomb' birds […]\" and \"diving at them […]\". The three named species and \"until they have […]\" are as given.",
+   "rests_on": [
+    "wp:Behaviour_and_ecology/p1/s2"
+   ]
+  },
+  {
+   "bird": "Eupetomena macroura",
+   "fact": "beh2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its sounds include relatively loud notes, written “psek”, and twitters that are weaker. An excited or alarmed bird calls “tik”.",
+   "key_sha256": "9fee9cd2dbb9b2ccd9f720a856d80cf163fc29cbbfb255a927d58a585e1933e1",
+   "note": "Matches \"relatively loud psek […]\" and \"A tik call […].\"",
+   "rests_on": [
+    "wp:Description/p4/s1",
+    "wp:Description/p4/s2"
+   ]
+  },
+  {
+   "bird": "Eupetomena macroura",
+   "fact": "beh3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A courting male hovers before the sitting female and pursues her in flight; the pair may also fly in zig-zags together.",
+   "key_sha256": "15885a52e871192844c2bc85ad4f0c41e4e56a608f98d569dd80417ae9880a3a",
+   "note": "Matches \"the male hovers […] [perform] a 'zig-zag […] hedge \"may\" is kept.",
+   "rests_on": [
+    "wp:Breeding/p1/s2"
+   ]
+  },
+  {
+   "bird": "Eupetomena macroura",
+   "fact": "beh4",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Much larger birds that disturb it, such as hawks or Guira cuckoos, usually just get warning calls.",
+   "key_sha256": "3d65ca6e77da0cf3220bc4f51697ccf2cd5e2538f1dc8affe8e7fba9ec07e2a0",
+   "note": "Matches \"Disturbed by much […]\". The hedge \"usually\" is kept.",
+   "rests_on": [
+    "wp:Behaviour_and_ecology/p1/s3"
+   ]
+  },
+  {
+   "bird": "Eupetomena macroura",
+   "fact": "beh4b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In towns it may put up with people watching it for a long time, even while it nests, as long as they stay 10 metres or so away.",
+   "key_sha256": "ebd79cef3e4605e4247ad7f21ecfda29f8cf0169d8e4581400face6e31e55235",
+   "note": "Matches \"in urban environment […]\".",
+   "rests_on": [
+    "wp:Behaviour_and_ecology/p1/s4"
+   ]
+  },
+  {
+   "bird": "Eupetomena macroura",
+   "fact": "which",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Brazil and Bolivia are filled whole, though the sentence names only parts of them. French Guiana is filled as the northern end of the stretch along the coast.",
+   "key_sha256": "e024545a8aff3bc8fc3b16f43efc0efcc658ddce4a20b07e6faeeffe9c901d45",
+   "note": "The legend fills Brazil and Bolivia for “Caatinga and Cerrado […] “northern and eastern Bolivia”, which are parts of those lands. French Guiana is filled for “from French Guiana […]”. The line describes this correctly.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s2"
+   ]
+  },
+  {
+   "bird": "Eupetomena macroura",
+   "fact": "rng1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Most of its range lies in Brazil, in the Cerrado and the Caatinga. Next to these, it reaches into parts of Bolivia’s north and east and into the far north of Paraguay.",
+   "key_sha256": "464f117b68db1264a7832681ef85005912524d8100576832c60878d5f91286fe",
+   "note": "“The majority of […].” The line keeps “majority”, “adjacent” and “parts”.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s1"
+   ]
+  },
+  {
+   "bird": "Eupetomena macroura",
+   "fact": "rng1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Along the coast its range runs from Santa Catarina (Brazil) in the south up to French Guiana in the north.",
+   "key_sha256": "f90b2b52a8de42dcac9f33562d58800fd41817e5b8f110e0e10c436282c2b3cc",
+   "note": "“In the coastal […].”",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s2"
+   ]
+  },
+  {
+   "bird": "Eupetomena macroura",
+   "fact": "rng2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It generally keeps out of the rainforest that covers the greater part of the Amazon Basin. Into that region it reaches only in places.",
+   "key_sha256": "a4f08a47681bf88631f81a024e5c4143325bdc8ea8216911d6a8e2afec14f918",
+   "note": "“generally avoids the […]”. The hedges “generally” and “locally” are kept, and the left-out details are no fault.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p2/s1"
+   ]
+  },
+  {
+   "bird": "Eupetomena macroura",
+   "fact": "rng2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Inside the Amazon it has isolated pockets, in northern Bolivia, central Brazil, southern Suriname and south-eastern Peru.",
+   "key_sha256": "9802f616524a72e3a7953d85e7ac743ed2499c6a0c895d9b298a23226f7167bb",
+   "note": "“isolated enclaves of […] … in south-eastern Peru …, southern Suriname …, central Brazil, and […].”",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p2/s1"
+   ]
+  },
+  {
+   "bird": "Eupetomena macroura",
+   "fact": "rng3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It is no true migrant. Yet some populations shift a short way north or south in the dry months of winter.",
+   "key_sha256": "2c52366125de08080d582c4c1f9b8342330e7758cca0d1ead672ef0e2def6301",
+   "note": "“Not a true […].” The hedge “some” is kept.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p3/s4"
+   ]
+  },
+  {
+   "bird": "Eupetomena macroura",
+   "fact": "con1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Over most of its range it counts among the commonest hummingbird species. Towards the outer regions it is generally uncommon, above all where the country turns more humid.",
+   "key_sha256": "fc763d31f10da7e901cb28fc0c50f90a795c3eddb1b50cf56e9408215a5b6176",
+   "note": "“Throughout the bulk […].”",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p4/s1"
+   ]
+  },
+  {
+   "bird": "Eupetomena macroura",
+   "fact": "con2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It is apparently on the increase in southern Brazil, and over recent decades it seems to have widened its range there.",
+   "key_sha256": "8dc95cf7da17f21eb6c7a0d1f478c8d0864769599e6ed85e2c3acac2431ad3a8",
+   "note": "“In southern Brazil […].” The hedges “apparently” and “seems” are kept.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p4/s2"
+   ]
+  },
+  {
+   "bird": "Eupetomena macroura",
+   "fact": "con3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Up to 1970 it was often exported for the trade in cage birds. Nowadays it stands on CITES Appendix II, as other hummingbirds do, and the trade is restricted.",
+   "key_sha256": "4a93fabaa63b4e8e885343b82daab46e5f93626b5712ab4de2a1fbdfc8b7f6b7",
+   "note": "“It was frequently […].”",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p4/s4"
+   ]
+  },
+  {
+   "bird": "Eupetomena macroura",
+   "fact": "ff1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In mid-air, a female has been seen attacking a Swainson’s hawk, a bird that outweighs her more than a hundredfold.",
+   "key_sha256": "1c3e973dd45e8027fdb8802fca2571960b98736fdbf110de299388c280dee2a6",
+   "note": "“a female … has been observed […].”",
+   "rests_on": [
+    "wp:Behaviour_and_ecology/p1/s3"
+   ]
+  },
+  {
+   "bird": "Eupetomena macroura",
+   "fact": "ff2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "At a nest studied in urban São Paulo, the mother chased off ruddy ground doves that were trying to nest close by.",
+   "key_sha256": "54350cb4e01a8f355f43a1b6b37b7d9f55e180922774fa6246d5e9363ead180a",
+   "note": "The grounds say that in a study […] the mother 'drove away […]'. The line says the same.",
+   "rests_on": [
+    "wp:Behaviour_and_ecology/p2/s1"
+   ]
+  },
+  {
+   "bird": "Eupetomena macroura",
+   "fact": "ff2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Such doves are often caught by smaller carnivores. By driving them off, she would have made the surroundings of her nest less attractive to predators of that kind.",
+   "key_sha256": "f427323f0521bc672759667bad935377273e953e747f889638c118abcc599080",
+   "note": "The grounds say the doves 'often become […]'. The line keeps both 'often' and 'would have'.",
+   "rests_on": [
+    "wp:Behaviour_and_ecology/p2/s2"
+   ]
+  },
+  {
+   "bird": "Eupetomena macroura",
+   "fact": "ff3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The bird’s formal description, of 1788, specified Jamaica as its type locality. Carl Eduard Hellmayr changed that in 1929 to Cayenne: he argued that two different species had been mixed up.",
+   "key_sha256": "844c093389806aa0b17a4aeced4afa7457c2952cf8cf95606165504c7d689ac3",
+   "note": "The grounds say Gmelin described it in 1788 and 'specified the […]'. They say Hellmayr in 1929 'argued that Gmelin […]'.",
+   "rests_on": [
+    "wp:Taxonomy/p1/s1",
+    "wp:Taxonomy/p1/s2",
+    "wp:Taxonomy/p1/s4",
+    "wp:Taxonomy/p1/s5"
+   ]
+  },
+  {
+   "bird": "Eupetomena macroura",
+   "fact": "ff3b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Probably the bird from Jamaica was a red-billed streamertail.",
+   "key_sha256": "a19a386103fc4b7f205eb7883743fe427be742269fcda335b9e2508c27426c78",
+   "note": "The grounds say 'Sloane's Jamaican bird […]', and the line keeps the hedge 'probably'. It leaves out that this stands within Hellmayr's argument, which is an omission, not an addition.",
+   "rests_on": [
+    "wp:Taxonomy/p1/s4"
+   ]
+  },
+  {
+   "bird": "Eupetomena macroura",
+   "fact": "nam1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Johann Friedrich Gmelin, a German naturalist, formally described the bird in 1788. The name he coined for it was Trochilus macrourus.",
+   "key_sha256": "358a6dad3a71ab7863c994ae5c64953b9f591801d5f9a182f1fc6c07111de165",
+   "note": "The grounds say it was 'formally described […]' and that he 'coined the binomial […]'.",
+   "rests_on": [
+    "wp:Taxonomy/p1/s1",
+    "wp:Taxonomy/p1/s2"
+   ]
+  },
+  {
+   "bird": "Eupetomena macroura",
+   "fact": "nam2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "John Gould, an English ornithologist, introduced the genus Eupetomena in 1853. Today this bird is placed in it, and so is the sombre hummingbird.",
+   "key_sha256": "db114ae20163a211267bc15563e1f1111ced3d27ba3552b6cec853676a4c06ff",
+   "note": "The grounds say it is 'now placed […]'.",
+   "rests_on": [
+    "wp:Taxonomy/p1/s6"
+   ]
+  },
+  {
+   "bird": "Eupetomena macroura",
+   "fact": "nam2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The name Eupetomena is made of petomenos (“flying”, or “always on the wing”) and eu (“good”), both Ancient Greek.",
+   "key_sha256": "34dbef40c861ff9203804c86b7c46fcfcefceff64c366851ae81f42617991505",
+   "note": "The grounds say the name combines 'Ancient Greek eu […]\"'. The line gives the same parts and meanings, only in another order.",
+   "rests_on": [
+    "wp:Taxonomy/p1/s7"
+   ]
+  },
+  {
+   "bird": "Eupetomena macroura",
+   "fact": "nam3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It has five recognised subspecies. In 1988 the newest of them was described.",
+   "key_sha256": "ac8cce56a66a055525c63f0a871c7cf7062695922b973556d4af024e4a58701c",
+   "note": "The grounds say 'Five subspecies are […].'",
+   "rests_on": [
+    "wp:Taxonomy/p2/s1"
+   ]
+  },
+  {
+   "bird": "Eupetomena macroura",
+   "fact": "nf-span",
+   "kind": "none",
+   "round": "601",
+   "verdict": "true",
+   "line": "Looked for, and not found: a wingspan. Read for it: Wikipedia, “Swallow-tailed hummingbird”, the revision of 18 May 2026: nothing in the article gives one; it gives how long the wings are. Wikidata, item Q906894, as it stood on 27 September 2026: no wingspan.",
+   "key_sha256": "c26f262ab5e8aa45443f31375333e6d21e1fcaa317eaae21a1876301c3eb59b4",
+   "note": "No sentence, list, caption or box row of the article gives a wingspan; it gives only 'Its wings are […]'. The Wikidata statements read include no P2050 (wingspan)."
+  },
+  {
+   "bird": "Eupetomena macroura",
+   "fact": "note-1",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "For a hummingbird of this size, those are quite long wings.",
+   "key_sha256": "07d801fe0bd5a3c249da06e8353e20998aab41391abf3e877634a64bd3d4b4d6",
+   "note": "The grounds say the wings are 'nearly 8 cm […]'. The line says the same in plainer words.",
+   "rests_on": [
+    "wp:Description/p1/s1",
+    "wp:Description/p1/s3"
+   ]
+  },
+  {
+   "bird": "Eupetomena macroura",
+   "fact": "note-2",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "A beetle stands for “insects”. The bird takes them too, and catches them by hawking.",
+   "key_sha256": "0dcb80de38faf239a4384601c3bc0ff5520414d2c89d8cce8a6337211c429830",
+   "note": "\"It will also […]\" carries the line. Calling the beetle a stand-in for insects matches the picture's note.",
+   "rests_on": [
+    "wp:Food_and_feeding/p1/s5"
+   ]
+  },
+  {
+   "bird": "Eupetomena macroura",
+   "fact": "note-3",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "A fledged youngster still comes back for some more days, to sleep in the nest and to be brooded.",
+   "key_sha256": "156cff61011505892e0705a343339ca05a8714267ade19bd247d3749474a2cef",
+   "note": "\"still return to […]\" says exactly this.",
+   "rests_on": [
+    "wp:Breeding/p3/s1",
+    "wp:Breeding/p3/s4"
+   ]
+  },
+  {
+   "bird": "Eupetomena macroura",
+   "fact": "note-4",
+   "kind": "note",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "Filled only from two sentences of Wikipedia’s. In Brazil and Bolivia the map shows more land than the first line below: each is filled whole, though the range takes in only parts of them. Santa Catarina, the coast’s southern end, lies inside Brazil. Left plain: Paraguay, because the sentence names only its far north; Peru and Suriname, because the bird has only isolated pockets there.",
+   "key_sha256": "999525448095a24ca4a3b892dd5a61fdde6bce110683986ef765c03b06c38d1c",
+   "note": "Brazil, Bolivia and French Guiana are filled from the two sentences, and Santa Catarina is in Brazil. But the note leaves Paraguay plain \"because the sentence names only its far north\", while Bolivia, also named only in parts (\"northern and eastern\"), is filled whole, so the given reason does not clearly carry the choice.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s2",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s2",
+    "wp:Distribution_and_habitat/p2/s1",
+    "wp:Distribution_and_habitat/p2/s1"
+   ]
+  },
+  {
+   "bird": "Eupetomena macroura",
+   "fact": "map-1",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Brazil” is filled and listed under “Lives”, for these words of Wikipedia’s: “Caatinga and Cerrado of Brazil”. The page fills it by this clause of its rule: the sentence names a part of the land; a part fills the land whole, as a book’s part does.",
+   "key_sha256": "a1d650af3afd0dc046db8a8d50eedc93cbe1cba06a5b85cf27d4e9adf74d1cec",
+   "note": "\"The majority of […]\" says the bird lives there. The sentence names only a part of Brazil, which the rule allows.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s1"
+   ]
+  },
+  {
+   "bird": "Eupetomena macroura",
+   "fact": "map-2",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Bolivia” is filled and listed under “Lives”, for these words of Wikipedia’s: “northern and eastern Bolivia”. The page fills it by this clause of its rule: the sentence names a part of the land; a part fills the land whole, as a book’s part does.",
+   "key_sha256": "d2250419d8fd3ac9beb3080380ab9f0b5e81e9e64c37bf94f175111229cebaef",
+   "note": "The range takes in \"adjacent parts of […]\", so the bird lives there. These are only parts of Bolivia, which the rule allows.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s1"
+   ]
+  },
+  {
+   "bird": "Eupetomena macroura",
+   "fact": "map-3",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “French Guiana” is filled and listed under “Lives”, for these words of Wikipedia’s: “French Guiana”. The page fills it by this clause of its rule: the sentence names the land as an end of the bird’s range, and on the map it joins the other fills.",
+   "key_sha256": "449e596905bbc7f7fb1ad94232690c542b9d286d9338f25e240b8438a222ead9",
+   "note": "\"it occurs from […]\" says the bird occurs in French Guiana's coastal regions, as the northern end of its coastal range.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s2"
+   ]
+  },
+  {
+   "bird": "Eupetomena macroura",
+   "fact": "status-read-1",
+   "kind": "status",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wikidata gives this bird the Red List status “least concern” (from the Red List’s edition of 2021). The sentence of Wikipedia’s given as the ground states no other Red List status of the bird, and no newer year for its Red List status: the page need not show it beside Wikidata’s.",
+   "key_sha256": "9d4b2090567f40a01c0e25f24e4d446a254d9a62a8956e759fd24d45dd8b0f93",
+   "note": "\"considered to be […]\" states no other status and no newer year.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p4/s3"
+   ]
+  },
+  {
+   "bird": "Eupetomena macroura",
+   "fact": "label-1",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Nearly half of that is tail.",
+   "key_sha256": "c5e37f7f0a5960ddfcc8a44083a2a5ddfb6a3c1c6ef1f18fd28061adbcf4829f",
+   "note": "\"15–17 cm ..., nearly half of […]\" carries the line, and \"nearly\" is kept.",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Eupetomena macroura",
+   "fact": "label-2",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "The long forked tail",
+   "key_sha256": "2302e11bfcdbbf3069f11d3f8deed7efe1a3508b5efdd65b1eaf8589dbfb5084",
+   "note": "The part's lines rest on \"the long, deeply […]\". The title claims no more than that.",
+   "rests_on": [
+    "wp:lead/p1/s3",
+    "wp:Description/p1/s1",
+    "wp:lead/p1/s3",
+    "wp:Taxonomy/p1/s8",
+    "wp:Description/p1/s1",
+    "wp:Description/p1/s2"
+   ]
+  },
+  {
+   "bird": "Eupetomena macroura",
+   "fact": "label-3",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wikidata has, as an adult’s weight:",
+   "key_sha256": "65d1c03d339439547b970d8d1f07e09e3fe69410a1c4aa4da77cf818b15d3c1d",
+   "note": "Wikidata gives \"mass: 9 gram; ... role: adult weight\", which matches the label.",
+   "rests_on": [
+    "wd:P2067"
+   ]
+  },
+  {
+   "bird": "Eupetomena macroura",
+   "fact": "label-4",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "No longer than the bills of many smaller relatives.",
+   "key_sha256": "237ff21dbdb2505449b453e19125ace50c23b239f0d745f65f9aa2b75563adbc",
+   "note": "The source says \"not longer in […]\", and the line says the same of the 21 mm bill.",
+   "rests_on": [
+    "wp:Description/p1/s3"
+   ]
+  },
+  {
+   "bird": "Eupetomena macroura",
+   "fact": "label-5",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "The whole bird, tail and all",
+   "key_sha256": "a4c12e0ebe5745cb3072f1b736dd514b9f4fde16c5e66f85afbbb3179b71212c",
+   "note": "\"With a total […]\": the figure is the whole bird's length including the tail.",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Eupetomena macroura",
+   "fact": "label-6",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its wings",
+   "key_sha256": "f81ca36b9b72824894f1dafbd1a610ba2983126931097a3f152e18b465920fc5",
+   "note": "\"Its wings are […]\": the row name fits the figure.",
+   "rests_on": [
+    "wp:Description/p1/s3"
+   ]
+  },
+  {
+   "bird": "Eupetomena macroura",
+   "fact": "label-7",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Size and look",
+   "key_sha256": "4a21bb84c98966a1a6ef6a5d12df063fc9890f9d69606ba89d6f2c18d20fb23b",
+   "note": "The title stands over the length, weight, wing and bill figures and the plumage and sexes lines. The grounds carry all of these, and the title claims nothing more.",
+   "rests_on": [
+    "wp:Description/p1/s1",
+    "wd:P2067",
+    "wp:Description/p1/s3",
+    "wp:Description/p1/s3",
+    "wp:Description/p2/s1",
+    "wp:Description/p2/s5"
+   ]
+  },
+  {
+   "bird": "Eupetomena macroura",
+   "fact": "label-8",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "As a rule it is a lowland bird.",
+   "key_sha256": "1344044a233ce6820cdcffaefcc8bbbff0d9e839bd6f163a4a5719cff05b7784",
+   "note": "\"It is generally […]\": \"as a rule\" keeps the hedge \"generally\".",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p3/s3"
+   ]
+  },
+  {
+   "bird": "Eupetomena macroura",
+   "fact": "label-9",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the game card, the nest is:",
+   "key_sha256": "7c898c1255a350f6cd7d997a6327e4a4e6ba263f20230c077e2a8f5872644889",
+   "note": "The words only introduce what the game card prints, and the card prints \"nest: none\".",
+   "rests_on": [
+    "card:nest"
+   ]
+  },
+  {
+   "bird": "Eupetomena macroura",
+   "fact": "which",
+   "kind": "say",
+   "round": "602",
+   "verdict": "true",
+   "line": "Brazil, Bolivia and Paraguay are filled whole, though the sentence names only parts of them. French Guiana is filled as the northern end of the stretch along the coast.",
+   "key_sha256": "a12bb5d0b25ac027c6ff27b899cda826a743040280dd5a107bbcb7f776d6e0cd",
+   "note": "The first sentence names only parts: \"Caatinga and Cerrado […]\". The map fills all three whole, and the second sentence gives French Guiana as the north end of the coastal range (\"from French Guiana […]\").",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s2"
+   ]
+  },
+  {
+   "bird": "Eupetomena macroura",
+   "fact": "note-4",
+   "kind": "note",
+   "round": "602",
+   "verdict": "true",
+   "line": "Filled only from two sentences of Wikipedia’s. In Brazil, Bolivia and Paraguay the map shows more land than the first line below: each is filled whole, though the range takes in only parts of them, and of Paraguay only the far north. Santa Catarina, the coast’s southern end, lies inside Brazil. Peru and Suriname are left plain: the article names them only for isolated pockets.",
+   "key_sha256": "7aca945b7985ff1cb7b62e23702064831862c0e55325e2057240e7628b4aa89d",
+   "note": "The legend rests only on the two range sentences. Those sentences give only parts of Brazil, Bolivia and Paraguay (\"far northern Paraguay\"), and \"Santa Catarina, Brazil\" puts it in Brazil. Peru and Suriname appear only in \"isolated enclaves ... in south-eastern Peru ... southern Suriname\" and are not on the map's list; the full article was not given, so I judged only these sentences.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s2",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s2",
+    "wp:Distribution_and_habitat/p2/s1",
+    "wp:Distribution_and_habitat/p2/s1"
+   ]
+  },
+  {
+   "bird": "Eupetomena macroura",
+   "fact": "map-3",
+   "kind": "map",
+   "round": "602",
+   "verdict": "true",
+   "line": "On the map the area “Paraguay” is filled and listed under “Lives”, for these words of Wikipedia’s: “far northern Paraguay”. The page fills it by this clause of its rule: the sentence names a part of the land; a part fills the land whole, as a book’s part does.",
+   "key_sha256": "07fc3a2ec910ce74dd9da88ef1dfb1bb733a4f23eb468a2e4ffc04370d4e7a4f",
+   "note": "\"The majority of […] ... is in ... far northern Paraguay\" says the bird lives in a part of Paraguay. By the page's stated rule a part fills the land whole.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s1"
+   ]
+  },
+  {
+   "bird": "Eupetomena macroura",
+   "fact": "which",
+   "kind": "say",
+   "round": "620",
+   "verdict": "true",
+   "line": "Brazil, Bolivia and Paraguay are filled whole, though the sentence names only parts of them: the Caatinga and the Cerrado of Brazil, parts of Bolivia’s north and east, the far north of Paraguay. French Guiana is filled as the northern end of the stretch along the coast.",
+   "key_sha256": "ba9f9a716fe75e1142dbc9781074fa4f5bbdc2d202f8dea3a35efa97d3865cd3",
+   "note": "The legend and map fill Brazil, Bolivia and Paraguay whole, while the sentence names only \"Caatinga and Cerrado […]\". French Guiana is the coastal range's northern end in \"from French Guiana […]\".",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s2"
+   ]
+  },
+  {
+   "bird": "Eupetomena macroura",
+   "fact": "rng1",
+   "kind": "say",
+   "round": "620",
+   "verdict": "true",
+   "line": "Most of its range lies in the Cerrado and the Caatinga of Brazil, together with the parts of Bolivia’s north and east next to them and the far north of Paraguay.",
+   "key_sha256": "2f1ef8bc7d056f2aee62bbb2303a6ae7dff8d0f2eb768617e20fc487e2a92664",
+   "note": "This plainly restates \"The majority of […]\".",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s1"
+   ]
+  },
+  {
+   "bird": "Eupetomena macroura",
+   "fact": "note-4",
+   "kind": "note",
+   "round": "620",
+   "verdict": "doubt",
+   "line": "Filled only from two sentences of Wikipedia’s. In Brazil, Bolivia and Paraguay the map shows more land than the first line below: each is filled whole, though that line names only parts: two regions of Brazil, the Caatinga and the Cerrado; parts of Bolivia’s north and east; of Paraguay only the far north. Santa Catarina, the coast’s southern end, lies inside Brazil. Peru and Suriname are left plain: the article names them only for isolated pockets.",
+   "key_sha256": "1d28b6f5bab0495450cf72785e56268aa709771ec7e5331045e10c447de4cd59",
+   "note": "The fills, the partial wording and \"Santa Catarina, Brazil\" match the grounds, and Peru and Suriname appear in the Amazon sentence only as \"isolated enclaves\" (\"south-eastern Peru\", \"southern Suriname\"). But the claim that the article names them only for isolated pockets covers the whole article, which these grounds do not give, so it cannot be checked.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s2",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s2",
+    "wp:Distribution_and_habitat/p2/s1",
+    "wp:Distribution_and_habitat/p2/s1"
+   ]
+  },
+  {
+   "bird": "Eupetomena macroura",
+   "fact": "note-4",
+   "kind": "note",
+   "round": "621",
+   "verdict": "true",
+   "line": "Filled only from two sentences of Wikipedia’s. In Brazil, Bolivia and Paraguay the map shows more land than the first line below: each is filled whole, though that line names only parts: two regions of Brazil, the Caatinga and the Cerrado; parts of Bolivia’s north and east; of Paraguay only the far north. Santa Catarina, the coast’s southern end, lies inside Brazil. Peru and Suriname are left plain: a line below names them only for isolated pockets.",
+   "key_sha256": "0aacac09633884f64b6682582872453d537f5e187336151f064d07196f1c2360",
+   "note": "The map fills Brazil, Bolivia, Paraguay and French Guiana, which the 'majority of […]' sentence and the coastal sentence ('from French Guiana […]') support. The first sentence names only parts ('Caatinga and Cerrado […]', 'northern and eastern Bolivia', 'far northern Paraguay'), and Peru and Suriname appear only as 'isolated enclaves' and are not filled, so every claim of the note matches its grounds.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s2",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s2",
+    "wp:Distribution_and_habitat/p2/s1",
+    "wp:Distribution_and_habitat/p2/s1"
+   ]
+  }
+ ]
+}

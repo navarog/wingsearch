@@ -1,0 +1,95 @@
+{
+ "bird": "Sayornis phoebe",
+ "fills": [
+  {
+   "area": "su-USB",
+   "kind": "lives",
+   "words": "Eastern U. S.",
+   "fact": "map1"
+  },
+  {
+   "area": "CAN",
+   "kind": "lives",
+   "words": "British Provinces",
+   "fact": "map2"
+  },
+  {
+   "area": "CUB",
+   "kind": "lives",
+   "words": "Cuba",
+   "fact": "map4"
+  },
+  {
+   "area": "MEX",
+   "kind": "winters",
+   "words": "S. into Mexico in winter",
+   "fact": "map3"
+  },
+  {
+   "area": "BLZ",
+   "kind": "winters",
+   "words": "Central America",
+   "fact": "mapw1",
+   "source": "wikipedia"
+  },
+  {
+   "area": "GTM",
+   "kind": "winters",
+   "words": "Central America",
+   "fact": "mapw1",
+   "source": "wikipedia"
+  },
+  {
+   "area": "SLV",
+   "kind": "winters",
+   "words": "Central America",
+   "fact": "mapw1",
+   "source": "wikipedia"
+  },
+  {
+   "area": "HND",
+   "kind": "winters",
+   "words": "Central America",
+   "fact": "mapw1",
+   "source": "wikipedia"
+  },
+  {
+   "area": "NIC",
+   "kind": "winters",
+   "words": "Central America",
+   "fact": "mapw1",
+   "source": "wikipedia"
+  },
+  {
+   "area": "CRI",
+   "kind": "winters",
+   "words": "Central America",
+   "fact": "mapw1",
+   "source": "wikipedia"
+  },
+  {
+   "area": "PAN",
+   "kind": "winters",
+   "words": "Central America",
+   "fact": "mapw1",
+   "source": "wikipedia"
+  }
+ ],
+ "not_drawn": [
+  {
+   "words": "N. to the Fur Countries, W. to the Dakotas, Nebraska, Kansas, Indian Territory and most of Texas",
+   "why": "limits (“N. to”, “W. to”): the book says how far north and how far west the bird goes, and a limit gets no fill of its own",
+   "fact": "nd1"
+  },
+  {
+   "words": "casually to Colorado and British Columbia",
+   "why": "the book says “casually”: a stray there, not a bird of the place; the two get no fill of their own",
+   "fact": "nd2"
+  },
+  {
+   "words": "winters abundantly in the Southern States",
+   "why": "a part of the United States told by a direction; the United States is filled whole under “Lives”, and no part of it is marked for the winter",
+   "fact": "nd3"
+  }
+ ]
+}

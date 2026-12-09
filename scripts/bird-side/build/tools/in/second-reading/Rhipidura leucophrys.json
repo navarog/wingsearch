@@ -1,0 +1,60 @@
+{
+ "about": "answers of the second reading, one per part (item id, then the number of the part), each with the words that were given",
+ "entries": {
+  "s-1": {
+   "same": true,
+   "note": "Capitals with the two dots over the I of MOTACILLOÏDES plainly printed, a comma, 'Vig. and Horsf.' italic with two full stops, then 'Black Fantailed Flycatcher.' A small raised speck after the last full stop is not a printed mark.",
+   "words": "RHIPIDURA MOTACILLOÏDES, Vig. and Horsf. Black Fantailed Flycatcher."
+  },
+  "habitat2-1": {
+   "same": true,
+   "note": "Clear print; 'Wagtail Flycatcher' italic (type style only), comma, 'of the Colonists of Swan River.'",
+   "words": "Wagtail Flycatcher, of the Colonists of Swan River."
+  },
+  "range1-1": {
+   "same": true,
+   "note": "Clear print. The first word is set 'With' in a capital and small capitals as the opening of the text (type style only). The apostrophe in 'Diemen's' is the curly form in the print, as in the words.",
+   "words": "With the exception of Van Diemen’s Land, this bird has been found in every part of Australia yet visited by Europeans."
+  },
+  "food1-1": {
+   "same": true,
+   "note": "Clear print. 'stock yards' two words without hyphen; '&c.' with full stop and then a semicolon; 'Yar-rellii' is divided at a line end and is one word, italic, inside round brackets, followed by a semicolon. A small dot stands after 'familiar' at the end of the first line, at the edge of the cut-out and outside the line's measure; it looks like a speck, not a full stop.",
+   "words": "At the same time that it is one of the most widely diffused, it is also one of the most tame and familiar of the Australian birds, and consequently a general favourite; it is constantly about the houses, gardens and stock yards of the settlers, often running along the backs and close to the noses of the cattle in order to secure the insects which are roused and attracted by the heat from their nostrils, along the roofs of the buildings, the tops of palings, gates, &c.; constructing its pretty nest beneath the verandah, and even entering the rooms to capture its insect prey; it passes much of its time on the ground, over which it runs and darts with the utmost celerity, and when skirting the stream with tail erect and shaking from side to side, it presents an appearance very similar to that of the English Black and White Wagtail (Motacilla Yarrellii); the movements of the tails of the two birds are, however, very different, that of the European being perpendicular, while that of the Australian is lateral."
+  },
+  "voice1-1": {
+   "same": true,
+   "note": "Clear print.",
+   "words": "Its song, which consists of a few rather loud and shrill notes, is continually poured forth throughout the entire night, especially if it be moonlight."
+  },
+  "habits1-1": {
+   "same": true,
+   "note": "Clear print. 'Seïsura volitans' italic; the two dots over the i of 'Seïsura' are printed. 'zigzag' one word; semicolon after 'duration'.",
+   "words": "Its flight is at times gracefully undulating, at others it consists of a series of sudden zigzag starts, but is always of a very short duration; it never poises itself in the air, like the Seïsura volitans, and never mounts higher than the tops of the trees, appearing to prefer hopping from tree to tree to flying."
+  },
+  "nest1-1": {
+   "same": true,
+   "note": "Clear print; the cut-out goes on with the next sentence, not compared.",
+   "words": "It commences breeding in September and generally rears two or three broods."
+  },
+  "size1-1": {
+   "same": true,
+   "note": "Clear print. 'cup-' stands at a line end and 'shaped' begins the next line, so the print cannot show whether the hyphen belongs to the word; taken as 'cup-shaped'. A small dot at the foot of the line between 'overhanging' and 'water' is lighter than the type and has no room made for it; it looks like a speck, not a comma or full stop. '&c.,' with full stop and comma; semicolons after 'ground' and 'detect it'.",
+   "words": "Its beautiful deep cup-shaped and compact nest is very often built on a branch overhanging water, or on the dead limb of a tree overshadowed by a living branch above it, but the usual and favourite site is the upper side of a fallen branch without the slightest shelter from the sun and rain, at about three or four feet from the ground; the nest itself is constructed of dried grasses, strips of bark, small clumps of grass, roots, &c., all bound and firmly matted together and covered over with cobwebs, the latter material being at times so similar in appearance to the bark of the branch, that the entire nest looks like an excrescence of the wood, consequently it is almost impossible to detect it; it is lined with a finer description of grass, small wiry fibrous roots or feathers."
+  },
+  "nest2-1": {
+   "same": true,
+   "note": "Clear print; 'chestnut-brown' hyphen inside the line; semicolon after 'minute'; lengths are in words in the print as in the words given.",
+   "words": "The eggs are generally three in number, of a dull greenish white, banded round the centre or towards the larger end with blotches and spots of blackish and chestnut-brown, which in some instances are very minute; the medium length of the egg is nine lines and a half by seven lines in breadth."
+  },
+  "nest3-1": {
+   "same": true,
+   "note": "Clear print. Curly apostrophe in 'child's' as in the words; 'cog-wheels' and 'steam-mill' hyphens inside the line; semicolon after 'eggs'. A small dot after 'intruder' in the third line and one below 'compared' look like specks, not printed marks.",
+   "words": "On an intruder approaching the nest, the birds fly about and hover over his head, and will even sit on the same branch on which the nest is placed while the intruder is in the act of robbing it of the eggs; all the time uttering a peculiar cry, which may be compared to the sound of a child’s rattle, or the noise produced by the small cog-wheels of a steam-mill."
+  },
+  "food2-1": {
+   "same": true,
+   "note": "Clear print.",
+   "words": "The stomach is muscular, and the food consists of insects of various kinds."
+  }
+ }
+}

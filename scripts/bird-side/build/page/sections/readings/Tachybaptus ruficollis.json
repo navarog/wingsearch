@@ -1,0 +1,1171 @@
+{
+ "about": "A second reader’s verdict on every line, note, title and name of a page in sections. Each reading is held to the very words read: “key_sha256” is the SHA-256 of the line, then “ ⟵ ”, then the words it rests on joined by “ ¦ ” (sections.reading_key); the generator makes those words anew from the pinned sources and looks the hash up. “rests_on” names where those words stand. The grounds themselves are not kept (they may be sentences of Wikipedia’s); a reader’s note is kept with any row of five words or more of such a sentence cut short. Written by tools/sections_readings.py.",
+ "readings": [
+  {
+   "bird": "Tachybaptus ruficollis",
+   "fact": "lead1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "This bird is an excellent diver and swimmer. It goes after its prey under water: fish, and water animals without a backbone.",
+   "key_sha256": "46f0ed4663253a07df5ebc285f0e8311e39bcad024761734ec89e0da4f8446bc",
+   "note": "The line rests on \"an excellent swimmer […]\"; water animals without a backbone is a plain wording of aquatic invertebrates.",
+   "rests_on": [
+    "wp:Behaviour/p1/s1"
+   ]
+  },
+  {
+   "bird": "Tachybaptus ruficollis",
+   "fact": "lead2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Among the grebes of Europe, Asia and Africa, this one is the smallest.",
+   "key_sha256": "0b068b8f0b9ba2216ed5fbac66cb6c43f86d44ea3768bfe921d822cc2d9f748e",
+   "note": "The line rests on \"the smallest European […]\" and on the bird being \"a member of […]\".",
+   "rests_on": [
+    "wp:lead/p2/s1",
+    "wp:lead/p1/s1"
+   ]
+  },
+  {
+   "bird": "Tachybaptus ruficollis",
+   "fact": "lead3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its genus name, Tachybaptus, joins two words of Ancient Greek: bapto, “to sink under”, and takhus, “fast”.",
+   "key_sha256": "41f942f21b51c62a46fed28ed1f060511f45497ac4ed27ec0744cb2597adf572",
+   "note": "The line rests on \"from Ancient Greek […]\\\"\". The order of the two words is changed, but their meanings are kept.",
+   "rests_on": [
+    "wp:lead/p1/s2",
+    "wp:Taxonomy/p1/s4"
+   ]
+  },
+  {
+   "bird": "Tachybaptus ruficollis",
+   "fact": "len",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "How long: 23–29 cm",
+   "key_sha256": "c6750a39617b738994e180f5670e7f08ff8d7368c1837574014e7e71705e6dac",
+   "note": "The figure matches \"23 to 29 centimetres ... in length\": same span, same unit, and the figure is the length.",
+   "rests_on": [
+    "wp:lead/p2/s1"
+   ]
+  },
+  {
+   "bird": "Tachybaptus ruficollis",
+   "fact": "look1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In summer a grown bird cannot be mistaken. It is mostly dark on top, and its cheeks, neck and flanks are a rich rufous.",
+   "key_sha256": "9271ac30af2cb3f82d91942801b7cbc2511cbce9e36ee470203573e9c1dba89c",
+   "note": "The line rests on \"The adult is […]\". Leaving out the yellow gape is an omission, not a fault.",
+   "rests_on": [
+    "wp:Description/p1/s2"
+   ]
+  },
+  {
+   "bird": "Tachybaptus ruficollis",
+   "fact": "look1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In winter it is easily known: by its size, by buff plumage that is darker on the cap and back, and by a rear end like a “powder puff”.",
+   "key_sha256": "628f2c1c1010f250fd7c2e22f008aa431802ea8652993b3e11296cfedf792eb2",
+   "note": "The line rests on \"In winter, its […]\".",
+   "rests_on": [
+    "wp:Description/p3/s1"
+   ]
+  },
+  {
+   "bird": "Tachybaptus ruficollis",
+   "fact": "look2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A young bird’s bill is yellow with a small tip of black, and its cheeks and the sides of its neck are streaked black and white.",
+   "key_sha256": "af90d4b2efa1378182b42c0898e3a8e50cdae02567d4fc2ab392816c97a6a049",
+   "note": "The line rests on \"Juvenile birds have […]\".",
+   "rests_on": [
+    "wp:Description/p2/s1"
+   ]
+  },
+  {
+   "bird": "Tachybaptus ruficollis",
+   "fact": "look2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The bill darkens as the young bird grows older, and on a grown bird it is black.",
+   "key_sha256": "03f84bb3594fb9eacd676564cecc803da7fbbc1812ab17bf920dfd9297465653",
+   "note": "The line rests on \"This yellow bill […]\".",
+   "rests_on": [
+    "wp:Description/p2/s2"
+   ]
+  },
+  {
+   "bird": "Tachybaptus ruficollis",
+   "fact": "hab1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It breeds on freshwater lakes, in places thick with plants, and in small colonies.",
+   "key_sha256": "b9392f392fdfff92d2b68bd064435fb316e2f6a46337294c067abf7b11858ca3",
+   "note": "The line rests on \"breeds in small […]\". Leaving out the range is an omission, not a fault.",
+   "rests_on": [
+    "wp:Distribution/p1/s1"
+   ]
+  },
+  {
+   "bird": "Tachybaptus ruficollis",
+   "fact": "hab2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Once breeding is over it moves out to more open water. Now and then it even shows up in small bays on the coast.",
+   "key_sha256": "b6174d4fd41ffa17d901feb94e394c690ee5328af5593e9af58d4e25d05dfd39",
+   "note": "The line rests on \"Outside of breeding […]\". \"Now and then\" keeps the hedge \"occasionally\".",
+   "rests_on": [
+    "wp:Distribution/p1/s3"
+   ]
+  },
+  {
+   "bird": "Tachybaptus ruficollis",
+   "fact": "hab2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "An 1899 book says that the freezing of the inland waters drives it to the coast, and that it is noticed more often in winter, when there is less to hide in.",
+   "key_sha256": "4fc7f114d44a9e281b2d2576f090a16ffd0efdae7120886cff1ddec692a36d7c",
+   "note": "The book says this within 'In Scotland it is less plentiful…; it is however more frequently noticed in winter… the freezing of the inland waters drives it to the coast'. The line drops the Scottish frame and can be read as true of the bird everywhere.",
+   "rests_on": [
+    "size1"
+   ]
+  },
+  {
+   "bird": "Tachybaptus ruficollis",
+   "fact": "hab3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1899 book finds it on the reedy streams, lakes and ponds of England.",
+   "key_sha256": "9079e147e7214bbdaef8f010b165f50dca5cd591016dbde4bdf4ffd2857dc30f",
+   "note": "The 1899 book says it 'is resident and generally distributed on the reedy streams, lakes and ponds of England'.",
+   "rests_on": [
+    "nest1"
+   ]
+  },
+  {
+   "bird": "Tachybaptus ruficollis",
+   "fact": "hab3b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In the Highlands of Scotland, the book says, it breeds up to 2,000 feet or even more.",
+   "key_sha256": "949dad355e5d8859b80f7ccaff2d860e69e1b511d88d9e2db80342c347e78c39",
+   "note": "The book says 'In Scotland… it breeds up to an elevation of 2,000 feet or even more in the Highlands'.",
+   "rests_on": [
+    "size1"
+   ]
+  },
+  {
+   "bird": "Tachybaptus ruficollis",
+   "fact": "food1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1899 book says its food is usually small fish, insects and plant matter, and that in winter it often eats sea animals.",
+   "key_sha256": "aeec542b37ea863a1ec9fd73a01fcbd3901f6326108baa9cd6d4e874dce65fd5",
+   "note": "The book says 'The food is usually small fish, insects and vegetable matter, but in winter marine animals are often consumed'. The hedges 'usually' and 'often' are kept.",
+   "rests_on": [
+    "food1"
+   ]
+  },
+  {
+   "bird": "Tachybaptus ruficollis",
+   "fact": "clutch",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Eggs in a clutch: usually 4–7 eggs",
+   "key_sha256": "239b9bc05143481595fa622167b20bd0eddff16a9667a92c31cb227e3e4a9d1f",
+   "note": "The ground says 'Usually four to […]', which matches the number, the span and the hedge.",
+   "rests_on": [
+    "wp:Behaviour/p2/s2"
+   ]
+  },
+  {
+   "bird": "Tachybaptus ruficollis",
+   "fact": "nest1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Like every grebe it nests at the edge of the water: it is a poor walker, because its legs sit very far back.",
+   "key_sha256": "5eb64d12a058e2b4bfbe1333f1ac5c7700269049a49995e4d25d4b689fa0eaa0",
+   "note": "The ground says 'Like all grebes […]'. The line adds nothing to this.",
+   "rests_on": [
+    "wp:Behaviour/p2/s1"
+   ]
+  },
+  {
+   "bird": "Tachybaptus ruficollis",
+   "fact": "nest1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1899 book calls the nest somewhat large for the size of the bird. It is made of water plants or shrubs, and moored to them.",
+   "key_sha256": "9129bec0e6db011ef7e9de44e49e0da59e14ef09aec5d143f6ad9ce13b499509",
+   "note": "The book says the nest is 'somewhat large for the size of the bird' and 'composed of and moored to aquatic plants, or shrubs'.",
+   "rests_on": [
+    "nest2"
+   ]
+  },
+  {
+   "bird": "Tachybaptus ruficollis",
+   "fact": "eggs1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A grown bird that leaves its nest usually takes care that weeds cover the eggs. Predators are then less likely to detect it.",
+   "key_sha256": "267a15d8836e998fc8d4d614630c4d8ca5b380f3176ceb0c234b41c8b5852dfc",
+   "note": "The grounds say the adult 'usually takes care […]' and that 'This makes it […]'. The hedge is kept.",
+   "rests_on": [
+    "wp:Behaviour/p2/s3",
+    "wp:Behaviour/p2/s4"
+   ]
+  },
+  {
+   "bird": "Tachybaptus ruficollis",
+   "fact": "eggs1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1899 book says the sitting bird plucks the weeds with its bill, astonishingly fast.",
+   "key_sha256": "4cd7b16d4f51417bcbfa871800876ef9607d3d951015fe28d80a950f220c6991",
+   "note": "The book says the sitting bird covers them 'with weeds, which are plucked by the bill with astonishing rapidity'.",
+   "rests_on": [
+    "nest3"
+   ]
+  },
+  {
+   "bird": "Tachybaptus ruficollis",
+   "fact": "eggs2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The eggs are rather pointed at both ends, an 1899 book says. They are laid between April and August, and there are often two clutches in a season.",
+   "key_sha256": "3b055fe93cb0f1ca1a78309125a45e75d0e6bade64556e75d60ea49362bd8317",
+   "note": "The book says the eggs are 'rather pointed at both ends', 'deposited between April and August', with 'two clutches being often produced in the season'.",
+   "rests_on": [
+    "nest2"
+   ]
+  },
+  {
+   "bird": "Tachybaptus ruficollis",
+   "fact": "eggs2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The rainy season is its breeding time in India.",
+   "key_sha256": "ebf597f51ec6253f3e62bb8df20f8391213903222ceeb0b7484b84130e14752a",
+   "note": "The line restates \"In India, the […].\"",
+   "rests_on": [
+    "wp:Behaviour/p2/s6"
+   ]
+  },
+  {
+   "bird": "Tachybaptus ruficollis",
+   "fact": "beh1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It hides skilfully, using the plants around it as cover.",
+   "key_sha256": "a3e1083e27f77eba14c6f5228eb74d83b97cd840b5741f23aa7bd162ad5bda65",
+   "note": "\"It uses the […]\" carries the line.",
+   "rests_on": [
+    "wp:Behaviour/p1/s2"
+   ]
+  },
+  {
+   "bird": "Tachybaptus ruficollis",
+   "fact": "voice1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its breeding call is a trill, and it sounds like the whinny of a horse. One bird may give it alone, or two as a duet.",
+   "key_sha256": "11c7859a431f62da6cafe78ab8d522cb60af103d3b26b86d1e2a38c97006b8a8",
+   "note": "\"breeding call, given […]\" carries the trill, the whinny and the duet.",
+   "rests_on": [
+    "wp:Description/p3/s2"
+   ]
+  },
+  {
+   "bird": "Tachybaptus ruficollis",
+   "fact": "voice1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1899 book writes the note of the old bird as “whit, whit”.",
+   "key_sha256": "d3e36cf11882821249502a665c50cf16aaab5de37475df63bc9a67460de109d0",
+   "note": "\"The note of the old bird is a whit, whit\" stands in Saunders's 1899 Illustrated Manual of British Birds, a book of that year.",
+   "rests_on": [
+    "voice1"
+   ]
+  },
+  {
+   "bird": "Tachybaptus ruficollis",
+   "fact": "which",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "England, Scotland, Ireland with Northern Ireland, and Northern Africa are each filled whole, and Norway as its main part, though the book says less of some of them. The rest of the Continent, temperate Asia and Japan, which the book names too, are not drawn.",
+   "key_sha256": "6658b3c8c92c27525d8692dd8c579ba9999740dd57a6f5fbe54d54dd3501646f",
+   "note": "The legend fills England, Scotland, Ireland and Northern Ireland, Northern Africa and Norway (main part), and lists \"the rest of the Continent\" and \"temperate Asia as far east as Japan\" as named but not drawn. The line leaves out India, which is filled from Wikipedia; leaving it out is no fault.",
+   "rests_on": [
+    "nest1",
+    "size1",
+    "range1",
+    "range2",
+    "range3",
+    "range4"
+   ]
+  },
+  {
+   "bird": "Tachybaptus ruficollis",
+   "fact": "rng1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It breeds across Europe, in most of Africa, and over much of Asia, down as far as New Guinea.",
+   "key_sha256": "86ff06efc3e3668168e79544d1389c18964e697ff5cbbef11a1e97b728a369dd",
+   "note": "\"across Europe, much […]\" carries the line, with its hedges kept.",
+   "rests_on": [
+    "wp:Distribution/p1/s1"
+   ]
+  },
+  {
+   "bird": "Tachybaptus ruficollis",
+   "fact": "rng1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "For the winter most of the birds shift to more open water or to the coast. The species is a migrant only where the waters of its range freeze.",
+   "key_sha256": "9aab7e1016981f1440310394e0471352575e003724e6543b96d5a3820d7c1374",
+   "note": "\"Most birds move […]\" carries the line, with \"most\" kept.",
+   "rests_on": [
+    "wp:Distribution/p1/s2"
+   ]
+  },
+  {
+   "bird": "Tachybaptus ruficollis",
+   "fact": "rng2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1899 book calls it resident in the south of the Continent, in temperate Asia as far east as Japan, and in North Africa.",
+   "key_sha256": "5b258a67e61c3e3f230a9f3d2e306d805c9567c495a72e5db54a56455ba60333",
+   "note": "\"is resident in the south; as it is in temperate Asia as far east as Japan, and also in North Africa\" (Saunders, 1899) carries the line.",
+   "rests_on": [
+    "range3"
+   ]
+  },
+  {
+   "bird": "Tachybaptus ruficollis",
+   "fact": "rng2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In Norway, the book says, its range seldom reaches beyond latitude 62°. It was seldom met with in the Færoes and had not yet been recorded from Iceland.",
+   "key_sha256": "b434b27265621d9d98b2fac36b829cfc2ba4574430ce77b1a3c2dfed1b1c31e7",
+   "note": "\"seldom met with in the Færoes and has not yet been recorded from Iceland; while in Norway its range seldom extends beyond lat. 62°\" carries the line. The past tense fits a book of 1899.",
+   "rests_on": [
+    "range2"
+   ]
+  },
+  {
+   "bird": "Tachybaptus ruficollis",
+   "fact": "con1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1899 book called it common in Ireland, where it bred in every county, and less plentiful in Scotland.",
+   "key_sha256": "2fbd1937e11542d705d738ab1d0cffb240d3862de669cf40c6c381008eeae21b",
+   "note": "\"In Ireland it is common, and breeds in every county\" and \"In Scotland it is less plentiful\" (Saunders, 1899) carry the line.",
+   "rests_on": [
+    "range1",
+    "size1"
+   ]
+  },
+  {
+   "bird": "Tachybaptus ruficollis",
+   "fact": "con1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In England, the book says, it was resident and generally distributed.",
+   "key_sha256": "9343e6ac33225de25ccf1a733a8b76aab8f14b46e25359418b7207f6bd54e021",
+   "note": "Saunders says it \"is resident and generally distributed on the reedy streams, lakes and ponds of England\". The line only leaves out the kinds of water.",
+   "rests_on": [
+    "nest1"
+   ]
+  },
+  {
+   "bird": "Tachybaptus ruficollis",
+   "fact": "ff1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Soon after hatching the young can swim, and they leave the nest. Often a chick rides on the back of a grown bird that is swimming.",
+   "key_sha256": "548a63b66d1049830a89474eef0176b254a57eb4f73dbd81ed196510381e3135",
+   "note": "\"The young leave […]\". The hedge \"often\" is kept.",
+   "rests_on": [
+    "wp:Behaviour/p2/s5"
+   ]
+  },
+  {
+   "bird": "Tachybaptus ruficollis",
+   "fact": "ff2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1899 book says it could even be found nesting on some of London’s ornamental waters, notably in St. James’s Park.",
+   "key_sha256": "7eddf43f12654089a33f576cb140244b0e88c523ecfbb577f8f2d53720df170e",
+   "note": "The book's \"it may even be found nesting on some of the ornamental waters of London, notably in St. James’s Park\" is rendered with \"could\", which keeps the hedge. The 1899 date matches the citation.",
+   "rests_on": [
+    "nest1"
+   ]
+  },
+  {
+   "bird": "Tachybaptus ruficollis",
+   "fact": "ff3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its ten subspecies do not all have the same eye colour: it goes from dark in the west to light in the east, and to red in the south-east.",
+   "key_sha256": "f775e4be8a137bfb758eb09fc5b06676e10619e2b54039494a729e98e8ab4097",
+   "note": "\"Ten subspecies... separated principally by […]\". The line matches this.",
+   "rests_on": [
+    "wp:Subspecies/p1/s1"
+   ]
+  },
+  {
+   "bird": "Tachybaptus ruficollis",
+   "fact": "nam1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Another name for it is the dabchick. An 1899 book says it was familiarly known by that name.",
+   "key_sha256": "b17ecb02c4f6ada9812e42832a1bc35d554bb34b459cebedb63b922a653735eb",
+   "note": "The article says \"also known as […]\", and the 1899 book says \"familiarly known as the Dabchick\".",
+   "rests_on": [
+    "wp:lead/p1/s1",
+    "nest1"
+   ]
+  },
+  {
+   "bird": "Tachybaptus ruficollis",
+   "fact": "nam2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The second word of its scientific name, ruficollis, means “red-necked”. It joins the Latin rufus, “red”, to the Modern Latin -collis, “-necked”, which comes from the Latin collum, “neck”.",
+   "key_sha256": "91d87515cb96155ca9c542e4a1d74149f2f9d08aa9bc103c144a9770162b0af4",
+   "note": "\"The specific ruficollis […]\"\", and the epithet is \"meaning \"red-necked\"\".",
+   "rests_on": [
+    "wp:lead/p1/s1",
+    "wp:lead/p1/s3",
+    "wp:Taxonomy/p1/s3"
+   ]
+  },
+  {
+   "bird": "Tachybaptus ruficollis",
+   "fact": "nam3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Peter Simon Pallas, a German naturalist, described it formally in 1764, in a sales catalogue. He gave it the name Colymbus ruficollis.",
+   "key_sha256": "d4d5f5f5a9a755a20ccc2d03aa8323b6da06aa30328f6d4ef2e866c986760980",
+   "note": "\"formally described in […]\".",
+   "rests_on": [
+    "wp:Taxonomy/p1/s1"
+   ]
+  },
+  {
+   "bird": "Tachybaptus ruficollis",
+   "fact": "nam4",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1899 book calls it the Little Grebe too, but gives it another scientific name: Podicipes fluviátilis.",
+   "key_sha256": "e459c7064513737946dfd692ee428c42379e8a44e7b107703719a30ad0fcf6f0",
+   "note": "The 1899 book heads its account \"THE LITTLE GREBE. Podicipes fluviátilis (Tunstall)\", which differs from the article's Tachybaptus ruficollis.",
+   "rests_on": [
+    "H:s",
+    "wp:lead/p1/s1"
+   ]
+  },
+  {
+   "bird": "Tachybaptus ruficollis",
+   "fact": "nf-weight",
+   "kind": "none",
+   "round": "601",
+   "verdict": "true",
+   "line": "Looked for, and not found: the weight of a grown bird. Read for it: Wikipedia, “Little grebe”, the revision of 11 July 2026: no sentence, list, table or caption gives a weight. Wikidata, item Q25421, as it stood on 28 November 2026: one mass, 13.7 gram, marked “birth weight”; none of a grown bird. Saunders, 1899, pp. 725–726, the passages held for this bird: none.",
+   "key_sha256": "2f57e14b8279ebfd153a0d1af6c2fa85b26b841ae9dc1cd8f03813ca1001c629",
+   "note": "No sentence, table row, caption or box entry of the article gives a weight. Wikidata's only mass, 13.7 gram, is marked \"birth weight\", and the book passages give only length and wing."
+  },
+  {
+   "bird": "Tachybaptus ruficollis",
+   "fact": "note-1",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The wing is an 1899 book’s measure. In the book’s own units it is nearly 4 inches.",
+   "key_sha256": "917dbcba35d99949672f1e9425abdfb43e4370720c9511b3adf5f14f29f9136f",
+   "note": "The book gives \"wing nearly 4 in.\", and 4 in is about 10.16 cm, matching the page's \"nearly 10.2 cm\" with the hedge \"nearly\" kept.",
+   "rests_on": [
+    "wp:lead/p2/s1",
+    "wd:P2050",
+    "number1"
+   ]
+  },
+  {
+   "bird": "Tachybaptus ruficollis",
+   "fact": "note-2",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "A beetle stands for “insects”, which is an 1899 book’s word.",
+   "key_sha256": "032dfba8dbf9cb71bd4d337335202adf261236bc58342b06eef6f4151789903a",
+   "note": "The 1899 book says the food is \"usually small fish, insects and vegetable matter\". The picture under \"insects\" is a scarab beetle, judged a stand-in for the word.",
+   "rests_on": [
+    "food1"
+   ]
+  },
+  {
+   "bird": "Tachybaptus ruficollis",
+   "fact": "note-3",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “the ornamental waters of London, notably in St. James’s Park”, and the map does not draw it: a city and a park in it; no area of the map’s set has either name.",
+   "key_sha256": "c872ff9efc449e60b2075a0ea041908f7b9469806ae17fafb349801accaab1e5",
+   "note": "The book says it \"may even be found nesting on some of the ornamental waters of London, notably in St. James's Park\". These are a city and a park, and the map does not draw them.",
+   "rests_on": [
+    "nest1"
+   ]
+  },
+  {
+   "bird": "Tachybaptus ruficollis",
+   "fact": "note-4",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “northward to the Shetlands, and westward it nests in the Outer Hebrides, while it breeds up to an elevation of 2,000 feet or even more in the Highlands”, and the map does not draw it: no area of the map’s set has any of these three names, and the first is given as a limit (“northward to”).",
+   "key_sha256": "d8ac74925021fc4f97db3e076fafb2c5a42bdd752b8fbe0ffb87e87fced8caa4",
+   "note": "The book says \"found northward to the Shetlands\", which is a limit, and names \"the Outer Hebrides\" and \"the Highlands\". All three are islands or parts of Scotland, not areas of the map's set.",
+   "rests_on": [
+    "size1"
+   ]
+  },
+  {
+   "bird": "Tachybaptus ruficollis",
+   "fact": "note-5",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “seldom met with in the Færoes and has not yet been recorded from Iceland”, and the map does not draw it: the book has not found the bird in Iceland, and of the Færoes it says only that the bird is seldom met with there, which this page reads as a bird that strays there.",
+   "key_sha256": "a8c8e71eb0dce5b72ee07058a2172c6a8efd8cef2cf7f0d9242b7beda5c8c89f",
+   "note": "The book says \"seldom met with in the Færoes and has not yet been recorded from Iceland\". The line marks the straggler reading of the Færoes as the page's own reading.",
+   "rests_on": [
+    "range2"
+   ]
+  },
+  {
+   "bird": "Tachybaptus ruficollis",
+   "fact": "note-6",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “On both sides of the Baltic it is rare, even in summer; but it is of tolerably general distribution over the rest of the Continent, and is resident in the south; as it is in temperate Asia as far east as Japan”, and the map does not draw it: the two sides of a sea, the rest of a mainland and its south, and a part of Asia told by its climate: no area of the map’s set has any of these names; Japan is named only as the far end eastward (“as far east as”).",
+   "key_sha256": "6a8608ee7fd0515906881bfb191e57f92a104fc5d019cd8141e90232ed01cf90",
+   "note": "The book says \"On both sides of the Baltic … the rest of the Continent … resident in the south … temperate Asia as far east as Japan\". These are a sea's sides, a mainland and a climate zone, and Japan is given only as the eastward limit.",
+   "rests_on": [
+    "range3"
+   ]
+  },
+  {
+   "bird": "Tachybaptus ruficollis",
+   "fact": "note-7",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “South Africa, Madagascar, Southern Asia, the Malay archipelago, Northern Australia, New Zealand, and North America”, and the map does not draw it: the book puts very closely allied forms in these lands, which stand for the bird there; it does not say the bird itself is found in them.",
+   "key_sha256": "0b611fbb994a120501e50bb6741dd87fbb5dd5bf049e32db4ea664ce50508fca",
+   "note": "The book says \"Very closely-allied forms are its representatives in South Africa, Madagascar…\". That speaks of allied forms, not the bird itself.",
+   "rests_on": [
+    "range4"
+   ]
+  },
+  {
+   "bird": "Tachybaptus ruficollis",
+   "fact": "note-8",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The map is filled from a book of 1899, but for India, which a sentence of Wikipedia’s adds. England, Scotland and Ireland are each filled whole, and Norway as its main part, though the book says less: fewer birds in Scotland, and in Norway a range that seldom passes latitude 62°. Northern Africa is filled whole for the book’s “North Africa”. Left plain, though lines of this page name them: Europe, Asia and Africa as whole continents, New Guinea, the south of the Continent, temperate Asia, Japan, the Færoes and Iceland.",
+   "key_sha256": "7468239183c06c1db2b389cb4dd890e4e5fb1297bf244738229179f0edcf59b1",
+   "note": "The map statement agrees with the note: Lives: Scotland, Norway (main part); Breeds: Ireland, Northern Ireland, India; All year: England, Northern Africa. India rests on the Wikipedia sentence \"In India, the […]\", and \"less plentiful\" and \"seldom extends beyond lat. 62°\" match the note's reservations.",
+   "rests_on": [
+    "nest1",
+    "size1",
+    "range1",
+    "range2",
+    "range3",
+    "wp:Behaviour/p2/s6",
+    "range2",
+    "range3",
+    "wp:lead/p2/s1",
+    "wp:lead/p1/s1",
+    "wp:Distribution/p1/s1",
+    "range3",
+    "range2"
+   ]
+  },
+  {
+   "bird": "Tachybaptus ruficollis",
+   "fact": "map-1",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “England” (a subunit of the map’s set) is filled whole and listed under “All year”, for these words of the book: “resident and generally distributed on the reedy streams, lakes and ponds of England”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "9e9514dc9ac8421680b080c76f9bcdc5ec5372501ba39ccb9b0eeefe3a6a6cfd",
+   "note": "The book says the bird \"is resident and generally distributed on the reedy streams, lakes and ponds of England\". \"Resident\" carries All year.",
+   "rests_on": [
+    "nest1"
+   ]
+  },
+  {
+   "bird": "Tachybaptus ruficollis",
+   "fact": "map-2",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Scotland” (a subunit of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “In Scotland it is less plentiful”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "1ed74a1676a173d95b6e3c00ebd68f37c99e8310225b83f2f21fcae4327a887d",
+   "note": "The book says \"In Scotland it is less plentiful, though found…\". The bird is found there, which carries Lives.",
+   "rests_on": [
+    "size1"
+   ]
+  },
+  {
+   "bird": "Tachybaptus ruficollis",
+   "fact": "map-3",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Ireland” (a country of the map’s set) is filled whole and listed under “Breeds”, for these words of the book: “In Ireland it is common, and breeds in every county”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "ca6d8d390e959603e24e108ae06fd3b5be48108e1bfdc58e9793ee3ad1a09c87",
+   "note": "The book says \"In Ireland it is common, and breeds in every county\". The book's Ireland is the whole island, so it covers the country Ireland as given and carries Breeds.",
+   "rests_on": [
+    "range1"
+   ]
+  },
+  {
+   "bird": "Tachybaptus ruficollis",
+   "fact": "map-4",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Northern Ireland” (a subunit of the map’s set) is filled whole and listed under “Breeds”, for these words of the book: “In Ireland it is common, and breeds in every county”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "325c2e227f1d5740baca95dea48b48b5e1e0c978a11907a3a447c9c545a03444",
+   "note": "\"In Ireland it is common, and breeds in every county\": in 1899 Ireland was the whole island, so its counties include those now in Northern Ireland, and the book says the bird breeds there. The book names the larger land, not Northern Ireland itself.",
+   "rests_on": [
+    "range1"
+   ]
+  },
+  {
+   "bird": "Tachybaptus ruficollis",
+   "fact": "map-5",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Norway (main part)” (a subunit of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “in Norway its range seldom extends beyond lat. 62°”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "5322bf82e70614dab3ac3cb7a91e9d15d2f712d79ec825c2f5b558a3455cbd08",
+   "note": "\"in Norway its range seldom extends beyond lat. 62°\" says the bird is found in Norway, south of that latitude. The book means only part of the area, which the rule allows.",
+   "rests_on": [
+    "range2"
+   ]
+  },
+  {
+   "bird": "Tachybaptus ruficollis",
+   "fact": "map-6",
+   "kind": "map",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "On the map the area “Northern Africa” (a subregion of the map’s set; it holds: Algeria, Egypt, Libya, Morocco, Western Sahara, Sudan, Tunisia) is filled whole and listed under “All year”, for these words of the book: “also in North Africa”. The legend’s word rests on: “is resident in the south; as it is in temperate Asia as far east as Japan, and also in North Africa”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "9dda57e2e05b77c5b0d755bbbe233e9bde04ddaad91e28b31a655dd6c0e0bafe",
+   "note": "\"is resident in the south; as it is ... also in North Africa\" does carry 'All year' for North Africa. It is unclear whether the book's \"North Africa\" covers every land the area holds, such as Sudan or Western Sahara.",
+   "rests_on": [
+    "range3"
+   ]
+  },
+  {
+   "bird": "Tachybaptus ruficollis",
+   "fact": "map-7",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “India” is filled and listed under “Breeds”, for these words of Wikipedia’s: “India”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "05ae95ca785d28169f74017ee87857d836c4fc9e844fa42766547ffe30e78a4e",
+   "note": "\"In India, the […]\" says the bird breeds in India, with no hedge.",
+   "rests_on": [
+    "wp:Behaviour/p2/s6"
+   ]
+  },
+  {
+   "bird": "Tachybaptus ruficollis",
+   "fact": "label-1",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "The little diver",
+   "key_sha256": "3855dbfecdefd0edf4a211e9818a8716f422ca172f95b25c5782ac300f49d24a",
+   "note": "The grounds say it is \"an excellent […]\", so \"The little diver\" claims nothing beyond them.",
+   "rests_on": [
+    "wp:Behaviour/p1/s1",
+    "wp:lead/p2/s1",
+    "wp:lead/p1/s1",
+    "wp:lead/p1/s2",
+    "wp:Taxonomy/p1/s4"
+   ]
+  },
+  {
+   "bird": "Tachybaptus ruficollis",
+   "fact": "label-2",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1899 book says:",
+   "key_sha256": "e9b0930d07378a7b44ed8fea06eaef4147dbe0ecd5fbca2165d0f639fb34dd99",
+   "note": "The quoted line \"Length 9·5; wing nearly 4 in.\" is from Saunders, An Illustrated Manual of British Birds, 1899, which is a book of 1899.",
+   "rests_on": [
+    "size2"
+   ]
+  },
+  {
+   "bird": "Tachybaptus ruficollis",
+   "fact": "label-3",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wings spread",
+   "key_sha256": "07a707599e3196789c6de419458fd7f23b468ce8b27cad43659413656456544f",
+   "note": "Wikidata gives \"wingspan: 42 centimetre\", and \"Wings spread\" is a plain word for wingspan.",
+   "rests_on": [
+    "wd:P2050"
+   ]
+  },
+  {
+   "bird": "Tachybaptus ruficollis",
+   "fact": "label-4",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wikidata’s figure.",
+   "key_sha256": "2ca677318f5dcdc697d33f5600151604c62464192e9adb954f96edd63bfccac9",
+   "note": "The 42 cm figure is Wikidata's: \"Wikidata's item of the bird (Q25421) says: wingspan: 42 centimetre\".",
+   "rests_on": [
+    "wd:P2050"
+   ]
+  },
+  {
+   "bird": "Tachybaptus ruficollis",
+   "fact": "label-5",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its length",
+   "key_sha256": "8c2150a10c8b2f495801fce9cd5d3221d58f6f2ddc9b172b3575a2d317560019",
+   "note": "\"At 23 to […] ... in length\" matches the row name \"Its length\" and the figure 23–29 cm.",
+   "rests_on": [
+    "wp:lead/p2/s1"
+   ]
+  },
+  {
+   "bird": "Tachybaptus ruficollis",
+   "fact": "label-6",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its wings, spread",
+   "key_sha256": "a75eda2804b3b78da23467ffc6616d1033455d68620cd7c68eb31fe635e7be3d",
+   "note": "Wikidata's \"wingspan: 42 centimetre\" matches the row name \"Its wings, spread\" and the figure 42 cm.",
+   "rests_on": [
+    "wd:P2050"
+   ]
+  },
+  {
+   "bird": "Tachybaptus ruficollis",
+   "fact": "label-7",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its wing, in an 1899 book",
+   "key_sha256": "9fd3f0c63f401b053cde117f65fb206f0cff6c64843f3914e150a97c8ca91784",
+   "note": "Saunders 1899, p. 726 says \"wing nearly 4 in.\", which the row gives as nearly 10.2 cm. The row names the wing and the book's year correctly.",
+   "rests_on": [
+    "number1"
+   ]
+  },
+  {
+   "bird": "Tachybaptus ruficollis",
+   "fact": "label-8",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Size and look",
+   "key_sha256": "1ed7b4490809fd04c9fb7e9f9dbff797c7367482160e3989966561c37612de11",
+   "note": "Under the title stand figures of length, wingspan and wing, and lines on summer, winter and juvenile plumage and the bill. All of these are size and look.",
+   "rests_on": [
+    "wp:lead/p2/s1",
+    "size2",
+    "wd:P2050",
+    "number1",
+    "wp:Description/p1/s2",
+    "wp:Description/p3/s1",
+    "wp:Description/p2/s1",
+    "wp:Description/p2/s2"
+   ]
+  },
+  {
+   "bird": "Tachybaptus ruficollis",
+   "fact": "label-9",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1899 book says:",
+   "key_sha256": "8a99945f530c9a1c108e933968e966d86b74da10a0a89169d7be1d87636013ba",
+   "note": "The quotation \"from 4–6 eggs\" is from Saunders, An Illustrated Manual of British Birds, 1899, p. 725, so \"An 1899 book\" is right.",
+   "rests_on": [
+    "nest2"
+   ]
+  },
+  {
+   "bird": "Tachybaptus ruficollis",
+   "fact": "label-10",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Days the eggs are sat on",
+   "key_sha256": "7a5b6260721aa5aafa48fd59b024d137754078939d40815f29abdc154dfe572d",
+   "note": "Wikidata's \"egg incubation period: 20 day\" is the time the eggs are sat on.",
+   "rests_on": [
+    "wd:P7770"
+   ]
+  },
+  {
+   "bird": "Tachybaptus ruficollis",
+   "fact": "label-11",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wikidata’s figure.",
+   "key_sha256": "55715c80c8e2b4e474b1531e356f44cbdfbd8cbe0e89d74d09e085ac5d360225",
+   "note": "The 20 days come from Wikidata's item Q25421, \"egg incubation period: 20 day\".",
+   "rests_on": [
+    "wd:P7770"
+   ]
+  },
+  {
+   "bird": "Tachybaptus ruficollis",
+   "fact": "label-12",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the game card, the nest is:",
+   "key_sha256": "248b79cfcb03da0417a0a9ea502bf026f058f41350eb4da703d7f8016e7621a5",
+   "note": "The game card prints \"nest: wild\", and the label only introduces it.",
+   "rests_on": [
+    "card:nest"
+   ]
+  },
+  {
+   "bird": "Tachybaptus ruficollis",
+   "fact": "label-13",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its breeding call, as Wikipedia writes it",
+   "key_sha256": "a7533e512cb51dd30eb03efb4b8e1f4d9a4eee6d650c56d1f58267c3fe55e4d1",
+   "note": "The article's sentence names \"The little grebe's […]\" as \"weet-weet-weet […]\".",
+   "rests_on": [
+    "wp:Description/p3/s2"
+   ]
+  },
+  {
+   "bird": "Tachybaptus ruficollis",
+   "fact": "label-14",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Behaviour and voice",
+   "key_sha256": "366f281ecfc5066cf522dbb61addb8507dcdc1e9581238b57c0b035c58f4550e",
+   "note": "Under the title stand hiding in vegetation (\"uses the vegetation […]\"), the breeding call, and the 1899 note \"whit, whit\". These are behaviour and voice.",
+   "rests_on": [
+    "wp:Behaviour/p1/s2",
+    "wp:Description/p3/s2",
+    "wp:Description/p3/s2",
+    "voice1"
+   ]
+  },
+  {
+   "bird": "Tachybaptus ruficollis",
+   "fact": "hab2b",
+   "kind": "say",
+   "round": "602",
+   "verdict": "true",
+   "line": "In Scotland, an 1899 book says, it is noticed more often in winter: there is less to hide in then, and the freezing of the inland waters drives it to the coast.",
+   "key_sha256": "34d28cba7abc278da6cf3743d50e1efc9016b1603a353a1502c2b65609d25c5d",
+   "note": "The 1899 book says of Scotland that it is \"more frequently noticed in winter, when there is less chance of concealment and the freezing of the inland waters drives it to the coast\". The line keeps this, its kind of source and its year.",
+   "rests_on": [
+    "size1"
+   ]
+  },
+  {
+   "bird": "Tachybaptus ruficollis",
+   "fact": "which",
+   "kind": "say",
+   "round": "602",
+   "verdict": "true",
+   "line": "England, Scotland and Ireland with Northern Ireland are each filled whole, and Norway as its main part, though the book says less of some of them. The rest of the Continent, temperate Asia, Japan and North Africa, which the book names too, are not drawn.",
+   "key_sha256": "eb88c38bd7bab460e15b294a4a2335fea82d030d9c10a19745a13ddfd8bf4566",
+   "note": "The legend fills England, Scotland, Ireland with Northern Ireland, and Norway (main part). The book says less of some of them: Scotland \"less plentiful\", Norway \"seldom extends beyond lat. 62°\". The rest of the Continent, temperate Asia, Japan and North Africa stand under \"Named in the book, not drawn\".",
+   "rests_on": [
+    "nest1",
+    "size1",
+    "range1",
+    "range2",
+    "range3",
+    "range4"
+   ]
+  },
+  {
+   "bird": "Tachybaptus ruficollis",
+   "fact": "note-6",
+   "kind": "note",
+   "round": "602",
+   "verdict": "true",
+   "line": "The book names “On both sides of the Baltic it is rare, even in summer; but it is of tolerably general distribution over the rest of the Continent, and is resident in the south; as it is in temperate Asia as far east as Japan, and also in North Africa”, and the map does not draw it: the two sides of a sea, the rest of a mainland and its south, a part of Asia told by its climate and a part of Africa told by a direction: the book does not name the lands it means by them; Japan is named only as the far end eastward (“as far east as”).",
+   "key_sha256": "545a53407d6b5c8d18830add3f728fb6e5f2271faaa7b7e138726cdfb755d0bb",
+   "note": "The book speaks of \"both sides of the Baltic\", \"the rest of the Continent\", \"the south\", \"temperate Asia as far east as Japan\" and \"North Africa\", and it names no lands by them. Japan is indeed given in the words \"as far east as\".",
+   "rests_on": [
+    "range3"
+   ]
+  },
+  {
+   "bird": "Tachybaptus ruficollis",
+   "fact": "note-8",
+   "kind": "note",
+   "round": "602",
+   "verdict": "true",
+   "line": "The map is filled from a book of 1899, but for India, which a sentence of Wikipedia’s adds. England, Scotland and Ireland are each filled whole, and Norway as its main part, though the book says less: fewer birds in Scotland, and in Norway a range that seldom passes latitude 62°. Left plain, though lines of this page name them: Europe, Asia and Africa as whole continents, New Guinea, the south of the Continent, temperate Asia, Japan, North Africa, the Færoes and Iceland.",
+   "key_sha256": "5272a2002315c6fba7b65fed3d343c39f191d03aefe74b91023f204cf1ad149a",
+   "note": "The fills come from the 1899 book, and India comes from Wikipedia's \"In India, the […]\". The book's limits are \"less plentiful\" for Scotland and \"seldom extends beyond lat. 62°\" for Norway. Each area named as left plain stands in a line on the page and is not drawn.",
+   "rests_on": [
+    "nest1",
+    "size1",
+    "range1",
+    "range2",
+    "wp:Behaviour/p2/s6",
+    "range2",
+    "range3",
+    "wp:lead/p2/s1",
+    "wp:lead/p1/s1",
+    "wp:Distribution/p1/s1",
+    "range3",
+    "range2"
+   ]
+  },
+  {
+   "bird": "Tachybaptus ruficollis",
+   "fact": "hab1b",
+   "kind": "say",
+   "round": "603",
+   "verdict": "true",
+   "line": "Over most of its range, open stretches of water are where it is commonly found.",
+   "key_sha256": "27978e180d53cc4623d418e9fbd8bf086ad52727cbb738632c6d96170a7f5cf8",
+   "note": "The ground says \"commonly found in […]\". The line keeps both the hedge \"commonly\" and the span \"most of its range\".",
+   "rests_on": [
+    "wp:lead/p2/s2"
+   ]
+  },
+  {
+   "bird": "Tachybaptus ruficollis",
+   "fact": "hab3",
+   "kind": "say",
+   "round": "603",
+   "verdict": "true",
+   "line": "In the Highlands of Scotland, an 1899 book says, it breeds up to 2,000 feet or even more.",
+   "key_sha256": "45fbf72b7e9790bf989a3ff25d33e294a64fb1e22649f0d79c94ff8520ca99a9",
+   "note": "The 1899 book (Saunders) says \"it breeds up to an elevation of 2,000 feet or even more in the Highlands\", in its paragraph on Scotland. The line matches the place, figure, hedge and year.",
+   "rests_on": [
+    "size1"
+   ]
+  },
+  {
+   "bird": "Tachybaptus ruficollis",
+   "fact": "con1b",
+   "kind": "say",
+   "round": "603",
+   "verdict": "true",
+   "line": "On both sides of the Baltic, the book says, it was rare, even in summer.",
+   "key_sha256": "0c7c16b70a35a5542ebbfd1cbf63395e70da82e559297e20f9f1595f8b4c3448",
+   "note": "The book says \"On both sides of the Baltic it is rare, even in summer\". Putting this in the past tense for an 1899 book adds nothing.",
+   "rests_on": [
+    "range3"
+   ]
+  },
+  {
+   "bird": "Tachybaptus ruficollis",
+   "fact": "note-8",
+   "kind": "note",
+   "round": "603",
+   "verdict": "true",
+   "line": "The map is filled from a book of 1899, but for India, which a sentence of Wikipedia’s adds. England, Scotland and Ireland are each filled whole, and Norway as its main part, though the book says less: fewer birds in Scotland, and in Norway a range that seldom passes latitude 62°. Left plain, though lines of this page name them: Europe, Asia and Africa as whole continents, New Guinea, the south of the Continent, temperate Asia, Japan, North Africa, the two sides of the Baltic, the Færoes and Iceland.",
+   "key_sha256": "7d40134db219470606805a9fc656f88b52924cfb8d696d2a5faf7a16b50cfd44",
+   "note": "The map fills Scotland and Norway (main part) as Lives, Ireland, Northern Ireland and India as Breeds, and England as All year. India rests on the Wikipedia sentence; the rest rests on the book's \"less plentiful\", \"breeds in every county\", \"seldom extends beyond lat. 62°\" and \"resident\". The places the note lists as left plain all stand in the map's \"Named in the book, not drawn\" list or in Wikipedia's continental lines.",
+   "rests_on": [
+    "range3",
+    "nest1",
+    "size1",
+    "range1",
+    "range2",
+    "wp:Behaviour/p2/s6",
+    "range2",
+    "range3",
+    "wp:lead/p2/s1",
+    "wp:lead/p1/s1",
+    "wp:Distribution/p1/s1",
+    "range3",
+    "range2"
+   ]
+  },
+  {
+   "bird": "Tachybaptus ruficollis",
+   "fact": "label-13",
+   "kind": "label",
+   "round": "603",
+   "verdict": "true",
+   "line": "One way Wikipedia writes its breeding call",
+   "key_sha256": "eef24bcac6fc5f81a5bbbc5f93de1d8f3993394a9655d13d675abf9acf8d716e",
+   "note": "It stands over \"weet-weet-weet\", which Wikipedia gives as one of two renderings (\"weet-weet-weet […]\") of the breeding call, so \"One way\" is right.",
+   "rests_on": [
+    "wp:Description/p3/s2"
+   ]
+  },
+  {
+   "bird": "Tachybaptus ruficollis",
+   "fact": "label-14",
+   "kind": "label",
+   "round": "603",
+   "verdict": "true",
+   "line": "Behaviour and voice",
+   "key_sha256": "2cd6286e1cccbf89c9e606acef16c5a0d2f98e4d9272095b7d46a5cc81c06de7",
+   "note": "Under it stand hiding in vegetation (\"uses the vegetation […]\"), which is behaviour, and the breeding call and the \"whit, whit\" note, which are voice. The title claims nothing more.",
+   "rests_on": [
+    "wp:Behaviour/p1/s2",
+    "wp:Description/p3/s2",
+    "wp:Description/p3/s2",
+    "voice1"
+   ]
+  },
+  {
+   "bird": "Tachybaptus ruficollis",
+   "fact": "which",
+   "kind": "say",
+   "round": "604",
+   "verdict": "true",
+   "line": "England, Scotland and Ireland with Northern Ireland are each filled whole, and Norway as its main part, though the book says less of some of them. The rest of the Continent, temperate Asia and Japan, which the book names too, are not drawn. Its North Africa lies in Africa, which is filled for a sentence of Wikipedia’s.",
+   "key_sha256": "167f8be6e1927f537f60f1e6a14e721c259c6558381dca9208b61d3015b59fa7",
+   "note": "The legend fills England (\"resident … of England\"), Scotland (\"less plentiful\"), Ireland and Northern Ireland (\"breeds in every county\") and Norway (main part). It lists \"the rest of the Continent … temperate Asia as far east as Japan, and also in North Africa\" as not drawn, and fills Africa from Wikipedia's \"most of Africa\", as the line says.",
+   "rests_on": [
+    "nest1",
+    "size1",
+    "range1",
+    "range2",
+    "range3",
+    "range4"
+   ]
+  },
+  {
+   "bird": "Tachybaptus ruficollis",
+   "fact": "note-8",
+   "kind": "note",
+   "round": "604",
+   "verdict": "true",
+   "line": "The map is filled from a book of 1899, but for Africa and India, which sentences of Wikipedia’s add. Africa is filled whole, though the sentence says “most of Africa”. England, Scotland and Ireland are each filled whole, and Norway as its main part, though the book says less: fewer birds in Scotland, and in Norway a range that seldom passes latitude 62°. Europe and Asia are not filled as whole continents, though lines of this page name both: of Europe the map shows the book’s lands, of Asia only India. Left plain as well, though lines of this page name them: New Guinea, the south of the Continent, temperate Asia, Japan, the two sides of the Baltic, the Færoes and Iceland.",
+   "key_sha256": "34ff1cf06e018e08aa7738b7b27e94a71ab1b4d91653af7edaff62d4d0e6f460",
+   "note": "The grounds carry each part: Africa and India come from Wikipedia's \"most of Africa\" and \"In India, the […]\"; Scotland is \"less plentiful\"; Norway \"seldom extends beyond lat. 62°\". New Guinea, the south of the Continent, temperate Asia, Japan, the Baltic, the Færoes and Iceland are all named on the page and are not filled on the map.",
+   "rests_on": [
+    "range3",
+    "nest1",
+    "size1",
+    "range1",
+    "range2",
+    "wp:Behaviour/p2/s6",
+    "wp:Distribution/p1/s1",
+    "range2",
+    "range3",
+    "wp:lead/p2/s1",
+    "wp:lead/p1/s1",
+    "wp:Distribution/p1/s1",
+    "range3",
+    "range2"
+   ]
+  },
+  {
+   "bird": "Tachybaptus ruficollis",
+   "fact": "map-6",
+   "kind": "map",
+   "round": "604",
+   "verdict": "true",
+   "line": "On the map the area “Africa” is filled and listed under “Breeds”, for these words of Wikipedia’s: “most of Africa”. The page fills it by this clause of its rule: the sentence names a part of the land; a part fills the land whole, as a book’s part does.",
+   "key_sha256": "e2ec2244971a5afdf256674b4efa04e95171f5f3c8e21dce3070b7047f2cb9b4",
+   "note": "The sentence says the bird \"breeds … across … most of Africa\", so the Breeds fill is carried. The line keeps the hedge \"most of\" and says the page fills the whole land by its rule for a part.",
+   "rests_on": [
+    "wp:Distribution/p1/s1"
+   ]
+  },
+  {
+   "bird": "Tachybaptus ruficollis",
+   "fact": "note-8",
+   "kind": "note",
+   "round": "801",
+   "verdict": "doubt",
+   "line": "The map is filled from a book of 1899, but for Africa and India, which sentences of Wikipedia’s add. Africa is filled whole, though the sentence says “most of Africa”. The map’s Africa takes in islands off its coasts, so the Canary Islands and Madeira are filled with it, though no source here names them. England, Scotland and Ireland are each filled whole, and Norway as its main part, though the book says less: fewer birds in Scotland, and in Norway a range that seldom passes latitude 62°. Europe and Asia are not filled as whole continents, though lines of this page name both: of Europe the map shows the book’s lands, of Asia only India. Left plain as well, though lines of this page name them: New Guinea, the south of the Continent, temperate Asia, Japan, the two sides of the Baltic, the Færoes and Iceland.",
+   "key_sha256": "9388ce5b3f5875df01813ad5b4e3480c956e2a107a2b0d26caf227d92d1417ed",
+   "note": "The map's own words (\"Lives: Scotland, Norway (main part). Breeds: Ireland, Northern Ireland, Africa, India. All year: England\" and the list of lands named but not drawn) bear out most of the note, as do \"most of Africa\" and \"less plentiful\" / \"seldom extends beyond lat. 62°\". But nothing in the grounds shows that the map's Africa takes in the Canary Islands and Madeira, so that claim cannot be checked.",
+   "rests_on": [
+    "range3",
+    "nest1",
+    "size1",
+    "range1",
+    "range2",
+    "wp:Behaviour/p2/s6",
+    "wp:Distribution/p1/s1",
+    "range2",
+    "range3",
+    "wp:lead/p2/s1",
+    "wp:lead/p1/s1",
+    "wp:Distribution/p1/s1",
+    "range3",
+    "range2"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,980 @@
+{
+ "about": "A second reader’s verdict on every line, note, title and name of a page in sections. Each reading is held to the very words read: “key_sha256” is the SHA-256 of the line, then “ ⟵ ”, then the words it rests on joined by “ ¦ ” (sections.reading_key); the generator makes those words anew from the pinned sources and looks the hash up. “rests_on” names where those words stand. The grounds themselves are not kept (they may be sentences of Wikipedia’s); a reader’s note is kept with any row of five words or more of such a sentence cut short. Written by tools/sections_readings.py.",
+ "readings": [
+  {
+   "bird": "Grus japonensis",
+   "fact": "lead1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A grown crane wears a patch of bare red skin on top of its head. That patch gave the bird its name.",
+   "key_sha256": "ef74bf7a2280845e143dfcc0fb97a3386ce71f0bc99ee06fc0d646f38a589e11",
+   "note": "The source says 'Adult red-crowned […]'. Adult, bare red skin, crown and the naming are all kept.",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Grus japonensis",
+   "fact": "lead1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In the mating season the red grows brighter.",
+   "key_sha256": "9e32c4c563d8af9173b34c7c48fa6e14468526de35da36ada10a6cd203d242cc",
+   "note": "The source says the patch 'becomes brighter during […]', which is what the line says.",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Grus japonensis",
+   "fact": "tall",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "How tall it usually stands: about 150–158 cm",
+   "key_sha256": "46248a758bd25213cb731e0619097a1ef8bb03bf4523f3d422196ec376c13439",
+   "note": "The source says 'typically measuring about […] ... tall'. Both hedges ('usually', 'about'), the span, the unit and the 'tall' label match.",
+   "rests_on": [
+    "wp:Description/p2/s5"
+   ]
+  },
+  {
+   "bird": "Grus japonensis",
+   "fact": "span",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wings, tip to tip: 220–250 cm",
+   "key_sha256": "48226730c6b1c0219d03a4639f8cc316a45822fa7f2c13ae9ef758b57918e3ea",
+   "note": "The source says 'Across the large wingspan ... 220–250 cm'. The figure is the wingspan, matching 'Wings, tip to tip', and the source gives no hedge.",
+   "rests_on": [
+    "wp:Description/p2/s6"
+   ]
+  },
+  {
+   "bird": "Grus japonensis",
+   "fact": "lead2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It is a large crane of north-eastern Asia, and one of the rarest cranes on Earth.",
+   "key_sha256": "3fa95457fd7774255ff711aae84c9dc317aec53c0ba8a665d5e364f01cbbe679",
+   "note": "The source says 'a large Northeast […]'. 'One of the rarest cranes on Earth' keeps that meaning.",
+   "rests_on": [
+    "wp:lead/p1/s1"
+   ]
+  },
+  {
+   "bird": "Grus japonensis",
+   "fact": "lead2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In some places where it lives, people know it as a sign of luck, long life and faithfulness.",
+   "key_sha256": "2f9ff08ddd2511f13d7de54e2a3187264e063535053c24fb0b73ec937d495696",
+   "note": "The source says 'In some parts […]'. The hedge 'some' is kept, and 'long life' and 'faithfulness' are plain words for longevity and fidelity.",
+   "rests_on": [
+    "wp:lead/p1/s2"
+   ]
+  },
+  {
+   "bird": "Grus japonensis",
+   "fact": "weight",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "A typical weight: 4.8–10.5 kg",
+   "key_sha256": "7b170d0185f0031f696758cc2b4d7654b3e1c9ed6736c740d222e2d78849d88e",
+   "note": "The source says 'Typical body weight […]'. The number, unit and the 'typical' hedge match.",
+   "rests_on": [
+    "wp:Description/p2/s7"
+   ]
+  },
+  {
+   "bird": "Grus japonensis",
+   "fact": "len",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its usual length: 101.2–150 cm",
+   "key_sha256": "a673b0cf749b6a01b8d14956510bceb3d39c91515d7082904d63926b97a2442f",
+   "note": "The source says 'typically measuring ... 101.2–150 cm ... in length (from […])'. The figure is the length, and 'usual' matches 'typically'.",
+   "rests_on": [
+    "wp:Description/p2/s5"
+   ]
+  },
+  {
+   "bird": "Grus japonensis",
+   "fact": "heavy1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "On average, no other kind of crane is heavier.",
+   "key_sha256": "180856942ca8e3426b3323b09e93c823aed681e28e57d2aa3b322b5a5df6afef",
+   "note": "The source says 'On average, it […]', and the 'on average' hedge is kept.",
+   "rests_on": [
+    "wp:Description/p2/s8"
+   ]
+  },
+  {
+   "bird": "Grus japonensis",
+   "fact": "heavy1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "But two other cranes can be taller: the sarus crane and the wattled crane.",
+   "key_sha256": "f7541b43b976de0e92ed7905bfbb81cf8e812c5919096b8f62813ad80ba826c8",
+   "note": "The source says 'both the sarus […]'. The line names the same two cranes and keeps 'can'.",
+   "rests_on": [
+    "wp:Description/p2/s8"
+   ]
+  },
+  {
+   "bird": "Grus japonensis",
+   "fact": "look1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It is mostly snow white, with black on part of each wing. When the bird stands, that black can seem almost to be a black tail; but its real tail is white.",
+   "key_sha256": "1b3cae2dccb074e6d7cbb0805eac9451551e4fdedd4e446ecea8c96e2ce4e06e",
+   "note": "Matches \"snow white in […].\" \"Part of each wing\" is a plainer way to say the secondaries.",
+   "rests_on": [
+    "wp:Description/p1/s2"
+   ]
+  },
+  {
+   "bird": "Grus japonensis",
+   "fact": "look1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A male’s cheeks, throat and neck are black; on a female they are pearly grey.",
+   "key_sha256": "d4b61f863f986403d08778bf7d81d328437063396f8ee21f3b903e20f1607426",
+   "note": "Matches \"Males are black […].\"",
+   "rests_on": [
+    "wp:Description/p1/s3"
+   ]
+  },
+  {
+   "bird": "Grus japonensis",
+   "fact": "hab1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its nesting places are marshes, rivers and wetlands.",
+   "key_sha256": "08a56fade3bcd95727dd54546fbfd67fb5ee74ee8693046e777bf5d3e47f9b2d",
+   "note": "Matches \"This species nests […].\"",
+   "rests_on": [
+    "wp:Range_and_habitat/p1/s6"
+   ]
+  },
+  {
+   "bird": "Grus japonensis",
+   "fact": "hab2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Where it spends the winter it lives mainly on paddy fields, on grassy flats washed by the tide and on mudflats.",
+   "key_sha256": "d0650bc2aa6466eaa1a4b05dc5ca5f4e59ed435c956cfacbced3f4af998f5036",
+   "note": "The line keeps the hedge \"mainly\" from \"In the wintering […].\"",
+   "rests_on": [
+    "wp:Range_and_habitat/p1/s7"
+   ]
+  },
+  {
+   "bird": "Grus japonensis",
+   "fact": "hab3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It mostly looks for food in wet grassland, on farmed fields, in shallow rivers or along the shores of lakes.",
+   "key_sha256": "a26987f9325c337c7773fdffee222caebd74087b9b1c15567039dc3733974d6a",
+   "note": "\"Most foraging occurs\" is carried by \"mostly\", and the places match \"wet grasslands, cultivated […].\"",
+   "rests_on": [
+    "wp:Diet/p3/s4"
+   ]
+  },
+  {
+   "bird": "Grus japonensis",
+   "fact": "food1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It eats a very wide mix of plants and animals. What it likes best has not been fully studied.",
+   "key_sha256": "40247d9d7c3050526abe774322dda2e02a8866c578c28d3ca16a5eb2285a9435",
+   "note": "\"Highly omnivorous diet\" is rendered as a very wide mix of plants and animals. \"Dietary preferences have […]\" is kept.",
+   "rests_on": [
+    "wp:Diet/p1/s1"
+   ]
+  },
+  {
+   "bird": "Grus japonensis",
+   "fact": "food1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It seems to prefer animal food. But for the cranes that winter in Japan, rice is now needed to survive; grass seeds are important too.",
+   "key_sha256": "bd9ce836aa5bbefeb96600983e61de9eee7ec5ee915d9d95a7138d92170bbad6",
+   "note": "The line keeps the hedge \"seem to prefer […]\" is kept.",
+   "rests_on": [
+    "wp:Diet/p2/s1"
+   ]
+  },
+  {
+   "bird": "Grus japonensis",
+   "fact": "food2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its animal food: small birds, rodents and small reptiles; snails, dragonflies and other insects; amphibians (above all salamanders); and fish such as carp and goldfish.",
+   "key_sha256": "afe259c56b272c0f6d18510944eec1d5045cb3422c224a7fac50d0e002444024",
+   "note": "Every item named is in the ground's list: fish (carp, goldfish), amphibians (especially […], small birds and rodents. Leaving out crabs and shrimp is an omission, not a fault.",
+   "rests_on": [
+    "wp:Diet/p1/s3"
+   ]
+  },
+  {
+   "bird": "Grus japonensis",
+   "fact": "food2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Of plants it eats rice, corn, carrots, parsley, buckwheat, acorns, heath berries, grasses, and reeds and other water plants.",
+   "key_sha256": "5d1512b052aff9076bc4acd2e331071db5e9ec45acf56abdac3b5af6d64c738b",
+   "note": "Every item is in \"rice, parsley, carrots […].\" Redbuds are left out, which is allowed.",
+   "rests_on": [
+    "wp:Diet/p1/s2"
+   ]
+  },
+  {
+   "bird": "Grus japonensis",
+   "fact": "daily",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Food a grown crane needs each day: 750 g",
+   "key_sha256": "02bd44b313b881de429d82e4192327f543480d0804eb422533e6e3e657f0b100",
+   "note": "Matches \"The daily food […]\" in number, unit and subject (adults).",
+   "rests_on": [
+    "wp:Diet/p1/s4"
+   ]
+  },
+  {
+   "bird": "Grus japonensis",
+   "fact": "clutch",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "false",
+   "line": "Eggs in a clutch: 2 eggs",
+   "key_sha256": "815f53d13eb9b6a67dff8e4867bff179925eb5cdaa6a6fb3f4e5bf6fafcf781d",
+   "note": "The source says \"A majority of […].\" The line gives a flat 2 eggs and drops the hedge \"a majority\" and the recorded span of one to three.",
+   "rests_on": [
+    "wp:Breeding/p2/s7"
+   ]
+  },
+  {
+   "bird": "Grus japonensis",
+   "fact": "incub",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Days on the eggs, at least: 30 days",
+   "key_sha256": "7ccfab3cabf08e96f10b26859e959e2d25869abeb55bda2c443a8a64b57666c4",
+   "note": "\"Both sexes incubate […]\" matches the figure, the unit and the \"at least\".",
+   "rests_on": [
+    "wp:Breeding/p3/s1"
+   ]
+  },
+  {
+   "bird": "Grus japonensis",
+   "fact": "nest1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The female chooses the place and both birds build the nest. It is often set in a small clearing the cranes have made, on wet ground or in shallow water.",
+   "key_sha256": "77486faf9747dad1f53eb85843743cd5afb9ab5def53a0453d2d7bf2e0c24e52",
+   "note": "\"Nest sites are […].\" \"Often\" keeps the sense of \"frequently\".",
+   "rests_on": [
+    "wp:Breeding/p2/s4"
+   ]
+  },
+  {
+   "bird": "Grus japonensis",
+   "fact": "eggs1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Eggs are mostly laid in April and early May. Father and mother both sit on them, and both feed the chicks.",
+   "key_sha256": "9ff03963b76d2684c3ccd2634d57d4be5739e3f9cee5aba579c744b6a4c3e61b",
+   "note": "\"Largely restricted to […]\" is fairly rendered as \"mostly\". \"Both sexes incubate\" and \"both feed the young\" carry the rest.",
+   "rests_on": [
+    "wp:Breeding/p1/s3",
+    "wp:Breeding/p3/s1",
+    "wp:Breeding/p3/s2"
+   ]
+  },
+  {
+   "bird": "Grus japonensis",
+   "fact": "young1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A chick wears yellow down for its first two weeks. Though the young can fly well, they stay with father and mother for about 9 months.",
+   "key_sha256": "a5c5ea5142a88339121b08731eb455c53fc311a6415fbc2556e1bcd3a607c809",
+   "note": "\"Covered in yellow […]\" and \"Although they can […]\" carry the line.",
+   "rests_on": [
+    "wp:Breeding/p3/s4",
+    "wp:Breeding/p3/s6"
+   ]
+  },
+  {
+   "bird": "Grus japonensis",
+   "fact": "chick-w",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "A new chick weighs: about 150 g",
+   "key_sha256": "9ad1256195506bf73210f80f3227a6bf9c6c5118a16990f85a9721a6166fa714",
+   "note": "\"New hatchlings weigh […]\" matches the figure, the unit and the hedge.",
+   "rests_on": [
+    "wp:Breeding/p3/s4"
+   ]
+  },
+  {
+   "bird": "Grus japonensis",
+   "fact": "fledge",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Days until a chick has fledged: about 95 days",
+   "key_sha256": "4f9dfb0f4305649ea74b7de1a74241cb787e32fdb6ceefb1954aa275d03002a3",
+   "note": "\"About 95 days […]\" matches the figure, the hedge and the name.",
+   "rests_on": [
+    "wp:Breeding/p3/s5"
+   ]
+  },
+  {
+   "bird": "Grus japonensis",
+   "fact": "beh1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A pair calls in duet. The two move in rhythm until they stand close; then they throw back their heads and give a fluting call together. Often this sets other pairs calling too.",
+   "key_sha256": "fb03f19915302f1d31e96ea8106bf439c44235cd19b790a4284c0ab8657b6503",
+   "note": "\"The pair moves […]\" carries the line, with \"often\" kept.",
+   "rests_on": [
+    "wp:Breeding/p1/s4",
+    "wp:Breeding/p1/s6"
+   ]
+  },
+  {
+   "bird": "Grus japonensis",
+   "fact": "beh2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It is believed to pair for life: pairs hold together steadily from year to year.",
+   "key_sha256": "7f102628c0252dba8e9cd83452525f8317e76d2e55f97687f2a6c170771ebdff",
+   "note": "\"Stable pair-bonding […]\" carries the line, with \"believed\" kept.",
+   "rests_on": [
+    "wp:Breeding/p1/s1"
+   ]
+  },
+  {
+   "bird": "Grus japonensis",
+   "fact": "beh2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Cranes dance all year round. The dancing is generally taken as a sign of excitement.",
+   "key_sha256": "46525a5447b3d2216e465e4f1d4b3e780976e51fb595478f8903cc488b5e20b7",
+   "note": "\"It occurs year-round\" and \"dancing behavior is […]\" carry the line, with \"generally\" kept.",
+   "rests_on": [
+    "wp:Breeding/p1/s7",
+    "wp:Breeding/p1/s8"
+   ]
+  },
+  {
+   "bird": "Grus japonensis",
+   "fact": "roost",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Cranes in one winter roost: up to 80 birds",
+   "key_sha256": "099029a50c9b9b8d3d4bb0a03b0475eb77d3db420f6c1a3fd6b120c9d07ff460",
+   "note": "\"all roosting is […])\", said of wintering cranes. The figure, its unit and the hedge \"up to\" are kept.",
+   "rests_on": [
+    "wp:Sociality/p1/s2"
+   ]
+  },
+  {
+   "bird": "Grus japonensis",
+   "fact": "gap",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Least space between roosting cranes: 2–3 m",
+   "key_sha256": "b2c8875dea9e4e2cbbb8559783ba5b03937a96ff4ba53f84ddfe87f03cac45e6",
+   "note": "\"maintain a minimum […]\" gives the span, unit and name. \"Tend to\" governs the aggression; the distance itself is stated plainly.",
+   "rests_on": [
+    "wp:Sociality/p1/s4"
+   ]
+  },
+  {
+   "bird": "Grus japonensis",
+   "fact": "beh3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Meat-eating mammals that may be a danger to the chicks are attacked at once. The parents try to jab weasels, foxes, badgers, raccoon dogs or dogs in the flanks until they go away.",
+   "key_sha256": "07d194c2180a3a3476ed8aa3810ca0d8e9418e5e35056a8d8c01321bf50d8191",
+   "note": "\"may pose a […]\" keeps its hedge as \"may be a danger\". The five animals, \"attacked immediately\" and \"jab them in […]\" are all in the ground.",
+   "rests_on": [
+    "wp:Interspecies_interactions/p1/s4"
+   ]
+  },
+  {
+   "bird": "Grus japonensis",
+   "fact": "which",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Hokkaido is filled whole for its east, Jiangsu for Yancheng’s wetlands on the coast. “Korean Peninsula” is drawn as North Korea and South Korea. Inner Mongolia is left unfilled: a sentence names only a river basin and some wetlands there among the major breeding areas.",
+   "key_sha256": "3b92bbc0cf93b9678f7a0f070326c9a8acc21d8979ef470e353a7878f7717d45",
+   "note": "The legend fills Hokkaido for \"eastern Hokkaidō\", Jiangsu for \"coastal wetlands of […]\", and North Korea and South Korea for \"Korean Peninsula\", as the 6 Dec 2026 ruling allows. The breeding sentence names only \"the Hun River […]\", so the line describes the map rightly.",
+   "rests_on": [
+    "wp:Range_and_habitat/p1/s5",
+    "wp:Migration/p5/s2",
+    "wp:Range_and_habitat/p1/s3",
+    "wp:Migration/p4/s2"
+   ]
+  },
+  {
+   "bird": "Grus japonensis",
+   "fact": "rng1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Today it lives in five lands only: Japan, South Korea, North Korea, Russia and China.",
+   "key_sha256": "13e7c06250bcd63126f9e23c3fcc1e7946d66f81025515ee4f8e99e3cc20b50d",
+   "note": "\"currently found only […]\" carries \"today\", \"only\" and the five lands.",
+   "rests_on": [
+    "wp:Migration/p1/s1"
+   ]
+  },
+  {
+   "bird": "Grus japonensis",
+   "fact": "rng2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The cranes of the mainland are travellers. In spring and summer they breed in the far east of Russia (in Siberia), in Northeast China and now and then in north-eastern Mongolia.",
+   "key_sha256": "939605b38515a55c16a431fad4d304d05a1493b167a8eaa77506da9f9cb0c4e5",
+   "note": "\"Only the mainland […]\" carries \"the cranes of the mainland are travellers\". \"Breed in Siberia […]\" carries the rest, with \"occasionally\" kept as \"now and then\".",
+   "rests_on": [
+    "wp:Range_and_habitat/p1/s1",
+    "wp:Migration/p3/s1"
+   ]
+  },
+  {
+   "bird": "Grus japonensis",
+   "fact": "rng2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "When autumn comes, flocks of them leave for east-central China and the Korean Peninsula and stay the winter there.",
+   "key_sha256": "5e9270b3a6e7d72e0d399d1832720d17008c9ce4049c2a44aec376267393b1dd",
+   "note": "\"in the fall […]\" carries the whole line.",
+   "rests_on": [
+    "wp:Range_and_habitat/p1/s3"
+   ]
+  },
+  {
+   "bird": "Grus japonensis",
+   "fact": "rng3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In eastern Hokkaido, in Japan, a population stays all year; it moves only 150 km to its winter grounds.",
+   "key_sha256": "3109a41545b2a5f1b5dc97ae8d9d38ebc5c8b056a683319c987bcaffc7f51842",
+   "note": "\"a resident population […]\" carries \"stays all year\". \"The race in […]\" carries the figure. The hedge \"mostly non-migratory\" is said of Japan's population as a whole, not of the Hokkaido race.",
+   "rests_on": [
+    "wp:Range_and_habitat/p1/s5",
+    "wp:Migration/p2/s1"
+   ]
+  },
+  {
+   "bird": "Grus japonensis",
+   "fact": "status-wp",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It calls the crane endangered on the IUCN’s Red List, without a year. In South Korea, it says, the crane counts as an endangered species of the first class.",
+   "key_sha256": "3a70d97d7a1877a00dad4c5a33c29ff293946008ff840fff51200085ab43b19a",
+   "note": "\"listed as endangered […]\" and \"listed as Endangered […]\" give no year. \"In South Korea ... a first-class […]\" carries the second sentence.",
+   "rests_on": [
+    "wp:Status/p1/s6",
+    "wp:Conservation_in_history/p4/s1",
+    "wp:Status/p3/s1"
+   ]
+  },
+  {
+   "bird": "Grus japonensis",
+   "fact": "count",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Cranes counted, winter 2020: over 3,800 birds",
+   "key_sha256": "a6a62a3853268e247fa339734148331a77a7c6b3bff80d321109a06fa0e69050",
+   "note": "\"In 2020, winter […]\" carries the year, the figure and the hedge \"more than\".",
+   "rests_on": [
+    "wp:Status/p1/s2"
+   ]
+  },
+  {
+   "bird": "Grus japonensis",
+   "fact": "con1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Of these, about 350 were in China, about 1,900 in Japan and over 1,600 in Korea. In all, that points to around 2,300 grown birds.",
+   "key_sha256": "c2ad4ed01387a9b71a5cf2dc7e8ad28eb0569901d9c8311385b1282e4d3013a4",
+   "note": "Grounds: 'about 1,900 in […]' and 'This indicates that […]'. The hedges are kept, and 'grown birds' plainly means adults.",
+   "rests_on": [
+    "wp:Status/p1/s2",
+    "wp:Status/p1/s3"
+   ]
+  },
+  {
+   "bird": "Grus japonensis",
+   "fact": "con1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The cranes of Japan and those that winter in Korea have grown in number over recent decades. Those that winter in China have dwindled fast.",
+   "key_sha256": "6c81478aee2a08b221184a583d8563b17c7cee1c1bef19aba2ea0a7c57954379",
+   "note": "Grounds: 'both the resident […]'.",
+   "rests_on": [
+    "wp:Status/p1/s4"
+   ]
+  },
+  {
+   "bird": "Grus japonensis",
+   "fact": "con2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The main threats are that its habitat is lost and broken into pieces. To a smaller degree it also suffers from poaching, from poisoning and from people who disturb it near its nesting grounds.",
+   "key_sha256": "11f4bf4d0c7a4415da30264a42e0f2fc107d18feb556b14402fe662bf6ab68b6",
+   "note": "Grounds: 'main threats are […]'. The order and the hedge are preserved.",
+   "rests_on": [
+    "wp:Status/p1/s5"
+   ]
+  },
+  {
+   "bird": "Grus japonensis",
+   "fact": "ff1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A fierce pair of cranes can drive off even grey wolves and dogs of large breeds.",
+   "key_sha256": "1d61b9de5154835c148223452714e8e109c2edf13221b7beda7723d03efd9d5d",
+   "note": "Grounds: 'Even larger canids […]'. The 'can' is kept.",
+   "rests_on": [
+    "wp:Interspecies_interactions/p1/s6"
+   ]
+  },
+  {
+   "bird": "Grus japonensis",
+   "fact": "ff2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "People in Japan say this crane lives for 1,000 years. A pair of cranes was in the design of a 1000-yen banknote.",
+   "key_sha256": "e6cc87e5c57bd39001db335ead008c1ce958ce46df253a78128417f6a621ca51",
+   "note": "Grounds: 'is said to […]' and 'A pair of […]'.",
+   "rests_on": [
+    "wp:Japan/p1/s1",
+    "wp:Japan/p1/s2"
+   ]
+  },
+  {
+   "bird": "Grus japonensis",
+   "fact": "ff3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "China’s forestry office put it forward to become the country’s national animal. The decision was put off because of its scientific name: Grus japonensis, which goes with its other English name, Japanese crane.",
+   "key_sha256": "0cee1a4b6a3dad6c9bcc1a70d54625f2e947b3cd8b9584285936151c8d26c678",
+   "note": "Grounds: 'selected by the […] ... Grus japonensis' and 'matches the English […]'.",
+   "rests_on": [
+    "wp:China/p7/s1",
+    "wp:China/p7/s2",
+    "wp:Name/p1/s1"
+   ]
+  },
+  {
+   "bird": "Grus japonensis",
+   "fact": "nam1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Two other names for it are Japanese crane and Manchurian crane.",
+   "key_sha256": "bd52d980a1824b281da49d22e0f788f8159c0cb4cb04cc0e9ecb18ffef57184c",
+   "note": "Grounds: 'also called the […]'.",
+   "rests_on": [
+    "wp:lead/p1/s1"
+   ]
+  },
+  {
+   "bird": "Grus japonensis",
+   "fact": "nam1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Older writings use the name Manchurian crane, after Manchuria, the heart of its home.",
+   "key_sha256": "725cce2f0a6e2a27b7a717174eee7b6f6f8e1be422d58ea1cef37a673ca3929a",
+   "note": "Grounds: 'Manchurian crane is […]'.",
+   "rests_on": [
+    "wp:Name/p1/s3"
+   ]
+  },
+  {
+   "bird": "Grus japonensis",
+   "fact": "nam2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The words “red-crowned crane” translate Chinese and Japanese names of the bird directly. In Japanese, one such name is tanchō.",
+   "key_sha256": "84a0404857615bbd89a099e78579388ed3cbf1bb6b272c29d260737b756dc7a5",
+   "note": "Grounds: 'a direct translation […]'.",
+   "rests_on": [
+    "wp:Name/p1/s2"
+   ]
+  },
+  {
+   "bird": "Grus japonensis",
+   "fact": "nam2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In Korea people call it durumi, hak or danjeonghak. In the Ainu language it is sarurun kamuy, the “marsh kamuy”.",
+   "key_sha256": "fdfea94eabb758631d4eb4509df7fdb1bbb073846f3a54719086082f568b84fa",
+   "note": "Grounds: 'called durumi ..., hak ... or danjeonghak' and 'In the Ainu language ... known as sarurun […]\"'.",
+   "rests_on": [
+    "wp:Korea/p1/s1",
+    "wp:Japan/p1/s3"
+   ]
+  },
+  {
+   "bird": "Grus japonensis",
+   "fact": "note-1",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its spread wings are wider than the bird is tall.",
+   "key_sha256": "0e0e33c6c3ae5ba7d61b8774f1ae8bce2418fae7b7160c895ec482de08033858",
+   "note": "The wingspan is 220–250 cm and the bird typically stands about 150–158 cm tall, so the spread wings are wider than the bird is tall.",
+   "rests_on": [
+    "wp:Description/p2/s5",
+    "wp:Description/p2/s5",
+    "wp:Description/p2/s6"
+   ]
+  },
+  {
+   "bird": "Grus japonensis",
+   "fact": "note-2",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "Filled only for sentences of Wikipedia’s. Russia, China and Japan are filled only in the parts the legend lists. Mongolia is left unfilled: cranes breed only now and then in its north-east. East-central China is not filled as such: for the winter in China the map shows Jiangsu alone.",
+   "key_sha256": "15a8dc2af64f715b283e9c7239f0322dcf8995fb3e94fe34e3e55008753bb19e",
+   "note": "The map fills only Far Eastern Russia […], the two Koreas, Jiangsu and Hokkaido. 'Occasionally in north […]' matches 'now and then', and east-central China is not filled while Jiangsu is.",
+   "rests_on": [
+    "wp:Range_and_habitat/p1/s1",
+    "wp:Range_and_habitat/p1/s1",
+    "wp:Range_and_habitat/p1/s3",
+    "wp:Migration/p5/s2",
+    "wp:Range_and_habitat/p1/s5",
+    "wp:Migration/p1/s1",
+    "wp:Range_and_habitat/p1/s1",
+    "wp:Migration/p3/s1",
+    "wp:Range_and_habitat/p1/s3",
+    "wp:Range_and_habitat/p1/s5",
+    "wp:Migration/p2/s1"
+   ]
+  },
+  {
+   "bird": "Grus japonensis",
+   "fact": "map-1",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Far Eastern (Russia)” is filled and listed under “Breeds”, for these words of Wikipedia’s: “far eastern Russia”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "07bc5393a6378b8321f1740a8d74a248aaba65c79623cfc285bfc1267e788c19",
+   "note": "'the migratory populations … breed in Siberia […])' states breeding there with no hedge; 'occasionally' applies only to Mongolia.",
+   "rests_on": [
+    "wp:Range_and_habitat/p1/s1"
+   ]
+  },
+  {
+   "bird": "Grus japonensis",
+   "fact": "map-2",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Northeast China (People's Republic of China)” is filled and listed under “Breeds”, for these words of Wikipedia’s: “Northeast China”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "93bc64e9fc5ef52e483e8777fe4a4a2f44ed88cbc4eebd4a211f98f19ebd9f6f",
+   "note": "'breed in … Northeast China' states breeding there with no hedge.",
+   "rests_on": [
+    "wp:Range_and_habitat/p1/s1"
+   ]
+  },
+  {
+   "bird": "Grus japonensis",
+   "fact": "map-3",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the areas “North Korea” and “South Korea” are filled and listed under “Winters”, for these words of Wikipedia’s: “Korean Peninsula”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "bb270205b968ee479398b6366cbca1e2226307c5fb58dd38635093610bf74a17",
+   "note": "'migrate in flocks […] … to spend the winter' names only the land. By the ruling of 6 Dec 2026 that name fills both North Korea and South Korea.",
+   "rests_on": [
+    "wp:Range_and_habitat/p1/s3"
+   ]
+  },
+  {
+   "bird": "Grus japonensis",
+   "fact": "map-4",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Jiangsu” is filled and listed under “Winters”, for these words of Wikipedia’s: “Jiangsu”. The page fills it by this clause of its rule: the sentence names a part of the land; a part fills the land whole, as a book’s part does.",
+   "key_sha256": "8572a590eb472abe48f04b3c063e8e06769d0e20b47c9ffd6010e398c9cd5020",
+   "note": "'mainly winter in […]' says these cranes winter in a part of Jiangsu, and under the rule a part fills the whole area. 'Mainly' says most winter there; it does not weaken that they winter in Jiangsu.",
+   "rests_on": [
+    "wp:Migration/p5/s2"
+   ]
+  },
+  {
+   "bird": "Grus japonensis",
+   "fact": "map-5",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Hokkaido” is filled and listed under “All year”, for these words of Wikipedia’s: “Hokkaidō”. The page fills it by this clause of its rule: the sentence names a part of the land; a part fills the land whole, as a book’s part does.",
+   "key_sha256": "9409ff4ae20407204b929af5f8d81a809a6d132b85d5b0d6879db920049032c4",
+   "note": "'a resident population […]' means the cranes stay all year in a part of Hokkaido, and under the rule that part fills the whole area.",
+   "rests_on": [
+    "wp:Range_and_habitat/p1/s5"
+   ]
+  },
+  {
+   "bird": "Grus japonensis",
+   "fact": "label-1",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "The red crown",
+   "key_sha256": "ddfec6d69b311d48e266fb37b4046d1d94e0e22a42f98011a0b1540822499450",
+   "note": "'Adult red-crowned […]' carries the title, and the title claims nothing beyond what stands under it.",
+   "rests_on": [
+    "wp:Description/p1/s1",
+    "wp:Description/p1/s1",
+    "wp:Description/p2/s5",
+    "wp:Description/p2/s6",
+    "wp:lead/p1/s1",
+    "wp:lead/p1/s2"
+   ]
+  },
+  {
+   "bird": "Grus japonensis",
+   "fact": "label-2",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Measured from the bill to the tip of the tail.",
+   "key_sha256": "aed4baa4727f93f1fc4aeebd32ac078fac15e8d080e0321749d4dcb6b28768bd",
+   "note": "'101.2–150 cm … in length (from […])' carries the line.",
+   "rests_on": [
+    "wp:Description/p2/s5"
+   ]
+  },
+  {
+   "bird": "Grus japonensis",
+   "fact": "label-3",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Standing height",
+   "key_sha256": "ba274144b983d0618f2c9d3385fe3255af3ff01c008666d42f4eab2c343bdc5b",
+   "note": "'measuring about 150 […] … tall' carries 'Standing height'.",
+   "rests_on": [
+    "wp:Description/p2/s5"
+   ]
+  },
+  {
+   "bird": "Grus japonensis",
+   "fact": "label-4",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Bill to tail tip",
+   "key_sha256": "d14e260dd6bec80e8b32c89ccd6696a074aa606ac93b2becc819c343be03fcf3",
+   "note": "The sentence gives 101.2–150 cm as length \"(from bill […])\", so the row name fits the figure.",
+   "rests_on": [
+    "wp:Description/p2/s5"
+   ]
+  },
+  {
+   "bird": "Grus japonensis",
+   "fact": "label-5",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wings spread",
+   "key_sha256": "17e2e316ce55131db6c4ea0429ffdfdf20247393fcb6e71320bcf881bd27f6e2",
+   "note": "\"Across the large wingspan ... measures 220–250 cm\": the row name \"Wings spread\" matches a wingspan.",
+   "rests_on": [
+    "wp:Description/p2/s6"
+   ]
+  },
+  {
+   "bird": "Grus japonensis",
+   "fact": "label-6",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Size and look",
+   "key_sha256": "8ec83e7b56ed24c23aa5f73de065204e5fd637631b64c790beb35893971fc01e",
+   "note": "The title stands over the weight, length, \"heaviest crane\" comparison and plumage lines, which are all size and look, and it claims nothing beyond them.",
+   "rests_on": [
+    "wp:Description/p2/s7",
+    "wp:Description/p2/s5",
+    "wp:Description/p2/s8",
+    "wp:Description/p2/s8",
+    "wp:Description/p1/s2",
+    "wp:Description/p1/s3"
+   ]
+  },
+  {
+   "bird": "Grus japonensis",
+   "fact": "label-7",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "In most nests; from one egg to three are on record.",
+   "key_sha256": "eab975f8903a21d1f2cab9bd2e64c5032078057f4b12e6a4a351a345de58adfe",
+   "note": "\"A majority of […]\" carries both \"in most nests\" and \"from one egg to three are on record\".",
+   "rests_on": [
+    "wp:Breeding/p2/s7"
+   ]
+  },
+  {
+   "bird": "Grus japonensis",
+   "fact": "label-8",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the game card, the nest is:",
+   "key_sha256": "19f3a8ba3a7a2b020a456259400214430df6aa798abd50db80fc9d96e3c66471",
+   "note": "The game card prints \"nest: ground\", and the lead-in only says that this is what the card shows.",
+   "rests_on": [
+    "card:nest"
+   ]
+  },
+  {
+   "bird": "Grus japonensis",
+   "fact": "label-9",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Far enough to be out of the others’ pecking reach.",
+   "key_sha256": "724d1fe7451ddc92de08d4f3590192bc7b2cff7208bcd303ffb46d9a896b5803",
+   "note": "The sentence says the cranes keep \"a minimum distance […]\", which the note restates.",
+   "rests_on": [
+    "wp:Sociality/p1/s4"
+   ]
+  },
+  {
+   "bird": "Grus japonensis",
+   "fact": "label-10",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Grown birds and young ones together.",
+   "key_sha256": "ed22fbcf8067e4b6618e3ba18037430596922c727fd1098a9361025b30f11dfe",
+   "note": "The count of \"more than 3,800 […])\" carries \"grown birds and young ones together\".",
+   "rests_on": [
+    "wp:Status/p1/s2"
+   ]
+  },
+  {
+   "bird": "Grus japonensis",
+   "fact": "label-7",
+   "kind": "label",
+   "round": "602",
+   "verdict": "true",
+   "line": "Eggs in a clutch",
+   "key_sha256": "2ae6ad964bb29de018d753925bec6df62c879d3a2b035d74d979c463a84164c2",
+   "note": "The title \"Eggs in a clutch\" names what stands under it: \"A majority of […].\" It claims nothing more.",
+   "rests_on": [
+    "wp:Breeding/p2/s7"
+   ]
+  },
+  {
+   "bird": "Grus japonensis",
+   "fact": "label-8",
+   "kind": "label",
+   "round": "602",
+   "verdict": "true",
+   "line": "Two is what most nests hold.",
+   "key_sha256": "7f3353cbed7fdaccbb8577fd63081b64247b4a80450c9a5ee78f2b0c9828b0f0",
+   "note": "\"Two is what most nests hold\" matches \"A majority of […]\"; the hedge of a majority is kept as \"most\".",
+   "rests_on": [
+    "wp:Breeding/p2/s7"
+   ]
+  },
+  {
+   "bird": "Grus japonensis",
+   "fact": "which",
+   "kind": "say",
+   "round": "603",
+   "verdict": "true",
+   "line": "Hokkaido is filled whole for its east, Jiangsu for Yancheng’s wetlands on the coast. “Korean Peninsula” is drawn as North Korea and South Korea. Inner Mongolia is left unfilled: a sentence names only a river basin and some wetlands there among the major breeding areas.",
+   "key_sha256": "c44a2cada099448d06bfbde972105f36f85ab843c95d82067edc5e7fd53596b6",
+   "note": "The grounds carry each part. \"a resident population […]\" goes with Hokkaido filled All year, and \"mainly winter […]\" goes with Jiangsu. Korean Peninsula drawn as both Koreas follows the ruling, and \"the Hun […]\" are rightly described as a river basin and wetlands named among the major breeding areas, with Inner Mongolia not among the map's filled areas.",
+   "rests_on": [
+    "wp:Range_and_habitat/p1/s5",
+    "wp:Migration/p5/s2",
+    "wp:Range_and_habitat/p1/s3",
+    "wp:Migration/p4/s2"
+   ]
+  },
+  {
+   "bird": "Grus japonensis",
+   "fact": "note-2",
+   "kind": "note",
+   "round": "603",
+   "verdict": "true",
+   "line": "Filled only for sentences of Wikipedia’s. Russia, China and Japan are filled only in the parts the legend lists. Mongolia is left unfilled: cranes breed only now and then in its north-east. East-central China is not filled as such: for the winter in China the map shows Jiangsu alone.",
+   "key_sha256": "7ef047b9e84d23ef5e785b7d708c316df36ca8d03cdbc424b4a8a41167d0f91c",
+   "note": "\"occasionally in north […]\" carries \"now and then in its north-east\" and the unfilled Mongolia. The map's Winters list (North Korea, South Korea, Jiangsu) shows Jiangsu as the only Chinese winter area, against \"east-central China\" in the sentence, and the filled parts of Russia, China and Japan are those the legend names.",
+   "rests_on": [
+    "wp:Range_and_habitat/p1/s1",
+    "wp:Range_and_habitat/p1/s1",
+    "wp:Range_and_habitat/p1/s3",
+    "wp:Migration/p5/s2",
+    "wp:Range_and_habitat/p1/s5",
+    "wp:Migration/p1/s1",
+    "wp:Range_and_habitat/p1/s1",
+    "wp:Migration/p3/s1",
+    "wp:Range_and_habitat/p1/s3",
+    "wp:Range_and_habitat/p1/s5",
+    "wp:Migration/p2/s1"
+   ]
+  }
+ ]
+}

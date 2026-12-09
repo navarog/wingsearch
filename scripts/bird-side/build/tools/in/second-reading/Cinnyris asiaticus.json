@@ -1,0 +1,95 @@
+{
+ "about": "answers of the second reading, one per part (item id, then the number of the part), each with the words that were given",
+ "entries": {
+  "s-1": {
+   "same": true,
+   "words": "CINNYRIS ASIATICUS. (THE PURPLE SUN-BIRD.)"
+  },
+  "food1-1": {
+   "same": true,
+   "words": "Purple Indian Creeper, Edwards; The Yellow-winged Creeper; Sugar-Creeper, Mahratta Creeper, Eastern Creeper, Latham; The Short-billed Purple Honey-bird, Kelaart; The Purple Honeysucker of some; Purple Humming-bird, Europeans in Ceylon."
+  },
+  "range3-1": {
+   "same": true,
+   "words": "Distribution.—This Sun-bird is perhaps more local in its distribution than the last species."
+  },
+  "habitat2-1": {
+   "same": true,
+   "note": "'accordingly' is divided at the line end in the print ('accord-' / 'ingly'); one word.",
+   "words": "It is common in certain districts in the Western Province wherever the country is open and bush-covered, and is accordingly an inhabitant of the environs of Colombo."
+  },
+  "habitat3-1": {
+   "same": true,
+   "words": "In the south-west it occurs rather sparingly; but in the scrubby country beyond Hambantota, as well as in many parts of the Eastern Province and in the north generally, it is common in spots which suit its habits."
+  },
+  "range6-1": {
+   "same": true,
+   "words": "On the mainland it has a very wide range."
+  },
+  "nest1-1": {
+   "same": true,
+   "words": "Blyth states that it arrives at Calcutta in the cool season, and leaves that district before breeding-time; he considered it (J. A. S. B. xii. p. 978) to be only a summer visitant to Nepal."
+  },
+  "size4-1": {
+   "same": true,
+   "words": "In the Nilghiris it is numerous, and breeds, according to Mr. Morgan, as high as 6000 feet."
+  },
+  "habitat9-1": {
+   "same": true,
+   "words": "In Tenasserim Mr. Davison says it occurs from Pahpoon to about Yea, the most southerly point where he ever observed it being about a day’s march north of the river Yea."
+  },
+  "food2-1": {
+   "same": true,
+   "words": "It is very lively in its actions, fluttering and poising itself over flowers while it extracts the nectar from them, and is constantly giving out its sharp but not unpleasant little chirping notes; its song in the breeding-season is not so loud nor so varied as that of its larger relative."
+  },
+  "food3-1": {
+   "same": true,
+   "note": "A small speck stands above the space between 'and' and 'closing'; it is a mark on the paper, not type.",
+   "words": "It feeds on small flies and insects, especially spiders, as well as honey; and it is constantly opening and closing its wings, both when flitting about the branches in search of food and when singing in a state of rest on some prominent twig."
+  },
+  "food4-1": {
+   "same": true,
+   "words": "Blyth remarks that he has taken so large a spider from its stomach that he wondered how it could have been swallowed."
+  },
+  "nest2-1": {
+   "same": true,
+   "words": "Out of the breeding-season I have observed that the male birds associate together in little troops, and they may be seen in a variety of different plumages while moulting."
+  },
+  "nest3-1": {
+   "same": true,
+   "words": "Nidification.—In the south of the island the Purple Sun-bird breeds in April, May, and June, but in the north it nests as late as August."
+  },
+  "nest5-1": {
+   "same": true,
+   "words": "The nest is generally suspended from the outspreading branches of a shrub or from the lateral down-hanging boughs of small trees; it is, like the last described, made of grass interwoven with hairs and covered often with spiders’ webs; it is pear-shaped, tapering to the point of suspension, and with the opening near the top and shaded with a little hood which projects slightly; the interior is lined with cotton and feathers."
+  },
+  "nest11-1": {
+   "same": true,
+   "words": "In India verandahs seem to be frequently chosen; and consequently, being so much under observation, few birds have had so much written concerning their nesting habits."
+  },
+  "nest13-1": {
+   "same": true,
+   "words": "Two is the usual number of eggs, but sometimes three are laid; the ground-colour is greenish white, and they are closely marked with small specks of brownish and greyish brown; these markings are generally almost confluent at the large end."
+  },
+  "size7-1": {
+   "same": true,
+   "note": "Raised decimal points in '0·64' and '0·46', as in the words. The stop after 'inch' is a little heavy and may have a slight tail; it reads as a full stop but I cannot rule out a comma for certain from this cut-out.",
+   "words": "Mr. Hume gives the average size of fifty eggs as 0·64 by 0·46 inch."
+  },
+  "name8-1": {
+   "same": true,
+   "note": "The accent on the 'a' of 'Gewàl' is a single stroke falling to the right, read as a grave accent, as in the words; it is small and in light italic.",
+   "words": "Gewàl kurulla, Sinhalese; Tahn-kudi, Ceylonese Tamils."
+  },
+  "size8-1": {
+   "same": true,
+   "note": "Raised decimal points throughout, as in the words.",
+   "words": "Adult male. Length to forehead 3·7 inches; bill along culmen 0·73 to 0·77; wing 2·2 to 2·3; tail 1·4; tarsus 0·55; middle toe and claw 0·5."
+  },
+  "range7-1": {
+   "same": true,
+   "note": "A speck stands above the 's' of 'is' in 'it is, according to'; it is a mark on the paper, not an accent.",
+   "words": "Mr. Hume found it common all over Sindh; and in Kattiawar it is, according to Capt. Lloyd, abundant."
+  }
+ }
+}

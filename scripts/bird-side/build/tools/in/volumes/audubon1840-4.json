@@ -1,0 +1,38 @@
+{
+ "book": {
+  "item": "birdsofamericafr04audu",
+  "server": "ia801400.us.archive.org",
+  "dir": "/35/items/birdsofamericafr04audu",
+  "work": "audubon1840",
+  "volume": "vol. 4",
+  "text_file": "birdsofamericafr04audu/birdsofamericafr04audu_djvu.xml",
+  "scandata_file": "birdsofamericafr04audu/birdsofamericafr04audu_scandata.xml",
+  "record_file": "birdsofamericafr04audu/record.json"
+ },
+ "files": {
+  "birdsofamericafr04audu/birdsofamericafr04audu_djvu.xml": {
+   "url": "https://ia801400.us.archive.org/35/items/birdsofamericafr04audu/birdsofamericafr04audu_djvu.xml",
+   "sha256": "90efd650eb631d93e94fb811f8da563c187cb98ecc1d3a8a95b2db492135d61b",
+   "bytes": 10909505,
+   "fetched": "2026-12-07T00:05:33Z",
+   "kind": "text layer",
+   "log": "fetch-log line 7691 of an earlier log; taken from the fetch tool’s cache"
+  },
+  "birdsofamericafr04audu/birdsofamericafr04audu_scandata.xml": {
+   "url": "https://ia801400.us.archive.org/35/items/birdsofamericafr04audu/birdsofamericafr04audu_scandata.xml",
+   "sha256": "baf5ff84b9d69957e3e0de3bc57b11523c42487d632b469fb8272ca7d8d04581",
+   "bytes": 784250,
+   "fetched": "2026-12-07T00:05:39Z",
+   "kind": "scan data",
+   "log": "fetch-log line 7692 of an earlier log; taken from the fetch tool’s cache"
+  },
+  "birdsofamericafr04audu/record.json": {
+   "url": "https://archive.org/metadata/birdsofamericafr04audu",
+   "sha256": "ed8f54253141c171bde7a043daef358a27e935b1a4c51fd16413b1af4e51128a",
+   "bytes": 92434,
+   "fetched": "2026-12-04T17:20:58Z",
+   "kind": "record",
+   "log": "fetch-log line 3465 of an earlier log; taken from the fetch tool’s cache"
+  }
+ }
+}

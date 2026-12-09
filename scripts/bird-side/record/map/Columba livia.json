@@ -1,0 +1,133 @@
+{
+ "bird": "Columba livia",
+ "fills": [
+  {
+   "area": "su-SCT",
+   "kind": "lives",
+   "words": "Along the coast of Scotland",
+   "fact": "map1"
+  },
+  {
+   "area": "su-WLS",
+   "kind": "lives",
+   "words": "along the coast of Wales and to one spot in Cumberland, as well as to the Isle of Man",
+   "fact": "map2"
+  },
+  {
+   "area": "IMN",
+   "kind": "lives",
+   "words": "along the coast of Wales and to one spot in Cumberland, as well as to the Isle of Man",
+   "fact": "map2"
+  },
+  {
+   "area": "IRL",
+   "kind": "lives",
+   "words": "In Ireland, especially among the rugged wave-hollowed cliffs facing the Atlantic, the Rock-Dove is abundant",
+   "fact": "map3"
+  },
+  {
+   "area": "FRO",
+   "kind": "lives",
+   "words": "In the Færoes this species is plentiful",
+   "fact": "map4"
+  },
+  {
+   "area": "su-NOR",
+   "kind": "lives",
+   "words": "in Scandinavia it is very local",
+   "fact": "map5",
+   "why": "the book’s own words are “in Scandinavia it is very local”; and a ruling of the map’s owner (7 Dec 2026): for a book’s “Scandinavia” the main part of Norway and Sweden are filled, each whole",
+   "why_fact": "map5w"
+  },
+  {
+   "area": "SWE",
+   "kind": "lives",
+   "words": "in Scandinavia it is very local",
+   "fact": "map5",
+   "why": "the book’s own words are “in Scandinavia it is very local”; and a ruling of the map’s owner (7 Dec 2026): for a book’s “Scandinavia” the main part of Norway and Sweden are filled, each whole",
+   "why_fact": "map5w"
+  },
+  {
+   "area": "su-ESX",
+   "kind": "lives",
+   "words": "the various ranges of Spain and Italy",
+   "fact": "map9"
+  },
+  {
+   "area": "su-ITX",
+   "kind": "lives",
+   "words": "the various ranges of Spain and Italy",
+   "fact": "map9"
+  },
+  {
+   "area": "su-ESC",
+   "kind": "lives",
+   "words": "Individuals from the Canaries",
+   "fact": "map7"
+  },
+  {
+   "area": "AFG",
+   "kind": "lives",
+   "words": "Afghanistan, Northern India and Kashmir",
+   "fact": "map8"
+  },
+  {
+   "area": "IND",
+   "kind": "lives",
+   "words": "Afghanistan, Northern India and Kashmir",
+   "fact": "map8"
+  }
+ ],
+ "not_drawn": [
+  {
+   "words": "the Channel Islands—this species is little known; while it is very local in Devonshire, and only a few frequent the cliffs of Cornwall",
+   "why": "the book says only that the bird is little known in the Channel Islands; Devonshire and Cornwall are names no area of the map’s set has",
+   "fact": "nd1"
+  },
+  {
+   "words": "to one spot in Cumberland",
+   "why": "no area of the map’s set has that name",
+   "fact": "nd2"
+  },
+  {
+   "words": "near Flamborough Head",
+   "why": "a headland; no area of the map’s set has that name",
+   "fact": "nd3"
+  },
+  {
+   "words": "in the Shetlands and Orkneys, as well as in the Hebrides",
+   "why": "groups of islands; the map does not draw them by themselves",
+   "fact": "nd4"
+  },
+  {
+   "words": "in the rest of Europe it is decidedly uncommon",
+   "why": "“the rest of Europe” is no single area of the map’s set, and a fill of the whole continent would take in lands that these words set apart",
+   "fact": "nd9"
+  },
+  {
+   "words": "the Pyrenees",
+   "why": "a range of mountains, which the map does not draw",
+   "fact": "nd5"
+  },
+  {
+   "words": "the coasts and rocky islands in the west of the Mediterranean",
+   "why": "coasts and islands of a sea, told by a direction; no area of the map’s set has that name",
+   "fact": "nd6"
+  },
+  {
+   "words": "the Jordan valley",
+   "why": "the valley of a river; the map draws no river",
+   "fact": "nd7"
+  },
+  {
+   "words": "Baluchistan",
+   "why": "the first name of the book’s row of four; the map has no area to fill for it, and draws the two names after it",
+   "fact": "nd8"
+  },
+  {
+   "words": "Kashmir",
+   "why": "the last name of the book’s row of four; the map has no area for it alone, and the book goes on to set “about Gilgit and eastward” apart for another bird",
+   "fact": "nd10"
+  }
+ ]
+}

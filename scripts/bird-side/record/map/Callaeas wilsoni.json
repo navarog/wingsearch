@@ -1,0 +1,12 @@
+{
+ "bird": "Callaeas wilsoni",
+ "fills": [
+  {
+   "area": "su-NZN",
+   "kind": "lives",
+   "words": "the North Island",
+   "fact": "map1"
+  }
+ ],
+ "not_drawn": []
+}

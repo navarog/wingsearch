@@ -39,10 +39,12 @@ const table = (file: string) => {
   const columns = head.split('\t')
   return lines.map(line => Object.fromEntries(line.split('\t').map((cell, k) => [columns[k], cell])))
 }
-const CARDS: { id: number, 'Common name': string, 'Scientific name': string }[] = JSON.parse(repo('src/assets/data/master.json'))
+// A bird of the part is a bird card or a hummingbird card: the two kinds are two files of the card data.
+const CARDS: { id: number, 'Common name': string, 'Scientific name': string, hummingbird: boolean }[] = ['master.json', 'hummingbirds.json']
+  .flatMap(file => JSON.parse(repo(`src/assets/data/${file}`)).map((card: object) => ({ ...card, hummingbird: file === 'hummingbirds.json' })))
 const BIRDS = Object.entries(JSON.parse(repo('src/assets/data/bird-side/index.json')).birds as Record<string, string>).map(([bird, slug]) => {
   const card = CARDS.find(c => c['Scientific name'] === bird)
-  return { bird, slug, id: card.id, name: card['Common name'] }
+  return { bird, slug, id: card.id, name: card['Common name'], hummingbird: card.hummingbird }
 })
 const the = (slug: string) => BIRDS.find(bird => bird.slug === slug)
 const THREE = [the('trumpeter-swan'), the('red-junglefowl'), the('sri-lanka-frogmouth')]
@@ -50,6 +52,10 @@ const PLATES: Record<string, unknown> = JSON.parse(repo('src/assets/data/plates.
 // Every bird that has the part and a historical plate, read from the two files the build ships: a plate that is
 // added to the pack, or held back, changes this list and no line of this file.
 const WITH_PLATE = BIRDS.filter(bird => bird.id in PLATES)
+// The room a page that goes on under its plate holds for the plate's credit below 1200px, as the page's stylesheet
+// writes it: the room of the narrowest column a plate has on a bird's page.
+const ROOM_UNDER_A_PLATE = Number(repo('src/app/bird-card/bird-card-detail/bird-card-detail.component.scss')
+  .match(/\.with-plate \.sheet:has\(> \.bird-side\) > \.hero \{\s*--caption-room: (\d+)px;/)[1])
 const OTHER_LANGUAGES = readdirSync(join(ROOT, 'src/assets/data/i18n')).map(file => file.replace(/\.json$/, ''))
 /**
  * The marks of a text that is a line of the record without being a statement: a passage and where it stands,
@@ -287,9 +293,11 @@ async function picturesLost(page: Page) {
  * the wingspan, which holds the address Wikidata names as its source (https://app.bto.org/birdfacts/results/…),
  * a word with no place to break that is wider than the box's line. On other pages it runs through the box's
  * padding to the box's edge; on these it is 2 or 3px wider than the box, which then scrolls sideways.
- * The Eurasian Wryneck's box also holds the address of an archived copy of that page, a longer word than any
- * box is wide: it scrolls sideways by 316px on the phone, and by 124px in a window 1280px wide, where it is the
- * one box that does (`KNOWN_TO_SCROLL_IN_A_WIDE_WINDOW`).
+ * The Eurasian Wryneck's box and the Willow Tit's also hold the address of an archived copy of that page, a
+ * longer word than any box is wide: they scroll sideways by 316 and 327px on the phone, and by 124 and 135px in
+ * a window 1280px wide, where they are the boxes that do (`KNOWN_TO_SCROLL_IN_A_WIDE_WINDOW`).
+ * One box is behind another statement: the Pheasant Coucal's behind a habitat of Wikidata's, whose source is an
+ * address of the IUCN Red List with a comma after it; it scrolls sideways by 47px on the phone.
  * The pages' own browser tests look at the width of a page and not of a box. Pinned and not mended here: a page
  * is changed where it is made. A pin whose box no longer scrolls fails, so it goes with the correction.
  */
@@ -300,9 +308,12 @@ const KNOWN_TO_SCROLL: Record<string, string[]> = {
   'dartford-warbler': ['p-dartford-warbler-span'],
   'garden-warbler': ['p-garden-warbler-span'],
   'eurasian-wryneck': ['p-eurasian-wryneck-span'],
+  'willow-tit': ['p-willow-tit-span'],
+  'pheasant-coucal': ['p-pheasant-coucal-hab4'],
 }
 const KNOWN_TO_SCROLL_IN_A_WIDE_WINDOW: Record<string, string[]> = {
   'eurasian-wryneck': ['p-eurasian-wryneck-span'],
+  'willow-tit': ['p-willow-tit-span'],
 }
 
 /**
@@ -471,11 +482,11 @@ for (const [index, { slug, id, name }] of BIRDS.entries()) {
     await expect(page.locator('.card-page .sheet .card-content .title'), where).toHaveText(card('common'))
     expect(card('scientific'), where).toBe(the(slug).bird)
 
-    // The parts in their order (a bird of which the sources say nothing for one part has nine of the ten), the
-    // row of their names at the top, the sources at the end; one map.
-    const parts = PARTS.filter(part => on.tops.includes(part))
-    expect(parts.length, `${where}: parts`).toBeGreaterThanOrEqual(PARTS.length - 1)
-    expect(on.tops, where).toEqual(['bird', ...parts, 'sources'])
+    // The parts in their order, the row of their names at the top, the sources at the end; one map. A page has the
+    // parts its record has statements of, and no other: the build leaves out a part of which the bird's sources
+    // say nothing and puts no line in its place, so most pages have the ten, some nine, and a few seven or eight.
+    const parts = PARTS.filter(part => lines.some(row => row.part === part))
+    expect(on.tops, `${where}: the parts the record has statements of, in the page’s order`).toEqual(['bird', ...parts, 'sources'])
     expect(on.jumps, `${where}: the row of names leads to the parts`).toEqual(parts)
     expect(on.maps, where).toBe(1)
     expect(on.last, `${where}: the part is the last of the sheet`).toBe(true)
@@ -1143,13 +1154,13 @@ const mapLines = (page: Page) => side(page).locator('svg.rangemap:not(.seenmap)'
 // last one, two or three maps of the index, and the last of the index is the Silvereye's, which has a
 // third of a floor alone at the desktop's size: with 193 birds that test had 1.10 times what its floor
 // asks, and with any one bird but the Silvereye taken out it was two maps, the Silvereye's and the
-// one before it, under a floor with no pixel wrong (8 Dec 2026). Of the 193 maps of that day five are
-// under a floor alone at the desktop's size (a map of a coast and a few islands has next to nothing to
-// compare), and of the tests the one that comes nearest has 1.34 times what its floor asks; with any
-// one bird taken out no test is under a floor. The tests follow the index, so a bird that gets the
-// part moves the birds after it from test to test: of the orders those birds could stand in, about
-// one in seventeen has a test under a floor at the desktop's size, and none at the phone's, where a
-// map has five times the pixels. A test that falls under a floor with no pixel wrong has small maps
+// one before it, under a floor with no pixel wrong (8 Dec 2026). Of the 392 maps the list has since,
+// twenty-five are under a floor alone at the desktop's size (a map of a coast and a few islands has
+// next to nothing to compare), and of the tests the one that comes nearest has 1.28 times what its
+// floor asks; with any one bird taken out no test is under a floor. The tests follow the index, so a
+// bird that gets the part moves the birds after it from test to test: of the orders those birds could
+// stand in, about one in nine has a test under a floor at the desktop's size, and none at the phone's,
+// where a map has five times the pixels. A test that falls under a floor with no pixel wrong has small maps
 // that came to stand together; it says nothing against a map.
 //
 // A test loads its first bird from the card's address, and the page then goes on to each next bird
@@ -1396,7 +1407,9 @@ async function deviceFonts(page: Page, context: BrowserContext) {
     }
     return ways.size
   })
-  expect(ways, 'the ways the part sets text').toBeGreaterThan(5)
+  // Five ways are on every page: the small capitals over a part, the plain text, a heading, the small "i" and a
+  // statement. A page with a figure, a word set apart, a book's title or a book's words has more, and most do.
+  expect(ways, 'the ways the part sets text').toBeGreaterThanOrEqual(5)
   // A probe can ask for a file of signs that nothing laid out has asked for yet: a box that was never opened holds such a sign.
   await twoFrames(page)
   await page.evaluate(() => document.fonts.ready)
@@ -1678,7 +1691,7 @@ const WIDTHS = {
   desktop: [[761, 800], [900, 800], [1199, 800], [1200, 800], [1280, 800], [1440, 800]],
   phone: [[320, 640], [390, 844], [760, 900]],
 }
-for (const [n, { id, name }] of WITH_PLATE.entries()) {
+for (const [n, { id, name, hummingbird }] of WITH_PLATE.entries()) {
   const moves = `nothing under the plate of a bird’s page moves when the plate’s credit arrives (${name})`
   test(`with the historical plates chosen, ${moves}`, async ({ page, context, baseURL, isMobile }) => {
     const widths = isMobile ? WIDTHS.phone : WIDTHS.desktop
@@ -1721,7 +1734,12 @@ for (const [n, { id, name }] of WITH_PLATE.entries()) {
       expect(after.get(width).partWide, `${at}: the part is no wider than a passed page’s`).toBeLessThanOrEqual(1064)
       if (width < 1200) {
         // What makes that room enough for every credit: it is the narrowest column's, and the credit is no narrower here.
-        expect(after.get(width).room, `${at}: the room held is the room of the plate's narrowest column`).toBe(column.room)
+        // A hummingbird's page holds less in that column than a bird's, its credit having no sentence about a beak, and
+        // under 1200px the one rule for a page that goes on under its plate holds the bird's room on it too.
+        if (hummingbird) {
+          expect(after.get(width).room, `${at}: the room held is the room of the narrowest column of a bird’s plate`).toBe(ROOM_UNDER_A_PLATE)
+          expect(column.room, `${at}: which is no less than the room of the plate’s own narrowest column`).toBeLessThanOrEqual(ROOM_UNDER_A_PLATE)
+        } else expect(after.get(width).room, `${at}: the room held is the room of the plate's narrowest column`).toBe(column.room)
         expect(after.get(width).wide, `${at}: the credit is at least as wide as in that column`).toBeGreaterThanOrEqual(column.wide)
       }
     }

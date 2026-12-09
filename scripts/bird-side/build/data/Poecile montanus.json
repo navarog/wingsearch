@@ -1,0 +1,50 @@
+{
+ "schema": "bird-side/1",
+ "scientific": "Poecile montanus",
+ "common": "Willow Tit",
+ "card": {
+  "id": 445,
+  "common": "Willow Tit",
+  "set": "asia",
+  "points": 2.0,
+  "wingspan_cm": 20,
+  "egg_limit": 3.0,
+  "nest": "cavity",
+  "habitats": [
+   "forest"
+  ],
+  "food": {
+   "invertebrate": 1,
+   "seed": 1,
+   "fruit": 1
+  },
+  "food_or": true,
+  "food_alt": false,
+  "continents": [
+   "Europe",
+   "Asia"
+  ],
+  "fact_line": "These birds have been recorded storing up to 200 food items in a day.",
+  "power": "Cache 1 [invertebrate], [seed], or [fruit] from the birdfeeder on this bird, if there is one.",
+  "color": "brown",
+  "predator": false,
+  "from": "the site’s repository (github.com/navarog/wingsearch), src/assets/data/master.json at commit a9ccdc7 of its master branch (4 Dec 2026, 18:32 UTC)"
+ },
+ "names": [],
+ "headings": [],
+ "items": [],
+ "book": "none",
+ "look": {
+  "file": "look/Poecile montanus.json",
+  "result": "a line set as a heading carries the name: read the leaf",
+  "volumes_searched": 54,
+  "volumes_not_searched": 0,
+  "headings_found": 34,
+  "lines_to_read": 75,
+  "read_by_a_person": "Read on the text layer, 7 Dec 2026, the leaves the look names. No heading is this bird’s. Every heading and line with the species word names another bird under another genus: the Tree Sparrow (Passer montanus, Pyrgita montana) in Saunders, McGregor, both of Gould’s books of Europe and Britain and the British Museum’s Catalogue, vol. 12; the Twite (Linaria montana) in Gould; a parrot, a hornbill, a woodpecker and a babbler in McGregor; a chat in Gould’s Birds of Asia; and birds of other families in the Catalogue and in Gray’s lists. The lines that begin “P. montanus” or “P. montana” stand in other birds’ accounts and entries. “Tits” in Gould’s Birds of Great Britain, vol. 5, leaf 211, is a stray line of an index. The headings of the genus Parus are other tits’; Saunders’s accounts of the tits (leaves 247 and 248 among them) name no willow tit. No held book has an account of this bird: it is written without a book."
+ },
+ "page": {},
+ "left_out": [],
+ "dropped": [],
+ "uses": []
+}

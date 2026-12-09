@@ -1,0 +1,815 @@
+{
+ "bird": "Lanius cristatus",
+ "slug": "brown-shrike",
+ "name": "Brown Shrike",
+ "sources": {
+  "wikipedia": "Brown_shrike",
+  "wikidata": "Q790616"
+ },
+ "why": [
+  "Both sources know the bird by the habit behind the shrikes’ other name: it spikes what it catches on thorns, and the 1880 book calls it a Butcher-bird and tells of a white-eye that one impaled. So the lead is the butcher bird, with the black mask that the article’s opening also puts forward; the page has no picture, because the packet names no figure of the book, and opens with its lead and a ruler of Wikidata’s two weights.",
+  "The book is one of the birds of Sri Lanka, where the bird is a visitor of the cool season: the page tells its calendar, its haunts and its temper there as the book’s, gives the book’s measures in the book’s own inches, and fills the map from the book’s words and, for the lands where the forms breed and winter, from the article’s sentences. The article has no length, no weight and no wingspan, so Size and look is the book’s measures and the article’s colours."
+ ],
+ "parts": [
+  {
+   "part": "lead",
+   "title": "The butcher bird",
+   "tiles": [
+    {
+     "line": {
+      "id": "lead1",
+      "say": "It is a shrike, and like other shrikes it spikes its prey on thorns.",
+      "on": [
+       "wp:lead/p1/s1",
+       "wp:Behaviour_and_ecology/p3/s2"
+      ]
+     },
+     "more": {
+      "id": "lead1b",
+      "say": "Some shrikes go by the name “butcher birds” because of how they feed. Lanius, the name of the genus, comes from the Latin for “butcher”.",
+      "on": [
+       "wp:lead/p1/s3"
+      ]
+     },
+     "big": true
+    },
+    {
+     "line": {
+      "id": "lead2",
+      "say": "An 1880 book on the birds of Sri Lanka calls this shrike a “Butcher-bird” too. Its food is almost entirely insects, the book says, yet it is occasionally guilty of the family’s “crime”: a Mr. Bligh told the writer he had known it to impale a White-eye, in the manner of the European species.",
+      "on": [
+       "voice3",
+       "food2"
+      ]
+     }
+    },
+    {
+     "ruler": {
+      "rows": [
+       {
+        "label": "A grown bird’s weight",
+        "stat": {
+         "id": "w-adult",
+         "wd": "P2067:2"
+        }
+       },
+       {
+        "label": "Its weight at birth",
+        "other": true,
+        "stat": {
+         "id": "w-birth",
+         "wd": "P2067:1"
+        }
+       }
+      ],
+      "note": "Both figures are Wikidata’s. It names one work, on the body sizes of birds, as its source for each."
+     }
+    },
+    {
+     "line": {
+      "id": "lead3",
+      "say": "A black “bandit-mask” runs through its eye, as it does on most other shrikes. Over the mask is a white brow, and in winter the mask can be paler.",
+      "on": [
+       "wp:lead/p2/s1",
+       "wp:Description/p1/s2"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "size",
+   "title": "Size and look",
+   "tiles": [
+    {
+     "line": {
+      "id": "size-book",
+      "say": "An 1880 book on the birds of Sri Lanka gives these measures of a grown male and of a female, the length in inches:",
+      "on": [
+       "size13"
+      ]
+     },
+     "more": {
+      "id": "size-book-q",
+      "quote": "size13"
+     }
+    },
+    {
+     "line": {
+      "id": "look1",
+      "say": "Above it is mainly brown, and its tail has a rounded end. Below it is creamy, and rufous on the belly and flanks. The brown wings have no white “mirror” patches.",
+      "on": [
+       "wp:Description/p1/s1",
+       "wp:Description/p1/s3",
+       "wp:Description/p1/s4"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "sexes",
+      "say": "A female’s mask is dark brown, less well marked than a male’s, and she tends to have fine scalloping below.",
+      "on": [
+       "wp:Description/p1/s5"
+      ]
+     },
+     "more": {
+      "id": "sexes-b",
+      "say": "Out of doors that difference is hard to use. It has been tested in Japan, on breeding birds, among which a brood patch gives the female away: several measurements used together tell male from female for about 90% of those birds.",
+      "on": [
+       "wp:Description/p1/s6",
+       "wp:Description/p1/s7"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "habitat",
+   "tiles": [
+    {
+     "line": {
+      "id": "hab1",
+      "say": "Open scrub is where it is mainly found. There it perches on top of thorny bushes, on the lookout for prey.",
+      "on": [
+       "wp:lead/p2/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "hab2",
+      "say": "Among the kinds of country it breeds in are taiga, and anything from forest to semi-desert.",
+      "on": [
+       "wp:Behaviour_and_ecology/p2/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "hab3",
+      "say": "An 1880 book on the birds of Sri Lanka says it frequents bushy land, scrubby ground that is not farmed, hedge-rows and the borders of jungle: every place with low trees and shrubs, on whose tops it perches.",
+      "on": [
+       "voice3"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "food",
+   "tiles": [
+    {
+     "tiles": [
+      {
+       "icon": "delapouite/flying-beetle",
+       "word": {
+        "id": "eat1",
+        "wpw": "wp:Behaviour_and_ecology/p3/s1",
+        "from": "insects"
+       }
+      },
+      {
+       "icon": "delapouite/cricket",
+       "word": {
+        "id": "eat2",
+        "word": "habitat12",
+        "from": "grasshoppers",
+        "to": "grasshoppers"
+       }
+      }
+     ],
+     "tiles_note": "“insects” is Wikipedia’s word, “grasshoppers” is the 1880 book’s. A scarab beetle stands for “insects”."
+    },
+    {
+     "line": {
+      "id": "food1",
+      "say": "Insects are its main food, especially butterflies and moths (the article’s word is Lepidoptera). Sometimes it also preys on lizards and small birds.",
+      "on": [
+       "wp:Behaviour_and_ecology/p3/s1",
+       "wp:Behaviour_and_ecology/p3/s3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "food2",
+      "say": "Typically it sits on a perch looking out for prey, then flies down at it, towards the ground.",
+      "on": [
+       "wp:Behaviour_and_ecology/p3/s5"
+      ]
+     },
+     "more": {
+      "id": "food2b",
+      "say": "The writer of an 1880 book often saw it on the ground, chasing grasshoppers: it darted at them as they flew out of the grass.",
+      "on": [
+       "habitat12"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "nesting",
+   "tiles": [
+    {
+     "figs": [
+      {
+       "kicker": "Eggs in a clutch",
+       "stat": {
+        "id": "clutch",
+        "fig": "2–6",
+        "unit": "eggs",
+        "as": "two to six eggs",
+        "on": [
+         "wp:Behaviour_and_ecology/p2/s1"
+        ]
+       }
+      }
+     ]
+    },
+    {
+     "line": {
+      "id": "nest1",
+      "say": "The nest is built in a bush or a tree.",
+      "on": [
+       "wp:Behaviour_and_ecology/p2/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "eggs1",
+      "say": "The eggs are laid in the breeding season, which is June or late May.",
+      "on": [
+       "wp:Behaviour_and_ecology/p2/s1"
+      ]
+     }
+    },
+    {
+     "card": {
+      "id": "card-nest",
+      "card": "nest"
+     },
+     "label": "On the game card, the nest is:"
+    }
+   ]
+  },
+  {
+   "part": "behaviour",
+   "tiles": [
+    {
+     "line": {
+      "id": "beh1",
+      "say": "It migrates. Studies of ringed birds show strong loyalty to the places where they winter: often a bird returns to the same spot winter after winter.",
+      "on": [
+       "wp:Behaviour_and_ecology/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "beh2",
+      "say": "Soon after arriving it starts to set up a winter territory. Its loud calls, a chatter or a rattle, are distinctive.",
+      "on": [
+       "wp:Behaviour_and_ecology/p1/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "beh3",
+      "say": "The song it sings in winter quarters is faint. It somewhat resembles a rosy starling’s call, and mimicry of other birds is often part of it.",
+      "on": [
+       "wp:Behaviour_and_ecology/p1/s6"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "beh4",
+      "say": "An 1880 book on the birds of Sri Lanka has it flying from the top of one low tree or shrub to another, repeatedly uttering its harsh cry. Its writer also saw it cross a road with prodigious hops, holding itself very erect.",
+      "on": [
+       "voice3",
+       "habitat12"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "range",
+   "map": {
+    "fills": [
+     {
+      "area": "LKA",
+      "kind": "winters",
+      "word": {
+       "id": "map1",
+       "word": "range2",
+       "from": "a very abundant species in Ceylon during the cool season",
+       "to": "a very abundant species in Ceylon during the cool season"
+      },
+      "why": {
+       "id": "map1w",
+       "quote": "range5"
+      }
+     },
+     {
+      "area": "su-INX",
+      "kind": "winters",
+      "word": {
+       "id": "map2",
+       "word": "range6",
+       "from": "spread throughout India during the cold season",
+       "to": "spread throughout India during the cold season"
+      }
+     }
+    ],
+    "not_drawn": [
+     {
+      "word": {
+       "id": "nd1",
+       "word": "range8",
+       "from": "not found in the Nicobars",
+       "to": "not found in the Nicobars"
+      },
+      "why": "the book says the bird is missing there"
+     },
+     {
+      "word": {
+       "id": "nd2",
+       "word": "range8",
+       "from": "a cold-weather visitant to the Province of Tenasserim",
+       "to": "a cold-weather visitant to the Province of Tenasserim"
+      },
+      "why": "a province, named on Mr. Hume’s word"
+     }
+    ]
+   },
+   "which": {
+    "id": "which",
+    "say": "India is drawn as its main part: the book calls the bird a straggler to the Andamans, which are filled for a sentence of Wikipedia’s, and says it is not found in the Nicobars, which are not drawn. The Province of Tenasserim, which the book also names, is not drawn for the book’s words; Myanmar, where it lies, is filled for a sentence of Wikipedia’s. The book believes the winter birds come from Tibet, Mongolia and perhaps eastern Siberia: that is where a migration starts, and fills nothing here; Mongolia, Siberia and China are filled for sentences of Wikipedia’s.",
+    "on": [
+     "range2",
+     "range6",
+     "range8",
+     "range9"
+    ]
+   },
+   "map_wikipedia": [
+    {
+     "area": [
+      "MNG",
+      "su-RUA"
+     ],
+     "kind": "breeds",
+     "rule": "end",
+     "word": {
+      "id": "mapw1",
+      "wpw": "wp:Distribution/p1/s1",
+      "from": "Mongolia",
+      "to": "Siberia"
+     }
+    },
+    {
+     "area": [
+      "RU-SAK",
+      "JPN"
+     ],
+     "kind": "breeds",
+     "rule": "named",
+     "word": {
+      "id": "mapw2",
+      "wpw": "wp:Distribution/p1/s3",
+      "from": "Sakhalin",
+      "to": "Japan"
+     }
+    },
+    {
+     "area": [
+      "PRK",
+      "KOR"
+     ],
+     "kind": "breeds",
+     "rule": "named",
+     "word": {
+      "id": "mapw3",
+      "wpw": "wp:Distribution/p1/s4",
+      "from": "Korea"
+     }
+    },
+    {
+     "area": "su-CHI",
+     "kind": "breeds",
+     "rule": "part",
+     "word": {
+      "id": "mapw4",
+      "wpw": "wp:Distribution/p1/s4",
+      "from": "China"
+     }
+    },
+    {
+     "area": "MMR",
+     "kind": "winters",
+     "rule": "named",
+     "word": {
+      "id": "mapw9",
+      "wpw": "wp:Distribution/p1/s1",
+      "from": "Myanmar"
+     }
+    },
+    {
+     "area": "MYS",
+     "kind": "winters",
+     "rule": "part",
+     "word": {
+      "id": "mapw5",
+      "wpw": "wp:Distribution/p1/s1",
+      "from": "Malay Peninsula"
+     }
+    },
+    {
+     "area": [
+      "su-CHH",
+      "ID-AC",
+      "ID-SU",
+      "ID-SB",
+      "ID-RI",
+      "ID-JA",
+      "ID-SS",
+      "ID-BE",
+      "ID-LA",
+      "ID-BT",
+      "ID-JK",
+      "ID-JB",
+      "ID-JT",
+      "ID-YO",
+      "ID-JI"
+     ],
+     "kind": "winters",
+     "rule": "named",
+     "word": {
+      "id": "mapw6",
+      "wpw": "wp:Distribution/p1/s3",
+      "from": "Hainan",
+      "to": "Java"
+     }
+    },
+    {
+     "area": [
+      "TWN",
+      "PHL"
+     ],
+     "kind": "winters",
+     "rule": "named",
+     "word": {
+      "id": "mapw7",
+      "wpw": "wp:Distribution/p1/s4",
+      "from": "Taiwan",
+      "to": "Philippines"
+     }
+    },
+    {
+     "area": "su-INA",
+     "kind": "winters",
+     "rule": "named",
+     "word": {
+      "id": "mapw8",
+      "wpw": "wp:Distribution/p1/s4",
+      "from": "Andaman Islands"
+     }
+    }
+   ],
+   "map_note": {
+    "text": "Sri Lanka and India’s main part are filled from a book of 1880, the places marked “Wikipedia” from the article’s sentences. Filled whole, though the source names a part: Russia in Asia (Siberia), mainland China (its east) and Malaysia (the Malay Peninsula). Sumatra and Java are drawn as their provinces. The Kuril islands and the Sundas have no area of their own in the set, and are not drawn as places of their own; nor is the book’s Province of Tenasserim. Asia is filled only in the lands a source names; of South Asia those are India and Sri Lanka. Not filled: Europe, Canada and the United States, where the birds are vagrants; the Nicobars, where the book says it is not found.",
+    "of": [
+     "map1",
+     "map2",
+     "nd2",
+     "nd1",
+     "mapw1",
+     "mapw2",
+     "mapw3",
+     "mapw4",
+     "mapw9",
+     "mapw5",
+     "mapw6",
+     "mapw7",
+     "mapw8",
+     "rng1",
+     "rng1b",
+     "rng2",
+     "rng3",
+     "rng-book"
+    ]
+   },
+   "tiles": [
+    {
+     "line": {
+      "id": "rng1",
+      "say": "Asia is where it mainly lives. Several of its populations are subspecies of their own; they breed in the temperate part and migrate to tropical Asia for the winter.",
+      "on": [
+       "wp:lead/p1/s1",
+       "wp:lead/p2/s2"
+      ]
+     },
+     "more": {
+      "id": "rng1b",
+      "say": "Europe sees it rarely, as a vagrant, and vagrants are on record from Canada and the United States.",
+      "on": [
+       "wp:lead/p2/s3",
+       "wp:Distribution/p2/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "rng2",
+      "say": "Mongolia to Siberia, in the north of Asia, is the breeding range of one form; its winter lands are Myanmar, the Malay Peninsula and South Asia.",
+      "on": [
+       "wp:Distribution/p1/s1"
+      ]
+     },
+     "more": {
+      "id": "rng3",
+      "say": "A form that breeds on Japan, Sakhalin and the Kuril islands winters on Java, Sumatra, Hainan and the Sundas. Another breeds in eastern China and Korea and winters mainly in the Philippines and Taiwan, but also in peninsular India and on the Andaman Islands.",
+      "on": [
+       "wp:Distribution/p1/s3",
+       "wp:Distribution/p1/s4"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "rng-book",
+      "say": "An 1880 book on the birds of Sri Lanka has it arrive in the north of the island in great numbers early in September, spread from there over the whole island, and leave at the latter end of April. For India the article gives August and September for its arrival and April for its departure, and calls the timing very regular.",
+      "on": [
+       "range3",
+       "range5",
+       "wp:Behaviour_and_ecology/p1/s4"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "conservation",
+   "tiles": [
+    {
+     "status": {
+      "id": "status",
+      "wd": "P141"
+     }
+    },
+    {
+     "line": {
+      "id": "con1",
+      "say": "An 1880 book calls it a very abundant species in Sri Lanka during the cool season. Wikipedia’s article calls the species widespread.",
+      "on": [
+       "range2",
+       "wp:lead/p2/s2"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "fun",
+   "facts": [
+    {
+     "head": {
+      "id": "ff1",
+      "say": "It sings with its beak shut. Only the throat can be seen pulsing, though the tail goes up and down as it sings.",
+      "on": [
+       "wp:Behaviour_and_ecology/p1/s7"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff2",
+      "say": "An 1880 book on the birds of Sri Lanka calls it very querulous: its writer knew no bird of the island that gave so much the impression of always being in a rage.",
+      "on": [
+       "habits4"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff3",
+      "say": "Cristatus, the second word of its scientific name, means “crested” in Latin. An 1880 book says Linnaeus chose it because of a crest drawn in error on Edwards’s plate; the article says only that the Latin word has a wider sense than the English one.",
+      "on": [
+       "name9",
+       "wp:lead/p1/s4"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "names",
+   "tiles": [
+    {
+     "line": {
+      "id": "nam1",
+      "say": "The word “shrike” goes back to scríc, Old English for “shriek”: it refers to the shrill call.",
+      "on": [
+       "wp:lead/p1/s5"
+      ]
+     },
+     "more": {
+      "id": "nam1b",
+      "say": "An 1880 book gives two local names, Batti gadu (Telugu) and Curcutea (Bengal), and adds: “on account of its harsh voice”.",
+      "on": [
+       "voice1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam2",
+      "say": "George Edwards, a naturalist from England, pictured and described it in 1747, from a specimen sent to London from Bengal. In 1758 Carl Linnaeus, a naturalist from Sweden, coined the name Lanius cristatus for it and cited Edwards’s work.",
+      "on": [
+       "wp:Taxonomy/p1/s1",
+       "wp:Taxonomy/p1/s3",
+       "wp:Taxonomy/p1/s4",
+       "wp:Taxonomy/p1/s5"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam-old",
+      "say": "An 1880 book heads its account “The Brown Shrike” and lists other English names: Edwards’s “Crested Red or Russet Butcher-bird”, the Rufous-tailed Shrike and the Supercilious Shrike among them, and “Butcher-bird” as its name in India.",
+      "on": [
+       "H:s",
+       "name11"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam4",
+      "say": "Two other shrikes are its close relatives: the red-backed shrike and the isabelline shrike.",
+      "on": [
+       "wp:lead/p1/s2"
+      ]
+     }
+    }
+   ]
+  }
+ ],
+ "status_read": [],
+ "candidates": [
+  {
+   "say": "Birds that come early and claim a territory seem to have an edge over those arriving later.",
+   "on": [
+    "wp:Behaviour_and_ecology/p1/s3"
+   ],
+   "why": "left out for length: Behaviour has its four tiles"
+  },
+  {
+   "say": "While it is in its winter quarters it moults, ahead of migrating.",
+   "on": [
+    "wp:Behaviour_and_ecology/p1/s5"
+   ],
+   "why": "left out for length"
+  },
+  {
+   "say": "One form has a grey crown that shades into the brown of the back, and its young have a brown crown; another has a broad white brow, a richer reddish crown and a redder tail with a white tip.",
+   "on": [
+    "wp:Description/p1/s8",
+    "wp:Description/p1/s10",
+    "wp:Description/p1/s11",
+    "wp:Description/p1/s12"
+   ],
+   "why": "the forms are told apart there by scientific names a child will not keep; left out for length"
+  },
+  {
+   "say": "The Japanese shrike is a name sometimes given to one form, the Philippine shrike to another, which locally also goes by tarat and by pakis-kis. There are four subspecies in all.",
+   "on": [
+    "wp:Distribution/p1/s3",
+    "wp:Distribution/p1/s4",
+    "wp:Taxonomy/p2/s1"
+   ],
+   "why": "cut to keep the page under 60 statements; the Range tells the forms by where they breed and winter"
+  },
+  {
+   "say": "A fourth form, named from the region where the first breeds, is poorly marked, and some count it with the first.",
+   "on": [
+    "wp:Distribution/p1/s2"
+   ],
+   "why": "a point of classification, not a fact of the bird for a child"
+  },
+  {
+   "say": "In Japan two of its forms have been recorded breeding with each other, and one of them has bred with another species of shrike. Where its range meets those of its two close relatives, in central Asia, confusing forms are known, and some forms once counted as brown shrikes now stand with the isabelline shrike.",
+   "on": [
+    "wp:Description/p2/s3",
+    "wp:Description/p2/s1",
+    "wp:Description/p2/s2"
+   ],
+   "why": "left out for length; central Asia is named there for the confusing forms, not as a place the map could fill for this bird"
+  },
+  {
+   "say": "Next to the red-backed shrike’s, its tail is browner and not so red.",
+   "on": [
+    "wp:Description/p1/s9"
+   ],
+   "why": "the sentence stands among those on one subspecies, and it is not clear of which birds it speaks"
+  },
+  {
+   "say": "Does it breed in India? The 1880 book holds it evident that it does not, though Tickell had supposed so, and notes that some were said to stay and breed in the north. The article has a later suggestion that it may breed in Assam’s Cachar Hills, which another ornithologist questioned.",
+   "on": [
+    "range20",
+    "range6",
+    "wp:Distribution/p1/s5"
+   ],
+   "why": "a question both sources leave doubted; the map shows India as a land where it winters, and Assam is not filled for a suggestion"
+  },
+  {
+   "say": "The 1880 book weighs where the winter birds come from: over the ranges east of the Himalayas from Tibet, Mongolia and perhaps eastern Siberia; Père David’s opinion that it goes from India to Lake Baikal, eastern Siberia and southern China; and the writer’s own doubt that it crosses Mongolia and Tibet, with his suggestion of two streams of migrants.",
+   "on": [
+    "range9",
+    "habitat9",
+    "name10"
+   ],
+   "why": "guesses of 1880 about routes, three of them at odds; the article’s sentences give the breeding and wintering lands, and the page keeps to those"
+  },
+  {
+   "say": "The 1880 book says the birds that arrive in the north of Sri Lanka are for the better part immature, and that they considerably outnumber a resident shrike there.",
+   "on": [
+    "range3"
+   ],
+   "why": "left out for length"
+  },
+  {
+   "say": "Wikidata has a “litter size” of 4.9.",
+   "on": [
+    "wd:P7725"
+   ],
+   "why": "no whole number: by its look a mean, and the item does not say so; a page may not show it as a count. The article’s two to six eggs stand as the clutch"
+  },
+  {
+   "say": "Wikidata has 13 days for the eggs.",
+   "on": [
+    "wd:P7770"
+   ],
+   "why": "its source is the Handbook of the Birds of the World, a work this site links and never copies"
+  },
+  {
+   "say": "The game card prints a wingspan of 24 cm, grassland as the habitat, and invertebrates and rodents as food.",
+   "on": [
+    "card:wingspan_cm"
+   ],
+   "why": "a page shows only the nest from the card; no source in hand gives a wingspan or names rodents"
+  },
+  {
+   "say": "The 1880 book also lists the Crested Red Shrike and the Woodchat Shrike among its English names.",
+   "on": [
+    "name11"
+   ],
+   "why": "a list of names without their meaning is no line for a child; three of the listed names stand on the page"
+  }
+ ],
+ "not_found": [
+  {
+   "id": "nf-span",
+   "what": "wingspan",
+   "none": "a wingspan.",
+   "looked": "Wikipedia, “Brown shrike”, the revision of 27 November 2026: no sentence gives one, nor does its box, a list or a caption. Wikidata, item Q790616, as it stood on 15 November 2026: no wingspan. Legge, 1880, vol. 1, p. 377: the only measures of a wing are “wing 3·4 to 3·55” for the male and “wing 3·4 to 3·5” for the female; no spread of the wings is given."
+  },
+  {
+   "id": "nf-threat",
+   "what": "threats",
+   "none": "a threat to the bird, or whether its numbers rise or fall.",
+   "looked": "Wikipedia, “Brown shrike”, the revision of 27 November 2026: no sentence speaks of either. Wikidata, item Q790616, as it stood on 15 November 2026: the status alone. Legge, 1880, vol. 1, pp. 377–382, the passages kept: nothing on either."
+  }
+ ],
+ "doubts": [
+  "The picture: the packet names no figure of the book, so the page has no hero and opens with its lead and a ruler of two rows (Wikidata’s two weights).",
+  "Length: the article gives none, in a sentence or elsewhere. The only length in hand is the 1880 book’s, 7·5 to 7·7 inches for the male and 7·4 to 7·6 for the female; it stands in the book’s own words and unit, as a quotation, not as a figure. The passage does not say which birds were measured, so the page says only that the book is one of the birds of Sri Lanka.",
+  "Weight: the article has none. Wikidata has two masses with one reference of their own (a work on the body sizes of birds): 33 gram marked as adult weight and 3.2 gram marked as birth weight. They stand on one ruler in the lead, each row named by Wikidata’s mark; “at birth” is Wikidata’s word for a bird that hatches. The source is a collection of body sizes across many species, not one small study, so the figures stand as rows.",
+  "Wingspan: no source in hand gives one (the article, the item, the book’s wing lengths are of the folded wing); the game card prints 24 cm, which a page does not show. A note says so in the sources.",
+  "Clutch: the article’s two to six eggs stand as the figure. Wikidata’s 4.9 is a mean by its look and may not be shown; Wikidata’s 13 days on the eggs rest on a work this site only links.",
+  "The name cristatus, two accounts: the 1880 book says Linnaeus named the bird for a crest wrongly drawn on Edwards’s plate; the article says the Latin word is meant more broadly than the English one, and elsewhere gives “plumed” as a second meaning. Both stand in one fun fact, each as its source’s; neither is ranked.",
+  "Edwards’s English name: the article spells its third word “Russit”, the 1880 book “Russet”. The page gives the name as the book lists it, in a line that names the book.",
+  "The two local names of the 1880 book: the words about the harsh voice stand in brackets after the second name, and the passage does not show whether they are meant of both. The line gives the two names and then the book’s words, and does not decide.",
+  "Breeding in India: the book says it is evident that the bird does not breed there, yet reports that some were said to stay and breed in the north; the article has a suggestion of breeding in Assam that was questioned. Neither is on the page (candidates); the map shows India’s main part under “Winters”.",
+  "The Andamans: the 1880 book, after Hume, calls the bird a straggler there; the article names the islands as a place where one form winters. The newer source stands: the Andaman Islands are filled for the article’s sentence, and the line under the legend says what the book calls them.",
+  "The book’s account of where the winter birds come from (Tibet, Mongolia, perhaps eastern Siberia; Lake Baikal and southern China in another writer’s opinion; the Hoang-ho valley, Burma, the Trans-Baikal region and China in the writer’s own suggestion of two streams) is a set of guesses about a migration, and fills nothing on the map. Mongolia, Siberia and China are filled for the article’s sentences.",
+  "A footnote of the book, by the writer’s reading of it, treats the grey-headed bird of the Philippines as a species of its own; the article counts it as a form of this species. No kept passage speaks of it, and the page says of that form only what the article says.",
+  "The map, the book’s fills (Legge, 1880; both “Winters”): Sri Lanka for the very abundant species in Ceylon during the cool season, with the departure at the latter end of April as the ground of the legend’s word; India’s main part for “spread throughout India during the cold season” (the main part, because the book names the Andamans and the Nicobars apart, the one for a straggler, the other as a place where the bird is not found). The Nicobars are listed as not drawn. So is the Province of Tenasserim: a book’s fill is held to the name of its area, and Tenasserim is the name of a province that no area of the set bears, not an older name of Myanmar. A first form of this map filled Myanmar for those words of the book and its second reader agreed; the builder had it mended, because a like fill on another page was read false. Myanmar is now filled for the article’s sentence.",
+  "The map, the places from sentences: Mongolia and Russia in Asia under “Breeds” by the clause “end” (the two ends of the first form’s breeding range, which join each other and China on the map; Siberia is drawn as Russia in Asia by ruling 3); Sakhalin and Japan under “Breeds” by “named” (the Kuril islands, named between them, have no area of their own); North and South Korea for “Korea”, “Breeds”, by “named”; mainland China under “Breeds” by “part” (the sentence says its east; the set’s region called East China is a fixed group of provinces and not the same thing, so it is not used); Myanmar under “Winters” by “named” (the first form’s winter land, named outright); Malaysia under “Winters” by “part” (the Malay Peninsula); Hainan, and Sumatra and Java as their provinces, under “Winters” by “named”; Taiwan and the Philippines, and the Andaman Islands, under “Winters” by “named”.",
+  "Between the rulings, China: one sentence names its east as a breeding land (a part the set does not have: filled whole by “part”), another names Hainan as a wintering land (a part the set has). China is drawn as its main part under “Breeds” and Hainan under “Winters”, as a land is drawn as its main part where its far part is named by itself; the rule that a land is filled only in the parts a sentence names was not read as taking the mainland out.",
+  "Between the rulings, Sumatra and Java: the set has no area of either name, only provinces. Following the Black Drongo’s page, Java is filled as its six provinces and Sumatra as the eight on the island itself (Aceh, Sumatera Utara, Sumatera Barat, Riau, Jambi, Sumatera Selatan, Bengkulu, Lampung); which provinces lie on which island is the writer’s own knowledge, not from a source in hand. The Sundas, named after them, are a group of islands under a name no area has, and are not filled.",
+  "Between the rulings, South Asia: the article names it whole as the first form’s winter land. The set’s Southern Asia would hold India and Sri Lanka, which the book already fills, so it cannot be a fill from a sentence; and no source names the other lands of it one by one. The map shows less than the line says (ruling B), and the line under the map says so.",
+  "Asia: the article’s opening places the bird mainly in Asia. The continent is not filled for that: a fill of all Asia from a sentence would hold the book’s three fills, and the lands of the forms are named one by one. The line under the map says that Asia is filled only in the lands a source names.",
+  "Between the rulings, Europe: one sentence calls the bird rare in Europe, which by ruling 3 alone would be filled; the article’s opening calls the birds that reach North America and Europe vagrants. A land named for vagrants is not filled, so Europe stays plain, with Canada and the United States, and the line under the map says why.",
+  "Sakhalin lies inside Russia in Asia, which is filled under the same kind for “Siberia”; it is listed all the same, because the sentence names it outright.",
+  "S3: no sentence of the article speaks of a status; only its box names one, the same as Wikidata’s. status_read is empty.",
+  "Food pictures: “insects” under the scarab beetle was read before (a stand-in, named under the pictures). “grasshoppers” under the cricket picture, the book’s word, is a new pair for this page, to be read by the reader of pictures.",
+  "Conservation: neither the article nor the kept passages say anything of threats or of numbers rising or falling; the part has the status and one line on how common the two sources call the bird, and a note in the sources says what was looked for.",
+  "Length of the page: 59 statements and about 1,490 words on the face, above the 900 to 1,000 a page with a map usually has. The legend lists eleven places with their words and, for Sumatra and Java, fourteen provinces by name; the two lines under the map have to name four lands filled whole for a part, the islands without an area and the lands left out."
+ ]
+}

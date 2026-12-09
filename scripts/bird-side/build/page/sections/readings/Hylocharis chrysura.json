@@ -1,0 +1,729 @@
+{
+ "about": "A second reader’s verdict on every line, note, title and name of a page in sections. Each reading is held to the very words read: “key_sha256” is the SHA-256 of the line, then “ ⟵ ”, then the words it rests on joined by “ ¦ ” (sections.reading_key); the generator makes those words anew from the pinned sources and looks the hash up. “rests_on” names where those words stand. The grounds themselves are not kept (they may be sentences of Wikipedia’s); a reader’s note is kept with any row of five words or more of such a sentence cut short. Written by tools/sections_readings.py.",
+ "readings": [
+  {
+   "bird": "Hylocharis chrysura",
+   "fact": "lead1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Most of a grown male is an iridescent golden green.",
+   "key_sha256": "028a5bfb2790fcbcc017d9b05e686d47454e28c7137213593696722012560cb1",
+   "note": "The ground says \"Adult males are […]\". \"Most of a grown male\" carries the same hedge.",
+   "rests_on": [
+    "wp:Description/p1/s3"
+   ]
+  },
+  {
+   "bird": "Hylocharis chrysura",
+   "fact": "lead2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The male’s tail glitters in golden bronze, and his chin is a pale rufous.",
+   "key_sha256": "f71173563507fcb51aaf6d87da5f8d15fd3379c90819d75354d44afe6b62b287",
+   "note": "The ground says \"with a pale […]\" of adult males.",
+   "rests_on": [
+    "wp:Description/p1/s3"
+   ]
+  },
+  {
+   "bird": "Hylocharis chrysura",
+   "fact": "lead2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A grown female looks almost the same. She is duller overall, and her lower belly is greyish.",
+   "key_sha256": "d4a486ecf478d43126f74dded4ca46d134d6da0c76c8ea51c7dbb4ea6964180e",
+   "note": "The ground says \"Adult females are […].\"",
+   "rests_on": [
+    "wp:Description/p1/s4"
+   ]
+  },
+  {
+   "bird": "Hylocharis chrysura",
+   "fact": "lead3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Both sexes have a straight bill of medium length. It is coral red, and its tip is black.",
+   "key_sha256": "b48cb14ad997d97199b598b21c1f4c9b777702ef7978055bbab53f00ce7a25b7",
+   "note": "The ground says \"Both sexes have […].\"",
+   "rests_on": [
+    "wp:Description/p1/s2"
+   ]
+  },
+  {
+   "bird": "Hylocharis chrysura",
+   "fact": "lead3b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Young birds look like the grown female, but the feathers on their heads have buff fringes.",
+   "key_sha256": "8566797b176bd9531ca92a30d4b43a1d642ec211d4e06e006f582af22d10f70c",
+   "note": "The ground says \"Juveniles are like […].\"",
+   "rests_on": [
+    "wp:Description/p1/s5"
+   ]
+  },
+  {
+   "bird": "Hylocharis chrysura",
+   "fact": "len",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "How long: 8–10 cm",
+   "key_sha256": "27d98e0d4f401affbc1045d1b407949c4e8eeebda03853933d9dbee298c8f147",
+   "note": "The ground says \"is 8 to […]\". The number, unit, span and name all match.",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Hylocharis chrysura",
+   "fact": "weight",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "How heavy: 4–5 g",
+   "key_sha256": "b12a9fa567acb025ae7ac8903a04932e04cd21f73bfcdd0ef641e43011f672a8",
+   "note": "The ground says \"weighs 4 to […]\". The number, unit, span and name all match.",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Hylocharis chrysura",
+   "fact": "hab1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its home is open country, such as savannah where trees stand scattered, forest edges and clearings, plantations, and gardens.",
+   "key_sha256": "d662d25260b041913c240fc63373a0b2df8666dcbf1191b27f9a27ef8201edd2",
+   "note": "The ground says \"inhabits open landscapes […].\"",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s2"
+   ]
+  },
+  {
+   "bird": "Hylocharis chrysura",
+   "fact": "elev",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Most numerous at: 400–800 m",
+   "key_sha256": "6c0de9a841f3f3eace8d4ff00d14653ef05eb752c37fc27fe8ea39c0636b5ff1",
+   "note": "The ground says \"most numerous at […]\". The name \"Most numerous at\" is what the sentence says the figure is.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s3"
+   ]
+  },
+  {
+   "bird": "Hylocharis chrysura",
+   "fact": "hab2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It turns up regularly as low as 200 m and as high as 1,000 m. In places it lives higher still.",
+   "key_sha256": "9262b0f542c81e271f597be2b591b57b19009b7d386b913d17d3fd1426b8a33d",
+   "note": "The ground says \"regularly found down […] ..., and locally even higher\". \"In places it lives higher still\" keeps the hedge \"locally\".",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s4"
+   ]
+  },
+  {
+   "bird": "Hylocharis chrysura",
+   "fact": "food1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It looks for nectar at many kinds of plants, shrubs and trees, native ones and introduced ones alike.",
+   "key_sha256": "2dd0cf6a29a00282829a43ba67c59fbc01028082d652eee7597e5ec3f4401404",
+   "note": "Matches 'forages for nectar […].'",
+   "rests_on": [
+    "wp:Feeding/p1/s1"
+   ]
+  },
+  {
+   "bird": "Hylocharis chrysura",
+   "fact": "food2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It goes after nectar at every level of its habitat.",
+   "key_sha256": "495204c3c9d0adb8cae038d1e43270933e0bce8e0caf22eb39cf74d221472494",
+   "note": "Matches 'It seeks nectar […].'",
+   "rests_on": [
+    "wp:Feeding/p1/s2"
+   ]
+  },
+  {
+   "bird": "Hylocharis chrysura",
+   "fact": "food3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Besides nectar it eats insects, hawking them from a perch.",
+   "key_sha256": "297055e9021e28753f3e473895e582246efeb47541601aa9a129f187adc47deb",
+   "note": "Matches 'feeds on insects […]'. Leaving out the spiders gleaned from webs is an omission, not a fault.",
+   "rests_on": [
+    "wp:Feeding/p1/s3"
+   ]
+  },
+  {
+   "bird": "Hylocharis chrysura",
+   "fact": "clutch",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Eggs in a clutch: 2 eggs",
+   "key_sha256": "9b6a135ea463eccc48d9bfd4ac0f02e21c221af481f04f83b9893bcff02440df",
+   "note": "Matches 'the clutch of […]'.",
+   "rests_on": [
+    "wp:Breeding/p1/s4"
+   ]
+  },
+  {
+   "bird": "Hylocharis chrysura",
+   "fact": "incub",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "The female sits on the eggs: 14–15 days",
+   "key_sha256": "06006e41f3c6deb75120681f68c731a17816d648afcd5d9400245bd7f94056d0",
+   "note": "Matches 'The female incubates […]'.",
+   "rests_on": [
+    "wp:Breeding/p1/s4"
+   ]
+  },
+  {
+   "bird": "Hylocharis chrysura",
+   "fact": "fledge",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "From hatching to fledging: 20–28 days",
+   "key_sha256": "93a2f8d53aae0f4284681988e5bc4b624fa1a444951d1af9de732e49d53f71f9",
+   "note": "Matches 'fledging occurs 20 […]'.",
+   "rests_on": [
+    "wp:Breeding/p1/s4"
+   ]
+  },
+  {
+   "bird": "Hylocharis chrysura",
+   "fact": "nest1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The nest is a cup made from the seed fibres of plants and from cobweb. On the outside are bits of leaf, and lichen.",
+   "key_sha256": "71c73914ab91351d908adf83f48c0b36d7d6d4e0d2f68b6234f20a3bada79bc5",
+   "note": "Matches 'a cup nest […]'.",
+   "rests_on": [
+    "wp:Breeding/p1/s2"
+   ]
+  },
+  {
+   "bird": "Hylocharis chrysura",
+   "fact": "nest1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Typically the bird puts it 4 to 6 m or so above the ground, in a fork or on a thin branch that grows level, somewhat in the open. Occasionally the height reaches 10 m.",
+   "key_sha256": "560f6342e9559b891dcecc92ab59dc208eac9e52f9228bdbffea276d86e1cb7c",
+   "note": "'typically', 'about' (rendered 'or so'), 'somewhat exposed', 'thin horizontal branch […]' and 'occasionally as high […]' are all kept.",
+   "rests_on": [
+    "wp:Breeding/p1/s3"
+   ]
+  },
+  {
+   "bird": "Hylocharis chrysura",
+   "fact": "eggs1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A clutch is two eggs. The female incubates them.",
+   "key_sha256": "1242fb6575fb080f53aea78331fc899c47b4de39c399212aea20cf6c775b1e45",
+   "note": "Matches 'The female incubates […]'.",
+   "rests_on": [
+    "wp:Breeding/p1/s4"
+   ]
+  },
+  {
+   "bird": "Hylocharis chrysura",
+   "fact": "eggs1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In Brazil the breeding season lasts from September to February. For other places it has not been worked out.",
+   "key_sha256": "509a7a149e5ea5b59bccf9b8bf992f7c33d80d63631544728040e54086eb9035",
+   "note": "Matches 'breeding season in […]'.",
+   "rests_on": [
+    "wp:Breeding/p1/s1"
+   ]
+  },
+  {
+   "bird": "Hylocharis chrysura",
+   "fact": "beh1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its song is a trill that it repeats, high-pitched and like a cricket’s; its length varies.",
+   "key_sha256": "c244b5f2459bade3ac78e7f7a305180f757020509dd008a7ac1011bef61ef6b3",
+   "note": "The line restates \"a repeated high […]\" and adds nothing.",
+   "rests_on": [
+    "wp:Vocalization/p1/s1"
+   ]
+  },
+  {
+   "bird": "Hylocharis chrysura",
+   "fact": "beh2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The call is a rattle, dry and short, written “trrrt”.",
+   "key_sha256": "f71e8e2307315abc865ab83f41330401d88d6591efca04bac05c41eff3acbfcf",
+   "note": "The line matches \"a short dry […]'\".",
+   "rests_on": [
+    "wp:Vocalization/p1/s2"
+   ]
+  },
+  {
+   "bird": "Hylocharis chrysura",
+   "fact": "which",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Bolivia, Brazil and Argentina are filled whole, though the sentence names only a part of each: Bolivia from its north-east to its south-central part, the centre and south-east of Brazil, and the north of Argentina. Paraguay and Uruguay are filled whole as well.",
+   "key_sha256": "36eff1d86190141033457cc9b601ec43c8bc917f2819fad1cf7868e1ccbb38e4",
+   "note": "The legend fills all five lands under Lives. The line rightly says the sentence names only parts of Bolivia (\"northeastern to south central\"), Brazil (\"central and southeastern\") and Argentina (\"northern\"). The sentence gives \"essentially all of […]\", which carries filling those two whole.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s1"
+   ]
+  },
+  {
+   "bird": "Hylocharis chrysura",
+   "fact": "rng1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its lands are Uruguay, Paraguay, Brazil, Bolivia and Argentina.",
+   "key_sha256": "191c4a8e7cc879786c132c88ab7c0175f317c4267fdfb9e395819be9f1abe870",
+   "note": "The same five lands are named as in \"Argentina, Bolivia, Brazil […]\"; only the order differs.",
+   "rests_on": [
+    "wp:lead/p1/s2"
+   ]
+  },
+  {
+   "bird": "Hylocharis chrysura",
+   "fact": "rng2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In Paraguay and in Uruguay it is found essentially everywhere. Of Argentina it has the north, of Brazil the centre and the south-east, and of Bolivia a stretch from the north-east to the south-central part.",
+   "key_sha256": "34100f25eee1f06683b78a0f6d9ff7d1748b628e405febee3b659e07f8dd24ec",
+   "note": "Each part matches the sentence, and the hedge \"essentially all of […]\" is kept as \"essentially everywhere\".",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s1"
+   ]
+  },
+  {
+   "bird": "Hylocharis chrysura",
+   "fact": "rng3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It appears to stay in the same place for the most part. Yet in some parts of Brazil, and in Bolivia next to them, it is migratory.",
+   "key_sha256": "89b09c5f075b58f2f480cf01fd247f0a587db661935d82bb400841c616c7001b",
+   "note": "\"appears to be […]\" is kept as \"appears to stay in the same place for the most part\". \"migratory in parts […]\" is rendered faithfully.",
+   "rests_on": [
+    "wp:Movement/p1/s1"
+   ]
+  },
+  {
+   "bird": "Hylocharis chrysura",
+   "fact": "rng3b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Whether it travels elsewhere, and how, is poorly understood.",
+   "key_sha256": "406404cb8255801049bbe33373e6fcb66946c85411fe256388d579da0b986220",
+   "note": "\"Its movements elsewhere […]\" is kept, and \"Whether it travels\" carries the \"if any\".",
+   "rests_on": [
+    "wp:Movement/p1/s2"
+   ]
+  },
+  {
+   "bird": "Hylocharis chrysura",
+   "fact": "con1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its range is very large. How many of these birds there are is not known, but their number is believed to be growing.",
+   "key_sha256": "354ea0f43172fd7671d0e55a56e33f0ed5d735be50c37f892b9814434a2c88a4",
+   "note": "The line matches \"very large range\", \"population size is […]\" and \"believed to be increasing\", with the hedge kept.",
+   "rests_on": [
+    "wp:Status/p1/s2"
+   ]
+  },
+  {
+   "bird": "Hylocharis chrysura",
+   "fact": "con2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "No immediate threat to it has been found.",
+   "key_sha256": "316270089de69396500cb0df1d64927dd5ad44fe978a5869f8e91cde8c4a97b7",
+   "note": "The line matches \"No immediate threats […]\".",
+   "rests_on": [
+    "wp:Status/p1/s3"
+   ]
+  },
+  {
+   "bird": "Hylocharis chrysura",
+   "fact": "con2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It is thought to be very common wherever it lives.",
+   "key_sha256": "cc8d22e346b1006f5efeb78a28a0606c61a25bfa0d48bf91c72bfe652af8f4fc",
+   "note": "\"considered very common […]\" is rendered as \"thought to be very common wherever it lives\". The hedge is kept and the rest of the sentence is left out, which is no fault.",
+   "rests_on": [
+    "wp:Status/p1/s4"
+   ]
+  },
+  {
+   "bird": "Hylocharis chrysura",
+   "fact": "ff1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "This hummingbird picks spiders out of webs.",
+   "key_sha256": "976b9a91b8b9bb5a61d258b167328c6de4b33589d63a9800bfdf495c835c20f1",
+   "note": "The grounds say it \"gleans spiders from webs\", which the line says in plainer words.",
+   "rests_on": [
+    "wp:Feeding/p1/s3"
+   ]
+  },
+  {
+   "bird": "Hylocharis chrysura",
+   "fact": "ff2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "It takes readily to places that people have made, gardens and plantations for example. So its range is expected to grow.",
+   "key_sha256": "634c595674ea87a02a9e8d959d314418ae9eda5dc70f2a12c56ae30b4412b9f6",
+   "note": "The quote joins its two parts with an editor's \"[and]\", but the line's \"So\" makes man-made habitats the reason for range expansion, which the grounds do not state. It also turns \"range expansion can […]\" into the firmer \"is expected to grow\".",
+   "rests_on": [
+    "wp:Status/p1/s4"
+   ]
+  },
+  {
+   "bird": "Hylocharis chrysura",
+   "fact": "nam1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Neither its English name nor its scientific name has been settled.",
+   "key_sha256": "06c7c27ce78dbc03ca4c89df3175e4adbc54f636f469ea735c9aa328099f3d38",
+   "note": "The grounds say: \"The names of […].\"",
+   "rests_on": [
+    "wp:Taxonomy/p1/s1"
+   ]
+  },
+  {
+   "bird": "Hylocharis chrysura",
+   "fact": "nam2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The International Ornithological Committee’s name for it is gilded sapphire, Hylocharis chrysura.",
+   "key_sha256": "a0872130c655b58d73120eab838608f6fc73f7f4ac9a4814268a3a26d4173bd3",
+   "note": "The grounds say: \"The International Ornithological […]).\"",
+   "rests_on": [
+    "wp:Taxonomy/p1/s2"
+   ]
+  },
+  {
+   "bird": "Hylocharis chrysura",
+   "fact": "nam2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Two others say gilded hummingbird and keep that scientific name: the Clements taxonomy, and the American Ornithological Society’s South American Classification Committee.",
+   "key_sha256": "22f3bf6c50e09690379d4903dcd7acc28dd8fa7d115040d047c690d1d8191dce",
+   "note": "The grounds say the SACC of the AOS and the Clements […]\".",
+   "rests_on": [
+    "wp:Taxonomy/p1/s3",
+    "wp:Taxonomy/p1/s2"
+   ]
+  },
+  {
+   "bird": "Hylocharis chrysura",
+   "fact": "nam3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A fourth, the handbook of BirdLife International, also says gilded hummingbird, but its scientific name there is Amazilia chrysura.",
+   "key_sha256": "d34face32d988a9dd9ac75ce6f603089b1b2aa4288c7486eb5c92f45095af858",
+   "note": "The grounds say \"BirdLife International's Handbook […]\". Calling it \"the handbook of BirdLife International\" is a fair shortening.",
+   "rests_on": [
+    "wp:Taxonomy/p1/s4"
+   ]
+  },
+  {
+   "bird": "Hylocharis chrysura",
+   "fact": "nam3b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The first three agree on its genus, Hylocharis. The rufous-throated sapphire belongs to it as well.",
+   "key_sha256": "86bd6fbda751b462c08f5f2312f056c914666731bdd8cce1c7870b892e68df1f",
+   "note": "The grounds say \"The first three […]).\"",
+   "rests_on": [
+    "wp:Taxonomy/p1/s5"
+   ]
+  },
+  {
+   "bird": "Hylocharis chrysura",
+   "fact": "nam4",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Among the hummingbirds it belongs to the “emeralds”, the tribe Trochilini.",
+   "key_sha256": "91f7a8632c0a2cd683b76a59d8f0271e0d3275fd50a2b958621c81ef4440ede6",
+   "note": "The grounds say \"a species of […]\".",
+   "rests_on": [
+    "wp:lead/p1/s1"
+   ]
+  },
+  {
+   "bird": "Hylocharis chrysura",
+   "fact": "nf-span",
+   "kind": "none",
+   "round": "601",
+   "verdict": "true",
+   "line": "Looked for, and not found: a wingspan. Read for it: Wikipedia, “Gilded sapphire”, the revision of 17 October 2026: no sentence, list, table or caption gives one. Wikidata, item Q1273179, as it stood on 21 August 2026: no wingspan.",
+   "key_sha256": "2f033699f06155aec5e285f15ea9055c3299a5fb24393eb11774087a38e45641",
+   "note": "No sentence, list, caption or box row of the article gives a wingspan; it gives only length (8 to 10 cm) and weight (4 to 5 g). The Wikidata statements have no P2050 (wingspan)."
+  },
+  {
+   "bird": "Hylocharis chrysura",
+   "fact": "note-1",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The lower row is Wikidata’s figure, which is marked there as a birth weight.",
+   "key_sha256": "2182bb28d5570439d7fccbcdc2fbfeb82dbfa947cb066fb4a6de544abd93b305",
+   "note": "The lower row, \"Its weight at birth: 0.47 g\", is Wikidata's \"mass: 0.47 gram\", which is marked \"object of statement has role: birth weight\".",
+   "rests_on": [
+    "wp:Description/p1/s1",
+    "wd:P2067"
+   ]
+  },
+  {
+   "bird": "Hylocharis chrysura",
+   "fact": "note-2",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The map is filled only from one sentence of Wikipedia’s. Paraguay and Uruguay are filled whole: the bird is found in essentially all of both. Bolivia, Brazil and Argentina are filled whole too, though the sentence names only a part of each (the second line below says which), and the map has no areas for such parts. So in those three lands the map shows more land than the lines below tell of.",
+   "key_sha256": "e1e0eef6ddfa10667c8a5c3b8bbd8908a7d3a1cc81b15eb430940881a841acc2",
+   "note": "The sentence says \"essentially all of […]\" and names only parts of Bolivia (\"northeastern to south central\"), Brazil (\"central and southeastern\") and Argentina (\"northern\"). The note keeps the hedge \"essentially\" and openly says the map shows more land than the sentence gives for those three.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:lead/p1/s2",
+    "wp:Distribution_and_habitat/p1/s1"
+   ]
+  },
+  {
+   "bird": "Hylocharis chrysura",
+   "fact": "map-1",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Bolivia” is filled and listed under “Lives”, for these words of Wikipedia’s: “Bolivia”. The page fills it by this clause of its rule: the sentence names a part of the land; a part fills the land whole, as a book’s part does.",
+   "key_sha256": "d9793ad00396d476ed0f171009d5454f06c70710a7300c131bbad17741930840",
+   "note": "\"found in northeastern […]\" says the bird lives in Bolivia. It names only a part of the land, and the stated clause of the rule fills the whole land for that.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s1"
+   ]
+  },
+  {
+   "bird": "Hylocharis chrysura",
+   "fact": "map-2",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Paraguay” is filled and listed under “Lives”, for these words of Wikipedia’s: “Paraguay”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "f525cf217f00a7f7777bd5a541d9ea93288117b6df941bd463560e6ecce333e2",
+   "note": "\"found in ... essentially all of Paraguay\" names the land as a place where the bird lives. \"Essentially\" limits the extent, not whether the bird is there.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s1"
+   ]
+  },
+  {
+   "bird": "Hylocharis chrysura",
+   "fact": "map-3",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Uruguay” is filled and listed under “Lives”, for these words of Wikipedia’s: “Uruguay”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "5563baffb3400decdf6f7e2cfaa7498c19838c8f190fe652cfcd9590e724406d",
+   "note": "\"found in ... essentially all of ... Uruguay\" names the land as a place where the bird lives. \"Essentially\" limits the extent, not whether the bird is there.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s1"
+   ]
+  },
+  {
+   "bird": "Hylocharis chrysura",
+   "fact": "map-4",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Brazil” is filled and listed under “Lives”, for these words of Wikipedia’s: “Brazil”. The page fills it by this clause of its rule: the sentence names a part of the land; a part fills the land whole, as a book’s part does.",
+   "key_sha256": "23bb78773367c18181718a695afe07c4d28cd1375fa05b1eb784a7d3a6fe36f1",
+   "note": "\"central and southeastern Brazil\" says the bird lives in a part of Brazil, and the part-fills-whole clause is stated.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s1"
+   ]
+  },
+  {
+   "bird": "Hylocharis chrysura",
+   "fact": "map-5",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Argentina” is filled and listed under “Lives”, for these words of Wikipedia’s: “Argentina”. The page fills it by this clause of its rule: the sentence names a part of the land; a part fills the land whole, as a book’s part does.",
+   "key_sha256": "9e78193c7a1528a3166f32fe5d4e3346365b88124b5c424a64da0747f8349ab3",
+   "note": "\"northern Argentina\" says the bird lives in a part of Argentina, and the part-fills-whole clause is stated.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s1"
+   ]
+  },
+  {
+   "bird": "Hylocharis chrysura",
+   "fact": "status-read-1",
+   "kind": "status",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wikidata gives this bird the Red List status “least concern” (from the Red List’s edition of 2019). The sentence of Wikipedia’s given as the ground states no other Red List status of the bird, and no newer year for its Red List status: the page need not show it beside Wikidata’s.",
+   "key_sha256": "0b0420cd1d336c1f4f91000c553a8ce21431934236bcab51722da7aba51c5570",
+   "note": "\"The IUCN has […]\" states no other status and gives no year.",
+   "rests_on": [
+    "wp:Status/p1/s1"
+   ]
+  },
+  {
+   "bird": "Hylocharis chrysura",
+   "fact": "label-1",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Golden green and golden bronze",
+   "key_sha256": "9e26b1e3fdd09c6478f61e50ca4223faed480ea7878d9fee0f6791a8e9225c4e",
+   "note": "\"mostly iridescent golden-green\" and \"glittering golden-bronze tail\" carry the title. These are the male's colours, and \"Adult females are […]\" covers the female.",
+   "rests_on": [
+    "wp:Description/p1/s3",
+    "wp:Description/p1/s3",
+    "wp:Description/p1/s4",
+    "wp:Description/p1/s2",
+    "wp:Description/p1/s5"
+   ]
+  },
+  {
+   "bird": "Hylocharis chrysura",
+   "fact": "label-2",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its weight",
+   "key_sha256": "aac1beca51352e7db399b090eb6e41e18f39583bc0da3d3698620d97ddf949c0",
+   "note": "\"weighs 4 to […]\" is the bird's weight, matching the row's figure.",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Hylocharis chrysura",
+   "fact": "label-3",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its weight at birth",
+   "key_sha256": "dbc1081bbd764a9e6fc745719b22f957c5b3a81b65b7d55df35906a1732eded1",
+   "note": "Wikidata gives \"mass: 0.47 gram\" with the role \"birth weight\", so the row name matches.",
+   "rests_on": [
+    "wd:P2067"
+   ]
+  },
+  {
+   "bird": "Hylocharis chrysura",
+   "fact": "label-4",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "The figure is an elevation: how high the land lies.",
+   "key_sha256": "524384a53f63cc22046b00956c74251d650ff99ea44ebc65e6b933e3b704a27f",
+   "note": "The sentence says \"most numerous at […]\", so the figure is an elevation, and the line claims nothing more.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s3"
+   ]
+  },
+  {
+   "bird": "Hylocharis chrysura",
+   "fact": "label-5",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wikidata has:",
+   "key_sha256": "9402a0dad62a5d117bdf7cbfe7447dcb1e425e637fe7199b7c9f39474802f968",
+   "note": "Wikidata's item Q1273179 gives \"litter size: 2\", so \"Wikidata has:\" truly stands over the second figure.",
+   "rests_on": [
+    "wd:P7725"
+   ]
+  },
+  {
+   "bird": "Hylocharis chrysura",
+   "fact": "label-6",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the game card, the nest is:",
+   "key_sha256": "7c898c1255a350f6cd7d997a6327e4a4e6ba263f20230c077e2a8f5872644889",
+   "note": "The game card prints \"nest: none\", so the line \"On the game card, the nest is:\" before \"none\" claims nothing more than the card.",
+   "rests_on": [
+    "card:nest"
+   ]
+  },
+  {
+   "bird": "Hylocharis chrysura",
+   "fact": "ff2",
+   "kind": "say",
+   "round": "602",
+   "verdict": "true",
+   "line": "It takes readily to places that people have made, gardens and plantations for example, and its range can be expected to expand.",
+   "key_sha256": "df0881936d956b3b089477dd15462e1bb4cfe35fa2d9a6da55e12579adcd2d23",
+   "note": "The grounds quote \"readily accepts man […]\"; the line keeps \"readily\", the examples and \"can be expected\" and adds nothing.",
+   "rests_on": [
+    "wp:Status/p1/s4"
+   ]
+  },
+  {
+   "bird": "Hylocharis chrysura",
+   "fact": "beh2",
+   "kind": "say",
+   "round": "620",
+   "verdict": "true",
+   "line": "The call is a rattle, dry and short.",
+   "key_sha256": "36881dc43324ddfa39367126ef19025ff63a2856a48edf07afc13564fcfc575d",
+   "note": "The grounds say its call is […]'\"; the line gives the same thing in plainer words and leaves out only the 'trrrt'.",
+   "rests_on": [
+    "wp:Vocalization/p1/s2"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,307 @@
+{
+ "schema": "bird-side/1",
+ "scientific": "Eumyias thalassinus",
+ "common": "Verditer Flycatcher",
+ "card": {
+  "id": 439,
+  "common": "Verditer Flycatcher",
+  "set": "asia",
+  "points": 5.0,
+  "wingspan_cm": 26,
+  "egg_limit": 2.0,
+  "nest": "cavity",
+  "habitats": [
+   "forest"
+  ],
+  "food": {
+   "invertebrate": 1,
+   "fruit": 1
+  },
+  "food_or": false,
+  "food_alt": false,
+  "continents": [
+   "Asia"
+  ],
+  "fact_line": "The color verditer is an intense blue made by adding chalk or whiting to a copper nitrate solution.",
+  "power": "If you have gained a [invertebrate] from the birdfeeder on this turn, gain 1 [fruit] from the supply.",
+  "color": "brown",
+  "predator": false,
+  "from": "the site’s repository (github.com/navarog/wingsearch), src/assets/data/master.json at commit a9ccdc7 of its master branch (4 Dec 2026, 18:32 UTC)"
+ },
+ "names": [],
+ "headings": [
+  {
+   "id": "s",
+   "volume": "gould1831-gould1831",
+   "leaf": 41,
+   "page": "unnumbered page",
+   "lines": [
+    [
+     41,
+     5
+    ],
+    [
+     41,
+     5
+    ]
+   ],
+   "parts": [
+    {
+     "leaf": 41,
+     "page": "unnumbered page",
+     "text_layer": "MUSCICAPA MELANOPS.",
+     "text": "MUSCICAPA MELANOPS.",
+     "differences": []
+    }
+   ],
+   "level": "species",
+   "speaks_of": "Muscicapa melanops, the name under which the book figures and describes the card's bird",
+   "scan": "https://archive.org/details/centurybirdsfro00Goul/page/n40/mode/1up",
+   "page_from": "read on the picture",
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  }
+ ],
+ "items": [
+  {
+   "id": "range1",
+   "kind": "quotation",
+   "volume": "gould1831-gould1831",
+   "leaf": 41,
+   "page": "unnumbered page",
+   "lines": [
+    [
+     41,
+     10
+    ],
+    [
+     41,
+     12
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 41,
+     "page": "unnumbered page",
+     "text_layer": "Tur Muscicapa Melanops presents a new feature among the Fly-catchers as it regards style of colouring, being intermediate between those of the East endowed with brilliant scarlet, and others in our northern regions which possess a more unostentatious and quiet livery.",
+     "text": "The Muscicapa Melanops presents a new feature among the Fly-catchers as it regards style of colouring, being intermediate between those of the East endowed with brilliant scarlet, and others in our northern regions which possess a more unostentatious and quiet livery.",
+     "differences": [
+      {
+       "text_layer": "Tur Muscicapa",
+       "scan": "The Muscicapa"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/centurybirdsfro00Goul/page/n40/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/centurybirdsfro00Goul/page/n40/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "spread1",
+   "kind": "quotation",
+   "volume": "gould1831-gould1831",
+   "leaf": 41,
+   "page": "unnumbered page",
+   "lines": [
+    [
+     41,
+     15
+    ],
+    [
+     41,
+     19
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 41,
+     "page": "unnumbered page",
+     "text_layer": "Although little is known respecting the habits and manners of the JZ. Melanops, still, as we fave seen it in collections from other parts of India, we are able to say that it is extensively spread, since it thus appears that it is found in the Dukhun as well as in the range of the Himalaya mountains, doubtless at their more temperate altitudes, their stationary residence being most probably determined by the abundance of food, which is well known to consist of the softer-winged insects.",
+     "text": "Although little is known respecting the habits and manners of the M. Melanops, still, as we have seen it in collections from other parts of India, we are able to say that it is extensively spread, since it thus appears that it is found in the Dukhun as well as in the range of the Himalaya mountains, doubtless at their more temperate altitudes, their stationary residence being most probably determined by the abundance of food, which is well known to consist of the softer-winged insects.",
+     "differences": [
+      {
+       "text_layer": "JZ. Melanops",
+       "scan": "M. Melanops"
+      },
+      {
+       "text_layer": "we fave seen",
+       "scan": "we have seen"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/centurybirdsfro00Goul/page/n40/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/centurybirdsfro00Goul/page/n40/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 2 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "looks1",
+   "kind": "quotation",
+   "volume": "gould1831-gould1831",
+   "leaf": 41,
+   "page": "unnumbered page",
+   "lines": [
+    [
+     41,
+     20
+    ],
+    [
+     41,
+     22
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 41,
+     "page": "unnumbered page",
+     "text_layer": "The whole of the upper and under surface is of lively verditer blue changing in different lights to various tints of green; beak, legs, and the under webs of the quill-feathers, as well as the intermediate space between the eye and the base of the bill, black.",
+     "text": "The whole of the upper and under surface is of lively verditer blue changing in different lights to various tints of green; beak, legs, and the under webs of the quill-feathers, as well as the intermediate space between the eye and the base of the bill, black.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/centurybirdsfro00Goul/page/n40/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/centurybirdsfro00Goul/page/n40/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "female1",
+   "kind": "quotation",
+   "volume": "gould1831-gould1831",
+   "leaf": 41,
+   "page": "unnumbered page",
+   "lines": [
+    [
+     41,
+     22
+    ],
+    [
+     41,
+     24
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 41,
+     "page": "unnumbered page",
+     "text_layer": "Female rather Jess than the male, which it greatly resembles, but from which it may be distinguished by a less brilliant colour, and by the absence of the black mark between the bill and the eye.",
+     "text": "Female rather less than the male, which it greatly resembles, but from which it may be distinguished by a less brilliant colour, and by the absence of the black mark between the bill and the eye.",
+     "differences": [
+      {
+       "text_layer": "rather Jess",
+       "scan": "rather less"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/centurybirdsfro00Goul/page/n40/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/centurybirdsfro00Goul/page/n40/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  }
+ ],
+ "page": {
+  "new_layout": {
+   "all": {
+    "items": [
+     "range1",
+     "spread1",
+     "looks1",
+     "female1"
+    ]
+   }
+  }
+ },
+ "left_out": [],
+ "dropped": [
+  {
+   "item": "name1",
+   "leaf": 41,
+   "parts": [
+    [
+     "The only species",
+     "separate species."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "habits1",
+   "leaf": 41,
+   "parts": [
+    [
+     "Although little is",
+     "of the JZ."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "food1",
+   "leaf": 41,
+   "parts": [
+    [
+     "Melanops, still, as",
+     "softer-winged insects."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  }
+ ],
+ "uses": [
+  "range1",
+  "spread1",
+  "looks1",
+  "female1"
+ ]
+}

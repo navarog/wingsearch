@@ -1,0 +1,1068 @@
+{
+ "about": "A second reader’s verdict on every line, note, title and name of a page in sections. Each reading is held to the very words read: “key_sha256” is the SHA-256 of the line, then “ ⟵ ”, then the words it rests on joined by “ ¦ ” (sections.reading_key); the generator makes those words anew from the pinned sources and looks the hash up. “rests_on” names where those words stand. The grounds themselves are not kept (they may be sentences of Wikipedia’s); a reader’s note is kept with any row of five words or more of such a sentence cut short. Written by tools/sections_readings.py.",
+ "readings": [
+  {
+   "bird": "Vanellus chilensis",
+   "fact": "lead1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It guards its nest and its young noisily and fiercely. Every intruder, people included, is met with threats, calls and low flights.",
+   "key_sha256": "32d275aa2d6cf3b8e49e7e2a979887880d09518f3c8d141bd282dece7801bb41",
+   "note": "Grounds: 'defended noisily and […]'; the line matches.",
+   "rests_on": [
+    "wp:Ecology/p2/s4"
+   ]
+  },
+  {
+   "bird": "Vanellus chilensis",
+   "fact": "lead2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Under its wings it has red, bony spurs, used to frighten foes and to fight birds of prey.",
+   "key_sha256": "f19d71bc993fa4355f00384d898490bda00b3b36ec16c93a36946052080baf44",
+   "note": "Grounds: 'red bony extensions […]'; the line matches.",
+   "rests_on": [
+    "wp:Description/p1/s7"
+   ]
+  },
+  {
+   "bird": "Vanellus chilensis",
+   "fact": "lead2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A book of 1888–89 calls the wing-spurs coral-red.",
+   "key_sha256": "8970eb4cbe1c12855a014d224a3b64ef135bfe4bbc93b9ee147fc808f29b0953",
+   "note": "Sclater and Hudson, Argentine Ornithology vol. 2, 1888–89, p. 166: 'coral-red wing-spurs'.",
+   "rests_on": [
+    "size3"
+   ]
+  },
+  {
+   "bird": "Vanellus chilensis",
+   "fact": "lead3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A book of 1888–89: they fly out to meet a person who is still far off, hover over him with loud screams, and now and then dash down close to his head, threatening to strike with their wing-spurs.",
+   "key_sha256": "d8b6e1229f4db33b47a8b8f4d0af4e9c299414e9ba1a05a3638101296c85f2df",
+   "note": "Book, 1888–89, p. 169: 'fly to meet him when he is still far from them, and hovering, with loud screams, over him, dash down at intervals, threatening to strike with their wing-spurs, coming very close to his head'. 'Now and then' renders 'at intervals'.",
+   "rests_on": [
+    "voice10"
+   ]
+  },
+  {
+   "bird": "Vanellus chilensis",
+   "fact": "lead4",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The 1888–89 book calls it a king among the plovers and, for its jealous, aggressive nature, a tyrant among birds.",
+   "key_sha256": "aa4c0036e86ab3bf2277f5802cfe9186c830577a586d19344f630aaa8f8f8f51",
+   "note": "Book, 1888–89, p. 166: 'a king among the Plovers, while its jealous aggressive disposition gives it the character of a tyrant amongst birds in general'. Leaving out 'in size, beauty, and spirit' is not a fault.",
+   "rests_on": [
+    "habits2"
+   ]
+  },
+  {
+   "bird": "Vanellus chilensis",
+   "fact": "len",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "How long: 32–38 cm",
+   "key_sha256": "4a1a9480296d303f252f28d57ca99d0ac52c937704679ccbb8611869e257bbfb",
+   "note": "Grounds: '32 to 38 cm ... in length'; the figure, unit and name match.",
+   "rests_on": [
+    "wp:Description/p1/s2"
+   ]
+  },
+  {
+   "bird": "Vanellus chilensis",
+   "fact": "weight",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "How heavy: about 250–425 g",
+   "key_sha256": "cae02b64d37dfc2e448a9046dd09fc8eac110feb09c82f4248d9cf4514121bd2",
+   "note": "Grounds: 'weighs approximately 250 […]'; the line keeps the hedge as 'about'.",
+   "rests_on": [
+    "wp:Description/p1/s2"
+   ]
+  },
+  {
+   "bird": "Vanellus chilensis",
+   "fact": "look1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "No other wader of South America wears a crest.",
+   "key_sha256": "61c7ff0770663cae5dd59d468c7963a2461da10c330e589e4b80ff59f5b51442",
+   "note": "Grounds: 'the only crested […]'; the line says the same thing in other words.",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Vanellus chilensis",
+   "fact": "look1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A book of 1888–89 describes the crest as long, slender and black.",
+   "key_sha256": "7bf5b695d80b7d5e38d486cf242e79203a22bffa6314b7aea73efd30f8756b67",
+   "note": "Book, 1888–89, p. 165: 'the long, slender, black crest'.",
+   "rests_on": [
+    "size2"
+   ]
+  },
+  {
+   "bird": "Vanellus chilensis",
+   "fact": "look2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The head stands out: mostly grey, but black on the forehead and on a throat patch that runs down onto the black breast.",
+   "key_sha256": "373c8881b6cfc7f61dd92e72ce3a0793268b1247cbcc19bd22de61b5536bcbe3",
+   "note": "Grounds: 'particularly striking; mainly […]'. 'Mostly' keeps the hedge 'mainly'.",
+   "rests_on": [
+    "wp:Description/p1/s4"
+   ]
+  },
+  {
+   "bird": "Vanellus chilensis",
+   "fact": "hab1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It is a bird of open grassland and of the banks of lakes and rivers.",
+   "key_sha256": "d2b8dc930b4cbb4ee94d9dfbc9061c5787a90ab255c85fa17e56543b3f321544",
+   "note": "The line restates 'a lapwing of […]'.",
+   "rests_on": [
+    "wp:Ecology/p1/s1"
+   ]
+  },
+  {
+   "bird": "Vanellus chilensis",
+   "fact": "hab2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Once the breeding season is over, it spreads out into wetlands, and into tropical grassland that floods for part of the year.",
+   "key_sha256": "ce6771bda8a655b117f477e3eb27444c2111529cfd7671fbff6053f7bac725c0",
+   "note": "'After the breeding […]' is rendered faithfully.",
+   "rests_on": [
+    "wp:Ecology/p2/s5"
+   ]
+  },
+  {
+   "bird": "Vanellus chilensis",
+   "fact": "food1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It eats mainly insects and other small animals without a backbone, earthworms and cutworms among them, and small fish as well.",
+   "key_sha256": "96260edf991c9f7ea69f5cd0877dd5ccdd8a643688cbf24ea5cbfb2c95b84028",
+   "note": "The ground says 'mainly insects ... and other small […]'. The hedge 'mainly' is kept, and 'animals without a backbone' is a plain rendering of 'invertebrates'.",
+   "rests_on": [
+    "wp:Ecology/p1/s4"
+   ]
+  },
+  {
+   "bird": "Vanellus chilensis",
+   "fact": "food2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It hunts with a run-and-wait method, mainly by night and often in flocks.",
+   "key_sha256": "04dfc023855f72e605070522b621836c5ac588b3674d4777c3e1d0a8fccd5ee8",
+   "note": "The ground says 'hunted using a […]'. Both hedges are kept.",
+   "rests_on": [
+    "wp:Ecology/p1/s4"
+   ]
+  },
+  {
+   "bird": "Vanellus chilensis",
+   "fact": "eggs1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its eggs are olive-brown, and it lays them on bare ground.",
+   "key_sha256": "1ac669eb0c1c8b193949167180c36f285169da1022196001b0d22cfbef3fb18a",
+   "note": "The ground has 'olive-brown eggs […]'. The line leaves out the clutch size, which is allowed.",
+   "rests_on": [
+    "wp:Ecology/p2/s3"
+   ]
+  },
+  {
+   "bird": "Vanellus chilensis",
+   "fact": "eggs1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A book of 1888–89: eggs of different nests vary greatly in size, in ground-colour and in their black marks; no two birds lay eggs exactly alike.",
+   "key_sha256": "125bb7370e2a91be0d99aa42743d10d7ab371574c2646651124139b4d73841d8",
+   "note": "The book (1888–89, p. 169) says 'vary greatly in size, ground-colour, and in the amount of black ... no two birds laying eggs exactly alike'. The line matches it.",
+   "rests_on": [
+    "nest6"
+   ]
+  },
+  {
+   "bird": "Vanellus chilensis",
+   "fact": "nest2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It breeds co-operatively. The social group is one or two young of the season before, together with the breeding pair.",
+   "key_sha256": "4ae4abe42ea951f03191b72d25ce38b00d4f707525c25272ce678285116ac8f1",
+   "note": "The ground says 'breeds cooperatively in […]'. The line matches it.",
+   "rests_on": [
+    "wp:Ecology/p2/s1"
+   ]
+  },
+  {
+   "bird": "Vanellus chilensis",
+   "fact": "nest3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A book of 1888–89: while the female is on the nest, the male keeps watch twenty or thirty yards off and gives a low warning cry at danger.",
+   "key_sha256": "addb6c84c558db5610803c6dd5da64f7c15c52471df07c31ceb913222f96e1dc",
+   "note": "The book (1888–89, p. 169) says 'the male keeps watch at a distance of twenty or thirty yards, and utters a low warning cry in case of danger'. The line matches it.",
+   "rests_on": [
+    "nest7"
+   ]
+  },
+  {
+   "bird": "Vanellus chilensis",
+   "fact": "nest3b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The 1888–89 book: as a rule the birds pair for life and stay always where they breed.",
+   "key_sha256": "56a8b2ddfea2bb1ca10357e4c8453705478be803d3a189ef02e8cef24ea75b3e",
+   "note": "The book (1888–89, p. 166) says 'As a rule the birds pair for life, and remain always on the spot where they breed'. The hedge 'as a rule' is kept.",
+   "rests_on": [
+    "nest15"
+   ]
+  },
+  {
+   "bird": "Vanellus chilensis",
+   "fact": "beh1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A book of 1888–89 tells of a play for three. One bird flies over to a neighbouring pair; the pair step in behind the visitor, and all three march rapidly in step, with loud drumming notes in time.",
+   "key_sha256": "e80c2e638033a7b0d8f04c08d79ad0f00d49780a080f9a06c6b4779986f5061e",
+   "note": "The book (p. 167) has 'associating in sets of three for the purpose of amusement or play' and 'one of a neighbouring couple ... fly to them'. It also says 'place themselves behind it, and then all three, keeping step, begin a rapid march, uttering loud drumming and rhythmical notes in time'. The line carries nothing more than this.",
+   "rests_on": [
+    "voice2",
+    "voice3",
+    "voice4"
+   ]
+  },
+  {
+   "bird": "Vanellus chilensis",
+   "fact": "beh1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Then the leader stretches out his wings, and the other two stoop until their beaks touch the ground, sinking their voices to a murmur.",
+   "key_sha256": "822cbc4d3dd7dc5be8b6e491c00717bfa86c9c6eada03d5df6186be45532f271",
+   "note": "The book says \"the leader stretches out his wings\" and the other two \"stoop forward until the tips of their beaks touch the ground, and, sinking their voices to a murmur\". The line keeps this.",
+   "rests_on": [
+    "voice5"
+   ]
+  },
+  {
+   "bird": "Vanellus chilensis",
+   "fact": "beh2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The 1888–89 book: each couple lives always on its own plot of ground and guards it jealously.",
+   "key_sha256": "cec90fdce7e8ddcc9afffc771b81c68ec4a5675606b3813b627466ecb56daa7c",
+   "note": "The book says \"Each couple … live always together on their own pretty-well-defined plot of ground, which they jealously guard from intrusion.\" The line leaves out details but adds nothing.",
+   "rests_on": [
+    "habits4"
+   ]
+  },
+  {
+   "bird": "Vanellus chilensis",
+   "fact": "beh2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In its defence they are forever at war with most living creatures, above all men, dogs, rheas and birds of prey.",
+   "key_sha256": "26902f95e107e10ad53ebd65e6a2844a355bd8fcd7c156404b1c80128a21d357",
+   "note": "The book says \"wages perpetual war against most living creatures, the objects of its special abhorrence being men, dogs, rheas, and birds of prey generally\". The line matches this.",
+   "rests_on": [
+    "food3"
+   ]
+  },
+  {
+   "bird": "Vanellus chilensis",
+   "fact": "beh3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In flight it flaps slowly. A broad white bar then shows on the wing, between the black flight feathers and the grey-brown back.",
+   "key_sha256": "f3e95be755c0f99f50738068f635cf6b82624bea088e54d3201e86b10c19478c",
+   "note": "The sentence says \"slow flapping flight … broad white wing […]\". Leaving out the wing coverts is no fault.",
+   "rests_on": [
+    "wp:Description/p2/s1"
+   ]
+  },
+  {
+   "bird": "Vanellus chilensis",
+   "fact": "which",
+   "kind": "say",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "The book says “Eastern South America”; the map fills the whole continent, more land than the book means, and with it the Falkland Islands and the Galápagos, which the book does not name.",
+   "key_sha256": "85a45f3ec9180f2d30ae04c7c1f91d57223f0498bb6f65ce7382e6dcbbd2fdbe",
+   "note": "The grounds show the book's \"Eastern South America\" drawn as \"South America\". They do not say that the map's area \"South America\" takes in the Falkland Islands or the Galápagos, so that part of the line is not carried.",
+   "rests_on": [
+    "range3"
+   ]
+  },
+  {
+   "bird": "Vanellus chilensis",
+   "fact": "rng1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It is a common, widespread resident all over South America, but not in dense forest (most of the Amazon, for one), in the higher Andes or on the dry coast along much of the west.",
+   "key_sha256": "4b84c0dab5f034be5abc850a0cd6949a08330a15fc6a3ec8d4ab38a835fa389e",
+   "note": "The sentence says \"common and widespread […]\". The line matches.",
+   "rests_on": [
+    "wp:lead/p1/s2"
+   ]
+  },
+  {
+   "bird": "Vanellus chilensis",
+   "fact": "rng1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Río de la Plata’s river basin is where it is especially common.",
+   "key_sha256": "d2bbb0c52b08eb9f5931f01b243e18f2720993211ae337b29ed02af0a7134dc4",
+   "note": "The sentence says \"particularly common in […]\".",
+   "rests_on": [
+    "wp:lead/p1/s3"
+   ]
+  },
+  {
+   "bird": "Vanellus chilensis",
+   "fact": "rng2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It got to Trinidad in 1961 and to Tobago in 1974, and its numbers on both islands have grown rapidly. Now and then birds get as far north as Barbados, where a single pair nested in 2007 and had chicks.",
+   "key_sha256": "6ec251c8afc799f2677277b1aeda43784e7986fd79347a4336edde09c3cb2398",
+   "note": "The sentence says \"reached Trinidad in […]\". The line matches.",
+   "rests_on": [
+    "wp:lead/p1/s5"
+   ]
+  },
+  {
+   "bird": "Vanellus chilensis",
+   "fact": "rng2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "Central America is newer ground too: in recent years the bird has been spreading through it.",
+   "key_sha256": "ff49ec6aa354d563059d626386ea52cc14e3b3dd3d7e8a4d5bf3ff4e254b05a9",
+   "note": "The sentence says only \"has also been […]\". Calling Central America \"newer ground\" can be read as a recent first arrival, which the sentence does not state.",
+   "rests_on": [
+    "wp:lead/p1/s4"
+   ]
+  },
+  {
+   "bird": "Vanellus chilensis",
+   "fact": "rng3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "The 1888–89 book found it excessively abundant on the pampas and resident there, yet says some certainly migrate: small parties were seen now and then in spring and autumn, flying steadily at a great height.",
+   "key_sha256": "e083ff57cf5d415a9dcafb9dc9e4b727907c482f7230fc96b15c76fc94cb2ad4",
+   "note": "The book limits the abundance to \"the pastoral pampas (the district from which the giant grasses have disappeared)\". The line widens this to \"the pampas\". The rest (\"some individuals do certainly migrate, small parties being occasionally seen in spring and autumn flying steadily at a great height\") is kept.",
+   "rests_on": [
+    "habitat1"
+   ]
+  },
+  {
+   "bird": "Vanellus chilensis",
+   "fact": "con1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Cattle ranching has spread widely and made more open grassland. The lapwing has gained from that.",
+   "key_sha256": "88f5faeb64bce558d16a9a506d9b767fa4996e7cd2f94b899e0caf1968b86a94",
+   "note": "The grounds say it 'has benefited […] [open grassland] through widespread cattle ranching', which is what the line says.",
+   "rests_on": [
+    "wp:Ecology/p1/s1",
+    "wp:Ecology/p1/s2"
+   ]
+  },
+  {
+   "bird": "Vanellus chilensis",
+   "fact": "con2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "A book of 1888–89: hunted with guns, robbed of their eggs year after year, their ground even turned up by the plough, they still refuse to be driven out.",
+   "key_sha256": "b506fb5b0296b7cd5c9026aaf7689eb2f08a5ebc8270620ea89a6149b9764115",
+   "note": "The book says they 'may be persecuted with guns, their eggs taken year after year'. The line drops 'may' and states the persecution outright, though the source's 'may' is concessive.",
+   "rests_on": [
+    "nest1"
+   ]
+  },
+  {
+   "bird": "Vanellus chilensis",
+   "fact": "con2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A writer of the book tells of picking up as many as sixty-four eggs in the course of a morning’s ride.",
+   "key_sha256": "5d312c6692be9b5cbd6fc0eac7ed43251cb910f5cd53386b2ecdf339216af5d9",
+   "note": "The book says 'In the course of a morning’s ride I have picked up as many as sixty-four eggs', with the same number and the same 'as many as'.",
+   "rests_on": [
+    "nest9"
+   ]
+  },
+  {
+   "bird": "Vanellus chilensis",
+   "fact": "con3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Where it nests near an airport, it is a danger to air traffic.",
+   "key_sha256": "549f95120bb99307cc24896c5846782c350b9f5e7d6141734298a5dce57bbb67",
+   "note": "The line matches 'When nesting in […].'",
+   "rests_on": [
+    "wp:Ecology/p1/s3"
+   ]
+  },
+  {
+   "bird": "Vanellus chilensis",
+   "fact": "ff1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A book of 1888–89 tells of a trick. If its show of violence does not frighten an enemy, the bird lands some way off, runs along stooping low, sits down on a slight hollow as if it were a nest, and gathers small sticks or straws about itself.",
+   "key_sha256": "774da8105de9698836203e0b19a23eaf4c51ddced8a80a710740fa02c6c8063a",
+   "note": "The line matches 'Unable to intimidate the enemy with this show of violence… alighting at some distance', then 'runs silently along, stooping low', then 'slight nest-like depression… sits on it', then 'gathering all the small sticks or straws… arranges them about it'.",
+   "rests_on": [
+    "nest10",
+    "nest11"
+   ]
+  },
+  {
+   "bird": "Vanellus chilensis",
+   "fact": "ff1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A writer of the book had not observed this sitting on an imaginary nest in any other bird.",
+   "key_sha256": "4c7582ee927f65a410fc92c56eb54cc2974ddd10941f3f36b5777d5266fbb0d9",
+   "note": "The book says of sitting on an imaginary nest: 'which I have not observed in any other bird'.",
+   "rests_on": [
+    "nest12"
+   ]
+  },
+  {
+   "bird": "Vanellus chilensis",
+   "fact": "ff2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The 1888–89 book: when a flock of sheep passes over the nest, the bird stands on it to defend its eggs. Even with a dozen sheep clustered round, it stands undaunted and beats their faces with its wings.",
+   "key_sha256": "bb1a6098d5274be5e02ea29bf2bfc3b18748af62811a47db780d5980b2aa58ff",
+   "note": "The book says 'When sheep in a flock pass over the nest, the bird stands on it to defend its eggs' and 'Even with a dozen sheep clustered round it the bird stands undaunted, beating their faces with its wings'.",
+   "rests_on": [
+    "nest13",
+    "nest14"
+   ]
+  },
+  {
+   "bird": "Vanellus chilensis",
+   "fact": "ff3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Even a floodlit soccer pitch will do: in cities like Buenos Aires or Rio de Janeiro the bird can be seen walking or feeding on one during a televised match.",
+   "key_sha256": "b415f075f7a0f50b5e109a223c11335782417a6cefcfff4b73257954a0623c37",
+   "note": "The grounds say that in urban areas […] and Buenos Aires 'it can even […]'. The line keeps 'can'.",
+   "rests_on": [
+    "wp:Ecology/p1/s5"
+   ]
+  },
+  {
+   "bird": "Vanellus chilensis",
+   "fact": "nam1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In Chile it is commonly called queltehue, in Paraguay tero-tero, in Uruguay and Argentina tero, and in Brazil quero-quero.",
+   "key_sha256": "6767e3a8d6bce0ae6840e05d5fa74c0174152a1495d3f2747d03b70886a203a2",
+   "note": "The line gives the same names as 'commonly called quero […]'.",
+   "rests_on": [
+    "wp:lead/p1/s1"
+   ]
+  },
+  {
+   "bird": "Vanellus chilensis",
+   "fact": "nam1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A book of 1888–89 has Téru-téru for the Argentine country, from its ever-repeated two-syllable cry, and Queltregue west of the Andes.",
+   "key_sha256": "501a17dc38758ca0f890d0bc8298527645ebe6a1ea1578147112ccef18a3bc28",
+   "note": "The book says 'Throughout the Argentine country it is called Téru-téru, from its ever-repeated dissyllabic cry; west of the Andes the vernacular name is Queltregue'.",
+   "rests_on": [
+    "voice1"
+   ]
+  },
+  {
+   "bird": "Vanellus chilensis",
+   "fact": "nam2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A book of 1888–89 heads its account “Cayenne Lapwing”, under the scientific name Vanellus cayennensis.",
+   "key_sha256": "00924bbdf5548eac9690479a82fa9980e27dbf599bb713ab7f0dd90a4f8fa751",
+   "note": "The ground reads \"VANELLUS CAYENNENSIS (Gm.). (CAYENNE LAPWING.)\" from Argentine Ornithology, vol. 2, 1888–89, which carries the year, the heading and the name.",
+   "rests_on": [
+    "H:s"
+   ]
+  },
+  {
+   "bird": "Vanellus chilensis",
+   "fact": "nam2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The northern subspecies are sometimes split off as a species of their own, which is then called Vanellus cayennensis.",
+   "key_sha256": "96fa62798f93d8bf1e6462d23cc3f2ae7d36157724f03ef5b170fc28833859ae",
+   "note": "\"The northern subspecies … are sometimes separated […]\": the line keeps the hedge \"sometimes\" and the name.",
+   "rests_on": [
+    "wp:Description/p3/s3"
+   ]
+  },
+  {
+   "bird": "Vanellus chilensis",
+   "fact": "nam3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It has three or four subspecies, which differ slightly in the colour of the head and in voice.",
+   "key_sha256": "fe9cd8b9f99993c5304d2e54f09ea26cb53e4fde6ec0f0b38fe369e6705d50ea",
+   "note": "\"There are three […]\" matches the line, hedge included.",
+   "rests_on": [
+    "wp:Description/p3/s1"
+   ]
+  },
+  {
+   "bird": "Vanellus chilensis",
+   "fact": "note-1",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "A beetle stands for “insects”.",
+   "key_sha256": "b870bf751b7c010375f8f63fabbabe67accd096f56b82c69d103887c6a823729",
+   "note": "The picture under \"insects\" is a scarab beetle, judged a stand-in for the word, and a beetle is an insect. So \"A beetle stands for 'insects'\" holds.",
+   "rests_on": [
+    "wp:Ecology/p1/s4",
+    "wp:Ecology/p1/s4"
+   ]
+  },
+  {
+   "bird": "Vanellus chilensis",
+   "fact": "note-2",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “On the pastoral pampas”, and the map does not draw it: plains, and no area of the map’s set has that name; they lie inside the continent that is filled.",
+   "key_sha256": "2d1740000393175a607796c6b0309a96756a2612b3e500e41bd1f1c26b490ed0",
+   "note": "The book names \"the pastoral pampas\" as a district where the bird is resident. No area of the map's set bears that name. The book is of the Argentine Republic, which lies in the filled South America.",
+   "rests_on": [
+    "habitat1"
+   ]
+  },
+  {
+   "bird": "Vanellus chilensis",
+   "fact": "note-3",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "South America is filled from a book of 1888–89; Central America, Trinidad and Tobago are filled for two sentences of Wikipedia’s, Central America as the seven lands from Belize and Guatemala to Panama. Each is filled whole: the dense forests, the higher Andes and the dry western coast, where the first line below says the bird is missing, are not taken out. Barbados, in the second line, is left plain.",
+   "key_sha256": "939b7139aefaaf8fc5ad99a5a33183398b9be9858ee78e186430d98eadb195de",
+   "note": "The map lists South America (from the book), the seven lands Belize to Panama, Trinidad (main part) and Tobago, and does not list Barbados. These rest on the two Wikipedia sentences about Central America and Trinidad/Tobago. The exceptions of the first line (dense forest, higher Andes, dry western coast) are not cut out.",
+   "rests_on": [
+    "range3",
+    "wp:lead/p1/s4",
+    "wp:lead/p1/s5",
+    "wp:lead/p1/s5",
+    "wp:lead/p1/s2",
+    "wp:lead/p1/s5",
+    "wp:lead/p1/s4"
+   ]
+  },
+  {
+   "bird": "Vanellus chilensis",
+   "fact": "map-1",
+   "kind": "map",
+   "round": "601",
+   "verdict": "false",
+   "line": "On the map the area “South America” (a continent of the map’s set; it holds: Argentina, Bolivia, Brazil, Chile (main part), Colombia, Ecuador, Falkland Islands (Malvinas), French Guiana, Guyana, Peru, Paraguay, Suriname, Uruguay, Venezuela) is filled whole and listed under “Lives”, for these words of the book: “Eastern South America”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "f597461c3cb1e4d1e72cd48cac0a989f6abe3ed24e60eac5ee40f8a567a6c975",
+   "note": "The book says \"Eastern South America\". The area as given holds Chile (main part), Peru and Ecuador, western lands that the word \"Eastern\" sets apart, so the book's words do not cover the whole area filled.",
+   "rests_on": [
+    "range3"
+   ]
+  },
+  {
+   "bird": "Vanellus chilensis",
+   "fact": "map-2",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the areas “Belize”, “Guatemala”, “Honduras”, “El Salvador”, “Nicaragua”, “Costa Rica” and “Panama” are filled and listed under “Lives”, for these words of Wikipedia’s: “Central America”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "5824c4d82f6b1af9e53c8816b6bb080ffdd74e740cac2c3e301487f42af606b6",
+   "note": "\"It has also […]\" names the land as a place of the bird with no hedge. By the ruling, a name holding several areas of the set fills them all.",
+   "rests_on": [
+    "wp:lead/p1/s4"
+   ]
+  },
+  {
+   "bird": "Vanellus chilensis",
+   "fact": "map-3",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Trinidad (main part)” is filled and listed under “Lives”, for these words of Wikipedia’s: “Trinidad”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "9e643f55c62a736f88012f8b592f06b4aca6c3950a0afe3c9ee40bb2cb49138f",
+   "note": "\"It reached Trinidad […]\" says the bird lives there.",
+   "rests_on": [
+    "wp:lead/p1/s5"
+   ]
+  },
+  {
+   "bird": "Vanellus chilensis",
+   "fact": "map-4",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Tobago” is filled and listed under “Lives”, for these words of Wikipedia’s: “Tobago”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "f7645ad8c3d7101fe8aad291681ba636f1d566d9b84d00a09ce0169859686c72",
+   "note": "\"Tobago in 1974 […]\" says the bird lives on Tobago.",
+   "rests_on": [
+    "wp:lead/p1/s5"
+   ]
+  },
+  {
+   "bird": "Vanellus chilensis",
+   "fact": "label-1",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "The noisy guard",
+   "key_sha256": "63cf5a7b3a9ba7c0b4f21511079bba970fafff0141d8ed991a6d81b4ae7034a8",
+   "note": "The title rests on 'The nest and […]'. The other grounds on the spurs, screams and tyrant nature fit a fierce, noisy guard.",
+   "rests_on": [
+    "wp:Ecology/p2/s4",
+    "wp:Description/p1/s7",
+    "size3",
+    "voice10",
+    "habits2"
+   ]
+  },
+  {
+   "bird": "Vanellus chilensis",
+   "fact": "label-2",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wings spread",
+   "key_sha256": "88058bbc8ce78abebfe5f35a1f47cc6e43c2860828da8040c0dcee6eed9b9d17",
+   "note": "'Wings spread' names Wikidata's 'wingspan: 0.82 metre', which is the span of the wings and not one wing.",
+   "rests_on": [
+    "wd:P2050"
+   ]
+  },
+  {
+   "bird": "Vanellus chilensis",
+   "fact": "label-3",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wikidata’s figure.",
+   "key_sha256": "75ee6b02192c36b26a5195b110790d162ae9da64d66bab5db8b85b1b97e43a21",
+   "note": "The 0.82 m figure is given as from 'Wikidata's item of the bird (Q855348) says: wingspan: 0.82 metre'.",
+   "rests_on": [
+    "wd:P2050"
+   ]
+  },
+  {
+   "bird": "Vanellus chilensis",
+   "fact": "label-4",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its length",
+   "key_sha256": "7f769eeebc0cf3598c4c6a862f57ef0fb7a6fd347f60a0e130a9db2e6727da27",
+   "note": "'It is 32 […] ... in length' carries 'Its length' over 32–38 cm.",
+   "rests_on": [
+    "wp:Description/p1/s2"
+   ]
+  },
+  {
+   "bird": "Vanellus chilensis",
+   "fact": "label-5",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Whole length in a book of 1888–89",
+   "key_sha256": "9f985ee0922eab48efefd8545348279374823038110b2eee05aee05d159bf468",
+   "note": "The book of 1888–89 says 'whole length 13·0 inches', which is 33.0 cm. The row name matches the source kind and year.",
+   "rests_on": [
+    "number1"
+   ]
+  },
+  {
+   "bird": "Vanellus chilensis",
+   "fact": "label-6",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Size and look",
+   "key_sha256": "601eadbac5b9f998b683a06560fe9837a2b975c4cc5ef01ecae4ed87485c3c62",
+   "note": "The title stands over length, wingspan and weight figures and over lines on the crest and head colours. All of that is size and look.",
+   "rests_on": [
+    "wp:Description/p1/s2",
+    "wd:P2050",
+    "wp:Description/p1/s2",
+    "number1",
+    "wp:Description/p1/s1",
+    "size2",
+    "wp:Description/p1/s4"
+   ]
+  },
+  {
+   "bird": "Vanellus chilensis",
+   "fact": "label-7",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Eggs in a clutch",
+   "key_sha256": "a9677089352c31b7a3e1dc670efe8764c64cd0c565d6c4cb8d040aa5a294bce4",
+   "note": "'It lays 2 […]' is a clutch figure, and the page keeps the hedge 'rarely 4'.",
+   "rests_on": [
+    "wp:Ecology/p2/s3"
+   ]
+  },
+  {
+   "bird": "Vanellus chilensis",
+   "fact": "label-8",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wikidata has:",
+   "key_sha256": "41bee6fb5ff03d372797fc778a514be6d8105d14704934b752d4f79b99a30cc3",
+   "note": "The 4 is Wikidata's 'litter size: 4', stated in a clutch-size study. The line claims only that Wikidata has it.",
+   "rests_on": [
+    "wd:P7725"
+   ]
+  },
+  {
+   "bird": "Vanellus chilensis",
+   "fact": "label-9",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the game card, the nest is:",
+   "key_sha256": "19f3a8ba3a7a2b020a456259400214430df6aa798abd50db80fc9d96e3c66471",
+   "note": "The game card prints 'nest: ground'.",
+   "rests_on": [
+    "card:nest"
+   ]
+  },
+  {
+   "bird": "Vanellus chilensis",
+   "fact": "label-10",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its call, in Wikipedia’s words",
+   "key_sha256": "d8d2e887ea1239b46d7b25d7541d3d4bdc646ea72e9968ce59fd86862790ddd4",
+   "note": "The block is Wikipedia's 'The call is […]', given word for word.",
+   "rests_on": [
+    "wp:Description/p2/s3"
+   ]
+  },
+  {
+   "bird": "Vanellus chilensis",
+   "fact": "label-11",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Behaviour and voice",
+   "key_sha256": "b607f87fc5f6b04193f3359306b32262fb0a3dc30bfe36c935d0a74b32ec4efa",
+   "note": "Everything under the title is voice ('very loud and […]') or behaviour: the three-bird play, the pair guarding its plot, the 'perpetual war' on intruders and the 'slow flapping flight'. The title claims nothing beyond these.",
+   "rests_on": [
+    "wp:Description/p2/s3",
+    "voice2",
+    "voice3",
+    "voice4",
+    "voice5",
+    "habits4",
+    "food3",
+    "wp:Description/p2/s1"
+   ]
+  },
+  {
+   "bird": "Vanellus chilensis",
+   "fact": "which",
+   "kind": "say",
+   "round": "602",
+   "verdict": "true",
+   "line": "South America is filled whole, though its sentence leaves out dense forest, the higher Andes and the dry western coast. Central America is drawn as the seven lands from Belize and Guatemala to Panama, though its sentence says only that the bird has been spreading through it.",
+   "key_sha256": "ef3cae538525b4f4764b59683f8476dce0c5031774041eb56c851a9ec3981b49",
+   "note": "The line rightly says the sentence excepts \"densely forested regions…, the higher parts […]\" while the map fills South America whole. It also rightly says the seven Central American lands are filled though the sentence says only \"has also been […]\".",
+   "rests_on": [
+    "wp:lead/p1/s2",
+    "wp:lead/p1/s4"
+   ]
+  },
+  {
+   "bird": "Vanellus chilensis",
+   "fact": "rng2b",
+   "kind": "say",
+   "round": "602",
+   "verdict": "true",
+   "line": "Through Central America, too, it has been spreading in recent years.",
+   "key_sha256": "9edd67d30eebe345fa9a8ef726ffcbc120ba65c669a9c4987864684790a3ad9e",
+   "note": "It restates \"It has also […]\" and adds nothing.",
+   "rests_on": [
+    "wp:lead/p1/s4"
+   ]
+  },
+  {
+   "bird": "Vanellus chilensis",
+   "fact": "rng3",
+   "kind": "say",
+   "round": "602",
+   "verdict": "true",
+   "line": "A book of 1888–89 gives its range in three words: Eastern South America.",
+   "key_sha256": "80ff15f95d350684929f7cca1b237d107f5a9947419dc2a744b15477e140e72c",
+   "note": "The book's words are \"Eastern South America\", which is three words, and the source is an 1888–89 book as the grounds show.",
+   "rests_on": [
+    "range3"
+   ]
+  },
+  {
+   "bird": "Vanellus chilensis",
+   "fact": "rng3b",
+   "kind": "say",
+   "round": "602",
+   "verdict": "true",
+   "line": "The 1888–89 book found the bird excessively abundant on the pastoral pampas and resident there, yet says some certainly migrate: small parties were seen now and then in spring and autumn, flying steadily at a great height.",
+   "key_sha256": "43375b1c5b125a9ded8878f3a3e743fc19be96c6da7c0caaad7bd86952315332",
+   "note": "\"excessively abundant\", \"there resident\", \"some individuals do certainly migrate\", \"small parties being occasionally seen in spring and autumn flying steadily at a great height\" are kept with their hedges. Leaving out \"apparently performing a long journey\" is a fair omission.",
+   "rests_on": [
+    "habitat1"
+   ]
+  },
+  {
+   "bird": "Vanellus chilensis",
+   "fact": "con2",
+   "kind": "say",
+   "round": "602",
+   "verdict": "true",
+   "line": "A book of 1888–89: they may be hunted with guns and robbed of their eggs year after year, their ground may even be turned up by the plough, but they still refuse to be driven out.",
+   "key_sha256": "eae52cb1e36c1b7ec91a7035b3b97b7c2ee475d98c3db3ab3d17a8abb77c6dc9",
+   "note": "\"persecuted with guns, their eggs taken year after year, even the ground turned up with the plough, but they still refuse to be driven out\" is paraphrased faithfully, with the \"may\" kept.",
+   "rests_on": [
+    "nest1"
+   ]
+  },
+  {
+   "bird": "Vanellus chilensis",
+   "fact": "note-2",
+   "kind": "note",
+   "round": "602",
+   "verdict": "true",
+   "line": "Filled only for sentences of Wikipedia’s. The 1888–89 book’s “Eastern South America”, in the last line below, is not drawn by itself: the whole continent is filled. Barbados, in the second line, is left plain: birds get there only now and then.",
+   "key_sha256": "598a6575a2c1851f48af07c75d3c580c07830a36f251ace267fce61b23e20e40",
+   "note": "The map lists only Wikipedia-sourced areas and fills all of South America, not \"Eastern South America\" alone. Barbados is not on the map, and the sentence says only \"sporadically making its […]\". The order of lines (Barbados in the second line, the book in the last) cannot be seen in the grounds beyond the given order, which fits.",
+   "rests_on": [
+    "wp:lead/p1/s2",
+    "wp:lead/p1/s4",
+    "wp:lead/p1/s5",
+    "wp:lead/p1/s5",
+    "wp:lead/p1/s5",
+    "range3"
+   ]
+  },
+  {
+   "bird": "Vanellus chilensis",
+   "fact": "map-1",
+   "kind": "map",
+   "round": "602",
+   "verdict": "true",
+   "line": "On the map the area “South America” is filled and listed under “All year”, for these words of Wikipedia’s: “South America”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "1d4928d7b50ec9eefefbeeb89e0a93b975abd25e05fa979740018688cf1dadaa",
+   "note": "\"a common and […]\" carries \"All year\" for the land. The exceptions (dense forest, high Andes, arid west coast) are parts left out within it, not a hedge on the continent.",
+   "rests_on": [
+    "wp:lead/p1/s2"
+   ]
+  },
+  {
+   "bird": "Vanellus chilensis",
+   "fact": "lead3",
+   "kind": "say",
+   "round": "603",
+   "verdict": "true",
+   "line": "A book of 1888–89: they fly to meet a person who is still far off, hover over him with loud screams, and now and then dash down close to his head, threatening to strike with their wing-spurs.",
+   "key_sha256": "cd27b10165289baba687bd31c0d54dd1c6fad83f7e09556252a9ac5eda9c35d1",
+   "note": "The line follows the book's words closely: \"fly to meet him when he is still far from them\", \"hovering, with loud screams\", \"dash down at intervals, threatening to strike with their wing-spurs, coming very close to his head\".",
+   "rests_on": [
+    "voice10"
+   ]
+  },
+  {
+   "bird": "Vanellus chilensis",
+   "fact": "eggs1b",
+   "kind": "say",
+   "round": "603",
+   "verdict": "true",
+   "line": "A book of 1888–89: eggs of different nests vary greatly in size, ground-colour and black marks; no two birds lay eggs exactly alike.",
+   "key_sha256": "46fcfc652798b25293966a791813a50c80cad2856f3d28648d020606f7713d11",
+   "note": "The book says eggs \"vary greatly in size, ground-colour, and in the amount of black they are marked with, no two birds laying eggs exactly alike\". \"Black marks\" is a fair plain rendering.",
+   "rests_on": [
+    "nest6"
+   ]
+  },
+  {
+   "bird": "Vanellus chilensis",
+   "fact": "beh2b",
+   "kind": "say",
+   "round": "603",
+   "verdict": "true",
+   "line": "It is forever at war there with most living creatures, above all men, dogs, rheas and birds of prey.",
+   "key_sha256": "da60320811276ee6638e1625f8b8d2a9a02b80d239c2dcefe481dd7abc4fb254",
+   "note": "The book says \"In defence of its territory it wages perpetual war against most living creatures, the objects of its special abhorrence being men, dogs, rheas, and birds of prey generally\". \"There\" points back to its plot of ground, which is the territory.",
+   "rests_on": [
+    "food3"
+   ]
+  },
+  {
+   "bird": "Vanellus chilensis",
+   "fact": "which",
+   "kind": "say",
+   "round": "603",
+   "verdict": "true",
+   "line": "South America is filled whole, though its sentence leaves out dense forest, the higher Andes and the dry western coast. So is Central America, though its sentence says only that the bird has been spreading through it.",
+   "key_sha256": "dd169573bceac9bcc6de0cb884c5601f25092e4336d28854475f012c3432e11d",
+   "note": "The line correctly says the map fills South America whole although the sentence excepts \"densely forested regions\", \"the higher parts […]\". It also correctly says Central America is filled as Lives although its sentence says only \"has also been […]\".",
+   "rests_on": [
+    "wp:lead/p1/s2",
+    "wp:lead/p1/s4"
+   ]
+  },
+  {
+   "bird": "Vanellus chilensis",
+   "fact": "con2",
+   "kind": "say",
+   "round": "603",
+   "verdict": "true",
+   "line": "A book of 1888–89: they may be hunted with guns, their eggs taken year after year, even their ground ploughed up, but they still refuse to be driven out.",
+   "key_sha256": "722699380dd60044900b327934f55718b79022c2a20f27ee84d6cf3d3419e61d",
+   "note": "The book says \"persecuted with guns, their eggs taken year after year, even the ground turned up with the plough, but they still refuse to be driven out\". \"Hunted\" and \"ploughed up\" are plainer words for the same thing.",
+   "rests_on": [
+    "nest1"
+   ]
+  },
+  {
+   "bird": "Vanellus chilensis",
+   "fact": "con2b",
+   "kind": "say",
+   "round": "603",
+   "verdict": "true",
+   "line": "A writer of the book tells of picking up as many as sixty-four eggs in a morning’s ride.",
+   "key_sha256": "a97102d71fcba883630cfcb4668ff5eb7964d42e0cf8b8117b5f9d2ecc256f89",
+   "note": "The book's first-person words are \"In the course of a morning's ride I have picked up as many as sixty-four eggs\". The hedge \"as many as\" is kept.",
+   "rests_on": [
+    "nest9"
+   ]
+  },
+  {
+   "bird": "Vanellus chilensis",
+   "fact": "ff1",
+   "kind": "say",
+   "round": "603",
+   "verdict": "true",
+   "line": "A book of 1888–89 tells of a trick. If its show of violence fails to frighten an enemy, the bird lands some way off, runs along stooping low, sits on a slight hollow as if on a nest, and gathers small sticks or straws about itself.",
+   "key_sha256": "a32c8664bef97819a15395202ffcdac36e3c25a7f2128975e580f765b6295849",
+   "note": "The book says \"Unable to intimidate the enemy with this show of violence… alighting at some distance, counterfeits the action of a bird seeking its nest\". It goes on: \"runs silently along, stooping low… slight nest-like depression… sits on it… gathering all the small sticks or straws… arranges them about it\".",
+   "rests_on": [
+    "nest10",
+    "nest11"
+   ]
+  },
+  {
+   "bird": "Vanellus chilensis",
+   "fact": "label-1",
+   "kind": "label",
+   "round": "603",
+   "verdict": "true",
+   "line": "The noisy guard",
+   "key_sha256": "b1a270778b7cdebe0c3898d7f5d031fa368542d7b98870d99529955691f7b831",
+   "note": "The title is carried by \"The nest and […]\" and by the book's account of screaming attacks on people.",
+   "rests_on": [
+    "wp:Ecology/p2/s4",
+    "wp:Description/p1/s7",
+    "size3",
+    "voice10",
+    "habits2"
+   ]
+  },
+  {
+   "bird": "Vanellus chilensis",
+   "fact": "label-11",
+   "kind": "label",
+   "round": "603",
+   "verdict": "true",
+   "line": "Behaviour and voice",
+   "key_sha256": "5e5ef9e09fcebc660bbbd17f51fdaad180a5bc937b584b36fc160be621bb4875",
+   "note": "The part holds the call (\"very loud and […]\"), the three-bird play and the guarding of territory, which are behaviour. It also holds the slow flapping flight with its white wing bar. Nothing under it goes beyond \"Behaviour and voice\".",
+   "rests_on": [
+    "wp:Description/p2/s3",
+    "voice2",
+    "voice3",
+    "voice4",
+    "voice5",
+    "habits4",
+    "food3",
+    "wp:Description/p2/s1"
+   ]
+  },
+  {
+   "bird": "Vanellus chilensis",
+   "fact": "note-1",
+   "kind": "note",
+   "round": "620",
+   "verdict": "true",
+   "line": "A beetle stands for “insects”.",
+   "key_sha256": "83e64c515cc14d8e4bf1c5ad0a0d2f93e5e09c1e80841df78c45cc528785ec83",
+   "note": "The picture under “insects” is a scarab beetle, which the reader judged a “stand-in”. The line says only that a beetle stands for “insects”, and the source's “mainly insects” gives the word.",
+   "rests_on": [
+    "wp:Ecology/p1/s4",
+    "wp:Ecology/p1/s4"
+   ]
+  }
+ ]
+}

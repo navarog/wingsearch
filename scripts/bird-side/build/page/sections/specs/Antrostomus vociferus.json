@@ -1,0 +1,755 @@
+{
+ "bird": "Antrostomus vociferus",
+ "slug": "eastern-whip-poor-will",
+ "name": "Eastern Whip-Poor-Will",
+ "sources": {
+  "wikipedia": "Eastern_whip-poor-will",
+  "wikidata": "Q1268205"
+ },
+ "why": [
+  "The lead is the song: the article and the 1903 book both know this bird as one that is heard far more than it is seen, and its very name is the song. No picture of this bird is held, so the page opens with its lead; the ruler of its measures follows in the next part.",
+  "The 1903 book speaks beside the article on the voice, on the eggs laid without a nest and on the range with its limits. The map tells the two halves of the year apart: where it breeds, from the book’s words, and where it winters, from a sentence of the article."
+ ],
+ "parts": [
+  {
+   "part": "lead",
+   "title": "Named after its song",
+   "tiles": [
+    {
+     "line": {
+      "id": "song1",
+      "say": "This bird is named after its own song: its name is the sound of the song, put into words.",
+      "on": [
+       "wp:lead/p1/s3"
+      ]
+     },
+     "big": true
+    },
+    {
+     "line": {
+      "id": "heard1",
+      "say": "Where it lives, people commonly hear it. They see it less often, because its camouflage hides it.",
+      "on": [
+       "wp:lead/p1/s2"
+      ]
+     },
+     "more": {
+      "id": "heard1b",
+      "say": "A 1903 book’s words for it: “A shady character, oftener heard than seen”.",
+      "on": [
+       "habits2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "notes1",
+      "say": "In a 1903 book its notes are likened to the phrase that gave the bird its name. They are repeated very fast, with a strong accent on the last syllable.",
+      "on": [
+       "voice1"
+      ]
+     },
+     "more": {
+      "id": "notes1b",
+      "say": "From very near, the book says, a clicking sound may be heard as well, and sometimes low murmuring tones.",
+      "on": [
+       "voice1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "chuck1",
+      "say": "It is sometimes mixed up with a relative, the chuck-will’s-widow, whose call is alike but slower and lower in pitch.",
+      "on": [
+       "wp:Description/p2/s1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "size",
+   "title": "Size and look",
+   "tiles": [
+    {
+     "figs": [
+      {
+       "kicker": "How long",
+       "stat": {
+        "id": "len",
+        "fig": "22–27",
+        "unit": "cm",
+        "as": "22–27 cm",
+        "on": [
+         "wp:Description/p1/s1"
+        ]
+       }
+      },
+      {
+       "kicker": "Wings spread",
+       "stat": {
+        "id": "span",
+        "fig": "45–50",
+        "unit": "cm",
+        "as": "45–50 cm",
+        "on": [
+         "wp:Description/p1/s1"
+        ]
+       }
+      },
+      {
+       "kicker": "Weight",
+       "stat": {
+        "id": "weight",
+        "fig": "42–69",
+        "unit": "g",
+        "as": "42–69 g",
+        "on": [
+         "wp:Description/p1/s1"
+        ]
+       }
+      }
+     ]
+    },
+    {
+     "ruler": {
+      "rows": [
+       {
+        "of": "len",
+        "label": "Its length"
+       },
+       {
+        "of": "span",
+        "label": "Its wings, spread",
+        "kind": "span"
+       },
+       {
+        "label": "Its tail",
+        "stat": {
+         "id": "tail",
+         "fig": "10.5–12.8",
+         "unit": "cm",
+         "as": "10.5 to 12.8 cm",
+         "on": [
+          "wp:Description/p1/s2"
+         ]
+        }
+       },
+       {
+        "label": "Its bill",
+        "stat": {
+         "id": "bill",
+         "fig": "1–1.4",
+         "unit": "cm",
+         "as": "1 to 1.4 cm",
+         "on": [
+          "wp:Description/p1/s2"
+         ]
+        },
+        "other": true
+       }
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "plum1",
+      "say": "Grown birds are mottled: brown, black and grey above, black and grey below.",
+      "on": [
+       "wp:Description/p1/s3"
+      ]
+     },
+     "more": {
+      "id": "plum1b",
+      "say": "A 1903 book has the upper parts “variegated with gray, black, whitish, and tawny”, the main tone gray.",
+      "on": [
+       "look1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "plum2",
+      "say": "Its bill is very short and its throat black. The male has white tips to his outer tail feathers and a white patch under the throat; on the female both are light brown.",
+      "on": [
+       "wp:Description/p1/s4",
+       "wp:Description/p1/s5"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "habitat",
+   "tiles": [
+    {
+     "line": {
+      "id": "hab1",
+      "say": "It breeds in woods: deciduous woods, or mixed ones.",
+      "on": [
+       "wp:Ecology/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "hab2",
+      "say": "A 1903 book finds its eggs “in woods”. Unlike the Night-hawk, the book says, it rarely flies by day, unless it is flushed from its “shady retreats”.",
+      "on": [
+       "nest2",
+       "habits1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "food",
+   "tiles": [
+    {
+     "tiles": [
+      {
+       "icon": "delapouite/flying-beetle",
+       "word": {
+        "id": "eat1",
+        "wpw": "wp:Diet/p1/s1",
+        "from": "insects"
+       }
+      }
+     ],
+     "tiles_note": "A flying beetle stands for “insects”."
+    },
+    {
+     "line": {
+      "id": "food1",
+      "say": "Most of what it eats is insects: moths especially, and also mosquitoes, beetles and many other kinds.",
+      "on": [
+       "wp:Diet/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "food2",
+      "say": "Night is when it looks for food: it catches insects in the air.",
+      "on": [
+       "wp:Ecology/p1/s2"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "nesting",
+   "tiles": [
+    {
+     "figs": [
+      {
+       "kicker": "Eggs in a clutch",
+       "stat": {
+        "id": "clutch",
+        "fig": "2",
+        "unit": "eggs",
+        "as": "usually lay two eggs",
+        "on": [
+         "wp:Ecology/p1/s3"
+        ],
+        "q": "usually"
+       },
+       "also": {
+        "label": "A 1903 book says:",
+        "stat": {
+         "id": "clutch-book",
+         "word": "nest2",
+         "from": "2 eggs",
+         "to": "2 eggs"
+        }
+       }
+      }
+     ]
+    },
+    {
+     "line": {
+      "id": "nest1",
+      "say": "Its nest is on the ground: a shaded spot with dead leaves around.",
+      "on": [
+       "wp:Ecology/p1/s3"
+      ]
+     },
+     "more": {
+      "id": "nest1b",
+      "say": "A 1903 book says “No nest”: the 2 eggs lie on the ground, on dead leaves, or on a log or a stump, in woods.",
+      "on": [
+       "nest2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "eggs1",
+      "say": "The eggs, by a 1903 book: white or creamy-white, spotted with browns, lilac and neutral tints, and nearly equal at both ends.",
+      "on": [
+       "nest2"
+      ]
+     },
+     "more": {
+      "id": "eggs1b",
+      "say": "The book calls the young “helpless, shapeless, downy masses”.",
+      "on": [
+       "nest3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "sit1",
+      "say": "A bird on the nest commonly stays put until it is almost stepped on.",
+      "on": [
+       "wp:Ecology/p1/s4"
+      ]
+     }
+    },
+    {
+     "card": {
+      "id": "card-nest",
+      "card": "nest"
+     },
+     "label": "On the game card, the nest is:"
+    }
+   ]
+  },
+  {
+   "part": "behaviour",
+   "tiles": [
+    {
+     "line": {
+      "id": "beh1",
+      "say": "By day it normally sleeps.",
+      "on": [
+       "wp:Ecology/p1/s2"
+      ]
+     },
+     "more": {
+      "id": "beh1b",
+      "say": "A 1903 book speaks of its “recluse nocturnal habits” and its “perfectly noiseless flight”.",
+      "on": [
+       "habits2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "beh2",
+      "say": "Typically one male pairs with one female.",
+      "on": [
+       "wp:Ecology/p2/s1"
+      ]
+     },
+     "more": {
+      "id": "beh2b",
+      "say": "Once, though, a male was recorded tending the nests of two females, possibly because the earlier mate of one of them had died not long before.",
+      "on": [
+       "wp:Ecology/p2/s2"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "range",
+   "map": {
+    "fills": [
+     {
+      "area": [
+       "su-USB",
+       "CAN"
+      ],
+      "kind": "breeds",
+      "word": {
+       "id": "map1",
+       "word": "habitat2",
+       "from": "Eastern U. S. and British Provinces, N. in Canada",
+       "to": "Eastern U. S. and British Provinces, N. in Canada"
+      },
+      "why": {
+       "id": "map1w",
+       "quote": "habitat2",
+       "from": "breeds from the S. States northward",
+       "to": "breeds from the S. States northward"
+      }
+     }
+    ],
+    "not_drawn": [
+     {
+      "word": {
+       "id": "nd1",
+       "word": "habitat2",
+       "from": "to lat. 54° in the region of Lake Winnipeg",
+       "to": "S. in winter to Guatemala"
+      },
+      "why": "limits of the range (“N. … to”, “W. to”, “S. … to”): a line of latitude, a lake, and the names that say how far west and, in winter, how far south the bird goes; they are ends of the range, not places of their own"
+     },
+     {
+      "word": {
+       "id": "nd2",
+       "word": "habitat2",
+       "from": "casual in some of the West Indies",
+       "to": "casual in some of the West Indies"
+      },
+      "why": "the book calls the bird casual there, which is a straggler; and it names none of the islands"
+     },
+     {
+      "word": {
+       "id": "nd3",
+       "word": "habitat2",
+       "from": "winters on our Gulf coast",
+       "to": "winters on our Gulf coast"
+      },
+      "why": "a coast, not a land; no area of the map’s set has that name"
+     }
+    ]
+   },
+   "which": {
+    "id": "which",
+    "say": "Canada and the main part of the United States are filled whole, though the book says “Eastern U. S.” and takes the bird north in Canada only to latitude 54°. Not drawn are the book’s limits, the Gulf coast, where it has the bird winter, and the West Indies, in some of which it calls the bird casual. Mexico and Central America are filled for a sentence of Wikipedia’s.",
+    "on": [
+     "habitat2",
+     "wp:Ecology/p1/s1"
+    ]
+   },
+   "map_wikipedia": [
+    {
+     "area": "MEX",
+     "kind": "winters",
+     "rule": "part",
+     "word": {
+      "id": "mapw1",
+      "wpw": "wp:Ecology/p1/s1",
+      "from": "eastern Mexico"
+     }
+    },
+    {
+     "area": "sub-central-america",
+     "kind": "winters",
+     "rule": "named",
+     "word": {
+      "id": "mapw2",
+      "wpw": "wp:Ecology/p1/s1",
+      "from": "Central America"
+     }
+    }
+   ],
+   "map_note": {
+    "text": "From a 1903 book: the United States (without Alaska and Hawaii) and Canada, each filled whole, though the first line below gives the bird only the east of the one and the centre and south-east of the other. Mexico and Central America are filled whole for a sentence of Wikipedia’s, which names only the east of Mexico; the book takes the bird south in winter only to Guatemala. The south-east of the United States, where the first line has it winter too, shows as breeding land alone. The West Indies, in some of which the book calls it casual, are not filled.",
+    "of": [
+     "map1",
+     "mapw1",
+     "mapw2",
+     "nd1",
+     "nd2",
+     "rng1",
+     "rng2",
+     "rng2b"
+    ]
+   },
+   "tiles": [
+    {
+     "line": {
+      "id": "rng1",
+      "say": "It breeds across Canada’s centre and south-east and the east of the United States. For the winter it moves to the south-east of the United States, the east of Mexico and Central America.",
+      "on": [
+       "wp:Ecology/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "rng2",
+      "say": "A 1903 book takes it north in Canada to latitude 54°, in the region of Lake Winnipeg, and west to Manitoba and Assiniboia, the Dakotas, Nebraska, Kansas, Indian Territory and Texas.",
+      "on": [
+       "habitat2"
+      ]
+     },
+     "more": {
+      "id": "rng2b",
+      "say": "By that book it migrates in nearly all of its North American range, but winters on “our Gulf coast”; in winter it goes south to Guatemala, and it is casual in some of the West Indies.",
+      "on": [
+       "habitat2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "rng3",
+      "say": "By the 1903 book it breeds from the Southern States northward, mainly in May and June, and migrates mainly in April and September.",
+      "on": [
+       "habitat2"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "conservation",
+   "tiles": [
+    {
+     "status": {
+      "id": "status",
+      "wd": "P141"
+     },
+     "also": {
+      "id": "status-wp",
+      "say": "In 2017 the Red List moved it up to Near Threatened; before that it stood as Least Concern.",
+      "on": [
+       "wp:Conservation/p1/s2"
+      ]
+     }
+    },
+    {
+     "figs": [
+      {
+       "kicker": "Fall in numbers, 1970 to 2014",
+       "stat": {
+        "id": "fall",
+        "fig": "60",
+        "unit": "%",
+        "as": "over 60%",
+        "on": [
+         "wp:Conservation/p1/s2"
+        ],
+        "q": "over"
+       }
+      }
+     ]
+    },
+    {
+     "line": {
+      "id": "con1",
+      "say": "It is in decline at present, though it is still fairly common.",
+      "on": [
+       "wp:Conservation/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "con2",
+      "say": "Several causes have been proposed, among them the loss of forest in its early stages of growth (tied to fire suppression and to the destruction of habitat), feral cats and dogs that prey on it, and poisoning by insecticides. The real causes remain unclear.",
+      "on": [
+       "wp:Conservation/p1/s3"
+      ]
+     },
+     "more": {
+      "id": "con3",
+      "say": "Pesticides and more intensive farming have brought down the numbers of flying insects, on which it depends.",
+      "on": [
+       "wp:Conservation/p1/s4"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "fun",
+   "facts": [
+    {
+     "head": {
+      "id": "ff1",
+      "say": "In New England, legend has it that this bird feels when a soul is leaving, and can catch it as it flees.",
+      "on": [
+       "wp:Cultural_references/p1/s2"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff2",
+      "say": "A 1903 book says that a disturbed parent often carries off both eggs and young in its mouth, “as a cat carries off her kittens”.",
+      "on": [
+       "nest3"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff3",
+      "say": "A flute copies its call in Philadelphia Freedom, a 1975 song by Bernie Taupin and Elton John.",
+      "on": [
+       "wp:Cultural_references/p9/s1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "names",
+   "tiles": [
+    {
+     "line": {
+      "id": "nam1",
+      "say": "It belongs to the nightjar family. Other forms of its name are whip-o-will and whip o’ will, among more.",
+      "on": [
+       "wp:lead/p1/s1"
+      ]
+     },
+     "more": {
+      "id": "nam1b",
+      "say": "A 1903 book calls it the Whippoorwill or Night-jar, and gives vociferus as Latin for voice-bearing.",
+      "on": [
+       "H:s"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam2",
+      "say": "What was one species of whip-poor-will is now counted as two. The birds of the east are this one; the separate population of the south-western United States and of Mexico now goes by the name Mexican whip-poor-will.",
+      "on": [
+       "wp:Ecology/p3/s1",
+       "wp:Ecology/p3/s2",
+       "wp:Ecology/p3/s3"
+      ]
+     },
+     "more": {
+      "id": "nam2b",
+      "say": "The split rests on their ranges, their different voices, the different colours of their eggs, and DNA.",
+      "on": [
+       "wp:Ecology/p3/s4"
+      ]
+     }
+    }
+   ]
+  }
+ ],
+ "status_read": [],
+ "candidates": [
+  {
+   "say": "A bird-protection body has named the Conservation Reserve Program, and schemes like it, as crucial to saving the bird.",
+   "on": [
+    "wp:Conservation/p1/s5"
+   ],
+   "why": "what a body says of a farm scheme of one country; for a grown reader"
+  },
+  {
+   "say": "Lovecraft took the idea from local legends told to him in 1928 by Edith Miniter, of Massachusetts.",
+   "on": [
+    "wp:Cultural_references/p1/s4"
+   ],
+   "why": "how a story came about, not a fact of the bird"
+  },
+  {
+   "say": "The legend likely has to do with an older folk belief, Native American and American in general, that the birds’ singing foretells a death.",
+   "on": [
+    "wp:Cultural_references/p1/s5"
+   ],
+   "why": "the sentence begins “This”, and it is not sure whether it means the legend or the story; the legend alone is told"
+  },
+  {
+   "say": "James Thurber wrote a short story in which the bird’s singing, night after night, robs a man of his sleep until he kills all who live in his house.",
+   "on": [
+    "wp:Cultural_references/p1/s6"
+   ],
+   "why": "not for a child of ten"
+  },
+  {
+   "say": "Writers often use it as a sound of rural America: Washington Irving in his Sleepy Hollow story, and Faulkner, Frost, Dickinson, Benét and Barrett Browning; many songs name it.",
+   "on": [
+    "wp:Cultural_references/p2/s1",
+    "wp:Cultural_references/p3/s2",
+    "wp:Cultural_references/p4/s1"
+   ],
+   "why": "a long list of works; two pieces of music with the call itself stand as a fun fact"
+  },
+  {
+   "say": "Hank Williams’s song of 1949 names the bird’s sound in the first line.",
+   "on": [
+    "wp:Cultural_references/p7/s1"
+   ],
+   "why": "the song’s title is six words of the article in a row, which a line may not hold"
+  },
+  {
+   "say": "Further measures: the wing chord (14.7–16.9 cm) and the tarsus (1.5–1.8 cm).",
+   "on": [
+    "wp:Description/p1/s2"
+   ],
+   "why": "measures for someone with the bird in the hand; the tail and the bill stand on the ruler"
+  },
+  {
+   "say": "The 1903 book’s measures: length 9.00–10.00, extent 16.00–18.00, wing 6.00 or more, tail 6.00 or less; the longest bristle at the mouth about 1.50.",
+   "on": [
+    "size2"
+   ],
+   "why": "the passage names no unit, so the measures are not shown"
+  },
+  {
+   "say": "The 1903 book measures the eggs 1.20 × 0.90, down to 1.10 × 0.80.",
+   "on": [
+    "nest2"
+   ],
+   "why": "no unit in the passage"
+  },
+  {
+   "say": "Wikidata gives a litter size of 1.4.",
+   "on": [
+    "wd:P7725"
+   ],
+   "why": "a count with a fraction: by its look a mean, which the item does not say; not shown"
+  },
+  {
+   "say": "The 1903 book has it “uttering with startling vehemence its uncouth cries”.",
+   "on": [
+    "voice2"
+   ],
+   "why": "the lead tells the voice in the book’s fuller words; the page was over its length"
+  },
+  {
+   "say": "The 1903 book adds that carrying off eggs and young is habitual in this “curious family of birds”.",
+   "on": [
+    "nest3"
+   ],
+   "why": "said of the family; the fun fact tells it of this bird"
+  },
+  {
+   "say": "A story by H. P. Lovecraft, The Dunwich Horror, makes use of the New England legend.",
+   "on": [
+    "wp:Cultural_references/p1/s2",
+    "wp:Cultural_references/p1/s3"
+   ],
+   "why": "a horror story for grown readers; the legend itself is told"
+  },
+  {
+   "say": "Observations by citizen scientists showed the fall on which the Red List changed its status.",
+   "on": [
+    "wp:Conservation/p1/s2"
+   ],
+   "why": "the figure and the year are shown; the page was over its length"
+  },
+  {
+   "say": "Its call keeps coming back in the third movement of a sonata for piano and flute that Bohuslav Martinů composed on Cape Cod in spring 1945.",
+   "on": [
+    "wp:Cultural_references/p11/s1"
+   ],
+   "why": "a second piece of music after the first; the page was over its length"
+  }
+ ],
+ "not_found": [],
+ "doubts": [
+  "No picture: no figure of this bird is held. The cut of the bird on the leaves of the book’s account is taken from another work, so the page has no picture and opens with its lead.",
+  "The nest: the article has the bird nest on the ground among dead leaves; the 1903 book says “No nest” and has the 2 eggs lie on the ground, on a log or on a stump. The two do not clash (no nest is built), and both are shown, each as its source’s.",
+  "The clutch: the article’s sentence gives two eggs as usual for one laying and does not use the word clutch; the 1903 book has “2 eggs”. The article’s figure stands under the name “Eggs in a clutch” with its “usually”, the book’s words right under it. Wikidata’s litter size of 1.4 is a count with a fraction and is not shown.",
+  "The 1903 book’s measures (length, extent, wing, tail, foot, bristle, and the eggs) name no unit in their passages and are not shown. The game card prints a wingspan of 48 cm, inside Wikipedia’s 45–50 cm; the card’s nest alone is shown.",
+  "The camouflage: the article calls it disruptive; the line says only that it hides the bird.",
+  "“In flight”: the sentence on feeding at night can be read of the bird or of the insects; the line says the insects are caught in the air, which is true of both readings.",
+  "Paired birds: the article’s word is that they are typically socially monogamous; the line says that typically one male pairs with one female, and gives the one recorded exception under it.",
+  "The map, the book: its range is “Eastern U. S. and British Provinces, N. in Canada to lat. 54° …”, with limits to the west (Manitoba to Texas) and, in winter, to the south (Guatemala); it calls the bird casual in some of the West Indies and has it winter on the Gulf coast. By the rule of names the main part of the United States is filled whole for “Eastern U. S.” (a region of the United States named as a whole is drawn as the United States, by the ruling of 7 Dec 2026 on “Western U. S.”), and Canada whole for “British Provinces, N. in Canada”: the book names the land itself and takes the bird north in it to a latitude. The two lands are one place of the legend, under the book’s words from “Eastern U. S.” to “N. in Canada”, and stand under “Breeds”, which rests on the book’s breeding from the Southern States northward. The second reader of round 601 read both lands true. The limits, the straggler’s islands and the coast are not drawn. Had the reader not taken Canada for the book’s words, the land would have been filled from the article’s sentence, which names its centre and south-east.",
+  "The map, the sentences (S1): the winter lands are Wikipedia’s, both from the one sentence on where the bird breeds and winters: Mexico for its east (clause “part”) and Central America (clause “named”; the map’s area of that name takes in Mexico). The book ends the winter range at Guatemala; Central America is filled whole, and the line under the map says so.",
+  "The south-east of the United States is a winter land by the article, and the Gulf coast by the book. An area has one kind on the map, and a sentence may not paint over the whole of a book’s fill: the United States shows as “Breeds” alone, and the line under the map says so (ruling B of 7 Dec 2026: a map that shows less than the page’s words is no fault). The map’s set has census regions of the United States; they are not used for “southeastern”.",
+  "Two species: the 1903 book lists a south-western form of the Whippoorwill apart, under an entry of its own; only the entry of the bird itself was read for this page. The article counts that form as a species of its own today, in the south-west of the United States and in Mexico. The United States is filled whole for the book’s words and so takes in that bird’s corner; Mexico is filled for the article’s own sentence on this bird’s winter. The line under Its names tells the split.",
+  "Lands named in lines and not filled as places of their own: Manitoba (inside Canada), the Dakotas, Nebraska, Kansas and Texas (inside the United States), Guatemala (inside Central America), all limits in the book; Assiniboia and Indian Territory, limits too, are no areas of the map’s set; Lake Winnipeg is a lake and the Gulf coast a coast. The West Indies are not filled: the book calls the bird casual in some of them and names no island. The Southern States, from which northward the book has the bird breed, are the start of a stretch and lie inside the United States; the map’s census region of the South is not used for them. North America is named only in “its N. A. range”: the continent is not filled whole, since the sources name its parts. New England, in the first fun fact, is named for a legend, not for the range; the south-west of the United States and Mexico, under Its names, are named there as the land of the other species.",
+  "S3: the article names the same Red List category as Wikidata and says the bird was moved up to it in 2017; Wikidata’s reference is the edition 2021.3. The article’s year stands beside the status as what the article says.",
+  "The food picture: the build holds no picture of a moth, the food the article names first. One picture stands, a flying beetle under the article’s word “insects”, a pair a reader of pictures has held as a stand-in; the moths are told in the line.",
+  "Wikidata’s other statements are a range map image without a source and a litter size with a fraction; neither is shown, and nothing was read from the map image.",
+  "The line under the legend was read three times: the first wording could be read as calling the bird casual on the Gulf coast, the second dropped the book’s “some of” before the West Indies and said “without Alaska and Hawaii”, which the legend does not spell out. The third names the main part of the United States as the legend does, and was read true."
+ ]
+}

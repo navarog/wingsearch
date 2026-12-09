@@ -1,0 +1,649 @@
+{
+ "bird": "Leptotila verreauxi",
+ "slug": "white-tipped-dove",
+ "name": "White-Tipped Dove",
+ "sources": {
+  "wikipedia": "White-tipped_dove",
+  "wikidata": "Q1066498"
+ },
+ "why": [
+  "The bird is named for the white tip of its tail, and both sources have it: the article says from where it shows best, and the book of 1888–89 gives the same tip to the dove of Argentina. So the lead is the tail tip and nothing else; the other marks of the bird stand under Size and look. The page has no picture, because the packet names no figure of the book.",
+  "The book’s account is of one form only, the dove of Argentina, which stands there under a name of its own; every line taken from it says so. The article is short (27 sentences), so the book carries part of Habitat, Food, Nesting and the voice. The length stands on a ruler against the book’s measure. The map is the book’s Argentina, with Texas, Mexico with Central America, and Trinidad and Tobago added from two sentences of the article."
+ ],
+ "parts": [
+  {
+   "part": "lead",
+   "title": "The white tail tip",
+   "tiles": [
+    {
+     "line": {
+      "id": "lead1",
+      "say": "Its tail has a broad white tip. You see that best from below, or when the dove is flying.",
+      "on": [
+       "wp:Description/p1/s6"
+      ]
+     },
+     "big": true
+    },
+    {
+     "line": {
+      "id": "lead2",
+      "say": "A book of 1888–89 on the birds of Argentina describes the tail of the dove of that country as blackish, broadly tipped with white.",
+      "on": [
+       "size1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "size",
+   "title": "Size and look",
+   "tiles": [
+    {
+     "figs": [
+      {
+       "kicker": "How long",
+       "stat": {
+        "id": "len",
+        "fig": "28",
+        "unit": "cm",
+        "as": "about 28 cm",
+        "on": [
+         "wp:Description/p1/s1"
+        ],
+        "q": "about"
+       }
+      },
+      {
+       "kicker": "How heavy",
+       "stat": {
+        "id": "weight",
+        "fig": "155",
+        "unit": "g",
+        "as": "155 g",
+        "on": [
+         "wp:Description/p1/s1"
+        ]
+       }
+      }
+     ]
+    },
+    {
+     "ruler": {
+      "rows": [
+       {
+        "of": "len",
+        "label": "Its length"
+       },
+       {
+        "label": "Argentina’s dove in a book of 1888–89",
+        "other": true,
+        "stat": {
+         "id": "len-book",
+         "number": "number1"
+        }
+       }
+      ],
+      "note": "The book’s measure is the whole length of the dove of Argentina alone."
+     }
+    },
+    {
+     "line": {
+      "id": "look1",
+      "say": "Among the tropical doves of the New World it is a large one. Above, wings included, it is grey-brown; below it is whitish, with a chest that shades to pinkish, buff or dull grey.",
+      "on": [
+       "wp:lead/p1/s1",
+       "wp:Description/p1/s4"
+      ]
+     },
+     "more": {
+      "id": "look1b",
+      "say": "In most races a grown bird has a whitish throat, a forehead of pale grey or whitish, and a tinge of grey from crown to nape.",
+      "on": [
+       "wp:Description/p1/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "look2",
+      "say": "Red legs, a black bill, a yellow iris in the eye, and rufous coverts under the wings.",
+      "on": [
+       "wp:Description/p1/s7",
+       "wp:Description/p1/s5"
+      ]
+     },
+     "more": {
+      "id": "look2b",
+      "say": "On Argentina’s dove the 1888–89 book notes a black bill too, but yellowish feet, bright chestnut under the wings, and feathers at the back of the neck edged with iridescent bronzy green.",
+      "on": [
+       "size1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "habitat",
+   "tiles": [
+    {
+     "line": {
+      "id": "hab1",
+      "say": "Its homes are forest, scrub and woodland of various kinds.",
+      "on": [
+       "wp:Distribution_and_habitat/p1/s3",
+       "wp:Behaviour/p1/s4"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "hab2",
+      "say": "A book of 1888–89 found the dove of Argentina in the woods of the Plata district. It never goes out to feed in open country, the book says, as other pigeons do.",
+      "on": [
+       "food1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "hab3",
+      "say": "The grey-fronted dove, a close relative that looks much like it, prefers humid forest.",
+      "on": [
+       "wp:Description/p2/s1"
+      ]
+     },
+     "more": {
+      "id": "hab3b",
+      "say": "The best way to tell them apart: on this dove the crown and the forehead are greyer, and stand out less from the hindcrown than on the grey-fronted dove.",
+      "on": [
+       "wp:Description/p2/s2"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "food",
+   "tiles": [
+    {
+     "tiles": [
+      {
+       "icon": "delapouite/grain",
+       "word": {
+        "id": "eat1",
+        "wpw": "wp:Feeding/p1/s1",
+        "from": "seeds"
+       }
+      },
+      {
+       "icon": "delapouite/raspberry",
+       "word": {
+        "id": "eat2",
+        "word": "food2",
+        "from": "berries",
+        "to": "berries"
+       }
+      },
+      {
+       "icon": "delapouite/flying-beetle",
+       "word": {
+        "id": "eat3",
+        "wpw": "wp:Feeding/p1/s1",
+        "from": "insects"
+       }
+      }
+     ],
+     "tiles_note": "A beetle stands for “insects”. “Seeds” and “insects” are Wikipedia’s words; “berries” is the word of a book of 1888–89 for a food of Argentina’s dove."
+    },
+    {
+     "line": {
+      "id": "food1",
+      "say": "Mostly it eats seeds, which it finds by searching on the ground. Insects are taken as well, moths and butterflies among them.",
+      "on": [
+       "wp:Feeding/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "food2",
+      "say": "A book of 1888–89 says the dove of Argentina spends a great deal of time on the ground, walking rather briskly under the trees in search of seeds and berries.",
+      "on": [
+       "food2"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "nesting",
+   "tiles": [
+    {
+     "figs": [
+      {
+       "kicker": "Eggs in a clutch",
+       "stat": {
+        "id": "clutch",
+        "fig": "2",
+        "unit": "eggs",
+        "as": "two white eggs",
+        "on": [
+         "wp:Breeding/p1/s1"
+        ]
+       },
+       "also": {
+        "label": "A book of 1888–89, of Argentina’s dove:",
+        "stat": {
+         "id": "clutch-book",
+         "word": "nest1",
+         "from": "the eggs are two",
+         "to": "the eggs are two"
+        }
+       }
+      },
+      {
+       "kicker": "Days the eggs are sat on",
+       "stat": {
+        "id": "incub",
+        "fig": "14",
+        "unit": "days",
+        "as": "about 14 days",
+        "on": [
+         "wp:Breeding/p1/s2"
+        ],
+        "q": "about"
+       }
+      }
+     ]
+    },
+    {
+     "line": {
+      "id": "nest1",
+      "say": "The nest is large and made of sticks. It sits in a tree, close to the level of the ground.",
+      "on": [
+       "wp:Breeding/p1/s1"
+      ]
+     },
+     "more": {
+      "id": "nest1b",
+      "say": "A book of 1888–89 calls the nest of Argentina’s dove a simple platform.",
+      "on": [
+       "nest1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "eggs1",
+      "say": "The 1888–89 book describes the eggs of Argentina’s dove as white, and more spherical than those of most other pigeons.",
+      "on": [
+       "nest1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "fledge1",
+      "say": "After hatching, the young need about another 15 days to fledge.",
+      "on": [
+       "wp:Breeding/p1/s2"
+      ]
+     }
+    },
+    {
+     "card": {
+      "id": "card-nest",
+      "card": "nest"
+     },
+     "label": "On the game card, the nest is:"
+    }
+   ]
+  },
+  {
+   "part": "behaviour",
+   "title": "Behaviour and voice",
+   "tiles": [
+    {
+     "line": {
+      "id": "beh1",
+      "say": "You usually see one bird by itself, or a pair. It is rather wary.",
+      "on": [
+       "wp:Behaviour/p1/s1"
+      ]
+     },
+     "more": {
+      "id": "beh1b",
+      "say": "The 1888–89 book calls the dove of Argentina solitary, though where many live close together three or four may sometimes be seen in company.",
+      "on": [
+       "habits1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "beh2",
+      "say": "It does not migrate: a dove stays in its territory.",
+      "on": [
+       "wp:Behaviour/p1/s2"
+      ]
+     },
+     "more": {
+      "id": "beh2b",
+      "say": "It flies fast and straight, with the even beats and the clatter of wings that pigeons in general have.",
+      "on": [
+       "wp:Behaviour/p1/s3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "voice1",
+      "say": "Its signature call has two notes of one pitch: first a hoot, then a hollow note that is longer and easier to hear.",
+      "on": [
+       "wp:Vocal/p2/s1"
+      ]
+     },
+     "more": {
+      "id": "voice1b",
+      "say": "Written down, that deep, hollow call is “ooo-wooooo”.",
+      "on": [
+       "wp:Behaviour/p1/s5"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "voice2",
+      "say": "In Argentina, the 1888–89 book heard the song as a single note, uninflected and rather melodious, repeated at short intervals, especially in the evening during the warm season.",
+      "on": [
+       "voice1"
+      ]
+     },
+     "more": {
+      "id": "voice2b",
+      "say": "Where the birds are abundant, the book says, the wood becomes vocal just before sunset with their curious far-sounding notes.",
+      "on": [
+       "voice2"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "range",
+   "map": {
+    "fills": [
+     {
+      "area": "ARG",
+      "kind": "lives",
+      "word": {
+       "id": "map1",
+       "word": "range1",
+       "from": "Argentine Republic",
+       "to": "Argentine Republic"
+      }
+     }
+    ],
+    "not_drawn": [
+     {
+      "word": {
+       "id": "nd1",
+       "word": "food1",
+       "from": "the woods of the Plata district",
+       "to": "the woods of the Plata district"
+      },
+      "why": "a district; no area of the map’s set has that name"
+     }
+    ]
+   },
+   "which": {
+    "id": "which",
+    "say": "Argentina is filled whole for the book’s “Argentine Republic”. The book writes of the dove of Argentina alone, under a name of its own, and finds it in the woods of the Plata district; that district is not drawn by itself.",
+    "on": [
+     "range1",
+     "food1",
+     "H:s"
+    ]
+   },
+   "map_wikipedia": [
+    {
+     "area": "US-TX",
+     "kind": "all-year",
+     "rule": "part",
+     "word": {
+      "id": "mapw1",
+      "wpw": "wp:Distribution_and_habitat/p1/s1",
+      "from": "Texas"
+     }
+    },
+    {
+     "area": "sub-central-america",
+     "kind": "all-year",
+     "rule": "named",
+     "word": {
+      "id": "mapw2",
+      "wpw": "wp:Distribution_and_habitat/p1/s1",
+      "from": "Mexico and Central America"
+     }
+    },
+    {
+     "area": "TTO",
+     "kind": "breeds",
+     "rule": "named",
+     "word": {
+      "id": "mapw3",
+      "wpw": "wp:Distribution_and_habitat/p1/s2",
+      "from": "Trinidad and Tobago"
+     }
+    }
+   ],
+   "map_note": {
+    "text": "Argentina is filled from a book of 1888–89. Texas, Central America and Trinidad and Tobago are filled for sentences of Wikipedia’s; the area Central America is drawn for the words “Mexico and Central America”. Texas and Argentina are filled whole, though the first line below names only the southernmost part of Texas and the middle of Argentina; of the United States only Texas is filled. Peru is left plain: that line names it as an end of the range, and on the map it would stand apart from the other fills. The Netherlands Antilles of the second line are not drawn.",
+    "of": [
+     "map1",
+     "mapw1",
+     "mapw2",
+     "mapw3",
+     "rng1",
+     "rng2"
+    ]
+   },
+   "tiles": [
+    {
+     "line": {
+      "id": "rng1",
+      "say": "Its range begins in the United States, in the southernmost part of Texas. From there it breeds, and stays all year, through Mexico, then Central America, as far south as the west of Peru and the middle of Argentina.",
+      "on": [
+       "wp:Distribution_and_habitat/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "rng2",
+      "say": "It breeds on islands off the north of South America too, the Netherlands Antilles and Trinidad and Tobago among them.",
+      "on": [
+       "wp:Distribution_and_habitat/p1/s2"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "conservation",
+   "tiles": [
+    {
+     "status": {
+      "id": "status",
+      "wd": "P141"
+     }
+    },
+    {
+     "line": {
+      "id": "con1",
+      "say": "A book of 1888–89 on the birds of Argentina writes of woods where the dove of that country is abundant.",
+      "on": [
+       "voice2"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "fun",
+   "facts": [
+    {
+     "head": {
+      "id": "ff1",
+      "say": "In most of northern South America and the Amazon, the ring around its eye is blue. Over most of the range it is typically red.",
+      "on": [
+       "wp:Description/p1/s3"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff2",
+      "say": "The 1888–89 book made a guess about the evening song of Argentina’s dove: since it is heard as long as the fine weather lasts, it is probably not about finding a mate.",
+      "on": [
+       "voice2"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff3",
+      "say": "Its voice does several jobs, among them defending a territory, attracting a possible mate, pointing to food and keeping a group in contact.",
+      "on": [
+       "wp:Vocal/p1/s1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "names",
+   "tiles": [
+    {
+     "line": {
+      "id": "nam1",
+      "say": "The dove’s scientific name, Leptotila verreauxi, remembers Jules and Edouard Verreaux, two naturalists from France.",
+      "on": [
+       "wp:lead/p1/s2",
+       "wp:lead/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam2",
+      "say": "A book of 1888–89 on the birds of Argentina gives the dove of that country a name of its own: Engyptila chalcauchenia, the Solitary Pigeon.",
+      "on": [
+       "H:s"
+      ]
+     },
+     "more": {
+      "id": "nam2b",
+      "say": "The book calls it a southern form of a widely distributed group of species, in a genus that was formerly called Leptoptila.",
+      "on": [
+       "food1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam3",
+      "say": "One subspecies, chlorauchenia, used to be known as chalcauchenia: the name in the book’s heading. Which of the two names has precedence was settled in 2023.",
+      "on": [
+       "wp:Subspecies/p2/s1",
+       "H:s"
+      ]
+     }
+    }
+   ]
+  }
+ ],
+ "candidates": [
+  {
+   "say": "Where it lives beside the grey-fronted dove its eye-ring is usually blue, not red; in some parts of Argentina, Bolivia, Brazil, Paraguay and Uruguay that is no sure sign, since both doves typically have a red one there.",
+   "on": [
+    "wp:Description/p2/s3"
+   ],
+   "why": "hard for a child of ten: two birds, two colours and five lands in one line; the fun fact on the eye-ring keeps to this dove"
+  },
+  {
+   "say": "The 1888–89 book: the middle tail feathers of Argentina’s dove are coloured like its back.",
+   "on": [
+    "size1"
+   ],
+   "why": "a detail that needs the word for a tail feather explained; the lead keeps to the white tip"
+  },
+  {
+   "say": "Its voice also has to do with predators: the article lists that among the voice’s tasks.",
+   "on": [
+    "wp:Vocal/p1/s1"
+   ],
+   "why": "the sentence’s two words on it can be read two ways (who is alerted); the fun fact names the other four tasks"
+  },
+  {
+   "say": "The 1888–89 book: Argentina’s dove is greyish brown above and pale vinaceous beneath, with head and nape plumbeous and the middle of the throat, the belly and the crissum white.",
+   "on": [
+    "size1"
+   ],
+   "why": "the article’s colours stand on the face; the book’s words for them are hard, and Size and look is full"
+  },
+  {
+   "say": "The 1888–89 book measures the wing of Argentina’s dove at 5·7 inches and its tail at 4·8.",
+   "on": [
+    "size1"
+   ],
+   "why": "the packet gives these two only inside a quotation, not as figures; the whole length is the measure a reader can hold against the article’s"
+  }
+ ],
+ "not_found": [
+  {
+   "id": "nf-span",
+   "what": "wingspan",
+   "none": "a wingspan.",
+   "looked": "Wikipedia, “White-tipped dove”, the revision of 25 October 2026: no sentence, list, table or caption gives one. Wikidata, item Q1066498, as it stood on 21 August 2026: no wingspan. Sclater and Hudson, 1888–89, vol. 2, p. 144: the only measure of a wing is “wing 5·7”; no spread of the wings is given."
+  },
+  {
+   "id": "nf-threat",
+   "what": "threats",
+   "none": "a threat to the bird, or whether its numbers rise or fall.",
+   "looked": "Wikipedia, “White-tipped dove”, the revision of 25 October 2026: no sentence speaks of either. Wikidata, item Q1066498, as it stood on 21 August 2026: the status, and nothing on either. Sclater and Hudson, 1888–89, vol. 2, pp. 144–145: nothing on either; the book speaks only of woods where the birds are abundant."
+  }
+ ],
+ "doubts": [
+  "The picture: the packet names no figure of the book, so the page has no hero and opens with its lead.",
+  "The lead: a first form held the rufous under the wings and the bird’s size under the title of the tail tip; a second reader found the title narrower than what stood under it. The lead now has two tiles, both on the tail; the other marks stand under Size and look.",
+  "Whose account the book’s is: its heading is Engyptila chalcauchenia, “Solitary Pigeon”, and the packet marks heading and passages as of the form of Argentina. The article’s one sentence on that name ties it to a subspecies of today. So every line from the book is worded of the dove of Argentina, never of the species everywhere.",
+  "The length: Wikipedia gives about 28 cm; the book’s whole length of 10·0 inches is 25.4 cm, shorter, and is of the Argentine form alone. Both stand on one ruler, and the note under it says whose the second is.",
+  "The legs: the article has them red; the book gives Argentina’s dove yellowish feet. Both are shown, one under the other.",
+  "Under the wing: the article says rufous, the book bright chestnut (of Argentina’s dove). Both are shown.",
+  "The voice: the article has a call of two notes on one pitch; the book heard the song in Argentina as one single note, repeated. Both are shown, each as its source’s; the page does not say that they differ.",
+  "The nest: the article has a large nest of sticks, the book a simple platform, the card “platform”. All three are shown as what they are. The clutch is two in both sources.",
+  "Fledging: the sentence gives the days on the eggs with “about” and a unit, then a bare 15 for fledging. The page reads the 15 as days and shows it in a line, not as a figure. A first wording gave it without a hedge; a second reader took the sentence’s “about” to cover it too, and the line now says “about”.",
+  "The eye-ring: the sentence’s “most of” may cover the Amazon alone or northern South America with it. The fun fact keeps the same reach for the word; a first wording that set the north apart was doubted.",
+  "The subspecies’ name: the sentence can be read two ways as to which of the two names was found to come first in 2023. The line says only that the question was settled that year, and gives the name of today as the sentence does.",
+  "The voice’s tasks: one of the five the sentence lists is worded so that it can be read two ways (who is alerted). The fun fact names the other four and says “among them”.",
+  "Telling it from the grey-fronted dove: the sentence does not say in so many words whose forehead and crown are the greyer; the page reads it of this dove, since the comparison ends with the other.",
+  "The map, Argentina: filled whole, as “Lives”, for the book’s “Argentine Republic”. The book’s bird is one form, but the article itself names Argentina for the species (its centre, as a southern end of the range), so the fill is true of the species too. The Plata district, where the book finds the dove, is no area of the set and is listed as not drawn.",
+  "The map, Texas: the sentence names its southernmost part, as the northern end of the range, inside the United States. By the rule of parts the state is filled and not the whole country; by the answer of 7 Dec 2026 on a part the set lacks, the state is filled whole (clause “part”) and the line under the map says which part is named. That answer would also let a small part stay unfilled. Put to the builder as a decision.",
+  "The map, Mexico and Central America: filled as one place, the set’s own area Central America, which holds Mexico and the seven lands down to Panama: just what the sentence’s four words name (clause “named”). The reader of the line under the map is given the area’s name without what it holds, and twice doubted that Mexico is filled; the line now names the area as the map does and says for which words it is drawn.",
+  "The map, Peru: named as a southern end of the range (its west). No land next to it is filled, so it would stand apart from the other fills, and it is left plain; the line under the map says so. The lands between Panama and Argentina that the range must cross are named by no sentence as places of the bird and stay plain: the map shows less than the range.",
+  "The map, the islands: Trinidad and Tobago is filled as “Breeds” for the sentence that names it. The Netherlands Antilles, named beside it, are no area of the set: the name is of a former country, whose islands the set holds under other names, some of them far from South America. They are left plain and the line under the map says so. Put to the builder as a decision.",
+  "The map, lands named for the eye-ring: one sentence of the description names Bolivia, Brazil, Paraguay, Uruguay and Argentina (some parts of each) while telling where the eye-ring’s colour fails as a mark against a look-alike. It speaks of another thing than the range, so no place is added for it, and the four lands beside Argentina stay plain; the page does not show the sentence. With them filled, Peru would no longer stand apart. Put to the builder as a decision.",
+  "The article’s list of subspecies gives each a range, among them the one once called chalcauchenia. A page cites sentences alone, so nothing of the list is shown or drawn.",
+  "Conservation: neither the article nor the item says anything of threats or numbers; the part’s second tile is the book’s word that the dove was abundant in some woods of its day and land. The same passage carries the line on the evening notes and the guess among the fun facts. A note in the sources says that nothing on threats was found.",
+  "Length: 53 statements and about 1,090 words on the face, more than the guide aims at: the article is short, so many lines are the book’s and each has to say whose dove it means, and the map with its legend and its two lines takes about 200.",
+  "The status: Wikidata’s Least Concern is of the Red List’s edition 2021.3. No sentence of the article speaks of a status; its box gives the same (IUCN 3.1).",
+  "Leptoptila is the book’s spelling for the genus’s former name; the page keeps it where it tells the book’s words.",
+  "Not used from Wikidata: the range map image (no source, and a page reads nothing from a map of someone else’s).",
+  "The card prints a wingspan of 46 cm; a page shows only the card’s nest. No source in hand gives a wingspan.",
+  "Food pictures: “seeds” under the grain, “berries” under the raspberry and “insects” under the beetle (a stand-in, named under the pictures) were all read before."
+ ],
+ "status_read": []
+}

@@ -1,0 +1,658 @@
+{
+ "about": "A second reader’s verdict on every line, note, title and name of a page in sections. Each reading is held to the very words read: “key_sha256” is the SHA-256 of the line, then “ ⟵ ”, then the words it rests on joined by “ ¦ ” (sections.reading_key); the generator makes those words anew from the pinned sources and looks the hash up. “rests_on” names where those words stand. The grounds themselves are not kept (they may be sentences of Wikipedia’s); a reader’s note is kept with any row of five words or more of such a sentence cut short. Written by tools/sections_readings.py.",
+ "readings": [
+  {
+   "bird": "Cyanocorax formosus",
+   "fact": "lead1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "This large magpie-jay’s tail is particularly long. On its head it wears a crest of feathers, slightly curved.",
+   "key_sha256": "1109ad7b682205fa805bbcc4424f19135bccb19b08835e0f9ee3b9a5129958a4",
+   "note": "Grounds: 'large ... magpie-jay' and 'a particularly long […]'.",
+   "rests_on": [
+    "wp:lead/p1/s1",
+    "wp:Description/p1/s2"
+   ]
+  },
+  {
+   "bird": "Cyanocorax formosus",
+   "fact": "crest1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "One of the three subspecies has a black crest. The two others have margins of blue or white on theirs.",
+   "key_sha256": "1e3bb4ec8622c4149e93a8448bf6b20933301c1d56015e6d4e2093308cd9249d",
+   "note": "'black in the […]' gives three subspecies, one with a black crest and two with blue or white margins.",
+   "rests_on": [
+    "wp:Description/p1/s3"
+   ]
+  },
+  {
+   "bird": "Cyanocorax formosus",
+   "fact": "len",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "How long: 43–56 cm",
+   "key_sha256": "a178aa70bce19eb1be3be78ccd73f8dfdd606605aac18459c85bce2425c9e033",
+   "note": "'between 43 and […] ... in length' matches the number, unit, span and name.",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Cyanocorax formosus",
+   "fact": "weight",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "How heavy: 205–213 g",
+   "key_sha256": "c6fdf9d7f8286481ebd7b9f7dafeb48977b3b177a7fbbda697f9fd18d8276fd4",
+   "note": "'weighs 205 to […]' matches the number, unit and span.",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Cyanocorax formosus",
+   "fact": "look1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "White: the breast, the belly and under the rump. Blue: the mantle, the wings and the tail, which has whitish edges.",
+   "key_sha256": "0c88b13b7d66a1273690585daed9b9013bad698a2efe579c1c8d96e27f5e94a2",
+   "note": "'breast, belly and […])'.",
+   "rests_on": [
+    "wp:Description/p1/s6"
+   ]
+  },
+  {
+   "bird": "Cyanocorax formosus",
+   "fact": "look1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its bill is grey; its eye and its legs are black.",
+   "key_sha256": "3b5823c97a9f879d9b7fd8cb139bfbad08dd2c4352f3c1fdeda4bc23524a1ffc",
+   "note": "'The legs and […].'",
+   "rests_on": [
+    "wp:Description/p1/s7"
+   ]
+  },
+  {
+   "bird": "Cyanocorax formosus",
+   "fact": "look2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The black-crested subspecies is called the nominate race. Its face is white; the crown is black, and so is the rim of the face, which makes a narrow band round the throat. Below the eye sits a small drop.",
+   "key_sha256": "2078ae5146f227d3e78565265548f9ae20783b716617d98edfc697a8a685f006",
+   "note": "The nominate race is the one with the black crest ('crest is black […]'). It has 'a white […]'.",
+   "rests_on": [
+    "wp:Description/p1/s3",
+    "wp:Description/p1/s4"
+   ]
+  },
+  {
+   "bird": "Cyanocorax formosus",
+   "fact": "look2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The other subspecies have less black.",
+   "key_sha256": "12b307b5706342c3dab28d8ed6b0fd67b7bc0a3e1b53d2d8bc155c43e6e9f028",
+   "note": "'The black is […].'",
+   "rests_on": [
+    "wp:Description/p1/s5"
+   ]
+  },
+  {
+   "bird": "Cyanocorax formosus",
+   "fact": "fem1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Females look mostly like males. But they are duller on top, the band across their chest is narrower, and their tail is shorter.",
+   "key_sha256": "5f56bdf40619e2fc0ac24d9cd8347b3258275073d3c3da7d20fecbbcd7e0f418",
+   "note": "'mostly as that […]'.",
+   "rests_on": [
+    "wp:Description/p1/s8"
+   ]
+  },
+  {
+   "bird": "Cyanocorax formosus",
+   "fact": "hab1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It lives in many kinds of habitat, from arid country to woodlands that are semi-humid.",
+   "key_sha256": "a53f0717c0c47151641aced91ed56f0fefac73aa320c4a5ec796650a4c36d7b1",
+   "note": "'associated with a […]'. The line leaves out the altitude, which is allowed.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s1"
+   ]
+  },
+  {
+   "bird": "Cyanocorax formosus",
+   "fact": "alt-top",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Height above the sea: up to 1,250 m",
+   "key_sha256": "67a173b722437256128dfeea2ff58e9aa62b3a0d289c9b6016a1c080dd0044d6",
+   "note": "The source says \"from sea level […])\", and the line gives the same figure as an upper limit.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s1"
+   ]
+  },
+  {
+   "bird": "Cyanocorax formosus",
+   "fact": "alt-usual",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Only now and then above: 800 m",
+   "key_sha256": "4d48fe342efb51034910a429e8c555c932dcb04c5521b24c16b28a83d0ccb364",
+   "note": "The source says \"only occasionally higher […]\"; \"only now and then above\" keeps that hedge and the figure.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s1"
+   ]
+  },
+  {
+   "bird": "Cyanocorax formosus",
+   "fact": "hab2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It is common where thorn forest or gallery forest grows, in deciduous woodland, at the edges of forests, and on farmed land such as coffee plantations.",
+   "key_sha256": "e299777b8e357b6d622975555f12fbd17200be774e4bd5e9d40eca262b769330",
+   "note": "The source says \"is common in […]\"; the line names the same places.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s2"
+   ]
+  },
+  {
+   "bird": "Cyanocorax formosus",
+   "fact": "hab2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It rarely occurs in forest of columnar cacti.",
+   "key_sha256": "f5e631247738e9368fc9bf7a777ea303e103e019e0bfa6e697a7584134d963ae",
+   "note": "The source says \"It occurs rarely […]\", which the line restates.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s2"
+   ]
+  },
+  {
+   "bird": "Cyanocorax formosus",
+   "fact": "food1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It is an omnivore: it eats many kinds of food, from animals and from plants.",
+   "key_sha256": "930a7d4b531ec85c3ff20a8384f89b7b317cbef92cdf1daa42661164d4db7364",
+   "note": "The source says \"omnivorous, consuming a […]\", which the line restates.",
+   "rests_on": [
+    "wp:Behaviour/p1/s1"
+   ]
+  },
+  {
+   "bird": "Cyanocorax formosus",
+   "fact": "food2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It also eats lizards, grain, insects and other invertebrates, and takes the nestlings and eggs of other birds.",
+   "key_sha256": "e768617935fd48960cefa5233ce7b5dca0da9d9b939bb5ed466af8ea87e6447f",
+   "note": "The diet list names \"invertebrates such as insects\", \"lizards\", \"eggs and […]\" and \"grain\"; the line adds nothing.",
+   "rests_on": [
+    "wp:Behaviour/p1/s2"
+   ]
+  },
+  {
+   "bird": "Cyanocorax formosus",
+   "fact": "beh1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Magpie-jays are noisy, and they like company.",
+   "key_sha256": "1e5074a39aeffe519cacad0df9a5e7e188d47159a4c8c4964988a905d66a62ed",
+   "note": "The source says \"noisy, gregarious birds\"; \"like company\" is a plain rendering of \"gregarious\".",
+   "rests_on": [
+    "wp:lead/p1/s3"
+   ]
+  },
+  {
+   "bird": "Cyanocorax formosus",
+   "fact": "beh1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "They often travel in flocks that are easy to find, and they mob people who watch them.",
+   "key_sha256": "097c08572d9ccda1b979441b6636fd409c48624fe234c1b9829e2ddceb5885e0",
+   "note": "In the source, \"often traveling in […]\", the \"often\" may cover the mobbing too. The line states \"they mob people who watch them\" in its own clause, without the hedge.",
+   "rests_on": [
+    "wp:lead/p1/s3"
+   ]
+  },
+  {
+   "bird": "Cyanocorax formosus",
+   "fact": "beh2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It does not migrate.",
+   "key_sha256": "e97f4d12f46e44de691fbb9ffac3035a24220a17ce000c29ebce4cc06eae0020",
+   "note": "The source says \"does not undertake […]\", which the line restates.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s3"
+   ]
+  },
+  {
+   "bird": "Cyanocorax formosus",
+   "fact": "beh2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "But males leave the territory where they hatched, a few years after they fledge.",
+   "key_sha256": "373239a2546863446367f91aa46a48f7d829b40a52a10a6a079b1f7adfaf13b6",
+   "note": "The source says \"males disperse away […]\"; the line matches it.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s3"
+   ]
+  },
+  {
+   "bird": "Cyanocorax formosus",
+   "fact": "which",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Jalisco is filled whole, though the range is said to lie in thorn forest on the Pacific slope.",
+   "key_sha256": "c687d056d65b886821227e780e3547b440da435dcffaa9a93587679bd1ef69f5",
+   "note": "The map fills Jalisco whole under Lives, and the sentence says the bird ranges in \"Pacific […]\". The line reports both accurately.",
+   "rests_on": [
+    "wp:Taxonomy/p3/s1",
+    "wp:lead/p1/s2"
+   ]
+  },
+  {
+   "bird": "Cyanocorax formosus",
+   "fact": "rng1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "This Central American bird ranges along the Pacific slope, in thorn forest. Jalisco in Mexico is one end of its range; the north of Puntarenas, in Costa Rica, is the other.",
+   "key_sha256": "932bf2d009f219c7c1d4bb1abc12512e14cb7df45f5a15d9fa9456bf976d0820",
+   "note": "The grounds give \"a large Central […]\" and \"ranges in Pacific […]\", which carries both ends of the range.",
+   "rests_on": [
+    "wp:lead/p1/s1",
+    "wp:lead/p1/s2"
+   ]
+  },
+  {
+   "bird": "Cyanocorax formosus",
+   "fact": "con1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "All through its range the bird is common.",
+   "key_sha256": "6c2ed0a2015c6a163196fbf6d900ef667c9b1971020ff322c1b8fdbfd02549b7",
+   "note": "\"It is a […]\" carries the line.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s4"
+   ]
+  },
+  {
+   "bird": "Cyanocorax formosus",
+   "fact": "con1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Human activities are not thought to threaten it.",
+   "key_sha256": "85164966a425210b66d8f4a911d151927774abce329aba1aadc081960275def5",
+   "note": "\"Not considered threatened […]\" matches \"not thought to threaten it\".",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s4"
+   ]
+  },
+  {
+   "bird": "Cyanocorax formosus",
+   "fact": "ff1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A young bird needs several years to learn all the food-finding skills its parents have.",
+   "key_sha256": "f664688d40190c29dc4c0125347fc8ddcb4a15f42551b18ba0d1a88b560bc34e",
+   "note": "\"Younger birds take […]\" is rendered faithfully.",
+   "rests_on": [
+    "wp:Behaviour/p1/s3"
+   ]
+  },
+  {
+   "bird": "Cyanocorax formosus",
+   "fact": "ff2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In Jalisco, white-throated and black-throated magpie-jays hybridize: birds of the two species breed with each other.",
+   "key_sha256": "a9c364b575bba312da0cfbb33b332b94091a9f851275539986d49f2a811a01c4",
+   "note": "\"Hybridizes in Jalisco […]\" carries the line; the gloss that the two species breed with each other is only a plain-word explanation of hybridizing.",
+   "rests_on": [
+    "wp:Taxonomy/p3/s1"
+   ]
+  },
+  {
+   "bird": "Cyanocorax formosus",
+   "fact": "ff3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Nectar is part of its diet too. It comes from balsa blossoms.",
+   "key_sha256": "340345021793843dc315333394606055fd99a48613dd0c542c4467a812fd906a",
+   "note": "The diet list includes \"nectar from Balsa blossoms\".",
+   "rests_on": [
+    "wp:Behaviour/p1/s2"
+   ]
+  },
+  {
+   "bird": "Cyanocorax formosus",
+   "fact": "nam1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "William Swainson, an English naturalist, formally described the bird in 1827.",
+   "key_sha256": "71819f9dd54377dc5e85adbba4c3189fde6eafbcf9c53d8328681446c6f60c42",
+   "note": "\"Formally described in […]\" carries the line.",
+   "rests_on": [
+    "wp:Taxonomy/p1/s1"
+   ]
+  },
+  {
+   "bird": "Cyanocorax formosus",
+   "fact": "nam1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "He worked from a specimen that William Bullock, another naturalist, had collected at Temascaltepec in Mexico.",
+   "key_sha256": "3cf45c32759f791a17a181dc9d38f2a347959b89643ab6a085eaa641cfe8a9ce",
+   "note": "The grounds give \"from a specimen […]\".",
+   "rests_on": [
+    "wp:Taxonomy/p1/s1"
+   ]
+  },
+  {
+   "bird": "Cyanocorax formosus",
+   "fact": "nam2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The scientific name Swainson gave it was Pica formosa.",
+   "key_sha256": "8c79c53f279a7149d8b9b4e5d528a578df7a821b175af9dbcceaa2d189dfa9f3",
+   "note": "\"Swainson coined the […]\" carries the line.",
+   "rests_on": [
+    "wp:Taxonomy/p1/s2"
+   ]
+  },
+  {
+   "bird": "Cyanocorax formosus",
+   "fact": "nam2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The species part of the name is from formosus, a Latin word that means “beautiful”.",
+   "key_sha256": "174116a2b8fd8a3dfce1eecc2f230d12ea310d7b07cc279e43adf02dfffbd4ed",
+   "note": "The ground says \"The specific epithet […]'\", and the line says the same in plainer words.",
+   "rests_on": [
+    "wp:Taxonomy/p1/s3"
+   ]
+  },
+  {
+   "bird": "Cyanocorax formosus",
+   "fact": "nam3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It was formerly placed with black-throated magpie-jays in a genus of their own, Calocitta.",
+   "key_sha256": "95ac6ac84a6ba3308b8e88085f64dce2f358109c218d80bd47d9fefa64a107e2",
+   "note": "The ground says both magpie-jays \"were formerly placed […]\", which matches the line.",
+   "rests_on": [
+    "wp:Taxonomy/p1/s4"
+   ]
+  },
+  {
+   "bird": "Cyanocorax formosus",
+   "fact": "nam3b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Molecular studies of how the birds are related then brought a change: both species were put into the genus Cyanocorax.",
+   "key_sha256": "ba4964a4e7a37f2d99d0023d2e4ea693573332e4ee03d5e4ebc77be9543722b6",
+   "note": "The ground says that after \"molecular phylogenetic studies\" the two species […]\". The line only leaves out the paraphyly reason.",
+   "rests_on": [
+    "wp:Taxonomy/p1/s5"
+   ]
+  },
+  {
+   "bird": "Cyanocorax formosus",
+   "fact": "subsp",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Recognised forms: 3 subspecies",
+   "key_sha256": "2843b8b53bfccdfb0cf6053af317e635e928b88cd7e34007d81c8dc21464baad",
+   "note": "The ground says \"Three subspecies are recognised\", and the figure gives the same number and kind.",
+   "rests_on": [
+    "wp:Taxonomy/p2/s1"
+   ]
+  },
+  {
+   "bird": "Cyanocorax formosus",
+   "fact": "nf-clutch",
+   "kind": "none",
+   "round": "601",
+   "verdict": "true",
+   "line": "Looked for, and not found: how many eggs it lays. Read for it: Wikipedia, “White-throated magpie-jay”, the revision of 1 December 2026: no sentence, list, table or caption speaks of the bird’s own eggs or of its nest; eggs are named once, as food, those of other birds. Wikidata, item Q28823117, as it stood on 1 December 2026: no statement on a clutch.",
+   "key_sha256": "ac0cd5c16e8eb7489d7ad90ee707488b4404963e9d53bf4e02a9f0d548a9d121",
+   "note": "No part of the article speaks of the bird's own eggs or nest. Eggs appear only in the diet sentence, as \"eggs and nestlings […]\", and Wikidata has no P7725 or clutch statement."
+  },
+  {
+   "bird": "Cyanocorax formosus",
+   "fact": "nf-span",
+   "kind": "none",
+   "round": "601",
+   "verdict": "true",
+   "line": "Looked for, and not found: a wingspan. Read for it: Wikipedia, “White-throated magpie-jay”, the revision of 1 December 2026: no sentence, list, table or caption gives one. Wikidata, item Q28823117, as it stood on 1 December 2026: no wingspan.",
+   "key_sha256": "8ed68142e7b17efa0aec12e38ebfb93562c6683c2b4c06ec3dd3223b770842b3",
+   "note": "The article gives only length (43–56 cm) and weight, with no wingspan in any sentence, list or box. Wikidata has no P2050 statement."
+  },
+  {
+   "bird": "Cyanocorax formosus",
+   "fact": "note-1",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "A cherry stands for “fruits”.",
+   "key_sha256": "aecfada9dc6e12e8db83c3cd1bb01996e227bba4f32bcf20a956d4325e237674",
+   "note": "The picture under \"fruits\" is delapouite/cherry, and it is held as a \"stand-in\" for the word \"fruits\" from the diet sentence, so the note correctly says the cherry stands for fruits.",
+   "rests_on": [
+    "wp:Behaviour/p1/s2",
+    "wp:Behaviour/p1/s2",
+    "wp:Behaviour/p1/s2",
+    "wp:Behaviour/p1/s2"
+   ]
+  },
+  {
+   "bird": "Cyanocorax formosus",
+   "fact": "note-2",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "Filled only for a sentence of Wikipedia’s, which has the bird hybridize in Jalisco. Of Mexico no other part is filled, and Central America is not filled as a whole. Costa Rica is left plain: the line below names only the north of Puntarenas there, as the far end of the range, and on the map it would stand apart from Jalisco. That line names no land between the two ends, so the map shows less than the range.",
+   "key_sha256": "f3ee3a2cc275b6437f8949d4ff55368a577d1c710b7ece58399cb23be05726a6",
+   "note": "The map lists only Jalisco under \"Lives\", resting on the hybridization sentence. The page line names only Jalisco and \"the north of Puntarenas\" as the two ends of the range, with no land between them, as the note says.",
+   "rests_on": [
+    "wp:Taxonomy/p3/s1",
+    "wp:lead/p1/s1",
+    "wp:lead/p1/s2"
+   ]
+  },
+  {
+   "bird": "Cyanocorax formosus",
+   "fact": "map-1",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Jalisco” is filled and listed under “Lives”, for these words of Wikipedia’s: “Jalisco”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "f859d45ae04c2af5f9e723d129c9831c384892a4037ee6bb4a119b3387ba168e",
+   "note": "\"The white-throated […]\" places the bird itself in Jalisco without a hedge, which carries \"Lives\". The lead also names Jalisco as one end of the range.",
+   "rests_on": [
+    "wp:Taxonomy/p3/s1"
+   ]
+  },
+  {
+   "bird": "Cyanocorax formosus",
+   "fact": "status-read-1",
+   "kind": "status",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wikidata gives this bird the Red List status “least concern” (from the Red List’s edition of 2021). The sentence of Wikipedia’s given as the ground states no other Red List status of the bird, and no newer year for its Red List status: the page need not show it beside Wikidata’s.",
+   "key_sha256": "ccd2a5f8e3c16e5020ecc4b4bfb64dd41aac5caa4f4ffd6fa890900969098e81",
+   "note": "The sentence says the bird \"is a common […]\". It names no Red List category and no year, so nothing goes against Wikidata's \"least concern\" (2021).",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s4"
+   ]
+  },
+  {
+   "bird": "Cyanocorax formosus",
+   "fact": "label-1",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "The long tail and the crest",
+   "key_sha256": "cd35df10c1296f90b993e915a2364d1a10f4ffd5c4ebb623653990bac24ad4e9",
+   "note": "The title matches \"The species has […].\" The lines under it on tail, crest, length and weight all rest on their sentences.",
+   "rests_on": [
+    "wp:lead/p1/s1",
+    "wp:Description/p1/s2",
+    "wp:Description/p1/s3",
+    "wp:Description/p1/s1",
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Cyanocorax formosus",
+   "fact": "label-2",
+   "kind": "label",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "Size and look",
+   "key_sha256": "7c67c072d1177c2de870802493e873b09612797b36e5714bf2c0c9cad6dafc55",
+   "note": "Every line under this title is about plumage, bill, eye, legs and how females differ (\"duller on the top… tail is shorter\"). No figure of size stands under it, since the length and weight are under the first part, so \"Size\" claims more than these grounds give.",
+   "rests_on": [
+    "wp:Description/p1/s6",
+    "wp:Description/p1/s7",
+    "wp:Description/p1/s3",
+    "wp:Description/p1/s4",
+    "wp:Description/p1/s5",
+    "wp:Description/p1/s8"
+   ]
+  },
+  {
+   "bird": "Cyanocorax formosus",
+   "fact": "beh1b",
+   "kind": "say",
+   "round": "602",
+   "verdict": "true",
+   "line": "Often they travel in flocks that are easy to find, mobbing the people who watch them.",
+   "key_sha256": "90c34e223bf1808553b898a14ea9aeed8298a676a11b97204dc2804c822fdc39",
+   "note": "The source says 'often traveling in […]', and the line keeps 'often'. The source speaks of 'Magpie-jays' in general, and the line's 'they' follows it.",
+   "rests_on": [
+    "wp:lead/p1/s3"
+   ]
+  },
+  {
+   "bird": "Cyanocorax formosus",
+   "fact": "label-2",
+   "kind": "label",
+   "round": "602",
+   "verdict": "true",
+   "line": "Its length",
+   "key_sha256": "7c11e5c8919e045d17112b418aee3b978a31aaca43faae80b810dae067322595",
+   "note": "The row stands over '43–56 cm', and the source says the bird 'is between 43 […] ... in length'. 'Its length' names that figure correctly.",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Cyanocorax formosus",
+   "fact": "label-3",
+   "kind": "label",
+   "round": "602",
+   "verdict": "doubt",
+   "line": "Size and look",
+   "key_sha256": "7c67c072d1177c2de870802493e873b09612797b36e5714bf2c0c9cad6dafc55",
+   "note": "Everything under the title is colour and plumage: white breast and belly, blue wings, grey bill, the nominate race's face, the duller females. Nothing under it gives a size, so 'Size' claims more than what stands beneath it.",
+   "rests_on": [
+    "wp:Description/p1/s6",
+    "wp:Description/p1/s7",
+    "wp:Description/p1/s3",
+    "wp:Description/p1/s4",
+    "wp:Description/p1/s5",
+    "wp:Description/p1/s8"
+   ]
+  },
+  {
+   "bird": "Cyanocorax formosus",
+   "fact": "label-1",
+   "kind": "label",
+   "round": "603",
+   "verdict": "true",
+   "line": "The long tail and the crest",
+   "key_sha256": "fac7b6e3bb3d06d89f4e5db478fc15f439ef838699280cebf8162c389e3b9c57",
+   "note": "The grounds say 'The species has […]', which is what the title names. It claims nothing more.",
+   "rests_on": [
+    "wp:lead/p1/s1",
+    "wp:Description/p1/s2",
+    "wp:Description/p1/s3"
+   ]
+  },
+  {
+   "bird": "Cyanocorax formosus",
+   "fact": "label-2",
+   "kind": "label",
+   "round": "603",
+   "verdict": "true",
+   "line": "Size and look",
+   "key_sha256": "d10308ac73612e0b8870a255762347f2ef504a57946e130312633c1cdd1d00d4",
+   "note": "The part below gives length (43–56 cm), weight (205–213 g) and plumage, bill, eye and leg colours from the article's sentences. 'Size and look' claims nothing beyond these.",
+   "rests_on": [
+    "wp:Description/p1/s1",
+    "wp:Description/p1/s1",
+    "wp:Description/p1/s6",
+    "wp:Description/p1/s7",
+    "wp:Description/p1/s3",
+    "wp:Description/p1/s4",
+    "wp:Description/p1/s5",
+    "wp:Description/p1/s8"
+   ]
+  },
+  {
+   "bird": "Cyanocorax formosus",
+   "fact": "note-1",
+   "kind": "note",
+   "round": "620",
+   "verdict": "true",
+   "line": "A cherry stands for “fruits”.",
+   "key_sha256": "57e8ab1d74b1731f0971f00b3cb3a1ccad54c9f7f16865daf052a5f3af0b6efc",
+   "note": "The picture under “fruits” is a cherry held as a stand-in, and the diet sentence names “fruits”. The note says only that the cherry stands for fruits, not that the bird eats cherries.",
+   "rests_on": [
+    "wp:Behaviour/p1/s2",
+    "wp:Behaviour/p1/s2",
+    "wp:Behaviour/p1/s2",
+    "wp:Behaviour/p1/s2"
+   ]
+  }
+ ]
+}

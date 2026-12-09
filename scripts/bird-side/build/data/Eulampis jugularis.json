@@ -1,0 +1,46 @@
+{
+ "schema": "bird-side/1",
+ "scientific": "Eulampis jugularis",
+ "common": "Purple-Throated Carib",
+ "card": {
+  "id": 2029,
+  "common": "Purple-Throated Carib",
+  "set": "americas",
+  "points": 0,
+  "wingspan_cm": 0,
+  "egg_limit": 0,
+  "nest": "none",
+  "habitats": [
+   "forest",
+   "grassland",
+   "wetland"
+  ],
+  "food": {},
+  "food_or": false,
+  "food_alt": false,
+  "continents": [],
+  "fact_line": null,
+  "power": null,
+  "color": "white",
+  "predator": false,
+  "card_type": "Hummingbird",
+  "from": "the site’s repository (github.com/navarog/wingsearch), src/assets/data/hummingbirds.json at commit a9ccdc7 of its master branch (4 Dec 2026, 18:32 UTC)"
+ },
+ "names": [],
+ "headings": [],
+ "items": [],
+ "book": "none",
+ "look": {
+  "file": "look/Eulampis jugularis.json",
+  "result": "a line set as a heading carries the name: read the leaf",
+  "volumes_searched": 98,
+  "volumes_not_searched": 0,
+  "headings_found": 7,
+  "lines_to_read": 14,
+  "read_by_a_person": "Read on the text layer, 7 Dec 2026: every line the look prints, and the leaf of each line that carries the bird’s own genus, its name or its group name. No line is this bird’s. The headings carry the species word under other genera: herons (Demiegretta, Herodias and Ardea jugularis: Gould’s Handbook, vol. 2, leaf 319; Gould’s Birds of Australia, vol. 6, leaf 249; “33. A. jugularis Forst.” in Gray’s Genera, vol. 3, leaf 189), a sunbird (McGregor, leaf 680) and a parakeet (the Biologia, Aves vol. 2, leaf 591). In Gray’s Genera, vol. 3, leaf 490, “Polytmus jugularis.” stands in a list of the plates of Vieillot and Audebert’s book: a name in a list of a catalogue. No heading and no account of the Purple-throated Carib was found. The bird is written without a book."
+ },
+ "page": {},
+ "left_out": [],
+ "dropped": [],
+ "uses": []
+}

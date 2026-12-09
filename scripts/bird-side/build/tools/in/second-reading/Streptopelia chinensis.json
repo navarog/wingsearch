@@ -1,0 +1,60 @@
+{
+ "about": "answers of the second reading, one per part (item id, then the number of the part), each with the words that were given",
+ "entries": {
+  "s-1": {
+   "same": true,
+   "note": "Letters, the asterisk and the brackets agree. The cut-out is small: the mark after the asterisk is a small mark on the line that I cannot read for certain; it looks like a full stop but may have a tail (a comma cannot be excluded).",
+   "words": "TURTUR SURATENSIS*. (THE SPOTTED DOVE.)"
+  },
+  "size1-1": {
+   "same": true,
+   "note": "All figures agree (11.2, 11.5, 5.1, 5.4, 5.25, 1.5, 0.8, 0.9, 1.05, 1.1, 0.65, 0.7 with the point raised); the decimal points are raised points in the print as in the words. Small, soft cut-out, but every figure could be read.",
+   "words": "Length 11·2 to 11·5 inches; wing 5·1 to 5·4; tail 5·25, lateral feathers 1·5 shorter than the central; tarsus 0·8 to 0·9; middle toe 1·05 to 1·1; bill to gape 0·65 to 0·7."
+  },
+  "size6-1": {
+   "same": true,
+   "words": "Distribution.—This is an exceedingly numerous bird in Ceylon, being more or less diffused over the whole of the low country, in parts of which it is remarkably abundant, and is likewise an inhabitant of the Kandyan province up to an altitude of 3000 feet or more."
+  },
+  "size7-1": {
+   "same": true,
+   "words": "It is generally distributed throughout India from the extreme south to the Himalayas, which it ascends to an altitude of 7000 feet."
+  },
+  "habits1-1": {
+   "same": true,
+   "words": "Habits.—Wherever there are trees surrounding, or encircled by, open places, this familiar little Dove"
+  },
+  "habits1-2": {
+   "same": true,
+   "words": "is sure to be found."
+  },
+  "food1-1": {
+   "same": true,
+   "words": "It delights in the bushy trees which here and there have been left standing in the cinnamon-gardens, and after it has satisfied its appetite on the grass-seeds which it finds in abundance in this locality, flies about from tree to tree, or takes up its perch on an outspreading branch and coos to its mate."
+  },
+  "voice1-1": {
+   "same": true,
+   "words": "Its coo is a plaintive note, not nearly so deep as that of the last species."
+  },
+  "nest2-1": {
+   "same": true,
+   "words": "Its flight is swift and graceful; and during the breeding-season it indulges in sundry careerings on the wing, rising in the air and then circling down with outspread wings to its perch, these performances being apparently for the mutual gratification of the happy pair during this joyous time of their existence."
+  },
+  "food4-1": {
+   "same": true,
+   "note": "The print sets 'A.M.' in small capitals (type style); the words give it as 'a.m.'. The apostrophe in 'o'clock' is curly in the print as in the words.",
+   "words": "They feed in the mornings until about 9 a.m., and then again in the afternoon, commencing about 3 o’clock, when they may generally be seen on the ground at the edges of woods, copses, and groves, or on native compounds often not far from the cottages."
+  },
+  "nest4-1": {
+   "same": true,
+   "words": "Nidification.—In the Western Province this Dove breeds from March until June, after which it no doubt lays again, for the eggs may be taken almost at any time of the year."
+  },
+  "size8-1": {
+   "same": true,
+   "words": "I have found the nests in bushy umbrageous trees at about 10 or 15 feet from the ground, generally situated near the end of the branch, also on low date-palms (a favourite situation), placed near the trunk at the origin of the frond."
+  },
+  "size9-1": {
+   "same": true,
+   "words": "The eggs are two in number, exact ovals, glossy, and pure white"
+  }
+ }
+}

@@ -1,0 +1,763 @@
+{
+ "bird": "Crax rubra",
+ "slug": "great-curassow",
+ "name": "Great Curassow",
+ "sources": {
+  "wikipedia": "Great_curassow",
+  "wikidata": "Q572638"
+ },
+ "why": [
+  "What the article says most often of this bird is how big it is: the heaviest of its family, though three relatives are as long. So the lead is its weight, with the length beside it, and the look of male and female follows under Size and look.",
+  "The bird has no book and no picture: the page rests on the article, on two statements of the item and on the card’s nest. Where the article gives numbers the page draws them (the tail against the whole bird, the egg, the weight of a young bird as it grows); the map is filled from the one sentence that gives the range."
+ ],
+ "parts": [
+  {
+   "part": "lead",
+   "title": "The heaviest of its family",
+   "tiles": [
+    {
+     "line": {
+      "id": "lead1",
+      "say": "No other bird of its family, the cracids, is as heavy and bulky as the great curassow.",
+      "on": [
+       "wp:Description/p1/s3",
+       "wp:Description/p1/s1"
+      ]
+     },
+     "big": true
+    },
+    {
+     "figs": [
+      {
+       "kicker": "How heavy",
+       "stat": {
+        "id": "weight",
+        "fig": "3.1–4.8",
+        "unit": "kg",
+        "as": "3.1–4.8 kg",
+        "on": [
+         "wp:Description/p1/s1"
+        ]
+       }
+      },
+      {
+       "kicker": "How long",
+       "stat": {
+        "id": "len",
+        "fig": "78–100",
+        "unit": "cm",
+        "as": "78–100 cm",
+        "on": [
+         "wp:Description/p1/s1"
+        ]
+       }
+      }
+     ]
+    },
+    {
+     "line": {
+      "id": "lead3",
+      "say": "It is a large bird, and rather like a pheasant.",
+      "on": [
+       "wp:lead/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "lead2",
+      "say": "In length it has rivals: three other curassows are, on average, about as long.",
+      "on": [
+       "wp:Description/p1/s3",
+       "wp:Description/p1/s4"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "size",
+   "title": "Size and look",
+   "tiles": [
+    {
+     "ruler": {
+      "rows": [
+       {
+        "of": "len",
+        "label": "The whole bird"
+       },
+       {
+        "label": "Its tail",
+        "other": true,
+        "stat": {
+         "id": "tail",
+         "fig": "29–38",
+         "unit": "cm",
+         "as": "29 to 38 cm",
+         "on": [
+          "wp:Description/p1/s5"
+         ]
+        }
+       }
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "look1",
+      "say": "A male’s feathers are black, but his belly is white. His crest is curly, and his bill carries a yellow knob.",
+      "on": [
+       "wp:Description/p2/s1"
+      ]
+     },
+     "more": {
+      "id": "look1b",
+      "say": "A female is a little smaller than a male.",
+      "on": [
+       "wp:Description/p1/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "look2",
+      "say": "A female may be one of three colourings (morphs): barred, rufous or dark.",
+      "on": [
+       "wp:Description/p2/s2",
+       "wp:lead/p1/s2"
+      ]
+     },
+     "more": {
+      "id": "look2b",
+      "say": "The rufous kind is reddish brown all over, with a barred tail. The barred kind has bars on neck, wings and tail. The dark kind has a blackish neck and tail, and some bars on the wings.",
+      "on": [
+       "wp:Description/p2/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "look3",
+      "say": "Which morphs turn up depends on the region: mostly it is just one or two of them. In-between females are known too.",
+      "on": [
+       "wp:Description/p2/s3"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "habitat",
+   "tiles": [
+    {
+     "line": {
+      "id": "hab1",
+      "say": "Rainforest is its home.",
+      "on": [
+       "wp:lead/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "hab2",
+      "say": "It finds most of its food on the ground.",
+      "on": [
+       "wp:lead/p1/s3"
+      ]
+     },
+     "more": {
+      "id": "hab2b",
+      "say": "For sleeping and for nesting it goes up into the trees.",
+      "on": [
+       "wp:lead/p1/s3"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "food",
+   "tiles": [
+    {
+     "tiles": [
+      {
+       "icon": "delapouite/cherry",
+       "word": {
+        "id": "eat1",
+        "wpw": "wp:Diet/p1/s1",
+        "from": "fruits"
+       }
+      },
+      {
+       "icon": "delapouite/rat",
+       "word": {
+        "id": "eat2",
+        "wpw": "wp:Diet/p1/s2",
+        "from": "rodents"
+       }
+      }
+     ],
+     "tiles_note": "A cherry stands for “fruits” and a rat for “rodents”."
+    },
+    {
+     "line": {
+      "id": "food1",
+      "say": "Most of what it eats is fruit, figs and arthropods.",
+      "on": [
+       "wp:Diet/p1/s1"
+      ]
+     },
+     "more": {
+      "id": "food1b",
+      "say": "Once in a while it may also eat a small animal with a backbone, a rodent for example.",
+      "on": [
+       "wp:Diet/p1/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "food2",
+      "say": "Other birds of its family, guans for one, pluck fruit straight off the trees. The great curassow mostly eats fruit that has fallen.",
+      "on": [
+       "wp:Diet/p1/s3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "food3",
+      "say": "Spondias mombin is the fruit it mostly eats in Tamaulipas.",
+      "on": [
+       "wp:Diet/p1/s4"
+      ]
+     },
+     "more": {
+      "id": "food3b",
+      "say": "In other places, red berries from Chione trees may be its favourite.",
+      "on": [
+       "wp:Diet/p1/s5"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "nesting",
+   "tiles": [
+    {
+     "figs": [
+      {
+       "kicker": "Eggs in a clutch",
+       "stat": {
+        "id": "clutch",
+        "fig": "2",
+        "unit": "eggs",
+        "as": "Two eggs are typically laid",
+        "on": [
+         "wp:Breeding/p1/s2"
+        ],
+        "q": "usually"
+       }
+      },
+      {
+       "kicker": "A chick, just hatched",
+       "stat": {
+        "id": "hatch",
+        "fig": "123",
+        "unit": "g",
+        "as": "123 g",
+        "on": [
+         "wp:Breeding/p1/s3"
+        ]
+       }
+      }
+     ]
+    },
+    {
+     "ruler": {
+      "rows": [
+       {
+        "label": "An egg, the long way",
+        "stat": {
+         "id": "egg-l",
+         "fig": "9.1",
+         "unit": "cm",
+         "as": "9.1 cm",
+         "on": [
+          "wp:Breeding/p1/s2"
+         ]
+        }
+       },
+       {
+        "label": "An egg, the short way",
+        "other": true,
+        "stat": {
+         "id": "egg-w",
+         "fig": "6.7",
+         "unit": "cm",
+         "as": "6.7 cm",
+         "on": [
+          "wp:Breeding/p1/s2"
+         ]
+        }
+       }
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nest1",
+      "say": "Up in a tree, a rather small nest holds the eggs. Leaves usually make up most of it.",
+      "on": [
+       "wp:Breeding/p1/s2",
+       "wp:lead/p1/s3"
+      ]
+     },
+     "more": {
+      "id": "nest1b",
+      "say": "The builder may be the male, who then draws a female’s eye to his work. In other cases both birds of a pair build.",
+      "on": [
+       "wp:Breeding/p1/s1"
+      ]
+     }
+    },
+    {
+     "ruler": {
+      "rows": [
+       {
+        "label": "One egg",
+        "stat": {
+         "id": "egg-g",
+         "fig": "200",
+         "unit": "g",
+         "as": "200 g",
+         "on": [
+          "wp:Breeding/p1/s2"
+         ]
+        }
+       },
+       {
+        "of": "hatch",
+        "label": "Just hatched"
+       },
+       {
+        "label": "Half a year old",
+        "stat": {
+         "id": "half",
+         "fig": "2,760",
+         "unit": "g",
+         "as": "2,760 g",
+         "on": [
+          "wp:Breeding/p1/s3"
+         ]
+        }
+       },
+       {
+        "label": "One year old",
+        "other": true,
+        "stat": {
+         "id": "year",
+         "fig": "3,600",
+         "unit": "g",
+         "as": "3,600 g",
+         "on": [
+          "wp:Breeding/p1/s3"
+         ]
+        }
+       }
+      ],
+      "note": "At one year a young bird is fully fledged and looks after itself. It then has about three-quarters of a grown bird’s weight."
+     }
+    },
+    {
+     "card": {
+      "id": "card-nest",
+      "card": "nest"
+     },
+     "label": "On the game card, the nest is:"
+    }
+   ]
+  },
+  {
+   "part": "behaviour",
+   "tiles": [
+    {
+     "line": {
+      "id": "beh1",
+      "say": "These birds go about in small groups.",
+      "on": [
+       "wp:lead/p1/s3"
+      ]
+     },
+     "more": {
+      "id": "beh1b",
+      "say": "A male and a female form a pair: the species is monogamous.",
+      "on": [
+       "wp:lead/p1/s4",
+       "wp:Breeding/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "beh2",
+      "say": "Its call is a drawn-out whistle that has been described as “peculiar”. Several other curassows sound much like it.",
+      "on": [
+       "wp:Description/p3/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "beh3",
+      "say": "It is known to be rather aggressive, and birds kept in captivity have regularly turned on people.",
+      "on": [
+       "wp:Behavior_and_predators/p1/s1"
+      ]
+     },
+     "more": {
+      "id": "beh3b",
+      "say": "A captive bird can reach 24 years of age, or more.",
+      "on": [
+       "wp:Behavior_and_predators/p1/s6"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "beh4",
+      "say": "Ornate hawk-eagles and ocelots are known to prey on it. Its eggs and chicks probably have more enemies still.",
+      "on": [
+       "wp:Behavior_and_predators/p1/s3"
+      ]
+     },
+     "more": {
+      "id": "beh4b",
+      "say": "Its temper is surely there to drive off such enemies, from itself and from its young.",
+      "on": [
+       "wp:Behavior_and_predators/p1/s2"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "range",
+   "map_wikipedia": [
+    {
+     "area": "MEX",
+     "kind": "lives",
+     "rule": "part",
+     "word": {
+      "id": "mapw1",
+      "wpw": "wp:lead/p1/s1",
+      "from": "eastern Mexico"
+     }
+    },
+    {
+     "area": "sub-central-america",
+     "kind": "lives",
+     "rule": "named",
+     "word": {
+      "id": "mapw2",
+      "wpw": "wp:lead/p1/s1",
+      "from": "Central America"
+     }
+    },
+    {
+     "area": "COL",
+     "kind": "lives",
+     "rule": "part",
+     "word": {
+      "id": "mapw3",
+      "wpw": "wp:lead/p1/s1",
+      "from": "western Colombia"
+     }
+    },
+    {
+     "area": "ECU",
+     "kind": "lives",
+     "rule": "part",
+     "word": {
+      "id": "mapw4",
+      "wpw": "wp:lead/p1/s1",
+      "from": "northwestern Ecuador"
+     }
+    }
+   ],
+   "which": {
+    "id": "which",
+    "say": "Mexico, Colombia and Ecuador are filled whole, though the sentence names only the east of Mexico, the west of Colombia and the north-west of Ecuador.",
+    "on": [
+     "wp:lead/p1/s1"
+    ]
+   },
+   "map_note": {
+    "text": "The map is filled only from one sentence of Wikipedia’s, the one the first line below rests on. Mexico, Colombia and Ecuador are filled whole, though that sentence names only a part of each: the east, the west and the north-west. Tamaulipas, named under Food, and Cozumel Island, named under Conservation, have no fill of their own. Nor have northern South America and the Andes, named under the bird’s past.",
+    "of": [
+     "mapw1",
+     "mapw2",
+     "mapw3",
+     "mapw4",
+     "rng1",
+     "food3",
+     "con2",
+     "nam2",
+     "nam3",
+     "nam4"
+    ]
+   },
+   "tiles": [
+    {
+     "line": {
+      "id": "rng1",
+      "say": "Its range begins in the east of Mexico, goes on through Central America and ends in the west of Colombia and the north-west of Ecuador.",
+      "on": [
+       "wp:lead/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "rng2",
+      "say": "No other Crax species lives so far north.",
+      "on": [
+       "wp:Taxonomy/p1/s1"
+      ]
+     },
+     "more": {
+      "id": "rng2b",
+      "say": "Crax is the first word of its scientific name, Crax rubra.",
+      "on": [
+       "wp:lead/p1/s1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "conservation",
+   "tiles": [
+    {
+     "status": {
+      "id": "status",
+      "wd": "P141"
+     }
+    },
+    {
+     "line": {
+      "id": "con1",
+      "say": "Two things threaten it: it keeps losing its living space, and in some areas people hunt it too much.",
+      "on": [
+       "wp:Status/p1/s1",
+       "wp:lead/p1/s5"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "con2",
+      "say": "The birds of Cozumel Island are a subspecies, C. r. griscomi, and they are smaller. Only a few hundred of them are left.",
+      "on": [
+       "wp:Status/p1/s3"
+      ]
+     },
+     "more": {
+      "id": "con2b",
+      "say": "Since the 1980s their numbers seem to have grown slowly, or else to go up and down while staying low. Hurricanes can do them harm.",
+      "on": [
+       "wp:Status/p1/s4",
+       "wp:Status/p1/s3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "con3",
+      "say": "In Mexico, great curassows are bred in captivity by wildlife-conservation units known as UMAs.",
+      "on": [
+       "wp:Status/p3/s1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "fun",
+   "facts": [
+    {
+     "head": {
+      "id": "ff1",
+      "say": "With a possible enemy close to its young, a curassow has been seen to play hurt, to distract it.",
+      "on": [
+       "wp:Behavior_and_predators/p1/s4"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff2",
+      "say": "When it goes for a person, it leaps up into a fluttering flight and scratches at the head, aiming for the eyes.",
+      "on": [
+       "wp:Behavior_and_predators/p1/s5"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff3",
+      "say": "It has had young with the blue-billed curassow, the nearest relative it has alive today, and also with the black curassow, a much more distant one. These mixed young can have young themselves.",
+      "on": [
+       "wp:Status/p2/s1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "names",
+   "title": "Its past",
+   "tiles": [
+    {
+     "line": {
+      "id": "nam2",
+      "say": "For about 9 million years, northern South America has been home to its branch of the bird family tree.",
+      "on": [
+       "wp:Taxonomy/p1/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam3",
+      "say": "About 6 million years ago the Andes of Colombia rose and cut its forebears off from their kin to the south-east.",
+      "on": [
+       "wp:Taxonomy/p1/s3"
+      ]
+     },
+     "more": {
+      "id": "nam3b",
+      "say": "Out of those kin the blue-billed curassow slowly arose.",
+      "on": [
+       "wp:Taxonomy/p1/s4",
+       "wp:Taxonomy/p1/s3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam4",
+      "say": "Later the great curassow’s forebears moved along the Pacific flank of the Andes and reached Central America.",
+      "on": [
+       "wp:Taxonomy/p1/s5"
+      ]
+     }
+    }
+   ]
+  }
+ ],
+ "candidates": [
+  {
+   "say": "The three curassows of about the same length are the black curassow and the two helmeted curassows, northern and southern.",
+   "on": [
+    "wp:Description/p1/s4"
+   ],
+   "why": "three names of other birds that the page says nothing else about; left out for length"
+  },
+  {
+   "say": "A folded wing measures up to 42.4 cm, and the lower leg up to 12 cm.",
+   "on": [
+    "wp:Description/p1/s5"
+   ],
+   "why": "two measures with names a child does not know (wing chord, tarsus); the tail stands on the ruler beside the whole bird"
+  },
+  {
+   "say": "Apart from the tail, its standard measures are on average the largest in the family.",
+   "on": [
+    "wp:Description/p1/s6"
+   ],
+   "why": "the lead already says it is the heaviest; a second line of the same kind would only repeat it"
+  },
+  {
+   "say": "A trade treaty lists it in its third appendix for four countries: Colombia, Costa Rica, Guatemala and Honduras.",
+   "on": [
+    "wp:Status/p1/s2"
+   ],
+   "why": "the article does not say what the treaty or its appendix is, and a child cannot read the line without that"
+  },
+  {
+   "say": "The move into Central America fell in two ages of the Earth and was part of a great exchange of animals between the Americas.",
+   "on": [
+    "wp:Taxonomy/p1/s5"
+   ],
+   "why": "names of ages and of an event that the article does not explain; the line on the forebears’ move says the rest"
+  },
+  {
+   "say": "On a dark female the tail often has faint wavy lines, and a female in between may look rufous with a black neck.",
+   "on": [
+    "wp:Description/p2/s2",
+    "wp:Description/p2/s3"
+   ],
+   "why": "fine marks of feathers, in a word a second reader may not know; the three morphs are told without them"
+  },
+  {
+   "say": "The male usually builds the nest.",
+   "on": [
+    "wp:lead/p1/s4"
+   ],
+   "why": "the article’s part on breeding says less firmly who builds; the page follows that part (see doubts)"
+  },
+  {
+   "say": "A male has a yellow beak.",
+   "on": [
+    "wp:lead/p1/s2"
+   ],
+   "why": "the fuller sentence on the male speaks of a yellow knob on the bill; the page keeps to that one"
+  },
+  {
+   "say": "Wikidata gives a clutch of 2 as well.",
+   "on": [
+    "wd:P7725"
+   ],
+   "why": "the same number as the article’s; a second figure under the first would only repeat it"
+  }
+ ],
+ "not_found": [
+  {
+   "id": "nf-span",
+   "what": "wingspan",
+   "none": "a wingspan.",
+   "looked": "Wikipedia, “Great curassow”, the revision of 23 November 2026: it gives the length of a folded wing, and no span of the two. Wikidata, item Q572638, revision 2568955910: no wingspan."
+  }
+ ],
+ "doubts": [
+  "The name: the card writes Great Curassow, the article great curassow; the page’s head is the card’s.",
+  "The weight: the article has 3.1 to 4.8 kg for the bird. Wikidata’s two adult weights (4.2 kg for a male, 3.685 kg for a female) cite the Handbook of the Birds of the World, a work this site links and never copies, and are not shown.",
+  "The weight of a chick: the article has 123 g at hatching. Wikidata has 218 g, marked as a weight at birth, with a reference of its own; that is heavier than the article’s egg (200 g), so the two figures cannot both be true of one chick. Wikidata’s figure stood under the article’s until the second pass; the second reader found the clash, and it is no longer shown. Each figure is true to its source: the owner may want it back.",
+  "The clutch: the article has two eggs as the typical clutch; Wikidata has 2, with a reference of its own. They agree; the article’s figure stands alone and Wikidata’s is under candidates.",
+  "The weight at one year: the article gives 3,600 g and calls it about three-quarters of a grown bird’s weight, which fits the top of its span for grown birds (4.8 kg) and not the bottom (3.1 kg). Shown as written.",
+  "Who builds the nest: the opening of the article has the male usually building it; the part on breeding says he may, and that in other cases both of a pair build. The page follows the part on breeding.",
+  "The third morph of the females: the opening calls it black, the description dark. The page says dark and gives the description’s blackish neck and tail.",
+  "The male’s bill: the opening speaks of a yellow beak, the description of a yellow knob on the bill. The page keeps to the knob.",
+  "The sentence on numbers that follows the one on Cozumel Island begins with “Its” and names no bird: the page reads it of the island’s subspecies, as the order of the two sentences suggests, and cites both.",
+  "The call: the article sets the word peculiar in quotation marks and names nobody; the page says the whistle has been described so.",
+  "The status is of the Red List’s edition 2021.3, as Wikidata holds it; the article says vulnerable too, in two sentences, and names no year. No “also”.",
+  "The map rests on one sentence, the article’s first. Filled: Mexico (for its east, a part), the set’s area Central America (named), Colombia (for its west, a part) and Ecuador (for its north-west, a part). The set has no area for these parts, so each land is filled whole. Colombia and Ecuador are also the far end of the range; they join the other fills.",
+  "Ecuador is filled as the whole land, by the guide; the set also has its main part as an area of its own, and the ruling on main parts speaks of lands of Europe only. A question for the builder.",
+  "Tamaulipas has no fill of its own: its sentence is about what the bird eats there, a land named in passing, and it lies inside Mexico, which is filled whole. Cozumel Island is no area of the set and its birds are a population of their own. The four countries in the sentence on the trade treaty (Colombia, Costa Rica, Guatemala and Honduras), and Mexico in the sentence on breeding in captivity, are named for a listing and for captive birds, not as places of the wild bird; the page’s map does not rest on them. South America is named for the old home of the bird’s wider group, not for the bird today; the Andes are mountains, and the set has no area for them. The line under the map names all four.",
+  "The food pictures: “fruits” under the cherry and “rodents” under the rat are pairs a reader of pictures has held before, both as stand-ins, and both are named under the pictures. Figs and arthropods have no picture and stand in a line.",
+  "The wingspan: no source in hand gives one (the article has the length of a folded wing; the card prints 127 cm, which a page does not show)."
+ ],
+ "status_read": [
+  {
+   "on": "wp:lead/p1/s5",
+   "why": "the same status as Wikidata’s (vulnerable); the sentence names no year"
+  },
+  {
+   "on": "wp:Status/p1/s1",
+   "why": "the same status as Wikidata’s (vulnerable); the sentence names no year"
+  }
+ ]
+}

@@ -1,0 +1,26 @@
+{
+ "bird": "Campylopterus hemileucurus",
+ "files": {
+  "sections/wikipedia/Violet_sabrewing.html": {
+   "url": "https://en.wikipedia.org/wiki/Violet_sabrewing",
+   "fetched": "2026-12-07T13:57:53Z",
+   "bytes": 145556,
+   "sha256": "394cc9e151656febcd0824c559809d9b4a9614e0b4931afca1c348b4939d184a",
+   "licence": "CC BY-SA 4.0"
+  },
+  "sections/wikidata/Q1130092.json": {
+   "url": "https://www.wikidata.org/wiki/Special:EntityData/Q1130092.json",
+   "fetched": "2026-12-05T05:41:07Z",
+   "bytes": 136618,
+   "sha256": "9ff8d83d71bcbff90cf47c4b8d53024b5c268060db223f0e15aa210c57fde928",
+   "licence": "CC0 1.0"
+  },
+  "sections/wikidata/Q1130092.html": {
+   "url": "https://www.wikidata.org/wiki/Q1130092",
+   "fetched": "2026-12-07T13:57:58Z",
+   "bytes": 486902,
+   "sha256": "6cf85376cebc9418376b6fe3067fd7f5d93ffc19d64d7483ce4b774ec12fd5b8",
+   "licence": "CC0 1.0"
+  }
+ }
+}

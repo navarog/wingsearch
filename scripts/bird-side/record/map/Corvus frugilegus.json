@@ -1,0 +1,146 @@
+{
+ "bird": "Corvus frugilegus",
+ "fills": [
+  {
+   "area": "su-ENG",
+   "kind": "lives",
+   "words": "generally distributed throughout England and Wales",
+   "fact": "map1"
+  },
+  {
+   "area": "su-WLS",
+   "kind": "lives",
+   "words": "generally distributed throughout England and Wales",
+   "fact": "map1"
+  },
+  {
+   "area": "su-SCT",
+   "kind": "lives",
+   "words": "In Scotland it has for some years been increasing in numbers",
+   "fact": "map2"
+  },
+  {
+   "area": "IRL",
+   "kind": "lives",
+   "words": "In Ireland it is common",
+   "fact": "map3"
+  },
+  {
+   "area": "su-NOR",
+   "kind": "breeds",
+   "words": "In Scandinavia—whence, as a rule, this species emigrates in winter—it breeds below the line of the fells",
+   "fact": "map4",
+   "why": "the book has it breeding in Scandinavia; and a ruling of the map’s owner (7 Dec 2026): for a book’s “Scandinavia” the main part of Norway and Sweden are filled, each whole",
+   "why_fact": "map4w"
+  },
+  {
+   "area": "SWE",
+   "kind": "breeds",
+   "words": "In Scandinavia—whence, as a rule, this species emigrates in winter—it breeds below the line of the fells",
+   "fact": "map4",
+   "why": "the book has it breeding in Scandinavia; and a ruling of the map’s owner (7 Dec 2026): for a book’s “Scandinavia” the main part of Norway and Sweden are filled, each whole",
+   "why_fact": "map4w"
+  },
+  {
+   "area": "FIN",
+   "kind": "breeds",
+   "words": "it also nests in Finland",
+   "fact": "map8"
+  },
+  {
+   "area": "su-ESX",
+   "kind": "winters",
+   "words": "only known as a winter-visitor to the Iberian Peninsula",
+   "fact": "map5",
+   "why": "the book has it as a winter visitor to the peninsula; and a ruling of the map’s owner (7 Dec 2026): for a book’s name of the peninsula, the main parts of Spain and Portugal are filled, each whole",
+   "why_fact": "map5w"
+  },
+  {
+   "area": "su-PRX",
+   "kind": "winters",
+   "words": "only known as a winter-visitor to the Iberian Peninsula",
+   "fact": "map5",
+   "why": "the book has it as a winter visitor to the peninsula; and a ruling of the map’s owner (7 Dec 2026): for a book’s name of the peninsula, the main parts of Spain and Portugal are filled, each whole",
+   "why_fact": "map5w"
+  },
+  {
+   "area": "IRN",
+   "kind": "breeds",
+   "words": "It nests in the wooded districts of Northern Persia, Turkestan, and Siberia",
+   "fact": "map6"
+  },
+  {
+   "area": "su-RUA",
+   "kind": "breeds",
+   "words": "It nests in the wooded districts of Northern Persia, Turkestan, and Siberia",
+   "fact": "map6"
+  },
+  {
+   "area": "AFG",
+   "kind": "winters",
+   "words": "visiting Afghanistan, Kashmir, North-western India, and Palestine in winter, at which season it is also found in Egypt",
+   "fact": "map7"
+  },
+  {
+   "area": "IN-JK",
+   "kind": "winters",
+   "words": "visiting Afghanistan, Kashmir, North-western India, and Palestine in winter, at which season it is also found in Egypt",
+   "fact": "map7"
+  },
+  {
+   "area": "EGY",
+   "kind": "winters",
+   "words": "visiting Afghanistan, Kashmir, North-western India, and Palestine in winter, at which season it is also found in Egypt",
+   "fact": "map7"
+  },
+  {
+   "area": "RUS",
+   "kind": "breeds",
+   "words": "Russia",
+   "fact": "mapw1",
+   "source": "wikipedia"
+  }
+ ],
+ "not_drawn": [
+  {
+   "words": "Flocks of Rooks made their appearance towards the end of November 1880 in Iceland, and the Færoes are sometimes visited",
+   "why": "the book has one coming of flocks to Iceland, in November 1880, and says the Færoes are sometimes visited: visits now and then, not places where the bird lives",
+   "fact": "nd1"
+  },
+  {
+   "words": "on the frontier of the St. Petersburg district, and eastward, sparingly, as far as Archangel",
+   "why": "a frontier, a direction and a limit (“as far as”): the book says where in Finland it nests and how far east; Finland itself is filled",
+   "fact": "nd2"
+  },
+  {
+   "words": "throughout the rest of Northern and Central Europe",
+   "why": "two parts of a continent, told by directions; no area of the map’s set is “Northern and Central Europe”",
+   "fact": "nd3"
+  },
+  {
+   "words": "nesting southward down to the vicinity of Biarritz in France, Modena and Venetia in Italy, the Dobrudscha, and the Crimea",
+   "why": "a limit (“down to”): the book says how far south it nests, by naming places at the edge",
+   "fact": "nd4"
+  },
+  {
+   "words": "Turkestan",
+   "why": "no area of the map’s set has that name",
+   "fact": "nd5"
+  },
+  {
+   "words": "North-western India",
+   "why": "a part of India told by a direction",
+   "fact": "nd6"
+  },
+  {
+   "words": "Palestine",
+   "why": "the book of 1899 names Palestine without saying what land it means by the name; the map draws no area for it",
+   "fact": "nd8"
+  },
+  {
+   "words": "occasionally in Algeria",
+   "why": "the book finds it there only occasionally, not as a rule",
+   "fact": "nd7"
+  }
+ ]
+}

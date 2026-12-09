@@ -1,0 +1,26 @@
+{
+ "bird": "Cyanoloxia brissonii",
+ "files": {
+  "sections/wikipedia/Ultramarine_grosbeak.html": {
+   "url": "https://en.wikipedia.org/wiki/Ultramarine_grosbeak",
+   "fetched": "2026-12-07T12:59:58Z",
+   "bytes": 116581,
+   "sha256": "2e06a79bcc972cd6203b0068aaa803e053a073c93a539c81586e5a73b682b75b",
+   "licence": "CC BY-SA 4.0"
+  },
+  "sections/wikidata/Q28837198.json": {
+   "url": "https://www.wikidata.org/wiki/Special:EntityData/Q28837198.json",
+   "fetched": "2026-12-05T05:37:10Z",
+   "bytes": 61017,
+   "sha256": "dba64a6642b56f2efc2e0e9ca18be2228799375a82f01792ccab44aebd6d6f0b",
+   "licence": "CC0 1.0"
+  },
+  "sections/wikidata/Q28837198.html": {
+   "url": "https://www.wikidata.org/wiki/Q28837198",
+   "fetched": "2026-12-07T13:00:03Z",
+   "bytes": 256439,
+   "sha256": "57e4eeecc6eaab62435ed816e104c63e766be10fa29eb0057b4bf6bb142ac644",
+   "licence": "CC0 1.0"
+  }
+ }
+}

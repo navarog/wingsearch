@@ -1,0 +1,678 @@
+{
+ "bird": "Meleagris ocellata",
+ "slug": "ocellated-turkey",
+ "name": "Ocellated Turkey",
+ "sources": {
+  "wikipedia": "Ocellated_turkey",
+  "wikidata": "Q94601"
+ },
+ "why": [
+  "The bird is named for the eye-shaped spots on its tail feathers, so the lead is the spots and the colours round them; the average weights of male and female stand on one ruler, the spurs of the male on another.",
+  "The bird has no book and no picture: the page rests on the article, the item’s status and clutch, and the card’s nest. Its map is filled only for the one sentence that lists the lands of its range: Mexico in the five states the sentence names, Belize and Guatemala whole."
+ ],
+ "parts": [
+  {
+   "part": "lead",
+   "title": "The eyes on its tail",
+   "tiles": [
+    {
+     "line": {
+      "id": "lead1",
+      "say": "Near the end of its tail feathers sits a spot shaped like an eye. The bird is named after these spots.",
+      "on": [
+       "wp:Description/p1/s4",
+       "wp:Description/p1/s5"
+      ]
+     },
+     "big": true
+    },
+    {
+     "line": {
+      "id": "lead2",
+      "say": "The feathers are bluish-grey, the spot blue and bronze, the tip bright gold. Both sexes have them.",
+      "on": [
+       "wp:Description/p1/s4"
+      ]
+     },
+     "more": {
+      "id": "lead2b",
+      "say": "People have compared the spots, called ocelli, to the markings usually seen on peafowl.",
+      "on": [
+       "wp:Description/p1/s5"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "lead3",
+      "say": "Hens and males alike shimmer bronze and green on the body.",
+      "on": [
+       "wp:Description/p1/s1"
+      ]
+     },
+     "more": {
+      "id": "lead3b",
+      "say": "The head is blue, with some red or orange knobs that show more on males.",
+      "on": [
+       "wp:Description/p2/s1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "size",
+   "title": "Size and look",
+   "tiles": [
+    {
+     "figs": [
+      {
+       "kicker": "How long",
+       "stat": {
+        "id": "len",
+        "fig": "70–122",
+        "unit": "cm",
+        "as": "around 70–122 cm",
+        "on": [
+         "wp:lead/p1/s3"
+        ],
+        "q": "about"
+       }
+      }
+     ]
+    },
+    {
+     "ruler": {
+      "rows": [
+       {
+        "label": "A male, on average",
+        "stat": {
+         "id": "w-m",
+         "fig": "5",
+         "unit": "kg",
+         "as": "5 kg",
+         "on": [
+          "wp:lead/p1/s3"
+         ]
+        }
+       },
+       {
+        "label": "A female, on average",
+        "other": true,
+        "stat": {
+         "id": "w-f",
+         "fig": "3",
+         "unit": "kg",
+         "as": "3 kg",
+         "on": [
+          "wp:lead/p1/s3"
+         ]
+        }
+       }
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "look1",
+      "say": "A male also wears a fleshy blue crown, set with knobs. In breeding season the crown swells, and its yellow-orange colour grows brighter.",
+      "on": [
+       "wp:Description/p2/s2",
+       "wp:Description/p2/s3"
+      ]
+     },
+     "more": {
+      "id": "look1b",
+      "say": "Its legs are a deep red.",
+      "on": [
+       "wp:Description/p2/s5"
+      ]
+     }
+    },
+    {
+     "ruler": {
+      "rows": [
+       {
+        "label": "Spur of a male over a year old, on average",
+        "stat": {
+         "id": "spur",
+         "fig": "4",
+         "unit": "cm",
+         "as": "average 4 cm",
+         "on": [
+          "wp:Description/p2/s6"
+         ]
+        }
+       },
+       {
+        "label": "Some spurs on record",
+        "other": true,
+        "stat": {
+         "id": "spur-max",
+         "fig": "6",
+         "unit": "cm",
+         "as": "over 6 cm",
+         "on": [
+          "wp:Description/p2/s6"
+         ],
+         "q": "over"
+        }
+       }
+      ],
+      "note": "The spurs sit on a male’s legs."
+     }
+    }
+   ]
+  },
+  {
+   "part": "food",
+   "tiles": [
+    {
+     "tiles": [
+      {
+       "icon": "delapouite/flying-beetle",
+       "word": {
+        "id": "eat1",
+        "wpw": "wp:Behavior/p2/s2",
+        "from": "beetles"
+       }
+      },
+      {
+       "icon": "delapouite/ant",
+       "word": {
+        "id": "eat2",
+        "wpw": "wp:Behavior/p2/s2",
+        "from": "ants"
+       }
+      },
+      {
+       "icon": "delapouite/grain",
+       "word": {
+        "id": "eat3",
+        "wpw": "wp:Behavior/p2/s2",
+        "from": "seeds"
+       }
+      }
+     ],
+     "tiles_note": "A beetle in flight stands for “beetles”. The ants are leafcutter ants, the seeds grass seeds."
+    },
+    {
+     "line": {
+      "id": "food1",
+      "say": "It eats many kinds of things; moths, nuts and leaves are among them.",
+      "on": [
+       "wp:Behavior/p2/s1",
+       "wp:Behavior/p2/s2"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "nesting",
+   "tiles": [
+    {
+     "figs": [
+      {
+       "kicker": "Eggs in a clutch",
+       "stat": {
+        "id": "clutch",
+        "fig": "8–15",
+        "unit": "eggs",
+        "as": "8–15 eggs",
+        "on": [
+         "wp:Behavior/p4/s1"
+        ]
+       },
+       "also": {
+        "label": "Wikidata has:",
+        "stat": {
+         "id": "clutch-wd",
+         "wd": "P7725"
+        }
+       }
+      },
+      {
+       "kicker": "Days the eggs are sat on",
+       "stat": {
+        "id": "incub",
+        "fig": "28",
+        "unit": "days",
+        "as": "28-day",
+        "on": [
+         "wp:Behavior/p4/s2"
+        ]
+       }
+      }
+     ]
+    },
+    {
+     "line": {
+      "id": "nest1",
+      "say": "The nest lies on the ground and is well hidden.",
+      "on": [
+       "wp:Behavior/p4/s1"
+      ]
+     },
+     "more": {
+      "id": "nest1b",
+      "say": "Breeding starts early in February, peaks in March and is over when April ends.",
+      "on": [
+       "wp:Behavior/p3/s1",
+       "wp:Behavior/p3/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "eggs1",
+      "say": "The young hatch from their eggs from May to July.",
+      "on": [
+       "wp:Behavior/p4/s2"
+      ]
+     },
+     "more": {
+      "id": "eggs1b",
+      "say": "Their reddish-brown first feathers let them blend in and hide from predators.",
+      "on": [
+       "wp:Behavior/p4/s3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "young1",
+      "say": "After a single night the young can leave the nest. From then on they follow their mother.",
+      "on": [
+       "wp:Behavior/p4/s4",
+       "wp:Behavior/p4/s5"
+      ]
+     }
+    },
+    {
+     "card": {
+      "id": "card-nest",
+      "card": "nest"
+     },
+     "label": "On the game card, the nest is:"
+    }
+   ]
+  },
+  {
+   "part": "behaviour",
+   "title": "Behaviour and voice",
+   "tiles": [
+    {
+     "line": {
+      "id": "beh1",
+      "say": "It is on the ground most of the time, and by day it often runs from danger instead of flying.",
+      "on": [
+       "wp:Behavior/p1/s1"
+      ]
+     },
+     "more": {
+      "id": "beh1b",
+      "say": "When it must, it can fly fast and strongly for a short way.",
+      "on": [
+       "wp:Behavior/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "beh2",
+      "say": "It usually sleeps high up in the trees, away from jaguars and other hunters of the night, and usually as a family.",
+      "on": [
+       "wp:Behavior/p1/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "beh3",
+      "say": "A male’s song has some six or seven deep, bongo-like notes that speed up and swell, and ends in a run of rather high but tuneful chops.",
+      "on": [
+       "wp:Description/p4/s5"
+      ]
+     },
+     "more": {
+      "id": "beh3b",
+      "say": "He usually starts to sing before sunrise, 20 to 25 minutes ahead of it.",
+      "on": [
+       "wp:Description/p4/s6"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "beh4",
+      "say": "To win a female the male dances: he taps his feet fast on the ground, then moves his tail feathers from one side to the other, shakes his wings fast and drags their tips over the ground.",
+      "on": [
+       "wp:Behavior/p3/s3",
+       "wp:Behavior/p3/s5",
+       "wp:Behavior/p3/s6"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "range",
+   "map_wikipedia": [
+    {
+     "area": [
+      "MX-CAM",
+      "MX-CHP",
+      "MX-ROO",
+      "MX-TAB",
+      "MX-YUC"
+     ],
+     "kind": "lives",
+     "rule": "part",
+     "word": {
+      "id": "mapw1",
+      "wpw": "wp:lead/p2/s1",
+      "from": "Quintana Roo, Campeche, Yucatán, Tabasco, and Chiapas"
+     }
+    },
+    {
+     "area": "BLZ",
+     "kind": "lives",
+     "rule": "part",
+     "word": {
+      "id": "mapw2",
+      "wpw": "wp:lead/p2/s1",
+      "from": "Belize"
+     }
+    },
+    {
+     "area": "GTM",
+     "kind": "lives",
+     "rule": "part",
+     "word": {
+      "id": "mapw3",
+      "wpw": "wp:lead/p2/s1",
+      "from": "northern Guatemala"
+     }
+    }
+   ],
+   "which": {
+    "id": "which",
+    "say": "Each of the five states is filled whole, though the range takes in all or a part of it. Belize and Guatemala are filled whole, though only parts of them are named.",
+    "on": [
+     "wp:lead/p2/s1"
+    ]
+   },
+   "map_note": {
+    "text": "Filled only for a sentence of Wikipedia’s. Mexico and its Yucatán Peninsula are drawn only as the five states that sentence lists. Of Belize the sentence names the north and west, of Guatemala the north; both are filled whole.",
+    "of": [
+     "mapw1",
+     "mapw2",
+     "mapw3",
+     "rng1"
+    ]
+   },
+   "tiles": [
+    {
+     "line": {
+      "id": "rng1",
+      "say": "It lives only on Mexico’s Yucatán Peninsula, in the north and west of Belize and in the north of Guatemala.",
+      "on": [
+       "wp:lead/p2/s1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "conservation",
+   "tiles": [
+    {
+     "status": {
+      "id": "status",
+      "wd": "P141"
+     },
+     "also": {
+      "id": "status-wp",
+      "say": "The IUCN has counted it as near threatened since 2004; Mexico’s authorities held it endangered as late as 2002.",
+      "on": [
+       "wp:lead/p3/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "con1",
+      "say": "Its numbers are believed to have fallen: land is used in new ways, and more birds are hunted than the species can bear.",
+      "on": [
+       "wp:Ecology/p1/s1"
+      ]
+     },
+     "more": {
+      "id": "con2",
+      "say": "A 2011 study pointed out that on the Yucatán Peninsula this turkey was a large part of what four prominent peoples ate.",
+      "on": [
+       "wp:Ecology/p1/s2"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "fun",
+   "facts": [
+    {
+     "head": {
+      "id": "ff1",
+      "say": "In a Maya story the nightjar gave the turkey his feathers and spoke up for him to be made king of the birds. For this the nightjar was to have a reward.",
+      "on": [
+       "wp:In_culture/p1/s1"
+      ]
+     },
+     "more": {
+      "id": "ff1b",
+      "say": "But the turkey forgot his debt. As a punishment his once tuneful voice was turned into throaty thumps.",
+      "on": [
+       "wp:In_culture/p1/s2"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff2",
+      "say": "A male’s gobble opens with several low-pitched thumps that sound much like a small petrol motor starting up.",
+      "on": [
+       "wp:Description/p4/s1",
+       "wp:Description/p4/s2"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff3",
+      "say": "Maya chiefs made offerings of these turkeys’ bodies. Some have even turned up in the chiefs’ tombs.",
+      "on": [
+       "wp:In_culture/p1/s4"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "names",
+   "tiles": [
+    {
+     "line": {
+      "id": "nam1",
+      "say": "The Maya people have two names for it: kuuts and yuum kuuts.",
+      "on": [
+       "wp:In_culture/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam2",
+      "say": "It is related to the wild turkey, Meleagris gallopavo.",
+      "on": [
+       "wp:lead/p1/s2"
+      ]
+     },
+     "more": {
+      "id": "nam2b",
+      "say": "It was sometimes given its own genus, Agriocharis; today the two turkeys are thought to differ too little for that.",
+      "on": [
+       "wp:lead/p1/s2"
+      ]
+     }
+    }
+   ]
+  }
+ ],
+ "candidates": [
+  {
+   "say": "Its whole range measures 130,000 square kilometres.",
+   "on": [
+    "wp:lead/p2/s1"
+   ],
+   "why": "as the sentence is cut for this page the unit stands without its square, so a figure cannot be held against it; the miles beside it are no metric figure"
+  },
+  {
+   "say": "In Mexico its range takes in the whole or a part of five states: Campeche, Chiapas, Quintana Roo, Tabasco and Yucatán.",
+   "on": [
+    "wp:lead/p2/s1"
+   ],
+   "why": "the map’s legend lists the five states in the sentence’s own words, and the line under the map says how they are filled; left out for length"
+  },
+  {
+   "say": "A hen weighs about 4 kg before she lays and 3 kg at other times; a male about 5 to 6 kg in breeding season.",
+   "on": [
+    "wp:Description/p3/s1"
+   ],
+   "why": "the ruler shows the two averages of the article’s opening; a second set of weights, season by season, would say nearly the same and is left out for length"
+  },
+  {
+   "say": "It is much smaller than every subspecies of the wild turkey of North America.",
+   "on": [
+    "wp:Description/p3/s1"
+   ],
+   "why": "a child must know the other turkey to make sense of it; left out for length"
+  },
+  {
+   "say": "Its legs are both thinner and shorter than those of North American turkeys, and the spurs much longer and thinner.",
+   "on": [
+    "wp:Description/p2/s5",
+    "wp:Description/p2/s7"
+   ],
+   "why": "comparisons with a bird the page does not show; the ruler says how long the spurs are; left out for length"
+  },
+  {
+   "say": "Neither males nor females grow the “beard” that wild turkeys usually have.",
+   "on": [
+    "wp:Description/p1/s3"
+   ],
+   "why": "it tells what the bird lacks, and a child must know the other turkey to make sense of it; left out for length"
+  },
+  {
+   "say": "The skin round the eye is bright red and forms a ring, seen best on males when they breed.",
+   "on": [
+    "wp:Description/p2/s4"
+   ],
+   "why": "the lead and Size and look already hold the tail, the body, the head, the crown and the legs; left out for length"
+  },
+  {
+   "say": "The large upper coverts of the inner wing are a rich, shining copper; the flight feathers are barred much as a wild turkey’s, with more white on the inner ones.",
+   "on": [
+    "wp:Description/p1/s6",
+    "wp:Description/p1/s7"
+   ],
+   "why": "feather names a child of ten does not know; left out for length"
+  },
+  {
+   "say": "A hen can be duller and greener than a male, but by the feathers of the breast the sexes cannot as a rule be told apart.",
+   "on": [
+    "wp:Description/p1/s2"
+   ],
+   "why": "left out for length"
+  },
+  {
+   "say": "A hen’s calls are like those of her northern relatives; the male’s gobble is quite different. As its thumps come faster, the gobble itself follows.",
+   "on": [
+    "wp:Description/p4/s1",
+    "wp:Description/p4/s3"
+   ],
+   "why": "the page tells the male’s voice itself, in Behaviour and voice and in a fun fact; left out for length"
+  },
+  {
+   "say": "In January, with breeding yet to begin, males were seen feeding at a clearly higher rate than at the height of the season.",
+   "on": [
+    "wp:Behavior/p2/s3"
+   ],
+   "why": "true but not needed: Food has its pictures and its line; left out for length"
+  },
+  {
+   "say": "Before the breeding season, grown males have been seen in flocks of usually three birds at most; groups of eight birds or more were made up of year-old turkeys and hens.",
+   "on": [
+    "wp:Behavior/p2/s4"
+   ],
+   "why": "Behaviour and voice has its four tiles; left out for length"
+  },
+  {
+   "say": "As he dances the male goes round the female, and takes care that she always sees the upper side of his tail feathers.",
+   "on": [
+    "wp:Behavior/p3/s7"
+   ],
+   "why": "the line on the dance is long as it is; left out for length"
+  },
+  {
+   "say": "As young adults they start to wander, but often gather again to roost.",
+   "on": [
+    "wp:Behavior/p4/s5"
+   ],
+   "why": "Nesting ends with the young following their mother; left out for length"
+  },
+  {
+   "say": "The hunters are migrant workers, and people of the region who hunt to feed themselves.",
+   "on": [
+    "wp:Ecology/p1/s1"
+   ],
+   "why": "the line on the decline names the hunting; who hunts is left out for length"
+  },
+  {
+   "say": "The Maya link the bird with water, with rain and with fruitfulness, and one people once put its blood on their fields in hope of a good harvest.",
+   "on": [
+    "wp:In_culture/p1/s3"
+   ],
+   "why": "three fun facts are the most a page holds, and the people’s name is written with a letter this page does not use"
+  },
+  {
+   "say": "It mostly lives on the Yucatán Peninsula.",
+   "on": [
+    "wp:lead/p1/s1"
+   ],
+   "why": "the fuller sentence on the range, with the states and the parts of the two other lands, carries Range and the map"
+  }
+ ],
+ "not_found": [
+  {
+   "id": "nf-span",
+   "what": "wingspan",
+   "none": "a wingspan.",
+   "looked": "Wikipedia, “Ocellated turkey”, the revision of 30 November 2026: no sentence gives one, and neither does its box, a list or a caption. Wikidata, item Q94601, as it stood on 13 November 2026: no wingspan."
+  }
+ ],
+ "doubts": [
+  "The weight: the article’s opening gives averages of 3 kg for females and 5 kg for males; its part on the bird’s look gives hens about 4 kg before laying and 3 kg otherwise, and males about 5 to 6 kg in breeding season. The page shows the two averages on a ruler; the fuller set is among the candidates. The two do not contradict each other.",
+  "The clutch: the article has 8 to 15 eggs; Wikidata has 12, from a study of clutch sizes, with a reference of its own. Both are shown, each with its source. Wikidata’s 28 days on the eggs cite the Handbook of the Birds of the World, a work this site links and never copies; the page’s 28 days are the article’s.",
+  "The wingspan: the article and the item give none. The game card prints 165 cm, which is the game’s and is not shown.",
+  "The size of the range: the article gives an area in square kilometres. As its sentence is cut for this page the unit has lost its square, so the figure is not shown.",
+  "The voice: one sentence has the male’s gobble begin with thumps and then come as a typical gobble; another reports two observers of 2007 for whom the male does not truly gobble as the wild turkey does, but sings. The page tells the thumps as a fun fact and the song as those observers describe it, and does not say that he does not gobble.",
+  "The sentence on running and flying says “Turkeys”, not this species by name; it stands in this bird’s article under its behaviour and is told of this bird.",
+  "The status: Wikidata’s is near threatened, from the Red List’s edition 2021.3. The article’s one sentence on it has the same status with the year 2004 as its beginning, and a listing by Mexican authorities, endangered, as late as 2002; both are told in the status tile as the article’s. Whether Mexico’s listing still stands the sentence does not say.",
+  "The map rests on one sentence. Filled: the states Campeche, Chiapas, Quintana Roo, Tabasco and Yucatán (one place for the sentence’s row of five names, with the five areas listed in another order than the sentence’s so that the map’s words for a reader who cannot see it do not run along the sentence; lives; clause “part”, because the sentence has the range take in all or a part of each), Belize (lives, a part: its northern and western parts) and Guatemala (lives, a part: its north). Seven areas. Mexico is not filled whole: the sentence names parts that the map’s set has, and by the ruling of 6 Dec 2026 the parts are filled. Belize and Guatemala are filled whole by the clause “part”, as the ruling of 7 Dec 2026 on a part that the set does not have lets; neither part is small beside its land. The Yucatán Peninsula and Central America are no areas the page fills by name: the first has no area in the set, the second is named in a sentence on hunters as the region the peninsula belongs to, and the page’s lines do not name it. No line of the page names North America: where the article compares the bird with North American turkeys, the page says the wild turkey or leaves the comparison out.",
+  "The food pictures: a beetle, an ant and grain stand under “beetles”, “ants” and “seeds”, three pairs a reader of pictures has held before. The sentence’s own words are leafcutter ants and grass seeds; the line under the pictures says so. Nuts, leaves and moths have no picture and are said in a line.",
+  "Petrol for the sentence’s word gasoline: the same fuel, in the spelling of the page.",
+  "The five states were tried as one place a state, each under its own name, and read true so in round 604. The checker then failed on the record of readings: the reading of round 601 for the one place holds the sentence’s row of names, which the record may hold only while the page shows that row as Wikipedia’s. A writer may not touch the record, so the page shows the row again, as one place."
+ ],
+ "status_read": []
+}

@@ -1,0 +1,18 @@
+{
+ "bird": "Pavo cristatus",
+ "fills": [
+  {
+   "area": "LKA",
+   "kind": "lives",
+   "words": "a bird of the dry districts of Ceylon",
+   "fact": "map1"
+  },
+  {
+   "area": "IND",
+   "kind": "lives",
+   "words": "inhabits the whole of India proper",
+   "fact": "map2"
+  }
+ ],
+ "not_drawn": []
+}

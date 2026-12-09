@@ -1,0 +1,791 @@
+{
+ "schema": "bird-side/1",
+ "scientific": "Melopsittacus undulatus",
+ "common": "Budgerigar",
+ "card": {
+  "id": 279,
+  "common": "Budgerigar",
+  "set": "oceania",
+  "points": 0.0,
+  "wingspan_cm": 30,
+  "egg_limit": 3.0,
+  "nest": "cavity",
+  "habitats": [
+   "forest",
+   "grassland",
+   "wetland"
+  ],
+  "food": {
+   "seed": 1
+  },
+  "food_or": false,
+  "food_alt": false,
+  "continents": [
+   "Oceania"
+  ],
+  "fact_line": "Budgies learn specific group calls that help them find their group within vast flocks.",
+  "power": "Tuck the smallest bird in the tray behind this bird.",
+  "color": "brown",
+  "predator": false,
+  "from": "the site’s repository (github.com/navarog/wingsearch), src/assets/data/master.json at commit a9ccdc7 of its master branch (4 Dec 2026, 18:32 UTC)"
+ },
+ "names": [],
+ "headings": [
+  {
+   "id": "s",
+   "volume": "gould1865-2",
+   "leaf": 93,
+   "page": "81",
+   "lines": [
+    [
+     93,
+     14
+    ],
+    [
+     93,
+     15
+    ]
+   ],
+   "parts": [
+    {
+     "leaf": 93,
+     "page": "81",
+     "text_layer": "Sp. 439. MELOPSITTACUS UNDULATUS. Warsiine Grass-PARRAKEET.",
+     "text": "Sp. 439. MELOPSITTACUS UNDULATUS. Warbling Grass-Parrakeet.",
+     "differences": [
+      {
+       "text_layer": "Warsiine Grass-PARRAKEET.",
+       "scan": "Warbling Grass-Parrakeet."
+      }
+     ]
+    }
+   ],
+   "level": "species",
+   "speaks_of": "Melopsittacus undulatus, “Warbling Grass-Parrakeet” (“Betcherrygah of the Natives of the Liverpool Plains”): the card's bird",
+   "scan": "https://archive.org/details/handbooktobirdso02gou/page/n92/mode/1up",
+   "note": "The print sets the English name in capitals and small capitals; it is set here with small letters, as the heading of the same book’s other birds in this build is.",
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  }
+ ],
+ "items": [
+  {
+   "id": "range1",
+   "kind": "quotation",
+   "volume": "gould1865-2",
+   "leaf": 93,
+   "page": "81",
+   "lines": [
+    [
+     93,
+     23
+    ],
+    [
+     93,
+     23
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 93,
+     "page": "81",
+     "text_layer": "Canary Parrot of the Colonists of New South Wales.",
+     "text": "Canary Parrot of the Colonists of New South Wales.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/handbooktobirdso02gou/page/n92/mode/1up",
+   "scans": [
+    "https://archive.org/details/handbooktobirdso02gou/page/n92/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "habitat1",
+   "kind": "quotation",
+   "volume": "gould1865-2",
+   "leaf": 93,
+   "page": "81",
+   "lines": [
+    [
+     93,
+     24
+    ],
+    [
+     93,
+     24
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 93,
+     "page": "81",
+     "text_layer": "Betcherrygah of the Natives of the Liverpool Plains.",
+     "text": "Betcherrygah of the Natives of the Liverpool Plains.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/handbooktobirdso02gou/page/n92/mode/1up",
+   "scans": [
+    "https://archive.org/details/handbooktobirdso02gou/page/n92/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "look1",
+   "kind": "quotation",
+   "volume": "gould1865-2",
+   "leaf": 93,
+   "page": "81",
+   "lines": [
+    [
+     93,
+     27
+    ],
+    [
+     93,
+     32
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 93,
+     "page": "81",
+     "text_layer": "Among the numerous members of the Psit/acide imhabiting Australia, this lovely little bird is preeminent both for beauty of plumage and elegance of form, which, together with its extreme cheerfulness of disposition and sprightliness of manner, render it an especial favourite with all who have had an opportunity of seeing it alive",
+     "text": "Among the numerous members of the Psittacidæ inhabiting Australia, this lovely little bird is preeminent both for beauty of plumage and elegance of form, which, together with its extreme cheerfulness of disposition and sprightliness of manner, render it an especial favourite with all who have had an opportunity of seeing it alive",
+     "differences": [
+      {
+       "text_layer": "Psit/acide",
+       "scan": "Psittacidæ"
+      },
+      {
+       "text_layer": "imhabiting",
+       "scan": "inhabiting"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/handbooktobirdso02gou/page/n92/mode/1up",
+   "scans": [
+    "https://archive.org/details/handbooktobirdso02gou/page/n92/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": true
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 2 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "habitat2",
+   "kind": "quotation",
+   "volume": "gould1865-2",
+   "leaf": 94,
+   "page": "82",
+   "lines": [
+    [
+     94,
+     3
+    ],
+    [
+     94,
+     7
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 94,
+     "page": "82",
+     "text_layer": "In all probability it is generally dispersed over the central parts of Australia; in the whole of the southern portion it is migratory, appearing in large flocks in spring, when the grassseeds are plentiful, and retirmg again after the breedingseason is over to more northern latitudes.",
+     "text": "In all probability it is generally dispersed over the central parts of Australia; in the whole of the southern portion it is migratory, appearing in large flocks in spring, when the grass-seeds are plentiful, and retiring again after the breeding-season is over to more northern latitudes.",
+     "differences": [
+      {
+       "text_layer": "grassseeds",
+       "scan": "grass-seeds"
+      },
+      {
+       "text_layer": "retirmg",
+       "scan": "retiring"
+      },
+      {
+       "text_layer": "breedingseason",
+       "scan": "breeding-season"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/handbooktobirdso02gou/page/n93/mode/1up",
+   "scans": [
+    "https://archive.org/details/handbooktobirdso02gou/page/n93/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 3 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "nest1",
+   "kind": "quotation",
+   "volume": "gould1865-2",
+   "leaf": 94,
+   "page": "82",
+   "lines": [
+    [
+     94,
+     8
+    ],
+    [
+     94,
+     13
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 94,
+     "page": "82",
+     "text_layer": "On arriving at Brezi, to the north of the Liverpool Plains, in the beginning of December, I found myself surrounded by numbers, breeding in all the hollow spouts of the large Hucalypti bordering the Mokai; and on crossing the plains between that river and the Peel, in the direction of the Turi Mountain, Isaw them in flocks of thousands.",
+     "text": "On arriving at Brezi, to the north of the Liverpool Plains, in the beginning of December, I found myself surrounded by numbers, breeding in all the hollow spouts of the large Eucalypti bordering the Mokai; and on crossing the plains between that river and the Peel, in the direction of the Turi Mountain, I saw them in flocks of thousands.",
+     "differences": [
+      {
+       "text_layer": "Hucalypti",
+       "scan": "Eucalypti"
+      },
+      {
+       "text_layer": "Isaw them",
+       "scan": "I saw them"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/handbooktobirdso02gou/page/n93/mode/1up",
+   "scans": [
+    "https://archive.org/details/handbooktobirdso02gou/page/n93/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 2 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "habits1",
+   "kind": "quotation",
+   "volume": "gould1865-2",
+   "leaf": 94,
+   "page": "82",
+   "lines": [
+    [
+     94,
+     13
+    ],
+    [
+     94,
+     15
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 94,
+     "page": "82",
+     "text_layer": "Their flight is remarkably straight and rapid, and is generally accompanied by a screeching noise.",
+     "text": "Their flight is remarkably straight and rapid, and is generally accompanied by a screeching noise.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/handbooktobirdso02gou/page/n93/mode/1up",
+   "scans": [
+    "https://archive.org/details/handbooktobirdso02gou/page/n93/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "habits2",
+   "kind": "quotation",
+   "volume": "gould1865-2",
+   "leaf": 94,
+   "page": "82",
+   "lines": [
+    [
+     94,
+     15
+    ],
+    [
+     94,
+     17
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 94,
+     "page": "82",
+     "text_layer": "During the heat of the day, when flocks of them are sitting motionless among the leaves of the gum-trees, they are with difficulty detected.",
+     "text": "During the heat of the day, when flocks of them are sitting motionless among the leaves of the gum-trees, they are with difficulty detected.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/handbooktobirdso02gou/page/n93/mode/1up",
+   "scans": [
+    "https://archive.org/details/handbooktobirdso02gou/page/n93/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "nest2",
+   "kind": "quotation",
+   "volume": "gould1865-2",
+   "leaf": 94,
+   "page": "82",
+   "lines": [
+    [
+     94,
+     18
+    ],
+    [
+     94,
+     20
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 94,
+     "page": "82",
+     "text_layer": "The breeding-season is at its height in December, and by the end of the month the young are generally capable of providing for themselves.",
+     "text": "The breeding-season is at its height in December, and by the end of the month the young are generally capable of providing for themselves.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/handbooktobirdso02gou/page/n93/mode/1up",
+   "scans": [
+    "https://archive.org/details/handbooktobirdso02gou/page/n93/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "nest3",
+   "kind": "quotation",
+   "volume": "gould1865-2",
+   "leaf": 94,
+   "page": "82",
+   "lines": [
+    [
+     94,
+     20
+    ],
+    [
+     94,
+     23
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 94,
+     "page": "82",
+     "text_layer": "The eggs are three or four in number, pure white, nine lines long by seven lines in diameter, and are deposited in the holes and spouts of the gum-trees without any nests.",
+     "text": "The eggs are three or four in number, pure white, nine lines long by seven lines in diameter, and are deposited in the holes and spouts of the gum-trees without any nests.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/handbooktobirdso02gou/page/n93/mode/1up",
+   "scans": [
+    "https://archive.org/details/handbooktobirdso02gou/page/n93/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "habits3",
+   "kind": "quotation",
+   "volume": "gould1865-2",
+   "leaf": 94,
+   "page": "82",
+   "lines": [
+    [
+     94,
+     24
+    ],
+    [
+     94,
+     27
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 94,
+     "page": "82",
+     "text_layer": "As cage-birds they are as interesting as can possibly be imagined; for, independently of their highly ornamental appearance, they are constantly coquetting, squabbling, and assuming every variety of graceful position.",
+     "text": "As cage-birds they are as interesting as can possibly be imagined; for, independently of their highly ornamental appearance, they are constantly coquetting, squabbling, and assuming every variety of graceful position.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/handbooktobirdso02gou/page/n93/mode/1up",
+   "scans": [
+    "https://archive.org/details/handbooktobirdso02gou/page/n93/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "voice1",
+   "kind": "quotation",
+   "volume": "gould1865-2",
+   "leaf": 94,
+   "page": "82",
+   "lines": [
+    [
+     94,
+     27
+    ],
+    [
+     94,
+     34
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 94,
+     "page": "82",
+     "text_layer": "Their inward song, which cannot well be described, is unceasingly warbled forth from morn to eve, and is even continued throughout the night if they are placed in a room where an animated conversation is carried on; indeed I am unacquainted with any Australian species which has been brought to England, that has contributed so much to the pleasure of those who keep living birds.",
+     "text": "Their inward song, which cannot well be described, is unceasingly warbled forth from morn to eve, and is even continued throughout the night if they are placed in a room where an animated conversation is carried on; indeed I am unacquainted with any Australian species which has been brought to England, that has contributed so much to the pleasure of those who keep living birds.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/handbooktobirdso02gou/page/n93/mode/1up",
+   "scans": [
+    "https://archive.org/details/handbooktobirdso02gou/page/n93/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "habits4",
+   "kind": "quotation",
+   "volume": "gould1865-2",
+   "leaf": 94,
+   "page": "82",
+   "lines": [
+    [
+     94,
+     34
+    ],
+    [
+     94,
+     35
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 94,
+     "page": "82",
+     "text_layer": "I believe I was one of the first who introduced living examples to this country",
+     "text": "I believe I was one of the first who introduced living examples to this country",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/handbooktobirdso02gou/page/n93/mode/1up",
+   "scans": [
+    "https://archive.org/details/handbooktobirdso02gou/page/n93/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": true
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "range3",
+   "kind": "quotation",
+   "volume": "gould1865-2",
+   "leaf": 95,
+   "page": "83",
+   "lines": [
+    [
+     95,
+     1
+    ],
+    [
+     95,
+     5
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 95,
+     "page": "83",
+     "text_layer": "Since that period nearly every ship coming direct from the southern parts of Australia has added to the numbers of this bird in England; and I have more than once seen two thousand at a time in a small room at a dealer’s in Wapping.",
+     "text": "Since that period nearly every ship coming direct from the southern parts of Australia has added to the numbers of this bird in England; and I have more than once seen two thousand at a time in a small room at a dealer’s in Wapping.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/handbooktobirdso02gou/page/n94/mode/1up",
+   "scans": [
+    "https://archive.org/details/handbooktobirdso02gou/page/n94/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "food2",
+   "kind": "quotation",
+   "volume": "gould1865-2",
+   "leaf": 95,
+   "page": "83",
+   "lines": [
+    [
+     95,
+     10
+    ],
+    [
+     95,
+     12
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 95,
+     "page": "83",
+     "text_layer": "In a state of nature they feed exclusively upon grass-seeds, with which their crops are always found crammed: in confinement they thrive equally well upon canary seed.",
+     "text": "In a state of nature they feed exclusively upon grass-seeds, with which their crops are always found crammed: in confinement they thrive equally well upon canary seed.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/handbooktobirdso02gou/page/n94/mode/1up",
+   "scans": [
+    "https://archive.org/details/handbooktobirdso02gou/page/n94/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "look2",
+   "kind": "quotation",
+   "volume": "gould1865-2",
+   "leaf": 95,
+   "page": "83",
+   "lines": [
+    [
+     95,
+     23
+    ],
+    [
+     95,
+     25
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 95,
+     "page": "83",
+     "text_layer": "face and throat yellow, ornamented on each cheek with a patch of rich blue, below which are three circular drops or spots of bluish black",
+     "text": "face and throat yellow, ornamented on each cheek with a patch of rich blue, below which are three circular drops or spots of bluish black",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/handbooktobirdso02gou/page/n94/mode/1up",
+   "scans": [
+    "https://archive.org/details/handbooktobirdso02gou/page/n94/mode/1up"
+   ],
+   "cut": {
+    "start": true,
+    "end": true
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  }
+ ],
+ "page": {
+  "new_layout": {
+   "all": {
+    "items": [
+     "range1",
+     "habitat1",
+     "look1",
+     "habitat2",
+     "nest1",
+     "habits1",
+     "habits2",
+     "nest2",
+     "nest3",
+     "habits3",
+     "voice1",
+     "habits4",
+     "range3",
+     "food2",
+     "look2"
+    ]
+   }
+  }
+ },
+ "left_out": [],
+ "dropped": [
+  {
+   "item": "name1",
+   "leaf": 93,
+   "parts": [
+    "Hist., vol. 1. p. 179, pl. 26."
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "name2",
+   "leaf": 93,
+   "parts": [
+    [
+     "Melopsittacus undulatus, Gould,",
+     "v. pl. 44."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "range2",
+   "leaf": 93,
+   "parts": [
+    [
+     "Among the numerous",
+     "dis- VOL."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "food1",
+   "leaf": 95,
+   "parts": [
+    [
+     "The bird has",
+     "suited to it."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  }
+ ],
+ "uses": [
+  "range1",
+  "habitat1",
+  "look1",
+  "habitat2",
+  "nest1",
+  "habits1",
+  "habits2",
+  "nest2",
+  "nest3",
+  "habits3",
+  "voice1",
+  "habits4",
+  "range3",
+  "food2",
+  "look2"
+ ]
+}

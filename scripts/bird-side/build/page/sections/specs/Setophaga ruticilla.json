@@ -1,0 +1,842 @@
+{
+ "bird": "Setophaga ruticilla",
+ "slug": "american-redstart",
+ "name": "American Redstart",
+ "sources": {
+  "wikipedia": "American_redstart",
+  "wikidata": "Q922772"
+ },
+ "why": [
+  "Both sources turn on the bright tail: the article has the bird fanning it and flashing its colours at insects, and the 1903 book lists “Fire-tail” and “Live Coals” among its names. So the lead is the tail. The page has no picture, and the lead carries a ruler of the whole bird against its tail.",
+  "The article gives weights for both sexes in two seasons, two heights above the sea and two ages; each set stands on a ruler. The book’s two measures stand under Size, beside Wikipedia’s wingspan. The map is the 1903 book’s; the life span stands with Conservation."
+ ],
+ "parts": [
+  {
+   "part": "lead",
+   "title": "The flashing tail",
+   "tiles": [
+    {
+     "line": {
+      "id": "lead1",
+      "say": "It often holds its tail partly spread, like a fan. It has been seen to flash the tail’s orange and yellow off and on, to startle insects and chase them out of the undergrowth.",
+      "on": [
+       "wp:Feeding/p1/s4",
+       "wp:Feeding/p1/s5"
+      ]
+     },
+     "big": true
+    },
+    {
+     "line": {
+      "id": "lead2",
+      "say": "A breeding male is jet black above, with big orange-red patches on wings and tail. Females and young birds have yellow where he has orange.",
+      "on": [
+       "wp:Description/p1/s7",
+       "wp:Description/p1/s10"
+      ]
+     }
+    },
+    {
+     "ruler": {
+      "rows": [
+       {
+        "label": "Its whole length",
+        "stat": {
+         "id": "len",
+         "fig": "11–14",
+         "unit": "cm",
+         "as": "11 to 14 cm",
+         "on": [
+          "wp:Description/p1/s2"
+         ]
+        }
+       },
+       {
+        "label": "Its tail",
+        "stat": {
+         "id": "tail",
+         "fig": "4.9–5.8",
+         "unit": "cm",
+         "as": "4.9 to 5.8 cm",
+         "on": [
+          "wp:Description/p1/s6"
+         ]
+        },
+        "other": true
+       }
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "lead4",
+      "say": "At mating time, a 1903 book says, the redstart shines among the birds that throng the woodland.",
+      "on": [
+       "habitat1"
+      ]
+     },
+     "more": {
+      "id": "lead4q",
+      "quote": "habitat1",
+      "from": "his transparent beauty flashes",
+      "to": "foliage of the trees."
+     }
+    }
+   ]
+  },
+  {
+   "part": "size",
+   "title": "Size and look",
+   "tiles": [
+    {
+     "figs": [
+      {
+       "kicker": "Wings spread",
+       "stat": {
+        "id": "span",
+        "fig": "16–23",
+        "unit": "cm",
+        "as": "16 to 23 cm",
+        "on": [
+         "wp:Description/p1/s2"
+        ]
+       },
+       "also": {
+        "label": "A 1903 book:",
+        "stat": {
+         "id": "ext-book",
+         "number": "ext"
+        }
+       }
+      },
+      {
+       "kicker": "Length in a 1903 book",
+       "stat": {
+        "id": "len-book",
+        "number": "len"
+       }
+      }
+     ]
+    },
+    {
+     "ruler": {
+      "rows": [
+       {
+        "label": "A male in summer, on average",
+        "stat": {
+         "id": "w-ms",
+         "fig": "8.6",
+         "unit": "g",
+         "as": "8.6 g",
+         "on": [
+          "wp:Description/p1/s5"
+         ]
+        }
+       },
+       {
+        "label": "A male in winter, on average",
+        "stat": {
+         "id": "w-mw",
+         "fig": "7.2",
+         "unit": "g",
+         "as": "7.2 g",
+         "on": [
+          "wp:Description/p1/s5"
+         ]
+        }
+       },
+       {
+        "label": "A female in summer, on average",
+        "stat": {
+         "id": "w-fs",
+         "fig": "8.7",
+         "unit": "g",
+         "as": "8.7 g",
+         "on": [
+          "wp:Description/p1/s5"
+         ]
+        },
+        "other": true
+       },
+       {
+        "label": "A female in winter, on average",
+        "stat": {
+         "id": "w-fw",
+         "fig": "6.9",
+         "unit": "g",
+         "as": "6.9 g",
+         "on": [
+          "wp:Description/p1/s5"
+         ]
+        },
+        "other": true
+       }
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "look1",
+      "say": "A 1903 book paints the grown male: lustrous blue-black with white belly and flanks, and “rich flame-color” on his sides and the lining of his wings. The side feathers of his tail are orange for half their length or more.",
+      "on": [
+       "male"
+      ]
+     },
+     "more": {
+      "id": "look1b",
+      "say": "The female, by the same book: olive above, white below, yellow where the male is orange; rather smaller.",
+      "on": [
+       "female"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "habitat",
+   "tiles": [
+    {
+     "line": {
+      "id": "hab1",
+      "say": "When it breeds it lives at forest edges, in second growth and in open-canopy forests, mostly deciduous ones. Its breeding places are often near water.",
+      "on": [
+       "wp:Distribution_and_habitat/p1/s4",
+       "wp:Breeding/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "hab2",
+      "say": "In winter, in South and Central America, almost any woody place may hold it, but it tends to avoid farmland without forest.",
+      "on": [
+       "wp:Distribution_and_habitat/p1/s7"
+      ]
+     }
+    },
+    {
+     "ruler": {
+      "rows": [
+       {
+        "label": "How high: South America",
+        "stat": {
+         "id": "elev-sa",
+         "fig": "3,000",
+         "unit": "m",
+         "as": "up to 3,000 m",
+         "on": [
+          "wp:Distribution_and_habitat/p1/s9"
+         ],
+         "q": "up to"
+        }
+       },
+       {
+        "label": "How high: Jamaica, only up to",
+        "stat": {
+         "id": "elev-jam",
+         "fig": "1,500",
+         "unit": "m",
+         "as": "1,500 m",
+         "on": [
+          "wp:Distribution_and_habitat/p1/s9"
+         ]
+        },
+        "other": true
+       }
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "food",
+   "tiles": [
+    {
+     "tiles": [
+      {
+       "icon": "delapouite/fly",
+       "word": {
+        "id": "eat1",
+        "wpw": "wp:Feeding/p1/s7",
+        "from": "flies"
+       }
+      },
+      {
+       "icon": "delapouite/caterpillar",
+       "word": {
+        "id": "eat2",
+        "wpw": "wp:Feeding/p1/s7",
+        "from": "caterpillars"
+       }
+      }
+     ]
+    },
+    {
+     "line": {
+      "id": "food1",
+      "say": "Insects are almost its only food. It usually catches them by flycatching, and it is also known to pick them off leaves.",
+      "on": [
+       "wp:Feeding/p1/s1",
+       "wp:Feeding/p1/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "food2",
+      "say": "Largely it eats beetles, flies, aphids, moths, small wasps, stoneflies, caterpillars, spiders, leafhoppers and planthoppers.",
+      "on": [
+       "wp:Feeding/p1/s7"
+      ]
+     },
+     "more": {
+      "id": "food2b",
+      "say": "It takes few seeds and berries; magnolia, barberry and serviceberry are the plants they most often come from.",
+      "on": [
+       "wp:Feeding/p1/s8"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "nesting",
+   "tiles": [
+    {
+     "figs": [
+      {
+       "kicker": "Eggs in a clutch",
+       "stat": {
+        "id": "clutch",
+        "fig": "2–5",
+        "unit": "eggs",
+        "as": "2–5 eggs",
+        "on": [
+         "wp:Breeding/p1/s2"
+        ]
+       },
+       "also": {
+        "label": "A 1903 book says:",
+        "stat": {
+         "id": "clutch-book",
+         "word": "eggs"
+        }
+       }
+      },
+      {
+       "kicker": "Days the female sits on the eggs",
+       "stat": {
+        "id": "incub",
+        "fig": "10–13",
+        "unit": "days",
+        "as": "10 to 13 days",
+        "on": [
+         "wp:Breeding/p1/s3"
+        ]
+       }
+      },
+      {
+       "kicker": "Days the young spend in the nest",
+       "stat": {
+        "id": "fledge",
+        "fig": "9",
+        "unit": "days",
+        "as": "9 days",
+        "on": [
+         "wp:Breeding/p1/s4"
+        ]
+       }
+      }
+     ]
+    },
+    {
+     "line": {
+      "id": "eggs1",
+      "say": "A 1903 book says its eggs cannot be told from other warblers’ eggs.",
+      "on": [
+       "nest1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nest1",
+      "say": "The nest is a neat cup, low down in a bush.",
+      "on": [
+       "wp:Breeding/p1/s2"
+      ]
+     },
+     "more": {
+      "id": "nest1b",
+      "say": "A 1903 book: a neat, compact nest in the fork of a shrub or sapling, not far up.",
+      "on": [
+       "nest1"
+      ]
+     }
+    },
+    {
+     "card": {
+      "id": "card-nest",
+      "card": "nest"
+     },
+     "label": "On the game card, the nest is:"
+    }
+   ]
+  },
+  {
+   "part": "behaviour",
+   "title": "Behaviour and voice",
+   "tiles": [
+    {
+     "line": {
+      "id": "voice1",
+      "say": "Its song is a run of musical notes that sound like “see”. The call: a soft “chip”.",
+      "on": [
+       "wp:Description/p1/s13",
+       "wp:Description/p1/s14"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "terr1",
+      "say": "Males are always very territorial. The better males hold the best places, such as moist mangroves; lesser males hold second-rate places such as dry scrub forest.",
+      "on": [
+       "wp:Breeding/p2/s4"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "range",
+   "map": {
+    "fills": [
+     {
+      "area": [
+       "su-USB",
+       "CAN"
+      ],
+      "kind": "breeds",
+      "word": {
+       "id": "map3",
+       "word": "voice1",
+       "from": "Breeds in much of its U. S., and all of its British American range",
+       "to": "Breeds in much of its U. S., and all of its British American range"
+      }
+     },
+     {
+      "area": [
+       "sub-caribbean",
+       "MEX",
+       "sub-central-america",
+       "con-south-america"
+      ],
+      "kind": "winters",
+      "word": {
+       "id": "map2",
+       "word": "voice1",
+       "from": "winters in the West Indies",
+       "to": "S. Am."
+      }
+     }
+    ],
+    "not_drawn": [
+     {
+      "word": {
+       "id": "nd1",
+       "word": "range1",
+       "from": "but chiefly Eastern",
+       "to": "but chiefly Eastern"
+      },
+      "why": "a side of the continent, told by a direction; no area of the map’s set has that name"
+     },
+     {
+      "word": {
+       "id": "nd2",
+       "word": "range1",
+       "from": "W. to the Great Basin regularly",
+       "to": "W. to the Great Basin regularly"
+      },
+      "why": "a limit (“W. to”): how far west it goes regularly; and no area of the map’s set is named the Great Basin"
+     },
+     {
+      "word": {
+       "id": "nd3",
+       "word": "range1",
+       "from": "casually to Upper and Lower California",
+       "to": "casually to Upper and Lower California"
+      },
+      "why": "the book has it reach there only casually, not regularly: a limit of its range (“to”), not a place where it lives"
+     },
+     {
+      "word": {
+       "id": "nd4",
+       "word": "voice1",
+       "from": "abundantly from the Northern States northward",
+       "to": "abundantly from the Northern States northward"
+      },
+      "why": "a direction (“northward”) from a part of the United States that is no area of the map’s set"
+     }
+    ]
+   },
+   "which": {
+    "id": "which",
+    "say": "The main part of the United States and Canada are each filled whole, though the book has the bird breed in “much” of its United States range only; Canada stands for the book’s “British American” range. The Caribbean stands for its “West Indies”.",
+    "on": [
+     "range1",
+     "voice1"
+    ]
+   },
+   "map_note": {
+    "text": "A 1903 book’s words fill this map. Canada and the main part of the United States are filled whole, for the book’s words on where the bird breeds; its “Temperate N. Am.” adds no fill beside them. The first line below names only the south of Canada and the east of the United States. Of South America, also filled whole, the second line names only the north.",
+    "of": [
+     "map3",
+     "map2",
+     "nd1",
+     "rng1",
+     "rng2"
+    ]
+   },
+   "tiles": [
+    {
+     "line": {
+      "id": "rng1",
+      "say": "Its breeding range lies in North America: the south of Canada and the east of the United States.",
+      "on": [
+       "wp:Distribution_and_habitat/p1/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "rng2",
+      "say": "It migrates, and winters in the West Indies, Central America and the north of South America. Very rarely one strays to western Europe.",
+      "on": [
+       "wp:Distribution_and_habitat/p1/s3"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "conservation",
+   "title": "Conservation and life span",
+   "tiles": [
+    {
+     "status": {
+      "id": "status",
+      "wd": "P141"
+     }
+    },
+    {
+     "line": {
+      "id": "con1",
+      "say": "Perhaps less common than it once was, it still seems to be among the most stable and plentiful New World warblers.",
+      "on": [
+       "wp:Distribution_and_habitat/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "con2",
+      "say": "It is often found among shade-grown coffee, and coffee farms gain from redstarts and from other “coffee birds”. That has encouraged the farmers to work shade trees and nearby forest patches into their farming, as more habitat for the birds.",
+      "on": [
+       "wp:Distribution_and_habitat/p1/s8",
+       "wp:Conservation/p1/s2"
+      ]
+     },
+     "more": {
+      "id": "con2b",
+      "say": "Keeping natural habitat, where the bird winters and where it breeds, would still be the most effective way to protect it.",
+      "on": [
+       "wp:Conservation/p1/s4"
+      ]
+     }
+    },
+    {
+     "ruler": {
+      "rows": [
+       {
+        "label": "The oldest banded redstart known",
+        "stat": {
+         "id": "age-max",
+         "fig": "10",
+         "unit": "years",
+         "as": "over 10 years",
+         "on": [
+          "wp:Mortality/p1/s1"
+         ],
+         "q": "over"
+        }
+       },
+       {
+        "label": "Other adults, known to live",
+        "stat": {
+         "id": "age-other",
+         "fig": "5",
+         "unit": "years",
+         "as": "around 5 years",
+         "on": [
+          "wp:Mortality/p1/s2"
+         ],
+         "q": "about"
+        },
+        "other": true
+       }
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "fun",
+   "facts": [
+    {
+     "head": {
+      "id": "ff1",
+      "say": "The male’s orange is a mix. He has one red pigment and two yellow ones, and together they make orange. The female has only the yellow ones.",
+      "on": [
+       "wp:Description/p1/s11"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff2",
+      "say": "A 1903 book reasons that the male does not get his “full-dress suit” until his third year: the spring migration includes males still patched irregularly with black.",
+      "on": [
+       "moult"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff3",
+      "say": "American black bears are among its common predators on the ground, with domestic cats, fox snakes, eastern chipmunks and red squirrels.",
+      "on": [
+       "wp:Mortality/p1/s6",
+       "wp:Mortality/p1/s3"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "names",
+   "tiles": [
+    {
+     "line": {
+      "id": "nam1",
+      "say": "A 1903 book explains the name: “redstart” is corrupted from “rothstert”, red-tail.",
+      "on": [
+       "H:s"
+      ]
+     },
+     "more": {
+      "id": "nam1b",
+      "say": "Wikipedia’s article says the name points to the red tail of the male; “start” is an old word that means tail.",
+      "on": [
+       "wp:Taxonomy/p4/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam2",
+      "say": "The book’s other names for it are Little Oriole, Fire-tail and “Live Coals”.",
+      "on": [
+       "H:s"
+      ]
+     }
+    }
+   ]
+  }
+ ],
+ "status_read": [],
+ "candidates": [
+  {
+   "say": "Mostly a redstart keeps to one mate, but around a quarter of the males hold several territories and have several mates.",
+   "on": [
+    "wp:Breeding/p2/s1"
+   ],
+   "why": "cut for length; the line on the fight for the best places is worth more to a child"
+  },
+  {
+   "say": "Linnaeus described it in 1758, in his Systema Naturae, as Motacilla ruticilla.",
+   "on": [
+    "wp:Taxonomy/p1/s1"
+   ],
+   "why": "cut for length; Its names keeps to the story of the word “redstart” and the book’s other names"
+  },
+  {
+   "say": "Once out of the nest, the young may stay with one parent for as long as 3 weeks.",
+   "on": [
+    "wp:Breeding/p1/s4"
+   ],
+   "why": "cut for length; Nesting has its three figures and the book’s nest"
+  },
+  {
+   "say": "Even in a pair, a large share of the young, at most 40%, have another father than the pair’s male.",
+   "on": [
+    "wp:Breeding/p2/s2"
+   ],
+   "why": "hard to tell a child of ten in one line"
+  },
+  {
+   "say": "A male can breed in his first season, while he still wears female-like plumage, but under half such males do so with success; most first-year females succeed.",
+   "on": [
+    "wp:Breeding/p1/s5",
+    "wp:Breeding/p1/s6"
+   ],
+   "why": "the 1903 book’s late “full-dress suit” is the fun fact; the two sources date the full plumage differently (see the doubts)"
+  },
+  {
+   "say": "How strong a male’s colour is foretells how well he holds a winter territory in the Caribbean.",
+   "on": [
+    "wp:Breeding/p2/s3"
+   ],
+   "why": "a long sentence of three claims; one line on territories stands"
+  },
+  {
+   "say": "Wikidata gives a mass of 1.33 gram, marked as a birth weight.",
+   "on": [
+    "wd:P2067"
+   ],
+   "why": "the item does not say whether an egg or a hatchling was weighed; the adult weights are Wikipedia’s"
+  },
+  {
+   "say": "Wikidata calls it diurnal.",
+   "on": [
+    "wd:P9566"
+   ],
+   "why": "the statement’s source is an item without a readable name, and the article says nothing of it"
+  },
+  {
+   "say": "Twice a hybrid with the magnolia warbler has been recorded, once in Ohio and once in Quebec; both times the redstart was the father.",
+   "on": [
+    "wp:Hybridization/p1/s1",
+    "wp:Hybridization/p1/s2"
+   ],
+   "why": "three fun facts stand; a rare hybrid needs explaining"
+  },
+  {
+   "say": "A rather long tail adds to its length, and it is among the lightest of its family.",
+   "on": [
+    "wp:Description/p1/s3"
+   ],
+   "why": "the lead’s ruler already sets the tail against the whole bird"
+  },
+  {
+   "say": "The article also gives the wing chord, the bill and the tarsus.",
+   "on": [
+    "wp:Description/p1/s6"
+   ],
+   "why": "measures of a bird in the hand; only the tail’s is shown, for the lead"
+  },
+  {
+   "say": "It is a flexible feeder that takes its chances, and often feeds beside other warblers, low or halfway up in trees and shrubs.",
+   "on": [
+    "wp:Feeding/p1/s6",
+    "wp:Distribution_and_habitat/p1/s5"
+   ],
+   "why": "cut for length"
+  },
+  {
+   "say": "On migration it uses many kinds of places, shrubby ones among them.",
+   "on": [
+    "wp:Distribution_and_habitat/p1/s6"
+   ],
+   "why": "cut for length"
+  },
+  {
+   "say": "Whether shade coffee farms can stand in for natural habitat, the data do not yet show.",
+   "on": [
+    "wp:Conservation/p1/s3"
+   ],
+   "why": "cut for length; the line on keeping natural habitat says what matters most"
+  },
+  {
+   "say": "Few birds get beyond the earliest part of life. Jays, ravens, owls, grackles and hawks are among the predators from the air.",
+   "on": [
+    "wp:Mortality/p1/s3",
+    "wp:Mortality/p1/s8"
+   ],
+   "why": "one line on predators stands among the fun facts"
+  },
+  {
+   "say": "A 1903 book gives the eggs as “averaging 0.65 × 0.50”.",
+   "on": [
+    "nest1"
+   ],
+   "why": "the book names no unit there, and the page does not guess one"
+  },
+  {
+   "say": "A 1903 book: the young male is like the female, but browner above, with a quite black tail and brighter yellow sides.",
+   "on": [
+    "young"
+   ],
+   "why": "cut for length; the fun fact tells of the male’s late full dress"
+  },
+  {
+   "say": "The 1903 book gives ruticilla as Latin for red-tail, with rutilus, reddish. The article calls the word Neo-Latin, made of rutilus, “red”, and a diminutive ending.",
+   "on": [
+    "H:s",
+    "wp:Taxonomy/p3/s1"
+   ],
+   "why": "two readings of one word that differ a little; the page keeps to the English name"
+  },
+  {
+   "say": "Setophaga, the name of its genus, is made of Ancient Greek words for “moth” and “eater”.",
+   "on": [
+    "wp:Taxonomy/p2/s1"
+   ],
+   "why": "cut for length"
+  },
+  {
+   "say": "The bird is one of the New World warblers, and only a distant relative of the Old World’s common redstart.",
+   "on": [
+    "wp:lead/p1/s1",
+    "wp:lead/p1/s2"
+   ],
+   "why": "cut for length; Conservation names it among the New World warblers"
+  },
+  {
+   "say": "A 1903 book has it go west regularly to the Great Basin, and casually to Upper and Lower California.",
+   "on": [
+    "range1"
+   ],
+   "why": "these words stand in the box “About this map”, among those not drawn"
+  },
+  {
+   "say": "A 1903 book has it breeding in much of its United States range and in all of its “British American” range, abundantly from the Northern States northward.",
+   "on": [
+    "voice1"
+   ],
+   "why": "read true as a line under the map; taken off when the legend came to quote these very words of the book, and the line under the legend says them plainly"
+  }
+ ],
+ "not_found": [],
+ "doubts": [
+  "The length: Wikipedia has 11 to 14 cm; the 1903 book’s 5.00–5.50 inches (12.7–14.0 cm) is the male’s by the packet’s label and lies inside it. Wikipedia’s stands on the lead’s ruler, the book’s as a figure under Size and look. The name over the book’s figure does not say “male”: the passage a reader is given holds the figure alone. The female, the book says, is rather smaller (in the small line on her look).",
+  "The wingspan: Wikipedia has 16 to 23 cm, the 1903 book’s “extent” 7.50–8.00 inches (19.1–20.3 cm) lies inside it; both are shown. The card prints 20.",
+  "The clutch: Wikipedia has 2–5 eggs, the 1903 book “eggs 3–5”. Both are shown, the book’s under the figure in its own words.",
+  "The book’s egg measure (“averaging 0.65 × 0.50”) names no unit; it is not shown as a figure and not turned into metric. It stays among the candidates.",
+  "The full plumage of the male: the 1903 book reasons that he gets it only in his third year; the article has first-year males keeping a female-like plumage until year 2. The two do not plainly agree. The book’s stands among the fun facts as the book’s reasoning; the article’s sentence is among the candidates.",
+  "The weights of the female: the sentence gives the male’s two averages with their seasons and then says the females fall even further, from one average to another, without naming the seasons again. The rows are named “in summer” and “in winter” after the male’s; the sentence before it says birds weigh less in winter.",
+  "The height in Jamaica: the sentence’s “up to” stands before the South American figure and its “only” before Jamaica’s; the row’s name carries both (a reader doubted the row without “up to”).",
+  "The map, a ruling (7 Dec 2026, the table’s row “Temperate N. Am.”): the ruling draws the book’s “Temperate N. Am.” as Canada and the main part of the United States. Both lands are filled on this map, under “Breeds”, for other words of the book (the next note), and a land is filled once; so these words have no fill of their own. Its history: a first build drew them as the two lands under “Lives”, with the ruling alone as the fill’s ground; the second reader passed both areas in round 601 and doubted the ground in rounds 601 and 602 (the ruling is not among a reader’s grounds), and the fill gave way to the fill for the book’s words on breeding. Until the second pass the page listed the words as not drawn, with the reason that no area of the set has that name, and said that no fill rests on them, which was at odds with the ruling’s table. They no longer stand in the list of words not drawn; the line under the map says that they add no fill beside the two lands, and rests for them on the book’s passage (through “but chiefly Eastern”, the words that follow them there).",
+  "The map, breeding lands: the same two lands are filled under “Breeds” for other words of the book, by the rule of names: “Breeds in much of its U. S., and all of its British American range”. The United States are drawn as their main part and filled whole though the book says “much”; Canada is filled for “British American”, taken as an older name of the same land. The packet does not say which land of today that name means; the second reader took it for British North America, in essence today’s Canada, and passed both areas in round 603.",
+  "The map: “but chiefly Eastern”, “W. to the Great Basin regularly”, “casually to Upper and Lower California” and “abundantly from the Northern States northward” are not drawn (a direction; a limit and a name no area has; a limit reached only casually; a direction). The set has California and the two states of Baja California, but the book gives them only as casual; California is inside the fill of the United States all the same, and Baja California inside the winter fill of Mexico.",
+  "The map, winter: the book’s “winters in the West Indies, Mexico, and Cent. and S. Am.” fills the set’s Caribbean (for the West Indies), Mexico, Central America (which in the set holds Mexico too) and the continent of South America, each whole, by the rule of names. The article has the bird wintering in the north of South America only; the line under the map says so. None of these lands is far from the lands the article names, so the ruling on a far land named by an old book alone does not come in.",
+  "The map and note 5 of the rulings (a part that the set lacks): the article’s sentences name only parts, the south of Canada, the east of the United States and the north of South America. Each of these lands is filled whole already for the book’s words, with the same word of the legend, so no place is added from a sentence, and the line under the map names the parts.",
+  "Other lands the article names are not places for the map: western Europe (very rare strays), Jamaica (a height, inside the Caribbean’s fill), Ohio and Quebec (two hybrids).",
+  "“British American” is the 1903 book’s word and stands in quotation marks wherever a line of the page uses it; only the map’s legend sets Canada beside it.",
+  "The book’s heading prints the name with a stress mark (“S. ruticil'la.”); the page does not show it.",
+  "The names: the 1903 book has “redstart” corrupted from “rothstert”, red-tail; the article has “start” as an old word that meant tail. They agree in the meaning; both are shown, each as its source’s.",
+  "S3: no sentence of the article speaks of a Red List status; the status tile shows Wikidata’s alone and status_read is empty.",
+  "Wikidata’s mass of 1.33 gram is marked “birth weight” and is not shown.",
+  "Food pictures: “flies” and “caterpillars”, both pairs read as fitting before; the page asks for no new picture."
+ ]
+}

@@ -1,0 +1,38 @@
+{
+ "book": {
+  "item": "birdsgreatbrita4goul",
+  "server": "ia801507.us.archive.org",
+  "dir": "/13/items/birdsgreatbrita4goul",
+  "work": "gould1873",
+  "volume": "vol. 4",
+  "text_file": "birdsgreatbrita4goul/birdsgreatbrita4goul_djvu.xml",
+  "scandata_file": "birdsgreatbrita4goul/birdsgreatbrita4goul_scandata.xml",
+  "record_file": "birdsgreatbrita4goul/record.json"
+ },
+ "files": {
+  "birdsgreatbrita4goul/birdsgreatbrita4goul_djvu.xml": {
+   "url": "https://ia801507.us.archive.org/13/items/birdsgreatbrita4goul/birdsgreatbrita4goul_djvu.xml",
+   "sha256": "71bb74999282f71270e17252ff1e735bce57fcdfefeb42837dbaa8476d2785f5",
+   "bytes": 11702671,
+   "fetched": "2026-12-07T00:07:18Z",
+   "kind": "text layer",
+   "log": "fetch-log line 7709 of an earlier log; taken from the fetch tool’s cache"
+  },
+  "birdsgreatbrita4goul/birdsgreatbrita4goul_scandata.xml": {
+   "url": "https://ia801507.us.archive.org/13/items/birdsgreatbrita4goul/birdsgreatbrita4goul_scandata.xml",
+   "sha256": "a28c277a9ea8f4c1be1be5caf9ffb5e24e693630508d546e55108e7b130c9937",
+   "bytes": 215119,
+   "fetched": "2026-12-07T00:07:24Z",
+   "kind": "scan data",
+   "log": "fetch-log line 7710 of an earlier log; taken from the fetch tool’s cache"
+  },
+  "birdsgreatbrita4goul/record.json": {
+   "url": "https://archive.org/metadata/birdsgreatbrita4goul",
+   "sha256": "78f556c8c3d8af0913d84735c6805f08acd8c6dc4b81a5bcd0de3e25e8343b06",
+   "bytes": 63734,
+   "fetched": "2026-12-04T17:48:36Z",
+   "kind": "record",
+   "log": "fetch-log line 3999 of an earlier log; taken from the fetch tool’s cache"
+  }
+ }
+}
