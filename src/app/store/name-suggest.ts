@@ -21,7 +21,9 @@ import { removeDiacritics } from './cards-search'
 /**
  * Edits forgiven at each query length. Below four letters a slip is indistinguishable from a different
  * word, so a query that short has to be a whole word of a name exactly: that still finds `emu` on a
- * German site, and the Japanese names the text search cannot find at all, which are often three letters.
+ * German site. It was also what found a Japanese name, which is often three letters, while the text
+ * search read no Japanese letter; the search finds those itself now (cards-search.ts), and the names
+ * are only asked once it has found nothing.
  */
 const allowedEdits = (length: number): number => length < 2 ? -1 : length < 4 ? 0 : length < 7 ? 1 : length < 10 ? 2 : 3
 

@@ -127,7 +127,10 @@ const stripMarkup = (text: string): string => (text || '')
 const OPTIONAL_MARK = /(?=\p{M})[\p{Script=Inherited}\p{Script=Hebrew}\p{Script=Arabic}]/gu
 // What takes no place in a word: the joiners, the soft hyphen, the marks of direction.
 const FORMAT = /\p{Cf}/gu
-const GAP = /[^\p{L}\p{M}\p{N}_]+/gu
+// A gap is whatever is neither a letter, a mark nor a digit, and the apostrophe that Unicode has as a
+// letter (U+02BC): the cards write the apostrophe inside a word as ' or \u2019, which are gaps, and a
+// word that is typed with the letter has to find them.
+const GAP = /(?:[^\p{L}\p{M}\p{N}_]|\u02bc)+/gu
 const GREEK = /[\u0370-\u03ff\u1f00-\u1fff]+/g
 // A text of nothing but the plain Latin letters, the digits and the signs of a keyboard has no accent to
 // lose and no other form: its reading is its small letters with a space for every run of anything else.

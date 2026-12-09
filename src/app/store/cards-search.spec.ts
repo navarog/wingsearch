@@ -142,17 +142,23 @@ describe('the text search in every script', () => {
     })
 
     describe('in Ukrainian, with the site\'s own file', () => {
-        // What is expected is read from the language file: the cards whose name has every part. Three
-        // birds are a Гіла today and one is the Гіла чорновола; a name that a translator adds is found too.
+        // What is expected is read from the language file. Every card whose name has what was typed has to
+        // be listed (`missing`), and no card may be listed that does not hold it as the index reads a card
+        // (`strangers`, by `holds` above). Three birds are a Гіла today, one is the Гіла чорновола and no
+        // text has either word; a name or a text that a translator adds is expected with the others.
         const withName = (...parts: string[]) =>
-            sorted(cardsOf('uk').filter(card => parts.every(part => nameOf(card).toLowerCase().includes(part))).map(card => card.id))
+            sorted(cardsOf('uk').filter(card => parts.every(part => read(nameOf(card)).includes(read(part)))).map(card => card.id))
+        const missing = (found: AppState, ...parts: string[]): number[] =>
+            withName(...parts).filter(id => !resultIds(found).includes(id))
+        const strangers = (found: AppState, query: string): string[] => shown(found).filter(card => !holds(card, query)).map(nameOf)
         const ACORN_WOODPECKER = 'Гіла чорновола'
 
         it('finds the birds whose name starts with a word', () => {
             const found = searchIn('uk', 'Гіла')
 
-            expect(sorted(resultIds(found))).toEqual(withName('гіла'))
-            expect(names(found)).toContain(ACORN_WOODPECKER)
+            expect(missing(found, 'Гіла')).toEqual([])
+            expect(strangers(found, 'Гіла')).toEqual([])
+            expect(names(found).map(read)).toContain(read(ACORN_WOODPECKER))
             expect(resultIds(found).length).toBeGreaterThan(1)
         })
 
@@ -160,8 +166,9 @@ describe('the text search in every script', () => {
             // The word has three о in it. Searched as the Latin letter o it listed 790 cards.
             const found = searchIn('uk', 'чорновола')
 
-            expect(sorted(resultIds(found))).toEqual(withName('чорновола'))
-            expect(names(found)).toContain(ACORN_WOODPECKER)
+            expect(missing(found, 'чорновола')).toEqual([])
+            expect(strangers(found, 'чорновола')).toEqual([])
+            expect(names(found).map(read)).toContain(read(ACORN_WOODPECKER))
             expect(resultIds(found).length).toBeLessThan(10)
             expect(found.suggestionsFor).toBeNull()
         })
@@ -169,7 +176,8 @@ describe('the text search in every script', () => {
         it('finds the birds that have four letters inside a word of their name, and no other', () => {
             const found = searchIn('uk', 'орно')
 
-            expect(sorted(resultIds(found))).toEqual(withName('орно'))
+            expect(missing(found, 'орно')).toEqual([])
+            expect(strangers(found, 'орно')).toEqual([])
             expect(resultIds(found).length).toBeGreaterThan(1)
             expect(found.suggestionsFor).toBeNull()
         })
@@ -178,8 +186,9 @@ describe('the text search in every script', () => {
             ['Гіла чорновола', 'чорновола гіла'].forEach(query => {
                 const found = searchIn('uk', query)
 
-                expect(sorted(resultIds(found))).withContext(query).toEqual(withName('гіла', 'чорновола'))
-                expect(names(found)).withContext(query).toContain(ACORN_WOODPECKER)
+                expect(missing(found, 'Гіла', 'чорновола')).withContext(query).toEqual([])
+                expect(strangers(found, query)).withContext(query).toEqual([])
+                expect(names(found).map(read)).withContext(query).toContain(read(ACORN_WOODPECKER))
                 expect(resultIds(found).length).withContext(query).toBeLessThan(10)
             })
         })
@@ -208,6 +217,25 @@ describe('the text search in every script', () => {
             })
         })
 
+        // The apostrophe inside a Ukrainian word is written ' or \u2019 on the cards, and both are gaps to
+        // the index. It can also be typed as U+02BC, which Unicode has as a letter: read as one, the word
+        // was a word that no card has, and its birds were shown as guessed names.
+        it('finds a name with an apostrophe in it, however the apostrophe is typed', () => {
+            const named = cardsOf('uk').filter(card => /[\u0400-\u04ff]['\u2019\u02bc][\u0400-\u04ff]/.test(nameOf(card)))
+
+            expect(named.length).toBeGreaterThan(0)
+            named.forEach(card => {
+                const word = nameOf(card).trim().split(' ').find(part => /['\u2019\u02bc]/.test(part))
+                const typed = ['\'', '\u2019', '\u02bc'].map(sign => searchIn('uk', word.replace(/['\u2019\u02bc]/g, sign)))
+
+                typed.forEach(found => {
+                    expect(resultIds(found)).withContext(word).toContain(card.id)
+                    expect(resultIds(found)).withContext(word).toEqual(resultIds(typed[0]))
+                    expect(found.suggestionsFor).withContext(word).toBeNull()
+                })
+            })
+        })
+
         it('keeps й and ї the letters they are', () => {
             // A letter of its own in the alphabet is no и or і with a mark left out.
             const bird = cardsOf('uk').find(card => /ї/.test(nameOf(card)))
@@ -223,6 +251,28 @@ describe('the text search in every script', () => {
                 expect(stateIn('uk').search.birdCards.search({ query: 'щщщжжж', field })).toEqual([]))
             expect(resultIds(searchIn('uk', 'щщщжжж'))).toEqual([])
         })
+    })
+
+    // FlexSearch keeps the first score a card has for a string and leaves out what scores under a text's
+    // threshold. A single letter is the end of many words: where a card's text first has it as the end of
+    // a word that stands late, the letter is left out, and is then not noted as the start of a later word
+    // either. So a query of one letter misses a few cards that have a word starting with it (7 of 209 for
+    // the Ukrainian з, 2 of 776 for the English t, when this was written), and lists none without the
+    // letter. English has always done so; it is pinned here, not mended.
+    describe('a query of one letter', () => {
+        const LETTERS: [string, string][] = [['uk', 'з'], ['uk', 'у'], ['uk', 'я'], ['uk', 'м'], ['uk', 'і'], ['en', 't'], ['en', 'e']]
+
+        LETTERS.forEach(([language, letter]) => it(`lists no card without it and nearly every card with it: ${language} ${letter}`, () => {
+            const found = shown(searchIn(language, letter))
+            const listed = new Set(found.map(card => card.id))
+            const without = found.filter(card => ![...NAMES, ...TEXTS].some(field => read(card[field]).includes(letter)))
+            const withIt = cardsOf(language).filter(card => NAMES.some(field => read(card[field]).includes(letter))
+                || TEXTS.some(field => read(card[field]).split(' ').some(word => word.startsWith(letter))))
+
+            expect(without.map(nameOf)).toEqual([])
+            expect(withIt.length).toBeGreaterThan(100)
+            expect(withIt.filter(card => listed.has(card.id)).length).toBeGreaterThanOrEqual(Math.floor(withIt.length * 0.9))
+        }))
     })
 
     describe('in Japanese, with the site\'s own file', () => {
@@ -450,6 +500,17 @@ describe('the text search in every script', () => {
 
                 expect(shown(state).filter(isRuling).map(ruling => ruling.id as unknown as string)).toEqual(rulings)
             }))
+
+        it('reads the apostrophe that is a letter as the apostrophe', () => {
+            // U+02BC in the place of ' finds what the word finds with the plain one.
+            ['bird\'s', 'Cooper\'s'].forEach(word => {
+                const found = searchIn('en', word.replace('\'', '\u02bc'))
+
+                expect(resultIds(found)).withContext(word).toEqual(resultIds(searchIn('en', word)))
+                expect(resultIds(found).length).withContext(word).toBeGreaterThan(0)
+                expect(found.suggestionsFor).withContext(word).toBeNull()
+            })
+        })
 
         it('reads a text of plain letters the short way as the long way reads it', () => {
             // A text of nothing but plain letters, digits and signs is not sent through the table of

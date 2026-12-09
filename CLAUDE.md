@@ -58,7 +58,10 @@ its start,
 letters inside it,
 a word of a text,
 a name with a stress mark typed with the mark and without,
+a name with an apostrophe typed with each of three apostrophes,
 and every run of one to four letters of every Japanese text against the cards that have it),
+a query of one letter,
+which lists no card without the letter and nearly every card that has it,
 made-up cards in Thai,
 Simplified Chinese,
 Korean,
@@ -1774,6 +1777,12 @@ The table has the pair `о̄` (U+043E U+0304) now, which is how one card's Frenc
 - **A text is found by the end of a word only where the word stands early in it**, in every language, as it always was in English.
   FlexSearch scores the end of a word lower than its start, lower the later the word stands, keeps the first score a card has for a string and leaves out what scores under the field's threshold.
   So `eaver` finds Baya Weaver by its name, and `ucked` finds four of the eight English texts that have a word with that end.
+  The same rule can lose the start of a word: letters that a text first has as the end of a word that stands late are not noted again as the start of a later word.
+  In the cards as they are that shows for a query of one letter,
+  and for one English query of two (`en`):
+  on the Ukrainian site `з` lists 202 of the 209 cards that have it in a name or at the start of a word of a text,
+  and on the English site `t` lists 774 of 776,
+  as it did before the index read other scripts.
 - **A mark is left out where people leave it out when they type, and kept where it is part of the letter.**
   Left out:
   the marks that belong to no one script (the accents,
@@ -1782,6 +1791,7 @@ The table has the pair `о̄` (U+043E U+0304) now, which is how one card's Frenc
   Kept: the marks of every other script, the vowel signs and tone marks of Thai, Devanagari and Bengali among them, without which a word is another word.
   Greek loses its accents, and its final sigma is the sigma, because a word in capitals has neither.
   `й` and `ї` are letters of their own, and NFKC makes one character of each before the marks are looked at.
+  The apostrophe inside a word is a gap however it is typed: the cards write `'` or `’`, and the apostrophe that Unicode has as a letter (U+02BC) is read as those where a word is typed with it.
 - **A script that is written without spaces is indexed in pairs of letters.**
   A sentence in Japanese, Chinese or Thai is one run of letters, of which `reverse` would hold the two ends.
   So a text's run is handed to the index as every pair of neighbouring letters (`searchPieces`),
@@ -1793,14 +1803,14 @@ The table has the pair `о̄` (U+043E U+0304) now, which is how one card's Frenc
   Given from the start,
   a letter that was first seen as the end of a pair late in a text scored under the threshold,
   and was then not found as the start of the next pair either:
-  three characters that 57 Japanese texts have found 50 of them.
+  three characters that 57 Japanese texts have found 53 of them.
   A name is indexed whole, in every script.
 - **A text of plain letters takes a short way.**
   A text of nothing but the plain Latin letters,
   the digits and the signs of a keyboard has no accent to lose and no other form,
   so `searchWords` does not send it through the table of accents:
   its reading is its small letters with a space for every run of anything else.
-  That is 2385 of the 2442 searched fields of the English cards.
+  That is 2320 of the 2377 filled fields that the index reads of the English cards.
   Reading the names and the power text of every English bird once took 3.0 ms that way,
   against 25.9 ms the long way and 24.7 ms as the index read them before it knew other scripts (Node, on a busy machine).
   `cards-search.spec.ts` holds the two ways to one reading.

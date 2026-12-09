@@ -1573,8 +1573,8 @@ In Ukrainian it types the first word of three names,
 the second word of one of them,
 four letters from inside that word and both words,
 and after each reads the three figures of the stats bar and the names of the tiles:
-the birds whose name has what was typed,
-and no other card.
+every bird whose name has what was typed,
+and no card whose name and text are both without it.
 The second word has the Cyrillic о in it, which the search used to take for the Latin letter o: it listed 692 birds, 38 of the 40 hummingbirds and every bonus card but one.
 In Japanese it types a name whole,
 its first three letters,
@@ -1582,7 +1582,7 @@ four letters from inside it and three of those,
 which each list the birds whose name or text has them,
 and three characters that many texts have,
 which list as many birds as the language file has texts with them.
-What it expects is read from the build's own language files, so a name that a translator adds changes no test.
+What it expects is read from the build's own language files, so a name or a text that a translator adds changes no test.
 On the English site `tuck` lists the cards it listed before the search read those scripts,
 in their order (the figures and the first eighteen tiles against `src/app/store/cards-search.controls.json`),
 and a Cyrillic word lists nothing.
