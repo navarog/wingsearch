@@ -5339,7 +5339,9 @@ Those requests are the whole count: no script of the counter's is loaded, and Go
   So results cleared and the day's game played again on the same page tell no number of a guess a second time,
   and nothing once a game of that puzzle has ended there;
   a game whose results were cleared half-way tells the guesses beyond those that were told,
-  and how it ends;
+  and how it ends,
+  but for one that is solved at a guess whose number was told,
+  which tells nothing more (the guess that solved it has that number, and a solved game has no other end);
   a new day's puzzle on a page that was left open over midnight is told from its first guess,
   by the same names,
   with no second `/birdle`;
@@ -5353,6 +5355,7 @@ Those requests are the whole count: no script of the counter's is loaded, and Go
   **The counter counts visitors, not requests.**
   With "Sessions" on it counts a name once for one browser name behind one internet address in eight hours.
   So its figures say how many such visitors made a first guess, a fourth, or gave up, and not how many guesses were made: a name that such a visitor sends again in that time adds nothing.
+  And what a page tells no second time is in no figure: a game played again on the same page after the results were cleared can be solved without a `-successful`.
   That is how the counter is described; no test and nothing else in the repository has tried it against a counter.
   So **no sentence a page shows says more than that these things are counted**: none says "every guess" or "each guess", and `test/count.test.mjs` fails on one that does.
 - **Never more than four requests in a second.**
