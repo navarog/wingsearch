@@ -4097,7 +4097,7 @@ The pages come in batches, and nothing here is written for a number of them: a t
   That list is the one thing of the part that every visitor downloads,
   and it grows with the pages:
   at 392 birds it is 17.2 kB,
-  and the first load is 8.2 kB more than it was at 193 birds (2.9 kB gzipped),
+  and the first load is 8.2 kB more than it was at 193 birds (3.1 kB gzipped),
   some 40 bytes a bird.
   Keyed by scientific name, like the species links, because ids are positional.
   A bird's own file (56 to 128 kB, 7 to 21 kB gzipped) is fetched when its page opens,
