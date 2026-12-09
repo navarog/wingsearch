@@ -984,6 +984,108 @@ and the explanation and percentage must be at least 10px,
 except Forest Population Monitor's percentage on a phone,
 which has 8px of card left.
 
+[room-on-a-bonus-card.spec.ts](room-on-a-bonus-card.spec.ts) holds every bonus card to holding its texts: no text of a card lies on another text of it, and none leaves the card.
+A card's texts are its title,
+its condition,
+each scoring line,
+its explanation and its share of cards,
+and a card is a column of a fixed height (see "Cards size their own typography" in CLAUDE.md for how its texts are fitted to it together).
+The spec reads every bonus card,
+in every language of `i18n/languages.json`,
+at both sizes,
+in the four places the site draws one:
+its tile in the list,
+the card of its own page,
+the row of compatible cards beside that card,
+and the compatible bonus cards on a bird's page,
+on birds chosen so that every card that can stand there does (a card that goes by a bird's name goes by the names of the language,
+and the Pellet Dissector by the power text the language has,
+so the birds are chosen for each language).
+**The languages are read from the site's list when the tests are listed**:
+a language is a test of the list with the birds' pages and a test for every 31 cards of the cards' own pages with their rows,
+a language that joins the list brings its tests,
+and no line of the spec names a language or counts them.
+A row is held to the cards the site's own rule puts beside its card (`relatedBonusCards`), in the language's own birds, so a row that the spec did not read whole fails as well.
+[card-texts.ts](card-texts.ts) is the measure, and says at its top what it reads and what it cannot see.
+It reads the box of every run of letters on one line (`Range.getClientRects()` of each text node) and of every picture in a text.
+Two texts lie on each other when two such boxes share more than 1px across and more than half the height of the less tall of the two.
+Half,
+because the box of a run of letters is the font's own,
+from its ascent to its descent,
+and in the cards' faces that is taller than the letters and taller than the line:
+two lines that read clean share up to 0.4 of a box (the English Forest Ranger's condition and its first scoring line, in the list),
+and before the condition was fitted no card of any language shared between that and a half:
+the first that did not read clean shared three quarters.
+Fitted,
+no card shares more than the English cards do,
+but the Japanese Cartographer on a bird's page at 390px,
+whose explanation and share of cards share 0.47 with every text of the card at its least size.
+A text is outside the card when one of its lines (the box less the half-leading on each side) or one of its pictures ends more than 1px outside the card.
+It cannot see the letters themselves,
+so a descender that touches a capital inside less than half a box passes,
+it does not say that a text a tile cuts off is cut (such a text is outside the card, and is counted for that),
+and it does not say that a text is too small to read.
+On the site as it was before the condition was fitted the spec is red in every language:
+for a line of the condition on the points of eleven cards,
+the Dutch Forest,
+Grassland and Wetland Ranger,
+the Ukrainian Forest,
+Grassland and Wetland Data Analyst,
+and the Japanese Anatomist,
+Cartographer and the three Rangers,
+on the card's own page at both sizes,
+and for a text outside the card,
+which in English is the share of cards on three tiles of the list at 1280px and on six at 390px,
+where the tile cuts it off.
+No English card had a text on another.
+**English is held to more**:
+each English card's condition has the size and the number of lines it had before the fit,
+in every place at both sizes (`room-on-a-bonus-card.english.json`, read on that site),
+so a change of the fit that moves an English condition fails there.
+`DOES_NOT_FIT` in the spec is the list of cards whose texts do not fit at their least sizes,
+each with what the measure says of it;
+a card that is on the list and fits fails as one that does not fit and is not on it does.
+It is empty.
+The last tests are about made-up words,
+given by answering the request for a language's file with that file and one condition changed:
+a condition half as long again as the longest any language has,
+on the Forest Ranger,
+which has three scoring lines,
+and a table of four times the rows of the tallest on the Avid Asian Avian Admirer.
+Each shows its ground first (at the size the stylesheet asks for the condition lies on the points or leaves the card),
+then the card fitted,
+in a narrower window and back at its width,
+with the sizes it first had,
+and the condition not under its least size;
+the third holds the fitted card to one size on a first visit,
+after a reload and from the list.
+A card's own page is reached inside the open page for every card of a test but the first, and a bird's page with [open-page.ts](open-page.ts).
+That road was measured for what the spec reads (9 Dec 2026):
+every text of every card,
+in every language at both sizes,
+once with a load for every look and once on the road,
+and no size and no place of a line differed.
+On a busy machine with two workers the list with the birds' pages took 4 to 5.4 s, the own pages of 31 cards with their rows 8.4 to 11 s, and a test of made-up words 2.2 to 5.4 s.
+Two rules of the fit are finer than the measure,
+and the spec does not see a fault in either:
+that a text which ended too far down is fitted to end above the next text and not to its reach,
+and that a text has no reach beside a next text that the column has made smaller.
+`src/app/fittext.directive.spec.ts` holds both.
+**No test reads a card at another width than the two.**
+A sweep at 320,
+768,
+1000 and 1920px (9 Dec 2026) found no card with a fault that the site before the fit did not have there,
+and seventeen cards that do not hold their texts at their least sizes at 768 and 1000px,
+none of them English:
+on a bird's page at 768px,
+where a card is 116px wide,
+an explanation that is too long at 7px in six languages,
+and the Japanese Cartographer there,
+in a row at 768px and in the list and on a bird's page at 1000px;
+and in the list at 1000px the Danish Site Selection Expert's explanation,
+the last text of its card,
+3.5px under the card's edge.
+
 [de-bonus-cards.spec.ts](de-bonus-cards.spec.ts) opens three bonus cards of the Asia expansion in German,
 each from the list and at its own address:
 the two whose points line was read on a German card (Bewahrer gefährdeter Arten, Gewölleanalytiker) and Vogelzüchter,
