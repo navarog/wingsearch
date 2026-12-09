@@ -8,10 +8,10 @@ in a build; `test/plates.test.mjs` runs the import in CI, to hold the pack to it
 
 | | |
 |---|---|
-| `records.json` | the record of every plate: its credit, where it comes from, the two files it was fetched as, why it may be shown, what that rests on, the licence that asks for credit where its page states one, and where each thing the site shows was read |
+| `records.json` | the record of every plate: its credit, where it comes from, the two files it was fetched as, why it may be shown, what that rests on, the licence that asks for credit where its page states one, with the licence its picture is offered under where that is a ShareAlike licence, and where each thing the site shows was read |
 | `fetched.tsv` | every file that was fetched for the pack: its address, the time of the request, its size and its SHA-256 |
 | `check-fetched.py` | finds every file of that table, and every passage a record quotes, in a folder that holds the fetched files |
-| `import-plates.py` | checks every record and its picture, and writes the credits the site shows |
+| `import-plates.py` | checks every record and its picture, and writes the credits the site shows and the list of the picture files that are offered under a ShareAlike licence |
 | `cut-plate.py` | cuts a scan to the card: the cutter every picture of the pack was cut with. `--large` also writes the larger picture a card's page draws on a screen with more device pixels. `--check` cuts them all again and compares |
 | `style/` | the tool that edits a plate after the cut (a frame or a painted background taken away, a cut edge softened), its rules and the masks it reads: [style/README.md](style/README.md). `plate_style.py check` makes every edited picture again and compares, and `plate_style.py large` writes the larger picture of an edited plate for a card's page |
 | `requirements.txt` | the three packages the cutter and `style/plate_style.py` need, pinned; nothing else in this folder needs a package, but for the one step that makes a mask (`style/requirements-mask.txt`) and the upscaler's script |
@@ -26,7 +26,7 @@ in a build; `test/plates.test.mjs` runs the import in CI, to hold the pack to it
 ## What the pack holds
 
 <!-- numbers -->
-The pack holds 509 plates: 473 birds and 36 hummingbirds; 423 are files of Wikimedia Commons and 86 are leaves of books at the Internet Archive. The scans of 35 of them are under a licence that asks for credit, 35 under CC BY 2.0 and 0 under CC BY-SA 4.0, and their credits name it. 10 of the leaves were cut with their painted scene left out, and their credits say that they were edited. 22 more have a record and are held back: 10 whose file was changed after the scan was made, 2 whose file carries a copyright notice, 1 whose page states a licence without saying clearly whom it asks to be named, 1 whose page states a licence that its record does not credit yet, 2 whose page says that the plate shows another bird, 3 whose cut loses a pale bird with the paper, 2 whose bird cannot be taken out of its painted scene whole, and 1 whose cut with the painted scene left out is not in the pack yet. 276 credits name who the scan comes from.
+The pack holds 509 plates: 473 birds and 36 hummingbirds; 423 are files of Wikimedia Commons and 86 are leaves of books at the Internet Archive. The scans of 35 of them are under a licence that asks for credit, 35 under CC BY 2.0 and 0 under a ShareAlike licence, and their credits name it. 0 picture files of the pack are offered under a ShareAlike licence. 10 of the leaves were cut with their painted scene left out, and their credits say that they were edited. 22 more have a record and are held back: 10 whose file was changed after the scan was made, 2 whose file carries a copyright notice, 1 whose page states a licence without saying clearly whom it asks to be named, 1 whose page states a licence that its record does not credit yet, 2 whose page says that the plate shows another bird, 3 whose cut loses a pale bird with the paper, 2 whose bird cannot be taken out of its painted scene whole, and 1 whose cut with the painted scene left out is not in the pack yet. 276 credits name who the scan comes from.
 <!-- /numbers -->
 `import-plates.py --check` prints the count, and `test/plates.test.mjs` fails when this paragraph
 no longer agrees with the records.
@@ -74,10 +74,13 @@ and the text of that volume's scan ("Who drew the Southern Rough-Winged Swallow'
 
 ## What a plate needs
 
-A plate can come from any source that is in the public domain, or under one of the two licences
+A plate can come from any source that is in the public domain, or under one of the licences
 the pack can credit ("A licence that asks for credit", below), and that gives the same record. A
 file on Wikimedia Commons is one such source; a book at the Internet Archive, with the leaf the
-plate is on, is the other the pack has ("A plate from a book at the Internet Archive", below). The
+plate is on, is the other the pack has ("A plate from a book at the Internet Archive", below). A
+picture need not be a plate of an old book: a person's own picture of our own time passes with the
+same record, on the licence its maker gave it or on their CC0, and no such picture is in the pack
+today. The
 record is ours: it is written into `records.json`, and the import reads it from there, not from a
 page of the source.
 
@@ -90,9 +93,9 @@ One entry per plate, by card id:
 | `source.name`, `source.page` | what the source is called, and the address of its page for the plate. For a book: the book's record |
 | `scan.page` | the address of the scan's own page. For a book: the leaf. For a file on Wikimedia Commons the file page is both, and `scan.file` and `scan.original` are the file's name and address |
 | `scan.by`, `scan.cite` | the library, museum or other holder the scan comes from, where the scan's page names one (below); and the citation it asks for, which the credit then prints in the place of the name |
-| `ground` | why the plate is in the public domain: one of the five grounds below. A plate that rests on a licence alone has none |
+| `ground` | why the plate is in the public domain: one of the six grounds below. A plate that rests on a licence alone has none |
 | `evidence` | what the ground rests on, and `evidence.read`: where that was read |
-| `licence` | the licence that asks for credit, where the scan's page states one, beside the ground or in its place: `name` and `version` ("CC BY", "2.0"), `url` (the address of its text) and `author` (whom it asks to be named, as the page names them) |
+| `licence` | the licence that asks for credit, where the page of the scan or of the picture states one, beside the ground or in its place: `name` and `version` ("CC BY", "2.0"), `url` (the address of its text) and `author` (whom it asks to be named, as the page names them); `of`, `holder`, `title` and `notice` where they apply; and for a ShareAlike licence `offered` (the licence this site's picture is offered under) and `freer` (which freer pictures of the bird were looked at). "A licence that asks for credit", below, has each |
 | `fetched` | the two files the plate rests on, by address and SHA-256: the scan's page, and the rendition the picture is cut from. Both are rows of `fetched.tsv`. For a plate from a book the page is the book's record, one row that the plates of the book share |
 | `read` | where each thing the site shows was read, in the words of a fetched page (below) |
 | `pageSays` | the source's page in its own words: who it names as the artist (`artist`), its dates (`date`, `publicationDate`), and its licence or public-domain statement (`licence`); where it links the artists to people with life dates, their names and years of death (`people`). For a book: the fields of its record, and in the place of `licence`, where the record gives no statement of rights, `rights`: `"none"` where it says nothing about rights at all, `"notice"` where all it says is a copyright notice of long ago, which is then quoted under `copyrightNotice` with the field it stands in and its year |
@@ -271,7 +274,7 @@ The years of death of the artists these plates print (John and Elizabeth Gould, 
 Henry Constantine Richter, William Matthew Hart, John Gerrard Keulemans) are quoted from the
 people's own pages on Wikimedia Commons, which the table already had.
 
-## The five grounds
+## The six grounds
 
 The ground says what must be true. The record says where that was read.
 
@@ -282,6 +285,7 @@ The ground says what must be true. The record says where that was read.
 | `us-before-1929` | the plate was published in the United States before 1929 | 30 | a `date` whose latest year is before 1929, the same year in `evidence.latest`, and `evidence.publishedIn`: `"United States"`. For a book, `read.publishedIn` quotes the record's publisher field, and the import looks in those words for the place: New York, Philadelphia, Washington or Boston (a book from another city of the United States needs its city added to `PLACE_IN_THE_UNITED_STATES` first) |
 | `old-publication` | the plate was published more than 140 years ago, and the source states that its author died more than 70 years ago | 21 | a `date` that is a year, or a span of years, ending in 1885 or earlier, the same year in `evidence.latest`, and that statement in `pageSays.licence` |
 | `printed-by-1849` | the plate was in print by 1849, so its artist cannot have died after 1955, which is more than 70 years ago | 9 | a `date` that is one year, 1849 or earlier, quoted from the volume (its record or its title page) or, where a volume binds the numbers of several years, from the plate's own line and the foot of its text, and the same year in `evidence.latest` |
+| `cc0` | whoever made the picture gave up their rights in it with CC0 1.0 | 0 | `evidence.maker`: who made the picture, one of the names the credit gives as its artist; `pageSays.licence`: the page's statement of CC0; `read.cc0`: the page's words that state CC0 1.0, with its version or the address of its text; no `licence`, and no `scan.by` |
 
 **`printed-by-1849` is arithmetic, and it is there for plates whose artist's year of death was
 read nowhere.** Someone whose plate was in print in 1849 was by then no younger than 16, and nobody
@@ -301,7 +305,19 @@ illustrator with his dates, "Schmidt, Matthias, 1749-1823, ill". Whether the two
 judgement, and the ground does not need it; if they are, the two plates would pass on the
 `artist` ground as well.
 
-On every ground the source itself has to say that the plate is in the public domain
+**`cc0` is the one ground that rests on no age.** It is there since 9 December 2026, for a
+picture of our own time whose maker waived their rights in it, and no plate of the pack stands on
+it: `test/plates.test.mjs` shows it on a made-up record. The text of CC0 1.0 (read on that day;
+the table of the fetched texts is under "A licence that asks for credit", below) says in its
+section 2: "Affirmer hereby overtly, fully, permanently, irrevocably and unconditionally waives,
+abandons, and surrenders all of Affirmer's Copyright and Related Rights". It asks for no credit;
+the credit names the maker all the same, as every credit names its artist, and says "Public
+domain: its maker waived all rights in it (CC0 1.0)". The waiver is the maker's to give, so the
+import holds the record to naming the maker among those the credit names, and refuses a record
+whose page names somebody else the file comes from, or that states a licence which asks for credit
+beside CC0. That the one who stated CC0 on the page is the maker is for whoever writes the record.
+
+On the five other grounds the source itself has to say that the plate is in the public domain
 (`pageSays.licence`), with one exception: a book whose record gives no statement of rights
 (`pageSays.rights`). The grounds that rest on years that were read allow that (`artist`,
 `us-before-1929`, `printed-by-1849`), and the two that rest on the source's word about its author
@@ -438,36 +454,64 @@ publication date (`old-publication`) if that is early enough, and is left out if
 
 ## A licence that asks for credit
 
-The page of a scan can state a licence that asks for credit, in the place of a public-domain mark
-or beside one. The site owner decided on 4 December 2026 that such a plate may be in the pack on
-three conditions: it is credited in both places a credit stands (under the plate on the bird's
-page, and in the list of all credits) with the author, the licence and the link to the source; the
-credit says "adapted" where the picture was changed; and a licence with NC (no commercial use) or
-ND (no changed picture) stays out, as does a plate whose licence is not clear. A public-domain
-scan of the same plate comes first wherever there is one.
+The page of a scan or of a picture can state a licence that asks for credit, in the place of a
+public-domain mark or beside one. The site owner decided on 4 December 2026 that such a plate may
+be in the pack on three conditions: it is credited in both places a credit stands (under the plate
+on the bird's page, and in the list of all credits) with the author, the licence and the link to
+the source; the credit says "adapted" where the picture was changed; and a licence with NC (no
+commercial use) or ND (no changed picture) stays out, as does a plate whose licence is not clear.
 
-**Which licences.** `ALLOWED_LICENCES` in the import lists them by version, as the pages of the
-pack's scans state them. Nothing else passes:
+**Since 9 December 2026 the pack can also take a picture under a ShareAlike licence of an older
+version, a person's own picture of our own time, and a licensed picture that is edited after the
+cut. No plate came in with that.** Asked on that day, for every bird's page: free bird art in the
+plates' painted style, edited to the plates' standard, with the credit line the plates have, and
+never anything whose licence is unclear. Answered the same day: bird art under CC BY-SA, yes. Each
+such plate carries its own credit and "CC BY-SA 4.0" with a link, and this site's cut or edit of
+it is marked as published under CC BY-SA 4.0 too. Only those image files carry it, and nothing
+else on the site changes licence. Public domain, CC0 and CC BY stay first choice where a bird has
+both. And as ever: no model-made pictures, nothing painted in, the bird not altered. What follows
+is how the import, the record and the credit hold that. Every rule of it is shown by
+`test/plates.test.mjs` on records that are made up (`e2e/made-up-licensed-plate.mjs`).
 
-| licence | the address of its text, which the credit links | what it asks |
-|---|---|---|
-| CC BY 2.0 | `https://creativecommons.org/licenses/by/2.0/` | credit |
-| CC BY-SA 4.0 | `https://creativecommons.org/licenses/by-sa/4.0/` | credit, and that a changed picture is offered under the same licence |
+**Which licences.** `ALLOWED_LICENCES` in the import lists them by version. Nothing else passes:
+
+| licence | the address of its text, which the credit links | what it asks | this site's picture is offered under |
+|---|---|---|---|
+| CC BY 2.0 | `https://creativecommons.org/licenses/by/2.0/` | credit | the source's licence; nothing is asked |
+| CC BY 2.5 | `https://creativecommons.org/licenses/by/2.5/` | credit | the same |
+| CC BY 3.0 | `https://creativecommons.org/licenses/by/3.0/` | credit | the same |
+| CC BY 4.0 | `https://creativecommons.org/licenses/by/4.0/` | credit | the same |
+| CC BY-SA 2.0 | `https://creativecommons.org/licenses/by-sa/2.0/` | credit, and a ShareAlike licence on a changed picture | CC BY-SA 4.0 |
+| CC BY-SA 2.5 | `https://creativecommons.org/licenses/by-sa/2.5/` | the same | CC BY-SA 4.0 |
+| CC BY-SA 3.0 | `https://creativecommons.org/licenses/by-sa/3.0/` | the same | CC BY-SA 4.0 |
+| CC BY-SA 4.0 | `https://creativecommons.org/licenses/by-sa/4.0/` | the same | CC BY-SA 4.0 |
+
+Each address is the one the licence's own text prints as its "Canonical URL". CC BY-SA 1.0 is not
+listed: its text lets a changed work go out under 1.0 alone (below). CC0 asks for no credit and is
+no licence of this table: it is a ground ("The six grounds", above).
 
 Another version is another text: read it, then list it, with the address of its text. So is a
 port, the licence as the law of one country has it (`CC-BY-2.0-DE`, "Creative Commons Attribution
 2.0 Germany", `…/licenses/by/2.0/de/`): what stands after a licence's version is read as part of
 the licence, "Generic", "Unported" and "International" are the names of the text that is no port,
-and no port is listed. A port's code is also read after a space in small letters, which is how
-Wikimedia Commons writes the short name of a port ("CC BY-SA 3.0 de"), and in brackets
-("CC BY 2.0 (DE)"). Two small letters are a code where the statement ends with them or where
-"license", "licence" or "deed" follows; in running words they can be a word ("in 2012") and are
-left alone. A country's name in small letters ("attribution 2.0 germany") is not read.
-The rule reads Creative Commons BY licences, by their tag, their name in
-words or the address of their text, and no other licence: one that asks for credit and is not of
-that family (the GNU Free Documentation License, the Free Art License, the "Attribution" tag of
-Wikimedia Commons) is for whoever writes the record to see. The texts were read on 5 December
-2026, as they were fetched by the program that fetched the scans:
+and no port is listed, because the text of none was read. A port's code is also read after a space
+in small letters, which is how Wikimedia Commons writes the short name of a port
+("CC BY-SA 3.0 de"), and in brackets ("CC BY 2.0 (DE)"). Two small letters are a code where the
+statement ends with them or where "license", "licence" or "deed" follows; in running words they
+can be a word ("in 2012") and are left alone. A country's name in small letters ("attribution 2.0
+germany") is not read. A page that states a port beside the text that is no port states two
+licences and is refused as unclear. `-migrated` after a tag's version is read as no port
+(`NO_PORT_IN_A_TAG`): that Wikimedia Commons writes `CC-BY-SA-3.0-migrated` for a file that came
+under 3.0 with the licensing update of the GNU Free Documentation License is said here from
+memory, and no page with that tag was read for it.
+The rule reads Creative Commons BY licences, by their tag, their name in words or the address of
+their text, and CC0. It reads the GNU Free Documentation License only to require that it is quoted
+where it stands beside a Creative Commons licence (below). Any other licence that asks for credit
+(the Free Art License, the "Attribution" tag of Wikimedia Commons) is for whoever writes the
+record to see.
+
+**The texts.** Those of CC BY 2.0 and CC BY-SA 4.0 were read on 5 December 2026, as they were
+fetched by the program that fetched the scans:
 
 | address | fetched (UTC) | bytes | SHA-256 |
 |---|---|---|---|
@@ -476,12 +520,85 @@ Wikimedia Commons) is for whoever writes the record to see. The texts were read 
 | `https://creativecommons.org/licenses/by/2.0/` | 2026-12-05T06:07:55Z | 32580 | `f60009ab2cba4c6fd92e65100591ec361de2f79ba54a73f1f071052950d88e95` |
 | `https://creativecommons.org/compatible-licenses/` | 2026-12-05T06:21:16Z | 42155 | `58caaf8692eeb9a1c30cf2cc1df2de1229dec053f64d70e0324a3ce457b3a217` |
 
-**What the record holds.** `licence`, with the licence's `name` and `version`, the `url` of its
-text and the `author` it asks to be named; `read.licence`, the page's words that state the licence
-with its version; and `read.licenceAuthor`, the page's words that name that author. The name is
-taken from the page and has to be in the quoted words as it is printed, whole: "Library" is not
-the name in "the Biodiversity Heritage Library", because a word with a capital stands before it.
-That the page gives no fuller name elsewhere is for whoever writes the record:
+The others were read on 9 December 2026, fetched in the same way, each address read from the
+list of licences that the first row names. Two of the texts were in hand from 4 December and
+were not asked for again; their rows give the time of the copy that was read:
+
+| address | fetched (UTC) | bytes | SHA-256 |
+|---|---|---|---|
+| `https://creativecommons.org/licenses/list.en` | 2026-12-09T20:04:49Z | 299314 | `da48ab07c9f23f348e2362bf97e84a921b558ff7e80686fe810aa46afa5dacb0` |
+| `https://creativecommons.org/licenses/by-sa/3.0/legalcode.en` | 2026-12-09T20:05:14Z | 54851 | `452bec13a0e4a9c844b9c4437902d9ae757e24056f1eccbe0440be72ad74a63e` |
+| `https://creativecommons.org/licenses/by-sa/2.5/legalcode.en` | 2026-12-09T20:05:18Z | 38332 | `fc41374863ba3f7e0259052e474920b8f8a95b7a8666c7cf1aeb876a7d8dc1f3` |
+| `https://creativecommons.org/licenses/by-sa/2.0/legalcode.en` | 2026-12-09T20:05:21Z | 38023 | `bb7c0923c47758ad185b9f5c7d5b76e92d8e356930309dc92307e633c3ed3784` |
+| `https://creativecommons.org/licenses/by-sa/1.0/legalcode.en` | 2026-12-09T20:05:25Z | 35530 | `681ed06711b007ecc9c127ad171b55e0eeebab8931a7e1f0b7fa6c0a1353d75d` |
+| `https://creativecommons.org/licenses/by/3.0/legalcode.en` | 2026-12-09T20:05:28Z | 51863 | `bf9bcee25ee817f1e520f852234a1af73fe145dd669dcb357fcd2883743f3441` |
+| `https://creativecommons.org/licenses/by/2.5/legalcode.en` | 2026-12-09T20:05:31Z | 35791 | `597ad1637a7fd01f1eadd2ec2c4e76bfa6e0b5c51d9590cb7e905f0a43fd63cf` |
+| `https://creativecommons.org/licenses/by/4.0/legalcode.en` | 2026-12-04T09:49:21Z | 49500 | `af85d252aa55c8ccc33d2a89f2e16b766a1868e634f1d0ba1d401ab69320eca2` |
+| `https://creativecommons.org/publicdomain/zero/1.0/legalcode.en` | 2026-12-04T09:50:06Z | 32981 | `ead3ed533e9a2e2a9db04dac3ce360d769996092ebe533232026f961fd9fdf55` |
+| `https://creativecommons.org/licenses/by-sa/4.0/legalcode.en` | 2026-12-09T20:31:13Z | 52403 | `90c4db6769d059f7c42902c51ce3a8f91784b488642d63b752060054df7a21d3` |
+
+The last row is the text of the second row of the first table, byte for byte, under the address
+the list gives it today. No text is in the repository.
+
+**Under which licence this site's picture goes out.** A ShareAlike licence asks that a changed
+picture is offered under a ShareAlike licence too, and its text says under which. The answer of
+9 December names CC BY-SA 4.0, so the import gives a source under an older version that one
+wherever the older text allows a later version, and it does for each of the three that are listed:
+
+- CC BY-SA 3.0, section 4(b): "You may Distribute or Publicly Perform an Adaptation only under:
+  (i) the terms of this License; (ii) a later version of this License with the same License
+  Elements as this License;" and "You must include a copy of, or the URI, for Applicable License
+  with every copy of each Adaptation You Distribute or Publicly Perform."
+- CC BY-SA 2.5 and CC BY-SA 2.0, section 4(b), in the same words in both: "You may distribute,
+  publicly display, publicly perform, or publicly digitally perform a Derivative Work only under
+  the terms of this License, a later version of this License with the same License Elements as
+  this License, or a Creative Commons iCommons license that contains the same License Elements as
+  this License" and "You must include a copy of, or the Uniform Resource Identifier for, this
+  License or other license specified in the previous sentence with every copy or phonorecord of
+  each Derivative Work".
+- CC BY-SA 4.0, section 3(b): "The Adapter's License You apply must be a Creative Commons license
+  with the same License Elements, this version or later, or a BY-SA Compatible License.", "You
+  must include the text of, or the URI or hyperlink to, the Adapter's License You apply." and "You
+  may not offer or impose any additional or different terms or conditions on, or apply any
+  Effective Technological Measures to, Adapted Material that restrict exercise of the rights
+  granted under the Adapter's License You apply."
+- CC BY-SA 1.0, section 4(b), has no such words: "You may distribute, publicly display, publicly
+  perform, or publicly digitally perform a Derivative Work only under the terms of this License,
+  and You must include a copy of, or the Uniform Resource Identifier for, this License with every
+  copy or phonorecord of each Derivative Work". A picture from such a source could go out under
+  1.0 alone, which the answer does not name, so 1.0 is not listed.
+
+That 4.0 has "the same License Elements" as the older versions is read from the texts' own words:
+4.0 says "The License Elements of this Public License are Attribution and ShareAlike", and the
+older ones name "Attribution, ShareAlike". The rule is `offered_under()` in the import
+(`'later': True` on a listed version whose text allows a later one). A record says the outcome
+(`licence.offered`), and the import refuses a record that says anything but what the rule gives:
+the licence is never typed freely. **So a picture in `src/assets/cards/birds-plates` that was cut
+from a source under a listed ShareAlike licence is offered, as it is cut and edited, under
+CC BY-SA 4.0, <https://creativecommons.org/licenses/by-sa/4.0/>**, and its credit on the site ends
+"This adapted picture is offered under CC BY-SA 4.0.", with the licence's name as the link to its
+text. The credit never says "the same licence": for a source under 3.0 that would be untrue.
+
+**What the record holds.** `licence`, with:
+
+| field | what it holds |
+|---|---|
+| `name`, `version`, `url` | the licence of the source, as listed above |
+| `author` | whom the licence asks to be named, as the page names them |
+| `of` | `"picture"` for a person's own picture; left out for a scan that a library, another holder or a person offers. The credit then says "a picture by" and not "a scan by" |
+| `holder` | `"account"` where the page names the holder of the copyright only as the account that put the file there (below); left out otherwise |
+| `title` | the title the page gives the picture, where it gives one; left out otherwise |
+| `notice` | the copyright notice the page carries, as it is written there, where it carries one; left out otherwise |
+| `offered` | for a ShareAlike licence only: the licence this site's picture is offered under, which is the rule's (above) |
+| `freer` | for a ShareAlike licence only: one line on which freer pictures of the bird were looked at, and why none was taken ("The order of choice", below) |
+
+and under `read` the page's words for each: `licence` (the words that state the licence with its
+version), `licenceAuthor` (the words that name the author), `licenceTitle`, `licenceNotice`, and
+`ownWork` (the words of the source field that say the file is the uploader's own work, where
+`holder` is `"account"`). The author's name is taken from the page and has to be in the quoted
+words as it is printed, whole: "Library" is not the name in "the Biodiversity Heritage Library",
+because a word with a capital stands before it. That the page gives no fuller name elsewhere is
+for whoever writes the record. A library's scan of a plate in the public domain:
 
 ```json
 "licence": { "name": "CC BY", "version": "2.0", "url": "https://creativecommons.org/licenses/by/2.0/", "author": "Biodiversity Heritage Library" },
@@ -491,39 +608,101 @@ That the page gives no fuller name elsewhere is for whoever writes the record:
 }
 ```
 
+and a person's own picture under an older ShareAlike version (made up, as the tests have it):
+
+```json
+"licence": {
+  "name": "CC BY-SA", "version": "3.0", "url": "https://creativecommons.org/licenses/by-sa/3.0/",
+  "author": "Pat Sample", "of": "picture", "title": "Bittern in the Reeds", "notice": "© 2011 Pat Sample",
+  "offered": "CC BY-SA 4.0",
+  "freer": "The plates of this bird that are in the public domain show it standing; none shows the bird among reeds, and no picture under CC0 or CC BY was found."
+},
+"read": {
+  "licence": [
+    { "field": "Licensing", "words": "This file is licensed under the Creative Commons Attribution-Share Alike 3.0 Unported, 2.5 Generic, 2.0 Generic and 1.0 Generic license." },
+    { "field": "Licensing", "words": "Permission is granted to copy, distribute and/or modify this document under the terms of the GNU Free Documentation License" }
+  ],
+  "licenceAuthor": [{ "field": "Author", "words": "Pat Sample" }],
+  "licenceTitle":  [{ "field": "Title", "words": "Bittern in the Reeds" }],
+  "licenceNotice": [{ "field": "Description", "words": "Watercolour on paper. © 2011 Pat Sample" }]
+},
+"pageSays": { "licence": "GFDL | CC-BY-SA-3.0,2.5,2.0,1.0" }
+```
+
 A plate whose page states a public-domain mark and a licence keeps its `ground` and has the
 `licence` beside it: the plate is in the public domain, and the scan is credited as the library
 that offers it asks. All 35 licensed plates of the pack are of this kind. Their scans were posted
 by the Biodiversity Heritage Library under CC BY 2.0, the page of each says so in its licensing
 section and in the review of the upload, and it names the library as where the file comes from.
-A plate can also rest on a licence alone, with no `ground`. None does today, and the day one is
-added the site's two sentences "all in the public domain" have to be reworded with it
-(`test/plates.test.mjs` fails until then).
+A plate can also rest on a licence alone, with no `ground`; a person's own picture always does.
+None of the pack does today.
+
+**Whom the licence asks to be named.** For a library's scan it is the library, in the page's own
+words for where the file comes from. For a person's own picture (`"of": "picture"`) it is whom the
+page's author field names: `read.licenceAuthor` has to quote a field called Author, Artist,
+Creator or Photographer for the name. The same is asked of any file, a scan too, whose licence
+stands in its holder's own words, "I, the copyright holder of this work": the record then has to
+say who that holder is. Where the page names the holder only as the account that put the file
+there, the record says so (`"holder": "account"`) and credits the account's name as the page
+prints it, **if nothing else on the page speaks against it**. The import holds such a record to
+four things: the licence stands in the words "I, the copyright holder of this work"
+(`read.licence`); the page's source field says "Own work" (`read.ownWork`); the page states no
+public domain beside the licence (`pageSays.licence`); and the page names nobody else the file
+comes from (no `scan.by`). A person's own picture is held to the last two as well, and has no
+`ground`: a ground would say that the picture is old. This is what lets in an old plate that
+somebody scanned and put on Wikimedia Commons as their own work under a ShareAlike licence, with
+nothing else on its page, and what keeps the Black Vulture's page out (below). The import reads
+the record and no page: that the page's author field names nobody else, and that the words "I,
+the copyright holder of this work" are quoted wherever the page has them, is for whoever writes
+the record.
+
+**A page with more than one offer.** Wikimedia Commons writes `CC-BY-SA-4.0,3.0,2.5,2.0,1.0` for
+a file that is offered under each of those versions, and in words "3.0 Unported, 2.5 Generic, 2.0
+Generic and 1.0 Generic". One tag with several versions is one offer, and so are several tags of
+one licence. Such a picture is taken under 4.0 where that is among them and under the newest of
+them otherwise (`version_of_an_offer()`), and a record that names another of them is refused. A
+page that offers the GNU Free Documentation License beside a Creative Commons licence is taken
+under the Creative Commons one, and the record quotes the page's words for both. Two licences of
+different names on one page (CC BY beside CC BY-SA) are not one offer: the import refuses such a
+page as one that does not say clearly which licence the picture is under. Which of the two to
+take there was not asked and is not built.
 
 **What the import refuses.** A `licence` without its name, version, address or author, or without
 the page's words for the licence and for the author; an author who is not in the words quoted, or
 only as a part of a longer name; a licence, a version or a port that `ALLOWED_LICENCES` does not
 list; any licence with NC or ND, in the record or on the page; an address that is not that of the
 licence's text; a page that names a licence without its version, that states another licence than
-the record's, or a second one beside it; and a page that states a licence that asks for credit
-while the record has none. Each message names the field, and `test/plates.test.mjs` shows each
+the record's, or a second one beside it; a page that states a licence that asks for credit while
+the record has none; a field the entry does not hold; a person's own picture whose author is not
+named by the page's author field, or that has a ground, a public-domain statement or another
+source beside it; an account as the holder without the page's words for it, or with something on
+the page that speaks against it; a title or a notice that is not in the page's quoted words; an
+`offered` on a licence without ShareAlike, or another than the rule gives; and a ShareAlike
+licence without `freer`. Each message names the field, and `test/plates.test.mjs` shows each
 refusal on a changed copy of a record.
 
-One tag that offers several versions of one licence is not a second licence. Wikimedia Commons
-writes `CC-BY-SA-4.0,3.0,2.5,2.0,1.0` for a file that is offered under each of them, and in words
-"3.0 Unported, 2.5 Generic, 2.0 Generic and 1.0 Generic". Such a page states the record's version
-where that is among them, and the first of them otherwise. No page of the pack has such a tag;
-the test shows the rule on a changed copy of a record.
-
 **What the site shows.** The credit under the plate and the plate's row in the list of credits
-have the same line, after the line with the link to the scan's page:
+have the same line, after the line with the link to the source's page. For a library's scan it is
+what it was:
 "Adapted (cut to the card) from a scan by Biodiversity Heritage Library under CC BY 2.0."
-The licence's name is the link to its text. "Adapted" is said of every licensed plate, because
-every picture of the pack is cut to the card from its scan: the paper around the bird is taken
-out and the picture is cropped and resized, by plain code. In the cut nothing is redrawn,
-recoloured, flipped or retouched, and the list of credits says so of these plates above its rows.
-That is the whole of what was done to a licensed plate: none of them is edited after the cut, and
-the import refuses a record with a licence and an `edit` ("The edit", below).
+For a person's own picture under a ShareAlike licence, with a title and a notice, edited after
+the cut:
+"Adapted (cut to the card, background removed, edges softened) from "Bittern in the Reeds", a
+picture by Pat Sample, under CC BY-SA 3.0. © 2011 Pat Sample. This adapted picture is offered
+under CC BY-SA 4.0."
+Each licence's name is the link to its text. The line is one of four sentences (`LICENCE_LINES`
+in `plates.service.ts`: a scan or a picture, with a title or without), each with places for what
+was changed, the title, the author and the licence; the notice is printed as the page writes it,
+and the sentence about the offered licence (`OFFERED_UNDER`) follows for a ShareAlike licence.
+"Adapted" is said of every licensed plate, because every picture of the pack is cut to the card
+from its source: the paper around the bird is taken out and the picture is cropped and resized, by
+plain code. What stands in the brackets is everything this site did: "cut to the card", and after
+it the words of the edit where the plate was edited after the cut, in the edit tool's fixed words
+and order ("The edit", below). A licensed plate has no separate line "Edited for Wingsearch", so
+that what was changed is said once, where the licence asks for it. In the cut and in an edit
+nothing is drawn, filled, repainted, recoloured or mirrored, and the list of credits says so of
+these plates above its rows. The 35 licensed plates of the pack are cut and not edited, and their
+credits read as they did.
 
 **What the licences ask, and where the credit meets it.** CC BY 2.0, section 4: the address of the
 licence with every copy (the link); the name of the original author and the title of the work
@@ -531,18 +710,46 @@ where they are supplied (the name the page gives, and the credit's first line; t
 title is on the page the source link leads to); the address the licensor ties to the work (the
 link to the scan's page); for a changed work, a credit that says how the work was used ("Adapted
 (cut to the card) from a scan by"); and that credit where the other credits stand, no less
-prominent (it is a line of the same caption). CC BY-SA 4.0, section 3(a), asks for the same things and that a changed
-picture is marked as changed.
+prominent (it is a line of the same caption). The texts read on 9 December ask, in their own
+words:
 
-**The same licence.** CC BY-SA 4.0, section 3(b), also asks that whoever shares a changed picture
-offers their own part in it under the same licence, a later version of it or a licence Creative
-Commons lists as compatible, names that licence with its address, and puts no further terms on
-the picture. So: **a picture in `src/assets/cards/birds-plates` that was cut from a scan under
-CC BY-SA 4.0 is offered, as it is cut, under CC BY-SA 4.0,
-<https://creativecommons.org/licenses/by-sa/4.0/>**, and its credit on the site ends "This cut
-picture is offered under the same licence." The repository's README says under "License" that the
-plates are not under the repository's own licence. No plate of the pack is under CC BY-SA today;
-`test/plates.test.mjs` shows the rule on a made-up one.
+| what the credit must say | the clause | where the credit says it |
+|---|---|---|
+| the author | BY-SA 3.0 section 4(c) and BY 3.0 section 4(b): "keep intact all copyright notices for the Work and provide, reasonable to the medium or means You are utilizing: (i) the name of the Original Author (or pseudonym, if applicable) if supplied". BY-SA 2.5 section 4(c) and BY 2.5 section 4(b): "You must keep intact all copyright notices for the Work and provide, reasonable to the medium or means You are utilizing: (i) the name of the Original Author (or pseudonym, if applicable) if supplied". BY-SA 2.0 section 4(c): "You must keep intact all copyright notices for the Work and give the Original Author credit reasonable to the medium or means You are utilizing by conveying the name (or pseudonym if applicable) of the Original Author if supplied; the title of the Work if supplied; to the extent reasonably practicable, the Uniform Resource Identifier, if any, that Licensor specifies to be associated with the Work". BY 4.0 and BY-SA 4.0 section 3(a)(1): "identification of the creator(s) of the Licensed Material and any others designated to receive attribution, in any reasonable manner requested by the Licensor (including by pseudonym if designated)" | `licence.author`, in the licence's line: "a picture by Pat Sample" |
+| the title | 3.0: "(ii) the title of the Work if supplied; (iii) to the extent reasonably practicable, the URI, if any, that Licensor specifies to be associated with the Work". 2.5: "the title of the Work if supplied; to the extent reasonably practicable, the Uniform Resource Identifier, if any, that Licensor specifies to be associated with the Work". 2.0: in the clause above. The text of 4.0 does not ask for a title | `licence.title`, in the licence's line, where the page gives one. A picture under 4.0 has it too where the page gives one |
+| the copyright notice | the clauses above ("keep intact all copyright notices for the Work"), and BY 4.0 section 3(a)(1): "retain the following if it is supplied by the Licensor with the Licensed Material:" … "a copyright notice;" | `licence.notice`, printed after the licence's sentence as the page writes it |
+| the address of the work | the clauses above, and BY 4.0: "a URI or hyperlink to the Licensed Material to the extent reasonably practicable" | the source's name in the line before, which is the link to the picture's page |
+| the licence, with its address | BY 4.0: "indicate the Licensed Material is licensed under this Public License, and include the text of, or the URI or hyperlink to, this Public License"; for the older versions the sentences quoted under "Under which licence this site's picture goes out" | the licence's name with its version, which is the link to its text |
+| that it was changed, and how it was used | BY-SA 3.0 and BY 3.0 section 3(b): "takes reasonable steps to clearly label, demarcate or otherwise identify that changes were made to the original Work", and "in the case of an Adaptation, a credit identifying the use of the Work in the Adaptation". 2.5 and 2.0: "in the case of a Derivative Work, a credit identifying the use of the Work in the Derivative Work". BY 4.0 and BY-SA 4.0: "indicate if You modified the Licensed Material and retain an indication of any previous modifications" | "Adapted (cut to the card, background removed, edges softened) from … a picture by" |
+| where the credit stands | BY-SA 3.0: "at a minimum such credit will appear, if a credit for all contributing authors of the Adaptation or Collection appears, then as part of these credits and in a manner at least as prominent as the credits for the other contributing authors". 2.5 and 2.0: "at a minimum such credit will appear where any other comparable authorship credit appears and in a manner at least as prominent as such other comparable authorship credit" | a line of the plate's caption and of its row in the list, set as the lines beside it |
+| the licence of the changed picture, for ShareAlike | the sentences quoted under "Under which licence this site's picture goes out" | "This adapted picture is offered under CC BY-SA 4.0.", the name a link; and the file's row in the list of files (below) |
+
+What the credit does not hold: an indication of earlier changes that the page gives ("retain an
+indication of any previous modifications"), and a notice of the page that refers to the licence or
+to a disclaimer of warranties. BY 4.0 says of its conditions: "You may satisfy the conditions in
+Section 3(a)(1) in any reasonable manner based on the medium, means, and context in which You
+Share the Licensed Material." The credit links the page that holds them. Whether that is enough
+for a page that carries such a notice is for whoever brings the first such picture in to ask.
+
+**The list of the files.** "Only those image files carry it": the import writes
+`src/assets/cards/birds-plates/share-alike.txt`, one list of every picture file of the pack that
+is offered under a ShareAlike licence: the pack's file of each such plate, which for an edited
+plate is the edited picture, and its larger picture where it has one. Each row has the file, the
+card's number and name, the author, the title, the address of the source's page, the source's
+licence and the licence the file is offered under, each with the address of its text, and what
+was changed. The list is generated from the records and from nothing else; `--check` fails on a
+list that is not what the records give, and so does `test/plates.test.mjs`, in both directions.
+It is a file of the build, served beside the pictures. **It lists no file today**, and says so.
+The repository's README names it under "License" and says that nothing else changes licence.
+
+**A licensed picture may be edited, and is never enlarged by an upscaler.** An edit changes how
+much of a pixel shows and nothing else ("The edit", below), which is a change the licences allow
+and ask to be said; the licence's line says it. The import still refuses a `levels` operation,
+which changes a colour, for every plate. And it refuses `large.upscaled` beside a `licence`: an
+enlarged picture holds pixels that are no pixel of its source, so its credit could not say that
+nothing was drawn. A credit for such a picture would have to say that the picture was enlarged by
+a program that made up the pixels between the source's own, name the program, and stand under the
+answer's "nothing painted in"; that is not built and not asked.
 
 **Two plates are still held for a licence.** The page of the Black Vulture's plate (card 32)
 states CC BY-SA 4.0 in the words "I, the copyright holder of this work, hereby publish it under
@@ -550,16 +757,24 @@ the following license". It names that holder nowhere but as the account that put
 its source field says that the file comes from Gallica Digital Library, and its permission field
 says that the file is free of known restrictions under copyright law. So the page does not say
 whom the licence asks to be named, and its statements do not fit each other: a plate with an
-unclear licence, which stays out. Its line under `held` says so.
+unclear licence, which stays out. Its line under `held` says so, and the rule above refuses a
+record of that page that credits the account, for its public-domain mark and for the library it
+names (`test/plates.test.mjs` tries it).
 The Many-Colored Fruit-Dove's plate (card 312) is one of the plates found by the bird's name
 (below). Its page states CC BY 2.0 beside its public-domain mark, and its record was written
 while the pack could credit no licence: it holds neither `licence` nor the page's words for the
 licence and for whom it asks to be named. The plate is held back until its record holds them, as
 the records of the 35 do, and its line under `held` says so.
 
-**Public domain first.** Before a plate under a licence is added, look for a public-domain scan of
-the same plate, and take that one. The import cannot look: it sees one record per card. For the 35
+**The order of choice.** Where a bird has more than one picture that could be taken: one in the
+public domain or under CC0 first, then one under CC BY, and one under a ShareAlike licence only
+where none of those fits the bird. The import sees one record per card and cannot look, so a
+record under a ShareAlike licence has to say what was looked at: `licence.freer`, one line on
+which freer pictures of the bird were looked at and why none was taken. The import refuses a
+ShareAlike record without it, and nothing reads the line but a person. For the 35 under CC BY 2.0
 the records hold no other scan of the same plate; nobody searched Wikimedia Commons for one.
+**A picture that a model made stays out whatever its licence**, and so does a host that refused
+a request: neither is something a record can show, and both are for whoever brings a picture in.
 
 ## The import
 
@@ -929,9 +1144,12 @@ test run or CI runs that step.
 The import compares the pack's file with `edit.picture` where a record has an `edit` and with
 `picture` where it has none, holds the form of an edit, and writes what was done into the plate's
 credit (`edited` in `plates.json`): "recut", "frame removed", "background removed", "edges
-softened", in that order. It reads no mask and no scan. A plate whose scan is under a licence that
-asks for credit is not edited: its credit says that the picture was cut to the card, and that is
-all that was done to it.
+softened", in that order. It reads no mask and no scan. A plate under a licence that asks for
+credit may be edited like any other since 9 December 2026 ("A licence that asks for credit",
+above): the site then says what was done in the licence's own line, "Adapted (cut to the card,
+background removed, edges softened) from …", and draws no separate line "Edited for Wingsearch".
+None of the 35 licensed plates of the pack is edited. What changes a colour (`levels`) is refused
+for a licensed plate as for every other.
 
 ```bash
 scripts/plates/style/plate_style.py check --scans <folder with the fetched files>
@@ -1113,7 +1331,7 @@ Looked at in a batch and left as they are:
 - Gould's Finch (289): what the check counts are the grass's own stem pieces and the fragments the cut left of its pale seed heads
 - Lesser Whitethroat (160): what the check counts are the stamens, sepals and bud stalks of the cherry branch's white blossoms
 - Loggerhead Shrike (164): what the check counts are pieces of the vine's own thin stem and tendrils
-- Western Meadowlark (240): not examined: its scan is under a licence that asks for credit, and no such plate is edited after the cut
+- Western Meadowlark (240): not examined: its scan is under a licence that asks for credit, and no such plate was edited after the cut when the batch was gone through
 <!-- /left -->
 
 Faulted and not mended, because the tool cannot make the edit cleanly, because the edit would leave
@@ -1601,8 +1819,9 @@ thirteen by one reader at three places each, and cards 28, 476 and 518 by two mo
 Of the 52, 29 have a larger picture of the scan's own pixels and 23 keep the card's picture.
 `test/plates-large.test.mjs` names the 49 that a look kept out and fails on an enlarged picture of
 one of them: a picture of such a plate comes back only by a change of that list, with a new look.
-No plate whose scan is under a licence that asks for credit is enlarged, and the import refuses one that
-is: such a credit says that the picture was cut from the scan and that nothing in it was redrawn.
+No plate under a licence that asks for credit is enlarged, and the import refuses one that
+is: such a credit says what this site changed and that nothing in it was drawn, and an enlarged
+picture holds pixels that are no pixel of its source.
 
 **A larger scan is the better way.** The scans of Wikimedia Commons that the pack pins are
 renditions of a set width (for these 52 plates 500 or 960 pixels), and for each of them the
@@ -2042,9 +2261,10 @@ every Artist field. Its outcome is in `records.json`, and the test holds the two
 
 The option's name, the text of the note that opens when it is chosen,
 the credit's words, the sentence that a plate's painted scene was left out, the four paragraphs
-of the list of credits (the first is two strings), the five grounds, the three sentences a ground
-can have beside it, the sentence about a name that was first another bird's, the two about a
-licence, and the line of an edited plate with its four words
+of the list of credits (the first is two strings), the six grounds, the three sentences a ground
+can have beside it, the sentence about a name that was first another bird's, the six about a
+licence (four forms of the credit's line, "cut to the card" and the sentence about the licence a
+picture is offered under), and the line of an edited plate with its four words
 are in `strings.json`, under `strings`. `add-strings.py` appends any that are missing to the
 `Other` sheet of `i18n/template.xlsx`, runs `scripts/transform/sync-i18n-sheets.py` to copy them
 into every language's workbook, and regenerates `src/assets/data/i18n/*.json`. It adds nothing
@@ -2058,8 +2278,9 @@ wording. A string without a translation shows in English until a translator fill
 every string of the feature is translated in nine languages (German, Danish, Spanish, French,
 Japanese, Dutch, Polish, Portuguese, Ukrainian), except where the word is the same as the English
 one; no native speaker has read those translations. Lithuanian and Turkish are still in English.
-The three strings about a licence (the credit's line, the sentence about the same licence and the
-list's paragraph) came later and without translations, and show in English in every language.
+The strings about a licence (the four forms of the credit's line, "cut to the card", the sentence
+about the licence a picture is offered under and the list's paragraph) came later and without
+translations, and show in English in every language. So does the sixth ground, CC0.
 So do the six about a plate that was edited after the cut: the line "Edited for Wingsearch:
 {what}", the four things that can have been done ("recut", "frame removed", "background removed",
 "edges softened", which are the words `style/plate_style.py` writes into a record and the import
@@ -2085,10 +2306,20 @@ its new wording is a new row, and its nine translations were not carried over.
 So did the list's last paragraph, which said that plates from books whose bird stands in a
 painted scene are held back for now, when the first of them came in. A translation of an old
 wording is never carried over to the new one: it would say what the old sentence said.
+Five wordings went that way on 9 December 2026, when the pack became able to take a picture
+under a ShareAlike licence of an older version, a person's own picture and an edited licensed
+picture: the note's first paragraph and the list's first paragraph, which both said "plates from
+old bird books, all in the public domain"; the list's paragraph about a licence, which said that
+nothing but the cut was done to such a picture; the credit's line, which had "cut to the card"
+in it as fixed words and "a scan" for every source; and "This cut picture is offered under the
+same licence.", which is untrue of a source under an older version. The note's paragraph had nine
+translations, which went with it. Its new wording, the list's two and the credit's lines show in
+English in every language until a translator has them.
 
 `{plates}` and `{birds}` in a string are where the site puts a number, `{institution}` and
 `{source}` where it puts a name, `{artist}` and `{year}` a name and a year of death, `{licence}`
 and `{author}` a licence's name (the link to its text) and whom the licence asks to be named,
-`{what}` what was done to an edited plate. A translation may move them and must keep each;
+`{title}` the title a page gives a picture,
+`{what}` what was done to an edited plate or, in a licence's line, everything this site changed. A translation may move them and must keep each;
 `test/plates.test.mjs` fails on one that does not, and the site prints the English line in the
 place of one that lost a name.
