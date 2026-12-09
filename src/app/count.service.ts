@@ -1,6 +1,6 @@
 import { DOCUMENT } from '@angular/common'
 import { Injectable, InjectionToken, inject } from '@angular/core'
-import { GUESS_LIMIT } from './daily/daily-clues'
+import { GUESS_LIMIT } from './daily/daily-limit'
 import { DAILY_NAME, isDailyUrl } from './daily/daily-route'
 import { isRulingsUrl } from './store/router'
 
