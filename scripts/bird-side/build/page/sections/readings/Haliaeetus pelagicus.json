@@ -911,6 +911,138 @@
     "wp:Diet/p4/s3",
     "wp:Diet/p5/s6"
    ]
+  },
+  {
+   "bird": "Haliaeetus pelagicus",
+   "fact": "which",
+   "kind": "say",
+   "round": "701",
+   "verdict": "true",
+   "line": "Kamchatka, Sakhalin and Khabarovsk are filled whole, though the sentences name the Kamchatka Peninsula, northern Sakhalin and the Khabarovsk stretch of a coast. “Korea” is drawn as North Korea and South Korea; these two and China are filled whole.",
+   "key_sha256": "a5f4faa5f282477df32b6d399d5c881801c6b25c698ef8cfb8f6bcf58d141797",
+   "note": "The map line lists Kamchatka and Sakhalin under Breeds, Khabarovsk under Lives, and China, North Korea and South Korea under Winters, all filled whole. The sentences name 'the Kamchatka Peninsula', 'northern Sakhalin' and 'the Khabarovsk region […]', as the line says.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Conservation_status/p2/s4",
+    "wp:Distribution_and_habitat/p1/s2"
+   ]
+  },
+  {
+   "bird": "Haliaeetus pelagicus",
+   "fact": "note-3",
+   "kind": "note",
+   "round": "701",
+   "verdict": "doubt",
+   "line": "Filled only for sentences of Wikipedia’s. Of the four countries in the first line below, Russia and Japan are filled only in the parts the legend lists, for sentences that name those parts. Korea and China are filled whole, as winter lands: their sentence names the lands and no part of them. The sea, the river and the island groups in the other lines have no fill of their own.",
+   "key_sha256": "2516587240575eeadcd8583fe435a86f271563792d3beb22789faba556f3ef81",
+   "note": "What the note says of the fills matches the map: Russia only in Kamchatka, Sakhalin and Khabarovsk, Japan only in Hokkaido, China and both Koreas whole. But its reason for filling Korea and China whole, that 'their sentence names the lands and no part of them', fits Japan too ('to Korea, Japan […]'), and Japan is not filled whole, so the explanation is unclear.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Conservation_status/p2/s4",
+    "wp:Distribution_and_habitat/p1/s3",
+    "wp:Distribution_and_habitat/p1/s2",
+    "wp:Distribution_and_habitat/p1/s2",
+    "wp:lead/p2/s1",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s3"
+   ]
+  },
+  {
+   "bird": "Haliaeetus pelagicus",
+   "fact": "map-5",
+   "kind": "map",
+   "round": "701",
+   "verdict": "true",
+   "line": "On the map the area “People's Republic of China” is filled and listed under “Winters”, for these words of Wikipedia’s: “China in winter”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "fa8405fc09606956db2dd92bbe28cf5c9ee1a7e40cbb8743620d2dc8a3857e64",
+   "note": "'Many eagles migrate […]' says the bird winters in China. 'Many' qualifies the birds, not the place.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s2"
+   ]
+  },
+  {
+   "bird": "Haliaeetus pelagicus",
+   "fact": "map-6",
+   "kind": "map",
+   "round": "701",
+   "verdict": "true",
+   "line": "On the map the areas “North Korea” and “South Korea” are filled and listed under “Winters”, for these words of Wikipedia’s: “Korea”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "e9dbe266bb5ea10a513a4168f82f3c79d5e2440d0c8885f7c173b0b357cfe4e7",
+   "note": "The same sentence names 'Korea' as a winter land. By the ruling of 6 Dec 2026 that name fills both North Korea and South Korea.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s2"
+   ]
+  },
+  {
+   "bird": "Haliaeetus pelagicus",
+   "fact": "note-3",
+   "kind": "note",
+   "round": "702",
+   "verdict": "true",
+   "line": "Filled only for sentences of Wikipedia’s. Of the four countries in the first line below, Russia and Japan are filled only in the parts the legend lists: for them, sentences say where in the land. Korea and China are filled whole, as winter lands: for them, the sentence gives only the land’s name. The sea, the river and the island groups in the other lines have no fill of their own.",
+   "key_sha256": "a275bb976e48c9c34f8c723bc4363d9d7220e0435b8e899155185a2d203036e8",
+   "note": "The map fills Russia only in Khabarovsk, Kamchatka and Sakhalin, and Japan only in Hokkaido, each named in a sentence ('breeds on the […]… northern Sakhalin', 'Khabarovsk region', 'Hokkaidō, Japan'). China, North Korea and South Korea are filled as Winters from 'migrate… to Korea, Japan […]', which names only the lands; Korea counts as both areas by the ruling of 6 Dec 2026. The Sea of […] Amur and the Shantar and Kuril Islands have no fill of their own.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Conservation_status/p2/s4",
+    "wp:Distribution_and_habitat/p1/s3",
+    "wp:Distribution_and_habitat/p1/s2",
+    "wp:Distribution_and_habitat/p1/s2",
+    "wp:lead/p2/s1",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s3"
+   ]
+  },
+  {
+   "bird": "Haliaeetus pelagicus",
+   "fact": "which",
+   "kind": "say",
+   "round": "703",
+   "verdict": "true",
+   "line": "Kamchatka, Sakhalin and Khabarovsk are filled whole, though the sentences name the Kamchatka Peninsula, northern Sakhalin and the Khabarovsk stretch of a coast. “Korea” is drawn as North Korea and South Korea; these two and China are filled whole.",
+   "key_sha256": "22d3bb17cf8c1e2a52fd5915a82cb9fabb93d371b6b6bae2f9df1a07796cc071",
+   "note": "The legend and map grounds show Kamchatka and Sakhalin under Breeds, Khabarovsk under Lives, and China, North Korea and South Korea under Winters. The sentences name the \"Kamchatka Peninsula\", \"northern Sakhalin\" and the \"Khabarovsk region […]\", so the line describes the page as the grounds show it.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Conservation_status/p2/s4",
+    "wp:Distribution_and_habitat/p1/s2"
+   ]
+  },
+  {
+   "bird": "Haliaeetus pelagicus",
+   "fact": "note-3",
+   "kind": "note",
+   "round": "703",
+   "verdict": "true",
+   "line": "Filled only for sentences of Wikipedia’s. Of the four countries in the first line below, Russia and Japan are filled only in the parts the legend lists: for them, sentences say where in the land. Korea and China are filled whole, as winter lands: for them, the sentence gives only the land’s name. The sea, the river and the island groups in the other lines have no fill of their own.",
+   "key_sha256": "dd64cf2cf7ea223e0aa3d7ea446065719020610ea9a7b8f25069ed670411a832",
+   "note": "Russia is filled only at Kamchatka, Sakhalin and Khabarovsk, and Japan only at Hokkaido, as named by \"Hokkaidō, Japan\". China and Korea are filled whole under Winters from \"to Korea, Japan […]\", and the Sea of […] Amur and the Shantar and Kuril Islands get no fill of their own.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Conservation_status/p2/s4",
+    "wp:Distribution_and_habitat/p1/s3",
+    "wp:Distribution_and_habitat/p1/s2",
+    "wp:Distribution_and_habitat/p1/s2",
+    "wp:lead/p2/s1",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s3"
+   ]
+  },
+  {
+   "bird": "Haliaeetus pelagicus",
+   "fact": "map-5",
+   "kind": "map",
+   "round": "703",
+   "verdict": "true",
+   "line": "On the map the area “People's Republic of China” is filled and listed under “Winters”, for these words of Wikipedia’s: “China”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "ee4e1bc46f8812e5d2922a8d7d7f7ea2a3f91022c21f479c858ed8c5efaf9308",
+   "note": "The sentence \"Many eagles migrate […]\" names China as a winter place. \"Many\" limits the number of eagles, not the place, so it carries the Winters fill under the stated clause.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s2"
+   ]
   }
  ]
 }

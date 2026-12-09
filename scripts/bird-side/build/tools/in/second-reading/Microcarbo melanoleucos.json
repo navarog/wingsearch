@@ -1,0 +1,57 @@
+{
+ "about": "answers of the second reading, one per part (item id, then the number of the part), each with the words that were given",
+ "entries": {
+  "s-1": {
+   "same": true,
+   "note": "The second line is set in small capitals with larger initials (LITTLE CORMORANT.), taken as type style; the first line is in full capitals as in the words.",
+   "words": "Sp. 655. PHALACROCORAX MELANOLEUCUS. Little Cormorant."
+  },
+  "habitat1-1": {
+   "same": true,
+   "note": "The last letter of 'Swan' is oddly formed: it looks like an n whose feet are joined, or a u set upside down. It reads as n, but the letter is not a clean n.",
+   "words": "Little Shag, Colonists of Swan River."
+  },
+  "range2-1": {
+   "same": true,
+   "note": "'no-where' is divided at a line end.",
+   "words": "This Cormorant is dispersed over every part of Australia, wherever a locality suitable for its existence occurs, but is nowhere very abundant."
+  },
+  "habitat2-1": {
+   "same": true,
+   "words": "It evinces a greater preference for deep armlets of the sea, inland rivers and lagoons, than for the rocky shores of the coast."
+  },
+  "food1-1": {
+   "same": true,
+   "note": "'wher-ever' is divided at a line end. The last l of 'individual' is bent and looks a little like a bracket; a raised speck stands after 'perched' at the end of the last line and is taken as dirt, not a mark of punctuation.",
+   "words": "Both in Tasmania and New South Wales and also in South Australia, I observed it far inland, wherever there was sufficient water to afford it a supply of food, a solitary individual, or at most a single pair, being all that was to be seen in any one district; here it may be seen perched"
+  },
+  "food1-2": {
+   "same": true,
+   "words": "erect on its favourite snag of some fallen tree resting on the bed of the river, or on the leafless branch of a Eucalyptus bordering the stream."
+  },
+  "habits1-1": {
+   "same": true,
+   "words": "The shyness of its disposition renders it very difficult of approach, particularly if its natural timidity has been increased by the discharge of a gun in the immediate neighbourhood of its haunts."
+  },
+  "food2-1": {
+   "same": true,
+   "note": "'larvæ' is set with the ligature in the print, as in the words.",
+   "words": "Its food generally consists of fish, but I once observed several individuals, on a lagoon formed by the abundance of rain that had fallen a few days before, busily employed in feeding upon the insects and their larvæ, which the united agency of the warmth and moisture had brought into life; from the muddy state of the water, they had so soiled their silvery neck and breast as to be scarcely recognizable."
+  },
+  "nest1-1": {
+   "same": true,
+   "note": "The last character of 'Melaleucæ' is a ligature in italic type; in this italic the æ and the œ are close in shape, and I read æ but cannot rule out œ for certain from the picture.",
+   "words": "At Port Essington this species is said to construct its nest and rear its young in the tea-trees (Melaleucæ) bordering the rivers near the coast, seven or eight pairs associating for the purpose in a single tree; at this time they are exceedingly pugnacious. The eggs are stated to be six in number, but this requires confirmation."
+  },
+  "size1-1": {
+   "same": true,
+   "note": "'wing-coverts' and 'horn-colour' are both divided at a line end exactly at their hyphen, so the picture cannot show whether the hyphen belongs to the word. A small speck stands under 'is' in 'which is dark'; taken as dirt.",
+   "words": "Crown of the head, a broad line down the back of the neck, back, rump, and flanks deep shining steel-bluish black; wing-coverts and scapularies greyish black, each feather margined with deep black; primaries and tail black; sides of the face, throat, and all the under surface pure white; irides greyish white; bill yellow, except the culmen, which is dark horn-colour; orbits dull reddish brown; throat yellow; legs and feet black."
+  },
+  "sexes1-1": {
+   "same": true,
+   "note": "'sur-face' is divided at a line end.",
+   "words": "The sexes are precisely alike in colouring, and I suspect that the young assume the white plumage of the under surface from the period of their leaving the nest, as I have never met with a specimen in which that part was of any other colour."
+  }
+ }
+}

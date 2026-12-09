@@ -1,0 +1,865 @@
+{
+ "about": "A second reader’s verdict on every line, note, title and name of a page in sections. Each reading is held to the very words read: “key_sha256” is the SHA-256 of the line, then “ ⟵ ”, then the words it rests on joined by “ ¦ ” (sections.reading_key); the generator makes those words anew from the pinned sources and looks the hash up. “rests_on” names where those words stand. The grounds themselves are not kept (they may be sentences of Wikipedia’s); a reader’s note is kept with any row of five words or more of such a sentence cut short. Written by tools/sections_readings.py.",
+ "readings": [
+  {
+   "bird": "Houbaropsis bengalensis",
+   "fact": "lead1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "No other bustard in the world is as rare as this one.",
+   "key_sha256": "cd955c9c277c3abceeb7f5755f30067b2892470f90191b20f90f483d33c7595b",
+   "note": "\"the Bengal florican […]\" carries \"No other bustard in the world is as rare\".",
+   "rests_on": [
+    "wp:Status_and_conservation/p1/s1"
+   ]
+  },
+  {
+   "bird": "Houbaropsis bengalensis",
+   "fact": "alive",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Estimated alive in 2017: fewer than: 1,000 birds",
+   "key_sha256": "425ae9a821a845b93ce0c0d68de3d520f8cc644ceba1ef7a384318d5b714c103",
+   "note": "\"fewer than 1,000 […]\": the number, the \"fewer than\", the \"estimated\" and the year are all kept. The doubled colon is only a fault of layout.",
+   "rests_on": [
+    "wp:lead/p1/s2"
+   ]
+  },
+  {
+   "bird": "Houbaropsis bengalensis",
+   "fact": "lead2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It is found only in tiny scraps of grassland, dotted here and there over South Asia and Southeast Asia.",
+   "key_sha256": "d3c8d5476b5473c6cb7c0a08736e852ba26049c6f75e476891b3816af41d5605",
+   "note": "\"Restricted to tiny […]\" carries the \"only\" and the scattered scraps.",
+   "rests_on": [
+    "wp:Status_and_conservation/p1/s1"
+   ]
+  },
+  {
+   "bird": "Houbaropsis bengalensis",
+   "fact": "lead3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Over the past decades the population has shrunk dramatically.",
+   "key_sha256": "0be573d088d84e5b3ba730e56b7e6aa1616527e58b94aa503191ccb3473e19a1",
+   "note": "\"The population has […]\" says the same as the line.",
+   "rests_on": [
+    "wp:India/p1/s1"
+   ]
+  },
+  {
+   "bird": "Houbaropsis bengalensis",
+   "fact": "lead3b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Nepal’s birds became 30% fewer between 2001 and 2007. In Cambodia the fall sped up early in the 21st century.",
+   "key_sha256": "ccff3ae621a657ce3a21fd4381f1b5bf7ec7bfe0bbcb1c1e6c17b090eb6e89d6",
+   "note": "\"declined by 30 […]\" matches the Nepal part. \"Its rate of […]\" follows the Cambodia sentence, so \"there\" reads as Cambodia.",
+   "rests_on": [
+    "wp:Nepal/p1/s6",
+    "wp:Cambodia/p1/s1",
+    "wp:Cambodia/p1/s2"
+   ]
+  },
+  {
+   "bird": "Houbaropsis bengalensis",
+   "fact": "len",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its length: 66–68 cm",
+   "key_sha256": "81abfaca163ec54346403ec8704c1e91708fa3028a0bf27ce927930c54a8c7f0",
+   "note": "\"range from 66 […]\" matches the figure and its name.",
+   "rests_on": [
+    "wp:Description/p1/s9"
+   ]
+  },
+  {
+   "bird": "Houbaropsis bengalensis",
+   "fact": "tall",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its height, standing: about 55 cm",
+   "key_sha256": "43952a0f108c0e022df5533f86c7e3d2ee834ef331e2c3b4365a6c9385fe8cf1",
+   "note": "\"stand around 55 […]\": the hedge is kept as \"about\".",
+   "rests_on": [
+    "wp:Description/p1/s9"
+   ]
+  },
+  {
+   "bird": "Houbaropsis bengalensis",
+   "fact": "w-f",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "A female’s weight: about 1.7–1.9 kg",
+   "key_sha256": "7ac5810a1c277d6882b6f767ad975444f02e1b02430211bb46170822cd90fafb",
+   "note": "\"The female ... weighs around 1.7 […]\": the hedge is kept as \"about\".",
+   "rests_on": [
+    "wp:Description/p1/s10"
+   ]
+  },
+  {
+   "bird": "Houbaropsis bengalensis",
+   "fact": "w-m",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "A male’s weight: 1.2–1.5 kg",
+   "key_sha256": "b5bbf45e727a69560f680d9d48cb774a463b4c5a3171535069cf876f9d534ac7",
+   "note": "\"a weight of […]\" matches. The source's \"around\" stands before the female figure, not plainly before the male one.",
+   "rests_on": [
+    "wp:Description/p1/s10"
+   ]
+  },
+  {
+   "bird": "Houbaropsis bengalensis",
+   "fact": "look-m",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The male is black on head, neck and underside. The upper side is buff, finely marked with black, and a big white patch stands out on the wing.",
+   "key_sha256": "23d59f4013774d0e329f2e5b9a7423da3dd1c226266e3a4420f706f9b58b3605",
+   "note": "\"black plumage from […]\" and \"upperside is buff […]\" carry the line. So does \"conspicuous large white […]\".",
+   "rests_on": [
+    "wp:Description/p1/s1",
+    "wp:Description/p1/s3"
+   ]
+  },
+  {
+   "bird": "Houbaropsis bengalensis",
+   "fact": "look-mb",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "His head bears a crest, long and lanky, and his neck has long plumes for display.",
+   "key_sha256": "1586b703c002512f917c1f9468f445fba839e39c5a0c20c323428c0b2f989df9",
+   "note": "The grounds say \"Its head carries […].\" That sentence follows the one about the male, so \"his\" is carried.",
+   "rests_on": [
+    "wp:Description/p1/s1",
+    "wp:Description/p1/s2"
+   ]
+  },
+  {
+   "bird": "Houbaropsis bengalensis",
+   "fact": "look-f",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A female is buff-brown, much like a male’s back. Her crown is dark brown, and thin dark streaks mark the side of her neck.",
+   "key_sha256": "76e977f0d23f9bacb3be64728df644ae09ec05866da88744e64c3f82de33a3b2",
+   "note": "The line matches \"buff-brown similar […].\"",
+   "rests_on": [
+    "wp:Description/p1/s6"
+   ]
+  },
+  {
+   "bird": "Houbaropsis bengalensis",
+   "fact": "look-fb",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Birds that are not yet grown up look like a female.",
+   "key_sha256": "46dee96c814cd3597255af0f7c84eba5f1e515889f7fc838988ca77974c043a7",
+   "note": "The line matches \"Immature Bengal floricans […].\"",
+   "rests_on": [
+    "wp:Description/p1/s8"
+   ]
+  },
+  {
+   "bird": "Houbaropsis bengalensis",
+   "fact": "hab1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It lives in open country where the grass is tall and bushes stand here and there.",
+   "key_sha256": "f8f34966d83d42503d4113b617c52d965d130193b085801abde497475bf85338",
+   "note": "The line matches \"open tall grassland […].\"",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p2/s1"
+   ]
+  },
+  {
+   "bird": "Houbaropsis bengalensis",
+   "fact": "hab1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Cogon grass, kans grass and munj grass are among the grasses that matter most to it.",
+   "key_sha256": "6fcdf1365e5d90b41df6c7486c74f6c9a926cfd49052348c1f5c3bae65f8fecc",
+   "note": "The grounds call Cogongrass, Kans Grass and munj grass among \"The most important […]\". \"Among\" keeps that the list has others.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p2/s2"
+   ]
+  },
+  {
+   "bird": "Houbaropsis bengalensis",
+   "fact": "hab2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Females, coloured so as to be hard to see, prefer high grassland with plenty of sugarcane.",
+   "key_sha256": "782958c57da6afab2942a63ded5017f9e316ee0f2375dff0f3c3c48bf4d2747d",
+   "note": "The line matches \"the cryptically-coloured […].\"",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p2/s4"
+   ]
+  },
+  {
+   "bird": "Houbaropsis bengalensis",
+   "fact": "hab3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Studies suggest that it is not an especially shy bird. It seems to keep away from where people live mainly because it cannot bear land being cleared for farming.",
+   "key_sha256": "859b891cd762a82c3d4b6046c8357c5420961c9cbe78859c70c16d45b26a72b6",
+   "note": "The line keeps the hedges of \"Studies indicate\", \"not a particularly shy\", \"apparent intolerance\" and \"chiefly due to […]\".",
+   "rests_on": [
+    "wp:Nepal/p2/s2"
+   ]
+  },
+  {
+   "bird": "Houbaropsis bengalensis",
+   "fact": "hab3b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It seems to cope quite well with pastures, and with villagers harvesting tall grass on common land in the traditional way, for building and handicraft.",
+   "key_sha256": "a1794cf9f9f95ff8255d586359d414af6966f118a556d3488c7dc8acb27c435d",
+   "note": "The line keeps the hedge of \"Pastures and the […]\".",
+   "rests_on": [
+    "wp:Nepal/p2/s3"
+   ]
+  },
+  {
+   "bird": "Houbaropsis bengalensis",
+   "fact": "beh1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "As a rule it is silent. When something disturbs it, it gives a metallic call: chik-chik-chik.",
+   "key_sha256": "b0c8e979214bc826cd3f6edda2612f354df5b56fc188c597557844ad358dc2b6",
+   "note": "The line matches \"normally silent but […].\" \"As a rule\" keeps \"normally\".",
+   "rests_on": [
+    "wp:Description/p2/s1"
+   ]
+  },
+  {
+   "bird": "Houbaropsis bengalensis",
+   "fact": "beh1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A male that is displaying croaks, and also makes a deep humming sound.",
+   "key_sha256": "10ea4ae3e81d722ad273241f2e6e49083a4a2f77afd32f0331c245071352d543",
+   "note": "The line matches \"Displaying males croak […].\"",
+   "rests_on": [
+    "wp:Description/p2/s2"
+   ]
+  },
+  {
+   "bird": "Houbaropsis bengalensis",
+   "fact": "beh2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Males are far easier to see than females. That is truest from March to May, the months of their stunning courtship display.",
+   "key_sha256": "57e05818aa7fb7e8f2e81b8220bab8c7de98942c2b3e958167ebc77fa1f3a3be",
+   "note": "Matches \"Particular between March […]\". Leaving out the females' habitat is allowed.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p2/s4"
+   ]
+  },
+  {
+   "bird": "Houbaropsis bengalensis",
+   "fact": "beh2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "When a male flies, his wings look white all over, apart from the dark primary feathers.",
+   "key_sha256": "47e7ce54201e70396319c8025cf13c246fa717004d7fb7735f4f02790f617706",
+   "note": "Matches \"the male's wings […]\".",
+   "rests_on": [
+    "wp:Description/p1/s4"
+   ]
+  },
+  {
+   "bird": "Houbaropsis bengalensis",
+   "fact": "beh3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It is usually met with early in the morning and in the evening.",
+   "key_sha256": "2418fa878159ceae17724e99f00deae130a3520f071be2d0b61dd54933fceb2b",
+   "note": "The hedge is kept: \"usually encountered in […]\".",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p2/s3"
+   ]
+  },
+  {
+   "bird": "Houbaropsis bengalensis",
+   "fact": "beh3b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "March to August is the breeding season. It is easiest to spot then, and that is when most counts of the birds are made.",
+   "key_sha256": "1940f179376ff905cede96ee855aecf1109676c3ff94f59e760d76a0a132fb32",
+   "note": "Matches \"most easily spotted […]\". \"Counts\" is a plainer word for censuses.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p2/s3"
+   ]
+  },
+  {
+   "bird": "Houbaropsis bengalensis",
+   "fact": "beh4",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "For the most part it stays all year where it breeds. Round Tonlé Sap in Cambodia, though, it breeds on grassland near the lake; when the wet season floods that land, it moves off, away from the water.",
+   "key_sha256": "252cb1e44d49b8c053c4306e5cb4b6206a8703fa80b3bcf1a2ed22859075cea4",
+   "note": "\"Mostly resident on […]\" is kept as \"for the most part\". The Tonlé Sap detail matches \"use grasslands near […]\".",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s4"
+   ]
+  },
+  {
+   "bird": "Houbaropsis bengalensis",
+   "fact": "beh4b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In winter the birds of the Terai seem to go to warmer places in the lowlands. These journeys are not long: probably no more than a few dozen kilometres.",
+   "key_sha256": "2e990de97004fdd3715c786b52fbe4758ccde12e0547f3767d74fe66a53d1808",
+   "note": "The hedges are kept: \"seems to move […]\".",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s5",
+    "wp:Distribution_and_habitat/p1/s6"
+   ]
+  },
+  {
+   "bird": "Houbaropsis bengalensis",
+   "fact": "which",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Nepal is filled whole, though the sentence names only its Terai. Uttar Pradesh and Cambodia are filled whole too.",
+   "key_sha256": "2bbc2a01b8b3258fe91ab3e1d178a066d475ba63a23f38a17fdfaf2f98e67a2f",
+   "note": "The legend shows Lives for \"Terai of Nepal\" filled on the map as Nepal, and Lives for Uttar Pradesh and Cambodia. The line correctly says Nepal is filled whole while the sentence names only its Terai.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s2",
+    "wp:lead/p1/s1"
+   ]
+  },
+  {
+   "bird": "Houbaropsis bengalensis",
+   "fact": "rng1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its home is in Cambodia, in Vietnam and on the Indian subcontinent. It lives in two populations, cut off from each other.",
+   "key_sha256": "b024112f133b701eb7a4d562c5ab8617dc4bdc6496b267f764990fb991127c3c",
+   "note": "Matches \"native to the […]\" and \"two disjunct populations\".",
+   "rests_on": [
+    "wp:lead/p1/s1",
+    "wp:Distribution_and_habitat/p1/s1"
+   ]
+  },
+  {
+   "bird": "Houbaropsis bengalensis",
+   "fact": "rng2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "One reaches from Uttar Pradesh, by way of Nepal’s Terai, as far as India’s Assam and Arunachal Pradesh. Historically it reached Bangladesh too.",
+   "key_sha256": "b55ea35e62c6b68bd9a59242783ab0f327dfab223d9037556ed53518bd0ad487",
+   "note": "Matches \"from Uttar Pradesh […]\".",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s2"
+   ]
+  },
+  {
+   "bird": "Houbaropsis bengalensis",
+   "fact": "rng2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In Nepal it lives almost only inside protected land: the national parks of Chitwan, Bardia and Shuklaphanta.",
+   "key_sha256": "b414050fe9f30863bbc8c257b2d896b576728500cf7ec24552a927f3f7f4f30f",
+   "note": "\"Essentially restricted to […]\" is fairly rendered as \"almost only\" inside those parks.",
+   "rests_on": [
+    "wp:Nepal/p1/s1"
+   ]
+  },
+  {
+   "bird": "Houbaropsis bengalensis",
+   "fact": "rng3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The other lives in Cambodia, and perhaps in the south of Vietnam next to it.",
+   "key_sha256": "0c3212f66f5b453109df9282a74079954f4db38d75481bc610d83593b08ec85f",
+   "note": "Matches \"occurs in Cambodia […]\", and the hedge \"perhaps\" is kept.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s3"
+   ]
+  },
+  {
+   "bird": "Houbaropsis bengalensis",
+   "fact": "rng3b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Within Cambodia, Kampong Thom Province has most of them; Siem Reap Province has fewer.",
+   "key_sha256": "06a8e6cb0b25746e32ab4bc1dfbd269da65826b0e18d548a735765f52d8a2be9",
+   "note": "\"mostly found in […]\" carries the line. Leaving out the possible remnants elsewhere is an omission, not a fault.",
+   "rests_on": [
+    "wp:Cambodia/p1/s1"
+   ]
+  },
+  {
+   "bird": "Houbaropsis bengalensis",
+   "fact": "status-wp",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The Red List of 2007 moved the bird up to Critically Endangered; until then it was listed as Endangered.",
+   "key_sha256": "ed497c895068b71acf4d1554144d70f927ff3c5ecb77a1378b9a457e5865ad57",
+   "note": "Matches \"uplisted from Endangered […]\".",
+   "rests_on": [
+    "wp:India/p1/s3"
+   ]
+  },
+  {
+   "bird": "Houbaropsis bengalensis",
+   "fact": "pop-sa",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Grown birds left in South Asia: under 350 birds",
+   "key_sha256": "d4057d4d1568f59300799463859b4dd840b912cffdecb3f34c56ddf1bad7d5a2",
+   "note": "Matches \"the South Asian […]\". \"Under\" keeps the bound, and \"grown birds\" is a plain word for adults.",
+   "rests_on": [
+    "wp:Status_and_conservation/p1/s3"
+   ]
+  },
+  {
+   "bird": "Houbaropsis bengalensis",
+   "fact": "share-in",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "South Asia’s grown birds found in India: about 85%",
+   "key_sha256": "ef0ebbf0541ab9f6b279c9ce0d4d5371a1516da3f7445d16a361631ef0405da0",
+   "note": "Matches \"about 85% of […]\", said of the South Asian adult birds, with the hedge \"about\" kept.",
+   "rests_on": [
+    "wp:Status_and_conservation/p1/s3"
+   ]
+  },
+  {
+   "bird": "Houbaropsis bengalensis",
+   "fact": "nep-s",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Shuklaphanta, estimated in 2001: 20 […]",
+   "key_sha256": "1b8978e2f9189b8cb317b2b4b342e15f656dc398409a69cbaa516053653b28cf",
+   "note": "Matches \"In 2001, 20 […]\".",
+   "rests_on": [
+    "wp:Nepal/p1/s3"
+   ]
+  },
+  {
+   "bird": "Houbaropsis bengalensis",
+   "fact": "nep-b",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Bardia, estimated in 2001: 6–10 birds",
+   "key_sha256": "9bd945254b1b9e033d5027f9067fd13c8e79b5cab9f1bf5d5e92785df2683d2c",
+   "note": "Matches \"6–10 birds […]\", under \"In 2001 ... were estimated\".",
+   "rests_on": [
+    "wp:Nepal/p1/s3"
+   ]
+  },
+  {
+   "bird": "Houbaropsis bengalensis",
+   "fact": "nep-c",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Chitwan, estimated in 2001: 6–22 birds",
+   "key_sha256": "ec636226d92db163413752feb78d062335df1eab03935128f4e1dec9eadc3853",
+   "note": "Matches \"6–22 birds […]\", under \"In 2001 ... were estimated\".",
+   "rests_on": [
+    "wp:Nepal/p1/s3"
+   ]
+  },
+  {
+   "bird": "Houbaropsis bengalensis",
+   "fact": "con1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "More and more, the danger is that its land is turned over to intensive farming, above all to grow rice in the dry season.",
+   "key_sha256": "91f448c0dd5e69eac22e8b820542176c1705a4a4f353b817b5f28e96a17b0e12",
+   "note": "Matches \"increasingly threatened by […]\".",
+   "rests_on": [
+    "wp:Status_and_conservation/p1/s2"
+   ]
+  },
+  {
+   "bird": "Houbaropsis bengalensis",
+   "fact": "con1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In Southeast Asia poaching remains a problem.",
+   "key_sha256": "ff0c60fc9e6130949409e5dc1b2f7e72d90478df79f09b65618a2e847a35f7ab",
+   "note": "Matches \"Poaching continues to […]\".",
+   "rests_on": [
+    "wp:Status_and_conservation/p1/s3"
+   ]
+  },
+  {
+   "bird": "Houbaropsis bengalensis",
+   "fact": "ff1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Gathering wood can help this bird. Where people take their firewood and timber from the grassland and not from the forest, the florican can gain from it.",
+   "key_sha256": "5c521ebd8acce1bf6ee2663e03b99e6bc299b0902780f97da62b9f3f0cbb443d",
+   "note": "Grounds: \"If firewood and […].\" The line keeps both the condition and the \"can\".",
+   "rests_on": [
+    "wp:Nepal/p3/s3"
+   ]
+  },
+  {
+   "bird": "Houbaropsis bengalensis",
+   "fact": "ff1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Woody plants that spread into the grassland add to the loss of its home in countries such as India and Nepal. In Nepal, sal and saj are two trees that do so.",
+   "key_sha256": "2e5069f3c5b65f8b8f35831deb31fe0ae2db0ae7261ad6e0bbbad0da1ec1a765",
+   "note": "Grounds: \"Woody plant encroachment […]\" and sal and saj \"have been identified […]\". The line matches both.",
+   "rests_on": [
+    "wp:Nepal/p3/s1",
+    "wp:Nepal/p3/s2"
+   ]
+  },
+  {
+   "bird": "Houbaropsis bengalensis",
+   "fact": "ff2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In Cambodia, 350 square kilometres have been named as areas where the land is used in ways that also help the florican. A public programme tells schoolchildren about the bird, too.",
+   "key_sha256": "cf4e2928e703855eafd0251d2db578d467bb31ad8723e6ccc4ea347705a024e7",
+   "note": "Grounds: \"350 square kilometres ... designated as 'Integrated […]\" and \"a public education […]\". The figure, unit and purpose all match.",
+   "rests_on": [
+    "wp:Cambodia/p1/s3",
+    "wp:Cambodia/p1/s4"
+   ]
+  },
+  {
+   "bird": "Houbaropsis bengalensis",
+   "fact": "ff3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The males’ courtship display was discussed by many naturalists who travelled in British India. Today it draws tourists, and local people earn money from them.",
+   "key_sha256": "754479569e25897bdd89e445d18823bdd29db195f38abf1216cccfc1582d71a2",
+   "note": "Grounds: \"discussed by many […].\" The line follows this closely.",
+   "rests_on": [
+    "wp:Nepal/p2/s1"
+   ]
+  },
+  {
+   "bird": "Houbaropsis bengalensis",
+   "fact": "nam1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Another name for it is the Bengal bustard.",
+   "key_sha256": "82c942304ce94128e98df8d36642effd3d372ead8005424d01e740ae75a80acd",
+   "note": "Grounds: \"also called the […]\".",
+   "rests_on": [
+    "wp:lead/p1/s1"
+   ]
+  },
+  {
+   "bird": "Houbaropsis bengalensis",
+   "fact": "nam1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its genus, Houbaropsis, has no other member.",
+   "key_sha256": "961217dca8dbd37f8496e6d1fdd9d739e090918f832dabe2d9c2e1e382c40972",
+   "note": "Grounds: \"It is the […].\"",
+   "rests_on": [
+    "wp:lead/p1/s3"
+   ]
+  },
+  {
+   "bird": "Houbaropsis bengalensis",
+   "fact": "nam2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Only one other bird looks even a little like a grown male: the lesser florican.",
+   "key_sha256": "4338e87e92820dfb6aacde6dea67cf30e046fe41da3f6572b9ff5c30399e503c",
+   "note": "Grounds: \"The only bird […].\" The line keeps \"only\", \"even a little\" and \"grown male\".",
+   "rests_on": [
+    "wp:Description/p3/s1"
+   ]
+  },
+  {
+   "bird": "Houbaropsis bengalensis",
+   "fact": "nam2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The lesser florican is smaller, with a slimmer neck. Its males have plume tufts on the cheeks where this bird has a crest, and a band of white runs between their neck and their back.",
+   "key_sha256": "daa8dc1984ed67e70204e61d3074e951cc0c5d5215e11f28214d2d2dfe8397ee",
+   "note": "Grounds: \"a smaller, slimmer […].\" The line leaves out the pennant-like tips, which is allowed.",
+   "rests_on": [
+    "wp:Description/p3/s1",
+    "wp:Description/p3/s2"
+   ]
+  },
+  {
+   "bird": "Houbaropsis bengalensis",
+   "fact": "nam3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A young Bengal florican is easy to mistake for a female lesser florican.",
+   "key_sha256": "820b032124176b2ff43775d4f6c2af03c24d331b5e7046da1dadb1bf065cf334",
+   "note": "Grounds: \"young Bengal floricans […].\"",
+   "rests_on": [
+    "wp:Description/p3/s3"
+   ]
+  },
+  {
+   "bird": "Houbaropsis bengalensis",
+   "fact": "nf-span",
+   "kind": "none",
+   "round": "601",
+   "verdict": "true",
+   "line": "Looked for, and not found: a wingspan. Read for it: Wikipedia, “Bengal florican”, the revision of 26 November 2026: no sentence gives one, and no list, caption or box of the article does. Wikidata, item Q809610, as it stood on 10 September 2026: it has no statement of a wingspan.",
+   "key_sha256": "e8bac4ba36a9198ba92b0fd8d49fd49aff4c0b09dd9a1d2c1e001be0fb2ab87b",
+   "note": "No sentence, caption, list or box row of the article gives a wingspan; the only figures are length (66–68 cm), height (around 55 cm) and weights. The Wikidata item has no P2050 statement, only P141, P2067, P7770 and P181."
+  },
+  {
+   "bird": "Houbaropsis bengalensis",
+   "fact": "nf-clutch",
+   "kind": "none",
+   "round": "601",
+   "verdict": "true",
+   "line": "Looked for, and not found: the number of eggs in a clutch. Read for it: Wikipedia, “Bengal florican”, the revision of 26 November 2026: no sentence speaks of its eggs or of its nest, and no list, caption or box of the article does. Wikidata, item Q809610, as it stood on 10 September 2026: it has no statement of a clutch.",
+   "key_sha256": "5a9e8b8101478f22011f510f42d56261d423dea77636234ecd5290e1711fc4bd",
+   "note": "No sentence, list, caption or box of the article speaks of eggs, a nest or a clutch; the nearest are 'breeding grounds' and 'the year's offspring'. Wikidata gives an incubation period (P7770, 26 days) but no litter size (P7725) or clutch statement."
+  },
+  {
+   "bird": "Houbaropsis bengalensis",
+   "fact": "note-1",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "Both figures are for grown birds.",
+   "key_sha256": "9ee90142cd17db9c64c472eafe66b519b233c600bbc940759461df2c12548204",
+   "note": "'Adult Bengal floricans […] … tall': both figures are said of adults.",
+   "rests_on": [
+    "wp:Description/p1/s9",
+    "wp:Description/p1/s9"
+   ]
+  },
+  {
+   "bird": "Houbaropsis bengalensis",
+   "fact": "note-2",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The female is the bigger bird.",
+   "key_sha256": "15bb367994350a3845143bab7ac7776d174885e0ca97d15cd1fc03b0ef76b04f",
+   "note": "'The female is […]'.",
+   "rests_on": [
+    "wp:Description/p1/s10",
+    "wp:Description/p1/s10"
+   ]
+  },
+  {
+   "bird": "Houbaropsis bengalensis",
+   "fact": "note-3",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "Filled only for sentences of Wikipedia’s. Of India, Uttar Pradesh alone is filled. Assam and Arunachal Pradesh, the far end of the stretch in the second line below, are left plain; so are Bangladesh, which that line gives only for the past, and Vietnam, of whose south the third line says only “perhaps”.",
+   "key_sha256": "7c5e04156ed089e631fc36e2012bfc63140c088415d5bc6248f19a660a61cb49",
+   "note": "The map lists 'Lives: Uttar Pradesh, Nepal, Cambodia', so Assam, Arunachal Pradesh, Bangladesh and Vietnam are unfilled. The line rightly says Bangladesh is given 'historically' and southern Vietnam only 'perhaps' in the third line. The lead names Vietnam as native without a hedge, but the note speaks only of the third line's words.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s2",
+    "wp:Distribution_and_habitat/p1/s2",
+    "wp:lead/p1/s1",
+    "wp:lead/p1/s1",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s2",
+    "wp:Distribution_and_habitat/p1/s3"
+   ]
+  },
+  {
+   "bird": "Houbaropsis bengalensis",
+   "fact": "note-4",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "Three places in Nepal, as estimated in 2001.",
+   "key_sha256": "3d40f8074898a625def1299a0c31ae1fcb9ca9b94c1d6377d38965ac70186574",
+   "note": "'In 2001, 20 […]'. These are three places in Nepal, the section is Nepal's, and the hedge 'estimated' is kept.",
+   "rests_on": [
+    "wp:Nepal/p1/s3",
+    "wp:Nepal/p1/s3",
+    "wp:Nepal/p1/s3"
+   ]
+  },
+  {
+   "bird": "Houbaropsis bengalensis",
+   "fact": "map-1",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Uttar Pradesh” is filled and listed under “Lives”, for these words of Wikipedia’s: “Uttar Pradesh”. The page fills it by this clause of its rule: the sentence names the land as an end of the bird’s range, and on the map it joins the other fills.",
+   "key_sha256": "789743e6667d2e09ccd2cb27ee53f7b6f6f63a6073838aeb69d973aae475d882",
+   "note": "'One occurs from […]…': the population occurs from Uttar Pradesh, so the bird is said to live there, at one end of its range.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s2"
+   ]
+  },
+  {
+   "bird": "Houbaropsis bengalensis",
+   "fact": "map-2",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Nepal” is filled and listed under “Lives”, for these words of Wikipedia’s: “Terai of Nepal”. The page fills it by this clause of its rule: the sentence names a part of the land; a part fills the land whole, as a book’s part does.",
+   "key_sha256": "b4df787bee99dba2081411f4da5440f152f4e29a6b4331240d71de5c890c15d1",
+   "note": "'through the Terai […]': the bird occurs in the Terai, a part of Nepal. Under the page's rule a part fills the whole land, though the sentence speaks only of the Terai.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s2"
+   ]
+  },
+  {
+   "bird": "Houbaropsis bengalensis",
+   "fact": "map-3",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Cambodia” is filled and listed under “Lives”, for these words of Wikipedia’s: “Cambodia”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "1fcdadf50ae43b732b18fb082489cdec1e09e6002492abf63a58b1644a6404b3",
+   "note": "'a bustard species […]' names Cambodia without a hedge. The 'other' population 'occurs in Cambodia' also carries it.",
+   "rests_on": [
+    "wp:lead/p1/s1"
+   ]
+  },
+  {
+   "bird": "Houbaropsis bengalensis",
+   "fact": "status-read-1",
+   "kind": "status",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wikidata gives this bird the Red List status “critically endangered” (from the Red List’s edition of 2021). The sentence of Wikipedia’s given as the ground states no other Red List status of the bird, and no newer year for its Red List status: the page need not show it beside Wikidata’s.",
+   "key_sha256": "81b1b88197cd3c80284c6b5c3e0a1ea6fcddb5620db226d62a28c82f7e03cf69",
+   "note": "'listed as Critically […]' states the same status. The year 2017 is that of the population estimate and is older than 2021 in any case.",
+   "rests_on": [
+    "wp:lead/p1/s2"
+   ]
+  },
+  {
+   "bird": "Houbaropsis bengalensis",
+   "fact": "label-1",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "The rarest bustard",
+   "key_sha256": "cfae75ae8b84565b27f314e319af3e1984a0a58598155ac8a1cded02d37eb641",
+   "note": "'the Bengal florican […]' carries the title, and the statements under it are about its rarity and decline.",
+   "rests_on": [
+    "wp:Status_and_conservation/p1/s1",
+    "wp:lead/p1/s2",
+    "wp:Status_and_conservation/p1/s1",
+    "wp:India/p1/s1",
+    "wp:Nepal/p1/s6",
+    "wp:Cambodia/p1/s1",
+    "wp:Cambodia/p1/s2"
+   ]
+  },
+  {
+   "bird": "Houbaropsis bengalensis",
+   "fact": "label-2",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Size and look",
+   "key_sha256": "1d16f176be42f0936fd199d43eb6ee89fe788a5a0840311e73eefc32aa86214e",
+   "note": "The title fits what stands under it: the lengths, height and weights ('66–68 cm', 'around 55 cm', 'around 1.7–1.9 kg', '1.2–1.5 kg') are size, and the male, female and immature plumage lines are look. It claims nothing beyond them.",
+   "rests_on": [
+    "wp:Description/p1/s9",
+    "wp:Description/p1/s9",
+    "wp:Description/p1/s10",
+    "wp:Description/p1/s10",
+    "wp:Description/p1/s1",
+    "wp:Description/p1/s3",
+    "wp:Description/p1/s1",
+    "wp:Description/p1/s2",
+    "wp:Description/p1/s6",
+    "wp:Description/p1/s8"
+   ]
+  },
+  {
+   "bird": "Houbaropsis bengalensis",
+   "fact": "label-3",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its names, and a look-alike",
+   "key_sha256": "5c44a8df58b3da23c782dfda7cf7cf8d8cf1a2b7c025714f67ec1470fc192c57",
+   "note": "'Its names' covers 'also called the […]' and the genus line 'only member of […]'. 'A look-alike' covers 'The only bird […] … is the lesser florican' and the lines on telling it apart. The title claims nothing more.",
+   "rests_on": [
+    "wp:lead/p1/s1",
+    "wp:lead/p1/s3",
+    "wp:Description/p3/s1",
+    "wp:Description/p3/s1",
+    "wp:Description/p3/s2",
+    "wp:Description/p3/s3"
+   ]
+  },
+  {
+   "bird": "Houbaropsis bengalensis",
+   "fact": "note-3",
+   "kind": "note",
+   "round": "603",
+   "verdict": "true",
+   "line": "Filled only for sentences of Wikipedia’s: Uttar Pradesh, Nepal and Cambodia. Nothing else of South Asia, of Southeast Asia or of the Indian subcontinent is filled, and of India only Uttar Pradesh. Assam and Arunachal Pradesh, the far end of the stretch in the second line below, are left plain; so are Bangladesh, which that line gives only for the past, and Vietnam, of whose south the third line says only “perhaps”.",
+   "key_sha256": "7ee0c24bb48751d04c37f0008d5048dad9f3b68bc8e66a4bad6dc7c26c50f044",
+   "note": "The map lists 'Lives: Uttar Pradesh, Nepal, Cambodia' only. This fits 'from Uttar Pradesh […]… and historically to Bangladesh' and 'Cambodia and perhaps […]'. The note's account of what is left plain, and why (far end of the stretch, past only, 'perhaps'), matches those lines.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s2",
+    "wp:Distribution_and_habitat/p1/s2",
+    "wp:lead/p1/s1",
+    "wp:Status_and_conservation/p1/s1",
+    "wp:lead/p1/s1",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s2",
+    "wp:Distribution_and_habitat/p1/s3"
+   ]
+  }
+ ]
+}

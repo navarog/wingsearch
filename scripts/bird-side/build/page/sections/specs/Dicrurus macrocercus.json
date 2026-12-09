@@ -1,0 +1,838 @@
+{
+ "bird": "Dicrurus macrocercus",
+ "slug": "black-drongo",
+ "name": "Black Drongo",
+ "sources": {
+  "wikipedia": "Black_drongo",
+  "wikidata": "Q46435"
+ },
+ "why": [
+  "The article’s opening says what the bird is known for: it goes for birds far bigger than itself, and has the informal name king crow for it; the 1880 book has the same name from Sri Lanka. So the lead is the king crow, with the bird’s length on a ruler; the page has no picture, because the packet names no figure of the book.",
+  "The book is one of the birds of Sri Lanka, where it found the bird in the north of the island alone; the page tells that as the book’s, gives the book’s measures in the book’s own inches, and fills the map from the book’s words and, for the lands the book does not name, from the article’s sentences. Days on the eggs and in the nest stand on one ruler."
+ ],
+ "parts": [
+  {
+   "part": "lead",
+   "title": "The king crow",
+   "tiles": [
+    {
+     "line": {
+      "id": "lead1",
+      "say": "Aggressive and fearless: though only 28 cm long, it will attack far bigger birds that come into the territory where it nests, birds of prey and crows among them.",
+      "on": [
+       "wp:Description/p2/s1"
+      ]
+     },
+     "more": {
+      "id": "lead1b",
+      "say": "It is so aggressive that, while mobbing a large bird of prey, it may sometimes land on it and peck it.",
+      "on": [
+       "wp:Growth_and_development/p2/s1"
+      ]
+     },
+     "big": true
+    },
+    {
+     "line": {
+      "id": "lead2",
+      "say": "For that, people have called it the king crow: an informal name.",
+      "on": [
+       "wp:lead/p2/s2"
+      ]
+     }
+    },
+    {
+     "ruler": {
+      "rows": [
+       {
+        "label": "Its length",
+        "stat": {
+         "id": "len",
+         "fig": "28",
+         "unit": "cm",
+         "as": "28 cm",
+         "on": [
+          "wp:lead/p1/s3"
+         ]
+        }
+       }
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "lead3",
+      "say": "Smaller birds often nest close to a nesting drongo, in the neighbourhood it guards so well.",
+      "on": [
+       "wp:lead/p2/s3"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "size",
+   "title": "Size and look",
+   "tiles": [
+    {
+     "line": {
+      "id": "look1",
+      "say": "The whole bird is glossy black, and its tail ends in a wide fork.",
+      "on": [
+       "wp:Description/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "races",
+      "say": "Not all are the same size: birds of northern India are larger than those of Sri Lanka, and those of peninsular India come in between.",
+      "on": [
+       "wp:Taxonomy_and_systematics/p2/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "size-book",
+      "say": "An 1880 book on the birds of Sri Lanka gives these measures of the grown male and female:",
+      "on": [
+       "size10"
+      ]
+     },
+     "more": {
+      "id": "size-book-q",
+      "quote": "size10",
+      "from": "Length 10·75",
+      "to": "depth of fork 2·1"
+     }
+    },
+    {
+     "line": {
+      "id": "span",
+      "say": "Wikidata gives the spread of its wings as 0.384 metre (38.4 cm), from a study of the risk of birds colliding at a wind farm in India’s Western Ghats.",
+      "on": [
+       "wd:P2050"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "habitat",
+   "tiles": [
+    {
+     "line": {
+      "id": "hab1",
+      "say": "It lives mostly in open country, and can be found in fields, on savanna and in towns and cities.",
+      "on": [
+       "wp:Distribution_and_habitat/p1/s1",
+       "wp:Distribution_and_habitat/p1/s5"
+      ]
+     },
+     "more": {
+      "id": "hab1b",
+      "say": "With its short legs it sits upright: on an electricity wire, on a bare perch, on a thorny bush.",
+      "on": [
+       "wp:Description/p2/s4"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "hab2",
+      "say": "In Sri Lanka, an 1880 book found it on open land, tobacco fields and pastures, bushy plains and scattered thorny jungle.",
+      "on": [
+       "food1"
+      ]
+     },
+     "more": {
+      "id": "hab2b",
+      "say": "The same book says it is often to be seen sitting quietly on the backs of cattle, or on fence tops near the bungalows of Jaffna.",
+      "on": [
+       "food1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "food",
+   "tiles": [
+    {
+     "tiles": [
+      {
+       "icon": "delapouite/cricket",
+       "word": {
+        "id": "eat1",
+        "wpw": "wp:Food_and_foraging/p1/s2",
+        "from": "grasshoppers"
+       }
+      },
+      {
+       "icon": "delapouite/flying-beetle",
+       "word": {
+        "id": "eat2",
+        "wpw": "wp:Food_and_foraging/p1/s2",
+        "from": "beetles"
+       }
+      },
+      {
+       "icon": "delapouite/ant",
+       "word": {
+        "id": "eat3",
+        "wpw": "wp:Food_and_foraging/p1/s2",
+        "from": "ants"
+       }
+      }
+     ],
+     "tiles_note": "The words under the pictures are Wikipedia’s. A scarab beetle stands for “beetles”."
+    },
+    {
+     "line": {
+      "id": "food1",
+      "say": "It feeds mainly on insects. Beetles, moths, ants, bees, wasps, termites, cicadas, grasshoppers and dragonflies are among those named.",
+      "on": [
+       "wp:Food_and_foraging/p1/s2"
+      ]
+     },
+     "more": {
+      "id": "food1b",
+      "say": "An 1880 book gives its principal food as beetles (the book says Coleoptera), grasshoppers, winged termites, and ticks, which it takes from cattle.",
+      "on": [
+       "food2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "food2",
+      "say": "It is mostly a hunter of insects in the air, but it also picks food off plants or from the ground.",
+      "on": [
+       "wp:Distribution_and_habitat/p1/s2"
+      ]
+     },
+     "more": {
+      "id": "food2b",
+      "say": "Where a field is being ploughed they gather for the caterpillars and beetle grubs laid bare: as many as 35 of them have been seen.",
+      "on": [
+       "wp:Food_and_foraging/p1/s4",
+       "wp:Food_and_foraging/p1/s5"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "nesting",
+   "tiles": [
+    {
+     "figs": [
+      {
+       "kicker": "Eggs in a clutch, usually",
+       "stat": {
+        "id": "clutch",
+        "wpw": "wp:Nesting_and_breeding/p1/s8",
+        "from": "three or rarely four eggs"
+       }
+      }
+     ]
+    },
+    {
+     "ruler": {
+      "rows": [
+       {
+        "label": "Sitting on the eggs",
+        "stat": {
+         "id": "incub",
+         "fig": "14–15",
+         "unit": "days",
+         "as": "14 to 15 days",
+         "on": [
+          "wp:Nesting_and_breeding/p1/s11"
+         ]
+        }
+       },
+       {
+        "label": "Young in the nest",
+        "other": true,
+        "stat": {
+         "id": "fledge",
+         "fig": "16–20",
+         "unit": "days",
+         "as": "about 16 to 20 days",
+         "on": [
+          "wp:Growth_and_development/p1/s5"
+         ],
+         "q": "about"
+        }
+       }
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nest1",
+      "say": "The nest is a thin cup of sticks, set where an outer branch of a tree forks. The pair builds it together, in a week.",
+      "on": [
+       "wp:Nesting_and_breeding/p1/s6",
+       "wp:Nesting_and_breeding/p1/s8"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "eggs1",
+      "say": "The eggs range from a pale cream to red, marked and spotted. One egg is 26 mm in length and 19 mm across. An 1880 book gives the size in inches:",
+      "on": [
+       "wp:Nesting_and_breeding/p1/s10",
+       "size9"
+      ]
+     },
+     "more": {
+      "id": "eggs-book-q",
+      "quote": "size9",
+      "from": "The average of 150 eggs",
+      "to": "those of our Ceylonese birds"
+     }
+    },
+    {
+     "card": {
+      "id": "card-nest",
+      "card": "nest"
+     },
+     "label": "On the game card, the nest is:"
+    }
+   ]
+  },
+  {
+   "part": "behaviour",
+   "tiles": [
+    {
+     "wp": {
+      "id": "call",
+      "wpq": "wp:Description/p3/s1",
+      "from": "a wide range of calls",
+      "to": "that of the shikra"
+     },
+     "lead_in": "Its calls, in Wikipedia’s words"
+    },
+    {
+     "line": {
+      "id": "day",
+      "say": "It is up and about at dawn, very early, and many other birds have gone to roost before it does.",
+      "on": [
+       "wp:Food_and_foraging/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "court",
+      "say": "Courtship can include chases full of aerobatics. A pair may lock beaks and wings together, and sometimes the two fall to the ground.",
+      "on": [
+       "wp:Nesting_and_breeding/p1/s3"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "range",
+   "map": {
+    "fills": [
+     {
+      "area": "LKA",
+      "kind": "lives",
+      "word": {
+       "id": "map1",
+       "word": "voice2",
+       "from": "a very singular distribution in Ceylon",
+       "to": "a very singular distribution in Ceylon"
+      }
+     },
+     {
+      "area": [
+       "IND",
+       "MMR"
+      ],
+      "kind": "lives",
+      "word": {
+       "id": "map2",
+       "word": "range14",
+       "from": "throughout the whole of India",
+       "to": "through Assam and Burmah"
+      }
+     },
+     {
+      "area": "CHN",
+      "kind": "lives",
+      "word": {
+       "id": "map3",
+       "word": "range13",
+       "from": "namely China",
+       "to": "found throughout it"
+      }
+     },
+     {
+      "area": [
+       "TWN",
+       "THA"
+      ],
+      "kind": "lives",
+      "word": {
+       "id": "map4",
+       "word": "range13",
+       "from": "the island of Formosa",
+       "to": "it extends into Siam"
+      }
+     }
+    ],
+    "not_drawn": []
+   },
+   "which": {
+    "id": "which",
+    "say": "Sri Lanka is filled whole, though the book confines the bird to the Jaffna peninsula and the north-west coast of the island. Java, which the book also names, is filled for a sentence of Wikipedia’s.",
+    "on": [
+     "voice2",
+     "range3",
+     "range13"
+    ]
+   },
+   "map_wikipedia": [
+    {
+     "area": "IRN",
+     "kind": "lives",
+     "rule": "end",
+     "word": {
+      "id": "mapw1",
+      "wpw": "wp:lead/p1/s2",
+      "from": "Iran"
+     }
+    },
+    {
+     "area": "PAK",
+     "kind": "lives",
+     "rule": "named",
+     "word": {
+      "id": "mapw2",
+      "wpw": "wp:lead/p1/s2",
+      "from": "Pakistan"
+     }
+    },
+    {
+     "area": "BGD",
+     "kind": "lives",
+     "rule": "named",
+     "word": {
+      "id": "mapw3",
+      "wpw": "wp:lead/p1/s2",
+      "from": "Bangladesh"
+     }
+    },
+    {
+     "area": "AFG",
+     "kind": "lives",
+     "rule": "part",
+     "word": {
+      "id": "mapw4",
+      "wpw": "wp:Distribution_and_habitat/p1/s3",
+      "from": "Afghanistan"
+     }
+    },
+    {
+     "area": "HKG",
+     "kind": "lives",
+     "rule": "named",
+     "word": {
+      "id": "mapw5",
+      "wpw": "wp:Taxonomy_and_systematics/p2/s3",
+      "from": "Hong Kong"
+     }
+    },
+    {
+     "area": [
+      "PRK",
+      "KOR"
+     ],
+     "kind": "lives",
+     "rule": "named",
+     "word": {
+      "id": "mapw6",
+      "wpw": "wp:Distribution_and_habitat/p1/s4",
+      "from": "Korea"
+     }
+    },
+    {
+     "area": [
+      "ID-BT",
+      "ID-JK",
+      "ID-JB",
+      "ID-JT",
+      "ID-YO",
+      "ID-JI",
+      "ID-BA"
+     ],
+     "kind": "lives",
+     "rule": "named",
+     "word": {
+      "id": "mapw7",
+      "wpw": "wp:Taxonomy_and_systematics/p2/s6",
+      "from": "Java and Bali"
+     }
+    }
+   ],
+   "map_note": {
+    "text": "Filled from a book of 1880, but for the places marked “Wikipedia”. A land is filled whole where its source names a part: Sri Lanka (the north), Iran (the south-west), Afghanistan (the north-east) and China (the south, by the first line below; the book says all of it). Of Indonesia only Java and Bali are filled. Japan, with accidental visitors, and Rota and Guam, with introduced birds, are not filled.",
+    "of": [
+     "map1",
+     "map2",
+     "map3",
+     "map4",
+     "mapw1",
+     "mapw2",
+     "mapw3",
+     "mapw4",
+     "mapw5",
+     "mapw6",
+     "mapw7",
+     "rng1",
+     "rng2",
+     "rng3",
+     "rng4"
+    ]
+   },
+   "tiles": [
+    {
+     "line": {
+      "id": "rng1",
+      "say": "It is common, staying all year and breeding, in much of the tropical south of Asia: from south-west Iran by way of Pakistan, India, Sri Lanka and Bangladesh to Indonesia and southern China. Japan gets it only as an accidental visitor.",
+      "on": [
+       "wp:lead/p1/s2"
+      ]
+     },
+     "more": {
+      "id": "rng2",
+      "say": "Northern Pakistan and north-eastern Afghanistan have it as a summer visitor; the drongos of Korea are known to migrate.",
+      "on": [
+       "wp:Distribution_and_habitat/p1/s3",
+       "wp:Distribution_and_habitat/p1/s4"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "rng3",
+      "say": "An 1880 book on the birds of Sri Lanka has it confined there to the Jaffna peninsula and the north-west coast, as far south as Puttalam, with perhaps a straggler about Colombo.",
+      "on": [
+       "range3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "rng4",
+      "say": "Just ahead of the Second World War, people brought drongos from Taiwan to Rota, an island, so that they would keep insects down. In the 1950s they are believed to have spread across the sea to Guam; today no bird there is more abundant.",
+      "on": [
+       "wp:Distribution_and_habitat/p2/s1",
+       "wp:Distribution_and_habitat/p2/s2",
+       "wp:Distribution_and_habitat/p2/s3"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "conservation",
+   "tiles": [
+    {
+     "status": {
+      "id": "status",
+      "wd": "P141"
+     }
+    },
+    {
+     "line": {
+      "id": "con1",
+      "say": "On some islands of the Pacific, where it was introduced, it has thrived and grown abundant, so much that it threatens native birds there and birds found nowhere else, and has caused extinctions among them.",
+      "on": [
+       "wp:lead/p3/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "con2",
+      "say": "Beekeepers find it a nuisance, because it preys on bees. Farmers, though, set up perches in their fields to attract it, so that it will eat pest insects.",
+      "on": [
+       "wp:Relationship_to_humans/p1/s1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "fun",
+   "facts": [
+    {
+     "head": {
+      "id": "ff1",
+      "say": "A trick it is said to play on mynas: it copies the call of a shikra, the mynas take flight, and the drongo steals their prey.",
+      "on": [
+       "wp:Food_and_foraging/p1/s11"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff2",
+      "say": "Drongos have been seen at play: a bird lets a leaf fall and catches it again in mid-air. Such games may possibly help a young bird learn its aerobatic skills.",
+      "on": [
+       "wp:Growth_and_development/p3/s1"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff3",
+      "say": "An 1880 book on the birds of Sri Lanka says the drongo’s odd range there leaves an impression: that the bird reached the island long ago, did not like it, and decided to explore little further.",
+      "on": [
+       "voice2"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "names",
+   "tiles": [
+    {
+     "line": {
+      "id": "nam1",
+      "say": "The fork-tailed drongo of Africa is a close relative. Once the black drongo was counted as a subspecies of that bird; now the two are held to be distinct species.",
+      "on": [
+       "wp:Taxonomy_and_systematics/p1/s1",
+       "wp:Taxonomy_and_systematics/p1/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam2",
+      "say": "An 1880 book heads its account “Buchanga atra”. Buchanga is an older name of the genus, derived from Bhujanga, a Hindi name.",
+      "on": [
+       "H:s",
+       "wp:In_culture/p1/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam3",
+      "say": "Local names with a meaning: Kotwal, in Hindi, is a policeman; in Malayalam it is Aanaranji, the elephant snatcher; in Tamil Kari kuruvi, the charcoal bird, or Erettai valan, which means two tail.",
+      "on": [
+       "wp:In_culture/p1/s3"
+      ]
+     },
+     "more": {
+      "id": "nam3b",
+      "say": "An 1880 book has Kotwal from the Deccan, Kari kuruvi from the Tamils of Sri Lanka, and “King-Crow” from Europeans on the island.",
+      "on": [
+       "name5",
+       "range1",
+       "name4"
+      ]
+     }
+    }
+   ]
+  }
+ ],
+ "status_read": [
+  {
+   "on": "wp:lead/p3/s1",
+   "why": "the same status as Wikidata’s (least concern); the sentence names no year"
+  }
+ ],
+ "candidates": [
+  {
+   "say": "Out in the field a male cannot be told from a female; the 1880 book found males slightly the bigger.",
+   "on": [
+    "wp:Description/p1/s4",
+    "size10"
+   ],
+   "why": "left out for length; the book’s measures on the page are given for both sexes together"
+  },
+  {
+   "say": "Grown birds usually carry a small spot of white at the corner of the mouth; young ones are brownish, with some white on the belly.",
+   "on": [
+    "wp:Description/p1/s2",
+    "wp:Description/p1/s5"
+   ],
+   "why": "left out for length: Size and look has its four tiles"
+  },
+  {
+   "say": "An 1880 book finds its note more melodious than that of the other birds of its genus in Sri Lanka.",
+   "on": [
+    "voice3"
+   ],
+   "why": "cut to keep the page under 60 statements; the block of the article’s own words tells the call"
+  },
+  {
+   "say": "One study looked at 40 nests: at 18 of them red-vented bulbuls were nesting no more than 10 metres off. Bulbuls above all, but also babblers, pigeons, doves and orioles, are believed to be drawn to nest near it.",
+   "on": [
+    "wp:Mobbing_and_proximity_nesting/p1/s1",
+    "wp:Mobbing_and_proximity_nesting/p1/s2"
+   ],
+   "why": "the count is one study’s, with no place or year; the lead already says that smaller birds nest beside it"
+  },
+  {
+   "say": "It keeps company with common mynas and cattle egrets and finds more food that way; in rare cases it may rob a myna.",
+   "on": [
+    "wp:Food_and_foraging/p1/s8",
+    "wp:Food_and_foraging/p1/s9",
+    "wp:Food_and_foraging/p1/s10"
+   ],
+   "why": "the fun fact about the trick played on mynas is the livelier of the two"
+  },
+  {
+   "say": "Some cases are known of it taking small birds, reptiles and maybe bats; it has been seen eating fish, visiting tree flowers for nectar and water, and sometimes eating grain.",
+   "on": [
+    "wp:Food_and_foraging/p1/s13",
+    "wp:Food_and_foraging/p1/s16",
+    "wp:Food_and_foraging/p1/s17"
+   ],
+   "why": "left out for length; the page keeps to its main food"
+  },
+  {
+   "say": "It is known to feed late as well, in the evening or by night, often on insects that artificial lights draw; fires in grass or scrub attract it; it seems to leave flies alone.",
+   "on": [
+    "wp:Food_and_foraging/p1/s19",
+    "wp:Food_and_foraging/p1/s6",
+    "wp:Food_and_foraging/p1/s7"
+   ],
+   "why": "left out for length"
+  },
+  {
+   "say": "In southern India the main breeding months are February and March, and elsewhere in India breeding lasts until August. The 1880 book has May, June and July as the months said to be favoured in India, with eggs now and then in April and August.",
+   "on": [
+    "wp:Nesting_and_breeding/p1/s1",
+    "nest5"
+   ],
+   "why": "Nesting has its four tiles; the two sources give different months, and both would have to be shown"
+  },
+  {
+   "say": "The nest tree is by preference a big leafy one such as the jackfruit; a nest is sometimes built in a telephone pole.",
+   "on": [
+    "wp:Nesting_and_breeding/p1/s9",
+    "wp:Nesting_and_breeding/p1/s14"
+   ],
+   "why": "left out for length"
+  },
+  {
+   "say": "A pair keeps a nesting territory of 0.3 to 1.2 hectares.",
+   "on": [
+    "wp:Nesting_and_breeding/p1/s15"
+   ],
+   "why": "the sentence gives the same area first as a length in km, a unit that is plainly garbled; no figure of the page rests on that sentence"
+  },
+  {
+   "say": "Breeding success has been noted at 44% on average; young of an earlier brood sometimes help to feed the next; the Asian koel has been noted to lay in its nest.",
+   "on": [
+    "wp:Nesting_and_breeding/p2/s3",
+    "wp:Nesting_and_breeding/p2/s1",
+    "wp:Nesting_and_breeding/p2/s2"
+   ],
+   "why": "the 44% is one study’s average, with no place or year; the rest left out for length"
+  },
+  {
+   "say": "The tail of a young bird has no fork until three weeks; the parents feed and guard the young for a month; a bird can breed at about two years.",
+   "on": [
+    "wp:Growth_and_development/p1/s6",
+    "wp:Growth_and_development/p1/s7",
+    "wp:Growth_and_development/p1/s9"
+   ],
+   "why": "left out for length; the ruler of days tells the time in the nest"
+  },
+  {
+   "say": "Wikidata has a “litter size” of 3.2.",
+   "on": [
+    "wd:P7725"
+   ],
+   "why": "no whole number: by its look a mean, and the item does not say so; a page may not show it as a count. The article’s own words stand as the clutch"
+  },
+  {
+   "say": "Wikidata has 15 days for the eggs.",
+   "on": [
+    "wd:P7770"
+   ],
+   "why": "its source is the Handbook of the Birds of the World, a work this site links and never copies; the article’s 14 to 15 days stand on the ruler"
+  },
+  {
+   "say": "Wikidata calls its daily rhythm diurnality: a bird of the day.",
+   "on": [
+    "wd:P9566"
+   ],
+   "why": "the article has it up from the first light and known to feed on into the evening or the night; the bare label would say less than the line of Behaviour"
+  },
+  {
+   "say": "The Red List status rests on its large range and on its being relatively common.",
+   "on": [
+    "wp:lead/p3/s1"
+   ],
+   "why": "left out for length; Conservation shows the status and what it means"
+  },
+  {
+   "say": "Being hunted by drongos, and having to compete with them, have been suggested as causes of the decline of birds found nowhere else, such as the Guam flycatcher and the bridled white-eye of Rota.",
+   "on": [
+    "wp:Distribution_and_habitat/p2/s4"
+   ],
+   "why": "read true in round 601, then cut for length: the line above it already says that the bird threatens the islands’ birds"
+  },
+  {
+   "say": "In central India a superstition says a cow will lose a horn on which a just-fledged drongo settles; in parts of Punjab the bird is held in reverence.",
+   "on": [
+    "wp:In_culture/p1/s5",
+    "wp:In_culture/p1/s6"
+   ],
+   "why": "beliefs of people, not facts of the bird; left out for length"
+  },
+  {
+   "say": "The 1880 book calls it very abundant in Chota Nagpur, in the Deccan and the Carnatic, and very common on the island of Manaar; it did not seem to take to the rice fields of Sri Lanka’s interior.",
+   "on": [
+    "range10",
+    "habitat1"
+   ],
+   "why": "places inside lands the map fills whole; left out for length"
+  },
+  {
+   "say": "The 1880 book has more names: Pastro barbeiro among the Portuguese of northern Sri Lanka, Drongo-Shrike, “Flycatcher”, Kolsa, Finga, Thampal, Kunich, and two Telugu names with an English meaning.",
+   "on": [
+    "range1",
+    "name4",
+    "name5"
+   ],
+   "why": "a list of names without their meaning is no line for a child; the English meaning of the Telugu name is not used, because one word of it stands across a line’s end in the print and its hyphen is a reader’s judgement"
+  }
+ ],
+ "not_found": [],
+ "doubts": [
+  "The picture: the packet names no figure of the book, so the page has no hero and opens with its lead and a ruler of one row (the length).",
+  "South-west Iran: the opening of the article starts the range in the south-west of Iran and goes on through Pakistan, which lies east of Iran; one would expect the south-east. Nothing in hand settles it (no kept passage of the book names Persia), so the page says what the article says: a second reader doubted a first wording that left the direction out. A finding for the builder, not a known fault.",
+  "The map, the book’s fills (Legge, 1880; all “Lives”): Sri Lanka for “a very singular distribution in Ceylon”, filled whole though the book confines the bird to the Jaffna peninsula and the north-west coast (the set has no part of the island); India and Myanmar for “throughout the whole of India, extending through Assam and Burmah”; China for “namely China … found throughout it” (the whole land, Hainan with it, as the book says); Taiwan and Thailand for “the island of Formosa; southward it extends into Siam”.",
+  "The map, the places from sentences (all “Lives”): Iran by the clause “end” (the range starts there, and Iran joins Pakistan on the map; the sentence names only its south-west, a part the set does not have); Pakistan and Bangladesh by “named”; Afghanistan by “part” (its north-east, where the bird is a summer visitor; the map has no kind for a visitor of one season on a sentence, so it stands under “Lives”); Hong Kong by “named”; North and South Korea for “Korea” (the populations of Korea are said to migrate); Java and Bali by “named”.",
+  "Java, between the rulings: the set has no area called Java, but six provinces that together are the island (Banten, Jakarta Raya, Jawa Barat, Jawa Tengah, Yogyakarta, Jawa Timur). They are filled as one place with Bali for the sentence that names the two islands, as a name that holds several areas. The book’s “thence across to Java” is not used for a fill: a book’s fill is held to the name of its area, and no province has the island’s name. Indonesia, which the opening names whole as the eastern end, is filled in these parts only, by the rule of parts; the line under the map says so.",
+  "Not filled, each named under the map: Japan (an accidental visitor); Rota and Guam (the bird was introduced on Rota and is believed to have spread to Guam: a population cut off in the Pacific; Guam is an area of the set; Rota by its name is not, though the set has the Northern Mariana Islands, of which Rota is one island by the writer’s own knowledge, not by any source in hand). Lands that no source in hand names (between Thailand and Java, between India and China) stay plain: the map shows less than the range the first line gives, which is no fault by ruling B.",
+  "China: the book has the bird throughout China, the article’s opening says southern China. The book’s fill stands, and the line under the map says that the first line below names the south.",
+  "Whose measures: the passage of measures (size10) does not say which birds were measured, so the page calls them the book’s measures of the grown male and female and says only that the book is one of the birds of Sri Lanka. By the writer’s reading of the book its Sri Lankan birds are a small race (once B. minor); the article says the same of the Sri Lankan population, and that line stands beside the measures.",
+  "Length: the article’s 28 cm and the book’s 10·75 to 11·1 inches agree. The book’s stands in a line in its own unit, not as a figure.",
+  "Wingspan: the article has none. Wikidata’s 0.384 metre rests on a study of collision risk at one wind farm in India’s Western Ghats; the game card prints 27 cm. The page tells Wikidata’s figure in a line that names the study, not as a figure of its own or a row of a ruler; the card’s is not shown.",
+  "Weight: no source in hand gives one (the article says only that nestlings gain weight until 12 days old; the item has no mass; the kept passages have none). No not_found note is written: the generator finds the word in that sentence and would have the note say the article has a weight, which it has not.",
+  "Clutch: the article gives three eggs as usual and four as rare; Wikidata’s 3.2 is a mean by its look and may not be shown. The name over the figure carries “usually” for the article’s “usual”.",
+  "Egg size: the article has 26 by 19 mm; the book’s average of 150 eggs is 1·01 by 0·75 inch, which agrees. By the writer’s reading the book’s eggs are Indian ones (it had no nest from Sri Lanka). The kept passage does not say where the 150 eggs came from; it sets the eggs of “our Ceylonese birds” beside the smallest of them, which shows that the 150 are not the island’s. Since the mend after the second reader’s review the page quotes the passage to its end, so that this is seen; the page’s own words say no more than before.",
+  "Breeding months: the article (in southern India mostly the second and third month of the year, until August elsewhere) and the book (May to July said to be favoured in India) differ; neither is on the page, both stand under candidates.",
+  "The shikra: the article names it with its scientific name and does not say what kind of bird it is; the page does not either.",
+  "S3: one sentence of the article speaks of a status (the opening: the same status as Wikidata’s, no year). It is named in status_read. The sentences on the Pacific islands speak of threats to other birds, not of a status of this one.",
+  "Food pictures: “grasshoppers” under the cricket picture is a new pair, to be read by the reader of pictures (the same picture was read as fitting a longer word that names grasshoppers); “beetles” (a stand-in, named under the pictures) and “ants” were read before.",
+  "Length of the page: 57 statements and about 1,270 words on the face, above the 900 to 1,000 a page with a map usually has: the legend lists thirteen places with their words, and the line under the map has to name four lands filled whole for a part, Indonesia’s two islands and three lands left out."
+ ]
+}

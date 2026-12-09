@@ -1,0 +1,753 @@
+{
+ "bird": "Corvus macrorhynchos",
+ "slug": "large-billed-crow",
+ "name": "Large-Billed Crow",
+ "sources": {
+  "wikipedia": "Large-billed_crow",
+  "wikidata": "Q111674"
+ },
+ "why": [
+  "The article’s opening has the bird’s big bill as the root of its scientific name, and the card’s name says the same in English. So the lead is the bill, with the bills of the largest and of the smallest subspecies on one ruler.",
+  "The bird has no book and no picture: the page rests on the article, the item’s status and the card’s nest. Its map is filled only for sentences that name a land of the map’s set, each with its clause. No food picture of the build fits what the article names, so Food is told in lines; the one block of Wikipedia’s words is the voice."
+ ],
+ "parts": [
+  {
+   "part": "lead",
+   "title": "The big bill",
+   "tiles": [
+    {
+     "line": {
+      "id": "lead1",
+      "say": "A large bill gave this crow its scientific name. In Ancient Greek, macrorhynchos means “long-billed”.",
+      "on": [
+       "wp:lead/p1/s3",
+       "wp:Taxonomy/p1/s3"
+      ]
+     },
+     "big": true
+    },
+    {
+     "line": {
+      "id": "lead3",
+      "say": "Its subspecies are not all alike: they differ in overall size, in the size of the bill and in how glossy the feathers are.",
+      "on": [
+       "wp:Description/p1/s11"
+      ]
+     }
+    },
+    {
+     "ruler": {
+      "rows": [
+       {
+        "label": "Bill, largest subspecies",
+        "stat": {
+         "id": "bill-big",
+         "fig": "70–80",
+         "unit": "mm",
+         "as": "70–80 mm",
+         "on": [
+          "wp:Description/p1/s12"
+         ]
+        }
+       },
+       {
+        "label": "Bill, smallest subspecies",
+        "other": true,
+        "stat": {
+         "id": "bill-small",
+         "fig": "52–67",
+         "unit": "mm",
+         "as": "52–67 mm",
+         "on": [
+          "wp:Description/p1/s13"
+         ]
+        }
+       }
+      ],
+      "note": "Japonensis is the largest subspecies and culminatus the smallest."
+     }
+    },
+    {
+     "line": {
+      "id": "lead2",
+      "say": "The bill is black and has an arched culmen.",
+      "on": [
+       "wp:Description/p1/s3"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "size",
+   "title": "Size and look",
+   "tiles": [
+    {
+     "figs": [
+      {
+       "kicker": "How long",
+       "stat": {
+        "id": "len",
+        "fig": "46–59",
+        "unit": "cm",
+        "as": "46–59 cm",
+        "on": [
+         "wp:Description/p1/s2"
+        ]
+       }
+      },
+      {
+       "kicker": "How heavy",
+       "stat": {
+        "id": "weight",
+        "fig": "450–1,000",
+        "unit": "g",
+        "as": "450–1,000 g",
+        "on": [
+         "wp:Description/p1/s2"
+        ]
+       }
+      }
+     ]
+    },
+    {
+     "line": {
+      "id": "look1",
+      "say": "A fairly large crow, black all over. Its glossy feathers have a purple sheen.",
+      "on": [
+       "wp:Description/p1/s1",
+       "wp:Description/p1/s5"
+      ]
+     },
+     "more": {
+      "id": "look1b",
+      "say": "At their bases the feathers of the neck are pale grey; the throat has long hackle feathers.",
+      "on": [
+       "wp:Description/p1/s6",
+       "wp:Description/p1/s7"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "look2",
+      "say": "Male and female have similar plumage. The female is smaller on average, and her culmen has less of an arch.",
+      "on": [
+       "wp:Description/p1/s9"
+      ]
+     },
+     "more": {
+      "id": "look2b",
+      "say": "A young bird is less glossy, and its irises are smoky blue where an adult’s are dark brown.",
+      "on": [
+       "wp:Description/p1/s10",
+       "wp:Description/p1/s8"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "look3",
+      "say": "You can mistake it for a common raven.",
+      "on": [
+       "wp:lead/p1/s4"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "habitat",
+   "tiles": [
+    {
+     "line": {
+      "id": "hab1",
+      "say": "It is found in woodland, in parks and gardens, and on farmed land with at least a few trees.",
+      "on": [
+       "wp:Distribution_and_habitat/p1/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "hab2",
+      "say": "In the southern part of its range, more open country is its home. It has no competition there from the carrion crow and the common raven of the north.",
+      "on": [
+       "wp:Distribution_and_habitat/p1/s2"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "food",
+   "tiles": [
+    {
+     "line": {
+      "id": "food1",
+      "say": "It will try to eat anything that looks edible, plant or animal, alive or dead.",
+      "on": [
+       "wp:Diet/p1/s2"
+      ]
+     },
+     "more": {
+      "id": "food1b",
+      "say": "In its feeding it is extremely versatile: it takes food in trees as well as on the ground.",
+      "on": [
+       "wp:Diet/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "bold1",
+      "say": "It is quite bold, in towns above all, and counts among the most persistent of species.",
+      "on": [
+       "wp:Diet/p1/s3"
+      ]
+     },
+     "more": {
+      "id": "pest1",
+      "say": "In Japan people count crows as pests, because they tear open rubbish bags.",
+      "on": [
+       "wp:Diet/p1/s4"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "food2",
+      "say": "In Sri Lanka it may be an important hunter of the small animals that live there.",
+      "on": [
+       "wp:Diet/p1/s6",
+       "wp:lead/p1/s1"
+      ]
+     },
+     "more": {
+      "id": "food2b",
+      "say": "It is very practised at catching lizards.",
+      "on": [
+       "wp:Diet/p1/s6",
+       "wp:lead/p1/s1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "nesting",
+   "tiles": [
+    {
+     "figs": [
+      {
+       "kicker": "Eggs in a clutch",
+       "stat": {
+        "id": "clutch",
+        "wpw": "wp:Breeding/p1/s2",
+        "from": "normally 3–5 eggs"
+       }
+      },
+      {
+       "kicker": "Days the eggs are sat on",
+       "stat": {
+        "id": "incub",
+        "fig": "17–19",
+        "unit": "days",
+        "as": "17–19 days",
+        "on": [
+         "wp:Breeding/p1/s2"
+        ]
+       }
+      }
+     ]
+    },
+    {
+     "line": {
+      "id": "eggs2",
+      "say": "Elsewhere the article says a normal clutch has four or five eggs; six or seven are rare.",
+      "on": [
+       "wp:Breeding/p2/s1"
+      ]
+     },
+     "more": {
+      "id": "eggs1",
+      "say": "Each egg is broad and oval, rather pointed at its smaller end. The colour is some shade of blue-green, with blotches, speckles and streaks of grey, pale sepia and dull reddish-brown.",
+      "on": [
+       "wp:Breeding/p2/s2",
+       "wp:Breeding/p2/s4"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nest1",
+      "say": "It builds a platform of twigs for a nest, usually high in a tree. Tall conifers such as pine or fir are preferred.",
+      "on": [
+       "wp:Breeding/p1/s1"
+      ]
+     },
+     "more": {
+      "id": "nest1b",
+      "say": "The article also describes the nest as a shallow cup made of sticks in the fork of a tree, lined with wool, rags, grass roots, plant fibre and the like.",
+      "on": [
+       "wp:Breeding/p1/s5"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "season1",
+      "say": "In India it breeds from March to May; on the plains some begin as early as the middle of December.",
+      "on": [
+       "wp:Breeding/p1/s4"
+      ]
+     },
+     "more": {
+      "id": "young1",
+      "say": "By about day 35 the young have usually fledged. Birds do not breed in their first year.",
+      "on": [
+       "wp:Breeding/p1/s3",
+       "wp:Roosting/p1/s3"
+      ]
+     }
+    },
+    {
+     "card": {
+      "id": "card-nest",
+      "card": "nest"
+     },
+     "label": "On the game card, the nest is:"
+    }
+   ]
+  },
+  {
+   "part": "behaviour",
+   "title": "Behaviour and voice",
+   "tiles": [
+    {
+     "line": {
+      "id": "beh1",
+      "say": "It is sociable where it roosts: some roost sites hold many thousands.",
+      "on": [
+       "wp:Roosting/p1/s1"
+      ]
+     },
+     "more": {
+      "id": "beh1b",
+      "say": "At dusk, big flocks may be seen flying in to the main roosts.",
+      "on": [
+       "wp:Roosting/p1/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "beh2",
+      "say": "A pair may defend its territory by day and still join a big group to roost at night.",
+      "on": [
+       "wp:Roosting/p1/s4"
+      ]
+     },
+     "more": {
+      "id": "beh2b",
+      "say": "They have a line of rank among themselves, and remember it by recognising one another as individuals.",
+      "on": [
+       "wp:Roosting/p1/s5"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "attack1",
+      "say": "In Japan the local subspecies is known for attacking people regularly without being provoked, above all people who pass close to its nesting places.",
+      "on": [
+       "wp:Diet/p1/s5"
+      ]
+     }
+    },
+    {
+     "wp": {
+      "id": "call",
+      "wpq": "wp:Voice/p1/s1",
+      "from": "similar to the house crow",
+      "to": "\"caa-haa-caa\""
+     },
+     "lead_in": "Its voice, in Wikipedia’s words"
+    }
+   ]
+  },
+  {
+   "part": "range",
+   "map_wikipedia": [
+    {
+     "area": [
+      "su-INX",
+      "su-INL"
+     ],
+     "kind": "lives",
+     "rule": "named",
+     "word": {
+      "id": "mapw1",
+      "wpw": "wp:Distribution_and_habitat/p1/s1",
+      "from": "India"
+     }
+    },
+    {
+     "area": "LKA",
+     "kind": "lives",
+     "rule": "named",
+     "word": {
+      "id": "mapw2",
+      "wpw": "wp:Distribution_and_habitat/p1/s1",
+      "from": "Sri Lanka"
+     }
+    },
+    {
+     "area": "sub-south-eastern-asia",
+     "kind": "lives",
+     "rule": "named",
+     "word": {
+      "id": "mapw3",
+      "wpw": "wp:Distribution_and_habitat/p1/s1",
+      "from": "Southeast Asia"
+     }
+    }
+   ],
+   "which": {
+    "id": "which",
+    "say": "India is filled as its main part and Lakshadweep, Sri Lanka whole. For “Southeast Asia” the map fills its own region of that name, every land of it.",
+    "on": [
+     "wp:Distribution_and_habitat/p1/s1"
+    ]
+   },
+   "map_note": {
+    "text": "Filled only for sentences of Wikipedia’s. Southeast Asia is filled whole for its one name; no land is taken out of it for the Philippine jungle crow, which the article counts as a species of its own. Afghanistan and Iran are not filled: the sentence has the range stretch to them in the west and names no land between them and India. Japan is not filled, though lines of this page name it: the sentences behind those lines are about other things, about pests, attacks and deaths there. The north-eastern seaboard has no fill, for the sentence names no land there; the Lesser Sundas, a group of islands, have none of their own.",
+    "of": [
+     "mapw1",
+     "mapw2",
+     "mapw3",
+     "rng1",
+     "rng1b",
+     "nam4b",
+     "pest1",
+     "attack1",
+     "con2",
+     "ff1"
+    ]
+   },
+   "tiles": [
+    {
+     "line": {
+      "id": "rng1",
+      "say": "This is a widespread Asian crow. Its wide range begins on Asia’s north-eastern seaboard and reaches west as far as eastern Iran and Afghanistan.",
+      "on": [
+       "wp:lead/p1/s1",
+       "wp:Distribution_and_habitat/p1/s1"
+      ]
+     },
+     "more": {
+      "id": "rng1b",
+      "say": "Southeast Asia, Sri Lanka and India lie within it; in the south-east it ends at Cambodia and the Lesser Sundas.",
+      "on": [
+       "wp:Distribution_and_habitat/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "rng2",
+      "say": "Being very adaptable, it gets by on many kinds of food, and that lets it colonise new areas.",
+      "on": [
+       "wp:lead/p1/s2"
+      ]
+     },
+     "more": {
+      "id": "rng2b",
+      "say": "For that reason it is often counted a nuisance, on islands above all.",
+      "on": [
+       "wp:lead/p1/s2"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "conservation",
+   "tiles": [
+    {
+     "status": {
+      "id": "status",
+      "wd": "P141"
+     }
+    },
+    {
+     "line": {
+      "id": "con1",
+      "say": "This species has few predators.",
+      "on": [
+       "wp:Mortality_factors/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "con2",
+      "say": "In Japan, deaths have been noted from H5N1 and other viruses that cause disease.",
+      "on": [
+       "wp:Mortality_factors/p1/s3"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "fun",
+   "facts": [
+    {
+     "head": {
+      "id": "ff1",
+      "say": "Crows in Japan carry off coat hangers made of wire for their nests.",
+      "on": [
+       "wp:Diet/p1/s4"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff2",
+      "say": "At Horton Plains National Park in Sri Lanka, finding, catching and eating four lizards took these crows only 45 minutes.",
+      "on": [
+       "wp:Diet/p1/s6",
+       "wp:lead/p1/s1"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff3",
+      "say": "A listener could take some of its calls for the drumming of a woodpecker.",
+      "on": [
+       "wp:Voice/p1/s2"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "names",
+   "tiles": [
+    {
+     "line": {
+      "id": "nam1",
+      "say": "It used to be widely known as the jungle crow. It is sometimes called the thick-billed crow.",
+      "on": [
+       "wp:lead/p1/s1",
+       "wp:lead/p1/s3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam2",
+      "say": "Johann Georg Wagler, a German naturalist, was the first to describe it formally. The name he gave it, Corvus macrorhynchos, is still in use.",
+      "on": [
+       "wp:Taxonomy/p1/s1"
+      ]
+     },
+     "more": {
+      "id": "nam2b",
+      "say": "In the early 20th century it was counted as one species with the Australian raven. In 1929 Ernst Hartert, a German ornithologist, divided that wide species into several.",
+      "on": [
+       "wp:Taxonomy/p3/s1",
+       "wp:Taxonomy/p3/s2"
+      ]
+     }
+    },
+    {
+     "figs": [
+      {
+       "kicker": "Recognised subspecies",
+       "stat": {
+        "id": "subsp",
+        "fig": "10",
+        "unit": "subspecies",
+        "as": "Ten subspecies",
+        "on": [
+         "wp:Taxonomy/p4/s1"
+        ]
+       }
+      }
+     ]
+    },
+    {
+     "line": {
+      "id": "nam4",
+      "say": "Two of them have at times been treated as species in their own right: the Indian jungle crow (culminatus) and the eastern jungle crow (levaillantii).",
+      "on": [
+       "wp:Taxonomy/p5/s1"
+      ]
+     },
+     "more": {
+      "id": "nam4b",
+      "say": "The Philippine jungle crow was once counted as a subspecies too. Today it is treated as a species of its own, on the ground of a DNA study published in 2012.",
+      "on": [
+       "wp:Taxonomy/p5/s2"
+      ]
+     }
+    }
+   ]
+  }
+ ],
+ "candidates": [
+  {
+   "say": "Overlapping black bristles hide the culmen’s base.",
+   "on": [
+    "wp:Description/p1/s4"
+   ],
+   "why": "a detail of the bill that needs two hard words; the lead has the bill’s size and its arch"
+  },
+  {
+   "say": "Java is the island named as its type locality.",
+   "on": [
+    "wp:Taxonomy/p1/s2"
+   ],
+   "why": "the page cannot say from its sources what a type locality is"
+  },
+  {
+   "say": "The first formal description is dated 1837 in its sentence.",
+   "on": [
+    "wp:Taxonomy/p1/s1"
+   ],
+   "why": "the article’s box and its list of subspecies date the name 1827; the page names the describer and no year"
+  },
+  {
+   "say": "The Asian koel can use this crow as its host.",
+   "on": [
+    "wp:Breeding/p2/s6"
+   ],
+   "why": "the sentence does not say what a host is, and the page cannot explain it from its sources"
+  },
+  {
+   "say": "On average an egg is about 1.45 inches by 1.05.",
+   "on": [
+    "wp:Breeding/p2/s5"
+   ],
+   "why": "the sentence gives inches alone; a page shows metric figures and does not turn a sentence’s figure into other units itself"
+  },
+  {
+   "say": "The shell is hard and fine, with a fair gloss.",
+   "on": [
+    "wp:Breeding/p2/s3"
+   ],
+   "why": "left out for length; the eggs’ shape and colour are told"
+  },
+  {
+   "say": "Some nests are neat and well built, others sketchy and ragged.",
+   "on": [
+    "wp:Breeding/p1/s5"
+   ],
+   "why": "left out for length; the second account of the nest is long as it is"
+  },
+  {
+   "say": "Some of its calls could be written “cau cau”.",
+   "on": [
+    "wp:Voice/p1/s2"
+   ],
+   "why": "the block already writes out one call, and the woodpecker call is a fun fact"
+  },
+  {
+   "say": "The roosts seem no smaller in the breeding season, since first-year birds do not breed.",
+   "on": [
+    "wp:Roosting/p1/s3"
+   ],
+   "why": "Nesting says that first-year birds do not breed; the rest is left out for length"
+  },
+  {
+   "say": "In Nepal the smaller subspecies culminatus has a higher voice than the larger intermedius.",
+   "on": [
+    "wp:Description/p1/s14"
+   ],
+   "why": "two subspecies’ names for one small fact; a second reader would not let the sentence fill Nepal on the map, where the land stands in passing"
+  },
+  {
+   "say": "Its classification has a long, tangled history and is not yet settled; several species may be hidden in it.",
+   "on": [
+    "wp:Taxonomy/p2/s1",
+    "wp:Taxonomy/p2/s2"
+   ],
+   "why": "Its names already tells of subspecies that some raise to species; left out for length"
+  },
+  {
+   "say": "Some subspecies stand out by voice, by build and by their genes, and so some treatments make species of them.",
+   "on": [
+    "wp:Taxonomy/p4/s2"
+   ],
+   "why": "the line on the two jungle crows says the same with names"
+  },
+  {
+   "say": "Hartert went by how big the throat hackles are and by the colour at the neck feathers’ base.",
+   "on": [
+    "wp:Taxonomy/p3/s2"
+   ],
+   "why": "left out for length"
+  },
+  {
+   "say": "Reports exist of filarial parasites in this species.",
+   "on": [
+    "wp:Mortality_factors/p1/s2"
+   ],
+   "why": "a hard word that the sentence does not explain"
+  },
+  {
+   "say": "An adult’s legs are black.",
+   "on": [
+    "wp:Description/p1/s8"
+   ],
+   "why": "the bird is black all over; left out for length"
+  },
+  {
+   "say": "The subspecies culminatus has been noted to hoard.",
+   "on": [
+    "wp:Diet/p2/s1"
+   ],
+   "why": "the sentence does not say what is hoarded or how; read true in round 601 and left out for length"
+  },
+  {
+   "say": "Deaths on a large scale have also been put down to enteritis and to infection with Clostridium.",
+   "on": [
+    "wp:Mortality_factors/p1/s4"
+   ],
+   "why": "two hard words that the sentence does not explain; read true in round 601 and left out for length"
+  }
+ ],
+ "not_found": [
+  {
+   "id": "nf-span",
+   "what": "wingspan",
+   "none": "a wingspan.",
+   "looked": "Wikipedia, “Large-billed crow”, the revision of 7 December 2026: no sentence gives one. Wikidata, item Q111674, as it stood on 14 November 2026: one wingspan, whose own source is a work that this site links and never copies; so this page does not show it."
+  }
+ ],
+ "doubts": [
+  "The year of the first description: the article’s sentence says 1837, its box and its list of subspecies date the name 1827. The page names Wagler and gives no year.",
+  "The clutch: one sentence has 3 to 5 eggs as the normal number, another four or five, with six or seven as rare. Both are shown: the first as the figure, in Wikipedia’s own words because “normally” is a hedge a figure cannot carry, the second in a line. Wikidata’s “litter size” of 4.9 is no whole number and is not shown; its 18 days on the eggs cite a work this site links and never copies and are not shown. The days are the article’s.",
+  "The nest: one sentence calls it a platform of twigs high in a tree, a later one a shallow cup built of sticks in a tree fork. The later one follows the sentence on India’s season and may be meant of India; the article does not say. Both are shown, the second as what the article also says. The card’s nest is a platform.",
+  "The second paragraph on breeding reads like an older account (its egg size is in inches). The size is not shown.",
+  "The sentences on Japan and on Sri Lanka say “crows”, “the jungle crow” and “jungle crows”; the article’s first sentence gives jungle crow as this bird’s former name, and the lines on Sri Lanka cite it too. The sentence on Sri Lanka has a slip of grammar where the page says “may be”.",
+  "The sentence on the range is broken in its middle (a region’s name seems to have lost a word). The page takes from it only the names that stand in it.",
+  "“Culmen” is not explained in the article. The page first called it the top ridge of the bill; a second reader would not pass a gloss the sentence does not give, and the word now stands unexplained.",
+  "The voice: the sentence calls the house crow the bird this one is closest to, and does not say in what. It is shown in Wikipedia’s own words.",
+  "The wingspan: the card prints 115 cm; Wikidata’s figure cites a work this site links and never copies; the article gives none. A note in the sources says so.",
+  "The status is of the Red List’s edition 2021.3, as Wikidata holds it. No sentence of the article states a status of the bird; its box names the same status. The one sentence with status words speaks of lizards.",
+  "The map rests on sentences alone. Filled as “lives”: India (the sentence on the range names it; drawn as its main part and Lakshadweep), Sri Lanka (the sentence on the range names it too; the place first rested on the sentence on what the bird hunts there, and a reviewer named the sentence on the range as the better ground) and Southeast Asia (the sentence on the range names the region; the map’s set has an area of that name in another spelling, and it is filled whole). India’s Andaman and Nicobar Islands are lands of that area in the set and are filled with it, so that the map shows what India whole and the region would show, each path filled once.",
+  "An open case of the map: the set’s area for Southeast Asia holds the Philippines, and also Australia’s islands in the Indian Ocean and India’s Andaman and Nicobar Islands. The article counts the Philippine jungle crow as a species apart, so the fill takes in a land whose crow is, by the article, another bird. The region was drawn land by land three times, and a second reader would not pass the lands for the one name: ten without the Philippines (round 601), twelve with Australia’s islands (round 606), eleven without them (round 607). As the set’s one area it was read true (round 602). The build’s checker would not have that area beside India whole, because India’s two island groups were then filled twice; so India is drawn as its main part and Lakshadweep, and the island groups are filled with the region. The line under the map names the Philippines. Leaving the region undrawn would be the other way.",
+  "Not filled, though sentences name them: Japan (tried first for the sentence on crows as pests, then for the one on the Japanese subspecies; second readers doubted both, in rounds 601 and 602: the first speaks of crows in general, the second has only the adjective); Nepal (a sentence on two subspecies’ voices there; a second reader in round 601 took the land as named in passing); Afghanistan and Iran (western ends of the range; no land between them and India is named, so they would stand apart); the north-eastern seaboard of Asia (no area of the set); the Lesser Sundas (no area of that name); Java (named only as the type locality, in a sentence the page does not use). India was first given the clause “end”; a second reader read it as a land along the way, and its clause is now “named”. The article’s list of subspecies names more lands (China, Taiwan, Sakhalin and others); a page cites sentences alone.",
+  "The food pictures: none. The article names no food for which the build holds a picture (lizards, small animals, rubbish)."
+ ],
+ "status_read": [
+  {
+   "on": "wp:Diet/p1/s6",
+   "why": "its status words are said of lizards that the crows ate, not of this bird"
+  }
+ ]
+}

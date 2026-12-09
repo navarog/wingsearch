@@ -1,0 +1,38 @@
+{
+ "book": {
+  "item": "birdsAustraliav4Goul",
+  "server": "ia803208.us.archive.org",
+  "dir": "/35/items/birdsAustraliav4Goul",
+  "work": "gould1848",
+  "volume": "vol. 4",
+  "text_file": "birdsAustraliav4Goul/birdsAustraliav4Goul_djvu.xml",
+  "scandata_file": "birdsAustraliav4Goul/birdsAustraliav4Goul_scandata.xml",
+  "record_file": "birdsAustraliav4Goul/record.json"
+ },
+ "files": {
+  "birdsAustraliav4Goul/birdsAustraliav4Goul_djvu.xml": {
+   "url": "https://ia803208.us.archive.org/35/items/birdsAustraliav4Goul/birdsAustraliav4Goul_djvu.xml",
+   "sha256": "cf3c42884ce9482709fd93a927ce6df89602a19f8b82f7f8f9a373c5c739fd9a",
+   "bytes": 5238992,
+   "fetched": "2026-12-07T00:06:32Z",
+   "kind": "text layer",
+   "log": "fetch-log line 7701 of an earlier log; taken from the fetch tool’s cache"
+  },
+  "birdsAustraliav4Goul/birdsAustraliav4Goul_scandata.xml": {
+   "url": "https://ia803208.us.archive.org/35/items/birdsAustraliav4Goul/birdsAustraliav4Goul_scandata.xml",
+   "sha256": "49fed2096943f75c7c20c3fbaf8dda6f1968c2d155c9cbc8f4dc163b38c6e374",
+   "bytes": 213236,
+   "fetched": "2026-12-07T00:06:38Z",
+   "kind": "scan data",
+   "log": "fetch-log line 7702 of an earlier log; taken from the fetch tool’s cache"
+  },
+  "birdsAustraliav4Goul/record.json": {
+   "url": "https://archive.org/metadata/birdsAustraliav4Goul",
+   "sha256": "56bb6bbb518201ac4a27d5b60a688f77e27686ec52a63fc93962fe89a4a2739e",
+   "bytes": 72677,
+   "fetched": "2026-12-04T17:26:20Z",
+   "kind": "record",
+   "log": "fetch-log line 3568 of an earlier log; taken from the fetch tool’s cache"
+  }
+ }
+}

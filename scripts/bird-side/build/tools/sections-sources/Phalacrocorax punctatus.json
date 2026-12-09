@@ -1,0 +1,26 @@
+{
+ "bird": "Phalacrocorax punctatus",
+ "files": {
+  "sections/wikipedia/Spotted_shag.html": {
+   "url": "https://en.wikipedia.org/wiki/Spotted_shag",
+   "fetched": "2026-12-07T12:35:50Z",
+   "bytes": 242048,
+   "sha256": "93a291d8b85ec9cafa84c338ad6de10701786751b0ddbb6ed8a3cce54ae49bea",
+   "licence": "CC BY-SA 4.0"
+  },
+  "sections/wikidata/Q27074616.json": {
+   "url": "https://www.wikidata.org/wiki/Special:EntityData/Q27074616.json",
+   "fetched": "2026-12-05T05:51:47Z",
+   "bytes": 116683,
+   "sha256": "ca50b183539fb71d5a22619eca7ddf4c0c4c0cd799e4ba439bdf399c08fafd46",
+   "licence": "CC0 1.0"
+  },
+  "sections/wikidata/Q27074616.html": {
+   "url": "https://www.wikidata.org/wiki/Q27074616",
+   "fetched": "2026-12-07T12:36:05Z",
+   "bytes": 422886,
+   "sha256": "02c3084d7429f94fd655b693b2e9d4f572bd56e855fe77e7c8ae0667a3c2a8e7",
+   "licence": "CC0 1.0"
+  }
+ }
+}

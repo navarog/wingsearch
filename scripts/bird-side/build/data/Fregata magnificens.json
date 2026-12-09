@@ -1,0 +1,50 @@
+{
+ "schema": "bird-side/1",
+ "scientific": "Fregata magnificens",
+ "common": "Magnificent Frigatebird",
+ "card": {
+  "id": 648,
+  "common": "Magnificent Frigatebird",
+  "set": "americas",
+  "points": 7.0,
+  "wingspan_cm": 231,
+  "egg_limit": 1.0,
+  "nest": "platform",
+  "habitats": [
+   "wetland"
+  ],
+  "food": {
+   "invertebrate": 1,
+   "fish": 2
+  },
+  "food_or": false,
+  "food_alt": false,
+  "continents": [
+   "North America",
+   "Central America",
+   "South America"
+  ],
+  "fact_line": "In courtship, a male frigatebird forces air into its red gular sac, inflating it like a balloon.",
+  "power": "When another player takes the “draw cards” action, you both draw 1 [card] from the deck.",
+  "color": "pink",
+  "predator": false,
+  "from": "the site’s repository (github.com/navarog/wingsearch), src/assets/data/master.json at commit a9ccdc7 of its master branch (4 Dec 2026, 18:32 UTC)"
+ },
+ "names": [],
+ "headings": [],
+ "items": [],
+ "book": "none",
+ "look": {
+  "file": "look/Fregata magnificens.json",
+  "result": "a heading carries the bird’s genus: read the species under it",
+  "volumes_searched": 51,
+  "volumes_not_searched": 0,
+  "headings_found": 0,
+  "lines_to_read": 8,
+  "read_by_a_person": "Read on the text layer, 7 Dec 2026, the leaves the look names. The look found no line with the bird’s name, only the genus: “1. Fregata aquila.” in the British Museum’s Catalogue, vol. 26, leaf 467, and in Salvin and Godman’s Biologia Centrali-Americana, Aves, vol. 3, leaf 148. Both are catalogue entries (older names, the plumage or a Latin diagnosis, where it is found) under the one name then used for the large frigatebirds of several seas. By the plan’s rule a catalogue’s entry is no account: the bird is written without a book. Beside the look, Audubon’s Birds of America, vol. 7, leaf 18, has “The Frigate Pelican.—Man-of-war-bird.”, an account of the frigatebird of Florida under the name Tachypetes aquilus; the look does not try that name, no page picture of it could be asked for in this half, and nothing of it is used."
+ },
+ "page": {},
+ "left_out": [],
+ "dropped": [],
+ "uses": []
+}

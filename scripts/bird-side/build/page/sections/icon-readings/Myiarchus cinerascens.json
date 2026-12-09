@@ -1,0 +1,14 @@
+{
+ "bird": "Myiarchus cinerascens",
+ "readings": [
+  {
+   "icon": "delapouite/cherry",
+   "word": "fruit",
+   "where": "a picture under a food word",
+   "seen_before_the_word": "three cherries hanging on long stalks that meet at the top, with one leaf, seen from the side (could also be: other small stalked fruits or berries)",
+   "verdict": "fits",
+   "note": "Three cherries on stalks with a leaf are a plain example of fruit.",
+   "round": "icons-06b"
+  }
+ ]
+}

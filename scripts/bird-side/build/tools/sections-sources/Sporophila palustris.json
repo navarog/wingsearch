@@ -1,0 +1,26 @@
+{
+ "bird": "Sporophila palustris",
+ "files": {
+  "sections/wikipedia/Marsh_seedeater.html": {
+   "url": "https://en.wikipedia.org/wiki/Marsh_seedeater",
+   "fetched": "2026-12-07T12:58:29Z",
+   "bytes": 153734,
+   "sha256": "bf1b80eac65928ebbe95e6d4804d5f5dadab9f5dba212a0dce0d5730c8251a38",
+   "licence": "CC BY-SA 4.0"
+  },
+  "sections/wikidata/Q2669208.json": {
+   "url": "https://www.wikidata.org/wiki/Special:EntityData/Q2669208.json",
+   "fetched": "2026-12-05T05:33:24Z",
+   "bytes": 114457,
+   "sha256": "a025cbf5af13537a98987ce6f7a010e61bc0b45f710ff68dde31ccedd206a265",
+   "licence": "CC0 1.0"
+  },
+  "sections/wikidata/Q2669208.html": {
+   "url": "https://www.wikidata.org/wiki/Q2669208",
+   "fetched": "2026-12-07T12:58:45Z",
+   "bytes": 416158,
+   "sha256": "7dee8eef2f825f446c8065a940c2022a21759ac074473ff284afc6be316cd23f",
+   "licence": "CC0 1.0"
+  }
+ }
+}

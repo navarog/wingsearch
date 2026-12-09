@@ -1,0 +1,55 @@
+{
+ "bird": "Pitangus sulphuratus",
+ "fills": [
+  {
+   "area": "BOL",
+   "kind": "lives",
+   "words": "Bolivia, S. Brazil, Uruguay, and Argentina",
+   "fact": "map1"
+  },
+  {
+   "area": "BRA",
+   "kind": "lives",
+   "words": "Bolivia, S. Brazil, Uruguay, and Argentina",
+   "fact": "map1"
+  },
+  {
+   "area": "URY",
+   "kind": "lives",
+   "words": "Bolivia, S. Brazil, Uruguay, and Argentina",
+   "fact": "map1"
+  },
+  {
+   "area": "ARG",
+   "kind": "lives",
+   "words": "Bolivia, S. Brazil, Uruguay, and Argentina",
+   "fact": "map1"
+  },
+  {
+   "area": "US-TX",
+   "kind": "lives",
+   "words": "southern Texas",
+   "fact": "mapw1",
+   "source": "wikipedia"
+  },
+  {
+   "area": "sub-central-america",
+   "kind": "lives",
+   "words": "Central America",
+   "fact": "mapw2",
+   "source": "wikipedia"
+  }
+ ],
+ "not_drawn": [
+  {
+   "words": "a wide range in South America",
+   "why": "the words give the bird a wide range in a continent, not the whole of it, and name no land of their own",
+   "fact": "nd1"
+  },
+  {
+   "words": "down to Buenos Ayres",
+   "why": "a limit (“down to”): it tells how far the bird goes in the Argentine country",
+   "fact": "nd2"
+  }
+ ]
+}

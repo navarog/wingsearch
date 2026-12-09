@@ -1,0 +1,873 @@
+{
+ "bird": "Cyanistes caeruleus",
+ "slug": "eurasian-blue-tit",
+ "name": "Eurasian Blue Tit",
+ "sources": {
+  "wikipedia": "Eurasian_blue_tit",
+  "wikidata": "Q25404"
+ },
+ "why": [
+  "The article says outright that the bird is known as an acrobat: it hangs head down from the tips of branches and under garden feeders. So the lead is the acrobat; the blue and yellow coat stands under Size and look, in the words of an 1899 book’s description.",
+  "Numbers are drawn where the sources give them: the length against the spread wings, and the two survival rates of ringed birds. Habitat was thin (two sentences of the article) and stands with Range under “Where it lives”. The map shows only lands that a source names one by one: Scotland, Asia Minor and Norway from the 1899 book, and six lands from one sentence of the article."
+ ],
+ "hero": {
+  "figure": "saunders1899-leaf249",
+  "alt": "An old black-and-white engraving of one small bird perched on a bare, knotted twig, seen from the side with its bill pointing to the right. It has a dark cap, a dark stripe through the eye, a pale cheek ringed by a dark band, and pale tips on some of its wing feathers.",
+  "credit": "From Saunders, 1899, p. 109, in the upper part of the page. No maker’s name was read on the picture."
+ },
+ "parts": [
+  {
+   "part": "lead",
+   "title": "The acrobat",
+   "tiles": [
+    {
+     "line": {
+      "id": "lead1",
+      "say": "The blue tit is known as an acrobat. It can cling upside down to the outermost branches of a tree or a shrub as it looks for food.",
+      "on": [
+       "wp:lead/p3/s3"
+      ]
+     },
+     "big": true
+    },
+    {
+     "line": {
+      "id": "lead2",
+      "say": "In Europe it is a common garden bird, and a popular one, for the perky acrobatics it shows at bird feeders. It swings below a feeder and calls “tee, tee, tee”, or scolds with a “churr”.",
+      "on": [
+       "wp:Behaviour_and_ecology/p2/s1",
+       "wp:Behaviour_and_ecology/p2/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "lead3",
+      "say": "An 1899 book calls it one of the best known of British birds.",
+      "on": [
+       "range5"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "size",
+   "title": "Size and look",
+   "tiles": [
+    {
+     "figs": [
+      {
+       "kicker": "How long",
+       "stat": {
+        "id": "len",
+        "fig": "10.5–12",
+        "unit": "cm",
+        "as": "usually 10.5–12 cm",
+        "on": [
+         "wp:Description/p1/s1"
+        ],
+        "q": "usually",
+        "others": [
+         {
+          "id": "len-book",
+          "number": "number1"
+         }
+        ]
+       }
+      },
+      {
+       "kicker": "Wings spread",
+       "stat": {
+        "id": "span",
+        "fig": "17.5–20",
+        "unit": "cm",
+        "as": "17.5–20 cm",
+        "on": [
+         "wp:Description/p1/s1"
+        ]
+       }
+      },
+      {
+       "kicker": "How heavy",
+       "stat": {
+        "id": "weight",
+        "fig": "11",
+        "unit": "g",
+        "as": "about 11 g",
+        "on": [
+         "wp:Description/p1/s1"
+        ],
+        "q": "about"
+       }
+      }
+     ]
+    },
+    {
+     "ruler": {
+      "rows": [
+       {
+        "of": "len",
+        "label": "Its length"
+       },
+       {
+        "of": "span",
+        "label": "Its wings, spread",
+        "kind": "span"
+       }
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "look1",
+      "say": "An 1899 book describes the grown male: a cobalt-blue crown ringed with white, white cheeks, blue wings and tail, and a sulphur-yellow breast and belly with a bluish-black streak down the middle.",
+      "on": [
+       "size1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "food",
+   "tiles": [
+    {
+     "tiles": [
+      {
+       "icon": "delapouite/caterpillar",
+       "word": {
+        "id": "eat1",
+        "wpw": "wp:Predators_and_natural_threats/p2/s2",
+        "from": "caterpillars"
+       }
+      },
+      {
+       "icon": "delapouite/flying-beetle",
+       "word": {
+        "id": "eat2",
+        "word": "food1",
+        "from": "insects",
+        "to": "insects"
+       }
+      },
+      {
+       "icon": "delapouite/grain",
+       "word": {
+        "id": "eat3",
+        "wpw": "wp:Food_and_feeding/p1/s1",
+        "from": "seeds"
+       }
+      }
+     ],
+     "tiles_note": "A flying beetle stands for “insects”, an 1899 book’s word; “caterpillars” and “seeds” are Wikipedia’s."
+    },
+    {
+     "line": {
+      "id": "fd1",
+      "say": "Mostly it eats spiders, insects and other small invertebrates. When it is not breeding, seeds and fruits are eaten too.",
+      "on": [
+       "wp:Food_and_feeding/p1/s1"
+      ]
+     },
+     "more": {
+      "id": "fd1b",
+      "say": "An 1899 book: the young are fed largely on larvae of gooseberry and winter moths, on aphids and on other insects.",
+      "on": [
+       "food1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "fd2",
+      "say": "At a bird table it takes seeds of many kinds, sunflower seeds above all, and also fat, cheese and bread.",
+      "on": [
+       "wp:Food_and_feeding/p1/s6"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "nesting",
+   "tiles": [
+    {
+     "figs": [
+      {
+       "kicker": "Eggs in a clutch",
+       "stat": {
+        "id": "clutch",
+        "wpw": "wp:Breeding/p5/s2",
+        "from": "seven or eight eggs are normal"
+       },
+       "also": {
+        "label": "An 1899 book says:",
+        "stat": {
+         "id": "clutch-book",
+         "word": "nest3",
+         "from": "usually 7–8",
+         "to": "are on record)"
+        }
+       }
+      },
+      {
+       "kicker": "Days the eggs are sat on",
+       "stat": {
+        "id": "incub",
+        "wd": "P7770"
+       },
+       "whose": "Wikidata’s figure."
+      }
+     ]
+    },
+    {
+     "line": {
+      "id": "nst1",
+      "say": "Any hole that suits it will do for a nest: in a tree, a stump or a wall, or a nest box.",
+      "on": [
+       "wp:Breeding/p1/s1"
+      ]
+     },
+     "more": {
+      "id": "nst1b",
+      "say": "An 1899 book: the nest is made in April, of wool and moss with feathers and hair; the eggs are white, spotted with light red.",
+      "on": [
+       "nest1",
+       "nest2",
+       "nest3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "egg1",
+      "say": "One clutch of eggs can weigh 1.5 times as much as the female bird.",
+      "on": [
+       "wp:Breeding/p3/s3"
+      ]
+     }
+    },
+    {
+     "card": {
+      "id": "card-nest",
+      "card": "nest"
+     },
+     "label": "On the game card, the nest is:"
+    }
+   ]
+  },
+  {
+   "part": "behaviour",
+   "title": "Behaviour and voice",
+   "tiles": [
+    {
+     "line": {
+      "id": "beh1",
+      "say": "In winter it joins flocks with great tits and other kinds of tit.",
+      "on": [
+       "wp:Behaviour_and_ecology/p1/s1",
+       "wp:Breeding/p5/s6"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "voice1",
+      "say": "It sings and calls all year. Most singing is in late winter and in spring, to defend its territory or to attract a mate.",
+      "on": [
+       "wp:Voice/p1/s1",
+       "wp:Voice/p1/s2"
+      ]
+     },
+     "more": {
+      "id": "voice1b",
+      "say": "An 1899 book writes its note as a harsh “chee, chee, chee”.",
+      "on": [
+       "voice1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "range",
+   "title": "Where it lives",
+   "map": {
+    "fills": [
+     {
+      "area": "su-SCT",
+      "kind": "lives",
+      "word": {
+       "id": "map2",
+       "word": "range1",
+       "from": "In Scotland",
+       "to": "In Scotland"
+      }
+     },
+     {
+      "area": "TUR",
+      "kind": "lives",
+      "word": {
+       "id": "map3",
+       "word": "range2",
+       "from": "common in Asia Minor",
+       "to": "common in Asia Minor"
+      }
+     },
+     {
+      "area": "su-NOR",
+      "kind": "breeds",
+      "word": {
+       "id": "map4",
+       "word": "habitat1",
+       "from": "In Norway the Blue Titmouse breeds",
+       "to": "In Norway the Blue Titmouse breeds"
+      }
+     }
+    ],
+    "not_drawn": [
+     {
+      "word": {
+       "id": "nd1",
+       "word": "range1",
+       "from": "does not appear to reach the Outer Hebrides",
+       "to": "does not appear to reach the Outer Hebrides"
+      },
+      "why": "by the book the bird does not appear to reach them, and no area of the map’s set has that name"
+     },
+     {
+      "word": {
+       "id": "nd2",
+       "word": "range1",
+       "from": "only a wanderer to the Orkneys and Shetlands",
+       "to": "only a wanderer to the Orkneys and Shetlands"
+      },
+      "why": "only a wanderer there, by the book’s words, and no area of the map’s set has those names"
+     },
+     {
+      "word": {
+       "id": "nd3",
+       "word": "habitat1",
+       "from": "as far north as lat. 64°",
+       "to": "beyond the Ural Mountains"
+      },
+      "why": "limits of the range: two lines of latitude, and a range of mountains beyond which the book says the bird is missing"
+     },
+     {
+      "word": {
+       "id": "nd4",
+       "word": "range2",
+       "from": "except in some of the Greek islands",
+       "to": "except in some of the Greek islands"
+      },
+      "why": "the book says the bird is missing there, and the map’s set has no area for those islands"
+     },
+     {
+      "word": {
+       "id": "nd5",
+       "word": "habits1",
+       "from": "still larger flocks pass by Heligoland",
+       "to": "still larger flocks pass by Heligoland"
+      },
+      "why": "flocks that pass by, and no area of the map’s set has that name"
+     },
+     {
+      "word": {
+       "id": "nd6",
+       "word": "range2",
+       "from": "generally distributed over the remainder of Europe",
+       "to": "generally distributed over the remainder of Europe"
+      },
+      "why": "“the remainder of Europe” is no area of the map’s set: the set’s Europe also holds lands that these words leave out"
+     }
+    ]
+   },
+   "which": {
+    "id": "which",
+    "say": "Scotland is filled whole, the Outer Hebrides too; Turkey stands for “Asia Minor”; Norway is drawn as its main part. The book’s “remainder of Europe” is not drawn, and Ireland, which the book names too, is filled for Wikipedia’s word.",
+    "on": [
+     "range1",
+     "range2",
+     "habitat1",
+     "range6"
+    ]
+   },
+   "map_wikipedia": [
+    {
+     "area": "SYR",
+     "kind": "lives",
+     "rule": "named",
+     "word": {
+      "id": "mapw1",
+      "wpw": "wp:Distribution_and_habitat/p2/s2",
+      "from": "Syria"
+     }
+    },
+    {
+     "area": [
+      "GEO",
+      "IRN",
+      "IRQ"
+     ],
+     "kind": "lives",
+     "rule": "named",
+     "word": {
+      "id": "mapw2",
+      "wpw": "wp:Distribution_and_habitat/p2/s2",
+      "from": "Georgia",
+      "to": "Iraq"
+     }
+    },
+    {
+     "area": "IRL",
+     "kind": "lives",
+     "rule": "named",
+     "word": {
+      "id": "mapw5",
+      "wpw": "wp:Distribution_and_habitat/p2/s2",
+      "from": "Ireland"
+     }
+    },
+    {
+     "area": [
+      "su-ENG",
+      "su-WLS",
+      "su-NIR"
+     ],
+     "kind": "lives",
+     "rule": "named",
+     "word": {
+      "id": "mapw6",
+      "wpw": "wp:Distribution_and_habitat/p2/s2",
+      "from": "the United Kingdom"
+     }
+    }
+   ],
+   "map_note": {
+    "text": "The fills are from a book of 1899; the lands marked “Wikipedia” are added for one sentence of the article. The book has the bird over most of Europe, and the first line below in its temperate and subarctic parts, but only lands that a source names one by one are filled. That sentence names many more lands, Russia and Ukraine among them, which are not drawn.",
+    "of": [
+     "map2",
+     "map3",
+     "map4",
+     "mapw1",
+     "mapw2",
+     "mapw5",
+     "mapw6",
+     "rng1"
+    ]
+   },
+   "tiles": [
+    {
+     "line": {
+      "id": "rng1",
+      "say": "It is common and widespread in the temperate and subarctic parts of Europe and in parts of western Asia. It breeds there and usually does not migrate.",
+      "on": [
+       "wp:lead/p2/s1",
+       "wp:lead/p2/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "hab1",
+      "say": "Its home is deciduous or mixed woodland, often with a large share of oaks. In Great Britain its typical places are deciduous woodland, gardens, parks, and even the middle of towns.",
+      "on": [
+       "wp:lead/p2/s2",
+       "wp:Distribution_and_habitat/p3/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "rng2",
+      "say": "An 1899 book: in autumn Blue and Great Tits arrive on “our east coast” in considerable numbers, and still larger flocks pass by Heligoland.",
+      "on": [
+       "habits1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "conservation",
+   "title": "Conservation and life span",
+   "tiles": [
+    {
+     "status": {
+      "id": "status",
+      "wd": "P141"
+     },
+     "also": {
+      "id": "status-wp",
+      "say": "least concern on the Red List; and in the United Kingdom, since 1996, “Green Status” with a royal society for protecting birds.",
+      "on": [
+       "wp:Status_and_conservation/p1/s4"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "con1",
+      "say": "Europe now has around 20 million to 44 million pairs. From 1980 to 2016 the numbers there grew by 30 per cent.",
+      "on": [
+       "wp:Distribution_and_habitat/p1/s1",
+       "wp:Status_and_conservation/p1/s1"
+      ]
+     }
+    },
+    {
+     "ruler": {
+      "rows": [
+       {
+        "label": "Young birds that survive their first year",
+        "stat": {
+         "id": "surv-young",
+         "fig": "38",
+         "unit": "%",
+         "as": "38%",
+         "on": [
+          "wp:Breeding/p6/s1"
+         ]
+        }
+       },
+       {
+        "label": "Adults that survive a year",
+        "other": true,
+        "stat": {
+         "id": "surv-adult",
+         "fig": "53",
+         "unit": "%",
+         "as": "53%",
+         "on": [
+          "wp:Breeding/p6/s1"
+         ]
+        }
+       }
+      ],
+      "note": "Both are from ringed birds recovered in Britain."
+     }
+    },
+    {
+     "line": {
+      "id": "life1",
+      "say": "The survival rates suggest that a bird which reaches breeding age typically has a life expectancy of three years.",
+      "on": [
+       "wp:Breeding/p6/s1",
+       "wp:Breeding/p6/s2"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "fun",
+   "facts": [
+    {
+     "head": {
+      "id": "ff1",
+      "say": "Blue tits taught one another to open the foil tops of British milk bottles and get at the cream below. It dates from the 1920s and has slowly been pushed back since.",
+      "on": [
+       "wp:Learned_behaviour/p1/s1",
+       "wp:Learned_behaviour/p1/s2"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff2",
+      "say": "The strength of the yellow on its underparts is a sign of how many yellow-green caterpillars a bird has eaten, owing to the high level of carotene pigments in its food.",
+      "on": [
+       "wp:Description/p1/s5"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff3",
+      "say": "Blue tits can see ultraviolet light. To the human eye male and female often look the same, but in ultraviolet light the male’s crown is a brighter blue.",
+      "on": [
+       "wp:Description/p2/s1",
+       "wp:Description/p1/s7"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "names",
+   "tiles": [
+    {
+     "line": {
+      "id": "nam1",
+      "say": "Carl Linnaeus first described the bird, in 1758, and named it Parus caeruleus. Parus was the classical Latin word for a tit; caeruleus means dark blue, or caerulean, in Latin.",
+      "on": [
+       "wp:Taxonomy/p1/s1",
+       "wp:Taxonomy/p1/s2"
+      ]
+     },
+     "more": {
+      "id": "nam1b",
+      "say": "An 1899 book heads its account “The Blue Titmouse” and uses the scientific name Parus cæruleus.",
+      "on": [
+       "H:s"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam2",
+      "say": "In England’s southwest it has the nickname “Billy Biter”, or “Little Billy Biter”, for hissing and biting at fingers that intrude on its nest.",
+      "on": [
+       "wp:Breeding/p4/s1",
+       "wp:Breeding/p4/s2"
+      ]
+     },
+     "more": {
+      "id": "nam2b",
+      "say": "An 1899 book writes the name “Billy-biter”, won by hissing like a snake and pecking at an intruder’s fingers.",
+      "on": [
+       "name1"
+      ]
+     }
+    }
+   ]
+  }
+ ],
+ "candidates": [
+  {
+   "say": "Often it climbs a trunk with short, jerky hops, which recalls a treecreeper.",
+   "on": [
+    "wp:Behaviour_and_ecology/p1/s2"
+   ],
+   "why": "the page ran long; the lead already tells how it moves"
+  },
+  {
+   "say": "Of the blue tit and the great tit, the blue tit is perhaps the better at keeping its balance on thin twigs.",
+   "on": [
+    "wp:Behaviour_and_ecology/p1/s1"
+   ],
+   "why": "the page ran long; the lead has the acrobatics, and the line on winter flocks rests on the same sentence"
+  },
+  {
+   "say": "It is very agile, and there is hardly a place it cannot hang from; often it takes its food while hanging upside down.",
+   "on": [
+    "wp:Behaviour_and_ecology/p1/s4",
+    "wp:Food_and_feeding/p1/s3"
+   ],
+   "why": "the lead’s first line says as much with the article’s own example"
+  },
+  {
+   "say": "Its usual roost is ivy or an evergreen; in a hard winter it roosts in any small hole that suits it, a nest box among them.",
+   "on": [
+    "wp:Behaviour_and_ecology/p1/s3"
+   ],
+   "why": "the page ran long; Habitat stands as one line under “Where it lives”"
+  },
+  {
+   "say": "Only the female sits on the eggs, and all that time the male brings her food.",
+   "on": [
+    "wp:Breeding/p2/s1"
+   ],
+   "why": "the page ran long; Nesting keeps the clutch, the nest and the eggs"
+  },
+  {
+   "say": "When breeding is in full swing, one bird alone feeding the chicks once every 90 seconds is nothing unusual.",
+   "on": [
+    "wp:Breeding/p5/s5"
+   ],
+   "why": "the page ran long; the weight of a clutch is the nesting fact that was kept"
+  },
+  {
+   "say": "The article gives an egg’s length and width in millimetres; the 1899 book gives two measures in inches inside a sentence.",
+   "on": [
+    "wp:Breeding/p3/s1",
+    "nest3"
+   ],
+   "why": "the page ran long; the book’s measures are no number of the proved data and could stand only as a quotation"
+  },
+  {
+   "say": "Very large clutches may be the eggs of two hens or more, yet one hen’s clutch of 14 has been confirmed in the UK.",
+   "on": [
+    "wp:Breeding/p5/s4"
+   ],
+   "why": "the book’s record of 18 already stands under the clutch"
+  },
+  {
+   "say": "Few birds take to a nest box more readily, and one hole is often used again year upon year.",
+   "on": [
+    "wp:Breeding/p1/s3"
+   ],
+   "why": "the nest line already names the nest box"
+  },
+  {
+   "say": "An 1899 book says the bird may be encouraged to almost any extent by hanging up suitable nesting-boxes.",
+   "on": [
+    "nest4"
+   ],
+   "why": "the nest line already names the nest box, and the passage names a second bird by an older name"
+  },
+  {
+   "say": "Its alarm calls warn other birds of predators nearby, birds of other kinds among them.",
+   "on": [
+    "wp:Voice/p1/s5"
+   ],
+   "why": "the page ran long; Behaviour and voice keeps the song and the book’s note"
+  },
+  {
+   "say": "Sparrowhawks and house cats are probably its chief enemies; jays take young birds as they leave the nest.",
+   "on": [
+    "wp:Predators_and_natural_threats/p1/s1",
+    "wp:Predators_and_natural_threats/p1/s2"
+   ],
+   "why": "a list of enemies; Conservation keeps to the counts and the life span"
+  },
+  {
+   "say": "Great tits, which are larger and a little more common, are its main rivals for nest holes and for food.",
+   "on": [
+    "wp:lead/p2/s4"
+   ],
+   "why": "the page ran long; the great tit stands in the line on winter flocks"
+  },
+  {
+   "say": "The oldest blue tit on record lived 11 years, 7 months; the ring was put on in the Czech Republic.",
+   "on": [
+    "wp:Breeding/p6/s3"
+   ],
+   "why": "a record by itself is no fun fact, and Conservation and life span has four tiles"
+  },
+  {
+   "say": "Between 1980 and 2016 the northern limit of its range in Fennoscandia moved 500 km to the north.",
+   "on": [
+    "wp:Status_and_conservation/p1/s1",
+    "wp:Status_and_conservation/p1/s2"
+   ],
+   "why": "the page ran long, and “Fennoscandia” cannot be explained from the sources"
+  },
+  {
+   "say": "It now lays earlier, and warmer springs make a second brood more likely.",
+   "on": [
+    "wp:Status_and_conservation/p1/s3"
+   ],
+   "why": "the page ran long"
+  },
+  {
+   "say": "By instinct it strips bark from a tree when it looks for insects; that has grown into a habit of peeling things off buildings too: window putty, stucco, wallpaper and thatch.",
+   "on": [
+    "wp:Learned_behaviour/p1/s3"
+   ],
+   "why": "weighed as a small line under the milk bottles; left out to keep the page under the guide’s most"
+  },
+  {
+   "say": "It pokes into buds that are opening and strips bark off hazel trees; it seldom hovers. A large seed is carried to a branch, held under one foot and hammered open.",
+   "on": [
+    "wp:Food_and_feeding/p1/s4",
+    "wp:Food_and_feeding/p1/s5",
+    "wp:Food_and_feeding/p1/s7"
+   ],
+   "why": "the page ran long; Food keeps what it eats, from the article and from the book"
+  },
+  {
+   "say": "An 1899 book: the parents also prey on the grubs of wood-boring beetles, on maggots out of oak-galls and on spiders; in summer and autumn the bird may perhaps damage fruit to a small extent; in winter a meat-bone hung up will always attract it.",
+   "on": [
+    "food1",
+    "food2"
+   ],
+   "why": "the book’s line on the food of the young is shown; these would make Food a list, and the page ran long"
+  },
+  {
+   "say": "An 1899 book calls the female somewhat duller in colour and says the young show less blue and more yellow; the article too has young birds yellower.",
+   "on": [
+    "size3",
+    "wp:Description/p1/s8"
+   ],
+   "why": "the page ran long; the ultraviolet crown among the fun facts tells of the sexes"
+  },
+  {
+   "say": "The blue tits of the Canary Islands and of northwest Africa were once counted in with this bird and are held to be a separate species today.",
+   "on": [
+    "wp:Distribution_and_habitat/p2/s3"
+   ],
+   "why": "the part “Where it lives” has three lines under its map already"
+  },
+  {
+   "say": "A DNA analysis of 2005 indicated that the blue tits branched off early from the other tits; they now have a genus of their own, Cyanistes, named from an Ancient Greek word for dark blue.",
+   "on": [
+    "wp:Taxonomy/p2/s1",
+    "wp:Taxonomy/p2/s2"
+   ],
+   "why": "needs “genus” explained; Its names keeps the first name and the nickname"
+  },
+  {
+   "say": "As early as 1555 Conrad Gesner, a naturalist from Switzerland, had used the same Latin name in a work where he described the blue tit and drew it.",
+   "on": [
+    "wp:Taxonomy/p1/s4"
+   ],
+   "why": "Its names is full with Linnaeus, the book’s heading and the nickname"
+  },
+  {
+   "say": "Nine subspecies are counted; in western Russia it often crosses with the azure tit, and the hybrid is called Pleske’s tit.",
+   "on": [
+    "wp:Subspecies/p1/s1",
+    "wp:Hybrids/p1/s1"
+   ],
+   "why": "needs “subspecies” and “hybrid” explained; not for a child of ten"
+  },
+  {
+   "say": "An 1899 book: in Scotland it is very local in the north-west and resident in Sutherland and Caithness; in Ireland it is the commonest of its genus.",
+   "on": [
+    "range1",
+    "range6"
+   ],
+   "why": "detail of 1899 on the British Islands; both lands lie inside the map’s fills, and the page cannot say from its sources which birds the book’s genus held"
+  },
+  {
+   "say": "It has been pictured on ornaments and on many a stamp.",
+   "on": [
+    "wp:Cultural_significance/p1/s1"
+   ],
+   "why": "about people, not about the bird"
+  },
+  {
+   "say": "Feather mites live on it, and now and then lice and flat flies; the one mite known from it in Europe seems to do it no harm.",
+   "on": [
+    "wp:Parasites/p1/s1",
+    "wp:Parasites/p1/s2",
+    "wp:Parasites/p1/s3"
+   ],
+   "why": "a long passage on one mite; little for a child"
+  },
+  {
+   "say": "Raising chicks well needs plenty of green caterpillars and kind weather; a cold, wet stretch from May to July may spoil a breeding season.",
+   "on": [
+    "wp:Predators_and_natural_threats/p2/s1",
+    "wp:Predators_and_natural_threats/p2/s2"
+   ],
+   "why": "the page ran long; the caterpillars stand under Food and among the fun facts"
+  }
+ ],
+ "not_found": [],
+ "doubts": [
+  "The length: Wikipedia gives a span with “usually”; the 1899 book’s one measure (4·3 inches, which the build shows as 10.9 cm) lies inside it. Wikipedia’s stands on the face, the book’s behind the “i”. The book’s wing (2·4 inches) is a folded wing and is not shown beside the spread wings.",
+  "The wingspan and the weight: Wikipedia’s figures stand alone. Wikidata’s wingspan of 18 cm (its source is the British Trust for Ornithology’s BirdFacts) lies inside Wikipedia’s span and is not shown; the card prints 18. Wikidata has two masses, one marked as a birth weight and one as an adult weight (11.8 g); neither is shown.",
+  "The clutch: Wikipedia calls seven or eight normal and says the number is often very large; the 1899 book says usually 7–8 and knows of 18. Both are shown. A first form showed Wikipedia’s as the figure 7–8; the second reader read it false, since “normal” was lost, so the figure now stands in Wikipedia’s own words. Wikidata’s “litter size” of 5 agrees with neither and is not shown.",
+  "Days on the eggs: the article gives no figure. Wikidata’s 14 days (its source: the British Trust for Ornithology) is shown and named as Wikidata’s.",
+  "The voice: the article writes a call as “tee, tee, tee” and a scold as “churr”; the 1899 book writes the note as “chee, chee, chee”. Both are shown, each as its source’s.",
+  "The nickname: the article has “Billy Biter” and “Little Billy Biter” and places it in England’s southwest; the 1899 book has “Billy-biter” and names no place. Both are shown.",
+  "Older names in the book: its heading prints the scientific name with an accent over the u, which the page leaves off. The book speaks of “Blue and Great Tits” in the passage on autumn flocks; the page says of the great tits no more than that passage does. The passage on nesting-boxes names “the Great Titmouse” and is not shown.",
+  "The map, Europe (the rulings of 7 Dec 2026, the table’s row for a book’s “Throughout Europe …”): the book’s “generally distributed over the remainder of Europe” was taken as words of the same kind and drawn as the continent, as “Lives”. In round 601 the second reader doubted the fill: the set’s Europe holds the United Kingdom, Ireland, Iceland and the Faroes, which the words “the remainder” may set apart or do not clearly cover. By the batch’s rule a doubted fill is taken out and not argued for: the words are now listed as not drawn, and both lines under the map say that the book’s Europe is not drawn. With that fill went the “not here” for Iceland (the article has the bird absent there), for which nothing was left to take away.",
+  "The map, Norway (the rulings of 7 Dec 2026, map question 1): the book’s “In Norway the Blue Titmouse breeds as far north as lat. 64°” fills Norway as its main part, as “Breeds”; the latitude is a limit and is listed as not drawn.",
+  "The map, Asia Minor: filled as Turkey, whole, by the rule of names (an older name of the greater part of that land). Map question 2 does not take it out: the article’s own sentence names Turkey.",
+  "The map, the British Islands: the book’s “our islands” names no area and is not listed. Scotland, which the book names, is filled as “Lives” for the book. Ireland, which the book names too (“In Ireland it is the commonest of the genus”), was in 1899 the whole island, which two lands of the map’s set share: by the guide it gets no fill for the book. The article’s sentence names Ireland and the United Kingdom as lands: Ireland is filled for it, and of the United Kingdom the three parts that the book’s fill of Scotland leaves (England, Wales, Northern Ireland), since the generator lets no sentence paint over the whole of a book’s fill. The Outer Hebrides, which by the book the bird does not appear to reach, and the Orkneys and Shetlands, where it is only a wanderer, lie inside the filled Scotland; the set has no area for them.",
+  "The map, Russia: the book has the bird nowhere in Russia beyond the Ural Mountains, and east of Norway no further north than 61° N.; the article’s sentence names Russia as a land. Russia is not filled: the book’s words are limits, and Russia whole would reach far beyond the Urals.",
+  "The map, from the article: one sentence lists some twenty-five lands. Six are filled, each by the clause “named”: Ireland and the United Kingdom, and Syria, Georgia, Iran and Iraq, which carry the range into Asia beside the book’s Turkey; the guide asks for about six at most. The others (Armenia and Azerbaijan, which were filled and read true in round 601 and were taken out again to keep to six; Russia, Ukraine, Kazakhstan, Lebanon, Jordan, Libya and the smaller lands of Europe) are not filled, and the line under the map says so. A map that shows less than the page’s words say stays, with its line (ruling B). Iceland and Malta, which the sentence excepts, are plain like most of Europe.",
+  "The article lists Libya among the lands of the bird, and says elsewhere that the blue tits of northwest Africa are a separate species today. The page fills no land of Africa.",
+  "The status: Wikidata’s Least Concern is of the Red List’s edition 2021.3. The article states the same status without a year, and adds a listing by a British society since 1996; that is shown beside the status as the article’s.",
+  "The lead: the acrobatics are taken as what the bird is known for, on the article’s word. The blue and yellow coat stands under Size and look in the book’s words, and the milk bottles among the fun facts.",
+  "The line on autumn flocks quotes the book’s “our east coast”: the book is a manual of British birds, and the page does not say which coast in other words. Heligoland is named as the book names it and is not explained.",
+  "The article’s sentence on the bird table breaks off after an opening bracket in the pinned revision; the page takes from it only the foods it lists.",
+  "Not used from Wikidata: the two range map images (no source, and a page reads nothing from a map of someone else’s).",
+  "Length: 54 statements and about 1,000 words on the face; the map with its legend and its two lines takes some 190 of them. The cuts made for length are among the candidates."
+ ],
+ "status_read": []
+}

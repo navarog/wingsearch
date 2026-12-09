@@ -1,0 +1,670 @@
+{
+ "schema": "bird-side/1",
+ "scientific": "Cygnus atratus",
+ "common": "Black Swan",
+ "card": {
+  "id": 274,
+  "common": "Black Swan",
+  "set": "oceania",
+  "points": 6.0,
+  "wingspan_cm": 180,
+  "egg_limit": 3.0,
+  "nest": "ground",
+  "habitats": [
+   "wetland"
+  ],
+  "food": {
+   "seed": 1,
+   "wild": 2
+  },
+  "food_or": false,
+  "food_alt": false,
+  "continents": [
+   "Oceania"
+  ],
+  "fact_line": "These birds were introduced to New Zealand from Australia in the 1860s.",
+  "power": "Lay 1 [egg] on each of your birds with a wingspan over 100cm, including this one.",
+  "color": "yellow",
+  "predator": false,
+  "from": "the site’s repository (github.com/navarog/wingsearch), src/assets/data/master.json at commit a9ccdc7 of its master branch (4 Dec 2026, 18:32 UTC)"
+ },
+ "names": [],
+ "headings": [
+  {
+   "id": "s",
+   "volume": "gould1865-2",
+   "leaf": 358,
+   "page": "346",
+   "lines": [
+    [
+     358,
+     17
+    ],
+    [
+     358,
+     18
+    ]
+   ],
+   "parts": [
+    {
+     "leaf": 358,
+     "page": "346",
+     "text_layer": "Sp. 577. CHENOPIS ATRATA. Buack Swan.",
+     "text": "Sp. 577. CHENOPIS ATRATA. Black Swan.",
+     "differences": [
+      {
+       "text_layer": "Buack Swan.",
+       "scan": "Black Swan."
+      }
+     ]
+    }
+   ],
+   "level": "species",
+   "speaks_of": "“Chenopis atrata”, “Black Swan”: the card’s bird under an older name of its genus",
+   "scan": "https://archive.org/details/handbooktobirdso02gou/page/n357/mode/1up",
+   "note": "The print sets the English name in capitals and small capitals; it is set here with small letters after the first of each word.",
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  }
+ ],
+ "items": [
+  {
+   "id": "range1",
+   "kind": "quotation",
+   "volume": "gould1865-2",
+   "leaf": 358,
+   "page": "346",
+   "lines": [
+    [
+     358,
+     28
+    ],
+    [
+     358,
+     28
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 358,
+     "page": "346",
+     "text_layer": "Mul-go, Aborigines of New South Wales.",
+     "text": "Mul-go, Aborigines of New South Wales.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/handbooktobirdso02gou/page/n357/mode/1up",
+   "scans": [
+    "https://archive.org/details/handbooktobirdso02gou/page/n357/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "range3",
+   "kind": "quotation",
+   "volume": "gould1865-2",
+   "leaf": 358,
+   "page": "346",
+   "lines": [
+    [
+     358,
+     32
+    ],
+    [
+     359,
+     4
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 358,
+     "page": "346",
+     "text_layer": "This “rara avis in terris” is not only strictly confined to Australia, of which country it forms one of the most orna-",
+     "text": "This “rara avis in terris” is not only strictly confined to Australia, of which country it forms one of the most orna-",
+     "differences": []
+    },
+    {
+     "leaf": 359,
+     "page": "347",
+     "text_layer": "mental of its feathered tribes, but is so exclusively an inhabitant of the southern and western districts, that no notice has been recorded of its having been seen in Torres Straits, or on any part of the north coast.",
+     "text": "mental of its feathered tribes, but is so exclusively an inhabitant of the southern and western districts, that no notice has been recorded of its having been seen in Torres Straits, or on any part of the north coast.",
+     "differences": [],
+     "joins": "continues; the word is divided between the pages"
+    }
+   ],
+   "scan": "https://archive.org/details/handbooktobirdso02gou/page/n357/mode/1up",
+   "scans": [
+    "https://archive.org/details/handbooktobirdso02gou/page/n357/mode/1up",
+    "https://archive.org/details/handbooktobirdso02gou/page/n358/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "range4",
+   "kind": "quotation",
+   "volume": "gould1865-2",
+   "leaf": 359,
+   "page": "347",
+   "lines": [
+    [
+     359,
+     10
+    ],
+    [
+     359,
+     12
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 359,
+     "page": "347",
+     "text_layer": "In 1726 two were brought alive to Batavia, having been procured on the west coast of Australia, near Dirk Hartog’s Bay.",
+     "text": "In 1726 two were brought alive to Batavia, having been procured on the west coast of Australia, near Dirk Hartog’s Bay.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/handbooktobirdso02gou/page/n358/mode/1up",
+   "scans": [
+    "https://archive.org/details/handbooktobirdso02gou/page/n358/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "habitat1",
+   "kind": "quotation",
+   "volume": "gould1865-2",
+   "leaf": 359,
+   "page": "347",
+   "lines": [
+    [
+     359,
+     26
+    ],
+    [
+     360,
+     1
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 359,
+     "page": "347",
+     "text_layer": "I may state that the Black Swan is generally distributed over the whole of the southern portion of Australia, the islands in Bass’s Straits, and the still more southern country of ‘Tasmania, wherever there are rivers, estuaries of the sea, lagoons, and pools of water of any extent; in some instances it occurs in such numbers that flocks of many hundreds may be seen together, particularly on those arms of the sea which, after passing the beach-line of the coast, expand into great sheets of shallow water, on which the birds are seldom disturbed either by the force of boisterous winds or the intru-",
+     "text": "I may state that the Black Swan is generally distributed over the whole of the southern portion of Australia, the islands in Bass’s Straits, and the still more southern country of Tasmania, wherever there are rivers, estuaries of the sea, lagoons, and pools of water of any extent; in some instances it occurs in such numbers that flocks of many hundreds may be seen together, particularly on those arms of the sea which, after passing the beach-line of the coast, expand into great sheets of shallow water, on which the birds are seldom disturbed either by the force of boisterous winds or the intru-",
+     "differences": [
+      {
+       "text_layer": "of ‘Tasmania,",
+       "scan": "of Tasmania,"
+      }
+     ]
+    },
+    {
+     "leaf": 360,
+     "page": "348",
+     "text_layer": "sions of the natives.",
+     "text": "sions of the natives.",
+     "differences": [],
+     "joins": "continues; the word is divided between the pages"
+    }
+   ],
+   "scan": "https://archive.org/details/handbooktobirdso02gou/page/n358/mode/1up",
+   "scans": [
+    "https://archive.org/details/handbooktobirdso02gou/page/n358/mode/1up",
+    "https://archive.org/details/handbooktobirdso02gou/page/n359/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "habits3",
+   "kind": "quotation",
+   "volume": "gould1865-2",
+   "leaf": 360,
+   "page": "348",
+   "lines": [
+    [
+     360,
+     22
+    ],
+    [
+     360,
+     25
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 360,
+     "page": "348",
+     "text_layer": "When flying it forms a most conspicuous object, the white of the wings offermg a strong contrast to the black colouring of its body and the green herbage bounding the scene in which it is disporting.",
+     "text": "When flying it forms a most conspicuous object, the white of the wings offering a strong contrast to the black colouring of its body and the green herbage bounding the scene in which it is disporting.",
+     "differences": [
+      {
+       "text_layer": "wings offermg a",
+       "scan": "wings offering a"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/handbooktobirdso02gou/page/n359/mode/1up",
+   "scans": [
+    "https://archive.org/details/handbooktobirdso02gou/page/n359/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "nest1",
+   "kind": "quotation",
+   "volume": "gould1865-2",
+   "leaf": 360,
+   "page": "348",
+   "lines": [
+    [
+     360,
+     26
+    ],
+    [
+     360,
+     30
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 360,
+     "page": "348",
+     "text_layer": "The breeding-season commences in October and continues to the middle of January; I procured newly-hatched young clothed in greyish white down at South Port River on the 31st of December, and I took five newly-laid eggs on Flinders’ Island, in Bass’s Straits, on the 13th of January.",
+     "text": "The breeding-season commences in October and continues to the middle of January; I procured newly-hatched young clothed in greyish white down at South Port River on the 31st of December, and I took five newly-laid eggs on Flinders’ Island, in Bass’s Straits, on the 13th of January.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/handbooktobirdso02gou/page/n359/mode/1up",
+   "scans": [
+    "https://archive.org/details/handbooktobirdso02gou/page/n359/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "nest2",
+   "kind": "quotation",
+   "volume": "gould1865-2",
+   "leaf": 360,
+   "page": "348",
+   "lines": [
+    [
+     360,
+     30
+    ],
+    [
+     360,
+     32
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 360,
+     "page": "348",
+     "text_layer": "The nest is of a large size, composed of flags and other herbage, and generally placed on an isolated island.",
+     "text": "The nest is of a large size, composed of flags and other herbage, and generally placed on an isolated island.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/handbooktobirdso02gou/page/n359/mode/1up",
+   "scans": [
+    "https://archive.org/details/handbooktobirdso02gou/page/n359/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "size1",
+   "kind": "quotation",
+   "volume": "gould1865-2",
+   "leaf": 360,
+   "page": "348",
+   "lines": [
+    [
+     360,
+     32
+    ],
+    [
+     360,
+     35
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 360,
+     "page": "348",
+     "text_layer": "The eggs are from five to eight in number, of a pale green, stained all over with buffy brown, four and a half mches long by two inches = three-quarters broad.",
+     "text": "The eggs are from five to eight in number, of a pale green, stained all over with buffy brown, four and a half inches long by two inches and three-quarters broad.",
+     "differences": [
+      {
+       "text_layer": "a half mches long",
+       "scan": "a half inches long"
+      },
+      {
+       "text_layer": "two inches = three-quarters",
+       "scan": "two inches and three-quarters"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/handbooktobirdso02gou/page/n359/mode/1up",
+   "scans": [
+    "https://archive.org/details/handbooktobirdso02gou/page/n359/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 2 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "habits2",
+   "kind": "quotation",
+   "volume": "gould1865-2",
+   "leaf": 361,
+   "page": "349",
+   "lines": [
+    [
+     361,
+     1
+    ],
+    [
+     361,
+     5
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 361,
+     "page": "349",
+     "text_layer": "In disposition, unless molested, or its precincts intruded upon, it is as tame, gentle, and harmless as it is graceful and ornamental in appearance, and as it readily becomes domesticated there are few aviaries in Europe which are not adorned with its presence.",
+     "text": "In disposition, unless molested, or its precincts intruded upon, it is as tame, gentle, and harmless as it is graceful and ornamental in appearance, and as it readily becomes domesticated there are few aviaries in Europe which are not adorned with its presence.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/handbooktobirdso02gou/page/n360/mode/1up",
+   "scans": [
+    "https://archive.org/details/handbooktobirdso02gou/page/n360/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "cut_from": "read on the picture",
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  }
+ ],
+ "page": {
+  "new_layout": {
+   "all": {
+    "items": [
+     "range1",
+     "range3",
+     "range4",
+     "habitat1",
+     "habits3",
+     "nest1",
+     "nest2",
+     "size1",
+     "habits2"
+    ]
+   }
+  }
+ },
+ "left_out": [],
+ "dropped": [
+  {
+   "item": "range6",
+   "leaf": 358,
+   "parts": [
+    "Gul-jak, Aborigines of Perth."
+   ],
+   "why": "added by hand and not kept: the print sets the name’s first vowel with a mark of two upright strokes over it, which the reader could not name with certainty; the text layer’s letter is not the print’s"
+  },
+  {
+   "item": "range2",
+   "leaf": 358,
+   "parts": [
+    "Mil-lee, Aborigines northward of Perth."
+   ],
+   "why": "proposed by the chooser and not kept: the print sets the name’s first vowel with a mark of two upright strokes over it, which the reader could not name with certainty; the text layer’s letter is not the print’s"
+  },
+  {
+   "item": "name1",
+   "leaf": 358,
+   "parts": [
+    "Black Swan, Philip’s Voy., p. 96.—White’s Journ., p. 137."
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "name2",
+   "leaf": 358,
+   "parts": [
+    "Orn., vol. ii. p. 834. plutonia, Shaw, Nat."
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "name3",
+   "leaf": 358,
+   "parts": [
+    "Voy., 8vo, vol. i. p. 140, pl. 9."
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "name4",
+   "leaf": 358,
+   "parts": [
+    "Réegne Anim., tom. i. p. 529."
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "name5",
+   "leaf": 358,
+   "parts": [
+    [
+     "Cygnus atratus, Gould,",
+     "vii. pl. 6."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "voice1",
+   "leaf": 359,
+   "parts": [
+    [
+     "The first notice",
+     "found there."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "habits1",
+   "leaf": 359,
+   "parts": [
+    [
+     "Our celebrated countryman",
+     "principally inhabits."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "habitat2",
+   "leaf": 360,
+   "parts": [
+    [
+     "In the white",
+     "still numerous."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "nest3",
+   "leaf": 361,
+   "parts": [
+    [
+     "But no one has",
+     "January 1."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "range5",
+   "leaf": 361,
+   "parts": [
+    [
+     "It was a most",
+     "were sitting."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "nest4",
+   "leaf": 361,
+   "parts": [
+    [
+     "They hatched their",
+     "east wind."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "nest5",
+   "leaf": 361,
+   "parts": [
+    [
+     "Some of them",
+     "recover themselves."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "nest6",
+   "leaf": 361,
+   "parts": [
+    [
+     "They have bred",
+     "the nest."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "size2",
+   "leaf": 361,
+   "parts": [
+    [
+     "The whole of",
+     "with a broad"
+    ],
+    {
+     "leaf": 362,
+     "p": [
+      "band of white;",
+      "feet black."
+     ],
+     "joins": "continues"
+    }
+   ],
+   "why": "proposed by the chooser and not kept"
+  }
+ ],
+ "uses": [
+  "range1",
+  "range3",
+  "range4",
+  "habitat1",
+  "habits3",
+  "nest1",
+  "nest2",
+  "size1",
+  "habits2"
+ ]
+}

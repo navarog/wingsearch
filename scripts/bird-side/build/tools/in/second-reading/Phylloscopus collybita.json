@@ -1,0 +1,97 @@
+{
+ "about": "answers of the second reading, one per part (item id, then the number of the part), each with the words that were given",
+ "entries": {
+  "s-1": {
+   "same": true,
+   "note": "Line 1 in full capitals. Line 2 'PHYLLOSCOPUS RUFUS' in capitals and small capitals with a large P only (so a small r in 'rufus'), then '(Bechstein).' in upper and lower case.",
+   "words": "THE CHIFFCHAFF. Phylloscopus rufus (Bechstein)."
+  },
+  "voice1-1": {
+   "same": true,
+   "note": "NOT CERTAIN: in 'Cornwall' the first of the two final l's looks shorter than the second, with its top worn, so that it resembles an i without a clear dot; I take it for a worn l but cannot read it for certain. 'sometimes' is divided 'some-/times' at the line end. Print has a space before the semicolon in 'migrants ;' (not counted).",
+   "words": "The Chiffchaff is the earliest visitor among our spring migrants; the familiar note, from which its name is derived, being sometimes heard at the beginning of March, while a few birds often pass the winter in various sheltered portions of our islands, especially in Devon and Cornwall."
+  },
+  "range2-1": {
+   "same": true,
+   "note": "'Willow-Wren' has the hyphen and two capitals; 'north-west' has the hyphen.",
+   "words": "In Scotland it is everywhere much scarcer than the Willow-Wren, and very rare to the north-west of the Great Glen, while merely a straggler to the Outer Hebrides and Orkneys."
+  },
+  "habitat1-1": {
+   "same": true,
+   "words": "In Ireland it breeds in every wooded district."
+  },
+  "range3-1": {
+   "same": true,
+   "note": "'Phylloscopus tristis' in italics, small t.",
+   "words": "In Northern Europe the Chiffchaff ranges in summer to a little above the Arctic circle and as far east as the valley of the Volga, beyond which it is replaced by the Siberian Chiffchaff, Phylloscopus tristis, a rather smaller bird, browner and duller in coloration."
+  },
+  "habitat2-1": {
+   "same": true,
+   "note": "'Southward' is divided 'South-/ward' at the line end. Space before the semicolon in 'Alps ;' (not counted).",
+   "words": "Southward, our Chiffchaff is generally distributed in suitable localities as far as the shores and islands of the Mediterranean, and is more or less resident south of the Pyrenees and the Alps; while its numbers are largely augmented at the times of migration and in winter."
+  },
+  "size1-1": {
+   "same": true,
+   "note": "'above' is in italics. Space before the semicolon in 'ferns ;' (not counted).",
+   "words": "The nest of the Chiffchaff is usually placed near to, but a little above the ground, in rank vegetation or ferns; occasionally in ivy against a wall, at an elevation of a couple of feet or so, while instances are on record in England of the nest having been found from three to nine feet up, in laurel, holly, bramble, and other bushes."
+  },
+  "nest1-1": {
+   "same": true,
+   "note": "The h of 'with' (second line) is a slightly broken sort but readable. No comma after 'leaves' in print or words.",
+   "words": "In this country nidification begins about the end of April; the oval domed nest, with a hole rather nearer the top than the middle, being composed of dry grass, leaves and moss, with an abundance of feathers as a lining."
+  },
+  "nest2-1": {
+   "same": true,
+   "note": "Both decimal points are raised points, set high before the figure: '·6 by ·45 in.'. 'number' is divided 'num-/ber' at the line end. Colon after 'pale red', semicolon after 'violet-grey'.",
+   "words": "The eggs, commonly 6 in number, are of a pure or creamy-white, spotted with purplish-brown, and sometimes with underlying blotches of violet-grey; occasionally they are spotted with pale red: average measurements ·6 by ·45 in."
+  },
+  "nest3-1": {
+   "same": true,
+   "words": "A second brood is produced in June."
+  },
+  "voice2-1": {
+   "same": true,
+   "note": "The o of 'of' in 'groves of tall elms' is a broken sort, open at the side, but readable. Space before the semicolon in 'does ;' (not counted).",
+   "words": "The song, if such it may be called, ends in May, to begin again in September, and by it the presence of the bird is often betrayed while the owner of the voice is invisible, for the Chiffchaff frequents the branches of loftier trees than the Willow-Wren does; groves of tall elms and larches being peculiarly attractive."
+  },
+  "food1-1": {
+   "same": true,
+   "note": "'larvæ' has the ligature.",
+   "words": "Its food consists of insects and their larvæ."
+  },
+  "size2-1": {
+   "same": true,
+   "note": "The last 'wing-coverts' ('under wing-coverts') is divided at a line end as 'wing-/coverts', so the hyphen there cannot be told from a line-end hyphen; the same compound is printed 'wing-coverts' with a hyphen inside the third line. Colon and long dash after 'spring', eight semicolons, all hyphens agree. The print sets a space before each semicolon and the colon (not counted).",
+   "words": "Adult in spring:—olive-green on the upper parts, rather yellower on the rump; a pale yellow streak above the eye, passing into white behind the ear-coverts; wing-coverts, quills and tail-feathers dull brown, edged with olive-green; chin, throat, breast, belly and lower tail-coverts dull white, tinged with greenish-buff; under wing-coverts pale yellow; bill brown; iris hazel; legs and feet very dark brown."
+  },
+  "size3-1": {
+   "same": true,
+   "note": "All three decimal points are raised points: '4·6', '2·35', '·6'. Figures read clearly. The i of the second 'in.' is a damaged sort (looks hooked at the foot) but readable.",
+   "words": "Length 4·6 in.; wing 2·35 in.; tarsus ·6 in."
+  },
+  "number1-1": {
+   "same": true,
+   "note": "Raised point in '4·6'.",
+   "words": "Length 4·6 in."
+  },
+  "number2-1": {
+   "same": true,
+   "note": "Raised point in '2·35'. The i of 'in.' after 2·35 is a damaged sort but readable.",
+   "words": "wing 2·35 in."
+  },
+  "sexes1-1": {
+   "same": true,
+   "note": "'eye-streak' has the hyphen; no comma after 'adults' in print or words.",
+   "words": "The plumage is alike in both sexes. The young are slightly greener than the adults and the eye-streak is fainter. After the autumn moult the yellow tint in the plumage is much more pronounced."
+  },
+  "willow1-1": {
+   "same": true,
+   "words": "The Chiffchaff may be distinguished from the Willow-Wren by its smaller size, duller hue, darker legs, and more rounded wing."
+  },
+  "autumn1-1": {
+   "same": true,
+   "note": "The p of 'except' is a broken sort (bowl detached from the stem) but readable.",
+   "words": "By October the autumn migration from our islands may be said to have terminated, except for those individuals which, as already stated, remain till December or even through the winter, and these, if severe weather sets in, pay the penalty for running such a risk."
+  }
+ }
+}

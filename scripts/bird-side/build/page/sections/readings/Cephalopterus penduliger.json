@@ -1,0 +1,707 @@
+{
+ "about": "A second reader’s verdict on every line, note, title and name of a page in sections. Each reading is held to the very words read: “key_sha256” is the SHA-256 of the line, then “ ⟵ ”, then the words it rests on joined by “ ¦ ” (sections.reading_key); the generator makes those words anew from the pinned sources and looks the hash up. “rests_on” names where those words stand. The grounds themselves are not kept (they may be sentences of Wikipedia’s); a reader’s note is kept with any row of five words or more of such a sentence cut short. Written by tools/sections_readings.py.",
+ "readings": [
+  {
+   "bird": "Cephalopterus penduliger",
+   "fact": "lead1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A big wattle of feathers hangs from the male’s throat.",
+   "key_sha256": "f938f566dd9fb594d07f2c6a34ca0044fe5c6b5ef9c1414ea6729815b19b14be",
+   "note": "\"a large throat […]\" and penduliger \"hanging, and refers […]\" carry \"a big wattle of feathers hangs from the male's throat\".",
+   "rests_on": [
+    "wp:Description/p1/s3",
+    "wp:Description/p2/s1"
+   ]
+  },
+  {
+   "bird": "Cephalopterus penduliger",
+   "fact": "lead2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Females and young birds have a much smaller one, or none at all.",
+   "key_sha256": "c62aec15ab1f7dc9542af34ec0c4c5a94bbe6459a350d78ac31573d0f749dda9",
+   "note": "\"females and juveniles […]\" says the same thing in a different order.",
+   "rests_on": [
+    "wp:Description/p1/s3"
+   ]
+  },
+  {
+   "bird": "Cephalopterus penduliger",
+   "fact": "lead3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "How long the wattle hangs can be controlled.",
+   "key_sha256": "56dddd5ea7affdcc524d56f8fd5eb16944aded4214bc1c613f6067ef925d105c",
+   "note": "\"The length of […]\" says what the line says.",
+   "rests_on": [
+    "wp:Description/p1/s4"
+   ]
+  },
+  {
+   "bird": "Cephalopterus penduliger",
+   "fact": "h-m",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "The male’s height: 40–42 cm",
+   "key_sha256": "dc7093f50d8d75bf366376f3248cd4fbbe653eca8fce092a1c30ce6f852b65d2",
+   "note": "\"The male is […]\": the number, unit, span and name all match.",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Cephalopterus penduliger",
+   "fact": "h-f",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "The female’s height: 35–37 cm",
+   "key_sha256": "5d1d510c35758ddfc4829faa065b483ca384ca5941c5fe73959ecc1e8f01bd9d",
+   "note": "\"the female being […]\" is said within the height statement, so the name and figure match.",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Cephalopterus penduliger",
+   "fact": "look1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Male and female both have a short tail, and a crest on the head that can be raised.",
+   "key_sha256": "1b585122e6cdd96dd3edffa7d5c6fe841d3bba7da8c9a080a7d9c627b62873e6",
+   "note": "\"Both sexes are […]\" carries the line; \"erectile\" means it can be raised.",
+   "rests_on": [
+    "wp:Description/p1/s2"
+   ]
+  },
+  {
+   "bird": "Cephalopterus penduliger",
+   "fact": "look1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "A male’s crest is a little longer than a female’s.",
+   "key_sha256": "63008097a8cfdccdfeabc48ffea9c76c2dd22b33ef981e614a3d2eab6b569695",
+   "note": "In \"those of the […]\", \"those\" could mean the tails as well as the crests. A 20–30 cm figure also sits oddly with a crest, so it is unclear that the grounds speak of the crest.",
+   "rests_on": [
+    "wp:Description/p1/s2"
+   ]
+  },
+  {
+   "bird": "Cephalopterus penduliger",
+   "fact": "look2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A male’s feathers generally have black shafts.",
+   "key_sha256": "edbf042267ba9e1bfa02b97bda237714b2a2bb045abcad9f64e23ab3b02ec48b",
+   "note": "\"The male generally […]\": the line keeps the hedge \"generally\".",
+   "rests_on": [
+    "wp:Description/p1/s5"
+   ]
+  },
+  {
+   "bird": "Cephalopterus penduliger",
+   "fact": "hab1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its home is forest that is humid to wet: premontane forest and cloud forest.",
+   "key_sha256": "983bf632e3650a1122080c6a0305c9009810b1d954ba5bda719d63424770cf00",
+   "note": "\"resides in humid […]\" matches the line.",
+   "rests_on": [
+    "wp:lead/p1/s3"
+   ]
+  },
+  {
+   "bird": "Cephalopterus penduliger",
+   "fact": "alt",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Height above the sea: 1,500–1,800 m",
+   "key_sha256": "4e8d193728f9aaccaec105c84f8169ae94117b133284691a75786505ea4966ea",
+   "note": "\"at 1,500-1,800 […]\": the number, unit and span match, and the name is right.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s2"
+   ]
+  },
+  {
+   "bird": "Cephalopterus penduliger",
+   "fact": "hab2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "At that height it lives in humid mountain forests. They grow on ridges of the Andes and on the mountains’ sides.",
+   "key_sha256": "3c20368489ac07f11fec0a2c01c4019ad578e412f14f934b1f3facb05e8e03a1",
+   "note": "Grounds: 'inhabits humid montane […]'. 'At that height' points back to that span, and the line adds nothing.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s2"
+   ]
+  },
+  {
+   "bird": "Cephalopterus penduliger",
+   "fact": "hab3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Now and then it is found lower down.",
+   "key_sha256": "711876a74d5f6f16b45e5b4da93cabb4a5713ac39ae98219d9f909ab1a853b76",
+   "note": "'occasionally are found […]' is kept as 'Now and then … lower down', so the hedge is preserved.",
+   "rests_on": [
+    "wp:lead/p1/s4"
+   ]
+  },
+  {
+   "bird": "Cephalopterus penduliger",
+   "fact": "food1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Most of what it eats is fruit, and the fruit is large.",
+   "key_sha256": "2fed96cde571f7173416a088b9820498f3fb435ccdbcbd72c256d6b0f026f5a9",
+   "note": "'mostly frugivorous, and […]' matches 'Most of what it eats is fruit, and the fruit is large'.",
+   "rests_on": [
+    "wp:Feeding/p1/s1"
+   ]
+  },
+  {
+   "bird": "Cephalopterus penduliger",
+   "fact": "food2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its favourite fruits grow on plants of three families: Arecaceae (the palms), Lauraceae (the laurels) and Myrtaceae (the myrtles).",
+   "key_sha256": "99585b21654fc6730db9cfb2a1bc80b3646c0d8efd1713a88bc13dc3bbb0a007",
+   "note": "'The fruits of […]' supports 'favourite'. The bracketed glosses only give plain names for the same families.",
+   "rests_on": [
+    "wp:Feeding/p1/s2"
+   ]
+  },
+  {
+   "bird": "Cephalopterus penduliger",
+   "fact": "food3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Besides fruit it takes invertebrates, and small vertebrates too.",
+   "key_sha256": "4e3f29ef7c536a1e5d6396313e010a49a1bf558fb1c6b88c93e28584688f0ac3",
+   "note": "'Invertebrates and small […]' is restated faithfully.",
+   "rests_on": [
+    "wp:Feeding/p1/s3"
+   ]
+  },
+  {
+   "bird": "Cephalopterus penduliger",
+   "fact": "incub",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Days the egg is sat on: 27–28 days",
+   "key_sha256": "517bfb92bcfddc87f6da896ab46ef462c048a065be9c9b09e89d6a98c313cbe6",
+   "note": "'Incubation lasts 27 […]' is given as 27–28 days, and the label 'Days the egg is sat on' means incubation.",
+   "rests_on": [
+    "wp:Reproduction/p2/s2"
+   ]
+  },
+  {
+   "bird": "Cephalopterus penduliger",
+   "fact": "nest1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The nest is built in a tree or in a tree fern.",
+   "key_sha256": "703e1a700548469e563547197a0a1807deb4929c05a2625a92c7950ccd202db8",
+   "note": "'Nests are built […]' is restated in the singular as a general statement.",
+   "rests_on": [
+    "wp:Reproduction/p1/s3"
+   ]
+  },
+  {
+   "bird": "Cephalopterus penduliger",
+   "fact": "nest-h",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Height of nests found: 4.5–5.0 m",
+   "key_sha256": "992b936189af41f676c4f79fa74afbe3eb1a8f5358b2fb778c1d0ad870fe1481",
+   "note": "'have been recorded […]' fits the label 'Height of nests found': same span and unit, and the label keeps it to recorded nests.",
+   "rests_on": [
+    "wp:Reproduction/p1/s3"
+   ]
+  },
+  {
+   "bird": "Cephalopterus penduliger",
+   "fact": "eggs1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In its genus, Cephalopterus, clutches are generally small: one egg only at each nesting try.",
+   "key_sha256": "8500d89b4331aa1d30ab895bd43de696101330dfcfab921816aa7abfe13494bc",
+   "note": "'Clutch sizes in […]' is kept with its hedge and its scope (the genus).",
+   "rests_on": [
+    "wp:Reproduction/p2/s1"
+   ]
+  },
+  {
+   "bird": "Cephalopterus penduliger",
+   "fact": "eggs1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Only the female sits on the egg, and she alone cares for the chick.",
+   "key_sha256": "7ad3302ddf0a685de87edebdc493aee99ff75c07b6e69da480e9ab4f69a57a84",
+   "note": "'Only the female […]' is restated without change of sense.",
+   "rests_on": [
+    "wp:Reproduction/p2/s3"
+   ]
+  },
+  {
+   "bird": "Cephalopterus penduliger",
+   "fact": "beh1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "To breed, the males gather in shared places, called leks, and display there.",
+   "key_sha256": "e991a448ab8b56124c3d6db270f7dc208bb3505f1e8879f9d8806fcc4762ca77",
+   "note": "The ground says it \"engages in lek […]\", and the line says no more than that.",
+   "rests_on": [
+    "wp:Reproduction/p1/s1"
+   ]
+  },
+  {
+   "bird": "Cephalopterus penduliger",
+   "fact": "beh1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The females live alone, and come to the leks to visit.",
+   "key_sha256": "736154442e1a48c806e7fcfe6bb3121420f8d32d1880ed0a826b10cbb74c4d90",
+   "note": "The ground has the leks \"visited by the […]\"; \"live alone\" is a plain rendering of \"solitary\".",
+   "rests_on": [
+    "wp:Reproduction/p1/s1"
+   ]
+  },
+  {
+   "bird": "Cephalopterus penduliger",
+   "fact": "beh2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A female chooses a male in whom certain traits stand out, for example aggression, or territorial behaviour.",
+   "key_sha256": "05d4c04bfb12c7baf1c9d3d8b6e264ee882c518965e0e0c9c56f7cd717e7df71",
+   "note": "The ground says \"Females select a […]\". \"For example\" keeps \"such as\", and dropping \"secondary\" only leaves something out.",
+   "rests_on": [
+    "wp:Reproduction/p1/s2"
+   ]
+  },
+  {
+   "bird": "Cephalopterus penduliger",
+   "fact": "which",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Colombia and Ecuador are filled whole, though the sentence names only the south-west of Colombia and the west of Ecuador.",
+   "key_sha256": "33dfc496e709b45654883d4d7fc956384416effe136c397fc54957d39641e86a",
+   "note": "The map fills all of \"Colombia, Ecuador\", while the sentence says \"Pacific slopes of […]\". The line describes that gap correctly.",
+   "rests_on": [
+    "wp:lead/p1/s4"
+   ]
+  },
+  {
+   "bird": "Cephalopterus penduliger",
+   "fact": "rng1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its range begins in the south-west of Colombia and ends in El Oro, a province of Ecuador.",
+   "key_sha256": "68cda03897af5c543e22ded8892749a9a66b6b314530e8d8c37f4fa0b785cde1",
+   "note": "The ground says it is \"found from […]\", which the line matches.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s1"
+   ]
+  },
+  {
+   "bird": "Cephalopterus penduliger",
+   "fact": "rng2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It is often found on slopes that face the Pacific, in south-west Colombia and in western Ecuador.",
+   "key_sha256": "873a4ef6b843f0564d2ea6f522682f8165d9edadd158ab27c8fde8d761be5da8",
+   "note": "The ground says \"often found on […]\", and the line keeps the hedge \"often\".",
+   "rests_on": [
+    "wp:lead/p1/s4"
+   ]
+  },
+  {
+   "bird": "Cephalopterus penduliger",
+   "fact": "rng3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The whole range lies in one bioregion, called Tumbes–Chocó–Magdalena; the species is highly endemic.",
+   "key_sha256": "f65f722da819af45d02be007e95dc9fda5d8a4ecb50736fd88e9615538849f41",
+   "note": "The ground says it \"shows a high […] its range lies \"in the bioregion […]\". \"Whole\" adds nothing that sentence does not already say of the range.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s1"
+   ]
+  },
+  {
+   "bird": "Cephalopterus penduliger",
+   "fact": "con1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In 2023 it was estimated that 7,500 to 15,000 grown birds were alive in all.",
+   "key_sha256": "eea28dc7f77e73928a523d535f4386a6ae70fb8384b54a1048dc2ad65cd06762",
+   "note": "The ground says \"A total population […]\". The line keeps the span, the year and the word \"estimated\".",
+   "rests_on": [
+    "wp:Conservation/p1/s2"
+   ]
+  },
+  {
+   "bird": "Cephalopterus penduliger",
+   "fact": "con1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It is considered a rare bird.",
+   "key_sha256": "fb4578f6c35a28a1cdd8374afd61437ea810fb17595be3f569ee05f18e577930",
+   "note": "The ground says it \"is considered rare\", and the line says the same.",
+   "rests_on": [
+    "wp:lead/p1/s3"
+   ]
+  },
+  {
+   "bird": "Cephalopterus penduliger",
+   "fact": "con2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Two things are thought to put it under pressure: hunting, and the cutting down of forest, which destroys its home.",
+   "key_sha256": "4d734680e32369f6e03dbae2546c2616b0b3be72e8a35815da02be3c35969faa",
+   "note": "The ground says it \"is thought […]\", and the line keeps the hedge \"thought\".",
+   "rests_on": [
+    "wp:Conservation/p1/s3"
+   ]
+  },
+  {
+   "bird": "Cephalopterus penduliger",
+   "fact": "con2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The places where the males gather are easy to find. That makes trapping a particular danger for this bird.",
+   "key_sha256": "22c22e5ee955fac3003123c5e50d9e6983663ceee8a1dac3cacdbe286aa33422",
+   "note": "\"The easy-to […].\" The article defines leks as areas where the males congregate, so the plainer wording holds.",
+   "rests_on": [
+    "wp:Conservation/p1/s4"
+   ]
+  },
+  {
+   "bird": "Cephalopterus penduliger",
+   "fact": "con3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Several protected areas have this bird living in them.",
+   "key_sha256": "20b4a2df930a3844cafebc6e97f16ba0bb3c81f53fdb4f22ef5adc83c904055b",
+   "note": "\"is present in […]\" is restated with nothing added.",
+   "rests_on": [
+    "wp:Conservation/p2/s1"
+   ]
+  },
+  {
+   "bird": "Cephalopterus penduliger",
+   "fact": "con3b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Two steps could do it a great deal of good: bringing the scattered reserves together, and having several of the protected areas named biosphere reserves.",
+   "key_sha256": "f69537aa8dd09d3b99a856224dc35d35b188fb19d2e23ca024f96dfcd17bb83e",
+   "note": "\"The consolidation of […]\". The line keeps the hedge \"could\", and \"a great deal of good\" matches \"very beneficial\".",
+   "rests_on": [
+    "wp:Conservation/p2/s2"
+   ]
+  },
+  {
+   "bird": "Cephalopterus penduliger",
+   "fact": "ff1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "When the bird flies, the wattle can be pulled in.",
+   "key_sha256": "c8ad329dddd665fa53d60be8b7c678d6928b05be0dba56bd03b445e2a18889c1",
+   "note": "\"it can be […]\" is rendered as \"can be pulled in\" when it flies.",
+   "rests_on": [
+    "wp:Description/p1/s4"
+   ]
+  },
+  {
+   "bird": "Cephalopterus penduliger",
+   "fact": "ff2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "On average, the mother brings her chick food once an hour.",
+   "key_sha256": "c69e1cd6ca57fc0a952f96ddbdfd59f47052d53cb5cfbca73ce0686a6d08b995",
+   "note": "\"She provides food […]\". The hedge \"on average\" is kept.",
+   "rests_on": [
+    "wp:Reproduction/p2/s4"
+   ]
+  },
+  {
+   "bird": "Cephalopterus penduliger",
+   "fact": "ff2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The food is made up of invertebrates, vertebrates, and food she has brought back up.",
+   "key_sha256": "7fbf82768ebbca85ff27d804b9dd3ed322810a2b9df15eeb563050b506238870",
+   "note": "\"includes invertebrates, vertebrates […]\". \"Brought back up\" is a plain word for regurgitated, and the line names no other kind of food.",
+   "rests_on": [
+    "wp:Reproduction/p2/s4"
+   ]
+  },
+  {
+   "bird": "Cephalopterus penduliger",
+   "fact": "nam1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It is an umbrellabird, and its family is called Cotingidae.",
+   "key_sha256": "c4909ab0a29d7f1dd11c005c4b62faff8ac97231e1143b225f9b791501f86971",
+   "note": "\"is an umbrellabird […]\" is restated.",
+   "rests_on": [
+    "wp:lead/p1/s1"
+   ]
+  },
+  {
+   "bird": "Cephalopterus penduliger",
+   "fact": "nam2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The second word of its scientific name, penduliger, comes from the Latin word pendulus, “hanging”. It points to the wattle.",
+   "key_sha256": "240c9fe7f06f813b16514dff50c02146c7c4e875c9a500bca9d158fafeaa6095",
+   "note": "\"specific name penduliger […]\". Calling the specific name the second word of the scientific name is plain wording.",
+   "rests_on": [
+    "wp:Description/p2/s1"
+   ]
+  },
+  {
+   "bird": "Cephalopterus penduliger",
+   "fact": "nam3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Among its names in Spanish are pájaro toro, vaca del monte, dungali and pájaro bolsón.",
+   "key_sha256": "5daff808c176bc9728ffa7c135e27b509f1d8046fc7c2bca3b597c8f591dca2d",
+   "note": "\"Its Spanish names […]\". The same four names appear in another order, and \"Among its names\" keeps \"include\".",
+   "rests_on": [
+    "wp:lead/p1/s2"
+   ]
+  },
+  {
+   "bird": "Cephalopterus penduliger",
+   "fact": "nf-weight",
+   "kind": "none",
+   "round": "601",
+   "verdict": "true",
+   "line": "Looked for, and not found: a weight. Read for it: Wikipedia, “Long-wattled umbrellabird”, the revision of 17 October 2026: no sentence gives one. Wikidata, item Q908238, revision 2569432773: no mass among its statements.",
+   "key_sha256": "e88640843c91c253c6dadb1954b6cf9dd6f6e98c3aa9a9f6ad58084ed221cfd2",
+   "note": "No sentence, box row or list item of the article gives a weight; it gives only height, crest length, nest height, elevation and population. The Wikidata statements read (P141, P183, P7725, P181) include no P2067 mass."
+  },
+  {
+   "bird": "Cephalopterus penduliger",
+   "fact": "nf-span",
+   "kind": "none",
+   "round": "601",
+   "verdict": "true",
+   "line": "Looked for, and not found: a wingspan. Read for it: Wikipedia, “Long-wattled umbrellabird”, the revision of 17 October 2026: no sentence gives one. Wikidata, item Q908238, revision 2569432773: no wingspan among its statements.",
+   "key_sha256": "9f71979edc06efb769786b93bafe7b3a547292fd50e816be1f018755f563c109",
+   "note": "The article has no wingspan in its sentences, box or lists, and the Wikidata statements include no P2050 (wingspan), though the tool reads that property. The line's 17 October 2026 matches the revision's last-edit date."
+  },
+  {
+   "bird": "Cephalopterus penduliger",
+   "fact": "note-1",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The female is slightly smaller.",
+   "key_sha256": "85746cad57c3795300d988491ffd76dac9ba5884044944b26a6b82522f5c7f59",
+   "note": "The grounds read: \"with the female […]\".",
+   "rests_on": [
+    "wp:Description/p1/s1",
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Cephalopterus penduliger",
+   "fact": "note-2",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "Filled only for one sentence of Wikipedia’s, the one the second line below rests on. Colombia and Ecuador are each filled whole, though the lines below place the bird in the south-west of Colombia and in western Ecuador alone, no further than El Oro, one of Ecuador’s provinces. El Oro, the Pacific slopes and the bioregion have no fill of their own.",
+   "key_sha256": "c1142afe738b9066883e799a9e9ba3db4ea9e63888c5193816a0ca51f13a629c",
+   "note": "The map fill rests on \"Pacific slopes of […]\", and the range sentence gives \"to the province […]\". The note rightly says that both lands are filled whole although only parts are named.",
+   "rests_on": [
+    "wp:lead/p1/s4",
+    "wp:lead/p1/s4",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:lead/p1/s4",
+    "wp:Distribution_and_habitat/p1/s1"
+   ]
+  },
+  {
+   "bird": "Cephalopterus penduliger",
+   "fact": "map-1",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Colombia” is filled and listed under “Lives”, for these words of Wikipedia’s: “Colombia”. The page fills it by this clause of its rule: the sentence names a part of the land; a part fills the land whole, as a book’s part does.",
+   "key_sha256": "a7c0e253bf3656457cc2daefa0827c4d0d6044cf2c242f1be9503b34f88bf42e",
+   "note": "The sentence says the bird is \"often found on […]\". That names a part of Colombia as a place the bird lives, which carries \"Lives\" under the part-fills-whole clause.",
+   "rests_on": [
+    "wp:lead/p1/s4"
+   ]
+  },
+  {
+   "bird": "Cephalopterus penduliger",
+   "fact": "map-2",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Ecuador” is filled and listed under “Lives”, for these words of Wikipedia’s: “Ecuador”. The page fills it by this clause of its rule: the sentence names a part of the land; a part fills the land whole, as a book’s part does.",
+   "key_sha256": "1badec35451c5382524abbde647a25420328d738a1b0be8d7199335d609d4ba5",
+   "note": "The sentence says the bird is \"often found on […] ... western Ecuador\". That names a part of Ecuador as a place the bird lives, which carries \"Lives\" under the part-fills-whole clause.",
+   "rests_on": [
+    "wp:lead/p1/s4"
+   ]
+  },
+  {
+   "bird": "Cephalopterus penduliger",
+   "fact": "status-read-1",
+   "kind": "status",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wikidata gives this bird the Red List status “vulnerable” (from the Red List’s edition of 2021). The sentence of Wikipedia’s given as the ground states no other Red List status of the bird, and no newer year for its Red List status: the page need not show it beside Wikidata’s.",
+   "key_sha256": "d2538ee903491db1e0bae350b1061bdd1fb0d743995d863df6d2cf95a5928347",
+   "note": "The sentence reads \"classified as vulnerable […]\". It states no other Red List status and no year.",
+   "rests_on": [
+    "wp:Conservation/p1/s1"
+   ]
+  },
+  {
+   "bird": "Cephalopterus penduliger",
+   "fact": "label-1",
+   "kind": "label",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "The long wattle",
+   "key_sha256": "9a91f4eca66cdf9281d2c3f281c24c871780792d05607c8e1077c397ee2ee2c7",
+   "note": "The grounds call the wattle \"a large throat wattle\" and say \"the length of […]\"; they never call it long. \"Long\" is carried only through the bird's name \"long-wattled\", and only the male has a large wattle.",
+   "rests_on": [
+    "wp:Description/p1/s3",
+    "wp:Description/p2/s1",
+    "wp:Description/p1/s3",
+    "wp:Description/p1/s4"
+   ]
+  },
+  {
+   "bird": "Cephalopterus penduliger",
+   "fact": "label-2",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Size and look",
+   "key_sha256": "cb19306702f369ce9456acff9e7e92e8d7901d48e65a60044a62fce6b43c93e1",
+   "note": "Under the title stand heights (\"40–42 cm […]\", \"35–37 cm\"), and the tail, crest and feather shafts. These are size and look.",
+   "rests_on": [
+    "wp:Description/p1/s1",
+    "wp:Description/p1/s1",
+    "wp:Description/p1/s2",
+    "wp:Description/p1/s2",
+    "wp:Description/p1/s5"
+   ]
+  },
+  {
+   "bird": "Cephalopterus penduliger",
+   "fact": "label-3",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Eggs in a clutch",
+   "key_sha256": "163a978b408d6765e955c9ef8a286cf780ba8e5a52c8cbff0f0c14e35a78beac",
+   "note": "Wikidata gives \"litter size: 1\" from a source on \"avian clutch size\", so \"Eggs in a clutch\" names the figure rightly.",
+   "rests_on": [
+    "wd:P7725"
+   ]
+  },
+  {
+   "bird": "Cephalopterus penduliger",
+   "fact": "label-4",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the game card, the nest is:",
+   "key_sha256": "8014e804355ab4ce8bb53d256a0ee133fa4ed4fafc17e5fcff0ecdfb0d6853fc",
+   "note": "The game card prints \"nest: bowl\".",
+   "rests_on": [
+    "card:nest"
+   ]
+  },
+  {
+   "bird": "Cephalopterus penduliger",
+   "fact": "label-1",
+   "kind": "label",
+   "round": "602",
+   "verdict": "true",
+   "line": "The hanging wattle",
+   "key_sha256": "fe802ba6ce9f6705153c207cfd502163c24f4f175324961dcad0761c6cf35d76",
+   "note": "The lines under the title are about the wattle, and 'hanging' rests on 'penduliger derives from […]'. The title claims nothing beyond that.",
+   "rests_on": [
+    "wp:Description/p1/s3",
+    "wp:Description/p2/s1",
+    "wp:Description/p1/s3",
+    "wp:Description/p1/s4"
+   ]
+  },
+  {
+   "bird": "Cephalopterus penduliger",
+   "fact": "label-2",
+   "kind": "label",
+   "round": "602",
+   "verdict": "true",
+   "line": "Size and look",
+   "key_sha256": "8672826e9ef65978279a2911c735a1fa9f2ff5231eb2bf71ea38a6ecfc551677",
+   "note": "Under the title stand the sizes ('40–42 cm […]', '35–37 cm') and lines on appearance ('short-tailed', 'erectile head crest', 'black colored shafts'). 'Size and look' claims nothing more than these.",
+   "rests_on": [
+    "wp:Description/p1/s1",
+    "wp:Description/p1/s1",
+    "wp:Description/p1/s2",
+    "wp:Description/p1/s5"
+   ]
+  },
+  {
+   "bird": "Cephalopterus penduliger",
+   "fact": "hab3",
+   "kind": "say",
+   "round": "612",
+   "verdict": "true",
+   "line": "On the slopes that face the Pacific it is met with often; lower down, only now and then.",
+   "key_sha256": "764ecefcdf6b324544aefed630ca784a55c0b0c0efc588c818bd25313587aad7",
+   "note": "The grounds say 'often found on […]' and 'occasionally are found […]'. 'Often' and 'only now and then' keep both hedges, and leaving out 'southwest Colombia and […]' is an allowed omission.",
+   "rests_on": [
+    "wp:lead/p1/s4"
+   ]
+  }
+ ]
+}

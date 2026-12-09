@@ -1,0 +1,691 @@
+{
+ "bird": "Falco rufigularis",
+ "slug": "bat-falcon",
+ "name": "Bat Falcon",
+ "sources": {
+  "wikipedia": "Bat_falcon",
+  "wikidata": "Q844220"
+ },
+ "why": [
+  "What sets this falcon apart in the article is when and what it hunts: at dusk and at dawn, with bats among its prey. So the lead is the hunt in the half-light, with the share of bats said as the article hedges it; the two sexes, which differ much in weight and in wingspan, stand on two rulers under Size and look.",
+  "The bird has no book and no picture: the page rests on the article, the item’s status and the card’s nest. Its map is filled from the one sentence that says where the bird is found; the one block of Wikipedia’s words is the call written out, and the phrases the article itself sets in quotation marks are told in this site’s own words."
+ ],
+ "parts": [
+  {
+   "part": "lead",
+   "title": "The hunter at dusk and dawn",
+   "tiles": [
+    {
+     "line": {
+      "id": "lead1",
+      "say": "It hunts mostly in the half-light, at dusk or at dawn, and often carries on well after the sun has set.",
+      "on": [
+       "wp:Feeding/p1/s3"
+      ]
+     },
+     "big": true
+    },
+    {
+     "line": {
+      "id": "lead2",
+      "say": "Bats are among its prey. As a rule they make up less than 14% of what it catches, by weight. Some pairs, though, seem to go for bats above all.",
+      "on": [
+       "wp:Feeding/p1/s4",
+       "wp:Feeding/p1/s7"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "lead3",
+      "say": "It sits where it is easy to see, on a high, open perch, and from there it launches itself through the air at its prey.",
+      "on": [
+       "wp:Feeding/p1/s1"
+      ]
+     },
+     "more": {
+      "id": "lead3b",
+      "say": "It hunts in long, steady flight as well.",
+      "on": [
+       "wp:Feeding/p1/s2"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "size",
+   "title": "Size and look",
+   "tiles": [
+    {
+     "figs": [
+      {
+       "kicker": "How long",
+       "stat": {
+        "id": "len",
+        "fig": "23–30",
+        "unit": "cm",
+        "as": "23 to 30 cm",
+        "on": [
+         "wp:Description/p1/s1"
+        ]
+       }
+      }
+     ]
+    },
+    {
+     "ruler": {
+      "rows": [
+       {
+        "label": "A female’s weight",
+        "stat": {
+         "id": "w-f",
+         "fig": "177–242",
+         "unit": "g",
+         "as": "177 to 242 g",
+         "on": [
+          "wp:Description/p1/s3"
+         ]
+        }
+       },
+       {
+        "label": "A male’s weight",
+        "other": true,
+        "stat": {
+         "id": "w-m",
+         "fig": "108–150",
+         "unit": "g",
+         "as": "108 to 150 g",
+         "on": [
+          "wp:Description/p1/s2"
+         ]
+        }
+       }
+      ],
+      "note": "The females are the heavier birds."
+     }
+    },
+    {
+     "ruler": {
+      "rows": [
+       {
+        "label": "Wingspan of a female",
+        "stat": {
+         "id": "span-f",
+         "fig": "65–67",
+         "unit": "cm",
+         "as": "65 to 67 cm",
+         "on": [
+          "wp:Description/p1/s3"
+         ]
+        }
+       },
+       {
+        "label": "Wingspan of a male",
+        "other": true,
+        "stat": {
+         "id": "span-m",
+         "fig": "51–58",
+         "unit": "cm",
+         "as": "51 to 58 cm",
+         "on": [
+          "wp:Description/p1/s2"
+         ]
+        }
+       },
+       {
+        "of": "len",
+        "label": "Length of the bird"
+       }
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "look1",
+      "say": "A grown bird is blue-black on its head and upper side. Throat and upper breast are white to buff; lower down the breast is black with narrow white bars, and the belly and thighs are a reddish chestnut.",
+      "on": [
+       "wp:Description/p1/s6",
+       "wp:Description/p1/s7",
+       "wp:Description/p1/s8"
+      ]
+     },
+     "more": {
+      "id": "look1b",
+      "say": "Its wings are long, and its fairly long tail ends square. Male and female have much the same colours; young birds are duller and browner.",
+      "on": [
+       "wp:Description/p1/s4",
+       "wp:Description/p1/s5",
+       "wp:Description/p1/s12"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "habitat",
+   "tiles": [
+    {
+     "line": {
+      "id": "hab1",
+      "say": "It is a bird of tropical forest. What it likes best is old forest that has not been broken up.",
+      "on": [
+       "wp:Distribution_and_habitat/p4/s1",
+       "wp:Distribution_and_habitat/p4/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "hab2",
+      "say": "Even towns and suburbs have it. So do cleared land where some trees still stand, savanna with trees, gallery forest and the forest’s edge.",
+      "on": [
+       "wp:Distribution_and_habitat/p4/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "hab3",
+      "say": "Mostly it lives between sea level and roughly 1,700 m. Once, a bird was recorded about 3,250 m up, in Bolivia.",
+      "on": [
+       "wp:Distribution_and_habitat/p4/s3"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "food",
+   "tiles": [
+    {
+     "line": {
+      "id": "food1",
+      "say": "Its menu is mixed. It hunts bats and birds; among the birds are small water birds, tanagers, parakeets, hummingbirds, swallows and swifts.",
+      "on": [
+       "wp:Feeding/p1/s4"
+      ]
+     }
+    },
+    {
+     "tiles": [
+      {
+       "icon": "lorc/snake",
+       "word": {
+        "id": "eat1",
+        "wpw": "wp:Feeding/p1/s4",
+        "from": "snakes"
+       }
+      },
+      {
+       "icon": "lorc/frog",
+       "word": {
+        "id": "eat2",
+        "wpw": "wp:Feeding/p1/s4",
+        "from": "frogs"
+       }
+      },
+      {
+       "icon": "delapouite/flying-beetle",
+       "word": {
+        "id": "eat3",
+        "wpw": "wp:Feeding/p1/s4",
+        "from": "large insects"
+       }
+      }
+     ],
+     "tiles_note": "A beetle stands for “large insects”: moths, butterflies, beetles, grasshoppers and dragonflies are among them. It also hunts lizards and small rodents."
+    },
+    {
+     "line": {
+      "id": "food2",
+      "say": "By weight, animals with backbones are the biggest part of its food in most places: 66% to 96% of it, studies found. Birds were 32% to 85% of those animals.",
+      "on": [
+       "wp:Feeding/p1/s5"
+      ]
+     },
+     "more": {
+      "id": "food2b",
+      "say": "By number, though, animals without backbones come first, and the young are fed a great many of them.",
+      "on": [
+       "wp:Feeding/p1/s6"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "nesting",
+   "tiles": [
+    {
+     "figs": [
+      {
+       "kicker": "Eggs in a clutch",
+       "stat": {
+        "id": "clutch",
+        "fig": "2–4",
+        "unit": "eggs",
+        "as": "two to four eggs",
+        "on": [
+         "wp:Breeding/p1/s7"
+        ]
+       }
+      },
+      {
+       "kicker": "Days on the eggs, it is thought",
+       "stat": {
+        "id": "incub",
+        "fig": "30",
+        "unit": "days",
+        "as": "about 30 days",
+        "on": [
+         "wp:Breeding/p1/s8"
+        ],
+        "q": "about"
+       }
+      }
+     ]
+    },
+    {
+     "line": {
+      "id": "nest1",
+      "say": "Most often the nest is a hole in a tree, 10 to 50 m above the ground. Some holes are natural; others were dug out by parrots.",
+      "on": [
+       "wp:Breeding/p1/s5"
+      ]
+     },
+     "more": {
+      "id": "nest1b",
+      "say": "Both parents sit on the eggs. The female does three quarters of the sitting or more, and in some places she does it all.",
+      "on": [
+       "wp:Breeding/p1/s9"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "young1",
+      "say": "The young fledge roughly 35 to 40 days from hatching. They then depend on their parents at least 12 weeks longer.",
+      "on": [
+       "wp:Breeding/p1/s8"
+      ]
+     },
+     "more": {
+      "id": "young1b",
+      "say": "While the female sits, the male feeds her; the chicks, too, get most of their food from him.",
+      "on": [
+       "wp:Breeding/p1/s10"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "season1",
+      "say": "Nesting time changes with the place. In Mexico and the north of Central America the season runs from February until June; in Argentina it is probably October to February.",
+      "on": [
+       "wp:Breeding/p1/s1",
+       "wp:Breeding/p1/s2",
+       "wp:Breeding/p1/s3"
+      ]
+     }
+    },
+    {
+     "card": {
+      "id": "card-nest",
+      "card": "nest"
+     },
+     "label": "On the game card, the nest is:"
+    }
+   ]
+  },
+  {
+   "part": "behaviour",
+   "tiles": [
+    {
+     "wp": {
+      "id": "call",
+      "wpq": "wp:Vocalization/p1/s2",
+      "from": "kee-kee-kee",
+      "to": "kew-kew-kew"
+     },
+     "lead_in": "Its main call, as Wikipedia writes it"
+    },
+    {
+     "line": {
+      "id": "voice1",
+      "say": "The call it gives most is a fast, shrill scream; a male’s is pitched higher than a female’s.",
+      "on": [
+       "wp:Vocalization/p1/s2"
+      ]
+     },
+     "more": {
+      "id": "voice1b",
+      "say": "It calls in the breeding season, most of all near the nest. It also calls when it meets other birds of prey, and even while it attacks its prey.",
+      "on": [
+       "wp:Vocalization/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "move1",
+      "say": "It seems to stay mostly in one area the whole year. But the records from Texas, Tobago and other places show that birds do wander.",
+      "on": [
+       "wp:Movement/p1/s1",
+       "wp:Movement/p1/s2"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "range",
+   "map_wikipedia": [
+    {
+     "area": "MEX",
+     "kind": "lives",
+     "rule": "named",
+     "word": {
+      "id": "mapw1",
+      "wpw": "wp:lead/p1/s2",
+      "from": "Mexico"
+     }
+    },
+    {
+     "area": "sub-central-america",
+     "kind": "lives",
+     "rule": "named",
+     "word": {
+      "id": "mapw2",
+      "wpw": "wp:lead/p1/s2",
+      "from": "Central America"
+     }
+    },
+    {
+     "area": "su-TTD",
+     "kind": "lives",
+     "rule": "named",
+     "word": {
+      "id": "mapw3",
+      "wpw": "wp:lead/p1/s2",
+      "from": "Trinidad"
+     }
+    },
+    {
+     "area": [
+      "ARG",
+      "BOL",
+      "BRA",
+      "COL",
+      "su-ECD",
+      "GUY",
+      "PRY",
+      "PER",
+      "SUR",
+      "VEN"
+     ],
+     "kind": "lives",
+     "rule": "named",
+     "word": {
+      "id": "mapw4",
+      "wpw": "wp:lead/p1/s2",
+      "from": "every mainland South American country except Chile and Uruguay"
+     }
+    }
+   ],
+   "which": {
+    "id": "which",
+    "say": "The lands are filled whole, but for two that are filled in their main parts: Trinidad and Ecuador. The sentence says only that the bird is found in these lands, not in which parts of them.",
+    "on": [
+     "wp:lead/p1/s2"
+    ]
+   },
+   "map_note": {
+    "text": "Filled only for one sentence of Wikipedia’s. It names the countries of mainland South America as a group, all but Chile and Uruguay; each country of the group is filled, and those two are left plain. Tobago and Texas, where the lines below tell of strays, are not filled either.",
+    "of": [
+     "mapw1",
+     "mapw2",
+     "mapw3",
+     "mapw4",
+     "rng1",
+     "rng2",
+     "rng3"
+    ]
+   },
+   "tiles": [
+    {
+     "line": {
+      "id": "rng1",
+      "say": "It is found in every country of mainland South America but two, Chile and Uruguay. It also lives on Trinidad, in Central America and in Mexico.",
+      "on": [
+       "wp:lead/p1/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "rng2",
+      "say": "On Trinidad it lives all year; on Tobago it has turned up as a stray.",
+      "on": [
+       "wp:Distribution_and_habitat/p3/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "rng3",
+      "say": "In December 2021 a young male wandered to a wildlife refuge in Texas. No other bat falcon is on record in the United States.",
+      "on": [
+       "wp:Distribution_and_habitat/p2/s1"
+      ]
+     },
+     "more": {
+      "id": "rng3b",
+      "say": "He stayed around until early March.",
+      "on": [
+       "wp:Distribution_and_habitat/p2/s2"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "conservation",
+   "tiles": [
+    {
+     "status": {
+      "id": "status",
+      "wd": "P141"
+     }
+    },
+    {
+     "line": {
+      "id": "con1",
+      "say": "Its range is extremely large, and nobody has found a threat that presses on it right now.",
+      "on": [
+       "wp:Status/p1/s2",
+       "wp:Status/p1/s3"
+      ]
+     },
+     "more": {
+      "id": "con1b",
+      "say": "People reckon there are at least half a million grown birds, but believe that the number is going down.",
+      "on": [
+       "wp:Status/p1/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "con2",
+      "say": "It is widespread, and in the right habitat it is mostly not uncommon. Among the falcons of the New World it is one of those spread most widely.",
+      "on": [
+       "wp:Status/p1/s4"
+      ]
+     },
+     "more": {
+      "id": "con2b",
+      "say": "But where forest has been widely turned into farmland, it has stopped breeding in several areas. And in Central America and Mexico, pesticides have without question affected how well it breeds.",
+      "on": [
+       "wp:Status/p1/s5"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "fun",
+   "facts": [
+    {
+     "head": {
+      "id": "ff1",
+      "say": "Nests have also been found on cliffs, on ruins from before the time of Columbus, and in left-behind nest holes of trogons inside termite nests up in trees.",
+      "on": [
+       "wp:Breeding/p1/s6"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff2",
+      "say": "It looks like the orange-breasted falcon made small. The two are close relatives, and people have often mistaken the one for the other.",
+      "on": [
+       "wp:Taxonomy_and_systematics/p4/s1"
+      ]
+     },
+     "more": {
+      "id": "ff2b",
+      "say": "The two are sister species, alike in feathers and in voice.",
+      "on": [
+       "wp:Taxonomy_and_systematics/p4/s2"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff3",
+      "say": "These two were once held to be close kin of the aplomado falcon. Newer evidence from genes shows that the hobbies of the Old World are nearer kin to them than any other falcon of the New World is.",
+      "on": [
+       "wp:Taxonomy_and_systematics/p4/s3"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "names",
+   "tiles": [
+    {
+     "line": {
+      "id": "nam0",
+      "say": "Its family is Falconidae, the birds of prey known as falcons and caracaras.",
+      "on": [
+       "wp:lead/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam1",
+      "say": "For a long time its scientific name was Falco albigularis.",
+      "on": [
+       "wp:Taxonomy_and_systematics/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam2",
+      "say": "The article counts three subspecies. Some authors count only two, and others add a fourth.",
+      "on": [
+       "wp:Taxonomy_and_systematics/p2/s1",
+       "wp:Taxonomy_and_systematics/p3/s2",
+       "wp:Taxonomy_and_systematics/p3/s3"
+      ]
+     },
+     "more": {
+      "id": "nam2b",
+      "say": "What sets the three apart is mainly the shade of their feathers; otherwise they are alike.",
+      "on": [
+       "wp:Description/p1/s13"
+      ]
+     }
+    }
+   ]
+  }
+ ],
+ "candidates": [
+  {
+   "say": "It has other calls too: a thinner and still higher one, a soft note for keeping in touch, and a wavering wail of the female.",
+   "on": [
+    "wp:Vocalization/p1/s3"
+   ],
+   "why": "the article gives them as quoted phrases; the main call and when the bird calls fill the part"
+  },
+  {
+   "say": "Two more old scientific names, given to the aplomado falcon for a long time, are today believed to have meant this bird.",
+   "on": [
+    "wp:Taxonomy_and_systematics/p1/s1"
+   ],
+   "why": "two spellings of a Latin name are of little use to a child; the one old name the bird was known by is shown"
+  },
+  {
+   "say": "Some authors hold two of the three subspecies to be no more than a gradual change of colour from place to place.",
+   "on": [
+    "wp:Taxonomy_and_systematics/p3/s1"
+   ],
+   "why": "the line on how many subspecies are counted says enough"
+  },
+  {
+   "say": "The blackish tail has thin pale bars and a pale tip; the wings are black below, finely barred with white; the skin round the eye is bright yellow, and feet and legs are orange-yellow.",
+   "on": [
+    "wp:Description/p1/s9",
+    "wp:Description/p1/s10",
+    "wp:Description/p1/s11"
+   ],
+   "why": "left out for length: the look has the colours of head, breast and belly, and the shape"
+  },
+  {
+   "say": "Three more records of eggs: Venezuela has them in March, Guyana in April, and the country round Manaus in Brazil in August.",
+   "on": [
+    "wp:Breeding/p1/s4"
+   ],
+   "why": "three more months and places; the line on the nesting season has its two ends, north and south"
+  },
+  {
+   "say": "More records of wandering come from islands off Panama, off Honduras and off the Yucatán Peninsula.",
+   "on": [
+    "wp:Movement/p1/s2"
+   ],
+   "why": "the line on wandering names two of the records, which Range tells; more names would crowd it"
+  },
+  {
+   "say": "On Trinidad it nests in February.",
+   "on": [
+    "wp:Breeding/p1/s3"
+   ],
+   "why": "left out for length; the line on the season keeps the mainland’s two ends"
+  }
+ ],
+ "not_found": [],
+ "doubts": [
+  "When it hunts: the article has most hunting at dawn or dusk and on past sunset; Wikidata’s statement of its daily rhythm says that it is active by day. The page tells the article’s account and does not show the item’s.",
+  "The weight: Wikidata gives 129 g for a male and 202 g for a female, each with a reference; both lie inside the article’s spans, which stand on the face, and are not shown. Its two wingspans (54.5 cm, 66 cm) cite the Handbook of the Birds of the World, a work this site links and never copies, and are not shown; the card prints 55 cm. Its litter size of 2.8 is no whole number and is not shown.",
+  "The female’s wingspan: the article’s metric span is 65 to 67 cm, while its figure in inches beside it shows no span at all (a rounding); the page is metric only.",
+  "The heights: roughly 1,700 m for the most part, and one record at about 3,250 m in Bolivia. They stand in a line and not on a ruler: as two figures they took the page one word over its measure of Wikipedia’s own words (53 where 52 may stand). The line under the map’s legend took three wordings: a second reader would not pass “each land is filled whole” while Trinidad and Ecuador are filled in their main parts, nor “without Tobago”, which the legend does not name.",
+  "Bats: the article does not say in so many words that the bird is named for them. The page says that bats are among its prey, with the article’s hedge on their share and on the pairs that go for bats.",
+  "Words in quotation marks: the article sets several phrases on the voice and on how the bird fares in quotation marks; they are someone else’s words, and the packet does not say whose. None of them is shown; what they tell is told in this site’s own words. The block of Wikipedia’s words holds only the call’s syllables, which stand outside those marks.",
+  "The subspecies and where each is found stand in the article as lists, not as sentences; the page cites no list. The line on the subspecies rests on the sentence that heads the list and on the two sentences on other counts.",
+  "Trinidad and Tobago: the sentence on them speaks of one subspecies; the page says it of the bird on those islands.",
+  "The numbers: at least half a million grown birds, believed to be going down; the sentence names no year and no source of the count.",
+  "The status is of the Red List’s edition 2021.3, as Wikidata holds it; the article names the same status in one sentence and no year.",
+  "The map rests on one sentence, the article’s second, which says where the bird is found. Filled as “lives”, each by the clause “named”: Mexico, Central America, Trinidad (the set’s main part of Trinidad and Tobago), and, as one place for the words on mainland South America, the ten countries of that mainland other than Chile and Uruguay: Argentina, Bolivia, Brazil, Colombia, Ecuador (its main part, since the sentence says mainland), Guyana, Paraguay, Peru, Suriname and Venezuela. The sentence names these ten as a group and not one by one; other sentences name four of them by themselves (Argentina, Venezuela, Guyana, Brazil for nesting) and Bolivia for one high record.",
+  "Not filled: Chile and Uruguay (the sentence excepts them); French Guiana (it lies on that mainland but is no country, and the sentence speaks of countries: a gap on the map that the article’s words leave open); Tobago and Texas (strays); the islands off Yucatán, Honduras and Panama (records of wandering; no areas of their own). South America as one area of the set is not used: it would paint Chile and Uruguay."
+ ],
+ "status_read": [
+  {
+   "on": "wp:Status/p1/s1",
+   "why": "the same status as Wikidata’s (least concern); the sentence names no year"
+  }
+ ]
+}

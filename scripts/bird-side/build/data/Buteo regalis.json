@@ -1,0 +1,790 @@
+{
+ "schema": "bird-side/1",
+ "scientific": "Buteo regalis",
+ "common": "Ferruginous Hawk",
+ "card": {
+  "id": 124,
+  "common": "Ferruginous Hawk",
+  "set": "core",
+  "points": 6.0,
+  "wingspan_cm": 142,
+  "egg_limit": 2.0,
+  "nest": "platform",
+  "habitats": [
+   "grassland"
+  ],
+  "food": {
+   "rodent": 2
+  },
+  "food_or": false,
+  "food_alt": false,
+  "continents": [
+   "North America",
+   "Central America"
+  ],
+  "fact_line": "These rust-colored birds sometimes hunt in groups in prairie dog towns.",
+  "power": "Roll all dice not in birdfeeder. If any are [rodent], cache 1 [rodent] from the supply on this bird.",
+  "color": "brown",
+  "predator": true,
+  "from": "the site’s repository (github.com/navarog/wingsearch), src/assets/data/master.json at commit a9ccdc7 of its master branch (4 Dec 2026, 18:32 UTC)"
+ },
+ "names": [],
+ "headings": [
+  {
+   "id": "s",
+   "volume": "cassin1856",
+   "leaf": 311,
+   "page": "159",
+   "lines": [
+    [
+     311,
+     0
+    ],
+    [
+     311,
+     2
+    ]
+   ],
+   "parts": [
+    {
+     "leaf": 311,
+     "page": "159",
+     "text_layer": "ARCHI BUTEO FERRUGINEUS. — (Lichtensteik) . The Ferruginous Buzzard. PLATE XXVI.— Adult and Young.",
+     "text": "ARCHIBUTEO FERRUGINEUS. — (Lichtenstein). The Ferruginous Buzzard. PLATE XXVI.— Adult and Young.",
+     "differences": [
+      {
+       "text_layer": "ARCHI BUTEO",
+       "scan": "ARCHIBUTEO"
+      },
+      {
+       "text_layer": "(Lichtensteik) .",
+       "scan": "(Lichtenstein)."
+      }
+     ]
+    }
+   ],
+   "level": "species",
+   "speaks_of": "Archibuteo ferrugineus (Lichtenstein), “The Ferruginous Buzzard”, to which the book puts Gray’s Archibuteo regalis: the card's bird under its older name",
+   "scan": "https://archive.org/details/illustrationsofb00cass/page/n224/mode/1up",
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 2 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  }
+ ],
+ "items": [
+  {
+   "id": "habits1",
+   "kind": "quotation",
+   "volume": "cassin1856",
+   "leaf": 311,
+   "page": "159",
+   "lines": [
+    [
+     311,
+     3
+    ],
+    [
+     311,
+     7
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 311,
+     "page": "159",
+     "text_layer": "This is one of the largest and most handsomely plumaged of the Rapacious birds of North America, though belonging to a division characterized by heavy and comparatively slow flight, and not manifesting any considerable degree of that courage and cunning which are generally so remarkable in this great group of the ornithological kingdom.",
+     "text": "This is one of the largest and most handsomely plumaged of the Rapacious birds of North America, though belonging to a division characterized by heavy and comparatively slow flight, and not manifesting any considerable degree of that courage and cunning which are generally so remarkable in this great group of the ornithological kingdom.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/illustrationsofb00cass/page/n224/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustrationsofb00cass/page/n224/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "habits2",
+   "kind": "quotation",
+   "volume": "cassin1856",
+   "leaf": 311,
+   "page": "159",
+   "lines": [
+    [
+     311,
+     11
+    ],
+    [
+     311,
+     16
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 311,
+     "page": "159",
+     "text_layer": "Yet such is apparently the case; many of the birds of this group, though powerful in structure, and furnished with the usual apparatus of strong and sharp bills and claws, and other accompaniments of predatory habits, rarely attack any animal more formidable than a mouse or ground-squirrel, or in some cases a frog or other of the weaker species of reptiles.",
+     "text": "Yet such is apparently the case; many of the birds of this group, though powerful in structure, and furnished with the usual apparatus of strong and sharp bills and claws, and other accompaniments of predatory habits, rarely attack any animal more formidable than a mouse or ground-squirrel, or in some cases a frog or other of the weaker species of reptiles.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/illustrationsofb00cass/page/n224/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustrationsofb00cass/page/n224/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "food1",
+   "kind": "quotation",
+   "volume": "cassin1856",
+   "leaf": 314,
+   "page": "160",
+   "lines": [
+    [
+     314,
+     24
+    ],
+    [
+     314,
+     26
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 314,
+     "page": "160",
+     "text_layer": "As large tracts of that country inhabited by this bird are often entirely without trees, it alights on the ground or on some slightly elevated tuft of grass or a stone, where it sits patiently for hours watching for its prey.",
+     "text": "As large tracts of that country inhabited by this bird are often entirely without trees, it alights on the ground or on some slightly elevated tuft of grass or a stone, where it sits patiently for hours watching for its prey.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/illustrationsofb00cass/page/n225/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustrationsofb00cass/page/n225/mode/1up"
+   ],
+   "by": "Dr A. L. Heermann, as Cassin transcribes him",
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "food2",
+   "kind": "quotation",
+   "volume": "cassin1856",
+   "leaf": 314,
+   "page": "160",
+   "lines": [
+    [
+     314,
+     26
+    ],
+    [
+     314,
+     29
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 314,
+     "page": "160",
+     "text_layer": "Its food, on dissection, I found to consist almost entirely of small quadrupeds, principally various species of mice, and in one instance the crop was filled with the remains of a ground-squirrel.",
+     "text": "Its food, on dissection, I found to consist almost entirely of small quadrupeds, principally various species of mice, and in one instance the crop was filled with the remains of a ground-squirrel.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/illustrationsofb00cass/page/n225/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustrationsofb00cass/page/n225/mode/1up"
+   ],
+   "by": "Dr A. L. Heermann, as Cassin transcribes him",
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "nest2",
+   "kind": "quotation",
+   "volume": "cassin1856",
+   "leaf": 314,
+   "page": "160",
+   "lines": [
+    [
+     314,
+     41
+    ],
+    [
+     314,
+     43
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 314,
+     "page": "160",
+     "text_layer": "The nest was in the forks of an oak and was composed of coarse twigs and lined with grasses; the eggs, two in number, were white, marked with faint brown dashes.",
+     "text": "The nest was in the forks of an oak and was composed of coarse twigs and lined with grasses; the eggs, two in number, were white, marked with faint brown dashes.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/illustrationsofb00cass/page/n225/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustrationsofb00cass/page/n225/mode/1up"
+   ],
+   "by": "Dr A. L. Heermann, as Cassin transcribes him",
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "size1",
+   "kind": "quotation",
+   "volume": "cassin1856",
+   "leaf": 315,
+   "page": "161",
+   "lines": [
+    [
+     315,
+     27
+    ],
+    [
+     315,
+     28
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 315,
+     "page": "161",
+     "text_layer": "Total length (of skin), female, about 22 inches; wing, 16^ to 17; tail, 9 inches.",
+     "text": "Total length (of skin), female, about 22 inches; wing, 16½ to 17; tail, 9 inches.",
+     "differences": [
+      {
+       "text_layer": "16^",
+       "scan": "16½"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/illustrationsofb00cass/page/n226/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustrationsofb00cass/page/n226/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "range7",
+   "kind": "quotation",
+   "volume": "cassin1856",
+   "leaf": 316,
+   "page": "162",
+   "lines": [
+    [
+     316,
+     17
+    ],
+    [
+     316,
+     19
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 316,
+     "page": "162",
+     "text_layer": "It has, as yet, only been observed in California, but will, very probably, like many other species of Western birds, be found to inhabit also the northern regions of this continent. ■",
+     "text": "It has, as yet, only been observed in California, but will, very probably, like many other species of Western birds, be found to inhabit also the northern regions of this continent.",
+     "differences": [
+      {
+       "text_layer": "continent. ■",
+       "scan": "continent."
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/illustrationsofb00cass/page/n227/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustrationsofb00cass/page/n227/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "looks1",
+   "kind": "quotation",
+   "volume": "cassin1856",
+   "leaf": 315,
+   "page": "161",
+   "lines": [
+    [
+     315,
+     29
+    ],
+    [
+     315,
+     32
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 315,
+     "page": "161",
+     "text_layer": "Adult. — Tibiae and tarsi bright ferruginous, with transverse stripes of brownish-black, irregular and indistinct on the latter. Entire upper parts with irregular longitudinal stripes of dark- brown and light ferruginous, the latter color predominating on the shoulders and rump.",
+     "text": "Adult. — Tibiæ and tarsi bright ferruginous, with transverse stripes of brownish-black, irregular and indistinct on the latter. Entire upper parts with irregular longitudinal stripes of dark-brown and light ferruginous, the latter color predominating on the shoulders and rump.",
+     "differences": [
+      {
+       "text_layer": "Tibiae",
+       "scan": "Tibiæ"
+      },
+      {
+       "text_layer": "dark- brown",
+       "scan": "dark-brown"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/illustrationsofb00cass/page/n226/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustrationsofb00cass/page/n226/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 2 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "western1",
+   "kind": "quotation",
+   "volume": "cassin1856",
+   "leaf": 311,
+   "page": "159",
+   "lines": [
+    [
+     311,
+     34
+    ],
+    [
+     311,
+     35
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 311,
+     "page": "159",
+     "text_layer": "The bird now before the reader is, so far as known, exclusively a Western species.",
+     "text": "The bird now before the reader is, so far as known, exclusively a Western species.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/illustrationsofb00cass/page/n224/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustrationsofb00cass/page/n224/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "abundant1",
+   "kind": "quotation",
+   "volume": "cassin1856",
+   "leaf": 314,
+   "page": "160",
+   "lines": [
+    [
+     314,
+     17
+    ],
+    [
+     314,
+     22
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 314,
+     "page": "160",
+     "text_layer": "During a previous visit to California, I had seen this species in the valley of the Sacramento river, and had considered it as rare in that section of the country, but during the recent survey in which I have been engaged in the southern part of the state, I found it very abundant, and on one occasion saw five or six individuals in view at the same moment, in the mountains, about sixty miles east of San Diego.",
+     "text": "During a previous visit to California, I had seen this species in the valley of the Sacramento river, and had considered it as rare in that section of the country, but during the recent survey in which I have been engaged in the southern part of the state, I found it very abundant, and on one occasion saw five or six individuals in view at the same moment, in the mountains, about sixty miles east of San Diego.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/illustrationsofb00cass/page/n225/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustrationsofb00cass/page/n225/mode/1up"
+   ],
+   "by": "Dr A. L. Heermann, as Cassin transcribes him",
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "nest5",
+   "kind": "quotation",
+   "volume": "cassin1856",
+   "leaf": 314,
+   "page": "160",
+   "lines": [
+    [
+     314,
+     40
+    ],
+    [
+     314,
+     41
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 314,
+     "page": "160",
+     "text_layer": "The nest and eggs of the present bird I procured on the Consumnes river, in 1851.",
+     "text": "The nest and eggs of the present bird I procured on the Consumnes river, in 1851.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/illustrationsofb00cass/page/n225/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustrationsofb00cass/page/n225/mode/1up"
+   ],
+   "by": "Dr A. L. Heermann, as Cassin transcribes him",
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "misletoe1",
+   "kind": "quotation",
+   "volume": "cassin1856",
+   "leaf": 314,
+   "page": "160",
+   "lines": [
+    [
+     314,
+     43
+    ],
+    [
+     315,
+     3
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 314,
+     "page": "160",
+     "text_layer": "This nest was placed in the centre of a",
+     "text": "This nest was placed in the centre of a",
+     "differences": []
+    },
+    {
+     "leaf": 315,
+     "page": "161",
+     "text_layer": "large bunch of Misletoe, and would not have been discovered, but having occasion to climb the tree to examine some Magpie's nests, the Hawk in flying off betrayed her retreat.",
+     "text": "large bunch of Misletoe, and would not have been discovered, but having occasion to climb the tree to examine some Magpie’s nests, the Hawk in flying off betrayed her retreat.",
+     "differences": [
+      {
+       "text_layer": "Magpie's",
+       "scan": "Magpie’s"
+      }
+     ],
+     "joins": "continues"
+    }
+   ],
+   "scan": "https://archive.org/details/illustrationsofb00cass/page/n225/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustrationsofb00cass/page/n225/mode/1up",
+    "https://archive.org/details/illustrationsofb00cass/page/n226/mode/1up"
+   ],
+   "by": "Dr A. L. Heermann, as Cassin transcribes him",
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  }
+ ],
+ "page": {
+  "new_layout": {
+   "all": {
+    "items": [
+     "habits1",
+     "habits2",
+     "food1",
+     "food2",
+     "nest2",
+     "size1",
+     "range7",
+     "looks1",
+     "western1",
+     "abundant1",
+     "nest5",
+     "misletoe1"
+    ]
+   }
+  }
+ },
+ "left_out": [],
+ "dropped": [
+  {
+   "item": "range1",
+   "leaf": 311,
+   "parts": [
+    [
+     "In fact, on examination",
+     "of reptiles."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "range2",
+   "leaf": 314,
+   "parts": [
+    [
+     "M. Kern of this",
+     "that country."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "range3",
+   "leaf": 314,
+   "parts": [
+    [
+     "It had however",
+     "p. 428)."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "range4",
+   "leaf": 314,
+   "parts": [
+    [
+     "Since Mr. Kern,",
+     "of Lieut."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "range5",
+   "leaf": 314,
+   "parts": [
+    [
+     "Williamson, of the",
+     "United States."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "habitat1",
+   "leaf": 314,
+   "parts": [
+    [
+     "For our present",
+     "San Diego."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "habitat2",
+   "leaf": 314,
+   "parts": [
+    [
+     "One specimen, which",
+     "continued flight."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "nest1",
+   "leaf": 314,
+   "parts": [
+    [
+     "My impression is",
+     "in 1851."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "nest3",
+   "leaf": 314,
+   "parts": [
+    "This nest was placed in the centre of a",
+    {
+     "leaf": 315,
+     "p": [
+      "large bunch of",
+      "her retreat."
+     ],
+     "joins": "continues"
+    }
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "nest4",
+   "leaf": 315,
+   "parts": [
+    [
+     "The eggs of this",
+     "comparing them.\""
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "range6",
+   "leaf": 315,
+   "parts": [
+    [
+     "Mr. Kern's specimens",
+     "January, 1846."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "voice1",
+   "leaf": 315,
+   "parts": [
+    [
+     "He observes, in",
+     "good eating.\""
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "habits3",
+   "leaf": 315,
+   "parts": [
+    [
+     "General form, compact",
+     "very sharp."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "number1",
+   "leaf": 315,
+   "parts": [
+    "tail, 9 inches"
+   ],
+   "why": "proposed by the chooser and not kept"
+  }
+ ],
+ "uses": [
+  "habits1",
+  "habits2",
+  "food1",
+  "food2",
+  "nest2",
+  "size1",
+  "range7",
+  "looks1",
+  "western1",
+  "abundant1",
+  "nest5",
+  "misletoe1"
+ ]
+}

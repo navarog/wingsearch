@@ -1,0 +1,26 @@
+{
+ "bird": "Ploceus philippinus",
+ "files": {
+  "sections/wikipedia/Baya_weaver.html": {
+   "url": "https://en.wikipedia.org/wiki/Baya_weaver",
+   "fetched": "2026-12-07T12:53:29Z",
+   "bytes": 332546,
+   "sha256": "9ed8e87f5908552d480d62cd7da5428c438306d5f09096f5e91365594909e09d",
+   "licence": "CC BY-SA 4.0"
+  },
+  "sections/wikidata/Q1319774.json": {
+   "url": "https://www.wikidata.org/wiki/Special:EntityData/Q1319774.json",
+   "fetched": "2026-12-05T03:14:28Z",
+   "bytes": 139020,
+   "sha256": "8c50dfef6643f4c75a52c0b47632198f02c761e0113d9927983b42b7f11f564d",
+   "licence": "CC0 1.0"
+  },
+  "sections/wikidata/Q1319774.html": {
+   "url": "https://www.wikidata.org/wiki/Q1319774",
+   "fetched": "2026-12-07T12:54:05Z",
+   "bytes": 499609,
+   "sha256": "66c4cf5351c949123ea21a211ae403c30dfa0e45c17e6a44c1b6a4748af356f3",
+   "licence": "CC0 1.0"
+  }
+ }
+}

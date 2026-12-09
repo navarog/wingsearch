@@ -1,0 +1,757 @@
+{
+ "about": "A second reader’s verdict on every line, note, title and name of a page in sections. Each reading is held to the very words read: “key_sha256” is the SHA-256 of the line, then “ ⟵ ”, then the words it rests on joined by “ ¦ ” (sections.reading_key); the generator makes those words anew from the pinned sources and looks the hash up. “rests_on” names where those words stand. The grounds themselves are not kept (they may be sentences of Wikipedia’s); a reader’s note is kept with any row of five words or more of such a sentence cut short. Written by tools/sections_readings.py.",
+ "readings": [
+  {
+   "bird": "Myioborus pictus",
+   "fact": "look1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A grown bird is mostly glossy black. Its belly and lower breast are bright red, and it has large white patches on the wings, white outer feathers in the tail and a white crescent under each eye.",
+   "key_sha256": "5819101a04433349136708e64bc1aafdde6ad84f4dc344a4a892bcff135d9c7d",
+   "note": "The grounds give 'mostly black', 'glossy black plumage', 'bright red lower […]'. The line says nothing beyond these.",
+   "rests_on": [
+    "wp:Description/p2/s2",
+    "wp:lead/p1/s3"
+   ]
+  },
+  {
+   "bird": "Myioborus pictus",
+   "fact": "look2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A 1903 book calls the black lustrous and the red carmine-red. It finds white on the eyelids, the lining of the wings and nearly all of the outer tail feather; bill and feet are black.",
+   "key_sha256": "e6f94b5177790345166f10ac97625f8163ebe8a90aadfd8a147bb6753203303d",
+   "note": "The 1903 Coues Key has 'Lustrous black', 'carmine-red', white on 'eyelids', 'lining of wings' and 'nearly all the outer tail-feather', and 'Bill and feet black'. The line names the right kind of source and year.",
+   "rests_on": [
+    "look"
+   ]
+  },
+  {
+   "bird": "Myioborus pictus",
+   "fact": "look2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wikipedia’s article has the bill and the legs blackish.",
+   "key_sha256": "f5952cde8dfc1ee0e3930acdc42e2dc90699043d15c57484736f74adea55e644",
+   "note": "The ground says 'The bill and […].'",
+   "rests_on": [
+    "wp:Description/p2/s3"
+   ]
+  },
+  {
+   "bird": "Myioborus pictus",
+   "fact": "poor1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In poor plumage, the 1903 book adds, the black is less lustrous, the red of the belly smaller and more brick-red, and the white of wings and tail more restricted.",
+   "key_sha256": "b65eb872248f12d550e629fad83a7b0453176b92646051d5ebc5d3904867d171",
+   "note": "The book has 'not so lustrous', 'red of belly less extensive and of a more bricky-red tone' and 'white of wings and tail more restricted'. 'Smaller' is a fair plain word for 'less extensive'.",
+   "rests_on": [
+    "poor"
+   ]
+  },
+  {
+   "bird": "Myioborus pictus",
+   "fact": "young1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A young bird has neither the red belly nor the glossy black of a grown one. It is brownish-grey all over, paler on the belly and under the tail, and its wing patches are tinged pale cream or buff.",
+   "key_sha256": "d4440168f7807b25b17d14b891b69a8a69bf8b7156d35f62bb68ee43b0dece19",
+   "note": "The grounds say the juvenile 'lacks the red […]' and is 'brownish-gray […]'.",
+   "rests_on": [
+    "wp:Description/p3/s1",
+    "wp:Description/p3/s2"
+   ]
+  },
+  {
+   "bird": "Myioborus pictus",
+   "fact": "young1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A 1903 book has the very young dull black, or only slightly lustrous, with white nearly as in the adult.",
+   "key_sha256": "b667c095f8ca7eb2d6a4e5d90000a1daea6a946ab147fe92a7630e097be4847d",
+   "note": "The book's 'Very young' entry has 'Dull black, or only slightly lustrous; white nearly as in the adult'.",
+   "rests_on": [
+    "young"
+   ]
+  },
+  {
+   "bird": "Myioborus pictus",
+   "fact": "len",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "How long: 13–15 cm",
+   "key_sha256": "264d1aac240e7987385ccb6f94337775de0344e1ce300468cca76e66602509b2",
+   "note": "The sentence gives '13–15 cm […]'.",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Myioborus pictus",
+   "fact": "span",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wings spread: 21 cm",
+   "key_sha256": "efe65c7d9ee22067cc24f4cf2bdb75db358dae4319fb69435044795746b4aa6e",
+   "note": "The sentence gives '8.3 inches (21 […]', which is the figure the line names as 'Wings spread'.",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Myioborus pictus",
+   "fact": "weight",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "How heavy: 8.5–11.3 g",
+   "key_sha256": "4ec25301fd5f5603b00ba2ccd6b289a6d59d0c5630745d2146d6f3fe505378a2",
+   "note": "The sentence gives 'a weight of […])'.",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Myioborus pictus",
+   "fact": "big1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Of all the Myioborus species this one is the largest, and it is among the largest warblers too. Its length, tail included, reaches 150 mm.",
+   "key_sha256": "304d67ecc403f2174b788836fc0228ff7e12ef93cc06b5ca03c0388ac7ffebb3",
+   "note": "The grounds say it is 'the largest […]' and that 'They are among […]'.",
+   "rests_on": [
+    "wp:Description/p1/s1",
+    "wp:lead/p1/s2"
+   ]
+  },
+  {
+   "bird": "Myioborus pictus",
+   "fact": "big1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It has two subspecies, which look only slightly different.",
+   "key_sha256": "172f44083020662dc525fdac7d18156fbe4ec5afaa8b2eb9780735f4f9f1d6d0",
+   "note": "The ground says \"There are two […]\", which the line restates.",
+   "rests_on": [
+    "wp:Taxonomy/p2/s1"
+   ]
+  },
+  {
+   "bird": "Myioborus pictus",
+   "fact": "sex1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Male and female have the same plumage. On average the males are slightly larger.",
+   "key_sha256": "2ffc0a83dddb2601ef95ef633daaab69dbd0b004aee677ffed4a74ec1798dd46",
+   "note": "The ground says \"The sexes are […]\", and the line keeps the averaging hedge.",
+   "rests_on": [
+    "wp:lead/p1/s4",
+    "wp:Description/p2/s1"
+   ]
+  },
+  {
+   "bird": "Myioborus pictus",
+   "fact": "sex1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A 1903 book finds the female not particularly different from the male, though rather less richly coloured.",
+   "key_sha256": "ffe351ccc2829e2d526ff6e4365557e868f180e8bff16eb7a11d49ef1aaf2469",
+   "note": "Coues, Key to North American Birds, 1903: \"♀ not particularly different from ♂, though rather less richly colored.\" The book, the year and the wording all match.",
+   "rests_on": [
+    "hen"
+   ]
+  },
+  {
+   "bird": "Myioborus pictus",
+   "fact": "hab1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It lives in mountainous places, in open oak woods and in canyons.",
+   "key_sha256": "b822bff8ce615b1cdd321202c6bbb17e4b20db5a91d97f7036f1c65ddd155e89",
+   "note": "The grounds say \"found in mountainous areas\" and \"common in open […]\". The line adds nothing to these.",
+   "rests_on": [
+    "wp:lead/p1/s1",
+    "wp:Distribution_and_habitat/p1/s1"
+   ]
+  },
+  {
+   "bird": "Myioborus pictus",
+   "fact": "high",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "How high up it is common: 1,500–2,500 m",
+   "key_sha256": "af6ad46a39d99669bbcf72793a7997cf22e2f9ba81af9485be9cfc172e71c72e",
+   "note": "The sentence gives \"heights between 1,500 […]\" only \"in Central America […]\". The figure's name drops that region, so it can be read as true of the whole range, which runs north to Arizona, New Mexico and Texas.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s1"
+   ]
+  },
+  {
+   "bird": "Myioborus pictus",
+   "fact": "food1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It is thought to eat nothing but insects.",
+   "key_sha256": "eaba4aa92badc1dd95f75a8e038076f413831994719645a23a623af8bd9c111d",
+   "note": "The ground says \"they are thought […]\", and the line keeps the hedge \"thought\".",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s1"
+   ]
+  },
+  {
+   "bird": "Myioborus pictus",
+   "fact": "clutch",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Eggs in a clutch: 3–4 eggs",
+   "key_sha256": "a13b4133459ec822911f512735a070ab7ba904a453a7ceebde622643fa41fcf1",
+   "note": "The ground says \"The female will […] ... eggs\", which matches 3–4 eggs.",
+   "rests_on": [
+    "wp:Breeding/p1/s3"
+   ]
+  },
+  {
+   "bird": "Myioborus pictus",
+   "fact": "incub",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Days the eggs are sat on: about 14 days",
+   "key_sha256": "f3605b57deec7c60fab929d820de0c7643413d25da9589c6d08db2a11601a295",
+   "note": "The ground says \"Incubation lasts about […]\". The number and the hedge \"about\" are both kept.",
+   "rests_on": [
+    "wp:Breeding/p1/s4"
+   ]
+  },
+  {
+   "bird": "Myioborus pictus",
+   "fact": "eggs1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The female lays eggs that are white to cream in colour, with fine speckles of brown and reddish.",
+   "key_sha256": "f20d9953aa12b8f7b0940462f0f1975e28a42d0ec65fc2a216a302e05adffb47",
+   "note": "The ground says \"white to cream […]\", which the line restates.",
+   "rests_on": [
+    "wp:Breeding/p1/s3"
+   ]
+  },
+  {
+   "bird": "Myioborus pictus",
+   "fact": "eggs1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A 1903 book has the eggs pure white, speckled and wreathed with pale reddish-brown, from April to June. It gives their size as “0.65 × 0.50” and names no unit there.",
+   "key_sha256": "56fa07c9ca9ba0b412b708a59b4aff31baa06c76aaa45d5709e5aa049ea8a13a",
+   "note": "Coues 1903: \"0.65 × 0.50, pure white, speckled and wreathed with pale reddish-brown; Apr.–June.\" The book names no unit, as the line says.",
+   "rests_on": [
+    "nest2"
+   ]
+  },
+  {
+   "bird": "Myioborus pictus",
+   "fact": "nest1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The nest is on the ground, on a steep slope, hidden among tufts of grass, roots or rocks. It is large and shallow, built of bark strips, plant fibres, leaves and grass.",
+   "key_sha256": "7d9343110798fc7d3ec257fa6c699e302bed97b399aa2eafa84a21be8e148492",
+   "note": "The grounds say \"on the ground\", \"hidden among rocks […]\" and \"large and shallow […]\"; the line keeps all of this.",
+   "rests_on": [
+    "wp:Breeding/p1/s1",
+    "wp:Breeding/p1/s2"
+   ]
+  },
+  {
+   "bird": "Myioborus pictus",
+   "fact": "nest1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A 1903 book finds the nest usually under a projecting stone, or in a bank near water: large, flat and shallow, of bark, weed-fibre, grasses and a few hairs.",
+   "key_sha256": "47f511d58ff9a01fe6f16644258cc904f0be57379bb809fe2c6345459fe8cb5c",
+   "note": "Coues 1903 says \"usually under a projecting stone, or in a bank near water; large, flat, shallow, of bark, weed-fibre, grasses, and a few hairs\". The line keeps the hedge \"usually\", and the source and year match.",
+   "rests_on": [
+    "nest1"
+   ]
+  },
+  {
+   "bird": "Myioborus pictus",
+   "fact": "nest2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Most other details of its nesting are not known.",
+   "key_sha256": "d7e40ee4361263ab5392caa8cf923e288065bff0be817f9894ef6580a049003f",
+   "note": "The ground says \"other nesting details […]\", and \"Most other details … are not known\" keeps that hedge.",
+   "rests_on": [
+    "wp:Breeding/p1/s4"
+   ]
+  },
+  {
+   "bird": "Myioborus pictus",
+   "fact": "voice1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The female can sing just as well as the male. That is unusual among birds, and most of all among warblers.",
+   "key_sha256": "689392d17f5ec399c83a7269eaa0e915883b2c2e8dfc348096037bc569c1cb7f",
+   "note": "The grounds say \"unusual amongst birds […]\" and that the female […]\"; the line says the same.",
+   "rests_on": [
+    "wp:Voice/p1/s1",
+    "wp:lead/p1/s5"
+   ]
+  },
+  {
+   "bird": "Myioborus pictus",
+   "fact": "voice2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "When a pair is courting in spring, the two often sing together, and that is how they bond.",
+   "key_sha256": "934a4b5db24a8203812e2efc8e99d61e97977635d4c60510cf573e49079c4490",
+   "note": "The ground says \"during spring courtship […]\". The line keeps \"often\" and the spring courtship.",
+   "rests_on": [
+    "wp:Voice/p1/s1"
+   ]
+  },
+  {
+   "bird": "Myioborus pictus",
+   "fact": "which",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Mexico and Arizona are filled whole, though the book names only mountains in them. Its “N. to Arizona, New Mexico” is a limit and its “doubtless also Texas” a guess: neither is drawn for the book.",
+   "key_sha256": "1db0bcd1b78e6e820607bdb4dfb1d66d551fb6b7a761e9cfe28c3abecde2c56a",
+   "note": "The legend fills Mexico from \"Mountains of Mexico\" and Arizona from the named Arizona mountain ranges. The map note lists \"N. to Arizona, New Mexico; doubtless also Texas\" as named but not drawn, and New Mexico and Texas are filled only from Wikipedia's words, as the line says.",
+   "rests_on": [
+    "habitat1"
+   ]
+  },
+  {
+   "bird": "Myioborus pictus",
+   "fact": "rng1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It is found across inland Central America, and in Mexico. Northward its range runs to the Mogollon Rim and the Madrean sky islands, in New Mexico and Arizona, and, in Texas, to Big Bend National Park.",
+   "key_sha256": "aaae2cb692e3e71502607a88811f692f1bf94d78b8e768d2a601e2c166206556",
+   "note": "The grounds say \"across inland Central America\" and \"in Central America […]\". Leaving out \"mountainous\" is an omission, not a fault.",
+   "rests_on": [
+    "wp:lead/p1/s1",
+    "wp:Distribution_and_habitat/p1/s1"
+   ]
+  },
+  {
+   "bird": "Myioborus pictus",
+   "fact": "rng2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Nicaragua is as far south as it may go, in summer and in winter.",
+   "key_sha256": "de8abba54eca01aad7bf2303db51911c796518b06113ec66601a41c30f52cb75",
+   "note": "The ground says \"During the summer […]\"; the line keeps \"may\" and both seasons.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s2"
+   ]
+  },
+  {
+   "bird": "Myioborus pictus",
+   "fact": "con1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wikipedia’s article calls it common in the oak woods and canyons where it lives.",
+   "key_sha256": "48375d2d9e1f3d3eba9d9e01633134a01b6d75d985c4c08ff05854110003b9b9",
+   "note": "The ground says \"common in open […]\", and the line says this of the oak woods and canyons where it lives.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s1"
+   ]
+  },
+  {
+   "bird": "Myioborus pictus",
+   "fact": "con1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A 1903 book called it common in summer in three mountain ranges of Arizona: the Santa Rita, the Santa Catalina and the Huachuca Mountains.",
+   "key_sha256": "7a22ec08e3b6818d992f33db3382925dcc91782ff5ca8d31a2c2152c1397f755",
+   "note": "Coues 1903 says \"common in summer in Santa Rita, Santa Catalina, and Huachuca Mts. of Arizona\"; the source, year and the three ranges match.",
+   "rests_on": [
+    "habitat1"
+   ]
+  },
+  {
+   "bird": "Myioborus pictus",
+   "fact": "ff1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In 2010 one of these birds turned up at Auburn in California, east of Sacramento: farther north in that state than the bird had ever been recorded.",
+   "key_sha256": "a9ea519dc9a28a81bfff1f25ccddb561ba3a5c29229b6bac92e760e5334716b5",
+   "note": "Matches \"In 2010, a […].\"",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s3"
+   ]
+  },
+  {
+   "bird": "Myioborus pictus",
+   "fact": "ff1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In 2013 another was seen in Berkeley, also in California.",
+   "key_sha256": "8815abdc4eb56c4cb4679fa048ee8fb6c13a45a0020f2fe7df176015c226ba8b",
+   "note": "Matches \"In 2013, one […].\"",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s4"
+   ]
+  },
+  {
+   "bird": "Myioborus pictus",
+   "fact": "ff2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A 1903 book supposed that the bird was in Texas too: “doubtless”, it wrote. Wikipedia’s article does take its range into Texas.",
+   "key_sha256": "f0628876e97148a69eacdafa1ae5ff3fe59515c9584a586572b6b882ec9fef57",
+   "note": "The 1903 Coues key says \"doubtless also Texas\", and the article's range reaches \"Big Bend National […]\"; the year and kind of source match.",
+   "rests_on": [
+    "habitat1",
+    "wp:Distribution_and_habitat/p1/s1"
+   ]
+  },
+  {
+   "bird": "Myioborus pictus",
+   "fact": "ff3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The inside of a young bird’s mouth is a deep yellow-orange.",
+   "key_sha256": "d63c0fd9f5dbc0f2847377ad97719c28fc4e7367f03b83905b3faa5ea014d8f8",
+   "note": "Matches \"The young have […].\"",
+   "rests_on": [
+    "wp:Description/p3/s3"
+   ]
+  },
+  {
+   "bird": "Myioborus pictus",
+   "fact": "nam1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In 1829 the naturalist William Swainson gave the species its first description. He put it in the genus Setophaga, where the American redstart is too, and there it stayed for nearly one and a half centuries.",
+   "key_sha256": "3b712f4410a584340d17d257d5abc882be7e225e07ae7e909c75a23096e781f6",
+   "note": "Matches \"first described the […]\".",
+   "rests_on": [
+    "wp:Taxonomy/p1/s1"
+   ]
+  },
+  {
+   "bird": "Myioborus pictus",
+   "fact": "nam1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "One naturalist of those years set it among the Old World flycatchers instead, in the genus Muscicapa.",
+   "key_sha256": "bf13b3afae427fc8da96aaeb127b64bd8fb26f70b572c111692346f5f086fa6a",
+   "note": "Matches \"one naturalist placed […]\".",
+   "rests_on": [
+    "wp:Taxonomy/p1/s1"
+   ]
+  },
+  {
+   "bird": "Myioborus pictus",
+   "fact": "nam2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "By the middle of the 1960s researchers advised moving it to Myioborus, the genus it is in today, because it is like the other whitestarts in various ways.",
+   "key_sha256": "22ce02dca97c68f110b8a877c919ff7b1e71d070c0c3261984ddc941924d9297",
+   "note": "Matches \"By the mid […].\"",
+   "rests_on": [
+    "wp:Taxonomy/p1/s2"
+   ]
+  },
+  {
+   "bird": "Myioborus pictus",
+   "fact": "nam2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Within Myioborus it is sister to all the rest of the species.",
+   "key_sha256": "47fecad437df41e8d079437fb9048793046ce210ca3dda851b16a32a44bf14e7",
+   "note": "Matches \"the sister taxon […]\".",
+   "rests_on": [
+    "wp:Taxonomy/p1/s3"
+   ]
+  },
+  {
+   "bird": "Myioborus pictus",
+   "fact": "nam3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The American Ornithological Society took up a proposal in 2026 that changes what the Myioborus species are called as a group: Whitestart, and no longer Redstart.",
+   "key_sha256": "9f21d95a80b9dc7f8fe85b50aa38b3f435078cbf588e981cf14c7b8225a14605",
+   "note": "Matches \"In 2026 the […] ... from Redstart to Whitestart\".",
+   "rests_on": [
+    "wp:Taxonomy/p3/s1"
+   ]
+  },
+  {
+   "bird": "Myioborus pictus",
+   "fact": "nam3b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Ken Kauffman, a bird expert, noted that birders had asked for this for years. In an Audubon Society magazine article of 2026 he explained why it made sense, given where the word “redstart” came from in Old English.",
+   "key_sha256": "38652cbbb6a69ce7a21b5af1a18371296aad625cebce3d1874b8f1ad867d4fd4",
+   "note": "Matches \"birders have been […]\".",
+   "rests_on": [
+    "wp:Taxonomy/p3/s2"
+   ]
+  },
+  {
+   "bird": "Myioborus pictus",
+   "fact": "nam4",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A 1903 book calls it the Painted Redstart, and explains the Latin of its name: picta, painted.",
+   "key_sha256": "9e9db8ff0684254e12f582052b75fcd3901c85aada241653eb42e1cd7fea75df",
+   "note": "Coues 1903 gives \"S. pic'ta. (Lat. picta, painted.) Painted Redstart.\" The line says the same.",
+   "rests_on": [
+    "H:s"
+   ]
+  },
+  {
+   "bird": "Myioborus pictus",
+   "fact": "nf-threat",
+   "kind": "none",
+   "round": "601",
+   "verdict": "true",
+   "line": "Looked for, and not found: a threat to the bird, or whether its numbers rise or fall. Read for it: Wikipedia, “Painted redstart”, the revision of 2 December 2026: no sentence speaks of either. Wikidata, item Q251316, as it stood on 1 December 2026: the status alone. Coues, 1903, vol. 1, pp. 343–344: nothing on either.",
+   "key_sha256": "ee1bc90d5eb66818aa7822a1c52bc8ab8dc6b823fec0075ec2c657bd0a085946",
+   "note": "No sentence, list or box row of the article speaks of a threat or a population trend; the box gives only \"Least Concern (IUCN 3.1)\". On these subjects Wikidata gives only P141, and the Coues passages say nothing of either."
+  },
+  {
+   "bird": "Myioborus pictus",
+   "fact": "note-1",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “N. to Arizona, New Mexico”, and the map does not draw it: a limit (“N. to”): the book says how far north the range reaches.",
+   "key_sha256": "f825a86f870f2ad3a6d22ae518ae9971181289b063d73954a17eaf7b4409e371",
+   "note": "\"N. to Arizona, New Mexico\" is a limit of the northward range. The map's listing puts it under \"Named in the book, not drawn\".",
+   "rests_on": [
+    "habitat1"
+   ]
+  },
+  {
+   "bird": "Myioborus pictus",
+   "fact": "note-2",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “doubtless also Texas”, and the map does not draw it: the book supposes it (“doubtless”) and does not say the bird was found there.",
+   "key_sha256": "97d19fa9896398fe17a30e4a8dd8ad7e00f3a76f61e3ee8519a8b7c82c165b3c",
+   "note": "\"doubtless also Texas\" is a supposition, not a record of the bird found there. The map lists it as not drawn for the book.",
+   "rests_on": [
+    "habitat1"
+   ]
+  },
+  {
+   "bird": "Myioborus pictus",
+   "fact": "note-3",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "Mexico and Arizona are filled from a book of 1903. New Mexico and Texas are filled whole for a sentence of Wikipedia’s that names only parts of them: the Mogollon Rim, the Madrean sky islands; in Texas, Big Bend National Park. Central America and Nicaragua, named in the lines below, are not drawn.",
+   "key_sha256": "598ddbd4397d0ae13d43de4fca1aa66909402154e3aca9084d53f1b55048acb5",
+   "note": "The map lists Mexico and Arizona from the book's \"Mountains of Mexico\" and \"common in summer in … Mts. of Arizona\". New Mexico and Texas rest on the Wikipedia sentence naming only the Madrean sky islands, the Mogollon Rim and Big Bend […], and the map's \"Lives\" list holds neither Central America nor Nicaragua.",
+   "rests_on": [
+    "habitat1",
+    "habitat1",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:lead/p1/s1",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s2"
+   ]
+  },
+  {
+   "bird": "Myioborus pictus",
+   "fact": "map-1",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Mexico” (a country of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “Mountains of Mexico”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "f2372e6c39ed177e9b198172301db1ad74ad83d928d34d589e6200db66dfc993",
+   "note": "\"Mountains of Mexico\" says the bird is found in Mexico. The book means only the mountains, a part, which the rule allows.",
+   "rests_on": [
+    "habitat1"
+   ]
+  },
+  {
+   "bird": "Myioborus pictus",
+   "fact": "map-2",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Arizona” (a state of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “common in summer in Santa Rita, Santa Catalina, and Huachuca Mts. of Arizona”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "35e57a60329e429a281a500fc54c01ff3cd8526458285ccf5bb13b5a6e839f6e",
+   "note": "\"common in summer in Santa Rita, Santa Catalina, and Huachuca Mts. of Arizona\" says the bird is found in Arizona. The book means only those ranges and only in summer, a part, which the rule allows under \"Lives\".",
+   "rests_on": [
+    "habitat1"
+   ]
+  },
+  {
+   "bird": "Myioborus pictus",
+   "fact": "map-3",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “New Mexico” is filled and listed under “Lives”, for these words of Wikipedia’s: “New Mexico”. The page fills it by this clause of its rule: the sentence names a part of the land; a part fills the land whole, as a book’s part does.",
+   "key_sha256": "ec3a5aaa2f2e09dcb7ee36327d44cf39a56fc055b4927db7c870f6d098fae17a",
+   "note": "\"ranging as far […]\" puts the bird's range into parts of New Mexico. The page's rule lets a part fill the land.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s1"
+   ]
+  },
+  {
+   "bird": "Myioborus pictus",
+   "fact": "map-4",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Texas” is filled and listed under “Lives”, for these words of Wikipedia’s: “Texas”. The page fills it by this clause of its rule: the sentence names a part of the land; a part fills the land whole, as a book’s part does.",
+   "key_sha256": "17f0ffb21ca5dced72acd865db62262c8200c8e501f33f35cb9ec59dd02c7979",
+   "note": "\"ranging as far […]\" puts the range into a part of Texas. The page's rule lets a part fill the land.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s1"
+   ]
+  },
+  {
+   "bird": "Myioborus pictus",
+   "fact": "label-1",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Black, red and white",
+   "key_sha256": "b6066040a9420c43e3cebfd1536fc91bd41e6f72f00b2e7cf6a36eef1cec1087",
+   "note": "Under the title, \"glossy black plumage […]\" and Coues's \"Lustrous black … carmine-red … white\" carry \"Black, red and white\". The title claims nothing more.",
+   "rests_on": [
+    "wp:Description/p2/s2",
+    "wp:lead/p1/s3",
+    "look",
+    "wp:Description/p2/s3",
+    "poor",
+    "wp:Description/p3/s1",
+    "wp:Description/p3/s2",
+    "young"
+   ]
+  },
+  {
+   "bird": "Myioborus pictus",
+   "fact": "label-2",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "How long, in a 1903 book",
+   "key_sha256": "1fb424a271b6a1eaaa3a501ea9febb03a38cefe232405db7c65acc582d887c3c",
+   "note": "The row stands over the figure from \"Length 5.00–5.50\" in Coues, Key to North American Birds, 1903, so a 1903 book is right. The label names only the source and what is measured.",
+   "rests_on": [
+    "len"
+   ]
+  },
+  {
+   "bird": "Myioborus pictus",
+   "fact": "label-3",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Habitat and food",
+   "key_sha256": "daf3fb57cf489b3a9972579c62ddc5b657560a8308ba59f09a481fa119af06ef",
+   "note": "Under the title are the habitat lines (\"mountainous areas\", \"open oak woodlands […]\", \"1,500–2,500 m\") and the food line (\"thought to be […]\"), so both habitat and food stand under it.",
+   "rests_on": [
+    "wp:lead/p1/s1",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s1"
+   ]
+  },
+  {
+   "bird": "Myioborus pictus",
+   "fact": "label-4",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "A 1903 book says:",
+   "key_sha256": "10375c9e3ce8e684c695b4dd55650eeb74786d2c8c7c4f88039823993c2f9760",
+   "note": "It introduces \"Eggs 3–4\" from Coues, Key to North American Birds, vol. 1, 1903, so the kind of source (a book) and the year 1903 are right.",
+   "rests_on": [
+    "eggs"
+   ]
+  },
+  {
+   "bird": "Myioborus pictus",
+   "fact": "label-5",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the game card, the nest is:",
+   "key_sha256": "19f3a8ba3a7a2b020a456259400214430df6aa798abd50db80fc9d96e3c66471",
+   "note": "The game card prints \"nest: ground\", and the label introduces exactly that.",
+   "rests_on": [
+    "card:nest"
+   ]
+  },
+  {
+   "bird": "Myioborus pictus",
+   "fact": "label-6",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its song",
+   "key_sha256": "af22cab0b4eb752ceac6e4e83e63fbb7ffd75a9be15a79b3dd60dd24a1a29aba",
+   "note": "Both lines under it are about singing (\"capable of singing […]\", \"bond by singing together\"), so the title claims nothing more.",
+   "rests_on": [
+    "wp:Voice/p1/s1",
+    "wp:lead/p1/s5",
+    "wp:Voice/p1/s1"
+   ]
+  },
+  {
+   "bird": "Myioborus pictus",
+   "fact": "high",
+   "kind": "fig",
+   "round": "602",
+   "verdict": "true",
+   "line": "How high up it is common, in Mexico and Central America: 1,500–2,500 m",
+   "key_sha256": "1882fadf48840f671a05ee507c9b1f7a9408f4ce7b4f3c06469f871e741dd6c7",
+   "note": "The sentence says 'common in open […]'. The number, unit, span and places match. The line leaves out the habitat, which is allowed.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s1"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,26 @@
+{
+ "bird": "Chenonetta jubata",
+ "files": {
+  "sections/wikipedia/Australian_wood_duck.html": {
+   "url": "https://en.wikipedia.org/wiki/Australian_wood_duck",
+   "fetched": "2026-12-07T14:19:58Z",
+   "bytes": 205979,
+   "sha256": "c0288c26b212cd31dd50f33589a17dcd7c8d36c1492a74445756a70c52e614d8",
+   "licence": "CC BY-SA 4.0"
+  },
+  "sections/wikidata/Q837402.json": {
+   "url": "https://www.wikidata.org/wiki/Special:EntityData/Q837402.json",
+   "fetched": "2026-12-05T03:03:55Z",
+   "bytes": 138719,
+   "sha256": "920b8c52c6b2360d5d439cda11725351c9fcf3774b51b2bfc48a4c4f272f1615",
+   "licence": "CC0 1.0"
+  },
+  "sections/wikidata/Q837402.html": {
+   "url": "https://www.wikidata.org/wiki/Q837402",
+   "fetched": "2026-12-07T14:20:03Z",
+   "bytes": 510052,
+   "sha256": "f516c69765c3acc3cdeb556d091a145afe91ed6f6b3de96f9f99141349090d7d",
+   "licence": "CC0 1.0"
+  }
+ }
+}

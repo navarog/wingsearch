@@ -1,0 +1,89 @@
+{
+ "about": "answers of the second reading, one per part (item id, then the number of the part), each with the words that were given",
+ "entries": {
+  "s-1": {
+   "same": true,
+   "note": "The mark after VIRIDIS touches the right edge of the cut-out; it looks like a full stop, but it is at the cut edge and so not fully clear. Second line (THE GREEN BEE-EATER.) is clear.",
+   "words": "MEROPS VIRIDIS. (THE GREEN BEE-EATER.)"
+  },
+  "habitat2-1": {
+   "same": true,
+   "words": "It is most abundant about open scrubby land near the sea-coast round the north of the island and along the south-east and eastern sea-boards."
+  },
+  "habitat3-1": {
+   "same": true,
+   "words": "In the Deccan and Khandala district it is common according to Mr. Fairbank, and the same is true as regards the north-west of India; for Mr. Adam records it as very plentiful about the Sambhur Lake, and Mr. Hume found it pretty common all the year round in Upper Sindh, though comparatively rare in Lower Sindh."
+  },
+  "range11-1": {
+   "same": true,
+   "words": "Westward of India it extends through Beluchistan and Persia to Northern Africa, and there is not uncommonly found in Egypt, Nubia, and Abyssinia."
+  },
+  "food1-1": {
+   "same": true,
+   "words": "Habits.—This is one of the most charmingly fearless little birds in Ceylon; unlike the last it is very terrestrial in its habits, perching all day on some little bush or low stick near the ground, and sallying out like a Flycatcher after its food, when it at once returns to its perch or sweeps off to another close by."
+  },
+  "habits3-1": {
+   "same": true,
+   "words": "It is generally found in pairs, or three or four in scattered company, which frequent roadsides and dry open ground of all description where they can find objects to take up their watch upon."
+  },
+  "habitat4-1": {
+   "same": true,
+   "words": "About Trincomalie, and, in fact, anywhere on the sea-coast of the eastern side of the island, it is very fond of the sandy scrubby wastes lining the sea-beach, and is so tame that it may be almost knocked down with a stick, so near an approach will it allow before taking wing."
+  },
+  "habits4-1": {
+   "same": true,
+   "note": "Long dash after 'goes on' as in the words.",
+   "words": "It roosts in little colonies, retiring early to rest and congregating in close company; it resorts usually to the same tree, round which much noisy preparation goes on—flying up and wheeling round, alighting on a neighbouring tree-top and then returning, after which the little flock will start out again from the branches and make another little detour, keeping up all the while a continuous clamour."
+  },
+  "food3-1": {
+   "same": true,
+   "words": "It usually preys on small flies or minute Coleoptera, avoiding large dragonflies and other giants of the insect kingdom, upon which the last species feasts and beats to death in the manner aforementioned."
+  },
+  "range12-1": {
+   "same": true,
+   "note": "'sand hills' is two words in the print, as in the words.",
+   "words": "Nidification.—This Bee-eater breeds in the sand hills at Hambantota and other similar localities in Ceylon."
+  },
+  "size9-1": {
+   "same": true,
+   "note": "Degree sign after 30 and the fraction 3½ are in the print.",
+   "words": "It cuts the hole, after the manner of the last species, with its bill, scraping away the loose earth with its little feet, and sometimes excavates to a depth of 5 feet, the passage increasing in width and often, according to Mr. Adam, declining at an angle of 30° from the entrance to the egg-cavity, which is about 3½ inches in width."
+  },
+  "nest5-1": {
+   "same": true,
+   "note": "'nesting-' stands at a line end before 'materials'; the hyphen of the words cannot be told from a line-end division here.",
+   "words": "No nesting-materials are used, the eggs, which vary from three or four (the usual number) to seven, being laid on the bare ground."
+  },
+  "size10-1": {
+   "same": true,
+   "note": "Raised points in 0·78 and 0·7.",
+   "words": "The average size of a large series is 0·78 by 0·7 inch."
+  },
+  "name9-1": {
+   "same": true,
+   "note": "Curly quotation marks in the print; spaces inside them differ in width only.",
+   "words": "The Common Indian Bee-eater (Jerdon); Flycatcher, Europeans in India and Ceylon; Hurrial, Patringa, Hind.; Bansputtee, lit. “ Bamboo-leaf,” Bengal; Chinna passeriki, Tel., lit. “Small green bird” (Jerd.); Mo-na-gyee, Arracan (Blyth)."
+  },
+  "name10-1": {
+   "same": true,
+   "words": "Kurumenne kurulla, Sinhalese; Kattalan kuruvi, Tamils in Ceylon."
+  },
+  "size11-1": {
+   "same": true,
+   "note": "All figures read with raised points.",
+   "words": "Adult male and female. Length 9·5 to 10·5 inches, according to length of tail; wing 3·6 to 3·8; tail 5·1, central feathers 2·0 to 2·3 longer than rest; tarsus 0·4; middle toe and claw 0·6; bill to gape 1·4 to 1·55."
+  },
+  "range13-1": {
+   "same": true,
+   "words": "Distribution.—The Green Bee-eater is a resident species and very numerous in all the dry parts of the low country."
+  },
+  "range14-1": {
+   "same": true,
+   "words": "This species is spread all over India, extending into Burmah, Tenasserim, Arrakan, and the Indo-Chinese countries."
+  },
+  "voice2-1": {
+   "same": true,
+   "words": "Its note is a sweet little chirrup, unlike the loud voice of the last species. It is either uttered when the bird is perched or when it is sailing along in pursuit of an insect, which it seizes with an audible snap of its bill."
+  }
+ }
+}

@@ -1,0 +1,26 @@
+{
+ "bird": "Haematopus palliatus",
+ "files": {
+  "sections/wikipedia/American_oystercatcher.html": {
+   "url": "https://en.wikipedia.org/wiki/American_oystercatcher",
+   "fetched": "2026-12-07T12:29:05Z",
+   "bytes": 179365,
+   "sha256": "dfcb3fa5051349e3b06c7c77906a7fc1600155171aa183c92dbdcc41cd729dc6",
+   "licence": "CC BY-SA 4.0"
+  },
+  "sections/wikidata/Q692644.json": {
+   "url": "https://www.wikidata.org/wiki/Special:EntityData/Q692644.json",
+   "fetched": "2026-12-05T02:35:28Z",
+   "bytes": 146283,
+   "sha256": "113bb6d9017af15a6b4006e084d011306ea74ed7fc17f05976482f1b12f05ca8",
+   "licence": "CC0 1.0"
+  },
+  "sections/wikidata/Q692644.html": {
+   "url": "https://www.wikidata.org/wiki/Q692644",
+   "fetched": "2026-12-07T12:29:21Z",
+   "bytes": 526053,
+   "sha256": "424a1d9474e334dc1edb27b37c6dc72fa635f834953c503355ca671b00a7c1c6",
+   "licence": "CC0 1.0"
+  }
+ }
+}

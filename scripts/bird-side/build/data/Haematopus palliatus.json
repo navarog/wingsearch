@@ -1,0 +1,572 @@
+{
+ "schema": "bird-side/1",
+ "scientific": "Haematopus palliatus",
+ "common": "American Oystercatcher",
+ "card": {
+  "id": 9,
+  "common": "American Oystercatcher",
+  "set": "core",
+  "points": 5.0,
+  "wingspan_cm": 81,
+  "egg_limit": 2.0,
+  "nest": "ground",
+  "habitats": [
+   "wetland"
+  ],
+  "food": {
+   "invertebrate": 2
+  },
+  "food_or": false,
+  "food_alt": false,
+  "continents": [
+   "North America",
+   "Central America",
+   "South America"
+  ],
+  "fact_line": "These birds feed not just on oysters and shellfish but also other invertebrates.",
+  "power": "Draw [card] equal to the number of players +1. Starting with you and proceeding clockwise, each player selects 1 of those cards and places it in their hand. You keep the extra card.",
+  "color": "white",
+  "predator": false,
+  "from": "the site’s repository (github.com/navarog/wingsearch), src/assets/data/master.json at commit a9ccdc7 of its master branch (4 Dec 2026, 18:32 UTC)"
+ },
+ "names": [],
+ "headings": [
+  {
+   "id": "s",
+   "volume": "coues1903-2",
+   "leaf": 268,
+   "page": "788",
+   "lines": [
+    [
+     268,
+     18
+    ],
+    [
+     268,
+     19
+    ]
+   ],
+   "parts": [
+    {
+     "leaf": 268,
+     "page": "788",
+     "text_layer": "H. pallia'tus. (Lat. p«Hmi«s, wearing the paZK«m, a cloak.) American Oyster-catcher. Mantled Oystee-catcher. Brown-backed Oyster-catcher.",
+     "text": "H. pallia'tus. (Lat. palliatus, wearing the pallium, a cloak.) American Oyster-catcher. Mantled Oyster-catcher. Brown-backed Oyster-catcher.",
+     "differences": [
+      {
+       "text_layer": "p«Hmi«s,",
+       "scan": "palliatus,"
+      },
+      {
+       "text_layer": "paZK«m,",
+       "scan": "pallium,"
+      },
+      {
+       "text_layer": "Oystee-catcher",
+       "scan": "Oyster-catcher"
+      }
+     ]
+    }
+   ],
+   "level": "species",
+   "speaks_of": "H. palliatus, of the genus Hæmatopus, “American Oyster-catcher”, “Mantled Oyster-catcher”, “Brown-backed Oyster-catcher”: the card's bird",
+   "scan": "https://archive.org/details/keytonorthameric02coue/page/n267/mode/1up",
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 3 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  }
+ ],
+ "items": [
+  {
+   "id": "size3",
+   "kind": "quotation",
+   "volume": "coues1903-2",
+   "leaf": 269,
+   "page": "789",
+   "lines": [
+    [
+     269,
+     6
+    ],
+    [
+     269,
+     8
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 269,
+     "page": "789",
+     "text_layer": "Bill 3 or 4 inches long, varying in shape with almost every specimen, with wear and tear under the rough usage to which it is subjected; ordinarily both mandibles truncated; often tlie lower, sometimes both, acute.",
+     "text": "Bill 3 or 4 inches long, varying in shape with almost every specimen, with wear and tear under the rough usage to which it is subjected; ordinarily both mandibles truncated; often the lower, sometimes both, acute.",
+     "differences": [
+      {
+       "text_layer": "tlie",
+       "scan": "the"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric02coue/page/n268/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric02coue/page/n268/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "habits1",
+   "kind": "quotation",
+   "volume": "coues1903-2",
+   "leaf": 269,
+   "page": "789",
+   "lines": [
+    [
+     269,
+     8
+    ],
+    [
+     269,
+     10
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 269,
+     "page": "789",
+     "text_layer": "Bills worn thinnest and most like a knife-blade toward the end are often bent sideways, as if i'vom habitual use of them in a particular direction.",
+     "text": "Bills worn thinnest and most like a knife-blade toward the end are often bent sideways, as if from habitual use of them in a particular direction.",
+     "differences": [
+      {
+       "text_layer": "i'vom",
+       "scan": "from"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric02coue/page/n268/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric02coue/page/n268/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "nest1",
+   "kind": "quotation",
+   "volume": "coues1903-2",
+   "leaf": 269,
+   "page": "789",
+   "lines": [
+    [
+     269,
+     13
+    ],
+    [
+     269,
+     14
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 269,
+     "page": "789",
+     "text_layer": "Eggs 2 or 3, not known to be ever 4, buff of varying shade, spotted irregularly with blackish, dark brown, and neutral tints; size about 2.20 X l-o5.",
+     "text": "Eggs 2 or 3, not known to be ever 4, buff of varying shade, spotted irregularly with blackish, dark brown, and neutral tints; size about 2.20 × 1.55.",
+     "differences": [
+      {
+       "text_layer": "2.20 X l-o5.",
+       "scan": "2.20 × 1.55."
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric02coue/page/n268/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric02coue/page/n268/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "range1",
+   "kind": "quotation",
+   "volume": "coues1903-2",
+   "leaf": 269,
+   "page": "789",
+   "lines": [
+    [
+     269,
+     14
+    ],
+    [
+     269,
+     15
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 269,
+     "page": "789",
+     "text_layer": "North, Central, and Soutli America, almost entirely coastwise, and chiefly along Atlantic side but also on Pacific to Mexico.",
+     "text": "North, Central, and South America, almost entirely coastwise, and chiefly along Atlantic side but also on Pacific to Mexico.",
+     "differences": [
+      {
+       "text_layer": "Soutli",
+       "scan": "South"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric02coue/page/n268/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric02coue/page/n268/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "nest2",
+   "kind": "quotation",
+   "volume": "coues1903-2",
+   "leaf": 269,
+   "page": "789",
+   "lines": [
+    [
+     269,
+     15
+    ],
+    [
+     269,
+     17
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 269,
+     "page": "789",
+     "text_layer": "Migratory all along, wintering southerly, N. regularly only to the Middle States, casually to Mass. and Maine, breeding in abundanct; but irregularly at different points.",
+     "text": "Migratory all along, wintering southerly, N. regularly only to the Middle States, casually to Mass. and Maine, breeding in abundance but irregularly at different points.",
+     "differences": [
+      {
+       "text_layer": "abundanct;",
+       "scan": "abundance"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric02coue/page/n268/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric02coue/page/n268/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "nest3",
+   "kind": "quotation",
+   "volume": "coues1903-2",
+   "leaf": 269,
+   "page": "789",
+   "lines": [
+    [
+     269,
+     17
+    ],
+    [
+     269,
+     18
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 269,
+     "page": "789",
+     "text_layer": "There are wellknown breeding resorts along the S. Atlantic coast.",
+     "text": "There are well-known breeding resorts along the S. Atlantic coast.",
+     "differences": [
+      {
+       "text_layer": "wellknown",
+       "scan": "well-known"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric02coue/page/n268/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric02coue/page/n268/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "plumage1",
+   "kind": "quotation",
+   "volume": "coues1903-2",
+   "leaf": 268,
+   "page": "788",
+   "lines": [
+    [
+     268,
+     19
+    ],
+    [
+     268,
+     20
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 268,
+     "page": "788",
+     "text_layer": "Adult $ 9: Bill vermilion or coral-red, changing to yellow at end.",
+     "text": "Adult ♂ ♀: Bill vermilion or coral-red, changing to yellow at end.",
+     "differences": [
+      {
+       "text_layer": "Adult $ 9:",
+       "scan": "Adult ♂ ♀:"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric02coue/page/n267/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric02coue/page/n267/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "plumage2",
+   "kind": "quotation",
+   "volume": "coues1903-2",
+   "leaf": 268,
+   "page": "788",
+   "lines": [
+    [
+     268,
+     21
+    ],
+    [
+     268,
+     23
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 268,
+     "page": "788",
+     "text_layer": "Whole head and neck all around glossyblack, frequently overcast with an ashy or glaucous shade. Back and wing-coverts smokybrown — the contrast witli head and neck decided.",
+     "text": "Whole head and neck all around glossy-black, frequently overcast with an ashy or glaucous shade. Back and wing-coverts smoky-brown — the contrast with head and neck decided.",
+     "differences": [
+      {
+       "text_layer": "glossyblack",
+       "scan": "glossy-black"
+      },
+      {
+       "text_layer": "smokybrown",
+       "scan": "smoky-brown"
+      },
+      {
+       "text_layer": "witli",
+       "scan": "with"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric02coue/page/n267/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric02coue/page/n267/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 3 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "size4",
+   "kind": "quotation",
+   "volume": "coues1903-2",
+   "leaf": 269,
+   "page": "789",
+   "lines": [
+    [
+     269,
+     4
+    ],
+    [
+     269,
+     5
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 269,
+     "page": "789",
+     "text_layer": "Length 17. UO- 21.00; extent 30.00-36.00",
+     "text": "Length 17.00–21.00; extent 30.00–36.00",
+     "differences": [
+      {
+       "text_layer": "17. UO- 21.00",
+       "scan": "17.00–21.00"
+      },
+      {
+       "text_layer": "30.00-36.00",
+       "scan": "30.00–36.00"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric02coue/page/n268/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric02coue/page/n268/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": true
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 2 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  }
+ ],
+ "page": {
+  "new_layout": {
+   "all": {
+    "items": [
+     "size3",
+     "habits1",
+     "nest1",
+     "range1",
+     "nest2",
+     "nest3",
+     "plumage1",
+     "plumage2",
+     "size4"
+    ]
+   }
+  }
+ },
+ "left_out": [],
+ "dropped": [
+  {
+   "item": "size1",
+   "leaf": 268,
+   "parts": [
+    "Feet pale purplish flesh-color, drying dingy yellowish."
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "habitat1",
+   "leaf": 268,
+   "parts": [
+    [
+     "Rump and central",
+     "coverts white."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "size2",
+   "leaf": 269,
+   "parts": [
+    [
+     "UO- 21.00; extent",
+     "uud(!r 2.00."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "name1",
+   "leaf": 268,
+   "parts": [
+    [
+     "Mantled Oystee-catcher.",
+     "Brown-backed Oyster-catcher."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  }
+ ],
+ "uses": [
+  "size3",
+  "habits1",
+  "nest1",
+  "range1",
+  "nest2",
+  "nest3",
+  "plumage1",
+  "plumage2",
+  "size4"
+ ]
+}

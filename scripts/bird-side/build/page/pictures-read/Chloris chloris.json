@@ -1,0 +1,25 @@
+{
+ "bird": "Chloris chloris",
+ "readings": [
+  {
+   "figure": "saunders1899-leaf331",
+   "kind": "alt",
+   "text": "An old black-and-white engraving of one bird seen from above, showing its back, as it leans forward on a dark clump of leaves with its head lower than its tail. It has a short, thick bill, and its dark wing and tail feathers are marked with pale streaks; faint plants are sketched behind it.",
+   "agrees": true,
+   "remark": "The figure is a black-and-white wood engraving of a single finch-like bird seen from above and behind, its back toward the viewer, the body tilted down to the lower right so that the head with its short, thick, conical bill is well below the tail at the upper left. It sits on a dark clump of fine foliage, with lightly sketched plants behind, and the dark wing tips and dark tail tip carry pale stripes along the feather edges, as the line says. Left out, and worth hearing for a visitor who cannot see it: both wings are held a little away from the body and drooped, the tail tip looks notched, there is a dark patch between the eye and the bill, the feet are hidden, and the dark foliage looks like evergreen sprays; the figure has no frame and no lettering.",
+   "reader": "a second reader in a fresh context, who saw the picture as the page shows it, the page of the book around it, the top of that page, its quarters enlarged, and these words; nothing else of the work",
+   "on": "2026-12-07",
+   "round": "701"
+  },
+  {
+   "figure": "saunders1899-leaf331",
+   "kind": "credit",
+   "text": "From Saunders, 1899, p. 169, in the upper part of the page. No maker’s name was read on the picture.",
+   "agrees": true,
+   "remark": "The page number printed at the top right of the page is 169, beside the running head FRINGILLINAE, and the figure fills the upper half of the page above the heading THE GREENFINCH, so the page number and the place on the page are right. I searched all four quarters and the whole figure and read no name, initials or monogram; the only letter-like squiggles, at the top left, are outlines of sketched leaves, and faint marks under the lower left corner are too weak to be read as lettering. The author Saunders and the year 1899 are not printed anywhere on these pictures and cannot be checked here.",
+   "reader": "a second reader in a fresh context, who saw the picture as the page shows it, the page of the book around it, the top of that page, its quarters enlarged, and these words; nothing else of the work",
+   "on": "2026-12-07",
+   "round": "701"
+  }
+ ]
+}

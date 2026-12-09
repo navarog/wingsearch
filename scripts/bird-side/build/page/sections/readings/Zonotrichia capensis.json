@@ -1,0 +1,1111 @@
+{
+ "about": "A second reader’s verdict on every line, note, title and name of a page in sections. Each reading is held to the very words read: “key_sha256” is the SHA-256 of the line, then “ ⟵ ”, then the words it rests on joined by “ ¦ ” (sections.reading_key); the generator makes those words anew from the pinned sources and looks the hash up. “rests_on” names where those words stand. The grounds themselves are not kept (they may be sentences of Wikipedia’s); a reader’s note is kept with any row of five words or more of such a sentence cut short. Written by tools/sections_readings.py.",
+ "readings": [
+  {
+   "bird": "Zonotrichia capensis",
+   "fact": "lead1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its song is not the same everywhere: it varies a great deal from place to place. People have studied its many calls and songs intensely since the 1970s.",
+   "key_sha256": "9060dbd3573da3b486631284c8b9047a47bd97518a2823960382135f4f58e595",
+   "note": "\"extensive geographical variation […]\" and \"diverse vocalizations, which […]\" carry the line.",
+   "rests_on": [
+    "wp:Vocalizations/p1/s1",
+    "wp:lead/p1/s2"
+   ]
+  },
+  {
+   "bird": "Zonotrichia capensis",
+   "fact": "song1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Among Argentina’s subtropical and temperate birds a song typically has two parts: first a “theme”, two to four whistles of pure tone, then a trill, the same sound or nearly so repeated several to many times.",
+   "key_sha256": "183ab0118a254df5b54e0e3cb3b6463d9c1d7e6bd25d3f1030f1083b11c26ef7",
+   "note": "\"For subtropical/temperate […]\" carries the line, and the hedge \"typically\" is kept.",
+   "rests_on": [
+    "wp:Vocalizations/p2/s1"
+   ]
+  },
+  {
+   "bird": "Zonotrichia capensis",
+   "fact": "song1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A book of 1888–89 heard “a chipping prelude and four long notes, three uttered in a clear thin voice, the last a trill”.",
+   "key_sha256": "a136310f81b510c10b2430a92b038cdbb30205bd3bf8737385074997b0bbfac9",
+   "note": "The quotation matches the 1888–89 Argentine Ornithology, a book, p. 58, word for word.",
+   "rests_on": [
+    "voice1"
+   ]
+  },
+  {
+   "bird": "Zonotrichia capensis",
+   "fact": "th2",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Two-note themes: 27.6%",
+   "key_sha256": "ab86111b06f1df5af6629a72c109ba30f78e9a6a94bd585188a83a8648143803",
+   "note": "\"2-note – 27.6%\" in the sample of 1764 individuals.",
+   "rests_on": [
+    "wp:Vocalizations/p3/s2"
+   ]
+  },
+  {
+   "bird": "Zonotrichia capensis",
+   "fact": "th3",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Three-note themes: 58%",
+   "key_sha256": "1696072d26a4899701094e222b1348319427dca3a55fc84a4a2556882f28a307",
+   "note": "\"3-note – 58%\" in the sample of 1764 individuals.",
+   "rests_on": [
+    "wp:Vocalizations/p3/s2"
+   ]
+  },
+  {
+   "bird": "Zonotrichia capensis",
+   "fact": "th4",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Four-note themes: 13%",
+   "key_sha256": "a4b8e276c1b913e3dffe3f484e7a2132bfd75aad09f0661e103ca9d63786297b",
+   "note": "\"4-note – 13%\" in the sample of 1764 individuals.",
+   "rests_on": [
+    "wp:Vocalizations/p3/s2"
+   ]
+  },
+  {
+   "bird": "Zonotrichia capensis",
+   "fact": "lead3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Dialects go very closely with the kind of country. In general the trill is rapid in open grassland and has long gaps in woodland and forest.",
+   "key_sha256": "8d6404a9bf8165f8c7a01a789b71e88e3f641a8d46cefcb57d3bc876265b8920",
+   "note": "\"song variation was […]\" carries the first sentence. \"in general, the […] … in woodlands and forests\" carries the second, and \"in general\" is kept.",
+   "rests_on": [
+    "wp:Vocal_dialects/p1/s4",
+    "wp:Vocal_dialects/p1/s5"
+   ]
+  },
+  {
+   "bird": "Zonotrichia capensis",
+   "fact": "lead3b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A book of 1888–89 noted that the song “varies greatly in different districts”; in Bahia Blanca it was without the long trill at the end.",
+   "key_sha256": "3fb9eff4d1980036561f85829b73cb0b210dd9e595b64d4736dd516bde90c167",
+   "note": "\"The song varies greatly in different districts; thus, in Bahia Blanca it is without the long trill at the end\" is from the 1888–89 book, p. 59.",
+   "rests_on": [
+    "voice4"
+   ]
+  },
+  {
+   "bird": "Zonotrichia capensis",
+   "fact": "len",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "How long: 13.5–15 cm",
+   "key_sha256": "b21f05f71bd3011324914fb5df0fbba31bdaa78bf8cfb6ae9e93840474cfb3d3",
+   "note": "\"is 13.5–15 cm … long\".",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Zonotrichia capensis",
+   "fact": "weight",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "How heavy: 20–25 g",
+   "key_sha256": "768c9b3c8436ff82924220a35e1e8876babe3d0ee485f71f00f55605ab400175",
+   "note": "\"weighs 20–25 g\".",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Zonotrichia capensis",
+   "fact": "look1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A grown bird has a grey head. Broad black stripes run along the sides of its crown; thinner stripes cross the eye and run below the cheeks. Its bill is grey and stubby.",
+   "key_sha256": "b997743c373f23a122787d1aabdde1c18b72fa5d83f6f270f1419ec0f6080a31",
+   "note": "Matches \"stubby grey bill […].\"",
+   "rests_on": [
+    "wp:Description/p1/s2"
+   ]
+  },
+  {
+   "bird": "Zonotrichia capensis",
+   "fact": "look2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its nape and the sides of its breast are rufous. A book of 1888–89 calls the colour chestnut: a narrow ring round the neck that widens to a large patch on the sides of the chest.",
+   "key_sha256": "24c7aa1a0a8c1898cb26c6d62a9beba817142717950dce0c8495446e0374ac38",
+   "note": "\"The nape and […]\" carries the first sentence. The 1888–89 book says \"a narrow chestnut ring round the neck, widening to a large patch on the sides of the chest\".",
+   "rests_on": [
+    "wp:Description/p1/s3",
+    "size1"
+   ]
+  },
+  {
+   "bird": "Zonotrichia capensis",
+   "fact": "look3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Young birds have no rufous collar. Their head pattern is duller and blurred, with brown stripes, and their underparts are streaked.",
+   "key_sha256": "521fd4f543e0c4883add7128d80dd2de979d57ab22e17bab60140764bbbd515a",
+   "note": "\"They lack the […]\" and \"a duller, indistinct […]\" carry the line; \"blurred\" is a fair plain word for \"indistinct\".",
+   "rests_on": [
+    "wp:Description/p2/s1",
+    "wp:Description/p2/s2"
+   ]
+  },
+  {
+   "bird": "Zonotrichia capensis",
+   "fact": "hab1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "You can see it in nearly every kind of open or half-open country, such as farmland, parks and gardens, grassland and scrubby regrowth.",
+   "key_sha256": "1bedb124c7598a590c0a4abd61fbf6e072a19be0ae347e9d0013742a3c44c4ef",
+   "note": "\"Virtually any open […]\" matches; leaving out cerrado is no fault.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s2"
+   ]
+  },
+  {
+   "bird": "Zonotrichia capensis",
+   "fact": "hab1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It copes well with towns and suburbs, and is often found near people.",
+   "key_sha256": "6c3fdb42ecdd948523a73cb7a2d3370db361c11af99fc1fe7b784d7bb5a7b8ae",
+   "note": "\"It copes well […]\" and \"found in a […]\" carry the line, hedge kept.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s3",
+    "wp:lead/p1/s1"
+   ]
+  },
+  {
+   "bird": "Zonotrichia capensis",
+   "fact": "hab2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A book of 1888–89 rarely saw it on the treeless desert pampas, “but wherever man builds a house and plants a tree there it comes to keep him company”.",
+   "key_sha256": "9db327cdc9f3757fd24a841ef103c3e03f91a50dca3b2e6a7bbf7f44a69f73e8",
+   "note": "The book (1888–89) says \"On the treeless desert pampas the Chingolo is rarely seen, but wherever man builds a house and plants a tree there it comes to keep him company\". The line casts this as the book's own sighting, but the sense is the same.",
+   "rests_on": [
+    "habitat2"
+   ]
+  },
+  {
+   "bird": "Zonotrichia capensis",
+   "fact": "elev",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Height above the sea, in the north and west of its range: usually 600–4,000 m",
+   "key_sha256": "fa69e68f94c0f3ac0eaa2bc4eff756f007b692a8ef0c2f9350808069dbb72a29",
+   "note": "\"In the northern […]\": the number, unit and span match, and \"usually\" keeps the hedge.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s1"
+   ]
+  },
+  {
+   "bird": "Zonotrichia capensis",
+   "fact": "hab3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In the south and east of its range it is commonly found lower, down to near the level of the sea.",
+   "key_sha256": "2404c31ff78c2bd6fdc1828ddd4a39e944c1ef685b0de680f8e5a63ac8ff85e0",
+   "note": "\"In the southern […]\" matches the line.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s1"
+   ]
+  },
+  {
+   "bird": "Zonotrichia capensis",
+   "fact": "food1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It feeds on the ground. Spiders and insects are on its list, with seeds and grain that has fallen.",
+   "key_sha256": "dde7dd2e6e810346ca434d87c8414dcd08ef769160dafa6c47facf1a1d83dfd7",
+   "note": "\"Feeds on the […]\" matches the line.",
+   "rests_on": [
+    "wp:Diet/p1/s1"
+   ]
+  },
+  {
+   "bird": "Zonotrichia capensis",
+   "fact": "flock1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A book of 1888–89: where food draws them, or a hedge gives shelter on a cold windy day, thousands are often seen gathered in one place.",
+   "key_sha256": "1042ce943276d18f49c8d8d9f24b5446b8103baeef81ab19bae2105377a2e15d",
+   "note": "The book (1888–89) says \"where food attracts them, or the shelter of a hedge on a cold windy day, thousands are frequently seen congregated in one place\"; \"often\" keeps \"frequently\".",
+   "rests_on": [
+    "food1"
+   ]
+  },
+  {
+   "bird": "Zonotrichia capensis",
+   "fact": "clutch",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Eggs in a clutch: 2–3 eggs",
+   "key_sha256": "ce07bbf368f0f93ef73c6c797026a821fca36359347103cb022ca84a05d6e8d2",
+   "note": "\"The female lays […] ... eggs\" gives 2–3 eggs in a clutch.",
+   "rests_on": [
+    "wp:Breeding/p2/s1"
+   ]
+  },
+  {
+   "bird": "Zonotrichia capensis",
+   "fact": "incub",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Days the eggs are sat on: 12–14 days",
+   "key_sha256": "a0b5ea6f2be155019c38c5d0cb823b46f70cca7e609ff517bebefdd26b6761b6",
+   "note": "\"They are incubated […]\" matches the figure and its name.",
+   "rests_on": [
+    "wp:Breeding/p2/s3"
+   ]
+  },
+  {
+   "bird": "Zonotrichia capensis",
+   "fact": "egg-w",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "One egg: 2.6–2.8 g",
+   "key_sha256": "c099834195d790f578e62e5a3cdf9c6805e572402ad9956046aee67aaac62962",
+   "note": "The sentence reads \"approximately 19–21 mm ... by 15–16 mm ... and weigh 2.6 […] ... each\". The \"approximately\" may cover the weight too, and the line drops it.",
+   "rests_on": [
+    "wp:Breeding/p2/s2"
+   ]
+  },
+  {
+   "bird": "Zonotrichia capensis",
+   "fact": "nest1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its nest is an open cup, made of plant material and lined with fine grass. It is built in matted plants at ground level, low down in a bush or tree, or in a niche of a wall: usually less than half a metre up, perhaps 2 metres at most.",
+   "key_sha256": "376b9d6053f6d55320517cb6e94de864623d0be1763ab3179954f0c44b7d05ab",
+   "note": "This follows \"open cup nest ... plant material lined […]\" and \"matted vegetation on […]\".",
+   "rests_on": [
+    "wp:Breeding/p1/s4",
+    "wp:Breeding/p1/s5"
+   ]
+  },
+  {
+   "bird": "Zonotrichia capensis",
+   "fact": "nest1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A book of 1888–89 found it sunk in the soil under a thistle or a tuft of grass, its top level with the ground, and mostly made and lined with horse-hair.",
+   "key_sha256": "a2387d4e07413b7f8fa2ca7c108e7a89430db3f608e5c9e737e94e7a7dd42381",
+   "note": "Sclater and Hudson's Argentine Ornithology (1888–89) says \"under a thistle or tuft of grass, in a depression in the soil ... top of the nest ... on a level with the surface\" and \"mostly made and lined with horse-hair\".",
+   "rests_on": [
+    "nest1",
+    "nest2"
+   ]
+  },
+  {
+   "bird": "Zonotrichia capensis",
+   "fact": "eggs1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The eggs are pale greenish-blue, blotched with reddish-brown. The female sits on them; about two-thirds of her daytime goes to brooding or to other work at the nest.",
+   "key_sha256": "90e7844063b49c447411c6386bb8b3d62826b123da67e459a142cf914436ef58",
+   "note": "This follows \"pale greenish-blue […]\" and \"incubated by the female ... about two-thirds […]\".",
+   "rests_on": [
+    "wp:Breeding/p2/s1",
+    "wp:Breeding/p2/s3"
+   ]
+  },
+  {
+   "bird": "Zonotrichia capensis",
+   "fact": "sing1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The male’s singing perch is a low one: typically some raised spot where there is one, a big rock or a bush for example. A bird has favourite singing points and uses them again and again.",
+   "key_sha256": "dbd5ef81b7a8233a59450aea8e45a5a44d19bd411b5a5613eabdb290f46eab2e",
+   "note": "This follows \"given from a […]\" and \"favourite singing points […]\". The line only leaves things out.",
+   "rests_on": [
+    "wp:Vocalizations/p1/s2",
+    "wp:Vocalizations/p5/s4",
+    "wp:Vocalizations/p5/s5"
+   ]
+  },
+  {
+   "bird": "Zonotrichia capensis",
+   "fact": "sing1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Females, it seems, do not sing; but this is not known for sure.",
+   "key_sha256": "66dcbb76eaf276f58d2f9da0387cfffd051425f1fca5a2e5e8b037306200c629",
+   "note": "\"Females apparently do […]\" keeps its hedge in the line.",
+   "rests_on": [
+    "wp:Variation/p2/s1"
+   ]
+  },
+  {
+   "bird": "Zonotrichia capensis",
+   "fact": "time1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Birds have been found singing for as long as 30 minutes in one go, but usually for 2–5 minutes. The rate is regular: usually 10–12 songs a minute.",
+   "key_sha256": "06ecb57fc8655e48590b479a5c9a950b51e39f9e2e44d6461af11c1b7eac7d89",
+   "note": "This follows \"up to 30 […]\" and \"Singing-rate is […]\". The hedges are kept.",
+   "rests_on": [
+    "wp:Vocalizations/p5/s1",
+    "wp:Vocalizations/p5/s3"
+   ]
+  },
+  {
+   "bird": "Zonotrichia capensis",
+   "fact": "night1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Singing at night has been recorded, but it is rare and cannot be foreseen.",
+   "key_sha256": "717f7175cebf395aadd4581507e42bf9e0f0c0f52861c6634803b00fb9fe0ec7",
+   "note": "\"Night singing is […]\" matches the line.",
+   "rests_on": [
+    "wp:Vocalizations/p5/s7"
+   ]
+  },
+  {
+   "bird": "Zonotrichia capensis",
+   "fact": "night1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A book of 1888–89 says they sing frequently at night, when “their little melody sounds strangely sweet and expressive”.",
+   "key_sha256": "cacaeacd4040f95ca0260b28a1dfea4bce99993d25c5f0446fdf79a2be7c2579",
+   "note": "The book (Sclater and Hudson, Argentine Ornithology, 1888–89) says \"They also sing frequently at night, and in that dark silent time their little melody sounds strangely sweet and expressive\". The quote is exact, and the kind of source and the year match.",
+   "rests_on": [
+    "voice3"
+   ]
+  },
+  {
+   "bird": "Zonotrichia capensis",
+   "fact": "which",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "For Central America the map fills the seven lands from Guatemala and Belize to Panama, and not Mexico. South America is filled whole, though the book speaks of “a large portion” of that continent. “About this map” lists the places the book names that are not drawn.",
+   "key_sha256": "28bc5897647e4144a2af38596bfa20a9b546b3e8c413bc8f28f600860fd9eba5",
+   "note": "The legend fills Belize, Guatemala, Honduras, El Salvador, Nicaragua, Costa Rica, Panama and South America, and not Mexico. The book's words are \"a large portion of the South-American continent\", and the map's text lists what is \"Named in the book, not drawn\". The heading \"About this map\" is not itself shown in the grounds, but the list it points to is.",
+   "rests_on": [
+    "range1",
+    "habits1"
+   ]
+  },
+  {
+   "bird": "Zonotrichia capensis",
+   "fact": "rng1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its range runs from Mexico’s extreme south-east all the way down to Tierra del Fuego. It also lives on Hispaniola, an island of the Caribbean.",
+   "key_sha256": "316637b7025bc0ae654207a1f61564f869db0e0e6d07bee07605366a2239f34c",
+   "note": "The grounds say \"from the extreme […]\".",
+   "rests_on": [
+    "wp:lead/p1/s1"
+   ]
+  },
+  {
+   "bird": "Zonotrichia capensis",
+   "fact": "rng1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It is missing from the parts of the Amazon Basin that are densely forested, and on the Guiana Shield it is scarce.",
+   "key_sha256": "03a578f94d65bc7a1a50e97dea7bbcb7fb450d105477e3ed9ea859bfd1928862",
+   "note": "The grounds say \"absent from the […]\" and \"also scarce on […]\".",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s3",
+    "wp:Distribution_and_habitat/p2/s1"
+   ]
+  },
+  {
+   "bird": "Zonotrichia capensis",
+   "fact": "rng2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It was probably more widespread in the Caribbean in the much cooler last ice age. Once warming began, it was left stranded on Hispaniola’s highest mountains, the highest of the Caribbean.",
+   "key_sha256": "521eab60eab8a74a84e935b58e35d052303c5cbe85e861fa478cd5120031d5fb",
+   "note": "The hedge \"likely more widespread\" is kept as \"probably\". \"Left marooned in […]\" is rendered faithfully.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p3/s1"
+   ]
+  },
+  {
+   "bird": "Zonotrichia capensis",
+   "fact": "rng2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The bird is known on Aruba as well, and on some other Caribbean islands.",
+   "key_sha256": "fd07aa3ffe1b03c0eac22c52b58e9f9934256876ca057ff15b1f00f29902c16d",
+   "note": "The grounds say \"it is also […]\".",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p3/s3"
+   ]
+  },
+  {
+   "bird": "Zonotrichia capensis",
+   "fact": "con1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It is common all through its large range. It is tame, too, and lets people come close.",
+   "key_sha256": "a0ab962adf8e22500076fc72926635644aab38be18f598d3191eca78b2a19993",
+   "note": "The grounds say \"Tame and approachable […]\".",
+   "rests_on": [
+    "wp:Diet/p1/s4"
+   ]
+  },
+  {
+   "bird": "Zonotrichia capensis",
+   "fact": "con2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Breeding very often fails while the eggs are being sat on, because of predators.",
+   "key_sha256": "d89faa6ed14c76cd4535b1eada85846870a34c15333aaac66ce28dd29555e201",
+   "note": "The grounds say \"breeding failure due […]\".",
+   "rests_on": [
+    "wp:Breeding/p2/s6"
+   ]
+  },
+  {
+   "bird": "Zonotrichia capensis",
+   "fact": "ff1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It has been seen picking termites out of spiders’ webs.",
+   "key_sha256": "11d6350bd1facdfaa9827aba143883f39cc4f883cb14408bdc6af237cb9e4db8",
+   "note": "The grounds say \"has been observed […]\".",
+   "rests_on": [
+    "wp:Diet/p1/s2"
+   ]
+  },
+  {
+   "bird": "Zonotrichia capensis",
+   "fact": "ff2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In the best-studied birds, of north-west Argentina, the great majority sing one single song. The evidence is good that a bird keeps it unchanged from year to year, at least once it has bred for the first time.",
+   "key_sha256": "fff2bcebae49843f46c29a8907364bfe0af54e839139e4c432e9f29ecf05e6a9",
+   "note": "The grounds say \"In the best […]\" and \"good evidence that […]\".",
+   "rests_on": [
+    "wp:Variation/p3/s1",
+    "wp:Variation/p3/s2"
+   ]
+  },
+  {
+   "bird": "Zonotrichia capensis",
+   "fact": "ff2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In tropical Ecuador the evidence points another way: one bird may have as many as seven different kinds of song.",
+   "key_sha256": "e1e9c20f3fe6fd0c6c6ddfd120db98487511d35b7a9d4724c5634210eb7c7412",
+   "note": "\"However, there is […]\" carries the contrast, the place, the single bird and the \"up to seven\" hedge.",
+   "rests_on": [
+    "wp:Variation/p3/s3"
+   ]
+  },
+  {
+   "bird": "Zonotrichia capensis",
+   "fact": "ff3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It has no salt gland, so its kidneys alone must deal with the salt it takes in. When it takes in more, its kidneys and heart can gain up to 20% in mass.",
+   "key_sha256": "477527fe90aac5c674b5040eb4d329e8cb259f99b6c456345302c0740312898b",
+   "note": "\"relies entirely on […]\" and \"the mass of […]%\" carry the line; the \"so\" only joins what the grounds set side by side.",
+   "rests_on": [
+    "wp:Osmoregulation/ionoregulation/p1/s1",
+    "wp:Osmoregulation/ionoregulation/p1/s2",
+    "wp:Osmoregulation/ionoregulation/p1/s4"
+   ]
+  },
+  {
+   "bird": "Zonotrichia capensis",
+   "fact": "nam2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It is also called the Andean sparrow. Its local names include tico-tico and mariquinha in Portuguese; in Chile it is the chincol, in Costa Rica comemaíz, “corn eater”, and in the Dominican Republic Cigua de Constanza.",
+   "key_sha256": "aadb45565cbcb76d7840bbc2a1b0dfa557a3825729dc710043762cc3f67c8e5c",
+   "note": "\"or Andean sparrow\", \"Portuguese tico-tico […]\" match; the line only leaves names out.",
+   "rests_on": [
+    "wp:lead/p1/s1",
+    "wp:lead/p1/s3"
+   ]
+  },
+  {
+   "bird": "Zonotrichia capensis",
+   "fact": "nam3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In Colombia its Spanish name is copetón, “tufted”. A book of 1888–89 gives the bird a crest, which it lowers and raises “at all angles to express the various feelings affecting its busy little mind”.",
+   "key_sha256": "1cc3e989be935cd841307fcbbc8fddcb23015a94083f1bc1c8347505fc765a6c",
+   "note": "\"the Spanish copetón […]\" matches; the 1888–89 book has \"a crest, which it lowers and elevates at all angles to express the various feelings affecting its busy little mind\", quoted rightly.",
+   "rests_on": [
+    "wp:lead/p1/s3",
+    "habitat1"
+   ]
+  },
+  {
+   "bird": "Zonotrichia capensis",
+   "fact": "nam4",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A book of 1888–89 heads its account “Zonotrichia pileata” and gives the English name Chingolo Song-Sparrow.",
+   "key_sha256": "70966c85e61c6735e52c6975c5f596848e5d7cfa580e2335cf30c4cbf9412320",
+   "note": "The heading \"ZONOTRICHIA PILEATA (Bodd.). (CHINGOLO SONG-SPARROW.)\" in the 1888–89 book matches.",
+   "rests_on": [
+    "H:s"
+   ]
+  },
+  {
+   "bird": "Zonotrichia capensis",
+   "fact": "note-1",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "Counted in 1,764 birds: the whistled notes in a song’s theme. A few birds had one, five or seven.",
+   "key_sha256": "8d14e23943c6d093475621023ab9803058210271bebdb50ea2acc12f0b67d2b3",
+   "note": "\"from a sample […]\" with \"1-note themes – 0.5%… 5-note – 0.8 […]%\" carries \"a few birds had one, five or seven\".",
+   "rests_on": [
+    "wp:Vocalizations/p3/s2",
+    "wp:Vocalizations/p3/s2",
+    "wp:Vocalizations/p3/s2"
+   ]
+  },
+  {
+   "bird": "Zonotrichia capensis",
+   "fact": "note-2",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "A beetle stands for “insects”.",
+   "key_sha256": "d9a7d367389c372d2e231da149299b929398ad03d550ac1440ec35216dc292ea",
+   "note": "The picture under \"insects\" is \"a scarab beetle\", judged a \"stand-in\" for the word \"insects\" in \"seeds, fallen grain […]\".",
+   "rests_on": [
+    "wp:Diet/p1/s1",
+    "wp:Diet/p1/s1"
+   ]
+  },
+  {
+   "bird": "Zonotrichia capensis",
+   "fact": "note-3",
+   "kind": "note",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "The book names “about Buenos Ayres”, and the map does not draw it: a city of Argentina and the country round it; no area of the map’s set has that name, and it lies inside the South America that is filled.",
+   "key_sha256": "ff1f8edbc773be4b3597bcc662f56d808be52986aec7fa0824f5785fa6c979eb",
+   "note": "The book says only \"about Buenos Ayres it literally swarms\". The map's set of names and its filled South America are not among the grounds, so \"no area of the map's set has that name\" cannot be checked.",
+   "rests_on": [
+    "habitat2"
+   ]
+  },
+  {
+   "bird": "Zonotrichia capensis",
+   "fact": "note-4",
+   "kind": "note",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "The book names “in Bahia Blanca”, and the map does not draw it: a town of Argentina, named for the song heard there; no area of the map’s set has the town’s name (the set’s Bahia is a state of Brazil, another place).",
+   "key_sha256": "b9b616dbcf9038c8cfb9c831fd6c671f8db8dc7601a9d249eeca5cbc6c631ab8",
+   "note": "The book says \"in Bahia Blanca it is without the long trill at the end\". \"Named for the song heard there\" can be read as saying the town got its name from the song, which the grounds do not say; the map's set is not given either.",
+   "rests_on": [
+    "voice4"
+   ]
+  },
+  {
+   "bird": "Zonotrichia capensis",
+   "fact": "note-5",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “On the treeless desert pampas the Chingolo is rarely seen”, and the map does not draw it: plains, which are no area of the map’s set; and the book says the bird is rarely seen there.",
+   "key_sha256": "e37038da66ddd0c9f9fae9f6dc2943d98b14eb45fc01f3f82ddfe8d1ef1ed0a0",
+   "note": "\"On the treeless desert pampas the Chingolo is rarely seen\" carries both the plains and \"rarely seen\".",
+   "rests_on": [
+    "habitat2"
+   ]
+  },
+  {
+   "bird": "Zonotrichia capensis",
+   "fact": "note-6",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The fills are from a book of 1888–89, but for Aruba, which a sentence of Wikipedia’s adds; the other Caribbean islands of that sentence have no names there and are not drawn. Mexico is left plain: the first line below has the bird only in its extreme south-east. So is Hispaniola, where the birds live cut off in the highest mountains. The thick forest of the Amazon Basin, where the bird is missing, is not taken out.",
+   "key_sha256": "bef0e6416bf0e3e6eb6949e7025d37014417362527fc53da9c3c640ddd049ae6",
+   "note": "The note matches what stands beside it. The map's 'Lives' list is the book's 'Central and South America' plus Aruba from 'known to exist […]'. Mexico ('extreme south-east') and Hispaniola ('marooned in the […]') are not filled, and the Amazon gap ('absent from the […]') is not cut out.",
+   "rests_on": [
+    "range1",
+    "wp:Distribution_and_habitat/p3/s3",
+    "wp:lead/p1/s1",
+    "wp:Distribution_and_habitat/p1/s3",
+    "wp:Distribution_and_habitat/p2/s1",
+    "wp:Distribution_and_habitat/p3/s1",
+    "wp:Distribution_and_habitat/p3/s3"
+   ]
+  },
+  {
+   "bird": "Zonotrichia capensis",
+   "fact": "map-1",
+   "kind": "map",
+   "round": "601",
+   "verdict": "false",
+   "line": "On the map the area “Belize” (a country of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “Central and South America”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "8b6f37884bd89b060ccdbd1ce68b9b3418211779fdfe8d2d963e2550b6c109f0",
+   "note": "The book says only 'Central and South America'. 'Central America' is a region, not a name of Belize or an older or shorter name for it, so the words do not name this area. The item names no ruling that would let a regional name fill a country.",
+   "rests_on": [
+    "range1"
+   ]
+  },
+  {
+   "bird": "Zonotrichia capensis",
+   "fact": "map-2",
+   "kind": "map",
+   "round": "601",
+   "verdict": "false",
+   "line": "On the map the area “Guatemala” (a country of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “Central and South America”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "e0b24e084b05d37ce6bb4129713235b42f0f4f403a9e25d42163b38932e35f1b",
+   "note": "The book says only 'Central and South America'. 'Central America' does not name Guatemala, so the rule's condition that the book name the area is not met.",
+   "rests_on": [
+    "range1"
+   ]
+  },
+  {
+   "bird": "Zonotrichia capensis",
+   "fact": "map-3",
+   "kind": "map",
+   "round": "601",
+   "verdict": "false",
+   "line": "On the map the area “Honduras” (a country of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “Central and South America”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "ec9e37e793cc6bb48f45a1381c3a43e71cb9f520436572a0572e688c9972bcb9",
+   "note": "The book says only 'Central and South America'. 'Central America' does not name Honduras, so the area is not named by the book.",
+   "rests_on": [
+    "range1"
+   ]
+  },
+  {
+   "bird": "Zonotrichia capensis",
+   "fact": "map-4",
+   "kind": "map",
+   "round": "601",
+   "verdict": "false",
+   "line": "On the map the area “El Salvador” (a country of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “Central and South America”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "82a20070a4abc7bd4d681a061923209225a83ea55cd42a59b0301a61c43be03e",
+   "note": "The book says only 'Central and South America'. 'Central America' does not name El Salvador, so the area is not named by the book.",
+   "rests_on": [
+    "range1"
+   ]
+  },
+  {
+   "bird": "Zonotrichia capensis",
+   "fact": "map-5",
+   "kind": "map",
+   "round": "601",
+   "verdict": "false",
+   "line": "On the map the area “Nicaragua” (a country of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “Central and South America”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "2250c9e5be42c08cf00a3e90b70d03bfe1db0c0652b8371105346cfaecf1ccda",
+   "note": "The book says only 'Central and South America'. 'Central America' does not name Nicaragua, so the area is not named by the book.",
+   "rests_on": [
+    "range1"
+   ]
+  },
+  {
+   "bird": "Zonotrichia capensis",
+   "fact": "map-6",
+   "kind": "map",
+   "round": "601",
+   "verdict": "false",
+   "line": "On the map the area “Costa Rica” (a country of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “Central and South America”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "f71ffc318ae593a3266e74e8c7c5da3c0dc606e25cee21be6a945dc2c9c822d4",
+   "note": "The book says only 'Central and South America'. 'Central America' does not name Costa Rica, so the area is not named by the book.",
+   "rests_on": [
+    "range1"
+   ]
+  },
+  {
+   "bird": "Zonotrichia capensis",
+   "fact": "map-7",
+   "kind": "map",
+   "round": "601",
+   "verdict": "false",
+   "line": "On the map the area “Panama” (a country of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “Central and South America”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "57789685ef7f4d64094b9aa2b6e6755369c9a095066184a6e875e9b556a1bb09",
+   "note": "The book says only 'Central and South America'. 'Central America' does not name Panama, so the area is not named by the book.",
+   "rests_on": [
+    "range1"
+   ]
+  },
+  {
+   "bird": "Zonotrichia capensis",
+   "fact": "map-8",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “South America” (a continent of the map’s set; it holds: Argentina, Bolivia, Brazil, Chile (main part), Colombia, Ecuador, Falkland Islands (Malvinas), French Guiana, Guyana, Peru, Paraguay, Suriname, Uruguay, Venezuela) is filled whole and listed under “Lives”, for these words of the book: “Central and South America”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "32d960b11eb1481e5a31ea34854edb497a4070e800296de68b4c13246c4040f7",
+   "note": "The book's words 'Central and South America' name the map's area 'South America' as where the bird is found, which carries 'Lives'. The book likely means only part of the continent, which the rule allows.",
+   "rests_on": [
+    "range1"
+   ]
+  },
+  {
+   "bird": "Zonotrichia capensis",
+   "fact": "map-9",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Aruba” is filled and listed under “Lives”, for these words of Wikipedia’s: “Aruba”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "1dabf76f52047be3e12d427f1d0a16acda735a675162145f347d0f673453148c",
+   "note": "'It is also […]' names the land as a place of the bird, with no hedge, which carries 'Lives'.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p3/s3"
+   ]
+  },
+  {
+   "bird": "Zonotrichia capensis",
+   "fact": "status-read-1",
+   "kind": "status",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wikidata gives this bird the Red List status “least concern” (from the Red List’s edition of 2021). The sentence of Wikipedia’s given as the ground states no other Red List status of the bird, and no newer year for its Red List status: the page need not show it beside Wikidata’s.",
+   "key_sha256": "70a6758dc0c2d1a078d70b59e88d0bef21edec8b0c1dc59355d5a609ec6b7370",
+   "note": "The sentence says only \"not considered threatened […]\". It names no other Red List category and gives no year, so nothing contradicts Wikidata's least concern of 2021.",
+   "rests_on": [
+    "wp:Diet/p1/s4"
+   ]
+  },
+  {
+   "bird": "Zonotrichia capensis",
+   "fact": "label-1",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "The song with dialects",
+   "key_sha256": "9f288c1cb8e1f9854ac65ded75b2224cb2c71c790be454f97405041fcdf53169",
+   "note": "The grounds speak of \"extensive geographical variation […]\" and of \"vocal dialects\". The book says the song \"varies greatly in different districts\". The title claims no more than that.",
+   "rests_on": [
+    "wp:Vocalizations/p1/s1",
+    "wp:lead/p1/s2",
+    "wp:Vocalizations/p2/s1",
+    "voice1",
+    "wp:Vocalizations/p3/s2",
+    "wp:Vocalizations/p3/s2",
+    "wp:Vocalizations/p3/s2",
+    "wp:Vocal_dialects/p1/s4",
+    "wp:Vocal_dialects/p1/s5",
+    "voice4"
+   ]
+  },
+  {
+   "bird": "Zonotrichia capensis",
+   "fact": "label-2",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wings spread",
+   "key_sha256": "133e3395279de3665bf739804875ee4296b3fa7115d342321a0dea77906e3aa1",
+   "note": "The figure under it is Wikidata's \"wingspan: 0.22 metre\", and \"Wings spread\" is a plain name for wingspan.",
+   "rests_on": [
+    "wd:P2050"
+   ]
+  },
+  {
+   "bird": "Zonotrichia capensis",
+   "fact": "label-3",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wikidata’s figure.",
+   "key_sha256": "ba1812478666bfc5d80709a4f88bd7875b2c68682f17c5f907ab3968aad5fecf",
+   "note": "The 0.22 m figure is from Wikidata's item Q587505 (\"wingspan: 0.22 metre\"), so calling it Wikidata's figure is right.",
+   "rests_on": [
+    "wd:P2050"
+   ]
+  },
+  {
+   "bird": "Zonotrichia capensis",
+   "fact": "label-4",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Size and look",
+   "key_sha256": "df381cac770b1cb86fa39c8e2e59a71a2758c3374bc7c58108245cfe47178a19",
+   "note": "What stands under it is length (13.5–15 cm), weight (20–25 g), wingspan and plumage description. \"Size and look\" covers exactly these.",
+   "rests_on": [
+    "wp:Description/p1/s1",
+    "wp:Description/p1/s1",
+    "wd:P2050",
+    "wp:Description/p1/s2",
+    "wp:Description/p1/s3",
+    "size1",
+    "wp:Description/p2/s1",
+    "wp:Description/p2/s2"
+   ]
+  },
+  {
+   "bird": "Zonotrichia capensis",
+   "fact": "label-5",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "A book of 1888–89 says:",
+   "key_sha256": "0d112321dd87d1788ce5cfdd5bee30d39c5240626c6c69208540da3e342ea4e4",
+   "note": "The quoted \"four or five\" eggs comes from Sclater and Hudson, Argentine Ornithology, vol. 1, 1888–89, p. 59, which is a book of 1888–89.",
+   "rests_on": [
+    "nest2"
+   ]
+  },
+  {
+   "bird": "Zonotrichia capensis",
+   "fact": "label-6",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "The bird",
+   "key_sha256": "568011f244e9c7bb55a2a53d71a57ed74635e2d88aacba828d398cc25d217de0",
+   "note": "The row gives the bird's own weight, \"weighs 20–25 g\" from the article, so naming the row \"The bird\" claims nothing more.",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Zonotrichia capensis",
+   "fact": "label-7",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the game card, the nest is:",
+   "key_sha256": "19f3a8ba3a7a2b020a456259400214430df6aa798abd50db80fc9d96e3c66471",
+   "note": "The game card prints \"nest: ground\", and the label only introduces what the card prints.",
+   "rests_on": [
+    "card:nest"
+   ]
+  },
+  {
+   "bird": "Zonotrichia capensis",
+   "fact": "label-8",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "What the male’s song typically includes, in Wikipedia’s words",
+   "key_sha256": "299e2037356fc18db4b6689bf60cb76267d1bc7f9432f79fbe3019d11d986521",
+   "note": "The block quotes \"The male's song ... typically includes slurred whistles ...\", which keeps both \"male\" and \"typically\".",
+   "rests_on": [
+    "wp:Vocalizations/p1/s2"
+   ]
+  },
+  {
+   "bird": "Zonotrichia capensis",
+   "fact": "label-9",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "How it sings",
+   "key_sha256": "2961776a2bd457c2e8cdcf6229e7dd01669bdd959cc63fb465f448b802f4b16e",
+   "note": "What stands under it is about singing perches, whether females sing, the song, song length and rate, and night singing. \"How it sings\" covers all of these and claims nothing beyond them.",
+   "rests_on": [
+    "wp:Vocalizations/p1/s2",
+    "wp:Vocalizations/p5/s4",
+    "wp:Vocalizations/p5/s5",
+    "wp:Variation/p2/s1",
+    "wp:Vocalizations/p1/s2",
+    "wp:Vocalizations/p5/s1",
+    "wp:Vocalizations/p5/s3",
+    "wp:Vocalizations/p5/s7",
+    "voice3"
+   ]
+  },
+  {
+   "bird": "Zonotrichia capensis",
+   "fact": "egg-w",
+   "kind": "fig",
+   "round": "602",
+   "verdict": "true",
+   "line": "One egg, approximately: 2.6–2.8 g",
+   "key_sha256": "27f77b85e93ac3bcec25ba3ae2220ae01a0da7b93d94a022d853dea8e7865fe3",
+   "note": "The source says the eggs \"weigh 2.6–2.8 g … each\", and the line keeps the figure, unit and span. Its \"approximately\" adds a hedge rather than losing one, and the sentence opens with \"approximately\" for the measurements.",
+   "rests_on": [
+    "wp:Breeding/p2/s2"
+   ]
+  },
+  {
+   "bird": "Zonotrichia capensis",
+   "fact": "which",
+   "kind": "say",
+   "round": "602",
+   "verdict": "doubt",
+   "line": "For the book’s “Central and South America” the map fills its two areas of those names. Its Central America takes in the whole of Mexico. South America is filled whole, though the book speaks of “a large portion” of that continent. “About this map” lists the places the book names that are not drawn.",
+   "key_sha256": "027cf44464fda22debcd0135a7754bb226aa44b419d2ddf03bd2a1b8bf2d6e8b",
+   "note": "The grounds carry the two filled areas, the book's \"a large portion of the South-American continent\" and the \"Named in the book, not drawn\" list. Nothing in these grounds shows that the map's Central America holds Mexico, so \"takes in the whole of Mexico\" is not carried here.",
+   "rests_on": [
+    "range1",
+    "habits1"
+   ]
+  },
+  {
+   "bird": "Zonotrichia capensis",
+   "fact": "note-3",
+   "kind": "note",
+   "round": "602",
+   "verdict": "true",
+   "line": "The book names “about Buenos Ayres”, and the map does not draw it: the neighbourhood of one city (“about”): a district, and the map fills no district by itself.",
+   "key_sha256": "de1ccea8f15610e256bc04b3d5d188e3182b83e27eee2ef54ba007ea887005e5",
+   "note": "The book says \"about Buenos Ayres it literally swarms in the fields and plantations\". That is the neighbourhood of one city, which the map does not draw.",
+   "rests_on": [
+    "habitat2"
+   ]
+  },
+  {
+   "bird": "Zonotrichia capensis",
+   "fact": "note-4",
+   "kind": "note",
+   "round": "602",
+   "verdict": "true",
+   "line": "The book names “in Bahia Blanca”, and the map does not draw it: one locality, as the book’s next words (“in other localities”) show; the book names it to say how the song sounds there, and the map fills no locality by itself.",
+   "key_sha256": "3e10c77e766a81364cc7c01afcde407db645c1cb1cba0461027e1da6a40d51b0",
+   "note": "The book says \"in Bahia Blanca it is without the long trill at the end, and in other localities I have found it vary\". It names the place as one locality, to tell of the song.",
+   "rests_on": [
+    "voice4"
+   ]
+  },
+  {
+   "bird": "Zonotrichia capensis",
+   "fact": "note-6",
+   "kind": "note",
+   "round": "602",
+   "verdict": "doubt",
+   "line": "The fills are from a book of 1888–89, but for Aruba, which a sentence of Wikipedia’s adds; the other Caribbean islands of that sentence have no names there and are not drawn. Mexico is filled whole, as a part of the map’s Central America, though the first line below has the bird only in its extreme south-east. Hispaniola is left plain: the birds there live cut off in the highest mountains. The thick forest of the Amazon Basin, where the bird is missing, is not taken out.",
+   "key_sha256": "a7e42be945ccc39c4278eb631ab70087c9630f3446c98522caf67f3ccdcdca00",
+   "note": "Aruba, the unnamed \"some other Caribbean islands\", the \"extreme south […]\" and the Amazon are as the grounds say. These grounds do not show that the map's Central America holds Mexico. Hispaniola, where Wikipedia says the bird lives, is left unfilled, and the given reason (\"marooned in the […]\") is not shown to be why; Mexico is filled whole though the bird is only in its south-east.",
+   "rests_on": [
+    "range1",
+    "wp:Distribution_and_habitat/p3/s3",
+    "wp:lead/p1/s1",
+    "wp:Distribution_and_habitat/p1/s3",
+    "wp:Distribution_and_habitat/p2/s1",
+    "wp:Distribution_and_habitat/p3/s1",
+    "wp:Distribution_and_habitat/p3/s3"
+   ]
+  },
+  {
+   "bird": "Zonotrichia capensis",
+   "fact": "map-1",
+   "kind": "map",
+   "round": "602",
+   "verdict": "false",
+   "line": "On the map the area “Central America” (a subregion of the map’s set; it holds: Belize, Costa Rica, Guatemala, Honduras, Mexico, Nicaragua, Panama, El Salvador) is filled whole and listed under “Lives”, for these words of the book: “Central and South America”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "eb5fe7b83b19459259f600673ccf625491c431055dc3ba71b23e268b005781fb",
+   "note": "The book's \"Central and South America\" (1888–89) names Central America, but the area as given holds Mexico. Mexico is a land the book's words \"Central America\" do not cover or set apart, so filling the whole subregion is not carried.",
+   "rests_on": [
+    "range1"
+   ]
+  },
+  {
+   "bird": "Zonotrichia capensis",
+   "fact": "which",
+   "kind": "say",
+   "round": "603",
+   "verdict": "true",
+   "line": "Of the book’s “Central and South America” the map fills South America, whole, though the book speaks of “a large portion” of that continent. Central America is not drawn. “About this map” lists the places the book names that are not drawn.",
+   "key_sha256": "575601a5ef3e29ffbe740316a566a02badb15ccc379ecf31242017d55a9bdf1f",
+   "note": "The book gives \"Central and South America\" and speaks of \"a large portion of the South-American continent\". The legend fills South America under Lives, and the map's list has \"Named in the book, not drawn: Central\", so every part of the line is carried.",
+   "rests_on": [
+    "range1",
+    "habits1"
+   ]
+  },
+  {
+   "bird": "Zonotrichia capensis",
+   "fact": "note-3",
+   "kind": "note",
+   "round": "603",
+   "verdict": "true",
+   "line": "The book names “Central”, and the map does not draw it: with the “America” that follows, Central America: a region of several lands, named as a whole; the book’s line names none of them by itself.",
+   "key_sha256": "fa08b66e1cba08a5d99a78e0df5b5e3453f15b560df5b5115a8bd85317db5f16",
+   "note": "The book's line \"Central and South America\" names Central America only as a whole region and names none of its lands by itself. The map lists \"Central\" as named but not drawn.",
+   "rests_on": [
+    "range1"
+   ]
+  },
+  {
+   "bird": "Zonotrichia capensis",
+   "fact": "note-7",
+   "kind": "note",
+   "round": "603",
+   "verdict": "true",
+   "line": "South America is filled from a book of 1888–89, and Aruba for a sentence of Wikipedia’s; the other Caribbean islands of that sentence have no names there and are not drawn. Central America, which the book names too, is not drawn; nor is Mexico, where the first line below has the bird only in the extreme south-east; nor Hispaniola, where the birds were left stranded on the highest mountains. The thick forest of the Amazon Basin, where the bird is missing, is not taken out.",
+   "key_sha256": "19abde03085dfb0e09f2890a677f282a5d982acc8a628b94abaa00df740cb37a",
+   "note": "Each part matches its ground. South America comes from the 1888–89 book's \"Central and South America\", and Aruba from \"known to exist […]\". Mexico is \"from the extreme […]\", Hispaniola is \"left marooned in […]\", and the Amazon is \"absent from […]\". The map's list confirms what is drawn and not drawn.",
+   "rests_on": [
+    "range1",
+    "wp:Distribution_and_habitat/p3/s3",
+    "wp:lead/p1/s1",
+    "wp:Distribution_and_habitat/p1/s3",
+    "wp:Distribution_and_habitat/p2/s1",
+    "wp:Distribution_and_habitat/p3/s1",
+    "wp:Distribution_and_habitat/p3/s3",
+    "range1"
+   ]
+  },
+  {
+   "bird": "Zonotrichia capensis",
+   "fact": "map-1",
+   "kind": "map",
+   "round": "603",
+   "verdict": "true",
+   "line": "On the map the area “South America” (a continent of the map’s set; it holds: Argentina, Bolivia, Brazil, Chile (main part), Colombia, Ecuador, Falkland Islands (Malvinas), French Guiana, Guyana, Peru, Paraguay, Suriname, Uruguay, Venezuela) is filled whole and listed under “Lives”, for these words of the book: “South America”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "2be337abff367f5b4cfdf1b5cffa61c26442ab48f6bd7493abafdbe776863d17",
+   "note": "The book's \"Central and South America\" names the area South America as where the bird is found, so it carries Lives. By the page's rule the whole area is filled even though the book may mean only part of it (it speaks elsewhere of \"a large portion\" of the continent).",
+   "rests_on": [
+    "range1"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,905 @@
+{
+ "bird": "Columba livia",
+ "slug": "rock-pigeon",
+ "name": "Rock Pigeon",
+ "sources": {
+  "wikipedia": "Rock_dove",
+  "wikidata": "Q42326"
+ },
+ "why": [
+  "The lead is what the article begins with and keeps coming back to: this is the wild bird that tame pigeons and town pigeons come from. The 1899 book already suspected tame blood in birds that looked wild, so its line closes the lead.",
+  "The article is long, and much of it is about tame and town pigeons or about the body’s chemistry; the page keeps to the bird as wild and feral, and chooses. The 1899 book names many places, so the map holds over a third of the statements and the other parts are kept short. The book’s lines stand where book and article tell of the same thing (the marks, the caves, the food, the nest). Two rulers: length against spread wings, and a life in the wild against one in captivity."
+ ],
+ "parts": [
+  {
+   "part": "lead",
+   "title": "The pigeon’s wild ancestor",
+   "tiles": [
+    {
+     "line": {
+      "id": "lead1",
+      "say": "This bird is the pigeon in its wild form. People often just say “pigeon”, but the pigeons most of us know are tamed forms of it.",
+      "on": [
+       "wp:lead/p1/s2"
+      ]
+     },
+     "big": true
+    },
+    {
+     "line": {
+      "id": "lead2",
+      "say": "It has been a domestic bird for several thousand years, perhaps for as long as 5,000, and about 1,000 breeds of domestic pigeon descend from it.",
+      "on": [
+       "wp:Domestication/p1/s1",
+       "wp:Domestication/p1/s2",
+       "wp:lead/p2/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "lead3",
+      "say": "Domestic pigeons that escaped are where the world’s feral pigeons come from: the city or street pigeons.",
+      "on": [
+       "wp:lead/p2/s3",
+       "wp:Domestication/p2/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "lead4",
+      "say": "An 1899 book suspects that birds which seem wild, in cliff holes inland and on the coast, may be partly tame pigeons gone wild again, or their descendants.",
+      "on": [
+       "nest1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "size",
+   "title": "Size and look",
+   "tiles": [
+    {
+     "figs": [
+      {
+       "kicker": "How long",
+       "stat": {
+        "id": "len",
+        "fig": "30–35",
+        "unit": "cm",
+        "as": "30 to 35 cm",
+        "on": [
+         "wp:Description/p2/s1"
+        ]
+       }
+      },
+      {
+       "kicker": "Wings spread",
+       "stat": {
+        "id": "span",
+        "fig": "62–68",
+        "unit": "cm",
+        "as": "62 to 68 cm",
+        "on": [
+         "wp:Description/p2/s1"
+        ]
+       }
+      },
+      {
+       "kicker": "How heavy",
+       "stat": {
+        "id": "weight",
+        "fig": "238–380",
+        "unit": "g",
+        "as": "238–380 g",
+        "on": [
+         "wp:Description/p2/s2"
+        ]
+       }
+      }
+     ]
+    },
+    {
+     "ruler": {
+      "rows": [
+       {
+        "of": "len",
+        "label": "Its length"
+       },
+       {
+        "of": "span",
+        "label": "Its wings, spread",
+        "kind": "span"
+       }
+      ],
+      "note": "Both are measures of adult birds of the nominate subspecies."
+     }
+    },
+    {
+     "line": {
+      "id": "look2",
+      "say": "Wild birds are pale grey all over, and the sexes differ little. Head, neck and chest are dark bluish-grey, with a glossy sheen of green to reddish-purple on the neck.",
+      "on": [
+       "wp:lead/p2/s1",
+       "wp:Description/p3/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "look1",
+      "say": "An 1899 book: two very distinct black bars cross the wing, the “croup” is white, and white feathers under the wing are very conspicuous in flight.",
+      "on": [
+       "habits2"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "habitat",
+   "tiles": [
+    {
+     "line": {
+      "id": "hab1",
+      "say": "An 1899 book believed the truly wild bird is found only where there are caves or deep fissures. It has, the book adds, a marked objection to settling on trees.",
+      "on": [
+       "range1",
+       "habits3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "hab2",
+      "say": "Wild birds live among rock formations and on cliff faces, and nest in crevices. What people build makes an excellent stand-in for cliffs, so rock doves are very common where people live.",
+      "on": [
+       "wp:Distribution_and_habitat/p2/s1",
+       "wp:Relationship_to_humans/p2/s2"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "food",
+   "tiles": [
+    {
+     "tiles": [
+      {
+       "icon": "lorc/wheat",
+       "word": {
+        "id": "eat1",
+        "word": "food1",
+        "from": "grain",
+        "to": "grain"
+       }
+      },
+      {
+       "icon": "delapouite/grain",
+       "word": {
+        "id": "eat2",
+        "word": "food1",
+        "from": "seeds",
+        "to": "seeds"
+       }
+      }
+     ]
+    },
+    {
+     "line": {
+      "id": "food1",
+      "say": "An 1899 book says it is partial to grain, but “makes amends” by eating the roots of couch-grass, the seeds of various troublesome weeds, and snails in considerable quantities.",
+      "on": [
+       "food1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "food2",
+      "say": "It eats both plants and animals but prefers plants, chiefly grains and fruit. It may sometimes take small animals without backbones, such as insect larvae or worms.",
+      "on": [
+       "wp:Feeding/p1/s1",
+       "wp:Feeding/p2/s5"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "nesting",
+   "tiles": [
+    {
+     "figs": [
+      {
+       "kicker": "Eggs in a clutch",
+       "stat": {
+        "id": "clutch",
+        "fig": "2",
+        "unit": "eggs",
+        "as": "Two white eggs",
+        "on": [
+         "wp:Life_cycle/p4/s2"
+        ]
+       },
+       "also": {
+        "label": "An 1899 book says:",
+        "stat": {
+         "id": "clutch-book",
+         "word": "nest3"
+        }
+       }
+      },
+      {
+       "kicker": "Days the eggs are sat on",
+       "stat": {
+        "id": "incub",
+        "fig": "17–19",
+        "unit": "days",
+        "as": "17 to 19 days",
+        "on": [
+         "wp:Life_cycle/p4/s2"
+        ]
+       }
+      }
+     ]
+    },
+    {
+     "line": {
+      "id": "nest1",
+      "say": "An 1899 book: in the British Islands it likes deep caverns best, and builds a slight nest on their ledges, sometimes as early as March.",
+      "on": [
+       "nest2"
+      ]
+     },
+     "more": {
+      "id": "nest1b",
+      "say": "Sticks and straw make a flimsy platform for a nest, set under cover on a ledge.",
+      "on": [
+       "wp:Life_cycle/p4/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "care1",
+      "say": "Both parents sit on the eggs, and for a time both look after the young. In their first few days chicks get only “pigeon milk”, which both parents make in their crops.",
+      "on": [
+       "wp:Life_cycle/p4/s2",
+       "wp:Life_cycle/p3/s2",
+       "wp:Life_cycle/p4/s4",
+       "wp:Life_cycle/p4/s5"
+      ]
+     }
+    },
+    {
+     "card": {
+      "id": "card-nest",
+      "card": "nest"
+     },
+     "label": "On the game card, the nest is:"
+    }
+   ]
+  },
+  {
+   "part": "behaviour",
+   "title": "Behaviour and voice",
+   "tiles": [
+    {
+     "figs": [
+      {
+       "kicker": "Often in flocks of",
+       "stat": {
+        "id": "flock",
+        "fig": "50–500",
+        "unit": "birds",
+        "as": "50 to 500 birds",
+        "on": [
+         "wp:Behaviour_and_ecology/p1/s1"
+        ]
+       },
+       "whose": "How big depends on how much food there is."
+      }
+     ]
+    },
+    {
+     "line": {
+      "id": "beh1",
+      "say": "A startled pigeon in a flock takes off with a loud clap, the cue for the others to fly. The faster it beats its wings, the louder the noise, and so the bigger the danger it signals.",
+      "on": [
+       "wp:Behaviour_and_ecology/p1/s2",
+       "wp:Behaviour_and_ecology/p1/s3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "voice1",
+      "say": "Its call is a soft coo that wavers slightly. At the sight of a predator it gives an alarm call like a grunt.",
+      "on": [
+       "wp:Vocalisations/p1/s1",
+       "wp:Vocalisations/p1/s5"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "range",
+   "map": {
+    "fills": [
+     {
+      "area": "su-SCT",
+      "kind": "lives",
+      "word": {
+       "id": "map1",
+       "word": "range3",
+       "from": "Along the coast of Scotland",
+       "to": "Along the coast of Scotland"
+      }
+     },
+     {
+      "area": [
+       "su-WLS",
+       "IMN"
+      ],
+      "kind": "lives",
+      "word": {
+       "id": "map2",
+       "word": "range2",
+       "from": "along the coast of Wales",
+       "to": "the Isle of Man"
+      }
+     },
+     {
+      "area": "IRL",
+      "kind": "lives",
+      "word": {
+       "id": "map3",
+       "word": "range4",
+       "from": "In Ireland",
+       "to": "the Rock-Dove is abundant"
+      }
+     },
+     {
+      "area": "FRO",
+      "kind": "lives",
+      "word": {
+       "id": "map4",
+       "word": "habitat1",
+       "from": "In the Færoes this species is plentiful",
+       "to": "In the Færoes this species is plentiful"
+      }
+     },
+     {
+      "area": [
+       "su-NOR",
+       "SWE"
+      ],
+      "kind": "lives",
+      "word": {
+       "id": "map5",
+       "word": "habitat1",
+       "from": "in Scandinavia it is very local",
+       "to": "in Scandinavia it is very local"
+      },
+      "why": {
+       "id": "map5w",
+       "say": "the book’s own words are “in Scandinavia it is very local”; and a ruling of the map’s owner (7 Dec 2026): for a book’s “Scandinavia” the main part of Norway and Sweden are filled, each whole",
+       "on": [
+        "habitat1"
+       ]
+      }
+     },
+     {
+      "area": [
+       "su-ESX",
+       "su-ITX"
+      ],
+      "kind": "lives",
+      "word": {
+       "id": "map9",
+       "word": "habitat1",
+       "from": "the various ranges of Spain and Italy",
+       "to": "the various ranges of Spain and Italy"
+      }
+     },
+     {
+      "area": "su-ESC",
+      "kind": "lives",
+      "word": {
+       "id": "map7",
+       "word": "range5",
+       "from": "Individuals from the Canaries",
+       "to": "Individuals from the Canaries"
+      }
+     },
+     {
+      "area": [
+       "AFG",
+       "IND"
+      ],
+      "kind": "lives",
+      "word": {
+       "id": "map8",
+       "word": "range6",
+       "from": "Afghanistan, Northern India and Kashmir",
+       "to": "Afghanistan, Northern India and Kashmir"
+      }
+     }
+    ],
+    "not_drawn": [
+     {
+      "word": {
+       "id": "nd1",
+       "word": "range7",
+       "from": "the Channel Islands",
+       "to": "the cliffs of Cornwall"
+      },
+      "why": "the book says only that the bird is little known in the Channel Islands; Devonshire and Cornwall are names no area of the map’s set has"
+     },
+     {
+      "word": {
+       "id": "nd2",
+       "word": "range2",
+       "from": "to one spot in Cumberland",
+       "to": "to one spot in Cumberland"
+      },
+      "why": "no area of the map’s set has that name"
+     },
+     {
+      "word": {
+       "id": "nd3",
+       "word": "range2",
+       "from": "near Flamborough Head",
+       "to": "near Flamborough Head"
+      },
+      "why": "a headland; no area of the map’s set has that name"
+     },
+     {
+      "word": {
+       "id": "nd4",
+       "word": "range3",
+       "from": "in the Shetlands and Orkneys, as well as in the Hebrides",
+       "to": "in the Shetlands and Orkneys, as well as in the Hebrides"
+      },
+      "why": "groups of islands; the map does not draw them by themselves"
+     },
+     {
+      "word": {
+       "id": "nd9",
+       "word": "habitat1",
+       "from": "in the rest of Europe it is decidedly uncommon",
+       "to": "in the rest of Europe it is decidedly uncommon"
+      },
+      "why": "“the rest of Europe” is no single area of the map’s set, and a fill of the whole continent would take in lands that these words set apart"
+     },
+     {
+      "word": {
+       "id": "nd5",
+       "word": "habitat1",
+       "from": "the Pyrenees",
+       "to": "the Pyrenees"
+      },
+      "why": "a range of mountains, which the map does not draw"
+     },
+     {
+      "word": {
+       "id": "nd6",
+       "word": "range5",
+       "from": "the coasts and rocky islands in the west of the Mediterranean",
+       "to": "the coasts and rocky islands in the west of the Mediterranean"
+      },
+      "why": "coasts and islands of a sea, told by a direction; no area of the map’s set has that name"
+     },
+     {
+      "word": {
+       "id": "nd7",
+       "word": "range5",
+       "from": "the Jordan valley",
+       "to": "the Jordan valley"
+      },
+      "why": "the valley of a river; the map draws no river"
+     },
+     {
+      "word": {
+       "id": "nd8",
+       "word": "range6",
+       "from": "Baluchistan",
+       "to": "Baluchistan"
+      },
+      "why": "the first name of the book’s row of four; the map has no area to fill for it, and draws the two names after it"
+     },
+     {
+      "word": {
+       "id": "nd10",
+       "word": "range6",
+       "from": "Kashmir",
+       "to": "Kashmir"
+      },
+      "why": "the last name of the book’s row of four; the map has no area for it alone, and the book goes on to set “about Gilgit and eastward” apart for another bird"
+     }
+    ]
+   },
+   "which": {
+    "id": "which",
+    "say": "Scotland and Wales are filled whole, though the book speaks of their coasts; India whole for its “Northern India”; Spain and Italy, as their main parts, for their mountain ranges. Norway’s main part and Sweden stand for “Scandinavia”. Baluchistan and Kashmir, named beside Afghanistan and India, are not drawn. For the book’s Ireland the map fills the area Ireland alone.",
+    "on": [
+     "range3",
+     "range2",
+     "range6",
+     "habitat1", "range4"
+    ]
+   },
+   "map_note": {
+    "text": "The fills are from a book of 1899. The rest of Europe, where the book calls the bird decidedly uncommon, is left plain. North Africa, named in the line below, is not drawn, and of South Asia only the book’s Afghanistan and India are.",
+    "of": [
+     "map1",
+     "map2",
+     "map3",
+     "map4",
+     "map5",
+     "map9",
+     "map7",
+     "map8",
+     "nd9",
+     "rng1"
+    ]
+   },
+   "tiles": [
+    {
+     "line": {
+      "id": "rng1",
+      "say": "By nature it is a resident of North Africa and of Europe’s south and west, with a range that reaches into South Asia, and of nowhere else. From 1603 on, European ships took it to most other parts of the world.",
+      "on": [
+       "wp:Distribution_and_habitat/p1/s1",
+       "wp:Distribution_and_habitat/p1/s2"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "conservation",
+   "title": "Conservation and life span",
+   "tiles": [
+    {
+     "status": {
+      "id": "status",
+      "wd": "P141"
+     },
+     "also": {
+      "id": "status-wp",
+      "say": "In many places the wild form is endangered. Its nominate subspecies holds on most notably in Scotland’s far north and west, above all in the Outer Hebrides.",
+      "on": [
+       "wp:Description/p1/s3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "con1",
+      "say": "Counting wild and feral birds together, Europe alone is estimated to hold 17 to 28 million, and the whole world up to 120 million.",
+      "on": [
+       "wp:lead/p3/s3"
+      ]
+     }
+    },
+    {
+     "ruler": {
+      "rows": [
+       {
+        "label": "Life span, wild",
+        "stat": {
+         "id": "life-wild",
+         "fig": "3–5",
+         "unit": "years",
+         "as": "3–5 years",
+         "on": [
+          "wp:Life_cycle/p5/s1"
+         ]
+        }
+       },
+       {
+        "label": "Life span, in captivity",
+        "other": true,
+        "stat": {
+         "id": "life-kept",
+         "fig": "15",
+         "unit": "years",
+         "as": "15 years",
+         "on": [
+          "wp:Life_cycle/p5/s1"
+         ]
+        }
+       }
+      ],
+      "note": "Some birds have been reported to live longer."
+     }
+    }
+   ]
+  },
+  {
+   "part": "fun",
+   "facts": [
+    {
+     "head": {
+      "id": "ff1",
+      "say": "An 1899 book says wild and tame pigeons alike have been seen to settle on the water like gulls and drink while floating downstream.",
+      "on": [
+       "habits1"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff2",
+      "say": "When a rock dove stamps its feet, one particular foot goes first. That shows the birds are “footed”, much as people favour one hand.",
+      "on": [
+       "wp:Behaviour_and_ecology/p2/s5"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff3",
+      "say": "In Tunisia, one population has made its home inside a deep well.",
+      "on": [
+       "wp:Relationship_to_humans/p2/s8"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "names",
+   "tiles": [
+    {
+     "line": {
+      "id": "nam1",
+      "say": "“Rock dove” is the official English name: the International Ornithological Congress gives it as the standard. Other names for the bird are rock pigeon and common pigeon.",
+      "on": [
+       "wp:Taxonomy_and_systematics/p1/s1",
+       "wp:lead/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam2",
+      "say": "Johann Friedrich Gmelin, a German naturalist, formally described the bird in 1789 and coined its name, Columba livia.",
+      "on": [
+       "wp:Taxonomy_and_systematics/p2/s1",
+       "wp:Taxonomy_and_systematics/p2/s2"
+      ]
+     }
+    }
+   ]
+  }
+ ],
+ "status_read": [
+  {
+   "on": "wp:lead/p3/s3",
+   "why": "the same status as Wikidata’s (Least Concern), with no year; the line con1 takes only its counts of birds"
+  }
+ ],
+ "candidates": [
+  {
+   "say": "Charles Darwin wrote about the bird in four works between 1859 and 1872, and held that the hundreds of tame breeds all descend from the wild rock dove.",
+   "on": [
+    "wp:Relationship_to_humans/p1/s1",
+    "wp:Relationship_to_humans/p1/s2"
+   ],
+   "why": "about people and tame breeds; the lead already says where tame pigeons come from"
+  },
+  {
+   "say": "An 1899 book heads its account “The Rock-Dove” and credits the scientific name to J. F. Gmelin.",
+   "on": [
+    "H:s"
+   ],
+   "why": "the article’s line on Gmelin says as much and adds the year; Its names was cut for length"
+  },
+  {
+   "say": "An 1899 book: females are slightly smaller and duller than males, and the young lack the metallic tints.",
+   "on": [
+    "size1"
+   ],
+   "why": "the article finds few differences between the sexes, and that stands on the face; told in the doubts"
+  },
+  {
+   "say": "An 1899 book finds it much like the Stock-Dove in size and general colour.",
+   "on": [
+    "habits2"
+   ],
+   "why": "a comparison with another bird, which the page does not describe; the marks the book names stand in the line look1"
+  },
+  {
+   "say": "An 1899 book reasons, from young and even unhatched eggs found in September, that at least two broods are reared in a year. The article has eggs laid as often as six times a year, in any season.",
+   "on": [
+    "nest2",
+    "wp:Life_cycle/p1/s1",
+    "wp:Life_cycle/p1/s2"
+   ],
+   "why": "the page ran long, and two counts from two sources would need a line each; told in the doubts"
+  },
+  {
+   "say": "An 1899 book: in the Shetlands, Orkneys and Hebrides almost every district has its “doo-cave”.",
+   "on": [
+    "range3"
+   ],
+   "why": "a Scots word that would need explaining; the islands are listed under “About this map”"
+  },
+  {
+   "say": "An 1899 book: birds of the Canaries and the western Mediterranean generally have a distinct white band on the “croup”; eastward it grows narrower and less pure, and in birds of the Jordan valley that part is grey.",
+   "on": [
+    "range5"
+   ],
+   "why": "a matter of museum specimens; the places are on the map or under “About this map”"
+  },
+  {
+   "say": "It will live even in the Sahara, where there are rocks, water and some plants; sea cliffs, canyons and caves are among its wild nesting places.",
+   "on": [
+    "wp:Distribution_and_habitat/p2/s2",
+    "wp:Distribution_and_habitat/p2/s3"
+   ],
+   "why": "the page ran long; Habitat keeps one line of the book’s and one of the article’s"
+  },
+  {
+   "say": "Farm buildings, highway overpasses, skyscrapers and abandoned buildings with plenty of crevices suit its nesting.",
+   "on": [
+    "wp:Relationship_to_humans/p2/s3"
+   ],
+   "why": "the page ran long; the line hab2 says that what people build stands in for cliffs"
+  },
+  {
+   "say": "In a feeding group there are typically “producers”, who find food, and “scroungers”, who follow and eat it; scroungers are generally the greater share.",
+   "on": [
+    "wp:Feeding/p2/s2",
+    "wp:Feeding/p2/s3"
+   ],
+   "why": "said of pigeons at large and hard to tell briefly; Food keeps to what is eaten"
+  },
+  {
+   "say": "A pigeon can dip its bill and drink without a pause; most birds sip and tip the head back.",
+   "on": [
+    "wp:Feeding/p2/s6"
+   ],
+   "why": "said of pigeons at large; the book’s drinking afloat is the fun fact"
+  },
+  {
+   "say": "Young take about 30 days to fledge.",
+   "on": [
+    "wp:Life_cycle/p4/s6"
+   ],
+   "why": "Nesting has two figures already, and the word would need a line to explain it"
+  },
+  {
+   "say": "The pair is generally monogamous, and the evidence suggests it mates for life.",
+   "on": [
+    "wp:Life_cycle/p3/s1",
+    "wp:Life_cycle/p3/s3"
+   ],
+   "why": "the page ran long"
+  },
+  {
+   "say": "It flies strongly and glides often, with its wings held in a very marked V.",
+   "on": [
+    "wp:Description/p5/s3"
+   ],
+   "why": "the page ran long; Behaviour keeps the clap and the voice"
+  },
+  {
+   "say": "Its display songs go with bowing, strutting, a fanned tail and a puffed-up throat.",
+   "on": [
+    "wp:Vocalisations/p1/s3",
+    "wp:Vocalisations/p1/s4"
+   ],
+   "why": "the page ran long"
+  },
+  {
+   "say": "Its body feathers sit loosely in the skin. A predator that grabs a pigeon often gets a mouthful of feathers, and that can give the pigeon its chance to escape.",
+   "on": [
+    "wp:Predators/p2/s1",
+    "wp:Predators/p2/s2"
+   ],
+   "why": "a good fun fact; three stand, and the sentence speaks of pigeons at large"
+  },
+  {
+   "say": "Peregrine falcons are important natural hunters of rock doves.",
+   "on": [
+    "wp:Predators/p1/s2"
+   ],
+   "why": "the page ran long; the line on the alarm call speaks of predators in general"
+  },
+  {
+   "say": "In the wild, predators and persecution by people are the chief causes of death.",
+   "on": [
+    "wp:Life_cycle/p5/s2"
+   ],
+   "why": "the page ran long; the ruler of the life span stands"
+  },
+  {
+   "say": "Bones dug up in Israel show the bird there at least 300,000 years ago; fossils suggest it began in southern Asia.",
+   "on": [
+    "wp:Distribution_and_habitat/p1/s5"
+   ],
+   "why": "about the deep past of the species; Range keeps to where it lives"
+  },
+  {
+   "say": "It has lived with people so long that its first range cannot be told exactly.",
+   "on": [
+    "wp:Distribution_and_habitat/p1/s6"
+   ],
+   "why": "the page ran long; the line rng1 gives the article’s own account of the natural range"
+  },
+  {
+   "say": "Columba is the Latin for “pigeon, dove”; livia goes back to a Medieval Latin word for “livid, bluish-grey”.",
+   "on": [
+    "wp:Taxonomy_and_systematics/p2/s3",
+    "wp:Taxonomy_and_systematics/p2/s5"
+   ],
+   "why": "the page ran long; Its names keeps the English names and the describer"
+  },
+  {
+   "say": "A pigeon chick is called a squab; a brood is two.",
+   "on": [
+    "wp:Taxonomy_and_systematics/p4/s2",
+    "wp:Life_cycle/p3/s1"
+   ],
+   "why": "Its names keeps to the bird’s own names"
+  },
+  {
+   "say": "The article also gives the tail, the bill, the wing chord and the tarsus in centimetres.",
+   "on": [
+    "wp:Description/p2/s3"
+   ],
+   "why": "small measures of a bird in the hand; the ruler keeps to length and spread wings"
+  },
+  {
+   "say": "The article has sections on the kidneys and the body’s water, on gas passing through the eggshell, on the skull and on the pigments of the feathers.",
+   "on": [
+    "wp:Osmoregulation/p1/s1",
+    "wp:Eggshell_gas_exchange_and_water_loss/p1/s1",
+    "wp:Description/p7/s1",
+    "wp:Description/p8/s1"
+   ],
+   "why": "hard for a child of ten, and mostly said of pigeons or of birds at large"
+  },
+  {
+   "say": "Wikidata says the bird is active by day.",
+   "on": [
+    "wd:P9566"
+   ],
+   "why": "the statement’s source is given only as an item number"
+  }
+ ],
+ "not_found": [],
+ "doubts": [
+  "The lead: the bird as the wild ancestor of tame and town pigeons is taken as what it is known for. The article’s first sentence reads whole in the packet (no empty pair of brackets); the line nam1 takes the two other English names from it.",
+  "Size: the article’s length and wingspan are of the adult of one subspecies, the nominate; the note under the ruler says so. The weight is of wild or feral birds. Wikidata has a wingspan of 690 (the packet gives its unit only as an item number; in millimetres that would be 69 cm, just above the article’s span) and two masses, 294 g for a male and 267 g for a female, both inside the article’s span. None is shown: the page cannot name the wingspan’s unit from its packet, and a tile would show one mass without its sex. The game card prints 64 cm for the wingspan.",
+  "The sexes: the 1899 book has females slightly smaller and duller than males; the article finds few differences. The article’s stands on the face, the book’s among the candidates.",
+  "“Croup”: the book’s own word for the white part, kept in quotation marks. The article speaks of a white lower back; the page does not say that the two are the same.",
+  "The book compares the bird with the Stock-Dove; the page leaves the comparison out and keeps the marks the book names for this bird.",
+  "Broods: the book reasons that at least two are reared in a year; the article has eggs laid as often as six times a year. Neither is on the face; both are among the candidates.",
+  "The clutch: the article and the book both have two white eggs. The book’s measure of the eggs stands in the book’s own words and unit, under the figure.",
+  "Food: the book has grain, the roots of couch-grass, weed seeds and snails; the article has fruit and grains, with small invertebrates at times. Both are on the page, each named. The two pictures stand under the book’s words.",
+  "The status: Wikidata’s Least Concern is of the Red List’s edition 2021.3; the article’s opening counts wild and feral birds together where it gives that status, and names no year. Another sentence of the article says that in many areas the wild type is at risk; it is shown under the status as what the article says. The generator’s search by words did not find that sentence; the writer did.",
+  "The map, Europe: the book says “in the rest of Europe it is decidedly uncommon, except in mountainous regions”. By the map rulings of 7 Dec 2026 (a land that a book calls rare for the bird is filled; a region of Europe named as a whole is drawn as its row draws it) the continent was filled whole in the first build, without a ground of its own. The second reader doubted the fill (round 601: the whole continent takes in lands, the United Kingdom, Ireland and Iceland among them, that “the rest of Europe” may not mean to cover). By the batch’s rule a doubted fill is taken out and not argued for: the words are listed as not drawn, and the line under the map says that the rest of Europe is left plain. England, the Channel Islands and Northern Ireland are therefore plain too.",
+  "The map, Spain and Italy: filled as their main parts (the first map question) for “the various ranges of Spain and Italy”: the book names a part of each land that the map’s set lacks, and each is filled whole in its main part. The Pyrenees, a range of mountains, are not drawn.",
+  "The map, Scandinavia: “in Scandinavia it is very local” is drawn as the main part of Norway and Sweden by the table of the rulings, with the ruling as the fill’s ground and the book’s words first in it. The ground was doubted once (round 601: the ruling is not among the reader’s grounds) and read true in its second wording; the two fills were read true both times. The article names no land of Scandinavia; it lies in the same continent as lands the article names, so the second map question does not take the fill away.",
+  "The map, the Faroes and the Canaries: named by the book alone. Both are islands of the open ocean near lands the article names (Scotland; North Africa), a case the second map question leaves unruled: filled as the guide says, for a decision.",
+  "The map, Afghanistan, India and Kashmir: the book says birds identical with the British ones “have been obtained” there, which the page reads as the book saying the bird is there. They lie in the article’s South Asia, so the second map question leaves them filled. India is filled whole for “Northern India” (the set’s region “North (India)” holds three states of today and is not what the book means). “Kashmir” was drawn at first as the state Jammu and Kashmir, the smallest area with the name. The second reader doubted that fill (round 601: the area may hold Jammu, which the word does not name, and may reach the book’s Gilgit), and it was taken out: Kashmir is listed as not drawn, though the legend still shows it in the book’s row of names.",
+  "The map, not drawn: Baluchistan, the Jordan valley and the coasts and islands of the western Mediterranean have no area of the set. The Channel Islands, where the book says only that the bird is little known, are not filled: whether “little known” is of the kind “rare” is left for a decision. The book’s clause on Gilgit and eastward tells where another bird (the book’s C. rupestris) takes this one’s place; it has no entry of its own and nothing is filled there. Three reasons in the list were worded anew after readers could not check them against the map’s set (the island groups of Scotland, Baluchistan, Kashmir).",
+  "The map, Ireland: the book’s Ireland is the whole island. The area Ireland is filled for it; Northern Ireland is left plain. The builder added to the line under the legend that the area Ireland alone is filled (round 606: “Northern Ireland is left plain” was doubted, since the reader’s grounds do not name Northern Ireland; reworded; round 607: true).",
+  "The map, the article: its sentence on the natural range names regions (the west and south of Europe, North Africa, South Asia) and no land. The map’s set has areas for such regions, but the guide fills for a sentence only a land that it names outright, and the set’s regions reach further than the sentence does, so no fill rests on the article. The line under the map says that North Africa is not drawn. Tunisia (one population in a well) and Israel (old bones) are named in passing and are not filled.",
+  "The book’s passage on the lands abroad (habitat1) ends in the middle of its sentence, at “Spain and Italy”; the page uses it as the packet gives it.",
+  "The article gives the extent of the bird’s range as a length, in km, where an area is meant; the page does not use the figure.",
+  "Several sentences the page rests on speak of “pigeons” (the flock, the clap at take-off, the pigeon milk); they stand in the rock dove’s own article and are taken as said of this bird.",
+  "Not used from Wikidata: the range map image (no source of its own) and the diel cycle (its source is only an item number).",
+  "The flock: the article gives 50 to 500 birds under “often” and makes the number depend on the food supply; a reader doubted the bare name “Birds in a flock”, so the figure’s name and the small line under it now carry both.",
+  "Length: 56 statements, 20 of them the map’s (eight fills, one ground, ten entries not drawn, the line under the legend), and about 1,070 words on the face, above the guide’s aim. The legend and the two lines of the map take about 290 of them; the other parts were cut for it, and the cuts are among the candidates."
+ ]
+}

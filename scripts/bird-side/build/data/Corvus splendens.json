@@ -1,0 +1,1318 @@
+{
+ "schema": "bird-side/1",
+ "scientific": "Corvus splendens",
+ "common": "House Crow",
+ "card": {
+  "id": 401,
+  "common": "House Crow",
+  "set": "asia",
+  "points": 3.0,
+  "wingspan_cm": 81,
+  "egg_limit": 3.0,
+  "nest": "platform",
+  "habitats": [
+   "forest",
+   "grassland",
+   "wetland"
+  ],
+  "food": {
+   "wild": 1
+  },
+  "food_or": false,
+  "food_alt": false,
+  "continents": [
+   "Asia",
+   "Africa"
+  ],
+  "fact_line": "These food-caching birds can pass a test indicating they recognize themselves in a mirror.",
+  "power": "You may cache 1 [wild] from your supply on each bird in this row.",
+  "color": "teal",
+  "predator": false,
+  "from": "the site’s repository (github.com/navarog/wingsearch), src/assets/data/master.json at commit a9ccdc7 of its master branch (4 Dec 2026, 18:32 UTC)"
+ },
+ "names": [],
+ "headings": [
+  {
+   "id": "s",
+   "volume": "legge1880-1",
+   "leaf": 437,
+   "page": "349",
+   "lines": [
+    [
+     437,
+     0
+    ],
+    [
+     437,
+     1
+    ]
+   ],
+   "parts": [
+    {
+     "leaf": 437,
+     "page": "349",
+     "text_layer": "CORONE SPLENDENS. (THE COMMON GREY CROW.)",
+     "text": "CORONE SPLENDENS. (THE COMMON GREY CROW.)",
+     "differences": []
+    }
+   ],
+   "level": "species",
+   "speaks_of": "“The Common Grey Crow”, Corone splendens: the card’s bird under an older genus name; “Corvus splendens, Vieill.” is the first of the names the book lists under the heading",
+   "scan": "https://archive.org/details/historyofbirdsof01legg/page/n436/mode/1up",
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; kept: cut again with the margin beside it and enlarged to 600 %, the mark after “SPLENDENS” is a round point on the line of the same size and place as the full stop that closes the heading “LOBIVANELLUS INDICUS.” of the second volume, set beside it; it has no tail; it is a full stop, cut by the edge of the first cut-out, and the first reading stands",
+    "second_reading_found": [
+     {
+      "same": false,
+      "differences": [
+       {
+        "words_have": "SPLENDENS.",
+        "picture_has": "SPLENDENS,",
+        "class": "punctuation"
+       }
+      ],
+      "note": "Not certain. The mark after SPLENDENS sits on the very right edge of the cut-out and is partly cut by it; what is left looks like a comma (a point with a small tail), not a clean full stop. It may be a full stop clipped by the edge; I could not read it for certain and did not decide in favour of the words. All letters and the second line (THE COMMON GREY CROW.) agree.",
+      "words": "CORONE SPLENDENS. (THE COMMON GREY CROW.)",
+      "then": "kept: cut again with the margin beside it and enlarged to 600 %, the mark after “SPLENDENS” is a round point on the line of the same size and place as the full stop that closes the heading “LOBIVANELLUS INDICUS.” of the second volume, set beside it; it has no tail; it is a full stop, cut by the edge of the first cut-out, and the first reading stands"
+     }
+    ]
+   }
+  }
+ ],
+ "items": [
+  {
+   "id": "range1",
+   "kind": "quotation",
+   "volume": "legge1880-1",
+   "leaf": 438,
+   "page": "350",
+   "lines": [
+    [
+     438,
+     6
+    ],
+    [
+     438,
+     7
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 438,
+     "page": "350",
+     "text_layer": "Distribution.—This Crow, which is very abundant in Ceylon within its limits, is localized in a curious manuer round the coast.",
+     "text": "Distribution.—This Crow, which is very abundant in Ceylon within its limits, is localized in a curious manner round the coast.",
+     "differences": [
+      {
+       "text_layer": "manuer",
+       "scan": "manner"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/historyofbirdsof01legg/page/n437/mode/1up",
+   "scans": [
+    "https://archive.org/details/historyofbirdsof01legg/page/n437/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "range4",
+   "kind": "quotation",
+   "volume": "legge1880-1",
+   "leaf": 438,
+   "page": "350",
+   "lines": [
+    [
+     438,
+     14
+    ],
+    [
+     438,
+     15
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 438,
+     "page": "350",
+     "text_layer": "It is chiefly confined to towns and their immediate environs, being found in the interior only as a straggler, and even then is not met with many miles from the coast.",
+     "text": "It is chiefly confined to towns and their immediate environs, being found in the interior only as a straggler, and even then is not met with many miles from the coast.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/historyofbirdsof01legg/page/n437/mode/1up",
+   "scans": [
+    "https://archive.org/details/historyofbirdsof01legg/page/n437/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "range5",
+   "kind": "quotation",
+   "volume": "legge1880-1",
+   "leaf": 438,
+   "page": "350",
+   "lines": [
+    [
+     438,
+     28
+    ],
+    [
+     438,
+     30
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 438,
+     "page": "350",
+     "text_layer": "This well-known bird inhabits the whole of India from the south to the Himalayas; it is found in Nepal, but does not extend as far into the range as the interior of Sikhim; it is obtained at Darjiling, however, wheuce there are specimens in the national collection.",
+     "text": "This well-known bird inhabits the whole of India from the south to the Himalayas; it is found in Nepal, but does not extend as far into the range as the interior of Sikhim; it is obtained at Darjiling, however, whence there are specimens in the national collection.",
+     "differences": [
+      {
+       "text_layer": "wheuce",
+       "scan": "whence"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/historyofbirdsof01legg/page/n437/mode/1up",
+   "scans": [
+    "https://archive.org/details/historyofbirdsof01legg/page/n437/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "range6",
+   "kind": "quotation",
+   "volume": "legge1880-1",
+   "leaf": 438,
+   "page": "350",
+   "lines": [
+    [
+     438,
+     30
+    ],
+    [
+     438,
+     32
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 438,
+     "page": "350",
+     "text_layer": "To the eastward of the Bay of Bengal the dark race, Corvus insolens of Hume, replaces it, but it reappears, whether as a migrant or resident is still uncertain, in Malacca.",
+     "text": "To the eastward of the Bay of Bengal the dark race, Corvus insolens of Hume, replaces it, but it reappears, whether as a migrant or resident is still uncertain, in Malacca.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/historyofbirdsof01legg/page/n437/mode/1up",
+   "scans": [
+    "https://archive.org/details/historyofbirdsof01legg/page/n437/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "range7",
+   "kind": "quotation",
+   "volume": "legge1880-1",
+   "leaf": 438,
+   "page": "350",
+   "lines": [
+    [
+     438,
+     36
+    ],
+    [
+     438,
+     36
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 438,
+     "page": "350",
+     "text_layer": "As regards the peninsula of India it extends as far to the north-west as Sindh, where it is plentiful.",
+     "text": "As regards the peninsula of India it extends as far to the north-west as Sindh, where it is plentiful.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/historyofbirdsof01legg/page/n437/mode/1up",
+   "scans": [
+    "https://archive.org/details/historyofbirdsof01legg/page/n437/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "habits3",
+   "kind": "quotation",
+   "volume": "legge1880-1",
+   "leaf": 439,
+   "page": "351",
+   "lines": [
+    [
+     439,
+     12
+    ],
+    [
+     439,
+     19
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 439,
+     "page": "351",
+     "text_layer": "In the bungalow verandah the Crow proves himself a terrible nuisance; seated on the tops of the green ‘tats,’ or slyly perched on the window-sill with his head awry, he does not scruple to pounce down, and in the momentary absence of the Ayah snatch the bread from the children’s hands, or dart into the nursery and upset the milk-jug on the table; or he will glide noiselessly through the breakfast-room window and in an instant pounce upon the sideboard or table, and having from afar selected the most tempting-looking cutlet or the best viand is off again before the Appu, who is laying “ master’s” breakfast, can, with a well-aimed blow, effectually stop the thief.",
+     "text": "In the bungalow verandah the Crow proves himself a terrible nuisance; seated on the tops of the green “tats,” or slyly perched on the window-sill with his head awry, he does not scruple to pounce down, and in the momentary absence of the Ayah snatch the bread from the children’s hands, or dart into the nursery and upset the milk-jug on the table; or he will glide noiselessly through the breakfast-room window and in an instant pounce upon the sideboard or table, and having from afar selected the most tempting-looking cutlet or the best viand is off again before the Appu, who is laying “ master’s” breakfast, can, with a well-aimed blow, effectually stop the thief.",
+     "differences": [
+      {
+       "text_layer": "‘tats,’",
+       "scan": "“tats,”"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/historyofbirdsof01legg/page/n438/mode/1up",
+   "scans": [
+    "https://archive.org/details/historyofbirdsof01legg/page/n438/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "habitat2",
+   "kind": "quotation",
+   "volume": "legge1880-1",
+   "leaf": 440,
+   "page": "352",
+   "lines": [
+    [
+     440,
+     5
+    ],
+    [
+     440,
+     7
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 440,
+     "page": "352",
+     "text_layer": "A striking instance of the Crow’s love of mischief and his innate impudence was exemplified at Colombo in his habit of annoying the unoffending little Grebes which frequented the lake; apparently for the sake of seeing them disappear under the water, he would dart down on them over and over again.",
+     "text": "A striking instance of the Crow’s love of mischief and his innate impudence was exemplified at Colombo in his habit of annoying the unoffending little Grebes which frequented the lake; apparently for the sake of seeing them disappear under the water, he would dart down on them over and over again.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/historyofbirdsof01legg/page/n439/mode/1up",
+   "scans": [
+    "https://archive.org/details/historyofbirdsof01legg/page/n439/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "size7",
+   "kind": "quotation",
+   "volume": "legge1880-1",
+   "leaf": 440,
+   "page": "352",
+   "lines": [
+    [
+     440,
+     14
+    ],
+    [
+     440,
+     17
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 440,
+     "page": "352",
+     "text_layer": "They are placed in the fork of a tree and made of sticks lined with coir-fibre, small roots, wool, hair, or any substance which will suit the purpose; the interior is very shallow m some and moderately deep in others, and usually measures about 6 inches across.",
+     "text": "They are placed in the fork of a tree and made of sticks lined with coir-fibre, small roots, wool, hair, or any substance which will suit the purpose; the interior is very shallow in some and moderately deep in others, and usually measures about 6 inches across.",
+     "differences": [
+      {
+       "text_layer": "shallow m some",
+       "scan": "shallow in some"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/historyofbirdsof01legg/page/n439/mode/1up",
+   "scans": [
+    "https://archive.org/details/historyofbirdsof01legg/page/n439/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "nest4",
+   "kind": "quotation",
+   "volume": "legge1880-1",
+   "leaf": 440,
+   "page": "352",
+   "lines": [
+    [
+     440,
+     17
+    ],
+    [
+     440,
+     18
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 440,
+     "page": "352",
+     "text_layer": "The eggs are from three to four in number and vary much in shape, although typically they are slightly pomted ovals.",
+     "text": "The eggs are from three to four in number and vary much in shape, although typically they are slightly pointed ovals.",
+     "differences": [
+      {
+       "text_layer": "pomted",
+       "scan": "pointed"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/historyofbirdsof01legg/page/n439/mode/1up",
+   "scans": [
+    "https://archive.org/details/historyofbirdsof01legg/page/n439/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "size8",
+   "kind": "quotation",
+   "volume": "legge1880-1",
+   "leaf": 440,
+   "page": "352",
+   "lines": [
+    [
+     440,
+     21
+    ],
+    [
+     440,
+     22
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 440,
+     "page": "352",
+     "text_layer": "They vary considerably in length, but not in general bulk, averaging about 1-4 by 1:06 inch, the largest that I have measured not exceeding 1°6 by 1:08 inch.",
+     "text": "They vary considerably in length, but not in general bulk, averaging about 1·4 by 1·06 inch, the largest that I have measured not exceeding 1·6 by 1·08 inch.",
+     "differences": [
+      {
+       "text_layer": "1-4 by 1:06",
+       "scan": "1·4 by 1·06"
+      },
+      {
+       "text_layer": "1°6 by 1:08",
+       "scan": "1·6 by 1·08"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/historyofbirdsof01legg/page/n439/mode/1up",
+   "scans": [
+    "https://archive.org/details/historyofbirdsof01legg/page/n439/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 2 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "nest5",
+   "kind": "quotation",
+   "volume": "legge1880-1",
+   "leaf": 440,
+   "page": "352",
+   "lines": [
+    [
+     440,
+     25
+    ],
+    [
+     440,
+     27
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 440,
+     "page": "352",
+     "text_layer": "Miscellaneous material is used for the construction of the nests, particularly in the matter of ning; and Blyth speaks of some nests being exclusively composed of wires taken from sodawater bottles, which had been purloined from heaps set aside by native servants for sale.",
+     "text": "Miscellaneous material is used for the construction of the nests, particularly in the matter of lining; and Blyth speaks of some nests being exclusively composed of wires taken from soda-water bottles, which had been purloined from heaps set aside by native servants for sale.",
+     "differences": [
+      {
+       "text_layer": "of ning",
+       "scan": "of lining"
+      },
+      {
+       "text_layer": "sodawater",
+       "scan": "soda-water"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/historyofbirdsof01legg/page/n439/mode/1up",
+   "scans": [
+    "https://archive.org/details/historyofbirdsof01legg/page/n439/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 2 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "name8",
+   "kind": "quotation",
+   "volume": "legge1880-1",
+   "leaf": 437,
+   "page": "349",
+   "lines": [
+    [
+     437,
+     11
+    ],
+    [
+     437,
+     11
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 437,
+     "page": "349",
+     "text_layer": "The Indian Hooded Crow, Kelaart; The Common Indian Crow, Jerdon.",
+     "text": "The Indian Hooded Crow, Kelaart; The Common Indian Crow, Jerdon.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/historyofbirdsof01legg/page/n436/mode/1up",
+   "scans": [
+    "https://archive.org/details/historyofbirdsof01legg/page/n436/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "name9",
+   "kind": "quotation",
+   "volume": "legge1880-1",
+   "leaf": 437,
+   "page": "349",
+   "lines": [
+    [
+     437,
+     12
+    ],
+    [
+     437,
+     13
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 437,
+     "page": "349",
+     "text_layer": "Kowa, Patti-kowa, Desi-kowa, Hind., in various districts; Kag or Kak, Beng.; Manchi-kaki, Telugu; Nalla-kaka, 'Tam. (Jerdon).",
+     "text": "Kowa, Patti-kowa, Desi-kowa, Hind., in various districts; Kag or Kak, Beng.; Manchi-kaki, Telugu; Nalla-kaka, Tam. (Jerdon).",
+     "differences": [
+      {
+       "text_layer": "'Tam.",
+       "scan": "Tam."
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/historyofbirdsof01legg/page/n436/mode/1up",
+   "scans": [
+    "https://archive.org/details/historyofbirdsof01legg/page/n436/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "name10",
+   "kind": "quotation",
+   "volume": "legge1880-1",
+   "leaf": 437,
+   "page": "349",
+   "lines": [
+    [
+     437,
+     14
+    ],
+    [
+     437,
+     15
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 437,
+     "page": "349",
+     "text_layer": "Karavi-kaka, lit. ‘* Low-caste Crow,” Sinhalese; Aakum, Ceylonese Tamils; Grdaya, Portuguese in Ceylon.",
+     "text": "Karavi-kaka, lit. “ Low-caste Crow,” Sinhalese; Kakum, Ceylonese Tamils; Gráya, Portuguese in Ceylon.",
+     "differences": [
+      {
+       "text_layer": "‘* Low-caste",
+       "scan": "“ Low-caste"
+      },
+      {
+       "text_layer": "Aakum",
+       "scan": "Kakum"
+      },
+      {
+       "text_layer": "Grdaya",
+       "scan": "Gráya"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/historyofbirdsof01legg/page/n436/mode/1up",
+   "scans": [
+    "https://archive.org/details/historyofbirdsof01legg/page/n436/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 3 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "size11",
+   "kind": "quotation",
+   "volume": "legge1880-1",
+   "leaf": 437,
+   "page": "349",
+   "lines": [
+    [
+     437,
+     16
+    ],
+    [
+     437,
+     18
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 437,
+     "page": "349",
+     "text_layer": "Adult male and female. Length 15:75 to 17-0 inches; wing 10-0 to 11-0; tail 6-0 to 6:5; tarsus 1-9 to 2:0; mid toe 1-4 to 1:5, claw (straight) 0°5; bill to gape 1-9 to 2-0. This species is as variable as the last in size, but females average smaller than males.",
+     "text": "Adult male and female. Length 15·75 to 17·0 inches; wing 10·0 to 11·0; tail 6·0 to 6·5; tarsus 1·9 to 2·0; mid toe 1·4 to 1·5, claw (straight) 0·5; bill to gape 1·9 to 2·0. This species is as variable as the last in size, but females average smaller than males.",
+     "differences": [
+      {
+       "text_layer": "15:75 to 17-0",
+       "scan": "15·75 to 17·0"
+      },
+      {
+       "text_layer": "wing 10-0 to 11-0",
+       "scan": "wing 10·0 to 11·0"
+      },
+      {
+       "text_layer": "tail 6-0 to 6:5",
+       "scan": "tail 6·0 to 6·5"
+      },
+      {
+       "text_layer": "tarsus 1-9 to 2:0",
+       "scan": "tarsus 1·9 to 2·0"
+      },
+      {
+       "text_layer": "toe 1-4 to 1:5",
+       "scan": "toe 1·4 to 1·5"
+      },
+      {
+       "text_layer": "(straight) 0°5",
+       "scan": "(straight) 0·5"
+      },
+      {
+       "text_layer": "gape 1-9 to 2-0",
+       "scan": "gape 1·9 to 2·0"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/historyofbirdsof01legg/page/n436/mode/1up",
+   "scans": [
+    "https://archive.org/details/historyofbirdsof01legg/page/n436/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 7 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "range11",
+   "kind": "quotation",
+   "volume": "legge1880-1",
+   "leaf": 438,
+   "page": "350",
+   "lines": [
+    [
+     438,
+     40
+    ],
+    [
+     438,
+     42
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 438,
+     "page": "350",
+     "text_layer": "It extends across to the Laceadive Islands, in which group Mr. Hume found it at Amini, and heard of it at one or two of the islands nearest Cannanore.",
+     "text": "It extends across to the Laccadive Islands, in which group Mr. Hume found it at Amini, and heard of it at one or two of the islands nearest Cannanore.",
+     "differences": [
+      {
+       "text_layer": "Laceadive",
+       "scan": "Laccadive"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/historyofbirdsof01legg/page/n437/mode/1up",
+   "scans": [
+    "https://archive.org/details/historyofbirdsof01legg/page/n437/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "habits6",
+   "kind": "quotation",
+   "volume": "legge1880-1",
+   "leaf": 438,
+   "page": "350",
+   "lines": [
+    [
+     438,
+     44
+    ],
+    [
+     438,
+     48
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 438,
+     "page": "350",
+     "text_layer": "He is gifted with as much as, if not more intelligence than any member of his sagacious family; and annoying as he is, on account of his large share of brains, he is nevertheless a most useful adjunct to the sanitary regulations of Indian towns. He thrives to a marvellous degree in all these, his prosperous condition depending mainly on his utter audacity, his entire disregard of man, his thieving propensities, and his accurate powers of observation.",
+     "text": "He is gifted with as much as, if not more intelligence than any member of his sagacious family; and annoying as he is, on account of his large share of brains, he is nevertheless a most useful adjunct to the sanitary regulations of Indian towns. He thrives to a marvellous degree in all these, his prosperous condition depending mainly on his utter audacity, his entire disregard of man, his thieving propensities, and his accurate powers of observation.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/historyofbirdsof01legg/page/n437/mode/1up",
+   "scans": [
+    "https://archive.org/details/historyofbirdsof01legg/page/n437/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "food6",
+   "kind": "quotation",
+   "volume": "legge1880-1",
+   "leaf": 439,
+   "page": "351",
+   "lines": [
+    [
+     439,
+     42
+    ],
+    [
+     439,
+     44
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 439,
+     "page": "351",
+     "text_layer": "T question, however, whether his absence from the towns would not im the end lead to much harm, for he is a most useful scavenger, and clears the streets and back premises of every thing thrown out from the houses, which would otherwise speedily decompose in the rays of the tropical sun.",
+     "text": "I question, however, whether his absence from the towns would not in the end lead to much harm, for he is a most useful scavenger, and clears the streets and back premises of every thing thrown out from the houses, which would otherwise speedily decompose in the rays of the tropical sun.",
+     "differences": [
+      {
+       "text_layer": "T question",
+       "scan": "I question"
+      },
+      {
+       "text_layer": "not im the",
+       "scan": "not in the"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/historyofbirdsof01legg/page/n438/mode/1up",
+   "scans": [
+    "https://archive.org/details/historyofbirdsof01legg/page/n438/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 2 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  }
+ ],
+ "page": {
+  "new_layout": {
+   "all": {
+    "items": [
+     "range1",
+     "range4",
+     "range5",
+     "range6",
+     "range7",
+     "habits3",
+     "habitat2",
+     "size7",
+     "nest4",
+     "size8",
+     "nest5",
+     "name8",
+     "name9",
+     "name10",
+     "size11",
+     "range11",
+     "habits6",
+     "food6"
+    ]
+   }
+  }
+ },
+ "left_out": [],
+ "dropped": [
+  {
+   "item": "name1",
+   "leaf": 437,
+   "parts": [
+    "Nat. viii. p. 44 (1816); Blyth, Cat."
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "name2",
+   "leaf": 437,
+   "parts": [
+    [
+     "A. S. B. p. 90",
+     "Ann. & Mag."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "name3",
+   "leaf": 437,
+   "parts": [
+    "Hist. 1854, xiii. p. 214; Horsf. & Moore, Cat."
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "name4",
+   "leaf": 437,
+   "parts": [
+    [
+     "E. I. Co. ii.",
+     "Butler, Str."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "name5",
+   "leaf": 437,
+   "parts": [
+    "Feath. 1875, p. 493; Hume, ibid. 1876, p. 463."
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "name6",
+   "leaf": 437,
+   "parts": [
+    "B. i. p. 14 (1870); Hume, Nests and Eggs, p. 413 (1873); id."
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "name7",
+   "leaf": 437,
+   "parts": [
+    [
+     "Feath. 1873, p.",
+     "1874, p. 418."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "size1",
+   "leaf": 437,
+   "parts": [
+    [
+     "Length 15:75 to",
+     "1-9 to 2-0."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "size2",
+   "leaf": 437,
+   "parts": [
+    "Tris dark brown; bill, legs, and feet black."
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "size3",
+   "leaf": 437,
+   "parts": [
+    [
+     "Birds of the",
+     "10-0 inches."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "nest1",
+   "leaf": 437,
+   "parts": [
+    [
+     "In the nest-plumage",
+     "the breast."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "size4",
+   "leaf": 437,
+   "parts": [
+    [
+     "The wings of",
+     "from Nepal."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "size5",
+   "leaf": 438,
+   "parts": [
+    [
+     "The wings of",
+     "10°55 inches."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "range2",
+   "leaf": 438,
+   "parts": [
+    [
+     "It is found on",
+     "any numbers."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "food1",
+   "leaf": 438,
+   "parts": [
+    [
+     "Its cessation on",
+     "most singular."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "range3",
+   "leaf": 438,
+   "parts": [
+    [
+     "For my part,",
+     "entirely absent."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "food2",
+   "leaf": 438,
+   "parts": [
+    [
+     "Even at small",
+     "of food."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "food3",
+   "leaf": 438,
+   "parts": [
+    [
+     "Mr. Nevill, in",
+     "rejects uninjured.”"
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "habits1",
+   "leaf": 438,
+   "parts": [
+    [
+     "I do not know",
+     "Ceylonese species."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "range8",
+   "leaf": 438,
+   "parts": [
+    [
+     "In Chota Nagpur",
+     "and villages."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "range9",
+   "leaf": 438,
+   "parts": [
+    [
+     "In the south",
+     "ranges at all."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "habits2",
+   "leaf": 438,
+   "parts": [
+    [
+     "Habits—The space allotted",
+     "Eastern towns."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "voice1",
+   "leaf": 439,
+   "parts": [
+    [
+     "But it was at",
+     "midday repast."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "size6",
+   "leaf": 439,
+   "parts": [
+    [
+     "Concerning the Crow’s",
+     "the robbers."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "food4",
+   "leaf": 439,
+   "parts": [
+    [
+     "The rice-basket is",
+     "her hut.”"
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "food5",
+   "leaf": 439,
+   "parts": [
+    [
+     "Notwithstanding its utter",
+     "enemy’s hand!"
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "habits4",
+   "leaf": 439,
+   "parts": [
+    [
+     "At certain hours",
+     "some time."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "habitat1",
+   "leaf": 440,
+   "parts": [
+    [
+     "Often at midday",
+     "all directions."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "habits5",
+   "leaf": 440,
+   "parts": [
+    [
+     "In the towns",
+     "noisy discussion."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "nest2",
+   "leaf": 440,
+   "parts": [
+    [
+     "Nidification—The breeding-season on",
+     "until July."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "nest3",
+   "leaf": 440,
+   "parts": [
+    [
+     "The nests are",
+     "the ground."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "range10",
+   "leaf": 440,
+   "parts": [
+    [
+     "Scarcely ever more",
+     "but one."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "size9",
+   "leaf": 440,
+   "parts": [
+    [
+     "It breeds in",
+     "in May.”"
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "size10",
+   "leaf": 440,
+   "parts": [
+    [
+     "The same variety",
+     "1:06 inch.”"
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  }
+ ],
+ "uses": [
+  "range1",
+  "range4",
+  "range5",
+  "range6",
+  "range7",
+  "habits3",
+  "habitat2",
+  "size7",
+  "nest4",
+  "size8",
+  "nest5",
+  "name8",
+  "name9",
+  "name10",
+  "size11",
+  "range11",
+  "habits6",
+  "food6"
+ ]
+}

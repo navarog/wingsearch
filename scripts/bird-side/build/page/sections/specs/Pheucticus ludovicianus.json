@@ -1,0 +1,932 @@
+{
+ "bird": "Pheucticus ludovicianus",
+ "slug": "rose-breasted-grosbeak",
+ "name": "Rose-Breasted Grosbeak",
+ "sources": {
+  "wikipedia": "Rose-breasted_grosbeak",
+  "wikidata": "Q839834"
+ },
+ "why": [
+  "The lead is the male’s rose-red breast: it gives the bird its name and its nickname, and the 1903 book’s praise of the bird for eye and ear stands right under it, beside the song.",
+  "Where the article gives numbers they are drawn: the length against the spread wings, the shares of food found in stomachs, how high the nests sit, and a life in the wild against a life in captivity. The map is the 1903 book’s for the United States and Cuba, and Wikipedia’s for Canada, Mexico and Central America. The page opens with the 1903 book’s own cut of the bird (Fig. 304, p. 448), which was set by eye in the second pass: the tool that looks for a figure finds only a band without text, and this cut stands beside the lines."
+ ],
+ "hero": {
+  "figure": "coues1903-1-leaf504",
+  "alt": "An old black-and-white engraving: a bird with a dark head and back, a thick pale bill and white marks on its dark wing, perched on a thin branch beside a tree trunk, with leafy twigs below it.",
+  "credit": "From Coues, 1903, vol. 1, p. 448. The caption says “Sheppard del. Nichols sc.”: drawn by Sheppard, engraved by Nichols."
+ },
+ "parts": [
+  {
+   "part": "lead",
+   "title": "The rose-red breast",
+   "tiles": [
+    {
+     "line": {
+      "id": "lead1",
+      "say": "A grown male in his breeding feathers has a patch of bright rose-red on a white breast. His head, back, wings and tail are black.",
+      "on": [
+       "wp:Description/p2/s1",
+       "wp:lead/p1/s3"
+      ]
+     },
+     "big": true
+    },
+    {
+     "line": {
+      "id": "lead2",
+      "say": "A 1903 book greets it as a splendid bird.",
+      "on": [
+       "habits1"
+      ]
+     },
+     "more": {
+      "id": "lead2q",
+      "quote": "habits1",
+      "from": "Few combine",
+      "to": "eye and ear"
+     }
+    },
+    {
+     "line": {
+      "id": "lead3",
+      "say": "The song is a quiet, mellow warble. It sounds like an American robin’s song, only sweeter and more refined.",
+      "on": [
+       "wp:Description/p4/s1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "size",
+   "title": "Size and look",
+   "tiles": [
+    {
+     "figs": [
+      {
+       "kicker": "How long",
+       "stat": {
+        "id": "len",
+        "fig": "18–22",
+        "unit": "cm",
+        "as": "18–22 cm",
+        "on": [
+         "wp:Description/p1/s1"
+        ],
+        "others": [
+         {
+          "id": "len-book",
+          "quote": "size2",
+          "from": "Length 7.75–8.50",
+          "to": "Length 7.75–8.50"
+         }
+        ]
+       }
+      },
+      {
+       "kicker": "Wings spread",
+       "stat": {
+        "id": "span",
+        "fig": "29–33",
+        "unit": "cm",
+        "as": "29–33 cm",
+        "on": [
+         "wp:Description/p1/s1"
+        ]
+       }
+      },
+      {
+       "kicker": "How heavy",
+       "stat": {
+        "id": "weight",
+        "fig": "35–65",
+        "unit": "g",
+        "as": "35–65 g",
+        "on": [
+         "wp:Description/p1/s1"
+        ]
+       }
+      }
+     ]
+    },
+    {
+     "ruler": {
+      "rows": [
+       {
+        "of": "len",
+        "label": "Its length"
+       },
+       {
+        "of": "span",
+        "label": "Its wings, spread",
+        "kind": "span"
+       }
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "look-f",
+      "say": "Male and female look clearly different. She is dark grey-brown above, with a white eyebrow stripe and a buff stripe over the top of her head. Below she is white with black streaks.",
+      "on": [
+       "wp:lead/p1/s4",
+       "wp:Description/p3/s1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "habitat",
+   "tiles": [
+    {
+     "line": {
+      "id": "hab1",
+      "say": "It breeds in open woods of deciduous trees (trees that drop their leaves), in cool-temperate country.",
+      "on": [
+       "wp:lead/p2/s1",
+       "wp:Distribution_and_habitat/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "hab2",
+      "say": "In winter it prefers woodland that is more open, or similar places where the trees stand loosely, such as parks, gardens, plantations and the edges of forests.",
+      "on": [
+       "wp:Distribution_and_habitat/p1/s4"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "hab3",
+      "say": "Seeing one on the ground is rare. It usually stays up among the treetops.",
+      "on": [
+       "wp:Diet/p1/s2"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "food",
+   "tiles": [
+    {
+     "tiles": [
+      {
+       "icon": "delapouite/flying-beetle",
+       "word": {
+        "id": "eat1",
+        "wpw": "wp:Diet/p1/s1",
+        "from": "insects"
+       }
+      },
+      {
+       "icon": "delapouite/grain",
+       "word": {
+        "id": "eat2",
+        "wpw": "wp:Diet/p1/s1",
+        "from": "seeds"
+       }
+      },
+      {
+       "icon": "delapouite/raspberry",
+       "word": {
+        "id": "eat3",
+        "wpw": "wp:Diet/p1/s1",
+        "from": "berries"
+       }
+      }
+     ],
+     "tiles_note": "A beetle stands for “insects”. All three words are Wikipedia’s."
+    },
+    {
+     "line": {
+      "id": "food1",
+      "say": "It gathers most of its food among the leaves of shrubs and trees. It also catches insects on the wing, and now and then takes nectar.",
+      "on": [
+       "wp:lead/p1/s2",
+       "wp:Diet/p1/s1"
+      ]
+     }
+    },
+    {
+     "ruler": {
+      "rows": [
+       {
+        "label": "Invertebrates, mostly beetles",
+        "stat": {
+         "id": "share-inv",
+         "fig": "52",
+         "unit": "%",
+         "as": "52%",
+         "on": [
+          "wp:Diet/p1/s6"
+         ]
+        }
+       },
+       {
+        "label": "Wild fruits",
+        "other": true,
+        "stat": {
+         "id": "share-fruit",
+         "fig": "19.3",
+         "unit": "%",
+         "as": "19.3%",
+         "on": [
+          "wp:Diet/p1/s6"
+         ]
+        }
+       },
+       {
+        "label": "Weed seeds",
+        "other": true,
+        "stat": {
+         "id": "share-seed",
+         "fig": "15.7",
+         "unit": "%",
+         "as": "15.7%",
+         "on": [
+          "wp:Diet/p1/s6"
+         ]
+        }
+       }
+      ],
+      "note": "Shares of what was found in the stomachs of grosbeaks from southern Canada and the north-central part of the United States. Two smaller shares, 6.5% each, were cultivated fruits and plants and other plant material."
+     }
+    }
+   ]
+  },
+  {
+   "part": "nesting",
+   "tiles": [
+    {
+     "figs": [
+      {
+       "kicker": "Eggs in a clutch",
+       "stat": {
+        "id": "clutch",
+        "fig": "1–5",
+        "unit": "eggs",
+        "as": "from 1 to 5 eggs",
+        "on": [
+         "wp:Breeding/p1/s9"
+        ]
+       },
+       "also": {
+        "label": "A 1903 book says:",
+        "stat": {
+         "id": "clutch-book",
+         "word": "nest1",
+         "from": "eggs 3–5, rarely only 2",
+         "to": "eggs 3–5, rarely only 2"
+        }
+       }
+      },
+      {
+       "kicker": "Days the eggs are sat on",
+       "stat": {
+        "id": "incub",
+        "fig": "11–14",
+        "unit": "days",
+        "as": "from 11 to 14 days",
+        "on": [
+         "wp:Breeding/p1/s10"
+        ]
+       }
+      }
+     ]
+    },
+    {
+     "line": {
+      "id": "nest1",
+      "say": "Male and female both seem to help choose the place and build the nest. It sits on a tree’s branch, over vines, or on any raised woody growth.",
+      "on": [
+       "wp:Breeding/p1/s6"
+      ]
+     },
+     "more": {
+      "id": "nest1b",
+      "say": "A 1903 book: a thin, flat nest in bushes and low trees, built chiefly of rootlets and other slender fibres.",
+      "on": [
+       "nest1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "eggs1",
+      "say": "The eggs are pale blue to green; their spots are between purplish and brownish red. A clutch normally has 3 or 4.",
+      "on": [
+       "wp:Breeding/p1/s9"
+      ]
+     },
+     "more": {
+      "id": "eggs1b",
+      "say": "The male does roughly a third of the sitting on the eggs, and the female the rest.",
+      "on": [
+       "wp:Breeding/p1/s10"
+      ]
+     }
+    },
+    {
+     "ruler": {
+      "rows": [
+       {
+        "label": "Nest heights recorded",
+        "stat": {
+         "id": "nest-h",
+         "fig": "0.8–16.7",
+         "unit": "m",
+         "as": "0.8 to 16.7 m",
+         "on": [
+          "wp:Breeding/p1/s7"
+         ]
+        }
+       },
+       {
+        "label": "Average nest height",
+        "other": true,
+        "stat": {
+         "id": "nest-avg",
+         "fig": "6",
+         "unit": "m",
+         "as": "averaging 6 m",
+         "on": [
+          "wp:Breeding/p1/s7"
+         ]
+        }
+       }
+      ],
+      "note": "Heights above the ground."
+     }
+    },
+    {
+     "card": {
+      "id": "card-nest",
+      "card": "nest"
+     },
+     "label": "On the game card, the nest is:"
+    }
+   ]
+  },
+  {
+   "part": "behaviour",
+   "title": "Behaviour and voice",
+   "tiles": [
+    {
+     "line": {
+      "id": "beh1",
+      "say": "A breeding bird is fairly territorial. Things change in winter: then it usually moves about in little groups, and sometimes a dozen or more flock together.",
+      "on": [
+       "wp:Migration/p1/s5"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "call",
+      "say": "Its call is sharp and sounds like “pink” or “pick”; it is a little like a woodpecker’s call.",
+      "on": [
+       "wp:Description/p4/s3"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "range",
+   "map": {
+    "fills": [
+     {
+      "area": "su-USB",
+      "kind": "breeds",
+      "word": {
+       "id": "map1",
+       "word": "range2",
+       "from": "Eastern U. S.",
+       "to": "Eastern U. S."
+      },
+      "why": {
+       "id": "map1w",
+       "quote": "range2",
+       "from": "breeds from the Middle States",
+       "to": "northward"
+      }
+     },
+     {
+      "area": "CUB",
+      "kind": "winters",
+      "word": {
+       "id": "map2",
+       "word": "range2",
+       "from": "winters extralimital in Cuba",
+       "to": "winters extralimital in Cuba"
+      }
+     }
+    ],
+    "not_drawn": [
+     {
+      "word": {
+       "id": "nd1",
+       "word": "range2",
+       "from": "British Provinces",
+       "to": "British Provinces"
+      },
+      "why": "an old name for a group of provinces; no area of the map’s set has that name"
+     },
+     {
+      "word": {
+       "id": "nd2",
+       "word": "range2",
+       "from": "N. to Labrador",
+       "to": "Missouri River plains"
+      },
+      "why": "limits (“N. to”, “W. … to”): the book says how far north and west the bird goes; a river valley and plains are no areas of the map’s set"
+     },
+     {
+      "word": {
+       "id": "nd3",
+       "word": "range2",
+       "from": "Central Am.",
+       "to": "Central Am."
+      },
+      "why": "these lands are filled for a sentence of Wikipedia’s that names Central America, and not for the book’s words"
+     },
+     {
+      "word": {
+       "id": "nd4",
+       "word": "range2",
+       "from": "northern S. Am.",
+       "to": "northern S. Am."
+      },
+      "why": "a part of a continent, told by a direction; no area of the map’s set has that name"
+     },
+     {
+      "word": {
+       "id": "nd5",
+       "word": "range2",
+       "from": "from the Middle States",
+       "to": "S. to the Carolinas"
+      },
+      "why": "limits (“from … northward”, “S. to”) and mountains: the book says where the breeding range begins; “the Middle States” is no area of the map’s set, and Kansas and the Carolinas lie inside the United States, already filled"
+     }
+    ]
+   },
+   "which": {
+    "id": "which",
+    "say": "The United States is filled whole, without Alaska and Hawaii, though the book says “Eastern” and has the bird breed from the Middle States, Kansas and so on northward, and in mountains south to the Carolinas. Cuba is filled as one of the book’s winter lands. “About this map” lists what the book names and the map does not draw.",
+    "on": [
+     "range2"
+    ]
+   },
+   "map_wikipedia": [
+    {
+     "area": "CAN",
+     "kind": "breeds",
+     "rule": "part",
+     "word": {
+      "id": "mapw1",
+      "wpw": "wp:Distribution_and_habitat/p1/s1",
+      "from": "most of Canada"
+     }
+    },
+    {
+     "area": "MEX",
+     "kind": "winters",
+     "rule": "part",
+     "word": {
+      "id": "mapw2",
+      "wpw": "wp:Distribution_and_habitat/p1/s2",
+      "from": "central-southern Mexico"
+     }
+    },
+    {
+     "area": [
+      "BLZ",
+      "GTM",
+      "HND",
+      "SLV",
+      "NIC",
+      "CRI",
+      "PAN"
+     ],
+     "kind": "winters",
+     "rule": "named",
+     "word": {
+      "id": "mapw3",
+      "wpw": "wp:Distribution_and_habitat/p1/s2",
+      "from": "Central America"
+     }
+    }
+   ],
+   "map_note": {
+    "text": "The United States and Cuba are filled from a 1903 book; Canada, Mexico and Central America from sentences of Wikipedia’s. Each is filled whole. South America is left plain: Venezuela and Peru, the far ends of the winter range in the second line below, would stand apart from the other fills. Of the Caribbean only Cuba is filled. Western Europe, where the bird is a very rare stray, is not filled.",
+    "of": [
+     "map1",
+     "map2",
+     "mapw1",
+     "mapw2",
+     "mapw3",
+     "rng1",
+     "rng2",
+     "rng3b"
+    ]
+   },
+   "tiles": [
+    {
+     "line": {
+      "id": "rng1",
+      "say": "It breeds in the north-eastern United States and over most of Canada.",
+      "on": [
+       "wp:Distribution_and_habitat/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "rng2",
+      "say": "It spends the winter in tropical America: from the central-southern part of Mexico, by way of the Caribbean and Central America, down to Venezuela and Peru.",
+      "on": [
+       "wp:lead/p2/s1",
+       "wp:Distribution_and_habitat/p1/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "rng3",
+      "say": "As a rule the journey south falls in October or late September, and the return in early May or late April.",
+      "on": [
+       "wp:Migration/p1/s2"
+      ]
+     },
+     "more": {
+      "id": "rng3b",
+      "say": "Very rarely, one turns up in western Europe as a stray.",
+      "on": [
+       "wp:Migration/p1/s4"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "conservation",
+   "title": "Conservation and life span",
+   "tiles": [
+    {
+     "status": {
+      "id": "status",
+      "wd": "P141"
+     }
+    },
+    {
+     "line": {
+      "id": "con1",
+      "say": "In the east of its summer range, numbers have fallen by more than 1.5% a year since 1966. In western parts of that range they rose by more than 1.5% a year over the same time.",
+      "on": [
+       "wp:Distribution_and_habitat/p1/s5"
+      ]
+     },
+     "more": {
+      "id": "con1b",
+      "say": "On the whole it is far from rare. Still, it cannot breed without mature woodland, and now and then one is caught to be a cage bird.",
+      "on": [
+       "wp:Status/p1/s5"
+      ]
+     }
+    },
+    {
+     "ruler": {
+      "rows": [
+       {
+        "label": "Wild birds: average maximum",
+        "stat": {
+         "id": "life-wild",
+         "fig": "7.3",
+         "unit": "years",
+         "as": "7.3 years",
+         "on": [
+          "wp:lead/p2/s2"
+         ]
+        }
+       },
+       {
+        "label": "In captivity",
+        "other": true,
+        "stat": {
+         "id": "life-cap",
+         "fig": "24",
+         "unit": "years",
+         "as": "up to 24 years",
+         "on": [
+          "wp:lead/p2/s2"
+         ],
+         "q": "up to"
+        }
+       }
+      ],
+      "note": "How long a grosbeak lives."
+     }
+    },
+    {
+     "line": {
+      "id": "con2",
+      "say": "Nests fail mainly because of predators. Blue jays, common grackles, raccoons, and grey and red squirrels are among those that take eggs and nestlings.",
+      "on": [
+       "wp:Longevity_and_mortality/p1/s7",
+       "wp:Longevity_and_mortality/p1/s8"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "fun",
+   "facts": [
+    {
+     "head": {
+      "id": "ff1",
+      "say": "Brown-headed cowbirds often pick this bird’s nest to lay in. But the grosbeak seems able to recognise a cowbird’s egg, and it has been seen driving cowbirds fiercely away from near the nest.",
+      "on": [
+       "wp:Longevity_and_mortality/p1/s3",
+       "wp:Longevity_and_mortality/p1/s4"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff2",
+      "say": "A chick weighs 5 grams when it hatches. From an age of 3 to 6 days on, it gains at least 3 grams every day.",
+      "on": [
+       "wp:Breeding/p1/s11"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff3",
+      "say": "Males start singing early: now and then one sings even before it has left its winter quarters.",
+      "on": [
+       "wp:Description/p4/s2"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "names",
+   "tiles": [
+    {
+     "line": {
+      "id": "nam1",
+      "say": "People also call it the “cut-throat”, because of its colouring.",
+      "on": [
+       "wp:lead/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam2",
+      "say": "Mathurin Jacques Brisson, a zoologist from France, described it in 1760 from a bird collected in Louisiana.",
+      "on": [
+       "wp:Taxonomy/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam3",
+      "say": "Pheucticus comes from an Ancient Greek word for “shy”. Ludovicianus points to Louisiana.",
+      "on": [
+       "wp:Taxonomy/p2/s1"
+      ]
+     },
+     "more": {
+      "id": "nam3b",
+      "say": "A 1903 book calls it the Rose-breasted Song Grosbeak.",
+      "on": [
+       "H:s"
+      ]
+     }
+    }
+   ]
+  }
+ ],
+ "candidates": [
+  {
+   "say": "Winter foods of note: the fruits of busy Lizzy, an introduced plant, and jacaranda seeds.",
+   "on": [
+    "wp:Diet/p1/s5"
+   ],
+   "why": "the page ran long; Food keeps the three pictures, the foraging and the shares found in stomachs"
+  },
+  {
+   "say": "Fruit like that of Trophis racemosa can draw wintering birds into gardens and parks, possibly to bird feeders too.",
+   "on": [
+    "wp:Diet/p1/s3"
+   ],
+   "why": "the page ran long"
+  },
+  {
+   "say": "Mulberries, blackberries, wheat, oats, garden peas and sunflower seeds are on its list too, and so are the blossoms and buds of trees.",
+   "on": [
+    "wp:Diet/p1/s4"
+   ],
+   "why": "the sentence’s list is unclear in places"
+  },
+  {
+   "say": "The young usually fledge when 9 to 13 days old; they need their parents for roughly 3 weeks.",
+   "on": [
+    "wp:Breeding/p1/s12"
+   ],
+   "why": "the page ran long, and the sentence does not say from when the 3 weeks are counted"
+  },
+  {
+   "say": "In the West Indies, migrants on the scales came to 43 g on average; Pennsylvania’s banded birds to about 45 g.",
+   "on": [
+    "wp:Description/p1/s2"
+   ],
+   "why": "two averages inside the span that is shown"
+  },
+  {
+   "say": "Of 70 migrating songbird species of the eastern United States, it was the only one whose males were shown to make sperm while still far to the south of where they breed.",
+   "on": [
+    "wp:Breeding/p1/s1"
+   ],
+   "why": "true and odd, but hard to put to a child of ten"
+  },
+  {
+   "say": "Late in the 1900s fires were put out on the Great Plains, forests spread, and the bird met and crossed with a form of the black-headed grosbeak.",
+   "on": [
+    "wp:Status/p1/s2",
+    "wp:Status/p1/s3"
+   ],
+   "why": "needs hybrids and subspecies explained; not for a child of ten"
+  },
+  {
+   "say": "In northern Ohio it bred seldom or never in the first ten years of the 1900s; today it is no uncommon breeder there.",
+   "on": [
+    "wp:Status/p1/s4"
+   ],
+   "why": "one district; the trend since 1966 is shown"
+  },
+  {
+   "say": "A count as of 1997 of banded grosbeaks found dead: 17.2% had hit things such as cars and buildings, 10% had been shot (mostly before 1960), cats had caught 3.6% and dogs 0.8%.",
+   "on": [
+    "wp:Longevity_and_mortality/p1/s5"
+   ],
+   "why": "the page ran long; four small shares that are hard to read without the rest of the count"
+  },
+  {
+   "say": "The oldest wild bird on record reached 12 years and 11 months.",
+   "on": [
+    "wp:Longevity_and_mortality/p1/s1"
+   ],
+   "why": "a record; the ruler shows the average maximum and the life in captivity"
+  },
+  {
+   "say": "A female is easily taken for a female black-headed grosbeak where the two species meet, in the middle of the United States and the south of central Canada.",
+   "on": [
+    "wp:Description/p3/s5"
+   ],
+   "why": "needs the other bird described; the page ran long"
+  },
+  {
+   "say": "Early in the 1900s, May and August were the months when migrants were mostly seen, more than April or September; today the birds seem to stay longer where they breed.",
+   "on": [
+    "wp:Migration/p1/s3"
+   ],
+   "why": "the article itself says only that it appears so; the page gives the usual months"
+  },
+  {
+   "say": "Nest building starts in early May in Tennessee at the earliest and in early June in Saskatchewan at the latest; eggs may be laid from the middle of May to the middle of July, as recorded in Quebec. The 1903 book says the eggs are laid in June.",
+   "on": [
+    "wp:Breeding/p1/s3",
+    "wp:Breeding/p1/s4",
+    "nest1"
+   ],
+   "why": "dates by place; the page gives the months of migration"
+  },
+  {
+   "say": "As a rule there is one brood a summer; a second is suspected for Canada, and has been proved in half-captive birds.",
+   "on": [
+    "wp:Breeding/p1/s5"
+   ],
+   "why": "the page ran long"
+  },
+  {
+   "say": "The 1903 book: eggs dull greenish, fully splashed and dotted with dark browns.",
+   "on": [
+    "nest1"
+   ],
+   "why": "the article’s egg colours stand on the face; the two do not quite agree, told in the doubts"
+  },
+  {
+   "say": "Adults are taken by Cooper’s and sharp-shinned hawks, northern harriers, eastern screech-owls and short-eared owls.",
+   "on": [
+    "wp:Longevity_and_mortality/p1/s9"
+   ],
+   "why": "a list of names; the robbers of nests are shown"
+  },
+  {
+   "say": "In Costa Rica, for example, wintering birds are found up to 1,500 metres above the sea.",
+   "on": [
+    "wp:Distribution_and_habitat/p1/s4"
+   ],
+   "why": "the page ran long"
+  },
+  {
+   "say": "Males tend to reach the breeding grounds ahead of the females, by a few days or up to a week. Pairs seem to form once they are there.",
+   "on": [
+    "wp:Breeding/p1/s2"
+   ],
+   "why": "the page ran long"
+  },
+  {
+   "say": "Northern birds, in particular, cross the United States on their way south, on the eastern side of the Rocky Mountains.",
+   "on": [
+    "wp:Distribution_and_habitat/p1/s2"
+   ],
+   "why": "the page ran long; the map fills the United States"
+  },
+  {
+   "say": "In 1766 Carl Linnaeus gave it the scientific name Loxia ludoviciana. Today its genus is Pheucticus.",
+   "on": [
+    "wp:Taxonomy/p1/s4",
+    "wp:Taxonomy/p1/s5",
+    "wp:Taxonomy/p1/s6",
+    "wp:Taxonomy/p1/s7"
+   ],
+   "why": "the page ran long; Its names keeps the first describer and what the names mean"
+  },
+  {
+   "say": "One study typically found cowbird eggs in fewer than 7% of its nests.",
+   "on": [
+    "wp:Longevity_and_mortality/p1/s4"
+   ],
+   "why": "the page ran long; the sentence still stands behind the fun fact on the cowbird"
+  },
+  {
+   "say": "It belongs to the cardinal family.",
+   "on": [
+    "wp:lead/p1/s1"
+   ],
+   "why": "the page ran long"
+  },
+  {
+   "say": "At every age, male or female, the bill is the colour of dusky horn; eyes and feet are dark. The 1903 book gives the grown male a white bill, greyish-blue feet and a brown iris.",
+   "on": [
+    "wp:Description/p1/s4",
+    "look1"
+   ],
+   "why": "the page ran long; the two sources do not agree on the bill, told in the doubts"
+  },
+  {
+   "say": "A male out of breeding plumage is largely white below, on the eyebrow and on the cheeks, and looks scaly above.",
+   "on": [
+    "wp:Description/p2/s3",
+    "wp:Description/p2/s4"
+   ],
+   "why": "a second plumage to explain; the lead keeps to the breeding male"
+  },
+  {
+   "say": "The 1903 book’s wingspan: “extent 12.00–13.00”, in inches.",
+   "on": [
+    "size2"
+   ],
+   "why": "it lies inside the article’s span; the book’s length stands behind the “i” of the length"
+  }
+ ],
+ "not_found": [],
+ "doubts": [
+  "The bill: the article calls it dusky horn-coloured, whatever the age or the sex; the 1903 book gives the adult male a white bill, greyish-blue feet and a brown iris. Neither is shown: the page ran long, and the look keeps to the plumage.",
+  "The clutch: the article gives 1 to 5 eggs and 3–4 as normal; the 1903 book 3–5, rarely only 2. Both are shown: the article’s span as the figure, the book’s words under it, the normal clutch in the line on the eggs.",
+  "The eggs’ colour: the article has them between pale blue and green, spotted purplish or brownish red; the 1903 book has them dull greenish with dark browns. The article’s stands on the face; the book’s is among the candidates.",
+  "Length and wingspan: the 1903 book’s 7.75–8.50 and 12.00–13.00 are inches (19.7–21.6 cm and 30.5–33 cm) and lie inside the article’s spans. The book’s length stands behind the “i” in the book’s own words and units; its extent is not shown. The card prints 33 cm.",
+  "The weight: Wikidata’s mass of 44 gram (marked adult weight, with a source of its own) lies between the article’s two averages, 43 g for migrants in the West Indies and about 45 g in Pennsylvania; the page shows the article’s span of 35–65 g alone.",
+  "Life span: the article says twice that wild birds have an average maximum life of 7.3 years, and once that the oldest wild bird on record reached 12 years and 11 months. The ruler shows the 7.3 years beside the 24 years of captivity; the record is among the candidates. What an average maximum is, the article does not explain, and the page keeps the term.",
+  "The nest: the 1903 book has it in bushes and low trees; the article has nests from 0.8 m up to 16.7 m, 6 m on average. Both are shown.",
+  "Egg dates: the 1903 book says the eggs are laid in June; the article has laying from the middle of May to the middle of July, recorded in Quebec. Neither is shown.",
+  "The map, the United States: the book’s “Eastern U. S.” fills the main part of the United States whole, as “Breeds”, for the book’s words that it breeds from the Middle States and Kansas northward. The article has it breed in the north-east of that land and cross the rest on migration.",
+  "The map, Canada: the book’s “British Provinces” is put among the places not drawn, as on the Red-shouldered Hawk’s page (no area of the set has that name), though it is an old way of naming what is Canada today. Canada is filled as “Breeds” for the article’s sentence (clause “part”: most of the land).",
+  "The map, Central America: the set’s area of that name holds Mexico, which the book’s “Central Am.” does not name. So the book’s words are put among the places not drawn, and the seven lands from Belize to Panama are filled for the article’s sentence (clause “named”), as on the Yellow-breasted Chat’s page. Mexico is filled for the same sentence (clause “part”: its central-southern part).",
+  "The map, the Caribbean: the article names the Caribbean as a winter land. The generator refuses that fill, because it would paint over the book’s Cuba; Cuba stays the book’s, and the rest of the Caribbean is not filled. The line under the map says so.",
+  "The map, South America: the book’s “northern S. Am.” is a part of a continent told by a direction and is not drawn. The article names Peru and Venezuela as the far ends of the winter range; neither touches a filled land (Colombia lies between them and Panama), and by the rule an end that would stand apart is not filled. Colombia is named only for one record in one range of hills. South America is left plain, and the line under the map says so.",
+  "The map, Europe: the article has the bird in western Europe only as a vagrant, and a very rare one: a hedge, not filled.",
+  "The status: Wikidata’s Least Concern is of the Red List’s edition 2021.3; the article says only that the IUCN does not count the bird as threatened, and names no year.",
+  "Not used from Wikidata: the range map image (no source, and a page reads nothing from a map of someone else’s) and “diel cycle: diurnality”, of which the article says nothing.",
+  "The article’s sentence that lists further foods is unclear in places (it sets raspberries among the seeds and ends on words that name no food); the page does not draw on it.",
+  "Explained on the page beyond the sources’ words: “deciduous” as trees that drop their leaves, and the article’s “supercilium” as an eyebrow stripe.",
+  "Length: 60 statements; the cuts made for length are among the candidates."
+ ],
+ "status_read": [
+  {
+   "on": "wp:Status/p1/s5",
+   "why": "says that the IUCN does not count the bird as threatened, which agrees with Wikidata’s Least Concern; it names no year"
+  }
+ ]
+}

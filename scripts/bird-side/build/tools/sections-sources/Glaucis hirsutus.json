@@ -1,0 +1,26 @@
+{
+ "bird": "Glaucis hirsutus",
+ "files": {
+  "sections/wikipedia/Rufous-breasted_hermit.html": {
+   "url": "https://en.wikipedia.org/wiki/Rufous-breasted_hermit",
+   "fetched": "2026-12-07T13:59:47Z",
+   "bytes": 175157,
+   "sha256": "ff744f0542e933407a728a9658133f0de233a903cf2396de00578bb493b2a441",
+   "licence": "CC BY-SA 4.0"
+  },
+  "sections/wikidata/Q1266303.json": {
+   "url": "https://www.wikidata.org/wiki/Special:EntityData/Q1266303.json",
+   "fetched": "2026-12-05T05:40:00Z",
+   "bytes": 124691,
+   "sha256": "e64958dad6fdeaf27ef46a164e41eb0e73f87ce21d25026845bfb719aae8113a",
+   "licence": "CC0 1.0"
+  },
+  "sections/wikidata/Q1266303.html": {
+   "url": "https://www.wikidata.org/wiki/Q1266303",
+   "fetched": "2026-12-07T13:59:52Z",
+   "bytes": 445030,
+   "sha256": "d02d54d918716a183cb97b0dbf610d663052e900825ee648e28ccb0cde06cbe3",
+   "licence": "CC0 1.0"
+  }
+ }
+}

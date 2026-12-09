@@ -1,0 +1,925 @@
+{
+ "about": "A second reader’s verdict on every line, note, title and name of a page in sections. Each reading is held to the very words read: “key_sha256” is the SHA-256 of the line, then “ ⟵ ”, then the words it rests on joined by “ ¦ ” (sections.reading_key); the generator makes those words anew from the pinned sources and looks the hash up. “rests_on” names where those words stand. The grounds themselves are not kept (they may be sentences of Wikipedia’s); a reader’s note is kept with any row of five words or more of such a sentence cut short. Written by tools/sections_readings.py.",
+ "readings": [
+  {
+   "bird": "Phaethornis longirostris",
+   "fact": "lead1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "This hummingbird has a long bill that curves downward.",
+   "key_sha256": "ce87a471a89803733b95a6b3a3bc71732cc8a835f80e0b6f763d2d66eb559c05",
+   "note": "The grounds say \"a long decurved bill\" and \"in the family […]\".",
+   "rests_on": [
+    "wp:Description/p1/s5",
+    "wp:lead/p1/s1"
+   ]
+  },
+  {
+   "bird": "Phaethornis longirostris",
+   "fact": "lead2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A female’s bill is shorter than a male’s, but more curved.",
+   "key_sha256": "bfd644b7e21c462a3b7a54de250528c51d30ce0cdbe487900812a50b56f65c99",
+   "note": "The grounds say \"the female's being […]\".",
+   "rests_on": [
+    "wp:Description/p1/s5"
+   ]
+  },
+  {
+   "bird": "Phaethornis longirostris",
+   "fact": "lead3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The tip of a grown male’s bill is like a dagger.",
+   "key_sha256": "732dd64f55546eabd0103537e2220ed153470397e936277b7163a93507b2391c",
+   "note": "The grounds say \"mature males … use its dagger […]\"; the tip is called dagger-like.",
+   "rests_on": [
+    "wp:Breeding/p2/s3"
+   ]
+  },
+  {
+   "bird": "Phaethornis longirostris",
+   "fact": "lead3b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It seems that grown males use this tip at the lek, where males sing in a group, in defence against other males.",
+   "key_sha256": "7bce92f9affe0223551c6547c4c2edc4b06746f3cd54093d7cd2c338df718b18",
+   "note": "\"appear to use … to defend against […]\" keeps its hedge in \"It seems\". \"sing in communal leks\" carries \"where males sing in a group\".",
+   "rests_on": [
+    "wp:Breeding/p2/s3",
+    "wp:Breeding/p2/s1"
+   ]
+  },
+  {
+   "bird": "Phaethornis longirostris",
+   "fact": "len",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "How long: 13–16 cm",
+   "key_sha256": "e4bcbfe02bab6bf34304fe99224f640df6a8ead1538fc21f8a76a9be1cf2a8e6",
+   "note": "The grounds say \"13 to 16 cm … long\".",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Phaethornis longirostris",
+   "fact": "w-m",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "A male’s weight: 5–7.5 g",
+   "key_sha256": "aafbbe055c13d16c5bbf0f9a461a356d88d8ead3c66d5b227b9208fb525dffc1",
+   "note": "The grounds say \"Males weigh 5 […]\".",
+   "rests_on": [
+    "wp:Description/p1/s2"
+   ]
+  },
+  {
+   "bird": "Phaethornis longirostris",
+   "fact": "w-f",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "A female’s weight: 4–6.5 g",
+   "key_sha256": "403b4d7ec97370196e8b2ecd4b0a75552569d433ef0be2d146dce481c412579f",
+   "note": "The grounds say \"females 4 to […]\".",
+   "rests_on": [
+    "wp:Description/p1/s2"
+   ]
+  },
+  {
+   "bird": "Phaethornis longirostris",
+   "fact": "look1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Underneath, the subspecies longirostris is brownish to grayish; above, it is greenish-brown.",
+   "key_sha256": "fae39a6b6e9b23afd0f474fce920a79252851076bd316fd33870563f004308ae",
+   "note": "The grounds say \"greenish-brown upperparts […]\" of the nominate subspecies.",
+   "rests_on": [
+    "wp:Description/p1/s3"
+   ]
+  },
+  {
+   "bird": "Phaethornis longirostris",
+   "fact": "look1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its middle tail feathers are long and end in long white tips. Its uppertail coverts carry bands of ochre, dark and light.",
+   "key_sha256": "c82cdf1a3d14cfe45f87ea1cf08f76002abbd5049f10963743f9fc6697dcd9ba",
+   "note": "The grounds say \"uppertail coverts have […]\".",
+   "rests_on": [
+    "wp:Description/p1/s4"
+   ]
+  },
+  {
+   "bird": "Phaethornis longirostris",
+   "fact": "look2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The subspecies cephalus looks similar, but towards the south of its range its underparts turn more ochraceous. Susurrus is coloured much like cephalus, but is larger.",
+   "key_sha256": "004adf4107703ebe40aa705e0bb01b432326bcb8a3a268380305d06fe0796103",
+   "note": "The grounds say \"underparts become more […]\" and \"susurrus is larger […]\".",
+   "rests_on": [
+    "wp:Description/p1/s6",
+    "wp:Description/p1/s7"
+   ]
+  },
+  {
+   "bird": "Phaethornis longirostris",
+   "fact": "look3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Baroni has a whiter belly than the other subspecies; above it is a dull metallic green.",
+   "key_sha256": "0f37c10e869a2b92057b3637bc219f89097a556923a047b5ce11efa97e4c761f",
+   "note": "The grounds say baroni's \"upperparts are […]\"; the line says the same.",
+   "rests_on": [
+    "wp:Description/p1/s8"
+   ]
+  },
+  {
+   "bird": "Phaethornis longirostris",
+   "fact": "hab1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It lives in the understory and at the edges of landscapes of many kinds.",
+   "key_sha256": "f8883afd3cad9861211743b087ff6c0f0515d49fb70f950be0fe6f409d5261ac",
+   "note": "\"inhabits the understory […]\" is carried by \"understory and at the edges of landscapes of many kinds\".",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p2/s1"
+   ]
+  },
+  {
+   "bird": "Phaethornis longirostris",
+   "fact": "hab1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Among them are cloudforest, rainforest, gallery forest, tall secondary forest and humid semi-deciduous forest.",
+   "key_sha256": "30341551ff95306eac9d7930a585929e7fae23f53fa0c19be6477c2c0f694f69",
+   "note": "The grounds say \"including rainforest, tall […]\". \"Among them\" keeps the open list, and all five names match.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p2/s1"
+   ]
+  },
+  {
+   "bird": "Phaethornis longirostris",
+   "fact": "height",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "In northern Colombia, recorded up to: 2,500 m",
+   "key_sha256": "45b8f100dcc735e26b8d55d1f769cbf36e3f637afba22aa8e935a331816d58a3",
+   "note": "The grounds say \"to 2,500 m […]\" under \"It has been […]\". The number, unit, place and the sense of \"up to\" all match.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p2/s2"
+   ]
+  },
+  {
+   "bird": "Phaethornis longirostris",
+   "fact": "hab2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Eastern Mexico has records up to 1,500 m, Costa Rica up to 1,000 m and Peru up to 400 m, each counted from sea level.",
+   "key_sha256": "006017dce1d62912eef3e8bb58407eddc863304db7ae040631b296ec5b79c632",
+   "note": "The sentence reads \"recorded from sea […] … in eastern Mexico, … to 400 m … in Peru\". \"From sea level\" governs each span, and the figures match.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p2/s2"
+   ]
+  },
+  {
+   "bird": "Phaethornis longirostris",
+   "fact": "hab2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In Ecuador the records go at least as high as 1,300 m, and possibly as high as 1,700 m.",
+   "key_sha256": "be066e440b0188997858daaf94df2a9aab014a8d3b10e53ada57e59a271a971e",
+   "note": "The grounds say \"to at least […] … in Ecuador\". Both hedges are kept.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p2/s2"
+   ]
+  },
+  {
+   "bird": "Phaethornis longirostris",
+   "fact": "food1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Nectar is its food. To get it, the bird makes a round of flowering plants of many kinds.",
+   "key_sha256": "ba44b4bcc574dd36ff657180865add803856852c86e10347bc62805d56879092",
+   "note": "The grounds say \"visiting a circuit […]\", and \"a round of flowering plants of many kinds\" matches. \"Nectar is its food\" does not say \"only\", and food3 adds arthropods.",
+   "rests_on": [
+    "wp:Feeding/p1/s1"
+   ]
+  },
+  {
+   "bird": "Phaethornis longirostris",
+   "fact": "food1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It is what is called a “trap-line” feeder, and so are other hermit hummingbirds.",
+   "key_sha256": "c4112f1773d4bd949a5f04e803f7dc362c49e8371458cecc38a98de86c6cd01d",
+   "note": "The grounds say \"is a \\\"trap […]\"; the line says the same.",
+   "rests_on": [
+    "wp:Feeding/p1/s1"
+   ]
+  },
+  {
+   "bird": "Phaethornis longirostris",
+   "fact": "food2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Among the plants it goes to are Passiflora, Aphelandra, Costus and Heliconia.",
+   "key_sha256": "f28c8e9d4155fd203d64c08ac19feeab83d121f3a2988315838cce496d3b68e3",
+   "note": "The grounds say \"Examples include Heliconia […]\" of the plants it visits. \"Among the plants\" keeps the sense of examples.",
+   "rests_on": [
+    "wp:Feeding/p1/s2",
+    "wp:Feeding/p1/s1"
+   ]
+  },
+  {
+   "bird": "Phaethornis longirostris",
+   "fact": "food3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It eats small arthropods as well.",
+   "key_sha256": "7966e4f60c78db29f08ab07dab779cb2200eb14f12222da170360836eb3d40ab",
+   "note": "The grounds say \"It also consumes […].\"",
+   "rests_on": [
+    "wp:Feeding/p1/s3"
+   ]
+  },
+  {
+   "bird": "Phaethornis longirostris",
+   "fact": "clutch",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Eggs in a clutch: 2 eggs",
+   "key_sha256": "05cb76e704077bc06f1b1b5ee41a1a4a013b46da606e2d79495d5211063d8a9f",
+   "note": "\"The clutch size […]\" gives the figure and its name.",
+   "rests_on": [
+    "wp:Breeding/p1/s3"
+   ]
+  },
+  {
+   "bird": "Phaethornis longirostris",
+   "fact": "incub",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Days on the eggs: 17–18 days",
+   "key_sha256": "1c3bb7ebaccd119e8799999b3c508305cfdf29c5c07506b150326598d046d621",
+   "note": "\"The incubation period […]\" gives the same span, unit and name.",
+   "rests_on": [
+    "wp:Breeding/p1/s3"
+   ]
+  },
+  {
+   "bird": "Phaethornis longirostris",
+   "fact": "fledge",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "From hatching to fledging: 22–23 days",
+   "key_sha256": "aeed7acd70a966ddb1ead319ebb3008bd9993c6e5112da3d818d63e9ae1072d5",
+   "note": "\"fledging 22 to […]\" gives the same span, measured from hatching.",
+   "rests_on": [
+    "wp:Breeding/p1/s3"
+   ]
+  },
+  {
+   "bird": "Phaethornis longirostris",
+   "fact": "nest1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its nest is a cup shaped like a cone, built of spider silk and plant fibers. It hangs under a leaf that droops.",
+   "key_sha256": "0e0e104e46cfe2feece781d27bbfb14c54cb251f68a03433f8cbe3bea01c1706",
+   "note": "\"a cone-shaped […]\" carries every part of the line.",
+   "rests_on": [
+    "wp:Breeding/p1/s2"
+   ]
+  },
+  {
+   "bird": "Phaethornis longirostris",
+   "fact": "eggs1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A clutch is two eggs. The time of year when the birds breed differs a great deal across the range.",
+   "key_sha256": "045582e4d53264e1a639ae09bd1e2f29aca91a81996edc694db72e6aeff36209",
+   "note": "\"The clutch size […]\" and \"breeding seasons vary […]\" carry both sentences.",
+   "rests_on": [
+    "wp:Breeding/p1/s3",
+    "wp:Breeding/p1/s1"
+   ]
+  },
+  {
+   "bird": "Phaethornis longirostris",
+   "fact": "season",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In Mexico the season lasts from April to July and in Panama from May to September. In Colombia it starts in January and ends in April or May.",
+   "key_sha256": "9fb9a7a1584a6d491a44c7a95e0d60b0c5a7ff955517ef58ebf1e0e71f5e2094",
+   "note": "\"from April to […]\" is matched exactly, with \"April or May\" kept.",
+   "rests_on": [
+    "wp:Breeding/p1/s1"
+   ]
+  },
+  {
+   "bird": "Phaethornis longirostris",
+   "fact": "lek",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Birds in one lek: up to 25 birds",
+   "key_sha256": "fb6ad4f851edb0fa4deefb1f7fe51b60201feae7a327dd39c20bd3ebd5fc5446",
+   "note": "\"communal leks of […]\" gives the figure, and the line keeps \"up to\".",
+   "rests_on": [
+    "wp:Breeding/p2/s1"
+   ]
+  },
+  {
+   "bird": "Phaethornis longirostris",
+   "fact": "beh1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "When it is breeding season, the males come together in leks and sing.",
+   "key_sha256": "6559236231fdfc638e6858173e29955c662fe47d43c74a10d33767c9ac23b214",
+   "note": "\"During the breeding […]\" carries the line.",
+   "rests_on": [
+    "wp:Breeding/p2/s1"
+   ]
+  },
+  {
+   "bird": "Phaethornis longirostris",
+   "fact": "song1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The three northern subspecies sing one piercing “sweeup” after another, without a break. The notes usually slur upward.",
+   "key_sha256": "5a3aec6a378dbf09de3c6b967530601cc5d36f1240489d2849c0ba038af37dd2",
+   "note": "\"a continuous series […]\": the line keeps \"usually\", and \"without a break\" renders \"continuous\".",
+   "rests_on": [
+    "wp:Vocalization/p1/s1"
+   ]
+  },
+  {
+   "bird": "Phaethornis longirostris",
+   "fact": "call1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "When they call, often in flight, it is an explosive, sharp “week!”.",
+   "key_sha256": "620f82b62602728197c86e450e9548c398728ecea87fa9be7a051cb36ac02029",
+   "note": "\"a sharp, explosive […]\": the line keeps the hedge \"often\".",
+   "rests_on": [
+    "wp:Vocalization/p1/s2"
+   ]
+  },
+  {
+   "bird": "Phaethornis longirostris",
+   "fact": "song2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The subspecies baroni sings an unbroken string of chipping notes, like a sparrow’s: “tchee..tchee..tchee”.",
+   "key_sha256": "b41869954326583a789ec5beca292dd4d8209e66fdbc48995714b54bff713c12",
+   "note": "Matches \"a continuous series […]..'\" for P. l. baroni. Dropping \"single\" is only an omission.",
+   "rests_on": [
+    "wp:Vocalization/p1/s3"
+   ]
+  },
+  {
+   "bird": "Phaethornis longirostris",
+   "fact": "call2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A thin “seep” is its call, and that too is given in flight.",
+   "key_sha256": "208514e71ce8e10076925e47aeb5ddcd67bb34448c0907859def56cec82ee4a9",
+   "note": "Matches \"Its call is […].\"",
+   "rests_on": [
+    "wp:Vocalization/p1/s4"
+   ]
+  },
+  {
+   "bird": "Phaethornis longirostris",
+   "fact": "which",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Mexico is filled whole, though the sentence names central Mexico, where the range begins. “Central America” is drawn as seven countries: Guatemala, Belize, El Salvador, Honduras, Nicaragua, Costa Rica and Panama. Colombia, Ecuador and Peru are each filled whole; Peru is the far end of the range.",
+   "key_sha256": "d34fd31b21f82bd220be856a281ae66287480d5c63e458980503125deb18166a",
+   "note": "The note describes the legend correctly. \"central Mexico\" is drawn as all of Mexico, and \"Central America\" as the seven listed countries. \"from central Mexico ... into Peru\" makes Peru the far end of the range.",
+   "rests_on": [
+    "wp:lead/p1/s2"
+   ]
+  },
+  {
+   "bird": "Phaethornis longirostris",
+   "fact": "rng1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its range begins in central Mexico. From there it runs south through Central America, then Colombia and Ecuador, and on into Peru.",
+   "key_sha256": "ebb6e41c84b11885f1d068bc135a982d89507559522def0c86b8cef69bf6c657",
+   "note": "Restates \"from central Mexico […]\".",
+   "rests_on": [
+    "wp:lead/p1/s2"
+   ]
+  },
+  {
+   "bird": "Phaethornis longirostris",
+   "fact": "rng2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Nobody knows of it making big journeys. But it is thought to wander over short distances.",
+   "key_sha256": "386e738ae4b0dbee500cd608b1306b1ef128b911c86ca30485f818e53cc38a56",
+   "note": "\"not known to […]\". The hedge \"thought\" is kept.",
+   "rests_on": [
+    "wp:Movement/p1/s1"
+   ]
+  },
+  {
+   "bird": "Phaethornis longirostris",
+   "fact": "con1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The IUCN has assessed this bird and the “Ecuadorian hermit” separately. The IUCN follows a handbook that treats the subspecies baroni as a species of its own, under that name.",
+   "key_sha256": "ce98ab189e2f768f867ea86c9ea7f67f97743d21d2183139757118258cecc98c",
+   "note": "\"The IUCN follows […]'\". Leaving out Least Concern is an omission, not a fault.",
+   "rests_on": [
+    "wp:Status/p1/s1",
+    "wp:Taxonomy_and_systematics/p3/s1"
+   ]
+  },
+  {
+   "bird": "Phaethornis longirostris",
+   "fact": "con1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "For both, the size of the population and its trend are unknown.",
+   "key_sha256": "3d74dbe2fc14300350dea5b7c98f082bb337531046efbb147c07b52fe6eaae2c",
+   "note": "\"The population sizes […].\"",
+   "rests_on": [
+    "wp:Status/p1/s2"
+   ]
+  },
+  {
+   "bird": "Phaethornis longirostris",
+   "fact": "con2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The range of the subspecies susurrus is small, which potentially puts it at risk.",
+   "key_sha256": "6aa264602e304a8566bf7f18570e89c0878686ff0a6ecaf9ea34a2816d436cf0",
+   "note": "\"has a small […]\". The hedge \"potentially\" is kept.",
+   "rests_on": [
+    "wp:Status/p1/s3"
+   ]
+  },
+  {
+   "bird": "Phaethornis longirostris",
+   "fact": "con3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The subspecies cephalus is found in many protected areas of Costa Rica.",
+   "key_sha256": "12e81313240314823fb152fb0c806040e983f41f88f58fd9cda469a1305dec08",
+   "note": "\"occurs in many […]\".",
+   "rests_on": [
+    "wp:Status/p1/s4"
+   ]
+  },
+  {
+   "bird": "Phaethornis longirostris",
+   "fact": "con3b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Baroni is thought fairly common all through its range, and some protected areas have it too.",
+   "key_sha256": "24cc4384cc14100c7a1249838724f90e9be1d6411d2345dfdbef02e2702f4683",
+   "note": "\"considered fairly common […]\". \"thought\" keeps the hedge of \"considered\", and \"some\" is kept.",
+   "rests_on": [
+    "wp:Status/p1/s5"
+   ]
+  },
+  {
+   "bird": "Phaethornis longirostris",
+   "fact": "ff1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Singing at the lek is a contest. It can take up half the hours of daylight, and is meant to attract females.",
+   "key_sha256": "2225a9602af3196f3564d244a0ec28fabd52ca0a7d6c0a1b96f2c071a6a1577b",
+   "note": "\"Competitive lek singing […]\". The hedge \"can\" is kept as \"can take up\".",
+   "rests_on": [
+    "wp:Breeding/p2/s2"
+   ]
+  },
+  {
+   "bird": "Phaethornis longirostris",
+   "fact": "ff2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "As a display, the males wiggle their long tails.",
+   "key_sha256": "ba1cf4603578e84b67571597c3e30c99b7f807a6d0b46b1df63332e1e368eac0",
+   "note": "\"male long-billed hermits ... also wiggle their […]\". Leaving out \"During the breeding season\" is an omission, not an addition.",
+   "rests_on": [
+    "wp:Breeding/p2/s1"
+   ]
+  },
+  {
+   "bird": "Phaethornis longirostris",
+   "fact": "nam1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Often it has been counted as one species with today’s long-tailed hermit, a bird from east of the Andes.",
+   "key_sha256": "fd330b4289e2f84ea4f75e5a5a3ad09fc14f1c4bb22ddb78d586011d6025f366",
+   "note": "\"It has often […]\". The hedge \"often\" is kept.",
+   "rests_on": [
+    "wp:Taxonomy_and_systematics/p1/s1"
+   ]
+  },
+  {
+   "bird": "Phaethornis longirostris",
+   "fact": "nam1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Back then the two were the western and the eastern long-tailed hermit. After the split the western one got a new name, and the other lost its “eastern”.",
+   "key_sha256": "0ac1602931693ffced7d993627d624672f38b840b4aeb39b1f739a46be426cd6",
+   "note": "\"called the western […]\" is retold faithfully.",
+   "rests_on": [
+    "wp:Taxonomy_and_systematics/p1/s2"
+   ]
+  },
+  {
+   "bird": "Phaethornis longirostris",
+   "fact": "nam2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Two ornithological committees and the Clements taxonomy give this bird four subspecies.",
+   "key_sha256": "3524bf741af7b39c6b7f22e84e5f3aa86ac3689a70ba4c17cbfb0a06dcf0fb5a",
+   "note": "The grounds name SACC and IOC, two committees, plus \"the Clements taxonomy\", which \"assign these four subspecies\".",
+   "rests_on": [
+    "wp:Taxonomy_and_systematics/p2/s1"
+   ]
+  },
+  {
+   "bird": "Phaethornis longirostris",
+   "fact": "nam2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A handbook of BirdLife International treats one of them, baroni, as a species apart, the “Ecuadorian hermit”. One of the committees, the SACC, had turned that down in 2006.",
+   "key_sha256": "75a3a33b4b0726f35a6c5e1b0e8ba90afb513f7459ceda26f36e8af09cc3a029",
+   "note": "\"BirdLife International's Handbook […]'\" and \"The SACC in […]\".",
+   "rests_on": [
+    "wp:Taxonomy_and_systematics/p3/s1",
+    "wp:Taxonomy_and_systematics/p3/s2",
+    "wp:Taxonomy_and_systematics/p2/s1"
+   ]
+  },
+  {
+   "bird": "Phaethornis longirostris",
+   "fact": "nam3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It is a hummingbird, of the family Trochilidae. Its scientific name is Phaethornis longirostris.",
+   "key_sha256": "feadff66c7cd8087152be59612497aeb2488637b0d4c89dfa5900a6d1fd88592",
+   "note": "\"The long-billed […]\".",
+   "rests_on": [
+    "wp:lead/p1/s1"
+   ]
+  },
+  {
+   "bird": "Phaethornis longirostris",
+   "fact": "nf-span",
+   "kind": "none",
+   "round": "601",
+   "verdict": "true",
+   "line": "Looked for, and not found: a wingspan. Read for it: Wikipedia, “Long-billed hermit”, the revision of 11 October 2026: no sentence, list, table or caption gives one. Wikidata, item Q1055821, as it stood on 21 August 2026: no wingspan.",
+   "key_sha256": "a12d305153f0fe558a336a31fa1f27cc0960caa6cd531db73fd4901f9c29f9e0",
+   "note": "No sentence, list, caption or box row of the article gives a wingspan; the Wikidata statements read include no P2050."
+  },
+  {
+   "bird": "Phaethornis longirostris",
+   "fact": "note-1",
+   "kind": "note",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "The males are the heavier birds.",
+   "key_sha256": "b0f522bd39ff37add47afabc576a0390454adb0398f0505fc3ccef98d4c573c4",
+   "note": "The grounds give only overlapping ranges: \"Males weigh 5 […]\". \"The males are the heavier birds\" can be read as saying every male outweighs every female, which these ranges do not carry.",
+   "rests_on": [
+    "wp:Description/p1/s2",
+    "wp:Description/p1/s2"
+   ]
+  },
+  {
+   "bird": "Phaethornis longirostris",
+   "fact": "note-2",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The map is filled only for one sentence of Wikipedia’s, the one that the first line below retells. Mexico is filled whole, though that sentence has the range begin in central Mexico. “Central America” is drawn as seven countries. Colombia, Ecuador and Peru are each filled whole: the sentence gives no more than their names, and Peru is where the range ends. The lines on heights, further up this page, name eastern Mexico and northern Colombia; on the map both lands are filled whole.",
+   "key_sha256": "f49dd1ef7be717ae27719b83e4a64b463ec86664b29e7d3d66aab404b6a6609f",
+   "note": "The map fills Mexico, the seven Central American countries, Colombia, Ecuador and Peru, as said; the sentence reads \"from central Mexico ... into Peru\". The heights sentence names \"eastern Mexico\" and \"northern Colombia\", and the note says correctly that both are filled whole.",
+   "rests_on": [
+    "wp:lead/p1/s2",
+    "wp:lead/p1/s2",
+    "wp:lead/p1/s2",
+    "wp:lead/p1/s2",
+    "wp:lead/p1/s2",
+    "wp:lead/p1/s2",
+    "wp:Distribution_and_habitat/p2/s2",
+    "wp:Distribution_and_habitat/p2/s2"
+   ]
+  },
+  {
+   "bird": "Phaethornis longirostris",
+   "fact": "map-1",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Mexico” is filled and listed under “Lives”, for these words of Wikipedia’s: “central Mexico”. The page fills it by this clause of its rule: the sentence names a part of the land; a part fills the land whole, as a book’s part does.",
+   "key_sha256": "642b513c62672fc15df5277dae92603853c8fa26d8156a2f213777c5fa9ff3f8",
+   "note": "\"It is found […]\" says the bird lives in part of Mexico, central Mexico and the land south of it. Under the page's clause that part fills the land whole.",
+   "rests_on": [
+    "wp:lead/p1/s2"
+   ]
+  },
+  {
+   "bird": "Phaethornis longirostris",
+   "fact": "map-2",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the areas “Guatemala”, “Belize”, “El Salvador”, “Honduras”, “Nicaragua”, “Costa Rica” and “Panama” are filled and listed under “Lives”, for these words of Wikipedia’s: “Central America”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "3b4142b44eb89e6f09c483da1aaf8039cd236b716d8f4eb78f9b84984cdd0ae8",
+   "note": "\"found ... south through Central America\" names Central America as a whole as a place where the bird is found. No hedge is given, so the seven lands it holds are carried.",
+   "rests_on": [
+    "wp:lead/p1/s2"
+   ]
+  },
+  {
+   "bird": "Phaethornis longirostris",
+   "fact": "map-3",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Colombia” is filled and listed under “Lives”, for these words of Wikipedia’s: “Colombia”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "7f0614103ebe9297ca6612c0b440fe991c8a3ffdac473d2e7e37c51aabf77ee3",
+   "note": "\"through Central America […]\" names Colombia as a place where the bird is found, without a hedge.",
+   "rests_on": [
+    "wp:lead/p1/s2"
+   ]
+  },
+  {
+   "bird": "Phaethornis longirostris",
+   "fact": "map-4",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Ecuador” is filled and listed under “Lives”, for these words of Wikipedia’s: “Ecuador”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "c7ad150990a049faefee6ff1b1cd865621f8ef0dcddfe3475795976ec393698f",
+   "note": "\"Colombia and Ecuador\" names Ecuador as a place where the bird is found, without a hedge.",
+   "rests_on": [
+    "wp:lead/p1/s2"
+   ]
+  },
+  {
+   "bird": "Phaethornis longirostris",
+   "fact": "map-5",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Peru” is filled and listed under “Lives”, for these words of Wikipedia’s: “Peru”. The page fills it by this clause of its rule: the sentence names the land as an end of the bird’s range, and on the map it joins the other fills.",
+   "key_sha256": "3a8c28c929153438659dd186f80f059f821ac78e02fbd05c74184b4fa94b0e86",
+   "note": "\"into Peru\" says the range reaches into Peru, so the bird is found in at least part of it. Peru joins the other fills.",
+   "rests_on": [
+    "wp:lead/p1/s2"
+   ]
+  },
+  {
+   "bird": "Phaethornis longirostris",
+   "fact": "status-read-1",
+   "kind": "status",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wikidata gives this bird the Red List status “least concern” (from the Red List’s edition of 2021). The sentence of Wikipedia’s given as the ground states no other Red List status of the bird, and no newer year for its Red List status: the page need not show it beside Wikidata’s.",
+   "key_sha256": "4afe91b66c31f8e7c46d1ca511ee0d89e4228b83456fa46b93bc9aa6a95538a8",
+   "note": "\"assessed the long […]\" gives the same status as Wikidata and no year. The Ecuadorian hermit's status is that of another taxon.",
+   "rests_on": [
+    "wp:Status/p1/s1"
+   ]
+  },
+  {
+   "bird": "Phaethornis longirostris",
+   "fact": "status-read-2",
+   "kind": "status",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wikidata gives this bird the Red List status “least concern” (from the Red List’s edition of 2021). The sentence of Wikipedia’s given as the ground states no other Red List status of the bird, and no newer year for its Red List status: the page need not show it beside Wikidata’s.",
+   "key_sha256": "c462b318284a73c5dd1e8a8c74358d800fb3db758f120145c4e1b50bd3569a07",
+   "note": "\"P. l. susurrus […]\" speaks of one subspecies' range and states no Red List status.",
+   "rests_on": [
+    "wp:Status/p1/s3"
+   ]
+  },
+  {
+   "bird": "Phaethornis longirostris",
+   "fact": "label-1",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "The long, curved bill",
+   "key_sha256": "4abeb4c2e2ef78fd5139ca67567c82338cc8a560a64dba73ec86cdb33be8c2ab",
+   "note": "\"It has a […]\" carries \"long, curved bill\", and the lines under the title all speak of the bill.",
+   "rests_on": [
+    "wp:Description/p1/s5",
+    "wp:lead/p1/s1",
+    "wp:Description/p1/s5",
+    "wp:Breeding/p2/s3",
+    "wp:Breeding/p2/s3",
+    "wp:Breeding/p2/s1"
+   ]
+  },
+  {
+   "bird": "Phaethornis longirostris",
+   "fact": "label-2",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Size and look",
+   "key_sha256": "5c36b5322c59219123c3f1a6f45de6add74cca5b0ef59812a1527951a40df158",
+   "note": "Under the title stand the length (\"13 to 16 cm\"), the weights and the plumage of the subspecies, so it claims nothing more.",
+   "rests_on": [
+    "wp:Description/p1/s1",
+    "wp:Description/p1/s2",
+    "wp:Description/p1/s2",
+    "wp:Description/p1/s3",
+    "wp:Description/p1/s4",
+    "wp:Description/p1/s6",
+    "wp:Description/p1/s7",
+    "wp:Description/p1/s8"
+   ]
+  },
+  {
+   "bird": "Phaethornis longirostris",
+   "fact": "label-3",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the game card, the nest is:",
+   "key_sha256": "7c898c1255a350f6cd7d997a6327e4a4e6ba263f20230c077e2a8f5872644889",
+   "note": "\"The game card: nest: none\" is what the title introduces, and it claims nothing more.",
+   "rests_on": [
+    "card:nest"
+   ]
+  },
+  {
+   "bird": "Phaethornis longirostris",
+   "fact": "note-1",
+   "kind": "note",
+   "round": "602",
+   "verdict": "true",
+   "line": "Both ends of the span lie higher for males than for females.",
+   "key_sha256": "069e33910e4251970bc7ec5c219dad40bd9d01f96b50fe393b1a0cb261f70a3a",
+   "note": "The grounds give \"Males weigh 5 […]\". For males the low end (5) and the high end (7.5) are both higher than the females' (4 and 6.5), so the line says nothing beyond its grounds.",
+   "rests_on": [
+    "wp:Description/p1/s2",
+    "wp:Description/p1/s2"
+   ]
+  },
+  {
+   "bird": "Phaethornis longirostris",
+   "fact": "lead1",
+   "kind": "say",
+   "round": "620",
+   "verdict": "true",
+   "line": "This hummingbird’s subspecies longirostris has a long bill that curves downward.",
+   "key_sha256": "1c3b8bd9fda0b41afad1c21d694a6e4f11d2b2569cb934bfbb8adc603ef15491",
+   "note": "'The nominate subspecies […]' carries a long, downward-curving bill for longirostris. 'in the family […]' carries 'hummingbird'.",
+   "rests_on": [
+    "wp:Description/p1/s3",
+    "wp:Description/p1/s5",
+    "wp:lead/p1/s1"
+   ]
+  },
+  {
+   "bird": "Phaethornis longirostris",
+   "fact": "lead2",
+   "kind": "say",
+   "round": "620",
+   "verdict": "true",
+   "line": "In that subspecies a female’s bill is shorter than a male’s, but more curved.",
+   "key_sha256": "3f27a208cbd3a3ef4b2694afb000e22e2d7f8190946ca42be48b95b00cd08b1f",
+   "note": "'with the female's […]' is said of the nominate subspecies' bill.",
+   "rests_on": [
+    "wp:Description/p1/s3",
+    "wp:Description/p1/s5"
+   ]
+  },
+  {
+   "bird": "Phaethornis longirostris",
+   "fact": "song1",
+   "kind": "say",
+   "round": "620",
+   "verdict": "true",
+   "line": "The three northern subspecies sing one piercing note after another, without a break. The notes usually slur upward.",
+   "key_sha256": "5fcf411dd7cc3fdcfc7d2370f2bc51172897fc9766c8ff9458475f5a9d1d5747",
+   "note": "'a continuous series […]' notes for 'the three northern subspecies'. The line keeps the hedge 'usually'.",
+   "rests_on": [
+    "wp:Vocalization/p1/s1"
+   ]
+  },
+  {
+   "bird": "Phaethornis longirostris",
+   "fact": "call1",
+   "kind": "say",
+   "round": "620",
+   "verdict": "true",
+   "line": "When they call, often in flight, it is an explosive, sharp note.",
+   "key_sha256": "00aef025c8202875ed47927fb515e0214602f6c00d5e41b41ba38fc409b49bcb",
+   "note": "'a sharp, explosive […]'. The line keeps 'often'.",
+   "rests_on": [
+    "wp:Vocalization/p1/s2"
+   ]
+  },
+  {
+   "bird": "Phaethornis longirostris",
+   "fact": "song2",
+   "kind": "say",
+   "round": "620",
+   "verdict": "true",
+   "line": "The subspecies baroni sings an unbroken string of chipping notes, like a sparrow’s.",
+   "key_sha256": "9fd81198338c4442cbf5c185e469cc87da6feb3833f2653927a90c9e18632813",
+   "note": "'a continuous series […]' for P. l. baroni.",
+   "rests_on": [
+    "wp:Vocalization/p1/s3"
+   ]
+  },
+  {
+   "bird": "Phaethornis longirostris",
+   "fact": "call2",
+   "kind": "say",
+   "round": "620",
+   "verdict": "true",
+   "line": "Its call is thin, and that too is given in flight.",
+   "key_sha256": "d4a1840ebc3c0df0478a5a05eabcc08ef554cafb1cde3569b56ac5b919da0f47",
+   "note": "'Its call is […]' carries 'thin' and 'that too is given in flight'.",
+   "rests_on": [
+    "wp:Vocalization/p1/s4"
+   ]
+  },
+  {
+   "bird": "Phaethornis longirostris",
+   "fact": "label-1",
+   "kind": "label",
+   "round": "620",
+   "verdict": "true",
+   "line": "The long, curved bill",
+   "key_sha256": "acfd668bae46f52600c43defb8fabe93d23a4bf75bd46a409241089e673be417",
+   "note": "The part speaks of 'a long decurved bill' and its tip. 'The long, curved bill' claims nothing more than that.",
+   "rests_on": [
+    "wp:Description/p1/s3",
+    "wp:Description/p1/s5",
+    "wp:lead/p1/s1",
+    "wp:Description/p1/s3",
+    "wp:Description/p1/s5",
+    "wp:Breeding/p2/s3",
+    "wp:Breeding/p2/s3",
+    "wp:Breeding/p2/s1"
+   ]
+  }
+ ]
+}

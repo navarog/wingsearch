@@ -1,0 +1,972 @@
+{
+ "about": "A second reader’s verdict on every line, note, title and name of a page in sections. Each reading is held to the very words read: “key_sha256” is the SHA-256 of the line, then “ ⟵ ”, then the words it rests on joined by “ ¦ ” (sections.reading_key); the generator makes those words anew from the pinned sources and looks the hash up. “rests_on” names where those words stand. The grounds themselves are not kept (they may be sentences of Wikipedia’s); a reader’s note is kept with any row of five words or more of such a sentence cut short. Written by tools/sections_readings.py.",
+ "readings": [
+  {
+   "bird": "Lanius cristatus",
+   "fact": "lead1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It is a shrike, and like other shrikes it spikes its prey on thorns.",
+   "key_sha256": "df2b6c346c8d83fa3f04ce6aa6566ceba9b806b5aab21d83a1576d605e643934",
+   "note": "The grounds say it is \"a bird […]\" and \"Like other shrikes […].\"",
+   "rests_on": [
+    "wp:lead/p1/s1",
+    "wp:Behaviour_and_ecology/p3/s2"
+   ]
+  },
+  {
+   "bird": "Lanius cristatus",
+   "fact": "lead1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Some shrikes go by the name “butcher birds” because of how they feed. Lanius, the name of the genus, comes from the Latin for “butcher”.",
+   "key_sha256": "fde0b242fd916a7b0b33024996130a1c46d0a25b07a1d08ebc3a270a0891361e",
+   "note": "This matches \"Lanius, is derived […].\"",
+   "rests_on": [
+    "wp:lead/p1/s3"
+   ]
+  },
+  {
+   "bird": "Lanius cristatus",
+   "fact": "lead2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1880 book on the birds of Sri Lanka calls this shrike a “Butcher-bird” too. Its food is almost entirely insects, the book says, yet it is occasionally guilty of the family’s “crime”: a Mr. Bligh told the writer he had known it to impale a White-eye, in the manner of the European species.",
+   "key_sha256": "6f3eaed780691c01e971064add085b26f7e50403fdd3626820f0727c146b49f9",
+   "note": "Legge, A History of the Birds of Ceylon, 1880, calls it \"This 'Butcher-bird'\". He writes \"its food is almost entirely insectivorous, it is occasionally guilty of the crime\" and \"Mr. Bligh informs me that he has known it to impale a White-eye ... after the manner of the European species.\" Ceylon is Sri Lanka.",
+   "rests_on": [
+    "voice3",
+    "food2"
+   ]
+  },
+  {
+   "bird": "Lanius cristatus",
+   "fact": "lead3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A black “bandit-mask” runs through its eye, as it does on most other shrikes. Over the mask is a white brow, and in winter the mask can be paler.",
+   "key_sha256": "677e9eabd5b8a9f45f0be188674d95ae7ab0422c6117729f686e7311f49a9dc1",
+   "note": "This matches \"Like most other […].\"",
+   "rests_on": [
+    "wp:lead/p2/s1",
+    "wp:Description/p1/s2"
+   ]
+  },
+  {
+   "bird": "Lanius cristatus",
+   "fact": "size-book",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1880 book on the birds of Sri Lanka gives these measures of a grown male and of a female, the length in inches:",
+   "key_sha256": "afeb83a31f193c93d29835134283f146531c65c5b8c74dac91954edbc7550c93",
+   "note": "Legge 1880 gives \"Adult male. Length 7·5 to 7·7 inches ... Female. Length 7·4 to 7·6 inches\". So both sexes are measured and the length is in inches.",
+   "rests_on": [
+    "size13"
+   ]
+  },
+  {
+   "bird": "Lanius cristatus",
+   "fact": "look1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Above it is mainly brown, and its tail has a rounded end. Below it is creamy, and rufous on the belly and flanks. The brown wings have no white “mirror” patches.",
+   "key_sha256": "123e016b3f14d80202110495c0507c9dd53f8e7c37548ec354ff20362a3527ab",
+   "note": "This matches \"mainly brown on […]\" and \"wings are brown […].\"",
+   "rests_on": [
+    "wp:Description/p1/s1",
+    "wp:Description/p1/s3",
+    "wp:Description/p1/s4"
+   ]
+  },
+  {
+   "bird": "Lanius cristatus",
+   "fact": "sexes",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A female’s mask is dark brown, less well marked than a male’s, and she tends to have fine scalloping below.",
+   "key_sha256": "1a5d1f0c444a401d642c8bed806519acdfe015229af5a57bb7e1b8e50356beda",
+   "note": "This matches \"Females tend to […].\" The line keeps the hedge 'tend to'.",
+   "rests_on": [
+    "wp:Description/p1/s5"
+   ]
+  },
+  {
+   "bird": "Lanius cristatus",
+   "fact": "sexes-b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Out of doors that difference is hard to use. It has been tested in Japan, on breeding birds, among which a brood patch gives the female away: several measurements used together tell male from female for about 90% of those birds.",
+   "key_sha256": "a87e0b0ec15bb43745f6f7ab87bdfebce3d67dd05687f6398eb2bfe736e6380e",
+   "note": "This matches \"not easy to […]\" and \"multiple measurements allows […].\" The hedge 'about' is kept.",
+   "rests_on": [
+    "wp:Description/p1/s6",
+    "wp:Description/p1/s7"
+   ]
+  },
+  {
+   "bird": "Lanius cristatus",
+   "fact": "hab1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Open scrub is where it is mainly found. There it perches on top of thorny bushes, on the lookout for prey.",
+   "key_sha256": "b665a97d4c616e54f68ade8402c1587afce1455f03159095542803739d96018f",
+   "note": "This matches \"found mainly in […].\" The word 'mainly' is kept.",
+   "rests_on": [
+    "wp:lead/p2/s1"
+   ]
+  },
+  {
+   "bird": "Lanius cristatus",
+   "fact": "hab2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Among the kinds of country it breeds in are taiga, and anything from forest to semi-desert.",
+   "key_sha256": "05f810f7646c3fdb0fc962de38fc7ddd98ca30fcfafbed64023dd6924efd1bf2",
+   "note": "This matches \"the breeding habitat […]\". The line's 'Among' keeps the source's 'includes'.",
+   "rests_on": [
+    "wp:Behaviour_and_ecology/p2/s1"
+   ]
+  },
+  {
+   "bird": "Lanius cristatus",
+   "fact": "hab3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1880 book on the birds of Sri Lanka says it frequents bushy land, scrubby ground that is not farmed, hedge-rows and the borders of jungle: every place with low trees and shrubs, on whose tops it perches.",
+   "key_sha256": "f7878c6a0a1761cb37efe40513366838feee07eac7b160c59449a67fe4054abb",
+   "note": "The ground has 'frequents bushy land, uncultivated scrubby ground, hedge-rows, the borders of jungle, and all situations in which there are low trees and shrubs, on the tops of which it perches'. It is from Legge's 1880 'History of the Birds of Ceylon', so 'an 1880 book on the birds of Sri Lanka' is right.",
+   "rests_on": [
+    "voice3"
+   ]
+  },
+  {
+   "bird": "Lanius cristatus",
+   "fact": "food1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Insects are its main food, especially butterflies and moths (the article’s word is Lepidoptera). Sometimes it also preys on lizards and small birds.",
+   "key_sha256": "aca32485e6cb3e1f05841d459b9ff131c699aee822ffa25a51b2022c5422062b",
+   "note": "The ground has 'feed mainly on […]' and 'Small birds and […]'. Both hedges are kept.",
+   "rests_on": [
+    "wp:Behaviour_and_ecology/p3/s1",
+    "wp:Behaviour_and_ecology/p3/s3"
+   ]
+  },
+  {
+   "bird": "Lanius cristatus",
+   "fact": "food2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Typically it sits on a perch looking out for prey, then flies down at it, towards the ground.",
+   "key_sha256": "594828144a3e5aa08a44c066fb4e0c5b3fb9807eb5fed2039c056b59518d24df",
+   "note": "The ground has 'typically look out […]'. The hedge 'typically' is kept.",
+   "rests_on": [
+    "wp:Behaviour_and_ecology/p3/s5"
+   ]
+  },
+  {
+   "bird": "Lanius cristatus",
+   "fact": "food2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The writer of an 1880 book often saw it on the ground, chasing grasshoppers: it darted at them as they flew out of the grass.",
+   "key_sha256": "9ee1e367b35ba79a4fb16114d93ba7c2aa0fc6e0dbf3395013f6619ed9e22c1d",
+   "note": "The ground has 'I have often seen it on the ground pursuing grasshoppers by darting at them as they fly out of the grass'. It is Legge's 1880 book, so the source and year are right.",
+   "rests_on": [
+    "habitat12"
+   ]
+  },
+  {
+   "bird": "Lanius cristatus",
+   "fact": "clutch",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Eggs in a clutch: 2–6 eggs",
+   "key_sha256": "c2c2dd142db81bdf59693c67846f372cb239e4f30bb8d3e0812837b269342aa7",
+   "note": "The ground has 'laying two to […]', which matches 2–6 eggs.",
+   "rests_on": [
+    "wp:Behaviour_and_ecology/p2/s1"
+   ]
+  },
+  {
+   "bird": "Lanius cristatus",
+   "fact": "nest1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The nest is built in a bush or a tree.",
+   "key_sha256": "8febfbbe86611b658edeb984007508c834ee3dcb9e8a43f0bf92469b945f8f28",
+   "note": "The ground has 'build a nest […]'.",
+   "rests_on": [
+    "wp:Behaviour_and_ecology/p2/s1"
+   ]
+  },
+  {
+   "bird": "Lanius cristatus",
+   "fact": "eggs1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The eggs are laid in the breeding season, which is June or late May.",
+   "key_sha256": "8a274de0c00514a10bd831e3c387b8e191ea900b0e244379c95deb9211df866a",
+   "note": "The ground has 'The breeding season […] goes on to the laying of eggs. Putting June first changes nothing.",
+   "rests_on": [
+    "wp:Behaviour_and_ecology/p2/s1"
+   ]
+  },
+  {
+   "bird": "Lanius cristatus",
+   "fact": "beh1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It migrates. Studies of ringed birds show strong loyalty to the places where they winter: often a bird returns to the same spot winter after winter.",
+   "key_sha256": "a8c80df6a7b4a77c70b21199129c3d393727cddceabbc9a3ac5caf52447e953a",
+   "note": "The ground has 'migratory species', 'ringing studies show […]' and 'often returning to […]'. The hedge 'often' is kept.",
+   "rests_on": [
+    "wp:Behaviour_and_ecology/p1/s1"
+   ]
+  },
+  {
+   "bird": "Lanius cristatus",
+   "fact": "beh2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Soon after arriving it starts to set up a winter territory. Its loud calls, a chatter or a rattle, are distinctive.",
+   "key_sha256": "61662f15ce8c626b83a651aa267f52a791fa02690efc44b912daa62d1c99d19a",
+   "note": "The ground has 'begin establishing wintering […]'.",
+   "rests_on": [
+    "wp:Behaviour_and_ecology/p1/s2"
+   ]
+  },
+  {
+   "bird": "Lanius cristatus",
+   "fact": "beh3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The song it sings in winter quarters is faint. It somewhat resembles a rosy starling’s call, and mimicry of other birds is often part of it.",
+   "key_sha256": "27cee63b6fd3d9adf807ab9ecf90b3a10f9d3dddc6cf8a2aae2f2b01690cd642",
+   "note": "The ground has 'song in the […]'. The hedges 'somewhat' and 'often' are kept.",
+   "rests_on": [
+    "wp:Behaviour_and_ecology/p1/s6"
+   ]
+  },
+  {
+   "bird": "Lanius cristatus",
+   "fact": "beh4",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1880 book on the birds of Sri Lanka has it flying from the top of one low tree or shrub to another, repeatedly uttering its harsh cry. Its writer also saw it cross a road with prodigious hops, holding itself very erect.",
+   "key_sha256": "9c325c25554227bfa870a3da0eab3373a6a9ee0cab6de2d9cd089981d8deeeaf",
+   "note": "Legge 1880 says it perches on […] low trees and shrubs, \"flying from one to another, and repeatedly uttering its harsh cry\". He also writes that he noticed it \"proceeding across a road with prodigious hops and very erect carriage\".",
+   "rests_on": [
+    "voice3",
+    "habitat12"
+   ]
+  },
+  {
+   "bird": "Lanius cristatus",
+   "fact": "which",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Myanmar is filled whole, though the book names only its province of Tenasserim. India is drawn as its main part: the book calls the bird a straggler to the Andamans, which are filled for a sentence of Wikipedia’s, and says it is not found in the Nicobars, which are not drawn. The book believes the winter birds come from Tibet, Mongolia and perhaps eastern Siberia: that is where a migration starts, and fills nothing here; Mongolia, Siberia and China are filled for sentences of Wikipedia’s.",
+   "key_sha256": "cebe50a45813c4aae0fab2eaf95b96baea80afe134f07bb7bce715f6ef42f1d3",
+   "note": "The book (quoting Hume) calls it a Tenasserim visitant, \"a straggler to the Andamans\" and \"not found in the Nicobars\", and puts the migration \"from Thibet, Mongolia, and perhaps Eastern Siberia\". The legend fills the Andamans, Mongolia, Russia and China from Wikipedia's words, as the line says.",
+   "rests_on": [
+    "range2",
+    "range6",
+    "range8",
+    "range9"
+   ]
+  },
+  {
+   "bird": "Lanius cristatus",
+   "fact": "rng1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Asia is where it mainly lives. Several of its populations are subspecies of their own; they breed in the temperate part and migrate to tropical Asia for the winter.",
+   "key_sha256": "d3261eb7b29bbd5b94723ccc518c7941c5ad8a6b43edcf7914e75850e1513b12",
+   "note": "\"found mainly in Asia\"; \"Several populations ... form distinctive subspecies […].\"",
+   "rests_on": [
+    "wp:lead/p1/s1",
+    "wp:lead/p2/s2"
+   ]
+  },
+  {
+   "bird": "Lanius cristatus",
+   "fact": "rng1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Europe sees it rarely, as a vagrant, and vagrants are on record from Canada and the United States.",
+   "key_sha256": "1bc9066647340b54c03661c3eac5c67a3fcff3df6bfa962b9c613c17ab86f59c",
+   "note": "\"rare in Europe […]\".",
+   "rests_on": [
+    "wp:lead/p2/s3",
+    "wp:Distribution/p2/s1"
+   ]
+  },
+  {
+   "bird": "Lanius cristatus",
+   "fact": "rng2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Mongolia to Siberia, in the north of Asia, is the breeding range of one form; its winter lands are Myanmar, the Malay Peninsula and South Asia.",
+   "key_sha256": "eee5349a4cfcce3c42b19ff671565d0348b0da5c1db1c1220efcaae316b2e6ab",
+   "note": "\"The nominate form […].\"",
+   "rests_on": [
+    "wp:Distribution/p1/s1"
+   ]
+  },
+  {
+   "bird": "Lanius cristatus",
+   "fact": "rng3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A form that breeds on Japan, Sakhalin and the Kuril islands winters on Java, Sumatra, Hainan and the Sundas. Another breeds in eastern China and Korea and winters mainly in the Philippines and Taiwan, but also in peninsular India and on the Andaman Islands.",
+   "key_sha256": "1f42b987a4c1855ffdf1675fb6abb0357fc7534bc63f6df3925f33c2a10e84b9",
+   "note": "superciliosus \"breeds on the […]\". lucionensis \"breeds in Korea […]\".",
+   "rests_on": [
+    "wp:Distribution/p1/s3",
+    "wp:Distribution/p1/s4"
+   ]
+  },
+  {
+   "bird": "Lanius cristatus",
+   "fact": "rng-book",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1880 book on the birds of Sri Lanka has it arrive in the north of the island in great numbers early in September, spread from there over the whole island, and leave at the latter end of April. For India the article gives August and September for its arrival and April for its departure, and calls the timing very regular.",
+   "key_sha256": "409ab41a64da55bbdc4cc790b59858a3ed80b400f8d3e5d577ae318fbb5aa4f1",
+   "note": "Legge: \"arrives in the north in great numbers ... during the early part of September\", \"thence it spreads over the whole island\", and \"departure ... at the latter end of April\". The article: \"very regular with […].\"",
+   "rests_on": [
+    "range3",
+    "range5",
+    "wp:Behaviour_and_ecology/p1/s4"
+   ]
+  },
+  {
+   "bird": "Lanius cristatus",
+   "fact": "con1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1880 book calls it a very abundant species in Sri Lanka during the cool season. Wikipedia’s article calls the species widespread.",
+   "key_sha256": "9b5798e0df6c845ffd1f55b39221997f05f5d4a951fc0374e1104d0adccdd80d",
+   "note": "\"a very abundant species in Ceylon during the cool season\" (Legge 1880); \"this widespread species\" (article).",
+   "rests_on": [
+    "range2",
+    "wp:lead/p2/s2"
+   ]
+  },
+  {
+   "bird": "Lanius cristatus",
+   "fact": "ff1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It sings with its beak shut. Only the throat can be seen pulsing, though the tail goes up and down as it sings.",
+   "key_sha256": "8fab960a31c16e62d235772d7cd14be80f5bd4f51526065a7b9bfedf3e23c50f",
+   "note": "\"The beak remains […].\"",
+   "rests_on": [
+    "wp:Behaviour_and_ecology/p1/s7"
+   ]
+  },
+  {
+   "bird": "Lanius cristatus",
+   "fact": "ff2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1880 book on the birds of Sri Lanka calls it very querulous: its writer knew no bird of the island that gave so much the impression of always being in a rage.",
+   "key_sha256": "38a2342034bc0cc8ad154fa56bde5c1173664eb6e07742ee9df473d1c3dd3147",
+   "note": "\"very querulous in its disposition; and there is no Ceylonese bird that I know of which gives one so much the impression of always being in a rage\" (Legge 1880).",
+   "rests_on": [
+    "habits4"
+   ]
+  },
+  {
+   "bird": "Lanius cristatus",
+   "fact": "ff3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Cristatus, the second word of its scientific name, means “crested” in Latin. An 1880 book says Linnaeus chose it because of a crest drawn in error on Edwards’s plate; the article says only that the Latin word has a wider sense than the English one.",
+   "key_sha256": "c3e9734d562d1c889db8c2f5f388a8afef3e6f814ab6e74461d6f4b5816639bd",
+   "note": "Legge 1880 p. 379 says Linnæus named it cristatus 'on account of the erroneous delineation of a crest in the figure on Edwards's plate', and the article says 'Latin for \"crested […]'. The article also has 'crested' or 'plumed' (Taxonomy/p1/s6) but gives no reason for the name, so 'says only' holds as to the reason.",
+   "rests_on": [
+    "name9",
+    "wp:lead/p1/s4"
+   ]
+  },
+  {
+   "bird": "Lanius cristatus",
+   "fact": "nam1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The word “shrike” goes back to scríc, Old English for “shriek”: it refers to the shrill call.",
+   "key_sha256": "39bae851787e93580ab49c3e0929b751650d78001bf944f01418f343c6edf287",
+   "note": "The line matches 'from Old English […].'",
+   "rests_on": [
+    "wp:lead/p1/s5"
+   ]
+  },
+  {
+   "bird": "Lanius cristatus",
+   "fact": "nam1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1880 book gives two local names, Batti gadu (Telugu) and Curcutea (Bengal), and adds: “on account of its harsh voice”.",
+   "key_sha256": "f2ec9b1241421f8b4fde25507490b23c4b078eb67af1afb4739271c8b59e35d6",
+   "note": "The line matches 'Batti gadu, Telugu; Curcutea, Bengal. (on account of its harsh voice).' from Legge 1880 p. 377.",
+   "rests_on": [
+    "voice1"
+   ]
+  },
+  {
+   "bird": "Lanius cristatus",
+   "fact": "nam2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "George Edwards, a naturalist from England, pictured and described it in 1747, from a specimen sent to London from Bengal. In 1758 Carl Linnaeus, a naturalist from Sweden, coined the name Lanius cristatus for it and cited Edwards’s work.",
+   "key_sha256": "2809bf23b2940a7a1bf001739fca462308d51a3480f15fc4a4aeec14c3c68c41",
+   "note": "The line matches 'In 1747 the […] … London', 'in 1758 the […]' and 'coined the binomial […]'.",
+   "rests_on": [
+    "wp:Taxonomy/p1/s1",
+    "wp:Taxonomy/p1/s3",
+    "wp:Taxonomy/p1/s4",
+    "wp:Taxonomy/p1/s5"
+   ]
+  },
+  {
+   "bird": "Lanius cristatus",
+   "fact": "nam-old",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1880 book heads its account “The Brown Shrike” and lists other English names: Edwards’s “Crested Red or Russet Butcher-bird”, the Rufous-tailed Shrike and the Supercilious Shrike among them, and “Butcher-bird” as its name in India.",
+   "key_sha256": "fe70e184f6c07a161e6b66bd5d3f731ff92de8ef265fc4b4ba1bf2d1c4e987e0",
+   "note": "Legge 1880 p. 377 has '(THE BROWN SHRIKE.)' and 'The Crested Red or Russet Butcher-bird, Edwards … Rufous-tailed Shrike, Supercilious Shrike (Latham); Butcher-bird in India'. 'Among them' covers the names the line leaves out.",
+   "rests_on": [
+    "H:s",
+    "name11"
+   ]
+  },
+  {
+   "bird": "Lanius cristatus",
+   "fact": "nam4",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Two other shrikes are its close relatives: the red-backed shrike and the isabelline shrike.",
+   "key_sha256": "4865ad5a11758509fc97c9bd428f8dd618bf06900ae7c7badc2e06baee0d3357",
+   "note": "The line matches 'closely related to […]).'",
+   "rests_on": [
+    "wp:lead/p1/s2"
+   ]
+  },
+  {
+   "bird": "Lanius cristatus",
+   "fact": "nf-span",
+   "kind": "none",
+   "round": "601",
+   "verdict": "true",
+   "line": "Looked for, and not found: a wingspan. Read for it: Wikipedia, “Brown shrike”, the revision of 27 November 2026: no sentence gives one, nor does its box, a list or a caption. Wikidata, item Q790616, as it stood on 15 November 2026: no wingspan. Legge, 1880, vol. 1, p. 377: the only measures of a wing are “wing 3·4 to 3·55” for the male and “wing 3·4 to 3·5” for the female; no spread of the wings is given.",
+   "key_sha256": "2935e63bc3da496b0c6fdd05dd24200ea575c9bc31740d9b7a6c40281ea30921",
+   "note": "No sentence, list, caption or box row of the article gives a wingspan, and Wikidata has no P2050 statement. Legge p. 377 gives only 'wing 3·4 to 3·55' for the male and 'wing 3·4 to 3·5' for the female, as the line says."
+  },
+  {
+   "bird": "Lanius cristatus",
+   "fact": "nf-threat",
+   "kind": "none",
+   "round": "601",
+   "verdict": "true",
+   "line": "Looked for, and not found: a threat to the bird, or whether its numbers rise or fall. Read for it: Wikipedia, “Brown shrike”, the revision of 27 November 2026: no sentence speaks of either. Wikidata, item Q790616, as it stood on 15 November 2026: the status alone. Legge, 1880, vol. 1, pp. 377–382, the passages kept: nothing on either.",
+   "key_sha256": "500419e153351bb96eb7257cabe2854e937334b51186383bc4af3801b6db2cdc",
+   "note": "The article speaks of no threat or population trend; its box has only 'Least Concern (IUCN 3.1)', and Wikidata has P141 alone. Legge's kept passages say 'very abundant species in Ceylon', which is no trend."
+  },
+  {
+   "bird": "Lanius cristatus",
+   "fact": "note-1",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "Both figures are Wikidata’s. It names one work, on the body sizes of birds, as its source for each.",
+   "key_sha256": "f3e49fa1e9562c7476e2879903143ec5ca7e0d7d97c2bd1239ac2011e6473464",
+   "note": "Both Wikidata statements, 33 gram (adult weight) and 3.2 gram (birth weight), cite the same work: 'AVIAN BODY SIZES IN RELATION TO FECUNDITY, MATING SYSTEM, DISPLAY BEHAVIOR, AND RESOURCE SHARING'.",
+   "rests_on": [
+    "wd:P2067:2",
+    "wd:P2067:1"
+   ]
+  },
+  {
+   "bird": "Lanius cristatus",
+   "fact": "note-2",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "“insects” is Wikipedia’s word, “grasshoppers” is the 1880 book’s. A scarab beetle stands for “insects”.",
+   "key_sha256": "1157f07de48c5fb23eff18a0aab44105533fc6705b425b10a543534df4e93827",
+   "note": "The article has 'They feed mainly […]' and Legge p. 382 has 'pursuing grasshoppers'. The picture under 'insects' was read as 'a scarab beetle' and held as a stand-in.",
+   "rests_on": [
+    "wp:Behaviour_and_ecology/p3/s1",
+    "habitat12"
+   ]
+  },
+  {
+   "bird": "Lanius cristatus",
+   "fact": "note-3",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “not found in the Nicobars”, and the map does not draw it: the book says the bird is missing there.",
+   "key_sha256": "41523af638d55b30865d2e7d72510320ccbf534d6f3da6c8e1c1402f9f58372e",
+   "note": "The book says \"though not found in the Nicobars\", so it does say the bird is missing there, and the map leaves it undrawn.",
+   "rests_on": [
+    "range8"
+   ]
+  },
+  {
+   "bird": "Lanius cristatus",
+   "fact": "note-4",
+   "kind": "note",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "Sri Lanka, India’s main part and Myanmar are filled from a book of 1880, the places marked “Wikipedia” from the article’s sentences. Filled whole, though the source names a part: Myanmar (the province of Tenasserim), Russia in Asia (Siberia), mainland China (its east) and Malaysia (the Malay Peninsula). Sumatra and Java are drawn as their provinces. Not filled: the Kuril islands and the Sundas, which the set has no area for; the rest of South Asia, which no source names land by land; Europe, Canada and the United States, where the birds are vagrants; the Nicobars, where the book says it is not found.",
+   "key_sha256": "5f63d6131c551746cbf0fcc769a7f069943b09d2a3cfacf139d78198ff915ea6",
+   "note": "Most of the note matches its grounds: the 1880 book fills Ceylon, India and Tenasserim, the Europe, US and Canada birds are vagrants, and the book says the bird is not found in the Nicobars. But the note says the Kuril islands are not filled, while the map fills \"Russia (in Asia)\", which would hold the Kurils, so that claim is unclear.",
+   "rests_on": [
+    "range2",
+    "range6",
+    "range8",
+    "range8",
+    "wp:Distribution/p1/s1",
+    "wp:Distribution/p1/s3",
+    "wp:Distribution/p1/s4",
+    "wp:Distribution/p1/s4",
+    "wp:Distribution/p1/s1",
+    "wp:Distribution/p1/s3",
+    "wp:Distribution/p1/s4",
+    "wp:Distribution/p1/s4",
+    "wp:lead/p1/s1",
+    "wp:lead/p2/s2",
+    "wp:lead/p2/s3",
+    "wp:Distribution/p2/s1",
+    "wp:Distribution/p1/s1",
+    "wp:Distribution/p1/s3",
+    "wp:Distribution/p1/s4",
+    "range3",
+    "range5",
+    "wp:Behaviour_and_ecology/p1/s4"
+   ]
+  },
+  {
+   "bird": "Lanius cristatus",
+   "fact": "map-1",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Sri Lanka” (a country of the map’s set) is filled whole and listed under “Winters”, for these words of the book: “a very abundant species in Ceylon during the cool season”. The legend’s word rests on: “Its departure from the island takes place at the latter end of April.”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "aec2a1d488f1b20fdbc97bd1de4a757e2f2d09e484b879029e84dfaa07fc139c",
+   "note": "The book says the bird is \"a very abundant species in Ceylon during the cool season\" and that \"its departure from the island takes place at the latter end of April\", which carries Winters for Sri Lanka.",
+   "rests_on": [
+    "range2"
+   ]
+  },
+  {
+   "bird": "Lanius cristatus",
+   "fact": "map-2",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “India (main part)” (a subunit of the map’s set) is filled whole and listed under “Winters”, for these words of the book: “spread throughout India during the cold season”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "08c902be8473a4e09d31fd1867048566ddab024c38be45f44cac304f2a11b036",
+   "note": "The book says it is \"spread throughout India during the cold season, leaving the country in the hot weather\", which carries Winters. Some are said to breed in the north, but that does not undo the winter fill.",
+   "rests_on": [
+    "range6"
+   ]
+  },
+  {
+   "bird": "Lanius cristatus",
+   "fact": "map-3",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Myanmar” (a country of the map’s set) is filled whole and listed under “Winters”, for these words of the book: “a cold-weather visitant to the Province of Tenasserim”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "798affc4d4912f2db4f9a85681451e8759af3454a667b8ca678438502b3a0afa",
+   "note": "The book calls it \"a cold-weather visitant to the Province of Tenasserim\", which carries Winters. Tenasserim is only a part of Myanmar, which the rule allows.",
+   "rests_on": [
+    "range8"
+   ]
+  },
+  {
+   "bird": "Lanius cristatus",
+   "fact": "map-4",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the areas “Mongolia” and “Russia (in Asia)” are filled and listed under “Breeds”, for these words of Wikipedia’s: “Mongolia to Siberia”. The page fills it by this clause of its rule: the sentence names the land as an end of the bird’s range, and on the map it joins the other fills.",
+   "key_sha256": "32ef650ea1bc357d383f91352ad879e4f541540843bf0f4b3f97a0ac56217d92",
+   "note": "The sentence says the nominate form […]\", naming both lands as breeding range. Siberia is a part of Russia in Asia.",
+   "rests_on": [
+    "wp:Distribution/p1/s1"
+   ]
+  },
+  {
+   "bird": "Lanius cristatus",
+   "fact": "map-5",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the areas “Sakhalin” and “Japan” are filled and listed under “Breeds”, for these words of Wikipedia’s: “Sakhalin, Kuril and Japan”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "1703343a3c7529166025445e696b46064d60d518c6069fb5682064e3db287bc2",
+   "note": "The sentence says superciliosus \"breeds on the […]\", with no hedge.",
+   "rests_on": [
+    "wp:Distribution/p1/s3"
+   ]
+  },
+  {
+   "bird": "Lanius cristatus",
+   "fact": "map-6",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the areas “North Korea” and “South Korea” are filled and listed under “Breeds”, for these words of Wikipedia’s: “Korea”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "8f55a43a86573bcaa382a6f7e0961639041495ff8b45f35fd5958ebc1d96dc7a",
+   "note": "The sentence says lucionensis \"breeds in Korea\". By the ruling of 6 Dec 2026, Korea fills both North Korea and South Korea.",
+   "rests_on": [
+    "wp:Distribution/p1/s4"
+   ]
+  },
+  {
+   "bird": "Lanius cristatus",
+   "fact": "map-7",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “China” is filled and listed under “Breeds”, for these words of Wikipedia’s: “China”. The page fills it by this clause of its rule: the sentence names a part of the land; a part fills the land whole, as a book’s part does.",
+   "key_sha256": "5d606fc1572c14f7815c10cd7ec936a8f21d61a59418917947d1d374462ae0de",
+   "note": "The sentence says the bird \"breeds in Korea […]\". That is a part of China, and the page's stated rule fills the whole land for a part.",
+   "rests_on": [
+    "wp:Distribution/p1/s4"
+   ]
+  },
+  {
+   "bird": "Lanius cristatus",
+   "fact": "map-8",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Malaysia” is filled and listed under “Winters”, for these words of Wikipedia’s: “Malay Peninsula”. The page fills it by this clause of its rule: the sentence names a part of the land; a part fills the land whole, as a book’s part does.",
+   "key_sha256": "7e9aaf99885e31fd948bae9bc517ef5d0d9f55a659a4661f2174e26b01d8e241",
+   "note": "The sentence says the nominate form \"winters in ... the Malay Peninsula\", a part of Malaysia, which fills the whole land under the stated rule.",
+   "rests_on": [
+    "wp:Distribution/p1/s1"
+   ]
+  },
+  {
+   "bird": "Lanius cristatus",
+   "fact": "map-9",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the areas “Hainan”, “Aceh”, “Sumatera Utara”, “Sumatera Barat”, “Riau”, “Jambi”, “Sumatera Selatan”, “Bengkulu”, “Lampung”, “Banten”, “Jakarta Raya”, “Jawa Barat”, “Jawa Tengah”, “Yogyakarta” and “Jawa Timur” are filled and listed under “Winters”, for these words of Wikipedia’s: “Hainan, Sumatra, Java”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "e5e764f0f427d015abb4281ba3ad3c3b02aca2be7e7f7b5f227edb3933761788",
+   "note": "\"winters in Hainan […]\" names these lands as wintering places without hedge. The listed provinces are those of Sumatra and Java. The sentence speaks of subspecies superciliosus, which is part of the bird.",
+   "rests_on": [
+    "wp:Distribution/p1/s3"
+   ]
+  },
+  {
+   "bird": "Lanius cristatus",
+   "fact": "map-10",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the areas “Taiwan” and “Philippines” are filled and listed under “Winters”, for these words of Wikipedia’s: “Taiwan and the Philippines”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "5fd348709a661a20a2be7a05281e80668e7792a88159e6853b09aa1c95a03f0a",
+   "note": "\"wintering mainly in […]\" says the bird winters there. \"Mainly\" weighs these against other wintering places; it does not hedge that it winters in them.",
+   "rests_on": [
+    "wp:Distribution/p1/s4"
+   ]
+  },
+  {
+   "bird": "Lanius cristatus",
+   "fact": "map-11",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Andaman Is.” is filled and listed under “Winters”, for these words of Wikipedia’s: “Andaman Islands”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "4aab796ee01c4958676abeac2403152647b2e5ec24a29cbe41c7fa9ecee84a5b",
+   "note": "\"wintering ... but also on […]\" names the Andamans as a wintering place without hedge.",
+   "rests_on": [
+    "wp:Distribution/p1/s4"
+   ]
+  },
+  {
+   "bird": "Lanius cristatus",
+   "fact": "label-1",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "A grown bird’s weight",
+   "key_sha256": "502acbaf5d8da0b574b2051ea7a11eb77a733e68f7cfad8d30a88d25c285422f",
+   "note": "Wikidata gives mass 33 gram with the role \"adult weight\", which matches \"A grown bird's weight\".",
+   "rests_on": [
+    "wd:P2067:2"
+   ]
+  },
+  {
+   "bird": "Lanius cristatus",
+   "fact": "label-2",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its weight at birth",
+   "key_sha256": "3a8fdb0100e1625dd72bb46bd122a312cabacb2408e06d768253b6c7cf8009dc",
+   "note": "Wikidata gives mass 3.2 gram with the role \"birth weight\", which matches \"Its weight at birth\".",
+   "rests_on": [
+    "wd:P2067:1"
+   ]
+  },
+  {
+   "bird": "Lanius cristatus",
+   "fact": "label-3",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "The butcher bird",
+   "key_sha256": "c8fef7ee039e74154c31b711e89e2f58631045aa6317d381ae0c6deb63dfc7c0",
+   "note": "Legge (1880) calls this shrike 'This \"Butcher-bird\"' and says it has been known to impale prey. Wikipedia says some shrikes are known as \"butcher birds\" and that this bird impales prey on thorns.",
+   "rests_on": [
+    "wp:lead/p1/s1",
+    "wp:Behaviour_and_ecology/p3/s2",
+    "wp:lead/p1/s3",
+    "voice3",
+    "food2",
+    "wd:P2067:2",
+    "wd:P2067:1",
+    "wp:lead/p2/s1",
+    "wp:Description/p1/s2"
+   ]
+  },
+  {
+   "bird": "Lanius cristatus",
+   "fact": "label-4",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Size and look",
+   "key_sha256": "a3dea62df6573fc43ac06a8eb074869117f17bb057fe19f2ad3a177bdce2a75d",
+   "note": "The part gives measures from Legge (1880) and the bird's plumage and mask from Wikipedia, which is its size and look.",
+   "rests_on": [
+    "size13",
+    "size13",
+    "wp:Description/p1/s1",
+    "wp:Description/p1/s3",
+    "wp:Description/p1/s4",
+    "wp:Description/p1/s5",
+    "wp:Description/p1/s6",
+    "wp:Description/p1/s7"
+   ]
+  },
+  {
+   "bird": "Lanius cristatus",
+   "fact": "label-5",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the game card, the nest is:",
+   "key_sha256": "8014e804355ab4ce8bb53d256a0ee133fa4ed4fafc17e5fcff0ecdfb0d6853fc",
+   "note": "The game card prints \"nest: bowl\".",
+   "rests_on": [
+    "card:nest"
+   ]
+  },
+  {
+   "bird": "Lanius cristatus",
+   "fact": "note-4",
+   "kind": "note",
+   "round": "602",
+   "verdict": "true",
+   "line": "Sri Lanka, India’s main part and Myanmar are filled from a book of 1880, the places marked “Wikipedia” from the article’s sentences. Filled whole, though the source names a part: Myanmar (the province of Tenasserim), Russia in Asia (Siberia), mainland China (its east) and Malaysia (the Malay Peninsula). Sumatra and Java are drawn as their provinces. The Kuril islands and the Sundas have no area of their own in the set, and are not drawn as places of their own. Not filled: the rest of South Asia, which no source names land by land; Europe, Canada and the United States, where the birds are vagrants; the Nicobars, where the book says it is not found.",
+   "key_sha256": "1a26235601d9c363eaea2e5c454587c73fb611c16de4d96c6105b01a4ddf0d80",
+   "note": "Each claim matches the grounds. The book has the bird \"very abundant … in Ceylon during the cool season\", \"spread throughout India during the cold season\", \"a cold-weather visitant to the Province of Tenasserim\" and \"not found in the Nicobars\". The article gives \"Mongolia to Siberia\", \"eastern China\", \"the Malay Peninsula\", the Sumatra and Java provinces, no Kuril or Sundas area, and \"vagrants … in Europe\" and in \"the United […]\". Calling Myanmar part-named is only half the picture, since the article's \"winters in … Myanmar\" names the whole land, but the note is not wrong to say the book names a part.",
+   "rests_on": [
+    "range2",
+    "range6",
+    "range8",
+    "range8",
+    "wp:Distribution/p1/s1",
+    "wp:Distribution/p1/s3",
+    "wp:Distribution/p1/s4",
+    "wp:Distribution/p1/s4",
+    "wp:Distribution/p1/s1",
+    "wp:Distribution/p1/s3",
+    "wp:Distribution/p1/s4",
+    "wp:Distribution/p1/s4",
+    "wp:lead/p1/s1",
+    "wp:lead/p2/s2",
+    "wp:lead/p2/s3",
+    "wp:Distribution/p2/s1",
+    "wp:Distribution/p1/s1",
+    "wp:Distribution/p1/s3",
+    "wp:Distribution/p1/s4",
+    "range3",
+    "range5",
+    "wp:Behaviour_and_ecology/p1/s4"
+   ]
+  },
+  {
+   "bird": "Lanius cristatus",
+   "fact": "note-4",
+   "kind": "note",
+   "round": "603",
+   "verdict": "true",
+   "line": "Sri Lanka, India’s main part and Myanmar are filled from a book of 1880, the places marked “Wikipedia” from the article’s sentences. Filled whole, though the source names a part: Myanmar (the province of Tenasserim), Russia in Asia (Siberia), mainland China (its east) and Malaysia (the Malay Peninsula). Sumatra and Java are drawn as their provinces. The Kuril islands and the Sundas have no area of their own in the set, and are not drawn as places of their own. Asia is filled only in the lands a source names; of South Asia those are India and Sri Lanka. Not filled: Europe, Canada and the United States, where the birds are vagrants; the Nicobars, where the book says it is not found.",
+   "key_sha256": "ceb280416633cee2a06ee962082be0873f0be65c1a261c83cae56b5d2c5697eb",
+   "note": "Each claim matches the grounds. The 1880 book has the bird \"very abundant … in Ceylon during the cool season\", \"spread throughout India during the cold season\" and \"a cold-weather visitant to the Province of Tenasserim\", but \"not found in the Nicobars\"; the parts named (Siberia, \"eastern China\", \"the Malay Peninsula\") and the vagrants in \"Europe … the United States […]\" match the sentences and the map's lists. The Andaman Is., also filled, are part of India, so \"of South Asia those are India and Sri Lanka\" still holds.",
+   "rests_on": [
+    "range2",
+    "range6",
+    "range8",
+    "range8",
+    "wp:Distribution/p1/s1",
+    "wp:Distribution/p1/s3",
+    "wp:Distribution/p1/s4",
+    "wp:Distribution/p1/s4",
+    "wp:Distribution/p1/s1",
+    "wp:Distribution/p1/s3",
+    "wp:Distribution/p1/s4",
+    "wp:Distribution/p1/s4",
+    "wp:lead/p1/s1",
+    "wp:lead/p2/s2",
+    "wp:lead/p2/s3",
+    "wp:Distribution/p2/s1",
+    "wp:Distribution/p1/s1",
+    "wp:Distribution/p1/s3",
+    "wp:Distribution/p1/s4",
+    "range3",
+    "range5",
+    "wp:Behaviour_and_ecology/p1/s4"
+   ]
+  },
+  {
+   "bird": "Lanius cristatus",
+   "fact": "which",
+   "kind": "say",
+   "round": "605",
+   "verdict": "true",
+   "line": "India is drawn as its main part: the book calls the bird a straggler to the Andamans, which are filled for a sentence of Wikipedia’s, and says it is not found in the Nicobars, which are not drawn. The Province of Tenasserim, which the book also names, is not drawn for the book’s words; Myanmar, where it lies, is filled for a sentence of Wikipedia’s. The book believes the winter birds come from Tibet, Mongolia and perhaps eastern Siberia: that is where a migration starts, and fills nothing here; Mongolia, Siberia and China are filled for sentences of Wikipedia’s.",
+   "key_sha256": "2726b4a843868ee5a97010a1146e7fe672887ba0171dae2c8e4d04423ac61c64",
+   "note": "The book has the bird a straggler to the Andamans, 'not found in the Nicobars', and a cold-weather visitant to Tenasserim; it says the influx is 'doubtless' from Thibet, Mongolia and 'perhaps Eastern Siberia'. The legend fills India (main part) for the book and the Andamans, Myanmar, Mongolia, Russia (in Asia) and China for Wikipedia's words, so the line matches.",
+   "rests_on": [
+    "range2",
+    "range6",
+    "range8",
+    "range9"
+   ]
+  },
+  {
+   "bird": "Lanius cristatus",
+   "fact": "note-4",
+   "kind": "note",
+   "round": "605",
+   "verdict": "true",
+   "line": "The book names “a cold-weather visitant to the Province of Tenasserim”, and the map does not draw it: a province, named on Mr. Hume’s word.",
+   "key_sha256": "98eac4a5f59ca8e718cedd57b8fd082a6f7828630d3d7841f368d469d03f6551",
+   "note": "The book says 'Mr. Hume writes that it is a cold-weather visitant to the Province of Tenasserim', and the map lists Tenasserim as named in the book, not drawn.",
+   "rests_on": [
+    "range8"
+   ]
+  },
+  {
+   "bird": "Lanius cristatus",
+   "fact": "note-5",
+   "kind": "note",
+   "round": "605",
+   "verdict": "true",
+   "line": "Sri Lanka and India’s main part are filled from a book of 1880, the places marked “Wikipedia” from the article’s sentences. Filled whole, though the source names a part: Russia in Asia (Siberia), mainland China (its east) and Malaysia (the Malay Peninsula). Sumatra and Java are drawn as their provinces. The Kuril islands and the Sundas have no area of their own in the set, and are not drawn as places of their own; nor is the book’s Province of Tenasserim. Asia is filled only in the lands a source names; of South Asia those are India and Sri Lanka. Not filled: Europe, Canada and the United States, where the birds are vagrants; the Nicobars, where the book says it is not found.",
+   "key_sha256": "9dda4ead1d556e9200b4f8654b29c94907aebf64da95983df30ff94c7ab4c61d",
+   "note": "The legend fills Sri Lanka and India (main part) from the 1880 book and the rest from Wikipedia's 'Mongolia to Siberia', 'eastern China', 'Malay Peninsula', 'Sumatra, Java' and others. Vagrants are 'in Europe' and in 'the United […]', and the book says 'not found in the Nicobars', all as the note states.",
+   "rests_on": [
+    "range2",
+    "range6",
+    "range8",
+    "range8",
+    "wp:Distribution/p1/s1",
+    "wp:Distribution/p1/s3",
+    "wp:Distribution/p1/s4",
+    "wp:Distribution/p1/s4",
+    "wp:Distribution/p1/s1",
+    "wp:Distribution/p1/s1",
+    "wp:Distribution/p1/s3",
+    "wp:Distribution/p1/s4",
+    "wp:Distribution/p1/s4",
+    "wp:lead/p1/s1",
+    "wp:lead/p2/s2",
+    "wp:lead/p2/s3",
+    "wp:Distribution/p2/s1",
+    "wp:Distribution/p1/s1",
+    "wp:Distribution/p1/s3",
+    "wp:Distribution/p1/s4",
+    "range3",
+    "range5",
+    "wp:Behaviour_and_ecology/p1/s4"
+   ]
+  },
+  {
+   "bird": "Lanius cristatus",
+   "fact": "map-7",
+   "kind": "map",
+   "round": "605",
+   "verdict": "true",
+   "line": "On the map the area “Myanmar” is filled and listed under “Winters”, for these words of Wikipedia’s: “Myanmar”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "9675c0964b6479a8f9b53616a6c59dc3ecf1dae0dfb4b7b21741156fc491852b",
+   "note": "The sentence says the nominate form 'winters in South […]', naming Myanmar as a winter place with no hedge.",
+   "rests_on": [
+    "wp:Distribution/p1/s1"
+   ]
+  },
+  {
+   "bird": "Lanius cristatus",
+   "fact": "note-2",
+   "kind": "note",
+   "round": "620",
+   "verdict": "true",
+   "line": "“insects” is Wikipedia’s word, “grasshoppers” is the 1880 book’s. A scarab beetle stands for “insects”.",
+   "key_sha256": "9d4dbbc02f0dbd518bdf9c033f1f970ab1eea1b593929a8dc68c2327f9f0667a",
+   "note": "Wikipedia says \"They feed mainly […]\", and Legge's 1880 book says \"pursuing grasshoppers\". The picture under \"insects\" is described as \"a scarab beetle\" and judged a stand-in, which the line says plainly.",
+   "rests_on": [
+    "wp:Behaviour_and_ecology/p3/s1",
+    "habitat12"
+   ]
+  }
+ ]
+}

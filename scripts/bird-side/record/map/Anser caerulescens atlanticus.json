@@ -1,0 +1,41 @@
+{
+ "bird": "Anser caerulescens atlanticus",
+ "fills": [
+  {
+   "area": "con-north-america",
+   "kind": "lives",
+   "words": "North America",
+   "fact": "map1"
+  },
+  {
+   "area": "su-USB",
+   "kind": "winters",
+   "words": "migrating and wintering in the U. S.",
+   "fact": "map2"
+  },
+  {
+   "area": "CAN",
+   "kind": "breeds",
+   "words": "northeastern Canada",
+   "fact": "mapw1",
+   "source": "wikipedia"
+  }
+ ],
+ "not_drawn": [
+  {
+   "words": "breeds in high latitudes",
+   "why": "a direction, the far north, and not a land; no area of the map’s set has that name",
+   "fact": "nd1"
+  },
+  {
+   "words": "S. to Cuba",
+   "why": "a limit (“S. to”): the book says how far south the bird goes, so Cuba gets no mark of its own",
+   "fact": "nd2"
+  },
+  {
+   "words": "chiefly along the Atlantic coast",
+   "why": "a coast, not a land; no area of the map’s set has that name",
+   "fact": "nd3"
+  }
+ ]
+}

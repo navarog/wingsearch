@@ -1,0 +1,784 @@
+{
+ "about": "A second reader’s verdict on every line, note, title and name of a page in sections. Each reading is held to the very words read: “key_sha256” is the SHA-256 of the line, then “ ⟵ ”, then the words it rests on joined by “ ¦ ” (sections.reading_key); the generator makes those words anew from the pinned sources and looks the hash up. “rests_on” names where those words stand. The grounds themselves are not kept (they may be sentences of Wikipedia’s); a reader’s note is kept with any row of five words or more of such a sentence cut short. Written by tools/sections_readings.py.",
+ "readings": [
+  {
+   "bird": "Eumomota superciliosa",
+   "fact": "lead1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its tail feathers end in tips shaped like rackets. The bare shafts of the feathers are also classed as wires; in other motmots they are not so long.",
+   "key_sha256": "40d5f94450026c7bac985bb71819ee2b4fc84d9793e663d11e03fbddbfd5b96d",
+   "note": "The grounds say the tips are \"shaped like […] shafts are \"also classified as wires\" and \"longer than in […]\"; the line says the same, with other motmots' shafts \"not so long\".",
+   "rests_on": [
+    "wp:lead/p2/s5"
+   ]
+  },
+  {
+   "bird": "Eumomota superciliosa",
+   "fact": "lead2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Males and females carry this fancy tail alike. In most kinds of birds, a trait that sets the sexes apart is found in males only.",
+   "key_sha256": "2e3e95bf9fc03715a08833f8fa525ce3e7ef2d613429b5977b65d888366e0296",
+   "note": "The grounds say the tail is shown \"equally across both sexes\", \"unlike most bird […] line keeps \"most\".",
+   "rests_on": [
+    "wp:Behavior/p2/s1"
+   ]
+  },
+  {
+   "bird": "Eumomota superciliosa",
+   "fact": "lead2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "By what research indicates, the tail has come to serve one purpose in males and another in females.",
+   "key_sha256": "c7fe7143ceef5d1219d8f8e1d6cc42a2ebf1876832f02ed47ad3b9a339e68fff",
+   "note": "The grounds say \"Research indicates that […]\"; the line keeps the hedge \"research indicates\".",
+   "rests_on": [
+    "wp:Behavior/p2/s2"
+   ]
+  },
+  {
+   "bird": "Eumomota superciliosa",
+   "fact": "lead3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In males the tail is a signal for the eye that attracts mates. A longer tail brings a male more success at pairing and at breeding.",
+   "key_sha256": "0a3da86cf548ebc9bc347b3867bd5e8e7ccdd2bede61c2f611b1e31c0b1ab014",
+   "note": "The grounds say \"a visual signal […]\"; the line matches.",
+   "rests_on": [
+    "wp:Behavior/p2/s3"
+   ]
+  },
+  {
+   "bird": "Eumomota superciliosa",
+   "fact": "lead3b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In females, the length of the tail makes no significant difference to success at pairing, to breeding output or to fledging rates.",
+   "key_sha256": "f4e4ab66b5255f6625de66d6166cdcaec398cf3b28480698d28cdc3506e154c6",
+   "note": "The grounds say \"no significant difference […]\"; the line matches.",
+   "rests_on": [
+    "wp:Behavior/p2/s4"
+   ]
+  },
+  {
+   "bird": "Eumomota superciliosa",
+   "fact": "lead4",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Motmots are often said to pluck the barbs from their tails to make the racket shape. They do not: the barbs are weakly fixed and fall off, rubbed away on surfaces and in routine preening.",
+   "key_sha256": "a69a80ab92e7a27d73ca9a7a1b6d3c2f26f6794f2ea5836382234af43f0d5c07",
+   "note": "The grounds say \"often said\", \"this is not true\", \"weakly attached and […]\"; the line matches in plainer words.",
+   "rests_on": [
+    "wp:lead/p2/s6"
+   ]
+  },
+  {
+   "bird": "Eumomota superciliosa",
+   "fact": "len",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "How long: 34 cm",
+   "key_sha256": "c6e9a8f55f661d5de5d940596e52e4b622be0c4fd7b18d9a313c22d7ca4f8841",
+   "note": "The grounds say \"The bird is […]\"; the figure, unit and name match.",
+   "rests_on": [
+    "wp:lead/p2/s1"
+   ]
+  },
+  {
+   "bird": "Eumomota superciliosa",
+   "fact": "weight",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "How heavy: 65 g",
+   "key_sha256": "98a3f4e8ce712347905a2c4135d9a7403305c9390c193089d109849f1110c50c",
+   "note": "The grounds say the bird \"weighs 65 g […])\"; the figure, unit and name match.",
+   "rests_on": [
+    "wp:lead/p2/s1"
+   ]
+  },
+  {
+   "bird": "Eumomota superciliosa",
+   "fact": "look1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A colourful bird of medium size. Most of its body is grey-blue; its back and belly are rufous.",
+   "key_sha256": "987a758e9345fb16d2324c53ab00aca34eab4fce2aef69546a134d44751394b1",
+   "note": "The grounds say \"colourful, medium-sized bird\" and \"mostly grey-blue […]\"; the line matches.",
+   "rests_on": [
+    "wp:lead/p1/s1",
+    "wp:lead/p2/s2"
+   ]
+  },
+  {
+   "bird": "Eumomota superciliosa",
+   "fact": "look1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The upper side of its tail is blue, and so are its flight feathers.",
+   "key_sha256": "1910011747c583fca18af99224f25bc80d97d708fe0133f8c00b23be1e8febcb",
+   "note": "The grounds say \"The flight feathers […]\"; the line matches.",
+   "rests_on": [
+    "wp:lead/p2/s4"
+   ]
+  },
+  {
+   "bird": "Eumomota superciliosa",
+   "fact": "look2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Above the eye runs a bright blue strip, and the throat has a black patch with a blue border.",
+   "key_sha256": "fbd4055d7aa25b22ce0cf90853f1e9ce983541f2983edba7200876740ac74eec",
+   "note": "The ground says 'a bright blue […]'; the line only reorders this.",
+   "rests_on": [
+    "wp:lead/p2/s3"
+   ]
+  },
+  {
+   "bird": "Eumomota superciliosa",
+   "fact": "hab1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its home is fairly open country, for example scrubland, gallery forest or the edge of a forest.",
+   "key_sha256": "b4a3ddbd935f2e71036a9e17fc29332dd27244fed1d4baa96260b16122099cf1",
+   "note": "The ground says 'fairly open habitats […]'; the line keeps 'fairly' and gives them as examples.",
+   "rests_on": [
+    "wp:lead/p1/s4"
+   ]
+  },
+  {
+   "bird": "Eumomota superciliosa",
+   "fact": "hab2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It prefers a richer and more varied mix of trees, with a canopy that is low and open and an understory that is dense.",
+   "key_sha256": "dd3127ff2cf6271194778623ff27cd48938b113ce73c96b59799f4355866c105",
+   "note": "'Higher tree diversity […]' is put in plainer words with nothing added.",
+   "rests_on": [
+    "wp:lead/p1/s5"
+   ]
+  },
+  {
+   "bird": "Eumomota superciliosa",
+   "fact": "hab2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Dry forest, too, appears to be what it prefers.",
+   "key_sha256": "e67a48490205f3fc19c94ccfa167cd5a547fd61ef7d594129a8197ec91575c78",
+   "note": "The hedge of 'It also appears […]' is kept as 'appears to be what it prefers'.",
+   "rests_on": [
+    "wp:lead/p1/s6"
+   ]
+  },
+  {
+   "bird": "Eumomota superciliosa",
+   "fact": "food1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It hunts mostly by sitting and waiting, on the watch for prey.",
+   "key_sha256": "d0d6e43d0510ad48ce6c3345deb316f147f59d6101eb46e3877a080b32f317fb",
+   "note": "'Predominantly employs a […]' becomes 'mostly', so the hedge is kept. The line leaves out the prey, which is allowed.",
+   "rests_on": [
+    "wp:Behavior/p1/s2"
+   ]
+  },
+  {
+   "bird": "Eumomota superciliosa",
+   "fact": "food1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "To hunt from, it often picks a perch out in the open, such as a fence post or a utility line overhead.",
+   "key_sha256": "f0a8c0d6360448d54454664530b2b5f5138fa3c26342bc5b523c2c197281298f",
+   "note": "'Frequently utilizes exposed […]' becomes 'often', so the hedge is kept, and the examples match.",
+   "rests_on": [
+    "wp:Behavior/p1/s1"
+   ]
+  },
+  {
+   "bird": "Eumomota superciliosa",
+   "fact": "food2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It eats what it has caught with its bill, which is flattened, broad and saw-edged.",
+   "key_sha256": "3ec75e78a24e6893ad240243f4afbd34c0694b10e17407fb56584396c05c0a0b",
+   "note": "'Captured prey items […]' matches the line; 'saw-edged' is a plainer word for 'serrated'.",
+   "rests_on": [
+    "wp:Behavior/p1/s3"
+   ]
+  },
+  {
+   "bird": "Eumomota superciliosa",
+   "fact": "clutch",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Eggs in a clutch: 3–6 eggs",
+   "key_sha256": "4bbb5e7ce9e4347bb93001b35a19e69817aa41a7ab560b54ca2d808be211f496",
+   "note": "'They lay white […])' carries 3–6 eggs in a clutch.",
+   "rests_on": [
+    "wp:lead/p3/s1"
+   ]
+  },
+  {
+   "bird": "Eumomota superciliosa",
+   "fact": "lay48",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "A female lays every: 48 hours",
+   "key_sha256": "0f8428305ca823d090ce46bef3e9df78c84049158365f214f6ad4deb0eca9796",
+   "note": "'Females lay in […]' carries a figure of 48 hours between eggs.",
+   "rests_on": [
+    "wp:lead/p3/s4"
+   ]
+  },
+  {
+   "bird": "Eumomota superciliosa",
+   "fact": "laytime",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Lay time: 24–56 days",
+   "key_sha256": "90a1cf47e4e2a6a3400dde13a2b2731972bfd5fd4153107fa173b432e4e5c757",
+   "note": "The ground says 'with a lay […] the line keeps the name, number, unit and span. The ground adds that times vary 'depending on the […]', which the span already allows for.",
+   "rests_on": [
+    "wp:lead/p3/s4"
+   ]
+  },
+  {
+   "bird": "Eumomota superciliosa",
+   "fact": "hatchtime",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Hatch time: 16–20 days",
+   "key_sha256": "df3e4325ce765341d8d73a77c4d6d79bf6700e010960bcf07422cff634f7d1f9",
+   "note": "The ground gives \"hatch time from […]\". The number, unit and span match, and leaving out the location clause is an omission, not an added claim.",
+   "rests_on": [
+    "wp:lead/p3/s4"
+   ]
+  },
+  {
+   "bird": "Eumomota superciliosa",
+   "fact": "nest1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its nest is a long tunnel in a bank of earth. A quarry or a well of fresh water sometimes serves instead. It digs in March, and so avoids the hotter temperatures.",
+   "key_sha256": "34f28925c8e001b464ca8c6f568be4b584e5990eae5b771721ab873448911e88",
+   "note": "The ground says \"a long tunnel […]\" and \"excavates nesting sites […]\". The line keeps the \"sometimes\" and the stated reason.",
+   "rests_on": [
+    "wp:lead/p3/s1",
+    "wp:lead/p3/s3"
+   ]
+  },
+  {
+   "bird": "Eumomota superciliosa",
+   "fact": "nest1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "If no such place is to be had, it turns to nesting in out-of-reach crevices in limestone, in caves or cenotes.",
+   "key_sha256": "8132c3e3b58f115fa14fd235693280f052e0976347af1d109ff25ccee6199a19",
+   "note": "The ground says \"if this is […]\". The line is a faithful rewording.",
+   "rests_on": [
+    "wp:lead/p3/s2"
+   ]
+  },
+  {
+   "bird": "Eumomota superciliosa",
+   "fact": "eggs1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The eggs are white.",
+   "key_sha256": "25c35758c0ca1fcf5daa5ec1ce9257eeea10d2e548656db4767609433f95aa37",
+   "note": "The ground says \"they lay white […])\".",
+   "rests_on": [
+    "wp:lead/p3/s1"
+   ]
+  },
+  {
+   "bird": "Eumomota superciliosa",
+   "fact": "eggs1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Where an area is more populated, the lay time and the hatch time observed are shorter.",
+   "key_sha256": "ddaaed2fe7f7d05eaf5ff326bad765ed49842508e497faca53ffe5fcc0c542a8",
+   "note": "The ground says \"A shorter lay […]\", which matches the line.",
+   "rests_on": [
+    "wp:lead/p3/s5"
+   ]
+  },
+  {
+   "bird": "Eumomota superciliosa",
+   "fact": "beh1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Both sexes also use the tail to wag: it swings to and fro like a pendulum, often with clucking calls.",
+   "key_sha256": "8926cfba5ae9d080d11a0e794dfea3835f5189d814ca623285f85651224f799d",
+   "note": "The ground says \"used by both […]\". The line keeps the \"often\".",
+   "rests_on": [
+    "wp:Behavior/p2/s5"
+   ]
+  },
+  {
+   "bird": "Eumomota superciliosa",
+   "fact": "beh2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Males and females alike wag when a predator is about; this display has nothing to do with mating.",
+   "key_sha256": "c3f1aa25cc8a0c1693f22374e768776f23bafe82d2a1fe83a193fff16f3ff976",
+   "note": "The ground says \"performed in a […]\".",
+   "rests_on": [
+    "wp:Behavior/p2/s6"
+   ]
+  },
+  {
+   "bird": "Eumomota superciliosa",
+   "fact": "beh2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It works as a signal that puts off a chase: it lets the predator know it has been noticed, and that a hunt is unlikely to succeed.",
+   "key_sha256": "c911b3334bb825068ce5f21d1d0519d9e081025ecec9e0c9011ab91c0fe7043f",
+   "note": "The ground says \"functions as a […]\".",
+   "rests_on": [
+    "wp:Behavior/p2/s7"
+   ]
+  },
+  {
+   "bird": "Eumomota superciliosa",
+   "fact": "beh3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "One can see it wag its tail at another time, too: for a short spell in the breeding season, before it feeds its young.",
+   "key_sha256": "813bab67f3de660d1a04c1d674fb582b40fb4ccedac7ef2992b5b569768ac5e1",
+   "note": "The ground says \"for a brief […]\".",
+   "rests_on": [
+    "wp:Behavior/p2/s8"
+   ]
+  },
+  {
+   "bird": "Eumomota superciliosa",
+   "fact": "beh3b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "No other cases are on record of the wagging without calls, or with no predator present.",
+   "key_sha256": "8bb8513d0b564212b4b8598e49e30419d0edab17ed16f9d7d91e7136ade9b4c3",
+   "note": "The ground says \"These are the […]\". The line restates this without adding anything.",
+   "rests_on": [
+    "wp:Behavior/p2/s8",
+    "wp:Behavior/p2/s9"
+   ]
+  },
+  {
+   "bird": "Eumomota superciliosa",
+   "fact": "beh4",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The call carries a long way; it sounds nasal and croaking.",
+   "key_sha256": "ed08512b2012eac9f1b61d85fadb6b12a878b21ef61f2bdbde4a1e9a747281b1",
+   "note": "The grounds say \"nasal, croaking and […]\", and the line says the same in plainer words.",
+   "rests_on": [
+    "wp:Behavior/p2/s10"
+   ]
+  },
+  {
+   "bird": "Eumomota superciliosa",
+   "fact": "which",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Belize, Guatemala, Honduras, El Salvador and Nicaragua are filled whole for the name “Central America”, and Costa Rica whole as the end of the range that the sentence names. Of Mexico only Yucatán is filled, for the words “Yucatán Peninsula”; the sentence says south-east Mexico, mostly that peninsula.",
+   "key_sha256": "8c49f48a2abe4301dfde4ca9413f0e34936405f443331755120d089f433524eb",
+   "note": "The line matches the legend and the map: \"Central America\" fills Belize, Guatemala, Honduras, El Salvador and Nicaragua, \"Costa Rica\" fills Costa Rica, and \"Yucatán Peninsula\" fills Yucatán. It also quotes the sentence's \"south-east Mexico […])\" correctly.",
+   "rests_on": [
+    "wp:lead/p1/s3"
+   ]
+  },
+  {
+   "bird": "Eumomota superciliosa",
+   "fact": "rng1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its home is Central America. South-east Mexico, where it lives mostly on the Yucatán Peninsula, is one end of its range; Costa Rica is the other.",
+   "key_sha256": "24c6faac601fd30108da9d0dc200b1466f3c2a6040a9dbe2935853ff683d1802",
+   "note": "The grounds say \"inhabits Central America […]\". The line keeps the hedge \"mostly\".",
+   "rests_on": [
+    "wp:lead/p1/s3"
+   ]
+  },
+  {
+   "bird": "Eumomota superciliosa",
+   "fact": "con1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Where the article gives the bird’s range, as far as Costa Rica, it adds that the bird is common there and is not thought to be threatened.",
+   "key_sha256": "97a26f31c3972c98d8dd6ed10259187feb9a289ba1899ebdc0805da9978286fd",
+   "note": "The grounds say \"to Costa Rica […]\".",
+   "rests_on": [
+    "wp:lead/p1/s3"
+   ]
+  },
+  {
+   "bird": "Eumomota superciliosa",
+   "fact": "con2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Dry forest is what this bird appears to prefer; Lesson’s motmot prefers moist forest. So where each of the two lives lets ecologists map how the land dries out as people change the climate.",
+   "key_sha256": "2cf90b21479340e07652cb355255dc30f4647102ae821b2c020738c69b792d86",
+   "note": "The grounds say \"appears to prefer […]\", Lesson's motmot \"prefers moist forest\", and \"their respective distributions […]\". The line keeps the hedge \"appears\".",
+   "rests_on": [
+    "wp:lead/p1/s6",
+    "wp:lead/p1/s7",
+    "wp:lead/p1/s8"
+   ]
+  },
+  {
+   "bird": "Eumomota superciliosa",
+   "fact": "con2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Some writings therefore count this motmot as a bioindicator.",
+   "key_sha256": "b45ca898c2b5d2fd46c36632767b026372fe2d1fac40325dac8eed94919f7bb4",
+   "note": "The grounds say \"Some literature thus […]\", and the line keeps \"some\".",
+   "rests_on": [
+    "wp:lead/p1/s9"
+   ]
+  },
+  {
+   "bird": "Eumomota superciliosa",
+   "fact": "ff1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The Maya revered this bird as a guard of the underworld, because it likes to nest at the rims of cenotes: these, they believed, were secret doors into that realm.",
+   "key_sha256": "cec52284fe1e975e946a0be8b45fd7936d358286ee3479a9f55f6e337f4c6117",
+   "note": "The grounds say \"revered as a […]\".",
+   "rests_on": [
+    "wp:Cultural_relevance/p2/s1"
+   ]
+  },
+  {
+   "bird": "Eumomota superciliosa",
+   "fact": "ff2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Mayan legends tell where its tail comes from. The motmot, they say, was a vain bird once: in a storm it refused to help the forest’s other dwellers look for shelter or food.",
+   "key_sha256": "dbce655d6a7b7be7e2660058e2718a13bdc7ac57682efd4435246e85517ab2a9",
+   "note": "The grounds say legends \"tell the origin […]\" and that the motmot was \"a conceited bird […]\". \"Vain\" is a fair plainer word for \"conceited\".",
+   "rests_on": [
+    "wp:Cultural_relevance/p2/s2"
+   ]
+  },
+  {
+   "bird": "Eumomota superciliosa",
+   "fact": "ff2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It slept out the storm in a cenote, but its tail hung out of the crevice and the storm ruined it. Left with a meagre two feathers and laughed at by the other birds, it went back to the forest in shame and was never seen again.",
+   "key_sha256": "888584bcc5d30d7c47c4218b96174caef5e7eb4a0f1138e45051bdee46871694",
+   "note": "The grounds say \"went to sleep […]\", \"ravaged by the storm\", \"laughed at\", \"a meager two feathers\" and \"flew back into […]\". The laughter came when he rejoined the other birds.",
+   "rests_on": [
+    "wp:Cultural_relevance/p2/s3",
+    "wp:Cultural_relevance/p2/s4",
+    "wp:Cultural_relevance/p2/s5",
+    "wp:Cultural_relevance/p2/s6"
+   ]
+  },
+  {
+   "bird": "Eumomota superciliosa",
+   "fact": "ff3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "One of its names in Costa Rica is pájaro bobo, the “foolish bird”. The name comes from its habit of letting people get close before it flies off.",
+   "key_sha256": "11a5a021976eb3acbc991aa28620657b5cb7320eeeea96047833ca7e7969c7bf",
+   "note": "The grounds say \"In Costa Rica […]\". \"One of its names\" fits, since two names are given.",
+   "rests_on": [
+    "wp:Cultural_relevance/p1/s3"
+   ]
+  },
+  {
+   "bird": "Eumomota superciliosa",
+   "fact": "nam1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In Nicaragua it is the guardabarranco, or “ravine-guard”. In El Salvador it is the torogoz, a name that reflects its call.",
+   "key_sha256": "93b0ba7201d9b4e713f834194b224c2ed86a046253dcf9f2f6dd811fe5f57537",
+   "note": "The ground gives \"guardabarranco (\"ravine-guard […])\".",
+   "rests_on": [
+    "wp:Cultural_relevance/p1/s2"
+   ]
+  },
+  {
+   "bird": "Eumomota superciliosa",
+   "fact": "nam2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "“Clock bird” is its name in the Yucatán Peninsula’s Mayan dialects: pájaro reloj, or else pajaro toh. The name refers to the way its tail moves, like a pendulum.",
+   "key_sha256": "00590935014858e7908c7c981ba0a5fd09521f826f7ab19821f28f51a0c81e9d",
+   "note": "The ground gives \"pájaro reloj or […]\".",
+   "rests_on": [
+    "wp:Cultural_relevance/p1/s2"
+   ]
+  },
+  {
+   "bird": "Eumomota superciliosa",
+   "fact": "nam3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Costa Rica has the name momoto cejiceleste for it, too.",
+   "key_sha256": "203602a7fba82c17febe683adc364bcba00e104bac828dd56eeeb6d806a00e68",
+   "note": "The ground says \"In Costa Rica […]\". \"Too\" fairly reflects that Costa Rica also has a second name.",
+   "rests_on": [
+    "wp:Cultural_relevance/p1/s3"
+   ]
+  },
+  {
+   "bird": "Eumomota superciliosa",
+   "fact": "nam3b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its family is that of the motmots, Momotidae. Its genus, Eumomota, holds no other species.",
+   "key_sha256": "d27957fff2fa7f00c7511a28a26769f6942ed1d21c526c4949d0fa83a37de952",
+   "note": "The grounds say \"bird of the […]\" and \"the only species […]\".",
+   "rests_on": [
+    "wp:lead/p1/s1",
+    "wp:lead/p1/s2"
+   ]
+  },
+  {
+   "bird": "Eumomota superciliosa",
+   "fact": "nf-span",
+   "kind": "none",
+   "round": "601",
+   "verdict": "true",
+   "line": "Looked for, and not found: a wingspan. Read for it: Wikipedia, “Turquoise-browed motmot”, the revision of 31 August 2026: no sentence, list, table, caption or box gives one. Wikidata, item Q922754, as it stood on 12 October 2026: no wingspan.",
+   "key_sha256": "4a095e854495599f14d83581adb4dbfa567cd9b4f6437e427f46619e7a12d8a1",
+   "note": "The article gives only \"34 cm (13 […]\", and no wingspan stands in any sentence, the box, the caption or the lists. Wikidata has only P141 and P181, with no P2050."
+  },
+  {
+   "bird": "Eumomota superciliosa",
+   "fact": "note-1",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "A beetle stands for “insects” and a snake for “reptiles”. Its prey is mainly insects, along with small reptiles.",
+   "key_sha256": "1deb2ac219ee18bfdcb51a3861d0bda2f755ae7f3bb77d5192f7d062a685adb7",
+   "note": "The sentence says \"primarily consists of […]\". The pictures are described as a scarab beetle and a snake, so \"a beetle\" and \"a snake\" hold.",
+   "rests_on": [
+    "wp:Behavior/p1/s2",
+    "wp:Behavior/p1/s2"
+   ]
+  },
+  {
+   "bird": "Eumomota superciliosa",
+   "fact": "note-2",
+   "kind": "note",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "“Lay time” and “hatch time” are the article’s own words. Both depend on where the bird is.",
+   "key_sha256": "7be6aea9d19a2371fe33a6ecd50295f11af19ee21c78e3feab715ab64e09cdbc",
+   "note": "The terms \"lay time\" and \"hatch time\" are the article's own. But in \"lay time of […]\", it is unclear whether \"depending on the […]\" governs both figures or only the hatch time.",
+   "rests_on": [
+    "wp:lead/p3/s4",
+    "wp:lead/p3/s4"
+   ]
+  },
+  {
+   "bird": "Eumomota superciliosa",
+   "fact": "note-3",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "Filled only for one sentence of Wikipedia’s, the one the line below rests on. “Central America” is drawn only as far as the sentence’s own end, Costa Rica: five lands from Belize and Guatemala to Nicaragua, and Costa Rica itself. No land beyond it is filled. Mexico is filled in one part only, Yucatán, though the line below has the bird in the south-east of Mexico, mostly on the Yucatán Peninsula.",
+   "key_sha256": "20b2134b65caabf6b205618bc08cfaca697763c85c81d33df303c9ff85764d52",
+   "note": "The map lists \"Belize, Guatemala, Honduras, El Salvador, Nicaragua, Costa Rica, Yucatán\", which matches the five lands, Costa Rica and the single Mexican part Yucatán. The note's account of the sentence (\"from south-east […]\") is correct.",
+   "rests_on": [
+    "wp:lead/p1/s3",
+    "wp:lead/p1/s3",
+    "wp:lead/p1/s3",
+    "wp:lead/p1/s3"
+   ]
+  },
+  {
+   "bird": "Eumomota superciliosa",
+   "fact": "map-1",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the areas “Belize”, “Guatemala”, “Honduras”, “El Salvador” and “Nicaragua” are filled and listed under “Lives”, for these words of Wikipedia’s: “Central America”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "fae7a038778872c5fc32176b87f8dd5327c764de84853266763f9e6d88d19b2a",
+   "note": "The words \"It inhabits Central […] ... to Costa Rica\" carry the lands between those ends without a hedge. The hedge \"mostly\" bears only on the Mexican part.",
+   "rests_on": [
+    "wp:lead/p1/s3"
+   ]
+  },
+  {
+   "bird": "Eumomota superciliosa",
+   "fact": "map-2",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Costa Rica” is filled and listed under “Lives”, for these words of Wikipedia’s: “Costa Rica”. The page fills it by this clause of its rule: the sentence names the land as an end of the bird’s range, and on the map it joins the other fills.",
+   "key_sha256": "88a5a731c8a9ed7348851af6b78092d41895968db317355a89ab7849a1d6d83d",
+   "note": "The sentence reads \"to Costa Rica […]\": Costa Rica is named as the range's end and a place where the bird lives.",
+   "rests_on": [
+    "wp:lead/p1/s3"
+   ]
+  },
+  {
+   "bird": "Eumomota superciliosa",
+   "fact": "map-3",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Yucatán” is filled and listed under “Lives”, for these words of Wikipedia’s: “Yucatán Peninsula”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "38f71392791dc3c50804e6c5ca29d3041a5977899255cf4455dc915817a0bc03",
+   "note": "The sentence says the bird inhabits south-east Mexico […]\". The map's area Yucatán lies within that peninsula, so the sentence carries \"Lives\" for it. \"Mostly\" says where in Mexico the bird is chiefly found and does not cast doubt on its presence there.",
+   "rests_on": [
+    "wp:lead/p1/s3"
+   ]
+  },
+  {
+   "bird": "Eumomota superciliosa",
+   "fact": "status-read-1",
+   "kind": "status",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wikidata gives this bird the Red List status “least concern” (from the Red List’s edition of 2021). The sentence of Wikipedia’s given as the ground states no other Red List status of the bird, and no newer year for its Red List status: the page need not show it beside Wikidata’s.",
+   "key_sha256": "aa2593756e52a31fea7719e4eb1aa583e1141d1f8ceef6407fc78ad634f79697",
+   "note": "The sentence says only that the bird is \"common and […]\". It names no Red List category and gives no year, so it states no other or newer Red List status than Wikidata's \"least concern\" (2021).",
+   "rests_on": [
+    "wp:lead/p1/s3"
+   ]
+  },
+  {
+   "bird": "Eumomota superciliosa",
+   "fact": "label-1",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "The racket tail",
+   "key_sha256": "fe789e89e05dd46309d54dafb60955a7bab20aea871091c7ab2cd390d524f362",
+   "note": "Everything under the title concerns the \"racket-tipped tail\" and its feather tips \"shaped like rackets\". \"The racket tail\" claims nothing beyond those grounds.",
+   "rests_on": [
+    "wp:lead/p2/s5",
+    "wp:Behavior/p2/s1",
+    "wp:Behavior/p2/s2",
+    "wp:Behavior/p2/s3",
+    "wp:Behavior/p2/s4",
+    "wp:lead/p2/s6"
+   ]
+  },
+  {
+   "bird": "Eumomota superciliosa",
+   "fact": "label-2",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Size and look",
+   "key_sha256": "9716a233da8c868f77ebf0a1ab83889868ceac362d1be3044c8845d3f9d1f255",
+   "note": "Under the title stand the length (34 cm), the weight (65 g) and descriptions of colour and plumage. \"Size and look\" fits these and claims nothing more.",
+   "rests_on": [
+    "wp:lead/p2/s1",
+    "wp:lead/p2/s1",
+    "wp:lead/p1/s1",
+    "wp:lead/p2/s2",
+    "wp:lead/p2/s4",
+    "wp:lead/p2/s3"
+   ]
+  },
+  {
+   "bird": "Eumomota superciliosa",
+   "fact": "label-3",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the game card, the nest is:",
+   "key_sha256": "8014e804355ab4ce8bb53d256a0ee133fa4ed4fafc17e5fcff0ecdfb0d6853fc",
+   "note": "The game card prints \"nest: bowl\", and the label only introduces what the card says of the nest.",
+   "rests_on": [
+    "card:nest"
+   ]
+  },
+  {
+   "bird": "Eumomota superciliosa",
+   "fact": "which",
+   "kind": "say",
+   "round": "602",
+   "verdict": "true",
+   "line": "Belize, Guatemala, Honduras, El Salvador and Nicaragua are filled whole for the name “Central America”, and Costa Rica as the end of the range. Of Mexico only Yucatán is filled, for the words “Yucatán Peninsula”.",
+   "key_sha256": "1ffe3e491bad7840e6adb1dc67d7e046d4d5745adf351a81f890ee72f3fa6b0d",
+   "note": "The legend fills Belize, Guatemala, Honduras, El Salvador and Nicaragua for “Central America”, Costa Rica for “Costa Rica” and Yucatán for “Yucatán Peninsula”. The sentence's words “from south-east Mexico … to Costa Rica” make Costa Rica the end of the range, and no other part of Mexico is filled.",
+   "rests_on": [
+    "wp:lead/p1/s3"
+   ]
+  },
+  {
+   "bird": "Eumomota superciliosa",
+   "fact": "note-2",
+   "kind": "note",
+   "round": "602",
+   "verdict": "true",
+   "line": "“Lay time” and “hatch time” are the article’s own words. It adds that the bird’s location makes a difference.",
+   "key_sha256": "3bbb216cd6334002cdee9add93e20473d292893ff233b749a817495cbc3e7565",
+   "note": "The sentence uses the words “a lay time […]”. It adds “depending on the […]”, which the note gives loosely but without claiming more.",
+   "rests_on": [
+    "wp:lead/p3/s4",
+    "wp:lead/p3/s4"
+   ]
+  },
+  {
+   "bird": "Eumomota superciliosa",
+   "fact": "note-3",
+   "kind": "note",
+   "round": "602",
+   "verdict": "true",
+   "line": "Filled only for one sentence of Wikipedia’s, the one the line below rests on. No land beyond Costa Rica, the sentence’s own end of the range, is filled. Of Mexico the map shows only Yucatán, though the line below has the bird in the country’s south-east, mostly on the Yucatán Peninsula.",
+   "key_sha256": "440389180981304067db2d872d85b7c505b963d65deffdc3cd35174e0a27e59b",
+   "note": "All three legend entries rest on the one sentence “It inhabits Central […]”. The map fills nothing beyond Costa Rica, and of Mexico it fills only Yucatán, as the note says.",
+   "rests_on": [
+    "wp:lead/p1/s3",
+    "wp:lead/p1/s3",
+    "wp:lead/p1/s3",
+    "wp:lead/p1/s3"
+   ]
+  }
+ ]
+}

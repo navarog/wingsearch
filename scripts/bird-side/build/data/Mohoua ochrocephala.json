@@ -1,0 +1,735 @@
+{
+ "schema": "bird-side/1",
+ "scientific": "Mohoua ochrocephala",
+ "common": "Yellowhead",
+ "card": {
+  "id": 547,
+  "common": "Yellowhead",
+  "set": "promoNZ",
+  "points": 5.0,
+  "wingspan_cm": 20,
+  "egg_limit": 2.0,
+  "nest": "bowl",
+  "habitats": [
+   "forest"
+  ],
+  "food": {
+   "invertebrate": 1,
+   "fruit": 1
+  },
+  "food_or": false,
+  "food_alt": false,
+  "continents": [
+   "Oceania"
+  ],
+  "fact_line": "These sociable birds use their spiky tails as props while scratching to uncover insects.",
+  "power": "Reset the birdfeeder twice. Each time, cache all [invertebrate] rolled on this bird.",
+  "color": "yellow",
+  "predator": false,
+  "from": "the site’s repository (github.com/navarog/wingsearch), src/assets/data/master.json at commit a9ccdc7 of its master branch (4 Dec 2026, 18:32 UTC)"
+ },
+ "names": [],
+ "headings": [
+  {
+   "id": "s",
+   "volume": "buller1873",
+   "leaf": 135,
+   "page": "103",
+   "lines": [
+    [
+     135,
+     1
+    ],
+    [
+     135,
+     2
+    ]
+   ],
+   "parts": [
+    {
+     "leaf": 135,
+     "page": "103",
+     "text_layer": "ORTHONYX OCHROCEPHALA. (THE YELLOW-HEAD.)",
+     "text": "ORTHONYX OCHROCEPHALA. (THE YELLOW-HEAD.)",
+     "differences": []
+    }
+   ],
+   "level": "species",
+   "speaks_of": "“Orthonyx ochrocephala”, “The Yellow-head”: the card’s bird by its English name and its species word, under an older name of its genus",
+   "scan": "https://archive.org/details/historyofbirdsof00bull/page/n134/mode/1up",
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  }
+ ],
+ "items": [
+  {
+   "id": "name5",
+   "kind": "quotation",
+   "volume": "buller1873",
+   "leaf": 135,
+   "page": "103",
+   "lines": [
+    [
+     135,
+     12
+    ],
+    [
+     135,
+     13
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 135,
+     "page": "103",
+     "text_layer": "Native names. The same as those applied to the preceding species: ‘‘ Canary” of the colonists.",
+     "text": "Native names. The same as those applied to the preceding species: “Canary” of the colonists.",
+     "differences": [
+      {
+       "text_layer": "‘‘ Canary”",
+       "scan": "“Canary”"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/historyofbirdsof00bull/page/n134/mode/1up",
+   "scans": [
+    "https://archive.org/details/historyofbirdsof00bull/page/n134/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "look1",
+   "kind": "quotation",
+   "volume": "buller1873",
+   "leaf": 135,
+   "page": "103",
+   "lines": [
+    [
+     135,
+     22
+    ],
+    [
+     135,
+     22
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 135,
+     "page": "103",
+     "text_layer": "Adult male. Head and breast, sides of the body, and upper part of the abdomen bright canary-yellow",
+     "text": "Adult male. Head and breast, sides of the body, and upper part of the abdomen bright canary-yellow",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/historyofbirdsof00bull/page/n134/mode/1up",
+   "scans": [
+    "https://archive.org/details/historyofbirdsof00bull/page/n134/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": true
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "size1",
+   "kind": "quotation",
+   "volume": "buller1873",
+   "leaf": 135,
+   "page": "103",
+   "lines": [
+    [
+     135,
+     27
+    ],
+    [
+     135,
+     29
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 135,
+     "page": "103",
+     "text_layer": "Total length 6 inches; wing, from flexure, 3°25; tail 2°75; bill, along the ridge ‘5, along the edge of lower mandible 7; tarsus 1; middle toe and claw ‘87; hind toe and claw ‘75.",
+     "text": "Total length 6 inches; wing, from flexure, 3·25; tail 2·75; bill, along the ridge ·5, along the edge of lower mandible ·7; tarsus 1; middle toe and claw ·87; hind toe and claw ·75.",
+     "differences": [
+      {
+       "text_layer": "3°25",
+       "scan": "3·25"
+      },
+      {
+       "text_layer": "2°75",
+       "scan": "2·75"
+      },
+      {
+       "text_layer": "ridge ‘5",
+       "scan": "ridge ·5"
+      },
+      {
+       "text_layer": "mandible 7",
+       "scan": "mandible ·7"
+      },
+      {
+       "text_layer": "claw ‘87",
+       "scan": "claw ·87"
+      },
+      {
+       "text_layer": "claw ‘75",
+       "scan": "claw ·75"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/historyofbirdsof00bull/page/n134/mode/1up",
+   "scans": [
+    "https://archive.org/details/historyofbirdsof00bull/page/n134/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 6 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "number1",
+   "kind": "number",
+   "volume": "buller1873",
+   "leaf": 135,
+   "page": "103",
+   "lines": [
+    [
+     135,
+     27
+    ],
+    [
+     135,
+     28
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 135,
+     "page": "103",
+     "text_layer": "Total length 6 inches",
+     "text": "Total length 6 inches",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/historyofbirdsof00bull/page/n134/mode/1up",
+   "scans": [
+    "https://archive.org/details/historyofbirdsof00bull/page/n134/mode/1up"
+   ],
+   "label": "Total length, male",
+   "value": "6",
+   "unit": "inches",
+   "conversion": {
+    "unit": "cm",
+    "factor": 2.54,
+    "decimals": 1,
+    "value": "15.2",
+    "how": "1 inch = 2.54 cm"
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "look2",
+   "kind": "quotation",
+   "volume": "buller1873",
+   "leaf": 135,
+   "page": "103",
+   "lines": [
+    [
+     135,
+     33
+    ],
+    [
+     135,
+     33
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 135,
+     "page": "103",
+     "text_layer": "The shafts of the tail-feathers are often found denuded at the tips.",
+     "text": "The shafts of the tail-feathers are often found denuded at the tips.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/historyofbirdsof00bull/page/n134/mode/1up",
+   "scans": [
+    "https://archive.org/details/historyofbirdsof00bull/page/n134/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "range1",
+   "kind": "quotation",
+   "volume": "buller1873",
+   "leaf": 135,
+   "page": "103",
+   "lines": [
+    [
+     135,
+     34
+    ],
+    [
+     135,
+     34
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 135,
+     "page": "103",
+     "text_layer": "Tus bright coloured bird is the southern representative of Orthonyx albicilla.",
+     "text": "This bright coloured bird is the southern representative of Orthonyx albicilla.",
+     "differences": [
+      {
+       "text_layer": "Tus bright",
+       "scan": "This bright"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/historyofbirdsof00bull/page/n134/mode/1up",
+   "scans": [
+    "https://archive.org/details/historyofbirdsof00bull/page/n134/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "range2",
+   "kind": "quotation",
+   "volume": "buller1873",
+   "leaf": 135,
+   "page": "103",
+   "lines": [
+    [
+     135,
+     34
+    ],
+    [
+     136,
+     1
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 135,
+     "page": "103",
+     "text_layer": "Its range is con-",
+     "text": "Its range is con",
+     "differences": [
+      {
+       "text_layer": "is con-",
+       "scan": "is con"
+      }
+     ]
+    },
+    {
+     "leaf": 136,
+     "page": "104",
+     "text_layer": "fined to the South Island, where it is quite as common as the preceding species is in the North.",
+     "text": "fined to the South Island, where it is quite as common as the preceding species is in the North.",
+     "differences": [],
+     "joins": "continues; the word is divided between the pages"
+    }
+   ],
+   "scan": "https://archive.org/details/historyofbirdsof00bull/page/n134/mode/1up",
+   "scans": [
+    "https://archive.org/details/historyofbirdsof00bull/page/n134/mode/1up",
+    "https://archive.org/details/historyofbirdsof00bull/page/n135/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "habits1",
+   "kind": "quotation",
+   "volume": "buller1873",
+   "leaf": 136,
+   "page": "104",
+   "lines": [
+    [
+     136,
+     2
+    ],
+    [
+     136,
+     4
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 136,
+     "page": "104",
+     "text_layer": "A narrow neck of sea completely divides their natural habitat,—a very curious and suggestive fact, inasmuch as this rule applies equally to several other representative species treated of in the present work.",
+     "text": "A narrow neck of sea completely divides their natural habitat,—a very curious and suggestive fact, inasmuch as this rule applies equally to several other representative species treated of in the present work.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/historyofbirdsof00bull/page/n135/mode/1up",
+   "scans": [
+    "https://archive.org/details/historyofbirdsof00bull/page/n135/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "voice1",
+   "kind": "quotation",
+   "volume": "buller1873",
+   "leaf": 136,
+   "page": "104",
+   "lines": [
+    [
+     136,
+     5
+    ],
+    [
+     136,
+     7
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 136,
+     "page": "104",
+     "text_layer": "The habits of this bird are precisely similar to those of its northern ally; but it is superior to the latter in size and in the richer colour of its plumage, while its notes are louder and its song more varied and musical.",
+     "text": "The habits of this bird are precisely similar to those of its northern ally; but it is superior to the latter in size and in the richer colour of its plumage, while its notes are louder and its song more varied and musical.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/historyofbirdsof00bull/page/n135/mode/1up",
+   "scans": [
+    "https://archive.org/details/historyofbirdsof00bull/page/n135/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "habitat1",
+   "kind": "quotation",
+   "volume": "buller1873",
+   "leaf": 136,
+   "page": "104",
+   "lines": [
+    [
+     136,
+     7
+    ],
+    [
+     136,
+     9
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 136,
+     "page": "104",
+     "text_layer": "A flock of these Canary-like birds alarmed or excited, flitting about among the branches with much chirping clamour, and exhibiting the bright tints of their plumage, has a very pretty effect in the woods.",
+     "text": "A flock of these Canary-like birds alarmed or excited, flitting about among the branches with much chirping clamour, and exhibiting the bright tints of their plumage, has a very pretty effect in the woods.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/historyofbirdsof00bull/page/n135/mode/1up",
+   "scans": [
+    "https://archive.org/details/historyofbirdsof00bull/page/n135/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "nest1",
+   "kind": "quotation",
+   "volume": "buller1873",
+   "leaf": 136,
+   "page": "104",
+   "lines": [
+    [
+     136,
+     15
+    ],
+    [
+     136,
+     18
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 136,
+     "page": "104",
+     "text_layer": "Mr. Potts, junior, found a nest of this species containing two young birds; it was built of moss, grass, and sheep’s wool, with a few feathers intermixed, and was placed in a cluster of young shoots on the side of a black birch, and in the vicinity of a shepherd’s homestead.",
+     "text": "Mr. Potts, junior, found a nest of this species containing two young birds; it was built of moss, grass, and sheep’s wool, with a few feathers intermixed, and was placed in a cluster of young shoots on the side of a black birch, and in the vicinity of a shepherd’s homestead.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/historyofbirdsof00bull/page/n135/mode/1up",
+   "scans": [
+    "https://archive.org/details/historyofbirdsof00bull/page/n135/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "nest2",
+   "kind": "quotation",
+   "volume": "buller1873",
+   "leaf": 136,
+   "page": "104",
+   "lines": [
+    [
+     136,
+     19
+    ],
+    [
+     136,
+     20
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 136,
+     "page": "104",
+     "text_layer": "On comparing the nest of this species with that of Orthonyx albicilla, it appears to exhibit more care and finish in its general construction, although composed of the same materials.",
+     "text": "On comparing the nest of this species with that of Orthonyx albicilla, it appears to exhibit more care and finish in its general construction, although composed of the same materials.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/historyofbirdsof00bull/page/n135/mode/1up",
+   "scans": [
+    "https://archive.org/details/historyofbirdsof00bull/page/n135/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "size3",
+   "kind": "quotation",
+   "volume": "buller1873",
+   "leaf": 136,
+   "page": "104",
+   "lines": [
+    [
+     136,
+     20
+    ],
+    [
+     136,
+     22
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 136,
+     "page": "104",
+     "text_layer": "The eggs are of a regular oval form, measuring ‘95 inch in length by ‘7 in breadth, and are white, with obscure spots of reddish brown over the entire surface.",
+     "text": "The eggs are of a regular oval form, measuring ·95 inch in length by ·7 in breadth, and are white, with obscure spots of reddish brown over the entire surface.",
+     "differences": [
+      {
+       "text_layer": "‘95 inch",
+       "scan": "·95 inch"
+      },
+      {
+       "text_layer": "‘7 in",
+       "scan": "·7 in"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/historyofbirdsof00bull/page/n135/mode/1up",
+   "scans": [
+    "https://archive.org/details/historyofbirdsof00bull/page/n135/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 2 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  }
+ ],
+ "page": {
+  "new_layout": {
+   "all": {
+    "items": [
+     "name5",
+     "look1",
+     "size1",
+     "number1",
+     "look2",
+     "range1",
+     "range2",
+     "habits1",
+     "voice1",
+     "habitat1",
+     "nest1",
+     "nest2",
+     "size3"
+    ]
+   }
+  }
+ },
+ "left_out": [],
+ "dropped": [
+  {
+   "item": "name1",
+   "leaf": 135,
+   "parts": [
+    "Nat. i. p. 944 (1788, ex Lath.)."
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "name2",
+   "leaf": 135,
+   "parts": [
+    "Mag. de Zool. 1839, pl. 8."
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "name3",
+   "leaf": 135,
+   "parts": [
+    "Mohoua ochrocephala, Gray, List of Gen. of B. p. 25 (1841)."
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "name4",
+   "leaf": 135,
+   "parts": [
+    "Gen. of B. i. p. 1651, pl. 46 (1847)."
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "size2",
+   "leaf": 136,
+   "parts": [
+    [
+     "The nest is thus",
+     "spiders’ webs."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  }
+ ],
+ "uses": [
+  "name5",
+  "look1",
+  "size1",
+  "number1",
+  "look2",
+  "range1",
+  "range2",
+  "habits1",
+  "voice1",
+  "habitat1",
+  "nest1",
+  "nest2",
+  "size3"
+ ]
+}

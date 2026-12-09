@@ -1,0 +1,65 @@
+{
+ "about": "answers of the second reading, one per part (item id, then the number of the part), each with the words that were given",
+ "entries": {
+  "s-1": {
+   "same": true,
+   "note": "Capitals with a comma, 'Davies.' italic with a full stop, then 'Lyre-Bird.' with a hyphen, a capital B and a full stop.",
+   "words": "MENURA SUPERBA, Davies. Lyre-Bird."
+  },
+  "range1-1": {
+   "same": true,
+   "note": "Clear print. The first word is set 'Were' in a capital and small capitals as the opening of the text (type style only).",
+   "words": "Were I requested to suggest an emblem for Australia among its birds, I should without the slightest hesitation select the Menura as the most appropriate, being not only strictly peculiar to Australia, but, as far as is yet known, to the colony of New South Wales."
+  },
+  "range2-1": {
+   "same": true,
+   "note": "Clear print; 'Lyre-bird' with small b; 'Port Philip' with one l; semicolons after 'Moreton Bay' and 'coast'.",
+   "words": "As I have before stated, the great stronghold of the Lyre-bird is the colony of New South Wales, and from what I could learn, its range does not extend so far to the eastward as Moreton Bay; neither have I been able to trace it to the westward of Port Philip on the southern coast; but further research can alone determine these points."
+  },
+  "habits4-1": {
+   "same": true,
+   "note": "Clear print; 'Menura' italic (type style only).",
+   "words": "Of all the birds I have ever met with, the Menura is by far the most shy and difficult to procure."
+  },
+  "size3-1": {
+   "same": true,
+   "note": "Clear print. 'con-stantly' and 'perpen-dicularly' are divided at line ends and are single words; 'mountain-top' hyphen inside the line; semicolons after 'thighs' and 'leaps'.",
+   "words": "The Lyre-bird is of a wandering disposition, and although it probably keeps to the same brush, it is constantly engaged in traversing it from one end to the other, from mountain-top to the bottom of the gullies, whose steep and rugged sides present no obstacle to its long legs and powerful muscular thighs; it is also capable of performing extraordinary leaps; and I have heard it stated that it will spring ten feet perpendicularly from the ground."
+  },
+  "voice5-1": {
+   "same": true,
+   "note": "Clear print but for one glyph: 'Gallinaceæ' is italic and ends in a single joined ligature, not two letters. In this italic face the first half of the ligature is a closed round bowl, so by sight alone I cannot tell æ from œ for certain at this size; it looks like the italic æ.",
+   "words": "Among its many curious habits, the only one at all approaching to those of the Gallinaceæ is that of forming small round hillocks, which are constantly visited during the day, and upon which the male is continually trampling, at the same time erecting and spreading out its tail in the most graceful manner and uttering his various cries, sometimes pouring forth his natural notes, at others mocking those of other birds, and even the howling of the native dog or Dingo."
+  },
+  "range3-1": {
+   "same": true,
+   "note": "Clear print; semicolons after 'June' and 'state'; 'above-stated' hyphen inside the line.",
+   "words": "It may truly be said that all the beauty of this bird lies in the plumage of his tail, the new feathers of which appear in February or March, but do not attain their full beauty and perfection until June; during this and the four succeeding months it is in its finest state; after this the feathers are gradually shed, to be resumed again at the period above-stated."
+  },
+  "voice7-1": {
+   "same": true,
+   "note": "Clear print; a faint dot after the full stop of 'singing.' looks like a speck.",
+   "words": "Independently of its loud full call, which may be heard reverberating over the gullies to the distance of at least a quarter of a mile, it possesses an inward and varied song, the lower notes of which can only be heard when you have successfully approached to within a few yards of the bird during the time it is singing."
+  },
+  "food2-1": {
+   "same": true,
+   "note": "Clear print; 'Menura' italic; semicolon after 'coleoptera' at the line end.",
+   "words": "The food of the Menura appears to consist principally of insects, particularly centipedes and coleoptera; I also found the remains of shelled snails in the gizzard, which is very strong and muscular."
+  },
+  "nest1-1": {
+   "same": true,
+   "note": "Clear print. 'breeding-' stands at a line end and 'season' begins the next line, so the print cannot show whether the hyphen belongs to the word; taken as 'breeding-season'. The mark after 'ground' is a little weak but reads as a semicolon. The quotation has double curly marks, opening before 'built' and closing after the comma of 'magpie,'. 'cedar cutter' two words without hyphen; 'newly-hatched' hyphen inside the line. Small specks between 'after' and 'the' (line 2) and between 'found' and 'a' (line 5) are not printed marks.",
+   "words": "I regret that circumstances did not admit of my acquiring a perfect knowledge of the nidification of this very singular bird; I never found the nest but once, and this unfortunately was after the breeding-season was over; but all those of whom I made inquiries respecting it, agreed in assuring me that it is either placed on the ledge of a projecting rock, at the base of a tree, or on the top of a stump, but always near the ground; and a cedar cutter whom I met in the brushes informed me that he had once found a nest, which, to use his own expression, was “built like that of a magpie,” adding that it contained but one egg, and that upon his visiting the nest again some time afterwards he found in it a newly-hatched young, which was helpless and destitute of the power of vision."
+  },
+  "nest3-1": {
+   "same": true,
+   "note": "Clear print; 'Natty' with a capital; semicolons after 'front' and 'roofed'.",
+   "words": "The nest seen by myself, and to which my attention was drawn by my black companion Natty, was placed on the prominent point of a rock, in a situation quite secluded from observation behind, but affording the bird a commanding view and easy retreat in front; it was deep and shaped like a basin, and had the appearance of having been roofed; was of a large size, formed outwardly of sticks, and lined with the inner bark of trees and fibrous roots."
+  },
+  "voice9-1": {
+   "same": true,
+   "note": "Clear print; a faint dot after the comma of 'tail,' looks like a speck.",
+   "words": "The female differs in wanting the singularly formed tail, and in having the bare space round the eye less extensive and less brilliantly coloured."
+  }
+ }
+}

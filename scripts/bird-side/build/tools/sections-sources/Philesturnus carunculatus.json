@@ -1,0 +1,26 @@
+{
+ "bird": "Philesturnus carunculatus",
+ "files": {
+  "sections/wikipedia/South_Island_saddleback.html": {
+   "url": "https://en.wikipedia.org/wiki/South_Island_saddleback",
+   "fetched": "2026-12-07T12:33:09Z",
+   "bytes": 186768,
+   "sha256": "29530295ccdce2bbaa7f44d30dc15b9af18babd04c22468df6ecc7299ed5ad04",
+   "licence": "CC BY-SA 4.0"
+  },
+  "sections/wikidata/Q760674.json": {
+   "url": "https://www.wikidata.org/wiki/Special:EntityData/Q760674.json",
+   "fetched": "2026-12-05T05:51:31Z",
+   "bytes": 128072,
+   "sha256": "c46aea2a622e73d811cab8b45bb1e6677aa3ee3c6ef4979ddecd4b553e44c74c",
+   "licence": "CC0 1.0"
+  },
+  "sections/wikidata/Q760674.html": {
+   "url": "https://www.wikidata.org/wiki/Q760674",
+   "fetched": "2026-12-07T12:33:30Z",
+   "bytes": 457861,
+   "sha256": "4f67fd01a73d8bf45c222f88edb4f4b2c5ecabae7d49fdab82b26c6e6383a0d4",
+   "licence": "CC0 1.0"
+  }
+ }
+}

@@ -1,0 +1,578 @@
+{
+ "schema": "bird-side/1",
+ "scientific": "Rhipidura leucophrys",
+ "common": "Willie-Wagtail",
+ "card": {
+  "id": 356,
+  "common": "Willie-Wagtail",
+  "set": "oceania",
+  "points": 2.0,
+  "wingspan_cm": 30,
+  "egg_limit": 5.0,
+  "nest": "bowl",
+  "habitats": [
+   "forest",
+   "grassland",
+   "wetland"
+  ],
+  "food": {
+   "invertebrate": 1,
+   "wild": 1
+  },
+  "food_or": false,
+  "food_alt": false,
+  "continents": [
+   "Asia",
+   "Oceania"
+  ],
+  "fact_line": "This bird joins mixed-species flocks and steals food from smaller birds.",
+  "power": "Draw 1 face-up [card] from the tray with a [bowl] or [star] nest. You may reset or refill the tray before doing so.",
+  "color": "brown",
+  "predator": false,
+  "from": "the site’s repository (github.com/navarog/wingsearch), src/assets/data/master.json at commit a9ccdc7 of its master branch (4 Dec 2026, 18:32 UTC)"
+ },
+ "names": [],
+ "headings": [
+  {
+   "id": "s",
+   "volume": "gould1848-2",
+   "leaf": 353,
+   "page": "unnumbered page",
+   "lines": [
+    [
+     353,
+     0
+    ],
+    [
+     353,
+     1
+    ]
+   ],
+   "parts": [
+    {
+     "leaf": 353,
+     "page": "unnumbered page",
+     "text_layer": "RHIPIDURA MOTACILLOIDES, Vig. and Hors Black Fantailed Flycatcher.",
+     "text": "RHIPIDURA MOTACILLOÏDES, Vig. and Horsf. Black Fantailed Flycatcher.",
+     "differences": [
+      {
+       "text_layer": "MOTACILLOIDES",
+       "scan": "MOTACILLOÏDES"
+      },
+      {
+       "text_layer": "and Hors",
+       "scan": "and Horsf."
+      }
+     ]
+    }
+   ],
+   "level": "species",
+   "speaks_of": "Rhipidura motacilloïdes, “Black Fantailed Flycatcher”: the name the book gives the card's bird, the Willie Wagtail",
+   "scan": "https://archive.org/details/birdsAustraliav2Goul/page/n352/mode/1up",
+   "page_from": "read on the picture",
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 2 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  }
+ ],
+ "items": [
+  {
+   "id": "habitat2",
+   "kind": "quotation",
+   "volume": "gould1848-2",
+   "leaf": 353,
+   "page": "unnumbered page",
+   "lines": [
+    [
+     353,
+     5
+    ],
+    [
+     353,
+     5
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 353,
+     "page": "unnumbered page",
+     "text_layer": "Wagtail Flycatcher, of the Colonists of Swan River.",
+     "text": "Wagtail Flycatcher, of the Colonists of Swan River.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/birdsAustraliav2Goul/page/n352/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/birdsAustraliav2Goul/page/n352/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "range1",
+   "kind": "quotation",
+   "volume": "gould1848-2",
+   "leaf": 353,
+   "page": "unnumbered page",
+   "lines": [
+    [
+     353,
+     6
+    ],
+    [
+     353,
+     7
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 353,
+     "page": "unnumbered page",
+     "text_layer": "Wir the exception of Van Diemen’s Land, this bird has been found in every part of Australia yet visited by Europeans.",
+     "text": "With the exception of Van Diemen’s Land, this bird has been found in every part of Australia yet visited by Europeans.",
+     "differences": [
+      {
+       "text_layer": "Wir the",
+       "scan": "With the"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/birdsAustraliav2Goul/page/n352/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/birdsAustraliav2Goul/page/n352/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "food1",
+   "kind": "quotation",
+   "volume": "gould1848-2",
+   "leaf": 353,
+   "page": "unnumbered page",
+   "lines": [
+    [
+     353,
+     10
+    ],
+    [
+     353,
+     19
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 353,
+     "page": "unnumbered page",
+     "text_layer": "At the same time that it is one of the most widely diffused, it is also one of the most tame and familiar. of the Australian birds, and consequently a general favourite; it is constantly about the houses, gardens and stock yards of the settlers, often running along the backs and close to the noses of the cattle in order to secure the insects which are roused and attracted by the heat from their nostrils, along the roofs of the buildings, the tops of palings, gates, &c.; constructing its pretty nest beneath the verandah, and even entering the rooms to capture its insect prey; it passes much of its time on the ground, over which it runs and darts with the utmost celerity, and when skirting the stream with tail erect and shaking from side to side, it presents an appearance very similar to that of the English Black and White Wagtail (Motacilla Yarrellii); the movements of the tails of the two birds are, however, very different, that of the European being perpendicular, while that of the Australian is lateral.",
+     "text": "At the same time that it is one of the most widely diffused, it is also one of the most tame and familiar of the Australian birds, and consequently a general favourite; it is constantly about the houses, gardens and stock yards of the settlers, often running along the backs and close to the noses of the cattle in order to secure the insects which are roused and attracted by the heat from their nostrils, along the roofs of the buildings, the tops of palings, gates, &c.; constructing its pretty nest beneath the verandah, and even entering the rooms to capture its insect prey; it passes much of its time on the ground, over which it runs and darts with the utmost celerity, and when skirting the stream with tail erect and shaking from side to side, it presents an appearance very similar to that of the English Black and White Wagtail (Motacilla Yarrellii); the movements of the tails of the two birds are, however, very different, that of the European being perpendicular, while that of the Australian is lateral.",
+     "differences": [
+      {
+       "text_layer": "familiar. of",
+       "scan": "familiar of"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/birdsAustraliav2Goul/page/n352/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/birdsAustraliav2Goul/page/n352/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "voice1",
+   "kind": "quotation",
+   "volume": "gould1848-2",
+   "leaf": 353,
+   "page": "unnumbered page",
+   "lines": [
+    [
+     353,
+     20
+    ],
+    [
+     353,
+     21
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 353,
+     "page": "unnumbered page",
+     "text_layer": "Its song, which consists of a few rather loud and shrill notes, is continually poured forth throughout the entire night, especially if it be moonlight.",
+     "text": "Its song, which consists of a few rather loud and shrill notes, is continually poured forth throughout the entire night, especially if it be moonlight.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/birdsAustraliav2Goul/page/n352/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/birdsAustraliav2Goul/page/n352/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "habits1",
+   "kind": "quotation",
+   "volume": "gould1848-2",
+   "leaf": 353,
+   "page": "unnumbered page",
+   "lines": [
+    [
+     353,
+     22
+    ],
+    [
+     353,
+     24
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 353,
+     "page": "unnumbered page",
+     "text_layer": "Its flight is at times gracefully undulating, at others it consists of a series of sudden zigzag starts, but is always of a very short duration; it never poises itself in the air, like the Seisura volitans, and never mounts higher than the tops of the trees, appearing to prefer hopping from tree to tree to flying.",
+     "text": "Its flight is at times gracefully undulating, at others it consists of a series of sudden zigzag starts, but is always of a very short duration; it never poises itself in the air, like the Seïsura volitans, and never mounts higher than the tops of the trees, appearing to prefer hopping from tree to tree to flying.",
+     "differences": [
+      {
+       "text_layer": "Seisura",
+       "scan": "Seïsura"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/birdsAustraliav2Goul/page/n352/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/birdsAustraliav2Goul/page/n352/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "nest1",
+   "kind": "quotation",
+   "volume": "gould1848-2",
+   "leaf": 353,
+   "page": "unnumbered page",
+   "lines": [
+    [
+     353,
+     25
+    ],
+    [
+     353,
+     25
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 353,
+     "page": "unnumbered page",
+     "text_layer": "It commences breeding in September and generally rears two or three broods.",
+     "text": "It commences breeding in September and generally rears two or three broods.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/birdsAustraliav2Goul/page/n352/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/birdsAustraliav2Goul/page/n352/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "size1",
+   "kind": "quotation",
+   "volume": "gould1848-2",
+   "leaf": 353,
+   "page": "unnumbered page",
+   "lines": [
+    [
+     353,
+     25
+    ],
+    [
+     353,
+     33
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 353,
+     "page": "unnumbered page",
+     "text_layer": "Its beautiful deep cupshaped and compact nest is very often built on a branch overhanging water, or on the dead limb of a tree overshadowed by a living branch above it, but the usual and favourite site is the upper side of a fallen branch without the slightest shelter from the sun and rain, at about three or four feet from the ground; the nest itself is constructed of dried grasses, strips of bark, small clumps of grass, roots, &c., all bound and firmly matted together and covered over with cobwebs, the latter material being at times so similar in appearance to the bark of the branch, that the entire nest looks like an excrescence of the wood, consequently it is almost impossible to detect it; it is lined with a finer description of grass, small wiry fibrous roots or feathers.",
+     "text": "Its beautiful deep cup-shaped and compact nest is very often built on a branch overhanging water, or on the dead limb of a tree overshadowed by a living branch above it, but the usual and favourite site is the upper side of a fallen branch without the slightest shelter from the sun and rain, at about three or four feet from the ground; the nest itself is constructed of dried grasses, strips of bark, small clumps of grass, roots, &c., all bound and firmly matted together and covered over with cobwebs, the latter material being at times so similar in appearance to the bark of the branch, that the entire nest looks like an excrescence of the wood, consequently it is almost impossible to detect it; it is lined with a finer description of grass, small wiry fibrous roots or feathers.",
+     "differences": [
+      {
+       "text_layer": "cupshaped",
+       "scan": "cup-shaped"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/birdsAustraliav2Goul/page/n352/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/birdsAustraliav2Goul/page/n352/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "nest2",
+   "kind": "quotation",
+   "volume": "gould1848-2",
+   "leaf": 353,
+   "page": "unnumbered page",
+   "lines": [
+    [
+     353,
+     33
+    ],
+    [
+     353,
+     35
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 353,
+     "page": "unnumbered page",
+     "text_layer": "The eggs are generally three in number, of a dull greenish white, banded round the centre or towards the larger end with blotches and spots of blackish and chestnut-brown, which in some instances are very minute; the medium length of the egg is nine lines and a half by seven lines in breadth.",
+     "text": "The eggs are generally three in number, of a dull greenish white, banded round the centre or towards the larger end with blotches and spots of blackish and chestnut-brown, which in some instances are very minute; the medium length of the egg is nine lines and a half by seven lines in breadth.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/birdsAustraliav2Goul/page/n352/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/birdsAustraliav2Goul/page/n352/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "nest3",
+   "kind": "quotation",
+   "volume": "gould1848-2",
+   "leaf": 353,
+   "page": "unnumbered page",
+   "lines": [
+    [
+     353,
+     35
+    ],
+    [
+     353,
+     39
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 353,
+     "page": "unnumbered page",
+     "text_layer": "On an intruder approaching the nest, the birds fly about and hover over his head, and will even sit on the same branch on which the nest is placed while the intruder is in the act of robbing it of the eggs; all the time uttering a peculiar cry, which may be compared to the sound of a child’s rattle, or the noise produced by the small cog-wheels of a steam-mill.",
+     "text": "On an intruder approaching the nest, the birds fly about and hover over his head, and will even sit on the same branch on which the nest is placed while the intruder is in the act of robbing it of the eggs; all the time uttering a peculiar cry, which may be compared to the sound of a child’s rattle, or the noise produced by the small cog-wheels of a steam-mill.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/birdsAustraliav2Goul/page/n352/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/birdsAustraliav2Goul/page/n352/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "food2",
+   "kind": "quotation",
+   "volume": "gould1848-2",
+   "leaf": 353,
+   "page": "unnumbered page",
+   "lines": [
+    [
+     353,
+     40
+    ],
+    [
+     353,
+     40
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 353,
+     "page": "unnumbered page",
+     "text_layer": "The stomach is muscular, and the food consists of insects of various kinds.",
+     "text": "The stomach is muscular, and the food consists of insects of various kinds.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/birdsAustraliav2Goul/page/n352/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/birdsAustraliav2Goul/page/n352/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  }
+ ],
+ "page": {
+  "new_layout": {
+   "all": {
+    "items": [
+     "habitat2",
+     "range1",
+     "food1",
+     "voice1",
+     "habits1",
+     "nest1",
+     "size1",
+     "nest2",
+     "nest3",
+     "food2"
+    ]
+   }
+  }
+ },
+ "left_out": [],
+ "dropped": [
+  {
+   "item": "habitat1",
+   "leaf": 353,
+   "parts": [
+    [
+     "Wil-la-ring, Aborigines of",
+     "Western Australia."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "range2",
+   "leaf": 353,
+   "parts": [
+    [
+     "A slight difference",
+     "specifically distinct."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "size2",
+   "leaf": 353,
+   "parts": [
+    [
+     "The sexes are",
+     "feet black."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  }
+ ],
+ "uses": [
+  "habitat2",
+  "range1",
+  "food1",
+  "voice1",
+  "habits1",
+  "nest1",
+  "size1",
+  "nest2",
+  "nest3",
+  "food2"
+ ]
+}

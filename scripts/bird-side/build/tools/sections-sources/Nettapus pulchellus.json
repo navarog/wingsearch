@@ -1,0 +1,26 @@
+{
+ "bird": "Nettapus pulchellus",
+ "files": {
+  "sections/wikipedia/Green_pygmy_goose.html": {
+   "url": "https://en.wikipedia.org/wiki/Green_pygmy_goose",
+   "fetched": "2026-12-07T12:51:34Z",
+   "bytes": 122300,
+   "sha256": "c5d9893831472c5ccacaaf64a9663bbb2ead5113750f21e370d24e7795519127",
+   "licence": "CC BY-SA 4.0"
+  },
+  "sections/wikidata/Q783165.json": {
+   "url": "https://www.wikidata.org/wiki/Special:EntityData/Q783165.json",
+   "fetched": "2026-12-05T03:02:12Z",
+   "bytes": 129355,
+   "sha256": "35dc21cf31b3ab224fc4e1040c7a4dffc68e7ed81e95488a52b0a8b8508c73d3",
+   "licence": "CC0 1.0"
+  },
+  "sections/wikidata/Q783165.html": {
+   "url": "https://www.wikidata.org/wiki/Q783165",
+   "fetched": "2026-12-07T12:52:11Z",
+   "bytes": 458390,
+   "sha256": "7ab17a0a13e6156e7468f25289ac5431d7df2794a7288affb611ff88f6483b5a",
+   "licence": "CC0 1.0"
+  }
+ }
+}

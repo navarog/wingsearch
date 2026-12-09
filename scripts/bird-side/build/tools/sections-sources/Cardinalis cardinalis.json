@@ -1,0 +1,26 @@
+{
+ "bird": "Cardinalis cardinalis",
+ "files": {
+  "sections/wikipedia/Northern_cardinal.html": {
+   "url": "https://en.wikipedia.org/wiki/Northern_cardinal",
+   "fetched": "2026-12-07T12:38:46Z",
+   "bytes": 389193,
+   "sha256": "491c45a53836b6e0c71d58e5f495081926d56225d2f9e96ee7a44573e19f018d",
+   "licence": "CC BY-SA 4.0"
+  },
+  "sections/wikidata/Q726389.json": {
+   "url": "https://www.wikidata.org/wiki/Special:EntityData/Q726389.json",
+   "fetched": "2026-12-05T02:43:58Z",
+   "bytes": 156979,
+   "sha256": "a772ec6bc3d513c1505e59003ef1ae6c20586cef6ccb9ac8bed4e4afe99779bc",
+   "licence": "CC0 1.0"
+  },
+  "sections/wikidata/Q726389.html": {
+   "url": "https://www.wikidata.org/wiki/Q726389",
+   "fetched": "2026-12-07T12:39:33Z",
+   "bytes": 570403,
+   "sha256": "c93fd2d75d4d76f57b27b0bc1a135f1b560a29ea0a4ce66e6f484ff2a6d6d040",
+   "licence": "CC0 1.0"
+  }
+ }
+}

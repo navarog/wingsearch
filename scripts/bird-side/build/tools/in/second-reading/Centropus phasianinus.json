@@ -1,0 +1,40 @@
+{
+ "about": "answers of the second reading, one per part (item id, then the number of the part), each with the words that were given",
+ "entries": {
+  "s-1": {
+   "same": true,
+   "note": "Two lines of heading, both clear: capitals with a full stop, then 'Pheasant Cuckoo.' with a full stop.",
+   "words": "CENTROPUS PHASIANUS. Pheasant Cuckoo."
+  },
+  "habitat1-1": {
+   "same": true,
+   "note": "Clear print. 'coast-line' and 'north-western' have their hyphens inside the line; 'Centropi' is italic (type style only).",
+   "words": "The greater part then of the coast-line of New South Wales, the eastern, northern and north-western portions of Australia generally are tenanted by Centropi, but only in such situations as are favourable to their habits, namely swampy places among the brushes abounding with tall grasses and dense herbage, among which they run with facility, and when necessity prompts, fly to the lower branches of the trees, from which they ascend in a succession of leaps from branch to branch until they nearly reach the top, and then they fly off to a neighbouring tree."
+  },
+  "range3-1": {
+   "same": true,
+   "note": "Clear print; 'Illawarra' and 'Moreton Bay' read letter for letter.",
+   "words": "The most westerly part of New South Wales in which I have heard of their existence is Illawarra, where they are rather rare, and from whence to Moreton Bay they gradually increase in numbers."
+  },
+  "nest1-1": {
+   "same": true,
+   "note": "Clear print; all four commas and the full stop stand as given.",
+   "words": "The nest, which is placed in the midst of a tuft of grass, is of a large size, composed of dried grasses, and is of a domed form with two openings, through one of which the head of the female protrudes while sitting, and her tail through the other."
+  },
+  "nest2-1": {
+   "same": true,
+   "note": "Clear print; 'Pandanus' italic (type style only); semicolon after 'rare' set with a space before it.",
+   "words": "At Port Essington the nest is sometimes placed among the lower leaves of the Pandanus, but this occurrence seems to be rare; a large tuft of long grass being most frequently selected, as affording a better shelter."
+  },
+  "size1-1": {
+   "same": true,
+   "note": "Clear print; semicolon after 'Cormorant'; numbers are in words in the print as in the words given.",
+   "words": "The eggs are from three to five in number, nearly round, and of a dirty white, in some instances stained with brown, and with a rather rough surface, somewhat like that of the eggs of the Cormorant; they are about one inch and four lines long by one inch and two lines broad."
+  },
+  "size3-1": {
+   "same": true,
+   "note": "Clear print; semicolon after 'females'; 'horn-colour' hyphen inside the line.",
+   "words": "By dissection I learn that the males are always smaller than the females; it also appears that when fully adult both sexes are alike in plumage, and have the bill, head, neck and abdomen black, whereas the young has the bill horn-colour, and the same parts which are black in the adult, of a deep brown with a tawny stripe down the centre of each feather."
+  }
+ }
+}

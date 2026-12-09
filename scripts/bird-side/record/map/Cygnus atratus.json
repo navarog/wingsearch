@@ -1,0 +1,58 @@
+{
+ "bird": "Cygnus atratus",
+ "fills": [
+  {
+   "area": "su-AUS",
+   "kind": "lives",
+   "words": "generally distributed over the whole of the southern portion of Australia",
+   "fact": "map1"
+  },
+  {
+   "area": "AU-TAS",
+   "kind": "lives",
+   "words": "the still more southern country of Tasmania",
+   "fact": "map2"
+  },
+  {
+   "area": "NZL",
+   "kind": "lives",
+   "words": "New Zealand",
+   "fact": "mapw1",
+   "source": "wikipedia"
+  },
+  {
+   "area": "JPN",
+   "kind": "lives",
+   "words": "Japan",
+   "fact": "mapw2",
+   "source": "wikipedia"
+  }
+ ],
+ "not_drawn": [
+  {
+   "words": "the islands in Bass’s Straits",
+   "why": "islands named only by the strait they lie in; no area of the map’s set has that name",
+   "fact": "nd1"
+  },
+  {
+   "words": "so exclusively an inhabitant of the southern and western districts, that no notice has been recorded of its having been seen in Torres Straits, or on any part of the north coast",
+   "why": "districts told only by a direction, then a strait and a coast where the book says the bird had not been seen; no area of the map’s set has any of these names",
+   "fact": "nd2"
+  },
+  {
+   "words": "on the west coast of Australia, near Dirk Hartog’s Bay",
+   "why": "a stretch of coast and a bay, where two birds had been got; the map’s set has no area for a coast or a bay",
+   "fact": "nd3"
+  },
+  {
+   "words": "at South Port River on the 31st of December, and I took five newly-laid eggs on Flinders’ Island, in Bass’s Straits",
+   "why": "a river and an island in a strait, where the writer got young birds and eggs; no area of the map’s set has either name",
+   "fact": "nd4"
+  },
+  {
+   "words": "there are few aviaries in Europe which are not adorned with its presence",
+   "why": "the book speaks of birds kept in aviaries there, not of birds living wild",
+   "fact": "nd5"
+  }
+ ]
+}

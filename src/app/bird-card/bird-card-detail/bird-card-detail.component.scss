@@ -460,9 +460,9 @@ h2 {
 // raises it here, and test/bird-side.test.mjs fails until it does.
 // e2e/bird-side.spec.ts measures that nothing under the plate moves. Under a shorter credit the
 // rest of the room is empty paper above the bird side.
-// One rule, for a bird's page: no hummingbird has the bird side. If one ever has, this rule holds
-// the bird's room on its page too, which is more than a hummingbird's credit needs. A rule of its
-// own for that page was here and took this file over the size at which the build warns.
+// One rule, for a bird's page and a hummingbird's: a hummingbird's page that has the bird side holds
+// the bird's room too, which is more than a hummingbird's credit needs. A rule of its own for that
+// page was here and took this file over the size at which the build warns.
 @media (max-width: 1199px) {
     .with-plate .sheet:has(> .bird-side) > .hero {
         --caption-room: 322px;

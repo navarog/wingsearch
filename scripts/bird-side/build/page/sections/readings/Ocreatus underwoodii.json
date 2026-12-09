@@ -1,0 +1,770 @@
+{
+ "about": "A second reader’s verdict on every line, note, title and name of a page in sections. Each reading is held to the very words read: “key_sha256” is the SHA-256 of the line, then “ ⟵ ”, then the words it rests on joined by “ ¦ ” (sections.reading_key); the generator makes those words anew from the pinned sources and looks the hash up. “rests_on” names where those words stand. The grounds themselves are not kept (they may be sentences of Wikipedia’s); a reader’s note is kept with any row of five words or more of such a sentence cut short. Written by tools/sections_readings.py.",
+ "readings": [
+  {
+   "bird": "Ocreatus underwoodii",
+   "fact": "lead1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Only the male’s outer tail feathers are drawn out long. Their shafts are bare and end in long oval flags.",
+   "key_sha256": "861e37993518c6976ca1ef54ea8bae437dc8d03dac8cfc34ac4f4bcee51d9024",
+   "note": "The grounds say \"Only the male […]\" and that these have \"bare shafts […]\"; the line restates this.",
+   "rests_on": [
+    "wp:Description/p1/s2",
+    "wp:Description/p1/s3"
+   ]
+  },
+  {
+   "bird": "Ocreatus underwoodii",
+   "fact": "tail",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "The male’s long tail feathers: 7–8 cm",
+   "key_sha256": "0d5e2087b7e0bddb9e64250be3642dd09e12346a6e5a34b7cab978f1961c8c55",
+   "note": "The grounds give \"the 7 to […] ... long outer tail feathers\" of males. Number, unit and span match.",
+   "rests_on": [
+    "wp:Description/p1/s7"
+   ]
+  },
+  {
+   "bird": "Ocreatus underwoodii",
+   "fact": "lead2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The feathers are straight. They do not cross, though the flags overlap a little. That is so in all five subspecies.",
+   "key_sha256": "5b7053da51d8f4f9d5dc15519e3653766a30b0c20e2f97233a0868edad11db27",
+   "note": "The grounds say \"In all five subspecies ... those feathers are […]\". 'A little' keeps 'slightly'.",
+   "rests_on": [
+    "wp:Description/p1/s4"
+   ]
+  },
+  {
+   "bird": "Ocreatus underwoodii",
+   "fact": "lead3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Male and female alike have white puffs on their legs.",
+   "key_sha256": "5cedd3ea136ad9f4ac7cd2f0a2e8cef4bb47e934f454289fd7e07d3fb5ddf186",
+   "note": "The grounds say \"Both sexes of all ... and all have […]\". In that sentence 'all' covers both sexes, so the line is carried.",
+   "rests_on": [
+    "wp:Description/p1/s5"
+   ]
+  },
+  {
+   "bird": "Ocreatus underwoodii",
+   "fact": "len-m",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "A male’s length, tail and all: 11–15 cm",
+   "key_sha256": "08d77c5a996282179531b7193f7eb0cf8173a81dd9e3cf697f0b82f77a2acdfe",
+   "note": "The grounds say \"11 to 15 cm ... long including the ... outer tail feathers\", and 'tail and all' matches 'including'.",
+   "rests_on": [
+    "wp:Description/p1/s7"
+   ]
+  },
+  {
+   "bird": "Ocreatus underwoodii",
+   "fact": "len-f",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "A female’s length: 7.6–9 cm",
+   "key_sha256": "60a648cffd66103bbf2c90fe03d517f8993a522fbf4c6656535bce0a09d24046",
+   "note": "The grounds say \"Females are 7.6 […] ... long\".",
+   "rests_on": [
+    "wp:Description/p1/s8"
+   ]
+  },
+  {
+   "bird": "Ocreatus underwoodii",
+   "fact": "w-m",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "A male’s weight: 2.5–2.7 g",
+   "key_sha256": "9717b6024e6c3e7c5dddc9ab1bb0e98190ecf70a97f305bba6c4cf35ab7d8325",
+   "note": "The grounds say males \"weigh 2.5 to […]\".",
+   "rests_on": [
+    "wp:Description/p1/s7"
+   ]
+  },
+  {
+   "bird": "Ocreatus underwoodii",
+   "fact": "w-f",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "A female’s weight: 2.6–3.2 g",
+   "key_sha256": "20808f57b98d62891aa6103349494464a3a42ba3805259550b4ff9a59a2e2f14",
+   "note": "The grounds say females \"weigh 2.6 to […]\".",
+   "rests_on": [
+    "wp:Description/p1/s8"
+   ]
+  },
+  {
+   "bird": "Ocreatus underwoodii",
+   "fact": "look1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Male and female differ clearly, as in all racket-tails.",
+   "key_sha256": "1e61b0e4af0558d776b20264d0e5c25978a6d9b6e3b0727184e7e8729b0648fd",
+   "note": "The grounds say \"All racket-tails […]\"; 'differ clearly' is a plain rendering of 'pronounced'.",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Ocreatus underwoodii",
+   "fact": "look1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Both are greenish above, with no glitter on the forehead.",
+   "key_sha256": "5ed3b27a3b549a9fb828a26c45e03032c635543e3cb80a29b8a1e9ffcdc65edc",
+   "note": "The grounds say \"Both sexes of […]\".",
+   "rests_on": [
+    "wp:Description/p1/s5"
+   ]
+  },
+  {
+   "bird": "Ocreatus underwoodii",
+   "fact": "look2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A male’s belly is solid green and his throat a greenish gray.",
+   "key_sha256": "400fc48bbb55a963da35db507cabac624c48fc871ca137708c37aa7cc86277c3",
+   "note": "The line matches \"Males have a […].\"",
+   "rests_on": [
+    "wp:Description/p1/s6"
+   ]
+  },
+  {
+   "bird": "Ocreatus underwoodii",
+   "fact": "look2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A female has green spots on a white throat and belly. Their pattern differs between the subspecies, as do the colour and shape of the males’ tail flags.",
+   "key_sha256": "85eb8f2adc3d40c6c484caebcb3e778d4f638d6f3b83c308843b47dbea2048a2",
+   "note": "The line matches \"females differ in […]\" and \"males ... differ in the […]\".",
+   "rests_on": [
+    "wp:Description/p2/s1"
+   ]
+  },
+  {
+   "bird": "Ocreatus underwoodii",
+   "fact": "hab0",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It lives in the temperate and subtropical parts of the Andes.",
+   "key_sha256": "935d18ede4396a42615723188703d989794cf7f002c5fd306d11af5ec283fad3",
+   "note": "The line matches \"inhabits the temperate […]\".",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p2/s1"
+   ]
+  },
+  {
+   "bird": "Ocreatus underwoodii",
+   "fact": "hab1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It prefers the edge of forest that is humid to wet. It is found inside such forest too, and in secondary forest that is more open.",
+   "key_sha256": "4271f9c4c6b95eb15df18e407c89b32c6c0d47dc778df4d4b32814b94775c51d",
+   "note": "\"Favors the edges […]\" is kept, hedge included.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p2/s2"
+   ]
+  },
+  {
+   "bird": "Ocreatus underwoodii",
+   "fact": "hab2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The greatest numbers live at heights of 1,600 to 2,200 m.",
+   "key_sha256": "f64b468daf448a67d314e9678594393584d43d0303cbbc677159ab3aa128a2af",
+   "note": "\"Most numerous at […]\" is rendered faithfully as where the greatest numbers live.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p2/s3"
+   ]
+  },
+  {
+   "bird": "Ocreatus underwoodii",
+   "fact": "food1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It drinks nectar from various plants. Among them are plants of four genera: Cavendishia, Inga, Clusia and Palicourea.",
+   "key_sha256": "0ff34cdf87dff5276ad43795876a9fde4d6612a4ef6ed56b1b02dd9cdaf86a79",
+   "note": "\"A variety of […].\" The line presents these four as examples (\"among them\"), not as the only ones.",
+   "rests_on": [
+    "wp:Feeding/p1/s2"
+   ]
+  },
+  {
+   "bird": "Ocreatus underwoodii",
+   "fact": "food2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Typically it looks for its food 6 to 18 m above the ground.",
+   "key_sha256": "cb559c2a5d0ad9b30ebca26b4f32ecda855dee1989e9a01730e1a80deaf9c297",
+   "note": "\"Typically forages between […] above the ground\" keeps the hedge \"typically\".",
+   "rests_on": [
+    "wp:Feeding/p1/s1"
+   ]
+  },
+  {
+   "bird": "Ocreatus underwoodii",
+   "fact": "clutch",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Eggs in a clutch: 2 eggs",
+   "key_sha256": "e1ebcf19060e3df1cd8b40125fe41dfef345d4a954d28c94fe8438ea4a4200d5",
+   "note": "The figure matches \"the clutch of […]\".",
+   "rests_on": [
+    "wp:Breeding/p1/s3"
+   ]
+  },
+  {
+   "bird": "Ocreatus underwoodii",
+   "fact": "incub",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Days the female sits on the eggs: 16–17 days",
+   "key_sha256": "4eb683a653148ef2c4ec3e9f51b2c10bc1a2d816c4e69b962634d09a91e77c9a",
+   "note": "The figure matches \"The female incubates ... for 16 to […]\".",
+   "rests_on": [
+    "wp:Breeding/p1/s3"
+   ]
+  },
+  {
+   "bird": "Ocreatus underwoodii",
+   "fact": "nest1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The nest is a tiny cup of lichen and plant fibre. Typically it rests 6 to 8 m above the ground, on a twig that is horizontal.",
+   "key_sha256": "7baa6b3df7755b1b7279f25cb7989de2141c0e1bafd390485b32b66e65f7c2d3",
+   "note": "The line matches \"tiny cup nest […] above the ground\".",
+   "rests_on": [
+    "wp:Breeding/p1/s2"
+   ]
+  },
+  {
+   "bird": "Ocreatus underwoodii",
+   "fact": "eggs1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It is the female who sits on the eggs.",
+   "key_sha256": "893844d7d9405a9b917d04f399d2d3b18ee8137f25cb0514f71d63149260b14c",
+   "note": "The ground says \"The female incubates […]\", so it is the female who sits on the eggs.",
+   "rests_on": [
+    "wp:Breeding/p1/s3"
+   ]
+  },
+  {
+   "bird": "Ocreatus underwoodii",
+   "fact": "eggs1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Once hatched, the young take 19 to 22 days to fledge.",
+   "key_sha256": "91f0fb75e235b6620d8521a8e498ef195ba354f608ab90afc672cd1bfd50d183",
+   "note": "The ground says \"fledging occurs 19 […]\"; the span and the unit match.",
+   "rests_on": [
+    "wp:Breeding/p1/s3"
+   ]
+  },
+  {
+   "bird": "Ocreatus underwoodii",
+   "fact": "beh1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Often, several of these birds feed close to one another.",
+   "key_sha256": "7c7fdbed29a97ffd74a99d391965950eb885dbe97e3ddc27874bc49952b8e1e8",
+   "note": "\"Often several birds […]\": the line keeps the hedge \"often\".",
+   "rests_on": [
+    "wp:Feeding/p1/s3"
+   ]
+  },
+  {
+   "bird": "Ocreatus underwoodii",
+   "fact": "beh2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Male and female both give a thin, sweet trill that falls in pitch, and single notes as well.",
+   "key_sha256": "108515b5f24aaf4c71df7c5bfdec5d3837e0b8fda6c0e3a3cb89ba5ff9db9343",
+   "note": "\"Both male and female ... give a ... descending, thin sweet trill ... [and] single 'tsit […]\" is rendered plainly and faithfully.",
+   "rests_on": [
+    "wp:Vocalization/p1/s1"
+   ]
+  },
+  {
+   "bird": "Ocreatus underwoodii",
+   "fact": "beh2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "By that trill the bird can be told.",
+   "key_sha256": "a2c468e121af2767f2184a97c580b0dc597fbe5f42aab3788eada83fa6aae4e6",
+   "note": "The ground calls the trill \"diagnostic\", which means the bird can be told by it.",
+   "rests_on": [
+    "wp:Vocalization/p1/s1"
+   ]
+  },
+  {
+   "bird": "Ocreatus underwoodii",
+   "fact": "which",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Each of the three countries is filled whole, though another sentence places the bird in the Andes.",
+   "key_sha256": "0746254a8f8e6e3a95168838b9ff4b584830171eebd19a8995c1ed9493e1659f",
+   "note": "The legend fills Colombia, Ecuador and Venezuela under Lives from \"It is found […]\". The other sentence names \"the temperate and […]\", which the line reports correctly.",
+   "rests_on": [
+    "wp:lead/p1/s2",
+    "wp:Distribution_and_habitat/p2/s1"
+   ]
+  },
+  {
+   "bird": "Ocreatus underwoodii",
+   "fact": "rng1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Three countries are its home: Venezuela, Colombia and Ecuador. There it lives in the Andes.",
+   "key_sha256": "e5f5ef601a6ab46b75457e33e94874fd1b62e51b89671838beff28bad6a05e3d",
+   "note": "The line rests on \"It is found […]\" and \"inhabits the temperate […]\". Leaving out \"temperate and subtropical\" is an omission, not a fault.",
+   "rests_on": [
+    "wp:lead/p1/s2",
+    "wp:Distribution_and_habitat/p2/s1"
+   ]
+  },
+  {
+   "bird": "Ocreatus underwoodii",
+   "fact": "rng2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Once breeding is over, it moves higher or lower with the seasons.",
+   "key_sha256": "fca0cf9e9fc2b6a5f2b274b74f68c13635dccf6e1ca410b08ed0b0b791c3117c",
+   "note": "\"makes seasonal elevational […]\" is rendered as moving higher or lower with the seasons once breeding is over.",
+   "rests_on": [
+    "wp:Movement/p1/s1"
+   ]
+  },
+  {
+   "bird": "Ocreatus underwoodii",
+   "fact": "con1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its range is large. Nobody knows how many there are, but the number is believed to be steady.",
+   "key_sha256": "1f4b29dc8f86eaf2ff4ae00d22ebf7d1451cf0c0d152d031751413518c8b37c3",
+   "note": "\"It has a […]\": the hedge \"believed\" is kept.",
+   "rests_on": [
+    "wp:Status/p1/s3"
+   ]
+  },
+  {
+   "bird": "Ocreatus underwoodii",
+   "fact": "con1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Of immediate threats, none is known.",
+   "key_sha256": "9c68a830ef6edf44e885cbb6beb9b28aa131dc2907fc5f531e03e0c1f95594dd",
+   "note": "The line matches \"No immediate threats […].\"",
+   "rests_on": [
+    "wp:Status/p1/s4"
+   ]
+  },
+  {
+   "bird": "Ocreatus underwoodii",
+   "fact": "con2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Several protected areas are among the places where it lives, and the bird is very common.",
+   "key_sha256": "170200b6962493037df5210ce07ed96676b5454bd01881c83e6f76cd6e801e43",
+   "note": "The line restates \"It is a […]\" without adding anything.",
+   "rests_on": [
+    "wp:Status/p1/s5"
+   ]
+  },
+  {
+   "bird": "Ocreatus underwoodii",
+   "fact": "con3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The IUCN follows the taxonomy of BirdLife International’s handbook. For it, Ocreatus has a single species, the booted racket-tail, and its status is given to that species.",
+   "key_sha256": "14cb518961e67b05305284bdd5aeab1aa53c5ddfb38c991bf590e8b59cad80b6",
+   "note": "The grounds say \"The IUCN follows […]\" and \"It has assessed […]\". HBW is named as BirdLife International's handbook.",
+   "rests_on": [
+    "wp:Status/p1/s1",
+    "wp:Status/p1/s2",
+    "wp:Taxonomy_and_systematics/p1/s3"
+   ]
+  },
+  {
+   "bird": "Ocreatus underwoodii",
+   "fact": "ff1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The lowest place it is found lies 600 m up; the highest, 4,000 m.",
+   "key_sha256": "8da719dd6cd6e1cc965900658b2580b83c1423405f4e1a0d010f198926b70ff9",
+   "note": "The grounds say \"found as low […]\". The line leaves out the most numerous band, which is allowed.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p2/s3"
+   ]
+  },
+  {
+   "bird": "Ocreatus underwoodii",
+   "fact": "ff2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Probably it breeds all through the year. In Colombia it breeds from January to April at least.",
+   "key_sha256": "2d9a2458e83d969c15c1e4e1d439da0686b042aad439fe0e7f5e01a95979f427",
+   "note": "The line keeps both hedges of \"breeds at least […]\".",
+   "rests_on": [
+    "wp:Breeding/p1/s1"
+   ]
+  },
+  {
+   "bird": "Ocreatus underwoodii",
+   "fact": "ff3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A female is shorter than a male with his tail, yet she can be the heavier bird: her weight goes up to 3.2 g, his to 2.7 g.",
+   "key_sha256": "a1f1a2c9f1b10c77acb5ea2a869a15face096da28acafc87b408411256f59094",
+   "note": "Females are 7.6–9 cm long against males at 11–15 cm including the tail feathers, so she is shorter. Her weight of 2.6–3.2 g against his 2.5–2.7 g carries \"can be the heavier\" and both upper figures.",
+   "rests_on": [
+    "wp:Description/p1/s7",
+    "wp:Description/p1/s8"
+   ]
+  },
+  {
+   "bird": "Ocreatus underwoodii",
+   "fact": "nam1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It is a hummingbird, one of the group known as the brilliants.",
+   "key_sha256": "908f2f750b403a0672c7d7c3305619721f5e3cc33b872591b3eae1671a73dec0",
+   "note": "The grounds say \"a species of […]\\\"\".",
+   "rests_on": [
+    "wp:lead/p1/s1"
+   ]
+  },
+  {
+   "bird": "Ocreatus underwoodii",
+   "fact": "nam1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "That group is the tribe Heliantheini, which belongs to the subfamily Lesbiinae.",
+   "key_sha256": "e879441228465ed180d3828589a4a6af0069dfd60dbc47d7508a8b0c9c7debd4",
+   "note": "The grounds say \"tribe Heliantheini in […]\".",
+   "rests_on": [
+    "wp:lead/p1/s1"
+   ]
+  },
+  {
+   "bird": "Ocreatus underwoodii",
+   "fact": "nam2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The Clements taxonomy counts five subspecies of it, and so does the International Ornithological Committee.",
+   "key_sha256": "940c31e99376775de3e1ebabb9c61801dd3dad39abd3940cf98414387799454e",
+   "note": "The grounds say \"as defined by […]\".",
+   "rests_on": [
+    "wp:Taxonomy_and_systematics/p1/s1"
+   ]
+  },
+  {
+   "bird": "Ocreatus underwoodii",
+   "fact": "nam2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Both place two more species beside it in the genus Ocreatus: a Peruvian racket-tail, and one named rufous-booted racket-tail.",
+   "key_sha256": "87e4c583b3ee561020565587cec1e44c90a4ef5ff290a7347e2f58c755b4eb5a",
+   "note": "The grounds say \"They both include […])\".",
+   "rests_on": [
+    "wp:Taxonomy_and_systematics/p1/s2"
+   ]
+  },
+  {
+   "bird": "Ocreatus underwoodii",
+   "fact": "nam3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "BirdLife International’s handbook does it another way. It calls Ocreatus underwoodii the booted racket-tail, and counts those two other birds among its subspecies.",
+   "key_sha256": "8ea97f8e964820cc000b2103f5c7f67b8eed117c0be1bc3ac9d57b51349b5f4a",
+   "note": "The grounds say HBW \"assigns the […]\".",
+   "rests_on": [
+    "wp:Taxonomy_and_systematics/p1/s3"
+   ]
+  },
+  {
+   "bird": "Ocreatus underwoodii",
+   "fact": "nam3b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "That handbook also has a subspecies named O. u. annae, its eighth.",
+   "key_sha256": "f917352e2b0b1c0008be0b42285f1c30b67bb7f9a1eb025f48831cdbeb4c1c13",
+   "note": "The grounds say \"HBW also includes […].\" The line says no more than that.",
+   "rests_on": [
+    "wp:Taxonomy_and_systematics/p1/s4",
+    "wp:Taxonomy_and_systematics/p1/s3"
+   ]
+  },
+  {
+   "bird": "Ocreatus underwoodii",
+   "fact": "nam4",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The American Ornithological Society’s committee for South America keeps to the eight subspecies. But it has asked for a proposal to raise three of them to the rank of species.",
+   "key_sha256": "ae6f947583b73c6c4ecaef01b450018de09b704592848043e61261bf9e444a8a",
+   "note": "The grounds say SACC \"follows the […]\". That is three subspecies, and \"asked for a proposal\" keeps the sense of \"requested a proposal\".",
+   "rests_on": [
+    "wp:Taxonomy_and_systematics/p1/s5"
+   ]
+  },
+  {
+   "bird": "Ocreatus underwoodii",
+   "fact": "nf-span",
+   "kind": "none",
+   "round": "601",
+   "verdict": "true",
+   "line": "Looked for, and not found: a wingspan. Read for it: Wikipedia, “White-booted racket-tail”, the revision of 14 October 2026: no sentence, list, table or caption gives one. Wikidata, item Q1077059, as it stood on 1 November 2026: no wingspan.",
+   "key_sha256": "6b9d2200b145ab9e410586504598833eb75e7cb997c8b7c99600f6510f8892b7",
+   "note": "No sentence, list, caption or box row of the article gives a wingspan; it gives only lengths and weights. Wikidata has no P2050 statement, though the tool reads that property."
+  },
+  {
+   "bird": "Ocreatus underwoodii",
+   "fact": "note-1",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The male’s length counts his long tail feathers in.",
+   "key_sha256": "a62bda6954dd509e2cd4e97e1f5ed45b98a394c606b5cd7e58eccb95ae52860f",
+   "note": "The ground says males are \"11 to […] ... long outer tail feathers\", which carries \"counts his long tail feathers in\".",
+   "rests_on": [
+    "wp:Description/p1/s7",
+    "wp:Description/p1/s7",
+    "wp:Description/p1/s8"
+   ]
+  },
+  {
+   "bird": "Ocreatus underwoodii",
+   "fact": "note-2",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "A beetle stands for “insects”. Besides nectar the bird takes small insects, which it hawks from a perch.",
+   "key_sha256": "1c612099c7c425ae6a2516b13676279e39c5665ae59469049002d31f5af6681b",
+   "note": "The ground says \"In addition to […].\" The picture is a beetle and is held as a stand-in for the word \"insects\", as the line says.",
+   "rests_on": [
+    "wp:Feeding/p1/s4"
+   ]
+  },
+  {
+   "bird": "Ocreatus underwoodii",
+   "fact": "note-3",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The map is filled only from a sentence of Wikipedia’s. It fills the three countries which that sentence names, each one whole. The Andes, where another sentence places the bird, are a mountain range and no area of the map.",
+   "key_sha256": "dacf1fef2c884657e579f94cdae18d6c21906709b1be1a913da2c4e92a14ce71",
+   "note": "The map lists \"Lives: Colombia, Ecuador, Venezuela\", the three lands named in \"It is found […]\" names a mountain range, which is no map area.",
+   "rests_on": [
+    "wp:lead/p1/s2",
+    "wp:lead/p1/s2",
+    "wp:lead/p1/s2",
+    "wp:lead/p1/s2",
+    "wp:Distribution_and_habitat/p2/s1"
+   ]
+  },
+  {
+   "bird": "Ocreatus underwoodii",
+   "fact": "map-1",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Colombia” is filled and listed under “Lives”, for these words of Wikipedia’s: “Colombia”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "4b9822d12d110a4643151e45b68c6d004530232d27efecb87e5a3ee8f336f865",
+   "note": "\"It is found […]...\" names Colombia as a place of the bird, without a hedge, which carries the \"Lives\" fill.",
+   "rests_on": [
+    "wp:lead/p1/s2"
+   ]
+  },
+  {
+   "bird": "Ocreatus underwoodii",
+   "fact": "map-2",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Ecuador” is filled and listed under “Lives”, for these words of Wikipedia’s: “Ecuador”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "03724922064fd898dfe70a8e19dd26a6f7bc44517998eaec2cd0218dbff84f65",
+   "note": "\"It is found in ... Ecuador\" names Ecuador as a place of the bird, without a hedge, which carries the \"Lives\" fill.",
+   "rests_on": [
+    "wp:lead/p1/s2"
+   ]
+  },
+  {
+   "bird": "Ocreatus underwoodii",
+   "fact": "map-3",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Venezuela” is filled and listed under “Lives”, for these words of Wikipedia’s: “Venezuela”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "d2f704223a45f56191dd61e42642d763978aafc3ed5f7fe1d983cc018b2c48d8",
+   "note": "\"It is found in ... Venezuela\" names Venezuela as a place of the bird, without a hedge, which carries the \"Lives\" fill.",
+   "rests_on": [
+    "wp:lead/p1/s2"
+   ]
+  },
+  {
+   "bird": "Ocreatus underwoodii",
+   "fact": "status-read-1",
+   "kind": "status",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wikidata gives this bird the Red List status “least concern” (from the Red List’s edition of 2021). The sentence of Wikipedia’s given as the ground states no other Red List status of the bird, and no newer year for its Red List status: the page need not show it beside Wikidata’s.",
+   "key_sha256": "22adf92f535b13f54f758b26da635b0f6a9724fe319edf6aa0427d55cc76af0e",
+   "note": "The sentence \"The IUCN follows […]...\" speaks of taxonomy only. It states no Red List status and no year, so it does not contradict Wikidata's least concern (2021.3).",
+   "rests_on": [
+    "wp:Status/p1/s1"
+   ]
+  },
+  {
+   "bird": "Ocreatus underwoodii",
+   "fact": "status-read-2",
+   "kind": "status",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wikidata gives this bird the Red List status “least concern” (from the Red List’s edition of 2021). The sentence of Wikipedia’s given as the ground states no other Red List status of the bird, and no newer year for its Red List status: the page need not show it beside Wikidata’s.",
+   "key_sha256": "3f7ec0bb9f8b0416f6d134f524f778998be070936325f82cd7ef91ecc18f3c89",
+   "note": "The sentence says only \"assessed the species […]\". It gives no other Red List status and no year.",
+   "rests_on": [
+    "wp:Status/p1/s2"
+   ]
+  },
+  {
+   "bird": "Ocreatus underwoodii",
+   "fact": "label-1",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "The racket tail",
+   "key_sha256": "36ddfdd08a134b756b8ddf72609ee5a338d45a0ac8dbff97ddad6b7883f352d2",
+   "note": "The title fits the grounds on the male's elongated outer rectrices with \"bare shafts with […]\". The line on leg puffs under it does not make the title claim more than the grounds say.",
+   "rests_on": [
+    "wp:Description/p1/s2",
+    "wp:Description/p1/s3",
+    "wp:Description/p1/s7",
+    "wp:Description/p1/s4",
+    "wp:Description/p1/s5"
+   ]
+  },
+  {
+   "bird": "Ocreatus underwoodii",
+   "fact": "label-2",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "His long tail feathers alone",
+   "key_sha256": "71217800825925a679de41acf92c8476ae91dcf27baa969009af9e8190c0733b",
+   "note": "The row names the 7–8 cm figure, which the sentence gives for the males' \"7 to 8 cm ... long outer tail feathers\". \"His\" rightly limits it to the male.",
+   "rests_on": [
+    "wp:Description/p1/s7"
+   ]
+  },
+  {
+   "bird": "Ocreatus underwoodii",
+   "fact": "label-3",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Size and look",
+   "key_sha256": "0fdf11fa9c61e04fefdeb22178aa7592ca28edbbd7bd3d6af9d110db2dcffdee",
+   "note": "The figures under it are the males' and females' lengths and weights, followed by plumage lines (\"pronounced sexual dimorphism\", greenish upperparts, throat and belly). These are fairly called size and look.",
+   "rests_on": [
+    "wp:Description/p1/s7",
+    "wp:Description/p1/s8",
+    "wp:Description/p1/s7",
+    "wp:Description/p1/s8",
+    "wp:Description/p1/s1",
+    "wp:Description/p1/s5",
+    "wp:Description/p1/s6",
+    "wp:Description/p2/s1"
+   ]
+  },
+  {
+   "bird": "Ocreatus underwoodii",
+   "fact": "label-4",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the game card, the nest is:",
+   "key_sha256": "7c898c1255a350f6cd7d997a6327e4a4e6ba263f20230c077e2a8f5872644889",
+   "note": "The card prints \"nest: none\". The label only introduces what the card prints.",
+   "rests_on": [
+    "card:nest"
+   ]
+  },
+  {
+   "bird": "Ocreatus underwoodii",
+   "fact": "con1",
+   "kind": "say",
+   "round": "620",
+   "verdict": "true",
+   "line": "The range of the species, as the IUCN counts it, is large. Nobody knows how many there are, but the number is believed to be steady.",
+   "key_sha256": "da5ed6eda155e31abd950345b69f1042ba2bb18e888faf7637b61875a9b7820e",
+   "note": "The grounds say 'It has a […].' Here 'it' is the species as the IUCN recognizes it, so the line keeps the hedge 'believed'.",
+   "rests_on": [
+    "wp:Status/p1/s1",
+    "wp:Status/p1/s2",
+    "wp:Status/p1/s3"
+   ]
+  },
+  {
+   "bird": "Ocreatus underwoodii",
+   "fact": "con2",
+   "kind": "say",
+   "round": "620",
+   "verdict": "true",
+   "line": "The species so counted is very common, and several protected areas are among the places where it lives.",
+   "key_sha256": "0f2c275fcd933b8d48fe9c611c55f9930dc44182ea9c896ad28c9d67a702095e",
+   "note": "The grounds say 'It is a […].' The line says the same in plainer words.",
+   "rests_on": [
+    "wp:Status/p1/s1",
+    "wp:Status/p1/s5"
+   ]
+  }
+ ]
+}

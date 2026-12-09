@@ -1,0 +1,1402 @@
+{
+ "about": "A second reader’s verdict on every line, note, title and name of a page in sections. Each reading is held to the very words read: “key_sha256” is the SHA-256 of the line, then “ ⟵ ”, then the words it rests on joined by “ ¦ ” (sections.reading_key); the generator makes those words anew from the pinned sources and looks the hash up. “rests_on” names where those words stand. The grounds themselves are not kept (they may be sentences of Wikipedia’s); a reader’s note is kept with any row of five words or more of such a sentence cut short. Written by tools/sections_readings.py.",
+ "readings": [
+  {
+   "bird": "Gulosus aristotelis",
+   "fact": "lead1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Among all the cormorants, the shag is one of those that dive deepest. It hunts mostly on the sea bottom.",
+   "key_sha256": "2ed09a8d7a2188c8cf8d229d044059c5f4e029e6147126e885b8897c902400ea",
+   "note": "The line rests on \"one of the […]\" and \"preponderantly benthic zone feeders … on the sea bottom\". \"Mostly\" keeps the source's \"preponderantly\".",
+   "rests_on": [
+    "wp:Biology/p1/s3",
+    "wp:Biology/p1/s5"
+   ]
+  },
+  {
+   "bird": "Gulosus aristotelis",
+   "fact": "depth",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "How deep it dives: up to 61 m",
+   "key_sha256": "e0985faf3a65ae877a742e82a8df2576ce2ccf97922c29ab6f37c356fbda7d4d",
+   "note": "The ground says \"recorded diving up […]\". The figure, unit and the \"up to\" all match.",
+   "rests_on": [
+    "wp:Biology/p1/s4"
+   ]
+  },
+  {
+   "bird": "Gulosus aristotelis",
+   "fact": "old1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1899 book calls this bird “The Shag, or Green Cormorant” (Phalacrocorax graculus). It says the shag can go down to a considerable depth:",
+   "key_sha256": "70cf8241fb394bd3902790815166dd5d965efdb0a5e6dbe3eee65cc32067a7dd",
+   "note": "The title \"THE SHAG, OR GREEN CORMORANT. Phalacrócorax gráculus\" is from Saunders' 1899 Manual. \"has the power of descending to a considerable depth\" carries \"can go down to a considerable depth\".",
+   "rests_on": [
+    "H:s",
+    "food2"
+   ]
+  },
+  {
+   "bird": "Gulosus aristotelis",
+   "fact": "jump",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A dive starts with a jump: first the shag springs clear of the water, which gives the dive more force.",
+   "key_sha256": "1b9e6a490fb0a8dbaed7d015f5a80d22cd7f77f7dfc51beed2b2da055c2bb58c",
+   "note": "The line matches \"they jump out […]\", and the book's \"the action beginning with a spring out of the water\" agrees.",
+   "rests_on": [
+    "wp:Biology/p2/s3",
+    "food2"
+   ]
+  },
+  {
+   "bird": "Gulosus aristotelis",
+   "fact": "len",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "How long: 68–78 cm",
+   "key_sha256": "1b57c670a299d06706f1c1cbe328a08e8901cd429bd63f2c4494700366e38cfe",
+   "note": "The ground gives \"68 to 78 cm … long\", which is the same span and unit, said of length.",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Gulosus aristotelis",
+   "fact": "span",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wings spread: 95–110 cm",
+   "key_sha256": "6d8e4b3769b3e0263441230f72caa8817cf9727d07fbdbce8838f444389b5a60",
+   "note": "The ground gives \"95-to-110-centimetre … wingspan\", so the figure is said of the wingspan as the name claims.",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Gulosus aristotelis",
+   "fact": "look1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A black bird, medium-large, with a yellow patch on its throat and a longish tail. In the breeding season the grown birds wear a small crest.",
+   "key_sha256": "51a4afa5b21f8e82ab5181f9c48294a759d2f6becec87cb6d2915a039bc57997",
+   "note": "Each part is in the grounds: \"medium-large black bird\", \"longish tail and […]\", and \"Adults have a […]\".",
+   "rests_on": [
+    "wp:Description/p1/s1",
+    "wp:Description/p1/s2",
+    "wp:Description/p1/s3"
+   ]
+  },
+  {
+   "bird": "Gulosus aristotelis",
+   "fact": "look2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Next to a great cormorant the shag is smaller and more lightly built, and its bill is thinner. Breeding adults also show a metallic shine, tinged with green, on their feathers.",
+   "key_sha256": "b8c1847bdad899f3bdbb55c9ca2a89c7df0326013c06ac3c46c092b5741e81c8",
+   "note": "The ground says \"smaller size, lighter […]\". Leaving out the crest is no fault.",
+   "rests_on": [
+    "wp:Description/p1/s4"
+   ]
+  },
+  {
+   "bird": "Gulosus aristotelis",
+   "fact": "crest",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1899 book says the crest is put on very early in spring and kept for only a few months; it is a tuft that curves forward. The book’s own picture was made from a bird in autumn plumage.",
+   "key_sha256": "605e02a7f649bf22b17c3b5094e6f0d80344eee3b40deca9360cb13c77767d85",
+   "note": "The 1899 book says \"illustration is taken from a bird in autumn plumage; the crest, which is assumed very early in spring and only retained for a few months, is tuft-shaped and curved forward\".",
+   "rests_on": [
+    "look1"
+   ]
+  },
+  {
+   "bird": "Gulosus aristotelis",
+   "fact": "sexes",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1899 book says male and female are alike in plumage, but the male is the larger.",
+   "key_sha256": "e862fe8839b3c54dfde81a27c75778a70a22297c125414fe20da144a61dc0b6b",
+   "note": "The 1899 book says \"The sexes are alike in plumage, but the male is the larger.\"",
+   "rests_on": [
+    "sexes1"
+   ]
+  },
+  {
+   "bird": "Gulosus aristotelis",
+   "fact": "hab1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "The shag is a seabird: it feeds at sea and is rare inland, which the great cormorant is not.",
+   "key_sha256": "74d985b99cdd7f672c4aaf891a1c39570f1f3227d63f417bd70cdce7b8a9c06f",
+   "note": "The grounds say 'It feeds in […].' The line's 'which the great cormorant is not' can be read as covering feeding at sea too, while the grounds contrast only being rare inland.",
+   "rests_on": [
+    "wp:lead/p1/s4",
+    "wp:Biology/p1/s1"
+   ]
+  },
+  {
+   "bird": "Gulosus aristotelis",
+   "fact": "hab2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1899 book says it seldom wanders inland or to fresh water. Its favourite places are rugged coasts, above all those riddled with caves, and shores edged with fallen rocks and big boulders.",
+   "key_sha256": "07c6df2da59b8b68b2522e9a833c7fe2b55b29c86cb70fc8148f52e49026567e",
+   "note": "Saunders 1899 says it 'seldom wanders inland, or to fresh water; its favourite haunts being rugged coasts, especially those honeycombed with caves, or shores margined with fallen rocks and large boulders.' The line keeps the hedge 'seldom', and the book and year are right.",
+   "rests_on": [
+    "nest1"
+   ]
+  },
+  {
+   "bird": "Gulosus aristotelis",
+   "fact": "hab3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "For the winter it will take any coast that has plenty of fish.",
+   "key_sha256": "104f578f54eeffe25d5a3c856c8d408b618d94066211f34363aae3c0fb8ff09d",
+   "note": "The grounds say 'It will winter […]', and the line says the same.",
+   "rests_on": [
+    "wp:Biology/p1/s2"
+   ]
+  },
+  {
+   "bird": "Gulosus aristotelis",
+   "fact": "food1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It eats many kinds of fish. The prey it takes most often is the sand eel.",
+   "key_sha256": "d43e9ab571c2e6dff30f335b8ef0a07620b32bce3cbb8d1bc6392b5b9404a2f5",
+   "note": "The grounds say 'a wide range […]', and the line says the same.",
+   "rests_on": [
+    "wp:Biology/p1/s6"
+   ]
+  },
+  {
+   "bird": "Gulosus aristotelis",
+   "fact": "food1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1899 book says it lives mainly on sea-fish, and dives for them.",
+   "key_sha256": "32af034f27d0fb816e9478a4b3ef364281c3949ae0d45bdfda16decd1eea4b00",
+   "note": "Saunders 1899 says 'lives principally upon sea-fish, for which it dives'. The line keeps 'mainly', and the book and year are right.",
+   "rests_on": [
+    "food2"
+   ]
+  },
+  {
+   "bird": "Gulosus aristotelis",
+   "fact": "food3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "To feed, shags will go many kilometres from the places where they roost.",
+   "key_sha256": "8ea1e4771be22dd989cfdd5779ed025919613cf74e6fccd32f6282bda8603d62",
+   "note": "The grounds say 'will travel many […]', and the line says the same.",
+   "rests_on": [
+    "wp:Biology/p1/s7"
+   ]
+  },
+  {
+   "bird": "Gulosus aristotelis",
+   "fact": "clutch",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Eggs in a clutch: 3 eggs",
+   "key_sha256": "6235ecc9b425ff61fea40fd526d2e9d5957fc3d5e43e57110cea09b6cff1a6f8",
+   "note": "The grounds say 'Three eggs are laid.' The figure of 3 eggs matches, with no hedge lost.",
+   "rests_on": [
+    "wp:Biology/p3/s4"
+   ]
+  },
+  {
+   "bird": "Gulosus aristotelis",
+   "fact": "nest1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The nest is a messy heap of twigs or of seaweed that is rotting, glued together with the bird’s own droppings.",
+   "key_sha256": "1fab901604b309af9989f7e34d8bdefa7a0a89e36056ad10239186be1e87ac3e",
+   "note": "The grounds say 'untidy heaps of […].' The line only rephrases this.",
+   "rests_on": [
+    "wp:Biology/p3/s2"
+   ]
+  },
+  {
+   "bird": "Gulosus aristotelis",
+   "fact": "nest1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1899 book describes sea-weed and grass, matted and plastered together, and a horrible smell.",
+   "key_sha256": "3bd6d54cb11942089fba58e715355502b709d1479b9df9fea62230ab6e760c25",
+   "note": "Saunders 1899 says 'formed of sea-weed and grass matted and plastered together, and emitting a horribly fœtid smell'. The line matches, and the book and year are right.",
+   "rests_on": [
+    "nest2"
+   ]
+  },
+  {
+   "bird": "Gulosus aristotelis",
+   "fact": "place",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It nests on the coast: on ledges of rock, in cracks or in small caves.",
+   "key_sha256": "4158bdb0552d449b2140c6e4914d15de22f3de81ba5a73fb704270917a5bd10e",
+   "note": "The grounds say 'breeds on coasts […]', and the line says the same.",
+   "rests_on": [
+    "wp:Biology/p3/s1"
+   ]
+  },
+  {
+   "bird": "Gulosus aristotelis",
+   "fact": "place-b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1899 book says the nest is frequently on a ledge near the roof of a cave, so far in that the sitting bird can hardly be made out in the gloom and the spray.",
+   "key_sha256": "570408d04b6a5bafd8a4ab3345a6fdc350cf522d7804bba0c69ca04bc44e7c75",
+   "note": "The book says 'frequently it is on a ledge near the roof of a cave, and so far in that the sitting bird can scarcely be discerned amidst the gloom and spray-mist'. The source is Saunders, 1899.",
+   "rests_on": [
+    "nest2"
+   ]
+  },
+  {
+   "bird": "Gulosus aristotelis",
+   "fact": "season",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The time of nesting is long: it begins in late February, yet some nests are not begun before May, or later still.",
+   "key_sha256": "f52397b889fb46686b87e30cdabc70f4c517cb674de9e0adebb6a2ba56d188af",
+   "note": "This matches 'The nesting season […].'",
+   "rests_on": [
+    "wp:Biology/p3/s3"
+   ]
+  },
+  {
+   "bird": "Gulosus aristotelis",
+   "fact": "eggs1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1899 book on British birds has the eggs laid in April on “our south-west coasts”; in the north, it says, the birds sit on them later.",
+   "key_sha256": "b1fd292d98cb3aa8ee71af5c84c24195ef166bd995fc3a4867a33dfab4808cee",
+   "note": "The book says the eggs 'are laid in April on our south-west coasts… but in the north incubation is later'. The source is an 1899 manual of British birds.",
+   "rests_on": [
+    "nest3"
+   ]
+  },
+  {
+   "bird": "Gulosus aristotelis",
+   "fact": "dive1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In the coastal waters of the United Kingdom a dive typically takes about 20 to 45 seconds. Then the bird rests for about 15 seconds before it goes down again.",
+   "key_sha256": "c143a9d028a2c9f973a56e6742f806617133d6bce4d75223a61c8ec948a7a1b8",
+   "note": "The grounds say 'In UK coastal […]'. The hedges 'typically' and 'around' are kept.",
+   "rests_on": [
+    "wp:Biology/p2/s1"
+   ]
+  },
+  {
+   "bird": "Gulosus aristotelis",
+   "fact": "dive1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Such times fit a bird that dives on the oxygen held in its lungs and its blood.",
+   "key_sha256": "132f7093d9b21a837c28e194fcfea79ed128e5139e446a1dd8b13cde6fe83932",
+   "note": "The grounds say 'consistent with aerobic […]'.",
+   "rests_on": [
+    "wp:Biology/p2/s2"
+   ]
+  },
+  {
+   "bird": "Gulosus aristotelis",
+   "fact": "voice",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1899 book writes its call down as “kroak, kraik, kroak”.",
+   "key_sha256": "6d63593289618e26c3b798b0b6e462d004c9951821801bd8ad09547e603dd626",
+   "note": "The book says 'The note is kroak, kraik, kroak.' The source is Saunders, 1899.",
+   "rests_on": [
+    "voice1"
+   ]
+  },
+  {
+   "bird": "Gulosus aristotelis",
+   "fact": "which",
+   "kind": "say",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "Ten lands are filled whole though the book names only their coasts or a part of them: Scotland, Ireland, Wales, England, Norway, Germany (where it calls the bird rare), France, Spain, Portugal and Morocco. “Ireland” is drawn without Northern Ireland, the Channel Islands as Guernsey and Jersey. “About this map” lists what the book names and the map does not draw.",
+   "key_sha256": "154cee31d991ea53ca8879c2adc77bc99497793dc4f2b117a969212a515b3f9c",
+   "note": "The list of ten lands and the book's coast or part wording ('west coast of Scotland', 'South Wales', 'German shores', 'Atlantic coasts of…') match the legend. But nothing in the grounds shows that the map's 'Ireland' is drawn without Northern Ireland. Also, several of the lands are filled only as '(main part)', which sits uneasily with 'filled whole'.",
+   "rests_on": [
+    "range1",
+    "habitat1",
+    "name2"
+   ]
+  },
+  {
+   "bird": "Gulosus aristotelis",
+   "fact": "rng1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It breeds on rocky coasts: in the west and south of Europe, in south-west Asia and in North Africa.",
+   "key_sha256": "d0e0c05ae1f58a03ee918bc88a72beeda9c0714838f12560b1c9fbb947a3e840",
+   "note": "The grounds say 'It breeds around […]'.",
+   "rests_on": [
+    "wp:lead/p1/s3"
+   ]
+  },
+  {
+   "bird": "Gulosus aristotelis",
+   "fact": "rng2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Most shags spend the winter where they breed. The birds that live farthest north are the exception.",
+   "key_sha256": "45a194fdeb71fa5c7bed769f815cfbae7c1b76c9973f668fbc8c84c1b654468d",
+   "note": "The grounds say 'mainly wintering in […]'. The line's 'most' keeps the hedge of 'mainly'.",
+   "rests_on": [
+    "wp:lead/p1/s3"
+   ]
+  },
+  {
+   "bird": "Gulosus aristotelis",
+   "fact": "rng3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1899 book says a somewhat brighter form is found all over the Mediterranean; its writer took it for the same species.",
+   "key_sha256": "c5816676cc7aa0560a7e29c12642514b945336530ac7b6ddc49a0b61614ea0f4",
+   "note": "The book says 'a somewhat brighter form, found throughout the Mediterranean… does not appear to me to be specifically distinct'. The line gives this as the writer's own view, which keeps its hedge.",
+   "rests_on": [
+    "name2"
+   ]
+  },
+  {
+   "bird": "Gulosus aristotelis",
+   "fact": "pairs-gb",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Britain, in 2015: 18,000 pairs",
+   "key_sha256": "e28cfec833f25ccc678ea50e9253f900a334cddd371bf99d95817dac031d7a28",
+   "note": "The grounds say \"The British population […].\" The place, year, number and unit all match.",
+   "rests_on": [
+    "wp:Distribution/p2/s1"
+   ]
+  },
+  {
+   "bird": "Gulosus aristotelis",
+   "fact": "pairs-cies",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "The Cíes Islands colony: 2,500 pairs",
+   "key_sha256": "4e2c004d30bd4225d7c154cce28ccc516f810240329a71a26e5e2e476b92c401",
+   "note": "The grounds say \"A large colony […].\" The figure and its name match.",
+   "rests_on": [
+    "wp:Distribution/p2/s2"
+   ]
+  },
+  {
+   "bird": "Gulosus aristotelis",
+   "fact": "ff1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A shag chick hatches with no down at all. For warmth it depends wholly on its parents, often for two months, until it can fly.",
+   "key_sha256": "4f7d61ebe8a050a5048c6b1fe6551a8df9f8c3d119430f7a27b7dfb40aa90f23",
+   "note": "The grounds say \"hatch without down\", \"rely totally on […]\" and \"often for a […]\". The hedge \"often\" is kept, and \"no down at all\" restates \"without down\".",
+   "rests_on": [
+    "wp:Biology/p3/s5"
+   ]
+  },
+  {
+   "bird": "Gulosus aristotelis",
+   "fact": "ff2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A young shag can be told by counting its tail feathers: an 1899 book says this species has only twelve, and Wikipedia’s article gives it 12 as well.",
+   "key_sha256": "a6bfc333cd4e72cc8104250282328a36cb0cf58be7d0decdec907add0237b5fe",
+   "note": "Saunders 1899 says the young \"may be distinguished on examination by the tail-feathers, which, in this species, are only twelve in number\". The Wikipedia sentence says \"The European shag's […]\". That sentence is garbled in its comparison, but it does give 12.",
+   "rests_on": [
+    "tail1",
+    "wp:Description/p1/s6"
+   ]
+  },
+  {
+   "bird": "Gulosus aristotelis",
+   "fact": "ff3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its scientific name, Gulosus aristotelis, joins a Latin word for glutton to the name of Aristotle, the Greek philosopher.",
+   "key_sha256": "fdce4774d0a82a335d57c2c86a55dc4e45c1e662a32814aa2c2548bb0f2b5681",
+   "note": "The grounds say \"genus name derives […]\" and \"aristotelis commemorates the […]\".",
+   "rests_on": [
+    "wp:lead/p1/s1",
+    "wp:lead/p1/s5",
+    "wp:lead/p1/s6"
+   ]
+  },
+  {
+   "bird": "Gulosus aristotelis",
+   "fact": "nam1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "People in Britain usually call this seabird simply “the shag”. Another of its names is the common shag.",
+   "key_sha256": "bab8fa7f788bb12e85f191a09638cd8e458d39a1adf6920d230c3ee7dbe6f035",
+   "note": "The grounds say \"In Britain this […]\" and \"The European shag […]\". The hedge \"usually\" is kept.",
+   "rests_on": [
+    "wp:lead/p1/s4",
+    "wp:lead/p1/s1"
+   ]
+  },
+  {
+   "bird": "Gulosus aristotelis",
+   "fact": "nam2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its green sheen has sometimes earned it the name green cormorant.",
+   "key_sha256": "c655724ef97bc845c248979cbd284a0dd6165f0566ace17ba6c389d51fb6a5da",
+   "note": "The grounds say \"The green sheen ... results in the […]\". The hedge \"sometimes\" is kept.",
+   "rests_on": [
+    "wp:Description/p1/s7"
+   ]
+  },
+  {
+   "bird": "Gulosus aristotelis",
+   "fact": "nam2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1899 book lists more names: the Scart, the Scarf and the Crested Cormorant.",
+   "key_sha256": "333ab3db1e12a7dfea92b3037635dc74d9f878d4572f7153f282f370ef4aa216",
+   "note": "Saunders 1899 says \"also known as the Scart, Scarf, or Crested Cormorant\". The source is correctly named as an 1899 book.",
+   "rests_on": [
+    "name1"
+   ]
+  },
+  {
+   "bird": "Gulosus aristotelis",
+   "fact": "nam3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It used to be placed in the genus Phalacrocorax. A study of 2014 found it different enough for a genus of its own, Gulosus, in which it is the only species.",
+   "key_sha256": "85419820c9e56fbfb5084fb398fb88071dbdec505bea10ebed6966bab36622aa",
+   "note": "The grounds say \"formerly classified within […]\", that \"a 2014 study […]\", and that it is \"the […]\".",
+   "rests_on": [
+    "wp:Taxonomy/p1/s1",
+    "wp:lead/p1/s2"
+   ]
+  },
+  {
+   "bird": "Gulosus aristotelis",
+   "fact": "nam4",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In the Southern Hemisphere several other kinds of cormorant are called shags too.",
+   "key_sha256": "ca08cfeb1dcc524a697f0be5d2963c3e14c1d026af787d3e17f9bca64809f194",
+   "note": "The grounds say \"The name shag […]\".",
+   "rests_on": [
+    "wp:Subspecies/p3/s1"
+   ]
+  },
+  {
+   "bird": "Gulosus aristotelis",
+   "fact": "nf-weight",
+   "kind": "none",
+   "round": "601",
+   "verdict": "true",
+   "line": "Looked for, and not found: a weight. Read for it: Wikipedia, “European shag”, the revision of 20 November 2026: no sentence gives one, and no list, table, caption or box. Wikidata, item Q83020448, as it stood on 12 October 2026: the statements read from it are a conservation status and a range map image; no mass. Saunders, 1899, pp. 363–364: the only measures are “Length 27 in.; wing 10·75 in.”",
+   "key_sha256": "ec66e0f61863d57ad36b906ec77982453589ef5b5c5f691b12cf7a7530f0df2f",
+   "note": "The article's sentences, lists, captions and box give no weight. Wikidata lists only P141 (status) and P181 (range map), no P2067 mass. The book's only measures are \"Length 27 in.; wing 10·75 in.\""
+  },
+  {
+   "bird": "Gulosus aristotelis",
+   "fact": "note-1",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “its islands up to the Shetlands”, and the map does not draw it: a limit (“up to”): how far north among Scotland’s islands; no area of the map’s set has the name.",
+   "key_sha256": "2cbbe8c4b7ffecb1fc420e959bcfe5323d4b6de18142c625603214474fb21cd5",
+   "note": "\"its islands up to the Shetlands\" is a northward limit tied to Scotland's west coast, so reading it as a limit and not drawing it is right.",
+   "rests_on": [
+    "range1"
+   ]
+  },
+  {
+   "bird": "Gulosus aristotelis",
+   "fact": "note-2",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “from the Isle of Wight westward”, and the map does not draw it: a limit and a direction (“from … westward”); England, which the book names with it, is filled.",
+   "key_sha256": "ae4156c9476d7d950ee8aaef2e17fe368970a02e8f4ba29dacf0e1eb57367368",
+   "note": "\"in England from the Isle of Wight westward\" gives a starting point and a direction. England itself is named with it, and the map in note-7's grounds lists England under Lives.",
+   "rests_on": [
+    "range1"
+   ]
+  },
+  {
+   "bird": "Gulosus aristotelis",
+   "fact": "note-3",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “Westward of Iceland the Shag has not yet been found”, and the map does not draw it: a direction, and a place where the book says the bird is missing; the book does not say that it is found in Iceland itself.",
+   "key_sha256": "210aa8cea01a7ce69922a81b4e49b9f5557c72b97030a2c0bfa8dcb0da0e24aa",
+   "note": "\"Westward of Iceland the Shag has not yet been found\" is a direction and an absence. The book does not say the bird is found in Iceland itself.",
+   "rests_on": [
+    "habitat1"
+   ]
+  },
+  {
+   "bird": "Gulosus aristotelis",
+   "fact": "note-4",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “on the islands along the Murman coast of Russian Lapland”, and the map does not draw it: islands off the coast of one district; no area of the map’s set has the name.",
+   "key_sha256": "af8344cfa316cff1a99f8f4c29648e3da3188d89af2d7ee78bc67c51a1c73704",
+   "note": "\"on the islands along the Murman coast of Russian Lapland\" names islands off the coast of one district, not an area of the map's set as shown.",
+   "rests_on": [
+    "habitat1"
+   ]
+  },
+  {
+   "bird": "Gulosus aristotelis",
+   "fact": "note-5",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “it is scarcely known to enter the Baltic”, and the map does not draw it: a sea, and the book says the bird is all but missing from it.",
+   "key_sha256": "79016d68125b1c88a4bd3cb9788edfe9964d413ade9e347f0624af27c9c76b38",
+   "note": "\"it is scarcely known to enter the Baltic\": the Baltic is a sea, and \"all but missing\" keeps the book's hedge.",
+   "rests_on": [
+    "habitat1"
+   ]
+  },
+  {
+   "bird": "Gulosus aristotelis",
+   "fact": "note-6",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “found throughout the Mediterranean”, and the map does not draw it: a sea, not a land; no area of the map’s set has the name.",
+   "key_sha256": "cbd7f4ef2cebcd0662cc2d72ea0ca41b902f515ada86643ae35fd42e2a5f9691",
+   "note": "\"a somewhat brighter form, found throughout the Mediterranean\": the Mediterranean is a sea, so it is rightly not drawn.",
+   "rests_on": [
+    "name2"
+   ]
+  },
+  {
+   "bird": "Gulosus aristotelis",
+   "fact": "note-7",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "Filled from a book of 1899; Iceland, Denmark and Croatia are added for a sentence of Wikipedia’s, which names Dalmatia and Istria in Croatia. Of Europe’s west and south, named in the first line below, only the lands that the book or that sentence names are filled. South-west Asia, North Africa beyond Morocco and the Mediterranean, which is a sea, are not drawn.",
+   "key_sha256": "d2a9ad909f5079edc39b700486c66e05f95a7b109a6e98731e9d309886082e61",
+   "note": "The map's lists match the book's named lands plus Iceland, Denmark and Croatia from the Wikipedia sentence (\"Iceland; Denmark; ... Dalmatia and Istria, Croatia\"). South-west Asia, North Africa beyond Morocco and the Mediterranean are not filled, as the note says.",
+   "rests_on": [
+    "range1",
+    "range1",
+    "habitat1",
+    "habitat1",
+    "name2",
+    "wp:Distribution/p1/s1",
+    "wp:Distribution/p1/s1",
+    "wp:Distribution/p1/s1",
+    "wp:lead/p1/s3",
+    "name2"
+   ]
+  },
+  {
+   "bird": "Gulosus aristotelis",
+   "fact": "note-8",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The Cíes Islands belong to Spain; Wikipedia calls the colony there a large one.",
+   "key_sha256": "98c7d3260fa4b13158d8ed5eb1645478df3f24b8eb175968d820eba28b57246c",
+   "note": "\"A large colony […].\"",
+   "rests_on": [
+    "wp:Distribution/p2/s1",
+    "wp:Distribution/p2/s2"
+   ]
+  },
+  {
+   "bird": "Gulosus aristotelis",
+   "fact": "map-1",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Scotland” (a subunit of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “the west coast of Scotland”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "fefa7d7f92dc5f3defa09c514df4c71a5724c173b6b3493682fa0e4a6e9fc824",
+   "note": "Rugged coasts are \"frequent on the west coast of Scotland\", and \"in these the Shag is ... more abundant than the Cormorant\", so the book says the bird is there. It means only part of Scotland, which the rule allows.",
+   "rests_on": [
+    "range1"
+   ]
+  },
+  {
+   "bird": "Gulosus aristotelis",
+   "fact": "map-2",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Ireland” (a country of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “to a great extent along Ireland, as well as in South Wales, and in England”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "e8de6198ae5c63c75769d11176c00360eda92a66362004374c6c1d5e36b67e57",
+   "note": "The book says such places are frequent 'to a great extent along Ireland' and that 'in these the Shag is ... more abundant than the Cormorant', so the bird is found there. The book means the coast of Ireland, which the rule allows.",
+   "rests_on": [
+    "range1"
+   ]
+  },
+  {
+   "bird": "Gulosus aristotelis",
+   "fact": "map-3",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Wales” (a subunit of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “to a great extent along Ireland, as well as in South Wales, and in England”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "8baaf12b76853f9500312be83d7335fd0d464bbcdea33b2487c96a08f50d8740",
+   "note": "'as well as in South Wales ... the Shag is ... more abundant' places the bird in Wales. The book means only South Wales, a part of the area, which the rule allows.",
+   "rests_on": [
+    "range1"
+   ]
+  },
+  {
+   "bird": "Gulosus aristotelis",
+   "fact": "map-4",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “England” (a subunit of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “to a great extent along Ireland, as well as in South Wales, and in England”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "ed272d3d3b330595b8315919859ec7b892bb7259b6bf7abde8ce46528b4652ba",
+   "note": "'in England from the Isle of Wight westward' says the bird is found in England. The book means only the south-western part, which the rule allows.",
+   "rests_on": [
+    "range1"
+   ]
+  },
+  {
+   "bird": "Gulosus aristotelis",
+   "fact": "map-5",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Faroe Islands” (a country of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “common in the Færoes and on the coast of Norway”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "bb9448f9a1880e297abb9829bf8ea61d270c09071430b88bef03752d9c580051",
+   "note": "'it is common in the Færoes': the book's older spelling names the Faroe Islands and says the bird is found there.",
+   "rests_on": [
+    "habitat1"
+   ]
+  },
+  {
+   "bird": "Gulosus aristotelis",
+   "fact": "map-6",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Norway (main part)” (a subunit of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “common in the Færoes and on the coast of Norway”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "9cf1bd6336447eb16f80cecfa0ba9dba364df378f4875db8c4380f3e6109c43d",
+   "note": "'common ... on the coast of Norway' says the bird is found in Norway. The book means only the coast, which the rule allows.",
+   "rests_on": [
+    "habitat1"
+   ]
+  },
+  {
+   "bird": "Gulosus aristotelis",
+   "fact": "map-7",
+   "kind": "map",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "On the map the area “Germany” (a country of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “rare on the German shores of the North Sea”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "d7fd952d62b98a7d63da96dafeb6f3b648758043bc7f4718687663a12f7cb9c0",
+   "note": "'is rare on the German shores of the North Sea' may describe occasional or straggling birds rather than a place where the bird lives. The rule leaves out places where the bird is only a straggler.",
+   "rests_on": [
+    "habitat1"
+   ]
+  },
+  {
+   "bird": "Gulosus aristotelis",
+   "fact": "map-8",
+   "kind": "map",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "On the map the area “Guernsey” (a country of the map’s set) is filled whole and listed under “Breeds”, for these words of the book: “It breeds in the Channel Islands, and along the Atlantic coasts of France, Spain, Portugal, and Morocco”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "f2f82a7cfef2185e4c6cd9e375899d429d4aa80c547e5332d0f19f85ae2c3eeb",
+   "note": "'It breeds in the Channel Islands': the book names the island group, not Guernsey by name. 'Channel Islands' covers both Guernsey and Jersey, and the item names no ruling that lets such a name fill each area.",
+   "rests_on": [
+    "name2"
+   ]
+  },
+  {
+   "bird": "Gulosus aristotelis",
+   "fact": "map-9",
+   "kind": "map",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "On the map the area “Jersey” (a country of the map’s set) is filled whole and listed under “Breeds”, for these words of the book: “It breeds in the Channel Islands, and along the Atlantic coasts of France, Spain, Portugal, and Morocco”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "daa0a5384f073f4a2b1a9cffa70e88145b437e394c89a024d5d1868ea3eb01ce",
+   "note": "'It breeds in the Channel Islands': the book names the island group, not Jersey by name. 'Channel Islands' covers both Jersey and Guernsey, and the item names no ruling that lets such a name fill each area.",
+   "rests_on": [
+    "name2"
+   ]
+  },
+  {
+   "bird": "Gulosus aristotelis",
+   "fact": "map-10",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “France (main part)” (a subunit of the map’s set) is filled whole and listed under “Breeds”, for these words of the book: “It breeds in the Channel Islands, and along the Atlantic coasts of France, Spain, Portugal, and Morocco”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "44b21e44e6e94945d4b67b36c220ce48824b62509868d3f85946aaa63894251c",
+   "note": "'It breeds ... along the Atlantic coasts of France' carries 'Breeds' for France. The book means only the Atlantic coast, which the rule allows.",
+   "rests_on": [
+    "name2"
+   ]
+  },
+  {
+   "bird": "Gulosus aristotelis",
+   "fact": "map-11",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Spain (main part)” (a subunit of the map’s set) is filled whole and listed under “Breeds”, for these words of the book: “It breeds in the Channel Islands, and along the Atlantic coasts of France, Spain, Portugal, and Morocco”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "53ec75fe441885e923414f874b4a54fcbc8c591af5cb0c2a10b21d045ef7d8c1",
+   "note": "'It breeds ... along the Atlantic coasts of ... Spain' carries 'Breeds' for Spain. The book means only the Atlantic coast, which the rule allows.",
+   "rests_on": [
+    "name2"
+   ]
+  },
+  {
+   "bird": "Gulosus aristotelis",
+   "fact": "map-12",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Portugal (main part)” (a subunit of the map’s set) is filled whole and listed under “Breeds”, for these words of the book: “It breeds in the Channel Islands, and along the Atlantic coasts of France, Spain, Portugal, and Morocco”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "f9342cb7d4c0573fc4085473948363df2e7a4e38fed5a2343c3d17e4f01584ba",
+   "note": "The book says \"It breeds ... along the Atlantic coasts of ... Portugal\", which names the area and matches Breeds. It means only the coast, which the rule allows.",
+   "rests_on": [
+    "name2"
+   ]
+  },
+  {
+   "bird": "Gulosus aristotelis",
+   "fact": "map-13",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Morocco” (a country of the map’s set) is filled whole and listed under “Breeds”, for these words of the book: “It breeds in the Channel Islands, and along the Atlantic coasts of France, Spain, Portugal, and Morocco”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "e4ba2db5cac9802aeb2913c0f7625ab84472538df1d8f471696e722667c4f9e1",
+   "note": "The book says \"It breeds ... along the Atlantic coasts of ... Morocco\", which names the area and matches Breeds. It means only the Atlantic coast, which the rule allows.",
+   "rests_on": [
+    "name2"
+   ]
+  },
+  {
+   "bird": "Gulosus aristotelis",
+   "fact": "map-14",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Iceland” is filled and listed under “Lives”, for these words of Wikipedia’s: “Iceland”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "d7721be43f8cb4b2a5a1b16599106fa4b5ef5d856f2fe77e72b091ea698e14b1",
+   "note": "The sentence lists \"Iceland\" among places where the shag \"can be […] ... during the breeding season\", with no hedge. That carries Lives.",
+   "rests_on": [
+    "wp:Distribution/p1/s1"
+   ]
+  },
+  {
+   "bird": "Gulosus aristotelis",
+   "fact": "map-15",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Denmark (main part)” is filled and listed under “Lives”, for these words of Wikipedia’s: “Denmark”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "1f6492fa729453e76ff80a056af8c1f07df9618e0c575eb2da7437df0eb8793f",
+   "note": "The sentence lists \"Denmark\" without a hedge as a place where the shag can be […]. The Faroe Islands are named apart, so the main part fits.",
+   "rests_on": [
+    "wp:Distribution/p1/s1"
+   ]
+  },
+  {
+   "bird": "Gulosus aristotelis",
+   "fact": "map-16",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Croatia” is filled and listed under “Lives”, for these words of Wikipedia’s: “Dalmatia and Istria, Croatia”. The page fills it by this clause of its rule: the sentence names a part of the land; a part fills the land whole, as a book’s part does.",
+   "key_sha256": "280f3b59d01f120f811e383c1739dc6ef49ea312424fda9cea70b73b003d3811",
+   "note": "\"Dalmatia and Istria, Croatia\" names parts of Croatia where the bird is seen. Under the page's clause a part fills the land whole.",
+   "rests_on": [
+    "wp:Distribution/p1/s1"
+   ]
+  },
+  {
+   "bird": "Gulosus aristotelis",
+   "fact": "label-1",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "The deep dive",
+   "key_sha256": "b3f034f6f8a71ff2335124f2ca8a7c8971f254d50468d429c787faab16ecc950",
+   "note": "The title is carried by \"one of the […]\" and the book's \"descending to a considerable depth\".",
+   "rests_on": [
+    "wp:Biology/p1/s3",
+    "wp:Biology/p1/s5",
+    "wp:Biology/p1/s4",
+    "H:s",
+    "food2",
+    "food2",
+    "wp:Biology/p2/s3",
+    "food2"
+   ]
+  },
+  {
+   "bird": "Gulosus aristotelis",
+   "fact": "label-2",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1899 book measured:",
+   "key_sha256": "bbea2a1df1d791b13eb4f09a089c1949228d5f66f4a02fb02e68d55ddb460157",
+   "note": "The 1899 book gives \"Length 27 in.; wing 10·75 in.\", so \"measured\" is a plain word for the measurements it states.",
+   "rests_on": [
+    "size1"
+   ]
+  },
+  {
+   "bird": "Gulosus aristotelis",
+   "fact": "label-3",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its length",
+   "key_sha256": "8a3e0244745b3d5c60fa2dba4142f72b1d7484693f37f66eb1ffab360c830801",
+   "note": "The sentence has the figure as length: \"68 to 78 […]\".",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Gulosus aristotelis",
+   "fact": "label-4",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its wings, spread",
+   "key_sha256": "bca975590ee6be6592a011297ab752d9fc1f3236ceb10ab08b798cae6ef300b5",
+   "note": "The sentence has the figure as wingspan: \"95-to-110-centimetre ... wingspan\".",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Gulosus aristotelis",
+   "fact": "label-5",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Size and look",
+   "key_sha256": "51e2c16d630d54ff9dac168ff6413217da6e58ff74b80275bb53a27e7b235e27",
+   "note": "Everything under the title is about size and appearance: length, wingspan, colour, crest, sheen, and the sexes alike in plumage.",
+   "rests_on": [
+    "wp:Description/p1/s1",
+    "size1",
+    "wp:Description/p1/s1",
+    "wp:Description/p1/s1",
+    "wp:Description/p1/s2",
+    "wp:Description/p1/s3",
+    "wp:Description/p1/s4",
+    "look1",
+    "sexes1"
+   ]
+  },
+  {
+   "bird": "Gulosus aristotelis",
+   "fact": "label-6",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1899 book says:",
+   "key_sha256": "175ce396853df9854770c2068b5cce3cc13f9c3c9a96224c136f85b7af258f0f",
+   "note": "The ground is Howard Saunders, An Illustrated Manual of British Birds, 1899, which is a book of 1899. It says \"The 3–4 eggs … are laid in April\", which carries the \"3–4 eggs\" shown under it.",
+   "rests_on": [
+    "nest3"
+   ]
+  },
+  {
+   "bird": "Gulosus aristotelis",
+   "fact": "label-7",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the game card, the nest is:",
+   "key_sha256": "dc6d69fc33b5a0e66cc8506d72ef0e126b0579e03ea4458895a737579b16c1cf",
+   "note": "The game card prints \"nest: platform\", and the line only introduces what the card prints.",
+   "rests_on": [
+    "card:nest"
+   ]
+  },
+  {
+   "bird": "Gulosus aristotelis",
+   "fact": "label-8",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Behaviour and voice",
+   "key_sha256": "c7494e044d686f1bafebc9fae89fd05dcb84854271f52ef66d93f6091b6ea857",
+   "note": "What stands under the title is dive times, aerobic diving and the call \"kroak, kraik, kroak\". These are behaviour and voice, so the title claims nothing beyond them.",
+   "rests_on": [
+    "wp:Biology/p2/s1",
+    "wp:Biology/p2/s2",
+    "voice1"
+   ]
+  },
+  {
+   "bird": "Gulosus aristotelis",
+   "fact": "label-9",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Where it lives",
+   "key_sha256": "0969d9bf97197c47c177e00b44ac93132dd5837974762ee8651970870ffc6795",
+   "note": "Everything under the title is where the bird breeds, winters, lives or is not found: Saunders' 1899 places, Wikipedia's breeding sites, the breeding range and the wintering. The title claims no more than this distribution.",
+   "rests_on": [
+    "range1",
+    "range1",
+    "habitat1",
+    "habitat1",
+    "wp:Distribution/p1/s1",
+    "wp:Distribution/p1/s1",
+    "wp:Distribution/p1/s1",
+    "name2",
+    "range1",
+    "range1",
+    "habitat1",
+    "habitat1",
+    "habitat1",
+    "name2",
+    "range1",
+    "habitat1",
+    "name2",
+    "wp:lead/p1/s3",
+    "wp:lead/p1/s3",
+    "name2"
+   ]
+  },
+  {
+   "bird": "Gulosus aristotelis",
+   "fact": "hab1",
+   "kind": "say",
+   "round": "602",
+   "verdict": "true",
+   "line": "The shag is a seabird and feeds at sea. Unlike the great cormorant, it is rare inland.",
+   "key_sha256": "9911016888ece4a8b81e3fe17e1f8ea9ce7a4b416e13efab736b28a17061ae27",
+   "note": "The grounds say \"this seabird\" and \"It feeds in […]\"; the line says no more.",
+   "rests_on": [
+    "wp:lead/p1/s4",
+    "wp:Biology/p1/s1"
+   ]
+  },
+  {
+   "bird": "Gulosus aristotelis",
+   "fact": "map4w",
+   "kind": "say",
+   "round": "602",
+   "verdict": "true",
+   "line": "rare there, the book says: few, yet found",
+   "key_sha256": "ed0750268a87fc151a87bc4a8a2fb27b8fa0d5f2b538165ed8b8f28731d426d0",
+   "note": "\"is rare on the German shores of the North Sea\": rare means present but few, which is what \"few, yet found\" says.",
+   "rests_on": [
+    "habitat1"
+   ]
+  },
+  {
+   "bird": "Gulosus aristotelis",
+   "fact": "which",
+   "kind": "say",
+   "round": "602",
+   "verdict": "true",
+   "line": "Ten lands are filled though the book names only their coasts or a part of them: Scotland, Ireland, Wales, England, Norway, Germany (where it calls the bird rare), France, Spain, Portugal and Morocco; of Norway, France, Spain and Portugal the main part is filled. “About this map” lists what the book names and the map does not draw, the Channel Islands among them.",
+   "key_sha256": "45c583f8c99ecc5fbf0a3c160addb62f3269cb02e003eecc1becead33025c8c3",
+   "note": "The book names \"the west coast of Scotland\", \"along Ireland\", \"South Wales\", England \"from the Isle of Wight westward\", \"the coast of Norway\", \"the German shores\" and \"the Atlantic coasts of France, Spain, Portugal, and Morocco\". The legend fills these ten, with main parts for Norway, France, Spain and Portugal, and lists \"in the Channel Islands\" as named but not drawn.",
+   "rests_on": [
+    "range1",
+    "habitat1",
+    "name2"
+   ]
+  },
+  {
+   "bird": "Gulosus aristotelis",
+   "fact": "note-7",
+   "kind": "note",
+   "round": "602",
+   "verdict": "doubt",
+   "line": "The book names “in the Channel Islands”, and the map does not draw it: a group of islands, named as a group; no area of the map’s set has the name.",
+   "key_sha256": "4cd839b7f1389422773013280d8c8ae85e3814d8cdba1f3915a2fbdeca86f1bb",
+   "note": "The book does name \"in the Channel Islands\" and the map lists it as not drawn. But the grounds do not give the map's set of areas, so whether no area of it bears that name cannot be checked.",
+   "rests_on": [
+    "name2"
+   ]
+  },
+  {
+   "bird": "Gulosus aristotelis",
+   "fact": "note-8",
+   "kind": "note",
+   "round": "602",
+   "verdict": "true",
+   "line": "Filled from a book of 1899; Iceland, Denmark and Croatia are added for a sentence of Wikipedia’s, which names Dalmatia and Istria in Croatia. Of Europe’s west and south, named in the first line below, only the lands that the book or that sentence names are filled. South-west Asia, North Africa beyond Morocco and the Mediterranean, which is a sea, are not drawn.",
+   "key_sha256": "fea2df72d659195ee91010a98ac7be36455195178c7230ac2470622ffdc08bff",
+   "note": "The filled lands match the book's words plus the Wikipedia sentence naming \"Iceland; Denmark; ... Dalmatia and Istria, Croatia\". The breeding line names \"southwest Asia and […]\", none of which is drawn beyond Morocco, and \"throughout the Mediterranean\" is listed as not drawn.",
+   "rests_on": [
+    "range1",
+    "range1",
+    "habitat1",
+    "habitat1",
+    "name2",
+    "wp:Distribution/p1/s1",
+    "wp:Distribution/p1/s1",
+    "wp:Distribution/p1/s1",
+    "wp:lead/p1/s3",
+    "name2"
+   ]
+  },
+  {
+   "bird": "Gulosus aristotelis",
+   "fact": "map-7",
+   "kind": "map",
+   "round": "602",
+   "verdict": "true",
+   "line": "On the map the area “Germany” (a country of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “rare on the German shores of the North Sea”. The legend’s word rests on: rare there, the book says: few, yet found. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "e726db8259ce55037d8ad6d563b7f8a0a0c29912879739430cdc67280981beb9",
+   "note": "\"is rare on the German shores of the North Sea\" names Germany and says the bird is found there, though few, so \"Lives\" fits. The book means only the North Sea coast, which the rule allows when the whole area is filled.",
+   "rests_on": [
+    "habitat1"
+   ]
+  },
+  {
+   "bird": "Gulosus aristotelis",
+   "fact": "label-8",
+   "kind": "label",
+   "round": "602",
+   "verdict": "true",
+   "line": "Behaviour and voice",
+   "key_sha256": "b220ad5f589745ca3a8d8f8dda311290572c96d44a5024bbb661a0cfd4b659e7",
+   "note": "The title stands over the dive times (\"dive times are […]\") and the call (\"The note is kroak, kraik, kroak\"), which are behaviour and voice.",
+   "rests_on": [
+    "wp:Biology/p2/s1",
+    "voice1"
+   ]
+  },
+  {
+   "bird": "Gulosus aristotelis",
+   "fact": "label-9",
+   "kind": "label",
+   "round": "602",
+   "verdict": "true",
+   "line": "Where it lives",
+   "key_sha256": "d0cb135bdba254500c6332c54a15b4ee3690f9883b0cc04d6cdb75308add8ffc",
+   "note": "Everything under the title is range and distribution: the book's places, the Wikipedia locations, \"breeds around the […]...\" and the wintering line. The title claims nothing beyond these.",
+   "rests_on": [
+    "range1",
+    "range1",
+    "habitat1",
+    "habitat1",
+    "habitat1",
+    "wp:Distribution/p1/s1",
+    "wp:Distribution/p1/s1",
+    "wp:Distribution/p1/s1",
+    "name2",
+    "range1",
+    "range1",
+    "habitat1",
+    "habitat1",
+    "habitat1",
+    "name2",
+    "name2",
+    "range1",
+    "habitat1",
+    "name2",
+    "wp:lead/p1/s3",
+    "wp:lead/p1/s3",
+    "name2"
+   ]
+  },
+  {
+   "bird": "Gulosus aristotelis",
+   "fact": "note-7",
+   "kind": "note",
+   "round": "603",
+   "verdict": "true",
+   "line": "The book names “in the Channel Islands”, and the map does not draw it: a group of islands, named as a group and not island by island.",
+   "key_sha256": "a751f03853280129d76c711b6b2e7321e02ae61f396481007b03577464e7e4d7",
+   "note": "The book says \"It breeds in the Channel Islands\", which names the islands as a group and not island by island. Leaving a group of islands unfilled fits the rule; the grounds give no map list that would contradict it.",
+   "rests_on": [
+    "name2"
+   ]
+  },
+  {
+   "bird": "Gulosus aristotelis",
+   "fact": "map2w",
+   "kind": "say",
+   "round": "610",
+   "verdict": "true",
+   "line": "in this book of 1899 Ireland is the whole island, which is two lands on this map, Ireland and Northern Ireland; a name that holds several lands fills each of them",
+   "key_sha256": "8b16f5918330aaed0403f50a9c66c09ec97042daf5427573dc3ca4cb70d91417",
+   "note": "The book (1899) says \"to a great extent along Ireland\". At that date Ireland was the whole island, so it covers both map areas, and by the ruling of 6 Dec 2026 such a name fills both.",
+   "rests_on": [
+    "range1"
+   ]
+  },
+  {
+   "bird": "Gulosus aristotelis",
+   "fact": "map5w",
+   "kind": "say",
+   "round": "610",
+   "verdict": "true",
+   "line": "the Channel Islands are two lands on this map, Guernsey and Jersey; a name that holds several lands fills each of them",
+   "key_sha256": "95c8ced471456184cef4894848b4cdccada5cc169c7569f7299cb9111755639d",
+   "note": "The book says \"It breeds in the Channel Islands\". The Channel Islands are made up of the Guernsey and Jersey areas, and the name holds both, so it fills each.",
+   "rests_on": [
+    "name2"
+   ]
+  },
+  {
+   "bird": "Gulosus aristotelis",
+   "fact": "which",
+   "kind": "say",
+   "round": "610",
+   "verdict": "true",
+   "line": "Ten lands are filled though the book names only their coasts or a part of them: Scotland, Ireland, Wales, England, Norway, Germany (where it calls the bird rare), France, Spain, Portugal and Morocco; of Norway, France, Spain and Portugal the main part is filled. The book’s Ireland is drawn as Ireland and Northern Ireland, and its Channel Islands as Guernsey and Jersey. “About this map” lists what the book names and the map does not draw.",
+   "key_sha256": "f6b93d053f8b55b802b0fb0078987c175cb2d167e784af476dd17db9360afef4",
+   "note": "The book names only parts or coasts: \"west coast of Scotland\", \"along Ireland\", \"South Wales\", \"England from the Isle of Wight westward\", \"coast of Norway\", \"rare on the German shores\", \"Atlantic coasts of France, Spain, Portugal, and Morocco\". The legend marks the main part of Norway, France, Spain and Portugal, and Ireland and the Channel Islands are split as the line says. The map lists \"Named in the book, not drawn\".",
+   "rests_on": [
+    "range1",
+    "habitat1",
+    "name2"
+   ]
+  },
+  {
+   "bird": "Gulosus aristotelis",
+   "fact": "note-7",
+   "kind": "note",
+   "round": "610",
+   "verdict": "true",
+   "line": "Filled from a book of 1899; Iceland, Denmark and Croatia are added for a sentence of Wikipedia’s, which names Dalmatia and Istria in Croatia. Of Europe’s west and south, named in the first line below, only the lands that the book or that sentence names are filled. South-west Asia, North Africa beyond Morocco and the Mediterranean, which is a sea, are not drawn.",
+   "key_sha256": "9419f836dc73d3e6f6f736f23a9b8ed770fef06a377a2daa3358b2ecddab39fe",
+   "note": "The map's lists match the line: book lands, plus Iceland, Denmark and Croatia from the Wikipedia sentence naming \"Dalmatia and Istria, Croatia\". South-west Asia, North Africa beyond Morocco and the Mediterranean are not among the filled areas.",
+   "rests_on": [
+    "range1",
+    "range1",
+    "habitat1",
+    "habitat1",
+    "name2",
+    "wp:Distribution/p1/s1",
+    "wp:Distribution/p1/s1",
+    "wp:Distribution/p1/s1",
+    "wp:lead/p1/s3",
+    "name2"
+   ]
+  },
+  {
+   "bird": "Gulosus aristotelis",
+   "fact": "map-2",
+   "kind": "map",
+   "round": "610",
+   "verdict": "true",
+   "line": "On the map the area “Ireland” (a country of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “to a great extent along Ireland, as well as in South Wales, and in England”. The legend’s word rests on: in this book of 1899 Ireland is the whole island, which is two lands on this map, Ireland and Northern Ireland; a name that holds several lands fills each of them. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "b72a878dd66f356bdbf6bfcc437abd21b980cf051d7109bc6bab80de295294ed",
+   "note": "The book says situations are frequent \"to a great extent along Ireland\" and \"in these the Shag is ... more abundant\", so the bird is found there. The book means the coast, a part of the area, which is no fault under the rule.",
+   "rests_on": [
+    "range1"
+   ]
+  },
+  {
+   "bird": "Gulosus aristotelis",
+   "fact": "map-3",
+   "kind": "map",
+   "round": "610",
+   "verdict": "true",
+   "line": "On the map the area “Northern Ireland” (a subunit of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “to a great extent along Ireland, as well as in South Wales, and in England”. The legend’s word rests on: in this book of 1899 Ireland is the whole island, which is two lands on this map, Ireland and Northern Ireland; a name that holds several lands fills each of them. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "e08b13143cfddf3870e877e34b116a9eb7722f4b19512f70369168afa6908241",
+   "note": "In 1899 \"Ireland\" was the whole island, which includes Northern Ireland, and the bird is found \"along Ireland\". By the ruling the name fills both areas; the book means only the coast.",
+   "rests_on": [
+    "range1"
+   ]
+  },
+  {
+   "bird": "Gulosus aristotelis",
+   "fact": "map-4",
+   "kind": "map",
+   "round": "610",
+   "verdict": "true",
+   "line": "On the map the area “Wales” (a subunit of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “to a great extent along Ireland, as well as in South Wales, and in England”. The legend’s word rests on: in this book of 1899 Ireland is the whole island, which is two lands on this map, Ireland and Northern Ireland; a name that holds several lands fills each of them. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "6192ee51f01dd5382e878e200734751e26f9546ec391667feb6e7d42d6f45aaa",
+   "note": "The book says \"as well as in South Wales\", which names Wales by a part. The rule allows filling the whole area, but the book means only South Wales.",
+   "rests_on": [
+    "range1"
+   ]
+  },
+  {
+   "bird": "Gulosus aristotelis",
+   "fact": "map-5",
+   "kind": "map",
+   "round": "610",
+   "verdict": "true",
+   "line": "On the map the area “England” (a subunit of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “to a great extent along Ireland, as well as in South Wales, and in England”. The legend’s word rests on: in this book of 1899 Ireland is the whole island, which is two lands on this map, Ireland and Northern Ireland; a name that holds several lands fills each of them. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "e1b1f2372dcf793a13ab44669c7717f9c780c787e696f0ce851b7a067841b813",
+   "note": "The book says \"in England from the Isle of Wight westward\", which names England. The book means only the coast west of the Isle of Wight, which is no fault under the rule.",
+   "rests_on": [
+    "range1"
+   ]
+  },
+  {
+   "bird": "Gulosus aristotelis",
+   "fact": "map-9",
+   "kind": "map",
+   "round": "610",
+   "verdict": "true",
+   "line": "On the map the area “Guernsey” (a country of the map’s set) is filled whole and listed under “Breeds”, for these words of the book: “It breeds in the Channel Islands, and along the Atlantic coasts of France, Spain, Portugal, and Morocco”. The legend’s word rests on: the Channel Islands are two lands on this map, Guernsey and Jersey; a name that holds several lands fills each of them. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "b734c65eb0124c57c35b8e75ff5de6589215e1f051ffa9c3401419d2f2f0dbcc",
+   "note": "The book says \"It breeds in the Channel Islands\", a name that covers Guernsey, so \"Breeds\" matches the book's word.",
+   "rests_on": [
+    "name2"
+   ]
+  },
+  {
+   "bird": "Gulosus aristotelis",
+   "fact": "map-10",
+   "kind": "map",
+   "round": "610",
+   "verdict": "true",
+   "line": "On the map the area “Jersey” (a country of the map’s set) is filled whole and listed under “Breeds”, for these words of the book: “It breeds in the Channel Islands, and along the Atlantic coasts of France, Spain, Portugal, and Morocco”. The legend’s word rests on: the Channel Islands are two lands on this map, Guernsey and Jersey; a name that holds several lands fills each of them. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "81d071f61f518bc70902369412716f2dbcaa92a37a3997a2b031f44189294cc9",
+   "note": "The book says \"It breeds in the Channel Islands\", a name that covers Jersey, so \"Breeds\" matches the book's word.",
+   "rests_on": [
+    "name2"
+   ]
+  },
+  {
+   "bird": "Gulosus aristotelis",
+   "fact": "map-11",
+   "kind": "map",
+   "round": "610",
+   "verdict": "true",
+   "line": "On the map the area “France (main part)” (a subunit of the map’s set) is filled whole and listed under “Breeds”, for these words of the book: “It breeds in the Channel Islands, and along the Atlantic coasts of France, Spain, Portugal, and Morocco”. The legend’s word rests on: the Channel Islands are two lands on this map, Guernsey and Jersey; a name that holds several lands fills each of them. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "fa2997f7b04a15a14a3cff388fa21a75cfb45ef213dc11b362461524e323014b",
+   "note": "The book says \"It breeds ... along the Atlantic coasts of France\", so France is named as a place where the bird breeds. The book means only the Atlantic coast, and the rule allows filling the whole area. The Channel Islands remark in the line does not bear on France.",
+   "rests_on": [
+    "name2"
+   ]
+  },
+  {
+   "bird": "Gulosus aristotelis",
+   "fact": "map-12",
+   "kind": "map",
+   "round": "610",
+   "verdict": "true",
+   "line": "On the map the area “Spain (main part)” (a subunit of the map’s set) is filled whole and listed under “Breeds”, for these words of the book: “It breeds in the Channel Islands, and along the Atlantic coasts of France, Spain, Portugal, and Morocco”. The legend’s word rests on: the Channel Islands are two lands on this map, Guernsey and Jersey; a name that holds several lands fills each of them. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "ad9cc2a0755855a6443b5e2dbb08effe8670309ea645150a0190251a5e048cb7",
+   "note": "The book says \"It breeds ... along the Atlantic coasts of ... Spain\", so the Breeds fill holds. Only the Atlantic coast is meant, which the rule allows.",
+   "rests_on": [
+    "name2"
+   ]
+  },
+  {
+   "bird": "Gulosus aristotelis",
+   "fact": "map-13",
+   "kind": "map",
+   "round": "610",
+   "verdict": "true",
+   "line": "On the map the area “Portugal (main part)” (a subunit of the map’s set) is filled whole and listed under “Breeds”, for these words of the book: “It breeds in the Channel Islands, and along the Atlantic coasts of France, Spain, Portugal, and Morocco”. The legend’s word rests on: the Channel Islands are two lands on this map, Guernsey and Jersey; a name that holds several lands fills each of them. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "10d3740643703cfb567f353f8922cc8ae408113172f06b1b38751254e1ca1f26",
+   "note": "The book says \"It breeds ... along the Atlantic coasts of ... Portugal\", so the Breeds fill holds. Only the coast is meant, which the rule allows.",
+   "rests_on": [
+    "name2"
+   ]
+  },
+  {
+   "bird": "Gulosus aristotelis",
+   "fact": "map-14",
+   "kind": "map",
+   "round": "610",
+   "verdict": "true",
+   "line": "On the map the area “Morocco” (a country of the map’s set) is filled whole and listed under “Breeds”, for these words of the book: “It breeds in the Channel Islands, and along the Atlantic coasts of France, Spain, Portugal, and Morocco”. The legend’s word rests on: the Channel Islands are two lands on this map, Guernsey and Jersey; a name that holds several lands fills each of them. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "c45264ef697aaea55ba2823fd440db6f4980712fe45c15b71ca7db08e8609df0",
+   "note": "The book says \"It breeds ... along the Atlantic coasts of ... Morocco\", so the Breeds fill holds. Only the Atlantic coast is meant, which the rule allows.",
+   "rests_on": [
+    "name2"
+   ]
+  },
+  {
+   "bird": "Gulosus aristotelis",
+   "fact": "label-9",
+   "kind": "label",
+   "round": "610",
+   "verdict": "true",
+   "line": "Where it lives",
+   "key_sha256": "81b4a3a1cb3b24c3739b53926d08a9f7a5bee84101cce431322571c6046852bf",
+   "note": "Everything under the title is about where the bird is found, breeds or winters, including places where it is rare or not found. That is from the book's passages and Wikipedia's \"It breeds around […]...\" and breeding-season sentences. The title \"Where it lives\" claims nothing beyond them.",
+   "rests_on": [
+    "range1",
+    "range1",
+    "range1",
+    "habitat1",
+    "habitat1",
+    "habitat1",
+    "wp:Distribution/p1/s1",
+    "wp:Distribution/p1/s1",
+    "wp:Distribution/p1/s1",
+    "name2",
+    "name2",
+    "range1",
+    "range1",
+    "habitat1",
+    "habitat1",
+    "habitat1",
+    "name2",
+    "range1",
+    "habitat1",
+    "name2",
+    "wp:lead/p1/s3",
+    "wp:lead/p1/s3",
+    "name2"
+   ]
+  }
+ ]
+}

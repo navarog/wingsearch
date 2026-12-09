@@ -1,0 +1,761 @@
+{
+ "bird": "Melopsittacus undulatus",
+ "slug": "budgerigar",
+ "name": "Budgerigar",
+ "sources": {
+  "wikipedia": "Budgerigar",
+  "wikidata": "Q121221"
+ },
+ "why": [
+  "The article’s opening tells two things of this bird: it is one of the best-loved pets anywhere, and it is a wild wanderer of dry Australia. The lead has both, with the wild bird measured on one ruler; the packet names no figure of the book, so the page has no picture.",
+  "A large share of the article is about keeping and breeding the bird in cages. The page keeps to the bird itself and takes from that side only what a child would repeat (the talking, the colours, how long it lives); the 1865 book stands beside it where its writer saw wild flocks, and the map is the book’s alone."
+ ],
+ "parts": [
+  {
+   "part": "lead",
+   "title": "A wild parrot, and a pet around the world",
+   "tiles": [
+    {
+     "line": {
+      "id": "lead1",
+      "say": "This small parrot lives wild across Australia’s drier country. Around the world people keep it as a pet, and it can copy human speech.",
+      "on": [
+       "wp:lead/p4/s1",
+       "wp:lead/p3/s2",
+       "wp:Mimicry/p1/s1"
+      ]
+     },
+     "big": true
+    },
+    {
+     "ruler": {
+      "rows": [
+       {
+        "label": "A wild bird’s length, on average",
+        "stat": {
+         "id": "len",
+         "fig": "18",
+         "unit": "cm",
+         "as": "average 18 cm",
+         "on": [
+          "wp:Description/p1/s1"
+         ]
+        }
+       },
+       {
+        "label": "A wild bird’s wingspan, listed with its average length",
+        "kind": "span",
+        "other": true,
+        "stat": {
+         "id": "span",
+         "fig": "30",
+         "unit": "cm",
+         "as": "30 cm",
+         "on": [
+          "wp:Description/p1/s1"
+         ]
+        }
+       }
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "pet1",
+      "say": "Among the world’s pets it comes third for popularity: only dogs and cats are ahead of it.",
+      "on": [
+       "wp:lead/p3/s3"
+      ]
+     },
+     "more": {
+      "id": "pet1b",
+      "say": "Kept birds live 7.8 years on average. Some are reported to have reached 15–21 years.",
+      "on": [
+       "wp:Aviculture/p5/s4"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "wild1",
+      "say": "In the wild it is a nomad. Flocks move on when conditions change, going where there is food and water.",
+      "on": [
+       "wp:Ecology/p1/s1",
+       "wp:Ecology/p1/s4"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "size",
+   "title": "Size and look",
+   "tiles": [
+    {
+     "figs": [
+      {
+       "kicker": "How heavy, a wild bird",
+       "stat": {
+        "id": "w",
+        "fig": "30–40",
+        "unit": "g",
+        "as": "30–40 grams",
+        "on": [
+         "wp:Description/p1/s1"
+        ]
+       }
+      }
+     ]
+    },
+    {
+     "line": {
+      "id": "look1",
+      "say": "Wild birds are green and yellow. Black markings shaped like scallops cover the nape, the back and the wings.",
+      "on": [
+       "wp:lead/p1/s2"
+      ]
+     },
+     "more": {
+      "id": "look1b",
+      "say": "An 1865 book adds a patch of rich blue on each cheek, and three round spots of bluish black below it.",
+      "on": [
+       "look2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "sex1",
+      "say": "Grown males and females differ in the cere, the patch that holds the nostrils. A male’s is usually blue; a breeding female’s is brown.",
+      "on": [
+       "wp:Description/p4/s1",
+       "wp:Description/p5/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "size1",
+      "say": "Birds kept by people have been bred in other colours too, such as blue, white, yellow and grey.",
+      "on": [
+       "wp:lead/p1/s3"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "habitat",
+   "tiles": [
+    {
+     "line": {
+      "id": "hab1",
+      "say": "It lives in open country: mainly scrubland, open woodland and grassland.",
+      "on": [
+       "wp:Ecology/p1/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "hab2",
+      "say": "The seeds it eats hold little water, so it depends on fresh water being at hand.",
+      "on": [
+       "wp:Ecology/p2/s5"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "food",
+   "tiles": [
+    {
+     "tiles": [
+      {
+       "icon": "delapouite/grain",
+       "word": {
+        "id": "eat1",
+        "wpw": "wp:Diet/p1/s3",
+        "from": "seeds"
+       }
+      },
+      {
+       "icon": "delapouite/cherry",
+       "word": {
+        "id": "eat2",
+        "wpw": "wp:Diet/p1/s3",
+        "from": "fruits"
+       }
+      },
+      {
+       "icon": "delapouite/raspberry",
+       "word": {
+        "id": "eat3",
+        "wpw": "wp:Diet/p1/s3",
+        "from": "berries"
+       }
+      }
+     ],
+     "tiles_note": "A cherry stands for “fruits”."
+    },
+    {
+     "line": {
+      "id": "food1",
+      "say": "Grass seeds are its main food. Spinifex seeds are eaten too, and now and then wheat as it ripens.",
+      "on": [
+       "wp:Ecology/p2/s3",
+       "wp:Ecology/p2/s2"
+      ]
+     },
+     "more": {
+      "id": "food1b",
+      "say": "An 1865 book says wild birds eat nothing but grass seeds, and that their crops are always found crammed with them.",
+      "on": [
+       "food2"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "nesting",
+   "tiles": [
+    {
+     "figs": [
+      {
+       "kicker": "Eggs in a clutch",
+       "stat": {
+        "id": "clutch",
+        "fig": "4–6",
+        "unit": "eggs",
+        "as": "four to six eggs",
+        "on": [
+         "wp:Breeding/p1/s6"
+        ]
+       },
+       "also": {
+        "label": "An 1865 book says:",
+        "stat": {
+         "id": "clutch-book",
+         "word": "nest3",
+         "from": "three or four in number",
+         "to": "three or four in number"
+        }
+       }
+      },
+      {
+       "kicker": "Days the eggs are sat on",
+       "stat": {
+        "id": "incub",
+        "fig": "18–21",
+        "unit": "days",
+        "as": "18–21 days",
+        "on": [
+         "wp:Breeding/p1/s6"
+        ]
+       }
+      }
+     ]
+    },
+    {
+     "line": {
+      "id": "nest1",
+      "say": "For a nest it uses a hole: in a tree, a fence post, or a log on the ground.",
+      "on": [
+       "wp:Breeding/p1/s6"
+      ]
+     },
+     "more": {
+      "id": "nest1b",
+      "say": "An 1865 book says the eggs lie in holes and spouts of gum trees, with no nest made at all.",
+      "on": [
+       "nest3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "eggs1",
+      "say": "A fertile egg is pearl white, with no other colour. Typically an egg measures one to two centimetres in length.",
+      "on": [
+       "wp:Breeding/p2/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "season1",
+      "say": "Wild birds generally breed from June to September in the north of Australia and from August to January in the south. But they take their chances as they come, and answer to rains, when grass seed is at its most plentiful.",
+      "on": [
+       "wp:Breeding/p1/s1"
+      ]
+     },
+     "more": {
+      "id": "season1b",
+      "say": "About 30 days after they hatch, the young leave the nest.",
+      "on": [
+       "wp:Breeding/p1/s6"
+      ]
+     }
+    },
+    {
+     "card": {
+      "id": "card-nest",
+      "card": "nest"
+     },
+     "label": "On the game card, the nest is:"
+    }
+   ]
+  },
+  {
+   "part": "behaviour",
+   "tiles": [
+    {
+     "line": {
+      "id": "beh1",
+      "say": "Normally it goes about in small flocks. When conditions are good, the flocks can grow very large.",
+      "on": [
+       "wp:Ecology/p1/s3"
+      ]
+     },
+     "more": {
+      "id": "beh1b",
+      "say": "Crossing some plains, the writer of an 1865 book saw them in flocks of thousands.",
+      "on": [
+       "nest1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "beh2",
+      "say": "Each bird has one mate, and pairs breed side by side in big colonies.",
+      "on": [
+       "wp:Breeding/p1/s2"
+      ]
+     },
+     "more": {
+      "id": "beh2b",
+      "say": "Flockmates show fondness by preening each other, or by bringing up seeds they have eaten into another’s mouth.",
+      "on": [
+       "wp:Breeding/p1/s3",
+       "wp:Breeding/p1/s4"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "beh3",
+      "say": "An 1865 book calls its flight remarkably straight and rapid, and says a screeching noise generally goes with it.",
+      "on": [
+       "habits1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "beh4",
+      "say": "The book also tells of flocks that sit motionless among the leaves of gum trees in the heat of the day, and are then hard to detect.",
+      "on": [
+       "habits2"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "range",
+   "map": {
+    "fills": [
+     {
+      "area": "AUS",
+      "kind": "lives",
+      "word": {
+       "id": "map1",
+       "word": "habitat2",
+       "from": "In all probability it is generally dispersed over the central parts of Australia",
+       "to": "it is migratory"
+      }
+     }
+    ],
+    "not_drawn": [
+     {
+      "word": {
+       "id": "nd1",
+       "word": "nest1",
+       "from": "Brezi, to the north of the Liverpool Plains",
+       "to": "Brezi, to the north of the Liverpool Plains"
+      },
+      "why": "a place and some plains; no area of the map’s set has either name"
+     },
+     {
+      "word": {
+       "id": "nd2",
+       "word": "nest1",
+       "from": "the Mokai",
+       "to": "the Turi Mountain"
+      },
+      "why": "two rivers, the plains between them and a mountain; no area of the map’s set has any of these names"
+     },
+     {
+      "word": {
+       "id": "nd3",
+       "word": "habitat2",
+       "from": "to more northern latitudes",
+       "to": "to more northern latitudes"
+      },
+      "why": "a direction, not a land"
+     },
+     {
+      "word": {
+       "id": "nd4",
+       "word": "range3",
+       "from": "the numbers of this bird in England",
+       "to": "the numbers of this bird in England"
+      },
+      "why": "a land across the sea from Australia, named for birds that ships brought there, not for wild ones"
+     }
+    ]
+   },
+   "which": {
+    "id": "which",
+    "say": "Australia is filled whole, though the book speaks of its southern portion and, with “in all probability”, of its central parts. The places of the writer’s journey, and England, where the birds came by ship, are not drawn.",
+    "on": [
+     "habitat2",
+     "nest1",
+     "range3"
+    ]
+   },
+   "map_note": {
+    "text": "The map is filled from a book of 1865 and shows Australia alone, filled whole, though the first line below has the wild birds in its drier parts. Florida, where the feral birds died out in 2014, and North America, where the birds seen are escaped pets, are not filled. Nor is England, where the book’s birds came by ship.",
+    "of": [
+     "map1",
+     "rng1",
+     "rng2",
+     "rng3",
+     "rng3b"
+    ]
+   },
+   "tiles": [
+    {
+     "line": {
+      "id": "rng1",
+      "say": "Wild birds are found all through Australia’s drier parts.",
+      "on": [
+       "wp:lead/p4/s1"
+      ]
+     },
+     "more": {
+      "id": "rng1b",
+      "say": "An 1865 book has it coming to the whole south in large flocks in spring, when grass seeds are plentiful, and going back north once breeding is over.",
+      "on": [
+       "habitat2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "rng2",
+      "say": "Near St. Petersburg in Florida, a feral population lived for over 50 years. It died out in 2014.",
+      "on": [
+       "wp:Ecology/p3/s1",
+       "wp:Ecology/p3/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "rng3",
+      "say": "Pet birds that have escaped are still commonly seen all over North America.",
+      "on": [
+       "wp:Ecology/p3/s3"
+      ]
+     },
+     "more": {
+      "id": "rng3b",
+      "say": "An 1865 book says nearly every ship that came straight from southern Australia added to the number of these birds in England.",
+      "on": [
+       "range3"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "conservation",
+   "tiles": [
+    {
+     "status": {
+      "id": "status",
+      "wd": "P141"
+     }
+    },
+    {
+     "line": {
+      "id": "con1",
+      "say": "In some areas its numbers have grown, because farms have made more water available.",
+      "on": [
+       "wp:Breeding/p1/s5"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "con2",
+      "say": "It has lived through the harsh conditions of inland Australia for more than five million years. Its wandering, and breeding on its travels, are given as reasons for that success.",
+      "on": [
+       "wp:lead/p4/s1",
+       "wp:lead/p4/s2"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "fun",
+   "facts": [
+    {
+     "head": {
+      "id": "ff1",
+      "say": "The world record for a bird’s vocabulary stands at 1,728 words. Its holder is Puck, a male of this species that an American owned.",
+      "on": [
+       "wp:Mimicry/p1/s2"
+      ]
+     },
+     "more": {
+      "id": "ff1b",
+      "say": "A male can easily pick up anything between a few dozen words and a hundred. A female rarely copies more than a dozen.",
+      "on": [
+       "wp:Aviculture/p4/s4",
+       "wp:Aviculture/p4/s3"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff2",
+      "say": "Under ultraviolet light its feathers glow. That may have to do with courting and choosing a mate.",
+      "on": [
+       "wp:Description/p3/s4"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff3",
+      "say": "The writer of an 1865 book more than once saw two thousand of them at a time in one small room, at a dealer’s in Wapping.",
+      "on": [
+       "range3"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "names",
+   "tiles": [
+    {
+     "line": {
+      "id": "nam1",
+      "say": "Nobody is sure where the name budgerigar comes from. One idea is that it joins two words in a changed form: boojery or budgery, a slang word of Australian English meaning “good”, and gar, meaning “cockatoo”.",
+      "on": [
+       "wp:lead/p3/s1",
+       "wp:Etymology/p1/s3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam2",
+      "say": "Melopsittacus means “melodious parrot” and was made up from Ancient Greek. The Latin word undulatus means “wave-patterned”.",
+      "on": [
+       "wp:Etymology/p4/s1",
+       "wp:Etymology/p4/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam3",
+      "say": "George Shaw was the first to describe it, in 1805. Its present scientific name came from John Gould in 1840.",
+      "on": [
+       "wp:Taxonomy/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam4",
+      "say": "An 1865 book heads its account “Warbling Grass-Parrakeet”. It gives “Canary Parrot” as the colonists’ name in New South Wales, and “Betcherrygah” as the name used by the natives of the Liverpool Plains.",
+      "on": [
+       "H:s",
+       "range1",
+       "habitat1"
+      ]
+     }
+    }
+   ]
+  }
+ ],
+ "status_read": [],
+ "candidates": [
+  {
+   "say": "Wild birds are noticeably smaller than kept ones; show birds are about twice the size of wild ones, with puffier head feathers.",
+   "on": [
+    "wp:Description/p3/s1",
+    "wp:Aviculture/p2/s1"
+   ],
+   "why": "facts about birds bred by people; the line on the colours bred says enough of them, and the page was over its length"
+  },
+  {
+   "say": "Drought can push flocks into country with more trees, or to the coast.",
+   "on": [
+    "wp:Ecology/p2/s1"
+   ],
+   "why": "left out for length; the lead already has the flocks moving after food and water"
+  },
+  {
+   "say": "Wikidata has a weight of 2.15 g, marked as a birth weight.",
+   "on": [
+    "wd:P2067"
+   ],
+   "why": "the article gives no weight at hatching to set beside it; a lone second figure in grams would look like a rival to the grown bird’s 30–40 g"
+  },
+  {
+   "say": "Wikidata has the bird active by day.",
+   "on": [
+    "wd:P9566"
+   ],
+   "why": "true of nearly every parrot and nothing a child would repeat"
+  },
+  {
+   "say": "The spots on its throat reflect ultraviolet and can serve to tell one bird from another.",
+   "on": [
+    "wp:Description/p6/s3"
+   ],
+   "why": "a second ultraviolet fact; the glowing feathers are the livelier one"
+  },
+  {
+   "say": "It has two distinct speeds of flight and can change from one to the other.",
+   "on": [
+    "wp:Ecology/p1/s5"
+   ],
+   "why": "the sentence does not say what the two speeds are; the 1865 book’s words on its flight stand instead"
+  },
+  {
+   "say": "The feral birds of Florida grew fewer from the 1980s; harder rivalry for nest sites, with house sparrows and starlings, is thought a main cause.",
+   "on": [
+    "wp:Ecology/p3/s2"
+   ],
+   "why": "about a feral population that is gone; Range has its lines"
+  },
+  {
+   "say": "It has also been called a lovebird, for perching close, preening its partner and keeping a mate for long.",
+   "on": [
+    "wp:Etymology/p3/s2"
+   ],
+   "why": "Its names has four tiles; the preening stands under Behaviour"
+  },
+  {
+   "say": "Another guess at the name: a slang word for “good” joined to a word for “cockatoo”; people of the region may be nearer the mark with “good food”.",
+   "on": [
+    "wp:Etymology/p1/s3",
+    "wp:Etymology/p1/s4"
+   ],
+   "why": "one guess among several; the page gives the first and says that nobody is sure"
+  },
+  {
+   "say": "Chicks hatch blind, naked and helpless; at around 10 days their eyes open.",
+   "on": [
+    "wp:Development/p1/s2",
+    "wp:Development/p1/s3"
+   ],
+   "why": "Nesting has its four tiles; this stretch of the article reads as advice for breeders of caged birds"
+  },
+  {
+   "say": "A hen can lay without a mate, but such eggs do not hatch.",
+   "on": [
+    "wp:Breeding/p2/s2"
+   ],
+   "why": "a keeper’s fact; left out for length"
+  },
+  {
+   "say": "An 1865 book has the breeding at its height in December, with the young generally able to feed themselves by the end of that month.",
+   "on": [
+    "nest2"
+   ],
+   "why": "the months of the article stand in Nesting; a second set of months from one district would crowd the tile"
+  },
+  {
+   "say": "An 1865 book gives the egg as pure white, nine lines long by seven lines across.",
+   "on": [
+    "nest3"
+   ],
+   "why": "the line is an old measure a child cannot read, and the book’s passage gives no metric figure; the article’s centimetres stand"
+  },
+  {
+   "say": "An 1865 book says the caged birds warble their inward song from morning to evening, and on through the night in a room where people are talking.",
+   "on": [
+    "voice1"
+   ],
+   "why": "about caged birds in a room; a fourth fun fact"
+  },
+  {
+   "say": "The writer of the 1865 book believed he was one of the first to bring living birds to his country.",
+   "on": [
+    "habits4"
+   ],
+   "why": "pet history; the two thousand in a dealer’s room is the fact a child would repeat"
+  },
+  {
+   "say": "Breeding in cages goes back to the 1850s.",
+   "on": [
+    "wp:Aviculture/p1/s1"
+   ],
+   "why": "left out for length"
+  },
+  {
+   "say": "It typically feeds on the ground or near it, and will raid growing cereal crops when it can.",
+   "on": [
+    "wp:Diet/p1/s4",
+    "wp:Ecology/p2/s4"
+   ],
+   "why": "left out for length; Food has the pictures and the main food"
+  },
+  {
+   "say": "It is the only bird of its genus; lories and fig parrots are its close kin.",
+   "on": [
+    "wp:lead/p2/s1",
+    "wp:lead/p2/s2"
+   ],
+   "why": "left out for length"
+  },
+  {
+   "say": "In one zoo a large population reached only 3.6 years on average; the big show birds live some seven years to nine.",
+   "on": [
+    "wp:Aviculture/p5/s5",
+    "wp:Aviculture/p2/s3"
+   ],
+   "why": "the lead has the average of kept birds and the longest lives reported; more figures of cage life are not what the page is about"
+  }
+ ],
+ "not_found": [],
+ "doubts": [
+  "The picture: the packet names no figure of the book, so the page has no hero and opens with its lead and a ruler.",
+  "The map is the book’s alone (Gould, 1865). Its one passage on the range names Australia: with “in all probability” for the central parts, and plainly for the whole southern portion, where the bird comes in spring. The area “Australia” is filled whole (the whole land, not its main part, because the book names no far part such as Tasmania by itself); the line under the legend says that the book speaks of less. The article’s sentences name Australia too and no state, so no place rests on a sentence. A reader may rule that the main part alone should be filled: no source in hand names Tasmania for the bird.",
+  "Not drawn from the book: the places of the writer’s journey (Brezi, the Liverpool Plains, two rivers, a mountain: no area of the map’s set has these names), the direction in which the flocks retire, and England. England is far from Australia and only the old book names it, for birds that ships carried there: by the ruling of 7 Dec 2026 on far lands it is not filled, and the book’s words stand as a line of Range. The reason given on the page for England first named that ground; a second reader could not hold “only the old book names it” against the passage alone, so the reason now says what the passage carries (a land across the sea, birds that ships brought), and the ruling’s ground is said here. The two lines of the book that give a name used somewhere (the colonists of New South Wales, the natives of the Liverpool Plains) are names, not places, and stand under Its names.",
+  "Florida and North America are not filled. The article has a feral population near one town of Florida, cut off from the wild birds and gone since 2014, and escaped pets seen across North America: by the rule of the named lands a cut-off population is not filled. Both are told in lines of Range, each with its word (feral, escaped), and the line under the map says that they are not filled.",
+  "The clutch: the article’s sentence on wild nests says four to six eggs (the figure shown); a later sentence, in a stretch that reads as cage breeding, says the hen usually lays between four and eight, and another gives a clutch as 6 to 8 chicks; the 1865 book says three or four. The book’s words stand under the figure.",
+  "Days on the eggs: 18–21 in the sentence on wild nests (shown); elsewhere the article says about 21 days for each egg, and in a third place 18–20, with “about”. Leaving the nest: some 30 days from hatching in one sentence (the line shown, with “about”), around the fifth week in another.",
+  "How popular: the article’s opening puts it third among the world’s pets; a later sentence says that by some sources no pet bird in the world is more popular, and another gives the third place for the United States. The page gives the opening’s.",
+  "Food: the 1865 book says wild birds feed exclusively on grass seeds; the article says primarily grass seeds, and in another place names seeds, then fruits and berries, then vegetation. The pictures carry the article’s three words (all three pairs were read before; the cherry is a stand-in), and the lines say that grass seeds are the main food and give the book’s words as the book’s.",
+  "The lead’s ruler: the article’s sentence puts the word “average” before the length and then lists weight and wingspan. One second reader took the word to govern the wingspan too, the next found that unclear; the row of the wingspan now says only that the figure is listed with the average length. The weight is a span and is named without the word. The game card’s wingspan is 30 cm as well.",
+  "The cere: one sentence gives the male’s as lavender or baby blue, another says mature males usually have light to dark blue; the page says “usually blue” and cites both. The female’s brown is the breeding female’s; out of breeding it is pale brownish or white, which the page leaves out.",
+  "The record of 1,728 words could not stand as a figure: the generator knows no unit “words”. It is told in a line, which carries it well enough; no request for the unit was written.",
+  "Wikidata: “endemic to Australia” has no reference and the range map is a file of someone else’s; neither is shown. The birth weight and the daily cycle may be shown and stand under candidates.",
+  "S3: no sentence of the article names a status, the IUCN or a list; nothing is added to the status tile.",
+  "The 1865 book’s writer is John Gould, whom the article names as the giver of the present scientific name (1840). The page does not join the two: no passage of the book names its writer, so the line on the name rests on the article alone.",
+  "Length: 55 statements; the words on the face are above the 500 to 800 aimed at, because the legend, the fixed lines of the status and of the map are counted too. Nineteen further facts were weighed and stand under candidates."
+ ]
+}

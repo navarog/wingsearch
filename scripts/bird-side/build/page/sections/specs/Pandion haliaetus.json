@@ -1,0 +1,856 @@
+{
+ "bird": "Pandion haliaetus",
+ "slug": "osprey",
+ "name": "Osprey",
+ "sources": {
+  "wikipedia": "Osprey",
+  "wikidata": "Q25332"
+ },
+ "why": [
+  "The lead is the fishing: the article and the 1903 book both know this bird first as a catcher of fish, so the share of fish in its food, the height it sights them from, the plunge and the toes that hold the catch stand first.",
+  "No picture of this bird is held, so the page opens with its lead. The 1903 book is an account of the American form only, and its words are told as a book’s on North American birds; its words of range name a part of a continent and are not drawn, so the map is filled from sentences of the article alone, which has the bird on every continent but Antarctica."
+ ],
+ "parts": [
+  {
+   "part": "lead",
+   "title": "The fishing dive",
+   "tiles": [
+    {
+     "line": {
+      "id": "fish1",
+      "say": "The Osprey is a bird of prey, active by day, that lives on fish and on almost nothing else.",
+      "on": [
+       "wp:Description/p1/s1",
+       "wp:lead/p2/s3"
+      ]
+     },
+     "big": true,
+     "more": {
+      "id": "fish1b",
+      "say": "A 1903 book on North American birds calls the bird there an “industrious fisherman”, and says few birds are better known.",
+      "on": [
+       "food1"
+      ]
+     }
+    },
+    {
+     "figs": [
+      {
+       "kicker": "Fish, of all it eats",
+       "stat": {
+        "id": "fishshare",
+        "fig": "99",
+        "unit": "%",
+        "as": "99%",
+        "on": [
+         "wp:Diet/p1/s1"
+        ]
+       }
+      },
+      {
+       "kicker": "It first sights a fish from this high above the water",
+       "stat": {
+        "id": "sight",
+        "fig": "10–40",
+        "unit": "m",
+        "as": "10–40 m",
+        "on": [
+         "wp:Diet/p2/s2"
+        ]
+       }
+      }
+     ]
+    },
+    {
+     "line": {
+      "id": "dive1",
+      "say": "It hovers for a moment, then plunges into the water feet first. Often its whole body goes under.",
+      "on": [
+       "wp:Diet/p2/s2",
+       "wp:Diet/p2/s3"
+      ]
+     },
+     "more": {
+      "id": "dive1b",
+      "say": "During the dive it corrects its flight angle for refraction, which distorts the image of the fish.",
+      "on": [
+       "wp:Diet/p2/s4"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "toes1",
+      "say": "Its outer toes can be turned round: two toes then grip a slippery fish from the front, two from behind. Among raptors, only owls have such toes as well.",
+      "on": [
+       "wp:Description/p1/s3",
+       "wp:Description/p1/s4"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "size",
+   "title": "Size and look",
+   "tiles": [
+    {
+     "figs": [
+      {
+       "kicker": "How long",
+       "stat": {
+        "id": "len",
+        "fig": "50–66",
+        "unit": "cm",
+        "as": "50–66 cm",
+        "on": [
+         "wp:Description/p1/s5"
+        ]
+       }
+      },
+      {
+       "kicker": "Wings spread",
+       "stat": {
+        "id": "span",
+        "fig": "127–180",
+        "unit": "cm",
+        "as": "127–180 cm",
+        "on": [
+         "wp:Description/p1/s5"
+        ]
+       }
+      },
+      {
+       "kicker": "How heavy",
+       "stat": {
+        "id": "weight",
+        "fig": "0.9–2.1",
+        "unit": "kg",
+        "as": "0.9–2.1 kg",
+        "on": [
+         "wp:Description/p1/s5"
+        ]
+       }
+      }
+     ]
+    },
+    {
+     "ruler": {
+      "rows": [
+       {
+        "of": "len",
+        "label": "Its length"
+       },
+       {
+        "of": "span",
+        "label": "Its wings, spread",
+        "kind": "span"
+       }
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "look1",
+      "say": "Above it is a deep, glossy brown. Its underparts are pure white, and its white head has a dark mask that crosses the eyes and reaches the neck’s sides.",
+      "on": [
+       "wp:Description/p2/s1",
+       "wp:Description/p2/s2"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "habitat",
+   "tiles": [
+    {
+     "line": {
+      "id": "hab1",
+      "say": "It lives in many kinds of places, and nests near water that holds food enough: lakes and rivers of fresh water, and sometimes brackish water on the coast.",
+      "on": [
+       "wp:lead/p2/s2",
+       "wp:Reproduction/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "hab2",
+      "say": "A 1903 book on North American birds has the bird there “over inland waters and especially along sea-coasts”.",
+      "on": [
+       "range1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "food",
+   "tiles": [
+    {
+     "figs": [
+      {
+       "kicker": "A typical catch weighs",
+       "stat": {
+        "id": "fishw",
+        "fig": "150–300",
+        "unit": "g",
+        "as": "150–300 g",
+        "on": [
+         "wp:Diet/p1/s2"
+        ]
+       }
+      }
+     ]
+    },
+    {
+     "line": {
+      "id": "food1",
+      "say": "Yet it can take fish of nearly any kind, as light as 50 g or as heavy as 2 kg.",
+      "on": [
+       "wp:Diet/p1/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "food2",
+      "say": "Now and then it may also prey on other animals: rabbits, rodents, snakes, frogs, birds, even small alligators.",
+      "on": [
+       "wp:Diet/p3/s1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "nesting",
+   "tiles": [
+    {
+     "figs": [
+      {
+       "kicker": "Eggs in a clutch",
+       "stat": {
+        "id": "clutch",
+        "fig": "2–4",
+        "unit": "eggs",
+        "as": "two to four eggs",
+        "on": [
+         "wp:Reproduction/p3/s5"
+        ]
+       }
+      },
+      {
+       "kicker": "Days the eggs are sat on",
+       "stat": {
+        "id": "incub",
+        "fig": "35–43",
+        "unit": "days",
+        "as": "about 35–43 days",
+        "on": [
+         "wp:Reproduction/p3/s7"
+        ],
+        "q": "about"
+       }
+      }
+     ]
+    },
+    {
+     "line": {
+      "id": "nest1",
+      "say": "A big nest is heaped up from sticks, driftwood, seaweed or turf. It may sit in the fork of a tree, on a rock, on an islet off the shore, on a utility pole or on a platform that people built.",
+      "on": [
+       "wp:Reproduction/p1/s4"
+      ]
+     },
+     "more": {
+      "id": "nest1b",
+      "say": "A 1903 book on North American birds: the nest there is bulky and at last grows to an enormous size through yearly repairs and additions; it is usually in a tree or stout bush, sometimes on rocks or the ground.",
+      "on": [
+       "nest1"
+      ]
+     }
+    },
+    {
+     "figs": [
+      {
+       "kicker": "A large nest on a pole: as wide as",
+       "stat": {
+        "id": "nestw",
+        "fig": "2",
+        "unit": "m",
+        "as": "2 m",
+        "on": [
+         "wp:Reproduction/p1/s5"
+        ]
+       }
+      },
+      {
+       "kicker": "A large nest on a pole weighs",
+       "stat": {
+        "id": "nestkg",
+        "fig": "135",
+        "unit": "kg",
+        "as": "about 135 kg",
+        "on": [
+         "wp:Reproduction/p1/s5"
+        ],
+        "q": "about"
+       }
+      }
+     ]
+    },
+    {
+     "line": {
+      "id": "eggs1",
+      "say": "Whitish eggs with bold reddish-brown blotches: each measures about 6.2 by 4.5 cm and weighs about 65 g.",
+      "on": [
+       "wp:Reproduction/p3/s6"
+      ]
+     }
+    },
+    {
+     "card": {
+      "id": "card-nest",
+      "card": "nest"
+     },
+     "label": "On the game card, the nest is:"
+    }
+   ]
+  },
+  {
+   "part": "behaviour",
+   "tiles": [
+    {
+     "line": {
+      "id": "pair1",
+      "say": "A pair usually stays together for life.",
+      "on": [
+       "wp:Reproduction/p3/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "mig1",
+      "say": "Studies of ospreys from Sweden found that the females tend to leave for Africa before the males. On migration the birds cover 260–280 km a day on average, and 431 km at the most.",
+      "on": [
+       "wp:Migration/p2/s1",
+       "wp:Migration/p2/s4"
+      ]
+     },
+     "more": {
+      "id": "mig1b",
+      "say": "They travel mainly by day, but now and then in the hours of darkness too, above all when crossing water.",
+      "on": [
+       "wp:Migration/p2/s4"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "range",
+   "map": {
+    "fills": []
+   },
+   "which": {
+    "id": "which",
+    "say": "The 1903 book’s words, “Entire temperate North America”, name a part of a continent and are not drawn. Every place on the map is filled whole for a sentence of Wikipedia’s; Australia’s mainland is filled whole, though its sentence has the bird round the coast.",
+    "on": [
+     "range1",
+     "wp:Distribution_and_habitat/p1/s5"
+    ]
+   },
+   "map_wikipedia": [
+    {
+     "area": [
+      "su-USB",
+      "CAN"
+     ],
+     "kind": "breeds",
+     "rule": "named",
+     "word": {
+      "id": "mapw9",
+      "wpw": "wp:Migration/p1/s2",
+      "from": "American and Canadian breeders"
+     }
+    },
+    {
+     "area": "su-USK",
+     "kind": "breeds",
+     "rule": "end",
+     "word": {
+      "id": "mapw1",
+      "wpw": "wp:Distribution_and_habitat/p1/s3",
+      "from": "Alaska"
+     }
+    },
+    {
+     "area": "con-europe",
+     "kind": "breeds",
+     "rule": "named",
+     "word": {
+      "id": "mapw2",
+      "wpw": "wp:Migration/p1/s1",
+      "from": "European breeders"
+     }
+    },
+    {
+     "area": "con-south-america",
+     "kind": "winters",
+     "rule": "named",
+     "word": {
+      "id": "mapw3",
+      "wpw": "wp:Migration/p1/s2",
+      "from": "South America"
+     }
+    },
+    {
+     "area": "sub-northern-africa",
+     "kind": "winters",
+     "rule": "named",
+     "word": {
+      "id": "mapw4",
+      "wpw": "wp:Distribution_and_habitat/p1/s4",
+      "from": "North Africa"
+     }
+    },
+    {
+     "area": [
+      "sub-southern-asia",
+      "sub-south-eastern-asia"
+     ],
+     "kind": "winters",
+     "rule": "named",
+     "word": {
+      "id": "mapw5",
+      "wpw": "wp:Distribution_and_habitat/p2/s4",
+      "from": "South Asia, and Southeast Asia"
+     }
+    },
+    {
+     "area": "su-AUS",
+     "kind": "lives",
+     "rule": "part",
+     "word": {
+      "id": "mapw6",
+      "wpw": "wp:Distribution_and_habitat/p1/s5",
+      "from": "Australia"
+     }
+    },
+    {
+     "area": "AU-TAS",
+     "kind": "lives",
+     "rule": "named",
+     "word": {
+      "id": "mapw7",
+      "wpw": "wp:Distribution_and_habitat/p1/s5",
+      "from": "Tasmania"
+     }
+    },
+    {
+     "area": [
+      "SLB",
+      "NCL"
+     ],
+     "kind": "lives",
+     "rule": "named",
+     "word": {
+      "id": "mapw8",
+      "wpw": "wp:Distribution_and_habitat/p2/s2",
+      "from": "Solomon Islands, and New Caledonia"
+     }
+    }
+   ],
+   "map_note": {
+    "text": "Every place is filled for a sentence of Wikipedia’s. A 1903 book on North American birds gives the bird there “Entire temperate North America”: a part of a continent, which is not drawn. Europe is filled as one whole area with nothing taken out, though a line below says the bird is not found in Iceland. Of Africa only the north is filled, for a sentence that names North Africa. Australia’s mainland is filled whole, though the bird is found round its coast. Florida and California, where some birds stay for the winter, lie inside the land filled as “Breeds”. Not filled: the lands between the United States and South America, of which the lines below name none; the south of China, which the sentence on Southeast Asia names too; and the Bismarck Islands.",
+    "of": [
+     "mapw9",
+     "mapw1",
+     "mapw2",
+     "mapw3",
+     "mapw4",
+     "mapw5",
+     "mapw6",
+     "mapw7",
+     "mapw8",
+     "rng2",
+     "rng2b",
+     "rng3",
+     "rng3b"
+    ]
+   },
+   "tiles": [
+    {
+     "line": {
+      "id": "rng1",
+      "say": "It is found on every continent except Antarctica. Of all birds of prey, only the Peregrine Falcon is spread more widely.",
+      "on": [
+       "wp:lead/p2/s1",
+       "wp:Distribution_and_habitat/p1/s1"
+      ]
+     },
+     "more": {
+      "id": "rng4",
+      "say": "A 1903 book on North American birds gives the bird’s home there as “Entire temperate North America”.",
+      "on": [
+       "range1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "rng2",
+      "say": "Its North American breeding range runs from Newfoundland and Alaska down to Florida and the Gulf Coast. Breeders of Canada and the United States winter in South America, though some stay in the most southern states, such as California and Florida.",
+      "on": [
+       "wp:Distribution_and_habitat/p1/s3",
+       "wp:Migration/p1/s2"
+      ]
+     },
+     "more": {
+      "id": "rng2b",
+      "say": "Across Europe it is a bird of summer, north as far as Ireland, Great Britain, Scandinavia and Finland, though not in Iceland. Birds that breed in Europe go to Africa for the winter.",
+      "on": [
+       "wp:Distribution_and_habitat/p1/s4",
+       "wp:Migration/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "rng3",
+      "say": "In Australia it mostly stays put, found here and there round the coast; to Tasmania and the east of Victoria it comes as a visitor that does not breed there.",
+      "on": [
+       "wp:Distribution_and_habitat/p1/s5"
+      ]
+     },
+     "more": {
+      "id": "rng3b",
+      "say": "Southeast Asia and South Asia have it as a winter visitor. Out in the Pacific it lives on the Solomon Islands, on New Caledonia and on the Bismarck Islands.",
+      "on": [
+       "wp:Distribution_and_habitat/p2/s4",
+       "wp:Distribution_and_habitat/p2/s2"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "conservation",
+   "tiles": [
+    {
+     "status": {
+      "id": "status",
+      "wd": "P141"
+     }
+    },
+    {
+     "figs": [
+      {
+       "kicker": "Ospreys in the world, by an estimate",
+       "stat": {
+        "id": "pop",
+        "fig": "460,000",
+        "unit": "birds",
+        "as": "estimated at 460,000 individuals",
+        "on": [
+         "wp:Conservation/p1/s1"
+        ]
+       }
+      }
+     ]
+    },
+    {
+     "line": {
+      "id": "con1",
+      "say": "During the 1950s and the 1960s its numbers fell drastically in many areas. Part of the reason, it appeared, was DDT and insecticides like it, which are toxic and harmed breeding.",
+      "on": [
+       "wp:Conservation/p2/s1"
+      ]
+     },
+     "more": {
+      "id": "con1b",
+      "say": "The poison upset how the bird’s body uses calcium: eggs had thin shells and broke easily, or were infertile.",
+      "on": [
+       "wp:Conservation/p2/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "con2",
+      "say": "Early in the 1970s many countries banned DDT. Possibly because of that, and because it was persecuted less, the Osprey has recovered strongly.",
+      "on": [
+       "wp:Conservation/p2/s3"
+      ]
+     },
+     "more": {
+      "id": "con2b",
+      "say": "In some regions it is still under threat, mainly from overfishing and from poisoning by lead and mercury.",
+      "on": [
+       "wp:Conservation/p3/s1",
+       "wp:Conservation/p3/s2"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "fun",
+   "facts": [
+    {
+     "head": {
+      "id": "ff1",
+      "say": "A 1903 book on North American birds says some nests there grow to be 6 or 8 feet across and as deep, and that smaller birds, such as grackles, often build their own nests in the gaps, left in peace by the bird of prey.",
+      "on": [
+       "size3"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff2",
+      "say": "“Osprey” plumes mattered greatly in the feather trade of the late 1800s and were worn on hats, even on the hats of army uniforms. Yet they came from egrets, not from Ospreys.",
+      "on": [
+       "wp:Other/p1/s1",
+       "wp:Other/p1/s2"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff3",
+      "say": "Farmers found that building nest sites for Ospreys helped both sides: the Ospreys chased away red-tailed hawks, which had preyed on the farmers’ chickens.",
+      "on": [
+       "wp:Conservation/p2/s5"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "names",
+   "tiles": [
+    {
+     "line": {
+      "id": "nam1b",
+      "say": "A 1903 book on North American birds heads its account “American Osprey. Fish Hawk.”",
+      "on": [
+       "H:s"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam2",
+      "say": "Carl Linnaeus described it in 1758 and named it Falco haliaetus.",
+      "on": [
+       "wp:Taxonomy/p1/s1"
+      ]
+     }
+    }
+   ]
+  }
+ ],
+ "status_read": [
+  {
+   "on": "wp:Conservation/p1/s2",
+   "why": "names the Red List category that Wikidata gives too (least concern), and no year"
+  },
+  {
+   "on": "wp:Conservation/p4/s1",
+   "why": "a listing of single states of the United States, Illinois among them; not a Red List status, and not shown"
+  },
+  {
+   "on": "wp:Conservation/p4/s2",
+   "why": "Florida’s own list and a management plan of that state; not a Red List status, and not shown"
+  }
+ ],
+ "candidates": [
+  {
+   "say": "A new chick weighs only 50–60 g, yet it can fly after 8–10 weeks.",
+   "on": [
+    "wp:Reproduction/p4/s1"
+   ],
+   "why": "Nesting has its four tiles; left out for length"
+  },
+  {
+   "say": "Its call is a run of sharp whistles; disturbed near its nest it gives a frenzied cry.",
+   "on": [
+    "wp:Description/p5/s2",
+    "wp:Description/p5/s3"
+   ],
+   "why": "left out for length"
+  },
+  {
+   "say": "It is the only living species of its genus, Pandion, and that genus is alone in its family.",
+   "on": [
+    "wp:Taxonomy/p2/s1",
+    "wp:Taxonomy/p2/s2"
+   ],
+   "why": "left out for length; the article adds that other schemes set it among the hawks and eagles"
+  },
+  {
+   "say": "A fish it typically takes is about 25–35 cm long.",
+   "on": [
+    "wp:Diet/p1/s2"
+   ],
+   "why": "the typical weight stands as a figure; left out for length"
+  },
+  {
+   "say": "Northern pike of 2.8 kg, larger than its usual limit, have been taken.",
+   "on": [
+    "wp:Diet/p1/s3"
+   ],
+   "why": "one record, which the sentence places in Russia; left out for length"
+  },
+  {
+   "say": "It usually eats on a perch close by, but is known to carry a fish farther; it seldom scavenges fish that are dead or dying.",
+   "on": [
+    "wp:Diet/p2/s5",
+    "wp:Diet/p1/s4"
+   ],
+   "why": "left out for length"
+  },
+  {
+   "say": "Its nostrils can close during a dive, scales on its talons point backwards like barbs, and its dense, oily feathers do not get waterlogged.",
+   "on": [
+    "wp:Adaptations/p1/s2"
+   ],
+   "why": "a good fifth line for the lead, which has its four tiles"
+  },
+  {
+   "say": "A typical life lasts 7–10 years; rarely a bird can reach 20–25, and Europe’s oldest wild bird on record reached 26 years plus 11 months.",
+   "on": [
+    "wp:Reproduction/p4/s6",
+    "wp:Reproduction/p4/s7"
+   ],
+   "why": "a ruler of years was weighed; a record by itself, and the page was over its length"
+  },
+  {
+   "say": "On Rottnest Island, off Western Australia, many nest sites are done up every season, and 70 years of use are known for some.",
+   "on": [
+    "wp:Reproduction/p1/s2",
+    "wp:Reproduction/p1/s3"
+   ],
+   "why": "a good fourth fun fact; three are on the page"
+  },
+  {
+   "say": "The male is slimmer than the female, with narrower wings; in flight the arched wings and drooping tips make the bird look like a gull.",
+   "on": [
+    "wp:Description/p3/s1",
+    "wp:Description/p5/s1"
+   ],
+   "why": "left out for length"
+  },
+  {
+   "say": "The word “osprey” is first recorded around 1460 and its origin is obscure; the second half of the scientific name is from Greek for “sea-eagle”.",
+   "on": [
+    "wp:Etymology/p2/s1",
+    "wp:Etymology/p1/s2"
+   ],
+   "why": "Its names has the old names and Linnaeus; left out for length"
+  },
+  {
+   "say": "Where tall places to nest are short, young birds may put off breeding, and posts are sometimes set up for them.",
+   "on": [
+    "wp:Reproduction/p2/s2",
+    "wp:Reproduction/p2/s3"
+   ],
+   "why": "the fun fact on the farmers tells of nest sites built by people; left out for length"
+  },
+  {
+   "say": "In Chesapeake Bay chicks have starved, which the article puts down to Atlantic menhaden being overfished.",
+   "on": [
+    "wp:Conservation/p3/s3"
+   ],
+   "why": "one region; the line on today’s threats names overfishing"
+  },
+  {
+   "say": "In 2017 Oregon named it the state raptor.",
+   "on": [
+    "wp:Other/p2/s3"
+   ],
+   "why": "one state’s emblem; three fun facts are on the page"
+  },
+  {
+   "say": "A 1903 book on North American birds counts “2 or usually 3, seldom 4”.",
+   "on": [
+    "nest5"
+   ],
+   "why": "it agrees with Wikipedia’s two to four eggs, which stand on the face; the passage begins inside a sentence and does not itself say what is counted"
+  },
+  {
+   "say": "A 1903 book on North American birds gives the length as 2 feet or rather less and the extent of the wings as about 5 feet.",
+   "on": [
+    "number1",
+    "number2"
+   ],
+   "why": "both lie inside Wikipedia’s spans, which stand on the face; left out for length"
+  },
+  {
+   "say": "A 1903 book on North American birds says of the bird there: “Head, neck, and under parts white”.",
+   "on": [
+    "look1"
+   ],
+   "why": "the line on the look says the same from the article; left out for length"
+  },
+  {
+   "say": "A 1903 book on North American birds calls the bird there migratory and abundant, and says nests sometimes stand hundreds together.",
+   "on": [
+    "range1",
+    "nest1"
+   ],
+   "why": "left out for length; the line under the map’s legend gives the book’s words of range"
+  },
+  {
+   "say": "A 1903 book on North American birds says the fisherman is so often “purveyor perforce of the Bald Eagle”.",
+   "on": [
+    "food1"
+   ],
+   "why": "hard words for a child, and the Bald Eagle’s own page tells the theft from the eagle’s side"
+  },
+  {
+   "say": "A 1903 book writes: “This certainly proves the amiability of the Osprey”.",
+   "on": [
+    "habits1"
+   ],
+   "why": "the passage does not itself say what “This” is, so a line could not say what the book means to prove"
+  },
+  {
+   "say": "Wikidata gives a wingspan of 1.6 metre, from a paper on flight speeds, and “diurnality” as the bird’s daily cycle.",
+   "on": [
+    "wd:P2050",
+    "wd:P9566"
+   ],
+   "why": "the wingspan lies inside Wikipedia’s span, which stands on the face; the lead says “active by day” from the article"
+  }
+ ],
+ "not_found": [],
+ "doubts": [
+  "No picture: the packet names no figure of the book for this bird (the cut on the account’s leaves is after another artist’s work and is not held), so the page has no hero and opens with its lead.",
+  "The book is Coues’s entry of the American form of the Osprey, in a book of North American birds; the article is of the species over the whole world. Every line that rests on the book says “a 1903 book on North American birds” and, where it speaks of the bird, “the bird there”; none of its words is stretched to the whole species.",
+  "The look: the article’s opening calls the head and underparts predominantly greyish; its Description has a white head and pure white underparts, and the 1903 book says “Head, neck, and under parts white”. The line on the look follows the Description.",
+  "The length: the article’s opening says more than 60 cm, its Description 50–66 cm; the 1903 book has 2 feet or rather less (61.0 cm). The Description’s span stands on the face.",
+  "The wingspan: the Description has 127–180 cm, the opening 180 cm, Wikidata 1.6 metre (a paper on flight speeds), the game card 160 cm, the 1903 book about 5 feet (152.4 cm). The Description’s span stands on the face; the others are not shown.",
+  "The weight is the Description’s 0.9–2.1 kg. Wikidata’s mass (1.4 kilogram, marked for the adult) names no source and may not be shown.",
+  "The clutch: the article’s sentence has the female lay from two to four eggs inside a month and does not use the word “clutch”; the 1903 book counts “2 or usually 3, seldom 4” in a passage that begins inside a sentence. The article’s figure stands under “Eggs in a clutch”; the book’s count is among the candidates.",
+  "The catch: the sentence says the bird typically takes live fish of 150–300 g; the name over the figure says “typical”, and the figure itself carries no hedge.",
+  "The nest’s width and weight are said in the article of big nests on poles; the names over the two figures say so. “As wide as” is kept in the name, because the generator does not know those words as a hedge.",
+  "The day’s flight on migration (260–280 km on average, 431 km at most) stands in a paragraph that begins with studies of Swedish ospreys; the sentence itself says only “they”. The names of the rows say “on migration” and name no country.",
+  "The count of birds is an estimate (460,000). The same sentence gives the size of the range in Africa and the Americas with a unit of length where an area is meant; that figure is not shown.",
+  "No food pictures: the build holds no picture of a fish, the main food, and a picture of a lesser food alone would mislead. The foods are said in lines and figures.",
+  "The map, North America: the 1903 book’s words of range are “Entire temperate North America”. By the ruling of 7 Dec 2026 on such words (a region of North America named as a whole is drawn as Canada and the United States) the two lands were first filled for the book, as “Breeds”. A second reader answered “false” for both (the words name a continent, not these two lands), and by this half’s own way for that case (the builder’s; not a ruling of the owner’s) the book’s words were taken out of the map (a part of a continent, for which the map’s set has no area; they stand as a line of the Range part, since the checker allows no list of places not drawn on a map that no book fills), and Canada and the main part of the United States are filled as “Breeds” for the article’s sentence on the breeders of the two countries. Alaska is filled as “Breeds” for the sentence that begins the breeding range there (an end that joins Canada). Newfoundland, Florida and California lie inside these fills. Mexico, Central America and the Caribbean are named by no sentence and stay plain.",
+  "The map, Florida and California: one sentence has some birds stay for the winter in the most southern states, these two among them. They are not marked apart as “Winters”: that would paint over “Breeds” in Florida, which another sentence names as the southern end of the breeding range. Both lie inside the land filled as “Breeds”, and the line under the map says so.",
+  "The map, Europe: filled as “Breeds” for the sentence on Europe’s breeders. Another sentence has the bird all over Europe in summer, as far north as Ireland, Great Britain, Finland and Scandinavia, and not in Iceland. Iceland lies inside the map’s Europe and could not be taken out: the generator leaves a land plain as “not here” only inside a fill of a book’s, and this map has none (a request is written). By the ruling of 7 Dec 2026 on such words (Europe, with the land that is set apart named under the map) the line under the map names Iceland.",
+  "The map, Africa: one sentence has the bird winter in North Africa, others say only Africa. By the rule of parts (a land of which a sentence names a part that the set has is filled in that part and not whole, also where another sentence names the land alone) the map fills Northern Africa and not the continent; the line under the map says so.",
+  "The map, Asia: one sentence has the bird visit the whole of South Asia in winter, and Southeast Asia, where it lists Myanmar, Indochina, the south of China, Malaysia, Indonesia and the Philippines. The two regions are filled as the map’s set has them (Southern Asia, South-Eastern Asia), since the sentence names each region and its list of lands spans the second. The south of China is not filled (a part that is small beside its land; ruling of 7 Dec 2026), and the line under the map says so. India is named in another sentence with a “may”, for one tagged bird; it lies inside the filled region.",
+  "The map, Australia and the Pacific: the mainland is filled as “Lives”, by the clause for a part, because the sentence has the bird here and there round the coast. It was first filled as “All year” for the words “mainly sedentary”; a second reader doubted that (the “mainly”, and the east of Victoria, where the bird is a visitor). Tasmania is filled apart as “Lives”: the same sentence makes the bird a visitor there that does not breed (this half’s own rule on Australia and Tasmania (the builder’s; not a ruling of the owner’s)). The east of Victoria lies inside the mainland’s fill. New Caledonia and the Solomon Islands are filled as “Lives”; the Bismarck Islands have no area of their own in the map’s set and are named under the map as not filled; Tonga (fossils only), Vanuatu and Fiji (“may once have”) are not filled and not named on the page.",
+  "Russia is named in the article only as the place where a very large pike was taken, in a sentence about the size of fish: named in passing, so it is no place of the map, and no line of the page names it.",
+  "S3: one sentence of the article names the Red List and gives the same category as Wikidata, with no year; two more speak of lists of single states of the United States (Illinois; Florida). None states another Red List status, each is named in status_read, and nothing stands beside Wikidata’s status.",
+  "Length: the article would carry twice as many lines. The map alone has eleven statements, so the other parts were kept short; twenty-one further facts stand under candidates.",
+  "Migration, the two figures of a day’s flight: their sentence says “they”, and the paragraph’s first sentence speaks of studies of Swedish ospreys, so the figures are those birds’ and not the species’ (second reader of the half). They stood as two bars named as the species’. A figure may rest on one sentence only and a reader of a line will not have “Swedish” on a sentence that does not say it, so the bars were taken out: the two figures now stand in a line that begins with what the first sentence says of those studies and cites both sentences, with the hours of flight as its second line."
+ ]
+}

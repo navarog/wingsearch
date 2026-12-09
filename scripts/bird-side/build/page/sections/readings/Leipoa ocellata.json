@@ -1,0 +1,1021 @@
+{
+ "about": "A second reader’s verdict on every line, note, title and name of a page in sections. Each reading is held to the very words read: “key_sha256” is the SHA-256 of the line, then “ ⟵ ”, then the words it rests on joined by “ ¦ ” (sections.reading_key); the generator makes those words anew from the pinned sources and looks the hash up. “rests_on” names where those words stand. The grounds themselves are not kept (they may be sentences of Wikipedia’s); a reader’s note is kept with any row of five words or more of such a sentence cut short. Written by tools/sections_readings.py.",
+ "readings": [
+  {
+   "bird": "Leipoa ocellata",
+   "fact": "lead1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The males build large mounds to nest in. Once the chicks have hatched, their parents take no care of them.",
+   "key_sha256": "2d5948312b48dc97c9d586c3cb9e4d8af7dbd4bf6d4f994c88482c8b1401a479",
+   "note": "Matches \"large nesting mounds […].\"",
+   "rests_on": [
+    "wp:lead/p1/s2"
+   ]
+  },
+  {
+   "bird": "Leipoa ocellata",
+   "fact": "lead1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The chicks tend to hatch singly, and a chick has no contact with grown birds or with the others.",
+   "key_sha256": "3213baddb2c0815fd21474ea2b714e9e347578bdd3292caf502137e96ac7e6dd",
+   "note": "Matches \"Chicks have no […].\"",
+   "rests_on": [
+    "wp:Breeding/p8/s1"
+   ]
+  },
+  {
+   "bird": "Leipoa ocellata",
+   "fact": "hole-w",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "The hole he scrapes, across: about 3 m",
+   "key_sha256": "03a50e5fa4cb4273d65f2ba430902c8b476d898d0c606aaa023648fe4bab9933",
+   "note": "\"scrapes a depression […]\": same figure, unit and hedge.",
+   "rests_on": [
+    "wp:Breeding/p2/s1"
+   ]
+  },
+  {
+   "bird": "Leipoa ocellata",
+   "fact": "hole-d",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "The hole, deep: under 1 m",
+   "key_sha256": "1830d185345f00b6d9cd47b6c5b7c7150465d04940bae1967d8adbcdbfa63062",
+   "note": "\"just under 1 […]\": the line's \"under 1 m\" says less than the source, not more.",
+   "rests_on": [
+    "wp:Breeding/p2/s1"
+   ]
+  },
+  {
+   "bird": "Leipoa ocellata",
+   "fact": "mound-h",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "The mound usually rises above the ground: about 0.6 m",
+   "key_sha256": "0fe919b6c37561c8bb8e98fdf74890480c6d40832851c19d6bb076564334cee2",
+   "note": "\"which usually rises […]\": the line keeps both \"usually\" and \"about\".",
+   "rests_on": [
+    "wp:Breeding/p2/s2"
+   ]
+  },
+  {
+   "bird": "Leipoa ocellata",
+   "fact": "build1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In winter the male picks his spot, usually a small clearing among the mallee’s stunted trees. He rakes the sandy soil backwards with his feet to scrape a hollow.",
+   "key_sha256": "7be67707746e3e69fcdfbac1d0ceb40bb85433bae7b93fb25332a68de368e3e0",
+   "note": "\"In winter, the […].\" The line keeps \"usually\".",
+   "rests_on": [
+    "wp:Breeding/p2/s1"
+   ]
+  },
+  {
+   "bird": "Leipoa ocellata",
+   "fact": "build1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Late in winter and early in spring he begins to fill it: he scrapes bark, leaves and sticks into rows from up to 50 m around, and builds the mound.",
+   "key_sha256": "40ba6c6f38642b579b099e32b56b8883c46061f99010410c015bc9209ef1cdb1",
+   "note": "\"In late winter […].\"",
+   "rests_on": [
+    "wp:Breeding/p2/s2"
+   ]
+  },
+  {
+   "bird": "Leipoa ocellata",
+   "fact": "lead2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1865 book says it does not hatch its own eggs: they are laid in mounds of mixed sand and herbage, and left there for the heat of the mass to bring out the young.",
+   "key_sha256": "d26b6bbea744dc0198eeba8d898c8aa65aed66affc312d1dc4ac5aca6313230f",
+   "note": "Gould's Handbook, 1865, p. 155: \"its not hatching its own eggs ... deposited in mounds of mixed sand and herbage, and there left for the heating of the mass to develope the young.\"",
+   "rests_on": [
+    "nest1"
+   ]
+  },
+  {
+   "bird": "Leipoa ocellata",
+   "fact": "lead2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "A Mr. Schomburgk, the book adds, put one egg under a domestic hen. It hatched the next day, and the young bird appeared feathered and able to find its own food at once.",
+   "key_sha256": "10ee5dc175239fb61f1beb24e64fa7b4a09e9f061e80e6734f3968d69fd57445",
+   "note": "The wording matches \"an egg he took home and placed under a domestic hen was hatched the next day ... covered with feathers and capable of at once obtaining its own food.\" But the passage is from p. 166, while the account cited in lead2 is on p. 155, and the grounds do not show that this passage speaks of the Malleefowl.",
+   "rests_on": [
+    "food3"
+   ]
+  },
+  {
+   "bird": "Leipoa ocellata",
+   "fact": "size1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It is a stocky bird of Australia that lives on the ground, about as big as a domestic chicken. The chicken is a distant relative.",
+   "key_sha256": "ed7c4fd83eb33346a847163e939d079cbfee49c1d7f9e8e5f7f65072b1ee58ab",
+   "note": "\"a stocky ground […]).\"",
+   "rests_on": [
+    "wp:lead/p1/s1"
+   ]
+  },
+  {
+   "bird": "Leipoa ocellata",
+   "fact": "look1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1865 book calls it altogether more slender and elegant in form than the Wattled Talegallus. Unlike that bird, it has its head and neck thickly clothed with feathers.",
+   "key_sha256": "7082daf337e3174745ee6a7f3a68730e93df701dc252dbba56db18549031bfe4",
+   "note": "The 1865 Gould Handbook says 'altogether a more slender and elegantly formed bird than the Wattled Talegallus' and 'differs from that bird in having the head and neck thickly clothed with feathers'.",
+   "rests_on": [
+    "look1"
+   ]
+  },
+  {
+   "bird": "Leipoa ocellata",
+   "fact": "look1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "On its back and wings, the book says, each feather has three distinct bands near the tip: greyish white, brown and black. It calls the form of these marks “ocellate”.",
+   "key_sha256": "3ae4865375d16d9adff8196dab12298faa55d201a4af8502fa939bfc90181ba5",
+   "note": "The source says 'back and wings conspicuously marked with three distinct bands of greyish white, brown, and black near the tip of each feather, the marks assuming an ocellate form'.",
+   "rests_on": [
+    "look2"
+   ]
+  },
+  {
+   "bird": "Leipoa ocellata",
+   "fact": "look2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The female looks so nearly like the male, says the book, that it describes only one of them. She is somewhat smaller.",
+   "key_sha256": "41e8737130ac6b4ec8d16b078a09e37f08fce0e0cc6d2432a8156773cf9257da",
+   "note": "The book says she 'so nearly resembles the male in the colouring and general markings of her plumage, that a separate description is quite unnecessary' and is 'somewhat smaller in size'. The line leaves out that the likeness is in plumage, but adds nothing.",
+   "rests_on": [
+    "look3"
+   ]
+  },
+  {
+   "bird": "Leipoa ocellata",
+   "fact": "hab1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It lives in semi-arid mallee scrub, at the edges of southern Australia’s fairly fertile parts.",
+   "key_sha256": "81924acab8374f9b16350b73ab859a08c5eb354f7859b006c78570586cae7405",
+   "note": "The article says 'occupies semiarid mallee […]'.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s1"
+   ]
+  },
+  {
+   "bird": "Leipoa ocellata",
+   "fact": "hab2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "To the writer of an 1865 book it appeared better suited to plain, open country than to tangled brush.",
+   "key_sha256": "f2980b2909cc2b3677a706246d13354b9183f9cde1d0d7574f73c60fe8c69a95",
+   "note": "The book says it 'appears to be more peculiarly suited for a plain and open country than for the tangled brush'. The line keeps 'appeared'.",
+   "rests_on": [
+    "habitat2"
+   ]
+  },
+  {
+   "bird": "Leipoa ocellata",
+   "fact": "incub",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "Days until an egg hatches: about 50–100 days",
+   "key_sha256": "a78c0752acc08b6d175422ba34fe1adc50ab811d919c912c9aaebba0ae3a968c",
+   "note": "The sentence says 'between about 50 […]'. The line's 'about 50–100' loses 'almost', which marks 100 as an upper limit not quite reached.",
+   "rests_on": [
+    "wp:Breeding/p5/s4"
+   ]
+  },
+  {
+   "bird": "Leipoa ocellata",
+   "fact": "egg-share",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "A single egg, against the female’s weight: about 10%",
+   "key_sha256": "6d760659137371b7ba8af34535df540710e53eda6452e3f43a303aae622592d0",
+   "note": "The article says 'Each egg weighs […]'.",
+   "rests_on": [
+    "wp:Breeding/p5/s2"
+   ]
+  },
+  {
+   "bird": "Leipoa ocellata",
+   "fact": "season-share",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "A season’s eggs, commonly, against her weight: 250%",
+   "key_sha256": "31ecece49d156926a683b6fdf32ba6f557bbc6d2439fbea39020f17a7d47fcc7",
+   "note": "The article says 'over a season […]'. The line keeps 'commonly'.",
+   "rests_on": [
+    "wp:Breeding/p5/s2"
+   ]
+  },
+  {
+   "bird": "Leipoa ocellata",
+   "fact": "eggs1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The eggs are large, with thin shells. Mostly a clutch holds about 15, and usually they come about a week apart. The number varies greatly from bird to bird, and with the rain.",
+   "key_sha256": "51ae3b4614c50b3ca189c17fbe7e135e806cef556869334c525f45c138926d9f",
+   "note": "The grounds say 'large, thin-shelled […]' and 'Clutch size varies […]'.",
+   "rests_on": [
+    "wp:Breeding/p5/s1",
+    "wp:Breeding/p5/s3"
+   ]
+  },
+  {
+   "bird": "Leipoa ocellata",
+   "fact": "eggs1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Laying usually falls between September and February. It needs enough rain first, so that the litter starts to rot.",
+   "key_sha256": "5aef3554b51633631c5336bd0da1b443ee9551629cf9ef627f0ead3700a00597",
+   "note": "The article says 'usually lays between […]'.",
+   "rests_on": [
+    "wp:Breeding/p3/s3"
+   ]
+  },
+  {
+   "bird": "Leipoa ocellata",
+   "fact": "tend1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "After rain the male turns the material over and mixes it, to help it rot. If conditions allow, he digs a chamber for the eggs in August, as the southern winter ends; sometimes the female helps to dig.",
+   "key_sha256": "c2a614184f475b2b503196b7105123bb80e2021fc9df0b48d0507f75cfcaa7f2",
+   "note": "The grounds say 'turns and mixes […])' and 'The female sometimes assists'. The line keeps 'if conditions allow' and 'sometimes'.",
+   "rests_on": [
+    "wp:Breeding/p3/s1",
+    "wp:Breeding/p3/s2"
+   ]
+  },
+  {
+   "bird": "Leipoa ocellata",
+   "fact": "tend1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "He goes on looking after the nest mound. As summer draws near he works more soil into it, bit by bit, presumably to control the heat.",
+   "key_sha256": "34e80643589957b4eacc0518711a3a5b4074bb5d620d2f9028a16aa0215936d1",
+   "note": "The grounds say 'continues to maintain […])'. The line keeps the hedge 'presumably'.",
+   "rests_on": [
+    "wp:Breeding/p3/s4"
+   ]
+  },
+  {
+   "bird": "Leipoa ocellata",
+   "fact": "beh1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It is a shy and wary bird that keeps to itself. Usually it flies only to get away from danger, or up into a tree where it roosts.",
+   "key_sha256": "dbe03fdd9fe83682225452278419740111c768568fbc76605795daea5cd88cc7",
+   "note": "The grounds say 'shy, wary, solitary […]'. The line keeps 'usually'.",
+   "rests_on": [
+    "wp:Behaviour/p1/s1"
+   ]
+  },
+  {
+   "bird": "Leipoa ocellata",
+   "fact": "beh1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Though very active, it is seldom seen. Disturbed, it freezes and trusts its finely patterned feathers to hide it, or else slips quickly and silently into the undergrowth.",
+   "key_sha256": "ade17d6331a98ef657393821e99a36ded48ce0ade9532801b0d2fcc6ce22b735",
+   "note": "The grounds say 'Although very active […]'. The line leaves out only the clause about flying away, which is allowed.",
+   "rests_on": [
+    "wp:Behaviour/p1/s1"
+   ]
+  },
+  {
+   "bird": "Leipoa ocellata",
+   "fact": "beh2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A pair holds a territory, yet the two usually feed and roost apart.",
+   "key_sha256": "0179beff9b5ffb7cff9521ac21c87312a6c572d30f7561e249842b792e95c087",
+   "note": "The grounds say 'Pairs occupy a […]'. The line keeps 'usually'.",
+   "rests_on": [
+    "wp:Breeding/p1/s1"
+   ]
+  },
+  {
+   "bird": "Leipoa ocellata",
+   "fact": "beh2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Pairs are thought to stay together for life. The males keep close for nine months each year to defend the nests. At other times they can wander, and do not always come back to their old territory.",
+   "key_sha256": "94a90c4dc643b86459b7c01266bfa659394c3a3cb793089019647e4dc3859e05",
+   "note": "The grounds say 'thought to mate […]' and 'can wander at […]'. The line keeps the hedge 'thought to'.",
+   "rests_on": [
+    "wp:Breeding/p4/s2"
+   ]
+  },
+  {
+   "bird": "Leipoa ocellata",
+   "fact": "chick1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A hatchling breaks out of its egg with its strong feet. Then it lies on its back and scratches its way up to the surface.",
+   "key_sha256": "a666000010d462beb24dad77f2d3079197521951c5489975d2e80d025ca6223c",
+   "note": "The grounds say 'use their strong […]'.",
+   "rests_on": [
+    "wp:Breeding/p6/s1"
+   ]
+  },
+  {
+   "bird": "Leipoa ocellata",
+   "fact": "chick1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Each hard struggle lasts 5 to 10 minutes. After it the chick takes a rest of an hour or so, then begins again.",
+   "key_sha256": "187f67756fb790d41dcf06c1c94e988855cc78672dbb936988196216debe9306",
+   "note": "The grounds say 'struggling hard for […]'. The line keeps 'or so'.",
+   "rests_on": [
+    "wp:Breeding/p6/s1"
+   ]
+  },
+  {
+   "bird": "Leipoa ocellata",
+   "fact": "dig-h",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Hours to reach the surface: 2–15 hours",
+   "key_sha256": "7a6c99b4e0f754e94e273bf21e86976e8f60d36c7aedcb6e66b4f2175a92ec5b",
+   "note": "The grounds say 'Reaching the surface […]'. The number, unit, span and name all match.",
+   "rests_on": [
+    "wp:Breeding/p6/s2"
+   ]
+  },
+  {
+   "bird": "Leipoa ocellata",
+   "fact": "dig-cm",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Gained in one struggle: 3–15 cm",
+   "key_sha256": "704e78e441cbd29900e7614ea494269fe894711b6abdbb401ef034897494500d",
+   "note": "The grounds say 'struggling hard for […]... at a time'. 'At a time' means per struggle, so the name and the span match.",
+   "rests_on": [
+    "wp:Breeding/p6/s1"
+   ]
+  },
+  {
+   "bird": "Leipoa ocellata",
+   "fact": "which",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Western Australia and South Australia are each filled whole for the book’s words; its “Southern Australia” is read as the colony of South Australia. The rest of Australia is filled for a sentence of Wikipedia’s, which speaks only of the land’s south.",
+   "key_sha256": "c6ec34d924e8a1036960e121c695a950e625d7809a8f51ba0a85cfc47cd2fb6b",
+   "note": "The legend fills Western Australia and South Australia for the book's \"Western and Southern Australia\", and fills Australia for Wikipedia's \"southern Australia\". The line openly says it reads \"Southern Australia\" as the colony and that the sentence speaks only of the south, which matches the grounds.",
+   "rests_on": [
+    "range2",
+    "wp:Distribution_and_habitat/p1/s1"
+   ]
+  },
+  {
+   "bird": "Leipoa ocellata",
+   "fact": "rng1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It lives in the south of Australia. Today it is down to three populations there, each apart from the others.",
+   "key_sha256": "7177cbc281c8e0323df02862559e44f40cd7e441b54b2aa1d2f7fcee3453f75f",
+   "note": "The grounds say \"southern Australia, where […]\".",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s1"
+   ]
+  },
+  {
+   "bird": "Leipoa ocellata",
+   "fact": "rng1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "One is in the Murray–Murrumbidgee basin. One lies west of Spencer Gulf, on the Simpson Desert’s fringes. One is in Western Australia: the semi-arid fringe of its fertile south-west corner.",
+   "key_sha256": "7e40f8ead6ce55b4f9bb238963aed7b4ae0adc1a8a0ecd419e2edad7f56d95f3",
+   "note": "The three places match the grounds: \"the Murray–Murrumbidgee […]\".",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s1"
+   ]
+  },
+  {
+   "bird": "Leipoa ocellata",
+   "fact": "status-wp",
+   "kind": "say",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "Australia lists it as vulnerable too, under a national Act of 1999. Its status differs from state to state there, and has changed over time.",
+   "key_sha256": "2f1c626e4d0360a4d5e2a8a19ca324c410cc2f04d9303ddec3c8e260ebebb7f3",
+   "note": "\"Listed as vulnerable […] ... Act 1999\" and \"varied over time […]\" carry the rest of the line. \"Too\" implies a second listing as vulnerable, such as on the Red List, which these grounds do not state.",
+   "rests_on": [
+    "wp:Australia/p1/s1",
+    "wp:Australia/p1/s2"
+   ]
+  },
+  {
+   "bird": "Leipoa ocellata",
+   "fact": "con1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The introduced red fox preys on it, and that is one factor. The critical problems, though, are changed patterns of fire, and a habitat that is still being destroyed and broken up.",
+   "key_sha256": "dc582c04ec929e2e2bb9d467f09efe75f03871b0870594cee69d331d98d6ec25",
+   "note": "The grounds say \"Predation from the […]\".",
+   "rests_on": [
+    "wp:Conservation_status/p1/s2"
+   ]
+  },
+  {
+   "bird": "Leipoa ocellata",
+   "fact": "con2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Climate change has made droughts more frequent and more severe, and the bird is particularly at risk from them.",
+   "key_sha256": "f766b47895bf44e75cdf96946fdcb8e5d7e50958ffef3d1608c178fcd4984954",
+   "note": "The grounds say \"particularly vulnerable to […]\".",
+   "rests_on": [
+    "wp:Conservation_status/p1/s3"
+   ]
+  },
+  {
+   "bird": "Leipoa ocellata",
+   "fact": "con3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Huge stretches of Australia were its home before Europeans arrived.",
+   "key_sha256": "0404e12812e2282808137abafab3130bdf7211cf1a64409751dd5bef37b165a0",
+   "note": "The grounds say \"Before the arrival […]\".",
+   "rests_on": [
+    "wp:Conservation_status/p1/s4"
+   ]
+  },
+  {
+   "bird": "Leipoa ocellata",
+   "fact": "con3b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A centre meant for teaching people about the bird opened at Ongerup, Western Australia, in February 2007. It keeps a pair in a large aviary and collects reports of sightings.",
+   "key_sha256": "95c1f143a380adcfe9202ce90c3b5e0e4d9b01410ba1b954ccd762329eba1ff0",
+   "note": "Each part has a ground: \"located at Ongerup […]\", \"opened in February 2007\", \"focal point for education\", \"a large aviary […]\" and \"collects reported sightings\".",
+   "rests_on": [
+    "wp:Australian_Malleefowl_Centre/p1/s1",
+    "wp:Australian_Malleefowl_Centre/p1/s2",
+    "wp:Australian_Malleefowl_Centre/p1/s3",
+    "wp:Australian_Malleefowl_Centre/p1/s4"
+   ]
+  },
+  {
+   "bird": "Leipoa ocellata",
+   "fact": "ff1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A chick pops out of the nest material with its eyes and beak shut tight. At once it takes a deep breath and opens its eyes; then it freezes, for up to 20 minutes.",
+   "key_sha256": "186d9b7821277d40546f00b58d0456f253131f6040f14e2a51ef4ce5328aa39f",
+   "note": "The grounds say \"eyes and beaks […]\". \"Up to 20 minutes\" keeps that limit.",
+   "rests_on": [
+    "wp:Breeding/p6/s3"
+   ]
+  },
+  {
+   "bird": "Leipoa ocellata",
+   "fact": "ff1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Next it gets out of the hole quickly, staggers or rolls down to the foot of the mound, and within moments has vanished in the scrub.",
+   "key_sha256": "d8b052ef8371894385789e349aa80f332376371271b4b547b3125fa793dd307d",
+   "note": "The grounds say \"quickly emerges from […]\".",
+   "rests_on": [
+    "wp:Breeding/p7/s1"
+   ]
+  },
+  {
+   "bird": "Leipoa ocellata",
+   "fact": "ff2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Within a day a chick can fly strongly, though its tail feathers have not grown yet.",
+   "key_sha256": "298d6d460cd0912af9107c71dce1af3260c5cf44d6fdfb0098ba94ad55ddf458",
+   "note": "The line matches \"despite not having […]\".",
+   "rests_on": [
+    "wp:Breeding/p7/s2"
+   ]
+  },
+  {
+   "bird": "Leipoa ocellata",
+   "fact": "ff2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It runs reasonably well when an hour has passed. After two, it runs very fast and can flutter a short way.",
+   "key_sha256": "eef67afce6ae9317bec550650c7c522bfa47807bf18e10c8498abdf74df14d25",
+   "note": "\"Within an hour […]\" carries the line. \"When an hour has passed\" and \"after two\" are plainer wording and claim no more.",
+   "rests_on": [
+    "wp:Breeding/p7/s2"
+   ]
+  },
+  {
+   "bird": "Leipoa ocellata",
+   "fact": "ff3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In a letter that an 1865 book cites, a man named Gilbert states that the egg’s flavour is very similar to that of the Tortoise or Turtle.",
+   "key_sha256": "8946e2b67372bf28eaad74a469f2ea9d9d6140a8c7645c08fe124e2908bf13ce",
+   "note": "The 1865 Gould Handbook says \"In a subsequent letter Gilbert states that the flavour of the egg is very similar to that of the Tortoise or Turtle\". \"A man named Gilbert\" adds only a plain reading of the name; the grounds do not state his sex.",
+   "rests_on": [
+    "nest29"
+   ]
+  },
+  {
+   "bird": "Leipoa ocellata",
+   "fact": "ff3b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Mixed with tea, he adds, it is remarkably like the Hawk’s-bill Turtle’s in its peculiar roughness and earthy flavour.",
+   "key_sha256": "4cbc17c511c4ffa7991adfdbea56057777ebbe1926f810e330f6c36d8eba70ef",
+   "note": "The line matches \"when mixed with tea its similarity to the peculiar roughness and earthy flavour of that of the Hawk’s-bill Turtle is very remarkable\".",
+   "rests_on": [
+    "nest29"
+   ]
+  },
+  {
+   "bird": "Leipoa ocellata",
+   "fact": "nam1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "No other living bird belongs to its genus, Leipoa. A close relative, the giant malleefowl, is extinct.",
+   "key_sha256": "9bad3919852b010ebb45b3b985211094b4e7a473fe1c89395ef1a4b5923a0b27",
+   "note": "The line matches \"the only living […]\".",
+   "rests_on": [
+    "wp:lead/p1/s3"
+   ]
+  },
+  {
+   "bird": "Leipoa ocellata",
+   "fact": "nam2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1865 book heads its account “Ocellated Leipoa”, and gives “Native Pheasant” as the name the colonists of Western Australia had for it.",
+   "key_sha256": "159e14c038202c017e026dd19e2eb77c8f1122a5630aa2033fdc2559e7f8211e",
+   "note": "The 1865 book has \"LEIPOA OCELLATA, Gould. Ocellated Leipoa.\" and \"Native Pheasant, Colonists of Western Australia.\"",
+   "rests_on": [
+    "H:s",
+    "range1"
+   ]
+  },
+  {
+   "bird": "Leipoa ocellata",
+   "fact": "nam3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The same book gives two names used by Aborigines: Ngow in the lowland, and Ngow-oo in the mountain districts of Western Australia.",
+   "key_sha256": "a03f5b2815dc4e14a3775ba7c8a3f08ef4314eb25e1055d0effe31d3d6e20c8e",
+   "note": "The book has \"Ngow, Aborigines of the lowland; Ngow-oo, of the mountain districts of Western Australia\"; the line matches it.",
+   "rests_on": [
+    "habitat1"
+   ]
+  },
+  {
+   "bird": "Leipoa ocellata",
+   "fact": "nf-span",
+   "kind": "none",
+   "round": "601",
+   "verdict": "true",
+   "line": "Looked for, and not found: a wingspan. Read for it: Wikipedia, “Malleefowl”, the revision of 9 September 2026: no sentence, list, table or caption gives one. Wikidata, item Q901228, as it stood on 15 November 2026: no wingspan. Gould, 1865, vol. 2, pp. 155–166: the length of one wing (“wing 12”), no wingspan.",
+   "key_sha256": "7d79f75ce4e2cbafd85f733f268dc52ccd755024d6d0d40a168636ef40457b53",
+   "note": "No sentence, list, caption or box row of the article gives a wingspan. The Wikidata statements have no P2050. The book passages give only \"wing 12\". The page range 155–166 fits the passages but cannot be checked from the file."
+  },
+  {
+   "bird": "Leipoa ocellata",
+   "fact": "note-1",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "Western Australia and South Australia are filled from a book of 1865. Australia as a whole is filled for a sentence of Wikipedia’s, though it names only the land’s south, and there only the three populations of the lines below. The rest of the land is not taken out.",
+   "key_sha256": "9bfe13d9acf1bc9dd09c47ef105834e9c1a85a4696ff2e89fdd87dc870fc1b1b",
+   "note": "The map rule lists \"Lives: Western Australia, South Australia, Australia\". The sentence names only \"southern Australia\" and its \"three separate populations\", so the note describes the map correctly. The book's \"Western and Southern Australia\" is the stated source for the two states.",
+   "rests_on": [
+    "range2",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s1"
+   ]
+  },
+  {
+   "bird": "Leipoa ocellata",
+   "fact": "map-1",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Western Australia” (a state of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “Western and Southern Australia”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "72a5627eaa072a500190d92bddef4368fb7528dcca6965254de2b803b4aa6339",
+   "note": "\"The exploration of Western and Southern Australia has unfolded to us\" this bird, and the book also names \"Colonists of Western Australia\". \"Western Australia\" is the name of the area, and the bird is said to be found there. The book likely means only part of the state, which the rule allows.",
+   "rests_on": [
+    "range2"
+   ]
+  },
+  {
+   "bird": "Leipoa ocellata",
+   "fact": "map-2",
+   "kind": "map",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "On the map the area “South Australia” (a state of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “Western and Southern Australia”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "473b0f549b9ecf873d0b0437e68f2e758b0b15032c7013ab0e6a162f1ebf24ba",
+   "note": "The book says only that \"the exploration of Western and Southern Australia has unfolded\" the bird. \"Southern Australia\" may mean the south of the continent rather than the colony of South Australia, and the words say where it was discovered more than that it is found there.",
+   "rests_on": [
+    "range2"
+   ]
+  },
+  {
+   "bird": "Leipoa ocellata",
+   "fact": "map-3",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Australia” is filled and listed under “Lives”, for these words of Wikipedia’s: “southern Australia”. The page fills it by this clause of its rule: the sentence names a part of the land; a part fills the land whole, as a book’s part does.",
+   "key_sha256": "cbd38f10d9ebd89e91bf087acb1cd35f6a5e792c7f25ee0b8ed8a01479c36d90",
+   "note": "\"It occupies semiarid […] ... of southern Australia\" names a part of Australia where the bird lives. By the page's stated clause, a part fills the whole land.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s1"
+   ]
+  },
+  {
+   "bird": "Leipoa ocellata",
+   "fact": "status-read-1",
+   "kind": "status",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wikidata gives this bird the Red List status “vulnerable” (from the Red List’s edition of 2021). The sentence of Wikipedia’s given as the ground states no other Red List status of the bird, and no newer year for its Red List status: the page need not show it beside Wikidata’s.",
+   "key_sha256": "9bef125926b8dfe7645b5bad386e905f29431acef82ba0c0e1a1d68962cdaa73",
+   "note": "\"Considered to be threatened\" states no Red List category and no year, so it gives no status other than vulnerable.",
+   "rests_on": [
+    "wp:Conservation_status/p1/s1"
+   ]
+  },
+  {
+   "bird": "Leipoa ocellata",
+   "fact": "status-read-2",
+   "kind": "status",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wikidata gives this bird the Red List status “vulnerable” (from the Red List’s edition of 2021). The sentence of Wikipedia’s given as the ground states no other Red List status of the bird, and no newer year for its Red List status: the page need not show it beside Wikidata’s.",
+   "key_sha256": "e0707b71bd1292f8030229391db7e487cc3d659396c5ed055fc2afe7dd257502",
+   "note": "\"Classified as vulnerable […] ... IUCN Red List\" agrees with Wikidata's status and gives no newer year.",
+   "rests_on": [
+    "wp:International/p1/s1"
+   ]
+  },
+  {
+   "bird": "Leipoa ocellata",
+   "fact": "label-1",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "The mound that hatches the eggs",
+   "key_sha256": "84d266c13311e4b13aca6e219c76e7d807730c30783eae05dfe3d29e1d56e0ad",
+   "note": "The book says the eggs are \"deposited in mounds ... there left for the heating of the mass to develope the young\", and the article describes the males' nesting mounds. The title claims no more than this.",
+   "rests_on": [
+    "wp:lead/p1/s2",
+    "wp:Breeding/p8/s1",
+    "wp:Breeding/p2/s1",
+    "wp:Breeding/p2/s1",
+    "wp:Breeding/p2/s2",
+    "wp:Breeding/p2/s1",
+    "wp:Breeding/p2/s2",
+    "nest1",
+    "food3"
+   ]
+  },
+  {
+   "bird": "Leipoa ocellata",
+   "fact": "label-2",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "How long",
+   "key_sha256": "8229810ee9815cf1730e3e61444fbf40c1796af2cb469326fc55ac8bbf579948",
+   "note": "The figure stands for \"Total length 24 inches\", which is a length; 61.0 cm matches 24 inches.",
+   "rests_on": [
+    "number1"
+   ]
+  },
+  {
+   "bird": "Leipoa ocellata",
+   "fact": "label-3",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "From an 1865 book.",
+   "key_sha256": "82e4621d490f06d4842b98a31feb4c422bdfc89424785fe7b6dec4a828e3b347",
+   "note": "The ground is Gould's Handbook to the Birds of Australia, vol. 2, 1865, a book of that year.",
+   "rests_on": [
+    "number1"
+   ]
+  },
+  {
+   "bird": "Leipoa ocellata",
+   "fact": "label-4",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "A grown female weighs",
+   "key_sha256": "d7186247be8ea16d744d4a6d76332236b162b4972d037087183a251cf64e94fc",
+   "note": "Wikidata gives \"mass: 1.8 kilogram; sex or gender: female organism; role: adult weight\", which is what the label says.",
+   "rests_on": [
+    "wd:P2067:3"
+   ]
+  },
+  {
+   "bird": "Leipoa ocellata",
+   "fact": "label-5",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wikidata’s figure.",
+   "key_sha256": "8033b98dab62831706d87fb5c8fda2e74fcf89fa5d5722da28a2e604b3fa03ee",
+   "note": "The 1.8 kg figure comes from Wikidata's item Q901228.",
+   "rests_on": [
+    "wd:P2067:3"
+   ]
+  },
+  {
+   "bird": "Leipoa ocellata",
+   "fact": "label-6",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "At birth, by Wikidata:",
+   "key_sha256": "60d9e93d03e00224a1febb0418665637f52fab787eb60dc70f9068f8ad4446e0",
+   "note": "Wikidata gives \"mass: 175 gram; role: birth weight\", so \"At birth, by Wikidata\" fits.",
+   "rests_on": [
+    "wd:P2067:2"
+   ]
+  },
+  {
+   "bird": "Leipoa ocellata",
+   "fact": "label-7",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Size and look",
+   "key_sha256": "614d7b4caf0233afd21f9198667530f12470b390634dc9374450a1979d1af923",
+   "note": "The title stands over the size (\"about the size […]\", total length, weights) and over Gould's description of form, plumage and the sexes. It claims nothing beyond what stands under it.",
+   "rests_on": [
+    "wp:lead/p1/s1",
+    "number1",
+    "wd:P2067:3",
+    "wd:P2067:2",
+    "look1",
+    "look2",
+    "look3"
+   ]
+  },
+  {
+   "bird": "Leipoa ocellata",
+   "fact": "label-8",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Eggs in a clutch",
+   "key_sha256": "6335cca49cab0f56fe0d30897b652b2c6def8267841547b2d75e2a34e6cdd3b2",
+   "note": "\"The female lays […]\" carries the name \"Eggs in a clutch\" over the figure.",
+   "rests_on": [
+    "wp:Breeding/p5/s1"
+   ]
+  },
+  {
+   "bird": "Leipoa ocellata",
+   "fact": "label-9",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "It depends on the temperature.",
+   "key_sha256": "e66c385e6e9609c6c031bc0c5ca07a46e0a6037e56f5a4fc4ec80bc784a524c4",
+   "note": "\"Incubation time depends […]\" carries the line under the figure for days until hatching.",
+   "rests_on": [
+    "wp:Breeding/p5/s4"
+   ]
+  },
+  {
+   "bird": "Leipoa ocellata",
+   "fact": "label-10",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the game card, the nest is:",
+   "key_sha256": "19f3a8ba3a7a2b020a456259400214430df6aa798abd50db80fc9d96e3c66471",
+   "note": "\"The game card: nest: ground\" is exactly what the lead-in introduces.",
+   "rests_on": [
+    "card:nest"
+   ]
+  },
+  {
+   "bird": "Leipoa ocellata",
+   "fact": "lead2b",
+   "kind": "say",
+   "round": "602",
+   "verdict": "true",
+   "line": "The same book cites a Mr. Schomburgk, who wrote about this bird. He put one egg under a domestic hen: it hatched the next day, and the young bird appeared feathered and able to find its own food at once.",
+   "key_sha256": "7a2095145f8628474df2d343c71b42776cc5373ccc6e16e8f62d507278cd728a",
+   "note": "Gould (1865) says Schomburgk sent 'a communication from him respecting this bird' and that 'an egg he took home and placed under a domestic hen was hatched the next day, and the young bird appeared covered with feathers and capable of at once obtaining its own food'. The line keeps all of this.",
+   "rests_on": [
+    "size15",
+    "food3"
+   ]
+  },
+  {
+   "bird": "Leipoa ocellata",
+   "fact": "which",
+   "kind": "say",
+   "round": "602",
+   "verdict": "true",
+   "line": "Western Australia is filled whole for the book’s words. Its “Southern Australia” may mean the colony of South Australia or the south of the land, and has no fill of its own. The whole of Australia is filled for a sentence of Wikipedia’s, which speaks only of the land’s south.",
+   "key_sha256": "f9053c73b3e4c94540f504d3dd290ee637872cbc26ee484a5d521c51f9733871",
+   "note": "The legend and map grounds show Western Australia filled for the book's 'Western and Southern Australia', 'Southern Australia' named but not drawn, and Australia filled for Wikipedia's 'southern Australia'. The line describes this correctly, and its 'may mean' keeps the doubt over the book's name.",
+   "rests_on": [
+    "range2",
+    "wp:Distribution_and_habitat/p1/s1"
+   ]
+  },
+  {
+   "bird": "Leipoa ocellata",
+   "fact": "status-wp",
+   "kind": "say",
+   "round": "602",
+   "verdict": "true",
+   "line": "Australia lists it as vulnerable, under a national Act of 1999. Its status differs from state to state there, and has changed over time.",
+   "key_sha256": "f557594f9dc116e3fa974d1504d613cef20ae27dfb3ab096b3010c51e92aee5c",
+   "note": "'listed as vulnerable […]' and 'has varied over […]'. 'National Act of 1999' is a plain rewording.",
+   "rests_on": [
+    "wp:Australia/p1/s1",
+    "wp:Australia/p1/s2"
+   ]
+  },
+  {
+   "bird": "Leipoa ocellata",
+   "fact": "note-1",
+   "kind": "note",
+   "round": "602",
+   "verdict": "true",
+   "line": "The book names “Southern Australia”, and the map does not draw it: a name that no area of the map’s set has; it may mean the colony of South Australia or the south of the land, and the book’s words do not say which.",
+   "key_sha256": "4fb15a7dda54682bef8f06d518530f8e7923920975853896a8d6f9754ffe3173",
+   "note": "The map ground says 'Named in the book, not drawn: Southern Australia'. The book's words 'Western and Southern Australia' do not say which land is meant, and the note says so with 'may mean'.",
+   "rests_on": [
+    "range2"
+   ]
+  },
+  {
+   "bird": "Leipoa ocellata",
+   "fact": "note-2",
+   "kind": "note",
+   "round": "602",
+   "verdict": "true",
+   "line": "Western Australia is filled from a book of 1865. Australia as a whole is filled for a sentence of Wikipedia’s, though it names only the land’s south, and there only the three populations of the lines below. The rest of the land is not taken out.",
+   "key_sha256": "782617ef29fa5d7cbafb2a83dd4949c23a1d3effc03fc1c230041df2c8cde651",
+   "note": "The map ground gives 'Lives: Western Australia, Australia', from Gould (1865) and from Wikipedia's 'southern Australia ... reduced to three […] note truly says the sentence names only the south and its three populations, while the whole land is filled.",
+   "rests_on": [
+    "range2",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s1"
+   ]
+  },
+  {
+   "bird": "Leipoa ocellata",
+   "fact": "label-1",
+   "kind": "label",
+   "round": "602",
+   "verdict": "true",
+   "line": "The mound that hatches the eggs",
+   "key_sha256": "2bd9090140e73ad4c4ebcf80b7c47649334bf69427bd528fd84f6cb663a1e9a7",
+   "note": "Gould: eggs 'deposited in mounds of mixed sand and herbage, and there left for the heating of the mass to develope the young'. Wikipedia: the bird 'is notable for […]'. The title fits what stands under it.",
+   "rests_on": [
+    "wp:lead/p1/s2",
+    "wp:Breeding/p8/s1",
+    "wp:Breeding/p2/s1",
+    "wp:Breeding/p2/s1",
+    "wp:Breeding/p2/s2",
+    "wp:Breeding/p2/s1",
+    "wp:Breeding/p2/s2",
+    "nest1",
+    "size15",
+    "food3"
+   ]
+  },
+  {
+   "bird": "Leipoa ocellata",
+   "fact": "label-9",
+   "kind": "label",
+   "round": "602",
+   "verdict": "true",
+   "line": "Days until an egg hatches",
+   "key_sha256": "2f2bb7ee7e8a26a8ef586a89db7e57d26d77c1559fc78ac73f59eddb1b019452",
+   "note": "'Incubation time ... can be between […]'. 'Days until an egg hatches' is a plain name for incubation time.",
+   "rests_on": [
+    "wp:Breeding/p5/s4"
+   ]
+  },
+  {
+   "bird": "Leipoa ocellata",
+   "fact": "label-10",
+   "kind": "label",
+   "round": "602",
+   "verdict": "true",
+   "line": "It depends on the temperature.",
+   "key_sha256": "96c901339fa084b0a2e050b0cec582c0b587ea0371a1416e680e788332741afe",
+   "note": "'Incubation time depends […]'.",
+   "rests_on": [
+    "wp:Breeding/p5/s4"
+   ]
+  },
+  {
+   "bird": "Leipoa ocellata",
+   "fact": "which",
+   "kind": "say",
+   "round": "625",
+   "verdict": "true",
+   "line": "Western Australia is filled whole for the book’s words. Its “Southern Australia” may mean the colony of South Australia or the south of the land, and has no fill of its own.",
+   "key_sha256": "f962e7e1af34385e639bd937e640ca4a5ea2a4819b0f29479e9659f28033855c",
+   "note": "Gould's words \"the exploration of Western and Southern Australia has unfolded to us\" name Western Australia, and the map's own words show only Western Australia filled, with \"Southern Australia\" named but not drawn. That the book may mean only part of Western Australia is no fault under the rule, and the line's two readings of \"Southern Australia\" claim nothing beyond the words.",
+   "rests_on": [
+    "range2"
+   ]
+  },
+  {
+   "bird": "Leipoa ocellata",
+   "fact": "note-2",
+   "kind": "note",
+   "round": "625",
+   "verdict": "doubt",
+   "line": "Western Australia is filled from a book of 1865. Australia is not filled as a whole: the first line below places the bird in the land’s south and there in three populations, and of those places the map has an area only for Western Australia. So the map shows less land than the line gives the bird.",
+   "key_sha256": "bf7ca896fcc8c712b6eaea3a2f948e6175953cb28c746ec4d576f26f99cc8cd4",
+   "note": "The 1865 source, the south of Australia and the \"three separate populations\" match the grounds. But the grounds do not show whether the map's set lacks areas for the Murray–Murrumbidgee basin or \"west of Spencer Gulf\". The map fills all of Western Australia (12° S to 36° S) where the sentence gives only \"the semiarid fringe […]\", so \"the map shows less land than the line gives the bird\" is not plainly carried.",
+   "rests_on": [
+    "range2",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s1"
+   ]
+  },
+  {
+   "bird": "Leipoa ocellata",
+   "fact": "note-2",
+   "kind": "note",
+   "round": "626",
+   "verdict": "true",
+   "line": "Western Australia is filled whole, from a book of 1865. Australia is not filled as a whole, though the first line below places the bird in the land’s south. Of the three populations named there, only the one in Western Australia lies in a filled area: the Murray–Murrumbidgee basin and the country west of Spencer Gulf are not marked.",
+   "key_sha256": "253a8d0d042a7192df7e63a2f8ae0f7dda35e78bc97461c305e2bf2f80dc802f",
+   "note": "The map gives 'Lives: Western Australia' and 'Named in the book, not drawn: Southern Australia', citing Gould's 1865 Handbook ('exploration of Western and Southern Australia'), so Western Australia is filled and Australia as a whole is not. The sentence names Western Australia only for the third population ('the semiarid fringe […]'), so leaving the Murray–Murrumbidgee basin and the country west of Spencer Gulf unmarked fits the grounds.",
+   "rests_on": [
+    "range2",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s1"
+   ]
+  }
+ ]
+}

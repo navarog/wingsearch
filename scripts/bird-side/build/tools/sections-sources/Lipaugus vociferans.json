@@ -1,0 +1,26 @@
+{
+ "bird": "Lipaugus vociferans",
+ "files": {
+  "sections/wikipedia/Screaming_piha.html": {
+   "url": "https://en.wikipedia.org/wiki/Screaming_piha",
+   "fetched": "2026-12-07T12:58:09Z",
+   "bytes": 164066,
+   "sha256": "2562b3fad63b90cead2a75e0426e0871684f57be36f489b46116fd4302145801",
+   "licence": "CC BY-SA 4.0"
+  },
+  "sections/wikidata/Q1067401.json": {
+   "url": "https://www.wikidata.org/wiki/Special:EntityData/Q1067401.json",
+   "fetched": "2026-12-05T05:35:22Z",
+   "bytes": 120655,
+   "sha256": "477d7b2821ca99695b352b9f2ff755739a5e41193c6b39e6f7f0e2e780e8a9f2",
+   "licence": "CC0 1.0"
+  },
+  "sections/wikidata/Q1067401.html": {
+   "url": "https://www.wikidata.org/wiki/Q1067401",
+   "fetched": "2026-12-07T12:58:24Z",
+   "bytes": 432066,
+   "sha256": "ea48142fc37bfd144611658ecd619f90d430a478645e0a9e15e7f1abdcd6b322",
+   "licence": "CC0 1.0"
+  }
+ }
+}

@@ -1,0 +1,26 @@
+{
+ "bird": "Baeolophus ridgwayi",
+ "files": {
+  "sections/wikipedia/Juniper_titmouse.html": {
+   "url": "https://en.wikipedia.org/wiki/Juniper_titmouse",
+   "fetched": "2026-12-07T14:18:14Z",
+   "bytes": 116341,
+   "sha256": "34ecc75a66dabf2993b1412e7a295bd06f8c390cb88f3740a67cecf698ad01d1",
+   "licence": "CC BY-SA 4.0"
+  },
+  "sections/wikidata/Q2224815.json": {
+   "url": "https://www.wikidata.org/wiki/Special:EntityData/Q2224815.json",
+   "fetched": "2026-12-05T02:42:56Z",
+   "bytes": 118374,
+   "sha256": "647e9481f820a624372c87a1240058961f76080dee1cd04c59896a08292af867",
+   "licence": "CC0 1.0"
+  },
+  "sections/wikidata/Q2224815.html": {
+   "url": "https://www.wikidata.org/wiki/Q2224815",
+   "fetched": "2026-12-07T14:18:19Z",
+   "bytes": 433079,
+   "sha256": "a124908b3b16fff7219514e4922d7e4709967ee5da8448c6a90e9a34d9004642",
+   "licence": "CC0 1.0"
+  }
+ }
+}

@@ -1,0 +1,818 @@
+{
+ "bird": "Aratinga solstitialis",
+ "slug": "sun-parakeet",
+ "name": "Sun Parakeet",
+ "sources": {
+  "wikipedia": "Sun_conure",
+  "wikidata": "Q225039"
+ },
+ "why": [
+  "The bird is named for its colour: the species word of its scientific name stands for sunny, for the golden feathers. So the lead is the colour, with the meaning of the name and the green of the young beside it.",
+  "It has no book and no picture: the page rests on the article, the item’s status and the card’s nest. The map is filled for one sentence that names four lands. Where the article gives numbers the page draws them: the weeks of the young, and the birds left in the wild against those sent abroad as pets, which is the heart of Conservation."
+ ],
+ "parts": [
+  {
+   "part": "lead",
+   "title": "The sunny parrot",
+   "tiles": [
+    {
+     "line": {
+      "id": "lead1",
+      "say": "Grown birds of this medium-sized parrot are mostly golden yellow. The belly and the face are orange, and there is red round the ears.",
+      "on": [
+       "wp:lead/p1/s1",
+       "wp:lead/p1/s2",
+       "wp:Description/p1/s4"
+      ]
+     },
+     "big": true
+    },
+    {
+     "line": {
+      "id": "lead2",
+      "say": "The word solstitialis in its scientific name comes from Latin. It means “of the summer solstice”, so “sunny”, and points to the golden feathers.",
+      "on": [
+       "wp:Taxonomy/p1/s3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "lead3",
+      "say": "Young birds are mostly green. The yellow, orange and reddish colours on head, back and belly come only when the bird is grown.",
+      "on": [
+       "wp:Description/p2/s1",
+       "wp:Description/p2/s2"
+      ]
+     },
+     "more": {
+      "id": "lead3b",
+      "say": "Wings and tail are green with blue tips, and the beak is black.",
+      "on": [
+       "wp:lead/p1/s2"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "size",
+   "title": "Size, look and lifespan",
+   "tiles": [
+    {
+     "figs": [
+      {
+       "kicker": "How long, on average",
+       "stat": {
+        "id": "len",
+        "fig": "30",
+        "unit": "cm",
+        "as": "around 30 cm",
+        "on": [
+         "wp:Description/p1/s1"
+        ],
+        "q": "about"
+       }
+      },
+      {
+       "kicker": "How heavy, on average",
+       "stat": {
+        "id": "weight",
+        "fig": "110",
+        "unit": "g",
+        "as": "around 110 g",
+        "on": [
+         "wp:Description/p1/s1"
+        ],
+        "q": "about"
+       }
+      }
+     ]
+    },
+    {
+     "line": {
+      "id": "look1",
+      "say": "The grown male and the grown female look alike.",
+      "on": [
+       "wp:lead/p1/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "look2",
+      "say": "Its legs are grey, and so is the bare ring round each eye; in captivity that ring often fades to white.",
+      "on": [
+       "wp:Description/p1/s9"
+      ]
+     }
+    },
+    {
+     "figs": [
+      {
+       "kicker": "Lifespans in captivity",
+       "stat": {
+        "id": "life-cap",
+        "fig": "15–30",
+        "unit": "years",
+        "as": "15 to 30 years",
+        "on": [
+         "wp:Aviculture/p1/s13"
+        ]
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "part": "habitat",
+   "tiles": [
+    {
+     "line": {
+      "id": "hab1",
+      "say": "It is found mostly in tropical places. What exactly it needs from its surroundings is still rather poorly known.",
+      "on": [
+       "wp:Distribution_and_habitat/p2/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "hab2",
+      "say": "Many reports place it in dry savanna woodland and coastal forest. But recent sightings suggest it mainly keeps to the edge of humid forest in foothills of the Guiana Shield, below 1,200 m.",
+      "on": [
+       "wp:Distribution_and_habitat/p2/s2"
+      ]
+     },
+     "more": {
+      "id": "hab2b",
+      "say": "Going by recent sightings, it crosses more open savannah only on its way from one patch of forest to the next.",
+      "on": [
+       "wp:Distribution_and_habitat/p2/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "hab3",
+      "say": "Palm groves and trees in fruit are where it usually lives.",
+      "on": [
+       "wp:Distribution_and_habitat/p2/s4"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "food",
+   "tiles": [
+    {
+     "tiles": [
+      {
+       "icon": "delapouite/cherry",
+       "word": {
+        "id": "eat1",
+        "wpw": "wp:Diet/p1/s1",
+        "from": "fruits"
+       }
+      },
+      {
+       "icon": "delapouite/raspberry",
+       "word": {
+        "id": "eat2",
+        "wpw": "wp:Diet/p1/s1",
+        "from": "berries"
+       }
+      },
+      {
+       "icon": "delapouite/grain",
+       "word": {
+        "id": "eat3",
+        "wpw": "wp:Diet/p1/s1",
+        "from": "seeds"
+       }
+      },
+      {
+       "icon": "delapouite/flying-beetle",
+       "word": {
+        "id": "eat4",
+        "wpw": "wp:Diet/p1/s1",
+        "from": "insects"
+       }
+      }
+     ],
+     "tiles_note": "A cherry stands for “fruits”, a beetle for “insects”."
+    },
+    {
+     "line": {
+      "id": "food1",
+      "say": "In the wild it mainly eats fruits and berries, seeds and nuts, flowers and blossoms, and insects too.",
+      "on": [
+       "wp:Diet/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "food2",
+      "say": "It eats the seeds of fruits and of berries, whether they are ripe or only half-ripe.",
+      "on": [
+       "wp:Diet/p1/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "food3",
+      "say": "At times it forages in farm crops, and it may then be seen as a pest.",
+      "on": [
+       "wp:Diet/p1/s5"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "nesting",
+   "tiles": [
+    {
+     "figs": [
+      {
+       "kicker": "Eggs in a clutch, typically",
+       "stat": {
+        "id": "clutch",
+        "fig": "3–4",
+        "unit": "eggs",
+        "as": "three or four white eggs",
+        "on": [
+         "wp:Reproduction/p1/s8"
+        ]
+       }
+      },
+      {
+       "kicker": "Days the female sits on the eggs",
+       "stat": {
+        "id": "incub",
+        "fig": "23–27",
+        "unit": "days",
+        "as": "23 to 27 days",
+        "on": [
+         "wp:Reproduction/p1/s10"
+        ]
+       }
+      }
+     ]
+    },
+    {
+     "line": {
+      "id": "nest1",
+      "say": "Known places for a nest are trees, and hollows in Mauritia flexuosa palms. The bird is reported to roost in tree holes too.",
+      "on": [
+       "wp:Reproduction/p1/s5",
+       "wp:Behavior/p1/s9"
+      ]
+     },
+     "more": {
+      "id": "nest1b",
+      "say": "Only the female sits on the eggs, leaving the nest just briefly to feed. The male guards it fiercely against possible predators.",
+      "on": [
+       "wp:Reproduction/p1/s10",
+       "wp:Reproduction/p1/s11"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "eggs1",
+      "say": "The eggs are white. Two to three days may pass between one and the next.",
+      "on": [
+       "wp:Reproduction/p1/s8"
+      ]
+     },
+     "more": {
+      "id": "eggs1b",
+      "say": "Chicks hatch blind, naked and helpless; both parents feed them. Only after 10 days do the eyes begin to open and the feather quills come through.",
+      "on": [
+       "wp:Reproduction/p1/s13",
+       "wp:Reproduction/p1/s15",
+       "wp:Reproduction/p1/s14"
+      ]
+     }
+    },
+    {
+     "ruler": {
+      "rows": [
+       {
+        "label": "Young need their parents",
+        "stat": {
+         "id": "dep",
+         "fig": "7–8",
+         "unit": "weeks",
+         "as": "7 to 8 weeks",
+         "on": [
+          "wp:Reproduction/p1/s16"
+         ]
+        }
+       },
+       {
+        "label": "Independent only after",
+        "other": true,
+        "stat": {
+         "id": "indep",
+         "fig": "9–10",
+         "unit": "weeks",
+         "as": "9 to 10 weeks",
+         "on": [
+          "wp:Reproduction/p1/s16"
+         ]
+        }
+       }
+      ]
+     }
+    },
+    {
+     "card": {
+      "id": "card-nest",
+      "card": "nest"
+     },
+     "label": "On the game card, the nest is:"
+    }
+   ]
+  },
+  {
+   "part": "behaviour",
+   "title": "Behaviour and voice",
+   "tiles": [
+    {
+     "figs": [
+      {
+       "kicker": "Birds in a typical flock",
+       "stat": {
+        "id": "flock",
+        "fig": "15–30",
+        "unit": "birds",
+        "as": "15 to 30 individuals",
+        "on": [
+         "wp:Behavior/p1/s1"
+        ]
+       }
+      }
+     ]
+    },
+    {
+     "line": {
+      "id": "beh1",
+      "say": "It is very social and rarely leaves its flock. A bird that gets cut off squawks and screams in a high voice that can reach hundreds of yards, to call to the others and get back.",
+      "on": [
+       "wp:Behavior/p1/s1",
+       "wp:Behavior/p1/s2"
+      ]
+     },
+     "more": {
+      "id": "beh1b",
+      "say": "Its squawks and screams are noted as very loud for a rather small bird: over 120 decibels have been recorded.",
+      "on": [
+       "wp:Aviculture/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "beh2",
+      "say": "A flock is fairly quiet while it eats. On the wing it is known to be loud and very vocal.",
+      "on": [
+       "wp:Behavior/p1/s3"
+      ]
+     },
+     "more": {
+      "id": "beh2b",
+      "say": "It flies fast and straight, and can cover many miles in one day.",
+      "on": [
+       "wp:Behavior/p1/s4"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "beh3",
+      "say": "All through the hours of daylight, the birds of a flock rest, preen, bathe and feed each other.",
+      "on": [
+       "wp:Behavior/p1/s6"
+      ]
+     },
+     "more": {
+      "id": "beh3b",
+      "say": "It climbs about in trees with its beak as an extra hold, and can use its feet like hands to hold things, look them over or eat them.",
+      "on": [
+       "wp:Behavior/p1/s7",
+       "wp:Behavior/p1/s8"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "range",
+   "map_wikipedia": [
+    {
+     "area": "BR-RR",
+     "kind": "lives",
+     "rule": "named",
+     "word": {
+      "id": "mapw1",
+      "wpw": "wp:Distribution_and_habitat/p1/s1",
+      "from": "Roraima"
+     }
+    },
+    {
+     "area": "GUY",
+     "kind": "lives",
+     "rule": "part",
+     "word": {
+      "id": "mapw2",
+      "wpw": "wp:Distribution_and_habitat/p1/s1",
+      "from": "southern Guyana"
+     }
+    },
+    {
+     "area": "SUR",
+     "kind": "lives",
+     "rule": "part",
+     "word": {
+      "id": "mapw3",
+      "wpw": "wp:Distribution_and_habitat/p1/s1",
+      "from": "extreme southern Suriname"
+     }
+    },
+    {
+     "area": "su-GUF",
+     "kind": "lives",
+     "rule": "part",
+     "word": {
+      "id": "mapw4",
+      "wpw": "wp:Distribution_and_habitat/p1/s1",
+      "from": "southern French Guiana"
+     }
+    }
+   ],
+   "which": {
+    "id": "which",
+    "say": "Guyana, Suriname and French Guiana are each filled whole, though the sentence names only the south of Guyana and of French Guiana, and the extreme south of Suriname. Roraima is the one state of Brazil that is filled.",
+    "on": [
+     "wp:Distribution_and_habitat/p1/s1"
+    ]
+   },
+   "map_note": {
+    "text": "Filled only for one sentence of Wikipedia’s, the one the first line below rests on. The coast of French Guiana is filled with the rest of that land, though the bird is only a vagrant there. Venezuela is left plain: it is unclear whether the bird lives there.",
+    "of": [
+     "mapw1",
+     "mapw2",
+     "mapw3",
+     "mapw4",
+     "rng1",
+     "rng2",
+     "rng3b"
+    ]
+   },
+   "tiles": [
+    {
+     "line": {
+      "id": "rng1",
+      "say": "Its home is a rather small region in the north-east of South America: Roraima, a state in the north of Brazil, the south of Guyana, the far south of Suriname and the south of French Guiana.",
+      "on": [
+       "wp:Distribution_and_habitat/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "rng2",
+      "say": "Whether it lives in Venezuela is unclear, though recent sightings are reported from that country’s south-east, close to Santa Elena de Uairén.",
+      "on": [
+       "wp:Distribution_and_habitat/p1/s3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "rng3",
+      "say": "In Brazil, the birds that live beside the river Amazon are known today to be sulphur-breasted parakeets, not this species.",
+      "on": [
+       "wp:Distribution_and_habitat/p1/s5"
+      ]
+     },
+     "more": {
+      "id": "rng3b",
+      "say": "On the coast of French Guiana it turns up as a vagrant.",
+      "on": [
+       "wp:Distribution_and_habitat/p1/s2"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "conservation",
+   "tiles": [
+    {
+     "status": {
+      "id": "status",
+      "wd": "P141"
+     }
+    },
+    {
+     "ruler": {
+      "rows": [
+       {
+        "label": "Left in the wild, estimate of 2021",
+        "stat": {
+         "id": "wild",
+         "fig": "2,500",
+         "unit": "birds",
+         "as": "less than 2,500 individuals",
+         "on": [
+          "wp:Status/p1/s3"
+         ],
+         "q": "under"
+        }
+       },
+       {
+        "label": "Sent to Singapore alone as pets, 2005–2006 (an estimate)",
+        "other": true,
+        "stat": {
+         "id": "sing",
+         "fig": "20,000",
+         "unit": "birds",
+         "as": "more than 20,000 individuals",
+         "on": [
+          "wp:Status/p1/s2"
+         ],
+         "q": "over"
+        }
+       }
+      ],
+      "note": "Both numbers are estimates."
+     }
+    },
+    {
+     "line": {
+      "id": "con1",
+      "say": "Its numbers have fallen fast, because far too many birds were caught for the pet trade. Loss of habitat threatens it too, and so does trapping for its feathers.",
+      "on": [
+       "wp:Status/p1/s1",
+       "wp:lead/p1/s7"
+      ]
+     },
+     "more": {
+      "id": "con1b",
+      "say": "Poaching of wild birds remains a serious threat, although the species is now bred regularly in captivity.",
+      "on": [
+       "wp:Status/p2/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "con2",
+      "say": "Across its range in Roraima it has declined by 50 to 79% in the last two decades. The small population left in Guyana shows signs of recovery, thanks to intense conservation work.",
+      "on": [
+       "wp:Status/p2/s1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "fun",
+   "facts": [
+    {
+     "head": {
+      "id": "ff1",
+      "say": "More of these birds now live with people, in their homes, than fly free in the wild.",
+      "on": [
+       "wp:Status/p1/s4"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff2",
+      "say": "Near Karasabai, flocks have often been watched feeding on monkey brush plants. Their bright colours hide them there, among flowers of yellow and red.",
+      "on": [
+       "wp:Diet/p1/s4"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff3",
+      "say": "It and its close kin in Aratinga are the nearest living relatives of the Carolina parakeet, a bird that has died out. Its DNA has been read to help study the lost bird’s genome.",
+      "on": [
+       "wp:Taxonomy/p3/s1",
+       "wp:Taxonomy/p3/s2"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "names",
+   "tiles": [
+    {
+     "line": {
+      "id": "nam1",
+      "say": "It has two common names in wide use. “Sun conure” is the name in aviculture and at the World Parrot Trust. “Sun parakeet” is what the American Ornithologists’ Union says; so, widely, do official bird lists, field guides and birders.",
+      "on": [
+       "wp:Taxonomy/p1/s4"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam2",
+      "say": "Carl Linnaeus described it in 1758, in the 10th edition of his Systema Naturae. He placed it in the genus Psittacus; today it stands in Aratinga.",
+      "on": [
+       "wp:Taxonomy/p1/s1",
+       "wp:Taxonomy/p1/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam3",
+      "say": "Three more species from Brazil have all been counted as subspecies of this bird: the golden-capped, the sulphur-breasted and the jandaya parakeet. Most recent authorities keep them as species of their own.",
+      "on": [
+       "wp:Taxonomy/p2/s1",
+       "wp:Taxonomy/p2/s2"
+      ]
+     }
+    }
+   ]
+  }
+ ],
+ "candidates": [
+  {
+   "say": "A lifespan of 25 to 30 years.",
+   "on": [
+    "wp:Reproduction/p1/s17"
+   ],
+   "why": "the sentence says it of “conures”; a second reader (round 601) doubted that the span is this bird’s own, beside the span for captivity. The page keeps the span for captivity, whose sentence follows on from sun conures"
+  },
+  {
+   "say": "Imports of birds from the wild were banned by the United States in 1992, by Australia in 1995 and by the European Union in 2005. There, birds bred in captivity now largely fill the demand that wild-caught ones once met.",
+   "on": [
+    "wp:Status/p1/s5"
+   ],
+   "why": "left out for length: a matter of trade law in other lands; Conservation keeps the count, the causes and the decline"
+  },
+  {
+   "say": "The last ancestor that the two had in common lived roughly 3 million years ago.",
+   "on": [
+    "wp:Taxonomy/p3/s3"
+   ],
+   "why": "left out for length; the fun fact tells the kinship and the reading of the DNA"
+  },
+  {
+   "say": "Legume pods, Malpighia berries and the red fruit of cactus are eaten as well.",
+   "on": [
+    "wp:Diet/p1/s3"
+   ],
+   "why": "a list of three plants; left out for length"
+  },
+  {
+   "say": "A hen may be lighter and slimmer; her tail may be shorter, the beak smaller, the head smaller and rounder.",
+   "on": [
+    "wp:Description/p1/s2"
+   ],
+   "why": "hedged, and small differences; the line above it says that the two sexes look alike"
+  },
+  {
+   "say": "It may also live in Amapá or the far north of Pará, regions whose birds are in general very poorly documented. That is yet to be confirmed.",
+   "on": [
+    "wp:Distribution_and_habitat/p1/s4"
+   ],
+   "why": "a place that is not confirmed; left out for length. The map leaves both regions plain"
+  },
+  {
+   "say": "Of all the “conures”, it is the only species that bird scientists regularly call by that word; most of the others are “parakeets” to the authorities.",
+   "on": [
+    "wp:Taxonomy/p1/s5"
+   ],
+   "why": "left out for length; the line above it tells both names and who uses which"
+  },
+  {
+   "say": "Young birds pair up when some four to five months old, and a pair stays together.",
+   "on": [
+    "wp:Reproduction/p1/s1"
+   ],
+   "why": "it sits oddly beside the sentence that has the birds able to breed only at about 2 years; the page shows neither age"
+  },
+  {
+   "say": "Nests in use have been seen to hold several grown birds, with eggs and young of different ages; the birds may help one another to breed. Eggs and chicks are met with from January to October.",
+   "on": [
+    "wp:Reproduction/p1/s6"
+   ],
+   "why": "the sentence itself only supposes the helping; Nesting has its four tiles and Fun facts its three"
+  },
+  {
+   "say": "Before breeding, the two of a pair may be seen to feed and groom each other.",
+   "on": [
+    "wp:Reproduction/p1/s2"
+   ],
+   "why": "left out for length; the birds of a flock feeding each other stands under Behaviour"
+  },
+  {
+   "say": "Two close relatives are easily mistaken for it: the sulphur-breasted parakeet and the jandaya parakeet.",
+   "on": [
+    "wp:Description/p1/s10"
+   ],
+   "why": "telling the three apart needs words for feather tracts that a child does not know; the relatives are named under Its names"
+  },
+  {
+   "say": "Wikidata gives its daily round as “diurnality”.",
+   "on": [
+    "wd:P9566"
+   ],
+   "why": "the line on what a flock does through the daylight hours says it in plainer words; Wikidata’s word is no word for a child"
+  },
+  {
+   "say": "It can copy human speech, though less well than some bigger parrots, and learn many tricks; it is said to like music, and now and then to sing and dance to it.",
+   "on": [
+    "wp:Aviculture/p1/s2",
+    "wp:Aviculture/p1/s6",
+    "wp:Aviculture/p1/s7"
+   ],
+   "why": "said of pet birds; the page is about the bird, not about keeping one, and the article’s two sentences on how well it learns tricks do not agree"
+  },
+  {
+   "say": "A red-factor colour form arose among Hawaii’s pet birds early in this century; some of the reddest birds do not thrive and die young.",
+   "on": [
+    "wp:Aviculture/p3/s1",
+    "wp:Aviculture/p3/s2",
+    "wp:Aviculture/p3/s3"
+   ],
+   "why": "a matter of bird breeding, not of the wild bird"
+  },
+  {
+   "say": "The sulphur-breasted parakeet was widely recognised only in 2005; it looks like some not yet adult plumages of the sun parakeet.",
+   "on": [
+    "wp:Taxonomy/p2/s4"
+   ],
+   "why": "a fact about another bird; left out for length"
+  },
+  {
+   "say": "It has been seen in shrubland on the bank of the Amazon, in forested valleys and in coastal forest that floods with the seasons.",
+   "on": [
+    "wp:Distribution_and_habitat/p2/s3"
+   ],
+   "why": "another sentence says the birds by the Amazon are sulphur-breasted parakeets; the two do not sit together, and the page keeps the second"
+  },
+  {
+   "say": "Thirty years is given as the most it may live.",
+   "on": [
+    "wp:lead/p1/s6"
+   ],
+   "why": "the sentence says it of “conures” kept by people; the page shows the span that the article gives for this bird in captivity, which ends at the same 30 years"
+  },
+  {
+   "say": "It needs more protein in the breeding season, more carbohydrates while it rears young and more calcium while eggs form; a pair short of calcium may eat its own eggs.",
+   "on": [
+    "wp:Diet/p1/s6",
+    "wp:Reproduction/p1/s9"
+   ],
+   "why": "advice for keepers by its look; left out"
+  }
+ ],
+ "not_found": [
+  {
+   "id": "nf-span",
+   "what": "wingspan",
+   "none": "a wingspan.",
+   "looked": "Wikipedia, “Sun conure”, the revision of 22 November 2026: no sentence, list, caption or box gives one. Wikidata, item Q225039, as it stood on 27 November 2026: no wingspan."
+  }
+ ],
+ "doubts": [
+  "The name: the card calls the bird Sun Parakeet, the article is headed Sun conure; the page’s head is the card’s, and Its names tells both.",
+  "The lifespan: three sentences. One gives 30 years as the most the bird may live, one gives a span of 25 to 30 years, one gives 15 to 30 years for captivity. The first two say “conures”, not “sun conures”, and a second reader doubted that the span of 25 to 30 years is this bird’s own; the page shows the span for captivity alone, as a figure.",
+  "The clutch: the article’s typical three or four eggs stand as the figure, with “typically” in its name. Wikidata’s 4 lies inside that and is not shown.",
+  "The wingspan: the card prints 46 cm; neither the article nor the item gives one, and the page shows none (a note in the sources says so).",
+  "The Amazon: one sentence has the bird seen in shrubland on the Amazon’s bank, another says the birds found by that river in Brazil are sulphur-breasted parakeets. The page shows the second (Range) and not the first.",
+  "Pairing and breeding age: one sentence has young birds pair at four to five months, another has the birds mature at about two years. Neither is shown.",
+  "“Hundreds of yards” is the article’s own measure of how far the call carries; it stands in a line, not as a figure, and is not turned into metres.",
+  "The status is Wikidata’s, endangered, of the Red List’s edition 2021.3. Two sentences of the article give the same status and no year (status_read). The year 2021 in the article belongs to the count of wild birds, not to the listing.",
+  "The map rests on one sentence. Filled: Roraima (the state, named outright; clause named), Guyana (“southern Guyana”, clause part), Suriname (“extreme southern Suriname”, clause part) and French Guiana (“southern French Guiana”, clause part; the map set’s area for it is the far part of France by itself). The parts named are no areas of the set, so each land is filled whole and the line under the map says which part the sentence names. By the answer of 7 Dec 2026 on a small part of a land, Suriname might have been left plain; it is filled, as the guide’s clause has it: the land is small and joins the other three fills.",
+  "Not filled: Brazil as a whole (the sentence names the state, and the set has it), South America as a whole (the sentence names its parts), Venezuela (“unclear”, sightings “reported”), Amapá and Pará (“may”, not confirmed), the coast of French Guiana as a place of its own (vagrants; it lies inside the land that is filled). Hawaii and Singapore, Panama, Australia and the United States are named in passing, for pet birds, trade or another matter, and are no places of the wild bird.",
+  "The food pictures: every pair of picture and word on the page has been held by a reader before (a cherry for fruits and a beetle for insects as stand-ins, a raspberry for berries and grain for seeds as fitting). The build has no picture for flowers, blossoms or nuts; they are said in the line."
+ ],
+ "status_read": [
+  {
+   "on": "wp:lead/p1/s8",
+   "why": "the same status as Wikidata’s (endangered); the sentence names no year"
+  },
+  {
+   "on": "wp:Status/p1/s1",
+   "why": "the same status as Wikidata’s (endangered); the sentence names no year"
+  }
+ ]
+}

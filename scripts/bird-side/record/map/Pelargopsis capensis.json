@@ -1,0 +1,41 @@
+{
+ "bird": "Pelargopsis capensis",
+ "fills": [
+  {
+   "area": "LKA",
+   "kind": "lives",
+   "words": "regulate its habitat in Ceylon",
+   "fact": "map1"
+  },
+  {
+   "area": "IND",
+   "kind": "lives",
+   "words": "found over all India",
+   "fact": "map2"
+  },
+  {
+   "area": "IDN",
+   "kind": "lives",
+   "words": "Indonesia",
+   "fact": "mapw1",
+   "source": "wikipedia"
+  }
+ ],
+ "not_drawn": [
+  {
+   "words": "At the Sambhur Lake and in Sindh it does not appear to be found",
+   "why": "the book says the bird does not appear to be found at either place",
+   "fact": "nd1"
+  },
+  {
+   "words": "it extends to the lower Himalayas",
+   "why": "a limit of its range (“extends to”), and a range of mountains",
+   "fact": "nd2"
+  },
+  {
+   "words": "In Burmah it is replaced by the paler race P. burmanica",
+   "why": "the book says a paler race takes the bird’s place there",
+   "fact": "nd3"
+  }
+ ]
+}

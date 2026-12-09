@@ -1,0 +1,44 @@
+{
+ "bird": "Haematopus palliatus",
+ "fills": [
+  {
+   "area": "con-north-america",
+   "kind": "lives",
+   "words": "North, Central, and South America",
+   "fact": "map1"
+  },
+  {
+   "area": "con-south-america",
+   "kind": "lives",
+   "words": "North, Central, and South America",
+   "fact": "map1"
+  }
+ ],
+ "not_drawn": [
+  {
+   "words": "chiefly along Atlantic side",
+   "why": "a side of the land, told by its ocean; no area of the map’s set has that name",
+   "fact": "nd1"
+  },
+  {
+   "words": "also on Pacific to Mexico",
+   "why": "a coast told by its ocean, and a limit (“to”): the book says how far along the Pacific the bird goes, not that it is found all through Mexico",
+   "fact": "nd2"
+  },
+  {
+   "words": "N. regularly only to the Middle States",
+   "why": "a limit (“N. … to”): the book says how far north the bird comes regularly; and no area of the map’s set has the name “Middle States”",
+   "fact": "nd3"
+  },
+  {
+   "words": "casually to Mass. and Maine",
+   "why": "the book says the bird comes to these two states only casually, as a straggler: no place of its own on the map",
+   "fact": "nd4"
+  },
+  {
+   "words": "along the S. Atlantic coast",
+   "why": "a coast named by its sea; no area of the map’s set has that name",
+   "fact": "nd5"
+  }
+ ]
+}

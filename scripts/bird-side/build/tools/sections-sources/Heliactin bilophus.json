@@ -1,0 +1,26 @@
+{
+ "bird": "Heliactin bilophus",
+ "files": {
+  "sections/wikipedia/Horned_sungem.html": {
+   "url": "https://en.wikipedia.org/wiki/Horned_sungem",
+   "fetched": "2026-12-07T13:58:24Z",
+   "bytes": 353416,
+   "sha256": "2629476e7478464aaf5ecf12a4419113f0c2d937363100bd5d90f3ac93d44c6f",
+   "licence": "CC BY-SA 4.0"
+  },
+  "sections/wikidata/Q774363.json": {
+   "url": "https://www.wikidata.org/wiki/Special:EntityData/Q774363.json",
+   "fetched": "2026-12-05T05:38:58Z",
+   "bytes": 120975,
+   "sha256": "30518a6aae76d5011faf1841ddf75fdad91649621be738366da2063af23ae5b3",
+   "licence": "CC0 1.0"
+  },
+  "sections/wikidata/Q774363.html": {
+   "url": "https://www.wikidata.org/wiki/Q774363",
+   "fetched": "2026-12-07T13:58:29Z",
+   "bytes": 426962,
+   "sha256": "bc30fc89c410e4421d697912710045923cc1816b61f2b35c3b3acbb85efac851",
+   "licence": "CC0 1.0"
+  }
+ }
+}

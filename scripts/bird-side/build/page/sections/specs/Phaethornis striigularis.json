@@ -1,0 +1,711 @@
+{
+ "bird": "Phaethornis striigularis",
+ "slug": "stripe-throated-hermit",
+ "name": "Stripe-Throated Hermit",
+ "sources": {
+  "wikipedia": "Stripe-throated_hermit",
+  "wikidata": "Q875964"
+ },
+ "why": [
+  "The bird carries its throat in its name, and the article tells what is there: small dark streaks, often faint and not easy to see. So the lead is the throat, with the name beside it and the bird’s place among the hermits; the two measures open Size and look.",
+  "The bird has no book and no picture: the page rests on the article, the item’s status and clutch, and the card’s nest. The article is short and allows 28 of Wikipedia’s own words. They go to the four figures first (length, weight, clutch, days to hatching), then to the names of the lands in the map’s legend, written bare, and to one word under a food picture. The greatest height and the parts of each land are said in lines."
+ ],
+ "parts": [
+  {
+   "part": "lead",
+   "title": "Streaks on the throat",
+   "tiles": [
+    {
+     "line": {
+      "id": "lead1",
+      "say": "Small dark streaks mark this bird’s throat. They are often faint and hard to make out.",
+      "on": [
+       "wp:Description_and_systematics/p1/s2"
+      ]
+     },
+     "big": true
+    },
+    {
+     "line": {
+      "id": "lead2",
+      "say": "Its name is the stripe-throated hermit. It belongs to the hummingbirds.",
+      "on": [
+       "wp:lead/p1/s1"
+      ]
+     },
+     "more": {
+      "id": "lead2b",
+      "say": "Among the hermits it is one of the smaller species.",
+      "on": [
+       "wp:Description_and_systematics/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "lead3",
+      "say": "The throat itself, like the middle of the underparts, is a pale greyish brown.",
+      "on": [
+       "wp:Description_and_systematics/p1/s2"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "size",
+   "title": "Size and look",
+   "tiles": [
+    {
+     "figs": [
+      {
+       "kicker": "How long",
+       "stat": {
+        "id": "len",
+        "fig": "9–10",
+        "unit": "cm",
+        "as": "9–10 cm",
+        "on": [
+         "wp:Description_and_systematics/p1/s1"
+        ]
+       }
+      },
+      {
+       "kicker": "How heavy",
+       "stat": {
+        "id": "weight",
+        "fig": "2–3",
+        "unit": "g",
+        "as": "2–3 g",
+        "on": [
+         "wp:Description_and_systematics/p1/s1"
+        ]
+       }
+      }
+     ]
+    },
+    {
+     "line": {
+      "id": "look1",
+      "say": "Green, dull but iridescent, covers its crown, nape, mantle and wing-coverts. Its rump is a pale rufous, and its flanks and belly are buff.",
+      "on": [
+       "wp:Description_and_systematics/p1/s2"
+      ]
+     },
+     "more": {
+      "id": "look1b",
+      "say": "Its tail and its flight feathers are blackish. Which subspecies a bird belongs to decides the colour of its tail tip: anything from whitish to ochraceous.",
+      "on": [
+       "wp:Description_and_systematics/p1/s4"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "look2",
+      "say": "On its face is a blackish “bandit mask”, with a whitish-buff border above it and another below.",
+      "on": [
+       "wp:Description_and_systematics/p1/s3"
+      ]
+     },
+     "more": {
+      "id": "look2b",
+      "say": "Males and females look almost exactly alike. Young birds seem to have a back that is pale rufous all over.",
+      "on": [
+       "wp:Description_and_systematics/p2/s1",
+       "wp:Description_and_systematics/p2/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "look3",
+      "say": "Its bill is long and curves downward, as the bills of most other hermits do.",
+      "on": [
+       "wp:Description_and_systematics/p1/s5"
+      ]
+     },
+     "more": {
+      "id": "look3b",
+      "say": "The bill is black, except that its lower mandible has a yellow half, the one at the base.",
+      "on": [
+       "wp:Description_and_systematics/p1/s6"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "habitat",
+   "tiles": [
+    {
+     "line": {
+      "id": "hab1",
+      "say": "It lives in wooded places of many kinds.",
+      "on": [
+       "wp:Distribution_and_ecology/p2/s1"
+      ]
+     },
+     "more": {
+      "id": "hab1b",
+      "say": "Gardens, thickets, clearings, woodland and forest are examples.",
+      "on": [
+       "wp:Distribution_and_ecology/p2/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "hab2",
+      "say": "Typically the region is a humid one. But locally the bird also lives in drier habitats that are deciduous, for example in Ecuador.",
+      "on": [
+       "wp:Distribution_and_ecology/p2/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "hab3",
+      "say": "Foothills and lowlands are where it mostly lives.",
+      "on": [
+       "wp:Distribution_and_ecology/p2/s2"
+      ]
+     },
+     "more": {
+      "id": "hab3b",
+      "say": "As an exception it has been recorded as high as 1,800 m above sea level.",
+      "on": [
+       "wp:Distribution_and_ecology/p2/s2"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "food",
+   "tiles": [
+    {
+     "line": {
+      "id": "food1",
+      "say": "It feeds on nectar from flowers.",
+      "on": [
+       "wp:Distribution_and_ecology/p3/s1"
+      ]
+     },
+     "more": {
+      "id": "food1b",
+      "say": "The way it gathers the nectar is known as trap-lining.",
+      "on": [
+       "wp:Distribution_and_ecology/p3/s1"
+      ]
+     }
+    },
+    {
+     "tiles": [
+      {
+       "icon": "delapouite/flying-beetle",
+       "word": {
+        "id": "eat1",
+        "wpw": "wp:Distribution_and_ecology/p3/s2",
+        "from": "insects"
+       }
+      }
+     ],
+     "tiles_note": "A beetle stands for “insects”: sometimes the bird takes small ones."
+    },
+    {
+     "line": {
+      "id": "food3",
+      "say": "It usually looks for food fairly low down. Only now and then does it feed as high as the canopy.",
+      "on": [
+       "wp:Distribution_and_ecology/p3/s3"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "nesting",
+   "tiles": [
+    {
+     "figs": [
+      {
+       "kicker": "Eggs in a clutch",
+       "stat": {
+        "id": "clutch",
+        "fig": "2",
+        "unit": "eggs",
+        "as": "two eggs",
+        "on": [
+         "wp:Distribution_and_ecology/p4/s3"
+        ]
+       },
+       "also": {
+        "label": "Wikidata has:",
+        "stat": {
+         "id": "clutch-wd",
+         "wd": "P7725"
+        }
+       }
+      },
+      {
+       "kicker": "Days to hatching",
+       "stat": {
+        "id": "incub",
+        "fig": "15–16",
+        "unit": "days",
+        "as": "15–16 days",
+        "on": [
+         "wp:Distribution_and_ecology/p4/s3"
+        ]
+       }
+      }
+     ]
+    },
+    {
+     "ruler": {
+      "rows": [
+       {
+        "of": "incub",
+        "label": "Until the eggs hatch"
+       }
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nest1",
+      "say": "Plant material is what the nest is built of. It has the shape of a little cup.",
+      "on": [
+       "wp:Distribution_and_ecology/p4/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "eggs1",
+      "say": "The eggs are sat on by the female alone.",
+      "on": [
+       "wp:Distribution_and_ecology/p4/s3"
+      ]
+     },
+     "more": {
+      "id": "eggs1b",
+      "say": "The time of breeding differs from region to region. In Ecuador, for one, a fledgling that was still dependent was seen early in March.",
+      "on": [
+       "wp:Distribution_and_ecology/p4/s4"
+      ]
+     }
+    },
+    {
+     "card": {
+      "id": "card-nest",
+      "card": "nest"
+     },
+     "label": "On the game card, the nest is:"
+    }
+   ]
+  },
+  {
+   "part": "behaviour",
+   "tiles": [
+    {
+     "line": {
+      "id": "beh1",
+      "say": "For the most part it keeps to itself.",
+      "on": [
+       "wp:Distribution_and_ecology/p4/s1"
+      ]
+     },
+     "more": {
+      "id": "beh1b",
+      "say": "Males, though, form leks and sing there, which is to attract the females.",
+      "on": [
+       "wp:Distribution_and_ecology/p4/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "song1",
+      "say": "A male’s song is squeaky, high-pitched and monotonous.",
+      "on": [
+       "wp:Description_and_systematics/p3/s1"
+      ]
+     },
+     "more": {
+      "id": "song1b",
+      "say": "How exactly the song is built differs across the range of the species.",
+      "on": [
+       "wp:Description_and_systematics/p3/s2",
+       "wp:Description_and_systematics/p3/s1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "range",
+   "map_wikipedia": [
+    {
+     "area": "MX-OAX",
+     "kind": "lives",
+     "rule": "part",
+     "word": {
+      "id": "mapw1",
+      "wpw": "wp:Distribution_and_ecology/p1/s1",
+      "from": "Oaxaca"
+     }
+    },
+    {
+     "area": "MX-VER",
+     "kind": "lives",
+     "rule": "part",
+     "word": {
+      "id": "mapw2",
+      "wpw": "wp:Distribution_and_ecology/p1/s1",
+      "from": "Veracruz"
+     }
+    },
+    {
+     "area": "MX-ROO",
+     "kind": "lives",
+     "rule": "end",
+     "word": {
+      "id": "mapw3",
+      "wpw": "wp:Distribution_and_ecology/p1/s1",
+      "from": "Quintana Roo"
+     }
+    },
+    {
+     "area": "BLZ",
+     "kind": "lives",
+     "rule": "named",
+     "word": {
+      "id": "mapw4",
+      "wpw": "wp:Distribution_and_ecology/p1/s1",
+      "from": "Belize"
+     }
+    },
+    {
+     "area": "GTM",
+     "kind": "lives",
+     "rule": "part",
+     "word": {
+      "id": "mapw5",
+      "wpw": "wp:Distribution_and_ecology/p1/s1",
+      "from": "Guatemala"
+     }
+    },
+    {
+     "area": [
+      "NIC",
+      "CRI",
+      "PAN"
+     ],
+     "kind": "lives",
+     "rule": "named",
+     "word": {
+      "id": "mapw7",
+      "wpw": "wp:Distribution_and_ecology/p1/s1",
+      "from": "Nicaragua, Costa Rica, Panama"
+     }
+    },
+    {
+     "area": "HND",
+     "kind": "lives",
+     "rule": "part",
+     "word": {
+      "id": "mapw6",
+      "wpw": "wp:Distribution_and_ecology/p1/s1",
+      "from": "Honduras"
+     }
+    },
+    {
+     "area": "COL",
+     "kind": "lives",
+     "rule": "part",
+     "word": {
+      "id": "mapw8",
+      "wpw": "wp:Distribution_and_ecology/p1/s1",
+      "from": "Colombia"
+     }
+    },
+    {
+     "area": "ECU",
+     "kind": "lives",
+     "rule": "part",
+     "word": {
+      "id": "mapw9",
+      "wpw": "wp:Distribution_and_ecology/p1/s1",
+      "from": "Ecuador"
+     }
+    },
+    {
+     "area": "VEN",
+     "kind": "lives",
+     "rule": "part",
+     "word": {
+      "id": "mapw10",
+      "wpw": "wp:Distribution_and_ecology/p1/s1",
+      "from": "Venezuela"
+     }
+    }
+   ],
+   "which": {
+    "id": "which",
+    "say": "Oaxaca, Veracruz, Guatemala, Honduras, Colombia, Ecuador and Venezuela are each filled whole, though the sentence names only a part of each. Quintana Roo is filled whole too: the sentence has the range in Mexico end eastward in the south of that state.",
+    "on": [
+     "wp:Distribution_and_ecology/p1/s1"
+    ]
+   },
+   "map_note": {
+    "text": "The map is filled only for one sentence of Wikipedia’s, the one that gives the range land by land. Mexico is filled in three of its states only, the ones that sentence names, and in each it names a part: north-eastern Oaxaca, southern Veracruz, southern Quintana Roo. Five more lands are filled whole though the sentence names a part of each: the north-east of Guatemala, the north and east of Honduras, the west, middle and north of Colombia, the west of Ecuador and the north-east of Venezuela. The first line below names Central America and the north-west of South America; of these, only the lands in the legend are filled. El Oro, the Magdalena valley, the Pacific lowlands, the Andes and the other mountains are not drawn as areas of their own.",
+    "of": [
+     "mapw1",
+     "mapw2",
+     "mapw3",
+     "mapw4",
+     "mapw5",
+     "mapw6",
+     "mapw7",
+     "mapw8",
+     "mapw9",
+     "mapw10",
+     "rng1",
+     "rng2",
+     "rng2b",
+     "rng3",
+     "rng3b"
+    ]
+   },
+   "tiles": [
+    {
+     "line": {
+      "id": "rng1",
+      "say": "It is a bird of Central America and of the north-west of South America.",
+      "on": [
+       "wp:lead/p1/s1"
+      ]
+     },
+     "more": {
+      "id": "rng1b",
+      "say": "As far as anyone knows, it is in essence a bird that stays where it lives all year. Some local movements may happen, though.",
+      "on": [
+       "wp:Distribution_and_ecology/p1/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "rng2",
+      "say": "Panama, Costa Rica, Nicaragua and Belize all have it. So do the north and east of Honduras, the north-east of Guatemala and the south of Mexico.",
+      "on": [
+       "wp:Distribution_and_ecology/p1/s1"
+      ]
+     },
+     "more": {
+      "id": "rng2b",
+      "say": "In Mexico that means the north-east of Oaxaca and the south of Veracruz, and from there eastward to the south of Quintana Roo.",
+      "on": [
+       "wp:Distribution_and_ecology/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "rng3",
+      "say": "It also lives in the west of Ecuador, southward as far as El Oro; in the west, the middle and the north of Colombia; and in north-eastern Venezuela.",
+      "on": [
+       "wp:Distribution_and_ecology/p1/s1"
+      ]
+     },
+     "more": {
+      "id": "rng3b",
+      "say": "In Colombia that is mainly the lowlands by the Pacific and the region of the Magdalena valley. In Venezuela it is the Andes, on both slopes, and the mountains of the north.",
+      "on": [
+       "wp:Distribution_and_ecology/p1/s1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "conservation",
+   "tiles": [
+    {
+     "status": {
+      "id": "status",
+      "wd": "P141"
+     }
+    },
+    {
+     "line": {
+      "id": "con1",
+      "say": "In general it is fairly common.",
+      "on": [
+       "wp:lead/p1/s2"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "fun",
+   "facts": [
+    {
+     "head": {
+      "id": "ff1",
+      "say": "It has been seen piercing flowers at the base. That gets it nectar it could not reach otherwise.",
+      "on": [
+       "wp:Distribution_and_ecology/p3/s2"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff2",
+      "say": "Spiderwebs hold the nest’s plant material together, and a “tail” dangles below the cup.",
+      "on": [
+       "wp:Distribution_and_ecology/p4/s2"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "names",
+   "tiles": [
+    {
+     "line": {
+      "id": "nam1",
+      "say": "Often it has been counted as a subspecies of a bird named the little hermit, and so have several other small hermits.",
+      "on": [
+       "wp:Description_and_systematics/p4/s1"
+      ]
+     },
+     "more": {
+      "id": "nam1b",
+      "say": "But data on its form suggest that the grey-chinned hermit may be a closer relative.",
+      "on": [
+       "wp:Description_and_systematics/p4/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam2",
+      "say": "Today most major authorities, if not all, count it as a species apart from the little hermit.",
+      "on": [
+       "wp:Description_and_systematics/p4/s2",
+       "wp:Description_and_systematics/p4/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam3",
+      "say": "The birds named saturatus live mainly in Central America. Typically they are counted as a subspecies of this hermit.",
+      "on": [
+       "wp:Description_and_systematics/p4/s3"
+      ]
+     },
+     "more": {
+      "id": "nam3b",
+      "say": "A suggestion has been made: they may deserve to be a species of their own. Its name would then be Boucard’s hermit or the dusky hermit.",
+      "on": [
+       "wp:Description_and_systematics/p4/s3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam4",
+      "say": "Its scientific name is Phaethornis striigularis.",
+      "on": [
+       "wp:lead/p1/s1"
+      ]
+     }
+    }
+   ]
+  }
+ ],
+ "candidates": [
+  {
+   "say": "The greatest height, 1,800 m, as a figure.",
+   "on": [
+    "wp:Distribution_and_ecology/p2/s2"
+   ],
+   "why": "the hedge stands some words before the number, so the figure as written would take seven of the 28 words of Wikipedia’s that the page may show; the height is told in a line"
+  },
+  {
+   "say": "How easily the male’s song is heard.",
+   "on": [
+    "wp:Description_and_systematics/p3/s1"
+   ],
+   "why": "the sentence’s last word on the song can be read two ways (heard without trying, or missed); the page keeps the three plain words before it and leaves that one out"
+  },
+  {
+   "say": "Most authorities take adolphi to be a later name for saturatus.",
+   "on": [
+    "wp:Description_and_systematics/p4/s4"
+   ],
+   "why": "a point for specialists, in a term the article does not explain"
+  },
+  {
+   "say": "The authorities that accept the split, by name: the SACC and two check lists.",
+   "on": [
+    "wp:Description_and_systematics/p4/s2"
+   ],
+   "why": "a list of abbreviations; the line of Its names says what they agree on"
+  },
+  {
+   "say": "The leks as a fun fact.",
+   "on": [
+    "wp:Distribution_and_ecology/p4/s1"
+   ],
+   "why": "told under Behaviour, where it belongs; a fun fact is not said twice"
+  },
+  {
+   "say": "Trap-lining as a fun fact.",
+   "on": [
+    "wp:Distribution_and_ecology/p3/s1"
+   ],
+   "why": "the article gives the word and does not say what it means; the page can only name it, under Food"
+  }
+ ],
+ "not_found": [
+  {
+   "id": "nf-span",
+   "what": "wingspan",
+   "none": "a wingspan.",
+   "looked": "Wikipedia, “Stripe-throated hermit”, the revision of 11 October 2026: no sentence, list, table or caption gives one. Wikidata, item Q875964, as it stood on 15 November 2026: no wingspan."
+  }
+ ],
+ "doubts": [
+  "The name: the card and the article agree (Stripe-Throated Hermit). No sentence says that the bird is named for its throat; the lead sets the name and the streaks side by side and does not join them.",
+  "The article’s word for the marks on the throat is streaks, the name’s is stripe; the lead’s title keeps the article’s word.",
+  "The song: the sentence ends on a word that may mean easy to hear or easy to miss. The page leaves it out (see the candidates).",
+  "The plumage words (mantle, nape, wing-coverts, rufous, buff, ochraceous, lower mandible) are kept as the article’s: the grounds do not explain them, and a plainer word would be a guess. The two pale lines that border the mask are told as borders, without the article’s two terms for them.",
+  "“Trap-lining” is named and not explained: the article does not say what it is.",
+  "The clutch: the article has two eggs, Wikidata’s litter size is 2, with a study of clutch sizes as its reference; both are shown and agree. Wikidata’s 15 days on the eggs cite a handbook of the world’s birds, a work this site links and never copies, and are not shown; the article’s 15 to 16 days are. Wikidata’s range map is a file of someone else’s without a source of its own: not shown, not read.",
+  "The status: Wikidata’s least concern is of the Red List’s edition 2021.3. The article states the same status, without a year, and names BirdLife International as the one who judges; it is named in status_read and not shown beside the status.",
+  "Venezuela: the sentence of the range says north-eastern Venezuela and, in brackets, the Andes on both slopes and the mountains of the north. The page says what the sentence says; nothing was read to check the compass point.",
+  "The map rests on one sentence, the first of the part on distribution. Filled as “lives”, ten places and twelve areas: Oaxaca and Veracruz (clause “part”: north-eastern and southern), Quintana Roo (clause “end”: the range in Mexico runs east to the south of that state, which touches Belize, a filled land), Belize (“named”), Guatemala and Honduras (“part”), Nicaragua, Costa Rica and Panama (one place for the row of three names, “named”), Colombia, Ecuador and Venezuela (“part”). More than the guide’s “about six”, by the ruling that every named land is drawn.",
+  "Mexico is filled in its parts only: the sentence says southern Mexico and then names three states that the set has, so by the rule of 6 Dec 2026 the three states are filled and the land is not. The states between Veracruz and Quintana Roo, which the sentence does not name, stay plain: the map shows less than “east to” says, and by ruling B of 7 Dec 2026 it stays so, with its line.",
+  "Central America and South America: the opening names both regions (the second as its north-west). Both are areas of the set; the sentence of the range names lands inside them that the set has, so by the rule of parts the lands are filled and the regions are not. El Salvador, which no sentence names, stays plain. The line under the map says that only the lands in the legend are filled.",
+  "Lands filled whole for a part that the set does not have (ruling of 7 Dec 2026 on such a land): Guatemala (its north-east), Honduras (north and east), Colombia (west, middle and north), Ecuador (west), Venezuela (north-east); the two Mexican states likewise. None of these parts is small beside its land in the way the ruling’s examples are, so each is filled, and both lines under the map name the parts.",
+  "A land that the map’s set has twice, whole and as its main part: Ecuador (ECU, which holds the Galapagos Islands, and su-ECD). No sentence names a far part by itself, and the ruling of 7 Dec 2026 on main parts speaks of lands of Europe; so the whole land is drawn, as the guide says. Named in the hand-back; the page says nothing of it.",
+  "Not drawn: El Oro (the southern end in Ecuador; no area of the set), the Andes, the Magdalena valley, the Pacific lowlands and the northern mountains of Venezuela (no areas of the set). Two more sentences name Ecuador, for a drier habitat and for a fledgling seen in March; the land is filled already.",
+  "The kind of every fill is “lives”: the sentence says where the bird occurs. Another sentence calls it a resident in essence, with a hedge; the legend does not say “all year”.",
+  "Food pictures: the build holds no picture of nectar, the main food; it is said in a line. The one picture is a beetle for the article’s word for the small prey it sometimes takes, a pair that a reader of pictures has held as a stand-in.",
+  "The card of this bird is of the hummingbirds’ kind: its nest reads “none”, and the page shows that as the card’s, beside the article’s small cup.",
+  "Wikipedia’s own words: the page may show 28. It shows 26: four figures as written (11 words), the names in the map’s legend (14) and one word under a food picture."
+ ],
+ "status_read": [
+  {
+   "on": "wp:lead/p1/s2",
+   "why": "the same status as Wikidata’s (least concern), with BirdLife International named as the judge; the sentence names no year"
+  }
+ ]
+}

@@ -1,0 +1,26 @@
+{
+ "bird": "Sterna hirundo",
+ "files": {
+  "sections/wikipedia/Common_tern.html": {
+   "url": "https://en.wikipedia.org/wiki/Common_tern",
+   "fetched": "2026-12-07T14:24:13Z",
+   "bytes": 630508,
+   "sha256": "a6e67f9d2e52da10683a411f10b2da5d348195278d1ad5d73ab65f242c9656e9",
+   "licence": "CC BY-SA 4.0"
+  },
+  "sections/wikidata/Q18875.json": {
+   "url": "https://www.wikidata.org/wiki/Special:EntityData/Q18875.json",
+   "fetched": "2026-12-05T05:44:08Z",
+   "bytes": 225501,
+   "sha256": "2c1539cc921068b930e89c0368de6bc166abfb7ba35b113b84a756a431493b1f",
+   "licence": "CC0 1.0"
+  },
+  "sections/wikidata/Q18875.html": {
+   "url": "https://www.wikidata.org/wiki/Q18875",
+   "fetched": "2026-12-07T14:24:18Z",
+   "bytes": 816956,
+   "sha256": "4256e95fe71ea58606a0c3f80dcc845f9f58d7ad0587b1ce074fc34bbcc75b1b",
+   "licence": "CC0 1.0"
+  }
+ }
+}

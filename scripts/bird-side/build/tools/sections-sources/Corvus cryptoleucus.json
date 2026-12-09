@@ -1,0 +1,26 @@
+{
+ "bird": "Corvus cryptoleucus",
+ "files": {
+  "sections/wikipedia/Chihuahuan_raven.html": {
+   "url": "https://en.wikipedia.org/wiki/Chihuahuan_raven",
+   "fetched": "2026-12-07T14:17:43Z",
+   "bytes": 169491,
+   "sha256": "8dc3b6a297ee651f18519e6e31e7ce64303bddd408be0c73c5f1427e30282e9d",
+   "licence": "CC BY-SA 4.0"
+  },
+  "sections/wikidata/Q997604.json": {
+   "url": "https://www.wikidata.org/wiki/Special:EntityData/Q997604.json",
+   "fetched": "2026-12-05T02:39:50Z",
+   "bytes": 120175,
+   "sha256": "f615b3482f978f1267704715c2e32fad6bea4e4776c89129ad5fbca3314c789b",
+   "licence": "CC0 1.0"
+  },
+  "sections/wikidata/Q997604.html": {
+   "url": "https://www.wikidata.org/wiki/Q997604",
+   "fetched": "2026-12-07T14:17:48Z",
+   "bytes": 437115,
+   "sha256": "2cfe5f6e66d19a41ed3cd5aa3947a8bb20c7d0d31f2c0da17ddb76262c3364dd",
+   "licence": "CC0 1.0"
+  }
+ }
+}

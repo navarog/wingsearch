@@ -1,0 +1,26 @@
+{
+ "bird": "Passerina amoena",
+ "files": {
+  "sections/wikipedia/Lazuli_bunting.html": {
+   "url": "https://en.wikipedia.org/wiki/Lazuli_bunting",
+   "fetched": "2026-12-07T14:18:25Z",
+   "bytes": 131220,
+   "sha256": "b961aa5c453dc01646f9f9ed027c9d5cc951037e2551262621cbcbf3c008d005",
+   "licence": "CC BY-SA 4.0"
+  },
+  "sections/wikidata/Q786964.json": {
+   "url": "https://www.wikidata.org/wiki/Special:EntityData/Q786964.json",
+   "fetched": "2026-12-05T02:43:11Z",
+   "bytes": 136389,
+   "sha256": "6920922ee265a5906de71f48b4552b1c2e11a474479322c4b82af2c0efbfb381",
+   "licence": "CC0 1.0"
+  },
+  "sections/wikidata/Q786964.html": {
+   "url": "https://www.wikidata.org/wiki/Q786964",
+   "fetched": "2026-12-07T14:18:30Z",
+   "bytes": 505210,
+   "sha256": "6d01d78d2bab2a3075a7a9b3184c0685c1510cb4e0ae0c9390a50b2c89f5b21e",
+   "licence": "CC0 1.0"
+  }
+ }
+}

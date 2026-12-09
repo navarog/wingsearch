@@ -1,0 +1,26 @@
+{
+ "bird": "Biziura lobata",
+ "files": {
+  "sections/wikipedia/Musk_duck.html": {
+   "url": "https://en.wikipedia.org/wiki/Musk_duck",
+   "fetched": "2026-12-07T12:52:26Z",
+   "bytes": 156781,
+   "sha256": "4e6b3bbaa42006d5975aafbc822a921c115b0ac9f7a7feab75d758d99db7be40",
+   "licence": "CC BY-SA 4.0"
+  },
+  "sections/wikidata/Q917356.json": {
+   "url": "https://www.wikidata.org/wiki/Special:EntityData/Q917356.json",
+   "fetched": "2026-12-05T03:04:16Z",
+   "bytes": 127968,
+   "sha256": "d3a9ad69eca95c74c09f2064f993ff5ee84c3ab714151848ae7436285876a0be",
+   "licence": "CC0 1.0"
+  },
+  "sections/wikidata/Q917356.html": {
+   "url": "https://www.wikidata.org/wiki/Q917356",
+   "fetched": "2026-12-07T12:53:03Z",
+   "bytes": 465081,
+   "sha256": "32f91ee0f67802c577019f3f53d3e7169494dcfcadfdd4a19743152a716583e2",
+   "licence": "CC0 1.0"
+  }
+ }
+}

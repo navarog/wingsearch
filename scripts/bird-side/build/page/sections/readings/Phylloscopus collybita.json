@@ -1,0 +1,1116 @@
+{
+ "about": "A second reader’s verdict on every line, note, title and name of a page in sections. Each reading is held to the very words read: “key_sha256” is the SHA-256 of the line, then “ ⟵ ”, then the words it rests on joined by “ ¦ ” (sections.reading_key); the generator makes those words anew from the pinned sources and looks the hash up. “rests_on” names where those words stand. The grounds themselves are not kept (they may be sentences of Wikipedia’s); a reader’s note is kept with any row of five words or more of such a sentence cut short. Written by tools/sections_readings.py.",
+ "readings": [
+  {
+   "bird": "Phylloscopus collybita",
+   "fact": "lead1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The song is a simple, cheerful “chiff-chaff”, said over and over, and the bird’s English name is that very sound.",
+   "key_sha256": "68aafaa09c3f8bfeb8630c8632ed5262dda6bf8c30a4b82fb99e417e418c0cf2",
+   "note": "The grounds say it 'gets its name […]' and that the English name is 'onomatopoeic', so the line holds.",
+   "rests_on": [
+    "wp:Description/p2/s1",
+    "wp:Etymology/p1/s1"
+   ]
+  },
+  {
+   "bird": "Phylloscopus collybita",
+   "fact": "lead2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "When spring comes back, this song is among the first signs of it that birds give.",
+   "key_sha256": "fefc41494eb34fda10efc8a6d3c54865064d67df017c9fbda914d4ae8aefaf69",
+   "note": "The ground says the song 'is one […]', and the line keeps 'among the first'.",
+   "rests_on": [
+    "wp:Description/p2/s2"
+   ]
+  },
+  {
+   "bird": "Phylloscopus collybita",
+   "fact": "lead2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1899 book on British birds calls it the earliest spring migrant there; its note is sometimes heard at the beginning of March.",
+   "key_sha256": "b7ae31c210e579166adde2110683abc8957a17e14d0b241f43bbcacb4f0ce705",
+   "note": "Saunders' 'An Illustrated Manual of British Birds, 1899' says it 'is the earliest visitor among our spring migrants' and that its note is 'sometimes heard at the beginning of March'. The line keeps the hedge, and the kind of source and the year are right.",
+   "rests_on": [
+    "voice1"
+   ]
+  },
+  {
+   "bird": "Phylloscopus collybita",
+   "fact": "lead3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The willow warbler, above all, and other leaf warblers that are greenish above and whitish below can be hard to tell from a chiffchaff that keeps silent.",
+   "key_sha256": "513318b9ccb144ff1e318eb1fdaa0e38772bc1014733e3c9e068ac173972bb13",
+   "note": "The ground says 'When not singing … can be difficult […]', and the line keeps the 'can be'.",
+   "rests_on": [
+    "wp:Description/p4/s1"
+   ]
+  },
+  {
+   "bird": "Phylloscopus collybita",
+   "fact": "len",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "How long: 10–12 cm",
+   "key_sha256": "f38f45a13d91789961947ac685caa5a4ffe6434ee5b3b9623d8d1c2b0875327a",
+   "note": "The ground gives '10–12 centimetres … long', which matches the figure and its name.",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Phylloscopus collybita",
+   "fact": "weight1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A male weighs 7 to 8 grams, a female 6 to 7.",
+   "key_sha256": "563abd8cc035c02b3e2ca10027b64c7240ea45d8d7b16bebb61f7775b577c707",
+   "note": "The ground says 'The male weighs […]', and each figure goes with the right sex.",
+   "rests_on": [
+    "wp:Description/p1/s2"
+   ]
+  },
+  {
+   "bird": "Phylloscopus collybita",
+   "fact": "look1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In spring a grown bird of the western form is dull green above with a wash of brown, and off-white below, turning yellowish on the flanks. It has a short whitish stripe over the eye, dark legs and a fine dark bill.",
+   "key_sha256": "b890240b6350be57c06be73f7f129457947aeaf99c73cc6aca11e6bdc83f452e",
+   "note": "Every feature in the line stands in the grounds: 'spring adult of […]', and 'dark legs, a […]'.",
+   "rests_on": [
+    "wp:Description/p1/s3",
+    "wp:Description/p1/s4"
+   ]
+  },
+  {
+   "bird": "Phylloscopus collybita",
+   "fact": "hab1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "To breed it wants open woodland with some taller trees, at least 5 metres high as a rule, and cover on the ground to nest in: nettles, bracken, grasses and the like.",
+   "key_sha256": "9a5720266c413c9c6b91cce6fc6b3fa9af2a95d39ff93cab58307ff94e6e9bae",
+   "note": "The grounds give 'open woodlands with […]' and say the trees are 'typically […]', which the line renders as 'as a rule'. The plants match 'grasses, bracken, nettles […]'.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s3",
+    "wp:Distribution_and_habitat/p1/s4"
+   ]
+  },
+  {
+   "bird": "Phylloscopus collybita",
+   "fact": "hab2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In winter it needs trees less and uses more kinds of places, scrub among them. Often it is found near water.",
+   "key_sha256": "d6a901ce3d5f90fbb012c46f9a877aea9892e2577c0c58a13d19fb060b0357ca",
+   "note": "The grounds say 'uses a wider […]' and 'It is often […]', and the line keeps 'often'.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s6",
+    "wp:Distribution_and_habitat/p1/s7"
+   ]
+  },
+  {
+   "bird": "Phylloscopus collybita",
+   "fact": "food1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It is an insect eater, restless among the leaves or hovering briefly. Flies are its main prey; insects of more than 50 families have been recorded, and other small or middle-sized animals without backbones.",
+   "key_sha256": "cdc96f00e412120a82e36c7898ff56e514b849395934a58265503714fe3ac65a",
+   "note": "The grounds give 'insectivorous, moving restlessly […]' and 'insects, mainly flies […]', so 'main prey' matches 'mainly' and 'more than 50' is kept.",
+   "rests_on": [
+    "wp:Feeding/p1/s1",
+    "wp:Feeding/p1/s2"
+   ]
+  },
+  {
+   "bird": "Phylloscopus collybita",
+   "fact": "food2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It will also eat the eggs and the young of moths and butterflies, the winter moth’s above all.",
+   "key_sha256": "fd8b3e1151b4115e01c0bf1f81d7991b0b36d0546f7ff100fa0235ccadc26813",
+   "note": "The ground says \"eggs and larvae […]\". \"Young\" for larvae and \"above all\" for particularly keep the sense.",
+   "rests_on": [
+    "wp:Feeding/p1/s3"
+   ]
+  },
+  {
+   "bird": "Phylloscopus collybita",
+   "fact": "food3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It is estimated to need about a third of its own weight in insects each day. In autumn it feeds almost without a stop, laying on fat for its long migration.",
+   "key_sha256": "b6d831eeca867df8c88aa900c6bbc2abe9622a90e6e020487aa7b0d59cafbbdb",
+   "note": "The line keeps \"estimated\" and \"about one-third […]\".",
+   "rests_on": [
+    "wp:Feeding/p1/s4"
+   ]
+  },
+  {
+   "bird": "Phylloscopus collybita",
+   "fact": "incub",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Days the eggs are sat on: 13–14 days",
+   "key_sha256": "d0457c95d50f0307b7d3f93aad1536627d25def1d5f5d4952116acf78df96007",
+   "note": "The ground says \"incubated by the […]\". The number, unit and span match.",
+   "rests_on": [
+    "wp:Breeding/p2/s2"
+   ]
+  },
+  {
+   "bird": "Phylloscopus collybita",
+   "fact": "nest-h",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "The nest, top to bottom: usually 12.5 cm",
+   "key_sha256": "bb12dbc76bf2d1143a4fcf01d80caa8fe5dfaef1a2e2a6ab29752313f8eb687c",
+   "note": "The ground says \"The typical nest […] ... high\". \"Usually\" carries \"typical\", and top to bottom is the height.",
+   "rests_on": [
+    "wp:Breeding/p1/s6"
+   ]
+  },
+  {
+   "bird": "Phylloscopus collybita",
+   "fact": "nest-w",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "The nest, side to side: 11 cm",
+   "key_sha256": "cb2b536b0cdc8478be071d999b81e6210c5aa93106156e5648f18955cd474db5",
+   "note": "The ground gives \"The typical nest is ... 11 centimetres ... across\". The line drops \"typical\" (its sister line keeps \"usually\"), so it reads as if every nest were 11 cm wide.",
+   "rests_on": [
+    "wp:Breeding/p1/s6"
+   ]
+  },
+  {
+   "bird": "Phylloscopus collybita",
+   "fact": "nest1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The female builds the nest: a dome with its entrance in the side, on the ground or close to it, hidden among nettles, brambles or other thick low plants.",
+   "key_sha256": "c09b6ccfd20310dd4ac22471839cbc7552b4840152a166b2990127681f446784",
+   "note": "The grounds say \"The female builds […]\", that it \"has a side […] that it is in \"a concealed […]\".",
+   "rests_on": [
+    "wp:Breeding/p1/s4",
+    "wp:Breeding/p1/s5",
+    "wp:lead/p2/s4"
+   ]
+  },
+  {
+   "bird": "Phylloscopus collybita",
+   "fact": "eggs1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The eggs are cream-coloured with tiny spots that are ruddy, purple or blackish. The female sits on them; once the chicks are out she feeds them and keeps brooding them until they fledge, 14 to 15 days later.",
+   "key_sha256": "98b28d97b8ca840b7507131e5c11861e7bb87b46cb95e6d8d849d2ad95e2271d",
+   "note": "The grounds give \"cream-coloured eggs […] \"incubated by the female\". They also say \"The female broods […]\", counted from hatching as the line has it.",
+   "rests_on": [
+    "wp:Breeding/p2/s1",
+    "wp:Breeding/p2/s2",
+    "wp:Breeding/p2/s3"
+   ]
+  },
+  {
+   "bird": "Phylloscopus collybita",
+   "fact": "beh1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In the breeding season a male is highly territorial. He fiercely defends the core of his territory against other males.",
+   "key_sha256": "a8bca01ff69e839a1ca73d102a29a381c60955aa0782f70f369fbbf50d498023",
+   "note": "The ground says \"highly territorial during […] that the core territory \"is fiercely defended […]\". The line leaves out the size, which is allowed.",
+   "rests_on": [
+    "wp:Territory/p1/s1"
+   ]
+  },
+  {
+   "bird": "Phylloscopus collybita",
+   "fact": "terr",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "The core territory, across: usually 20 m",
+   "key_sha256": "eb777a1b699a630772b3fee426094115314b226450cbe1493b32a8350cdc7337",
+   "note": "The ground says \"a core territory […]\". \"Usually\" keeps the hedge, and the figure and unit match.",
+   "rests_on": [
+    "wp:Territory/p1/s1"
+   ]
+  },
+  {
+   "bird": "Phylloscopus collybita",
+   "fact": "beh2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "He is curious and fearless. If a stoat comes near the nest he attacks it, dangerous hunter though it is, and he goes for egg thieves such as the Eurasian jay.",
+   "key_sha256": "345f46b475052ce8a1edf7130fef55f6549819b409d732f528b23622ed9b307d",
+   "note": "The ground says \"inquisitive and fearless […]\". The line matches this.",
+   "rests_on": [
+    "wp:Territory/p1/s3"
+   ]
+  },
+  {
+   "bird": "Phylloscopus collybita",
+   "fact": "call1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It calls “hweet”. The willow warbler’s “hooeet” falls more clearly into two syllables.",
+   "key_sha256": "c25d20e3f7dd428a397355d7036afc46189c1dd41b8ce6368f1db40857c3a62e",
+   "note": "The source says the call is a […]'. The line says the same in plainer words.",
+   "rests_on": [
+    "wp:Description/p2/s3"
+   ]
+  },
+  {
+   "bird": "Phylloscopus collybita",
+   "fact": "which",
+   "kind": "say",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "The book’s “Northern Europe” is drawn as the map’s region of that name, every land of it, Iceland and the United Kingdom among them. “About this map” lists the places the book names that are not drawn.",
+   "key_sha256": "787a7cda98236da528c2ed3bce65e3391125f4a596d1eaaab5add5560a306e6e",
+   "note": "The grounds show the map's legend filling 'Northern Europe' and a list headed 'Named in the book, not drawn'. They never list which lands the map's Northern Europe region holds, so 'Iceland and the United Kingdom among them' is not carried, and no heading 'About this map' appears in the grounds.",
+   "rests_on": [
+    "range3"
+   ]
+  },
+  {
+   "bird": "Phylloscopus collybita",
+   "fact": "rng1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It nests from one side of Europe to the other and on through Asia as far as eastern Siberia. Northward it reaches about 70° north.",
+   "key_sha256": "f64fde1cf5295d058d2aa273727a4ccad10ca9b18085bafe6e42a1deab70da2e",
+   "note": "The source says it 'breeds across Europe […]'. The hedge 'about' is kept, and leaving out the isolated populations is allowed.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s1"
+   ]
+  },
+  {
+   "bird": "Phylloscopus collybita",
+   "fact": "rng2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It is a migrant. Winter finds it in the south and west of Europe, in southern Asia and in north Africa.",
+   "key_sha256": "98a77b9a95a045dc0c2f798dcd5d07799f67e56e2d0647451d8d207a0fd54520",
+   "note": "The source says 'a migratory passerine […]'. The line matches it.",
+   "rests_on": [
+    "wp:lead/p2/s1"
+   ]
+  },
+  {
+   "bird": "Phylloscopus collybita",
+   "fact": "rng2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "More and more now winter north of the old winter lands, above all on the coasts of southern England and in London, where the city air is mild.",
+   "key_sha256": "2d17a498beff06260e13b33c9b577bc220074ede2ff26e20c06f604e22841912",
+   "note": "The source says 'increasing tendency to winter ... well north of […]'. The line matches, and dropping 'in western Europe' is only an omission.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s8"
+   ]
+  },
+  {
+   "bird": "Phylloscopus collybita",
+   "fact": "rng3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "An 1899 book ends its range in the east at the valley of the Volga and has another bird beyond it, which it names the Siberian Chiffchaff, Phylloscopus tristis. Wikipedia’s article counts tristis as an eastern subspecies of this bird.",
+   "key_sha256": "e1b3fa2a2f5d023867387f70a127d6fc97f5fe9c04bffb6fd7e30b9c5e8daafa",
+   "note": "The book says the Volga limit holds 'In Northern Europe' and 'in summer'. The line drops that scope and can be read as ending the whole range at the Volga. The Wikipedia part ('eastern subspecies abietinus […]') is carried, and the book is an 1899 book as the grounds show.",
+   "rests_on": [
+    "range3",
+    "wp:Distribution_and_habitat/p1/s9"
+   ]
+  },
+  {
+   "bird": "Phylloscopus collybita",
+   "fact": "con1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its range is enormous, an estimated 10 million square kilometres, and Europe alone has 60 to 120 million of the birds.",
+   "key_sha256": "e79fbfb4d231a76269f9c3c40172362bf1e00b4a94cb5a6152bd26f364c8348a",
+   "note": "The source says 'enormous range, with […]' and '60–120 million […]'. The figures and the hedge are kept.",
+   "rests_on": [
+    "wp:Status/p1/s1"
+   ]
+  },
+  {
+   "bird": "Phylloscopus collybita",
+   "fact": "con2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "People affect it mainly in indirect ways: cats catch it, it flies into windows, buildings and cars, and woods are cleared. Only the last could seriously affect its numbers.",
+   "key_sha256": "2fa32a0e4ef2ec7e51a9cb070537aa39224b98cde9988e81d58805fdec832aca",
+   "note": "The source says 'The main effect […]' and 'Only the first […] [woodland clearance] has the potential […]'. The line reorders the list so that woodland clearance comes last, and 'the last' correctly points to it.",
+   "rests_on": [
+    "wp:Predators_and_threats/p3/s1",
+    "wp:Predators_and_threats/p3/s2"
+   ]
+  },
+  {
+   "bird": "Phylloscopus collybita",
+   "fact": "con2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Weasels, stoats and crows, the magpie for one, take fledglings, chicks and eggs of this ground nester; birds of prey, the sparrowhawk above all, hunt the grown birds.",
+   "key_sha256": "589b485cb94218898e0c4cb23e61ba02569f5868c98526044bf6c9f7881ca80f",
+   "note": "The source says 'Eggs, chicks and […]'. The line matches.",
+   "rests_on": [
+    "wp:Predators_and_threats/p1/s2"
+   ]
+  },
+  {
+   "bird": "Phylloscopus collybita",
+   "fact": "life1",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Ages regularly recorded: 3–4 years",
+   "key_sha256": "e1678ac56c016220f2cbd188a54f91e58bfd09d15955f1137670eae5902bcf5a",
+   "note": "The source says 'adults aged three […]'. The span, the unit and the name of the figure match.",
+   "rests_on": [
+    "wp:Predators_and_threats/p1/s1"
+   ]
+  },
+  {
+   "bird": "Phylloscopus collybita",
+   "fact": "life2",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "The record: over 7 years",
+   "key_sha256": "4b4e80c22bbcc463dcd33814eeab2f04bd43310426cb30d44d57458a5ec85476",
+   "note": "The ground says \"the record is […]\", which \"over 7 years\" renders faithfully, hedge included.",
+   "rests_on": [
+    "wp:Predators_and_threats/p1/s1"
+   ]
+  },
+  {
+   "bird": "Phylloscopus collybita",
+   "fact": "ff1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A chiffchaff dips its tail and then wags it sideways, which sets it apart from the other warblers of its genus. In India that has earned it the name “tailwagger”.",
+   "key_sha256": "5bb8e0f7e167b4d08cb4cc1e0f3bfe078893d756582fba271620748e60c95a66",
+   "note": "The ground has \"a dip, then […]\"; the line matches it.",
+   "rests_on": [
+    "wp:Description/p4/s4"
+   ]
+  },
+  {
+   "bird": "Phylloscopus collybita",
+   "fact": "ff2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Cuckoos, which get other birds to raise their young, now and then pick the chiffchaff as a host. They rarely succeed: it recognises an egg that does not mimic its own and rejects it.",
+   "key_sha256": "2713e4fabfd76e9a6c136f1d1808a745153acd0ffee5105de7320e20cfa982ba",
+   "note": "The ground says the bird is \"occasionally a […]\" and \"recognises and rejects […]\". \"Now and then\" and \"rarely succeed\" keep both hedges.",
+   "rests_on": [
+    "wp:Predators_and_threats/p2/s1"
+   ]
+  },
+  {
+   "bird": "Phylloscopus collybita",
+   "fact": "ff3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "When a male has found a female, he courts her with a slow flight like a butterfly’s.",
+   "key_sha256": "64c503e752de3104e5345660e4ac99584ff329c1540d9c44e66a46662a92ccf0",
+   "note": "The ground says \"When a female […]\"; the line says the same.",
+   "rests_on": [
+    "wp:Breeding/p1/s2"
+   ]
+  },
+  {
+   "bird": "Phylloscopus collybita",
+   "fact": "nam1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Some other languages of Europe have names much like it: Zilpzalp in German, tjiftjaf in Dutch, tiltaltti in Finnish, siff-saff in Welsh.",
+   "key_sha256": "e8aa7f1ece94ca91ee44652b4dc0b75d8b7d5cd66a4ca085ac3254a5013ec100",
+   "note": "The ground says \"similar names in […]\". The line keeps \"some\" and all four names are right.",
+   "rests_on": [
+    "wp:Etymology/p1/s1",
+    "wp:Etymology/p1/s2"
+   ]
+  },
+  {
+   "bird": "Phylloscopus collybita",
+   "fact": "nam2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The second word of its scientific name, collybita, goes back to a Greek word for a money changer: people heard coins jingle in its song.",
+   "key_sha256": "f2ccbcddfa9bdc816ddc4b237922bf5cf6b983f4a5476f507bc7fb49f6d1473d",
+   "note": "The ground says \"collybita is a […]\". \"Goes back to\" and \"heard coins jingle\" are plain restatements of this.",
+   "rests_on": [
+    "wp:Etymology/p1/s3"
+   ]
+  },
+  {
+   "bird": "Phylloscopus collybita",
+   "fact": "nam4",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1899 book calls it simply the Chiffchaff and gives it the scientific name Phylloscopus rufus, which Wikipedia’s article lists as an old synonym.",
+   "key_sha256": "24dc0759e5775d1d6603ca669d12e6b85b47d83aea22095c5536082574abac53",
+   "note": "The book is Saunders, An Illustrated Manual of British Birds, 1899, and it heads the entry \"THE CHIFFCHAFF. Phylloscopus rufus\". The article calls this \"An old synonym\", so the source kind, year and claim all match.",
+   "rests_on": [
+    "H:s",
+    "wp:Taxonomy/p3/s1"
+   ]
+  },
+  {
+   "bird": "Phylloscopus collybita",
+   "fact": "note-1",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "A beetle stands for “insects”, an 1899 book’s word. “Flies” is Wikipedia’s word.",
+   "key_sha256": "6c16de686063cd1c4e1f92c3a504647bee401ee18b65e0fd1f1214876f216954",
+   "note": "\"Insects\" comes from the 1899 book (\"Its food consists of insects\") and \"flies\" from Wikipedia (\"mainly flies\"). The beetle picture is judged a stand-in for \"insects\", which the note correctly reports.",
+   "rests_on": [
+    "wp:Feeding/p1/s2",
+    "food1"
+   ]
+  },
+  {
+   "bird": "Phylloscopus collybita",
+   "fact": "note-2",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "Both measures are those of a typical nest.",
+   "key_sha256": "d8cd04b1da3820027e0e3518215fd3489ee2bd3998eda2359f661766fba6e13c",
+   "note": "The two nest measures rest on \"The typical nest […] high and 11 centimetres across\", so the note is right about them. \"Both\" must mean those two, since the 10–12 cm length is the bird's; the page's \"usually\" on the height is not this item's line.",
+   "rests_on": [
+    "wp:Description/p1/s1",
+    "wp:Breeding/p1/s6",
+    "wp:Breeding/p1/s6"
+   ]
+  },
+  {
+   "bird": "Phylloscopus collybita",
+   "fact": "note-3",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “very rare to the north-west of the Great Glen, while merely a straggler to the Outer Hebrides and Orkneys”, and the map does not draw it: a part of Scotland told by a glen and a direction, and two groups of islands where the book has the bird only as a straggler; no area of the map’s set has these names.",
+   "key_sha256": "10dcfeb957d947b373706773430999924ec0237b49817a71c7c30907c0935117",
+   "note": "The book's words \"very rare to the north-west of the Great Glen, while merely a straggler to the Outer Hebrides and Orkneys\" are quoted correctly. They name a part of Scotland by a glen and a direction, plus two island groups where the bird is only a straggler, so leaving them undrawn is correctly explained.",
+   "rests_on": [
+    "range2"
+   ]
+  },
+  {
+   "bird": "Phylloscopus collybita",
+   "fact": "note-4",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “a few birds often pass the winter in various sheltered portions of our islands, especially in Devon and Cornwall”, and the map does not draw it: “our islands” is no name of an area, and Devon and Cornwall are counties, which the map’s set does not have; the book speaks of a few birds.",
+   "key_sha256": "2b40ebc97458d591a47f80e0d1b980da66e4763f4ccc105032c07a6db4e7317f",
+   "note": "The book's words are \"a few birds often pass the winter in various sheltered portions of our islands, especially in Devon and Cornwall\". \"Our islands\" names no area, the map's set shows no Devon or Cornwall, and \"a few birds\" is the book's own hedge.",
+   "rests_on": [
+    "voice1"
+   ]
+  },
+  {
+   "bird": "Phylloscopus collybita",
+   "fact": "note-5",
+   "kind": "note",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "The book names “to a little above the Arctic circle and as far east as the valley of the Volga, beyond which it is replaced by the Siberian Chiffchaff”, and the map does not draw it: two limits, a line round the globe and the valley of a river, and beyond them a bird that the book counts as another species; the set’s “Volga (Russia)” is a district of Russia, not the valley.",
+   "key_sha256": "f9648029ca8326fe2bde6c8fadd2a5abaf799cdfcfe9318684e4ef5996a8be52",
+   "note": "The two limits (\"a little above the Arctic circle\", \"the valley of the Volga\") and the bird beyond them (\"replaced by the Siberian Chiffchaff, Phylloscopus tristis\") are the book's. Nothing given here shows that the map's set has an area \"Volga (Russia)\" or what that area is, so that claim is not carried.",
+   "rests_on": [
+    "range3"
+   ]
+  },
+  {
+   "bird": "Phylloscopus collybita",
+   "fact": "note-6",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “as far as the shores and islands of the Mediterranean, and is more or less resident south of the Pyrenees and the Alps”, and the map does not draw it: a limit (“as far as”), the shores of a sea and two ranges of mountains; the book names no land there.",
+   "key_sha256": "9c7694ff5e476fd2c92261954530041508103ece980086d49a01326f4d3f5ec5",
+   "note": "\"As far as the shores and islands of the Mediterranean\" is a limit, and \"south of the Pyrenees and the Alps\" is a direction from two mountain ranges. No land of the set is named there.",
+   "rests_on": [
+    "habitat2"
+   ]
+  },
+  {
+   "bird": "Phylloscopus collybita",
+   "fact": "note-7",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “instances are on record in England of the nest having been found”, and the map does not draw it: England is named for a few nests found unusually high, not as a part of the range by itself; it lies inside the Northern Europe that is filled.",
+   "key_sha256": "e8c48f426be16960d5f427c51e0f798a488e1e4f42d7500d5932da39324a3264",
+   "note": "England is named only in \"instances are on record in England of the nest having been found from three to nine feet up\", against the usual nest \"near to, but a little above the ground\". The map's Northern Europe holds the United Kingdom.",
+   "rests_on": [
+    "size1"
+   ]
+  },
+  {
+   "bird": "Phylloscopus collybita",
+   "fact": "note-8",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "Filled from a book of 1899: Northern Europe, Ireland and Scotland. Filled for sentences of Wikipedia’s: the rest of Europe, Russia in Asia, Northern Africa and Southern Asia. East of the Volga the map follows Wikipedia, not the book. Of Asia only Russia’s part is drawn as breeding land, and no winter is drawn in Europe. Iceland and the Faroe Islands, which no line below names, are filled with Northern Europe.",
+   "key_sha256": "10ed089f914258bf0abbde3af619f7668e663d667bafa69aaf99d04e001a848c",
+   "note": "The map lists Breeds: Northern Europe, Ireland, the other European areas and Russia (in Asia); Lives: Scotland; Winters: Northern Africa and Southern Asia only. Its Northern Europe holds Iceland and the Faroe Islands, so every statement of the note matches the map as given.",
+   "rests_on": [
+    "range3",
+    "habitat1",
+    "range2",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:lead/p2/s1",
+    "wp:lead/p2/s1",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:lead/p2/s1",
+    "wp:Distribution_and_habitat/p1/s8",
+    "range3",
+    "wp:Distribution_and_habitat/p1/s9"
+   ]
+  },
+  {
+   "bird": "Phylloscopus collybita",
+   "fact": "note-9",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "Like most small birds, many die before they are a year old.",
+   "key_sha256": "ff43c61fb6d51e1fc96f60fdfbe69f336fc54520d8960656991794c72c51a49a",
+   "note": "The grounds say \"As with most […]\".",
+   "rests_on": [
+    "wp:Predators_and_threats/p1/s1",
+    "wp:Predators_and_threats/p1/s1"
+   ]
+  },
+  {
+   "bird": "Phylloscopus collybita",
+   "fact": "map-1",
+   "kind": "map",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "On the map the area “Northern Europe” (a subregion of the map’s set; it holds: Åland, Denmark, Estonia, Finland, Faroe Islands, United Kingdom, Guernsey, Isle of Man, Ireland, Iceland, Jersey, Lithuania, Latvia, Norway, Sweden) is filled whole and listed under “Breeds”, for these words of the book: “In Northern Europe the Chiffchaff ranges in summer”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "ed8a0f4da1f5755092e8f78eeab821b5a44f363fb28d7dc0e50cd6dd8662ced8",
+   "note": "The book says only that the Chiffchaff \"ranges in summer\" in Northern Europe. It does not say there that the bird nests, which the legend's \"Breeds\" asks for.",
+   "rests_on": [
+    "range3"
+   ]
+  },
+  {
+   "bird": "Phylloscopus collybita",
+   "fact": "map-2",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Ireland” (a country of the map’s set) is filled whole and listed under “Breeds”, for these words of the book: “In Ireland it breeds”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "60cc8958fed02ab1fe29debef8dff5745255c4524165d1efa7d923468ec4f48d",
+   "note": "The book says \"In Ireland it breeds in every wooded district\", which names the area and says the bird nests there.",
+   "rests_on": [
+    "habitat1"
+   ]
+  },
+  {
+   "bird": "Phylloscopus collybita",
+   "fact": "map-3",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Scotland” (a subunit of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “In Scotland it is everywhere much scarcer than the Willow-Wren”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "1b0a1049c5ecb8b7984dbf7d24a62d8b33e9c1765ee5e7c93cd0445e99123b0a",
+   "note": "\"In Scotland it is everywhere much scarcer than the Willow-Wren\" says the bird is found there. It is \"very rare\" north-west of the Great Glen and only a straggler to the Outer Hebrides and Orkneys, so the book means only part of Scotland, which the rule allows.",
+   "rests_on": [
+    "range2"
+   ]
+  },
+  {
+   "bird": "Phylloscopus collybita",
+   "fact": "map-4",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the areas “Western Europe”, “Eastern Europe”, “Albania”, “Andorra”, “Bosnia and Herzegovina”, “Balearic Islands”, “Spain (main part)”, “Corsica”, “Greece”, “Croatia”, “Italy”, “North Macedonia”, “Malta”, “Montenegro”, “Portugal (main part)”, “San Marino”, “Serbia”, “Slovenia” and “Vatican City” are filled and listed under “Breeds”, for these words of Wikipedia’s: “Europe”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "b9a33843e46ea3f4a643b19336ff380ed65637c5fed38f4babd594595fdf3936",
+   "note": "The sentence says \"breeds across Europe\" without a hedge. The isolated populations it names are of northwest Africa, Turkey and Iran, not of these European areas.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s1"
+   ]
+  },
+  {
+   "bird": "Phylloscopus collybita",
+   "fact": "map-5",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Russia (in Asia)” is filled and listed under “Breeds”, for these words of Wikipedia’s: “eastern Siberia”. The page fills it by this clause of its rule: the sentence names the land as an end of the bird’s range, and on the map it joins the other fills.",
+   "key_sha256": "92a19dcff43b5be84f2e3d8a6d906f41fc65af7f55bdd1ac1aea9d2600cfb543",
+   "note": "\"breeds across Europe […]\": breeding runs across Asia up to and including eastern Siberia, which lies in Russia (in Asia). The fill covers more of that area than the sentence names, but it does name the land as the eastern end of the breeding range.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s1"
+   ]
+  },
+  {
+   "bird": "Phylloscopus collybita",
+   "fact": "map-6",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Northern Africa” is filled and listed under “Winters”, for these words of Wikipedia’s: “north Africa”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "a2b15da57e24c57ae7a63f7301a225694bbfb6741e55c6dbc144a2a04facb94c",
+   "note": "\"winters in ... north Africa\" names north Africa as a wintering place, with no hedge.",
+   "rests_on": [
+    "wp:lead/p2/s1"
+   ]
+  },
+  {
+   "bird": "Phylloscopus collybita",
+   "fact": "map-7",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Southern Asia” is filled and listed under “Winters”, for these words of Wikipedia’s: “southern Asia”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "9b5dc2172c89e75b60e4914252d224afb7d3bf10ce876614d4124c9976bcbefb",
+   "note": "\"winters in ... southern Asia\" names southern Asia as a wintering place, with no hedge.",
+   "rests_on": [
+    "wp:lead/p2/s1"
+   ]
+  },
+  {
+   "bird": "Phylloscopus collybita",
+   "fact": "status-read-1",
+   "kind": "status",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wikidata gives this bird the Red List status “least concern” (from the Red List’s edition of 2021). The sentence of Wikipedia’s given as the ground states no other Red List status of the bird, and no newer year for its Red List status: the page need not show it beside Wikidata’s.",
+   "key_sha256": "f36f664c42550e89a0f0f887925b36258d7a7ea49265aa92fcc4d2ed838808f3",
+   "note": "The sentence speaks of the Red List's population-decline criterion (\"not believed to […]\"). It states no status and no year.",
+   "rests_on": [
+    "wp:Status/p1/s2"
+   ]
+  },
+  {
+   "bird": "Phylloscopus collybita",
+   "fact": "status-read-2",
+   "kind": "status",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wikidata gives this bird the Red List status “least concern” (from the Red List’s edition of 2021). The sentence of Wikipedia’s given as the ground states no other Red List status of the bird, and no newer year for its Red List status: the page need not show it beside Wikidata’s.",
+   "key_sha256": "f02a06dd70b238136712c5b0ca10e23546a854262708df63a1a7331cafe970d0",
+   "note": "\"evaluated as \\\"least concern\\\"\" matches Wikidata's status, and the sentence gives no newer year.",
+   "rests_on": [
+    "wp:Status/p1/s3"
+   ]
+  },
+  {
+   "bird": "Phylloscopus collybita",
+   "fact": "label-1",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "It sings its own name",
+   "key_sha256": "ad459103b254a26d916936bf6069baa7e1ebaff846e83d6c98971df89a4a79c9",
+   "note": "\"gets its name […]\" and \"English name is onomatopoeic\" carry the title.",
+   "rests_on": [
+    "wp:Description/p2/s1",
+    "wp:Etymology/p1/s1",
+    "wp:Description/p2/s2",
+    "voice1",
+    "wp:Description/p4/s1"
+   ]
+  },
+  {
+   "bird": "Phylloscopus collybita",
+   "fact": "label-2",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wings spread",
+   "key_sha256": "def49bb6b9e37eec582b8b4a6e9f8aee084e7f13c94e1f8716a5112ba52be6b7",
+   "note": "Wikidata says \"wingspan: 18 centimetre\", so \"Wings spread\" names the figure rightly.",
+   "rests_on": [
+    "wd:P2050"
+   ]
+  },
+  {
+   "bird": "Phylloscopus collybita",
+   "fact": "label-3",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wikidata’s figure.",
+   "key_sha256": "b8aa5bcb83f4641790e617f66c84b7f77c7c1fbe40e99eae9c88fac9c94b8f5e",
+   "note": "The 18 cm figure is from Wikidata's item Q185784 (\"wingspan: 18 centimetre\").",
+   "rests_on": [
+    "wd:P2050"
+   ]
+  },
+  {
+   "bird": "Phylloscopus collybita",
+   "fact": "label-4",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Size and look",
+   "key_sha256": "1cb5d15f052c6d35ea8413dc57a7f82a15914478a56a17b3ee888994e0213c9e",
+   "note": "Under the title stand the length, wingspan and weights and the description of the plumage, legs and bill, which together are size and look.",
+   "rests_on": [
+    "wp:Description/p1/s1",
+    "wd:P2050",
+    "wp:Description/p1/s2",
+    "wp:Description/p1/s3",
+    "wp:Description/p1/s4"
+   ]
+  },
+  {
+   "bird": "Phylloscopus collybita",
+   "fact": "label-5",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Eggs in a clutch",
+   "key_sha256": "a117d7211ccf35ed22ca64ee87e1bd43a1b36853bc011383afbc3007f35364e2",
+   "note": "\"The clutch is […]) ... eggs\" is a count of eggs in a clutch.",
+   "rests_on": [
+    "wp:Breeding/p2/s1"
+   ]
+  },
+  {
+   "bird": "Phylloscopus collybita",
+   "fact": "label-6",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1899 book says:",
+   "key_sha256": "e147be46a90bf12009ac0652d174a3cda69d3129b0793a35e9392e5aa9f5a936",
+   "note": "The ground is Howard Saunders, An Illustrated Manual of British Birds, 1899, p. 68. It is a book of 1899 and it says 'commonly 6 in number'.",
+   "rests_on": [
+    "nest2"
+   ]
+  },
+  {
+   "bird": "Phylloscopus collybita",
+   "fact": "label-7",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "The bird’s length",
+   "key_sha256": "e729d371a8151b95436131ba164ea03b71dce1646691a9fa0a9473a13dc0a932",
+   "note": "The row stands over '10–12 cm', and the sentence says the bird is '10–12 centimetres […]'. So the figure is the bird's length.",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Phylloscopus collybita",
+   "fact": "label-8",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the game card, the nest is:",
+   "key_sha256": "19f3a8ba3a7a2b020a456259400214430df6aa798abd50db80fc9d96e3c66471",
+   "note": "The game card prints 'nest: ground', and the page shows 'ground' under the words naming the card's nest.",
+   "rests_on": [
+    "card:nest"
+   ]
+  },
+  {
+   "bird": "Phylloscopus collybita",
+   "fact": "label-9",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Behaviour and voice",
+   "key_sha256": "1f82dfaf246090105079643178c366297fa7a10b90454c043d7a2074c359e9ca",
+   "note": "What stands under the title is territorial behaviour, defence against predators and the call 'hweet'. All of it is behaviour or voice, so the title claims nothing more.",
+   "rests_on": [
+    "wp:Territory/p1/s1",
+    "wp:Territory/p1/s1",
+    "wp:Territory/p1/s3",
+    "wp:Description/p2/s3"
+   ]
+  },
+  {
+   "bird": "Phylloscopus collybita",
+   "fact": "label-10",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Conservation and life span",
+   "key_sha256": "4692aa6b379cade8e9b3159d65e68f790bba9051826254f59db55d20afb7a113",
+   "note": "Under the title stand the Red List status (Least Concern), range and population, human effects, predators, and ages ('three to four years', 'more than seven years'). These are conservation and life span matters, so the title claims nothing beyond them.",
+   "rests_on": [
+    "wd:P141",
+    "wp:Status/p1/s1",
+    "wp:Predators_and_threats/p3/s1",
+    "wp:Predators_and_threats/p3/s2",
+    "wp:Predators_and_threats/p1/s2",
+    "wp:Predators_and_threats/p1/s1",
+    "wp:Predators_and_threats/p1/s1"
+   ]
+  },
+  {
+   "bird": "Phylloscopus collybita",
+   "fact": "nest-w",
+   "kind": "fig",
+   "round": "602",
+   "verdict": "true",
+   "line": "A typical nest, side to side: 11 cm",
+   "key_sha256": "f0c4f7d184eee9db2807bed21b67fb81ef0cf4504219cf10ee389b34991b35a8",
+   "note": "The source says \"11 centimetres (4.3 […]\" of \"The typical nest\", which matches the line's name, figure and unit.",
+   "rests_on": [
+    "wp:Breeding/p1/s6"
+   ]
+  },
+  {
+   "bird": "Phylloscopus collybita",
+   "fact": "which",
+   "kind": "say",
+   "round": "602",
+   "verdict": "doubt",
+   "line": "“Northern Europe” is filled whole, as the map’s own region of that name; the book has the bird reach only a little above the Arctic Circle there. Scotland is filled, though the book calls the bird much scarcer there. The list “Named in the book, not drawn” has the rest.",
+   "key_sha256": "d9f05383bec370a47ddbf049c0888df103ee34959345e9b76cf757d116600bfc",
+   "note": "The book says \"much scarcer than the Willow-Wren\". Without that comparison, \"much scarcer there\" can be read as scarce in absolute terms or scarcer than elsewhere. The Northern Europe part (\"to a little above the Arctic circle\") and the fills agree with the map.",
+   "rests_on": [
+    "range3",
+    "range2"
+   ]
+  },
+  {
+   "bird": "Phylloscopus collybita",
+   "fact": "rng3",
+   "kind": "say",
+   "round": "602",
+   "verdict": "true",
+   "line": "An 1899 book has it range in summer, in Northern Europe, as far east as the valley of the Volga; beyond that, it says, the Siberian Chiffchaff, Phylloscopus tristis, replaces it. Wikipedia’s article counts tristis as an eastern subspecies of this bird.",
+   "key_sha256": "8891a0d52e0c7a9cebba9050682620fbd99c815f57403e88e039339dc8056679",
+   "note": "The book gives \"ranges in summer... as far east as the valley of the Volga, beyond which it is replaced by the Siberian Chiffchaff, Phylloscopus tristis\". Wikipedia's article speaks of \"visitors of the […]\".",
+   "rests_on": [
+    "range3",
+    "wp:Distribution_and_habitat/p1/s9"
+   ]
+  },
+  {
+   "bird": "Phylloscopus collybita",
+   "fact": "note-2",
+   "kind": "note",
+   "round": "602",
+   "verdict": "doubt",
+   "line": "Both measures are those of a typical nest.",
+   "key_sha256": "3e703ca9ca2fe44ff31c4bd3738f6e47b3432a16a7f73ec62334e192bfc36ff3",
+   "note": "Of the measures shown, only the nest's \"12.5 centimetres high and 11 centimetres across\" are of \"The typical nest\". The ruler's grounds also include the body length \"10–12 centimetres\", so it is unclear which two measures \"Both\" means.",
+   "rests_on": [
+    "wp:Description/p1/s1",
+    "wp:Breeding/p1/s6",
+    "wp:Breeding/p1/s6"
+   ]
+  },
+  {
+   "bird": "Phylloscopus collybita",
+   "fact": "note-5",
+   "kind": "note",
+   "round": "602",
+   "verdict": "true",
+   "line": "The book names “to a little above the Arctic circle and as far east as the valley of the Volga, beyond which it is replaced by the Siberian Chiffchaff”, and the map does not draw it: two limits, a line round the globe and the valley of a river, and beyond them a bird that the book counts as another species.",
+   "key_sha256": "0e99d1007b05e272fb258ad6918bdcb0e7a26b0e0118f34ed9e34b0763697922",
+   "note": "The book names the limits \"to a little above the Arctic circle\" and \"as far east as the valley of the Volga\". Beyond them it puts \"the Siberian Chiffchaff, Phylloscopus tristis\", which it treats as a separate species under its own name.",
+   "rests_on": [
+    "range3"
+   ]
+  },
+  {
+   "bird": "Phylloscopus collybita",
+   "fact": "note-8",
+   "kind": "note",
+   "round": "602",
+   "verdict": "true",
+   "line": "From a book of 1899: Northern Europe, Ireland and Scotland; Northern Europe is marked “Lives” because the book says only that the bird ranges there in summer. From sentences of Wikipedia’s: the rest of Europe, Russia in Asia, Northern Africa and Southern Asia. East of the Volga the map follows Wikipedia, not the book. Of Asia only Russia’s part is drawn as breeding land; no winter is drawn in Europe. Iceland and the Faroe Islands, which no line below names, are filled with Northern Europe.",
+   "key_sha256": "c47ad29a769d279e48c1803dd3ca976515a563424ebd779922dade57a003def0",
+   "note": "The map lists Lives: Northern Europe, Scotland; Breeds: Ireland and the European areas from Wikipedia plus Russia (in Asia); Winters: Northern Africa and Southern Asia only, so no winter area in Europe. Iceland and the Faroe Islands lie within the filled Northern Europe area, and no line names them.",
+   "rests_on": [
+    "range3",
+    "habitat1",
+    "range2",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:lead/p2/s1",
+    "wp:lead/p2/s1",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:lead/p2/s1",
+    "wp:Distribution_and_habitat/p1/s8",
+    "range3",
+    "wp:Distribution_and_habitat/p1/s9"
+   ]
+  },
+  {
+   "bird": "Phylloscopus collybita",
+   "fact": "map-1",
+   "kind": "map",
+   "round": "602",
+   "verdict": "true",
+   "line": "On the map the area “Northern Europe” (a subregion of the map’s set; it holds: Åland, Denmark, Estonia, Finland, Faroe Islands, United Kingdom, Guernsey, Isle of Man, Ireland, Iceland, Jersey, Lithuania, Latvia, Norway, Sweden) is filled whole and listed under “Lives”, for these words of the book: “In Northern Europe the Chiffchaff ranges in summer”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "882f3943690dd5917798c9db824dc7133369f59fce3f4f898bbc2a78ee55945d",
+   "note": "The book's words name \"Northern Europe\" and say the bird \"ranges in summer\" there, which fits \"Lives\". The book likely means only part of the area, which is no fault under the rule.",
+   "rests_on": [
+    "range3"
+   ]
+  },
+  {
+   "bird": "Phylloscopus collybita",
+   "fact": "map-3",
+   "kind": "map",
+   "round": "602",
+   "verdict": "true",
+   "line": "On the map the area “Northern Ireland” (a subunit of the map’s set) is filled whole and listed under “Breeds”, for these words of the book: “In Ireland it breeds”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "32b84e5883fdc848a37462948b6c1e58034a4a3ec0e3b46e7cd8b7e850440864",
+   "note": "\"In Ireland it breeds in every wooded district\": the 1899 name Ireland covers the whole island, Northern Ireland included, so Breeds is carried.",
+   "rests_on": [
+    "habitat1"
+   ]
+  },
+  {
+   "bird": "Phylloscopus collybita",
+   "fact": "which",
+   "kind": "say",
+   "round": "603",
+   "verdict": "true",
+   "line": "“Northern Europe” is filled whole, as the map’s own region of that name; the book has the bird reach only a little above the Arctic Circle there. Scotland is filled, though the book calls the bird much scarcer there than the Willow-Wren. The list “Named in the book, not drawn” has the rest.",
+   "key_sha256": "37e0886198f6276cc6164622798e54675ee214d084ec8d753af37c389a2c64ca",
+   "note": "The book says the bird \"ranges in summer to a little above the Arctic circle\" in Northern Europe and that \"In Scotland it is everywhere much scarcer than the Willow-Wren\". The map lists Northern Europe and Scotland under Lives and has a \"Named in the book, not drawn\" list, so the line matches its grounds.",
+   "rests_on": [
+    "range3",
+    "range2"
+   ]
+  },
+  {
+   "bird": "Phylloscopus collybita",
+   "fact": "note-7",
+   "kind": "note",
+   "round": "603",
+   "verdict": "doubt",
+   "line": "From a book of 1899: Northern Europe, Ireland and Scotland; Northern Europe is marked “Lives” because the book says only that the bird ranges there in summer. From sentences of Wikipedia’s: the rest of Europe, Russia in Asia, Northern Africa and Southern Asia. East of the Volga the map follows Wikipedia, not the book. Of Asia only Russia’s part is drawn as breeding land; no winter is drawn in Europe. Iceland and the Faroe Islands, which no line below names, are filled with Northern Europe.",
+   "key_sha256": "a13d5ec437799c8572df3d8978ffcaeee0d58b5fcc900be84806c561efee6e6d",
+   "note": "Most of the note matches the map: Lives for Northern Europe from \"ranges in summer\", Breeds in Asia only for Russia (in Asia), and Winters only for Northern Africa and Southern Asia. But no ground shows that Iceland and the Faroe Islands fall within the map's \"Northern Europe\" or that no line names them, so that last sentence cannot be checked.",
+   "rests_on": [
+    "range3",
+    "habitat1",
+    "range2",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:lead/p2/s1",
+    "wp:lead/p2/s1",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:lead/p2/s1",
+    "range3",
+    "wp:Distribution_and_habitat/p1/s9"
+   ]
+  },
+  {
+   "bird": "Phylloscopus collybita",
+   "fact": "note-7",
+   "kind": "note",
+   "round": "604",
+   "verdict": "true",
+   "line": "From a book of 1899: Northern Europe, Ireland and Scotland; Northern Europe is marked “Lives” because the book says only that the bird ranges there in summer. From sentences of Wikipedia’s: the rest of Europe, Russia in Asia, Northern Africa and Southern Asia. East of the Volga the map follows Wikipedia, not the book. Of Asia only Russia’s part is drawn as breeding land; no winter is drawn in Europe.",
+   "key_sha256": "5b21f0b26485f04aec7ba75a8983388aba9c54c37749d580821570a5e8f73e86",
+   "note": "The note matches the map line. Lives covers Northern Europe (the book's 'ranges in summer') and Scotland; Breeds covers Ireland and the rest of Europe plus 'Russia (in Asia)' only, from 'breeds across Europe […]'; Winters covers only 'Northern Africa, Southern Asia', so no winter is drawn in Europe. The Volga remark rests on the book's 'as far east as the valley of the Volga' and the article counting tristis as a subspecies.",
+   "rests_on": [
+    "range3",
+    "habitat1",
+    "range2",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:lead/p2/s1",
+    "wp:lead/p2/s1",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:lead/p2/s1",
+    "range3",
+    "wp:Distribution_and_habitat/p1/s9"
+   ]
+  },
+  {
+   "bird": "Phylloscopus collybita",
+   "fact": "which",
+   "kind": "say",
+   "round": "641",
+   "verdict": "doubt",
+   "line": "“Northern Europe” is filled whole, as the map’s own region of that name; the book has the bird reach only a little above the Arctic Circle there. That region of the map also holds Iceland, the Faroe Islands, Svalbard and Jan Mayen, which the book does not name. Scotland is filled, though the book calls the bird much scarcer there than the Willow-Wren. The list “Named in the book, not drawn” has the rest.",
+   "key_sha256": "4b69e661b156f90b564836267203f0e762f23a5819afde1aa84d673adbd85f16",
+   "note": "The grounds support the rest: the legend fills Northern Europe and Scotland as Lives, the book says the bird 'ranges in summer to a little above the Arctic circle' and is 'everywhere much scarcer than the Willow-Wren' in Scotland, and the 'Named in the book, not drawn' list holds the other phrases. But nothing in the grounds says the map's 'Northern Europe' region holds Iceland, the Faroe Islands, Svalbard and Jan Mayen, so that claim cannot be checked.",
+   "rests_on": [
+    "range3",
+    "range2"
+   ]
+  },
+  {
+   "bird": "Phylloscopus collybita",
+   "fact": "which",
+   "kind": "say",
+   "round": "642",
+   "verdict": "true",
+   "line": "“Northern Europe” is filled whole, as the map’s own region of that name; the book has the bird reach only a little above the Arctic Circle there. Nor does the book name Iceland, the Faroe Islands, Svalbard or Jan Mayen. Scotland is filled, though the book calls the bird much scarcer there than the Willow-Wren. The list “Named in the book, not drawn” has the rest.",
+   "key_sha256": "8aa73b5bbf102cbdec39be6cae30a49c22480a51b0383b777591accb211131cb",
+   "note": "The map lists \"Lives: Northern Europe, Scotland\", and the book says the bird \"ranges in summer to a little above the Arctic circle\" and is \"everywhere much scarcer than the Willow-Wren\" in Scotland. Neither book sentence given names Iceland, the Faroe Islands, Svalbard or Jan Mayen, and the \"Named in the book, not drawn\" list holds the remaining phrases; the line's omission of \"in summer\" is a leaving-out, not a fault.",
+   "rests_on": [
+    "range3",
+    "range2"
+   ]
+  },
+  {
+   "bird": "Phylloscopus collybita",
+   "fact": "which",
+   "kind": "say",
+   "round": "644",
+   "verdict": "true",
+   "line": "“Northern Europe” is filled whole, as the map’s own region of that name; the book has the bird reach only a little above the Arctic Circle there and does not name Iceland, the Faroe Islands, Svalbard or Jan Mayen. Scotland is filled, though the book calls the bird much scarcer there than the Willow-Wren. The list “Named in the book, not drawn” has the rest.",
+   "key_sha256": "16a8c92f531f5766f7f48eca1936b0b918987656160d4eddca69901f37f32b6d",
+   "note": "The map lists \"Lives: Northern Europe, Scotland\", and the book says \"In Northern Europe the Chiffchaff ranges in summer to a little above the Arctic circle\" and names none of those islands. It also says \"In Scotland it is everywhere much scarcer than the Willow-Wren\", and the list \"Named in the book, not drawn\" holds the book's remaining phrases; the line only drops \"in summer\", which is an omission, not a fault.",
+   "rests_on": [
+    "range3",
+    "range2"
+   ]
+  }
+ ]
+}

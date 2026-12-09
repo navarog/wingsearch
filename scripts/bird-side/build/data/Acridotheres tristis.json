@@ -1,0 +1,1142 @@
+{
+ "schema": "bird-side/1",
+ "scientific": "Acridotheres tristis",
+ "common": "Common Myna",
+ "card": {
+  "id": 372,
+  "common": "Common Myna",
+  "set": "asia",
+  "points": 1.0,
+  "wingspan_cm": 35,
+  "egg_limit": 4.0,
+  "nest": "cavity",
+  "habitats": [
+   "grassland"
+  ],
+  "food": {
+   "invertebrate": 1,
+   "seed": 1
+  },
+  "food_or": true,
+  "food_alt": false,
+  "continents": [
+   "Asia"
+  ],
+  "fact_line": "Mynas are skilled mimics and can imitate human speech.",
+  "power": "Copy the “When Activated” (brown) power of a bird in the [grassland] of the player on your left.",
+  "color": "brown",
+  "predator": false,
+  "from": "the site’s repository (github.com/navarog/wingsearch), src/assets/data/master.json at commit a9ccdc7 of its master branch (4 Dec 2026, 18:32 UTC)"
+ },
+ "names": [],
+ "headings": [
+  {
+   "id": "s",
+   "volume": "legge1880-2",
+   "leaf": 42,
+   "page": "670",
+   "lines": [
+    [
+     42,
+     8
+    ],
+    [
+     42,
+     9
+    ]
+   ],
+   "parts": [
+    {
+     "leaf": 42,
+     "page": "670",
+     "text_layer": "ACRIDOTHERES MELANOSTERNUS. (THE CEYLONESE MYNA.)",
+     "text": "ACRIDOTHERES MELANOSTERNUS. (THE CEYLONESE MYNA.)",
+     "differences": []
+    }
+   ],
+   "level": "species",
+   "speaks_of": "“The Ceylonese Myna”, Acridotheres melanosternus, “Peculiar to Ceylon”: the island’s form of the card’s species, which the book of 1880 counts as a species of its own and calls “a closely allied race or subspecies of the Indian bird (A. tristis)”; “Acridotheres tristis, Blyth” stands first among the names under the heading",
+   "scan": "https://archive.org/details/historyofbirdsof02legg/page/n41/mode/1up",
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  }
+ ],
+ "items": [
+  {
+   "id": "range1",
+   "kind": "quotation",
+   "volume": "legge1880-2",
+   "leaf": 43,
+   "page": "671",
+   "lines": [
+    [
+     43,
+     1
+    ],
+    [
+     43,
+     4
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 43,
+     "page": "671",
+     "text_layer": "The Ceylonese Myna forms a closely allied race or subspecies of the Indian bird (A. tristis), differing from the latter in its darker plumage, both as regards the back and flanks, and likewise in the black coloration of the centre of the breast and upper border of the white abdomen, on the strength of which latter character I have established its rank as an island race.",
+     "text": "The Ceylonese Myna forms a closely allied race or subspecies of the Indian bird (A. tristis), differing from the latter in its darker plumage, both as regards the back and flanks, and likewise in the black coloration of the centre of the breast and upper border of the white abdomen, on the strength of which latter character I have established its rank as an island race.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/historyofbirdsof02legg/page/n42/mode/1up",
+   "scans": [
+    "https://archive.org/details/historyofbirdsof02legg/page/n42/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "range3",
+   "kind": "quotation",
+   "volume": "legge1880-2",
+   "leaf": 43,
+   "page": "671",
+   "lines": [
+    [
+     43,
+     20
+    ],
+    [
+     43,
+     22
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 43,
+     "page": "671",
+     "text_layer": "Distribution.—This well-known bird is exceedingly abundant in the cultivated portions of Ceylon, frequenting both sides of the island alike, and being as numerous in the hot districts of the north as in the more humid region comprised in the south-west corner.",
+     "text": "Distribution.—This well-known bird is exceedingly abundant in the cultivated portions of Ceylon, frequenting both sides of the island alike, and being as numerous in the hot districts of the north as in the more humid region comprised in the south-west corner.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/historyofbirdsof02legg/page/n42/mode/1up",
+   "scans": [
+    "https://archive.org/details/historyofbirdsof02legg/page/n42/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "range5",
+   "kind": "quotation",
+   "volume": "legge1880-2",
+   "leaf": 43,
+   "page": "671",
+   "lines": [
+    [
+     43,
+     30
+    ],
+    [
+     43,
+     31
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 43,
+     "page": "671",
+     "text_layer": "Its near ally in India is a very abundant bird and is scattered over all the low country of the empire, extending into Burmah and Tenasserim.",
+     "text": "Its near ally in India is a very abundant bird and is scattered over all the low country of the empire, extending into Burmah and Tenasserim.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/historyofbirdsof02legg/page/n42/mode/1up",
+   "scans": [
+    "https://archive.org/details/historyofbirdsof02legg/page/n42/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "habits1",
+   "kind": "quotation",
+   "volume": "legge1880-2",
+   "leaf": 43,
+   "page": "671",
+   "lines": [
+    [
+     43,
+     36
+    ],
+    [
+     43,
+     36
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 43,
+     "page": "671",
+     "text_layer": "Habits —This Myna takes the place in Ceylon of the English Starling.",
+     "text": "Habits.—This Myna takes the place in Ceylon of the English Starling.",
+     "differences": [
+      {
+       "text_layer": "Habits —This",
+       "scan": "Habits.—This"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/historyofbirdsof02legg/page/n42/mode/1up",
+   "scans": [
+    "https://archive.org/details/historyofbirdsof02legg/page/n42/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "food1",
+   "kind": "quotation",
+   "volume": "legge1880-2",
+   "leaf": 43,
+   "page": "671",
+   "lines": [
+    [
+     43,
+     36
+    ],
+    [
+     43,
+     39
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 43,
+     "page": "671",
+     "text_layer": "It is one of the most familiar species in the island, taking up its abode in the native husbandman’s paddy-field and assiduously attending on his cattle and buffaloes, about which it obtains an abundance of food, in the way of flies attracted by the animals, ticks living on them, and other insects to be found about oxen.",
+     "text": "It is one of the most familiar species in the island, taking up its abode in the native husbandman’s paddy-field and assiduously attending on his cattle and buffaloes, about which it obtains an abundance of food, in the way of flies attracted by the animals, ticks living on them, and other insects to be found about oxen.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/historyofbirdsof02legg/page/n42/mode/1up",
+   "scans": [
+    "https://archive.org/details/historyofbirdsof02legg/page/n42/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "habitat2",
+   "kind": "quotation",
+   "volume": "legge1880-2",
+   "leaf": 43,
+   "page": "671",
+   "lines": [
+    [
+     43,
+     40
+    ],
+    [
+     43,
+     42
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 43,
+     "page": "671",
+     "text_layer": "the surrounding cocoanut-trees, and at evening fly away towards the common roosting-place, where the Mynas, for many miles around, resort with common consent to pass the night.",
+     "text": "the surrounding cocoanut-trees, and at evening fly away towards the common roosting-place, where the Mynas, for many miles around, resort with common consent to pass the night.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/historyofbirdsof02legg/page/n42/mode/1up",
+   "scans": [
+    "https://archive.org/details/historyofbirdsof02legg/page/n42/mode/1up"
+   ],
+   "cut": {
+    "start": true,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "habitat3",
+   "kind": "quotation",
+   "volume": "legge1880-2",
+   "leaf": 43,
+   "page": "671",
+   "lines": [
+    [
+     43,
+     42
+    ],
+    [
+     43,
+     45
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 43,
+     "page": "671",
+     "text_layer": "Such a colony as this I once discovered on the shores of the Bolgodde Lake; here a large reed-bed was the nightly rendezvous, and from all points of the compass were to be seen little flocks flymg low and swiftly across the broad expanse of water, and settling down with much chattering, fighting, and squabbling in the tall and sheltermg reeds.",
+     "text": "Such a colony as this I once discovered on the shores of the Bolgodde Lake; here a large reed-bed was the nightly rendezvous, and from all points of the compass were to be seen little flocks flying low and swiftly across the broad expanse of water, and settling down with much chattering, fighting, and squabbling in the tall and sheltering reeds.",
+     "differences": [
+      {
+       "text_layer": "flymg",
+       "scan": "flying"
+      },
+      {
+       "text_layer": "sheltermg",
+       "scan": "sheltering"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/historyofbirdsof02legg/page/n42/mode/1up",
+   "scans": [
+    "https://archive.org/details/historyofbirdsof02legg/page/n42/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 2 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "food2",
+   "kind": "quotation",
+   "volume": "legge1880-2",
+   "leaf": 43,
+   "page": "671",
+   "lines": [
+    [
+     43,
+     49
+    ],
+    [
+     43,
+     51
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 43,
+     "page": "671",
+     "text_layer": "It feeds on caterpillars and worms as much as any thing else, and scratches in the ordure of cattle for grubs; it may often be seen perched on the backs of cattle and scrutinizing their skins with as much audacity as the Crow!",
+     "text": "It feeds on caterpillars and worms as much as any thing else, and scratches in the ordure of cattle for grubs; it may often be seen perched on the backs of cattle and scrutinizing their skins with as much audacity as the Crow!",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/historyofbirdsof02legg/page/n42/mode/1up",
+   "scans": [
+    "https://archive.org/details/historyofbirdsof02legg/page/n42/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "voice2",
+   "kind": "quotation",
+   "volume": "legge1880-2",
+   "leaf": 44,
+   "page": "672",
+   "lines": [
+    [
+     44,
+     5
+    ],
+    [
+     44,
+     7
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 44,
+     "page": "672",
+     "text_layer": "It lives well in confinement, and is a favourite caged bird with the natives, who teach it to speak; but it is not so proficient a talker as the Grackles, nor are its ordinary notes and whistles to be compared, in point of clearness or power, with those of the Glossy Mynas.",
+     "text": "It lives well in confinement, and is a favourite caged bird with the natives, who teach it to speak; but it is not so proficient a talker as the Grackles, nor are its ordinary notes and whistles to be compared, in point of clearness or power, with those of the Glossy Mynas.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/historyofbirdsof02legg/page/n43/mode/1up",
+   "scans": [
+    "https://archive.org/details/historyofbirdsof02legg/page/n43/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "voice3",
+   "kind": "quotation",
+   "volume": "legge1880-2",
+   "leaf": 44,
+   "page": "672",
+   "lines": [
+    [
+     44,
+     7
+    ],
+    [
+     44,
+     9
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 44,
+     "page": "672",
+     "text_layer": "It is noteworthy that in Ceylon it has not the same familiar habits in dwelling about houses and in towns as its Indian ally, whose domestic propensities are particularly noticeable in Australia",
+     "text": "It is noteworthy that in Ceylon it has not the same familiar habits in dwelling about houses and in towns as its Indian ally, whose domestic propensities are particularly noticeable in Australia",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/historyofbirdsof02legg/page/n43/mode/1up",
+   "scans": [
+    "https://archive.org/details/historyofbirdsof02legg/page/n43/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": true
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "nest1",
+   "kind": "quotation",
+   "volume": "legge1880-2",
+   "leaf": 44,
+   "page": "672",
+   "lines": [
+    [
+     44,
+     18
+    ],
+    [
+     44,
+     19
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 44,
+     "page": "672",
+     "text_layer": "Nidification—This species breeds in Ceylon from February until May, nesting perhaps more in the month of March than in any other.",
+     "text": "Nidification.—This species breeds in Ceylon from February until May, nesting perhaps more in the month of March than in any other.",
+     "differences": [
+      {
+       "text_layer": "Nidification—This",
+       "scan": "Nidification.—This"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/historyofbirdsof02legg/page/n43/mode/1up",
+   "scans": [
+    "https://archive.org/details/historyofbirdsof02legg/page/n43/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "nest2",
+   "kind": "quotation",
+   "volume": "legge1880-2",
+   "leaf": 44,
+   "page": "672",
+   "lines": [
+    [
+     44,
+     19
+    ],
+    [
+     44,
+     21
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 44,
+     "page": "672",
+     "text_layer": "It builds in holes in trees, often choosing a cocoanut-palm which has been hollowed out by a Woodpecker, and in the cavity thus formed makes a nest of grass, fibres, aud roots.",
+     "text": "It builds in holes in trees, often choosing a cocoanut-palm which has been hollowed out by a Woodpecker, and in the cavity thus formed makes a nest of grass, fibres, and roots.",
+     "differences": [
+      {
+       "text_layer": "aud roots",
+       "scan": "and roots"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/historyofbirdsof02legg/page/n43/mode/1up",
+   "scans": [
+    "https://archive.org/details/historyofbirdsof02legg/page/n43/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "nest3",
+   "kind": "quotation",
+   "volume": "legge1880-2",
+   "leaf": 44,
+   "page": "672",
+   "lines": [
+    [
+     44,
+     21
+    ],
+    [
+     44,
+     23
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 44,
+     "page": "672",
+     "text_layer": "I once found a nest in the end of a hollow areca-palm which was the cross beam of a swing used by the children of the Orphan School, Bonavista, and the noise of whose play and mirth seemed to be viewed by the birds with the utmost unconcern.",
+     "text": "I once found a nest in the end of a hollow areca-palm which was the cross beam of a swing used by the children of the Orphan School, Bonavista, and the noise of whose play and mirth seemed to be viewed by the birds with the utmost unconcern.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/historyofbirdsof02legg/page/n43/mode/1up",
+   "scans": [
+    "https://archive.org/details/historyofbirdsof02legg/page/n43/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "nest4",
+   "kind": "quotation",
+   "volume": "legge1880-2",
+   "leaf": 44,
+   "page": "672",
+   "lines": [
+    [
+     44,
+     23
+    ],
+    [
+     44,
+     24
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 44,
+     "page": "672",
+     "text_layer": "The eggs are from three to five in number; they are broad ovals, somewhat pointed towards the",
+     "text": "The eggs are from three to five in number; they are broad ovals, somewhat pointed towards the",
+     "differences": []
+    },
+    {
+     "leaf": 44,
+     "page": "672",
+     "text_layer": "end, and are uniform, unspotted, pale bluish or ethereal green.",
+     "text": "end, and are uniform, unspotted, pale bluish or ethereal green.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/historyofbirdsof02legg/page/n43/mode/1up",
+   "scans": [
+    "https://archive.org/details/historyofbirdsof02legg/page/n43/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "size6",
+   "kind": "quotation",
+   "volume": "legge1880-2",
+   "leaf": 44,
+   "page": "672",
+   "lines": [
+    [
+     44,
+     24
+    ],
+    [
+     44,
+     25
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 44,
+     "page": "672",
+     "text_layer": "They vary in length from 1:07 to 1:2 inch, and in breadth from 0°85 to 0°92 inch.",
+     "text": "They vary in length from 1·07 to 1·2 inch, and in breadth from 0·85 to 0·92 inch.",
+     "differences": [
+      {
+       "text_layer": "1:07 to 1:2",
+       "scan": "1·07 to 1·2"
+      },
+      {
+       "text_layer": "0°85 to 0°92",
+       "scan": "0·85 to 0·92"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/historyofbirdsof02legg/page/n43/mode/1up",
+   "scans": [
+    "https://archive.org/details/historyofbirdsof02legg/page/n43/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 2 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "name4",
+   "kind": "quotation",
+   "volume": "legge1880-2",
+   "leaf": 42,
+   "page": "670",
+   "lines": [
+    [
+     42,
+     17
+    ],
+    [
+     42,
+     18
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 42,
+     "page": "670",
+     "text_layer": "The Paradise Grackle (Kelaart); Martintro, Portuguese in Ceylon; Meld-Myna_ of Europeans. Na-canam patchy, Tamils, apud Layard.",
+     "text": "The Paradise Grackle (Kelaart); Martintro, Portuguese in Ceylon; Field-Myna of Europeans. Na-canam patchy, Tamils, apud Layard.",
+     "differences": [
+      {
+       "text_layer": "Meld-Myna_ of",
+       "scan": "Field-Myna of"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/historyofbirdsof02legg/page/n41/mode/1up",
+   "scans": [
+    "https://archive.org/details/historyofbirdsof02legg/page/n41/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "name5",
+   "kind": "quotation",
+   "volume": "legge1880-2",
+   "leaf": 42,
+   "page": "670",
+   "lines": [
+    [
+     42,
+     19
+    ],
+    [
+     42,
+     19
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 42,
+     "page": "670",
+     "text_layer": "Gon kawada, Gon kowdichya, Sinhalese.",
+     "text": "Gon kawada, Gon kowdichya, Sinhalese.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/historyofbirdsof02legg/page/n41/mode/1up",
+   "scans": [
+    "https://archive.org/details/historyofbirdsof02legg/page/n41/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "size7",
+   "kind": "quotation",
+   "volume": "legge1880-2",
+   "leaf": 42,
+   "page": "670",
+   "lines": [
+    [
+     42,
+     21
+    ],
+    [
+     42,
+     21
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 42,
+     "page": "670",
+     "text_layer": "Adult male and female. Length 9-2 to 10-75 inches; wing 5:4 to 5-8; tail 3-2 to 3-4; tarsus 1-5 to 1:7",
+     "text": "Adult male and female. Length 9·2 to 10·75 inches; wing 5·4 to 5·8; tail 3·2 to 3·4; tarsus 1·5 to 1·7",
+     "differences": [
+      {
+       "text_layer": "9-2 to 10-75",
+       "scan": "9·2 to 10·75"
+      },
+      {
+       "text_layer": "5:4 to 5-8",
+       "scan": "5·4 to 5·8"
+      },
+      {
+       "text_layer": "3-2 to 3-4",
+       "scan": "3·2 to 3·4"
+      },
+      {
+       "text_layer": "1-5 to 1:7",
+       "scan": "1·5 to 1·7"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/historyofbirdsof02legg/page/n41/mode/1up",
+   "scans": [
+    "https://archive.org/details/historyofbirdsof02legg/page/n41/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": true
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 4 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "range6",
+   "kind": "quotation",
+   "volume": "legge1880-2",
+   "leaf": 43,
+   "page": "671",
+   "lines": [
+    [
+     43,
+     33
+    ],
+    [
+     43,
+     35
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 43,
+     "page": "671",
+     "text_layer": "It may not be out of place to mention here that-it has been successfully acclimatized in Victoria, where it may be seen in Melbourne frequenting the villas in the suburbs and everywhere making itself at home upon the housetops. It has also been introduced, with the same result, into the Mauritius.",
+     "text": "It may not be out of place to mention here that it has been successfully acclimatized in Victoria, where it may be seen in Melbourne frequenting the villas in the suburbs and everywhere making itself at home upon the housetops. It has also been introduced, with the same result, into the Mauritius.",
+     "differences": [
+      {
+       "text_layer": "that-it",
+       "scan": "that it"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/historyofbirdsof02legg/page/n42/mode/1up",
+   "scans": [
+    "https://archive.org/details/historyofbirdsof02legg/page/n42/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  }
+ ],
+ "page": {
+  "new_layout": {
+   "all": {
+    "items": [
+     "range1",
+     "range3",
+     "range5",
+     "habits1",
+     "food1",
+     "habitat2",
+     "habitat3",
+     "food2",
+     "voice2",
+     "voice3",
+     "nest1",
+     "nest2",
+     "nest3",
+     "nest4",
+     "size6",
+     "name4",
+     "name5",
+     "size7",
+     "range6"
+    ]
+   }
+  }
+ },
+ "left_out": [],
+ "dropped": [
+  {
+   "item": "name1",
+   "leaf": 42,
+   "parts": [
+    [
+     "E, F, ex Ceylon",
+     "Ann. & Mag."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "name2",
+   "leaf": 42,
+   "parts": [
+    [
+     "E. I. Co. ii.",
+     "part); Holdsw."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "name3",
+   "leaf": 42,
+   "parts": [
+    "Feath. 1875, p. 440; Legge, Ibis, 1874, p. 23."
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "size1",
+   "leaf": 42,
+   "parts": [
+    [
+     "Length 9-2 to",
+     "to 1:38."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "size2",
+   "leaf": 42,
+   "parts": [
+    [
+     "Iris variable, pink-brown",
+     "superciliary feathers."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "range2",
+   "leaf": 43,
+   "parts": [
+    [
+     "The centre of",
+     "island bird."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "size3",
+   "leaf": 43,
+   "parts": [
+    [
+     "The wings of",
+     "haye measured."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "habitat1",
+   "leaf": 43,
+   "parts": [
+    [
+     "About the Panadure",
+     "in hundreds."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "range4",
+   "leaf": 43,
+   "parts": [
+    [
+     "It ranges into",
+     "cool season."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "size4",
+   "leaf": 43,
+   "parts": [
+    [
+     "Mr. Forbes Laurie",
+     "these elevations."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "size5",
+   "leaf": 43,
+   "parts": [
+    [
+     "It ranges into the mountains",
+     "4000 feet."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "habitat4",
+   "leaf": 43,
+   "parts": [
+    [
+     "Another but a",
+     "Pasdun Korale."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "voice1",
+   "leaf": 43,
+   "parts": [
+    [
+     "In the Central",
+     "the villages."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "habits2",
+   "leaf": 44,
+   "parts": [
+    [
+     "Its flight is",
+     "the wings."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "voice4",
+   "leaf": 44,
+   "parts": [
+    [
+     "Blyth remarks that",
+     "screeching song."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "voice5",
+   "leaf": 44,
+   "parts": [
+    [
+     "Another writer says",
+     "at night.”"
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "food3",
+   "leaf": 44,
+   "parts": [
+    [
+     "Concerning the Ceylon",
+     "native husbandman.”"
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "nest5",
+   "leaf": 44,
+   "parts": [
+    [
+     "Layard styles the",
+     "in colour.”"
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  }
+ ],
+ "uses": [
+  "range1",
+  "range3",
+  "range5",
+  "habits1",
+  "food1",
+  "habitat2",
+  "habitat3",
+  "food2",
+  "voice2",
+  "voice3",
+  "nest1",
+  "nest2",
+  "nest3",
+  "nest4",
+  "size6",
+  "name4",
+  "name5",
+  "size7",
+  "range6"
+ ]
+}

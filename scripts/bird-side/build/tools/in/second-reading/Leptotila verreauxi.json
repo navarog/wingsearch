@@ -1,0 +1,55 @@
+{
+ "about": "answers of the second reading, one per part (item id, then the number of the part), each with the words that were given",
+ "entries": {
+  "s-1": {
+   "same": true,
+   "words": "364. ENGYPTILA CHALCAUCHENIA (Scl. et Salv.). (SOLITARY PIGEON.)"
+  },
+  "size1-1": {
+   "same": true,
+   "note": "The three decimal points (10·0, 5·7, 4·8) are raised points in the print, as in the words. The print sets a space before each semicolon and colon (width of spaces, not counted). The picture runs on with 'Female similar.' after the last word given.",
+   "words": "Description.—Above greyish brown; head and nape plumbeous; back of neck with the feathers edged with iridescent bronzy green; tail blackish, broadly tipped with white; central rectrices like the back: beneath pale vinaceous; middle of throat, belly, and crissum white; under surface of wings bright chestnut; bill black; feet yellowish: whole length 10·0 inches, wing 5·7, tail 4·8."
+  },
+  "food1-1": {
+   "same": true,
+   "note": "In 'Pigeons' the n is weakly printed and looks nearly like a u; not read for certain, no other difference seen.",
+   "words": "This Dove, which is a southern form of a widely distributed group of species of the genus Engyptila, formerly called Leptoptila, inhabits the woods of the Plata district, and never, like other Pigeons, seeks the open country to feed."
+  },
+  "food2-1": {
+   "same": true,
+   "words": "It spends a great deal of time on the ground, where it walks about"
+  },
+  "food2-2": {
+   "same": true,
+   "words": "under the trees rather briskly, searching for seeds and berries."
+  },
+  "voice1-1": {
+   "same": true,
+   "note": "In 'which' and 'short' the h is broken and looks like 'li'; not read for certain, the rest is clear.",
+   "words": "Their song is a single uninflected and rather melodious note, which the bird repeats at short intervals, especially in the evening during the warm season."
+  },
+  "voice2-1": {
+   "same": true,
+   "note": "In 'as the genial' the h of 'the' is worn and looks like a b; not read for certain. The hyphen of 'far-sounding' is in the print.",
+   "words": "Where the birds are abundant the wood, just before sunset, becomes vocal with their curious far-sounding notes; and as this evening song is heard as long as the genial weather lasts, it is probably not related to the sexual instinct."
+  },
+  "nest1-1": {
+   "same": true,
+   "words": "The nest is a simple platform; the eggs are two and white, but more spherical in shape than those of most other Pigeons."
+  },
+  "range1-1": {
+   "same": true,
+   "note": "The print has the italic 'Hab.' before the words given.",
+   "words": "Argentine Republic."
+  },
+  "habits1-1": {
+   "same": true,
+   "words": "It is solitary, although, where many birds live in close proximity, three or four may be sometimes seen in company."
+  },
+  "number1-1": {
+   "same": true,
+   "note": "Raised point in 10·0 in the print, as in the words.",
+   "words": "whole length 10·0 inches"
+  }
+ }
+}

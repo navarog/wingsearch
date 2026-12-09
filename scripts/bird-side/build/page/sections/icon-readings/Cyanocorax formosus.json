@@ -1,0 +1,14 @@
+{
+ "bird": "Cyanocorax formosus",
+ "readings": [
+  {
+   "icon": "lorc/frog",
+   "word": "frogs",
+   "where": "a picture under a food word",
+   "seen_before_the_word": "a frog sitting, seen from the front: two bulging eyes on top of a wide head, round belly, bent hind legs and webbed feet (could also be: a toad (much less likely anything else))",
+   "verdict": "fits",
+   "note": "The picture shows a sitting frog seen from the front with bulging eyes and webbed feet, which is exactly the thing the word names.",
+   "round": "13b-1"
+  }
+ ]
+}

@@ -1,0 +1,905 @@
+{
+ "bird": "Buceros bicornis",
+ "slug": "great-hornbill",
+ "name": "Great Hornbill",
+ "sources": {
+  "wikipedia": "Great_hornbill",
+  "wikidata": "Q232768"
+ },
+ "why": [
+  "The lead is the casque: the article calls the casque on the bill, yellow and black, the thing that stands out most, and it gave the bird its Latin name. The walled-in nest, the other thing a child would repeat, stands whole under Nesting.",
+  "The book of 1895 has no picture of the bird, so the page opens with its lead and goes on to two rulers: length and wings against the book’s 52 inches, and the weights of male and female. The book’s own list of measures stands as a quotation, in its inches. The map is the book’s Assam and Burma, with three lands from one sentence of the article."
+ ],
+ "parts": [
+  {
+   "part": "lead",
+   "title": "The casque",
+   "tiles": [
+    {
+     "line": {
+      "id": "lead1",
+      "say": "This hornbill’s massive bill has a casque on top, coloured bright yellow and black. Nothing else about the bird stands out as much.",
+      "on": [
+       "wp:Description/p2/s1"
+      ]
+     },
+     "big": true
+    },
+    {
+     "line": {
+      "id": "lead2",
+      "say": "Seen from in front, the casque is shaped like a U. Its top dips inward, and the ridge along each side ends in a point at the front.",
+      "on": [
+       "wp:Description/p2/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "lead3",
+      "say": "The casque is hollow inside, and nobody knows of anything it is for.",
+      "on": [
+       "wp:Description/p3/s1"
+      ]
+     },
+     "more": {
+      "id": "lead3b",
+      "say": "Males butt casques in the air: flying birds strike one another.",
+      "on": [
+       "wp:Description/p3/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "lead4",
+      "say": "A young bird has no casque at all. It takes five years for the casque to grow to its full form.",
+      "on": [
+       "wp:Breeding/p3/s1",
+       "wp:Breeding/p3/s2",
+       "wp:Breeding/p3/s3"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "size",
+   "tiles": [
+    {
+     "ruler": {
+      "rows": [
+       {
+        "label": "How long",
+        "stat": {
+         "id": "len",
+         "fig": "95–130",
+         "unit": "cm",
+         "as": "95–130 cm",
+         "on": [
+          "wp:Description/p1/s1"
+         ]
+        }
+       },
+       {
+        "label": "Wings spread",
+        "kind": "span",
+        "stat": {
+         "id": "span",
+         "fig": "152",
+         "unit": "cm",
+         "as": "152 cm",
+         "on": [
+          "wp:Description/p1/s1"
+         ]
+        }
+       },
+       {
+        "label": "Length in an 1895 book",
+        "other": true,
+        "stat": {
+         "id": "len-book",
+         "number": "number1"
+        }
+       }
+      ],
+      "note": "The 1895 book writes its length as about 52 inches."
+     }
+    },
+    {
+     "ruler": {
+      "rows": [
+       {
+        "label": "How heavy",
+        "stat": {
+         "id": "weight",
+         "fig": "2–4",
+         "unit": "kg",
+         "as": "2 to 4 kg",
+         "on": [
+          "wp:Description/p1/s1"
+         ]
+        }
+       },
+       {
+        "label": "A male, on average",
+        "stat": {
+         "id": "w-male",
+         "fig": "3",
+         "unit": "kg",
+         "as": "3 kg",
+         "on": [
+          "wp:Description/p1/s2"
+         ]
+        }
+       },
+       {
+        "label": "A female, on average",
+        "other": true,
+        "stat": {
+         "id": "w-female",
+         "fig": "2.59",
+         "unit": "kg",
+         "as": "2.59 kg",
+         "on": [
+          "wp:Description/p1/s2"
+         ]
+        }
+       }
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "size1",
+      "say": "Of all Asia’s hornbills this one weighs the most, though it is not the longest of them.",
+      "on": [
+       "wp:Description/p1/s3"
+      ]
+     },
+     "more": {
+      "id": "size1b",
+      "say": "The female is smaller than the male. Her eyes are bluish-white, where his are red.",
+      "on": [
+       "wp:Description/p1/s5"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "size2",
+      "say": "An 1895 book set down these measures of the bird. Females, it adds, are rather less.",
+      "on": [
+       "size2",
+       "size3"
+      ]
+     },
+     "more": {
+      "id": "size2q",
+      "quote": "size2"
+     }
+    }
+   ]
+  },
+  {
+   "part": "habitat",
+   "tiles": [
+    {
+     "line": {
+      "id": "hab1",
+      "say": "It prefers thick, old forest that has never been logged, in hilly country. It seems to depend on rain forest that covers large stretches.",
+      "on": [
+       "wp:Distribution_and_habitat/p2/s1",
+       "wp:Distribution_and_habitat/p2/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "hab2",
+      "say": "An 1895 book calls it a forest bird that generally keeps to high trees. It appears never to come down to the ground, the book says.",
+      "on": [
+       "habitat1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "food",
+   "tiles": [
+    {
+     "tiles": [
+      {
+       "icon": "delapouite/cherry",
+       "word": {
+        "id": "eat1",
+        "wpw": "wp:Food_and_feeding/p1/s7",
+        "from": "fruits"
+       }
+      },
+      {
+       "icon": "delapouite/flying-beetle",
+       "word": {
+        "id": "eat2",
+        "word": "food1",
+        "from": "insects",
+        "to": "insects"
+       }
+      }
+     ],
+     "tiles_note": "Cherries stand for “fruits”, which is Wikipedia’s word, and a beetle for “insects”, an 1895 book’s word."
+    },
+    {
+     "line": {
+      "id": "food1",
+      "say": "In the wild it lives mainly on fruit, and only rarely eats flowers or buds. Figs are an especially important food for it.",
+      "on": [
+       "wp:Food_and_feeding/p1/s3",
+       "wp:Food_and_feeding/p1/s4"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "food2",
+      "say": "It will eat animals too: big insects and other arthropods, amphibians, small reptiles, birds and small mammals. It hops along branches and tears up bark, hunting for insects, small lizards and nestlings.",
+      "on": [
+       "wp:Food_and_feeding/p1/s9",
+       "wp:Food_and_feeding/p2/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "food3",
+      "say": "When it has caught its prey it throws it up into the air, then swallows it.",
+      "on": [
+       "wp:Food_and_feeding/p2/s2"
+      ]
+     },
+     "more": {
+      "id": "food3b",
+      "say": "An 1895 book describes how it eats: fruit, or other food, is thrown into the air and allowed to drop into the bird’s throat.",
+      "on": [
+       "food1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "nesting",
+   "tiles": [
+    {
+     "figs": [
+      {
+       "kicker": "Eggs in a clutch",
+       "stat": {
+        "id": "clutch",
+        "fig": "1–2",
+        "unit": "eggs",
+        "as": "one or two eggs",
+        "on": [
+         "wp:Breeding/p2/s6"
+        ]
+       },
+       "also": {
+        "label": "An 1895 book says:",
+        "stat": {
+         "id": "clutch-book",
+         "word": "nest1",
+         "from": "usually two or three in number",
+         "to": "usually two or three in number"
+        }
+       }
+      },
+      {
+       "kicker": "Days the eggs are sat on",
+       "stat": {
+        "id": "incub",
+        "fig": "38–40",
+        "unit": "days",
+        "as": "38–40 days",
+        "on": [
+         "wp:Breeding/p2/s6"
+        ]
+       }
+      }
+     ]
+    },
+    {
+     "line": {
+      "id": "nest1",
+      "say": "The female makes her nest in a hollow of a big tree trunk. Then she walls up the entrance with a plaster that is mostly droppings.",
+      "on": [
+       "wp:Breeding/p2/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nest2",
+      "say": "She stays shut in until her chicks are half grown, and her mate passes food in through a slit left in the seal. When she has come out, the chicks seal the nest up again.",
+      "on": [
+       "wp:Breeding/p2/s2",
+       "wp:Breeding/p2/s5",
+       "wp:Breeding/p2/s8"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "eggs1",
+      "say": "An 1895 book has the eggs laid about April in the Himalayas, but in February in three other places that it names.",
+      "on": [
+       "nest1"
+      ]
+     }
+    },
+    {
+     "card": {
+      "id": "card-nest",
+      "card": "nest"
+     },
+     "label": "On the game card, the nest is:"
+    }
+   ]
+  },
+  {
+   "part": "behaviour",
+   "title": "Behaviour and voice",
+   "tiles": [
+    {
+     "line": {
+      "id": "beh1",
+      "say": "Each bird bonds with a single mate, and the birds live in small groups. Bigger groups sometimes gather at fruit trees.",
+      "on": [
+       "wp:Breeding/p1/s5",
+       "wp:Food_and_feeding/p1/s1"
+      ]
+     },
+     "more": {
+      "id": "beh1b",
+      "say": "An 1895 book found it sometimes in pairs, but more often in flocks of five to twenty or more.",
+      "on": [
+       "habits2"
+      ]
+     }
+    },
+    {
+     "ruler": {
+      "rows": [
+       {
+        "label": "A small group",
+        "stat": {
+         "id": "group",
+         "fig": "2–40",
+         "unit": "birds",
+         "as": "2-40 individuals",
+         "on": [
+          "wp:Breeding/p1/s5"
+         ]
+        }
+       },
+       {
+        "label": "One gathering in Bhutan",
+        "other": true,
+        "stat": {
+         "id": "flock",
+         "fig": "150–200",
+         "unit": "birds",
+         "as": "150 to 200 birds",
+         "on": [
+          "wp:Food_and_feeding/p1/s2"
+         ]
+        }
+       }
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "voice1",
+      "say": "From January to April, the breeding season, it gets very noisy. A pair calls in loud duets: the male starts with a loud “kok” about once every second, the female joins him, and then the two call together in a fast mix of barks and roars.",
+      "on": [
+       "wp:Breeding/p1/s1",
+       "wp:Breeding/p1/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "roost1",
+      "say": "The birds sleep at roosts that they use regularly. They fly in from far away by the same routes every day and arrive on time, at sunset. A sleeping bird pulls its neck back and holds its bill upward at a slant.",
+      "on": [
+       "wp:Roosting/p1/s1",
+       "wp:Roosting/p1/s4"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "range",
+   "map": {
+    "fills": [
+     {
+      "area": "IN-AS",
+      "kind": "lives",
+      "word": {
+       "id": "map1",
+       "word": "size4",
+       "from": "generally distributed in Assam",
+       "to": "generally distributed in Assam"
+      }
+     },
+     {
+      "area": "MMR",
+      "kind": "lives",
+      "word": {
+       "id": "map2",
+       "word": "size4",
+       "from": "throughout Burma",
+       "to": "throughout Burma"
+      }
+     }
+    ],
+    "not_drawn": [
+     {
+      "word": {
+       "id": "nd1",
+       "word": "size4",
+       "from": "Along the",
+       "to": "wanting in Ceylon"
+      },
+      "why": "a range of mountains, told from one end to the other (“from … to …”), and after it two lands where the book says the bird is unknown or wanting"
+     },
+     {
+      "word": {
+       "id": "nd2",
+       "word": "size4",
+       "from": "throughout the Himalayas",
+       "to": "Kumaun"
+      },
+      "why": "a range of mountains, with a limit (“as far west as”)"
+     },
+     {
+      "word": {
+       "id": "nd3",
+       "word": "size4",
+       "from": "Cachar",
+       "to": "other countries between Assam and Burma"
+      },
+      "why": "no area of the map’s set is called Cachar; the book’s words do not settle which land of today its Tipperah is; and it does not name the other countries"
+     },
+     {
+      "word": {
+       "id": "nd4",
+       "word": "size4",
+       "from": "the Malay Peninsula",
+       "to": "Sumatra"
+      },
+      "why": "a peninsula and an island; no area of the map’s set has either name (it has the country Malaysia, which is not the peninsula)"
+     }
+    ]
+   },
+   "which": {
+    "id": "which",
+    "say": "For the 1895 book, Assam and Myanmar (its Burma) are each filled whole. Its mountain ranges, the Malay Peninsula and Sumatra are not drawn.",
+    "on": [
+     "size4"
+    ]
+   },
+   "map_wikipedia": [
+    {
+     "area": [
+      "IND",
+      "BTN",
+      "NPL"
+     ],
+     "kind": "lives",
+     "rule": "named",
+     "word": {
+      "id": "mapw1",
+      "wpw": "wp:Distribution_and_habitat/p1/s1",
+      "from": "India",
+      "to": "Nepal"
+     }
+    }
+   ],
+   "map_note": {
+    "text": "The map is filled from a book of 1895 and from one sentence of Wikipedia’s. Assam and Myanmar (the book’s Burma) are the book’s. India, Bhutan and Nepal are Wikipedia’s, each filled whole, for a sentence that speaks of their forests; it names India as a land and no part of it. The 1895 book says less of India: away from the Western Ghats it calls the bird unknown in the Indian Peninsula. Mainland Southeast Asia is not filled as a whole: only the lands that a source names one by one. Not drawn, though lines of this page name them: Sumatra, Java with Ujung Kulon, the Malay Peninsula, the Western Ghats, the Himalayas and Kumaun. Ceylon, where the book says the bird is wanting, is left plain. Asia is not filled as a continent: a line on the bird’s size only sets it beside Asia’s other hornbills. Cambodia is not filled: its sentence names it as one of many areas where numbers have fallen, and does not say in plain words that the bird lives there. Arunachal Pradesh has no fill of its own: the sentences that name it say only that the bird is its official bird.",
+    "of": [
+     "map1",
+     "map2",
+     "mapw1",
+     "nd1",
+     "nd2",
+     "nd4",
+     "rng1",
+     "rng2",
+     "size1",
+     "con2",
+     "nam3"
+    ]
+   },
+   "tiles": [
+    {
+     "line": {
+      "id": "rng1",
+      "say": "Its home forests lie in India, Nepal and Bhutan, in mainland Southeast Asia, on Sumatra and, on Java, at Ujung Kulon. Along the foot of the Himalayas, and in the Western Ghats, the range is broken into separate pieces.",
+      "on": [
+       "wp:Distribution_and_habitat/p1/s1",
+       "wp:Distribution_and_habitat/p1/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "rng2",
+      "say": "An 1895 book places it along the Western Ghats, throughout the Himalayas up to about 5000 feet and as far west as Kumaun, in Assam, throughout Burma, in the Malay Peninsula and in Sumatra. Elsewhere in the Indian Peninsula, it says, the bird is unknown, and it is wanting in Ceylon.",
+      "on": [
+       "size4"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "conservation",
+   "tiles": [
+    {
+     "status": {
+      "id": "status",
+      "wd": "P141"
+     },
+     "also": {
+      "id": "status-wp",
+      "say": "The Red List has had it as Vulnerable since 2018.",
+      "on": [
+       "wp:lead/p1/s4",
+       "wp:Conservation/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "con1",
+      "say": "The main danger to it is the loss of its forest home, as the trees are cut down. People hunt it as well: for meat and fat, and for parts of its body, the casque and the tail feathers among them, which are used as ornaments.",
+      "on": [
+       "wp:Threats/p1/s1",
+       "wp:Threats/p1/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "con2",
+      "say": "In many areas, Cambodia for one, its numbers have been seen to fall.",
+      "on": [
+       "wp:Threats/p1/s6"
+      ]
+     },
+     "more": {
+      "id": "con2b",
+      "say": "Conservation programmes have tried to supply tribes with feathers of captive hornbills, and with casques made of ceramic, to take the place of real ones.",
+      "on": [
+       "wp:Conservation/p1/s2"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "fun",
+   "facts": [
+    {
+     "head": {
+      "id": "ff1",
+      "say": "Its wingbeats are heavy, and a flying bird can be heard from far off. People have compared the sound to a steam locomotive puffing as it starts up.",
+      "on": [
+       "wp:Description/p4/s1",
+       "wp:Description/p4/s2"
+      ]
+     },
+     "more": {
+      "id": "ff1b",
+      "say": "An 1895 book says the great noise of its wings may often be heard a mile away.",
+      "on": [
+       "voice1"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff2",
+      "say": "The Bombay Natural History Society’s logo was modelled on William, a great hornbill. He lived for 26 years in a cage in an office and died in 1920. People knew him better as the “office canary”.",
+      "on": [
+       "wp:Use_as_a_symbol/p1/s1",
+       "wp:Use_as_a_symbol/p1/s2",
+       "wp:Use_as_a_symbol/p2/s1"
+      ]
+     },
+     "more": {
+      "id": "ff2b",
+      "say": "In captivity this bird is on record as living nearly 50 years.",
+      "on": [
+       "wp:lead/p1/s5"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff3",
+      "say": "The bright yellow is put on. The male spreads a yellow secretion from his preen gland over his bill and his primary feathers, and that gives them their colour.",
+      "on": [
+       "wp:Description/p3/s3"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "names",
+   "tiles": [
+    {
+     "line": {
+      "id": "nam1",
+      "say": "People in Nepal call it homrai, and in Mussoorie its name is banrao. Each of the two names means “King of the Jungle”.",
+      "on": [
+       "wp:In_culture/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam2",
+      "say": "Its scientific name, Buceros bicornis, was coined by Carl Linnaeus, who described the bird in 1758. Bicornis is Latin for “two-horned”: the ridges of the casque end in two points at the front.",
+      "on": [
+       "wp:Taxonomy/p1/s1",
+       "wp:Taxonomy/p1/s2",
+       "wp:Taxonomy/p1/s5",
+       "wp:Description/p2/s2"
+      ]
+     },
+     "more": {
+      "id": "nam2b",
+      "say": "An 1895 book heads its account of the bird Dichoceros bicornis, the Great Hornbill.",
+      "on": [
+       "H:s"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam3",
+      "say": "Kerala, a state of India, made it the official state bird, and calls it Vezhambal. Arunachal Pradesh has it as its official bird too.",
+      "on": [
+       "wp:In_culture/p1/s2",
+       "wp:In_culture/p1/s3",
+       "wp:lead/p1/s6",
+       "wp:lead/p1/s7"
+      ]
+     }
+    }
+   ]
+  }
+ ],
+ "candidates": [
+  {
+   "say": "A female’s casque is reddish at the back. A male’s is black underneath, in front and behind.",
+   "on": [
+    "wp:Description/p2/s3"
+   ],
+   "why": "the lead has its four tiles; a detail of colour that wants the picture this page lacks"
+  },
+  {
+   "say": "It has eyelashes that stand out, as other hornbills have.",
+   "on": [
+    "wp:Description/p1/s6"
+   ],
+   "why": "said of hornbills as a family, not of this bird alone"
+  },
+  {
+   "say": "Its bones are full of air spaces, right out to the ends of the wing bones, as in other hornbills.",
+   "on": [
+    "wp:Description/p5/s1"
+   ],
+   "why": "said of the family; hard words for a child of ten"
+  },
+  {
+   "say": "Among the hornbills counted as typical ones it is the heaviest of all.",
+   "on": [
+    "wp:Description/p1/s4"
+   ],
+   "why": "needs the ground hornbills and their own family explained; the line on Asia’s hornbills says enough"
+  },
+  {
+   "say": "In Thailand a male ranged over about 3.7 km while breeding, and over about 14.7 km at other times.",
+   "on": [
+    "wp:Distribution_and_habitat/p3/s1"
+   ],
+   "why": "the article gives a home range in kilometres, a length, where an area would be expected; the page shows no ruler of it and says why in the doubts"
+  },
+  {
+   "say": "Two more foods of weight: the fruit of Vitex altissima, and oily fruits of the laurel and nutmeg families.",
+   "on": [
+    "wp:Food_and_feeding/p1/s5",
+    "wp:Food_and_feeding/p1/s6"
+   ],
+   "why": "Latin names of plants that a child does not know; figs stand for the fruit"
+  },
+  {
+   "say": "All the water it takes in comes with the fruit it eats.",
+   "on": [
+    "wp:Food_and_feeding/p1/s7"
+   ],
+   "why": "weighed as a fun fact; the page was at sixty statements, and the wings, William and the yellow colour were kept"
+  },
+  {
+   "say": "It spreads many kinds of forest tree and is important for that.",
+   "on": [
+    "wp:Food_and_feeding/p1/s8"
+   ],
+   "why": "the sentence does not say how; the page ran long"
+  },
+  {
+   "say": "Monkeys, lion-tailed macaques, were seen feeding beside it.",
+   "on": [
+    "wp:Food_and_feeding/p1/s10"
+   ],
+   "why": "a sighting of another animal; Food is full"
+  },
+  {
+   "say": "In the Western Ghats its prey has included a rare flying squirrel, two small owls and a green pigeon.",
+   "on": [
+    "wp:Food_and_feeding/p2/s3"
+   ],
+   "why": "single records; the line on animal food names the kinds"
+  },
+  {
+   "say": "Up to twenty birds have been seen courting together.",
+   "on": [
+    "wp:Breeding/p1/s6"
+   ],
+   "why": "the page was at sixty statements; the ruler of birds keeps the group and the largest gathering"
+  },
+  {
+   "say": "For nesting it prefers mature forest, and big, tall, old trees seem to be liked best, above all those that stand out over the canopy.",
+   "on": [
+    "wp:Breeding/p1/s3",
+    "wp:Breeding/p1/s4"
+   ],
+   "why": "Nesting has its four tiles; Habitat says old forest already"
+  },
+  {
+   "say": "Shut in the nest, the female sheds and renews all her feathers. The chicks are bare and plump.",
+   "on": [
+    "wp:Breeding/p2/s3",
+    "wp:Breeding/p2/s4"
+   ],
+   "why": "Nesting has its four tiles"
+  },
+  {
+   "say": "The roost may be several tall trees close together, and the birds take the highest boughs with few leaves.",
+   "on": [
+    "wp:Roosting/p1/s2"
+   ],
+   "why": "the page ran long; the line on the roost keeps the routes and the sleeping bird"
+  },
+  {
+   "say": "Beak and head go into charms, the flesh is held to be medicine, and young birds are eaten as a treat.",
+   "on": [
+    "wp:Threats/p1/s4",
+    "wp:Threats/p1/s5"
+   ],
+   "why": "beliefs and uses of people; the line on hunting says what the bird is hunted for"
+  },
+  {
+   "say": "The Sema Nagas hold the flesh unfit to eat and blame it for sores on the feet.",
+   "on": [
+    "wp:Threats/p2/s2",
+    "wp:Threats/p2/s3"
+   ],
+   "why": "a belief of people, not a fact about the bird"
+  },
+  {
+   "say": "Trade in it between countries falls under the first appendix of the convention CITES.",
+   "on": [
+    "wp:Conservation/p1/s1"
+   ],
+   "why": "needs the convention explained; not for a child of ten"
+  },
+  {
+   "say": "Few are kept by people, breeding them has seldom worked, and captive birds sun themselves with wings held out.",
+   "on": [
+    "wp:In_captivity/p1/s1",
+    "wp:In_captivity/p1/s3",
+    "wp:In_captivity/p2/s3"
+   ],
+   "why": "about birds in zoos; the page keeps to the wild bird, William aside"
+  },
+  {
+   "say": "William once swallowed a lighted cigar and took no harm.",
+   "on": [
+    "wp:Use_as_a_symbol/p2/s2"
+   ],
+   "why": "not a thing to tell a child as fun"
+  },
+  {
+   "say": "Linnaeus gave China as the place his bird came from.",
+   "on": [
+    "wp:Taxonomy/p1/s3"
+   ],
+   "why": "no source in hand places the bird in China today; a land more on the page that the map could not fill"
+  },
+  {
+   "say": "Buceros goes back to a Greek word made of “ox” and “horn”.",
+   "on": [
+    "wp:Taxonomy/p1/s4"
+   ],
+   "why": "Its names has three tiles and the page was at sixty statements; the meaning of bicornis is the one that shows on the bird"
+  },
+  {
+   "say": "Other English names: great pied hornbill, great Indian hornbill, concave-casqued hornbill.",
+   "on": [
+    "wp:lead/p1/s1"
+   ],
+   "why": "a list of names; the names of Nepal and Mussoorie are the ones a child would repeat"
+  },
+  {
+   "say": "Himalayan birds are the larger ones, those of the south smaller; older writers split the bird into subspecies, and it is now usually counted as one.",
+   "on": [
+    "wp:Taxonomy/p2/s1",
+    "wp:Taxonomy/p2/s3"
+   ],
+   "why": "needs “subspecies” explained"
+  },
+  {
+   "say": "An 1895 book: the eggs measure about 2·62 by 1·88.",
+   "on": [
+    "nest1"
+   ],
+   "why": "the passage gives no unit beside these two numbers"
+  },
+  {
+   "say": "An 1895 book: it flies by runs of flapping and by sailing with still wings, with more flapping than sailing.",
+   "on": [
+    "habits1"
+   ],
+   "why": "the article says much the same of the flight; Behaviour has its four tiles"
+  },
+  {
+   "say": "An 1895 book: females have a wing of 18 and a bill of 9 from the gape.",
+   "on": [
+    "size3"
+   ],
+   "why": "the passage gives no unit beside these numbers; the line says only that females are rather less"
+  }
+ ],
+ "not_found": [],
+ "doubts": [
+  "The length: Wikipedia gives 95–130 cm, the 1895 book about 52 inches, which is 132.1 cm and lies just above Wikipedia’s span. Both stand on one ruler, each named for its source.",
+  "The book’s other measures (tail, wing, tarsus, bill) are no numbers of the proved data and only the first of the list carries the word “inches”. They stand as the book’s own words, in a quotation, and the page turns none of them into centimetres. The passage does not say of which sex they are; the next one says only that females are rather less.",
+  "The wingspan: Wikipedia’s 152 cm stands alone. The card prints 160.",
+  "The clutch: Wikipedia has one or two eggs, the 1895 book usually two or three. Both are shown. Wikidata’s count of 2 (its source is a paper on clutch sizes) lies inside both and is not shown.",
+  "Days on the eggs: Wikipedia’s 38–40 is shown. Wikidata’s 39 days names the Handbook of the Birds of the World as its source, a work this site links and never copies; it is not shown.",
+  "The status: Wikidata’s Vulnerable is of the Red List’s edition 2021.3. Two sentences of the article give the same status with the year 2018 as its beginning; the page shows that beside Wikidata’s, as the article’s.",
+  "Wikidata calls the bird “endemic to” some twenty parks and reserves at once, which cannot all be true of one bird and is against the article’s range. None of these statements is used.",
+  "The casque: the article says no purpose is known for it, and in the next sentence that males butt casques in flight. The page gives both, as the article does, and leaves out the thought that sexual selection produced it, which the page cannot explain to a child from its sources.",
+  "The five years: the sentence on full development names no casque; it follows two sentences on how the casque of a young bird forms. The page reads it of the casque and cites all three.",
+  "The home range in Thailand stands in the article in kilometres, a unit of length. The page shows no figure of it.",
+  "William: the sentence on the logo names him, the next says whom the quoted words describe, and the quoted sentence tells of the office bird of 26 years. The page takes the three together. The name of the society is given as the article writes it, without “the” before it, to keep the line off the article’s row of words.",
+  "The map, India: one sentence of the article names India as a land, with Bhutan and Nepal, and nothing in it names a part; India is filled whole by the rule of 6 Dec 2026 and point 5 of the rulings of 7 Dec. The 1895 book says less: the Western Ghats, the Himalayas, Assam and its neighbours, and “unknown elsewhere in the Indian Peninsula”. The article too speaks of a broken range in the Ghats and under the Himalayas. The line under the map says so. The other reading, India in its parts only (Assam alone, since the mountains are no areas), would follow if the book’s parts are taken to bind the article’s sentence.",
+  "The map, Assam: the book’s fill lies inside the filled India and shows only in the legend. It is kept because the fills of a map come from the book first.",
+  "The map, Tipperah: the book’s Tipperah may be an older spelling of Tripura, a state the map’s set has; it was also the name of a district that I believe lies outside India today. The page does not choose and does not fill; Tripura lies inside the filled India, so the drawn map is the same either way.",
+  "The map, Arunachal Pradesh: on this map’s base it is an area of its own, apart from India, so the fill of India does not reach it and it stays plain. The article names it only as a state whose official bird this is, which is a land named in passing; it is not filled. The line under the map says it has no fill of its own: the second readers of rounds 601 and 602 are not given the map’s set and would not pass a line that calls it an area apart or says it is left plain. Kerala, named the same way, lies inside the filled India.",
+  "The map, Indonesia and Malaysia: Sumatra and Java are named by the article, Sumatra and the Malay Peninsula by the book; the set has the countries Indonesia and Malaysia and no area for the islands or the peninsula. Neither country is filled: the sources do not name them, and Indonesia whole would reach far beyond the two islands. Ruling 4 was weighed and not applied, since the land itself is not named.",
+  "The map, Thailand and Cambodia: each was filled at first for a sentence that speaks of the bird there for another reason (a study of home ranges; falling numbers). The second reader of round 601 doubted both: neither sentence says in plain words that the bird lives in the land. Both fills were taken out. Cambodia is still named in the line on falling numbers, and the line under the map says why it is plain. Laos, Vietnam and the rest of mainland Southeast Asia are named by no sentence.",
+  "The lead: the casque is taken as what the bird is known for; the nest that the female walls up stands under Nesting.",
+  "Length: 60 statements and about 1,400 words on the face; the map with its legend and its long line under it takes over 300 of them. What was cut for length is among the candidates.",
+  "The map, Asia: the line on the heaviest hornbill names Asia in passing. The continent is not filled, and the line under the map says so."
+ ],
+ "status_read": []
+}

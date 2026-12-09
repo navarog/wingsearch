@@ -1,0 +1,835 @@
+{
+ "schema": "bird-side/1",
+ "scientific": "Strigops habroptila",
+ "common": "Kākāpō",
+ "card": {
+  "id": 302,
+  "common": "Kākāpō",
+  "set": "oceania",
+  "points": 4.0,
+  "wingspan_cm": "*",
+  "egg_limit": 2.0,
+  "nest": "ground",
+  "habitats": [
+   "forest"
+  ],
+  "food": {
+   "seed": 1,
+   "fruit": 1
+  },
+  "food_or": false,
+  "food_alt": false,
+  "continents": [
+   "Oceania"
+  ],
+  "fact_line": "This flightless, nocturnal parrot is endangered; it only reproduces every 3 years or so.",
+  "power": "Draw 4 bonus cards, keep 1, and discard the other 3.",
+  "color": "yellow",
+  "predator": false,
+  "from": "the site’s repository (github.com/navarog/wingsearch), src/assets/data/master.json at commit a9ccdc7 of its master branch (4 Dec 2026, 18:32 UTC)"
+ },
+ "names": [],
+ "headings": [
+  {
+   "id": "s",
+   "volume": "gould1865-2",
+   "leaf": 551,
+   "page": "539",
+   "lines": [
+    [
+     551,
+     3
+    ],
+    [
+     551,
+     4
+    ]
+   ],
+   "parts": [
+    {
+     "leaf": 551,
+     "page": "539",
+     "text_layer": "Sp. 12. STRIGOPS HABROPTILUS, G. &. Gray. Kaxkapo.",
+     "text": "Sp. 12. STRIGOPS HABROPTILUS, G. R. Gray. Kakapo.",
+     "differences": [
+      {
+       "text_layer": "G. &. Gray.",
+       "scan": "G. R. Gray."
+      },
+      {
+       "text_layer": "Kaxkapo.",
+       "scan": "Kakapo."
+      }
+     ]
+    }
+   ],
+   "level": "species",
+   "speaks_of": "Strigops habroptilus, G. R. Gray, “Kakapo”: the card's bird",
+   "scan": "https://archive.org/details/handbooktobirdso02gou/page/n550/mode/1up",
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 2 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  }
+ ],
+ "items": [
+  {
+   "id": "range1",
+   "kind": "quotation",
+   "volume": "gould1865-2",
+   "leaf": 551,
+   "page": "539",
+   "lines": [
+    [
+     551,
+     8
+    ],
+    [
+     551,
+     11
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 551,
+     "page": "539",
+     "text_layer": "Long before 1845, when a skin of this extraordinary Parrot was for the first time sent to Europe, we had conclusive evidence of the existence of the species, from the circumstance of plumes made of its feathers being worn by the Maories.",
+     "text": "Long before 1845, when a skin of this extraordinary Parrot was for the first time sent to Europe, we had conclusive evidence of the existence of the species, from the circumstance of plumes made of its feathers being worn by the Maories.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/handbooktobirdso02gou/page/n550/mode/1up",
+   "scans": [
+    "https://archive.org/details/handbooktobirdso02gou/page/n550/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "range2",
+   "kind": "quotation",
+   "volume": "gould1865-2",
+   "leaf": 551,
+   "page": "539",
+   "lines": [
+    [
+     551,
+     15
+    ],
+    [
+     551,
+     30
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 551,
+     "page": "539",
+     "text_layer": "At no very distant date it doubtless inhabited alike all the islands of the New Zealand group; but it probably no longer exists in the northern island, its extirpation thence being doubtless attributable to a variety of causes: it is that portion of the country in which the natives have chiefly resided, and the introduction since the visit of the celebrated navigator Cook, of the Pig, the Dog, the Cat, and that universal pest the brown or Norway Rat, has doubtless tended greatly to produce such a result; for these animals having now become wild, we may reasonably infer that they have played no inconsiderable part in the destruction, not only of this comparatively helpless bird, but of many others; the time is probably not far distant when these marauders will obtain a footing in the middle and southern islands, the result of which may be anticipated by what has already occurred.",
+     "text": "At no very distant date it doubtless inhabited alike all the islands of the New Zealand group; but it probably no longer exists in the northern island, its extirpation thence being doubtless attributable to a variety of causes: it is that portion of the country in which the natives have chiefly resided, and the introduction since the visit of the celebrated navigator Cook, of the Pig, the Dog, the Cat, and that universal pest the brown or Norway Rat, has doubtless tended greatly to produce such a result; for these animals having now become wild, we may reasonably infer that they have played no inconsiderable part in the destruction, not only of this comparatively helpless bird, but of many others; the time is probably not far distant when these marauders will obtain a footing in the middle and southern islands, the result of which may be anticipated by what has already occurred.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/handbooktobirdso02gou/page/n550/mode/1up",
+   "scans": [
+    "https://archive.org/details/handbooktobirdso02gou/page/n550/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  }
+ ],
+ "page": {
+  "new_layout": {
+   "all": {
+    "items": [
+     "range1",
+     "range2"
+    ]
+   }
+  }
+ },
+ "left_out": [],
+ "dropped": [
+  {
+   "item": "name1",
+   "leaf": 551,
+   "parts": [
+    [
+     "Strigops habroptilus, Gray,",
+     "Supplement, pl."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "voice1",
+   "leaf": 551,
+   "parts": [
+    [
+     "It is somewhat",
+     "to Europe."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "voice2",
+   "leaf": 551,
+   "parts": [
+    [
+     "The first published",
+     "found occasionally"
+    ],
+    {
+     "leaf": 552,
+     "p": [
+      "on some parts",
+      "middle island."
+     ],
+     "joins": "continues"
+    }
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "habitat1",
+   "leaf": 552,
+   "parts": [
+    [
+     "There, in the",
+     "or underwood."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "size1",
+   "leaf": 552,
+   "parts": [
+    [
+     "“The first place",
+     "the sea."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "habitat2",
+   "leaf": 552,
+   "parts": [
+    [
+     "It was also found",
+     "the sea."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "size2",
+   "leaf": 552,
+   "parts": [
+    [
+     "These tracks were",
+     "right angles."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "nest1",
+   "leaf": 552,
+   "parts": [
+    [
+     "“The Kakapo lives",
+     "near them."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "nest2",
+   "leaf": 552,
+   "parts": [
+    [
+     "There were frequently",
+     "distance up."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "nest3",
+   "leaf": 552,
+   "parts": [
+    [
+     "The flight was",
+     "find it. |"
+    ],
+    {
+     "leaf": 553,
+     "p": [
+      "“ Before dogs",
+      "confuse it."
+     ],
+     "joins": "continues"
+    }
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "habitat3",
+   "leaf": 553,
+   "parts": [
+    [
+     "At a very recent",
+     "have reached."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "nest4",
+   "leaf": 553,
+   "parts": [
+    [
+     "Their range is",
+     "same hole."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "nest5",
+   "leaf": 553,
+   "parts": [
+    [
+     "In one case where",
+     "addled egg."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "nest6",
+   "leaf": 553,
+   "parts": [
+    [
+     "There was usually,",
+     "young ones."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "nest7",
+   "leaf": 553,
+   "parts": [
+    [
+     "“They build no",
+     "decayed wood."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "size3",
+   "leaf": 553,
+   "parts": [
+    [
+     "The egg is white",
+     "nine-sixteenths broad."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "voice3",
+   "leaf": 553,
+   "parts": [
+    [
+     "“The cry of the",
+     "or hungry."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "range3",
+   "leaf": 553,
+   "parts": [
+    [
+     "The Maories say",
+     "perfectly deafening."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "food1",
+   "leaf": 554,
+   "parts": [
+    [
+     "The cause of",
+     "close confinement."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "food2",
+   "leaf": 554,
+   "parts": [
+    [
+     "When let loose",
+     "came across."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "food3",
+   "leaf": 554,
+   "parts": [
+    [
+     "One, which I",
+     "and water."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "food4",
+   "leaf": 554,
+   "parts": [
+    [
+     "“On several occasions",
+     "touch it."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "size4",
+   "leaf": 554,
+   "parts": [
+    [
+     "It would then",
+     "this position."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "habitat4",
+   "leaf": 554,
+   "parts": [
+    "“One of these birds, sent on shore by Capt."
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "food5",
+   "leaf": 555,
+   "parts": [
+    [
+     "Their stomachs contained",
+     "various plants."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "habitat5",
+   "leaf": 555,
+   "parts": [
+    [
+     "At one place",
+     "the Kakapo."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "voice4",
+   "leaf": 555,
+   "parts": [
+    [
+     "I have also been",
+     "the bird."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "food6",
+   "leaf": 555,
+   "parts": [
+    [
+     "During the day",
+     "or wombat."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "habits1",
+   "leaf": 555,
+   "parts": [
+    [
+     "It sometimes climbs",
+     "descent, half-jump,"
+    ],
+    {
+     "leaf": 556,
+     "p": "half-flight from a higher to a lower bough.",
+     "joins": "continues"
+    }
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "food7",
+   "leaf": 556,
+   "parts": [
+    [
+     "When feeding, if",
+     "is fond."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "voice5",
+   "leaf": 556,
+   "parts": [
+    [
+     "It cries repeatedly",
+     "so loud."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "voice6",
+   "leaf": 556,
+   "parts": [
+    [
+     "“The Kakapo is",
+     "than a bird."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "nest8",
+   "leaf": 556,
+   "parts": [
+    [
+     "“Tt builds in",
+     "Taufa countries."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "nest9",
+   "leaf": 556,
+   "parts": [
+    [
+     "It was, within",
+     "bad weather."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "voice7",
+   "leaf": 557,
+   "parts": [
+    [
+     "Since the above",
+     "heavy rains."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "habitat6",
+   "leaf": 557,
+   "parts": [
+    [
+     "It is remarkable",
+     "Wanaka Lake."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "habitat7",
+   "leaf": 557,
+   "parts": [
+    [
+     "It appears, therefore,",
+     "the Makavora."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "habitat8",
+   "leaf": 557,
+   "parts": [
+    [
+     "Even here, however,",
+     "no forests."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "name2",
+   "leaf": 557,
+   "parts": [
+    [
+     "The Kakapo is",
+     "Makavora forest."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "voice8",
+   "leaf": 557,
+   "parts": [
+    [
+     "It is true that",
+     "the daytime."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "size5",
+   "leaf": 557,
+   "parts": [
+    "II. 2N",
+    {
+     "leaf": 558,
+     "p": [
+      "strange that a",
+      "for running."
+     ],
+     "joins": "continues"
+    }
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "habitat9",
+   "leaf": 558,
+   "parts": [
+    [
+     "To ascertain whether",
+     "surprised me."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "size6",
+   "leaf": 558,
+   "parts": [
+    [
+     "On one occasion",
+     "river’s bank."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "size7",
+   "leaf": 558,
+   "parts": [
+    [
+     "The crops of",
+     "several ounces."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "food8",
+   "leaf": 558,
+   "parts": [
+    [
+     "Two specimens had",
+     "their flesh."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "food9",
+   "leaf": 558,
+   "parts": [
+    [
+     "A peculiarity resulting",
+     "white fat."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "food10",
+   "leaf": 558,
+   "parts": [
+    [
+     "I expected to",
+     "prey im his"
+    ],
+    {
+     "leaf": 559,
+     "p": "mouth.",
+     "joins": "continues"
+    }
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "nest10",
+   "leaf": 559,
+   "parts": [
+    [
+     "It has been said",
+     "the first."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "food11",
+   "leaf": 559,
+   "parts": [
+    [
+     "It appears to",
+     "and reproduction."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "voice9",
+   "leaf": 559,
+   "parts": [
+    [
+     "When the female",
+     "anything else."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "habitat10",
+   "leaf": 559,
+   "parts": [
+    [
+     "“In former years",
+     "this bird."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "food12",
+   "leaf": 559,
+   "parts": [
+    [
+     "They generally went",
+     "Tertu bushes."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "nest11",
+   "leaf": 559,
+   "parts": [
+    [
+     "Another mode was",
+     "drew it out."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "voice10",
+   "leaf": 559,
+   "parts": [
+    [
+     "The cry of the",
+     "the Turkey.”"
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "size8",
+   "leaf": 559,
+   "parts": [
+    [
+     "The following is",
+     "banded 2N 2"
+    ],
+    {
+     "leaf": 560,
+     "p": [
+      "with lemon-yellow; under",
+      "feet plumbeousblack."
+     ],
+     "joins": "continues"
+    }
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "size9",
+   "leaf": 560,
+   "parts": [
+    [
+     "Total length 2",
+     "tarsi 12."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "number1",
+   "leaf": 560,
+   "parts": [
+    "Total length 2 feet"
+   ],
+   "why": "proposed by the chooser and not kept"
+  }
+ ],
+ "uses": [
+  "range1",
+  "range2"
+ ]
+}

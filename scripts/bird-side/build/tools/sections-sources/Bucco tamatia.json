@@ -1,0 +1,40 @@
+{
+ "bird": "Bucco tamatia",
+ "files": {
+  "sections/wikipedia/Spotted_puffbird.html": {
+   "url": "https://en.wikipedia.org/wiki/Spotted_puffbird",
+   "fetched": "2026-12-07T20:31:20Z",
+   "bytes": 146672,
+   "sha256": "e281e8e012bab63718744d30df7902892081f02c6cd36fd89497511f903cacdb",
+   "licence": "CC BY-SA 4.0"
+  },
+  "sections/wikidata/Q1276054.json": {
+   "url": "https://www.wikidata.org/wiki/Special:EntityData/Q1276054.json",
+   "fetched": "2026-12-05T05:36:09Z",
+   "bytes": 109700,
+   "sha256": "52db33a3e906917411caf4efbd4b2e32c0f43d243e76882c66b2d40a90785bf9",
+   "licence": "CC0 1.0"
+  },
+  "sections/wikidata/Q1276054.html": {
+   "url": "https://www.wikidata.org/wiki/Q1276054",
+   "fetched": "2026-12-07T20:31:30Z",
+   "bytes": 397858,
+   "sha256": "29b0c225aec880bd79646b7a5f515c336e168dae23875992065da05f0e24a10a",
+   "licence": "CC0 1.0"
+  },
+  "sections/wikidata/Q28107354.json": {
+   "url": "https://www.wikidata.org/wiki/Special:EntityData/Q28107354.json",
+   "fetched": "2026-12-06T13:16:50Z",
+   "bytes": 19751,
+   "sha256": "8ef234e13e2e20027305403d59979df623d8ffef62f93384c99126c4b55b60f8",
+   "licence": "CC0 1.0"
+  },
+  "sections/wikidata/Q28107354.html": {
+   "url": "https://www.wikidata.org/wiki/Q28107354",
+   "fetched": "2026-12-07T20:31:40Z",
+   "bytes": 116889,
+   "sha256": "47a2fc9cd4e43f953ce81381ef2fe6ee577ffd6424ab785db4fdcbd9c29453ac",
+   "licence": "CC0 1.0"
+  }
+ }
+}

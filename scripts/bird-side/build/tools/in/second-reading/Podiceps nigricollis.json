@@ -1,0 +1,63 @@
+{
+ "about": "answers of the second reading, one per part (item id, then the number of the part), each with the words that were given",
+ "entries": {
+  "s-1": {
+   "same": true,
+   "note": "First line in capitals as in the words. Second line is set in small capitals with a large initial P (type style); PODICIPES carries no stress mark, NIGRICÓLLIS has one on the O, as in the words.",
+   "words": "THE BLACK-NECKED OR EARED GREBE. Podicipes nigricóllis, C. L. Brehm."
+  },
+  "range1-1": {
+   "same": true,
+   "note": "Long dashes round 'though more rarely' as in the words.",
+   "words": "This Grebe is rather smaller than the preceding species; and is chiefly a southern bird which at intervals pushes its migrations in spring and summer as far to the north-west as the British Islands; it also visits us—though more rarely—in autumn and winter, to escape the severe cold of the Continent."
+  },
+  "range2-1": {
+   "same": true,
+   "note": "'Northum-berland' divided at the line end.",
+   "words": "Northward, this Grebe is fairly common on the coast of Northumberland; beyond the Tweed, however, it becomes scarcer, though it can be traced to the Orkneys, but not to the Shetlands."
+  },
+  "nest2-1": {
+   "same": true,
+   "words": "The Black-necked Grebe is merely a wanderer to the southern portions of Scandinavia; but Benzon assured Mr. Dresser that it bred regularly near Thy, in the north-west of Jutland, and Mr. Hartert says that it nests freely in East Prussia."
+  },
+  "range4-1": {
+   "same": true,
+   "words": "Southward it breeds in suitable localities throughout the greater part of Europe, becoming abundant in the countries bordering the Mediterranean and Black Seas; while it is even more plentiful in North Africa, whence it ranges southward to the Cape."
+  },
+  "range5-1": {
+   "same": true,
+   "words": "In Asia it is widely distributed over the temperate regions, as far east as the Pacific and down to about 22° N. lat. in winter."
+  },
+  "range6-1": {
+   "same": true,
+   "words": "In North America it is represented by the closely-allied P. californicus, which has hardly any white on the innermost primaries or the outer secondaries."
+  },
+  "nest4-1": {
+   "same": true,
+   "note": "Curly double quotation marks round moss, with the comma inside the closing mark, as in the words.",
+   "words": "Benzon states that in Denmark the nests he saw were not floating amongst the reeds, but were on tussocks at the edge of the lake, though in places where the water was deep and clear; they were made chiefly of “moss,” and with this the female covers up her eggs on leaving them."
+  },
+  "food1-1": {
+   "same": true,
+   "note": "Long dashes after 'or' and after 'season' as in the words; no comma before '&c.' in the print, as in the words.",
+   "words": "The note is described by Naumann as a soft beeb or—in the pairing season—a reiterated bidder; the food consists of fish, crustaceans, coleopterous insects &c."
+  },
+  "size1-1": {
+   "same": true,
+   "words": "Length 12 in.; wing 5 in."
+  },
+  "number1-1": {
+   "same": true,
+   "words": "wing 5 in."
+  },
+  "nest9-1": {
+   "same": true,
+   "note": "Raised points in 1·65 and 1·15; colon after stains.",
+   "words": "These, up to 5 in number, are yellowish-white when laid, but afterwards become brown, owing to stains: measurements 1·65 by 1·15 in."
+  },
+  "number2-1": {
+   "same": true,
+   "words": "Length 12 in."
+  }
+ }
+}

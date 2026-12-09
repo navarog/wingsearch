@@ -1,0 +1,91 @@
+{
+ "about": "answers of the second reading, one per part (item id, then the number of the part), each with the words that were given",
+ "entries": {
+  "s-1": {
+   "same": true,
+   "note": "The mark after CRISTATUS touches the right edge of the cut-out; it looks like a full stop, but it is at the cut edge and so not fully clear. Second line (THE PEACOCK.) is clear.",
+   "words": "PAVO CRISTATUS. (THE PEACOCK.)"
+  },
+  "size2-1": {
+   "same": true,
+   "note": "Curly quotation marks round 'train' in the print, with a space after the opening one.",
+   "words": "The “ train” in a fine specimen in the national collection, British gallery, measures about 4 feet 9 inches."
+  },
+  "range1-1": {
+   "same": true,
+   "words": "Distribution.—The Peacock is essentially a bird of the dry districts of Ceylon."
+  },
+  "habitat4-1": {
+   "same": true,
+   "note": "'distri-bution' is divided at a line end in the print; one word.",
+   "words": "Jerdon tells us that the Peafowl inhabits the whole of India proper; but it appears to be local in its distribution, keeping to forest and well-wooded districts."
+  },
+  "size5-1": {
+   "same": true,
+   "words": "According to him it ascends the Nilghiri and other South-Indian ranges to an altitude of 6000 feet, but not the Himalayas above 2000 feet."
+  },
+  "range9-1": {
+   "same": true,
+   "words": "In the north-west of the empire it is found everywhere in Rajputana and Guzerat where there is cover, for it is held sacred and protected by the natives."
+  },
+  "habits4-1": {
+   "same": true,
+   "note": "'neighbour-hood' is divided at a line end in the print; one word.",
+   "words": "As an inhabitant of its native wilds it is an extremely wary bird, although, as we have seen, when it is strictly protected and induced thereby to frequent the neighbourhood of villages, it becomes the reverse of shy."
+  },
+  "food2-1": {
+   "same": true,
+   "words": "After feeding in forest-districts it is its habit to mount up to the lower limbs of large trees and dry the morning dew from its plumage; and it is a fine sight to see a number of these splendid birds in this elevated position at the edge of a grove."
+  },
+  "habitat10-1": {
+   "same": true,
+   "note": "'apprize' with z in the print, as in the words.",
+   "words": "Towards evening, I have noticed that they again take to trees, and rest on large limbs, where they can have an outlook on the surrounding thickets and easily apprize themselves of any danger."
+  },
+  "habitat15-1": {
+   "same": true,
+   "words": "Other writers, likewise, tell us that the natives believe tigers always frequent forest where Peacocks abound."
+  },
+  "food5-1": {
+   "same": true,
+   "note": "'like-wise' is divided at a line end; 'any thing' is two words in the print, as in the words.",
+   "words": "In a state of nature the Peacock is chiefly granivorous, feeding on seeds, grain, and buds, but it likewise consumes insects; in a domestic state it is, as we all know, omnivorous, neither fish, flesh, nor fowl, nor any thing that it can get hold of, coming amiss to it."
+  },
+  "habitat17-1": {
+   "same": true,
+   "note": "'full-' stands at a line end before 'plumaged'; 'vieing' is so spelt in the print. The print goes on after 'attire' with a comma and more words, which are not compared.",
+   "words": "Notwithstanding the showy manners of a fine Peacock as seen in an English demesne, those who have not seen him in a state of nature during the courting-season can form no idea of his pomp and pride when strutting about with tail and train erect for the gratification of his partners; and when half a dozen full-plumaged birds are seen occupying a small opening in the forest, holding one of these displays, each vieing with the other in his efforts to exhibit his gorgeous attire"
+  },
+  "nest1-1": {
+   "same": true,
+   "words": "Aristotle wrote concerning it, and (among other facts of its natural history) stated that it laid twelve eggs."
+  },
+  "nest2-1": {
+   "same": true,
+   "words": "Nidification.—In the Hambantota district the Peafowl breeds from January till April; it lays its eggs in a depression in the ground, lined with dry grass and leaves."
+  },
+  "size6-1": {
+   "same": true,
+   "note": "Raised points in 2·66, 2·74, 2·1, 2·28.",
+   "words": "Two eggs which I have from this part of the island measure 2·66 and 2·74 inches in length, by 2·1 and 2·28 in breadth respectively."
+  },
+  "size7-1": {
+   "same": true,
+   "note": "Raised points in 2·74 and 2·05.",
+   "words": "The average size of forty eggs measured by Mr. Hume is 2·74 by 2·05 inches."
+  },
+  "name6-1": {
+   "same": true,
+   "words": "Le Paon (male), La Paonne (fem.), Buff. Pl. Enl. 433, 434; Peafowl. Mor, Mohr, also Manjur, Hind.; Nimili, Telugu; Myl, Tam.; Mabja, Bhotias; Mong-yung, Lepchas; Mayal, Dutch in Ceylon; Pavaan, Portuguese in Ceylon; Miyil, Tamils."
+  },
+  "name7-1": {
+   "same": true,
+   "words": "Monara, Sinhalese (Layard)."
+  },
+  "size8-1": {
+   "same": true,
+   "note": "All figures read with raised points; the mark after the first 'inches' is a little blurred but reads as a semicolon.",
+   "words": "Adult male. Length to end of tail 45·0 to 50·0 inches; wing 18·0 to 22·0; tail about 24·0 inches, “ train” (in old birds) 4 to 5 feet; tarsus 5·5 to 6·0 inches; middle toe 2·9; hind claw 0·5; bill to gape 2·0."
+  }
+ }
+}

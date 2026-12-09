@@ -1,0 +1,1136 @@
+{
+ "about": "A second reader’s verdict on every line, note, title and name of a page in sections. Each reading is held to the very words read: “key_sha256” is the SHA-256 of the line, then “ ⟵ ”, then the words it rests on joined by “ ¦ ” (sections.reading_key); the generator makes those words anew from the pinned sources and looks the hash up. “rests_on” names where those words stand. The grounds themselves are not kept (they may be sentences of Wikipedia’s); a reader’s note is kept with any row of five words or more of such a sentence cut short. Written by tools/sections_readings.py.",
+ "readings": [
+  {
+   "bird": "Sterna hirundo",
+   "fact": "lead1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It has long been nicknamed the “sea swallow”: the name is on record from the 1600s at the latest. A swallow is no relative, but the tern looks a little like one, with its light build and its long forked tail.",
+   "key_sha256": "2896942ec12db9b5c06268442ee44974a83f65878f7f9d31adcd4eb9fd5ce212",
+   "note": "Matches \"superficial likeness to […]\" and \"sea swallow\", \"recorded […]\". \"From the 1600s at the latest\" keeps that hedge.",
+   "rests_on": [
+    "wp:Taxonomy/p3/s4",
+    "wp:Taxonomy/p3/s5"
+   ]
+  },
+  {
+   "bird": "Sterna hirundo",
+   "fact": "len",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Length, nominate subspecies: 31–35 cm",
+   "key_sha256": "f9f824dccbaec0fdd074202759e02181ea3307d649eda63ef75ce61e4ca2b9a9",
+   "note": "\"The nominate subspecies […] ... long\": the number, unit, span and subspecies all match.",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Sterna hirundo",
+   "fact": "span",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wingspan, nominate subspecies: 77–98 cm",
+   "key_sha256": "a735c5e8aac35eb7c545e265d38e845d10237b69fb176ec991525151afd97ea4",
+   "note": "\"with a 77 […]\", said of the nominate subspecies: the figure and its name match.",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Sterna hirundo",
+   "fact": "lead3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It flies with great agility: it can turn and swoop quickly, hover, and take off straight upwards.",
+   "key_sha256": "b8e52aa1c3e89324005bfa4ad07f594da7bdf9bec866f3a8105643242072176f",
+   "note": "\"an agile flyer […]\" is said in plainer words, with nothing added.",
+   "rests_on": [
+    "wp:Description/p3/s1"
+   ]
+  },
+  {
+   "bird": "Sterna hirundo",
+   "fact": "weight",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "How heavy: 110–141 g",
+   "key_sha256": "71ca6949fea3d54c2b63eef4b8ce592a961b50029f8631521cca15f8034d20ab",
+   "note": "\"It weighs 110 […]\": the number, unit and span match, and the line adds no hedge or subspecies.",
+   "rests_on": [
+    "wp:Description/p1/s2"
+   ]
+  },
+  {
+   "bird": "Sterna hirundo",
+   "fact": "fork",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Tail fork, nominate subspecies: 6–9 cm",
+   "key_sha256": "ac97ff60977c1eca2715766e2cac6a1eef80eac9299311c94482675e3f3d1c61",
+   "note": "\"including a 6 […]\", said of the nominate subspecies: the figure and its name match.",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Sterna hirundo",
+   "fact": "look1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A breeding adult wears a black cap. Its legs are orange-red and its bill is narrow and pointed; above it is light grey, below white or a very light grey. Its bill may be red for the most part and tipped with black, or black all over: that depends on the subspecies.",
+   "key_sha256": "749010ffb22e254354cdc2ce5e396971def77af729d7ad31857bf02591f982a6",
+   "note": "Every part is in \"light grey upperparts […]\" and \"Depending on the […]\"; the \"may\" is kept.",
+   "rests_on": [
+    "wp:lead/p1/s4",
+    "wp:lead/p1/s5"
+   ]
+  },
+  {
+   "bird": "Sterna hirundo",
+   "fact": "hab1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "None of its relatives breeds in so many kinds of place. Nearly any flat, open spot close to the sea or to fresh water will do: most often an island, but also a beach of sand or shingle, firm dunes or a salt marsh.",
+   "key_sha256": "f57555b736f2a1bb3693adaacccc5994a3803cb97d26dfe7a87c709a57e01f4c",
+   "note": "\"breeds over a […]\" and \"close to freshwater […]\" carry the whole line.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p5/s1",
+    "wp:Distribution_and_habitat/p5/s3"
+   ]
+  },
+  {
+   "bird": "Sterna hirundo",
+   "fact": "hab2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It takes readily to floating rafts made by people, and it may even nest on the flat roof of a factory.",
+   "key_sha256": "1f59f3451b0add37f7b2ff896f9284f174446f721a28ca6936cacd2f65e406c6",
+   "note": "\"adapt readily to […]\": the \"may\" is kept.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p5/s6"
+   ]
+  },
+  {
+   "bird": "Sterna hirundo",
+   "fact": "alt-arm",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "In Armenia it nests: up to 2,000 m",
+   "key_sha256": "ed2b2cd65ee65732ecc16e70a44bdd525f31b24ab8bf3b5c854179fae60e8a24",
+   "note": "\"nesting ... at altitudes up […]\": the figure, its \"up to\" and the place match.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p5/s1"
+   ]
+  },
+  {
+   "bird": "Sterna hirundo",
+   "fact": "alt-asia",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "In Asia it nests up to: 4,800 m",
+   "key_sha256": "f63373b1b94d619d76dd17f91e6b2aef5dcc28af839c2cdea997c969bf66a22f",
+   "note": "The grounds say 'at altitudes up to ... 4,800 m (15,700 […]'. The number, the unit, the 'up to' and the place all match.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p5/s1"
+   ]
+  },
+  {
+   "bird": "Sterna hirundo",
+   "fact": "food1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It feeds by plunge-diving: it drops into the water after fish, at sea or on large rivers and freshwater lakes.",
+   "key_sha256": "9222dd09440bba6fe5ea48159f8d1d62d625725ea9b4f383e53f8388daa12355",
+   "note": "The grounds say 'feeds by plunge […]'. The line says the same in plainer words.",
+   "rests_on": [
+    "wp:Food_and_feeding/p1/s1"
+   ]
+  },
+  {
+   "bird": "Sterna hirundo",
+   "fact": "food1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Before a dive it may hover or fly in a circle; then it plunges straight in. It may go under for about a second, never more than 50 cm deep.",
+   "key_sha256": "05346cffb9531f55dd02ab88665c550219979bf428395a57131954ef558d729f",
+   "note": "The grounds say 'may circle or […]' and 'may submerge for […]'. The hedges are kept ('may', 'about a second'), and 'never more than' matches 'no more than'.",
+   "rests_on": [
+    "wp:Food_and_feeding/p1/s4",
+    "wp:Food_and_feeding/p1/s2"
+   ]
+  },
+  {
+   "bird": "Sterna hirundo",
+   "fact": "dive",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "How high it dives from: 1–6 m",
+   "key_sha256": "2dcfad3cd04e58672e98d584e61168f9b0a251c86240b9de590de48fc784b99d",
+   "note": "The grounds say 'plunge-diving for […]'. The figure and its name match.",
+   "rests_on": [
+    "wp:Food_and_feeding/p1/s1"
+   ]
+  },
+  {
+   "bird": "Sterna hirundo",
+   "fact": "fishlen",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Length of the fish it prefers: 5–15 cm",
+   "key_sha256": "a7e12580c821775ab8d6b389bbe4173049722d46875514336a6bbe51d7fe549e",
+   "note": "The grounds say 'preferentially hunts fish […]'. 'Prefers' carries 'preferentially', and the span and unit match.",
+   "rests_on": [
+    "wp:Food_and_feeding/p3/s1"
+   ]
+  },
+  {
+   "bird": "Sterna hirundo",
+   "fact": "food2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In some areas animals without a backbone may be an important part of its food. Among them may be worms, leeches, small squid, shrimp, prawns and mole crabs. In freshwater areas it may catch large insects, among them moths, beetles and cockchafers.",
+   "key_sha256": "d3e734df45e095635e3647f452e7403083b179ea0e6564533c6a9a374a36030f",
+   "note": "The grounds say invertebrate prey 'may […]', and list worms, leeches, small squid, prawns, shrimp and […], and in freshwater 'large insects may […]'. The hedges 'may' and 'some areas' are kept.",
+   "rests_on": [
+    "wp:lead/p2/s6",
+    "wp:Food_and_feeding/p3/s4",
+    "wp:Food_and_feeding/p3/s5"
+   ]
+  },
+  {
+   "bird": "Sterna hirundo",
+   "fact": "clutch",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Eggs in a clutch: up to 3 eggs",
+   "key_sha256": "8a262baea288fa86242595a5c35ffaf58a74583fced46c7d9c7a18388f5813f6",
+   "note": "The grounds say 'Up to three […]'. The line keeps 'up to'.",
+   "rests_on": [
+    "wp:lead/p2/s3"
+   ]
+  },
+  {
+   "bird": "Sterna hirundo",
+   "fact": "incub",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Days the eggs are sat on: 21–22 days",
+   "key_sha256": "e0fd39e431ed4b9e327feae192ee4bca70b0a4347386ed35c136c79fed58b8d9",
+   "note": "The grounds say incubation 'lasts 21–22 […] or up to 34 days under disturbance or predation. The figure is the sentence's stated span, and leaving out the exceptions is allowed.",
+   "rests_on": [
+    "wp:Breeding/p3/s7"
+   ]
+  },
+  {
+   "bird": "Sterna hirundo",
+   "fact": "fledge",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Days until a chick fledges: 22–28 days",
+   "key_sha256": "c58d2adadcf9c14394b38e5022dbc6b0622eeab5de90404147e3b2d4a4b7794c",
+   "note": "The grounds say 'The chicks fledge […]'. The span and unit match.",
+   "rests_on": [
+    "wp:Breeding/p3/s11"
+   ]
+  },
+  {
+   "bird": "Sterna hirundo",
+   "fact": "nest1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A nest may be nothing more than a scrape in bare sand or gravel. Often, though, the birds line it or edge it with whatever bits lie about.",
+   "key_sha256": "98a67adfb2583d5ea8214ecf55c8cf07797a984cd4fdba723585c64a5dc00cee",
+   "note": "The grounds say 'may be a […]'. The hedges 'may' and 'often' are kept.",
+   "rests_on": [
+    "wp:lead/p2/s2"
+   ]
+  },
+  {
+   "bird": "Sterna hirundo",
+   "fact": "nest1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A 1903 book has the eggs laid on the bare sand or shingle of the seashore, or of large inland waters.",
+   "key_sha256": "2ec038df6415132af3b24e19760414724d65e181cf6ce61bfb298202b52f5b76",
+   "note": "Coues 1903: 'they are laid on the bare sand or shingle of the seashore or large inland waters'. Leaving out the Penikese Island exception is an omission, not a fault.",
+   "rests_on": [
+    "nest3"
+   ]
+  },
+  {
+   "bird": "Sterna hirundo",
+   "fact": "eggs1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Egg colour: pale brown, buff or cream, with streaks, blotches or spots of grey, brown or black that help to hide the eggs.",
+   "key_sha256": "ceb991e953b830f0f8d3d4029a09815c3c12e607f4d10903c328971b88b7e42e",
+   "note": "'cream, buff, or […]' matches the line.",
+   "rests_on": [
+    "wp:Breeding/p3/s6"
+   ]
+  },
+  {
+   "bird": "Sterna hirundo",
+   "fact": "sit1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Both parents sit on the eggs, the female more often. On a hot day the sitting bird may fly to water, wet the feathers of its belly and return to the eggs, which cools them a little.",
+   "key_sha256": "a5ea1f399e1b56a846c447fd1646e527a47d35ea5e592d585ab11664d99c416a",
+   "note": "'Incubation is by […]'. The 'may' is kept.",
+   "rests_on": [
+    "wp:Breeding/p3/s7",
+    "wp:Breeding/p3/s8"
+   ]
+  },
+  {
+   "bird": "Sterna hirundo",
+   "fact": "col1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It breeds in colonies. A colony normally has no more than 2,000 pairs, though now and then one may have more than 20,000.",
+   "key_sha256": "0f6975f137f277a41ac2320d38fad045d99e7e48166baf2c1d7e7d5b13dea2c6",
+   "note": "'do not normally […]'. The hedges are kept.",
+   "rests_on": [
+    "wp:Territory/p1/s1"
+   ]
+  },
+  {
+   "bird": "Sterna hirundo",
+   "fact": "col1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Above all early in the breeding season, most of the terns, or all of them, will fly out to sea, fast and low and in silence. Nobody knows why. This is called a “dread”.",
+   "key_sha256": "5dbe2e0ddb974029a4899548dd370fe9b7dfff8e89c5bcd21c0775e688f1a7c5",
+   "note": "'Especially in the […]' and 'This phenomenon is […]\"'.",
+   "rests_on": [
+    "wp:Territory/p1/s4",
+    "wp:Territory/p1/s5"
+   ]
+  },
+  {
+   "bird": "Sterna hirundo",
+   "fact": "beh1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It is very protective of its nest and its young, and will harass people, dogs, badgers and most birds that are active by day. Yet it rarely strikes an intruder: usually it swerves away at the last moment.",
+   "key_sha256": "ff37206ebcc25cdf00070f39f79b2ff7971fcbf8a00cd0bfcb824808ac2638e8",
+   "note": "'very defensive of […]'. Leaving out muskrats is no fault.",
+   "rests_on": [
+    "wp:Breeding/p4/s1"
+   ]
+  },
+  {
+   "bird": "Sterna hirundo",
+   "fact": "voice2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Chicks come out of hiding when they hear the call that a parent gives as it nears the nest with a fish.",
+   "key_sha256": "0d5c8a2bbc11669c2d34cf7580cbbf3df9fe3b4db646d8ccde9d705efd41efee",
+   "note": "'given when an […]'. The line does not take up the 'possibly' recognition claim.",
+   "rests_on": [
+    "wp:Voice/p1/s4"
+   ]
+  },
+  {
+   "bird": "Sterna hirundo",
+   "fact": "which",
+   "kind": "say",
+   "round": "601",
+   "verdict": "false",
+   "line": "Europe, Asia, Africa and South America are each filled whole, though the book says only that the bird ranges widely in many parts of the world. North America is filled whole for the book’s “throughout”. The Great Plains, the Arctic regions, the Gulf of Mexico, the Southern States and Penikese Island, which the book also names, are not drawn.",
+   "key_sha256": "989b08c91d97a238389d656e43b6c1a70f8393420b733ced7888a57a4d36ddc2",
+   "note": "The line says 'the book says only that the bird ranges widely in many parts of the world', but the book goes on to name 'Europe, Asia, Africa, and South America'. The claim of what the book says is against its words.",
+   "rests_on": [
+    "nest4",
+    "nest3"
+   ]
+  },
+  {
+   "bird": "Sterna hirundo",
+   "fact": "rng1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its breeding lands lie in the temperate and subarctic parts of North America, Europe and Asia. It is a strong migrant and spends the winter on coasts in the tropics and subtropics.",
+   "key_sha256": "fdd22b71942bee4d92335a1d91b14c41808ccb5ee0ed2e0cbbc3cc9118949760",
+   "note": "'breeding in temperate […]' and 'strongly migratory, wintering […]'.",
+   "rests_on": [
+    "wp:lead/p1/s2",
+    "wp:lead/p1/s3"
+   ]
+  },
+  {
+   "bird": "Sterna hirundo",
+   "fact": "rng1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A 1903 book calls it a very common species that ranges widely in many parts of the world, and finds it throughout North America, on the coast and inland.",
+   "key_sha256": "0a54252b9f997fd25c462a5a8228abd4fc5d430e18d0091cdb4ea5ae07ddb926",
+   "note": "Coues 1903: 'A very common species, wide-ranging in many parts of the world … in North America throughout, both coastwise and inland'. The book and its year are shown in the grounds.",
+   "rests_on": [
+    "nest4"
+   ]
+  },
+  {
+   "bird": "Sterna hirundo",
+   "fact": "rng2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The terns of the Americas spend the winter on the two coasts of South and Central America: down to Argentina in the east, and to northern Chile in the west.",
+   "key_sha256": "06515bfb1ba24fbaefd8c94dc9760a850ec532e07a9328422facbda752b9dec3",
+   "note": "Matches 'New World birds […].'",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p2/s1"
+   ]
+  },
+  {
+   "bird": "Sterna hirundo",
+   "fact": "rng2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Most of the terns that breed in Europe winter off the west or the south of Africa.",
+   "key_sha256": "0d15344e1c7dc44778693b230cbb8fe2491705ef73a81caa46ea5f7f39dcfe55",
+   "note": "In context, 'Most winter off […]' follows the sentence on birds breeding across Europe, so the line keeps the source's 'Most'.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p3/s1",
+    "wp:Distribution_and_habitat/p3/s3"
+   ]
+  },
+  {
+   "bird": "Sterna hirundo",
+   "fact": "rng3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Terns from farther north and farther east in Asia travel by way of Thailand, Japan and the west of the Pacific, and get as far as the south of Australia.",
+   "key_sha256": "3f13fde37702d6a0e6239c04565058c1881c5304b62d77afd68d41035fe25a8e",
+   "note": "Matches 'Birds from further […].' The line only changes the order of the places.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p3/s7"
+   ]
+  },
+  {
+   "bird": "Sterna hirundo",
+   "fact": "pairs-eu",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Pairs breeding in Europe: about 140,000 pairs",
+   "key_sha256": "d8a96296140f3744e713fcbf08d4f05752a1298ba1a087b7b73ab9b3afaf09ef",
+   "note": "Matches 'About 140,000 pairs […]', and the line keeps the hedge 'about'.",
+   "rests_on": [
+    "wp:Status/p1/s4"
+   ]
+  },
+  {
+   "bird": "Sterna hirundo",
+   "fact": "pairs-na",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "North America has fewer than: 80,000 pairs",
+   "key_sha256": "c5ae0e09c121d43b066a74d6068a98da927395d637a19a1ee8477ad2985c70d5",
+   "note": "Matches 'Fewer than 80,000 […]'. The figure and the hedge 'fewer than' are kept.",
+   "rests_on": [
+    "wp:Status/p1/s5"
+   ]
+  },
+  {
+   "bird": "Sterna hirundo",
+   "fact": "life",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "More typical life span: 12 years",
+   "key_sha256": "4c06e611e93e221b138c61ba5af5bc38062bf23dce82819bd4abfd8e0bae2c44",
+   "note": "Matches 'twelve years is […]'.",
+   "rests_on": [
+    "wp:Breeding/p5/s9"
+   ]
+  },
+  {
+   "bird": "Sterna hirundo",
+   "fact": "old-na",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "Longest life on record, North America: 23 years",
+   "key_sha256": "2da35c548c017878f1ced8ccb28a1970342206664011257a7aae6becfe5cfbf3",
+   "note": "The source says 'maximum documented lifespan […]'. The label 'Longest life on record' drops 'in the wild', so it can be read as covering all records.",
+   "rests_on": [
+    "wp:Breeding/p5/s9"
+   ]
+  },
+  {
+   "bird": "Sterna hirundo",
+   "fact": "old-eu",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "Longest life on record, Europe: 33 years",
+   "key_sha256": "657a3b41722c5698746ff301cffed70312d4a5d10d0d21fc2efea9e2b906d179",
+   "note": "The source says the maximum documented […] '33 years in Europe'. The label drops 'in the wild', so it can be read as covering all records.",
+   "rests_on": [
+    "wp:Breeding/p5/s9"
+   ]
+  },
+  {
+   "bird": "Sterna hirundo",
+   "fact": "con2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In the 1800s hat makers used tern feathers and wings. That trade was the chief reason why common terns became far fewer in Europe and in North America. Early in the 1900s their numbers largely came back, mainly because of laws and of what conservation groups did.",
+   "key_sha256": "40c9a73866d9b5aa3e169a018da3bb9d2e11cd2aa41ebf0330d50c0405cbbf55",
+   "note": "'Millinery trade … main cause of […]' and 'Numbers largely recovered […]' carry the line. 'Hat makers' is a plainer word for the millinery trade.",
+   "rests_on": [
+    "wp:Status/p2/s1",
+    "wp:Status/p2/s3"
+   ]
+  },
+  {
+   "bird": "Sterna hirundo",
+   "fact": "con2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Over the past forty years North America has lost more than 70 per cent of its common terns, and the estimates for the whole world point downwards too. Some populations in Eurasia are stable.",
+   "key_sha256": "a814a8ceaa176d99122e7e4dae09e4307f6ebda8dbe20cf61af60bdec5bbc586",
+   "note": "Matches 'some Eurasian populations […]'.",
+   "rests_on": [
+    "wp:Status/p2/s4"
+   ]
+  },
+  {
+   "bird": "Sterna hirundo",
+   "fact": "ff1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Five months after it was ringed at a nest in Sweden, one tern turned up dead on Stewart Island in New Zealand. Its journey is estimated at 25,000 km.",
+   "key_sha256": "d34f196bd42a0bc208f57f8ee1a6b2ad0afea5cd8dc30c6934cbcee9ed9ee71b",
+   "note": "The grounds say \"ringed at the […]\". The line keeps the hedge \"estimated\".",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p3/s10"
+   ]
+  },
+  {
+   "bird": "Sterna hirundo",
+   "fact": "ff2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A grown tern can tell one human from another. It attacks people it knows more fiercely than strangers.",
+   "key_sha256": "8426a7b57b2d3bf79f1c13a86e61239a81dfeec738e453b444d3287f06a119f0",
+   "note": "The grounds say \"Adults can discriminate […]\". The line says the same in plainer words.",
+   "rests_on": [
+    "wp:Breeding/p4/s2"
+   ]
+  },
+  {
+   "bird": "Sterna hirundo",
+   "fact": "ff3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It will follow groups of hunting fish or of dolphins, and wait until they drive their prey up to the surface of the sea.",
+   "key_sha256": "f41be20ecf9f4ba7fd87ba21967d117185b6da46bb0ed2f0a1ab7b010761286d",
+   "note": "The grounds say \"track groups of […]\". \"Hunting fish\" is a plain word for \"predatory fish\".",
+   "rests_on": [
+    "wp:Food_and_feeding/p1/s6"
+   ]
+  },
+  {
+   "bird": "Sterna hirundo",
+   "fact": "nam1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Carl Linnaeus was the first to describe it, in 1758, and the scientific name he gave it then, Sterna hirundo, is the one it has today.",
+   "key_sha256": "38b4fc5117b4d97a4dbbf054bf1e5ac7a0161057c90412ab90af2e5603173b29",
+   "note": "The grounds say \"first described by […]\".",
+   "rests_on": [
+    "wp:Taxonomy/p3/s1"
+   ]
+  },
+  {
+   "bird": "Sterna hirundo",
+   "fact": "nam2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A 1903 book lists three English names for it: Common Tern, Wilson’s Tern and Sea Swallow. It gives hirundo as the Latin for a swallow.",
+   "key_sha256": "de0b30f88552e4d5b196db30b24410a69085fa189eb569dc2421ddd6f14c032f",
+   "note": "Coues 1903, p. 1010, gives \"Lat. hirundo, a swallow\" and then \"Common Tern. Wilson’s Tern. Sea Swallow.\" The kind of source and the year match.",
+   "rests_on": [
+    "H:s"
+   ]
+  },
+  {
+   "bird": "Sterna hirundo",
+   "fact": "nam3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Scots names such as picktarnie and tarrock are believed to imitate its call. The Arctic tern, which is hard to tell from it, goes by all of the same informal names.",
+   "key_sha256": "dba38cb645f4457b6334b49d1c8894b4c2139ac1908723eeab88efb8a0863cb3",
+   "note": "The grounds say \"picktarnie, tarrock and […]\" and \"all the informal […]\". The line keeps \"believed\" and \"such as\".",
+   "rests_on": [
+    "wp:Taxonomy/p3/s6",
+    "wp:Taxonomy/p3/s7"
+   ]
+  },
+  {
+   "bird": "Sterna hirundo",
+   "fact": "nam4",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Seen far off or in flight, common and Arctic terns were often written down together as “commic terns”, until the marks that tell them apart were made clear.",
+   "key_sha256": "2b529c0cff0a3613b991c52474b1023dbd89482fcd2bce75374fa4af6757d344",
+   "note": "The grounds say \"until the key […]'\". The line keeps the hedge \"often\".",
+   "rests_on": [
+    "wp:Similar_species/p1/s2"
+   ]
+  },
+  {
+   "bird": "Sterna hirundo",
+   "fact": "note-1",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The 1903 book’s average length is longer than the span above it; its average for the spread wings fits inside the span above it.",
+   "key_sha256": "2614ec9f5752a5b96401bbb6f6110d63ffd727c3e45e0cb45cc7315bff268f84",
+   "note": "The book's \"Length (average) 14.50\" is about 36.8 cm, which is above 31–35 cm. Its \"extent 31.00\" is about 78.7 cm, which lies inside 77–98 cm.",
+   "rests_on": [
+    "wp:Description/p1/s1",
+    "len",
+    "wp:Description/p1/s1",
+    "ext"
+   ]
+  },
+  {
+   "bird": "Sterna hirundo",
+   "fact": "note-2",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "Both are altitudes of places where it nests.",
+   "key_sha256": "f0672f8cfab0d82f431a411dc60e6441584596d5ceb483f421f97023560de0be",
+   "note": "The grounds say \"nesting ... at altitudes up […] ... in Asia\". Both figures are nesting altitudes, and the page itself keeps \"up to\".",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p5/s1",
+    "wp:Distribution_and_habitat/p5/s1"
+   ]
+  },
+  {
+   "bird": "Sterna hirundo",
+   "fact": "note-3",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The words under the pictures are Wikipedia’s. A scarab beetle stands for “beetles”.",
+   "key_sha256": "84a24e2e83f18c6e640174b1c5a6c8b4da10e6eff68684b19818ae156b4d4af2",
+   "note": "\"shrimp\" and \"beetles\" both stand in the Wikipedia sentences. The reader described the beetles picture as \"an Egyptian scarab\" and judged it a \"stand-in\"; the note makes no claim about the unread shrimp picture.",
+   "rests_on": [
+    "wp:Food_and_feeding/p3/s4",
+    "wp:Food_and_feeding/p3/s5"
+   ]
+  },
+  {
+   "bird": "Sterna hirundo",
+   "fact": "note-4",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “most numerous east of the Great Plains; breeding irregularly from Arctic regions to Gulf of Mexico, and wintering from the Southern States southward”, and the map does not draw it: limits and directions (“east of”, “from … to”, “from … southward”): the book says where the bird is most numerous and how far its breeding and its wintering reach; the names in these words are edges of a range, not lands the book fills.",
+   "key_sha256": "936886e3fef5eac50617b45ee350b2231f426c5938844ce0df91d43a41ea49e8",
+   "note": "The words \"east of the Great Plains\", \"from Arctic regions to Gulf of Mexico\" and \"from the Southern States southward\" are a direction and limits of range. They do not name lands the book says the bird fills, so leaving them undrawn is correctly explained.",
+   "rests_on": [
+    "nest4"
+   ]
+  },
+  {
+   "bird": "Sterna hirundo",
+   "fact": "note-5",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “on pasture sward at Penikese Island”, and the map does not draw it: an island; no area of the map’s set has that name.",
+   "key_sha256": "9e5faff5592f94902e9da81673095fc74da31eec826e7d337e9ef5476bbb06e8",
+   "note": "\"on pasture sward at Penikese Island\" names an island where eggs are laid. The map's set is continents, and none of them has that name.",
+   "rests_on": [
+    "nest3"
+   ]
+  },
+  {
+   "bird": "Sterna hirundo",
+   "fact": "note-6",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The fills are from a book of 1903, which names five continents; each is filled whole. The lines below say less: breeding in the temperate and subarctic parts of North America, Europe and Asia, and wintering on coasts. Australia is added for a sentence of Wikipedia’s and filled whole, though the sentence names only its south, as the far end of the Asian birds’ journey. New Zealand, named in a fun fact for one ringed bird, is left plain. The Pacific is a sea and is not drawn.",
+   "key_sha256": "68c511dd91ed204a96b713da12af1e7d0b2d48a43098295e2bc98f17961cecd9",
+   "note": "The 1903 book names Europe, Asia, Africa, South America and \"North America throughout\", which makes five continents. The Wikipedia sentence names only \"southern Australia\" as the end of the Asian birds' move. New Zealand appears only for the one Swedish-ringed bird and is absent from the map's Lives list.",
+   "rests_on": [
+    "nest4",
+    "nest4",
+    "wp:Distribution_and_habitat/p3/s7",
+    "wp:lead/p1/s2",
+    "wp:lead/p1/s3",
+    "wp:Distribution_and_habitat/p2/s1",
+    "wp:Distribution_and_habitat/p3/s1",
+    "wp:Distribution_and_habitat/p3/s3",
+    "wp:Distribution_and_habitat/p3/s7",
+    "wp:Distribution_and_habitat/p3/s10"
+   ]
+  },
+  {
+   "bird": "Sterna hirundo",
+   "fact": "note-7",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "Both records are of birds in the wild.",
+   "key_sha256": "a62f971fff3d486de0496c0ab1357fd0efee7fc63c7cc3298ddd368ad4a82695",
+   "note": "The grounds say \"The maximum documented […]\", so both records are of wild birds.",
+   "rests_on": [
+    "wp:Breeding/p5/s9",
+    "wp:Breeding/p5/s9",
+    "wp:Breeding/p5/s9"
+   ]
+  },
+  {
+   "bird": "Sterna hirundo",
+   "fact": "map-1",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Europe” (a continent of the map’s set; it holds: Albania, Åland, Andorra, Austria, Belgium, Bulgaria, Bosnia and Herzegovina, Belarus, Switzerland, Czech Republic, Germany, Denmark, Balearic Islands, Spain (main part), Estonia, Finland, Corsica, France (main part), Faroe Islands, United Kingdom, Guernsey, Greece, Croatia, Hungary, Isle of Man, Ireland, Iceland, Italy, Jersey, Liechtenstein, Lithuania, Luxembourg, Latvia, Monaco, Moldova, North Macedonia, Malta, Montenegro, Netherlands (main part), Norway, Poland, Portugal (main part), Romania, Russia (in Europe), Kaliningrad, San Marino, Serbia, Slovakia, Slovenia, Sweden, Ukraine, Vatican City) is filled whole and listed under “Lives”, for these words of the book: “wide-ranging in many parts of the world; Europe, Asia, Africa, and South America”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "4d082d0b7443650d153e359baff3515e2fb768d0b56fd8d47ac19b0cd0a44b6f",
+   "note": "The book says \"wide-ranging in many parts of the world; Europe…\", which names Europe as a place where the bird is found. The book means only parts of it (\"many parts\"), but under the page's rule the whole area may be filled.",
+   "rests_on": [
+    "nest4"
+   ]
+  },
+  {
+   "bird": "Sterna hirundo",
+   "fact": "map-2",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Asia” (a continent of the map’s set; it holds: Afghanistan, United Arab Emirates, Armenia, Azerbaijan, Arunachal Pradesh, Aksai Chin, Bangladesh, Bahrain, Brunei, Bhutan, People's Republic of China, Cyprus, Georgia, Hong Kong, Indonesia, India (main part), Australian Indian Ocean Territories, Iran, Iraq, Israel, Jordan, Japan, Jammu and Kashmir, Kazakhstan, Kyrgyzstan, Cambodia, South Korea, Kuwait, Laos, Lebanon, Sri Lanka, Macau, Myanmar, Mongolia, Malaysia, Nepal, Oman, Pakistan, Philippines, North Korea, State of Palestine, Qatar, Russia (in Asia), Saudi Arabia, Singapore, Syria, Thailand, Tajikistan, Turkmenistan, East Timor, Turkey, Taiwan, Uzbekistan, Vietnam, Yemen) is filled whole and listed under “Lives”, for these words of the book: “wide-ranging in many parts of the world; Europe, Asia, Africa, and South America”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "7e0e2d560b2f3edd13aaac7d709e14f14c4c3d95c17eaf3db040b771e0d99e3b",
+   "note": "The book says \"wide-ranging in many parts of the world; … Asia\", which names Asia as a place where the bird is found. Only parts are meant, which is no fault under the rule.",
+   "rests_on": [
+    "nest4"
+   ]
+  },
+  {
+   "bird": "Sterna hirundo",
+   "fact": "map-3",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Africa” (a continent of the map’s set; it holds: Angola, Ilemi Triangle, Burundi, Benin, Burkina Faso, Botswana, Central African Republic, Ivory Coast, Cameroon, Democratic Republic of the Congo, Republic of the Congo, Comoros, Cape Verde, Djibouti, Algeria, Egypt, Eritrea, Canary Islands, Ethiopia, Mayotte, Gabon, Ghana, Guinea, The Gambia, Guinea-Bissau, Equatorial Guinea, Kenya, Liberia, Libya, Lesotho, Morocco, Madagascar, Mali, Mozambique, Mauritania, Malawi, Namibia, Niger, Nigeria, Madeira, Rwanda, Western Sahara, Sudan, South Sudan, Senegal, Sierra Leone, Somalia, São Tomé and Príncipe, Eswatini, Chad, Togo, Tunisia, Tanzania, Uganda, South Africa (main part), Zambia, Zimbabwe) is filled whole and listed under “Lives”, for these words of the book: “wide-ranging in many parts of the world; Europe, Asia, Africa, and South America”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "5dc56b4c61c99524965cf51ecd48f78947506a1e26229394b6ccc9a1e7fdeb97",
+   "note": "The book says \"wide-ranging in many parts of the world; … Africa\", which names Africa as a place where the bird is found. Only parts are meant, which is no fault under the rule.",
+   "rests_on": [
+    "nest4"
+   ]
+  },
+  {
+   "bird": "Sterna hirundo",
+   "fact": "map-4",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “South America” (a continent of the map’s set; it holds: Argentina, Bolivia, Brazil, Chile (main part), Colombia, Ecuador, Falkland Islands (Malvinas), French Guiana, Guyana, Peru, Paraguay, Suriname, Uruguay, Venezuela) is filled whole and listed under “Lives”, for these words of the book: “wide-ranging in many parts of the world; Europe, Asia, Africa, and South America”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "acae6c6c8d5487eb53fcdf58da096edee1d14a45f8ffe31008a8e0a8eee738f7",
+   "note": "The book says \"wide-ranging in many parts of the world; … and South America\", which names South America as a place where the bird is found. Only parts are meant, which is no fault under the rule.",
+   "rests_on": [
+    "nest4"
+   ]
+  },
+  {
+   "bird": "Sterna hirundo",
+   "fact": "map-5",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “North America” (a continent of the map’s set; it holds: Aruba, Anguilla, Antigua and Barbuda, The Bahamas, Saint Barthélemy, Belize, Bermuda, Barbados, Canada, Costa Rica, Cuba, Curaçao, Cayman Islands, Dominica, Dominican Republic, Martinique, Guadeloupe, Grenada, Greenland, Guatemala, Honduras, Haiti, Jamaica, Saint Kitts and Nevis, Saint Lucia, Saint Martin, Mexico, Montserrat, Nicaragua, Caribbean Netherlands, Panama, Puerto Rico, El Salvador, Saint Pierre and Miquelon, Sint Maarten, Turks and Caicos Islands, Trinidad and Tobago, Alaska, United States (main part), Saint Vincent and the Grenadines, British Virgin Islands, United States Virgin Islands) is filled whole and listed under “Lives”, for these words of the book: “in North America throughout, both coastwise and inland”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "29204d087438efc4be7659adf27e8fb33f05386fe5d9a833b27dede0c58ac344",
+   "note": "The book says \"in North America throughout, both coastwise and inland\", which says the bird is found across North America and fits \"Lives\".",
+   "rests_on": [
+    "nest4"
+   ]
+  },
+  {
+   "bird": "Sterna hirundo",
+   "fact": "map-6",
+   "kind": "map",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "On the map the area “Australia” is filled and listed under “Lives”, for these words of Wikipedia’s: “southern Australia”. The page fills it by this clause of its rule: the sentence names the land as an end of the bird’s range, and on the map it joins the other fills.",
+   "key_sha256": "b8cd4eb7f9be41c5314e6c524c4a07590a58a7178aec8434e4b6699c94515dcc",
+   "note": "\"move through Japan […]\" is a limit of a migration route, and it names only the south of Australia. It is unclear that this says the bird lives in Australia as a whole.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p3/s7"
+   ]
+  },
+  {
+   "bird": "Sterna hirundo",
+   "fact": "status-read-1",
+   "kind": "status",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wikidata gives this bird the Red List status “least concern” (from the Red List’s edition of 2021). The sentence of Wikipedia’s given as the ground states no other Red List status of the bird, and no newer year for its Red List status: the page need not show it beside Wikidata’s.",
+   "key_sha256": "ca86b30d8bb3efd1b37e78a10fe17832e2ae4c944e40af42525fb62a943046e7",
+   "note": "The sentence says only \"classed as being […]\". It gives no other Red List status and no year; the decline in North America is not a status.",
+   "rests_on": [
+    "wp:lead/p3/s3"
+   ]
+  },
+  {
+   "bird": "Sterna hirundo",
+   "fact": "status-read-2",
+   "kind": "status",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wikidata gives this bird the Red List status “least concern” (from the Red List’s edition of 2021). The sentence of Wikipedia’s given as the ground states no other Red List status of the bird, and no newer year for its Red List status: the page need not show it beside Wikidata’s.",
+   "key_sha256": "1299c56e400048c9b98598c124f4aa5f48408571147adc1a30cd892977f3f47b",
+   "note": "\"classed as least […]\" matches Wikidata's status, and the sentence gives no year.",
+   "rests_on": [
+    "wp:Status/p1/s1"
+   ]
+  },
+  {
+   "bird": "Sterna hirundo",
+   "fact": "label-1",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Length, on average, in a 1903 book",
+   "key_sha256": "b7377445642a1f1e138fe89c3c2ad173292070c31bc7ad07dfbd0b3c2d9938a6",
+   "note": "Coues 1903 gives \"Length (average) 14.50\". 14.50 inches is 36.8 cm, so the row name, the hedge and the year all hold.",
+   "rests_on": [
+    "len"
+   ]
+  },
+  {
+   "bird": "Sterna hirundo",
+   "fact": "label-2",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wings spread, on average, in a 1903 book",
+   "key_sha256": "5a36893dc5d572834a7838f1c904bfaf48e1025aaf58aaceacc2532dafed9639",
+   "note": "\"extent 31.00\" sits under \"(average)\" in Coues 1903. 31 inches is 78.7 cm, and \"wings spread\" fairly renders \"extent\".",
+   "rests_on": [
+    "ext"
+   ]
+  },
+  {
+   "bird": "Sterna hirundo",
+   "fact": "label-3",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "The sea swallow",
+   "key_sha256": "7360ea3975996b8a4719ac85e7c35ecd4d245661188497144fbe792c6f28041c",
+   "note": "The informal name […]\", grounds the title. The parts under it, on likeness, size and flight, all belong to what the bird is known for.",
+   "rests_on": [
+    "wp:Taxonomy/p3/s4",
+    "wp:Taxonomy/p3/s5",
+    "wp:Description/p1/s1",
+    "len",
+    "wp:Description/p1/s1",
+    "ext",
+    "wp:Description/p3/s1"
+   ]
+  },
+  {
+   "bird": "Sterna hirundo",
+   "fact": "label-4",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Size and look",
+   "key_sha256": "cecce9a02cc06a5e0dff1a5261ec97d197ac7eb073522b5948f95bfea88c66c1",
+   "note": "What stands under the title is weight (\"It weighs 110 […]\"), the tail fork, and the plumage, legs and bill. That is size and look.",
+   "rests_on": [
+    "wp:Description/p1/s2",
+    "wp:Description/p1/s1",
+    "wp:lead/p1/s4",
+    "wp:lead/p1/s5"
+   ]
+  },
+  {
+   "bird": "Sterna hirundo",
+   "fact": "label-5",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "A 1903 book says:",
+   "key_sha256": "ca6bf46d62d0e3cedbab7d4731ecb428f7bfb2bd3ae8f239a0a94c32e8d19f0a",
+   "note": "The quotation \"Eggs 2–3, rarely 4\" is from Elliott Coues, Key to North American Birds, 1903, a book.",
+   "rests_on": [
+    "nest3"
+   ]
+  },
+  {
+   "bird": "Sterna hirundo",
+   "fact": "label-6",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the game card, the nest is:",
+   "key_sha256": "19f3a8ba3a7a2b020a456259400214430df6aa798abd50db80fc9d96e3c66471",
+   "note": "The game card prints \"nest: ground\".",
+   "rests_on": [
+    "card:nest"
+   ]
+  },
+  {
+   "bird": "Sterna hirundo",
+   "fact": "label-7",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its most distinctive sound, in Wikipedia’s words",
+   "key_sha256": "7ddf0e1500b7bfc26808db69660e764add76bd031f4a2701816a63610d1a143d",
+   "note": "The article says \"The most distinctive […]\", which is exactly what the label claims.",
+   "rests_on": [
+    "wp:Voice/p1/s2"
+   ]
+  },
+  {
+   "bird": "Sterna hirundo",
+   "fact": "label-8",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Behaviour and voice",
+   "key_sha256": "e08ebad7fb0e191530939c9be78630ae85c2bd863eb55cc44c0565ee8b555f30",
+   "note": "Under the title stand colony breeding, the \"dread\", nest defence, the alarm call and the keeur call. These are behaviour and voice.",
+   "rests_on": [
+    "wp:Territory/p1/s1",
+    "wp:Territory/p1/s4",
+    "wp:Territory/p1/s5",
+    "wp:Breeding/p4/s1",
+    "wp:Voice/p1/s2",
+    "wp:Voice/p1/s4"
+   ]
+  },
+  {
+   "bird": "Sterna hirundo",
+   "fact": "label-9",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Conservation and life span",
+   "key_sha256": "13eb1cebb4af38ba099bc5f31d3535d10f712f69fe5613fa680d58110021b0f9",
+   "note": "The part holds the Red List status 'least concern', breeding numbers ('About 140,000 pairs […]', 'Fewer than 80,000 pairs… North America'), the history of decline and recovery, and lifespans ('twelve years is […]', maximum 23 and 33 years). These are conservation and life-span matters, so the title claims nothing they do not carry.",
+   "rests_on": [
+    "wd:P141",
+    "wp:Status/p1/s4",
+    "wp:Status/p1/s5",
+    "wp:Breeding/p5/s9",
+    "wp:Breeding/p5/s9",
+    "wp:Breeding/p5/s9",
+    "wp:Status/p2/s1",
+    "wp:Status/p2/s3",
+    "wp:Status/p2/s4"
+   ]
+  },
+  {
+   "bird": "Sterna hirundo",
+   "fact": "which",
+   "kind": "say",
+   "round": "602",
+   "verdict": "true",
+   "line": "Europe, Asia, Africa and South America are each filled whole: the book names the four after saying that the bird ranges widely in many parts of the world, and does not say where in them. North America is filled whole for the book’s “throughout”. The Great Plains, the Arctic regions, the Gulf of Mexico, the Southern States and Penikese Island, which the book also names, are not drawn.",
+   "key_sha256": "b3e3c673e71022902975936d1dad6857137eb59918237b2369af5a483c705f91",
+   "note": "The book says \"wide-ranging in many parts of the world; Europe, Asia, Africa, and South America\" and \"in North America throughout, both coastwise and inland\", so the four continents and North America are filled under Lives. The Great Plains, Arctic regions, Gulf of Mexico, Southern States and Penikese Island are listed as named but not drawn, as the line says; leaving out Australia, which rests on Wikipedia, is an omission and no fault.",
+   "rests_on": [
+    "nest4",
+    "nest3"
+   ]
+  },
+  {
+   "bird": "Sterna hirundo",
+   "fact": "old-na",
+   "kind": "fig",
+   "round": "602",
+   "verdict": "true",
+   "line": "Oldest wild bird on record, North America: 23 years",
+   "key_sha256": "99c82a3c1e3d1bdc8c65db3bbb1cae1bc40fddab87aa87acac537eab72226e07",
+   "note": "\"The maximum documented […]\": the number, the unit and the place match, and \"oldest wild bird on record\" is a fair plain wording of maximum documented lifespan […].",
+   "rests_on": [
+    "wp:Breeding/p5/s9"
+   ]
+  },
+  {
+   "bird": "Sterna hirundo",
+   "fact": "old-eu",
+   "kind": "fig",
+   "round": "602",
+   "verdict": "true",
+   "line": "Oldest wild bird on record, Europe: 33 years",
+   "key_sha256": "c3d3ad523d48bd28cd739ea58c1035710d60c3891bcc56f953abd84a2b07add1",
+   "note": "\"...and 33 years […]\": the number, the unit and the place match the sentence's maximum documented lifespan […].",
+   "rests_on": [
+    "wp:Breeding/p5/s9"
+   ]
+  },
+  {
+   "bird": "Sterna hirundo",
+   "fact": "map-6",
+   "kind": "map",
+   "round": "602",
+   "verdict": "doubt",
+   "line": "On the map the area “Australia” is filled and listed under “Lives”, for these words of Wikipedia’s: “southern Australia”. The page fills it by this clause of its rule: the sentence names a part of the land; a part fills the land whole, as a book’s part does.",
+   "key_sha256": "6330fd6f78f80db69deda814fd543afdc7143c35d0892b9304aa79d718c453f0",
+   "note": "The sentence says only that birds from further […]\". That names Australia as the limit of a passage of migrants, not plainly as a place the bird lives, so it is unclear the words carry a Lives fill.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p3/s7"
+   ]
+  },
+  {
+   "bird": "Sterna hirundo",
+   "fact": "which",
+   "kind": "say",
+   "round": "603",
+   "verdict": "true",
+   "line": "Europe, Asia, Africa and South America are each filled whole: the book names the four after saying that the bird ranges widely in many parts of the world, and does not say where in them. North America is filled whole for the book’s “throughout”. The Great Plains, the Arctic regions, the Gulf of Mexico, the Southern States and Penikese Island, which the book also names, are not drawn.",
+   "key_sha256": "17676856f1feba679418dbfaccdf97966c90fcff1a25d606dcb586b380fbf243",
+   "note": "The book says \"wide-ranging in many parts of the world; Europe, Asia, Africa, and South America\" and \"in North America throughout\". The map lists these five as Lives and gives the Great Plains, Arctic regions, Gulf of Mexico, Southern States and Penikese Island as \"named in the book, not drawn\", just as the line says.",
+   "rests_on": [
+    "nest4",
+    "nest3"
+   ]
+  },
+  {
+   "bird": "Sterna hirundo",
+   "fact": "note-6",
+   "kind": "note",
+   "round": "603",
+   "verdict": "doubt",
+   "line": "The fills are from a book of 1903, which names five continents; each is filled whole. The lines below say less: breeding in the temperate and subarctic parts of North America, Europe and Asia, and wintering on coasts. Australia, whose south the last line below names as the far end of the Asian birds’ journey, is left plain. So is New Zealand, named in a fun fact for one ringed bird. The Pacific is a sea and is not drawn.",
+   "key_sha256": "8e2c9c5c0bfbd005adf436e89d4fcc7de3eb33c1902f9df06170d0f2ba6fafee",
+   "note": "The five continents, the whole fills, and the plain Australia and New Zealand all match the grounds. But \"the Asian birds' journey\" drops the source's limit \"Birds from further […]\". It is also unclear whether \"the last line below\" is the Asian line, since the Stewart Island line follows it.",
+   "rests_on": [
+    "nest4",
+    "nest4",
+    "wp:lead/p1/s2",
+    "wp:lead/p1/s3",
+    "wp:Distribution_and_habitat/p2/s1",
+    "wp:Distribution_and_habitat/p3/s1",
+    "wp:Distribution_and_habitat/p3/s3",
+    "wp:Distribution_and_habitat/p3/s7",
+    "wp:Distribution_and_habitat/p3/s10"
+   ]
+  },
+  {
+   "bird": "Sterna hirundo",
+   "fact": "note-6",
+   "kind": "note",
+   "round": "604",
+   "verdict": "true",
+   "line": "The fills are from a book of 1903, which names five continents; each is filled whole. The lines below say less: breeding in the temperate and subarctic parts of North America, Europe and Asia, and wintering on coasts. Australia is left plain: a line below names its south as the far end of the journey of terns from Asia’s farther north and east. New Zealand, named in a fun fact for one ringed bird, is left plain too. The Pacific is a sea and is not drawn.",
+   "key_sha256": "3efa7171a497f3b5807cddcc64729b722037af5d0224d18680c4ffb6235ef017",
+   "note": "The 1903 Coues book names Europe, Asia, Africa, South America and North America, and the map fills all five under 'Lives'. The page lines give breeding in 'temperate […]' and 'wintering in coastal […]', name 'as far as […]' for Asian birds, and name New Zealand only for the one ringed bird found dead on […], so the note matches what stands beside it.",
+   "rests_on": [
+    "nest4",
+    "nest4",
+    "wp:lead/p1/s2",
+    "wp:lead/p1/s3",
+    "wp:Distribution_and_habitat/p2/s1",
+    "wp:Distribution_and_habitat/p3/s1",
+    "wp:Distribution_and_habitat/p3/s3",
+    "wp:Distribution_and_habitat/p3/s7",
+    "wp:Distribution_and_habitat/p3/s10"
+   ]
+  },
+  {
+   "bird": "Sterna hirundo",
+   "fact": "eggs1b",
+   "kind": "say",
+   "round": "605",
+   "verdict": "true",
+   "line": "A 1903 book calls them buff or pale brown, fully spotted with dark brown or blackish, and says they cannot be told with certainty from the eggs of several related species.",
+   "key_sha256": "ce0d960dfaaf4289c769c44011edcf49deb98d65d4329a5c224cf5e7f8359c88",
+   "note": "Coues 1903 says the eggs are \"buff or pale brown … fully spotted with dark brown or blackish, indistinguishable with certainty from those of several related species\". The line keeps these words and the year, and only leaves out the olivaceous shade.",
+   "rests_on": [
+    "nest3"
+   ]
+  },
+  {
+   "bird": "Sterna hirundo",
+   "fact": "note-3",
+   "kind": "note",
+   "round": "620",
+   "verdict": "true",
+   "line": "The words under the pictures are Wikipedia’s. A scarab beetle stands for “beetles”.",
+   "key_sha256": "8b3f9c2ffa7aa59037cecc27bfe746fc0ece4ad9d3799a1a28338e81e0840cad",
+   "note": "Both words stand in Wikipedia's sentences (\"crustaceans (prawns, shrimp […]\"). The 'beetles' picture was read as \"it looks like an Egyptian scarab\" and judged a stand-in, which is what the note says.",
+   "rests_on": [
+    "wp:Food_and_feeding/p3/s4",
+    "wp:Food_and_feeding/p3/s5"
+   ]
+  },
+  {
+   "bird": "Sterna hirundo",
+   "fact": "note-6",
+   "kind": "note",
+   "round": "801",
+   "verdict": "doubt",
+   "line": "The fills are from a book of 1903, which names five continents; each is filled whole. The map’s Africa takes in islands off its coasts, so the Canary Islands and Madeira are filled with it, though the book names neither. The lines below say less: breeding in the temperate and subarctic parts of North America, Europe and Asia, and wintering on coasts. Australia is left plain: a line below names its south as the far end of the journey of terns from Asia’s farther north and east. New Zealand, named in a fun fact for one ringed bird, is left plain too. The Pacific is a sea and is not drawn.",
+   "key_sha256": "e722721497b45f03495d7f2e3fafd20426e558d30b5b5c40ed849d2a4cb70fdb",
+   "note": "The grounds carry most of the note. The 1903 Coues book names \"Europe, Asia, Africa, and South America\" and \"North America throughout\", and the map's \"Lives\" lists those five. The lines on breeding and wintering, Australia's south, and New Zealand's ringed bird are as given. But nothing in the grounds says that the map's Africa takes in the Canary Islands and Madeira, so that claim is not shown either way.",
+   "rests_on": [
+    "nest4",
+    "nest4",
+    "wp:lead/p1/s2",
+    "wp:lead/p1/s3",
+    "wp:Distribution_and_habitat/p2/s1",
+    "wp:Distribution_and_habitat/p3/s1",
+    "wp:Distribution_and_habitat/p3/s3",
+    "wp:Distribution_and_habitat/p3/s7",
+    "wp:Distribution_and_habitat/p3/s10"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,873 @@
+{
+ "bird": "Turdus merula",
+ "slug": "common-blackbird",
+ "name": "Common Blackbird",
+ "sources": {
+  "wikipedia": "Common_blackbird",
+  "wikidata": "Q25234"
+ },
+ "why": [
+  "The lead is the song. The article describes it and says that what books and culture make of this bird often has to do with its song; the 1899 book praises it too. A child can hear it from a rooftop in spring.",
+  "The 1899 book’s passages come first where both sources tell the same thing: the look of male and female, the food, the eggs, the nesting places, the alarm-note. Numbers are drawn where a source gives them: the length beside the spread wings, the pairs on a hectare of gardens. The map is filled from the book’s words where a second reader held them, and from sentences of Wikipedia’s for the rest."
+ ],
+ "hero": {
+  "figure": "saunders1899-leaf119",
+  "alt": "An old black-and-white engraving of a dark bird standing on the ground, seen from its left side, with a pale bill, a pale ring round its eye and a long tail held out behind. Leafy plants grow beside it, and a large house with pointed roofs stands far off in the background.",
+  "credit": "From Saunders, 1899, p. 13, in the upper part of the page. No maker’s name was read on the picture."
+ },
+ "parts": [
+  {
+   "part": "lead",
+   "title": "The song",
+   "tiles": [
+    {
+     "line": {
+      "id": "lead1",
+      "say": "The male blackbird’s song is a low, fluting warble, rich and full of changes. He sings it from a tree, a rooftop or some other high perch, mostly between March and June.",
+      "on": [
+       "wp:Songs_and_calls/p1/s3",
+       "wp:lead/p2/s1"
+      ]
+     },
+     "big": true
+    },
+    {
+     "line": {
+      "id": "lead3",
+      "say": "An 1899 book calls the song powerful, heard at its best after an April shower, and credits the bird with a considerable power of mimicry.",
+      "on": [
+       "voice2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "lead4",
+      "say": "The blackbird of most of Europe is known to copy sounds it hears: other birds’ songs, and sounds people make, such as a whistle or a car alarm.",
+      "on": [
+       "wp:Songs_and_calls/p2/s1",
+       "wp:lead/p2/s1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "size",
+   "title": "Size and look",
+   "tiles": [
+    {
+     "figs": [
+      {
+       "kicker": "How long (subspecies merula)",
+       "stat": {
+        "id": "len",
+        "fig": "23.5–29",
+        "unit": "cm",
+        "as": "23.5–29 cm",
+        "on": [
+         "wp:Description/p1/s1"
+        ],
+        "others": [
+         {
+          "id": "len-book",
+          "number": "number2"
+         }
+        ]
+       }
+      },
+      {
+       "kicker": "Wings spread",
+       "stat": {
+        "id": "span",
+        "wd": "P2050"
+       },
+       "whose": "Wikidata’s figure."
+      },
+      {
+       "kicker": "How heavy (subspecies merula)",
+       "stat": {
+        "id": "weight",
+        "fig": "80–125",
+        "unit": "g",
+        "as": "80–125 g",
+        "on": [
+         "wp:Description/p1/s1"
+        ]
+       }
+      }
+     ]
+    },
+    {
+     "ruler": {
+      "rows": [
+       {
+        "of": "len",
+        "label": "Length, subspecies merula"
+       },
+       {
+        "of": "span",
+        "label": "Its wings, spread",
+        "kind": "span"
+       }
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "look1",
+      "say": "An 1899 book describes the grown male: glossy black all over, with the bill and the edges of the eyelids orange-yellow.",
+      "on": [
+       "size1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "look2",
+      "say": "The female is brown, not black. An 1899 book has her umber-brown, paler and more reddish on the throat and breast, with darker streaks.",
+      "on": [
+       "habitat1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "habitat",
+   "tiles": [
+    {
+     "line": {
+      "id": "hab1",
+      "say": "In most of the places where it lives it is common in woods. It prefers trees that shed their leaves (deciduous trees), with thick undergrowth.",
+      "on": [
+       "wp:Distribution_and_habitat/p2/s1"
+      ]
+     },
+     "more": {
+      "id": "hab1b",
+      "say": "Gardens are its best breeding ground; woods typically hold about a tenth as many pairs to the hectare.",
+      "on": [
+       "wp:Distribution_and_habitat/p2/s2"
+      ]
+     }
+    },
+    {
+     "figs": [
+      {
+       "kicker": "Pairs on one hectare of gardens",
+       "stat": {
+        "id": "dens",
+        "fig": "7.3",
+        "unit": "pairs",
+        "as": "up to 7.3 pairs",
+        "on": [
+         "wp:Distribution_and_habitat/p2/s2"
+        ],
+        "q": "up to"
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "part": "food",
+   "tiles": [
+    {
+     "tiles": [
+      {
+       "icon": "delapouite/flying-beetle",
+       "word": {
+        "id": "eat1",
+        "word": "food1",
+        "from": "insects",
+        "to": "insects"
+       }
+      },
+      {
+       "icon": "delapouite/raspberry",
+       "word": {
+        "id": "eat2",
+        "word": "food1",
+        "from": "berries",
+        "to": "berries"
+       }
+      },
+      {
+       "icon": "delapouite/cherry",
+       "word": {
+        "id": "eat3",
+        "word": "food1",
+        "from": "fruit",
+        "to": "fruit"
+       }
+      }
+     ],
+     "tiles_note": "A beetle stands for “insects” and a cherry for “fruit”. The three words are an 1899 book’s."
+    },
+    {
+     "line": {
+      "id": "food1",
+      "say": "An 1899 book lists its food: worms, insects and their larvae, slugs and snails, with seeds and berries in winter and fruit in summer.",
+      "on": [
+       "food1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "food2",
+      "say": "The ground is where it mostly feeds. It tugs earthworms out of the soil: usually it spots them with its eyes, but sometimes it hears them.",
+      "on": [
+       "wp:Feeding/p1/s2",
+       "wp:Feeding/p1/s3"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "nesting",
+   "tiles": [
+    {
+     "figs": [
+      {
+       "kicker": "Eggs in a clutch",
+       "stat": {
+        "id": "clutch",
+        "wpw": "wp:Breeding/p2/s7",
+        "from": "three to five (usually four)"
+       },
+       "also": {
+        "label": "An 1899 book says:",
+        "stat": {
+         "id": "clutch-book",
+         "word": "nest4",
+         "from": "4–6 eggs",
+         "to": "4–6 eggs"
+        }
+       }
+      },
+      {
+       "kicker": "Days the eggs are sat on",
+       "stat": {
+        "id": "incub",
+        "fig": "12–14",
+        "unit": "days",
+        "as": "12–14 days",
+        "on": [
+         "wp:Breeding/p3/s1"
+        ]
+       }
+      }
+     ]
+    },
+    {
+     "line": {
+      "id": "eggs1",
+      "say": "An 1899 book describes the eggs: greenish-blue, with spots and streaks of reddish-brown.",
+      "on": [
+       "nest4"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nest1",
+      "say": "The nest is a cup that the female builds alone, out of grasses, leaves and other plants, bound with mud.",
+      "on": [
+       "wp:Breeding/p2/s5",
+       "wp:Breeding/p2/s6"
+      ]
+     },
+     "more": {
+      "id": "nest1b",
+      "say": "An 1899 book: the usual nesting places are bushes, especially evergreens, and hedgerows. Several broods are hatched in a season, the first often by the end of March.",
+      "on": [
+       "nest3",
+       "nest6"
+      ]
+     }
+    },
+    {
+     "card": {
+      "id": "card-nest",
+      "card": "nest"
+     },
+     "label": "On the game card, the nest is:"
+    }
+   ]
+  },
+  {
+   "part": "behaviour",
+   "tiles": [
+    {
+     "line": {
+      "id": "beh1",
+      "say": "A male guards his breeding territory. He chases other males away, or threatens them with a “bow and run”: a short run, then a lift and a bow of the head as the tail dips.",
+      "on": [
+       "wp:Behaviour_and_ecology/p1/s1",
+       "wp:Behaviour_and_ecology/p1/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "tail",
+      "say": "An 1899 book gives a way to know a blackbird even in bad light: the moment it perches, it sharply raises its tail.",
+      "on": [
+       "habits1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "call1",
+      "say": "An 1899 book says its noisy, rattling alarm-note must be familiar to everyone.",
+      "on": [
+       "voice2"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "range",
+   "map": {
+    "fills": [
+     {
+      "area": [
+       "su-PAZ",
+       "su-PMD",
+       "su-ESC",
+       "TUR"
+      ],
+      "kind": "breeds",
+      "word": {
+       "id": "map3",
+       "word": "nest2",
+       "from": "it is found nesting down to the Azores",
+       "to": "Asia Minor"
+      }
+     }
+    ],
+    "not_drawn": [
+     {
+      "word": {
+       "id": "nd7",
+       "word": "nest1",
+       "from": "of general distribution throughout the British Islands",
+       "to": "considered as a resident"
+      },
+      "why": "the name of a group of islands and not of one land; no area of the map’s set has that name"
+     },
+     {
+      "word": {
+       "id": "nd8",
+       "word": "nest2",
+       "from": "About 67° N. lat. in Norway",
+       "to": "highest breeding-range"
+      },
+      "why": "a limit told by a line of latitude, with the hedge “appears”: the book says how far north the bird breeds"
+     },
+     {
+      "word": {
+       "id": "nd1",
+       "word": "nest1",
+       "from": "even in the Outer Hebrides",
+       "to": "autumn and winter visitor"
+      },
+      "why": "no area of the map’s set has the name of one of these three island groups"
+     },
+     {
+      "word": {
+       "id": "nd2",
+       "word": "range2",
+       "from": "In the Færoes",
+       "to": "the island of Jan Mayen"
+      },
+      "why": "the book has the bird in these three places only as a straggler: it “has occurred”, it “wandered” there in one winter, it “has been recorded”"
+     },
+     {
+      "word": {
+       "id": "nd3",
+       "word": "nest2",
+       "from": "both sides of the Mediterranean",
+       "to": "both sides of the Mediterranean"
+      },
+      "why": "the shores of a sea, told without the name of a land; no area of the map’s set has that name"
+     },
+     {
+      "word": {
+       "id": "nd6",
+       "word": "name1",
+       "from": "In Russia it does not appear",
+       "to": "the valley of the Volga"
+      },
+      "why": "a limit told by a river’s valley: the book says how far north and east the bird ranges in Russia, and a limit is not drawn"
+     },
+     {
+      "word": {
+       "id": "nd5",
+       "word": "name1",
+       "from": "being represented in Turkestan",
+       "to": "species or form"
+      },
+      "why": "the book does not place this bird in these three lands: it says a larger species or form stands for it there"
+     }
+    ]
+   },
+   "which": {
+    "id": "which",
+    "say": "Of the book’s nesting places the map fills the Azores, Madeira, the Canary Islands and, for “Asia Minor”, Turkey, each whole. The British Islands, Norway and Russia, which the book also names, are not drawn for its words.",
+    "on": [
+     "nest1",
+     "nest2",
+     "name1"
+    ]
+   },
+   "map_wikipedia": [
+    {
+     "area": "su-SCT",
+     "kind": "lives",
+     "rule": "named",
+     "word": {
+      "id": "mapw4",
+      "wpw": "wp:Distribution_and_habitat/p1/s7",
+      "from": "Scotland"
+     }
+    },
+    {
+     "area": "su-ENG",
+     "kind": "lives",
+     "rule": "part",
+     "word": {
+      "id": "mapw5",
+      "wpw": "wp:Distribution_and_habitat/p1/s7",
+      "from": "England"
+     }
+    },
+    {
+     "area": "su-NOR",
+     "kind": "lives",
+     "rule": "part",
+     "word": {
+      "id": "mapw6",
+      "wpw": "wp:Distribution_and_habitat/p1/s5",
+      "from": "Norway"
+     }
+    },
+    {
+     "area": "IRL",
+     "kind": "winters",
+     "rule": "named",
+     "word": {
+      "id": "mapw7",
+      "wpw": "wp:Distribution_and_habitat/p1/s7",
+      "from": "Ireland"
+     }
+    },
+    {
+     "area": "SWE",
+     "kind": "breeds",
+     "rule": "named",
+     "word": {
+      "id": "mapw3",
+      "wpw": "wp:In_popular_culture/p10/s1",
+      "from": "Sweden"
+     }
+    },
+    {
+     "area": "NZL",
+     "kind": "lives",
+     "rule": "named",
+     "word": {
+      "id": "mapw1",
+      "wpw": "wp:Status_and_conservation/p3/s1",
+      "from": "New Zealand"
+     }
+    },
+    {
+     "area": "AU-TAS",
+     "kind": "lives",
+     "rule": "named",
+     "word": {
+      "id": "mapw2",
+      "wpw": "wp:Status_and_conservation/p2/s1",
+      "from": "Tasmania"
+     }
+    }
+   ],
+   "map_note": {
+    "text": "Only the Azores, Madeira, the Canary Islands and Turkey are filled from a book of 1899; the other fills are for sentences of Wikipedia’s. England is filled whole though its sentence names the north, and Norway as its main part though its sentence names the south, or north as far as Trondheim. Of Australia only Tasmania is filled, though the sentence has the bird in all of the south-east. Ireland is filled as a winter land only. Not drawn for the book’s words: its “British Islands”, Norway, “both sides of the Mediterranean”, the “Ghôr in Palestine” and Russia as far as “the valley of the Volga”. Nor are the rest of Europe and of western Asia, or North Africa, from the first line below.",
+    "of": [
+     "map3",
+     "mapw1",
+     "mapw2",
+     "mapw3",
+     "mapw4",
+     "mapw5",
+     "mapw6",
+     "mapw7",
+     "rng1"
+    ]
+   },
+   "tiles": [
+    {
+     "line": {
+      "id": "rng1",
+      "say": "The blackbird breeds in Europe, in North Africa and in western Asia. People have introduced it to New Zealand and to Australia as well.",
+      "on": [
+       "wp:lead/p1/s3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "rng2",
+      "say": "Blackbirds of the west and south of the range stay put. Those of the north fly south for the winter, at the farthest to tropical Asia and the north of Africa.",
+      "on": [
+       "wp:Distribution_and_habitat/p1/s3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "rng3",
+      "say": "An 1899 book of British birds says the blackbird had lately spread northward and westward, and that large numbers visit in autumn and winter.",
+      "on": [
+       "range1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "conservation",
+   "title": "Conservation and life span",
+   "tiles": [
+    {
+     "status": {
+      "id": "status",
+      "wd": "P141"
+     }
+    },
+    {
+     "line": {
+      "id": "con1",
+      "say": "Europe alone is thought to hold 79 to 160 million blackbirds.",
+      "on": [
+       "wp:Status_and_conservation/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "con3",
+      "say": "The Usutu virus, which mosquitoes spread, has markedly cut the numbers of Europe’s blackbirds. In 1996 it was detected in Italy; since then it has spread to more countries.",
+      "on": [
+       "wp:Status_and_conservation/p4/s1",
+       "wp:Status_and_conservation/p4/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "life1",
+      "say": "On average a blackbird can expect to live 2.4 years. The oldest on record, known from ringing, reached 21 years plus 10 months.",
+      "on": [
+       "wp:Breeding/p4/s1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "fun",
+   "facts": [
+    {
+     "head": {
+      "id": "ff1",
+      "say": "A blackbird can sleep with half its brain: one half is in effect asleep while the other shows the signs of being awake. So it can rest and still stay partly alert.",
+      "on": [
+       "wp:Natural_threats/p5/s1",
+       "wp:Natural_threats/p5/s2",
+       "wp:Natural_threats/p5/s3"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff2",
+      "say": "In the evening the male that holds a territory always calls “chink-chink”, to keep other blackbirds from roosting there overnight. It usually fails.",
+      "on": [
+       "wp:Songs_and_calls/p1/s5"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff3",
+      "say": "An 1899 book says that young blackbirds sometimes help their parents to feed the second brood.",
+      "on": [
+       "food2"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "names",
+   "tiles": [
+    {
+     "line": {
+      "id": "nam1",
+      "say": "The name “blackbird” was first written down in 1486. In English of that time only smaller or young birds were called “birds”, and large ones like crows “fowl”; so this was the one widespread, easily seen “black bird” of the British Isles.",
+      "on": [
+       "wp:Taxonomy_and_systematics/p3/s1",
+       "wp:Taxonomy_and_systematics/p3/s2",
+       "wp:Taxonomy_and_systematics/p3/s3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam2",
+      "say": "It was also called the ouzel, a name in use until roughly the 17th century.",
+      "on": [
+       "wp:Taxonomy_and_systematics/p3/s4"
+      ]
+     },
+     "more": {
+      "id": "nam2b",
+      "say": "An 1899 book gives Shakespeare’s words for the bird: “the Ouzel-cock so black of hue”.",
+      "on": [
+       "nest1"
+      ]
+     }
+    }
+   ]
+  }
+ ],
+ "candidates": [
+  {
+   "say": "The blackbird knows the grown cuckoo and its eggs, so cuckoos rarely use its nest: only three of the 59,770 nests checked in the UK had cuckoo eggs.",
+   "on": [
+    "wp:Natural_threats/p2/s1",
+    "wp:Natural_threats/p2/s2"
+   ],
+   "why": "a good fun fact; three are on the page, and “non-mimetic” is hard to put plainly"
+  },
+  {
+   "say": "Through the northern winter, too, one can hear blackbirds singing softly to themselves. Only in October and September is no song to be heard.",
+   "on": [
+    "wp:Songs_and_calls/p1/s6"
+   ],
+   "why": "cut for length: the face ran far past the guide’s words; the lead keeps the main season of the song, and leaves out that it sometimes lasts into the start of July"
+  },
+  {
+   "say": "For a cat or another hunter on the ground it has an alarm call, “pook-pook-pook”. For birds of prey its alarm is a “seee”, high and thin.",
+   "on": [
+    "wp:Songs_and_calls/p1/s4",
+    "wp:Songs_and_calls/p1/s7"
+   ],
+   "why": "cut for length; the book tells of the alarm-note, and the book’s passage comes first"
+  },
+  {
+   "say": "In the English carol “Twelve Days of Christmas” most people now sing of “four calling birds”. The line is believed to have been “four colly birds” when it was written in the 1700s: “colly”, an old word that means black as coal, was an English nickname, once popular, for the blackbird.",
+   "on": [
+    "wp:In_popular_culture/p8/s1"
+   ],
+   "why": "cut for length; about a song of people’s more than about the bird"
+  },
+  {
+   "say": "On the ground it hops and runs a little way, halts, and sets off again.",
+   "on": [
+    "wp:Feeding/p1/s2"
+   ],
+   "why": "cut for length; the line keeps that it mostly feeds on the ground"
+  },
+  {
+   "say": "An 1899 book finds the old birds much shyer in the breeding season than the song thrush, but the cock very quarrelsome, above all at pairing-time.",
+   "on": [
+    "voice1"
+   ],
+   "why": "cut for length; the line on the male’s territory says the main thing"
+  },
+  {
+   "say": "In spring the female is aggressive too, over a good place to nest; fights among females are rarer but tend to be fiercer.",
+   "on": [
+    "wp:Behaviour_and_ecology/p1/s4",
+    "wp:Behaviour_and_ecology/p1/s5"
+   ],
+   "why": "the page ran long"
+  },
+  {
+   "say": "A male on his territory reacts most fiercely to a model with an orange bill, less to a yellow one, least to a brown one.",
+   "on": [
+    "wp:Behaviour_and_ecology/p2/s2"
+   ],
+   "why": "an experiment that needs explaining"
+  },
+  {
+   "say": "A settled pair usually keeps together until one of the two dies.",
+   "on": [
+    "wp:Breeding/p1/s3"
+   ],
+   "why": "the page ran long"
+  },
+  {
+   "say": "The female sits on the eggs; the chicks hatch blind and bare, fledge after another 10 to 19 days, and are fed by both parents.",
+   "on": [
+    "wp:Breeding/p3/s1",
+    "wp:Breeding/p3/s2"
+   ],
+   "why": "the page ran long; the days on the eggs stand as a figure"
+  },
+  {
+   "say": "A young bird looks much like the female, with pale spots above.",
+   "on": [
+    "wp:Description/p1/s5"
+   ],
+   "why": "the page ran long; the look has the male and the female"
+  },
+  {
+   "say": "An 1899 book gives the wing as 5 inches and the eggs as 1·1 by ·85 inches; the female’s bill and legs are brownish.",
+   "on": [
+    "number1",
+    "nest4",
+    "habitat1"
+   ],
+   "why": "the book does not say how the wing is measured; the egg’s size is two numbers, not one figure"
+  },
+  {
+   "say": "An 1899 book: now and then it nests on the ground, and it lines the nest with dry grasses, which the thrush does not.",
+   "on": [
+    "nest3"
+   ],
+   "why": "cut for length; the article’s line on the nest stands, and the book’s usual nesting places under it"
+  },
+  {
+   "say": "An 1899 book: a young male in the nest is known by his stouter bill and darker hue, and brown breast feathers that are pulled out grow again black.",
+   "on": [
+    "nest7"
+   ],
+   "why": "not a thing to tell a child to try"
+  },
+  {
+   "say": "Now and then it hunts lizards and small amphibians, very rarely a small mammal; in bushes it takes berries and caterpillars.",
+   "on": [
+    "wp:Feeding/p1/s4",
+    "wp:Feeding/p1/s5"
+   ],
+   "why": "the page ran long; the book’s list of foods stands"
+  },
+  {
+   "say": "It also lives in parks and along hedgerows; higher up, the ring ouzel often takes its place. The 1899 book has the blackbird pushing the ring ouzel out of several places.",
+   "on": [
+    "wp:Distribution_and_habitat/p2/s3",
+    "wp:Distribution_and_habitat/p2/s4",
+    "range1"
+   ],
+   "why": "the page ran long; Habitat keeps woods and gardens"
+  },
+  {
+   "say": "Ringed birds of the Isle of May have shown a common route from the south of Norway to Scotland, with some going on to Ireland.",
+   "on": [
+    "wp:Distribution_and_habitat/p1/s5"
+   ],
+   "why": "the page ran long; Range has three lines"
+  },
+  {
+   "say": "Sweden has the blackbird as its national bird; 1–2 million pairs breed there.",
+   "on": [
+    "wp:In_popular_culture/p10/s1"
+   ],
+   "why": "the page ran long; the map fills Sweden for this sentence"
+  },
+  {
+   "say": "In Australia the introduced birds count as a pest of soft fruit; in New Zealand they spread the seeds of many plants.",
+   "on": [
+    "wp:Status_and_conservation/p2/s2",
+    "wp:Status_and_conservation/p3/s1"
+   ],
+   "why": "the page ran long; Range says that the bird was introduced there"
+  },
+  {
+   "say": "Numbers are generally steady or rising in the western Palearctic, with falls in places, above all on farmland, perhaps because hedgerows were removed. The whole range is put at 32.4 million km².",
+   "on": [
+    "wp:Status_and_conservation/p1/s3",
+    "wp:Status_and_conservation/p1/s1"
+   ],
+   "why": "the region’s name is a hard word that the sources do not explain; the size of the range says little to a child"
+  },
+  {
+   "say": "Near people’s homes its main hunters are house cats.",
+   "on": [
+    "wp:Natural_threats/p1/s1"
+   ],
+   "why": "the page ran long"
+  },
+  {
+   "say": "Linnaeus named it Turdus merula in 1758; the two words are Latin for thrush and blackbird.",
+   "on": [
+    "wp:Taxonomy_and_systematics/p1/s1",
+    "wp:Taxonomy_and_systematics/p1/s2"
+   ],
+   "why": "the page ran long; Its names keeps the English names"
+  },
+  {
+   "say": "A nursery rhyme about two dozen blackbirds in a pie may go back to a medieval custom of hiding living birds beneath the crust of a pie.",
+   "on": [
+    "wp:In_popular_culture/p1/s3",
+    "wp:In_popular_culture/p2/s1"
+   ],
+   "why": "about people more than about the bird"
+  },
+  {
+   "say": "In Europe it lives up to 1,000 m above the sea, in North Africa up to 2,300 m.",
+   "on": [
+    "wp:Distribution_and_habitat/p3/s1"
+   ],
+   "why": "the same sentence goes on to birds of India and the Himalayas, which the article elsewhere counts apart"
+  },
+  {
+   "say": "Wikidata gives 13 days on the eggs and a clutch of 4.",
+   "on": [
+    "wd:P7770",
+    "wd:P7725"
+   ],
+   "why": "both lie inside what the article says, which stands on the face"
+  }
+ ],
+ "not_found": [],
+ "doubts": [
+  "The length and the weight: the article gives them for the subspecies merula (the nominate one), which it places across most of Europe. The 1899 book’s length, 10·1 inches (25.7 cm), lies inside the article’s span and stands behind the “i”.",
+  "The wingspan: the article’s sentences give none. Wikidata’s 36 cm (its source: the British Trust for Ornithology) is shown and named as Wikidata’s; the card prints 36 too.",
+  "The clutch: the article has 3 to 5, most often 4; the 1899 book 4–6. Both are shown. Wikidata’s “litter size” of 4 agrees with the article’s usual number and is not shown.",
+  "The eggs’ colour: greenish-blue in the book, bluish-green in the article. The page tells the book’s, as the book’s.",
+  "The female: umber-brown in the book, sooty-brown in the article. The page tells the book’s, as the book’s; “rufous” is given as “reddish”.",
+  "Mimicry: the article says it of the nominate subspecies only; the line says “the blackbird of most of Europe” and rests on the sentence that places that subspecies.",
+  "The other form: the 1899 book says that in Turkestan, Afghanistan and Kashmir a larger resident species or form stands for the blackbird, under an older scientific name. The page says no more than that (in the box “About this map”), and does not say which bird of today it is: the packet’s words do not say so.",
+  "South Asia: some sentences of the article name South Asia, the Indian peninsula and Sri Lanka for the bird, while others say that the Indian, Tibetan and Chinese blackbirds are counted apart today. The page tells nothing of those lands and fills none of them.",
+  "The map, the British Islands: not filled for the book’s words; a DECISION for the owner. The guide’s rule of names has a name that holds several areas fill each of them, and “the British Islands” is its own example; by it the United Kingdom, Ireland and the Isle of Man would be filled as “All year” for the book’s “of general distribution throughout the British Islands, where it may be considered as a resident”. The second reader, who is not given the guide, would not carry it. Round 601 (the fills with no ground of their own): all three read false, a group of islands and not one of the three lands; the fills were taken out then with no rewording, which the review of the batch found too early. Second pass, the fills put back with the book’s own words first in their ground and the guide’s rule after them: round 801, the ground and the fills of Ireland and the Isle of Man read true, the United Kingdom doubted (the book excepts some of the bleaker islands) and the line under the map doubted (it had lost the book’s hedge); round 803, first rewording, the three fills and the line under the map read true, the ground doubted (its gloss of the book’s exception; the guide’s rule is not among a reader’s grounds); round 804, second rewording, the ground and the three fills doubted; round 805, third rewording, the same four doubted, each because the guide’s rule is not among the reader’s grounds. After three rewordings the fill is dropped, as the batch’s rule says, and the page stands as it stood: the words are listed in “About this map” and named in the line under the map; Scotland, England and Ireland are filled for a sentence of Wikipedia’s. My recommendation: fill the three lands once the reader is given the guide’s rule.",
+  "The map, Norway (map question 1 of 7 Dec 2026): a first build drew the book’s “About 67° N. lat. in Norway appears to be its highest breeding-range” as Norway’s main part, “Breeds”, with a ground that named the ruling. The second reader doubted the fill in round 601: chiefly a northern limit, hedged by “appears”. It was taken out; Norway’s main part is now filled as “Lives” for a sentence of Wikipedia’s that has birds migrating from the south of Norway (clause “part”; main part by map question 1). Svalbard and Jan Mayen stay plain.",
+  "The map, the Atlantic islands and Asia Minor: the book’s list stands after “down to”, which the guide reads as the ends of a range. The page reads the list as lands where the bird is found nesting (it ends “and even in … Palestine”), as the European Robin’s page does with the same book’s words. The Azores and Madeira are named by the book alone; the article names the Canary Islands. They are islands of the open ocean, which map question 2 leaves unruled: filled as before, for a decision. Turkey lies inside the article’s western Asia.",
+  "The map, Russia: the book’s “In Russia it does not appear to range further north or east than the valley of the Volga” is not drawn. The words are a limit told by a river’s valley, and they are not surely of the kind of the table’s “Southern Russia” (Russia in Europe): by the rule of names a limit is not filled, and the page did not widen the ruling. A case for a decision: whether such words fill Russia in Europe. The line under the map names the words.",
+  "The map, Palestine: the table of 7 Dec 2026 has “Palestine” not drawn, with the book’s words as a line under the map. The line under the map quotes them (“Ghôr in Palestine”) and says they are not drawn. The entry for them in the list of “About this map” was dropped after three readings (rounds 601 to 603): the reader could check neither the ruling nor the map’s set, and would not take the valley alone as the reason, since the words also name Palestine.",
+  "The map, the stragglers: the Færoes, Iceland and Jan Mayen are named by the book for single occurrences and are not drawn.",
+  "The map, the places from Wikipedia: Sweden is filled as “Breeds” for the sentence that gives its breeding pairs (clause “named”). Scotland (“named”) and England (“part”: the sentence says the north of England) are filled as “Lives”, and Ireland as “Winters”, for one sentence on where the females go in winter; the United Kingdom is thus filled in the two parts the sentence names, not whole, and Wales and Northern Ireland stay plain. Ireland is shown as a winter land only, which is less than the book’s “resident”. That makes seven places from sentences, one more than the guide’s “about six”. New Zealand (the sentence on the bird as a seed disperser there) and Tasmania are filled as “Lives”, clause “named”, though the bird was introduced there: both sentences have it widespread. Australia is filled in Tasmania alone, the one part the sentence names that the set has; the south-east of the mainland, which the same sentence names, is no area of the set, and the line under the map says so. Not added: Europe as a continent (the article says the bird breeds in Europe; only lands named one by one are filled), India and Sri Lanka (see South Asia above), Quebec and Newfoundland (stray or escaped birds).",
+  "The status: Wikidata’s Least Concern is of the Red List’s edition 2021.3; the article says the same and names no year.",
+  "The age record: the article writes it as years and months; the page says “21 years plus 10 months” in a line, since a figure cannot hold two units.",
+  "Length: a first build had 60 statements and 1,457 words on the face, far past the guide’s aim. Lines were cut and shortened; what went is among the candidates. The page as it stands has 56 statements and about 1,080 words on the face, of which the map with its legend and its two lines takes about 240.",
+  "Not used from Wikidata: the range map image (no source of its own, and a page reads nothing from a map of someone else’s) and “diel cycle: diurnality”, whose source is given only as an item number.",
+  "Pictures: “fruit” under the cherry is a pair no reader of pictures has held yet in that very word."
+ ],
+ "status_read": [
+  {
+   "on": "wp:Status_and_conservation/p1/s2",
+   "why": "the same status as Wikidata’s (Least Concern); the sentence names no year"
+  }
+ ]
+}

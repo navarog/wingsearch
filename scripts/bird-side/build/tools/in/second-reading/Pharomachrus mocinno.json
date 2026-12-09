@@ -1,0 +1,42 @@
+{
+ "about": "answers of the second reading, one per part (item id, then the number of the part), each with the words that were given",
+ "entries": {
+  "s-1": {
+   "same": true,
+   "note": "First line in spaced capitals, second line in capitals and small letters, as in the words.",
+   "words": "TROGON RESPLENDENS. Resplendent Trogon."
+  },
+  "size1-1": {
+   "same": true,
+   "words": "Beak gamboge yellow; head covered with long filamentous plumes forming a rounded crest; from the shoulders spring a number of lance-shaped feathers, which hang gracefully over the wings; from the rump are thrown off several pairs of narrow flowing plumes, the longest of which in fine adults measure from three feet to three feet four inches; the others gradually diminishing in length towards the rump, where they again assume the form of the feathers of the back; these plumes, together with the whole of the upper surface, throat, and chest, are of a most resplendent golden green; the breast, belly, and vent are of a rich crimson scarlet; the middle feathers of the tail black; the six outer ones white for nearly their whole length, their bases being black; feet brown."
+  },
+  "size2-1": {
+   "same": true,
+   "note": "'wing', 'tail' and 'tarsi' are italic in the print (type style, not counted).",
+   "words": "Total length, from the bill to the end of the tail, 12 to 14 inches; wing, 8 to 9; tail, 8 to 9; tarsi, 1; length of longest plume about 3 feet."
+  },
+  "number1-1": {
+   "same": true,
+   "words": "Total length, from the bill to the end of the tail, 12 to 14 inches"
+  },
+  "size3-1": {
+   "same": true,
+   "note": "The print divides 'tail-' / 'feathers' at a line end, so the picture cannot show whether the hyphen belongs to the word (tail-feathers, as the words have it) or only to the line division.",
+   "words": "The female or young of the year have only rudiments of the long plumes, seldom reaching more than an inch beyond the tip of the tail; the feathers of the crest are more rounded and not filamentous; the feathers of the shoulders but slightly lanceolate; the outer tail-feathers white barred with black, the centre ones black; the whole of the chest, throat, and head obscure green, the remainder of the upper surface bright green; the breast and belly greyish brown; vent fine scarlet; bill black."
+  },
+  "habitat1-1": {
+   "same": true,
+   "words": "Nature appears to have ordained that birds possessing unusual brilliancy of plumage should be inhabitants of retired and obscure situations; and in strict conformity with this law the Resplendent Trogon, by far the most beautiful of its tribe, is only to be found in the dense and gloomy forests of the southern states of Mexico, remote from the haunts of civilized man; which may, perhaps, account for its being so little known to Europeans until within the last few years, for although the long plumes were used to adorn the head-dresses of the ancient Mexicans, and at a later period were transmitted by the Spaniards from time to time to Europe, yet it is only very recently that we have become acquainted with the entire bird."
+  },
+  "voice1-1": {
+   "same": true,
+   "note": "Small cut-out, but every letter is readable; 'Quesal' is italic in the print.",
+   "words": "Habitat Guatimala in Mexico, where it is called Quesal."
+  },
+  "size5-1": {
+   "same": true,
+   "note": "The paragraph opens 'IT' with a capital I and a small-capital T (opening type style, not counted); the words have 'It'.",
+   "words": "It is scarcely possible for the imagination to conceive anything more rich and gorgeous than the golden-green colour which adorns the principal part of the plumage of this splendid bird; or more elegant and graceful than the flowing plumes which sweep pendent from the lower part of the back, forming a long train of metallic brilliancy."
+  }
+ }
+}

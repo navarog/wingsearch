@@ -1,0 +1,877 @@
+{
+ "bird": "Streptopelia decaocto",
+ "slug": "eurasian-collared-dove",
+ "name": "Eurasian Collared-Dove",
+ "sources": {
+  "wikipedia": "Eurasian_collared_dove",
+  "wikidata": "Q54696"
+ },
+ "why": [
+  "What the article tells at most length is how this dove spread: across Europe in the 1900s, with a year for land after land, and across North America after an escape in 1974. So the lead is the spread, with its dates and a ruler of its two rates (a year’s advance in Europe and in one state of the USA), and the map is filled land by land for the sentences that name them.",
+  "The bird has no book and no picture: the page rests on the article, the item’s status and the card’s nest. Habitat stands with Food under one title, since the article’s sentences on both are about living beside people. The map’s legend is long (15 places), so many true lines were moved to the candidates to keep the page near its length."
+ ],
+ "parts": [
+  {
+   "part": "lead",
+   "title": "The great spread",
+   "tiles": [
+    {
+     "line": {
+      "id": "lead1",
+      "say": "In the past hundred years this dove has gone far outside its first home and settled in colder countries, in several of them for good.",
+      "on": [
+       "wp:Distribution_and_habitat/p1/s3"
+      ]
+     },
+     "big": true
+    },
+    {
+     "line": {
+      "id": "lead2",
+      "say": "In the 20th century it spread fast across Europe to the north-west: Germany had it in 1945 and Denmark in 1948.",
+      "on": [
+       "wp:Distribution_and_habitat/p2/s1"
+      ]
+     },
+     "more": {
+      "id": "lead2b",
+      "say": "On 14 May 1952 it reached Great Britain. Then came Ireland (1959) and, early in the 1970s, the Faroe Islands.",
+      "on": [
+       "wp:Distribution_and_habitat/p2/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "lead3",
+      "say": "Fewer than 50 doves escaped at Nassau, in the Bahamas, in 1974. The species then reached Florida, and is now found in Mexico and nearly every state of the USA.",
+      "on": [
+       "wp:Invasive_status_in_North_America/p1/s1",
+       "wp:Invasive_status_in_North_America/p1/s2"
+      ]
+     },
+     "more": {
+      "id": "lead4",
+      "say": "It crossed one of those states, Arkansas, more than twice as fast as it had spread in Europe.",
+      "on": [
+       "wp:Invasive_status_in_North_America/p2/s1",
+       "wp:Invasive_status_in_North_America/p2/s2",
+       "wp:Invasive_status_in_North_America/p2/s3"
+      ]
+     }
+    },
+    {
+     "ruler": {
+      "rows": [
+       {
+        "label": "In Europe, each year",
+        "stat": {
+         "id": "rate-eu",
+         "fig": "45",
+         "unit": "km",
+         "as": "45 km",
+         "on": [
+          "wp:Invasive_status_in_North_America/p2/s3"
+         ]
+        }
+       },
+       {
+        "label": "Across that state, each year",
+        "other": true,
+        "stat": {
+         "id": "rate-us",
+         "fig": "100",
+         "unit": "km",
+         "as": "100 km",
+         "on": [
+          "wp:Invasive_status_in_North_America/p2/s2"
+         ]
+        }
+       }
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "size",
+   "title": "Size and look",
+   "tiles": [
+    {
+     "figs": [
+      {
+       "kicker": "How long, on average",
+       "stat": {
+        "id": "len",
+        "fig": "32",
+        "unit": "cm",
+        "as": "32 cm",
+        "on": [
+         "wp:Description/p1/s1"
+        ]
+       }
+      },
+      {
+       "kicker": "Wings, tip to tip",
+       "stat": {
+        "id": "span",
+        "fig": "47–55",
+        "unit": "cm",
+        "as": "47–55 cm",
+        "on": [
+         "wp:Description/p1/s1"
+        ]
+       }
+      },
+      {
+       "kicker": "How heavy",
+       "stat": {
+        "id": "weight",
+        "fig": "125–240",
+        "unit": "g",
+        "as": "125–240 g",
+        "on": [
+         "wp:Description/p1/s1"
+        ]
+       }
+      }
+     ]
+    },
+    {
+     "line": {
+      "id": "look1",
+      "say": "Its feathers run from grey-buff to a pinkish grey. On the back of its neck sits a black half-collar with a white edge.",
+      "on": [
+       "wp:Description/p1/s2",
+       "wp:Description/p1/s4"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "food",
+   "title": "Food and habitat",
+   "tiles": [
+    {
+     "tiles": [
+      {
+       "icon": "lorc/wheat",
+       "word": {
+        "id": "eat1",
+        "wpw": "wp:Food_and_feeding/p1/s2",
+        "from": "grain"
+       }
+      },
+      {
+       "icon": "delapouite/grain",
+       "word": {
+        "id": "eat2",
+        "wpw": "wp:Food_and_feeding/p1/s2",
+        "from": "seeds"
+       }
+      },
+      {
+       "icon": "delapouite/flying-beetle",
+       "word": {
+        "id": "eat3",
+        "wpw": "wp:Food_and_feeding/p1/s2",
+        "from": "insects"
+       }
+      }
+     ],
+     "tiles_note": "A beetle stands for “insects”. Shoots are eaten too."
+    },
+    {
+     "line": {
+      "id": "food1",
+      "say": "It often feeds near people, at bird feeders too. The biggest populations are typically around farms, where grain is often spilt or farm animals are fed.",
+      "on": [
+       "wp:Food_and_feeding/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "food2",
+      "say": "Chicks are fed “crop milk”, which the parent makes in its own gullet. After 10 days at most they get seeds brought back up.",
+      "on": [
+       "wp:Food_and_feeding/p2/s2"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "nesting",
+   "tiles": [
+    {
+     "figs": [
+      {
+       "kicker": "Eggs in a clutch",
+       "stat": {
+        "id": "clutch",
+        "fig": "2",
+        "unit": "eggs",
+        "as": "two white eggs",
+        "on": [
+         "wp:Breeding/p1/s2"
+        ]
+       }
+      },
+      {
+       "kicker": "Days the eggs are sat on",
+       "stat": {
+        "id": "incub",
+        "fig": "14–18",
+        "unit": "days",
+        "as": "between 14 and 18 days",
+        "on": [
+         "wp:Breeding/p1/s3"
+        ]
+       }
+      }
+     ]
+    },
+    {
+     "line": {
+      "id": "nest1",
+      "say": "It typically breeds near houses, where food is plentiful and trees stand ready for the nest. Nearly every nest is under 1 km from a building people live in.",
+      "on": [
+       "wp:Breeding/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "eggs1",
+      "say": "The white eggs lie in a nest of sticks. The female sits on them by night, the male by day.",
+      "on": [
+       "wp:Breeding/p1/s2"
+      ]
+     }
+    },
+    {
+     "figs": [
+      {
+       "kicker": "Common in one year",
+       "stat": {
+        "id": "broods",
+        "fig": "3–4",
+        "unit": "broods",
+        "as": "Three to four broods",
+        "on": [
+         "wp:Breeding/p1/s5"
+        ]
+       }
+      },
+      {
+       "kicker": "The most on record",
+       "stat": {
+        "id": "broods-most",
+        "fig": "6",
+        "unit": "broods",
+        "as": "up to six broods",
+        "on": [
+         "wp:Breeding/p1/s5"
+        ],
+        "q": "up to"
+       }
+      }
+     ]
+    },
+    {
+     "card": {
+      "id": "card-nest",
+      "card": "nest"
+     },
+     "label": "On the game card, the nest is:"
+    }
+   ]
+  },
+  {
+   "part": "behaviour",
+   "title": "Behaviour and voice",
+   "tiles": [
+    {
+     "line": {
+      "id": "voice1",
+      "say": "Its call has three syllables, goo-GOO-goo, with the weight on the middle one.",
+      "on": [
+       "wp:Description/p3/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "flock1",
+      "say": "In winter, flocks form where there is food. A flock is mostly 10 to 50 birds, though up to 10,000 have been seen together.",
+      "on": [
+       "wp:Food_and_feeding/p1/s2",
+       "wp:Food_and_feeding/p1/s3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "disp1",
+      "say": "To court, the male climbs fast, almost straight up, then glides down in a long circle, wings held below his body like an upside-down V.",
+      "on": [
+       "wp:Breeding/p2/s1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "range",
+   "map_wikipedia": [
+    {
+     "area": [
+      "su-NOR",
+      "SWE"
+     ],
+     "kind": "lives",
+     "rule": "end",
+     "word": {
+      "id": "mapw1",
+      "wpw": "wp:Distribution_and_habitat/p1/s1",
+      "from": "Scandinavia"
+     }
+    },
+    {
+     "area": "DEU",
+     "kind": "lives",
+     "rule": "named",
+     "word": {
+      "id": "mapw2",
+      "wpw": "wp:Distribution_and_habitat/p2/s1",
+      "from": "Germany"
+     }
+    },
+    {
+     "area": "su-DNK",
+     "kind": "lives",
+     "rule": "named",
+     "word": {
+      "id": "mapw3",
+      "wpw": "wp:Distribution_and_habitat/p2/s1",
+      "from": "Denmark"
+     }
+    },
+    {
+     "area": [
+      "su-ENG",
+      "su-SCT",
+      "su-WLS"
+     ],
+     "kind": "lives",
+     "rule": "named",
+     "word": {
+      "id": "mapw4",
+      "wpw": "wp:Distribution_and_habitat/p2/s1",
+      "from": "Great Britain"
+     }
+    },
+    {
+     "area": [
+      "IRL",
+      "su-NIR"
+     ],
+     "kind": "lives",
+     "rule": "named",
+     "word": {
+      "id": "mapw5",
+      "wpw": "wp:Distribution_and_habitat/p2/s1",
+      "from": "Ireland"
+     }
+    },
+    {
+     "area": "FRO",
+     "kind": "lives",
+     "rule": "named",
+     "word": {
+      "id": "mapw6",
+      "wpw": "wp:Distribution_and_habitat/p2/s1",
+      "from": "Faroe Islands"
+     }
+    },
+    {
+     "area": "su-RUE",
+     "kind": "lives",
+     "rule": "end",
+     "word": {
+      "id": "mapw7",
+      "wpw": "wp:Distribution_and_habitat/p3/s1",
+      "from": "Russia"
+     }
+    },
+    {
+     "area": "sub-central-asia",
+     "kind": "lives",
+     "rule": "end",
+     "word": {
+      "id": "mapw8",
+      "wpw": "wp:Distribution_and_habitat/p1/s1",
+      "from": "Central Asia"
+     }
+    },
+    {
+     "area": "CHN",
+     "kind": "lives",
+     "rule": "part",
+     "word": {
+      "id": "mapw9",
+      "wpw": "wp:Distribution_and_habitat/p3/s2",
+      "from": "China"
+     }
+    },
+    {
+     "area": "IND",
+     "kind": "lives",
+     "rule": "named",
+     "word": {
+      "id": "mapw10",
+      "wpw": "wp:Distribution_and_habitat/p1/s4",
+      "from": "India"
+     }
+    },
+    {
+     "area": "LKA",
+     "kind": "lives",
+     "rule": "end",
+     "word": {
+      "id": "mapw11",
+      "wpw": "wp:Distribution_and_habitat/p1/s4",
+      "from": "Sri Lanka"
+     }
+    },
+    {
+     "area": "USA",
+     "kind": "lives",
+     "rule": "part",
+     "word": {
+      "id": "mapw12",
+      "wpw": "wp:Invasive_status_in_North_America/p1/s2",
+      "from": "U.S."
+     }
+    },
+    {
+     "area": "MEX",
+     "kind": "lives",
+     "rule": "named",
+     "word": {
+      "id": "mapw13",
+      "wpw": "wp:Invasive_status_in_North_America/p1/s2",
+      "from": "Mexico"
+     }
+    },
+    {
+     "area": "sub-northern-africa",
+     "kind": "lives",
+     "rule": "named",
+     "word": {
+      "id": "mapw14",
+      "wpw": "wp:lead/p1/s3",
+      "from": "North Africa"
+     }
+    },
+    {
+     "area": "su-ESC",
+     "kind": "lives",
+     "rule": "end",
+     "word": {
+      "id": "mapw15",
+      "wpw": "wp:Distribution_and_habitat/p3/s1",
+      "from": "Canary Islands"
+     }
+    }
+   ],
+   "which": {
+    "id": "which",
+    "say": "The United States and China are filled whole, though the sentences say “nearly every state” and most of China’s centre and north.",
+    "on": [
+     "wp:Invasive_status_in_North_America/p1/s2",
+     "wp:Distribution_and_habitat/p3/s2"
+    ]
+   },
+   "map_note": {
+    "text": "Filled land by land, only for sentences of Wikipedia’s: not Europe or Asia whole; Northern Africa is filled as the map’s region of that name. Turkey stays plain: only its east is named, as an end that would stand apart. So do the Bahamas, named for under 50 escaped birds.",
+    "of": [
+     "mapw1",
+     "mapw2",
+     "mapw3",
+     "mapw4",
+     "mapw5",
+     "mapw6",
+     "mapw7",
+     "mapw8",
+     "mapw9",
+     "mapw10",
+     "mapw11",
+     "mapw12",
+     "mapw13",
+     "mapw14",
+     "mapw15",
+     "rng1",
+     "rng2",
+     "rng3",
+     "lead2",
+     "lead2b",
+     "lead3"
+    ]
+   },
+   "tiles": [
+    {
+     "line": {
+      "id": "rng1",
+      "say": "It stays all year in Europe, Scandinavia included, and eastwards as far as Central Asia.",
+      "on": [
+       "wp:Distribution_and_habitat/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "rng2",
+      "say": "As the 1800s ended, its range lay in Asia: from the east of Turkey as far as southern China, and down across India as far as Sri Lanka.",
+      "on": [
+       "wp:Distribution_and_habitat/p1/s4"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "rng3",
+      "say": "Before the 20th century was over, it had reached northern Africa too.",
+      "on": [
+       "wp:Distribution_and_habitat/p3/s1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "conservation",
+   "tiles": [
+    {
+     "status": {
+      "id": "status",
+      "wd": "P141"
+     }
+    },
+    {
+     "line": {
+      "id": "con1",
+      "say": "In Britain its numbers began to fall in 2005. Something called finch trichomonosis may be the cause.",
+      "on": [
+       "wp:Distribution_and_habitat/p4/s1"
+      ]
+     }
+    },
+    {
+     "figs": [
+      {
+       "kicker": "The drop in numbers by 2026",
+       "stat": {
+        "id": "drop",
+        "fig": "40",
+        "unit": "%",
+        "as": "40%",
+        "on": [
+         "wp:Distribution_and_habitat/p4/s2"
+        ]
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "part": "fun",
+   "facts": [
+    {
+     "head": {
+      "id": "ff1",
+      "say": "Decaocto, part of its scientific name, means eighteen in Greek. In a Greek myth a hard-working maid, paid only 18 silver coins each year, begged the gods to tell the world. Zeus made the collared dove, or turned her into one, and to this day it calls “decaocto”.",
+      "on": [
+       "wp:Etymology/p1/s2",
+       "wp:Etymology/p1/s3",
+       "wp:Etymology/p1/s4",
+       "wp:Etymology/p1/s5"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff2",
+      "say": "To drink, it can keep its head down: no need to scoop water up and then tip the head back.",
+      "on": [
+       "wp:Food_and_feeding/p2/s1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "names",
+   "tiles": [
+    {
+     "line": {
+      "id": "nam1",
+      "say": "In many European languages its name means “Turkish dove”: Tyrkerdue in Danish, Türkentaube in German.",
+      "on": [
+       "wp:Etymology/p2/s1"
+      ]
+     },
+     "more": {
+      "id": "nam1b",
+      "say": "The reason: in the 1800s most of its range in Europe was under Turkish rule. Wikipedia’s part on the range tells it otherwise: there the range, as that century ended, was Asia.",
+      "on": [
+       "wp:Etymology/p2/s1",
+       "wp:Distribution_and_habitat/p1/s4"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam3",
+      "say": "Imre Frivaldszky, a naturalist from Hungary, described it first, in 1838, as a wild form of the tame barbary dove.",
+      "on": [
+       "wp:Taxonomy/p1/s1"
+      ]
+     }
+    }
+   ]
+  }
+ ],
+ "candidates": [
+  {
+   "say": "In early spring its cooing is sometimes wrongly reported as early cuckoos calling.",
+   "on": [
+    "wp:Description/p4/s1"
+   ],
+   "why": "read true and then left out for length, when the ruler of the two rates was added to the lead; two fun facts stand"
+  },
+  {
+   "say": "Before the 1900s were over it had gone north-east into Norway, past the Arctic Circle, and in Russia as far east as the Ural Mountains.",
+   "on": [
+    "wp:Distribution_and_habitat/p3/s1"
+   ],
+   "why": "left out for length; the map shows Norway and Russia in Europe for the same sentence"
+  },
+  {
+   "say": "Before the 1900s were over it had also spread south-west: the Canary Islands were reached, and northern Africa between Morocco and Egypt.",
+   "on": [
+    "wp:Distribution_and_habitat/p3/s1"
+   ],
+   "why": "northern Africa now stands on the page as the line rng3 and is filled on the map; the Canary Islands are filled too since the second pass, and the legend names them; only the three names (the Canary Islands, Morocco, Egypt) stay out of the page’s lines, for length"
+  },
+  {
+   "say": "Its home all year also takes in the Levant and the Arabian Peninsula.",
+   "on": [
+    "wp:Distribution_and_habitat/p1/s1"
+   ],
+   "why": "the map’s set has no area of either name; left out so that the line under the map stays short"
+  },
+  {
+   "say": "In the east it has since spread north-east as well, over most of China’s centre and north.",
+   "on": [
+    "wp:Distribution_and_habitat/p3/s2"
+   ],
+   "why": "left out for length; the map shows China for this sentence"
+  },
+  {
+   "say": "It has reached Iceland too, but only as a stray: 41 records were known by 2006, and it has not settled there.",
+   "on": [
+    "wp:Distribution_and_habitat/p3/s3"
+   ],
+   "why": "left out for length; a land of strays is not filled, and would need a word under the map"
+  },
+  {
+   "say": "Locally it is found in Japan, where people probably brought it.",
+   "on": [
+    "wp:Distribution_and_habitat/p3/s2"
+   ],
+   "why": "hedged in the article; a land named with a hedge is not filled"
+  },
+  {
+   "say": "A report from Bulgaria dates from 1838, and between 1900 and 1920 the bird turned up in some of the Balkans.",
+   "on": [
+    "wp:Distribution_and_habitat/p2/s1"
+   ],
+   "why": "left out for length; the lead keeps the dated steps to the north-west"
+  },
+  {
+   "say": "The dove first bred in Great Britain in 1956.",
+   "on": [
+    "wp:Distribution_and_habitat/p2/s1"
+   ],
+   "why": "left out for length; the lead keeps the day of arrival"
+  },
+  {
+   "say": "In Florida, where it has long lived, numbers no longer grow and seem to be falling. In newer places they still rise fast.",
+   "on": [
+    "wp:Invasive_status_in_North_America/p4/s1",
+    "wp:Invasive_status_in_North_America/p4/s2"
+   ],
+   "why": "left out for length; Conservation keeps the fall in Britain, which has a figure"
+  },
+  {
+   "say": "In North America people often see it as a pushy rival of native birds, and fear it could crowd them out as its numbers grow. Yet it does not fight or compete any harder than the native mourning dove, though the two eat much the same.",
+   "on": [
+    "wp:Invasive_status_in_North_America/p3/s2",
+    "wp:Invasive_status_in_North_America/p3/s3"
+   ],
+   "why": "left out for length: 46 words on a worry that the article itself answers"
+  },
+  {
+   "say": "It is known to carry a parasite and a virus that could pass to native birds at feeders; no such spread has been recorded.",
+   "on": [
+    "wp:Invasive_status_in_North_America/p5/s1",
+    "wp:Invasive_status_in_North_America/p5/s2"
+   ],
+   "why": "the two names are hard words for a child of ten; left out for length"
+  },
+  {
+   "say": "Arkansas had it in its south-east by 1989 and in its north-west by 1997; about 500 km lie between.",
+   "on": [
+    "wp:Invasive_status_in_North_America/p2/s1",
+    "wp:Invasive_status_in_North_America/p2/s2"
+   ],
+   "why": "the two years are eight years apart and the next sentence speaks of five; the page shows the rate alone"
+  },
+  {
+   "say": "Up to 2015 its numbers rose by more than 1.5% a year over nearly all of the range it has in North America.",
+   "on": [
+    "wp:Invasive_status_in_North_America/p4/s2"
+   ],
+   "why": "left out for length"
+  },
+  {
+   "say": "In North America, warm places that are partly built up, such as suburbs and some farmland, seem able to hold the most doves.",
+   "on": [
+    "wp:Invasive_status_in_North_America/p4/s3"
+   ],
+   "why": "left out for length; the page keeps the houses and the farms"
+  },
+  {
+   "say": "In the wild it lives 3 years on average; the oldest on record was over 13 years and 8 months old.",
+   "on": [
+    "wp:Description/p5/s1"
+   ],
+   "why": "a record by itself is no fun fact; left out for length"
+  },
+  {
+   "say": "It also has a harsh, loud screech of about two seconds, heard above all from a flying bird just before it lands.",
+   "on": [
+    "wp:Description/p3/s2"
+   ],
+   "why": "left out for length; the coo is the call the bird is named for"
+  },
+  {
+   "say": "At other times it typically flies straight, with quick, clipped wing beats and no gliding.",
+   "on": [
+    "wp:Breeding/p2/s2"
+   ],
+   "why": "left out for length; the display flight is the more telling one"
+  },
+  {
+   "say": "A male and a female keep to each other, and both look after the young.",
+   "on": [
+    "wp:Breeding/p1/s6"
+   ],
+   "why": "left out for length; the line on the eggs already has both parents sitting"
+  },
+  {
+   "say": "The young fledge when 15 to 19 days old.",
+   "on": [
+    "wp:Breeding/p1/s3"
+   ],
+   "why": "left out for length; the days on the eggs stand as a figure"
+  },
+  {
+   "say": "Where there is plenty of food it breeds all through the year, though rarely in winter where winters are cold.",
+   "on": [
+    "wp:Breeding/p1/s4"
+   ],
+   "why": "left out for length; the broods of a year stand as figures"
+  },
+  {
+   "say": "Legs red, bill black. The red eye looks black from far off, because its pupil is rather large.",
+   "on": [
+    "wp:Description/p2/s1",
+    "wp:Description/p2/s2"
+   ],
+   "why": "left out for length; the look keeps the colours and the collar the bird is named for"
+  },
+  {
+   "say": "Male and female look the same. A young bird has only a faint collar, and a brown eye.",
+   "on": [
+    "wp:Description/p2/s4"
+   ],
+   "why": "left out for length"
+  },
+  {
+   "say": "The tail is grey-buff above; below it is dark grey with white tips. Under the wing is a blue-grey patch.",
+   "on": [
+    "wp:Description/p1/s2",
+    "wp:Description/p1/s3"
+   ],
+   "why": "left out for length; the look has the collar, the legs, the bill and the eye"
+  },
+  {
+   "say": "A silent African collared dove can hardly be told from it, but that bird purrs where this one coos three notes.",
+   "on": [
+    "wp:Taxonomy/p3/s2"
+   ],
+   "why": "about telling two birds apart; left out for length"
+  },
+  {
+   "say": "The Burmese collared dove was once counted as a subspecies of it, and has been a species of its own since 2021.",
+   "on": [
+    "wp:Taxonomy/p2/s1"
+   ],
+   "why": "needs “subspecies” explained; not for a child of ten"
+  },
+  {
+   "say": "Streptopelia is made of two Ancient Greek words: streptos, “collar”, and peleia, “dove”.",
+   "on": [
+    "wp:Etymology/p1/s1"
+   ],
+   "why": "left out for length; Its names keeps the Turkish dove and the first description"
+  },
+  {
+   "say": "In Hungarian, eighteen is a word of three syllables, tizennyolc, and sounds like the call too.",
+   "on": [
+    "wp:Etymology/p1/s6"
+   ],
+   "why": "the Greek tale already stands among the fun facts"
+  },
+  {
+   "say": "People often just call it the collared dove.",
+   "on": [
+    "wp:lead/p1/s1"
+   ],
+   "why": "left out for length"
+  }
+ ],
+ "not_found": [],
+ "doubts": [
+  "Where the bird is native: the article’s opening counts three homelands as native (Europe, Asia, North Africa); its part on the range says that around 1900 the range was Asia and that northern Africa was reached only as the 1900s closed; and its part on names says the bird had a range in Europe in the 1800s. The page tells the spread as the part on the range does and does not say “native”: a line of Range tells that northern Africa was reached as the 20th century closed, and the map fills the set’s region Northern Africa for the opening’s “North Africa”.",
+  "Arkansas: one sentence has the bird in the state’s south-east by 1989 and in its north-west by 1997, the next speaks of five years and about 500 km at 100 km a year. Eight years and five do not agree. The page shows the two rates on a ruler and no years. The sentence with the 100 km says only “the state”, so the row is named “that state” and the line above it names Arkansas; the sentence with the 45 km says only that the rate was observed in Europe.",
+  "The wingspan: the article has 47–55 cm, the card prints 52. Wikidata’s 30 cm (its reference is a page of the British Trust for Ornithology) is far below both and close to the bird’s length of 32 cm, so it is almost surely a wrong value in the item. The Trust’s page was not read here, and nobody here could check the figure against it. The value is therefore not shown: neither on the face nor behind the “i” of the figure.",
+  "The weight: the article’s 125–240 g stands. Wikidata has 193 g, marked as an adult’s weight, which lies inside that span and is not shown, and 9.2 g marked as a weight at birth, not shown either.",
+  "The fall in Britain: one sentence gives the start (2005) and a possible cause, the next the 40% by 2026 without naming Britain again; the figure’s name therefore says only “by 2026” and stands right under the line on Britain.",
+  "The status: Wikidata’s Least Concern is of the Red List’s edition 2021.3. No sentence of the article states a status of the bird.",
+  "The map rests on sentences alone, 15 places. Filled as “Lives”: Norway (main part) and Sweden for “Scandinavia” (an end of the range that joins Denmark and Russia); Germany, Denmark (main part), England with Scotland and Wales for “Great Britain”, Ireland with Northern Ireland for “Ireland”, and the Faroe Islands, each named with the year the bird reached it; Russia in Europe, for the sentence that has the spread reach the Urals there (an end, joining Norway); the set’s region Central Asia (an end, joining Russia and China); China (a part: most of its centre and north in one sentence, its south in another); India (named, on the way south) and Sri Lanka (an end, joining India), for the sentence on the range around 1900; the United States (a part: nearly every state) and Mexico (named); the set’s region Northern Africa (named, for the opening’s “North Africa”); the Canary Islands (an end of the spread to the south-west, joining Northern Africa).",
+  "By the rulings of 7 Dec 2026 on maps: Denmark and Norway are drawn as their main parts, since the sentences speak of the bird in Europe; “Scandinavia” is drawn as Norway’s main part and Sweden; Russia is drawn as its part in Europe, which ends at the Urals as the sentence’s spread does.",
+  "Open on the map: the United States are filled whole for “nearly every state”, though the same sentence names Florida and another names Arkansas, parts that the set has; Central Asia is filled as a region for its one name; India and Sri Lanka rest on a sentence about the range around 1900; Northern Ireland is filled with Ireland, read as the island beside Great Britain; Russia in Europe is filled for a sentence that no line of the face uses; Northern Africa is filled as the set’s region, which also holds Sudan and Western Sahara, two lands outside the stretch that the sentence on the spread gives (it has Morocco and Egypt as the two ends); the Canary Islands, an end of that spread and an area of the set, are filled since the second pass, by the clause for an end, because they now lie beside the filled region Northern Africa; no line of the page names them, only the legend does; and the fill of Northern Africa rests on the opening’s sentence, which counts it a homeland, while the new line of Range tells that the bird got there only as the 20th century closed.",
+  "Not filled: Turkey (only its east, as an end that would stand apart); the Bahamas (fewer than 50 escaped birds in one town; the next sentence has the species spread from there and does not say it lives there); Bulgaria (a report of 1838, hedged); Japan (hedged) and Iceland (strays); the Levant, Arabia’s peninsula, the Balkans and the middle of Europe (no area of the set). Florida and Arkansas lie inside the filled United States; Morocco and Egypt now lie inside the filled region Northern Africa. Of the three wholes that the opening names (Europe, Asia, North Africa), only Europe and Asia are not filled as wholes: Europe whole would paint Iceland, where the bird is a stray, and Asia whole far more than any sentence names. North Africa is filled, as the set’s region.",
+  "The food pictures: wheat for “grain”, grains for “seeds” and a beetle as a stand-in for “insects” are pairs a reader of pictures has already held; shoots have no picture and are named in the note.",
+  "Not used from Wikidata: the range map image (no source of its own, and a page reads nothing from a map of someone else’s) and “diel cycle: diurnality”, whose source is given only as an item number.",
+  "The call: the article writes the coo goo-GOO-goo and the screech chrrai-chrrai; the page gives the first inside a line of its own and no block of Wikipedia’s words.",
+  "Length: the legend of 15 places, the line under it and the line under the map take about 190 words of the face; the lines cut for it are among the candidates."
+ ],
+ "status_read": []
+}

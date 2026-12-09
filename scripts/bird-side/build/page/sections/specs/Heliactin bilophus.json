@@ -1,0 +1,896 @@
+{
+ "bird": "Heliactin bilophus",
+ "slug": "horned-sungem",
+ "name": "Horned Sungem",
+ "sources": {
+  "wikipedia": "Horned_sungem",
+  "wikidata": "Q774363"
+ },
+ "why": [
+  "The bird has its name from the male’s two tufts of shining feathers over the eyes, and the article’s account of the look turns on them: so the lead is the horns, feather by feather, with the plainer female beside them.",
+  "The bird has no book and no picture: the page rests on the article, the item’s status and the card’s nest. Where the article gives numbers the page draws them (the bird against its bill and against its eggs, one measured nest, how high up it lives); the voice is told in a line, without the syllables that the article sets in quotation marks; the map is filled only for sentences that name a land of the map’s set, Brazil in its states."
+ ],
+ "parts": [
+  {
+   "part": "lead",
+   "title": "The male’s shining horns",
+   "tiles": [
+    {
+     "line": {
+      "id": "lead1",
+      "say": "The male wears two tufts of feathers above his eyes: his “horns”. They shine red, golden and green.",
+      "on": [
+       "wp:lead/p1/s5"
+      ]
+     },
+     "big": true
+    },
+    {
+     "line": {
+      "id": "lead2",
+      "say": "Six feathers in a row make up each horn. They slant backwards. Each is fiery red at the bottom, then golden, and golden-green at the tip.",
+      "on": [
+       "wp:Description/p2/s2",
+       "wp:Description/p2/s3"
+      ]
+     },
+     "more": {
+      "id": "lead2b",
+      "say": "A crest of shiny blue sits on his head, and his black throat has a pointed “beard”.",
+      "on": [
+       "wp:lead/p1/s6"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "lead3",
+      "say": "The female is plainer. She has no horns, no black feathers and no shining feathers on her head. Her throat is brown or yellow-buff.",
+      "on": [
+       "wp:Description/p2/s6",
+       "wp:Description/p2/s7"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "size",
+   "title": "Size and look",
+   "tiles": [
+    {
+     "figs": [
+      {
+       "kicker": "How long",
+       "stat": {
+        "id": "len",
+        "fig": "9.5–11",
+        "unit": "cm",
+        "as": "9.5 to 11 cm",
+        "on": [
+         "wp:Description/p1/s1"
+        ]
+       }
+      },
+      {
+       "kicker": "How heavy",
+       "stat": {
+        "id": "weight",
+        "fig": "1.8–2.8",
+        "unit": "g",
+        "as": "1.8 to 2.8 g",
+        "on": [
+         "wp:Description/p1/s1"
+        ]
+       }
+      },
+      {
+       "kicker": "Its bill",
+       "stat": {
+        "id": "bill",
+        "fig": "1.6",
+        "unit": "cm",
+        "as": "1.6 cm",
+        "on": [
+         "wp:Description/p1/s5"
+        ]
+       }
+      }
+     ]
+    },
+    {
+     "ruler": {
+      "rows": [
+       {
+        "label": "The bird’s length",
+        "of": "len"
+       },
+       {
+        "label": "Its bill",
+        "other": true,
+        "of": "bill"
+       }
+      ],
+      "note": "A slender, straight bill, and a comparatively short one."
+     }
+    },
+    {
+     "line": {
+      "id": "look1",
+      "say": "Above, both sexes are a metallic yellow-green; below, they are white. The tail is long, and the four feathers in its middle are a good deal longer than the ones at the sides.",
+      "on": [
+       "wp:Description/p1/s2",
+       "wp:Description/p1/s1",
+       "wp:Description/p1/s6"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "habitat",
+   "tiles": [
+    {
+     "line": {
+      "id": "hab1",
+      "say": "It likes open country best: grassland and savanna, for example. It readily moves into places made by people too, gardens for one.",
+      "on": [
+       "wp:lead/p1/s2"
+      ]
+     }
+    },
+    {
+     "ruler": {
+      "rows": [
+       {
+        "label": "Mostly found below",
+        "stat": {
+         "id": "elev-most",
+         "fig": "500",
+         "unit": "m",
+         "as": "below 500 m",
+         "on": [
+          "wp:Distribution_and_habitat/p2/s2"
+         ]
+        }
+       },
+       {
+        "label": "At the highest",
+        "other": true,
+        "stat": {
+         "id": "elev-top",
+         "fig": "1,000",
+         "unit": "m",
+         "as": "as high as 1,000 m",
+         "on": [
+          "wp:Distribution_and_habitat/p2/s2"
+         ],
+         "q": "up to"
+        }
+       }
+      ],
+      "note": "Both figures are elevations: how high the land lies."
+     }
+    }
+   ]
+  },
+  {
+   "part": "food",
+   "tiles": [
+    {
+     "line": {
+      "id": "food1",
+      "say": "It drinks the nectar of many different flowering plants.",
+      "on": [
+       "wp:lead/p2/s2",
+       "wp:Feeding/p1/s2"
+      ]
+     },
+     "more": {
+      "id": "food1b",
+      "say": "It usually feeds by itself, and it likes blossoms near the ground best.",
+      "on": [
+       "wp:Feeding/p1/s3"
+      ]
+     }
+    },
+    {
+     "tiles": [
+      {
+       "icon": "delapouite/flying-beetle",
+       "word": {
+        "id": "eat1",
+        "wpw": "wp:Feeding/p1/s6",
+        "from": "insects"
+       }
+      }
+     ],
+     "tiles_note": "A beetle stands for “insects”. The bird catches small ones in the air, and possibly takes some from plants."
+    },
+    {
+     "line": {
+      "id": "food2",
+      "say": "Some flowers have a shape that does not suit its bill. From those it may steal the nectar, through a small hole at the bottom of the flower.",
+      "on": [
+       "wp:lead/p2/s3"
+      ]
+     },
+     "more": {
+      "id": "food2b",
+      "say": "A 2016 study saw sungems do so, but could not tell who had made the holes: the sungem, another hummingbird or even an insect.",
+      "on": [
+       "wp:Feeding/p2/s5",
+       "wp:Feeding/p2/s6"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "food3",
+      "say": "In a 2014 study of a Cerrado area in Bahia, it visited 9 of the 11 plant species at which hummingbirds were recorded. None of the other hummingbirds living there visited so many.",
+      "on": [
+       "wp:Feeding/p1/s4"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "nesting",
+   "tiles": [
+    {
+     "figs": [
+      {
+       "kicker": "Eggs in a clutch",
+       "stat": {
+        "id": "clutch",
+        "fig": "2",
+        "unit": "eggs",
+        "as": "two white eggs",
+        "on": [
+         "wp:lead/p2/s6"
+        ]
+       }
+      },
+      {
+       "kicker": "Days on the eggs",
+       "stat": {
+        "id": "incub",
+        "fig": "13",
+        "unit": "days",
+        "as": "about 13 days",
+        "on": [
+         "wp:Breeding/p1/s8"
+        ],
+        "q": "about"
+       }
+      },
+      {
+       "kicker": "Chicks can fly at",
+       "stat": {
+        "id": "fledge",
+        "fig": "20–22",
+        "unit": "days",
+        "as": "20 to 22 days",
+        "on": [
+         "wp:lead/p2/s7"
+        ]
+       }
+      }
+     ]
+    },
+    {
+     "line": {
+      "id": "nest1",
+      "say": "Her nest is a small cup of spider web and soft material, with lichen for decoration on the outside. She builds it in the fork of a branch, usually about 1 m up.",
+      "on": [
+       "wp:Breeding/p1/s2",
+       "wp:Breeding/p1/s3",
+       "wp:Breeding/p1/s5"
+      ]
+     },
+     "more": {
+      "id": "eggs1",
+      "say": "Her eggs are elliptical and white, and 11 mm by 8 mm in size. She alone sits on them and brings up the young.",
+      "on": [
+       "wp:Breeding/p1/s6",
+       "wp:Breeding/p1/s2"
+      ]
+     }
+    },
+    {
+     "ruler": {
+      "rows": [
+       {
+        "label": "One nest: how wide",
+        "stat": {
+         "id": "nest-w",
+         "fig": "2.9",
+         "unit": "cm",
+         "as": "2.9 cm",
+         "on": [
+          "wp:Breeding/p1/s4"
+         ]
+        }
+       },
+       {
+        "label": "One nest: how high",
+        "other": true,
+        "stat": {
+         "id": "nest-h",
+         "fig": "1.95",
+         "unit": "cm",
+         "as": "1.95 cm",
+         "on": [
+          "wp:Breeding/p1/s4"
+         ]
+        }
+       }
+      ],
+      "note": "Both figures come from a single nest."
+     }
+    },
+    {
+     "ruler": {
+      "rows": [
+       {
+        "label": "The bird’s weight",
+        "of": "weight"
+       },
+       {
+        "label": "Its eggs",
+        "other": true,
+        "stat": {
+         "id": "eggw",
+         "fig": "0.29",
+         "unit": "g",
+         "as": "0.29 g",
+         "on": [
+          "wp:Breeding/p1/s6"
+         ]
+        }
+       }
+      ]
+     }
+    },
+    {
+     "card": {
+      "id": "card-nest",
+      "card": "nest"
+     },
+     "label": "On the game card, the nest is:"
+    }
+   ]
+  },
+  {
+   "part": "behaviour",
+   "tiles": [
+    {
+     "line": {
+      "id": "beh1",
+      "say": "It is a highly nomadic bird. It moves from area to area as the plants it feeds on come into flower with the seasons.",
+      "on": [
+       "wp:Migration/p1/s1",
+       "wp:lead/p2/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "beh2",
+      "say": "It is reported to defend territories readily, against other sungems and against hummingbird species that rank below it.",
+      "on": [
+       "wp:lead/p2/s8"
+      ]
+     },
+     "more": {
+      "id": "beh2b",
+      "say": "Of the three hummingbird species resident in one Cerrado area, a 2014 study found the sungem the most aggressive. It counted 12 fights between sungems, and 7 attacks on the glittering-bellied emerald, which ranks below it.",
+      "on": [
+       "wp:Agonistic_behavior/p1/s1",
+       "wp:Agonistic_behavior/p1/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "beh3",
+      "say": "On the wing it makes high-pitched sounds, a whole intricate series of them. Its other calls it gives repeatedly.",
+      "on": [
+       "wp:Vocalizations/p1/s1",
+       "wp:Vocalizations/p1/s2"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "range",
+   "map_wikipedia": [
+    {
+     "area": "BR-MA",
+     "kind": "lives",
+     "rule": "part",
+     "word": {
+      "id": "mapw1",
+      "wpw": "wp:Distribution_and_habitat/p1/s1",
+      "from": "southern Maranhão"
+     }
+    },
+    {
+     "area": "BR-SP",
+     "kind": "lives",
+     "rule": "part",
+     "word": {
+      "id": "mapw2",
+      "wpw": "wp:Distribution_and_habitat/p1/s1",
+      "from": "State of São Paulo"
+     }
+    },
+    {
+     "area": "BR-MT",
+     "kind": "lives",
+     "rule": "part",
+     "word": {
+      "id": "mapw3",
+      "wpw": "wp:Distribution_and_habitat/p1/s1",
+      "from": "western Mato Grosso"
+     }
+    },
+    {
+     "area": "BOL",
+     "kind": "lives",
+     "rule": "part",
+     "word": {
+      "id": "mapw4",
+      "wpw": "wp:Distribution_and_habitat/p1/s1",
+      "from": "Bolivia's Santa Cruz department"
+     }
+    },
+    {
+     "area": "BR-AM",
+     "kind": "lives",
+     "rule": "part",
+     "word": {
+      "id": "mapw5",
+      "wpw": "wp:Distribution_and_habitat/p1/s2",
+      "from": "southern Amazonas"
+     }
+    },
+    {
+     "area": "BR-ES",
+     "kind": "lives",
+     "rule": "named",
+     "word": {
+      "id": "mapw6",
+      "wpw": "wp:Distribution_and_habitat/p1/s2",
+      "from": "Espírito Santo"
+     }
+    },
+    {
+     "area": "SUR",
+     "kind": "lives",
+     "rule": "part",
+     "word": {
+      "id": "mapw7",
+      "wpw": "wp:Distribution_and_habitat/p1/s3",
+      "from": "southern Suriname"
+     }
+    },
+    {
+     "area": "BR-AP",
+     "kind": "lives",
+     "rule": "part",
+     "word": {
+      "id": "mapw8",
+      "wpw": "wp:Distribution_and_habitat/p1/s3",
+      "from": "Amapá"
+     }
+    },
+    {
+     "area": "BR-BA",
+     "kind": "lives",
+     "rule": "part",
+     "word": {
+      "id": "mapw9",
+      "wpw": "wp:Feeding/p1/s4",
+      "from": "Bahia"
+     }
+    }
+   ],
+   "which": {
+    "id": "which",
+    "say": "Bolivia, Suriname and every filled state of Brazil but Espírito Santo are filled whole for a part that a sentence names; Espírito Santo is named outright. Brazil as a whole is not filled.",
+    "on": [
+     "wp:Distribution_and_habitat/p1/s1",
+     "wp:Distribution_and_habitat/p1/s2",
+     "wp:Distribution_and_habitat/p1/s3",
+     "wp:Feeding/p1/s4"
+    ]
+   },
+   "map_note": {
+    "text": "Filled only for sentences of Wikipedia’s. Brazil is filled in its parts only: seven of the nine states that sentences name. So of the central Brazil in the first line below, the map shows less land than the line tells of. Each fill is a whole land, though the sentences mostly name a part: the south of Maranhão and of Amazonas, the north of São Paulo state, the west of Mato Grosso, one department of Bolivia, a small area each in Suriname and in Amapá, a study area in Bahia. The other two, Acre (the bird is only reported there) and Rio de Janeiro state (not confirmed), stay plain.",
+    "of": [
+     "mapw1",
+     "mapw2",
+     "mapw3",
+     "mapw4",
+     "mapw5",
+     "mapw6",
+     "mapw7",
+     "mapw8",
+     "mapw9",
+     "rng1",
+     "rng1b",
+     "rng2",
+     "rng3",
+     "rng3b"
+    ]
+   },
+   "tiles": [
+    {
+     "line": {
+      "id": "rng1",
+      "say": "Much of central Brazil is its home. From there its range reaches into Bolivia, into the Santa Cruz department.",
+      "on": [
+       "wp:Distribution_and_habitat/p1/s1"
+      ]
+     },
+     "more": {
+      "id": "rng1b",
+      "say": "Westwards it reaches western Mato Grosso. In the east it lives from the south of Maranhão down to the north of São Paulo state.",
+      "on": [
+       "wp:Distribution_and_habitat/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "rng2",
+      "say": "Lately it has spread into the south of Amazonas and into Espírito Santo, probably because forests were cut down and because it can take to open land made by people.",
+      "on": [
+       "wp:Distribution_and_habitat/p1/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "rng3",
+      "say": "It is found in two more small areas as well: one in southern Suriname, the other in Amapá, a state in the north of Brazil.",
+      "on": [
+       "wp:Distribution_and_habitat/p1/s3"
+      ]
+     },
+     "more": {
+      "id": "rng3b",
+      "say": "It has been reported from Acre too, in the far west of Brazil, outside its normal range. Whether it also lives in Rio de Janeiro state is not confirmed yet.",
+      "on": [
+       "wp:Distribution_and_habitat/p1/s3",
+       "wp:Distribution_and_habitat/p1/s4"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "conservation",
+   "tiles": [
+    {
+     "status": {
+      "id": "status",
+      "wd": "P141"
+     }
+    },
+    {
+     "line": {
+      "id": "con1",
+      "say": "How many there are, no one knows; the number is believed to be going up.",
+      "on": [
+       "wp:Status/p1/s6"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "con2",
+      "say": "The international bird trade once wanted this species very much. Since the close of the 1970s that trade has been restricted.",
+      "on": [
+       "wp:Status/p1/s2"
+      ]
+     },
+     "more": {
+      "id": "con2b",
+      "say": "CITES, a convention on the international trade in endangered wild animals and plants, has it in Appendix II, like every hummingbird species.",
+      "on": [
+       "wp:Status/p1/s3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "con3",
+      "say": "A 2019 study of 103 bird species of the Brazilian Cerrado found that the sungem can adapt, and that the changes in climate and in the use of land projected for 2050 trouble it comparatively little.",
+      "on": [
+       "wp:Status/p2/s1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "fun",
+   "facts": [
+    {
+     "head": {
+      "id": "ff1",
+      "say": "The male that was drawn in 1820, when the species got its name, is still kept in Leiden: the Naturalis Biodiversity Center has it in its collection.",
+      "on": [
+       "wp:Taxonomy_and_systematics/p1/s1",
+       "wp:Taxonomy_and_systematics/p1/s2",
+       "wp:Taxonomy_and_systematics/p1/s9"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff2",
+      "say": "The tip of its bill is flattened from side to side, a form that has been called a “stiletto-shape”. It is probably an adaptation to robbing nectar by piercing flowers.",
+      "on": [
+       "wp:Feeding/p2/s2",
+       "wp:Feeding/p2/s3",
+       "wp:Feeding/p2/s4"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff3",
+      "say": "In one case, no more than two hours passed between the first egg and the second.",
+      "on": [
+       "wp:Breeding/p1/s7"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "names",
+   "tiles": [
+    {
+     "line": {
+      "id": "nam1",
+      "say": "Coenraad Jacob Temminck, a zoologist from the Netherlands, named it Trochilus bilophus in 1820.",
+      "on": [
+       "wp:Taxonomy_and_systematics/p1/s1"
+      ]
+     },
+     "more": {
+      "id": "nam1b",
+      "say": "At first there was only a picture, of a male that Maximilian of Wied-Neuwied, a German prince and naturalist, had collected in Brazil in 1816.",
+      "on": [
+       "wp:Taxonomy_and_systematics/p1/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam3",
+      "say": "In 1821 Wied-Neuwied described the bird himself and called it cornutus. Temminck’s name is a year older, so it comes first.",
+      "on": [
+       "wp:Taxonomy_and_systematics/p1/s4"
+      ]
+     },
+     "more": {
+      "id": "nam3b",
+      "say": "In 1921 a French naturalist wrongly took Temminck’s picture to date from 1824, and so held cornutus to be the valid name. Most later works of the twentieth century followed him. In 1999 someone pointed the mistake out.",
+      "on": [
+       "wp:Taxonomy_and_systematics/p1/s7",
+       "wp:Taxonomy_and_systematics/p1/s8"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam2",
+      "say": "It is the only member of its genus, Heliactin: a name made of the Greek words for sun and sunbeam. Bilophus joins the Latin for two with the Greek for crest.",
+      "on": [
+       "wp:Taxonomy_and_systematics/p1/s6",
+       "wp:Taxonomy_and_systematics/p2/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam4",
+      "say": "The International Ornithologists’ Union has made “horned sungem” the official common name in English. The bird is also known as plain “sungem”.",
+      "on": [
+       "wp:Taxonomy_and_systematics/p2/s3",
+       "wp:Taxonomy_and_systematics/p2/s4"
+      ]
+     }
+    }
+   ]
+  }
+ ],
+ "candidates": [
+  {
+   "say": "Its whole range is estimated at 6,490,000 square kilometres.",
+   "on": [
+    "wp:Distribution_and_habitat/p1/s5"
+   ],
+   "why": "the pinned sentence, as the build reads it, writes the unit as plain km (the raised 2 of the article is lost), so the figure cannot stand with its unit, and a line would say more than the sentence as read"
+  },
+  {
+   "say": "Its homes run from half-open to open: grasslands, savannas such as the Caatinga and the Cerrado, forests both dry and moist, and cultivated land.",
+   "on": [
+    "wp:Distribution_and_habitat/p2/s1"
+   ],
+   "why": "a list of habitats; the first line of Habitat says the open country and the gardens, and the page is at sixty statements"
+  },
+  {
+   "say": "In central-east Brazil the populations migrate; elsewhere the bird seems to stay put more, though how it moves in the south of Brazil is little known.",
+   "on": [
+    "wp:Migration/p1/s2",
+    "wp:Migration/p1/s3"
+   ],
+   "why": "left out for length; the line on its wandering says that it follows the flowers"
+  },
+  {
+   "say": "It is one of the few hummingbirds whose range has grown lately.",
+   "on": [
+    "wp:Status/p1/s5"
+   ],
+   "why": "the Range tells of the spread into two more states; cut for length"
+  },
+  {
+   "say": "Just after hatching, the chicks are black and naked.",
+   "on": [
+    "wp:Breeding/p1/s9"
+   ],
+   "why": "left out for length; Nesting keeps the figures, the nest and the eggs"
+  },
+  {
+   "say": "Young birds look like females.",
+   "on": [
+    "wp:Description/p2/s9"
+   ],
+   "why": "left out for length: the lead tells the two sexes apart, and the page is at sixty statements"
+  },
+  {
+   "say": "The neck is white at its sides, which looks like half a collar.",
+   "on": [
+    "wp:Description/p1/s3"
+   ],
+   "why": "left out for length; the line on the look keeps the colours and the tail"
+  },
+  {
+   "say": "Where it lives, people are unlikely to take it for any other species.",
+   "on": [
+    "wp:Description/p3/s1"
+   ],
+   "why": "Size and look has its four tiles"
+  },
+  {
+   "say": "The swallow-tailed hummingbird, a larger bird, ranks above it where the two meet.",
+   "on": [
+    "wp:Agonistic_behavior/p1/s3"
+   ],
+   "why": "Behaviour has its four tiles; the fights of the 2014 study stand there"
+  },
+  {
+   "say": "A 2012 study watched one nest that was used a second time within one season.",
+   "on": [
+    "wp:Breeding/p1/s10"
+   ],
+   "why": "three fun facts are the most a page holds, and this is one nest of one study"
+  },
+  {
+   "say": "It mostly breeds between June and October, in some cases from April on.",
+   "on": [
+    "wp:Breeding/p1/s1"
+   ],
+   "why": "Nesting has its four tiles: the figures, the nest, the measured nest, the eggs"
+  },
+  {
+   "say": "The birds can breed from year two of their lives; a generation is reckoned at 4.2 years on average.",
+   "on": [
+    "wp:Breeding/p1/s11"
+   ],
+   "why": "a generation’s length is hard to say to a child of ten in a line"
+  },
+  {
+   "say": "A feather mite is known to live on it as a parasite.",
+   "on": [
+    "wp:Parasites/p1/s1"
+   ],
+   "why": "not worth a child’s while; the article says no more of it than the mite’s name"
+  },
+  {
+   "say": "Of the 103 birds of the 2019 study, the sungem and the frilled coquette had the highest estimated ability to reach new areas.",
+   "on": [
+    "wp:Status/p2/s3"
+   ],
+   "why": "the study has its line under Conservation; a second line on its method would crowd the part"
+  },
+  {
+   "say": "It lives in several protected areas, among them two national parks of Brazil and one of Bolivia.",
+   "on": [
+    "wp:Status/p1/s4"
+   ],
+   "why": "left out for length; the parks are no areas of the map’s set and fill nothing"
+  },
+  {
+   "say": "The IUCN counts it as uncommon; some other sources call it locally common or common.",
+   "on": [
+    "wp:Distribution_and_habitat/p1/s6"
+   ],
+   "why": "sources disagree on how common it is and the sentence does not settle it; the page says only that the count is unknown and believed to be rising"
+  },
+  {
+   "say": "In the Bahia study, three of the plants it visited were visited by no other hummingbird species.",
+   "on": [
+    "wp:Feeding/p1/s5"
+   ],
+   "why": "left out for length; the line on the study keeps the count of plants"
+  },
+  {
+   "say": "Its subfamily, called the mangoes, holds 12 genera with 27 species.",
+   "on": [
+    "wp:Taxonomy_and_systematics/p3/s1",
+    "wp:Taxonomy_and_systematics/p3/s2"
+   ],
+   "why": "said of the subfamily, not of this bird"
+  }
+ ],
+ "not_found": [
+  {
+   "id": "nf-span",
+   "what": "wingspan",
+   "none": "a wingspan.",
+   "looked": "Wikipedia, “Horned sungem”, the revision of 5 July 2026: nothing in the article gives one. Wikidata, item Q774363, as it stood on 1 December 2026: no wingspan."
+  }
+ ],
+ "doubts": [
+  "The name: the card and the article agree (Horned Sungem); the article adds the short name “sungem”, told under Its names.",
+  "“Horns” and “beard” are the article’s own words for the male’s tufts and throat feathers, set there in quotation marks; the page keeps the marks.",
+  "The colours of the horns: the opening has them red, golden and green, and shiny; the account of the look gives each feather three colours from base to tip. Both are shown, each with its sentence.",
+  "The eggs’ size and weight: one sentence gives 11 by 8 mm and 0.29 g for the eggs without saying “each”. The page says both of the eggs, as the sentence does (the row of the ruler is named “Its eggs”). The ruler of the bird’s weight against its eggs’ stood under Size and look at first; in round 601 a second reader doubted that title over an egg’s weight, and the ruler now stands under Nesting.",
+  "The young’s first flight: the opening says they can fly at 20 to 22 days of age, the part on breeding that they fledge that many days after hatching. The same span; the figure cites the opening.",
+  "The height of the nest above the ground carries two hedges in its sentence (usually, and approximately); it is said in a line, not as a figure. The measures of the nest are of one nest only, as the note under the ruler says.",
+  "The range’s size: the article gives 6,490,000 square kilometres; the pinned sentence as the build cuts it has lost the raised 2 and reads “km”. Not shown (see the candidates).",
+  "Wikidata’s “litter size” of 2 and its 13 days on the eggs cite a handbook of the world’s birds that this site links and never copies, and are not shown; the article’s own figures are, and they agree. Wikidata’s range map image has no source and is a file of someone else’s: not used.",
+  "How common: one sentence sets the IUCN’s “uncommon” against other sources’ “locally common” and “common”. Not shown; it is named in status_read because it names the IUCN.",
+  "The scientific name: the article says that some ornithologists went on using cornutus after 1999, holding the older name for forgotten. The page tells the mix-up and which name is the older, and does not say which is used today beyond the page’s own heading, which is the card’s.",
+  "The map rests on sentences alone. Brazil is filled in its parts only, by the ruling of 6 Dec 2026 on parts and whole lands (the batch’s rule: where a sentence names parts that the set has, fill the parts and not the whole land): seven states. Two rulings meet on Brazil: “central Brazil” is a part the set lacks, which alone would fill the land whole (7 Dec 2026), and the same sentence and two more name states the set has. The narrower holds: the states. So the heart of the range (the states between the ones named, which no sentence names) stays plain, and the line under the map says that the map shows less land than the first line of the Range. If the states are not held, the other reading is Brazil whole for its centre.",
+  "The three states of the sentence on the main range (Maranhão, São Paulo, Mato Grosso) are named both as parts (the south, the north, the west of them) and as the limits of the range. The clause said is “part”, since the sentence has the bird in that part of each; as ends, Maranhão and São Paulo would touch no other fill. Another page of this half (the plovercrest) took São Paulo state the same way.",
+  "Bolivia: filled whole by the clause “part” for its Santa Cruz department, which the set does not have; the opening names parts of Bolivia too. Suriname and Amapá: filled whole by the clause “part”, each for a small area; the sentence does not call these areas isolated or cut off, and the opening names parts of Suriname as a place of the bird, so they are drawn (every named land is drawn). The leave of 7 Dec 2026 to keep a land plain where the part is small was not used, so that the three lands are treated alike; the line under the map says which part is named.",
+  "Amazonas (its south, clause “part”) and Espírito Santo (clause “named”) are filled as “lives” for the sentence that has the bird newly spread into them.",
+  "Bahia: filled by the clause “part” for the sentence on the 2014 study, which has the sungem among the hummingbirds living in a Cerrado area of that state. The sentence is about feeding, not about the range; the second reader of round 601 held the fill.",
+  "Not filled, each with its reason. Acre: the bird is only reported there, outside its normal range (a hedge). Rio de Janeiro state: a presence that is called possible and unconfirmed (a hedge). Brazil as a land: filled in its parts only. No areas of the set: central Brazil, central-east and southern Brazil, the Cerrado, the Caatinga, Campos Gerais (where the first specimen was collected; a sentence about a specimen), and the three national parks of the sentence on protected areas, which names Brazil and Bolivia only as the parks’ lands.",
+  "Lands the set has twice, whole and as a main part: none here. Brazil, Bolivia and Suriname stand in the set once each, so the ruling on such lands of the Americas decides nothing on this map.",
+  "The kind of every fill is “lives”, not “all year”: the article calls the bird highly nomadic and its central-east populations migratory.",
+  "Food pictures: one, a beetle under the article’s word “insects”, a pair that a reader of pictures has already held as a stand-in; the line under it says so. The build holds no picture of nectar, the main food, which is said in a line.",
+  "The card of this bird is of the hummingbirds’ kind: its nest reads “none”, and the page shows that as the card’s, beside the article’s small cup.",
+  "The status is of the Red List’s edition 2021.3, as Wikidata holds it; the article states the same status in two sentences and names no year. The sentence on CITES names a treaty’s appendix, not a Red List status; it is told in a line of Conservation.",
+  "Wikipedia’s own words: the page may show 80. It shows eleven figures as written, nine names in the map’s legend and one word under a food picture. No block.",
+  "The calls: the article writes three of them out, each inside quotation marks, as other works’ words (the sentence has two footnotes). A block showed the sentence with the three until the second reading of the half; the builder took it out, so that no word an article quotes is shown as Wikipedia’s own, and a line now says that the calls are given repeatedly."
+ ],
+ "status_read": [
+  {
+   "on": "wp:lead/p2/s9",
+   "why": "the same status as Wikidata’s (least concern); the sentence names no year"
+  },
+  {
+   "on": "wp:Status/p1/s1",
+   "why": "the same status as Wikidata’s (least concern); the sentence names no year"
+  },
+  {
+   "on": "wp:Distribution_and_habitat/p1/s6",
+   "why": "names the IUCN for how common the bird is, not for a status; no status and no year"
+  },
+  {
+   "on": "wp:Status/p1/s3",
+   "why": "a treaty’s appendix on trade, whose name holds a status word; not a Red List status"
+  }
+ ]
+}

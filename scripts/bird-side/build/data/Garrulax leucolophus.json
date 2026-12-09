@@ -1,0 +1,230 @@
+{
+ "schema": "bird-side/1",
+ "scientific": "Garrulax leucolophus",
+ "common": "White-Crested Laughingthrush",
+ "card": {
+  "id": 442,
+  "common": "White-Crested Laughingthrush",
+  "set": "asia",
+  "points": 6.0,
+  "wingspan_cm": 35,
+  "egg_limit": 4.0,
+  "nest": "bowl",
+  "habitats": [
+   "forest"
+  ],
+  "food": {
+   "invertebrate": 1,
+   "seed": 1,
+   "fruit": 1
+  },
+  "food_or": false,
+  "food_alt": false,
+  "continents": [
+   "Asia"
+  ],
+  "fact_line": "These social birds can make loud outbursts that sound something like laughter.",
+  "power": "Tuck 1 [card] from your hand behind this bird. If you do, gain 1 [invertebrate], [seed], or [fruit] from the birdfeeder.",
+  "color": "brown",
+  "predator": false,
+  "from": "the site’s repository (github.com/navarog/wingsearch), src/assets/data/master.json at commit a9ccdc7 of its master branch (4 Dec 2026, 18:32 UTC)"
+ },
+ "names": [],
+ "headings": [
+  {
+   "id": "s",
+   "volume": "gould1831-gould1831",
+   "leaf": 89,
+   "page": "unnumbered page",
+   "lines": [
+    [
+     89,
+     1
+    ],
+    [
+     89,
+     1
+    ]
+   ],
+   "parts": [
+    {
+     "leaf": 89,
+     "page": "unnumbered page",
+     "text_layer": "CINCLOSOMA LEUCOLOPHUM.",
+     "text": "CINCLOSOMA LEUCOLOPHUM.",
+     "differences": []
+    }
+   ],
+   "level": "species",
+   "speaks_of": "Cinclosoma leucolophum, the name the book of 1831 gives the card's bird, the White-crested Laughingthrush",
+   "scan": "https://archive.org/details/centurybirdsfro00Goul/page/n88/mode/1up",
+   "page_from": "read on the picture",
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  }
+ ],
+ "items": [
+  {
+   "id": "voice1",
+   "kind": "quotation",
+   "volume": "gould1831-gould1831",
+   "leaf": 89,
+   "page": "unnumbered page",
+   "lines": [
+    [
+     89,
+     5
+    ],
+    [
+     89,
+     7
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 89,
+     "page": "unnumbered page",
+     "text_layer": "General Hardwicke informs us that it is known in India by the name of Rawil-Khuy, or Rawil Kuhy;— by the English residents it is called the Laughing Crow, from the circumstance of these birds assembling in numbers of twenty to fifty, and making a noise closely resembling many persons laughing together.",
+     "text": "General Hardwicke informs us that it is known in India by the name of Rawil-Khuy, or Rawil Kuhy;— by the English residents it is called the Laughing Crow, from the circumstance of these birds assembling in numbers of twenty to fifty, and making a noise closely resembling many persons laughing together.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/centurybirdsfro00Goul/page/n88/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/centurybirdsfro00Goul/page/n88/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "food1",
+   "kind": "quotation",
+   "volume": "gould1831-gould1831",
+   "leaf": 89,
+   "page": "unnumbered page",
+   "lines": [
+    [
+     89,
+     7
+    ],
+    [
+     89,
+     8
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 89,
+     "page": "unnumbered page",
+     "text_layer": "It is common in the forests between Hurdwar and Sireenagur, and feeds on the fruits there met with.",
+     "text": "It is common in the forests between Hurdwar and Sireenagur, and feeds on the fruits there met with.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/centurybirdsfro00Goul/page/n88/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/centurybirdsfro00Goul/page/n88/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "number1",
+   "kind": "number",
+   "volume": "gould1831-gould1831",
+   "leaf": 89,
+   "page": "unnumbered page",
+   "lines": [
+    [
+     89,
+     16
+    ],
+    [
+     89,
+     16
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 89,
+     "page": "unnumbered page",
+     "text_layer": "Total length, 11 inches",
+     "text": "Total length, 11 inches",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/centurybirdsfro00Goul/page/n88/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/centurybirdsfro00Goul/page/n88/mode/1up"
+   ],
+   "label": "Total length",
+   "value": "11",
+   "unit": "inches",
+   "conversion": {
+    "unit": "cm",
+    "factor": 2.54,
+    "decimals": 1,
+    "value": "27.9",
+    "how": "1 inch = 2.54 cm"
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  }
+ ],
+ "page": {
+  "new_layout": {
+   "all": {
+    "items": [
+     "voice1",
+     "food1",
+     "number1"
+    ]
+   }
+  }
+ },
+ "left_out": [],
+ "dropped": [
+  {
+   "item": "size1",
+   "leaf": 89,
+   "parts": [
+    [
+     "Total length, 11",
+     "tail, 7+."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  }
+ ],
+ "uses": [
+  "voice1",
+  "food1",
+  "number1"
+ ]
+}

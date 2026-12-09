@@ -1,0 +1,40 @@
+{
+ "about": "answers of the second reading, one per part (item id, then the number of the part), each with the words that were given",
+ "entries": {
+  "s-1": {
+   "same": true,
+   "note": "COUES and the vernacular names are printed in capitals and small capitals (type style); their large initials agree with the capitals of the words. The stress mark in caroli'nus is printed as a slanted prime-like stroke after the i; the words give it as a straight apostrophe in the same place (not counted as a difference).",
+   "words": "S. caroli'nus. (Lat. Carolinus, of or pertaining to Carolus, Charles (whether King Charles II. of England or IX. of France), referring to the present N. or S. Carolina, name of which is found in French as early as 1564; see Coues, Check List, 2d ed. 1882, p. 25.) Rusty Grackle. Thrush Blackbird."
+  },
+  "size1-1": {
+   "same": true,
+   "words": "Length 9.00–9.50; extent 14.00–15.00; wing under 5.00; tail 4.00 or less; bill 0.80, only about 0.35 deep at base; tarsus 1.20; middle toe and claw less."
+  },
+  "habits1-1": {
+   "same": true,
+   "words": "As usually found in flocks in the U. S., in fall, winter, and early spring, young and old of both sexes are very rusty, with light line over eye."
+  },
+  "range2-1": {
+   "same": true,
+   "note": "'Ne-/braska' is divided at a line end.",
+   "words": "E. N. Am., N. to Labrador and the Hudson Bay region, thence N. W. to Alaska and Behring Sea; in the U. S. extending W. regularly to the Dakotas, Nebraska, Indian Territory, and Texas, sparingly to the Rocky Mts., in these regions meeting and mixing in the fall with the next species; accidental in Greenland and Lower California."
+  },
+  "nest1-1": {
+   "same": true,
+   "words": "Migratory, abundant; in winter, more or less dispersed in the U. S.; in summer, breeding from N. New England, New York, and Michigan northward, in loose colonies, in swampy tangle."
+  },
+  "size2-1": {
+   "same": true,
+   "note": "Not read for certain: the mark after 'low trees' is small and its tail is weak; it looks like a comma with a very short tail and could be taken for a full stop (a small-letter 'of' follows it). 'out-/side' is divided at a line end.",
+   "words": "Nest in bushes and low trees, of sticks and grasses mixed with moss and mud, lined with fine grasses and rootlets; it is a firm, durable structure, quite bulky, 7 inches or more across outside, and 5 deep, with a cavity about 3.50 × 2.50."
+  },
+  "nest2-1": {
+   "same": true,
+   "words": "Eggs 4–5, usually 4, from 1.05 × 0.80 down to 0.90 × 0.70, dull greenish, bluish, or grayish white, flecked and mottled with dark browns, but with little or no line-tracery, and thus resembling those of the Yellow-headed rather than of the Red-winged or Crow Blackbird."
+  },
+  "nest3-1": {
+   "same": true,
+   "words": "Incubation is said to last 14 days, and the young to leave the nest in 16 days; the nestling plumage is gray."
+  }
+ }
+}

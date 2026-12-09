@@ -1,0 +1,814 @@
+{
+ "bird": "Psilopogon haemacephalus",
+ "slug": "coppersmith-barbet",
+ "name": "Coppersmith Barbet",
+ "sources": {
+  "wikipedia": "Coppersmith_barbet",
+  "wikidata": "Q27074872"
+ },
+ "why": [
+  "The article’s opening says what the bird is known for: a call as even as a metronome that sounds like a smith hammering copper; the 1880 book hears a hollow copper vessel being struck. So the lead is the call, with the article’s own rendering of it in a marked block and, on a ruler, how many notes one run of calling can reach; the page has no picture, because the packet names no figure of the book.",
+  "The book is one of the birds of Sri Lanka and tells the bird’s places there and beyond in the names of 1880. The page gives its measures in its own inches, shows its clutch and its breeding months beside the article’s, and fills the map from the book alone: Sri Lanka and India. The two heights the article gives stand on one ruler."
+ ],
+ "parts": [
+  {
+   "part": "lead",
+   "title": "The coppersmith’s call",
+   "tiles": [
+    {
+     "line": {
+      "id": "lead1",
+      "say": "It is known for its call: steady as a metronome, and much like the sound of a coppersmith’s hammer striking metal.",
+      "on": [
+       "wp:lead/p1/s1"
+      ]
+     },
+     "more": {
+      "id": "lead1b",
+      "say": "An 1880 book says the call is slowly repeated and sounds like the striking of a hollow copper vessel.",
+      "on": [
+       "voice5"
+      ]
+     },
+     "big": true
+    },
+    {
+     "wp": {
+      "id": "call",
+      "wpq": "wp:Vocalisation/p1/s1",
+      "from": "a loud rather metallic",
+      "to": "being beaten"
+     },
+     "lead_in": "Its call, in Wikipedia’s words"
+    },
+    {
+     "ruler": {
+      "rows": [
+       {
+        "label": "Notes it can go on for",
+        "stat": {
+         "id": "notes",
+         "fig": "204",
+         "unit": "notes",
+         "as": "as many as 204 notes",
+         "on": [
+          "wp:Vocalisation/p1/s2"
+         ],
+         "q": "up to"
+        }
+       }
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "lead2",
+      "say": "The bill stays shut during every call. Bare skin, a patch on each side of the throat, swells and goes flat again at each tuk, the way a rubber bulb does; the bird bobs its head as well.",
+      "on": [
+       "wp:Vocalisation/p2/s1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "size",
+   "title": "Size and look",
+   "tiles": [
+    {
+     "figs": [
+      {
+       "kicker": "How long",
+       "stat": {
+        "id": "len",
+        "fig": "15–17",
+        "unit": "cm",
+        "as": "15–17 cm",
+        "on": [
+         "wp:Description/p1/s4"
+        ]
+       }
+      },
+      {
+       "kicker": "How heavy",
+       "stat": {
+        "id": "weight",
+        "fig": "30–52.6",
+        "unit": "g",
+        "as": "30–52.6 g",
+        "on": [
+         "wp:Description/p1/s4"
+        ]
+       }
+      }
+     ]
+    },
+    {
+     "line": {
+      "id": "look1",
+      "say": "A green bird with a red head; its cheeks and its throat are yellow, and its underside is streaked with grey and black.",
+      "on": [
+       "wp:Description/p1/s1",
+       "wp:Description/p1/s2"
+      ]
+     },
+     "more": {
+      "id": "look2",
+      "say": "In the nesting season its feathers get worn, and that can make the upper back look bluish.",
+      "on": [
+       "wp:Description/p1/s3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "size-book",
+      "say": "An 1880 book on the birds of Sri Lanka gives these measures of the grown male and female:",
+      "on": [
+       "size10"
+      ]
+     },
+     "more": {
+      "id": "size-book-q",
+      "quote": "size10",
+      "from": "Length 6·0",
+      "to": "bill to gape 0·9 to 0·97"
+     }
+    }
+   ]
+  },
+  {
+   "part": "habitat",
+   "tiles": [
+    {
+     "line": {
+      "id": "hab1",
+      "say": "Wherever it lives it is found in gardens, in groves and in thin woodland. Places with dead wood that it can dig nests into are important to it.",
+      "on": [
+       "wp:Distribution_and_habitat/p1/s1",
+       "wp:Distribution_and_habitat/p1/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "hab2",
+      "say": "In Sri Lanka, an 1880 book found it in the hills in scanty jungle and in wooded ravines and hollows; in the low country also in woods and groves, in the gardens of local people and in the grounds round the bungalows of Europeans.",
+      "on": [
+       "habitat5"
+      ]
+     }
+    },
+    {
+     "ruler": {
+      "rows": [
+       {
+        "label": "Palni Hills: found below",
+        "stat": {
+         "id": "h-palni",
+         "fig": "1,200",
+         "unit": "m",
+         "as": "1,200 m",
+         "on": [
+          "wp:Distribution_and_habitat/p2/s1"
+         ]
+        }
+       },
+       {
+        "label": "Outer Himalayas’ valleys, northern India",
+        "other": true,
+        "stat": {
+         "id": "h-him",
+         "fig": "910",
+         "unit": "m",
+         "as": "up to 910 m",
+         "on": [
+          "wp:Distribution_and_habitat/p2/s2"
+         ],
+         "q": "up to"
+        }
+       }
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "food",
+   "tiles": [
+    {
+     "tiles": [
+      {
+       "icon": "delapouite/raspberry",
+       "word": {
+        "id": "eat1",
+        "wpw": "wp:Diet/p1/s1",
+        "from": "berries"
+       }
+      },
+      {
+       "icon": "delapouite/flying-beetle",
+       "word": {
+        "id": "eat2",
+        "wpw": "wp:lead/p1/s4",
+        "from": "insects"
+       }
+      }
+     ],
+     "tiles_note": "The words under the pictures are Wikipedia’s. A beetle stands for “insects”."
+    },
+    {
+     "line": {
+      "id": "food1",
+      "say": "It eats fruit above all. It likes best the figs of the banyan, the peepul and other wild fig trees, and drupes and berries of various kinds.",
+      "on": [
+       "wp:lead/p1/s4",
+       "wp:Diet/p1/s1"
+      ]
+     },
+     "more": {
+      "id": "food1b",
+      "say": "Now and then it eats an insect, which it catches in sallies into the air; winged termites above all have been seen eaten. Flower petals are food for it too.",
+      "on": [
+       "wp:Diet/p1/s1",
+       "wp:lead/p1/s4",
+       "wp:Diet/p1/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "food-book",
+      "say": "An 1880 book calls it an inveterate fruit-eater. It says the birds gather in large flocks, in company with pigeons, at the fruit of banyan, bo and palu trees, and are quickly back at the feast after a fright.",
+      "on": [
+       "food1",
+       "food3"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "nesting",
+   "tiles": [
+    {
+     "figs": [
+      {
+       "kicker": "Eggs in a clutch",
+       "stat": {
+        "id": "clutch",
+        "fig": "3–4",
+        "unit": "eggs",
+        "as": "three or four eggs",
+        "on": [
+         "wp:Breeding/p2/s5"
+        ]
+       },
+       "also": {
+        "label": "An 1880 book says:",
+        "stat": {
+         "id": "clutch-book",
+         "word": "size9",
+         "from": "usually three in number",
+         "to": "usually three in number"
+        }
+       }
+      },
+      {
+       "kicker": "Time on the eggs, estimated",
+       "stat": {
+        "id": "incub",
+        "fig": "2",
+        "unit": "weeks",
+        "as": "about two weeks",
+        "on": [
+         "wp:Breeding/p2/s7"
+        ],
+        "q": "about"
+       }
+      }
+     ]
+    },
+    {
+     "line": {
+      "id": "nest1",
+      "say": "Male and female both dig the nest: a hole in the lower side of a thin branch that lies level.",
+      "on": [
+       "wp:Breeding/p2/s3",
+       "wp:lead/p1/s3"
+      ]
+     },
+     "more": {
+      "id": "nest1b",
+      "say": "An 1880 book has it generally nesting in small decayed branches, which it bores on the lower side when they happen to slant.",
+      "on": [
+       "nest3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "eggs1",
+      "say": "Both parents sit on the eggs. Often a pair raises two broods, one soon after the other.",
+      "on": [
+       "wp:Breeding/p2/s6",
+       "wp:Breeding/p2/s8"
+      ]
+     },
+     "more": {
+      "id": "eggs-book",
+      "say": "An 1880 book calls the eggs long in shape and pure white, and gives their average size, after Hume, as 0·99 by 0·69 inch.",
+      "on": [
+       "size9"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "months",
+      "say": "Breeding goes on for much of the year, and the months differ from place to place. The season falls mainly in these months: February to April for India, December to September for Sri Lanka.",
+      "on": [
+       "wp:Breeding/p2/s1",
+       "wp:Breeding/p2/s2"
+      ]
+     },
+     "more": {
+      "id": "months-book",
+      "say": "An 1880 book on the birds of Sri Lanka has it breeding from January until June; its writer imagines April to be the month in which most young are reared.",
+      "on": [
+       "range9"
+      ]
+     }
+    },
+    {
+     "card": {
+      "id": "card-nest",
+      "card": "nest"
+     },
+     "label": "On the game card, the nest is:"
+    }
+   ]
+  },
+  {
+   "part": "behaviour",
+   "title": "Behaviour and voice",
+   "tiles": [
+    {
+     "line": {
+      "id": "call1",
+      "say": "A bird calls on and on, for long periods, always the same. It begins with a soft tuk and works up to an even loudness and pace: 108 to 121 a minute.",
+      "on": [
+       "wp:Vocalisation/p1/s2"
+      ]
+     },
+     "more": {
+      "id": "call2",
+      "say": "Through the winter the birds stay silent.",
+      "on": [
+       "wp:Vocalisation/p1/s3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "beh-book",
+      "say": "An 1880 book tells it this way: a disturbed bird flies off a short distance and sits on the top of a nearby tree, twisting its head about and “looking intensely stupid”, until it suddenly remembers that its mate must be somewhere near. Then it starts its call.",
+      "on": [
+       "voice2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "soc1",
+      "say": "It lives alone or in small groups. Now and then bigger parties have been seen in Ficus trees loaded with fruit.",
+      "on": [
+       "wp:Behaviour_and_ecology/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "court",
+      "say": "Courting birds sing, puff out the throat, bob the head and flick the tail; there is ritual feeding too, and the birds preen each other.",
+      "on": [
+       "wp:Breeding/p1/s1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "range",
+   "map": {
+    "fills": [
+     {
+      "area": "LKA",
+      "kind": "lives",
+      "word": {
+       "id": "map1",
+       "word": "range10",
+       "from": "diffused throughout all the dry region of Ceylon",
+       "to": "diffused throughout all the dry region of Ceylon"
+      }
+     },
+     {
+      "area": "IND",
+      "kind": "lives",
+      "word": {
+       "id": "map2",
+       "word": "range8",
+       "from": "In Central India and Bengal",
+       "to": "widely distributed"
+      }
+     }
+    ],
+    "not_drawn": [
+     {
+      "word": {
+       "id": "nd1",
+       "word": "range8",
+       "from": "not as far as Sindh",
+       "to": "the Punjab or the Himalayas"
+      },
+      "why": "the book says the bird does not reach the first and is not found in the other two"
+     },
+     {
+      "word": {
+       "id": "nd2",
+       "word": "range11",
+       "from": "common throughout Pegu",
+       "to": "in the Irrawaddy delta"
+      },
+      "why": "a place given on two observers’ word and a river’s delta; the passage names no land for them"
+     },
+     {
+      "word": {
+       "id": "nd3",
+       "word": "range12",
+       "from": "In Tenasserim it is recorded as common",
+       "to": "In Tenasserim it is recorded as common"
+      },
+      "why": "a province, as the passage itself calls it"
+     },
+     {
+      "word": {
+       "id": "nd4",
+       "word": "range12",
+       "from": "Mr. Davison procured it at Acheen",
+       "to": "Mr. Davison procured it at Acheen"
+      },
+      "why": "the book says only that one collector procured it there"
+     }
+    ]
+   },
+   "which": {
+    "id": "which",
+    "say": "Sri Lanka is filled whole, though the book gives the bird only the dry region of the island. India is filled whole, though the book names its centre and Bengal, and says the bird is not found in the Punjab or the Himalayas. Pegu, the Irrawaddy delta, Tenasserim and Acheen, which the book also names, are not drawn for its words.",
+    "on": [
+     "range10",
+     "range8",
+     "range11",
+     "range12"
+    ]
+   },
+   "map_note": {
+    "text": "The map is filled from a book of 1880 alone: Sri Lanka and India. India is filled whole, though the book says the bird is not found in the Punjab or the Himalayas. The Indian subcontinent and Southeast Asia, named as regions in the first line below, are not filled as regions: of their lands the map fills only the two that the book names, so it shows less than that line says. Pegu, Tenasserim and Acheen, which the book also names, are not drawn; nor is Sindh, which the book says the bird does not reach. The Philippines, named under “Its names” as the land of a barbet that was given a scientific name, are not filled.",
+    "of": [
+     "map1",
+     "map2",
+     "nd1",
+     "nd2",
+     "nd3",
+     "nd4",
+     "rng1",
+     "rng-book",
+     "rng-book-b",
+     "nam4"
+    ]
+   },
+   "tiles": [
+    {
+     "line": {
+      "id": "rng1",
+      "say": "Home, for this resident bird, is the Indian subcontinent together with parts of Southeast Asia.",
+      "on": [
+       "wp:lead/p1/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "rng-lk",
+      "say": "An 1880 book on the birds of Sri Lanka finds it throughout the island’s dry region: from a few miles west of Tangalla in the south, round the east side, to the extreme north.",
+      "on": [
+       "range10"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "rng-book",
+      "say": "Beyond Sri Lanka, the same book gives it a wide range: widely spread in Central India and Bengal, reaching west into the Guzerat district, and common in Pegu and Tenasserim. It adds that the bird does not get as far as Sindh, and is not found in the Punjab or the Himalayas.",
+      "on": [
+       "range7",
+       "range8",
+       "range11",
+       "range12"
+      ]
+     },
+     "more": {
+      "id": "rng-book-b",
+      "say": "Wikipedia, though, has it in the north of India in valleys among the outer Himalayas, and rare in the states of north-western India and in Assam’s wet forests.",
+      "on": [
+       "wp:Distribution_and_habitat/p2/s2",
+       "wp:Distribution_and_habitat/p2/s3",
+       "range8"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "conservation",
+   "tiles": [
+    {
+     "status": {
+      "id": "status",
+      "wd": "P141"
+     }
+    },
+    {
+     "line": {
+      "id": "con1",
+      "say": "In towns there are records of birds colliding with structures, white walls among them. Poisoning by pesticides has been noted as well.",
+      "on": [
+       "wp:Mortality_factors/p1/s2",
+       "wp:Mortality_factors/p1/s3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "con2",
+      "say": "Grown birds are sometimes caught by predators.",
+      "on": [
+       "wp:Mortality_factors/p1/s1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "fun",
+   "facts": [
+    {
+     "head": {
+      "id": "ff1",
+      "say": "In a day it eats berries weighing nearly 1.5 times to nearly 3 times as much as the bird itself.",
+      "on": [
+       "wp:Diet/p1/s3"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff2",
+      "say": "A male bringing berries to the nest for the female has been seen robbed of them by red-vented bulbuls.",
+      "on": [
+       "wp:Behaviour_and_ecology/p2/s2"
+      ]
+     },
+     "more": {
+      "id": "ff2b",
+      "say": "Coppersmiths have been seen driven from their own nest holes by blue-throated barbets.",
+      "on": [
+       "wp:Behaviour_and_ecology/p2/s2"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff3",
+      "say": "Young birds roost with their parents, but often go to roost early: that way the parents cannot stop them from getting into the hole.",
+      "on": [
+       "wp:Behaviour_and_ecology/p3/s2"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "names",
+   "tiles": [
+    {
+     "line": {
+      "id": "nam1",
+      "say": "The call, like copper being beaten, gave the bird its name. It has also been called the crimson-breasted barbet, or just coppersmith.",
+      "on": [
+       "wp:Vocalisation/p1/s1",
+       "wp:lead/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam2",
+      "say": "An 1880 book heads its account “Xantholæma hæmacephala”, the Crimson-breasted Barbet. It has the name Copper-smith from Europeans in Sri Lanka, and gives Tambayat as a name with the literal meaning “Copper-smith”.",
+      "on": [
+       "H:s",
+       "habitat2"
+      ]
+     },
+     "more": {
+      "id": "nam3",
+      "say": "The same book’s names from Sri Lanka: Kotoruwa and Mal-kotoruwa in Sinhalese, Kokoorupan in Tamil.",
+      "on": [
+       "name6"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam4",
+      "say": "In 1776 Philipp Ludwig Statius Müller gave a barbet of the Philippines the scientific name Bucco haemacephalus.",
+      "on": [
+       "wp:Taxonomy/p1/s1"
+      ]
+     }
+    }
+   ]
+  }
+ ],
+ "status_read": [],
+ "candidates": [
+  {
+   "say": "Wikidata has a mass of 40 gram, marked as an adult’s weight.",
+   "on": [
+    "wd:P2067"
+   ],
+   "why": "its source is one study of fruit-eating birds at fruiting plants in a forest reserve in the north of Negros, in the Philippines: a figure of one study, and it lies inside the article’s span of 30 to 52.6 g, which stands on the page"
+  },
+  {
+   "say": "Wikidata has a “litter size” of 2.8.",
+   "on": [
+    "wd:P7725"
+   ],
+   "why": "no whole number: by its look a mean, and the item does not say so; a page may not show it as a count. The article’s clutch and the book’s stand on the page"
+  },
+  {
+   "say": "Wikidata has 13 days for the eggs.",
+   "on": [
+    "wd:P7770"
+   ],
+   "why": "its source is the Handbook of the Birds of the World, a work this site links and never copies; the article’s estimate stands on the page"
+  },
+  {
+   "say": "It flies straight, with fast wingbeats.",
+   "on": [
+    "wp:Behaviour_and_ecology/p1/s3"
+   ],
+   "why": "left out for length: Behaviour has its four tiles"
+  },
+  {
+   "say": "In the morning it seems to enjoy the sun on the bare topmost branches of tall trees, where birds often flit about and settle side by side.",
+   "on": [
+    "wp:Behaviour_and_ecology/p1/s2"
+   ],
+   "why": "left out for length"
+  },
+  {
+   "say": "The holes serve for roosting as well as for nests; some of the birds roost by themselves in a cavity, and those often for part of the day too.",
+   "on": [
+    "wp:Behaviour_and_ecology/p3/s1"
+   ],
+   "why": "left out for length; the fun fact about the young birds tells of roosting in the hole"
+  },
+  {
+   "say": "It has rivals among other birds that nest in holes and among other fruit-eaters.",
+   "on": [
+    "wp:Behaviour_and_ecology/p2/s1"
+   ],
+   "why": "the fun fact about the bulbuls and the blue-throated barbets shows the same with two named birds"
+  },
+  {
+   "say": "Over most of South Asia several larger barbets live where it does; its range and the Malabar barbet’s partly overlap in the Western Ghats.",
+   "on": [
+    "wp:Distribution_and_habitat/p3/s1",
+    "wp:Distribution_and_habitat/p3/s2"
+   ],
+   "why": "about other birds more than this one; it would also bring one more region under the map that is named and not filled"
+  },
+  {
+   "say": "By genetic divergence it is among the oldest of the Asian barbets.",
+   "on": [
+    "wp:Taxonomy/p2/s3"
+   ],
+   "why": "hard to say plainly for a child without saying more than the sentence does"
+  },
+  {
+   "say": "Nine subspecies were recognised as of 2014. The article lists further scientific names, proposed between 1790 and 1984, for birds from India, from the Philippine islands of Negros, Cebu, Mindanao, Samar and Tablas, and from Sumatra.",
+   "on": [
+    "wp:Taxonomy/p2/s4",
+    "wp:Taxonomy/p1/s2",
+    "wp:Taxonomy/p1/s5",
+    "wp:Taxonomy/p1/s6",
+    "wp:Taxonomy/p1/s7",
+    "wp:Taxonomy/p1/s8",
+    "wp:Taxonomy/p1/s9"
+   ],
+   "why": "a list of names is no line for a child. These sentences tell where named museum birds came from; a second reader read fills of the Philippines and of Sumatra on such sentences false (round 601), so they fill nothing on the map"
+  },
+  {
+   "say": "Asian barbets were put in the genus Megalaima in 1842; genetic study later brought them under Psilopogon, the older name.",
+   "on": [
+    "wp:Taxonomy/p1/s4",
+    "wp:Taxonomy/p2/s1",
+    "wp:Taxonomy/p2/s2"
+   ],
+   "why": "left out for length; Its names keeps to the names a child meets"
+  },
+  {
+   "say": "The 1880 book reports, after Col. Tickell, that Tenasserim appears to have two races of it, one of dense lofty forests and one of open country and villages, somewhat different in voice.",
+   "on": [
+    "range12"
+   ],
+   "why": "a report at second hand about one province; left out for length"
+  },
+  {
+   "say": "The 1880 book calls it a quiet, retiring little bird that makes little use of its wings and settles in a shady banyan or another fruit tree, flying from branch to branch as it gorges on ripe berries.",
+   "on": [
+    "food2"
+   ],
+   "why": "left out for length; the book’s line under Food already tells of the feast"
+  },
+  {
+   "say": "The 1880 book writes the call wonk-wonk-wonk and finds it very distinct from the quicker, sharper wok-wok-wok of the Ceylonese Barbet.",
+   "on": [
+    "voice2",
+    "voice5"
+   ],
+   "why": "the comparison is with another bird that the page does not otherwise name; the lead shows the article’s own rendering of the call"
+  },
+  {
+   "say": "The 1880 book lists more names: Le Barbut des Philippines (Brisson), Le Cabezon à gorge jaune (Vieill.), the Crimson-gorgeted Barbet (Marshall), Kat-khora, Chota bassant bairi or Chota Benebo, Tokoji.",
+   "on": [
+    "habitat2"
+   ],
+   "why": "a list of names without their meaning is no line for a child; the book gives a meaning only for Tambayat, which is on the page"
+  },
+  {
+   "say": "The 1880 book adds that the eggs have a pinkish tinge before they are blown.",
+   "on": [
+    "size9"
+   ],
+   "why": "“blown” (emptied for a collection) would need explaining, and the explanation is not the book’s; the egg line keeps to shape, colour and size"
+  },
+  {
+   "say": "The 1880 book has one observer finding it common up to 4000 feet in the Palanis, in southern India, and another not listing it for the Travancore Hills.",
+   "on": [
+    "size5"
+   ],
+   "why": "agrees with the article’s height for the Palni Hills, which the article gives in feet as well; left out for length, and a book’s measure in feet is not set on the ruler"
+  },
+  {
+   "say": "The article’s opening gives the bird a crimson forehead and throat.",
+   "on": [
+    "wp:lead/p1/s1"
+   ],
+   "why": "the article’s own section on the plumage has the head red and the throat yellow; the page follows that section (see doubts)"
+  }
+ ],
+ "not_found": [
+  {
+   "id": "nf-span",
+   "what": "wingspan",
+   "none": "a wingspan.",
+   "looked": "Wikipedia, “Coppersmith barbet”, the revision of 7 September 2026: no sentence gives one. Wikidata, item Q27074872, revision 2541232676: no wingspan. Legge, 1880, vol. 1, p. 218: the only measure of a wing is “wing 3·0 to 3·15”; no spread of the wings is given."
+  }
+ ],
+ "doubts": [
+  "The picture: the packet names no figure of the book, so the page has no hero and opens with its lead and a ruler of one row. The ruler is of the call (how many notes one run can reach), not of the bird’s length: a second reader doubted the lead’s title over a ruler of the length (round 601), so the length stands as a figure under Size and look.",
+  "The throat: the article’s opening has the forehead and the throat crimson; its section on the plumage has the head red and the cheeks and throat yellow. The page follows the section that describes the plumage and does not repeat the opening’s colours. The book’s English name (Crimson-breasted) and two names it lists (a French one for a yellow throat, an English one for a crimson gorget) would fit a yellow throat over a crimson breast, but no kept passage describes the plumage, so nothing in hand settles it. A finding for the builder.",
+  "Length: the article’s 15 to 17 cm and the book’s 6·0 to 6·1 inches agree at the lower end. The book’s stands in a line in its own unit, not as a figure. The passage of measures does not say where the measured birds came from; the page calls them the book’s measures of the grown male and female and says only that the book is one of the birds of Sri Lanka.",
+  "Weight: the article’s span stands as the figure. Wikidata’s 40 gram (an adult’s weight, from one study on Negros) lies inside it and is kept under candidates.",
+  "Wingspan: no sentence of the article gives one, the item has none, and the book measures only the folded wing; the game card prints 23 cm, which a page does not show. A not_found note says what was read.",
+  "Clutch: the article has three or four, the book usually three; both are shown, the book’s under the article’s. Wikidata’s 2.8 is a mean by its look and may not be shown.",
+  "Time on the eggs: the article calls it poorly known and gives an estimate of some two weeks; the name over the figure says “estimated”. Wikidata’s 13 days rest on a work this site only links and are not shown.",
+  "Breeding months: for Sri Lanka the article has the season running from the last month of the year to the ninth of the next, the 1880 book from January until June (with April as its writer’s guess for the most young). Both are on the page, one under the other; nothing in hand ranks them. The book’s sentence does not name the island; the line says only that the book is one of the birds of Sri Lanka.",
+  "The pace of the call: the article gives the tempo by the minute without naming what is counted; the page says the same and does not add “notes” there. The figure on the lead’s ruler is the count of notes the same sentence gives for how long the calling can go on.",
+  "Hills: the article’s Palni Hills and the book’s Palanis are read by the writer as the same hills; the book’s height in feet is under candidates, not on the ruler.",
+  "The Himalayas and the Punjab: the 1880 book says the bird is not found in either; the article has it in outer Himalayan valleys of northern India, and rare in the north-western states of India. Both are on the page (Range: the book’s line and the line under it). The map fills India whole all the same: a book’s part fills its land, the set has no area for the parts the book takes out, and no sentence of the article says the bird is missing from a land of the set. The line under the legend and the line under the map both say so.",
+  "The map, the book’s fills (Legge, 1880; both “Lives”): Sri Lanka for the words that have the bird diffused throughout all the dry region of Ceylon (filled whole; the set has no part of the island); India for “In Central India and Bengal it is widely distributed” (filled whole for a part; India is the land’s own name in the words). Both fills were read true in round 601.",
+  "Not filled for the book, each in not_drawn with a reason its passage carries: Sindh, the Punjab and the Himalayas (the book says the bird is missing there); Pegu and the Irrawaddy delta, and Tenasserim (names of parts that no area of the set bears; the batch’s rule on the book rules them out as fills, and no sentence of the article names Myanmar, so that land stays plain though the book has the bird common in three parts of it); Acheen (below). The Guzerat district lies inside India, which is filled, and is named in a line only. Bengal: the Bengal of 1880 lay partly in what is Bangladesh today; the set has West Bengal, inside India, and no area called Bengal, and no sentence of the article names Bangladesh, so nothing more is filled for it.",
+  "Between the rulings, Acheen: the book says that one collector procured the bird there. Acheen is an older spelling of Aceh, the set has a province of that name (ID-AC), and it lies inside Southeast Asia, which the article names; so ruling 2 would not keep it plain. It is not filled, because the book says only that the bird was procured there (one record, no word on how common it is): the reason the batch’s rule gives as an example for not_drawn. A fill of one province far from the map’s other fills, on one collector’s record, would say more than the book does. A finding for the builder: whether Aceh should be drawn for it.",
+  "The places from sentences: none. A first form of the map filled the Philippines (the land of the barbet that got the scientific name in 1776) and Sumatra as its eight provinces (four museum birds of a proposed subspecies), each by the clause “named”. The second reader of round 601 read both false: the sentences tell in passing where named specimens came from, not that the bird lives there. Both fills were taken out. No other sentence of the article names a land of the set that the book does not already fill (India and Sri Lanka, for the breeding months; Assam, inside India).",
+  "Between the rulings, the regions: the article’s opening gives the range as the Indian subcontinent with parts of Southeast Asia; another sentence speaks of most of South Asia. The set has Southern Asia and South-Eastern Asia as areas; the first holds both lands the book fills, and the second would be painted whole on words that say “parts of”, so neither is a place from a sentence. The map shows less than the first line of Range says (ruling B), and the line under the map says so.",
+  "The Philippines are named on the page once, under Its names, as the land of the barbet that was given the scientific name in 1776; the line under the map says they are not filled.",
+  "Names: the book’s list gives “Kat-khora, Hind., or Tambayat, lit. ‘Copper-smith’”; the page says only that the book gives Tambayat with that literal meaning, and names no language for it. The heading is printed in capitals; the page writes it in small letters.",
+  "People in the book’s words: the book’s gardens “of the natives” are told as the gardens of local people; “the bungalows of the Europeans” and “Europeans in Ceylon” are kept as the book’s plain words.",
+  "S3: no sentence of the article speaks of a status, a list or a year of listing; status_read is empty. The sentences on what kills the birds (predators, collisions, pesticides) name no status.",
+  "Food pictures: “berries” under the raspberry and “insects” under the beetle (a stand-in, named under the pictures) are pairs that were read before; no new pair. Figs, the main food, have no picture and are said in a line.",
+  "Length of the page: 58 statements and about 1,330 words on the face, above the 900 to 1,000 a page with a map usually has: twenty-two statements rest on the book, whose lines tell an old writer’s own observations at some length, and the two lines under the legend and the map have to name the parts of India the book takes out, two wide regions that are not filled, and five places of the book that are not drawn."
+ ]
+}

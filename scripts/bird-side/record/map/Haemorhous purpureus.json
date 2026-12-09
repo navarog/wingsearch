@@ -1,0 +1,40 @@
+{
+ "bird": "Haemorhous purpureus",
+ "fills": [
+  {
+   "area": "su-USB",
+   "kind": "lives",
+   "words": "U. S.",
+   "fact": "map1"
+  },
+  {
+   "area": "CAN",
+   "kind": "breeds",
+   "words": "Canada",
+   "fact": "mapw1",
+   "source": "wikipedia"
+  }
+ ],
+ "not_drawn": [
+  {
+   "words": "from Atlantic to the Great Plains",
+   "why": "the two ends of a stretch (“from … to …”), an ocean and plains: limits, and no area of the map’s set has either name",
+   "fact": "nd1"
+  },
+  {
+   "words": "N. to Labrador, Hudson’s Bay, and the Saskatchewan",
+   "why": "a limit (“N. to”): the three names say how far north the range reaches; they are ends of the range, not places of their own",
+   "fact": "nd2"
+  },
+  {
+   "words": "Breeds from the Middle States, Minnesota and N. Dakota northward",
+   "why": "a limit and a direction (“from … northward”): the book says from where northward it breeds, not that it breeds all through those states; and no area of the map’s set is named the Middle States",
+   "fact": "nd3"
+  },
+  {
+   "words": "winters in most of the U. S., particularly the Middle and S. States",
+   "why": "the United States is already filled, as “Lives”, for the book’s words on the whole range; “the Middle and S. States” are groups of states that the map’s set does not have under those names",
+   "fact": "nd4"
+  }
+ ]
+}

@@ -1,0 +1,26 @@
+{
+ "bird": "Fregata magnificens",
+ "files": {
+  "sections/wikipedia/Magnificent_frigatebird.html": {
+   "url": "https://en.wikipedia.org/wiki/Magnificent_frigatebird",
+   "fetched": "2026-12-07T12:57:48Z",
+   "bytes": 288220,
+   "sha256": "6f9770bdfa8b504d8204a3ae47cf0d84d93430266ca7fa12221ae50d4d9b51ed",
+   "licence": "CC BY-SA 4.0"
+  },
+  "sections/wikidata/Q647512.json": {
+   "url": "https://www.wikidata.org/wiki/Special:EntityData/Q647512.json",
+   "fetched": "2026-12-05T05:33:19Z",
+   "bytes": 159204,
+   "sha256": "870cff65f32292ec54e57eb8615e521898327dbbfd9a4aec07d1739d9298620a",
+   "licence": "CC0 1.0"
+  },
+  "sections/wikidata/Q647512.html": {
+   "url": "https://www.wikidata.org/wiki/Q647512",
+   "fetched": "2026-12-07T12:58:14Z",
+   "bytes": 581574,
+   "sha256": "a9ac9279846804b280fe8d378bbcc5da32baa1991875d62dff1f2fd46a3941c0",
+   "licence": "CC0 1.0"
+  }
+ }
+}

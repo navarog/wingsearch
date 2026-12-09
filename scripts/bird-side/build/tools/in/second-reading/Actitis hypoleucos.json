@@ -1,0 +1,56 @@
+{
+ "about": "answers of the second reading, one per part (item id, then the number of the part), each with the words that were given",
+ "entries": {
+  "s-1": {
+   "same": true,
+   "note": "Second line is set in small capitals with larger initials (COMMON SANDPIPER); taken as type style.",
+   "words": "Sp. 528. ACTITIS HYPOLEUCOS. Common Sandpiper."
+  },
+  "name5-1": {
+   "same": true,
+   "words": "Green Sandpiper, Colonists of Port Essington."
+  },
+  "range1-1": {
+   "same": true,
+   "words": "Although I have seen specimens of this bird from every colony, with the exception of that on the north coast, I am unable to say in which it is most plentiful, or in which it may be sought for at any given period with the certainty of finding it."
+  },
+  "habitat1-1": {
+   "same": true,
+   "words": "I did not meet with it myself in any of my various wanderings, but Gilbert observed it both at Swan River and at Port Essington."
+  },
+  "range4-1": {
+   "same": true,
+   "words": "Those persons resident in Australia who are conversant with our British birds will readily recognize the well-known Summer Snipe, a bird which appears to be almost universally distributed over the Old World."
+  },
+  "food2-1": {
+   "same": true,
+   "words": "Its food consists of aquatic insects and very small-shelled mollusks."
+  },
+  "range2-1": {
+   "same": true,
+   "words": "It will be seen that I formerly regarded this bird as distinct from the Common Sandpiper of Europe; but a more careful and minute comparison induces me now to believe that it is identical; and, if so, the species is an inhabitant of nearly every country of the world."
+  },
+  "range3-1": {
+   "same": true,
+   "words": "It is very generally distributed over Africa from north to south; and specimens from China, Japan, and the Indian Islands are precisely like those killed in the British Islands."
+  },
+  "nest1-1": {
+   "same": true,
+   "words": "In Europe this species makes its slight nest in a tuft of rushes bordering a stream, in which it deposits its four large pointed eggs."
+  },
+  "look2-1": {
+   "same": true,
+   "words": "The sexes are precisely alike in the colour of their plumage, and but little difference exists in their size; the young, on the contrary, which are met with in greater abundance than the adults, have the brown feathers of the upper surface barred or freckled with darker brown."
+  },
+  "look1-1": {
+   "same": true,
+   "note": "The print goes on with a comma after the last word 'brown'; not compared.",
+   "words": "The adults have all the upper surface pale glossy or bronzy brown, each feather crossed with irregular bars of dark brown"
+  },
+  "size2-1": {
+   "same": true,
+   "note": "The fractions are very small in the cut-out; they read 6 1/4, 1 1/8, 4 1/8, 2 1/4, the denominators 4, 8, 8, 4. A pen or scratch stroke crosses the 's' of 'tarsi'; the word still reads 'tarsi'.",
+   "words": "Total length 6¼ inches; bill 1⅛; wing 4⅛; tail 2¼; tarsi 1."
+  }
+ }
+}

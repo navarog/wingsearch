@@ -1,0 +1,723 @@
+{
+ "bird": "Poliocephalus rufopectus",
+ "slug": "new-zealand-dabchick",
+ "name": "New Zealand Dabchick",
+ "sources": {
+  "wikipedia": "New_Zealand_dabchick",
+  "wikidata": "Q1080950"
+ },
+ "why": [
+  "The lead is the bird’s life on the water: the article has it in the water all day, diving for food and swimming away from danger, and the 1873 book timed its dives with a stop-watch. A child can picture that at once.",
+  "The book’s measures stand in its own inches, because its words name no sex for them. The map tells the bird’s own story: the 1873 book knew it in both main islands, the article has it today in the North Island for the most part. Two figures in days stand on one ruler under Nesting."
+ ],
+ "parts": [
+  {
+   "part": "lead",
+   "title": "Always in the water by day",
+   "tiles": [
+    {
+     "line": {
+      "id": "lead1",
+      "say": "In daylight this grebe is always to be found in the water, where it swims on the surface and often dives for food.",
+      "on": [
+       "wp:Behaviour/p1/s2",
+       "wp:lead/p1/s1"
+      ]
+     },
+     "big": true
+    },
+    {
+     "line": {
+      "id": "lead2",
+      "say": "It usually flies only at night. If it is in danger by day, or is disturbed, it does not fly off: it swims away or dives.",
+      "on": [
+       "wp:Behaviour/p1/s1",
+       "wp:Behaviour/p1/s3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "lead3",
+      "say": "The writer of an 1873 book timed its hunting dives with a stop-watch. The bird usually stayed under for about 20 seconds, then came up to the surface for 7 seconds, and did so again and again, very regularly.",
+      "on": [
+       "food1"
+      ]
+     },
+     "more": {
+      "id": "lead3b",
+      "say": "The same book says it flies with difficulty and only for a short way, skimming the surface with very laboured flapping of its little wings.",
+      "on": [
+       "habits2"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "size",
+   "title": "Size and look",
+   "tiles": [
+    {
+     "figs": [
+      {
+       "kicker": "It grows to",
+       "stat": {
+        "id": "len",
+        "fig": "29",
+        "unit": "cm",
+        "as": "about 29 cm",
+        "on": [
+         "wp:Description/p1/s2"
+        ],
+        "q": "about"
+       },
+       "also": {
+        "label": "An 1873 book’s measures:",
+        "stat": {
+         "id": "len-book",
+         "word": "size2",
+         "from": "Total length 12 inches",
+         "to": "extent of wings 19"
+        }
+       }
+      },
+      {
+       "kicker": "How heavy",
+       "stat": {
+        "id": "weight",
+        "fig": "250",
+        "unit": "g",
+        "as": "about 250 g",
+        "on": [
+         "wp:Description/p1/s2"
+        ],
+        "q": "about",
+        "others": [
+         {
+          "id": "weight-wd",
+          "wd": "P2067:2"
+         }
+        ]
+       }
+      }
+     ]
+    },
+    {
+     "line": {
+      "id": "look1",
+      "say": "Its feathers are dark brown. The small head is black with fine silver feathers; the bill is black and pointed, and the yellow eyes are a mark of this bird.",
+      "on": [
+       "wp:Description/p1/s1"
+      ]
+     },
+     "more": {
+      "id": "look1b",
+      "say": "Birds that are not breeding are paler. The female tends to be a little smaller and lighter than the male, with a slightly shorter bill.",
+      "on": [
+       "wp:Description/p1/s3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "look2",
+      "say": "A chick wears uneven stripes on its head and neck, and has a black bill, until it grows its adult feathers.",
+      "on": [
+       "wp:Breeding/p1/s6"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "habitat",
+   "tiles": [
+    {
+     "line": {
+      "id": "hab1",
+      "say": "It lives mainly on shallow freshwater lakes and on ponds, and in inlets that are sheltered.",
+      "on": [
+       "wp:Distribution_and_habitat/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "hab2",
+      "say": "An 1873 book knew it on freshwater lakes and lagoons. It tells of the bird hunting among the water plants at the bottom of the lagoon.",
+      "on": [
+       "habitat1",
+       "food1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "food",
+   "tiles": [
+    {
+     "tiles": [
+      {
+       "icon": "delapouite/flying-beetle",
+       "word": {
+        "id": "eat1",
+        "wpw": "wp:Diet/p1/s1",
+        "from": "insects"
+       }
+      }
+     ],
+     "tiles_note": "A beetle stands for “insects”, which is Wikipedia’s word."
+    },
+    {
+     "line": {
+      "id": "food1",
+      "say": "It eats mostly water insects and their young, the larvae, along with small molluscs such as snails of fresh water.",
+      "on": [
+       "wp:Diet/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "food2",
+      "say": "Sometimes it eats larger prey as well, for example fish and crayfish from fresh water.",
+      "on": [
+       "wp:Diet/p1/s2"
+      ]
+     },
+     "more": {
+      "id": "food2b",
+      "say": "Its short, pointed bill suits a diet that is mainly animals without a backbone.",
+      "on": [
+       "wp:Diet/p1/s3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "food3",
+      "say": "It gets its prey by diving and feeding under water, or it picks it off the top of the water.",
+      "on": [
+       "wp:Diet/p1/s4"
+      ]
+     },
+     "more": {
+      "id": "food3b",
+      "say": "An 1873 book names small mollusca as its food, hunted among the water plants at the bottom of the lagoon.",
+      "on": [
+       "food1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "nesting",
+   "tiles": [
+    {
+     "figs": [
+      {
+       "kicker": "Eggs in a clutch, on average",
+       "stat": {
+        "id": "clutch",
+        "fig": "2–3",
+        "unit": "eggs",
+        "as": "2–3 eggs",
+        "on": [
+         "wp:Breeding/p1/s2"
+        ]
+       },
+       "also": {
+        "label": "An 1873 book says:",
+        "stat": {
+         "id": "clutch-book",
+         "word": "nest2",
+         "from": "usually two in number",
+         "to": "usually two in number"
+        }
+       }
+      },
+      {
+       "kicker": "Days on the eggs, on average",
+       "stat": {
+        "id": "incub",
+        "fig": "22–23",
+        "unit": "days",
+        "as": "22–23 days",
+        "on": [
+         "wp:Breeding/p1/s2"
+        ]
+       }
+      }
+     ]
+    },
+    {
+     "ruler": {
+      "rows": [
+       {
+        "of": "incub",
+        "label": "Sitting on the eggs"
+       },
+       {
+        "label": "Parents feed the young",
+        "other": true,
+        "stat": {
+         "id": "fed",
+         "fig": "70",
+         "unit": "days",
+         "as": "up to 70 days",
+         "on": [
+          "wp:Breeding/p1/s5"
+         ],
+         "q": "up to"
+        }
+       }
+      ],
+      "note": "Female and male both sit on the eggs, and both help to rear and feed the young after they hatch."
+     }
+    },
+    {
+     "line": {
+      "id": "nest1",
+      "say": "For the nest the birds mostly use the plants around it, some of them floating plant matter.",
+      "on": [
+       "wp:Breeding/p1/s3"
+      ]
+     },
+     "more": {
+      "id": "nest1b",
+      "say": "The birds breed between June and March.",
+      "on": [
+       "wp:Breeding/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "eggs1",
+      "say": "An 1873 book describes the eggs: a perfect ellipse in shape, greenish white when first laid, with a grainy surface that often has round, warty lumps.",
+      "on": [
+       "nest2"
+      ]
+     },
+     "more": {
+      "id": "eggs1b",
+      "say": "The book adds that the eggs vary slightly in size, and that an average one measures 1·7 inch in length by 1 in breadth.",
+      "on": [
+       "nest2",
+       "size7"
+      ]
+     }
+    },
+    {
+     "card": {
+      "id": "card-nest",
+      "card": "nest"
+     },
+     "label": "On the game card, the nest is:"
+    }
+   ]
+  },
+  {
+   "part": "behaviour",
+   "title": "Behaviour and voice",
+   "tiles": [
+    {
+     "line": {
+      "id": "beh1",
+      "say": "They flock together in autumn and winter. At breeding time one mostly sees them in pairs: one male with one female.",
+      "on": [
+       "wp:Behaviour/p1/s4"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "beh2",
+      "say": "They guard their territory and act aggressively towards intruders.",
+      "on": [
+       "wp:Behaviour/p1/s5"
+      ]
+     },
+     "more": {
+      "id": "voice1",
+      "say": "Otherwise silent, the bird gives short calls when it is in danger, and all through the breeding season.",
+      "on": [
+       "wp:Behaviour/p1/s5"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "beh3",
+      "say": "An 1873 book says its body and its feet are admirably fitted for its feats under water. It writes of the neck stretched forward and moved from side to side, the wings partly open, and the feet used to drive the bird along.",
+      "on": [
+       "size5"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "range",
+   "map": {
+    "fills": [
+     {
+      "area": "su-NZS",
+      "kind": "lives",
+      "word": {
+       "id": "map1",
+       "word": "habitat1",
+       "from": "very abundant",
+       "to": "of the South Island"
+      }
+     },
+     {
+      "area": "su-NZN",
+      "kind": "lives",
+      "word": {
+       "id": "map2",
+       "word": "habitat1",
+       "from": "the southern portions of the North Island",
+       "to": "the southern portions of the North Island"
+      }
+     }
+    ],
+    "not_drawn": [
+     {
+      "word": {
+       "id": "nd1",
+       "word": "habitat2",
+       "from": "the far north",
+       "to": "the far north"
+      },
+      "why": "a direction, not a land of the map’s set, and the book says the bird is rarely or never met with there"
+     },
+     {
+      "word": {
+       "id": "nd2",
+       "word": "habitat2",
+       "from": "the district north of Auckland",
+       "to": "the district north of Auckland"
+      },
+      "why": "a district told by a direction from Auckland, and the book knew of the bird there only once; Auckland itself is named only as the point it lies north of"
+     },
+     {
+      "word": {
+       "id": "nd3",
+       "word": "habitat2",
+       "from": "the Hurupaki lake (Whangarei)",
+       "to": "the Hurupaki lake (Whangarei)"
+      },
+      "why": "a lake where the book tells of one pair shot in 1852, the only case it knew of in that district; no area of the map’s set has either name"
+     },
+     {
+      "word": {
+       "id": "nd4",
+       "word": "habits1",
+       "from": "New Zealand",
+       "to": "New Zealand",
+       "also": [
+        "habitat1"
+       ]
+      },
+      "why": "the book also names the South Island and the North Island as the bird’s places, and the map fills those two, the parts that the book names, and not the whole land"
+     },
+     {
+      "word": {
+       "id": "nd5",
+       "word": "habits1",
+       "from": "Australia",
+       "to": "Australia"
+      },
+      "why": "Australia is named as the land of another bird, to which the book likens this one; the book does not place this bird there"
+     }
+    ]
+   },
+   "which": {
+    "id": "which",
+    "say": "Both islands are filled whole. Of the North Island the book speaks only of the southern portions, and it says the bird was rarely or never met with in the far north. “About this map” lists what the book names and the map does not draw.",
+    "on": [
+     "habitat1",
+     "habitat2"
+    ]
+   },
+   "map_note": {
+    "text": "The map is filled from a book of 1873 and shows the bird’s land as that book knew it: the South Island and the North Island, each filled whole, though of the North Island the book speaks only of the southern parts. Today, the lines below say, the bird’s main home is the North Island; in the South Island, which stays filled for the book’s words, regular breeding was last recorded in 1941. New Zealand is filled in these two islands only. Gisborne and Hawke’s Bay lie inside the filled North Island and are not marked by themselves. Auckland is named only as the point that a district lies north of, and Tākaka is no area of the map: neither is drawn by itself. Australia, home of a related grebe, is no place of this bird and is not filled.",
+    "of": [
+     "map1",
+     "map2",
+     "rng1",
+     "rng2",
+     "rng3",
+     "rng3b",
+     "rng4",
+     "rng4b",
+     "nam3",
+     "nam3b"
+    ]
+   },
+   "tiles": [
+    {
+     "line": {
+      "id": "rng1",
+      "say": "It lives in New Zealand and nowhere else.",
+      "on": [
+       "wd:P183",
+       "wp:lead/p1/s1"
+      ]
+     },
+     "more": {
+      "id": "rng2",
+      "say": "Nowadays the North Island is where it is mainly found. It is well spread there on coastal lakes along stretches of the west coast, and it lives on ponds too, at Gisborne and Hawke’s Bay among other places.",
+      "on": [
+       "wp:Distribution_and_habitat/p1/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "rng3",
+      "say": "It was once found in the South Island too, on lowland lakes. But in the 1800s it declined fast, for reasons nobody knows; the last record of regular breeding in the South Island is from 1941.",
+      "on": [
+       "wp:Distribution_and_habitat/p1/s3"
+      ]
+     },
+     "more": {
+      "id": "rng3b",
+      "say": "Near Tākaka, a pair bred in 2012: the first to do so in recent history.",
+      "on": [
+       "wp:Distribution_and_habitat/p1/s4"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "rng4",
+      "say": "An 1873 book found it very abundant on all the freshwater lakes and lagoons of the South Island, and equally so in the southern parts of the North Island.",
+      "on": [
+       "habitat1"
+      ]
+     },
+     "more": {
+      "id": "rng4b",
+      "say": "In the far north, the book says, it was rarely or never met with. The writer knew of a single case in the district north of Auckland: a pair shot on a lake there as far back as 1852.",
+      "on": [
+       "habitat2"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "conservation",
+   "tiles": [
+    {
+     "status": {
+      "id": "status",
+      "wd": "P141"
+     },
+     "also": {
+      "id": "status-wp",
+      "say": "The IUCN classed the bird as Endangered in 1994. In 2016 it was moved to Near Threatened, and in 2022 to least concern.",
+      "on": [
+       "wp:Conservation/p1/s2"
+      ]
+     }
+    },
+    {
+     "figs": [
+      {
+       "kicker": "Birds, after a recent rise",
+       "stat": {
+        "id": "pop",
+        "fig": "1,900–2,000",
+        "unit": "birds",
+        "as": "around 1,900–2,000 birds",
+        "on": [
+         "wp:Conservation/p1/s2"
+        ],
+        "q": "about"
+       }
+      }
+     ]
+    },
+    {
+     "line": {
+      "id": "con1",
+      "say": "Its numbers went up because of conservation work, some of which was looking after its habitat.",
+      "on": [
+       "wp:Conservation/p1/s2"
+      ]
+     },
+     "more": {
+      "id": "con1b",
+      "say": "There are still rather few of these birds, but their number is thought to have stopped falling.",
+      "on": [
+       "wp:Conservation/p1/s4"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "fun",
+   "facts": [
+    {
+     "head": {
+      "id": "ff1",
+      "say": "A chick cannot fly for its first few weeks, yet it can swim and dive.",
+      "on": [
+       "wp:Breeding/p1/s4"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff2",
+      "say": "In place of a tail it has a tuft of black, silky feathers about an inch long, says an 1873 book.",
+      "on": [
+       "size4"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff3",
+      "say": "What people do is, on balance, good for it at present: farm dams, and ponds made to water farm animals, give it more room to live.",
+      "on": [
+       "wp:Conservation/p1/s3"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "names",
+   "tiles": [
+    {
+     "line": {
+      "id": "nam1",
+      "say": "Other names for it are the New Zealand grebe and weweia, which is its Māori name.",
+      "on": [
+       "wp:lead/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam2",
+      "say": "It was first described in 1843 by the ornithologist George Robert Gray, under the name Podiceps rufopectus.",
+      "on": [
+       "wp:Taxonomy/p2/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam3",
+      "say": "Its genus, Poliocephalus, holds just two species. The other one is Australia’s native hoary-headed grebe.",
+      "on": [
+       "wp:Taxonomy/p2/s3"
+      ]
+     },
+     "more": {
+      "id": "nam3b",
+      "say": "An 1873 book heads its account “Podiceps rufipectus (New-Zealand Dabchick)”. It says the bird is very like Podiceps nestor of Australia, with precisely the same habits of life, though easy to tell apart as a species.",
+      "on": [
+       "H:s",
+       "habits1"
+      ]
+     }
+    }
+   ]
+  }
+ ],
+ "candidates": [
+  {
+   "say": "The type specimen was found in New Zealand by Andrew Sinclair, a British botanist and collector for science.",
+   "on": [
+    "wp:Taxonomy/p2/s2"
+   ],
+   "why": "“type specimen” is no word for a child of ten, and Its names has three tiles without it"
+  },
+  {
+   "say": "It is a diving water bird of the order of the grebes.",
+   "on": [
+    "wp:Taxonomy/p1/s1"
+   ],
+   "why": "the lead already calls it a grebe that dives; the order’s scientific name is a hard word"
+  },
+  {
+   "say": "The article’s Conservation part has the bird in the North Island alone today.",
+   "on": [
+    "wp:Conservation/p1/s1"
+   ],
+   "why": "the Range line follows the fuller sentence of the article, which says “mainly”; the difference is told in the doubts"
+  },
+  {
+   "say": "Wikidata gives an adult weight of 248 g and a “birth weight” of 17.1 g, both from a paper on the body sizes of birds.",
+   "on": [
+    "wd:P2067:2",
+    "wd:P2067:1"
+   ],
+   "why": "the adult weight stands behind the “i” of the article’s weight, as another source; whether the paper’s “birth weight” is a chick’s or an egg’s the item does not say, so it is not shown"
+  },
+  {
+   "say": "Days on the eggs, by Wikidata: 22.",
+   "on": [
+    "wd:P7770"
+   ],
+   "why": "its source is the Handbook of the Birds of the World, a work this site links and never copies; the article’s 22–23 days stand on the face"
+  },
+  {
+   "say": "Wikidata’s “litter size” is 2.4.",
+   "on": [
+    "wd:P7725"
+   ],
+   "why": "no whole number: by its look a mean, and the item does not say so; the article’s 2–3 eggs and the book’s “usually two” are shown"
+  },
+  {
+   "say": "An 1873 book’s total length (12 inches, 30.5 cm) and extent of wings (19 inches, 48.3 cm) as figures of their own, on a ruler.",
+   "on": [
+    "len",
+    "ext"
+   ],
+   "why": "the data file calls both a male’s measure, and the book’s proved words name no sex; a measure of one sex may not stand unnamed as a figure, so the book’s own words stand under the article’s length"
+  },
+  {
+   "say": "An 1873 book also measures the folded wing (5 inches), the bill (1 inch along the ridge), the tarsus (1·5) and the toes.",
+   "on": [
+    "size2"
+   ],
+   "why": "a row of small measures; the page keeps the two a child can picture, the length and the spread wings"
+  }
+ ],
+ "not_found": [],
+ "doubts": [
+  "The picture: the packet names no figure of the book, so the page has no hero and opens with its lead. No picture file was opened.",
+  "The book’s measures: the data file labels its two numbers “Total length, male” and “Extent of wings, male”, but the proved words of both, and of the passage they are cut from, hold no word for the sex. A second reader given those words could not hold “a male’s”, and a measure of one sex may not stand unnamed as a figure. So neither number is shown as a figure or on a ruler; the book’s own words, in inches, stand under the article’s length, and the page names no sex for them.",
+  "The length: the article has about 29 cm; the 1873 book’s 12 inches are 30.5 cm, a little more. The article’s stands on the face, the book’s words right under it.",
+  "The wingspan: only the book has one (extent of wings 19, in inches, which is 48.3 cm); the game card prints 41 cm. The article and Wikidata give none. It stands in the book’s words and is not called a wingspan of today.",
+  "The weight: the article has about 250 g, Wikidata 248 g as an adult weight (from a paper on the body sizes of birds); they agree, and Wikidata’s stands behind the “i”. Wikidata’s 17.1 g, marked “birth weight”, is not shown.",
+  "The clutch: the article gives 2–3 eggs as an average, the 1873 book “usually two”. Both are shown. Wikidata’s “litter size” of 2.4 is by its look a mean and is not shown.",
+  "Days on the eggs: the article’s 22–23 days stand on the face. Its sentence opens with “on average” and then gives the eggs and the days; the page keeps that hedge in the names of both figures. Wikidata’s 22 days names the Handbook of the Birds of the World as its source and is not shown.",
+  "The egg’s measure: the 1873 book’s sentence on an average specimen of 1·7 inch by 1 does not itself say “egg”; it is cited together with the book’s sentence on the eggs, which stands just before it on the same page, and the bird itself is twelve inches long.",
+  "Where it lives today: one sentence of the article has the bird in the North Island for the most part, another has it there alone, and a third tells of a pair that bred near Tākaka in 2012. The Range lines say “mainly” and tell of the pair; the sources in hand do not say where Tākaka lies, and the page does not either (I believe from outside the sources that it is a town of the South Island).",
+  "The map, the book’s fills: the 1873 book names both main islands as places of the bird, so both are filled (the North Island whole for its southern portions, by the rule of names). The book’s “New Zealand” is not drawn as the whole land: by the ruling of 6 Dec 2026 a land whose parts are named is filled in those parts. The far north, the district north of Auckland and the Hurupaki lake, where the book knew the bird as missing or as one shot pair, are not drawn by themselves; they lie inside the filled North Island, and the map’s set has no area for them. Australia is the land of another bird in the book.",
+  "The map, the South Island: the map is the 1873 book’s, so the South Island is filled as “Lives”, though the article has the bird today in the North Island for the most part (one sentence) or there alone (another). A “not here” for the South Island was tried in the first round, resting on the article’s sentence that names that island (once there, a fast decline in the 1800s, regular breeding last recorded in 1941). A second reader held it false: that sentence does not say the bird is missing there today, and the sentence that has the bird in the North Island alone does not name the South Island. So the place was taken out, the book’s fill stands, and the line under the map says where the map and the lines differ. The map so shows more than the bird’s land of today.",
+  "The map, the far north: the 1873 book has the bird rarely or never in the far north; the article has it today on coastal lakes of the west from North Cape down. Both are told in lines of Range; the whole North Island is filled for the book’s words, so the map shows no difference there.",
+  "Lands on the page that are no places of the bird: Australia, as the home of the other species of the genus (the article) and of the Podiceps nestor that the 1873 book likens the bird to. The line under the map says it is not filled.",
+  "The status: Wikidata’s Least Concern is of the Red List’s edition 2021.3. The article gives the same status with the year 2022, after Endangered in 1994 and Near Threatened in 2016; that stands as the second line of the status tile. No other sentence of the article speaks of a status, so status_read is empty.",
+  "The count of birds: about 1,900–2,000 is the article’s figure for the population after a recent increase; its sentence names no year for the count.",
+  "The scientific name: the 1873 book heads its account Podiceps rufipectus; the article says the bird was first described as Podiceps rufopectus; the card and the article write Poliocephalus rufopectus today. Each stands as its source’s, and the page does not say which spelling is right.",
+  "Flying: the article says the bird usually flies only at night; the 1873 book says it flies with difficulty and only for a short distance. The two are not at odds, and both are told, each as its source’s.",
+  "The dives: 20 seconds under and 7 seconds up are one writer’s timing of 1873, with the book’s own “usually” and “about”; they stand in a line, since the book’s figures in seconds are no numbers of the data.",
+  "The food: the article names water insects and their larvae first, then small molluscs, fish and crayfish; the 1873 book names small mollusca alone. Both are shown. The build has no picture of a snail, a fish or a crayfish, so one picture stands (a beetle under the article’s “insects”, a pair a reader of pictures has held as a stand-in) and the rest is said in lines.",
+  "The card’s nest is “wild”, the game’s own word; the article describes a nest of plants, some of them floating. The card’s word is shown as the card’s.",
+  "Not used from Wikidata: the incubation period (a link-only source), the “litter size” (a fraction) and the “birth weight”. “Endemic to New Zealand” is cited beside the article’s sentence."
+ ],
+ "status_read": []
+}

@@ -1,0 +1,38 @@
+{
+ "book": {
+  "item": "handbooktobirdso02gou",
+  "server": "ia801801.us.archive.org",
+  "dir": "/26/items/handbooktobirdso02gou",
+  "work": "gould1865",
+  "volume": "vol. 2",
+  "text_file": "handbooktobirdso02gou/handbooktobirdso02gou_djvu.xml",
+  "scandata_file": "handbooktobirdso02gou/handbooktobirdso02gou_scandata.xml",
+  "record_file": "handbooktobirdso02gou/record.json"
+ },
+ "files": {
+  "handbooktobirdso02gou/handbooktobirdso02gou_djvu.xml": {
+   "url": "https://ia801801.us.archive.org/26/items/handbooktobirdso02gou/handbooktobirdso02gou_djvu.xml",
+   "sha256": "f4b7143bfcc5152cc4e5e28209d86cc9ff3debd3c45e2d6a60c99e320ca9a39a",
+   "bytes": 16373027,
+   "fetched": "2026-12-07T00:02:13Z",
+   "kind": "text layer",
+   "log": "fetch-log line 7660 of an earlier log; taken from the fetch tool’s cache"
+  },
+  "handbooktobirdso02gou/handbooktobirdso02gou_scandata.xml": {
+   "url": "https://ia801801.us.archive.org/26/items/handbooktobirdso02gou/handbooktobirdso02gou_scandata.xml",
+   "sha256": "cae6266cd27b562682bd95d3c9998c7c62c2a7eb5498cc3d67c256659c440f30",
+   "bytes": 339043,
+   "fetched": "2026-12-07T00:02:18Z",
+   "kind": "scan data",
+   "log": "fetch-log line 7661 of an earlier log; taken from the fetch tool’s cache"
+  },
+  "handbooktobirdso02gou/record.json": {
+   "url": "https://archive.org/metadata/handbooktobirdso02gou",
+   "sha256": "da4e9d02db9b913b3c401cde9094899e533e46b92d8a87e14b120d5583009411",
+   "bytes": 119783,
+   "fetched": "2026-12-07T00:01:54Z",
+   "kind": "record",
+   "log": "fetch-log line 7658 of an earlier log; taken from the fetch tool’s cache"
+  }
+ }
+}

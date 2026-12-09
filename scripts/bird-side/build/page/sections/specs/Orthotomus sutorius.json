@@ -1,0 +1,802 @@
+{
+ "bird": "Orthotomus sutorius",
+ "slug": "common-tailorbird",
+ "name": "Common Tailorbird",
+ "sources": {
+  "wikipedia": "Common_tailorbird",
+  "wikidata": "Q795556"
+ },
+ "why": [
+  "Both sources know the bird for one thing: it stitches leaves together and builds its nest inside. So the lead is the sewn nest, with the bird’s length on a ruler; the page has no picture, because the packet names no figure of the book.",
+  "The book is one of the birds of Sri Lanka and found the bird all over the island; the page tells that as the book’s, gives the book’s measures in the book’s own inches, and fills the map from the book’s words alone, since the article names whole regions and, of single lands, only the two the book fills already."
+ ],
+ "parts": [
+  {
+   "part": "lead",
+   "title": "The sewn nest",
+   "tiles": [
+    {
+     "line": {
+      "id": "lead1",
+      "say": "It sews. It pierces a big leaf along its edges and stitches them together with spider silk or fibre from plants. The leaf becomes a cradle, and the real nest is built inside.",
+      "on": [
+       "wp:lead/p1/s7"
+      ]
+     },
+     "more": {
+      "id": "lead1b",
+      "say": "The name tailorbird comes from this way of building, though many Prinia warblers make such a nest too.",
+      "on": [
+       "wp:lead/p1/s6",
+       "wp:Breeding/p2/s1"
+      ]
+     },
+     "big": true
+    },
+    {
+     "line": {
+      "id": "lead2",
+      "say": "It ties no knots. For a stitch it pierces two leaves and draws a fibre through; outside, the fibre fluffs out, so that a stitch works more like a rivet.",
+      "on": [
+       "wp:Breeding/p2/s5",
+       "wp:Breeding/p2/s9",
+       "wp:Breeding/p2/s10"
+      ]
+     }
+    },
+    {
+     "ruler": {
+      "rows": [
+       {
+        "label": "Its length",
+        "stat": {
+         "id": "len",
+         "fig": "10–14",
+         "unit": "cm",
+         "as": "10 to 14 centimetres",
+         "on": [
+          "wp:Description/p1/s2"
+         ]
+        }
+       }
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "lead3",
+      "say": "In town gardens it is common, and lives there all year. It is shy and usually hidden among the plants, but people know its loud calls, and those tell where it is.",
+      "on": [
+       "wp:lead/p1/s2",
+       "wp:lead/p1/s3"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "size",
+   "title": "Size and look",
+   "tiles": [
+    {
+     "figs": [
+      {
+       "kicker": "How heavy",
+       "stat": {
+        "id": "weight",
+        "fig": "6–10",
+        "unit": "g",
+        "as": "6 to 10 grams",
+        "on": [
+         "wp:Description/p1/s2"
+        ]
+       },
+       "also": {
+        "label": "Wikidata has:",
+        "stat": {
+         "id": "weight-wd",
+         "wd": "P2067"
+        }
+       }
+      }
+     ]
+    },
+    {
+     "line": {
+      "id": "look1",
+      "say": "Bright green above, olive green for the most part, and creamy white below, with a rust-coloured cap over forehead and crown.",
+      "on": [
+       "wp:Description/p1/s1",
+       "wp:Description/p1/s5",
+       "wp:Description/p1/s6",
+       "wp:lead/p1/s4"
+      ]
+     },
+     "more": {
+      "id": "look1b",
+      "say": "It is wren-like: the long tail stands upright and is often moved about.",
+      "on": [
+       "wp:Description/p1/s4"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "sexes",
+      "say": "Male and female look the same, but in the breeding season the male has long feathers in the middle of his tail. (How reliably the museum birds behind this finding were sexed has been questioned.)",
+      "on": [
+       "wp:Description/p1/s7"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "size-book",
+      "say": "An 1880 book on the birds of Sri Lanka measures the grown male in inches, and calls the grown female smaller than the male:",
+      "on": [
+       "size13"
+      ]
+     },
+     "more": {
+      "id": "size-book-q",
+      "quote": "size13",
+      "from": "Length 4·2 to 5·0 inches",
+      "to": "average normal length 4·3"
+     }
+    }
+   ]
+  },
+  {
+   "part": "habitat",
+   "tiles": [
+    {
+     "line": {
+      "id": "hab1",
+      "say": "Gardens, scrub, the edges of forest and open farmland are its typical places.",
+      "on": [
+       "wp:lead/p1/s5"
+      ]
+     },
+     "more": {
+      "id": "hab1b",
+      "say": "Usually it stays low, in trees or undergrowth, one bird or a pair; sometimes it hops over the ground.",
+      "on": [
+       "wp:Behaviour_and_ecology/p1/s4"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "hab2",
+      "say": "In Sri Lanka, an 1880 book found that it seemed to have no choice of place: gardens, farmed land and open country, but thick jungle and the depths of the forest as well.",
+      "on": [
+       "habitat2"
+      ]
+     },
+     "more": {
+      "id": "hab2b",
+      "say": "Near houses it is particularly at home, the same book says, in the broad leaves of the “Lettuce”-tree and other shady shrubs.",
+      "on": [
+       "voice2"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "food",
+   "tiles": [
+    {
+     "tiles": [
+      {
+       "icon": "delapouite/flying-beetle",
+       "word": {
+        "id": "eat1",
+        "word": "food1",
+        "from": "insects",
+        "to": "insects"
+       }
+      },
+      {
+       "icon": "lorc/maggot",
+       "word": {
+        "id": "eat2",
+        "word": "food1",
+        "from": "larvæ",
+        "to": "larvæ"
+       }
+      }
+     ],
+     "tiles_note": "The words under the pictures are an 1880 book’s. A beetle stands for “insects”."
+    },
+    {
+     "line": {
+      "id": "food1",
+      "say": "It is an insect eater, like most warblers. Beetles and bugs of several kinds are known to be among the insects it forages for.",
+      "on": [
+       "wp:Behaviour_and_ecology/p1/s1",
+       "wp:Behaviour_and_ecology/p1/s5"
+      ]
+     },
+     "more": {
+      "id": "food1b",
+      "say": "An 1880 book on the birds of Sri Lanka has the family going about together for some months once the brood is reared, feeding on larvae and insects taken among the leaves of trees.",
+      "on": [
+       "food1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "food2",
+      "say": "Insects at flowers attract it, and mango flower clusters are a known favourite.",
+      "on": [
+       "wp:Behaviour_and_ecology/p1/s6"
+      ]
+     },
+     "more": {
+      "id": "food2b",
+      "say": "Nectar is on its menu as well: it visits flowers for it, those of Bombax and Salmalia among them.",
+      "on": [
+       "wp:Behaviour_and_ecology/p1/s7"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "nesting",
+   "tiles": [
+    {
+     "figs": [
+      {
+       "kicker": "Eggs in a clutch, usually",
+       "stat": {
+        "id": "clutch",
+        "fig": "3",
+        "unit": "eggs",
+        "as": "three eggs",
+        "on": [
+         "wp:Breeding/p2/s13"
+        ]
+       },
+       "also": {
+        "label": "An 1880 book says:",
+        "stat": {
+         "id": "clutch-book",
+         "word": "nest7",
+         "from": "generally three, sometimes four",
+         "to": "generally three, sometimes four"
+        }
+       }
+      },
+      {
+       "kicker": "Days the eggs are sat on",
+       "stat": {
+        "id": "incub",
+        "fig": "12",
+        "unit": "days",
+        "as": "about 12 days",
+        "on": [
+         "wp:Breeding/p3/s1"
+        ],
+        "q": "about"
+       }
+      },
+      {
+       "kicker": "Days until the young fledge",
+       "stat": {
+        "id": "fledge",
+        "fig": "14",
+        "unit": "days",
+        "as": "about 14 days",
+        "on": [
+         "wp:Breeding/p3/s4"
+        ],
+        "q": "about"
+       }
+      }
+     ]
+    },
+    {
+     "line": {
+      "id": "nest1",
+      "say": "The nest itself is a deep cup with a soft lining, set among thick leaves. The leaves that hold it turn their upper sides outwards, so it is hard to spot.",
+      "on": [
+       "wp:Breeding/p2/s2"
+      ]
+     },
+     "more": {
+      "id": "nest1b",
+      "say": "An 1880 book on the birds of Sri Lanka has two or perhaps three leaves that grow side by side chosen for it; the nest inside is of fine grass, bits of cotton, thread, coir fibre, wool, small roots and the like. In the island’s Central Province, it says, the bird frequently builds in a coffee bush and sews four or five leaves together.",
+      "on": [
+       "size9",
+       "nest4"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "eggs1",
+      "say": "The same book describes the eggs: whitish or greenish white, spotted with light brown and brownish red, chiefly at the large end. They measure, it says,",
+      "on": [
+       "nest7",
+       "size11"
+      ]
+     },
+     "more": {
+      "id": "eggs-book-q",
+      "quote": "size11",
+      "from": "about 0·65 inch in length",
+      "to": "0·45 inch in breadth"
+     }
+    },
+    {
+     "line": {
+      "id": "season",
+      "say": "In India it breeds from March to December, most of all from June to August, when the wet season comes. In Sri Lanka it can breed in any month, but mainly in two spells: March to May, then August and September.",
+      "on": [
+       "wp:Breeding/p1/s1",
+       "wp:Breeding/p1/s2"
+      ]
+     },
+     "more": {
+      "id": "season-b",
+      "say": "The 1880 book has the breeding season in the west and south of Sri Lanka lasting from about March until November, with probably more than one brood reared in that time.",
+      "on": [
+       "nest3"
+      ]
+     }
+    },
+    {
+     "card": {
+      "id": "card-nest",
+      "card": "nest"
+     },
+     "label": "On the game card, the nest is:"
+    }
+   ]
+  },
+  {
+   "part": "behaviour",
+   "tiles": [
+    {
+     "wp": {
+      "id": "song",
+      "wpq": "wp:Behaviour_and_ecology/p1/s2",
+      "from": "a loud cheeup-cheeup-cheeup",
+      "to": "across the populations"
+     },
+     "lead_in": "Its song, in Wikipedia’s words"
+    },
+    {
+     "line": {
+      "id": "call-book",
+      "say": "An 1880 book on the birds of Sri Lanka says the male in the breeding season is most persistent with his sharp “te-wike, twike” and with a metallic call, somewhat like the sharpening of a saw, which he repeats close to the verandah till it becomes deafening.",
+      "on": [
+       "nest1"
+      ]
+     },
+     "more": {
+      "id": "call-b",
+      "say": "While it calls, dark patches show at the sides of its neck: bare, dark skin that males and females both have.",
+      "on": [
+       "wp:Description/p1/s9",
+       "wp:Description/p1/s10"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "roost",
+      "say": "Outside the breeding season each bird roosts alone. When breeding, two may sleep side by side, sometimes with a just-fledged young bird sandwiched between the grown ones.",
+      "on": [
+       "wp:Behaviour_and_ecology/p2/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "care",
+      "say": "Both parents feed the young and keep the nest clean. Some sources say that only the female sits on the eggs, others suggest that both do; the male is said to feed her while she sits.",
+      "on": [
+       "wp:Breeding/p3/s2",
+       "wp:Breeding/p3/s5",
+       "wp:Breeding/p3/s6"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "range",
+   "map": {
+    "fills": [
+     {
+      "area": "LKA",
+      "kind": "lives",
+      "word": {
+       "id": "map1",
+       "word": "range3",
+       "from": "ubiquitous in Ceylon",
+       "to": "inhabiting the whole island"
+      }
+     },
+     {
+      "area": "IND",
+      "kind": "lives",
+      "word": {
+       "id": "map2",
+       "word": "range7",
+       "from": "In India this little bird",
+       "to": "throughout the whole country"
+      }
+     },
+     {
+      "area": "MMR",
+      "kind": "lives",
+      "word": {
+       "id": "map3",
+       "word": "range7",
+       "from": "thence into Burmah and Tenasserim",
+       "to": "thence into Burmah and Tenasserim"
+      }
+     }
+    ],
+    "not_drawn": [
+     {
+      "word": {
+       "id": "nd1",
+       "word": "range8",
+       "from": "In the Himalayas it breeds up to 4000 feet",
+       "to": "In the Himalayas it breeds up to 4000 feet"
+      },
+      "why": "a range of mountains, which is no area of the map’s set"
+     },
+     {
+      "word": {
+       "id": "nd2",
+       "word": "range8",
+       "from": "in Sindh it has likewise been procured",
+       "to": "in Sindh it has likewise been procured"
+      },
+      "why": "the book says only that the bird has been procured there"
+     }
+    ]
+   },
+   "which": {
+    "id": "which",
+    "say": "Myanmar is filled for the book’s “Burmah”. Sindh, where the book says the bird has been procured, and the Himalayas, a range of mountains, are not drawn.",
+    "on": [
+     "range7",
+     "range8"
+    ]
+   },
+   "map_note": {
+    "text": "Filled from a book of 1880 alone: Sri Lanka, India and Myanmar. Sindh, where the book says the bird has been procured, is not filled: it is listed as named in the book and not drawn. Asia’s tropical and subtropical parts, and Southeast Asia and South Asia, which the first line below names as wide regions, are not filled as regions: of their lands the map fills only the three that the book names, so it shows less than that line says.",
+    "of": [
+     "map1",
+     "map2",
+     "map3",
+     "nd2",
+     "rng1"
+    ]
+   },
+   "tiles": [
+    {
+     "line": {
+      "id": "rng1",
+      "say": "It is found across the tropical and subtropical parts of Asia. Its wide range lies in Southeast Asia and South Asia, and several subspecies are told apart within it.",
+      "on": [
+       "wp:lead/p1/s1",
+       "wp:Taxonomy_and_systematics/p3/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "rng2",
+      "say": "An 1880 book on the birds of Sri Lanka calls it ubiquitous there: it lives over the whole island, whatever the place is like, from the sea-coast to the highest parts of the upper hills.",
+      "on": [
+       "range3"
+      ]
+     },
+     "more": {
+      "id": "rng2b",
+      "say": "Of India the same book says that it is spread through the whole country as far as the Himalayas, and from there into Burma, which it spells “Burmah”.",
+      "on": [
+       "range7"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "conservation",
+   "tiles": [
+    {
+     "status": {
+      "id": "status",
+      "wd": "P141"
+     }
+    },
+    {
+     "line": {
+      "id": "con1",
+      "say": "Many eggs and chicks die: lizards, cats, rodents, crow-pheasants and other hunters prey on them.",
+      "on": [
+       "wp:Breeding/p3/s3"
+      ]
+     },
+     "more": {
+      "id": "con2",
+      "say": "The plaintive cuckoo is sometimes a parasite of its nests.",
+      "on": [
+       "wp:Breeding/p3/s8"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "fun",
+   "facts": [
+    {
+     "head": {
+      "id": "ff1",
+      "say": "Flowers can make its head look golden: a bird that visits them for nectar is sometimes covered in pollen.",
+      "on": [
+       "wp:Behaviour_and_ecology/p1/s7"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff2",
+      "say": "An 1880 book on the birds of Sri Lanka says the coir in its nests is mostly pulled from the mats on the verandahs of houses, near which the nest is often built.",
+      "on": [
+       "nest6"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff3",
+      "say": "Rudyard Kipling put a tailorbird couple into his Jungle Book: the two are key characters of the story “Rikki-Tikki-Tavi”. Of the wife it is said that she pretended to be hurt; real tailorbirds are not known to do that.",
+      "on": [
+       "wp:In_culture/p1/s1",
+       "wp:In_culture/p1/s2"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "names",
+   "tiles": [
+    {
+     "line": {
+      "id": "nam1",
+      "say": "“Straight-cutting” is what Orthotomus means. As for sutorius, that word is a “cobbler” rather than a “tailor”.",
+      "on": [
+       "wp:Taxonomy_and_systematics/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam2",
+      "say": "Kipling’s tailorbird is named Darzee: in Urdu and Hindi the word means “tailor”.",
+      "on": [
+       "wp:In_culture/p1/s1"
+      ]
+     },
+     "more": {
+      "id": "nam2b",
+      "say": "Tuntuni, a local name of the bird, gave a classic Bengali book of folk tales for children its title: “Tuntunir Boi”, by Upendrakishore Ray.",
+      "on": [
+       "wp:In_culture/p1/s3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam3",
+      "say": "An 1880 book heads its account “The Indian Tailor-bird”. Among the names it lists are Tavik, a Sinhalese name it says comes from the note; Tuntuni; and Patia, which it gives as literally “Leaf-bird”.",
+      "on": [
+       "H:s",
+       "voice1",
+       "name12"
+      ]
+     }
+    }
+   ]
+  }
+ ],
+ "status_read": [],
+ "candidates": [
+  {
+   "say": "Wikidata has a “litter size” of 3.5.",
+   "on": [
+    "wd:P7725"
+   ],
+   "why": "no whole number: by its look a mean, and the item does not say so; a page may not show it as a count. The article’s clutch and the book’s stand"
+  },
+  {
+   "say": "Wikidata has 12 days for the eggs.",
+   "on": [
+    "wd:P7770"
+   ],
+   "why": "its source is the Handbook of the Birds of the World, a work this site links and never copies; the article’s figure, which is the same, stands"
+  },
+  {
+   "say": "Young birds are duller than grown ones.",
+   "on": [
+    "wp:Description/p1/s8"
+   ],
+   "why": "left out for length: Size and look has its four tiles"
+  },
+  {
+   "say": "Wings short and rounded, legs strong, bill sharp, its upper half curved at the tip.",
+   "on": [
+    "wp:Description/p1/s3"
+   ],
+   "why": "left out for length; the colours and the tail tell the bird better"
+  },
+  {
+   "say": "The dark neck patches can look like a dark gorget.",
+   "on": [
+    "wp:Description/p1/s10"
+   ],
+   "why": "“gorget” is no word for a child; the line on the patches says what they are"
+  },
+  {
+   "say": "The holes pierced in the leaf edges are tiny and do not turn the leaves brown, which helps to hide the nest.",
+   "on": [
+    "wp:Breeding/p2/s3"
+   ],
+   "why": "left out for length; the nest line already says that the nest is hard to see"
+  },
+  {
+   "say": "One nest from Sri Lanka that Casey Wood studied was lined with lint of three plants (a Bombax, a Euphorbia and Ceiba pentandra); Wood sorted the bird’s ways of working into four kinds: lacing, matting, sewing and rivetting.",
+   "on": [
+    "wp:Breeding/p2/s4",
+    "wp:Breeding/p2/s6"
+   ],
+   "why": "the lining is one nest’s, of one study; the four words would need explaining, and the lead tells the stitch"
+  },
+  {
+   "say": "Some nests are made of one big leaf with its margins rivetted; some have no leaf cradle at all.",
+   "on": [
+    "wp:Breeding/p2/s7",
+    "wp:Breeding/p2/s11"
+   ],
+   "why": "left out for length"
+  },
+  {
+   "say": "One observer’s birds left alone the cotton put out for them; Edward Hamilton Aitken got his to use cotton he supplied.",
+   "on": [
+    "wp:Breeding/p2/s12"
+   ],
+   "why": "two single observations that point two ways; the book’s verandah mats are the livelier fact of the kind"
+  },
+  {
+   "say": "A pair is on record as adopting the chicks of another pair, whose nest people had moved.",
+   "on": [
+    "wp:Breeding/p3/s7"
+   ],
+   "why": "one unusual case; left out for length"
+  },
+  {
+   "say": "The calls of two syllables are often repeated.",
+   "on": [
+    "wp:Behaviour_and_ecology/p1/s3"
+   ],
+   "why": "the block of the article’s words and the book’s line tell the voice"
+  },
+  {
+   "say": "For a roost they pick thin twigs in a tree, with cover overhead; often houses and lights were near.",
+   "on": [
+    "wp:Behaviour_and_ecology/p2/s2"
+   ],
+   "why": "cut to bring the page under 60 statements; the line on the roost keeps the livelier half"
+  },
+  {
+   "say": "Its family was earlier the Sylviidae; newer molecular studies put it among the Cisticolidae, beside Prinia and Cisticola.",
+   "on": [
+    "wp:Taxonomy_and_systematics/p2/s1"
+   ],
+   "why": "cut to bring the page under 60 statements: families are no line for a child, and the lead names the Prinia warblers for their nests"
+  },
+  {
+   "say": "The 1880 book has it going up into the hills in the south of the peninsula, though not as high as in Sri Lanka.",
+   "on": [
+    "range6"
+   ],
+   "why": "the passage says “the peninsula” and not whose; a place inside a land the map fills whole"
+  },
+  {
+   "say": "The 1880 book calls it common in Guzerat and the Mount-Aboo district, generally distributed in Tenasserim where the land is cultivated, and procured as far south as Mergui.",
+   "on": [
+    "range7",
+    "range8"
+   ],
+   "why": "places inside lands the map fills whole; left out for length"
+  },
+  {
+   "say": "In the island’s Central Province the book has breeding begin somewhat later than in the west and south, and in the north in the cool season of the north-east monsoon.",
+   "on": [
+    "nest3"
+   ],
+   "why": "left out for length; the line on the season keeps the west and south"
+  },
+  {
+   "say": "In the low country, the book says, a shady tree with large leaves is usually chosen for the nest, the “Lettuce”-tree above all; the leaves are picked about 4 or 5 feet from the ground.",
+   "on": [
+    "nest4",
+    "size9"
+   ],
+   "why": "the “Lettuce”-tree is on the page under Habitat; the height is a measure of the book’s and would have to stand in its own words"
+  },
+  {
+   "say": "The book has the bird hopping about the shrubs in the heat of the day, swaying its tail to and fro and repeating notes it calls rather tiresome.",
+   "on": [
+    "voice2"
+   ],
+   "why": "left out for length; the tail is told under Size and look, the voice under Behaviour"
+  },
+  {
+   "say": "The book calls the bird a great favourite among Europeans living on the island.",
+   "on": [
+    "habitat2"
+   ],
+   "why": "says more of the book’s readers than of the bird"
+  },
+  {
+   "say": "The book lists more names: a French one of Sonnerat’s that places the bird in China, Long-tailed Warbler, the Rufous-headed Tailor-bird, Phutki (marked “Hind.”) and Likku jitta (Telugu).",
+   "on": [
+    "name11",
+    "name12"
+   ],
+   "why": "names without a meaning given are no line for a child; the French name would have to be translated by the page, and its China is a name, not a place the book gives the bird"
+  },
+  {
+   "say": "The book’s other measures of the male: wing 1·8 to 1·9, tail 2·0 to 2·5 with the centre feathers 0·75 to 0·8 longer than the rest, tarsus 0·75, middle toe and claw 0·55, bill to gape 0·65 to 0·7; of the female: length 4·1 to 4·2 inches, wing 1·7.",
+   "on": [
+    "size13"
+   ],
+   "why": "the quotation on the page keeps the male’s length, with the book’s own remark on the tail in the breeding season; the female stands in the line before it as smaller"
+  }
+ ],
+ "not_found": [
+  {
+   "id": "nf-span",
+   "what": "wingspan",
+   "none": "a wingspan.",
+   "looked": "Wikipedia, “Common tailorbird”, the revision of 22 August 2026: no sentence gives one. Wikidata, item Q795556, as it stood on 11 September 2026: no wingspan. Legge, 1880, vol. 1, pp. 517–519: the folded wing only (“wing 1·8 to 1·9”); no spread of the wings is given."
+  }
+ ],
+ "doubts": [
+  "The picture: the packet names no figure of the book, so the page has no hero and opens with its lead and a ruler of one row (the length).",
+  "The map, the book’s fills (Legge, 1880; all “Lives”): Sri Lanka for “ubiquitous in Ceylon, inhabiting the whole island”; India for “In India this little bird is spread throughout the whole country”; Myanmar for “thence into Burmah and Tenasserim” (Burmah is the land’s older name; Tenasserim is a part of it). The article does not name Myanmar; it lies beside India and inside Southeast Asia, which the article names, so ruling 2 does not keep it plain.",
+  "Pakistan, between the rulings: the book names Sindh alone, a part of today’s Pakistan for which the set has no area, and says of it only that the bird has been procured there: a record of birds taken, weaker than the “common” it gives Guzerat in the same sentence, though not “once” and not a straggler. A first form of the map filled Pakistan whole for that part; the second reader of round 601 read the fill false, because Sindh is a province and no older or shorter name of Pakistan. So Pakistan is not filled: Sindh stands in not_drawn, and the line under the legend and the line under the map both name it. The reason shown with it: two reasons hold (no area of the set bears the name; the book gives a record only). The first met a doubt in rounds 602 and 603, because a reader who has the passage alone cannot see the set; the reason on the page is the second, which the passage itself carries (read true in 604). The article does not name Pakistan either; it lies inside South Asia, which the article names. A finding for the builder: no source in hand names the land, so it stays plain.",
+  "The regions: the article gives the range as the tropical and subtropical parts of Asia, and as Southeast Asia and South Asia; of single lands it names only India and Sri Lanka, both for breeding months, and both filled by the book already. The set has the two regions as areas (Southern Asia, South-Eastern Asia), but a place from a sentence may not hold a land that the book fills, so neither region can be filled beside the book’s lands; and filled whole they would paint Iran, the Maldives, the Philippines and all of Indonesia on a sentence that speaks of subspecies. So no place rests on a sentence, the map shows less than the first line of Range says (ruling B), and the line under the map says so. A finding for the builder: whether the two regions should be drawn.",
+  "Not drawn, and why: the Himalayas (a range of mountains; in not_drawn, with the book’s words on how high it breeds there); Sindh (above); Guzerat, the Mount-Aboo district, Tenasserim, Mergui and the hills in the south of the peninsula (places inside lands that are filled whole; nothing is drawn for them); the China of Sonnerat’s French name and the “Nepal.” after the name Patia (names of the bird, not places the book gives it).",
+  "Length: the article has 10 to 14 cm; the book’s male is 4·2 to 5·0 inches and its female 4·1 to 4·2, which lies inside the article’s span. The article’s stands on the ruler, the book’s male in a line in its own unit; the female is told as smaller, in the book’s words, without her figures.",
+  "Whose measures: the passage of measures (size13) does not say which birds were measured, the island’s or India’s, so the page calls them the book’s measures of the grown male and says only that the book is one of the birds of Sri Lanka.",
+  "Weight: the article has 6 to 10 grams; Wikidata has 7.5 gram, marked adult weight, from the Handbook of the Birds of India and Pakistan. They agree; the article’s stands as the figure and Wikidata’s right under it.",
+  "Wingspan: no source in hand gives one (the book measures the folded wing); the game card prints 13 cm, which is not shown. A not_found note says what was read.",
+  "Clutch: the article gives three eggs as usual; the book has generally three, sometimes four; Wikidata’s 3.5 is a mean by its look and may not be shown. The name over the figure carries “usually” for the article’s “usual”, and the book’s words stand under it.",
+  "Days on the eggs: the article’s figure and Wikidata’s agree; Wikidata’s rests on a work this site only links and is not shown.",
+  "Who sits on the eggs: the article itself reports two accounts (the female alone; both sexes) and does not choose; the page tells both.",
+  "Breeding months in Sri Lanka: the article has two main spells and breeding possible all year; the 1880 book has about March until November in the west and south. They overlap and do not contradict; both are on the page, each as its source’s.",
+  "The male’s long tail feathers: the article hedges the finding (the sexing of the museum birds has been questioned), and the page keeps the hedge in brackets. The 1880 book gives the male’s length “according to length of tail in breeding-season”, which fits.",
+  "Bombax and Salmalia: the article names the two side by side as flowers visited for nectar, without saying what they are; the page does the same.",
+  "Crow-pheasants: the article’s word for one of the nest robbers, with no other name beside it; the page keeps the word.",
+  "The story: the article calls the collection Kipling’s Jungle Book and the story by its name; the page says no more of either than the article does.",
+  "“Nepal.” after the name Patia and “Beng.” after Tuntuni are the book’s abbreviations; the page gives Patia with the book’s translation and Tuntuni without a language, and tells the Bengali book of tales from the article.",
+  "S3: no sentence of the article speaks of a status; status_read is empty. The sentences on lost eggs and on the cuckoo tell of dangers to nests, not of a status.",
+  "Food pictures: “insects” under the beetle is a pair read before (a stand-in, named under the pictures); “larvæ” under the maggot picture is a new pair, to be read by the reader of pictures. Nectar has no picture in the build and is told in a line.",
+  "Length of the page: 58 statements and about 1,360 words on the face, above the 900 to 1,000 a page with a map usually has: twenty-three statements rest on the book, whose lines tell an old writer’s own observations at some length, and the line under the map has to name Sindh and three wide regions that are not filled."
+ ]
+}

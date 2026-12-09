@@ -1,0 +1,49 @@
+{
+ "schema": "bird-side/1",
+ "scientific": "Aratinga solstitialis",
+ "common": "Sun Parakeet",
+ "card": {
+  "id": 688,
+  "common": "Sun Parakeet",
+  "set": "americas",
+  "points": 6.0,
+  "wingspan_cm": 46,
+  "egg_limit": 3.0,
+  "nest": "cavity",
+  "habitats": [
+   "forest",
+   "grassland"
+  ],
+  "food": {
+   "seed": 1,
+   "fruit": 2
+  },
+  "food_or": false,
+  "food_alt": false,
+  "continents": [
+   "South America"
+  ],
+  "fact_line": "This parakeet is endangered in the wild due to trapping for the caged-bird trade.",
+  "power": "For each bird on your player mat with a [cavity] nest, draw 1 new bonus card. Keep 1 and discard the rest.",
+  "color": "white",
+  "predator": false,
+  "from": "the site’s repository (github.com/navarog/wingsearch), src/assets/data/master.json at commit a9ccdc7 of its master branch (4 Dec 2026, 18:32 UTC)"
+ },
+ "names": [],
+ "headings": [],
+ "items": [],
+ "book": "none",
+ "look": {
+  "file": "look/Aratinga solstitialis.json",
+  "result": "a heading carries the species word under another genus: read the leaf",
+  "volumes_searched": 27,
+  "volumes_not_searched": 0,
+  "headings_found": 1,
+  "lines_to_read": 5,
+  "read_by_a_person": "Read on the text layer, 7 Dec 2026, every leaf the look names. None is this bird’s: Gray’s Genera of Birds, vol. 3, has the line “Conurus solstitialis.” in a list of names (leaf 486; leaf 479 is a list too), a bare name with nothing under it; the headings are a wren’s (“TROGLODYTES SOLSTITIALIS”, Sclater and Salvin 1869, leaf 103) and the Blue-fronted Ground Parrakeet’s (Swainson’s Zoological Illustrations, vol. 1, leaf 139). No account of this bird in a held book."
+ },
+ "page": {},
+ "left_out": [],
+ "dropped": [],
+ "uses": []
+}

@@ -1,0 +1,835 @@
+{
+ "about": "A second reader’s verdict on every line, note, title and name of a page in sections. Each reading is held to the very words read: “key_sha256” is the SHA-256 of the line, then “ ⟵ ”, then the words it rests on joined by “ ¦ ” (sections.reading_key); the generator makes those words anew from the pinned sources and looks the hash up. “rests_on” names where those words stand. The grounds themselves are not kept (they may be sentences of Wikipedia’s); a reader’s note is kept with any row of five words or more of such a sentence cut short. Written by tools/sections_readings.py.",
+ "readings": [
+  {
+   "bird": "Heliothryx auritus",
+   "fact": "lead1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "This hummingbird gets at nectar in two ways. It puts its bill inside the flower, or it pierces the flower at its base and “robs” the nectar.",
+   "key_sha256": "8fe056a6690a605271ef47fb1789778a7a856e0aaa7276bdb82f9a069ae69a62",
+   "note": "The source says 'both by inserting […]'. Leaving out 'a variety of […]' is not a fault.",
+   "rests_on": [
+    "wp:Food_and_feeding/p1/s2",
+    "wp:lead/p1/s1"
+   ]
+  },
+  {
+   "bird": "Heliothryx auritus",
+   "fact": "lead2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Among the hummingbirds it belongs to the group called the mangoes.",
+   "key_sha256": "7985fcc8e7fed584a96271964ff7addae184104d8963edd34c69664cad2e4fec",
+   "note": "The source says 'a species of […]'.",
+   "rests_on": [
+    "wp:lead/p1/s1"
+   ]
+  },
+  {
+   "bird": "Heliothryx auritus",
+   "fact": "len",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "How long: 10.1–13.7 cm",
+   "key_sha256": "7767ad4bbbf79e71c3253111533bb94b3777c09616204639f50e1a00e67327d3",
+   "note": "The source says '10.1 to 13.7 cm ... long'. The number, unit, span and name all match.",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Heliothryx auritus",
+   "fact": "weight",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "How heavy: 4–6.3 g",
+   "key_sha256": "2edc76d0b31f1500680826ed397be3bb7cf9e69a5eef216811243fb9459bc91f",
+   "note": "The source says 'weighs 4 to […]'. The number, unit, span and name all match.",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Heliothryx auritus",
+   "fact": "look1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In the nominate subspecies the male is a bright, shiny green above and pure white below. His tail is long and pointed: darkish blue down the middle, white at the sides.",
+   "key_sha256": "bcbefbbf1ef1acd75de0a7aa640597bc8bb09fee24631bb614863786b265d175",
+   "note": "The source says 'nominate male has […]'.",
+   "rests_on": [
+    "wp:Description/p1/s2"
+   ]
+  },
+  {
+   "bird": "Heliothryx auritus",
+   "fact": "look2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A black patch lies below the eye, and the feathers that cover its ears glitter purple. The bill is black, straight and short.",
+   "key_sha256": "8afee6e85de65aad258d8d00309fa08807fb06661a7b31f0c2e63f9b261111e2",
+   "note": "The source says 'black patch below […]'. 'Feathers that cover its ears' is a plain rendering of 'ear coverts'.",
+   "rests_on": [
+    "wp:Description/p1/s3"
+   ]
+  },
+  {
+   "bird": "Heliothryx auritus",
+   "fact": "look3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The female looks similar, but her face has no purple. Greyish dots mark her throat and breast, and in her tail the outer three pairs of feathers are black-banded at the base.",
+   "key_sha256": "5fc104d269d0d0035fd6d80e015f639918bde0a1d88fb38637f74280d85a0169",
+   "note": "The source says 'female is similar […]'.",
+   "rests_on": [
+    "wp:Description/p1/s4"
+   ]
+  },
+  {
+   "bird": "Heliothryx auritus",
+   "fact": "look3b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Young birds look like the female, except for cinnamon edges on the feathers of their upper side.",
+   "key_sha256": "6397bc6e814bea4e3fdfee6482523676987e9a3331d2ff1bdeee8f0ef84960b7",
+   "note": "The source says 'Immatures have cinnamon […]'.",
+   "rests_on": [
+    "wp:Description/p1/s5"
+   ]
+  },
+  {
+   "bird": "Heliothryx auritus",
+   "fact": "look4",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In the subspecies auriculatus there is green on the male’s chin and on the sides of his throat.",
+   "key_sha256": "f0e0844e8d8d5e866052191199aa777e745574d0fc34badc01d5a398e03b0c86",
+   "note": "The source says 'The male H […]'.",
+   "rests_on": [
+    "wp:Description/p1/s6"
+   ]
+  },
+  {
+   "bird": "Heliothryx auritus",
+   "fact": "look4b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In the subspecies phainolaemus the green of the male’s throat and chin varies, and the female lacks the grey spots that the nominate female has on her underside.",
+   "key_sha256": "0680da9a77ec9989d6a425a51bad95344e242bcf08eebb5a3c46a0ded22a9631",
+   "note": "The source says 'male H. a […]'.",
+   "rests_on": [
+    "wp:Description/p1/s7"
+   ]
+  },
+  {
+   "bird": "Heliothryx auritus",
+   "fact": "hab1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its home is wet forest, primary and secondary alike. It lives inside the forest and at its edges too.",
+   "key_sha256": "d6a850392d999a10dd902dd0c16e6d564a0acb3fc176e55d81eb6e2d208b6adc",
+   "note": "Grounds: 'inhabits the interior […]'. The line restates this without adding anything.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s6"
+   ]
+  },
+  {
+   "bird": "Heliothryx auritus",
+   "fact": "elev1",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Most common below […]",
+   "key_sha256": "f2daf12ad7875a788b24e1c131d1ef799b930a18039bcb3295c12d0c5213f57b",
+   "note": "Grounds: 'most common below […]'. The number, unit and hedge match.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s7"
+   ]
+  },
+  {
+   "bird": "Heliothryx auritus",
+   "fact": "elev2",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "It occurs: up to 800 m",
+   "key_sha256": "1a010ff406ee8cd4c3d95cf941dd71d2f3a12afe0123f833d93337e0bfbac0b4",
+   "note": "Grounds: 'it occurs as […]'. 'Up to 800 m' says the same.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s7"
+   ]
+  },
+  {
+   "bird": "Heliothryx auritus",
+   "fact": "food1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Flowering plants of various kinds give it its nectar.",
+   "key_sha256": "72c18875b01e17adcc609bdfb93e0eb9ab7a77b961ff5f585d1929e698ecf9cf",
+   "note": "Grounds: 'takes nectar from […]'. The line leaves out how it feeds, which is allowed.",
+   "rests_on": [
+    "wp:Food_and_feeding/p1/s2"
+   ]
+  },
+  {
+   "bird": "Heliothryx auritus",
+   "fact": "clutch",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Eggs in a clutch: 2 eggs",
+   "key_sha256": "e3328b0c93d3dd195f3ff2f21573a0d5f35a8fab82987e26495152c1affc3a6d",
+   "note": "Grounds: 'The clutch size […].'",
+   "rests_on": [
+    "wp:Breeding/p1/s4"
+   ]
+  },
+  {
+   "bird": "Heliothryx auritus",
+   "fact": "incub",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Sitting on the eggs: 15–16 days",
+   "key_sha256": "cafd975f9aa88885528e2491bcc4fb33b715d97842efd6cd4008d130ea0f4ad2",
+   "note": "Grounds: 'The incubation time […]'. The span matches.",
+   "rests_on": [
+    "wp:Breeding/p1/s5"
+   ]
+  },
+  {
+   "bird": "Heliothryx auritus",
+   "fact": "fledge",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "From hatching to fledging: 23–26 days",
+   "key_sha256": "0185d81425b99f080c7e0d8ea81c7ce843b5e07829d5c0da21ed96d56007857d",
+   "note": "Grounds: 'fledging 23 to […]'. The span and the reference point match.",
+   "rests_on": [
+    "wp:Breeding/p1/s5"
+   ]
+  },
+  {
+   "bird": "Heliothryx auritus",
+   "fact": "nest1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The nest is a little cup built of plant down. It sits on an upright branch, usually 3 to 30 m above the ground.",
+   "key_sha256": "61143570258b1fdd2b76c6c5bffc833edf15a8649fbc2c790df20bd7435e26e4",
+   "note": "Grounds: 'small cup nest […]'. The hedge 'usually' is kept.",
+   "rests_on": [
+    "wp:Breeding/p1/s3"
+   ]
+  },
+  {
+   "bird": "Heliothryx auritus",
+   "fact": "eggs1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The nest is built, the eggs are sat on and the young are cared for by the female alone.",
+   "key_sha256": "657544548d11e27be95e4523373cc766020b2b39557bb4fc310a77b5650dee15",
+   "note": "Grounds: 'The female alone […].'",
+   "rests_on": [
+    "wp:Breeding/p1/s2"
+   ]
+  },
+  {
+   "bird": "Heliothryx auritus",
+   "fact": "eggs1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A bird is in its second year when it first breeds.",
+   "key_sha256": "e737c04fc0c1512d76dc49238ea48669fe4bdd2169f47140c19275cc081aa8e2",
+   "note": "Grounds: 'It breeds for […].'",
+   "rests_on": [
+    "wp:Breeding/p1/s6"
+   ]
+  },
+  {
+   "bird": "Heliothryx auritus",
+   "fact": "beh1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It mostly looks for food in the middle storey of the forest and up in the canopy. In terra firme forest, though, it will feed at every level.",
+   "key_sha256": "ba13aab24615e63221dbda21e3814db59af2589b4315e3ac3b0eb42d0ae53cf5",
+   "note": "Matches \"mostly forages in […]\"; the hedge \"mostly\" is kept.",
+   "rests_on": [
+    "wp:Food_and_feeding/p1/s1"
+   ]
+  },
+  {
+   "bird": "Heliothryx auritus",
+   "fact": "beh2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Among its calls are a “tsit”, short and high-pitched, and a richer “tchip”. It repeats them at intervals.",
+   "key_sha256": "0cbf96e05303a9eb6650fbfb6a3480a83f7a6f1402dfa819da4cf8c31756cdd1",
+   "note": "Matches \"calls include a […]\"; \"include\" is kept as \"Among its calls\".",
+   "rests_on": [
+    "wp:Description/p2/s1"
+   ]
+  },
+  {
+   "bird": "Heliothryx auritus",
+   "fact": "beh3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It is believed to stay in the same place all year. Still, reports from southern Brazil tell of some irregular movements.",
+   "key_sha256": "6b97e7e52185e80c232d03a276f2948de1397cc3feffd70c3e67d2cd637fd6f4",
+   "note": "\"believed to be sedentary\" and \"some irregular movements […]\" are kept, hedges included.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p2/s1"
+   ]
+  },
+  {
+   "bird": "Heliothryx auritus",
+   "fact": "which",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Colombia, Ecuador, Venezuela, Peru and Bolivia are filled whole, though the sentences name only the south-east of Colombia, the east of Ecuador and of Peru, the north-east of Venezuela and the centre of Bolivia. Pará and Maranhão are filled whole too, where the sentence says “south of the Amazon”. “The Guianas” is drawn as Guyana, Suriname and French Guiana.",
+   "key_sha256": "1384628cd6bf753bb62236e526f61b138488a42bb9067d25b5d5dce23f45cfe4",
+   "note": "The line rightly says the sentences name only \"southeastern Colombia\", \"eastern Ecuador\", \"eastern Peru\", \"northeastern Venezuela\" and \"central Bolivia\", and that Pará and Maranhão are qualified \"south of the Amazon\". The legend draws \"the Guianas\" as Guyana, Suriname and French Guiana, as the line says.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s2",
+    "wp:Distribution_and_habitat/p1/s4"
+   ]
+  },
+  {
+   "bird": "Heliothryx auritus",
+   "fact": "rng1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Of the countries on the South American mainland, only four are without it: Uruguay, Paraguay, Chile and Argentina.",
+   "key_sha256": "5525bd4624a746e9d333dcf63930fc30aab1a2abecf3a2c4f2c9c8dd1760415c",
+   "note": "\"every mainland South […]\" carries \"only four are without it\".",
+   "rests_on": [
+    "wp:lead/p1/s2"
+   ]
+  },
+  {
+   "bird": "Heliothryx auritus",
+   "fact": "rng2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The nominate subspecies lives in north-eastern Venezuela and the Guianas, in the part of northern Brazil that lies north of the Amazon, in the east of Ecuador and in south-eastern Colombia.",
+   "key_sha256": "a81e4f68927cebf3b5f8b8d2baaf3d718dbba1db847e334c75ea72a95ca460ef",
+   "note": "Every area named (\"southeastern Colombia\", \"eastern Ecuador\", \"northern Brazil north […]\", \"northeastern Venezuela\", \"the Guianas\") is the sentence's; only the order differs.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s1"
+   ]
+  },
+  {
+   "bird": "Heliothryx auritus",
+   "fact": "rng2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The subspecies phainolaemus lives south of the Amazon in two states of Brazil, Maranhão and Pará.",
+   "key_sha256": "e868eb5a31f466b2a955797a971e160c891caddbb2606cfca903ca6bee50da49",
+   "note": "\"found in the […]\".",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s2"
+   ]
+  },
+  {
+   "bird": "Heliothryx auritus",
+   "fact": "rng3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Two separate populations make up the subspecies auriculatus. One lives in central Bolivia, in eastern Peru and, south of the Amazon, in the centre of Brazil, east to the Tapajós River.",
+   "key_sha256": "852200ea315d735ead42139b41b5e18b7b001cf177428111372513654e545477",
+   "note": "\"has two separate populations\"; \"One is in […]\".",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s3",
+    "wp:Distribution_and_habitat/p1/s4"
+   ]
+  },
+  {
+   "bird": "Heliothryx auritus",
+   "fact": "rng3b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The other lives in south-eastern Brazil, from Bahia down to the state of São Paulo and, irregularly, still further south.",
+   "key_sha256": "f77f3fbe57988267b69b2f910eed402eeb95739c1585bd418b4e215e172a0cf6",
+   "note": "\"southeastern Brazil from […]\"; the hedge \"irregularly\" is kept.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s5"
+   ]
+  },
+  {
+   "bird": "Heliothryx auritus",
+   "fact": "con1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Nobody knows how many of these birds there are. Their number is believed to be going down.",
+   "key_sha256": "193e617c6d7870f62ac5d3302b297db4c76c887ed462ea956272aaf13a7aeff7",
+   "note": "\"its population size […]\"; the hedge \"believed\" is kept.",
+   "rests_on": [
+    "wp:Status/p1/s1"
+   ]
+  },
+  {
+   "bird": "Heliothryx auritus",
+   "fact": "con2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its range is very large, and the bird is found in several protected areas. In parts of that range it is considered fairly common.",
+   "key_sha256": "4b853e69a492eb85dcc45828f4fe4727e14b2eb17502ae903cf288cad1264b04",
+   "note": "The ground says 'very large range […]'. The line keeps the hedge 'in parts of it'.",
+   "rests_on": [
+    "wp:Status/p1/s2"
+   ]
+  },
+  {
+   "bird": "Heliothryx auritus",
+   "fact": "ff1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its genus name, Heliothryx, joins two Ancient Greek words: hēlios, “sun”, and thrix, “hair”.",
+   "key_sha256": "3f42a22255903ce6d81f68303b4e74528ceac12573eb5e771d1f6572311ecdee",
+   "note": "Matches 'combines the Ancient […]\"'.",
+   "rests_on": [
+    "wp:Taxonomy/p1/s5",
+    "wp:Taxonomy/p1/s4"
+   ]
+  },
+  {
+   "bird": "Heliothryx auritus",
+   "fact": "ff2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its genus has only two members: the purple-crowned fairy is one, this bird the other. Some authors used to treat the two as one species.",
+   "key_sha256": "9b8cc55a0dcd770718b1a0516850fcab228e0640e92504317dddf650ac77e954",
+   "note": "Matches 'they are the […]' and 'were treated as […]'.",
+   "rests_on": [
+    "wp:Taxonomy/p3/s1"
+   ]
+  },
+  {
+   "bird": "Heliothryx auritus",
+   "fact": "ff2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Unlike that other fairy, it also eats small insects, caught in flight.",
+   "key_sha256": "40db0f49f29d26be3305f5f551f76294c5ea5ce879b49cc8fd9305766c7665e0",
+   "note": "Matches 'It also feeds […]'.",
+   "rests_on": [
+    "wp:Food_and_feeding/p1/s3"
+   ]
+  },
+  {
+   "bird": "Heliothryx auritus",
+   "fact": "ff3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It breeds all through the year.",
+   "key_sha256": "e44c6a8b1bc2aa59322d78a409a249697bc943af07d3fadff29a017fdfde62b1",
+   "note": "Matches 'breeds throughout the year'.",
+   "rests_on": [
+    "wp:Breeding/p1/s1"
+   ]
+  },
+  {
+   "bird": "Heliothryx auritus",
+   "fact": "nam1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Johann Friedrich Gmelin, a German naturalist, formally described the bird in 1788. He named it Trochilus auritus: Trochilus was the genus where he placed all the other hummingbirds too.",
+   "key_sha256": "4d2b845e3ca2ad15ac8afaa9a77c550b21ddef853af290cf742937cfcce0175b",
+   "note": "Matches 'formally described in […]' and 'placed it with […]'.",
+   "rests_on": [
+    "wp:Taxonomy/p1/s1",
+    "wp:Taxonomy/p1/s2"
+   ]
+  },
+  {
+   "bird": "Heliothryx auritus",
+   "fact": "nam1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "His description rested on two older ones: one that Mathurin Jacques Brisson gave in 1760, the other the Comte de Buffon’s, of 1779.",
+   "key_sha256": "6efa0a37f37e96932ca0c1cd012215cc34fe13e64d4a52cb64054d0c69a036fc",
+   "note": "Matches 'based his description on ... described by Mathurin […]'.",
+   "rests_on": [
+    "wp:Taxonomy/p1/s3"
+   ]
+  },
+  {
+   "bird": "Heliothryx auritus",
+   "fact": "nam2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Auritus is Latin and means “-eared”.",
+   "key_sha256": "0555b0a130fdfa2cddf6e1ac2540f419eb1dc8c37268e8ca2e16494b6686b09b",
+   "note": "Matches 'The specific epithet […]\"'.",
+   "rests_on": [
+    "wp:Taxonomy/p1/s6"
+   ]
+  },
+  {
+   "bird": "Heliothryx auritus",
+   "fact": "nam2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Friedrich Boie, a German zoologist, introduced its present genus, Heliothryx, in 1831.",
+   "key_sha256": "de280e49b2b6f88194f3cfc561e645b4cbc7d3f65274e1c180989b042c2479a0",
+   "note": "Matches 'genus Heliothryx that […]'.",
+   "rests_on": [
+    "wp:Taxonomy/p1/s4"
+   ]
+  },
+  {
+   "bird": "Heliothryx auritus",
+   "fact": "nam3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It has three recognised subspecies.",
+   "key_sha256": "a8129998b83b905cb6eb2f1c9a0bb045822b63db2f5378cea2abdc63d7d8c705",
+   "note": "Matches 'Three subspecies are recognised'.",
+   "rests_on": [
+    "wp:Taxonomy/p2/s1"
+   ]
+  },
+  {
+   "bird": "Heliothryx auritus",
+   "fact": "nam3b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Cayenne, in French Guiana, is its type locality.",
+   "key_sha256": "1e360f82fa853464bcc77c95991d67f25413e1d82ac38d91f8c5e03c0d472aa7",
+   "note": "The ground says \"The type locality […].\" The line says the same.",
+   "rests_on": [
+    "wp:Taxonomy/p1/s7"
+   ]
+  },
+  {
+   "bird": "Heliothryx auritus",
+   "fact": "nf-span",
+   "kind": "none",
+   "round": "601",
+   "verdict": "true",
+   "line": "Looked for, and not found: a wingspan. Read for it: Wikipedia, “Black-eared fairy”, the revision of 28 September 2025: no sentence, list, table or caption gives one. Wikidata, item Q521821, as it stood on 16 October 2026: no wingspan.",
+   "key_sha256": "72d1978decddaef96699c04faa5146fa516691725ccb83c82085e8610ab35aa6",
+   "note": "No sentence, list, caption or box row of the article gives a wingspan. Wikidata Q521821 has no P2050 statement; it gives only a status, an incubation period and a map image."
+  },
+  {
+   "bird": "Heliothryx auritus",
+   "fact": "note-1",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "Both figures are elevations: how high up the land is.",
+   "key_sha256": "9528a1ab08f6b8b15fa241f956eabe331b42b6ec5c756d3fef6dd0946695c806",
+   "note": "\"In elevation it […]\": both figures are elevations.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s7",
+    "wp:Distribution_and_habitat/p1/s7"
+   ]
+  },
+  {
+   "bird": "Heliothryx auritus",
+   "fact": "note-2",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "A beetle stands for “insects”: the bird also feeds on small ones.",
+   "key_sha256": "a5fc3b043b1febe1397d29f2a16fefc70a1472f4f407c9d5244a01ca0be4617f",
+   "note": "\"It also feeds […]\" carries \"the bird also feeds on small ones\"; leaving out \"on the wing\" is an allowed omission. The beetle is a fair stand-in for the word \"insects\".",
+   "rests_on": [
+    "wp:Food_and_feeding/p1/s3"
+   ]
+  },
+  {
+   "bird": "Heliothryx auritus",
+   "fact": "note-3",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "Filled only for sentences of Wikipedia’s. Colombia, Ecuador, Venezuela, Peru and Bolivia are each filled whole, though the lines below name only a part of each; the Guianas are filled as three lands. Brazil is filled in its parts only: the two states named for one subspecies. Its north beyond the Amazon, its centre and its south-east have no fill of their own; Bahia and São Paulo are named only as the two ends of the stretch where a separate population lives. The four countries without the bird, in the first line below, are left plain.",
+   "key_sha256": "cd45c2da83de4d2db83202fd16ffe700c3cf4e7d86ff97628d8a8336bbe69f6f",
+   "note": "The map fills Colombia, Ecuador, Venezuela, Peru and Bolivia whole for \"southeastern\", \"eastern\", \"northeastern\" and \"central\"; it fills the Guianas as three lands and Brazil only as Pará and Maranhão. Bahia and São Paulo stand only as the ends in \"from Bahia south […]\". The note does not say that Pará too is filled whole though the sentence gives only its part \"south of the Amazon\"; that is an omission, not a fault.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s2",
+    "wp:Distribution_and_habitat/p1/s2",
+    "wp:Distribution_and_habitat/p1/s4",
+    "wp:Distribution_and_habitat/p1/s4",
+    "wp:lead/p1/s2",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s2",
+    "wp:Distribution_and_habitat/p1/s3",
+    "wp:Distribution_and_habitat/p1/s4",
+    "wp:Distribution_and_habitat/p1/s5"
+   ]
+  },
+  {
+   "bird": "Heliothryx auritus",
+   "fact": "map-1",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Colombia” is filled and listed under “Lives”, for these words of Wikipedia’s: “Colombia”. The page fills it by this clause of its rule: the sentence names a part of the land; a part fills the land whole, as a book’s part does.",
+   "key_sha256": "74f04ccc7039e542b051f9ee04c46716ab513626cf3d33f922bd1d2638f203f4",
+   "note": "\"found from southeastern Colombia\": the sentence says the bird lives in a part of Colombia, which the rule fills whole.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s1"
+   ]
+  },
+  {
+   "bird": "Heliothryx auritus",
+   "fact": "map-2",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Ecuador” is filled and listed under “Lives”, for these words of Wikipedia’s: “Ecuador”. The page fills it by this clause of its rule: the sentence names a part of the land; a part fills the land whole, as a book’s part does.",
+   "key_sha256": "63a068c7ede8678ea8c7d28f252510004899edd521b679256aa83f25cc4f7829",
+   "note": "\"eastern Ecuador\" is named as a place where the nominate subspecies is found; it is a part of Ecuador, which the rule fills whole.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s1"
+   ]
+  },
+  {
+   "bird": "Heliothryx auritus",
+   "fact": "map-3",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Venezuela” is filled and listed under “Lives”, for these words of Wikipedia’s: “Venezuela”. The page fills it by this clause of its rule: the sentence names a part of the land; a part fills the land whole, as a book’s part does.",
+   "key_sha256": "4427ce259ab7bfb744600aea36bdb4ea79ab01eda0dc1d78d17ab3f53c05d0c9",
+   "note": "\"to northeastern Venezuela\" is named as part of the range where the bird is found; it is a part of Venezuela, which the rule fills whole.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s1"
+   ]
+  },
+  {
+   "bird": "Heliothryx auritus",
+   "fact": "map-4",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the areas “Guyana”, “Suriname” and “French Guiana” are filled and listed under “Lives”, for these words of Wikipedia’s: “the Guianas”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "c730ae1b6a97113b39421930f4706e8ac2c3535985eccd2b32ba23e71f0c47d8",
+   "note": "\"and through the Guianas\" names the Guianas as range without a hedge, which carries Guyana, Suriname and French Guiana.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s1"
+   ]
+  },
+  {
+   "bird": "Heliothryx auritus",
+   "fact": "map-5",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Pará” is filled and listed under “Lives”, for these words of Wikipedia’s: “Pará”. The page fills it by this clause of its rule: the sentence names a part of the land; a part fills the land whole, as a book’s part does.",
+   "key_sha256": "28cda235d55421cb45b00461c52c5c0cbda4c6b4e0d52357b3a08071ab588cd4",
+   "note": "\"found in the […]\" names only the part of Pará south of the Amazon, which the rule fills whole.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s2"
+   ]
+  },
+  {
+   "bird": "Heliothryx auritus",
+   "fact": "map-6",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Maranhão” is filled and listed under “Lives”, for these words of Wikipedia’s: “Maranhão”. The page fills it by this clause of its rule: the sentence names a part of the land; a part fills the land whole, as a book’s part does.",
+   "key_sha256": "997ced8d35b67bc89079dafeda15cb0b95d948b3f3ef27211a8ecbd6aa51d117",
+   "note": "\"found in the […]\" says the bird lives in Maranhão, at least in part, which fills it under the rule.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s2"
+   ]
+  },
+  {
+   "bird": "Heliothryx auritus",
+   "fact": "map-7",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Peru” is filled and listed under “Lives”, for these words of Wikipedia’s: “Peru”. The page fills it by this clause of its rule: the sentence names a part of the land; a part fills the land whole, as a book’s part does.",
+   "key_sha256": "66f20f47644f661804c9bd1cd91f3872b60203c674ece0a618bc55cf8ec8e9e9",
+   "note": "\"One is in […]\" names a part of Peru where a subspecies lives, which fills Peru under the part-fills-whole clause.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s4"
+   ]
+  },
+  {
+   "bird": "Heliothryx auritus",
+   "fact": "map-8",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Bolivia” is filled and listed under “Lives”, for these words of Wikipedia’s: “Bolivia”. The page fills it by this clause of its rule: the sentence names a part of the land; a part fills the land whole, as a book’s part does.",
+   "key_sha256": "63bbb4f4dc4f4a4e3107ecd609c5152bc5a6c981da0736293dcb95d553d661ed",
+   "note": "\"central Bolivia\" names a part of Bolivia where the bird lives, which fills Bolivia under the clause.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s4"
+   ]
+  },
+  {
+   "bird": "Heliothryx auritus",
+   "fact": "status-read-1",
+   "kind": "status",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wikidata gives this bird the Red List status “least concern” (from the Red List’s edition of 2021). The sentence of Wikipedia’s given as the ground states no other Red List status of the bird, and no newer year for its Red List status: the page need not show it beside Wikidata’s.",
+   "key_sha256": "eb84dde9990f1abc32d90c8404f77f1018705b5d0944a141026d5e87618d812f",
+   "note": "The sentence states only \"Least Concern\" and gives no year, so it states no other or newer Red List status.",
+   "rests_on": [
+    "wp:Status/p1/s1"
+   ]
+  },
+  {
+   "bird": "Heliothryx auritus",
+   "fact": "label-1",
+   "kind": "label",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "The nectar robber",
+   "key_sha256": "75310f38a706d1893a3483726d3c2b42410dcc00255ee20b85a901fc06d7c600",
+   "note": "The grounds say it takes nectar \"both by inserting […]\". Robbing is one of two ways, and no ground says the bird is known for it, so \"The nectar robber\" may claim more than the grounds carry.",
+   "rests_on": [
+    "wp:Food_and_feeding/p1/s2",
+    "wp:lead/p1/s1",
+    "wp:lead/p1/s1"
+   ]
+  },
+  {
+   "bird": "Heliothryx auritus",
+   "fact": "label-2",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Size and look",
+   "key_sha256": "b703832261d8d7741f738a9190642acb61afbe2a78952bc4cbd70878c5a9a859",
+   "note": "Every line under the title gives size, weight or plumage (\"10.1 to 13.7 cm\", \"4 to 6.3 g\", the colours of male, female, young and subspecies), so \"Size and look\" fits.",
+   "rests_on": [
+    "wp:Description/p1/s1",
+    "wp:Description/p1/s1",
+    "wp:Description/p1/s2",
+    "wp:Description/p1/s3",
+    "wp:Description/p1/s4",
+    "wp:Description/p1/s5",
+    "wp:Description/p1/s6",
+    "wp:Description/p1/s7"
+   ]
+  },
+  {
+   "bird": "Heliothryx auritus",
+   "fact": "label-3",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the game card, the nest is:",
+   "key_sha256": "7c898c1255a350f6cd7d997a6327e4a4e6ba263f20230c077e2a8f5872644889",
+   "note": "The game card prints \"nest: none\", and the label only introduces it.",
+   "rests_on": [
+    "card:nest"
+   ]
+  },
+  {
+   "bird": "Heliothryx auritus",
+   "fact": "label-1",
+   "kind": "label",
+   "round": "602",
+   "verdict": "true",
+   "line": "Two ways to the nectar",
+   "key_sha256": "a0376212bfcd6d72951c3cc5e8cb307a89732cc007d6189809a2e854933b5415",
+   "note": "The grounds say it takes nectar \"both by inserting […]\", which is two ways. The title claims nothing about the mangoes line that also stands under it.",
+   "rests_on": [
+    "wp:Food_and_feeding/p1/s2",
+    "wp:lead/p1/s1",
+    "wp:lead/p1/s1"
+   ]
+  },
+  {
+   "bird": "Heliothryx auritus",
+   "fact": "look2",
+   "kind": "say",
+   "round": "620",
+   "verdict": "true",
+   "line": "A black patch lies below his eye, and the feathers that cover his ears glitter purple. His bill is black, straight and short.",
+   "key_sha256": "ec741500915456925c351fdd853df58d3177f13fcbb268d54144996922682530",
+   "note": "The grounds say \"a black patch […].\" The \"It\" there follows \"The nominate male\", so \"his\" fits the grounds.",
+   "rests_on": [
+    "wp:Description/p1/s2",
+    "wp:Description/p1/s3"
+   ]
+  },
+  {
+   "bird": "Heliothryx auritus",
+   "fact": "beh2",
+   "kind": "say",
+   "round": "620",
+   "verdict": "true",
+   "line": "Among its calls are a short, high-pitched note and a richer one. It repeats them at intervals.",
+   "key_sha256": "74c4e5ce877b3056384a5a6e9a830960b2be43bb951eb4a0b90a33f4e78afdff",
+   "note": "The grounds say \"a short high […].\" The line gives this plainly and adds nothing.",
+   "rests_on": [
+    "wp:Description/p2/s1"
+   ]
+  },
+  {
+   "bird": "Heliothryx auritus",
+   "fact": "label-2",
+   "kind": "label",
+   "round": "620",
+   "verdict": "true",
+   "line": "Size and look",
+   "key_sha256": "93edd6b483f7601770a3407e841f04dbce07060eb09c29c11f311b81d60aa43b",
+   "note": "Under the title stand length (10.1–13.7 cm), weight (4–6.3 g) and plumage descriptions, so \"Size and look\" claims nothing beyond them.",
+   "rests_on": [
+    "wp:Description/p1/s1",
+    "wp:Description/p1/s1",
+    "wp:Description/p1/s2",
+    "wp:Description/p1/s2",
+    "wp:Description/p1/s3",
+    "wp:Description/p1/s4",
+    "wp:Description/p1/s5",
+    "wp:Description/p1/s6",
+    "wp:Description/p1/s7"
+   ]
+  }
+ ]
+}

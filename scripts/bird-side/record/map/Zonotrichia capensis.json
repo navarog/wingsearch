@@ -1,0 +1,40 @@
+{
+ "bird": "Zonotrichia capensis",
+ "fills": [
+  {
+   "area": "con-south-america",
+   "kind": "lives",
+   "words": "South America",
+   "fact": "map1"
+  },
+  {
+   "area": "ABW",
+   "kind": "lives",
+   "words": "Aruba",
+   "fact": "mapw1",
+   "source": "wikipedia"
+  }
+ ],
+ "not_drawn": [
+  {
+   "words": "Central",
+   "why": "with the “America” that follows, Central America: a region of several lands, named as a whole; the book’s line names none of them by itself",
+   "fact": "nd0"
+  },
+  {
+   "words": "about Buenos Ayres",
+   "why": "the neighbourhood of one city (“about”): a district, and the map fills no district by itself",
+   "fact": "nd1"
+  },
+  {
+   "words": "in Bahia Blanca",
+   "why": "one locality, as the book’s next words (“in other localities”) show; the book names it to say how the song sounds there, and the map fills no locality by itself",
+   "fact": "nd2"
+  },
+  {
+   "words": "On the treeless desert pampas the Chingolo is rarely seen",
+   "why": "plains, which are no area of the map’s set; and the book says the bird is rarely seen there",
+   "fact": "nd3"
+  }
+ ]
+}

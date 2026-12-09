@@ -1,0 +1,638 @@
+{
+ "bird": "Topaza pella",
+ "slug": "crimson-topaz",
+ "name": "Crimson Topaz",
+ "sources": {
+  "wikipedia": "Crimson_topaz",
+  "wikidata": "Q1074470"
+ },
+ "why": [
+  "The one thing the article sets this bird apart by is its size: it may rank second among all the hummingbirds, with one cousin as its only rival. So the lead is the size, with a male’s length and weight and the two sexes on a ruler of weight; the colours and the male’s long crossed tail feathers stand under Size and look, beside a ruler of the lengths.",
+  "The bird has no book and no picture: the page rests on a short article, on two statements of the item (the status, a clutch) and on the card’s nest. The article allows 32 of Wikipedia’s own words; they go to seven figures (length and weight of each sex, the male’s tail and bill, the clutch), to the five lands of the map’s legend and to one word under a food picture. The height the bird lives at, its song and the name an old drawing gave it are said in lines."
+ ],
+ "parts": [
+  {
+   "part": "lead",
+   "title": "Second largest, perhaps",
+   "tiles": [
+    {
+     "line": {
+      "id": "lead1",
+      "say": "Of all the hummingbirds, perhaps only the giant hummingbird is larger.",
+      "on": [
+       "wp:Description/p1/s3"
+      ]
+     },
+     "big": true,
+     "more": {
+      "id": "lead1b",
+      "say": "The fiery topaz, a cousin of this bird, is the only one that rivals it for second place.",
+      "on": [
+       "wp:Description/p1/s3"
+      ]
+     }
+    },
+    {
+     "figs": [
+      {
+       "kicker": "A male’s length",
+       "stat": {
+        "id": "len-m",
+        "fig": "21–23",
+        "unit": "cm",
+        "as": "21 to 23 cm",
+        "on": [
+         "wp:Description/p1/s1"
+        ]
+       }
+      },
+      {
+       "kicker": "A male’s weight",
+       "stat": {
+        "id": "w-m",
+        "fig": "11–18",
+        "unit": "g",
+        "as": "11 to 18 g",
+        "on": [
+         "wp:Description/p1/s1"
+        ]
+       }
+      }
+     ]
+    },
+    {
+     "ruler": {
+      "rows": [
+       {
+        "label": "A male’s weight",
+        "of": "w-m"
+       },
+       {
+        "label": "A female’s weight",
+        "other": true,
+        "stat": {
+         "id": "w-f",
+         "fig": "9–12.5",
+         "unit": "g",
+         "as": "9 to 12.5 g",
+         "on": [
+          "wp:Description/p1/s2"
+         ]
+        }
+       }
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "size",
+   "title": "Size and look",
+   "tiles": [
+    {
+     "ruler": {
+      "rows": [
+       {
+        "label": "A male’s length",
+        "of": "len-m"
+       },
+       {
+        "label": "A female’s length",
+        "other": true,
+        "stat": {
+         "id": "len-f",
+         "fig": "13–14",
+         "unit": "cm",
+         "as": "13 to 14 cm",
+         "on": [
+          "wp:Description/p1/s2"
+         ]
+        }
+       },
+       {
+        "label": "A male’s tail",
+        "stat": {
+         "id": "tail-m",
+         "fig": "8.6–12",
+         "unit": "cm",
+         "as": "8.6 to 12 cm",
+         "on": [
+          "wp:Description/p1/s1"
+         ]
+        }
+       },
+       {
+        "label": "A male’s bill",
+        "stat": {
+         "id": "bill-m",
+         "fig": "5",
+         "unit": "cm",
+         "as": "5 cm",
+         "on": [
+          "wp:Description/p1/s1"
+         ]
+        }
+       }
+      ],
+      "note": "A male’s length counts in his bill and his tail."
+     }
+    },
+    {
+     "line": {
+      "id": "look1",
+      "say": "A male’s head and face are velvety black, and so are the sides of his neck. Below he is bright red; his throat is golden green, with a black band round it.",
+      "on": [
+       "wp:Description/p2/s3",
+       "wp:Description/p2/s6"
+      ]
+     },
+     "more": {
+      "id": "look1b",
+      "say": "His back shimmers crimson, and on his uppertail coverts the crimson turns to gold. His wings are brown.",
+      "on": [
+       "wp:Description/p2/s3",
+       "wp:Description/p2/s4",
+       "wp:Description/p2/s7"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "look2",
+      "say": "A male’s tail is chestnut at the sides and bronzy green in the middle. Two of the chestnut feathers are lengthened, and they cross.",
+      "on": [
+       "wp:Description/p2/s3",
+       "wp:Description/p2/s5"
+      ]
+     },
+     "more": {
+      "id": "look2b",
+      "say": "In both sexes the bill is straight or curves down slightly.",
+      "on": [
+       "wp:Description/p2/s1",
+       "wp:Description/p2/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "look3",
+      "say": "A female is dark green on her head and back. Underneath, her green is lighter and has golden green mixed in; her throat is green with some crimson in it.",
+      "on": [
+       "wp:Description/p2/s8"
+      ]
+     },
+     "more": {
+      "id": "look3b",
+      "say": "Her tail’s central feathers are bronzy. Violet is the colour of the middle pair, chestnut that of the outer pair. None is lengthened as a male’s are.",
+      "on": [
+       "wp:Description/p2/s8",
+       "wp:Description/p2/s9"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "habitat",
+   "tiles": [
+    {
+     "line": {
+      "id": "hab1",
+      "say": "It lives mainly in inland rainforest, on low ground and in foothills, no higher than 500 m.",
+      "on": [
+       "wp:Distribution_and_habitat/p2/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "hab2",
+      "say": "It often visits granite outcrops, and gallery forest too: forest that lines small waterways.",
+      "on": [
+       "wp:Distribution_and_habitat/p2/s2"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "food",
+   "tiles": [
+    {
+     "line": {
+      "id": "food1",
+      "say": "Its food is the nectar of trees in flower, mainly high in the forest canopy. Vines and epiphytes give it flowers too.",
+      "on": [
+       "wp:Feeding/p1/s2"
+      ]
+     },
+     "more": {
+      "id": "food1b",
+      "say": "In Suriname it has been seen at flowering shrubs close to the ground as well.",
+      "on": [
+       "wp:Feeding/p1/s3"
+      ]
+     }
+    },
+    {
+     "tiles": [
+      {
+       "icon": "delapouite/flying-beetle",
+       "word": {
+        "id": "eat1",
+        "wpw": "wp:Feeding/p1/s4",
+        "from": "insects"
+       }
+      }
+     ],
+     "tiles_note": "A beetle stands for “insects”: the bird also catches small ones in the air."
+    },
+    {
+     "line": {
+      "id": "food2",
+      "say": "It takes these small insects in flight, high over the canopy or low down along streams.",
+      "on": [
+       "wp:Feeding/p1/s4"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "food3",
+      "say": "Males defend the patches where they feed.",
+      "on": [
+       "wp:Feeding/p1/s1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "nesting",
+   "tiles": [
+    {
+     "figs": [
+      {
+       "kicker": "Eggs in a clutch",
+       "stat": {
+        "id": "clutch",
+        "fig": "2",
+        "unit": "eggs",
+        "as": "two eggs",
+        "on": [
+         "wp:Breeding/p1/s4"
+        ]
+       },
+       "also": {
+        "label": "Wikidata has:",
+        "stat": {
+         "id": "clutch-wd",
+         "wd": "P7725"
+        }
+       }
+      }
+     ]
+    },
+    {
+     "line": {
+      "id": "nest1",
+      "say": "The nest is a cup that the female builds from spider web and the fibres of Ceiba seeds.",
+      "on": [
+       "wp:Breeding/p1/s3"
+      ]
+     },
+     "more": {
+      "id": "nest1b",
+      "say": "Often it sits on an upright branch or among vines, and often there is water below it.",
+      "on": [
+       "wp:Breeding/p1/s3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "eggs1",
+      "say": "Two eggs make up one clutch.",
+      "on": [
+       "wp:Breeding/p1/s4"
+      ]
+     },
+     "more": {
+      "id": "eggs1b",
+      "say": "The season for breeding is not the same all over its range. In the Guianas there are two.",
+      "on": [
+       "wp:Breeding/p1/s1"
+      ]
+     }
+    },
+    {
+     "card": {
+      "id": "card-nest",
+      "card": "nest"
+     },
+     "label": "On the game card, the nest is:"
+    }
+   ]
+  },
+  {
+   "part": "behaviour",
+   "tiles": [
+    {
+     "line": {
+      "id": "beh1",
+      "say": "While it breeds it mostly stays in one place. At other times it seems to wander off in search of plants in flower.",
+      "on": [
+       "wp:Movement/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "beh2",
+      "say": "Its song is a chatter of chipping notes with no steady pattern. It keeps the song up nearly without a stop all through the day, except for breaks to feed.",
+      "on": [
+       "wp:Vocalization/p1/s1"
+      ]
+     },
+     "more": {
+      "id": "beh2b",
+      "say": "It often sings perched in the canopy. Between songs it may make a short flight out and come back to the very same perch.",
+      "on": [
+       "wp:Vocalization/p1/s2"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "range",
+   "map_wikipedia": [
+    {
+     "area": "VEN",
+     "kind": "lives",
+     "rule": "named",
+     "word": {
+      "id": "mapw1",
+      "wpw": "wp:lead/p1/s2",
+      "from": "Venezuela"
+     }
+    },
+    {
+     "area": "GUY",
+     "kind": "lives",
+     "rule": "named",
+     "word": {
+      "id": "mapw2",
+      "wpw": "wp:lead/p1/s2",
+      "from": "Guyana"
+     }
+    },
+    {
+     "area": "SUR",
+     "kind": "lives",
+     "rule": "named",
+     "word": {
+      "id": "mapw3",
+      "wpw": "wp:lead/p1/s2",
+      "from": "Suriname"
+     }
+    },
+    {
+     "area": "su-GUF",
+     "kind": "lives",
+     "rule": "named",
+     "word": {
+      "id": "mapw4",
+      "wpw": "wp:lead/p1/s2",
+      "from": "French Guiana"
+     }
+    },
+    {
+     "area": "BRA",
+     "kind": "lives",
+     "rule": "named",
+     "word": {
+      "id": "mapw5",
+      "wpw": "wp:lead/p1/s2",
+      "from": "Brazil"
+     }
+    }
+   ],
+   "which": {
+    "id": "which",
+    "say": "All five lands are filled whole: the sentence gives each land’s name and says nothing of where in the land the bird lives. “The Guianas”, named in another sentence, has no fill of its own: Guyana, Suriname and French Guiana are filled already.",
+    "on": [
+     "wp:lead/p1/s2",
+     "wp:Breeding/p1/s1"
+    ]
+   },
+   "map_note": {
+    "text": "Filled only for one sentence of Wikipedia’s. It names the five lands of the first line below and no part of any of them, so each land is filled whole, Brazil too.",
+    "of": [
+     "mapw1",
+     "mapw2",
+     "mapw3",
+     "mapw4",
+     "mapw5",
+     "rng1"
+    ]
+   },
+   "tiles": [
+    {
+     "line": {
+      "id": "rng1",
+      "say": "Five lands have it: Venezuela, Guyana, Suriname, French Guiana and Brazil.",
+      "on": [
+       "wp:lead/p1/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "rng2",
+      "say": "People go on finding it in “gaps” of its range.",
+      "on": [
+       "wp:Status/p1/s3"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "conservation",
+   "tiles": [
+    {
+     "status": {
+      "id": "status",
+      "wd": "P141"
+     }
+    },
+    {
+     "line": {
+      "id": "con1",
+      "say": "Nobody has counted these birds. Their number is believed to be going down.",
+      "on": [
+       "wp:Status/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "con2",
+      "say": "It is thought to be rare in some places and common in others. But it may be undercounted, because it keeps to the treetops.",
+      "on": [
+       "wp:Status/p1/s2"
+      ]
+     },
+     "more": {
+      "id": "con3",
+      "say": "Several of the places where it lives are protected areas.",
+      "on": [
+       "wp:Status/p1/s3"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "fun",
+   "facts": [
+    {
+     "head": {
+      "id": "ff1",
+      "say": "In 1743 George Edwards, an English naturalist, described the bird and drew it. His name for it, in today’s spelling: the long-tailed red hummingbird.",
+      "on": [
+       "wp:Taxonomy_and_systematics/p1/s2"
+      ]
+     },
+     "more": {
+      "id": "ff1b",
+      "say": "The bird he worked from came from Suriname and belonged to a duke: Charles Lennox, Duke of Richmond.",
+      "on": [
+       "wp:Taxonomy_and_systematics/p1/s2",
+       "wp:Taxonomy_and_systematics/p1/s3"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff2",
+      "say": "When a male shows off in flight, the white feathers on his legs come into view.",
+      "on": [
+       "wp:Breeding/p1/s2"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "names",
+   "tiles": [
+    {
+     "line": {
+      "id": "nam1",
+      "say": "Carl Linnaeus, a Swedish naturalist, described it formally in 1758 and named it Trochilus pella. He did so in his Systema Naturae, in its tenth edition.",
+      "on": [
+       "wp:Taxonomy_and_systematics/p1/s1"
+      ]
+     },
+     "more": {
+      "id": "nam1b",
+      "say": "The word pella goes back to a Latin word, pellus: dark-coloured.",
+      "on": [
+       "wp:Taxonomy_and_systematics/p1/s4"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam2",
+      "say": "Today its genus is Topaza. George Robert Gray set that genus up in 1840, with this bird as its type species.",
+      "on": [
+       "wp:Taxonomy_and_systematics/p1/s5"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam3",
+      "say": "It has three recognised subspecies.",
+      "on": [
+       "wp:Taxonomy_and_systematics/p2/s1"
+      ]
+     },
+     "more": {
+      "id": "nam3b",
+      "say": "It and the fiery topaz have been counted as a single species. As things stood in 2021, the pair are thought of as a superspecies.",
+      "on": [
+       "wp:Taxonomy_and_systematics/p3/s1"
+      ]
+     }
+    }
+   ]
+  }
+ ],
+ "candidates": [
+  {
+   "say": "It is a hummingbird, of the family Trochilidae.",
+   "on": [
+    "wp:lead/p1/s1"
+   ],
+   "why": "the lead already calls it a hummingbird; the family’s name alone tells a child little"
+  },
+  {
+   "say": "Males and females do not wear the same plumage.",
+   "on": [
+    "wp:Description/p2/s1"
+   ],
+   "why": "the lines of colours under Size and look show it, sex by sex"
+  },
+  {
+   "say": "The song in Wikipedia’s own words, as a marked block.",
+   "on": [
+    "wp:Vocalization/p1/s1"
+   ],
+   "why": "a block would take more of Wikipedia’s words than this short article allows beside the figures and the lands; the song is said in a line"
+  },
+  {
+   "say": "It lives up to 500 m, as a large figure.",
+   "on": [
+    "wp:Distribution_and_habitat/p2/s1"
+   ],
+   "why": "the sentence’s hedge (mainly) stands far before the figure, and four more words of Wikipedia’s would pass the allowance; said in a line with the hedge"
+  }
+ ],
+ "not_found": [
+  {
+   "id": "nf-span",
+   "what": "wingspan",
+   "none": "a wingspan.",
+   "looked": "Wikipedia, “Crimson topaz”, the revision of 18 November 2026: no sentence, list, table or caption gives one. Wikidata, item Q1074470, as it stood on 16 October 2026: no wingspan."
+  }
+ ],
+ "doubts": [
+  "The lead: the article does not say outright what the bird is known for. It does say, with a hedge, that the bird may rank second in size among hummingbirds, and names one rival. Title and first line keep the hedge; the choice of size over colour for the lead is the writer’s.",
+  "The lengths: the male’s 21 to 23 cm count in bill and tail, as his sentence says. The female’s sentence does not say what her 13 to 14 cm count in. The ruler sets the two side by side, and its note says only what the male’s sentence says.",
+  "The bill of 5 cm and the tail of 8.6 to 12 cm stand in the sentence about the male; the rows are named as the male’s. The article gives no bill and no tail for the female.",
+  "The colours: the sentences on the back, the tail, the throat and the wings do not name a sex; they follow the sentence on the male’s head and come before the one on the female. The page reads them as the male’s and cites the sentence on his head with each.",
+  "The clutch: the article has two eggs. Wikidata’s litter size of 2 has a reference of its own (a study of clutch sizes), agrees, and is shown under the figure as Wikidata’s.",
+  "The card is a hummingbird’s card: its nest reads none, and the page shows that as the card’s. Nothing else of the card is shown.",
+  "The status is of the Red List’s edition 2021.3, as Wikidata holds it; the article names the same status and no year, and adds that the birds are uncounted and thought to decline. The page says the second as a line. The article’s box also names an appendix of the convention on trade; a box is no sentence and is not cited.",
+  "The map rests on one sentence, the article’s second. Filled, each whole, as Lives, clause named: Venezuela (VEN), Guyana (GUY), Suriname (SUR), French Guiana (su-GUF) and Brazil (BRA). Five areas in five places; no hedge, no end of a range and no part stands before any of the names.",
+  "Brazil whole is by far the largest patch of the map, and Venezuela is filled whole too. The article says where each of the three subspecies lives only in a list: there it gives Venezuela’s east, Brazil’s north and west down to one state, its north-east, and one more state with an island. A list is no sentence and no line may cite it, so no part is filled in place of a whole land; by the ruling of 6 Dec 2026 a land that sentences name only as a land is filled whole. The map therefore shows more of Brazil and of Venezuela than that list gives the bird, and the page cannot say so in a line.",
+  "The Guianas: the sentence on the breeding seasons names them. They get no fill of their own, since Guyana, Suriname and French Guiana are already filled as lands the bird lives in; the line under the legend says so.",
+  "No land of this page is one that the set has twice (Ecuador, Chile, the United States). France is not named: French Guiana is a part the set has by itself (su-GUF), and it alone is filled.",
+  "Suriname is named three times (the range, where the first specimen came from, the shrubs near the ground); its fill rests on the range sentence.",
+  "The food picture: nectar has no picture in the build and is said in a line. The one picture, a flying beetle under the article’s word insects, is a pair the shared list holds as a stand-in; the line under it says so.",
+  "The song: the article gives it as a quotation from another work. The page says it in a line of its own and shows no block.",
+  "The name of 1743: the article gives it in its old spelling. Five words of the article in a row may not stand in a line, so the fun fact gives the name in today’s spelling and says so.",
+  "The second half of the scientific name is said to come from a Latin word for dark-coloured; the page says that and does not remark on how bright the bird is."
+ ],
+ "status_read": [
+  {
+   "on": "wp:Status/p1/s1",
+   "why": "the same status as Wikidata’s (least concern); the sentence names no year"
+  }
+ ]
+}

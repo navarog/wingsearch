@@ -1,0 +1,49 @@
+{
+ "schema": "bird-side/1",
+ "scientific": "Streptopelia decaocto",
+ "common": "Eurasian Collared-Dove",
+ "card": {
+  "id": 108,
+  "common": "Eurasian Collared-Dove",
+  "set": "european",
+  "points": 5.0,
+  "wingspan_cm": 52,
+  "egg_limit": 2.0,
+  "nest": "platform",
+  "habitats": [
+   "grassland"
+  ],
+  "food": {
+   "seed": 1,
+   "fruit": 1
+  },
+  "food_or": false,
+  "food_alt": false,
+  "continents": [
+   "Europe",
+   "Asia"
+  ],
+  "fact_line": "In Greek myth, this mournful-sounding bird was once a servant who complained about her wages",
+  "power": "Discard up to 5 [wild] from your supply. For each, tuck 1 [card] from the deck behind this bird.",
+  "color": "teal",
+  "predator": false,
+  "from": "the site’s repository (github.com/navarog/wingsearch), src/assets/data/master.json at commit a9ccdc7 of its master branch (4 Dec 2026, 18:32 UTC)"
+ },
+ "names": [],
+ "headings": [],
+ "items": [],
+ "book": "none",
+ "look": {
+  "file": "look/Streptopelia decaocto.json",
+  "result": "a heading carries the bird’s genus: read the species under it",
+  "volumes_searched": 54,
+  "volumes_not_searched": 0,
+  "headings_found": 0,
+  "lines_to_read": 32,
+  "read_by_a_person": "Read on the text layer, 7 Dec 2026, every leaf the look names. The look found no heading of this bird, only headings of its genus and of the genus Columba. Under “Genus STREPTOPELIA Bonaparte, 1854.” in McGregor 1909 (leaves 76 and 77) stands Dussumier’s Turtle Dove, another bird. The headings of Columba are other pigeons’ (in Saunders 1899, in Gould’s Birds of Europe, Birds of Great Britain and Birds of Asia, in Gould 1831, Legge 1880, Jerdon 1847 and Irby’s book of the Straits of Gibraltar) or entries of the British Museum’s Catalogue of Birds, a catalogue. The bird is written without a book."
+ },
+ "page": {},
+ "left_out": [],
+ "dropped": [],
+ "uses": []
+}

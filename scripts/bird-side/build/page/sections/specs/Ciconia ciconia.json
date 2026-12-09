@@ -1,0 +1,1067 @@
+{
+ "bird": "Ciconia ciconia",
+ "slug": "white-stork",
+ "name": "White Stork",
+ "sources": {
+  "wikipedia": "White_stork",
+  "wikidata": "Q25352"
+ },
+ "why": [
+  "Both sources have the bird nesting on people’s buildings and counted lucky there, and the article ends its opening with the legends told of it, the babies above all; so the lead is the stork on the roof, with its length and its wingspan on a ruler. The page has no picture, because the packet names no figure of the book.",
+  "The book is one of the birds of Sri Lanka and knew the bird there from one sighting; the page tells that as the book’s, gives the book’s measures of one female in the book’s own inches, and fills the map from the book’s words and, for lands the book does not name, from the article’s sentences. The days of the eggs and the young, and the two journeys of a year, stand on rulers."
+ ],
+ "parts": [
+  {
+   "part": "lead",
+   "title": "Stork on the roof",
+   "tiles": [
+    {
+     "line": {
+      "id": "lead1",
+      "say": "A large bird, mostly white; the wings have black on them, and a grown one has long red legs and a long, pointed red beak. It nests close to where people live and on rooftops, in Europe often on buildings, and has little fear of people, so long as it is not disturbed.",
+      "on": [
+       "wp:lead/p1/s1",
+       "wp:lead/p1/s2",
+       "wp:lead/p1/s3",
+       "wp:Cultural_associations/p1/s1",
+       "wp:Cultural_associations/p3/s1"
+      ]
+     },
+     "more": {
+      "id": "lead1b",
+      "say": "An 1880 book says that in Europe the stork was strictly protected: people looked out with great interest for its return each year, and many held it very lucky to have a stork’s nest built on their chimney.",
+      "on": [
+       "nest7"
+      ]
+     },
+     "big": true
+    },
+    {
+     "line": {
+      "id": "lead2",
+      "say": "Many legends are told about it. The best known is very old, and a 19th-century story by Hans Christian Andersen made it popular: the stork brings babies to their new parents.",
+      "on": [
+       "wp:lead/p5/s1",
+       "wp:Storks_and_delivery_of_babies/p1/s1",
+       "wp:Storks_and_delivery_of_babies/p1/s2"
+      ]
+     }
+    },
+    {
+     "ruler": {
+      "rows": [
+       {
+        "label": "Its length",
+        "stat": {
+         "id": "len",
+         "fig": "100–115",
+         "unit": "cm",
+         "as": "100–115 cm",
+         "on": [
+          "wp:Description/p1/s2"
+         ]
+        }
+       },
+       {
+        "label": "Its wingspan",
+        "other": true,
+        "stat": {
+         "id": "span",
+         "fig": "155–215",
+         "unit": "cm",
+         "as": "155–215 cm",
+         "on": [
+          "wp:Description/p1/s3"
+         ]
+        }
+       }
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "size",
+   "title": "Size and look",
+   "tiles": [
+    {
+     "figs": [
+      {
+       "kicker": "How heavy",
+       "stat": {
+        "id": "weight",
+        "fig": "2.3–4.5",
+        "unit": "kg",
+        "as": "2.3–4.5 kg",
+        "on": [
+         "wp:Description/p1/s3"
+        ]
+       }
+      }
+     ]
+    },
+    {
+     "line": {
+      "id": "sexes",
+      "say": "Male and female look the same, but males are on average the larger. An 1880 book gives the measures of one adult female, marked “Furreedpore”:",
+      "on": [
+       "wp:Description/p1/s5",
+       "size9"
+      ]
+     },
+     "more": {
+      "id": "size-book-q",
+      "quote": "size9",
+      "from": "Length 51·75 inches",
+      "to": "expanse 77·5"
+     }
+    },
+    {
+     "line": {
+      "id": "red",
+      "say": "The bright red of a grown bird’s beak and legs comes from its food: from substances in it called carotenoids.",
+      "on": [
+       "wp:Description/p1/s9"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "food",
+   "tiles": [
+    {
+     "tiles": [
+      {
+       "icon": "delapouite/flying-beetle",
+       "word": {
+        "id": "eat1",
+        "wpw": "wp:lead/p2/s1",
+        "from": "insects"
+       }
+      },
+      {
+       "icon": "lorc/frog",
+       "word": {
+        "id": "eat2",
+        "wpw": "wp:lead/p2/s1",
+        "from": "amphibians"
+       }
+      },
+      {
+       "icon": "delapouite/rat",
+       "word": {
+        "id": "eat3",
+        "wpw": "wp:lead/p2/s1",
+        "from": "small mammals"
+       }
+      }
+     ],
+     "tiles_note": "The words under the pictures are Wikipedia’s. A beetle stands for “insects”, a frog for “amphibians” and a rat for “small mammals”."
+    },
+    {
+     "line": {
+      "id": "hab1",
+      "say": "The feeding grounds it likes best are shallow wetlands, farmland and meadows of grass; ground where shrubs and tall grass have grown over it avoids.",
+      "on": [
+       "wp:Distribution_and_habitat/p3/s1",
+       "wp:Distribution_and_habitat/p3/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "food1",
+      "say": "A carnivore, it feeds on many kinds of animal; fish, reptiles and small birds are on the list as well. Most of its food it picks up off the ground, from among low plants, or out of shallow water.",
+      "on": [
+       "wp:lead/p2/s1",
+       "wp:lead/p2/s2"
+      ]
+     },
+     "more": {
+      "id": "food1b",
+      "say": "Common prey: insects, above all crickets, locusts, grasshoppers and beetles; earthworms; frogs; and shrews, moles and voles among the small mammals.",
+      "on": [
+       "wp:Feeding/p1/s4"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "food2",
+      "say": "An 1880 book tells of the country it calls Palestine, in April: flocks so vast that the whole country was covered with them moved north a few miles a day, and stayed until they had cleared off all the snakes, lizards, frogs or fish.",
+      "on": [
+       "food2"
+      ]
+     }
+    }
+   ],
+   "title": "Food and feeding grounds"
+  },
+  {
+   "part": "nesting",
+   "tiles": [
+    {
+     "figs": [
+      {
+       "kicker": "Eggs in a clutch",
+       "stat": {
+        "id": "clutch",
+        "fig": "4",
+        "unit": "eggs",
+        "as": "usually four eggs",
+        "on": [
+         "wp:lead/p2/s4"
+        ],
+        "q": "usually"
+       }
+      }
+     ]
+    },
+    {
+     "ruler": {
+      "rows": [
+       {
+        "label": "Eggs hatch after",
+        "stat": {
+         "id": "incub",
+         "fig": "33–34",
+         "unit": "days",
+         "as": "33–34 days",
+         "on": [
+          "wp:lead/p2/s4"
+         ]
+        }
+       },
+       {
+        "label": "In the nest for",
+        "other": true,
+        "stat": {
+         "id": "fledge",
+         "fig": "58–64",
+         "unit": "days",
+         "as": "58–64 days",
+         "on": [
+          "wp:lead/p2/s6"
+         ]
+        }
+       }
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nest1",
+      "say": "Both birds of a pair build the nest, a large one of sticks: in a tree, on a building, or on a platform that people have put up for the purpose. A nest may serve for several years.",
+      "on": [
+       "wp:lead/p2/s3",
+       "wp:Breeding_and_lifespan/p1/s1"
+      ]
+     },
+     "more": {
+      "id": "nest1b",
+      "say": "Both parents feed the young. The stork has even been noted to use a tool: it squeezes moss in its beak so that water drips into the mouths of the chicks.",
+      "on": [
+       "wp:lead/p2/s5",
+       "wp:Behaviour/p2/s4"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "eggs1",
+      "say": "The eggs are white, though a sticky coating often makes them look dirty or yellowish; an egg typically measures 73 mm by 52 mm. An 1880 book says:",
+      "on": [
+       "wp:Breeding_and_lifespan/p3/s3",
+       "wp:Breeding_and_lifespan/p3/s4",
+       "size8"
+      ]
+     },
+     "more": {
+      "id": "eggs-book-q",
+      "quote": "size8",
+      "from": "The number of eggs laid",
+      "to": "2·0 to 2·2 in breadth"
+     }
+    },
+    {
+     "card": {
+      "id": "card-nest",
+      "card": "nest"
+     },
+     "label": "On the game card, the nest is:"
+    }
+   ]
+  },
+  {
+   "part": "behaviour",
+   "tiles": [
+    {
+     "line": {
+      "id": "beh1",
+      "say": "A grown stork’s main sound is a loud clatter of the bill: it opens and shuts its beak quickly, and each closing makes a knock. The throat pouch works as a resonator and makes the clatter louder; people have compared the noise to machine-gun fire far off.",
+      "on": [
+       "wp:Communication/p1/s1",
+       "wp:Communication/p1/s2",
+       "wp:Communication/p1/s3"
+      ]
+     },
+     "more": {
+      "id": "beh1b",
+      "say": "An 1880 book had heard that storks utter no note, and describes the clatter: under any emotion they throw back their heads and snap the two halves of the bill violently together. By the article, a grown bird’s only voiced sound is a weak hiss that can barely be heard.",
+      "on": [
+       "voice1",
+       "habits4",
+       "wp:Communication/p1/s5"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "beh2",
+      "say": "It travels by soaring on thermals, rising warm air, and none forms above water. So on the way from Europe to Africa and back it goes round the Mediterranean Sea instead of across it: in the east by way of the Levant, in the west by the Strait of Gibraltar.",
+      "on": [
+       "wp:lead/p1/s6",
+       "wp:Energetics/p1/s4"
+      ]
+     }
+    },
+    {
+     "ruler": {
+      "rows": [
+       {
+        "label": "Back to Europe, on average",
+        "stat": {
+         "id": "spring",
+         "fig": "49",
+         "unit": "days",
+         "as": "49 days",
+         "on": [
+          "wp:Routes/p1/s6"
+         ]
+        }
+       },
+       {
+        "label": "Autumn journey",
+        "other": true,
+        "stat": {
+         "id": "autumn",
+         "fig": "26",
+         "unit": "days",
+         "as": "about 26 days",
+         "on": [
+          "wp:Routes/p1/s7"
+         ],
+         "q": "about"
+        }
+       }
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "beh3",
+      "say": "Sometimes it aims its droppings at its own legs, which then look white. As the wet dries off, the bird is cooled.",
+      "on": [
+       "wp:Behaviour/p2/s1",
+       "wp:Behaviour/p2/s2"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "range",
+   "map": {
+    "fills": [
+     {
+      "area": "su-ESX",
+      "kind": "breeds",
+      "word": {
+       "id": "map1",
+       "word": "nest4",
+       "from": "spreading over portions of Spain",
+       "to": "the latter half of March)"
+      }
+     },
+     {
+      "area": "MAR",
+      "kind": "lives",
+      "word": {
+       "id": "map2",
+       "word": "nest4",
+       "from": "vast numbers of Storks pass through Morocco",
+       "to": "vast numbers of Storks pass through Morocco"
+      }
+     },
+     {
+      "area": [
+       "su-FXX",
+       "su-DNK"
+      ],
+      "kind": "lives",
+      "word": {
+       "id": "map3",
+       "word": "nest4",
+       "from": "extending northward through France",
+       "to": "eastward thence into Denmark"
+      }
+     },
+     {
+      "area": [
+       "su-ITX",
+       "DEU"
+      ],
+      "kind": "lives",
+      "word": {
+       "id": "map4",
+       "word": "range9",
+       "from": "they pass through Italy in small numbers",
+       "to": "considerable force in Germany"
+      }
+     },
+     {
+      "area": [
+       "EGY",
+       "GRC",
+       "su-RUE",
+       "POL"
+      ],
+      "kind": "lives",
+      "word": {
+       "id": "map5",
+       "word": "range10",
+       "from": "migrating abundantly from Egypt into Greece",
+       "to": "in Poland, is very common"
+      }
+     },
+     {
+      "area": "IRN",
+      "kind": "lives",
+      "word": {
+       "id": "map6",
+       "word": "food2",
+       "from": "It is found in Persia",
+       "to": "It is found in Persia"
+      }
+     },
+     {
+      "area": "IND",
+      "kind": "winters",
+      "word": {
+       "id": "map7",
+       "word": "range11",
+       "from": "In India the Stork is a common cold-weather visitant",
+       "to": "In India the Stork is a common cold-weather visitant"
+      }
+     },
+     {
+      "area": "sub-southern-africa",
+      "kind": "winters",
+      "word": {
+       "id": "map8",
+       "word": "range4",
+       "from": "In Southern Africa it winters in abundance",
+       "to": "In Southern Africa it winters in abundance"
+      }
+     }
+    ],
+    "not_drawn": [
+     {
+      "word": {
+       "id": "nd1",
+       "word": "range1",
+       "from": "Until very recently the Stork has never been noticed in Ceylon",
+       "to": "procured in the island"
+      },
+      "why": "by the book it was never noticed there until very recently, and no specimen had been procured"
+     },
+     {
+      "word": {
+       "id": "nd2",
+       "word": "food2",
+       "from": "Palestine, passing northward in April through the latter country",
+       "to": "Palestine, passing northward in April through the latter country"
+      },
+      "why": "the book has the flocks pass northward through it in April, staying only until the food is cleared off; they then disappear"
+     }
+    ]
+   },
+   "which": {
+    "id": "which",
+    "say": "Spain, France, Denmark and Italy are drawn as their main parts; that of Spain is filled whole, though the book speaks of portions of Spain. Russia in Europe is filled for the book’s Southern Russia, and Southern Africa is drawn as the region of that name. Not drawn for the book’s words: Kashgharia, Palestine, the Low countries and the Mediterranean isles; Norway, Sweden and the British Isles, which it only strays to or visits from time to time; and Sri Lanka, where the book rests on Mr. Bligh’s meeting with the bird near Yāla and knows of no specimen.",
+    "on": [
+     "range1",
+     "range2",
+     "nest2",
+     "food2",
+     "range4",
+     "nest4",
+     "range7",
+     "range8",
+     "range9",
+     "range10",
+     "range11"
+    ]
+   },
+   "map_wikipedia": [
+    {
+     "area": "su-PRX",
+     "kind": "breeds",
+     "rule": "named",
+     "word": {
+      "id": "mapw1",
+      "wpw": "wp:Distribution_and_habitat/p5/s2",
+      "from": "Portugal"
+     }
+    },
+    {
+     "area": [
+      "su-UKR",
+      "TUR"
+     ],
+     "kind": "breeds",
+     "rule": "named",
+     "word": {
+      "id": "mapw2",
+      "wpw": "wp:Conservation/p2/s1",
+      "from": "central (Poland",
+      "to": "Turkey)"
+     }
+    },
+    {
+     "area": [
+      "BLR",
+      "LTU",
+      "LVA"
+     ],
+     "kind": "breeds",
+     "word": {
+      "id": "mapw3",
+      "wpw": "wp:Conservation/p2/s2",
+      "from": "Belarus",
+      "to": "Latvia"
+     }
+    },
+    {
+     "area": "EST",
+     "kind": "breeds",
+     "rule": "named",
+     "word": {
+      "id": "mapw5",
+      "wpw": "wp:Distribution_and_habitat/p2/s7",
+      "from": "Estonia"
+     }
+    },
+    {
+     "area": [
+      "su-NLD",
+      "BEL",
+      "CHE"
+     ],
+     "kind": "breeds",
+     "rule": "named",
+     "word": {
+      "id": "mapw4",
+      "wpw": "wp:lead/p3/s3",
+      "from": "Netherlands",
+      "to": "Switzerland"
+     }
+    }
+   ],
+   "map_note": {
+    "text": "Filled from a book of 1880, but for the places marked “Wikipedia”. Most of the book’s lands stand under “Lives”: it says the bird is found there, and by the first line below the bird breeds in Europe. Europe, north-western Africa and the Indian subcontinent are filled only in the lands a source names, and the winter lands of Africa only as the region Southern Africa. Not filled: Finland, which the article sets north of where the bird breeds, as a land it passes through or strays to; Kazakhstan, of which only the south is named, as the eastern end of the range; Sri Lanka, with one sighting in the book; and the book’s Palestine.",
+    "of": [
+     "map1",
+     "map2",
+     "map3",
+     "map4",
+     "map5",
+     "map6",
+     "map7",
+     "map8",
+     "nd1",
+     "nd2",
+     "mapw1",
+     "mapw2",
+     "mapw3",
+     "mapw4",
+     "mapw5",
+     "rng1",
+     "rng2",
+     "rng3"
+    ]
+   },
+   "tiles": [
+    {
+     "line": {
+      "id": "rng1",
+      "say": "It breeds in Europe, in north-western Africa and eastwards as far as the south of Kazakhstan; a quarter of the world’s white storks are concentrated in Poland. Finland is named as the northern end; yet the bird is rare there, and by the article a migrant passing through or a vagrant, north of where it breeds. The first breeding ever known in that country was in 2015.",
+      "on": [
+       "wp:lead/p1/s4",
+       "wp:Distribution_and_habitat/p1/s1",
+       "wp:Distribution_and_habitat/p2/s6",
+       "wp:Distribution_and_habitat/p2/s7",
+       "wp:Conservation/p3/s10"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "rng2",
+      "say": "It migrates far. The storks of Europe leave in August and September for Africa, and winter there from the tropics south of the Sahara down to South Africa, where a few pairs also breed. Others winter on the Indian subcontinent.",
+      "on": [
+       "wp:lead/p1/s5",
+       "wp:Routes/p1/s1",
+       "wp:Conservation/p3/s4"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "rng3",
+      "say": "An 1880 book on the birds of Sri Lanka says the stork had never been noticed on the island until very recently: a Mr. Bligh met with it near Yāla, in the south-east, and as far as the writer knew no specimen had been procured. In India the book calls it a common cold-weather visitor that does not go beyond Bengal.",
+      "on": [
+       "range1",
+       "range2",
+       "range11"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "conservation",
+   "tiles": [
+    {
+     "status": {
+      "id": "status",
+      "wd": "P141"
+     },
+     "also": {
+      "id": "status-wp",
+      "say": "least concern since 1994; before that, in 1988, near threatened.",
+      "on": [
+       "wp:Conservation/p1/s3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "con1",
+      "say": "Its fall in numbers began during the 19th century, as industry spread and farming changed: above all, wetlands were drained, and maize and other crops took the place of meadows. Belgium saw its last wild stork in 1895, the Netherlands in 1991. Programmes of conservation and reintroduction, all over Europe, have since brought it back to breed in both, and in Switzerland, among other lands.",
+      "on": [
+       "wp:Conservation/p1/s1",
+       "wp:lead/p3/s3"
+      ]
+     },
+     "more": {
+      "id": "con1b",
+      "say": "An 1880 book already knew this from Denmark: the stork used to be very abundant there before the country’s wide marshes were drained. In 2008 Denmark had no breeding pair; it has come back since, and 2023 saw ten pairs.",
+      "on": [
+       "nest4",
+       "wp:Conservation/p2/s10",
+       "wp:Conservation/p2/s11",
+       "wp:Conservation/p2/s12"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "con2",
+      "say": "Among the threats: wetlands are still being lost, birds crash into overhead power lines, long-lasting pesticides such as DDT are used against locusts in Africa, and storks are hunted, mostly against the law, on the migration routes and in the winter lands.",
+      "on": [
+       "wp:Conservation/p1/s7"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "fun",
+   "facts": [
+    {
+     "head": {
+      "id": "ff1",
+      "say": "Some of the earliest understanding of bird migration began with curiosity about white storks: birds carrying African arrows in their bodies were found in Europe, and are called Pfeilstörche, “arrow storks”. A well-known one, found at Klütz in Germany in summer 1822, was mounted with its arrow; the University of Rostock has it today.",
+      "on": [
+       "wp:Cultural_associations/p2/s2",
+       "wp:Cultural_associations/p2/s3"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff2",
+      "say": "From top to bottom a nest measures 1–2 m, across it 0.8–1.5 m, and it weighs 60–250 kg. An 1880 book says it is added to year after year, until it is so massive that now and then part of it has to be removed in winter, to spare the roof of the house the weight.",
+      "on": [
+       "wp:Breeding_and_lifespan/p1/s2",
+       "nest10"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff3",
+      "say": "An 1880 book tells a belief of country people in Denmark. A dead chick or a spoiled egg is often thrown out of a stork’s nest: that, they said, is the bird throwing them down to pay its rent.",
+      "on": [
+       "nest8"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "names",
+   "tiles": [
+    {
+     "line": {
+      "id": "nam1",
+      "say": "Ciconia is Latin for “stork”, and the bird bears the word twice: as the name of its genus and as its species name. Linnaeus first named it Ardea ciconia; in 1760 Brisson moved it to a new genus, Ciconia, and made it that genus’s type species.",
+      "on": [
+       "wp:Taxonomy_and_evolution/p1/s4",
+       "wp:Taxonomy_and_evolution/p1/s5",
+       "wp:Taxonomy_and_evolution/p1/s6"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam2",
+      "say": "An 1880 book heads its account “Ciconia alba”, a name that the English naturalist Francis Willughby gave the bird during the 17th century. Among the names the book lists are “Cegonha, Portuguese” and, marked “Hind.”, Lag-lag and Haji lag-lag.",
+      "on": [
+       "H:s",
+       "wp:Taxonomy_and_evolution/p1/s1",
+       "wp:Taxonomy_and_evolution/p1/s2",
+       "name2"
+      ]
+     }
+    }
+   ]
+  }
+ ],
+ "status_read": [
+  {
+   "on": "wp:lead/p3/s1",
+   "why": "the same status as Wikidata’s (least concern); the sentence names no year"
+  }
+ ],
+ "candidates": [
+  {
+   "say": "Standing, the bird is 100 to 125 cm tall.",
+   "on": [
+    "wp:Description/p1/s2"
+   ],
+   "why": "the ruler of the lead keeps to the length and the wingspan; cut to hold the page under 60 statements"
+  },
+  {
+   "say": "On the wing it holds its neck out in front and its legs trail past the short tail; the wingbeats are slow and even, and the long, broad wings let it soar.",
+   "on": [
+    "wp:Description/p2/s1",
+    "wp:Description/p2/s2",
+    "wp:Description/p2/s3"
+   ],
+   "why": "left out for length"
+  },
+  {
+   "say": "In parts of Spain the red is traced to a crayfish that people brought in, and there even nestlings show bright red beaks.",
+   "on": [
+    "wp:Description/p1/s10"
+   ],
+   "why": "a finding from parts of one country; left out for length"
+  },
+  {
+   "say": "A chick starts with thin whitish down and a black beak tipped brownish; the grown bird’s plumage is complete by the second summer.",
+   "on": [
+    "wp:Description/p3/s1",
+    "wp:Description/p3/s5",
+    "wp:Description/p3/s9"
+   ],
+   "why": "left out for length"
+  },
+  {
+   "say": "Wikidata has a wingspan of 1.91 metre, from a study of the flight speeds of birds.",
+   "on": [
+    "wd:P2050"
+   ],
+   "why": "one figure, inside the span the article gives, which stands on the ruler"
+  },
+  {
+   "say": "Wikidata has a mass of 110 gram, marked as the weight at birth.",
+   "on": [
+    "wd:P2067"
+   ],
+   "why": "not the grown bird’s weight; the page has no line on the hatchling, and the figure is left out for length"
+  },
+  {
+   "say": "Wikidata calls the bird endemic to Thol Lake and to the Little Rann of Kutch.",
+   "on": [
+    "wd:P183"
+   ],
+   "why": "against every other source in hand: a migrant of three continents is endemic to no lake. The only reference of each statement is the address of an eBird hotspot, a site this page links and never copies. Not shown"
+  },
+  {
+   "say": "It is sociable: flocks of thousands are on record along the routes and in the African winter quarters, and the 1880 book calls it the most sociable bird of its family, flying at an immense height. The article has flocks circle to a height between 1,200 and 1,500 metres.",
+   "on": [
+    "wp:Behaviour/p1/s1",
+    "wp:Energetics/p1/s4",
+    "habits2"
+   ],
+   "why": "cut to hold the page under 60 statements; the book’s line on Palestine tells of the vast flocks"
+  },
+  {
+   "say": "By an estimate, flapping costs 23 times the body fat that soaring costs over the same distance.",
+   "on": [
+    "wp:Energetics/p1/s3"
+   ],
+   "why": "cut for length"
+  },
+  {
+   "say": "Some 530,000 storks a year take the eastern route, which is double the length of the western one and yet takes them no longer.",
+   "on": [
+    "wp:Routes/p2/s4",
+    "wp:Routes/p2/s6"
+   ],
+   "why": "left out for length"
+  },
+  {
+   "say": "Research on its migration began in 1906 with ringing by Johannes Thienemann at Rossitten; about 100,000 storks were ringed before the Second World War.",
+   "on": [
+    "wp:Migration/p1/s1",
+    "wp:Migration/p1/s3"
+   ],
+   "why": "the history of a study, not a fact of the bird; left out for length"
+  },
+  {
+   "say": "A young stork starts south in a direction it has inherited and cannot correct for being blown aside; an old one can.",
+   "on": [
+    "wp:Routes/p3/s1",
+    "wp:Routes/p3/s2"
+   ],
+   "why": "left out for length"
+  },
+  {
+   "say": "The oldest wild stork known lived 39 years after it was ringed in Switzerland; breeding mostly starts at about four years of age.",
+   "on": [
+    "wp:Breeding_and_lifespan/p5/s1",
+    "wp:Breeding_and_lifespan/p5/s2"
+   ],
+   "why": "a record by itself is no fun fact by the rules; left out for length"
+  },
+  {
+   "say": "When food is short, parents sometimes kill a weak or small chick; the article adds that this is not often seen.",
+   "on": [
+    "wp:Breeding_and_lifespan/p3/s7",
+    "wp:Breeding_and_lifespan/p3/s8",
+    "wp:Breeding_and_lifespan/p3/s10"
+   ],
+   "why": "no line for a child’s page"
+  },
+  {
+   "say": "Other birds often nest inside the big nests: sparrows of two kinds and starlings regularly.",
+   "on": [
+    "wp:Breeding_and_lifespan/p2/s1",
+    "wp:Breeding_and_lifespan/p2/s2"
+   ],
+   "why": "a good fact, weighed as a fun fact; the three chosen are the arrow, the weight of the nest and the book’s story of the rent"
+  },
+  {
+   "say": "It takes rubber bands for earthworms and swallows them, which now and then kills it.",
+   "on": [
+    "wp:Feeding/p1/s7"
+   ],
+   "why": "left out for length"
+  },
+  {
+   "say": "In Latvia, spring storks were found to track down moor frogs by the calling of the males.",
+   "on": [
+    "wp:Feeding/p2/s1"
+   ],
+   "why": "a finding from one country; left out for length"
+  },
+  {
+   "say": "Since 1999, storks in parts of Poland have been driven to rubbish dumps for food; landfills are used in the breeding season, on migration and in winter.",
+   "on": [
+    "wp:Distribution_and_habitat/p3/s4",
+    "wp:Feeding/p3/s5"
+   ],
+   "why": "left out for length"
+  },
+  {
+   "say": "The census of 2004/05, in pairs: Poland 52,500, Ukraine 30,000, Belarus 20,000, Lithuania 13,000; Spain 33,217, Portugal 7,684.",
+   "on": [
+    "wp:Conservation/p2/s2",
+    "wp:Conservation/p2/s6"
+   ],
+   "why": "a ruler of pairs by country was weighed: the counts are some twenty years old and would add six statements. The line on Poland’s quarter of the world’s storks stands"
+  },
+  {
+   "say": "Britain sees about 20 birds a year. A pair nested in the United Kingdom in 2020, the first in over 600 years, in a project in West Sussex; the nest before that was on a church in Edinburgh in 1416.",
+   "on": [
+    "wp:Distribution_and_habitat/p4/s8",
+    "wp:Distribution_and_habitat/p4/s9"
+   ],
+   "why": "cut for length; the line would also name a land the map leaves plain (a rare visitor there, and the pair belongs to a reintroduction)"
+  },
+  {
+   "say": "Sweden’s storks are believed to date from the 16th century; some 5,000 pairs were estimated in the 18th, 25 pairs were counted in 1917, and the last one gave up about 1955. A reintroduction is under way.",
+   "on": [
+    "wp:Distribution_and_habitat/p4/s4",
+    "wp:Distribution_and_habitat/p4/s5",
+    "wp:Distribution_and_habitat/p4/s6",
+    "wp:Conservation/p3/s7"
+   ],
+   "why": "left out for length; Sweden is not filled (another sentence has the bird there as a vagrant or a migrant passing through), so the page does not name it"
+  },
+  {
+   "say": "Round Chernobyl in northern Ukraine the storks declined after the accident of 1986, when tall grass and shrubs followed the farmland.",
+   "on": [
+    "wp:Distribution_and_habitat/p3/s3"
+   ],
+   "why": "left out for length"
+  },
+  {
+   "say": "In Poland, electric poles are given a platform on top so that the heavy nest does not cut the power.",
+   "on": [
+    "wp:Conservation/p3/s5"
+   ],
+   "why": "left out for length"
+  },
+  {
+   "say": "Lithuania, Poland and Belarus have it as national bird; it stands on more than 120 postage stamps, and was picked as a possible picture for a new 50-euro note.",
+   "on": [
+    "wp:Cultural_associations/p4/s1",
+    "wp:Cultural_associations/p4/s2",
+    "wp:Euro_redesign/p1/s1"
+   ],
+   "why": "facts about people and their emblems, not about the bird; left out for length"
+  },
+  {
+   "say": "A Greek law named Pelargonia, after pelargos, the old Greek word for a stork, made citizens look after their old parents.",
+   "on": [
+    "wp:Cultural_associations/p1/s7"
+   ],
+   "why": "a name with a meaning, weighed for “Its names”; cut for length"
+  },
+  {
+   "say": "In Germany a nest on the house was believed to keep fire away; households in Germany, the Netherlands and Poland invited storks to nest, for luck.",
+   "on": [
+    "wp:Cultural_associations/p3/s2",
+    "wp:Cultural_associations/p3/s4"
+   ],
+   "why": "the lead tells the luck in the book’s words"
+  },
+  {
+   "say": "A long study that found the count of nests and the count of babies rising and falling together is used to teach that two things going together need not cause one another.",
+   "on": [
+    "wp:Storks_and_delivery_of_babies/p4/s1"
+   ],
+   "why": "about the teaching of statistics, not about the bird"
+  },
+  {
+   "say": "The 1880 book: Col. Irby was told, on credible authority, of a stork hospital in some towns of Morocco for birds fallen from a nest or hurt; the book says storks are held sacred in Muslim countries (its own word is an older one) and are very tame there.",
+   "on": [
+    "habits5"
+   ],
+   "why": "hearsay by the book’s own telling; cut for length"
+  },
+  {
+   "say": "The 1880 book: Dr. Scully found it common in the plains of Kashgharia from April to August, breeding. The article says the storks of Xinjiang are believed to have died out about 1980.",
+   "on": [
+    "nest2",
+    "wp:Distribution_and_habitat/p1/s3"
+   ],
+   "why": "that Kashgharia lies in today’s Xinjiang is the writer’s own knowledge, and no source in hand says it; so the two are not set side by side on the page"
+  },
+  {
+   "say": "The 1880 book: trees are often chosen for the nest in Africa and in Asia; in the towns of Europe it is nearly always a building.",
+   "on": [
+    "nest9"
+   ],
+   "why": "the line on the nest already names tree and building; cut for length"
+  },
+  {
+   "say": "The 1880 book: flocks that halt where food abounds do not keep near water but spread over plains and fields, each bird a little apart, and are very useful in clearing a country of reptiles, locusts and small vermin.",
+   "on": [
+    "food3"
+   ],
+   "why": "cut when Habitat was joined to Food, to hold the page under 60 statements"
+  },
+  {
+   "say": "There are two subspecies; the Asian one numbers about 1450 birds. The nearest relatives are the Oriental stork of East Asia, once counted as a subspecies of this bird, and the maguari stork of South America.",
+   "on": [
+    "wp:Taxonomy_and_evolution/p2/s1",
+    "wp:Distribution_and_habitat/p1/s2",
+    "wp:Taxonomy_and_evolution/p3/s3"
+   ],
+   "why": "left out for length"
+  },
+  {
+   "say": "A fossil bone of a Ciconia from Rusinga Island in Kenya may be a white stork’s or a black stork’s.",
+   "on": [
+    "wp:Taxonomy_and_evolution/p4/s1",
+    "wp:Taxonomy_and_evolution/p4/s2"
+   ],
+   "why": "not certainly this species"
+  },
+  {
+   "say": "In 1942 a plan was weighed in Germany to send leaflets to South Africa on storks; it was dropped.",
+   "on": [
+    "wp:Cultural_associations/p7/s1",
+    "wp:Cultural_associations/p7/s3"
+   ],
+   "why": "no line for a child’s page"
+  },
+  {
+   "say": "Once out of the nest, the young get food from the parents for 7 to 20 days more.",
+   "on": [
+    "wp:lead/p2/s6"
+   ],
+   "why": "a third row of the ruler of days, cut to hold the page under 60 statements"
+  },
+  {
+   "say": "Routes and winter lands the article names: over the Bosphorus in Turkey and down the Nile valley; Egypt and Sudan (February to April); savannah of Uganda and Kenya and on to the Cape Province; fourteen lands of Africa where it “may” winter; Israel on the eastern route.",
+   "on": [
+    "wp:Routes/p2/s1",
+    "wp:Routes/p1/s5",
+    "wp:Routes/p1/s2",
+    "wp:Distribution_and_habitat/p2/s1",
+    "wp:Distribution_and_habitat/p1/s5"
+   ],
+   "why": "left off the page with the lands they name: see the doubts on the map"
+  },
+  {
+   "say": "The 1880 book’s length, wing and expanse are quoted; its tail, tarsus and bill (9·75, 8·5, 7·75 and 7·10 inches) are not.",
+   "on": [
+    "size9"
+   ],
+   "why": "left out for length"
+  }
+ ],
+ "not_found": [],
+ "doubts": [
+  "The picture: the packet names no figure of the book, so the page has no hero and opens with its lead and a ruler of two rows (length and wingspan).",
+  "Length, a disagreement: the article gives 100–115 cm for the bird; the 1880 book’s one adult female from Furreedpore measured 51·75 inches, which by the writer’s own reckoning is about 131 cm and so above the article’s span. Both are on the page, each as what it is: the article’s span on the ruler, as the figure of the living bird; the book’s as a quotation of one bird’s measures in the book’s inches (the passage does not say between which points the length was taken). The book’s expanse of 77·5 inches, about 197 cm by the same reckoning, lies inside the article’s wingspan. Nothing in hand settles the length; a finding for the builder.",
+  "Wingspan: the article’s 155–215 cm stands on the ruler. Wikidata’s 1.91 metre and the card’s 160 cm both lie inside it and are not shown.",
+  "Weight: the article’s 2.3–4.5 kg stands. Wikidata’s only mass, 110 gram, is marked as a birth weight and is not shown.",
+  "Wikidata’s two statements “endemic to” (two wetlands of India) are plainly wrong for a bird of three continents and rest on eBird addresses; not shown, and listed under candidates.",
+  "Clutch: the article gives four as usual (and, further down, one to seven as recorded); the 1880 book says three to five. The article’s stands as the figure, the book’s sentence is quoted under the line on the eggs.",
+  "Egg size: the article’s 73 mm by 52 mm and the book’s 2·8 to 3·2 by 2·0 to 2·2 inches agree, by the writer’s own reckoning (about 71–81 by 51–56 mm). The book’s stands in its own unit.",
+  "Voice: the book had heard that storks utter no note; the article knows a weak hiss of grown birds. Both stand in one line, each named.",
+  "Finland: the article says four things of it: the range reaches north to it; the bird passes through or is a vagrant there; it is rare there; and it first bred there in 2015. The page says all four. The map leaves Finland plain for the article’s own hedge (a land north of where the bird breeds, with migrants passing through and vagrants), not for its rarity: by ruling 3 a rare bird is no straggler.",
+  "Breeding in the south of Africa: the article’s opening names southern Africa among the breeding lands; two other sentences speak of a few records and a few pairs in South Africa. The page says a few pairs.",
+  "The map, the book’s fills (Legge, 1880). Breeds: Spain’s main part for “spreading over portions of Spain (in the south of which they commence to lay …)”. Lives: Morocco for “vast numbers of Storks pass through Morocco”; France’s and Denmark’s main parts for “extending northward through France to the Low countries, and eastward thence into Denmark”; Italy’s main part and Germany for “they pass through Italy in small numbers … muster in considerable force in Germany”; Egypt, Greece, Russia in Europe and Poland for “migrating abundantly from Egypt into Greece, and passing northward into Southern Russia; in Northern Russia it is rare … in Poland, is very common”; Iran for “It is found in Persia”. Winters: India for “In India the Stork is a common cold-weather visitant”; the region Southern Africa for “In Southern Africa it winters in abundance”.",
+  "The map, the places from sentences, all “Breeds”, by the clause “named”: Portugal’s main part (one of the four strongholds the western population has, in a sentence on where the bird still nests); Ukraine’s main part and Turkey (a large population breeds in central and in southern Europe, with the lands in brackets); Belarus, Lithuania and Latvia (pairs counted in the census of 2004/05; this one place names no clause, since no word before the first name asks for one); Estonia, a place of its own with the land’s name alone as its word (an estimate of breeding pairs; the clause is said because the word “rare”, meant of Finland, stands near); the Netherlands’ main part, Belgium and Switzerland (breeding resumed there after reintroduction).",
+  "The place of Belarus, Lithuania and Latvia shows nineteen words of the article in the legend, the counts of pairs and a remark on Lithuania’s density among them (the generator allows twenty for lands that one sentence names in a row). It was first a place of Belarus and Lithuania alone, with five words, and was read true so in round 601. The checker then refused the record of that reading: by chance its line ran one word further along the sentence than the words shown (the item’s next sentence and the article’s bracket both begin with “the”). A readings file may not be edited by hand, so the place was widened to Latvia: the record’s row is then part of what the page shows as Wikipedia’s, and Latvia, with its thousands of pairs, is on the map. A finding for the builder: the other mend, one place for each land, would leave the record of round 601 red.",
+  "Rulings that decided a place. Ruling 1: Spain, France, Denmark, Italy, Portugal, the Netherlands and Ukraine are drawn as their main parts (the sources speak of the bird in Europe and name no far part of these lands; for Ukraine this leaves Crimea out, by the letter of the ruling). Ruling 3, the row “Southern Russia”: Russia in Europe. Ruling 3, a land the book calls rare or scarce: Italy (“in small numbers”) and northern Russia (“rare”) are filled. Ruling 3, the row “Palestine”: not drawn. Ruling 3, a straggler: Norway and Sweden (“strays”), the British Isles (“from time to time visited”) and Sri Lanka (one sighting, no specimen) are not filled. Ruling 2: Iran is named by the book alone, but lies beside Turkey and Armenia, which the article names; it is filled. Ruling C had no case.",
+  "Between the rulings. (1) Kazakhstan: the article names its south as the eastern end of the breeding range. By the clause “end” it would join Russia in Europe on the map, far from the part that is meant; the south is small beside the land, and the Asian form is a small population kept to one region. Left plain, and named under the map. (2) The Indian subcontinent and Africa south of the Sahara are named whole as winter lands; the book fills India and the region Southern Africa, so neither region can be a place from a sentence. Named under the map as filled only in part (ruling B). (3) Southern Africa is drawn as the map’s region of that name (Botswana, Eswatini, Lesotho, Namibia and South Africa by the generator’s list), for the book’s “In Southern Africa”; the book goes on to name Cape Colony and Damara Land, parts no area is named for. (4) Morocco is filled for the book’s flocks that “pass through” it, as a land where the book has the bird; Palestine, of which the book says the same, is not drawn, by its row of ruling 3.",
+  "Lands the article names and the map leaves plain, none of them named on the page: Kenya and Uganda (the northern end of the winter savannah: an end that would stand apart from the other fills); fourteen lands of Africa where the bird “may” winter (a hedge); Sudan, Chad and Israel (lands of passage or of a side route; left out to keep the map to what matters); Nigeria (“may reach”); Xinjiang (the population is believed extinct); the United Kingdom and Sweden (a vagrant or rare visitor by one sentence, breeding again through reintroduction by another); Iceland, Ireland, Norway, the Azores and Madeira (migrant or vagrant); Russia’s count, Romania, Hungary, Bulgaria, Croatia, Serbia, Slovenia, Bosnia and Herzegovina and Armenia (counts of pairs in a list; the map shows less than the article, ruling B).",
+  "The kinds: most of the book’s lands of Europe stand under “Lives”, because the book says there only that the bird passes, musters or is common; only of Spain does it say that the birds lay. The article has the bird breed in Poland and Germany; the line under the map says how the two differ. A sentence may not paint over a book’s fill.",
+  "S3: two sentences speak of a status. The opening’s gives the same status as Wikidata’s and no year (status_read). The one in Conservation adds a year (1994) and an earlier status (near threatened, 1988): it stands under the status as the article’s.",
+  "Food pictures: the three pairs (a beetle under “insects”, a frog under “amphibians”, a rat under “small mammals”) were all read before as stand-ins and are named under the pictures; the page wants no new picture read.",
+  "Names in the book’s spelling: “Furreedpore” (given as the mark on the measured female), “Yāla”, “Mr. Bligh”, and “Hind.” for the language of Lag-lag; the page does not spell out what “Hind.” stands for, since the passage does not. The book’s Palestine is told as “the country it calls Palestine”, and under the map as the book’s; its Persia, Kashgharia and Low countries stand only as the book’s words in the legend or in the line under it.",
+  "The book’s account stands, by the batch’s notes, as a footnote under another stork’s pages; no kept passage says so, and the page does not.",
+  "Denmark: the book (1880) says the bird used to be very abundant there before the marshes were drained; the article has it peak around 1800, fall to none in 2008 and reach ten pairs in 2023. The two agree and stand in one line.",
+  "Length of the page: 59 statements, and about 1,830 words on the face, well above the 900 to 1,000 usual for a page with a map: the legend quotes the book at length for fourteen lands and names each area, and the line under the map has to account for Europe, two regions and four lands."
+ ]
+}

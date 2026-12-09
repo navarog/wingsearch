@@ -1,0 +1,26 @@
+{
+ "bird": "Aquila fasciata",
+ "files": {
+  "sections/wikipedia/Bonelli%27s_eagle.html": {
+   "url": "https://en.wikipedia.org/wiki/Bonelli%27s_eagle",
+   "fetched": "2026-12-07T12:39:28Z",
+   "bytes": 859966,
+   "sha256": "592f62ffeb4e582456e32e253196a6b0ca1cc78ead57871c656cd19f4338db42",
+   "licence": "CC BY-SA 4.0"
+  },
+  "sections/wikidata/Q234722.json": {
+   "url": "https://www.wikidata.org/wiki/Special:EntityData/Q234722.json",
+   "fetched": "2026-12-05T02:50:09Z",
+   "bytes": 178547,
+   "sha256": "404b7418a5c9457cad43fe6afb1c5415047a61db1cbcf0d543443aab7eb6f1b8",
+   "licence": "CC0 1.0"
+  },
+  "sections/wikidata/Q234722.html": {
+   "url": "https://www.wikidata.org/wiki/Q234722",
+   "fetched": "2026-12-07T12:40:14Z",
+   "bytes": 618756,
+   "sha256": "877957a73eedc03a93fd3a3022f43043d744f366b1a8ef4c5136b40f54fc5070",
+   "licence": "CC0 1.0"
+  }
+ }
+}

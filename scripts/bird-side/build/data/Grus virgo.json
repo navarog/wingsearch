@@ -1,0 +1,50 @@
+{
+ "schema": "bird-side/1",
+ "scientific": "Grus virgo",
+ "common": "Demoiselle Crane",
+ "card": {
+  "id": 456,
+  "common": "Demoiselle Crane",
+  "set": "promoAsia",
+  "points": 1.0,
+  "wingspan_cm": 168,
+  "egg_limit": 2.0,
+  "nest": "ground",
+  "habitats": [
+   "grassland",
+   "wetland"
+  ],
+  "food": {
+   "invertebrate": 1,
+   "seed": 1,
+   "rodent": 1
+  },
+  "food_or": true,
+  "food_alt": false,
+  "continents": [
+   "Asia"
+  ],
+  "fact_line": "The demoiselle crane’s difficult migration takes it over the Himalayas.",
+  "power": "Draw 2 [card] from the deck. Keep 1 and return 1 to the top of the deck.",
+  "color": "brown",
+  "predator": false,
+  "from": "the site’s repository (github.com/navarog/wingsearch), src/assets/data/master.json at commit a9ccdc7 of its master branch (4 Dec 2026, 18:32 UTC)"
+ },
+ "names": [],
+ "headings": [],
+ "items": [],
+ "book": "none",
+ "look": {
+  "file": "look/Grus virgo.json",
+  "result": "a line set as a heading carries the name: read the leaf",
+  "volumes_searched": 42,
+  "volumes_not_searched": 0,
+  "headings_found": 25,
+  "lines_to_read": 56,
+  "read_by_a_person": "The look names a heading of the bird in one held book, Hume and Marshall's Game Birds of India, Burmah and Ceylon, volume 3 (gamebirdsofindia03hume, leaves 46 to 56, “ANTHROPOIDES VIRGO … THE DEMOISELLE CRANE”): that book is out (hume1879 in tools/in/books-out.json), so no passage of it is chosen. The other leaves it names: a catalogue's entry (catalogueofbirds23brit, leaf 287, “1. Anthropoides virgo.”, older names), the group's headings “CRANES.” (mcgregor1909, leaf 177) and “Cranes.” (jerdon1847, leaf 288), which open no account of this bird, lines of indexes, and headings of other birds of the genera Grus and Ardea. No account of the bird in a book of the build."
+ },
+ "page": {},
+ "left_out": [],
+ "dropped": [],
+ "uses": []
+}

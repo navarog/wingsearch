@@ -1,0 +1,26 @@
+{
+ "bird": "Nucifraga caryocatactes",
+ "files": {
+  "sections/wikipedia/Northern_nutcracker.html": {
+   "url": "https://en.wikipedia.org/wiki/Northern_nutcracker",
+   "fetched": "2026-12-07T12:31:20Z",
+   "bytes": 186788,
+   "sha256": "84a5bcd2b6ab17b5ef5e98a5185098d3c4b952f9e2cb31b9ac9c39e8d4f6bc64",
+   "licence": "CC BY-SA 4.0"
+  },
+  "sections/wikidata/Q184820.json": {
+   "url": "https://www.wikidata.org/wiki/Special:EntityData/Q184820.json",
+   "fetched": "2026-12-05T02:52:24Z",
+   "bytes": 183341,
+   "sha256": "7ba821996f6f0751809367d9bcf997a543b39e84080465f310647fbe6aef092e",
+   "licence": "CC0 1.0"
+  },
+  "sections/wikidata/Q184820.html": {
+   "url": "https://www.wikidata.org/wiki/Q184820",
+   "fetched": "2026-12-07T12:31:41Z",
+   "bytes": 645176,
+   "sha256": "63abbcf9a0009973a5c697730177aacd4ab95bf77c328fb88e9ce2ac9335da21",
+   "licence": "CC0 1.0"
+  }
+ }
+}

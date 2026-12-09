@@ -1,0 +1,26 @@
+{
+ "bird": "Corvus frugilegus",
+ "files": {
+  "sections/wikipedia/Rook_(bird).html": {
+   "url": "https://en.wikipedia.org/wiki/Rook_(bird)",
+   "fetched": "2026-12-07T12:27:12Z",
+   "bytes": 322839,
+   "sha256": "8a13e43ed18d5ec6da4fdf845b2fa9acad83877a94a67849736b108c88e175ed",
+   "licence": "CC BY-SA 4.0"
+  },
+  "sections/wikidata/Q25386.json": {
+   "url": "https://www.wikidata.org/wiki/Special:EntityData/Q25386.json",
+   "fetched": "2026-12-05T05:27:19Z",
+   "bytes": 203029,
+   "sha256": "94c373960a6868feadfe9c3a224618ec5da26deb18489886c73be4a556915276",
+   "licence": "CC0 1.0"
+  },
+  "sections/wikidata/Q25386.html": {
+   "url": "https://www.wikidata.org/wiki/Q25386",
+   "fetched": "2026-12-07T12:27:22Z",
+   "bytes": 734484,
+   "sha256": "5c17fba3d82bc0040938038fb098bc677c4f106d71298573d259d46b4a5f0657",
+   "licence": "CC0 1.0"
+  }
+ }
+}

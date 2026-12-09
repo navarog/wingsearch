@@ -1,0 +1,26 @@
+{
+ "bird": "Falco rufigularis",
+ "files": {
+  "sections/wikipedia/Bat_falcon.html": {
+   "url": "https://en.wikipedia.org/wiki/Bat_falcon",
+   "fetched": "2026-12-07T12:44:49Z",
+   "bytes": 172800,
+   "sha256": "9a83577d6ae94f314a6207ed45126bdf4637943774d69487d63660c5c9e7bbe2",
+   "licence": "CC BY-SA 4.0"
+  },
+  "sections/wikidata/Q844220.json": {
+   "url": "https://www.wikidata.org/wiki/Special:EntityData/Q844220.json",
+   "fetched": "2026-12-05T05:30:03Z",
+   "bytes": 137112,
+   "sha256": "5619943d16927d84119f2d0b98d81d54914a78360ca18461a295305157a696d0",
+   "licence": "CC0 1.0"
+  },
+  "sections/wikidata/Q844220.html": {
+   "url": "https://www.wikidata.org/wiki/Q844220",
+   "fetched": "2026-12-07T12:45:25Z",
+   "bytes": 492547,
+   "sha256": "c5750630bcef9909b8b8aa9459c290fbf23f257cdf01c00297232c694a3bd484",
+   "licence": "CC0 1.0"
+  }
+ }
+}

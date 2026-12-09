@@ -1,0 +1,82 @@
+{
+ "about": "answers of the second reading, one per part (item id, then the number of the part), each with the words that were given",
+ "entries": {
+  "s-1": {
+   "same": true,
+   "note": "Letters, figures, curly double quotation marks and punctuation agree; the names are set in capitals and small capitals (type style). The stress mark after 'ruticil' is printed as a slanted prime-like stroke (′); the words give it as a straight apostrophe ('). The mark stands in the same place and was not counted as a difference.",
+   "words": "S. ruticil'la. (Lat. ruticilla, red-tail; rutilus, reddish; “redstart” is corrupted from rothstert, red-tail. Figs. 200, 201.) American Redstart. Little Oriole. Fire-tail. “Live Coals.”"
+  },
+  "male-1": {
+   "same": true,
+   "note": "The print ends the last line with 'reddish-', as the words do.",
+   "words": "Adult ♂: Lustrous blue-black; belly, flanks, and crissum white. Sides of body and lining of wings rich flame-color, which often tinges the breast quite across. Basal portions of all wing-quills, excepting innermost secondaries, the same rich reddish-"
+  },
+  "male-2": {
+   "same": true,
+   "words": "orange, brightest on outer webs, where it forms a conspicuous exposed spot, paler and more extensive on inner webs. All lateral tail-feathers similarly colored for half or more of their length, orange meeting black abruptly with transverse outline. Bill and"
+  },
+  "male-3": {
+   "same": true,
+   "words": "feet black."
+  },
+  "len-1": {
+   "same": true,
+   "words": "Length 5.00–5.50"
+  },
+  "ext-1": {
+   "same": true,
+   "note": "The range is divided at the line end: '7.50–' ends one line and '8.00' begins the next.",
+   "words": "extent 7.50–8.00"
+  },
+  "female-1": {
+   "same": true,
+   "note": "The print ends the line with 'grow-' (word divided at the line end); the words stop at 'grow'.",
+   "words": "Adult ♀: Black of ♂ replaced on upper parts with olive, grow"
+  },
+  "female-2": {
+   "same": true,
+   "words": "ing more ashy on head, on wings with"
+  },
+  "female-3": {
+   "same": true,
+   "words": "fuscous, and below with white. Sides rich yellow where ♂ is orange, this color often"
+  },
+  "female-4": {
+   "same": true,
+   "note": "'markings' is divided at a line end and read as one word.",
+   "words": "tingeing the breast across. Orange markings of wings and tail of ♂ replaced by clear yellow. Lores dusky; eyelids and slight stripe from nostrils to eye whitish. Rather smaller than ♂, about equal to the lesser several dimensions given."
+  },
+  "young-1": {
+   "same": true,
+   "words": "♂, young: Like the ♀, but upper parts more brownish, tail quite black, and yellow of sides brighter."
+  },
+  "moult-1": {
+   "same": true,
+   "words": "Males changing in spring to their final plumage are irregularly patched with black in the general olivaceous and white. The spring migration includes males in this condition, and others irregularly patched with black, as well as those in perfect dress; whence it is evident that the Redstart does not acquire his full-dress suit until in his third year (see Birds Col. Vall., p. 340)."
+  },
+  "range1-1": {
+   "same": true,
+   "words": "Temperate N. Am., but chiefly Eastern; W. to the Great Basin regularly, casually to Upper and Lower California."
+  },
+  "voice1-1": {
+   "same": true,
+   "words": "Breeds in much of its U. S., and all of its British American range, abundantly from the Northern States northward; winters in"
+  },
+  "voice1-2": {
+   "same": true,
+   "words": "the West Indies, Mexico, and Cent. and S. Am."
+  },
+  "nest1-1": {
+   "same": true,
+   "words": "Nest a neat, compact structure in fork of a shrub or sapling at little elevation; eggs 3–5, averaging 0.65 × 0.50, not distinguishable from other Warbler eggs."
+  },
+  "eggs-1": {
+   "same": true,
+   "words": "eggs 3–5"
+  },
+  "habitat1-1": {
+   "same": true,
+   "words": "During the nuptial ecstasies the lovely Redstart shines among the birds that throng the woodland, where his transparent beauty flashes like a lambent tongue of flame at play amidst the tender pale green foliage of the trees."
+  }
+ }
+}

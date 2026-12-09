@@ -1,0 +1,804 @@
+{
+ "schema": "bird-side/1",
+ "scientific": "Sayornis phoebe",
+ "common": "Eastern Phoebe",
+ "card": {
+  "id": 105,
+  "common": "Eastern Phoebe",
+  "set": "core",
+  "points": 3.0,
+  "wingspan_cm": 28,
+  "egg_limit": 4.0,
+  "nest": "wild",
+  "habitats": [
+   "forest",
+   "grassland",
+   "wetland"
+  ],
+  "food": {
+   "invertebrate": 1,
+   "fruit": 1
+  },
+  "food_or": true,
+  "food_alt": false,
+  "continents": [
+   "North America",
+   "Central America"
+  ],
+  "fact_line": "Phoebes use mud to attach nests to riverbanks, rocky outcrops, or human structures.",
+  "power": "All players gain 1 [invertebrate] from the supply.",
+  "color": "brown",
+  "predator": false,
+  "from": "the site’s repository (github.com/navarog/wingsearch), src/assets/data/master.json at commit a9ccdc7 of its master branch (4 Dec 2026, 18:32 UTC)"
+ },
+ "names": [],
+ "headings": [
+  {
+   "id": "s",
+   "volume": "coues1903-1",
+   "leaf": 578,
+   "page": "522",
+   "lines": [
+    [
+     578,
+     31
+    ],
+    [
+     578,
+     34
+    ]
+   ],
+   "parts": [
+    {
+     "leaf": 578,
+     "page": "522",
+     "text_layer": "S. phoe'be. (Name in form Gr. (fioi^r], Phoibe, Lat. Phoebe, a Titaness, daughter of Uranus and Gsea; also, a title or surname of Diana, as the Moon goddess; but as applied to this bird probably a mere onomatopoeia, like \" pewit \" and \" pewee.\" Fig. 350.) Pewit Flycatcher. Water Pewee. Bridge Phcebe. Phcebe-bird.",
+     "text": "S. phœ'be. (Name in form Gr. φοίβη, Phoibe, Lat. Phœbe, a Titaness, daughter of Uranus and Gæa; also, a title or surname of Diana, as the Moon goddess; but as applied to this bird probably a mere onomatopœia, like “pewit” and “pewee.” Fig. 350.) Pewit Flycatcher. Water Pewee. Bridge Phœbe. Phœbe-bird.",
+     "differences": [
+      {
+       "text_layer": "S. phoe'be.",
+       "scan": "S. phœ'be."
+      },
+      {
+       "text_layer": "(fioi^r]",
+       "scan": "φοίβη"
+      },
+      {
+       "text_layer": "Lat. Phoebe",
+       "scan": "Lat. Phœbe"
+      },
+      {
+       "text_layer": "Gsea",
+       "scan": "Gæa"
+      },
+      {
+       "text_layer": "onomatopoeia",
+       "scan": "onomatopœia"
+      },
+      {
+       "text_layer": "\" pewit \" and \" pewee.\"",
+       "scan": "“pewit” and “pewee.”"
+      },
+      {
+       "text_layer": "Bridge Phcebe. Phcebe-bird.",
+       "scan": "Bridge Phœbe. Phœbe-bird."
+      }
+     ]
+    }
+   ],
+   "level": "species",
+   "speaks_of": "S. phœbe, “Pewit Flycatcher”: the card's bird under an older English name; “Phœbe-bird” is among the book's names for it",
+   "scan": "https://archive.org/details/keytonorthameric01coue/page/n575/mode/1up",
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 7 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  }
+ ],
+ "items": [
+  {
+   "id": "size1",
+   "kind": "quotation",
+   "volume": "coues1903-1",
+   "leaf": 578,
+   "page": "522",
+   "lines": [
+    [
+     578,
+     34
+    ],
+    [
+     578,
+     39
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 578,
+     "page": "522",
+     "text_layer": "Adult ^ 9 '■ Dull olivaceous-brown; head much darker fuscous brown, almost blackish, usually in marked contrast with back; below, soiled whitish, or palest possible yellow, particularly on belly; sides, and breast nearly or quite across, shaded with grayish-brown; wings and tail dusky; outer tail-feather, inner secondaries, and usually v^'ing-coverts, edged with whitish; a whitish ring round eye; bill and feet black.",
+     "text": "Adult ♂ ♀: Dull olivaceous-brown; head much darker fuscous brown, almost blackish, usually in marked contrast with back; below, soiled whitish, or palest possible yellow, particularly on belly; sides, and breast nearly or quite across, shaded with grayish-brown; wings and tail dusky; outer tail-feather, inner secondaries, and usually wing-coverts, edged with whitish; a whitish ring round eye; bill and feet black.",
+     "differences": [
+      {
+       "text_layer": "Adult ^ 9 '■ Dull",
+       "scan": "Adult ♂ ♀: Dull"
+      },
+      {
+       "text_layer": "v^'ing-coverts",
+       "scan": "wing-coverts"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric01coue/page/n575/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric01coue/page/n575/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 2 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "season",
+   "kind": "quotation",
+   "volume": "coues1903-1",
+   "leaf": 578,
+   "page": "522",
+   "lines": [
+    [
+     578,
+     39
+    ],
+    [
+     578,
+     42
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 578,
+     "page": "522",
+     "text_layer": "Varies greatly in shade; the foregoing is the average spring condition. As summer passes, plumage becomes much duller and darker brown, from wearing of the feathers; then, after moult, fall specimens are much brighter than in spring, the under parts being decidedly yellow, at least on the belly.",
+     "text": "Varies greatly in shade; the foregoing is the average spring condition. As summer passes, plumage becomes much duller and darker brown, from wearing of the feathers; then, after moult, fall specimens are much brighter than in spring, the under parts being decidedly yellow, at least on the belly.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric01coue/page/n575/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric01coue/page/n575/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "young",
+   "kind": "quotation",
+   "volume": "coues1903-1",
+   "leaf": 578,
+   "page": "522",
+   "lines": [
+    [
+     578,
+     42
+    ],
+    [
+     578,
+     43
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 578,
+     "page": "522",
+     "text_layer": "Very young birds have some feathers skirted with rusty, particularly on edges of wing- and tail-feathers.",
+     "text": "Very young birds have some feathers skirted with rusty, particularly on edges of wing- and tail-feathers.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric01coue/page/n575/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric01coue/page/n575/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "sexes",
+   "kind": "quotation",
+   "volume": "coues1903-1",
+   "leaf": 578,
+   "page": "522",
+   "lines": [
+    [
+     578,
+     43
+    ],
+    [
+     578,
+     44
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 578,
+     "page": "522",
+     "text_layer": "Sexes alike; 9 averaging at the lesser dimensions of ^.",
+     "text": "Sexes alike; ♀ averaging at the lesser dimensions of ♂.",
+     "differences": [
+      {
+       "text_layer": "9 averaging at the lesser dimensions of ^.",
+       "scan": "♀ averaging at the lesser dimensions of ♂."
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric01coue/page/n575/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric01coue/page/n575/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; kept: written by the builder's hand, after the place was looked at on the page's picture: the reader's cut-out lacks the first word of its second line. On the whole lines of the page (leaf 578) one line ends “Sexes alike; ♀ averaging at the lesser dimen-” and the next begins “sions of ♂.”: “dimensions” is whole in the print, and the first reading stands",
+    "second_reading_found": [
+     {
+      "same": false,
+      "differences": [
+       {
+        "words_have": "dimensions",
+        "picture_has": "dimen- (end of the first line; the second line of the cut-out begins at ' of ♂.', 'sions' is cut off at the left edge)",
+        "class": "missing from the picture"
+       }
+      ],
+      "note": "The cut-out is trimmed at its left edge (its first line begins in the middle of a word, 'rly on edges'), so the continuation 'sions' of the divided word 'dimen-sions' does not show. All that is in the picture agrees: 'Sexes alike; ♀ averaging at the lesser dimen-' and 'of ♂.'",
+      "words": "Sexes alike; ♀ averaging at the lesser dimensions of ♂.",
+      "then": "kept: written by the builder's hand, after the place was looked at on the page's picture: the reader's cut-out lacks the first word of its second line. On the whole lines of the page (leaf 578) one line ends “Sexes alike; ♀ averaging at the lesser dimen-” and the next begins “sions of ♂.”: “dimensions” is whole in the print, and the first reading stands"
+     }
+    ]
+   }
+  },
+  {
+   "id": "len",
+   "kind": "number",
+   "volume": "coues1903-1",
+   "leaf": 578,
+   "page": "522",
+   "lines": [
+    [
+     578,
+     45
+    ],
+    [
+     578,
+     45
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 578,
+     "page": "522",
+     "text_layer": "length 6.75-7.25",
+     "text": "length 6.75–7.25",
+     "differences": [
+      {
+       "text_layer": "6.75-7.25",
+       "scan": "6.75–7.25"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric01coue/page/n575/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric01coue/page/n575/mode/1up"
+   ],
+   "label": "Length",
+   "value": "6.75–7.25",
+   "unit": "inches",
+   "conversion": {
+    "unit": "cm",
+    "factor": 2.54,
+    "decimals": 1,
+    "value": "17.1–18.4",
+    "how": "1 inch = 2.54 cm"
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "ext",
+   "kind": "number",
+   "volume": "coues1903-1",
+   "leaf": 578,
+   "page": "522",
+   "lines": [
+    [
+     578,
+     45
+    ],
+    [
+     578,
+     46
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 578,
+     "page": "522",
+     "text_layer": "extent 10.75-11.75",
+     "text": "extent 10.75–11.75",
+     "differences": [
+      {
+       "text_layer": "10.75-11.75",
+       "scan": "10.75–11.75"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric01coue/page/n575/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric01coue/page/n575/mode/1up"
+   ],
+   "label": "Extent",
+   "value": "10.75–11.75",
+   "unit": "inches",
+   "conversion": {
+    "unit": "cm",
+    "factor": 2.54,
+    "decimals": 1,
+    "value": "27.3–29.8",
+    "how": "1 inch = 2.54 cm"
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "habitat1",
+   "kind": "quotation",
+   "volume": "coues1903-1",
+   "leaf": 579,
+   "page": "523",
+   "lines": [
+    [
+     579,
+     1
+    ],
+    [
+     579,
+     6
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 579,
+     "page": "523",
+     "text_layer": "Eastern U. S. and British Provinces, N. to the Fur Countries, W. to the Dakotas, Nebraska, Kansas, Indian Territory and most of Texas, casually to Colorado and British Columbia; S. into Mexico in winter; Cuba; very abundant in open places, fields, along streams, and almost as domestic as the Barn Swallow, or House Wren.",
+     "text": "Eastern U. S. and British Provinces, N. to the Fur Countries, W. to the Dakotas, Nebraska, Kansas, Indian Territory and most of Texas, casually to Colorado and British Columbia; S. into Mexico in winter; Cuba; very abundant in open places, fields, along streams, and almost as domestic as the Barn Swallow, or House Wren.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric01coue/page/n576/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric01coue/page/n576/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "name1",
+   "kind": "quotation",
+   "volume": "coues1903-1",
+   "leaf": 579,
+   "page": "523",
+   "lines": [
+    [
+     579,
+     6
+    ],
+    [
+     579,
+     11
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 579,
+     "page": "523",
+     "text_layer": "One of the very earliest arrivals in spring (whence Wilson's name of nunciola, *' little messenger\"), becoming generally distributed in the U. S. in March, and a late loiterer in fall through September or even October; winters abundantly in the Southern States, and breeds thence northward throughout its range.",
+     "text": "One of the very earliest arrivals in spring (whence Wilson’s name of nunciola, “little messenger”), becoming generally distributed in the U. S. in March, and a late loiterer in fall through September or even October; winters abundantly in the Southern States, and breeds thence northward throughout its range.",
+     "differences": [
+      {
+       "text_layer": "*' little messenger\")",
+       "scan": "“little messenger”)"
+      },
+      {
+       "text_layer": "Wilson's",
+       "scan": "Wilson’s"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric01coue/page/n576/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric01coue/page/n576/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 2 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "voice1",
+   "kind": "quotation",
+   "volume": "coues1903-1",
+   "leaf": 579,
+   "page": "523",
+   "lines": [
+    [
+     579,
+     12
+    ],
+    [
+     579,
+     14
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 579,
+     "page": "523",
+     "text_layer": "Its ordinary note is harsh and abrupt, unlike the drawling pe-a-wee' of Contopus virens — sounding like pe-tcW p)M'- be, whence the name.",
+     "text": "Its ordinary note is harsh and abrupt, unlike the drawling pe-a-wee' of Contopus virens — sounding like pĕ-wĭt' phĕ'-bĕ, whence the name.",
+     "differences": [
+      {
+       "text_layer": "pe-tcW p)M'- be,",
+       "scan": "pĕ-wĭt' phĕ'-bĕ,"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric01coue/page/n576/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric01coue/page/n576/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "nest1",
+   "kind": "quotation",
+   "volume": "coues1903-1",
+   "leaf": 579,
+   "page": "523",
+   "lines": [
+    [
+     579,
+     14
+    ],
+    [
+     579,
+     17
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 579,
+     "page": "523",
+     "text_layer": "The typical nest is affixed to the side of a vertical rock over water, often itself moist or dripping, and composed of mud, grass, and especially moss, making a pretty object, lined with hay or feathers.",
+     "text": "The typical nest is affixed to the side of a vertical rock over water, often itself moist or dripping, and composed of mud, grass, and especially moss, making a pretty object, lined with hay or feathers.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric01coue/page/n576/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric01coue/page/n576/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "nest2",
+   "kind": "quotation",
+   "volume": "coues1903-1",
+   "leaf": 579,
+   "page": "523",
+   "lines": [
+    [
+     579,
+     17
+    ],
+    [
+     579,
+     21
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 579,
+     "page": "523",
+     "text_layer": "The bird now builds anywhere about houses, bridges, and other buildings; its attachment to particular spots is so strong that it will return year after year, and often persist",
+     "text": "The bird now builds anywhere about houses, bridges, and other buildings; its attachment to particular spots is so strong that it will return year after year, and often persist",
+     "differences": []
+    },
+    {
+     "leaf": 579,
+     "page": "523",
+     "text_layer": "in nesting under the most discouraging circumstances.",
+     "text": "in nesting under the most discouraging circumstances.",
+     "differences": [],
+     "joins": "runs on; the text layer has other lines between"
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric01coue/page/n576/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric01coue/page/n576/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "nest3",
+   "kind": "quotation",
+   "volume": "coues1903-1",
+   "leaf": 579,
+   "page": "523",
+   "lines": [
+    [
+     579,
+     22
+    ],
+    [
+     579,
+     23
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 579,
+     "page": "523",
+     "text_layer": "Eggs 3-8, usually 4-5-6, from 0.80 X 0.60 to 0.67 X 0.55, averaging 0.75 X 0.57; normally pure white, not seldom sparsely dotted with reddish-brown.",
+     "text": "Eggs 3–8, usually 4–5–6, from 0.80 × 0.60 to 0.67 × 0.55, averaging 0.75 × 0.57; normally pure white, not seldom sparsely dotted with reddish-brown.",
+     "differences": [
+      {
+       "text_layer": "0.80 X 0.60 to 0.67 X 0.55, averaging 0.75 X 0.57",
+       "scan": "0.80 × 0.60 to 0.67 × 0.55, averaging 0.75 × 0.57"
+      },
+      {
+       "text_layer": "3-8",
+       "scan": "3–8"
+      },
+      {
+       "text_layer": "4-5-6",
+       "scan": "4–5–6"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric01coue/page/n576/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric01coue/page/n576/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 3 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "eggs",
+   "kind": "quotation",
+   "volume": "coues1903-1",
+   "leaf": 579,
+   "page": "523",
+   "lines": [
+    [
+     579,
+     22
+    ],
+    [
+     579,
+     22
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 579,
+     "page": "523",
+     "text_layer": "Eggs 3-8, usually 4-5-6",
+     "text": "Eggs 3–8, usually 4–5–6",
+     "differences": [
+      {
+       "text_layer": "3-8",
+       "scan": "3–8"
+      },
+      {
+       "text_layer": "4-5-6",
+       "scan": "4–5–6"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric01coue/page/n576/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric01coue/page/n576/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": true
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 2 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  }
+ ],
+ "page": {
+  "new_layout": {
+   "all": {
+    "items": [
+     "size1",
+     "season",
+     "young",
+     "sexes",
+     "len",
+     "ext",
+     "habitat1",
+     "name1",
+     "voice1",
+     "nest1",
+     "nest2",
+     "nest3",
+     "eggs"
+    ]
+   }
+  }
+ },
+ "left_out": [],
+ "dropped": [
+  {
+   "item": "size2",
+   "leaf": 578,
+   "parts": [
+    [
+     "It is larger;",
+     "6th; 3d and"
+    ],
+    {
+     "leaf": 579,
+     "p": [
+      "TYRANNID^—TYRANNIN.E: TYRANT FLYCATCHERS.",
+      "than 6th."
+     ],
+     "joins": "continues"
+    }
+   ],
+   "why": "proposed by the chooser and not kept: the length and the extent are kept as numbers; the rest is the measure of bill, foot and quills"
+  },
+  {
+   "item": "name2",
+   "leaf": 579,
+   "parts": [
+    [
+     "Zool. ii, 1785,",
+     "different bird."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept: it is of the history of the bird's scientific names"
+  },
+  {
+   "item": "name3",
+   "leaf": 579,
+   "parts": [
+    "Orn. ii, 1790, p. 489, based on Pennant as just cited."
+   ],
+   "why": "proposed by the chooser and not kept: it is of the history of the bird's scientific names"
+  },
+  {
+   "item": "name4",
+   "leaf": 579,
+   "parts": [
+    [
+     "In the probable",
+     "phoebe CouES.)"
+    ]
+   ],
+   "why": "proposed by the chooser and not kept: it is of the history of the bird's scientific names"
+  }
+ ],
+ "uses": [
+  "size1",
+  "season",
+  "young",
+  "sexes",
+  "len",
+  "ext",
+  "habitat1",
+  "name1",
+  "voice1",
+  "nest1",
+  "nest2",
+  "nest3",
+  "eggs"
+ ]
+}

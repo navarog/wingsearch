@@ -1,0 +1,25 @@
+{
+ "bird": "Saxicola rubicola",
+ "readings": [
+  {
+   "figure": "saunders1899-leaf143",
+   "kind": "alt",
+   "text": "An old black-and-white engraving of a small bird, seen from the side and facing left, standing on a rough lump of rock or earth. Its face and throat are dark, with a pale patch on the side of the neck and another on the wing; a sprig of a bushy plant shows behind it.",
+   "agrees": true,
+   "remark": "The figure is a black-line wood engraving on cream paper of one small, plump bird in side view facing left, standing on a pale mound with a dark, rough clod of rock or earth at its lower left. The face and throat are dark, a white patch runs down the side of the neck and a white patch lies on the wing, and a twiggy, spiky-leaved sprig rises behind the bird at upper right, so everything the line says can be seen and nothing in it is absent. It leaves out the short pointed dark bill, the mottled dark back, the dark square-ended tail, the pale breast and belly, the thin dark legs with long clawed toes, and the low tufts of plants on the ground at left and right.",
+   "reader": "a second reader in a fresh context, who saw the picture as the page shows it, the page of the book around it, the top of that page, its quarters enlarged, and these words; nothing else of the work",
+   "on": "2026-12-07",
+   "round": "3208"
+  },
+  {
+   "figure": "saunders1899-leaf143",
+   "kind": "credit",
+   "text": "From Saunders, 1899, p. 29, in the upper part of the page. No maker’s name was read on the picture.",
+   "agrees": true,
+   "remark": "The printed page number at the top right of the page is 29, beside the running head TURDINAE, and the figure stands in the upper part of the page, above the heading THE STONECHAT and the text. I searched all four quarters and read no name, initials, monogram or title on the figure; the only thing near lettering is a few tiny jagged strokes on the bottom edge of the ground right of centre, which read as grass and stone hatching and not as letters. The author Saunders and the year 1899 cannot be seen on these pictures (the page names neither), so that part is not judged.",
+   "reader": "a second reader in a fresh context, who saw the picture as the page shows it, the page of the book around it, the top of that page, its quarters enlarged, and these words; nothing else of the work",
+   "on": "2026-12-07",
+   "round": "3208"
+  }
+ ]
+}

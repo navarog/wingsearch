@@ -1,0 +1,878 @@
+{
+ "about": "A second reader’s verdict on every line, note, title and name of a page in sections. Each reading is held to the very words read: “key_sha256” is the SHA-256 of the line, then “ ⟵ ”, then the words it rests on joined by “ ¦ ” (sections.reading_key); the generator makes those words anew from the pinned sources and looks the hash up. “rests_on” names where those words stand. The grounds themselves are not kept (they may be sentences of Wikipedia’s); a reader’s note is kept with any row of five words or more of such a sentence cut short. Written by tools/sections_readings.py.",
+ "readings": [
+  {
+   "bird": "Cacatua galerita",
+   "fact": "lead1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It is a fairly large cockatoo. Its feathers are white on the whole, with a tinge of yellow under the wings and under the tail. The crest is yellow.",
+   "key_sha256": "fe48d5a90822aa74b3d30f9346fba707b5e37875779f19a768370f3fc4ee0d5e",
+   "note": "'relatively large white cockatoo', 'plumage is overall […]' and 'The expressive crest […]' carry the line.",
+   "rests_on": [
+    "wp:lead/p1/s1",
+    "wp:Description/p1/s2",
+    "wp:Description/p1/s3"
+   ]
+  },
+  {
+   "bird": "Cacatua galerita",
+   "fact": "len",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "How long: 44–55 cm",
+   "key_sha256": "da127091365e5aadeaf4ccceab831e9e72003326ef4926b493fc963a26f0e257",
+   "note": "'44–55 cm ... long' matches the figure, the unit and its name.",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Cacatua galerita",
+   "fact": "lead2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1865 book gives its colours in these words:",
+   "key_sha256": "030bd94c833cd19685d2b9a923e6c38d5c8d3eadbee8ef18754443b8716c4277",
+   "note": "Gould's Handbook to the Birds of Australia, 1865, is a book, and the quoted words describe the plumage colours.",
+   "rests_on": [
+    "look1"
+   ]
+  },
+  {
+   "bird": "Cacatua galerita",
+   "fact": "look1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its legs are grey and its bill is black. Round each eye runs a whitish ring.",
+   "key_sha256": "67e49e558f0a18e3e75d19a5bc94f1e4d63d98d4fe57f1f2cbde969407c0e89c",
+   "note": "'The bill is […].'",
+   "rests_on": [
+    "wp:Description/p1/s4"
+   ]
+  },
+  {
+   "bird": "Cacatua galerita",
+   "fact": "sexes",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The eyes of a male are typically almost black; a female’s are more red or brown. To see the difference, the viewing conditions must be at their best.",
+   "key_sha256": "f57c30e07107aaeb49006f263e8d8670906866433a6244450f18e4abdff7f53b",
+   "note": "'Males typically have […]'. The hedge 'typically' is kept.",
+   "rests_on": [
+    "wp:Description/p1/s5"
+   ]
+  },
+  {
+   "bird": "Cacatua galerita",
+   "fact": "hab1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It lives where there are trees. Rainforests, tropical and subtropical, are among its forest homes.",
+   "key_sha256": "585affaeb70a49f2a8c50454b37d40ab9475df2eb0f4cb825420a0baa98f2986",
+   "note": "'found in wooded habitats' and 'forest environments in […]'.",
+   "rests_on": [
+    "wp:lead/p1/s1",
+    "wp:Behaviour/p1/s1"
+   ]
+  },
+  {
+   "bird": "Cacatua galerita",
+   "fact": "hab2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It has adapted very well to the settling of Australia by Europeans: many urban areas are home to it.",
+   "key_sha256": "267a7d79d52ed50eaa47a09cba3424cc57ed008acff86bb5b90ca6e7f4174f62",
+   "note": "'adapted very well […]'.",
+   "rests_on": [
+    "wp:Behaviour/p1/s3"
+   ]
+  },
+  {
+   "bird": "Cacatua galerita",
+   "fact": "hab3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1865 book says it decidedly prefers open plains and cleared lands to the dense brushes near the coast.",
+   "key_sha256": "5fad3c638e464a6f05008235ac60bdf0228f32c43ee5be82300fee3e3b945f79",
+   "note": "Gould 1865, a book: 'evinces a decided preference for the open plains and cleared lands, rather than for the dense brushes near the coast'.",
+   "rests_on": [
+    "voice2"
+   ]
+  },
+  {
+   "bird": "Cacatua galerita",
+   "fact": "food1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1865 book tells what the crops and stomachs of birds killed in Tasmania held: seeds, grain, native bread (a kind of fungus), small tuberous and bulbous roots and, in most instances, large stones.",
+   "key_sha256": "ad18d184f6869a09f78b55bf082556d56a02bf37bc2ca5c41774fba118c28038",
+   "note": "Gould 1865: 'crops and stomachs of those killed in Tasmania ... contained seeds, grain, native bread (a species of fungus), small tuberous and bulbous roots, and in most instances large stones'.",
+   "rests_on": [
+    "food3"
+   ]
+  },
+  {
+   "bird": "Cacatua galerita",
+   "fact": "clay",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It has been known to eat clay, to take the poison out of its food.",
+   "key_sha256": "7b3a8924ba9676e116a42f224fb9df8d0458bd0fe2c0fb89d7b34299d717734a",
+   "note": "'have been known […]'. The hedge 'have been known' is kept.",
+   "rests_on": [
+    "wp:Behaviour/p3/s2"
+   ]
+  },
+  {
+   "bird": "Cacatua galerita",
+   "fact": "clutch",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Eggs in a clutch: 2–3 eggs",
+   "key_sha256": "462382ee5fc5623a6ac671f67ffeeba828328095236757995e56ceb78ac33ff6",
+   "note": "\"Two to three […]\" matches 2–3 eggs in a clutch.",
+   "rests_on": [
+    "wp:Behaviour/p4/s5"
+   ]
+  },
+  {
+   "bird": "Cacatua galerita",
+   "fact": "incub",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Days the eggs are sat on: 25–27 days",
+   "key_sha256": "7b76f0f7e9869cd7a5f8d85954f04cbef70f28990e812ae7fa08130ca499e6d3",
+   "note": "\"incubation lasts between […]\" matches 25–27 days.",
+   "rests_on": [
+    "wp:Behaviour/p4/s5"
+   ]
+  },
+  {
+   "bird": "Cacatua galerita",
+   "fact": "nestline",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "For a nest it takes a tree hollow, bedded with chips of wood.",
+   "key_sha256": "14dda6dd2223d9c7a4791954644a5975937fe8af24c02788e08aa4e4ac7b6f9a",
+   "note": "\"The nest is […]\" carries a tree hollow bedded with wood chips.",
+   "rests_on": [
+    "wp:Behaviour/p4/s3"
+   ]
+  },
+  {
+   "bird": "Cacatua galerita",
+   "fact": "nestb",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1865 book says the eggs are pure white, and usually laid in the holes of trees, but also in fissures in the rocks, wherever these offer a convenient site.",
+   "key_sha256": "ce37bc52af1c90920c33cf464532bc9b90e4ec62cae9c3d4dd86fa444b99d220",
+   "note": "Gould 1865 gives \"of a pure white\" and \"usually deposited in the holes of trees, but they are also placed in fissures in the rocks wherever they may present a convenient site\". The hedge \"usually\" is kept.",
+   "rests_on": [
+    "nest1",
+    "size1"
+   ]
+  },
+  {
+   "bird": "Cacatua galerita",
+   "fact": "eggs1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Both parents sit on the eggs, and both bring up the nestlings.",
+   "key_sha256": "48f775a6c429f366b404abd6770b9635263fef37704a99e0a50309ab4eb85d7e",
+   "note": "\"Both parents incubate […].\"",
+   "rests_on": [
+    "wp:Behaviour/p4/s6"
+   ]
+  },
+  {
+   "bird": "Cacatua galerita",
+   "fact": "young",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The young are nestlings for 9 to 12 weeks. After fledging they stay on with their parents for some months.",
+   "key_sha256": "4ccc315a04e4eacc8b06e74dab29457d6c232d47947802834acada7d207f0eb6",
+   "note": "\"nestling period is […]\". \"Some months\" is a fair plain rendering.",
+   "rests_on": [
+    "wp:Behaviour/p4/s7"
+   ]
+  },
+  {
+   "bird": "Cacatua galerita",
+   "fact": "clever",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It is curious by nature and very intelligent. Sydney’s birds have learned how garbage bins are opened, and find food in them. One bird imitates another, and so the habit spreads.",
+   "key_sha256": "4bf14473e0c3f9794f0f84d5d5df5e8c5c109c95cf6b64c38de8869cc4d7fe4d",
+   "note": "\"naturally curious, as […]\", \"in Sydney... learned how to […]\" and \"spreads among the […]\" carry each part.",
+   "rests_on": [
+    "wp:Behaviour/p1/s2",
+    "wp:Behaviour/p2/s1",
+    "wp:Behaviour/p2/s2"
+   ]
+  },
+  {
+   "bird": "Cacatua galerita",
+   "fact": "guard",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Whenever a flock is down on the ground, one bird or more keeps guard from high in a tree. Usually the tree is a dead one.",
+   "key_sha256": "d6963deaaa7aa7f2a9d3bdb33a2abc26b273df5a691092e53f73f63df4060672",
+   "note": "\"whenever a flock […]\". \"One bird or more\" and the hedge \"usually\" are kept.",
+   "rests_on": [
+    "wp:Behaviour/p6/s2"
+   ]
+  },
+  {
+   "bird": "Cacatua galerita",
+   "fact": "loud",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its calls are raucous, and they can be very loud. The article puts this down to an adaptation: the calls are made for travelling through the forests where the bird lives.",
+   "key_sha256": "def677e4a2cbec2786c2839133eed33976e19fb25c647f4ae6f4ac567e3e5ba0",
+   "note": "\"raucous calls can […]\". The line keeps the source's own framing and adds nothing.",
+   "rests_on": [
+    "wp:Behaviour/p1/s1"
+   ]
+  },
+  {
+   "bird": "Cacatua galerita",
+   "fact": "loudb",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1865 book says a flock sometimes amounts to thousands, and that its screaming notes are certain to give it away, except when the birds are feeding or resting on the trees after a meal.",
+   "key_sha256": "6d9942f530f837c2e97860521eed88421f2181165bef68a91a503c5336bdac56",
+   "note": "Gould 1865 says \"except when feeding or reposing on the trees after a repast, the presence of a flock, which sometimes amounts to thousands, is certain to be indicated by their screaming notes\". The hedge \"sometimes\" is kept.",
+   "rests_on": [
+    "voice2"
+   ]
+  },
+  {
+   "bird": "Cacatua galerita",
+   "fact": "powder",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Many other birds use oil to make themselves waterproof. This one makes a very fine powder for it instead.",
+   "key_sha256": "4ea12dbd184e1a0659258ce12f8c922903d8add2b8045ec0cd413354558fc0a0",
+   "note": "Matches 'produce a very […].'",
+   "rests_on": [
+    "wp:Behaviour/p3/s3"
+   ]
+  },
+  {
+   "bird": "Cacatua galerita",
+   "fact": "which",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The mainland of Australia is filled whole, though the book speaks of specimens from different parts of it. Tasmania is filled for birds killed there. South Australia is filled whole as a breeding place, though the book names only cliffs along one river there; the cliffs and the river are not drawn.",
+   "key_sha256": "5e73615bceaa590a64c5cb4cbb8ba1328884219e18965729520218ec7720a32d",
+   "note": "The line reports the legend as given: mainland Australia as Lives for 'specimens from different parts of Australia', Tasmania as Lives for 'those killed in Tasmania', and South Australia as Breeds for the Murray cliffs. It also says honestly that the cliffs are named but not drawn.",
+   "rests_on": [
+    "range3",
+    "food3",
+    "nest1"
+   ]
+  },
+  {
+   "bird": "Cacatua galerita",
+   "fact": "rng1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "By nature it belongs to large parts of Papua New Guinea, of Indonesia and of Australia.",
+   "key_sha256": "89683f6aa7b560b8f4179c1f8041298bc4a7d0c209facfe5ba00f4a650438e19",
+   "note": "Matches 'native to large […].'",
+   "rests_on": [
+    "wp:Distribution/p1/s1"
+   ]
+  },
+  {
+   "bird": "Cacatua galerita",
+   "fact": "rng2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "People have brought it to other places: to Perth, which lies far outside its natural range in Australia, and to Singapore, Palau and New Zealand.",
+   "key_sha256": "c036a54b20ad4cbb9e8fdf8262b8697e8081f97f08da642bb7e4d977ad10ea26",
+   "note": "Matches 'introduced to Perth […]', and 'introduced to Singapore' and 'to Palau and […].'",
+   "rests_on": [
+    "wp:Distribution/p1/s2",
+    "wp:Distribution/p1/s3",
+    "wp:Distribution/p1/s4"
+   ]
+  },
+  {
+   "bird": "Cacatua galerita",
+   "fact": "rng3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1865 book tells of white cliffs along the Murray, in South Australia. Thousands of these birds came every year to nest in their crevices, and the cliffs were said to be completely honeycombed by them.",
+   "key_sha256": "cd275bebcafdad3cc9782025b0997333e9da57be961b6fd8c8d88dd3097ba1d2",
+   "note": "Gould 1865: 'crevices of the white cliffs bordering the Murray, in South Australia, are annually resorted to for this purpose by thousands of this bird, and are said to be completely honeycombed by them.'",
+   "rests_on": [
+    "nest1"
+   ]
+  },
+  {
+   "bird": "Cacatua galerita",
+   "fact": "con1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In Australia it can, in some parts, be very numerous. It may then harm cereal and fruit crops, tree seedlings that were just planted, and the soft timber of houses and of outdoor furniture.",
+   "key_sha256": "b660847bb42c6bfbe4373e58875d16064cfba7d645b4d68ad9b608b8bc30f795",
+   "note": "Keeps 'In some parts', 'can be very […].'",
+   "rests_on": [
+    "wp:Pest_status/p1/s1"
+   ]
+  },
+  {
+   "bird": "Cacatua galerita",
+   "fact": "con1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "So people sometimes shoot or poison the birds as pests. Yet the species is protected under Australian Commonwealth law, and no bird may be culled without a permit from the government.",
+   "key_sha256": "9c69db67b35104cc7e5369cbb808bea72d53351d785e9021af38518e94e93501",
+   "note": "Matches 'sometimes shot or […]' and 'A government permit […].'",
+   "rests_on": [
+    "wp:Pest_status/p1/s2",
+    "wp:Pest_status/p1/s3"
+   ]
+  },
+  {
+   "bird": "Cacatua galerita",
+   "fact": "con2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1865 book says farmers did not look on it with favour, for the devastation it wrought in their fields of newly sown grain and ripening maize. So it was hunted and shot down wherever it was found, which, the book says, tends much to lessen its numbers.",
+   "key_sha256": "de64a636b460a4c002bba1a8ba737927a37ba24ed8d1dd2bb993e21b9342a72d",
+   "note": "Gould 1865: 'not regarded with favour by the agriculturist', 'newly-sown grain and ripening maize', 'hunted and shot down wherever it is found, a circumstance which tends much to lessen its numbers'. The line drops 'greatest' from 'greatest devastation', which is an omission, not an addition.",
+   "rests_on": [
+    "food4"
+   ]
+  },
+  {
+   "bird": "Cacatua galerita",
+   "fact": "age-cap",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "In captivity, upwards of: 70 years",
+   "key_sha256": "0fc365c2e5c377ded65c36d782392858f71b2a4437d830fc0976407f1ab79968",
+   "note": "'upwards of 70 […]': the number, the unit and the hedge are kept.",
+   "rests_on": [
+    "wp:Behaviour/p3/s1"
+   ]
+  },
+  {
+   "bird": "Cacatua galerita",
+   "fact": "age-wild",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "In the wild, only: about 20–40 years",
+   "key_sha256": "0bd8f32862b5f337cd8dfa7bfa67aa304884d675d5a8b6d01079c29a23893b22",
+   "note": "'they only live […]': the span and the hedge 'about' are kept.",
+   "rests_on": [
+    "wp:Behaviour/p3/s1"
+   ]
+  },
+  {
+   "bird": "Cacatua galerita",
+   "fact": "ff1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In Australian slang, “cockatoo” is a word for a person who keeps guard where people gamble against the law, in case the police suddenly raid the place. The short form is “cocky”.",
+   "key_sha256": "0d823838894759a57f776305350398807e08ca1c14cad84587c97eb73bd674df",
+   "note": "Matches \"a person keeping […]\"; it keeps the Australian slang frame.",
+   "rests_on": [
+    "wp:Behaviour/p6/s3"
+   ]
+  },
+  {
+   "bird": "Cacatua galerita",
+   "fact": "ff2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Some captive birds will dance to music spontaneously, with a whole variety of moves, each unique. A study of 2009, with a cockatoo named Snowball, found that these birds are able to move in time with a musical beat.",
+   "key_sha256": "e961677928d77446cdb2b42532a659e7658198d96ff70e3e66db52a8e8a26ec4",
+   "note": "Keeps \"some\" and \"in captivity\" from \"some will spontaneously […]\", and matches \"A 2009 study … named Snowball found […]\". Leaving out the subspecies is no fault.",
+   "rests_on": [
+    "wp:Behaviour/p2/s3",
+    "wp:Behaviour/p5/s2"
+   ]
+  },
+  {
+   "bird": "Cacatua galerita",
+   "fact": "ff3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In 2014 a cockatoo named Fred had reached the age of 100, and was still living.",
+   "key_sha256": "a3c1e08c126a24edbf6b6b981c098c4724b37f3bd01dd6617a70062d1ceb9900",
+   "note": "Matches \"One cockatoo called […].\"",
+   "rests_on": [
+    "wp:Aviculture/p2/s1"
+   ]
+  },
+  {
+   "bird": "Cacatua galerita",
+   "fact": "ff3b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Cocky Bennett, a celebrated cockatoo of Sydney, also reached 100 years or more. His feathers were lost, and he went naked through much of his life.",
+   "key_sha256": "5cb98f411e08000609bc22356e839c3ba1f48a803c07665cfadc29d5770fca58",
+   "note": "Matches \"Cocky Bennett of […]\" and \"He had lost […].\"",
+   "rests_on": [
+    "wp:Aviculture/p2/s2",
+    "wp:Aviculture/p2/s3"
+   ]
+  },
+  {
+   "bird": "Cacatua galerita",
+   "fact": "nam1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1865 book heads its account “Great Sulphur-crested Cockatoo”, under the scientific name Cacatua galerita.",
+   "key_sha256": "54eb877a6e2ff49d5a18318a509079c1f6eb7e6aef1eecefc3c7fa3bfa8fdced",
+   "note": "Gould's Handbook, vol. 2, 1865, p. 2, gives \"CACATUA GALERITA. Great Sulphur-crested Cockatoo.\" The kind of source and the year are right.",
+   "rests_on": [
+    "H:s"
+   ]
+  },
+  {
+   "bird": "Cacatua galerita",
+   "fact": "nam1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The same book gives two names used by the Aborigines of New South Wales: Car’away and Cur’riang.",
+   "key_sha256": "06acd98b8cb5708e17aaa6501e7cfdacf04e5e341c31a6b8ffcd2e8ee0bbcb83",
+   "note": "Same book and page: \"Car’away and Cur’riang, Aborigines of New South Wales.\"",
+   "rests_on": [
+    "range1"
+   ]
+  },
+  {
+   "bird": "Cacatua galerita",
+   "fact": "nam2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Four subspecies are recognised.",
+   "key_sha256": "63e829f18265e46957f1948269d9e7d9cc219c8238c3595d01491508b6129cc8",
+   "note": "Matches \"The four recognised […]:\"; the article's subspecies table also lists four rows.",
+   "rests_on": [
+    "wp:Subspecies/p1/s1"
+   ]
+  },
+  {
+   "bird": "Cacatua galerita",
+   "fact": "nam2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A genetic study of 2024 found the Triton cockatoo to be distinct, by its genes, from both Australian forms of this bird. So it should count as a species of its own, Cacatua triton, the article says.",
+   "key_sha256": "c7bc5981ce7f6247c626d90cd7e0b546f263a714fd24b9c1e6a972e6054b5fd9",
+   "note": "Matches \"A 2024 genetic […].\" The article does report this, so \"the article says\" is right.",
+   "rests_on": [
+    "wp:Subspecies/p2/s1"
+   ]
+  },
+  {
+   "bird": "Cacatua galerita",
+   "fact": "nf-weight",
+   "kind": "none",
+   "round": "601",
+   "verdict": "true",
+   "line": "Looked for, and not found: a weight. Read for it: Wikipedia, “Sulphur-crested cockatoo”, the revision of 30 November 2026: no sentence, list, table or caption gives one. Wikidata, item Q207107, as it stood on 14 November 2026: no mass. Gould, 1865, vol. 2, pp. 2–4: none.",
+   "key_sha256": "bdaa3df1d89a1e3865c4f0d9367c9780cf1d1f579a8078c2a815be966f1da662",
+   "note": "I checked every sentence, the subspecies table, the captions, the lists and the box: none gives a weight. Wikidata has no P2067 (mass), and the Gould passages give only the eggs' size."
+  },
+  {
+   "bird": "Cacatua galerita",
+   "fact": "nf-span",
+   "kind": "none",
+   "round": "601",
+   "verdict": "true",
+   "line": "Looked for, and not found: a wingspan. Read for it: Wikipedia, “Sulphur-crested cockatoo”, the revision of 30 November 2026: no sentence, list, table or caption gives one. Wikidata, item Q207107, as it stood on 14 November 2026: no wingspan. Gould, 1865, vol. 2, pp. 2–4: none.",
+   "key_sha256": "4945f1c916f690bb93ac2ff678565d7fff9e162f4bc21e7e687be454ae3ab229",
+   "note": "The article gives only the length \"44–55 cm\", and its tables, captions, lists and box give no wingspan. Wikidata has no P2050 (wingspan), and the Gould passages give none."
+  },
+  {
+   "bird": "Cacatua galerita",
+   "fact": "note-1",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The words under the pictures are an 1865 book’s.",
+   "key_sha256": "5923095c8ae2f362e15e5b2a527caff134cfd65e58a88f443d08ec6a10096750",
+   "note": "Both words under the pictures, \"seeds\" and \"grain\", stand in Gould's Handbook to the Birds of Australia, 1865, p. 3: \"contained seeds, grain, native bread…\".",
+   "rests_on": [
+    "food3",
+    "food3"
+   ]
+  },
+  {
+   "bird": "Cacatua galerita",
+   "fact": "note-2",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “the crevices of the white cliffs bordering the Murray”, and the map does not draw it: cliffs along a river, not a land; no area of the map’s set has that name.",
+   "key_sha256": "e24deee790646a438e06193b321f0677111d56e697fe308c1da4b178758c2131",
+   "note": "The book's words are \"the crevices of the white cliffs bordering the Murray, in South Australia\". These are cliffs along a river, not a land of the map's set, so leaving them undrawn is right.",
+   "rests_on": [
+    "nest1"
+   ]
+  },
+  {
+   "bird": "Cacatua galerita",
+   "fact": "note-3",
+   "kind": "note",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "Australia’s mainland, Tasmania and South Australia, which is marked for nesting, are filled from a book of 1865. Papua New Guinea and Indonesia are each filled whole for a sentence of Wikipedia’s that says “large parts”. Singapore and New Zealand are filled for two more of its sentences: people brought the bird to both. Perth, where people brought it too, lies inside the filled mainland, though far outside the natural range. Palau is not filled: its sentence says only that the bird was brought there.",
+   "key_sha256": "69d3956ebe1a4f0bad526a6bf0de9829c3bbcfa1cd8f0b7e2bfb5177e637e6b1",
+   "note": "Most of it holds: \"native to large […]\", \"introduced to Singapore\", \"introduced populations\" in New Zealand, and Perth \"far outside their […]\". But the reason given for Palau is weak. Its sentence, \"They have also […]\", says of Palau just what it says of New Zealand, which is filled, so the contrast the note draws is not carried by the grounds.",
+   "rests_on": [
+    "range3",
+    "food3",
+    "nest1",
+    "wp:Distribution/p1/s1",
+    "wp:Distribution/p1/s1",
+    "wp:Distribution/p1/s3",
+    "wp:Distribution/p1/s5",
+    "wp:Distribution/p1/s1",
+    "wp:Distribution/p1/s2",
+    "wp:Distribution/p1/s3",
+    "wp:Distribution/p1/s4",
+    "nest1"
+   ]
+  },
+  {
+   "bird": "Cacatua galerita",
+   "fact": "map-1",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Australia (main part)” (a subunit of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “specimens from different parts of Australia”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "6722a2a2306b242dd4508bd6534b1fc41c82788b73f6990c337f2f797df7237a",
+   "note": "\"specimens from different parts of Australia\" says the bird is found in Australia. The book's words cover the whole land, and the main part lies within them.",
+   "rests_on": [
+    "range3"
+   ]
+  },
+  {
+   "bird": "Cacatua galerita",
+   "fact": "map-2",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Tasmania” (a state of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “those killed in Tasmania”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "3b79b61cf705c4ef50c4eede0ed6ab28f9445f4b9458837f120868619d315568",
+   "note": "\"those killed in Tasmania\" names Tasmania as a place where the bird was found, which carries \"Lives\".",
+   "rests_on": [
+    "food3"
+   ]
+  },
+  {
+   "bird": "Cacatua galerita",
+   "fact": "map-3",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “South Australia” (a state of the map’s set) is filled whole and listed under “Breeds”, for these words of the book: “in South Australia, are annually resorted to for this purpose by thousands of this bird”. The legend’s word rests on: “The situations chosen for the purpose of nidification vary with the nature of the locality the bird inhabits”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "5f07d748dfd5086d9d3069d1b4dfd21282916a2b5796765e3788f9b36ecdcdc9",
+   "note": "The book says the crevices of cliffs \"in South Australia, are annually resorted to for this purpose [nidification] by thousands of this bird\", which carries \"Breeds\". The book means only one part of the state (the cliffs along the Murray), which the rule allows.",
+   "rests_on": [
+    "nest1"
+   ]
+  },
+  {
+   "bird": "Cacatua galerita",
+   "fact": "map-4",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Indonesia” is filled and listed under “Lives”, for these words of Wikipedia’s: “Indonesia”. The page fills it by this clause of its rule: the sentence names a part of the land; a part fills the land whole, as a book’s part does.",
+   "key_sha256": "94dedbab6d3a66e98dce2c659e2c44df9a2bc135e4acb06662e9c7bce8722eb8",
+   "note": "\"The species is […] … Indonesia\" says the bird lives there. A part filling the whole is allowed.",
+   "rests_on": [
+    "wp:Distribution/p1/s1"
+   ]
+  },
+  {
+   "bird": "Cacatua galerita",
+   "fact": "map-5",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Papua New Guinea” is filled and listed under “Lives”, for these words of Wikipedia’s: “Papua New Guinea”. The page fills it by this clause of its rule: the sentence names a part of the land; a part fills the land whole, as a book’s part does.",
+   "key_sha256": "02d28befe84d8e578a1a56e475bb72aac49621036393ba61201ae71479958fe9",
+   "note": "\"The species is […] … Papua New Guinea\" says the bird lives there. A part filling the whole is allowed.",
+   "rests_on": [
+    "wp:Distribution/p1/s1"
+   ]
+  },
+  {
+   "bird": "Cacatua galerita",
+   "fact": "map-6",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Singapore” is filled and listed under “Lives”, for these words of Wikipedia’s: “Singapore”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "5c8ae069a64fae8399c6df3a5797154445bd0e721c7ead5938c97f50bc75bcab",
+   "note": "\"introduced to Singapore […]\" says the bird lives there. The hedge \"estimated\" falls on the number, not on its presence.",
+   "rests_on": [
+    "wp:Distribution/p1/s3"
+   ]
+  },
+  {
+   "bird": "Cacatua galerita",
+   "fact": "map-7",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “New Zealand” is filled and listed under “Lives”, for these words of Wikipedia’s: “New Zealand”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "548a0373e049876a98c831fd4dcc2ecc089e5372ca847d8e8927b88faeaaae0a",
+   "note": "\"In New Zealand […]\" states that populations are there. The hedge \"may\" falls on their size, not on their presence.",
+   "rests_on": [
+    "wp:Distribution/p1/s5"
+   ]
+  },
+  {
+   "bird": "Cacatua galerita",
+   "fact": "status-read-1",
+   "kind": "status",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wikidata gives this bird the Red List status “least concern” (from the Red List’s edition of 2021). The sentence of Wikipedia’s given as the ground states no other Red List status of the bird, and no newer year for its Red List status: the page need not show it beside Wikidata’s.",
+   "key_sha256": "6bb56692c884e8b5fb4cbe712c0961dcc3bb82af85167e6efdf5c90eba6cdbb7",
+   "note": "The sentence says only that the birds are […]\". That is a national legal status, not a Red List status or year, so it states no other Red List status and no newer year.",
+   "rests_on": [
+    "wp:Pest_status/p1/s3"
+   ]
+  },
+  {
+   "bird": "Cacatua galerita",
+   "fact": "label-1",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "White, with a yellow crest",
+   "key_sha256": "a7e3d4929e83f55e9e04b64a81f2d9359fc7e9d14553b4380ccb2ccf40e306bb",
+   "note": "The grounds say \"Their plumage is […]\" and \"The expressive crest […]\", and Gould has \"All the plumage white, with the exception of the elongated occipital crest, which is deep sulphur-yellow\". The title claims nothing more than this.",
+   "rests_on": [
+    "wp:lead/p1/s1",
+    "wp:Description/p1/s2",
+    "wp:Description/p1/s3",
+    "wp:Description/p1/s1",
+    "look1",
+    "look1"
+   ]
+  },
+  {
+   "bird": "Cacatua galerita",
+   "fact": "label-2",
+   "kind": "label",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "Size and look",
+   "key_sha256": "7dd0e145e307caac4c023817a5176cdf2b4f70ede244896d46f2abdbeb2a1205",
+   "note": "What stands under this title gives only the colours of the bill, legs, eye-ring and eyes (\"The bill is […]\"). No size is given there, so \"Size\" claims more than these grounds carry.",
+   "rests_on": [
+    "wp:Description/p1/s4",
+    "wp:Description/p1/s5"
+   ]
+  },
+  {
+   "bird": "Cacatua galerita",
+   "fact": "label-3",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1865 book says:",
+   "key_sha256": "e91c972e8c3151927d7246010404d1c664ac71bd823f5ca2f426b130cf5b5415",
+   "note": "The quotation \"The eggs are two in number\" is from John Gould, Handbook to the Birds of Australia, vol. 2, 1865, p. 4. That matches \"An 1865 book\".",
+   "rests_on": [
+    "size1"
+   ]
+  },
+  {
+   "bird": "Cacatua galerita",
+   "fact": "label-4",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the game card, the nest is:",
+   "key_sha256": "ab247ea35f3b4496bdfdaa891b8f27a7c4b64e6c1a4f7c075638a52eb3e58d19",
+   "note": "The game card prints \"nest: cavity\", and the page shows \"cavity\".",
+   "rests_on": [
+    "card:nest"
+   ]
+  },
+  {
+   "bird": "Cacatua galerita",
+   "fact": "note-3",
+   "kind": "note",
+   "round": "602",
+   "verdict": "true",
+   "line": "Australia’s mainland, Tasmania and South Australia, which is marked for nesting, are filled from a book of 1865. Papua New Guinea and Indonesia are each filled whole for a sentence of Wikipedia’s that says “large parts”. People brought the bird to Singapore and to New Zealand: Singapore is filled for a sentence that gives an estimate of its numbers there, New Zealand for one that tells of its introduced populations. Perth, where people brought it too, lies inside the filled mainland, though far outside the natural range. Palau is not filled: the one sentence that names it says that the bird was brought there, and nothing of birds that live there now.",
+   "key_sha256": "d4b0ccd88c411af45ea4ff69d1a1cd2b4b6fe4c6edb0533ae19247e3d083a367",
+   "note": "Each claim matches what the map line and grounds show. The 1865 book gives \"different parts of Australia\", \"those killed in Tasmania\" and nesting \"in South Australia\". Wikipedia gives \"large parts of […]\", the Singapore estimate \"between 500 and 2000\", New Zealand's \"introduced populations\", Perth \"far outside their […]\", and Palau named only in \"They have also […]\".",
+   "rests_on": [
+    "range3",
+    "food3",
+    "nest1",
+    "wp:Distribution/p1/s1",
+    "wp:Distribution/p1/s1",
+    "wp:Distribution/p1/s3",
+    "wp:Distribution/p1/s5",
+    "wp:Distribution/p1/s1",
+    "wp:Distribution/p1/s2",
+    "wp:Distribution/p1/s3",
+    "wp:Distribution/p1/s4",
+    "nest1"
+   ]
+  },
+  {
+   "bird": "Cacatua galerita",
+   "fact": "label-1",
+   "kind": "label",
+   "round": "602",
+   "verdict": "true",
+   "line": "White, with a yellow crest",
+   "key_sha256": "181bca8d0bf3f90fe739c5abb2416d3d669d295c43a518e7742bf373c372b3a6",
+   "note": "\"Their plumage is […]\" and \"The expressive crest […]\", with Gould's \"All the plumage white, with the exception of the elongated occipital crest, which is deep sulphur-yellow\", carry the title.",
+   "rests_on": [
+    "wp:lead/p1/s1",
+    "wp:Description/p1/s2",
+    "wp:Description/p1/s3",
+    "look1",
+    "look1"
+   ]
+  },
+  {
+   "bird": "Cacatua galerita",
+   "fact": "label-2",
+   "kind": "label",
+   "round": "602",
+   "verdict": "true",
+   "line": "Size and look",
+   "key_sha256": "33d22099fb97742b43d0418cb3043f592f385eefbc0f13a87c615c19aa71a3e3",
+   "note": "The part gives the length \"44–55 cm\" and the colours of bill, legs, eye-ring and eyes, so \"Size and look\" claims nothing beyond what stands under it.",
+   "rests_on": [
+    "wp:Description/p1/s1",
+    "wp:Description/p1/s4",
+    "wp:Description/p1/s5"
+   ]
+  },
+  {
+   "bird": "Cacatua galerita",
+   "fact": "which",
+   "kind": "say",
+   "round": "603",
+   "verdict": "true",
+   "line": "The mainland of Australia is filled whole, though the book speaks of specimens from different parts of it. Tasmania is filled for birds killed there. The cliffs along the Murray where the book has thousands nest are not drawn, and South Australia, which the book names only to place them, has no fill of its own.",
+   "key_sha256": "0c9b7adfa600cd560ec895cbe54736fca975476dba919aae329c7b93117fe4ca",
+   "note": "The line matches the map's rule text: 'Lives: Australia (main part), Tasmania…' and 'Named in the book, not drawn: the crevices of the white cliffs bordering the Murray, in South Australia'. 'Thousands nest' rests on 'annually resorted to for this purpose [nidification] by thousands of this bird'.",
+   "rests_on": [
+    "range3",
+    "food3",
+    "nest1"
+   ]
+  },
+  {
+   "bird": "Cacatua galerita",
+   "fact": "note-2",
+   "kind": "note",
+   "round": "603",
+   "verdict": "true",
+   "line": "The book names “the crevices of the white cliffs bordering the Murray, in South Australia”, and the map does not draw it: cliffs along one river; the state is named only to say where those cliffs lie, and no area of the map’s set is named for the cliffs or the river.",
+   "key_sha256": "dca692c342c5e12990980992ed8ed85e8587fa0ffdc1a9b486273cea7e805067",
+   "note": "The book's words 'the crevices of the white cliffs bordering the Murray, in South Australia' name cliffs by a river, and South Australia only places them. The map lists them as 'Named in the book, not drawn'.",
+   "rests_on": [
+    "nest1"
+   ]
+  },
+  {
+   "bird": "Cacatua galerita",
+   "fact": "note-3",
+   "kind": "note",
+   "round": "603",
+   "verdict": "true",
+   "line": "Australia’s mainland and Tasmania are filled from a book of 1865. South Australia, which the book names only to place the cliffs of the last line below, has no fill of its own: it lies inside the mainland. Papua New Guinea and Indonesia are each filled whole for a sentence of Wikipedia’s that says “large parts”. People brought the bird to Singapore and to New Zealand: Singapore is filled for a sentence that gives an estimate of its numbers there, New Zealand for one that tells of its introduced populations. Perth, where people brought it too, lies inside the filled mainland, though far outside the natural range. Palau is not filled: the one sentence that names it says that the bird was brought there, and nothing of birds that live there now.",
+   "key_sha256": "00f5a3a7a6fc125065bf2ef7f178770ca240162dcba3c868f763dc2de26fdfc7",
+   "note": "Each claim matches its ground: 'native to large […]'; Singapore 'numbers have been […]'; NZ 'introduced populations may […]'; Perth 'far outside their […]'; Palau only in 'They have also […]'. The book is shown as 1865 (Gould, Handbook, vol. 2).",
+   "rests_on": [
+    "range3",
+    "food3",
+    "wp:Distribution/p1/s1",
+    "wp:Distribution/p1/s1",
+    "wp:Distribution/p1/s3",
+    "wp:Distribution/p1/s5",
+    "wp:Distribution/p1/s1",
+    "wp:Distribution/p1/s2",
+    "wp:Distribution/p1/s3",
+    "wp:Distribution/p1/s4",
+    "nest1"
+   ]
+  },
+  {
+   "bird": "Cacatua galerita",
+   "fact": "age-cap",
+   "kind": "fig",
+   "round": "627",
+   "verdict": "true",
+   "line": "Length of life in captivity, upwards of: 70 years",
+   "key_sha256": "2c770c95ff263bdefa1d5266c00d6e1912d8b038ddbbe674559e8a587bb34def",
+   "note": "The sentence says \"upwards of 70 […]\". The line keeps the number, the unit, the hedge \"upwards of\" and the setting.",
+   "rests_on": [
+    "wp:Behaviour/p3/s1"
+   ]
+  },
+  {
+   "bird": "Cacatua galerita",
+   "fact": "age-wild",
+   "kind": "fig",
+   "round": "627",
+   "verdict": "true",
+   "line": "Length of life in the wild, only: about 20–40 years",
+   "key_sha256": "b615fa00e5ce3d6b9865a9128c8bba50ef82e6b8dcf0838c138e245c25a062dd",
+   "note": "The sentence says \"they only live […]\". The line keeps \"about\", the span 20–40 years and \"only\", all from the source.",
+   "rests_on": [
+    "wp:Behaviour/p3/s1"
+   ]
+  }
+ ]
+}

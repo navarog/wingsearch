@@ -1,0 +1,741 @@
+{
+ "about": "A second reader’s verdict on every line, note, title and name of a page in sections. Each reading is held to the very words read: “key_sha256” is the SHA-256 of the line, then “ ⟵ ”, then the words it rests on joined by “ ¦ ” (sections.reading_key); the generator makes those words anew from the pinned sources and looks the hash up. “rests_on” names where those words stand. The grounds themselves are not kept (they may be sentences of Wikipedia’s); a reader’s note is kept with any row of five words or more of such a sentence cut short. Written by tools/sections_readings.py.",
+ "readings": [
+  {
+   "bird": "Galerida theklae",
+   "fact": "lead1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "This lark bears a woman’s name. Alfred Edmund Brehm named it in 1857 for Thekla Brehm, his sister, who had died not long before.",
+   "key_sha256": "23a4b346fe8ad4319fb66fb4a6abef3970417287e86609f17b52e93c346c8e89",
+   "note": "Grounds: \"named by Alfred […]\". 'Died not long before' renders 'recently deceased', and the woman's name follows from it.",
+   "rests_on": [
+    "wp:lead/p1/s4"
+   ]
+  },
+  {
+   "bird": "Galerida theklae",
+   "fact": "lead2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "She was born in 1833 and died in 1857, the very year the bird got its name.",
+   "key_sha256": "c5d4d8558560d1ec1be44b67aaa464c5d5ac5506f9c0ce81c79d7c404384b136",
+   "note": "Grounds give \"Thekla Brehm (1833–1857)\" and say the bird was named in 1857, so she died the year of the naming.",
+   "rests_on": [
+    "wp:lead/p1/s4"
+   ]
+  },
+  {
+   "bird": "Galerida theklae",
+   "fact": "lead3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The bird itself wears a crest that is spiky and long, and it can raise it.",
+   "key_sha256": "c31ff3c0acbd276ebad4aa65e958de4d82ec2e951b65780344f40b2222a4acc0",
+   "note": "Grounds: \"a long, spiky […]\". 'Can raise it' is a plain rendering of 'erectile'.",
+   "rests_on": [
+    "wp:Description/p1/s2"
+   ]
+  },
+  {
+   "bird": "Galerida theklae",
+   "fact": "size1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Among larks it is on the small side: a Eurasian skylark is slightly bigger.",
+   "key_sha256": "0c7add48ee9dc03733cfafe02a50eb866e9eba033c3c389a19f97fb7fd1b7782",
+   "note": "Grounds: \"a smallish lark […]\". The line matches this.",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Galerida theklae",
+   "fact": "size1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Next to that skylark it looks greyer, and its wings and tail have no white edge as the skylark’s do.",
+   "key_sha256": "64ad28ebe22c91d411cc47bf365ec5f2710d2fc05501175c7d1dc9d467e0cf8c",
+   "note": "Grounds: \"greyer than the […]\".",
+   "rests_on": [
+    "wp:Description/p1/s7"
+   ]
+  },
+  {
+   "bird": "Galerida theklae",
+   "fact": "look1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Above, it is mainly grey with dark streaks; below, it is whitish. Its breast has black streaks.",
+   "key_sha256": "0863caeafa8b12cdf196408245c28c360fcd0297cc65150cbe0add4730d17ef5",
+   "note": "Grounds: \"mainly dark-streaked […]\" and \"breast is streaked […]\". The hedge 'mainly' is kept.",
+   "rests_on": [
+    "wp:Description/p1/s8",
+    "wp:Description/p1/s4"
+   ]
+  },
+  {
+   "bird": "Galerida theklae",
+   "fact": "look1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Males and females look much alike.",
+   "key_sha256": "b54de6d590e02c8ba37ff0287982c3b712178fe5f552813967d45c0d9b6f2dcd",
+   "note": "Grounds: \"The sexes are similar.\" 'Look much alike' says no more than this.",
+   "rests_on": [
+    "wp:Description/p1/s9"
+   ]
+  },
+  {
+   "bird": "Galerida theklae",
+   "fact": "look2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In colour it is much like the crested lark, a widespread bird: mostly brown or brownish-grey. Its rump and back are greyer than the crested lark’s.",
+   "key_sha256": "8b750038e6e8f2a8aa49b0c7140ec5c716218b2e2dd153ef9018f19c8c3ef5f0",
+   "note": "Grounds: \"similar to the […]\". 'Mostly' keeps 'predominantly'.",
+   "rests_on": [
+    "wp:Description/p1/s3"
+   ]
+  },
+  {
+   "bird": "Galerida theklae",
+   "fact": "look2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It is the smaller of the two and somewhat greyer, and its bill is shorter.",
+   "key_sha256": "b27903bf5b37032c9839154755d6284ef34a1fb1b7ad028bd8a7d0dcf139bfc9",
+   "note": "Grounds: \"smaller and somewhat […]\".",
+   "rests_on": [
+    "wp:Description/p1/s5"
+   ]
+  },
+  {
+   "bird": "Galerida theklae",
+   "fact": "look3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In flight, grey shows under its wings. A crested lark’s underwings are reddish.",
+   "key_sha256": "da9f810895d24b6a041ec4d4d120f8b6f437c16e5080f1f3cb8bcc9d8cf3486c",
+   "note": "Grounds: \"In flight, it […].\"",
+   "rests_on": [
+    "wp:Description/p1/s6"
+   ]
+  },
+  {
+   "bird": "Galerida theklae",
+   "fact": "hab1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It is a common bird where the land is dry and open, and often lives at some height.",
+   "key_sha256": "95236a398c87fa6d640d0ec48d14734b17fa045ead4247108ff21435c6b3e447",
+   "note": "The source says \"a common bird […]\". The line keeps \"often\" and adds nothing.",
+   "rests_on": [
+    "wp:lead/p1/s3"
+   ]
+  },
+  {
+   "bird": "Galerida theklae",
+   "fact": "hab2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It typically lives on rugged land where scrub grows, among bare patches and semi-arid grassland.",
+   "key_sha256": "27141d49cc7fd67c3ba28f5e1c48cb637b6967ea3b8750bcfa5394ca31d4f096",
+   "note": "The source says \"typical habitat is […]\". The line keeps \"typically\" and the same three elements, only phrased more loosely.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s2"
+   ]
+  },
+  {
+   "bird": "Galerida theklae",
+   "fact": "food1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It eats insects, seeds and weed. Insects are a special favourite in the breeding season.",
+   "key_sha256": "5f5829e0825a3c85e93af0dd1d7aa57fee5c0cdc60455569b1ba8abb793bcdea",
+   "note": "The source says \"weed, seeds and […]\". The line matches it, with only the order changed.",
+   "rests_on": [
+    "wp:Behaviour_and_ecology/p1/s2"
+   ]
+  },
+  {
+   "bird": "Galerida theklae",
+   "fact": "clutch",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Eggs in a clutch: 2–6 eggs",
+   "key_sha256": "48e87f2c9d7c39bd7f7388171fcc06261a24e52b54d552ba4ddbc7ec1ecbdda8",
+   "note": "The source says \"laying two to […]\". The figure 2–6 eggs matches, and the name fits.",
+   "rests_on": [
+    "wp:Behaviour_and_ecology/p1/s1"
+   ]
+  },
+  {
+   "bird": "Galerida theklae",
+   "fact": "nest1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The nest is on the ground.",
+   "key_sha256": "0528b31cb035dc1c6c94c978ccbd52efb14a7d192cd7a8c3751b15e5c0a491d7",
+   "note": "The source says \"It nests on […]\".",
+   "rests_on": [
+    "wp:Behaviour_and_ecology/p1/s1"
+   ]
+  },
+  {
+   "bird": "Galerida theklae",
+   "fact": "eggs1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A clutch has at least two eggs and at most six.",
+   "key_sha256": "72af0b1e351d8eb58acc67715c4c52ae2e0099e499b02a9b94b794011a14f72d",
+   "note": "\"Two to six eggs\" means at least two and at most six. The line restates this and adds nothing.",
+   "rests_on": [
+    "wp:Behaviour_and_ecology/p1/s1"
+   ]
+  },
+  {
+   "bird": "Galerida theklae",
+   "fact": "beh1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It does not migrate: it stays in the same parts all year.",
+   "key_sha256": "94812903b681e9043952c135c4b2b61089770282c64b7c992985b99ad9fa9bfd",
+   "note": "The source says \"a sedentary (non […]\". \"Stays in the same parts all year\" is a plain rendering of sedentary.",
+   "rests_on": [
+    "wp:lead/p1/s2"
+   ]
+  },
+  {
+   "bird": "Galerida theklae",
+   "fact": "song1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The bird sings a varied, tuneful song. Mimicry is part of it, and so are mournful whistles.",
+   "key_sha256": "e8a14480abde8e3cde0c171d31a3c9385f07e7aa0d83ced03b6fa795d13e7ea4",
+   "note": "The source says \"melodious and varied […]\". The line matches it.",
+   "rests_on": [
+    "wp:Behaviour_and_ecology/p2/s1"
+   ]
+  },
+  {
+   "bird": "Galerida theklae",
+   "fact": "song2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It may sing as it flies, from the ground, or from a perch out in the open.",
+   "key_sha256": "af8b6f04273d05f01c17b5680b5720e6715a1928733ce4f8569850b249e21725",
+   "note": "The source says \"may be sung […]\". The line keeps \"may\".",
+   "rests_on": [
+    "wp:Behaviour_and_ecology/p2/s2"
+   ]
+  },
+  {
+   "bird": "Galerida theklae",
+   "fact": "song2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Compared with a crested lark’s song, it is the softer and the more tuneful.",
+   "key_sha256": "acb62a8c14c3627554c97430a330c95c03942f12796ef90828f780967dba6698",
+   "note": "The source says \"softer and more […]\". The line matches it.",
+   "rests_on": [
+    "wp:Behaviour_and_ecology/p2/s2"
+   ]
+  },
+  {
+   "bird": "Galerida theklae",
+   "fact": "which",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Each land is filled whole, though the sentence does not say how much of a land the bird lives in. For Spain, Portugal and France the main part alone is filled.",
+   "key_sha256": "6b4557adb701002b4ade0d6b840d02d865e76ebece76e92f172446c919c9c51e",
+   "note": "The sentence 'native and resident […], … Western Sahara' gives no extent. The legend fills Portugal, Spain and France as '(main part)' and the other ten lands whole, as the line says.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s1"
+   ]
+  },
+  {
+   "bird": "Galerida theklae",
+   "fact": "rng1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It breeds in the north and east of Africa, as far south as Kenya, and on the Iberian Peninsula.",
+   "key_sha256": "115ff32b8d6d5d3361e1d6ab4013c3c5bba2a6d2f2467db61e9d685fca3fb59a",
+   "note": "This restates 'breeds on the […]'.",
+   "rests_on": [
+    "wp:lead/p1/s1"
+   ]
+  },
+  {
+   "bird": "Galerida theklae",
+   "fact": "rng2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "Thirteen lands are named as its home, where it is native and stays all year. The map shows each of them.",
+   "key_sha256": "f16289ff6c119bd97a6a3c9458ee2438aa12b1987cd8c8c622957586f75e5448",
+   "note": "'Native and resident in' names exactly thirteen lands, and 'resident' carries 'stays all year'. But this item's grounds say nothing of the map, so 'The map shows each of them' rests only on the map legend given under another item, where three lands are filled for their main part only.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s1"
+   ]
+  },
+  {
+   "bird": "Galerida theklae",
+   "fact": "con1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In parts of Spain there are fewer and fewer of these larks.",
+   "key_sha256": "b4b90135b5f6e92d10dc692eb7dec7a5a36a446dd4e2ee6fb54d282985f30cb6",
+   "note": "This restates 'The population is […]', and keeps 'in parts'.",
+   "rests_on": [
+    "wp:lead/p1/s6"
+   ]
+  },
+  {
+   "bird": "Galerida theklae",
+   "fact": "con1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "All the same, the bird is common and its range is very wide.",
+   "key_sha256": "d71b2ee6bb2904d1617320afab8a624f6dbe7de75c5fef9e366d9b6704f5854c",
+   "note": "This restates 'but this is […]'.",
+   "rests_on": [
+    "wp:lead/p1/s6"
+   ]
+  },
+  {
+   "bird": "Galerida theklae",
+   "fact": "ff1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Several of its East African subspecies differ deeply in their genes, from one another and from the Mediterranean birds. That makes them strong candidates to be counted as separate species.",
+   "key_sha256": "2c68d179995e07b9aa5a4d42625cb47ce7c4b3c4471b9ce6df72216db79d6d10",
+   "note": "This follows 'several East African […]'.",
+   "rests_on": [
+    "wp:Taxonomy_and_systematics/p1/s1"
+   ]
+  },
+  {
+   "bird": "Galerida theklae",
+   "fact": "ff1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Scientists recognise twelve subspecies of this lark.",
+   "key_sha256": "058cff32a64aefa1e6ecd4d485764ad25b210a67297e9b3bc019d39215431b45",
+   "note": "This restates 'Twelve subspecies are recognized'; naming 'scientists' as the ones who recognise them is a plain rewording of the passive.",
+   "rests_on": [
+    "wp:Subspecies/p1/s1"
+   ]
+  },
+  {
+   "bird": "Galerida theklae",
+   "fact": "ff2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The Malabar lark and this bird were once held by some experts to be one and the same species.",
+   "key_sha256": "a3b6c30dc7bb948513755baf28365e82f9eb514f152553761135e33ce3598510",
+   "note": "This restates 'Formerly, some authorities […]', and keeps 'some'.",
+   "rests_on": [
+    "wp:Taxonomy_and_systematics/p1/s2"
+   ]
+  },
+  {
+   "bird": "Galerida theklae",
+   "fact": "nam1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Thekla is a Greek name of modern times. Behind it stands Theokleia, from ancient Greek: kleos means glory or honour, and theos means god.",
+   "key_sha256": "66c14a5d6254cf4c2f4a5e0e9ff85a68f8c7f4cdec6812284ee149db2a746abe",
+   "note": "This matches 'a modern Greek one, Θέκλα … from ancient Greek Θεόκλεια … θεός (\"god\") and κλέος (\"glory\" or \"honour\")'.",
+   "rests_on": [
+    "wp:lead/p1/s5"
+   ]
+  },
+  {
+   "bird": "Galerida theklae",
+   "fact": "nam2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "People also call it the Thekla lark, the Thekla crested-lark or the short-crested lark.",
+   "key_sha256": "3c4bceb88124b613120bba63f09ceb667ab8e6735b13becc2338c81af77b6d74",
+   "note": "This matches 'also known as […]' and 'Alternate names … include short-crested […]'.",
+   "rests_on": [
+    "wp:lead/p1/s1",
+    "wp:Taxonomy_and_systematics/p1/s3"
+   ]
+  },
+  {
+   "bird": "Galerida theklae",
+   "fact": "nf-weight",
+   "kind": "none",
+   "round": "601",
+   "verdict": "true",
+   "line": "Looked for, and not found: how much it weighs. Read for it: Wikipedia, “Thekla’s lark”, the revision of 7 December 2026: no sentence gives a weight, and neither does its box, a list or a caption. Wikidata, item Q851570, revision 2569231855: no mass.",
+   "key_sha256": "3f1bbab38fe17571b6713c13583e8c8019894130e10b6ed0f9d648d20c5bcb1a",
+   "note": "No sentence, box row, list item or caption of the article gives a weight, and the Wikidata statements hold no mass (P2067)."
+  },
+  {
+   "bird": "Galerida theklae",
+   "fact": "nf-span",
+   "kind": "none",
+   "round": "601",
+   "verdict": "true",
+   "line": "Looked for, and not found: a wingspan. Read for it: Wikipedia, “Thekla’s lark”, the revision of 7 December 2026: no sentence gives one, and neither does its box, a list or a caption. Wikidata, item Q851570, revision 2569231855: no wingspan.",
+   "key_sha256": "4fcdd54326e265285f15f7fbcc24594a8fe73752f743ee41c8ee18fc3d82727f",
+   "note": "No part of the article gives a wingspan, and the Wikidata statements hold no wingspan (P2050)."
+  },
+  {
+   "bird": "Galerida theklae",
+   "fact": "note-1",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "A beetle stands for “insects”.",
+   "key_sha256": "9b361496150c8218312aa91f5185b40f99194278dff27ec9a69701c07df7b7af",
+   "note": "The picture under “insects” is a scarab beetle, judged a stand-in for the word. “A beetle stands for insects” says just that.",
+   "rests_on": [
+    "wp:Behaviour_and_ecology/p1/s2",
+    "wp:Behaviour_and_ecology/p1/s2"
+   ]
+  },
+  {
+   "bird": "Galerida theklae",
+   "fact": "note-2",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "Filled only for one sentence of Wikipedia’s, which lists thirteen lands as the bird’s home all year. The Iberian Peninsula of the first line below is Spain and Portugal on the map, each as its main part; France is drawn as its main part too. North and East Africa are filled only in the lands that the sentence lists, not whole.",
+   "key_sha256": "297341dc029040914f0089cd5ddf5d64101adc4156a4c821f8a079ccff8da476",
+   "note": "“native and resident […]” names thirteen lands as the bird's all-year home. The map fills exactly these, and the note's words on Iberia, France and North and East Africa match the map as given.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:lead/p1/s1",
+    "wp:Distribution_and_habitat/p1/s1"
+   ]
+  },
+  {
+   "bird": "Galerida theklae",
+   "fact": "map-1",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Portugal (main part)” is filled and listed under “All year”, for these words of Wikipedia’s: “Portugal”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "4cb3b514be6cde759e55c0a81494ab8631b88e593df5caf8dd1beb1f74c51ba4",
+   "note": "“native and resident in … Portugal” says the bird lives there all year, with no hedge.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s1"
+   ]
+  },
+  {
+   "bird": "Galerida theklae",
+   "fact": "map-2",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Spain (main part)” is filled and listed under “All year”, for these words of Wikipedia’s: “Spain”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "bd9d8d322df8ae6f18d665ef87086f23b690d19a22e3fe31177a29a8f7a987d4",
+   "note": "“native and resident in … Spain” says the bird lives there all year, with no hedge.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s1"
+   ]
+  },
+  {
+   "bird": "Galerida theklae",
+   "fact": "map-3",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “France (main part)” is filled and listed under “All year”, for these words of Wikipedia’s: “France”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "2943180163dde60cfc15de8c5189b1fa18be334ebbe7d09edee987951450d931",
+   "note": "“native and resident […]” is named plainly in the sentence and carries the all-year fill.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s1"
+   ]
+  },
+  {
+   "bird": "Galerida theklae",
+   "fact": "map-4",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Morocco” is filled and listed under “All year”, for these words of Wikipedia’s: “Morocco”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "87d9e72b2de0188d18abb2e9b9f64fdacfd6cc1f4902333ec214b84ceeee2c88",
+   "note": "“native and resident in … Morocco” carries the all-year fill.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s1"
+   ]
+  },
+  {
+   "bird": "Galerida theklae",
+   "fact": "map-5",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Western Sahara” is filled and listed under “All year”, for these words of Wikipedia’s: “Western Sahara”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "dad274a024521368f838e4dc8632433054d32c327216d6b50ba3cf6abee0bc8b",
+   "note": "“native and resident in … Western Sahara” carries the all-year fill.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s1"
+   ]
+  },
+  {
+   "bird": "Galerida theklae",
+   "fact": "map-6",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Algeria” is filled and listed under “All year”, for these words of Wikipedia’s: “Algeria”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "18d18872ddedcb6d885d7f0137e47ed1929564538c34ce92ced7287a7085c294",
+   "note": "“native and resident in … Algeria” carries the all-year fill.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s1"
+   ]
+  },
+  {
+   "bird": "Galerida theklae",
+   "fact": "map-7",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Tunisia” is filled and listed under “All year”, for these words of Wikipedia’s: “Tunisia”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "9ac322cb240479c70d17cb59c62c5e8b5734e1e466341ca69153902a288226fc",
+   "note": "The sentence says the bird is \"native and […]\" a list that includes \"Tunisia\". Resident carries the All year fill, and no hedge is given.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s1"
+   ]
+  },
+  {
+   "bird": "Galerida theklae",
+   "fact": "map-8",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Libya” is filled and listed under “All year”, for these words of Wikipedia’s: “Libya”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "87976c74d4bfe45d59b7e1b5bd77341797d34802c6f662fee248bb6344c383d3",
+   "note": "\"native and resident in ... Libya\" names the land as one where the bird stays the whole year, with no hedge.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s1"
+   ]
+  },
+  {
+   "bird": "Galerida theklae",
+   "fact": "map-9",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Egypt” is filled and listed under “All year”, for these words of Wikipedia’s: “Egypt”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "e94344261c2dc9bfca7864db69226edf45e6ece62f3a7a9e96c643e7b084f77a",
+   "note": "\"native and resident in ... Egypt\" names the land as one where the bird stays the whole year, with no hedge.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s1"
+   ]
+  },
+  {
+   "bird": "Galerida theklae",
+   "fact": "map-10",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Ethiopia” is filled and listed under “All year”, for these words of Wikipedia’s: “Ethiopia”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "9205df606c5cc4b8a29ad4c5db0a4631c2a7dc5238235dca95afa5763682dc13",
+   "note": "\"native and resident in ... Ethiopia\" names the land as one where the bird stays the whole year, with no hedge.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s1"
+   ]
+  },
+  {
+   "bird": "Galerida theklae",
+   "fact": "map-11",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Eritrea” is filled and listed under “All year”, for these words of Wikipedia’s: “Eritrea”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "fe225c95615bbae2707eeea78541fca3637edeffc4f942cb8b53551cd08f74a9",
+   "note": "\"native and resident in ... Eritrea\" names the land as one where the bird stays the whole year, with no hedge.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s1"
+   ]
+  },
+  {
+   "bird": "Galerida theklae",
+   "fact": "map-12",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Somalia” is filled and listed under “All year”, for these words of Wikipedia’s: “Somalia”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "c75a39ca4801671b657bc5d12b6b7a31838cceed021f0ba216f6128f36e5591f",
+   "note": "\"native and resident in ... Somalia\" names the land as one where the bird stays the whole year, with no hedge.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s1"
+   ]
+  },
+  {
+   "bird": "Galerida theklae",
+   "fact": "map-13",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Kenya” is filled and listed under “All year”, for these words of Wikipedia’s: “Kenya”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "3a63e6b3d052eea896bbef55cd9a9a7b78a2132fb78827a18e50c93fdfe770af",
+   "note": "\"native and resident in ... Kenya\" names the land as one where the bird stays the whole year, with no hedge.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s1"
+   ]
+  },
+  {
+   "bird": "Galerida theklae",
+   "fact": "status-read-1",
+   "kind": "status",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wikidata gives this bird the Red List status “least concern” (from the Red List’s edition of 2021). The sentence of Wikipedia’s given as the ground states no other Red List status of the bird, and no newer year for its Red List status: the page need not show it beside Wikidata’s.",
+   "key_sha256": "6f1380bddaaa4966db6b9cc271c5df0b3cdb1c2874ab20d97b0622e39b65da20",
+   "note": "The sentence gives only the IUCN rating \"least concern\" and no year. The decline in parts of Spain is not a Red List status.",
+   "rests_on": [
+    "wp:lead/p1/s6"
+   ]
+  },
+  {
+   "bird": "Galerida theklae",
+   "fact": "label-1",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Named for a sister",
+   "key_sha256": "cbb932385173fa2b7829a1130322f935e5f69f81822f463e6c0d66c9e44723c4",
+   "note": "The grounds say the bird was \"named by […]\". The title claims no more than this.",
+   "rests_on": [
+    "wp:lead/p1/s4",
+    "wp:lead/p1/s4",
+    "wp:Description/p1/s2"
+   ]
+  },
+  {
+   "bird": "Galerida theklae",
+   "fact": "label-2",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Size and look",
+   "key_sha256": "cf6157c5c839c7646823af86cda7ded27dbded6c59cf2534e7913f6c07adefc5",
+   "note": "Everything under the title is about size (\"smallish lark, slightly […] appearance (colour, streaks, bill, underwings). The title claims nothing beyond these.",
+   "rests_on": [
+    "wp:Description/p1/s1",
+    "wp:Description/p1/s7",
+    "wp:Description/p1/s8",
+    "wp:Description/p1/s4",
+    "wp:Description/p1/s9",
+    "wp:Description/p1/s3",
+    "wp:Description/p1/s5",
+    "wp:Description/p1/s6"
+   ]
+  },
+  {
+   "bird": "Galerida theklae",
+   "fact": "label-3",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "One clutch",
+   "key_sha256": "22a0025192267ca0db1fa41eeae2a41f14f59f8e27a5fbf70d0714407fec4487",
+   "note": "\"It nests on […]\" gives the eggs laid at one nesting, so \"One clutch\" over \"2–6 eggs\" claims nothing more.",
+   "rests_on": [
+    "wp:Behaviour_and_ecology/p1/s1"
+   ]
+  },
+  {
+   "bird": "Galerida theklae",
+   "fact": "label-4",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the game card, the nest is:",
+   "key_sha256": "19f3a8ba3a7a2b020a456259400214430df6aa798abd50db80fc9d96e3c66471",
+   "note": "The game card prints \"nest: ground\", and the label only says that what follows is the card's nest entry.",
+   "rests_on": [
+    "card:nest"
+   ]
+  },
+  {
+   "bird": "Galerida theklae",
+   "fact": "rng2",
+   "kind": "say",
+   "round": "602",
+   "verdict": "true",
+   "line": "Thirteen lands are named as its home. It is native to each of them and stays there all year.",
+   "key_sha256": "fb446a070c60d94e9fac9cd10c382f14674dfa3b7e4fda6e44d77e7c681857e1",
+   "note": "The sentence lists exactly thirteen lands (France, Spain, Portugal […], Western Sahara). 'Native and resident' carries 'native to each' and 'stays there all year'.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s1"
+   ]
+  },
+  {
+   "bird": "Galerida theklae",
+   "fact": "note-2",
+   "kind": "note",
+   "round": "602",
+   "verdict": "true",
+   "line": "Filled only for one sentence of Wikipedia’s, which lists thirteen lands as the bird’s home all year. The Iberian Peninsula of the first line below is Spain and Portugal on the map, each as its main part; France is drawn as its main part too. North and East Africa are filled only in the lands that the sentence lists, not whole.",
+   "key_sha256": "50e18d652b7efab75f1708e9fface0d6662a58d9f7bc20aad050e6fee1502d28",
+   "note": "The map's rule lists all thirteen lands of the 'native and resident' sentence under All year, with Portugal, Spain and France as 'main part', and fills no other African lands. The note's account of the Iberian Peninsula and of North and East Africa matches what the map shows.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:lead/p1/s1",
+    "wp:Distribution_and_habitat/p1/s1"
+   ]
+  }
+ ]
+}

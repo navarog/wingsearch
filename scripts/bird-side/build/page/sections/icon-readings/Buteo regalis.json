@@ -1,0 +1,23 @@
+{
+ "bird": "Buteo regalis",
+ "readings": [
+  {
+   "icon": "delapouite/squirrel",
+   "word": "ground squirrels",
+   "where": "a picture under a food word",
+   "seen_before_the_word": "a squirrel seen from the side, sitting upright facing right, with a big bushy tail curled up behind its back, a small ear, an eye and the forepaws held to the chest (could also be: a chipmunk or other small rodent, less likely)",
+   "verdict": "stand-in",
+   "note": "The picture shows a squirrel with a big bushy tail curled up behind its back, the look of a tree squirrel, so it is a near relative of the same sort and not the short-tailed ground squirrel the word names.",
+   "round": "icons-12a-1"
+  },
+  {
+   "icon": "delapouite/rabbit",
+   "word": "rabbits and hares",
+   "where": "a picture under a food word",
+   "seen_before_the_word": "a rabbit or hare seen from the side, crouching and facing right, with two long ears laid back, an eye, a small tail and a large folded hind leg (could also be: a hare (the two cannot be told apart here); rabbit is the likelier reading)",
+   "verdict": "fits",
+   "note": "The picture shows a long-eared crouching animal that reads equally as a rabbit or a hare, so it covers the one group the words name.",
+   "round": "icons-12a-1"
+  }
+ ]
+}

@@ -1,0 +1,26 @@
+{
+ "bird": "Eubucco bourcierii",
+ "files": {
+  "sections/wikipedia/Red-headed_barbet.html": {
+   "url": "https://en.wikipedia.org/wiki/Red-headed_barbet",
+   "fetched": "2026-12-07T12:54:00Z",
+   "bytes": 122422,
+   "sha256": "5f67a8eb2b62cd6c9330172be3582cf456f8ae055cf4380881409af7b76464a8",
+   "licence": "CC BY-SA 4.0"
+  },
+  "sections/wikidata/Q490209.json": {
+   "url": "https://www.wikidata.org/wiki/Special:EntityData/Q490209.json",
+   "fetched": "2026-12-05T05:34:31Z",
+   "bytes": 115248,
+   "sha256": "eb29e2d6b810157d7fd07def4c1a1ec5d9da9c5120f51cfdf56923bd4638cdf2",
+   "licence": "CC0 1.0"
+  },
+  "sections/wikidata/Q490209.html": {
+   "url": "https://www.wikidata.org/wiki/Q490209",
+   "fetched": "2026-12-07T12:54:36Z",
+   "bytes": 419318,
+   "sha256": "5b7470c9eeb474aa882eb33200c4b3490c5f85f128de55b0be7835eff4df2ad5",
+   "licence": "CC0 1.0"
+  }
+ }
+}

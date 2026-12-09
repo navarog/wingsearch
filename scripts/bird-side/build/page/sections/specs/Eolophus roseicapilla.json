@@ -1,0 +1,773 @@
+{
+ "bird": "Eolophus roseicapilla",
+ "slug": "galah",
+ "name": "Galah",
+ "sources": {
+  "wikipedia": "Galah",
+  "wikidata": "Q1253755"
+ },
+ "why": [
+  "Both sources begin with the two colours: the article with a cockatoo of pink and grey, the 1865 book with flocks that show grey backs and then rosy breasts as they turn. So the lead is the colours, with the book’s own words on the flight; the page has no picture, because the packet names no figure of the book.",
+  "The article gives few figures, and each stands where it belongs: length and weight, the clutch and the days of nesting on a ruler, the size of a flock, and the years of a captive bird against a wild one. The map is filled from the book’s words alone."
+ ],
+ "parts": [
+  {
+   "part": "lead",
+   "title": "Pink and grey",
+   "tiles": [
+    {
+     "line": {
+      "id": "lead1",
+      "say": "Its face and breast are pink. Its back is pale, silver to grey, and its light pink crest can move.",
+      "on": [
+       "wp:Description/p1/s2"
+      ]
+     },
+     "big": true
+    },
+    {
+     "line": {
+      "id": "lead2",
+      "say": "An 1865 book tells how flocks often pass over the plains in a long, sweeping flight, and how they look as they turn:",
+      "on": [
+       "habitat3"
+      ]
+     },
+     "more": {
+      "id": "lead2q",
+      "quote": "habitat3",
+      "from": "at one minute displaying",
+      "to": "into view"
+     }
+    },
+    {
+     "line": {
+      "id": "lead3",
+      "say": "Among the birds of Australia it is one of the most plentiful, and one of the most widely spread.",
+      "on": [
+       "wp:lead/p1/s2"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "size",
+   "title": "Size and look",
+   "tiles": [
+    {
+     "figs": [
+      {
+       "kicker": "How long",
+       "stat": {
+        "id": "len",
+        "fig": "35",
+        "unit": "cm",
+        "as": "about 35 cm",
+        "on": [
+         "wp:Description/p1/s1"
+        ],
+        "q": "about"
+       }
+      },
+      {
+       "kicker": "How heavy",
+       "stat": {
+        "id": "weight",
+        "fig": "270–350",
+        "unit": "g",
+        "as": "270–350 g",
+        "on": [
+         "wp:Description/p1/s1"
+        ]
+       }
+      }
+     ]
+    },
+    {
+     "line": {
+      "id": "beak",
+      "say": "Its beak is the colour of bone, and its legs are grey.",
+      "on": [
+       "wp:Description/p1/s3",
+       "wp:Description/p1/s4"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "sexes",
+      "say": "Male and female look much alike. In grown birds the eyes tell them apart: a male’s irises are almost black, a very dark brown, and a female’s are red or mid-brown.",
+      "on": [
+       "wp:Description/p1/s5",
+       "wp:Description/p2/s1",
+       "wp:Description/p2/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "young",
+      "say": "Young birds are less brightly coloured than adults. Their breast, crown and crest are greyish, and their irises brown.",
+      "on": [
+       "wp:Description/p2/s3",
+       "wp:Description/p2/s4"
+      ]
+     },
+     "more": {
+      "id": "young-b",
+      "say": "An 1865 book says the young are covered at first with long, fine down, which at an early age gives way to the adult’s colours.",
+      "on": [
+       "nest1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "habitat",
+   "tiles": [
+    {
+     "line": {
+      "id": "hab2",
+      "say": "It is abundant in open country with at least a few scattered trees for shelter. Throughout its range it is common everywhere except in dense forest, above all forest with much rain.",
+      "on": [
+       "wp:Distribution_and_habitat/p1/s4",
+       "wp:Distribution_and_habitat/p1/s5"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "hab4",
+      "say": "It is mostly a bird of inland country, but it is fast settling regions by the coast. Melbourne, Perth and Adelaide are among the city areas where the bird is common.",
+      "on": [
+       "wp:Distribution_and_habitat/p2/s1",
+       "wp:Distribution_and_habitat/p1/s4"
+      ]
+     },
+     "more": {
+      "id": "hab4b",
+      "say": "The writer of an 1865 book saw it in great numbers on the plains by the river Namoi. People of the Namoi told him it had only lately arrived there; they supposed it had migrated from the north.",
+      "on": [
+       "habitat1",
+       "range1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "food",
+   "tiles": [
+    {
+     "tiles": [
+      {
+       "icon": "delapouite/grain",
+       "word": {
+        "id": "eat1",
+        "wpw": "wp:Behaviour/p1/s6",
+        "from": "seeds"
+       }
+      }
+     ]
+    },
+    {
+     "line": {
+      "id": "feed1",
+      "say": "It eats seeds, which it picks up from the ground. Morning and late afternoon are its main feeding times.",
+      "on": [
+       "wp:Behaviour/p1/s6"
+      ]
+     },
+     "more": {
+      "id": "feed2b",
+      "say": "In Australia the writer of an 1865 book saw it as tame as the animals of a farm-yard, coming round the door to be fed with the pigeons and poultry.",
+      "on": [
+       "food2"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "nesting",
+   "tiles": [
+    {
+     "figs": [
+      {
+       "kicker": "Eggs in a clutch",
+       "stat": {
+        "id": "clutch",
+        "fig": "2–5",
+        "unit": "eggs",
+        "as": "The eggs are white, usually two to five",
+        "on": [
+         "wp:Breeding/p1/s2"
+        ],
+        "q": "usually"
+       },
+       "also": {
+        "label": "An 1865 book says:",
+        "stat": {
+         "id": "clutch-book",
+         "word": "size2",
+         "from": "generally three in number",
+         "to": "generally three in number"
+        }
+       }
+      },
+      {
+       "kicker": "Days the eggs are sat on",
+       "stat": {
+        "id": "incub",
+        "fig": "25",
+        "unit": "days",
+        "as": "about 25 days",
+        "on": [
+         "wp:Breeding/p1/s3"
+        ],
+        "q": "about"
+       }
+      }
+     ]
+    },
+    {
+     "ruler": {
+      "rows": [
+       {
+        "of": "incub",
+        "label": "Sitting on the eggs"
+       },
+       {
+        "label": "From hatching to leaving the nest",
+        "other": true,
+        "stat": {
+         "id": "fledge",
+         "fig": "49",
+         "unit": "days",
+         "as": "about 49 days",
+         "on": [
+          "wp:Breeding/p1/s4"
+         ],
+         "q": "about"
+        }
+       }
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nestline",
+      "say": "It makes its nest in hollows of trees.",
+      "on": [
+       "wp:Breeding/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "eggs1",
+      "say": "Its eggs are white. The female and the male both sit on them.",
+      "on": [
+       "wp:Breeding/p1/s2",
+       "wp:Breeding/p1/s3"
+      ]
+     },
+     "more": {
+      "id": "eggs1b",
+      "say": "An 1865 book gives their size as about an inch and a half long by an inch and an eighth broad.",
+      "on": [
+       "size2"
+      ]
+     }
+    },
+    {
+     "card": {
+      "id": "card-nest",
+      "card": "nest"
+     },
+     "label": "On the game card, the nest is:"
+    }
+   ]
+  },
+  {
+   "part": "behaviour",
+   "tiles": [
+    {
+     "figs": [
+      {
+       "kicker": "Often in flocks of",
+       "stat": {
+        "id": "flock",
+        "fig": "10–1,000",
+        "unit": "birds",
+        "as": "10 to 1,000 individuals",
+        "on": [
+         "wp:Behaviour/p1/s1"
+        ]
+       }
+      }
+     ]
+    },
+    {
+     "line": {
+      "id": "beh1",
+      "say": "It is often met in flocks. A flock can be mixed: pink cockatoos, little corellas and sulphur-crested cockatoos may be among its members.",
+      "on": [
+       "wp:Behaviour/p1/s1",
+       "wp:Behaviour/p1/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "beh2",
+      "say": "As most other cockatoos do, partners form a strong bond that lasts for life.",
+      "on": [
+       "wp:Lifespan/p1/s4"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "beh3",
+      "say": "A tame galah can be friendly and affectionate, can learn to speak, and can copy other sounds that it hears around it.",
+      "on": [
+       "wp:Aviculture/p1/s3"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "range",
+   "map": {
+    "fills": [
+     {
+      "area": "su-AUS",
+      "kind": "lives",
+      "word": {
+       "id": "map1",
+       "word": "habitat1",
+       "from": "abundantly dispersed over a great part of the interior of Australia",
+       "to": "abundantly dispersed over a great part of the interior of Australia"
+      }
+     }
+    ],
+    "not_drawn": [
+     {
+      "word": {
+       "id": "nd1",
+       "word": "habitat1",
+       "from": "the country to the north-west of the Blue Mountains",
+       "to": "the country to the north-west of the Blue Mountains"
+      },
+      "why": "a direction from a range of mountains, not a land; no area of the map’s set has that name"
+     },
+     {
+      "word": {
+       "id": "nd2",
+       "word": "habitat1",
+       "from": "the plains bordering the river Namoi",
+       "to": "the Nundewar range"
+      },
+      "why": "plains named by a river and a range of mountains; no area of the map’s set has either name"
+     },
+     {
+      "word": {
+       "id": "nd3",
+       "word": "habitat1",
+       "from": "the north coast",
+       "to": "the north coast"
+      },
+      "why": "a coast named by its direction; no area of the map’s set has that name"
+     },
+     {
+      "word": {
+       "id": "nd4",
+       "word": "range2",
+       "from": "to be shipped to England",
+       "to": "living in Europe at the present time"
+      },
+      "why": "lands across the sea from Australia; the book names them for birds shipped from Sydney and for a bird that is contented in a cage"
+     }
+    ]
+   },
+   "which": {
+    "id": "which",
+    "say": "The mainland of Australia is filled whole, though the book speaks of a great part of its interior, and though its writer had seen no specimen from the Swan River colony and no bird in the parts of South Australia he visited. The mountains, the river, the range and the coast that the book names are not drawn; nor are England, to which young birds were shipped, and Europe, where the book has the bird living, hardy and contented in a cage.",
+    "on": [
+     "habitat1",
+     "habitat4",
+     "range2"
+    ]
+   },
+   "map_wikipedia": [
+    {
+     "area": "AU-TAS",
+     "kind": "lives",
+     "rule": "named",
+     "word": {
+      "id": "mapw1",
+      "wpw": "wp:lead/p1/s4",
+      "from": "Tasmania"
+     }
+    }
+   ],
+   "map_note": {
+    "text": "The mainland of Australia is filled from a book of 1865. Tasmania is filled for a sentence of Wikipedia’s: people brought the bird there in the middle of the twentieth century. The driest country and Cape York Peninsula’s far north, which the first line says lack the bird, are not taken out. New Zealand, where people brought the bird and it became established in one area, is not filled; nor are England and Europe, named in the last line.",
+    "of": [
+     "map1",
+     "mapw1",
+     "rng1",
+     "rng1b",
+     "rng2",
+     "rng3b"
+    ]
+   },
+   "tiles": [
+    {
+     "line": {
+      "id": "rng1",
+      "say": "It can be found all over Australia. It is missing only where the land is driest, and from Cape York Peninsula’s far north.",
+      "on": [
+       "wp:Distribution_and_habitat/p1/s1"
+      ]
+     },
+     "more": {
+      "id": "rng1b",
+      "say": "It is native to mainland Australia alone. People brought it to Tasmania in the middle of the twentieth century; today it is widespread there.",
+      "on": [
+       "wp:lead/p1/s3",
+       "wp:lead/p1/s4"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "rng2",
+      "say": "People also brought it to New Zealand, late in the twentieth century; it became established in the area of South Auckland.",
+      "on": [
+       "wp:Distribution_and_habitat/p3/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "rng3",
+      "say": "The writer of an 1865 book had seen no specimen from the Swan River colony, and did not observe the bird in any part of South Australia that he visited. He judged that it most frequented the east and the north of Australia.",
+      "on": [
+       "habitat4"
+      ]
+     },
+     "more": {
+      "id": "rng3b",
+      "say": "The same book says young birds were sold in Sydney to be shipped to England. The bird is hardy and contented in a cage, it says, and so Europe then held perhaps more of this species than of any other of its genus.",
+      "on": [
+       "range2"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "conservation",
+   "tiles": [
+    {
+     "status": {
+      "id": "status",
+      "wd": "P141"
+     }
+    },
+    {
+     "line": {
+      "id": "con1",
+      "say": "European settlement cleared forests where the soil is fertile and gave dry country watering points for livestock. For many species the changes were a disaster; for the galah they were highly beneficial.",
+      "on": [
+       "wp:Distribution_and_habitat/p2/s2"
+      ]
+     }
+    },
+    {
+     "ruler": {
+      "rows": [
+       {
+        "label": "Captive, kept strictly to a good diet",
+        "stat": {
+         "id": "age-cap",
+         "fig": "72",
+         "unit": "years",
+         "as": "up to 72 years",
+         "on": [
+          "wp:Lifespan/p1/s1"
+         ],
+         "q": "up to"
+        }
+       },
+       {
+        "label": "Wild: unlikely to reach",
+        "other": true,
+        "stat": {
+         "id": "age-wild",
+         "fig": "20",
+         "unit": "years",
+         "as": "the age of 20 years",
+         "on": [
+          "wp:Lifespan/p1/s3"
+         ]
+        }
+       }
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "con2",
+      "say": "Wild galahs fall to traffic and to predators, the little eagle, the black falcon and the peregrine falcon among them, and to what people do in some farming areas.",
+      "on": [
+       "wp:Lifespan/p1/s3"
+      ]
+     },
+     "more": {
+      "id": "con3",
+      "say": "Landowners of South Australia may shoot galahs without a permit: the bird counts there as “unprotected native fauna”.",
+      "on": [
+       "wp:Relationship_to_humans/p1/s1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "fun",
+   "facts": [
+    {
+     "head": {
+      "id": "ff1",
+      "say": "“Galah” is also an insult: Australian slang from early in the twentieth century for a fool, a clown or an idiot.",
+      "on": [
+       "wp:Cultural_references/p1/s1"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff2",
+      "say": "A cross between a galah and a cockatiel is often called a “galatiel”.",
+      "on": [
+       "wp:Hybrids/p1/s2"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff3",
+      "say": "Big flocks have been seen to kill trees by stripping them of their leaves.",
+      "on": [
+       "wp:Behaviour/p1/s7"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "names",
+   "tiles": [
+    {
+     "line": {
+      "id": "nam1",
+      "say": "Its name comes from gilaa, a word of the Yuwaalaraay language and of Aboriginal languages near it, spoken in the north-west of New South Wales.",
+      "on": [
+       "wp:Etymology/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam2",
+      "say": "An 1865 book heads its account “Rose-breasted Cockatoo”, with the scientific name Cacatua roseicapilla.",
+      "on": [
+       "H:s"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam3",
+      "say": "It was set apart in a genus of its own, Eolophus, which holds no other species. In form it is plainly like the white cockatoos of the genus Cacatua, and it was first described as Cacatua roseicapilla.",
+      "on": [
+       "wp:Classification/p1/s2",
+       "wp:Classification/p1/s3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam4",
+      "say": "Usually three subspecies are recognised, though the northern one’s standing as a subspecies is uncertain. The writer of an 1865 book saw a difference between the birds of New South Wales and those of the north coast, which he thought might one day prove to be one between species.",
+      "on": [
+       "wp:Subspecies/p1/s1",
+       "wp:Subspecies/p1/s5",
+       "habitat1"
+      ]
+     }
+    }
+   ]
+  }
+ ],
+ "status_read": [],
+ "candidates": [
+  {
+   "say": "It has adapted to many kinds of country, whether people have changed the land or not.",
+   "on": [
+    "wp:lead/p1/s2"
+   ],
+   "why": "the lead already calls it widely spread, and Habitat names open country, the coast and city areas"
+  },
+  {
+   "say": "Flocks often come together to look for food on the ground, in open places where grass grows.",
+   "on": [
+    "wp:Behaviour/p1/s4"
+   ],
+   "why": "the line on seeds already has it feeding on the ground, and Behaviour has the flocks"
+  },
+  {
+   "say": "In 1839 and 1840, says an 1865 book, it bred in considerable numbers in the trunks of the large eucalypts that skirt the Nundewar range.",
+   "on": [
+    "range2"
+   ],
+   "why": "left out for length; what the same passage tells of the trade in young birds stands under Range"
+  },
+  {
+   "say": "An 1865 book gives the crown of its head as pale rosy white.",
+   "on": [
+    "look1"
+   ],
+   "why": "the lead already shows the book’s own words on the colours of back and breast"
+  },
+  {
+   "say": "Flocks of young birds, once they fend for themselves, often leave the flocks they were born in and scatter haphazardly.",
+   "on": [
+    "wp:Behaviour/p1/s5"
+   ],
+   "why": "left out for length; Behaviour has its four tiles"
+  },
+  {
+   "say": "Noisy as the bird is, it is quieter by comparison than other kinds of cockatoo.",
+   "on": [
+    "wp:Aviculture/p2/s1"
+   ],
+   "why": "said of the bird as a pet, in a sentence of advice to keepers; left out for length"
+  },
+  {
+   "say": "The galah crosses readily with several species: among them are the little corella, the cockatiel, the sulphur-crested cockatoo and Major Mitchell’s cockatoo.",
+   "on": [
+    "wp:Hybrids/p1/s1"
+   ],
+   "why": "the name of one cross is the fact a child would repeat; a list of four species adds little"
+  },
+  {
+   "say": "A galah will pull bark and leaves off a tree idly.",
+   "on": [
+    "wp:Behaviour/p1/s7"
+   ],
+   "why": "the fun fact keeps to what large flocks have been seen to do"
+  },
+  {
+   "say": "Gaudy clothes get called a galah too, because the bird is so brightly pink.",
+   "on": [
+    "wp:Cultural_references/p1/s2"
+   ],
+   "why": "the insult is the fact a child would repeat; a second sense of the word adds little"
+  },
+  {
+   "say": "Round its eye is a ring of bare skin, which is carunculated; a young bird’s ring is whitish and is not.",
+   "on": [
+    "wp:Description/p1/s3",
+    "wp:Description/p2/s4"
+   ],
+   "why": "a hard word, and no source in hand gives a plain one for it"
+  },
+  {
+   "say": "The World Parrot Trust advises an aviary at least 7 m long for captive birds, and for breeding them logs are used whose hollow measures 20–30 cm or so across.",
+   "on": [
+    "wp:Aviculture/p2/s4",
+    "wp:Aviculture/p3/s1"
+   ],
+   "why": "advice for keepers, not facts of the wild bird"
+  },
+  {
+   "say": "Australian newspapers of the 1930s printed recipes for its meat, beside jokes that the flesh was tough.",
+   "on": [
+    "wp:As_food/p1/s2"
+   ],
+   "why": "a fourth fun fact; three are the most a page holds"
+  },
+  {
+   "say": "Australian footballers who played Irish sides late in the 1960s called themselves “the Galahs”, a name that began as a gibe at their uniform.",
+   "on": [
+    "wp:Cultural_references/p2/s1"
+   ],
+   "why": "a fifth fun fact, and of the word more than of the bird"
+  },
+  {
+   "say": "Outside Australia, pet galahs are mostly of the south-eastern form.",
+   "on": [
+    "wp:Subspecies/p1/s4"
+   ],
+   "why": "left out for length"
+  },
+  {
+   "say": "Today it and Major Mitchell’s cockatoo are held to have branched off early from the line of the white cockatoos.",
+   "on": [
+    "wp:Classification/p3/s2"
+   ],
+   "why": "hard matter for a child; Its names has its four tiles"
+  },
+  {
+   "say": "Wikidata has a litter size of 3.5.",
+   "on": [
+    "wd:P7725"
+   ],
+   "why": "a count with a fraction is by its look a mean, and the item does not say so; the article’s span and the book’s three stand"
+  },
+  {
+   "say": "Wikidata has 24 days on the eggs.",
+   "on": [
+    "wd:P7770"
+   ],
+   "why": "the statement’s source is a handbook that this site may link to and may not copy; the article’s figure stands"
+  }
+ ],
+ "not_found": [
+  {
+   "id": "nf-span",
+   "what": "wingspan",
+   "none": "a wingspan.",
+   "looked": "Wikipedia, “Galah”, the revision of 8 November 2026: no sentence, list, table or caption gives one. Gould, 1865, vol. 2, pp. 8–10: none. Wikidata, item Q1253755, as it stood on 4 December 2026: no wingspan."
+  }
+ ],
+ "doubts": [
+  "The picture: the packet names no figure of the book, so the page has no hero and opens with its lead.",
+  "The map, Australia and Tasmania: the book has the bird over a great part of the interior of Australia, which is the mainland, and the mainland is filled whole for it (the area “Australia (main part)”). Tasmania is filled for a sentence of the article’s opening, which names the island alone as a place of the bird, without a hedge: people brought it there and it is now widespread. A first build filled the whole land “Australia” for the book’s words; the frame of that area is cut for the mainland, so the island was inside the fill and beyond the edge of the picture. The map was changed on the word of the one who keeps the batch.",
+  "The map, New South Wales: a first build filled the state as a place of its own for the book’s birds from New South Wales. A second reader held that the book names the state only in passing, in a sentence on how its birds differ from those of the north coast; the fill is taken out. The state lies inside the fill of the mainland, so the picture is the same.",
+  "The map, the west and South Australia: the writer of 1865 had seen no specimen from the Swan River colony and did not observe the bird in the parts of South Australia he visited. He does not say the bird is missing there, so the words are no place not drawn: both lands lie inside the fill of the mainland, the line under the legend says that the mainland is filled whole in spite of them, and a line of Range tells them. The article has the bird all over Australia today and common in Adelaide and Perth, so nothing is taken out.",
+  "The map, England and Europe: the book tells of young birds sold in Sydney to be shipped to England and of a bird contented in a cage, and says there were perhaps more of this species living in Europe than of any other of its genus. Both lands are far from Australia and only the old book names them: by the ruling of 7 Dec 2026 on far lands neither is filled, the book’s words stand among the places not drawn, and a line of Range tells them. The book does not say in so many words that the birds of Europe lived in cages; the lines keep to what it says. Sydney, named in the same passage, is a town and no area of the map’s set.",
+  "The map, New Zealand: the article has the bird brought there by people and established in one area, around South Auckland. A land named for a population cut off from the rest is not filled; the line under the map says so. Tasmania is the one place of the map that rests on a sentence of the article.",
+  "The map takes out neither the driest country nor Cape York Peninsula’s far north, where the article says the bird is missing: the map’s set has no area of either name. The line under the map says so.",
+  "Tasmania: the opening says the bird was introduced there in the middle of the twentieth century and is now widespread. Two sentences further down say that nothing was sighted there before 1848, and that numbers grew much in the 1960s after many captive birds escaped (the second does not name the island). The page keeps to the opening.",
+  "“Endemic to mainland Australia” is worded as native to mainland Australia alone, since the same paragraph has the bird in Tasmania and New Zealand today, brought by people.",
+  "The clutch: Wikipedia has usually two to five, the 1865 book generally three, Wikidata a litter size of 3.5. Wikipedia’s span is the figure and the book’s words stand under it; Wikidata’s number has a fraction and is not shown.",
+  "Days on the eggs: Wikipedia has about 25. Wikidata’s 24 days names as its source a handbook that this site may link to and may not copy, and is not shown.",
+  "The wingspan: neither the article nor the book nor the item gives one; the game card has 75 cm, and of the card only the nest is shown. Said under “Looked for, and not found”.",
+  "The book’s measures of the egg stand in a line in the book’s own inches: the passage gives no metric figure.",
+  "The size of a flock: the sentence has the bird often in flocks of that size; “often” stands in the name over the figure.",
+  "The ages: the sentence gives the 72 years for captive birds whose good diet is strictly kept to, and says wild birds are unlikely to reach 20. The condition and the “unlikely” are kept in the names of the ruler’s rows.",
+  "The plains of the Namoi: the book says “the natives of the Namoi”; the page says “people of the Namoi”.",
+  "S3: no sentence of the article names a Red List status, the IUCN or a year of listing; the article’s box gives the same status as Wikidata. Nothing is added to the status tile and status_read is empty.",
+  "South Australia’s rule: the sentence can be read to ask a permit for trapping as well as for gassing, or for gassing alone; the page tells only what is plain in it, that landowners may shoot the bird without one.",
+  "Food picture: “seeds” under the sack of grain is a pair that was read before and held to fit.",
+  "Length: the four places not drawn and the two places of the map count as statements; seventeen further facts stand under candidates."
+ ]
+}

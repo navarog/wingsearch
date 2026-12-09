@@ -1,0 +1,66 @@
+{
+ "about": "answers of the second reading, one per part (item id, then the number of the part), each with the words that were given",
+ "entries": {
+  "s-1": {
+   "same": true,
+   "note": "Second line is set in small capitals with larger initials (ROSE-HILL PARRAKEET); taken as type style. 'Vig. and Horsf.' is in italics. A pencil tick stands under the first line; it touches no letter.",
+   "words": "Sp. 422. PLATYCERCUS EXIMIUS, Vig. and Horsf. Rose-hill Parrakeet."
+  },
+  "range1-1": {
+   "same": true,
+   "words": "Rose-hill Parrakeet, Colonists of New South Wales."
+  },
+  "habitat1-1": {
+   "same": true,
+   "words": "Although the Rose-hill Parrakeet is one of the commonest birds of New South Wales and Tasmania, it is very local, a river frequently constituting the boundary of its habitat, over which it so rarely passes, that I never saw the bird on the south side of the Derwent; while in the forests of the opposite shore, not more than a quarter or half a mile distant, it was very numerous."
+  },
+  "habitat3-1": {
+   "same": true,
+   "note": "The print has 'vieing', as the words have.",
+   "words": "The Platycercus eximius resorts to the open parts of the country, undulating grassy hills and plains bordered and studded here and there with large trees or belts of low acacias or banksias, among the branches of which, particularly those of the acacias, this beautiful bird may be seen in small companies, the rich scarlet and yellow of their breasts vieing with the lovely blossoms of the trees; in a word, districts of a sandy nature, small plains, open spots among the hills, and thinly timbered country where grass abounds, constitute the peculiar and natural habitat of this bird."
+  },
+  "habits2-1": {
+   "same": true,
+   "note": "The print goes on with a comma after the last word 'roads'; not compared.",
+   "words": "Like the Sparrow in England, this beautiful Parrakeet may constantly be seen resorting to the public roads"
+  },
+  "range3-1": {
+   "same": true,
+   "words": "The above remarks refer more particularly to Tasmania, but apply with equal force to New South Wales, where the bird inhabits all situations similar in character to those above referred to."
+  },
+  "range4-1": {
+   "same": true,
+   "note": "'Para-' / 'matta' is divided at a line end; taken as one word, as the words have it.",
+   "words": "It is found in great numbers in the district of the Upper Hunter, and was formerly very numerous at Paramatta, particularly in the neighbourhood of Rose Hill, whence its name."
+  },
+  "size1-1": {
+   "same": true,
+   "words": "It breeds abundantly both in Tasmania and New South Wales, during October and the three following months, and lays from seven to ten beautiful white eggs, one inch and an eighth long by seven-eighths of an inch broad, in the hollow of a gum-tree."
+  },
+  "food1-1": {
+   "same": true,
+   "words": "The natural food of this bird consists of seeds of various kinds, particularly those of different grasses, and occasionally of insects and caterpillars."
+  },
+  "habits1-1": {
+   "same": true,
+   "words": "Its flight is short and undulating, and is rarely extended to a greater distance than a quarter of a mile, as the bird frequently alights on a leafless branch, always flying a little below it and rising again just before it settles."
+  },
+  "voice1-1": {
+   "same": true,
+   "words": "Its note is a somewhat pleasing whistling sound, which is very frequently uttered."
+  },
+  "look2-1": {
+   "same": true,
+   "words": "The sexes are alike in plumage, and the young assume the bright colouring from the nest; the birds of the year, although they may have attained their full size, are not so brilliant as the adult, and may always be distinguished by the bill and nostrils being of a delicate gamboge-yellow."
+  },
+  "look1-1": {
+   "same": true,
+   "note": "'tail-' / 'coverts' is divided at a line end in the first line, so the print cannot show there whether the word carries a hyphen of its own; the next line of the cut-out has 'tail-coverts' with a hyphen within the line, outside the words given. The print goes on with a semicolon after the last word 'yellow'; not compared.",
+   "words": "Crown of the head, back of the neck, chest, and under tail-coverts scarlet; cheeks white; feathers of the back black, margined all round with rich yellow"
+  },
+  "range5-1": {
+   "same": true,
+   "words": "Specimens from Tasmania are rather larger in size, and have the markings of the upper surface of a greener yellow, and altogether less brilliant than those from New South Wales."
+  }
+ }
+}

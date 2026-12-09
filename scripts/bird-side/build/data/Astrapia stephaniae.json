@@ -1,0 +1,48 @@
+{
+ "schema": "bird-side/1",
+ "scientific": "Astrapia stephaniae",
+ "common": "Princess Stephanie's Astrapia",
+ "card": {
+  "id": 326,
+  "common": "Princess Stephanie's Astrapia",
+  "set": "oceania",
+  "points": 6.0,
+  "wingspan_cm": 45,
+  "egg_limit": 1.0,
+  "nest": "platform",
+  "habitats": [
+   "forest"
+  ],
+  "food": {
+   "invertebrate": 1,
+   "fruit": 1
+  },
+  "food_or": false,
+  "food_alt": false,
+  "continents": [
+   "Oceania"
+  ],
+  "fact_line": "This bird was named in honor of Princess Stephanie of Belgium in 1884.",
+  "power": "Choose 1 other player. You both lay 1 [egg].",
+  "color": "brown",
+  "predator": false,
+  "from": "the site’s repository (github.com/navarog/wingsearch), src/assets/data/master.json at commit a9ccdc7 of its master branch (4 Dec 2026, 18:32 UTC)"
+ },
+ "names": [],
+ "headings": [],
+ "items": [],
+ "book": "none",
+ "look": {
+  "file": "look/Astrapia stephaniae.json",
+  "result": "a line set as a heading carries the name: read the leaf",
+  "volumes_searched": 34,
+  "volumes_not_searched": 0,
+  "headings_found": 4,
+  "lines_to_read": 6,
+  "read_by_a_person": "Read on the text layer, 7 Dec 2026, every leaf the look names. One heading is this bird’s and stands over an account: “ASTRARCHIA STEPHANIAE, Finsch & Meyer. Princess Stephanie’s Bird of Paradise.” in Sharpe’s Monograph of the Paradiseidae, vol. 1 (the Archive’s item MonographParadiv1Shar), leaf 130; leaves 31, 46 and 48 of that volume are its lists of names and plates. That volume is no volume of the build and is not this half’s to bring in, so by the batch’s rule the bird is written without a book, and the report names the volume and the leaf for a later batch. “5. Chalcophaps stephani” in the British Museum’s Catalogue of Birds, vol. 21, leaf 544, is a pigeon."
+ },
+ "page": {},
+ "left_out": [],
+ "dropped": [],
+ "uses": []
+}

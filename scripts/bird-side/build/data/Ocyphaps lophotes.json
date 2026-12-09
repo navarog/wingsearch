@@ -1,0 +1,501 @@
+{
+ "schema": "bird-side/1",
+ "scientific": "Ocyphaps lophotes",
+ "common": "Crested Pigeon",
+ "card": {
+  "id": 282,
+  "common": "Crested Pigeon",
+  "set": "oceania",
+  "points": 3.0,
+  "wingspan_cm": 45,
+  "egg_limit": 4.0,
+  "nest": "platform",
+  "habitats": [
+   "grassland"
+  ],
+  "food": {
+   "seed": 1
+  },
+  "food_or": false,
+  "food_alt": false,
+  "continents": [
+   "Oceania"
+  ],
+  "fact_line": "Taking advantage of grain farming, this gregarious pigeon has greatly expanded its range in Australia.",
+  "power": "Cache up to 8 [seed] from your supply on this bird.",
+  "color": "yellow",
+  "predator": false,
+  "from": "the site’s repository (github.com/navarog/wingsearch), src/assets/data/master.json at commit a9ccdc7 of its master branch (4 Dec 2026, 18:32 UTC)"
+ },
+ "names": [],
+ "headings": [
+  {
+   "id": "s",
+   "volume": "gould1865-2",
+   "leaf": 151,
+   "page": "139",
+   "lines": [
+    [
+     151,
+     9
+    ],
+    [
+     151,
+     10
+    ]
+   ],
+   "parts": [
+    {
+     "leaf": 151,
+     "page": "139",
+     "text_layer": "Sp. 469. OCYPHAPS LOPHOTES. Crestep Bronzn-wine.",
+     "text": "Sp. 469. OCYPHAPS LOPHOTES. Crested Bronze-wing.",
+     "differences": [
+      {
+       "text_layer": "Crestep Bronzn-wine.",
+       "scan": "Crested Bronze-wing."
+      }
+     ]
+    }
+   ],
+   "level": "species",
+   "speaks_of": "Ocyphaps lophotes, “Crested Bronze-wing”: the card's bird under its older English name",
+   "scan": "https://archive.org/details/handbooktobirdso02gou/page/n150/mode/1up",
+   "note": "The print sets the English name in capitals and small capitals; it is set here with small letters, as the heading of the same book’s other birds in this build is.",
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  }
+ ],
+ "items": [
+  {
+   "id": "name1",
+   "kind": "quotation",
+   "volume": "gould1865-2",
+   "leaf": 151,
+   "page": "139",
+   "lines": [
+    [
+     151,
+     12
+    ],
+    [
+     151,
+     13
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 151,
+     "page": "139",
+     "text_layer": "The Crested Pigeon of the Marshes, Sturt’s two Exp. to the interior of Southern Australia, vol. i. pl. in p. 24.",
+     "text": "The Crested Pigeon of the Marshes, Sturt’s two Exp. to the interior of Southern Australia, vol. i. pl. in p. 24.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/handbooktobirdso02gou/page/n150/mode/1up",
+   "scans": [
+    "https://archive.org/details/handbooktobirdso02gou/page/n150/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "habitat1",
+   "kind": "quotation",
+   "volume": "gould1865-2",
+   "leaf": 151,
+   "page": "139",
+   "lines": [
+    [
+     151,
+     16
+    ],
+    [
+     151,
+     21
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 151,
+     "page": "139",
+     "text_layer": "The chasteness of its colouring, the extreme elegance of its form, and the graceful crest which flows from its occiput, all tend to render this Pigeon one of the most lovely members of its family, and it is therefore to be regretted that, owing to its being exclusively an inhabitant of the plains of the interior, it can never become an object of general observation.",
+     "text": "The chasteness of its colouring, the extreme elegance of its form, and the graceful crest which flows from its occiput, all tend to render this Pigeon one of the most lovely members of its family, and it is therefore to be regretted that, owing to its being exclusively an inhabitant of the plains of the interior, it can never become an object of general observation.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/handbooktobirdso02gou/page/n150/mode/1up",
+   "scans": [
+    "https://archive.org/details/handbooktobirdso02gou/page/n150/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "habitat2",
+   "kind": "quotation",
+   "volume": "gould1865-2",
+   "leaf": 151,
+   "page": "139",
+   "lines": [
+    [
+     151,
+     22
+    ],
+    [
+     151,
+     26
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 151,
+     "page": "139",
+     "text_layer": "As might be supposed, this bird has attracted the notice of all the travellers who have crossed the “ Blue Mountains;” Captain Sturt mentions it as being numerous on the plains of Wellington valley, and in the neighbourhood of the Morumbidgee.",
+     "text": "As might be supposed, this bird has attracted the notice of all the travellers who have crossed the “Blue Mountains;” Captain Sturt mentions it as being numerous on the plains of Wellington valley, and in the neighbourhood of the Morumbidgee.",
+     "differences": [
+      {
+       "text_layer": "“ Blue Mountains",
+       "scan": "“Blue Mountains"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/handbooktobirdso02gou/page/n150/mode/1up",
+   "scans": [
+    "https://archive.org/details/handbooktobirdso02gou/page/n150/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "habitat3",
+   "kind": "quotation",
+   "volume": "gould1865-2",
+   "leaf": 151,
+   "page": "139",
+   "lines": [
+    [
+     151,
+     26
+    ],
+    [
+     151,
+     30
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 151,
+     "page": "139",
+     "text_layer": "The locality nearest the coast-line that I know it to inhabit is the country near the bend of the river Murray in South Australia, where it is tolerably abundant; it abounds on the banks of the Namoi, and is occasionally seen on the Liverpool Plains.",
+     "text": "The locality nearest the coast-line that I know it to inhabit is the country near the bend of the river Murray in South Australia, where it is tolerably abundant; it abounds on the banks of the Namoi, and is occasionally seen on the Liverpool Plains.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/handbooktobirdso02gou/page/n150/mode/1up",
+   "scans": [
+    "https://archive.org/details/handbooktobirdso02gou/page/n150/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "voice1",
+   "kind": "quotation",
+   "volume": "gould1865-2",
+   "leaf": 151,
+   "page": "139",
+   "lines": [
+    [
+     151,
+     30
+    ],
+    [
+     152,
+     3
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 151,
+     "page": "139",
+     "text_layer": "It frequently assembles in very large flocks, and when it visits the lagoons or river-sides for water, during the",
+     "text": "It frequently assembles in very large flocks, and when it visits the lagoons or river-sides for water, during the",
+     "differences": []
+    },
+    {
+     "leaf": 152,
+     "page": "140",
+     "text_layer": "dry seasons, generally selects a single tree, or even a particular branch, on which to congregate before descending simultaneously to drink.",
+     "text": "dry seasons, generally selects a single tree, or even a particular branch, on which to congregate before descending simultaneously to drink.",
+     "differences": [],
+     "joins": "continues"
+    }
+   ],
+   "scan": "https://archive.org/details/handbooktobirdso02gou/page/n150/mode/1up",
+   "scans": [
+    "https://archive.org/details/handbooktobirdso02gou/page/n150/mode/1up",
+    "https://archive.org/details/handbooktobirdso02gou/page/n151/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "habits1",
+   "kind": "quotation",
+   "volume": "gould1865-2",
+   "leaf": 152,
+   "page": "140",
+   "lines": [
+    [
+     152,
+     4
+    ],
+    [
+     152,
+     8
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 152,
+     "page": "140",
+     "text_layer": "Its flight is so rapid as to be unequalled by those of any member of the group to which it belongs; an impetus being acquired by a few quick flaps of the wings, it goes skimming off apparently without any further movement of the pinions.",
+     "text": "Its flight is so rapid as to be unequalled by those of any member of the group to which it belongs; an impetus being acquired by a few quick flaps of the wings, it goes skimming off apparently without any further movement of the pinions.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/handbooktobirdso02gou/page/n151/mode/1up",
+   "scans": [
+    "https://archive.org/details/handbooktobirdso02gou/page/n151/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "habits2",
+   "kind": "quotation",
+   "volume": "gould1865-2",
+   "leaf": 152,
+   "page": "140",
+   "lines": [
+    [
+     152,
+     8
+    ],
+    [
+     152,
+     11
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 152,
+     "page": "140",
+     "text_layer": "Upon alighting on a branch it elevates its tail and throws back its head, so as to bring them nearly together, at the same time erecting its crest and showing itself off to the utmost advantage.",
+     "text": "Upon alighting on a branch it elevates its tail and throws back its head, so as to bring them nearly together, at the same time erecting its crest and showing itself off to the utmost advantage.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/handbooktobirdso02gou/page/n151/mode/1up",
+   "scans": [
+    "https://archive.org/details/handbooktobirdso02gou/page/n151/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "size1",
+   "kind": "quotation",
+   "volume": "gould1865-2",
+   "leaf": 152,
+   "page": "140",
+   "lines": [
+    [
+     152,
+     12
+    ],
+    [
+     152,
+     17
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 152,
+     "page": "140",
+     "text_layer": "I met with the nest of this species in a low tree, on the great plain near Gundermein on the Lower Namoi, on the 23rd of December 1839; like that of the other species of Pigeon, it was a slight structure of small twigs, and contained two white eggs, which were one inch and a quarter long and nearly an inch broad, upon which the female was then sitting.",
+     "text": "I met with the nest of this species in a low tree, on the great plain near Gundermein on the Lower Namoi, on the 23rd of December 1839; like that of the other species of Pigeon, it was a slight structure of small twigs, and contained two white eggs, which were one inch and a quarter long and nearly an inch broad, upon which the female was then sitting.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/handbooktobirdso02gou/page/n151/mode/1up",
+   "scans": [
+    "https://archive.org/details/handbooktobirdso02gou/page/n151/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "look1",
+   "kind": "quotation",
+   "volume": "gould1865-2",
+   "leaf": 152,
+   "page": "140",
+   "lines": [
+    [
+     152,
+     18
+    ],
+    [
+     152,
+     18
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 152,
+     "page": "140",
+     "text_layer": "Head, face, throat, breast, and abdomen grey",
+     "text": "Head, face, throat, breast, and abdomen grey",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/handbooktobirdso02gou/page/n151/mode/1up",
+   "scans": [
+    "https://archive.org/details/handbooktobirdso02gou/page/n151/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": true
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  }
+ ],
+ "page": {
+  "new_layout": {
+   "all": {
+    "items": [
+     "name1",
+     "habitat1",
+     "habitat2",
+     "habitat3",
+     "voice1",
+     "habits1",
+     "habits2",
+     "size1",
+     "look1"
+    ]
+   }
+  }
+ },
+ "left_out": [],
+ "dropped": [
+  {
+   "item": "name2",
+   "leaf": 151,
+   "parts": [
+    [
+     "Pigeons, p. 174,",
+     "pl. '70."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "size2",
+   "leaf": 152,
+   "parts": [
+    [
+     "Head, face, throat,",
+     "feet pink-red."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  }
+ ],
+ "uses": [
+  "name1",
+  "habitat1",
+  "habitat2",
+  "habitat3",
+  "voice1",
+  "habits1",
+  "habits2",
+  "size1",
+  "look1"
+ ]
+}

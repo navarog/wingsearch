@@ -1,0 +1,574 @@
+{
+ "bird": "Grus virgo",
+ "slug": "demoiselle-crane",
+ "name": "Demoiselle Crane",
+ "sources": {
+  "wikipedia": "Demoiselle_crane",
+  "wikidata": "Q191683"
+ },
+ "why": [
+  "The article says in one short sentence what sets this bird apart: no crane is smaller. So the lead is its size, with its height and length as figures and the common crane beside it; the three measures in centimetres stand on one ruler under Size and look.",
+  "The bird has no book and no picture, and the article is short: the page rests on it, on the item’s status and on the card’s nest. Wikipedia’s own words go to the figures. The article says nothing of food, so there is no Food part; its long part on India’s stories gives the fun facts and the names."
+ ],
+ "parts": [
+  {
+   "part": "lead",
+   "title": "The smallest crane",
+   "tiles": [
+    {
+     "line": {
+      "id": "lead1",
+      "say": "Among all the kinds of crane, this one is the smallest.",
+      "on": [
+       "wp:Description/p1/s3"
+      ]
+     },
+     "big": true
+    },
+    {
+     "figs": [
+      {
+       "kicker": "How tall",
+       "stat": {
+        "id": "tall",
+        "fig": "76",
+        "unit": "cm",
+        "as": "76 cm",
+        "on": [
+         "wp:Description/p1/s1"
+        ]
+       }
+      },
+      {
+       "kicker": "How long",
+       "stat": {
+        "id": "len",
+        "fig": "85–100",
+        "unit": "cm",
+        "as": "85–100 cm",
+        "on": [
+         "wp:Description/p1/s1"
+        ]
+       }
+      }
+     ]
+    },
+    {
+     "line": {
+      "id": "lead2",
+      "say": "The common crane is slightly bigger, and the two birds have similar feathers.",
+      "on": [
+       "wp:Description/p1/s4"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "size",
+   "title": "Size and look",
+   "tiles": [
+    {
+     "ruler": {
+      "rows": [
+       {
+        "label": "Length",
+        "of": "len"
+       },
+       {
+        "label": "Height",
+        "of": "tall"
+       },
+       {
+        "label": "Wings, tip to tip",
+        "other": true,
+        "stat": {
+         "id": "span",
+         "fig": "155–180",
+         "unit": "cm",
+         "as": "155–180 cm",
+         "on": [
+          "wp:Description/p1/s1"
+         ]
+        }
+       }
+      ]
+     }
+    },
+    {
+     "figs": [
+      {
+       "kicker": "How heavy",
+       "stat": {
+        "id": "weight",
+        "fig": "2–3",
+        "unit": "kg",
+        "as": "2–3 kg",
+        "on": [
+         "wp:Description/p1/s2"
+        ]
+       }
+      }
+     ]
+    },
+    {
+     "line": {
+      "id": "look1",
+      "say": "A long white stripe runs along its neck. The black of the front of the neck reaches down over the chest as a plume.",
+      "on": [
+       "wp:Description/p1/s5"
+      ]
+     },
+     "more": {
+      "id": "look1b",
+      "say": "A chick is greyish white underneath, and pale brown on its upper side.",
+      "on": [
+       "wp:Breeding/p1/s7"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "habitat",
+   "tiles": [
+    {
+     "line": {
+      "id": "hab1",
+      "say": "Its breeding grounds are open land with few plants, usually close to water.",
+      "on": [
+       "wp:Distribution_and_habitat/p1/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "hab2",
+      "say": "Shallow open water is its roost for the night.",
+      "on": [
+       "wp:Distribution_and_habitat/p1/s7"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "nesting",
+   "tiles": [
+    {
+     "figs": [
+      {
+       "kicker": "Eggs in a clutch",
+       "stat": {
+        "id": "clutch",
+        "wpw": "wp:Breeding/p1/s3",
+        "from": "normally two eggs"
+       }
+      },
+      {
+       "kicker": "Age at first breeding",
+       "stat": {
+        "id": "firstbreed",
+        "fig": "2",
+        "unit": "years",
+        "as": "two years old",
+        "on": [
+         "wp:Breeding/p1/s10"
+        ]
+       }
+      }
+     ]
+    },
+    {
+     "line": {
+      "id": "nest1",
+      "say": "The nest is as simple as a nest can be. It is placed on bare ground or on grass, in an open patch.",
+      "on": [
+       "wp:Breeding/p1/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "eggs1",
+      "say": "The eggs are laid in April and May, a day apart. Sitting on them starts once the first egg is laid; both parents sit, but mainly the female.",
+      "on": [
+       "wp:Breeding/p1/s1",
+       "wp:Breeding/p1/s4",
+       "wp:Breeding/p1/s5"
+      ]
+     },
+     "more": {
+      "id": "chick1",
+      "say": "The chicks do not all hatch at once. Both parents feed them and look after them.",
+      "on": [
+       "wp:Breeding/p1/s6",
+       "wp:Breeding/p1/s8"
+      ]
+     }
+    },
+    {
+     "ruler": {
+      "rows": [
+       {
+        "label": "Until the eggs hatch",
+        "stat": {
+         "id": "incub",
+         "fig": "27–29",
+         "unit": "days",
+         "as": "27 to 29 days",
+         "on": [
+          "wp:Breeding/p1/s6"
+         ]
+        }
+       },
+       {
+        "label": "The fledgling period",
+        "other": true,
+        "stat": {
+         "id": "fledge",
+         "fig": "55–65",
+         "unit": "days",
+         "as": "between 55 and 65 days",
+         "on": [
+          "wp:Breeding/p1/s9"
+         ]
+        }
+       }
+      ]
+     }
+    },
+    {
+     "card": {
+      "id": "card-nest",
+      "card": "nest"
+     },
+     "label": "On the game card, the nest is:"
+    }
+   ]
+  },
+  {
+   "part": "behaviour",
+   "tiles": [
+    {
+     "line": {
+      "id": "beh1",
+      "say": "Its call is a loud trumpeting, higher in pitch than the common crane’s.",
+      "on": [
+       "wp:Description/p2/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "beh2",
+      "say": "It has a dance for display, as other cranes have. Its dance is more like ballet than the common crane’s, with less leaping.",
+      "on": [
+       "wp:Description/p2/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "beh3",
+      "say": "On its winter grounds in India it forms big flocks, which gather on farmland.",
+      "on": [
+       "wp:Distribution_and_habitat/p1/s6"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "range",
+   "map_wikipedia": [
+    {
+     "area": "MNG",
+     "kind": "lives",
+     "rule": "named",
+     "word": {
+      "id": "mapw1",
+      "wpw": "wp:lead/p1/s4",
+      "from": "Mongolia"
+     }
+    },
+    {
+     "area": "CN-region-northeast-china",
+     "kind": "lives",
+     "rule": "end",
+     "word": {
+      "id": "mapw2",
+      "wpw": "wp:lead/p1/s1",
+      "from": "Northeast China"
+     }
+    },
+    {
+     "area": "IND",
+     "kind": "winters",
+     "rule": "named",
+     "word": {
+      "id": "mapw3",
+      "wpw": "wp:Distribution_and_habitat/p1/s6",
+      "from": "Indian"
+     }
+    }
+   ],
+   "which": {
+    "id": "which",
+    "say": "Mongolia is filled whole: one sentence names it as a land that the birds come from. India is filled whole as well, for another sentence, on the bird’s Indian winter grounds. China is filled in its north-east only, the part that a third sentence names as an end of the range.",
+    "on": [
+     "wp:lead/p1/s4",
+     "wp:Distribution_and_habitat/p1/s6",
+     "wp:lead/p1/s1"
+    ]
+   },
+   "map_note": {
+    "text": "Filled only for sentences of Wikipedia’s. Of the breeding range in the first line below, the map shows only its eastern end, Mongolia and the north-east of China: no sentence names a land between there and the Black Sea. India is filled whole as a winter land, though the second line speaks of western parts of the Indian subcontinent. Africa is left plain, though the second line puts the other winter range in its Sahel, between Lake Chad and the south of Ethiopia. Turkey is not filled either: the third line says why.",
+    "of": [
+     "mapw1",
+     "mapw2",
+     "mapw3",
+     "rng1",
+     "rng2",
+     "rng2b",
+     "rng3"
+    ]
+   },
+   "tiles": [
+    {
+     "line": {
+      "id": "rng1",
+      "say": "It breeds across the middle of Eurasia. The range starts at the Black Sea and runs east as far as Mongolia and the north-east of China.",
+      "on": [
+       "wp:Distribution_and_habitat/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "rng2",
+      "say": "These cranes migrate. For the winter they go one of two ways: to Africa’s Sahel, from Lake Chad east to the south of Ethiopia, or to western parts of the Indian subcontinent.",
+      "on": [
+       "wp:lead/p1/s3",
+       "wp:Distribution_and_habitat/p1/s3"
+      ]
+     },
+     "more": {
+      "id": "rng2b",
+      "say": "Africa is for the birds of western Eurasia. The Indian subcontinent is for those that come from Mongolia, China and Asia.",
+      "on": [
+       "wp:lead/p1/s4"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "rng3",
+      "say": "Of Turkey the article says two things. One sentence says that a small group breeds there; another, that the small group once found there has died out.",
+      "on": [
+       "wp:lead/p1/s2",
+       "wp:Distribution_and_habitat/p1/s4",
+       "wp:Distribution_and_habitat/p1/s5"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "conservation",
+   "tiles": [
+    {
+     "status": {
+      "id": "status",
+      "wd": "P141"
+     }
+    },
+    {
+     "line": {
+      "id": "con1",
+      "say": "North-west Africa’s Atlas Mountains once had a group of these cranes that stayed all year, cut off from the rest. That group has died out.",
+      "on": [
+       "wp:Distribution_and_habitat/p1/s4",
+       "wp:Distribution_and_habitat/p1/s5"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "fun",
+   "facts": [
+    {
+     "head": {
+      "id": "ff1",
+      "say": "An ancient story claims that the poet Valmiki, who composed the Ramayana, made his first verse after he saw a hunter kill a male demoiselle crane that was courting. The female circled and cried in grief, and in verse Valmiki laid a curse on the hunter.",
+      "on": [
+       "wp:In_culture/p2/s2",
+       "wp:In_culture/p2/s3"
+      ]
+     },
+     "more": {
+      "id": "ff1b",
+      "say": "Tradition held that all earlier poetry was revealed, not made by people. So this verse about the cranes counts as the first metre composed by a human.",
+      "on": [
+       "wp:In_culture/p2/s4"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff2",
+      "say": "In North India this crane is the koonj. The way koonj fly in formation on migration inspired how foot soldiers were drawn up in ancient India. In the Mahabharata epic, both armies take up the koonj formation on day two of the Kurukshetra War.",
+      "on": [
+       "wp:In_culture/p1/s1",
+       "wp:In_culture/p3/s1",
+       "wp:In_culture/p3/s2"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff3",
+      "say": "People who have gone far from home, or made a dangerous journey, are often likened to the koonj.",
+      "on": [
+       "wp:In_culture/p1/s3"
+      ]
+     },
+     "more": {
+      "id": "ff3b",
+      "say": "Its long, thin shape is thought graceful, and a beautiful woman is often compared to it.",
+      "on": [
+       "wp:In_culture/p1/s2"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "names",
+   "tiles": [
+    {
+     "line": {
+      "id": "nam1",
+      "say": "North India’s languages call it the koonj or kurjan, and it has a big place in the region’s literature, poems and sayings.",
+      "on": [
+       "wp:In_culture/p1/s1"
+      ]
+     },
+     "more": {
+      "id": "nam1b",
+      "say": "The word koonj comes from kraunch in Sanskrit, which is a related Indo-European word for a crane.",
+      "on": [
+       "wp:In_culture/p2/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam2",
+      "say": "Eleazar Albin, an English naturalist, described and drew it in 1738 as the Numidian crane. He explained the name demoiselle: in some of its ways the bird seems to copy a woman who puts on grace as she walks, bows and dances.",
+      "on": [
+       "wp:Taxonomy/p1/s5",
+       "wp:Taxonomy/p1/s6"
+      ]
+     },
+     "more": {
+      "id": "nam2b",
+      "say": "In 1676 Claude Perrault, a French naturalist, had already written of la demoiselle de Numidie.",
+      "on": [
+       "wp:Taxonomy/p1/s8"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam3",
+      "say": "Carl Linnaeus, a Swedish naturalist, formally described it in 1758. He named it Ardea virgo, in a genus that held both herons and cranes.",
+      "on": [
+       "wp:Taxonomy/p1/s1",
+       "wp:Taxonomy/p1/s2"
+      ]
+     },
+     "more": {
+      "id": "nam3b",
+      "say": "Its genus today is Grus. In Latin, grus means crane and virgo means maiden.",
+      "on": [
+       "wp:Taxonomy/p1/s9",
+       "wp:Taxonomy/p1/s11",
+       "wp:Taxonomy/p1/s12"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam4",
+      "say": "It has no subspecies that scientists recognise. The blue crane is a close relative.",
+      "on": [
+       "wp:Taxonomy/p1/s10",
+       "wp:Taxonomy/p1/s13"
+      ]
+     }
+    }
+   ]
+  }
+ ],
+ "candidates": [
+  {
+   "say": "George Edwards, another English naturalist, described and drew it in 1750 as the Demoiselle of Numidia.",
+   "on": [
+    "wp:Taxonomy/p1/s7"
+   ],
+   "why": "a third old name of the same kind; the names of 1676 and 1738 are enough for a child"
+  },
+  {
+   "say": "Linnaeus gave the orient as the place his bird came from; that has since been narrowed to India.",
+   "on": [
+    "wp:Taxonomy/p1/s3"
+   ],
+   "why": "a matter for a museum, not for a child of ten"
+  },
+  {
+   "say": "The genus Grus was set up in 1760 by Mathurin Jacques Brisson, a French zoologist.",
+   "on": [
+    "wp:Taxonomy/p1/s9"
+   ],
+   "why": "left out for length; the line on the genus says what its name means"
+  },
+  {
+   "say": "The bird is an important symbol in India’s culture.",
+   "on": [
+    "wp:lead/p1/s5"
+   ],
+   "why": "the fun facts and the first line of Its names say how; the sentence also spells the second Indian name another way than the part on culture does"
+  },
+  {
+   "say": "Its home is given as the middle of Eurosiberia.",
+   "on": [
+    "wp:lead/p1/s1"
+   ],
+   "why": "the same range as the sentence the first Range line rests on, under a harder word"
+  }
+ ],
+ "not_found": [],
+ "doubts": [
+  "Turkey: the article’s opening has a small population breeding there; its part on distribution has a small population there in the past and calls it gone. The page shows neither alone: one Range line tells both, and Turkey is not filled on the map.",
+  "The Atlas Mountains: one sentence names a cut-off population that stayed there all year, the next calls it gone. No sentence disagrees; it stands under Conservation as a group that has died out. The mountains are no area of the map’s set, and no land of north-west Africa is named.",
+  "The map rests on sentences alone. Filled: Mongolia (lives, clause named: the opening’s sentence on the winter names it as a land the birds come from); the north-east of China (lives, clause end: the opening’s first sentence names it as an end of the range, in the very words of the set’s area); India (winters, clause named: one sentence speaks of the bird’s Indian winter grounds; the land stands there as an adjective).",
+  "China is filled in its part only: the sentence on the winter names China alone, two others name its north-east, and the set has that region; by the ruling of 6 Dec 2026 the part is filled and not the whole land. The clause is end, which asks that the fill joins the others. On the map the region (Heilongjiang, Jilin, Liaoning) does not touch Mongolia: a strip of the set’s North China region lies between them (by the set’s own extents Mongolia ends near 119.9° E, Heilongjiang begins near 121.2° E and Jilin near 121.7° E; the map’s frame is about 75° wide). I took the two for one eastern end, which the sentences name together, and not for an end that stands apart; a reader of these notes should weigh this. The second reader of the place passed it in round 3121, but is given the sentence and the clause, not the map.",
+  "After round 3121 two lines of the map were worded anew, each once: the line under the legend (it could be read to fill Mongolia for the sentence on India) and the line under the map (it gave reasons for leaving Africa plain that its grounds do not show; it now says only what is left plain and what the second Range line names there).",
+  "India is filled whole for the adjective. Another sentence of the article sends the birds to the subcontinent’s western regions; that names a part of the subcontinent and not of India, and the set’s region West (India) is not named by it. The line under the map says so. The subcontinent has no area in the set; Pakistan is not named.",
+  "Africa is not filled. The opening says the western birds winter in Africa; the part on distribution narrows that to the Sahel, between Lake Chad and the south of Ethiopia. The Sahel is a part the set lacks and is small beside the continent, so by the answer of 7 Dec 2026 the land is left plain and the line under the map names the part. Lake Chad is a lake, not the land Chad. Ethiopia is named as the end of that winter range and would stand far from every other fill: not filled.",
+  "The Black Sea, the western end of the breeding range, is a sea; no land between it and Mongolia is named, so the map shows the eastern end of that range alone. The line under the map says so.",
+  "Mongolia could also be filled as a breeding land from the sentence on breeding, where it is an end of the range. The page fills it from the sentence that names it outright, so the legend’s word is Lives; the first Range line says that the bird breeds there.",
+  "The sentence on the winter lists Asia, Mongolia and China as if the three were lands side by side; the small line under the second Range line keeps the three names.",
+  "The opening says central Eurosiberia, the part on distribution central Eurasia; the page says Eurasia with the second.",
+  "The second Indian name is spelled two ways in the article; the page uses the spelling of the part on culture (kurjan).",
+  "The clutch stands in Wikipedia’s own three words, since the sentence’s hedge is not one a figure can carry.",
+  "The wingspan: the article has 155 to 180 cm. Wikidata’s 167.5 cm cites the Handbook of the Birds of the World, a work this site links and never copies, and is not shown; the card prints 168 cm, not shown.",
+  "The height is one number in the article (76 cm), with no hedge; shown as it stands.",
+  "Food: the article has no sentence on what the bird eats, so the page has no Food part and no food picture.",
+  "Conservation is thin: the article names no threat, gives no count of birds and names no status. The part holds Wikidata’s status and the group that died out in the Atlas Mountains.",
+  "The article spells the time before a young bird flies as a fledgeling period; the ruler’s row says fledgling period and does not explain the word further, since the article does not.",
+  "The fun fact on the first verse is told as the article tells it: as a story and a tradition, with its “claims” and “counts as”."
+ ]
+}

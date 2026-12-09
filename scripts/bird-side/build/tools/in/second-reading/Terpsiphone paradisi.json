@@ -1,0 +1,90 @@
+{
+ "about": "answers of the second reading, one per part (item id, then the number of the part), each with the words that were given",
+ "entries": {
+  "s-1": {
+   "same": true,
+   "words": "TERPSIPHONE PARADISI. (THE PARADISE FLYCATCHER.)"
+  },
+  "range3-1": {
+   "same": true,
+   "words": "The nearest ally to this species is T. affinis, which inhabits Burmah, Malacca, and portions of the Malayan archipelago."
+  },
+  "voice1-1": {
+   "same": true,
+   "note": "The right-hand ends of the lines are faint ('the' after 'perhaps') but readable.",
+   "words": "Distribution.—The Paradise Flycatcher is a partial migrant to Ceylon, and its movements are perhaps the most singular and the most difficult to study of any Ceylonese bird."
+  },
+  "range4-1": {
+   "same": true,
+   "words": "The adults, in red and white plumage, arrive in the island about the last week in October, spreading over the whole country, and not finally leaving again until the latter end of May."
+  },
+  "habitat4-1": {
+   "same": true,
+   "note": "The first word of the second line ('trees') is faint but readable.",
+   "words": "Habits.—This remarkable bird is very fond of the neighbourhood of water, and is always found in shady trees surrounding tanks, swamps, and wet paddy-fields, or bordering rivers and streams in the forests."
+  },
+  "food1-1": {
+   "same": true,
+   "words": "It is a very tame bird, exhibiting not the slightest fear of man, and often takes up its abode in jack, bread-fruit, and other cultivated trees adjacent to native cottages, about which it darts, whisking its long tail to and fro, and when in the white plumage forms a conspicuous and beautiful object as contrasted to the surrounding dark-green foliage."
+  },
+  "food2-1": {
+   "same": true,
+   "note": "In the print the long mark over 'tchreet' is one unbroken bar lying over both letters e; the words give a macron on each e. Same letters and the mark is present, so not counted as a difference.",
+   "words": "It is very lively in the evenings before roosting, uttering its harsh note, tchrēēt, and darting actively on passing insects."
+  },
+  "habitat7-1": {
+   "same": true,
+   "words": "It is capable of much longer flights than most Flycatchers, frequently compassing the distance across some wide paddy-field with ease and celerity."
+  },
+  "food3-1": {
+   "same": true,
+   "words": "It does not return to its perch after taking its prey, but darts off to another, and so moves about more than is usual with other Flycatchers."
+  },
+  "nest2-1": {
+   "same": true,
+   "words": "In Cashmere Dr. Henderson found the nests of these birds in apple- and mulberry-trees, placed high up in small branches, and made of fine hair-like strips of bark."
+  },
+  "nest3-1": {
+   "same": true,
+   "words": "The number of eggs usually laid is four; the ground-colour is pinkish white or salmon-pink, more or less thickly speckled, chiefly at the large end, with rather bright brownish-red spots."
+  },
+  "size8-1": {
+   "same": true,
+   "note": "Both figures agree; raised decimal points in the print.",
+   "words": "They average in size 0·81 by 0·6 inch."
+  },
+  "name10-1": {
+   "same": true,
+   "note": "The macron of 'Wāl-kondalati' is in the print.",
+   "words": "The Pyed Bird of Paradise, Edwards, Nat. Hist. Birds, iii. pl. 113; Paradise Flycatcher, Latham; Bird of Paradise, Europeans in Ceylon. Shah bulbul, Hind. (White Bird); Sultana bulbul, Hind. (Red Bird); Taklah, Hind., N.W. Provinces; Tonka pigli pitta, Tel.; Wāl-kondalati, Tam., lit. “ Long-tailed Bulbul.”"
+  },
+  "name11-1": {
+   "same": true,
+   "note": "The macron of 'Wāl-kuruvi' is in the print.",
+   "words": "Ginni hora (Red Bird), lit. “ Fire-thief,” Radde hora (White Bird), lit. “ Rag- or Cotton-thief,” Sinhalese; Wāl-kuruvi, Ceylonese Tamils; Ladram de fogo (Red Bird), Portuguese in Ceylon."
+  },
+  "size9-1": {
+   "same": true,
+   "note": "All thirteen figures agree; raised decimal points in the print.",
+   "words": "Old male (with long tail). Length 17·75 to 21·0 inches, according to the length of the tail, which, on the average, varies from 13·0 to 15·0, but sometimes attains a length of 17·0; centre tail-feathers 9·0 to 13·0 longer than the adjacent pair; wing 3·7 to 3·8; tarsus 0·7; mid toe and claw 0·6; bill to gape 1·0 to 1·1."
+  },
+  "range13-1": {
+   "same": true,
+   "note": "The print divides 'Hima-layas' at a line end; taken as the one word 'Himalayas'.",
+   "words": "On the continent the Paradise Flycatcher is found from the extreme south of the peninsula to the Himalayas. To the westward it extends to the province of Guzerat and the vicinity of Kattiawar; it is, says Capt. Butler, not uncommon at Mount Aboo, and it likewise occurs at Sambhur and Ajmere."
+  },
+  "habits2-1": {
+   "same": true,
+   "words": "Its peculiar appearance when thus flying, with its long tail extended like a piece of rag or cotton, has acquired for it the curious native appellations by which it is known."
+  },
+  "nest4-1": {
+   "same": true,
+   "note": "Not certain: a small dot stands above the line over the 't' of 'Madewatchiya'. It looks like a speck on the paper and not a printed mark, but I cannot tell for certain. The letters themselves agree.",
+   "words": "Nidification.—Mr. Parker writes me that the Paradise Flycatcher breeds about Madewatchiya in April and May."
+  },
+  "nest5-1": {
+   "same": true,
+   "words": "The structure is usually placed on a horizontal branch, often where three or four twigs spring from it, which, Captain Hutton remarks, are incorporated into its sides, the materials entirely enveloping them."
+  }
+ }
+}
