@@ -212,7 +212,7 @@ for (const [width, height] of SIZES) {
         }
         await searchBox(page).fill(WITH_CARDS)
         await expect(chips(page)).toHaveCount(2)
-        await expect(tiles(page)).toHaveCount(17)
+        await expect(tiles(page)).toHaveCount(18)
         await settled(page)
         expect(await banner(page).boundingBox(), 'the question, with the row beside it').toEqual(before.question)
         expect(await link.boundingBox(), 'the rules link, under the question').toEqual(before.link)

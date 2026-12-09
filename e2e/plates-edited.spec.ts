@@ -88,11 +88,23 @@ test('the credit under an edited plate says that this site edited it and what wa
     // One line of its own, after the line that says where the scan is from and before the ground.
     const order = await credit(dialog).locator('> span').evaluateAll(lines => lines.map(found => found.className.split(' ')[0]))
     expect(order.slice(0, 4), plate.name).toEqual(['credit', 'source', 'edited', 'ground'])
-    // The edited picture is the pack's file, drawn in the plate's place and on the card.
+    // The edited picture is the pack's file, drawn in the plate's place and on the card. On a screen with
+    // more device pixels than CSS pixels the plate's place has the larger picture of the same edit, where
+    // the build has one of the plate (e2e/plate-large.spec.ts holds that picture to its record); the card
+    // has the pack's file on every screen.
     await pagePlate(dialog).locator('.frame').scrollIntoViewIfNeeded()
     const whole = pagePlate(dialog).getByRole('img')
-    await expect(whole).toHaveAttribute('src', new RegExp(`assets/cards/birds-plates/${plate.id}\\.webp$`))
-    await expect.poll(() => whole.evaluate((img: HTMLImageElement) => [img.naturalWidth, img.naturalHeight])).toEqual([446, 684])
+    const larger = manifest[plate.id].large === 'scan' && await page.evaluate(() => matchMedia('(min-resolution: 1.5dppx)').matches)
+    await expect(whole).toHaveAttribute('src', new RegExp(`assets/cards/birds-plates/${larger ? 'large/' : ''}${plate.id}\\.webp$`))
+    const size = () => whole.evaluate((img: HTMLImageElement) => [img.naturalWidth, img.naturalHeight])
+    if (larger) {
+      await expect.poll(async () => (await size())[0], plate.name).toBeGreaterThan(0)
+      const [wide, tall] = await size()
+      expect(wide <= 644 && tall <= 1020, `${plate.name}: the larger picture is ${wide} by ${tall}`).toBe(true)
+      expect([wide, tall], plate.name).not.toEqual([446, 684])
+    } else {
+      await expect.poll(size, plate.name).toEqual([446, 684])
+    }
     await expect(dialog.locator('app-bird-card .content-wrapper').first())
       .toHaveAttribute('style', new RegExp(`assets/cards/birds-plates/${plate.id}\\.webp`))
     // Nothing of the line reaches out of the credit, and the line is where a reader sees it.
@@ -170,18 +182,51 @@ for (const language of ['de', 'pl', 'ja']) {
   })
 }
 
-// With the silhouettes, which is what a visitor has who chose nothing, an edited plate is a plate
-// like any other: its bird keeps the silhouette, its page has no plate and says nothing of an edit.
-test('a visitor who has not chosen the plates gets nothing of an edited plate', async ({ page, context, baseURL, guard }) => {
+// With the silhouettes, which is what a visitor has who chose nothing, the card of such a bird
+// keeps its silhouette. The bird's page shows the plate all the same, as every bird's page does,
+// and the picture there is the edited one for every visitor: so every visitor is told that it was
+// edited and what was done, in the same line at the same place. The picture follows the screen as
+// it does for a visitor who chose the plates: on a screen with more device pixels than CSS pixels
+// it is the larger picture of the same edit, where the build has one of the plate. Which of the
+// plates opened here has one is the build's file of credits to say, as in the first test.
+test('a visitor who has not chosen the plates gets the edited plate on the bird\'s page, with the line that says what was done', async ({
+  page, context, baseURL, guard, request,
+}) => {
+  const manifest = (await (await request.get('assets/data/plates.json')).json()).plates
   const { hostname } = new URL(baseURL)
   await context.addCookies([{ name: 'consent', value: 'denied', domain: hostname, path: '/wingsearch' }])
-  for (const plate of [EDITED[1], EDITED[5]]) {
-    await page.goto(`card/${plate.id}`)
-    const dialog = page.getByRole('dialog')
+  const shown = [EDITED[1], EDITED[5]]
+  const drawnFrom: string[] = []
+  for (const plate of shown) {
+    const dialog = await openCard(page, plate.id)
     await expect(dialog.locator('app-bird-card .title').first()).toHaveText(plate.name)
-    await expect(dialog.locator('.rail.links-pending')).toHaveCount(0)
-    await expect(pagePlate(dialog)).toHaveCount(0)
-    await expect(dialog).not.toContainText('Edited for Wingsearch')
+    await expect(credit(dialog).locator('.edited'), plate.name).toHaveText(editedLine(text => text, plate.done))
+    const order = await credit(dialog).locator('> span').evaluateAll(lines => lines.map(found => found.className.split(' ')[0]))
+    expect(order.slice(0, 4), plate.name).toEqual(['credit', 'source', 'edited', 'ground'])
+    // The edited picture is the pack's file, drawn in the plate's place: the card's picture of the pack,
+    // or on a screen with more device pixels the larger picture of the same edit, where the build has
+    // one of the plate (as in the first test of this file). The card is the silhouette.
+    await pagePlate(dialog).locator('.frame').scrollIntoViewIfNeeded()
+    const whole = pagePlate(dialog).getByRole('img')
+    const larger = manifest[plate.id].large === 'scan' && await page.evaluate(() => matchMedia('(min-resolution: 1.5dppx)').matches)
+    const file = `${larger ? 'large/' : ''}${plate.id}.webp`
+    await expect(whole, plate.name).toHaveAttribute('src', new RegExp(`assets/cards/birds-plates/${file.replace('.', '\\.')}$`))
+    const size = () => whole.evaluate((img: HTMLImageElement) => [img.naturalWidth, img.naturalHeight])
+    if (larger) {
+      await expect.poll(async () => (await size())[0], plate.name).toBeGreaterThan(0)
+      const [wide, tall] = await size()
+      expect(wide <= 644 && tall <= 1020, `${plate.name}: the larger picture is ${wide} by ${tall}`).toBe(true)
+      expect([wide, tall], plate.name).not.toEqual([446, 684])
+    } else {
+      await expect.poll(size, plate.name).toEqual([446, 684])
+    }
+    drawnFrom.push(file)
+    await expect(dialog.locator('app-bird-card .content-wrapper').first())
+      .toHaveAttribute('style', new RegExp(`assets/cards/birds/${plate.id}\\.webp`))
   }
-  expect(guard.requests.filter(url => /birds-plates\/|plates\.json|plate-boxes\.json/.test(url))).toEqual([])
+  // Of the pack's pictures each of the two pages asked for one, the file its plate is drawn from: a page
+  // that draws the larger picture does not ask for the card's picture of the pack as well.
+  await page.waitForLoadState('networkidle')
+  expect(guard.requests.filter(url => /birds-plates\//.test(url)).map(url => url.replace(/^.*\/birds-plates\//, '')).sort())
+    .toEqual([...drawnFrom].sort())
 })

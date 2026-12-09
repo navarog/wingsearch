@@ -1,0 +1,8 @@
+{
+ "about": "What scripts/bird-side/sightings/sightings_take_in.py took in from a run of sightings.py: the download the maps of recorded sightings rest on, and every file it wrote with its SHA-256. Written by that tool, never by hand.",
+ "download": null,
+ "birds": 0,
+ "files": {
+  "src/assets/data/bird-sightings/index.json": "46cdb8105b6c47338c5fb2b3a5a2203e9f83f07e9785dc188aca4ea237ac0eec"
+ }
+}

@@ -11,14 +11,17 @@ import { QUESTION, SAYS } from './count-lines'
 // off. (The Fan Art Pack's switch is drawn only while the site has that filter,
 // src/app/store/fan-art-filter.ts: it is read here when it is there, and must not be there otherwise.) These tests read what the browser painted, on the views named in their titles, and fail on any
 // text of the page's own that is under its line. Each runs at 1280x800 and at 390x844. A view they
-// do not open is not held: the rules question page and what the historical plates add to a visit,
-// for two.
+// do not open is not held: the rules question page, the note of the historical plates' pack, which
+// a visitor who chooses the plates is shown, and the list of plate credits, which the page of every
+// bird that has a plate opens, for three. The credit under the plate of a bird's page is text of
+// that page for every visitor, and is read with it.
 //
 // Not held to the line here: the faces of the cards, which follow the printed cards, and text on a
 // picture. One place on a picture is held all the same, by the pixels under its letters: the cookie
-// question. The footer's text is on a picture too and is not looked at. Two things on a picture are
-// known to be under 3 to 1 and are left as they are: the site's name over the background, and the
-// white cross that closes a bonus card.
+// question. The footer's text is on a picture too and is not looked at. One thing on a picture is
+// known to be under 3 to 1 and is left as it is: the site's name over the background. The cross
+// that closes a bonus card was the other, white at half strength over the dimmed list; it stands on
+// a disc of its own now and is read here like any symbol (bonus-card-cross.spec.ts holds the disc).
 
 const say = (text: PaintedText) => `${text.where} "${text.text}": ${text.color} on ${text.ground} is `
   + `${text.ratio.toFixed(2)} to 1, and ${text.size}px${text.icon ? ' of the icon font' : ''} needs ${text.line}`
@@ -203,15 +206,23 @@ test('an opened bonus card, its note and its rulings', async ({ page, baseURL })
   const texts = await paintedTexts(page, { root: '.cdk-overlay-container' })
   expect(at(texts, 'div.ruling').length, 'texts of the rulings').toBeGreaterThan(5)
   expect(at(texts, 'div.note').length, 'texts of the note').toBeGreaterThan(0)
+  // The cross that closes the card is among them, on a ground that can be read: its own disc.
+  const cross = symbol(texts, 'close')
+  expect(cross, 'the cross that closes the card').toHaveLength(1)
+  expect(cross[0].ratio, 'the cross on its ground').not.toBeNull()
   expect(faint(texts)).toEqual([])
 })
 
-test("a bird's page: its power in words under the fold, and the headings of its rulings", async ({ page, baseURL }) => {
+test("a bird's page: its power in words under the fold, the headings of its rulings, and the credit under its plate", async ({
+  page, baseURL,
+}) => {
   await page.context().addCookies([{ name: 'consent', value: 'denied', url: baseURL }])
-  // Osprey: a brown power, and rulings it shares with other birds, each under a heading.
+  // Osprey: a brown power, rulings it shares with other birds, each under a heading, and a historical
+  // plate, which the page shows with its credit under it whatever is chosen as "Bird display".
   await page.goto('card/182')
   await expect(page.locator('.card-page details.fold summary')).toBeVisible()
   await expect(page.locator('app-species-links a').first()).toBeVisible()
+  await expect(page.locator('.card-page app-page-plate figcaption .credit')).not.toBeEmpty()
   // What the card says is folded away, and on a phone the related rulings are too; a visitor opens them.
   await page.evaluate(() => document.querySelectorAll('details').forEach(fold => { fold.open = true }))
   await expect(page.locator('.card-page .tiles > li.power')).toBeVisible()
@@ -233,6 +244,12 @@ test("a bird's page: its power in words under the fold, and the headings of its 
   const headings = at(texts, 'div.ruling h3')
   expect(headings.length, 'headings of the rulings').toBeGreaterThan(0)
   expect(at(texts, 'app-species-links').length, 'the species links').toBeGreaterThanOrEqual(3)
+  // The credit under the plate: who made it, where the scan is from, why it may be shown, the note
+  // about the beak and the button to the list of credits, each on the sheet's paper.
+  const credit = at(texts, 'app-page-plate')
+  expect(credit.length, 'the lines of the credit under the plate').toBeGreaterThanOrEqual(5)
+  expect(credit.map(text => text.ground), 'the credit is on paper, not on a picture').not.toContain(null)
+  expect(Math.min(...credit.map(text => text.ratio)), 'the credit on its paper').toBeGreaterThanOrEqual(4.5)
   expect(faint(texts)).toEqual([])
 
   // The page's soft brown is written in more than one stylesheet. It is one brown on the page.

@@ -56,8 +56,6 @@ interface Credit { licence?: { name: string, version: string, url: string, autho
 const pagePlate = (dialog: Locator) => dialog.locator('app-page-plate')
 const credit = (dialog: Locator) => pagePlate(dialog).locator('figcaption')
 const lines = (dialog: Locator) => credit(dialog).locator('.credit, .source, .licence, .ground')
-/** The page of a card: what scrolls. */
-const scroller = (page: Page) => page.locator('.card-page')
 /** The list of every plate's credit, and a bird's row in it. */
 const creditsList = (page: Page) => page.getByRole('dialog').filter({ has: page.locator('.plate-credits') })
 const rowOf = (page: Page, bird: string) =>
@@ -404,23 +402,28 @@ for (const [width, height] of [[1280, 800], [1000, 800], [390, 844]]) {
     })
 }
 
-test('with the silhouettes chosen, the page of a bird whose plate is under a licence asks for nothing of the pack', async ({
-  page, context,
-}) => {
-  const seen = { plates: [] as string[], credits: [] as string[] }
-  context.on('request', request => {
-    if (PLATE.test(request.url())) seen.plates.push(request.url())
-    if (CREDITS.test(request.url())) seen.credits.push(request.url())
-  })
-  await page.goto(`card/${AVOCET.id}`)
-  const dialog = page.getByRole('dialog')
-  await expect(dialog.locator('app-bird-card .title')).toHaveText(AVOCET.name)
-  await expect(dialog.locator('app-species-links').getByRole('navigation')).toBeVisible()   // the species links, so the page is drawn
-  await scroller(page).evaluate(el => el.scrollTo(0, el.scrollHeight))
-  await expect(pagePlate(dialog)).toHaveCount(0)
-  await expect(dialog.getByRole('link', { name: CC_BY.name })).toHaveCount(0)
+// A bird's page shows its plate to every visitor, whatever they chose as "Bird display". A picture
+// under such a licence is never shown without its credit, so the line that names the licence and
+// whom it asks to be named is on that page for every visitor as well.
+test('with the silhouettes chosen, the page of a bird whose plate is under a licence shows the plate with the licence\'s line, and its card stays the silhouette',
+  async ({ page, context }) => {
+    const seen = { plates: [] as string[], credits: [] as string[] }
+    context.on('request', request => {
+      if (PLATE.test(request.url())) seen.plates.push(request.url())
+      if (CREDITS.test(request.url())) seen.credits.push(request.url())
+    })
+    const dialog = await openCard(page, AVOCET.id)
+    await expect(dialog.locator('app-bird-card .title')).toHaveText(AVOCET.name)
+    await expect.poll(() => said(lines(dialog))).toEqual([AVOCET.credit, AVOCET.scan, AVOCET.licence, AVOCET.ground])
+    await expect(credit(dialog).getByRole('link', { name: CC_BY.name })).toHaveAttribute('href', CC_BY.address)
+    await pagePlate(dialog).locator('.frame').scrollIntoViewIfNeeded()
+    await expect.poll(() => pagePlate(dialog).getByRole('img').evaluate((img: HTMLImageElement) => img.complete && img.naturalWidth > 0)
+      .catch(() => false)).toBe(true)
+    await expect(dialog.locator('app-bird-card .content-wrapper').first())
+      .toHaveAttribute('style', new RegExp(`assets/cards/birds/${AVOCET.id}\\.webp`))
 
-  await page.waitForLoadState('networkidle')
-  expect(seen.plates, 'plate pictures requested with the silhouettes chosen').toEqual([])
-  expect(seen.credits, 'credits file requested with the silhouettes chosen').toEqual([])
-})
+    await page.waitForLoadState('networkidle')
+    expect(seen.credits.length, 'the file of credits is asked for by the page that shows a plate').toBe(1)
+    // A screen with more device pixels is given the plate's larger picture, which is not among these.
+    expect(seen.plates.filter(url => !url.endsWith(`/birds-plates/${AVOCET.id}.webp`)), 'pictures of other plates').toEqual([])
+  })

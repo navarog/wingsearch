@@ -339,11 +339,13 @@ test('the list links to the puzzle, and Back returns to the list as it was left'
 
 // The historical plates are a "Bird display" a visitor chooses, and the puzzle draws its birds in
 // the chosen display, on the reveal's card as beside a guess. A card has no place for a plate's
-// credit; the bird's page has. So on a day whose bird has a plate, a visitor who chose nothing is
-// sent nothing of the plates, from the first load to the bird's own page: no plate's file, and
-// not the file of the plates' credits. A visitor who chose the plates sees the plate on the
-// reveal's card, as on a card of the list, and the card opens the page where the plate stands
-// with its credit.
+// credit; the bird's page has, and that page shows the bird's plate with its credit to every
+// visitor. So on a day whose bird has a plate, a visitor who chose nothing is sent nothing of the
+// plates while the game is played and at its reveal: no plate's file, and not the file of the
+// plates' credits. The bird's own page, which the reveal's card opens, then shows the plate whole
+// with its credit under it, beside a card that is still the silhouette. A visitor who chose the
+// plates sees the plate on the reveal's card, as on a card of the list, and the card opens the
+// page where the plate stands with its credit.
 test.describe('on a day whose bird has a historical plate', () => {
   const PLATES: Record<string, unknown> =
     JSON.parse(readFileSync(join(__dirname, '..', 'src', 'assets', 'data', 'extra-assets.json'), 'utf8')).plates
@@ -388,26 +390,40 @@ test.describe('on a day whose bird has a historical plate', () => {
   const thumbs = (page: Page) => rows(page).locator('img.thumb')
     .evaluateAll((pictures: HTMLImageElement[]) => pictures.map(picture => picture.getAttribute('src')))
 
-  test('a visitor who chose no display is sent no plate and no credits, from the first load to the bird\'s page', async ({
-    page, guard,
-  }) => {
-    expect(DAY, 'a day of the first thirty whose bird has a plate').toBeGreaterThan(0)
-    expect(await solve(page)).toBe(silhouette(BIRD))
-    expect(await thumbs(page)).toEqual([BIRD, birdNamed(WITHOUT), birdNamed(WITH_PLATE)].map(silhouette))
+  test('a visitor who chose no display is sent nothing of the plates by the game and its reveal, and the bird\'s page shows the plate with its credit',
+    async ({ page, guard }) => {
+      const ofThePlates = () => guard.requests.filter(url => OF_THE_PLATES.test(url)).map(url => url.replace(/^.*\/assets\//, 'assets/'))
+      expect(DAY, 'a day of the first thirty whose bird has a plate').toBeGreaterThan(0)
+      expect(await solve(page)).toBe(silhouette(BIRD))
+      expect(await thumbs(page)).toEqual([BIRD, birdNamed(WITHOUT), birdNamed(WITH_PLATE)].map(silhouette))
+      // The whole game and its reveal: no plate's file and no credits.
+      expect(ofThePlates(), 'requests for a plate or for the plates\' credits before the bird\'s page is opened').toEqual([])
+      // The same list does hold the day's bird as the reveal drew it, so it is the list to look in.
+      expect(guard.requests.filter(url => url.endsWith('/' + silhouette(BIRD))).length).toBeGreaterThan(0)
 
-    await openCard(page).click()
-    await expectPath(page, 'birdle')
-    const dialog = page.getByRole('dialog')
-    await expect(dialog.locator('app-bird-card .title')).toHaveText(BIRD['Common name'])
-    await expect(dialog.locator('app-species-links').getByRole('navigation')).toBeVisible()   // the species links, so the page is drawn
-    await page.locator('.card-page').evaluate(scroller => scroller.scrollTo(0, scroller.scrollHeight))
-    await expect(dialog.locator('app-page-plate')).toHaveCount(0)
-    await page.waitForLoadState('networkidle')
+      // The bird's page: the plate whole with its credit, and the page's own card still the silhouette.
+      await openCard(page).click()
+      await expectPath(page, 'birdle')
+      const dialog = page.getByRole('dialog')
+      await expect(dialog.locator('app-bird-card .title')).toHaveText(BIRD['Common name'])
+      await expect(dialog.locator('.card-content .content-wrapper').first()).toHaveAttribute('style', new RegExp(silhouette(BIRD)))
+      await expect(dialog.locator('.card-content .beak.printed')).toHaveCount(0)
+      const whole = dialog.locator('app-page-plate')
+      await whole.locator('.frame').scrollIntoViewIfNeeded()
+      const dense = await page.evaluate(screen => matchMedia(screen).matches, DENSE_SCREEN)
+      await expect(whole.getByRole('img')).toHaveAttribute('src', new RegExp(`${onItsPage(BIRD, dense)}$`))
+      await expect(whole.locator('figcaption .credit')).toHaveText(/\S/)
+      await page.waitForLoadState('networkidle')
+      // Of the plates the page asked for the credits and for one picture, the one it draws.
+      expect(ofThePlates().sort()).toEqual([onItsPage(BIRD, dense), 'assets/data/plates.json'].sort())
 
-    expect(guard.requests.filter(url => OF_THE_PLATES.test(url)), 'requests for a plate or for the plates\' credits').toEqual([])
-    // The same list does hold the day's bird as the reveal drew it, so it is the list to look in.
-    expect(guard.requests.filter(url => url.endsWith('/' + silhouette(BIRD))).length).toBeGreaterThan(0)
-  })
+      // Behind the page the reveal's card and the guesses are as they were.
+      await page.keyboard.press('Escape')
+      await expect(dialog).toHaveCount(0)
+      const painted = await reveal(page).locator('.card app-bird-card .content-wrapper').evaluate(card => getComputedStyle(card).backgroundImage)
+      expect(painted).toContain(silhouette(BIRD))
+      expect(await thumbs(page)).toEqual([BIRD, birdNamed(WITHOUT), birdNamed(WITH_PLATE)].map(silhouette))
+    })
 
   test('a visitor who chose the historical plates sees the plate on the reveal\'s card, and its credit on the bird\'s page', async ({
     page, context, baseURL, guard,

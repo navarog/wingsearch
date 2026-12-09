@@ -24,7 +24,7 @@ const PLATES: Record<string, { page: string }> =
   JSON.parse(readFileSync(join(__dirname, '..', 'src/assets/data/plates.json'), 'utf8')).plates
 
 export interface Shown {
-  /** The visitor has chosen the historical plates and the card has one: the credit under the page's plate is waited for as well. */
+  /** The card has a historical plate, which its page shows to every visitor: the credit under the page's plate is waited for as well. */
   plate?: boolean
 }
 

@@ -30,7 +30,7 @@ import { test } from 'node:test'
 import assert from 'node:assert/strict'
 import { execFile, spawnSync } from 'node:child_process'
 import { createHash } from 'node:crypto'
-import { existsSync, mkdirSync, mkdtempSync, readdirSync, readFileSync, rmSync, writeFileSync } from 'node:fs'
+import { existsSync, mkdirSync, mkdtempSync, readdirSync, readFileSync, rmSync, statSync, writeFileSync } from 'node:fs'
 import { tmpdir } from 'node:os'
 import { join } from 'node:path'
 import { fileURLToPath } from 'node:url'
@@ -101,6 +101,22 @@ const COMMONS = 'Wikimedia Commons'
 const ARCHIVE = 'Internet Archive'
 // Beside a ground that rests on a year, a painter who is known to have died less than 100 years ago.
 const painterOf = plate => plate.ground === 'artist' ? undefined : plate.evidence.painter
+// On the artist ground the credit has a line, "The artist died more than 100 years ago (name, year)". Where a
+// record says who drew the plate, the line counts those who drew it: the names of the credit's first line. A
+// record can have a year of death for someone else as well (the author of the plate's book, where the scan's
+// page names him as its author), and he is counted only where the record names no one who drew the plate:
+// where the credit ends "and others". The line names the one who died last of those it counts.
+const ARTIST_DIED_BY = 1925
+const drewThePlate = artist => {
+    const names = (artist ?? '').split(/, | and /).map(name => name.trim())
+    return !artist?.trim() || artist === 'artist not named' || names.at(-1) === 'others' ? undefined : names
+}
+/** Whom the line names, of `people` (each a name and a year of death), as the import reckons it. */
+const lineNames = (artist, people) => {
+    const names = drewThePlate(artist)
+    const counted = people.filter(([who]) => !names || names.includes(who))
+    return counted.reduce((last, person) => person[1] > last[1] ? person : last, counted[0])
+}
 // The licences the site owner allowed, by version, with the address of each one's text. NC and ND
 // are not among them and never will be; another version is listed once its text has been read.
 // "states" is how a page's words name each. What stands after the version is part of the licence:
@@ -733,9 +749,11 @@ test('what a credit shows is in the words its record quotes', () => {
             const last = plate.read.died.filter(entry => entry.who === plate.evidence.last)
             assert.equal(last.length, 1, `${id}: ${plate.evidence.last}`)
             assert.ok(last[0].died === plate.evidence.died && last[0].words.includes(String(plate.evidence.died)), `${id}: the year of death`)
+            // Whom of them the credit's line names is the next test's. Nobody a record has a year for died less
+            // than 100 years ago, whether that line counts them or not.
             for (const entry of plate.read.died) {
                 assert.ok(entry.who?.trim() && Number.isInteger(entry.died) && entry.words.includes(String(entry.died)), `${id}: ${entry.who}`)
-                assert.ok(entry.died <= plate.evidence.died, `${id}: ${entry.who} died after ${plate.evidence.last}`)
+                assert.ok(entry.died <= ARTIST_DIED_BY, `${id}: ${entry.who} died in ${entry.died}, less than 100 years ago`)
             }
             // Where the page links the names to life dates, those are the people, one quote each.
             if (['linked', 'printed'].includes(plate.evidence.names))
@@ -769,6 +787,48 @@ test('what a credit shows is in the words its record quotes', () => {
             assert.deepEqual([plate.read.licence, plate.read.licenceAuthor], [undefined, undefined], `${id}: words for a licence the record does not have`)
         }
     }
+})
+
+// The line about the artist ground names the one who drew the plate. It named the author of the Southern
+// Rough-Winged Swallow's book, Richard Bowdler Sharpe, who died in 1909, under a plate that its credit says Claude
+// W. Wyatt drew, who died in 1900: the line then counted everyone a record had a year of death for.
+test('the line about the artist ground names who died last of those the credit says drew the plate', () => {
+    const anotherThanTheLastOfAll = [], countsEveryone = []
+    for (const [id, plate] of Object.entries(everything)) {
+        if (plate.ground !== 'artist') continue
+        const people = plate.read.died.map(entry => [entry.who, entry.died])
+        const names = drewThePlate(plate.artist)
+        // Everyone the credit names as having drawn the plate has a year of death that was read.
+        for (const name of names ?? [])
+            assert.ok(people.some(([who]) => who === name), `${id}: no year of death was read for ${name}, whom the credit names`)
+        if (!names) countsEveryone.push(id)
+        const named = lineNames(plate.artist, people)
+        assert.deepEqual([plate.evidence.last, plate.evidence.died], named,
+            `${id}: the line names ${plate.evidence.last} (${plate.evidence.died}), and the one who died last of those who drew the plate is ${named?.join(', ')}`)
+        // The ground holds for the one the line names, by the record's own year.
+        assert.ok(named[1] <= ARTIST_DIED_BY, `${id}: ${named[0]} died in ${named[1]}, less than 100 years ago`)
+        // And the site's file says the same.
+        if (id in manifest) assert.deepEqual([manifest[id].last, manifest[id].died], named, `${id}: the line of the credit the site shows`)
+        const ofAll = people.reduce((last, person) => person[1] > last[1] ? person : last)
+        if (ofAll[0] !== named[0]) anotherThanTheLastOfAll.push(id)
+    }
+    // One plate's record has a year for someone who died later than the one who drew the plate: the author of its book.
+    // A second such plate fails here, so that its line is looked at, and is then named here with why.
+    assert.deepEqual(anotherThanTheLastOfAll, ['681'], 'the plates whose line names another than the last to die of everyone their record has a year for')
+    assert.deepEqual([manifest['681'].artist, manifest['681'].last, manifest['681'].died], ['Claude W. Wyatt', 'Claude W. Wyatt', 1900])
+    // His year is still in the record, as it was read.
+    assert.deepEqual(everything['681'].read.died.map(entry => [entry.who, entry.died]), [['Claude W. Wyatt', 1900], ['Richard Bowdler Sharpe', 1909]])
+    // Only a credit that ends "and others" does not say who drew its plate, on this ground: the four plates of Nederlandsche Vogelen.
+    assert.deepEqual(countsEveryone.map(id => everything[id].artist), Array(4).fill('Cornelius Nozeman, Christiaan Andreas Sepp and others'))
+
+    // The rule itself, on made-up people.
+    const people = [['A. Painter', 1850], ['B. Engraver', 1880], ['C. Author', 1901]]
+    assert.deepEqual(lineNames('A. Painter', people), ['A. Painter', 1850])
+    assert.deepEqual(lineNames('A. Painter and B. Engraver', people), ['B. Engraver', 1880])
+    assert.deepEqual(lineNames('A. Painter, B. Engraver and C. Author', people), ['C. Author', 1901])
+    assert.deepEqual(lineNames('A. Painter, B. Engraver and others', people), ['C. Author', 1901])
+    assert.deepEqual(lineNames('artist not named', people), ['C. Author', 1901])
+    assert.equal(lineNames('D. Nobody', people), undefined)
 })
 
 // One institution has one spelling in the whole pack, and what is not an institution is not named as one.
@@ -831,12 +891,12 @@ test('a plate that is held back has a record and a reason, and no picture, credi
     }
 })
 
-// "The artist died more than 100 years ago" has to hold for everyone the source names as an artist,
-// not only for the artist the credit prints: a page may also name an engraver, a lithographer or
-// the book's author. The import holds a record to that by what the record says of itself ("one",
-// "linked", "review"). Where the record says the hand review accounts for the names, the review has
-// to say so too, and where the review has an entry for a plate, the record has to follow it: the
-// same people, with the same years.
+// A page may name more people than the one who drew the plate: an engraver, a lithographer or the
+// book's author. Every name has to be accounted for, and the import holds a record to that by what
+// the record says of itself ("one", "linked", "review"). Where the record says the hand review
+// accounts for the names, the review has to say so too, and where the review has an entry for a
+// plate, the record has to follow it: the same people, with the same years, and the same one of
+// them in the credit's line (lineNames(), above).
 test('on the artist ground, a record that rests on the hand review agrees with it', () => {
     let reviewed = 0
     for (const [id, plate] of Object.entries(everything)) {
@@ -863,8 +923,8 @@ test('on the artist ground, a record that rests on the hand review agrees with i
             // Read in the field's own words, or on a page of the fetch table.
             assert.ok(person.in ? table.some(row => row.address === person.in) : field.includes(person.words), `${field}: ${person.who}`)
         }
-        const last = entry.read.reduce((a, b) => b.died > a.died ? b : a)
-        assert.deepEqual([last.who, last.died], [entry.last, entry.died], field)
+        assert.deepEqual(lineNames(entry.artist, entry.read.map(person => [person.who, person.died])), [entry.last, entry.died], field)
+        for (const person of entry.read) assert.ok(person.died <= ARTIST_DIED_BY, `${field}: ${person.who} died in ${person.died}`)
     }
 })
 
@@ -1024,25 +1084,25 @@ test('a plate from a book that prints neither name of its card has a line that s
 // A record quotes the page's words for what it shows, and those words can say who made the
 // picture: "a color illustration by Edward Lear (1812-1888)". A person a record's own quotes name
 // that way, with life dates, is an artist of the plate by the page's own words, so the record has
-// to count them among the people whose year of death the ground rests on ("read.died"). Card 692
+// to have their year of death ("read.died"), which the ground then holds to its 100 years. Card 692
 // was credited to the author of its book for want of this: its record quoted that sentence for the
-// book's title and counted John Gould alone. What the check cannot see: a maker the page names in
+// book's title and had a year for John Gould alone. What the check cannot see: a maker the page names in
 // words the record does not quote, or without life dates.
 const MADE_BY = /\b(?:illustrat(?:ion|ed)|drawn|drawing|painted|painting|lithograph(?:ed)?|engrav(?:ed|ing)|artwork)\s+(?:\p{L}+\s+){0,3}?by\s+([^()]{3,60}?)\s*\(\s*(\d{4})\s*[-\u2013]+\s*(\d{4})\s*\)/giu
 const surname = name => name.trim().split(/\s+/).pop().replace(/[^\p{L}]/gu, '').toLowerCase()
-const madeByAndNotCounted = plate => {
-    const counted = (plate.read?.died ?? []).map(person => [surname(person.who), person.died])
+const madeByWithoutAYear = plate => {
+    const withAYear = (plate.read?.died ?? []).map(person => [surname(person.who), person.died])
     const found = []
     for (const entries of Object.values(plate.read ?? {}))
         for (const { words = '' } of entries)
             for (const [, name, , died] of words.matchAll(MADE_BY))
-                if (!counted.some(([who, year]) => who === surname(name) && year === Number(died)))
+                if (!withAYear.some(([who, year]) => who === surname(name) && year === Number(died)))
                     found.push(`${name.trim()} (died ${died})`)
     return [...new Set(found)]
 }
 
-test('a person a record quotes as the maker of the picture, with life dates, is counted', () => {
-    const open = Object.entries(everything).map(([id, plate]) => [id, madeByAndNotCounted(plate)]).filter(([, people]) => people.length)
+test('a person a record quotes as the maker of the picture, with life dates, has a year of death in that record', () => {
+    const open = Object.entries(everything).map(([id, plate]) => [id, madeByWithoutAYear(plate)]).filter(([, people]) => people.length)
     assert.deepEqual(open, [], 'quoted as the maker of the picture and not in "read.died"')
     // The check reads the records: some of them do quote a maker that way.
     const quoted = Object.values(everything).filter(plate =>
@@ -1050,10 +1110,10 @@ test('a person a record quotes as the maker of the picture, with life dates, is 
     assert.ok(quoted.length > 0, 'no record quotes a maker with life dates: the check reads nothing')
     // And it can fail: the record of card 692 as it was, with the illustrator quoted and not counted.
     const toucan = structuredClone(everything['692'])
-    assert.deepEqual(madeByAndNotCounted(toucan), [])
+    assert.deepEqual(madeByWithoutAYear(toucan), [])
     toucan.read.died = toucan.read.died.filter(person => person.who !== 'Edward Lear')
-    assert.deepEqual(madeByAndNotCounted(toucan), ['Edward Lear (died 1888)'])
-    // The credit of that plate names the illustrator, and the ground the one of the two who died last.
+    assert.deepEqual(madeByWithoutAYear(toucan), ['Edward Lear (died 1888)'])
+    // The credit of that plate names the illustrator, and so does the line about its ground: he drew it.
     assert.equal(manifest['692'].artist, 'Edward Lear')
     assert.deepEqual([manifest['692'].last, manifest['692'].died], ['Edward Lear', 1888])
 })
@@ -1203,6 +1263,9 @@ const withNoRights = change => changed(NOTICE, plate => {
     noRightsAtAll(plate)
     change(plate)
 })
+// The plate whose record has a year of death for the author of its book as well as for the one who drew it, and
+// whose author died later (the Southern Rough-Winged Swallow's).
+const SWALLOW = '681'
 const TURNED = some(plate => plate.cut?.turn)
 const WITH_WORK = some(plate => plate.work !== undefined)
 const WITH_INSTITUTION = some(plate => plate.scan.by !== undefined)
@@ -1238,7 +1301,7 @@ const REFUSED = [
     ['a ground nobody decided', changed(ONE, plate => { plate.ground = 'old' }), /"ground": 'old' is none of/],
     ['no word on where the evidence was read', changed(ONE, plate => delete plate.evidence.read), /"evidence\.read"/],
 
-    // 'artist': everyone the source names died more than 100 years ago.
+    // 'artist': the one the credit's line names died more than 100 years ago, and the line names who died last of those who drew the plate.
     ['artist: no year of death', changed(ONE, plate => delete plate.evidence.died), /"evidence\.last" and "evidence\.died": who of the artists died last, and the year/],
     ['artist: nobody named as the last to die', changed(ONE, plate => delete plate.evidence.last), /"evidence\.last" and "evidence\.died"/],
     ['artist: died in 1926', changed(ONE, plate => { plate.evidence.died = 1926 }), /"evidence\.died": .+ died in 1926, less than 100 years ago/],
@@ -1252,7 +1315,12 @@ const REFUSED = [
     ['artist: "linked", but one of the names has no life dates', changed(LINKED, plate => plate.pageSays.people.pop()), /"pageSays\.people"/],
     ['artist: "linked", but the one counted is not the one who died last',
         changed(LINKED, plate => { plate.pageSays.people[0][1] = 1700; plate.pageSays.people[1][1] = 1800; plate.evidence.died = 1700; plate.evidence.last = plate.pageSays.people[0][0] }),
-        /"evidence\.last" and "evidence\.died": not the person in "pageSays\.people" who died last/],
+        /"evidence\.last" and "evidence\.died": not the one who died last of those the line counts in "pageSays\.people"/],
+    // The credit of the Black Skimmer's plate ends "and others": it does not say who drew the plate, so the line counts
+    // everyone the page names, and the last of the two the credit does name is not enough.
+    ['artist: a credit that ends "and others", and the line names the last to die of the two it names',
+        changed('30', plate => { plate.evidence.last = 'Cornelius Nozeman'; plate.evidence.died = 1786 }),
+        /30 Black Skimmer: "evidence\.last" and "evidence\.died": not the one who died last of those the line counts in "pageSays\.people"/],
     ['artist: "linked", and one of the people died in 1930', changed(LINKED, plate => {
         plate.pageSays.people[0][1] = 1930
         plate.evidence.last = plate.pageSays.people[0][0]
@@ -1303,7 +1371,7 @@ const REFUSED = [
         const first = plate.pageSays.people.find(person => person[0] !== plate.evidence.last)
         plate.evidence.last = first[0]
         plate.evidence.died = first[1]
-    }), /"evidence\.last" and "evidence\.died": not the person in "pageSays\.people" who died last/],
+    }), /"evidence\.last" and "evidence\.died": not the one who died last of those the line counts in "pageSays\.people"/],
     ['artist, printed: one of the two died in 1926', changed(PRINTED, plate => {
         plate.pageSays.people.find(person => person[0] === plate.evidence.last)[1] = 1926
         plate.read.died.find(person => person.who === plate.evidence.last).died = 1926
@@ -1553,7 +1621,23 @@ const REFUSED = [
     ['artist: the words quoted do not give the year the ground rests on', changed(ONE, plate => { plate.evidence.died -= 1 }),
         /"read\.died": the words that give the year in "evidence\.died" for the person in "evidence\.last"/],
     ['artist: someone quoted died after the one the ground names', changed(LINKED, plate => { plate.read.died.find(person => person.who !== plate.evidence.last).died = 1924 }),
-        /"evidence\.last" and "evidence\.died": not the person in "read\.died" who died last/],
+        /"evidence\.last" and "evidence\.died": not the one who died last of those the line counts in "read\.died"/],
+    // The Southern Rough-Winged Swallow's record says who drew its plate, Claude W. Wyatt, and has a year for the author
+    // of its book as well, who died nine years after him. The line counts the one who drew the plate.
+    ['artist: card 681 as it was, with the author of the plate\'s book in the line and not the one who drew the plate',
+        changed(SWALLOW, plate => { plate.evidence.last = 'Richard Bowdler Sharpe'; plate.evidence.died = 1909 }),
+        /681 Southern Rough-Winged Swallow: "evidence\.last" and "evidence\.died": not the one who died last of those the line counts in "read\.died": those the credit names as having drawn the plate/],
+    ['artist: the credit names someone as the one who drew the plate, and no year of death was read for him', changed(SWALLOW, plate => {
+        plate.read.died = plate.read.died.filter(person => person.who !== plate.artist)
+        plate.evidence.last = 'Richard Bowdler Sharpe'
+        plate.evidence.died = 1909
+    }), /"read\.died": the year of death of Claude W\. Wyatt, whom the credit names as the one who drew the plate/],
+    // Nothing comes onto the ground by being left out of the line: a year that is too late keeps the plate out whoever's it is.
+    ['artist: someone the line does not count died in 1926', changed(SWALLOW, plate => {
+        const author = plate.read.died.find(person => person.who !== plate.artist)
+        author.died = 1926
+        author.words = 'Richard Bowdler Sharpe (1847–1926)'
+    }), /"read\.died": Richard Bowdler Sharpe died in 1926, less than 100 years ago/],
     ['an institution no page was quoted for', changed(WITH_INSTITUTION, plate => delete plate.read.scanBy), /"read\.scanBy": the words of a fetched page that state it/],
     ['words for an institution the record does not name', changed(WITH_INSTITUTION, plate => delete plate.scan.by), /"read\.scanBy": words for something the record does not show/],
     ['an institution that is an empty text', changed(WITH_INSTITUTION, plate => { plate.scan.by = ' ' }), /"scan\.by": empty/],
@@ -2154,6 +2238,24 @@ test('a name that was first given to another bird is in the credit, and the reco
     const without = await runImport(changed(OTHERS_NAME, plate => delete plate.nameOfAnother))
     assert.equal(without.code, 0, without.stderr)
     assert.doesNotMatch(without.stdout, /first given to another bird/)
+})
+
+test('a script that the folder\'s README starts by its path can be started that way', { skip: process.platform === 'win32' && 'a file has no executable bit there' }, () => {
+    // The README's commands start some scripts by their path alone (scripts/plates/cut-plate.py <scan> ...). That
+    // takes a "#!" line and the executable bit, which git keeps with the file. A tool that writes a file anew can
+    // drop the bit without a word, and no other test sees it, because each starts the scripts through python.
+    const started = new Set()
+    for (const block of readFileSync(join(root, 'scripts/plates/README.md'), 'utf8').matchAll(/```bash\n(.*?)```/gs))
+        for (const line of block[1].split('\n')) {
+            const script = line.match(/^(scripts\/plates\/[\w/.-]+\.py)(?:\s|$)/)
+            if (script) started.add(script[1])
+        }
+    for (const script of ['scripts/plates/cut-plate.py', 'scripts/plates/import-plates.py', 'scripts/plates/check-fetched.py'])
+        assert.ok(started.has(script), `the README no longer starts ${script} by its path: this test reads the wrong lines`)
+    for (const script of started) {
+        assert.ok(readFileSync(join(root, script), 'utf8').startsWith('#!'), `${script}: no "#!" line`)
+        assert.ok(statSync(join(root, script)).mode & 0o100, `${script}: the README starts it by its path and it has no executable bit (git update-index --chmod=+x ${script})`)
+    }
 })
 
 // The picture of a plate from a book is cut by scripts/plates/cut-plate.py, which is the cutter the

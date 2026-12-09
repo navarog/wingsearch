@@ -4,13 +4,14 @@ import {
 } from '@angular/core'
 import { MAT_DIALOG_DATA } from '@angular/material/dialog'
 import { Store } from '@ngrx/store'
-import { combineLatest, firstValueFrom, Observable, Subscription } from 'rxjs'
+import { combineLatest, firstValueFrom, forkJoin, Observable, Subscription } from 'rxjs'
 import { map, take } from 'rxjs/operators'
 import { AppState, BirdCard, BonusCard, englishOnly, isHummingbirdCard } from '../../store/app.interfaces'
 import { compatibleBonusCards } from '../../store/carousel-bonuses'
 import { CommunityArtService } from '../../fan-art/community-art.service'
 import { PagePlates, Plate } from '../../page-plate/page-plates.service'
 import { BirdSide, BirdSideService } from '../../bird-side/bird-side.service'
+import { BirdSightings, BirdSightingsService } from '../../bird-sightings/bird-sightings.service'
 import { CardPageData } from '../card-page-dialog'
 import { RulingTexts } from '../../ruling-texts.service'
 import { SpeciesLinksService } from '../../species-links/species-links.service'
@@ -58,6 +59,7 @@ export class BirdCardDetailComponent implements OnInit, AfterViewChecked, OnDest
   private species = inject(SpeciesLinksService)
   private wayBack = inject(WayBackService)
   private birdSides = inject(BirdSideService)
+  private birdSightings = inject(BirdSightingsService)
   private communityArt = inject(CommunityArtService)
   private injector = inject(Injector)
   private zone = inject(NgZone)
@@ -69,8 +71,12 @@ export class BirdCardDetailComponent implements OnInit, AfterViewChecked, OnDest
   phone = false
   bonusCards$: Observable<BonusCard[]>
   plate$: Observable<Plate | null>
-  /** The part about the bird itself (what Wikipedia, Wikidata and old books say of it), for the birds the site has it for. */
-  side$: Observable<BirdSide | null>
+  /**
+   * The bird itself, for the birds the site has it for: the part about the bird (what Wikipedia, Wikidata
+   * and old books say of it) and the bird's map of recorded sightings. They are drawn together, so the
+   * answer comes when both are known, and is `null` for a bird that has neither.
+   */
+  side$: Observable<{ side: BirdSide | null, seen: BirdSightings | null } | null>
 
   /**
    * The card, as a list of one. The template draws the card component once per item, keyed by the
@@ -157,7 +163,9 @@ export class BirdCardDetailComponent implements OnInit, AfterViewChecked, OnDest
     this.cards = [this.data.card]
     this.initBonuses()
     this.plate$ = this.plates.plateOf(this.data.card.id)
-    this.side$ = this.birdSides.sideOf(this.data.card['Scientific name'])
+    const bird = this.data.card['Scientific name']
+    this.side$ = forkJoin([this.birdSides.sideOf(bird), this.birdSightings.seenOf(bird)])
+      .pipe(map(([side, seen]) => side || seen ? { side, seen } : null))
     this.linksAnswer?.unsubscribe()
     this.links.set('pending')
     // The answer comes while this line runs when the language's file is already here, which is every

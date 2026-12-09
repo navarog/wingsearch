@@ -2,6 +2,8 @@
 // the data was once wrong in exactly this way. The JSON is generated from the spreadsheets
 // under scripts/transform/ and i18n/, so a failure here is fixed there and regenerated,
 // never by editing the JSON.
+// Five checks are of another kind and say so where they stand: the points of Horsfield's Bushlark,
+// and a habitat, a food cost or a facing of four other birds, were read on no printed card.
 import { test } from 'node:test'
 import assert from 'node:assert/strict'
 import { readdirSync, readFileSync } from 'node:fs'
@@ -228,6 +230,102 @@ test('a translation that keeps the English bird counts keeps the English points'
     if (!seen.has(key)) bad.push(`${key} is listed as an exception but now matches English; remove it`)
   }
   assert.deepEqual(bad, [])
+})
+
+// Horsfield's Bushlark (card 297, Oceania expansion) is worth 3 points in this data, and the 3 was
+// not read on the printed card: no printed card and no file of the publisher's was read for it.
+// What it rests on:
+// - a visitor's report to this repository (issue 202, 8 December 2026), which says that the card's
+//   value is 3 and not the 2 the site showed;
+// - the Wingspan Wiki's page for the card (wingspan.miraheze.org/wiki/Horsfield%27s_Bushlark, read
+//   on 8 December 2026), which players write: "Points 3", with the wingspan, the egg limit and the
+//   nest this data has (22 cm, 2 eggs, ground). On eight other cards of the expansion that were
+//   looked at, that wiki's points and wingspan were this data's;
+// - this repository itself, which said 3 once before. The row came with 2 points in October 2020.
+//   Commit f5c20d0c (12 January 2025) made it 3, and its message says of the card: "in the game it
+//   scores 3 when played instead of 2". Commit f2399b4862 (14 October 2025) brought the fan-designed
+//   promo packs and a spreadsheet that was changed in many places, and with it the 2 came back.
+//   The commit's message has no word on it. All 446 birds the data had before that commit are in
+//   the data after it, five of them under a name that is written another way, and this is the
+//   one whose points changed. The data said 2 from then until December 2026.
+// So a spreadsheet that is brought in whole can bring the 2 once more, and this test is what says
+// so then. Whoever reads another number on the printed card changes the cell (the sheet Birds of
+// scripts/transform/wingspan-card-list.xlsx), makes the data again, and writes here where the
+// number was read.
+test('Horsfield\'s Bushlark is worth 3 points, as a visitor and the Wingspan Wiki say (no printed card was read)', () => {
+  // Found by its name and not by its id: an id is a place in the sorted list, and a spreadsheet
+  // that brings the 2 back can bring birds that move it. The test then still speaks of the points.
+  const card = birds.find(bird => bird['Common name'] === 'Horsfield\'s Bushlark')
+  assert.ok(card, 'the card data has no bird named Horsfield\'s Bushlark')
+  assert.notEqual(card['Victory points'], 2,
+    'Horsfield\'s Bushlark is back at 2 points, the number this data had until December 2026')
+  assert.equal(card['Victory points'], 3)
+})
+
+// Four more birds have a value in this data that was not read on the printed card: no printed card
+// and no file of the publisher's was read for any of them. Each value is the one this data had
+// until commit f2399b4862 (14 October 2025), the commit that put the Bushlark's 2 back (above), and
+// it is the value on the Wingspan Wiki's page for the card, which players write. The four pages
+// were read on 8 December 2026, and the number after each address is the page's revision then.
+// - Green Bee-Eater (card 398, Asia expansion) lives in forest and grassland. Its row came with
+//   those two habitats in commit 677f82b5d1 (31 October 2022), and f2399b4862 added the wetland.
+//   wingspan.miraheze.org/wiki/Green_Bee-Eater (6261).
+// - Eurasian Hobby (card 111, European expansion) costs one food, an invertebrate or a rodent, and
+//   has the star of a cost that can be paid another way. The row said so from the first commit of
+//   this data (3 September 2020). f2399b4862 took the slash away and made the total 2: an
+//   invertebrate and a rodent. wingspan.miraheze.org/wiki/Eurasian_Hobby (6206).
+// - Purple Martin (card 192, base game) faces left. The data has said which way a bird faces since
+//   commit e15c3af056 (3 November 2022), which said left, and f2399b4862 said right.
+//   wingspan.miraheze.org/wiki/Purple_Martin (6976).
+// - Gould's Finch (card 289, Oceania expansion) faces right. Commit e15c3af056 said right, and
+//   f2399b4862 said left. wingspan.miraheze.org/wiki/Gould%27s_Finch (6241). The card of the bird
+//   in the Fan Art Pack faces right in this data too, so the bird's page has no line about a beak
+//   that faces another way on that card.
+// The message of f2399b4862 has no word on any of the four. The data said the other value from
+// that commit until December 2026.
+// So a spreadsheet that is brought in whole can bring any of them back, as with the Bushlark, and
+// these tests are what says so then. Whoever reads another value on a printed card changes the
+// cell (the sheet Birds of scripts/transform/wingspan-card-list.xlsx), makes the data again, and
+// writes here where the value was read.
+// Each bird is found by its name and not by its id, for the reason given at the Bushlark's test.
+const birdNamed = name => {
+  const card = birds.find(bird => bird['Common name'] === name)
+  assert.ok(card, `the card data has no bird named ${name}`)
+  return card
+}
+
+test('Green Bee-Eater lives in forest and grassland, as the data said until October 2025 and the Wingspan Wiki says (no printed card was read)', () => {
+  const card = birdNamed('Green Bee-Eater')
+  assert.ok(!card.Wetland,
+    'Green Bee-Eater is back in the wetland, where this data had it from October 2025 to December 2026')
+  assert.deepEqual(['Forest', 'Grassland', 'Wetland'].filter(habitat => card[habitat]), ['Forest', 'Grassland'])
+})
+
+test('Eurasian Hobby costs one food, an invertebrate or a rodent, as the data said until October 2025 and the Wingspan Wiki says (no printed card was read)', () => {
+  const card = birdNamed('Eurasian Hobby')
+  assert.notEqual(card['Total food cost'], 2,
+    'Eurasian Hobby is back at two food, an invertebrate and a rodent, which this data said from October 2025 to December 2026')
+  const foods = ['Invertebrate', 'Seed', 'Fish', 'Fruit', 'Rodent', 'Nectar', 'Wild (food)']
+  assert.deepEqual(Object.fromEntries(foods.filter(food => card[food]).map(food => [food, card[food]])), { Invertebrate: 1, Rodent: 1 })
+  assert.equal(card['/ (food cost)'], '/', 'the cost is one of the two foods, which the slash says')
+  assert.equal(card['* (food cost)'], '*')
+  assert.equal(card['Total food cost'], 1)
+})
+
+test('Purple Martin faces left, as the data said until October 2025 and the Wingspan Wiki says (no printed card was read)', () => {
+  const card = birdNamed('Purple Martin')
+  assert.notEqual(card['Beak direction'], 'R',
+    'Purple Martin faces right again, as this data had it from October 2025 to December 2026')
+  assert.equal(card['Beak direction'], 'L')
+})
+
+test('Gould\'s Finch faces right, as the data said until October 2025 and the Wingspan Wiki says (no printed card was read)', () => {
+  const card = birdNamed('Gould\'s Finch')
+  assert.notEqual(card['Beak direction'], 'L',
+    'Gould\'s Finch faces left again, as this data had it from October 2025 to December 2026')
+  assert.equal(card['Beak direction'], 'R')
+  // The line of the bird's page about the beak of its Fan Art Pack card goes by these two.
+  assert.equal(card['Fan art beak direction'], 'R')
 })
 
 test('no English card text has a raw line break (the app needs <br>)', () => {

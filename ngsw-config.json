@@ -70,6 +70,7 @@
           "!/assets/cards/birds-plates/**",
           "!/assets/bird-side/**",
           "!/assets/data/bird-side/**",
+          "!/assets/data/bird-sightings/**",
           "/media/**",
           "/*.(eot|svg|cur|jpg|png|webp|gif|otf|ttf|woff|woff2|ani)"
         ]
@@ -98,6 +99,18 @@
       "cacheConfig": {
         "strategy": "freshness",
         "maxSize": 600,
+        "maxAge": "180d",
+        "timeout": "4s"
+      }
+    },
+    {
+      "name": "bird-sightings",
+      "urls": [
+        "/assets/data/bird-sightings/**"
+      ],
+      "cacheConfig": {
+        "strategy": "freshness",
+        "maxSize": 800,
         "maxAge": "180d",
         "timeout": "4s"
       }

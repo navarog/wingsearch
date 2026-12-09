@@ -1,5 +1,5 @@
 import ExtraAssets from '../../assets/data/extra-assets.json'
-import { DEFAULT_ASSET_PACK, PLATES, cardArtUrl, pageShowsPlate } from '../store/asset-packs'
+import { DEFAULT_ASSET_PACK, PLATES, cardArtUrl } from '../store/asset-packs'
 import { PackIndex, guessPicture } from './daily-picture'
 
 describe('daily pictures', () => {
@@ -30,12 +30,13 @@ describe('daily pictures', () => {
     expect(guessPicture(10, 'gone', without)).toEqual({ url: 'assets/cards/birds/10.webp', pack: 'silhouette' })
   })
 
-  // This build's own index, which has the historical plates. A card's page shows a plate to a
-  // visitor who chose the plates and to nobody else (`pageShowsPlate`), and never without its
-  // credit. Neither a row nor the reveal has a place for a credit, so both are held to the same
-  // visitors: for every bird the pack has, no display but the plates names the plate's file,
-  // beside a guess (`guessPicture`) or on the card the reveal draws, which is the list's own and
-  // takes its picture from `cardArtUrl`. The two name the same file for every bird and display.
+  // This build's own index, which has the historical plates. The puzzle draws its birds in the
+  // display the visitor chose, beside a guess as on the card of the reveal, and a plate is never
+  // drawn without its credit: neither a row nor the reveal has a place for one. So for every bird
+  // the pack has, no display but the plates names the plate's file, beside a guess (`guessPicture`)
+  // or on the card the reveal draws, which is the list's own and takes its picture from
+  // `cardArtUrl`. The two name the same file for every bird and display. (A bird's page is another
+  // matter: it shows the bird's plate with its credit to every visitor, and the puzzle's card opens it.)
   it('names a plate of this build for a visitor who chose the plates, and for nobody else', () => {
     const publicBuild = ExtraAssets as PackIndex
     const withPlate = Object.keys(publicBuild[PLATES]).map(Number)
@@ -44,8 +45,7 @@ describe('daily pictures', () => {
     for (const chosen of [DEFAULT_ASSET_PACK, 'silhouette', 'robbie', 'gone', PLATES]) {
       for (const picture of [(id: number) => guessPicture(id, chosen, publicBuild).url, (id: number) => cardArtUrl(chosen, id)]) {
         const plates = withPlate.filter(id => picture(id).includes('/birds-plates/'))
-        // The visitors a card's page shows its plate to, who are the ones that chose the plates.
-        expect(plates.length).withContext(chosen).toBe(pageShowsPlate(chosen) ? withPlate.length : 0)
+        // Every plate for the visitor who chose the plates as their display, and none for any other.
         expect(plates.length).withContext(chosen).toBe(chosen === PLATES ? withPlate.length : 0)
       }
       const every = [...new Set([...withPlate, ...Object.keys(publicBuild.robbie).map(Number), 1, 2, 3])]

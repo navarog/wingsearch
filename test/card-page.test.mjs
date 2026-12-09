@@ -5,12 +5,13 @@
 //   every language's workbook, so a translator is shown it; and the line of the fold over what the
 //   card says, "The card in words", is translated in all eleven. The bar hands over one, the name
 //   of its cross, and the sign of a page that waits one, its line.
-// - Its plate. Where the site has a historical plate for a card and the visitor has chosen the
-//   plates, the page shows it at its end, and asks for the picture only when it comes into view
-//   (page-plate.spec.ts). The service worker must not fetch plates ahead of time either: they are
-//   a picture for each card, like the birds' own, and are kept once a visit has shown them. This
-//   is held on the addresses the page asks for, for a bird and a hummingbird card. The words of a
-//   plate's credit are rows that come with the plates: they are asked for while the site has one.
+// - Its plate. Where the site has a historical plate for a card, the page shows it to every
+//   visitor, whatever they chose for the cards, and asks for the picture only when it comes into
+//   view (page-plate.spec.ts). The service worker must not fetch plates ahead of time either: they
+//   are a picture for each card, like the birds' own, and are kept once a visit has shown them.
+//   This is held on the addresses the page asks for, for a bird and a hummingbird card. The words
+//   of a plate's credit are rows that come with the plates: they are asked for while the site has
+//   one.
 // - Its inks. A component's stylesheet cannot read another's, so each part of the page writes the
 //   page's colours and its measure again. Each is held to the page's value here.
 // Run with `npm run test:data`.
