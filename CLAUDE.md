@@ -4530,7 +4530,7 @@ a template or a language file.
   the block 352px lower.
   A plate's credit arrives after the page is drawn, and below 1200px a page that ends with its plate holds no room for it.
   Nothing above the block arrives after the page is shown, so the block never moves.
-  On a page that has the part, the part begins after the fan art and the plate, where its arrival moves nothing; a block cannot stand there.
+  On a page that has the part, the part begins after the fan art and the plate, at the end of the sheet, where its arrival moves nothing; a block there would be moved by either of the two.
   Its element draws no box of its own (`display: contents`) and its one section is laid out as a part of the sheet,
   so a test that names the parts of the sheet that have a box (`e2e/fan-art-section.spec.ts`) reads the list it read before.
   **A bird that has the part by the list and whose file cannot be had, or is refused, has neither the block nor the line**: the site has a page about it, and the next page opened asks for it again.
