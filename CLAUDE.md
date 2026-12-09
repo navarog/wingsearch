@@ -220,7 +220,7 @@ A spec that builds `SearchComponent`,
 `AppEffects` or `ViewAddressService` must provide `ADDRESS_BAR` (`FakeAddressBar` in `src/app/view-address.fake.ts`),
 or it writes to the address of the page the specs run in.
 `src/app/plates/plates.spec.ts` and `src/app/store/asset-packs.spec.ts` cover the historical plates:
-that a card's page has a plate only for a visitor who has chosen them and that nothing is fetched otherwise,
+that a card's page has its plate whatever the visitor has chosen for the cards and that nothing is fetched for a card without one,
 the plate's place and the room of its credit held until the credit is there,
 the credit under the page's plate (the line that names who a scan comes from and its source,
 with and without a holder,
@@ -236,6 +236,8 @@ the sentence about the beak on a bird's page and not on a hummingbird's),
 the credits list,
 whose rows say the same,
 the printed beak direction on a card that shows a plate,
+the beak icon of a page's card that shows none,
+for every bird and so for every mark the card data has,
 and that a card subscribes to the chosen pack once;
 `search.component.spec.ts` covers the "Bird display" select that offers them,
 and `src/app/search/asset-pack-dialog/asset-pack-dialog.component.spec.ts` the note that opens when a pack is chosen there.
@@ -321,7 +323,9 @@ and it holds the table of `i18n/README.md` that tells translators where the rows
 `test/sentence-search-rows.test.mjs` holds the `Other` sheet of every workbook,
 and the language file made from it,
 to having each key once and every row the chips of a sentence read (see "Internationalization").
-`test/data-corrections.test.mjs` holds the points of the bonus cards that were read on a printed card to that card, and says in its comments where each line was read.
+`test/data-corrections.test.mjs` holds the points of the bonus cards that were read on a printed card to that card,
+and the points of one bird to a number that was read on no printed card,
+and says in its comments where each was read.
 Photographer pays 6 points for 6+ birds:
 the data said 7 from 2020 to December 2026,
 a number that no printed card that was read shows,
@@ -339,6 +343,15 @@ The German and the Lithuanian Photographer said 4 and 7 points until December 20
 and the test holds each to the 3 and 6 it says since:
 a script wrote the English card's numbers into the two lines,
 and no printed German or Lithuanian card was read (see "Internationalization").
+The bird is Horsfield's Bushlark (card 297),
+which the test holds to 3 points:
+a visitor reported 3 where the data said 2,
+the Wingspan Wiki's page for the card says 3,
+and this repository said 3 once before,
+from January to October 2025,
+until a spreadsheet that was brought in whole put the 2 back,
+which stood until December 2026.
+The printed card itself was not read, and the test's comment says so.
 `test/aligned-with-english.test.mjs` holds the record of the translated lines whose numbers a script set to the English card's,
 `i18n/aligned-with-english.json` (see "Internationalization"):
 the record names exactly the lines that are aligned,
@@ -709,7 +722,9 @@ a card over a filtered list,
 and nothing of the view or of a rules question in any request to an analytics host),
 and the historical plates (with nothing chosen,
 or another pack chosen:
-no plate on a card or on its page and no credits file requested;
+no plate on a card of the list and nothing of the pack requested by the list,
+and on the page of a bird that has a plate the plate with its credit,
+beside a card that is painted as chosen;
 chosen in the "Bird display" list,
 in two languages:
 the plate on a bird that has one and,
@@ -771,7 +786,8 @@ the longest there is,
 arrives after the page is drawn;
 a press at the middle of the link on a first visit,
 with the cookie question unanswered;
-and nothing of the pack asked for on such a bird's page with the silhouettes chosen.
+and such a bird's page with the silhouettes chosen,
+which shows the plate with the licence's line under it beside a card that stays the silhouette.
 `e2e/plates-edited.spec.ts` holds the plates that were edited after the cut,
 on the six that were edited first and on the first that was only cut again:
 the line that says so and what was done,
@@ -781,7 +797,40 @@ no such line for the three plates that were looked at and left;
 as many rows of the list with the line as the build's file of credits has edited plates;
 the list's first paragraph;
 the line following the language file under the plate and in the list;
-and nothing of an edited plate for a visitor who has not chosen the plates.
+and for a visitor who has not chosen the plates the edited plate on the bird's page,
+with the line that says what was done,
+beside a card that stays the silhouette.
+`e2e/display-and-plate.spec.ts` holds the plate of a bird's page for the visitors who have not chosen the plates (see "The historical plates"):
+the plate with its credit beside a card that is painted as the visitor chose,
+for one who has not answered the cookie question,
+one who chose nothing,
+one who chose Robbie's birds and one whose stored choice is a pack the site no longer has,
+with the pack asked for the credits,
+the boxes and that bird's picture and the list painting no plate;
+a card without a plate,
+whose page asks the pack for nothing;
+the place given up when the credits cannot be fetched,
+and the next page asking again;
+the place given up in sight when the credits fail once the page is shown,
+which from 1200px takes the sheet from three columns to two;
+nothing in the page moving when the credit and the boxes arrive after the page is drawn,
+at six widths,
+with the cookie question answered and unanswered,
+and on every sixth bird whose page goes on with the part about the bird;
+on a first visit,
+at 1280,
+1000 and 390px,
+the plate,
+every line of its credit,
+the link to its scan and "Plate credits" taking a press at the middle,
+the link and the button then pressed,
+and no cookie written;
+a bird that faces neither way,
+whose card has no beak icon unless the plates are chosen while its credit speaks of one;
+and in every other language of the site the longest credit of a plate that was edited after the cut and of one whose painted scene was left out,
+in the language's words,
+with nothing wider than the plate's column,
+nothing cut and nothing over another thing.
 `e2e/ruling-note.spec.ts` holds the note beside a ruling in the four places that show one (see "The note beside a ruling"),
 each on a first visit:
 the mark,
@@ -837,7 +886,8 @@ the bar's one cross at four widths (its size, its place, the device's font),
 the keyboard (the first Tab is the cross; Enter, Space and Escape leave the card for its tile),
 that with the cookie question unanswered the cross takes a press at its middle and just inside each end at 1280,
 1000 and 390px,
-and that a visitor who has not chosen the historical plates gets no plate on the page and that none is asked for.
+and that the first screen of a bird that has a historical plate holds the plate in a column of its own beside what the card says,
+where the page of a bird without one has two columns.
 `e2e/way-back.spec.ts` holds where a card leads when it is left (see "Leaving a card"):
 it opens a card from the list,
 from a rules question,
@@ -924,10 +974,14 @@ a credit or a note under no picture,
 or that has no picture and does not say "No fan art for this bird yet." with the link after it (the part's rule, `part-rule.ts`, read in the page),
 and on a page that tells the beak of a Fan Art Pack card where the bird has none that faces another way,
 or does not tell it where the bird has one;
+on the page of a card that has a historical plate it also holds the frame of the plate to its bird (in the middle,
+up to the margin,
+and no taller than the bird takes) and the credit to the room the page keeps for it,
+and it fails on a plate on the page of a card that has none and on a card that is painted with a plate nobody chose;
 then,
 with the historical plates chosen,
-the page of every card that has one,
-which also holds the frame of each plate to its bird (in the middle, up to the margin, and no taller than the bird takes) and each credit to the room the page keeps for it.
+the page of every card that has one once more,
+whose card is then painted with the plate as well.
 On a bird whose page ends with the part about the bird itself it waits for that part and for the part's pictures, which are asked for when their places come near, so the part is held to the same.
 `e2e/de-bonus-cards.spec.ts` opens three German bonus cards of the Asia expansion in German,
 from the list and at their own address (see "Internationalization"):
@@ -1182,7 +1236,14 @@ are about a visit without a connection:
 the worker fetches the fonts of the first screen and of a card's dialog by itself and after one visit has kept every font the page loaded;
 and after one visit the first screen,
 the open filter panel and a card opened from the list come back with every picture and no failed request,
-which they also do when the worker has only what it fetched by itself (then without the birds' own pictures, and with nothing broken in their place).
+which they also do when the worker has only what it fetched by itself (then without the birds' own pictures, and with nothing broken in their place);
+and the page of a bird that has a historical plate,
+for a visitor who chose nothing:
+the page of a bird without a plate where the worker has neither the credits nor the boxes,
+the page as with a connection where a visit has read it down to its plate,
+and the plate's frame,
+empty,
+over its credit for a bird whose picture the worker does not have.
 In CI they run in a job of their own,
 `browser-tests`,
 on the site the build job built,
@@ -1471,6 +1532,7 @@ Things that hold this together:
     It looks at that card's own pictures and not at the requests of the page around it:
     a bird's page asks for Robbie's drawing itself,
     for its "Fan art" part,
+    and the files of the bird's historical plate,
     whatever the choice,
     and a renderer that refused every request for an art pack stopped the build at the first such bird.
     Without that,
@@ -3237,10 +3299,13 @@ A bonus card keeps its dialog.
   That includes the headings that used to be English in every language ("Appendix entry", "Official rulings", "Compatible bonus cards").
   The bar hands over one, the name of its cross, and the sign of a page that waits one, its line.
 - **The plate is one question**: `PagePlates.plateOf(id)` ([src/app/page-plate/](src/app/page-plate/)) answers with a picture and its credit, or `null`.
-  **It follows the "Bird display" choice**:
-  the answer is `null` for every card,
+  **It does not follow the "Bird display" choice**:
+  every visitor is shown the plate of a card the pack has one for,
+  whatever they chose for the cards,
+  and the answer is `null`,
   with nothing requested,
-  unless the visitor has chosen the historical plates (`pageShowsPlate()` in `asset-packs.ts` is the one place that decides it; see "The historical plates").
+  for a card without one (`plateOf()` is the one place that decides who is shown a plate on a page; see "The historical plates").
+  The choice paints the cards, the page's own card among them (`showsPlate` and `cardArtUrl` in `asset-packs.ts`): the plate stands beside that card or after what it says and never in its place.
   Which cards have a plate is the `plates` entry of `extra-assets.json`,
   the pictures are `assets/cards/birds-plates/<id>.webp` and the credits `assets/data/plates.json`,
   fetched when the first plate is shown (`PlatesService`, which the credits list reads too).
@@ -3249,15 +3314,28 @@ A bonus card keeps its dialog.
   and below that the plate stands after everything the card says:
   at the end of the page,
   or before the bird side on a page that has one.
+  That is some way down:
+  on the 509 pages that have a plate,
+  as they open,
+  the plate's frame begins 1.5 to 3.3 heights of the window down the page at 390×844 (1.8 on the middle one),
+  0.8 to 2.8 at 768×1024 (1.8) and 1.1 to 3.7 at 1000×800 (2.5),
+  measured on 8 Dec 2026.
   - **The answer comes in two steps, so that nothing moves.**
     At once the plate's place, without a credit (`credit: null`), and the credit when the file is there; if the file cannot be fetched the answer turns to `null` and the place is given up.
+    A file that fails at once, as it does without a connection, takes the place away before the page is shown.
+    One that fails once the page is shown takes it away in sight:
+    from 1200px the sheet goes from three columns to two,
+    and the card and the text beside it grow wider under the reader (at 1280px the card from 330 to 380px and the text's column from 496 to 640px);
+    below 1200px nothing above the plate moves.
+    A visitor who had chosen the plates always had that, and every visitor has it now: the place cannot be kept for a credit that never comes, and the page does not wait for the file.
     `app-page-plate` holds the picture's place,
     a frame of the shape of what the plate shows (next point),
     and puts the `<img>` in only when the credit is there and that place comes into view:
     a picture is never shown without its credit.
-    The file is the one the card above is painted with,
-    so while the page's plate follows the choice it is downloaded for the card either way;
-    putting the `<img>` in late would save a download only on a page that showed a plate to a visitor whose cards show silhouettes.
+    For a visitor who has chosen the plates the file is the one the card above is painted with, and is downloaded for the card either way.
+    For every other visitor it is a download of the page's plate alone,
+    and putting the `<img>` in late saves it on a page whose plate never comes into view:
+    below 1200px that is a page that is not read down to its plate.
   - **The frame has the shape of the bird, not of the picture.**
     A plate's picture is the card's picture box,
     446 by 684 pixels,
@@ -3286,7 +3364,7 @@ A bonus card keeps its dialog.
     For every visitor that is 0.9 kB of the bundle, gzipped: 0.4 kB of heights, and 0.5 kB of code that reads them and lays the picture.
     The boxes in the place of the heights would have been 1.5 kB (four numbers a plate, in the order of the card ids, gzipped by themselves).
     The boxes are `assets/data/plate-boxes.json`,
-    fetched with the credits by a visitor who has chosen the plates (`PagePlates`),
+    fetched with the credits by the first page of a visit that has a plate (`PagePlates`),
     and a plate is drawn once its credit and its box are both there;
     where the boxes cannot be fetched the answer turns to `null` and the place is given up,
     as for the credits.
@@ -3368,7 +3446,7 @@ A bonus card keeps its dialog.
     and nothing moves when the larger file arrives:
     the frame has its height before any picture.
     **A larger picture that does not arrive is given up** (`onLost()`):
-    a visitor without a connection has the card's file,
+    a visitor without a connection who has chosen the plates has the card's file,
     which the card above the plate is painted with,
     and may never have asked for the larger one,
     and the frame would stay empty on exactly the screens the larger picture is for.
@@ -3855,7 +3933,7 @@ The pages come in batches, and nothing here is written for a number of them: a t
   **A part added after the bird side, or the bird side moved up the sheet, would move with its arrival.**
   `e2e/bird-side.spec.ts` holds both orders on three birds, and with the historical plates chosen on the one of them that has a plate.
 - **Under a plate, the room of the plate's credit is held.**
-  With the historical plates chosen, a bird's plate stands above the part below 1200px, and its credit arrives after the page is drawn (see "A bird's page").
+  A bird's plate stands above the part below 1200px, for every visitor, and its credit arrives after the page is drawn (see "A bird's page").
   So on a sheet that has the part (`.sheet:has(> .bird-side)`) the page holds the credit's room below 1200px as well: the room of the plate's narrowest column, the 270px one, at every width.
   The number is that column's own for a bird's page, written a second time at the end of `bird-card-detail.component.scss`.
   `test/bird-side.test.mjs` fails when they differ, so **a plate import that raises the column's room raises the room there in the same commit**.
@@ -3864,6 +3942,7 @@ The pages come in batches, and nothing here is written for a number of them: a t
   for every bird at the widths of each layout in English,
   and in every other language for one bird of every twenty on a screen 320px wide,
   where the test then goes on to the other birds of its twenty and holds each credit to the room that page held before its credit came.
+  Those tests choose the plates; `e2e/display-and-plate.spec.ts` holds a late credit for a visitor who chose nothing, on every sixth of those birds.
 - **On paper.**
   A card's page is a dialog the size of the window with a scroller in it, so a printer gets its first screen; that is still so for a page without the part.
   Where a page has it,
@@ -4157,11 +4236,12 @@ Everything is in [src/app/daily/](src/app/daily/); the files are small and each 
   the silhouette otherwise,
   as the list's tiles do it.
   The reveal has no picture of its own: it draws the day's bird's card (below), which is painted by the same choice (`cardArtUrl` in `asset-packs.ts`).
-  **The puzzle sends a historical plate to nobody who has not chosen the plates** (see "The historical plates"):
+  **The puzzle itself sends a historical plate to nobody who has not chosen the plates** (see "The historical plates"):
   with nothing chosen,
   or another pack,
-  no plate's file is asked for and not `plates.json`,
+  its rows and its reveal ask for no plate's file and not for `plates.json`,
   on a day whose bird has a plate too.
+  The bird's page that a row or the reveal's card opens is a bird's page like any other, and shows the bird's plate with its credit to every visitor (see "A bird's page").
   With the plates chosen the reveal's card is painted with the bird's plate and prints the beak's direction under it,
   as a tile of the list does,
   without the plate's credit:
@@ -4204,7 +4284,8 @@ Everything is in [src/app/daily/](src/app/daily/); the files are small and each 
   - **What the page links to does what it does on the list.**
     A ruling's link to another card is followed, as above.
     The species links and a ruling's source open a tab of their own.
-    For a visitor who chose the historical plates the credit's button opens the list of credits over the card; a step of the history closes that list by Material's own doing and the card by the puzzle's.
+    On the page of a bird that has a historical plate the credit's button opens the list of credits over the card;
+    a step of the history closes that list by Material's own doing and the card by the puzzle's.
   - **The button takes no room.**
     `.open` in `daily-row.component.scss` is the picture's column and the row's padding around it, by negative margins, so every box of a row is where it was before there was a button.
     On a phone it is 52px wide and as high as the row.
@@ -4391,9 +4472,15 @@ a search that finds nothing,
 the filter panel with its switches off and on,
 the list of expansions with one switched off,
 a bonus card,
-a bird's page,
+a bird's page with the credit under its plate,
 and the line about another beak on the page of a bird that has one.
-Nothing else is held by it: not the rules question page, and not what the historical plates add to a visit (their note, the list of credits, the credit under a plate).
+Nothing else is held by it:
+not the rules question page,
+not the note of the historical plates' pack,
+which a visitor who chooses the plates is shown,
+and not the list of plate credits,
+which the page of every bird that has a plate opens.
+The credit under the plate of the bird's page it opens is text of that page for every visitor, and is held with it.
 The bird side of a bird's page is held to the same line by its own spec, `e2e/bird-side.spec.ts`, with every box behind a small "i" opened.
 `e2e/contrast.ts` is the measure: for every text, its colour and each ground under it, at the strength the elements above give them.
 The strength is where the faint text came from.
@@ -5228,6 +5315,25 @@ The links to eBird and Wikipedia under an opened card are not drawn unless a car
 `assets/data/species/<language>.json`,
 is fetched on first use,
 and they lead to other sites).
+**Every visitor's worker keeps the plate of a bird's page as the page is read** (see "A bird's page"):
+the file of credits and the file of boxes once a page with a plate has asked for them,
+and a plate's picture once its place has come into view.
+So without a connection the page of a bird that has a plate is one of three pages.
+Where the worker has neither file, the two requests fail at once, the place is given up before the page is shown, and the page is the page of a bird without a plate.
+Where it has the files and the bird's picture, the page is what it is with a connection.
+Where it has the files and not the picture,
+which for a visitor who chose nothing is every bird with a plate whose page was not read down to the plate,
+the plate's frame stands empty over the plate's whole credit:
+the worker answers the picture with 504 (a screen that is given the larger picture asks for that first, gives it up and asks for the card's),
+the `<img>` stays in the frame without a picture,
+and nothing is drawn in its place.
+On a phone 390px wide that is an empty frame of 358 by 545px for the Alpine Swift, and at 1280px one of 270 by 411px.
+It is left as it is,
+as a place of the "Fan art" part whose picture did not arrive keeps its credit;
+whether the place should be given up then is for the site's owner to rule,
+and giving it up would move the page in sight from 1200px,
+as a file of credits that fails late does.
+Until 8 December 2026 only a visitor who had chosen the plates could meet these pages; now every visitor can.
 `/card/<id>` opens as it does with a connection: the worker answers the address from its `index.html`.
 So does `/birdle`, and the puzzle is played to its end: its code is one of the scripts the worker fetches by itself.
 The picture of a bird beside a guess is an `<img>`, which hides itself when it does not arrive (`pictureLost` in the row).
@@ -5562,6 +5668,7 @@ Robbie's hand-drawn birds in `assets/cards/birds-robbie/` and the historical pla
 `src/assets/data/extra-assets.json` indexes which ids a pack actually covers,
 and `getBirdSilhouette()` falls back to the silhouette when a pack lacks the id.
 Robbie's drawing of a bird is also on that bird's page, in its "Fan art" part, whatever is chosen here (see "The Fan art part of a bird's page").
+So is the bird's historical plate, where the site has one, with its credit under it (see "The historical plates").
 A third pack, `src/assets/cards/birds-diffusion/`, is AI-made and only a local build has it (next section); its index is `src/ai-pack/pictures.json`.
 Regenerate both indexes with `scripts/images/index-extra-assets.sh` after adding art;
 it rebuilds every pack listed in its `PACKS` from the `.webp` files,
@@ -5680,11 +5787,9 @@ which no list names and only that page asks for ("The larger picture" below).
 423 are files of Wikimedia Commons and 86 are leaves of books at the Internet Archive ("A plate from a book at the Internet Archive" below).
 The scans of 35 of them are under a licence that asks for credit, which their credits name ("A licence that asks for credit" below).
 Another 22 plates have a record and are held back ("A plate can be held back" below).
-Chosen,
-a bird that has a plate is painted with it in the list and on its card,
-and the bird's page shows the plate whole with its credit under it;
-every other card keeps its silhouette and its page has no plate.
-With the silhouettes or another pack chosen, nothing of the pack is requested and no page has a plate.
+Chosen, a bird that has a plate is painted with it in the list and on its card, and every other card keeps its silhouette.
+**The page of a bird that has a plate shows the plate whole with its credit under it to every visitor, whatever is chosen**, and the page of a card without one has no plate.
+With the silhouettes or another pack chosen the list and the cards ask for nothing of the pack, and the page of a bird that has a plate asks for the credits, the boxes and that plate's picture.
 While the pack was being built it had a switch of its own in the filter panel.
 That is gone, and the panel is the one the site had before the plates.
 The credits' service and the credits list are in [src/app/plates/](src/app/plates/),
@@ -5700,18 +5805,35 @@ tooling in [scripts/plates/](scripts/plates/README.md).
   the cookie logic and the link previews (pinned to the silhouettes in `card-previews.mjs`) already allow for it,
   `asset-packs.spec.ts`,
   `search.component.spec.ts` and the first test of `e2e/plates.spec.ts` are the ones that would need to say so.
-- **The page's plate follows the same choice.**
-  The page of a card was built to show a plate to every visitor, whatever pictures they had chosen for the cards.
-  With the pack's data that would have put a plate on the page of every card that has one (357 then) for everyone and fetched the credits file on the first of them,
-  while the pack is hidden and off by default everywhere else.
-  So `PagePlates.plateOf()` asks `pageShowsPlate(assetPack)` (in `asset-packs.ts`): a plate on the page for a visitor who has chosen the plates, and for nobody else.
-  The other way,
-  a plate on every card's page whatever the choice,
-  is that one function answering `true`;
-  the pack's note,
-  the first tests of `e2e/plates.spec.ts` and `e2e/card-page.spec.ts` and the specs of `PagePlates` would then need to say so.
-  The link previews would not: their renderer sets the silhouettes and fails only when the card it copies into a picture is drawn with an art pack, which the page's plate is not.
-  (While the renderer refused every request for an art pack, `build-pages` stopped at the first card with a plate; with the renderer as it is now this was not tried.)
+- **The page's plate does not follow the choice.**
+  The page of a card shows the card's plate to every visitor, whatever pictures they have chosen for the cards.
+  `PagePlates.plateOf()` reads no choice, and it is the one place that decides who is shown a plate on a page.
+  Until 8 December 2026 it asked `pageShowsPlate(assetPack)` (in `asset-packs.ts`, gone since), and only a visitor who had chosen the plates was shown one.
+  The choice goes on painting the cards:
+  the list's,
+  the page's own card and the daily puzzle's rows and reveal are painted with a plate for a visitor who has chosen the plates and for nobody else (`showsPlate`, `cardArtUrl`),
+  and none of them asks for anything of the pack otherwise.
+  So a visitor who chose nothing is sent,
+  by the first page of a visit that has a plate,
+  the file of credits and the file of boxes,
+  and by each such page the plate's picture when the plate's place comes into view.
+  The page of a card without a plate asks for nothing.
+  The pack is still an option of the hidden "Bird display" list and off by default there.
+  The link previews did not change: their renderer sets the silhouettes and fails only when the card it copies into a picture is drawn with an art pack, which the page's plate is not.
+  `e2e/display-and-plate.spec.ts` holds the page for the visitors who have not chosen the plates.
+  **What it costs a visitor who chose nothing** was measured on 8 Dec 2026,
+  on local builds from before the change and after it,
+  at a server that answers as Pages does (gzip, `max-age=600`),
+  on a first visit that opens the Demoiselle Crane's page by its address with the cookie question unanswered.
+  At 1280×800 the page asks for three files more than it did,
+  47.7 kB over the wire (the credits 16.4 kB, the boxes 3.8 kB, the plate's picture 27.5 kB),
+  and the next bird's page for one file more,
+  its plate's picture.
+  At 390×844 the page asks for two files more when it opens,
+  20.1 kB (the credits and the boxes),
+  and for the plate's picture only when the plate's place comes into view,
+  which on that screen is the larger picture (79 kB for this bird).
+  The scripts of the first load are about 50 bytes smaller, gzipped.
 - **The pack's note.**
   For the plates,
   `AssetPackDialogComponent` says what the pictures are,
@@ -5853,6 +5975,15 @@ tooling in [scripts/plates/](scripts/plates/README.md).
   beside the eggs (`.beak.printed`; both icons, struck through, for a bird that faces neither way),
   in the grid and on the card of the bird's page,
   and the credit under the page's plate says so in words.
+  **That sentence of the credit was written for a visitor who has chosen the plates, and the page's plate is shown to every visitor.**
+  The card of a visitor who has not chosen them shows no plate, so it has the beak icon a card on its page always had, under the eggs, and that icon is drawn for a beak that faces left, right or both.
+  On the pages of 21 birds that have a plate the card then draws no beak icon (counted on 8 Dec 2026: the birds with a plate whose beak faces neither way),
+  and the credit's "The beak icon shows the printed direction." speaks of an icon that is not there;
+  the direction is under the fold "The card in words".
+  The Great Crested Grebe's page is not one of them: its mark, `LL`, counts as facing left and only left (`LeftBeakDirections`), and its card draws the icon that faces left.
+  It was a twenty-second until that icon's function, `getBeakDirectionIcon()`, gave what `beakDirectionIcons()` gives everywhere else: it read a table of its own, which had no `LL`.
+  The sentence is a row of the translators' sheets and was left as it is: what it should say is for the site's owner to rule.
+  `e2e/display-and-plate.spec.ts` holds what the page does meanwhile.
   It is not under the eggs,
   where the beak icon of a card on its page goes when it shows no plate:
   a bird with five or six eggs fills that column,

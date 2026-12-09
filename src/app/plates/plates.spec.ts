@@ -11,8 +11,8 @@ import { IconizePipe } from '../iconize.pipe'
 import { RulingSourcePipe } from '../ruling-source.pipe'
 import { SafePipe } from '../safe.pipe'
 import { initialState } from '../store/app.reducer'
-import { AppState, BirdCard } from '../store/app.interfaces'
-import { DEFAULT_ASSET_PACK, PLATES, SILHOUETTES, pageShowsPlate } from '../store/asset-packs'
+import { AppState, BirdCard, isBirdCard } from '../store/app.interfaces'
+import { DEFAULT_ASSET_PACK, PLATES, SILHOUETTES } from '../store/asset-packs'
 import { TranslatePipe } from '../translate.pipe'
 import { WORDS } from '../words.directive'
 import { PagePlateComponent } from '../page-plate/page-plate.component'
@@ -460,31 +460,29 @@ describe('historical plates', () => {
       return TestBed.inject(PagePlates).plateOf(id).subscribe(plate => seen.push(plate && { picture: plate.picture, credit: plate.credit }))
     }
 
-    it('answers none, and asks the server for nothing, while the plates are not the chosen pictures', () => {
-      configure(SILHOUETTES)
-      watch(robin.id)
-
-      http.expectNone(MANIFEST)
-      http.expectNone(BOXES)
-      expect(seen).toEqual([null])
-    })
-
-    // American Robin has a hand-drawn card too, so with that pack chosen it shows a picture that is not a plate.
-    it('answers none while another pack is chosen, or one this build does not have', () => {
-      for (const pack of ['robbie', 'no such pack']) {
+    // A card's page shows the card's plate to every visitor. What is chosen as "Bird display" says
+    // how the cards are painted; the plate stands on the page beside the card, with its credit.
+    // American Robin has a hand-drawn card too, so with that pack chosen its card shows a picture
+    // that is not a plate, and its page the plate all the same.
+    it('answers with the plate and asks for its credit, whatever pictures are chosen for the cards', () => {
+      for (const pack of [DEFAULT_ASSET_PACK, SILHOUETTES, 'robbie', PLATES, 'no such pack', undefined]) {
         TestBed.resetTestingModule()
         configure(pack)
         watch(robin.id)
+        expect(seen).withContext(String(pack)).toEqual([{ picture: picture(robin.id), credit: null }])
 
-        http.expectNone(MANIFEST)
-        expect(seen).withContext(pack).toEqual([null])
+        http.expectOne(BOXES).flush(BoxesFile)
+        http.expectOne(MANIFEST).flush(PlatesFile)
+        expect(seen).withContext(String(pack)).toEqual([
+          { picture: picture(robin.id), credit: null }, { picture: picture(robin.id), credit: credits[robin.id] },
+        ])
       }
     })
 
     // First the plate's place, at once, so that the page is laid out with it from its first frame;
     // then the plate with its credit.
     it('answers with the plate\'s place at once and with its credit when the file is here, which is fetched once', () => {
-      configure(PLATES)
+      configure(DEFAULT_ASSET_PACK)
       watch(robin.id)
       expect(seen).toEqual([{ picture: picture(robin.id), credit: null }])
       http.expectOne(BOXES).flush(BoxesFile)
@@ -498,29 +496,34 @@ describe('historical plates', () => {
       expect(seen[seen.length - 1]).toEqual({ picture: picture(owl), credit: credits[owl] })
     })
 
-    it('answers none for a card that keeps its silhouette, and fetches nothing for it', () => {
-      configure(PLATES)
-      watch(booby.id)
+    it('answers none for a card the pack has no plate for, and fetches nothing for it, whatever is chosen', () => {
+      for (const pack of [DEFAULT_ASSET_PACK, 'robbie', PLATES]) {
+        TestBed.resetTestingModule()
+        configure(pack)
+        watch(booby.id)
 
-      http.expectNone(MANIFEST)
-      expect(seen).toEqual([null])
+        http.expectNone(MANIFEST)
+        http.expectNone(BOXES)
+        expect(seen).withContext(pack).toEqual([null])
+      }
     })
 
-    it('follows the choice', () => {
-      configure(SILHOUETTES)
+    // The page that is open while the visitor changes "Bird display" keeps the plate it has.
+    it('says nothing new, and asks for nothing again, when the choice changes under an open page', () => {
+      configure(DEFAULT_ASSET_PACK)
       watch(robin.id)
-      store.setState(state(PLATES))
       http.expectOne(BOXES).flush(BoxesFile)
       http.expectOne(MANIFEST).flush(PlatesFile)
-      store.setState(state(SILHOUETTES))
+      for (const pack of [PLATES, 'robbie', SILHOUETTES])
+        store.setState(state(pack))
 
-      expect(seen).toEqual([
-        null, { picture: picture(robin.id), credit: null }, { picture: picture(robin.id), credit: credits[robin.id] }, null,
-      ])
+      expect(seen).toEqual([{ picture: picture(robin.id), credit: null }, { picture: picture(robin.id), credit: credits[robin.id] }])
+      http.expectNone(MANIFEST)
+      http.expectNone(BOXES)
     })
 
     it('answers none when the file cannot be fetched, and asks again the next time', () => {
-      configure(PLATES)
+      configure(DEFAULT_ASSET_PACK)
       watch(robin.id)
       http.expectOne(BOXES).flush(BoxesFile)
       http.expectOne(MANIFEST).flush(null, { status: 504, statusText: 'Gateway Timeout' })
@@ -532,11 +535,16 @@ describe('historical plates', () => {
       expect(seen[seen.length - 1].credit).toEqual(credits[robin.id])
     })
 
-    // `pageShowsPlate` is the one place that decides who is shown a plate on a card's page.
-    it('shows a plate on a card\'s page to a visitor who chose the plates, and to nobody else', () => {
-      expect(pageShowsPlate(PLATES)).toBe(true)
-      for (const pack of [SILHOUETTES, DEFAULT_ASSET_PACK, 'robbie', 'no such pack', undefined])
-        expect(pageShowsPlate(pack)).withContext(String(pack)).toBe(false)
+    // `PagePlates.plateOf()` is the one place that decides who is shown a plate on a card's page, and
+    // it cannot go by what a visitor chose: the service is made here where there is no store to ask.
+    it('decides without the visitor\'s choice: it answers where there is no store to read one from', () => {
+      TestBed.configureTestingModule({ providers: [provideHttpClient(), provideHttpClientTesting()] })
+      http = TestBed.inject(HttpTestingController)
+      watch(robin.id)
+      http.expectOne(BOXES).flush(BoxesFile)
+      http.expectOne(MANIFEST).flush(PlatesFile)
+
+      expect(seen).toEqual([{ picture: picture(robin.id), credit: null }, { picture: picture(robin.id), credit: credits[robin.id] }])
     })
   })
 
@@ -1700,6 +1708,42 @@ describe('historical plates', () => {
 
       expect(beak(el)).toEqual(['beak_pointing_right'])
       expect(el.querySelector('.beak').classList).not.toContain('printed')
+    })
+
+    // The card data marks one card `LL`, which counts as facing left and only left. The icon of a
+    // page's card came from a table of its own that had no line for that mark, so this card's page
+    // drew none.
+    it('draws the beak icon of a card with two birds facing left on its page while the plates are off', () => {
+      const grebe = card('Great Crested Grebe')
+      expect(grebe['Beak direction']).toBe('LL')
+      const { el } = render(BirdCardComponent, grebe, SILHOUETTES, { showBeakDirection: true })
+
+      expect(beak(el)).toEqual(['beak_pointing_left'])
+      expect(el.querySelector('.beak').classList).not.toContain('printed')
+    })
+
+    // Every bird card, drawn as its page draws it for a visitor who has not chosen the plates. The
+    // icons are written out mark by mark and not taken from the function that draws them, so a mark
+    // the data gains later fails here until somebody has said what its card draws.
+    it('draws on a card\'s page the beak icon of every bird\'s mark, and none for a bird that faces neither way', () => {
+      const ICONS: Record<string, string[]> = {
+        L: ['beak_pointing_left'],
+        LL: ['beak_pointing_left'],
+        LR: ['beak_pointing_left', 'beak_pointing_right'],
+        N: [],
+        R: ['beak_pointing_right'],
+      }
+      const birds = initialState.birdCards.filter(isBirdCard)
+      const { el, fixture } = render(BirdCardComponent, birds[0], SILHOUETTES, { showBeakDirection: true })
+      const drawnWrongly = birds.filter(bird => {
+        fixture.componentRef.setInput('card', bird)
+        fixture.detectChanges()
+        return JSON.stringify(beak(el)) !== JSON.stringify(ICONS[bird['Beak direction']])
+      })
+
+      expect(drawnWrongly.map(bird => `${bird['Common name']} (${bird['Beak direction']})`)).toEqual([])
+      // Every line of the table was tried on a card: the data has a bird of each mark.
+      expect([...new Set(birds.map(bird => bird['Beak direction'] as string))].sort()).toEqual(Object.keys(ICONS))
     })
 
     it('gives a hummingbird card the printed direction too, which it otherwise never shows', () => {

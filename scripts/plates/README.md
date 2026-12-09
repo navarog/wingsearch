@@ -1,8 +1,8 @@
 # scripts/plates/ — the historical plates
 
-"Historical plates", the last option of the site's "Bird display" select, shows a plate from an
-old bird book on every bird that has one, and on the bird's page the plate whole with its credit
-under it. This folder is where the pack's record is kept and
+"Historical plates", the last option of the site's "Bird display" select, paints every bird that
+has one with a plate from an old bird book. The page of such a bird shows the plate whole with its
+credit under it to every visitor, whatever is chosen there. This folder is where the pack's record is kept and
 where it is decided whether a plate may be shown. Like everything in `scripts/`, nothing here runs
 in a build; `test/plates.test.mjs` runs the import in CI, to hold the pack to its rule.
 
@@ -1278,7 +1278,7 @@ edited: an edited picture has another box.
 
 | | |
 |---|---|
-| `src/assets/data/plate-boxes.json` | for every plate, by card id, the box around the pixels of its picture that are not fully transparent: left, top, width and height, in pixels of the picture. A pixel that is almost transparent counts: the edge of a cut is soft. The site fetches the file with the credits, for a visitor who has chosen the plates |
+| `src/assets/data/plate-boxes.json` | for every plate, by card id, the box around the pixels of its picture that are not fully transparent: left, top, width and height, in pixels of the picture. A pixel that is almost transparent counts: the edge of a cut is soft. The site fetches the file with the credits, for the first page of a visit that has a plate |
 | `src/app/page-plate/plate-frames.json` | for every plate, in the order of the card ids, the height of its frame as one character: the character's code is the height in eightieths of the frame's width, from 40 (`(`, twice as wide as tall) to 122 (`z`, the last step under the picture's own shape). It is in the site's bundle, because the page has to draw the frame at its height before any file has arrived |
 
 The height is the lowest step at which the bird, as wide as the frame less a margin of 5% of the
