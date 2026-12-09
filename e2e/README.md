@@ -374,6 +374,56 @@ turns that one where it was turned,
 and lays the one over the other.
 The site sets Jost no heavier than regular, so a letter that is wrong only in the heavy weights (Jost's С with the bar of Э is) would show in no picture of a page.
 
+[marks-over-letters.spec.ts](marks-over-letters.spec.ts) is about where the mark of a letter is drawn.
+A reader of the Kea's page saw "Maōri" where the text says "Māori".
+Jost comes in several files, and the file of the plain Latin letters has no long vowel (ā ē ī ō ū).
+While the bar was in that file's `unicode-range`, a browser drew such a letter with the file's plain letter and the file's bar.
+Jost's files do not place a mark over a letter, so the bar stood after its letter: over the next letter inside a word, and over the space or the full stop after a word's end.
+Only a long vowel that was the whole of its text was drawn right.
+Everything the tests go over is read from the build when the tests are listed ([mark-place.ts](mark-place.ts)):
+every letter with a mark that a data file holds,
+the text families the stylesheet cuts into files by `unicode-range`,
+and of the weights the build's stylesheets name those that a family's files have.
+For each family and style one test draws every letter on a canvas of the list's page,
+in each weight,
+between two of its own plain letters and alone,
+and beside each the same text with the letter's plain form.
+The ink that only the first has is the mark's.
+The mark is beside its letter when more than half of that ink stands in the columns after the letter's own place,
+where the next letter is,
+and over it otherwise;
+in italics the columns lean as the stem of an l does.
+When the test was written a mark that was drawn after its letter had 84% of its ink there at the least, and a mark that its designer set over a narrow letter 24% at the most.
+Each text is drawn with two different fonts of the device behind the family, so the test knows what the family does not draw.
+A letter whose plain letter the family lacks (a Greek one, in Jost) is the page's next family's and is not judged;
+one that a font of the device draws both in a word and alone is not judged either,
+and both kinds are named in the test's annotations;
+one that the family draws alone and not in a word,
+or the other way round,
+fails.
+A letter whose mark gives no ink fails as unreadable.
+What the measure cannot see is said in the file:
+the mark's height and its shape,
+a mark that is off its letter's middle with less than half of its ink after the letter,
+a mark that stands before its letter,
+and what a page does to its text that a canvas does not.
+So three more tests read a page's own text, on both screens.
+Each takes two pictures of the place,
+one as it is and one with the letter's plain form put into the page's text node,
+and reads the mark from where the two differ:
+in the line of the Kea's page that the fault was reported on,
+in a text in another language with the same mark (of the build's languages the one whose appendix entries hold the most letters with that mark, and its first card that has one),
+and in a text that a page sets in italics,
+the appendix entry in a bonus card's dialog (again the language whose bonus cards' entries hold the most such letters, and its first bonus card that has one).
+In italics a letter leans out of its box and its mark with it, and the page's measure does not take the lean out as the canvas does.
+In that entry the bar of a right letter stood 0.08 em right of its box's middle when the test was written, with all of its ink over the box, and the bar of a wrong one had all of its ink after it.
+The test fails, and says so, when the entry is no longer set in italics.
+The browser must also say that it drew each of the three texts with no font of the device.
+One kind of letter is still drawn wrong, and the tests hold it to that: a letter and a mark that Unicode has no single character for, which is how some Ukrainian names are printed with their stress.
+No file can hold such a letter whole.
+Open Sans and Pangolin place the mark, and Jost draws it after its letter, as it drew the bar.
+The test expects that of Jost and fails on the day such a letter is drawn right, so that the expectation goes with the mend.
+
 [icons.spec.ts](icons.spec.ts) is about the icon font, which holds only the icons the site uses (`src/assets/fonts/material-icons.list`).
 A name the font does not have is drawn as its letters,
 so for every name in that list the browser must report one glyph,
@@ -401,6 +451,25 @@ Second,
 after a single visit to a card's page in Polish,
 every font file the page loaded must be in the worker's cache,
 the ones outside that group included (`src/app/offline-files.ts` hands them over).
+Third, a letter whose file the worker does not have.
+The group is the fonts of the first screen and not every file of a family: Jost's long vowels (ā ē ī ō ū) are in its `latin-ext` file, which a page asks for when a text of its holds one.
+The test finds its text in the build:
+the first card with a ruling of its own that holds a letter with a mark which a file of Jost is for,
+by the `unicode-range` of the stylesheet's rules,
+and none of the files of the group.
+The worker is registered as in the first test, the test waits until its store holds everything it fetches by itself, the connection is cut, and the card's page is opened by its address.
+The browser must then say that it drew the text with as many glyphs as the same text with the letter's plain form in its place:
+a letter in two parts,
+a plain letter and its mark,
+is how a mark came to stand after its letter ([marks-over-letters.spec.ts](marks-over-letters.spec.ts), above),
+and the build from before that was mended fails here.
+It must also say that a font of the device drew some of the text, and the page must have asked for a font file in vain, which may be no file of the group.
+Those two are known and left as they are: the letter is whole and in another face than the letters beside it.
+The test's message says what to turn round on the day the group names the file.
+The pixels are not read here, because a letter from a font of the device is of another width than its plain form and the line then moves by a part of a pixel.
+One failed request is allowed by its address:
+to say which fonts drew a text the browser's inspector reads the page's own document once more from the browser's cache,
+and a document that the worker served is not there.
 
 Then the pictures, and here the page is loaded without a connection.
 After one visit to the list the connection is cut and the page loaded again:
