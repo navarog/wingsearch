@@ -7,12 +7,12 @@ import { Directive, ElementRef, Input, AfterViewInit, NgZone, OnChanges, OnDestr
  * Not nothing, because the English bonus cards are drawn with it: where a card is full, its column
  * squeezes the box of the condition, the lines run on into the gap under the box and, on three
  * cards, 2.4 to 3.5 px past it at every size a card is drawn in (on the smallest tile that is a
- * fifth of a line). They read clean. The first card that does not, in any language, is 16 px past
- * it. A text that ends further down than this is not fitted to this: it is fitted to end above the
- * next text. And it is the reach of a squeezed box alone, which is what those cards have: a text
- * whose box is held at a greatest height (a card's explanation) has to end above the next text.
- * It was read beside a next text of its own size: beside one that the column has made smaller,
- * a text has to end above it as well.
+ * fifth of a line). They read clean. The first card that does not, in any language, is over 10 px
+ * past it (two thirds of a line, on a phone's tile). A text that ends further down than this is
+ * not fitted to this: it is fitted to end above the next text. And it is the reach of a squeezed
+ * box alone, which is what those cards have: a text whose box is held at a greatest height (a
+ * card's explanation) has to end above the next text. It was read beside a next text of its own
+ * size: beside one that the column has made smaller, a text has to end above it as well.
  */
 export const REACH = { px: 4, ofALine: 0.3 }
 
