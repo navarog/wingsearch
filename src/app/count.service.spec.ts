@@ -944,7 +944,8 @@ describe('CountService', () => {
       count.ended('gave')
 
       expect(said().slice(2)).toEqual([
-        told('birdle-hint'), told('birdle-try-1-unsuccessful'), told('birdle-try-2-unsuccessful'), told('birdle-share'), told('birdle-gave-up'),
+        told('birdle-hint'), told('birdle-try-1-unsuccessful'), told('birdle-try-2-unsuccessful'), told('birdle-share'),
+        told('birdle-gave-up'),
       ])
     })
 
@@ -1310,7 +1311,7 @@ describe('what the pages say about the count', () => {
     expect(said(false, true)).toEqual([])
   })
 
-  it('is the sentence about visits, the sentence about Birdle and the sentence about the controls where visits are counted, each through the translation', () => {
+  it('is the sentences about visits, about Birdle and about the controls where visits are counted, each through the translation', () => {
     expect(texts(true, false)).toEqual([`<${COUNT_WORDS.visits}>`, `<${puzzleLine}>`, `<${COUNT_WORDS.controls}>`])
   })
 

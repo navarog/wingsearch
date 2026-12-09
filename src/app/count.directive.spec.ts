@@ -18,14 +18,19 @@ const WORD = 'zzyzxq'
 @Component({
   standalone: false,
   template: `
-    <button id="plain" type="button" appCount="filter-reset" (click)="clicks = clicks + 1">Reset ${WORD}</button>
-    <span id="span" role="button" tabindex="0" appCount="filter-nest" (keydown.enter)="press($event)">${WORD}</span>
-    <a id="link" href="https://example.invalid/${WORD}" title="${WORD}" appCount="link-source" (click)="$event.preventDefault()">${WORD}</a>
+    <button id="plain" type="button" appCount="filter-reset" (click)="clicks = clicks + 1">Reset {{word}}</button>
+    <span id="span" role="button" tabindex="0" appCount="filter-nest" (keydown.enter)="press($event)">{{word}}</span>
+    <a id="link" [href]="'https://example.invalid/' + word" [title]="word" appCount="link-source"
+      (click)="$event.preventDefault()">{{word}}</a>
     <input id="field" appCount="search-typed" [(ngModel)]="typed">
-    <details><summary id="fold" appCount="card-words-fold">${WORD}</summary><p>inside</p></details>
-    <div id="stops" (click)="$event.stopPropagation()"><span id="inner" appCount="filter-habitats" (click)="$event.stopPropagation()">3</span></div>
+    <details><summary id="fold" appCount="card-words-fold">{{word}}</summary><p>inside</p></details>
+    <div id="stops" (click)="$event.stopPropagation()">
+      <span id="inner" appCount="filter-habitats" (click)="$event.stopPropagation()">3</span>
+    </div>
     <mat-expansion-panel>
-      <mat-expansion-panel-header appCount="filters-opened"><input id="in-header" (click)="$event.stopPropagation()"></mat-expansion-panel-header>
+      <mat-expansion-panel-header appCount="filters-opened">
+        <input id="in-header" (click)="$event.stopPropagation()">
+      </mat-expansion-panel-header>
       <span id="in-panel" appCount="filter-power">in the panel</span>
     </mat-expansion-panel>
     <mat-form-field>
@@ -54,6 +59,8 @@ const WORD = 'zzyzxq'
   `,
 })
 class ControlsComponent {
+  /** A made-up word in the words and the attributes of the controls: nothing of it may be handed to the count. */
+  word = WORD
   clicks = 0
   typed = ''
   language = 'en'
@@ -196,7 +203,7 @@ describe('CountDirective', () => {
     expect(handed()).toEqual([['filters-opened']])
   })
 
-  it('counts nothing for a click on a field inside the header that keeps its clicks, and a control in the panel by its own name', async () => {
+  it('counts nothing for a click on a field in the header that keeps its clicks, and a control in the panel by its own name', async () => {
     element('#in-header').click()
     await settle()
     expect(fixture.componentInstance.panel.expanded).toBeFalse()
@@ -328,7 +335,10 @@ describe('CountDirective, with the service', () => {
       declarations: [NamedComponent],
       providers: [
         { provide: COUNT_WINDOW, useValue: window },
-        { provide: COUNT_ADDRESSES, useValue: { visits: 'https://visits.count.invalid/count', views: 'https://views.count.invalid/count' } },
+        {
+          provide: COUNT_ADDRESSES,
+          useValue: { visits: 'https://visits.count.invalid/count', views: 'https://views.count.invalid/count' },
+        },
       ],
     })
     const fixture = TestBed.createComponent(NamedComponent)
