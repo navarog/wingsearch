@@ -129,13 +129,22 @@ const OPTIONAL_MARK = /(?=\p{M})[\p{Script=Inherited}\p{Script=Hebrew}\p{Script=
 const FORMAT = /\p{Cf}/gu
 const GAP = /[^\p{L}\p{M}\p{N}_]+/gu
 const GREEK = /[\u0370-\u03ff\u1f00-\u1fff]+/g
+// A text of nothing but the plain Latin letters, the digits and the signs of a keyboard has no accent to
+// lose and no other form: its reading is its small letters with a space for every run of anything else.
+// Nearly every English text is such a one, and so is nearly every query typed on the English site.
+const PLAIN = /^[\t\n\r -~]*$/
+const PLAIN_GAP = /[^a-z0-9_]+/g
 
-export const searchWords = (value: string): string =>
-    removeDiacritics(String(value || '').toLowerCase().normalize('NFKC'))
+export const searchWords = (value: string): string => {
+    const small = String(value || '').toLowerCase()
+    if (PLAIN.test(small))
+        return small.replace(PLAIN_GAP, ' ')
+    return removeDiacritics(small.normalize('NFKC'))
         .replace(GREEK, greek => greek.normalize('NFD').replace(/\u03c2/g, '\u03c3'))
         .replace(OPTIONAL_MARK, '')
         .replace(FORMAT, '')
         .replace(GAP, ' ')
+}
 
 // The scripts that are written without spaces between words. A sentence in one of them is one run of
 // letters, and the index of a text has only the start and the end of a word (`reverse`). So a text's

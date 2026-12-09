@@ -1753,6 +1753,15 @@ The table has the pair `о̄` (U+043E U+0304) now, which is how one card's Frenc
   and was then not found as the start of the next pair either:
   three characters that 57 Japanese texts have found 50 of them.
   A name is indexed whole, in every script.
+- **A text of plain letters takes a short way.**
+  A text of nothing but the plain Latin letters,
+  the digits and the signs of a keyboard has no accent to lose and no other form,
+  so `searchWords` does not send it through the table of accents:
+  its reading is its small letters with a space for every run of anything else.
+  That is 2385 of the 2442 searched fields of the English cards.
+  Reading the names and the power text of every English bird once took 3.0 ms that way,
+  against 25.9 ms the long way and 24.7 ms as the index read them before it knew other scripts (Node, on a busy machine).
+  `cards-search.spec.ts` holds the two ways to one reading.
 - **Not done.**
   `œ` is a letter and is not `oe`, so `oeuf` does not find `œuf`.
   Hiragana and katakana are not read as each other, and neither are the forms of the Arabic alef.

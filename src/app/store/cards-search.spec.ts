@@ -1,7 +1,7 @@
 import { appReducer, initialState } from './app.reducer'
 import * as appActions from './app.actions'
 import { AppState, SearchQuery } from './app.interfaces'
-import { birdCardsSearch, removeDiacritics } from './cards-search'
+import { birdCardsSearch, removeDiacritics, searchWords } from './cards-search'
 import Controls from './cards-search.controls.json'
 import DaJson from '../../assets/data/i18n/da.json'
 import DeJson from '../../assets/data/i18n/de.json'
@@ -431,6 +431,25 @@ describe('the text search in every script', () => {
 
                 expect(shown(state).filter(isRuling).map(ruling => ruling.id as unknown as string)).toEqual(rulings)
             }))
+
+        it('reads a text of plain letters the short way as the long way reads it', () => {
+            // A text of nothing but plain letters, digits and signs is not sent through the table of
+            // accents. One letter with an accent after it sends it there, and what is read before that
+            // letter has to be what the short way read.
+            const fields = ['Common name', 'Scientific name', 'Power text', 'Bonus card', 'Condition', 'VP']
+            const cards = [...initialState.birdCards, ...initialState.bonusCards] as unknown as { [field: string]: unknown }[]
+            const texts = cards.flatMap(card => fields.map(field => card[field]))
+                .filter((text): text is string => typeof text === 'string')
+                .concat(['', ' ', 'Don\'t [card]_x  9', 'A\tB\nC', '3/4 & more!', '--'])
+            const plain = texts.filter(text => /^[\t\n\r -~]*$/.test(text))
+
+            expect(plain.length).toBeGreaterThan(2000)
+            plain.forEach(text =>
+                expect(searchWords(`${text} \u00e9`)).withContext(text).toBe(`${searchWords(text)} e`.replace(/ +/g, ' ')))
+            expect(searchWords('Don\'t [card]_x  9')).toBe('don t card _x 9')
+            // The sign for kelvin is no plain letter, and its small letter is one.
+            expect(searchWords('\u212a')).toBe('k')
+        })
     })
 
     describe('in every other language of the site', () => {
