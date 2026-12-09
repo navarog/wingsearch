@@ -1,0 +1,50 @@
+{
+ "bird": "Melanerpes formicivorus",
+ "fills": [
+  {
+   "area": "US-TX"
+  },
+  {
+   "area": "US-NM"
+  },
+  {
+   "area": "US-AZ"
+  },
+  {
+   "area": "MEX"
+  },
+  {
+   "area": "US-CA"
+  },
+  {
+   "area": "US-OR"
+  },
+  {
+   "area": "MX-BCN"
+  },
+  {
+   "area": "BLZ"
+  },
+  {
+   "area": "GTM"
+  },
+  {
+   "area": "HND"
+  },
+  {
+   "area": "SLV"
+  },
+  {
+   "area": "NIC"
+  },
+  {
+   "area": "CRI"
+  },
+  {
+   "area": "PAN"
+  },
+  {
+   "area": "COL"
+  }
+ ]
+}

@@ -6920,6 +6920,63 @@
     },
     "\u00b0": {
       "Translated": null
+    },
+    "Sightings": {
+      "Translated": null
+    },
+    "Range (books)": {
+      "Translated": null
+    },
+    "Previous map": {
+      "Translated": null
+    },
+    "Next map": {
+      "Translated": null
+    },
+    "Map": {
+      "Translated": null
+    },
+    "Map shown: {view}": {
+      "Translated": null
+    },
+    "Recorded sightings since 2000": {
+      "Translated": null
+    },
+    "This map shows where the bird has been reported since 2000. It is not a range map: empty land can simply mean that nobody reported a sighting there.": {
+      "Translated": null
+    },
+    "The darker a hexagon, the more records it holds.": {
+      "Translated": null
+    },
+    "Records in a hexagon": {
+      "Translated": null
+    },
+    "1 to 9": {
+      "Translated": null
+    },
+    "10 to 99": {
+      "Translated": null
+    },
+    "100 to 999": {
+      "Translated": null
+    },
+    "1,000 to 9,999": {
+      "Translated": null
+    },
+    "10,000 or more": {
+      "Translated": null
+    },
+    "A hexagon is drawn when one place in it has reports from at least two different years, or when it touches a hexagon that is drawn. So a single report far from all others does not show.": {
+      "Translated": null
+    },
+    "This site uses the counts for no commercial purpose.": {
+      "Translated": null
+    },
+    "Counted by half-degree square.": {
+      "Translated": null
+    },
+    "Coast: Natural Earth, public domain.": {
+      "Translated": null
     }
   },
   "parameters": {
