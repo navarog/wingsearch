@@ -11,12 +11,20 @@ import { Directive, ElementRef, Input, AfterViewInit, NgZone, OnChanges, OnDestr
  * it. A text that ends further down than this is not fitted to this: it is fitted to end above the
  * next text. And it is the reach of a squeezed box alone, which is what those cards have: a text
  * whose box is held at a greatest height (a card's explanation) has to end above the next text.
+ * It was read beside a next text of its own size: beside one that the column has made smaller,
+ * a text has to end above it as well.
  */
 export const REACH = { px: 4, ofALine: 0.3 }
 
 // Half a pixel of slack: two heights from the same layout agree exactly when the text fills its
 // box, and an overflow below a pixel cannot be seen.
 const SLACK = 0.5
+
+/** What a pass knows of its texts' reaches: how far each may reach, and the size the text under it had when that was read. */
+interface Reaches {
+  of: Map<FitTextDirective, number>
+  beside: Map<FitTextDirective, number>
+}
 
 /**
  * The texts that stand in one column and are fitted together (the texts of a bonus card).
@@ -31,7 +39,8 @@ const SLACK = 0.5
  *  3. otherwise the texts that say `givesWay` are fitted again, the last to give way first, each
  *     with every text that gives way before it held at its least size. A text is made smaller only
  *     as far as that helps the column, and never under its least size. A text that reached too far
- *     in step 2 then has to end above the next text; one that did not may go on reaching as it did.
+ *     in step 2 then has to end above the next text; one that did not may go on reaching as it did,
+ *     for as long as the text under it has the size it had then.
  *
  * The pass starts from the stylesheet's sizes every time, so what it ends at depends on the texts and
  * the column's size and not on what an earlier pass left behind.
@@ -84,13 +93,18 @@ class FitColumn {
       member.fit()
     }
     const yielding = members.filter(member => member.givesWay > 0)
-    const reaches = new Map(yielding.map(member => [member, member.reach()]))
+    // How far each text may reach into the next, and the size each has from its own fit: a reach
+    // was read beside a next text of that size, and is none beside one the column has made smaller.
+    const reaches: Reaches = {
+      of: new Map(yielding.map(member => [member, member.reach()])),
+      beside: new Map(yielding.map(member => [member, member.kept().size])),
+    }
     if (!yielding.length || this.short(members, yielding, reaches) <= SLACK) {
       return
     }
     yielding.forEach((member, i) => {
-      if (this.past(member, yielding[i + 1]) > reaches.get(member) + SLACK) {
-        reaches.set(member, 0)
+      if (this.past(member, yielding[i + 1]) > reaches.of.get(member) + SLACK) {
+        reaches.of.set(member, 0)
       }
     })
     const turns = [...new Set(yielding.map(member => member.givesWay))].sort((a, b) => b - a)
@@ -141,11 +155,16 @@ class FitColumn {
    * text whose lines end further below the top of the next text than it may (`reaches`), and the
    * column's last text ending below the column.
    */
-  private short(members: FitTextDirective[], yielding: FitTextDirective[], reaches: Map<FitTextDirective, number>): number {
+  private short(members: FitTextDirective[], yielding: FitTextDirective[], reaches: Reaches): number {
     const last = members[members.length - 1].el.getBoundingClientRect()
     let short = Math.max(0, last.bottom - this.el.getBoundingClientRect().bottom)
     yielding.forEach((member, i) => {
-      short += Math.max(0, this.past(member, yielding[i + 1]) - reaches.get(member))
+      const next = yielding[i + 1]
+      const past = this.past(member, next)
+      if (past > 0) {
+        const smaller = next.kept().size < reaches.beside.get(next) - 0.01
+        short += Math.max(0, past - (smaller ? 0 : reaches.of.get(member)))
+      }
     })
     return short
   }

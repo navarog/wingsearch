@@ -150,6 +150,20 @@ describe('FitTextDirective', () => {
       expect(sizes()).toEqual({ condition: '16px', scoring: '', note: '', share: '' })
     })
 
+    it('give a condition no reach beside a scoring line that the column has made smaller', async () => {
+      // The condition that was left alone, with 9 scoring lines. Its box is at its least height, 42 px,
+      // and its lines end 4 px under the top of the scoring line, which is its reach. But the column is
+      // 15 px too full and the share ends under it: the scoring line gives way for that, to 14 px, which
+      // leaves the share 9 px (a size of 8 px; its 4 px of margin may leave the column). Beside a scoring
+      // line that is no longer the size it was the condition has to end above it: at 15 px its lines end
+      // 6 px under its box, 2 px above the scoring line, and at 16 px they would end 1 px under its top.
+      host.condition.set(3)
+      host.conditionSize.set(17)
+      host.scoring.set(9)
+      await settle()
+      expect(sizes()).toEqual({ condition: '15px', scoring: '14px', note: '', share: '8px' })
+    })
+
     it('take three tenths of a line for the reach where the text is small', async () => {
       // 5 lines of 11 px are 55 px over the same box of 43 px: 4 px under the top of the scoring line,
       // which a line of 18 px may be and a line of 11 px may not (3.3 px). At 9 px it ends above it.
