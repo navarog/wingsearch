@@ -50,7 +50,11 @@
       <span appSentence="Using {link|data} made by {name}" [fill]="{ name: 'TawnyFrogmouth' }">
         <ng-template appPart="link" let-words><a appAnalyticsEvent="BGG data" href="https://boardgamegeek.com/filepage/193164/wingspan-bird-card-spreadsheet" target="_blank"
     rel="noopener noreferrer">{{words}}</a></ng-template>
-      </span><br><br>
+      </span><br>
+      <!-- What the painted birds on the cards are, for a visitor who chose no display and so was told
+      nothing by a pack's note, and the way to who drew each: the list of every plate's credit. -->
+      <span class="pictures"><span appWords="The painted birds are plates from old bird books, not the game's art." after=" "></span><button
+        type="button" class="plate-credits" (click)="showPlateCredits()" appWords="Plate credits"></button></span><br><br>
     <span appWords="Uses the following fonts:"></span>
     <br><span appSentence="{font} by {name}," [fill]="{ name: 'Nils Cordes' }">
       <ng-template appPart="font"><a appAnalyticsEvent="Cardenio Modern page" href="http://nilscordes.com/?page_id=564&lang=en" target="_blank" rel="noopener noreferrer">Cardenio Modern</a></ng-template>

@@ -2353,9 +2353,6 @@
     "Rulings on the page of {card}": {
       "Translated": null
     },
-    "You just selected a hidden asset pack! \ud83e\udd5a": {
-      "Translated": null
-    },
     "This fan art is drawn by Robbie with the help from {name} \ud83d\udc4f": {
       "Translated": null
     },
@@ -2783,6 +2780,9 @@
       "Translated": null
     },
     "Counted without cookies: a guess's number and result, how a game ended. No bird, nothing typed.": {
+      "Translated": null
+    },
+    "The painted birds are plates from old bird books, not the game's art.": {
       "Translated": null
     }
   },

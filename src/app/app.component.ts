@@ -11,6 +11,7 @@ import { CookiesService } from './cookies.service'
 import { CountSentence, CountService, countLines, pageKind } from './count.service'
 import { SHELL_WORDS, dailyTitle, isDailyUrl } from './daily/daily-route'
 import { HOME_TITLE } from './display/display.component'
+import { openPlateCredits } from './plates/plate-credits-dialog.component'
 import { DEFAULT_LANGUAGE, languageCode } from './store/languages'
 import { TranslatePipe } from './translate.pipe'
 
@@ -125,6 +126,11 @@ export class AppComponent implements OnInit {
   openConsent() {
     this.displayConsent = true
     this.consentFloating = true
+  }
+
+  /** The footer's link under its line about the painted birds: the list of every plate's credit. */
+  showPlateCredits() {
+    openPlateCredits(this.dialog)
   }
 
   /** Whether anything is counted without cookies: the footer then has its line about it. */

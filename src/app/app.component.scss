@@ -47,13 +47,17 @@ footer {
         // are made alike in length: the sentence is a little longer than the width, and broken where
         // the width ends its last line was the one word "country." (a browser that does not know
         // `balance` still breaks it there).
-        .counted {
+        .counted,
+        .pictures {
             display: inline-block;
             max-width: 38em;
             text-wrap: balance;
         }
 
-        .cookie-settings {
+        // The line about the painted birds ends with the way to the list of their credits, a button
+        // that looks like the one that opens the cookie question.
+        .cookie-settings,
+        .plate-credits {
             padding: 0;
             border: none;
             background: none;

@@ -1,6 +1,7 @@
 import { Location } from '@angular/common'
 import { TestBed, ComponentFixture } from '@angular/core/testing'
 import { NO_ERRORS_SCHEMA } from '@angular/core'
+import { MatDialog } from '@angular/material/dialog'
 import { Title } from '@angular/platform-browser'
 import { Router } from '@angular/router'
 import { RouterTestingModule } from '@angular/router/testing'
@@ -11,6 +12,7 @@ import { AnalyticsService, ConsentChoice } from './analytics.service'
 import { MockStore, provideMockStore } from '@ngrx/store/testing'
 import { DAILY_TITLE, SHELL_WORDS, dailyTitle, isDailyUrl } from './daily/daily-route'
 import { HOME_TITLE } from './display/display.component'
+import { PlateCreditsDialogComponent } from './plates/plate-credits-dialog.component'
 import { TranslatePipe } from './translate.pipe'
 import { WORDS } from './words.directive'
 
@@ -144,6 +146,41 @@ describe('AppComponent', () => {
       expect(compiled.querySelector('app-consent').classList).toContain('floating')
       expect(compiled.querySelector('app-search app-consent')).toBeNull()
       expect(compiled.querySelector('app-search').classList).not.toContain('with-question')
+    })
+  })
+
+  // A visitor who chose no display is shown the historical plates and no note about them. The
+  // footer says what the painted birds are, and its button is the way to who drew each.
+  describe('the footer\'s line about the plates', () => {
+    const line = () => fixture.nativeElement.querySelector('footer .pictures') as HTMLElement
+
+    it('says what the painted birds are and that they are not the game\'s art, and ends with the way to their credits', () => {
+      fixture.detectChanges()
+
+      expect(line().textContent).toBe('The painted birds are plates from old bird books, not the game\'s art. Plate credits')
+      expect(line().querySelector('[lang], [dir]')).toBeNull()
+      expect(Array.from(line().querySelectorAll('button')).map(button => [button.type, button.className, button.textContent]))
+        .toEqual([['button', 'plate-credits', 'Plate credits']])
+    })
+
+    it('stands under who made the site and its data, before the fonts', () => {
+      fixture.detectChanges()
+      const text = fixture.nativeElement.querySelector('footer .text') as HTMLElement
+      const after = (node: Element, other: Element) => !!(node.compareDocumentPosition(other) & Node.DOCUMENT_POSITION_PRECEDING)
+
+      expect(after(line(), text.querySelector('[appSentence^="Using"]'))).toBe(true)
+      expect(after(text.querySelector('[appWords="Uses the following fonts:"]'), line())).toBe(true)
+    })
+
+    it('opens the list of plate credits when its button is pressed, and nothing before that', () => {
+      const open = spyOn(TestBed.inject(MatDialog), 'open')
+      fixture.detectChanges()
+      expect(open).not.toHaveBeenCalled()
+
+      line().querySelector('button').click()
+
+      expect(open).toHaveBeenCalledTimes(1)
+      expect(open.calls.mostRecent().args[0]).toBe(PlateCreditsDialogComponent)
     })
   })
 
@@ -433,6 +470,18 @@ describe('AppComponent, in another language', () => {
     fixture.detectChanges()
     return { fixture, router, wait: fixture.nativeElement.querySelector('.daily-wait') as HTMLElement }
   }
+
+  // The footer's line about the plates is a row no language has yet; "Plate credits" is an older one.
+  it('marks the footer\'s line about the plates as English where the language lacks it, and words its button', async () => {
+    const { fixture } = await failedPuzzle('de', { 'Plate credits': { Translated: 'Bildnachweise der Tafeln' } })
+    const line = fixture.nativeElement.querySelector('footer .pictures') as HTMLElement
+    const [sentence, button] = [line.querySelector('span'), line.querySelector('button')]
+
+    expect(sentence.textContent).toBe('The painted birds are plates from old bird books, not the game\'s art. ')
+    expect([sentence.getAttribute('lang'), sentence.getAttribute('dir')]).toEqual(['en', 'ltr'])
+    expect(button.textContent).toBe('Bildnachweise der Tafeln')
+    expect(button.hasAttribute('lang')).toBe(false)
+  })
 
   // The sentence was text and the button stood after it on a line of its own, which a browser draws
   // as a space. Now that the sentence is an element, the space is the element's own: without it
