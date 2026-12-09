@@ -1425,7 +1425,8 @@ in every text family the build serves in several files,
 in each style and weight the site asks for,
 between two of its plain letters and alone,
 read from the pixels of a canvas;
-the line of the Kea's page that read "Maōri" and a text in another language with the same mark,
+the line of the Kea's page that read "Maōri",
+a text in another language with the same mark and a text that a page sets in italics,
 read from the pixels of the page;
 and a letter and a mark that Unicode has no single character for,
 which Jost still draws with the mark after the letter and which is held to that),
@@ -1434,6 +1435,11 @@ and `e2e/offline-fonts.spec.ts` and `e2e/offline-pictures.spec.ts`,
 the two specs that let the service worker register,
 are about a visit without a connection:
 the worker fetches the fonts of the first screen and of a card's dialog by itself and after one visit has kept every font the page loaded;
+a letter whose file the worker did not fetch by itself,
+a long vowel in a ruling,
+is drawn whole all the same,
+by a font of the device,
+which is known and held to that;
 and after one visit the first screen,
 the open filter panel and a card opened from the list come back with every picture and no failed request,
 which they also do when the worker has only what it fetched by itself (then without the birds' own pictures, and with nothing broken in their place);
@@ -5578,7 +5584,8 @@ The cards' title fonts (Cardenio Modern, Amatic SC, Yellowtail) were always the 
   so the bar is drawn where its outline lies,
   which is after the pen,
   and after an `a` the pen is where the next letter begins.
-  So in every text set in Jost a long vowel inside a word had its bar over the next letter,
+  So in every text set in Jost a long vowel had its bar over what follows it,
+  the next letter inside a word and the space or the full stop after a word's end,
   in every weight,
   upright and in italics:
   the parts about the bird,
@@ -5587,7 +5594,7 @@ The cards' title fonts (Cardenio Modern, Amatic SC, Yellowtail) were always the 
   a plate's credit,
   the names in the daily puzzle's list of birds,
   and in Lithuanian the appendix entries and the bonus cards' texts with a `ū` in them.
-  A long vowel that stood alone was drawn right, by `latin-ext`.
+  Only a long vowel that was the whole of its text was drawn right, by `latin-ext`: a plain letter, a digit, a space or a full stop beside it brought the `latin` face.
   Open Sans draws such a letter in parts in the same way and places the bar by the anchors its files have.
   Pangolin's files have no anchors: they class the bar as a mark, its outline lies before the pen, and it is drawn over the letter it follows (measured, like the rest).
   The cards' names are set in Cardenio Modern, one file that has the letters whole.
@@ -5598,6 +5605,26 @@ The cards' title fonts (Cardenio Modern, Amatic SC, Yellowtail) were always the 
   a page whose text in Jost holds such a letter asks for `jost-latin-ext-wght-normal.woff2` (17 kB) where it did not before,
   which the Kea's page and the page of a plate whose credit has such a letter now do;
   the list and a card without such a letter ask for the same files as before.
+  **Without a connection such a letter is Jost's only where the worker has kept that file.**
+  The `first-screen-fonts` group does not name it (see "A returning visitor without a connection" below).
+  So a worker that has only what it fetched by itself answers the page's request for the file with an error,
+  and a font of the device draws the letter:
+  whole,
+  with its bar over it,
+  in another face than the letters beside it.
+  That is the visit after a new version of the site came in,
+  if it is without a connection,
+  on the texts the bundle holds:
+  a ruling that names the Tūī,
+  the native names,
+  the names in the daily puzzle's list of birds.
+  Before, Jost drew the letter there as it did with a connection, in parts, with the bar after it.
+  A worker that a visit with a connection has handed the file, because a page with such a letter was read (`src/app/offline-files.ts`), draws the letter in Jost.
+  `e2e/offline-fonts.spec.ts` holds the first of the two to what it is: the letter whole, from a font of the device, and the file asked for in vain.
+  Naming the file in the group would have every visitor's worker download 17 kB more,
+  and would change what that spec takes the group to be (the fonts of the first screen and of the first card, no more and no fewer);
+  that is the site owner's to decide,
+  and the test's message says what to turn round then.
   **What it does not mend**: a letter and a mark that Unicode has no single character for, which is how some Ukrainian names are printed with their stress (`а` and U+0301).
   No file can hold such a letter whole, so Jost draws the stress after its letter, as it drew the bar; Open Sans and Pangolin place it.
   That needs a file of Jost that places marks, which is a changed font.
@@ -5676,6 +5703,7 @@ The cards' title fonts (Cardenio Modern, Amatic SC, Yellowtail) were always the 
   A new visitor's browser already has the first seven in its cache when the worker installs, so those cost them nothing (measured: seven font files at the server, as without the group).
   The eighth is a download the worker adds to a first visit, so that a card opened without a connection has its notes in the site's face and not in the device's.
   `e2e/offline-fonts.spec.ts` fails if the first screen or the first card's dialog starts to load a font the group lacks, or the group names one they no longer load.
+  It also holds what a page shows of a letter whose file the group does not name: Jost's long vowels are such letters (see "What it costs" above).
   (2) Every other font (the other italics, the subsets another language uses) is in the lazy group,
   which keeps a file only once a request for it has passed through the worker,
   and a first visit loads its fonts before the worker exists.
