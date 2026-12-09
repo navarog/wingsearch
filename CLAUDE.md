@@ -3516,6 +3516,9 @@ and a visitor who does not read English had to open the filters to find the sele
   A language that is only partly there (`state: "listed"`, next section) is tagged "partly translated".
   At the panel's foot is the way to the dialog about helping with a language, which the `help_outline` mark beside the select used to open: the same dialog and the same analytics event.
   The rows are drawn only while the panel is open, so a closed picker adds no `lang` to a page.
+  The panel's search field is in the page while the panel is closed too, and the panel is written inside the search row's header.
+  So that header holds two `input` elements,
+  and a test that means the site's own search field names it by its form field (`mat-expansion-panel-header mat-form-field input`) or by its role and name (`searchBox` in `e2e/fixtures.ts`).
 - **It is a `popover`**, placed by the component in the window's coordinates (`place()`), so nothing of the row it stands in can cut it off.
   From 600px of window it hangs under the button, its far edge at the button's, 560px wide with two columns that read across and then down.
   It is no taller than the window has room under the button, and 600px at the most, so it scrolls by itself and not with the page.

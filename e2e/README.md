@@ -1590,6 +1590,7 @@ On the English site `tuck` lists the cards it listed before the search read thos
 in their order (the figures and the first eighteen tiles against `src/app/store/cards-search.controls.json`),
 and a Cyrillic word lists nothing.
 No result may be a guess of a name or a search read as a sentence.
+It names the search field by its form field, because the header it stands in also holds the search field of the language picker's panel.
 [sentence-search.spec.ts](sentence-search.spec.ts) types `cheap wetland birds that tuck cards` and checks the chips under the search box:
 that each is a button named `Filter understood: Wetland. Remove.`,
 at least 44px tall on the phone and in view under the box;
