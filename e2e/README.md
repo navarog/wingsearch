@@ -1750,6 +1750,10 @@ The page says which one it is shown in:
 German's after a switch and English's again,
 and on the English site no element says a language of its own.
 In German a text the language file has is unmarked and one it has not says `lang="en" dir="ltr"`.
+Of the cookie question that is each sentence about the count that the German file has no row for,
+and nothing else:
+the test reads the German file and the build's two count lines for which those are,
+so it does not change when a translator writes one.
 A link from before Japanese took the code `ja` (`?lang=jp`) opens in Japanese, and a cookie from before Danish took `da` (`language=dk`) shows Danish, each from the one file under today's code.
 In Turkish a card's page sets a Turkish name in Turkish capitals (the dotted `İ`) and an English name,
 which says it is English,
