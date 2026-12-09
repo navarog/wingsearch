@@ -6,8 +6,8 @@ import { fromOwnServer } from './own-server'
 import { device } from './analytics-stand-in'
 import { onPictures, paintedTexts } from './contrast'
 import {
-  BIRDLE, COUNTS, GOOGLE, HEADING, LINE, LINES, LINES_AS_BUILT, MORE, OLD_HEADING, PUZZLE, PUZZLE_ROW, QUESTION, SAYS, STATE, ends, guesses,
-  loads, opens, says,
+  BIRDLE, COUNTS, GOOGLE, HEADING, LINE, LINES, LINES_AS_BUILT, MORE, OLD_HEADING, PUZZLE, PUZZLE_ROW, QUESTION, SAYS, STATE, USED, ends,
+  guesses, loads, opens, says, uses,
 } from './count-lines'
 import {
   COUNTER, COUNTER_COOKIE, Counted, LIVE, LIVE_ORIGIN, NOTHING, SHIPPED_VIEWS, SHIPPED_VISITS, VIEWS, VISITS, counted, kept, leave,
@@ -15,8 +15,10 @@ import {
 
 // The count without cookies (src/app/count.service.ts): one request to GoatCounter when a page is
 // first seen, for every visitor, whatever they answered about Google Analytics, one more the first
-// time Birdle is in sight, and one for a guess and for the end of a game of Birdle (daily.spec.ts
-// plays the games). The site counts only under its published name, so every test here shows the
+// time Birdle is in sight, one for a guess and for the end of a game of Birdle (daily.spec.ts
+// plays the games), and one for a control the first time it is used after a page has loaded
+// (count-controls.spec.ts presses them all; the lists of this file leave their names out, see
+// count-stand-in.ts). The site counts only under its published name, so every test here shows the
 // build under that name, with the counter answered by a stand-in (count-stand-in.ts). Nothing
 // leaves the machine.
 //
@@ -250,6 +252,8 @@ test.describe('what is sent', () => {
 
     await settled(told)
     expect(told.plain()).toEqual([...soFar, puzzle, view('birdle'), view('list'), view('birdle')])
+    // The controls that were pressed on the way, each once though two tiles were pressed: to the visits address.
+    expect(told.controls()).toEqual(['card-opened-bird', 'rules-link', 'birdle-link'])
     // Every request is a POST of the same make, the views to the views address, and none carries a referrer or a cookie.
     for (const count of told.counts) {
       expect(count.method).toBe('POST')
@@ -403,8 +407,11 @@ test.describe(`the build as it is (${STATE})`, () => {
     await page.goBack()
     await expect(page.locator('app-daily-page h1')).toHaveText('Birdle')
 
+    // The tile, the link to the rules question page and the link to Birdle are controls: each is
+    // named when it is pressed, before the page it opens is counted.
     const everything = [
-      ...loads('list'), ...opens('card'), ...opens('rulings'), ...opens('list'), ...opens('birdle', true),
+      ...loads('list'), ...uses('card-opened-bird'), ...opens('card'), ...uses('rules-link'), ...opens('rulings'), ...opens('list'),
+      ...uses('birdle-link'), ...opens('birdle', true),
       ...guesses(1, solved), ...(solved ? [] : ends('gave-up')), ...opens('list'), ...opens('birdle'),
     ]
     // No more than four leave in a second, so the last of them follow a little later.
@@ -424,12 +431,15 @@ test.describe(`the build as it is (${STATE})`, () => {
       expect(decodeURIComponent(count.url)).not.toMatch(/osprey|pandion/i)
     }
     // With no views address nothing is sent to that address or to any but the visits address,
-    // and every event is one of a game of Birdle.
+    // and every event is a control's name or one of a game of Birdle.
     if (!COUNTS.views) {
       expect(told.counts.filter(count => count.to === SHIPPED_VIEWS)).toEqual([])
       expect(told.counts.filter(count => count.to !== LINES.visits)).toEqual([])
-      expect(told.counts.filter(count => count.fields.e).map(count => count.fields.p))
-        .toEqual(COUNTS.visits ? [`birdle-try-1-${solved ? 'successful' : 'unsuccessful'}`, ...(solved ? [] : ['birdle-gave-up'])] : [])
+      expect(told.arrived.map(url => new URL(url).searchParams).filter(fields => fields.get('e')).map(fields => fields.get('p')))
+        .toEqual(COUNTS.visits ? [
+          'card-opened-bird', 'rules-link', 'birdle-link',
+          `birdle-try-1-${solved ? 'successful' : 'unsuccessful'}`, ...(solved ? [] : ['birdle-gave-up']),
+        ] : [])
     }
     await leave(told)
   })
@@ -525,6 +535,9 @@ test.describe('where nothing is counted', () => {
     test(`under another name (${new URL(shownAt).host}): no request to the counter`, async ({ browser, baseURL }) => {
       const told = await counted(browser, baseURL, { shownAt, views: VIEWS })
       await open(told)
+      // The search field, the filter panel and a tile, which are controls the published site counts the use of.
+      await searchBox(told.page).fill('heron')
+      await openFilters(told.page)
       await tiles(told.page).first().click()
       await expect(told.page.getByRole('dialog')).toBeVisible()
       // Birdle and a guess there, too.
@@ -575,6 +588,9 @@ test.describe('where nothing is counted', () => {
       await told.page.goto(outer)
       const inner = told.page.frameLocator('iframe')
       await expect(inner.locator('.card-grid .card-tile').first()).toBeVisible()
+      // A control used inside the frame: a tile, which opens its card there.
+      await inner.locator('.card-grid .card-tile').first().click()
+      await expect(inner.getByRole('dialog')).toBeVisible()
       await settled(told)
       expect(told.counts, `counted from a frame of ${outer}`).toEqual([])
     }
@@ -595,8 +611,10 @@ test.describe('where nothing is counted', () => {
     await settled(told)
     expect(told.counts, 'counted while the page was hidden').toEqual([])
 
+    // The tile that was pressed while the page was hidden is not counted either, then or later.
     await told.page.evaluate(() => (window as never as { cometoFront(): void }).cometoFront())
     await expect.poll(told.plain).toEqual([visit, view('card')])
+    expect(told.controls()).toEqual([])
     // Hidden and seen again: nothing more.
     await told.page.evaluate(() => {
       document.dispatchEvent(new Event('visibilitychange'))
@@ -604,6 +622,9 @@ test.describe('where nothing is counted', () => {
     })
     await settled(told)
     expect(told.plain()).toEqual([visit, view('card')])
+    // A control that is used once the page has been seen is counted as on any page.
+    await told.page.getByRole('dialog').locator('details.fold > summary').click()
+    await expect.poll(told.controls).toEqual(['card-words-fold'])
     await leave(told)
   })
 })
@@ -656,7 +677,7 @@ test.describe('what is never sent', () => {
     await leave(told)
   })
 
-  test('nothing from use: a search, the filters, Back and Forward, the question and its answer', async ({ browser, baseURL }) => {
+  test('from use the names of the controls and nothing else: a search, the filters, Back and Forward, the question and its answer', async ({ browser, baseURL }) => {
     const told = await counted(browser, baseURL, { views: VIEWS })
     const { page } = told
     await open(told)
@@ -683,8 +704,11 @@ test.describe('what is never sent', () => {
     await expect.poll(() => told.hits.length).toBeGreaterThan(0)
     await settled(told)
 
-    expect(told.plain(), 'everything counted through all of that').toEqual([visit, view('list')])
-    for (const request of everything(told)) expect(request).not.toMatch(new RegExp(`${WORD}|heron|wetland|tuck`))
+    expect(told.plain(), 'everything counted through all of that, but for the names of the controls').toEqual([visit, view('list')])
+    // The search field, the panel and the row of power colours each said that they were used, once.
+    // A chip that was taken away, Back and Forward, the footer's button and the two answers said nothing.
+    expect(told.controls()).toEqual(['search-typed', 'filters-opened', 'filter-power'])
+    for (const request of everything(told)) expect(request).not.toMatch(new RegExp(`${WORD}|heron|wetland|tuck|brown|accept|decline|granted|denied`, 'i'))
     await leave(told)
   })
 
@@ -770,10 +794,12 @@ test.describe('a counter that fails', () => {
       await settled(told)
 
       expect(told.plain(), 'each request once').toEqual([visit, view('list'), view('card')])
+      // The tile and the search field are controls: a name each, once, and not asked again either.
+      expect(told.controls()).toEqual(['card-opened-bird', 'search-typed'])
       expect(told.errors).toEqual([])
       expect(rejections).toEqual([])
       const lines = told.consoleErrors
-      expect(lines.length, `console errors: ${lines.join(' | ')}`).toBe(says ? 3 : 0)
+      expect(lines.length, `console errors: ${lines.join(' | ')}`).toBe(says ? 5 : 0)
       for (const text of lines) expect(text).toMatch(says)
       await leave(told)
     })
@@ -935,13 +961,13 @@ test.describe('the words', () => {
       await leave(told)
     })
 
-  test('with a views address: the question and the footer say what else is counted, between the two sentences they always have', async ({ browser, baseURL }) => {
+  test('with a views address: the question and the footer say what else is counted, after the sentence about visits', async ({ browser, baseURL }) => {
     const told = await counted(browser, baseURL, { views: VIEWS })
     const { page } = told
     await open(told)
-    expect(await said(page)).toEqual({ heading: HEADING, line: `${LINE} ${MORE} ${PUZZLE}`, google: GOOGLE })
-    await expect(page.locator('footer .counted')).toHaveText(`${LINE} ${MORE} ${PUZZLE}`)
-    await expect(sentences(page, 'footer')).toHaveText([LINE, MORE, PUZZLE])
+    expect(await said(page)).toEqual({ heading: HEADING, line: `${LINE} ${MORE} ${PUZZLE} ${USED}`, google: GOOGLE })
+    await expect(page.locator('footer .counted')).toHaveText(`${LINE} ${MORE} ${PUZZLE} ${USED}`)
+    await expect(sentences(page, 'footer')).toHaveText([LINE, MORE, PUZZLE, USED])
     await page.goto('birdle')
     await expect(page.locator('app-daily-help dialog')).toBeVisible()
     await expect(page.locator('app-daily-help .counted')).toHaveText([BIRDLE, BIRDLE_GOOGLE])
@@ -966,7 +992,7 @@ test.describe('the words', () => {
         const used = translated && translated.includes('{name}') === row.includes('{name}') ? translated : row
         return { text: used.replace('{name}', 'Birdle'), lang: used === row ? 'en' : null }
       }
-      const line = [LINE, MORE, PUZZLE_ROW].map(shown)
+      const line = [LINE, MORE, PUZZLE_ROW, USED].map(shown)
       await page.goto(`./?lang=${language}`)
       await expect(question(page).locator('#consent-heading')).toHaveText(words(HEADING))
       for (const where of ['app-consent', 'footer'] as const) {

@@ -1,0 +1,544 @@
+import { BrowserContext, Page } from '@playwright/test'
+import {
+  ANATOMIST, AVOCET, HABITATS, KINDS, ROBIN, ROWS, SETS, SLIDERS, birdPage, birdPart, birdle, list, listens, panel, pickSets, slide, staysHere,
+} from './controls-walk'
+import { CONTROL_NAMES, COUNTER, Counted, VIEWS, VISITS, counted, kept, leave } from './count-stand-in'
+import { ZONE, guessBox } from './daily'
+import { test, expect, openFilters, searchBox, tiles } from './fixtures'
+import { serveMadeUp } from './made-up-sightings'
+
+// The controls a visitor uses, as the count without cookies is told of them (src/app/count.service.ts,
+// `CONTROL_NAMES`): one name for a control, sent to the address the visit goes to the first time the
+// control is used after a page has loaded, for every visitor, whatever they answered about Google
+// Analytics. A name says which control it was and nothing else.
+//
+// Every test shows the build under the site's published name, where alone anything is counted,
+// with the counter answered by a stand-in (count-stand-in.ts). Nothing leaves the machine. Every
+// test ends with `leave()`, which also fails on a name that was sent twice after one page load,
+// with a field beside it, or to another address than the visits address.
+//
+// What is held here: every name of the list is sent by its control and by no other, at both
+// sizes and for each of the three answers a visitor can have given; every button of a row says
+// the row's name; a control that is used again says nothing again; nothing a visitor types,
+// opens or picks is in any request; the page says nothing of a control by itself; and twenty
+// controls pressed in one moment leave four a second.
+
+const visit = `${VISITS} p=/`
+const WORD = 'zzyzxq'
+
+/** The names the walk of each screen is to send, in the order of first use. Together they are the list. */
+const PANEL = [
+  'search-typed', 'filters-opened', 'bonus-filter', 'filter-power', 'filter-food', 'filter-nest', 'filter-beak', 'filter-packs', 'filter-eggs',
+  'filter-points', 'filter-wingspan', 'filter-food-cost', 'filter-rulings', 'filter-card-kinds', 'filter-habitats', 'language-opened',
+  'filter-expansions', 'filter-reset',
+]
+// The list is loaded three times, once for each kind of card; the source of a ruling is pressed after the first and the third.
+const LIST = ['link-source', 'card-opened-bird', 'card-opened-hummingbird', 'card-opened-bonus', 'link-source', 'rules-link']
+const PAGE = (phone: boolean) => ['card-words-fold', 'link-species', ...(phone ? ['related-rulings-fold'] : []), 'link-source', 'ruling-note', 'fan-art-submit']
+const PART = ['bird-part-jump', 'bird-part-box', 'link-source', 'link-species']
+const BIRDLE = ['birdle-link', 'birdle-sheet', 'birdle-hint', 'birdle-share']
+/** The one name no walk sends: no bird of the build has the map of sightings yet, and the test of it makes its own. */
+const MAP = 'bird-map-switched'
+
+const WHO = [[undefined, 'has not answered'], ['denied', 'declined'], ['granted', 'accepted']] as const
+
+/** Everything that was counted is on its way or here: a name leaves when its control is used, or, where four have just left, within the seconds after. */
+const sent = (told: Counted, names: string[]) => expect.poll(told.controls, { timeout: 10_000 }).toEqual(names)
+
+/** The names that were sent since the last page load. */
+const sinceLoad = (told: Counted) => {
+  const all = told.arrived.map(address => new URL(address).searchParams.get('p'))
+  return all.slice(all.lastIndexOf('/') + 1).filter(name => CONTROL_NAMES.includes(name))
+}
+
+/** Every request to the counter is a POST without a body, a cookie or a referrer, and a control's name stands alone in it. */
+function expectOnlyNames(told: Counted) {
+  expect(told.counts.length, 'every request that arrived has been read').toBe(told.arrived.length)
+  for (const count of told.counts) {
+    expect(count.method).toBe('POST')
+    expect(count.body).toBeNull()
+    expect(Object.keys(count.headers)).not.toContain('cookie')
+    expect(Object.keys(count.headers)).not.toContain('referer')
+    if (!CONTROL_NAMES.includes(count.fields.p)) continue
+    expect(count.to, count.url).toBe(VISITS)
+    expect(count.fields, count.url).toEqual({ p: count.fields.p, e: 'true', b: '153' })
+    expect(count.fields.p, 'a name is small letters and hyphens').toMatch(/^[a-z]+(-[a-z]+)+$/)
+  }
+}
+
+test('the walks of this file send every name of the list between them, and the map\'s test the last', () => {
+  const walked = new Set([...PANEL, ...LIST, ...PAGE(true), ...PART, ...BIRDLE, MAP])
+  expect([...walked].sort()).toEqual([...CONTROL_NAMES].sort())
+  // The fold of the related rulings is a phone's: a wide page shows those rulings open.
+  expect([...CONTROL_NAMES].filter(name => !new Set([...PANEL, ...LIST, ...PAGE(false), ...PART, ...BIRDLE, MAP]).has(name))).toEqual(['related-rulings-fold'])
+})
+
+// One walk through every control of a screen, as a visitor with a pointer makes it, two buttons of
+// each row and most controls more than once. The count is told each control's name, once, in the
+// order of first use: the same for a visitor who has not answered the cookie question, one who
+// declined and one who accepted. With a views address set (the visitor who declined), nothing of
+// it goes there.
+for (const [consent, who] of WHO) {
+  const views = consent === 'denied' ? VIEWS : ''
+  const visitor = (browser: Parameters<typeof counted>[0], baseURL: string, more = {}) => counted(browser, baseURL, { consent, views, more })
+  /** The walk is over: the names that were to be sent were sent, and what else was counted is the visits and, with a views address, the views. */
+  async function walked(told: Counted, names: string[]) {
+    await sent(told, names)
+    await told.page.waitForTimeout(1500)
+    expect(told.controls()).toEqual(names)
+    expectOnlyNames(told)
+    for (const count of told.counts.filter(({ to }) => to !== VISITS)) expect(count.fields.p, count.url).toMatch(/^wingsearch-view-(list|card|rulings|birdle)$/)
+    expect((await kept(told)).cookies.filter(cookie => !cookie.startsWith('consent=')), 'cookies but the answer').toEqual([])
+    await leave(told)
+  }
+
+  test.describe(`a visitor who ${who}`, () => {
+    test('the search and the filter panel: each control\'s name, once', async ({ browser, baseURL }) => {
+      const told = await visitor(browser, baseURL)
+      const said = listens()
+      await panel(told.page, said)
+      expect(said.names).toEqual(PANEL)
+      await walked(told, PANEL)
+    })
+
+    test('the list: a tile of each kind of card, a ruling\'s source, the link to the rules question page', async ({ browser, baseURL }) => {
+      const told = await visitor(browser, baseURL)
+      await staysHere(told.context)
+      const said = listens()
+      await list(told.page, said)
+      expect(said.names).toEqual(LIST)
+      await walked(told, LIST)
+    })
+
+    test('a bird\'s page: its folds, the note beside a ruling and the links that leave the site', async ({ browser, baseURL, isMobile }) => {
+      const told = await visitor(browser, baseURL)
+      await staysHere(told.context)
+      const said = listens()
+      await birdPage(told.page, isMobile, said)
+      expect(said.names).toEqual(PAGE(isMobile))
+      await walked(told, PAGE(isMobile))
+    })
+
+    test('the part about the bird: a name of its row, a small "i", a source and the bird\'s pages elsewhere', async ({ browser, baseURL }) => {
+      const told = await visitor(browser, baseURL)
+      await staysHere(told.context)
+      const said = listens()
+      await birdPart(told.page, said)
+      expect(said.names).toEqual(PART)
+      await walked(told, PART)
+    })
+
+    test('Birdle: the link to it, its sheets, a hint and Share', async ({ browser, baseURL }) => {
+      const told = await visitor(browser, baseURL, ZONE)
+      const said = listens()
+      await birdle(told.page, said)
+      expect(said.names).toEqual(BIRDLE)
+      await walked(told, BIRDLE)
+    })
+  })
+}
+
+// A row of buttons has one name, and every button of the row says it. A name is sent once for a
+// page load, so each button is pressed after a load of its own: the first button of every row
+// after one load, the second of every row after the next, and so on down the longest row.
+test.describe('every button of a row says the row\'s name', () => {
+  const chip = (page: Page, alt: string) => page.locator('.stats-entry', { has: page.getByAltText(alt, { exact: true }) })
+  /** Presses button number `at` of every row that has one, and says which names that is. */
+  async function pressEach(page: Page, at: number): Promise<string[]> {
+    const names: string[] = []
+    for (const [name, , buttons] of ROWS) {
+      if (at >= buttons.length) continue
+      names.push(name)
+      await page.getByRole('button', { name: buttons[at][0], exact: true }).click()
+    }
+    for (const [name, , handles] of SLIDERS) {
+      if (at >= handles.length) continue
+      names.push(name)
+      await slide(page, handles[at], at === 0)
+    }
+    if (at < KINDS.length) {
+      names.push('filter-card-kinds')
+      await chip(page, KINDS[at][0]).click()
+    }
+    if (at < HABITATS.length) {
+      names.push('filter-habitats')
+      await chip(page, `${HABITATS[at]} birds`).click()
+    }
+    if (at < SETS.length) {
+      names.push('filter-expansions')
+      await pickSets(page, [SETS[at][0]])
+    }
+    return names
+  }
+  const longest = Math.max(...ROWS.map(([, , buttons]) => buttons.length), SETS.length)
+
+  for (const [from, to] of [[0, 2], [2, longest]])
+    test(`the buttons ${from + 1} to ${to} of the rows of the filter panel, the handles of the sliders, the count chips and the sets`, async ({ browser, baseURL }) => {
+      const told = await counted(browser, baseURL)
+      const { page } = told
+      for (let at = from; at < to; at++) {
+        await page.goto('./')
+        await expect(tiles(page)).toHaveCount(18)
+        await openFilters(page)
+        const names = await pressEach(page, at)
+        expect(names.length, `rows with a button number ${at + 1}`).toBeGreaterThan(0)
+        await expect.poll(() => sinceLoad(told), { message: `button number ${at + 1} of each row`, timeout: 10_000 }).toEqual(['filters-opened', ...names])
+      }
+      expectOnlyNames(told)
+      await leave(told)
+    })
+
+  // The links that leave the site by way of a source, one kind after each load: every one says `link-source`.
+  test('every kind of link to a source: a plate\'s scan and its licence, on the page and in the list of credits, and a player\'s name and licence', async ({ browser, baseURL }) => {
+    const told = await counted(browser, baseURL)
+    const { page, context } = told
+    await staysHere(context)
+    // A made-up picture of a player, with a name that links and a licence: the pack has none yet.
+    await context.route(/\/assets\/data\/community-art\.json$/, route => route.fulfill({ json: { about: 'made up for a test', pictures: { [ROBIN]: {
+      bird: 'American Robin', scientific: 'Made up', name: 'Jane Example', link: 'https://example.org/jane', licence: 'CC-BY-4.0',
+      date: '2026-12-01', issue: 12, changes: 'resized, WebP', sha256: '0'.repeat(64),
+    } } } }))
+    await context.route(/\/assets\/cards\/birds-community\/\d+\.webp$/, route => route.fulfill({ status: 404, body: '' }))
+    const sheet = page.getByRole('dialog')
+    const kinds: [string, number, (page: Page) => Promise<unknown>][] = [
+      ['the scan of a plate whose page names no holder', ROBIN, () => sheet.locator('app-page-plate figcaption .source a').click()],
+      ['a player\'s name', ROBIN, () => sheet.locator('app-fan-art figcaption .by a').last().click()],
+      ['the licence of a player\'s picture', ROBIN, () => sheet.locator('app-fan-art figcaption .terms a').click()],
+      ['the scan of a plate, in the list of credits', AVOCET, async () => {
+        await sheet.getByRole('button', { name: 'Plate credits' }).click()
+        await page.locator('app-plate-credits-dialog .source a').first().click()
+      }],
+      ['the licence of a plate\'s scan, in the list of credits', AVOCET, async () => {
+        await sheet.getByRole('button', { name: 'Plate credits' }).click()
+        await page.locator('app-plate-credits-dialog .licence a').first().click()
+      }],
+    ]
+    for (const [kind, card, press] of kinds) {
+      await page.goto(`./card/${card}`)
+      await expect(sheet.locator('.sheet')).toBeVisible()
+      await press(page)
+      await expect.poll(() => sinceLoad(told), { message: kind, timeout: 10_000 }).toEqual(['link-source'])
+    }
+    expectOnlyNames(told)
+    await leave(told)
+  })
+})
+
+// The map of recorded sightings shares a frame with the range map, and a visitor turns the frame
+// with its chips, its arrows or a finger. No bird of the build has such a map yet, so the page is
+// answered with a made-up one (made-up-sightings.ts).
+test('the two maps of a bird: a chip, an arrow or a finger that turns the frame says so, once, and the frame as the page draws it says nothing', async ({ browser, baseURL, isMobile }) => {
+  const told = await counted(browser, baseURL)
+  const { page, context } = told
+  await serveMadeUp(context)
+  const ACORN_WOODPECKER = 2
+  await page.goto(`./card/${ACORN_WOODPECKER}`)
+  const frame = page.locator('app-bird-side .map-frame')
+  await expect(frame.locator('.mf-chip').first()).toBeAttached()
+  await frame.scrollIntoViewIfNeeded()
+  await expect(frame.locator('svg.seenmap')).toBeVisible()
+  await page.waitForTimeout(1500)
+  // The page drew the frame with the sightings first, by itself: no name.
+  expect(told.controls()).toEqual([])
+
+  await frame.locator('.mf-chip', { hasText: 'Range (books)' }).click()
+  await sent(told, [MAP])
+  await frame.locator('.mf-chip', { hasText: 'Sightings' }).click()
+  if (isMobile) {
+    // A finger that goes sideways over the view.
+    const box = await frame.locator('svg.seenmap').boundingBox()
+    const [x, y] = [box.x + box.width / 2, box.y + box.height / 2]
+    const cdp = await context.newCDPSession(page)
+    await cdp.send('Input.dispatchTouchEvent', { type: 'touchStart', touchPoints: [{ x: x + 90, y }] })
+    for (let step = 1; step <= 8; step++) {
+      await cdp.send('Input.dispatchTouchEvent', { type: 'touchMove', touchPoints: [{ x: x + 90 - 180 * step / 8, y }] })
+      await page.waitForTimeout(16)
+    }
+    await cdp.send('Input.dispatchTouchEvent', { type: 'touchEnd', touchPoints: [] })
+    await cdp.detach()
+  } else {
+    await frame.locator('.mf-arrow[aria-label="Next map"]').click()
+  }
+  await expect(frame.locator('.mf-chip[aria-pressed="true"]')).toHaveText('Range (books)')
+  await page.waitForTimeout(1500)
+  expect(told.controls()).toEqual([MAP])
+
+  // The same after a page load whose first turn is the arrow's or the finger's: covered above by the
+  // chip's. What a load starts anew is held by every walk of this file.
+  expectOnlyNames(told)
+  await leave(told)
+})
+
+test.describe('what is never in a name', () => {
+  test.skip(({ isMobile }) => isMobile, 'what is sent does not depend on the window: the desktop project')
+
+  /** Every request to the counter, whole: its address and every header. */
+  const everything = (told: Counted) => told.counts.map(count => decodeURIComponent(count.url) + ' ' + JSON.stringify(count.headers))
+
+  test('a made-up word typed into every field, a card opened, a ruling\'s link pressed, a language picked: none of it is in any request', async ({ browser, baseURL }) => {
+    const told = await counted(browser, baseURL, { views: VIEWS })
+    const { page } = told
+    await staysHere(told.context)
+    await page.goto('./')
+    await expect(tiles(page)).toHaveCount(18)
+
+    // The search field, and the field of the bonus cards.
+    await searchBox(page).pressSequentially(`${WORD} osprey`)
+    await expect(page).toHaveURL(new RegExp(`find=${WORD}`))
+    await searchBox(page).fill('osprey')
+    await openFilters(page)
+    const bonus = page.getByRole('combobox', { name: 'Search birds by applicable bonus cards' })
+    await bonus.click()
+    await bonus.pressSequentially(WORD)
+    await bonus.fill('anat')
+    await page.locator('mat-option.bonus-card-option').first().click()
+    await expect(page.locator('mat-chip-row')).toHaveText(/Anatomist/)
+    await page.getByRole('button', { name: 'Reset all filters', exact: true }).click()
+
+    // A language picked: German.
+    await page.getByRole('combobox', { name: 'Language' }).click()
+    await page.getByRole('option', { name: 'Deutsch' }).click()
+    await expect(page.locator('html')).toHaveAttribute('lang', 'de')
+
+    // A card opened from its tile, by its German name, and a link in a ruling to another card.
+    await searchBox(page).fill('Fischadler')
+    await expect(tiles(page)).toHaveCount(1)
+    await tiles(page).first().click()
+    const sheet = page.getByRole('dialog')
+    await expect(page).toHaveURL(/\/card\/182/)
+    const ruling = sheet.locator('.rulings [applink]').first()
+    await expect(ruling).toBeAttached()
+    const other = (await ruling.getAttribute('applink')).match(/\d+/)[0]
+    await ruling.click()
+    await expect(page).toHaveURL(new RegExp(`/card/${other}(\\?|$)`))
+    // A ruling's source, whose address names a thread and whose event for Google Analytics names the ruling.
+    const source = sheet.locator('.ruling .marks > a[target="_blank"]').first()
+    const thread = await source.getAttribute('href')
+    await source.click()
+
+    // The rules question page: a question typed, a result's source pressed.
+    await page.goto('./rulings')
+    const finder = page.getByRole('dialog', { name: 'Rules questions' })
+    await finder.getByRole('textbox', { name: 'Ask a rules question' }).pressSequentially(`${WORD} cowbird egg`)
+    await expect(finder.locator('.finder-results a.source').first()).toBeVisible()
+    await finder.locator('.finder-results a.source').first().click()
+    await expect(page).toHaveURL(new RegExp(`ask=${WORD}`))
+
+    // Birdle: a name typed into the guess box.
+    await page.goto('./birdle')
+    await page.locator('app-daily-help dialog').getByRole('button', { name: 'Start guessing' }).click()
+    await guessBox(page).pressSequentially(WORD)
+    await guessBox(page).fill('Osprey')
+    await page.locator('#daily-options li[role=option]').first().click()
+    await expect(page.locator('app-daily-row')).toHaveCount(1)
+    await page.waitForTimeout(1500)
+
+    // What was told of all that: which controls, and nothing else.
+    expect(told.controls()).toEqual([
+      'search-typed', 'filters-opened', 'bonus-filter', 'filter-reset', 'language-opened', 'card-opened-bird', 'link-source', 'link-source',
+    ])
+    expectOnlyNames(told)
+    // The controls of this test: the word was in the address, the card's number and the ruling's thread on the page.
+    expect(thread).toMatch(/^https:\/\/.+\d/)
+    for (const request of everything(told)) {
+      expect(request).not.toContain(WORD)
+      expect(request, 'a card\'s name').not.toMatch(/osprey|fischadler|pandion|anatomist|cowbird/i)
+      expect(request, 'a card\'s number or a ruling\'s id').not.toMatch(new RegExp(`[=/-](182|${other}|${ANATOMIST}|20\\d{6}[a-z]?)\\b`))
+      expect(request, 'the address of a ruling\'s source').not.toContain(new URL(thread).host)
+      expect(request, 'the language that was picked').not.toMatch(/\bde\b|deutsch|german/i)
+      expect(request).not.toContain('/wingsearch/')
+    }
+    // No name holds a digit, and the one digit of any request is the mark of an automated browser and the number of the guess.
+    for (const count of told.counts) expect(count.url.replace(/[?&]b=153$/, ''), count.url).toMatch(/^[^0-9]*(birdle-try-1-[a-z]+&e=true)?$/)
+    await leave(told)
+  })
+
+  // Only a visitor's own press on a control is counted. What the page does by itself is not: a
+  // search, filters and a language that an address brings, a card and a rules question opened by
+  // their address, the how-to-play sheet a newcomer is shown, Back and Forward, a note beside a
+  // ruling that shows under the mouse or with the keyboard's focus, and the page scrolled.
+  test('nothing for what the page does by itself, or for a control that is looked at and not pressed', async ({ browser, baseURL }) => {
+    const told = await counted(browser, baseURL)
+    const { page } = told
+    await page.goto('./?find=heron&power=brown&nest=bowl&eggs=2-4&habitat=wetland&kind=bird&expansion=base,european&rulings=on&lang=de')
+    await expect(searchBox(page)).toHaveValue('heron')
+    await expect(page.locator('html')).toHaveAttribute('lang', 'de')
+    await page.goto(`./card/${AVOCET}#range`)
+    const sheet = page.getByRole('dialog')
+    await expect(sheet.locator('.sheet')).toBeVisible()
+    // The note beside a ruling, under the mouse and with the focus: shown, and not pressed.
+    const mark = sheet.locator('app-ruling-note button.mark').first()
+    await mark.hover()
+    await expect(sheet.locator('app-ruling-note a.original').first()).toBeVisible()
+    await page.mouse.move(0, 0)
+    await mark.focus()
+    await page.keyboard.press('Tab')
+    // The page scrolled to its end, where the part about the bird asks for its pictures and its map.
+    await sheet.locator('.card-page').evaluate(scroller => scroller.scrollTo(0, scroller.scrollHeight))
+    await expect(page.locator('app-bird-side nav.sx-links')).toBeVisible()
+    await page.goto(`./rulings?ask=cowbird%20egg`)
+    await expect(page.getByRole('dialog', { name: 'Rules questions' }).locator('.finder-results .ruling').first()).toBeVisible()
+    await page.goBack()
+    await expect(sheet.locator('.sheet')).toBeVisible()
+    await page.goForward()
+    await page.goto('./birdle')
+    await expect(page.locator('app-daily-help dialog')).toBeVisible()
+    await page.keyboard.press('Escape')
+    await page.goto('./')
+    await page.mouse.wheel(0, 6000)
+    await expect.poll(() => tiles(page).count()).toBeGreaterThan(18)
+    await page.waitForTimeout(1500)
+
+    expect(told.controls()).toEqual([])
+    expect(told.plain().filter(count => count !== visit && count !== `${VISITS} p=/birdle`)).toEqual([])
+    await leave(told)
+  })
+
+  test('the keyboard is a press as the pointer is: Enter and Space on a control say its name, a key that presses nothing says none', async ({ browser, baseURL }) => {
+    const told = await counted(browser, baseURL)
+    const { page } = told
+    await page.goto('./')
+    await expect(tiles(page)).toHaveCount(18)
+    // Tab to the search field and on, an arrow key in it: nothing is used.
+    await searchBox(page).focus()
+    await page.keyboard.press('ArrowLeft')
+    await page.keyboard.press('Tab')
+    await page.waitForTimeout(300)
+    expect(told.controls()).toEqual([])
+
+    await page.locator('mat-expansion-panel-header').focus()
+    await page.keyboard.press('Enter')
+    await expect(page.locator('mat-expansion-panel-header')).toHaveAttribute('aria-expanded', 'true')
+    await page.getByRole('button', { name: 'fish', exact: true }).focus()
+    await page.keyboard.press('Space')
+    await page.getByRole('button', { name: 'bowl nest', exact: true }).focus()
+    await page.keyboard.press('Enter')
+    await page.getByRole('slider', { name: 'Most points', exact: true }).focus()
+    // Home on the lower handle moves nothing; an arrow on the upper one does.
+    await page.keyboard.press('ArrowLeft')
+    await page.locator('.list-links a.daily-link').focus()
+    await page.keyboard.press('Tab')
+    await tiles(page).first().locator('mat-card').focus()
+    await page.keyboard.press('Enter')
+    const sheet = page.getByRole('dialog')
+    await expect(sheet.locator('.sheet')).toBeVisible()
+    await sheet.locator('details.fold > summary').focus()
+    await page.keyboard.press('Enter')
+    await expect(sheet.locator('details.fold')).toHaveAttribute('open', '')
+
+    await sent(told, ['filters-opened', 'filter-food', 'filter-nest', 'filter-points', 'card-opened-bird', 'card-words-fold'])
+    expectOnlyNames(told)
+    await leave(told)
+  })
+})
+
+test.describe('a finger', () => {
+  test.skip(({ isMobile }) => !isMobile, 'a tap: the phone')
+
+  test('a tap on a control says its name as a click does, and a finger that scrolls the page says nothing', async ({ browser, baseURL }) => {
+    const told = await counted(browser, baseURL)
+    const { page } = told
+    await page.goto('./')
+    await expect(tiles(page)).toHaveCount(18)
+    // A finger dragged up the page: the list scrolls, and no tile under it is opened.
+    const cdp = await told.context.newCDPSession(page)
+    await cdp.send('Input.dispatchTouchEvent', { type: 'touchStart', touchPoints: [{ x: 195, y: 700 }] })
+    for (let step = 1; step <= 8; step++) {
+      await cdp.send('Input.dispatchTouchEvent', { type: 'touchMove', touchPoints: [{ x: 195, y: 700 - 50 * step }] })
+      await page.waitForTimeout(16)
+    }
+    await cdp.send('Input.dispatchTouchEvent', { type: 'touchEnd', touchPoints: [] })
+    await cdp.detach()
+    await page.waitForTimeout(500)
+    expect(told.controls()).toEqual([])
+    await expect(page.getByRole('dialog')).toHaveCount(0)
+
+    await page.evaluate(() => scrollTo(0, 0))
+    await page.locator('mat-expansion-panel-header').tap({ position: { x: 370, y: 70 } })
+    await expect(page.locator('mat-expansion-panel-header')).toHaveAttribute('aria-expanded', 'true')
+    await expect.poll(() => page.locator('.mat-expansion-panel-content-wrapper, .mat-expansion-panel-content')
+      .evaluateAll(all => all.reduce((count, one) => count + one.getAnimations().length, 0))).toBe(0)
+    await page.locator('.stats-entry', { has: page.getByAltText('wetland birds', { exact: true }) }).tap()
+    await page.getByRole('button', { name: 'seed', exact: true }).tap()
+    await page.getByRole('button', { name: 'seed', exact: true }).tap()
+    await page.locator('mat-expansion-panel-header').tap({ position: { x: 370, y: 70 } })
+    await tiles(page).first().tap()
+    await expect(page.getByRole('dialog').locator('.sheet')).toBeVisible()
+
+    await sent(told, ['filters-opened', 'filter-habitats', 'filter-food', 'card-opened-bird'])
+    expectOnlyNames(told)
+    await leave(told)
+  })
+})
+
+// The counter takes four requests a second from one browser and refuses the fifth. Twenty controls
+// pressed in one moment are twenty names, each sent, four in any second.
+test('twenty controls pressed in one moment: every name is sent, in the order of the presses, and never more than four in a second', async ({ browser, baseURL, isMobile }) => {
+  test.skip(isMobile, 'what is sent does not depend on the window: the desktop project')
+  const told = await counted(browser, baseURL, { consent: 'denied' })
+  const { page } = told
+  // A page with a card of each kind on it, and the rulings among the cards.
+  await page.goto('./?find=hummingbird')
+  await expect(tiles(page).first()).toBeVisible()
+  for (const kind of ['bird', 'hummingbird', 'bonus']) await expect(page.locator(`.card-tile app-${kind}-card`).first()).toBeAttached()
+  await openFilters(page)
+  await page.getByRole('combobox', { name: 'Expansions' }).click()
+  await expect(page.getByRole('option', { name: 'Oceania expansion' })).toBeVisible()
+  await expect.poll(told.plain).toEqual([visit])
+  await sent(told, ['filters-opened'])
+  // The visit and the panel's name have left more than a second ago: the next four leave at once.
+  await page.waitForTimeout(1500)
+  const left: number[] = []
+  page.on('request', request => {
+    if (COUNTER.test(request.url())) left.push(Date.now())
+  })
+
+  const pressed = await page.evaluate(() => {
+    const names: string[] = []
+    const one = (selector: string) => document.querySelector<HTMLElement>(selector)
+    const named = (name: string) => one(`[role="button"][aria-label="${name}"]`)
+    const key = (handle: HTMLElement, code: number) => {
+      handle.dispatchEvent(new FocusEvent('focus'))
+      for (const type of ['keydown', 'keyup']) handle.dispatchEvent(new KeyboardEvent(type, { keyCode: code, bubbles: true } as KeyboardEventInit))
+    }
+    const press: [string, () => void][] = [
+      ['filter-power', () => named('pink power').click()],
+      ['filter-food', () => named('fish').click()],
+      ['filter-nest', () => named('bowl nest').click()],
+      ['filter-beak', () => named('beak pointing left').click()],
+      ['filter-packs', () => named('British Birds promo pack').click()],
+      ['filter-rulings', () => one('.rulings-toggle').click()],
+      ['filter-card-kinds', () => one('.stats-entry').click()],
+      ['filter-habitats', () => Array.from(document.querySelectorAll<HTMLElement>('.stats-entry')).pop().click()],
+      ['filter-eggs', () => key(one('[aria-label="Fewest eggs"]'), 39)],
+      ['filter-points', () => key(one('[aria-label="Fewest points"]'), 39)],
+      ['filter-wingspan', () => key(one('[aria-label="Smallest wingspan"]'), 39)],
+      ['filter-food-cost', () => key(one('[aria-label="Lowest food cost"]'), 39)],
+      ['filter-expansions', () => Array.from(document.querySelectorAll<HTMLElement>('mat-option.expansion-option')).pop().click()],
+      ['search-typed', () => one('mat-expansion-panel-header input').dispatchEvent(new InputEvent('input', { bubbles: true }))],
+      ['language-opened', () => one('.language-select .mat-mdc-select-trigger').click()],
+      ['filter-reset', () => one('button[aria-label="Reset all filters"]').click()],
+      ['rules-link', () => one('.list-links a.finder-link').click()],
+      ['card-opened-bird', () => one('.card-tile mat-card:has(app-bird-card)').click()],
+      ['card-opened-hummingbird', () => one('.card-tile mat-card:has(app-hummingbird-card)').click()],
+      ['card-opened-bonus', () => one('.card-tile mat-card:has(app-bonus-card)').click()],
+    ]
+    const began = performance.now()
+    for (const [name, go] of press) {
+      go()
+      names.push(name)
+    }
+    return { names, took: performance.now() - began }
+  })
+  expect(pressed.names.length).toBe(20)
+  expect(pressed.took, 'the twenty presses were made within a second').toBeLessThan(1000)
+
+  await expect.poll(told.controls, { timeout: 15_000 }).toEqual(['filters-opened', ...pressed.names])
+  expect(left.length, 'requests to the counter after the presses').toBe(20)
+  for (let first = 0; first + 4 < left.length; first++)
+    expect(left[first + 4] - left[first], `between the request ${first} and the fourth after it`).toBeGreaterThanOrEqual(1000)
+  // All of them within the five seconds the last may wait.
+  expect(left[left.length - 1] - left[0]).toBeLessThan(6000)
+  expectOnlyNames(told)
+  await leave(told)
+})

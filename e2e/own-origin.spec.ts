@@ -1,7 +1,7 @@
 import { Page } from '@playwright/test'
 import { LIVE, LIVE_ORIGIN, counted, leave } from './count-stand-in'
 import { test, expect, tiles, openFilters } from './fixtures'
-import { COUNTER_ORIGINS, QUESTION, loads } from './count-lines'
+import { COUNTER_ORIGINS, QUESTION, loads, uses } from './count-lines'
 
 // The site serves its own fonts (src/_fonts.scss). Jost, Open Sans, Pangolin and Material Icons
 // used to come from Google's font host, so every visit told Google the visitor's address before
@@ -120,8 +120,9 @@ test('a first visit asks no other host for anything while the cookie banner wait
   expect(requests.length).toBeGreaterThan(40)
   expect(requests.filter(url => /\.(woff2|otf)$/.test(url)).length).toBeGreaterThanOrEqual(FAMILIES.length)
   expect(hosts.sort(), 'every host asked before the banner was answered').toEqual([LIVE_ORIGIN, ...COUNTER_ORIGINS].sort())
-  // Of the counter, what this build counts of each of the two pages that were loaded, and nothing else. Of Google, nothing.
-  const counts = [...loads('list'), ...loads('card')].sort()
+  // Of the counter, what this build counts of each of the two pages that were loaded and of the
+  // filter panel that was opened on the first, and nothing else. Of Google, nothing.
+  const counts = [...loads('list'), ...uses('filters-opened'), ...loads('card')].sort()
   expect(requests.filter(url => !url.startsWith(LIVE)).sort(), 'every request that left the site').toEqual(counts)
   expect(told.counts.map(({ method, url }) => `${method} ${url}`).sort()).toEqual(counts.map(url => `POST ${url}`))
   expect(told.google).toEqual([])

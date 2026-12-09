@@ -54,28 +54,28 @@ export class CountDirective implements OnInit, OnDestroy {
 
   private heard: Subscription | null = null
   private listening: string | null = null
-  private readonly used = () => this.count.used(this.appCount)
+  private readonly tell = () => this.count.used(this.appCount)
 
   ngOnInit(): void {
     if (this.header)
-      this.heard = this.header.panel.opened.subscribe(this.used)
+      this.heard = this.header.panel.opened.subscribe(this.tell)
     else if (this.select)
-      this.heard = this.select.openedChange.subscribe(open => open && this.used())
+      this.heard = this.select.openedChange.subscribe(open => open && this.tell())
     else if (this.option)
-      this.heard = this.option.onSelectionChange.subscribe(change => change.isUserInput && this.used())
+      this.heard = this.option.onSelectionChange.subscribe(change => change.isUserInput && this.tell())
     else if (this.choices)
-      this.heard = this.choices.optionSelected.subscribe(this.used)
+      this.heard = this.choices.optionSelected.subscribe(this.tell)
     else if (this.slider)
-      this.heard = this.slider.userChange.subscribe(this.used)
+      this.heard = this.slider.userChange.subscribe(this.tell)
     else {
       this.listening = /^(INPUT|TEXTAREA)$/.test(this.host.tagName) ? 'input' : 'click'
-      this.zone.runOutsideAngular(() => this.host.addEventListener(this.listening, this.used))
+      this.zone.runOutsideAngular(() => this.host.addEventListener(this.listening, this.tell))
     }
   }
 
   ngOnDestroy(): void {
     this.heard?.unsubscribe()
     if (this.listening)
-      this.host.removeEventListener(this.listening, this.used)
+      this.host.removeEventListener(this.listening, this.tell)
   }
 }

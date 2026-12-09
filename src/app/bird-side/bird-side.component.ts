@@ -415,10 +415,12 @@ export class BirdSideComponent implements OnChanges, OnDestroy {
    */
   private pressed(on: Element) {
     const link = on.closest?.('a[href]')
+    // The row at the part's end: the bird's pages on other sites.
+    const species = !!link?.closest('nav.sx-links')
     if (link && this.jumps.has(link))
       this.count.used('bird-part-jump')
     else if (link)
-      this.count.used(link.closest('nav.sx-links') ? 'link-species' : 'link-source')
+      this.count.used(species ? 'link-species' : 'link-source')
     else if (on.closest?.('button[popovertarget]:not([popovertargetaction="hide"])'))
       this.count.used('bird-part-box')
   }

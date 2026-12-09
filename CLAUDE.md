@@ -5225,15 +5225,16 @@ for every visitor,
 whatever they answered about Google Analytics:
 [src/app/count.service.ts](src/app/count.service.ts) sends one request to GoatCounter's `/count` address when a page is first seen.
 Birdle is counted on a line of its own, and of a game of Birdle a guess and how the game ended, by requests of the same kind to the same address.
+So is the use of a control, by the control's name, the first time after a page has loaded.
 Those requests are the whole count: no script of the counter's is loaded, and Google's tag and this service know nothing of each other.
 
 - **The addresses are two lines of `src/index.html`, and stand nowhere else.**
-  `<meta name="count-visits">` holds this site's own counter, which counts visits, Birdle and what is told of a game.
+  `<meta name="count-visits">` holds this site's own counter, which counts visits, Birdle, what is told of a game and the controls that are used.
   With its "Sessions" on, one browser name behind one internet address is one visit in eight hours, and is counted once in that time for each other name it sends.
   `<meta name="count-views">` is for a second counter, one that several sites share and that counts every request it is sent: page views by kind.
   **It ships empty, so nothing is sent for a page view.**
   Putting `https://navarog.goatcounter.com/count` into it switches those on.
-  **Nothing of Birdle's own line or of a game goes to it**, set or empty.
+  **Nothing of Birdle's own line, of a game or of a control goes to it**, set or empty.
   Emptying `count-visits` switches the whole count off, whatever the other line says, and the pages then say nothing about a count.
   **Either line is the whole change: nothing else in the repository names the state a build is in.**
   The pages' words follow the lines,
@@ -5264,21 +5265,26 @@ Those requests are the whole count: no script of the counter's is loaded, and Go
   which is `/` for a visit,
   `/birdle` for Birdle's own line,
   and a name for a guess,
-  a game's end or a page view;
+  a game's end,
+  a control that was used or a page view;
   `r`,
   on a visit and on Birdle's line of a page that was loaded on Birdle,
   the site the visitor came from;
   `e=true` on a guess,
-  a game's end or a page view,
+  a game's end,
+  a control or a page view,
   which tells the counter that the name is an event and no path;
   and `b=153` from an automated browser (`navigator.webdriver`),
   which the counter answers and does not count.
   A guess is `birdle-try-<n>-unsuccessful` or `birdle-try-<n>-successful`, with its number in the game from 1, and a game that no guess solved ends as `birdle-out-of-tries` or `birdle-gave-up`.
   A solved game has its last guess's `-successful` and no other end.
   The names follow `GUESS_LIMIT`:
-  `count.service.spec.ts` makes the list of everything that can be sent from that limit (with eight guesses, sixteen names of a guess, the two ends and the two paths),
+  `count.service.spec.ts` makes the list of everything that can be sent from that limit and from the list of the controls (with eight guesses,
+  sixteen names of a guess,
+  the two ends,
+  the two paths and the 35 names of controls),
   and holds the service to it whatever it is handed.
-  **No name holds a bird, the puzzle's number, a day or anything typed**: the one digit in a name is the number of a guess.
+  **No name holds a bird, a card, the puzzle's number, a day or anything typed**: the one digit in a name is the number of a guess.
   With a views address a page view is `wingsearch-view-list`, `-card`, `-rulings` or `-birdle`.
   Those names carry the site because that address is shared; the visits address is the site's own, and its names carry none.
   The request is made with `credentials: 'omit'` and `referrerPolicy: 'no-referrer'`: the browser sends no cookie with it, keeps none from the answer, and names no page in a `Referer` header.
@@ -5291,7 +5297,8 @@ Those requests are the whole count: no script of the counter's is loaded, and Go
   `AppComponent` tells it the kind of page, one of four words (`pageKind`).
   Birdle's page tells it the number of a guess and whether that guess solved the puzzle (`guessed()`), and how a game ended that no guess solved, one of two words (`ended()`).
   A number that is no whole number from 1 to the game's limit sends nothing, and neither does any other word for an end.
-  **Every word that is sent is written in the service**: nobody hands it a name.
+  A control tells it its name, one of the service's own list (`used()`), and a string that is not in the list sends nothing.
+  **Every word that is sent is written in the service**: nobody hands it a name that it does not have.
   Of the page's own address it reads the host name and the origin.
   Of the page the visitor came from it keeps the host (`https://www.example.com`),
   nothing where that is this site itself,
@@ -5306,7 +5313,145 @@ Those requests are the whole count: no script of the counter's is loaded, and Go
   the fragment,
   an unknown path,
   the referring page's address) and looks for it in every request.
+  `e2e/count-controls.spec.ts` types such a word into every field,
+  opens a card,
+  presses a ruling's link and picks a language,
+  and looks in every request for the word,
+  the card's name and number,
+  the ruling's id and its source's host,
+  and the language.
   **Handing the service anything else, or adding a field, changes what the pages may truthfully say** (the last point).
+- **A control that is used is counted by a name of its own, once for a page load.**
+  `CONTROL_NAMES` in the service is the one list of the names, 35 names, and `ControlName` is its type: what `used()` takes and what a template hands over.
+  A name is small letters and hyphens.
+  **It says which control was used and nothing more**:
+  nothing that was typed,
+  no card and no card's number,
+  no ruling's id,
+  no value a slider or a field was set to,
+  not the language that was picked,
+  no bird and no day.
+  It goes to the visits address as an event (`e=true`), as a guess of Birdle does, the first time its control is used after a page has loaded.
+  The service keeps the names it has sent in memory, and nothing is stored.
+  A second use sends nothing: the counter counts a name once for a visitor in eight hours, so a second request would add nothing.
+  A name that could not be sent, because the page was never in sight or sixteen requests were waiting, is not kept, and the control's next use is counted.
+  **Only a visitor's own click, tap or key press on a control is a use.**
+  What the page does by itself is none:
+  a search,
+  filters or a language that an address or a cookie brings,
+  a card or a rules question opened by its address,
+  the how-to-play sheet a newcomer is shown,
+  Back and Forward,
+  a note that shows under the mouse or with the keyboard's focus,
+  and the list as it is scrolled.
+  **A template says it with `appCount="filter-nest"` on the control's own element** (`CountDirective`, [src/app/count.directive.ts](src/app/count.directive.ts)),
+  beside `appAnalyticsEvent` where the control has one.
+  The two directives know nothing of each other: Google Analytics hears what it heard, with the same names and labels, for a visitor who accepted, and this count is for every visitor.
+  What a use is follows the kind of control:
+  something typed for a text field (the browser's `input` event),
+  a handle moved to another value for a slider (`userChange`),
+  the panel opened for the header of the filter panel,
+  the list opened for the Language select,
+  an option that the visitor picks for the Expansions list and for the list of the bonus field (Material says which change is the visitor's),
+  and a click for everything else,
+  which is also what a browser makes of Enter and Space on a button,
+  a link and a fold's line,
+  and what the site's own key handlers make of them on a tile and on a filter's button.
+  The directive reads nothing of its element but which kind of element it is, and it listens outside Angular's zone, because counting draws nothing.
+  The part about the bird is markup from a file and has no template.
+  So `BirdSideComponent` tells the service itself,
+  from the one click listener it has (`pressed()`):
+  a link to another place of the part,
+  a small "i",
+  a link to the bird on another site,
+  any other link that leaves the site.
+  The frame of a bird's two maps says that it was turned (`MapFrame.changed`), which only a chip, an arrow and a finger do.
+  **A template is not checked against the list by the compiler** (`strictTemplates` is off), so a string that is no name is caught in two other places.
+  The service sends nothing for it.
+  And `test/count.test.mjs` reads every `appCount` of a template and every `used(` of the code,
+  and fails on a string that is not in the list,
+  on a binding or a value put together in the place of a written name,
+  on a name of the list that nothing hands over,
+  and on a row of the table below that is not the list's.
+  **A row of buttons has one name.**
+  The eight foods are `filter-food`, and which food was pressed is not told; the four sliders have a name each.
+  **A link that leaves the site is counted by its kind**:
+  `link-species` for the bird on another site,
+  `link-source` for where a ruling,
+  a picture or a statement comes from,
+  and `fan-art-submit` for the form.
+  The address is never read.
+  **Not counted**,
+  each because of what it is:
+  the two answers to the cookie question,
+  which are the answer about counting,
+  and "Cookie settings";
+  the ways out of a card (the cross, Escape, a click beside the sheet and Back, which the browser does not tell apart from Forward);
+  the buttons that clear a field or put a row back,
+  which undo a control that is counted;
+  a chip of a search read as a sentence;
+  the help beside the Language list and the "Bird display" list,
+  which is drawn only while the search text is `images`;
+  a link from a ruling to a card and a card opened from another card's page or over Birdle;
+  the rules question page's own field,
+  its examples and its buttons;
+  Birdle's guess box and its questions,
+  since a game is counted by its guesses and its end;
+  "Plate credits" and every "Close";
+  and the footer's links.
+  The scrolling of the list is not counted either: no press makes it.
+  **A phone and a desk are not told apart**: no name says how the page was laid out.
+  The same control has the same name at every width, and the one name a wide window never sends is `related-rulings-fold`, because that fold is drawn up to 760px only.
+  **The list is to stay short.**
+  With what the service could send before (the two paths, sixteen names of a guess, the two ends and the four page views) the 35 names make 59,
+  and `count.service.spec.ts` holds everything the service can send under sixty.
+  So a new name takes the place of one that is given up, or the bound is raised on purpose.
+  **To count another control**:
+  add its name to the list,
+  put `appCount` on the control's own element,
+  add its row to the table,
+  and read the sentence the pages show ("Which buttons, filters and links get used is counted"):
+  a control that is none of the three makes it untrue.
+  `e2e/count-controls.spec.ts` then wants the control pressed in one of its walks (`e2e/controls-walk.ts`), and fails until the walks send every name of the list between them.
+
+| Name | What sends it | Where | Handed over in |
+| --- | --- | --- | --- |
+| `search-typed` | Something typed into the search field | The search panel | `src/app/search/search.component.html` |
+| `filters-opened` | The filter panel opened, by a press on its header or by Enter or Space there | The search panel | `src/app/search/search.component.html` |
+| `bonus-filter` | A bonus card picked from the list of the field "Search birds by applicable bonus cards" | The filter panel | `src/app/search/search.component.html` |
+| `filter-power` | A button of the row of power colours | The filter panel | `src/app/search/search.component.html` |
+| `filter-food` | A button of the row of foods | The filter panel | `src/app/search/search.component.html` |
+| `filter-nest` | A button of the row of nest types | The filter panel | `src/app/search/search.component.html` |
+| `filter-beak` | One of the two beak buttons | The filter panel | `src/app/search/search.component.html` |
+| `filter-eggs` | A handle of the eggs slider moved to another value | The filter panel | `src/app/search/search.component.html` |
+| `filter-points` | A handle of the points slider moved to another value | The filter panel | `src/app/search/search.component.html` |
+| `filter-wingspan` | A handle of the wingspan slider moved to another value | The filter panel | `src/app/search/search.component.html` |
+| `filter-food-cost` | A handle of the food cost slider moved to another value | The filter panel | `src/app/search/search.component.html` |
+| `filter-rulings` | The switch that shows the rulings among the cards | The filter panel | `src/app/search/search.component.html` |
+| `filter-expansions` | A set switched on or off in the Expansions list | The filter panel | `src/app/search/search.component.html` |
+| `filter-packs` | A button of the row of promo packs | The filter panel | `src/app/search/search.component.html` |
+| `filter-card-kinds` | A count chip of a kind of card: birds, hummingbirds or bonus cards | The search panel's header, and the filter panel on a phone | `src/app/stats/stats.component.html` |
+| `filter-habitats` | A count chip of a habitat: forest, grassland or wetland | The search panel's header, and the filter panel on a phone | `src/app/stats/stats.component.html` |
+| `filter-reset` | The Reset button | The filter panel | `src/app/search/search.component.html` |
+| `language-opened` | The Language list opened | The filter panel | `src/app/search/search.component.html` |
+| `card-opened-bird` | The tile of a bird pressed | The list | `src/app/display/display.component.html` |
+| `card-opened-hummingbird` | The tile of a hummingbird card pressed | The list | `src/app/display/display.component.html` |
+| `card-opened-bonus` | The tile of a bonus card pressed | The list | `src/app/display/display.component.html` |
+| `card-words-fold` | The line "The card in words", opened or closed | A bird's page | `src/app/bird-card/bird-card-detail/bird-card-detail.component.html` |
+| `related-rulings-fold` | The line of the related rulings, opened or closed | A bird's or a hummingbird's page on a phone | `src/app/bird-card/bird-card-detail/bird-card-detail.component.html` |
+| `ruling-note` | The mark "About this text" beside a ruling pressed | Wherever a ruling is shown | `src/app/ruling-note/ruling-note.component.html` |
+| `bird-part-jump` | A link to another place of the part about the bird: a name of its row, or a reference in it | A bird's page that has the part | `src/app/bird-side/bird-side.component.ts` |
+| `bird-part-box` | A small "i" of the part about the bird, or its "About this map" | A bird's page that has the part | `src/app/bird-side/bird-side.component.ts` |
+| `bird-map-switched` | The frame of a bird's two maps turned, by a chip, an arrow or a finger | A bird's page that has a map of sightings | `src/app/bird-side/bird-side.component.ts` |
+| `link-species` | A link to the bird on another site: eBird, All About Birds or Wikipedia | Under the card of a bird's page, and at the end of the part about the bird | `src/app/bird-side/bird-side.component.ts`, `src/app/species-links/species-links.component.html` |
+| `link-source` | A link to where something comes from: a ruling's source, a plate's scan or its licence, the credit of a picture of "Fan art", a source of the part about the bird | A card's page, a bonus card's dialog, a ruling among the cards, the rules question page, the list of plate credits | `src/app/bird-card/bird-card-detail/bird-card-detail.component.html`, `src/app/bird-side/bird-side.component.ts`, `src/app/bonus-card/bonus-card-detail/bonus-card-detail.component.html`, `src/app/fan-art/fan-art.component.html`, `src/app/page-plate/page-plate.component.html`, `src/app/plates/plate-credits-dialog.component.html`, `src/app/ruling-card/ruling-card.component.html`, `src/app/ruling-finder/ruling-finder.component.html`, `src/app/ruling-note/ruling-note.component.html` |
+| `fan-art-submit` | The link "Submit your art" | The "Fan art" part of a bird's page | `src/app/fan-art/fan-art.component.html` |
+| `rules-link` | The link to the rules question page | Under the search panel | `src/app/ruling-finder/ruling-finder-link.component.html` |
+| `birdle-link` | The link to Birdle | Under the search panel | `src/app/daily/daily-link.component.html` |
+| `birdle-sheet` | "How to play" or "Results", and "Your results" of a game that is over | Birdle | `src/app/daily/daily-page.component.html`, `src/app/daily/daily-reveal.component.html` |
+| `birdle-hint` | The button that shows a hint | Birdle | `src/app/daily/daily-page.component.html` |
+| `birdle-share` | The button "Share" of a game that is over | Birdle | `src/app/daily/daily-reveal.component.html` |
+
 - **A visit is counted when the page is first seen**, once for each page that is loaded: a tab opened in the background is no visit until it is looked at (`visibilityState`).
 - **Birdle's own line is the path `/birdle`,
   once for a page load**,
@@ -5359,6 +5504,7 @@ Those requests are the whole count: no script of the counter's is loaded, and Go
   The counter takes four requests a second from one internet address and browser name and refuses the fifth, and a browser writes a refused request to the console.
   `inTurn` lets four leave in any second and a tenth and sends the rest when there is room; past sixteen that wait, the newest are dropped.
   It keeps the times in memory and nothing else.
+  Twenty controls pressed in one moment are therefore twenty requests, the last of them 4.4 seconds after the first (`e2e/count-controls.spec.ts` presses them).
 - **A counter that is down or blocked changes nothing for the visitor.**
   The request is not awaited, its failure is caught and nothing is sent again.
   The one trace is the browser's own:
@@ -5382,6 +5528,8 @@ Those requests are the whole count: no script of the counter's is loaded, and Go
   its last line was the one word "country.".
   A second sentence follows in both places, about Birdle (`COUNT_WORDS.puzzle`): a visit to it, a game's guesses and how it ends are counted too.
   With a views address the sentence about kinds of pages stands between the two (`COUNT_WORDS.views`).
+  The last sentence of the line is about the controls (`COUNT_WORDS.controls`): "Which buttons, filters and links get used is counted, never what you type or which card you open."
+  It says "which" and not "how often", because a control is counted once for a page load, and `test/count.test.mjs` fails on a sentence that says "every button" or "each click".
   Birdle's how-to-play and results sheets have a sentence of their own wherever visits are counted (`countedAll` in `daily-words.ts`):
   a guess's number and result,
   how a game ended,
@@ -5389,15 +5537,17 @@ Those requests are the whole count: no script of the counter's is loaded, and Go
   **Each sentence of the line is an element of its own** (`countLines()`),
   in the question and in the footer,
   so that each says for itself whether it is English:
-  nine languages have the sentence about visits and none has the two others,
+  nine languages have the sentence about visits and none has the three others,
   and a mark on the whole line would call the translated sentence English,
   or the English ones the language's.
   With no visits address the question has the heading it always had, and its size (see "Cookies, consent, and preferences"), and no page speaks of a count.
   **A visitor must never read that something is counted while it is not, nor the reverse.**
-  So no sentence about kinds of pages is drawn while `count-views` is empty, none about Birdle while `count-visits` is, and a sentence that is drawn says only what the service sends.
+  So no sentence about kinds of pages is drawn while `count-views` is empty,
+  none about Birdle or about the controls while `count-visits` is,
+  and a sentence that is drawn says only what the service sends.
   A local build, which sends nothing, shows what the published site says, because it is the same build.
   No page links to the counter, and no sentence offers a look at the numbers: the counts are the owner's.
-  The five sentences are rows of the `Other` sheets, from `scripts/count/strings.json` by `scripts/count/add-strings.py`, which works as the plates' script does.
+  The six sentences are rows of the `Other` sheets, from `scripts/count/strings.json` by `scripts/count/add-strings.py`, which works as the plates' script does.
   **A sentence that is reworded gets a new key**,
   and its old key is listed under `retired` in `strings.json` with why:
   the script takes its row out of the template and of every language's workbook,
@@ -5411,6 +5561,7 @@ Those requests are the whole count: no script of the counter's is loaded, and Go
   where Birdle's sentence stands and the five things it says,
   that the rows say exactly what the site sends,
   that none says "every guess" or "each guess",
+  or that every button or each click is counted,
   and nothing of who can see the counts.
   The script does not write that file.
   **A merge that takes the workbooks and the language files from `master` takes those 23 files and not the folder**, or the notes go with it, as they did once; `test/count.test.mjs` fails then.
@@ -5419,7 +5570,7 @@ Those requests are the whole count: no script of the counter's is loaded, and Go
   read by no native speaker;
   Lithuanian and Turkish show them in English,
   as they show the question's other paragraph.
-  The sentence about kinds of pages and the sentence about Birdle are English in every language, and say so, until a translator has their rows.
+  The sentence about kinds of pages, the sentence about Birdle and the sentence about the controls are English in every language, and say so, until a translator has their rows.
   Birdle's sentence in its sheets is English in every language, like every sentence of Birdle.
   It is two lines of the how-to-play sheet on a phone 390px wide, and with them the sheet still shows all it says on a screen 844px tall.
   A third line, which a longer sentence was, cut the sheet's last sentence off behind its button there; on a smaller phone the sheet scrolls with or without the sentence.

@@ -7,11 +7,11 @@ import { join } from 'node:path'
 // The lines are `<meta name="count-visits">` and `<meta name="count-views">` of src/index.html
 // (see src/app/count.service.ts). Each is a switch: with the first empty the site counts nothing
 // and says nothing of a count, and the second switches the page views by kind on. With the first
-// set the site counts a visit, Birdle's own line and what is told of a game of Birdle. The
-// browser tests follow the lines as they follow the flag of the Fan Art Pack filter: every test
-// that finds the cookie question by its heading, or that looks at what the build itself sends or
-// says, asks here. So no test changes when a line does, and a build with either line changed is
-// held to its own state by the same tests.
+// set the site counts a visit, Birdle's own line, what is told of a game of Birdle and the
+// controls a visitor uses. The browser tests follow the lines as they follow the flag of the Fan
+// Art Pack filter: every test that finds the cookie question by its heading, or that looks at
+// what the build itself sends or says, asks here. So no test changes when a line does, and a
+// build with either line changed is held to its own state by the same tests.
 //
 // This is the one place of the tests that reads the lines. Nothing here says which state ships:
 // that is what src/index.html says, and test/count.test.mjs holds each line to being empty or the
@@ -47,8 +47,10 @@ export const OLD_HEADING = 'May we count your visit?'
 export const LINE = 'Every visit is counted without cookies by GoatCounter: the site you came from and your country.'
 export const MORE = 'It also counts the kind of page you open.'
 export const PUZZLE = 'A visit to Birdle, a game\'s guesses and how it ends are counted too.'
-/** The row of that last sentence in the translators' sheet: the puzzle's name is a name, and has a place. */
+/** The row of Birdle's sentence in the translators' sheet: the puzzle's name is a name, and has a place. */
 export const PUZZLE_ROW = PUZZLE.replace('Birdle', '{name}')
+/** What is counted of the site's controls, wherever visits are: the last sentence of the line. */
+export const USED = 'Which buttons, filters and links get used is counted, never what you type or which card you open.'
 /** The sentence about Google Analytics, which the question always had. */
 export const GOOGLE = 'If you accept, Google Analytics counts visits and which features get used. '
   + 'Your language and expansion settings are kept in cookies on this device either way.'
@@ -69,7 +71,7 @@ export interface Said {
 /** What a build says, in English, that counts visits, or visits and page views, or nothing. */
 export function says(visits: boolean, views: boolean): Said {
   if (!visits) return { heading: OLD_HEADING, line: '', sentences: [], games: false }
-  const sentences = views ? [LINE, MORE, PUZZLE] : [LINE, PUZZLE]
+  const sentences = views ? [LINE, MORE, PUZZLE, USED] : [LINE, PUZZLE, USED]
   return { heading: HEADING, line: sentences.join(' '), sentences, games: true }
 }
 
@@ -81,8 +83,8 @@ export const QUESTION = SAYS.heading
 
 /** This build's state in a few words, for the title of a test that holds the build to it. */
 export const STATE = !COUNTS.visits ? 'no visits address: nothing is counted'
-  : COUNTS.views ? 'a visits and a views address: visits, Birdle and its games, and page views by kind are counted'
-    : 'a visits address and no views address: visits and Birdle and its games are counted, page views by kind are not'
+  : COUNTS.views ? 'a visits and a views address: visits, Birdle and its games, the controls that are used and page views by kind are counted'
+    : 'a visits address and no views address: visits, Birdle and its games and the controls that are used are counted, page views by kind are not'
 
 // ---- what this build sends, under the published name ----
 
@@ -119,6 +121,11 @@ export function guesses(number: number, solved = false): string[] {
 /** What it asks for when a game ends that no guess solved: out of guesses, or given up. */
 export function ends(how: 'out-of-tries' | 'gave-up'): string[] {
   return COUNTS.visits ? [told(`birdle-${how}`)] : []
+}
+
+/** What it asks for the first time a control is used after a page has loaded: the control's name. Nothing at its later uses. */
+export function uses(...controls: string[]): string[] {
+  return COUNTS.visits ? controls.map(told) : []
 }
 
 /** The hosts of the counter this build asks. */

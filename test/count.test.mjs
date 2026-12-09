@@ -9,7 +9,9 @@
 // being empty or the one address it is for, and the browser tests read the lines of the build
 // they are run on (e2e/count-lines.ts).
 // What is sent, and what a page then says, is held in a browser: src/app/count.service.spec.ts
-// and e2e/count.spec.ts. Run with `npm run test:data`.
+// and e2e/count.spec.ts. The names of the controls whose use is counted are one list of the
+// service's; this holds the templates, the code and the guide's table to that list.
+// Run with `npm run test:data`.
 import { test } from 'node:test'
 import assert from 'node:assert/strict'
 import fs from 'node:fs'
@@ -89,7 +91,11 @@ test('the service is the one place that sends a count, and its code touches no c
     .replace(/^\s*\/\/.*$/gm, '')
     .replace(/([^:])\/\/ .*$/gm, '$1')
     .replace(/export const COUNT_WORDS = \{[\s\S]*?\n\}/, '')
+    // The names of the controls are words that are sent, not things the code touches.
+    .replace(/export const CONTROL_NAMES = \[[\s\S]*?\n\] as const/, '')
   assert.ok(code.includes('fetch(') && code.length > 2000, 'the service\'s code was read')
+  assert.ok(!/'[a-z]+(-[a-z]+)+'/.test(code.replace(/'birdle-[a-z-]+'|'no-(cors|store|referrer)'|'count-[a-z]+'/g, '')),
+    'a name with a hyphen is written in the service outside its list of controls and its names of a game')
 
   const forbidden = ['cookie', 'localStorage', 'sessionStorage', 'indexedDB', 'caches', 'sendBeacon', 'XMLHttpRequest', 'createElement',
     'title', 'href', 'search', 'hash', 'userAgent', 'language', 'screen', 'innerWidth']
@@ -111,17 +117,17 @@ test('the service is the one place that sends a count, and its code touches no c
 // ---- the words ----
 
 const { strings, retired, translations } = JSON.parse(read('scripts/count/strings.json'))
-const [HEADING, VISITS_LINE, VIEWS_LINE, PUZZLE_LINE, BIRDLE_LINE] = Object.keys(strings)
+const [HEADING, VISITS_LINE, VIEWS_LINE, PUZZLE_LINE, CONTROLS_LINE, BIRDLE_LINE] = Object.keys(strings)
 /** The heading the question has on a site that counts nothing without cookies: a row the sheets had before the count. */
 const OLD_HEADING = 'May we count your visit?'
 const LANGUAGES = fs.readdirSync(path.join(root, 'src/assets/data/i18n')).filter(name => name.endsWith('.json')).sort()
 const other = language => JSON.parse(read(`src/assets/data/i18n/${language}`)).other
 
 test('the app shows the strings of scripts/count/strings.json, letter for letter', () => {
-  assert.equal(Object.keys(strings).length, 5)
+  assert.equal(Object.keys(strings).length, 6)
   // A string in a TypeScript file has its apostrophe escaped.
   const source = file => read(file).replaceAll('\\\'', '\'')
-  for (const text of [HEADING, VISITS_LINE, VIEWS_LINE, PUZZLE_LINE])
+  for (const text of [HEADING, VISITS_LINE, VIEWS_LINE, PUZZLE_LINE, CONTROLS_LINE])
     assert.ok(source('src/app/count.service.ts').includes(`'${text}'`), `count.service.ts shows: ${text}`)
   // Birdle's sentence is one of the puzzle's words, which are read as the page reads them.
   assert.ok(dailyStrings().includes(BIRDLE_LINE), `daily-words.ts shows: ${BIRDLE_LINE}`)
@@ -142,9 +148,10 @@ test('every string is a row of every language file', () => {
 // the sentence about kinds of pages has no place at all.
 test('a translation keeps the names of its sentence, and the sentence about visits promises nothing about pages or Birdle', () => {
   const NAMES = {
-    [HEADING]: [/Google/], [VISITS_LINE]: [/GoatCounter/], [VIEWS_LINE]: [/^[^{}]*$/], [PUZZLE_LINE]: [/^[^{}]*\{name\}[^{}]*$/], [BIRDLE_LINE]: [/^[^{}]*$/],
+    [HEADING]: [/Google/], [VISITS_LINE]: [/GoatCounter/], [VIEWS_LINE]: [/^[^{}]*$/], [PUZZLE_LINE]: [/^[^{}]*\{name\}[^{}]*$/],
+    [CONTROLS_LINE]: [/^[^{}]*$/], [BIRDLE_LINE]: [/^[^{}]*$/],
   }
-  for (const text of [VIEWS_LINE, PUZZLE_LINE, BIRDLE_LINE]) assert.match(text, NAMES[text][0])
+  for (const text of [VIEWS_LINE, PUZZLE_LINE, CONTROLS_LINE, BIRDLE_LINE]) assert.match(text, NAMES[text][0])
   let translated = 0
   for (const language of LANGUAGES) {
     const rows = other(language)
@@ -176,6 +183,22 @@ test('no sentence about the count promises more than that something is counted: 
     assert.doesNotMatch(text, /puzzle's number|number of the puzzle/i, text)
   }
   assert.match(BIRDLE_LINE, /No bird, nothing typed/)
+})
+
+// Of a control the site sends its name, once for a page that is loaded: which control was used,
+// and nothing of what was typed, picked or opened. So the sentence says which buttons, filters
+// and links get used, says what is never counted, and does not say that every button or each
+// click is.
+test('the sentence about the controls says which get used and what never is counted, and promises no count of every button or each click', () => {
+  assert.match(CONTROLS_LINE, /buttons, filters and links/)
+  assert.match(CONTROLS_LINE, /never what you type or which card you open/)
+  const tooMuch = /\b(every|each|all)\b|how (often|many)/i
+  assert.match('every button you press', tooMuch)
+  assert.match('each click is counted', tooMuch)
+  assert.doesNotMatch(CONTROLS_LINE, tooMuch)
+  // It stands last in the question and in the footer, after the sentence about Birdle.
+  const words = /export const COUNT_WORDS = \{([\s\S]*?)\n\}/.exec(read('src/app/count.service.ts'))[1]
+  assert.deepEqual([...words.matchAll(/^\s*([a-z]+): '/gm)].map(([, key]) => key), ['heading', 'visits', 'views', 'puzzle', 'controls'])
 })
 
 // A sentence that is reworded gets a new key, and its old key leaves the sheets: its translations
@@ -243,8 +266,9 @@ test('i18n/README.md has a note for each row of the count, and tells translators
   const note = text => at(text) < 0 ? '' : lines[at(text)].slice(`| ${text}|`.length).replace(/\|\s*$/, '').trim()
   const lost = 'a merge takes the workbooks and the language files from the other side, never this file'
 
-  for (const text of [HEADING, VISITS_LINE, VIEWS_LINE, PUZZLE_LINE])
+  for (const text of [HEADING, VISITS_LINE, VIEWS_LINE, PUZZLE_LINE, CONTROLS_LINE])
     assert.ok(note(text), `i18n/README.md has no row with a note for "${text}": ${lost}`)
+  assert.match(note(CONTROLS_LINE), /every button or each click/, 'the note of the sentence about the controls tells translators not to promise every button')
   assert.match(note(PUZZLE_LINE), /\{name\}/, 'the note of the sentence about Birdle tells translators to keep the place of its name')
   assert.match(note(PUZZLE_LINE), /`every guess` or `each guess`/, 'the note of the sentence about Birdle tells translators not to promise every guess')
   for (const text of Object.keys(retired.strings))
@@ -263,4 +287,95 @@ test('i18n/README.md has a note for each row of the count, and tells translators
     'that paragraph tells translators that the rows say nothing of who can see the counts, and that a translation should not either')
   assert.match(facts, /`every guess` or `each guess`/,
     'that paragraph tells translators that no row says every guess or each guess, and that a translation should not either')
+})
+
+// ---- the names of the controls ----
+
+// One list, in the service: `CONTROL_NAMES`. A template says a name with `appCount="…"`, and the
+// part about the bird, whose markup is a file's, says it in its code with `count.used('…')`. The
+// compiler holds the code to the list's type; it does not look at a template's attribute while
+// the templates are not checked strictly, and the service sends nothing for a string that is no
+// name. So this reads every template and every file of code, and holds each name that is
+// written to the list and the list to the names that are written.
+const service = read('src/app/count.service.ts')
+const CONTROLS = [.../export const CONTROL_NAMES = \[([\s\S]*?)\n\] as const/.exec(service)[1].matchAll(/^\s*'([^']*)',$/gm)].map(([, name]) => name)
+const appFiles = filesUnder('src/app').concat(filesUnder('src/ai-pack'))
+const templates = appFiles.filter(file => file.endsWith('.html'))
+const codeFiles = appFiles.filter(file => file.endsWith('.ts') && !file.endsWith('.spec.ts'))
+/** Every name a template hands the directive, as [file, line, name]. */
+const inTemplates = templates.flatMap(file => read(file).split('\n')
+  .flatMap((text, at) => [...text.matchAll(/\bappCount="([^"]*)"/g)].map(([, name]) => [file, at + 1, name])))
+/** Every name the code hands the service, as [file, line, name]: a call of `used(` with a string, or with two to choose from. */
+const inCode = codeFiles.filter(file => file !== 'src/app/count.directive.ts' && file !== 'src/app/count.service.ts')
+  .flatMap(file => read(file).split('\n').flatMap((text, at) => [...text.matchAll(/\.used\(([^)]*)\)/g)]
+    .flatMap(([, handed]) => [...handed.matchAll(/'([^']*)'/g)].map(([, name]) => [file, at + 1, name]))))
+
+test('the names of the controls are one list of the service\'s: small letters and hyphens, no digit, no name twice, and fewer than sixty', () => {
+  assert.ok(CONTROLS.length > 0, 'the list was read')
+  assert.equal(service.split('CONTROL_NAMES = [').length, 2, 'the service has one list of control names')
+  for (const name of CONTROLS) assert.match(name, /^[a-z]+(-[a-z]+)+$/, name)
+  assert.equal(new Set(CONTROLS).size, CONTROLS.length, 'a name stands twice in the list')
+  assert.ok(CONTROLS.length < 60, `${CONTROLS.length} names of controls: the list is to stay under sixty`)
+  // The type a template or a component can hand over is made from the list, and the method takes that type.
+  assert.match(service, /export type ControlName = typeof CONTROL_NAMES\[number\]/)
+  assert.match(service, /\n  used\(control: ControlName\) \{/)
+  // No name of a control is a name the service sends of a game or of a page.
+  for (const name of CONTROLS) assert.doesNotMatch(name, /^birdle-(try|out-of-tries|gave-up)|^wingsearch-/, name)
+})
+
+test('every name a template or a component hands over is a name of the list, written out, and every name of the list is handed over by one', () => {
+  for (const [file, line, name] of [...inTemplates, ...inCode])
+    assert.ok(CONTROLS.includes(name), `${file}:${line} hands over "${name}", which is no name of the service's list`)
+  const said = new Set([...inTemplates, ...inCode].map(([, , name]) => name))
+  assert.deepEqual(CONTROLS.filter(name => !said.has(name)), [], 'names of the list that no template and no component hands over')
+
+  // A name is written where it is handed over: a binding or a value put together in code could be any string.
+  for (const file of templates)
+    assert.doesNotMatch(read(file), /\[appCount\]|\[attr\.appCount\]|appCount="[^"]*\{\{/, `${file} binds appCount: write the name as plain text`)
+  const counted = templates.flatMap(file => read(file).match(/\bappCount\b/g) ?? []).length
+  assert.equal(counted, inTemplates.length, 'an appCount in a template that is not followed by a name in quotes')
+  for (const file of codeFiles.filter(file => file !== 'src/app/count.service.ts' && file !== 'src/app/count.directive.ts'))
+    for (const [whole, handed] of read(file).matchAll(/\.used\(([^)]*)\)/g))
+      assert.match(handed, /^'[a-z-]+'$|^[^?']+\? '[a-z-]+' : '[a-z-]+'$/, `${file} hands the count something that is not a name written out: ${whole}`)
+  // The directive hands over its one input, and is the one place that does so for a template.
+  const directive = read('src/app/count.directive.ts')
+  assert.match(directive, /@Input\(\{ required: true \}\) appCount: ControlName/)
+  assert.deepEqual([...directive.matchAll(/\.used\(([^)]*)\)/g)].map(([, handed]) => handed), ['this.appCount'])
+})
+
+// What a control's element holds is a visitor's: the words typed into a field, the card a tile
+// shows, the address of a link. The directive reads the kind of element it stands on, to know what
+// using it is, and nothing else of it.
+test('the directive reads nothing of its element but the kind of element it is', () => {
+  const code = read('src/app/count.directive.ts').replace(/\/\*[\s\S]*?\*\//g, '').replace(/^\s*\/\/.*$/gm, '')
+  assert.deepEqual([...new Set([...code.matchAll(/\bthis\.host\.(\w+)/g)].map(([, name]) => name))].sort(),
+    ['addEventListener', 'removeEventListener', 'tagName'])
+  const forbidden = ['value', 'textContent', 'innerText', 'innerHTML', 'href', 'title', 'dataset', 'getAttribute', 'id', 'className', 'target',
+    'location', 'cookie', 'localStorage', 'sessionStorage', 'document', 'window', 'event']
+  assert.deepEqual(forbidden.filter(word => new RegExp(`\\b${word}\\b`).test(code)), [], 'the directive names something it has no business with')
+})
+
+// The guide has the table of the names: what sends each, on which page, and in which file. It is
+// what a reader of the counter's numbers goes by, so it is the list, name for name and in the
+// list's order, and each file it names does hand that name over.
+test('the guide\'s table of the names is the list, name for name, and each row names a file that hands the name over', () => {
+  const guide = read('CLAUDE.md')
+  const from = guide.indexOf('\n### The count without cookies\n')
+  const part = guide.slice(from, guide.indexOf('\n### ', from + 5))
+  assert.ok(from > 0 && part.length > 1000, 'the guide has the part "The count without cookies"')
+  const rows = part.split('\n').filter(line => /^\| `[a-z-]+` \|/.test(line)).map(line => line.split('|').slice(1, -1).map(cell => cell.trim()))
+  assert.deepEqual(rows.map(([name]) => name.replaceAll('`', '')), CONTROLS, 'the names of the guide\'s table, in its order, against the service\'s list')
+  for (const [name, control, where, files] of rows) {
+    assert.ok(control.length > 10 && where.length > 3, `the row of ${name} says what sends it and where`)
+    const named = [...files.matchAll(/`([^`]+)`/g)].map(([, file]) => file)
+    assert.ok(named.length > 0, `the row of ${name} names a file`)
+    for (const file of named) {
+      const plain = name.replaceAll('`', '')
+      assert.ok(fs.existsSync(path.join(root, file)), `the row of ${name} names ${file}, which is no file`)
+      assert.ok([...inTemplates, ...inCode].some(([at, , handed]) => at === file && handed === plain), `${file} does not hand over ${name}`)
+    }
+    const every = [...new Set([...inTemplates, ...inCode].filter(([, , handed]) => handed === name.replaceAll('`', '')).map(([file]) => file))].sort()
+    assert.deepEqual([...named].sort(), every, `the files that hand over ${name}`)
+  }
+  assert.match(part, new RegExp(`\\b${CONTROLS.length} names\\b`), 'the guide says how many names the list has')
 })

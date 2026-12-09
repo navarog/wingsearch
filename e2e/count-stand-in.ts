@@ -1,5 +1,6 @@
 import { Browser, BrowserContext, BrowserContextOptions, Page, Route } from '@playwright/test'
 import { STAND_IN, TAG, device } from './analytics-stand-in'
+import { CONTROL_NAMES, isControl } from './count-names'
 import { ANALYTICS, COUNTER, expect } from './fixtures'
 import { fromOwnServer } from './own-server'
 
@@ -10,6 +11,12 @@ import { fromOwnServer } from './own-server'
 // here from the local server that serves the build. The live site is never asked. Requests to a
 // count address are answered here too, and written down with everything they carry; a request to
 // any other host is refused and listed. No request of a test leaves the machine.
+//
+// The names of the controls a visitor used are kept apart from the rest (`controls()`): a test of
+// the visit, of the views or of a game presses tiles, links and buttons on its way, and what it
+// lists (`said()`, `plain()`, `inOrder()`) is what the visit, the pages and the game say. What the
+// controls say is held by count-controls.spec.ts, and by every test that ends with `leave()`:
+// no name of a control twice between two visits, and none at the views address.
 //
 // The page is handed stand-in count addresses in place of the two lines of the build
 // (`<meta name="count-visits">` and `<meta name="count-views">` in src/index.html), so that a test
@@ -28,7 +35,7 @@ export const VIEWS = 'https://views.count.invalid/count'
 export const SHIPPED_VISITS = 'https://navarog-wingsearch.goatcounter.com/count'
 export const SHIPPED_VIEWS = 'https://navarog.goatcounter.com/count'
 
-export { COUNTER }
+export { CONTROL_NAMES, COUNTER }
 
 /** A cookie the stand-in counter tries to set with every answer. A browser that kept it would show it. */
 export const COUNTER_COOKIE = 'counter-stand-in'
@@ -71,12 +78,14 @@ export interface Counted {
   /** Uncaught errors in the page, and what it wrote to the console as an error. */
   errors: string[]
   consoleErrors: string[]
-  /** What was counted, as `address field=value …` for each request. */
+  /** What was counted but for the names of controls, as `address field=value …` for each request. */
   said(): string[]
   /** The same from `arrived`: in the order the browser made the requests, also where two left in one moment. */
   inOrder(): string[]
   /** The same without the mark of an automated browser, which every request of a test carries. */
   plain(): string[]
+  /** The names of the controls that were counted, in the order the browser made the requests. */
+  controls(): string[]
 }
 
 export interface Visit {
@@ -123,10 +132,12 @@ export async function counted(browser: Browser, local: string, visit: Visit = {}
   const context = await browser.newContext({ ...device(), serviceWorkers: worker ? 'allow' : 'block', ...more, baseURL: shownAt })
   const told: Counted = {
     page: null, context, counts: [], arrived: [], google: [], hits: [], others: [], written: [], errors: [], consoleErrors: [],
-    said: () => told.counts.map(({ to, fields }) => [to, ...Object.entries(fields).map(([name, value]) => `${name}=${value}`)].join(' ')),
-    inOrder: () => told.arrived.map(address => new URL(address))
+    said: () => told.counts.filter(({ fields }) => !isControl(fields.p))
+      .map(({ to, fields }) => [to, ...Object.entries(fields).map(([name, value]) => `${name}=${value}`)].join(' ')),
+    inOrder: () => told.arrived.map(address => new URL(address)).filter(url => !isControl(url.searchParams.get('p')))
       .map(url => [url.origin + url.pathname, ...[...url.searchParams].map(([name, value]) => `${name}=${value}`)].join(' ')),
     plain: () => told.said().map(count => count.replace(/ b=153$/, '')),
+    controls: () => told.arrived.map(address => new URL(address).searchParams.get('p')).filter(isControl),
   }
   if (consent) await context.addCookies([{ name: 'consent', value: consent, url: shownAt }])
 
@@ -186,11 +197,36 @@ export async function counted(browser: Browser, local: string, visit: Visit = {}
   return told
 }
 
+/**
+ * What is wrong with the names of controls among a visit's requests, in the order the browser made
+ * them. A control's name is an event at the visits address with nothing beside it, and it is sent
+ * once for a page that is loaded: every page load begins with the visit (the path `/`), so no name
+ * stands twice between two visits. (A test with two tabs open at once would mix their requests;
+ * none has.)
+ */
+export function controlFaults(arrived: string[], visits: string[]): string[] {
+  const faults: string[] = []
+  let since = new Set<string>()
+  for (const address of arrived) {
+    const url = new URL(address)
+    const name = url.searchParams.get('p')
+    if (name === '/') since = new Set()
+    if (!isControl(name)) continue
+    if (!visits.includes(url.origin + url.pathname)) faults.push(`${name} was sent to ${url.origin + url.pathname}, which is not the visits address`)
+    const fields = [...url.searchParams.keys()].filter(field => field !== 'b').join(',')
+    if (fields !== 'p,e' || url.searchParams.get('e') !== 'true') faults.push(`${name} was sent with the fields ${fields}: ${url.search}`)
+    if (since.has(name)) faults.push(`${name} was sent twice after one page load`)
+    since.add(name)
+  }
+  return faults
+}
+
 /** The end of a visit: nothing went wrong in the page, and it asked no host but the site, the counter and Google. */
 export async function leave(told: Counted) {
   expect(told.errors, 'uncaught errors in the page').toEqual([])
   expect(told.others, 'requests to a host that is neither the site, the counter nor Google').toEqual([])
   expect(told.written, 'requests to the site itself that are not a GET').toEqual([])
+  expect(controlFaults(told.arrived, [VISITS, SHIPPED_VISITS]), 'the names of controls among what was counted').toEqual([])
   // A file of the site can still be on its way through the handler above when the test is done
   // (the worker's, or a font's). Closing the context then ends its answer under the handler, which
   // would throw ("Fetch response has been disposed") and fail a test that has passed. The routes
