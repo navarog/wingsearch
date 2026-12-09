@@ -644,6 +644,29 @@ test.describe('at 1536x730, in a bonus card\'s dialog', () => {
   })
 })
 
+// On a hummingbird's page the mark ends the lines beside the card, and the keyboard comes to it from
+// the links under the card, further down: in a window that is wide and low the page has scrolled for
+// those, and the browser brings the mark back into view. It stops as soon as the mark is inside what
+// scrolls, whose top is under the page's bar, and a mark that the bar hides has no box. The mark
+// keeps the bar's room free over itself, so it is in sight under the bar and shows its box.
+test.describe('at 1536x730, with the keyboard', () => {
+  test.use({ viewport: { width: 1536, height: 730 } })
+  test('a hummingbird\'s page: Tab comes to the mark in sight under the page\'s bar, and its box opens', async ({ page, isMobile }) => {
+    test.skip(isMobile, 'a window of this width is a desktop\'s')
+    await open(page, HUMMINGBIRD)
+    for (let tab = 0; tab < 20 && !(await mark(page).evaluate(el => el === document.activeElement)); tab++) await page.keyboard.press('Tab')
+    await expect(mark(page)).toBeFocused()
+    const at = await mark(page).evaluate(el => {
+      const bar = el.closest('.card-page').querySelector('app-card-page-bar').getBoundingClientRect().bottom
+      return { underTheBar: Math.max(0, Math.round(bar - el.getBoundingClientRect().top)), scrolled: el.closest('.card-page').scrollTop > 0 }
+    })
+    // The page had scrolled for the links under the card, and the mark is whole under the bar's foot.
+    expect(at).toEqual({ underTheBar: 0, scrolled: true })
+    await expect(box(page)).toBeVisible()
+    expect((await placed(page)).inside).toBe(true)
+  })
+})
+
 // A card's page has a bar that stays at its top, with the cross that leaves the card, and the box is
 // drawn over everything. An open box goes with its mark while the page is scrolled, never over the
 // bar, and closes when its mark goes under the bar. The cross then leaves the card.

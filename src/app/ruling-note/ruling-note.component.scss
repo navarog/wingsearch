@@ -53,6 +53,15 @@ $link: #33627a;
     }
 }
 
+// On a card's page a bar stays over the top of what scrolls. A browser that brings what takes the
+// keyboard into view stops as soon as it is inside the scroller, and its top is under the bar: a
+// mark that Shift+Tab came up to stood there, hidden, and a mark that the bar hides has no box. So
+// a mark that is brought into view keeps the bar's room (52px, 48px on a phone) and a little more
+// free over itself. Nothing else scrolls by it: no link leads to a mark.
+:host-context(.card-page) .mark {
+    scroll-margin-top: 60px;
+}
+
 // A finger gets 44 by 44 pixels to aim at. The symbol stays at the left of them, beside the source's
 // icon and in the middle of its line, and the rest reaches to the right and down, where a ruling has
 // room under its last line. The margins take back all but the symbol's own 16px, so that the line

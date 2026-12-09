@@ -817,6 +817,7 @@ and every box,
 opened in turn,
 is inside the window and clear of its mark with its link taking a press;
 on the list also with the banner answered.
+At 1000x600 the keyboard walks a bird's page, Tab down and Shift+Tab back up: every mark that takes the keyboard is whole under the page's bar with its box open, and no box is over the bar.
 No link to a source is followed.
 
 [consent-placement.spec.ts](consent-placement.spec.ts) opens the filter panel on a first visit,
@@ -2248,6 +2249,7 @@ and every line of the credit's links that is in sight takes a press at its middl
 a press moves the page up for the box,
 and under the mouse alone nothing moves.
 In a bonus card's dialog at 1536x730 the box stands beside what holds the card's texts, at the window's foot, and the mark stays where it is.
+At 1536x730 Tab comes to the mark of a hummingbird's page after the links under the card, for which the page has scrolled: the mark is whole under the page's bar and its box opens.
 On a bird's page and on a hummingbird's the open box is scrolled with its page,
 12px a step:
 it is never over the page's bar,

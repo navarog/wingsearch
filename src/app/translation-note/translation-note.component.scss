@@ -56,6 +56,14 @@ $tint: #fff1b8;
     }
 }
 
+// On a card's page a bar stays over the top of what scrolls, and a browser brings what takes the
+// keyboard into view no further than the scroller's top, which is under the bar: a mark that the
+// bar hides has no box. So the mark keeps the bar's room (52px, 48px on a phone) and a little more
+// free over itself when it is brought into view, as the mark of the note beside a ruling does.
+:host-context(.card-page) .mark {
+    scroll-margin-top: 60px;
+}
+
 // A finger gets 44 by 44 pixels to aim at, around the mark, which stays the size it is.
 @media (max-width: 599px), (pointer: coarse) {
     .mark::after {

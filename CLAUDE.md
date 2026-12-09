@@ -904,7 +904,8 @@ takes a press at its middle and leaves every other control of its ruling its mid
 takes no press from a control of another ruling that its area reaches into (a bonus card whose rulings begin with a card's link is opened for that with a finger,
 and the press in the shared corner has to be the link's),
 makes no line taller (a ruling is taller only by a whole line, where the source's icon and the mark go to a line of their own),
-and that every box is inside the window with its link taking a press.
+and that every box is inside the window with its link taking a press;
+and at 1000×600 that Tab down a bird's page and Shift+Tab back up never leave the keyboard on a mark that the page's bar hides.
 `e2e/daily-card.spec.ts` holds a bird's card opened over the puzzle,
 from a row's button and from the reveal's card:
 the ways in,
@@ -1253,6 +1254,7 @@ opened by a press,
 by the keyboard and under the mouse alone,
 with every link of the plate's credit taking a press;
 the box of a bonus card's dialog beside what holds the card's texts at 1536×730;
+the keyboard coming to the mark of a hummingbird's page in sight under the page's bar at 1536×730;
 the open box closing when the page is scrolled until its mark is under the page's bar,
 and the cross leaving the card after it;
 no mark on a card that is printed throughout,
@@ -2621,6 +2623,20 @@ So every ruling, in every place the site shows one, has a small mark after its s
   which took no press.
   A place without such a bar (a bonus card's dialog, the list, the rules question page) is as it was: there an open box leaves the window with its mark.
   The note on a card's texts opens its box with the same code, so the same holds for it.
+  **A mark that is brought into view keeps the bar's room free over itself** (`scroll-margin-top: 60px` on the mark of either note, on a card's page and nowhere else).
+  A browser brings what takes the keyboard into view and stops as soon as it is inside what scrolls, and the top of that is under the bar.
+  So a mark that Shift+Tab came up to stood under the bar,
+  with the keyboard on it and no box:
+  14 of the 62 marks that Shift+Tab stopped on up a bird's page at 1000×600,
+  and the mark of a hummingbird's page in a window from 1424px wide and 705 to 746px tall,
+  where Tab comes to it from the links under the card.
+  With the room such a mark stands 8px under the bar's foot and shows its box.
+  The room is for what is brought into view and for nothing else:
+  a press with a mouse or a finger on a mark near the bar moves nothing,
+  no link leads to a mark,
+  and a name of the row of the part about the bird,
+  Back and Forward end where they ended (each measured on a build from before the room and on one with it).
+  No other control of a card's page has such a room.
 - **How the box opens and closes is `NoteBox`** ([src/app/note-box.ts](src/app/note-box.ts)).
   Everything this section says of the mouse,
   the focus,
