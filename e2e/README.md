@@ -1571,6 +1571,25 @@ And `ngsw.json` must name no larger picture in a list, the data group of the pla
 The browsers with other device pixels are contexts the tests open themselves, which refuse every request that leaves the site as the fixture does.
 
 [typo-search.spec.ts](typo-search.spec.ts) checks the note above the cards when a misspelt name is guessed.
+[search-scripts.spec.ts](search-scripts.spec.ts) is about a word in a script other than the Latin one.
+In Ukrainian it types the first word of three names,
+the second word of one of them,
+four letters from inside that word and both words,
+and after each reads the three figures of the stats bar and the names of the tiles:
+every bird whose name has what was typed,
+and no card whose name and text are both without it.
+The second word has the Cyrillic о in it, which the search used to take for the Latin letter o: it listed 692 birds, 38 of the 40 hummingbirds and every bonus card but one.
+In Japanese it types a name whole,
+its first three letters,
+four letters from inside it and three of those,
+which each list the birds whose name or text has them,
+and three characters that many texts have,
+which list as many birds as the language file has texts with them.
+What it expects is read from the build's own language files, so a name or a text that a translator adds changes no test.
+On the English site `tuck` lists the cards it listed before the search read those scripts,
+in their order (the figures and the first eighteen tiles against `src/app/store/cards-search.controls.json`),
+and a Cyrillic word lists nothing.
+No result may be a guess of a name or a search read as a sentence.
 [sentence-search.spec.ts](sentence-search.spec.ts) types `cheap wetland birds that tuck cards` and checks the chips under the search box:
 that each is a button named `Filter understood: Wetland. Remove.`,
 at least 44px tall on the phone and in view under the box;

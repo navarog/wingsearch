@@ -22,12 +22,18 @@ import UkJson from '../../assets/data/i18n/uk.json'
  *
  * Measured on that set, the share of misspellings whose card is shown, before and after:
  *
- *   |                      | first | in the first 6 |
- *   |----------------------|-------|----------------|
- *   | before (search only) |  4.0% |           4.3% |
- *   | with suggestions     | 78.3% |          91.2% |
+ *   |                                        | first | in the first 6 |
+ *   |----------------------------------------|-------|----------------|
+ *   | before (search only)                   |  4.0% |           4.3% |
+ *   | with suggestions                       | 78.3% |          91.2% |
+ *   | and a search that reads Cyrillic words | 79.6% |          92.5% |
  *
- * The two floors below are those numbers as counts. A change that lowers either fails here; one that
+ * The last row came with the index that reads the letters of every script (cards-search.ts). Until
+ * then a misspelt Ukrainian name with an о in it was searched as the Latin letter o and listed nearly
+ * every card, so no name was guessed for it: 14 of the 30 Ukrainian misspellings showed their card
+ * first, and 29 do now.
+ *
+ * The two floors below are the last row as counts. A change that lowers either fails here; one that
  * raises them should raise the floor in the same commit.
  */
 
@@ -233,13 +239,24 @@ describe('name suggestions', () => {
         it('shows a name the search does not index without calling it a guess', () => {
             // `osprey` is exactly Osprey's English name, which the German index does not hold.
             const english = searchIn('de', 'osprey')
-            // Japanese names are not found by the text search at all (FlexSearch 0.6's tokenizer drops
-            // them), so a correctly typed one is an exact name match here rather than a search hit.
-            const japanese = searchIn('ja', 'カワウ')
 
+            expect(resultIds(english)).toEqual([OSPREY])
             expect(english.suggestionsFor).toBeNull()
-            expect(resultIds(japanese)).toEqual([GREAT_CORMORANT])
-            expect(japanese.suggestionsFor).toBeNull()
+        })
+
+        it('leaves a Japanese name to the search, which finds it', () => {
+            // The index used to drop every Japanese letter, so a correctly typed name was shown as an
+            // exact name match and a part of one was not found at all. Both are search hits now
+            // (cards-search.spec.ts), and the names are only asked once the search has found nothing.
+            const whole = searchIn('ja', 'カワウ')
+            const part = searchIn('ja', 'カワ')
+
+            expect(resultIds(whole)).toEqual([GREAT_CORMORANT])
+            expect(whole.suggestionsFor).toBeNull()
+            expect(resultIds(part)).toContain(GREAT_CORMORANT)
+            expect(part.suggestionsFor).toBeNull()
+            expect(stateIn('ja').search.birdCards.search({ query: 'カワウ', field: 'Common name' }).map((card: { id: number }) => card.id))
+                .toEqual([GREAT_CORMORANT])
         })
 
         it('calls it a guess as soon as the name is not exact', () => {
@@ -268,7 +285,7 @@ describe('name suggestions', () => {
             ]))
         })
 
-        it('shows the intended card first at least 902 times in 1152, and in the first six at least 1051', () => {
+        it('shows the intended card first at least 917 times in 1152, and in the first six at least 1066', () => {
             let first = 0
             let firstSix = 0
             typos.forEach(typo => {
@@ -278,8 +295,8 @@ describe('name suggestions', () => {
             })
 
             expect(typos.length).toBe(1152)
-            expect(first).toBeGreaterThanOrEqual(902)
-            expect(firstSix).toBeGreaterThanOrEqual(1051)
+            expect(first).toBeGreaterThanOrEqual(917)
+            expect(firstSix).toBeGreaterThanOrEqual(1066)
         })
 
         it('returns exactly what it returned before for every control query that found something', () => {
