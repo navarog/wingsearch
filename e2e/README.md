@@ -71,7 +71,9 @@ To try a state the build does not have, change the line in `src/index.html`, bui
 one request to the counter when a page is first seen,
 one more the first time Birdle is in sight after a page has loaded,
 of a game of Birdle one for a guess and one for a game that ends unsolved,
-and one for a control the first time it is used after a page has loaded (count-controls.spec.ts, below, is about those),
+one for a control the first time it is used after a page has loaded (count-controls.spec.ts, below, is about those),
+and one for a screen the first time it is drawn,
+for which one of the site's own things it was and for the language the site is shown in (count-usage.spec.ts, below),
 for every visitor,
 whatever they answered about Google Analytics.
 The site counts only under its published name,
@@ -86,8 +88,19 @@ The page is handed stand-in addresses in place of the two lines of the build (`<
 so that a test can have the views address set,
 which the build ships empty;
 the tests of the build as it is leave the lines alone and hold the build to what count-lines.ts says of them.
+The stand-in keeps the names of use apart from the rest:
+`said()`,
+`plain()` and `inOrder()` list the visit,
+Birdle's line,
+a game's names and the views,
+and `controls()`,
+`views()`,
+`members()`,
+`cards()` and `languages()` the names of use by their kinds.
+So a test of the visit or of a game says what it said before a screen had a name, and what the names of use say is held where it is asked.
 What is sent:
 a first visit is one `POST` to the visits address with the path `/` and the mark of an automated browser,
+and after it one each for the screen that is drawn and for the language,
 with no body,
 no `Cookie` and no `Referer` header (a cookie for the counter's host is put into the browser first),
 and nothing is kept:
@@ -106,7 +119,9 @@ cards,
 the rules question page and Birdle is exactly the views of the pages that were opened,
 and none for closing a card,
 with Birdle's own line once at the visits address,
-and there the names of the three controls the walk presses (a bird's tile and the two links under the search panel) and nothing of them at the views address;
+and there the names of the four controls the walk presses (a bird's tile, the two links under the search panel and the link to a card under a result of the rules question page),
+of the screens it draws and of the three cards,
+and nothing of them at the views address;
 seven cards opened within a quarter of a second leave no more than four requests in any second.
 The build as it is sends what its two lines say and nothing else,
 through a walk of every kind of page and a game of Birdle,
@@ -115,10 +130,16 @@ with the visits address alone the visit,
 Birdle's own line the first time Birdle is opened and not the second,
 the name of each control the walk presses,
 the first time it is pressed after the load,
+the names of the screens it draws,
+the language,
 the game's first guess and how the game ended,
 each to the site's own address,
 and nothing for a page view;
-no name holds a digit but the number of the guess;
+the order is held among the controls' names,
+among the screens' and the language,
+and among everything else,
+because a control's name leaves at the press and what the page it opens sends a moment later;
+no name holds a digit but the number of the guess and the number of the card that was opened from the list;
 every page it serves has the same two lines,
 each empty or the one address it is for,
 and a request to the real address is refused before it leaves where no stand-in answers for it.
@@ -130,12 +151,15 @@ a made-up word in `find`,
 `plain`,
 `ask`,
 an unknown parameter,
-the fragment and an unknown path is in no request's address or headers;
+the fragment and an unknown path is in no request's address or headers,
+and of a card's address the count is told the card's number alone;
 of typing,
 filters,
 Back and Forward,
-a page shown again and the cookie question's answers the count is told the names of the controls that were used (the search field, the opening of the panel, the row of power colours) and nothing else,
-with no word that was typed and no value that was picked in any request;
+a page shown again and the cookie question's answers the count is told the names of the controls that were used (the search field, the opening of the panel, the row of power colours),
+the colour that was pressed and what the search came to,
+and nothing else,
+with no word that was typed in any request;
 and of the page a visitor came from the count holds the host,
 tried from a page of another site that hands on its whole address,
 from a sister site and from the site itself.
@@ -205,7 +229,9 @@ two tests press every button of each row of the panel,
 every handle of the sliders,
 every count chip and every set,
 one of each after each load,
-and require the row's name each time.
+and require the row's name each time,
+and after it which button it was,
+by the name the site's data has for it.
 One test presses every kind of link to a source,
 with a made-up picture of a player answered in the place of the players' file:
 the scan and the licence of a plate under the plate and in the list of credits,
@@ -219,15 +245,18 @@ by a finger;
 the frame as the page draws it says nothing.
 What is never in a name:
 one test types a made-up word into every field of the site (the search field, the field of the bonus cards, the rules question, Birdle's guess box),
+moves a slider,
 opens a card by its German name,
-follows a ruling's link to another card,
+presses a ruling's link to a card,
 presses a ruling's source and picks a language,
 and looks in every request to the counter,
 address and headers,
 for the word,
-the card's names and numbers,
+the value the slider was set to,
+the card's names,
 the ruling's id,
-the host of its source and the language.
+the host of its source and the language's name.
+Of the card and of the language the count is told the card's number and the language's code, and of the bird that was guessed on Birdle nothing.
 One holds that nothing is sent for what the page does by itself:
 a search,
 filters and a language from the address,
@@ -237,7 +266,70 @@ Back and Forward,
 the sheet a newcomer to Birdle is shown,
 and the list scrolled.
 One makes the presses from the keyboard, one, on the phone, with a finger, after a finger that scrolls the list and opens nothing.
-The last presses twenty controls in one moment, from inside the page, and requires twenty requests in the order of the presses and never more than four in any second.
+The last presses twenty controls in one moment,
+from inside the page,
+and requires twenty requests in the order of the presses and never more than four in any second;
+after them the screens that the presses drew,
+by their fixed names,
+and then what says which one.
+**A test that loads another page waits first for what it pressed.**
+Four requests leave in a second and the screens and the cards have names too,
+so a name can wait for its turn,
+a control's for a second and a tenth at the most,
+and a page that is left takes with it what still waits.
+The walk of the list rests that long before each further load, and a test that reads a card's own name or the language polls for it before its next `goto`.
+
+[count-usage.spec.ts](count-usage.spec.ts) is about which of the site's own things the count is told of:
+beside the fixed name of a control or of a screen a second name that says which one it was,
+a member of a family (`src/app/count-families.ts`).
+It shows the build under the published name with the counter's stand-in, as count.spec.ts does.
+[count-names.ts](count-names.ts) reads each family's members from the data the app reads them from,
+so a card that is added,
+a language or a section is known to the tests without a line of them changing.
+For a visitor who has not answered the cookie question,
+one who declined (with a views address, which is told nothing of it) and one who accepted,
+on both screens:
+the screens by a press (the list, two birds' pages and the first again, the rules question page, and Birdle, which has no name of a screen);
+the screens by an address,
+thirteen loads:
+a card of each kind with the part about the bird and without,
+the rules question page with a question and without,
+Birdle,
+an address that names no card,
+one the site has no page for,
+and a card's address with a view after it;
+every button of every row of the filter panel,
+every count chip and every set,
+each by the name the search form's query has for it,
+in two tests,
+so that neither waits half a minute for its names;
+every section of the part about the bird,
+by a name of the part's row and by a small "i",
+on the first bird of the data whose part has every section with an "i";
+what a typed search came to,
+one search of each of the four kinds;
+and the language at the start,
+after three picks and after a page loaded again.
+Then,
+for one visitor:
+a sample of the bonus cards picked as filters and of the cards of each kind opened through the router,
+each by its number;
+every language of the list by a link that names it,
+the two codes of before,
+a word that names no language,
+and a language whose file cannot be fetched,
+which is not told;
+a game of Birdle played to its end with the card of a guessed bird and the card of the reveal opened,
+which sends Birdle's line and the game's names as they were and no card;
+a ruling's link in a guessed bird's card,
+which leaves Birdle and is counted as the card it leads to and never as the guessed bird;
+and fifty cards opened in five seconds,
+with never more than four requests in a second,
+every fixed name sent,
+a control pressed meanwhile sent with the next turn,
+the cards' own names in the order of the cards and fewer than fifty,
+and a card whose name was dropped counted when its page is drawn again.
+The last test holds the families of this file and of count-controls.spec.ts to the list of the families.
 
 [analytics-controls.spec.ts](analytics-controls.spec.ts) takes the same walks at the tests' own address, where nothing is counted, with the stand-in for Google's tag (analytics-stand-in.ts).
 For a visitor who accepted it requires the events of the walk,

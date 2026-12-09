@@ -166,7 +166,38 @@ everything that can ever be sent as a list made from the game's limit of guesses
 with that list written out and held under sixty,
 the names of a page view,
 the limit of four requests a second,
+which one of a control's own things was used,
+by the name its family's list gives it,
+once for each,
+and never a value under its neighbour's name or one the data does not have,
+a screen that is drawn,
+by its fixed name,
+without a press and before no page was seen,
+a card's page by the card's number,
+the language by the site's code,
+after the visit and last of a page load,
+every name of use as a list made from the two lists of fixed names and from the site's data,
+with a digit in a card's number alone,
+fifty cards in a hurry and twenty controls pressed in one moment,
+with what leaves first and what is dropped,
 and what the question and the footer say with each of the two addresses set and empty (see "The count without cookies").
+`src/app/count-families.spec.ts` holds the families of those names to the site's data:
+how many there are and each one's members in the data's order,
+how a member is said in a name,
+that a value is a member only of its own family and only as the data has it,
+every card by its number with its kind and whether its page ends with the part about the bird,
+a card's number read from an address and nothing else of it,
+and the section of a bird's part that a press stands in.
+`src/app/count-search.spec.ts` holds what a typed search came to:
+one of four words by what the list shows,
+told once the typing has rested for a second and not for a word half typed,
+never a word of the search,
+and nothing for a search that an address or a step back brings.
+`src/app/count-shown.spec.ts` holds the language the count is told:
+English at once where a visit starts in it,
+another language when its words are on the page and never English for the moment before,
+nothing for a language whose file does not arrive,
+and the language a visitor picks.
 `src/app/count.directive.spec.ts` holds the directive a template counts a control with to stand-in controls of each kind:
 a click on a button,
 a link and a fold's line,
@@ -178,7 +209,10 @@ an option that the visitor picks,
 an option of an autocomplete,
 a slider's handle moved to another value,
 nothing while the page is drawn or for a value the page sets itself,
-and nothing of the control but the name it was written with.
+a control that takes itself away at its click,
+which is counted because the directive hears the click first,
+the value of the site's data that a template hands over beside the name,
+and nothing of the control but the name it was written with and that value.
 `src/app/daily/daily-page.component.spec.ts` holds the puzzle's page,
 and among it what the page tells the count of a game:
 a guess once,
@@ -489,6 +523,12 @@ small letters and hyphens,
 each handed over by a template or by the code as it is written and each name of the list by something,
 the guide's table of them,
 which has the list's rows in the list's order with the files that hand each over,
+the names of the screens and the guide's table of them,
+each family's members as the site's data has them,
+read here from the data by itself,
+with the guide's table of the families,
+that a template hands a member over as a value of the component's or written out and never put together,
+that every name the site can send for a use stands in exactly one row of the guide's three tables,
 that a sentence the site shows no more is in no language file and in no translation memory,
 the notes that `i18n/README.md` has for translators about those rows,
 and that no browser test writes the cookie question's heading itself (see "The count without cookies").
@@ -1447,15 +1487,18 @@ the same for a visitor who has not answered,
 one who declined and one who accepted,
 with no cookie,
 no referrer and nothing kept;
-nothing of the address,
-and from use the names of the controls that were used and nothing else;
+nothing of the address but the number of a card it names,
+and from use the names of the controls that were used,
+of the screens that were drawn and of which one it was,
+and nothing else;
 the host a visitor came from;
 Birdle's own line,
 with the visit of a page that was loaded on Birdle and otherwise the first time Birdle is opened,
 once for a page load;
 the page views and their limit of four a second with a views address,
 and on the build as it is what its own two lines say and nothing else,
-in the order it leaves,
+in the order it leaves among the controls' names,
+among the screens' and among everything else,
 through every kind of page and a game of Birdle;
 nothing at a local address,
 under another name,
@@ -1475,22 +1518,50 @@ and nothing of it at a views address;
 that the walks and the test of a bird's two maps send every name of the list between them;
 every button of a row,
 every handle of a slider,
-every count chip and every set by its row's one name;
+every count chip and every set by its row's one name,
+and after it which one it was;
 every kind of link to a source;
 a bird's two maps turned by a chip,
 an arrow and a finger,
 with made-up maps;
 a made-up word typed into every field,
-a card opened,
-a ruling's link pressed and a language picked,
-none of which is in any request;
+a slider moved,
+a ruling's source and a ruling's link pressed,
+none of which is in any request,
+and of a card opened and a language picked the card's number and the language's code alone;
 nothing for what the page does by itself or for a control that is looked at and not pressed;
 the keyboard;
 a tap,
 and a finger that scrolls;
 and twenty controls pressed in one moment,
-which leave four a second.
-`e2e/count-names.ts` reads the list of the names from the service's own file, so no browser test writes the list a second time.
+which leave four a second,
+all twenty before the screens they drew and before which one each was.
+`e2e/count-usage.spec.ts` holds which of the site's own things the count is told of,
+under the published name with the same stand-in,
+for a visitor who has not answered,
+one who declined and one who accepted,
+on both screens:
+every screen by its fixed name,
+opened by a press and by an address,
+with an address that names no card and one the site has no page for;
+every button of every row of the filter panel,
+every count chip and every set by its own name,
+as the search form's query calls it;
+every section of the part about the bird by a name of its row and by a small "i";
+what a typed search came to;
+the language at the start,
+after a pick and after a page loaded again;
+a sample of the bonus cards as filters and of the cards of each kind by their numbers;
+every language of the list by a link that names it,
+the two old codes among them,
+and a language whose file cannot be fetched;
+a game of Birdle played to its end with the card of a guessed bird and the card of the reveal opened,
+which tells no card and no bird;
+a ruling's link in a guessed bird's card,
+which is counted as the card it leads to;
+and fifty cards opened in five seconds,
+which leave four requests a second with every fixed name sent and the cards' own names giving way.
+`e2e/count-names.ts` reads the lists of the fixed names from the service's own file and each family's members from the site's data, so no browser test writes either a second time.
 `e2e/analytics-controls.spec.ts` takes the same walks at the tests' own address and holds what Google Analytics is told on the way:
 for a visitor who accepted every event with its label,
 as the walk writes them down where each control is pressed,
@@ -5657,16 +5728,33 @@ Those requests are the whole count: no script of the counter's is loaded, and Go
   `view-card-bird-182` is how many had that card's page drawn, not how often it was opened.
   A name is sent once for a page load, so a visitor's second page load in those eight hours sends it again and the counter counts it no second time.
   That is how the counter is described; nothing in the repository has tried it against a counter.
-- **Never more than the limit, and a card's own name is what gives way.**
-  A page that is loaded sends the visit, the name of its screen and the language: three requests where it sent one, and five on a card's own address.
-  The limit of four a second holds for all of it (below), and sixteen requests wait at the most.
-  **Where sixteen wait,
-  a card's own name is dropped before any other name**:
-  one that finds no room is dropped,
-  and a name that is no card's own takes the place of the newest card's own name that waits.
-  A card whose name was dropped is counted the next time its page is drawn.
-  So a visitor who goes through fifty cards in a hurry is counted for every control, every screen and the language, and for as many of the cards as the limit let through.
+- **Never more than the limit, and a name that says which one is what gives way.**
+  A page that is loaded sends the visit, the name of its screen and the language: three requests where it sent one, and five on a bird's own address.
+  The limit of four a second holds for all of it (below).
+  **What waits for its turn waits in one of four lists, and a list is sent from only when the lists before it are empty** (`Turn` in the service).
+  The first is what was counted before a name said which screen or which one: the visit, Birdle's line, a game's names, a control's name, a view by kind.
+  The second is a screen's fixed name.
+  The third is the names that say which one it was: a card's own name, the food of the row of foods.
+  The fourth is the language.
+  **Only the first list leaves in the task that brought the name**, and the others in the task after it.
+  What waits on a promise runs as soon as a listener has returned,
+  so the router can arrive at a card between two presses that a script makes in one moment,
+  and a screen's name that left at once took the place of the second press's name (the browser test of twenty controls lost two of them that way).
+  So a visit, a guess and a control are sent as they were before a screen had a name: twenty controls pressed in one moment are twenty names, the last 4.4 seconds after the first.
+  Sixteen wait in a list at the most, and a name that finds no room in its list is dropped.
+  The screens' fixed names are seven and the languages twelve, so neither of their lists is ever full.
+  **What is dropped is a name that says which one.**
+  Of fifty cards opened in a hurry, every control and every kind of page is counted, and of the cards those the limit let through: the ones that left meanwhile and the sixteen that waited.
+  A name that was dropped is not held to be sent: its card is counted the next time its page is drawn, and its button the next time it is pressed.
+  **A name that still waits when its page is left is lost**: at a reload, a closed tab, or a link that leaves the site in the same tab.
+  A control's name waits a second and a tenth at the most, where four requests have just left.
+  On a bird's own address the card's own name is the fourth request and the language the fifth, which leaves a second and a tenth after the visit.
+  So for a visitor in a hurry the members of a family can add up to less than its total, and a visit that ends within a second of a bird's address is counted without its language.
   There is no most for a page load beyond that: a visitor who reads through a hundred cards slowly sends a hundred names.
+- **A click is heard before anything else on the control hears it.**
+  `CountDirective` listens for a click and for a typed letter from the moment it is made, which is before Angular adds the element's other listeners.
+  A link to a card on the rules question page closes the page it stands on at the click, and a listener of an element that is gone is not called.
+  And a tile's own listener starts the router: heard after it, the tile's name left behind the names of the page it opened.
 
 | Name | What sends it | Where | Handed over in |
 | --- | --- | --- | --- |
@@ -5790,7 +5878,7 @@ Those requests are the whole count: no script of the counter's is loaded, and Go
   So **no sentence a page shows says more than that these things are counted**: none says "every guess" or "each guess", and `test/count.test.mjs` fails on one that does.
 - **Never more than four requests in a second.**
   The counter takes four requests a second from one internet address and browser name and refuses the fifth, and a browser writes a refused request to the console.
-  `inTurn` lets four leave in any second and a tenth and sends the rest when there is room; past sixteen that wait, the newest are dropped.
+  `inTurn` lets four leave in any second and a tenth and sends the rest when there is room; past sixteen that wait in one of its lists (above), the newest are dropped.
   It keeps the times in memory and nothing else.
   Twenty controls pressed in one moment are therefore twenty requests, the last of them 4.4 seconds after the first (`e2e/count-controls.spec.ts` presses them).
 - **A counter that is down or blocked changes nothing for the visitor.**
@@ -5816,8 +5904,19 @@ Those requests are the whole count: no script of the counter's is loaded, and Go
   its last line was the one word "country.".
   A second sentence follows in both places, about Birdle (`COUNT_WORDS.puzzle`): a visit to it, a game's guesses and how it ends are counted too.
   With a views address the sentence about kinds of pages stands between the two (`COUNT_WORDS.views`).
-  The last sentence of the line is about the controls (`COUNT_WORDS.controls`): "Which buttons, filters and links get used is counted, never what you type or which card you open."
-  It says "which" and not "how often", because a control is counted once for a page load, and `test/count.test.mjs` fails on a sentence that says "every button" or "each click".
+  The last sentence of the line is about what is used (`COUNT_WORDS.controls`): "So are buttons, filters, pages, language and cards opened, never who you are or what you type."
+  It goes on from the sentence about Birdle,
+  whose "are counted too" it shares,
+  and names what the names of use say:
+  the controls,
+  which choice of a filter it was,
+  the screens that are drawn,
+  the language the site is shown in,
+  and the cards whose pages are drawn.
+  It says nothing of how often, because a name is counted once for a page load, and `test/count.test.mjs` fails on a sentence that says "every button" or "each click".
+  "Never who you are" rests on what is sent: no name is an identifier, no request carries a cookie, and nothing is kept in the browser.
+  The internet address a browser connects from is the counter's to see, as it is any server's, and the sentence about visits says what the counter makes of it: the country.
+  Until a card's page was counted by the card's number the sentence ended "never what you type or which card you open".
   Birdle's how-to-play and results sheets have a sentence of their own wherever visits are counted (`countedAll` in `daily-words.ts`):
   a guess's number and result,
   how a game ended,
@@ -5844,6 +5943,10 @@ Those requests are the whole count: no script of the counter's is loaded, and Go
   the sentence about page views,
   which also spoke of games started and finished and which nine languages had translated,
   and Birdle's sentence about a game's start and end with the puzzle's number.
+  A third went when a card's page came to be counted by the card's number:
+  the sentence about the controls as it first read,
+  whose "never ... which card you open" was then untrue,
+  and which no language had translated.
   `i18n/README.md` tells translators about the rows:
   a note for each,
   where Birdle's sentence stands and the five things it says,
