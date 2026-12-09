@@ -45,6 +45,7 @@ the count of the visit,
 once for each page that is loaded,
 and nothing else to the counter or to any other host.
 What the count is follows the build's two count lines: with a views address also the view of each page, and with no visits address nothing.
+(A page that is loaded on Birdle sends Birdle's own line beside its visit; the pages of that test are the list and a card.)
 
 [count-lines.ts](count-lines.ts) is where the tests learn what the build under test counts.
 It reads the two lines of the build's `index.html` (`<meta name="count-visits">` and `<meta name="count-views">`),
@@ -54,7 +55,8 @@ the heading of the cookie question (`QUESTION`),
 the line about the count in the question and the footer,
 whether Birdle's sheets have their sentence,
 and the requests of a page that is loaded,
-a page that is opened and a game of Birdle.
+a page that is opened,
+a guess of a game of Birdle and a game's end.
 Each line is a switch of the site,
 and the tests follow the lines as they follow the flag of the Fan Art Pack filter:
 **a test that looks for the cookie question takes its heading from there and never writes it out**,
@@ -64,6 +66,8 @@ To try a state the build does not have, change the line in `src/index.html`, bui
 
 [count.spec.ts](count.spec.ts) is about the count without cookies (`src/app/count.service.ts`):
 one request to the counter when a page is first seen,
+one more the first time Birdle is in sight after a page has loaded,
+and of a game of Birdle one for a guess and one for a game that ends unsolved,
 for every visitor,
 whatever they answered about Google Analytics.
 The site counts only under its published name,
@@ -86,16 +90,28 @@ and nothing is kept:
 the stand-in's answer tries to set a cookie,
 and a second test shows that the same answer does leave that cookie when a request asks for cookies to be kept.
 A visitor who declines and one who accepts are counted the same, field for field, with only the answer kept, and nothing of the count in what Google's tag is given.
+Birdle's own line is the path `/birdle` at the visits address:
+with the visit,
+and with the site the visitor came from,
+where the page was loaded on Birdle;
+without that site the first time Birdle is opened from another page;
+and once for a page load,
+however often Birdle is opened again.
 With a views address a walk through the list,
 cards,
 the rules question page and Birdle is exactly the views of the pages that were opened,
-and none for closing a card;
+and none for closing a card,
+with Birdle's own line once at the visits address;
 seven cards opened within a quarter of a second leave no more than four requests in any second.
 The build as it is sends what its two lines say and nothing else,
-through a walk of every kind of page and a game of Birdle:
+through a walk of every kind of page and a game of Birdle,
+in the order the requests leave:
 with the visits address alone the visit,
-to the site's own address,
-and nothing for a page view or a game;
+Birdle's own line the first time Birdle is opened and not the second,
+the game's first guess and how the game ended,
+each to the site's own address,
+and nothing for a page view;
+no name holds a digit but the number of the guess;
 every page it serves has the same two lines,
 each empty or the one address it is for,
 and a request to the real address is refused before it leaves where no stand-in answers for it.
@@ -137,7 +153,7 @@ its buttons and the two links under it each take a press at their middle and nea
 the question is inside the window,
 and its line about the count ends above the falcon.
 The footer's line is held to lines alike in length at 1280, 1000 and 720px, so that it does not end on one word alone.
-With a views address the how-to-play sheet of Birdle still shows all it says on the phone, with its sentence about the count on two lines.
+The how-to-play sheet of Birdle still shows all it says on the phone, with its sentence about the count on two lines.
 With no visits address the question is the box it always was at those three sizes:
 347 by 200px,
 its buttons and the links taking their presses,
@@ -1950,6 +1966,10 @@ The page says which one it is shown in:
 German's after a switch and English's again,
 and on the English site no element says a language of its own.
 In German a text the language file has is unmarked and one it has not says `lang="en" dir="ltr"`.
+Of the cookie question that is each sentence about the count that the German file has no row for,
+and nothing else:
+the test reads the German file and the build's two count lines for which those are,
+so it does not change when a translator writes one.
 A link from before Japanese took the code `ja` (`?lang=jp`) opens in Japanese, and a cookie from before Danish took `da` (`language=dk`) shows Danish, each from the one file under today's code.
 In Turkish a card's page sets a Turkish name in Turkish capitals (the dotted `İ`) and an English name,
 which says it is English,
@@ -2189,32 +2209,43 @@ and by Back.
 Every hit must name the puzzle's plain address and its title, the stand-in must have heard of no change of the address, and no hit may hold a bird's name or the mark of the card's history entry.
 Each of these ends by making the stand-in speak.
 
-The group after it is about the count without cookies, with the counter's stand-in of count.spec.ts and a views address set, which the build ships empty.
+The group after it is about the count without cookies, with the counter's stand-in of count.spec.ts.
+Everything of a game goes to the visits address, and the requests are read in the order they left.
 For a visitor who has not answered and for one who declined,
-a game that is won is one `wingsearch-birdle-start-<number>` at the first guess and one `wingsearch-birdle-finish-<number>` at the end,
-with the number the page shows:
-none for opening the page,
-for typing,
+a game that is won at the fourth guess is Birdle's own line (`/birdle`) with the visit,
+`birdle-try-1-unsuccessful` to `birdle-try-3-unsuccessful` and `birdle-try-4-successful`,
+and no other end:
+none for typing,
 for the two sheets,
-for a later guess,
 a hint,
-a share,
-or for a page loaded again in the middle of the game or after it.
-A game lost after eight guesses and a game given up, on the next day with the page left open, are each one start and one finish, under the new day's number.
-Every request is the path or one of those fixed names with the two marks the counter reads,
+a share or the results,
+and a page loaded again in the middle of the game or after it is a visit and Birdle's line and tells nothing of the game it draws.
+A game lost at the limit is every guess as one that did not solve the puzzle and then `birdle-out-of-tries`,
+the guess before its end;
+the next day's game,
+with the page left open,
+has the names the day before had and no second `/birdle`.
+A game given up is `birdle-gave-up` after its guesses; before the first guess the page offers no way to give up.
+Every request is a path or one of the names of the list the test makes from the game's limit of guesses,
+with the two marks the counter reads,
 and holds no bird,
 no typed letter,
-no number of guesses and no result;
+no puzzle's number and no day;
 the browser keeps the game and,
 where one was given,
 the answer about cookies,
 and the game's record has no mark of anything sent.
-After Accept Google's tag gets its events as before and the count the same two.
-With storage refused the game is played and counted;
-after "Clear my results" the day's game played again on the same page is no second start or finish,
-and a game whose results were cleared half-way and that is then played to its end is the one start and its finish;
-and two browsers with one name are two starts and two finishes,
-each marked as an event and none with `ns`.
+After Accept Google's tag gets its six events as before and the count what it gets without.
+With a views address too, that address is sent the view of the puzzle's page and nothing of a game.
+With storage refused the game is played and counted,
+and counted again from its first guess once the page is loaded again;
+after "Clear my results" the day's game played again on the same page tells nothing a second time,
+a game whose results were cleared half-way tells the guesses beyond those it had told and how it ends,
+and results cleared and the page loaded again are a game told from its first guess;
+a guess made while the page is out of sight is told like any other;
+and two browsers with one name each send their own requests by the same names,
+each event marked as one and none with `ns`.
+What the counter makes of a name that the same browser name behind the same internet address sends again is the counter's own, and no test shows it.
 
 [daily-card.spec.ts](daily-card.spec.ts) is a bird's card opened over the puzzle.
 A guess's row has one button,
