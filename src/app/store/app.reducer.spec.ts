@@ -516,7 +516,7 @@ describe('appReducer', () => {
       const right = fanArtBirds(search({ fanArt: true, beak: { left: false, right: true } }))
       const left = fanArtBirds(search({ fanArt: true, beak: { left: true, right: false } }))
 
-      expect(right.length).toBe(139)
+      expect(right.length).toBe(140)
       right.forEach(card => expect(['R', 'LR']).toContain(card['Beak direction']))
       expect(right.map(card => card.id)).not.toContain(ABBOTTS_BOOBY)
       expect(left.map(card => card.id)).toContain(ABBOTTS_BOOBY)
