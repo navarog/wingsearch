@@ -1484,7 +1484,8 @@ opened by a press,
 by the keyboard and under the mouse alone,
 with every link of the plate's credit taking a press;
 the box of a bonus card's dialog beside what holds the card's texts at 1536×730;
-the keyboard coming to the mark of a hummingbird's page in sight under the page's bar at 1536×730;
+the keyboard coming to the mark of a hummingbird's page in sight under the page's bar at 1536×730,
+on the page as the browser leaves it and on a page that stands with the mark half under the bar;
 the open box closing when the page is scrolled until its mark is under the page's bar,
 and the cross leaving the card after it;
 no mark on a card that is printed throughout,
@@ -2977,8 +2978,12 @@ So every ruling, in every place the site shows one, has a small mark after its s
   So a mark that Shift+Tab came up to stood under the bar,
   with the keyboard on it and no box:
   14 of the 62 marks that Shift+Tab stopped on up a bird's page at 1000×600,
-  and the mark of a hummingbird's page in a window from 1424px wide and 705 to 746px tall,
+  and the mark of a hummingbird's page that ends before the part about the bird,
+  in a window from 1424px wide and 705 to 746px tall,
   where Tab comes to it from the links under the card.
+  Such a page ends soon after those links, so the scroll for them stops at the page's end and leaves the mark half under the bar.
+  A page that goes on with the part about the bird is tall enough for the browser to put the links in the window's middle.
+  The mark is then wholly out of what scrolls, and the browser brings it back to the window's middle, or as near to it as the page goes, clear of the bar by itself.
   With the room such a mark stands 8px under the bar's foot and shows its box.
   The room is for what is brought into view and for nothing else:
   a press with a mouse or a finger on a mark near the bar moves nothing,

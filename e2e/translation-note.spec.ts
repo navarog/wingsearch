@@ -4,8 +4,8 @@ import { Locator, Page } from '@playwright/test'
 import { test, expect, tiles, birdTile, searchBox } from './fixtures'
 import { visitor, leave, events, heard } from './analytics-stand-in'
 import { FORM_ADDRESS, form, noTabs, tabs, takesPress } from './correction-form'
-import { withLanguages } from './made-up-languages'
-import { BEHAVIORIST, CUCKOO, HUMMINGBIRD, LIST, MACAW, OSPREY, OWL, TEXTS, WEAVER, WORDS, german } from './translated-cards'
+import { languageFile, withLanguages } from './made-up-languages'
+import { BEHAVIORIST, CUCKOO, HUMMINGBIRD, LIST, MACAW, OSPREY, OWL, TEXTS, WEAVER, WORDS, change, german } from './translated-cards'
 
 // The note on a card's texts that are not a printed edition's. A language can hold a machine's
 // translation, a name from Wikidata or a wording by players, and a card with such a text has one
@@ -106,9 +106,9 @@ const formOf = (kind: Kind, found: Row) => ({
   language: 'de', card: String(kind.id), field: found.field, current: found.current,
 })
 
-/** Opens a card's own view in the made-up German, with the note's words in German or left English. */
-async function open(page: Page, id: number, german_ = true) {
-  const made = await withLanguages(page, LIST, german(german_))
+/** Opens a card's own view in the made-up German, with the note's words in German or left English, or in a German of the test's own. */
+async function open(page: Page, id: number, german_ = true, files = german(german_)) {
+  const made = await withLanguages(page, LIST, files)
   await noTabs(page)
   await page.goto(`./card/${id}?lang=de`)
   await expect(page.locator('html')).toHaveAttribute('lang', 'de')
@@ -646,9 +646,35 @@ test.describe('at 1536x730, in a bonus card\'s dialog', () => {
 
 // On a hummingbird's page the mark ends the lines beside the card, and the keyboard comes to it from
 // the links under the card, further down: in a window that is wide and low the page has scrolled for
-// those, and the browser brings the mark back into view. It stops as soon as the mark is inside what
-// scrolls, whose top is under the page's bar, and a mark that the bar hides has no box. The mark
-// keeps the bar's room free over itself, so it is in sight under the bar and shows its box.
+// those, and the browser brings the mark back into view. How it does that goes by what the scroll
+// for the links has left of the mark. A mark that is wholly out of what scrolls is put in the
+// window's middle. A mark of which something is still inside is brought in by the nearer edge, and
+// the browser stops as soon as the mark is inside what scrolls, whose top is under the page's bar;
+// a mark that the bar hides has no box. So the mark keeps the bar's room free over itself, and is in
+// sight under the bar and shows its box either way.
+//
+// Which of the two a page gives goes by how tall it is. A page that ends soon after the links cannot
+// scroll far, and the mark is left half under the bar. A page that goes on with the part about the
+// bird is tall enough for the links to be put in the window's middle, and the mark is then out of
+// sight. Which cards have that part changes with every batch of it, so neither test goes by what a
+// named card's page holds. The first holds the stand-in's hummingbird to the outcome, whatever the
+// browser does on its page. The second has the mark half under the bar when the keyboard comes to
+// it: on a hummingbird's page that ends before the part, while the build has one, where the browser
+// leaves it so by itself, and wherever it does not, the test moves the page there.
+const data = (...file: string[]) => JSON.parse(readFileSync(join(SITE, 'assets', 'data', ...file), 'utf8'))
+/** The cards whose page goes on with the part about the bird, by scientific name, as the build's list has them. */
+const PART: { [scientific: string]: string } = data('bird-side', 'index.json').birds
+/** The hummingbirds of the build whose page ends before that part, by id. */
+const ENDS_SOON = (data('hummingbirds.json') as { id: number, 'Scientific name': string }[])
+  .filter(card => !(card['Scientific name'] in PART)).map(card => card.id).sort((a, b) => a - b)
+/** What of the mark's height stands above the foot of the page's bar, in pixels, and whether any of the mark is inside what scrolls. */
+const atTheBar = (page: Page) => mark(page).evaluate(el => {
+  const scroller = el.closest('.card-page')
+  const bar = scroller.querySelector('app-card-page-bar').getBoundingClientRect().bottom
+  const at = el.getBoundingClientRect()
+  return { underTheBar: Math.max(0, Math.round(bar - at.top)), inside: at.bottom > scroller.getBoundingClientRect().top }
+})
+
 test.describe('at 1536x730, with the keyboard', () => {
   test.use({ viewport: { width: 1536, height: 730 } })
   test('a hummingbird\'s page: Tab comes to the mark in sight under the page\'s bar, and its box opens', async ({ page, isMobile }) => {
@@ -656,12 +682,43 @@ test.describe('at 1536x730, with the keyboard', () => {
     await open(page, HUMMINGBIRD)
     for (let tab = 0; tab < 20 && !(await mark(page).evaluate(el => el === document.activeElement)); tab++) await page.keyboard.press('Tab')
     await expect(mark(page)).toBeFocused()
-    const at = await mark(page).evaluate(el => {
-      const bar = el.closest('.card-page').querySelector('app-card-page-bar').getBoundingClientRect().bottom
-      return { underTheBar: Math.max(0, Math.round(bar - el.getBoundingClientRect().top)), scrolled: el.closest('.card-page').scrollTop > 0 }
-    })
-    // The page had scrolled for the links under the card, and the mark is whole under the bar's foot.
-    expect(at).toEqual({ underTheBar: 0, scrolled: true })
+    // Wherever the browser has put the page for it, the mark is whole under the bar's foot, in the window.
+    expect((await atTheBar(page)).underTheBar, 'pixels of the mark above the bar\'s foot').toBe(0)
+    await expect(mark(page)).toBeInViewport({ ratio: 1 })
+    await expect(box(page)).toBeVisible()
+    expect((await placed(page)).inside).toBe(true)
+  })
+
+  test('a hummingbird\'s page with the mark half under its bar: Tab brings the mark under the bar\'s foot, and its box opens', async ({
+    page, isMobile,
+  }) => {
+    test.skip(isMobile, 'a window of this width is a desktop\'s')
+    // A hummingbird whose page ends before the part about the bird, with a name from Wikidata as the stand-in's own has.
+    const id = ENDS_SOON[0] ?? HUMMINGBIRD
+    const made = change()
+    await open(page, id, true, { de: languageFile('de', { ...made, birds: { ...made.birds, [id]: made.birds[HUMMINGBIRD] } }) })
+    // The keyboard to the last link under the card, for which the page scrolls.
+    const last = dialog(page).locator('app-species-links a').last()
+    for (let tab = 0; tab < 20 && !(await last.evaluate(el => el === document.activeElement)); tab++) await page.keyboard.press('Tab')
+    await expect(last).toBeFocused()
+    // Where that scroll has left the mark half under the bar, the page is as the browser left it. Where it has
+    // not, the page is moved there as a wheel moves it, with room lent at its end, as a longer page has.
+    const half = async () => { const at = await atTheBar(page); return at.underTheBar > 0 && at.inside }
+    if (!(await half())) {
+      await mark(page).evaluate(el => {
+        const scroller = el.closest('.card-page')
+        const more = document.createElement('div')
+        more.style.cssText = 'flex: none; height: 100vh; pointer-events: none'
+        scroller.appendChild(more)
+        const at = el.getBoundingClientRect()
+        scroller.scrollTop += at.top - (scroller.querySelector('app-card-page-bar').getBoundingClientRect().bottom - at.height / 2)
+      })
+    }
+    expect(await half(), 'the mark is half under the bar when the keyboard comes to it').toBe(true)
+    await page.keyboard.press('Tab')
+    await expect(mark(page)).toBeFocused()
+    expect((await atTheBar(page)).underTheBar, 'pixels of the mark above the bar\'s foot').toBe(0)
+    await expect(mark(page)).toBeInViewport({ ratio: 1 })
     await expect(box(page)).toBeVisible()
     expect((await placed(page)).inside).toBe(true)
   })

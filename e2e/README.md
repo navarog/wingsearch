@@ -2333,7 +2333,16 @@ and every line of the credit's links that is in sight takes a press at its middl
 a press moves the page up for the box,
 and under the mouse alone nothing moves.
 In a bonus card's dialog at 1536x730 the box stands beside what holds the card's texts, at the window's foot, and the mark stays where it is.
-At 1536x730 Tab comes to the mark of a hummingbird's page after the links under the card, for which the page has scrolled: the mark is whole under the page's bar and its box opens.
+At 1536x730 Tab comes to the mark of a hummingbird's page after the links under the card, for which the page has scrolled: the mark is whole under the page's bar, in the window, and its box opens.
+Two tests hold that, because the browser brings the mark back in one of two ways.
+On a page that goes on with the part about the bird,
+as the page of the stand-in's hummingbird does,
+the mark is wholly out of sight and is put in the window's middle:
+the first test takes that page as the browser leaves it.
+On a page that ends before that part the scroll for the links stops at the page's end with the mark half under the bar, which is what the room over the mark is for.
+The second test takes the first hummingbird of the build whose page has no such part, by the build's own list, and gives it the name from Wikidata that the stand-in's hummingbird has.
+Where the browser has not left the mark half under the bar, also on the day no hummingbird is left without the part, that test moves the page there itself, as a wheel moves it.
+Neither test goes by what a named card's page holds: the pages of the part come in batches.
 On a bird's page and on a hummingbird's the open box is scrolled with its page,
 12px a step:
 it is never over the page's bar,
