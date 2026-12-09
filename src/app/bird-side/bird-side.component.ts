@@ -4,6 +4,7 @@ import { DEFAULT_LANGUAGE } from '../store/languages'
 import { TranslatePipe } from '../translate.pipe'
 import { BirdSightings } from '../bird-sightings/bird-sightings.service'
 import { FRAME_WORDS, MapFrame, View } from '../bird-sightings/map-frame'
+import { sectionAt, sectionOf } from '../count-families'
 import { CountService } from '../count.service'
 import { BASE_FROM, BASE_TO, readBase, readPart } from './bird-side-markup'
 import { BirdSide, BirdSideService } from './bird-side.service'
@@ -251,7 +252,7 @@ export class BirdSideComponent implements OnChanges, OnDestroy {
    */
   private turned(to: View) {
     // Only a visitor turns the frame: by a chip, an arrow or a finger that goes sideways.
-    this.count.used('bird-map-switched')
+    this.count.used('bird-map-switched', to)
     const [from, next] = [this.map, this.maps[to] ?? null]
     this.map = next
     const [out, into] = [from && this.marksOf(from), next && this.marksOf(next)]
@@ -418,11 +419,11 @@ export class BirdSideComponent implements OnChanges, OnDestroy {
     // The row at the part's end: the bird's pages on other sites.
     const species = !!link?.closest('nav.sx-links')
     if (link && this.jumps.has(link))
-      this.count.used('bird-part-jump')
+      this.count.used('bird-part-jump', sectionAt(this.host, this.jumps.get(link)))
     else if (link)
       this.count.used(species ? 'link-species' : 'link-source')
     else if (on.closest?.('button[popovertarget]:not([popovertargetaction="hide"])'))
-      this.count.used('bird-part-box')
+      this.count.used('bird-part-box', sectionOf(on))
   }
 
   // ---- a box behind a small "i" ----

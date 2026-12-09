@@ -5,6 +5,7 @@ import { MatExpansionPanelHeader } from '@angular/material/expansion'
 import { MatSelect } from '@angular/material/select'
 import { SliderComponent } from '@angular-slider/ngx-slider'
 import { Subscription } from 'rxjs'
+import { CountSearch } from './count-search'
 import { ControlName, CountService } from './count.service'
 
 /**
@@ -13,14 +14,21 @@ import { ControlName, CountService } from './count.service'
  *     <span appCount="filter-nest" …>
  *
  * The value is a name of the service's list of controls (`CONTROL_NAMES`), and the service sends
- * nothing for any other string. The directive hands over that name and nothing else: nothing of
- * the element, of what it shows or of what was typed into it. The service sends a name once for
- * a page load.
+ * nothing for any other string. Where the control has a family (count-families.ts), the template
+ * says beside it which one of the site's own things the control stands for, as the data has it:
+ *
+ *     <span appCount="filter-nest" [countOf]="button.nest" …>
+ *
+ * The service looks that value up in the site's own list and sends nothing for one the list does
+ * not have. The directive hands over the name and that value and nothing else: nothing of the
+ * element, of what it shows or of what was typed into it. The service sends a name once for a
+ * page load.
  *
  * What using a control is follows the control:
  *
  *   - a text field (`input`, `textarea`): something was typed into it, which is the browser's
- *     `input` event. A text the page itself puts into the field is none;
+ *     `input` event. A text the page itself puts into the field is none. The search field's
+ *     family is what the typing came to, which is known when it rests (`CountSearch`);
  *   - a slider (`ngx-slider`): the visitor moved a handle to another value (`userChange`);
  *   - the header of an expansion panel: the panel was opened. The header opens it on a click and
  *     on Enter and Space, and nothing else in the app opens one;
@@ -48,13 +56,24 @@ export class CountDirective implements OnInit, OnDestroy {
   private option = inject(MatOption, { self: true, optional: true })
   private choices = inject(MatAutocomplete, { self: true, optional: true })
   private slider = inject(SliderComponent, { self: true, optional: true })
+  private searches = inject(CountSearch)
 
   /** The control's name: one of the service's list. */
   @Input({ required: true }) appCount: ControlName
+  /** Which one of the site's own things the control stands for, where its name has a family: a value of the site's data. */
+  @Input() countOf: unknown
 
   private heard: Subscription | null = null
   private listening: string | null = null
-  private readonly tell = () => this.count.used(this.appCount)
+  // A control without a family is handed over by its name alone, as it always was.
+  private readonly tell = () => this.countOf === undefined
+    ? this.count.used(this.appCount)
+    : this.count.used(this.appCount, this.countOf as never)
+  private readonly typed = () => {
+    this.tell()
+    if (this.appCount === 'search-typed')
+      this.searches.typed()
+  }
 
   ngOnInit(): void {
     if (this.header)
@@ -69,13 +88,17 @@ export class CountDirective implements OnInit, OnDestroy {
       this.heard = this.slider.userChange.subscribe(this.tell)
     else {
       this.listening = /^(INPUT|TEXTAREA)$/.test(this.host.tagName) ? 'input' : 'click'
-      this.zone.runOutsideAngular(() => this.host.addEventListener(this.listening, this.tell))
+      this.zone.runOutsideAngular(() => this.host.addEventListener(this.listening, this.heardOn()))
     }
   }
 
   ngOnDestroy(): void {
     this.heard?.unsubscribe()
     if (this.listening)
-      this.host.removeEventListener(this.listening, this.tell)
+      this.host.removeEventListener(this.listening, this.heardOn())
+  }
+
+  private heardOn() {
+    return this.listening === 'input' ? this.typed : this.tell
   }
 }

@@ -56,7 +56,7 @@ as leaving it too. -->
       @if (group.card; as card) {
         <p class="card-page" [appSentence]="group.line.words" [fill]="group.line.fill">
           <ng-template appPart="card">
-            <a class="card-link" appAnalyticsEvent="Ruling card link" [eventLabel]="cardName(card)"
+            <a class="card-link" appAnalyticsEvent="Ruling card link" appCount="card-link" [eventLabel]="cardName(card)"
               routerLink="/card/{{card.id}}" [innerHTML]="cardName(card) | iconize" [appEnglish]="nameInEnglish(card)"></a>
           </ng-template>
         </p>
@@ -74,7 +74,7 @@ as leaving it too. -->
                     <span [appEnglish]="rulingTexts.headingInEnglish(entry.name)" [innerHTML]="rulingTexts.heading(entry.name) | iconize"></span>
                   } @else {
                     @for (card of entry.cards; track card.id) {
-                      <a class="card-link" appAnalyticsEvent="Ruling card link" [eventLabel]="cardName(card)"
+                      <a class="card-link" appAnalyticsEvent="Ruling card link" appCount="card-link" [eventLabel]="cardName(card)"
                         routerLink="/card/{{card.id}}" [innerHTML]="cardName(card) | iconize" [appEnglish]="nameInEnglish(card)"></a>
                     }
                   }
@@ -101,7 +101,7 @@ as leaving it too. -->
                 <div class="ruling-cards">
                   <span class="label" appWords="Applies to" after=":"></span>
                   @for (card of shownCards(entry); track card.id) {
-                    <a class="card-link" appAnalyticsEvent="Ruling card link" [eventLabel]="cardName(card)"
+                    <a class="card-link" appAnalyticsEvent="Ruling card link" appCount="card-link" [eventLabel]="cardName(card)"
                       routerLink="/card/{{card.id}}" [innerHTML]="cardName(card) | iconize" [appEnglish]="nameInEnglish(card)"></a>
                   }
                   @if (entry.cards.length > CARD_LIMIT) {

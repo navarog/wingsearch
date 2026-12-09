@@ -1,5 +1,6 @@
 import { DOCUMENT } from '@angular/common'
 import { Injectable, InjectionToken, inject } from '@angular/core'
+import { Family, Members, SHOWN_IN, cardOf, isFamily, memberName } from './count-families'
 import { GUESS_LIMIT } from './daily/daily-limit'
 import { DAILY_NAME, isDailyUrl } from './daily/daily-route'
 import { isRulingsUrl } from './store/router'
@@ -77,11 +78,16 @@ const END_NAMES = { lost: 'birdle-out-of-tries', gave: 'birdle-gave-up' }
 export type GameEnd = keyof typeof END_NAMES
 
 /**
- * The controls of the site whose use is counted, each by a name of its own. This is the one list
- * of them, and its type is what a template or a component can hand the service: no other string
- * is sent for a control. A name says which control was used and nothing more: nothing that was
- * typed, no card and no card's number, no ruling, no value a slider or a field was set to, no
- * language, no bird and no day. Small letters and hyphens, and no digit.
+ * The controls of the site whose use is counted, each by a fixed name of its own. This is the one
+ * list of them, and its type is what a template or a component can hand the service: no other
+ * string is sent for a control. A fixed name says which control was used and nothing more.
+ * Small letters and hyphens, and no digit.
+ *
+ * Some controls have a family as well (count-families.ts): beside the fixed name, which says that
+ * the control was used, a second name says which one of the site's own things it was, the food of
+ * the row of foods or the section of a bird's part. A member comes from a list of the site and
+ * never from the visitor: nothing that was typed, no value a slider or a field was set to, no
+ * ruling, no bird of a game of Birdle and no day is in any name.
  *
  * What each name is sent by is the table of the guide ("The count without cookies"), which
  * test/count.test.mjs holds to this list, name for name.
@@ -110,6 +116,7 @@ export const CONTROL_NAMES = [
   'card-opened-bird',
   'card-opened-hummingbird',
   'card-opened-bonus',
+  'card-link',
   // A card's page.
   'card-words-fold',
   'related-rulings-fold',
@@ -133,6 +140,25 @@ export type ControlName = typeof CONTROL_NAMES[number]
 const CONTROLS: ReadonlySet<string> = new Set(CONTROL_NAMES)
 
 /**
+ * The screens of the site whose drawing is counted, each by a fixed name: the list, the rules
+ * question page, the page of a card by the card's kind, and a bird's or a hummingbird's page by
+ * whether it ends with the part about the bird. Birdle has no name here: it has its own line, the
+ * path `/birdle`. A view is counted without a press, also when an address opened it.
+ *
+ * The three names of a card's page have a family each: the card, by its number.
+ */
+export const VIEW_NAMES = [
+  'view-list',
+  'view-rulings',
+  'view-card-bird',
+  'view-card-hummingbird',
+  'view-card-bonus',
+  'view-bird-part',
+  'view-no-bird-part',
+] as const
+export type ViewName = typeof VIEW_NAMES[number]
+
+/**
  * Counts visits without cookies, for every visitor, whatever they answered about Google Analytics.
  *
  * One small request to GoatCounter's `/count` address when a page is first seen: the path `/`,
@@ -142,13 +168,20 @@ const CONTROLS: ReadonlySet<string> = new Set(CONTROL_NAMES)
  * `birdle-try-4-successful`), and one for a game that ends unsolved (`birdle-out-of-tries`,
  * `birdle-gave-up`). And one for a control of the site the first time a visitor uses it after a
  * page has loaded, by the control's name (`filter-nest`, `card-opened-bird`): the names are the
- * list `CONTROL_NAMES`. No name holds a bird, a card, a puzzle's number, a day or anything typed.
+ * list `CONTROL_NAMES`. One for a screen the first time it is drawn after a page has loaded
+ * (`view-list`, `view-card-bird`): the list `VIEW_NAMES`. And one for which of the site's own
+ * things it was, where the control or the screen has a family (count-families.ts): the food of
+ * the row of foods (`filter-food-fish`), the card whose page is drawn, by its number
+ * (`view-card-bird-182`), the language the site is shown in (`language-shown-de`). No name holds
+ * anything typed, a value of a slider, a ruling, a bird or a number of Birdle, or a day.
  * With a views address set, one more for each page that is opened (`wingsearch-view-list`,
  * `-card`, `-rulings`, `-birdle`), which goes to that address and is all that does.
  *
- * Every word that is sent is written here. The service is never handed an address, a title or a
- * card: of a page it is handed its kind, of a game the number of a guess, whether it solved the
- * puzzle and how a game ended otherwise, and of a control its name, one of the list's. Of the
+ * Every fixed name that is sent is written here, and a member's name is made by count-families.ts
+ * from the site's own lists. The service is never handed an address or a title: of a page it is
+ * handed its kind and, for a card's, the card's number, of a game the number of a guess, whether
+ * it solved the puzzle and how a game ended otherwise, of a control its name, one of the list's,
+ * and with it a value of the site's data, which is sent only if the data has it. Of the
  * page's own address it reads the host name and the origin, to tell the published site from a
  * build somewhere else, and of the page the visitor came from it keeps the host. It sets no
  * cookie and writes nothing in the browser, and the
@@ -190,12 +223,18 @@ export class CountService {
   private shown: PageKind = 'list'
   private under: PageKind = 'list'
 
-  /** The controls that were counted since the page loaded: each is counted once for a page load. */
-  private counted = new Set<ControlName>()
+  /** The names of use that were sent since the page loaded: each is sent once for a page load. */
+  private counted = new Set<string>()
+  /** What the router is at, and the code of the words the site is shown in: each is told when it is known and the page has been seen. */
+  private at: { kind: PageKind, card?: number } | null = null
+  private words: string | null = null
 
-  /** When the last requests left, the ones that wait for their turn, and the timer that will send them. */
+  /**
+   * When the last requests left, the ones that wait for their turn, and the timer that will send
+   * them. One that waits with a card's own name says so (`own`): it gives way to a fixed name.
+   */
   private left: number[] = []
-  private waiting: (() => void)[] = []
+  private waiting: { go: () => void, own?: string }[] = []
   private timer: number | null = null
 
   /**
@@ -224,6 +263,8 @@ export class CountService {
       this.send(this.visits, from ? { p: '/', r: from } : { p: '/' })
       this.puzzle()
       this.view(this.shown)
+      this.tellDrawn()
+      this.tellWords()
     }
     document.addEventListener('visibilitychange', seen)
     seen()
@@ -282,15 +323,85 @@ export class CountService {
    * of the list sends nothing. The counter counts a name once for a visitor in eight hours, so
    * a second request would add nothing. Nothing is kept for "once" but the names in memory.
    * A page that was never in sight has no visit, and tells of no control either.
-   * (`CountDirective` is how a template says it: `appCount="filter-nest"`.)
+   *
+   * Where the control has a family, `member` is which one of the site's own things it was: the
+   * food of the row of foods, the section of a bird's part. Its name follows the control's, once
+   * for a page load too, so the control's own name goes on counting every use of the control and
+   * the members say how the uses are shared out. A member the site's data does not have sends
+   * nothing, and the control's name is sent all the same.
+   * (`CountDirective` is how a template says it: `appCount="filter-nest" [countOf]="button.nest"`.)
    */
-  used(control: ControlName) {
-    if (!CONTROLS.has(control) || this.counted.has(control))
+  used<Control extends ControlName>(control: Control, member?: Control extends Family ? Members[Control] : never) {
+    if (!CONTROLS.has(control))
       return
-    // A name that could not be sent (the page was not seen yet, or too many wait for their turn)
-    // is not held against the control: its next use is counted.
-    if (this.event(control))
-      this.counted.add(control)
+    this.once(control)
+    const name = isFamily(control) ? memberName(control, member) : undefined
+    if (name)
+      this.once(name)
+  }
+
+  /**
+   * The router is at a page of this kind: for a card's, at the card with this number. Counts the
+   * screen that is drawn, by a fixed name, once for a page load: the list, the rules question
+   * page, or a card's page by the card's kind, and for a bird or a hummingbird whether its page
+   * ends with the part about the bird. A card's page is also counted by the card's number, once
+   * for each card. Birdle has its own line and no name here. A number no card has is the list,
+   * which is what the app shows there.
+   *
+   * No press is needed: a page that an address opened is counted like one a press opened. It is
+   * not counted before the page has been seen, and then for what is drawn at that moment.
+   */
+  drawn(kind: PageKind, card?: number) {
+    this.at = { kind, card }
+    if (this.seen)
+      this.tellDrawn()
+  }
+
+  /**
+   * The site is shown in the words of this code: at the start, once the words asked for are on
+   * the page, and again when a visitor has picked others. Sent once for a page load for each
+   * code, and not at all for a code the site's list does not have.
+   */
+  shownIn(code: string) {
+    this.words = code
+    if (this.seen)
+      this.tellWords()
+  }
+
+  private tellDrawn() {
+    if (!this.at)
+      return
+    const { kind, card } = this.at
+    const named = kind === 'card' ? cardOf(card) : undefined
+    if (named) {
+      const page: ViewName = `view-card-${named.kind}`
+      this.once(page)
+      if (named.kind !== 'bonus')
+        this.once(named.part ? 'view-bird-part' : 'view-no-bird-part')
+      this.once(memberName(page, card), true)
+    } else if (kind === 'rulings') {
+      this.once('view-rulings')
+    } else if (kind !== 'birdle') {
+      this.once('view-list')
+    }
+  }
+
+  private tellWords() {
+    const name = this.words === null ? undefined : memberName(SHOWN_IN, this.words)
+    if (name)
+      this.once(name)
+  }
+
+  /**
+   * Sends a name of use unless it was sent since the page loaded. A name that could not be sent
+   * (the page was not seen yet, or too many wait for their turn) is not held against it: the next
+   * use, or the next drawing, is counted. `own` marks a card's own name.
+   */
+  private once(name: string | undefined, own = false) {
+    if (!name || this.counted.has(name))
+      return
+    if (this.event(name, own))
+      this.counted.add(name)
   }
 
   /**
@@ -306,9 +417,12 @@ export class CountService {
     this.send(this.visits, from ? { p: PUZZLE_PATH, r: from } : { p: PUZZLE_PATH })
   }
 
-  /** What is told of a game or of a control goes where the visit went, and not before it: a page that was never in sight has no visit. */
-  private event(name: string): boolean {
-    return this.seen && this.send(this.visits, { p: name, e: 'true' })
+  /**
+   * What is told of a game, of a control or of a screen goes where the visit went, and not before
+   * it: a page that was never in sight has no visit.
+   */
+  private event(name: string, own = false): boolean {
+    return this.seen && this.send(this.visits, { p: name, e: 'true' }, own ? name : undefined)
   }
 
   private view(kind: PageKind) {
@@ -338,7 +452,7 @@ export class CountService {
   }
 
   /** Sends a request in its turn, and says whether it will be sent: not from another host or a frame, and not behind too many others. */
-  private send(address: string, fields: Record<string, string>): boolean {
+  private send(address: string, fields: Record<string, string>, own?: string): boolean {
     const w = this.window
     if (w.location.hostname !== LIVE_HOST)
       return false
@@ -361,18 +475,31 @@ export class CountService {
       } catch {
         // Nor does a browser that will not make the request at all.
       }
-    })
+    }, own)
   }
 
   /**
    * Sends at once what the counter's limit has room for, and the rest when it has: no more than
    * four requests leave in any second and a tenth. A visitor who opens five cards in a second
    * would otherwise have the fifth view refused. Nothing is kept for this but the times in memory.
+   *
+   * Sixteen wait at the most. What finds no room is dropped, and a card's own name goes before
+   * any fixed name does: a fixed name that finds no room takes the place of the newest card's own
+   * name that waits, which is then counted the next time its card is drawn. So a visitor who
+   * goes through fifty cards in a hurry is counted for every control and every kind of page, and
+   * for as many of the cards as the limit let through.
    */
-  private inTurn(go: () => void): boolean {
-    const taken = this.waiting.length < WAITING
+  private inTurn(go: () => void, own?: string): boolean {
+    let taken = this.waiting.length < WAITING
+    if (!taken && !own)
+      for (let at = this.waiting.length - 1; at >= 0 && !taken; at--)
+        if (this.waiting[at].own) {
+          this.counted.delete(this.waiting[at].own)
+          this.waiting.splice(at, 1)
+          taken = true
+        }
     if (taken)
-      this.waiting.push(go)
+      this.waiting.push({ go, own })
     this.drain()
     return taken
   }
@@ -383,7 +510,7 @@ export class CountService {
     this.left = this.left.filter(at => now - at < SPAN)
     while (this.waiting.length && this.left.length < MOST) {
       this.left.push(now)
-      this.waiting.shift()()
+      this.waiting.shift().go()
     }
     if (this.waiting.length && this.timer === null)
       this.timer = w.setTimeout(() => {

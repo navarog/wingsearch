@@ -5373,15 +5373,21 @@ whatever they answered about Google Analytics:
 [src/app/count.service.ts](src/app/count.service.ts) sends one request to GoatCounter's `/count` address when a page is first seen.
 Birdle is counted on a line of its own, and of a game of Birdle a guess and how the game ended, by requests of the same kind to the same address.
 So is the use of a control, by the control's name, the first time after a page has loaded.
+So is a screen that is drawn, by a name of its own, whether a press or an address opened it.
+And beside the name of a control or of a screen a second name can say which one of the site's own things it was:
+the food of the row of foods,
+the card whose page is drawn,
+by its number,
+the language the site is shown in.
 Those requests are the whole count: no script of the counter's is loaded, and Google's tag and this service know nothing of each other.
 
 - **The addresses are two lines of `src/index.html`, and stand nowhere else.**
-  `<meta name="count-visits">` holds this site's own counter, which counts visits, Birdle, what is told of a game and the controls that are used.
+  `<meta name="count-visits">` holds this site's own counter, which counts visits, Birdle, what is told of a game, the controls that are used, the screens that are drawn and the language.
   With its "Sessions" on, one browser name behind one internet address is one visit in eight hours, and is counted once in that time for each other name it sends.
   `<meta name="count-views">` is for a second counter, one that several sites share and that counts every request it is sent: page views by kind.
   **It ships empty, so nothing is sent for a page view.**
   Putting `https://navarog.goatcounter.com/count` into it switches those on.
-  **Nothing of Birdle's own line, of a game or of a control goes to it**, set or empty.
+  **Nothing of Birdle's own line, of a game, of a control, of a screen's own name or of the language goes to it**, set or empty.
   Emptying `count-visits` switches the whole count off, whatever the other line says, and the pages then say nothing about a count.
   **Either line is the whole change: nothing else in the repository names the state a build is in.**
   The pages' words follow the lines,
@@ -5413,25 +5419,29 @@ Those requests are the whole count: no script of the counter's is loaded, and Go
   `/birdle` for Birdle's own line,
   and a name for a guess,
   a game's end,
-  a control that was used or a page view;
+  a control that was used,
+  a screen that was drawn,
+  which one of the site's own things it was or a page view;
   `r`,
   on a visit and on Birdle's line of a page that was loaded on Birdle,
   the site the visitor came from;
-  `e=true` on a guess,
-  a game's end,
-  a control or a page view,
-  which tells the counter that the name is an event and no path;
+  `e=true` on every name that is no path,
+  which tells the counter that the name is an event;
   and `b=153` from an automated browser (`navigator.webdriver`),
   which the counter answers and does not count.
   A guess is `birdle-try-<n>-unsuccessful` or `birdle-try-<n>-successful`, with its number in the game from 1, and a game that no guess solved ends as `birdle-out-of-tries` or `birdle-gave-up`.
   A solved game has its last guess's `-successful` and no other end.
   The names follow `GUESS_LIMIT`:
-  `count.service.spec.ts` makes the list of everything that can be sent from that limit and from the list of the controls (with eight guesses,
+  `count.service.spec.ts` makes the list of everything that can be sent from that limit,
+  from the service's two lists of fixed names and from the site's data (with eight guesses,
   sixteen names of a guess,
   the two ends,
-  the two paths and the 35 names of controls),
+  the two paths,
+  the 36 names of controls,
+  the 7 names of screens and a name for every member of the 17 families),
   and holds the service to it whatever it is handed.
-  **No name holds a bird, a card, the puzzle's number, a day or anything typed**: the one digit in a name is the number of a guess.
+  **No name holds anything typed, a value a slider or a field was set to, a ruling's id, the puzzle's number, a day, or the bird of a guess or of a day of Birdle.**
+  A digit stands in a name in two places: as the number of a guess, and as the number of a card whose page is drawn or that is picked as a bonus filter.
   With a views address a page view is `wingsearch-view-list`, `-card`, `-rulings` or `-birdle`.
   Those names carry the site because that address is shared; the visits address is the site's own, and its names carry none.
   The request is made with `credentials: 'omit'` and `referrerPolicy: 'no-referrer'`: the browser sends no cookie with it, keeps none from the answer, and names no page in a `Referer` header.
@@ -5440,12 +5450,21 @@ Those requests are the whole count: no script of the counter's is loaded, and Go
   its languages,
   and the header `Origin`,
   which names the site's host.
-- **The service is never handed an address, a title or a card.**
-  `AppComponent` tells it the kind of page, one of four words (`pageKind`).
+- **The service is never handed an address or a title.**
+  `AppComponent` tells it the kind of page,
+  one of four words (`pageKind`),
+  and for a card's page the card's number (`cardNumber` in `count-families.ts`):
+  the digits after `/card/` as the router writes them,
+  and nothing else of the address.
+  A number is sent only if the card data has a card with it.
   Birdle's page tells it the number of a guess and whether that guess solved the puzzle (`guessed()`), and how a game ended that no guess solved, one of two words (`ended()`).
   A number that is no whole number from 1 to the game's limit sends nothing, and neither does any other word for an end.
   A control tells it its name, one of the service's own list (`used()`), and a string that is not in the list sends nothing.
-  **Every word that is sent is written in the service**: nobody hands it a name that it does not have.
+  With the name a control can hand over a value of the site's data (the food a button stands for), which is sent only if the family's list has it.
+  **Every fixed name that is sent is written in the service,
+  and a member's name is made in `count-families.ts` from a list of the site's**:
+  nobody hands either a name,
+  and nothing that is handed over is put into a name unread.
   Of the page's own address it reads the host name and the origin.
   Of the page the visitor came from it keeps the host (`https://www.example.com`),
   nothing where that is this site itself,
@@ -5469,15 +5488,9 @@ Those requests are the whole count: no script of the counter's is loaded, and Go
   and the language.
   **Handing the service anything else, or adding a field, changes what the pages may truthfully say** (the last point).
 - **A control that is used is counted by a name of its own, once for a page load.**
-  `CONTROL_NAMES` in the service is the one list of the names, 35 names, and `ControlName` is its type: what `used()` takes and what a template hands over.
+  `CONTROL_NAMES` in the service is the one list of the names, 36 names, and `ControlName` is its type: what `used()` takes and what a template hands over.
   A name is small letters and hyphens.
-  **It says which control was used and nothing more**:
-  nothing that was typed,
-  no card and no card's number,
-  no ruling's id,
-  no value a slider or a field was set to,
-  not the language that was picked,
-  no bird and no day.
+  **A control's fixed name says which control was used and nothing more**: nothing that was typed, no ruling's id, no value a slider or a field was set to, no bird and no day.
   It goes to the visits address as an event (`e=true`), as a guess of Birdle does, the first time its control is used after a page has loaded.
   The service keeps the names it has sent in memory, and nothing is stored.
   A second use sends nothing: the counter counts a name once for a visitor in eight hours, so a second request would add nothing.
@@ -5520,8 +5533,9 @@ Those requests are the whole count: no script of the counter's is loaded, and Go
   on a binding or a value put together in the place of a written name,
   on a name of the list that nothing hands over,
   and on a row of the table below that is not the list's.
-  **A row of buttons has one name.**
-  The eight foods are `filter-food`, and which food was pressed is not told; the four sliders have a name each.
+  **A row of buttons has one name, and a family beside it.**
+  The eight foods are `filter-food`, which counts every use of the row, and the button that was pressed says which food with a name of the family (`filter-food-fish`).
+  The four sliders have a name each and no family: where a handle was moved to is a value, and is never told.
   **A link that leaves the site is counted by its kind**:
   `link-species` for the bird on another site,
   `link-source` for where a ruling,
@@ -5539,7 +5553,10 @@ Those requests are the whole count: no script of the counter's is loaded, and Go
   a chip of a search read as a sentence;
   the help beside the Language list and the "Bird display" list,
   which is drawn only while the search text is `images`;
-  a link from a ruling to a card and a card opened from another card's page or over Birdle;
+  a card opened from the row of bonus cards of another card's page,
+  whose page is counted when it is drawn;
+  a card opened over Birdle,
+  of which nothing is told (below);
   the rules question page's own field,
   its examples and its buttons;
   Birdle's guess box and its questions,
@@ -5549,21 +5566,111 @@ Those requests are the whole count: no script of the counter's is loaded, and Go
   The scrolling of the list is not counted either: no press makes it.
   **A phone and a desk are not told apart**: no name says how the page was laid out.
   The same control has the same name at every width, and the one name a wide window never sends is `related-rulings-fold`, because that fold is drawn up to 760px only.
-  **The list is to stay short.**
-  With what the service could send before (the two paths, sixteen names of a guess, the two ends and the four page views) the 35 names make 59,
-  and `count.service.spec.ts` holds everything the service can send under sixty.
-  So a new name takes the place of one that is given up, or the bound is raised on purpose.
+  **The list of fixed names is to stay short.**
+  `count.service.spec.ts` and `test/count.test.mjs` hold the names of controls under sixty and write the names of screens out.
+  The members are as many as the site's data has, and a card that is added brings its name with it.
   **To count another control**:
   add its name to the list,
   put `appCount` on the control's own element,
   add its row to the table,
-  and read the sentence the pages show ("Which buttons, filters and links get used is counted"):
-  a control that is none of the three makes it untrue.
+  and read the sentence the pages show about what is counted:
+  a control that is none of the things it names makes it untrue.
   `e2e/count-controls.spec.ts` then wants the control pressed in one of its walks (`e2e/controls-walk.ts`), and fails until the walks send every name of the list between them.
+- **A family says which one of the site's own things it was.**
+  A family is a fixed name and the values the site's data has for it, 17 families in [src/app/count-families.ts](src/app/count-families.ts) (the third table below).
+  A member's name is the fixed name, a hyphen and the member in small letters, digits and hyphens (`wild (food)` is `wild-food`, `promoCA` is `promo-ca`).
+  **A member comes from a list of the site and never from the visitor**:
+  the keys the search form's own query has,
+  the numbers the card data gives its cards,
+  the codes of `i18n/languages.json`,
+  the ids the birds' files give the sections of the part about the bird.
+  `memberName()` looks a value up in its family's list as it is handed over and answers with the list's own name for it,
+  so a string the data does not have,
+  a number no card has and a code no language has send nothing,
+  and no value is sent under another family's name.
+  **The fixed names of the first 35 controls are sent as they were**: a family adds a name and takes none away, so the fixed name is the family's total and the members say how it is shared out.
+  Each member is sent once for a page load, after its control's name.
+  A template hands a member over beside the control's name,
+  as a value it has from the component's own lists (`appCount="filter-nest" [countOf]="button.nest"`) or written out (`countOf="birds"`),
+  and the part about the bird hands over the section a press stands in (`sectionOf()`, `sectionAt()`: the id of the `<section>` around it).
+  `test/count.test.mjs` fails on a `countOf` that is put together,
+  on one beside a control that has no family,
+  on a written value the data does not have,
+  and on a list written in code that is not the data's.
+  **What a member of a row of buttons says is which button was pressed, not what the row then filters by.**
+  A food has three states and a press goes to the next: the first press on a food after a page has loaded is counted, which from the form as a first visit shows it is "must have".
+  Whether a food is excluded, and whether a set, a pack or a kind of card was switched on or off, is not told.
+  **A typed search is told by what it came to**, a family of `search-typed`: cards the text found (`text`), the closest names in their place (`names`), a reading as a sentence (`sentence`), or nothing.
+  `CountSearch` ([src/app/count-search.ts](src/app/count-search.ts)) reads it from what the list shows once the typing has rested for a second,
+  because the list follows every letter and a half-typed word finds nothing.
+  Of the text it reads whether there is any; a search that an address or Back brings is told as nothing.
+  **The one thing that plays a tab's part is the frame of a bird's two maps**, and its family is the view that was turned to (`seen`, `range`).
+  **No family**:
+  the sliders,
+  for the reason above;
+  a ruling,
+  whose id is never told;
+  `link-species` and `link-source`,
+  because which site a link leads to is in its address,
+  which is never read;
+  the Language list,
+  whose pick is told by the language the site is then shown in (below);
+  and every control of Birdle.
+- **A screen that is drawn is counted by a fixed name, without a press.**
+  `VIEW_NAMES` in the service is the list,
+  7 names of screens (the second table below):
+  the list,
+  the rules question page,
+  the page of a card by the card's kind,
+  and for a bird or a hummingbird whether its page ends with the part about the bird,
+  which the list in the bundle says.
+  Birdle has no name there: its own line, the path `/birdle`, is that count.
+  `AppComponent` tells the service what the router is at (`drawn()`), when the page loads and at every arrival of the router, so a page that an address opened is counted as one that a press opened.
+  Each name is sent once for a page load, the first time its screen is drawn after the page was seen.
+  An address `/card/<id>` that names no card is the list, which is what the app shows there.
+  The list under a card that a visit started on is counted when the card is left for it.
+  **A card's page is also counted by the card's number**, a family of each of the three kinds (`view-card-bird-182`), once for each card for a page load.
+  **A card opened over Birdle sends none of it**: it is not opened by an address, the router does not move, and nothing of the card is told, whether it is a guess's bird or the day's.
+  A link in such a card to another card leaves Birdle for that card's address, and that card's page is then counted like any card's.
+  **Nothing of this goes to the views address**, which gets what it got: one of four names for a page that is opened, where the address is set.
+- **The language the site is shown in is counted by the site's code for it** (`language-shown-de`),
+  a family without a fixed name:
+  every page that is loaded shows one,
+  so the family's total is the visit.
+  `CountShown` ([src/app/count-shown.ts](src/app/count-shown.ts)),
+  started with the app,
+  tells the service the language whose words are on the page,
+  as `<html lang>` says it:
+  the one a visit starts in,
+  and another once a visitor has picked it and its file has arrived.
+  Where a visit starts in another language than English nothing is told until that language's file is there, so English is not counted for the moment before it.
+  A language whose file cannot be fetched is not told, and neither is the English the page then stays in.
+  **A first visit starts in English whatever the browser's own languages are**: the site reads none of them, so the language of a first visit says nothing of the visitor.
+  Another language at the start is the visitor's own choice of an earlier visit, kept in a cookie once the cookie question was answered, or the `lang` of a link.
+  That the list of languages was opened is still `language-opened`.
+- **What a number of the counter is.**
+  The counter counts a name once for one browser name behind one internet address in eight hours ("Sessions").
+  So the number beside a name is how many such visitors sent it in a day, and never how often a thing was used.
+  `filter-food` is how many used the row of foods and `filter-food-fish` how many pressed fish,
+  and a visitor who pressed two foods is in both members and once in the total:
+  the members of a family add up to its total or to more.
+  `view-card-bird-182` is how many had that card's page drawn, not how often it was opened.
+  A name is sent once for a page load, so a visitor's second page load in those eight hours sends it again and the counter counts it no second time.
+  That is how the counter is described; nothing in the repository has tried it against a counter.
+- **Never more than the limit, and a card's own name is what gives way.**
+  A page that is loaded sends the visit, the name of its screen and the language: three requests where it sent one, and five on a card's own address.
+  The limit of four a second holds for all of it (below), and sixteen requests wait at the most.
+  **Where sixteen wait,
+  a card's own name is dropped before any other name**:
+  one that finds no room is dropped,
+  and a name that is no card's own takes the place of the newest card's own name that waits.
+  A card whose name was dropped is counted the next time its page is drawn.
+  So a visitor who goes through fifty cards in a hurry is counted for every control, every screen and the language, and for as many of the cards as the limit let through.
+  There is no most for a page load beyond that: a visitor who reads through a hundred cards slowly sends a hundred names.
 
 | Name | What sends it | Where | Handed over in |
 | --- | --- | --- | --- |
-| `search-typed` | Something typed into the search field | The search panel | `src/app/search/search.component.html` |
+| `search-typed` | Something typed into the search field | The search panel | `src/app/count-search.ts`, `src/app/search/search.component.html` |
 | `filters-opened` | The filter panel opened, by a press on its header or by Enter or Space there | The search panel | `src/app/search/search.component.html` |
 | `bonus-filter` | A bonus card picked from the list of the field "Search birds by applicable bonus cards" | The filter panel | `src/app/search/search.component.html` |
 | `filter-power` | A button of the row of power colours | The filter panel | `src/app/search/search.component.html` |
@@ -5584,6 +5691,7 @@ Those requests are the whole count: no script of the counter's is loaded, and Go
 | `card-opened-bird` | The tile of a bird pressed | The list | `src/app/display/display.component.html` |
 | `card-opened-hummingbird` | The tile of a hummingbird card pressed | The list | `src/app/display/display.component.html` |
 | `card-opened-bonus` | The tile of a bonus card pressed | The list | `src/app/display/display.component.html` |
+| `card-link` | A link to a card pressed: in a ruling's text, or under a ruling in the list of the cards it applies to | Wherever a ruling is shown | `src/app/applink.directive.ts`, `src/app/ruling-card/ruling-card.component.html`, `src/app/ruling-finder/ruling-finder.component.html` |
 | `card-words-fold` | The line "The card in words", opened or closed | A bird's page | `src/app/bird-card/bird-card-detail/bird-card-detail.component.html` |
 | `related-rulings-fold` | The line of the related rulings, opened or closed | A bird's or a hummingbird's page on a phone | `src/app/bird-card/bird-card-detail/bird-card-detail.component.html` |
 | `ruling-note` | The mark "About this text" beside a ruling pressed | Wherever a ruling is shown | `src/app/ruling-note/ruling-note.component.html` |
@@ -5598,6 +5706,36 @@ Those requests are the whole count: no script of the counter's is loaded, and Go
 | `birdle-sheet` | "How to play" or "Results", and "Your results" of a game that is over | Birdle | `src/app/daily/daily-page.component.html`, `src/app/daily/daily-reveal.component.html` |
 | `birdle-hint` | The button that shows a hint | Birdle | `src/app/daily/daily-page.component.html` |
 | `birdle-share` | The button "Share" of a game that is over | Birdle | `src/app/daily/daily-reveal.component.html` |
+
+| Screen | What is drawn | Reached by |
+| --- | --- | --- |
+| `view-list` | The list of cards, with the search panel | The site's own address or any address the app has no page for, a card that is left for the list, the way back from the rules question page or from Birdle |
+| `view-rulings` | The rules question page | Its link under the search panel, its address, Back and Forward |
+| `view-card-bird` | The page of a bird's card | A tile of the list, a link to the card, the card's address, Back and Forward |
+| `view-card-hummingbird` | The page of a hummingbird's card | A tile of the list, a link to the card, the card's address, Back and Forward |
+| `view-card-bonus` | The dialog of a bonus card | A tile of the list, a link to the card, the card's address, Back and Forward |
+| `view-bird-part` | The page of a bird or a hummingbird that has the part about the bird, by the list in the bundle | With the page of such a card, however it is reached |
+| `view-no-bird-part` | The page of a bird or a hummingbird that has no such part | With the page of such a card, however it is reached |
+
+| Names | Members | Where the members come from | Total |
+| --- | --- | --- | --- |
+| `filter-power-<colour>` | 5: `brown`, `pink`, `white`, `teal`, `yellow` | The keys of `colors` in `defaultQuery()` of `src/app/store/view-address.ts` | `filter-power` |
+| `filter-food-<food>` | 8: `invertebrate`, `seed`, `fruit`, `fish`, `rodent`, `nectar`, `no-food`, `wild-food` | The keys of `food` in `defaultQuery()` of `src/app/store/view-address.ts` | `filter-food` |
+| `filter-nest-<nest>` | 6: `bowl`, `cavity`, `ground`, `none`, `platform`, `wild` | The keys of `nest` in `defaultQuery()` of `src/app/store/view-address.ts` | `filter-nest` |
+| `filter-beak-<side>` | 2: `left`, `right` | The keys of `beak` in `defaultQuery()` of `src/app/store/view-address.ts` | `filter-beak` |
+| `filter-expansions-<set>` | 5: `core`, `european`, `oceania`, `asia`, `americas` | The keys of `expansion` in `defaultQuery()` of `src/app/store/view-address.ts` | `filter-expansions` |
+| `filter-packs-<pack>` | 6: `promo-asia`, `promo-ca`, `promo-europe`, `promo-nz`, `promo-uk`, `promo-us` | The keys of `promoPack` in `defaultQuery()` of `src/app/store/view-address.ts` | `filter-packs` |
+| `filter-card-kinds-<kind>` | 3: `birds`, `hummingbirds`, `bonuses` | The switches of `stats` in `defaultQuery()` of `src/app/store/view-address.ts` that a count chip has | `filter-card-kinds` |
+| `filter-habitats-<habitat>` | 3: `forest`, `grassland`, `wetland` | The keys of `stats.habitat` in `defaultQuery()` of `src/app/store/view-address.ts` | `filter-habitats` |
+| `bonus-filter-<a bonus card's number>` | 61, each a bonus card's number | `id` in `src/assets/data/bonus.json` | `bonus-filter` |
+| `bird-part-jump-<section>` | 10: `lead`, `size`, `habitat`, `food`, `nesting`, `behaviour`, `range`, `conservation`, `fun`, `names` | The sections the row of names leads to in the files of `src/assets/data/bird-side/` | `bird-part-jump` |
+| `bird-part-box-<section>` | 11: `lead`, `size`, `habitat`, `food`, `nesting`, `behaviour`, `range`, `conservation`, `fun`, `names`, `sources` | The ids of the sections in the files of `src/assets/data/bird-side/` | `bird-part-box` |
+| `bird-map-switched-<view>` | 2: `seen`, `range` | The type `View` of `src/app/bird-sightings/map-frame.ts` | `bird-map-switched` |
+| `search-typed-<kind>` | 4: `text`, `names`, `sentence`, `nothing` | `SEARCH_KINDS` in `src/app/count-families.ts` | `search-typed` |
+| `view-card-bird-<a bird card's number>` | 707, each a bird card's number | `id` in `src/assets/data/master.json` | `view-card-bird` |
+| `view-card-hummingbird-<a hummingbird card's number>` | 40, each a hummingbird card's number | `id` in `src/assets/data/hummingbirds.json` | `view-card-hummingbird` |
+| `view-card-bonus-<a bonus card's number>` | 61, each a bonus card's number | `id` in `src/assets/data/bonus.json` | `view-card-bonus` |
+| `language-shown-<code>` | 12: `de`, `da`, `en`, `es`, `fr`, `ja`, `lt`, `nl`, `pl`, `pt`, `tr`, `uk` | `code` in `i18n/languages.json` | `/`, the visit: every page that is loaded shows the site in one language |
 
 - **A visit is counted when the page is first seen**, once for each page that is loaded: a tab opened in the background is no visit until it is looked at (`visibilityState`).
 - **Birdle's own line is the path `/birdle`,

@@ -63,7 +63,7 @@
       (optionSelected)="addBonus($event); bonusInput.value = ''">
       @for (card of filteredBonusCards | async; track card) {
         <mat-option class="bonus-card-option"
-          [value]="card.id">
+          [value]="card.id" appCount="bonus-filter" [countOf]="card.id">
           <app-bonus-card-option [card]="card"></app-bonus-card-option>
         </mat-option>
       }
@@ -89,7 +89,7 @@
     #powerTip="matTooltip">
     <div class="choices" role="group" [attr.aria-label]="words('Toggle birds with a specific power color')">
       @for (color of offeredPowers(); track color) {
-        <span appAnalyticsEvent="Toggle power" [eventLabel]="color" class="pointer shrink" role="button" tabindex="0" appCount="filter-power"
+        <span appAnalyticsEvent="Toggle power" [eventLabel]="color" class="pointer shrink" role="button" tabindex="0" appCount="filter-power" [countOf]="color"
           [appLabel]="powerNames[color]" [attr.aria-pressed]="!!query.colors[color] && powerFilters()"
           [ngClass]="{inactive: !query.colors[color], chosen: query.colors[color] && powerFilters()}"
           (click)="togglePower(color)" (keydown.enter)="press($event)" (keydown.space)="press($event)">
@@ -112,7 +112,7 @@
     #foodTip="matTooltip">
     <div class="choices" role="group" [attr.aria-label]="words('Toggle birds with a specific food cost')">
       @for (button of offeredFoods(); track button.food) {
-        <span appAnalyticsEvent="Toggle food" [eventLabel]="button.eventLabel" class="pointer shrink" role="button" tabindex="0" appCount="filter-food"
+        <span appAnalyticsEvent="Toggle food" [eventLabel]="button.eventLabel" class="pointer shrink" role="button" tabindex="0" appCount="filter-food" [countOf]="button.food"
           [appLabel]="query.food[button.food] === 2 ? '{food} excluded' : button.name" [fill]="{ food: words(button.name) }"
           [attr.aria-pressed]="query.food[button.food] !== 0"
           [ngClass]="{
@@ -141,7 +141,7 @@
         #nestTip="matTooltip">
         <div class="choices" role="group" [attr.aria-label]="words('Toggle birds with a specific nest type')">
           @for (button of nestButtons; track button.nest) {
-            <span appAnalyticsEvent="Toggle nest" [eventLabel]="button.nest" class="pointer shrink" role="button" tabindex="0" appCount="filter-nest"
+            <span appAnalyticsEvent="Toggle nest" [eventLabel]="button.nest" class="pointer shrink" role="button" tabindex="0" appCount="filter-nest" [countOf]="button.nest"
               [appLabel]="button.name" [attr.aria-pressed]="!!query.nest[button.nest] && nestFilters()"
               [ngClass]="{
                 inactive: !query.nest[button.nest],
@@ -239,7 +239,7 @@
         <div class="flex-row choices" role="group" [attr.aria-label]="words('Toggle birds with a specific beak type')"
           appTip="Toggle birds with a specific beak type">
           @for (button of beakButtons; track button.beak) {
-            <span appAnalyticsEvent="Toggle beak" [eventLabel]="button.beak" class="pointer shrink" role="button" tabindex="0" appCount="filter-beak"
+            <span appAnalyticsEvent="Toggle beak" [eventLabel]="button.beak" class="pointer shrink" role="button" tabindex="0" appCount="filter-beak" [countOf]="button.beak"
               [appLabel]="button.name" [attr.aria-pressed]="!!query.beak[button.beak] && beakFilters()"
               [ngClass]="{inactive: !query.beak[button.beak], chosen: query.beak[button.beak] && beakFilters()}"
               (click)="toggleBeak(button.beak)" (keydown.enter)="press($event)" (keydown.space)="press($event)">
@@ -291,7 +291,7 @@
             </mat-select-trigger>
             @for (expansion of supportedExpansions; track expansion) {
               <mat-option class="expansion-option"
-                [value]="expansion.value" appAnalyticsEvent="Toggle expansion" [eventLabel]="expansion.value" appCount="filter-expansions">
+                [value]="expansion.value" appAnalyticsEvent="Toggle expansion" [eventLabel]="expansion.value" appCount="filter-expansions" [countOf]="expansion.value">
                 <span class="option-content">
                   <span class="option-icon">
                     <picture>
@@ -306,7 +306,7 @@
       </div>
       <div class="flex-mgt10 justify-content-unset packs" role="group" [attr.aria-label]="words('Promo packs')">
         @for (button of packButtons; track button.pack) {
-          <span appAnalyticsEvent="Toggle pack" [eventLabel]="button.eventLabel" class="pointer shrink" role="button" tabindex="0" appCount="filter-packs"
+          <span appAnalyticsEvent="Toggle pack" [eventLabel]="button.eventLabel" class="pointer shrink" role="button" tabindex="0" appCount="filter-packs" [countOf]="button.pack"
             appLabel="{pack} promo pack" [fill]="{ pack: words(button.name) }" [attr.aria-pressed]="!!query.promoPack[button.pack]"
             [ngClass]="{inactive: !query.promoPack[button.pack], chosen: query.promoPack[button.pack]}"
             appTip="{pack} promo pack"

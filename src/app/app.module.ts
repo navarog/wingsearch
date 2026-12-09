@@ -48,6 +48,7 @@ import { UnderstoodComponent } from './search/understood/understood.component'
 import { LanguageDialogComponent } from './search/language-dialog/language-dialog.component'
 import { AssetPackDialogComponent } from './search/asset-pack-dialog/asset-pack-dialog.component'
 import { AnalyticsEventDirective } from './analytics-event.directive'
+import { CountShown } from './count-shown'
 import { CountDirective } from './count.directive'
 import { ApplinkDirective } from './applink.directive'
 import { PageLanguage } from './page-language'
@@ -157,6 +158,7 @@ import { SitePlatformLocation } from './browser-history'
     { provide: PlatformLocation, useClass: SitePlatformLocation },
     // `<html lang>` and `<html dir>` follow the language from the first moment on.
     provideAppInitializer(() => inject(PageLanguage).follow()),
+    provideAppInitializer(() => inject(CountShown).follow()),
   ],
   bootstrap: [AppComponent]
   // `entryComponents` was removed with ViewEngine: Ivy resolves dialog components from the

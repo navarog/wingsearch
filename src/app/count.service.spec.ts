@@ -1,7 +1,14 @@
 import { TestBed } from '@angular/core/testing'
+import BonusCards from '../assets/data/bonus.json'
+import HummingbirdCards from '../assets/data/hummingbirds.json'
+import { FAMILIES, Family, SHOWN_IN, cardOf, familyNames, isFamily } from './count-families'
 import {
-  CONTROL_NAMES, COUNT_ADDRESSES, COUNT_WINDOW, COUNT_WORDS, ControlName, CountService, GameEnd, LIVE_HOST, PageKind, countLines, pageKind,
+  CONTROL_NAMES, COUNT_ADDRESSES, COUNT_WINDOW, COUNT_WORDS, ControlName, CountService, GameEnd, LIVE_HOST, PageKind, VIEW_NAMES,
+  countLines, pageKind,
 } from './count.service'
+import { birdCards } from './store/card-data'
+import { LANGUAGE_CODES } from './store/languages'
+import { defaultQuery } from './store/view-address'
 import { GUESS_LIMIT } from './daily/daily-clues'
 import { DAILY_PATH } from './daily/daily-route'
 import { RULINGS_PATH } from './store/router'
@@ -164,7 +171,7 @@ const CONTROLS = [
   'filter-eggs', 'filter-points', 'filter-wingspan', 'filter-food-cost',
   'filter-rulings', 'filter-expansions', 'filter-packs', 'filter-card-kinds', 'filter-habitats', 'filter-reset',
   'language-opened',
-  'card-opened-bird', 'card-opened-hummingbird', 'card-opened-bonus',
+  'card-opened-bird', 'card-opened-hummingbird', 'card-opened-bonus', 'card-link',
   'card-words-fold', 'related-rulings-fold', 'ruling-note',
   'bird-part-jump', 'bird-part-box', 'bird-map-switched',
   'link-species', 'link-source', 'fan-art-submit',
@@ -1044,11 +1051,9 @@ describe('CountService', () => {
       // Small letters in words joined by hyphens, as Birdle's names are, and no digit.
       for (const name of CONTROL_NAMES)
         expect(name).toMatch(/^[a-z]+(-[a-z]+)+$/)
-      // Fewer than sixty names of controls; and with a game of eight guesses, fewer than sixty of
-      // everything the service can send, the four views among them.
+      // Fewer than sixty names of controls. What else the service can send is counted below,
+      // name by name, from the lists and the data ("every name of use").
       expect(CONTROL_NAMES.length).toBeLessThan(60)
-      if (GUESS_LIMIT === 8)
-        expect(EVERY_NAME.length + EVERY_VIEW.length).toBeLessThan(60)
     })
 
     it('is one of four views at the views address, and nothing at all there without one', () => {
@@ -1098,6 +1103,606 @@ describe('CountService', () => {
         expect(url).not.toContain(WORD)
         expect(JSON.stringify(init)).not.toContain(WORD)
       }
+    })
+  })
+
+  // ---- which one, of the site's own things ----
+
+  /** A card of each kind the count tells apart, found in the data as the service finds it. */
+  const A = {
+    birdWithPart: birdCards.find(card => cardOf(card.id).part).id,
+    birdWithout: birdCards.find(card => !cardOf(card.id).part).id,
+    hummingbirdWithPart: HummingbirdCards.find(card => cardOf(card.id).part).id,
+    hummingbirdWithout: HummingbirdCards.find(card => !cardOf(card.id).part).id,
+    bonus: BonusCards[0].id,
+  }
+  /** What is handed over as a member and is none: a visitor's word, a value of another family, a name every object answers to. */
+  const NO_MEMBERS = [
+    WORD, '', ' ', 'Fish', 'FISH', 'fish ', ' fish', 'fish-', 'cost', 'osprey', 'heron', '182', '017', 182.5, -1, 0, NaN, Infinity,
+    20201003, null, undefined, true, {}, ['fish'], () => 'fish', 'constructor', 'toString', '__proto__', 'hasOwnProperty', 'length', 'has',
+  ]
+  /** The families of a control: the control's name is their fixed name. */
+  const CONTROL_FAMILIES = FAMILIES.filter(family => (CONTROL_NAMES as readonly string[]).includes(family))
+  const names = (sent: Sent[]) => sent.map(({ fields }) => fields.p)
+
+  describe('which one of a control\'s own things was used', () => {
+    it('follows the control\'s name as a name of its own: the control\'s name, a hyphen and the member as the site\'s data has it', () => {
+      const { count, sent, said } = browse()
+      count.visit('list')
+
+      count.used('filter-food', 'fish')
+
+      expect(said()).toEqual([visit, told('filter-food'), told('filter-food-fish')])
+      expect(sent[2].url).toBe(`${VISITS}?p=filter-food-fish&e=true`)
+      expect(sent[2].init).toEqual(sent[0].init)
+    })
+
+    it('is sent once for a page load for each member, and the control\'s name once for all of them', () => {
+      const { count, said, pass } = browse()
+      count.visit('list')
+
+      for (let press = 0; press < 12; press++) {
+        count.used('filter-food', 'fish')
+        count.used('filter-food', press % 2 ? 'seed' : 'fish')
+        pass(500)
+      }
+      count.used('filter-nest', 'platform')
+      count.used('filter-food', 'fish')
+      pass(60000)
+      count.used('filter-food', 'seed')
+
+      expect(said()).toEqual([
+        visit, told('filter-food'), told('filter-food-fish'), told('filter-food-seed'), told('filter-nest'), told('filter-nest-platform'),
+      ])
+    })
+
+    it('has a family for thirteen controls, and says the member in small letters, digits and hyphens', () => {
+      expect(CONTROL_FAMILIES).toEqual([
+        'filter-power', 'filter-food', 'filter-nest', 'filter-beak', 'filter-expansions', 'filter-packs', 'filter-card-kinds',
+        'filter-habitats', 'bonus-filter', 'bird-part-jump', 'bird-part-box', 'bird-map-switched', 'search-typed',
+      ])
+      const { count, sent, pass } = browse()
+      count.visit('list')
+      pass(2000)
+
+      count.used('filter-food', 'wild (food)')
+      count.used('filter-food', 'no-food')
+      pass(2000)
+      count.used('filter-packs', 'promoCA')
+      count.used('filter-expansions', 'core')
+      pass(2000)
+      count.used('bonus-filter', A.bonus)
+      count.used('bird-map-switched', 'seen')
+      pass(2000)
+
+      expect(names(sent).slice(1)).toEqual([
+        'filter-food', 'filter-food-wild-food', 'filter-food-no-food', 'filter-packs', 'filter-packs-promo-ca', 'filter-expansions',
+        'filter-expansions-core', 'bonus-filter', `bonus-filter-${A.bonus}`, 'bird-map-switched', 'bird-map-switched-seen',
+      ])
+    })
+
+    it('is every member of every family of a control, by the name the family\'s list gives it, and no other', () => {
+      for (const family of CONTROL_FAMILIES) {
+        const { count, sent, pass } = browse({ views: VIEWS })
+        count.visit('birdle')
+        pass(2000)
+        const values = family === 'bonus-filter'
+          ? BonusCards.map(card => card.id)
+          : familyNames(family).map(name => name.slice(family.length + 1))
+
+        // The members as the data has them, by the form's own query where the family is a filter's.
+        const query = defaultQuery()
+        const handed: (string | number)[] = {
+          'filter-power': Object.keys(query.colors), 'filter-food': Object.keys(query.food), 'filter-nest': Object.keys(query.nest),
+          'filter-beak': Object.keys(query.beak), 'filter-expansions': Object.keys(query.expansion),
+          'filter-packs': Object.keys(query.promoPack),
+          'filter-habitats': Object.keys(query.stats.habitat),
+        }[family as string] ?? values
+        for (const member of handed) {
+          count.used(family as ControlName, member as never)
+          pass(2000)
+        }
+
+        expect(names(sent.filter(({ to }) => to === VISITS)).slice(2)).withContext(family).toEqual([family, ...familyNames(family)])
+        expect(handed.length).withContext(family).toBe(familyNames(family).length)
+        // Nothing of it at the views address, which has the view of the page the load opened.
+        expect(names(sent.filter(({ to }) => to !== VISITS))).withContext(family).toEqual(['wingsearch-view-birdle'])
+      }
+    })
+
+    it('sends the control\'s name alone for a member the site\'s data does not have', () => {
+      for (const family of CONTROL_FAMILIES) {
+        const { count, said, trespasses, pass } = browse()
+        count.visit('list')
+
+        for (const member of NO_MEMBERS) {
+          count.used(family as ControlName, member as never)
+          pass(300)
+        }
+
+        expect(said()).withContext(family).toEqual([visit, told(family)])
+        expect(trespasses).toEqual([])
+      }
+    })
+
+    // A value is looked up in its own family's list: a nest handed over with the row of foods is no
+    // food, and is not sent under the foods' name, nor under the nests'.
+    it('never sends a value under its neighbour\'s name', () => {
+      const { count, said, pass } = browse()
+      count.visit('list')
+
+      count.used('filter-food', 'platform' as never)
+      count.used('filter-nest', 'fish' as never)
+      pass(2000)
+      count.used('filter-power', 'forest' as never)
+      count.used('filter-habitats', 'brown' as never)
+      pass(2000)
+      count.used('filter-expansions', 'promoCA' as never)
+      count.used('filter-packs', 'core' as never)
+      pass(2000)
+      count.used('bird-part-jump', 'sources')
+      count.used('bird-map-switched', 'lead' as never)
+      pass(2000)
+      // A bird's number is no bonus card's.
+      count.used('bonus-filter', A.birdWithPart)
+      count.used('search-typed', 'range' as never)
+      pass(2000)
+
+      expect(said().slice(1)).toEqual([
+        'filter-food', 'filter-nest', 'filter-power', 'filter-habitats', 'filter-expansions', 'filter-packs', 'bird-part-jump',
+        'bird-map-switched', 'bonus-filter', 'search-typed',
+      ].map(told))
+
+      // The control: each value with its own family is sent, under that family's name.
+      count.used('filter-food', 'fish')
+      count.used('filter-nest', 'platform')
+      pass(2000)
+      expect(said().slice(11)).toEqual([told('filter-food-fish'), told('filter-nest-platform')])
+    })
+
+    it('takes no member for a control that has no family: a slider\'s name is all a slider says', () => {
+      const { count, said, pass } = browse()
+      count.visit('list')
+
+      for (const control of CONTROL_NAMES.filter(name => !isFamily(name)))
+        for (const member of [3, '3', 'fish', WORD, 182, 'de', '2-4']) {
+          (count.used as (control: ControlName, member: unknown) => void)(control, member)
+          pass(300)
+        }
+
+      expect(said().slice(1)).toEqual(CONTROL_NAMES.filter(name => !isFamily(name)).map(told))
+    })
+
+    it('says nothing for a family\'s name that is no control: a card\'s page and the language are not a press', () => {
+      const { count, said } = browse()
+      count.visit('list')
+
+      for (const family of FAMILIES.filter(family => !(CONTROL_NAMES as readonly string[]).includes(family)))
+        (count.used as (control: string, member: unknown) => void)(family, family === SHOWN_IN ? 'de' : A.birdWithPart)
+
+      expect(said()).toEqual([visit])
+    })
+
+    it('is told nothing of while the page has not been seen, and is counted at its next use', () => {
+      const { count, said, show } = browse({ visible: false })
+      count.visit('list')
+
+      count.used('filter-food', 'fish')
+      expect(said()).toEqual([])
+
+      show()
+      count.used('filter-food', 'fish')
+      expect(said()).toEqual([visit, told('filter-food'), told('filter-food-fish')])
+    })
+  })
+
+  // ---- a screen that is drawn ----
+
+  describe('a screen that is drawn', () => {
+    it('is the list by a fixed name, once for a page load, and needs no press', () => {
+      const { count, sent, said } = browse()
+      count.visit('list')
+
+      count.drawn('list')
+      count.drawn('list')
+
+      expect(said()).toEqual([visit, told('view-list')])
+      expect(sent[1].init).toEqual(sent[0].init)
+    })
+
+    it('is the rules question page by a fixed name, and nothing for Birdle, which has its own line', () => {
+      const { count, said, pass } = browse()
+      count.visit('rulings')
+      count.drawn('rulings')
+      pass(2000)
+
+      count.page('birdle')
+      count.drawn('birdle')
+      count.page('rulings')
+      count.drawn('rulings')
+      count.page('list')
+      count.drawn('list')
+
+      expect(said()).toEqual([visit, told('view-rulings'), puzzle, told('view-list')])
+    })
+
+    it('is a bird\'s page by its kind, by whether the page ends with the part about the bird, and by the card\'s number', () => {
+      const { count, said, pass } = browse()
+      count.visit('list')
+      count.drawn('list')
+      pass(2000)
+
+      count.drawn('card', A.birdWithPart)
+      pass(2000)
+      count.drawn('card', A.birdWithout)
+      pass(2000)
+
+      expect(said().slice(2)).toEqual([
+        told('view-card-bird'), told('view-bird-part'), told(`view-card-bird-${A.birdWithPart}`),
+        told('view-no-bird-part'), told(`view-card-bird-${A.birdWithout}`),
+      ])
+    })
+
+    it('is a hummingbird\'s page the same way, and a bonus card\'s by its kind and its number alone', () => {
+      const { count, said, pass } = browse()
+      count.visit('list')
+      pass(2000)
+
+      count.drawn('card', A.hummingbirdWithout)
+      pass(2000)
+      count.drawn('card', A.hummingbirdWithPart)
+      pass(2000)
+      count.drawn('card', A.bonus)
+      pass(2000)
+
+      expect(said().slice(1)).toEqual([
+        told('view-card-hummingbird'), told('view-no-bird-part'), told(`view-card-hummingbird-${A.hummingbirdWithout}`),
+        told('view-bird-part'), told(`view-card-hummingbird-${A.hummingbirdWithPart}`),
+        told('view-card-bonus'), told(`view-card-bonus-${A.bonus}`),
+      ])
+    })
+
+    it('counts a card once for a page load however often its page is drawn, and the kind of page once for all cards', () => {
+      const { count, said, pass } = browse()
+      count.visit('list')
+      const birds = birdCards.filter(card => cardOf(card.id).part).slice(0, 6).map(card => card.id)
+
+      for (const turn of [1, 2, 3])
+        for (const bird of birds) {
+          count.drawn('card', bird)
+          count.drawn('list')
+          pass(turn * 1000)
+        }
+
+      expect(said().slice(1)).toEqual([
+        told('view-card-bird'), told('view-bird-part'), told(`view-card-bird-${birds[0]}`), told('view-list'),
+        ...birds.slice(1).map(bird => told(`view-card-bird-${bird}`)),
+      ])
+    })
+
+    it('is counted for a page an address opened as for one a press opened', () => {
+      const { count, said } = browse()
+
+      // A card's own address: the load opens the card, and the router then arrives at it.
+      count.visit('card')
+      count.drawn('card', A.birdWithPart)
+      count.page('card')
+      count.drawn('card', A.birdWithPart)
+
+      expect(said()).toEqual([visit, told('view-card-bird'), told('view-bird-part'), told(`view-card-bird-${A.birdWithPart}`)])
+    })
+
+    it('is the list for a number no card has, which is what the app shows there, and never a name with that number', () => {
+      const { count, sent, pass } = browse()
+      count.visit('card')
+      pass(2000)
+
+      for (const number of [0, 1, 709, 999, 1061, 1999, 2040, 99999, -182, 182.5, NaN, Infinity, undefined, null, '182', WORD, {}, [182]]) {
+        count.drawn('card', number as number)
+        pass(300)
+      }
+
+      expect(names(sent)).toEqual(['/', 'view-list'])
+    })
+
+    it('is not counted before the page has been seen, and then for what is drawn at that moment', () => {
+      const { count, said, show } = browse({ visible: false })
+      count.visit('list')
+      count.drawn('list')
+      count.drawn('card', A.birdWithout)
+      count.drawn('rulings')
+      expect(said()).toEqual([])
+
+      show()
+      expect(said()).toEqual([visit, told('view-rulings')])
+      // What was drawn out of sight is counted when it is drawn again.
+      count.drawn('list')
+      expect(said()).toEqual([visit, told('view-rulings'), told('view-list')])
+    })
+
+    it('is told nothing of before the page has loaded, nor where no visits are counted, from another host or in a frame', () => {
+      const early = browse()
+      early.count.drawn('list')
+      expect(early.sent).toEqual([])
+
+      const elsewhere = [
+        { framed: true }, { visits: '' }, { visits: '', views: VIEWS }, { host: 'localhost' }, { host: 'somebody.github.io' },
+      ]
+      for (const visitor of elsewhere) {
+        const { count, sent } = browse(visitor)
+        count.visit('list')
+        count.drawn('list')
+        count.drawn('card', A.birdWithPart)
+        count.drawn('rulings')
+        expect(sent).withContext(JSON.stringify(visitor)).toEqual([])
+      }
+    })
+
+    it('goes to the visits address with a views address set too: the views address gets what it got, one of four names', () => {
+      const { count, sent, pass } = browse({ views: VIEWS })
+      count.visit('list')
+      count.drawn('list')
+      pass(2000)
+      count.page('card')
+      count.drawn('card', A.birdWithPart)
+      pass(2000)
+      count.page('rulings')
+      count.drawn('rulings')
+      pass(2000)
+
+      expect(names(sent.filter(({ to }) => to === VIEWS)))
+        .toEqual(['wingsearch-view-list', 'wingsearch-view-card', 'wingsearch-view-rulings'])
+      expect(names(sent.filter(({ to }) => to === VISITS))).toEqual([
+        '/', 'view-list', 'view-card-bird', 'view-bird-part', `view-card-bird-${A.birdWithPart}`, 'view-rulings',
+      ])
+      for (const { fields } of sent.slice(1))
+        expect(fields).toEqual({ p: fields.p, e: 'true' })
+    })
+  })
+
+  // ---- the language ----
+
+  describe('the language the site is shown in', () => {
+    it('is named by the site\'s code for it, once for a page load, and again for another the visitor picks', () => {
+      const { count, said, pass } = browse()
+      count.visit('list')
+
+      count.shownIn('en')
+      count.shownIn('en')
+      pass(2000)
+      count.shownIn('de')
+      count.shownIn('en')
+      count.shownIn('de')
+
+      expect(said()).toEqual([visit, told('language-shown-en'), told('language-shown-de')])
+    })
+
+    it('is every code of the site\'s list, and nothing for a code the list does not have', () => {
+      const { count, sent, pass } = browse({ views: VIEWS })
+      count.visit('birdle')
+      pass(2000)
+
+      // `dk` and `jp` are codes the site once had: they are read from a link, and are no code of the list.
+      for (const code of [...LANGUAGE_CODES, 'xx', 'EN', 'De', 'dk', 'jp', 'en-US', 'de_DE', 'german', WORD, '', ' en', 'constructor']) {
+        count.shownIn(code)
+        pass(2000)
+      }
+      for (const other of [null, undefined, 182, {}, ['de']])
+        count.shownIn(other as unknown as string)
+
+      expect(names(sent).slice(3)).toEqual(LANGUAGE_CODES.map(code => `language-shown-${code}`))
+      expect(LANGUAGE_CODES.length).toBe(12)
+    })
+
+    it('is not told before the page has been seen, and then as it is at that moment', () => {
+      const { count, said, show } = browse({ visible: false })
+      count.visit('list')
+      count.shownIn('en')
+      count.shownIn('de')
+      count.shownIn('fr')
+      expect(said()).toEqual([])
+
+      show()
+      expect(said()).toEqual([visit, told('language-shown-fr')])
+    })
+
+    it('goes with the visit and after it, at the visits address, with the fields p and e alone', () => {
+      const { count, sent } = browse({ views: VIEWS, referrer: `https://www.example.com/${WORD}`, address: WORDY })
+      count.shownIn('ja')
+      count.visit('list')
+
+      expect(names(sent)).toEqual(['/', 'wingsearch-view-list', 'language-shown-ja'])
+      expect(sent[2].to).toBe(VISITS)
+      expect(sent[2].fields).toEqual({ p: 'language-shown-ja', e: 'true' })
+    })
+  })
+
+  // ---- many cards in a hurry ----
+
+  describe('fifty cards in a hurry', () => {
+    /** A visitor at the list, and fifty birds whose pages are of one kind: each ends with the part about the bird. */
+    function hurry() {
+      const visitor = browse()
+      const { count, pass } = visitor
+      count.visit('list')
+      count.drawn('list')
+      pass(5000)
+      const birds = birdCards.filter(card => cardOf(card.id).part).slice(0, 50).map(card => card.id)
+      return { ...visitor, birds }
+    }
+    const ownName = (bird: number) => `view-card-bird-${bird}`
+    const own = (sent: Sent[]) => names(sent).filter(name => /^view-card-bird-[0-9]+$/.test(name))
+
+    it('leave four requests in any second and a tenth, and drop cards\' own names where sixteen wait: the newest', () => {
+      const { count, sent, pass, birds } = hurry()
+
+      for (const bird of birds) {
+        count.page('card')
+        count.drawn('card', bird)
+        pass(100)
+      }
+      pass(60000)
+
+      for (let first = 0; first + 4 < sent.length; first++)
+        expect(sent[first + 4].at - sent[first].at).withContext(`requests ${first} to ${first + 4}`).toBeGreaterThanOrEqual(1100)
+      // The kind of card and the kind of page are sent whatever waits.
+      expect(names(sent)).toContain('view-card-bird')
+      expect(names(sent)).toContain('view-bird-part')
+      // Five seconds of cards: four a second and a tenth leave, sixteen wait at the end, the rest is dropped.
+      expect(own(sent).length).toBeGreaterThanOrEqual(30)
+      expect(own(sent).length).toBeLessThanOrEqual(40)
+      expect(new Set(names(sent)).size).toBe(sent.length)
+      // What was sent is in the order the cards were drawn: a card that found no room is left out, none is sent late.
+      const order = own(sent).map(name => birds.indexOf(Number(name.slice('view-card-bird-'.length))))
+      expect(order).toEqual([...order].sort((a, b) => a - b))
+    })
+
+    it('never drop a fixed name for a card\'s own: a control that is used while sixteen cards wait takes the newest card\'s place', () => {
+      const { count, sent, pass, birds } = hurry()
+
+      // Twenty cards in one moment. The kind of card, the kind of page and two cards leave at
+      // once, sixteen cards wait, and the last two find no room.
+      for (const bird of birds.slice(0, 20))
+        count.drawn('card', bird)
+      expect(names(sent).slice(2)).toEqual(['view-card-bird', 'view-bird-part', ownName(birds[0]), ownName(birds[1])])
+
+      // Four names that are no card's own: each takes the place of the newest card that waits.
+      count.used('filter-nest', 'platform')
+      count.used('card-words-fold')
+      count.drawn('rulings')
+      pass(60000)
+
+      expect(names(sent).slice(6)).toEqual([
+        ...birds.slice(2, 14).map(ownName), 'filter-nest', 'filter-nest-platform', 'card-words-fold', 'view-rulings',
+      ])
+
+      // Nothing is held against a card whose name was dropped: its next drawing is counted.
+      for (const bird of [birds[17], birds[19], birds[17]])
+        count.drawn('card', bird)
+      pass(60000)
+      expect(names(sent).slice(22)).toEqual([ownName(birds[17]), ownName(birds[19])])
+      expect(new Set(names(sent)).size).toBe(sent.length)
+    })
+
+    it('drop a card\'s own name that finds no room, and never a name that waits for one that arrives', () => {
+      const { count, sent, pass, birds } = hurry()
+
+      for (const bird of birds)
+        count.drawn('card', bird)
+      pass(60000)
+
+      // The first card's three names and the second card leave at once, sixteen cards wait, and thirty-two find no room.
+      expect(own(sent)).toEqual(birds.slice(0, 18).map(ownName))
+    })
+  })
+
+  // ---- every name of use ----
+
+  // Everything the site can send beside the two paths and the names of a game: the fixed names
+  // of the controls and of the screens, and for each family the names of its members, made here
+  // from the lists and the site's data. Handing the service everything, in every way, sends
+  // these and nothing else.
+  describe('every name of use', () => {
+    const FIXED = [...CONTROL_NAMES, ...VIEW_NAMES] as string[]
+    const MEMBERS = FAMILIES.flatMap(family => familyNames(family))
+    const query = defaultQuery()
+    /** How many members each family has, from the data. */
+    const COUNTS: Record<Family, number> = {
+      'filter-power': Object.keys(query.colors).length, 'filter-food': Object.keys(query.food).length,
+      'filter-nest': Object.keys(query.nest).length, 'filter-beak': Object.keys(query.beak).length,
+      'filter-expansions': Object.keys(query.expansion).length, 'filter-packs': Object.keys(query.promoPack).length,
+      'filter-card-kinds': 3, 'filter-habitats': Object.keys(query.stats.habitat).length,
+      'bonus-filter': BonusCards.length, 'bird-part-jump': 10, 'bird-part-box': 11, 'bird-map-switched': 2, 'search-typed': 4,
+      'view-card-bird': birdCards.length, 'view-card-hummingbird': HummingbirdCards.length, 'view-card-bonus': BonusCards.length,
+      'language-shown': LANGUAGE_CODES.length,
+    }
+    /** The pattern a member's name has, by its family: a number where the family is of cards, a code where it is of languages. */
+    const pattern = (family: Family): RegExp => /^(bonus-filter|view-card-(bird|hummingbird|bonus))$/.test(family)
+      ? new RegExp(`^${family}-[1-9][0-9]{0,3}$`)
+      : family === SHOWN_IN ? new RegExp(`^${family}-[a-z]{2}$`) : new RegExp(`^${family}-[a-z]+(-[a-z]+)*$`)
+
+    it('is a fixed name of two lists, or a member\'s name of one of seventeen families, and each stands once', () => {
+      expect(VIEW_NAMES as readonly string[]).toEqual([
+        'view-list', 'view-rulings', 'view-card-bird', 'view-card-hummingbird', 'view-card-bonus', 'view-bird-part', 'view-no-bird-part',
+      ])
+      for (const name of FIXED)
+        expect(name).toMatch(/^[a-z]+(-[a-z]+)+$/)
+      expect(FAMILIES.length).toBe(17)
+      expect(Object.keys(COUNTS)).toEqual(FAMILIES)
+      for (const family of FAMILIES) {
+        expect(familyNames(family).length).withContext(family).toBe(COUNTS[family])
+        for (const name of familyNames(family))
+          expect(name).withContext(family).toMatch(pattern(family))
+        // A family adds to a fixed name, so that the fixed name is the family's total. The language has none.
+        expect(FIXED.includes(family)).withContext(family).toBe(family !== SHOWN_IN)
+      }
+      const all = [...FIXED, ...MEMBERS]
+      expect(new Set(all).size).toBe(all.length)
+      // No name of use is one of the service's other names.
+      for (const name of all)
+        expect(name).not.toMatch(/^\/|^birdle-(try|out-of-tries|gave-up)|^wingsearch-/)
+      // Each matches its own family's pattern and no other family's, and no fixed name is a member's.
+      for (const name of all)
+        expect(FAMILIES.filter(family => familyNames(family).includes(name)).length).withContext(name).toBe(FIXED.includes(name) ? 0 : 1)
+    })
+
+    it('holds a digit only in a card\'s number, which is a number the card data has', () => {
+      const numbers = new Set([...birdCards, ...HummingbirdCards, ...BonusCards].map(card => String(card.id)))
+      for (const name of [...FIXED, ...MEMBERS]) {
+        const digits = name.replace(/\D/g, '')
+        if (!digits)
+          continue
+        expect(name).toMatch(/^(bonus-filter|view-card-(bird|hummingbird|bonus))-[0-9]+$/)
+        expect(numbers.has(digits)).withContext(name).toBeTrue()
+      }
+      expect(numbers.size).toBe(birdCards.length + HummingbirdCards.length + BonusCards.length)
+    })
+
+    it('is all the service sends, whatever it is handed and however: every fixed name and every member, at the visits address', () => {
+      const { count, sent, pass, trespasses } = browse({ views: VIEWS, referrer: `https://www.example.com/${WORD}`, address: WORDY })
+      count.visit('list')
+      pass(2000)
+      const settle = () => pass(2000)
+
+      // Every value of every family, handed over with every control: a value is sent with its own family's control alone.
+      const values = [...new Set<string | number>([
+        ...Object.keys(query.colors), ...Object.keys(query.food), ...Object.keys(query.nest), ...Object.keys(query.beak),
+        ...Object.keys(query.expansion), ...Object.keys(query.promoPack), ...Object.keys(query.stats.habitat), ...Object.keys(query.stats),
+        ...BonusCards.map(card => card.id), 'lead', 'size', 'habitat', 'food', 'nesting', 'behaviour', 'range', 'conservation', 'fun',
+        'names', 'sources', 'seen', 'text', 'sentence', 'nothing', ...LANGUAGE_CODES, A.birdWithPart, A.hummingbirdWithout,
+        ...(NO_MEMBERS as (string | number)[]),
+      ])]
+      for (const control of [...CONTROL_NAMES, ...VIEW_NAMES, ...FAMILIES, ...NO_CONTROLS])
+        for (const value of values) {
+          (count.used as (control: string, member: unknown) => void)(control, value)
+          settle()
+        }
+      // Every page, with every number a card could have and many it could not.
+      for (const kind of ['list', 'rulings', 'birdle', 'card', WORD] as PageKind[])
+        for (let number = -2; number <= 2100; number++) {
+          count.drawn(kind, number)
+          settle()
+        }
+      for (const code of [...LANGUAGE_CODES, 'xx', 'dk', WORD, '']) {
+        count.shownIn(code)
+        settle()
+      }
+
+      const told = names(sent.filter(({ to }) => to === VISITS))
+      expect(new Set(told).size).toBe(told.length)
+      expect([...told].sort()).toEqual(['/', ...FIXED, ...MEMBERS].sort())
+      expect(names(sent.filter(({ to }) => to !== VISITS))).toEqual(['wingsearch-view-list'])
+      for (const { fields, url } of sent.slice(2)) {
+        expect(fields).toEqual({ p: fields.p, e: 'true' })
+        expect(url).not.toContain(WORD)
+      }
+      expect(trespasses).toEqual([])
+    })
+
+    it('is as many names as the lists and the data give', () => {
+      expect(CONTROL_NAMES.length).toBe(36)
+      expect(VIEW_NAMES.length).toBe(7)
+      expect(MEMBERS.length).toBe(Object.values(COUNTS).reduce((sum, count) => sum + count, 0))
     })
   })
 

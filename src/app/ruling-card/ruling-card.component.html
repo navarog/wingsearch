@@ -32,7 +32,7 @@
     <div class="ruling-cards">
       <span class="label" appWords="Applies to" after=":"></span>
       @for (applies of shownCards; track applies.id) {
-        <a class="card-link" appAnalyticsEvent="Ruling card link" [eventLabel]="cardName(applies)"
+        <a class="card-link" appAnalyticsEvent="Ruling card link" appCount="card-link" [eventLabel]="cardName(applies)"
           routerLink="/card/{{applies.id}}" [innerHTML]="cardName(applies) | iconize" [appEnglish]="nameInEnglish(applies)"></a>
       }
       @if (hiddenCount) {

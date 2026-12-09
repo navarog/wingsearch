@@ -1,4 +1,4 @@
-import { Component, ViewChild } from '@angular/core'
+import { Component, ViewChild, signal } from '@angular/core'
 import { ComponentFixture, TestBed } from '@angular/core/testing'
 import { FormControl, FormsModule, ReactiveFormsModule } from '@angular/forms'
 import { NoopAnimationsModule } from '@angular/platform-browser/animations'
@@ -357,6 +357,187 @@ describe('CountDirective, with the service', () => {
       'https://views.count.invalid/count?p=wingsearch-view-list&e=true',
       'https://visits.count.invalid/count?p=filter-nest&e=true',
     ])
+    fixture.destroy()
+  })
+})
+
+// A control that has a family says beside its name which one of the site's own things it stands
+// for (`countOf`), as the template has it from the site's data. The directive hands both over.
+describe('CountDirective, with a member of a family', () => {
+  @Component({
+    standalone: false,
+    template: `
+      <span id="food" role="button" appCount="filter-food" [countOf]="food()">{{word}}</span>
+      <span id="kind" role="button" appCount="filter-card-kinds" countOf="birds">7</span>
+      <span id="none" role="button" appCount="filter-nest">no member</span>
+      <mat-form-field>
+        <mat-select id="sets" multiple [(ngModel)]="sets">
+          @for (set of ['core', 'european', 'asia']; track set) {
+            <mat-option [value]="set" appCount="filter-expansions" [countOf]="set">{{set}}</mat-option>
+          }
+        </mat-select>
+      </mat-form-field>
+      <mat-form-field>
+        <input id="bonus" matInput [formControl]="bonus" [matAutocomplete]="auto">
+        <mat-autocomplete #auto="matAutocomplete" appCount="bonus-filter">
+          @for (card of cards; track card.id) {
+            <mat-option [value]="card.id" appCount="bonus-filter" [countOf]="card.id">{{card.name}}</mat-option>
+          }
+        </mat-autocomplete>
+      </mat-form-field>
+    `,
+  })
+  class MembersComponent {
+    word = WORD
+    food = signal('fish')
+    sets = ['core']
+    bonus = new FormControl('')
+    cards = [{ id: 1000, name: 'Anatomist' }, { id: 1004, name: 'Cartographer' }]
+    @ViewChild(MatAutocompleteTrigger) trigger: MatAutocompleteTrigger
+  }
+
+  let fixture: ComponentFixture<MembersComponent>
+  let used: jasmine.Spy
+  let page: HTMLElement
+  const handed = () => {
+    const calls = used.calls.allArgs()
+    used.calls.reset()
+    return calls
+  }
+  const option = (text: string) => Array.from(document.querySelectorAll<HTMLElement>('mat-option'))
+    .find(found => found.textContent.trim() === text)
+  const settle = async () => {
+    fixture.detectChanges()
+    await fixture.whenStable()
+    fixture.detectChanges()
+  }
+
+  beforeEach(async () => {
+    used = jasmine.createSpy('used')
+    TestBed.configureTestingModule({
+      imports: [
+        NoopAnimationsModule, FormsModule, ReactiveFormsModule, MatAutocompleteModule, MatFormFieldModule, MatInputModule, MatSelectModule,
+        CountDirective,
+      ],
+      declarations: [MembersComponent],
+      providers: [{ provide: CountService, useValue: { used } }],
+    })
+    fixture = TestBed.createComponent(MembersComponent)
+    page = fixture.nativeElement
+    document.body.appendChild(page)
+    await settle()
+  })
+
+  afterEach(() => {
+    fixture.destroy()
+    page.remove()
+  })
+
+  it('hands over the control\'s name and the value the template has for it, and the name alone where the template has none', () => {
+    page.querySelector<HTMLElement>('#food').click()
+    expect(handed()).toEqual([['filter-food', 'fish']])
+
+    page.querySelector<HTMLElement>('#kind').click()
+    expect(handed()).toEqual([['filter-card-kinds', 'birds']])
+
+    page.querySelector<HTMLElement>('#none').click()
+    expect(handed()).toEqual([['filter-nest']])
+  })
+
+  it('hands over the value as it is at the press, and nothing of what the control shows', async () => {
+    fixture.componentInstance.food.set('seed')
+    await settle()
+    expect(handed()).toEqual([])
+
+    page.querySelector<HTMLElement>('#food').click()
+
+    const calls = handed()
+    expect(calls).toEqual([['filter-food', 'seed']])
+    expect(JSON.stringify(calls)).not.toContain(WORD)
+  })
+
+  it('hands over the option a visitor picks in a list, by the option\'s own value', async () => {
+    page.querySelector<HTMLElement>('#sets .mat-mdc-select-trigger').click()
+    await settle()
+    expect(handed()).toEqual([])
+
+    option('asia').click()
+    await settle()
+    expect(handed()).toEqual([['filter-expansions', 'asia']])
+
+    option('core').click()
+    await settle()
+    expect(handed()).toEqual([['filter-expansions', 'core']])
+  })
+
+  it('hands over the bonus card a visitor picks by the card\'s number, and nothing of what is typed into the field', async () => {
+    const field = page.querySelector<HTMLInputElement>('#bonus')
+    field.focus()
+    field.value = WORD
+    field.dispatchEvent(new InputEvent('input', { bubbles: true, data: WORD }))
+    fixture.componentInstance.trigger.openPanel()
+    await settle()
+    expect(handed()).toEqual([])
+
+    option('Cartographer').click()
+    await settle()
+
+    // The list says that a card was picked, and the option says which.
+    const calls = handed()
+    expect(calls.length).toBe(2)
+    expect(calls).toContain(['bonus-filter'])
+    expect(calls).toContain(['bonus-filter', 1004])
+    expect(JSON.stringify(calls)).not.toContain(WORD)
+  })
+})
+
+// The directive with the service itself: the control's name, then the member's, each once, and
+// nothing for a value the site's data does not have.
+describe('CountDirective, with the service and a member', () => {
+  @Component({
+    standalone: false,
+    template: `
+      <span id="fish" role="button" appCount="filter-food" countOf="fish">fish</span>
+      <span id="seed" role="button" appCount="filter-food" countOf="seed">seed</span>
+      <span id="word" role="button" appCount="filter-food" countOf="${WORD}">no food</span>
+      <span id="nest" role="button" appCount="filter-food" countOf="platform">a nest, with the foods</span>
+      <span id="slider" role="button" appCount="filter-eggs" countOf="3">a value</span>
+      <span id="card" role="button" appCount="card-opened-bird" [countOf]="182">a card's number</span>
+    `,
+  })
+  class SentComponent {}
+
+  it('sends the control\'s name and the member\'s once each, and the control\'s name alone for a value that is no member', () => {
+    const sent: string[] = []
+    const window = {
+      location: { hostname: LIVE_HOST, origin: `https://${LIVE_HOST}` },
+      document: { referrer: '', visibilityState: 'visible', addEventListener: () => {}, removeEventListener: () => {} },
+      navigator: { webdriver: false },
+      performance: { now: () => 1000 + sent.length * 2000 },
+      setTimeout: () => 0,
+      fetch: (url: string) => {
+        sent.push(new URL(url).searchParams.get('p'))
+        return Promise.resolve(new Response(null))
+      },
+    } as unknown as Window
+    Object.defineProperty(window, 'parent', { value: window })
+    TestBed.configureTestingModule({
+      imports: [CountDirective],
+      declarations: [SentComponent],
+      providers: [
+        { provide: COUNT_WINDOW, useValue: window },
+        { provide: COUNT_ADDRESSES, useValue: { visits: 'https://visits.count.invalid/count', views: '' } },
+      ],
+    })
+    const fixture = TestBed.createComponent(SentComponent)
+    fixture.detectChanges()
+    TestBed.inject(CountService).visit('list')
+    const press = (id: string) => (fixture.nativeElement as HTMLElement).querySelector<HTMLElement>(id).click()
+
+    for (const id of ['#word', '#nest', '#fish', '#fish', '#seed', '#fish', '#word', '#slider', '#card', '#card'])
+      press(id)
+
+    expect(sent).toEqual(['/', 'filter-food', 'filter-food-fish', 'filter-food-seed', 'filter-eggs', 'card-opened-bird'])
     fixture.destroy()
   })
 })
