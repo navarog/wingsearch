@@ -964,7 +964,8 @@ its page's copyright notice,
 what this site changed and CC BY-SA 4.0 as the licence its picture is offered under,
 under the plate and in the bird's row,
 with each address read from its link,
-nothing cut off and never the words "the same licence";
+nothing cut off,
+each licence's name on one line and never the words "the same licence";
 a made-up picture under CC BY 4.0,
 which names no offered licence,
 and one under CC0,

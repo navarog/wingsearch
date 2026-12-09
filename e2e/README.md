@@ -1383,6 +1383,7 @@ the addresses are read from the links,
 no word reaches past the credit or the row,
 the credit is under the plate and no taller than the room the page holds for it,
 each link takes a press at the middle of each of its lines,
+the name of each licence stands on one line (it has a hyphen in it, where the list's row broke it on a phone),
 and nowhere do the words "the same licence" stand.
 One serves a person's own picture under CC BY 4.0,
 whose credit names no offered licence,
