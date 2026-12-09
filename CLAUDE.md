@@ -71,7 +71,8 @@ and what the search found before it read those scripts (`cards-search.controls.j
 English card for card and in the same order,
 the rulings view,
 and five queries in every other language,
-where a list that is no longer the old one is named with why.
+where a list that is no longer the old one is named with why;
+and that a text of plain letters is read the short way as the long way reads it.
 `src/app/store/app.effects.spec.ts` constructs `AppEffects` for real against `HttpTestingController`;
 it exists because the one effect is a class field initialized from a constructor parameter property,
 which a compiler-flag default silently broke during the Angular 22 upgrade (see below).
