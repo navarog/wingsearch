@@ -1940,6 +1940,110 @@ describe('SearchComponent template', () => {
       expect(chosen()).toBe(0)
       expect(focus).not.toHaveBeenCalled()
     })
+
+    // A browser clicks the cross when Enter goes down, and the key is still down when the keyboard
+    // is in the field, where the suggestions are open with the first card marked: there Enter
+    // chooses the marked card, and Material's list does so at an Enter that was cancelled too. So
+    // the repeats of an Enter that pressed the cross are heard by nothing (`enterPressesOnce()`).
+    describe('pressed with an Enter that is held', () => {
+      const ANATOMIST = { id: 1000, 'Bonus card': 'Anatomist' }
+      const PHOTOGRAPHER = { id: 1023, 'Bonus card': 'Photographer' }
+      const component = () => fixture.componentInstance
+      const suggestions = (): HTMLElement[] => Array.from(document.querySelectorAll('mat-option'))
+      /** Enter, on what has the keyboard. Material reads a key by its number. */
+      const enter = (on: EventTarget, type: 'keydown' | 'keyup', repeat = false) => {
+        const event = new KeyboardEvent(type, { key: 'Enter', keyCode: 13, repeat, bubbles: true, cancelable: true })
+        on.dispatchEvent(event)
+        fixture.detectChanges()
+        return event
+      }
+      /** What the field holds before the cross is pressed, with the address it has then. */
+      const FIELDS: [string, () => void, string[]][] = [
+        ['a chosen card', () => {
+          component().query.bonus = [PHOTOGRAPHER.id]
+          component().onQueryChange()
+        }, ['', '?bonus=1023', '']],
+        ['a chosen card and a text beside it', () => {
+          component().query.bonus = [PHOTOGRAPHER.id]
+          component().onQueryChange()
+          component().bonusControl.setValue('bird')
+        }, ['', '?bonus=1023', '']],
+        ['only a text', () => component().bonusControl.setValue('bird'), ['']],
+      ]
+
+      beforeEach(() => {
+        // A key reaches the window, and the focus moves, only in a document.
+        document.body.appendChild(fixture.nativeElement)
+        TestBed.inject(MockStore).setState({ app: {
+          activeBonusCards: [ANATOMIST, PHOTOGRAPHER], bonusCards: [ANATOMIST, PHOTOGRAPHER], translatedContent: {},
+          displayedStats: { rulingCards: 0, fanArtCards: 255 },
+        } })
+      })
+
+      for (const [held, fill, entries] of FIELDS) {
+        it(`chooses no bonus card in a field that held ${held}, and the next Enter is a press of its own`, async () => {
+          const bar = TestBed.inject(ADDRESS_BAR) as FakeAddressBar
+          fill()
+          fixture.detectChanges()
+
+          // Enter goes down on the cross, and the browser clicks it.
+          expect(enter(cross(), 'keydown').defaultPrevented).withContext('the Enter that presses the cross').toBe(false)
+          await click(0)
+          expect(component().query.bonus).toEqual([])
+          expect(cross()).toBeNull()
+          // The keyboard is in the field, and the field has opened its suggestions.
+          component().openPanel()
+          fixture.detectChanges()
+          await fixture.whenStable()
+          expect(suggestions().map(option => option.classList.contains('mat-mdc-option-active')))
+            .withContext('the suggestions, and which is marked').toEqual([true, false])
+
+          for (let sent = 0; sent < 3; sent++) {
+            expect(enter(input(), 'keydown', true).defaultPrevented).withContext('a repeat is cancelled').toBe(true)
+          }
+          await fixture.whenStable()
+          expect(component().query.bonus).withContext('the chosen cards after the held Enter').toEqual([])
+          expect(chosen()).toBe(0)
+          expect(bar.entries).withContext('the history: what one press makes').toEqual(entries)
+          expect(bar.search()).not.toContain('bonus')
+
+          // Enter is let go. The next one is the visitor's own, and chooses the marked card.
+          enter(input(), 'keyup')
+          enter(input(), 'keydown')
+          await fixture.whenStable()
+          expect(component().query.bonus).withContext('the chosen cards after an Enter of its own').toEqual([ANATOMIST.id])
+        })
+      }
+
+      it('lets nothing in the field hear a repeat, and everything hear the Enter after it', async () => {
+        const heard = jasmine.createSpy('a key heard in the field')
+        component().query.bonus = [PHOTOGRAPHER.id]
+        fixture.detectChanges()
+        input().addEventListener('keydown', heard)
+
+        enter(cross(), 'keydown')
+        await click(0)
+        enter(input(), 'keydown', true)
+        enter(input(), 'keydown', true)
+        expect(heard).not.toHaveBeenCalled()
+
+        enter(input(), 'keyup')
+        enter(input(), 'keydown')
+        expect(heard).toHaveBeenCalledTimes(1)
+      })
+
+      it('makes no rule of Space, which clicks when it is let go', async () => {
+        const heard = jasmine.createSpy('a key heard in the field')
+        component().query.bonus = [PHOTOGRAPHER.id]
+        fixture.detectChanges()
+        input().addEventListener('keydown', heard)
+
+        cross().dispatchEvent(new KeyboardEvent('keydown', { key: ' ', bubbles: true, cancelable: true }))
+        await click(0)
+        enter(input(), 'keydown', true)
+        expect(heard).toHaveBeenCalledTimes(1)
+      })
+    })
   })
 
   describe('the chips of a sentence', () => {

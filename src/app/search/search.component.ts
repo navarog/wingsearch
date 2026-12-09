@@ -27,6 +27,7 @@ import { fanArtFilter } from '../store/fan-art-filter'
 import { TranslatePipe, phrase } from '../translate.pipe'
 import { showsRow } from './understood/understood.component'
 import { enterOnce, stateLine } from './three-states'
+import { enterPressesOnce } from '../held-enter'
 
 // The names of the habitats' counts (stats.component.html): what a press on one is told by.
 const HABITAT_NAMES = {
@@ -586,6 +587,19 @@ export class SearchComponent implements OnInit {
     if (press.detail === 0) {
       afterNextRender(() => field.focus(), { injector: this.injector })
     }
+  }
+
+  /**
+   * Every key on the cross of the bonus cards field. A browser clicks the cross when Enter goes
+   * down, and the key is still down when the keyboard is in the field: handed over by the form, or
+   * by Material's field where only a text was typed. The field's suggestions are open then, with
+   * the first card marked, and Enter in the field chooses the marked card. So an Enter that pressed
+   * the cross presses nothing else while it is held, and its repeats are heard by nothing: Material
+   * chooses at an Enter that was cancelled too (`enterPressesOnce()`). Space clicks when it is let
+   * go, and an Enter that was let go is over: the next one is a press of its own.
+   */
+  crossKey(key: KeyboardEvent) {
+    enterPressesOnce(key, this.host.nativeElement.ownerDocument.defaultView, 'unheard')
   }
 
   // The buttons of the filter rows are spans, which a key does not press by itself. Enter and Space

@@ -133,7 +133,11 @@ and to telling nothing of it any more after Back or Forward,
 the bonus cards field to saying whether the keyboard works it,
 and the cross of that field to handing the keyboard to the field when a key pressed it,
 once the chosen card is gone,
-and to giving the field no focus of its own for a pointer.
+to giving the field no focus of its own for a pointer,
+and to an Enter that is held on it choosing no bonus card,
+whether the field held a chosen card,
+a card and a text or only a text,
+with the Enter after it a press of its own.
 `src/app/stats/stats.component.spec.ts` holds the six counts of the list to being buttons named by their count and their picture,
 a count of a kind of card to saying whether it is pressed,
 a habitat's count to its three states,
@@ -736,6 +740,8 @@ said and told,
 the ring read from the pixels,
 the ring on the option the keyboard is on in an open list and none after a press with a pointer,
 the keyboard in the field after the cross that cleared it,
+an Enter held on that cross,
+which chooses no bonus card and adds nothing to the address or the history,
 on a first visit and with the cookie question answered),
 and the view in the address (a reload,
 a copied address in a second browser,
@@ -3114,7 +3120,9 @@ or the card before this one.
   With Control, Alt or Meta held Enter clicks nothing in Chromium and the card stays; the rule is made for such an Enter all the same, and ends when Enter is let go.
   Without that, an Enter held for a second went from the second of two cards to the list, and over the daily puzzle it left the card and opened it again from the guess's row.
   From a bonus card that was reached from a bird's page it went past the page to the list where the key repeats fast: the dialog keeps the keyboard on its cross while it fades out.
-  No other button of the site has the rule.
+  One other button of the site has the rule,
+  the cross of the bonus cards field in the filter panel,
+  and there the repeats are heard by nothing as well (see "Every control of the panel takes the keyboard").
   What the rule for a multiple press costs: every press that a system counts together with the one before it (within half a second of it, on most) does nothing.
   So of a quick run of presses only the first is a step, and a visitor who means two steps has to pause between them.
 - **A card over the daily puzzle is not open by an address** but by a mark in its entry's state (see "The daily puzzle").
@@ -4761,6 +4769,16 @@ Tab passed them by, and a screen reader was told a number and nothing else.
   The suggestions open then, as they do when Tab comes to the field.
   A pointer's press is left as it was: with a chosen card it leaves the focus on nothing, and a text field with the focus opens a phone's keyboard over the list.
   With a text and no chosen card Material's field puts the focus in the field itself, for a key and for a pointer, and so it does for the cross of the search box.
+  **An Enter that pressed the cross chooses nothing while it is held.**
+  A browser clicks the cross when Enter goes down, and the key is still down when the keyboard is in the field, where the first suggestion is marked and Enter chooses the marked card.
+  A held Enter cleared the field and then chose the first bonus card of the list, with a chosen card through the form's hand-over and with only a text through Material's own.
+  So the cross hands its keys to `enterPressesOnce()` (`crossKey()` in `search.component.ts`; see "Leaving a card"),
+  with the repeats `'unheard'`:
+  they are cancelled and end at the window,
+  before anything in the page hears them,
+  until Enter is let go.
+  Cancelled alone is not enough there: Material's list chooses at an Enter whether or not the key was cancelled.
+  Space clicks when it is let go and is left alone, and the Enter after the one that was let go is a press of its own, which chooses the marked card as it does when Tab came to the field.
 - **A press on a count in the header is the count's.**
   The click stops at the count and the key stops at the header's title (see "The search field sits inside the filter panel's header"), so neither opens or closes the panel as well.
 - **Below 600px the counts stand in the panel, and from 600px in its header** (`canFitStats`), and they are made anew when a window crosses that width.

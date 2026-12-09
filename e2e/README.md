@@ -900,6 +900,15 @@ a bonus card chosen and taken away by the cross of its chip,
 which is named "Remove",
 and chosen again and taken away by the field's own cross,
 with the keyboard in the field after it;
+an Enter that is held on that cross,
+in a field that held a chosen card,
+a card and a text or only a text:
+the first Enter clears the field,
+the repeats come once the keyboard is in the field with its first suggestion marked,
+and afterwards no card is chosen,
+the address names no bonus card,
+the history has what one press makes,
+and the next Enter chooses the marked card;
 the way back of every row and Reset.
 Each press reads the list's counts, the six of the bar and the rulings switch's: they have to be other counts after the first press and the counts of before after the last.
 Space goes first on one control and Enter on the next, so each key makes each step somewhere.

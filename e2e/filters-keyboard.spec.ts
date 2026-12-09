@@ -472,6 +472,69 @@ for (const { name, answered } of VISITS) {
       await expect(bonusField(page), 'the keyboard after the cross').toBeFocused()
     })
 
+    // A browser clicks a button when Enter goes down. The cross is gone with what it cleared and the
+    // keyboard is in the field, whose suggestions are open with the first card marked, while the key
+    // is still down: in the field Enter chooses the marked card. So an Enter that pressed the cross
+    // chooses nothing while it is held. With only a text typed it is Material's field that takes the
+    // keyboard, and the same holds.
+    for (const [held, card, text] of [
+      ['a chosen card', 'Photographer', ''],
+      ['a chosen card and a text beside it', 'Photographer', 'bird'],
+      ['only a text', '', 'bird'],
+    ]) {
+      test(`an Enter that is held on the cross of the bonus cards field chooses no bonus card: the field held ${held}`,
+        async ({ page, baseURL }) => {
+        await visit(page, baseURL, answered)
+        await openWithKeys(page)
+        const everything = await counts(page)
+        const field = page.locator('mat-form-field.long-field')
+        const cross = field.getByRole('button', { name: 'Clear', exact: true })
+        const chosen = field.locator('mat-chip-row')
+        const entries = () => page.evaluate(() => history.length)
+
+        await tabTo(page, bonusField(page))
+        if (card) {
+          await page.keyboard.type(card.slice(0, 7))
+          await expect(page.getByRole('option')).toHaveCount(1)
+          await page.keyboard.press('Enter')
+          await expect(chosen).toHaveText(new RegExp(card))
+          await expect(page).toHaveURL(/[?&]bonus=\d+/)
+        }
+        if (text) {
+          await page.keyboard.type(text)
+          await expect(bonusField(page)).toHaveValue(text)
+        }
+        // The cross is the next stop.
+        await page.keyboard.press('Tab')
+        await expect(cross).toBeFocused()
+        const before = await entries()
+
+        // Enter goes down, and the browser clicks the cross.
+        await page.keyboard.down('Enter')
+        await expect(cross).toHaveCount(0)
+        await expect(chosen).toHaveCount(0)
+        await expect(bonusField(page)).toHaveValue('')
+        // The key repeats when the keyboard is in the field, with the first suggestion marked.
+        await expect(bonusField(page), 'the keyboard after the cross').toBeFocused()
+        await expect(bonusField(page)).toHaveAttribute('aria-expanded', 'true')
+        await expect.poll(async () => (await ringedOptions(page)).length, 'the suggestion the keyboard is on').toBe(1)
+        for (let sent = 0; sent < 3; sent++) await page.keyboard.down('Enter')
+        await page.keyboard.up('Enter')
+
+        await expect(chosen, 'the chosen cards after the held Enter').toHaveCount(0)
+        expect(new URL(page.url()).searchParams.has('bonus'), `a bonus card in the address: ${page.url()}`).toBe(false)
+        // What one press makes: a card that is taken away is a step of the history, a text is none.
+        expect(await entries() - before, 'entries of the history since the press').toBe(card ? 1 : 0)
+        await expect.poll(() => counts(page), 'the whole list').toEqual(everything)
+        await expect(bonusField(page), 'the suggestions are still open').toHaveAttribute('aria-expanded', 'true')
+
+        // Enter was let go: the next one is a press of its own, and chooses the marked card.
+        await page.keyboard.press('Enter')
+        await expect(chosen).toHaveCount(1)
+        await expect(page).toHaveURL(/[?&]bonus=\d+/)
+      })
+    }
+
     test('the keyboard reaches the way back of every row, and Reset, and each puts the list back', async ({ page, baseURL }) => {
       await visit(page, baseURL, answered)
       await openWithKeys(page)
