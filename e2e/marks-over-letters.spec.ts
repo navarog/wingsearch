@@ -12,17 +12,19 @@ import {
 // ā. It has an a and it has the bar as a glyph of its own, and while the bar was in its range a
 // browser drew ā with those two. Jost's files do not say where a mark belongs over a letter: the
 // bar's glyph is drawn after the pen, and after an a the pen is where the next letter begins.
-// So every long vowel inside a word set in Jost (ā ē ī ō ū) had its bar over the next letter, in
-// every weight, upright and in italics; alone, such a letter was drawn right, by the file that
-// holds it whole. The bar and the two dots are out of that file's range now, and the file that
-// has each such letter as one glyph is asked for it.
+// So every long vowel in a text set in Jost (ā ē ī ō ū) had its bar after it, over the next
+// letter or over the space after a word's end, in every weight, upright and in italics; only
+// where it was the whole of its text was such a letter drawn right, by the file that holds it
+// whole. The bar and the two dots are out of that file's range now, and the file that has each
+// such letter as one glyph is asked for it.
 //
 // The first tests draw every letter with a mark that a data file of the build holds, in every
 // text family the build serves in several files, in each style and weight the site asks for,
 // between two of its own plain letters and alone, and read from the pixels where the mark stands.
-// The last two read a page's own text: the line the fault was reported on, and a text in another
-// language with the same mark. e2e/mark-place.ts has the two measures, with what each compares
-// and what it cannot see, and reads the letters, the families and the weights from the build.
+// The last three read a page's own text: the line the fault was reported on, a text in another
+// language with the same mark, and a text that a page sets in italics. e2e/mark-place.ts has the
+// measures, with what each compares and what it cannot see, and reads the letters, the families
+// and the weights from the build.
 //
 // One kind of letter is still drawn wrong, and the tests hold it to that: a letter and a mark
 // that Unicode has no single character for, which is how seven Ukrainian names are printed with
@@ -110,23 +112,27 @@ const reported = (() => {
 })()
 
 /**
- * A text in another language with the mark of the reported line: of the build's languages, the
- * one whose appendix entries hold the most letters with that mark, its first card that has one,
- * and the first such letter of that card's entry.
+ * An appendix entry in another language with the mark of the reported line: of the build's
+ * languages, the one whose entries of that kind of card hold the most letters with that mark,
+ * its first card that has one, and the first such letter of that card's entry.
  */
-const elsewhere = (() => {
+const entryElsewhere = (kind: 'birds' | 'bonuses') => {
   if (!reported) return null
   const marks = new Set(reported.letters.flatMap(marksOf))
   const sameMark = (text: string) => lettersWithMarks(text).filter(letter => marksOf(letter).some(mark => marks.has(mark)))
   const found = dataFiles('i18n').map(name => {
-    const birds: Record<string, { Note?: string }> = data(`i18n/${name}`).birds || {}
-    const entries = Object.entries(birds).map(([id, card]) => ({ id: Number(id), letters: sameMark(card.Note || '') })).filter(({ letters }) => letters.length)
+    const cards: Record<string, { Note?: string }> = data(`i18n/${name}`)[kind] || {}
+    const entries = Object.entries(cards).map(([id, card]) => ({ id: Number(id), letters: sameMark(card.Note || '') })).filter(({ letters }) => letters.length)
     return { language: name.replace(/\.json$/, ''), entries, count: entries.reduce((n, { letters }) => n + letters.length, 0) }
   }).sort((a, b) => b.count - a.count)[0]
   if (!found?.count) return null
   const first = found.entries.sort((a, b) => a.id - b.id)[0]
   return { language: found.language, id: first.id, letter: first.letters[0] }
-})()
+}
+/** A bird's entry, which its page sets upright. */
+const elsewhere = entryElsewhere('birds')
+/** A bonus card's entry, which its dialog sets in italics. */
+const inItalics = entryElsewhere('bonuses')
 
 /** Waits until nothing is still arriving: the fonts the text on the page needs, then the network. */
 async function settled(page: Page) {
@@ -173,6 +179,22 @@ test('on a page in another language, a letter with the same mark has it over its
   await settled(page)
   test.info().annotations.push({ type: 'read', description: `${letter} in the appendix entry of card ${id}, in ${language}` })
   const place = await placeOnPage(page, entry, letter)
+  expect(place.state, toldOfPage(letter, place)).toBe('over')
+  expect(await fontsOfTheDevice(page, entry), 'fonts of the device in the entry').toEqual([])
+})
+
+test('on a page that sets a text in italics, a letter with the same mark has it over itself', async ({ page, baseURL }) => {
+  expect(inItalics, 'no language of the build has a bonus card whose appendix entry holds a letter with the mark of the reported line: this test needs another text in italics to read').toBeTruthy()
+  const { language, id, letter } = inItalics
+  await page.context().addCookies([{ name: 'consent', value: 'denied', url: baseURL }, { name: 'language', value: language, url: baseURL }])
+  const entry = '.card-detail-panel .note > div'
+  await page.goto(`card/${id}`)
+  await expect(page.locator(entry)).toContainText(letter)
+  await expect(page.locator(entry)).toBeVisible()
+  await settled(page)
+  test.info().annotations.push({ type: 'read', description: `${letter} in the appendix entry of bonus card ${id}, in ${language}` })
+  const place = await placeOnPage(page, entry, letter)
+  expect(place.font, 'a bonus card\'s dialog no longer sets its appendix entry in italics: this test needs another text in italics to read').toContain(' italic ')
   expect(place.state, toldOfPage(letter, place)).toBe('over')
   expect(await fontsOfTheDevice(page, entry), 'fonts of the device in the entry').toEqual([])
 })

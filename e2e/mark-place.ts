@@ -4,7 +4,8 @@ import { PNG } from 'pngjs'
 import type { Page } from '@playwright/test'
 
 // Where the mark of a letter is drawn: what the build under test holds of such letters, and the
-// two measures e2e/marks-over-letters.spec.ts reads them with. That file says what they are for.
+// measures e2e/marks-over-letters.spec.ts reads them with. That file says what they are for.
+// e2e/offline-fonts.spec.ts reads a letter that the service worker has no font for with the last.
 //
 // Everything the tests go over is read here from the build, when the tests are listed: the
 // letters from its data files, the families and their weights from its stylesheets. Nothing in
@@ -71,6 +72,34 @@ export function lettersOfTheBuild(): string[] {
   return [...letters].sort()
 }
 
+/** What each `@font-face` rule of the build's own stylesheet declares, by name. */
+function fontFaceRules(): Record<string, string>[] {
+  const sheets = readdirSync(SITE).filter(name => /^styles.*\.css$/.test(name))
+  return sheets.flatMap(name => readFileSync(join(SITE, name), 'utf8').match(/@font-face\s*\{[^}]*\}/g) || [])
+    .map(rule => Object.fromEntries(rule.slice(rule.indexOf('{') + 1, rule.lastIndexOf('}')).split(';')
+      .map(line => [line.slice(0, line.indexOf(':')).trim(), line.slice(line.indexOf(':') + 1).trim()])))
+}
+
+/** One face of the build's stylesheet: its family and style, the name of its file, and the characters it is for (every one, where the rule names no range). */
+export interface Face { family: string, style: string, file: string, covers: (code: number) => boolean }
+
+/** The faces the build's stylesheet declares, in its order. */
+export function facesOfTheBuild(): Face[] {
+  return fontFaceRules().map(says => {
+    // `U+0100-02BA`, `U+0131`, or with `?` for any digit: `U+4??`.
+    const ranges = says['unicode-range']?.split(',').map(range => {
+      const [from, to = from] = range.trim().replace(/^U\+/i, '').split('-')
+      return [parseInt(from.replace(/\?/g, '0'), 16), parseInt(to.replace(/\?/g, 'F'), 16)]
+    })
+    return {
+      family: (says['font-family'] || '').replace(/["']/g, ''),
+      style: says['font-style'] || 'normal',
+      file: (/url\(["']?([^"')]+)["']?\)/.exec(says.src || '')?.[1] || '').split('/').pop(),
+      covers: (code: number) => !ranges || ranges.some(([from, to]) => code >= from && code <= to),
+    }
+  })
+}
+
 /** A text family that the build serves in several files, each for its own characters, in one style, with the weights the site asks it for. */
 export interface Family { family: string, style: string, weights: number[] }
 
@@ -81,19 +110,13 @@ export interface Family { family: string, style: string, weights: number[] }
  * the family's files have.
  */
 export function familiesInFiles(): Family[] {
-  const root = readdirSync(SITE)
-  const read = (name: string) => readFileSync(join(SITE, name), 'utf8')
-  const sheets = root.filter(name => /^styles.*\.css$/.test(name))
   const named = new Set<number>()
-  for (const name of root.filter(name => /\.(css|js)$/.test(name))) {
+  for (const name of readdirSync(SITE).filter(name => /\.(css|js)$/.test(name))) {
     // A weight a rule asks for, not the two ends a face says its file reaches (`font-weight: 100 900`).
-    for (const [, weight] of read(name).matchAll(/font-weight:\s*(\d{3})(?!\s*\d)/g)) named.add(Number(weight))
+    for (const [, weight] of readFileSync(join(SITE, name), 'utf8').matchAll(/font-weight:\s*(\d{3})(?!\s*\d)/g)) named.add(Number(weight))
   }
   const groups = new Map<string, { family: string, style: string, low: number, high: number, files: number }>()
-  for (const rule of sheets.flatMap(name => read(name).match(/@font-face\s*\{[^}]*\}/g) || [])) {
-    // What the rule declares, by name.
-    const says: Record<string, string> = Object.fromEntries(rule.slice(rule.indexOf('{') + 1, rule.lastIndexOf('}')).split(';')
-      .map(line => [line.slice(0, line.indexOf(':')).trim(), line.slice(line.indexOf(':') + 1).trim()]))
+  for (const says of fontFaceRules()) {
     if (!says['unicode-range']) continue
     const family = (says['font-family'] || '').replace(/["']/g, '')
     const style = says['font-style'] || 'normal'
@@ -276,11 +299,16 @@ export interface PlaceOnPage {
  * in the columns after that box, and `over` it otherwise, as on the canvas.
  *
  * What it cannot see: the mark's height and shape; a mark that is off its letter's middle with
- * less than half of its ink after the letter, or that stands before its letter; a text in
- * italics, whose letters lean out of their boxes (the canvas reads those). A browser gives each letter a whole number of pixels, so the plain form can be a pixel
- * wider or narrower: what stands after the letter is then compared with where it stands once the
- * mark is off. A line that breaks elsewhere without the mark, a letter that is not in the window
- * and a mark that leaves no pixel are `unreadable`, never `over`.
+ * less than half of its ink after the letter, or that stands before its letter. In italics a
+ * letter leans out of its box and its mark with it, and the lean is not taken out here as it is
+ * on the canvas: in the appendix entry of a bonus card's dialog the bar of a right letter stood
+ * 0.08 em right of its box's middle, with all of its ink still over the box, when this was
+ * written, and a smaller text or a wider mark has more of it past the box. A browser gives each
+ * letter a whole number of pixels, so the plain form can be a pixel wider or narrower: what
+ * stands after the letter is then compared with where it stands once the mark is off. A line
+ * that breaks elsewhere without the mark, a letter that is not in the window, a mark that leaves
+ * no pixel and a line that moves by a part of a pixel without the mark (a letter from a font of
+ * the device is of such a width) are `unreadable`, never `over`.
  */
 export async function placeOnPage(page: Page, selector: string, letter: string): Promise<PlaceOnPage> {
   const plain = plainOf(letter)
@@ -371,6 +399,79 @@ export async function placeOnPage(page: Page, selector: string, letter: string):
   const wide = at.box.right - at.box.left
   return { state: after / pixels > 0.5 ? 'beside' : 'over', own: own / pixels, after: after / pixels, centre, wide, ...said }
 }
+
+// ---- The glyphs a page draws ----
+
+/** A font the browser says it drew a text with (what DevTools shows as "Rendered Fonts"): `own` for a file the site served, and how many glyphs it drew. */
+export interface FontDrawn { family: string, own: boolean, glyphs: number }
+
+export interface GlyphsOnPage {
+  /** The words around the letter. */
+  text: string
+  /** The fonts that drew the text the letter stands in, and the glyphs they drew of it. */
+  fonts: FontDrawn[]
+  glyphs: number
+  /** The glyphs of the same text with the letter's plain form in its place. */
+  plain: number
+}
+
+/**
+ * Says what the browser drew the first text under `selector` that holds the letter with: the
+ * fonts, and how many glyphs, for the text as it is and with the letter's plain form put into the
+ * page's own text node (ā by a). A letter that is drawn whole is one glyph, as its plain form is,
+ * so the two numbers are the same; a letter that a face draws in parts, a plain letter and a
+ * mark, is a glyph more for each mark.
+ *
+ * It reads where the pixels cannot be read: a letter that a font of the device draws beside the
+ * site's own is of another width than its plain form, and the line then moves by a part of a
+ * pixel. What it cannot see: where a mark stands. Two glyphs can be laid right (Open Sans lays a
+ * long vowel so), and this counts them as parts all the same.
+ */
+export async function glyphsOnPage(page: Page, selector: string, letter: string): Promise<GlyphsOnPage | null> {
+  const plain = plainOf(letter)
+  const text = await page.evaluate(([selector, letter]) => {
+    for (const root of document.querySelectorAll(selector)) {
+      const walker = document.createTreeWalker(root, NodeFilter.SHOW_TEXT)
+      for (let node = walker.nextNode() as Text; node; node = walker.nextNode() as Text) {
+        const index = node.data.indexOf(letter)
+        if (index < 0 || !node.parentElement.getClientRects().length) continue
+        node.parentElement.setAttribute('data-glyphs-read', '')
+        ;(window as unknown as { glyphsRead: unknown }).glyphsRead = { node, index, was: node.data }
+        return node.data.slice(Math.max(0, index - 20), index + letter.length + 20)
+      }
+    }
+    return null
+  }, [selector, letter])
+  if (text === null) return null
+  const cdp = await page.context().newCDPSession(page)
+  await cdp.send('DOM.enable')
+  await cdp.send('CSS.enable')
+  const drawn = async (): Promise<FontDrawn[]> => {
+    await page.evaluate(() => new Promise(done => requestAnimationFrame(() => requestAnimationFrame(done))))
+    const { root } = await cdp.send('DOM.getDocument', { depth: 0 })
+    const { nodeId } = await cdp.send('DOM.querySelector', { nodeId: root.nodeId, selector: '[data-glyphs-read]' })
+    const { fonts } = await cdp.send('CSS.getPlatformFontsForNode', { nodeId })
+    return fonts.map(font => ({ family: font.familyName, own: font.isCustomFont, glyphs: font.glyphCount }))
+  }
+  const count = (fonts: FontDrawn[]) => fonts.reduce((sum, font) => sum + font.glyphs, 0)
+  const fonts = await drawn()
+  await page.evaluate(([plain, length]) => {
+    const { node, index, was } = (window as unknown as { glyphsRead: { node: Text, index: number, was: string } }).glyphsRead
+    node.data = was.slice(0, index) + plain + was.slice(index + length)
+  }, [plain, letter.length] as [string, number])
+  const bare = await drawn()
+  await page.evaluate(() => {
+    const { node, was } = (window as unknown as { glyphsRead: { node: Text, was: string } }).glyphsRead
+    node.data = was
+    node.parentElement.removeAttribute('data-glyphs-read')
+  })
+  await cdp.detach()
+  return { text, fonts, glyphs: count(fonts), plain: count(bare) }
+}
+
+/** One line of words for the glyphs of a text. */
+export const toldOfGlyphs = (letter: string, drawn: GlyphsOnPage) =>
+  `${letter} in "${drawn.text}": drawn with ${drawn.fonts.map(font => `${font.family}${font.own ? '' : ' (a font of the device)'} x${font.glyphs}`).join(', ') || 'nothing'}; with its plain form the text is ${drawn.plain} glyphs`
 
 /** One line of words for a measure on a page. */
 export const toldOfPage = (letter: string, place: PlaceOnPage) => place.state === 'unreadable'
